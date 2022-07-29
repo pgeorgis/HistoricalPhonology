@@ -1,0 +1,1413 @@
+from collections import defaultdict
+import argparse, os, re
+
+def strip_ch(txt, chs=[]):
+    return ''.join([ch for ch in txt if ch not in chs])
+
+class Word:
+    def __init__(self, form):
+        self.form = form
+        self.forms = [form]
+        self.etymon = self.forms[0]
+        self.subs = {}
+        self.transforms = {}
+        self.n_changes = 0
+        self.stage = ''
+        self.stages = defaultdict(lambda:[])
+        self.stage_indices = {}
+        
+    def add_form(self, new_form):
+        if new_form != self.forms[-1]:
+            self.n_changes += 1
+        new_form = new_form.strip()
+        self.forms.append(new_form)
+        self.form = new_form
+        if self.stage != '':
+            self.stages[self.stage].append(new_form)
+    
+    def set_stage(self, stage):
+        self.stage = stage
+        self.stage_indices[self.n_changes + 1] = stage
+
+    def transform(self, func, description='', **kwargs):
+        form = self.form
+        new_form = func(form, **kwargs)
+        self.transforms[len(self.forms)] = description
+        self.add_form(new_form)
+
+    def sub(self, pattern, repl, description=''):
+        form = self.forms[-1]
+        matches = re.findall(pattern, form)
+        new_form = re.sub(pattern, repl, form)
+        if new_form != form:
+            self.subs[len(self.forms)] = matches, repl
+        
+        #Auto-generate a description if none is provided based on what matched
+        if description == '':
+            m = []
+            for match in matches:
+                if type(match) == tuple:
+                    match = set(match)
+                    m.extend(match)
+                else:
+                    m.append(match)
+            matches = ', '.join(set(m))
+            description = f'/{matches}/ -> /{repl}/'
+
+        self.transforms[len(self.forms)] = description
+        self.add_form(new_form)
+    
+    def multisub(self, patterns, repls, description=''):
+        for pattern, repl in zip(patterns, repls):
+            self.sub(pattern, repl, description)
+
+    def trace_changes(self, outfile=None):
+        if len(self.forms) < 2:
+            print(f'No changes to {self.etymon}')
+            return #end function
+        
+        changes = [f'{self.etymon}\t\tEtymon']
+        stage_counter = 1
+        n_changes = 0
+        for i in range(1, len(self.forms)):
+            old, new = self.forms[i-1], self.forms[i]
+            if old != new:
+                n_changes += 1
+                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i]
+                if old_desc != new_desc:
+                    if n_changes in self.stage_indices:
+                        stage = self.stage_indices[n_changes]
+                        changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                        stage_counter += 1
+                    changes.append(f'{old} > {new}\t{new_desc}')
+                #When multiple changes occur consecutively but the descriptions are the same, combine all the changes into one line
+                else:
+                    prev_form = changes[-1].split(' > ')[0]
+                    changes[-1] = prev_form + f' > {new}\t{new_desc}'
+        changes.append(f'{self.form}\t\tFinal form')
+        changes = '\n'.join(changes)
+        if outfile:
+            changes = re.sub(' > ', '\t', changes)
+            with open(outfile, 'w') as f:
+                f.write(changes)
+        else:
+            print(changes)
+
+
+def load_reconstruction_file(input_file, parent, sep='\t'):
+    contents = []
+    with open(input_file, 'r') as f:
+        lines = f.readlines()
+        contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
+
+    header = contents[0]
+    languages = header.split(sep)[1:]
+    try:
+        parent_i = languages.index(parent) + 1 # plus 1 because gloss is the first line item
+        languages = [lang for lang in languages if lang != parent]
+    except ValueError:
+        #parent_i = len(languages)
+        #languages.append(parent)
+        print(f'Error: parent "{parent}" not found')
+        raise ValueError
+    
+    test_data = defaultdict(lambda:defaultdict(lambda:[]))
+    for line in contents[1:]:
+        line = line.split(sep)
+        concept = line[0]
+        reflexes = [line[i] for i in range(1,len(line)) if i != parent_i]
+        #reflexes = [reflex for reflex in reflexes if reflex.startswith('\*') == False]
+        etymon = line[parent_i].split(' / ')[-1]
+        if etymon != '':
+            for lang, reflex in zip(languages, reflexes):
+                if reflex != '':
+                    if reflex[0] != '*':
+                        forms = reflex.split(' / ')[-1].split('~')
+                        test_data[(concept, etymon)][lang].extend(forms)
+    return test_data
+
+
+def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False):
+    for lang in langs:
+        correct = []
+        incorrect = []
+        changes = []
+        for entry in test_data:
+            concept, etymon = entry
+            if lang in test_data[entry]:
+                reflex = func(etymon)
+                hyp = reflex.form
+                refs = test_data[entry][lang]
+                if hyp in refs:
+                    correct.append((concept, etymon, reflex))
+                    changes.append(reflex.n_changes) #needs to be adjusted since some changes are combined, see trace_changes
+                else:
+                    incorrect.append((concept, etymon, reflex, refs))
+        accuracy = (len(correct) / (len(correct)+len(incorrect)))*100
+        try:
+            avg_changes = sum(changes) / len(changes)
+        except  ZeroDivisionError:
+            avg_changes = 0
+        print(f'{lang}: {round(accuracy, 1)}% (average {round(avg_changes, 1)} changes)')
+        if print_incorrect:
+            for concept, etymon, reflex, refs in incorrect:
+                hyp = reflex.form
+                print(f'"{concept}": /{etymon}/')
+                print(f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/')
+                reflex.trace_changes()
+                print('\n')
+        for concept, etymon, reflex in correct:
+            hyp = reflex.form
+            print(f'"{concept}": /{etymon}/')
+            print(f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)')
+            if print_correct:
+                reflex.trace_changes()
+            print('\n')
+
+#%%
+
+#General phonological functions
+def degeminate(word, phones):
+    for phone in phones:
+        word = re.sub(f'{phone}{phone}', phone, word)
+        word = re.sub(f'{phone}ː', phone, word)
+    return word
+
+def final_devoicing(word, phones):
+    devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ'}
+    for phone in phones:
+        word = re.sub(f'{phone}$', devoice_dict[phone], word)
+    return word
+
+#%%
+def Latin2Romance(word):
+    word = Word(word)
+    word.set_stage('Vulgar Latin/Proto-Romance')
+
+    #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+    word.multisub(
+        patterns = ['ae̯', 'oe̯'],
+        repls=['ɛː', 'eː'],
+        description='Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/'
+    )
+    
+    #/w/ -> /β/ -> /v/
+    word.sub('w', 'β')
+
+    #/au̯/ -> /aw/
+    word.sub('au̯', 'aw')
+
+    #/oː, u/ lower to /ɔ/ before /β/
+    word.sub('(oː|u)(?=β)', 'ɔ', description='/oː, u/ lower to /ɔ/ before /β/')
+
+    #/Vː/ -> /V/
+    word.sub('(?<=[aeɛiou])ː', '', description='Loss of vowel length distinctions')
+
+    #/β/ -> /v/
+    word.sub('β', 'v')
+
+    #/h/ -> ø
+    word.sub('h', '', description='/h/ -> ø')
+
+    #/ɫ/ -> /l/
+    word.sub('ɫ', 'l')
+
+    #/ɪV, iV, eV/ -> /jV/ -> /ʲV/
+    word.multisub(
+        patterns=['(?<=^)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', '(?<=ʲ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])'],
+        repls=['j', 'j'],
+        description='Diphthongization of /ɪ, i, e/ + V'
+    )
+    #word.sub('(?<=^)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Word initial /i, ɪ, e/ + V -> /jV/')
+    #word.sub('(?<=ʲ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Cʲ + /i, ɪ, e/ + V -> CʲjV')
+    word.sub('(?<![ˈʎɲ])[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'ʲ', description='Palatalization: C + /i, ɪ, e/ + V -> CʲV')
+    word.sub('lʲj', 'ʎʎ', description='Palatal cluster simplification')
+
+    #/nʲ/ -> /ɲ/
+    word.sub('nʲː?', 'ɲ', description='Palatal fortition: /nʲ/ -> /ɲ/')
+
+    #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
+    word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
+
+    #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
+    word.sub('(?<=[ptkɡ])ʊ(?=[lr])', '', description='/ʊ/ deleted between /k, ɡ, t/ and /l, r/')
+ 
+    #/tl/ -> /kl/
+    word.sub('tl', 'kl', description='/tl/ -> /kl/')
+
+    #/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
+    word.sub('(?<=[pkf])l', 'ʎ', description='/pl, kl, fl/ -> /pʎ, kʎ, fʎ/')
+    #/tl/ -> /kl/ -> /ʎ/ word medially
+    #word.sub('(?<=.)tl', 'kl', description='/tl/ -> /kl/ word medially')
+
+    #Loss of final -(u/i)s suffix
+    word.sub('(?<=[ʊɪ])s$', '', description='Loss of nominative -(u/i)s suffix')
+
+    #Loss of final nasalization
+    word.sub('̃$', '', description='Loss of final nasalization')
+    
+    return word
+
+def Latin2ItaloWesternRomance(word):
+    word = Latin2Romance(word)
+    word.set_stage('Italo-Western Romance')
+
+    #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
+    word.multisub(
+        patterns=['sk(?=ˈ*[eɛiɪ])', 'k(?=ˈ*[eɛiɪ])', 'ɡ(?=ˈ*[eɛiɪ])'],
+        repls=['ʃ', 'kʲ', 'ɡʲ'],
+        description='Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/'
+    )
+
+    #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+    word.sub('[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
+
+    #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels
+    #/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
+    word.sub('(?<=[kɡ])ʷ(?=[aoɔuʊ])', 'w', description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels')
+    word.sub('(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels')
+
+    #Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/
+    word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
+
+    #/s/ -> /z/ intervocalically
+    word.sub('(?<=[aeɛiɪoɔuʊwj])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
+
+    return word
+
+
+def Latin2WesternRomance(word):
+    word = Latin2ItaloWesternRomance(word)
+    word.set_stage('Western Romance')
+
+    #/ɪ, ʊ/ -> /e, o/
+    word.multisub(
+        patterns=['ɪ', 'ʊ'],
+        repls=['e', 'o'],
+        description='Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/'
+    )
+
+    #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
+    word.multisub(
+        patterns=[r'([aeɛioɔu][ptkbdɡfvszmnɲʎlrjwʲʷ]*)([eɛioɔu])(.*[aeɛioɔu])', r'([aeɛioɔu][ptkbdɡfvszmnɲʎlrjwʲʷ]*)(a)(?=[aeɛioɔuptkbdɡfvszmnɲʎlrjwʲʷ]ˈ)'],
+            #'(?<=[aeɛioɔu])[eɛioɔu](?=.*ˈ[aeɛioɔu])', '(?<=[aeɛioɔu][ptkbdɡfθsʃvðzʒmnŋrlʎjw])[eɛioɔu](?=.*ˈ[aeɛioɔu])'],
+        repls=[r'\1\3', r'\1'],
+        description='Loss of intertonic (unstressed, word medial) vowels except pretonic /a/'
+    )
+
+    #/kl/ -> /ʎ/ word medially
+    word.sub('(?<=.)kl', 'ʎʎ', description='/kl/ -> /ʎʎ/ word medially')
+
+    #Nasal assimilation: /gn, mn, nn, mb, bn/ -> /ɲɲ, mm, nn/
+    word.multisub(
+        patterns=['ɡn', 'mn', 'nm', 'mb(?!ʲ)', 'bn'],
+        repls=['ɲɲ', 'mm', 'mm', 'mm', 'nn'],
+        description='Nasal assimilation: /gn, mn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
+    )
+    #word.sub('ɡn', 'ɲ')
+    
+    #Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/
+    def IntervocalicStopVoicing(form):
+        for voiceless, voiced in zip(['p', 't', 'k'], ['b', 'd', 'ɡ']):
+            form = re.sub(f'(?<=[aeɛioɔu]){voiceless}(?=[rl]*ˈ*[aeɛioɔuwj])', voiced, form)
+        return form
+    word.transform(IntervocalicStopVoicing, description='Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/')
+
+    #Word-initial epenthesis /sC/ -> /esC/
+    word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
+
+    #Final /e/ -> ∅
+    word.sub('e$', '', description='Deletion of final /e/')
+
+    #/kʲ/ -> /ʦ/
+    word.sub('kʲ', 'ʦ', description='Palatalization: /kʲ/ -> /ʦ/')
+
+    #/kt, ks/ -> /jt, js/ 
+    word.sub('k(?=[ts])', 'j', description='/kt, ks/ -> /jt, js/')
+
+    #loss of gemination in stop consonants
+    #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
+
+    def FirstLenition(form):
+        #Voiced stops become voiced fricatives (/ð/, /v/, /j/)
+        #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
+        for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['v', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʧʤ]))', lenited, form)
+        return form
+
+    #First lenition
+    #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
+    # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
+    word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, ɣ/')
+
+    return word
+
+
+def Latin2GalloRomance(word):
+    word = Latin2WesternRomance(word)
+    word.set_stage('Gallo-Romance')
+    
+    #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
+    # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
+    # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
+    # word.sub('(?<=[aeɛioɔu])s(?!$)', 'z', description='')
+    word.sub('(?<=[aeɛioɔuw])s(?=ˈ?[aeɛioɔu])', 'z', description='Post-vocalic /s/ -> /z/')
+    # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
+
+    #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
+    word.multisub(
+        patterns=['ˈɛ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])', 'ˈɔ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])'], #jwʎ
+        repls=['jˈe', 'wˈo'],
+        description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables'
+    )
+
+    #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
+    word.multisub(
+        patterns=['ˈɛ(?=[jʃʒʎ][ptkbdɡfθsʃvðzʒmnŋrlʎjw])', 'ˈɔ(?=[jʃʒʎ(lʲ)][ptkbdɡfθsʃvðzʒmnŋrlʎjw])'],
+        repls=['jˈe', 'wˈo'],
+        description='Diphthongizatio: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables'
+    )
+
+    #Simplify resulting triphthongs (middle vowel deleted)
+    word.multisub(
+        patterns=['jˈej', 'wˈoj'],
+        repls=['ˈi', 'ˈuj'],
+        description='Triphthong simplification: /jej, woj/ -> /i, uj/'
+    )
+  
+    #metathesis /jw/ -> /wj/ (Catalan and Occitan but not French)
+    #word.sub('jw', 'wj', description='')
+
+    #/ʎʎ/ -> /ʎ/
+    word.sub('ʎʎ', 'ʎ', description='/ʎʎ/ -> /ʎ/')
+
+    #Lengthening of vowels in stressed, open syllables
+    word.sub('(?<=ˈ[aeɛioɔu])(?=($|[ptkbdɡfθsʃvðzʒmnŋrlʎjw][aeɛioɔu]))', 'ː', description='Lengthening of vowels in stressed, open syllables')
+
+
+    #Loss of final unstressed vowels except /a/
+    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+    
+    #Resolve resulting word-final clusters (except double consonants) by inserting a schwa
+    def ResolveFinalClusters(form):
+        #Add schwa between two word-final consonants
+        form = re.sub('(?<=[ptkbdɡfθsʃvðzʒ][ptkbdɡfθsʃvðzʒ])$', 'ə', form)
+
+        #Excepted: two of the same consonant
+        form = re.sub(r'([ptkbdɡfθsʃvðzʒrlʎjwmnɲŋ])\1ə$', r'\1\1', form)
+
+        return form
+    word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting a schwa')
+
+    #Loss of gemination in stop consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='Loss of gemination in stop consonants')
+
+    #Loss of intervocalic /v/ adjacent to rounded vowel
+    word.multisub(
+        patterns=['(?<=[oɔuy])vʲ(?=[aɛeioɔuy])', '(?<=[oɔuy])v(?=[aɛeioɔuy])', '(?<=[aɛeioɔuy])vʲ(?=ˈ?[oɔuy])', '(?<=[aɛeioɔuy])v(?=ˈ?[oɔuy])'],
+        repls=['j', '', 'j', ''], 
+        description='Loss of intervocalic /v/ adjacent to rounded vowel')
+
+    #Final obstruent devoicing
+    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+
+    #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
+    #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
+    word.multisub(
+        patterns=['[tθ][aeɛioɔu]?[kɡɣʦj]', '[dð][aeɛioɔu]?[kɡɣʦj]'],
+        repls=['ʤ', 'ʤ'],
+    )
+
+    return word
+
+def Latin2IberianRomance(word):
+    word = Latin2WesternRomance(word)
+    word.set_stage('Ibero-Romance')
+
+    #Word-initial /kʎ, pʎ, fʎ/ -> /ʎ/
+    word.sub('^[kpf]ʎ', 'ʎ', description='Word-initial /kʎ, pʎ, fʎ/ -> /ʎ/')
+
+    #/aw/ -> /ow/
+    word.sub('aw', 'ow')
+
+    #Loss of final /e, ɛ/ after /r, s, ʦ/
+    word.sub('(?<=[rsʦ])[eɛ]$', '', description='Loss of final /e, ɛ/ after /r, s, ʦ/')
+
+    #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
+    word.multisub(
+        patterns=['(?<![rl])ʲ', 'rʲ'],
+        repls=['j', 'jr'],
+        description='/Cʲ/ -> /Cj/ except /r/'
+    )
+
+    #Despirantization: /ʦ, ʤ/ -> /s̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʤ'],
+        repls=['s̪', 'ʒ'],
+        description='Despirantization: /ʦ, ʤ/ -> /s̪, ʒ/'
+    )
+
+    return word
+    
+def Latin2EasternRomance(word):
+    word = Latin2Romance(word)
+    word.set_stage('Eastern Romance')
+
+    #/ɪ, ɔ, ʊ/ -> /e, o, u/
+    word.multisub(
+        patterns=['ɪ', 'ɔ', 'ʊ'],
+        repls=['e', 'o', 'u'],
+        description='Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/'
+    )
+
+    #/ˈe/ -> /ˈɛ/
+    #/ɛ/ -> /e/
+    word.sub('ˈe', 'ˈɛ', description='')
+    word.sub('(?<!ˈ)ɛ', 'e', description='')
+
+    #/kʷ/ -> /p/
+    word.sub('kʷ', 'p', description='')
+
+    #/kt, ɡn, ks, sk/ -> /pt, mn, ps, ʃt/
+    word.sub('kt', 'pt', description='')
+    word.sub('ɡn', 'mn', description='')
+    word.sub('ks', 'ps', description='')
+    word.sub('sk', 'ʃt', description='')
+
+    return word
+
+
+def Latin2Spanish(word):
+    #Western Romance changes
+    word = Latin2IberianRomance(word)
+    word.set_stage('Spanish')
+    
+    #/v/ -> /b/ --> /β/
+    word.multisub(
+        patterns=['v', '(?<=[aeɛioɔu])b'],
+        repls=['b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
+
+    #/nn/ -> /ɲ/
+    word.sub('nn', 'ɲ', description='')
+
+    #Degeminate /ʎ, lʲ/
+    word.transform(degeminate, phones=['k', 'ʎ', 'lʲ', 'ɲ'], description='Degemination of other consonants')
+    
+    #/s̪/ -> /θ/
+    word.sub('s̪', 'θ')
+
+    #Non-initial /ʎ/ -> /ʒ/
+    word.sub('(?!^)ʎ', 'ʒ', description='Non-initial /ʎ/ -> /ʒ/')
+
+    #/lʲ/ -> /ʎ/
+    word.sub('lʲ', 'ʎ')
+
+    #/z, ʒ/ -> /s, ʃ/
+    word.multisub(
+        patterns=['z', 'ʒ'],
+        repls=['s', 'ʃ'],
+        description='Voiced sibilants devoice'
+    )
+
+    #/ʃ/ -> /x/
+    word.sub('ʃ', 'x')
+
+    #/ow/ -> /o/
+    word.sub('ow', 'o')
+
+    #vowel raising before /j/
+    #/a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    #word.sub('ej', 'i', description='')
+    word.sub('[aε]j', 'ej', description='')
+    word.sub('ɔj', 'oj', description='')
+    #word.sub('oj', 'uj', description='')
+
+    #/ejr/ -> /er/
+    word.sub('ejr', 'er')
+
+    #/jt/ -> /ʧ/
+    word.sub('jt', 'ʧ', description='')
+
+    #stressed /ɛ, ɔ/ -> /je, we/
+    word.sub('ˈɛ', 'jˈe', description='')
+    word.sub('ˈɔ', 'wˈe', description='')
+
+    #unstressed /ɛ, ɔ/ -> /e, o/
+    word.sub('ɛ', 'e', description='')
+    word.sub('ɔ', 'o', description='')
+
+    #/f/ -> ∅
+    word.sub('f(?![wjrl])', '', description='')
+
+    #/rr, r/ -> /r, ɾ/
+    word.sub('rr', 'r', description='')
+    word.sub('(?<=.)r', 'ɾ', description='')
+
+    #Word-initial and post-nasal /ʝ/ -> /ɟ͡ʝ/
+    word.multisub(
+        patterns=['^ʝ', '(?<=[mnɲ])ʝ'],
+        repls=['ɟ͡ʝ']*2, 
+        description='Word-initial and post-nasal /ʝ/ -> /ɟ͡ʝ/'
+    )
+
+    #Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
+    word.multisub(
+        patterns=['^ʎ', '(?<=[mnɲ])ʎ', 'ʎ'],
+        repls=['ɟ͡ʝ', 'ɟ͡ʝ', 'ʝ'],
+        description='Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/'
+    )
+
+    
+    return word
+
+
+
+def Latin2Portuguese(word):
+    word = Latin2IberianRomance(word)
+    word.set_stage('Portuguese')
+
+    #/s̪/ merged with /s/
+    word.sub('s̪', 's', description='/s̪/ merged with /s/')
+
+    #word-initial /pl, kl, fl/ -> /ʃ/
+    word.sub('^[pkf]l', 'ʃ', description='')
+
+    #nasalize vowels: 
+    # nasal is deleted unless another vowel follows
+    # word final -aN, -EM creates diphthong
+    word.sub('a[mnŋ]$', 'ɐ̃w̃', description='')
+    word.sub('[eɛ][mnŋ]$', 'ẽj̃', description='')
+    word.sub('a[mnŋ](?!ˈ*[aeɛioɔu])', 'ɐ̃', description='')
+    word.sub('[eɛ][mnŋ](?!ˈ*[aeɛioɔu])', 'ẽ', description='')
+    word.sub('[oɔ][mnŋ](?!ˈ*[aeɛioɔu])', 'õ', description='')
+    word.sub('u[mnŋ](?!ˈ*[aeɛioɔu])', 'ũ', description='')
+    word.sub('a(?=[mnŋ])', 'ɐ̃', description='')
+    word.sub('[eɛ](?=[mnŋ])', 'ẽ', description='')
+    word.sub('[oɔ](?=[mnŋ])', 'õ', description='')
+    word.sub('u(?=[mnŋ])', 'ũ', description='')
+
+    #De-geminate any remaining geminate consonants
+    word.transform(degeminate, phones=['n'], description='De-geminate remaining geminate consonants')
+    #word = degeminate(word, phones=['n'])
+
+    #/rr, r/ -> /ʁ, ɾ/
+    word.sub('rr', 'ʁ', description='')
+    word.sub('^r', 'ʁ', description='')
+    word.sub('r', 'ɾ', description='')
+
+    #unstressed vowel reduction
+    word.sub('(?<!ˈ)a', 'ɐ', description='')
+    word.sub('(?<!ˈ)[eɛ]', 'ɨ', description='')
+    word.sub('(?<!ˈ)[oɔ]', 'u', description='')
+    #word.sub('[eɛ]$', 'ɨ', description='')
+    #word.sub('[oɔ]$', 'u', description='')
+    
+    return word
+
+
+
+def Latin2Catalan(word):
+    word = Latin2GalloRomance(word)
+    word.set_stage('Catalan')
+
+    #/ʦ/ -> /s/
+    word.sub('ʦ', 's', description='')
+
+    #word final /v/ -> /w/
+    word.sub('v$', 'w', description='')
+    
+    #/v/ -> /b/
+    word.sub('v', 'b', description='')
+
+    #lenition of post-vocalic, non-final voiced stops
+    word.sub('(?<=[aeɛioɔu])b(?=.)', 'β', description='')
+    word.sub('(?<=[aeɛioɔu])d(?=.)', 'ð', description='')
+    word.sub('(?<=[aeɛioɔu])ɡ(?=.)', 'ɣ', description='')
+    
+    #/nn/ -> /ɲ/
+    word.sub('nn', 'ɲ', description='')
+
+    #chain vowel shift:
+    #/e/ -> /ə/
+    #/ɛ/ -> /e/
+    #stressed /ə/ -> /ɛ/
+    #preserve /ɛ/ before certain consonants, /r, l/
+    word.sub('e', 'ə', description='')
+    word.sub('ɛ', 'e', description='')
+    word.sub('ˈə', 'ˈɛ', description='')
+    word.sub('e(?=[rl])', 'ɛ', description='')
+
+    #word initial /l/ -> /ʎ/
+    word.sub('^l', 'ʎ', description='')
+
+    #/js/ -> /ʃ/
+    word.sub('js', 'ʃ', description='')
+
+    #deletion of certain word-final consonants
+    word.sub('n$', '', description='')
+    word.sub('nt$', 'n', description='')
+    word.sub('mp$', 'm', description='')
+
+    #Final obstruent devoicing
+    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
+    #word = final_devoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
+
+    #word-final /v/ -> /w/
+    word.sub('v$', 'w', description='')
+
+    #/rr, r/ -> /r, ɾ/
+    word.sub('rr', 'r', description='')
+    word.sub('(?<=.)r', 'ɾ', description='')
+
+    #unstressed vowel reduction
+    word.sub('(?<!ˈ)[aeɛ]', 'ə', description='')
+    word.sub('(?<!ˈ)[oɔ]', 'u', description='')
+
+    #add schwa after word-final consonant cluster
+    word.sub('(?<=[^ˈaeɛəioɔu][^ˈaeɛəioɔu])$', 'ə', description='')
+
+    return word
+
+def Latin2Occitan(word):
+    word = Latin2GalloRomance(word)
+    word.set_stage('Occitan')
+
+    #/ʦ/ -> /s/
+    word.sub('ʦ', 's', description='')
+
+    #/kw, ɡw/ -> /k, ɡ/
+    word.sub('(?<=[kɡ])w', '', description='')
+
+    #word final /v/ -> /w/
+    word.sub('v$', 'w', description='')
+
+    #lenition of intervocalic voiced stops
+    word.sub('(?<=[aeɛioɔu])b(?=ˈ*[aeɛioɔu])', 'β', description='')
+    word.sub('(?<=[aeɛioɔu])d(?=ˈ*[aeɛioɔu])', 'ð', description='')
+    word.sub('(?<=[aeɛioɔu])ɡ(?=ˈ*[aeɛioɔu])', 'ɣ', description='')
+
+    #/jt/ -> /ʧ/
+    word.sub('jt', 'ʧ', description='')
+
+    #deletion of certain word-final consonants
+    word.sub('n$', '', description='')
+
+    #Final obstruent devoicing
+    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
+    #word = final_devoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
+
+    #/u/ -> /y/
+    word.sub('u', 'y', description='')
+
+    #word-final /a/ -> /ɔ/
+    word.sub('a$', 'ɔ', description='')
+
+    return word
+
+def Latin2OldFrench(word):
+    word = Latin2GalloRomance(word)
+
+    #EARLY OLD FRENCH
+    word.set_stage('Early Old French')
+
+    #/j/ -> /ʤ/ word initially, or medially when preceded by a consonant
+    word.multisub(
+        patterns=['^j', '(?<=[aeɛəioɔu][ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ])j'],
+        repls=['ʤ', 'ʤ'],
+        description='/j/ -> /ʤ/ word initially, or medially when preceded by a consonant'
+    )
+
+    #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
+    word.multisub(
+        patterns=['k(?=ˈ?a)', 'ɡ(?=ˈ?a)'],
+        repls=['ʧ', 'ʤ'],
+        description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
+    )
+
+    #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
+    word.sub('oj', 'uj')
+
+    #Palatalization spreading
+    #/jC/ -> /jCʲ/
+    word.sub('(?<=j[ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
+    #/Cʲ/ -> /jC/ or /Cj/ in certain contexts
+    word.multisub(
+        patterns=[
+            '(?<=[aeɛəioɔu])(?=[tkdɡθðszr]{1}ʲ)', #ejects /j/ onto end of preceding open syllable
+            '(?<=[aeɛəioɔu]ː)(?=[tkdɡθðszr]{1}ʲ)', #ejects /j/ onto end of preceding open syllable
+            '(?<=[aoɔu])(?=ʎ)', #/j/ ejected from /ʎ/ onto end of preceding open syllable with back(?) vowel
+            '(?<=[aoɔu]ː)(?=ʎ)', #/j/ ejected from /ʎ/ onto end of preceding open syllable with back(?) vowel
+            '(?<=[tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]([ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ]?[aeɛəioɔu]|$))', #ejects /j/ onto beginning of following open syllable with stressed front vowel
+            '(?<=[tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]ː)', #ejects /j/ onto beginning of following open syllable with stressed front vowel
+            '(?<=[ʧʤ])(?=ˈ[aeɛi]([ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ]?[aeɛəioɔu]|$))', #ejects /j/ onto beginning of following open syllable with stressed front vowel
+            '(?<=[ʧʤ])(?=ˈ[aeɛi]ː)'], #ejects /j/ onto beginning of following open syllable with stressed front vowel
+        repls=['j']*8,
+        description='Palatalization spreading: /Cʲ/ -> /jC, Cj, jCj/'
+    )
+
+    #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
+    word.multisub(
+        patterns=['ˈajrʲ', 'ajrʲ'], #'r(?=jˈ?arʲ)'],
+        repls=['jˈarʲ', 'jarʲ'],# 'ri'],
+        description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/'
+    )
+
+    #Word medial palatalized labials become affricates
+    #/pʲ, fʲ/ -> /ʧ/
+    #/bʲ, vʲ/ -> /ʤ/
+    #/mʲ/ -> /nʤ/
+    word.multisub(
+        patterns=['(?<=.)[pf]ʲ', '(?<=.)[bv]ʲ', '(?<=.)mʲ'],
+        repls=['ʧ', 'ʤ', 'nʤ'],
+        description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
+    )
+    
+    #except /vʲV/~/viV/ from Latin /viV/, which -> /vejV/: inVIAre, VIAticum, conVIAre, VIA > enVEIer, VEIage~VOIage, conVEIer~conVOIer, VEIe~VOIe >  enVOYer, VOYage, conVOYer, VOIe
+    word.sub('v(ʲ|ˈ?i)(?=ˈ?[aeɛəioɔujw])', 'vej', description='/vʲV/~/viV/ (< Latin /viV/) -> /vejV/')
+
+    #Palatalized labials: /Bʲ/ -> /Bj/
+    word.sub('(?<=[pfbvm])ʲ', 'j', description='Palatalized labials: /Bʲ/ -> /Bj/')
+
+    #Other patalized consonants lose palatalization
+    word.sub('ʲ', '', description='Loss of remaining palatalization')
+
+    #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
+    word.multisub(
+        patterns=[
+            'ˈeː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])',
+            'ˈoː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])',
+            'ˈaː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])'],
+            #'ˈeː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)', 
+            #'ˈoː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)',
+            #'ˈaː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)'],
+        repls=['ˈej', 'ˈow', 'ˈae̯'],
+        description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal'
+    )
+
+    #Shortening of vowels which has been lengthened in stressed open syllables
+    word.sub('ː', '', description='Loss of vowel length')
+
+    #Second lenition
+    #voiced stops and unvoiced fricatives become voiced fricatives (/ð/, /v/, /j/); unvoiced stops become voiced stops. /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
+    #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
+    # word.sub('(?<=[aeɛioɔu])b(?!$)', 'v', description='')
+    # word.sub('(?<=[aeɛioɔu])d(?!$)', 'ð', description='')
+    word.multisub(
+        patterns=['(?<=[aeɛioɔuy])ɣ(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ɣ(?![ˈaeɛioɔuy])'],
+        repls=['j', 'j'],
+        description='Second lenition: intervocalic /ɣ/ -> /j/ before unstressed vowels and post-vocalically'
+    )
+    #word.sub('(?<=[aeɛioɔu])ɣ(?![aeɛioɔuy])', 'j', description='Second lenition: intervocalic /ɣ/ deleted, other post-vocalic /ɣ/ -> /j/')
+    # word.sub('(?<=[aeɛioɔu])p(?!$)', 'b', description='')
+    # word.sub('(?<=[aeɛioɔu])t(?!$)', 'd', description='')
+    # word.sub('(?<=[aeɛioɔu])k(?!$)', 'ɡ', description='')
+    #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
+    # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
+    # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
+    # word.sub('(?<=[aeɛioɔu])s(?!$)', 'z', description='')
+    # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
+
+    #Final obstruent devoicing
+    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
+
+    #Loss of unstressed post-tonic /o/ (usually from Latin accusative plural /osː/) (unsure of timing/placement)
+    word.sub(r'(ˈ.+)o', r'\1', description='Loss of unstressed post-tonic /o/')
+    #word.sub('(?<=ˈ.+)o', '', description='')
+
+    #/ɲs, ʎs/ -> /ɲts, ʎts/ #e.g. yeux
+    word.sub('(?<=[ɲʎ])s', 'ʦ', description='/t/ epenthesis between /ɲ, ʎ/ and /s/')
+
+    #/ɲ, ʎ/ de-palatalize to /jn, l/ when word-final (except if /j/ precedes) or before another consonant
+    word.multisub(
+        patterns=['ɲ(?=$|[ptkbdɡʦʧʤfθðsʃhvzʒrlʎjmnɲŋ])', 'ʎ(?=[ptkbdɡʦʧʤfθðsʃhvzʒrlʎjmnɲŋ])', '(?<!j)ʎ$'],
+        repls=['jn', 'l', 'l'], 
+        description='/ɲ, ʎ/ de-palatalize to /jn, l/ word-finally or before another consonant'
+    )
+
+    #/jej, woj/ -> /i, uj/
+    # word.multisub(
+    #     patterns=['jej', 'woj'],
+    #     repls=['i', 'uj'],
+    #     description='Triphthong simplification: /jej, woj/ -> /i, uj/'
+    # )
+
+    #Vowel nasalization (all rules not yet here)
+    word.multisub(
+        patterns=[
+            #/a(G), e(G), o(G)/ -> /ã(G), ẽ(G), õ(G)/ before any nasal
+            'a(?=[jw]?[mnɲŋ])',
+            'e(?=[jw]?[mnɲŋ])',
+            'ɛ(?=[mnɲŋ])',
+            'o(?=[jw]?[mnɲŋ])',
+            'ɔ(?=[mnɲŋ])',
+
+            #/i, u(G), y/ -> /ĩ, ũ(G), ỹ/
+            'i(?=[mnɲŋ])',
+            'u(?=[jw]?[mnɲŋ])',
+            'y(?=[jw]?[mnɲŋ])'],
+        repls=['ã', 'ẽ', 'ɛ̃', 'õ', 'ɔ̃', 'ĩ', 'ũ', 'ỹ'],
+        description='Vowel nasalization'
+    )
+
+    #Nasal vowel shifts in late closed syllables (Vulgar Latin: CVCV, Gallo-Romance: CVC)
+    word.multisub(
+        patterns=[
+            #/JãC/ -> /Jjɛ̃C/ (/JãCC/ does not change, late closed only)
+            '(?<=[ʧʤʃʒɲʎ])ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', #include j in palatals?
+            '(?<=[ʧʤʃʒɲʎ])ˈã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', #include j in palatals?
+
+            #/ã/ -> /ɛ̃/ in other late closed syllables
+            'ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))',
+
+            #/ẽ/ -> /ã/ in other late closed syllables
+            'ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))'],
+        repls=['jɛ̃', 'jˈɛ̃', 'ɛ̃', 'ã'],
+        description='Nasal vowel shifts in late closed syllables'
+    )
+
+    #De-geminate consonants
+    word.transform(degeminate, phones=['m', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+
+    #/a/ -> /ɑ/ before /s/
+    word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')
+
+    #/ae̯, Jae̯, ae̯N/ -> /ɛ, jɛ, aj/
+    word.multisub(
+        patterns=['(?<![ʧʤʃʒʎjɲ])ae̯(?=[mnɲŋ])', '(?<=[ʧʤʃʒʎjɲ])ae̯', 'ae̯'],
+        repls=['aj', 'jɛ', 'ɛ'],
+        description='/ae̯, Jae̯, ae̯N/ -> /ɛ, jɛ, aj/'
+    )
+
+    #Unstressed /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
+    word.sub('(?<!ˈ)a(?![̃wjrlʎ])', 'ə', description='Unstressed /a/ -> /ə/')
+
+
+    #OLD FRENCH, c. 1100
+    word.set_stage('Old French')
+
+    #Final /f, p, k/ deleted before /s, t/
+    word.sub('[fpk](?=[st]$)', '', description='Final /f, p, k/ deleted before /s, t/')
+
+    #/ij/ -> /ej/ (unsure)
+    word.sub('ij', 'ej', description='Lowering of /i/ to /e/ before /j/')
+
+    #Lenition of /θ, ð, ɣ/ -> /j/ before /r/ (unsure but seems to work, e.g. père)
+    word.sub('[θðɣ](?=r)', 'j', description='Lenition of /θ, ð, ɣ/ -> /j/ before /r/')
+
+    #Loss of dental fricatives /θ, ð/ 
+    word.multisub(
+        patterns=[
+            'a(?=[θð][aeɛioɔuy])',  #where this results in /aV/, /a/ -> /ə/ (unless the following vowel is itself /ə/)
+            'jˈ?e(?=[θð][aeɛəioɔuy])', #/jeV/ resulting from deleted dental -> /ejV/ (unsure but seems to work, e.g. soie)
+            '[θð]'], #deleted elsewhere
+        repls=['ə', 'ej', ''],
+        description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
+    )
+
+    #Loss of velar fricative /ɣ/
+    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/') #deleted elsewhere
+
+    #Resulting hiatus of double vowels simplified
+    word.sub(r'([aeɛioɔuy])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
+
+    #Insertion of /v/ to break hiatus when V1 is rounded (before other vowels too?)
+    word.sub(r'([oɔuy])(ˈ?[eɛ])', r'\1v\2', description='Insertion of /v/ to break hiatus when first vowel is rounded')
+
+    #Vowel changes before /r/ (unsure)
+    word.multisub(
+        patterns=['er', 'ɛjr', 'ar'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'jɛr', 'e'],
+        description='Vowel changes before /r/: /er, ɛjr, ar/ -> /ejr, jɛr, e/'
+    )
+
+    #/ej, ow, wo/ -> /oj, ew, we/
+    word.multisub(
+        patterns=[
+            'ej', 
+            'ow(?=[mbpvf])', #except before labial consonants
+            '(?<=w)o', 
+            '(?<=wˈ)o'],
+        repls=['oj', 'ew', 'e', 'e'],
+        description='Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/'
+    )
+
+    #Unstressed word-final /a/ -> /ə/
+    word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
+    
+    #Stressed /a/ -> /e/ in open syllables
+    word.sub('ˈa(?=($|ˈ?[aeɛəioɔuy]))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables')
+    
+    #Loss of /s/ before another consonant, lengthens vowel
+    word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')
+
+    #/u/ -> /y/
+    word.sub('u', 'y')
+
+    #Word final /rm, rn/ -> /r/
+    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
+
+    #Loss of distinctive stress
+    word.sub('ˈ', '', description='Loss of distinctive stress')
+
+    #LATE OLD FRENCH, c. 1250–1300
+    word.set_stage('Late Old French')
+
+    #/o, ɔ/ -> /u/ (not when nasal or in a diphthong)
+    word.sub('[oɔ](?!̃?[wj])', 'u', description='/o, ɔ/ -> /u/')
+
+    #/ew, we/ -> /œ/ (blocked if vowel is nasal)
+    word.multisub(
+        patterns=['ew', 'we(?!̃)'],
+        repls=['œ']*2,
+        description='/ew, we/ -> /œ/'
+    )
+
+    #/kw, ɡw/ -> /k, ɡ/
+    word.sub('(?<=[kɡ])w', '', description='/kw, ɡw/ -> /k, ɡ/')
+
+    #Rising diphthongs emerge
+    word.multisub(
+        patterns=['yj', 'uj', 'ỹj', 'ũj'],
+        repls=['ɥi', 'wi', 'ɥĩ', 'wĩ'],
+        description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/'
+    )
+
+    #/aj/ -> /ɛ/
+    #palatal + /aj/ -> /i/
+    # print(word.form)
+    # word.multisub(
+    #     patterns=['(?<=[ʃʒj])aj', 'aj'],
+    #     repls=['i' 'ɛ'],
+    #     description='/aj, Jaj/ -> /ɛ, i/'
+    # ) #multisub not working here for some reason
+    word.sub('(?<=[ʃʒj])aj', 'i', description='/Jaj/ -> /i/')
+    word.sub('aj', 'ɛ', description='/aj/ -> /ɛ/')
+
+    #/el/ -> /ɛw/ (but not /jel/)
+    word.sub('(?<!j)el', 'ɛw', description='/el/ -> /ɛw/')
+    #/e/ -> /ɛ/ in other closed syllables
+    word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
+
+    #/wɛ̃/ -> /ɔ̃/
+    word.sub('wɛ̃', 'ɔ̃')
+
+    #/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/ (unsure about /ɔ̃j/)
+    word.multisub(
+        patterns=['oj', 'õj', 'ɔj', 'ɔ̃j'],
+        repls=['wɛ', 'wɛ̃', 'wɛ', 'wɛ̃'],
+        description='/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/'
+    )
+
+    #/ɛ, e/ -> /ɛj, ej/ before /ʎ/
+    #needed for folia < feuille and oculus < œil to work
+    word.sub('(?<=[eɛ])ʎ', 'jʎ', description='/ɛ, e/ -> /ɛj, ej/ before /ʎ/')
+
+    #/wɛ/ -> /œ/ in open syllables, unless /j/ follows
+    #/wɛj/ -> /œj/ in closed syllables (unsure)
+    #word.sub('wˈ?ɛj(?=($|[ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][aeɛəioɔuy]))', 'œj', description='')
+    word.sub('wˈ?ɛj(?![aeɛəioɔuy])', 'œj', description='/wɛj/ -> /œj/ in closed syllables')
+    word.sub('wˈ?ɛ(?=($|[ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][aeɛəioɔuy]))', 'œ', description='/wɛ/ -> /œ/ in open syllables')
+
+    #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
+    word.multisub(
+        patterns=['(?<![jw])ɛl(?=[ptkbdɡfvszʃʒnmŋ])', '(?<![jw])ɛl$'],
+        repls=['ɛal']*2,
+        description='/ɛl/ -> /ɛal/ in closed syllables'
+    )
+    
+    #/wɛl/ -> /wɛw/ in closed syllables, then /wɛw/ dissimilates to /jɛw/
+    word.sub('(?<=[wj])ɛl(?=$|[ptkbdɡfvszʃʒnmŋ]{2,}|[ʦʧʤ])', 'ɛw', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
+    word.sub('wɛw', 'jɛw', description='Dissimilation: /wɛw/ --> /jɛw/')
+
+    #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
+    word.multisub(
+        patterns=[
+            'al$',
+            'al(?=[ptkbdɡfvszʃʒnmŋ][aeɛəioɔuy])',
+            'al(?=[nmŋ])',
+            'ɛl$',
+            '(?<=[ɔo])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])',
+            '(?<=[iuy])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])'],
+        repls=['aw', 'aw', 'aw', 'ɛw', 'w', 'w'],
+        description='/l/ -> /w/ in certain closed syllables'
+    )
+    word.sub('(?<=[iuy])w(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])', '', description='/w/ deleted after high vowels')
+
+    #/ʦ, ʧ, ʤ/ -> /s, ʃ, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʧ', 'ʤ'],
+        repls=['s', 'ʃ', 'ʒ'],
+        description='Despirantization: /ʦ, ʧ, ʤ/ -> /s, ʃ, ʒ/'
+    )
+
+    #syllable final consonant loss: how to represent? example?
+
+    #Simplification of hiatus and double vowels (except when second vowel is schwa, that is deleted later)
+    word.multisub(
+        patterns=['ɛa(?!w)', r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])'],
+        repls=['ɛja', r'\2ː'],
+        description='Resolution of hiatus and double vowels'
+    )
+    #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 -> V2ː') #V1V2 -> V2ː
+
+    return word
+
+def Latin2MiddleFrench(word, metropolitan=True):
+    word = Latin2OldFrench(word)
+
+    #MIDDLE FRENCH, c. 1500
+    word.set_stage('Middle French')
+
+    #/aw, ɛaw/ -> /o/
+    word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
+
+    #/ej/ -> /ɛ/ (not in Québec)
+    if metropolitan:
+        word.sub('ej', 'ɛ', description='Metropolitan: /ej/ -> /ɛ/')
+
+    #Denasalization of nasal vowels in open syllables
+    word.sub('̃(?=[mnɲŋ]ˈ?[aeɛəioɔuy])', '', description='Denasalization of nasal vowels in open syllables')
+
+    #Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/')
+
+    #/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables
+    word.sub('[eɛ]̃(?=[ptkbdɡfvszʃʒnmŋlʎrjw])', 'ɑ̃', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
+
+    #/uN/ -> /ɔN/
+    word.sub('u(?=[nmɲŋ])', 'ɔ', description='/uN/ -> /ɔN/')
+    
+    #apical /s/ <s> and dental/alveolar /s/ <c> merged
+
+    return word
+
+def Latin2ModernFrench(word, metropolitan=True):
+    word = Latin2MiddleFrench(word, metropolitan=metropolitan)
+
+    #EARLY MODERN FRENCH, c. 1700
+    word.set_stage('Early Modern French')
+
+    #reintroduced Germanic /h/ elided
+    word.sub('h', '', description='Elision of reintroduced Germanic /h/')
+
+    #/wɛ/ -> /wa/ (not nasalized)
+    word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ -> /wa/')
+
+    #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
+    word.sub('[ptsʃ]$', '', description='Deletion of most final consonants')
+
+    #final /r/ deleted only in certain contexts
+    word.sub('(?<=e)r$', '', description='Deletion of final /r/ after /e/')
+
+    #/ɛw/ -> /ø/ in late closed syllables 
+    word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')
+
+    #Loss of long vowels except /ɛː/
+    word.sub('(?<!ɛ)ː', '', description='Loss of long vowels except /ɛː/')
+
+    #/ʎ/ -> /l/ except after /i, j/ (unsure)
+    word.sub('(?<![ij])ʎ', 'l', description='Depalatalization: /ʎ/ -> /l/ except after /i, j/')
+
+    #/ɛw/ -> /o/
+    word.sub('ɛw', 'o', description='/ɛw/ -> /o/')
+
+    #MODERN FRENCH, c. 2000
+    word.set_stage('Modern French')
+
+    #/r/ -> /ʁ/
+    word.sub('r', 'ʁ')
+
+    #/(j)ʎ/ -> /j/
+    word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
+    
+    #Elision of final /ə/ except where a 3-consonant cluster at the end of the word would be produced
+    word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ])ə$', '', description='Elision of final /ə/ except after illicit consonant clusters')
+
+    #Collapse of hiatus: /əV/ -> /V/, /Və/ -> /V/
+    word.multisub(
+        patterns=['ə(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ə'],
+        repls=['']*2,
+        description='Collapse of hiatus: /əV/ -> /V/, /Və/ -> /V/'
+    )
+
+    #Nasal vowel lowering
+    word.multisub(
+        patterns=['ỹ', '[ie]̃', '[uo]̃'],
+        repls=['œ̃', 'ɛ̃', 'ɔ̃'],
+        description='Nasal vowel lowering: /ỹ, ĩ~ẽ, ũ~õ/ -> /œ̃, ɛ̃, ɔ̃/'
+    )
+
+    #Metropolitan French: not in Belgium, Switzerland, Quebec
+    if metropolitan:
+        #/ɛː/ -> /ɛ/
+        word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
+
+    #Raise vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+    word.multisub(
+        patterns=[
+            'ɛ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))', 
+            'ɔ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))', 
+            'œ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))'],
+        repls=['e', 'e', 'ø'],
+        description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/'
+    )
+
+    #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
+    word.multisub(
+        patterns=[
+            'e(?!($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))',
+            'ø(?!($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))'],
+        repls=['ɛ', 'œ'],
+        description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/'
+    )
+
+    #Vowel changes before syllable-final /ʁ/ (unsure)
+    word.sub('o(?=(ʁ$|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][ptkbdɡfsʃvzʒʁlʎjwmnɲŋ]))', 'ɔ', description='Vowel changes before syllable-final /ʁ/')
+    
+    if metropolitan:
+        word.set_stage('Modern Metropolitan French')
+        #/œ̃/ -> /ɛ̃/
+        word.sub('œ̃', 'ɛ̃', description='Metropolitan merger of /œ̃/ with /ɛ̃/')
+
+        #/ɑ/ -> /a/ (not /ɑ̃/)
+        word.sub('ɑ(?!̃)', 'a', description='Metropolitan merger of /ɑ/ with /a/')
+
+        #/ã/ -> /ɑ̃/
+        word.sub('ã', 'ɑ̃', description='Metropolitan backing: /ã/ --> /ɑ̃/')
+
+        #/ə/ -> /ø/
+        #word.sub('ə', 'ø', description='')
+
+        #Word final /ɔ/ -> /o/
+        word.sub('ɔ$', 'o', description='Metropolitan merger of word final /ɔ/ with /o/')
+
+    return word
+
+def Latin2Italian(word):
+    word = Latin2ItaloWesternRomance(word)
+    word.set_stage('Italian')
+
+    #/ŋ[kɡ]/ lengthens preceding vowel
+    word.multisub(
+        patterns=['(?<=[aeɛiɪoɔuʊ])(?=ŋ[kɡ])', 'ɪː', 'ʊː', 'ɛː', 'ɔː'],
+        repls=['ː', 'iː', 'uː', 'eː', 'oː'],
+        description='/ŋk, ŋɡ/ lengthens preceding vowel'
+    )
+    
+    #/ɪ, ʊ/ -> /e, o/
+    #/ɪ/ -> /i/ in posttonic, non-final syllables
+    word.multisub(
+        patterns=[r'(ˈ.+)ɪ(?=.*[aeɛiɪoɔuʊ])', 'ɪ', 'ʊ'],
+        repls=[r'\1i', 'e', 'o'],
+        description='Vowel shift: /ɪ, ʊ/ -> /e~i, o/'
+    )
+
+    #Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+
+    #Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/
+    word.multisub(
+        patterns=['kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
+        repls=['ʧ', 'ʤ', 'ʦ', 'ʣ'],
+        description='Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/'
+    )
+
+    #Consonant clusters become geminates
+    word.multisub(
+        patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn'],
+        repls=['tt', 'ʧʧ', 'ʃʃ', 'ss', 'nn', 'ɲɲ'],
+        description='Consonant clusters become geminates'
+    )
+
+    #/kʎ, pʎ, fʎ/ -> /(k)kj, (p)pj, (f)fj/ (geminated when not word initial)
+    word.multisub(
+        patterns=[r'^([pkf])ʎ', r'([pkf])ʎ'], 
+        repls=[r'\1j', r'\1\1j'],
+        description='/kʎ, pʎ, fʎ/ -> /(k)kj, (p)pj, (f)fj/'
+    )
+
+    #Word medial palatalized labials become affricates (rules modified from French)
+    #/vʲ/ -> /ʤ/
+    # alternatively for pioggia: *pʎowja > pʎoja > pʎoʤa > pjoʤa > pjoʤʤa
+    # word.multisub(
+    #     patterns=['(?<=[aeɛioɔu])[v]ʲ'],
+    #     repls=['ʤ'],
+    #     description='Word medial palatalized labials become affricates: /vʲ/ -> /ʤ/'
+    # )
+
+    #Depalatalization: /Cʲ/ -> /Cj, C/
+    word.multisub(
+        patterns=['lʲ', 'ʲ'],
+        repls=['l', 'j'],
+        description='Depalatalization: /Cʲ/ -> /Cj, C/'
+    )
+
+    #Cluster simplification: /rj/ -> /j/
+    word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
+    
+    #Word-initial /j/ -> /ʤ/
+    word.sub('^j', 'ʤ', description='Word-initial /j/ -> /ʤ/')
+
+    #Stressed /ɔ/ -> /wɔ/ in open syllables
+    word.sub('ˈɔ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'wˈɔ', description='Stressed /ɔ/ -> /wɔ/ in open syllables')
+
+    #/aw/ -> /ɔ/
+    word.sub('aw', 'ɔ')
+
+    #Italian Lenition 
+    def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
+        original = form[:]
+        #Iterate through word and count syllables and record indices of vowels and stress
+        vowels_i = []
+        stressed_i = []
+        for i in range(len(form)):
+            ch = form[i]
+            if ch in ['a', 'e', 'ɛ', 'i', 'o', 'ɔ', 'u', 'ˌ']:
+                if ch == 'ˌ':
+                    vowels_i.append(i-1)
+                else:
+                    vowels_i.append(i)
+            if ch == "ˈ":
+                stressed_i.append(i+1)
+        assert len(stressed_i) == 1
+        stressed_i = stressed_i[0]
+
+        for target, reflex in lenition_dict.items(): 
+                #Lenited: straDa, paDre, maDre, laDro, spiGa, lattuGa, paDella, draGone, caVallo, maGro, feGato, laGo
+                #Not lenited: pieTra, veTro, praTo, kaPra, saCro, caPo, laTo, seTa, viTa, siCuro, saPuto, caPello, poTere
+                  
+            #Paroxytones: lenition in VCV (VCrV?) contexts if any of the following hold
+            # if followed by unstressed /a/ [strada, spiga, lattuga vs. pietRa, vetRo, kapRa, sacRo, capO]
+            # if before stressed syllable [dragone, padella, cavallo]
+            if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
+                form = re.sub(f'(?<=[aeɛioɔu]){target}(?=[aˈ])', reflex, form)
+                
+                # if preceded by stressed /a/ #unsure but not sure how else to explain madre, padre, magro vs. vetro, pietra? but sACro?
+                # maybe if preceded by stressed /a/ and not followed by /o/?
+                #form = re.sub(f'(?<=ˈa){target}(?![ptkbdɡ]?r?o)', reflex, form)
+                #form = re.sub(f'(?<=ˈa){target}(?=r[eɛ])', reflex, form)
+            
+            #Proparoxytones: lenition in VCV contexts if following stressed vowel
+            #e.g. fegato
+            elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
+                form = re.sub(f'(?<=ˈ[aeɛioɔu]){target}(?=r?[aeɛioɔu])', reflex, form)
+
+            else:
+                print('Not yet implemented: word neither a paroxytone nor a proparoxytone')
+                raise NotImplementedError
+
+        return form
+
+
+    word.transform(ItalianLenition, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}, description='Italian sporadic VCV lenition')
+
+    #Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
+
+    #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
+    word.multisub(
+        patterns=[
+            '(?<=[aeɛioɔu])ʎ(?=ˈ?[aeɛioɔu])', 
+            '(?<=[aeɛioɔu])ɲ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʃ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʦ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʣ(?=ˈ?[aeɛioɔu])'],
+        repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
+        description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
+    )
+
+    return word
+
+def Latin2Romanian(word):
+    word = Latin2EasternRomance(word)
+    word.set_stage('Romanian')
+
+    #velar palatalization
+    #/kE, kI/ -> /ʧE, ʧI/
+    #/ɡE, ɡI/ -> /ʤE, ʤI/
+    word.sub('k(?=ˈ*[eɛi])', 'ʧ', description='')
+    word.sub('ɡ(?=ˈ*[eɛi])', 'ʤ', description='')
+
+    #intervocalic /l/ -> /r/
+    word.sub('(?<=[aeɛiou])l(?=ˈ*[aeɛioɔu])', 'r', description='')
+
+    #/ʎ/ -> /j/
+    word.sub('ʎ', 'j', description='')
+
+    #final /o, u/ -> ∅
+    word.sub('[ou]$', '', description='')
+
+    #/ɛ/ -> /je/
+    word.sub('ˈɛ', 'jˈe', description='')
+
+    #/i/ -> /ɨ/ before nasals
+    #word.sub('i(?=[mnŋ])', 'ɨ', description='')
+
+    #/v/ -> /w/ after vowels
+    word.sub('(?<=[aeəiɨou])v', 'w', description='')
+
+    return word
+
+def Latin2Sardinian(word):
+    word = Latin2Romance(word)
+    word.set_stage('Sardinian')
+
+    #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
+    word.sub('ɛ', 'e', description='')
+    word.sub('ɪ', 'i', description='')
+    word.sub('ɔ', 'o', description='')
+    word.sub('ʊ', 'u', description='')
+
+    #/v/ -> /b/
+    word.sub('v', 'b', description='')
+
+    #/kʷ/ -> /b/
+    word.sub('kʷ', 'b', description='')
+
+    #/ʎ/ -> /ɭɭ/
+    word.sub('ʎ', 'ɭɭ', description='')
+
+    #Simplification of consonant clusters
+    word.sub('ɡn', 'nn', description='')
+    word.sub('kt', 'tt', description='')
+    word.sub('kt', 'tt', description='')
+
+    #De-gemination of consonants except /n/ and /ɭ/
+    word.sub('tt', 't', description='')
+
+    return word
+
+
+
+if __name__ == "__main__":
+    test_data = load_reconstruction_file('RomanceReconstruction.csv', 'LATIN', sep=',')
+
+    for lang, func in zip(
+        [
+            #'FRENCH',
+            #'OCCITAN',
+            #'CATALAN',
+            #'SPANISH',
+            #'PORTUGUESE',
+            'ITALIAN',
+            #'ROMANIAN',
+            #'SARDINIAN'
+            ], 
+            [
+                #Latin2ModernFrench,
+                #Latin2Occitan,
+                #Latin2Catalan,
+                #Latin2Spanish,
+                #Latin2Portuguese,
+                Latin2Italian,
+                #Latin2Romanian,
+                #Latin2Sardinian,
+                ]):
+        test_forms([lang], func, test_data, print_correct=True)
+        print('\n')

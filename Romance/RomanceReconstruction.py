@@ -542,8 +542,11 @@ def Latin2Spanish(word):
     word.sub('f(?![wjrl])', '', description='')
 
     #/rr, r/ -> /r, ɾ/
-    word.sub('rr', 'r', description='')
-    word.sub('(?<=.)r', 'ɾ', description='')
+    word.multisub(
+        patterns=['rr', 'r', 'R'],
+        repls=['R', 'ɾ', 'r'],
+        description='/rr, r/ -> /r, ɾ/'
+    )
 
     #Word-initial and post-nasal /ʝ/ -> /ɟ͡ʝ/
     word.multisub(
@@ -1214,6 +1217,67 @@ def Latin2Italian(word):
         description='Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/'
     )
 
+    #Vowel lowering before velars (unsure)
+    word.multisub(
+        patterns=['i(?=[k])', 'u(?=[k])'], #ɡ
+        repls=['e', 'ɔ'],
+        description='Vowel lowering before /k/'
+    )
+
+    #Italian Lenition 
+    def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
+        original = form[:]
+        #Iterate through word and count syllables and record indices of vowels and stress
+        vowels_i = []
+        stressed_i = []
+        for i in range(len(form)):
+            ch = form[i]
+            if ch in ['a', 'e', 'ɛ', 'i', 'o', 'ɔ', 'u', 'ˌ']:
+                if ch == 'ˌ':
+                    vowels_i.append(i-1)
+                else:
+                    vowels_i.append(i)
+            if ch == "ˈ":
+                stressed_i.append(i+1)
+        assert len(stressed_i) == 1
+        stressed_i = stressed_i[0]
+
+        for target, reflex in lenition_dict.items(): 
+            # Lenition:
+            # - between stressed and unstressed /a/: /p, t, k, b/ -> /b, d, ɡ, v/
+            form = re.sub(f'(?<!ˈ)a{target}(?=ˈa)', f'a{reflex}', form)
+            form = re.sub(f'(?<=ˈ)a{target}(?=a)', f'a{reflex}', form)
+            
+        #- after unstressed /a/, before stressed /o/
+        #    /k/
+        form = re.sub('(?<!ˈ)akˈo', 'aɡˈo', form)
+
+        #- after unstressed/a/, before stressed /e/
+        #    /t/
+        form = re.sub('(?<!ˈ)atˈe', 'adˈe', form)
+
+        #- after stressed /a/, followed by /r/
+        #   /t/
+        form = re.sub('(?<=ˈ)atr', 'adr', form)
+
+        #- after stressed /i, e, u/, followed by unstressed /a/
+        form = re.sub(r'ˈ([iue])ka', r'ˈ\1ɡa', form)
+
+        #- after stressed vowel (/e/, others?), followed by /r/: /ɡ/ -> /j/
+        form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form) 
+
+        #Paroxytone rules only
+        if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
+            form = re.sub('ˈako', 'ˈaɡo', form)
+
+        #Proparoxytones rules only
+        # elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
+
+
+        return form
+
+    word.transform(ItalianLenition, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}, description='Italian sporadic VC(r)V lenition')
+
     #Consonant clusters become geminates
     word.multisub(
         patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn'],
@@ -1237,71 +1301,36 @@ def Latin2Italian(word):
     #     description='Word medial palatalized labials become affricates: /vʲ/ -> /ʤ/'
     # )
 
+    #/eji, ej/ -> /i, e/
+    word.multisub(
+        patterns=['eji', 'ej', 'ije', 'ijˈe', 'iji'],
+        repls=['i', 'e', 'e', 'ˈe', 'e'],
+        description='Monophthongization: /eji, ej, ije, iji/ -> /i, e, e, e/'
+    )
+
+    #Word-initial /j/ -> /ʤ, ʣ/
+    word.sub('^j', 'ʤ', description='Word-initial /j/ -> /ʤ/')
+    word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʣ', description='Intervocalic /j/ -> /ʣ/')
+
+
     #Depalatalization: /Cʲ/ -> /Cj, C/
     word.multisub(
-        patterns=['lʲ', 'ʲ'],
+        patterns=['lʲ', 'r?ʲ'],#'(?<!r)ʲ'
         repls=['l', 'j'],
         description='Depalatalization: /Cʲ/ -> /Cj, C/'
     )
 
     #Cluster simplification: /rj/ -> /j/
-    word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
+    #word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
     
-    #Word-initial /j/ -> /ʤ/
-    word.sub('^j', 'ʤ', description='Word-initial /j/ -> /ʤ/')
 
-    #Stressed /ɔ/ -> /wɔ/ in open syllables
-    word.sub('ˈɔ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'wˈɔ', description='Stressed /ɔ/ -> /wɔ/ in open syllables')
+
+    #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
+    word.sub('(?<![ʧʤ])ˈɔ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'wˈɔ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
+    word.sub('(?<![ʧʤ])ˈɛ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'jˈɛ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
 
     #/aw/ -> /ɔ/
     word.sub('aw', 'ɔ')
-
-    #Italian Lenition 
-    def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
-        original = form[:]
-        #Iterate through word and count syllables and record indices of vowels and stress
-        vowels_i = []
-        stressed_i = []
-        for i in range(len(form)):
-            ch = form[i]
-            if ch in ['a', 'e', 'ɛ', 'i', 'o', 'ɔ', 'u', 'ˌ']:
-                if ch == 'ˌ':
-                    vowels_i.append(i-1)
-                else:
-                    vowels_i.append(i)
-            if ch == "ˈ":
-                stressed_i.append(i+1)
-        assert len(stressed_i) == 1
-        stressed_i = stressed_i[0]
-
-        for target, reflex in lenition_dict.items(): 
-                #Lenited: straDa, paDre, maDre, laDro, spiGa, lattuGa, paDella, draGone, caVallo, maGro, feGato, laGo
-                #Not lenited: pieTra, veTro, praTo, kaPra, saCro, caPo, laTo, seTa, viTa, siCuro, saPuto, caPello, poTere
-                  
-            #Paroxytones: lenition in VCV (VCrV?) contexts if any of the following hold
-            # if followed by unstressed /a/ [strada, spiga, lattuga vs. pietRa, vetRo, kapRa, sacRo, capO]
-            # if before stressed syllable [dragone, padella, cavallo]
-            if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
-                form = re.sub(f'(?<=[aeɛioɔu]){target}(?=[aˈ])', reflex, form)
-                
-                # if preceded by stressed /a/ #unsure but not sure how else to explain madre, padre, magro vs. vetro, pietra? but sACro?
-                # maybe if preceded by stressed /a/ and not followed by /o/?
-                #form = re.sub(f'(?<=ˈa){target}(?![ptkbdɡ]?r?o)', reflex, form)
-                #form = re.sub(f'(?<=ˈa){target}(?=r[eɛ])', reflex, form)
-            
-            #Proparoxytones: lenition in VCV contexts if following stressed vowel
-            #e.g. fegato
-            elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
-                form = re.sub(f'(?<=ˈ[aeɛioɔu]){target}(?=r?[aeɛioɔu])', reflex, form)
-
-            else:
-                print('Not yet implemented: word neither a paroxytone nor a proparoxytone')
-                raise NotImplementedError
-
-        return form
-
-
-    word.transform(ItalianLenition, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}, description='Italian sporadic VCV lenition')
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(
@@ -1390,24 +1419,24 @@ if __name__ == "__main__":
 
     for lang, func in zip(
         [
-            #'FRENCH',
-            #'OCCITAN',
-            #'CATALAN',
-            #'SPANISH',
-            #'PORTUGUESE',
-            'ITALIAN',
-            #'ROMANIAN',
-            #'SARDINIAN'
+            # 'FRENCH',
+            # 'OCCITAN',
+            # 'CATALAN',
+            'SPANISH',
+            # 'PORTUGUESE',
+            # 'ITALIAN',
+            # 'ROMANIAN',
+            # 'SARDINIAN'
             ], 
             [
-                #Latin2ModernFrench,
-                #Latin2Occitan,
-                #Latin2Catalan,
-                #Latin2Spanish,
-                #Latin2Portuguese,
-                Latin2Italian,
-                #Latin2Romanian,
-                #Latin2Sardinian,
+                # Latin2ModernFrench,
+                # Latin2Occitan,
+                # Latin2Catalan,
+                Latin2Spanish,
+                # Latin2Portuguese,
+                # Latin2Italian,
+                # Latin2Romanian,
+                # Latin2Sardinian,
                 ]):
-        test_forms([lang], func, test_data, print_correct=True)
+        test_forms([lang], func, test_data, print_correct=False)
         print('\n')

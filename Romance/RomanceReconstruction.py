@@ -143,12 +143,14 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
                     changes.append(reflex.n_changes) #needs to be adjusted since some changes are combined, see trace_changes
                 else:
                     incorrect.append((concept, etymon, reflex, refs))
-        accuracy = (len(correct) / (len(correct)+len(incorrect)))*100
+        n_correct = len(correct)
+        total = n_correct + len(incorrect)
+        accuracy = (n_correct / total)*100
         try:
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
-        print(f'{lang}: {round(accuracy, 1)}% (average {round(avg_changes, 1)} changes)')
+        print(f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)')
         if print_incorrect:
             for concept, etymon, reflex, refs in incorrect:
                 hyp = reflex.form
@@ -183,14 +185,14 @@ def final_devoicing(word, phones):
 def Latin2Romance(word):
     word = Word(word)
     word.set_stage('Vulgar Latin/Proto-Romance')
-
+    
     #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
     word.multisub(
         patterns = ['ae̯', 'oe̯'],
         repls=['ɛː', 'eː'],
         description='Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/'
     )
-    
+
     #/w/ -> /β/ -> /v/
     word.sub('w', 'β')
 
@@ -212,14 +214,15 @@ def Latin2Romance(word):
     #/ɫ/ -> /l/
     word.sub('ɫ', 'l')
 
+    #/uɔ/ -> /ɔ/ (unsure of timing)
+    word.sub('uɔ', 'ɔ')
+
     #/ɪV, iV, eV/ -> /jV/ -> /ʲV/
     word.multisub(
         patterns=['(?<=^)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', '(?<=ʲ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])'],
         repls=['j', 'j'],
         description='Diphthongization of /ɪ, i, e/ + V'
     )
-    #word.sub('(?<=^)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Word initial /i, ɪ, e/ + V -> /jV/')
-    #word.sub('(?<=ʲ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Cʲ + /i, ɪ, e/ + V -> CʲjV')
     word.sub('(?<![ˈʎɲ])[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'ʲ', description='Palatalization: C + /i, ɪ, e/ + V -> CʲV')
     word.sub('lʲj', 'ʎʎ', description='Palatal cluster simplification')
 
@@ -229,8 +232,11 @@ def Latin2Romance(word):
     #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
     word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
 
+    #Final /-er/ > /-re/, /-or/ > /-ro/
+    word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
+
     #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
-    word.sub('(?<=[ptkɡ])ʊ(?=[lr])', '', description='/ʊ/ deleted between /k, ɡ, t/ and /l, r/')
+    word.sub('(?<=[ptkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/')
  
     #/tl/ -> /kl/
     word.sub('tl', 'kl', description='/tl/ -> /kl/')
@@ -254,9 +260,9 @@ def Latin2ItaloWesternRomance(word):
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
     word.multisub(
-        patterns=['sk(?=ˈ*[eɛiɪ])', 'k(?=ˈ*[eɛiɪ])', 'ɡ(?=ˈ*[eɛiɪ])'],
-        repls=['ʃ', 'kʲ', 'ɡʲ'],
-        description='Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/'
+        patterns=['k(?=ˈ*[eɛiɪ])', 'ɡ(?=ˈ*[eɛiɪ])'], #'sk(?=ˈ*[eɛiɪ])', 
+        repls=['kʲ', 'ɡʲ'], #'ʃ', 
+        description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
 
     #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -264,11 +270,11 @@ def Latin2ItaloWesternRomance(word):
 
     #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels
     #/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
-    word.sub('(?<=[kɡ])ʷ(?=[aoɔuʊ])', 'w', description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels')
+    word.sub('(?<=[kɡ])ʷ(?=ˈ?[aoɔuʊ])', 'w', description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels')
     word.sub('(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels')
 
     #Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/
-    word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
+    word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl]ˈ?[aeɛiɪoɔuʊ])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
 
     #/s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
@@ -287,40 +293,53 @@ def Latin2WesternRomance(word):
         description='Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/'
     )
 
+    #Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/
+    def IntervocalicStopVoicing(form):
+        for voiceless, voiced in zip(['p', 't', 'k'], ['b', 'd', 'ɡ']):
+            form = re.sub(f'(?<=[aeɛioɔu]){voiceless}(?=[rl]?ˈ?[aeɛioɔuwj])', voiced, form)
+        return form
+    word.transform(IntervocalicStopVoicing, description='Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/')
+
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     word.multisub(
-        patterns=[r'([aeɛioɔu][ptkbdɡfvszmnɲʎlrjwʲʷ]*)([eɛioɔu])(.*[aeɛioɔu])', r'([aeɛioɔu][ptkbdɡfvszmnɲʎlrjwʲʷ]*)(a)(?=[aeɛioɔuptkbdɡfvszmnɲʎlrjwʲʷ]ˈ)'],
+        patterns=[
+            r'([aeɛioɔu][mnŋ]?[ptkbdɡfvszmnɲʎlrjw][ʲʷ]?)([eɛioɔu])(.*[aeɛioɔu])', 
+            r'([aeɛioɔu][ptkbdɡfvszmnɲʎlrjw][ʲʷ]?)(a)(?=[aeɛioɔuptkbdɡfvszmnɲʎlrjwʲʷ]ˈ)'],
             #'(?<=[aeɛioɔu])[eɛioɔu](?=.*ˈ[aeɛioɔu])', '(?<=[aeɛioɔu][ptkbdɡfθsʃvðzʒmnŋrlʎjw])[eɛioɔu](?=.*ˈ[aeɛioɔu])'],
         repls=[r'\1\3', r'\1'],
         description='Loss of intertonic (unstressed, word medial) vowels except pretonic /a/'
     )
 
+    #Subsequent cluster simplification
+    word.multisub(
+        patterns=['d(?=[bptk])', '(?<=[bptk])d'],#['dkʲ', 'bd'],
+        repls=['j', 'j'],
+        description='Cluster simplfication following intertonic vowel loss'
+    )
+
     #/kl/ -> /ʎ/ word medially
     word.sub('(?<=.)kl', 'ʎʎ', description='/kl/ -> /ʎʎ/ word medially')
 
-    #Nasal assimilation: /gn, mn, nn, mb, bn/ -> /ɲɲ, mm, nn/
+    #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
-        patterns=['ɡn', 'mn', 'nm', 'mb(?!ʲ)', 'bn'],
-        repls=['ɲɲ', 'mm', 'mm', 'mm', 'nn'],
-        description='Nasal assimilation: /gn, mn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
+        patterns=['(?<!ŋ)ɡn', 'ɡn', 'nm', 'mb(?!ʲ)', 'bn'],
+        repls=['ɲɲ', 'ɲ', 'mm', 'mm', 'nn'],
+        description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )
-    #word.sub('ɡn', 'ɲ')
-    
-    #Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/
-    def IntervocalicStopVoicing(form):
-        for voiceless, voiced in zip(['p', 't', 'k'], ['b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){voiceless}(?=[rl]*ˈ*[aeɛioɔuwj])', voiced, form)
-        return form
-    word.transform(IntervocalicStopVoicing, description='Voicing of intervocalic voiceless stops: /p, t, k/ -> /b, d, ɡ/')
+    #word.sub('ɡn', 'ɲ') previously also mn -> mm, but this prevents Spanish hombre, hembra, hambre
 
     #Word-initial epenthesis /sC/ -> /esC/
     word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
 
-    #Final /e/ -> ∅
-    word.sub('e$', '', description='Deletion of final /e/')
+    #Final unstressed /e/ -> ∅
+    word.sub('(?<!ˈ)e$', '', description='Deletion of final unstressed /e/')
 
-    #/kʲ/ -> /ʦ/
-    word.sub('kʲ', 'ʦ', description='Palatalization: /kʲ/ -> /ʦ/')
+    #Palatal assibilation: /kʲ, ɡʲ/ -> /ʦ, ʣ/
+    word.multisub(
+        patterns=['kʲ', 'ɡʲ'],
+        repls=['ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ/ -> /ʦ, ʣ/'
+    )
 
     #/kt, ks/ -> /jt, js/ 
     word.sub('k(?=[ts])', 'j', description='/kt, ks/ -> /jt, js/')
@@ -329,16 +348,19 @@ def Latin2WesternRomance(word):
     #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
 
     def FirstLenition(form):
-        #Voiced stops become voiced fricatives (/ð/, /v/, /j/)
+        #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
-        for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['v', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʧʤ]))', lenited, form)
+        for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎ]))', lenited, form)
         return form
 
     #First lenition
     #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
     # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
-    word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, ɣ/')
+    word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/')
+
+    #/l/ -> /j/ in clusters (before other consonants besides /t/?)
+    word.sub('l(?=[t])', 'j', description='/l/ -> /j/ in clusters')
 
     return word
 
@@ -347,6 +369,12 @@ def Latin2GalloRomance(word):
     word = Latin2WesternRomance(word)
     word.set_stage('Gallo-Romance')
     
+    #Word-medial /kʎ, pʎ/ -> /ʎ/
+    word.sub('(?<!^)[kp]ʎ', 'ʎ', description='Word-medial /kʎ, pʎ/ -> /ʎ/')
+
+    #/mn/ -> /mm/
+    word.sub('mn', 'mm')
+
     #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
     # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
     # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
@@ -356,14 +384,14 @@ def Latin2GalloRomance(word):
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     word.multisub(
-        patterns=['ˈɛ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])', 'ˈɔ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])'], #jwʎ
+        patterns=['ˈɛ(?=$|[ptkbdɡfθsʃβvðzʒmnŋrl][aeɛioɔu])', 'ˈɔ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])'], #jwʎ
         repls=['jˈe', 'wˈo'],
         description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables'
     )
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
     word.multisub(
-        patterns=['ˈɛ(?=[jʃʒʎ][ptkbdɡfθsʃvðzʒmnŋrlʎjw])', 'ˈɔ(?=[jʃʒʎ(lʲ)][ptkbdɡfθsʃvðzʒmnŋrlʎjw])'],
+        patterns=['ˈɛ(?=[jʃʒʎ][ptkbdɡfθsʃβvðzʒmnŋrlʎjw])', 'ˈɔ(?=[jʃʒʎ(lʲ)][ptkbdɡfθsʃvðzʒmnŋrlʎjw])'],
         repls=['jˈe', 'wˈo'],
         description='Diphthongizatio: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables'
     )
@@ -382,7 +410,7 @@ def Latin2GalloRomance(word):
     word.sub('ʎʎ', 'ʎ', description='/ʎʎ/ -> /ʎ/')
 
     #Lengthening of vowels in stressed, open syllables
-    word.sub('(?<=ˈ[aeɛioɔu])(?=($|[ptkbdɡfθsʃvðzʒmnŋrlʎjw][aeɛioɔu]))', 'ː', description='Lengthening of vowels in stressed, open syllables')
+    word.sub('(?<=ˈ[aeɛioɔu])(?=($|[ptkbdɡfθsʃβvðzʒmnŋrlʎjw][aeɛioɔu]))', 'ː', description='Lengthening of vowels in stressed, open syllables')
 
 
     #Loss of final unstressed vowels except /a/
@@ -391,10 +419,10 @@ def Latin2GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting a schwa
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡfθsʃvðzʒ][ptkbdɡfθsʃvðzʒ])$', 'ə', form)
+        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒ])$', 'ə', form)
 
         #Excepted: two of the same consonant
-        form = re.sub(r'([ptkbdɡfθsʃvðzʒrlʎjwmnɲŋ])\1ə$', r'\1\1', form)
+        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1ə$', r'\1\1', form)
 
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting a schwa')
@@ -402,9 +430,9 @@ def Latin2GalloRomance(word):
     #Loss of gemination in stop consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='Loss of gemination in stop consonants')
 
-    #Loss of intervocalic /v/ adjacent to rounded vowel
+    #Loss of intervocalic /v/ or /β/ adjacent to rounded vowel
     word.multisub(
-        patterns=['(?<=[oɔuy])vʲ(?=[aɛeioɔuy])', '(?<=[oɔuy])v(?=[aɛeioɔuy])', '(?<=[aɛeioɔuy])vʲ(?=ˈ?[oɔuy])', '(?<=[aɛeioɔuy])v(?=ˈ?[oɔuy])'],
+        patterns=['(?<=[oɔuy])[vβ]ʲ(?=[aɛeioɔuy])', '(?<=[oɔuy])[vβ](?=[aɛeioɔuy])', '(?<=[aɛeioɔuy])[vβ]ʲ(?=ˈ?[oɔuy])', '(?<=[aɛeioɔuy])[βv](?=ˈ?[oɔuy])'],
         repls=['j', '', 'j', ''], 
         description='Loss of intervocalic /v/ adjacent to rounded vowel')
 
@@ -413,10 +441,10 @@ def Latin2GalloRomance(word):
 
     #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
     #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
-    word.multisub(
-        patterns=['[tθ][aeɛioɔu]?[kɡɣʦj]', '[dð][aeɛioɔu]?[kɡɣʦj]'],
-        repls=['ʤ', 'ʤ'],
-    )
+    # word.multisub(
+    #     patterns=['[tθ][aeɛioɔu]?[kɡɣʦj]', '[dð][aeɛioɔu]?[kɡɣʦj]'],
+    #     repls=['ʤ', 'ʤ'],
+    # )
 
     return word
 
@@ -424,14 +452,122 @@ def Latin2IberianRomance(word):
     word = Latin2WesternRomance(word)
     word.set_stage('Ibero-Romance')
 
-    #Word-initial /kʎ, pʎ, fʎ/ -> /ʎ/
-    word.sub('^[kpf]ʎ', 'ʎ', description='Word-initial /kʎ, pʎ, fʎ/ -> /ʎ/')
+    #/kʎ, pʎ/ -> /ʎ/
+    word.sub('[kp]ʎ', 'ʎ', description='/kʎ, pʎ/ -> /ʎ/')
+
+    #Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/
+    #word.sub('[kpf]ʎ', 'jʎ', description='Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/')
+
+    #Word-initial /j/ deleted in unstressed syllables
+    word.sub('^j(?!ˈ)', '', description='Word-initial /j/ deleted in unstressed syllables')
+
+    #Word-initial /j/ -> /ʒ/ in stressed syllables (supposedly only back vowels?)
+    word.sub('^j', 'ʒ', description='Word-initial /j/ -> /ʒ/ in stressed syllables')
 
     #/aw/ -> /ow/
     word.sub('aw', 'ow')
 
+    #/e/ deletes word-finally after /j/ (others?)
+    word.sub('(?<=[j])[eɛ]$', '', description='/e, ɛ/ delete word-finally after /j/')
+
+    #/ej, ɛj/ -> /e, ej/ word-medially
+    word.multisub(
+        patterns=['ej(?!$)', 'ɛj(?!$)'],
+        repls=['e', 'ej'],
+        description='/ej, ɛj/ -> /e, ej/ word-medially'
+    )
+
     #Loss of final /e, ɛ/ after /r, s, ʦ/
-    word.sub('(?<=[rsʦ])[eɛ]$', '', description='Loss of final /e, ɛ/ after /r, s, ʦ/')
+    #word.sub('(?<=[rsʦ])[eɛ]$', '', description='Loss of final /e, ɛ/ after /r, s, ʦ/')
+
+    #/ss/ -> /ʃ/
+    word.sub('ss', 'ʃ')
+
+    #Simplification of consonant clusters
+    word.multisub(
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[tdsz]ʦ', 'rs'],
+        repls=[r'\2', 'ʦ', 'ss'],
+        description='Simplification of consonant clusters'
+    )
+
+    #Degeminate consonants except /n/
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'ʎ', 'lʲ', 'm', 'ɲ'], description='Degemination of consonants except /n/')
+
+    #Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦ', 'ʣ'],
+        description='Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/'
+    )
+
+    #Lenition of intervocalic /f/ -> /v/ (actually /ɸ/ -> /β/)
+    word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ -> /v/')
+
+    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    )
+
+    #Syncope of /ð/ between two /e/'s, subsequent simplification of double vowel
+    word.sub(r'([eɛ])ð(ˈ?)\1', r'\2\1', description='Syncope of /ð/ between identical vowels') #aeɛioɔu
+
+    #/rʲ/ -> /jr/
+    word.sub('rʲ', 'jr')
+
+    return word
+
+
+def Latin2Spanish(word):
+    word = Latin2IberianRomance(word)
+
+    #OLD SPANISH
+    word.set_stage('Old Spanish')
+    
+    #/v/ -> /b/ --> /β/
+    word.multisub(
+        patterns=['v', '(?<=[aeɛioɔujwrl])b'],
+        repls=['b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
+
+    #/nn/ -> /ɲ/
+    word.sub('nn', 'ɲ')
+
+    #Nasal dissimilation: /NN/ -> /NR/
+    word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ -> /Nɾ/')
+
+    #Insertion of homorganic stop between nasal and /r/
+    word.multisub(
+        patterns=['m[rɾ]', 'n[rɾ]', 'ŋ[rɾ]'],
+        repls=['mbɾ', 'ndɾ', 'ŋɡɾ'],
+        description='Insertion of homorganic stop between nasal and /r/'
+    )
+
+    #Vowel raising before syllable-final nasal (if not preceded by a stop): /ɔ, ɛ/ -> /o, e/
+    word.multisub(
+        patterns=[
+            r'(?<![ptkbdɡˈ])ɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
+            r'(?<![ptkbdɡ])ˈɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
+            r'(?<![ptkbdɡˈ])ɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
+            r'(?<![ptkbdɡ])ˈɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))'],
+        repls=[r'o', r'ˈo', r'e', r'ˈe'],
+        description='Vowel raising before syllable-final nasal: /ɔ, ɛ/ -> /o, e/'
+    )
+
+    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    word.multisub(
+        patterns=[
+            #'e(?=[jʎɲ])', 
+            '[aε](?=[j])', #ʎɲ 
+            'o(?=([mnpbβ]ʲ)|[jʎɲ])', 
+            'ɔ(?=([mnpbβ]ʲ)|[jʎɲ])'],
+        repls=[
+            #'i', 
+            'e', 'u', 'o'],
+        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
+    )
 
     #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
     word.multisub(
@@ -440,66 +576,8 @@ def Latin2IberianRomance(word):
         description='/Cʲ/ -> /Cj/ except /r/'
     )
 
-    #Despirantization: /ʦ, ʤ/ -> /s̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʤ'],
-        repls=['s̪', 'ʒ'],
-        description='Despirantization: /ʦ, ʤ/ -> /s̪, ʒ/'
-    )
-
-    return word
-    
-def Latin2EasternRomance(word):
-    word = Latin2Romance(word)
-    word.set_stage('Eastern Romance')
-
-    #/ɪ, ɔ, ʊ/ -> /e, o, u/
-    word.multisub(
-        patterns=['ɪ', 'ɔ', 'ʊ'],
-        repls=['e', 'o', 'u'],
-        description='Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/'
-    )
-
-    #/ˈe/ -> /ˈɛ/
-    #/ɛ/ -> /e/
-    word.sub('ˈe', 'ˈɛ', description='')
-    word.sub('(?<!ˈ)ɛ', 'e', description='')
-
-    #/kʷ/ -> /p/
-    word.sub('kʷ', 'p', description='')
-
-    #/kt, ɡn, ks, sk/ -> /pt, mn, ps, ʃt/
-    word.sub('kt', 'pt', description='')
-    word.sub('ɡn', 'mn', description='')
-    word.sub('ks', 'ps', description='')
-    word.sub('sk', 'ʃt', description='')
-
-    return word
-
-
-def Latin2Spanish(word):
-    #Western Romance changes
-    word = Latin2IberianRomance(word)
-    word.set_stage('Spanish')
-    
-    #/v/ -> /b/ --> /β/
-    word.multisub(
-        patterns=['v', '(?<=[aeɛioɔu])b'],
-        repls=['b', 'β'],
-        description='Betacism: merger of /v/ with /b~β/'
-    )
-
-    #/nn/ -> /ɲ/
-    word.sub('nn', 'ɲ', description='')
-
-    #Degeminate /ʎ, lʲ/
-    word.transform(degeminate, phones=['k', 'ʎ', 'lʲ', 'ɲ'], description='Degemination of other consonants')
-    
-    #/s̪/ -> /θ/
-    word.sub('s̪', 'θ')
-
-    #Non-initial /ʎ/ -> /ʒ/
-    word.sub('(?!^)ʎ', 'ʒ', description='Non-initial /ʎ/ -> /ʒ/')
+    #Post-vocalic /ʎ/ -> /ʒ/
+    word.sub('(?<=[aeɛioɔu])ʎ', 'ʒ', description='Post-vocalic /ʎ/ -> /ʒ/')
 
     #/lʲ/ -> /ʎ/
     word.sub('lʲ', 'ʎ')
@@ -514,39 +592,67 @@ def Latin2Spanish(word):
     #/ʃ/ -> /x/
     word.sub('ʃ', 'x')
 
+    #/s̪/ -> /θ/
+    word.sub('s̪', 'θ')
+
     #/ow/ -> /o/
     word.sub('ow', 'o')
-
-    #vowel raising before /j/
-    #/a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-    #word.sub('ej', 'i', description='')
-    word.sub('[aε]j', 'ej', description='')
-    word.sub('ɔj', 'oj', description='')
-    #word.sub('oj', 'uj', description='')
 
     #/ejr/ -> /er/
     word.sub('ejr', 'er')
 
-    #/jt/ -> /ʧ/
-    word.sub('jt', 'ʧ', description='')
+    #Diphthong simplification: /ije, ij/ -> /ej, i/
+    word.multisub(
+        patterns=[r'ij(ˈ?)e', 'ij'],
+        repls=[r'\1ej', 'i'],
+        description='Diphthong simplification: /ije, ij/ -> /ej, i/'
+    )
 
-    #stressed /ɛ, ɔ/ -> /je, we/
-    word.sub('ˈɛ', 'jˈe', description='')
-    word.sub('ˈɔ', 'wˈe', description='')
+    #/jt/ -> /tʲ/ -> /ʧ/
+    word.sub('jt', 'tʲ')
+    word.sub('tʲ', 'ʧ')
+
+    #Stressed /ɛ, ɔ/ -> /je, we/
+    word.multisub(
+        patterns=['ˈɛ', 'ˈɔ'],
+        repls=['jˈe', 'wˈe'],
+        description='Stressed /ɛ, ɔ/ -> /je, we/'
+    )
+
+    #/je/ -> /i/ before /ʎ/ (and syllable-final /s/, example?)
+    word.multisub(
+        patterns=['je(?=ʎ)', 'jˈe(?=ʎ)'],
+        repls=['i', 'ˈi'],
+        description='/je/ -> /i/ before /ʎ/'
+    )
+
+    #/uj/ -> /we/
+    word.sub(r'(ˈ?)uj', r'w\1e', description='/uj/ -> /we/')
+
+    #Syncope of word-final /e/ after intervocalic coronals
+    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
 
     #unstressed /ɛ, ɔ/ -> /e, o/
     word.sub('ɛ', 'e', description='')
     word.sub('ɔ', 'o', description='')
 
-    #/f/ -> ∅
-    word.sub('f(?![wjrl])', '', description='')
+    #/f/ -> /h/ -> ∅
+    word.sub('^f(?![rw])', 'h', description='Initial /f/ -> /h/ except before /r, w/')
+    word.sub('(?<!^)f', '', description='/f/ deleted word-medially')
+    word.sub('h', '', description='/h/ -> ∅')
 
     #/rr, r/ -> /r, ɾ/
     word.multisub(
-        patterns=['rr', 'r', 'R'],
+        patterns=['rr', '(?<!^)r', 'R'], #temporarily convert double /rr/ to /R/ in order to isolate single /r/
         repls=['R', 'ɾ', 'r'],
         description='/rr, r/ -> /r, ɾ/'
     )
+
+    #Word-final /i/ -> /e/
+    word.sub('i$', 'e', description='Word-final /i/ -> /e/')
+
+    #MODERN SPANISH
+    word.set_stage('Modern Spanish')
 
     #Word-initial and post-nasal /ʝ/ -> /ɟ͡ʝ/
     word.multisub(
@@ -561,7 +667,6 @@ def Latin2Spanish(word):
         repls=['ɟ͡ʝ', 'ɟ͡ʝ', 'ʝ'],
         description='Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/'
     )
-
     
     return word
 
@@ -714,6 +819,9 @@ def Latin2OldFrench(word):
 
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
+
+    #/β/ -> /v/
+    word.sub('β', 'v')
 
     #/j/ -> /ʤ/ word initially, or medially when preceded by a consonant
     word.multisub(
@@ -1120,7 +1228,7 @@ def Latin2ModernFrench(word, metropolitan=True):
     word.set_stage('Modern French')
 
     #/r/ -> /ʁ/
-    word.sub('r', 'ʁ')
+    word.sub('r+', 'ʁ')
 
     #/(j)ʎ/ -> /j/
     word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
@@ -1239,8 +1347,11 @@ def Latin2Italian(word):
                     vowels_i.append(i)
             if ch == "ˈ":
                 stressed_i.append(i+1)
-        assert len(stressed_i) == 1
-        stressed_i = stressed_i[0]
+        try:
+            stressed_i = stressed_i[0]
+        except IndexError:
+            print(f'Error: form /{form}/ has no marked stress')
+            raise IndexError
 
         for target, reflex in lenition_dict.items(): 
             # Lenition:
@@ -1267,11 +1378,12 @@ def Latin2Italian(word):
         form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form) 
 
         #Paroxytone rules only
-        if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
-            form = re.sub('ˈako', 'ˈaɡo', form)
+        if len(vowels_i) >= 2:
+            if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
+                form = re.sub('ˈako', 'ˈaɡo', form)
 
-        #Proparoxytones rules only
-        # elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
+            #Proparoxytones rules only
+            # elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
 
 
         return form
@@ -1303,9 +1415,11 @@ def Latin2Italian(word):
 
     #/eji, ej/ -> /i, e/
     word.multisub(
-        patterns=['eji', 'ej', 'ije', 'ijˈe', 'iji'],
-        repls=['i', 'e', 'e', 'ˈe', 'e'],
-        description='Monophthongization: /eji, ej, ije, iji/ -> /i, e, e, e/'
+        patterns=['eji', r'[ieɛ]j(ˈ?)[ieɛ]'],
+         #'ej', 'ije', 'ijˈe', 'iji'],
+        repls=['i', r'\1e'],
+        #'e', 'ˈe', 'e'],
+        description='Monophthongization: /eji, ije, iji, (e)je/ -> /i, e, e, e/'
     )
 
     #Word-initial /j/ -> /ʤ, ʣ/
@@ -1323,8 +1437,6 @@ def Latin2Italian(word):
     #Cluster simplification: /rj/ -> /j/
     #word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
     
-
-
     #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
     word.sub('(?<![ʧʤ])ˈɔ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'wˈɔ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     word.sub('(?<![ʧʤ])ˈɛ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'jˈɛ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
@@ -1350,6 +1462,33 @@ def Latin2Italian(word):
         repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
+
+    return word
+
+def Latin2EasternRomance(word):
+    word = Latin2Romance(word)
+    word.set_stage('Eastern Romance')
+
+    #/ɪ, ɔ, ʊ/ -> /e, o, u/
+    word.multisub(
+        patterns=['ɪ', 'ɔ', 'ʊ'],
+        repls=['e', 'o', 'u'],
+        description='Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/'
+    )
+
+    #/ˈe/ -> /ˈɛ/
+    #/ɛ/ -> /e/
+    word.sub('ˈe', 'ˈɛ', description='')
+    word.sub('(?<!ˈ)ɛ', 'e', description='')
+
+    #/kʷ/ -> /p/
+    word.sub('kʷ', 'p', description='')
+
+    #/kt, ɡn, ks, sk/ -> /pt, mn, ps, ʃt/
+    word.sub('kt', 'pt', description='')
+    word.sub('ɡn', 'mn', description='')
+    word.sub('ks', 'ps', description='')
+    word.sub('sk', 'ʃt', description='')
 
     return word
 
@@ -1438,5 +1577,5 @@ if __name__ == "__main__":
                 # Latin2Romanian,
                 # Latin2Sardinian,
                 ]):
-        test_forms([lang], func, test_data, print_correct=False)
+        test_forms([lang], func, test_data, print_correct=True)
         print('\n')

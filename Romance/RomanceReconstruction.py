@@ -512,13 +512,6 @@ def Latin2IberianRomance(word):
     #Lenition of intervocalic /f/ -> /v/ (actually /ɸ/ -> /β/)
     word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ -> /v/')
 
-    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
-    )
-
     #Syncope of /ð/ between two /e/'s, subsequent simplification of double vowel
     word.sub(r'([eɛ])ð(ˈ?)\1', r'\2\1', description='Syncope of /ð/ between identical vowels') #aeɛioɔu
 
@@ -549,6 +542,13 @@ def Latin2Spanish(word):
 
     #OLD SPANISH
     word.set_stage('Old Spanish')
+
+    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    )
 
     #/v/ deleted between /i/ and unstressed vowel
     word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
@@ -711,47 +711,161 @@ def Latin2Spanish(word):
     return word
 
 
+def Latin2GalicianPortuguese(word):
+    word = Latin2IberianRomance(word)
+    word.set_stage('Galician-Portuguese')
+
+    #/m, n/ -> /ŋ/ intervocalically and in syllable coda
+    word.multisub(
+        patterns=['(?<=[aeɛioɔu])[mn](?=[aeɛioɔu])', '[mn]$', '[mn](?!ˈ?[aeɛioɔu])'],
+        repls=['ŋ', 'ŋ', 'ŋ'],
+        description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
+    )
+
+    #Nasalization of vowels before /ŋ/
+    word.multisub(
+        patterns=['a(?=ŋ)', '[eɛ](?=ŋ)', 'i(?=ŋ)', '[oɔ](?=ŋ)', 'u(?=ŋ)'],
+        repls=['ã', 'ẽ', 'ĩ', 'õ', 'ũ'],
+        description='Nasalization of vowels before /ŋ/'
+    )
+
+    #Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
+
+    return word
+
+def Latin2Galician(word):
+    word = Latin2IberianRomance(word)
+    word.set_stage('Medieval Galician')
+    word.set_stage('Modern Galician')
+
+
+    return word
 
 def Latin2Portuguese(word):
-    word = Latin2IberianRomance(word)
-    word.set_stage('Portuguese')
+    word = Latin2GalicianPortuguese(word)
+    word.set_stage('Old Portuguese')
 
-    #/s̪/ merged with /s/
-    word.sub('s̪', 's', description='/s̪/ merged with /s/')
+    #Deletion of /ŋ/ after nasalized vowel
+    word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowel')
 
-    #word-initial /pl, kl, fl/ -> /ʃ/
-    word.sub('^[pkf]l', 'ʃ', description='')
+    #Resolution of nasal vowels in hiatus
+    word.multisub(
+        patterns=[
+            r"ˈ([aeiou])̃\1", #stressed nasal followed by identical oral vowel becomes a single nasal vowel
+            r"([aeiou])ˈ\1̃", #stressed nasal following identical oral vowel becomes a single nasal vowel
+            r"ã[ou]", 
+            r"ã[ei]",
+            r"([aeiou])̃(ˈ?)a",
+            "ĩ(?=[aeiou])"
+        ],
+        repls=[
+            r"ˈ\1̃",
+            r"ˈ\1̃",
+            "ãw̃",
+            "ãj̃",
+            r"\1\2a",
+            'iɲ'
+        ],
+        description='Resolution of nasal vowels in hiatus'
+    )
 
-    #nasalize vowels: 
-    # nasal is deleted unless another vowel follows
-    # word final -aN, -EM creates diphthong
-    word.sub('a[mnŋ]$', 'ɐ̃w̃', description='')
-    word.sub('[eɛ][mnŋ]$', 'ẽj̃', description='')
-    word.sub('a[mnŋ](?!ˈ*[aeɛioɔu])', 'ɐ̃', description='')
-    word.sub('[eɛ][mnŋ](?!ˈ*[aeɛioɔu])', 'ẽ', description='')
-    word.sub('[oɔ][mnŋ](?!ˈ*[aeɛioɔu])', 'õ', description='')
-    word.sub('u[mnŋ](?!ˈ*[aeɛioɔu])', 'ũ', description='')
-    word.sub('a(?=[mnŋ])', 'ɐ̃', description='')
-    word.sub('[eɛ](?=[mnŋ])', 'ẽ', description='')
-    word.sub('[oɔ](?=[mnŋ])', 'õ', description='')
-    word.sub('u(?=[mnŋ])', 'ũ', description='')
+    #/ã/ -> /ɐ̃/
+    word.sub('ã', 'ɐ̃')
+
+    #/s̪, z̪/ merged with /s, z/
+    word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
+
+    #Diphthongization before palatals /ʃ, ʎ, ɲ/
+    word.sub('(?<=[aɛe])(?=[ʎɲʃ])', 'j', description='Diphthongization before palatals /ʃ, ʎ, ɲ/')
+
+    #/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʃ/
+    word.multisub(
+        patterns=['^[pfk]?ʎ', 'fʎ'],
+        repls=['ʃ', 'ʃ'],
+        description='/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʃ/'
+    )
+
+    #Syncope of word-final /e, o/ after intervocalic coronals
+    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
+    word.sub('(?<=[aeɛioɔu][nr])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, r, l/')
+
+    #/r/ -> /ʁ/ when geminate, word-initial or post-nasal; else /ɾ/
+    word.multisub(
+        patterns=['rr', '^r', '(?<=[mnɲŋ])r', 'r'],
+        repls=['ʁ', 'ʁ', 'ʁ', 'ɾ'],
+        description='/r/ -> /ʁ/ when geminate, word-initial or post-nasal; else /ɾ/'
+    )
+
+    # #Vowel nasalization before syllable-final nasal consonants
+    # word.multisub(
+    #     patterns=[
+    #         r'a([mnɲŋ])(?!ˈ?[aeɛioɔu])',
+    #         r'[eɛ]([mnɲŋ])(?!ˈ?[aeɛioɔu])',
+    #         r'[oɔ]([mnɲŋ])(?!ˈ?[aeɛioɔu])',
+    #         r'u([mnɲŋ])(?!ˈ?[aeɛioɔu])'
+    #         ],
+    #     repls=[r'ɐ̃\1', r'ẽ\1', r'õ\1', r'ũ\1'],
+    #     description='Vowel nasalization before syllable-final nasal consonants'
+    # )
+
+    # #Deletion of nasal consonants after nasal vowels
+    # word.multisub(
+    #     patterns=['(?<=̃)[mnɲŋ](?!$)', '(?<=ẽ)[mnɲŋ]$', '(?<=[ɐou]̃)[mnɲŋ]$'],
+    #     repls=['', 'j̃', 'w̃'],
+    #     description='Nasal consonants after nasal vowels reduce to glides word-finally, delete elsewhere'
+    # )
+    # #word.sub('(?<=̃)[mnɲŋ]', '', description='Subsequent deletion of nasal consonants after nasal vowels')
+
+    #Deletion of intervocalic /l, n/
+    word.sub('(?<=[aeɛioɔu])[ln](?=ˈ?[aeɛioɔu])', '', description='Deletion of intervocalic /l, n/')
+
+    #Loss of palatalization
+    word.sub('ʲ', '', description='Loss of palatalization')
+
+    #/ɛo/ -> /ɛw/
+    word.sub('ɛɔ', 'ew')
 
     #De-geminate any remaining geminate consonants
     word.transform(degeminate, phones=['n'], description='De-geminate remaining geminate consonants')
-    #word = degeminate(word, phones=['n'])
 
-    #/rr, r/ -> /ʁ, ɾ/
-    word.sub('rr', 'ʁ', description='')
-    word.sub('^r', 'ʁ', description='')
-    word.sub('r', 'ɾ', description='')
+    #Unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɛ ɨ ɔ u/ and -> /ɐ ɨ u/ in final syllables
+    word.multisub(
+        patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o', '(?<!ˈ)ɛ$', '(?<!ˈ)ɔ$'],
+        repls=['ɐ', 'ɨ', 'u', 'ɨ', 'u'],
+        description='Unstressed vowel reduction'
+    )
 
-    #unstressed vowel reduction
-    word.sub('(?<!ˈ)a', 'ɐ', description='')
-    word.sub('(?<!ˈ)[eɛ]', 'ɨ', description='')
-    word.sub('(?<!ˈ)[oɔ]', 'u', description='')
-    #word.sub('[eɛ]$', 'ɨ', description='')
-    #word.sub('[oɔ]$', 'u', description='')
-    
+    #Diphthongization after vowel reduction
+    word.sub('(?<=[aeɛioɔu])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
+
+    #/uj/ -> /u/
+    word.sub('uj', 'u')
+
+    #Modern Portuguese
+    word.set_stage('Modern Portuguese')
+
+    #/s/ -> /ʃ/ before obstruents
+    word.sub('s(?=[ptk])', 'ʃ', description='/s/ -> /ʃ/ before obstruents')
+
+    #/s, z/ -> /ʃ/ word-finally
+    word.multisub(
+        patterns=['s$', 'z$'],
+        repls=['ʃ', 'ʃ'], #ʒ
+        description='/s, z/ -> /ʃ, ʒ/ word-finally'
+    )
+
+    #Diphthong shifts
+    word.multisub(
+        patterns=['[ɛe]j', 'ɔj'],
+        repls=['ɐj', 'oj'],
+        description='Diphthong shifts'
+    )
+
     return word
 
 
@@ -1602,7 +1716,8 @@ if __name__ == "__main__":
             # 'OCCITAN',
             # 'CATALAN',
             # 'SPANISH',
-            # 'PORTUGUESE',
+            # 'GALICIAN',
+             'PORTUGUESE',
             # 'ITALIAN',
             # 'ROMANIAN',
             # 'SARDINIAN'
@@ -1612,7 +1727,8 @@ if __name__ == "__main__":
                 # Latin2Occitan,
                 # Latin2Catalan,
                 # Latin2Spanish,
-                # Latin2Portuguese,
+                # Latin2Galician,
+                 Latin2Portuguese,
                 # Latin2Italian,
                 # Latin2Romanian,
                 # Latin2Sardinian,

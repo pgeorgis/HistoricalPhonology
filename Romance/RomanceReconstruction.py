@@ -1708,30 +1708,40 @@ def Latin2Sardinian(word):
 
 
 if __name__ == "__main__":
-    test_data = load_reconstruction_file('RomanceReconstruction.csv', 'LATIN', sep=',')
 
-    for lang, func in zip(
-        [
-            # 'FRENCH',
-            # 'OCCITAN',
-            # 'CATALAN',
-            # 'SPANISH',
-            # 'GALICIAN',
-             'PORTUGUESE',
-            # 'ITALIAN',
-            # 'ROMANIAN',
-            # 'SARDINIAN'
-            ], 
-            [
-                # Latin2ModernFrench,
-                # Latin2Occitan,
-                # Latin2Catalan,
-                # Latin2Spanish,
-                # Latin2Galician,
-                 Latin2Portuguese,
-                # Latin2Italian,
-                # Latin2Romanian,
-                # Latin2Sardinian,
-                ]):
-        test_forms([lang], func, test_data, print_correct=True)
-        print('\n')
+    parser = argparse.ArgumentParser(description='')
+    parser.add_argument('-l','--langs', required=True, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-f','--file', default='RomanceReconstruction.csv', help='Reconstruction input file')
+    parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
+    parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
+    args = vars(parser.parse_args())
+
+    trace_correct = args['trace_correct']
+    if trace_correct != True:
+        if trace_correct.lower() in ['0', 'false', 'no', 'n']:
+            trace_correct = False
+        else:
+            trace_correct = True
+
+    test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
+
+    lang_functions = {'SARDINIAN':Latin2Sardinian,
+    'ROMANIAN':Latin2Romanian,
+    'ITALIAN':Latin2Italian,
+    'FRENCH':Latin2ModernFrench,
+    'OCCITAN':Latin2Occitan,
+    'CATALAN':Latin2Catalan,
+    'SPANISH':Latin2Spanish,
+    'GALICIAN':Latin2Galician,
+    'PORTUGUESE':Latin2Portuguese,    
+    }
+
+    for lang in args['langs']:
+        lang = lang.upper()
+        try:
+            func = lang_functions[lang]
+            test_forms([lang], func, test_data, print_correct=trace_correct)
+            print('\n')
+        except KeyError:
+            raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
+

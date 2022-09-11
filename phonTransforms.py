@@ -1,0 +1,226 @@
+import re, sys
+from collections import defaultdict
+from more_itertools import consecutive_groups
+import random
+
+sys.path.insert(0, '../LinguisticPhylogenetics/')
+from phonDist import *
+# #from phonDist import consonants, vowels, glides, all_sounds, diacritics, segment_word, strip_ch, is_consonant, is_vowel, is_glide
+
+#Functions related to syllable types
+def isSyllabic(segment):
+    if phone_id(segment)['syllabic'] == 1:
+        return True
+    else:
+        return False
+
+def findSyllabic(segments):
+    """Returns indices of syllabic segments"""
+    return [i for i in range(len(segments)) if isSyllabic(segments[i])]
+
+def splitSyl(syl):
+    """Splits a syllable into onset, nucleus, coda"""
+    nucleus = findSyllabic(syl)
+    n_syl = len(nucleus)
+    try:
+        assert n_syl == 1
+        
+        onset = syl[:nucleus[0]]
+        try:
+            coda = syl[nucleus[0]+1:]
+        except IndexError:
+            coda = []
+        nucleus = [syl[nucleus[0]]]
+
+        return onset, nucleus, coda
+
+    except AssertionError:
+        syl_str = ''.join(syl)
+        if n_syl > 1:
+            raise AssertionError(f'Error: "{syl_str}" contains >1 ({n_syl}) syllabic units!')
+        else:
+            raise AssertionError(f'Error: "{syl_str}" contains zero syllabic units!')
+
+
+def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
+    """Evaluates the degree of ill-formedness of a syllable according to various criteria"""
+    #penalize:
+    #- exceeding max coda length
+    #- not having an onset
+    #- having a complex onset
+    #- having a coda
+    #- having illegal segments in onset or coda
+
+    #to add:
+    #- sonority hierarchy violations
+
+    penalty = 0
+
+    onset, nucleus, coda = splitSyl(syl)
+
+    #NO ONSET PENALTY=5
+    if len(onset) < 1:
+        penalty += 5
+    else:
+        #COMPLEX ONSET PENALTY=3
+        if len(onset) > 1:
+            penalty += 3
+
+        #ILLEGAL SEGMENTS IN ONSET: 5 each
+        for Xonset in illegal_onset:
+            if Xonset in onset:
+                penalty += 5
+    
+    #CODA PENALTY=1
+    if len(coda) > 0:
+        penalty += 1
+
+        #COMPLEX CODA PENALTY=1
+        if len(coda) > 1:
+            penalty += 1
+
+        #EXCEEDED MAX CODA LENGTH PENALTY=5
+        if len(coda) > max_coda:
+            penalty += 5
+    
+        #ILLEGAL SEGMENTS IN CODA: 5 each
+        for Xcoda in illegal_coda:
+            if Xcoda in coda:
+                penalty += 5
+
+    return penalty
+
+
+def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True):
+    segments = segment_word(word)
+    syllabic_i = findSyllabic(segments)
+    syllables = {i:[segments[i]] for i in syllabic_i}
+    onsets, codas = [], []
+    for i in syllables:
+        if i > 0:
+            if i-1 not in syllables:
+                if segments[i-1] not in illegal_onset:
+                    syllables[i].insert(0, segments[i-1])
+                    onsets.append(i-1)
+
+    #Automatically assign any non-syllabic units preceding the first syllabic nucleus to its onset, regardless of legality
+    syl1_i = min(syllabic_i)
+    if syl1_i > 0:
+        for i in range(min(syl1_i, min(onsets))-1,-1,-1):
+            syllables[syl1_i].insert(0, segments[i])
+            onsets.append(i)
+
+    #Automatically assign any non-syllabic units following the last syllabic nucleus to its code, regardless of legality
+    sylN_i = max(syllabic_i)
+    if sylN_i < len(segments)-1:
+        for i in range(sylN_i+1, len(segments)):
+            syllables[sylN_i].append(segments[i])
+            codas.append(i)
+
+    #Identify indices of segments which are not yet assigned as syllable nuclei, onsets, or codas
+    unassigned = [j for j in range(len(segments)) if j not in syllabic_i if j not in onsets if j not in codas]
+    
+    #Combine unassigned indices into consecutive groups
+    subsets = [list(group) for group in consecutive_groups(unassigned)]
+
+    #Iterate through unassigned segment subsets
+    for seq in subsets:
+        start, end = seq[0], seq[-1]
+
+        #Find the preceding and following syllables to sequence
+        positions = sorted(seq + syllabic_i)
+        start_index = positions.index(start)
+        end_index = positions.index(end)
+        preSyl = syllables[positions[start_index-1]]
+        postSyl = syllables[positions[end_index+1]]
+        
+        preSyl_score = scoreSyl(preSyl, max_onset=max_onset, max_coda=max_coda, illegal_coda=illegal_coda, illegal_onset=illegal_onset)
+        postSyl_score = scoreSyl(preSyl, max_onset=max_onset, max_coda=max_coda, illegal_coda=illegal_coda, illegal_onset=illegal_onset)
+        start_score = preSyl_score + postSyl_score
+
+        q_scores = {}
+        q_syls = {}
+        for q in range(len(seq)+1):
+            q_coda, q_onset = [segments[s] for s in seq[:q]], [segments[s] for s in seq[q:]]
+            hypPre = preSyl + q_coda
+            hypPost = q_onset + postSyl
+            hypPre_score = scoreSyl(hypPre, max_onset=max_onset, max_coda=max_coda, illegal_coda=illegal_coda, illegal_onset=illegal_onset)
+            hypPost_score = scoreSyl(hypPost, max_onset=max_onset, max_coda=max_coda, illegal_coda=illegal_coda, illegal_onset=illegal_onset)
+            q_scores[q] = (hypPre_score + hypPost_score) - start_score
+            q_syls[q] = hypPre, hypPost
+        
+        min_q = min(q_scores.values())
+        min_q_args = [q for q in q_scores if q_scores[q] == min_q]
+        if len(min_q_args) > 1:
+            q_syl = random.choice(min_q_args)
+        else:
+            q_syl = min_q_args[0]
+        newPre, newPost = q_syls[q_syl]
+
+        syllables[positions[start_index-1]] = newPre
+        syllables[positions[end_index+1]] = newPost
+        
+    return syllables
+
+def sylType(syl, g_open=True):
+    """Returns either OPEN or CLOSED, according to whether the input segments constitute an open or closed syllable
+    g_open :: whether to consider syllables ending in glides open (default = True)"""
+    n_syl = len(findSyllabic(syl))
+    try:
+        assert n_syl == 1
+
+        finalSeg = syl[-1]
+
+        if is_vowel(finalSeg):
+            return 'OPEN'
+        
+        else:
+            if g_open:
+                if is_glide(finalSeg):
+                    return 'OPEN'
+                else:
+                    return 'CLOSED'
+            else:
+                return 'CLOSED'
+
+    except AssertionError:
+        syl_str = ''.join(syl)
+        if n_syl > 1:
+            raise AssertionError(f'Error: "{syl_str}" contains >1 ({n_syl}) syllabic units!')
+        else:
+            raise AssertionError(f'Error: "{syl_str}" contains zero syllabic units!')
+
+
+def sylTypes(word, **kwargs):
+    """Returns a dictionary of syllables in a word and their type (open/closed)"""
+    syllables = syllabify(word, **kwargs)
+    return {i:(syllables[i], sylType(syllables[i])) for i in syllables}
+
+def openSyl(syl):
+    return sylType(syl) == 'OPEN'
+
+def closedSyl(syl):
+    if syl_type(syl) == 'CLOSED':
+        return True
+    else:
+        return False
+
+
+#General phonological functions
+def degeminate(word, phones):
+    for phone in phones:
+        word = re.sub(f'{phone}{phone}', phone, word)
+        word = re.sub(f'{phone}ː', phone, word)
+    return word
+
+def final_devoicing(word, phones):
+    devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ'}
+    for phone in phones:
+        word = re.sub(f'{phone}$', devoice_dict[phone], word)
+    return word
+
+
+if __name__ == "__main__":
+    word = sys.argv[1]
+    syllables = sylTypes(word)
+    print(syllables)

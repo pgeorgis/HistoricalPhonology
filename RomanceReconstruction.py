@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, load_reconstruction_file, test_forms
-from phonological_transforms import final_devoicing, degeminate
+from phonTransforms import finalDevoicing, degeminate, sylTypes, openSyl, closedSyl
 
 #%%
 def Latin2Romance(word):
@@ -261,7 +261,7 @@ def Latin2GalloRomance(word):
         description='Loss of intervocalic /v/ adjacent to rounded vowel')
 
     #Final obstruent devoicing
-    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
     #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
     #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
@@ -735,8 +735,8 @@ def Latin2Catalan(word):
     word.sub('mp$', 'm', description='')
 
     #Final obstruent devoicing
-    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
-    #word = final_devoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
+    #word = finalDevoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
 
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
@@ -779,8 +779,8 @@ def Latin2Occitan(word):
     word.sub('n$', '', description='')
 
     #Final obstruent devoicing
-    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
-    #word = final_devoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
+    #word = finalDevoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
 
     #/u/ -> /y/
     word.sub('u', 'y', description='')
@@ -897,7 +897,7 @@ def Latin2OldFrench(word):
     # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
 
     #Final obstruent devoicing
-    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #Loss of unstressed post-tonic /o/ (usually from Latin accusative plural /osː/) (unsure of timing/placement)
     word.sub(r'(ˈ.+)o', r'\1', description='Loss of unstressed post-tonic /o/')

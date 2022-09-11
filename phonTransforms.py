@@ -6,8 +6,7 @@ import random
 sys.path.insert(0, '../LinguisticPhylogenetics/')
 from phonDist import *
 
-
-#Functions related to syllable types
+#Functions and classes related to syllable types
 def isSyllabic(segment):
     if phone_id(segment)['syllabic'] == 1:
         return True
@@ -41,57 +40,49 @@ def splitSyl(syl):
         else:
             raise AssertionError(f'Error: "{syl_str}" contains zero syllabic units!')
 
+def sylType(syl, g_open=True):
+    """Returns either OPEN or CLOSED, according to whether the input segments constitute an open or closed syllable
+    g_open :: whether to consider syllables ending in glides open (default = True)"""
+    n_syl = len(findSyllabic(syl))
+    try:
+        assert n_syl == 1
 
-def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
-    """Evaluates the degree of ill-formedness of a syllable according to various criteria"""
-    #penalize:
-    #- exceeding max coda length
-    #- not having an onset
-    #- having a complex onset
-    #- having a coda
-    #- having illegal segments in onset or coda
+        finalSeg = syl[-1]
 
-    #to add:
-    #- sonority hierarchy violations
+        if is_vowel(finalSeg):
+            return 'OPEN'
+        
+        else:
+            if g_open:
+                if is_glide(finalSeg):
+                    return 'OPEN'
+                else:
+                    return 'CLOSED'
+            else:
+                return 'CLOSED'
 
-    penalty = 0
+    except AssertionError:
+        syl_str = ''.join(syl)
+        if n_syl > 1:
+            raise AssertionError(f'Error: "{syl_str}" contains >1 ({n_syl}) syllabic units!')
+        else:
+            raise AssertionError(f'Error: "{syl_str}" contains zero syllabic units!')
 
-    onset, nucleus, coda = splitSyl(syl)
+class Syllable:
+    def __init__(self, syl, g_open=True):
+        if type(syl) == str:
+            self.syl = syl
+            self.segments = segment_word(syl)
+        elif type(syl) == list:
+            self.syl = ''.join(syl)
+            self.segments = syl
+        else:
+            raise ValueError
+        self.onset, self.nucleus, self.coda = splitSyl(self.segments)
+        self.g_open = g_open
+        self.type = sylType(syl, g_open=self.g_open)
 
-    #NO ONSET PENALTY=5
-    if len(onset) < 1:
-        penalty += 5
-    else:
-        #COMPLEX ONSET PENALTY=3
-        if len(onset) > 1:
-            penalty += 3
-
-        #ILLEGAL SEGMENTS IN ONSET: 5 each
-        for Xonset in illegal_onset:
-            if Xonset in onset:
-                penalty += 5
-    
-    #CODA PENALTY=1
-    if len(coda) > 0:
-        penalty += 1
-
-        #COMPLEX CODA PENALTY=1
-        if len(coda) > 1:
-            penalty += 1
-
-        #EXCEEDED MAX CODA LENGTH PENALTY=5
-        if len(coda) > max_coda:
-            penalty += 5
-    
-        #ILLEGAL SEGMENTS IN CODA: 5 each
-        for Xcoda in illegal_coda:
-            if Xcoda in coda:
-                penalty += 5
-
-    return penalty
-
-
-def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True):
+def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
     segments = segment_word(word)
     syllabic_i = findSyllabic(segments)
     syllables = {i:[segments[i]] for i in syllabic_i}
@@ -159,48 +150,82 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
 
         syllables[positions[start_index-1]] = newPre
         syllables[positions[end_index+1]] = newPost
+    
+    #Initialize syllables as Syllable class objects
+    syllables = {i:Syllable(syllables[i]) for i in syllables}
         
     return syllables
-
-def sylType(syl, g_open=True):
-    """Returns either OPEN or CLOSED, according to whether the input segments constitute an open or closed syllable
-    g_open :: whether to consider syllables ending in glides open (default = True)"""
-    n_syl = len(findSyllabic(syl))
-    try:
-        assert n_syl == 1
-
-        finalSeg = syl[-1]
-
-        if is_vowel(finalSeg):
-            return 'OPEN'
-        
-        else:
-            if g_open:
-                if is_glide(finalSeg):
-                    return 'OPEN'
-                else:
-                    return 'CLOSED'
-            else:
-                return 'CLOSED'
-
-    except AssertionError:
-        syl_str = ''.join(syl)
-        if n_syl > 1:
-            raise AssertionError(f'Error: "{syl_str}" contains >1 ({n_syl}) syllabic units!')
-        else:
-            raise AssertionError(f'Error: "{syl_str}" contains zero syllabic units!')
 
 
 def sylTypes(word, **kwargs):
     """Returns a dictionary of syllables in a word and their type (open/closed)"""
     syllables = syllabify(word, **kwargs)
-    return {i:(syllables[i], sylType(syllables[i])) for i in syllables}
+    return {i:(syllables[i], syllables[i].type) for i in syllables}
+
+def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
+    """Evaluates the degree of ill-formedness of a syllable according to various criteria"""
+    #penalize:
+    #- exceeding max coda length
+    #- not having an onset
+    #- having a complex onset
+    #- having a coda
+    #- having illegal segments in onset or coda
+
+    #to add:
+    #- sonority hierarchy violations
+
+    penalty = 0
+
+    if type(syl) == list:
+        onset, nucleus, coda = splitSyl(syl)
+    elif type(syl) == str:
+        onset, nucleus, coda = splitSyl(segment_word(syl))
+    elif type(syl) == Syllable:
+        onset, nucleus, coda = syl.onset, syl.nucleus, syl.coda
+    else:
+        raise ValueError
+
+    #NO ONSET PENALTY=5
+    if len(onset) < 1:
+        penalty += 5
+    else:
+        #COMPLEX ONSET PENALTY=3
+        if len(onset) > 1:
+            penalty += 3
+
+        #ILLEGAL SEGMENTS IN ONSET: 5 each
+        for Xonset in illegal_onset:
+            if Xonset in onset:
+                penalty += 5
+    
+    #CODA PENALTY=1
+    if len(coda) > 0:
+        penalty += 1
+
+        #COMPLEX CODA PENALTY=1
+        if len(coda) > 1:
+            penalty += 1
+
+        #EXCEEDED MAX CODA LENGTH PENALTY=5
+        if len(coda) > max_coda:
+            penalty += 5
+    
+        #ILLEGAL SEGMENTS IN CODA: 5 each
+        for Xcoda in illegal_coda:
+            if Xcoda in coda:
+                penalty += 5
+
+    return penalty
+
+
+
+
 
 def openSyl(syl):
     return sylType(syl) == 'OPEN'
 
 def closedSyl(syl):
-    if syl_type(syl) == 'CLOSED':
+    if sylType(syl) == 'CLOSED':
         return True
     else:
         return False

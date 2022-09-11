@@ -1,0 +1,230 @@
+from collections import defaultdict
+import os, re
+from phonTransforms import Syllable, syllabify
+
+def strip_ch(string, to_remove):
+    """Removes a set of characters from strings"""
+    return ''.join([ch for ch in string if ch not in to_remove])
+
+class Word:
+    def __init__(self, form):
+        self.form = form
+        self.forms = [form]
+        self.etymon = self.forms[0]
+        self.subs = {}
+        self.transforms = {}
+        self.n_changes = 0
+        self.stage = ''
+        self.stages = defaultdict(lambda:[])
+        self.stage_indices = {}
+        
+    def add_form(self, new_form):
+        if new_form != self.forms[-1]:
+            self.n_changes += 1
+        new_form = new_form.strip()
+        self.forms.append(new_form)
+        self.form = new_form
+        if self.stage != '':
+            self.stages[self.stage].append(new_form)
+    
+    def set_stage(self, stage):
+        self.stage = stage
+        self.stage_indices[self.n_changes + 1] = stage
+
+    def transform(self, func, description='', **kwargs):
+        form = self.form
+        new_form = func(form, **kwargs)
+        self.transforms[len(self.forms)] = description
+        self.add_form(new_form)
+
+    def sub(self, pattern, repl, description=''):
+        form = self.forms[-1]
+        matches = re.findall(pattern, form)
+        new_form = re.sub(pattern, repl, form)
+        if new_form != form:
+            self.subs[len(self.forms)] = matches, repl
+        
+        #Auto-generate a description if none is provided based on what matched
+        if description == '':
+            m = []
+            for match in matches:
+                if type(match) == tuple:
+                    match = set(match)
+                    m.extend(match)
+                else:
+                    m.append(match)
+            matches = ', '.join(set(m))
+            description = f'/{matches}/ -> /{repl}/'
+
+        self.transforms[len(self.forms)] = description
+        self.add_form(new_form)
+    
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description=''):
+        """Performs substitution only in open/closed syllables
+        syl_type :: str, {'OPEN', 'CLOSED'}"""
+        try:
+            syl_type = syl_type.upper()
+            assert syl_type in {'OPEN', 'CLOSED'}
+        except AssertionError:
+            raise ValueError('Error: syllable type arg must be "OPEN" or "CLOSED"')
+        
+        syllables = syllabify(self.forms[-1], g_open=g_open)
+        new_form = ''
+        for syl in syllables:
+            if syllables[syl].type == syl_type:
+                #print(syl_type, syllables[syl].syl)
+                if use_context:
+                    nxt_syl = [syl_j for syl_j in syllables if syl_j > syl]
+                    if len(nxt_syl) > 0:
+                        nxt_onset = ''.join(syllables[nxt_syl[0]].onset)
+                    else:
+                        nxt_onset = ''
+                    prev_syl = [syl_j for syl_j in syllables if syl_j < syl]
+                    if len(prev_syl) > 0:
+                        prev_coda = ''.join(syllables[prev_syl[-1]].coda)
+                    else:
+                        prev_coda = ''
+
+                    nucleus = ''.join(syllables[syl].syl)
+                    tr = prev_coda+nucleus+nxt_onset
+                    tr = re.sub(pattern, repl, tr)
+                    tr = re.sub(f'^{prev_coda}', '', tr)
+                    tr = re.sub(f'{nxt_onset}$', '', tr)
+                    new_form += tr
+
+                else:
+                    new_form += re.sub(pattern, repl, ''.join(syllables[syl].syl))
+            else:
+                new_form += ''.join(syllables[syl].syl)
+
+        self.transforms[len(self.forms)] = description
+        self.add_form(new_form)
+    
+    def multisub(self, patterns, repls, description=''):
+        for pattern, repl in zip(patterns, repls):
+            self.sub(pattern, repl, description)
+
+    def trace_changes(self, outfile=None):
+        if len(self.forms) < 2:
+            print(f'No changes to {self.etymon}')
+            return #end function
+        
+        changes = [f'{self.etymon}\t\tEtymon']
+        stage_counter = 1
+        n_changes = 0
+        for i in range(1, len(self.forms)):
+            old, new = self.forms[i-1], self.forms[i]
+            if old != new:
+                n_changes += 1
+                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i]
+                if old_desc != new_desc:
+                    if n_changes in self.stage_indices:
+                        stage = self.stage_indices[n_changes]
+                        changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                        stage_counter += 1
+                    changes.append(f'{old} > {new}\t{new_desc}')
+                #When multiple changes occur consecutively but the descriptions are the same, combine all the changes into one line
+                else:
+                    prev_form = changes[-1].split(' > ')[0]
+                    changes[-1] = prev_form + f' > {new}\t{new_desc}'
+        changes.append(f'{self.form}\t\tFinal form')
+        changes = '\n'.join(changes)
+        if outfile:
+            changes = re.sub(' > ', '\t', changes)
+            with open(outfile, 'w') as f:
+                f.write(changes)
+        else:
+            print(changes)
+
+
+def load_reconstruction_file(input_file, parent, sep='\t'):
+    contents = []
+    with open(input_file, 'r') as f:
+        lines = f.readlines()
+        contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
+
+    header = contents[0]
+    languages = header.split(sep)[1:]
+    try:
+        parent_i = languages.index(parent) + 1 # plus 1 because gloss is the first line item
+        languages = [lang for lang in languages if lang != parent]
+    except ValueError:
+        #parent_i = len(languages)
+        #languages.append(parent)
+        print(f'Error: parent "{parent}" not found')
+        raise ValueError
+    
+    test_data = defaultdict(lambda:defaultdict(lambda:[]))
+    for line in contents[1:]:
+        line = line.split(sep)
+        concept = line[0]
+        reflexes = [line[i] for i in range(1,len(line)) if i != parent_i]
+        #reflexes = [reflex for reflex in reflexes if reflex.startswith('\*') == False]
+        etymon = line[parent_i].split(' / ')[-1]
+        if etymon != '':
+            for lang, reflex in zip(languages, reflexes):
+                if reflex != '':
+                    if reflex[0] != '*':
+                        forms = reflex.split(' / ')[-1].split('~')
+                        test_data[(concept, etymon)][lang].extend(forms)
+    return test_data
+
+
+def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False):
+    for lang in langs:
+        correct = []
+        incorrect = []
+        changes = []
+        for entry in test_data:
+            concept, etymon = entry
+            if lang in test_data[entry]:
+                reflex = func(etymon)
+                hyp = reflex.form
+                refs = test_data[entry][lang]
+                if hyp in refs:
+                    correct.append((concept, etymon, reflex))
+                    changes.append(reflex.n_changes) #needs to be adjusted since some changes are combined, see trace_changes
+                else:
+                    incorrect.append((concept, etymon, reflex, refs))
+        n_correct = len(correct)
+        total = n_correct + len(incorrect)
+        accuracy = (n_correct / total)*100
+        try:
+            avg_changes = sum(changes) / len(changes)
+        except  ZeroDivisionError:
+            avg_changes = 0
+        print(f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)')
+        if print_incorrect:
+            for concept, etymon, reflex, refs in incorrect:
+                hyp = reflex.form
+                print(f'"{concept}": /{etymon}/')
+                print(f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/')
+                reflex.trace_changes()
+                print('\n')
+        for concept, etymon, reflex in correct:
+            hyp = reflex.form
+            print(f'"{concept}": /{etymon}/')
+            print(f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)')
+            if print_correct:
+                reflex.trace_changes()
+            print('\n')  
+
+# if __name__ == "__main__":
+#     parser = argparse.ArgumentParser()
+#     parser.add_argument('-i', '--input', required=True, help="Input file path")
+#     parser.add_argument('-p', '--parent', required=True, help="Name of parent language")
+#     parser.add_argument('-l', '--langs', required=True, nargs='+', help="Names of daughter languages to test")
+#     parser.add_argument('-o', '--output', required=True, help="Output file path")
+#     args = parser.parse_args()
+#     input_file = args.input_file
+#     output_file = args.output_file
+#     parent = args.parent
+#     langs = args.langs
+
+#     test_data = load_reconstruction_file(input_file, output_file, parent)
+#     test_forms(langs, func)
+
+# input_file = '/Users/phgeorgis/Documents/Projects/Reconstruction/Slavic/SlavicReconstruction.csv'
+# output_file='/Users/phgeorgis/Documents/Projects/Reconstruction/Slavic/SlavicEvolution.csv'
+# parent = 'Proto-Slavic'
+# test_data = load_reconstruction_file(input_file, output_file, parent)

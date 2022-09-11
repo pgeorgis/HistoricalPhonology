@@ -186,6 +186,19 @@ def Latin2WesternRomance(word):
     #/l/ -> /j/ in clusters (before other consonants besides /t/?)
     word.sub('l(?=[t])', 'j', description='/l/ -> /j/ in clusters')
 
+    #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+    word.multisub(
+        patterns=[
+            '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwrl])d(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
+        repls=['', '', '', 'β', 'ð', 'ɣ'],
+        description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
+    )
+
     return word
 
 
@@ -207,18 +220,12 @@ def Latin2GalloRomance(word):
     # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
-    word.multisub(
-        patterns=['ˈɛ(?=$|[ptkbdɡfθsʃβvðzʒmnŋrl][aeɛioɔu])', 'ˈɔ(?=$|[ptkbdɡfθsʃvðzʒmnŋrl][aeɛioɔu])'], #jwʎ
-        repls=['jˈe', 'wˈo'],
-        description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables'
-    )
+    word.sub_syl('ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
+    word.sub_syl('ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
-    word.multisub(
-        patterns=['ˈɛ(?=[jʃʒʎ][ptkbdɡfθsʃβvðzʒmnŋrlʎjw])', 'ˈɔ(?=[jʃʒʎ(lʲ)][ptkbdɡfθsʃvðzʒmnŋrlʎjw])'],
-        repls=['jˈe', 'wˈo'],
-        description='Diphthongizatio: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables'
-    )
+    word.sub_syl('ˈɛ(?=[jʃʒʎ(lʲ)])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
+    word.sub_syl('ˈɔ(?=[jʃʒʎ(lʲ)])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
 
     #Simplify resulting triphthongs (middle vowel deleted)
     word.multisub(
@@ -234,8 +241,7 @@ def Latin2GalloRomance(word):
     word.sub('ʎʎ', 'ʎ', description='/ʎʎ/ -> /ʎ/')
 
     #Lengthening of vowels in stressed, open syllables
-    word.sub('(?<=ˈ[aeɛioɔu])(?=($|[ptkbdɡfθsʃβvðzʒmnŋrlʎjw][aeɛioɔu]))', 'ː', description='Lengthening of vowels in stressed, open syllables')
-
+    word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of vowels in stressed, open syllables')
 
     #Loss of final unstressed vowels except /a/
     word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
@@ -269,6 +275,7 @@ def Latin2GalloRomance(word):
     #     patterns=['[tθ][aeɛioɔu]?[kɡɣʦj]', '[dð][aeɛioɔu]?[kɡɣʦj]'],
     #     repls=['ʤ', 'ʤ'],
     # )
+    word.sub('dɡ', 'ʤ')
 
     return word
 
@@ -339,19 +346,6 @@ def Latin2IberianRomance(word):
 
     #/rʲ/ -> /jr/
     word.sub('rʲ', 'jr')
-
-    #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-    word.multisub(
-        patterns=[
-            '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrl])d(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', '', 'β', 'ð', 'ɣ'],
-        description='Second lenition: intervocalic /b, d, ɡ/ -> /β, ð, ɣ/'
-    )
 
     #Final /-ono/ -> /-on/ (unsure)
     word.sub('ono$', 'on', description='Final /-ono/ -> /-on/')
@@ -860,32 +854,31 @@ def Latin2OldFrench(word):
     #Other patalized consonants lose palatalization
     word.sub('ʲ', '', description='Loss of remaining palatalization')
 
-    #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
-    word.multisub(
-        patterns=[
-            'ˈeː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])',
-            'ˈoː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])',
-            'ˈaː?(?=$|[mnɲŋ][aeɛəioɔu]|[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])'],
-            #'ˈeː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)', 
-            #'ˈoː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)',
-            #'ˈaː?(?=([mnɲŋ]?[ptkbdɡfvsz]?[rlw]?[aeɛəioɔu])|$)'],
-        repls=['ˈej', 'ˈow', 'ˈae̯'],
-        description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal'
-    )
-
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of vowel length')
 
+    #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
+    word.sub_syl('ˈe[^mnɲŋʎjʃʒʧʤ]', 'ˈej', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
+    word.sub_syl('ˈo[^mnɲŋʎjʃʒʧʤ]', 'ˈow', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
+    word.sub_syl('ˈa[^nmnɲŋʎjʃʒʧʤ]', 'ˈae̯', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
+
     #Second lenition
     #voiced stops and unvoiced fricatives become voiced fricatives (/ð/, /v/, /j/); unvoiced stops become voiced stops. /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
-    #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
+    #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/ before unstressed vowels
+    # def FrenchSecondLenition(form):
+    #     for target, result in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['v', 'ð', 'j', 'b', 'd', 'ɡ']):
+    #         form = re.sub(f'(?<=[aeɛioɔuy]){target}', result, form)
+    #     return form
+    
+    # word.transform(FrenchSecondLenition, description='French second lenition: intervocalic /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/ before unstressed vowels')
+    
     # word.sub('(?<=[aeɛioɔu])b(?!$)', 'v', description='')
     # word.sub('(?<=[aeɛioɔu])d(?!$)', 'ð', description='')
-    word.multisub(
-        patterns=['(?<=[aeɛioɔuy])ɣ(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ɣ(?![ˈaeɛioɔuy])'],
-        repls=['j', 'j'],
-        description='Second lenition: intervocalic /ɣ/ -> /j/ before unstressed vowels and post-vocalically'
-    )
+    # word.multisub(
+    #     patterns=['(?<=[aeɛioɔuy])ɣ(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ɣ(?![ˈaeɛioɔuy])'],
+    #     repls=['j', 'j'],
+    #     description='Second lenition: intervocalic /ɣ/ -> /j/ before unstressed vowels and post-vocalically'
+    # )
     #word.sub('(?<=[aeɛioɔu])ɣ(?![aeɛioɔuy])', 'j', description='Second lenition: intervocalic /ɣ/ deleted, other post-vocalic /ɣ/ -> /j/')
     # word.sub('(?<=[aeɛioɔu])p(?!$)', 'b', description='')
     # word.sub('(?<=[aeɛioɔu])t(?!$)', 'd', description='')
@@ -1024,7 +1017,7 @@ def Latin2OldFrench(word):
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
     #Stressed /a/ -> /e/ in open syllables
-    word.sub('ˈa(?=($|ˈ?[aeɛəioɔuy]))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables')
+    word.sub_syl('ˈa[^̃jw]', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
     
     #Loss of /s/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')
@@ -1094,8 +1087,9 @@ def Latin2OldFrench(word):
     #/wɛ/ -> /œ/ in open syllables, unless /j/ follows
     #/wɛj/ -> /œj/ in closed syllables (unsure)
     #word.sub('wˈ?ɛj(?=($|[ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][aeɛəioɔuy]))', 'œj', description='')
-    word.sub('wˈ?ɛj(?![aeɛəioɔuy])', 'œj', description='/wɛj/ -> /œj/ in closed syllables')
-    word.sub('wˈ?ɛ(?=($|[ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][aeɛəioɔuy]))', 'œ', description='/wɛ/ -> /œ/ in open syllables')
+    #word.sub('wˈ?ɛj(?![aeɛəioɔuy])', 'œj', description='/wɛj/ -> /œj/ in closed syllables')
+    word.sub_syl('wˈ?ɛj', 'œj', syl_type='CLOSED', description='/wɛj/ -> /œj/ in closed syllables')
+    #word.sub_syl('wˈ?ɛ(?!j)', 'œ', syl_type='OPEN', description='/wɛ/ -> /œ/ in open syllables')
 
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
     word.multisub(
@@ -1155,7 +1149,7 @@ def Latin2MiddleFrench(word, metropolitan=True):
         word.sub('ej', 'ɛ', description='Metropolitan: /ej/ -> /ɛ/')
 
     #Denasalization of nasal vowels in open syllables
-    word.sub('̃(?=[mnɲŋ]ˈ?[aeɛəioɔuy])', '', description='Denasalization of nasal vowels in open syllables')
+    word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
 
     #Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
     word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/')
@@ -1231,27 +1225,17 @@ def Latin2ModernFrench(word, metropolitan=True):
         #/ɛː/ -> /ɛ/
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
 
-    #Raise vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
-    word.multisub(
-        patterns=[
-            'ɛ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))', 
-            'ɔ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))', 
-            'œ(?=($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))'],
-        repls=['e', 'e', 'ø'],
-        description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/'
-    )
+    #Raise oral vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+    word.sub_syl('ɛ$', 'e', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
-    word.multisub(
-        patterns=[
-            'e(?!($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))',
-            'ø(?!($|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][aeɛəioɔuy]))'],
-        repls=['ɛ', 'œ'],
-        description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/'
-    )
+    word.sub_syl('e[^̃jw]', 'ɛ', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl('ø[^̃jw]', 'œ', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
 
     #Vowel changes before syllable-final /ʁ/ (unsure)
-    word.sub('o(?=(ʁ$|[ptkbdɡfsʃvzʒʁlʎjwmnɲŋ][ptkbdɡfsʃvzʒʁlʎjwmnɲŋ]))', 'ɔ', description='Vowel changes before syllable-final /ʁ/')
+    word.sub_syl('oʁ$', 'ɔʁ', syl_type='CLOSED', description='Vowel changes before syllable-final /ʁ/')
     
     if metropolitan:
         word.set_stage('Modern Metropolitan French')
@@ -1414,9 +1398,9 @@ def Latin2Italian(word):
     #word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
     
     #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
-    word.sub('(?<![ʧʤ])ˈɔ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'wˈɔ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
-    word.sub('(?<![ʧʤ])ˈɛ(?![ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ])', 'jˈɛ', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
-
+    word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
+    word.sub_syl('(?<![ʧʤ])ˈɛ', 'jˈɛ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
+    
     #/aw/ -> /ɔ/
     word.sub('aw', 'ɔ')
 

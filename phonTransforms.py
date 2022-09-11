@@ -5,7 +5,7 @@ import random
 
 sys.path.insert(0, '../LinguisticPhylogenetics/')
 from phonDist import *
-# #from phonDist import consonants, vowels, glides, all_sounds, diacritics, segment_word, strip_ch, is_consonant, is_vowel, is_glide
+
 
 #Functions related to syllable types
 def isSyllabic(segment):
@@ -205,7 +205,6 @@ def closedSyl(syl):
     else:
         return False
 
-
 #General phonological functions
 def degeminate(word, phones):
     for phone in phones:
@@ -213,14 +212,8 @@ def degeminate(word, phones):
         word = re.sub(f'{phone}ː', phone, word)
     return word
 
-def final_devoicing(word, phones):
+def finalDevoicing(word, phones):
     devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ'}
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word
-
-
-if __name__ == "__main__":
-    word = sys.argv[1]
-    syllables = sylTypes(word)
-    print(syllables)

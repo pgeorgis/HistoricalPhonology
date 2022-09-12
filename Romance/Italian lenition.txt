@@ -1,0 +1,77 @@
+NO LENITION
+ˈado			grado
+ˈakr			sacro
+ˈako			spettacolo
+ˈapo			capo
+ˈapr			capra
+ˈato			lato, prato, soldato
+ˈeta			seta
+ˈetr			vetro
+ˈɛko			cieco
+ˈɛtr			pietra
+ˈiko			amico
+ˈita			vita
+ˈɔko			fuoco, gioco, cuoco, poco
+ˈuto			barbuto, seduto
+apˈe			capello, sapere
+apˈu			saputo
+ako			farmaco
+ikˈu			sicuro
+otˈe			potere
+
+LENITION
+ˈako			lago, ago
+ˈakr			magro
+ˈata			strada
+ˈatr			padre, madre, ladro
+ˈeɡr			nero
+ˈika			spiga, fegato
+ˈɔko			luogo
+ˈuka			lattuga
+abˈa			cavallo
+akˈa			pagare
+akˈo			dragone
+atˈe			padella
+
+
+/k/ -> /ɡ/			/k/	
+a_ˈa
+a_ˈo
+ˈa_a
+mˈa_r				sˈa_r
+ˈa_o (paroxytones only)
+
+
+/t/ -> /d/
+
+/p/ -> /b/
+
+/b/ -> /v/
+
+/ɡ/ -> /j/ -> ∅
+
+
+
+
+
+Lenition:
+- between stressed and unstressed /a/
+	/p, t, k, b/
+'(?<!ˈ)a{target}(?=ˈa)', 'a{reflex}'
+'(?<=ˈ)a{target}(?=a)', 'a{reflex}'
+
+
+- after unstressed /a/, before stressed /o/
+	/k/
+'(?<!ˈ)akˈo', 'aɡˈo'
+
+
+- after unstressed /a/, before stressed /e/
+	/t/
+'(?<!ˈ)atˈe', 'adˈe'
+
+- after stressed /a 
+
+
+No lenition:
+

@@ -997,9 +997,9 @@ def Latin2OldFrench(word):
 
     #Vowel changes before /r/ (unsure)
     word.multisub(
-        patterns=['er', 'ɛjr', 'ar'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'jɛr', 'e'],
-        description='Vowel changes before /r/: /er, ɛjr, ar/ -> /ejr, jɛr, e/'
+        patterns=['er', 'ɛjr', 'ar$'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'jɛr', 'a'],
+        description='Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/'
     )
 
     #/ej, ow, wo/ -> /oj, ew, we/
@@ -1017,7 +1017,7 @@ def Latin2OldFrench(word):
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
     #Stressed /a/ -> /e/ in open syllables
-    word.sub_syl('ˈa[^̃jw]', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
+    word.sub_syl('ˈa(?![̃jwʦʣ])', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
     
     #Loss of /s/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')

@@ -125,7 +125,7 @@ class Word:
         for pattern, repl in zip(patterns, repls):
             self.sub(pattern, repl, description)
 
-    def trace_changes(self, outfile=None):
+    def trace_changes(self):
         if len(self.forms) < 2:
             print(f'No changes to {self.etymon}')
             return #end function
@@ -150,13 +150,8 @@ class Word:
                     changes[-1] = prev_form + f' > {new}\t{new_desc}'
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
-        if outfile:
-            changes = re.sub(' > ', '\t', changes)
-            with open(outfile, 'w') as f:
-                f.write(changes)
-        else:
-            print(changes)
-
+        return changes
+        
 
 def load_reconstruction_file(input_file, parent, sep='\t'):
     contents = []
@@ -191,7 +186,7 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
     return test_data
 
 
-def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False):
+def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False, log=None):
     for lang in langs:
         correct = []
         incorrect = []
@@ -214,21 +209,34 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
-        print(f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)')
+        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
+        print(s)
         if print_incorrect:
             for concept, etymon, reflex, refs in incorrect:
                 hyp = reflex.form
-                print(f'"{concept}": /{etymon}/')
-                print(f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/')
-                reflex.trace_changes()
-                print('\n')
+                l1 = f'"{concept}": /{etymon}/'
+                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/'
+                print(l1)
+                print(l2)
+                changes = reflex.trace_changes()
+                print(f'{changes}\n')
+                s += '\n\n' + l1 + '\n' + l2 + '\n' + changes
+                
         for concept, etymon, reflex in correct:
             hyp = reflex.form
-            print(f'"{concept}": /{etymon}/')
-            print(f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)')
+            l1 = f'"{concept}": /{etymon}/'
+            l2 = f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)'
+            print(l1)
+            print(l2)
+            s += '\n\n' + l1 + '\n' + l2
             if print_correct:
-                reflex.trace_changes()
-            print('\n')  
+                changes = reflex.trace_changes()
+                s += '\n' + changes
+            print('\n')
+            
+        if log != None:
+            with open(log, 'w') as f:
+                f.write(s) 
 
 # if __name__ == "__main__":
 #     parser = argparse.ArgumentParser()

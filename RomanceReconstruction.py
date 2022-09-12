@@ -1535,7 +1535,7 @@ if __name__ == "__main__":
         lang = lang.upper()
         try:
             func = lang_functions[lang]
-            test_forms([lang], func, test_data, print_correct=trace_correct)
+            test_forms([lang], func, test_data, print_correct=trace_correct, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt')
             print('\n')
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')

@@ -281,6 +281,13 @@ def Latin2GalloRomance(word):
     # )
     word.sub('dɡ', 'ʤ')
 
+    #Insertion of homorganic stop between nasal and /r/
+    word.multisub(
+        patterns=['mr', 'nr', 'ŋr'],
+        repls=['mbr', 'ndr', 'ŋɡr'],
+        description='Insertion of homorganic stop between nasal and /r/'
+    )
+
     return word
 
 def Latin2IberianRomance(word):

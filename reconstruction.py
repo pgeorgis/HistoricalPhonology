@@ -1,5 +1,6 @@
 from collections import defaultdict
 import os, re
+from operator import lt, gt, le, ge, eq, ne
 from phonTransforms import Syllable, syllabify
 
 def strip_ch(string, to_remove):
@@ -77,8 +78,10 @@ class Word:
                     nxt_syl = [syl_j for syl_j in syllables if syl_j > syl]
                     if len(nxt_syl) > 0:
                         nxt_onset = ''.join(syllables[nxt_syl[0]].onset)
+                        nxt_nucleus = ''.join(syllables[nxt_syl[0]].nucleus)
                     else:
                         nxt_onset = ''
+                        nxt_nucleus = ''
                     prev_syl = [syl_j for syl_j in syllables if syl_j < syl]
                     if len(prev_syl) > 0:
                         prev_coda = ''.join(syllables[prev_syl[-1]].coda)
@@ -86,10 +89,10 @@ class Word:
                         prev_coda = ''
 
                     nucleus = ''.join(syllables[syl].syl)
-                    tr = prev_coda+nucleus+nxt_onset
+                    tr = prev_coda+nucleus+nxt_onset+nxt_nucleus
                     tr = re.sub(pattern, repl, tr)
                     tr = re.sub(f'^{prev_coda}', '', tr)
-                    tr = re.sub(f'{nxt_onset}$', '', tr)
+                    tr = re.sub(f'{nxt_onset+nxt_nucleus}$', '', tr)
                     new_form += tr
 
                 else:
@@ -99,6 +102,24 @@ class Word:
 
         self.transforms[len(self.forms)] = description
         self.add_form(new_form)
+    
+    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description=''):
+        """Performs substitution only in words with specified length in syllables"""
+        try:
+            op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
+            assert op in op_dict
+            op = op_dict[op]
+        except AssertionError:
+            raise ValueError('Error: operation must be one of {"<", ">", ">=", "<=", "=", "==", "!="}')
+        syllables = syllabify(self.forms[-1], g_open=g_open)
+        Nsyl = len(syllables)
+        if op(Nsyl, n_syl):
+            new_form = re.sub(pattern, repl, self.forms[-1])
+            self.transforms[len(self.forms)] = description
+            self.add_form(new_form)
+
+
+
     
     def multisub(self, patterns, repls, description=''):
         for pattern, repl in zip(patterns, repls):

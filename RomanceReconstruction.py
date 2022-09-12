@@ -334,7 +334,7 @@ def Latin2IberianRomance(word):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[tdsz]ʦ', 'rs'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtdsz]ʦ', 'rs'],
         repls=[r'\2', 'ʦ', 'ss'],
         description='Simplification of consonant clusters'
     )

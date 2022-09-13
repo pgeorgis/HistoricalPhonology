@@ -1123,8 +1123,8 @@ def Latin2OldFrench(word):
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
     word.sub_syl('(?<![jw])ɛl', 'ɛal', syl_type='CLOSED', description='/ɛl/ -> /ɛal/ in closed syllables')
     
-    #/wɛl/ -> /wɛw/ in closed syllables, then /wɛw/ dissimilates to /jɛw/
-    word.sub_syl('(?<=[wj])ɛl', 'ɛw', syl_type='CLOSED', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
+    #/wɛl/ -> /wɛw/ in non-final closed syllables, then /wɛw/ dissimilates to /jɛw/
+    word.sub_syl('(?<=[wj])ɛl(?!$)', 'ɛw', syl_type='CLOSED', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
     #word.sub('(?<=[wj])ɛl(?=$|[ptkbdɡfvszʃʒnmŋ]{2,}|[ʦʧʤ])', 'ɛw', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
     word.sub(r'w(ˈ?[ɛe])w', r'j\1w', description='Dissimilation: /wɛw, wew/ --> /jɛw, jew/')
 
@@ -1134,10 +1134,9 @@ def Latin2OldFrench(word):
             'ɛal$',
             'al(?=[ptkbdɡfvszʃʒnmŋ][aeɛəioɔuy])',
             'al(?=[nmŋ])',
-            'ɛl$',
             '(?<=[ɔo])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])',
             '(?<=[iuy])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])'],
-        repls=['ɛaw', 'aw', 'aw', 'ɛw', 'w', 'w'],
+        repls=['ɛaw', 'aw', 'aw', 'w', 'w'],
         description='/l/ -> /w/ in certain closed syllables'
     )
     word.sub('(?<=[iuy])w(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])', '', description='/w/ deleted after high vowels')

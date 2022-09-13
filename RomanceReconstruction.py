@@ -840,10 +840,10 @@ def Latin2OldFrench(word):
     )
 
     
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in open syllables')
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in open syllables')
-    #word.sub(r'(?<=[ʃʒʧʤ])(ˈ)?a(?!w)', r'\1ɛ', description='/a/ -> /ɛ/ after palatals in open syllables')
-
+    word.sub_syl(r'(?<=[ʃʒʧʤ])aː(?![wʣʦʧʤ])', r'ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in countertonic, open syllables')
+    word.sub_syl(r'(?<=[ʃʒʧʤ])a(?![ːwʣʦʧʤ])', r'ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in countertonic, open syllables')
+    word.sub_nsyl(r'(?<=[ʃʒʧʤ])ˈa([^̃ːw]{2,})', r'ˈɛ\1', n_syl=1, op='=', description='/a/ -> /ɛ/ after palatals in countertonic syllabes')
+    
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
 

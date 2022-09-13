@@ -186,11 +186,11 @@ def Latin2WesternRomance(word):
         patterns=[
             '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
+            #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', '', 'β', 'ð', 'ɣ'],
+        repls=['', '', 'β', 'ð', 'ɣ'],
         description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
     )
 

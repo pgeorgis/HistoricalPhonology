@@ -993,7 +993,7 @@ def Latin2OldFrench(word):
     word.sub('[ʦʣθðszɣ](?=[rlw])', 'j', description='Lenition of coronal continuants -> /j/ before approximants')
 
     #Loss of velar fricative /ɣ/ or lenition to /j/
-    word.sub('iɣ(?=ˈ?[aeɛəioɔuy])', 'ij', description='Intervocalic /ɣ/ -> /j/ after /i/') 
+    word.sub('(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])', 'j', description='/ɣ/ -> /j/ between non-back vowels') 
     word.sub('ɣ', '', description='Loss of velar fricative /ɣ/') #deleted elsewhere
 
     #Loss of dental fricatives /θ, ð/ 

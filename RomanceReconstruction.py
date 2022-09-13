@@ -195,8 +195,15 @@ def Latin2WesternRomance(word):
     )
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals
-    word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdszrln])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals')
+    word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszrln])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals')
 
+    #Additional stop cluster reduction
+    word.multisub(
+        patterns=['dɡ', r'([pb])([tdʦʣsz])'],
+        repls=['ʤ', r'\2'],
+        description='Stop cluster reduction'
+    )
+    
     return word
 
 
@@ -833,8 +840,8 @@ def Latin2OldFrench(word):
     )
 
     
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?!w)', r'\1ɛ', syl_type='OPEN', description='/a/ -> /ɛ/ after palatals in open syllables')
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːw])', r'\1ɛ', syl_type='OPEN', description='/a/ -> /ɛ/ after palatals in open syllables')
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in open syllables')
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in open syllables')
     #word.sub(r'(?<=[ʃʒʧʤ])(ˈ)?a(?!w)', r'\1ɛ', description='/a/ -> /ɛ/ after palatals in open syllables')
 
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
@@ -985,8 +992,8 @@ def Latin2OldFrench(word):
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
 
-    #Final /f, p, k/ deleted before /s, t/
-    word.sub('[fpk](?=[st]$)', '', description='Final /f, p, k/ deleted before /s, t/')
+    #Final /f, p, k/ deleted before coronals /t, ʦ, s/
+    word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
     #Lenition of /θ, ð, ɣ/ -> /j/ before /r/ (unsure but seems to work, e.g. père)
     #Lenition of coronal continuants -> /j/ before approximants
@@ -1135,11 +1142,11 @@ def Latin2OldFrench(word):
     )
     word.sub('(?<=[iuy])w(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])', '', description='/w/ deleted after high vowels')
 
-    #/ʦ, ʧ, ʤ/ -> /s, ʃ, ʒ/
+    #/ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʧ', 'ʤ'],
-        repls=['s', 'ʃ', 'ʒ'],
-        description='Despirantization: /ʦ, ʧ, ʤ/ -> /s, ʃ, ʒ/'
+        repls=['s̪', 'ʃ', 'ʒ'],
+        description='Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/'
     )
 
     #syllable final consonant loss: how to represent? example?
@@ -1178,9 +1185,10 @@ def Latin2MiddleFrench(word, metropolitan=True):
 
     #/uN/ -> /ɔN/
     word.sub('u(?=[nmɲŋ])', 'ɔ', description='/uN/ -> /ɔN/')
-    
-    #apical /s/ <s> and dental/alveolar /s/ <c> merged
 
+    #Apical /s/ <s> and dental/alveolar /s/ <c, ç> merged
+    word.sub('s̪', 's', description='Apical /s/ <s> and dental /s̪/ <c, ç> merged')
+    
     return word
 
 def Latin2ModernFrench(word, metropolitan=True):
@@ -1196,7 +1204,7 @@ def Latin2ModernFrench(word, metropolitan=True):
     word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ -> /wa/')
 
     #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
-    word.sub('[ptsʃ]$', '', description='Deletion of most final consonants')
+    word.sub('[pts]$', '', description='Deletion of most final consonants')
 
     #final /r/ deleted only in certain contexts
     word.sub('(?<=e)r$', '', description='Deletion of final /r/ after /e/')
@@ -1250,8 +1258,8 @@ def Latin2ModernFrench(word, metropolitan=True):
     word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
-    word.sub_syl('e[^̃jw]', 'ɛ', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
-    word.sub_syl('ø[^̃jw]', 'œ', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'e([^̃jw])', r'ɛ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'ø([^̃jw])', r'œ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
 
     #Vowel changes before syllable-final /ʁ/ (unsure)
     word.sub_syl('oʁ$', 'ɔʁ', syl_type='CLOSED', description='Vowel changes before syllable-final /ʁ/')

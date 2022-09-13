@@ -832,7 +832,12 @@ def Latin2OldFrench(word):
         description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
     )
 
-    #/oːj/ -> /uːj/ (unsure, but necessary for ploja>pluie)
+    
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?!w)', r'\1ɛ', syl_type='OPEN', description='/a/ -> /ɛ/ after palatals in open syllables')
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːw])', r'\1ɛ', syl_type='OPEN', description='/a/ -> /ɛ/ after palatals in open syllables')
+    #word.sub(r'(?<=[ʃʒʧʤ])(ˈ)?a(?!w)', r'\1ɛ', description='/a/ -> /ɛ/ after palatals in open syllables')
+
+    #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
 
     #Palatalization spreading
@@ -1031,11 +1036,14 @@ def Latin2OldFrench(word):
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
     #Stressed /a/ -> /e/ in open syllables
-    word.sub_syl('ˈa(?![̃jwʦʣ])', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
-    
+    word.sub_syl('(?<!j)ˈa(?![̃jwʦʣʤ])', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
+
     #Loss of /s/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')
 
+    #Unstressed /e/ -> /ə/
+    word.sub_syl('[eɛ](?![ː̃])', 'ə', syl_type='UNSTRESSED', description='Unstressed /e/ -> /ə/')
+    
     #/u/ -> /y/
     word.sub('u', 'y')
 
@@ -1536,6 +1544,8 @@ if __name__ == "__main__":
     if trace_correct != True:
         if trace_correct.lower() in ['0', 'false', 'no', 'n']:
             trace_correct = False
+        elif trace_correct.lower() in ['1', 'true', 'yes', 'y']:
+            trace_correct = True
         else:
             trace_correct = True
 

@@ -1131,13 +1131,13 @@ def Latin2OldFrench(word):
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
     word.multisub(
         patterns=[
-            'al$',
+            'ɛal$',
             'al(?=[ptkbdɡfvszʃʒnmŋ][aeɛəioɔuy])',
             'al(?=[nmŋ])',
             'ɛl$',
             '(?<=[ɔo])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])',
             '(?<=[iuy])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])'],
-        repls=['aw', 'aw', 'aw', 'ɛw', 'w', 'w'],
+        repls=['ɛaw', 'aw', 'aw', 'ɛw', 'w', 'w'],
         description='/l/ -> /w/ in certain closed syllables'
     )
     word.sub('(?<=[iuy])w(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])', '', description='/w/ deleted after high vowels')

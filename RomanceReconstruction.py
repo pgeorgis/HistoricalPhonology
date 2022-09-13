@@ -1094,8 +1094,8 @@ def Latin2OldFrench(word):
     word.sub('(?<=[ʃʒj])aj', 'i', description='/Jaj/ -> /i/')
     word.sub('aj', 'ɛ', description='/aj/ -> /ɛ/')
 
-    #/el/ -> /ɛw/ (but not /jel/)
-    word.sub('(?<!j)el', 'ɛw', description='/el/ -> /ɛw/')
+    #Word-final /el/ -> /ɛw/ (but not /jel/)
+    word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
     #/e/ -> /ɛ/ in other closed syllables
     word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
 

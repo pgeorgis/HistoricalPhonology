@@ -361,6 +361,9 @@ def Latin2IberianRomance(word):
     #Final /-ono/ -> /-on/ (unsure)
     word.sub('ono$', 'on', description='Final /-ono/ -> /-on/')
 
+    #Simplification of double vowels in hiatus
+    word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
+
     return word
 
 
@@ -517,9 +520,6 @@ def Latin2Spanish(word):
 
     #Vowel inversion in certain -er verbs
     word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
-
-    #Simplification of double vowels in hiatus
-    word.sub(r'([aeiou])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
     #/j/ deleted between identical vowels
     word.sub(r'([aeiou])j(ˈ)?\1', r'\1\2\1', description='/j/ deleted between identical vowels')

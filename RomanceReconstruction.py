@@ -825,9 +825,9 @@ def Latin2OldFrench(word):
     #/β/ -> /v/
     word.sub('β', 'v')
 
-    #/j/ -> /ʤ/ word initially, or medially when preceded by a consonant
+    #/j/ -> /ʤ/ word initially, or medially when preceded by certain consonants
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ])j'],
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
         repls=['ʤ', 'ʤ'],
         description='/j/ -> /ʤ/ word initially, or medially when preceded by a consonant'
     )
@@ -877,8 +877,8 @@ def Latin2OldFrench(word):
     #/bʲ, vʲ/ -> /ʤ/
     #/mʲ/ -> /nʤ/
     word.multisub(
-        patterns=['(?<=.)[pf][jʲ]', '(?<=.)[bv][jʲ]', '(?<=.)m[jʲ]'],
-        repls=['ʧ', 'ʤ', 'nʤ'],
+        patterns=['(?<=.)[pf][jʲ]', '(?<=.)[bv][jʲ]$', '(?<=.)[bv][jʲ]', '(?<=.)m[jʲ]$', '(?<=.)m[jʲ]'],
+        repls=['ʧ', 'ʤə', 'ʤ', 'nʤə', 'nʤ'],
         description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
     )
     
@@ -1043,8 +1043,8 @@ def Latin2OldFrench(word):
     #Unstressed word-final /a/ -> /ə/
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
-    #Stressed /a/ -> /e/ in open syllables
-    word.sub_syl('(?<!j)ˈa(?![̃jwʦʣʤ])', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
+    #Stressed /a/ -> /e/ in final open syllables
+    word.sub('(?<!j)ˈa$', 'ˈe', description='Stressed /a/ -> /e/ in final open syllables')
 
     #Loss of /s/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')

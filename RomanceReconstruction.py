@@ -569,6 +569,13 @@ def Latin2GalicianPortuguese(word):
         description='Unstressed /ɛ, ɔ/ -> /e, o/'
     )
 
+    #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+    word.multisub(
+        patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],
+        repls=['rr', 'rr', 'ɾ', 'r'],
+        description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
+    )
+
     return word
 
 def Latin2Galician(word):
@@ -631,14 +638,10 @@ def Latin2Portuguese(word):
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nr])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, r, l/')
+    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
 
-    #/r/ -> /ʁ/ when geminate, word-initial or post-nasal; else /ɾ/
-    word.multisub(
-        patterns=['rr', '^r', '(?<=[mnɲŋ])r', 'r'],
-        repls=['ʁ', 'ʁ', 'ʁ', 'ɾ'],
-        description='/r/ -> /ʁ/ when geminate, word-initial or post-nasal; else /ɾ/'
-    )
+    #/r/ -> /ʁ/
+    word.sub('r', 'ʁ')
 
     # #Vowel nasalization before syllable-final nasal consonants
     # word.multisub(

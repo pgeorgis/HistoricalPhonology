@@ -39,17 +39,15 @@ def Latin2Romance(word):
     #/uɔ/ -> /ɔ/ (unsure of timing)
     word.sub('uɔ', 'ɔ')
 
-    #/ɪV, iV, eV/ -> /jV/ -> /ʲV/
-    word.multisub(
-        patterns=['(?<=^)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', '(?<=ʲ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])'],
-        repls=['j', 'j'],
-        description='Diphthongization of /ɪ, i, e/ + V'
-    )
-    word.sub('(?<![ˈʎɲv])[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'ʲ', description='Palatalization: C + /i, ɪ, e/ + V -> CʲV')
-    word.sub('lʲj', 'ʎʎ', description='Palatal cluster simplification')
+    #Diphthongization: /[iɪe]V/ -> /jV/
+    word.sub('(?<!ˈ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /[iɪe]V/ -> /jV/')
 
-    #/nʲ/ -> /ɲ/
-    word.sub('nʲː?', 'ɲ', description='Palatal fortition: /nʲ/ -> /ɲ/')
+    #Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+    word.multisub(
+        patterns=['(?<=[tdr])j', 'nj', 'lʲj'],
+        repls=['ʲ', 'ɲ', 'ʎʎ'],
+        description='Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/'
+    )
 
     #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
     word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
@@ -156,7 +154,7 @@ def Latin2WesternRomance(word):
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
-        patterns=['(?<!ŋ)ɡn', '[ɡɣ]n', 'nm', 'mb(?!ʲ)', 'bn'],
+        patterns=['(?<!ŋ)ɡn', '[ɡɣ]n', 'nm', 'mb(?![jʲ])', 'bn'],
         repls=['ɲɲ', 'ɲ', 'mm', 'mm', 'nn'],
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )
@@ -263,9 +261,10 @@ def Latin2GalloRomance(word):
 
     #Loss of intervocalic /v/ or /β/ adjacent to rounded vowel
     word.multisub(
-        patterns=[r'(?<=[oɔuy])(ː)?[vβ]ʲ(?=[aɛeioɔuy])', r'(?<=[oɔuy])(ː)?[vβ](?=[aɛeioɔuy])', '(?<=[aɛeioɔuy])(ː)?[vβ]ʲ(?=ˈ?[oɔuy])', '(?<=[aɛeioɔuy])(ː)?[βv](?=ˈ?[oɔuy])'],
-        repls=[r'\1j', r'\1', r'\1j', r'\1'], 
-        description='Loss of intervocalic /v/ adjacent to rounded vowel')
+        patterns=[r'(?<=[oɔuy])(ː)?[vβ](?=[aɛeioɔuyjw])', '(?<=[aɛeioɔuyjw])(ː)?[βv](?=ˈ?[oɔuy])'],
+        repls=[r'\1', r'\1'], 
+        description='Loss of intervocalic /v/ adjacent to rounded vowel'
+    )
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
@@ -834,7 +833,7 @@ def Latin2OldFrench(word):
     )
 
     #/oːj/ -> /uːj/ (unsure, but necessary for ploja>pluie)
-    word.sub('oːj', r'uːj', description='/oːj/ -> /uːj/')
+    word.sub('oj', 'uj', description='/oj/ -> /uj/')
 
     #Palatalization spreading
     #/jC/ -> /jCʲ/
@@ -866,7 +865,7 @@ def Latin2OldFrench(word):
     #/bʲ, vʲ/ -> /ʤ/
     #/mʲ/ -> /nʤ/
     word.multisub(
-        patterns=['(?<=.)[pf]ʲ', '(?<=.)[bv]ʲ', '(?<=.)mʲ'],
+        patterns=['(?<=.)[pf][jʲ]', '(?<=.)[bv][jʲ]', '(?<=.)m[jʲ]'],
         repls=['ʧ', 'ʤ', 'nʤ'],
         description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
     )

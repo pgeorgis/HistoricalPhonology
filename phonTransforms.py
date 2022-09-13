@@ -85,6 +85,10 @@ class Syllable:
 def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
     segments = segment_word(word)
     syllabic_i = findSyllabic(segments)
+    try:
+        assert len(syllabic_i) >= 1
+    except AssertionError:
+        raise AssertionError(f'Error: no syllabic segments found in "{word}"')
     syllables = {i:[segments[i]] for i in syllabic_i}
     onsets, codas = [], []
     for i in syllables:

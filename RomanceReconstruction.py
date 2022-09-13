@@ -421,8 +421,8 @@ def Latin2Spanish(word):
         patterns=[
             #'e(?=[jʎɲ])', 
             '[aε](?=[j])', #ʎɲ 
-            'o(?=([mnpbβ]ʲ)|[jʎɲ])', 
-            'ɔ(?=([mnpbβ]ʲ)|[jʎɲ])'],
+            'o(?=([mpbβ]j)|[jʎɲ])', 
+            'ɔ(?=([mpbβ]j)|[jʎɲ])'],
         repls=[
             #'i', 
             'e', 'u', 'o'],

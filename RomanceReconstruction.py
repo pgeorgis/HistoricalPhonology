@@ -518,6 +518,12 @@ def Latin2Spanish(word):
     #Vowel inversion in certain -er verbs
     word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
 
+    #Simplification of double vowels in hiatus
+    word.sub(r'([aeiou])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
+
+    #/j/ deleted between identical vowels
+    word.sub(r'([aeiou])j(ˈ)?\1', r'\1\2\1', description='/j/ deleted between identical vowels')
+
     #MODERN SPANISH
     word.set_stage('Modern Spanish')
 

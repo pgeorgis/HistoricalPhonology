@@ -576,6 +576,12 @@ def Latin2Galician(word):
     word.set_stage('Medieval Galician')
     word.set_stage('Modern Galician')
 
+    #Word-final unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[ei]$', '(?<!ˈ)[ou]$', '(?<!ˈ)a$'],
+        repls=['ɪ', 'ʊ', 'ɐ'],
+        description='Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/'
+    )
 
     return word
 

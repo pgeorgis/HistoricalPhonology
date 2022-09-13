@@ -81,6 +81,7 @@ class Syllable:
         self.onset, self.nucleus, self.coda = splitSyl(self.segments)
         self.g_open = g_open
         self.type = sylType(syl, g_open=self.g_open)
+        self.stressed = 'STRESSED' if "ˈ" in self.syl else 'UNSTRESSED'
 
 def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
     segments = segment_word(word)

@@ -154,7 +154,7 @@ def Latin2WesternRomance(word):
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
-        patterns=['(?<!ŋ)ɡn', '[ɡɣ]n', 'nm', 'mb(?![jʲ])', 'bn'],
+        patterns=['(?<!ŋ)ɡn', '[ɡɣŋ]n', 'nm', 'mb(?![jʲ])', 'bn'],
         repls=['ɲɲ', 'ɲ', 'mm', 'mm', 'nn'],
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )

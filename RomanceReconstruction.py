@@ -988,12 +988,13 @@ def Latin2OldFrench(word):
     #Final /f, p, k/ deleted before /s, t/
     word.sub('[fpk](?=[st]$)', '', description='Final /f, p, k/ deleted before /s, t/')
 
-    #/ij/ -> /ej/ (unsure)
-    word.sub(r'i(ː)?j', r'e\1j', description='Lowering of /i/ to /e/ before /j/')
-
     #Lenition of /θ, ð, ɣ/ -> /j/ before /r/ (unsure but seems to work, e.g. père)
     #Lenition of coronal continuants -> /j/ before approximants
     word.sub('[ʦʣθðszɣ](?=[rlw])', 'j', description='Lenition of coronal continuants -> /j/ before approximants')
+
+    #Loss of velar fricative /ɣ/ or lenition to /j/
+    word.sub('iɣ(?=ˈ?[aeɛəioɔuy])', 'ij', description='Intervocalic /ɣ/ -> /j/ after /i/') 
+    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/') #deleted elsewhere
 
     #Loss of dental fricatives /θ, ð/ 
     word.multisub(
@@ -1005,8 +1006,8 @@ def Latin2OldFrench(word):
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
 
-    #Loss of velar fricative /ɣ/
-    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/') #deleted elsewhere
+    #/ij/ -> /ej/ word medially (unsure)
+    word.sub(r'i(ː)?j', r'e\1j', description='Lowering of /i/ to /e/ before /j/ word medially')
 
     #Resulting hiatus of double vowels simplified
     word.sub(r'([aeɛioɔuy])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')

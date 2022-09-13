@@ -1,4 +1,4 @@
-FRENCH: 64.5% [91/141] (average 11.4 changes)
+FRENCH: 65.2% [92/141] (average 11.5 changes)
 
 "I": /ˈɛɔ/
 	>FRENCH: */ʒje/ - /ʒə/
@@ -437,7 +437,7 @@ dwas > dwa	Deletion of most final consonants
 dwa		Final form
 
 "SAY-INF": /dˈiːkɛrɛ/
-	>FRENCH: */dijʁ/ - /diʁ/
+	>FRENCH: */dwaʁ/ - /diʁ/
 dˈiːkɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiːkɛrɛ > dˈikɛrɛ	Loss of vowel length distinctions
@@ -452,10 +452,16 @@ dˈiʣrɛ > dˈiʣr	Loss of final unstressed vowels except /a/
 dˈiʣr > dˈiʦr	/ʣ/ merges with /ʦ/
 STAGE 5: OLD FRENCH
 dˈiʦr > dˈijr	Lenition of coronal continuants -> /j/ before approximants
-dˈijr > dijr	Loss of distinctive stress
-STAGE 6: MODERN FRENCH
-dijr > dijʁ	/r/ -> /ʁ/
-dijʁ		Final form
+dˈijr > dˈejr	Lowering of /i/ to /e/ before /j/ word medially
+dˈejr > dˈojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+dˈojr > dojr	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+dojr > dwɛr	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+STAGE 7: EARLY MODERN FRENCH
+dwɛr > dwar	/wɛ/ -> /wa/
+STAGE 8: MODERN FRENCH
+dwar > dwaʁ	/r/ -> /ʁ/
+dwaʁ		Final form
 
 "GIVE-3SG": /dˈoːnat/
 	>FRENCH: */don/ - /dɔn/
@@ -530,31 +536,6 @@ fɛ̃mə > fɛmə	Denasalization of nasal vowels in open syllables
 STAGE 8: MODERN FRENCH
 fɛmə > fɛm	Elision of final /ə/ except after illicit consonant clusters
 fɛm		Final form
-
-"LIVER": /fˈiːkaːtʊ̃/
-	>FRENCH: */fi/ - /fwa/
-fˈiːkaːtʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːkaːtʊ̃ > fˈikatʊ̃	Loss of vowel length distinctions
-fˈikatʊ̃ > fˈikatʊ	Loss of final nasalization
-STAGE 2: WESTERN ROMANCE
-fˈikatʊ > fˈikato	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-fˈikato > fˈiɡado	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-fˈiɡado > fˈiɣaðo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 3: GALLO-ROMANCE
-fˈiɣaðo > fˈiːɣaðo	Lengthening of vowels in stressed, open syllables
-fˈiːɣaðo > fˈiːɣað	Loss of final unstressed vowels except /a/
-fˈiːɣað > fˈiːɣaθ	Final obstruent devoicing
-STAGE 4: EARLY OLD FRENCH
-fˈiːɣaθ > fˈiɣaθ	Loss of vowel length
-fˈiɣaθ > fˈiɣəθ	Unstressed /a/ -> /ə/
-STAGE 5: OLD FRENCH
-fˈiɣəθ > fˈiɣə	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-fˈiɣə > fˈiə	Loss of velar fricative /ɣ/
-fˈiə > fiə	Loss of distinctive stress
-STAGE 6: MODERN FRENCH
-fiə > fi	Elision of final /ə/ except after illicit consonant clusters
-fi		Final form
 
 "YELLOW": /ɡˈaɫbɪnʊ̃/
 	>FRENCH: */ʒovɑ̃/ - /ʒon/
@@ -1229,7 +1210,7 @@ vijˈenti > vijˈent	Loss of final unstressed vowels except /a/
 STAGE 5: EARLY OLD FRENCH
 vijˈent > vijˈẽnt	Vowel nasalization
 STAGE 6: OLD FRENCH
-vijˈẽnt > vejˈẽnt	Lowering of /i/ to /e/ before /j/
+vijˈẽnt > vejˈẽnt	Lowering of /i/ to /e/ before /j/ word medially
 vejˈẽnt > vojˈẽnt	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 vojˈẽnt > vojẽnt	Loss of distinctive stress
 STAGE 7: LATE OLD FRENCH
@@ -1962,6 +1943,37 @@ fɛːtə > fɛːt	Elision of final /ə/ except after illicit consonant clusters
 fɛːt > fɛt	Metropolitan merger of /ɛː/ with /ɛ/
 fɛt		Final form
 
+"LIVER": /fˈiːkaːtʊ̃/
+	>FRENCH: /fwa/ (19 changes)
+fˈiːkaːtʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːkaːtʊ̃ > fˈikatʊ̃	Loss of vowel length distinctions
+fˈikatʊ̃ > fˈikatʊ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+fˈikatʊ > fˈikato	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+fˈikato > fˈiɡado	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+fˈiɡado > fˈiɣaðo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: GALLO-ROMANCE
+fˈiɣaðo > fˈiːɣaðo	Lengthening of vowels in stressed, open syllables
+fˈiːɣaðo > fˈiːɣað	Loss of final unstressed vowels except /a/
+fˈiːɣað > fˈiːɣaθ	Final obstruent devoicing
+STAGE 4: EARLY OLD FRENCH
+fˈiːɣaθ > fˈiɣaθ	Loss of vowel length
+fˈiɣaθ > fˈiɣəθ	Unstressed /a/ -> /ə/
+STAGE 5: OLD FRENCH
+fˈiɣəθ > fˈijəθ	Intervocalic /ɣ/ -> /j/ after /i/
+fˈijəθ > fˈijə	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+fˈijə > fˈejə	Lowering of /i/ to /e/ before /j/ word medially
+fˈejə > fˈojə	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+fˈojə > fojə	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+fojə > fwɛə	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+STAGE 7: EARLY MODERN FRENCH
+fwɛə > fwaə	/wɛ/ -> /wa/
+STAGE 8: MODERN FRENCH
+fwaə > fwa	Elision of final /ə/ except after illicit consonant clusters
+fwa		Final form
+
 "DAUGHTER": /fˈiːlʲia/
 	>FRENCH: /fij/ (10 changes)
 fˈiːlʲia		Etymon
@@ -2151,7 +2163,7 @@ frˈiːjo > frˈiːj	Loss of final unstressed vowels except /a/
 STAGE 5: EARLY OLD FRENCH
 frˈiːj > frˈij	Loss of vowel length
 STAGE 6: OLD FRENCH
-frˈij > frˈej	Lowering of /i/ to /e/ before /j/
+frˈij > frˈej	Lowering of /i/ to /e/ before /j/ word medially
 frˈej > frˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 frˈoj > froj	Loss of distinctive stress
 STAGE 7: LATE OLD FRENCH
@@ -3086,28 +3098,29 @@ STAGE 5: LATE OLD FRENCH
 sek > sɛk	/e/ -> /ɛ/ in closed syllables
 sɛk		Final form
 
-"EAR OF GRAIN": /spˈiːka/
-	>FRENCH: /epi/ (14 changes)
-spˈiːka		Etymon
+"EAR OF GRAIN": /spˈiːkʊ̃/
+	>FRENCH: /epi/ (15 changes)
+spˈiːkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-spˈiːka > spˈika	Loss of vowel length distinctions
+spˈiːkʊ̃ > spˈikʊ̃	Loss of vowel length distinctions
+spˈikʊ̃ > spˈikʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-spˈika > spˈiɡa	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-spˈiɡa > espˈiɡa	Word-initial epenthesis /sC/ -> /esC/
-espˈiɡa > espˈiɣa	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+spˈikʊ > spˈiko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+spˈiko > spˈiɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+spˈiɡo > espˈiɡo	Word-initial epenthesis /sC/ -> /esC/
+espˈiɡo > espˈiɣo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
 STAGE 3: GALLO-ROMANCE
-espˈiɣa > espˈiːɣa	Lengthening of vowels in stressed, open syllables
+espˈiɣo > espˈiːɣo	Lengthening of vowels in stressed, open syllables
+espˈiːɣo > espˈiːɣ	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
-espˈiːɣa > espˈiɣa	Loss of vowel length
-espˈiɣa > espˈiɣə	Unstressed /a/ -> /ə/
+espˈiːɣ > espˈiɣ	Loss of vowel length
 STAGE 5: OLD FRENCH
-espˈiɣə > espˈiə	Loss of velar fricative /ɣ/
-espˈiə > eːpˈiə	Loss of /s/ before another consonant, lengthens vowel
-eːpˈiə > eːpiə	Loss of distinctive stress
+espˈiɣ > espˈi	Loss of velar fricative /ɣ/
+espˈi > eːpˈi	Loss of /s/ before another consonant, lengthens vowel
+eːpˈi > eːpi	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
-eːpiə > ɛːpiə	/e/ -> /ɛ/ in closed syllables
+eːpi > ɛːpi	/e/ -> /ɛ/ in closed syllables
 STAGE 7: MODERN FRENCH
-ɛːpiə > ɛːpi	Elision of final /ə/ except after illicit consonant clusters
 ɛːpi > ɛpi	Metropolitan merger of /ɛː/ with /ɛ/
 ɛpi > epi	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
 epi		Final form
@@ -3235,7 +3248,7 @@ vˈiːa > vˈia	Loss of vowel length
 vˈia > vˈija	/j/ inserted between /i/ and /a/ in hiatus
 vˈija > vˈijə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
-vˈijə > vˈejə	Lowering of /i/ to /e/ before /j/
+vˈijə > vˈejə	Lowering of /i/ to /e/ before /j/ word medially
 vˈejə > vˈojə	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 vˈojə > vojə	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH

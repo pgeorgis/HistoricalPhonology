@@ -572,7 +572,7 @@ def Latin2GalicianPortuguese(word):
     return word
 
 def Latin2Galician(word):
-    word = Latin2IberianRomance(word)
+    word = Latin2GalicianPortuguese(word)
     word.set_stage('Medieval Galician')
     word.set_stage('Modern Galician')
 

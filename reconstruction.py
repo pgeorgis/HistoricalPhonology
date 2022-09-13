@@ -91,8 +91,10 @@ class Word:
                     nucleus = ''.join(syllables[syl].syl)
                     tr = prev_coda+nucleus+nxt_onset+nxt_nucleus
                     tr = re.sub(pattern, repl, tr)
-                    tr = re.sub(f'^{prev_coda}', '', tr)
-                    tr = re.sub(f'{nxt_onset+nxt_nucleus}$', '', tr)
+                    if prev_coda != '':
+                        tr = re.sub(f'^{prev_coda}', '', tr)
+                    if nxt_onset+nxt_nucleus != '':
+                        tr = re.sub(f'{nxt_onset+nxt_nucleus}$', '', tr)
                     new_form += tr
 
                 else:
@@ -233,7 +235,7 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
                 changes = reflex.trace_changes()
                 s += '\n' + changes
             print('\n')
-            
+
         if log != None:
             with open(log, 'w') as f:
                 f.write(s) 

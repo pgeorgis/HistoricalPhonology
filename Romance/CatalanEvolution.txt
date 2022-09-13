@@ -1,4 +1,4 @@
-CATALAN: 11.9% [13/109] (average 5.6 changes)
+CATALAN: 12.8% [14/109] (average 5.5 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */əɾjˈilʲlʲə/ - /ərʒˈilə/
@@ -263,16 +263,6 @@ kambʲˈaːr > kambʲˈaːɾ	/r/ -> /ɾ/
 kambʲˈaːɾ > kəmbʲˈaːɾ	/a/ -> /ə/
 kəmbʲˈaːɾ > kəmbʲˈaːɾə	// -> /ə/
 kəmbʲˈaːɾə		Final form
-
-"CHAMBER": /kˈamɛra/
-	>CATALAN: */kˈamɾə/ - /kˈambɾə/
-kˈamɛra		Etymon
-STAGE 1: WESTERN ROMANCE
-kˈamɛra > kˈamra	Loss of intertonic (unstressed, word medial) vowels except pretonic /a/
-STAGE 2: CATALAN
-kˈamra > kˈamɾa	/r/ -> /ɾ/
-kˈamɾa > kˈamɾə	/a/ -> /ə/
-kˈamɾə		Final form
 
 "DOG": /kˈanɛ̃/
 	>CATALAN: */kˈaː/ - /kˈa/
@@ -711,7 +701,7 @@ jəlˈaːɾ > jəlˈaːɾə	// -> /ə/
 jəlˈaːɾə		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃/
-	>CATALAN: */jˈenɾə/ - /ʒˈɛndɾə/
+	>CATALAN: */jˈendɾə/ - /ʒˈɛndɾə/
 ɡˈɛnɛrʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛnɛrʊ̃ > ɡˈɛnɛrʊ	Loss of final nasalization
@@ -723,11 +713,12 @@ jˈɛnɛrʊ > jˈɛnɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 jˈɛnɛro > jˈɛnro	Loss of intertonic (unstressed, word medial) vowels except pretonic /a/
 STAGE 4: GALLO-ROMANCE
 jˈɛnro > jˈɛnr	Loss of final unstressed vowels except /a/
+jˈɛnr > jˈɛndr	Insertion of homorganic stop between nasal and /r/
 STAGE 5: CATALAN
-jˈɛnr > jˈenr	/ɛ/ -> /e/
-jˈenr > jˈenɾ	/r/ -> /ɾ/
-jˈenɾ > jˈenɾə	// -> /ə/
-jˈenɾə		Final form
+jˈɛndr > jˈendr	/ɛ/ -> /e/
+jˈendr > jˈendɾ	/r/ -> /ɾ/
+jˈendɾ > jˈendɾə	// -> /ə/
+jˈendɾə		Final form
 
 "PEOPLE": /ɡˈɛntɛ̃/
 	>CATALAN: */jˈen/ - /ʒˈen/
@@ -1599,6 +1590,18 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: CATALAN
 ˈann > ˈaɲ	/nn/ -> /ɲ/
 ˈaɲ		Final form
+
+"CHAMBER": /kˈamɛra/
+	>CATALAN: /kˈambɾə/ (4 changes)
+kˈamɛra		Etymon
+STAGE 1: WESTERN ROMANCE
+kˈamɛra > kˈamra	Loss of intertonic (unstressed, word medial) vowels except pretonic /a/
+STAGE 2: GALLO-ROMANCE
+kˈamra > kˈambra	Insertion of homorganic stop between nasal and /r/
+STAGE 3: CATALAN
+kˈambra > kˈambɾa	/r/ -> /ɾ/
+kˈambɾa > kˈambɾə	/a/ -> /ə/
+kˈambɾə		Final form
 
 "SONG": /kˈantʊ̃/
 	>CATALAN: /kˈan/ (4 changes)

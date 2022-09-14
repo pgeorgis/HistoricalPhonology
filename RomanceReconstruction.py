@@ -598,7 +598,10 @@ def Latin2Galician(word):
 
     return word
 
-def Latin2Portuguese(word):
+def Latin2Portuguese(word, dialect='PRT'):
+    if dialect not in {'PRT', 'BRA'}:
+        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
+
     word = Latin2GalicianPortuguese(word)
     word.set_stage('Old Portuguese')
 
@@ -610,18 +613,20 @@ def Latin2Portuguese(word):
         patterns=[
             r"ˈ([aeiou])̃\1", #stressed nasal followed by identical oral vowel becomes a single nasal vowel
             r"([aeiou])ˈ\1̃", #stressed nasal following identical oral vowel becomes a single nasal vowel
-            r"ã[ou]", 
-            r"ã[ei]",
-            r"([aeiou])̃(ˈ?)a",
-            "ĩ(?=[aeiou])"
+            r"ã[ou]", #/ão, ãu/ -> nasal diphthong /ãw̃/
+            r"ã[ei]", #/ãe, ãi/ -> nasal diphthong /ãj̃/
+            r"õ[ei]", #/õe, õi/ -> nasal diphthong /õj̃/
+            r"([aeiou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
+            r"ĩ(?=[aeou])" #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
         ],
         repls=[
             r"ˈ\1̃",
             r"ˈ\1̃",
-            "ãw̃",
-            "ãj̃",
+            r"ãw̃",
+            r"ãj̃",
+            r"õj̃",
             r"\1\2a",
-            'iɲ'
+            r'ĩj̃'
         ],
         description='Resolution of nasal vowels in hiatus'
     )
@@ -648,26 +653,6 @@ def Latin2Portuguese(word):
 
     #/r/ -> /ʁ/
     word.sub('r', 'ʁ')
-
-    # #Vowel nasalization before syllable-final nasal consonants
-    # word.multisub(
-    #     patterns=[
-    #         r'a([mnɲŋ])(?!ˈ?[aeɛioɔu])',
-    #         r'[eɛ]([mnɲŋ])(?!ˈ?[aeɛioɔu])',
-    #         r'[oɔ]([mnɲŋ])(?!ˈ?[aeɛioɔu])',
-    #         r'u([mnɲŋ])(?!ˈ?[aeɛioɔu])'
-    #         ],
-    #     repls=[r'ɐ̃\1', r'ẽ\1', r'õ\1', r'ũ\1'],
-    #     description='Vowel nasalization before syllable-final nasal consonants'
-    # )
-
-    # #Deletion of nasal consonants after nasal vowels
-    # word.multisub(
-    #     patterns=['(?<=̃)[mnɲŋ](?!$)', '(?<=ẽ)[mnɲŋ]$', '(?<=[ɐou]̃)[mnɲŋ]$'],
-    #     repls=['', 'j̃', 'w̃'],
-    #     description='Nasal consonants after nasal vowels reduce to glides word-finally, delete elsewhere'
-    # )
-    # #word.sub('(?<=̃)[mnɲŋ]', '', description='Subsequent deletion of nasal consonants after nasal vowels')
 
     #Deletion of intervocalic /l, n/
     word.sub('(?<=[aeɛioɔu])[ln](?=ˈ?[aeɛioɔu])', '', description='Deletion of intervocalic /l, n/')
@@ -706,6 +691,13 @@ def Latin2Portuguese(word):
         repls=['ʃ', 'ʃ'], #ʒ
         description='/s, z/ -> /ʃ, ʒ/ word-finally'
     )
+
+    #Portugal (but not Brazil): 
+    if dialect == 'PRT':
+        #Nasal vowels in open syllables denasalize when following syllable starts with nasal
+        word.sub(r'̃(?=([mnɲŋ]|j̃)ˈ?[aɐeɛiɨoɔu])', r'', description='Nasal vowels in open syllables denasalize')
+        #/j̃/ undergoes fortition to /ɲ/ after /i/
+        word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
 
     #Diphthong shifts
     word.multisub(

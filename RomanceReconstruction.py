@@ -839,10 +839,10 @@ def Latin2OldFrench(word):
         description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
     )
 
-    
-    word.sub_syl(r'(?<=[ʃʒʧʤ])aː(?![wʣʦʧʤ])', r'ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in countertonic, open syllables')
-    word.sub_syl(r'(?<=[ʃʒʧʤ])a(?![ːwʣʦʧʤ])', r'ɛ', syl_type='OPEN', use_context=True, description='/a/ -> /ɛ/ after palatals in countertonic, open syllables')
-    word.sub_nsyl(r'(?<=[ʃʒʧʤ])ˈa([^̃ːw]{2,})', r'ˈɛ\1', n_syl=1, op='=', description='/a/ -> /ɛ/ after palatals in countertonic syllabes')
+    #/a/ -> /ɛ/ after palatals
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
+    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
+    word.sub_nsyl(r'(?<=[ʃʒʧʤ])ˈa([^̃ːw]{2,})', r'ˈɛ\1', n_syl=1, op='=', description='/a/ -> /ɛ/ after palatals in monosyllabic words')
     
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')

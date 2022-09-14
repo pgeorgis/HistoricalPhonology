@@ -60,7 +60,7 @@ class Word:
         self.transforms[len(self.forms)] = description
         self.add_form(new_form)
     
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description=''):
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -69,7 +69,7 @@ class Word:
         except AssertionError:
             raise ValueError('Error: syllable type arg must be one of {"OPEN", "CLOSED", "STRESSED", "UNSTRESSED"}')
         
-        syllables = syllabify(self.forms[-1], g_open=g_open)
+        syllables = syllabify(self.forms[-1], g_open=g_open, **kwargs)
         new_form = ''
         for syl in syllables:
             if syl_type in {'OPEN', 'CLOSED'}:

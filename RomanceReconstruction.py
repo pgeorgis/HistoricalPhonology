@@ -135,11 +135,10 @@ def Latin2WesternRomance(word):
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     word.multisub(
         patterns=[
-            r'([aeɛioɔu][mnŋ]?[ptkbdɡβðfvszmnɲʎlrjw][ʲʷ]?)([eɛioɔu])(.*[aeɛioɔu])', 
-            r'([aeɛioɔu][ptkbdɡβðfvszmnɲʎlrjw][ʲʷ]?)(a)(?=[aeɛioɔuptkbdɡβðfvszmnɲʎlrjwʲʷ]ˈ)'],
-            #'(?<=[aeɛioɔu])[eɛioɔu](?=.*ˈ[aeɛioɔu])', '(?<=[aeɛioɔu][ptkbdɡfθsʃvðzʒmnŋrlʎjw])[eɛioɔu](?=.*ˈ[aeɛioɔu])'],
-        repls=[r'\1\3', r'\1'],
-        description='Loss of intertonic (unstressed, word medial) vowels except pretonic /a/'
+            r'(.*ˈ[aeɛioɔu].*)+([eɛioɔu])(.*[aeɛioɔu].*)+',
+            r'(.*[aeɛioɔu].*)+([eɛioɔu])(.*ˈ[aeɛioɔu].*)+'],
+        repls=[r'\1\3', r'\1\3'],
+        description='Loss of intertonic (unstressed, word medial) vowels except /a/'
     )
 
     #Subsequent cluster simplification
@@ -1208,6 +1207,9 @@ def Latin2ModernFrench(word, metropolitan=True):
 
     #/r/ -> /ʁ/
     word.sub('r+', 'ʁ')
+
+    #/aʁ/ -> /ɛʁ/ (intervening /ajr/ stage at some point?), uvular /ʁ/ causes surrounding vowels to raise
+    #word.sub('aʁ', 'ɛʁ', description='/a/ -> /ɛ/ before /ʁ/')
 
     #/(j)ʎ/ -> /j/
     word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')

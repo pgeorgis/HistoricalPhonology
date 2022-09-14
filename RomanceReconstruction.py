@@ -848,8 +848,8 @@ def Latin2OldFrench(word):
     #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant
     word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]{1}ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
-    #/j/ ejected from /ʎ/ onto end of preceding open syllable with back/low(?) vowel
-    word.sub_syl(r'([aoɔu]ː?)(?=ʎ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
+    #/j/ ejected from /ʎ/ onto end of preceding syllable with back/low(?) vowel
+    word.sub(r'([aoɔu]ː?)(?=ʎ)', r'\1j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
 
     #/j/ ejected onto beginning of following open syllable with stressed front vowel
     word.sub_syl(r'([tkdɡfvθðszr]{1}ʲ|[ʧʤ])(?=ˈ[aeɛi]^w)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /CʲI/ -> /CʲjI/')

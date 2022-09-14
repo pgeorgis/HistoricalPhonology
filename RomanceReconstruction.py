@@ -839,23 +839,21 @@ def Latin2OldFrench(word):
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
 
+
     #Palatalization spreading
     #/jC/ -> /jCʲ/
     word.sub('(?<=j[ptkbdɡʧʤfvθðsʃhvzʒrlʎjmnɲŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
-    #/Cʲ/ -> /jC/ or /Cj/ in certain contexts
-    word.multisub(
-        patterns=[
-            '(?<=[aeɛəioɔu])(?=[tkdɡθðszr]{1}ʲ)', #ejects /j/ onto end of preceding open syllable
-            '(?<=[aeɛəioɔu]ː)(?=[tkdɡθðszr]{1}ʲ)', #ejects /j/ onto end of preceding open syllable
-            '(?<=[aoɔu])(?=ʎ)', #/j/ ejected from /ʎ/ onto end of preceding open syllable with back(?) vowel
-            '(?<=[aoɔu]ː)(?=ʎ)', #/j/ ejected from /ʎ/ onto end of preceding open syllable with back(?) vowel
-            '(?<=[tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]([ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ]?[aeɛəioɔu]|$))', #ejects /j/ onto beginning of following open syllable with stressed front vowel
-            '(?<=[tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]ː)', #ejects /j/ onto beginning of following open syllable with stressed front vowel
-            '(?<=[ʧʤ])(?=ˈ[aeɛi]([ptkbdɡʧʤfθðsʃhvzʒrlʎjmnɲŋ]?[aeɛəioɔu]|$))', #ejects /j/ onto beginning of following open syllable with stressed front vowel
-            '(?<=[ʧʤ])(?=ˈ[aeɛi]ː)'], #ejects /j/ onto beginning of following open syllable with stressed front vowel
-        repls=['j']*8,
-        description='Palatalization spreading: /Cʲ/ -> /jC, Cj, jCj/'
-    )
+
+    #Palatalization spreading: /Cʲ/ -> /jC, Cj, jCj/
+    #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant
+    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]{1}ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+
+    #/j/ ejected from /ʎ/ onto end of preceding open syllable with back/low(?) vowel
+    word.sub_syl(r'([aoɔu]ː?)(?=ʎ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
+
+    #/j/ ejected onto beginning of following open syllable with stressed front vowel
+    word.sub_syl(r'([tkdɡfvθðszr]{1}ʲ|[ʧʤ])(?=ˈ[aeɛi]^w)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /CʲI/ -> /CʲjI/')
+
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.multisub(

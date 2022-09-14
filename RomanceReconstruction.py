@@ -985,8 +985,8 @@ def Latin2OldFrench(word):
         description='/ae̯, Jae̯, ae̯N/ -> /ɛ, jɛ, aj/'
     )
 
-    #Unstressed /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
-    word.sub('(?<!ˈ)a(?![̃wjrlʎ])', 'ə', description='Unstressed /a/ -> /ə/')
+    #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
+    word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
 
 
     #OLD FRENCH, c. 1100

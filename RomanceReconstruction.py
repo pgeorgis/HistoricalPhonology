@@ -188,7 +188,7 @@ def Latin2WesternRomance(word):
             '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
             #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrl])d(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
         repls=['', '', 'β', 'ð', 'ɣ'],
         description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
@@ -834,7 +834,6 @@ def Latin2OldFrench(word):
     #/a/ -> /ɛ/ after palatals
     word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
     word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
-    word.sub_nsyl(r'(?<=[ʃʒʧʤ])ˈa([^̃ːw]{2,})', r'ˈɛ\1', n_syl=1, op='=', description='/a/ -> /ɛ/ after palatals in monosyllabic words')
     
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
@@ -959,6 +958,7 @@ def Latin2OldFrench(word):
     )
 
     #Nasal vowel shifts in late closed syllables (Vulgar Latin: CVCV, Gallo-Romance: CVC)
+    word.sub_syl(r'(?<=[ʧʤʃʒjʎɲ])(ˈ)?ã(?=[nɲŋ]$)', r'j\1ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãN/ -> /Cjɛ̃N/')
     word.sub_syl('ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
     word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
@@ -1119,17 +1119,10 @@ def Latin2OldFrench(word):
     word.sub(r'w(ˈ?[ɛe])w', r'j\1w', description='Dissimilation: /wɛw, wew/ --> /jɛw, jew/')
 
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
-    word.multisub(
-        patterns=[
-            'ɛal$',
-            'al(?=[ptkbdɡfvszʃʒnmŋ][aeɛəioɔuy])',
-            'al(?=[nmŋ])',
-            '(?<=[ɔo])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])',
-            '(?<=[iuy])l(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])'],
-        repls=['ɛaw', 'aw', 'aw', 'w', 'w'],
-        description='/l/ -> /w/ in certain closed syllables'
-    )
-    word.sub('(?<=[iuy])w(?![ptkbdɡfvszʃʒnmŋ]?[rlʎjw]?[aeɛəioɔuy])', '', description='/w/ deleted after high vowels')
+    word.sub(r'ɛal$', r'ɛaw', description='/l/ -> /w/ in closed syllables')
+    word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in closed syllables')
+    word.sub_syl(r'([iuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /w/ in closed syllables')
+    word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
     #/ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
     word.multisub(

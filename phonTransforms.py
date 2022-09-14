@@ -82,6 +82,9 @@ class Syllable:
         self.g_open = g_open
         self.type = sylType(syl, g_open=self.g_open)
         self.stressed = 'STRESSED' if "ˈ" in self.syl else 'UNSTRESSED'
+    
+    def __str__(self):
+        return self.syl
 
 def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
     segments = segment_word(word)
@@ -202,6 +205,12 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
         for Xonset in illegal_onset:
             if Xonset in onset:
                 penalty += 5
+        
+        #SONORITY HIERARCHY VIOLATION PENALTY=5
+        #Sonority should increase from the left edge of the syllable toward the nucleus
+        onset_son = [get_sonority(o) for o in onset]
+        if sorted(onset_son) != onset_son:
+            penalty += 5
     
     #CODA PENALTY=1
     if len(coda) > 0:
@@ -219,12 +228,14 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
         for Xcoda in illegal_coda:
             if Xcoda in coda:
                 penalty += 5
+        
+        #SONORITY HIERARCHY VIOLATION PENALTY=5
+        #Sonority should decrease toward the right edge of a syllable
+        coda_son = [get_sonority(c) for c in coda]
+        if sorted(coda_son, reverse=True) != coda_son:
+            penalty += 5
 
     return penalty
-
-
-
-
 
 def openSyl(syl):
     return sylType(syl) == 'OPEN'
@@ -247,3 +258,6 @@ def finalDevoicing(word, phones):
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word
+
+if __name__ == "__main__":
+    pass

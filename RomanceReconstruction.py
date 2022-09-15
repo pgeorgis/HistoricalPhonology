@@ -636,6 +636,9 @@ def Latin2Galician(word):
     #/j̃/ undergoes fortition to /ɲ/ after /i/
     word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
 
+    #/v/ -> /b/ word initially (betacism more broadly?)
+    word.sub('^v', 'b', description='/v/ -> /b/ word initially')
+
     return word
 
 def Latin2Portuguese(word, dialect='PRT'):

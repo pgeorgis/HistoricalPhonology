@@ -581,6 +581,13 @@ def Latin2GalicianPortuguese(word):
         description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
     )
 
+    #/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
+    word.multisub(
+        patterns=['^[pfk]?ʎ', 'fʎ'],
+        repls=['ʧ', 'ʧ'],
+        description='/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/'
+    )
+
     return word
 
 def Latin2Galician(word):
@@ -615,6 +622,7 @@ def Latin2Portuguese(word, dialect='PRT'):
             r"ã[ou]", #/ão, ãu/ -> nasal diphthong /ãw̃/
             r"ã[ei]", #/ãe, ãi/ -> nasal diphthong /ãj̃/
             r"õ[ei]", #/õe, õi/ -> nasal diphthong /õj̃/
+            r'ẽo', #nasalization lost: /ẽo/ -> /ejo/
             r"([aeiou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
             r"ĩ(?=[aeou])" #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
         ],
@@ -624,6 +632,7 @@ def Latin2Portuguese(word, dialect='PRT'):
             r"ãw̃",
             r"ãj̃",
             r"õj̃",
+            r'ejo',
             r"\1\2a",
             r'ĩj̃'
         ],
@@ -639,12 +648,8 @@ def Latin2Portuguese(word, dialect='PRT'):
     #Diphthongization before palatals /ʃ, ʎ, ɲ/
     word.sub('(?<=[aɛe])(?=[ʎɲʃ])', 'j', description='Diphthongization before palatals /ʃ, ʎ, ɲ/')
 
-    #/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʃ/
-    word.multisub(
-        patterns=['^[pfk]?ʎ', 'fʎ'],
-        repls=['ʃ', 'ʃ'],
-        description='/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʃ/'
-    )
+    #Despirantization: /ʧ/ -> /ʃ/
+    word.sub('ʧ', 'ʃ', 'Despirantization: /ʧ/ -> /ʃ/')
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')

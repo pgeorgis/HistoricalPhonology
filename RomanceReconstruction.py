@@ -588,29 +588,6 @@ def Latin2GalicianPortuguese(word):
         description='/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/'
     )
 
-    return word
-
-def Latin2Galician(word):
-    word = Latin2GalicianPortuguese(word)
-    word.set_stage('Medieval Galician')
-    word.set_stage('Modern Galician')
-
-    #Word-final unstressed vowel reduction
-    word.multisub(
-        patterns=['(?<!ˈ)[ei]$', '(?<!ˈ)[ou]$', '(?<!ˈ)a$'],
-        repls=['ɪ', 'ʊ', 'ɐ'],
-        description='Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/'
-    )
-
-    return word
-
-def Latin2Portuguese(word, dialect='PRT'):
-    if dialect not in {'PRT', 'BRA'}:
-        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
-
-    word = Latin2GalicianPortuguese(word)
-    word.set_stage('Old Portuguese')
-
     #Deletion of /ŋ/ after nasalized vowel
     word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowel')
 
@@ -623,7 +600,7 @@ def Latin2Portuguese(word, dialect='PRT'):
             r"ã[ei]", #/ãe, ãi/ -> nasal diphthong /ãj̃/
             r"õ[ei]", #/õe, õi/ -> nasal diphthong /õj̃/
             r'ẽo', #nasalization lost: /ẽo/ -> /ejo/
-            r"([aeiou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
+            r"([aeou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
             r"ĩ(?=[aeou])" #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
         ],
         repls=[
@@ -638,6 +615,35 @@ def Latin2Portuguese(word, dialect='PRT'):
         ],
         description='Resolution of nasal vowels in hiatus'
     )
+
+    return word
+
+def Latin2Galician(word):
+    word = Latin2GalicianPortuguese(word)
+    word.set_stage('Medieval Galician')
+    word.set_stage('Modern Galician')
+
+    #Word-final unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[ei]$', '(?<!ˈ)[ou]$', '(?<!ˈ)a$'],
+        repls=['ɪ', 'ʊ', 'ɐ'],
+        description='Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/'
+    )
+    
+    #Nasal vowels in open syllables denasalize 
+    word.sub_syl(r'([aeɛioɔu])̃', r'\1', syl_type='OPEN', description='Nasal vowels in open syllables denasalize')
+
+    #/j̃/ undergoes fortition to /ɲ/ after /i/
+    word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
+
+    return word
+
+def Latin2Portuguese(word, dialect='PRT'):
+    if dialect not in {'PRT', 'BRA'}:
+        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
+
+    word = Latin2GalicianPortuguese(word)
+    word.set_stage('Old Portuguese')
 
     #/ã/ -> /ɐ̃/
     word.sub('ã', 'ɐ̃')

@@ -733,25 +733,24 @@ def Latin2OccitanoRomance(word):
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
+    #/ʦ/ -> /s/
+    word.sub('ʦ', 's', description='Despirantization: /ʦ/ -> /s/')
+
+    #Word-final /v/ -> /w/
+    word.sub('v$', 'w', description='Word-final /v/ -> /w/')
+
     return word
 
 def Latin2Catalan(word):
     word = Latin2OccitanoRomance(word)
     word.set_stage('Catalan')
 
-    #/ʦ/ -> /s/
-    word.sub('ʦ', 's', description='')
-
-    #word final /v/ -> /w/
-    word.sub('v$', 'w', description='')
-    
-    #/v/ -> /b/
-    word.sub('v', 'b', description='')
-
-    #lenition of post-vocalic, non-final voiced stops
-    word.sub('(?<=[aeɛioɔu])b(?=.)', 'β', description='')
-    word.sub('(?<=[aeɛioɔu])d(?=.)', 'ð', description='')
-    word.sub('(?<=[aeɛioɔu])ɡ(?=.)', 'ɣ', description='')
+    #Betacism: /v/ -> /b/ --> /β/
+    word.multisub(
+        patterns=['v', '(?<=[aeɛioɔujwrl])b'],
+        repls=['b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
     
     #/nn/ -> /ɲ/
     word.sub('nn', 'ɲ', description='')
@@ -777,10 +776,6 @@ def Latin2Catalan(word):
     word.sub('nt$', 'n', description='')
     word.sub('mp$', 'm', description='')
 
-    #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
-    #word = finalDevoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
-
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
 
@@ -801,29 +796,14 @@ def Latin2Occitan(word):
     word = Latin2OccitanoRomance(word)
     word.set_stage('Occitan')
 
-    #/ʦ/ -> /s/
-    word.sub('ʦ', 's', description='')
-
     #/kw, ɡw/ -> /k, ɡ/
     word.sub('(?<=[kɡ])w', '', description='')
-
-    #word final /v/ -> /w/
-    word.sub('v$', 'w', description='')
-
-    #lenition of intervocalic voiced stops
-    word.sub('(?<=[aeɛioɔu])b(?=ˈ*[aeɛioɔu])', 'β', description='')
-    word.sub('(?<=[aeɛioɔu])d(?=ˈ*[aeɛioɔu])', 'ð', description='')
-    word.sub('(?<=[aeɛioɔu])ɡ(?=ˈ*[aeɛioɔu])', 'ɣ', description='')
 
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='')
 
     #deletion of certain word-final consonants
     word.sub('n$', '', description='')
-
-    #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'], description='Final obstruent devoicing')
-    #word = finalDevoicing(word, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'ʒ'])
 
     #/u/ -> /y/
     word.sub('u', 'y', description='')

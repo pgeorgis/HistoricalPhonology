@@ -293,6 +293,13 @@ def Latin2GalloRomance(word):
         description='Insertion of homorganic stop between nasal and /r/'
     )
 
+    #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants
+    word.multisub(
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
+        repls=['ʝ', 'ʝ'],
+        description='Fortition: /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants'
+    )
+
     return word
 
 def Latin2IberianRomance(word):
@@ -730,6 +737,9 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
+    #Fortition: /ʝ/ -> /ʤ/
+    word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')
+
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
@@ -740,8 +750,12 @@ def Latin2OccitanoRomance(word):
         description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
     )
 
-    #/ʦ/ -> /s/
-    word.sub('ʦ', 's', description='Despirantization: /ʦ/ -> /s/')
+    #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        repls=['s', 'z', 'ʃ', 'ʒ'],
+        description='Despirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/'
+    )
 
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
@@ -826,15 +840,11 @@ def Latin2OldFrench(word):
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
 
+    #Fortition: /ʝ/ -> /ʤ/
+    word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')
+
     #/β/ -> /v/
     word.sub('β', 'v')
-
-    #/j/ -> /ʤ/ word initially, or medially when preceded by certain consonants
-    word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
-        repls=['ʤ', 'ʤ'],
-        description='/j/ -> /ʤ/ word initially, or medially when preceded by a consonant'
-    )
 
     #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
     word.multisub(

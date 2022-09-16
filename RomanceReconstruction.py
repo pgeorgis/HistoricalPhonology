@@ -119,6 +119,13 @@ def Latin2WesternRomance(word):
         description='Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/'
     )
 
+    #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
+    word.multisub(
+        patterns=['k[jʲ]', 'ɡ[jʲ]', 't[jʲ]', 'd[jʲ]'],
+        repls=['ʦ', 'ʣ', 'ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/'
+    )
+
     def FirstLenition(form):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
@@ -166,13 +173,6 @@ def Latin2WesternRomance(word):
 
     #Final unstressed /e/ -> ∅
     word.sub('(?<!ˈ)e$', '', description='Deletion of final unstressed /e/')
-
-    #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
-    word.multisub(
-        patterns=['kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
-        repls=['ʦ', 'ʣ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/'
-    )
 
     #loss of gemination in stop consonants
     #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
@@ -300,7 +300,7 @@ def Latin2IberianRomance(word):
     word.set_stage('Ibero-Romance')
 
     #Metathesis: /rɛ/ -> /ɛr/ word-finally after /ʣ/, stress also shifts
-    word.sub(r'^(.*)ˈ(.+)ʣr[eɛ]$', r'\1\2ʣˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after /ʣ/')
+    word.sub(r'^(.*)ˈ(.+)[pbtdkɡʦʣʧʤ]r[eɛ]$', r'\1\2ʣˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')
 
     #/kʎ, pʎ/ -> /ʎ/
     word.sub('[kp]ʎ', 'ʎ', description='/kʎ, pʎ/ -> /ʎ/')

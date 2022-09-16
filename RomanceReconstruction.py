@@ -737,9 +737,13 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
-    #Fortition: /ʝ/ -> /ʤ/
-    word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')
-
+    #Palatal fortition: /ʝ, lʲ/ -> /ʤ, ʎ/
+    word.multisub(
+        patterns=['ʝ', '(lʲ)+'],
+        repls=['ʤ', 'ʎ'],
+        description='Palatal fortition: /ʝ, lʲ/ -> /ʤ, ʎ/'
+    )
+    
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 

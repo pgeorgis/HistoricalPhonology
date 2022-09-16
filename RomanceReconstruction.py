@@ -733,11 +733,18 @@ def Latin2OccitanoRomance(word):
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
+    #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+    word.multisub(
+        patterns=['(?<!^)jˈe', 'wˈo'],
+        repls=['ˈɛ', 'ˈɔ'],
+        description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
+    )
+
     #/ʦ/ -> /s/
     word.sub('ʦ', 's', description='Despirantization: /ʦ/ -> /s/')
 
-    #Word-final /v/ -> /w/
-    word.sub('v$', 'w', description='Word-final /v/ -> /w/')
+    #Word-final /v, f/ -> /w/
+    word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
 
     return word
 

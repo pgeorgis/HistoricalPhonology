@@ -726,10 +726,17 @@ def Latin2Portuguese(word, dialect='PRT'):
 
     return word
 
+def Latin2OccitanoRomance(word):
+    word = Latin2GalloRomance(word)
+    word.set_stage('Occitano-Romance')
 
+    #Shortening of vowels which has been lengthened in stressed open syllables
+    word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
+
+    return word
 
 def Latin2Catalan(word):
-    word = Latin2GalloRomance(word)
+    word = Latin2OccitanoRomance(word)
     word.set_stage('Catalan')
 
     #/ʦ/ -> /s/
@@ -791,7 +798,7 @@ def Latin2Catalan(word):
     return word
 
 def Latin2Occitan(word):
-    word = Latin2GalloRomance(word)
+    word = Latin2OccitanoRomance(word)
     word.set_stage('Occitan')
 
     #/ʦ/ -> /s/
@@ -899,7 +906,7 @@ def Latin2OldFrench(word):
     word.sub('ʲ', '', description='Loss of remaining palatalization')
 
     #Shortening of vowels which has been lengthened in stressed open syllables
-    word.sub('ː', '', description='Loss of vowel length')
+    word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
     #/j/ inserted between /i/ and /a/ in hiatus (unsure)
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')

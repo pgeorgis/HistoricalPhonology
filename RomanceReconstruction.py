@@ -769,6 +769,9 @@ def Latin2OccitanoRomance(word):
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwjr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
 
+    #Lenition of /ð/ -> /j/ before /r/
+    word.sub('ðr', 'jr', description='Lenition of /ð/ -> /j/ before /r/')
+
     #Word-final /Cj/ -> /Ci/
     word.sub('(?<=[^ˈaeɛəioɔu])j$', 'i', description='Word-final /Cj/ -> /Ci/')
 

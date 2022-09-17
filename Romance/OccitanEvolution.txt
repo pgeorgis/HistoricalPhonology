@@ -1,4 +1,4 @@
-OCCITAN: 57.6% [72/125] (average 7.1 changes)
+OCCITAN: 57.5% [73/127] (average 7.1 changes)
 
 "I": /ˈɛɔ/
 	>OCCITAN: */ʒˈe/ - /jˈew/
@@ -404,6 +404,22 @@ STAGE 5: OCCITAN
 ʒˈun > ʒˈyn	/u/ -> /y/
 ʒˈyn > ʒˈy	Deletion of certain word-final consonants
 ʒˈy		Final form
+
+"TEAR": /ɫˈakrɪma/
+	>OCCITAN: */lˈaɣrmɔ/ - /lˈaɣɾemɔ/
+ɫˈakrɪma		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈakrɪma > lˈakrɪma	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+lˈakrɪma > lˈakrema	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈakrema > lˈaɡrema	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+lˈaɡrema > lˈaɡrma	Loss of intertonic (unstressed, word medial) vowels except /a/
+lˈaɡrma > lˈaɣrma	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: OCCITANO-ROMANCE
+lˈaɣrma > lˈaɣrma	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: OCCITAN
+lˈaɣrma > lˈaɣrmɔ	Word-final unstressed /a/ -> /ɔ/
+lˈaɣrmɔ		Final form
 
 "LAKE": /lˈakʊ̃/
 	>OCCITAN: */lˈaɣ/ - /lˈak/
@@ -1729,6 +1745,17 @@ mˈaðr > mˈajr	Lenition of /ð/ -> /j/ before /r/ in syllable coda
 mˈajr > mˈajre	/e/-epenthesis after word-final /Cr/ -> /Crə/
 mˈajre > mˈajɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 mˈajɾe		Final form
+
+"DEATH": /mˈɔrtɛ̃/
+	>OCCITAN: /mˈɔrt/ (4 changes)
+mˈɔrtɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɔrtɛ̃ > mˈɔrtɛ	Loss of final nasalization
+STAGE 2: GALLO-ROMANCE
+mˈɔrtɛ > mˈɔrt	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+mˈɔrt > mˈɔrt	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+mˈɔrt		Final form
 
 "BLACK": /nˈɪɡrʊ̃/
 	>OCCITAN: /nˈeɣɾe/ (7 changes)

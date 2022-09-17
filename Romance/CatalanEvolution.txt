@@ -1,4 +1,4 @@
-CATALAN: 59.4% [76/128] (average 8.0 changes)
+CATALAN: 59.2% [77/130] (average 7.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/
@@ -440,6 +440,23 @@ STAGE 4: OCCITANO-ROMANCE
 STAGE 5: CATALAN
 ʒˈun > ʒˈu	Deletion of certain word-final consonants
 ʒˈu		Final form
+
+"TEAR": /ɫˈakrɪma/
+	>CATALAN: */ʎˈaɣrmə/ - /ʎˈaɡɾimə/
+ɫˈakrɪma		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈakrɪma > lˈakrɪma	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+lˈakrɪma > lˈakrema	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈakrema > lˈaɡrema	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+lˈaɡrema > lˈaɡrma	Loss of intertonic (unstressed, word medial) vowels except /a/
+lˈaɡrma > lˈaɣrma	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: OCCITANO-ROMANCE
+lˈaɣrma > lˈaɣrma	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+lˈaɣrma > ʎˈaɣrma	/l/ -> /ʎ/
+ʎˈaɣrma > ʎˈaɣrmə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎˈaɣrmə		Final form
 
 "MILK": / ɫˈaktɛ̃/
 	>CATALAN: */ʎˈajt/ - /ʎˈet/
@@ -1759,6 +1776,17 @@ STAGE 5: CATALAN
 mˈajɾe > mˈaɾe	Deletion of /j/ before /r/
 mˈaɾe > mˈaɾə	/e/ -> /ə/
 mˈaɾə		Final form
+
+"DEATH": /mˈɔrtɛ̃/
+	>CATALAN: /mˈɔrt/ (4 changes)
+mˈɔrtɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɔrtɛ̃ > mˈɔrtɛ	Loss of final nasalization
+STAGE 2: GALLO-ROMANCE
+mˈɔrtɛ > mˈɔrt	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+mˈɔrt > mˈɔrt	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+mˈɔrt		Final form
 
 "BLACK": /nˈɪɡrʊ̃/
 	>CATALAN: /nˈɛɣɾə/ (9 changes)

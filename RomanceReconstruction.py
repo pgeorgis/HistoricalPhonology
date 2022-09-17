@@ -711,10 +711,13 @@ def Latin2Portuguese(word, dialect='PRT'):
 
     #Unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɛ ɨ ɔ u/ and -> /ɐ ɨ u/ in final syllables
     word.multisub(
-        patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o', '(?<!ˈ)ɛ$', '(?<!ˈ)ɔ$'],
+        patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o(?!w)', '(?<!ˈ)ɛ$', '(?<!ˈ)ɔ$'],
         repls=['ɐ', 'ɨ', 'u', 'ɨ', 'u'],
         description='Unstressed vowel reduction'
     )
+
+    #Unstressed /ow/ -> /ɔ/
+    word.sub('(?<!ˈ)ow', 'ɔ', description='Unstressed /ow/ -> /ɔ/')
 
     #Diphthongization after vowel reduction
     word.sub('(?<=[aeɛioɔu])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')

@@ -90,7 +90,7 @@ def Latin2ItaloWesternRomance(word):
     )
 
     #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
-    word.sub('[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
+    word.sub('(?<![nŋ])[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
 
     #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels
     #/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
@@ -122,9 +122,9 @@ def Latin2WesternRomance(word):
 
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
-        patterns=['k[jʲ]', 'ɡ[jʲ]', 't[jʲ]', 'd[jʲ]'],
-        repls=['ʦ', 'ʣ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/'
+        patterns=['ŋk[jʲ]', 'ŋɡ[jʲ]', 'k[jʲ]', 'ɡ[jʲ]', 't[jʲ]', 'd[jʲ]'],
+        repls=['nʦ', 'nʣ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ/'
     )
 
     def FirstLenition(form):

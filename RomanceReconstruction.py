@@ -84,8 +84,8 @@ def Latin2ItaloWesternRomance(word):
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
     word.multisub(
-        patterns=['k(?=ˈ*[eɛiɪ])', 'ɡ(?=ˈ*[eɛiɪ])'], #'sk(?=ˈ*[eɛiɪ])', 
-        repls=['kʲ', 'ɡʲ'], #'ʃ', 
+        patterns=['k(?=ˈ?[eɛiɪ])', 'ɡ(?=ˈ?[eɛiɪ])', '(?<=[kɡ])j'], #'sk(?=ˈ*[eɛiɪ])', 
+        repls=['kʲ', 'ɡʲ', 'ʲ'], #'ʃ', 
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
 
@@ -122,9 +122,9 @@ def Latin2WesternRomance(word):
 
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
-        patterns=['ŋk[jʲ]', 'ŋɡ[jʲ]', 'k[jʲ]', 'ɡ[jʲ]', 't[jʲ]', 'd[jʲ]'],
-        repls=['nʦ', 'nʣ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ/'
+        patterns=['ŋkʲ', 'ŋɡʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
+        repls=['nʧ', 'nʤ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/'
     )
 
     def FirstLenition(form):
@@ -382,6 +382,13 @@ def Latin2IberianRomance(word):
     #Simplification of double vowels in hiatus
     word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
+    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    )
+
     return word
 
 
@@ -391,12 +398,8 @@ def Latin2Spanish(word):
     #OLD SPANISH
     word.set_stage('Old Spanish')
 
-    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
-    )
+    #/nʒ/ -> /nʣ/
+    word.sub('nʒ', 'nz̪')
 
     #/v/ deleted between /i/ and unstressed vowel
     word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
@@ -576,9 +579,6 @@ def Latin2GalicianPortuguese(word):
         description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
     )
 
-    #Nasal place assimilation: /ŋʣ/ -> /nʤ/
-    word.sub('(?<=[nŋ])ʣ', 'ʒ', description='Despirantization: /ʣ/ -> /ʒ/')
-
     #Nasalization of vowels before /ŋ/
     word.multisub(
         patterns=['a(?=ŋ)', '[eɛ](?=ŋ)', 'i(?=ŋ)', '[oɔ](?=ŋ)', 'u(?=ŋ)'],
@@ -635,6 +635,10 @@ def Latin2GalicianPortuguese(word):
         description='Resolution of nasal vowels in hiatus'
     )
 
+    #Syncope of word-final /e, o/ after intervocalic coronals
+    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
+    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
+
     return word
 
 def Latin2Galician(word):
@@ -669,6 +673,9 @@ def Latin2Galician(word):
         description='Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/'
     )
 
+    #/s̪/ -> /θ/
+    word.sub('s̪', 'θ')
+
     return word
 
 def Latin2Portuguese(word, dialect='PRT'):
@@ -689,10 +696,6 @@ def Latin2Portuguese(word, dialect='PRT'):
 
     #Despirantization: /ʧ/ -> /ʃ/
     word.sub('ʧ', 'ʃ', 'Despirantization: /ʧ/ -> /ʃ/')
-
-    #Syncope of word-final /e, o/ after intervocalic coronals
-    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
 
     #/r/ -> /ʁ/
     word.sub('r', 'ʁ')

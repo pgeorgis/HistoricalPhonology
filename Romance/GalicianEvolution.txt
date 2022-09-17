@@ -1,4 +1,4 @@
-GALICIAN: 39.7% [23/58] (average 7.2 changes)
+GALICIAN: 43.1% [25/58] (average 7.0 changes)
 
 "I": /ˈɛɔ/
 	>GALICIAN: */ˈɛʊ/ - /ˈew/
@@ -75,32 +75,6 @@ kˈãe > kˈãj̃	Resolution of nasal vowels in hiatus
 STAGE 3: MODERN GALICIAN
 kˈãj̃ > kˈaj̃	Nasal vowels in open syllables denasalize
 kˈaj̃		Final form
-
-"HOUSE": /kˈasã/
-	>GALICIAN: */kˈazɐ/ - /kˈasɐ/
-kˈasã		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈasã > kˈasa	Loss of final nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-kˈasa > kˈaza	/s/ -> /z/ intervocalically
-STAGE 3: MODERN GALICIAN
-kˈaza > kˈazɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-kˈazɐ		Final form
-
-"THING": /kˈau̯sã/
-	>GALICIAN: */kˈowzɐ/ - /kˈowsɐ/
-kˈau̯sã		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈau̯sã > kˈau̯sa	Loss of final nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-kˈau̯sa > kˈau̯za	/s/ -> /z/ intervocalically
-STAGE 3: WESTERN ROMANCE
-kˈau̯za > kˈawza	/au̯/ -> /aw/
-STAGE 4: IBERO-ROMANCE
-kˈawza > kˈowza	/aw/ -> /ow/
-STAGE 5: MODERN GALICIAN
-kˈowza > kˈowzɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-kˈowzɐ		Final form
 
 "CALL": /kɫaːmˈaːrɛ/
 	>GALICIAN: */ʧamˈaɾɪ/ - /ʧɐmˈaɾ/
@@ -247,7 +221,7 @@ STAGE 4: MODERN GALICIAN
 ˈonɪ		Final form
 
 "YOUNG": /iˈuːɛnɛ̃/
-	>GALICIAN: */ʒˈuɪ/ - /ʃˈɔvɪ/
+	>GALICIAN: */ʃˈuɪ/ - /ʃˈɔvɪ/
 iˈuːɛnɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 iˈuːɛnɛ̃ > iˈuɛnɛ̃	Loss of vowel length distinctions
@@ -265,7 +239,8 @@ STAGE 4: GALICIAN-PORTUGUESE
 STAGE 5: MODERN GALICIAN
 ʒˈũe > ʒˈũɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 ʒˈũɪ > ʒˈuɪ	Nasal vowels in open syllables denasalize
-ʒˈuɪ		Final form
+ʒˈuɪ > ʃˈuɪ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
+ʃˈuɪ		Final form
 
 "MILK": / ɫˈaktɛ̃/
 	>GALICIAN: */lˈajtɪ/ - /lˈejtɪ/
@@ -662,6 +637,18 @@ STAGE 3: MODERN GALICIAN
 kˈaɾne > kˈaɾnɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 kˈaɾnɪ		Final form
 
+"HOUSE": /kˈasã/
+	>GALICIAN: /kˈasɐ/ (4 changes)
+kˈasã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈasã > kˈasa	Loss of final nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈasa > kˈaza	/s/ -> /z/ intervocalically
+STAGE 3: MODERN GALICIAN
+kˈaza > kˈazɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+kˈazɐ > kˈasɐ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
+kˈasɐ		Final form
+
 "CHAIN": /katˈeːna/
 	>GALICIAN: /kaðˈeɐ/ (8 changes)
 katˈeːna		Etymon
@@ -678,6 +665,22 @@ kaðˈẽa > kaðˈea	Resolution of nasal vowels in hiatus
 STAGE 4: MODERN GALICIAN
 kaðˈea > kaðˈeɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 kaðˈeɐ		Final form
+
+"THING": /kˈau̯sã/
+	>GALICIAN: /kˈowsɐ/ (6 changes)
+kˈau̯sã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈau̯sã > kˈau̯sa	Loss of final nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈau̯sa > kˈau̯za	/s/ -> /z/ intervocalically
+STAGE 3: WESTERN ROMANCE
+kˈau̯za > kˈawza	/au̯/ -> /aw/
+STAGE 4: IBERO-ROMANCE
+kˈawza > kˈowza	/aw/ -> /ow/
+STAGE 5: MODERN GALICIAN
+kˈowza > kˈowzɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+kˈowzɐ > kˈowsɐ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
+kˈowsɐ		Final form
 
 "KEY": /klˈaːwɛ̃/
 	>GALICIAN: /ʧˈaβɪ/ (11 changes)

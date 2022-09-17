@@ -655,12 +655,18 @@ def Latin2Galician(word):
     #/j̃/ undergoes fortition to /ɲ/ after /i/
     word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
 
-
     #/v/ -> /b/ --> /β/
     word.multisub(
         patterns=['v', '(?<=[aɐeɛiɪoɔuʊjwrl])b'],
         repls=['b', 'β'],
         description='Betacism: merger of /v/ with /b~β/'
+    )
+
+    #Voiced sibilants devoice, as in Spanish
+    word.multisub(
+        patterns=['z', 'ʒ'],
+        repls=['s', 'ʃ'],
+        description='Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/'
     )
 
     return word

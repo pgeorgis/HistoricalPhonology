@@ -170,6 +170,13 @@ def Latin2WesternRomance(word):
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )
 
+    #Additional stop cluster reduction
+    word.multisub(
+        patterns=['dɡ', r'([pb])([tdʦʣsz])'],
+        repls=['ʤ', r'\2'],
+        description='Stop cluster reduction'
+    )
+
     #Word-initial epenthesis /sC/ -> /esC/
     word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
 
@@ -197,13 +204,6 @@ def Latin2WesternRomance(word):
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals
     word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszrln])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals')
-
-    #Additional stop cluster reduction
-    word.multisub(
-        patterns=['dɡ', r'([pb])([tdʦʣsz])'],
-        repls=['ʤ', r'\2'],
-        description='Stop cluster reduction'
-    )
     
     return word
 

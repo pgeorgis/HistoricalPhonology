@@ -766,6 +766,21 @@ def Latin2OccitanoRomance(word):
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
 
+    #/e/-epenthesis after word-final /Cr/
+    word.sub('(?<=[^ˈaeɛəioɔuwjr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
+
+    #Word-final /Cj/ -> /Ci/
+    word.sub('(?<=[^ˈaeɛəioɔu])j$', 'i', description='Word-final /Cj/ -> /Ci/')
+
+    #/r/ -> /ɾ/ when not geminate, word-initial, or after /l, n, s/
+    word.multisub(
+        patterns=['(?<=[lns])r', '^r', '(?<!r)r(?!r)', 'rr'],
+        repls=['rr', 'rr', 'ɾ', 'r'],
+        description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/'
+    )
+    #/r/ in coda
+    word.sub_syl(r'(.+)ɾ', r'\1r', syl_type='CLOSED', description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
+
     return word
 
 def Latin2Catalan(word):
@@ -802,24 +817,19 @@ def Latin2Catalan(word):
     #/js/ -> /ʃ/
     word.sub('js', 'ʃ', description='')
 
-    #deletion of certain word-final consonants
-    word.sub('n$', '', description='')
-    word.sub('nt$', 'n', description='')
-    word.sub('mp$', 'm', description='')
+    #Deletion of certain word-final consonants
+    word.multisub(
+        patterns=[r'(?<=[aeɛəioɔu])[nr]$', r'([mnŋ])([ptk])'],
+        repls=['', r'\1'],
+        description='Deletion of certain word-final consonants'
+    )
 
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
 
-    #/rr, r/ -> /r, ɾ/
-    word.sub('rr', 'r', description='')
-    word.sub('(?<=.)r', 'ɾ', description='')
-
     #unstressed vowel reduction
     word.sub('(?<!ˈ)[aeɛ]', 'ə', description='')
     word.sub('(?<!ˈ)[oɔ]', 'u', description='')
-
-    #add schwa after word-final consonant cluster
-    word.sub('(?<=[^ˈaeɛəioɔu][^ˈaeɛəioɔu])$', 'ə', description='')
 
     return word
 

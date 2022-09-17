@@ -1,4 +1,4 @@
-CATALAN: 58.3% [70/120] (average 7.9 changes)
+CATALAN: 57.9% [70/121] (average 7.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/
@@ -672,6 +672,24 @@ wˈoːʎ > wˈoʎ	Loss of Gallo-Romance vowel length
 wˈoʎ > ˈɔʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 ˈɔʎ		Final form
 
+"POOR": /pˈau̯pɛrɛ̃/
+	>CATALAN: */pˈɔpɾə/ - /pˈɔβɾə/
+pˈau̯pɛrɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈau̯pɛrɛ̃ > pˈawpɛrɛ̃	/au̯/ -> /aw/
+pˈawpɛrɛ̃ > pˈawpɛrɛ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+pˈawpɛrɛ > pˈawprɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+pˈawprɛ > pˈawpr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pˈawpr > pˈawpre	/e/-epenthesis after word-final /Cr/ -> /Crə/
+pˈawpre > pˈawpɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+pˈawpɾe > pˈawpɾə	/e/ -> /ə/
+pˈawpɾə > pˈɔpɾə	/aw/ -> /ɔ/
+pˈɔpɾə		Final form
+
 "FOOT": /pˈɛdɛ̃/
 	>CATALAN: */pˈe/ - /pˈɛw/
 pˈɛdɛ̃		Etymon
@@ -955,16 +973,6 @@ STAGE 4: CATALAN
 ˈann > ˈaɲ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 ˈaɲ		Final form
 
-"GOOSE": /ˈawɪka/
-	>CATALAN: /ˈɔkə/ (3 changes)
-ˈawɪka		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈawɪka > ˈawka	/VwV/ -> /Vw/
-STAGE 2: CATALAN
-ˈawka > ˈɔka	/aw/ -> /ɔ/
-ˈɔka > ˈɔkə	/a/ -> /ə/
-ˈɔkə		Final form
-
 "EAR": /au̯rˈɪkʊɫa/
 	>CATALAN: /uɾˈɛʎə/ (14 changes)
 au̯rˈɪkʊɫa		Etymon
@@ -1004,6 +1012,16 @@ STAGE 4: OCCITANO-ROMANCE
 STAGE 5: CATALAN
 ˈawr > ˈɔr	/aw/ -> /ɔ/
 ˈɔr		Final form
+
+"GOOSE": /ˈawɪka/
+	>CATALAN: /ˈɔkə/ (3 changes)
+ˈawɪka		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈawɪka > ˈawka	/VwV/ -> /Vw/
+STAGE 2: CATALAN
+ˈawka > ˈɔka	/aw/ -> /ɔ/
+ˈɔka > ˈɔkə	/a/ -> /ə/
+ˈɔkə		Final form
 
 "BIRD": /awɪkˈɛlʲlʲʊ̃/
 	>CATALAN: /usˈeʎ/ (12 changes)

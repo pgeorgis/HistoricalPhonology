@@ -1,4 +1,4 @@
-OCCITAN: 50.0% [58/116] (average 6.3 changes)
+OCCITAN: 49.6% [58/117] (average 6.3 changes)
 
 "I": /ˈɛɔ/
 	>OCCITAN: */ʒˈe/ - /jˈew/
@@ -748,6 +748,21 @@ STAGE 4: OCCITAN
 pˈan > pˈa	Deletion of certain word-final consonants
 pˈa		Final form
 
+"POOR": /pˈau̯pɛrɛ̃/
+	>OCCITAN: */pˈawpɾe/ - /pˈawɾe/
+pˈau̯pɛrɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈau̯pɛrɛ̃ > pˈawpɛrɛ̃	/au̯/ -> /aw/
+pˈawpɛrɛ̃ > pˈawpɛrɛ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+pˈawpɛrɛ > pˈawprɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+pˈawprɛ > pˈawpr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pˈawpr > pˈawpre	/e/-epenthesis after word-final /Cr/ -> /Crə/
+pˈawpre > pˈawpɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+pˈawpɾe		Final form
+
 "FISH": /pˈɪskɛ̃/
 	>OCCITAN: */pˈess/ - /pˈejs/
 pˈɪskɛ̃		Etymon
@@ -1045,15 +1060,6 @@ STAGE 4: OCCITAN
 ˈann > ˈan	Degemination of /l, n/
 ˈan		Final form
 
-"GOOSE": /ˈawɪka/
-	>OCCITAN: /ˈawkɔ/ (2 changes)
-ˈawɪka		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈawɪka > ˈawka	/VwV/ -> /Vw/
-STAGE 2: OCCITAN
-ˈawka > ˈawkɔ	Word-final /a/ -> /ɔ/
-ˈawkɔ		Final form
-
 "EAR": /au̯rˈɪkʊɫa/
 	>OCCITAN: /awɾˈeʎɔ/ (10 changes)
 au̯rˈɪkʊɫa		Etymon
@@ -1087,6 +1093,15 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: OCCITANO-ROMANCE
 ˈawr > ˈawr	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 ˈawr		Final form
+
+"GOOSE": /ˈawɪka/
+	>OCCITAN: /ˈawkɔ/ (2 changes)
+ˈawɪka		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈawɪka > ˈawka	/VwV/ -> /Vw/
+STAGE 2: OCCITAN
+ˈawka > ˈawkɔ	Word-final /a/ -> /ɔ/
+ˈawkɔ		Final form
 
 "BIRD": /awɪkˈɛlʲlʲʊ̃/
 	>OCCITAN: /awsˈɛl/ (9 changes)

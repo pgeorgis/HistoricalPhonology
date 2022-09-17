@@ -1,4 +1,4 @@
-PORTUGUESE: 50.8% [64/126] (average 6.8 changes)
+PORTUGUESE: 50.4% [64/127] (average 6.8 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>PORTUGUESE: */ɐɾʣˈilɐ/ - /ɐɾʒˈilɐ/
@@ -27,6 +27,21 @@ STAGE 2: OLD PORTUGUESE
 ˈɛo > ˈɛu	Unstressed vowel reduction
 ˈɛu > ˈɛw	Diphthongization: /Vu/ -> /Vw/
 ˈɛw		Final form
+
+"OTHER": /ˈaɫtɛrʊ̃/
+	>PORTUGUESE: */ˈaltɾu/ - /ˈowtɾu/
+ˈaɫtɛrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈaɫtɛrʊ̃ > ˈaltɛrʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ˈaltɛrʊ̃ > ˈaltɛrʊ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+ˈaltɛrʊ > ˈaltɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈaltɛro > ˈaltro	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALICIAN-PORTUGUESE
+ˈaltro > ˈaltɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: OLD PORTUGUESE
+ˈaltɾo > ˈaltɾu	Unstressed vowel reduction
+ˈaltɾu		Final form
 
 "ANGEL": /ˈaŋɡɛɫʊ̃/
 	>PORTUGUESE: */ˈɐ̃ʣlu/ - /ˈɐ̃ʒu/
@@ -681,6 +696,27 @@ STAGE 3: OLD PORTUGUESE
 nˈɔvo > nˈɔvu	Unstressed vowel reduction
 nˈɔvu		Final form
 
+"DARK": /opskˈuːrʊ̃/
+	>PORTUGUESE: */iʃkˈuɾ/ - /iʃkˈuɾu/
+opskˈuːrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+opskˈuːrʊ̃ > opskˈurʊ̃	Loss of vowel length distinctions
+opskˈurʊ̃ > opskˈurʊ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+opskˈurʊ > opskˈuro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+opskˈuro > obskˈuro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+obskˈuro > oskˈuro	Stop cluster reduction
+oskˈuro > eskˈuro	Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
+STAGE 3: GALICIAN-PORTUGUESE
+eskˈuro > eskˈuɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: OLD PORTUGUESE
+eskˈuɾo > eskˈuɾ	Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/
+eskˈuɾ > ɨskˈuɾ	Unstressed vowel reduction
+STAGE 5: MODERN PORTUGUESE
+ɨskˈuɾ > ɨʃkˈuɾ	/s/ -> /ʃ/ before obstruents
+ɨʃkˈuɾ > iʃkˈuɾ	Initial /ɨ/ is fronted to /i/
+iʃkˈuɾ		Final form
+
 "EYES": /ˈɔkʊɫoːs/
 	>PORTUGUESE: */ˈɔʎuʃ/ - /ˈoʎuʃ/
 ˈɔkʊɫoːs		Etymon
@@ -945,27 +981,6 @@ sˈɐ̃ɲe > sˈɐ̃ɲɨ	Unstressed vowel reduction
 STAGE 6: MODERN PORTUGUESE
 sˈɐ̃ɲɨ > sˈɐɲɨ	Nasal vowels in open syllables denasalize
 sˈɐɲɨ		Final form
-
-"DARK": /opskˈuːrʊ̃/
-	>PORTUGUESE: */iʃkˈuɾ/ - /iʃkˈuɾu/
-opskˈuːrʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-opskˈuːrʊ̃ > opskˈurʊ̃	Loss of vowel length distinctions
-opskˈurʊ̃ > opskˈurʊ	Loss of final nasalization
-STAGE 2: WESTERN ROMANCE
-opskˈurʊ > opskˈuro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-opskˈuro > obskˈuro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-obskˈuro > oskˈuro	Stop cluster reduction
-oskˈuro > eskˈuro	Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
-STAGE 3: GALICIAN-PORTUGUESE
-eskˈuro > eskˈuɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 4: OLD PORTUGUESE
-eskˈuɾo > eskˈuɾ	Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/
-eskˈuɾ > ɨskˈuɾ	Unstressed vowel reduction
-STAGE 5: MODERN PORTUGUESE
-ɨskˈuɾ > ɨʃkˈuɾ	/s/ -> /ʃ/ before obstruents
-ɨʃkˈuɾ > iʃkˈuɾ	Initial /ɨ/ is fronted to /i/
-iʃkˈuɾ		Final form
 
 "SAFE": /seːkˈuːrʊ̃/
 	>PORTUGUESE: */sɨɣˈuɾ/ - /sɨɣˈuɾu/

@@ -309,7 +309,7 @@ def Latin2IberianRomance(word):
     word.set_stage('Ibero-Romance')
 
     #/l/ -> /j/ in clusters (before other consonants besides /t/?)
-    word.sub('l(?=[t])', 'j', description='/l/ -> /j/ in clusters')
+    word.sub('l(?=[t][^r])', 'j', description='/l/ -> /j/ in clusters')
 
     #Metathesis: /rɛ/ -> /ɛr/ word-finally after non-continuants, stress also shifts
     word.sub(r'^(.*)ˈ(.+)([pbtdkɡʦʣʧʤ])r[eɛ]$', r'\1\2\3ˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')

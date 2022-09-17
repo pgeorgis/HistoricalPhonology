@@ -15,8 +15,11 @@ def Latin2Romance(word):
         description='Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/'
     )
 
-    #/w/ -> /β/ -> /v/
-    word.sub('w', 'β')
+    #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
+    word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w', description='/VwV/ -> /Vw/')
+
+    #Pre-vocalic /w/ -> /β/
+    word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β')
 
     #/au̯/ -> /aw/
     word.sub('au̯', 'aw')
@@ -102,8 +105,8 @@ def Latin2ItaloWesternRomance(word):
     #/s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
 
-    #/aw/ reduces to /a/ before consonant clusters
-    word.sub('aw(?=[^aeɛiɪoɔuʊˈ][^aeɛiɪoɔuʊˈ])', 'a', description='/aw/ reduces to /a/ before consonant clusters')
+    #/aw/ reduces to /a/ before consonant clusters/in closed syllables
+    word.sub_syl('aw', 'a', syl_type='CLOSED', description='/aw/ reduces to /a/ in closed syllables')
 
     return word
 
@@ -246,7 +249,7 @@ def Latin2GalloRomance(word):
     word.sub('ʎʎ', 'ʎ', description='/ʎʎ/ -> /ʎ/')
 
     #Lengthening of vowels in stressed, open syllables
-    word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of vowels in stressed, open syllables')
+    word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', g_open=False, description='Lengthening of vowels in stressed, open syllables')
 
     #Loss of final unstressed vowels except /a/
     word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')

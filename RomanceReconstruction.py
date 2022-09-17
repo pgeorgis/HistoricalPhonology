@@ -182,9 +182,6 @@ def Latin2WesternRomance(word):
     #loss of gemination in stop consonants
     #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
 
-    #/l/ -> /j/ in clusters (before other consonants besides /t/?)
-    word.sub('l(?=[t])', 'j', description='/l/ -> /j/ in clusters')
-
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
         patterns=[
@@ -310,6 +307,9 @@ def Latin2GalloRomance(word):
 def Latin2IberianRomance(word):
     word = Latin2WesternRomance(word)
     word.set_stage('Ibero-Romance')
+
+    #/l/ -> /j/ in clusters (before other consonants besides /t/?)
+    word.sub('l(?=[t])', 'j', description='/l/ -> /j/ in clusters')
 
     #Metathesis: /rɛ/ -> /ɛr/ word-finally after non-continuants, stress also shifts
     word.sub(r'^(.*)ˈ(.+)([pbtdkɡʦʣʧʤ])r[eɛ]$', r'\1\2\3ˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')

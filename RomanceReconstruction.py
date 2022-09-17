@@ -886,7 +886,7 @@ def Latin2OldFrench(word):
 
     #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
     word.multisub(
-        patterns=['k(?=ˈ?a)', 'ɡ(?=ˈ?a)'],
+        patterns=['(?<!w)k(?=ˈ?a)', '(?<!w)ɡ(?=ˈ?a)'],
         repls=['ʧ', 'ʤ'],
         description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
     )
@@ -1090,6 +1090,13 @@ def Latin2OldFrench(word):
         description='Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/'
     )
 
+    #/aw/ -> /ɔ/ (lengthened before /v, z/)
+    word.multisub(
+        patterns=[r'aw(?=[vz])', 'aw'],
+        repls=['ɔː', 'ɔ'], 
+        description='/aw/ -> /ɔ~ɔː/'
+    )
+
     #Unstressed word-final /a/ -> /ə/
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
@@ -1209,6 +1216,9 @@ def Latin2MiddleFrench(word, metropolitan=True):
     #MIDDLE FRENCH, c. 1500
     word.set_stage('Middle French')
 
+    #/ɔː/ -> /o/
+    word.sub('ɔː', 'o')
+
     #/aw, ɛaw/ -> /o/
     word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
 
@@ -1299,7 +1309,7 @@ def Latin2ModernFrench(word, metropolitan=True):
 
     #Raise oral vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
     word.sub_syl('ɛ$', 'e', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
-    word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    #word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
     word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)

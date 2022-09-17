@@ -148,11 +148,11 @@ def Latin2WesternRomance(word):
         description='Loss of intertonic (unstressed, word medial) vowels except /a/'
     )
 
-    #Subsequent cluster simplification
+    #Lenition within consonant clusters yielded by intertonic vowel loss
     word.multisub(
-        patterns=['ð(?=[pbtdkɡ])', '(?<=[pbtdkɡ])ð'],#['dkʲ', 'bd'],
-        repls=['j', 'j'],
-        description='Cluster simplfication following intertonic vowel loss'
+        patterns=['(?<=[pbtdkɡ])ð', '(?<!^)v(?=[^ˈaeɛioɔuj])'],#['dkʲ', 'bd'],
+        repls=['j', 'w'],
+        description='Lenition within consonant clusters yielded by intertonic vowel loss'
     )
 
     #/kl/ -> /ʎ/ word medially

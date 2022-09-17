@@ -1,4 +1,4 @@
-OCCITAN: 49.1% [57/116] (average 6.4 changes)
+OCCITAN: 50.0% [58/116] (average 6.5 changes)
 
 "I": /ˈɛɔ/
 	>OCCITAN: */ʒˈe/ - /jˈew/
@@ -67,28 +67,6 @@ STAGE 5: OCCITANO-ROMANCE
 esʎtˈaːr > esʎtˈar	Loss of Gallo-Romance vowel length
 esʎtˈar > esʎtˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 esʎtˈar		Final form
-
-"BIRD": /awɪkˈɛlʲlʲʊ̃/
-	>OCCITAN: */avsˈɛl/ - /awsˈɛl/
-awɪkˈɛlʲlʲʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-awɪkˈɛlʲlʲʊ̃ > aβɪkˈɛlʲlʲʊ̃	/w/ -> /β/
-aβɪkˈɛlʲlʲʊ̃ > avɪkˈɛlʲlʲʊ̃	/β/ -> /v/
-avɪkˈɛlʲlʲʊ̃ > avɪkˈɛllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-avɪkˈɛllʊ̃ > avɪkˈɛllʊ	Loss of final nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-avɪkˈɛllʊ > avɪkʲˈɛllʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-avɪkʲˈɛllʊ > avekʲˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-avekʲˈɛllo > aveʦˈɛllo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
-aveʦˈɛllo > avʦˈɛllo	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 4: GALLO-ROMANCE
-avʦˈɛllo > avʦˈɛll	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-avʦˈɛll > avsˈɛll	Despirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-STAGE 6: OCCITAN
-avsˈɛll > avsˈɛl	Degemination of /l, n/
-avsˈɛl		Final form
 
 "LOW": /bˈassʊ̃/
 	>OCCITAN: */bˈass/ - /bˈas/
@@ -1127,6 +1105,29 @@ STAGE 4: OCCITANO-ROMANCE
 ˈawr > ˈawr	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 ˈawr		Final form
 
+"BIRD": /awɪkˈɛlʲlʲʊ̃/
+	>OCCITAN: /awsˈɛl/ (13 changes)
+awɪkˈɛlʲlʲʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+awɪkˈɛlʲlʲʊ̃ > aβɪkˈɛlʲlʲʊ̃	/w/ -> /β/
+aβɪkˈɛlʲlʲʊ̃ > avɪkˈɛlʲlʲʊ̃	/β/ -> /v/
+avɪkˈɛlʲlʲʊ̃ > avɪkˈɛllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+avɪkˈɛllʊ̃ > avɪkˈɛllʊ	Loss of final nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+avɪkˈɛllʊ > avɪkʲˈɛllʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+avɪkʲˈɛllʊ > avekʲˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+avekʲˈɛllo > aveʦˈɛllo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
+aveʦˈɛllo > avʦˈɛllo	Loss of intertonic (unstressed, word medial) vowels except /a/
+avʦˈɛllo > awʦˈɛllo	Lenition within consonant clusters yielded by intertonic vowel loss
+STAGE 4: GALLO-ROMANCE
+awʦˈɛllo > awʦˈɛll	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+awʦˈɛll > awsˈɛll	Despirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
+STAGE 6: OCCITAN
+awsˈɛll > awsˈɛl	Degemination of /l, n/
+awsˈɛl		Final form
+
 "BEAUTIFUL (F)": /bˈɛlʲlʲã/
 	>OCCITAN: /bˈɛlɔ/ (4 changes)
 bˈɛlʲlʲã		Etymon
@@ -1804,7 +1805,7 @@ STAGE 2: WESTERN ROMANCE
 sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
-sˈabðo > sˈabjo	Cluster simplfication following intertonic vowel loss
+sˈabðo > sˈabjo	Lenition within consonant clusters yielded by intertonic vowel loss
 sˈabjo > sˈaβjo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
 STAGE 3: GALLO-ROMANCE
 sˈaβjo > sˈaβj	Loss of final unstressed vowels except /a/

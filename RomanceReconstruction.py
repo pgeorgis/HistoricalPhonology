@@ -732,6 +732,9 @@ def Latin2Portuguese(word, dialect='PRT'):
         #/j̃/ undergoes fortition to /ɲ/ after /i/
         word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
 
+        #Initial /ɨ/ is fronted to /i/
+        word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')
+
     #Diphthong shifts
     word.multisub(
         patterns=['[ɛe]j', 'ɔj'],

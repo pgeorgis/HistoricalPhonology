@@ -160,7 +160,7 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
         syllables[positions[end_index+1]] = newPost
     
     #Initialize syllables as Syllable class objects
-    syllables = {i:Syllable(syllables[i]) for i in syllables}
+    syllables = {i:Syllable(syllables[i], g_open=g_open) for i in syllables}
         
     return syllables
 

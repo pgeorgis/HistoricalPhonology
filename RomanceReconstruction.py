@@ -148,7 +148,9 @@ def Latin2WesternRomance(word):
             r'(.*ˈ[aeɛioɔu].*)+([eɛioɔu])(.*[aeɛioɔu].*)+',
             r'(.*[aeɛioɔu].*)+([eɛioɔu])(.*ˈ[aeɛioɔu].*)+'],
         repls=[r'\1\3', r'\1\3'],
-        description='Loss of intertonic (unstressed, word medial) vowels except /a/'
+        description='Loss of intertonic (unstressed, word medial) vowels except /a/',
+        #Except where this would create a cluster of >3 consonants
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}']
     )
 
     #Lenition within consonant clusters yielded by intertonic vowel loss
@@ -158,8 +160,8 @@ def Latin2WesternRomance(word):
         description='Lenition within consonant clusters yielded by intertonic vowel loss'
     )
 
-    #/kl/ -> /ʎ/ word medially
-    word.sub('(?<=.)kl', 'ʎʎ', description='/kl/ -> /ʎʎ/ word medially')
+    #/kl/ -> /ʎ/ intervocalically
+    word.sub(r'(?<=[aeɛioɔu̯ː])kl(?=[ˈaeɛioɔu])', 'ʎʎ', description='/kl/ -> /ʎʎ/ intervocalically')
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(

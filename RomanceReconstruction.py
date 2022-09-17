@@ -21,8 +21,6 @@ def Latin2Romance(word):
     #Pre-vocalic /w/ -> /β/
     word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β')
 
-    #/au̯/ -> /aw/
-    word.sub('au̯', 'aw')
 
     #/oː, u/ lower to /ɔ/ before /β/
     word.sub('(oː|u)(?=β)', 'ɔ', description='/oː, u/ lower to /ɔ/ before /β/')
@@ -103,10 +101,10 @@ def Latin2ItaloWesternRomance(word):
     word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl]ˈ?[aeɛiɪoɔuʊ])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
 
     #/s/ -> /z/ intervocalically
-    word.sub('(?<=[aeɛiɪoɔuʊwj])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
+    word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
 
-    #/aw/ reduces to /a/ before consonant clusters/in closed syllables
-    word.sub_syl('aw', 'a', syl_type='CLOSED', description='/aw/ reduces to /a/ in closed syllables')
+    #/au̯/ reduces to /a/ before consonant clusters/in closed syllables
+    word.sub_syl('au̯', 'a', syl_type='CLOSED', description='/au̯/ reduces to /a/ in closed syllables')
 
     return word
 
@@ -133,7 +131,7 @@ def Latin2WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
         return form
 
     #First lenition
@@ -141,6 +139,8 @@ def Latin2WesternRomance(word):
     # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
     word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/')
 
+    #/au̯/ -> /aw/
+    word.sub('au̯', 'aw')
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     word.multisub(
@@ -1498,8 +1498,15 @@ def Latin2Italian(word):
     word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     word.sub_syl('(?<![ʧʤ])ˈɛ', 'jˈɛ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     
-    #/aw/ -> /ɔ/
-    word.sub('aw', 'ɔ')
+    #/au̯/ -> /ɔ/
+    word.sub('au̯', 'ɔ')
+
+    #Stressed /ˈaw/ -> /ɔ/, unstressed /aw/ -> /u/
+    word.multisub(
+        patterns=['ˈaw', 'aw'],
+        repls=['ˈɔ', 'u'],
+        description='Stressed /ˈaw/ -> /ɔ/, unstressed /aw/ -> /u/'
+    )
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(

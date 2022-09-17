@@ -767,7 +767,7 @@ def Latin2OccitanoRomance(word):
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
 
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
-    word.sub_syl('ðr', 'jr', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ before word-final /r/ in syllable coda')
+    word.sub_syl('ðr', 'jr', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')

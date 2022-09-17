@@ -150,7 +150,7 @@ def Latin2WesternRomance(word):
         repls=[r'\1\3', r'\1\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}']
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]']
     )
 
     #Lenition within consonant clusters yielded by intertonic vowel loss
@@ -276,9 +276,6 @@ def Latin2GalloRomance(word):
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
-
-    #/ʣ/ merges with /ʦ/
-    word.sub('ʣ', 'ʦ', description='/ʣ/ merges with /ʦ/')
 
     #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
     #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
@@ -579,6 +576,9 @@ def Latin2GalicianPortuguese(word):
         description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
     )
 
+    #Nasal place assimilation: /ŋʣ/ -> /nʤ/
+    word.sub('(?<=[nŋ])ʣ', 'ʒ', description='Despirantization: /ʣ/ -> /ʒ/')
+
     #Nasalization of vowels before /ŋ/
     word.multisub(
         patterns=['a(?=ŋ)', '[eɛ](?=ŋ)', 'i(?=ŋ)', '[oɔ](?=ŋ)', 'u(?=ŋ)'],
@@ -719,14 +719,21 @@ def Latin2Portuguese(word, dialect='PRT'):
     #Unstressed /ow/ -> /ɔ/
     word.sub('(?<!ˈ)ow', 'ɔ', description='Unstressed /ow/ -> /ɔ/')
 
+    #Modern Portuguese
+    word.set_stage('Modern Portuguese')
+    
+    #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
+    word.multisub(
+        patterns=['ɨu'],
+        repls=['u'],
+        description='Resolution of hiatus: /ɨu/ -> /u/'
+    )
+
     #Diphthongization after vowel reduction
     word.sub('(?<=[aeɛioɔu])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
 
     #/uj/ -> /u/
     word.sub('uj', 'u')
-
-    #Modern Portuguese
-    word.set_stage('Modern Portuguese')
 
     #/s/ -> /ʃ/ before obstruents
     word.sub('s(?=[ptk])', 'ʃ', description='/s/ -> /ʃ/ before obstruents')
@@ -779,9 +786,9 @@ def Latin2OccitanoRomance(word):
 
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
-        repls=['s', 'z', 'ʃ', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/'
+        patterns=['ʦ', 'nʣ', 'ʣ', 'ʧ', 'ʤ'],
+        repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
+        description='Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/'
     )
 
     #Word-final /v, f/ -> /w/
@@ -827,6 +834,9 @@ def Latin2Catalan(word):
         repls=['ʎ', 'ɲ'], 
         description='Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/'
     )
+
+    #Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/
+    word.sub('nʒ', 'ɲʒ', description='Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/')
 
     #chain vowel shift:
     #/e/ -> /ə/
@@ -912,6 +922,9 @@ def Latin2OldFrench(word):
 
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
+
+    #/ʣ/ merges with /ʦ/
+    word.sub('ʣ', 'ʦ', description='/ʣ/ merges with /ʦ/')
 
     #Fortition: /ʝ/ -> /ʤ/
     word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')

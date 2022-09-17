@@ -1,4 +1,4 @@
-SPANISH: 94.7% [126/133] (average 5.8 changes)
+SPANISH: 94.7% [126/133] (average 5.9 changes)
 
 "LISTEN": /au̯skʊɫtˈaːrɛ/
 	>SPANISH: */esʝtˈaɾ/ - /eskuʧˈaɾ/
@@ -6,7 +6,7 @@ au̯skʊɫtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯skʊɫtˈaːrɛ > awskʊɫtˈaːrɛ	/au̯/ -> /aw/
 awskʊɫtˈaːrɛ > awskʊɫtˈarɛ	Loss of vowel length distinctions
-awskʊɫtˈarɛ > awskʊltˈarɛ	/ɫ/ -> /l/
+awskʊɫtˈarɛ > awskʊltˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: ITALO-WESTERN ROMANCE
 awskʊltˈarɛ > askʊltˈarɛ	/aw/ reduces to /a/ before consonant clusters
 STAGE 3: WESTERN ROMANCE
@@ -15,7 +15,7 @@ askoltˈarɛ > askltˈarɛ	Loss of intertonic (unstressed, word medial) vowels e
 askltˈarɛ > asʎʎtˈarɛ	/kl/ -> /ʎʎ/ word medially
 asʎʎtˈarɛ > esʎʎtˈarɛ	Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
 STAGE 4: IBERO-ROMANCE
-esʎʎtˈarɛ > esʎtˈarɛ	Degemination of consonants except /n/
+esʎʎtˈarɛ > esʎtˈarɛ	Degemination of consonants except /n, l/
 STAGE 5: OLD SPANISH
 esʎtˈarɛ > esʎtˈar	Syncope of word-final /e/ after intervocalic coronals
 esʎtˈar > esʎtˈaɾ	/rr, r/ -> /r, ɾ/
@@ -39,7 +39,7 @@ jˈɛnro > ʒˈɛnro	Word-initial /j/ -> /ʒ/ in stressed syllables
 STAGE 5: OLD SPANISH
 ʒˈɛnro > ʒˈɛndɾo	Insertion of homorganic stop between nasal and /r/
 ʒˈɛndɾo > ʒˈendɾo	Vowel raising before syllable-final nasal: /ɔ, ɛ/ -> /o, e/
-ʒˈendɾo > ʃˈendɾo	Voiced sibilants devoice
+ʒˈendɾo > ʃˈendɾo	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ʃˈendɾo > xˈendɾo	/ʃ/ -> /x/
 xˈendɾo		Final form
 
@@ -60,7 +60,7 @@ STAGE 4: IBERO-ROMANCE
 jˈuðʦɛ > ʒˈuðʦɛ	Word-initial /j/ -> /ʒ/ in stressed syllables
 STAGE 5: OLD SPANISH
 ʒˈuðʦɛ > ʒˈuðs̪ɛ	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-ʒˈuðs̪ɛ > ʃˈuðs̪ɛ	Voiced sibilants devoice
+ʒˈuðs̪ɛ > ʃˈuðs̪ɛ	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ʃˈuðs̪ɛ > xˈuðs̪ɛ	/ʃ/ -> /x/
 xˈuðs̪ɛ > xˈuðθɛ	/s̪/ -> /θ/
 xˈuðθɛ > xˈuðθe	/ɛ/ -> /e/
@@ -78,7 +78,7 @@ jˈuɛnɛ > jˈunɛ	Loss of intertonic (unstressed, word medial) vowels except /
 STAGE 3: IBERO-ROMANCE
 jˈunɛ > ʒˈunɛ	Word-initial /j/ -> /ʒ/ in stressed syllables
 STAGE 4: OLD SPANISH
-ʒˈunɛ > ʃˈunɛ	Voiced sibilants devoice
+ʒˈunɛ > ʃˈunɛ	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ʃˈunɛ > xˈunɛ	/ʃ/ -> /x/
 xˈunɛ > xˈun	Syncope of word-final /e/ after intervocalic coronals
 xˈun		Final form
@@ -88,7 +88,7 @@ xˈun		Final form
 medjetˈaːtɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 medjetˈaːtɛ̃ > medjetˈatɛ̃	Loss of vowel length distinctions
-medjetˈatɛ̃ > medʲetˈatɛ̃	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+medjetˈatɛ̃ > medʲetˈatɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 medʲetˈatɛ̃ > medʲetˈatɛ	Loss of final nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 medʲetˈatɛ > mejetˈatɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -129,16 +129,16 @@ reˈina		Final form
 arɡˈiːlʲlʲa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 arɡˈiːlʲlʲa > arɡˈilʲlʲa	Loss of vowel length distinctions
+arɡˈilʲlʲa > arɡˈilla	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: ITALO-WESTERN ROMANCE
-arɡˈilʲlʲa > arɡʲˈilʲlʲa	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-arɡʲˈilʲlʲa > arjˈilʲlʲa	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+arɡʲˈilla > arjˈilla	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
 STAGE 3: IBERO-ROMANCE
-arjˈilʲlʲa > arʣˈilʲlʲa	/j/ -> /ʣ/ after /n, r/
-arʣˈilʲlʲa > arʣˈilʲa	Degemination of consonants except /n/
+arjˈilla > arʣˈilla	/j/ -> /ʣ/ after /n, r/
 STAGE 4: OLD SPANISH
-arʣˈilʲa > arz̪ˈilʲa	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-arz̪ˈilʲa > arz̪ˈiʎa	/lʲ/ -> /ʎ/
-arz̪ˈiʎa > ars̪ˈiʎa	Voiced sibilants devoice
+arʣˈilla > arz̪ˈilla	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+arz̪ˈilla > arz̪ˈiʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+arz̪ˈiʎa > ars̪ˈiʎa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ars̪ˈiʎa > arθˈiʎa	/s̪/ -> /θ/
 arθˈiʎa > aɾθˈiʎa	/rr, r/ -> /r, ɾ/
 STAGE 5: MODERN SPANISH
@@ -173,7 +173,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 afflˈaːrɛ > afflˈarɛ	Loss of vowel length distinctions
 afflˈarɛ > affʎˈarɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: IBERO-ROMANCE
-affʎˈarɛ > afʎˈarɛ	Degemination of consonants except /n/
+affʎˈarɛ > afʎˈarɛ	Degemination of consonants except /n, l/
 STAGE 3: OLD SPANISH
 afʎˈarɛ > afʎˈar	Syncope of word-final /e/ after intervocalic coronals
 afʎˈar > aʎˈar	/f/ deleted word-medially
@@ -190,7 +190,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: WESTERN ROMANCE
 ˈannʊ > ˈanno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: OLD SPANISH
-ˈanno > ˈaɲo	/nn/ -> /ɲ/
+ˈanno > ˈaɲo	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 ˈaɲo		Final form
 
 "WATER": /ˈakʷa/
@@ -215,21 +215,22 @@ STAGE 3: OLD SPANISH
 ˈoka		Final form
 
 "EAR": /au̯rˈɪkʊɫa/
-	>SPANISH: /oɾˈexa/ (12 changes)
+	>SPANISH: /oɾˈexa/ (13 changes)
 au̯rˈɪkʊɫa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫa > awrˈɪkʊɫa	/au̯/ -> /aw/
-awrˈɪkʊɫa > awrˈɪkʊla	/ɫ/ -> /l/
+awrˈɪkʊɫa > awrˈɪkʊla	Neutralization of /ɫ, lʲ/ -> /l/
 awrˈɪkʊla > awrˈɪkla	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-awrˈɪkla > awrˈɪkʎa	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: WESTERN ROMANCE
-awrˈɪkʎa > awrˈekʎa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+awrˈɪkla > awrˈekla	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+awrˈekla > awrˈeʎʎa	/kl/ -> /ʎʎ/ word medially
 STAGE 3: IBERO-ROMANCE
-awrˈekʎa > awrˈeʎa	/kʎ, pʎ/ -> /ʎ/
-awrˈeʎa > owrˈeʎa	/aw/ -> /ow/
+awrˈeʎʎa > owrˈeʎʎa	/aw/ -> /ow/
+owrˈeʎʎa > owrˈeʎa	Degemination of consonants except /n, l/
 STAGE 4: OLD SPANISH
-owrˈeʎa > owrˈeʒa	Post-vocalic /ʎ/ -> /ʒ/
-owrˈeʒa > owrˈeʃa	Voiced sibilants devoice
+owrˈeʎa > owrˈeɮa	Post-vocalic /ʎ/ fricativizes to /ɮ/
+owrˈeɮa > owrˈeʒa	Assibilation: /ɮ/ -> /ʒ/
+owrˈeʒa > owrˈeʃa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 owrˈeʃa > owrˈexa	/ʃ/ -> /x/
 owrˈexa > orˈexa	/ow/ -> /o/
 orˈexa > oɾˈexa	/rr, r/ -> /r, ɾ/
@@ -295,15 +296,14 @@ bwˈeno		Final form
 	>SPANISH: /kaβˈaʝo/ (6 changes)
 kabˈalʲlʲʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kabˈalʲlʲʊ̃ > kabˈalʲlʲʊ	Loss of final nasalization
+kabˈalʲlʲʊ̃ > kabˈallʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kabˈallʊ̃ > kabˈallʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-kabˈalʲlʲʊ > kabˈalʲlʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-kabˈalʲlʲo > kaβˈalʲlʲo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: IBERO-ROMANCE
-kaβˈalʲlʲo > kaβˈalʲo	Degemination of consonants except /n/
-STAGE 4: OLD SPANISH
-kaβˈalʲo > kaβˈaʎo	/lʲ/ -> /ʎ/
-STAGE 5: MODERN SPANISH
+kabˈallʊ > kabˈallo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kabˈallo > kaβˈallo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: OLD SPANISH
+kaβˈallo > kaβˈaʎo	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+STAGE 4: MODERN SPANISH
 kaβˈaʎo > kaβˈaʝo	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 kaβˈaʝo		Final form
 
@@ -313,7 +313,7 @@ kˈae̯ɫʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈae̯ɫʊ̃ > kˈɛːɫʊ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
 kˈɛːɫʊ̃ > kˈɛɫʊ̃	Loss of vowel length distinctions
-kˈɛɫʊ̃ > kˈɛlʊ̃	/ɫ/ -> /l/
+kˈɛɫʊ̃ > kˈɛlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 kˈɛlʊ̃ > kˈɛlʊ	Loss of final nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 kˈɛlʊ > kʲˈɛlʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
@@ -330,7 +330,7 @@ s̪ˈɛlo > θˈɛlo	/s̪/ -> /θ/
 	>SPANISH: /kˈaldo/ (3 changes)
 kˈaɫdʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈaɫdʊ̃ > kˈaldʊ̃	/ɫ/ -> /l/
+kˈaɫdʊ̃ > kˈaldʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 kˈaldʊ̃ > kˈaldʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 kˈaldʊ > kˈaldo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -369,16 +369,15 @@ kˈanto		Final form
 	>SPANISH: /kaβˈeʝo/ (8 changes)
 kapˈɪlʲlʲʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kapˈɪlʲlʲʊ̃ > kapˈɪlʲlʲʊ	Loss of final nasalization
+kapˈɪlʲlʲʊ̃ > kapˈɪllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kapˈɪllʊ̃ > kapˈɪllʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-kapˈɪlʲlʲʊ > kapˈelʲlʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-kapˈelʲlʲo > kabˈelʲlʲo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-kabˈelʲlʲo > kaβˈelʲlʲo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 3: IBERO-ROMANCE
-kaβˈelʲlʲo > kaβˈelʲo	Degemination of consonants except /n/
-STAGE 4: OLD SPANISH
-kaβˈelʲo > kaβˈeʎo	/lʲ/ -> /ʎ/
-STAGE 5: MODERN SPANISH
+kapˈɪllʊ > kapˈello	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kapˈello > kabˈello	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+kabˈello > kaβˈello	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: OLD SPANISH
+kaβˈello > kaβˈeʎo	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+STAGE 4: MODERN SPANISH
 kaβˈeʎo > kaβˈeʝo	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 kaβˈeʝo		Final form
 
@@ -398,7 +397,7 @@ kaptiˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kaptiˈaːrɛ > kaptiˈarɛ	Loss of vowel length distinctions
 kaptiˈarɛ > kaptjˈarɛ	Diphthongization: /[iɪe]V/ -> /jV/
-kaptjˈarɛ > kaptʲˈarɛ	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+kaptjˈarɛ > kaptʲˈarɛ	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 STAGE 2: WESTERN ROMANCE
 kaptʲˈarɛ > kapʦˈarɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
 kapʦˈarɛ > kaʦˈarɛ	Stop cluster reduction
@@ -438,23 +437,22 @@ kˈasã > kˈasa	Loss of final nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 kˈasa > kˈaza	/s/ -> /z/ intervocalically
 STAGE 3: OLD SPANISH
-kˈaza > kˈasa	Voiced sibilants devoice
+kˈaza > kˈasa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 kˈasa		Final form
 
 "CASTLE": /kastˈɛlʲlʲʊ̃/
 	>SPANISH: /kastˈiʝo/ (7 changes)
 kastˈɛlʲlʲʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kastˈɛlʲlʲʊ̃ > kastˈɛlʲlʲʊ	Loss of final nasalization
+kastˈɛlʲlʲʊ̃ > kastˈɛllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kastˈɛllʊ̃ > kastˈɛllʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-kastˈɛlʲlʲʊ > kastˈɛlʲlʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-kastˈɛlʲlʲo > kastˈɛlʲo	Degemination of consonants except /n/
-STAGE 4: OLD SPANISH
-kastˈɛlʲo > kastˈɛʎo	/lʲ/ -> /ʎ/
+kastˈɛllʊ > kastˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: OLD SPANISH
+kastˈɛllo > kastˈɛʎo	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 kastˈɛʎo > kastjˈeʎo	Stressed /ɛ, ɔ/ -> /je, we/
 kastjˈeʎo > kastˈiʎo	/je/ -> /i/ before /ʎ/
-STAGE 5: MODERN SPANISH
+STAGE 4: MODERN SPANISH
 kastˈiʎo > kastˈiʝo	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 kastˈiʝo		Final form
 
@@ -479,7 +477,7 @@ kˈawsa > kˈawza	/s/ -> /z/ intervocalically
 STAGE 3: IBERO-ROMANCE
 kˈawza > kˈowza	/aw/ -> /ow/
 STAGE 4: OLD SPANISH
-kˈowza > kˈowsa	Voiced sibilants devoice
+kˈowza > kˈowsa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 kˈowsa > kˈosa	/ow/ -> /o/
 kˈosa		Final form
 
@@ -488,7 +486,7 @@ kˈosa		Final form
 kɫaːmˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɫaːmˈaːrɛ > kɫamˈarɛ	Loss of vowel length distinctions
-kɫamˈarɛ > klamˈarɛ	/ɫ/ -> /l/
+kɫamˈarɛ > klamˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
 klamˈarɛ > kʎamˈarɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: IBERO-ROMANCE
 kʎamˈarɛ > ʎamˈarɛ	/kʎ, pʎ/ -> /ʎ/
@@ -522,7 +520,7 @@ STAGE 4: MODERN SPANISH
 koɫˈoːrɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 koɫˈoːrɛ̃ > koɫˈorɛ̃	Loss of vowel length distinctions
-koɫˈorɛ̃ > kolˈorɛ̃	/ɫ/ -> /l/
+koɫˈorɛ̃ > kolˈorɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
 kolˈorɛ̃ > kolˈorɛ	Loss of final nasalization
 STAGE 2: OLD SPANISH
 kolˈorɛ > kolˈor	Syncope of word-final /e/ after intervocalic coronals
@@ -534,7 +532,7 @@ kolˈoɾ		Final form
 kˈʊneʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈʊneʊ̃ > kˈʊnjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-kˈʊnjʊ̃ > kˈʊɲʊ̃	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+kˈʊnjʊ̃ > kˈʊɲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 kˈʊɲʊ̃ > kˈʊɲʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 kˈʊɲʊ > kˈoɲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -591,7 +589,7 @@ STAGE 4: IBERO-ROMANCE
 dˈiʦrɛ > diʣˈer	Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants
 STAGE 5: OLD SPANISH
 diʣˈer > diz̪ˈer	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-diz̪ˈer > dis̪ˈer	Voiced sibilants devoice
+diz̪ˈer > dis̪ˈer	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 dis̪ˈer > diθˈer	/s̪/ -> /θ/
 diθˈer > diθˈeɾ	/rr, r/ -> /r, ɾ/
 diθˈeɾ > deθˈiɾ	Vowel inversion in certain -er verbs
@@ -663,7 +661,7 @@ dɾaɣˈon		Final form
 faːbʊɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 faːbʊɫˈaːrɛ > fabʊɫˈarɛ	Loss of vowel length distinctions
-fabʊɫˈarɛ > fabʊlˈarɛ	/ɫ/ -> /l/
+fabʊɫˈarɛ > fabʊlˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: WESTERN ROMANCE
 fabʊlˈarɛ > fabolˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 fabolˈarɛ > faβolˈarɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
@@ -687,7 +685,7 @@ STAGE 3: IBERO-ROMANCE
 fˈaʦrɛ > faʣˈer	Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants
 STAGE 4: OLD SPANISH
 faʣˈer > faz̪ˈer	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-faz̪ˈer > fas̪ˈer	Voiced sibilants devoice
+faz̪ˈer > fas̪ˈer	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 fas̪ˈer > faθˈer	/s̪/ -> /θ/
 faθˈer > haθˈer	Initial /f/ -> /h/ except before /r, w/
 haθˈer > aθˈer	/h/ -> ∅
@@ -767,17 +765,17 @@ hˈiɣaðo > ˈiɣaðo	/h/ -> ∅
 ˈiɣaðo		Final form
 
 "DAUGHTER": /fˈiːlʲia/
-	>SPANISH: /ˈixa/ (9 changes)
+	>SPANISH: /ˈixa/ (10 changes)
 fˈiːlʲia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːlʲia > fˈilʲia	Loss of vowel length distinctions
-fˈilʲia > fˈilʲja	Diphthongization: /[iɪe]V/ -> /jV/
-fˈilʲja > fˈiʎʎa	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
-STAGE 2: IBERO-ROMANCE
-fˈiʎʎa > fˈiʎa	Degemination of consonants except /n/
-STAGE 3: OLD SPANISH
-fˈiʎa > fˈiʒa	Post-vocalic /ʎ/ -> /ʒ/
-fˈiʒa > fˈiʃa	Voiced sibilants devoice
+fˈilʲia > fˈilia	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilia > fˈilja	Diphthongization: /[iɪe]V/ -> /jV/
+fˈilja > fˈiʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: OLD SPANISH
+fˈiʎa > fˈiɮa	Post-vocalic /ʎ/ fricativizes to /ɮ/
+fˈiɮa > fˈiʒa	Assibilation: /ɮ/ -> /ʒ/
+fˈiʒa > fˈiʃa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 fˈiʃa > fˈixa	/ʃ/ -> /x/
 fˈixa > hˈixa	Initial /f/ -> /h/ except before /r, w/
 hˈixa > ˈixa	/h/ -> ∅
@@ -787,11 +785,11 @@ hˈixa > ˈixa	/h/ -> ∅
 	>SPANISH: /ɟ͡ʝˈama/ (7 changes)
 fɫˈammã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fɫˈammã > flˈammã	/ɫ/ -> /l/
+fɫˈammã > flˈammã	Neutralization of /ɫ, lʲ/ -> /l/
 flˈammã > fʎˈammã	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 fʎˈammã > fʎˈamma	Loss of final nasalization
 STAGE 2: IBERO-ROMANCE
-fʎˈamma > fʎˈama	Degemination of consonants except /n/
+fʎˈamma > fʎˈama	Degemination of consonants except /n, l/
 STAGE 3: OLD SPANISH
 fʎˈama > hʎˈama	Initial /f/ -> /h/ except before /r, w/
 hʎˈama > ʎˈama	/h/ -> ∅
@@ -813,17 +811,17 @@ fˈɔɣo > fwˈeɣo	Stressed /ɛ, ɔ/ -> /je, we/
 fwˈeɣo		Final form
 
 "LEAF": /fˈɔlʲia/
-	>SPANISH: /ˈoxa/ (9 changes)
+	>SPANISH: /ˈoxa/ (10 changes)
 fˈɔlʲia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔlʲia > fˈɔlʲja	Diphthongization: /[iɪe]V/ -> /jV/
-fˈɔlʲja > fˈɔʎʎa	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
-STAGE 2: IBERO-ROMANCE
-fˈɔʎʎa > fˈɔʎa	Degemination of consonants except /n/
-STAGE 3: OLD SPANISH
+fˈɔlʲia > fˈɔlia	Neutralization of /ɫ, lʲ/ -> /l/
+fˈɔlia > fˈɔlja	Diphthongization: /[iɪe]V/ -> /jV/
+fˈɔlja > fˈɔʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: OLD SPANISH
 fˈɔʎa > fˈoʎa	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-fˈoʎa > fˈoʒa	Post-vocalic /ʎ/ -> /ʒ/
-fˈoʒa > fˈoʃa	Voiced sibilants devoice
+fˈoʎa > fˈoɮa	Post-vocalic /ʎ/ fricativizes to /ɮ/
+fˈoɮa > fˈoʒa	Assibilation: /ɮ/ -> /ʒ/
+fˈoʒa > fˈoʃa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 fˈoʃa > fˈoxa	/ʃ/ -> /x/
 fˈoxa > hˈoxa	Initial /f/ -> /h/ except before /r, w/
 hˈoxa > ˈoxa	/h/ -> ∅
@@ -845,7 +843,7 @@ fwˈeɾte		Final form
 fˈɔrtɪa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔrtɪa > fˈɔrtja	Diphthongization: /[iɪe]V/ -> /jV/
-fˈɔrtja > fˈɔrtʲa	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+fˈɔrtja > fˈɔrtʲa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 STAGE 2: WESTERN ROMANCE
 fˈɔrtʲa > fˈɔrʦa	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
 STAGE 3: OLD SPANISH
@@ -892,7 +890,7 @@ hˈumo > ˈumo	/h/ -> ∅
 ɡɛɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛɫˈaːrɛ > ɡɛɫˈarɛ	Loss of vowel length distinctions
-ɡɛɫˈarɛ > ɡɛlˈarɛ	/ɫ/ -> /l/
+ɡɛɫˈarɛ > ɡɛlˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: ITALO-WESTERN ROMANCE
 ɡɛlˈarɛ > ɡʲɛlˈarɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 ɡʲɛlˈarɛ > jɛlˈarɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -916,7 +914,7 @@ STAGE 3: IBERO-ROMANCE
 jˈɛntɛ > ʒˈɛntɛ	Word-initial /j/ -> /ʒ/ in stressed syllables
 STAGE 4: OLD SPANISH
 ʒˈɛntɛ > ʒˈentɛ	Vowel raising before syllable-final nasal: /ɔ, ɛ/ -> /o, e/
-ʒˈentɛ > ʃˈentɛ	Voiced sibilants devoice
+ʒˈentɛ > ʃˈentɛ	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ʃˈentɛ > xˈentɛ	/ʃ/ -> /x/
 xˈentɛ > xˈente	/ɛ/ -> /e/
 xˈente		Final form
@@ -958,7 +956,7 @@ eŋjˈiva > enʣˈiva	/j/ -> /ʣ/ after /n, r/
 STAGE 5: OLD SPANISH
 enʣˈiva > enz̪ˈiva	Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
 enz̪ˈiva > enz̪ˈia	/v/ deleted between /i/ and unstressed vowel
-enz̪ˈia > ens̪ˈia	Voiced sibilants devoice
+enz̪ˈia > ens̪ˈia	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ens̪ˈia > enθˈia	/s̪/ -> /θ/
 enθˈia		Final form
 
@@ -1015,12 +1013,12 @@ STAGE 3: OLD SPANISH
 "SHE": /ˈɪlʲlʲa/
 	>SPANISH: /ˈeʝa/ (4 changes)
 ˈɪlʲlʲa		Etymon
-STAGE 1: WESTERN ROMANCE
-ˈɪlʲlʲa > ˈelʲlʲa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 2: IBERO-ROMANCE
-ˈelʲlʲa > ˈelʲa	Degemination of consonants except /n/
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɪlʲlʲa > ˈɪlla	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+ˈɪlla > ˈella	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: OLD SPANISH
-ˈelʲa > ˈeʎa	/lʲ/ -> /ʎ/
+ˈella > ˈeʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 STAGE 4: MODERN SPANISH
 ˈeʎa > ˈeʝa	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 ˈeʝa		Final form
@@ -1038,7 +1036,7 @@ jˈɔɡo > jˈɔɣo	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β,
 STAGE 3: IBERO-ROMANCE
 jˈɔɣo > ʒˈɔɣo	Word-initial /j/ -> /ʒ/ in stressed syllables
 STAGE 4: OLD SPANISH
-ʒˈɔɣo > ʃˈɔɣo	Voiced sibilants devoice
+ʒˈɔɣo > ʃˈɔɣo	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ʃˈɔɣo > xˈɔɣo	/ʃ/ -> /x/
 xˈɔɣo > xwˈeɣo	Stressed /ɛ, ɔ/ -> /je, we/
 xwˈeɣo		Final form
@@ -1048,7 +1046,7 @@ xwˈeɣo		Final form
  ɫˈaktɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
  ɫˈaktɛ̃ > ɫˈaktɛ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
-ɫˈaktɛ̃ > lˈaktɛ̃	/ɫ/ -> /l/
+ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: WESTERN ROMANCE
 lˈaktɛ̃ > lˈaktɛ	Loss of final nasalization
 STAGE 3: OLD SPANISH
@@ -1076,7 +1074,7 @@ lˈaɣo		Final form
 ɫˈaːna		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈaːna > ɫˈana	Loss of vowel length distinctions
-ɫˈana > lˈana	/ɫ/ -> /l/
+ɫˈana > lˈana	Neutralization of /ɫ, lʲ/ -> /l/
 lˈana		Final form
 
 "READ": /ɫɛɡˈeːrɛ/
@@ -1084,7 +1082,7 @@ lˈana		Final form
 ɫɛɡˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫɛɡˈeːrɛ > ɫɛɡˈerɛ	Loss of vowel length distinctions
-ɫɛɡˈerɛ > lɛɡˈerɛ	/ɫ/ -> /l/
+ɫɛɡˈerɛ > lɛɡˈerɛ	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: ITALO-WESTERN ROMANCE
 lɛɡˈerɛ > lɛɡʲˈerɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 lɛɡʲˈerɛ > lɛjˈerɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -1121,7 +1119,7 @@ lˈeŋɡwa		Final form
 ɫˈuːkta		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːkta > ɫˈukta	Loss of vowel length distinctions
-ɫˈukta > lˈukta	/ɫ/ -> /l/
+ɫˈukta > lˈukta	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: WESTERN ROMANCE
 lˈukta > lˈujta	Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals
 STAGE 3: OLD SPANISH
@@ -1134,14 +1132,14 @@ lˈuʧa		Final form
 ɫˈuːna		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːna > ɫˈuna	Loss of vowel length distinctions
-ɫˈuna > lˈuna	/ɫ/ -> /l/
+ɫˈuna > lˈuna	Neutralization of /ɫ, lʲ/ -> /l/
 lˈuna		Final form
 
 "WOLF": /ɫˈʊpʊ̃/
 	>SPANISH: /lˈoβo/ (5 changes)
 ɫˈʊpʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈʊpʊ̃ > lˈʊpʊ̃	/ɫ/ -> /l/
+ɫˈʊpʊ̃ > lˈʊpʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 lˈʊpʊ̃ > lˈʊpʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 lˈʊpʊ > lˈopo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -1184,7 +1182,7 @@ mˈaðɾe		Final form
 	>SPANISH: /mˈuʧo/ (7 changes)
 mˈʊɫtʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈʊɫtʊ̃ > mˈʊltʊ̃	/ɫ/ -> /l/
+mˈʊɫtʊ̃ > mˈʊltʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 mˈʊltʊ̃ > mˈʊltʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 mˈʊltʊ > mˈolto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -1249,38 +1247,41 @@ STAGE 3: OLD SPANISH
 ˈoʧo		Final form
 
 "EYES": /ˈɔkʊɫoːs/
-	>SPANISH: /ˈoxos/ (9 changes)
+	>SPANISH: /ˈoxos/ (10 changes)
 ˈɔkʊɫoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊɫoːs > ˈɔkʊɫos	Loss of vowel length distinctions
-ˈɔkʊɫos > ˈɔkʊlos	/ɫ/ -> /l/
+ˈɔkʊɫos > ˈɔkʊlos	Neutralization of /ɫ, lʲ/ -> /l/
 ˈɔkʊlos > ˈɔklos	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-ˈɔklos > ˈɔkʎos	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-STAGE 2: IBERO-ROMANCE
-ˈɔkʎos > ˈɔʎos	/kʎ, pʎ/ -> /ʎ/
-STAGE 3: OLD SPANISH
+STAGE 2: WESTERN ROMANCE
+ˈɔklos > ˈɔʎʎos	/kl/ -> /ʎʎ/ word medially
+STAGE 3: IBERO-ROMANCE
+ˈɔʎʎos > ˈɔʎos	Degemination of consonants except /n, l/
+STAGE 4: OLD SPANISH
 ˈɔʎos > ˈoʎos	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-ˈoʎos > ˈoʒos	Post-vocalic /ʎ/ -> /ʒ/
-ˈoʒos > ˈoʃos	Voiced sibilants devoice
+ˈoʎos > ˈoɮos	Post-vocalic /ʎ/ fricativizes to /ɮ/
+ˈoɮos > ˈoʒos	Assibilation: /ɮ/ -> /ʒ/
+ˈoʒos > ˈoʃos	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ˈoʃos > ˈoxos	/ʃ/ -> /x/
 ˈoxos		Final form
 
 "EYE": /ˈɔkʊɫʊ̃/
-	>SPANISH: /ˈoxo/ (10 changes)
+	>SPANISH: /ˈoxo/ (11 changes)
 ˈɔkʊɫʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	/ɫ/ -> /l/
+ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-ˈɔklʊ̃ > ˈɔkʎʊ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-ˈɔkʎʊ̃ > ˈɔkʎʊ	Loss of final nasalization
+ˈɔklʊ̃ > ˈɔklʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-ˈɔkʎʊ > ˈɔkʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈɔklʊ > ˈɔklo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈɔklo > ˈɔʎʎo	/kl/ -> /ʎʎ/ word medially
 STAGE 3: IBERO-ROMANCE
-ˈɔkʎo > ˈɔʎo	/kʎ, pʎ/ -> /ʎ/
+ˈɔʎʎo > ˈɔʎo	Degemination of consonants except /n, l/
 STAGE 4: OLD SPANISH
 ˈɔʎo > ˈoʎo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-ˈoʎo > ˈoʒo	Post-vocalic /ʎ/ -> /ʒ/
-ˈoʒo > ˈoʃo	Voiced sibilants devoice
+ˈoʎo > ˈoɮo	Post-vocalic /ʎ/ fricativizes to /ɮ/
+ˈoɮo > ˈoʒo	Assibilation: /ɮ/ -> /ʒ/
+ˈoʒo > ˈoʃo	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 ˈoʃo > ˈoxo	/ʃ/ -> /x/
 ˈoxo		Final form
 
@@ -1290,7 +1291,7 @@ STAGE 4: OLD SPANISH
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔpɛrˈaːriʊ̃ > ɔpɛrˈariʊ̃	Loss of vowel length distinctions
 ɔpɛrˈariʊ̃ > ɔpɛrˈarjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-ɔpɛrˈarjʊ̃ > ɔpɛrˈarʲʊ̃	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+ɔpɛrˈarjʊ̃ > ɔpɛrˈarʲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 ɔpɛrˈarʲʊ̃ > ɔpɛrˈarʲʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 ɔpɛrˈarʲʊ > ɔpɛrˈarʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -1307,22 +1308,23 @@ oβrˈero > oβɾˈeɾo	/rr, r/ -> /r, ɾ/
 oβɾˈeɾo		Final form
 
 "SHEEP": /owˈɪkʊɫa/
-	>SPANISH: /oβˈexa/ (12 changes)
+	>SPANISH: /oβˈexa/ (13 changes)
 owˈɪkʊɫa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 owˈɪkʊɫa > oβˈɪkʊɫa	/w/ -> /β/
 oβˈɪkʊɫa > ovˈɪkʊɫa	/β/ -> /v/
-ovˈɪkʊɫa > ovˈɪkʊla	/ɫ/ -> /l/
+ovˈɪkʊɫa > ovˈɪkʊla	Neutralization of /ɫ, lʲ/ -> /l/
 ovˈɪkʊla > ovˈɪkla	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-ovˈɪkla > ovˈɪkʎa	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: WESTERN ROMANCE
-ovˈɪkʎa > ovˈekʎa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ovˈɪkla > ovˈekla	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ovˈekla > ovˈeʎʎa	/kl/ -> /ʎʎ/ word medially
 STAGE 3: IBERO-ROMANCE
-ovˈekʎa > ovˈeʎa	/kʎ, pʎ/ -> /ʎ/
+ovˈeʎʎa > ovˈeʎa	Degemination of consonants except /n, l/
 STAGE 4: OLD SPANISH
 ovˈeʎa > oβˈeʎa	Betacism: merger of /v/ with /b~β/
-oβˈeʎa > oβˈeʒa	Post-vocalic /ʎ/ -> /ʒ/
-oβˈeʒa > oβˈeʃa	Voiced sibilants devoice
+oβˈeʎa > oβˈeɮa	Post-vocalic /ʎ/ fricativizes to /ɮ/
+oβˈeɮa > oβˈeʒa	Assibilation: /ɮ/ -> /ʒ/
+oβˈeʒa > oβˈeʃa	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 oβˈeʃa > oβˈexa	/ʃ/ -> /x/
 oβˈexa		Final form
 
@@ -1426,7 +1428,7 @@ STAGE 4: MODERN SPANISH
 pɫˈeːnʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈeːnʊ̃ > pɫˈenʊ̃	Loss of vowel length distinctions
-pɫˈenʊ̃ > plˈenʊ̃	/ɫ/ -> /l/
+pɫˈenʊ̃ > plˈenʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 plˈenʊ̃ > pʎˈenʊ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 pʎˈenʊ̃ > pʎˈenʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
@@ -1442,7 +1444,7 @@ STAGE 4: MODERN SPANISH
 pɫoːrˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫoːrˈaːrɛ > pɫorˈarɛ	Loss of vowel length distinctions
-pɫorˈarɛ > plorˈarɛ	/ɫ/ -> /l/
+pɫorˈarɛ > plorˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
 plorˈarɛ > pʎorˈarɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: IBERO-ROMANCE
 pʎorˈarɛ > ʎorˈarɛ	/kʎ, pʎ/ -> /ʎ/
@@ -1459,7 +1461,7 @@ pɫˈʊwia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwia > pɫˈʊβia	/w/ -> /β/
 pɫˈʊβia > pɫˈʊvia	/β/ -> /v/
-pɫˈʊvia > plˈʊvia	/ɫ/ -> /l/
+pɫˈʊvia > plˈʊvia	Neutralization of /ɫ, lʲ/ -> /l/
 plˈʊvia > plˈʊvja	Diphthongization: /[iɪe]V/ -> /jV/
 plˈʊvja > pʎˈʊvja	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: WESTERN ROMANCE
@@ -1538,7 +1540,7 @@ pɾoβˈeʧo		Final form
 pˈʊteʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈʊteʊ̃ > pˈʊtjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-pˈʊtjʊ̃ > pˈʊtʲʊ̃	Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+pˈʊtjʊ̃ > pˈʊtʲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 pˈʊtʲʊ̃ > pˈʊtʲʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -1603,7 +1605,7 @@ rˈoxo		Final form
 	>SPANISH: /sˈalsa/ (1 changes)
 sˈaɫsa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaɫsa > sˈalsa	/ɫ/ -> /l/
+sˈaɫsa > sˈalsa	Neutralization of /ɫ, lʲ/ -> /l/
 sˈalsa		Final form
 
 "HEALTH": /saɫˈuːtɛ̃/
@@ -1611,7 +1613,7 @@ sˈalsa		Final form
 saɫˈuːtɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 saɫˈuːtɛ̃ > saɫˈutɛ̃	Loss of vowel length distinctions
-saɫˈutɛ̃ > salˈutɛ̃	/ɫ/ -> /l/
+saɫˈutɛ̃ > salˈutɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
 salˈutɛ̃ > salˈutɛ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
 salˈutɛ > salˈudɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
@@ -1723,7 +1725,7 @@ STAGE 2: WESTERN ROMANCE
 ˈʊrsʊ > ˈorso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: IBERO-ROMANCE
 ˈorso > ˈosso	Simplification of consonant clusters
-ˈosso > ˈoso	Degemination of consonants except /n/
+ˈosso > ˈoso	Degemination of consonants except /n, l/
 ˈoso		Final form
 
 "WIND": /wˈɛntʊ̃/
@@ -1741,24 +1743,25 @@ bˈɛnto > bjˈento	Stressed /ɛ, ɔ/ -> /je, we/
 bjˈento		Final form
 
 "OLD": /wˈɛtʊɫʊ̃/
-	>SPANISH: /bjˈexo/ (14 changes)
+	>SPANISH: /bjˈexo/ (15 changes)
 wˈɛtʊɫʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛtʊɫʊ̃ > βˈɛtʊɫʊ̃	/w/ -> /β/
 βˈɛtʊɫʊ̃ > vˈɛtʊɫʊ̃	/β/ -> /v/
-vˈɛtʊɫʊ̃ > vˈɛtʊlʊ̃	/ɫ/ -> /l/
+vˈɛtʊɫʊ̃ > vˈɛtʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 vˈɛtʊlʊ̃ > vˈɛtlʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
 vˈɛtlʊ̃ > vˈɛklʊ̃	/tl/ -> /kl/
-vˈɛklʊ̃ > vˈɛkʎʊ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-vˈɛkʎʊ̃ > vˈɛkʎʊ	Loss of final nasalization
+vˈɛklʊ̃ > vˈɛklʊ	Loss of final nasalization
 STAGE 2: WESTERN ROMANCE
-vˈɛkʎʊ > vˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+vˈɛklʊ > vˈɛklo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+vˈɛklo > vˈɛʎʎo	/kl/ -> /ʎʎ/ word medially
 STAGE 3: IBERO-ROMANCE
-vˈɛkʎo > vˈɛʎo	/kʎ, pʎ/ -> /ʎ/
+vˈɛʎʎo > vˈɛʎo	Degemination of consonants except /n, l/
 STAGE 4: OLD SPANISH
 vˈɛʎo > bˈɛʎo	Betacism: merger of /v/ with /b~β/
-bˈɛʎo > bˈɛʒo	Post-vocalic /ʎ/ -> /ʒ/
-bˈɛʒo > bˈɛʃo	Voiced sibilants devoice
+bˈɛʎo > bˈɛɮo	Post-vocalic /ʎ/ fricativizes to /ɮ/
+bˈɛɮo > bˈɛʒo	Assibilation: /ɮ/ -> /ʒ/
+bˈɛʒo > bˈɛʃo	Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/
 bˈɛʃo > bˈɛxo	/ʃ/ -> /x/
 bˈɛxo > bjˈexo	Stressed /ɛ, ɔ/ -> /je, we/
 bjˈexo		Final form
@@ -1816,12 +1819,11 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiːlʲlʲa > βˈiːlʲlʲa	/w/ -> /β/
 βˈiːlʲlʲa > βˈilʲlʲa	Loss of vowel length distinctions
 βˈilʲlʲa > vˈilʲlʲa	/β/ -> /v/
-STAGE 2: IBERO-ROMANCE
-vˈilʲlʲa > vˈilʲa	Degemination of consonants except /n/
-STAGE 3: OLD SPANISH
-vˈilʲa > bˈilʲa	Betacism: merger of /v/ with /b~β/
-bˈilʲa > bˈiʎa	/lʲ/ -> /ʎ/
-STAGE 4: MODERN SPANISH
+vˈilʲlʲa > vˈilla	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: OLD SPANISH
+vˈilla > bˈilla	Betacism: merger of /v/ with /b~β/
+bˈilla > bˈiʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+STAGE 3: MODERN SPANISH
 bˈiʎa > bˈiʝa	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 bˈiʝa		Final form
 

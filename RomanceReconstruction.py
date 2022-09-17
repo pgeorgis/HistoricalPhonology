@@ -33,8 +33,8 @@ def Latin2Romance(word):
     #/h/ -> ø
     word.sub('h', '', description='/h/ -> ø')
 
-    #/ɫ/ -> /l/
-    word.sub('ɫ', 'l')
+    #Neutralization of /ɫ, lʲ/ -> /l/
+    word.sub('ɫ|lʲ', 'l', description='Neutralization of /ɫ, lʲ/ -> /l/')
 
     #/uɔ/ -> /ɔ/ (unsure of timing)
     word.sub('uɔ', 'ɔ')
@@ -42,11 +42,11 @@ def Latin2Romance(word):
     #Diphthongization: /[iɪe]V/ -> /jV/
     word.sub('(?<!ˈ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /[iɪe]V/ -> /jV/')
 
-    #Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/
+    #Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
     word.multisub(
-        patterns=['(?<=[tdr])j', 'nj', 'lʲj'],
-        repls=['ʲ', 'ɲ', 'ʎʎ'],
-        description='Palatalization and palatal fortition: /t, d, n, lʲj/ -> /tʲ, dʲ, ɲ, ʎʎ/'
+        patterns=['(?<=[tdr])j', 'nj', 'lj'],
+        repls=['ʲ', 'ɲ', 'ʎ'],
+        description='Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/'
     )
 
     #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
@@ -55,16 +55,16 @@ def Latin2Romance(word):
     #Final /-er/ > /-re/, /-or/ > /-ro/
     word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
 
+    #/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
+    word.sub('(?<=[pkf])l', 'ʎ', description='/pl, kl, fl/ -> /pʎ, kʎ, fʎ/')
+    #/tl/ -> /kl/ -> /ʎ/ word medially
+    #word.sub('(?<=.)tl', 'kl', description='/tl/ -> /kl/ word medially')
+
     #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
     word.sub('(?<=[ptkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/')
  
     #/tl/ -> /kl/
     word.sub('tl', 'kl', description='/tl/ -> /kl/')
-
-    #/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-    word.sub('(?<=[pkf])l', 'ʎ', description='/pl, kl, fl/ -> /pʎ, kʎ, fʎ/')
-    #/tl/ -> /kl/ -> /ʎ/ word medially
-    #word.sub('(?<=.)tl', 'kl', description='/tl/ -> /kl/ word medially')
 
     #Loss of final -(u/i)s suffix
     #word.sub('(?<=[ʊɪ])s$', '', description='Loss of nominative -(u/i)s suffix')
@@ -130,7 +130,7 @@ def Latin2WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎ]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
         return form
 
     #First lenition
@@ -351,8 +351,8 @@ def Latin2IberianRomance(word):
         description='Simplification of consonant clusters'
     )
 
-    #Degeminate consonants except /n/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'ʎ', 'lʲ', 'm', 'ɲ'], description='Degemination of consonants except /n/')
+    #Degeminate consonants except /n, l/
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     # #Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/
     # word.multisub(
@@ -402,8 +402,43 @@ def Latin2Spanish(word):
         description='Betacism: merger of /v/ with /b~β/'
     )
 
-    #/nn/ -> /ɲ/
-    word.sub('nn', 'ɲ')
+    #/eo, ɛɔ/ -> /jo/
+    word.sub(r'(ˈ?)[eɛ][oɔ]', r'j\1o', description='/eo, ɛɔ/ -> /jo/')
+
+    #Word-initial /j/ -> /ɟ͡ʝ/
+    word.sub('^j', 'ʝ', description='Word-initial /j/ -> /ʝ/')
+
+    #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
+    word.multisub(
+        patterns=['(?<![rl])ʲ', 'rʲ'],
+        repls=['j', 'jr'],
+        description='/Cʲ/ -> /Cj/ except /r/'
+    )
+
+    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    word.multisub(
+        patterns=[
+            #'e(?=[jʎɲ])', 
+            '[aε](?=[j])', #ʎɲ 
+            'o(?=([mpbβ]j)|[jʎɲ])', 
+            'ɔ(?=([mpbβ]j)|[jʎɲ])'],
+        repls=[
+            #'i', 
+            'e', 'u', 'o'],
+        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
+    )
+
+    #Post-vocalic /ʎ/ fricativizes to /ɮ/
+    word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
+    #Assibilation: /ɮ/ -> /ʒ/
+    word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ -> /ʒ/')
+
+    #Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+    word.multisub(
+        patterns=['ll', 'nn'], 
+        repls=['ʎ', 'ɲ'], 
+        description='Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/'
+    )
 
     #Nasal dissimilation: /NN/ -> /NR/
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ -> /Nɾ/')
@@ -429,43 +464,11 @@ def Latin2Spanish(word):
     #Final /m/ -> /n/
     word.sub('m$', 'n', description='Final /m/ -> /n/')
 
-    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-    word.multisub(
-        patterns=[
-            #'e(?=[jʎɲ])', 
-            '[aε](?=[j])', #ʎɲ 
-            'o(?=([mpbβ]j)|[jʎɲ])', 
-            'ɔ(?=([mpbβ]j)|[jʎɲ])'],
-        repls=[
-            #'i', 
-            'e', 'u', 'o'],
-        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
-    )
-
-    #/eo, ɛɔ/ -> /jo/
-    word.sub(r'(ˈ?)[eɛ][oɔ]', r'j\1o', description='/eo, ɛɔ/ -> /jo/')
-
-    #Word-initial /j/ -> /ɟ͡ʝ/
-    word.sub('^j', 'ʝ', description='Word-initial /j/ -> /ʝ/')
-
-    #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
-    word.multisub(
-        patterns=['(?<![rl])ʲ', 'rʲ'],
-        repls=['j', 'jr'],
-        description='/Cʲ/ -> /Cj/ except /r/'
-    )
-
-    #Post-vocalic /ʎ/ -> /ʒ/
-    word.sub('(?<=[aeɛioɔu])ʎ', 'ʒ', description='Post-vocalic /ʎ/ -> /ʒ/')
-
-    #/lʲ/ -> /ʎ/
-    word.sub('lʲ', 'ʎ')
-
     #/z, ʒ/ -> /s, ʃ/
     word.multisub(
         patterns=['z', 'ʒ'],
         repls=['s', 'ʃ'],
-        description='Voiced sibilants devoice'
+        description='Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/'
     )
 
     #/ʃ/ -> /x/
@@ -682,8 +685,8 @@ def Latin2Portuguese(word, dialect='PRT'):
     #Deletion of intervocalic /l, n/
     word.sub('(?<=[aeɛioɔu])[ln](?=ˈ?[aeɛioɔu])', '', description='Deletion of intervocalic /l, n/')
 
-    #Loss of palatalization
-    word.sub('ʲ', '', description='Loss of palatalization')
+    #Subsequent degemination of /l, n/
+    word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
     #/ɛo/ -> /ɛw/
     word.sub('ɛɔ', 'ew')
@@ -737,12 +740,8 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
-    #Palatal fortition: /ʝ, lʲ/ -> /ʤ, ʎ/
-    word.multisub(
-        patterns=['ʝ', '(lʲ)+'],
-        repls=['ʤ', 'ʎ'],
-        description='Palatal fortition: /ʝ, lʲ/ -> /ʤ, ʎ/'
-    )
+    #Palatal fortition: /ʝ/ -> /ʤ/
+    word.sub('ʝ', 'ʤ', description='Palatal fortition: /ʝ/ -> /ʤ/')
     
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
@@ -753,6 +752,9 @@ def Latin2OccitanoRomance(word):
         repls=['ˈɛ', 'ˈɔ'],
         description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
     )
+
+    #/ʎ/ -> /l/ after /p, k, f/
+    word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
 
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
@@ -776,9 +778,13 @@ def Latin2Catalan(word):
         repls=['b', 'β'],
         description='Betacism: merger of /v/ with /b~β/'
     )
-    
-    #/nn/ -> /ɲ/
-    word.sub('nn', 'ɲ', description='')
+
+    #Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+    word.multisub(
+        patterns=['ll', 'nn'], 
+        repls=['ʎ', 'ɲ'], 
+        description='Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/'
+    )
 
     #chain vowel shift:
     #/e/ -> /ə/
@@ -827,14 +833,17 @@ def Latin2Occitan(word):
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='')
 
-    #deletion of certain word-final consonants
-    word.sub('n$', '', description='')
+    #Word-final /a/ -> /ɔ/
+    word.sub('a$', 'ɔ', description='Word-final /a/ -> /ɔ/')
+
+    #Deletion of certain word-final consonants
+    word.sub(r'([aeɛioɔuyr])n$', r'\1', description='Deletion of certain word-final consonants')
+
+    #Degemination of /l, n/
+    word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')
 
     #/u/ -> /y/
     word.sub('u', 'y', description='')
-
-    #word-final /a/ -> /ɔ/
-    word.sub('a$', 'ɔ', description='')
 
     return word
 
@@ -1395,6 +1404,9 @@ def Latin2Italian(word):
         description='Consonant clusters become geminates'
     )
 
+    #/l/ palatalizes to /ʎ/ after /k, p, f/
+    word.sub('(?<=[kpf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, p, f/') 
+
     #/kʎ, pʎ, fʎ/ -> /(k)kj, (p)pj, (f)fj/ (geminated when not word initial)
     word.multisub(
         patterns=[r'^([pkf])ʎ', r'([pkf])ʎ'], 
@@ -1434,6 +1446,18 @@ def Latin2Italian(word):
 
     #Cluster simplification: /rj/ -> /j/
     #word.sub('rj', 'j', description='Cluster simplification: /rj/ -> /j/')
+
+    #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
+    word.multisub(
+        patterns=[
+            '(?<=[aeɛioɔu])ʎ(?=ˈ?[aeɛioɔu])', 
+            '(?<=[aeɛioɔu])ɲ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʃ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʦ(?=ˈ?[aeɛioɔu])',
+            '(?<=[aeɛioɔu])ʣ(?=ˈ?[aeɛioɔu])'],
+        repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
+        description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
+    )
     
     #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
     word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
@@ -1447,18 +1471,6 @@ def Latin2Italian(word):
         patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
         repls=['e', 'o'],
         description='Unstressed /ɛ, ɔ/ -> /e, o/'
-    )
-
-    #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
-    word.multisub(
-        patterns=[
-            '(?<=[aeɛioɔu])ʎ(?=ˈ?[aeɛioɔu])', 
-            '(?<=[aeɛioɔu])ɲ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʃ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʦ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʣ(?=ˈ?[aeɛioɔu])'],
-        repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
-        description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
 
     return word

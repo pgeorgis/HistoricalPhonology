@@ -38,13 +38,19 @@ class Word:
         self.transforms[len(self.forms)] = description
         self.add_form(new_form)
 
-    def sub(self, pattern, repl, description=''):
+    def sub(self, pattern, repl, description='', exception=None):
         form = self.forms[-1]
         matches = re.findall(pattern, form)
         new_form = re.sub(pattern, repl, form)
         if new_form != form:
             self.subs[len(self.forms)] = matches, repl
-        
+
+        #Cancel the substitution if it matches one of the exceptions
+        if exception:
+            for exc in exception:
+                if re.search(exc, new_form):
+                    return 
+
         #Auto-generate a description if none is provided based on what matched
         if description == '':
             m = []
@@ -60,7 +66,7 @@ class Word:
         self.transforms[len(self.forms)] = description
         self.add_form(new_form)
     
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', **kwargs):
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -105,11 +111,17 @@ class Word:
                     new_form += re.sub(pattern, repl, ''.join(syllables[syl].syl))
             else:
                 new_form += ''.join(syllables[syl].syl)
+        
+        #Cancel the substitution if it matches one of the exceptions
+        if exception:
+            for exc in exception:
+                if re.search(exc, new_form):
+                    return 
 
         self.transforms[len(self.forms)] = description
         self.add_form(new_form)
     
-    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description=''):
+    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None):
         """Performs substitution only in words with specified length in syllables"""
         try:
             op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
@@ -121,15 +133,19 @@ class Word:
         Nsyl = len(syllables)
         if op(Nsyl, n_syl):
             new_form = re.sub(pattern, repl, self.forms[-1])
+
+            #Cancel the substitution if it matches one of the exceptions
+            if exception:
+                for exc in exception:
+                    if re.search(exc, new_form):
+                        return 
+
             self.transforms[len(self.forms)] = description
             self.add_form(new_form)
-
-
-
     
-    def multisub(self, patterns, repls, description=''):
+    def multisub(self, patterns, repls, **kwargs):
         for pattern, repl in zip(patterns, repls):
-            self.sub(pattern, repl, description)
+            self.sub(pattern, repl, **kwargs)
 
     def trace_changes(self):
         if len(self.forms) < 2:

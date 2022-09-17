@@ -1,4 +1,4 @@
-CATALAN: 53.8% [63/117] (average 7.9 changes)
+CATALAN: 55.9% [66/118] (average 7.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/
@@ -616,25 +616,6 @@ STAGE 3: CATALAN
 mˈar > mˈa	Deletion of certain word-final consonants
 mˈa		Final form
 
-"MOTHER": /mˈaːtrɛ̃/
-	>CATALAN: */mˈajɾə/ - /mˈaɾə/
-mˈaːtrɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈaːtrɛ̃ > mˈatrɛ̃	Loss of vowel length distinctions
-mˈatrɛ̃ > mˈatrɛ	Loss of final nasalization
-STAGE 2: WESTERN ROMANCE
-mˈatrɛ > mˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-mˈadrɛ > mˈaðrɛ	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 3: GALLO-ROMANCE
-mˈaðrɛ > mˈaðr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-mˈaðr > mˈaðre	/e/-epenthesis after word-final /Cr/ -> /Crə/
-mˈaðre > mˈajre	Lenition of /ð/ -> /j/ before /r/
-mˈajre > mˈajɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: CATALAN
-mˈajɾe > mˈajɾə	/e/ -> /ə/
-mˈajɾə		Final form
-
 "MIDDLE": /mˈɛdiʊs/
 	>CATALAN: */mˈius/ - /mˈiʧ/
 mˈɛdiʊs		Etymon
@@ -742,24 +723,6 @@ STAGE 4: OCCITANO-ROMANCE
 wˈoːʎ > wˈoʎ	Loss of Gallo-Romance vowel length
 wˈoʎ > ˈɔʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 ˈɔʎ		Final form
-
-"FATHER": /pˈatrɛ̃/
-	>CATALAN: */pˈajɾə/ - /pˈaɾə/
-pˈatrɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈatrɛ̃ > pˈatrɛ	Loss of final nasalization
-STAGE 2: WESTERN ROMANCE
-pˈatrɛ > pˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-pˈadrɛ > pˈaðrɛ	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 3: GALLO-ROMANCE
-pˈaðrɛ > pˈaðr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-pˈaðr > pˈaðre	/e/-epenthesis after word-final /Cr/ -> /Crə/
-pˈaðre > pˈajre	Lenition of /ð/ -> /j/ before /r/
-pˈajre > pˈajɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: CATALAN
-pˈajɾe > pˈajɾə	/e/ -> /ə/
-pˈajɾə		Final form
 
 "FOOT": /pˈɛdɛ̃/
 	>CATALAN: */pˈe/ - /pˈɛw/
@@ -1651,6 +1614,26 @@ STAGE 5: CATALAN
 mˈan > mˈa	Deletion of certain word-final consonants
 mˈa		Final form
 
+"MOTHER": /mˈaːtrɛ̃/
+	>CATALAN: /mˈaɾə/ (10 changes)
+mˈaːtrɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈaːtrɛ̃ > mˈatrɛ̃	Loss of vowel length distinctions
+mˈatrɛ̃ > mˈatrɛ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+mˈatrɛ > mˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+mˈadrɛ > mˈaðrɛ	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: GALLO-ROMANCE
+mˈaðrɛ > mˈaðr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+mˈaðr > mˈajr	Lenition of /ð/ -> /j/ before word-final /r/ in syllable coda
+mˈajr > mˈajre	/e/-epenthesis after word-final /Cr/ -> /Crə/
+mˈajre > mˈajɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+mˈajɾe > mˈaɾe	Deletion of /j/ before /r/
+mˈaɾe > mˈaɾə	/e/ -> /ə/
+mˈaɾə		Final form
+
 "BLACK": /nˈɪɡrʊ̃/
 	>CATALAN: /nˈɛɣɾə/ (9 changes)
 nˈɪɡrʊ̃		Etymon
@@ -1761,6 +1744,38 @@ pˈaːn > pˈan	Loss of Gallo-Romance vowel length
 STAGE 4: CATALAN
 pˈan > pˈa	Deletion of certain word-final consonants
 pˈa		Final form
+
+"FATHER": /pˈatrɛ̃/
+	>CATALAN: /pˈaɾə/ (9 changes)
+pˈatrɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈatrɛ̃ > pˈatrɛ	Loss of final nasalization
+STAGE 2: WESTERN ROMANCE
+pˈatrɛ > pˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+pˈadrɛ > pˈaðrɛ	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 3: GALLO-ROMANCE
+pˈaðrɛ > pˈaðr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pˈaðr > pˈajr	Lenition of /ð/ -> /j/ before word-final /r/ in syllable coda
+pˈajr > pˈajre	/e/-epenthesis after word-final /Cr/ -> /Crə/
+pˈajre > pˈajɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+pˈajɾe > pˈaɾe	Deletion of /j/ before /r/
+pˈaɾe > pˈaɾə	/e/ -> /ə/
+pˈaɾə		Final form
+
+"STONE": /pˈɛtra/
+	>CATALAN: /pˈeðɾə/ (5 changes)
+pˈɛtra		Etymon
+STAGE 1: WESTERN ROMANCE
+pˈɛtra > pˈɛdra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+pˈɛdra > pˈɛðra	Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+STAGE 2: OCCITANO-ROMANCE
+pˈɛðra > pˈɛðɾa	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 3: CATALAN
+pˈɛðɾa > pˈeðɾa	/ɛ/ -> /e/
+pˈeðɾa > pˈeðɾə	/a/ -> /ə/
+pˈeðɾə		Final form
 
 "PLAGUE": /plˈaːɡa/
 	>CATALAN: /plˈaɣə/ (7 changes)

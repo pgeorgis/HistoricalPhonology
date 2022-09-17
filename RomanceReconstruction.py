@@ -766,11 +766,11 @@ def Latin2OccitanoRomance(word):
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
 
-    #/e/-epenthesis after word-final /Cr/
-    word.sub('(?<=[^ˈaeɛəioɔuwjr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
+    #Lenition of /ð/ -> /j/ before /r/ in syllable coda
+    word.sub_syl('ðr', 'jr', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ before word-final /r/ in syllable coda')
 
-    #Lenition of /ð/ -> /j/ before /r/
-    word.sub('ðr', 'jr', description='Lenition of /ð/ -> /j/ before /r/')
+    #/e/-epenthesis after word-final /Cr/
+    word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
 
     #Word-final /Cj/ -> /Ci/
     word.sub('(?<=[^ˈaeɛəioɔu])j$', 'i', description='Word-final /Cj/ -> /Ci/')
@@ -796,6 +796,9 @@ def Latin2Catalan(word):
         repls=['b', 'β'],
         description='Betacism: merger of /v/ with /b~β/'
     )
+
+    #Deletion of /j/ before /r/
+    word.sub(r'j([rɾ])', r'\1', description='Deletion of /j/ before /r/')
 
     #Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
     word.multisub(
@@ -842,6 +845,9 @@ def Latin2Occitan(word):
 
     #/kw, ɡw/ -> /k, ɡ/
     word.sub('(?<=[kɡ])w', '', description='')
+
+    #Lenition of /ð/ -> /j/ in syllable coda
+    word.sub_syl('ð$', 'j', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ in syllable coda')
 
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='')

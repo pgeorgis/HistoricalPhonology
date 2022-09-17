@@ -830,6 +830,9 @@ def Latin2Catalan(word):
         description='Deletion of certain word-final consonants'
     )
 
+    #/aw/ -> /ɔ/
+    word.sub('aw', 'ɔ')
+
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
 

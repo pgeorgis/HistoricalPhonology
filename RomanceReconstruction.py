@@ -841,9 +841,12 @@ def Latin2Catalan(word):
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
 
-    #unstressed vowel reduction
-    word.sub('(?<!ˈ)[aeɛ]', 'ə', description='')
-    word.sub('(?<!ˈ)[oɔ]', 'u', description='')
+    #Unstressed vowel reduction
+    word.multisub(
+        patterns=[r'(?<!ˈ)[aeɛ]', r'(?<!ˈ)[oɔ]'],
+        repls=['ə', 'u'],
+        description='Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/'
+    )
 
     return word
 
@@ -860,17 +863,31 @@ def Latin2Occitan(word):
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='')
 
-    #Word-final /a/ -> /ɔ/
-    word.sub('a$', 'ɔ', description='Word-final /a/ -> /ɔ/')
+    #/l/ -> /w/ in syllable coda after back vowels
+    word.sub_syl(r'(?<=[aoɔu])l(?!l)', 'w', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in syllable coda after back vowels')
+
+    #/ow/ -> /o/
+    word.sub('ow', 'o')
+
+    #/u/ -> /y/
+    word.sub('u', 'y', description='')
+
+    #/o/ -> /u/ before /r/
+    word.sub(r'o(?=r)', 'u', description='/o/ -> /u/ before /r/')
 
     #Deletion of certain word-final consonants
-    word.sub(r'([aeɛioɔuyr])n$', r'\1', description='Deletion of certain word-final consonants')
+    word.sub(r'([aeɛioɔuyr])[rn]$', r'\1', description='Deletion of certain word-final consonants')
 
     #Degemination of /l, n/
     word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')
 
-    #/u/ -> /y/
-    word.sub('u', 'y', description='')
+    #Unstressed vowel reduction
+    word.multisub(
+        patterns=[r'(?<!ˈ)ɛ', r'(?<!ˈ)[oɔ]'],
+        repls=['e', 'u'],
+        description='Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/'
+    )
+    word.sub(r'(?<!ˈ)a$', 'ɔ', description='Word-final unstressed /a/ -> /ɔ/')
 
     return word
 

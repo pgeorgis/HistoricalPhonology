@@ -275,7 +275,7 @@ def Latin2GalloRomance(word):
     )
 
     #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
     #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
@@ -771,8 +771,12 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
-    #Palatal fortition: /ʝ/ -> /ʤ/
-    word.sub('ʝ', 'ʤ', description='Palatal fortition: /ʝ/ -> /ʤ/')
+    #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+    word.multisub(
+        patterns=['ʝ', 'x', 'θ'], 
+        repls=['ʤ', 'k', 't'], 
+        description='Fortition: /ʝ, x, θ/ -> /ʤ, k, t/'
+    )
     
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')

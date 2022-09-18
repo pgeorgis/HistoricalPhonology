@@ -254,10 +254,14 @@ def degeminate(word, phones):
     return word
 
 def finalDevoicing(word, phones):
-    devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ'}
+    devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ', 'ɣ':'x'}
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word
 
 if __name__ == "__main__":
+    # s = sys.argv[1]
+    # syls = syllabify(s, g_open=True)
+    # for i, syl in syls.items():
+    #     print(i, syl, syl.type)
     pass

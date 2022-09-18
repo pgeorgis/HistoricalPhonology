@@ -1659,7 +1659,7 @@ def Latin2Sardinian(word):
 if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description='')
-    parser.add_argument('-l','--langs', required=True, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
     parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
@@ -1686,6 +1686,10 @@ if __name__ == "__main__":
     'GALICIAN':Latin2Galician,
     'PORTUGUESE':Latin2Portuguese,    
     }
+
+    #Test all available languages by default
+    if args['langs'] == None:
+        args['langs'] = list(lang_functions.keys())
 
     for lang in args['langs']:
         lang = lang.upper()

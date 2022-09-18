@@ -1409,9 +1409,9 @@ def Latin2Italian(word):
 
     #Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/
     word.multisub(
-        patterns=['kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
-        repls=['ʧ', 'ʤ', 'ʦ', 'ʣ'],
-        description='Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/'
+        patterns=['skʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
+        repls=['ʃ', 'ʧ', 'ʤ', 'ʦ', 'ʣ'],
+        description='Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/'
     )
 
     #Vowel lowering before velars (unsure)

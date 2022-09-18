@@ -1006,33 +1006,6 @@ def Latin2OldFrench(word):
     #word.sub_nsyl(r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈej\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
     word.sub_nsyl(r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈow\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
 
-    #Second lenition
-    #voiced stops and unvoiced fricatives become voiced fricatives (/ð/, /v/, /j/); unvoiced stops become voiced stops. /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
-    #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/ before unstressed vowels
-    # def FrenchSecondLenition(form):
-    #     for target, result in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['v', 'ð', 'j', 'b', 'd', 'ɡ']):
-    #         form = re.sub(f'(?<=[aeɛioɔuy]){target}', result, form)
-    #     return form
-    
-    # word.transform(FrenchSecondLenition, description='French second lenition: intervocalic /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/ before unstressed vowels')
-    
-    # word.sub('(?<=[aeɛioɔu])b(?!$)', 'v', description='')
-    # word.sub('(?<=[aeɛioɔu])d(?!$)', 'ð', description='')
-    # word.multisub(
-    #     patterns=['(?<=[aeɛioɔuy])ɣ(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ɣ(?![ˈaeɛioɔuy])'],
-    #     repls=['j', 'j'],
-    #     description='Second lenition: intervocalic /ɣ/ -> /j/ before unstressed vowels and post-vocalically'
-    # )
-    #word.sub('(?<=[aeɛioɔu])ɣ(?![aeɛioɔuy])', 'j', description='Second lenition: intervocalic /ɣ/ deleted, other post-vocalic /ɣ/ -> /j/')
-    # word.sub('(?<=[aeɛioɔu])p(?!$)', 'b', description='')
-    # word.sub('(?<=[aeɛioɔu])t(?!$)', 'd', description='')
-    # word.sub('(?<=[aeɛioɔu])k(?!$)', 'ɡ', description='')
-    #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
-    # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
-    # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
-    # word.sub('(?<=[aeɛioɔu])s(?!$)', 'z', description='')
-    # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
-
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
 
@@ -1096,12 +1069,11 @@ def Latin2OldFrench(word):
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
-    #Lenition of coronal continuants -> /j/ before approximants
-    #Unless another consonant follows the approximant, in which case the continuant is deleted altogether
+    #Lenition of /ð/ -> /j/ before approximants
     word.multisub(
-        patterns=[r'[ʦʣ](?=[rlw])', r'[θðsz](?=[rlw][^ˈaeɛəioɔuy])', r'[θðsz](?=[rlw])'],
-        repls=['', '', 'j'],
-        description='Lenition of coronal continuants to /j/ or ∅ before approximants'
+        patterns=[r'[θð](?=[rlw])'], #r'[ʦʣ](?=[rlw])'
+        repls=['j'],
+        description='Lenition of /ð/ -> /j/ before approximants'
     )
 
     #Loss of velar fricative /ɣ/ or lenition to /j/
@@ -1162,8 +1134,8 @@ def Latin2OldFrench(word):
     #Stressed /a/ -> /e/ in final open syllables
     word.sub('(?<!j)ˈa$', 'ˈe', description='Stressed /a/ -> /e/ in final open syllables')
 
-    #Loss of /s/ before another consonant, lengthens vowel
-    word.sub('(?<=[aɑeɛəioɔuy])s(?=[ptkbdɡʧʤfsʃhvzʒrlʎjmnɲŋ])', 'ː', description='Loss of /s/ before another consonant, lengthens vowel')
+    #Loss of /s, z/ before another consonant, lengthens vowel
+    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /s, z/, lengthens preceding vowel')
 
     #Unstressed /e/ -> /ə/
     word.sub_syl('[eɛ](?![ː̃])', 'ə', syl_type='UNSTRESSED', description='Unstressed /e/ -> /ə/')

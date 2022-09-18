@@ -1461,8 +1461,8 @@ def Latin2Italian(word):
 
     #Consonant clusters become geminates
     word.multisub(
-        patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn'],
-        repls=['tt', 'ʧʧ', 'ʃʃ', 'ss', 'nn', 'ɲɲ'],
+        patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn', 'ŋn'],
+        repls=['tt', 'ʧʧ', 'ʃʃ', 'ss', 'nn', 'ɲɲ', 'ɲɲ'],
         description='Consonant clusters become geminates'
     )
 

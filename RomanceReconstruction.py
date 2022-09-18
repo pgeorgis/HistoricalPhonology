@@ -928,11 +928,10 @@ def Latin2Occitan(word):
     word.sub(r'o(?=r)', 'u', description='/o/ -> /u/ before /r/')
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
-    word.multisub(
-        patterns=[r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', r'ˈ[yɔo](?=[jʎʧʤʃʒ]|.+ʲ)'],
-        repls=['jˈɛ', 'ɥˈɛ'],
-        description='Diphthongization of stressed vowels before palatals'
-    )
+    #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
+    word.sub_syl(r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
+    word.sub_syl(r'ˈy(?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', syl_type='CLOSED', g_open=False, description='Diphthongization of stressed vowels before palatals')
+    word.sub(r'ˈ[ɔo](?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
     word.sub(r'([aeɛioɔuyr])[rn]$', r'\1', description='Deletion of certain word-final consonants')

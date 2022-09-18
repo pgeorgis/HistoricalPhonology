@@ -1,4 +1,4 @@
-OCCITAN: 61.3% [98/160] (average 7.3 changes)
+OCCITAN: 62.5% [100/160] (average 7.3 changes)
 
 "I": /ˈɛɔ/
 	>OCCITAN: */ʒˈe/ - /jˈew/
@@ -265,23 +265,6 @@ fˈiːɣaθ > fˈiːɣat	Fortition: /ʝ, θ/ -> /ʤ, t/
 fˈiːɣat > fˈiɣat	Loss of Gallo-Romance vowel length
 fˈiɣat		Final form
 
-"DAUGHTER": /fˈiːlʲia/
-	>OCCITAN: */fjˈɛʎɔ/ - /fˈiʎɔ/
-fˈiːlʲia		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːlʲia > fˈilʲia	Loss of vowel length distinctions
-fˈilʲia > fˈilia	Neutralization of /ɫ, lʲ/ -> /l/
-fˈilia > fˈilja	Diphthongization: /[iɪe]V/ -> /jV/
-fˈilja > fˈiʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-STAGE 2: GALLO-ROMANCE
-fˈiʎa > fˈiːʎa	Lengthening of vowels in stressed, open syllables
-STAGE 3: OCCITANO-ROMANCE
-fˈiːʎa > fˈiʎa	Loss of Gallo-Romance vowel length
-STAGE 4: OCCITAN
-fˈiʎa > fjˈɛʎa	Diphthongization of stressed vowels before palatals
-fjˈɛʎa > fjˈɛʎɔ	Word-final unstressed /a/ -> /ɔ/
-fjˈɛʎɔ		Final form
-
 "FLAME": /fɫˈammã/
 	>OCCITAN: */flˈammɔ/ - /flˈambɔ/
 fɫˈammã		Etymon
@@ -511,21 +494,6 @@ STAGE 4: OCCITANO-ROMANCE
 lwˈoːk > lwˈok	Loss of Gallo-Romance vowel length
 lwˈok > lˈɔk	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 lˈɔk		Final form
-
-"FIGHT": /ɫˈuːkta/
-	>OCCITAN: */lɥˈɛʧɔ/ - /lˈyʧɔ/
-ɫˈuːkta		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈuːkta > ɫˈukta	Loss of vowel length distinctions
-ɫˈukta > lˈukta	Neutralization of /ɫ, lʲ/ -> /l/
-STAGE 2: WESTERN ROMANCE
-lˈukta > lˈujta	Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents
-STAGE 3: OCCITAN
-lˈujta > lˈuʧa	/jt/ -> /ʧ/
-lˈuʧa > lˈyʧa	/u/ -> /y/
-lˈyʧa > lɥˈɛʧa	Diphthongization of stressed vowels before palatals
-lɥˈɛʧa > lɥˈɛʧɔ	Word-final unstressed /a/ -> /ɔ/
-lɥˈɛʧɔ		Final form
 
 "HALF": /medjetˈaːtɛ̃/
 	>OCCITAN: */meʧˈat/ - /mejtˈat/
@@ -1700,6 +1668,22 @@ STAGE 1: OCCITAN
 fˈɛsta > fˈɛstɔ	Word-final unstressed /a/ -> /ɔ/
 fˈɛstɔ		Final form
 
+"DAUGHTER": /fˈiːlʲia/
+	>OCCITAN: /fˈiʎɔ/ (7 changes)
+fˈiːlʲia		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːlʲia > fˈilʲia	Loss of vowel length distinctions
+fˈilʲia > fˈilia	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilia > fˈilja	Diphthongization: /[iɪe]V/ -> /jV/
+fˈilja > fˈiʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: GALLO-ROMANCE
+fˈiʎa > fˈiːʎa	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+fˈiːʎa > fˈiʎa	Loss of Gallo-Romance vowel length
+STAGE 4: OCCITAN
+fˈiʎa > fˈiʎɔ	Word-final unstressed /a/ -> /ɔ/
+fˈiʎɔ		Final form
+
 "END": /fˈiːnɛ̃/
 	>OCCITAN: /fˈi/ (6 changes)
 fˈiːnɛ̃		Etymon
@@ -1983,6 +1967,20 @@ STAGE 3: OCCITAN
 lˈeŋɡwa > lˈeŋɡa	/w/ -> //
 lˈeŋɡa > lˈeŋɡɔ	Word-final unstressed /a/ -> /ɔ/
 lˈeŋɡɔ		Final form
+
+"FIGHT": /ɫˈuːkta/
+	>OCCITAN: /lˈyʧɔ/ (6 changes)
+ɫˈuːkta		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːkta > ɫˈukta	Loss of vowel length distinctions
+ɫˈukta > lˈukta	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+lˈukta > lˈujta	Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents
+STAGE 3: OCCITAN
+lˈujta > lˈuʧa	/jt/ -> /ʧ/
+lˈuʧa > lˈyʧa	/u/ -> /y/
+lˈyʧa > lˈyʧɔ	Word-final unstressed /a/ -> /ɔ/
+lˈyʧɔ		Final form
 
 "MOON": /ɫˈuːna/
 	>OCCITAN: /lˈynɔ/ (6 changes)

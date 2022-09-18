@@ -1069,12 +1069,8 @@ def Latin2OldFrench(word):
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
-    #Lenition of /ð/ -> /j/ before approximants
-    word.multisub(
-        patterns=[r'[θð](?=[rlw])'], #r'[ʦʣ](?=[rlw])'
-        repls=['j'],
-        description='Lenition of /ð/ -> /j/ before approximants'
-    )
+    #Lenition of pre-consonantal /ð/ -> /j/
+    word.sub(r'ð(?=[^ˈaeɛəioɔuy])', 'j', description='Lenition of pre-consonantal /ð/ -> /j/')
 
     #Loss of velar fricative /ɣ/ or lenition to /j/
     word.multisub(

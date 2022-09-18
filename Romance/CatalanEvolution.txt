@@ -1,4 +1,4 @@
-CATALAN: 58.6% [89/152] (average 7.7 changes)
+CATALAN: 59.2% [90/152] (average 7.7 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/
@@ -113,26 +113,6 @@ dˈəos > dˈɛos	/ˈə/ -> /ˈɛ/
 dˈɛos > dˈɛus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 dˈɛus		Final form
 
-"SAY-INF": /dˈiːkɛrɛ/
-	>CATALAN: */dˈisrə/ - /dˈi/
-dˈiːkɛrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈiːkɛrɛ > dˈikɛrɛ	Loss of vowel length distinctions
-STAGE 2: ITALO-WESTERN ROMANCE
-dˈikɛrɛ > dˈikʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-dˈikʲɛrɛ > dˈiʦɛrɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
-dˈiʦɛrɛ > dˈiʦrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 4: GALLO-ROMANCE
-dˈiʦrɛ > dˈiʦr	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-dˈiʦr > dˈisr	Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/
-dˈisr > dˈisre	/e/-epenthesis after word-final /Cr/ -> /Crə/
-dˈisre > dˈisre	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 6: CATALAN
-dˈisre > dˈisrə	/e/ -> /ə/
-dˈisrə		Final form
-
 "SAY-1SG": /dˈiːkoː/
 	>CATALAN: */dˈiɣ/ - /dˈik/
 dˈiːkoː		Etymon
@@ -169,23 +149,18 @@ dˈejθ > dˈəjθ	/e/ -> /ə/
 dˈəjθ > dˈɛjθ	/ˈə/ -> /ˈɛ/
 dˈɛjθ		Final form
 
-"DO": /fˈakɛrɛ/
-	>CATALAN: */fˈasrə/ - /fˈe/
-fˈakɛrɛ		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-fˈakɛrɛ > fˈakʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 2: WESTERN ROMANCE
-fˈakʲɛrɛ > fˈaʦɛrɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
-fˈaʦɛrɛ > fˈaʦrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-fˈaʦrɛ > fˈaʦr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-fˈaʦr > fˈasr	Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/
-fˈasr > fˈasre	/e/-epenthesis after word-final /Cr/ -> /Crə/
-fˈasre > fˈasre	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: CATALAN
-fˈasre > fˈasrə	/e/ -> /ə/
-fˈasrə		Final form
+"DO": /fˈarɛ/
+	>CATALAN: */fˈa/ - /fˈe/
+fˈarɛ		Etymon
+STAGE 1: GALLO-ROMANCE
+fˈarɛ > fˈaːrɛ	Lengthening of vowels in stressed, open syllables
+fˈaːrɛ > fˈaːr	Loss of final unstressed vowels except /a/
+STAGE 2: OCCITANO-ROMANCE
+fˈaːr > fˈar	Loss of Gallo-Romance vowel length
+fˈar > fˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 3: CATALAN
+fˈar > fˈa	Deletion of certain word-final consonants
+fˈa		Final form
 
 "IRON": /fˈɛrrʊ̃/
 	>CATALAN: */fˈɛ/ - /fˈɛru/
@@ -1731,6 +1706,21 @@ STAGE 3: CATALAN
 dˈɛnt > dˈent	/ɛ/ -> /e/
 dˈent > dˈen	Deletion of certain word-final consonants
 dˈen		Final form
+
+"SAY-INF": /dˈiːrɛ/
+	>CATALAN: /dˈi/ (7 changes)
+dˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈiːrɛ > dˈirɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dˈirɛ > dˈiːrɛ	Lengthening of vowels in stressed, open syllables
+dˈiːrɛ > dˈiːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+dˈiːr > dˈir	Loss of Gallo-Romance vowel length
+dˈir > dˈir	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+dˈir > dˈi	Deletion of certain word-final consonants
+dˈi		Final form
 
 "GIFT": /dˈoːnʊ̃/
 	>CATALAN: /dˈo/ (7 changes)

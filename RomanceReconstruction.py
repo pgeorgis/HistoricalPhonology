@@ -1535,6 +1535,13 @@ def Latin2Italian(word):
         description='Stressed /ˈaw/ -> /ɔ/, unstressed /aw/ -> /u/'
     )
 
+    #Vowel raising before palatals: /o/ -> /u/
+    word.multisub(
+        patterns=['o(?=[jʎɲ])'],
+        repls=['u'],
+        description='Vowel raising before palatals: /o/ -> /u/'
+    )
+
     #Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(
         patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],

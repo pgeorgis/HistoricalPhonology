@@ -1096,13 +1096,21 @@ def Latin2OldFrench(word):
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
-    #Lenition of /θ, ð, ɣ/ -> /j/ before /r/ (unsure but seems to work, e.g. père)
     #Lenition of coronal continuants -> /j/ before approximants
-    word.sub('[ʦʣθðszɣ](?=[rlw])', 'j', description='Lenition of coronal continuants -> /j/ before approximants')
+    #Unless another consonant follows the approximant, in which case the continuant is deleted altogether
+    word.multisub(
+        patterns=[r'[ʦʣ](?=[rlw])', r'[θðsz](?=[rlw][^ˈaeɛəioɔuy])', r'[θðsz](?=[rlw])'],
+        repls=['', '', 'j'],
+        description='Lenition of coronal continuants to /j/ or ∅ before approximants'
+    )
 
     #Loss of velar fricative /ɣ/ or lenition to /j/
-    word.sub('(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])', 'j', description='/ɣ/ -> /j/ between non-back vowels') 
-    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/') #deleted elsewhere
+    word.multisub(
+        patterns=[r'(?<=[aeɛəiy])ɣ(?=[rwl][ˈaeɛəiy])', r'(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])'],
+        repls=['j', 'j'],
+        description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
+    )
+    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/ elsewhere')
 
     #Loss of dental fricatives /θ, ð/ 
     word.multisub(

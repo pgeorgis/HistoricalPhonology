@@ -787,6 +787,9 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
+    #Fortition: Intervocalic /j/ -> /ʝ/
+    word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
+
     #Fortition: /ʝ, θ/ -> /ʤ, t/
     word.multisub(
         patterns=['ʝ', 'θ'], 
@@ -924,11 +927,21 @@ def Latin2Occitan(word):
     #/o/ -> /u/ before /r/
     word.sub(r'o(?=r)', 'u', description='/o/ -> /u/ before /r/')
 
+    #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
+    word.multisub(
+        patterns=[r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', r'ˈ[yɔo](?=[jʎʧʤʃʒ]|.+ʲ)'],
+        repls=['jˈɛ', 'ɥˈɛ'],
+        description='Diphthongization of stressed vowels before palatals'
+    )
+
     #Deletion of certain word-final consonants
     word.sub(r'([aeɛioɔuyr])[rn]$', r'\1', description='Deletion of certain word-final consonants')
 
     #Degemination of /l, n/
     word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')
+
+    #Depalatalization of /ʎ/ in syllable coda
+    word.sub_syl('(?<!^)ʎ', 'l', syl_type='CLOSED', description='Depalatalization of /ʎ/ in syllable coda')
 
     #Unstressed vowel reduction
     word.multisub(

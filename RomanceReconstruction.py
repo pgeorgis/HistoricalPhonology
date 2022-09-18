@@ -981,8 +981,8 @@ def Latin2OldFrench(word):
     #/j/ ejected from /ʎ/ onto end of preceding syllable with back/low(?) vowel
     word.sub(r'([aoɔu]ː?)(?=ʎ)', r'\1j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
 
-    #/j/ ejected onto beginning of following open syllable with stressed front vowel
-    word.sub_syl(r'([tkdɡfvθðszr]{1}ʲ|[ʧʤ])(?=ˈ[aeɛi]^w)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /CʲI/ -> /CʲjI/')
+    #/j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed front vowel
+    word.sub(r'([tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]ː)', r'\1j', description='Palatalization spreading: /CʲIː/ -> /CʲjIː/')
 
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
@@ -1148,7 +1148,7 @@ def Latin2OldFrench(word):
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
     #Stressed /a/ -> /e/ in final open syllables
-    word.sub('(?<!j)ˈa$', 'ˈe', description='Stressed /a/ -> /e/ in final open syllables')
+    word.sub('ˈa$', 'ˈe', description='Stressed /a/ -> /e/ in final open syllables')
 
     #Loss of /s, z/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /s, z/, lengthens preceding vowel')

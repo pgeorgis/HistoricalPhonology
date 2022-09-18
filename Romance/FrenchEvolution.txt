@@ -1,4 +1,4 @@
-FRENCH: 64.1% [109/170] (average 11.4 changes)
+FRENCH: 64.7% [110/170] (average 11.5 changes)
 
 "I": /ˈɛɔ/
 	>FRENCH: */ʒe/ - /ʒə/
@@ -21,7 +21,7 @@ STAGE 5: MODERN FRENCH
 ʒe		Final form
 
 "HELP": /adiuːtˈaːrɛ/
-	>FRENCH: */eja/ - /ede/
+	>FRENCH: */ɛjje/ - /ede/
 adiuːtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 adiuːtˈaːrɛ > adiutˈarɛ	Loss of vowel length distinctions
@@ -38,18 +38,20 @@ ajdˈaːrɛ > ajdˈaːr	Loss of final unstressed vowels except /a/
 ajdˈaːr > ajðˈaːr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/
 STAGE 5: EARLY OLD FRENCH
 ajðˈaːr > ajðʲˈaːr	Palatalization spreading: /jC/ -> /jCʲ/
-ajðʲˈaːr > ajðˈaːr	Loss of remaining palatalization
-ajðˈaːr > ajðˈar	Loss of Gallo-Romance vowel length
+ajðʲˈaːr > ajðʲjˈaːr	Palatalization spreading: /CʲIː/ -> /CʲjIː/
+ajðʲjˈaːr > ajðjˈaːr	Loss of remaining palatalization
+ajðjˈaːr > ajðjˈar	Loss of Gallo-Romance vowel length
 STAGE 6: OLD FRENCH
-ajðˈar > ajˈar	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-ajˈar > ajˈa	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
-ajˈa > aja	Loss of distinctive stress
+ajðjˈar > ajjjˈar	Lenition of pre-consonantal /ð/ -> /j/
+ajjjˈar > ajjjˈa	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
+ajjjˈa > ajjjˈe	Stressed /a/ -> /e/ in final open syllables
+ajjjˈe > ajjje	Loss of distinctive stress
 STAGE 7: LATE OLD FRENCH
-aja > ɛa	/aj/ -> /ɛ/
-ɛa > ɛja	Resolution of hiatus and double vowels
+ajjje > ɛjje	/aj/ -> /ɛ/
+ɛjje > ɛjjɛ	/e/ -> /ɛ/ in closed syllables
 STAGE 8: MODERN FRENCH
-ɛja > eja	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
-eja		Final form
+ɛjjɛ > ɛjje	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+ɛjje		Final form
 
 "GARLIC": /ˈaːlʲiʊ̃/
 	>FRENCH: */ɛj/ - /aj/
@@ -732,41 +734,6 @@ me > mɛ	/e/ -> /ɛ/ in closed syllables
 STAGE 5: MODERN FRENCH
 mɛ > me	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
 me		Final form
-
-"HALF": /medjetˈaːtɛ̃/
-	>FRENCH: */mwate/ - /mwatje/
-medjetˈaːtɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-medjetˈaːtɛ̃ > medjetˈatɛ̃	Loss of vowel length distinctions
-medjetˈatɛ̃ > medʲetˈatɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-medʲetˈatɛ̃ > medʲetˈatɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-medʲetˈatɛ > mejetˈatɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
-mejetˈatɛ > mejtˈatɛ	Loss of intertonic /e/
-STAGE 3: WESTERN ROMANCE
-mejtˈatɛ > mejtˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 4: GALLO-ROMANCE
-mejtˈadɛ > mejtˈaːdɛ	Lengthening of vowels in stressed, open syllables
-mejtˈaːdɛ > mejtˈaːd	Loss of final unstressed vowels except /a/
-mejtˈaːd > mejtˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/
-mejtˈaːð > mejtˈaːθ	Final obstruent devoicing
-STAGE 5: EARLY OLD FRENCH
-mejtˈaːθ > mejtʲˈaːθ	Palatalization spreading: /jC/ -> /jCʲ/
-mejtʲˈaːθ > mejtˈaːθ	Loss of remaining palatalization
-mejtˈaːθ > mejtˈaθ	Loss of Gallo-Romance vowel length
-STAGE 6: OLD FRENCH
-mejtˈaθ > mejtˈa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-mejtˈa > mojtˈa	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-mojtˈa > mojtˈe	Stressed /a/ -> /e/ in final open syllables
-mojtˈe > mojte	Loss of distinctive stress
-STAGE 7: LATE OLD FRENCH
-mojte > mojtɛ	/e/ -> /ɛ/ in closed syllables
-mojtɛ > mwɛtɛ	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
-STAGE 8: EARLY MODERN FRENCH
-mwɛtɛ > mwatɛ	/wɛ/ -> /wa/
-STAGE 9: MODERN FRENCH
-mwatɛ > mwate	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
-mwate		Final form
 
 "SNOW (VERB)": /nɪwɪkˈaːrɛ/
 	>FRENCH: */nəwke/ - /neʒe/
@@ -3128,6 +3095,42 @@ majr > mɛr	/aj/ -> /ɛ/
 STAGE 6: MODERN FRENCH
 mɛr > mɛʁ	/r/ -> /ʁ/
 mɛʁ		Final form
+
+"HALF": /medjetˈaːtɛ̃/
+	>FRENCH: /mwatje/ (22 changes)
+medjetˈaːtɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+medjetˈaːtɛ̃ > medjetˈatɛ̃	Loss of vowel length distinctions
+medjetˈatɛ̃ > medʲetˈatɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+medʲetˈatɛ̃ > medʲetˈatɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+medʲetˈatɛ > mejetˈatɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+mejetˈatɛ > mejtˈatɛ	Loss of intertonic /e/
+STAGE 3: WESTERN ROMANCE
+mejtˈatɛ > mejtˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+mejtˈadɛ > mejtˈaːdɛ	Lengthening of vowels in stressed, open syllables
+mejtˈaːdɛ > mejtˈaːd	Loss of final unstressed vowels except /a/
+mejtˈaːd > mejtˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/
+mejtˈaːð > mejtˈaːθ	Final obstruent devoicing
+STAGE 5: EARLY OLD FRENCH
+mejtˈaːθ > mejtʲˈaːθ	Palatalization spreading: /jC/ -> /jCʲ/
+mejtʲˈaːθ > mejtʲjˈaːθ	Palatalization spreading: /CʲIː/ -> /CʲjIː/
+mejtʲjˈaːθ > mejtjˈaːθ	Loss of remaining palatalization
+mejtjˈaːθ > mejtjˈaθ	Loss of Gallo-Romance vowel length
+STAGE 6: OLD FRENCH
+mejtjˈaθ > mejtjˈa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+mejtjˈa > mojtjˈa	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+mojtjˈa > mojtjˈe	Stressed /a/ -> /e/ in final open syllables
+mojtjˈe > mojtje	Loss of distinctive stress
+STAGE 7: LATE OLD FRENCH
+mojtje > mojtjɛ	/e/ -> /ɛ/ in closed syllables
+mojtjɛ > mwɛtjɛ	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+STAGE 8: EARLY MODERN FRENCH
+mwɛtjɛ > mwatjɛ	/wɛ/ -> /wa/
+STAGE 9: MODERN FRENCH
+mwatjɛ > mwatje	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+mwatje		Final form
 
 "BETTER": /mˈɛlʲiʊs/
 	>FRENCH: /mjø/ (17 changes)

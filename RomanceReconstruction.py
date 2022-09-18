@@ -189,21 +189,8 @@ def Latin2WesternRomance(word):
     #loss of gemination in stop consonants
     #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
 
-    #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-    word.multisub(
-        patterns=[
-            '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
-            #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', 'β', 'ð', 'ɣ'],
-        description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
-    )
-
-    #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals
-    word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszrln])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronals')
+    #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents
+    word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszn])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents')
     
     return word
 
@@ -264,6 +251,19 @@ def Latin2GalloRomance(word):
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting a schwa')
 
+    #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+    word.multisub(
+        patterns=[
+            #'(?<=[aeɛioɔujwː])β(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwː])ð(?=ˈ?[aeɛioɔujwrl])',
+            #'(?<=[aeɛioɔujwː])ɣ(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwrlː])b',
+            '(?<=[aeɛioɔujwrː])d',
+            '(?<=[aeɛioɔujwrlː])ɡ(?=ˈ?[aeɛioɔujwrl])'],
+        repls=['', 'β', 'ð', 'ɣ'],
+        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/'
+    )
+
     #Loss of gemination in stop consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='Loss of gemination in stop consonants')
 
@@ -304,6 +304,19 @@ def Latin2GalloRomance(word):
 def Latin2IberianRomance(word):
     word = Latin2WesternRomance(word)
     word.set_stage('Ibero-Romance')
+
+    #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
+    word.multisub(
+        patterns=[
+            '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
+            #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
+        repls=['', '', 'β', 'ð', 'ɣ'],
+        description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
+    )
 
     #/l/ -> /j~w/ in clusters (before other consonants besides /t/?)
     word.multisub(
@@ -771,11 +784,11 @@ def Latin2OccitanoRomance(word):
     word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
-    #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+    #Fortition: /ʝ, θ/ -> /ʤ, t/
     word.multisub(
-        patterns=['ʝ', 'x', 'θ'], 
-        repls=['ʤ', 'k', 't'], 
-        description='Fortition: /ʝ, x, θ/ -> /ʤ, k, t/'
+        patterns=['ʝ', 'θ'], 
+        repls=['ʤ', 't'], 
+        description='Fortition: /ʝ, θ/ -> /ʤ, t/'
     )
     
     #Shortening of vowels which has been lengthened in stressed open syllables

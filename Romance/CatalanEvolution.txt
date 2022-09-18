@@ -1,4 +1,4 @@
-CATALAN: 63.0% [104/165] (average 7.8 changes)
+CATALAN: 63.6% [105/165] (average 7.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/
@@ -541,30 +541,6 @@ mˈar > mˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l,
 STAGE 3: CATALAN
 mˈar > mˈa	Deletion of certain word-final consonants
 mˈa		Final form
-
-"HALF": /medjetˈaːtɛ̃/
-	>CATALAN: */məjðˈat/ - /məjtˈat/
-medjetˈaːtɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-medjetˈaːtɛ̃ > medjetˈatɛ̃	Loss of vowel length distinctions
-medjetˈatɛ̃ > medʲetˈatɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-medʲetˈatɛ̃ > medʲetˈatɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-medʲetˈatɛ > mejetˈatɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
-STAGE 3: WESTERN ROMANCE
-mejetˈatɛ > mejedˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-mejedˈadɛ > mejdˈadɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 4: GALLO-ROMANCE
-mejdˈadɛ > mejdˈaːdɛ	Lengthening of vowels in stressed, open syllables
-mejdˈaːdɛ > mejdˈaːd	Loss of final unstressed vowels except /a/
-mejdˈaːd > mejðˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/
-mejðˈaːð > mejðˈaːθ	Final obstruent devoicing
-STAGE 5: OCCITANO-ROMANCE
-mejðˈaːθ > mejðˈaːt	Fortition: /ʝ, θ/ -> /ʤ, t/
-mejðˈaːt > mejðˈat	Loss of Gallo-Romance vowel length
-STAGE 6: CATALAN
-mejðˈat > məjðˈat	/e/ -> /ə/
-məjðˈat		Final form
 
 "MIDDLE": /mˈɛdiʊs/
 	>CATALAN: */mˈius/ - /mˈiʧ/
@@ -2209,6 +2185,30 @@ STAGE 5: CATALAN
 mˈajɾe > mˈaɾe	Deletion of /j/ before /r/
 mˈaɾe > mˈaɾə	/e/ -> /ə/
 mˈaɾə		Final form
+
+"HALF": /medjetˈaːtɛ̃/
+	>CATALAN: /məjtˈat/ (13 changes)
+medjetˈaːtɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+medjetˈaːtɛ̃ > medjetˈatɛ̃	Loss of vowel length distinctions
+medjetˈatɛ̃ > medʲetˈatɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+medʲetˈatɛ̃ > medʲetˈatɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+medʲetˈatɛ > mejetˈatɛ	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+mejetˈatɛ > mejtˈatɛ	Loss of intertonic /e/
+STAGE 3: WESTERN ROMANCE
+mejtˈatɛ > mejtˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+mejtˈadɛ > mejtˈaːdɛ	Lengthening of vowels in stressed, open syllables
+mejtˈaːdɛ > mejtˈaːd	Loss of final unstressed vowels except /a/
+mejtˈaːd > mejtˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/
+mejtˈaːð > mejtˈaːθ	Final obstruent devoicing
+STAGE 5: OCCITANO-ROMANCE
+mejtˈaːθ > mejtˈaːt	Fortition: /ʝ, θ/ -> /ʤ, t/
+mejtˈaːt > mejtˈat	Loss of Gallo-Romance vowel length
+STAGE 6: CATALAN
+mejtˈat > məjtˈat	/e/ -> /ə/
+məjtˈat		Final form
 
 "DEATH": /mˈɔrtɛ̃/
 	>CATALAN: /mˈɔrt/ (4 changes)

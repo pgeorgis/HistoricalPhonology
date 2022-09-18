@@ -100,6 +100,9 @@ def Latin2ItaloWesternRomance(word):
     #Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/
     word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl]ˈ?[aeɛiɪoɔuʊ])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
 
+    #Loss of intertonic /e/
+    word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', description='Loss of intertonic /e/')
+
     #/s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
 

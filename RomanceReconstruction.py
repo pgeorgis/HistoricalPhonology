@@ -131,7 +131,7 @@ def Latin2WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
         return form
 
     #First lenition
@@ -315,7 +315,7 @@ def Latin2IberianRomance(word):
             '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
         repls=['', '', 'β', 'ð', 'ɣ'],
-        description='Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
+        description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
     )
 
     #/l/ -> /j~w/ in clusters (before other consonants besides /t/?)

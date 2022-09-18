@@ -1466,14 +1466,14 @@ def Latin2Italian(word):
         description='Consonant clusters become geminates'
     )
 
-    #/l/ palatalizes to /ʎ/ after /k, p, f/
-    word.sub('(?<=[kpf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, p, f/') 
+    #/l/ palatalizes to /ʎ/ after /k, p, b, f/
+    word.sub('(?<=[kpbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, p, b, f/') 
 
-    #/kʎ, pʎ, fʎ/ -> /(k)kj, (p)pj, (f)fj/ (geminated when not word initial)
+    #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.multisub(
-        patterns=[r'^([pkf])ʎ', r'([pkf])ʎ'], 
+        patterns=[r'^([pkbf])ʎ', r'([pkbf])ʎ'], 
         repls=[r'\1j', r'\1\1j'],
-        description='/kʎ, pʎ, fʎ/ -> /(k)kj, (p)pj, (f)fj/'
+        description='/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/'
     )
 
     #Word medial palatalized labials become affricates (rules modified from French)

@@ -26,7 +26,7 @@ def Latin2Romance(word):
     word.sub('(oː|u)(?=β)', 'ɔ', description='/oː, u/ lower to /ɔ/ before /β/')
 
     #/Vː/ -> /V/
-    word.sub('(?<=[aeɛiou])ː', '', description='Loss of vowel length distinctions')
+    word.sub(r'([aeɛiou]̃?)ː', r'\1', description='Loss of vowel length distinctions')
 
     #/β/ -> /v/
     word.sub('β', 'v')
@@ -73,8 +73,8 @@ def Latin2Romance(word):
     #Loss of final /-t/ suffix
     word.sub('t$', '', description='Loss of final /-t/ suffix')
 
-    #Loss of final nasalization
-    word.sub('̃$', '', description='Loss of final nasalization')
+    #Loss of vowel nasalization
+    word.sub('̃', '', description='Loss of vowel nasalization')
     
     return word
 

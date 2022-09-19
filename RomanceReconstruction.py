@@ -254,15 +254,18 @@ def Latin2GalloRomance(word):
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting a schwa')
 
+    #Labials are palatalized adjacent to pre-vocalic /j/
+    word.sub('(?<=[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Labials are palatalized adjacent to pre-vocalic /j/')
+
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
         patterns=[
-            #'(?<=[aeɛioɔujwː])β(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwː])ð(?=ˈ?[aeɛioɔujwrl])',
-            #'(?<=[aeɛioɔujwː])ɣ(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrlː])b',
-            '(?<=[aeɛioɔujwrː])d',
-            '(?<=[aeɛioɔujwrlː])ɡ(?=ˈ?[aeɛioɔujwrl])'],
+            #'(?<=[aeɛəioɔujwː])β(?=ˈ?[aeɛəioɔujwrl])',
+            '(?<=[aeɛəioɔujwː])ð(?=ˈ?[aeɛəioɔujwrl])',
+            #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
+            '(?<=[aeɛəioɔujwrlː])b(?!ʲ)',
+            '(?<=[aeɛəioɔujwrː])d',
+            '(?<=[aeɛəioɔujwrlː])ɡ(?=ˈ?[aeɛəioɔujwrl])'],
         repls=['', 'β', 'ð', 'ɣ'],
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/'
     )
@@ -796,9 +799,23 @@ def Latin2OccitanoRomance(word):
         repls=['ʤ', 't'], 
         description='Fortition: /ʝ, θ/ -> /ʤ, t/'
     )
-    
+
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
+
+    #Intervocalic palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/
+    word.multisub(
+        patterns=['(?<=[aeɛəioɔu])[bv]ʲ(?=ˈ?[aeɛəioɔu])'],
+        repls=['ʤ'],
+        description='Intervocalic palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/'
+    )
+
+    #Loss of palatalization elsewhere
+    word.multisub(
+        patterns=[r'^(.{1})ʲ', 'ʲ$', 'ʲ'], 
+        repls=[r'\1', '', 'j'], 
+        description='Loss of remaining palatalization'
+    )
 
     #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
     word.multisub(

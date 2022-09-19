@@ -89,6 +89,9 @@ def Latin2ItaloWesternRomance(word):
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
 
+    #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
+    word.sub(r'([sz])j', r'\1ʲ', description='Palatalization before /j/: /s, z/ -> /sʲ, zʲ/')
+
     #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
     word.sub('(?<![nŋ])[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
 
@@ -103,8 +106,8 @@ def Latin2ItaloWesternRomance(word):
     #Loss of intertonic /e/
     word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', description='Loss of intertonic /e/')
 
-    #/s/ -> /z/ intervocalically
-    word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[aeɛiɪoɔuʊwj])', 'z', description='/s/ -> /z/ intervocalically')
+    #/s, sʲ/ -> /z, zʲ/ intervocalically
+    word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[ʲaeɛiɪoɔuʊwj])', 'z', description='/s, sʲ/ -> /z, zʲ/ intervocalically')
 
     #/au̯/ reduces to /a/ before consonant clusters/in closed syllables
     word.sub_syl('au̯', 'a', syl_type='CLOSED', description='/au̯/ reduces to /a/ in closed syllables')
@@ -590,6 +593,16 @@ def Latin2Spanish(word):
 def Latin2GalicianPortuguese(word):
     word = Latin2IberianRomance(word)
     word.set_stage('Galician-Portuguese')
+
+    #/sʲ, zʲ/ -> /ʃ, ʒ/
+    word.multisub(
+        patterns=['sʲ', 'zʲ'],
+        repls=['ʃ', 'ʒ'],
+        description='/sʲ, zʲ/ -> /ʃ, ʒ/'
+    )
+
+    #Diphthongization before palatal obstruents (other vowels?)
+    word.sub('ɛ(?=[ʃʒ])', 'ɛj', description='Diphthongization before palatal obstruents')
 
     #/m, n/ -> /ŋ/ intervocalically and in syllable coda
     word.multisub(

@@ -243,17 +243,17 @@ def Latin2GalloRomance(word):
     #Loss of final unstressed vowels except /a/
     word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
     
-    #Resolve resulting word-final clusters (except double consonants) by inserting a schwa
+    #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒj])$', 'ə', form)
+        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒj])$', 'e', form)
 
         #Excepted: two of the same consonant
-        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1ə$', r'\1\1', form)
+        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
 
         return form
-    word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting a schwa')
-
+    word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
+ 
     #Labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Labials are palatalized adjacent to pre-vocalic /j/')
 
@@ -803,20 +803,6 @@ def Latin2OccitanoRomance(word):
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
-    #Intervocalic palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/
-    word.multisub(
-        patterns=['(?<=[aeɛəioɔu])[bv]ʲ(?=ˈ?[aeɛəioɔu])'],
-        repls=['ʤ'],
-        description='Intervocalic palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/'
-    )
-
-    #Loss of palatalization elsewhere
-    word.multisub(
-        patterns=[r'^(.{1})ʲ', 'ʲ$', 'ʲ'], 
-        repls=[r'\1', '', 'j'], 
-        description='Loss of remaining palatalization'
-    )
-
     #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
     word.multisub(
         patterns=['(?<!^)jˈe', 'wˈo'],
@@ -832,6 +818,20 @@ def Latin2OccitanoRomance(word):
         patterns=['ʦ', 'nʣ', 'ʣ', 'ʧ', 'ʤ'],
         repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
         description='Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/'
+    )
+
+    #Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally
+    word.multisub(
+        patterns=['(?<=[aeɛəioɔu])[bv]ʲ(?=ˈ?[aeɛəioɔu]|$)'],
+        repls=['ʤ'],
+        description='Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally'
+    )
+
+    #Loss of palatalization elsewhere
+    word.multisub(
+        patterns=[r'^(.{1})ʲ', 'ʲ$', 'ʲ'], 
+        repls=[r'\1', '', 'j'], 
+        description='Loss of remaining palatalization'
     )
 
     #Word-final /v, f/ -> /w/
@@ -941,14 +941,14 @@ def Latin2Occitan(word):
     #/u/ -> /y/
     word.sub('u', 'y', description='')
 
-    #/o/ -> /u/ before /r/
-    word.sub(r'o(?=r)', 'u', description='/o/ -> /u/ before /r/')
+    #/o/ -> /u/ before /r/ and palatals
+    word.sub(r'o(?=[rjʎʧʤʃʒ])', 'u', description='/o/ -> /u/ before /r/ and palatals')
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
     word.sub_syl(r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
     word.sub_syl(r'ˈy(?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', syl_type='CLOSED', g_open=False, description='Diphthongization of stressed vowels before palatals')
-    word.sub(r'ˈ[ɔo](?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
+    word.sub(r'ˈ[ɔou](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
     word.sub(r'([aeɛioɔuyr])[rn]$', r'\1', description='Deletion of certain word-final consonants')

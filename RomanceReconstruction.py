@@ -246,7 +246,7 @@ def Latin2GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting a schwa
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒ])$', 'ə', form)
+        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒj])$', 'ə', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1ə$', r'\1\1', form)
@@ -1009,8 +1009,8 @@ def Latin2OldFrench(word):
     #/bʲ, vʲ/ -> /ʤ/
     #/mʲ/ -> /nʤ/
     word.multisub(
-        patterns=['(?<=.)[pf][jʲ]', '(?<=.)[bv][jʲ]$', '(?<=.)[bv][jʲ]', '(?<=.)m[jʲ]$', '(?<=.)m[jʲ]'],
-        repls=['ʧ', 'ʤə', 'ʤ', 'nʤə', 'nʤ'],
+        patterns=['(?<=.)[pf][jʲ](?=.+)', '(?<=.)[bv][jʲ](?=.+)', '(?<=.)m[jʲ](?=.+)'],
+        repls=['ʧ', 'ʤ', 'nʤ'],
         description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
     )
     

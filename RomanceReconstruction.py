@@ -159,13 +159,6 @@ def Latin2WesternRomance(word):
         exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]']
     )
 
-    #Lenition within consonant clusters yielded by intertonic vowel loss
-    # word.multisub(
-    #     patterns=['(?<=[pbtdkɡ])ð', '(?<!^)v(?=[^ˈaeɛioɔuj])'],#['dkʲ', 'bd'],
-    #     repls=['j', 'w'],
-    #     description='Lenition within consonant clusters yielded by intertonic vowel loss'
-    # )
-
     #/kl/ -> /ʎ/ intervocalically
     word.sub(r'(?<=[aeɛioɔu̯ː])kl(?=[ˈaeɛioɔu])', 'ʎʎ', description='/kl/ -> /ʎʎ/ intervocalically')
 
@@ -265,12 +258,13 @@ def Latin2GalloRomance(word):
         patterns=[
             #'(?<=[aeɛəioɔujwː])β(?=ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwː])ð(?=ˈ?[aeɛəioɔujwrl])',
+            '(?<=[bdɡ])ð(?=ˈ?[aeɛəioɔujwrl])',
             #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwrlː])b(?!ʲ)',
             '(?<=[aeɛəioɔujwrː])d',
             '(?<=[aeɛəioɔujwrlː])ɡ(?=ˈ?[aeɛəioɔujwrl])'],
-        repls=['', 'β', 'ð', 'ɣ'],
-        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, ∅/'
+        repls=['', 'j', 'β', 'ð', 'ɣ'],
+        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
     #Loss of gemination in stop consonants
@@ -856,8 +850,8 @@ def Latin2OccitanoRomance(word):
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
 
-    #Word-final /Cj/ -> /Ci/
-    word.sub('(?<=[^ˈaeɛəioɔu])j$', 'i', description='Word-final /Cj/ -> /Ci/')
+    #Word-final /je/ -> /i/
+    word.sub('je$', 'i', description='Word-final /je/ -> /Ci/')
 
     #/r/ -> /ɾ/ when not geminate, word-initial, or after /l, n, s/
     word.multisub(

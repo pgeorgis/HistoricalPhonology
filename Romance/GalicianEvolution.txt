@@ -1,4 +1,4 @@
-GALICIAN: 46.5% [67/144] (average 6.3 changes)
+GALICIAN: 45.8% [66/144] (average 6.2 changes)
 
 "I": /ˈɛɔ/
 	>GALICIAN: */ˈɛʊ/ - /ˈew/
@@ -1192,18 +1192,28 @@ sˈãɲɪ > sˈaɲɪ	Nasal vowels in open syllables denasalize
 sˈaɲɪ		Final form
 
 "KNOW-SBJ-1SG": /sˈapiã/
-	>GALICIAN: */sˈaβjɐ/ - /sˈajβɐ/
+	>GALICIAN: */sˈapjɐ/ - /sˈajβɐ/
 sˈapiã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈapiã > sˈapjã	Diphthongization: /[iɪe]V/ -> /jV/
 sˈapjã > sˈapja	Loss of vowel nasalization
+STAGE 2: MODERN GALICIAN
+sˈapja > sˈapjɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+sˈapjɐ		Final form
+
+"WISE": /sˈapɪdʊ̃/
+	>GALICIAN: */sˈaβðʊ/ - /sˈaβjʊ/
+sˈapɪdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-sˈapja > sˈabja	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: IBERO-ROMANCE
-sˈabja > sˈaβja	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 4: MODERN GALICIAN
-sˈaβja > sˈaβjɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-sˈaβjɐ		Final form
+sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: MODERN GALICIAN
+sˈabðo > sˈabðʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+sˈabðʊ > sˈaβðʊ	Betacism: merger of /v/ with /b~β/
+sˈaβðʊ		Final form
 
 "SAFE": /seːkˈuːrʊ̃/
 	>GALICIAN: */seɣˈuɾ/ - /seɣˈuɾʊ/
@@ -2089,22 +2099,6 @@ sˈaɫsa > sˈalsa	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: MODERN GALICIAN
 sˈalsa > sˈalsɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 sˈalsɐ		Final form
-
-"WISE": /sˈapɪdʊ̃/
-	>GALICIAN: /sˈaβjʊ/ (8 changes)
-sˈapɪdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
-sˈabðo > sˈabjo	Lenition within consonant clusters yielded by intertonic vowel loss
-STAGE 3: IBERO-ROMANCE
-sˈabjo > sˈaβjo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-STAGE 4: MODERN GALICIAN
-sˈaβjo > sˈaβjʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-sˈaβjʊ		Final form
 
 "SILK": /sˈeːta/
 	>GALICIAN: /sˈeðɐ/ (4 changes)

@@ -1,4 +1,4 @@
-SPANISH: 89.2% [141/158] (average 5.9 changes)
+SPANISH: 88.6% [140/158] (average 5.9 changes)
 
 "HELP": /adiuːtˈaːrɛ/
 	>SPANISH: */ejðˈaɾ/ - /aʝuðˈaɾ/
@@ -259,16 +259,25 @@ rejˈina > reˈina	/ej, ɛj/ -> /e, ej/ word-medially
 reˈina		Final form
 
 "KNOW-SBJ-1SG": /sˈapiã/
-	>SPANISH: */sˈaβja/ - /sˈepa/
+	>SPANISH: */sˈapja/ - /sˈepa/
 sˈapiã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈapiã > sˈapjã	Diphthongization: /[iɪe]V/ -> /jV/
 sˈapjã > sˈapja	Loss of vowel nasalization
+sˈapja		Final form
+
+"WISE": /sˈapɪdʊ̃/
+	>SPANISH: */sˈaβðo/ - /sˈaβjo/
+sˈapɪdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-sˈapja > sˈabja	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: IBERO-ROMANCE
-sˈabja > sˈaβja	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-sˈaβja		Final form
+sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: OLD SPANISH
+sˈabðo > sˈaβðo	Betacism: merger of /v/ with /b~β/
+sˈaβðo		Final form
 
 "CLAY": /arɡˈiːlʲlʲa/
 	>SPANISH: /aɾθˈiʝa/ (11 changes)
@@ -1988,20 +1997,6 @@ sˈaŋɲɛ > sˈaŋɾɛ	Nasal dissimilation: /NN/ -> /Nɾ/
 sˈaŋɾɛ > sˈaŋɡɾɛ	Insertion of homorganic stop between nasal and /r/
 sˈaŋɡɾɛ > sˈaŋɡɾe	/ɛ/ -> /e/
 sˈaŋɡɾe		Final form
-
-"WISE": /sˈapɪdʊ̃/
-	>SPANISH: /sˈaβjo/ (7 changes)
-sˈapɪdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
-sˈabðo > sˈabjo	Lenition within consonant clusters yielded by intertonic vowel loss
-STAGE 3: IBERO-ROMANCE
-sˈabjo > sˈaβjo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
-sˈaβjo		Final form
 
 "SAFE": /seːkˈuːrʊ̃/
 	>SPANISH: /seɣˈuɾo/ (6 changes)

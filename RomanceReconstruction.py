@@ -134,7 +134,7 @@ def Latin2WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎl]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎlj]))', lenited, form)
         return form
 
     #First lenition
@@ -157,11 +157,11 @@ def Latin2WesternRomance(word):
     )
 
     #Lenition within consonant clusters yielded by intertonic vowel loss
-    word.multisub(
-        patterns=['(?<=[pbtdkɡ])ð', '(?<!^)v(?=[^ˈaeɛioɔuj])'],#['dkʲ', 'bd'],
-        repls=['j', 'w'],
-        description='Lenition within consonant clusters yielded by intertonic vowel loss'
-    )
+    # word.multisub(
+    #     patterns=['(?<=[pbtdkɡ])ð', '(?<!^)v(?=[^ˈaeɛioɔuj])'],#['dkʲ', 'bd'],
+    #     repls=['j', 'w'],
+    #     description='Lenition within consonant clusters yielded by intertonic vowel loss'
+    # )
 
     #/kl/ -> /ʎ/ intervocalically
     word.sub(r'(?<=[aeɛioɔu̯ː])kl(?=[ˈaeɛioɔu])', 'ʎʎ', description='/kl/ -> /ʎʎ/ intervocalically')
@@ -272,7 +272,7 @@ def Latin2GalloRomance(word):
 
     #Loss of intervocalic /v/ or /β/ adjacent to rounded vowel
     word.multisub(
-        patterns=[r'(?<=[oɔuy])(ː)?[vβ](?=[aɛeioɔuyjw])', '(?<=[aɛeioɔuyjw])(ː)?[βv](?=ˈ?[oɔuy])'],
+        patterns=[r'(?<=[oɔuy])(ː)?v(?=[aɛeioɔuyjw])', '(?<=[aɛeioɔuyjw])(ː)?[βv](?=ˈ?[oɔuy])'],
         repls=[r'\1', r'\1'], 
         description='Loss of intervocalic /v/ adjacent to rounded vowel'
     )

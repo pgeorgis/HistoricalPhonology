@@ -545,7 +545,7 @@ def Latin2Spanish(word):
     word.sub('ɔ', 'o', description='')
 
     #/f/ -> /h/ -> ∅
-    word.sub('^f(?![rw])', 'h', description='Initial /f/ -> /h/ except before /r, w/')
+    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
     word.sub('(?<!^)f', '', description='/f/ deleted word-medially')
     word.sub('h', '', description='/h/ -> ∅')
 

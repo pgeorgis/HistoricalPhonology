@@ -261,7 +261,7 @@ def Latin2GalloRomance(word):
             '(?<=[bdɡ])ð(?=ˈ?[aeɛəioɔujwrl])',
             #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwrlː])b(?!ʲ)',
-            '(?<=[aeɛəioɔujwrː])d',
+            '(?<=[aeɛəioɔuwrː])d',
             '(?<=[aeɛəioɔujwrlː])ɡ(?=ˈ?[aeɛəioɔujwrl])'],
         repls=['', 'j', 'β', 'ð', 'ɣ'],
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
@@ -1014,7 +1014,6 @@ def Latin2OldFrench(word):
     #/j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed front vowel
     word.sub(r'([tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]ː)', r'\1j', description='Palatalization spreading: /CʲIː/ -> /CʲjIː/')
 
-
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.multisub(
         patterns=['ˈajrʲ', 'ajrʲ'], #'r(?=jˈ?arʲ)'],
@@ -1031,6 +1030,9 @@ def Latin2OldFrench(word):
         repls=['ʧ', 'ʤ', 'nʤ'],
         description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
     )
+
+    #Palatal + /a/ in late open (marked by long vowel) syllable -> /jæ/ -> /jɛ/
+    word.sub(r'j(ˈ)?aː', r'j\1æ', description='Palatal + /a/ in late open syllables -> /jæ/ -> /jɛ/')
     
     #except /vʲV/~/viV/ from Latin /viV/, which -> /vejV/: inVIAre, VIAticum, conVIAre, VIA > enVEIer, VEIage~VOIage, conVEIer~conVOIer, VEIe~VOIe >  enVOYer, VOYage, conVOYer, VOIe
     #word.sub(r'v(ʲ|ˈ?i)(ː)?(?=ˈ?[aeɛəioɔujw])', r've\2j', description='/vʲV/~/viV/ (< Latin /viV/) -> /vejV/')
@@ -1139,6 +1141,10 @@ def Latin2OldFrench(word):
         repls=['ə', 'ej', ''],
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
+
+    #/jæ/ -> /jɛ/ in open syllables, -> /ɛ/ in closed syllables (?)
+    word.sub_syl(r'j(ˈ)?æ', r'j\1ɛ', syl_type='OPEN', description='/jæ/ -> /jɛ/ in open syllables')
+    word.sub_syl(r'j(ˈ)?æ', r'\1ɛ', syl_type='CLOSED', description='/jæ/ -> /ɛ/ in closed syllables')
 
     #/ij/ -> /ej/ word medially (unsure)
     word.sub(r'i(ː)?j', r'e\1j', description='Lowering of /i/ to /e/ before /j/ word medially')

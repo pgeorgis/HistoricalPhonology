@@ -313,12 +313,13 @@ def Latin2IberianRomance(word):
         patterns=[
             '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
+            '(?<=[bdɡ])ð(?=ˈ?[aeɛioɔujwrl])',
             #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', 'β', 'ð', 'ɣ'],
-        description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/'
+        repls=['', '', 'j', 'β', 'ð', 'ɣ'],
+        description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/'
     )
 
     #/l/ -> /j~w/ in clusters (before other consonants besides /t/?)

@@ -171,7 +171,7 @@ def Latin2WesternRomance(word):
 
     #Additional stop cluster reduction
     word.multisub(
-        patterns=['dɡ', r'([pb])([tdʦʣsz])'],
+        patterns=['dɡ|ðʦ', r'([pb])([tdʦʣsz])'],
         repls=['ʤ', r'\2'],
         description='Stop cluster reduction'
     )
@@ -242,7 +242,7 @@ def Latin2GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡfθsʃβvðzʒ][ptkbdɡfθsʃβvðzʒj])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒj])$', 'e', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)

@@ -171,8 +171,8 @@ def Latin2WesternRomance(word):
 
     #Additional stop cluster reduction
     word.multisub(
-        patterns=['dɡ|ðʦ', r'([pb])([tdʦʣsz])'],
-        repls=['ʤ', r'\2'],
+        patterns=['dɡ', 'ðʦ', r'([pb])([tdʦʣsz])'],
+        repls=['ʤ', 'ʣʲ', r'\2'],
         description='Stop cluster reduction'
     )
 
@@ -242,7 +242,7 @@ def Latin2GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒj])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒjʲ])$', 'e', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
@@ -280,14 +280,6 @@ def Latin2GalloRomance(word):
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
-    #/t~θ V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
-    #/d~ð V k~ɡ~ɣ~ʦ~j/ -> /ʤ/
-    # word.multisub(
-    #     patterns=['[tθ][aeɛioɔu]?[kɡɣʦj]', '[dð][aeɛioɔu]?[kɡɣʦj]'],
-    #     repls=['ʤ', 'ʤ'],
-    # )
-    word.sub('dɡ', 'ʤ')
-
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(
         patterns=['mr', 'nr', 'ŋr'],
@@ -296,10 +288,11 @@ def Latin2GalloRomance(word):
     )
 
     #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants
+    #Fortition of /ʣʲ/ -> /'ʤ'/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
-        repls=['ʝ', 'ʝ'],
-        description='Fortition: /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants'
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', 'ʣʲ'],
+        repls=['ʝ', 'ʝ', 'ʤ'],
+        description='Palatal fortition: /j, ʣʲ/ -> /ʝ, ʤ/'
     )
 
     return word
@@ -1064,7 +1057,7 @@ def Latin2OldFrench(word):
     word.sub_nsyl(r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈow\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
 
     #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
+    #word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #Loss of unstressed post-tonic /o/ (usually from Latin accusative plural /osː/) (unsure of timing/placement)
     word.sub(r'(ˈ.+)o', r'\1', description='Loss of unstressed post-tonic /o/')

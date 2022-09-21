@@ -1155,10 +1155,13 @@ def Latin2OldFrench(word):
     #/jɛ/ -> /ɛ/ in closed syllables (?)
     word.sub_syl(r'jˈɛ(?!̃)', r'ˈɛ', syl_type='CLOSED', description='/jɛ/ -> /ɛ/ in closed syllables')
 
+    #Word final /rm, rn/ -> /r/
+    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
+
     #Vowel changes before /r/ (unsure)
     word.multisub(
-        patterns=['er$', '[aɛ]r$', 'ɛjr'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'er', 'jɛr'],
+        patterns=['er$', 'ar$', 'ɛjr'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'ajr', 'jɛr'],
         description='Vowel changes before /r/: /er, ar~ɛr, ɛjr/ -> /ejr, er, jɛr/'
     )
 
@@ -1194,9 +1197,6 @@ def Latin2OldFrench(word):
     
     #/u/ -> /y/
     word.sub('u', 'y')
-
-    #Word final /rm, rn/ -> /r/
-    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
 
     #Loss of distinctive stress
     word.sub('ˈ', '', description='Loss of distinctive stress')
@@ -1237,8 +1237,8 @@ def Latin2OldFrench(word):
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
     
-    #Final /r/ deleted after /e/ in polysyllabic words
-    word.sub_nsyl('(?<=e)r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
+    #Final /r/ deleted after /e, ɛ/ in polysyllabic words
+    word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
     #/e/ -> /ɛ/ in other closed syllables
     word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ

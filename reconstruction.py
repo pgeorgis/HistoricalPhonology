@@ -253,7 +253,7 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
             orthRefs = [pair[0] for pair in refs]
             phonRefs = [pair[-1] for pair in refs]
             ref_i = phonRefs.index(hyp)
-            orthRef = phonRefs[ref_i]
+            orthRef = orthRefs[ref_i]
             l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>'
             l2 = f'\t>{lang}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
             print(l1)

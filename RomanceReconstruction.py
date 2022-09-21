@@ -1011,9 +1011,6 @@ def Latin2OldFrench(word):
     #/j/ ejected from /ʎ/ onto end of preceding syllable with back/low(?) vowel
     word.sub(r'([aoɔu]ː?)(?=ʎ)', r'\1j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
 
-    #/j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed front vowel
-    word.sub(r'([tkdɡfvθðszr]{1}ʲ)(?=ˈ[aeɛi]ː)', r'\1j', description='Palatalization spreading: /CʲIː/ -> /CʲjIː/')
-
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.multisub(
         patterns=['ˈajrʲ', 'ajrʲ'], #'r(?=jˈ?arʲ)'],
@@ -1031,8 +1028,12 @@ def Latin2OldFrench(word):
         description='Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/'
     )
 
-    #Palatal + /a/ in late open (marked by long vowel) syllable -> /jæ/ -> /jɛ/
-    word.sub(r'j(ˈ)?aː', r'j\1æ', description='Palatal + /a/ in late open syllables -> /jæ/ -> /jɛ/')
+    #Bartsch's law: /j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed /a/
+    word.multisub(
+        patterns=[r'([tkdɡfvθðszr]{1}ʲ)ˈaː', r'([ʦʣʧʤʎɲ])ˈaː'], 
+        repls=[r'\1jˈɛː']*2, 
+        description="Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/"
+    )
     
     #except /vʲV/~/viV/ from Latin /viV/, which -> /vejV/: inVIAre, VIAticum, conVIAre, VIA > enVEIer, VEIage~VOIage, conVEIer~conVOIer, VEIe~VOIe >  enVOYer, VOYage, conVOYer, VOIe
     #word.sub(r'v(ʲ|ˈ?i)(ː)?(?=ˈ?[aeɛəioɔujw])', r've\2j', description='/vʲV/~/viV/ (< Latin /viV/) -> /vejV/')
@@ -1094,7 +1095,7 @@ def Latin2OldFrench(word):
     )
 
     #Nasal vowel shifts in late closed syllables (Vulgar Latin: CVCV, Gallo-Romance: CVC)
-    word.sub_syl(r'(?<=[ʧʤʃʒjʎɲ])(ˈ)?ã(?=[nɲŋ]$)', r'j\1ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãN/ -> /Cjɛ̃N/')
+    #word.sub_syl(r'(?<=[ʧʤʃʒjʎɲ])(ˈ)?ã(?=[nɲŋ]$)', r'j\1ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãN/ -> /Cjɛ̃N/')
     word.sub_syl('ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
     word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
@@ -1142,10 +1143,6 @@ def Latin2OldFrench(word):
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
 
-    #/jæ/ -> /jɛ/ in open syllables, -> /ɛ/ in closed syllables (?)
-    word.sub_syl(r'j(ˈ)?æ', r'j\1ɛ', syl_type='OPEN', description='/jæ/ -> /jɛ/ in open syllables')
-    word.sub_syl(r'j(ˈ)?æ', r'\1ɛ', syl_type='CLOSED', description='/jæ/ -> /ɛ/ in closed syllables')
-
     #/ij/ -> /ej/ word medially (unsure)
     word.sub(r'i(ː)?j', r'e\1j', description='Lowering of /i/ to /e/ before /j/ word medially')
 
@@ -1155,10 +1152,13 @@ def Latin2OldFrench(word):
     #Insertion of /v/ to break hiatus when V1 is rounded (before other vowels too?)
     word.sub(r'([oɔuy])(ˈ?[eɛ])', r'\1v\2', description='Insertion of /v/ to break hiatus when first vowel is rounded')
 
+    #/jɛ/ -> /ɛ/ in closed syllables (?)
+    word.sub_syl(r'jˈɛ(?!̃)', r'ˈɛ', syl_type='CLOSED', description='/jɛ/ -> /ɛ/ in closed syllables')
+
     #Vowel changes before /r/ (unsure)
     word.multisub(
-        patterns=['er', 'ɛjr', 'ar$'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'jɛr', 'a'],
+        patterns=['er$', '[aɛ]r$', 'ɛjr'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'er', 'jɛr'],
         description='Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/'
     )
 
@@ -1236,6 +1236,10 @@ def Latin2OldFrench(word):
 
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
+    
+    #Final /r/ deleted after /e/ in polysyllabic words
+    word.sub_nsyl('(?<=e)r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
+
     #/e/ -> /ɛ/ in other closed syllables
     word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
 
@@ -1340,9 +1344,6 @@ def Latin2ModernFrench(word, metropolitan=True):
 
     #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
     word.sub('[pts]$', '', description='Deletion of most final consonants')
-
-    #final /r/ deleted only in certain contexts
-    word.sub('(?<=e)r$', '', description='Deletion of final /r/ after /e/')
 
     #/ɛw/ -> /ø/ in late closed syllables 
     word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')

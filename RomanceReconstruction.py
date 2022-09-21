@@ -18,9 +18,11 @@ def Latin2Romance(word):
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
     word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w', description='/VwV/ -> /Vw/')
 
+    #Glide insertion: /iˈa/ -> /ijˈa/
+    word.sub(r'(?<=w)i(?=ˈa)', 'ij', description='Glide insertion to break up hiatus')
+
     #Pre-vocalic /w/ -> /β/
     word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β')
-
 
     #/oː, u/ lower to /ɔ/ before /β/
     word.sub('(oː|u)(?=β)', 'ɔ', description='/oː, u/ lower to /ɔ/ before /β/')
@@ -1038,7 +1040,7 @@ def Latin2OldFrench(word):
     )
     
     #except /vʲV/~/viV/ from Latin /viV/, which -> /vejV/: inVIAre, VIAticum, conVIAre, VIA > enVEIer, VEIage~VOIage, conVEIer~conVOIer, VEIe~VOIe >  enVOYer, VOYage, conVOYer, VOIe
-    #word.sub(r'v(ʲ|ˈ?i)(ː)?(?=ˈ?[aeɛəioɔujw])', r've\2j', description='/vʲV/~/viV/ (< Latin /viV/) -> /vejV/')
+    #word.sub(r'vj(?=ˈ?[aeɛəioɔujw])', r'vij', description='/vjV/ (< Latin /viV/) -> /vijV/')
 
     #Palatalized labials: /Bʲ/ -> /Bj/
     word.sub('(?<=[pfbvm])ʲ', 'j', description='Palatalized labials: /Bʲ/ -> /Bj/')

@@ -995,10 +995,12 @@ def Latin2OldFrench(word):
     #/a/ -> /ɛ/ after palatals
     word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
     word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
-    
+
+    #/ŋk/ reduces to /ŋ/
+    word.sub('ŋk', 'ŋ', description='/ŋk/ reduces to /ŋ/')
+
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
-
 
     #Palatalization spreading
     #/jC/ -> /jCʲ/
@@ -1096,8 +1098,8 @@ def Latin2OldFrench(word):
 
     #Nasal vowel shifts in late closed syllables (Vulgar Latin: CVCV, Gallo-Romance: CVC)
     #word.sub_syl(r'(?<=[ʧʤʃʒjʎɲ])(ˈ)?ã(?=[nɲŋ]$)', r'j\1ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãN/ -> /Cjɛ̃N/')
-    word.sub_syl('ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
-    word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲŋ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
+    word.sub_syl('ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|ˈ?[aeɛəioɔuy]))', 'ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
+    word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
     #De-geminate consonants
     word.transform(degeminate, phones=['m', 'n', 'ɲ', 'l'], description='De-geminate consonants')

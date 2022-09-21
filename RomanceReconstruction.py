@@ -1159,7 +1159,7 @@ def Latin2OldFrench(word):
     word.multisub(
         patterns=['er$', '[aɛ]r$', 'ɛjr'], #as with /ajr/ after palatalization spreading
         repls=['ejr', 'er', 'jɛr'],
-        description='Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/'
+        description='Vowel changes before /r/: /er, ar~ɛr, ɛjr/ -> /ejr, er, jɛr/'
     )
 
     #/ej, ow, wo/ -> /oj, ew, we/

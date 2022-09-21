@@ -1060,7 +1060,7 @@ def Latin2OldFrench(word):
     word.sub_nsyl(r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈow\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
 
     #Final obstruent devoicing
-    #word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #Loss of unstressed post-tonic /o/ (usually from Latin accusative plural /osː/) (unsure of timing/placement)
     word.sub(r'(ˈ.+)o', r'\1', description='Loss of unstressed post-tonic /o/')

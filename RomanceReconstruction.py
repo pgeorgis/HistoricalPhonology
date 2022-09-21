@@ -1133,6 +1133,16 @@ def Latin2OldFrench(word):
     )
     word.sub('ɣ', '', description='Loss of velar fricative /ɣ/ elsewhere')
 
+    #Word final /rm, rn/ -> /r/
+    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
+
+    #Vowel changes before /r/ (unsure)
+    word.multisub(
+        patterns=['er$', 'ar$', 'ɛjr'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'ajr', 'jɛr'],
+        description='Vowel changes before /r/: /er, ar~ɛr, ɛjr/ -> /ejr, er, jɛr/'
+    )
+
     #Loss of dental fricatives /θ, ð/ 
     word.multisub(
         patterns=[
@@ -1154,16 +1164,6 @@ def Latin2OldFrench(word):
 
     #/jɛ/ -> /ɛ/ in closed syllables (?)
     word.sub_syl(r'jˈɛ(?!̃)', r'ˈɛ', syl_type='CLOSED', description='/jɛ/ -> /ɛ/ in closed syllables')
-
-    #Word final /rm, rn/ -> /r/
-    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
-
-    #Vowel changes before /r/ (unsure)
-    word.multisub(
-        patterns=['er$', 'ar$', 'ɛjr'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'ajr', 'jɛr'],
-        description='Vowel changes before /r/: /er, ar~ɛr, ɛjr/ -> /ejr, er, jɛr/'
-    )
 
     #/ej, ow, wo/ -> /oj, ew, we/
     word.multisub(

@@ -245,6 +245,7 @@ def Latin2GalloRomance(word):
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
         form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒjʲ])$', 'e', form)
+        form = re.sub('(?<=[ʧʤ])$', 'e', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)

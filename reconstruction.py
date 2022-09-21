@@ -198,13 +198,14 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
         concept = line[0]
         reflexes = [line[i] for i in range(1,len(line)) if i != parent_i]
         #reflexes = [reflex for reflex in reflexes if reflex.startswith('\*') == False]
-        etymon = line[parent_i].split(' / ')[-1]
-        if etymon != '':
+        etymonOrth, etymonPhon = line[parent_i].split(' / ')
+        if etymonPhon != '':
             for lang, reflex in zip(languages, reflexes):
                 if reflex != '':
                     if reflex[0] != '*':
-                        forms = reflex.split(' / ')[-1].split('~')
-                        test_data[(concept, etymon)][lang].extend(forms)
+                        phonForms = reflex.split(' / ')[-1].split('~')
+                        orthForms = reflex.split(' / ')[0].split('~')
+                        test_data[(concept, etymonOrth, etymonPhon)][lang].extend(zip(orthForms, phonForms))
     return test_data
 
 
@@ -214,16 +215,17 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
         incorrect = []
         changes = []
         for entry in test_data:
-            concept, etymon = entry
+            concept, etymonOrth, etymonPhon = entry
             if lang in test_data[entry]:
-                reflex = func(etymon)
+                reflex = func(etymonPhon)
                 hyp = reflex.form
                 refs = test_data[entry][lang]
-                if hyp in refs:
-                    correct.append((concept, etymon, reflex))
+                phonRefs = [pair[-1] for pair in refs]
+                if hyp in phonRefs:
+                    correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
                     changes.append(reflex.n_changes) #needs to be adjusted since some changes are combined, see trace_changes
                 else:
-                    incorrect.append((concept, etymon, reflex, refs))
+                    incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs))
         n_correct = len(correct)
         total = n_correct + len(incorrect)
         accuracy = (n_correct / total)*100
@@ -234,20 +236,26 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
         s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
         print(s)
         if print_incorrect:
-            for concept, etymon, reflex, refs in incorrect:
+            for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:
                 hyp = reflex.form
-                l1 = f'"{concept}": /{etymon}/'
-                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/'
+                orthRefs = [pair[0] for pair in refs]
+                phonRefs = [pair[-1] for pair in refs]
+                l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>' 
+                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}>'
                 print(l1)
                 print(l2)
                 changes = reflex.trace_changes()
                 print(f'{changes}\n')
                 s += '\n\n' + l1 + '\n' + l2 + '\n' + changes
                 
-        for concept, etymon, reflex in correct:
+        for concept, etymonOrth, etymonPhon, reflex, refs in correct:
             hyp = reflex.form
-            l1 = f'"{concept}": /{etymon}/'
-            l2 = f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)'
+            orthRefs = [pair[0] for pair in refs]
+            phonRefs = [pair[-1] for pair in refs]
+            ref_i = phonRefs.index(hyp)
+            orthRef = phonRefs[ref_i]
+            l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>'
+            l2 = f'\t>{lang}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
             print(l1)
             print(l2)
             s += '\n\n' + l1 + '\n' + l2

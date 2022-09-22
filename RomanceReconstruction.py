@@ -956,7 +956,11 @@ def Latin2Occitan(word):
     word.sub(r'ˈ[ɔou](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
-    word.sub(r'([aeɛioɔuyr])[rn]$', r'\1', description='Deletion of certain word-final consonants')
+    word.multisub(
+        patterns=[r'([aeɛioɔuyr])[rn]$', r'([mnŋ])[t]$'],
+        repls=[r'\1', r'\1'],
+        description='Deletion of certain word-final consonants'
+    )
 
     #Degemination of /l, n/
     word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')

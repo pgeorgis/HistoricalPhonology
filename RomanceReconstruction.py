@@ -885,16 +885,6 @@ def Latin2Catalan(word):
     #Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/
     word.sub('nʒ', 'ɲʒ', description='Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/')
 
-    #chain vowel shift:
-    #/e/ -> /ə/
-    #/ɛ/ -> /e/
-    #stressed /ə/ -> /ɛ/
-    #preserve /ɛ/ before certain consonants, /r, l/
-    word.sub('e', 'ə', description='')
-    word.sub('ɛ', 'e', description='')
-    word.sub('ˈə', 'ˈɛ', description='')
-    word.sub('e(?=[rl])', 'ɛ', description='')
-
     #word initial /l/ -> /ʎ/
     word.sub('^l', 'ʎ', description='')
 
@@ -916,6 +906,12 @@ def Latin2Catalan(word):
 
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
+
+    #Chain vowel shift: /e/ -> /ə/, /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
+    #preserve /ɛ/ before certain consonants, /r, l, w/
+    word.sub('e', 'ə', description='Chain vowel shift: /e/ -> /ə/')
+    word.sub('ɛ(?![rlw])', 'e', description='Chain vowel shift: /ɛ/ -> /e/')
+    word.sub('ˈə', 'ˈɛ', description='Chain vowel shift: stressed /ə/ -> /ɛ/')
 
     #Unstressed vowel reduction
     word.multisub(

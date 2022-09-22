@@ -819,9 +819,9 @@ def Latin2OccitanoRomance(word):
 
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ', 'nʣ', 'ʣ', 'ʧ', 'ʤ'],
+        patterns=['ʦ(?=[ˈaeɛəioɔu])', 'nʣ(?=[ˈaeɛəioɔu])', 'ʣ(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
         repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/'
+        description='Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
     )
 
     #Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally

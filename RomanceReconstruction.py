@@ -911,6 +911,9 @@ def Latin2Catalan(word):
     #/aw/ -> /ɔ/
     word.sub('aw', 'ɔ')
 
+    #/ʦ/ -> /w/ in syllable coda
+    word.sub_syl('ʦ$', 'w', syl_type='CLOSED', description='/ʦ/ -> /w/ in syllable coda')
+
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
 

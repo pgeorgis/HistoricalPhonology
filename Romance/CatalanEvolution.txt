@@ -1,4 +1,4 @@
-CATALAN: 60.3% [105/174] (average 7.9 changes)
+CATALAN: 61.5% [107/174] (average 7.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -166,7 +166,7 @@ kˈɔr > kˈɔ	Deletion of certain word-final consonants
 kˈɔ		Final form
 
 "CROSS": /krˈʊkɛ̃/ <crucem>
-	>CATALAN: */krˈoʦ/ - /kɾˈɛw/ <creu>
+	>CATALAN: */krˈow/ - /kɾˈɛw/ <creu>
 krˈʊkɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 krˈʊkɛ̃ > krˈʊkɛ	Loss of vowel nasalization
@@ -181,10 +181,12 @@ krˈoːʦɛ > krˈoːʦ	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 krˈoːʦ > krˈoʦ	Loss of Gallo-Romance vowel length
 krˈoʦ > krˈoʦ	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-krˈoʦ		Final form
+STAGE 6: CATALAN
+krˈoʦ > krˈow	/ʦ/ -> /w/ in syllable coda
+krˈow		Final form
 
 "TEN": /dˈɛkɛ̃/ <decem>
-	>CATALAN: */dˈeʦ/ - /dˈɛw/ <deu>
+	>CATALAN: */dˈew/ - /dˈɛw/ <deu>
 dˈɛkɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɛkɛ̃ > dˈɛkɛ	Loss of vowel nasalization
@@ -201,7 +203,8 @@ djˈeːʦ > djˈeʦ	Loss of Gallo-Romance vowel length
 djˈeʦ > dˈɛʦ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 STAGE 6: CATALAN
 dˈɛʦ > dˈeʦ	/ɛ/ -> /e/
-dˈeʦ		Final form
+dˈeʦ > dˈew	/ʦ/ -> /w/ in syllable coda
+dˈew		Final form
 
 "GOD": /dˈeʊs/ <deus>
 	>CATALAN: */dˈɛus/ - /dˈew/ <déu>
@@ -248,7 +251,7 @@ dˈəjt > dˈɛjt	/ˈə/ -> /ˈɛ/
 dˈɛjt		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
-	>CATALAN: */fˈaʦ/ - /fˈaʧ/ <faig>
+	>CATALAN: */fˈaw/ - /fˈaʧ/ <faig>
 fˈakioː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈakioː > fˈakio	Loss of vowel length distinctions
@@ -262,7 +265,9 @@ fˈaʦo > fˈaːʦo	Lengthening of vowels in stressed, open syllables
 fˈaːʦo > fˈaːʦ	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 fˈaːʦ > fˈaʦ	Loss of Gallo-Romance vowel length
-fˈaʦ		Final form
+STAGE 6: CATALAN
+fˈaʦ > fˈaw	/ʦ/ -> /w/ in syllable coda
+fˈaw		Final form
 
 "DO": /fˈarɛ/ <fare>
 	>CATALAN: */fˈa/ - /fˈe/ <fer>
@@ -439,7 +444,7 @@ STAGE 6: CATALAN
 ʒəɲʒˈiβə		Final form
 
 "ICE": /ɡɫˈakiɛ̃/ <glaciem>
-	>CATALAN: */ɡlˈaʦ/ - /ɡlˈas/ <glaç>
+	>CATALAN: */ɡlˈaw/ - /ɡlˈas/ <glaç>
 ɡɫˈakiɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɫˈakiɛ̃ > ɡlˈakiɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
@@ -454,7 +459,9 @@ STAGE 4: GALLO-ROMANCE
 ɡlˈaːʦɛ > ɡlˈaːʦ	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 ɡlˈaːʦ > ɡlˈaʦ	Loss of Gallo-Romance vowel length
-ɡlˈaʦ		Final form
+STAGE 6: CATALAN
+ɡlˈaʦ > ɡlˈaw	/ʦ/ -> /w/ in syllable coda
+ɡlˈaw		Final form
 
 "GRASS": /hˈɛrba/ <herba>
 	>CATALAN: */ˈɛrβə/ - /ˈerβə/ <herba>
@@ -837,23 +844,6 @@ STAGE 5: CATALAN
 ɔβɾˈa > uβɾˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 uβɾˈa		Final form
 
-"PEACE": /pˈaːkɛ̃/ <pācem>
-	>CATALAN: */pˈaʦ/ - /pˈaw/ <pau>
-pˈaːkɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈaːkɛ̃ > pˈakɛ̃	Loss of vowel length distinctions
-pˈakɛ̃ > pˈakɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-pˈakɛ > pˈakʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-pˈakʲɛ > pˈaʦɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
-STAGE 4: GALLO-ROMANCE
-pˈaʦɛ > pˈaːʦɛ	Lengthening of vowels in stressed, open syllables
-pˈaːʦɛ > pˈaːʦ	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-pˈaːʦ > pˈaʦ	Loss of Gallo-Romance vowel length
-pˈaʦ		Final form
-
 "WORD": /parˈabɔɫa/ <parabola>
 	>CATALAN: */pəɾˈaβlə/ - /pəɾˈawlə/ <paraula>
 parˈabɔɫa		Etymon
@@ -1010,7 +1000,7 @@ pˈones > pˈonəs	/e/ -> /ə/
 pˈonəs		Final form
 
 "PRICE": /prˈɛtiʊ̃/ <pretium>
-	>CATALAN: */prˈeʦ/ - /pɾˈɛw/ <preu>
+	>CATALAN: */prˈew/ - /pɾˈɛw/ <preu>
 prˈɛtiʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 prˈɛtiʊ̃ > prˈɛtjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
@@ -1029,7 +1019,8 @@ prjˈeʦ > prˈɛʦ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ,
 prˈɛʦ > prˈɛʦ	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 5: CATALAN
 prˈɛʦ > prˈeʦ	/ɛ/ -> /e/
-prˈeʦ		Final form
+prˈeʦ > prˈew	/ʦ/ -> /w/ in syllable coda
+prˈew		Final form
 
 "FIST": /pˈʊŋnʊ̃/ <pugnum>
 	>CATALAN: */pˈoɲ/ - /pˈuɲ/ <puny>
@@ -1045,23 +1036,6 @@ pˈoːɲo > pˈoːɲ	Loss of final unstressed vowels except /a/
 STAGE 4: OCCITANO-ROMANCE
 pˈoːɲ > pˈoɲ	Loss of Gallo-Romance vowel length
 pˈoɲ		Final form
-
-"WELL": /pˈʊteʊ̃/ <puteum>
-	>CATALAN: */pˈoʦ/ - /pˈow/ <pou>
-pˈʊteʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊteʊ̃ > pˈʊtjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-pˈʊtjʊ̃ > pˈʊtʲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-pˈʊtʲʊ̃ > pˈʊtʲʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-pˈotʲo > pˈoʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
-STAGE 3: GALLO-ROMANCE
-pˈoʦo > pˈoːʦo	Lengthening of vowels in stressed, open syllables
-pˈoːʦo > pˈoːʦ	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-pˈoːʦ > pˈoʦ	Loss of Gallo-Romance vowel length
-pˈoʦ		Final form
 
 "WHAT": /kʷˈɪd/ <quid>
 	>CATALAN: */kˈɛt/ - /kˈɛ/ <què>
@@ -2503,6 +2477,25 @@ wˈof > ˈɔf	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 ˈɔf > ˈɔw	Word-final /v/ -> /w/
 ˈɔw		Final form
 
+"PEACE": /pˈaːkɛ̃/ <pācem>
+	>CATALAN: /pˈaw/ <pau> (8 changes)
+pˈaːkɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈaːkɛ̃ > pˈakɛ̃	Loss of vowel length distinctions
+pˈakɛ̃ > pˈakɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+pˈakɛ > pˈakʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+pˈakʲɛ > pˈaʦɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
+STAGE 4: GALLO-ROMANCE
+pˈaʦɛ > pˈaːʦɛ	Lengthening of vowels in stressed, open syllables
+pˈaːʦɛ > pˈaːʦ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+pˈaːʦ > pˈaʦ	Loss of Gallo-Romance vowel length
+STAGE 6: CATALAN
+pˈaʦ > pˈaw	/ʦ/ -> /w/ in syllable coda
+pˈaw		Final form
+
 "BREAD": /pˈaːnɛ̃/ <pānem>
 	>CATALAN: /pˈa/ <pa> (6 changes)
 pˈaːnɛ̃		Etymon
@@ -2688,6 +2681,25 @@ poðˈər > poðˈɛr	/ˈə/ -> /ˈɛ/
 poðˈɛr > poðˈɛ	Deletion of certain word-final consonants
 poðˈɛ > puðˈɛ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 puðˈɛ		Final form
+
+"WELL": /pˈʊteʊ̃/ <puteum>
+	>CATALAN: /pˈow/ <pou> (9 changes)
+pˈʊteʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊteʊ̃ > pˈʊtjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+pˈʊtjʊ̃ > pˈʊtʲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+pˈʊtʲʊ̃ > pˈʊtʲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈotʲo > pˈoʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/
+STAGE 3: GALLO-ROMANCE
+pˈoʦo > pˈoːʦo	Lengthening of vowels in stressed, open syllables
+pˈoːʦo > pˈoːʦ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pˈoːʦ > pˈoʦ	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+pˈoʦ > pˈow	/ʦ/ -> /w/ in syllable coda
+pˈow		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>CATALAN: /kwˈatɾə/ <quatre> (8 changes)

@@ -857,7 +857,7 @@ def Latin2OccitanoRomance(word):
         description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/'
     )
     #/r/ in coda
-    word.sub_syl(r'(.+)ɾ', r'\1r', syl_type='CLOSED', description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
+    word.sub_syl('(?<=[aeɛəioɔuw])ɾ', 'r', syl_type='CLOSED', description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
 
     return word
 

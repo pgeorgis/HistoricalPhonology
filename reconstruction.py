@@ -143,9 +143,14 @@ class Word:
             self.transforms[len(self.forms)] = description
             self.add_form(new_form)
     
-    def multisub(self, patterns, repls, **kwargs):
+    def multisub(self, patterns, repls, n_syl=None, syl_type=None, **kwargs):
         for pattern, repl in zip(patterns, repls):
-            self.sub(pattern, repl, **kwargs)
+            if n_syl != None:
+                self.sub_nsyl(pattern, repl, n_syl=n_syl, **kwargs)
+            elif syl_type != None:
+                self.sub_syl(pattern, repl, syl_type=syl_type, **kwargs)
+            else:
+                self.sub(pattern, repl, **kwargs)
 
     def trace_changes(self):
         if len(self.forms) < 2:

@@ -945,7 +945,9 @@ def Latin2Occitan(word):
     word.sub('u', 'y', description='')
 
     #/o/ -> /u/ before /r/ and palatals
-    word.sub(r'o(?=[rjʎʧʤʃʒ])', 'u', description='/o/ -> /u/ before /r/ and palatals')
+    #word.sub(r'o(?=[rjʎʦʣʧʤʃʒ])', 'u', description='/o/ -> /u/ before /r/ and palatals')
+    #/o/ -> /u/ except before nasals
+    word.sub('o(?![mnɲŋ])', 'u', description='/o/ -> /u/ except before nasals')
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)

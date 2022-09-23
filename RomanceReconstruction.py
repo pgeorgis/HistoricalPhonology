@@ -192,7 +192,7 @@ def Latin2WesternRomance(word):
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents
     word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszn])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents')
-    
+
     return word
 
 
@@ -1251,10 +1251,15 @@ def Latin2OldFrench(word):
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
     #/e/ -> /ɛ/ in other closed syllables
-    word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
+    #word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
+    word.sub_syl('e', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in closed syllables')
 
-    #/wɛ̃/ -> /ɔ̃/
-    word.sub('wɛ̃', 'ɔ̃')
+    #/wẽ/ -> /wɛ̃/ -> /ɔ̃/
+    word.multisub(
+        patterns=['wẽ', 'wɛ̃'],
+        repls=['wɛ̃', 'ɔ̃'],
+        description='/wẽ/ -> /wɛ̃/ -> /ɔ̃/'
+    )
 
     #/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/ (unsure about /ɔ̃j/)
     word.multisub(

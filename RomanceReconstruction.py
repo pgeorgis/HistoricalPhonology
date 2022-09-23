@@ -139,7 +139,7 @@ def Latin2WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤʎlj]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤszʎljn]))', lenited, form)
         return form
 
     #First lenition
@@ -161,13 +161,17 @@ def Latin2WesternRomance(word):
         exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]']
     )
 
-    #/kl/ -> /ʎ/ intervocalically
-    word.sub(r'(?<=[aeɛioɔu̯ː])kl(?=[ˈaeɛioɔu])', 'ʎʎ', description='/kl/ -> /ʎʎ/ intervocalically')
+    #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
+    word.sub('(?<=[aeɛioɔu])[kɡ](?![ˈaeɛioɔurwjk]|$)', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants')
+
+    #/jl, jn/ -> /ʎ, ɲ/
+    word.sub('jl', 'ʎ')
+    word.sub('jn', 'ɲ')
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
-        patterns=['(?<!ŋ)ɡn', '[ɡɣŋ]n', 'nm', 'mb(?![jʲ])', 'bn'],
-        repls=['ɲɲ', 'ɲ', 'mm', 'mm', 'nn'],
+        patterns=['ŋn', 'nm', 'mb(?![jʲ])', 'bn'],
+        repls=['ɲ', 'mm', 'mm', 'nn'],
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )
 
@@ -189,9 +193,6 @@ def Latin2WesternRomance(word):
 
     #loss of gemination in stop consonants
     #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
-
-    #Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents
-    word.sub('(?<=[aeɛioɔu])[kɡ](?=[tdʦʣszn])', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before coronal obstruents')
 
     return word
 
@@ -468,6 +469,7 @@ def Latin2Spanish(word):
 
     #Nasal dissimilation: /NN/ -> /NR/
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ -> /Nɾ/')
+    word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn -> Cɾ') #presumably after other consonants too
 
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(

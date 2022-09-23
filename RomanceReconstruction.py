@@ -270,6 +270,10 @@ def Latin2GalloRomance(word):
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
+    #Syllable-final /k/ -> /x/
+    #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
+    word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')
+
     #Loss of gemination in stop consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='Loss of gemination in stop consonants')
 
@@ -797,11 +801,11 @@ def Latin2OccitanoRomance(word):
     #Fortition: Intervocalic /j/ -> /ʝ/
     word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
 
-    #Fortition: /ʝ, θ/ -> /ʤ, t/
+    #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
     word.multisub(
-        patterns=['ʝ', 'θ'], 
-        repls=['ʤ', 't'], 
-        description='Fortition: /ʝ, θ/ -> /ʤ, t/'
+        patterns=['ʝ', 'x', 'θ'], 
+        repls=['ʤ', 'k', 't'], 
+        description='Fortition: /ʝ, x, θ/ -> /ʤ, k, t/'
     )
 
     #Shortening of vowels which has been lengthened in stressed open syllables
@@ -1141,7 +1145,7 @@ def Latin2OldFrench(word):
         repls=['j', 'j'],
         description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
     )
-    word.sub('ɣ', '', description='Loss of velar fricative /ɣ/ elsewhere')
+    word.sub('[ɣx]', '', description='Loss of velar fricative /ɣ/ elsewhere')
 
     #Word final /rm, rn/ -> /r/
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')

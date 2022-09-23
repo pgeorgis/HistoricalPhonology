@@ -238,21 +238,6 @@ def Latin2GalloRomance(word):
     #Lengthening of vowels in stressed, open syllables
     word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', g_open=False, description='Lengthening of vowels in stressed, open syllables')
 
-    #Loss of final unstressed vowels except /a/
-    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
-    
-    #Resolve resulting word-final clusters (except double consonants) by inserting /e/
-    def ResolveFinalClusters(form):
-        #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒjʲ])$', 'e', form)
-        form = re.sub('(?<=[ʧʤ])$', 'e', form)
-
-        #Excepted: two of the same consonant
-        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
-
-        return form
-    word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
- 
     #Labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Labials are palatalized adjacent to pre-vocalic /j/')
 
@@ -270,6 +255,21 @@ def Latin2GalloRomance(word):
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
+    #Loss of final unstressed vowels except /a/
+    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+    
+    #Resolve resulting word-final clusters (except double consonants) by inserting /e/
+    def ResolveFinalClusters(form):
+        #Add schwa between two word-final consonants
+        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒjʲ])$', 'e', form)
+        form = re.sub('(?<=[ʧʤ])$', 'e', form)
+
+        #Excepted: two of the same consonant
+        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
+
+        return form
+    word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
+ 
     #Syllable-final /k/ -> /x/
     #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
     word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')

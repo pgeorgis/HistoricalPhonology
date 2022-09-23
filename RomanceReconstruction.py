@@ -907,6 +907,9 @@ def Latin2Catalan(word):
     #/aw/ -> /ɔ/
     word.sub('aw', 'ɔ')
 
+    #/β/ -> /w/ before /l/
+    word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
+
     #/ʦ/ -> /w/ in syllable coda
     word.sub_syl('ʦ$', 'w', syl_type='CLOSED', description='/ʦ/ -> /w/ in syllable coda')
 
@@ -934,6 +937,9 @@ def Latin2Occitan(word):
 
     #/kw, ɡw/ -> /k, ɡ/
     word.sub('(?<=[kɡ])w', '', description='')
+
+    #/β/ -> /w/ before /l/
+    word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
 
     #Lenition of /ð/ -> /j/ in syllable coda
     word.sub_syl('ð$', 'j', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ in syllable coda')

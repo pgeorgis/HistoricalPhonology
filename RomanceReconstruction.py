@@ -1145,7 +1145,7 @@ def Latin2OldFrench(word):
         repls=['j', 'j'],
         description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
     )
-    word.sub('[ɣx]', '', description='Loss of velar fricative /ɣ/ elsewhere')
+    word.sub('[ɣx]', '', description='Loss of velar fricatives /ɣ, x/')
 
     #Word final /rm, rn/ -> /r/
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')

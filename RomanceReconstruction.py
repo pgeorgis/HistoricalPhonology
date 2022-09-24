@@ -1712,11 +1712,11 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #/v/ -> /b/
     word.sub('v', 'b', description='Betacism: /v/ merged with /b/')
 
-    #/kʷ/ -> /b/
+    #/kʷ, ɡʷ/ -> /b/
     word.multisub(
-        patterns=['(?<=[aeiou])kʷ', '^kʷ', 'ŋkʷ'], 
+        patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'], 
         repls=['bb', 'b', 'mb'], 
-        description='Labialized /kʷ/ -> /b(b)/'
+        description='Labialized /kʷ, ɡʷ/ -> /b(b)/'
     )
 
     #Single stops undergo lenition intervocalically

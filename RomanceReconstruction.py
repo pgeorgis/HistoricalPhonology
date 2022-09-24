@@ -1708,8 +1708,9 @@ def Latin2Sardinian(word):
     #/kʷ/ -> /b/
     word.sub('kʷ', 'b', description='')
 
-    #/ʎ/ -> /ɭɭ/
-    word.sub('ʎ', 'ɭɭ', description='')
+    #/ll/ -> /ɭɭ/ -> /ɖɖ/
+    word.sub('ll', 'ɭɭ', description='')
+    word.sub('ɭɭ', 'ɖɖ', description='')
 
     #Simplification of consonant clusters
     word.sub('ɡn', 'nn', description='')

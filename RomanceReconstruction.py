@@ -268,7 +268,7 @@ def Latin2GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒjʲ])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
 
         #Excepted: two of the same consonant
@@ -854,7 +854,7 @@ def Latin2OccitanoRomance(word):
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
 
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
-    word.sub_syl('ðr', 'jr', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
+    word.sub_syl('ðr', 'jr', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')

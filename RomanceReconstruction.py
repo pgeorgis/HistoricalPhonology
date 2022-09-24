@@ -1719,15 +1719,20 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Labialized /kʷ, ɡʷ/ -> /b(b)/'
     )
 
+    #/kj, ɡj/ -> / /ʦ, ʣ/
+    word.multisub(
+        patterns=['kj', 'ɡj'],
+        repls=['ʦ', 'ʣ'],
+        description='Palatalization: /kj, ɡj/ -> / /ʦ, ʣ/'
+    )
+
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/
     word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
 
-    #
-    word.multisub(
-        patterns=['(?<=^[pfk])[lʎ]', '(?<=[pfk])[lʎ]'],
-        repls=['r', 'j'],
-        description='/pL, fL, kL/ -> /Cr/ word initially, /Cj/ word medially'
-    ) 
+    #Cʎ -> Cr
+    #Cl -> Cj
+    word.sub('(?<=[pfkɡ])ʎ', 'r', description='Cʎ -> Cr')
+    word.sub('(?<=[pfkɡ])l', 'j', description='Cl -> Cj')
 
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
@@ -1757,7 +1762,7 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([kɡβɣl])([tsj])', r'([kɡ])([mn])', 'rn'],
+        patterns=[r'([kβɣl])([tsj])', r'([kɡ])([mn])', 'rn'],
         repls=[r'\2', r'\2\2', 'rr'],
         description='Simplification of consonant clusters'
     )

@@ -1714,8 +1714,8 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #/kʷ/ -> /b/
     word.multisub(
-        patterns=['(?<!^)kʷ', '^kʷ'], 
-        repls=['bb', 'b'], 
+        patterns=['(?<=[aeiou])kʷ', '^kʷ', 'ŋkʷ'], 
+        repls=['bb', 'b', 'mb'], 
         description='Labialized /kʷ/ -> /b(b)/'
     )
 

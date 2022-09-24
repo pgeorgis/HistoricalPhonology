@@ -1709,13 +1709,6 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #/kʷ/ -> /b/
     word.sub('kʷ', 'bb', description='Labialized /kʷ/ -> /bb/')
 
-    #Simplification of consonant clusters
-    word.multisub(
-        patterns=[r'([kɡ])([ts])', r'([kɡ])([mn])'], 
-        repls=[r'\2', r'\2\2'], 
-        description='Simplification of consonant clusters'
-    )
-
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
     #Nuorese: only voiced stops
@@ -1735,6 +1728,13 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
             '(?<=[aeiou])ɡ(?=[ˈaeiou])'], 
         repls=['β', 'ð', 'ɣ'],
         description='Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/'
+    )
+
+    #Simplification of consonant clusters
+    word.multisub(
+        patterns=[r'([kɡ])([ts])', r'([kɡ])([mn])'], 
+        repls=[r'\2', r'\2\2'], 
+        description='Simplification of consonant clusters'
     )
 
     #De-gemination of consonants except /n, l, r/

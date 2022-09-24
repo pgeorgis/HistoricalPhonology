@@ -1757,11 +1757,16 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     word.sub('(?<=[pfk])ʎ', 'r', description='Rhotacism: /ʎ/ -> /r/')
 
     #De-gemination of consonants except /n, l, r/
+    #De-gemination of voiceless stops
+    word.sub(r'([ptk])\1', r'\1', description='De-gemination of voiceless stops')
     #word.sub(r'([^nlr])\1', r'\1', description='De-gemination of consonants except /n, l, r/')
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
+
+    #Epenthesis of extra short vowel after word-final consonant
+    word.sub('(?<=[^aeiou])$', 'ŏ', description='Epenthesis of extra short vowel after word-final consonant')
 
     return word
 

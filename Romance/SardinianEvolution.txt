@@ -1,4 +1,4 @@
-SARDINIAN: 84.6% [55/65] (average 4.2 changes)
+SARDINIAN: 87.7% [57/65] (average 4.2 changes)
 
 "GOAT": /kˈapra/ <capra>
 	>SARDINIAN: */kˈapra/ - /krˈaβa/ <craba>
@@ -51,13 +51,6 @@ STAGE 2: SARDINIAN
 ɡlˈakje > ɡlˈaje	Simplification of consonant clusters
 ɡlˈaje		Final form
 
-"DROP": /ɡˈʊtta/ <gutta>
-	>SARDINIAN: */ɡˈutta/ - /ɡˈuta/ <guta>
-ɡˈʊtta		Etymon
-STAGE 1: SARDINIAN
-ɡˈʊtta > ɡˈutta	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
-ɡˈutta		Final form
-
 "READ": /ɫɛɡˈeːrɛ/ <legēre>
 	>SARDINIAN: */leɣˈere/ - /lˈeɣere/ <leghere>
 ɫɛɡˈeːrɛ		Etymon
@@ -68,16 +61,6 @@ STAGE 2: SARDINIAN
 lɛɡˈerɛ > leɡˈere	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
 leɡˈere > leɣˈere	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
 leɣˈere		Final form
-
-"LETTER": /lʲˈɪttɛrã/ <litteram>
-	>SARDINIAN: */lˈittera/ - /lˈitera/ <lítera>
-lʲˈɪttɛrã		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lʲˈɪttɛrã > lˈɪttɛrã	Neutralization of /ɫ, lʲ/ -> /l/
-lˈɪttɛrã > lˈɪttɛra	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-lˈɪttɛra > lˈittera	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
-lˈittera		Final form
 
 "KING": /rˈeːɡɛ̃/ <rēgem>
 	>SARDINIAN: */rˈeɣe/ - /rˈe/ <re>
@@ -350,6 +333,14 @@ STAGE 2: SARDINIAN
 fˈumʊ > fˈumu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
 fˈumu		Final form
 
+"DROP": /ɡˈʊtta/ <gutta>
+	>SARDINIAN: /ɡˈuta/ <guta> (2 changes)
+ɡˈʊtta		Etymon
+STAGE 1: SARDINIAN
+ɡˈʊtta > ɡˈutta	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
+ɡˈutta > ɡˈuta	De-gemination of voiceless stops
+ɡˈuta		Final form
+
 "GRASS": /hˈɛrba/ <herba>
 	>SARDINIAN: /ˈerba/ <erba> (2 changes)
 hˈɛrba		Etymon
@@ -408,6 +399,17 @@ STAGE 1: SARDINIAN
 lˈɪŋɡʷa > lˈiŋɡʷa	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
 lˈiŋɡʷa > lˈimba	Labialized /kʷ, ɡʷ/ -> /b(b)/
 lˈimba		Final form
+
+"LETTER": /lʲˈɪttɛrã/ <litteram>
+	>SARDINIAN: /lˈitera/ <lítera> (5 changes)
+lʲˈɪttɛrã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lʲˈɪttɛrã > lˈɪttɛrã	Neutralization of /ɫ, lʲ/ -> /l/
+lˈɪttɛrã > lˈɪttɛra	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+lˈɪttɛra > lˈittera	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
+lˈittera > lˈitera	De-gemination of voiceless stops
+lˈitera		Final form
 
 "PLACE": /ɫˈɔkʊ̃/ <locum>
 	>SARDINIAN: /lˈoɣu/ <logu> (6 changes)
@@ -576,14 +578,16 @@ pʎˈoja > prˈoja	Rhotacism: /ʎ/ -> /r/
 prˈoja		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
-	>SARDINIAN: /bˈattor/ <battor> (3 changes)
+	>SARDINIAN: /bˈatorŏ/ <bator> (5 changes)
 kʷˈattuɔr		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈattuɔr > kʷˈattɔr	/uɔ/ -> /ɔ/
 STAGE 2: SARDINIAN
 kʷˈattɔr > kʷˈattor	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/
 kʷˈattor > bˈattor	Labialized /kʷ, ɡʷ/ -> /b(b)/
-bˈattor		Final form
+bˈattor > bˈator	De-gemination of voiceless stops
+bˈator > bˈatorŏ	Epenthesis of extra short vowel after word-final consonant
+bˈatorŏ		Final form
 
 "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
 	>SARDINIAN: /kˈimbe/ <chimbe> (4 changes)
@@ -623,7 +627,7 @@ STAGE 2: SARDINIAN
 ˈursu		Final form
 
 "COW": /wˈakkã/ <vaccam>
-	>SARDINIAN: /bˈakka/ <bacca> (4 changes)
+	>SARDINIAN: /bˈaka/ <baca> (5 changes)
 wˈakkã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈakkã > βˈakkã	/w/ -> /β/
@@ -631,7 +635,8 @@ wˈakkã > βˈakkã	/w/ -> /β/
 vˈakkã > vˈakka	Loss of vowel nasalization
 STAGE 2: SARDINIAN
 vˈakka > bˈakka	Betacism: /v/ merged with /b/
-bˈakka		Final form
+bˈakka > bˈaka	De-gemination of voiceless stops
+bˈaka		Final form
 
 "WIND": /wˈɛntʊ̃/ <ventum>
 	>SARDINIAN: /bˈentu/ <bentu> (6 changes)

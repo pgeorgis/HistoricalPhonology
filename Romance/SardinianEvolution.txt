@@ -1,4 +1,4 @@
-SARDINIAN: 91.7% [99/108] (average 4.5 changes)
+SARDINIAN: 92.6% [100/108] (average 4.5 changes)
 
 "HEART": /kˈɔrɛ̃/ <corem>
 	>SARDINIAN: */kˈore/ - /kˈoro/ <coro>
@@ -19,7 +19,7 @@ kˈɔsta > kˈosta	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 kˈosta		Final form
 
 "GUMS": /ɡɪŋɡˈiːwã/ <gingīvam>
-	>SARDINIAN: */ɡiŋɡˈiβa/ - /ɡˈinɡja/ <ghinghia>
+	>SARDINIAN: */ɡiŋɡˈia/ - /ɡˈinɡja/ <ghinghia>
 ɡɪŋɡˈiːwã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɪŋɡˈiːwã > ɡɪŋɡˈiːβã	/w/ -> /β/
@@ -30,7 +30,8 @@ STAGE 2: SARDINIAN
 ɡɪŋɡˈiva > ɡiŋɡˈiva	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 ɡiŋɡˈiva > ɡiŋɡˈiba	Betacism: /v/ merged with /b/
 ɡiŋɡˈiba > ɡiŋɡˈiβa	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
-ɡiŋɡˈiβa		Final form
+ɡiŋɡˈiβa > ɡiŋɡˈia	/β/ deletes intervocalically between /i/ and /e/ or /a/
+ɡiŋɡˈia		Final form
 
 "ICE": /ɡɫˈakiɛ̃/ <glaciem>
 	>SARDINIAN: */ɡjˈaʦe/ - /ɡjˈaʦu/ <ghiatzu>
@@ -55,19 +56,6 @@ STAGE 2: SARDINIAN
 lɛɡˈerɛ > leɡˈere	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 leɡˈere > leɣˈere	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
 leɣˈere		Final form
-
-"SNOW": /nˈɪwɛ̃/ <nivem>
-	>SARDINIAN: */nˈiβe/ - /nˈie/ <nie>
-nˈɪwɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈɪwɛ̃ > nˈɪβɛ̃	/w/ -> /β/
-nˈɪβɛ̃ > nˈɪvɛ̃	/β/ -> /v/
-nˈɪvɛ̃ > nˈɪvɛ	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-nˈɪvɛ > nˈive	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
-nˈive > nˈibe	Betacism: /v/ merged with /b/
-nˈibe > nˈiβe	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
-nˈiβe		Final form
 
 "KING": /rˈeːɡɛ̃/ <rēgem>
 	>SARDINIAN: */rˈeɣe/ - /rˈe/ <re>
@@ -796,6 +784,20 @@ nˈɪɡrʊ̃ > nˈɪɡrʊ	Loss of vowel nasalization
 STAGE 2: SARDINIAN
 nˈɪɡrʊ > nˈiɡru	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 nˈiɡru		Final form
+
+"SNOW": /nˈɪwɛ̃/ <nivem>
+	>SARDINIAN: /nˈie/ <nie> (8 changes)
+nˈɪwɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈɪwɛ̃ > nˈɪβɛ̃	/w/ -> /β/
+nˈɪβɛ̃ > nˈɪvɛ̃	/β/ -> /v/
+nˈɪvɛ̃ > nˈɪvɛ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+nˈɪvɛ > nˈive	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
+nˈive > nˈibe	Betacism: /v/ merged with /b/
+nˈibe > nˈiβe	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
+nˈiβe > nˈie	/β/ deletes intervocalically between /i/ and /e/ or /a/
+nˈie		Final form
 
 "NIGHT": /nˈɔktɛ̃/ <noctem>
 	>SARDINIAN: /nˈote/ <note> (5 changes)

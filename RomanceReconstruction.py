@@ -1768,7 +1768,12 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #/iɣi/ -> /iji/ -> /i/
     word.sub(r'([i])ɣ(ˈ?)\1', r'\2\1', description='/iɣi/ -> /iji/ -> /i/')
 
-    word.sub('(?<=[pfk])l', 'j') 
+    #/iβe, iβa/ -> /ie, ia/
+    word.multisub(
+        patterns=[r'iβ([ea])', r'(?<!ˈ)i([ea])'],
+        repls=[r'i\1', r'j\1'],
+        description='/β/ deletes intervocalically between /i/ and /e/ or /a/'
+    )
 
     #Simplification of consonant clusters
     word.multisub(

@@ -1719,6 +1719,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Labialized /kʷ, ɡʷ/ -> /b(b)/'
     )
 
+    #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/
+    word.sub(r'([^aeiou])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
+
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
     #Nuorese: only voiced stops
@@ -1745,8 +1748,8 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([kɡlβ])([tsj])', r'([kɡ])([mn])', 'rn'], 
-        repls=[r'\2', r'\2\2', 'rr'], 
+        patterns=[r'([kɡlβ])([tsj])', r'([kɡ])([mn])', 'rn'],
+        repls=[r'\2', r'\2\2', 'rr'],
         description='Simplification of consonant clusters'
     )
 
@@ -1756,10 +1759,8 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #Rhotacism: /ʎ/ -> /r/
     word.sub('(?<=[pfk])ʎ', 'r', description='Rhotacism: /ʎ/ -> /r/')
 
-    #De-gemination of consonants except /n, l, r/
     #De-gemination of voiceless stops
     word.sub(r'([ptk])\1', r'\1', description='De-gemination of voiceless stops')
-    #word.sub(r'([^nlr])\1', r'\1', description='De-gemination of consonants except /n, l, r/')
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')

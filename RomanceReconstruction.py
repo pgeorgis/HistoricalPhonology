@@ -1799,6 +1799,13 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #Epenthesis of extra short vowel after word-final consonant
     word.sub(r'([aeiou])([^aeiou])$', r'\1\2\1̆', description='Epenthesis of extra short vowel after word-final consonant')
 
+    #Final vowel shortens in /V_i r V_i/ sequences, stress shifts backward
+    word.multisub(
+        patterns=[r'([aeiou])([^aeiou]*)ˈere'],
+        repls=[r'ˈ\1\2erĕ'],
+        description='Final vowel shortens in /ere/ sequences, stress shifts backward'
+    )
+
     #/s/ -> /z/ intervocalically
     word.sub('(?<=[aeiou])s(?=[ˈaeiou])', 'z', description='/s/ -> /z/ intervocalically')
 

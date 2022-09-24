@@ -1692,33 +1692,57 @@ def Latin2Romanian(word):
 
     return word
 
-def Latin2Sardinian(word):
+def Latin2Sardinian(word, dialect='LOGUDORESE'):
     word = Latin2Romance(word)
     word.set_stage('Sardinian')
 
     #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
-    word.sub('ɛ', 'e', description='')
-    word.sub('ɪ', 'i', description='')
-    word.sub('ɔ', 'o', description='')
-    word.sub('ʊ', 'u', description='')
+    word.multisub(
+        patterns=['ɛ', 'ɪ', 'ɔ', 'ʊ'],
+        repls=['e', 'i', 'o', 'u'],
+        description='Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/'
+    )
 
     #/v/ -> /b/
-    word.sub('v', 'b', description='')
+    word.sub('v', 'b', description='Betacism: /v/ merged with /b/')
 
     #/kʷ/ -> /b/
-    word.sub('kʷ', 'b', description='')
-
-    #/ll/ -> /ɭɭ/ -> /ɖɖ/
-    word.sub('ll', 'ɭɭ', description='')
-    word.sub('ɭɭ', 'ɖɖ', description='')
+    word.sub('kʷ', 'bb', description='Labialized /kʷ/ -> /bb/')
 
     #Simplification of consonant clusters
-    word.sub('ɡn', 'nn', description='')
-    word.sub('kt', 'tt', description='')
-    word.sub('kt', 'tt', description='')
+    word.multisub(
+        patterns=[r'([kɡ])([ts])', r'([kɡ])([mn])'], 
+        repls=[r'\2', r'\2\2'], 
+        description='Simplification of consonant clusters'
+    )
 
-    #De-gemination of consonants except /n/ and /ɭ/
-    word.sub('tt', 't', description='')
+    #Single stops undergo lenition intervocalically
+    #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
+    #Nuorese: only voiced stops
+    if dialect != 'NUORESE':
+        word.multisub(
+            patterns=[
+                '(?<=[aeiou])p(?=[ˈaeiou])', 
+                '(?<=[aeiou])t(?=[ˈaeiou])', 
+                '(?<=[aeiou])k(?=[ˈaeiou])'], 
+            repls=['b', 'd', 'ɡ'],
+            description='Intervocalic lenition of voiceless stops /p, t, k/ -> /b, d, ɡ/'
+        )
+    word.multisub(
+        patterns=[
+            '(?<=[aeiou])b(?=[ˈaeiou])', 
+            '(?<=[aeiou])d(?=[ˈaeiou])', 
+            '(?<=[aeiou])ɡ(?=[ˈaeiou])'], 
+        repls=['β', 'ð', 'ɣ'],
+        description='Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/'
+    )
+
+    #De-gemination of consonants except /n, l, r/
+    #word.sub(r'([^nlr])\1', r'\1', description='De-gemination of consonants except /n, l, r/')
+
+    #/ll/ -> /ɭɭ/ -> /ɖɖ/
+    word.sub('ll', 'ɭɭ')
+    word.sub('ɭɭ', 'ɖɖ')
 
     return word
 

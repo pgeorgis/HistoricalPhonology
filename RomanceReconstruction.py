@@ -1726,6 +1726,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Palatal assibilation: /kj, ɡj, dʲ/ -> / /ʦ, ʣ, z/'
     )
 
+    #/ss/ -> /ʃʃ/
+    word.sub('ss', 'ʃʃ')
+
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/
     word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
 

@@ -1704,9 +1704,16 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
     word.multisub(
-        patterns=['ɛ', 'ɪ', 'ɔ', 'ʊ', 'au̯'],
-        repls=['e', 'i', 'o', 'u', 'a'],
-        description='Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ, au̯/ -> /e, i, o, u, a/'
+        patterns=['ɛ', 'ɪ', 'ɔ', 'ʊ'],
+        repls=['e', 'i', 'o', 'u'],
+        description='Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/'
+    )
+
+    #/au̯/ -> /o/ before /r/, -> /a/ elsewhere
+    word.multisub(
+        patterns=['au̯r', 'au̯'],
+        repls=['or', 'a'],
+        description='/au̯/ -> /o/ before /r/, -> /a/ elsewhere'
     )
 
     #/v/ -> /b/

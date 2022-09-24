@@ -55,9 +55,6 @@ def Latin2Romance(word):
     #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
     word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
 
-    #Final /-er/ > /-re/, /-or/ > /-ro/
-    word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
-
     #/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
     word.sub('(?<=[pkf])l', 'ʎ', description='/pl, kl, fl/ -> /pʎ, kʎ, fʎ/')
     #/tl/ -> /kl/ -> /ʎ/ word medially
@@ -80,8 +77,18 @@ def Latin2Romance(word):
     
     return word
 
-def Latin2ItaloWesternRomance(word):
+
+def Latin2ContinentalRomance(word):
     word = Latin2Romance(word)
+    word.set_stage('Continental Romance')
+
+    #Final /-er/ > /-re/, /-or/ > /-ro/
+    word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
+
+    return word 
+
+def Latin2ItaloWesternRomance(word):
+    word = Latin2ContinentalRomance(word)
     word.set_stage('Italo-Western Romance')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
@@ -115,7 +122,6 @@ def Latin2ItaloWesternRomance(word):
     word.sub_syl('au̯', 'a', syl_type='CLOSED', description='/au̯/ reduces to /a/ in closed syllables')
 
     return word
-
 
 def Latin2WesternRomance(word):
     word = Latin2ItaloWesternRomance(word)
@@ -1636,7 +1642,7 @@ def Latin2Italian(word):
     return word
 
 def Latin2EasternRomance(word):
-    word = Latin2Romance(word)
+    word = Latin2ContinentalRomance(word)
     word.set_stage('Eastern Romance')
 
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
@@ -1707,7 +1713,11 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     word.sub('v', 'b', description='Betacism: /v/ merged with /b/')
 
     #/kʷ/ -> /b/
-    word.sub('kʷ', 'bb', description='Labialized /kʷ/ -> /bb/')
+    word.multisub(
+        patterns=['(?<!^)kʷ', '^kʷ'], 
+        repls=['bb', 'b'], 
+        description='Labialized /kʷ/ -> /b(b)/'
+    )
 
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition

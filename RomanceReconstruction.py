@@ -1740,6 +1740,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/'
     )
 
+    #/iɣi/ -> /iji/ -> /i/
+    word.sub(r'([i])ɣ(ˈ?)\1', r'\2\1', description='/iɣi/ -> /iji/ -> /i/')
+
     #Simplification of consonant clusters
     word.multisub(
         patterns=[r'([kɡlβ])([tsj])', r'([kɡ])([mn])', 'rn'], 

@@ -1772,8 +1772,8 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([kβɣl])([tsj])', r'([kɡ])([mn])', 'rn'],
-        repls=[r'\2', r'\2\2', 'rr'],
+        patterns=[r'([kl])([ts])', '[βɣ]j', r'([kɡ])([mn])', 'rn'],
+        repls=[r'\2\2', 'j', r'\2\2', 'rr'],
         description='Simplification of consonant clusters'
     )
 
@@ -1783,19 +1783,22 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     #/uj/ -> /oj/ (?)
     word.sub('uj', 'oj')
 
-    #De-gemination of voiceless stops
-    word.sub(r'([ptk])\1', r'\1', description='De-gemination of voiceless stops')
-
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
-    #/ʎ, tʲ/ -> /ʣ, /
+    #/ʎ, tʲ/ -> /ʣ, ʦ/
     word.sub('ʎ', 'ʣ')
     word.sub('tʲ', 'ʦ')
 
     #Epenthesis of extra short vowel after word-final consonant
-    word.sub('(?<=[^aeiou])$', 'ŏ', description='Epenthesis of extra short vowel after word-final consonant')
+    word.sub(r'([aeiou])([^aeiou])$', r'\1\2\1̆', description='Epenthesis of extra short vowel after word-final consonant')
+
+    #/s/ -> /z/ intervocalically
+    word.sub('(?<=[aeiou])s(?=[ˈaeiou])', 'z', description='/s/ -> /z/ intervocalically')
+
+    #De-gemination of voiceless consonants
+    word.sub(r'([ptks])\1', r'\1', description='De-gemination of voiceless consonants')
 
     return word
 

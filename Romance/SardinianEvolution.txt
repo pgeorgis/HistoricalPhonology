@@ -1,4 +1,4 @@
-SARDINIAN: 95.4% [103/108] (average 4.6 changes)
+SARDINIAN: 96.3% [104/108] (average 4.6 changes)
 
 "HEART": /kˈɔrɛ̃/ <corem>
 	>SARDINIAN: */kˈore/ - /kˈoro/ <coro>
@@ -41,19 +41,6 @@ STAGE 2: SARDINIAN
 rˈeɡɛ > rˈeɡe	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 rˈeɡe > rˈeɣe	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
 rˈeɣe		Final form
-
-"GREEN": /wˈɪrɪdɛ̃/ <viridem>
-	>SARDINIAN: */bˈiriðe/ - /bˈirde/ <birde>
-wˈɪrɪdɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɪrɪdɛ̃ > βˈɪrɪdɛ̃	/w/ -> /β/
-βˈɪrɪdɛ̃ > vˈɪrɪdɛ̃	/β/ -> /v/
-vˈɪrɪdɛ̃ > vˈɪrɪdɛ	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-vˈɪrɪdɛ > vˈiride	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
-vˈiride > bˈiride	Betacism: /v/ merged with /b/
-bˈiride > bˈiriðe	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
-bˈiriðe		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>SARDINIAN: /ɡˈatu/ <gatu> (3 changes)
@@ -1135,9 +1122,9 @@ wɪdˈeːrɛ > βɪdˈeːrɛ	/w/ -> /β/
 βɪdˈerɛ > vɪdˈerɛ	/β/ -> /v/
 STAGE 2: SARDINIAN
 vɪdˈerɛ > vidˈere	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
-vidˈere > bidˈere	Betacism: /v/ merged with /b/
-bidˈere > biðˈere	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
-biðˈere > bˈiðerĕ	Final vowel shortens in /ere/ sequences, stress shifts backward
+vidˈere > vˈiderĕ	Final vowel shortens or is deleted in /V_i r V_i/ sequences, stress shifts backward
+vˈiderĕ > bˈiderĕ	Betacism: /v/ merged with /b/
+bˈiderĕ > bˈiðerĕ	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
 bˈiðerĕ		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
@@ -1180,6 +1167,19 @@ STAGE 2: SARDINIAN
 vˈinʊ > vˈinu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 vˈinu > bˈinu	Betacism: /v/ merged with /b/
 bˈinu		Final form
+
+"GREEN": /wˈɪrɪdɛ̃/ <viridem>
+	>SARDINIAN: /bˈirde/ <birde> (7 changes)
+wˈɪrɪdɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɪrɪdɛ̃ > βˈɪrɪdɛ̃	/w/ -> /β/
+βˈɪrɪdɛ̃ > vˈɪrɪdɛ̃	/β/ -> /v/
+vˈɪrɪdɛ̃ > vˈɪrɪdɛ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+vˈɪrɪdɛ > vˈiride	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
+vˈiride > vˈirde	Final vowel shortens or is deleted in /V_i r V_i/ sequences, stress shifts backward
+vˈirde > bˈirde	Betacism: /v/ merged with /b/
+bˈirde		Final form
 
 "LIFE": /wˈiːtã/ <vītam>
 	>SARDINIAN: /bˈiða/ <bida> (7 changes)

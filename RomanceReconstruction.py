@@ -164,7 +164,7 @@ def Latin2WesternRomance(word):
         repls=[r'\1\3', r'\1\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]']
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]', r'[kɡ]r[mn]']
     )
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
@@ -314,6 +314,13 @@ def Latin2GalloRomance(word):
 def Latin2IberianRomance(word):
     word = Latin2WesternRomance(word)
     word.set_stage('Ibero-Romance')
+
+    #Intertonic /e, o/ raise to /i, u/
+    word.multisub(
+        patterns=[r'([aeɛioɔu].*[^ˈ])e([^̯].*[aeɛioɔu])', r'([aeɛioɔu].*[^ˈ])o([^̯].*[aeɛioɔu])'],
+        repls=[r'\1i\2', r'\1u\2'],
+        description='Intertonic /e, o/ raise to /i, u/'
+    )
 
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
@@ -609,16 +616,16 @@ def Latin2GalicianPortuguese(word):
 
     #/m, n/ -> /ŋ/ intervocalically and in syllable coda
     word.multisub(
-        patterns=['(?<=[aeɛioɔu])[mn](?=[aeɛioɔu])', '[mn]$', '[mn](?!ˈ?[aeɛioɔu])'],
+        patterns=['(?<=[aeɛioɔu])[n](?=[aeɛioɔu])', '[mn]$', '[mn](?!ˈ?[aeɛioɔu])'],
         repls=['ŋ', 'ŋ', 'ŋ'],
         description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
     )
 
-    #Nasalization of vowels before /ŋ/
+    #Nasalization of vowels before /ŋ, m/
     word.multisub(
-        patterns=['a(?=ŋ)', '[eɛ](?=ŋ)', 'i(?=ŋ)', '[oɔ](?=ŋ)', 'u(?=ŋ)'],
+        patterns=['a(?=[ŋm])', '[eɛ](?=[ŋm])', 'i(?=[ŋm])', '[oɔ](?=[ŋm])', 'u(?=[ŋm])'],
         repls=['ã', 'ẽ', 'ĩ', 'õ', 'ũ'],
-        description='Nasalization of vowels before /ŋ/'
+        description='Nasalization of vowels before /ŋ, m/'
     )
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
@@ -877,6 +884,13 @@ def Latin2Catalan(word):
     word = Latin2OccitanoRomance(word)
     word.set_stage('Catalan')
 
+    #Intertonic /e, o/ raise to /i, u/
+    word.multisub(
+        patterns=[r'([aeɛioɔu].*[^ˈ])e([^̯].*[aeɛioɔu])', r'([aeɛioɔu].*[^ˈ])o([^̯].*[aeɛioɔu])'],
+        repls=[r'\1i\2', r'\1u\2'],
+        description='Intertonic /e, o/ raise to /i, u/'
+    )
+
     #Betacism: /v/ -> /b/ --> /β/
     word.multisub(
         patterns=['v', '(?<=[aeɛioɔujwrl])b'],
@@ -1103,6 +1117,9 @@ def Latin2OldFrench(word):
         repls=['jn', 'l', 'l'], 
         description='/ɲ, ʎ/ de-palatalize to /jn, l/ word-finally or before another consonant'
     )
+
+    #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
+    word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
 
     #Vowel nasalization (all rules not yet here)
     word.multisub(

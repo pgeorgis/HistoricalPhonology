@@ -1,4 +1,4 @@
-CATALAN: 62.9% [110/175] (average 8.0 changes)
+CATALAN: 63.4% [111/175] (average 8.0 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -543,24 +543,6 @@ STAGE 4: OCCITANO-ROMANCE
 STAGE 5: CATALAN
 ʒˈun > ʒˈu	Deletion of certain word-final consonants
 ʒˈu		Final form
-
-"TEAR": /ɫˈakrɪma/ <lacrima>
-	>CATALAN: */ʎˈaɣɾmə/ - /ʎˈaɡɾimə/ <llàgrima>
-ɫˈakrɪma		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈakrɪma > lˈakrɪma	Neutralization of /ɫ, lʲ/ -> /l/
-STAGE 2: WESTERN ROMANCE
-lˈakrɪma > lˈakrema	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-lˈakrema > lˈaɡrema	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-lˈaɡrema > lˈaɡrma	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-lˈaɡrma > lˈaɣrma	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-STAGE 4: OCCITANO-ROMANCE
-lˈaɣrma > lˈaɣɾma	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: CATALAN
-lˈaɣɾma > ʎˈaɣɾma	/l/ -> /ʎ/
-ʎˈaɣɾma > ʎˈaɣɾmə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-ʎˈaɣɾmə		Final form
 
 "MILK": / ɫˈaktɛ̃/ <lactem>
 	>CATALAN: */ʎˈajt/ - /ʎˈet/ <llet>
@@ -1373,9 +1355,9 @@ STAGE 5: OCCITANO-ROMANCE
 eskoltˈaːr > eskoltˈar	Loss of Gallo-Romance vowel length
 eskoltˈar > eskoltˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 6: CATALAN
-eskoltˈar > eskoltˈa	Deletion of certain word-final consonants
-eskoltˈa > əskoltˈa	Chain vowel shift: /e/ -> /ə/
-əskoltˈa > əskultˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+eskoltˈar > eskultˈar	Intertonic /e, o/ raise to /i, u/
+eskultˈar > eskultˈa	Deletion of certain word-final consonants
+eskultˈa > əskultˈa	Chain vowel shift: /e/ -> /ə/
 əskultˈa		Final form
 
 "GOOSE": /ˈawɪka/ <avica>
@@ -2136,6 +2118,24 @@ STAGE 4: OCCITANO-ROMANCE
 ʤˈuːɲ > ʤˈuɲ	Loss of Gallo-Romance vowel length
 ʤˈuɲ > ʒˈuɲ	Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
 ʒˈuɲ		Final form
+
+"TEAR": /ɫˈakrɪma/ <lacrima>
+	>CATALAN: /ʎˈaɣɾimə/ <llàgrima> (8 changes)
+ɫˈakrɪma		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈakrɪma > lˈakrɪma	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+lˈakrɪma > lˈakrema	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈakrema > lˈaɡrema	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+lˈaɡrema > lˈaɣrema	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+STAGE 4: OCCITANO-ROMANCE
+lˈaɣrema > lˈaɣɾema	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+lˈaɣɾema > lˈaɣɾima	Intertonic /e, o/ raise to /i, u/
+lˈaɣɾima > ʎˈaɣɾima	/l/ -> /ʎ/
+ʎˈaɣɾima > ʎˈaɣɾimə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎˈaɣɾimə		Final form
 
 "LAKE": /lˈakʊ̃/ <lacum>
 	>CATALAN: /ʎˈak/ <llac> (10 changes)

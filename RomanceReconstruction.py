@@ -1723,19 +1723,22 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         )
     word.multisub(
         patterns=[
-            '(?<=[aeiou])b(?=[ˈaeiou])', 
-            '(?<=[aeiou])d(?=[ˈaeiou])', 
-            '(?<=[aeiou])ɡ(?=[ˈaeiou])'], 
+            '(?<=[aeiou])b(?=[ˈaeiouj])', 
+            '(?<=[aeiou])d(?=[ˈaeiouj])', 
+            '(?<=[aeiou])ɡ(?=[ˈaeiouj])'], 
         repls=['β', 'ð', 'ɣ'],
         description='Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/'
     )
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([kɡl])([ts])', r'([kɡ])([mn])', 'rn'], 
+        patterns=[r'([kɡlβ])([tsj])', r'([kɡ])([mn])', 'rn'], 
         repls=[r'\2', r'\2\2', 'rr'], 
         description='Simplification of consonant clusters'
     )
+
+    #/uj/ -> /oj/ (?)
+    word.sub('uj', 'oj')
 
     #Rhotacism: /ʎ/ -> /r/
     word.sub('(?<=[pfk])ʎ', 'r', description='Rhotacism: /ʎ/ -> /r/')

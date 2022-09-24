@@ -1719,11 +1719,11 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Labialized /kʷ, ɡʷ/ -> /b(b)/'
     )
 
-    #/kj, ɡj/ -> / /ʦ, ʣ/
+    #/kj, ɡj, dʲ/ -> / /ʦ, ʣ, z/
     word.multisub(
-        patterns=['kj', 'ɡj'],
-        repls=['ʦ', 'ʣ'],
-        description='Palatalization: /kj, ɡj/ -> / /ʦ, ʣ/'
+        patterns=['kj', 'ɡj', 'dʲ'],
+        repls=['ʦ', 'ʣ', 'z'],
+        description='Palatal assibilation: /kj, ɡj, dʲ/ -> / /ʦ, ʣ, z/'
     )
 
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/

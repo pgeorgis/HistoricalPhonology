@@ -1753,6 +1753,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Simplification of consonant clusters'
     )
 
+    #Word-initial epenthesis /sC/ -> /isC/
+    word.sub('^(?=s[ptkf])', 'i', description='Word-initial epenthesis /sC/ -> /isC/')
+
     #/uj/ -> /oj/ (?)
     word.sub('uj', 'oj')
 

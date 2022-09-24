@@ -1737,6 +1737,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
         description='Simplification of consonant clusters'
     )
 
+    #Rhotacism: /ʎ/ -> /r/
+    word.sub('(?<=[pfk])ʎ', 'r', description='Rhotacism: /ʎ/ -> /r/')
+
     #De-gemination of consonants except /n, l, r/
     #word.sub(r'([^nlr])\1', r'\1', description='De-gemination of consonants except /n, l, r/')
 

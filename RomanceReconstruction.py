@@ -1766,8 +1766,9 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
-    #/ʎ/ -> /ʣ/
+    #/ʎ, tʲ/ -> /ʣ, /
     word.sub('ʎ', 'ʣ')
+    word.sub('tʲ', 'ʦ')
 
     #Epenthesis of extra short vowel after word-final consonant
     word.sub('(?<=[^aeiou])$', 'ŏ', description='Epenthesis of extra short vowel after word-final consonant')

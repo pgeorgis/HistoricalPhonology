@@ -1732,7 +1732,7 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([kɡ])([ts])', r'([kɡ])([mn])'], 
+        patterns=[r'([kɡl])([ts])', r'([kɡ])([mn])'], 
         repls=[r'\2', r'\2\2'], 
         description='Simplification of consonant clusters'
     )

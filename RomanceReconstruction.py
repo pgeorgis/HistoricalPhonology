@@ -1720,7 +1720,7 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     )
 
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/
-    word.sub(r'([^aeiou])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
+    word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
 
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition

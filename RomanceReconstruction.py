@@ -24,14 +24,8 @@ def ProtoRomance(word):
     #Pre-vocalic /w/ -> /β/
     word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β')
 
-    #/oː, u/ lower to /ɔ/ before /β/
-    word.sub('(oː|u)(?=β)', 'ɔ', description='/oː, u/ lower to /ɔ/ before /β/')
-
     #/Vː/ -> /V/
     word.sub(r'([aeɛiou]̃?)ː', r'\1', description='Loss of vowel length distinctions')
-
-    #/β/ -> /v/
-    word.sub('β', 'v')
 
     #/h/ -> ø
     word.sub('h', '', description='/h/ -> ø')
@@ -81,6 +75,16 @@ def ProtoRomance(word):
 def ContinentalRomance(word):
     
     word.set_stage('Continental Romance')
+
+    #/o, u/ lower to /ɔ/ before /β/
+    word.multisub(
+        patterns=['[o](?=β)', '[eɪ](?=β)'], 
+        repls=['ɔ', 'ɛ'], 
+        description='/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/'
+    )
+
+    #/β/ -> /v/
+    word.sub('β', 'v')
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
     word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
@@ -1777,8 +1781,8 @@ def Sardinian(word, dialect='LOGUDORESE'):
         description='Final vowel shortens or is deleted in /V_i r V_i/ sequences, stress shifts backward'
     )
 
-    #/v/ -> /b/
-    word.sub('v', 'b', description='Betacism: /v/ merged with /b/')
+    #/β~v/ -> /b/
+    word.sub('[βv]', 'b', description='Betacism: /β~v/ merged with /b/')
 
     #/kʷ, ɡʷ/ -> /b/
     word.multisub(

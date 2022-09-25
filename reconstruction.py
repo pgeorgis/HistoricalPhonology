@@ -213,6 +213,69 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
                         test_data[(concept, etymonOrth, etymonPhon)][lang].extend(zip(orthForms, phonForms))
     return test_data
 
+class LangStage:
+    def __init__(self, name, transform, prevStage=None):
+        self.name = name
+        self.transform = transform
+        self.prevStage = prevStage
+        self.is_etymon = is_instance(prevStage, str)
+        self.prevStages = self.getPrevStages()
+        self.prevTransforms = [stage.transform for stage in self.prevStages]
+        #self.derivSeqs = {stage.name:stage.getPrevStages() for stage in self.prevStages}
+        self.startSeqs = self.getStartSeqs()
+    
+    def getPrevStages(self):
+        """Returns an ordered list of tuples (name, stage) of previous stages from oldest to most recent"""
+        prev = []
+        stage = self
+        while stage.prevStage != None:
+            prev.insert(0, (stage.prevStage.name, stage.prevStage))
+            stage = stage.prevStage
+
+        return prev
+    
+    def getStartSeqs(self):
+        startSeqs = defaultdict(lambda:[])
+        for i in range(len(self.prevStages)):
+            name_i, startStage_i = self.prevStages[i]
+
+            for j in range(i, len(self.prevStages)):
+                name_j, startStage_j = self.prevStages[j]
+                startSeqs[name_i].append(startStage_j.transform)
+
+            # if len(self.prevStages) == 1:
+            #     startSeqs[startStage.name].append(self.prevStages[i].transform)
+
+        return startSeqs
+
+
+    def deriveInput(self, inputForm, start=None):
+        """Initializes Word object and applies preceding stages to a input form from earlier stages 
+        in order to sync input to proper starting form for current stage"""
+
+        if start not in self.startSeqs:
+            startStageStr = '", "'.join(list(self.startSeqs.keys()))
+            print(self.name, self.prevStages[0].name, self.prevTransforms)
+            raise AssertionError(f'start stage "{start}" is invalid for stage "{self.name}". Must be one of: "{startStageStr}"')
+
+        toApply = self.startSeqs[start]
+        form = inputForm
+        if type(form) == str:
+            form = Word(form)
+        for transform in toApply:
+            form = transform(form)
+
+        return form
+    
+    def apply(self, inputForm, start=None, **kwargs):
+        if self.prevStage != None:
+            if start == None:
+                start = self.prevStage.name
+            form = self.deriveInput(inputForm, start)
+        else:
+            form = Word(inputForm)
+        return self.transform(form, **kwargs)
+
 
 def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False, log=None):
     for lang in langs:

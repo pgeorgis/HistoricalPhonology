@@ -1,12 +1,11 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, LangStage, load_reconstruction_file, test_forms
+from reconstruction import Word, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, degeminate, sylTypes, openSyl, closedSyl
 
 #%%
-def deriveProtoRomance(word):
-    """Applies sound changes that occurred in all Romance varieties (input: (Vulgar) Latin)"""
-
+def Latin2Romance(word):
+    word = Word(word)
     word.set_stage('Vulgar Latin/Proto-Romance')
     
     #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
@@ -79,9 +78,8 @@ def deriveProtoRomance(word):
     return word
 
 
-def deriveContinentalRomance(word):
-    """Applies sound changes that occurred in all Continental Romance varieties (input: Vulgar Latin)"""
-
+def Latin2ContinentalRomance(word):
+    word = Latin2Romance(word)
     word.set_stage('Continental Romance')
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
@@ -89,9 +87,8 @@ def deriveContinentalRomance(word):
 
     return word 
 
-def deriveItaloWesternRomance(word):
-    """Applies sound changes that occurred in all Italo-Western Romance varieties (input: Continental Romance)"""
-
+def Latin2ItaloWesternRomance(word):
+    word = Latin2ContinentalRomance(word)
     word.set_stage('Italo-Western Romance')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
@@ -126,9 +123,8 @@ def deriveItaloWesternRomance(word):
 
     return word
 
-def deriveWesternRomance(word):
-    """Applies sound changes that occurred in all Western Romance varieties (input: Italo-Western Romance)"""
-
+def Latin2WesternRomance(word):
+    word = Latin2ItaloWesternRomance(word)
     word.set_stage('Western Romance')
 
     #/ɪ, ʊ/ -> /e, o/
@@ -207,9 +203,8 @@ def deriveWesternRomance(word):
     return word
 
 
-def deriveGalloRomance(word):
-    """Applies sound changes that occurred in all Gallo-Romance varieties (input: Western Romance)"""
-
+def Latin2GalloRomance(word):
+    word = Latin2WesternRomance(word)
     word.set_stage('Gallo-Romance')
     
     #Word-medial /kʎ, pʎ/ -> /ʎ/
@@ -316,9 +311,8 @@ def deriveGalloRomance(word):
 
     return word
 
-def deriveIberianRomance(word):
-    """Applies sound changes that occurred in all Iberian Romance varieties (input: Western Romance)"""
-    
+def Latin2IberianRomance(word):
+    word = Latin2WesternRomance(word)
     word.set_stage('Ibero-Romance')
 
     #Intertonic /e, o/ raise to /i, u/
@@ -429,8 +423,8 @@ def deriveIberianRomance(word):
     return word
 
 
-def deriveSpanish(word):
-    """Applies sound changes that occurred in Old and Modern Spanish (input: Iberian Romance)"""
+def Latin2Spanish(word):
+    word = Latin2IberianRomance(word)
 
     #OLD SPANISH
     word.set_stage('Old Spanish')
@@ -606,9 +600,8 @@ def deriveSpanish(word):
     return word
 
 
-def deriveGalicianPortuguese(word):
-    """Applies sound changes that occurred in Galician-Portuguese (input: Iberian Romance)"""
-
+def Latin2GalicianPortuguese(word):
+    word = Latin2IberianRomance(word)
     word.set_stage('Galician-Portuguese')
 
     #/sʲ, zʲ/ -> /ʃ, ʒ/
@@ -690,9 +683,8 @@ def deriveGalicianPortuguese(word):
 
     return word
 
-def deriveGalician(word):
-    """Applies sound changes that occurred in modern Galician (input: Galician-Portuguese)"""
-
+def Latin2Galician(word):
+    word = Latin2GalicianPortuguese(word)
     word.set_stage('Medieval Galician')
     word.set_stage('Modern Galician')
 
@@ -728,12 +720,11 @@ def deriveGalician(word):
 
     return word
 
-def derivePortuguese(word, dialect='PRT'):
-    """Applies sound changes that occurred in modern Portuguese (input: Galician-Portuguese)"""
-
+def Latin2Portuguese(word, dialect='PRT'):
     if dialect not in {'PRT', 'BRA'}:
         raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
 
+    word = Latin2GalicianPortuguese(word)
     word.set_stage('Old Portuguese')
 
     #/ã/ -> /ɐ̃/
@@ -818,10 +809,8 @@ def derivePortuguese(word, dialect='PRT'):
 
     return word
 
-
-def deriveOccitanoRomance(word):
-    """Applies sound changes that occurred in Occitano-Romance varieties (input: Gallo-Roman)"""
-
+def Latin2OccitanoRomance(word):
+    word = Latin2GalloRomance(word)
     word.set_stage('Occitano-Romance')
 
     #Fortition: Intervocalic /j/ -> /ʝ/
@@ -891,10 +880,8 @@ def deriveOccitanoRomance(word):
 
     return word
 
-
-def deriveCatalan(word):
-    """Applies sound changes that occurred in modern Catalan (input: Occitano-Romance)"""
-
+def Latin2Catalan(word):
+    word = Latin2OccitanoRomance(word)
     word.set_stage('Catalan')
 
     #Intertonic /e, o/ raise to /i, u/
@@ -964,9 +951,8 @@ def deriveCatalan(word):
 
     return word
 
-def deriveOccitan(word):
-    """Applies sound changes that occurred in modern Occitan (input: Occitano-Romance)"""
-
+def Latin2Occitan(word):
+    word = Latin2OccitanoRomance(word)
     word.set_stage('Occitan')
 
     #/kw, ɡw/ -> /k, ɡ/
@@ -1024,8 +1010,8 @@ def deriveOccitan(word):
 
     return word
 
-def deriveOldFrench(word):
-    """Applies sound changes that occurred in during the Old French period (input: Gallo-Roman)"""
+def Latin2OldFrench(word):
+    word = Latin2GalloRomance(word)
 
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
@@ -1361,8 +1347,8 @@ def deriveOldFrench(word):
 
     return word
 
-def deriveMiddleFrench(word, metropolitan=True):
-    """Applies sound changes that occurred in during the Middle French period (input: Old French)"""
+def Latin2MiddleFrench(word, metropolitan=True):
+    word = Latin2OldFrench(word)
 
     #MIDDLE FRENCH, c. 1500
     word.set_stage('Middle French')
@@ -1394,9 +1380,8 @@ def deriveMiddleFrench(word, metropolitan=True):
     
     return word
 
-
-def deriveModernFrench(word, metropolitan=True):
-    """Applies sound changes that occurred in during the Modern French period (input: Middle French)"""
+def Latin2ModernFrench(word, metropolitan=True):
+    word = Latin2MiddleFrench(word, metropolitan=metropolitan)
 
     #EARLY MODERN FRENCH, c. 1700
     word.set_stage('Early Modern French')
@@ -1487,9 +1472,8 @@ def deriveModernFrench(word, metropolitan=True):
 
     return word
 
-def deriveItaloDalmatian(word):
-    """Applies sound changes that occurred in all Italo-Dalmatian varieties (input: Italo-Western Romance)"""
-
+def Latin2ItaloDalmatian(word):
+    word = Latin2ItaloWesternRomance(word)
     word.set_stage('Italo-Dalmatian')
 
     #/ŋ[kɡ]/ lengthens preceding vowel
@@ -1675,15 +1659,14 @@ def deriveItaloDalmatian(word):
     return word
 
 
-def deriveItalian(word):
-    """Applies sound changes that occurred in modern Italian (input: Italo-Dalmatian)"""
+def Latin2Italian(word):
+    word = Latin2ItaloDalmatian(word)
     word.set_stage('Italian')
 
     return word
 
-def deriveSicilian(word):
-    """Applies sound changes that occurred in Sicilian (input: Italo-Dalmatian)"""
-
+def Latin2Sicilian(word):
+    word = Latin2ItaloDalmatian(word)
     word.set_stage('Sicilian')
 
     #/pj, kj/ palatalize to /cj/
@@ -1715,9 +1698,8 @@ def deriveSicilian(word):
 
     return word
 
-def deriveEasternRomance(word):
-    """Applies sound changes that occurred in all Eastern Romance varieties (input: Continental Romance)"""
-
+def Latin2EasternRomance(word):
+    word = Latin2ContinentalRomance(word)
     word.set_stage('Eastern Romance')
 
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
@@ -1743,9 +1725,8 @@ def deriveEasternRomance(word):
 
     return word
 
-def deriveRomanian(word):
-    """Applies sound changes that occurred in modern Romanian (input: Eastern Romance)"""
-
+def Latin2Romanian(word):
+    word = Latin2EasternRomance(word)
     word.set_stage('Romanian')
 
     #velar palatalization
@@ -1774,9 +1755,8 @@ def deriveRomanian(word):
 
     return word
 
-def deriveSardinian(word, dialect='LOGUDORESE'):
-    """Applies sound changes that occurred in Sardinian varieties (input: Vulgar Latin)"""
-
+def Latin2Sardinian(word, dialect='LOGUDORESE'):
+    word = Latin2Romance(word)
     word.set_stage('Sardinian')
 
     #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
@@ -1892,41 +1872,6 @@ def deriveSardinian(word, dialect='LOGUDORESE'):
 
     return word
 
-#%%
-
-#Initialize stages
-ProtoRomance = LangStage('PROTO-ROMANCE', transform=deriveProtoRomance, prevStage='LATIN')
-
-ContinentalRomance = LangStage('CONTINENTAL ROMANCE', transform=deriveContinentalRomance, prevStage=ProtoRomance)
-
-ItaloWesternRomance = LangStage('ITALO-WESTERN ROMANCE', transform=deriveItaloWesternRomance, prevStage=ContinentalRomance)
-
-WesternRomance = LangStage('WESTERN ROMANCE', transform=deriveWesternRomance, prevStage=ItaloWesternRomance)
-
-GalloRomance = LangStage('GALLO-ROMANCE', transform=deriveGalloRomance, prevStage=WesternRomance)
-
-OldFrench = LangStage('OLD FRENCH', transform=deriveOldFrench, prevStage=GalloRomance)
-MiddleFrench = LangStage('MIDDLE FRENCH', transform=deriveMiddleFrench, prevStage=OldFrench)
-ModernFrench = LangStage('MODERN FRENCH', transform=deriveModernFrench, prevStage=MiddleFrench)
-
-OccitanoRomance = LangStage('OCCITANO-ROMANCE', transform=deriveOccitanoRomance, prevStage=GalloRomance)
-Occitan = LangStage('OCCITAN', transform=deriveOccitan, prevStage=OccitanoRomance)
-Catalan = LangStage('CATALAN', transform=deriveCatalan, prevStage=OccitanoRomance)
-
-IberianRomance = LangStage('IBERIAN ROMANCE', transform=deriveIberianRomance, prevStage=WesternRomance)
-Spanish = LangStage('SPANISH', transform=deriveSpanish, prevStage=IberianRomance)
-GalicianPortuguese = LangStage('GALICIAN-PORTUGUESE', transform=deriveGalicianPortuguese, prevStage=IberianRomance)
-Galician = LangStage('GALICIAN', transform=deriveGalician, prevStage=GalicianPortuguese)
-Portuguese = LangStage('PORTUGUESE', transform=derivePortuguese, prevStage=GalicianPortuguese)
-
-ItaloDalmatian = LangStage('ITALO-DALMATIAN', transform=deriveItaloDalmatian, prevStage=ItaloWesternRomance)
-Italian = LangStage('ITALIAN', transform=deriveItalian, prevStage=ItaloDalmatian)
-Sicilian = LangStage('SICILIAN', transform=deriveSicilian, prevStage=ItaloDalmatian)
-
-EasternRomance = LangStage('EASTERN ROMANCE', transform=deriveEasternRomance, prevStage=ContinentalRomance)
-Romanian = LangStage('ROMANIAN', transform=deriveRomanian, prevStage=EasternRomance)
-
-Sardinian = LangStage('SARDINIAN',transform=deriveSardinian, prevStage=ProtoRomance)
 
 if __name__ == "__main__":
 
@@ -1946,29 +1891,28 @@ if __name__ == "__main__":
         else:
             trace_correct = True
 
-
     test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
 
-    langStages = {'SARDINIAN':Sardinian,
-    'ROMANIAN':Romanian,
-    'SICILIAN':Sicilian,
-    'ITALIAN':Italian,
-    'FRENCH':ModernFrench,
-    'OCCITAN':Occitan,
-    'CATALAN':Catalan,
-    'SPANISH':Spanish,
-    'GALICIAN':Galician,
-    'PORTUGUESE':Portuguese,    
+    lang_functions = {'SARDINIAN':Latin2Sardinian,
+    'ROMANIAN':Latin2Romanian,
+    'SICILIAN':Latin2Sicilian,
+    'ITALIAN':Latin2Italian,
+    'FRENCH':Latin2ModernFrench,
+    'OCCITAN':Latin2Occitan,
+    'CATALAN':Latin2Catalan,
+    'SPANISH':Latin2Spanish,
+    'GALICIAN':Latin2Galician,
+    'PORTUGUESE':Latin2Portuguese,    
     }
 
     #Test all available languages by default
     if args['langs'] == None:
-        args['langs'] = list(langStages.keys())
+        args['langs'] = list(lang_functions.keys())
 
     for lang in args['langs']:
         lang = lang.upper()
         try:
-            func = langStages[lang].apply
+            func = lang_functions[lang]
             test_forms([lang], func, test_data, print_correct=trace_correct, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt')
             print('\n')
         except KeyError:

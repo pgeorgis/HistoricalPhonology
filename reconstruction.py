@@ -28,6 +28,14 @@ class Word:
         if self.stage != '':
             self.stages[self.stage].append(new_form)
     
+    def getNchanges(self):
+        n_changes = 1
+        for i in range(len(self.transforms), 1, -1):
+            if self.transforms[i][0] != self.transforms[i-1][0]:
+                if self.transforms[i][2] != self.transforms[i][1]:
+                    n_changes += 1
+        return n_changes
+    
     def set_stage(self, stage):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
@@ -35,7 +43,7 @@ class Word:
     def transform(self, func, description='', **kwargs):
         form = self.form
         new_form = func(form, **kwargs)
-        self.transforms[len(self.forms)] = description
+        self.transforms[len(self.forms)] = description, form, new_form
         self.add_form(new_form)
 
     def sub(self, pattern, repl, description='', exception=None):
@@ -63,7 +71,7 @@ class Word:
             matches = ', '.join(set(m))
             description = f'/{matches}/ -> /{repl}/'
 
-        self.transforms[len(self.forms)] = description
+        self.transforms[len(self.forms)] = description, form, new_form
         self.add_form(new_form)
     
     def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, **kwargs):
@@ -118,7 +126,7 @@ class Word:
                 if re.search(exc, new_form):
                     return 
 
-        self.transforms[len(self.forms)] = description
+        self.transforms[len(self.forms)] = description, self.forms[-1], new_form
         self.add_form(new_form)
     
     def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None):
@@ -140,7 +148,7 @@ class Word:
                     if re.search(exc, new_form):
                         return 
 
-            self.transforms[len(self.forms)] = description
+            self.transforms[len(self.forms)] = description, self.forms[-1], new_form
             self.add_form(new_form)
     
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, **kwargs):
@@ -164,7 +172,7 @@ class Word:
             old, new = self.forms[i-1], self.forms[i]
             if old != new:
                 n_changes += 1
-                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i]
+                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i][0]
                 if old_desc != new_desc:
                     if n_changes in self.stage_indices:
                         stage = self.stage_indices[n_changes]
@@ -291,7 +299,7 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
                 phonRefs = [pair[-1] for pair in refs]
                 if hyp in phonRefs:
                     correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
-                    changes.append(reflex.n_changes) #needs to be adjusted since some changes are combined, see trace_changes
+                    changes.append(reflex.getNchanges())
                 else:
                     incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs))
         n_correct = len(correct)

@@ -1472,9 +1472,9 @@ def Latin2ModernFrench(word, metropolitan=True):
 
     return word
 
-def Latin2Italian(word):
+def Latin2ItaloDalmatian(word):
     word = Latin2ItaloWesternRomance(word)
-    word.set_stage('Italian')
+    word.set_stage('Italo-Dalmatian')
 
     #/ŋ[kɡ]/ lengthens preceding vowel
     word.multisub(
@@ -1685,6 +1685,18 @@ def Latin2EasternRomance(word):
 
     return word
 
+def Latin2Italian(word):
+    word = Latin2ItaloDalmatian(word)
+    word.set_stage('Italian')
+
+    return word
+
+def Latin2Sicilian(word):
+    word = Latin2ItaloDalmatian(word)
+    word.set_stage('Sicilian')
+
+    return word
+
 def Latin2Romanian(word):
     word = Latin2EasternRomance(word)
     word.set_stage('Romanian')
@@ -1833,7 +1845,6 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     return word
 
 
-
 if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description='')
@@ -1856,6 +1867,7 @@ if __name__ == "__main__":
 
     lang_functions = {'SARDINIAN':Latin2Sardinian,
     'ROMANIAN':Latin2Romanian,
+    'SICILIAN':Latin2Sicilian,
     'ITALIAN':Latin2Italian,
     'FRENCH':Latin2ModernFrench,
     'OCCITAN':Latin2Occitan,

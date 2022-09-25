@@ -1658,6 +1658,46 @@ def Latin2ItaloDalmatian(word):
 
     return word
 
+
+def Latin2Italian(word):
+    word = Latin2ItaloDalmatian(word)
+    word.set_stage('Italian')
+
+    return word
+
+def Latin2Sicilian(word):
+    word = Latin2ItaloDalmatian(word)
+    word.set_stage('Sicilian')
+
+    #/pj, kj/ palatalize to /cj/
+    word.multisub(
+        patterns=[r'([pk])\1j', '[pk]j'],
+        repls=['ccj', 'cj'],
+        description='/pj, kj/ palatalize to /cj/'
+    )
+
+    #/bj, ʤ/ palatalize to /j/
+    word.sub('bj|ʤ', 'j', description='/bj, ʤ/ palatalize to /j/')
+
+    #/fj/ palatalizes to /ɕ/
+    word.sub('fj', 'ɕ', description='/fj/ palatalizes to /ɕ/')
+
+    #Despirantization: /ʧ/ -> /ɕ/
+    word.sub('ʧ', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
+
+    #/ll/ -> /ɭɭ/ -> /ɖɖ/
+    word.sub('ll', 'ɭɭ')
+    word.sub('ɭɭ', 'ɖɖ')
+
+    #Final vowel reduction
+    word.multisub(
+        patterns=['[ei]$', '[ou]$'],
+        repls=['ɪ', 'ʊ'],
+        description='Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/'
+    )
+
+    return word
+
 def Latin2EasternRomance(word):
     word = Latin2ContinentalRomance(word)
     word.set_stage('Eastern Romance')
@@ -1682,18 +1722,6 @@ def Latin2EasternRomance(word):
     word.sub('ɡn', 'mn', description='')
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
-
-    return word
-
-def Latin2Italian(word):
-    word = Latin2ItaloDalmatian(word)
-    word.set_stage('Italian')
-
-    return word
-
-def Latin2Sicilian(word):
-    word = Latin2ItaloDalmatian(word)
-    word.set_stage('Sicilian')
 
     return word
 

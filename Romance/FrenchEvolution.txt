@@ -1,4 +1,4 @@
-FRENCH: 71.3% [127/178] (average 10.6 changes)
+FRENCH: 71.9% [128/178] (average 10.6 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒe/ - /ʒə/ <je>
@@ -173,7 +173,8 @@ STAGE 3: GALLO-ROMANCE
 kˈaza > kˈaːza	Lengthening of vowels in stressed, open syllables
 STAGE 4: EARLY OLD FRENCH
 kˈaːza > ʧˈaːza	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
-ʧˈaːza > ʧˈɛza	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
+ʧˈaːza > ʧˈɛːza	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
+ʧˈɛːza > ʧˈɛza	Loss of Gallo-Romance vowel length
 ʧˈɛza > ʧˈɛzə	Unstressed /a/ -> /ə/
 STAGE 5: OLD FRENCH
 ʧˈɛzə > ʧɛzə	Loss of distinctive stress
@@ -851,9 +852,8 @@ pˈɛrseka > pˈɛrseɡa	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, �
 pˈɛrseɡa > pˈɛrsɡa	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: EARLY OLD FRENCH
 pˈɛrsɡa > pˈɛrsʤa	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
-pˈɛrsʤa > pˈɛrsʤɛ	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
+pˈɛrsʤa > pˈɛrsʤə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
-pˈɛrsʤɛ > pˈɛrsʤə	Unstressed /e/ -> /ə/
 pˈɛrsʤə > pɛrsʤə	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
 pɛrsʤə > pɛrsʒə	Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
@@ -1171,29 +1171,6 @@ urs > ur	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
 ur > uʁ	/r/ -> /ʁ/
 uʁ		Final form
-
-"COW": /wˈakkã/ <vaccam>
-	>FRENCH: */vaʃʃ/ - /vaʃ/ <vache>
-wˈakkã		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈakkã > βˈakkã	/w/ -> /β/
-βˈakkã > βˈakka	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈakka > vˈakka	/β/ -> /v/
-STAGE 3: GALLO-ROMANCE
-vˈakka > vˈaka	Loss of gemination in stop consonants
-STAGE 4: EARLY OLD FRENCH
-vˈaka > vˈaʧa	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
-vˈaʧa > vˈaʧɛʧɛ	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
-vˈaʧɛʧɛ > vˈaʧʧɛ	Second intertonic vowel loss
-STAGE 5: OLD FRENCH
-vˈaʧʧɛ > vˈaʧʧə	Unstressed /e/ -> /ə/
-vˈaʧʧə > vaʧʧə	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
-vaʧʧə > vaʃʃə	Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
-STAGE 7: MODERN FRENCH
-vaʃʃə > vaʃʃ	Elision of final /ə/ except after illicit consonant clusters
-vaʃʃ		Final form
 
 "OLD": /wˈɛtʊɫʊ̃/ <vetulum>
 	>FRENCH: */vjɛl/ - /vjɛj/ <vieil>
@@ -3991,6 +3968,28 @@ ỹ > œ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ, ũ~õ/ -> /œ̃, ɛ̃, ɔ̃/
 STAGE 8: MODERN METROPOLITAN FRENCH
 œ̃ > ɛ̃	Metropolitan merger of /œ̃/ with /ɛ̃/
 ɛ̃		Final form
+
+"COW": /wˈakkã/ <vaccam>
+	>FRENCH: /vaʃ/ <vache> (10 changes)
+wˈakkã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈakkã > βˈakkã	/w/ -> /β/
+βˈakkã > βˈakka	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈakka > vˈakka	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+vˈakka > vˈaka	Loss of gemination in stop consonants
+STAGE 4: EARLY OLD FRENCH
+vˈaka > vˈaʧa	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
+vˈaʧa > vˈaʧɛ	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
+STAGE 5: OLD FRENCH
+vˈaʧɛ > vˈaʧə	Unstressed /e/ -> /ə/
+vˈaʧə > vaʧə	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+vaʧə > vaʃə	Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
+STAGE 7: MODERN FRENCH
+vaʃə > vaʃ	Elision of final /ə/ except after illicit consonant clusters
+vaʃ		Final form
 
 "WIND": /wˈɛntʊ̃/ <ventum>
 	>FRENCH: /vɑ̃/ <vent> (10 changes)

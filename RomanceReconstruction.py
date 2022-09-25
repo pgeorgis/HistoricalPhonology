@@ -1036,9 +1036,8 @@ def OldFrench(word):
     )
 
     #/a/ -> /ɛ/ after palatals
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?aː(?![wʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
-    word.sub_syl(r'(?<=[ʃʒʧʤ])(ˈ)?a(?![ːwʣʦʧʤ])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
-
+    word.sub_syl(r'^([ʃʒʧʤ])(ˈ?)a(?![wʣʦʧʤ])', r'\1\2ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
+    
     #/ŋk/ reduces to /ŋ/
     word.sub('ŋk', 'ŋ', description='/ŋk/ reduces to /ŋ/')
 

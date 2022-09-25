@@ -414,11 +414,11 @@ def IberianRomance(word):
     #Simplification of double vowels in hiatus
     word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
-    #Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʣ', 'ʤ'],
         repls=['s̪', 'z̪', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
     )
 
     return word
@@ -737,8 +737,8 @@ def Portuguese(word, dialect='PRT'):
     #Diphthongization before palatals /ʃ, ʎ, ɲ/
     word.sub('(?<=[aɛe])(?=[ʎɲʃ])', 'j', description='Diphthongization before palatals /ʃ, ʎ, ɲ/')
 
-    #Despirantization: /ʧ/ -> /ʃ/
-    word.sub('ʧ', 'ʃ', 'Despirantization: /ʧ/ -> /ʃ/')
+    #Spirantization: /ʧ/ -> /ʃ/
+    word.sub('ʧ', 'ʃ', 'Spirantization: /ʧ/ -> /ʃ/')
 
     #/r/ -> /ʁ/
     word.sub('r', 'ʁ')
@@ -844,7 +844,7 @@ def OccitanoRomance(word):
     word.multisub(
         patterns=['ʦ(?=[ˈaeɛəioɔu])', 'nʣ(?=[ˈaeɛəioɔu])', 'ʣ(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
         repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
-        description='Despirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
+        description='Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
     )
 
     #Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally
@@ -1334,7 +1334,7 @@ def OldFrench(word):
     word.multisub(
         patterns=['ʦ', 'ʧ', 'ʤ'],
         repls=['s̪', 'ʃ', 'ʒ'],
-        description='Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/'
+        description='Spirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/'
     )
 
     #syllable final consonant loss: how to represent? example?
@@ -1682,7 +1682,7 @@ def Sicilian(word):
     #/fj/ palatalizes to /ɕ/
     word.sub('fj', 'ɕ', description='/fj/ palatalizes to /ɕ/')
 
-    #Despirantization: /ʧ/ -> /ɕ/
+    #Spirantization: /ʧ/ -> /ɕ/
     word.sub('ʧ', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/

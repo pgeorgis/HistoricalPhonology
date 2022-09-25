@@ -1,4 +1,4 @@
-FRENCH: 72.5% [129/178] (average 10.6 changes)
+FRENCH: 73.0% [130/178] (average 10.6 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒe/ - /ʒə/ <je>
@@ -449,25 +449,6 @@ STAGE 9: MIDDLE FRENCH
 STAGE 10: MODERN FRENCH
 ʒɑ̃ʒivə > ʒɑ̃ʒiv	Elision of final /ə/ except after illicit consonant clusters
 ʒɑ̃ʒiv		Final form
-
-"DROP": /ɡˈʊtta/ <gutta>
-	>FRENCH: */ɡœt/ - /ɡut/ <goutte>
-ɡˈʊtta		Etymon
-STAGE 1: WESTERN ROMANCE
-ɡˈʊtta > ɡˈotta	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 2: GALLO-ROMANCE
-ɡˈotta > ɡˈota	Loss of gemination in stop consonants
-STAGE 3: EARLY OLD FRENCH
-ɡˈota > ɡˈowta	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
-ɡˈowta > ɡˈowtə	Unstressed /a/ -> /ə/
-STAGE 4: OLD FRENCH
-ɡˈowtə > ɡˈewtə	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-ɡˈewtə > ɡewtə	Loss of distinctive stress
-STAGE 5: LATE OLD FRENCH
-ɡewtə > ɡœtə	/ew, we/ -> /œ/
-STAGE 6: MODERN FRENCH
-ɡœtə > ɡœt	Elision of final /ə/ except after illicit consonant clusters
-ɡœt		Final form
 
 "GRASS": /hˈɛrba/ <herba>
 	>FRENCH: */ɛʁv/ - /ɛʁb/ <herbe>
@@ -1971,9 +1952,9 @@ STAGE 2: WESTERN ROMANCE
 kˈattʊ > kˈatto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: GALLO-ROMANCE
 kˈatto > kˈatt	Loss of final unstressed vowels except /a/
-kˈatt > kˈat	Loss of gemination in stop consonants
 STAGE 4: EARLY OLD FRENCH
-kˈat > ʧˈat	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
+kˈatt > ʧˈatt	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
+ʧˈatt > ʧˈat	De-geminate consonants
 STAGE 5: OLD FRENCH
 ʧˈat > ʧat	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -2794,6 +2775,24 @@ STAGE 9: MODERN FRENCH
 ɡlasə > ɡlas	Elision of final /ə/ except after illicit consonant clusters
 ɡlas		Final form
 
+"DROP": /ɡˈʊttã/ <guttam>
+	>FRENCH: /ɡut/ <goutte> (7 changes)
+ɡˈʊttã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈʊttã > ɡˈʊtta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ɡˈʊtta > ɡˈotta	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: EARLY OLD FRENCH
+ɡˈotta > ɡˈota	De-geminate consonants
+ɡˈota > ɡˈotə	Unstressed /a/ -> /ə/
+STAGE 4: OLD FRENCH
+ɡˈotə > ɡotə	Loss of distinctive stress
+STAGE 5: LATE OLD FRENCH
+ɡotə > ɡutə	/o/ -> /u/
+STAGE 6: MODERN FRENCH
+ɡutə > ɡut	Elision of final /ə/ except after illicit consonant clusters
+ɡut		Final form
+
 "SHE": /ˈɪlʲlʲa/ <illa>
 	>FRENCH: /ɛl/ <elle> (7 changes)
 ˈɪlʲlʲa		Etymon
@@ -3024,15 +3023,14 @@ lˈɪttɛrã > lˈɪttɛra	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈɪttɛra > lˈettɛra	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 lˈettɛra > lˈettra	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-lˈettra > lˈetra	Loss of gemination in stop consonants
-STAGE 4: EARLY OLD FRENCH
+STAGE 3: EARLY OLD FRENCH
+lˈettra > lˈetra	De-geminate consonants
 lˈetra > lˈetrə	Unstressed /a/ -> /ə/
-STAGE 5: OLD FRENCH
+STAGE 4: OLD FRENCH
 lˈetrə > letrə	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
+STAGE 5: LATE OLD FRENCH
 letrə > lɛtrə	/e/ -> /ɛ/ in closed syllables
-STAGE 7: MODERN FRENCH
+STAGE 6: MODERN FRENCH
 lɛtrə > lɛtʁə	/r/ -> /ʁ/
 lɛtʁə > lɛtʁ	Elision of final /ə/ except after illicit consonant clusters
 lɛtʁ		Final form
@@ -3630,13 +3628,14 @@ kʷˈattrɔ > kwˈattrɔ	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels
 STAGE 4: GALLO-ROMANCE
 kwˈattrɔ > kwˈattr	Loss of final unstressed vowels except /a/
 kwˈattr > kwˈattre	Resolve word-final clusters by inserting /e/
-kwˈattre > kwˈatre	Loss of gemination in stop consonants
-STAGE 5: OLD FRENCH
+STAGE 5: EARLY OLD FRENCH
+kwˈattre > kwˈatre	De-geminate consonants
+STAGE 6: OLD FRENCH
 kwˈatre > kwˈatrə	Unstressed /e/ -> /ə/
 kwˈatrə > kwatrə	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
+STAGE 7: LATE OLD FRENCH
 kwatrə > katrə	/kw, ɡw/ -> /k, ɡ/
-STAGE 7: MODERN FRENCH
+STAGE 8: MODERN FRENCH
 katrə > katʁə	/r/ -> /ʁ/
 katʁə > katʁ	Elision of final /ə/ except after illicit consonant clusters
 katʁ		Final form
@@ -3900,10 +3899,11 @@ STAGE 2: WESTERN ROMANCE
 sˈɪkkʊ > sˈekko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: GALLO-ROMANCE
 sˈekko > sˈekk	Loss of final unstressed vowels except /a/
-sˈekk > sˈek	Loss of gemination in stop consonants
-STAGE 4: OLD FRENCH
+STAGE 4: EARLY OLD FRENCH
+sˈekk > sˈek	De-geminate consonants
+STAGE 5: OLD FRENCH
 sˈek > sek	Loss of distinctive stress
-STAGE 5: LATE OLD FRENCH
+STAGE 6: LATE OLD FRENCH
 sek > sɛk	/e/ -> /ɛ/ in closed syllables
 sɛk		Final form
 
@@ -3970,24 +3970,22 @@ STAGE 8: MODERN METROPOLITAN FRENCH
 ɛ̃		Final form
 
 "COW": /wˈakkã/ <vaccam>
-	>FRENCH: /vaʃ/ <vache> (10 changes)
+	>FRENCH: /vaʃ/ <vache> (9 changes)
 wˈakkã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈakkã > βˈakkã	/w/ -> /β/
 βˈakkã > βˈakka	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 βˈakka > vˈakka	/β/ -> /v/
-STAGE 3: GALLO-ROMANCE
-vˈakka > vˈaka	Loss of gemination in stop consonants
-STAGE 4: EARLY OLD FRENCH
-vˈaka > vˈaʧa	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
+STAGE 3: EARLY OLD FRENCH
+vˈakka > vˈaʧa	Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/
 vˈaʧa > vˈaʧɛ	/a/ -> /ɛ/ after palatals in (countertonic?) open syllables
-STAGE 5: OLD FRENCH
+STAGE 4: OLD FRENCH
 vˈaʧɛ > vˈaʧə	Unstressed /e/ -> /ə/
 vˈaʧə > vaʧə	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
+STAGE 5: LATE OLD FRENCH
 vaʧə > vaʃə	Despirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
-STAGE 7: MODERN FRENCH
+STAGE 6: MODERN FRENCH
 vaʃə > vaʃ	Elision of final /ə/ except after illicit consonant clusters
 vaʃ		Final form
 

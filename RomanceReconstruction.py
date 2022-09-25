@@ -285,9 +285,6 @@ def GalloRomance(word):
     #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
     word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')
 
-    #Loss of gemination in stop consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='Loss of gemination in stop consonants')
-
     #Loss of intervocalic /v/ or /β/ adjacent to rounded vowel
     word.multisub(
         patterns=[r'(?<=[oɔuy])(ː)?v(?=[aɛeioɔuyjw])', '(?<=[aɛeioɔuyjw])(ː)?[βv](?=ˈ?[oɔuy])'],
@@ -817,6 +814,9 @@ def OccitanoRomance(word):
     
     word.set_stage('Occitano-Romance')
 
+    #De-geminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='De-geminate consonants')
+
     #Fortition: Intervocalic /j/ -> /ʝ/
     word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
 
@@ -1030,7 +1030,7 @@ def OldFrench(word):
 
     #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
     word.multisub(
-        patterns=['(?<!w)k(?=ˈ?a)', '(?<!w)ɡ(?=ˈ?a)'],
+        patterns=['(?<!w)k+(?=ˈ?a)', '(?<!w)ɡ+(?=ˈ?a)'],
         repls=['ʧ', 'ʤ'],
         description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
     )
@@ -1147,7 +1147,7 @@ def OldFrench(word):
     word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['m', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #/a/ -> /ɑ/ before /s/
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')

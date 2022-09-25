@@ -3,8 +3,8 @@ from collections import defaultdict
 from more_itertools import consecutive_groups
 import random
 
-sys.path.insert(0, '../LinguisticPhylogenetics/')
-from phonDist import *
+sys.path.insert(0, '../PhonSim/')
+from phonSim import *
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):
@@ -254,7 +254,7 @@ def degeminate(word, phones):
     return word
 
 def finalDevoicing(word, phones):
-    devoice_dict = {'b':'p', 'd':'t', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ', 'ɣ':'x'}
+    devoice_dict = {'b':'p', 'd':'t', 'ɟ':'c', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ', 'ɣ':'x'}
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word

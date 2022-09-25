@@ -1,135 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
-
-
-class Word:
-    def __init__(self, form):
-        self.form = form
-        self.forms = [form]
-        self.etymon = self.forms[0]
-        self.subs = {}
-        self.transforms = {}
-        self.stages = []
-        self.n_changes = 0
-        
-    def add_form(self, new_form):
-        if new_form != self.forms[-1]:
-            self.n_changes += 1
-        self.forms.append(new_form)
-        self.form = new_form
-
-    def transform(self, func, description='', **kwargs):
-        form = self.form
-        new_form = func(form, **kwargs)
-        self.transforms[len(self.forms)] = description
-        self.add_form(new_form)
-
-    def sub(self, pattern, repl, description=''):
-        form = self.forms[-1]
-        matches = re.findall(pattern, form)
-        new_form = re.sub(pattern, repl, form)
-        if new_form != form:
-            self.subs[len(self.forms)] = matches, repl
-        if description == '':
-            description = f'/{pattern}/ -> /{repl}/'
-        self.transforms[len(self.forms)] = description
-        self.add_form(new_form)
-
-    def trace_changes(self, outfile=None):
-        if len(self.forms) < 2:
-            print(f'No changes to {self.etymon}')
-            return #end function
-            
-        changes = [f'{self.etymon}\t\tEtymon']
-        for i in range(1, len(self.forms)):
-            old, new = self.forms[i-1], self.forms[i]
-            if old != new:
-                description = self.transforms[i]
-                changes.append(f'{old} > {new}\t{description}')
-        changes.append(f'{self.form}\t\tFinal form')
-        changes = '\n'.join(changes)
-        if outfile:
-            changes = re.sub(' > ', '\t', changes)
-            with open(outfile, 'w') as f:
-                f.write(changes)
-        else:
-            print(changes)
-
-
-def load_reconstruction_file(input_file, parent, sep='\t'):
-    contents = []
-    with open(input_file, 'r') as f:
-        lines = f.readlines()
-        contents.extend([l.strip() for l in lines])
-
-    header = contents[0]
-    languages = header.split(sep)[1:]
-    try:
-        parent_i = languages.index(parent) + 1 # plus 1 because gloss is the first line item
-        languages = [lang for lang in languages if lang != parent]
-    except ValueError:
-        #parent_i = len(languages)
-        #languages.append(parent)
-        print(f'Error: parent "{parent}" not found')
-        raise ValueError
-    
-    test_data = defaultdict(lambda:defaultdict(lambda:[]))
-    for line in contents[1:]:
-        line = line.split(sep)
-        concept = line[0]
-        reflexes = [line[i].split(' / ')[-1] for i in range(1,len(line)) if i != parent_i]
-        etymon = line[parent_i].split(' / ')[-1]
-        if etymon != '':
-            for lang, reflex in zip(languages, reflexes):
-                if reflex != '':
-                    if not reflex.startswith('*'):
-                        forms = reflex.split(' / ')[-1].split('~')
-                        test_data[(concept, etymon)][lang].extend(forms)
-    return test_data
-
-
-def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False):
-    for lang in langs:
-        correct = []
-        incorrect = []
-        changes = []
-        for entry in test_data:
-            concept, etymon = entry
-            if lang in test_data[entry]:
-                reflex = func(etymon)
-                hyp = reflex.form
-                refs = test_data[entry][lang]
-                if hyp in refs:
-                    correct.append((concept, etymon, reflex))
-                    changes.append(reflex.n_changes)
-                else:
-                    incorrect.append((concept, etymon, reflex, refs))
-        accuracy = (len(correct) / (len(correct)+len(incorrect)))*100
-        avg_changes = sum(changes) / len(changes)
-        print(f'{lang}: {round(accuracy, 1)}% (average {round(avg_changes, 1)} changes)')
-        if print_incorrect:
-            for concept, etymon, reflex, refs in incorrect:
-                hyp = reflex.form
-                print(f'"{concept}": /{etymon}/')
-                print(f'\t>{lang}: */{hyp}/ - /{"~".join(refs)}/')
-                reflex.trace_changes()
-                print('\n')
-        if print_correct:
-            for concept, etymon, reflex in correct:
-                hyp = reflex.form
-                print(f'"{concept}": /{etymon}/')
-                print(f'\t>{lang}: /{hyp}/ ({reflex.n_changes} changes)')
-                #reflex.trace_changes()
-                print('\n')
-
-
-#%%
-
-def final_devoicing(word, phones):
-    devoice_dict = {'b':'p', 'd':'t', 'ɟ':'c', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ', 'ɣ':'x'}
-    for phone in phones:
-        word = re.sub(f'{phone}$', devoice_dict[phone], word)
-    return word
+from reconstruction import Word, load_reconstruction_file, test_forms
+from phonTransforms import finalDevoicing, degeminate
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -218,39 +90,51 @@ def SlovakRhythmicRule(form):
 
 
 #%%
-def ProtoSlavic2Slavic(word):
+def CommonSlavic(word):
     word = Word(word)
+    word.set_stage('Common Slavic')
 
     #Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
     word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')
     word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ -> /u/')
     word.sub('ej', 'i', 'Monophthongization: /ej/ -> /i/')
-    # word = re.sub('aj', 'eː', word)
-    # word = re.sub('j?aw', 'u', word)
-    # word = re.sub('ej', 'i', word)
+    # word.sub('aj', 'eː')
+    # word.sub('j?aw', 'u')
+    # word.sub('ej', 'i')
 
     #Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
-
-    word.stages.append(('Common Slavic', word.form))
     
     return word
 
-def Slavic2EastSlavic(word):
-    word = ProtoSlavic2Slavic(word)
+def EastSlavic(word):
+    word.set_stage('East Slavic')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
 
     #/tl, dl/ -> /l/
-    word = re.sub('[td]l', 'l', word)
-
-    word.stages.append(('East Slavic', word.form))
+    word.sub('[td]l', 'l', description='/tl, dl/ -> /l/')
 
     return word
 
-def Slavic2SouthSlavic(word):
-    word = ProtoSlavic2Slavic(word)
+def Russian(word):
+    word.set_stage('Russian')
+
+    return word
+
+def Belarusian(word):
+    word.set_stage('Belarusian')
+
+    return word
+
+def Ukrainian(word):
+    word.set_stage('Ukrainian')
+
+    return word
+
+def SouthSlavic(word):
+    word.set_stage('South Slavic')
 
     #Palatalization of certain consonants before <ě> /ɛː/
     word.sub('(?<![ʲjʦ])(?=ɛ)', 'ʲ', description='Palatalization of certain consonants before <ě> /ɛː/')
@@ -281,12 +165,25 @@ def Slavic2SouthSlavic(word):
     #/ɨ/ -> /i/
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
 
-    word.stages.append(('South Slavic', word.form))
+    return word
+
+def SoutheastSlavic(word):
+    word.set_stage('Southeast Slavic')
 
     return word
 
-def Slavic2SouthwestSlavic(word):
-    word = Slavic2SouthSlavic(word)
+def Bulgarian(word):
+    word.set_stage('Bulgarian')
+
+    return word
+
+def Macedonian(word):
+    word.set_stage('Macedonian')
+
+    return word
+
+def SouthwestSlavic(word):
+    word.set_stage('Southwest Slavic')
 
     #Loss of palatalization except /lʲ, nʲ/
     word.sub('(?<![ln])ʲ', '', description='Loss of palatalization except /lʲ, nʲ/')
@@ -297,19 +194,25 @@ def Slavic2SouthwestSlavic(word):
     #/v/ -> /ʋ/
     word.sub('v', 'ʋ')
 
-    word.stages.append(('Southwest Slavic', word.form))
+    return word
+
+def Slovenian(word):
+    word.set_stage('Slovenian')
 
     return word
 
-def Slavic2Slovenian(word):
-    word = Slavic2SouthwestSlavic(word)
-
-    word.stages.append(('Slovenian', word.form))
+def Kajkavian(word):
+    word.set_stage('Kajkavian')
 
     return word
 
-def Slavic2Croatian(word):
-    word = Slavic2SouthwestSlavic(word)
+def Chakavian(word):
+    word.set_stage('Čakavian')
+
+    return word
+
+def SerboCroatian(word):
+    word.set_stage('Štokavian')
 
     #/l/ -> /w/ in syllable coda
     word.sub('l(?=[ptkbdɡʦʣʧʤfvszʃʒxrmn]([ptkbdɡʦʣʧʤfvszʃʒxrmn]|$))', 'w', description='/l/ -> /w/ in syllable coda')
@@ -355,13 +258,20 @@ def Slavic2Croatian(word):
     word.sub('lʲ', 'ʎ', description='Palatal fortition: /lʲ/ -> /ʎ/')
     word.sub('nʲ', 'ɲ', description='Palatal fortition: /nʲ/ -> /ɲ/')
 
-    word.stages.append(('Croatian', word.form))
+    return word
+
+def Croatian(word):
+    word.set_stage('Croatian')
 
     return word
 
+def Serbian(word):
+    word.set_stage('Serbian')
 
-def Slavic2WestSlavic(word):
-    word = ProtoSlavic2Slavic(word)
+    return word
+
+def WestSlavic(word):
+    word.set_stage('West Slavic')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦʃʒ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
@@ -379,14 +289,12 @@ def Slavic2WestSlavic(word):
     word.sub('[̂̌]', '', description='Loss of pitch accent')
 
     #Final devoicing
-    word.transform(final_devoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
-
-    word.stages.append(('West Slavic', word.form))
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     return word
 
-def Slavic2Czechoslovak(word):
-    word = Slavic2WestSlavic(word)
+def CzechSlovak(word):
+    word.set_stage('Czech-Slovak')
 
     #/tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')
@@ -406,13 +314,11 @@ def Slavic2Czechoslovak(word):
     #Contraction of diphthongs /ej/ -> /iː/
     word.sub('ɛj', 'iː', description='/ɛj/ -> /iː/')
 
-    word.stages.append(('Czech-Slovak', word.form))
-
     return word
 
 
-def Slavic2Czech(word):
-    word = Slavic2Czechoslovak(word)
+def Czech(word):
+    word.set_stage('Czech')
 
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -443,12 +349,10 @@ def Slavic2Czech(word):
     #/e, æ/ -> /ɛ/
     word.sub('e|æ', 'ɛ', description='/e, æ/ -> /ɛ/')
 
-    word.stages.append(('Czech', word.form))
-
     return word
 
-def Slavic2Slovak(word):
-    word = Slavic2Czechoslovak(word)
+def Slovak(word):
+    word.set_stage('Slovak')
 
     #Fleeting vowel epenthesis to break up consonant clusters
     word.sub(r'(?<![aeɛiɨou]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
@@ -473,12 +377,10 @@ def Slavic2Slovak(word):
     word.sub('e', 'ɛ', description='/e/ -> /ɛ/')
     word.sub('o', 'ɔ', description='/o/ -> /ɔ/')
 
-    word.stages.append(('Slovak', word.form))
-
     return word
 
-def Slavic2Polish(word):
-    word = Slavic2WestSlavic(word)
+def Polish(word):
+    word.set_stage('Polish')
 
     #/õ/ -> /võ/ word-initially
     word.sub('^õ', 'võ', description='/õ/ -> /võ/ word-initially')
@@ -539,16 +441,145 @@ def Slavic2Polish(word):
     word.sub('̃(?=[kɡ])', 'ŋ', description='ṼC -> VNC')
     word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ -> Vw̃')
 
-    word.stages.append(('Polish', word.form))
-
     return word
 
-if __name__ == "__main__":
-    test_data = load_reconstruction_file('SlavicReconstruction.csv', 'Proto-Slavic', sep=',')
+#Full paths from Latin to daughter languages
+def ProtoSlavic2Czech(word):
+    return Czech(
+        CzechSlovak(
+            WestSlavic(
+                CommonSlavic(word))))
 
-    for lang, func in zip(['Štokavian', 'Slovak', 'Czech', 'Polish'], [Slavic2Croatian, Slavic2Slovak, Slavic2Czech, Slavic2Polish]):
-        test_forms([lang], func, test_data, print_correct=True)
-        print('\n')
-        #write_forms(start_forms=[entry[1] for entry in test_data if 'FRENCH' in test_data[entry]], funcs=[Latin2Romance, Latin2WesternRomance, Latin2GalloRomance, Latin2OldFrench, Latin2MiddleFrench, Latin2ModernFrench],
-        #func_labels=['ROMANCE', 'WESTERN ROMANCE', 'GALLO-ROMANCE', 'OLD FRENCH', 'MIDDLE FRENCH' 'FRENCH'], outfile='French_evolution.tsv')
+def ProtoSlavic2Slovak(word):
+    return Slovak(
+        CzechSlovak(
+            WestSlavic(
+                CommonSlavic(word))))
+
+def ProtoSlavic2Polish(word):
+    return Polish(
+        WestSlavic(
+            CommonSlavic(word)))
+
+def ProtoSlavic2Ukrainian(word):
+    return Ukrainian(
+        EastSlavic(
+            CommonSlavic(word)))
+
+def ProtoSlavic2Belarusian(word):
+    return Belarusian(
+        EastSlavic(
+            CommonSlavic(word)))
+
+def ProtoSlavic2Russian(word):
+    return Russian(
+        EastSlavic(
+            CommonSlavic(word)))
+
+def ProtoSlavic2Bulgarian(word):
+    return Bulgarian(
+        SoutheastSlavic(
+            SouthSlavic(
+                CommonSlavic(word))))
+
+def ProtoSlavic2Macedonian(word):
+    return Macedonian(
+        SoutheastSlavic(
+            SouthSlavic(
+                CommonSlavic(word))))
+
+def ProtoSlavic2Serbian(word):
+    return Serbian(
+        SerboCroatian(
+            SouthwestSlavic(
+                SouthSlavic(
+                    CommonSlavic(word)))))
+
+def ProtoSlavic2Croatian(word):
+    return Croatian(
+        SerboCroatian(
+            SouthwestSlavic(
+                SouthSlavic(
+                    CommonSlavic(word)))))
+
+def ProtoSlavic2Chakavian(word):
+    return Chakavian(
+        SouthwestSlavic(
+            SouthSlavic(
+                CommonSlavic(word))))
+
+def ProtoSlavic2Kajkavian(word):
+    return Kajkavian(
+        SouthwestSlavic(
+            SouthSlavic(
+                CommonSlavic(word))))
+
+def ProtoSlavic2Slovenian(word):
+    return Slovenian(
+        SouthwestSlavic(
+            SouthSlavic(
+                CommonSlavic(word))))
+
+
+if __name__ == "__main__":
+
+    parser = argparse.ArgumentParser(description='')
+    parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-f','--file', default='Slavic/SlavicReconstruction.csv', help='Reconstruction input file')
+    parser.add_argument('-a','--ancestor', default='Proto-Slavic', help='Ancestral variety')
+    parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
+    args = vars(parser.parse_args())
+
+    trace_correct = args['trace_correct']
+    if trace_correct != True:
+        if trace_correct.lower() in ['0', 'false', 'no', 'n']:
+            trace_correct = False
+        elif trace_correct.lower() in ['1', 'true', 'yes', 'y']:
+            trace_correct = True
+        else:
+            trace_correct = True
+
+    test_data = load_reconstruction_file(args['file'], args['ancestor'].upper(), sep=',')
+
+    lang_functions = {
+        'CZECH':ProtoSlavic2Czech,
+        'SLOVAK':ProtoSlavic2Slovak,
+        'POLISH':ProtoSlavic2Polish,
+        'UKRAINIAN':ProtoSlavic2Ukrainian,
+        'BELARUSIAN':ProtoSlavic2Belarusian,
+        'RUSSIAN':ProtoSlavic2Russian,
+        'BULGARIAN':ProtoSlavic2Bulgarian,
+        'MACEDONIAN':ProtoSlavic2Macedonian,
+        #'SERBIAN':ProtoSlavic2Serbian,
+        'ŠTOKAVIAN':ProtoSlavic2Croatian,
+        #'ČAKAVIANCRES':ProtoSlavic2Chakavian,
+        #'KAJKAVIAN':ProtoSlavic2Kajkavian,
+        'SLOVENIAN':ProtoSlavic2Slovenian,
+    }
+
+    #Test all available languages by default
+    if args['langs'] == None:
+        args['langs'] = list(lang_functions.keys())
+
+    for lang in args['langs']:
+        lang = lang.upper()
+        try:
+            func = lang_functions[lang]
+            test_forms([lang], func, test_data, print_correct=trace_correct, log=f'Slavic/{lang[0]+lang[1:].lower()}Evolution.txt')
+            print('\n')
+        except KeyError:
+            raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
+
+
+
+
+
+# if __name__ == "__main__":
+#     test_data = load_reconstruction_file('SlavicReconstruction.csv', 'Proto-Slavic', sep=',')
+
+#     for lang, func in zip(['Štokavian', 'Slovak', 'Czech', 'Polish'], [Slavic2Croatian, Slavic2Slovak, Slavic2Czech, Slavic2Polish]):
+#         test_forms([lang], func, test_data, print_correct=True)
+#         print('\n')
+#         #write_forms(start_forms=[entry[1] for entry in test_data if 'FRENCH' in test_data[entry]], funcs=[Latin2Romance, Latin2WesternRomance, Latin2GalloRomance, Latin2OldFrench, Latin2MiddleFrench, Latin2ModernFrench],
+#         #func_labels=['ROMANCE', 'WESTERN ROMANCE', 'GALLO-ROMANCE', 'OLD FRENCH', 'MIDDLE FRENCH' 'FRENCH'], outfile='French_evolution.tsv')
         

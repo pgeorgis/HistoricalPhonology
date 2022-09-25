@@ -187,15 +187,12 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
         contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
 
     header = contents[0]
-    languages = header.split(sep)[1:]
+    languages = [l.upper() for l in header.split(sep)[1:]]
     try:
         parent_i = languages.index(parent) + 1 # plus 1 because gloss is the first line item
         languages = [lang for lang in languages if lang != parent]
     except ValueError:
-        #parent_i = len(languages)
-        #languages.append(parent)
-        print(f'Error: parent "{parent}" not found')
-        raise ValueError
+        raise ValueError(f'Error: parent "{parent}" not found in {input_file}')
     
     test_data = defaultdict(lambda:defaultdict(lambda:[]))
     for line in contents[1:]:
@@ -203,7 +200,10 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
         concept = line[0]
         reflexes = [line[i] for i in range(1,len(line)) if i != parent_i]
         #reflexes = [reflex for reflex in reflexes if reflex.startswith('\*') == False]
-        etymonOrth, etymonPhon = line[parent_i].split(' / ')
+        try:
+            etymonOrth, etymonPhon = line[parent_i].split(' / ')
+        except ValueError:
+            etymonOrth, etymonPhon = None, line[parent_i]
         if etymonPhon != '':
             for lang, reflex in zip(languages, reflexes):
                 if reflex != '':

@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate, sylTypes, openSyl, closedSyl
+from phonTransforms import finalDevoicing, degeminate
 
 #%%
 def ProtoRomance(word):

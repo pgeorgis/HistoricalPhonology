@@ -4,7 +4,7 @@ from reconstruction import Word, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, degeminate, sylTypes, openSyl, closedSyl
 
 #%%
-def Latin2Romance(word):
+def ProtoRomance(word):
     word = Word(word)
     word.set_stage('Vulgar Latin/Proto-Romance')
     
@@ -78,8 +78,8 @@ def Latin2Romance(word):
     return word
 
 
-def Latin2ContinentalRomance(word):
-    word = Latin2Romance(word)
+def ContinentalRomance(word):
+    
     word.set_stage('Continental Romance')
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
@@ -87,8 +87,8 @@ def Latin2ContinentalRomance(word):
 
     return word 
 
-def Latin2ItaloWesternRomance(word):
-    word = Latin2ContinentalRomance(word)
+def ItaloWesternRomance(word):
+    
     word.set_stage('Italo-Western Romance')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
@@ -123,8 +123,8 @@ def Latin2ItaloWesternRomance(word):
 
     return word
 
-def Latin2WesternRomance(word):
-    word = Latin2ItaloWesternRomance(word)
+def WesternRomance(word):
+    
     word.set_stage('Western Romance')
 
     #/ɪ, ʊ/ -> /e, o/
@@ -203,8 +203,8 @@ def Latin2WesternRomance(word):
     return word
 
 
-def Latin2GalloRomance(word):
-    word = Latin2WesternRomance(word)
+def GalloRomance(word):
+    
     word.set_stage('Gallo-Romance')
     
     #Word-medial /kʎ, pʎ/ -> /ʎ/
@@ -311,8 +311,8 @@ def Latin2GalloRomance(word):
 
     return word
 
-def Latin2IberianRomance(word):
-    word = Latin2WesternRomance(word)
+def IberianRomance(word):
+    
     word.set_stage('Ibero-Romance')
 
     #Intertonic /e, o/ raise to /i, u/
@@ -423,8 +423,8 @@ def Latin2IberianRomance(word):
     return word
 
 
-def Latin2Spanish(word):
-    word = Latin2IberianRomance(word)
+def Spanish(word):
+    
 
     #OLD SPANISH
     word.set_stage('Old Spanish')
@@ -600,8 +600,8 @@ def Latin2Spanish(word):
     return word
 
 
-def Latin2GalicianPortuguese(word):
-    word = Latin2IberianRomance(word)
+def GalicianPortuguese(word):
+    
     word.set_stage('Galician-Portuguese')
 
     #/sʲ, zʲ/ -> /ʃ, ʒ/
@@ -683,8 +683,8 @@ def Latin2GalicianPortuguese(word):
 
     return word
 
-def Latin2Galician(word):
-    word = Latin2GalicianPortuguese(word)
+def Galician(word):
+    
     word.set_stage('Medieval Galician')
     word.set_stage('Modern Galician')
 
@@ -720,11 +720,11 @@ def Latin2Galician(word):
 
     return word
 
-def Latin2Portuguese(word, dialect='PRT'):
+def Portuguese(word, dialect='PRT'):
     if dialect not in {'PRT', 'BRA'}:
         raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
 
-    word = Latin2GalicianPortuguese(word)
+    
     word.set_stage('Old Portuguese')
 
     #/ã/ -> /ɐ̃/
@@ -809,8 +809,8 @@ def Latin2Portuguese(word, dialect='PRT'):
 
     return word
 
-def Latin2OccitanoRomance(word):
-    word = Latin2GalloRomance(word)
+def OccitanoRomance(word):
+    
     word.set_stage('Occitano-Romance')
 
     #Fortition: Intervocalic /j/ -> /ʝ/
@@ -880,8 +880,8 @@ def Latin2OccitanoRomance(word):
 
     return word
 
-def Latin2Catalan(word):
-    word = Latin2OccitanoRomance(word)
+def Catalan(word):
+    
     word.set_stage('Catalan')
 
     #Intertonic /e, o/ raise to /i, u/
@@ -951,8 +951,8 @@ def Latin2Catalan(word):
 
     return word
 
-def Latin2Occitan(word):
-    word = Latin2OccitanoRomance(word)
+def Occitan(word):
+    
     word.set_stage('Occitan')
 
     #/kw, ɡw/ -> /k, ɡ/
@@ -1010,8 +1010,7 @@ def Latin2Occitan(word):
 
     return word
 
-def Latin2OldFrench(word):
-    word = Latin2GalloRomance(word)
+def OldFrench(word):
 
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
@@ -1347,9 +1346,8 @@ def Latin2OldFrench(word):
 
     return word
 
-def Latin2MiddleFrench(word, metropolitan=True):
-    word = Latin2OldFrench(word)
-
+def MiddleFrench(word, metropolitan=True):
+    
     #MIDDLE FRENCH, c. 1500
     word.set_stage('Middle French')
 
@@ -1380,8 +1378,7 @@ def Latin2MiddleFrench(word, metropolitan=True):
     
     return word
 
-def Latin2ModernFrench(word, metropolitan=True):
-    word = Latin2MiddleFrench(word, metropolitan=metropolitan)
+def ModernFrench(word, metropolitan=True):
 
     #EARLY MODERN FRENCH, c. 1700
     word.set_stage('Early Modern French')
@@ -1472,8 +1469,8 @@ def Latin2ModernFrench(word, metropolitan=True):
 
     return word
 
-def Latin2ItaloDalmatian(word):
-    word = Latin2ItaloWesternRomance(word)
+def ItaloDalmatian(word):
+    
     word.set_stage('Italo-Dalmatian')
 
     #/ŋ[kɡ]/ lengthens preceding vowel
@@ -1659,14 +1656,14 @@ def Latin2ItaloDalmatian(word):
     return word
 
 
-def Latin2Italian(word):
-    word = Latin2ItaloDalmatian(word)
+def Italian(word):
+    
     word.set_stage('Italian')
 
     return word
 
-def Latin2Sicilian(word):
-    word = Latin2ItaloDalmatian(word)
+def Sicilian(word):
+    
     word.set_stage('Sicilian')
 
     #/pj, kj/ palatalize to /cj/
@@ -1698,8 +1695,8 @@ def Latin2Sicilian(word):
 
     return word
 
-def Latin2EasternRomance(word):
-    word = Latin2ContinentalRomance(word)
+def EasternRomance(word):
+    
     word.set_stage('Eastern Romance')
 
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
@@ -1725,8 +1722,8 @@ def Latin2EasternRomance(word):
 
     return word
 
-def Latin2Romanian(word):
-    word = Latin2EasternRomance(word)
+def Romanian(word):
+    
     word.set_stage('Romanian')
 
     #velar palatalization
@@ -1755,8 +1752,8 @@ def Latin2Romanian(word):
 
     return word
 
-def Latin2Sardinian(word, dialect='LOGUDORESE'):
-    word = Latin2Romance(word)
+def Sardinian(word, dialect='LOGUDORESE'):
+    
     word.set_stage('Sardinian')
 
     #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
@@ -1871,6 +1868,86 @@ def Latin2Sardinian(word, dialect='LOGUDORESE'):
     word.sub(r'([ptks])\1', r'\1', description='De-gemination of voiceless consonants')
 
     return word
+
+
+#Full paths from Latin to daughter languages
+def Latin2Sardinian(word):
+    return Sardinian(
+        ProtoRomance(word))
+
+def Latin2Romanian(word):
+    return Romanian(
+        EasternRomance(
+            ContinentalRomance(
+                ProtoRomance(word))))
+
+def Latin2Sicilian(word):
+    return Sicilian(
+        ItaloDalmatian(
+            ItaloWesternRomance(
+                ContinentalRomance(
+                    ProtoRomance(word)))))
+
+def Latin2Italian(word):
+    return Italian(
+        ItaloDalmatian(
+            ItaloWesternRomance(
+                ContinentalRomance(
+                    ProtoRomance(word)))))
+
+def Latin2ModernFrench(word):
+    return ModernFrench(
+        MiddleFrench(
+            OldFrench(
+                GalloRomance(
+                    WesternRomance(
+                        ItaloWesternRomance(
+                            ContinentalRomance(
+                                ProtoRomance(word))))))))
+
+def Latin2Occitan(word):
+    return Occitan(
+        OccitanoRomance(
+            GalloRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
+
+def Latin2Catalan(word):
+    return Catalan(
+        OccitanoRomance(
+            GalloRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
+
+def Latin2Spanish(word):
+    return Spanish(
+        IberianRomance(
+            WesternRomance(
+                ItaloWesternRomance(
+                    ContinentalRomance(
+                        ProtoRomance(word))))))
+
+def Latin2Galician(word):
+    return Galician(
+        GalicianPortuguese(
+            IberianRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
+
+def Latin2Portuguese(word):
+    return Portuguese(
+        GalicianPortuguese(
+            IberianRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
 
 
 if __name__ == "__main__":

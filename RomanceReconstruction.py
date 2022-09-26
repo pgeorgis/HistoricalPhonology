@@ -1044,6 +1044,9 @@ def OldFrench(word):
     #Fortition: /ʝ/ -> /ʤ/
     word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')
 
+    #/ɔ/ raised to /o/ before /β/
+    word.sub('ɔ(?=β)', 'o', description='/ɔ/ raised to /o/ before /β/')
+
     #/β/ -> /v/
     word.sub('β', 'v')
 
@@ -1451,6 +1454,9 @@ def ModernFrench(word, metropolitan=True):
 
     #/r/ -> /ʁ/
     word.sub('r+', 'ʁ')
+
+    #/ʁj/ -> /ʁij/
+    word.sub('ʁj', 'ʁij', description='/i/ inserted to break up /ʁj/')
 
     #/aʁ/ -> /ɛʁ/ (intervening /ajr/ stage at some point?), uvular /ʁ/ causes surrounding vowels to raise
     #word.sub('aʁ', 'ɛʁ', description='/a/ -> /ɛ/ before /ʁ/')

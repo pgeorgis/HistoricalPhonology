@@ -1071,15 +1071,11 @@ def OldFrench(word):
     #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant
     word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]{1}ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
-    #/j/ ejected from /ʎ/ onto end of preceding syllable with back/low(?) vowel
-    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ])', r'\1\2j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
+    #/j/ ejected from palatals /ʎ, ʣ, ʦ, rʲ/ (?) onto end of preceding syllable with back/low(?) vowel
+    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ]|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
-    word.multisub(
-        patterns=['ˈajrʲ', 'ajrʲ'], #'r(?=jˈ?arʲ)'],
-        repls=['jˈarʲ', 'jarʲ'],# 'ri'],
-        description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/'
-    )
+    word.sub(r'(ˈ)?a(ː)?jrʲ', r'j\1a\2rʲ', description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/')
 
     #Word medial palatalized labials become affricates
     #/pʲ, fʲ/ -> /ʧ/
@@ -1222,10 +1218,12 @@ def OldFrench(word):
 
     #Vowel changes before /r/ (unsure)
     word.multisub(
-        patterns=['er$', 'ar$', 'ɛjr'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'ajr', 'jɛr'],
-        description='Vowel changes before /r/: /er, ar~ɛr, ɛjr/ -> /ejr, er, jɛr/'
+        patterns=['er$', 'ɛjr'], #as with /ajr/ after palatalization spreading
+        repls=['ejr', 'jɛr'],
+        description='Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/'
     )
+    word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
+    word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')
 
     #Loss of dental fricatives /θ, ð/ 
     word.multisub(

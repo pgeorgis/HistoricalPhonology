@@ -1319,6 +1319,9 @@ def OldFrench(word):
     word.sub(r'aj', r'ɛ', description='/aj/ -> /ɛ/')
     word.sub(r'ãj', r'ɛ̃', description='/ãj/ -> /ɛ̃j/ -> /ɛ̃/')
 
+    #/ɛw/ -> /ɛaw/
+    word.sub('ɛw', 'ɛaw', description='/ɛw/ -> /ɛaw/')
+
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
     
@@ -1356,7 +1359,7 @@ def OldFrench(word):
 
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
     word.sub_syl('(?<![jw])ɛl', 'ɛal', syl_type='CLOSED', description='/ɛl/ -> /ɛal/ in closed syllables')
-    
+
     #/wɛl/ -> /wɛw/ in non-final closed syllables, then /wɛw/ dissimilates to /jɛw/
     word.sub_syl('(?<=[wj])ɛl(?!$)', 'ɛw', syl_type='CLOSED', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
     #word.sub('(?<=[wj])ɛl(?=$|[ptkbdɡfvszʃʒnmŋ]{2,}|[ʦʧʤ])', 'ɛw', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
@@ -1447,9 +1450,6 @@ def ModernFrench(word, metropolitan=True):
 
     #/ʎ/ -> /l/ except after /i, j/ (unsure)
     word.sub('(?<![ij])ʎ', 'l', description='Depalatalization: /ʎ/ -> /l/ except after /i, j/')
-
-    #/ɛw/ -> /o/
-    word.sub('ɛw', 'o', description='/ɛw/ -> /o/')
 
     #MODERN FRENCH, c. 2000
     word.set_stage('Modern French')

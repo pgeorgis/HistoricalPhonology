@@ -281,6 +281,7 @@ def GalloRomance(word):
         #Add schwa between two word-final consonants
         form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
+        form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
@@ -1129,10 +1130,21 @@ def OldFrench(word):
     word.sub('(?<=[ɲʎ])s', 'ʦ', description='/t/ epenthesis between /ɲ, ʎ/ and /s/')
 
     #/ɲ, ʎ/ de-palatalize to /jn, l/ when word-final (except if /j/ precedes) or before another consonant
+    # word.multisub(
+    #     patterns=['ɲ(?=$|[^ˈaeɛəioɔuy])', '(?<!j)ʎ(?=$|[^ˈaeɛəioɔuy])'],
+    #     repls=['jn', 'l'], 
+    #     description='/ɲ, ʎ/ de-palatalize to /jn, l/ word-finally or before another consonant'
+    # )
+
+    #/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+    word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈa(?=[mn][^mn]?$)', r'ˈaj', syl_type='CLOSED', description='/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal')
+
+    #/ɲ, ʎ/ depalatalize to /n, l/ in syllable coda
     word.multisub(
-        patterns=['ɲ(?=$|[ptkbdɡʦʧʤfθðsʃhvzʒrlʎjmnɲŋ])', 'ʎ(?=[ptkbdɡʦʧʤfθðsʃhvzʒrlʎjmnɲŋ])', '(?<!j)ʎ$'],
-        repls=['jn', 'l', 'l'], 
-        description='/ɲ, ʎ/ de-palatalize to /jn, l/ word-finally or before another consonant'
+        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu][^j]?)ʎ(.*)$'],
+        repls=[r'\1jn\2', r'\1l\2'],
+        syl_type='CLOSED',
+        description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
     )
 
     #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
@@ -1294,7 +1306,8 @@ def OldFrench(word):
     #     description='/aj, Jaj/ -> /ɛ, i/'
     # ) #multisub not working here for some reason
     word.sub('(?<=[ʃʒj])aj', 'i', description='/Jaj/ -> /i/')
-    word.sub('aj', 'ɛ', description='/aj/ -> /ɛ/')
+    word.sub(r'aj', r'ɛ', description='/aj/ -> /ɛ/')
+    word.sub(r'ãj', r'ɛ̃', description='/ãj/ -> /ɛ̃j/ -> /ɛ̃/')
 
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
@@ -1386,7 +1399,8 @@ def MiddleFrench(word, metropolitan=True):
     word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/')
 
     #/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables
-    word.sub('[eɛ]̃(?=[ptkbdɡfvszʃʒnmŋlʎrjw])', 'ɑ̃', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
+    #word.sub('[eɛ]̃(?=[ptkbdɡfvszʃʒnmŋlʎrjw])', 'ɑ̃', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
+    word.sub(r'[eɛ]̃([^ˈaeɛəioɔuy])(?=[ˈaeɛəioɔuy]|$)', r'ɑ̃\1', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
 
     #/uN/ -> /ɔN/
     word.sub('u(?=[nmɲŋ])', 'ɔ', description='/uN/ -> /ɔN/')

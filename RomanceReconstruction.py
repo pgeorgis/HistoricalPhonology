@@ -1072,7 +1072,7 @@ def OldFrench(word):
     word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]{1}ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #/j/ ejected from /ʎ/ onto end of preceding syllable with back/low(?) vowel
-    word.sub(r'([aoɔu]ː?)(?=ʎ)', r'\1j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
+    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ])', r'\1\2j', description='Palatalization spreading: /Aʎ/ -> /Ajʎ/')
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.multisub(
@@ -1182,9 +1182,6 @@ def OldFrench(word):
         use_context=True,
         description='Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/'
     )
-
-    #word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))', r'ˈɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
-    #word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))', r'ˈã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
@@ -1434,6 +1431,11 @@ def ModernFrench(word, metropolitan=True):
     #/wɛ/ -> /wa/ (not nasalized)
     word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ -> /wa/')
 
+    #Raise oral vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+    word.sub_syl('ɛ$', 'e', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    #word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+
     #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
     word.sub('[pts]$', '', description='Deletion of most final consonants')
 
@@ -1482,11 +1484,6 @@ def ModernFrench(word, metropolitan=True):
     if metropolitan:
         #/ɛː/ -> /ɛ/
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
-
-    #Raise oral vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
-    word.sub_syl('ɛ$', 'e', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
-    #word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
-    word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
     word.sub_syl(r'e([^̃jw])', r'ɛ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')

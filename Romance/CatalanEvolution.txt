@@ -1,4 +1,4 @@
-CATALAN: 63.4% [111/175] (average 7.2 changes)
+CATALAN: 63.5% [113/178] (average 7.2 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -36,6 +36,27 @@ STAGE 3: CATALAN
 ʒˈe > ʒˈə	Chain vowel shift: /e/ -> /ə/
 ʒˈə > ʒˈɛ	Chain vowel shift: stressed /ə/ -> /ɛ/
 ʒˈɛ		Final form
+
+"ICE": /ɡɫˈakiʊ̃/ <*glacium>
+	>CATALAN: */ɡlˈaw/ - /ɡlˈas/ <glaç>
+ɡɫˈakiʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɫˈakiʊ̃ > ɡlˈakiʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ɡlˈakiʊ̃ > ɡlˈakjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+ɡlˈakjʊ̃ > ɡlˈakjʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡlˈakjʊ > ɡlˈakʲʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+ɡlˈakʲʊ > ɡlˈakʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ɡlˈakʲo > ɡlˈaʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ɡlˈaʦo > ɡlˈaːʦo	Lengthening of vowels in stressed, open syllables
+ɡlˈaːʦo > ɡlˈaːʦ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+ɡlˈaːʦ > ɡlˈaʦ	Loss of Gallo-Romance vowel length
+STAGE 6: CATALAN
+ɡlˈaʦ > ɡlˈaw	/ʦ/ -> /w/ in syllable coda
+ɡlˈaw		Final form
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>CATALAN: */əjdˈa/ - /əʒuðˈa/ <ajudar>
@@ -418,27 +439,6 @@ STAGE 7: CATALAN
 ʒeɲʒˈiβa > ʒəɲʒˈiβa	Chain vowel shift: /e/ -> /ə/
 ʒəɲʒˈiβa > ʒəɲʒˈiβə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʒəɲʒˈiβə		Final form
-
-"ICE": /ɡɫˈakiʊ̃/ <*glacium>
-	>CATALAN: */ɡlˈaw/ - /ɡlˈas/ <glaç>
-ɡɫˈakiʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡɫˈakiʊ̃ > ɡlˈakiʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-ɡlˈakiʊ̃ > ɡlˈakjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-ɡlˈakjʊ̃ > ɡlˈakjʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-ɡlˈakjʊ > ɡlˈakʲʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-ɡlˈakʲʊ > ɡlˈakʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ɡlˈakʲo > ɡlˈaʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
-STAGE 4: GALLO-ROMANCE
-ɡlˈaʦo > ɡlˈaːʦo	Lengthening of vowels in stressed, open syllables
-ɡlˈaːʦo > ɡlˈaːʦ	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-ɡlˈaːʦ > ɡlˈaʦ	Loss of Gallo-Romance vowel length
-STAGE 6: CATALAN
-ɡlˈaʦ > ɡlˈaw	/ʦ/ -> /w/ in syllable coda
-ɡlˈaw		Final form
 
 "GRASS": /hˈɛrba/ <herba>
 	>CATALAN: */ˈɛrβə/ - /ˈerβə/ <herba>
@@ -1039,6 +1039,22 @@ STAGE 5: CATALAN
 rˈoʤe > rˈoʤə	Chain vowel shift: /e/ -> /ə/
 rˈoʤə		Final form
 
+"SACRED": /sˈaːŋktʊ̃/ <sānctum>
+	>CATALAN: */sˈaŋtə/ - /sˈant/ <sant>
+sˈaːŋktʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːŋktʊ̃ > sˈaŋktʊ̃	Loss of vowel length distinctions
+sˈaŋktʊ̃ > sˈaŋktʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈaŋktʊ > sˈaŋkto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+sˈaŋkto > sˈaŋkt	Loss of final unstressed vowels except /a/
+sˈaŋkt > sˈaŋkte	Resolve word-final clusters by inserting /e/
+STAGE 4: CATALAN
+sˈaŋkte > sˈaŋte	Deletion of certain word-final consonants
+sˈaŋte > sˈaŋtə	Chain vowel shift: /e/ -> /ə/
+sˈaŋtə		Final form
+
 "KNOW-SBJ-1SG": /sˈapiã/ <sapiam>
 	>CATALAN: */sˈapjə/ - /sˈapiɣə/ <sàpiga>
 sˈapiã		Etymon
@@ -1393,6 +1409,22 @@ awsˈɛʎ > ɔsˈɛʎ	/aw/ -> /ɔ/
 ɔsˈɛʎ > ɔsˈeʎ	Chain vowel shift: /ɛ/ -> /e/
 ɔsˈeʎ > usˈeʎ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 usˈeʎ		Final form
+
+"BATH": /bˈaneʊ̃/ <baneum>
+	>CATALAN: /bˈaɲ/ <bany> (7 changes)
+bˈaneʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈaneʊ̃ > bˈanjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+bˈanjʊ̃ > bˈaɲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+bˈaɲʊ̃ > bˈaɲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+bˈaɲʊ > bˈaɲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+bˈaɲo > bˈaːɲo	Lengthening of vowels in stressed, open syllables
+bˈaːɲo > bˈaːɲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+bˈaːɲ > bˈaɲ	Loss of Gallo-Romance vowel length
+bˈaɲ		Final form
 
 "BEAUTIFUL (F)": /bˈɛlʲlʲã/ <bellam>
 	>CATALAN: /bˈeʎə/ <bella> (5 changes)
@@ -2811,6 +2843,23 @@ sˈaŋɡ > sˈaŋk	Final obstruent devoicing
 STAGE 4: CATALAN
 sˈaŋk > sˈaŋ	Deletion of certain word-final consonants
 sˈaŋ		Final form
+
+"HEALTHY": /sˈaːnʊ̃/ <sānum>
+	>CATALAN: /sˈa/ <sa> (7 changes)
+sˈaːnʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːnʊ̃ > sˈanʊ̃	Loss of vowel length distinctions
+sˈanʊ̃ > sˈanʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈanʊ > sˈano	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+sˈano > sˈaːno	Lengthening of vowels in stressed, open syllables
+sˈaːno > sˈaːn	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+sˈaːn > sˈan	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+sˈan > sˈa	Deletion of certain word-final consonants
+sˈa		Final form
 
 "WISE": /sˈapɪdʊ̃/ <sapidum>
 	>CATALAN: /sˈaβi/ <savi> (10 changes)

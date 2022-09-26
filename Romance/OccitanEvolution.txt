@@ -1,4 +1,4 @@
-OCCITAN: 66.5% [113/170] (average 6.6 changes)
+OCCITAN: 66.5% [115/173] (average 6.6 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>OCCITAN: */ʒˈe/ - /jˈew/ <ieu>
@@ -13,6 +13,25 @@ STAGE 2: OCCITANO-ROMANCE
 ʤˈeː > ʤˈe	Loss of Gallo-Romance vowel length
 ʤˈe > ʒˈe	Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
 ʒˈe		Final form
+
+"ICE": /ɡɫˈakiʊ̃/ <*glacium>
+	>OCCITAN: */ɡlˈaʦ/ - /ɡlˈas/ <glaç>
+ɡɫˈakiʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɫˈakiʊ̃ > ɡlˈakiʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ɡlˈakiʊ̃ > ɡlˈakjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+ɡlˈakjʊ̃ > ɡlˈakjʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡlˈakjʊ > ɡlˈakʲʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+ɡlˈakʲʊ > ɡlˈakʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ɡlˈakʲo > ɡlˈaʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ɡlˈaʦo > ɡlˈaːʦo	Lengthening of vowels in stressed, open syllables
+ɡlˈaːʦo > ɡlˈaːʦ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+ɡlˈaːʦ > ɡlˈaʦ	Loss of Gallo-Romance vowel length
+ɡlˈaʦ		Final form
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>OCCITAN: */ajdˈa/ - /aʒyðˈa/ <ajudar>
@@ -410,25 +429,6 @@ STAGE 7: OCCITAN
 ʒeɲʒˈiva > ʒenʒˈiva	Depalatalization of /ɲ/ in word-medial syllable coda
 ʒenʒˈiva > ʒenʒˈivɔ	Word-final unstressed /a/ -> /ɔ/
 ʒenʒˈivɔ		Final form
-
-"ICE": /ɡɫˈakiʊ̃/ <*glacium>
-	>OCCITAN: */ɡlˈaʦ/ - /ɡlˈas/ <glaç>
-ɡɫˈakiʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡɫˈakiʊ̃ > ɡlˈakiʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-ɡlˈakiʊ̃ > ɡlˈakjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-ɡlˈakjʊ̃ > ɡlˈakjʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-ɡlˈakjʊ > ɡlˈakʲʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-ɡlˈakʲʊ > ɡlˈakʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ɡlˈakʲo > ɡlˈaʦo	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
-STAGE 4: GALLO-ROMANCE
-ɡlˈaʦo > ɡlˈaːʦo	Lengthening of vowels in stressed, open syllables
-ɡlˈaːʦo > ɡlˈaːʦ	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-ɡlˈaːʦ > ɡlˈaʦ	Loss of Gallo-Romance vowel length
-ɡlˈaʦ		Final form
 
 "MAN": /hˈɔmɪnɛ̃/ <hominem>
 	>OCCITAN: */ˈɔmm/ - /ˈɔme/ <òme>
@@ -904,6 +904,19 @@ sˈalsa > sˈawsa	/l/ -> /w/ in syllable coda after back vowels
 sˈawsa > sˈawsɔ	Word-final unstressed /a/ -> /ɔ/
 sˈawsɔ		Final form
 
+"SACRED": /sˈaːŋktʊ̃/ <sānctum>
+	>OCCITAN: */sˈaŋkte/ - /sˈan/ <sant>
+sˈaːŋktʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːŋktʊ̃ > sˈaŋktʊ̃	Loss of vowel length distinctions
+sˈaŋktʊ̃ > sˈaŋktʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈaŋktʊ > sˈaŋkto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+sˈaŋkto > sˈaŋkt	Loss of final unstressed vowels except /a/
+sˈaŋkt > sˈaŋkte	Resolve word-final clusters by inserting /e/
+sˈaŋkte		Final form
+
 "BLOOD": /sˈaŋɡʷɛ̃/ <sanguem>
 	>OCCITAN: */sˈaŋk/ - /sˈaŋ/ <sang>
 sˈaŋɡʷɛ̃		Etymon
@@ -1263,6 +1276,22 @@ awʦˈɛll > awsˈɛll	Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, �
 STAGE 6: OCCITAN
 awsˈɛll > awsˈɛl	Degemination of /l, n/
 awsˈɛl		Final form
+
+"BATH": /bˈaneʊ̃/ <baneum>
+	>OCCITAN: /bˈaɲ/ <banh> (7 changes)
+bˈaneʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈaneʊ̃ > bˈanjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+bˈanjʊ̃ > bˈaɲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+bˈaɲʊ̃ > bˈaɲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+bˈaɲʊ > bˈaɲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+bˈaɲo > bˈaːɲo	Lengthening of vowels in stressed, open syllables
+bˈaːɲo > bˈaːɲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+bˈaːɲ > bˈaɲ	Loss of Gallo-Romance vowel length
+bˈaɲ		Final form
 
 "BEAUTIFUL (F)": /bˈɛlʲlʲã/ <bellam>
 	>OCCITAN: /bˈɛlɔ/ <bèla> (4 changes)
@@ -2634,6 +2663,23 @@ salˈuːt > salˈut	Loss of Gallo-Romance vowel length
 STAGE 5: OCCITAN
 salˈut > salˈyt	/u/ -> /y/
 salˈyt		Final form
+
+"HEALTHY": /sˈaːnʊ̃/ <sānum>
+	>OCCITAN: /sˈa/ <san> (7 changes)
+sˈaːnʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːnʊ̃ > sˈanʊ̃	Loss of vowel length distinctions
+sˈanʊ̃ > sˈanʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈanʊ > sˈano	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+sˈano > sˈaːno	Lengthening of vowels in stressed, open syllables
+sˈaːno > sˈaːn	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+sˈaːn > sˈan	Loss of Gallo-Romance vowel length
+STAGE 5: OCCITAN
+sˈan > sˈa	Deletion of certain word-final consonants
+sˈa		Final form
 
 "KNOW-SBJ-1SG": /sˈapiã/ <sapiam>
 	>OCCITAN: /sˈapjɔ/ <sàpia> (5 changes)

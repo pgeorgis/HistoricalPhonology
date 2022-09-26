@@ -235,8 +235,8 @@ def GalloRomance(word):
     # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
-    word.sub_syl('ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
-    word.sub_syl('ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
+    word.sub_syl('(?<!r)ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
+    word.sub_syl('(?<!r)ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
@@ -865,12 +865,19 @@ def OccitanoRomance(word):
         description='Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally'
     )
 
+    #/zʲ/ -> /rʲ/ -> /jr/
+    word.sub('zʲ', 'jr', description='/zʲ/ -> /rʲ/ -> /jr/')
+
     #Loss of palatalization elsewhere
     word.multisub(
         patterns=[r'^(.{1})ʲ', 'ʲ$', 'ʲ'], 
         repls=[r'\1', '', 'j'], 
         description='Loss of remaining palatalization'
     )
+
+    #Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/
+    word.sub(r'(ˈ?[aeɛəoɔu])(ː)?jr', r'j\1\2r', description='Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/')
+
 
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
@@ -891,7 +898,7 @@ def OccitanoRomance(word):
         description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/'
     )
     #/r/ in coda
-    word.sub_syl('(?<=[aeɛəioɔuw])ɾ', 'r', syl_type='CLOSED', description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
+    word.sub_syl('(?<=[aeɛəioɔuw])ɾ(?!j)', 'r', syl_type='CLOSED', use_context=True, description='/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
 
     return word
 

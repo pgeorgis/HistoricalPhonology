@@ -138,11 +138,18 @@ def WesternRomance(word):
         description='Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/'
     )
 
+    #/ŋ, l, s/ palatalized when preceding palatalized velar
+    word.multisub(
+        patterns=['ŋ(?=[kɡ]ʲ)', 'l(?=[kɡ]ʲ)', 's(?=[kɡ]ʲ)'],
+        repls=['ɲ', 'ʎ', 'sʲ'],
+        description='/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar'
+    )
+
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
-        patterns=['ŋkʲ', 'ŋɡʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
-        repls=['nʧ', 'nʤ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, nɡʲ/ -> /ʦ, ʣ, nʧ, nʤ/'
+        patterns=['ɲkʲ', 'ɲɡʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
+        repls=['ɲʧ', 'ɲʤ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/'
     )
 
     def FirstLenition(form):
@@ -272,7 +279,7 @@ def GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa between two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
 
         #Excepted: two of the same consonant
@@ -430,8 +437,8 @@ def Spanish(word):
     #OLD SPANISH
     word.set_stage('Old Spanish')
 
-    #/nʒ/ -> /nʣ/
-    word.sub('nʒ', 'nz̪')
+    #/ɲʒ/ -> /nz̪/
+    word.sub('[nɲ]ʒ', 'nz̪')
 
     #/v/ deleted between /i/ and unstressed vowel
     word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
@@ -615,9 +622,9 @@ def GalicianPortuguese(word):
     #Diphthongization before palatal obstruents (other vowels?)
     word.sub('ɛ(?=[ʃʒ])', 'ɛj', description='Diphthongization before palatal obstruents')
 
-    #/m, n/ -> /ŋ/ intervocalically and in syllable coda
+    #/n, ɲ/ -> /ŋ/ intervocalically and in syllable coda
     word.multisub(
-        patterns=['(?<=[aeɛioɔu])[n](?=[aeɛioɔu])', '[mn]$', '[mn](?!ˈ?[aeɛioɔu])'],
+        patterns=['(?<=[aeɛioɔu])[n](?=[aeɛioɔu])', '[mn]$', '[mnɲ](?!ˈ?[aeɛioɔu])'],
         repls=['ŋ', 'ŋ', 'ŋ'],
         description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
     )
@@ -1003,6 +1010,7 @@ def Occitan(word):
 
     #Depalatalization of /ʎ/ in syllable coda
     word.sub_syl('(?<!^)ʎ', 'l', syl_type='CLOSED', description='Depalatalization of /ʎ/ in syllable coda')
+    word.sub_syl('(?<!^)ɲ(?!$)', 'n', syl_type='CLOSED', use_context=True, description='Depalatalization of /ɲ/ in word-medial syllable coda')
 
     #Unstressed vowel reduction
     word.multisub(
@@ -1018,6 +1026,13 @@ def OldFrench(word):
 
     #EARLY OLD FRENCH
     word.set_stage('Early Old French')
+
+    #/ʧr, ʤr/ -> /tr, dr/ (e.g. plaindre, naître, tordre, vaincre)
+    word.multisub(
+        patterns=['ʧr', 'ʤr'],
+        repls=['tr', 'dr'],
+        description='/ʧr, ʤr/ -> /tr, dr/'
+    )
 
     #/ʣ/ merges with /ʦ/
     word.sub('ʣ', 'ʦ', description='/ʣ/ merges with /ʦ/')

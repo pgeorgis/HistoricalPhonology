@@ -1445,9 +1445,6 @@ def ModernFrench(word, metropolitan=True):
     #/ɛw/ -> /ø/ in late closed syllables 
     word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')
 
-    #Loss of long vowels except /ɛː/
-    word.sub('(?<!ɛ)ː', '', description='Loss of long vowels except /ɛː/')
-
     #/ʎ/ -> /l/ except after /i, j/ (unsure)
     word.sub('(?<![ij])ʎ', 'l', description='Depalatalization: /ʎ/ -> /l/ except after /i, j/')
 
@@ -1465,6 +1462,12 @@ def ModernFrench(word, metropolitan=True):
     
     #Elision of final /ə/ except where a 3-consonant cluster at the end of the word would be produced
     word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ])ə$', '', description='Elision of final /ə/ except after illicit consonant clusters')
+
+    #/ɛ/ -> /e/ in word-medial open syllables
+    word.sub_syl('ɛː?(?=[^̃]+)', 'e', syl_type='OPEN', g_open=False, description='/ɛ/ -> /e/ in word-medial open syllables')
+
+    #Loss of long vowels except /ɛː/
+    word.sub('(?<!ɛ)ː', '', description='Loss of long vowels except /ɛː/')
 
     #Collapse of hiatus: /əV/ -> /V/, /Və/ -> /V/
     word.multisub(

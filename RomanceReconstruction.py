@@ -60,6 +60,9 @@ def ProtoRomance(word):
     #/tl/ -> /kl/
     word.sub('tl', 'kl', description='/tl/ -> /kl/')
 
+    #Consonant cluster reduction
+    word.sub(r'[nŋ][kɡ]([td])', r'n\1', description='Consonant cluster reduction')
+
     #Loss of final -(u/i)s suffix
     #word.sub('(?<=[ʊɪ])s$', '', description='Loss of nominative -(u/i)s suffix')
 

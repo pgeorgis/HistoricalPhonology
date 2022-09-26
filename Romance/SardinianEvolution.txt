@@ -1,4 +1,4 @@
-SARDINIAN: 96.4% [106/110] (average 3.9 changes)
+SARDINIAN: 97.3% [107/110] (average 3.9 changes)
 
 "HEART": /kˈɔrɛ̃/ <corem>
 	>SARDINIAN: */kˈore/ - /kˈoro/ <coro>
@@ -28,18 +28,6 @@ STAGE 2: SARDINIAN
 rˈeɡɛ > rˈeɡe	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 rˈeɡe > rˈeɣe	Intervocalic lenition of voiced stops /b, d, ɡ/ -> /β, ð, ɣ/
 rˈeɣe		Final form
-
-"SACRED": /sˈaːŋktʊ̃/ <sānctum>
-	>SARDINIAN: */sˈaŋtu/ - /sˈantu/ <santu>
-sˈaːŋktʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaːŋktʊ̃ > sˈaŋktʊ̃	Loss of vowel length distinctions
-sˈaŋktʊ̃ > sˈaŋktʊ	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-sˈaŋktʊ > sˈaŋktu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
-sˈaŋktu > sˈaŋttu	Simplification of consonant clusters
-sˈaŋttu > sˈaŋtu	De-gemination of voiceless consonants
-sˈaŋtu		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>SARDINIAN: /ɡˈatu/ <gatu> (3 changes)
@@ -996,6 +984,17 @@ STAGE 2: SARDINIAN
 kˈiŋkʷɛ > kˈiŋkʷe	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
 kˈiŋkʷe > kˈimbe	Labialized /kʷ, ɡʷ/ -> /b(b)/
 kˈimbe		Final form
+
+"SACRED": /sˈaːŋktʊ̃/ <sānctum>
+	>SARDINIAN: /sˈantu/ <santu> (4 changes)
+sˈaːŋktʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːŋktʊ̃ > sˈaŋktʊ̃	Loss of vowel length distinctions
+sˈaŋktʊ̃ > sˈantʊ̃	Consonant cluster reduction
+sˈantʊ̃ > sˈantʊ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+sˈantʊ > sˈantu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
+sˈantu		Final form
 
 "BLOOD": /sˈaŋɡʷɪnɛ̃/ <sanguinem>
 	>SARDINIAN: /sˈambine/ <sambine> (4 changes)

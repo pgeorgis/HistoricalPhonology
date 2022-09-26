@@ -1171,10 +1171,20 @@ def OldFrench(word):
         description='Vowel nasalization'
     )
 
-    #Nasal vowel shifts in late closed syllables (Vulgar Latin: CVCV, Gallo-Romance: CVC)
-    #word.sub_syl(r'(?<=[ʧʤʃʒjʎɲ])(ˈ)?ã(?=[nɲŋ]$)', r'j\1ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãN/ -> /Cjɛ̃N/')
-    word.sub_syl('ã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|ˈ?[aeɛəioɔuy]))', 'ɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
-    word.sub_syl('ẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|ˈ?[aeɛəioɔuy]))', 'ã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
+    #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal 
+    word.multisub(
+        patterns=[
+            r'(?<![jʎɲʃʒʧʤʣʦ])ˈã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
+            r'(?<![jʎɲʃʒʧʤʣʦ])ˈẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))'
+        ],
+        repls=[r'ˈɛ̃', r'ˈã'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/'
+    )
+
+    #word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))', r'ˈɛ̃', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CãC/ -> /Cɛ̃C/')
+    #word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))', r'ˈã', syl_type='CLOSED', use_context=True, description='Nasal vowel shifts in late closed syllables: /CẽC/ -> /CãC/')
 
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')

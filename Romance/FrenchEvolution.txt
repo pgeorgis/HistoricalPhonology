@@ -1,4 +1,4 @@
-FRENCH: 77.2% [142/184] (average 10.9 changes)
+FRENCH: 78.3% [144/184] (average 10.9 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -480,26 +480,6 @@ STAGE 9: MODERN METROPOLITAN FRENCH
 ʒœ̃ > ʒɛ̃	Metropolitan merger of /œ̃/ with /ɛ̃/
 ʒɛ̃		Final form
 
-"WOOL": /ɫˈaːna/ <lāna>
-	>FRENCH: */lan/ - /lɛn/ <laine>
-ɫˈaːna		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈaːna > ɫˈana	Loss of vowel length distinctions
-ɫˈana > lˈana	Neutralization of /ɫ, lʲ/ -> /l/
-STAGE 2: GALLO-ROMANCE
-lˈana > lˈaːna	Lengthening of vowels in stressed, open syllables
-STAGE 3: EARLY OLD FRENCH
-lˈaːna > lˈana	Loss of Gallo-Romance vowel length
-lˈana > lˈãna	Vowel nasalization
-lˈãna > lˈãnə	Unstressed /a/ -> /ə/
-STAGE 4: OLD FRENCH
-lˈãnə > lãnə	Loss of distinctive stress
-STAGE 5: MIDDLE FRENCH
-lãnə > lanə	Denasalization of nasal vowels in open syllables
-STAGE 6: MODERN FRENCH
-lanə > lan	Elision of final /ə/ except after illicit consonant clusters
-lan		Final form
-
 "FIGHT": /ɫˈuːkta/ <lūcta>
 	>FRENCH: */lɥit/ - /lyt/ <lutte>
 ɫˈuːkta		Etymon
@@ -915,26 +895,6 @@ rwiːnə > ʁwiːnə	/r/ -> /ʁ/
 ʁwiːn > ʁwin	Loss of long vowels except /ɛː/
 ʁwin		Final form
 
-"HEALTHY (F)": /sˈaːnã/ <sānam>
-	>FRENCH: */san/ - /sɛn/ <saine>
-sˈaːnã		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaːnã > sˈanã	Loss of vowel length distinctions
-sˈanã > sˈana	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-sˈana > sˈaːna	Lengthening of vowels in stressed, open syllables
-STAGE 3: EARLY OLD FRENCH
-sˈaːna > sˈana	Loss of Gallo-Romance vowel length
-sˈana > sˈãna	Vowel nasalization
-sˈãna > sˈãnə	Unstressed /a/ -> /ə/
-STAGE 4: OLD FRENCH
-sˈãnə > sãnə	Loss of distinctive stress
-STAGE 5: MIDDLE FRENCH
-sãnə > sanə	Denasalization of nasal vowels in open syllables
-STAGE 6: MODERN FRENCH
-sanə > san	Elision of final /ə/ except after illicit consonant clusters
-san		Final form
-
 "SACRED": /sˈaːŋktʊ̃/ <sānctum>
 	>FRENCH: */sɑ̃/ - /sɛ̃/ <saint>
 sˈaːŋktʊ̃		Etymon
@@ -947,7 +907,7 @@ sˈantʊ > sˈanto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: GALLO-ROMANCE
 sˈanto > sˈant	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
-sˈant > sˈajnt	/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+sˈant > sˈajnt	/a/ -> /aj/ before single nasals, unless preceded by palatal
 sˈajnt > sˈãjnt	Vowel nasalization
 STAGE 5: OLD FRENCH
 sˈãjnt > sãjnt	Loss of distinctive stress
@@ -2206,7 +2166,7 @@ fˈamɛ > fˈaːmɛ	Lengthening of vowels in stressed, open syllables
 fˈaːmɛ > fˈaːm	Loss of final unstressed vowels except /a/
 STAGE 3: EARLY OLD FRENCH
 fˈaːm > fˈam	Loss of Gallo-Romance vowel length
-fˈam > fˈajm	/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+fˈam > fˈajm	/a/ -> /aj/ before single nasals, unless preceded by palatal
 fˈajm > fˈãjm	Vowel nasalization
 STAGE 4: OLD FRENCH
 fˈãjm > fãjm	Loss of distinctive stress
@@ -2889,6 +2849,32 @@ STAGE 8: MODERN METROPOLITAN FRENCH
 lɛt > lɛ	Deletion of most final consonants
 lɛ		Final form
 
+"WOOL": /ɫˈaːna/ <lāna>
+	>FRENCH: /lɛn/ <laine> (13 changes)
+ɫˈaːna		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈaːna > ɫˈana	Loss of vowel length distinctions
+ɫˈana > lˈana	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: GALLO-ROMANCE
+lˈana > lˈaːna	Lengthening of vowels in stressed, open syllables
+STAGE 3: EARLY OLD FRENCH
+lˈaːna > lˈana	Loss of Gallo-Romance vowel length
+lˈana > lˈajna	/a/ -> /aj/ before single nasals, unless preceded by palatal
+lˈajna > lˈãjna	Vowel nasalization
+lˈãjna > lˈãjnə	Unstressed /a/ -> /ə/
+STAGE 4: OLD FRENCH
+lˈãjnə > lãjnə	Loss of distinctive stress
+STAGE 5: LATE OLD FRENCH
+lãjnə > lɛ̃nə	/ãj/ -> /ɛ̃j/ -> /ɛ̃/
+STAGE 6: MIDDLE FRENCH
+lɛ̃nə > lɛnə	Denasalization of nasal vowels in open syllables
+STAGE 7: EARLY MODERN FRENCH
+lɛnə > lenə	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+STAGE 8: MODERN FRENCH
+lenə > len	Elision of final /ə/ except after illicit consonant clusters
+len > lɛn	Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/
+lɛn		Final form
+
 "BED": /ɫˈɛktʊ̃/ <lectum>
 	>FRENCH: /li/ <lit> (11 changes)
 ɫˈɛktʊ̃		Etymon
@@ -3062,7 +3048,7 @@ mˈano > mˈaːno	Lengthening of vowels in stressed, open syllables
 mˈaːno > mˈaːn	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
 mˈaːn > mˈan	Loss of Gallo-Romance vowel length
-mˈan > mˈajn	/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+mˈan > mˈajn	/a/ -> /aj/ before single nasals, unless preceded by palatal
 mˈajn > mˈãjn	Vowel nasalization
 STAGE 5: OLD FRENCH
 mˈãjn > mãjn	Loss of distinctive stress
@@ -3482,7 +3468,7 @@ pˈanɛ > pˈaːnɛ	Lengthening of vowels in stressed, open syllables
 pˈaːnɛ > pˈaːn	Loss of final unstressed vowels except /a/
 STAGE 3: EARLY OLD FRENCH
 pˈaːn > pˈan	Loss of Gallo-Romance vowel length
-pˈan > pˈajn	/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+pˈan > pˈajn	/a/ -> /aj/ before single nasals, unless preceded by palatal
 pˈajn > pˈãjn	Vowel nasalization
 STAGE 4: OLD FRENCH
 pˈãjn > pãjn	Loss of distinctive stress
@@ -3863,6 +3849,32 @@ salˈu > salˈy	/u/ -> /y/
 salˈy > saly	Loss of distinctive stress
 saly		Final form
 
+"HEALTHY (F)": /sˈaːnã/ <sānam>
+	>FRENCH: /sɛn/ <saine> (13 changes)
+sˈaːnã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːnã > sˈanã	Loss of vowel length distinctions
+sˈanã > sˈana	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+sˈana > sˈaːna	Lengthening of vowels in stressed, open syllables
+STAGE 3: EARLY OLD FRENCH
+sˈaːna > sˈana	Loss of Gallo-Romance vowel length
+sˈana > sˈajna	/a/ -> /aj/ before single nasals, unless preceded by palatal
+sˈajna > sˈãjna	Vowel nasalization
+sˈãjna > sˈãjnə	Unstressed /a/ -> /ə/
+STAGE 4: OLD FRENCH
+sˈãjnə > sãjnə	Loss of distinctive stress
+STAGE 5: LATE OLD FRENCH
+sãjnə > sɛ̃nə	/ãj/ -> /ɛ̃j/ -> /ɛ̃/
+STAGE 6: MIDDLE FRENCH
+sɛ̃nə > sɛnə	Denasalization of nasal vowels in open syllables
+STAGE 7: EARLY MODERN FRENCH
+sɛnə > senə	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+STAGE 8: MODERN FRENCH
+senə > sen	Elision of final /ə/ except after illicit consonant clusters
+sen > sɛn	Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/
+sɛn		Final form
+
 "BLOOD": /sˈaŋɡʷɛ̃/ <sanguem>
 	>FRENCH: /sɑ̃/ <sang> (9 changes)
 sˈaŋɡʷɛ̃		Etymon
@@ -3897,7 +3909,7 @@ sˈano > sˈaːno	Lengthening of vowels in stressed, open syllables
 sˈaːno > sˈaːn	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
 sˈaːn > sˈan	Loss of Gallo-Romance vowel length
-sˈan > sˈajn	/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
+sˈan > sˈajn	/a/ -> /aj/ before single nasals, unless preceded by palatal
 sˈajn > sˈãjn	Vowel nasalization
 STAGE 5: OLD FRENCH
 sˈãjn > sãjn	Loss of distinctive stress

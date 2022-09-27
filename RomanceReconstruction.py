@@ -1099,7 +1099,7 @@ def OldFrench(word):
 
     #Bartsch's law: /j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed /a/
     word.multisub(
-        patterns=[r'([tkdɡfvθðszr]{1}ʲ)ˈaː', r'([ʦʣʧʤʎɲ])ˈaː'], 
+        patterns=[r'([tkdɡfvθðszr]{1}ʲ)ˈaː', r'([ʦʣʧʤ])ˈaː'], 
         repls=[r'\1jˈɛː']*2, 
         description="Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/"
     )

@@ -1,4 +1,4 @@
-CATALAN: 64.0% [114/178] (average 7.2 changes)
+CATALAN: 63.7% [114/179] (average 7.2 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -1179,6 +1179,29 @@ vˈilla > bˈilla	Betacism: merger of /v/ with /b~β/
 bˈilla > bˈiʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 bˈiʎa > bˈiʎə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 bˈiʎə		Final form
+
+"VOICE": /wˈoːkɛ̃/ <vōcem>
+	>CATALAN: */bˈow/ - /bˈɛw/ <veu>
+wˈoːkɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈoːkɛ̃ > βˈoːkɛ̃	/w/ -> /β/
+βˈoːkɛ̃ > βˈokɛ̃	Loss of vowel length distinctions
+βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈokɛ > vˈokɛ	/β/ -> /v/
+STAGE 3: ITALO-WESTERN ROMANCE
+vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 4: WESTERN ROMANCE
+vˈokʲɛ > vˈoʦɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
+STAGE 5: GALLO-ROMANCE
+vˈoʦɛ > vˈoːʦɛ	Lengthening of vowels in stressed, open syllables
+vˈoːʦɛ > vˈoːʦ	Loss of final unstressed vowels except /a/
+STAGE 6: OCCITANO-ROMANCE
+vˈoːʦ > vˈoʦ	Loss of Gallo-Romance vowel length
+STAGE 7: CATALAN
+vˈoʦ > bˈoʦ	Betacism: merger of /v/ with /b~β/
+bˈoʦ > bˈow	/ʦ/ -> /w/ in syllable coda
+bˈow		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>CATALAN: /ɡˈat/ <gat> (4 changes)

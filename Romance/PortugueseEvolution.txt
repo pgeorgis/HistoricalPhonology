@@ -1,4 +1,4 @@
-PORTUGUESE: 56.0% [98/175] (average 5.9 changes)
+PORTUGUESE: 55.4% [98/177] (average 5.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>PORTUGUESE: */ɐɾzˈilɐ/ - /ɐɾʒˈilɐ/ <argila>
@@ -746,6 +746,20 @@ STAGE 4: OLD PORTUGUESE
 mˈojto > mˈojtu	Unstressed vowel reduction
 mˈojtu		Final form
 
+"KNOT": /nˈoːdʊ̃/ <nōdum>
+	>PORTUGUESE: */nˈo/ - /nˈɔ/ <nó>
+nˈoːdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈoːdʊ̃ > nˈodʊ̃	Loss of vowel length distinctions
+nˈodʊ̃ > nˈodʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈodʊ > nˈodo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+nˈodo > nˈoðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: IBERO-ROMANCE
+nˈoðo > nˈoo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+nˈoo > nˈo	Simplification of double vowels in hiatus
+nˈo		Final form
+
 "OUR": /nˈɔstrʊ̃/ <nostrum>
 	>PORTUGUESE: */nˈɔʃtɾu/ - /nˈɔsu/ <nosso>
 nˈɔstrʊ̃		Etymon
@@ -1271,6 +1285,28 @@ vijˈenti > vijˈeŋti	/m, n/ -> /ŋ/ intervocalically and in syllable coda
 vijˈeŋti > vijˈẽŋti	Nasalization of vowels before /ŋ, m/
 vijˈẽŋti > vijˈẽti	Deletion of /ŋ/ after nasalized vowel
 vijˈẽti		Final form
+
+"VOICE": /wˈoːkɛ̃/ <vōcem>
+	>PORTUGUESE: */vˈosɨ/ - /vˈɔʃ/ <voz>
+wˈoːkɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈoːkɛ̃ > βˈoːkɛ̃	/w/ -> /β/
+βˈoːkɛ̃ > βˈokɛ̃	Loss of vowel length distinctions
+βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈokɛ > vˈokɛ	/β/ -> /v/
+STAGE 3: ITALO-WESTERN ROMANCE
+vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 4: WESTERN ROMANCE
+vˈokʲɛ > vˈoʦɛ	Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/
+STAGE 5: IBERO-ROMANCE
+vˈoʦɛ > vˈos̪ɛ	Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+STAGE 6: GALICIAN-PORTUGUESE
+vˈos̪ɛ > vˈos̪e	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 7: OLD PORTUGUESE
+vˈos̪e > vˈose	/s̪, z̪/ merged with /s, z/
+vˈose > vˈosɨ	Unstressed vowel reduction
+vˈosɨ		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>PORTUGUESE: /ɡˈatu/ <gato> (4 changes)

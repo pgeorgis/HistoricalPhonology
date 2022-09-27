@@ -1119,6 +1119,16 @@ def OldFrench(word):
     #/j/ inserted between /i/ and /a/ in hiatus (unsure)
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')
 
+    #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
+    word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
+
+    #Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels
+    word.multisub(
+        patterns=[r'(?<=[aeɛəiy])ɣ(?=[rwl][ˈaeɛəiy])', r'(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])'],
+        repls=['j', 'j'],
+        description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
+    )
+
     #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
     word.multisub(
         patterns=[
@@ -1143,17 +1153,9 @@ def OldFrench(word):
 
     #Loss of unstressed post-tonic /o/ (usually from Latin accusative plural /osː/) (unsure of timing/placement)
     word.sub(r'(ˈ.+)o', r'\1', description='Loss of unstressed post-tonic /o/')
-    #word.sub('(?<=ˈ.+)o', '', description='')
 
     #/ɲs, ʎs/ -> /ɲts, ʎts/ #e.g. yeux
     word.sub('(?<=[ɲʎ])s', 'ʦ', description='/t/ epenthesis between /ɲ, ʎ/ and /s/')
-
-    #/ɲ, ʎ/ de-palatalize to /jn, l/ when word-final (except if /j/ precedes) or before another consonant
-    # word.multisub(
-    #     patterns=['ɲ(?=$|[^ˈaeɛəioɔuy])', '(?<!j)ʎ(?=$|[^ˈaeɛəioɔuy])'],
-    #     repls=['jn', 'l'], 
-    #     description='/ɲ, ʎ/ de-palatalize to /jn, l/ word-finally or before another consonant'
-    # )
 
     #/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal
     word.sub_syl(r'(?<![jʎɲʃʒʧʤʣʦ])ˈa(?=[mn][^mn]?$)', r'ˈaj', syl_type='CLOSED', description='/a/ -> /aj/ before syllable-final nasals, unless preceded by palatal')
@@ -1165,9 +1167,6 @@ def OldFrench(word):
         syl_type='CLOSED',
         description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
     )
-
-    #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
-    word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
 
     #Vowel nasalization (all rules not yet here)
     word.multisub(
@@ -1225,12 +1224,7 @@ def OldFrench(word):
     #Lenition of pre-consonantal /ð/ -> /j/
     word.sub(r'ð(?=[^ˈaeɛəioɔuy])', 'j', description='Lenition of pre-consonantal /ð/ -> /j/')
 
-    #Loss of velar fricative /ɣ/ or lenition to /j/
-    word.multisub(
-        patterns=[r'(?<=[aeɛəiy])ɣ(?=[rwl][ˈaeɛəiy])', r'(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])'],
-        repls=['j', 'j'],
-        description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
-    )
+    #Loss of remaining velar fricatives
     word.sub('[ɣx]', '', description='Loss of velar fricatives /ɣ, x/')
 
     #Word final /rm, rn/ -> /r/

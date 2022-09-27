@@ -1,7 +1,7 @@
-FRENCH: 76.5% [140/183] (average 10.9 changes)
+FRENCH: 77.0% [141/183] (average 10.9 changes)
 
 "I": /ˈɛɔ/ <*eo>
-	>FRENCH: */ʒe/ - /ʒə/ <je>
+	>FRENCH: */ʒwa/ - /ʒə/ <je>
 ˈɛɔ		Etymon
 STAGE 1: GALLO-ROMANCE
 ˈɛɔ > jˈeɔ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
@@ -11,11 +11,16 @@ jˈeː > ʝˈeː	Palatal fortition: /j, ʣʲ/ -> /ʝ, ʤ/
 STAGE 2: EARLY OLD FRENCH
 ʝˈeː > ʤˈeː	Fortition: /ʝ/ -> /ʤ/
 ʤˈeː > ʤˈe	Loss of Gallo-Romance vowel length
+ʤˈe > ʤˈej	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
 STAGE 3: OLD FRENCH
-ʤˈe > ʤe	Loss of distinctive stress
+ʤˈej > ʤˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+ʤˈoj > ʤoj	Loss of distinctive stress
 STAGE 4: LATE OLD FRENCH
-ʤe > ʒe	Spirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
-ʒe		Final form
+ʤoj > ʤwɛ	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+ʤwɛ > ʒwɛ	Spirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
+STAGE 5: EARLY MODERN FRENCH
+ʒwɛ > ʒwa	/wɛ/ -> /wa/
+ʒwa		Final form
 
 "GARLIC": /ˈaːlʲiʊ̃/ <ālium>
 	>FRENCH: */ɛj/ - /aj/ <ail>
@@ -247,7 +252,7 @@ djɛs > djɛ	Deletion of most final consonants
 djɛ		Final form
 
 "GOD": /dˈeʊs/ <deus>
-	>FRENCH: */dwa/ - /djø/ <dieu>
+	>FRENCH: */dɛ/ - /djø/ <dieu>
 dˈeʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 dˈeʊs > dˈeos	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -255,17 +260,14 @@ STAGE 2: GALLO-ROMANCE
 dˈeos > dˈeːos	Lengthening of vowels in stressed, open syllables
 STAGE 3: EARLY OLD FRENCH
 dˈeːos > dˈeos	Loss of Gallo-Romance vowel length
-dˈeos > dˈejos	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
-dˈejos > dˈejs	Loss of unstressed post-tonic /o/
+dˈeos > dˈes	Loss of unstressed post-tonic /o/
 STAGE 4: OLD FRENCH
-dˈejs > dˈojs	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-dˈojs > dojs	Loss of distinctive stress
+dˈes > des	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
-dojs > dwɛs	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+des > dɛs	/e/ -> /ɛ/ in closed syllables
 STAGE 6: EARLY MODERN FRENCH
-dwɛs > dwas	/wɛ/ -> /wa/
-dwas > dwa	Deletion of most final consonants
-dwa		Final form
+dɛs > dɛ	Deletion of most final consonants
+dɛ		Final form
 
 "GIVE-3SG": /dˈoːnat/ <dōnat>
 	>FRENCH: */don/ - /dɔn/ <donne>
@@ -540,27 +542,6 @@ STAGE 6: LATE OLD FRENCH
 nəwker > nəwke	Final /r/ deleted after /e/ in polysyllabic words
 nəwke		Final form
 
-"KNOT": /nˈoːdʊ̃/ <nōdum>
-	>FRENCH: */nu/ - /nø/ <nœud>
-nˈoːdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈoːdʊ̃ > nˈodʊ̃	Loss of vowel length distinctions
-nˈodʊ̃ > nˈodʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-nˈodʊ > nˈodo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-nˈodo > nˈoðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-nˈoðo > nˈoːðo	Lengthening of vowels in stressed, open syllables
-nˈoːðo > nˈoːo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-nˈoːo > nˈoː	Loss of final unstressed vowels except /a/
-STAGE 4: EARLY OLD FRENCH
-nˈoː > nˈo	Loss of Gallo-Romance vowel length
-STAGE 5: OLD FRENCH
-nˈo > no	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
-no > nu	/o/ -> /u/
-nu		Final form
-
 "EYES": /ˈɔkʊɫoːs/ <oculōs>
 	>FRENCH: */œj/ - /jø/ <yeux>
 ˈɔkʊɫoːs		Etymon
@@ -594,7 +575,7 @@ STAGE 9: MODERN FRENCH
 œj		Final form
 
 "WORK": /ˈɔpɛra/ <opera>
-	>FRENCH: */uvʁ/ - /œvʁ/ <œuvre>
+	>FRENCH: */owvʁə/ - /œvʁ/ <œuvre>
 ˈɔpɛra		Etymon
 STAGE 1: WESTERN ROMANCE
 ˈɔpɛra > ˈɔbɛra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
@@ -604,15 +585,13 @@ STAGE 2: GALLO-ROMANCE
 STAGE 3: EARLY OLD FRENCH
 ˈɔβra > ˈoβra	/ɔ/ raised to /o/ before /β/
 ˈoβra > ˈovra	/β/ -> /v/
-ˈovra > ˈovrə	Unstressed /a/ -> /ə/
+ˈovra > ˈowvra	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
+ˈowvra > ˈowvrə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
-ˈovrə > ovrə	Loss of distinctive stress
-STAGE 5: LATE OLD FRENCH
-ovrə > uvrə	/o/ -> /u/
-STAGE 6: MODERN FRENCH
-uvrə > uvʁə	/r/ -> /ʁ/
-uvʁə > uvʁ	Elision of final /ə/ except after illicit consonant clusters
-uvʁ		Final form
+ˈowvrə > owvrə	Loss of distinctive stress
+STAGE 5: MODERN FRENCH
+owvrə > owvʁə	/r/ -> /ʁ/
+owvʁə		Final form
 
 "SHEEP": /owˈɪkʊɫa/ <ovicula>
 	>FRENCH: */ɔvɛl/ - /waj/ <ouaille>
@@ -3259,6 +3238,31 @@ nyjt > nɥit	Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, 
 STAGE 7: EARLY MODERN FRENCH
 nɥit > nɥi	Deletion of most final consonants
 nɥi		Final form
+
+"KNOT": /nˈoːdʊ̃/ <nōdum>
+	>FRENCH: /nø/ <nœud> (13 changes)
+nˈoːdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈoːdʊ̃ > nˈodʊ̃	Loss of vowel length distinctions
+nˈodʊ̃ > nˈodʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈodʊ > nˈodo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+nˈodo > nˈoðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+nˈoðo > nˈoːðo	Lengthening of vowels in stressed, open syllables
+nˈoːðo > nˈoːo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+nˈoːo > nˈoː	Loss of final unstressed vowels except /a/
+STAGE 4: EARLY OLD FRENCH
+nˈoː > nˈo	Loss of Gallo-Romance vowel length
+nˈo > nˈow	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
+STAGE 5: OLD FRENCH
+nˈow > nˈew	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+nˈew > new	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+new > nœ	/ew, we/ -> /œ/
+STAGE 7: EARLY MODERN FRENCH
+nœ > nø	Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
+nø		Final form
 
 "OUR": /nˈɔstrʊ̃/ <nostrum>
 	>FRENCH: /notʁ/ <nôtre> (10 changes)

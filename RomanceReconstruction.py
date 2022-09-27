@@ -1120,9 +1120,19 @@ def OldFrench(word):
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')
 
     #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
-    word.sub_syl(r'ˈe([^mnɲŋʎjʃʒʧʤʣʦw])', r'ˈej\1', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
-    word.sub_syl(r'ˈo([^mnɲŋʎjʃʒʧʤʣʦw])', r'ˈow\1', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
-    word.sub_syl(r'ˈa([^mnɲŋʎjʃʒʧʤʣʦw])', r'ˈae̯\1', syl_type='OPEN', use_context=True, g_open=False, description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal')
+    word.multisub(
+        patterns=[
+            r'^([^aeɛəioɔu]*)ˈe([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈo([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈa([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)'
+        ],
+        repls=[r'\1ˈej\2', r'\1ˈow\2', r'\1ˈae̯\2'],
+        syl_type='OPEN',
+        use_context=True,
+        illegal_coda=['v'], #e.g. œu.vre
+        exception=['jˈej'], #e.g. pied
+        description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal'
+    )
 
     #The same diphthongization of /e, o/ -> /ej, ow/ occurs in monosyllabic words ending in a single consonant
     #word.sub_nsyl(r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈej\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')

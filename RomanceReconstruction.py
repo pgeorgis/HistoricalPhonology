@@ -1384,9 +1384,9 @@ def OldFrench(word):
     word.sub(r'w(ˈ?[ɛe])w', r'j\1w', description='Dissimilation: /wɛw, wew/ --> /jɛw, jew/')
 
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
-    word.sub(r'ɛal$', r'ɛaw', description='/l/ -> /w/ in closed syllables')
-    word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in closed syllables')
-    word.sub_syl(r'([iuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /w/ in closed syllables')
+    word.sub(r'ɛal$', r'ɛaw', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+    word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+    word.sub_syl(r'([iuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
     #/ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/

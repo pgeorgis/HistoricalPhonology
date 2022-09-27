@@ -1271,7 +1271,7 @@ def OldFrench(word):
     word.multisub(
         patterns=[
             'ej', 
-            'ow(?![mbpvf])', #except before labial consonants
+            'ow', #except before labial consonants?
             '(?<=w)o', 
             '(?<=wˈ)o'],
         repls=['oj', 'ew', 'e', 'e'],

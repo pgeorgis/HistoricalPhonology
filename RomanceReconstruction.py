@@ -2026,6 +2026,7 @@ if __name__ == "__main__":
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
     parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
+    parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     args = vars(parser.parse_args())
 
     trace_correct = args['trace_correct']
@@ -2036,8 +2037,6 @@ if __name__ == "__main__":
             trace_correct = True
         else:
             trace_correct = True
-
-    test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
 
     lang_functions = {'SARDINIAN':Latin2Sardinian,
     'ROMANIAN':Latin2Romanian,
@@ -2054,6 +2053,24 @@ if __name__ == "__main__":
     #Test all available languages by default
     if args['langs'] == None:
         args['langs'] = list(lang_functions.keys())
+
+    if args['words'] != None:
+        for word in args['words']:
+            for lang in args['langs']:
+                s = ''
+                func = lang_functions[lang.upper()]
+                reflex = func(word)
+                l1 = f'{args["ancestor"]} /{word}/' 
+                l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
+                s += '\n\n' + l1 + '\n' + l2
+                changes = reflex.trace_changes()
+                s += '\n' + changes
+                print(s)
+            print('\n')
+        exit()
+
+    test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
+
 
     for lang in args['langs']:
         lang = lang.upper()

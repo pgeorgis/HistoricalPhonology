@@ -1333,15 +1333,9 @@ def OldFrench(word):
         description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/'
     )
 
-    #/aj/ -> /ɛ/
-    #palatal + /aj/ -> /i/
-    # word.multisub(
-    #     patterns=['(?<=[ʃʒj])aj', 'aj'],
-    #     repls=['i' 'ɛ'],
-    #     description='/aj, Jaj/ -> /ɛ, i/'
-    # ) #multisub not working here for some reason
-    word.sub('(?<=[ʃʒj])aj', 'i', description='/Jaj/ -> /i/')
-    word.sub(r'aj', r'ɛ', description='/aj/ -> /ɛ/')
+    #/aj/ -> /a/ ~ /ɛ/
+    word.sub(r'aj(?=ɲ)', r'a', description='/aj/ -> /a/') #montagne
+    word.sub(r'aj(?!ʎ)', r'ɛ', description='/aj/ -> /ɛ/') #ail
     word.sub(r'ãj', r'ɛ̃', description='/ãj/ -> /ɛ̃j/ -> /ɛ̃/')
 
     #/ɛw/ -> /ɛaw/

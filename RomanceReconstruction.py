@@ -1087,6 +1087,9 @@ def OldFrench(word):
     #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
 
+    #/aw/ -> /ɔ/ (later lengthened before /v, z/)
+    word.sub('aw', 'ɔ', description='/aw/ -> /ɔ/')
+
     #Palatalization spreading
     #/jC/ -> /jCʲ/
     word.sub('(?<=j[ptkbdɡʧʤfvθðsʃhvzʒrlʎjmnɲŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
@@ -1097,6 +1100,9 @@ def OldFrench(word):
 
     #/j/ ejected from palatals /ʎ, ʣ, ʦ, rʲ/ (?) onto end of preceding syllable with back/low(?) vowel
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ]|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
+
+    #Resulting /jʦ/ simplifies to /js/
+    word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.sub(r'(ˈ)?a(ː)?jrʲ', r'j\1a\2rʲ', description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/')
@@ -1129,6 +1135,9 @@ def OldFrench(word):
 
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
+
+    #/ɔ/ lengthened to /ɔː/ before /v, z/
+    word.sub('ɔ(?=[vz])', 'ɔː', description='/ɔ/ lengthened before /v, z/')
 
     #/j/ inserted between /i/ and /a/ in hiatus (unsure)
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')
@@ -1285,13 +1294,6 @@ def OldFrench(word):
         description='Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/'
     )
 
-    #/aw/ -> /ɔ/ (lengthened before /v, z/)
-    word.multisub(
-        patterns=[r'aw(?=[vz])', 'aw'],
-        repls=['ɔː', 'ɔ'], 
-        description='/aw/ -> /ɔ~ɔː/'
-    )
-
     #Unstressed word-final /a/ -> /ə/
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
@@ -1390,7 +1392,10 @@ def OldFrench(word):
     word.sub_syl(r'([iuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
-    #/ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
+    #Apical /s/ -> /z/ intervocalically
+    word.sub('(?<=[aeɛioɔuy])s(?=[aeɛioɔuy])', 'z', description='/s/ -> /z/ intervocalically')
+
+    #/ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
         repls=['s̪', 'z̪', 'ʃ', 'ʒ'],

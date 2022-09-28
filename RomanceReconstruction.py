@@ -1204,12 +1204,8 @@ def OldFrench(word):
     #/a/ -> /ɑ/ before /s/
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')
 
-    #/ae̯, Jae̯, ae̯N/ -> /ɛ, jɛ, aj/
-    word.multisub(
-        patterns=['(?<![ʧʤʃʒʎjɲ])ae̯(?=[mnɲŋ])', '(?<=[ʧʤʃʒʎjɲ])ae̯', 'ae̯'],
-        repls=['aj', 'jɛ', 'ɛ'],
-        description='/ae̯, Jae̯, ae̯N/ -> /ɛ, jɛ, aj/'
-    )
+    #/ae̯/ -> /ɛ/
+    word.sub('ae̯', 'ɛ')
 
     #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
     word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
@@ -1249,6 +1245,9 @@ def OldFrench(word):
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
 
+    #/ɛ/ raised to /e/ before schwa
+    word.sub('ɛə', 'eə', description='/ɛ/ raised to /e/ before schwa')
+
     #/ij/ -> /ej/ word medially (unsure)
     word.sub(r'i(ː)?j', r'e\1j', description='Lowering of /i/ to /e/ before /j/ word medially')
 
@@ -1282,8 +1281,8 @@ def OldFrench(word):
     #Unstressed word-final /a/ -> /ə/
     word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
-    #Stressed /a/ -> /e/ in final open syllables
-    word.sub('ˈa$', 'ˈe', description='Stressed /a/ -> /e/ in final open syllables')
+    #Stressed /a/ -> /e/ in open syllables not followed by a palatal
+    word.sub('ˈa(?=([^̃jʧʤɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
 
     #Loss of /s, z/ before another consonant, lengthens vowel
     word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /s, z/, lengthens preceding vowel')
@@ -1446,13 +1445,15 @@ def ModernFrench(word, metropolitan=True):
     #/wɛ/ -> /wa/ (not nasalized)
     word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ -> /wa/')
 
-    #Raise oral vowels in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/
-    word.sub_syl('ɛ$', 'e', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
-    #word.sub_syl('ɔ$', 'o', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
-    word.sub_syl('œ$', 'ø', syl_type='OPEN', description='Vowel raising in open syllables: /ɛ, ɔ, œ/ -> /e, o, ø/')
+    #Raise /ɛ, œ/ -> /e, ø/ word-finally
+    word.multisub(
+        patterns=['ɛ$', 'œ$'],
+        repls=['e', 'ø'],
+        description='Raise /ɛ, œ/ -> /e, ø/ word-finally'
+    )
 
     #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
-    word.sub('[pts]$', '', description='Deletion of most final consonants')
+    word.sub('[ptsz]$', '', description='Deletion of most final consonants')
 
     #/ɛw/ -> /ø/ in late closed syllables 
     word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')

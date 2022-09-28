@@ -1398,9 +1398,9 @@ def OldFrench(word):
 
     #/ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ', 'ʧ', 'ʤ'],
-        repls=['s̪', 'ʃ', 'ʒ'],
-        description='Spirantization: /ʦ, ʧ, ʤ/ -> /s̪, ʃ, ʒ/'
+        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʃ', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/'
     )
 
     #syllable final consonant loss: how to represent? example?
@@ -1444,7 +1444,7 @@ def MiddleFrench(word, metropolitan=True):
     word.sub('u(?=[nmɲŋ])', 'ɔ', description='/uN/ -> /ɔN/')
 
     #Apical /s/ <s> and dental/alveolar /s/ <c, ç> merged
-    word.sub('s̪', 's', description='Apical /s/ <s> and dental /s̪/ <c, ç> merged')
+    word.sub(r'([sz])̪', r'\1', description='Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged')
     
     return word
 

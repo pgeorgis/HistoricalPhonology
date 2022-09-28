@@ -148,13 +148,6 @@ def WesternRomance(word):
         description='/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar'
     )
 
-    #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
-    word.multisub(
-        patterns=['ɲkʲ', 'ɲɡʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
-        repls=['ɲʧ', 'ɲʤ', 'ʦ', 'ʣ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/'
-    )
-
     def FirstLenition(form):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
@@ -166,6 +159,13 @@ def WesternRomance(word):
     #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
     # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
     word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/')
+
+    #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
+    word.multisub(
+        patterns=['ɲkʲ', 'ɲɡʲ', 'kʲ', 'ɡʲ'],
+        repls=['ɲʧ', 'ɲʤ', 'ʦ', 'ʣ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/'
+    )
 
     #/au̯/ -> /aw/
     word.sub('au̯', 'aw')
@@ -197,7 +197,7 @@ def WesternRomance(word):
 
     #Additional stop cluster reduction
     word.multisub(
-        patterns=['dɡ', 'ðʦ', r'([pb])([tdʦʣsz])'],
+        patterns=['dɡ', 'ðʣ', r'([pb])([tdʦʣsz])'],
         repls=['ʤ', 'ʣʲ', r'\2'],
         description='Stop cluster reduction'
     )
@@ -270,10 +270,17 @@ def GalloRomance(word):
             '(?<=[bdɡ])ð(?=ˈ?[aeɛəioɔujwrl])',
             #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwrlː])b(?!ʲ)',
-            '(?<=[aeɛəioɔuwrː])d',
+            '(?<=[aeɛəioɔuwrː])d(?!ʲ)',
             '(?<=[aeɛəioɔujwrlː])ɡ(?=ˈ?[aeɛəioɔujwrl])'],
         repls=['', 'j', 'β', 'ð', 'ɣ'],
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
+    )
+
+    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦ', 'ʣ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/'
     )
 
     #Loss of final unstressed vowels except /a/
@@ -303,8 +310,8 @@ def GalloRomance(word):
         description='Loss of intervocalic /v/ adjacent to rounded vowel'
     )
 
-    #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
+    #Final obstruent devoicing (not affricates)
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(
@@ -346,6 +353,13 @@ def IberianRomance(word):
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
         repls=['', '', 'j', 'β', 'ð', 'ɣ'],
         description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/'
+    )
+
+    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦ', 'ʣ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/'
     )
 
     #/l/ -> /j~w/ in clusters (before other consonants besides /t/?)
@@ -952,8 +966,8 @@ def Catalan(word):
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
 
-    #/ʦ/ -> /w/ in syllable coda
-    word.sub_syl('ʦ$', 'w', syl_type='CLOSED', description='/ʦ/ -> /w/ in syllable coda')
+    #/ʣ/ -> /w/ in syllable coda
+    word.sub_syl('ʣ$', 'w', syl_type='CLOSED', description='/ʣ/ -> /w/ in syllable coda')
 
     #word-final /v/ -> /w/
     word.sub('v$', 'w', description='')
@@ -988,6 +1002,9 @@ def Occitan(word):
 
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='')
+
+    #/ʣ/ merged with /ʦ/
+    word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
 
     #/l/ -> /w/ in syllable coda after back vowels
     word.sub_syl(r'(?<=[aoɔu])l(?!l)', 'w', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in syllable coda after back vowels')
@@ -1044,9 +1061,6 @@ def OldFrench(word):
         repls=['tr', 'dr'],
         description='/ʧr, ʤr/ -> /tr, dr/'
     )
-
-    #/ʣ/ merges with /ʦ/
-    word.sub('ʣ', 'ʦ', description='/ʣ/ merges with /ʦ/')
 
     #Fortition: /ʝ/ -> /ʤ/
     word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')

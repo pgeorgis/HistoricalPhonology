@@ -1077,9 +1077,6 @@ def OldFrench(word):
         repls=['ʧ', 'ʤ'],
         description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
     )
-
-    #/a/ -> /ɛ/ after palatals
-    word.sub_syl(r'^([ʃʒʧʤ])(ˈ?)a(?![wʣʦʧʤ])', r'\1\2ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in (countertonic?) open syllables')
     
     #/ŋk/ reduces to /ŋ/
     word.sub('ŋk', 'ŋ', description='/ŋk/ reduces to /ŋ/')
@@ -1180,8 +1177,8 @@ def OldFrench(word):
     #/ɲs, ʎs/ -> /ɲts, ʎts/ #e.g. yeux
     word.sub('(?<=[ɲʎ])s', 'ʦ', description='/t/ epenthesis between /ɲ, ʎ/ and /s/')
 
-    #/a/ -> /aj/ before single nasals, unless preceded by palatal
-    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈa(?=[mn][^mn]?.*$)', r'ˈaj', exception=[r'j[mn][mn]'], description='/a/ -> /aj/ before single nasals, unless preceded by palatal')
+    #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal
+    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal')
 
     #/ɲ, ʎ/ depalatalize to /n, l/ in syllable coda
     word.multisub(
@@ -1268,6 +1265,9 @@ def OldFrench(word):
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
 
+    #/a/ -> /ɛ/ after palatals in countertonic (unstressed) open syllables, not immediately followed by another vowel
+    word.sub_syl(r'^([ʃʒʧʤ])a(?![ˈaeɛioɔuy])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in countertonic open syllables')
+
     #/ɛ/ raised to /e/ before schwa
     word.sub('ɛə', 'eə', description='/ɛ/ raised to /e/ before schwa')
 
@@ -1335,13 +1335,6 @@ def OldFrench(word):
         description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/'
     )
 
-    #/aj/ -> /a/ ~ /ɛ/
-    word.sub(r'aj(?=ɲ)', r'a', description='/aj/ -> /a/') #montagne
-    word.sub(r'aj(?!ʎ)', r'ɛ', description='/aj/ -> /ɛ/') #ail
-    word.sub(r'ãj', r'ɛ̃', description='/ãj/ -> /ɛ̃j/ -> /ɛ̃/')
-
-    #/ɛw/ -> /ɛaw/
-    word.sub('ɛw', 'ɛaw', description='/ɛw/ -> /ɛaw/')
 
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
@@ -1395,22 +1388,29 @@ def OldFrench(word):
     #Apical /s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛioɔuy])s(?=[aeɛioɔuy])', 'z', description='/s/ -> /z/ intervocalically')
 
+    #syllable final consonant loss: how to represent? example?
+
+    #Simplification of hiatus and double vowels (except when second vowel is schwa, that is deleted later)
+    word.multisub(
+        patterns=['ɛa(?!w)', r'([aeɛəioɔuy]{1})([aeɛioɔuy])̃', r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])'],
+        repls=['ɛja', r'\1̃ː', r'\2ː'],
+        description='Resolution of hiatus and double vowels'
+    )
+    #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 -> V2ː') #V1V2 -> V2ː
+
+    #/aj/ -> /a/ ~ /ɛ/
+    word.sub(r'aj(?=ɲ)', r'a', description='/aj/ -> /a/') #montagne
+    word.sub(r'a(̃)?(ː)?j(?!ʎ)', r'ɛ\1\2', description='/aj/ -> /ɛ/') #chaîne, ail
+
+    #/ɛw/ -> /ɛaw/
+    word.sub('(?<![jw])ɛw(?!$)', 'ɛaw', description='/ɛw/ -> /ɛaw/')
+
     #/ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
         repls=['s̪', 'z̪', 'ʃ', 'ʒ'],
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/'
     )
-
-    #syllable final consonant loss: how to represent? example?
-
-    #Simplification of hiatus and double vowels (except when second vowel is schwa, that is deleted later)
-    word.multisub(
-        patterns=['ɛa(?!w)', r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])'],
-        repls=['ɛja', r'\2ː'],
-        description='Resolution of hiatus and double vowels'
-    )
-    #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 -> V2ː') #V1V2 -> V2ː
 
     return word
 
@@ -1425,12 +1425,12 @@ def MiddleFrench(word, metropolitan=True):
     #/aw, ɛaw/ -> /o/
     word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
 
-    #/ej/ -> /ɛ/ (not in Québec)
-    if metropolitan:
-        word.sub('ej', 'ɛ', description='Metropolitan: /ej/ -> /ɛ/')
-
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
+
+    #/ej/ -> /ɛ/ (not in Québec)
+    if metropolitan:
+        word.multisub(['ej(?!ʎ)', 'ejʎ'], ['ɛ', 'ɛjʎ'], description='Metropolitan: /ej/ -> /ɛ/')
 
     #Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
     word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/')

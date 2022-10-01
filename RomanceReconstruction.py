@@ -1152,9 +1152,9 @@ def OldFrench(word):
     #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
     word.multisub(
         patterns=[
-            r'^([^aeɛəioɔu]*)ˈe([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈo([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈa([^mnɲŋʎjʃʒʧʤʣʦw][ˈaeɛəioɔur]|$)'
+            r'^([^aeɛəioɔu]*)ˈe([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈo([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈa([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
         ],
         repls=[r'\1ˈej\2', r'\1ˈow\2', r'\1ˈae̯\2'],
         syl_type='OPEN',
@@ -1237,8 +1237,8 @@ def OldFrench(word):
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
-    #Lenition of pre-consonantal /ð/ -> /j/
-    word.sub(r'ð(?=[^ˈaeɛəioɔuy])', 'j', description='Lenition of pre-consonantal /ð/ -> /j/')
+    #Lenition of pre-consonantal /ð, ɣ/ -> /j/
+    word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
 
     #Loss of remaining velar fricatives
     word.sub('[ɣx]', '', description='Loss of velar fricatives /ɣ, x/')
@@ -1246,11 +1246,12 @@ def OldFrench(word):
     #Word final /rm, rn/ -> /r/
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
 
-    #Vowel changes before /r/ (unsure)
+    #Stressed vowel changes before /r/ in multisyllabic words (unsure)
     word.multisub(
-        patterns=['er$', 'ɛjr'], #as with /ajr/ after palatalization spreading
-        repls=['ejr', 'jɛr'],
-        description='Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/'
+        patterns=['ˈer$', 'ˈɛjr', '(?<!w)ˈor(?=$|[aeɛəioɔuy])'], #as with /ajr/ after palatalization spreading
+        repls=['ˈejr', 'jˈɛr', 'ˈowr'],
+        n_syl=1, op='>',
+        description='Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/'
     )
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')

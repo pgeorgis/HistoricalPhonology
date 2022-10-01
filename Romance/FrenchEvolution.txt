@@ -1,4 +1,4 @@
-FRENCH: 80.7% [151/187] (average 11.0 changes)
+FRENCH: 81.3% [152/187] (average 11.0 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -136,26 +136,6 @@ STAGE 9: MODERN FRENCH
 sərɛjzə > səʁɛjzə	/r/ -> /ʁ/
 səʁɛjzə > səʁɛjz	Elision of final /ə/ except after illicit consonant clusters
 səʁɛjz		Final form
-
-"COLOR": /koɫˈoːrɛ̃/ <colōrem>
-	>FRENCH: */kuluʁ/ - /kulœʁ/ <couleur>
-koɫˈoːrɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-koɫˈoːrɛ̃ > koɫˈorɛ̃	Loss of vowel length distinctions
-koɫˈorɛ̃ > kolˈorɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
-kolˈorɛ̃ > kolˈorɛ	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-kolˈorɛ > kolˈoːrɛ	Lengthening of vowels in stressed, open syllables
-kolˈoːrɛ > kolˈoːr	Loss of final unstressed vowels except /a/
-STAGE 3: EARLY OLD FRENCH
-kolˈoːr > kolˈor	Loss of Gallo-Romance vowel length
-STAGE 4: OLD FRENCH
-kolˈor > kolor	Loss of distinctive stress
-STAGE 5: LATE OLD FRENCH
-kolor > kulur	/o/ -> /u/
-STAGE 6: MODERN FRENCH
-kulur > kuluʁ	/r/ -> /ʁ/
-kuluʁ		Final form
 
 "TEN": /dˈɛkɛ̃/ <decem>
 	>FRENCH: */djɛ/ - /dis/ <dix>
@@ -1847,6 +1827,29 @@ STAGE 7: EARLY MODERN FRENCH
 kʎame > klame	Depalatalization: /ʎ/ -> /l/ except after /i, j/
 klame		Final form
 
+"COLOR": /koɫˈoːrɛ̃/ <colōrem>
+	>FRENCH: /kulœʁ/ <couleur> (12 changes)
+koɫˈoːrɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+koɫˈoːrɛ̃ > koɫˈorɛ̃	Loss of vowel length distinctions
+koɫˈorɛ̃ > kolˈorɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kolˈorɛ̃ > kolˈorɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+kolˈorɛ > kolˈoːrɛ	Lengthening of vowels in stressed, open syllables
+kolˈoːrɛ > kolˈoːr	Loss of final unstressed vowels except /a/
+STAGE 3: EARLY OLD FRENCH
+kolˈoːr > kolˈor	Loss of Gallo-Romance vowel length
+STAGE 4: OLD FRENCH
+kolˈor > kolˈowr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
+kolˈowr > kolˈewr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+kolˈewr > kolewr	Loss of distinctive stress
+STAGE 5: LATE OLD FRENCH
+kolewr > kulewr	/o/ -> /u/
+kulewr > kulœr	/ew, we/ -> /œ/
+STAGE 6: MODERN FRENCH
+kulœr > kulœʁ	/r/ -> /ʁ/
+kulœʁ		Final form
+
 "HEART": /kˈɔrɛ̃/ <corem>
 	>FRENCH: /kœʁ/ <cœur> (9 changes)
 kˈɔrɛ̃		Etymon
@@ -2445,7 +2448,7 @@ frˈadrɛ > frˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð,
 frˈaðrɛ > frˈaðr	Loss of final unstressed vowels except /a/
 frˈaðr > frˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
-frˈaðre > frˈajre	Lenition of pre-consonantal /ð/ -> /j/
+frˈaðre > frˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
 frˈajre > frˈajrə	Unstressed /e/ -> /ə/
 frˈajrə > frajrə	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
@@ -3067,7 +3070,7 @@ mˈadrɛ > mˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, �
 mˈaðrɛ > mˈaðr	Loss of final unstressed vowels except /a/
 mˈaðr > mˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
-mˈaðre > mˈajre	Lenition of pre-consonantal /ð/ -> /j/
+mˈaðre > mˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
 mˈajre > mˈajrə	Unstressed /e/ -> /ə/
 mˈajrə > majrə	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
@@ -3179,7 +3182,7 @@ mɔr > mɔʁ	/r/ -> /ʁ/
 mɔʁ		Final form
 
 "BLACK": /nˈɪɡrʊ̃/ <nigrum>
-	>FRENCH: /nwaʁ/ <noir> (12 changes)
+	>FRENCH: /nwaʁ/ <noir> (11 changes)
 nˈɪɡrʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɪɡrʊ̃ > nˈɪɡrʊ	Loss of vowel nasalization
@@ -3189,8 +3192,7 @@ nˈeɡro > nˈeɣro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ
 STAGE 3: GALLO-ROMANCE
 nˈeɣro > nˈeɣr	Loss of final unstressed vowels except /a/
 STAGE 4: OLD FRENCH
-nˈeɣr > nˈer	Loss of velar fricatives /ɣ, x/
-nˈer > nˈejr	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
+nˈeɣr > nˈejr	Lenition of pre-consonantal /ð, ɣ/ -> /j/
 nˈejr > nˈojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 nˈojr > nojr	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
@@ -3489,7 +3491,7 @@ pˈadrɛ > pˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, �
 pˈaðrɛ > pˈaðr	Loss of final unstressed vowels except /a/
 pˈaðr > pˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
-pˈaðre > pˈajre	Lenition of pre-consonantal /ð/ -> /j/
+pˈaðre > pˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
 pˈajre > pˈajrə	Unstressed /e/ -> /ə/
 pˈajrə > pajrə	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
@@ -3529,9 +3531,9 @@ pˈɛdra > pˈɛðra	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, �
 STAGE 3: EARLY OLD FRENCH
 pˈɛðra > pˈɛðrə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
-pˈɛðrə > pˈɛjrə	Lenition of pre-consonantal /ð/ -> /j/
-pˈɛjrə > pˈjɛrə	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
-pˈjɛrə > pjɛrə	Loss of distinctive stress
+pˈɛðrə > pˈɛjrə	Lenition of pre-consonantal /ð, ɣ/ -> /j/
+pˈɛjrə > pjˈɛrə	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
+pjˈɛrə > pjɛrə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 pjɛrə > pjɛʁə	/r/ -> /ʁ/
 pjɛʁə > pjɛʁ	Elision of final /ə/ except after illicit consonant clusters
@@ -3702,7 +3704,7 @@ poðˈeːrɛ > poðˈeːr	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
 poðˈeːr > poðˈer	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
-poðˈer > poðˈejr	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
+poðˈer > poðˈejr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
 poðˈejr > poˈejr	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 poˈejr > povˈejr	Insertion of /v/ to break hiatus when first vowel is rounded
 povˈejr > povˈojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
@@ -4325,7 +4327,7 @@ veˈeːrɛ > veˈeːr	Loss of final unstressed vowels except /a/
 STAGE 5: EARLY OLD FRENCH
 veˈeːr > veˈer	Loss of Gallo-Romance vowel length
 STAGE 6: OLD FRENCH
-veˈer > veˈejr	Vowel changes before /r/: /er, ɛjr/ -> /ejr, jɛr/
+veˈer > veˈejr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
 veˈejr > vejr	Simplification of double vowels in hiatus
 vejr > vojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 STAGE 7: LATE OLD FRENCH

@@ -858,6 +858,9 @@ def OccitanoRomance(word):
         description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
     )
 
+    #/jˈe/ -> /jˈɛ/
+    word.sub('jˈe', 'jˈɛ')
+
     #/ʎ/ -> /l/ after /p, k, f/
     word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
 
@@ -933,11 +936,11 @@ def Catalan(word):
         description='Betacism: merger of /v/ with /b~β/'
     )
 
-    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
+    #Simplify triphthongs (middle vowel deleted, first glide vocalizes, as in French)
     word.multisub(
-        patterns=['jˈej', 'wˈuj'],
+        patterns=['jˈɛj', 'wˈuj'],
         repls=['ˈi', 'ˈuj'],
-        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
+        description='Triphthong simplification: /jɛj, wuj/ -> /i, uj/'
     )
 
     #Deletion of /j/ before /r/
@@ -997,15 +1000,8 @@ def Occitan(word):
     
     word.set_stage('Occitan')
 
-    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
-    word.multisub(
-        patterns=['jˈej', 'wˈuj'],
-        repls=['ˈi', 'ˈuj'],
-        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
-    )
-
-    #/kw, ɡw/ -> /k, ɡ/
-    word.sub('(?<=[kɡ])w', '', description='')
+    #/kwa, ɡwa/ -> /ka, ɡa/
+    word.sub('(?<=[kɡ])w(?=ˈ?a)', '', description='/kwa, ɡwa/ -> /ka, ɡa/')
 
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
@@ -1025,9 +1021,9 @@ def Occitan(word):
     #/ow/ -> /o/
     word.sub('ow', 'o')
 
-    #/u/ -> /y/
-    word.sub('u', 'y', description='')
-
+    #Fronting: /wˈu, u/ -> /ɥɛ, y/
+    word.multisub([r'w(ˈ)?u', 'u'], [r'ɥ\1ɛ', 'y'], description='Fronting: /wˈu, u/ -> /ɥɛ, y/')
+    
     #/o/ -> /u/ before /r/ and palatals
     #word.sub(r'o(?=[rjʎʦʣʧʤʃʒ])', 'u', description='/o/ -> /u/ before /r/ and palatals')
     #/o/ -> /u/ except before nasals
@@ -1035,9 +1031,9 @@ def Occitan(word):
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
-    word.sub_syl(r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
+    word.sub_syl(r'(?<![wjɥ])ˈ[ɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
     word.sub_syl(r'ˈy(?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', syl_type='CLOSED', g_open=False, description='Diphthongization of stressed vowels before palatals')
-    word.sub(r'ˈ[ɔouy](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
+    word.sub(r'ˈ[ɔou](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
     word.multisub(

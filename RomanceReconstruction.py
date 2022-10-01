@@ -242,13 +242,6 @@ def GalloRomance(word):
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     #(lʲ)
-
-    #Simplify resulting triphthongs (middle vowel deleted)
-    word.multisub(
-        patterns=['jˈej', 'wˈoj'],
-        repls=['ˈi', 'ˈuj'],
-        description='Triphthong simplification: /jej, woj/ -> /i, uj/'
-    )
   
     #metathesis /jw/ -> /wj/ (Catalan and Occitan but not French)
     #word.sub('jw', 'wj', description='')
@@ -259,8 +252,8 @@ def GalloRomance(word):
     #Lengthening of vowels in stressed, open syllables
     word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', g_open=False, description='Lengthening of vowels in stressed, open syllables')
 
-    #Labials are palatalized adjacent to pre-vocalic /j/
-    word.sub('(?<=[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Labials are palatalized adjacent to pre-vocalic /j/')
+    #Word-medial labials are palatalized adjacent to pre-vocalic /j/
+    word.sub('(?<=.[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Word-medial labials are palatalized adjacent to pre-vocalic /j/')
 
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
@@ -309,6 +302,9 @@ def GalloRomance(word):
         repls=[r'\1', r'\1'], 
         description='Loss of intervocalic /v/ adjacent to rounded vowel'
     )
+
+    #/oj/ -> /uj/ (unsure, but necessary for ploja > FR pluie / CA pluja, wˈojto > CA vuit)
+    word.sub('oj', 'uj', description='/oj/ -> /uj/')
 
     #Final obstruent devoicing (not affricates)
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
@@ -839,6 +835,13 @@ def OccitanoRomance(word):
     
     word.set_stage('Occitano-Romance')
 
+    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
+    word.multisub(
+        patterns=['jˈej', 'wˈuj'],
+        repls=['ˈi', 'ˈuj'],
+        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
+    )
+
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='De-geminate consonants')
 
@@ -1024,7 +1027,7 @@ def Occitan(word):
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
     word.sub_syl(r'ˈ[iɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
     word.sub_syl(r'ˈy(?=[jʎʧʤʃʒ]|.+ʲ)', 'ɥˈɛ', syl_type='CLOSED', g_open=False, description='Diphthongization of stressed vowels before palatals')
-    word.sub(r'ˈ[ɔou](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
+    word.sub(r'ˈ[ɔouy](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
     word.multisub(
@@ -1085,9 +1088,6 @@ def OldFrench(word):
     #/ŋk/ reduces to /ŋ/
     word.sub('ŋk', 'ŋ', description='/ŋk/ reduces to /ŋ/')
 
-    #/oj/ -> /uj/ (unsure, but necessary for ploja>pluie)
-    word.sub('oj', 'uj', description='/oj/ -> /uj/')
-
     #/aw/ -> /ɔ/ (later lengthened before /v, z/)
     word.sub('aw', 'ɔ', description='/aw/ -> /ɔ/')
 
@@ -1104,6 +1104,13 @@ def OldFrench(word):
 
     #Resulting /jʦ/ simplifies to /js/
     word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
+
+    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
+    word.multisub(
+        patterns=['jˈej', 'wˈuj'],
+        repls=['ˈi', 'ˈuj'],
+        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
+    )
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.sub(r'(ˈ)?a(ː)?jrʲ', r'j\1a\2rʲ', description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/')

@@ -1397,8 +1397,11 @@ def OldFrench(word):
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
     word.sub(r'ɛal$', r'ɛaw', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
-    word.sub_syl(r'([iuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+    word.sub_syl(r'([ɔiuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
+
+    #/ɔw/ -> /u/
+    word.sub('ɔw', 'u')
 
     #Apical /s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛioɔuy])s(?=[aeɛioɔuy])', 'z', description='/s/ -> /z/ intervocalically')

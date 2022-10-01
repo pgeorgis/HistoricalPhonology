@@ -1068,8 +1068,12 @@ def OldFrench(word):
     #/ɔ/ raised to /o/ before /β/
     word.sub('ɔ(?=β)', 'o', description='/ɔ/ raised to /o/ before /β/')
 
-    #/β/ -> /v/
-    word.sub('β', 'v')
+    #/β/ -> /v/, except after /r, l/ (or all consonants?) -> /b/
+    word.multisub(
+        patterns=['(?<=[rl])β', 'β'],
+        repls=['b', 'v'],
+        description='/β/ -> /v/, except after /r, l/ -> /b/'
+    )
 
     #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
     word.multisub(

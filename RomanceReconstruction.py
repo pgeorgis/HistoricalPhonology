@@ -783,6 +783,12 @@ def Portuguese(word, dialect='PRT'):
         description='Unstressed vowel reduction'
     )
 
+    #Resolution of identical vowels in hiatus
+    word.sub(r'([aeɛioɔu]̃?)(ˈ)?\1', r'\2\1', description='Resolution of identical vowels in hiatus')
+
+    #Diphthongization after vowel reduction
+    word.sub('(?<=[aeɛioɔ])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
+
     #Unstressed /ow/ -> /ɔ/
     word.sub('(?<!ˈ)ow', 'ɔ', description='Unstressed /ow/ -> /ɔ/')
 
@@ -795,9 +801,6 @@ def Portuguese(word, dialect='PRT'):
         repls=['u'],
         description='Resolution of hiatus: /ɨu/ -> /u/'
     )
-
-    #Diphthongization after vowel reduction
-    word.sub('(?<=[aeɛioɔu])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
 
     #/uj/ -> /u/
     word.sub('uj', 'u')
@@ -1397,7 +1400,7 @@ def OldFrench(word):
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
     word.sub(r'ɛal$', r'ɛaw', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
-    word.sub_syl(r'([ɔiuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+    word.sub_syl(r'([ɔoiuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
     #/ɔw/ -> /u/

@@ -835,13 +835,6 @@ def OccitanoRomance(word):
     
     word.set_stage('Occitano-Romance')
 
-    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
-    word.multisub(
-        patterns=['jˈej', 'wˈuj'],
-        repls=['ˈi', 'ˈuj'],
-        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
-    )
-
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='De-geminate consonants')
 
@@ -860,7 +853,7 @@ def OccitanoRomance(word):
 
     #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
     word.multisub(
-        patterns=['(?<!^)jˈe', 'wˈo'],
+        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
         repls=['ˈɛ', 'ˈɔ'],
         description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
     )
@@ -930,11 +923,21 @@ def Catalan(word):
         description='Intertonic /e, o/ raise to /i, u/'
     )
 
+    #Word-initial /w/ -> /β/ (e.g. <vuit>)
+    word.sub('^w', 'β', description='Word-initial /w/ -> /β/')
+
     #Betacism: /v/ -> /b/ --> /β/
     word.multisub(
-        patterns=['v', '(?<=[aeɛioɔujwrl])b'],
-        repls=['b', 'β'],
+        patterns=['v', '(?<=[aeɛioɔujwrl])b', '^β'],
+        repls=['b', 'β', 'b'],
         description='Betacism: merger of /v/ with /b~β/'
+    )
+
+    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
+    word.multisub(
+        patterns=['jˈej', 'wˈuj'],
+        repls=['ˈi', 'ˈuj'],
+        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
     )
 
     #Deletion of /j/ before /r/
@@ -993,6 +996,13 @@ def Catalan(word):
 def Occitan(word):
     
     word.set_stage('Occitan')
+
+    #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
+    word.multisub(
+        patterns=['jˈej', 'wˈuj'],
+        repls=['ˈi', 'ˈuj'],
+        description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
+    )
 
     #/kw, ɡw/ -> /k, ɡ/
     word.sub('(?<=[kɡ])w', '', description='')

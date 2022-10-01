@@ -1,4 +1,4 @@
-CATALAN: 64.5% [118/183] (average 7.2 changes)
+CATALAN: 65.0% [119/183] (average 7.2 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -559,7 +559,7 @@ lˈajt > ʎˈajt	/l/ -> /ʎ/
 ʎˈajt		Final form
 
 "READ": /ɫˈɛɡɛrɛ/ <legere>
-	>CATALAN: */ʎˈi/ - /ʎəʒˈi/ <llegir>
+	>CATALAN: */ʎjjˈɛ/ - /ʎəʒˈi/ <llegir>
 ɫˈɛɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛɡɛrɛ > lˈɛɡɛrɛ	Neutralization of /ɫ, lʲ/ -> /l/
@@ -572,12 +572,14 @@ STAGE 4: GALLO-ROMANCE
 lˈɛjrɛ > ljˈejrɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 ljˈejrɛ > ljˈejr	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
-ljˈejr > lˈir	Triphthong simplification: /jej, wuj/ -> /i, uj/
-lˈir > lˈir	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+ljˈejr > ljjˈer	Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/
+ljjˈer > ljjˈer	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 6: CATALAN
-lˈir > ʎˈir	/l/ -> /ʎ/
-ʎˈir > ʎˈi	Deletion of certain word-final consonants
-ʎˈi		Final form
+ljjˈer > ʎjjˈer	/l/ -> /ʎ/
+ʎjjˈer > ʎjjˈe	Deletion of certain word-final consonants
+ʎjjˈe > ʎjjˈə	Chain vowel shift: /e/ -> /ə/
+ʎjjˈə > ʎjjˈɛ	Chain vowel shift: stressed /ə/ -> /ɛ/
+ʎjjˈɛ		Final form
 
 "WOOD": /lˈɪɡna/ <lignum>
 	>CATALAN: */ʎˈɛɲə/ - /ʎˈeɲə/ <llenya>
@@ -649,7 +651,7 @@ mˈar > mˈa	Deletion of certain word-final consonants
 mˈa		Final form
 
 "MIDDLE": /mˈɛdiʊ̃/ <medium>
-	>CATALAN: */mˈej/ - /mˈiʧ/ <mig>
+	>CATALAN: */mˈi/ - /mˈiʧ/ <mig>
 mˈɛdiʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ > mˈɛdjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
@@ -665,10 +667,9 @@ mjˈejo > mjˈeːjo	Lengthening of vowels in stressed, open syllables
 mjˈeːjo > mjˈeːj	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 mjˈeːj > mjˈej	Loss of Gallo-Romance vowel length
-mjˈej > mˈɛj	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 STAGE 6: CATALAN
-mˈɛj > mˈej	Chain vowel shift: /ɛ/ -> /e/
-mˈej		Final form
+mjˈej > mˈi	Triphthong simplification: /jej, wuj/ -> /i, uj/
+mˈi		Final form
 
 "MOUNTAIN": /mɔntˈania/ <montania>
 	>CATALAN: */munˈaɲə/ - /muntˈaɲə/ <muntanya>
@@ -728,24 +729,9 @@ STAGE 3: GALLO-ROMANCE
 nˈɔjtɛ > nwˈojtɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 nwˈojtɛ > nwˈojt	Loss of final unstressed vowels except /a/
 nwˈojt > nwˈujt	/oj/ -> /uj/
-STAGE 4: OCCITANO-ROMANCE
+STAGE 4: CATALAN
 nwˈujt > nˈujt	Triphthong simplification: /jej, wuj/ -> /i, uj/
 nˈujt		Final form
-
-"EIGHT": /ˈɔktoː/ <octō>
-	>CATALAN: */ˈujt/ - /bˈujt/ <vuit>
-ˈɔktoː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔktoː > ˈɔkto	Loss of vowel length distinctions
-STAGE 2: WESTERN ROMANCE
-ˈɔkto > ˈɔjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: GALLO-ROMANCE
-ˈɔjto > wˈojto	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
-wˈojto > wˈojt	Loss of final unstressed vowels except /a/
-wˈojt > wˈujt	/oj/ -> /uj/
-STAGE 4: OCCITANO-ROMANCE
-wˈujt > ˈujt	Triphthong simplification: /jej, wuj/ -> /i, uj/
-ˈujt		Final form
 
 "EYES": /ˈɔkʊɫoːs/ <oculōs>
 	>CATALAN: */ˈɔʎus/ - /ˈuʎs/ <ulls>
@@ -1823,9 +1809,8 @@ kˈɔksa > kˈɔjsa	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other c
 STAGE 2: GALLO-ROMANCE
 kˈɔjsa > kwˈojsa	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 kwˈojsa > kwˈujsa	/oj/ -> /uj/
-STAGE 3: OCCITANO-ROMANCE
+STAGE 3: CATALAN
 kwˈujsa > kˈujsa	Triphthong simplification: /jej, wuj/ -> /i, uj/
-STAGE 4: CATALAN
 kˈujsa > kˈuʃa	/js/ -> /ʃ/
 kˈuʃa > kˈuʃə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 kˈuʃə		Final form
@@ -2248,9 +2233,8 @@ lˈɛkto > lˈɛjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other c
 STAGE 3: GALLO-ROMANCE
 lˈɛjto > ljˈejto	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 ljˈejto > ljˈejt	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
+STAGE 4: CATALAN
 ljˈejt > lˈit	Triphthong simplification: /jej, wuj/ -> /i, uj/
-STAGE 5: CATALAN
 lˈit > ʎˈit	/l/ -> /ʎ/
 ʎˈit		Final form
 
@@ -2464,6 +2448,22 @@ nwˈof > nˈɔf	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 nˈɔf > nˈɔw	Word-final /v/ -> /w/
 nˈɔw		Final form
 
+"EIGHT": /ˈɔktoː/ <octō>
+	>CATALAN: /bˈujt/ <vuit> (7 changes)
+ˈɔktoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɔktoː > ˈɔkto	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+ˈɔkto > ˈɔjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: GALLO-ROMANCE
+ˈɔjto > wˈojto	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+wˈojto > wˈojt	Loss of final unstressed vowels except /a/
+wˈojt > wˈujt	/oj/ -> /uj/
+STAGE 4: CATALAN
+wˈujt > βˈujt	Word-initial /w/ -> /β/
+βˈujt > bˈujt	Betacism: merger of /v/ with /b~β/
+bˈujt		Final form
+
 "WORK": /ˈɔpɛra/ <opera>
 	>CATALAN: /ˈɔβɾə/ <obra> (5 changes)
 ˈɔpɛra		Etymon
@@ -2623,7 +2623,7 @@ pˈɛkto > pˈɛjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other c
 STAGE 3: GALLO-ROMANCE
 pˈɛjto > pjˈejto	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 pjˈejto > pjˈejt	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
+STAGE 4: CATALAN
 pjˈejt > pˈit	Triphthong simplification: /jej, wuj/ -> /i, uj/
 pˈit		Final form
 

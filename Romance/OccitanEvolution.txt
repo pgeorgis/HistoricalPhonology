@@ -1,4 +1,4 @@
-OCCITAN: 69.1% [123/178] (average 6.7 changes)
+OCCITAN: 69.7% [124/178] (average 6.7 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>OCCITAN: */ʒˈe/ - /jˈew/ <ieu>
@@ -454,7 +454,7 @@ STAGE 4: OCCITAN
 ˈizlɔ		Final form
 
 "JUDGE": /jˈuːdɪkɛ̃/ <iūdicem>
-	>OCCITAN: */ʒˈyʒe/ - /ʒˈuʤe/ <jutge>
+	>OCCITAN: */ʒɥˈɛʒe/ - /ʒˈuʤe/ <jutge>
 jˈuːdɪkɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːdɪkɛ̃ > jˈudɪkɛ̃	Loss of vowel length distinctions
@@ -478,7 +478,8 @@ STAGE 5: OCCITANO-ROMANCE
 ʤˈuʤe > ʒˈuʒe	Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
 STAGE 6: OCCITAN
 ʒˈuʒe > ʒˈyʒe	Fronting: /wˈu, u/ -> /ɥɛ, y/
-ʒˈyʒe		Final form
+ʒˈyʒe > ʒɥˈɛʒe	Diphthongization of stressed vowels before palatals
+ʒɥˈɛʒe		Final form
 
 "YOUNG": /iˈuːɛnɛ̃/ <iuvenem>
 	>OCCITAN: */ʒˈy/ - /ʒˈove/ <jove>
@@ -782,31 +783,6 @@ plˈaɲʤre > plˈaɲʤɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda,
 STAGE 6: OCCITAN
 plˈaɲʤɾe > plˈanʤɾe	Depalatalization of /ɲ/ in word-medial syllable coda
 plˈanʤɾe		Final form
-
-"RAIN": /pɫˈʊwia/ <pluvia>
-	>OCCITAN: */plˈyʒɔ/ - /plɥˈɛʒɔ/ <pluèja>
-pɫˈʊwia		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pɫˈʊwia > pɫˈʊβia	/w/ -> /β/
-pɫˈʊβia > plˈʊβia	Neutralization of /ɫ, lʲ/ -> /l/
-plˈʊβia > plˈʊβja	Diphthongization: /[iɪe]V/ -> /jV/
-plˈʊβja > pʎˈʊβja	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-STAGE 2: CONTINENTAL ROMANCE
-pʎˈʊβja > pʎˈʊvja	/β/ -> /v/
-STAGE 3: WESTERN ROMANCE
-pʎˈʊvja > pʎˈovja	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 4: GALLO-ROMANCE
-pʎˈovja > pʎˈoja	Loss of intervocalic /v/ adjacent to rounded vowel
-pʎˈoja > pʎˈuja	/oj/ -> /uj/
-STAGE 5: OCCITANO-ROMANCE
-pʎˈuja > pʎˈuʝa	Fortition: Intervocalic /j/ -> /ʝ/
-pʎˈuʝa > pʎˈuʤa	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
-pʎˈuʤa > plˈuʤa	/ʎ/ -> /l/ after /p, k, f/
-plˈuʤa > plˈuʒa	Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
-STAGE 6: OCCITAN
-plˈuʒa > plˈyʒa	Fronting: /wˈu, u/ -> /ɥɛ, y/
-plˈyʒa > plˈyʒɔ	Word-final unstressed /a/ -> /ɔ/
-plˈyʒɔ		Final form
 
 "FIST": /pˈʊŋnʊ̃/ <pugnum>
 	>OCCITAN: */pˈoɲ/ - /pˈyɲ/ <punh>
@@ -2508,6 +2484,32 @@ STAGE 4: OCCITAN
 ploɾˈar > pluɾˈar	/o/ -> /u/ except before nasals
 pluɾˈar > pluɾˈa	Deletion of certain word-final consonants
 pluɾˈa		Final form
+
+"RAIN": /pɫˈʊwia/ <pluvia>
+	>OCCITAN: /plɥˈɛʒɔ/ <pluèja> (15 changes)
+pɫˈʊwia		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pɫˈʊwia > pɫˈʊβia	/w/ -> /β/
+pɫˈʊβia > plˈʊβia	Neutralization of /ɫ, lʲ/ -> /l/
+plˈʊβia > plˈʊβja	Diphthongization: /[iɪe]V/ -> /jV/
+plˈʊβja > pʎˈʊβja	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
+STAGE 2: CONTINENTAL ROMANCE
+pʎˈʊβja > pʎˈʊvja	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+pʎˈʊvja > pʎˈovja	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+pʎˈovja > pʎˈoja	Loss of intervocalic /v/ adjacent to rounded vowel
+pʎˈoja > pʎˈuja	/oj/ -> /uj/
+STAGE 5: OCCITANO-ROMANCE
+pʎˈuja > pʎˈuʝa	Fortition: Intervocalic /j/ -> /ʝ/
+pʎˈuʝa > pʎˈuʤa	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+pʎˈuʤa > plˈuʤa	/ʎ/ -> /l/ after /p, k, f/
+plˈuʤa > plˈuʒa	Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+STAGE 6: OCCITAN
+plˈuʒa > plˈyʒa	Fronting: /wˈu, u/ -> /ɥɛ, y/
+plˈyʒa > plɥˈɛʒa	Diphthongization of stressed vowels before palatals
+plɥˈɛʒa > plɥˈɛʒɔ	Word-final unstressed /a/ -> /ɔ/
+plɥˈɛʒɔ		Final form
 
 "PAIN": /pˈoe̯nã/ <poenam>
 	>OCCITAN: /pˈenɔ/ <pena> (6 changes)

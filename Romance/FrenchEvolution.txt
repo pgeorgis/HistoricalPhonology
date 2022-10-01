@@ -1,4 +1,4 @@
-FRENCH: 81.3% [152/187] (average 11.0 changes)
+FRENCH: 81.8% [153/187] (average 11.0 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -681,21 +681,6 @@ STAGE 8: EARLY MODERN FRENCH
 pwɛs > pwas	/wɛ/ -> /wa/
 pwas > pwa	Deletion of most final consonants
 pwa		Final form
-
-"WHAT": /kʷˈɪd/ <quid>
-	>FRENCH: */ke/ - /kwa~kə/ <quoi~que>
-kʷˈɪd		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-kʷˈɪd > kˈɪd	/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
-STAGE 2: WESTERN ROMANCE
-kˈɪd > kˈed	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALLO-ROMANCE
-kˈed > kˈeð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-kˈeð > kˈeθ	Final obstruent devoicing
-STAGE 4: OLD FRENCH
-kˈeθ > kˈe	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-kˈe > ke	Loss of distinctive stress
-ke		Final form
 
 "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
 	>FRENCH: */sɛ̃/ - /sɛ̃k/ <cinq>
@@ -1839,8 +1824,8 @@ kolˈorɛ > kolˈoːrɛ	Lengthening of vowels in stressed, open syllables
 kolˈoːrɛ > kolˈoːr	Loss of final unstressed vowels except /a/
 STAGE 3: EARLY OLD FRENCH
 kolˈoːr > kolˈor	Loss of Gallo-Romance vowel length
+kolˈor > kolˈowr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 4: OLD FRENCH
-kolˈor > kolˈowr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
 kolˈowr > kolˈewr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 kolˈewr > kolewr	Loss of distinctive stress
 STAGE 5: LATE OLD FRENCH
@@ -2337,7 +2322,7 @@ fʎˈorɛ > fʎˈoːrɛ	Lengthening of vowels in stressed, open syllables
 fʎˈoːrɛ > fʎˈoːr	Loss of final unstressed vowels except /a/
 STAGE 3: EARLY OLD FRENCH
 fʎˈoːr > fʎˈor	Loss of Gallo-Romance vowel length
-fʎˈor > fʎˈowr	Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant
+fʎˈor > fʎˈowr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 4: OLD FRENCH
 fʎˈowr > fʎˈewr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 fʎˈewr > fʎewr	Loss of distinctive stress
@@ -3532,7 +3517,7 @@ STAGE 3: EARLY OLD FRENCH
 pˈɛðra > pˈɛðrə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
 pˈɛðrə > pˈɛjrə	Lenition of pre-consonantal /ð, ɣ/ -> /j/
-pˈɛjrə > pjˈɛrə	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
+pˈɛjrə > pjˈɛrə	/ˈɛjr/ -> /jˈɛr/
 pjˈɛrə > pjɛrə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 pjɛrə > pjɛʁə	/r/ -> /ʁ/
@@ -3703,8 +3688,8 @@ podˈeːrɛ > poðˈeːrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β,
 poðˈeːrɛ > poðˈeːr	Loss of final unstressed vowels except /a/
 STAGE 4: EARLY OLD FRENCH
 poðˈeːr > poðˈer	Loss of Gallo-Romance vowel length
+poðˈer > poðˈejr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 5: OLD FRENCH
-poðˈer > poðˈejr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
 poðˈejr > poˈejr	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 poˈejr > povˈejr	Insertion of /v/ to break hiatus when first vowel is rounded
 povˈejr > povˈojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
@@ -3779,6 +3764,28 @@ kˈiː > kˈi	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
 kˈi > ki	Loss of distinctive stress
 ki		Final form
+
+"WHAT": /kʷˈɪd/ <quid>
+	>FRENCH: /kwa/ <quoi> (10 changes)
+kʷˈɪd		Etymon
+STAGE 1: ITALO-WESTERN ROMANCE
+kʷˈɪd > kˈɪd	/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
+STAGE 2: WESTERN ROMANCE
+kˈɪd > kˈed	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+kˈed > kˈeð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+kˈeð > kˈeθ	Final obstruent devoicing
+STAGE 4: EARLY OLD FRENCH
+kˈeθ > kˈejθ	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
+STAGE 5: OLD FRENCH
+kˈejθ > kˈej	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+kˈej > kˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
+kˈoj > koj	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+koj > kwɛ	/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/
+STAGE 7: EARLY MODERN FRENCH
+kwɛ > kwa	/wɛ/ -> /wa/
+kwa		Final form
 
 "RAISIN": /rakˈeːmʊ̃/ <racēmum>
 	>FRENCH: /ʁɛzɛ̃/ <raisin> (18 changes)
@@ -4326,8 +4333,8 @@ veðˈeːrɛ > veˈeːrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, 
 veˈeːrɛ > veˈeːr	Loss of final unstressed vowels except /a/
 STAGE 5: EARLY OLD FRENCH
 veˈeːr > veˈer	Loss of Gallo-Romance vowel length
+veˈer > veˈejr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 6: OLD FRENCH
-veˈer > veˈejr	Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/
 veˈejr > vejr	Simplification of double vowels in hiatus
 vejr > vojr	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 STAGE 7: LATE OLD FRENCH

@@ -1164,9 +1164,12 @@ def OldFrench(word):
         description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal'
     )
 
-    #The same diphthongization of /e, o/ -> /ej, ow/ occurs in monosyllabic words ending in a single consonant
-    #word.sub_nsyl(r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈej\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
-    word.sub_nsyl(r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$', r'ˈow\1', n_syl=1, op='=', description='Diphthongization of /e, o/ -> /ej, ow/ in monosyllabic words ending in a single consonant')
+    #The same diphthongization of /e, o/ -> /ej, ow/ occurs in words ending in a single consonant (except nasals, palatals, glides)
+    word.multisub(
+        patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦw])$', r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$'],
+        repls=[r'ˈej\1', r'ˈow\1'],
+        description='Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant'
+    )
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ'], description='Final obstruent devoicing')
@@ -1246,13 +1249,8 @@ def OldFrench(word):
     #Word final /rm, rn/ -> /r/
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
 
-    #Stressed vowel changes before /r/ in multisyllabic words (unsure)
-    word.multisub(
-        patterns=['ˈer$', 'ˈɛjr', '(?<!w)ˈor(?=$|[aeɛəioɔuy])'], #as with /ajr/ after palatalization spreading
-        repls=['ˈejr', 'jˈɛr', 'ˈowr'],
-        n_syl=1, op='>',
-        description='Stressed vowel changes before /r/ in multisyllabic words: /er, ɛjr, or/ -> /ejr, jɛr, owr/'
-    )
+    #Stressed vowel changes before /r/ 
+    word.sub('ˈɛjr', 'jˈɛr') #as with /ajr/ after palatalization spreading
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')
 

@@ -839,7 +839,6 @@ def Portuguese(word, dialect='PRT'):
     return word
 
 def OccitanoRomance(word):
-    
     word.set_stage('Occitano-Romance')
 
     #De-geminate consonants
@@ -1118,10 +1117,13 @@ def OldFrench(word):
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
     #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant (including /ʣ/, but not double /ʦʦ/)
-    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]ʲ|([ʦʣ]{1}))', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+
+    #Single (but not double) /ʦ, ʣ/ eject a preceding /j/
+    word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
 
     #/j/ ejected from palatals /ʎ, ʣ, ʦ, rʲ/ (?) onto end of preceding syllable with back/low(?) vowel
-    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ]|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
+    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=ʎ|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
 
     #Resulting /jʦ/ simplifies to /js/
     word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
@@ -1215,12 +1217,13 @@ def OldFrench(word):
     #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal')
 
-    #/ɲ, ʎ/ depalatalize to /n, l/ in syllable coda
+    #/ɲ, ʎ/ depalatalize to /jn, (j)l/ in syllable coda
+    #/ʎ/ seems to include the yod when depatalizing -> /jl/, except when preceded by diphthong with /j/
     word.multisub(
-        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu][^j]?)ʎ(.*)$'],
-        repls=[r'\1jn\2', r'\1l\2'],
+        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*jˈ?[aeɛəioɔu])ʎ(.*)$'],#, r'(^.*[aeɛəioɔu])ʎ(.*)$'],
+        repls=[r'\1jn\2', r'\1l\2'],#, r'\1jl\2'],
         syl_type='CLOSED',
-        description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
+        description='/ɲ, ʎ/ depalatalize to /jn, (j)l/ in syllable coda'
     )
 
     #Vowel nasalization (all rules not yet here)

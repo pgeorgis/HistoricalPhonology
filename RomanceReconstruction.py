@@ -224,9 +224,6 @@ def GalloRomance(word):
     #Word-medial /kʎ, pʎ/ -> /ʎ/
     word.sub('(?<!^)[kp]ʎ', 'ʎ', description='Word-medial /kʎ, pʎ/ -> /ʎ/')
 
-    #/mn/ -> /mm/
-    word.sub('mn', 'mm')
-
     #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
     # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
     # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
@@ -281,10 +278,11 @@ def GalloRomance(word):
     
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
-        #Add schwa between two word-final consonants
+        #Add schwa after two word-final consonants
         form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
+        form = re.sub('(?<=[mɲŋ]n)$', 'e', form)
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
@@ -292,6 +290,9 @@ def GalloRomance(word):
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
  
+    #Nasal assimilation: /mn/ -> /mm/
+    word.sub('mn', 'mm', description='Nasal assimilation: /mn/ -> /mm/')
+
     #Syllable-final /k/ -> /x/
     #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
     word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')
@@ -1095,7 +1096,6 @@ def OldFrench(word):
 
     # /c, ɟ/ -> /j/ when preceded by a consonant
     # /c, ɟ/ -> /ʧ, ʤ/ elsewhere
-    # /ca, ɟa/ -> /ʧa, ʤa/ when not preceded by a consonant, -> /j/ elsewhere
     word.sub('(?<=[^aeɛəioɔu])[cɟ]', 'j', description='/c, ɟ/ -> /j/ when preceded by a consonant')
     word.multisub(
         patterns=['c', 'ɟ'], 

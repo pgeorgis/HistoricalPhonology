@@ -1,4 +1,4 @@
-FRENCH: 83.5% [162/194] (average 10.9 changes)
+FRENCH: 84.0% [163/194] (average 10.9 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -288,27 +288,6 @@ STAGE 8: MIDDLE FRENCH
 STAGE 9: MODERN FRENCH
 ɡlɛzə > ɡlɛz	Elision of final /ə/ except after illicit consonant clusters
 ɡlɛz		Final form
-
-"MAN": /hˈɔmɪnɛ̃/ <hominem>
-	>FRENCH: */ɔ̃/ - /ˈɔm/ <homme>
-hˈɔmɪnɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-hˈɔmɪnɛ̃ > ˈɔmɪnɛ̃	/h/ -> ø
-ˈɔmɪnɛ̃ > ˈɔmɪnɛ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ˈɔmɪnɛ > ˈɔmenɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ˈɔmenɛ > ˈɔmnɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-ˈɔmnɛ > ˈɔmmɛ	/mn/ -> /mm/
-ˈɔmmɛ > ˈɔmm	Loss of final unstressed vowels except /a/
-STAGE 4: EARLY OLD FRENCH
-ˈɔmm > ˈɔ̃mm	Vowel nasalization
-ˈɔ̃mm > ˈɔ̃m	De-geminate consonants
-STAGE 5: OLD FRENCH
-ˈɔ̃m > ɔ̃m	Loss of distinctive stress
-STAGE 6: MIDDLE FRENCH
-ɔ̃m > ɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
-ɔ̃		Final form
 
 "YOUNG": /iˈuːɛnɛ̃/ <iuvenem>
 	>FRENCH: */ʒɛ̃/ - /ʒœn/ <jeune>
@@ -2264,7 +2243,7 @@ STAGE 2: WESTERN ROMANCE
 fˈemɪna > fˈemena	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 fˈemena > fˈemna	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: GALLO-ROMANCE
-fˈemna > fˈemma	/mn/ -> /mm/
+fˈemna > fˈemma	Nasal assimilation: /mn/ -> /mm/
 STAGE 4: EARLY OLD FRENCH
 fˈemma > fˈẽmma	Vowel nasalization
 fˈẽmma > fˈãmma	Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/
@@ -2767,6 +2746,31 @@ STAGE 5: MODERN FRENCH
 ɛrbə > ɛʁbə	/r/ -> /ʁ/
 ɛʁbə > ɛʁb	Elision of final /ə/ except after illicit consonant clusters
 ɛʁb		Final form
+
+"MAN": /hˈɔmɪnɛ̃/ <hominem>
+	>FRENCH: /ɔm/ <homme> (13 changes)
+hˈɔmɪnɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+hˈɔmɪnɛ̃ > ˈɔmɪnɛ̃	/h/ -> ø
+ˈɔmɪnɛ̃ > ˈɔmɪnɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈɔmɪnɛ > ˈɔmenɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈɔmenɛ > ˈɔmnɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+ˈɔmnɛ > ˈɔmn	Loss of final unstressed vowels except /a/
+ˈɔmn > ˈɔmne	Resolve word-final clusters by inserting /e/
+ˈɔmne > ˈɔmme	Nasal assimilation: /mn/ -> /mm/
+STAGE 4: EARLY OLD FRENCH
+ˈɔmme > ˈɔ̃mme	Vowel nasalization
+ˈɔ̃mme > ˈɔ̃me	De-geminate consonants
+STAGE 5: OLD FRENCH
+ˈɔ̃me > ˈɔ̃mə	Unstressed /e/ -> /ə/
+ˈɔ̃mə > ɔ̃mə	Loss of distinctive stress
+STAGE 6: MIDDLE FRENCH
+ɔ̃mə > ɔmə	Denasalization of nasal vowels in open syllables
+STAGE 7: MODERN FRENCH
+ɔmə > ɔm	Elision of final /ə/ except after illicit consonant clusters
+ɔm		Final form
 
 "SHE": /ˈɪlʲlʲa/ <illa>
 	>FRENCH: /ɛl/ <elle> (7 changes)

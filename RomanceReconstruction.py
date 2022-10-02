@@ -1116,14 +1116,11 @@ def OldFrench(word):
     word.sub('(?<=j[ptkbdɡfvθðshvzrlmnŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
-    #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant (including /ʣ/, but not double /ʦʦ/)
-    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/
+    word.sub(r'([aeɛoɔu]ː)(?=(.ʲ)|ʎ)', r'\1j', exception=[r'jˈ?([aeɛoɔu]ː)j(?=(.ʲ)|ʎ)'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #Single (but not double) /ʦ, ʣ/ eject a preceding /j/
     word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
-
-    #/j/ ejected from palatals /ʎ, ʣ, ʦ, rʲ/ (?) onto end of preceding syllable with back/low(?) vowel
-    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=ʎ|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
 
     #Resulting /jʦ/ simplifies to /js/
     word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
@@ -1217,13 +1214,12 @@ def OldFrench(word):
     #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal')
 
-    #/ɲ, ʎ/ depalatalize to /jn, (j)l/ in syllable coda
-    #/ʎ/ seems to include the yod when depatalizing -> /jl/, except when preceded by diphthong with /j/
+    #/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda
     word.multisub(
-        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*jˈ?[aeɛəioɔu])ʎ(.*)$'],#, r'(^.*[aeɛəioɔu])ʎ(.*)$'],
-        repls=[r'\1jn\2', r'\1l\2'],#, r'\1jl\2'],
+        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu])ʎ(.*)$'],
+        repls=[r'\1jn\2', r'\1l\2'],
         syl_type='CLOSED',
-        description='/ɲ, ʎ/ depalatalize to /jn, (j)l/ in syllable coda'
+        description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
     )
 
     #Vowel nasalization (all rules not yet here)
@@ -1320,7 +1316,7 @@ def OldFrench(word):
     #/ej, ow, wo/ -> /oj, ew, we/
     word.multisub(
         patterns=[
-            'ej', 
+            'ej(?!ʎ)', #not before /ʎ/, e.g. <oreille> 
             'ow', #except before labial consonants?
             '(?<=w)o', 
             '(?<=wˈ)o'],

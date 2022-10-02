@@ -185,8 +185,11 @@ def WesternRomance(word):
     word.sub('(?<=[aeɛioɔu])[kɡ](?![ˈaeɛioɔurwjk]|$)', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants')
 
     #/jl, jn/ -> /ʎ, ɲ/
-    word.sub('jl', 'ʎ')
-    word.sub('jn', 'ɲ')
+    word.multisub(
+        patterns=['jn', 'jl'],
+        repls=['ɲ', 'ʎ'],
+        description='Palatalization: /jl, jn/ -> /ʎ, ɲ/'
+    )
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
@@ -195,11 +198,11 @@ def WesternRomance(word):
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )
 
-    #Additional stop cluster reduction
+    #Additional consonant cluster simplification
     word.multisub(
-        patterns=['dɡ', 'ðʣ', r'([pb])([tdʦʣsz])'],
-        repls=['ʤ', 'ʣʲ', r'\2'],
-        description='Stop cluster reduction'
+        patterns=['dɡ', 'ðʣ', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        repls=['ʤ', 'ʣʲ', r'\2\3', r'\2\2'],
+        description='Simplification of consonant clusters'
     )
 
     #Word-initial epenthesis /sC/ -> /esC/
@@ -412,7 +415,7 @@ def IberianRomance(word):
     )
 
     #Degeminate consonants except /n, l/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     # #Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/
     # word.multisub(
@@ -840,7 +843,7 @@ def OccitanoRomance(word):
     word.set_stage('Occitano-Romance')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ'], description='De-geminate consonants')
 
     #Fortition: Intervocalic /j/ -> /ʝ/
     word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
@@ -1111,11 +1114,11 @@ def OldFrench(word):
 
     #Palatalization spreading
     #/jC/ -> /jCʲ/
-    word.sub('(?<=j[ptkbdɡʧʤfvθðsʃhvzʒrlʎjmnɲŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
+    word.sub('(?<=j[ptkbdɡfvθðshvzrlmnŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
 
-    #Palatalization spreading: /Cʲ/ -> /jC, Cj, jCj/
-    #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant
-    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]{1}ʲ)', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    #Palatalization spreading: /VCʲ/ -> /VjCʲ/
+    #/j/ ejected onto end of preceding open syllable when preceding palatalized consonant (including /ʣ/, but not double /ʦʦ/)
+    word.sub_syl(r'([aeɛəioɔu]ː?)(?=[tkdɡθðszr]ʲ|([ʦʣ]{1}))', r'\1j', syl_type='OPEN', use_context=True, description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #/j/ ejected from palatals /ʎ, ʣ, ʦ, rʲ/ (?) onto end of preceding syllable with back/low(?) vowel
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])(ˈ)?([aoɔu]ː?)(?=[ʎʣʦ]|rʲ)', r'\1\2j', description='Palatalization spreading: /AJ/ -> /AjJ/')
@@ -1251,7 +1254,7 @@ def OldFrench(word):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'ʦ', 'ʣ', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #/a/ -> /ɑ/ before /s/
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')

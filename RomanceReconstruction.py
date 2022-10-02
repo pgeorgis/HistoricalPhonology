@@ -1086,11 +1086,21 @@ def OldFrench(word):
         description='/β/ -> /v/, except after /r, l/ -> /b/'
     )
 
-    #Palatalization: /ka, ɡa/ -> /ʧa, ʤa/
+    #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
     word.multisub(
-        patterns=['(?<!w)k+(?=ˈ?a)', '(?<!w)ɡ+(?=ˈ?a)'],
-        repls=['ʧ', 'ʤ'],
-        description='Velar palatalization before /a/: /ka, ɡa/ -> /ʧa, ʤa/'
+        patterns=['k+(?=ˈ?a)', 'ɡ+(?=ˈ?a)'], 
+        repls=['c', 'ɟ'], 
+        description='Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/'
+    )
+
+    # /c, ɟ/ -> /j/ when preceded by a consonant
+    # /c, ɟ/ -> /ʧ, ʤ/ elsewhere
+    # /ca, ɟa/ -> /ʧa, ʤa/ when not preceded by a consonant, -> /j/ elsewhere
+    word.sub('(?<=[^aeɛəioɔu])[cɟ]', 'j', description='/c, ɟ/ -> /j/ when preceded by a consonant')
+    word.multisub(
+        patterns=['c', 'ɟ'], 
+        repls=['ʧ', 'ʤ'], 
+        description='Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/'
     )
     
     #/ŋk/ reduces to /ŋ/

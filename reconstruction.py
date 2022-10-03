@@ -13,14 +13,17 @@ class Word:
         self.forms = [form]
         self.etymon = self.forms[0]
         self.subs = {}
-        self.transforms = {}
+        self.n_transforms = 0
         self.n_changes = 0
+        self.transforms = {}
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         
-    def add_form(self, new_form):
-        if new_form != self.forms[-1]:
+    def add_form(self, new_form, description=''):
+        self.n_transforms += 1
+        self.transforms[self.n_transforms] = description, self.form, new_form
+        if new_form != self.form:
             self.n_changes += 1
         new_form = new_form.strip()
         self.forms.append(new_form)
@@ -43,8 +46,7 @@ class Word:
     def transform(self, func, description='', **kwargs):
         form = self.form
         new_form = func(form, **kwargs)
-        self.transforms[len(self.forms)] = description, form, new_form
-        self.add_form(new_form)
+        self.add_form(new_form, description)
 
     def sub(self, pattern, repl, description='', exception=None):
         form = self.forms[-1]
@@ -71,8 +73,7 @@ class Word:
             matches = ', '.join(set(m))
             description = f'/{matches}/ -> /{repl}/'
 
-        self.transforms[len(self.forms)] = description, form, new_form
-        self.add_form(new_form)
+        self.add_form(new_form, description)
     
     def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, **kwargs):
         """Performs substitution only in open/closed syllables
@@ -126,8 +127,7 @@ class Word:
                 if re.search(exc, new_form):
                     return 
 
-        self.transforms[len(self.forms)] = description, self.forms[-1], new_form
-        self.add_form(new_form)
+        self.add_form(new_form, description)
     
     def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None):
         """Performs substitution only in words with specified length in syllables"""
@@ -148,8 +148,7 @@ class Word:
                     if re.search(exc, new_form):
                         return 
 
-            self.transforms[len(self.forms)] = description, self.forms[-1], new_form
-            self.add_form(new_form)
+            self.add_form(new_form, description)
     
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, **kwargs):
         for pattern, repl in zip(patterns, repls):
@@ -162,8 +161,7 @@ class Word:
 
     def trace_changes(self):
         if len(self.forms) < 2:
-            print(f'No changes to {self.etymon}')
-            return #end function
+            return f'No changes to {self.etymon}'
         
         changes = [f'{self.etymon}\t\tEtymon']
         stage_counter = 1
@@ -186,7 +184,25 @@ class Word:
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
         return changes
-        
+    
+    def used_transforms(self):
+        """Returns a list of sound change/transformation descriptions that affect the outcome of the word form"""
+        used = []
+        for i in range(1, len(self.transforms)):
+            description, old, new = self.transforms[i]
+            if old != new:
+                used.append((description))
+        return set(used)
+    
+    def unused_transforms(self):
+        """Returns a list of sound change/transformation descriptions that do not affect the outcome of the word form"""
+        used = self.used_transforms()
+        unused = []
+        for i in self.transforms:
+            description, old, new = self.transforms[i]
+            if description not in used:
+                unused.append(description)
+        return set(unused)
 
 def load_reconstruction_file(input_file, parent, sep='\t'):
     contents = []
@@ -285,11 +301,12 @@ class LangStage:
         return self.transform(form, **kwargs)
 
 
-def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False, log=None):
+def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False, warn_unused=False, log=None):
     for lang in langs:
         correct = []
         incorrect = []
         changes = []
+        all_reflexes = []
         for entry in test_data:
             concept, etymonOrth, etymonPhon = entry
             if lang in test_data[entry]:
@@ -302,6 +319,7 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
                     changes.append(reflex.getNchanges())
                 else:
                     incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs))
+                all_reflexes.append(reflex)
         n_correct = len(correct)
         total = n_correct + len(incorrect)
         accuracy = (n_correct / total)*100
@@ -311,7 +329,7 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
             avg_changes = 0
         s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
         print(s)
-        if print_incorrect:
+        if trace_incorrect:
             for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:
                 hyp = reflex.form
                 orthRefs = [pair[0] for pair in refs]
@@ -335,31 +353,24 @@ def test_forms(langs, func, test_data, print_incorrect=True, print_correct=False
             print(l1)
             print(l2)
             s += '\n\n' + l1 + '\n' + l2
-            if print_correct:
+            if trace_correct:
                 changes = reflex.trace_changes()
                 s += '\n' + changes
             print('\n')
+        
+        #Print warning about rules/transformations that are unused and do not affect the development of any reflex
+        if warn_unused:
+            used_count = defaultdict(lambda:0)
+            for reflex in all_reflexes:
+                used_i = reflex.used_transforms()
+                for rule in used_i:
+                    used_count[rule] += 1
+            for i in reflex.transforms:
+                rule = reflex.transforms[i][0]
+                if used_count[rule] == 0:
+                    print(f'Warning: transform "{rule}" is not used by any word form.')
+                    
 
         if log != None:
             with open(log, 'w') as f:
-                f.write(s) 
-
-# if __name__ == "__main__":
-#     parser = argparse.ArgumentParser()
-#     parser.add_argument('-i', '--input', required=True, help="Input file path")
-#     parser.add_argument('-p', '--parent', required=True, help="Name of parent language")
-#     parser.add_argument('-l', '--langs', required=True, nargs='+', help="Names of daughter languages to test")
-#     parser.add_argument('-o', '--output', required=True, help="Output file path")
-#     args = parser.parse_args()
-#     input_file = args.input_file
-#     output_file = args.output_file
-#     parent = args.parent
-#     langs = args.langs
-
-#     test_data = load_reconstruction_file(input_file, output_file, parent)
-#     test_forms(langs, func)
-
-# input_file = '/Users/phgeorgis/Documents/Projects/Reconstruction/Slavic/SlavicReconstruction.csv'
-# output_file='/Users/phgeorgis/Documents/Projects/Reconstruction/Slavic/SlavicEvolution.csv'
-# parent = 'Proto-Slavic'
-# test_data = load_reconstruction_file(input_file, output_file, parent)
+                f.write(s)

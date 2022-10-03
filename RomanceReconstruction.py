@@ -1083,7 +1083,7 @@ def OldFrench(word):
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
     #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/
-    word.sub(r'([aeɛoɔu]ː)(?=(.ʲ)|ʎ)', r'\1j', exception=[r'jˈ?([aeɛoɔu]ː)j(?=(.ʲ)|ʎ)'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    word.sub(r'([aeɛoɔu]ː)(?=.ʲ)', r'\1j', description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #Single (but not double) /ʦ, ʣ/ eject a preceding /j/
     word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
@@ -1176,7 +1176,7 @@ def OldFrench(word):
 
     #/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda
     word.multisub(
-        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu])ʎ(.*)$'],
+        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu].*)ʎ(.+)$'],
         repls=[r'\1jn\2', r'\1l\2'],
         syl_type='CLOSED',
         description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
@@ -1227,6 +1227,9 @@ def OldFrench(word):
 
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
+
+    #/ʎ/ -> /l/ after /p, k, f/
+    word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
 
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
@@ -1452,9 +1455,6 @@ def ModernFrench(word, metropolitan=True):
     #/ɛw/ -> /ø/ in late closed syllables 
     word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')
 
-    #/ʎ/ -> /l/ except after /i, j/ (unsure)
-    word.sub('(?<![ij])ʎ', 'l', description='Depalatalization: /ʎ/ -> /l/ except after /i, j/')
-
     #MODERN FRENCH, c. 2000
     word.set_stage('Modern French')
 
@@ -1492,8 +1492,8 @@ def ModernFrench(word, metropolitan=True):
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
-    word.sub_syl(r'e([^̃jw])', r'ɛ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
-    word.sub_syl(r'ø([^̃jw])', r'œ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
     
     if metropolitan:
         word.set_stage('Modern Metropolitan French')

@@ -1293,6 +1293,9 @@ def OldFrench(word):
     #Stressed /a/ -> /e/ in open syllables not followed by a palatal
     word.sub('ˈa(?=([^̃jʧʤɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
 
+    #/ɛ/ -> /e/ in the final syllable of a word and preceding one of the consonants /p, t, ʦ, ʣ, s, z, r/ that will later be deleted word-finally
+    word.sub('ɛ(?=[ptszʦʣr]$)', 'e', description='/ɛ/ -> /e/ in final syllables preceding certain consonants')
+
     #Loss of /s, z/ before another consonant (passing first through /h/), lengthens preceding vowel
     #/s, z/ -> /h/ -> /ː/
     word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
@@ -1330,16 +1333,14 @@ def OldFrench(word):
         description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/'
     )
 
-
     #Word-final /el/ -> /ɛw/ (but not /jel/)
     word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
     
     #Final /r/ deleted after /e, ɛ/ in polysyllabic words
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
-    #/e/ -> /ɛ/ in other closed syllables
-    #word.sub('e(?![ptkbdɡfvszʃʒnmŋ]?[rljw]?[aeɛəioɔu])', 'ɛ', description='/e/ -> /ɛ/ in closed syllables') #ʎ
-    word.sub_syl('e', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in closed syllables')
+    #/e/ -> /ɛ/ in other closed syllables (except before /p, t, s, z, ʦ, ʣ, r/)
+    word.sub_syl('e(?![ptszʦʣr])', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in certain closed syllables')
 
     #/wẽ/ -> /wɛ̃/ -> /ɔ̃/
     word.multisub(

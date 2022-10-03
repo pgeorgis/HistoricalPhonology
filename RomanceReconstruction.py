@@ -1077,6 +1077,9 @@ def OldFrench(word):
     #/aw/ -> /ɔ/ (later lengthened before /v, z/)
     word.sub('aw', 'ɔ', description='/aw/ -> /ɔ/')
 
+    #/w/ -> /v/ in syllable coda
+    word.sub_syl('w$', 'v', syl_type='CLOSED', g_open=False, description='/w/ -> /v/ in syllable coda')
+
     #Palatalization spreading
     #/jC/ -> /jCʲ/
     word.sub('(?<=j[ptkbdɡfvθðshvzrlmnŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
@@ -1295,8 +1298,8 @@ def OldFrench(word):
     word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
     word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
-    #Unstressed /e/ -> /ə/
-    word.sub_syl('[eɛ](?![ː̃])', 'ə', syl_type='UNSTRESSED', description='Unstressed /e/ -> /ə/')
+    #Unstressed /e/ -> /ə/ (except before a palatal?)
+    word.sub('(?<!ˈ)[eɛ](?![ː̃ʧʤʦʣjʎɲ])', 'ə', description='Unstressed /e/ -> /ə/')
     
     #/u/ -> /y/
     word.sub('u', 'y', description='/u/ -> /y/')

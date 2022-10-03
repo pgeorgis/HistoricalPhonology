@@ -151,6 +151,7 @@ class Word:
             self.add_form(new_form, description)
     
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, **kwargs):
+        #n = self.n_transforms
         for pattern, repl in zip(patterns, repls):
             if n_syl != None:
                 self.sub_nsyl(pattern, repl, n_syl=n_syl, **kwargs)
@@ -158,6 +159,13 @@ class Word:
                 self.sub_syl(pattern, repl, syl_type=syl_type, **kwargs)
             else:
                 self.sub(pattern, repl, **kwargs)
+        # for i in range(len(patterns)-1):
+        #     n += 1
+        #     del self.transforms[n]
+        # total = self.n_transforms
+        # for i in range(n, total):
+        #     self.transforms[n-1] = self.transforms[n]
+        #     self.n_transforms -= 1
 
     def trace_changes(self):
         if len(self.forms) < 2:

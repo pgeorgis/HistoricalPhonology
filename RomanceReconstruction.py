@@ -22,7 +22,7 @@ def ProtoRomance(word):
     word.sub(r'(?<=w)i(?=ˈa)', 'ij', description='Glide insertion to break up hiatus')
 
     #Pre-vocalic /w/ -> /β/
-    word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β')
+    word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β', description='Pre-vocalic /w/ -> /β/')
 
     #/Vː/ -> /V/
     word.sub(r'([aeɛiou]̃?)ː', r'\1', description='Loss of vowel length distinctions')
@@ -34,7 +34,7 @@ def ProtoRomance(word):
     word.sub('ɫ|lʲ', 'l', description='Neutralization of /ɫ, lʲ/ -> /l/')
 
     #/uɔ/ -> /ɔ/ (unsure of timing)
-    word.sub('uɔ', 'ɔ')
+    word.sub('uɔ', 'ɔ', description='/uɔ/ -> /ɔ/')
 
     #Diphthongization: /[iɪe]V/ -> /jV/
     word.sub('(?<!ˈ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /[iɪe]V/ -> /jV/')
@@ -76,7 +76,6 @@ def ProtoRomance(word):
 
 
 def ContinentalRomance(word):
-    
     word.set_stage('Continental Romance')
 
     #/o, u/ lower to /ɔ/ before /β/
@@ -87,7 +86,7 @@ def ContinentalRomance(word):
     )
 
     #/β/ -> /v/
-    word.sub('β', 'v')
+    word.sub('β', 'v', description='/β/ -> /v/')
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
     word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ -> /rE, rO/')
@@ -115,9 +114,6 @@ def ItaloWesternRomance(word):
     #/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
     word.sub('(?<=[kɡ])ʷ(?=ˈ?[aoɔuʊ])', 'w', description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels')
     word.sub('(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels')
-
-    #Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/
-    word.sub('(?<=[aeɛiɪoɔuʊ][kɡ])ˈ{0}[aeɛiɪoɔuʊ](?=[rl]ˈ?[aeɛiɪoɔuʊ])', '', description='Loss of intertonic (unstressed and in an interior syllable) vowels between /k/, /ɡ/ and /r/, /l/')
 
     #Loss of intertonic /e/
     word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', description='Loss of intertonic /e/')
@@ -168,7 +164,7 @@ def WesternRomance(word):
     )
 
     #/au̯/ -> /aw/
-    word.sub('au̯', 'aw')
+    word.sub('au̯', 'aw', description='/au̯/ -> /aw/')
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     word.multisub(
@@ -223,16 +219,6 @@ def WesternRomance(word):
 def GalloRomance(word):
     
     word.set_stage('Gallo-Romance')
-    
-    #Word-medial /kʎ, pʎ/ -> /ʎ/
-    word.sub('(?<!^)[kp]ʎ', 'ʎ', description='Word-medial /kʎ, pʎ/ -> /ʎ/')
-
-    #post-vocalic /f, θ, s, ʃ/ -> /v, ð, z, ʒ/
-    # word.sub('(?<=[aeɛioɔu])f(?!$)', 'v', description='')
-    # word.sub('(?<=[aeɛioɔu])θ(?!$)', 'ð', description='')
-    # word.sub('(?<=[aeɛioɔu])s(?!$)', 'z', description='')
-    word.sub('(?<=[aeɛioɔuw])s(?=ˈ?[aeɛioɔu])', 'z', description='Post-vocalic /s/ -> /z/')
-    # word.sub('(?<=[aeɛioɔu])ʃ(?!$)', 'ʒ', description='')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     word.sub_syl('(?<!r)ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
@@ -242,12 +228,6 @@ def GalloRomance(word):
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     #(lʲ)
-  
-    #metathesis /jw/ -> /wj/ (Catalan and Occitan but not French)
-    #word.sub('jw', 'wj', description='')
-
-    #/ʎʎ/ -> /ʎ/
-    word.sub('ʎʎ', 'ʎ', description='/ʎʎ/ -> /ʎ/')
 
     #Lengthening of vowels in stressed, open syllables
     word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', g_open=False, description='Lengthening of vowels in stressed, open syllables')
@@ -392,7 +372,7 @@ def IberianRomance(word):
     )
 
     #/aw/ -> /ow/
-    word.sub('aw', 'ow')
+    word.sub('aw', 'ow', description='/aw/ -> /ow/')
 
     #/e/ deletes word-finally after /j/ (others?)
     word.sub('(?<=[j])[eɛ]$', '', description='/e, ɛ/ delete word-finally after /j/')
@@ -405,7 +385,7 @@ def IberianRomance(word):
     )
 
     #/ss/ -> /ʃ/
-    word.sub('ss', 'ʃ')
+    word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
 
     #Simplification of consonant clusters
     word.multisub(
@@ -431,7 +411,7 @@ def IberianRomance(word):
     word.sub(r'([eɛ])ð(ˈ?)\1', r'\2\1', description='Syncope of /ð/ between identical vowels') #aeɛioɔu
 
     #/rʲ/ -> /jr/
-    word.sub('rʲ', 'jr')
+    word.sub('rʲ', 'jr', description='/rʲ/ -> /jr/')
 
     #Final /-ono/ -> /-on/ (unsure)
     word.sub('ono$', 'on', description='Final /-ono/ -> /-on/')
@@ -450,13 +430,11 @@ def IberianRomance(word):
 
 
 def Spanish(word):
-    
-
     #OLD SPANISH
     word.set_stage('Old Spanish')
 
     #/ɲʒ/ -> /nz̪/
-    word.sub('[nɲ]ʒ', 'nz̪')
+    word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ -> /nz̪/')
 
     #/v/ deleted between /i/ and unstressed vowel
     word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
@@ -539,16 +517,16 @@ def Spanish(word):
     )
 
     #/ʃ/ -> /x/
-    word.sub('ʃ', 'x')
+    word.sub('ʃ', 'x', description='/ʃ/ -> /x/')
 
     #/s̪/ -> /θ/
-    word.sub('s̪', 'θ')
+    word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
 
     #/ow/ -> /o/
-    word.sub('ow', 'o')
+    word.sub('ow', 'o', description='/ow/ -> /o/')
 
     #/ejr/ -> /er/
-    word.sub('ejr', 'er')
+    word.sub('ejr', 'er', description='/ejr/ -> /er/')
 
     #Diphthong simplification: /ije, ij/ -> /ej, i/
     word.multisub(
@@ -558,8 +536,8 @@ def Spanish(word):
     )
 
     #/jt/ -> /tʲ/ -> /ʧ/
-    word.sub('jt', 'tʲ')
-    word.sub('tʲ', 'ʧ')
+    word.sub('jt', 'tʲ', description='/jt/ -> /tʲ/')
+    word.sub('tʲ', 'ʧ', description='/tʲ/ -> /ʧ/')
 
     #Stressed /ɛ, ɔ/ -> /je, we/
     word.multisub(
@@ -575,15 +553,15 @@ def Spanish(word):
         description='/je/ -> /i/ before /ʎ/'
     )
 
-    #/uj/ -> /we/
-    word.sub(r'(ˈ?)uj', r'w\1e', description='/uj/ -> /we/')
-
     #Syncope of word-final /e/ after intervocalic coronals
-    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
+    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrl])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic coronals')
 
-    #unstressed /ɛ, ɔ/ -> /e, o/
-    word.sub('ɛ', 'e', description='')
-    word.sub('ɔ', 'o', description='')
+    #Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['ɛ', 'ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
 
     #/f/ -> /h/ -> ∅
     word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
@@ -602,9 +580,6 @@ def Spanish(word):
 
     #Vowel inversion in certain -er verbs
     word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
-
-    #/j/ deleted between identical vowels
-    word.sub(r'([aeiou])j(ˈ)?\1', r'\1\2\1', description='/j/ deleted between identical vowels')
 
     #MODERN SPANISH
     word.set_stage('Modern Spanish')
@@ -705,7 +680,7 @@ def GalicianPortuguese(word):
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', 'Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
+    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', description='Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
 
     return word
 
@@ -742,7 +717,7 @@ def Galician(word):
     )
 
     #/s̪/ -> /θ/
-    word.sub('s̪', 'θ')
+    word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
 
     return word
 
@@ -754,7 +729,7 @@ def Portuguese(word, dialect='PRT'):
     word.set_stage('Old Portuguese')
 
     #/ã/ -> /ɐ̃/
-    word.sub('ã', 'ɐ̃')
+    word.sub('ã', 'ɐ̃', description='/ã/ -> /ɐ̃/')
 
     #/s̪, z̪/ merged with /s, z/
     word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
@@ -763,22 +738,16 @@ def Portuguese(word, dialect='PRT'):
     word.sub('(?<=[aɛe])(?=[ʎɲʃ])', 'j', description='Diphthongization before palatals /ʃ, ʎ, ɲ/')
 
     #Spirantization: /ʧ/ -> /ʃ/
-    word.sub('ʧ', 'ʃ', 'Spirantization: /ʧ/ -> /ʃ/')
+    word.sub('ʧ', 'ʃ', description='Spirantization: /ʧ/ -> /ʃ/')
 
     #/r/ -> /ʁ/
-    word.sub('r', 'ʁ')
+    word.sub('r', 'ʁ', description='/r/ -> /ʁ/')
 
     #Deletion of intervocalic /l, n/
     word.sub('(?<=[aeɛioɔu])[ln](?=ˈ?[aeɛioɔu])', '', description='Deletion of intervocalic /l, n/')
 
     #Subsequent degemination of /l, n/
     word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
-
-    #/ɛo/ -> /ɛw/
-    word.sub('ɛɔ', 'ew')
-
-    #De-geminate any remaining geminate consonants
-    word.transform(degeminate, phones=['n'], description='De-geminate remaining geminate consonants')
 
     #Unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɛ ɨ ɔ u/ and -> /ɐ ɨ u/ in final syllables
     word.multisub(
@@ -807,7 +776,7 @@ def Portuguese(word, dialect='PRT'):
     word.sub('(?<=[aeɛioɔ])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
 
     #/uj/ -> /u/
-    word.sub('uj', 'u')
+    word.sub('uj', 'u', description='/uj/ -> /u/')
 
     #/s/ -> /ʃ/ before obstruents
     word.sub('s(?=[ptk])', 'ʃ', description='/s/ -> /ʃ/ before obstruents')
@@ -865,7 +834,7 @@ def OccitanoRomance(word):
     )
 
     #/jˈe/ -> /jˈɛ/
-    word.sub('jˈe', 'jˈɛ')
+    word.sub('jˈe', 'jˈɛ', description='/jˈe/ -> /jˈɛ/')
 
     #/ʎ/ -> /l/ after /p, k, f/
     word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
@@ -962,11 +931,11 @@ def Catalan(word):
     #Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/
     word.sub('nʒ', 'ɲʒ', description='Nasal place assimilation: /n/ -> /ɲ/ before /ʒ/')
 
-    #word initial /l/ -> /ʎ/
-    word.sub('^l', 'ʎ', description='')
+    #Word-initial /l/ -> /ʎ/
+    word.sub('^l', 'ʎ', description='Word-initial /l/ -> /ʎ/')
 
     #/js/ -> /ʃ/
-    word.sub('js', 'ʃ', description='')
+    word.sub('js', 'ʃ', description='/js/ -> /ʃ/')
 
     #Deletion of certain word-final consonants
     word.multisub(
@@ -976,7 +945,7 @@ def Catalan(word):
     )
 
     #/aw/ -> /ɔ/
-    word.sub('aw', 'ɔ')
+    word.sub('aw', 'ɔ', description='/aw/ -> /ɔ/')
 
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
@@ -984,8 +953,8 @@ def Catalan(word):
     #/ʣ/ -> /w/ in syllable coda
     word.sub_syl('ʣ$', 'w', syl_type='CLOSED', description='/ʣ/ -> /w/ in syllable coda')
 
-    #word-final /v/ -> /w/
-    word.sub('v$', 'w', description='')
+    #Word-final /v/ -> /w/
+    word.sub('v$', 'w', description='Word-final /v/ -> /w/')
 
     #Chain vowel shift: /e/ -> /ə/, /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
     #preserve /ɛ/ before certain consonants, /r, l, w/
@@ -1012,11 +981,8 @@ def Occitan(word):
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
 
-    #Lenition of /ð/ -> /j/ in syllable coda
-    word.sub_syl('ð$', 'j', syl_type='CLOSED', description='Lenition of /ð/ -> /j/ in syllable coda')
-
     #/jt/ -> /ʧ/
-    word.sub('jt', 'ʧ', description='')
+    word.sub('jt', 'ʧ', description='/jt/ -> /ʧ/')
 
     #/ʣ/ merged with /ʦ/
     word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
@@ -1025,7 +991,7 @@ def Occitan(word):
     word.sub_syl(r'(?<=[aoɔu])l(?!l)', 'w', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in syllable coda after back vowels')
 
     #/ow/ -> /o/
-    word.sub('ow', 'o')
+    word.sub('ow', 'o', description='/ow/ -> /o/')
 
     #Fronting: /wˈu, u/ -> /ɥɛ, y/
     word.multisub([r'w(ˈ)?u', 'u'], [r'ɥ\1ɛ', 'y'], description='Fronting: /wˈu, u/ -> /ɥɛ, y/')
@@ -1151,12 +1117,6 @@ def OldFrench(word):
         repls=[r'\1jˈɛː']*2, 
         description="Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/"
     )
-    
-    #except /vʲV/~/viV/ from Latin /viV/, which -> /vejV/: inVIAre, VIAticum, conVIAre, VIA > enVEIer, VEIage~VOIage, conVEIer~conVOIer, VEIe~VOIe >  enVOYer, VOYage, conVOYer, VOIe
-    #word.sub(r'vj(?=ˈ?[aeɛəioɔujw])', r'vij', description='/vjV/ (< Latin /viV/) -> /vijV/')
-
-    #Palatalized labials: /Bʲ/ -> /Bj/
-    word.sub('(?<=[pfbvm])ʲ', 'j', description='Palatalized labials: /Bʲ/ -> /Bj/')
 
     #Other patalized consonants lose palatalization
     word.sub('ʲ', '', description='Loss of remaining palatalization')
@@ -1259,7 +1219,7 @@ def OldFrench(word):
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')
 
     #/ae̯/ -> /ɛ/
-    word.sub('ae̯', 'ɛ')
+    word.sub('ae̯', 'ɛ', description='/ae̯/ -> /ɛ/')
 
     #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
     word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
@@ -1281,7 +1241,7 @@ def OldFrench(word):
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
 
     #Stressed vowel changes before /r/ 
-    word.sub('ˈɛjr', 'jˈɛr') #as with /ajr/ after palatalization spreading
+    word.sub('ˈɛjr', 'jˈɛr', description='Metathesis: /ɛjr/ -> /jɛr/') #as with /ajr/ after palatalization spreading
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')
 
@@ -1323,9 +1283,6 @@ def OldFrench(word):
         repls=['oj', 'ew', 'e', 'e'],
         description='Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/'
     )
-
-    #Unstressed word-final /a/ -> /ə/
-    word.sub('(?<!ˈ)a$', 'ə', description='Unstressed word-final /a/ -> /ə/')
     
     #Stressed /a/ -> /e/ in open syllables not followed by a palatal
     word.sub('ˈa(?=([^̃jʧʤɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
@@ -1339,7 +1296,7 @@ def OldFrench(word):
     word.sub_syl('[eɛ](?![ː̃])', 'ə', syl_type='UNSTRESSED', description='Unstressed /e/ -> /ə/')
     
     #/u/ -> /y/
-    word.sub('u', 'y')
+    word.sub('u', 'y', description='/u/ -> /y/')
 
     #Loss of distinctive stress
     word.sub('ˈ', '', description='Loss of distinctive stress')
@@ -1392,17 +1349,6 @@ def OldFrench(word):
         description='/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/'
     )
 
-    #/ɛ, e/ -> /ɛj, ej/ before /ʎ/
-    #needed for folia < feuille and oculus < œil to work
-    word.sub('(?<=[eɛ])ʎ', 'jʎ', description='/ɛ, e/ -> /ɛj, ej/ before /ʎ/')
-
-    #/wɛ/ -> /œ/ in open syllables, unless /j/ follows
-    #/wɛj/ -> /œj/ in closed syllables (unsure)
-    #word.sub('wˈ?ɛj(?=($|[ptkbdɡʦʣʧʤfvszʃlʎrmnɲŋ][aeɛəioɔuy]))', 'œj', description='')
-    #word.sub('wˈ?ɛj(?![aeɛəioɔuy])', 'œj', description='/wɛj/ -> /œj/ in closed syllables')
-    word.sub_syl('wˈ?ɛj', 'œj', syl_type='CLOSED', description='/wɛj/ -> /œj/ in closed syllables')
-    #word.sub_syl('wˈ?ɛ(?!j)', 'œ', syl_type='OPEN', description='/wɛ/ -> /œ/ in open syllables')
-
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
     word.sub_syl('(?<![jw])ɛl', 'ɛal', syl_type='CLOSED', description='/ɛl/ -> /ɛal/ in closed syllables')
 
@@ -1418,7 +1364,7 @@ def OldFrench(word):
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
     #/ɔw/ -> /u/
-    word.sub('ɔw', 'u')
+    word.sub('ɔw', 'u', description='/ɔw/ -> /u/')
 
     #Apical /s/ -> /z/ intervocalically
     word.sub('(?<=[aeɛioɔuy])s(?=[aeɛioɔuy])', 'z', description='/s/ -> /z/ intervocalically')
@@ -1455,7 +1401,7 @@ def MiddleFrench(word, metropolitan=True):
     word.set_stage('Middle French')
 
     #/ɔː/ -> /o/
-    word.sub('ɔː', 'o')
+    word.sub('ɔː', 'o', description='/ɔː/ -> /o/')
 
     #/aw, ɛaw/ -> /o/
     word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
@@ -1513,7 +1459,7 @@ def ModernFrench(word, metropolitan=True):
     word.set_stage('Modern French')
 
     #/r/ -> /ʁ/
-    word.sub('r+', 'ʁ')
+    word.sub('r+', 'ʁ', description='/r/ -> /ʁ/')
 
     #/ʁj/ -> /ʁij/
     word.sub('ʁj', 'ʁij', description='/i/ inserted to break up /ʁj/')
@@ -1533,13 +1479,6 @@ def ModernFrench(word, metropolitan=True):
     #Loss of long vowels except /ɛː/
     word.sub('(?<!ɛ)ː', '', description='Loss of long vowels except /ɛː/')
 
-    #Collapse of hiatus: /əV/ -> /V/, /Və/ -> /V/
-    word.multisub(
-        patterns=['ə(?=[aeɛioɔuy])', '(?<=[aeɛioɔuy])ə'],
-        repls=['']*2,
-        description='Collapse of hiatus: /əV/ -> /V/, /Və/ -> /V/'
-    )
-
     #Nasal vowel lowering
     word.multisub(
         patterns=['ỹ', '[ie]̃', '[uo]̃'],
@@ -1555,9 +1494,6 @@ def ModernFrench(word, metropolitan=True):
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
     word.sub_syl(r'e([^̃jw])', r'ɛ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
     word.sub_syl(r'ø([^̃jw])', r'œ\1', syl_type='CLOSED', description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
-
-    #Vowel changes before syllable-final /ʁ/ (unsure)
-    word.sub_syl('oʁ$', 'ɔʁ', syl_type='CLOSED', description='Vowel changes before syllable-final /ʁ/')
     
     if metropolitan:
         word.set_stage('Modern Metropolitan French')
@@ -1739,7 +1675,7 @@ def ItaloDalmatian(word):
     word.sub_syl('(?<![ʧʤ])ˈɛ', 'jˈɛ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     
     #/au̯/ -> /ɔ/
-    word.sub('au̯', 'ɔ')
+    word.sub('au̯', 'ɔ', description='/au̯/ -> /ɔ/')
 
     #Stressed /ˈaw/ -> /ɔ/, unstressed /aw/ -> /u/
     word.multisub(
@@ -2058,6 +1994,16 @@ def Latin2Portuguese(word):
                         ContinentalRomance(
                             ProtoRomance(word)))))))
 
+def parse_bool(val, default=True):
+    if val != default:
+        if val.lower() in ['0', 'false', 'no', 'n']:
+            val = False
+        elif val.lower() in ['1', 'true', 'yes', 'y']:
+            val = True
+        else:
+            val = default
+    return val
+
 
 if __name__ == "__main__":
 
@@ -2066,17 +2012,12 @@ if __name__ == "__main__":
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
     parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
+    parser.add_argument('-u','--warn_unused', default=False, help='Bool: whether to print warning about unused transforms that do not affect any reflexes')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     args = vars(parser.parse_args())
 
-    trace_correct = args['trace_correct']
-    if trace_correct != True:
-        if trace_correct.lower() in ['0', 'false', 'no', 'n']:
-            trace_correct = False
-        elif trace_correct.lower() in ['1', 'true', 'yes', 'y']:
-            trace_correct = True
-        else:
-            trace_correct = True
+    trace_correct = parse_bool(args['trace_correct'], default=True)
+    warn_unused = parse_bool(args['warn_unused'], default=False)
 
     lang_functions = {'SARDINIAN':Latin2Sardinian,
     'ROMANIAN':Latin2Romanian,
@@ -2116,7 +2057,7 @@ if __name__ == "__main__":
         lang = lang.upper()
         try:
             func = lang_functions[lang]
-            test_forms([lang], func, test_data, trace_correct=trace_correct, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt')
+            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt')
             print('\n')
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')

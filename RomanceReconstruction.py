@@ -1253,7 +1253,7 @@ def OldFrench(word):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'ʦ', 'ʣ', 'b', 'd', 'ɡ', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #/a/ -> /ɑ/ before /s/
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')
@@ -1330,8 +1330,10 @@ def OldFrench(word):
     #Stressed /a/ -> /e/ in open syllables not followed by a palatal
     word.sub('ˈa(?=([^̃jʧʤɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
 
-    #Loss of /s, z/ before another consonant, lengthens vowel
-    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /s, z/, lengthens preceding vowel')
+    #Loss of /s, z/ before another consonant (passing first through /h/), lengthens preceding vowel
+    #/s, z/ -> /h/ -> /ː/
+    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
+    word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
     #Unstressed /e/ -> /ə/
     word.sub_syl('[eɛ](?![ː̃])', 'ə', syl_type='UNSTRESSED', description='Unstressed /e/ -> /ə/')

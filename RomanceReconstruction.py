@@ -1164,8 +1164,8 @@ def OldFrench(word):
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
-    #/ɔ/ lengthened to /ɔː/ before /v, z/
-    word.sub('ɔ(?=[vz])', 'ɔː', description='/ɔ/ lengthened before /v, z/')
+    #/ɔ/ lengthened to /ɔː/ before /v, z/ (or all voiced fricatives?)
+    word.sub('ɔ(?=[vðzʒɣ])', 'ɔː', description='/ɔ/ lengthened before voiced fricatives')
 
     #/j/ inserted between /i/ and /a/ in hiatus (unsure)
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')

@@ -102,8 +102,8 @@ def ItaloWesternRomance(word):
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
     word.multisub(
-        patterns=['k(?=ˈ?[eɛiɪ])', 'ɡ(?=ˈ?[eɛiɪ])', '(?<=[kɡ])j'], #'sk(?=ˈ*[eɛiɪ])', 
-        repls=['kʲ', 'ɡʲ', 'ʲ'], #'ʃ', 
+        patterns=['k(?=ˈ?[eɛiɪj])', 'ɡ(?=ˈ?[eɛiɪj])'], #'sk(?=ˈ*[eɛiɪ])', 
+        repls=['kʲ', 'ɡʲ'], #'ʃ', 
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
 
@@ -151,7 +151,7 @@ def WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤszʎljn]))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤszʎljn]|ʲj))', lenited, form)
         return form
 
     #First lenition
@@ -161,7 +161,7 @@ def WesternRomance(word):
 
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
-        patterns=['ɲkʲ', 'ɲɡʲ', 'kʲ', 'ɡʲ'],
+        patterns=['ɲkʲj?', 'ɲɡʲj?', 'kʲj?', 'ɡʲj?'],
         repls=['ɲʧ', 'ɲʤ', 'ʦ', 'ʣ'], 
         description='Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/'
     )

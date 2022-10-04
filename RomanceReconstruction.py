@@ -1545,8 +1545,8 @@ def ItaloDalmatian(word):
 
     #Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/
     word.multisub(
-        patterns=['skʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ'],
-        repls=['ʃ', 'ʧ', 'ʤ', 'ʦ', 'ʣ'],
+        patterns=['skʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
+        repls=['ʃ', 'ʧ', 'ʤ', 'ʦ', 'ʣ', r'\1\1'],
         description='Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/'
     )
 
@@ -1718,11 +1718,11 @@ def Sicilian(word):
     
     word.set_stage('Sicilian')
 
-    #/pj, kj/ palatalize to /cj/
+    #/pj, kj, ɡj/ palatalize to /cj, ɟj/
     word.multisub(
-        patterns=[r'([pk])\1j', '[pk]j'],
-        repls=['ccj', 'cj'],
-        description='/pj, kj/ palatalize to /cj/'
+        patterns=[r'([pk])\1j', '[pk]j', 'ɡɡj', 'ɡj'],
+        repls=['ccj', 'cj', 'ɟɟj', 'ɟj'],
+        description='/pj, kj, ɡj/ palatalize to /cj, ɟj/'
     )
 
     #/bj, ʤ/ palatalize to /j/
@@ -1731,8 +1731,8 @@ def Sicilian(word):
     #/fj/ palatalizes to /ɕ/
     word.sub('fj', 'ɕ', description='/fj/ palatalizes to /ɕ/')
 
-    #Spirantization: /ʧ/ -> /ɕ/
-    word.sub('ʧ', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
+    #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
+    word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')

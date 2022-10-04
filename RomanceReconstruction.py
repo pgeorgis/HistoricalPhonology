@@ -78,6 +78,9 @@ def ProtoRomance(word):
 def ContinentalRomance(word):
     word.set_stage('Continental Romance')
 
+    #/ɡl/ -> /ɡʎ/
+    word.sub('(?<=ɡ)l', 'ʎ', description='/ɡl/ -> /ɡʎ/')
+
     #/o, u/ lower to /ɔ/ before /β/
     word.multisub(
         patterns=['[o](?=β)', '[eɪ](?=β)'], 
@@ -836,8 +839,8 @@ def OccitanoRomance(word):
     #/jˈe/ -> /jˈɛ/
     word.sub('jˈe', 'jˈɛ', description='/jˈe/ -> /jˈɛ/')
 
-    #/ʎ/ -> /l/ after /p, k, f/
-    word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
+    #/ʎ/ -> /l/ after /p, k, ɡ, f/
+    word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
@@ -1088,8 +1091,8 @@ def OldFrench(word):
     #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/
     word.sub(r'([aeɛoɔu]ː)(?=.ʲ)', r'\1j', description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
-    #Single (but not double) /ʦ, ʣ/ eject a preceding /j/
-    word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
+    #Single (but not double) /ʦ, ʣ/ eject a preceding /j/ (unless preceded by a palatal)
+    word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', exception=[r'[jʎɲʧʤ]ˈ?[aeɛəioɔu]ː?j[ʦʣ]'], description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
 
     #Resulting /jʦ/ simplifies to /js/
     word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
@@ -1231,8 +1234,8 @@ def OldFrench(word):
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
 
-    #/ʎ/ -> /l/ after /p, k, f/
-    word.sub('(?<=[pkf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, f/')
+    #/ʎ/ -> /l/ after /p, k, ɡ, f/
+    word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
@@ -1291,7 +1294,7 @@ def OldFrench(word):
     )
     
     #Stressed /a/ -> /e/ in open syllables not followed by a palatal
-    word.sub('ˈa(?=([^̃jʧʤɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
+    word.sub('ˈa(?=([^̃jʧʤʣʦɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ -> /e/ in open syllables not followed by a palatal')
 
     #/ɛ/ -> /e/ in the final syllable of a word and preceding one of the consonants /p, t, ʦ, ʣ, s, z, r/ that will later be deleted word-finally
     word.sub('ɛ(?=[ptszʦʣr]$)', 'e', description='/ɛ/ -> /e/ in final syllables preceding certain consonants')
@@ -1619,14 +1622,14 @@ def ItaloDalmatian(word):
         description='Consonant clusters become geminates'
     )
 
-    #/l/ palatalizes to /ʎ/ after /k, p, b, f/
-    word.sub('(?<=[kpbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, p, b, f/') 
+    #/l/ palatalizes to /ʎ/ after /k, g, p, b, f/
+    word.sub('(?<=[kɡpbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, ɡ, p, b, f/') 
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.multisub(
-        patterns=[r'^([pkbf])ʎ', r'([pkbf])ʎ'], 
-        repls=[r'\1j', r'\1\1j'],
-        description='/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/'
+        patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
+        repls=[r'\1\2j', r'\1\1j'],
+        description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /(p)pj, (b)bj, (f)fj, (k)kj, (ɡ)ɡj/'
     )
 
     #Word medial palatalized labials become affricates (rules modified from French)

@@ -429,6 +429,9 @@ def IberianRomance(word):
         description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
     )
 
+    #/r, l/ are reversed in adjacent syllables
+    word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔu]?)l', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
+
     return word
 
 

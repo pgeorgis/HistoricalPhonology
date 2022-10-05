@@ -213,8 +213,8 @@ def WesternRomance(word):
     #Final unstressed /e/ -> ∅
     word.sub('(?<!ˈ)e$', '', description='Deletion of final unstressed /e/')
 
-    #loss of gemination in stop consonants
-    #word = degeminate(word, phones=['p', 't', 'k', 'b', 'd', 'ɡ'])
+    #/o/ -> /u/ before nasals in closed syllables
+    word.sub_syl('o(?=[nɲŋ])', 'u', syl_type='CLOSED', description='/o/ -> /u/ before nasals in closed syllables')
 
     return word
 
@@ -1180,6 +1180,9 @@ def OldFrench(word):
     #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal')
 
+    #/u/ -> /uj/ before /nC/
+    word.sub('(?<![jʎɲʃʒʧʤʣʦ])ˈu(?=n[^ˈaeɛəioɔuy])', 'uj', description='/u/ -> /uj/ before /nC/')
+
     #/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda
     word.multisub(
         patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu].*)ʎ(.+)$'],
@@ -1187,6 +1190,9 @@ def OldFrench(word):
         syl_type='CLOSED',
         description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
     )
+
+    #/u/ -> /y/ (except before a nasal + consonant)
+    word.sub('u(?!j?[mnɲŋ][^ˈaeɛəioɔuymnɲŋ])', 'y', description='/u/ -> /y/')
 
     #Vowel nasalization (all rules not yet here)
     word.multisub(
@@ -1306,9 +1312,6 @@ def OldFrench(word):
 
     #Unstressed /e/ -> /ə/ (except before a palatal?)
     word.sub('(?<!ˈ)[eɛ](?![ː̃ʧʤʦʣjʎɲ])', 'ə', description='Unstressed /e/ -> /ə/')
-    
-    #/u/ -> /y/
-    word.sub('u', 'y', description='/u/ -> /y/')
 
     #Loss of distinctive stress
     word.sub('ˈ', '', description='Loss of distinctive stress')
@@ -1316,8 +1319,8 @@ def OldFrench(word):
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')
 
-    #/o/ -> /u/ (not when nasal or in a diphthong)
-    word.sub('o(?=$|[^̃jw])', 'u', description='/o/ -> /u/')
+    #/o/ -> /u/ (not when in a diphthong)
+    word.sub('o(?=$|[^jw])', 'u', description='/o/ -> /u/')
 
     #/ew, we/ -> /œ/ (blocked if vowel is nasal or if part of triphthong /wew/)
     word.multisub(
@@ -1352,11 +1355,11 @@ def OldFrench(word):
         description='/wẽ/ -> /wɛ̃/ -> /ɔ̃/'
     )
 
-    #/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/ (unsure about /ɔ̃j/)
+    #/oj, ɔj/ -> /wɛ/
     word.multisub(
-        patterns=['oj', 'õj', 'ɔj', 'ɔ̃j'],
-        repls=['wɛ', 'wɛ̃', 'wɛ', 'wɛ̃'],
-        description='/oj, õj, ɔj, ɔ̃j/ -> /wɛ, wɛ̃/'
+        patterns=['oj', 'ɔj'],
+        repls=['wɛ', 'wɛ'],
+        description='/oj, ɔj/ -> /wɛ/'
     )
 
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
@@ -1416,6 +1419,9 @@ def MiddleFrench(word, metropolitan=True):
     #/aw, ɛaw/ -> /o/
     word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
 
+    #/ũ/ -> /õ/ -> /ɔ̃/
+    word.sub('ũ', 'ɔ̃', description='/ũ/ -> /õ/ -> /ɔ̃/')
+
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
 
@@ -1429,9 +1435,6 @@ def MiddleFrench(word, metropolitan=True):
     #/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables
     #word.sub('[eɛ]̃(?=[ptkbdɡfvszʃʒnmŋlʎrjw])', 'ɑ̃', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
     word.sub(r'[eɛ]̃([^ˈaeɛəioɔuy])(?=[ˈaeɛəioɔuy]|$)', r'ɑ̃\1', description='/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables')
-
-    #/uN/ -> /ɔN/
-    word.sub('u(?=[nmɲŋ])', 'ɔ', description='/uN/ -> /ɔN/')
 
     #Apical /s/ <s> and dental/alveolar /s/ <c, ç> merged
     word.sub(r'([sz])̪', r'\1', description='Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged')
@@ -1488,9 +1491,9 @@ def ModernFrench(word, metropolitan=True):
 
     #Nasal vowel lowering
     word.multisub(
-        patterns=['ỹ', '[ie]̃', '[uo]̃'],
-        repls=['œ̃', 'ɛ̃', 'ɔ̃'],
-        description='Nasal vowel lowering: /ỹ, ĩ~ẽ, ũ~õ/ -> /œ̃, ɛ̃, ɔ̃/'
+        patterns=['ỹ', '[ie]̃'],
+        repls=['œ̃', 'ɛ̃'],
+        description='Nasal vowel lowering: /ỹ, ĩ~ẽ/ -> /œ̃, ɛ̃/'
     )
 
     #Metropolitan French: not in Belgium, Switzerland, Quebec

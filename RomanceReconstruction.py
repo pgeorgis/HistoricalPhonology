@@ -392,20 +392,13 @@ def IberianRomance(word):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtdsz]ʦ', 'rs'],
-        repls=[r'\2', 'ʦ', 'ss'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtdsz]ʦ', 'rs', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
+        repls=[r'\2', 'ʦ', 'ss', 'ŋ'],
         description='Simplification of consonant clusters'
     )
 
     #Degeminate consonants except /n, l/
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
-
-    # #Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/
-    # word.multisub(
-    #     patterns=['tʲ', 'dʲ'],
-    #     repls=['ʦ', 'ʣ'],
-    #     description='Palatalized stops become affricates: /tʲ, dʲ/ -> /ʦ, ʣ/'
-    # )
 
     #Lenition of intervocalic /f/ -> /v/ (actually /ɸ/ -> /β/)
     word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ -> /v/')
@@ -441,6 +434,9 @@ def Spanish(word):
 
     #/ɲʒ/ -> /nz̪/
     word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ -> /nz̪/')
+
+    #/Nʎ/ -> /ɲ/
+    word.sub('[nŋ]ʎ', 'ɲ', description='/Nʎ/ -> /ɲ/')
 
     #/v/ deleted between /i/ and unstressed vowel
     word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
@@ -492,7 +488,7 @@ def Spanish(word):
 
     #Nasal dissimilation: /NN/ -> /NR/
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ -> /Nɾ/')
-    word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn -> Cɾ') #presumably after other consonants too
+    #word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn -> Cɾ') #presumably after other consonants too
 
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(
@@ -767,6 +763,9 @@ def Portuguese(word, dialect='PRT'):
 
     #Modern Portuguese
     word.set_stage('Modern Portuguese')
+
+    #/ʎ/ nasalized to /j̃/ after nasal vowels
+    word.sub('(?<=̃)ʎ', 'j̃', description='/ʎ/ nasalized to /j̃/ after nasal vowels')
     
     #Resolution of identical vowels in hiatus
     word.sub(r'([aeɛioɔu]̃?)(ˈ)?\1', r'\2\1', description='Resolution of identical vowels in hiatus')
@@ -799,7 +798,7 @@ def Portuguese(word, dialect='PRT'):
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
         word.sub(r'̃(?=([mnɲŋ]|j̃)ˈ?[aɐeɛiɨoɔu])', r'', description='Nasal vowels in open syllables denasalize')
         #/j̃/ undergoes fortition to /ɲ/ after /i/
-        word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
+        word.sub('(?<=[iu])j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i, u/')
 
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')

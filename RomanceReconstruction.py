@@ -162,8 +162,8 @@ def WesternRomance(word):
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ -> /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
         patterns=['ɲkʲj?', 'ɲɡʲj?', 'kʲj?', 'ɡʲj?'],
-        repls=['ɲʧ', 'ɲʤ', 'ʦ', 'ʣ'], 
-        description='Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦ, ʣ, ɲʧ, ɲʤ/'
+        repls=['ɲʧ', 'ɲʤ', 'ʦʲ', 'ʣʲ'], 
+        description='Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/'
     )
 
     #/au̯/ -> /aw/
@@ -177,7 +177,7 @@ def WesternRomance(word):
         repls=[r'\1\3', r'\1\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'[ʦʣʧʤ][^ˈaeɛioɔur]', r'[kɡ]r[mn]']
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]']
     )
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
@@ -199,8 +199,8 @@ def WesternRomance(word):
 
     #Additional consonant cluster simplification
     word.multisub(
-        patterns=['dɡ', 'ðʣ', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
-        repls=['ʤ', 'ʣʲ', r'\2\3', r'\2\2'],
+        patterns=['[dð][ɡʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        repls=['ʤ', r'\2\3', r'\2\2'],
         description='Simplification of consonant clusters'
     )
 
@@ -252,11 +252,11 @@ def GalloRomance(word):
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
-    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
+    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
     word.multisub(
         patterns=['tʲ', 'dʲ'],
-        repls=['ʦ', 'ʣ'],
-        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/'
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
     )
 
     #Loss of final unstressed vowels except /a/
@@ -265,7 +265,8 @@ def GalloRomance(word):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa after two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjʲ])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrj])$', 'e', form)
+        form = re.sub('(?<=[^ʦʣr]ʲ)$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
         form = re.sub('(?<=[mɲŋ]n)$', 'e', form)
@@ -304,11 +305,10 @@ def GalloRomance(word):
     )
 
     #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants
-    #Fortition of /ʣʲ/ -> /'ʤ'/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', 'ʣʲ'],
-        repls=['ʝ', 'ʝ', 'ʤ'],
-        description='Palatal fortition: /j, ʣʲ/ -> /ʝ, ʤ/'
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
+        repls=['ʝ', 'ʝ'],
+        description='Palatal fortition: /j/ -> /ʝ/'
     )
 
     return word
@@ -341,9 +341,12 @@ def IberianRomance(word):
     #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
     word.multisub(
         patterns=['tʲ', 'dʲ'],
-        repls=['ʦ', 'ʣ'],
-        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/'
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
     )
+
+    #Loss of palatalization: /ʦʲ, ʣʲ/ -> /ʦ, ʣ/
+    word.sub(r'([ʦʣ])ʲ', r'\1', description='Loss of palatalization on affricates: /ʦʲ, ʣʲ/ -> /ʦ, ʣ/')
 
     #/l/ -> /j~w/ in clusters (before other consonants besides /t/?)
     word.multisub(
@@ -543,7 +546,7 @@ def Spanish(word):
 
     #Stressed /ɛ, ɔ/ -> /je, we/
     word.multisub(
-        patterns=['ˈɛ', 'ˈɔ'],
+        patterns=['j?ˈɛ', 'w?ˈɔ'],
         repls=['jˈe', 'wˈe'],
         description='Stressed /ɛ, ɔ/ -> /je, we/'
     )
@@ -816,7 +819,7 @@ def OccitanoRomance(word):
     word.set_stage('Occitano-Romance')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ'], description='De-geminate consonants')
 
     #Fortition: Intervocalic /j/ -> /ʝ/
     word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
@@ -846,9 +849,9 @@ def OccitanoRomance(word):
 
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ(?=[ˈaeɛəioɔu])', 'nʣ(?=[ˈaeɛəioɔu])', 'ʣ(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
+        patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ(?=[ˈaeɛəioɔu])', 'ʣʲ(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
         repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
+        description='Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
     )
 
     #Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally
@@ -863,8 +866,8 @@ def OccitanoRomance(word):
 
     #Loss of palatalization elsewhere
     word.multisub(
-        patterns=[r'^(.{1})ʲ', 'ʲ$', 'ʲ'], 
-        repls=[r'\1', '', 'j'], 
+        patterns=[r'^(.{1})ʲ', 'ʲ$', r'([ʦʣ])ʲ', 'ʲ'], 
+        repls=[r'\1', '', r'\1', 'j'], 
         description='Loss of remaining palatalization'
     )
 
@@ -1090,14 +1093,14 @@ def OldFrench(word):
     word.sub('(?<=j[ptkbdɡfvθðshvzrlmnŋ])', 'ʲ', description='Palatalization spreading: /jC/ -> /jCʲ/')
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
-    #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/
-    word.sub(r'([aeɛoɔu]ː)(?=.ʲ)', r'\1j', description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/ or another palatal
+    word.sub(r'([aeɛoɔu]ː)(?=.ʲ)', r'\1j', exception=[r'[jʎɲʧʤ]ˈ?([aeɛəioɔu]ː?)+j.ʲ'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
-    #Single (but not double) /ʦ, ʣ/ eject a preceding /j/ (unless preceded by a palatal)
-    word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])(?!\2)', r'\1j\2', exception=[r'[jʎɲʧʤ]ˈ?[aeɛəioɔu]ː?j[ʦʣ]'], description='Palatalization spreading: /ʦ, ʣ/ eject /j/ onto preceding syllable')
+    #Single (but not double) /ʦʲ, ʣʲ/ always (not only after long vowels) eject a preceding /j/ (unless preceded by a palatal)
+    word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])ʲ(?!\2)', r'\1j\2ʲ', exception=[r'[jʎɲʧʤ]ˈ?[aeɛəioɔu]ː?j[ʦʣ]'], description='Palatalization spreading: /ʦʲ, ʣʲ/ eject /j/ onto preceding syllable')
 
-    #Resulting /jʦ/ simplifies to /js/
-    word.sub('jʦ', 'js', description='/jʦ/ simplifies to /js/')
+    #Resulting /jʦʲ/ simplifies to /js/
+    word.sub('jʦʲ', 'js', description='/jʦʲ/ simplifies to /js/')
 
     #Simplify triphthongs (middle vowel deleted, first glide vocalizes)
     word.multisub(
@@ -1124,7 +1127,7 @@ def OldFrench(word):
 
     #Bartsch's law: /j/ ejected onto beginning of following late open syllable (indicated by long vowel) with stressed /a/
     word.multisub(
-        patterns=[r'([tkdɡfvθðszr]{1}ʲ)ˈaː', r'([ʦʣʧʤ])ˈaː'], 
+        patterns=[r'([tkdɡʦʣfvθðszr]ʲ)ˈaː', r'([ʧʤ])ˈaː'], 
         repls=[r'\1jˈɛː']*2, 
         description="Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/"
     )

@@ -1011,8 +1011,8 @@ def Occitan(word):
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
-    word.sub_syl(r'(?<![wjɥ])ˈ[ɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
-    word.sub(r'ˈ[ɔouy](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
+    word.sub_syl(r'(?<![wjɥɣ])ˈ[ɛ](?=[ʎʧʤʃʒ]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
+    word.sub(r'(?<![wjɥɣ])ˈ[ɔouy](?=[jʎʃʒ]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
 
     #Deletion of certain word-final consonants
     word.multisub(

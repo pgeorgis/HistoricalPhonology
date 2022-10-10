@@ -9,6 +9,18 @@ def MiddleChinese(word):
     word = Word(word)
     word.set_stage('Middle Chinese')
 
+    #Stops devoice
+    word.multisub(
+        patterns=['b', 'd', 'ɡ'],
+        repls=['p', 't', 'k'],
+        description='Stops devoice: /b, d, ɡ/ -> /p, t, k/'
+    )
+
+    #Syllable-final stops are unreleased
+    word.sub_syl(r'([ptk])$', r'\1̚', syl_type='CLOSED', description='Syllable-final stops are unreleased')
+
+    word.sub('ɯː', 'ə')
+
     return word
 
 def Mandarin(word):
@@ -107,6 +119,7 @@ if __name__ == "__main__":
     warn_unused = parse_bool(args['warn_unused'], default=False)
 
     lang_functions = {
+        'MIDDLE CHINESE':MiddleChinese,
         'MANDARIN':Sinitic2Mandarin,
         'CANTONESE':Sinitic2Cantonese,
         'SHANGHAINESE':Sinitic2Shanghainese,

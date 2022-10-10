@@ -1109,8 +1109,12 @@ def OldFrench(word):
         description='Triphthong simplification: /jej, wuj/ -> /i, uj/'
     )
 
-    #/ɛj, ɛːj/ raised and simplified to /i, iː/ before palatals (unsure - also /je/ ?)
-    word.sub(r'ɛ(ː?)j(?=[ʦʣʧʤ]|.ʲ)', r'i\1', description='/ɛj, ɛːj/ raised and simplified to /i/ before palatals')
+    #/ɛj, je/ raised and simplified to /i, iː/ before palatals (unsure - also /je/ ?)
+    word.multisub(
+        patterns=[r'ɛ(ː?)j(?=[ʦʣʧʤ]|.ʲ)', r'j(ˈ)?e(ː)?(?=[ʦʣʧʤ]|.ʲ)'], 
+        repls=[r'i\1', r'\1i\2'], 
+        description='/ɛj, je/ raised and simplified to /i/ before palatals'
+    )
 
     #Metathesis of /j/ and /a/ before /rʲ/: /ajrʲ/ -> /jarʲ/
     word.sub(r'(ˈ)?a(ː)?jrʲ', r'j\1a\2rʲ', description='Metathesis of /aj/ before /rʲ/: /ajrʲ/ -> /jarʲ/')

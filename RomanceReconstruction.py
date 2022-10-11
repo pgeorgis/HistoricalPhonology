@@ -1747,6 +1747,9 @@ def Italian(word):
 def Neapolitan(word):
     word.set_stage('Neapolitan')
 
+    #Unstressed vowels are reduced to /ə/
+    word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')
+
     return word
 
 def Sicilian(word):

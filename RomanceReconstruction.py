@@ -1544,10 +1544,29 @@ def RhaetoRomance(word):
 def Romansch(word):
     word.set_stage('Romansch')
 
+    #/k/ -> /ʨ/ before /a/
+    word.sub('k+(?=ˈ?a)', 'ʨ', description='/k/ -> /ʨ/ before /a/')
+
+    #/n/ palatalizes to /ɲ/ word-initially
+    word.sub('^l', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially')
+
+    #/u/ -> /y/ -> /i/
+    word.sub('u', 'y', description='/u/ -> /y/')
+    word.sub('y', 'i', description='/y/ -> /i/')
+
+    #/jt/ -> /ʨ/
+    word.sub('jt', 'ʨ', description='/jt/ -> /ʨ/')
+
+    #Unstressed vowels are reduced to /ə/
+    word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')
+
     return word
 
 def Friulian(word):
     word.set_stage('Friulian')
+
+    #/n/ palatalizes to /ɲ/ word-initially
+    word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')
 
     return word
 

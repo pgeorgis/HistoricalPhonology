@@ -1744,6 +1744,14 @@ def Italian(word):
 
     return word
 
+def SouthernItaloDalmatian(word):
+    word.set_stage('Southern Italo-Dalmatian')
+
+    #/pj/ -> /kj/
+    word.sub('pj', 'kj', description='/pj/ -> /kj/')
+
+    return word
+
 def Neapolitan(word):
     word.set_stage('Neapolitan')
 
@@ -1756,9 +1764,9 @@ def Sicilian(word):
     
     word.set_stage('Sicilian')
 
-    #/pj, kj, ɡj/ palatalize to /cj, ɟj/
+    #/kj, ɡj/ palatalize to /cj, ɟj/
     word.multisub(
-        patterns=[r'([pk])\1j', '[pk]j', 'ɡɡj', 'ɡj'],
+        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj'],
         repls=['ccj', 'cj', 'ɟɟj', 'ɟj'],
         description='/pj, kj, ɡj/ palatalize to /cj, ɟj/'
     )
@@ -1984,17 +1992,19 @@ def Latin2Aromanian(word):
 
 def Latin2Sicilian(word):
     return Sicilian(
-        ItaloDalmatian(
-            ItaloWesternRomance(
-                ContinentalRomance(
-                    ProtoRomance(word)))))
+        SouthernItaloDalmatian(
+            ItaloDalmatian(
+                ItaloWesternRomance(
+                    ContinentalRomance(
+                        ProtoRomance(word))))))        
 
 def Latin2Neapolitan(word):
     return Neapolitan(
-        ItaloDalmatian(
-            ItaloWesternRomance(
-                ContinentalRomance(
-                    ProtoRomance(word)))))
+        SouthernItaloDalmatian(
+            ItaloDalmatian(
+                ItaloWesternRomance(
+                    ContinentalRomance(
+                        ProtoRomance(word))))))
 
 def Latin2Italian(word):
     return Italian(

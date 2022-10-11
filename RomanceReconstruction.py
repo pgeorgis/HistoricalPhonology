@@ -1536,6 +1536,21 @@ def ModernFrench(word, metropolitan=True):
 
     return word
 
+def RhaetoRomance(word):
+    word.set_stage('Rhaeto-Romance')
+
+    return word
+
+def Romansch(word):
+    word.set_stage('Romansch')
+
+    return word
+
+def Friulian(word):
+    word.set_stage('Friulian')
+
+    return word
+
 def ItaloDalmatian(word):
     
     word.set_stage('Italo-Dalmatian')
@@ -1729,6 +1744,11 @@ def Italian(word):
 
     return word
 
+def Neapolitan(word):
+    word.set_stage('Neapolitan')
+
+    return word
+
 def Sicilian(word):
     
     word.set_stage('Sicilian')
@@ -1786,6 +1806,11 @@ def EasternRomance(word):
     word.sub('ɡn', 'mn', description='')
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
+
+    return word
+
+def Aromanian(word):
+    word.set_stage('Aromanian')
 
     return word
 
@@ -1948,8 +1973,21 @@ def Latin2Romanian(word):
             ContinentalRomance(
                 ProtoRomance(word))))
 
+def Latin2Aromanian(word):
+    return Aromanian(
+        EasternRomance(
+            ContinentalRomance(
+                ProtoRomance(word))))
+
 def Latin2Sicilian(word):
     return Sicilian(
+        ItaloDalmatian(
+            ItaloWesternRomance(
+                ContinentalRomance(
+                    ProtoRomance(word)))))
+
+def Latin2Neapolitan(word):
+    return Neapolitan(
         ItaloDalmatian(
             ItaloWesternRomance(
                 ContinentalRomance(
@@ -1961,6 +1999,24 @@ def Latin2Italian(word):
             ItaloWesternRomance(
                 ContinentalRomance(
                     ProtoRomance(word)))))
+
+def Latin2Friulian(word):
+    return Friulian(
+        RhaetoRomance(
+            GalloRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
+
+def Latin2Romansch(word):
+    return Romansch(
+        RhaetoRomance(
+            GalloRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word)))))))
 
 def Latin2ModernFrench(word):
     return ModernFrench(
@@ -2044,7 +2100,10 @@ if __name__ == "__main__":
     lang_functions = {'SARDINIAN':Latin2Sardinian,
     'ROMANIAN':Latin2Romanian,
     'SICILIAN':Latin2Sicilian,
+    'NEAPOLITAN':Latin2Neapolitan,
     'ITALIAN':Latin2Italian,
+    'FRIULIAN':Latin2Friulian,
+    'ROMANSCH':Latin2Romansch,
     'FRENCH':Latin2ModernFrench,
     'OCCITAN':Latin2Occitan,
     'CATALAN':Latin2Catalan,

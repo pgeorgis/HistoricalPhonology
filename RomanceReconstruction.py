@@ -1729,7 +1729,20 @@ def ItaloDalmatian(word):
     #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
     word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     word.sub_syl('(?<![ʧʤ])ˈɛ', 'jˈɛ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
-    
+
+    #Vowel raising before palatals: /o/ -> /u/
+    word.multisub(
+        patterns=['o(?=[jʎɲ])'],
+        repls=['u'],
+        description='Vowel raising before palatals: /o/ -> /u/'
+    )
+
+    return word
+
+
+def Italian(word):
+    word.set_stage('Italian')
+
     #/au̯/ -> /ɔ/
     word.sub('au̯', 'ɔ', description='/au̯/ -> /ɔ/')
 
@@ -1738,13 +1751,6 @@ def ItaloDalmatian(word):
         patterns=['ˈaw', 'aw'],
         repls=['ˈɔ', 'u'],
         description='Stressed /ˈaw/ -> /ɔ/, unstressed /aw/ -> /u/'
-    )
-
-    #Vowel raising before palatals: /o/ -> /u/
-    word.multisub(
-        patterns=['o(?=[jʎɲ])'],
-        repls=['u'],
-        description='Vowel raising before palatals: /o/ -> /u/'
     )
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
@@ -1756,15 +1762,18 @@ def ItaloDalmatian(word):
 
     return word
 
-
-def Italian(word):
-    
-    word.set_stage('Italian')
-
-    return word
-
 def SouthernItaloDalmatian(word):
     word.set_stage('Southern Italo-Dalmatian')
+
+    #/au̯/ -> /aw/
+    word.sub('au̯', 'aw', description='/au̯/ -> /aw/')
+
+    #Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
 
     #/pj/ -> /kj/
     word.sub('pj', 'kj', description='/pj/ -> /kj/')
@@ -1775,7 +1784,7 @@ def Neapolitan(word):
     word.set_stage('Neapolitan')
 
     #Unstressed vowels are reduced to /ə/
-    word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')
+    word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
 
     return word
 

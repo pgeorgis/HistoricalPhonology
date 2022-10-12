@@ -1730,13 +1730,6 @@ def ItaloDalmatian(word):
     word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
     word.sub_syl('(?<![ʧʤ])ˈɛ', 'jˈɛ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')
 
-    #Vowel raising before palatals: /o/ -> /u/
-    word.multisub(
-        patterns=['o(?=[jʎɲ])'],
-        repls=['u'],
-        description='Vowel raising before palatals: /o/ -> /u/'
-    )
-
     return word
 
 
@@ -1758,6 +1751,13 @@ def Italian(word):
         patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
         repls=['e', 'o'],
         description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
+
+    #Vowel raising before palatals: /o/ -> /u/
+    word.multisub(
+        patterns=['o(?=[jʎɲ])'],
+        repls=['u'],
+        description='Vowel raising before palatals: /o/ -> /u/'
     )
 
     return word
@@ -1807,6 +1807,13 @@ def Sicilian(word):
 
     #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
     word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
+
+    #Vowel raising before palatals: /e, o/ -> /i, u/
+    word.multisub(
+        patterns=['e(?=[ʎɲcɟ])', 'o(?=[jʎɲcɟ])'],
+        repls=['i', 'u'],
+        description='Vowel raising before palatals: /e, o/ -> /i, u/'
+    )
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')

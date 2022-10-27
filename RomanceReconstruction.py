@@ -1556,11 +1556,17 @@ def Romansch(word):
     word.sub('(?<![w])c', 'ʨ', description='/c/ -> /ʨ/ except after /w/')
     word.sub('c', 'k', description='/c/ -> /k/ after /w/')
 
+    #/jt/ -> /tʲ/
+    word.sub('jt', 'tʲ', description='Palatalization: /jt/ -> /tʲ/')
+
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː(?!r)', '', description='Loss of Gallo-Romance vowel length except before /r/')
 
     #/l/ -> /ɫ/ -> /w/ in syllable coda'
     word.sub_syl(r'([aeɛioɔuy]+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+
+    #/ʎ/ -> /l/ after /p, k, ɡ, f/
+    word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^l', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially')
@@ -1569,8 +1575,12 @@ def Romansch(word):
     word.sub('u', 'y', description='/u/ -> /y/')
     word.sub('y', 'i', description='/y/ -> /i/')
 
-    #/jt/ -> /ʨ/
-    word.sub('jt', 'ʨ', description='/jt/ -> /ʨ/')
+    #/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
+    word.multisub(
+        patterns=['sʲ', 'ʦʲ', 'tʲ'],
+        repls=['ʃ', 'ʧ', 'ʨ'],
+        description='/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/'
+    )
 
     #Unstressed vowels are reduced to /ə/
     word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')

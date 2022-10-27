@@ -1556,6 +1556,9 @@ def Romansch(word):
     word.sub('(?<![w])c', 'ʨ', description='/c/ -> /ʨ/ except after /w/')
     word.sub('c', 'k', description='/c/ -> /k/ after /w/')
 
+    #/l/ -> /ɫ/ -> /w/ in syllable coda'
+    word.sub_syl(r'([aeɛioɔuy]+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
+
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^l', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially')
 

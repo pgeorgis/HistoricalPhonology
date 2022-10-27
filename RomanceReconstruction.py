@@ -1038,6 +1038,18 @@ def Occitan(word):
 
     return word
 
+def NorthernGalloRomance(word):
+    word.set_stage('Northern Gallo-Romance')
+
+    #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
+    word.multisub(
+        patterns=['k+(?=ˈ?a)', 'ɡ+(?=ˈ?a)'], 
+        repls=['c', 'ɟ'], 
+        description='Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/'
+    )
+
+    return word
+
 def OldFrench(word):
 
     #EARLY OLD FRENCH
@@ -1061,13 +1073,6 @@ def OldFrench(word):
         patterns=['(?<=[rl])β', 'β'],
         repls=['b', 'v'],
         description='/β/ -> /v/, except after /r, l/ -> /b/'
-    )
-
-    #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
-    word.multisub(
-        patterns=['k+(?=ˈ?a)', 'ɡ+(?=ˈ?a)'], 
-        repls=['c', 'ɟ'], 
-        description='Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/'
     )
 
     # /c, ɟ/ -> /j/ when preceded by a consonant
@@ -1547,8 +1552,9 @@ def RhaetoRomance(word):
 def Romansch(word):
     word.set_stage('Romansch')
 
-    #/k/ -> /ʨ/ before /a/
-    word.sub('k+(?=ˈ?a)', 'ʨ', description='/k/ -> /ʨ/ before /a/')
+    #/c/ -> /ʨ/ except after /w/
+    word.sub('(?<![w])c', 'ʨ', description='/c/ -> /ʨ/ except after /w/')
+    word.sub('c', 'k', description='/c/ -> /k/ after /w/')
 
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^l', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially')
@@ -2054,30 +2060,33 @@ def Latin2Italian(word):
 def Latin2Friulian(word):
     return Friulian(
         RhaetoRomance(
-            GalloRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word)))))))
-
-def Latin2Romansch(word):
-    return Romansch(
-        RhaetoRomance(
-            GalloRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word)))))))
-
-def Latin2ModernFrench(word):
-    return ModernFrench(
-        MiddleFrench(
-            OldFrench(
+            NorthernGalloRomance(
                 GalloRomance(
                     WesternRomance(
                         ItaloWesternRomance(
                             ContinentalRomance(
                                 ProtoRomance(word))))))))
+
+def Latin2Romansch(word):
+    return Romansch(
+        RhaetoRomance(
+            NorthernGalloRomance(
+                GalloRomance(
+                    WesternRomance(
+                        ItaloWesternRomance(
+                            ContinentalRomance(
+                                ProtoRomance(word))))))))
+
+def Latin2ModernFrench(word):
+    return ModernFrench(
+        MiddleFrench(
+            OldFrench(
+                NorthernGalloRomance(
+                    GalloRomance(
+                        WesternRomance(
+                            ItaloWesternRomance(
+                                ContinentalRomance(
+                                    ProtoRomance(word)))))))))
 
 def Latin2Occitan(word):
     return Occitan(

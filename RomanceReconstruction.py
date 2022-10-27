@@ -1539,6 +1539,9 @@ def ModernFrench(word, metropolitan=True):
 def RhaetoRomance(word):
     word.set_stage('Rhaeto-Romance')
 
+    #De-geminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+
     return word
 
 def Romansch(word):

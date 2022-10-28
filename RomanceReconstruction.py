@@ -1568,12 +1568,12 @@ def Romansch(word):
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
-    #/n/ palatalizes to /ɲ/ word-initially
-    word.sub('^l', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially')
-
     #/u/ -> /y/ -> /i/
     word.sub('u', 'y', description='/u/ -> /y/')
     word.sub('y', 'i', description='/y/ -> /i/')
+
+    #/l/ palatalizes to /ʎ/ word-initially before /i/
+    word.sub('^l(?=ˈ?i)', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially before /i/')
 
     #/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
     word.multisub(

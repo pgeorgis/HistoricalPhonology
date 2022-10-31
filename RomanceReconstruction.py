@@ -2182,6 +2182,7 @@ if __name__ == "__main__":
 
     lang_functions = {'SARDINIAN':Latin2Sardinian,
     'ROMANIAN':Latin2Romanian,
+    'AROMANIAN':Latin2Aromanian,
     'SICILIAN':Latin2Sicilian,
     'NEAPOLITAN':Latin2Neapolitan,
     'ITALIAN':Latin2Italian,

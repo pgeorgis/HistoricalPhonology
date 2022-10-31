@@ -25,7 +25,7 @@ def ProtoRomance(word):
     word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β', description='Pre-vocalic /w/ -> /β/')
 
     #/Vː/ -> /V/
-    word.sub(r'([aeɛiou]̃?)ː', r'\1', description='Loss of vowel length distinctions')
+    word.sub(r'([aeɛiouy]̃?)ː', r'\1', description='Loss of vowel length distinctions')
 
     #/h/ -> ø
     word.sub('h', '', description='/h/ -> ø')
@@ -99,6 +99,9 @@ def ContinentalRomance(word):
 def ItaloWesternRomance(word):
     
     word.set_stage('Italo-Western Romance')
+
+    #/y/ -> /i/
+    word.sub('y', 'i', description='/y/ from Greek loanwords -> /i/')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ -> /kʲ, ɡʲ, ʃ/
     word.multisub(
@@ -1857,6 +1860,7 @@ def EasternRomance(word):
     
     word.set_stage('Eastern Romance')
 
+
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
     word.multisub(
         patterns=['ɪ', 'ɔ', 'ʊ'],
@@ -1878,6 +1882,15 @@ def EasternRomance(word):
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
 
+    #velar palatalization
+    #/kE, kI/ -> /ʧE, ʧI/
+    #/ɡE, ɡI/ -> /ʤE, ʤI/
+    word.sub('k(?=ˈ*[eɛiy])', 'ʧ', description='')
+    word.sub('ɡ(?=ˈ*[eɛiy])', 'ʤ', description='')
+
+    #/y/ from Greek loanwords -> /u/
+    word.sub('y', 'u', description='/y/ from Greek loanwords -> /u/')
+
     return word
 
 def Aromanian(word):
@@ -1888,12 +1901,6 @@ def Aromanian(word):
 def Romanian(word):
     
     word.set_stage('Romanian')
-
-    #velar palatalization
-    #/kE, kI/ -> /ʧE, ʧI/
-    #/ɡE, ɡI/ -> /ʤE, ʤI/
-    word.sub('k(?=ˈ*[eɛi])', 'ʧ', description='')
-    word.sub('ɡ(?=ˈ*[eɛi])', 'ʤ', description='')
 
     #intervocalic /l/ -> /r/
     word.sub('(?<=[aeɛiou])l(?=ˈ*[aeɛioɔu])', 'r', description='')

@@ -2,9 +2,6 @@ from collections import defaultdict
 import os, re
 from operator import lt, gt, le, ge, eq, ne
 from phonTransforms import Syllable, syllabify
-import sys
-sys.path.insert(0, '../LinguisticPhylogenetics/')
-from lingDist import word_sim
 
 def strip_ch(string, to_remove):
     """Removes a set of characters from strings"""
@@ -334,14 +331,11 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False
         n_correct = len(correct)
         total = n_correct + len(incorrect)
         accuracy = (n_correct / total)*100
-        phon_sims = [max([word_sim(item[3].form, item[4][j][-1]) for j in range(len(item[4]))]) for item in incorrect]
-        total_phon_sim = sum(phon_sims) + n_correct
-        mean_phon_sim = total_phon_sim / total
         try:
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
-        s = f'{lang}: {round(avg_changes, 1)} average changes\nAccuracy: {round(accuracy, 1)}% [{n_correct}/{total}]\nMean Phonetic Similarity: {round(mean_phon_sim, 3)} (errors only: {round((total_phon_sim-n_correct)/len(incorrect), 3)})'
+        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
         print(s)
         if trace_incorrect:
             for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:

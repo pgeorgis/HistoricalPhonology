@@ -661,6 +661,68 @@ def GalicianPortuguese(word):
         description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
     )
 
+    #Syncope of word-final /e, o/ after intervocalic coronals
+    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
+    word.sub('(?<=[aeɛioɔu][nɾ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic /n, ɾ, l/')
+
+    return word
+
+def Galician(word):
+    
+    word.set_stage('Medieval Galician')
+    word.set_stage('Modern Galician')
+
+    #Word-final unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[ei]$', '(?<!ˈ)[ou]$', '(?<!ˈ)a$'],
+        repls=['ɪ', 'ʊ', 'ɐ'],
+        description='Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/'
+    )
+    
+    #Nasal vowels in denasalize 
+    word.sub(r'([aeɛioɔu])̃', r'\1', description='Nasal vowels denasalize')
+
+    #Nasal place assimilation
+    word.multisub(
+        patterns=['ŋ(?=[tdszʃʒn])', 'ŋ(?=[pbm])', '[mn]n'],
+        repls=['n', 'm', 'n'],
+        description='Nasal place assimilation'
+    )
+
+    #/a/ -> /ɑ/ before /ŋ/
+    word.sub('aŋ', 'ɑŋ', description='/a/ -> /ɑ/ before /ŋ/')
+
+    #Syncope of word-final /ɪ, ʊ/ after intervocalic /ŋ/
+    word.sub('(?<=[aɑɐeɛiɪoɔuʊ]ŋ)[ɪʊ]$', '', description='Syncope of word-final /ɪ, ʊ/ after intervocalic /ŋ/')
+
+    #/j̃/ undergoes fortition to /ɲ/ after /i/
+    word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
+
+    #/v/ -> /b/ --> /β/
+    word.multisub(
+        patterns=['v', '(?<=[aɐeɛiɪoɔuʊjwrl])b'],
+        repls=['b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
+
+    #Voiced sibilants devoice, as in Spanish
+    word.multisub(
+        patterns=['z', 'ʒ'],
+        repls=['s', 'ʃ'],
+        description='Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/'
+    )
+
+    #/s̪/ -> /θ/
+    word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
+
+    return word
+
+def Portuguese(word, dialect='PRT'):
+    if dialect not in {'PRT', 'BRA'}:
+        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
+    
+    word.set_stage('Old Portuguese')
+
     #Deletion of /ŋ/ after nasalized vowel
     word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowel')
 
@@ -688,56 +750,6 @@ def GalicianPortuguese(word):
         ],
         description='Resolution of nasal vowels in hiatus'
     )
-
-    #Syncope of word-final /e, o/ after intervocalic coronals
-    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nɾ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic /n, ɾ, l/')
-
-    return word
-
-def Galician(word):
-    
-    word.set_stage('Medieval Galician')
-    word.set_stage('Modern Galician')
-
-    #Word-final unstressed vowel reduction
-    word.multisub(
-        patterns=['(?<!ˈ)[ei]$', '(?<!ˈ)[ou]$', '(?<!ˈ)a$'],
-        repls=['ɪ', 'ʊ', 'ɐ'],
-        description='Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/'
-    )
-    
-    #Nasal vowels in open syllables denasalize 
-    word.sub_syl(r'([aeɛioɔu])̃', r'\1', syl_type='OPEN', description='Nasal vowels in open syllables denasalize')
-
-    #/j̃/ undergoes fortition to /ɲ/ after /i/
-    word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
-
-    #/v/ -> /b/ --> /β/
-    word.multisub(
-        patterns=['v', '(?<=[aɐeɛiɪoɔuʊjwrl])b'],
-        repls=['b', 'β'],
-        description='Betacism: merger of /v/ with /b~β/'
-    )
-
-    #Voiced sibilants devoice, as in Spanish
-    word.multisub(
-        patterns=['z', 'ʒ'],
-        repls=['s', 'ʃ'],
-        description='Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/'
-    )
-
-    #/s̪/ -> /θ/
-    word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
-
-    return word
-
-def Portuguese(word, dialect='PRT'):
-    if dialect not in {'PRT', 'BRA'}:
-        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
-
-    
-    word.set_stage('Old Portuguese')
 
     #/ã/ -> /ɐ̃/
     word.sub('ã', 'ɐ̃', description='/ã/ -> /ɐ̃/')

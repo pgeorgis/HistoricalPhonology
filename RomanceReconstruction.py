@@ -776,15 +776,16 @@ def Portuguese(word, dialect='PRT'):
     #Resolution of identical vowels in hiatus
     word.sub(r'([aeɛioɔu]̃?)(ˈ)?\1', r'\2\1', description='Resolution of identical vowels in hiatus')
 
-    #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
-    word.multisub(
-        patterns=['ɨu'],
-        repls=['u'],
-        description='Resolution of hiatus: /ɨu/ -> /u/'
-    )
-
     #Diphthongization after vowel reduction
     word.sub('(?<=[aeɛioɔ])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
+
+    #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
+    word.multisub(
+        patterns=[r'[ɨi](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])'],
+        repls=[r'\1u', r'\1\2', r'\1\2'],
+        description='Resolution of hiatus'
+    )
+    #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')
 
     #/uj/ -> /u/
     word.sub('uj', 'u', description='/uj/ -> /u/')

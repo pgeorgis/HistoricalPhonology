@@ -644,18 +644,21 @@ def GalicianPortuguese(word):
         description='Unstressed /ɛ, ɔ/ -> /e, o/'
     )
 
-    #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-    word.multisub(
-        patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],
-        repls=['rr', 'rr', 'ɾ', 'r'],
-        description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
-    )
-
     #/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
     word.multisub(
         patterns=['^[pfk]?ʎ', 'fʎ'],
         repls=['ʧ', 'ʧ'],
         description='/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/'
+    )
+
+    #/bl/ -> /bɾ/
+    word.sub('bl', 'br', description='Rhotacism: /l/ -> /r/ after /b/')
+
+    #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+    word.multisub(
+        patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],
+        repls=['rr', 'rr', 'ɾ', 'r'],
+        description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
     )
 
     #Deletion of /ŋ/ after nasalized vowel

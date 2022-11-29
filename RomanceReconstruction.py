@@ -632,7 +632,7 @@ def GalicianPortuguese(word):
 
     #Nasalization of vowels before /ŋ, m/
     word.multisub(
-        patterns=['a(?=[ŋm])', '[eɛ](?=[ŋm])', 'i(?=[ŋm])', '[oɔ](?=[ŋm])', 'u(?=[ŋm])'],
+        patterns=['a(?=[ŋɲm])', '[eɛ](?=[ŋɲm])', 'i(?=[ŋɲm])', '[oɔ](?=[ŋɲm])', 'u(?=[ŋɲm])'],
         repls=['ã', 'ẽ', 'ĩ', 'õ', 'ũ'],
         description='Nasalization of vowels before /ŋ, m/'
     )
@@ -744,8 +744,8 @@ def Portuguese(word, dialect='PRT'):
 
     #Diphthongization before palatals /ʃ, ʎ, ɲ/
     word.multisub(
-        patterns=['(?<=[ɛe])(?=[ʎɲʃ])', '(?<=a)(?=ʃ)'],
-        repls=['j', 'j'],
+        patterns=[r'([ɛe])̃?(?=[ʎɲʃ])', '(?<=a)(?=ʃ)'],
+        repls=[r'\1j', 'j'],
         description='Diphthongization before palatals /ʃ, ʎ, ɲ/'
     )
     

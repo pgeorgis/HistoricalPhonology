@@ -661,6 +661,13 @@ def GalicianPortuguese(word):
         description='/r/ -> /ɾ/ when not geminate, word-initial or post-nasal'
     )
 
+    #/js/ -> /ʃ/ and raises preceding vowel
+    word.multisub(
+        patterns=['ɔjs', 'ɛjs', 'ajs', 'js'],
+        repls=['oʃ', 'eʃ', 'ɛʃ', 'ʃ'],
+        description='/js/ -> /ʃ/ and raises preceding vowel'
+    )
+
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
     word.sub('(?<=[aeɛioɔu][nɾ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic /n, ɾ, l/')

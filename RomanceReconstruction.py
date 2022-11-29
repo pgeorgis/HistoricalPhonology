@@ -743,8 +743,12 @@ def Portuguese(word, dialect='PRT'):
     word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
 
     #Diphthongization before palatals /ʃ, ʎ, ɲ/
-    word.sub('(?<=[aɛe])(?=[ʎɲʃ])', 'j', description='Diphthongization before palatals /ʃ, ʎ, ɲ/')
-
+    word.multisub(
+        patterns=['(?<=[ɛe])(?=[ʎɲʃ])', '(?<=a)(?=ʃ)'],
+        repls=['j', 'j'],
+        description='Diphthongization before palatals /ʃ, ʎ, ɲ/'
+    )
+    
     #Spirantization: /ʧ/ -> /ʃ/
     word.sub('ʧ', 'ʃ', description='Spirantization: /ʧ/ -> /ʃ/')
 

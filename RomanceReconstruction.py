@@ -670,7 +670,7 @@ def GalicianPortuguese(word):
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nɾ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic /n, ɾ, l/')
+    word.sub(r'([aeɛioɔu][nɾzs]̪?)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
 
     return word
 
@@ -823,7 +823,7 @@ def Portuguese(word, dialect='PRT'):
     word.multisub(
         patterns=['s$', 'z$'],
         repls=['ʃ', 'ʃ'], #ʒ
-        description='/s, z/ -> /ʃ, ʒ/ word-finally'
+        description='/s, z/ -> /ʃ/ word-finally'
     )
 
     #Portugal (but not Brazil): 

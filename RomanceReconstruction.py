@@ -688,7 +688,7 @@ def GalicianPortuguese(word):
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub('(?<=[aeɛioɔu][nɾ])[eɛoɔ]$', '', description='Syncope of word-final /e, o/ after intervocalic /n, ɾ, l/')
+    word.sub('(?<=[aeɛioɔu][nɾ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic /n, ɾ, l/')
 
     return word
 

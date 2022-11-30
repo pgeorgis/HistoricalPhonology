@@ -710,7 +710,7 @@ def Galician(word):
 
     #/v/ -> /b/ --> /β/
     word.multisub(
-        patterns=['v', '(?<=[aɐeɛiɪoɔuʊjwrl])b'],
+        patterns=['v', '(?<=[aɐɑeɛiɪoɔuʊjwrɾl])b'],
         repls=['b', 'β'],
         description='Betacism: merger of /v/ with /b~β/'
     )

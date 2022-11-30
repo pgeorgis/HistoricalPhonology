@@ -176,8 +176,9 @@ def WesternRomance(word):
     word.multisub(
         patterns=[
             r'(.*ˈ[aeɛioɔu].*)+([eɛioɔu])(.*[aeɛioɔu].*)+',
-            r'(.*[aeɛioɔu].*)+([eɛioɔu])(.*ˈ[aeɛioɔu].*)+'],
-        repls=[r'\1\3', r'\1\3'],
+            r'(.*[aeɛioɔu].*)+([eɛioɔu])(.*ˈ[aeɛioɔu].*)+',
+            r'(.*[aeɛioɔu].*)+([wj])[aeɛioɔu][wj](.*ˈ[aeɛioɔu].*)+'],
+        repls=[r'\1\3', r'\1\3', r'\1\2\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants
         exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]']
@@ -326,10 +327,6 @@ def IberianRomance(word):
         repls=[r'\1i\2', r'\1u\2'],
         description='Intertonic /e, o/ raise to /i, u/'
     )
-
-    #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
-    word.sub(r'([aeɛəioɔu].*[wj])([aeɛəioɔu]j?)([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
-
 
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
@@ -1214,7 +1211,7 @@ def OldFrench(word):
     word.sub(r'i(ː)?(ˈ)?a', r'i\1j\2a', description='/j/ inserted between /i/ and /a/ in hiatus')
 
     #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
-    word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu]j?)([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
+    word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
 
     #Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels
     word.multisub(

@@ -15,11 +15,18 @@ def ProtoRomance(word):
         description='Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/'
     )
 
+    #/uɔ/ -> /ɔ/ (unsure of timing)
+    word.sub('uɔ', 'ɔ', description='/uɔ/ -> /ɔ/')
+
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
     word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w', description='/VwV/ -> /Vw/')
 
-    #Glide insertion: /iˈa/ -> /ijˈa/
-    word.sub(r'(?<=w)i(?=ˈa)', 'ij', description='Glide insertion to break up hiatus')
+    #Glide insertion to break up hiatus
+    word.multisub(
+        patterns=[r'iː?(?=[ˈaeɛiɪoɔuʊ][^$])', 'uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
+        repls=['ij', 'uw'], 
+        description='Glide insertion to break up hiatus'
+    )
 
     #Pre-vocalic /w/ -> /β/
     word.sub('w(?=[ˈaeɛiɪoɔuʊ])', 'β', description='Pre-vocalic /w/ -> /β/')
@@ -32,9 +39,6 @@ def ProtoRomance(word):
 
     #Neutralization of /ɫ, lʲ/ -> /l/
     word.sub('ɫ|lʲ', 'l', description='Neutralization of /ɫ, lʲ/ -> /l/')
-
-    #/uɔ/ -> /ɔ/ (unsure of timing)
-    word.sub('uɔ', 'ɔ', description='/uɔ/ -> /ɔ/')
 
     #Diphthongization: /[iɪe]V/ -> /jV/
     word.sub('(?<!ˈ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /[iɪe]V/ -> /jV/')

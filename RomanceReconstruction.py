@@ -19,13 +19,15 @@ def ProtoRomance(word):
     word.sub('uɔ', 'ɔ', description='/uɔ/ -> /ɔ/')
 
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
-    word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w', description='/VwV/ -> /Vw/')
+    #word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w',  description='/VwV/ -> /Vw/')
+    #Unstressed vowel deleted between glide and obstruent
+    word.sub(r'([aeɛiɪoɔuʊ]̃?ː?[wj])([aeɛiɪoɔuʊ]̃?ː?)([^ˈaeɛiɪoɔuʊwjnmŋlɫr].+)', r'\1\3', description='Intertonic vowel deleted between glide and obstruent')
 
     #Glide insertion to break up hiatus
     word.multisub(
-        patterns=[r'iː?(?=[ˈaeɛiɪoɔuʊ][^$])', 'uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
-        repls=['ij', 'uw'], 
-        description='Glide insertion to break up hiatus'
+        patterns=[r'(?<=[aeɛiɪoɔuʊw])(ˈ)?iː?(?=[ˈaeɛiɪoɔuʊ][^$])', r'(?<=[aeɛiɪoɔuʊw])(ˈ)?uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
+        repls=[r'\1ij', r'\1uw'], 
+        description='Glide insertion to break up word-medial hiatus'
     )
 
     #Pre-vocalic /w/ -> /β/

@@ -654,6 +654,9 @@ def GalicianPortuguese(word):
     #/bl/ -> /bɾ/
     word.sub('bl', 'br', description='Rhotacism: /l/ -> /r/ after /b/')
 
+    #/β/ strengthens to /v/ after a liquid /r, l/
+    word.sub('(?<=[rl])β', 'v', '/β/ strengthens to /v/ after a liquid /r, l/ and before /r/')
+
     #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
     word.multisub(
         patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],

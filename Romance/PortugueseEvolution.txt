@@ -1,4 +1,4 @@
-PORTUGUESE: 63.3% [119/188] (average 6.1 changes)
+PORTUGUESE: 64.4% [121/188] (average 6.0 changes)
 
 "CLAY": /arɡˈiːlʲlʲa/ <*argilla>
 	>PORTUGUESE: */ɐɾzˈilɐ/ - /ɐɾʒˈilɐ/ <argila>
@@ -54,7 +54,7 @@ ajðˈaɾ > ɐjðˈaɾ	Unstressed vowel reduction
 ɐjðˈaɾ		Final form
 
 "DAWN": /ˈaɫbã/ <albam>
-	>PORTUGUESE: */ˈalβɐ/ - /ˈaɫvɐ/ <alva>
+	>PORTUGUESE: */ˈaɫβɐ/ - /ˈaɫvɐ/ <alva>
 ˈaɫbã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaɫbã > ˈalbã	Neutralization of /ɫ, lʲ/ -> /l/
@@ -63,7 +63,9 @@ STAGE 2: IBERO-ROMANCE
 ˈalba > ˈalβa	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
 STAGE 3: OLD PORTUGUESE
 ˈalβa > ˈalβɐ	Unstressed vowel reduction
-ˈalβɐ		Final form
+STAGE 4: MODERN PORTUGUESE
+ˈalβɐ > ˈaɫβɐ	/l/ darkens to /ɫ/ in syllable coda
+ˈaɫβɐ		Final form
 
 "WELL (ADV)": /bˈɛnɛ/ <bene>
 	>PORTUGUESE: */bˈẽ/ - /bˈɐ̃j̃/ <bem>
@@ -90,18 +92,6 @@ STAGE 3: OLD PORTUGUESE
 kaβˈallo > kaβˈalo	Degemination of /l, n/
 kaβˈalo > kɐβˈalu	Unstressed vowel reduction
 kɐβˈalu		Final form
-
-"HOT": /kˈaɫdʊ̃/ <caldum>
-	>PORTUGUESE: */kˈaldu/ - /kˈaɫdu/ <caldo>
-kˈaɫdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈaɫdʊ̃ > kˈaldʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-kˈaldʊ̃ > kˈaldʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-kˈaldʊ > kˈaldo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: OLD PORTUGUESE
-kˈaldo > kˈaldu	Unstressed vowel reduction
-kˈaldu		Final form
 
 "DOG": /kˈanɛ̃/ <canis>
 	>PORTUGUESE: */kˈɐ̃j̃/ - /kˈɐ̃w̃/ <cão>
@@ -1059,15 +1049,6 @@ rˈoβjo > ʁˈoβjo	/r/ -> /ʁ/
 ʁˈoβjo > ʁˈoβju	Unstressed vowel reduction
 ʁˈoβju		Final form
 
-"SAUCE": /sˈaɫsa/ <salsa>
-	>PORTUGUESE: */sˈalsɐ/ - /sˈaɫsɐ/ <salsa>
-sˈaɫsa		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaɫsa > sˈalsa	Neutralization of /ɫ, lʲ/ -> /l/
-STAGE 2: OLD PORTUGUESE
-sˈalsa > sˈalsɐ	Unstressed vowel reduction
-sˈalsɐ		Final form
-
 "BLOOD": /sˈaŋɡʷɪnɛ̃/ <sanguinem>
 	>PORTUGUESE: */sˈɐnɨ/ - /sˈɐ̃ɡɨ/ <sangue>
 sˈaŋɡʷɪnɛ̃		Etymon
@@ -1500,6 +1481,20 @@ sˈɛo > sˈɛu	Unstressed vowel reduction
 STAGE 6: MODERN PORTUGUESE
 sˈɛu > sˈɛw	Diphthongization: /Vu/ -> /Vw/
 sˈɛw		Final form
+
+"HOT": /kˈaɫdʊ̃/ <caldum>
+	>PORTUGUESE: /kˈaɫdu/ <caldo> (5 changes)
+kˈaɫdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈaɫdʊ̃ > kˈaldʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kˈaldʊ̃ > kˈaldʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈaldʊ > kˈaldo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: OLD PORTUGUESE
+kˈaldo > kˈaldu	Unstressed vowel reduction
+STAGE 4: MODERN PORTUGUESE
+kˈaldu > kˈaɫdu	/l/ darkens to /ɫ/ in syllable coda
+kˈaɫdu		Final form
 
 "SONG": /kˈantʊ̃/ <cantum>
 	>PORTUGUESE: /kˈɐ̃tu/ <canto> (7 changes)
@@ -2817,6 +2812,17 @@ sˈɛjʃo > sˈɛjʃu	Unstressed vowel reduction
 STAGE 5: MODERN PORTUGUESE
 sˈɛjʃu > sˈɐjʃu	Diphthong shifts
 sˈɐjʃu		Final form
+
+"SAUCE": /sˈaɫsa/ <salsa>
+	>PORTUGUESE: /sˈaɫsɐ/ <salsa> (3 changes)
+sˈaɫsa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaɫsa > sˈalsa	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: OLD PORTUGUESE
+sˈalsa > sˈalsɐ	Unstressed vowel reduction
+STAGE 3: MODERN PORTUGUESE
+sˈalsɐ > sˈaɫsɐ	/l/ darkens to /ɫ/ in syllable coda
+sˈaɫsɐ		Final form
 
 "HEALTH": /saɫˈuːtɛ̃/ <salūtem>
 	>PORTUGUESE: /sɐˈuðɨ/ <saúde> (9 changes)

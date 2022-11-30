@@ -826,6 +826,9 @@ def Portuguese(word, dialect='PRT'):
         description='/s, z/ -> /ʃ/ word-finally'
     )
 
+    #/l/ darkens to /ɫ/ in syllable coda
+    word.sub_syl('l$', 'ɫ', syl_type='CLOSED', description='/l/ darkens to /ɫ/ in syllable coda') 
+
     #Portugal (but not Brazil): 
     if dialect == 'PRT':
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
@@ -835,6 +838,10 @@ def Portuguese(word, dialect='PRT'):
 
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')
+    
+    else: #Brazil
+        #Dark /ɫ/ is vocalized to /w/ in Brazil
+        word.sub('ɫ', 'w', description='Dark /ɫ/ is vocalized to /w/ in Brazil')
 
     #Diphthong shifts
     word.multisub(

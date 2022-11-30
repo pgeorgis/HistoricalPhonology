@@ -1251,8 +1251,8 @@ def OldFrench(word):
     #/ɲs, ʎs/ -> /ɲts, ʎts/ #e.g. yeux
     word.sub('(?<=[ɲʎ])s', 'ʦ', description='/t/ epenthesis between /ɲ, ʎ/ and /s/')
 
-    #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal
-    word.sub(r'(?<![jʎɲʃʒʧʤʣʦ])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal')
+    #/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
+    word.sub(r'(?<![jʎɲʃʒʧʤʣʦw])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide')
 
     #/u/ -> /uj/ before /nC/
     word.sub('(?<![jʎɲʃʒʧʤʣʦ])ˈu(?=n[^ˈaeɛəioɔuy])', 'uj', description='/u/ -> /uj/ before /nC/')

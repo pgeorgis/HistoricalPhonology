@@ -1141,7 +1141,7 @@ def OldFrench(word):
     )
     
     #/ŋk/ reduces to /ŋ/
-    word.sub('ŋk', 'ŋ', description='/ŋk/ reduces to /ŋ/')
+    word.sub('(?<!i)ŋk$', 'ŋ', description='Final /ŋk/ reduces to /ŋ/')
 
     #/aw/ -> /ɔ/ (later lengthened before /v, z/)
     word.sub('aw', 'ɔ', description='/aw/ -> /ɔ/')

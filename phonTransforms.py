@@ -4,7 +4,7 @@ from more_itertools import consecutive_groups
 import random
 
 sys.path.insert(0, '../PhonSim/')
-from phonSim import *
+from phonSim import phone_id, is_vowel, is_glide, segment_word, get_sonority
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):

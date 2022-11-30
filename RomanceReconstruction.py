@@ -1322,6 +1322,9 @@ def OldFrench(word):
     #Lenition of pre-consonantal /ð, ɣ/ -> /j/
     word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
 
+    #Fortition of /ɣ/ -> /ɡ/ before a stressed back vowel
+    word.sub('ɣ(?=ˈ[ou])', 'ɡ',description='Fortition of /ɣ/ -> /ɡ/ before a stressed back vowel')
+    
     #Loss of remaining velar fricatives
     word.sub('[ɣx]', '', description='Loss of velar fricatives /ɣ, x/')
 

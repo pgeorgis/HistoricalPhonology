@@ -1004,7 +1004,7 @@ def Catalan(word):
 
     #Deletion of certain word-final consonants
     word.multisub(
-        patterns=[r'(?<=[aeɛəioɔu])[nr]$', r'([mnŋ])([ptk])'],
+        patterns=[r'(?<=[aeɛəioɔu])[nr]$', r'([mnŋ])([ptk])$'],
         repls=['', r'\1'],
         description='Deletion of certain word-final consonants'
     )

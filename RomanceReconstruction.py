@@ -676,7 +676,7 @@ def GalicianPortuguese(word):
 
     #Syncope of word-final /e, o/ after intervocalic coronals
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
-    word.sub(r'([aeɛioɔu][nɾzs]̪?)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    word.sub(r'([aeɛioɔu]̃?[ŋnɾzs]̪?)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals and /ŋ/')
 
     return word
 
@@ -705,8 +705,8 @@ def Galician(word):
     #/a/ -> /ɑ/ before /ŋ/
     word.sub('aŋ', 'ɑŋ', description='/a/ -> /ɑ/ before /ŋ/')
 
-    #Syncope of word-final /ɪ, ʊ/ after intervocalic /ŋ/
-    word.sub('(?<=[aɑɐeɛiɪoɔuʊ]ŋ)[ɪʊ]$', '', description='Syncope of word-final /ɪ, ʊ/ after intervocalic /ŋ/')
+    #Syncope of word-final /ʊ/ after intervocalic /ŋ/
+    word.sub('(?<=[aɑɐeɛiɪoɔuʊ]ŋ)ʊ$', '', description='Syncope of word-final /ʊ/ after intervocalic /ŋ/')
 
     #/j̃/ undergoes fortition to /ɲ/ after /i/
     word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
@@ -741,10 +741,17 @@ def Portuguese(word, dialect='PRT'):
         raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
     
     word.set_stage('Old Portuguese')
+    
+    #Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels
+    word.multisub(
+            patterns=['(?<=[ao]̃)ŋ$', '(?<=[eɛ]̃)ŋ$'], 
+            repls=['w̃', 'j̃'], 
+            description='Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels'
+    )
 
-    #Deletion of /ŋ/ after nasalized vowel
-    word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowel')
-
+    #Deletion of /ŋ/ after nasalized vowels elsewhere
+    word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowels')
+    
     #Resolution of nasal vowels in hiatus
     word.multisub(
         patterns=[
@@ -857,8 +864,8 @@ def Portuguese(word, dialect='PRT'):
 
     #Diphthong shifts
     word.multisub(
-        patterns=['[ɛe]j', 'ɔj'],
-        repls=['ɐj', 'oj'],
+        patterns=[r'[ɛe](̃)?j(̃)?', 'ɔj'],
+        repls=[r'ɐ\1j\2', 'oj'],
         description='Diphthong shifts'
     )
 

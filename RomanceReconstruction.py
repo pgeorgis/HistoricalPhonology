@@ -657,6 +657,9 @@ def GalicianPortuguese(word):
     #/β/ strengthens to /v/ after a liquid /r, l/
     word.sub('(?<=[rl])β', 'v', '/β/ strengthens to /v/ after a liquid /r, l/ and before /r/')
 
+    #/β/ assimilates to following /l/
+    word.sub('βl', 'll', description='/β/ assimilates to following /l/')
+
     #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
     word.multisub(
         patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],
@@ -694,8 +697,8 @@ def Galician(word):
 
     #Nasal place assimilation
     word.multisub(
-        patterns=['ŋ(?=[tdszʃʒn])', 'ŋ(?=[pbm])', '[mn]n'],
-        repls=['n', 'm', 'n'],
+        patterns=['ŋ(?=[tdszʃʒn])', 'ŋ(?=[pbm])', 'mn'],
+        repls=['n', 'm', 'nn'],
         description='Nasal place assimilation'
     )
 
@@ -707,6 +710,12 @@ def Galician(word):
 
     #/j̃/ undergoes fortition to /ɲ/ after /i/
     word.sub('(?<=i)j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i/')
+
+    #Deletion of intervocalic /l, n/
+    word.sub('(?<=[aɑɐeɛiɪoɔuʊ])[ln](?=[aɑɐeɛiɪoɔuʊ])', '', description='Deletion of intervocalic /l, n/')
+
+    #Subsequent degemination of /l, n/
+    word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
     #/v/ -> /b/ --> /β/
     word.multisub(

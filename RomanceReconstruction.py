@@ -1030,7 +1030,7 @@ def Catalan(word):
     #Chain vowel shift: stressed /e/ -> /ə/ (not word initially), /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
     #preserve /ɛ/ before certain consonants, /l, w/ (r?)
     word.sub(r'(.+)ˈe', r'\1ˈə', description='Chain vowel shift: /e/ -> /ə/')
-    
+
     word.sub('ɛ(?![lw])', 'e', description='Chain vowel shift: /ɛ/ -> /e/')
     word.sub('ˈə', 'ˈɛ', description='Chain vowel shift: stressed /ə/ -> /ɛ/')
 
@@ -1659,6 +1659,18 @@ def Friulian(word):
 
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')
+
+    #/ʦʲ/ -> /ʧ/
+    word.sub('ʦʲ', 'ʧ')
+
+    #/β/ -> /v/
+    word.sub('β', 'v')
+
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɟ', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')
+    
+    #Final /a/ -> /e/
+    word.sub('a$', 'e', description='Final /a/ -> /e/')
 
     return word
 

@@ -1,4 +1,4 @@
-ROMANSCH: 22.4% [17/76] (average 6.2 changes)
+ROMANSCH: 19.1% [17/89] (average 6.2 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>ROMANSCH: */ʝˈe/ - /jˈaw/ <jau>
@@ -11,6 +11,21 @@ jˈeː > ʝˈeː	Palatal fortition: /j/ -> /ʝ/
 STAGE 2: ROMANSCH
 ʝˈeː > ʝˈe	Loss of Gallo-Romance vowel length except before /r/
 ʝˈe		Final form
+
+"CAT_2": /ɡˈattʊ̃/ <*gattum>
+	>ROMANSCH: */ɟˈat/ - /ʥˈat/ <giat>
+ɡˈattʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈattʊ̃ > ɡˈattʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ɡˈattʊ > ɡˈatto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ɡˈatto > ɡˈatt	Loss of final unstressed vowels except /a/
+STAGE 4: NORTHERN GALLO-ROMANCE
+ɡˈatt > ɟˈatt	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 5: RHAETO-ROMANCE
+ɟˈatt > ɟˈat	De-geminate consonants
+ɟˈat		Final form
 
 "NEEDLE": /akˈuːkʊɫã/ <acūculam>
 	>ROMANSCH: */əɣˈiʎə/ - /ɡˈuʎə/ <guglia>
@@ -51,8 +66,23 @@ STAGE 5: ROMANSCH
 aɲˈɛl > əɲˈɛl	Unstressed vowels are reduced to /ə/
 əɲˈɛl		Final form
 
+"WHITE": /ˈaɫbʊ̃/ <album>
+	>ROMANSCH: */ˈawβ/ - /ˈalf/ <alv>
+ˈaɫbʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈaɫbʊ̃ > ˈalbʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ˈalbʊ̃ > ˈalbʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈalbʊ > ˈalbo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ˈalbo > ˈalβo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+ˈalβo > ˈalβ	Loss of final unstressed vowels except /a/
+STAGE 4: ROMANSCH
+ˈalβ > ˈawβ	/l/ -> /ɫ/ -> /w/ in syllable coda
+ˈawβ		Final form
+
 "RING": /aːnˈɛlʲlʲʊ̃/ <ānellum>
-	>ROMANSCH: */ənˈɛl/ - /anˈɛ/ <anè>
+	>ROMANSCH: */ənˈɛl/ - /ənˈɛ/ <anè>
 aːnˈɛlʲlʲʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aːnˈɛlʲlʲʊ̃ > anˈɛlʲlʲʊ̃	Loss of vowel length distinctions
@@ -68,6 +98,24 @@ STAGE 5: ROMANSCH
 anˈɛl > ənˈɛl	Unstressed vowels are reduced to /ə/
 ənˈɛl		Final form
 
+"ANGEL": /ˈaŋɡɛɫʊ̃/ <angelum>
+	>ROMANSCH: */ˈaɲʤəl/ - /ˈaŋɡəl/ <anghel>
+ˈaŋɡɛɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈaŋɡɛɫʊ̃ > ˈaŋɡɛlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ˈaŋɡɛlʊ̃ > ˈaŋɡɛlʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ˈaŋɡɛlʊ > ˈaŋɡʲɛlʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+ˈaŋɡʲɛlʊ > ˈaŋɡʲɛlo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈaŋɡʲɛlo > ˈaɲɡʲɛlo	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+ˈaɲɡʲɛlo > ˈaɲʤɛlo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ˈaɲʤɛlo > ˈaɲʤɛl	Loss of final unstressed vowels except /a/
+STAGE 5: ROMANSCH
+ˈaɲʤɛl > ˈaɲʤəl	Unstressed vowels are reduced to /ə/
+ˈaɲʤəl		Final form
+
 "YEAR": /ˈannʊ̃/ <annum>
 	>ROMANSCH: */ˈan/ - /ˈoːn/ <onn>
 ˈannʊ̃		Etymon
@@ -80,6 +128,25 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: RHAETO-ROMANCE
 ˈann > ˈan	De-geminate consonants
 ˈan		Final form
+
+"BEE": /apˈɪkʊɫa/ <apicula>
+	>ROMANSCH: */əβˈeʎə/ - /avjˈewl/ <avieul>
+apˈɪkʊɫa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+apˈɪkʊɫa > apˈɪkʊla	Neutralization of /ɫ, lʲ/ -> /l/
+apˈɪkʊla > apˈɪkla	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
+STAGE 2: WESTERN ROMANCE
+apˈɪkla > apˈekla	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+apˈekla > abˈekla	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+abˈekla > abˈejla	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+abˈejla > abˈeʎa	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 3: GALLO-ROMANCE
+abˈeʎa > abˈeːʎa	Lengthening of vowels in stressed, open syllables
+abˈeːʎa > aβˈeːʎa	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+STAGE 4: ROMANSCH
+aβˈeːʎa > aβˈeʎa	Loss of Gallo-Romance vowel length except before /r/
+aβˈeʎa > əβˈeʎə	Unstressed vowels are reduced to /ə/
+əβˈeʎə		Final form
 
 "WATER": /ˈakʷa/ <aqua>
 	>ROMANSCH: */ˈaɣwə/ - /ˈawə/ <aua>
@@ -133,6 +200,87 @@ awʦʲˈɛl > awʧˈɛl	/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
 awʧˈɛl > əwʧˈɛl	Unstressed vowels are reduced to /ə/
 əwʧˈɛl		Final form
 
+"WELL (ADV)": /bˈɛnɛ/ <bene>
+	>ROMANSCH: */bjˈen/ - /bˈajn/ <bain>
+bˈɛnɛ		Etymon
+STAGE 1: GALLO-ROMANCE
+bˈɛnɛ > bjˈenɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+bjˈenɛ > bjˈeːnɛ	Lengthening of vowels in stressed, open syllables
+bjˈeːnɛ > bjˈeːn	Loss of final unstressed vowels except /a/
+STAGE 2: ROMANSCH
+bjˈeːn > bjˈen	Loss of Gallo-Romance vowel length except before /r/
+bjˈen		Final form
+
+"GOOD (F)": /bˈɔnã/ <bonam>
+	>ROMANSCH: */bwˈonə/ - /bˈunə/ <buna>
+bˈɔnã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɔnã > bˈɔna	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+bˈɔna > bwˈona	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+bwˈona > bwˈoːna	Lengthening of vowels in stressed, open syllables
+STAGE 3: ROMANSCH
+bwˈoːna > bwˈona	Loss of Gallo-Romance vowel length except before /r/
+bwˈona > bwˈonə	Unstressed vowels are reduced to /ə/
+bwˈonə		Final form
+
+"GOOD (M)": /bˈɔnʊ̃/ <bonum>
+	>ROMANSCH: */bwˈon/ - /bˈun/ <bun>
+bˈɔnʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɔnʊ̃ > bˈɔnʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+bˈɔnʊ > bˈɔno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+bˈɔno > bwˈono	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+bwˈono > bwˈoːno	Lengthening of vowels in stressed, open syllables
+bwˈoːno > bwˈoːn	Loss of final unstressed vowels except /a/
+STAGE 4: ROMANSCH
+bwˈoːn > bwˈon	Loss of Gallo-Romance vowel length except before /r/
+bwˈon		Final form
+
+"HORSE": /kabˈalʲlʲʊ̃/ <caballum>
+	>ROMANSCH: */ʨəβˈal/ - /ʨavˈal/ <chaval>
+kabˈalʲlʲʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kabˈalʲlʲʊ̃ > kabˈallʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kabˈallʊ̃ > kabˈallʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kabˈallʊ > kabˈallo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kabˈallo > kaβˈallo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+kaβˈallo > kaβˈall	Loss of final unstressed vowels except /a/
+STAGE 4: NORTHERN GALLO-ROMANCE
+kaβˈall > caβˈall	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 5: RHAETO-ROMANCE
+caβˈall > caβˈal	De-geminate consonants
+STAGE 6: ROMANSCH
+caβˈal > ʨaβˈal	/c/ -> /ʨ/ except after /w/
+ʨaβˈal > ʨəβˈal	Unstressed vowels are reduced to /ə/
+ʨəβˈal		Final form
+
+"SKY": /kˈae̯ɫʊ̃/ <caelum>
+	>ROMANSCH: */ʧjˈel/ - /ʧˈiəl/ <tschiel>
+kˈae̯ɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈae̯ɫʊ̃ > kˈɛːɫʊ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+kˈɛːɫʊ̃ > kˈɛɫʊ̃	Loss of vowel length distinctions
+kˈɛɫʊ̃ > kˈɛlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kˈɛlʊ̃ > kˈɛlʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈɛlʊ > kʲˈɛlʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲˈɛlʊ > kʲˈɛlo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kʲˈɛlo > ʦʲˈɛlo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲˈɛlo > ʦʲjˈelo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+ʦʲjˈelo > ʦʲjˈeːlo	Lengthening of vowels in stressed, open syllables
+ʦʲjˈeːlo > ʦʲjˈeːl	Loss of final unstressed vowels except /a/
+STAGE 5: ROMANSCH
+ʦʲjˈeːl > ʦʲjˈel	Loss of Gallo-Romance vowel length except before /r/
+ʦʲjˈel > ʧjˈel	/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
+ʧjˈel		Final form
+
 "DOG": /kˈanɛ̃/ <canis>
 	>ROMANSCH: */ʨˈan/ - /ʨˈawn/ <chaun>
 kˈanɛ̃		Etymon
@@ -147,6 +295,64 @@ STAGE 4: ROMANSCH
 cˈaːn > ʨˈaːn	/c/ -> /ʨ/ except after /w/
 ʨˈaːn > ʨˈan	Loss of Gallo-Romance vowel length except before /r/
 ʨˈan		Final form
+
+"HAIR": /kapˈɪlʲlʲʊ̃/ <capillum>
+	>ROMANSCH: */ʨəβˈel/ - /ʨavˈel/ <chavel>
+kapˈɪlʲlʲʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kapˈɪlʲlʲʊ̃ > kapˈɪllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kapˈɪllʊ̃ > kapˈɪllʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kapˈɪllʊ > kapˈello	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kapˈello > kabˈello	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+kabˈello > kaβˈello	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+kaβˈello > kaβˈell	Loss of final unstressed vowels except /a/
+STAGE 4: NORTHERN GALLO-ROMANCE
+kaβˈell > caβˈell	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 5: RHAETO-ROMANCE
+caβˈell > caβˈel	De-geminate consonants
+STAGE 6: ROMANSCH
+caβˈel > ʨaβˈel	/c/ -> /ʨ/ except after /w/
+ʨaβˈel > ʨəβˈel	Unstressed vowels are reduced to /ə/
+ʨəβˈel		Final form
+
+"GOAT": /kˈapra/ <capra>
+	>ROMANSCH: */ʨˈaβrə/ - /ʨˈawrə/ <chaura>
+kˈapra		Etymon
+STAGE 1: WESTERN ROMANCE
+kˈapra > kˈabra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 2: GALLO-ROMANCE
+kˈabra > kˈaβra	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+STAGE 3: NORTHERN GALLO-ROMANCE
+kˈaβra > cˈaβra	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 4: ROMANSCH
+cˈaβra > ʨˈaβra	/c/ -> /ʨ/ except after /w/
+ʨˈaβra > ʨˈaβrə	Unstressed vowels are reduced to /ə/
+ʨˈaβrə		Final form
+
+"HUNT": /kaptiˈaːrɛ/ <captiāre>
+	>ROMANSCH: */ʨəʧˈaːr/ - /ʨaʧˈar/ <chatschar>
+kaptiˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kaptiˈaːrɛ > kaptiˈarɛ	Loss of vowel length distinctions
+kaptiˈarɛ > kaptjˈarɛ	Diphthongization: /[iɪe]V/ -> /jV/
+kaptjˈarɛ > kaptʲˈarɛ	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: WESTERN ROMANCE
+kaptʲˈarɛ > katʲtʲˈarɛ	Simplification of consonant clusters
+STAGE 3: GALLO-ROMANCE
+katʲtʲˈarɛ > katʲtʲˈaːrɛ	Lengthening of vowels in stressed, open syllables
+katʲtʲˈaːrɛ > kaʦʲʦʲˈaːrɛ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+kaʦʲʦʲˈaːrɛ > kaʦʲʦʲˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: NORTHERN GALLO-ROMANCE
+kaʦʲʦʲˈaːr > caʦʲʦʲˈaːr	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 5: RHAETO-ROMANCE
+caʦʲʦʲˈaːr > caʦʲˈaːr	De-geminate consonants
+STAGE 6: ROMANSCH
+caʦʲˈaːr > ʨaʦʲˈaːr	/c/ -> /ʨ/ except after /w/
+ʨaʦʲˈaːr > ʨaʧˈaːr	/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
+ʨaʧˈaːr > ʨəʧˈaːr	Unstressed vowels are reduced to /ə/
+ʨəʧˈaːr		Final form
 
 "HEAD": /kˈapʊ̃/ <capum>
 	>ROMANSCH: */ʨˈaβ/ - /ʨˈaw/ <chau>
@@ -166,6 +372,23 @@ STAGE 5: ROMANSCH
 cˈaːβ > ʨˈaːβ	/c/ -> /ʨ/ except after /w/
 ʨˈaːβ > ʨˈaβ	Loss of Gallo-Romance vowel length except before /r/
 ʨˈaβ		Final form
+
+"DEAR": /kˈaːrʊ̃/ <cārum>
+	>ROMANSCH: */ʨˈaːr/ - /ʨˈar/ <char>
+kˈaːrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈaːrʊ̃ > kˈarʊ̃	Loss of vowel length distinctions
+kˈarʊ̃ > kˈarʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈarʊ > kˈaro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+kˈaro > kˈaːro	Lengthening of vowels in stressed, open syllables
+kˈaːro > kˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: NORTHERN GALLO-ROMANCE
+kˈaːr > cˈaːr	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 5: ROMANSCH
+cˈaːr > ʨˈaːr	/c/ -> /ʨ/ except after /w/
+ʨˈaːr		Final form
 
 "HOUSE": /kˈasã/ <casam>
 	>ROMANSCH: */ʨˈazə/ - /kˈaːzə/ <casa>
@@ -246,7 +469,7 @@ djˈeːʣʲ > djˈeʣʲ	Loss of Gallo-Romance vowel length except before /r/
 djˈeʣʲ		Final form
 
 "GOD": /dˈeʊs/ <deus>
-	>ROMANSCH: */dˈeəs/ - /djˈɛu/ <dieu>
+	>ROMANSCH: */dˈeəs/ - /djˈɛw/ <dieu>
 dˈeʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 dˈeʊs > dˈeos	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
@@ -314,7 +537,7 @@ fʎˈoːr > flˈoːr	/ʎ/ -> /l/ after /p, k, ɡ, f/
 flˈoːr		Final form
 
 "FIRE": /fˈɔkʊ̃/ <focum>
-	>ROMANSCH: */fwˈox/ - /fjˈɛu/ <fieu>
+	>ROMANSCH: */fwˈox/ - /fjˈɛw/ <fieu>
 fˈɔkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔkʊ̃ > fˈɔkʊ	Loss of vowel nasalization
@@ -469,7 +692,7 @@ lˈana > lˈanə	Unstressed vowels are reduced to /ə/
 lˈanə		Final form
 
 "TONGUE": /lˈɪŋɡʷa/ <lingua>
-	>ROMANSCH: */lˈeŋɡwə/ - /ljˈɛunɡə/ <lieunga>
+	>ROMANSCH: */lˈeŋɡwə/ - /ljˈɛwŋɡə/ <lieunga>
 lˈɪŋɡʷa		Etymon
 STAGE 1: ITALO-WESTERN ROMANCE
 lˈɪŋɡʷa > lˈɪŋɡwa	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels

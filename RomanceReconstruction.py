@@ -1614,6 +1614,9 @@ def RhaetoRomance(word):
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
+    #Loss of Gallo-Roman vowel length
+    #word.sub('ː(?!r)', '', description='Loss of Gallo-Roman vowel length, except preceding /r/')
+
     return word
 
 def Romansch(word):
@@ -1665,6 +1668,13 @@ def Friulian(word):
 
     #/β/ -> /v/
     word.sub('β', 'v')
+
+    #(Stressed) diphthongs shift to long monophthongs, except before nasals
+    word.multisub(
+        patterns=[r'j(ˈ)?eː(?![mnɲŋ])', r'w(ˈ)?oː(?![mnɲŋ])'],
+        repls=[r'\1iː', r'\1uː'],
+        description='Diphthongs shift to long monophthongs'
+    )
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɟ', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')

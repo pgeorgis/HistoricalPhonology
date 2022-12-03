@@ -1957,7 +1957,6 @@ def EasternRomance(word):
     
     word.set_stage('Eastern Romance')
 
-
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
     word.multisub(
         patterns=['ɪ', 'ɔ', 'ʊ'],
@@ -1969,6 +1968,9 @@ def EasternRomance(word):
     #/ɛ/ -> /e/
     word.sub('ˈe', 'ˈɛ')
     word.sub('(?<!ˈ)ɛ', 'e')
+
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #/kʷ, ɡʷ/ -> /p, b/
     word.multisub(

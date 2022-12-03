@@ -1669,11 +1669,11 @@ def Friulian(word):
     #/β/ -> /v/
     word.sub('β', 'v')
 
-    #(Stressed) diphthongs shift to long monophthongs, except before nasals
+    #Diphthongs shift to monophthongs: short before nasals, long elsewhere
     word.multisub(
-        patterns=[r'j(ˈ)?eː(?![mnɲŋ])', r'w(ˈ)?oː(?![mnɲŋ])'],
-        repls=[r'\1iː', r'\1uː'],
-        description='Diphthongs shift to long monophthongs'
+        patterns=[r'j(ˈ)?eː(?![mnɲŋ])', r'w(ˈ)?oː(?![mnɲŋ])', r'j(ˈ)?eː(?=[mnɲŋ])', r'w(ˈ)?oː(?=[mnɲŋ])'],
+        repls=[r'\1iː', r'\1uː', r'\1ɛ', r'\1o'],
+        description='Diphthongs shift to monophthongs: short before nasals, long elsewhere'
     )
 
     #Final obstruent devoicing

@@ -1967,11 +1967,15 @@ def EasternRomance(word):
 
     #/ˈe/ -> /ˈɛ/
     #/ɛ/ -> /e/
-    word.sub('ˈe', 'ˈɛ', description='')
-    word.sub('(?<!ˈ)ɛ', 'e', description='')
+    word.sub('ˈe', 'ˈɛ')
+    word.sub('(?<!ˈ)ɛ', 'e')
 
-    #/kʷ/ -> /p/
-    word.sub('kʷ', 'p', description='')
+    #/kʷ, ɡʷ/ -> /p, b/
+    word.multisub(
+        patterns=['kʷ', 'ɡʷ'], 
+        repls=['p', 'b'], 
+        description='Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/'
+    )
 
     #/kt, ɡn, ks, sk/ -> /pt, mn, ps, ʃt/
     word.sub('kt', 'pt', description='')
@@ -1982,8 +1986,11 @@ def EasternRomance(word):
     #velar palatalization
     #/kE, kI/ -> /ʧE, ʧI/
     #/ɡE, ɡI/ -> /ʤE, ʤI/
-    word.sub('k(?=ˈ*[eɛiy])', 'ʧ', description='')
-    word.sub('ɡ(?=ˈ*[eɛiy])', 'ʤ', description='')
+    word.multisub(
+        patterns=['k(?=ˈ*[eɛiy])', 'ɡ(?=ˈ*[eɛiy])'],
+        repls=['ʧ', 'ʤ'],
+        description='Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/'
+    )
 
     #/kl, ɡl/ -> /kʎ, ɡʎ/
     word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
@@ -1991,13 +1998,16 @@ def EasternRomance(word):
     #/y/ from Greek loanwords -> /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords -> /u/')
 
+    #Unstressed /a/ -> /ə/
+    word.sub('(?<!ˈ)a', 'ə', description='Unstressed /a/ -> /ə/')
+
     return word
 
 def Aromanian(word):
     word.set_stage('Aromanian')
 
-    #/a/ -> /i/ after /ʎ/
-    word.sub('(?<=ʎ)a', 'i', description='/a/ -> /i/ after /ʎ/')
+    #/a, ə/ -> /i/ after /ʎ/
+    word.sub('(?<=ʎ)[aə]', 'i', description='/a, ə/ -> /i/ after /ʎ/')
 
     return word
 

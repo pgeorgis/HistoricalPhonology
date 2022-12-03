@@ -1973,7 +1973,7 @@ def EasternRomance(word):
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #Labialization lost before front vowels
-    word.sub('ʷ(?=ˈ?[ie])', '', description='Labialization lost before front vowels')
+    word.sub('ʷ(?=ˈ?[ieɛ])', '', description='Labialization lost before front vowels')
     
     #/kʷ, ɡʷ/ -> /p, b/
     word.multisub(
@@ -1982,11 +1982,12 @@ def EasternRomance(word):
         description='Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/'
     )
 
-    #/kt, ɡn, ks, sk/ -> /pt, mn, ps, ʃt/
+    #/kt, ɡn, ks, sk, ŋn/ -> /pt, mn, ps, ʃt, nj/
     word.sub('kt', 'pt', description='')
     word.sub('ɡn', 'mn', description='')
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
+    word.sub('ŋn', 'nj')
 
     #velar palatalization
     #/kE, kI/ -> /ʧE, ʧI/
@@ -2003,6 +2004,9 @@ def EasternRomance(word):
     #/y/ from Greek loanwords -> /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords -> /u/')
 
+    #/a/ -> /ɨ/ (except stressed word initially? unsure)
+    word.sub('(?<!^ˈ)a(?=[mnɲŋ])', 'ɨ', description='/a/ -> /ɨ/ before nasals')
+
     #Unstressed /a/ -> /ə/
     word.sub('(?<!ˈ)a', 'ə', description='Unstressed /a/ -> /ə/')
 
@@ -2014,11 +2018,17 @@ def EasternRomance(word):
 def Aromanian(word):
     word.set_stage('Aromanian')
 
+    #/ɛ/ -> /je/
+    word.sub(r'(ˈ)?ɛ', r'\1e', description='/ɛ/ -> /e/')
+
     #/ʧ/ -> /ʦ/ before front vowels /i, e/
     word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ -> /ʦ/ before front vowels /i, e/')
-
+    
     #/a, ə/ -> /i/ after /ʎ/
     word.sub('(?<=ʎ)[aə]', 'i', description='/a, ə/ -> /i/ after /ʎ/')
+
+    #Word-initial /ɨ/ deletes
+    word.sub('^ɨ', '', description='Word-initial /ɨ/ deletes')
 
     return word
 
@@ -2026,17 +2036,17 @@ def Romanian(word):
     
     word.set_stage('Romanian')
 
-    #Intervocalic /l/ -> /r/
-    word.sub('(?<=[aeɛiou])l(?=ˈ*[aeɛioɔu])', 'r', description='Intervocalic /l/ -> /r/')
-
     #/ʎ/ -> /j/
     word.sub('ʎ', 'j', description='/ʎ/ -> /j/')
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
-    word.sub('u$', '', exception=['[^aeɛiou]{3,}$', '[^aeɛiou]r$'], description='Loss of final /u/')
+    word.sub('u$', '', exception=['[^aeɛiɨou]{3,}$', '[^aeɛiɨou]r$'], description='Loss of final /u/')
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
+
+    #Intervocalic /l/ -> /r/
+    word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
     #/ɛ/ -> /je/
     word.sub('ˈɛ', 'jˈe', description='')

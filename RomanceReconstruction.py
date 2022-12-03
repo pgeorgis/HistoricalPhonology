@@ -1611,14 +1611,19 @@ def ModernFrench(word, metropolitan=True):
 def RhaetoRomance(word):
     word.set_stage('Rhaeto-Romance')
 
-    #Fortition: /x/ -> /k/
-    word.sub('x', 'k', description='Fortition: /x/ -> /k/')
+    #Fortition: /θ, x/ -> /t, k/
+    word.multisub(
+        patterns=['θ', 'x'], 
+        repls=['t', 'k'], 
+        description='Fortition: /θ, x/ -> /t, k/'
+    )
 
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #Loss of Gallo-Roman vowel length
     #word.sub('ː(?!r)', '', description='Loss of Gallo-Roman vowel length, except preceding /r/')
+    word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
 
     return word
 

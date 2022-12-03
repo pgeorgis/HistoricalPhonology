@@ -1993,6 +1993,9 @@ def EasternRomance(word):
 def Aromanian(word):
     word.set_stage('Aromanian')
 
+    #/kl, ɡl/ -> /kʎ, ɡʎ/
+    word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
+
     return word
 
 def Romanian(word):

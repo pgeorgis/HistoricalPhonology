@@ -1,4 +1,4 @@
-AROMANIAN: 2.1% [1/48] (average 3.0 changes)
+AROMANIAN: 4.2% [2/48] (average 4.0 changes)
 
 "LAMB": /aŋnˈɛlʲlʲʊ̃/ <agnellum>
 	>AROMANIAN: */aŋnˈɛllu/ - /njˈel/ <njel>
@@ -38,7 +38,7 @@ STAGE 1: EASTERN ROMANCE
 ˈapa		Final form
 
 "EAR": /au̯rˈɪkʊɫa/ <auricula>
-	>AROMANIAN: */au̯rˈɛkla/ - /ure̯ˈakʎi/ <ureaclji>
+	>AROMANIAN: */au̯rˈɛkʎa/ - /ure̯ˈakʎi/ <ureaclji>
 au̯rˈɪkʊɫa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫa > au̯rˈɪkʊla	Neutralization of /ɫ, lʲ/ -> /l/
@@ -46,7 +46,9 @@ au̯rˈɪkʊla > au̯rˈɪkla	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /
 STAGE 2: EASTERN ROMANCE
 au̯rˈɪkla > au̯rˈekla	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
 au̯rˈekla > au̯rˈɛkla	/ˈe/ -> /ˈɛ/
-au̯rˈɛkla		Final form
+STAGE 3: AROMANIAN
+au̯rˈɛkla > au̯rˈɛkʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
+au̯rˈɛkʎa		Final form
 
 "GOLD": /ˈau̯rʊ̃/ <aurum>
 	>AROMANIAN: */ˈau̯ru/ - /ˈavru/ <avru>
@@ -287,17 +289,6 @@ STAGE 3: EASTERN ROMANCE
 nˈɔvʊ > nˈovu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
 nˈovu		Final form
 
-"EYE": /ˈɔkʊɫʊ̃/ <oculum>
-	>AROMANIAN: */ˈoklu/ - /ˈokʎu/ <oclju>
-ˈɔkʊɫʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-ˈɔklʊ̃ > ˈɔklʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-ˈɔklʊ > ˈoklu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
-ˈoklu		Final form
-
 "EGG": /ˈoːwʊ̃/ <ōvum>
 	>AROMANIAN: */ˈovu/ - /ˈow/ <ou>
 ˈoːwʊ̃		Etymon
@@ -470,3 +461,16 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: EASTERN ROMANCE
 ˈalbʊ > ˈalbu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
 ˈalbu		Final form
+
+"EYE": /ˈɔkʊɫʊ̃/ <oculum>
+	>AROMANIAN: /ˈokʎu/ <oclju> (6 changes)
+ˈɔkʊɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
+ˈɔklʊ̃ > ˈɔklʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+ˈɔklʊ > ˈoklu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
+STAGE 3: AROMANIAN
+ˈoklu > ˈokʎu	/kl, ɡl/ -> /kʎ, ɡʎ/
+ˈokʎu		Final form

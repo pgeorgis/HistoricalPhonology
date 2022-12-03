@@ -1972,6 +1972,9 @@ def EasternRomance(word):
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
 
+    #Labialization lost before front vowels
+    word.sub('ʷ(?=ˈ?[ie])', '', description='Labialization lost before front vowels')
+    
     #/kʷ, ɡʷ/ -> /p, b/
     word.multisub(
         patterns=['kʷ', 'ɡʷ'], 
@@ -2010,6 +2013,9 @@ def EasternRomance(word):
 
 def Aromanian(word):
     word.set_stage('Aromanian')
+
+    #/ʧ/ -> /ʦ/ before front vowels /i, e/
+    word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ -> /ʦ/ before front vowels /i, e/')
 
     #/a, ə/ -> /i/ after /ʎ/
     word.sub('(?<=ʎ)[aə]', 'i', description='/a, ə/ -> /i/ after /ʎ/')

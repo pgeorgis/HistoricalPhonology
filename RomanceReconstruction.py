@@ -1985,6 +1985,9 @@ def EasternRomance(word):
     word.sub('k(?=ˈ*[eɛiy])', 'ʧ', description='')
     word.sub('ɡ(?=ˈ*[eɛiy])', 'ʤ', description='')
 
+    #/kl, ɡl/ -> /kʎ, ɡʎ/
+    word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
+
     #/y/ from Greek loanwords -> /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords -> /u/')
 
@@ -1993,8 +1996,8 @@ def EasternRomance(word):
 def Aromanian(word):
     word.set_stage('Aromanian')
 
-    #/kl, ɡl/ -> /kʎ, ɡʎ/
-    word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
+    #/a/ -> /i/ after /ʎ/
+    word.sub('(?<=ʎ)a', 'i', description='/a/ -> /i/ after /ʎ/')
 
     return word
 
@@ -2008,8 +2011,11 @@ def Romanian(word):
     #/ʎ/ -> /j/
     word.sub('ʎ', 'j', description='')
 
-    #final /o, u/ -> ∅
-    word.sub('[ou]$', '', description='')
+    #Loss of final /o, u/
+    word.sub('[ou]$', '', description='Loss of final /o, u/')
+
+    #Final /j/ palatalizes preceding consonant
+    word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
 
     #/ɛ/ -> /je/
     word.sub('ˈɛ', 'jˈe', description='')

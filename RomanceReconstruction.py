@@ -1685,6 +1685,9 @@ def Friulian(word):
     #Final /a/ -> /e/
     word.sub('a$', 'e', description='Final /a/ -> /e/')
 
+    #Loss of final /r/ in polysyllabic words
+    word.sub_nsyl(r'([aeɛəioɔu]ː?)r$', r'\1', n_syl=1, op='>', description='Loss of final /r/ in polysyllabic words')
+
     return word
 
 def ItaloDalmatian(word):

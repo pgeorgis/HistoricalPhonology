@@ -1970,7 +1970,7 @@ def EasternRomance(word):
     word.sub('(?<!ˈ)ɛ', 'e')
 
     #Degeminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #/kʷ, ɡʷ/ -> /p, b/
     word.multisub(
@@ -2003,6 +2003,9 @@ def EasternRomance(word):
     #Unstressed /a/ -> /ə/
     word.sub('(?<!ˈ)a', 'ə', description='Unstressed /a/ -> /ə/')
 
+    #Final /o/ -> /u/
+    word.sub('o$', 'u', description='Final /o/ -> /u/')
+
     return word
 
 def Aromanian(word):
@@ -2017,14 +2020,14 @@ def Romanian(word):
     
     word.set_stage('Romanian')
 
-    #intervocalic /l/ -> /r/
-    word.sub('(?<=[aeɛiou])l(?=ˈ*[aeɛioɔu])', 'r', description='')
+    #Intervocalic /l/ -> /r/
+    word.sub('(?<=[aeɛiou])l(?=ˈ*[aeɛioɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
     #/ʎ/ -> /j/
-    word.sub('ʎ', 'j', description='')
+    word.sub('ʎ', 'j', description='/ʎ/ -> /j/')
 
-    #Loss of final /o, u/
-    word.sub('[ou]$', '', description='Loss of final /o, u/')
+    #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
+    word.sub('u$', '', exception=['[^aeɛiou]{3,}$', '[^aeɛiou]r$'], description='Loss of final /u/')
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')

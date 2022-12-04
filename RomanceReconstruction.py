@@ -2002,11 +2002,11 @@ def EasternRomance(word):
     )
 
     #Coronal palatalization
-    # word.multisub(
-    #     patterns=['tj', 'dj', 'sj'],
-    #     repls=['ʦ', 'ʣ', 'ʃ'],
-    #     description='Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/'
-    # )
+    word.multisub(
+        patterns=['tj', 'dj', 'sj'],
+        repls=['ʦ', 'ʣ', 'ʃ'],
+        description='Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/'
+    )
 
     #Nasal place assimilation
     word.multisub(
@@ -2075,10 +2075,8 @@ def Romanian(word):
     #/ʎ/ -> /j/, except after /p, f/
     word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')
 
-    #/jə/ -> /je/ after non-palatals
-    #/jə/ -> /ə/ after palatals
-    word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ -> /je/ after non-palatals')
-    word.sub('(?<=[ʧʤʦʣʃj])jə', 'ə', description='/jə/ -> /ə/ after palatals')
+    #/jə/ -> /je/
+    word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ -> /je/')
 
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')

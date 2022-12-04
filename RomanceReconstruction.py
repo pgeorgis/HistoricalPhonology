@@ -2147,6 +2147,9 @@ def Romanian(word):
     #Word-initial, unstressed /ɨ/ -> /i/
     word.sub('^ɨ', 'i', description='Word-initial, unstressed /ɨ/ -> /i/')
 
+    #/ɨ/ -> /ɨj/ before /n/ and a front vowel
+    word.sub('ɨ(?=nˈ?[ie])', 'ɨj', description='/ɨ/ -> /ɨj/ before /n/ and a front vowel')
+
     return word
 
 def Sardinian(word, dialect='LOGUDORESE'):

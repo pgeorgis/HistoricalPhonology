@@ -1995,6 +1995,13 @@ def EasternRomance(word):
         description='Palatalization before front vowels: /k, ɡ, d/ -> /ʧ, ʤ, ʣ/'
     )
 
+    #Nasal place assimilation
+    word.multisub(
+        patterns=['[mnɲŋ](?=[pbvfm])', '[mnɲŋ](?=[tdʦʣʧʤszʃʒlr])', '[mnɲŋ](?=[kɡxŋ])'],
+        repls=['m', 'n', 'ŋ'],
+        description='Nasal place assimilation'
+    )
+
     #/kl, ɡl/ -> /kʎ, ɡʎ/
     word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
 

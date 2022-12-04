@@ -2033,11 +2033,11 @@ def EasternRomance(word):
     #/je/ -> /e/ after certain consonants
     word.sub('(?<=[r])jˈe', 'ˈe', description='/rj/ -> /r/')
 
-    #Initial /p, b/ -> /pʲ, bʲ/ -> /c, ɟ/ -> /k, ɡ/
+    #Labials palatalize /p, b, f/ -> /pʲ, bʲ, fʲ/
     word.multisub(
-        patterns=[r'^([pbfv])j', r'^([pbfv])(?=ˈ?i)'],
+        patterns=[r'^([pbf])j', r'^([pbf])(?=ˈ?i)'],
         repls=[r'\1ʲ', r'\1ʲ'],
-        description='Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/'
+        description='Labials /p, b, f/ -> /pʲ, bʲ, fʲ/ word-initially before /i, j/'
     )
 
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
@@ -2108,13 +2108,10 @@ def Romanian(word):
     #Loss of palatalization:
     #/Cʲ/ -> /Cj, C/
     word.multisub(
-        patterns=['ʲ(?=[^ˈaeiɨou̯]{2,})', 'ʲ(?=ˈ?i)', 'ʲ'],
-        repls=['', '', 'j'],
+        patterns=['ʲe̯', 'ʲ(?=ˈ?i)', '(?<=v)ʲ', 'ʲ'],
+        repls=['j', '', '', 'j'],
         description='Loss of palatalization: /Cʲ/ -> /Cj, C/'
     )
-
-    #Triphthong simplification: /je̯a/ -> /ja/
-    word.sub('je̯ˈa', 'jˈa', description='Triphthong simplification: /je̯a/ -> /ja/')
 
     #/ʎ/ -> /j/, except after /p, f/
     word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')

@@ -2046,8 +2046,11 @@ def Romanian(word):
     
     word.set_stage('Romanian')
 
-    #/ʎ/ -> /j/
-    word.sub('ʎ', 'j', description='/ʎ/ -> /j/')
+    #/ʎ/ -> /j/, except after /p, f/
+    word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')
+    
+    #/pʎ, fʎ/ -> /pl, fl/
+    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
 
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')

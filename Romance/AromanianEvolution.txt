@@ -1,4 +1,4 @@
-AROMANIAN: 47.4% [36/76] (average 4.3 changes)
+AROMANIAN: 50.0% [38/76] (average 4.5 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>AROMANIAN: */jˈe/ - /jˈo/ <io>
@@ -413,35 +413,6 @@ STAGE 4: AROMANIAN
 ˈovu > ˈov	Syncope of final /u/, except where this would cause a final consonant cluster
 ˈov		Final form
 
-"SKIN": /pˈɛlʲlʲɛ̃/ <pellem>
-	>AROMANIAN: */kˈeli/ - /ke̯ˈali/ <cheali>
-pˈɛlʲlʲɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛlʲlʲɛ̃ > pˈɛllɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
-pˈɛllɛ̃ > pˈɛllɛ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-pˈɛllɛ > pjˈellɛ	Diphthongization of stressed /ɛ/ -> /je/
-pjˈellɛ > pjˈelle	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-pjˈelle > pjˈele	Degemination of consonants
-STAGE 3: AROMANIAN
-pjˈele > pʲˈele	Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/
-pʲˈele > cˈele	/pʲ, bʲ/ -> /c, ɟ/
-cˈele > kˈele	/c, ɟ/ -> /k, ɡ/
-kˈele > kˈeli	Word-final /e/ -> /i/
-kˈeli		Final form
-
-"STONE": /pˈɛtra/ <petra>
-	>AROMANIAN: */kˈetrə/ - /ke̯ˈatrə/ <cheatrã>
-pˈɛtra		Etymon
-STAGE 1: EASTERN ROMANCE
-pˈɛtra > pjˈetra	Diphthongization of stressed /ɛ/ -> /je/
-pjˈetra > pjˈetrə	Unstressed /a/ -> /ə/
-STAGE 2: AROMANIAN
-pjˈetrə > pʲˈetrə	Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/
-pʲˈetrə > cˈetrə	/pʲ, bʲ/ -> /c, ɟ/
-cˈetrə > kˈetrə	/c, ɟ/ -> /k, ɡ/
-kˈetrə		Final form
-
 "FULL": /pɫˈeːnʊ̃/ <plēnum>
 	>AROMANIAN: */pʎˈin/ - /plˈin/ <plin>
 pɫˈeːnʊ̃		Etymon
@@ -611,8 +582,8 @@ bˈɛnɛ		Etymon
 STAGE 1: EASTERN ROMANCE
 bˈɛnɛ > bˈinɛ	Raising of mid vowels before nasals
 bˈinɛ > bˈine	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-STAGE 2: AROMANIAN
 bˈine > bʲˈine	Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/
+STAGE 2: AROMANIAN
 bʲˈine > ɟˈine	/pʲ, bʲ/ -> /c, ɟ/
 ɟˈine > ɡˈine	/c, ɟ/ -> /k, ɡ/
 ɡˈine > ɡˈini	Word-final /e/ -> /i/
@@ -866,6 +837,37 @@ STAGE 2: EASTERN ROMANCE
 ˈɔklʊ > ˈoklu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 ˈoklu > ˈokʎu	/kl, ɡl/ -> /kʎ, ɡʎ/
 ˈokʎu		Final form
+
+"SKIN": /pˈɛlʲlʲɛ̃/ <pellem>
+	>AROMANIAN: /ke̯ˈali/ <cheali> (10 changes)
+pˈɛlʲlʲɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛlʲlʲɛ̃ > pˈɛllɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+pˈɛllɛ̃ > pˈɛllɛ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+pˈɛllɛ > pjˈellɛ	Diphthongization of stressed /ɛ/ -> /je/
+pjˈellɛ > pjˈelle	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+pjˈelle > pʲˈelle	Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/
+pʲˈelle > pʲe̯ˈalle	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
+pʲe̯ˈalle > pʲe̯ˈale	Degemination of consonants
+STAGE 3: AROMANIAN
+pʲe̯ˈale > ce̯ˈale	/pʲ, bʲ/ -> /c, ɟ/
+ce̯ˈale > ke̯ˈale	/c, ɟ/ -> /k, ɡ/
+ke̯ˈale > ke̯ˈali	Word-final /e/ -> /i/
+ke̯ˈali		Final form
+
+"STONE": /pˈɛtra/ <petra>
+	>AROMANIAN: /ke̯ˈatrə/ <cheatrã> (6 changes)
+pˈɛtra		Etymon
+STAGE 1: EASTERN ROMANCE
+pˈɛtra > pjˈetra	Diphthongization of stressed /ɛ/ -> /je/
+pjˈetra > pjˈetrə	Unstressed /a/ -> /ə/
+pjˈetrə > pʲˈetrə	Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/
+pʲˈetrə > pʲe̯ˈatrə	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
+STAGE 2: AROMANIAN
+pʲe̯ˈatrə > ce̯ˈatrə	/pʲ, bʲ/ -> /c, ɟ/
+ce̯ˈatrə > ke̯ˈatrə	/c, ɟ/ -> /k, ɡ/
+ke̯ˈatrə		Final form
 
 "HAIR": /pˈɪɫʊ̃/ <pilum>
 	>AROMANIAN: /pˈer/ <per> (6 changes)

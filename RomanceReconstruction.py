@@ -1974,9 +1974,6 @@ def EasternRomance(word):
         description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/'
     )
 
-    #Degeminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
-
     #Labialization lost before front vowels
     word.sub('ʷ(?=ˈ?[ieɛ])', '', description='Labialization lost before front vowels')
     
@@ -2051,6 +2048,9 @@ def EasternRomance(word):
     #Intervocalic /l/ -> /r/
     word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
+
     return word
 
 def Aromanian(word):
@@ -2058,9 +2058,6 @@ def Aromanian(word):
 
     #/mn/ -> /ɲ/
     word.sub('mn', 'ɲ', description='/mn/ -> /ɲ/')
-
-    #/ɛ/ -> /je/
-    word.sub(r'(ˈ)?ɛ', r'\1e', description='/ɛ/ -> /e/')
 
     #/ʧ/ -> /ʦ/ before front vowels /i, e/
     word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ -> /ʦ/ before front vowels /i, e/')
@@ -2097,9 +2094,6 @@ def Romanian(word):
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
-
-    #/ɛ/ -> /je/
-    #word.sub('ˈɛ', 'jˈe', description='')
 
     #Nasal cluster simplification: /mnj/ -> /mj/
     word.sub('mnj', 'mj', description='Nasal cluster simplification')

@@ -1,4 +1,4 @@
-ROMANIAN: 51.1% [67/131] (average 4.2 changes)
+ROMANIAN: 51.9% [68/131] (average 4.2 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>ROMANIAN: */ədʲutˈare/ - /aʒutˈa/ <ajuta>
@@ -193,7 +193,7 @@ STAGE 2: EASTERN ROMANCE
 kɛrˈɛsja > kɛrjˈesja	Diphthongization of stressed /ɛ/ -> /je/
 kɛrjˈesja > kerjˈesja	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 kerjˈesja > ʧerjˈesja	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
-ʧerjˈesja > ʧerjˈeʃa	Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/
+ʧerjˈesja > ʧerjˈeʃa	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
 ʧerjˈeʃa > ʧerjˈeʃə	Unstressed /a/ -> /ə/
 ʧerjˈeʃə		Final form
 
@@ -237,11 +237,24 @@ STAGE 2: EASTERN ROMANCE
 dˈɛkɛ > djˈekɛ	Diphthongization of stressed /ɛ/ -> /je/
 djˈekɛ > djˈeke	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 djˈeke > djˈeʧe	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
-djˈeʧe > ʣˈeʧe	Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/
+djˈeʧe > ʣˈeʧe	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
 ʣˈeʧe > ʣe̯ˈaʧe	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
 STAGE 3: ROMANIAN
 ʣe̯ˈaʧe > ze̯ˈaʧe	/ʣ/ merged with /z/
 ze̯ˈaʧe		Final form
+
+"TOOTH": /dˈɛntɛ̃/ <dentem>
+	>ROMANIAN: */zˈinte/ - /dˈinte/ <dinte>
+dˈɛntɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+dˈɛntɛ > dˈintɛ	Raising of mid vowels before nasals
+dˈintɛ > dˈinte	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+dˈinte > ʣˈinte	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
+STAGE 3: ROMANIAN
+ʣˈinte > zˈinte	/ʣ/ merged with /z/
+zˈinte		Final form
 
 "GOD": /dˈeʊs/ <deus>
 	>ROMANIAN: */dˈews/ - /zˈew/ <zeu>
@@ -252,34 +265,16 @@ STAGE 2: ROMANIAN
 dˈeus > dˈews	Diphthongization: /Vu/ -> /Vw/
 dˈews		Final form
 
-"SAY-INF": /dˈiːkɛrɛ/ <dīcere>
-	>ROMANIAN: */dˈiʧe/ - /zˈiʧe/ <zice>
-dˈiːkɛrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈiːkɛrɛ > dˈikɛrɛ	Loss of vowel length distinctions
-STAGE 2: EASTERN ROMANCE
-dˈikɛrɛ > dˈikere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-dˈikere > dˈiʧere	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
-dˈiʧere > dˈiʧe	/r/ lost between identical vowels
-dˈiʧe		Final form
-
-"SAY-1SG": /dˈiːkoː/ <dīcō>
-	>ROMANIAN: */dˈik/ - /zˈik/ <zic>
-dˈiːkoː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈiːkoː > dˈiko	Loss of vowel length distinctions
-STAGE 2: EASTERN ROMANCE
-dˈiko > dˈiku	Final /o/ -> /u/
-STAGE 3: ROMANIAN
-dˈiku > dˈik	Loss of final /u/
-dˈik		Final form
-
 "DAY": /dˈieːs/ <diēs>
-	>ROMANIAN: */dˈies/ - /zˈi/ <zi>
+	>ROMANIAN: */zˈies/ - /zˈi/ <zi>
 dˈieːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈieːs > dˈies	Loss of vowel length distinctions
-dˈies		Final form
+STAGE 2: EASTERN ROMANCE
+dˈies > ʣˈies	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
+STAGE 3: ROMANIAN
+ʣˈies > zˈies	/ʣ/ merged with /z/
+zˈies		Final form
 
 "FINGER": /dˈɪɡɪtʊ̃/ <digitum>
 	>ROMANIAN: */de̯ˈaʤet/ - /dˈeʤet/ <deget>
@@ -733,7 +728,7 @@ tˈɛrra		Etymon
 STAGE 1: EASTERN ROMANCE
 tˈɛrra > tjˈerra	Diphthongization of stressed /ɛ/ -> /je/
 tjˈerra > tjˈera	Degemination of consonants
-tjˈera > ʦˈera	Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/
+tjˈera > ʦˈera	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
 ʦˈera > ʦˈerə	Unstressed /a/ -> /ə/
 ʦˈerə > ʦe̯ˈarə	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
 ʦe̯ˈarə		Final form
@@ -1046,15 +1041,32 @@ kˈyma > ʧˈyma	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
 ʧˈuma > ʧˈumə	Unstressed /a/ -> /ə/
 ʧˈumə		Final form
 
-"TOOTH": /dˈɛntɛ̃/ <dentem>
-	>ROMANIAN: /dˈinte/ <dinte> (3 changes)
-dˈɛntɛ̃		Etymon
+"SAY-INF": /dˈiːkɛrɛ/ <dīcere>
+	>ROMANIAN: /zˈiʧe/ <zice> (6 changes)
+dˈiːkɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
+dˈiːkɛrɛ > dˈikɛrɛ	Loss of vowel length distinctions
 STAGE 2: EASTERN ROMANCE
-dˈɛntɛ > dˈintɛ	Raising of mid vowels before nasals
-dˈintɛ > dˈinte	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-dˈinte		Final form
+dˈikɛrɛ > dˈikere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+dˈikere > dˈiʧere	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
+dˈiʧere > ʣˈiʧere	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
+ʣˈiʧere > ʣˈiʧe	/r/ lost between identical vowels
+STAGE 3: ROMANIAN
+ʣˈiʧe > zˈiʧe	/ʣ/ merged with /z/
+zˈiʧe		Final form
+
+"SAY-1SG": /dˈiːkoː/ <dīcō>
+	>ROMANIAN: /zˈik/ <zic> (5 changes)
+dˈiːkoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈiːkoː > dˈiko	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+dˈiko > ʣˈiko	Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/
+ʣˈiko > ʣˈiku	Final /o/ -> /u/
+STAGE 3: ROMANIAN
+ʣˈiku > zˈiku	/ʣ/ merged with /z/
+zˈiku > zˈik	Loss of final /u/
+zˈik		Final form
 
 "DO": /fˈakɛrɛ/ <facere>
 	>ROMANIAN: /fˈaʧe/ <face> (3 changes)

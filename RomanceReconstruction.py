@@ -2003,9 +2003,9 @@ def EasternRomance(word):
 
     #Coronal palatalization
     word.multisub(
-        patterns=['tj', 'dj', 'sj'],
-        repls=['ʦ', 'ʣ', 'ʃ'],
-        description='Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/'
+        patterns=[r'tj', r't(ˈ)?i', r'dj', r'd(ˈ)?i', r'sj', r's(ˈ)?i'],
+        repls=['ʦ', r'ʦ\1i', r'ʣ', r'ʣ\1i', r'ʃ', r'ʃ\1i'],
+        description='Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/'
     )
 
     #Nasal place assimilation

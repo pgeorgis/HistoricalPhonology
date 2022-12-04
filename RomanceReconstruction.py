@@ -1964,6 +1964,9 @@ def EasternRomance(word):
         description='Raising of mid vowels before nasals'
     )
 
+    #Diphthongization of stressed /ɛ/ -> /je/
+    word.sub('ˈɛ', 'jˈe', description='Diphthongization of stressed /ɛ/ -> /je/')
+
     #/ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
     word.multisub(
         patterns=['ɪ', 'ɛ', 'ɔ', 'ʊ'],
@@ -1991,12 +1994,19 @@ def EasternRomance(word):
         description='/kt, ɡn, ŋn, ks, sk/ -> /pt, mn, mn, ps, ʃt/'
     )
 
-    #Palatalization
+    #Velar palatalization
     word.multisub(
-        patterns=['k(?=ˈ?[eɛiyj])', 'ɡ(?=ˈ?[eɛiyj])', 'd(?=ˈ?[iyj])', 's(?=[eɛiyj])'],
-        repls=['ʧ', 'ʤ', 'ʣ', 'ʃ'],
-        description='Palatalization before front vowels: /k, ɡ, d, s/ -> /ʧ, ʤ, ʣ, ʃ/'
+        patterns=['kj?(?=ˈ?[eɛiy])', 'ɡj?(?=ˈ?[eɛiy])'],
+        repls=['ʧ', 'ʤ'],
+        description='Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/'
     )
+
+    #Coronal palatalization
+    # word.multisub(
+    #     patterns=['tj', 'dj', 'sj'],
+    #     repls=['ʦ', 'ʣ', 'ʃ'],
+    #     description='Coronal palatalization: /tj, dj, sj/ -> /ʦ, ʣ, ʃ/'
+    # )
 
     #Nasal place assimilation
     word.multisub(
@@ -2025,7 +2035,7 @@ def EasternRomance(word):
 
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
     word.multisub(
-        patterns=['ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
+        patterns=['(?<!j)ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
         repls=['e̯ˈa', 'o̯ˈa'],
         description='Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
     )
@@ -2072,6 +2082,9 @@ def Romanian(word):
 
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
+
+    #/Vu/ -> /Vw/
+    word.sub('(?<=[aeiɨou])u(?!̯)', 'w', description='Diphthongization: /Vu/ -> /Vw/')
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
     word.sub('u$', '', exception=['[^aeɛiɨou]{3,}$', '[^aeɛiɨou]r$'], description='Loss of final /u/')

@@ -2003,7 +2003,7 @@ def EasternRomance(word):
 
     #Coronal palatalization
     word.multisub(
-        patterns=[r'tj', r't(ˈ)?i', r'dj', r'd(ˈ)?i', r'sj', r's(ˈ)?i'],
+        patterns=[r't[jʲ]', r't(ˈ)?i', r'd[jʲ]', r'd(ˈ)?i', r's[jʲ]', r's(ˈ)?i'],
         repls=['ʦ', r'ʦ\1i', r'ʣ', r'ʣ\1i', r'ʃ', r'ʃ\1i'],
         description='Coronal palatalization before /i, j/: /t, d, s/ -> /ʦ, ʣ, ʃ/'
     )

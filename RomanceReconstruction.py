@@ -1982,11 +1982,12 @@ def EasternRomance(word):
         description='Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/'
     )
 
-    #/kt, ɡn, ks, sk, ŋn/ -> /pt, mn, ps, ʃt, nj/
-    word.sub('kt', 'pt', description='')
-    word.sub('[ɡŋ]n', 'mn', description='')
-    word.sub('ks', 'ps', description='')
-    word.sub('sk', 'ʃt', description='')
+    #/kt, ɡn, ŋn, ks, sk/ -> /pt, mn, mn, ps, ʃt/
+    word.multisub(
+        patterns=['kt', '[ɡŋ]n', 'ks', 'sk'],
+        repls=['pt', 'mn', 'ps', 'ʃt'],
+        description='/kt, ɡn, ŋn, ks, sk/ -> /pt, mn, mn, ps, ʃt/'
+    )
 
     #Palatalization
     word.multisub(
@@ -2081,7 +2082,7 @@ def Romanian(word):
     #word.sub('i(?=[mnŋ])', 'ɨ', description='')
 
     #/v/ -> /w/ after vowels
-    word.sub('(?<=[aeəiɨou])v', 'w', description='')
+    word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ -> /w/ after vowels')
 
     return word
 

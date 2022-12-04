@@ -2050,6 +2050,9 @@ def EasternRomance(word):
     #Intervocalic /l/ -> /r/
     word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
+    #/pʎ, fʎ/ -> /pl, fl/
+    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
+
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
@@ -2117,9 +2120,6 @@ def Romanian(word):
 
     #Triphthong simplification: /je̯a/ -> /ja/
     word.sub('je̯ˈa', 'jˈa', description='Triphthong simplification: /je̯a/ -> /ja/')
-
-    #/pʎ, fʎ/ -> /pl, fl/
-    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
 
     #/ʎ/ -> /j/, except after /p, f/
     word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')

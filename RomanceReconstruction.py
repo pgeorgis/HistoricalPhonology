@@ -2030,6 +2030,9 @@ def EasternRomance(word):
         description='Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
     )
 
+    #Intervocalic /l/ -> /r/
+    word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
+
     return word
 
 def Aromanian(word):
@@ -2075,9 +2078,6 @@ def Romanian(word):
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
-
-    #Intervocalic /l/ -> /r/
-    word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
     #/ɛ/ -> /je/
     #word.sub('ˈɛ', 'jˈe', description='')

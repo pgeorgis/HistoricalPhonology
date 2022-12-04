@@ -2035,7 +2035,7 @@ def EasternRomance(word):
 
     #Initial /p, b/ -> /pʲ, bʲ/ -> /c, ɟ/ -> /k, ɡ/
     word.multisub(
-        patterns=[r'^([pb])j', r'^([pb])(?=ˈ?i)'],
+        patterns=[r'^([pbfv])j', r'^([pbfv])(?=ˈ?i)'],
         repls=[r'\1ʲ', r'\1ʲ'],
         description='Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/'
     )
@@ -2064,16 +2064,11 @@ def Aromanian(word):
     #/mn, mj/ -> /ɲ/
     word.sub('m[nj]', 'ɲ', description='/mn, mj/ -> /ɲ/')
 
-    #Initial /p, b/ -> /pʲ, bʲ/ -> /c, ɟ/ -> /k, ɡ/
+    #Palatalized labials /pʲ, bʲ, fʲ/ -> /c, ɟ, ç/
     word.multisub(
-        patterns=[r'^([pb])j', r'^([pb])(?=ˈ?i)'],
-        repls=[r'\1ʲ', r'\1ʲ'],
-        description='Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/'
-    )
-    word.multisub(
-        patterns=['pʲ', 'bʲ'],
-        repls=['c', 'ɟ'],
-        description='/pʲ, bʲ/ -> /c, ɟ/'
+        patterns=['pʲ', 'bʲ', 'fʲ'],
+        repls=['c', 'ɟ', 'ç'],
+        description='Palatalized labials /pʲ, bʲ, fʲ/ -> /c, ɟ, ç/'
     )
     word.multisub(
         patterns=['c', 'ɟ'],

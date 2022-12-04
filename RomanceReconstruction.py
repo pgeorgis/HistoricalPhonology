@@ -2054,6 +2054,23 @@ def Aromanian(word):
     #/mn, mj/ -> /ɲ/
     word.sub('m[nj]', 'ɲ', description='/mn, mj/ -> /ɲ/')
 
+    #Initial /p, b/ -> /pʲ, bʲ/ -> /c, ɟ/ -> /k, ɡ/
+    word.multisub(
+        patterns=[r'^([pb])j', r'^([pb])(?=ˈ?i)'],
+        repls=[r'\1ʲ', r'\1ʲ'],
+        description='Palatalization: /p, b/ -> /pʲ, bʲ/ word-initially before /i, j/'
+    )
+    word.multisub(
+        patterns=['pʲ', 'bʲ'],
+        repls=['c', 'ɟ'],
+        description='/pʲ, bʲ/ -> /c, ɟ/'
+    )
+    word.multisub(
+        patterns=['c', 'ɟ'],
+        repls=['k', 'ɡ'],
+        description='/c, ɟ/ -> /k, ɡ/'
+    )
+
     #/ʧ/ -> /ʦ/ before front vowels /i, e/
     word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ -> /ʦ/ before front vowels /i, e/')
     

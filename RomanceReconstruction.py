@@ -2033,11 +2033,11 @@ def EasternRomance(word):
     #/je/ -> /e/ after certain consonants
     word.sub('(?<=[r])jˈe', 'ˈe', description='/rj/ -> /r/')
 
-    #Labials palatalize /p, b, f/ -> /pʲ, bʲ, fʲ/
+    #Labials palatalize /p, b, f, v/ -> /pʲ, bʲ, fʲ, vʲ/
     word.multisub(
-        patterns=[r'^([pbf])j', r'^([pbf])(?=ˈ?i)'],
+        patterns=[r'^([pbfv])j', r'^([pbfv])(?=ˈ?i)'],
         repls=[r'\1ʲ', r'\1ʲ'],
-        description='Labials /p, b, f/ -> /pʲ, bʲ, fʲ/ word-initially before /i, j/'
+        description='Labials /p, b, f, v/ -> /pʲ, bʲ, fʲ, vʲ/ word-initially before /i, j/'
     )
 
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
@@ -2070,6 +2070,10 @@ def Aromanian(word):
         repls=['c', 'ɟ', 'ç'],
         description='Palatalized labials /pʲ, bʲ, fʲ/ -> /c, ɟ, ç/'
     )
+
+    #/vʲ/ -> /v/
+    word.sub('vʲ', 'v', description='/vʲ/ -> /v/')
+
     word.multisub(
         patterns=['c', 'ɟ'],
         repls=['k', 'ɡ'],

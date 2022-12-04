@@ -2030,6 +2030,9 @@ def EasternRomance(word):
     #/r/ lost between identical vowels
     word.sub(r'([aeiou])r\1', r'\1', description='/r/ lost between identical vowels')
 
+    #/je/ -> /e/ after certain consonants
+    word.sub('(?<=[r])jˈe', 'ˈe', description='/rj/ -> /r/')
+
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
     word.multisub(
         patterns=['(?<!j)ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
@@ -2100,6 +2103,9 @@ def Romanian(word):
 
     #/v/ -> /w/ after vowels
     word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ -> /w/ after vowels')
+
+    #Word-initial, unstressed /ɨ/ -> /i/
+    word.sub('^ɨ', 'i', description='Word-initial, unstressed /ɨ/ -> /i/')
 
     return word
 

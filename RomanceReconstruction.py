@@ -1957,20 +1957,27 @@ def EasternRomance(word):
     
     word.set_stage('Eastern Romance')
 
-    #/ɪ, ɔ, ʊ/ -> /e, o, u/
+    #Raising of pretonic mid vowels before nasals
     word.multisub(
-        patterns=['ɪ(?=[nɲŋ].*ˈ)', 'ɪ', 'ɔ', 'ʊ'],
-        repls=['i', 'e', 'o', 'u'],
-        description='Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/'
+        patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊeɔ](?=[nɲŋ])'],
+        repls=['i', 'u'],
+        description='Raising of mid vowels before nasals'
+    )
+
+    #/ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+    word.multisub(
+        patterns=['ɪ', 'ɛ', 'ɔ', 'ʊ'],
+        repls=['e', 'e', 'o', 'u'],
+        description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/'
     )
 
     #/ˈe/ -> /ˈɛ/
     #/ɛ/ -> /e/
-    word.sub('ˈe', 'ˈɛ')
-    word.sub('(?<!ˈ)ɛ', 'e')
+    #word.sub('ˈe', 'ˈɛ')
+    #word.sub('(?<!ˈ)ɛ', 'e')
 
     #Degeminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants except /n, l/')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
     #Labialization lost before front vowels
     word.sub('ʷ(?=ˈ?[ieɛ])', '', description='Labialization lost before front vowels')
@@ -2023,7 +2030,7 @@ def EasternRomance(word):
 
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
     word.multisub(
-        patterns=['ˈe(?=[^aeiɨou]+[aeo])', 'ˈo(?=[^aeiɨou]+[aeo])'],
+        patterns=['ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
         repls=['e̯ˈa', 'o̯ˈa'],
         description='Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
     )
@@ -2054,6 +2061,8 @@ def Romanian(word):
     
     word.set_stage('Romanian')
 
+    #/ɛ/ -> /e/
+
     #/ʎ/ -> /j/, except after /p, f/
     word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')
     
@@ -2073,7 +2082,7 @@ def Romanian(word):
     word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
     #/ɛ/ -> /je/
-    word.sub('ˈɛ', 'jˈe', description='')
+    #word.sub('ˈɛ', 'jˈe', description='')
 
     #Nasal cluster simplification: /mnj/ -> /mj/
     word.sub('mnj', 'mj', description='Nasal cluster simplification')

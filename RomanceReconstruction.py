@@ -2056,13 +2056,16 @@ def Romanian(word):
     
     word.set_stage('Romanian')
 
-    #/ɛ/ -> /e/
+    #/pʎ, fʎ/ -> /pl, fl/
+    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
 
     #/ʎ/ -> /j/, except after /p, f/
     word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ -> /j/')
-    
-    #/pʎ, fʎ/ -> /pl, fl/
-    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
+
+    #/jə/ -> /je/ after non-palatals
+    #/jə/ -> /ə/ after palatals
+    word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ -> /je/ after non-palatals')
+    word.sub('(?<=[ʧʤʦʣʃj])jə', 'ə', description='/jə/ -> /ə/ after palatals')
 
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
@@ -2081,9 +2084,6 @@ def Romanian(word):
 
     #Nasal cluster simplification: /mnj/ -> /mj/
     word.sub('mnj', 'mj', description='Nasal cluster simplification')
-
-    #/i/ -> /ɨ/ before nasals
-    #word.sub('i(?=[mnŋ])', 'ɨ', description='')
 
     #/v/ -> /w/ after vowels
     word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ -> /w/ after vowels')

@@ -1,4 +1,4 @@
-ROMANIAN: 50.4% [66/131] (average 4.2 changes)
+ROMANIAN: 51.1% [67/131] (average 4.2 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>ROMANIAN: */ədʲutˈare/ - /aʒutˈa/ <ajuta>
@@ -318,7 +318,7 @@ fˈame > fˈɨme	/a/ -> /ɨ/ before nasals
 fˈɨme		Final form
 
 "LIVER": /fˈiːkaːtʊ̃/ <fīcātum>
-	>ROMANIAN: */fˈikətu/ - /fikˈat/ <ficat>
+	>ROMANIAN: */fˈikət/ - /fikˈat/ <ficat>
 fˈiːkaːtʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːkaːtʊ̃ > fˈikatʊ̃	Loss of vowel length distinctions
@@ -326,7 +326,9 @@ fˈikatʊ̃ > fˈikatʊ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
 fˈikatʊ > fˈikatu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 fˈikatu > fˈikətu	Unstressed /a/ -> /ə/
-fˈikətu		Final form
+STAGE 3: ROMANIAN
+fˈikətu > fˈikət	Loss of final /u/
+fˈikət		Final form
 
 "DAUGHTER": /fˈiːlʲia/ <fīlia>
 	>ROMANIAN: */fˈije/ - /fˈie/ <fie>
@@ -472,18 +474,6 @@ ibjˈernʊ > ibjˈernu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o
 STAGE 3: ROMANIAN
 ibjˈernu > ibjˈern	Loss of final /u/
 ibjˈern		Final form
-
-"SHOULDER": /hˈʊmɛrʊ̃/ <humerum>
-	>ROMANIAN: */ˈumer/ - /ˈumər/ <umăr>
-hˈʊmɛrʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-hˈʊmɛrʊ̃ > ˈʊmɛrʊ̃	/h/ -> ø
-ˈʊmɛrʊ̃ > ˈʊmɛrʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-ˈʊmɛrʊ > ˈumeru	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-STAGE 3: ROMANIAN
-ˈumeru > ˈumer	Loss of final /u/
-ˈumer		Final form
 
 "SHE": /ˈɪlʲlʲa/ <illa>
 	>ROMANIAN: */e̯ˈalə/ - /je̯ˈa/ <ea>
@@ -1199,6 +1189,19 @@ STAGE 2: EASTERN ROMANCE
 STAGE 3: ROMANIAN
 ˈomu > ˈom	Loss of final /u/
 ˈom		Final form
+
+"SHOULDER": /hˈʊmɛrʊ̃/ <humerum>
+	>ROMANIAN: /ˈumər/ <umăr> (6 changes)
+hˈʊmɛrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+hˈʊmɛrʊ̃ > ˈʊmɛrʊ̃	/h/ -> ø
+ˈʊmɛrʊ̃ > ˈʊmɛrʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+ˈʊmɛrʊ > ˈumeru	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+ˈumeru > ˈuməru	/e/ -> /ə/ and /e̯a/ -> /e/ when preceded by a labial and followed by a back vowel in the next syllable
+STAGE 3: ROMANIAN
+ˈuməru > ˈumər	Loss of final /u/
+ˈumər		Final form
 
 "MILK": / ɫˈaktɛ̃/ <lactem>
 	>ROMANIAN: /lˈapte/ <lapte> (4 changes)

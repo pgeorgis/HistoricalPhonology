@@ -2040,6 +2040,14 @@ def EasternRomance(word):
         description='Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
     )
 
+    #Vowel backing: when preceded by a labial consonant and followed by a back vowel in the next syllable
+    #/e/ -> /ə/ and /e̯a/ -> /e/
+    word.multisub(
+        patterns=[r'(?<=[pbfvm])(ˈ)?e(?=[^aeiɨou̯]+[aou])', r'(?<=[pbfvm])e̯ˈa(?=[^aeiɨou]+[aou])'],
+        repls=[r'\1ə', 'e'],
+        description='/e/ -> /ə/ and /e̯a/ -> /e/ when preceded by a labial and followed by a back vowel in the next syllable'
+    )
+
     #Intervocalic /l/ -> /r/
     word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
@@ -2085,7 +2093,7 @@ def Romanian(word):
     word.sub('(?<=[aeiɨou])u(?!̯)', 'w', description='Diphthongization: /Vu/ -> /Vw/')
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
-    word.sub('u$', '', exception=['[^aeɛiɨou]{3,}$', '[^aeɛiɨou]r$'], description='Loss of final /u/')
+    word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou]r$'], description='Loss of final /u/')
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')

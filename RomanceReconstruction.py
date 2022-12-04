@@ -2013,15 +2013,12 @@ def EasternRomance(word):
     #/r/ lost between identical vowels
     word.sub(r'([aeiou])r\1', r'\1', description='/r/ lost between identical vowels')
 
-    #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/
-    #not before nasals
-    # word.multisub(
-    #     patterns=['ˈe(?![mnɲŋ])', 'ˈo(?![mnɲŋ])'],
-    #     repls=['e̯ˈa', 'o̯ˈa'],
-    #     description='Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/',
-    #     syl_type='CLOSED'
-
-    # )
+    #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/ when not followed by a high vowel in the next syllable
+    word.multisub(
+        patterns=['ˈe(?=[^aeiɨou]+[aeo])', 'ˈo(?=[^aeiɨou]+[aeo])'],
+        repls=['e̯ˈa', 'o̯ˈa'],
+        description='Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
+    )
 
     return word
 

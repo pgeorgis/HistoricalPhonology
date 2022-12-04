@@ -2059,8 +2059,8 @@ def EasternRomance(word):
 def Aromanian(word):
     word.set_stage('Aromanian')
 
-    #/mn/ -> /ɲ/
-    word.sub('mn', 'ɲ', description='/mn/ -> /ɲ/')
+    #/mn, mj/ -> /ɲ/
+    word.sub('m[nj]', 'ɲ', description='/mn, mj/ -> /ɲ/')
 
     #/ʧ/ -> /ʦ/ before front vowels /i, e/
     word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ -> /ʦ/ before front vowels /i, e/')
@@ -2070,6 +2070,9 @@ def Aromanian(word):
 
     #Word-initial /ɨ/ deletes
     word.sub('^ɨ', '', description='Word-initial /ɨ/ deletes')
+
+    #Word-final /e/ -> /i/
+    word.sub('e$', 'i', description='Word-final /e/ -> /i/')
 
     return word
 

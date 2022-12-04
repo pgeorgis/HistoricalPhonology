@@ -1,11 +1,12 @@
-CATALAN: 66.0% [128/194] (average 7.3 changes)
+CATALAN: 66.0% [130/197] (average 7.3 changes)
 
-"CLAY": /arɡˈiːlʲlʲa/ <*argilla>
+"CLAY": /arɡˈiːlʲlʲã/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
-arɡˈiːlʲlʲa		Etymon
+arɡˈiːlʲlʲã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-arɡˈiːlʲlʲa > arɡˈilʲlʲa	Loss of vowel length distinctions
-arɡˈilʲlʲa > arɡˈilla	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈiːlʲlʲã > arɡˈilʲlʲã	Loss of vowel length distinctions
+arɡˈilʲlʲã > arɡˈillã	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈillã > arɡˈilla	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 arɡʲˈilla > arjˈilla	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -94,6 +95,31 @@ STAGE 6: CATALAN
 ajdˈar > ajdˈa	Deletion of certain word-final consonants
 ajdˈa > əjdˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 əjdˈa		Final form
+
+"HELP-1SG": /adiˈuːtoː/ <adiūtō>
+	>CATALAN: */əʒˈut/ - /əʒˈuðu/ <ajudo>
+adiˈuːtoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
+adiˈuto > adjˈuto	Diphthongization: /[iɪe]V/ -> /jV/
+adjˈuto > adʲˈuto	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: ITALO-WESTERN ROMANCE
+adʲˈuto > ajˈuto	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+STAGE 3: WESTERN ROMANCE
+ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+ajˈudo > ajˈuːdo	Lengthening of vowels in stressed, open syllables
+ajˈuːdo > ajˈuːðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+ajˈuːðo > ajˈuːð	Loss of final unstressed vowels except /a/
+ajˈuːð > ajˈuːθ	Final obstruent devoicing
+STAGE 5: OCCITANO-ROMANCE
+ajˈuːθ > aʝˈuːθ	Fortition: Intervocalic /j/ -> /ʝ/
+aʝˈuːθ > aʤˈuːt	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+aʤˈuːt > aʤˈut	Loss of Gallo-Romance vowel length
+aʤˈut > aʒˈut	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+STAGE 6: CATALAN
+aʒˈut > əʒˈut	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+əʒˈut		Final form
 
 "WATER": /ˈakʷa/ <aqua>
 	>CATALAN: */ˈaɣwə/ - /ˈajɣwə/ <aigua>
@@ -2036,6 +2062,18 @@ dɾaɣˈon > dɾaɣˈo	Deletion of certain word-final consonants
 dɾaɣˈo > dɾəɣˈo	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 dɾəɣˈo		Final form
 
+"FALSE": /fˈaɫsʊ̃/ <falsum>
+	>CATALAN: /fˈals/ <falso> (4 changes)
+fˈaɫsʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈaɫsʊ̃ > fˈalsʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈalsʊ̃ > fˈalsʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+fˈalso > fˈals	Loss of final unstressed vowels except /a/
+fˈals		Final form
+
 "HUNGER": /fˈamɛ̃/ <famem>
 	>CATALAN: /fˈam/ <fam> (4 changes)
 fˈamɛ̃		Etymon
@@ -2105,6 +2143,22 @@ fˈiːʎo > fˈiːʎ	Loss of final unstressed vowels except /a/
 STAGE 4: OCCITANO-ROMANCE
 fˈiːʎ > fˈiʎ	Loss of Gallo-Romance vowel length
 fˈiʎ		Final form
+
+"STRING": /fˈiːɫʊ̃/ <filum>
+	>CATALAN: /fˈil/ <fil> (7 changes)
+fˈiːɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːɫʊ̃ > fˈiɫʊ̃	Loss of vowel length distinctions
+fˈiɫʊ̃ > fˈilʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilʊ̃ > fˈilʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈilʊ > fˈilo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+fˈilo > fˈiːlo	Lengthening of vowels in stressed, open syllables
+fˈiːlo > fˈiːl	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+fˈiːl > fˈil	Loss of Gallo-Romance vowel length
+fˈil		Final form
 
 "END": /fˈiːnɛ̃/ <fīnem>
 	>CATALAN: /fˈi/ <fi> (6 changes)

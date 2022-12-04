@@ -1987,7 +1987,7 @@ def EasternRomance(word):
     word.sub('ɡn', 'mn', description='')
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
-    word.sub('ŋn', 'nj')
+    word.sub('ŋn', 'ɲ')
 
     #velar palatalization
     #/kE, kI/ -> /ʧE, ʧI/
@@ -2012,6 +2012,16 @@ def EasternRomance(word):
 
     #Final /o/ -> /u/
     word.sub('o$', 'u', description='Final /o/ -> /u/')
+
+    #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/
+    #not before nasals
+    # word.multisub(
+    #     patterns=['ˈe(?![mnɲŋ])', 'ˈo(?![mnɲŋ])'],
+    #     repls=['e̯ˈa', 'o̯ˈa'],
+    #     description='Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/',
+    #     syl_type='CLOSED'
+
+    # )
 
     return word
 

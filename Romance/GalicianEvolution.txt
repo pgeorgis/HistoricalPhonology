@@ -1,4 +1,4 @@
-GALICIAN: 57.7% [101/175] (average 5.5 changes)
+GALICIAN: 57.9% [103/178] (average 5.5 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>GALICIAN: */ˈɛʊ/ - /ˈew/ <eu>
@@ -28,6 +28,23 @@ ajðˈarɛ > ajðˈare	Unstressed /ɛ, ɔ/ -> /e, o/
 ajðˈare > ajðˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 ajðˈaɾe > ajðˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
 ajðˈaɾ		Final form
+
+"HELP-1SG": /adiˈuːtoː/ <adiūtō>
+	>GALICIAN: */ajˈuðʊ/ - /aʃˈuðʊ/ <axudo>
+adiˈuːtoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
+adiˈuto > adjˈuto	Diphthongization: /[iɪe]V/ -> /jV/
+adjˈuto > adʲˈuto	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: ITALO-WESTERN ROMANCE
+adʲˈuto > ajˈuto	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+STAGE 3: WESTERN ROMANCE
+ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: IBERO-ROMANCE
+ajˈudo > ajˈuðo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+STAGE 5: MODERN GALICIAN
+ajˈuðo > ajˈuðʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ajˈuðʊ		Final form
 
 "BLOW-FIND": /afflˈaːrɛ/ <afflāre>
 	>GALICIAN: */aʧˈaɾ/ - /ɐʧˈaɾ/ <achar>
@@ -1765,6 +1782,18 @@ faz̪ˈeɾ > fas̪ˈeɾ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
 fas̪ˈeɾ > faθˈeɾ	/s̪/ -> /θ/
 faθˈeɾ		Final form
 
+"FALSE": /fˈaɫsʊ̃/ <falsum>
+	>GALICIAN: /fˈalsʊ/ <falso> (4 changes)
+fˈaɫsʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈaɫsʊ̃ > fˈalsʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈalsʊ̃ > fˈalsʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: MODERN GALICIAN
+fˈalso > fˈalsʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+fˈalsʊ		Final form
+
 "HUNGER": /fˈamɛ̃/ <famem>
 	>GALICIAN: /fˈamɪ/ <fame> (5 changes)
 fˈamɛ̃		Etymon
@@ -1824,6 +1853,20 @@ fˈilja > fˈiʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ
 STAGE 2: MODERN GALICIAN
 fˈiʎa > fˈiʎɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 fˈiʎɐ		Final form
+
+"STRING": /fˈiːɫʊ̃/ <filum>
+	>GALICIAN: /fˈiʊ/ <fío> (6 changes)
+fˈiːɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːɫʊ̃ > fˈiɫʊ̃	Loss of vowel length distinctions
+fˈiɫʊ̃ > fˈilʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilʊ̃ > fˈilʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈilʊ > fˈilo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: MODERN GALICIAN
+fˈilo > fˈilʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+fˈilʊ > fˈiʊ	Deletion of intervocalic /l, n/
+fˈiʊ		Final form
 
 "END": /fˈiːnɛ̃/ <fīnem>
 	>GALICIAN: /fˈiŋ/ <fin> (7 changes)

@@ -1,4 +1,4 @@
-SPANISH: 89.1% [164/184] (average 5.5 changes)
+SPANISH: 88.2% [165/187] (average 5.5 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>SPANISH: */ejðˈaɾ/ - /aʝuðˈaɾ/ <ayudar>
@@ -19,6 +19,23 @@ ajðˈarɛ > ejðˈarɛ	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, 
 ejðˈarɛ > ejðˈar	Syncope of word-final /e/ after intervocalic coronals
 ejðˈar > ejðˈaɾ	/rr, r/ -> /r, ɾ/
 ejðˈaɾ		Final form
+
+"HELP-1SG": /adiˈuːtoː/ <adiūtō>
+	>SPANISH: */ejˈuðo/ - /aʝˈuðo/ <ayudo>
+adiˈuːtoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
+adiˈuto > adjˈuto	Diphthongization: /[iɪe]V/ -> /jV/
+adjˈuto > adʲˈuto	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: ITALO-WESTERN ROMANCE
+adʲˈuto > ajˈuto	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+STAGE 3: WESTERN ROMANCE
+ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: IBERO-ROMANCE
+ajˈudo > ajˈuðo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+STAGE 5: OLD SPANISH
+ajˈuðo > ejˈuðo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+ejˈuðo		Final form
 
 "AUTUMN": /au̯tˈʊmnʊ̃/ <autumnum>
 	>SPANISH: */otˈombɾo/ - /otˈoɲo/ <otoño>
@@ -125,6 +142,19 @@ fˈas̪o > fˈaθo	/s̪/ -> /θ/
 fˈaθo > hˈaθo	Initial /f/ -> /h/ in polysyllabic words except before /r, w/
 hˈaθo > ˈaθo	/h/ -> ∅
 ˈaθo		Final form
+
+"FALSE": /fˈaɫsʊ̃/ <falsum>
+	>SPANISH: */ˈalso/ - /fˈalso/ <falso>
+fˈaɫsʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈaɫsʊ̃ > fˈalsʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈalsʊ̃ > fˈalsʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: OLD SPANISH
+fˈalso > hˈalso	Initial /f/ -> /h/ in polysyllabic words except before /r, w/
+hˈalso > ˈalso	/h/ -> ∅
+ˈalso		Final form
 
 "JOY": /ɡˈau̯dia/ <gaudia>
 	>SPANISH: */ɡˈoja/ - /ɡˈoθo/ <gozo>
@@ -337,12 +367,13 @@ sˈapiã > sˈapjã	Diphthongization: /[iɪe]V/ -> /jV/
 sˈapjã > sˈapja	Loss of vowel nasalization
 sˈapja		Final form
 
-"CLAY": /arɡˈiːlʲlʲa/ <*argilla>
-	>SPANISH: /aɾθˈiʝa/ <arcilla> (11 changes)
-arɡˈiːlʲlʲa		Etymon
+"CLAY": /arɡˈiːlʲlʲã/ <*argillam>
+	>SPANISH: /aɾθˈiʝa/ <arcilla> (12 changes)
+arɡˈiːlʲlʲã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-arɡˈiːlʲlʲa > arɡˈilʲlʲa	Loss of vowel length distinctions
-arɡˈilʲlʲa > arɡˈilla	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈiːlʲlʲã > arɡˈilʲlʲã	Loss of vowel length distinctions
+arɡˈilʲlʲã > arɡˈillã	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈillã > arɡˈilla	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 arɡʲˈilla > arjˈilla	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -1221,6 +1252,20 @@ fˈiʃo > fˈixo	/ʃ/ -> /x/
 fˈixo > hˈixo	Initial /f/ -> /h/ in polysyllabic words except before /r, w/
 hˈixo > ˈixo	/h/ -> ∅
 ˈixo		Final form
+
+"STRING": /fˈiːɫʊ̃/ <filum>
+	>SPANISH: /ˈilo/ <hilo> (6 changes)
+fˈiːɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːɫʊ̃ > fˈiɫʊ̃	Loss of vowel length distinctions
+fˈiɫʊ̃ > fˈilʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilʊ̃ > fˈilʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈilʊ > fˈilo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: OLD SPANISH
+fˈilo > hˈilo	Initial /f/ -> /h/ in polysyllabic words except before /r, w/
+hˈilo > ˈilo	/h/ -> ∅
+ˈilo		Final form
 
 "END": /fˈiːnɛ̃/ <fīnem>
 	>SPANISH: /fˈin/ <fin> (3 changes)

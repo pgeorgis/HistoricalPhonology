@@ -1,4 +1,4 @@
-OCCITAN: 69.1% [130/188] (average 6.8 changes)
+OCCITAN: 68.6% [131/191] (average 6.8 changes)
 
 "STRIKE": /kˈɔɫpʊ̃/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -72,6 +72,31 @@ ajdˈar > ajdˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after
 STAGE 6: OCCITAN
 ajdˈar > ajdˈa	Deletion of certain word-final consonants
 ajdˈa		Final form
+
+"HELP-1SG": /adiˈuːtoː/ <adiūtō>
+	>OCCITAN: */aʒˈyt/ - /aʒˈyði/ <ajudi>
+adiˈuːtoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
+adiˈuto > adjˈuto	Diphthongization: /[iɪe]V/ -> /jV/
+adjˈuto > adʲˈuto	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: ITALO-WESTERN ROMANCE
+adʲˈuto > ajˈuto	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+STAGE 3: WESTERN ROMANCE
+ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+ajˈudo > ajˈuːdo	Lengthening of vowels in stressed, open syllables
+ajˈuːdo > ajˈuːðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+ajˈuːðo > ajˈuːð	Loss of final unstressed vowels except /a/
+ajˈuːð > ajˈuːθ	Final obstruent devoicing
+STAGE 5: OCCITANO-ROMANCE
+ajˈuːθ > aʝˈuːθ	Fortition: Intervocalic /j/ -> /ʝ/
+aʝˈuːθ > aʤˈuːt	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+aʤˈuːt > aʤˈut	Loss of Gallo-Romance vowel length
+aʤˈut > aʒˈut	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+STAGE 6: OCCITAN
+aʒˈut > aʒˈyt	Fronting: /wˈu, u/ -> /ɥɛ, y/
+aʒˈyt		Final form
 
 "WATER": /ˈakʷa/ <aqua>
 	>OCCITAN: */ˈaɣwɔ/ - /ˈajɣɔ/ <aiga>
@@ -312,6 +337,20 @@ STAGE 5: OCCITANO-ROMANCE
 fˈaːʦʲ > fˈaʦʲ	Loss of Gallo-Romance vowel length
 fˈaʦʲ > fˈaʦ	Loss of remaining palatalization
 fˈaʦ		Final form
+
+"FALSE": /fˈaɫsʊ̃/ <falsum>
+	>OCCITAN: */fˈaws/ - /fˈals/ <falso>
+fˈaɫsʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈaɫsʊ̃ > fˈalsʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈalsʊ̃ > fˈalsʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+fˈalso > fˈals	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITAN
+fˈals > fˈaws	/l/ -> /w/ in syllable coda after back vowels
+fˈaws		Final form
 
 "DO": /fˈarɛ/ <fare>
 	>OCCITAN: */fˈa/ - /fˈajɾe/ <faire>
@@ -1052,12 +1091,13 @@ STAGE 7: OCCITAN
 viʒˈent > viʒˈen	Deletion of certain word-final consonants
 viʒˈen		Final form
 
-"CLAY": /arɡˈiːlʲlʲa/ <*argilla>
-	>OCCITAN: /arʒˈilɔ/ <argila> (11 changes)
-arɡˈiːlʲlʲa		Etymon
+"CLAY": /arɡˈiːlʲlʲã/ <*argillam>
+	>OCCITAN: /arʒˈilɔ/ <argila> (12 changes)
+arɡˈiːlʲlʲã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-arɡˈiːlʲlʲa > arɡˈilʲlʲa	Loss of vowel length distinctions
-arɡˈilʲlʲa > arɡˈilla	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈiːlʲlʲã > arɡˈilʲlʲã	Loss of vowel length distinctions
+arɡˈilʲlʲã > arɡˈillã	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈillã > arɡˈilla	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 arɡʲˈilla > arjˈilla	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
@@ -1850,6 +1890,22 @@ STAGE 4: OCCITANO-ROMANCE
 fˈiːʎ > fˈiʎ	Loss of Gallo-Romance vowel length
 STAGE 5: OCCITAN
 fˈiʎ > fˈil	Depalatalization of /ʎ/ in syllable coda
+fˈil		Final form
+
+"STRING": /fˈiːɫʊ̃/ <filum>
+	>OCCITAN: /fˈil/ <fil> (7 changes)
+fˈiːɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːɫʊ̃ > fˈiɫʊ̃	Loss of vowel length distinctions
+fˈiɫʊ̃ > fˈilʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+fˈilʊ̃ > fˈilʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈilʊ > fˈilo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+fˈilo > fˈiːlo	Lengthening of vowels in stressed, open syllables
+fˈiːlo > fˈiːl	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+fˈiːl > fˈil	Loss of Gallo-Romance vowel length
 fˈil		Final form
 
 "END": /fˈiːnɛ̃/ <fīnem>

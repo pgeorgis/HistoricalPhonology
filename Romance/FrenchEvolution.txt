@@ -1,4 +1,4 @@
-FRENCH: 87.0% [180/207] (average 11.3 changes)
+FRENCH: 86.5% [180/208] (average 11.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -51,6 +51,32 @@ yːʎə > yːjə	Merger of /ʎ/ with /j/
 yːjə > yːj	Elision of final /ə/ except after illicit consonant clusters
 yːj > yj	Loss of long vowels except /ɛː/
 yj		Final form
+
+"HELP-1SG": /adiˈuːtoː/ <adiūtō>
+	>FRENCH: */ɛy/ - /ɛd/ <aide>
+adiˈuːtoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
+adiˈuto > adjˈuto	Diphthongization: /[iɪe]V/ -> /jV/
+adjˈuto > adʲˈuto	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: ITALO-WESTERN ROMANCE
+adʲˈuto > ajˈuto	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
+STAGE 3: WESTERN ROMANCE
+ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+ajˈudo > ajˈuːdo	Lengthening of vowels in stressed, open syllables
+ajˈuːdo > ajˈuːðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+ajˈuːðo > ajˈuːð	Loss of final unstressed vowels except /a/
+ajˈuːð > ajˈuːθ	Final obstruent devoicing
+STAGE 5: EARLY OLD FRENCH
+ajˈuːθ > ajˈuθ	Loss of Gallo-Romance vowel length
+ajˈuθ > ajˈyθ	/u/ -> /y/
+STAGE 6: OLD FRENCH
+ajˈyθ > ajˈy	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+ajˈy > ajy	Loss of distinctive stress
+STAGE 7: LATE OLD FRENCH
+ajy > ɛy	/aj/ -> /ɛ/
+ɛy		Final form
 
 "ANGEL": /ˈaŋɡɛɫʊ̃/ <angelum>
 	>FRENCH: */ɑ̃ʒəl/ - /ɑ̃ʒ/ <ange>
@@ -679,12 +705,13 @@ STAGE 10: MODERN FRENCH
 vwɛ̃ːn > vwɛ̃n	Loss of long vowels except /ɛː/
 vwɛ̃n		Final form
 
-"CLAY": /arɡˈiːlʲlʲa/ <*argilla>
-	>FRENCH: /aʁʒil/ <argile> (12 changes)
-arɡˈiːlʲlʲa		Etymon
+"CLAY": /arɡˈiːlʲlʲã/ <*argillam>
+	>FRENCH: /aʁʒil/ <argile> (13 changes)
+arɡˈiːlʲlʲã		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-arɡˈiːlʲlʲa > arɡˈilʲlʲa	Loss of vowel length distinctions
-arɡˈilʲlʲa > arɡˈilla	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈiːlʲlʲã > arɡˈilʲlʲã	Loss of vowel length distinctions
+arɡˈilʲlʲã > arɡˈillã	Neutralization of /ɫ, lʲ/ -> /l/
+arɡˈillã > arɡˈilla	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 arɡʲˈilla > arjˈilla	Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/

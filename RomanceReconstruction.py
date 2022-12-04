@@ -1984,10 +1984,9 @@ def EasternRomance(word):
 
     #/kt, ɡn, ks, sk, ŋn/ -> /pt, mn, ps, ʃt, nj/
     word.sub('kt', 'pt', description='')
-    word.sub('ɡn', 'mn', description='')
+    word.sub('[ɡŋ]n', 'mn', description='')
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
-    word.sub('ŋn', 'ɲ')
 
     #velar palatalization
     #/kE, kI/ -> /ʧE, ʧI/
@@ -2028,6 +2027,9 @@ def EasternRomance(word):
 def Aromanian(word):
     word.set_stage('Aromanian')
 
+    #/mn/ -> /ɲ/
+    word.sub('mn', 'ɲ', description='/mn/ -> /ɲ/')
+
     #/ɛ/ -> /je/
     word.sub(r'(ˈ)?ɛ', r'\1e', description='/ɛ/ -> /e/')
 
@@ -2060,6 +2062,9 @@ def Romanian(word):
 
     #/ɛ/ -> /je/
     word.sub('ˈɛ', 'jˈe', description='')
+
+    #Nasal cluster simplification: /mnj/ -> /mj/
+    word.sub('mnj', 'mj', description='Nasal cluster simplification')
 
     #/i/ -> /ɨ/ before nasals
     #word.sub('i(?=[mnŋ])', 'ɨ', description='')

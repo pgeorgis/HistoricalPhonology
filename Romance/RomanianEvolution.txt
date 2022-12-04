@@ -1,4 +1,4 @@
-ROMANIAN: 30.5% [40/131] (average 4.3 changes)
+ROMANIAN: 31.3% [41/131] (average 4.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>ROMANIAN: */jˈe/ - /jˈew/ <eu>
@@ -52,7 +52,7 @@ STAGE 3: ROMANIAN
 əfjˈare		Final form
 
 "LAMB": /aŋnˈɛlʲlʲʊ̃/ <agnellum>
-	>ROMANIAN: */ɨɲjˈel/ - /mjˈel/ <miel>
+	>ROMANIAN: */ɨmjˈel/ - /mjˈel/ <miel>
 aŋnˈɛlʲlʲʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aŋnˈɛlʲlʲʊ̃ > aŋnˈɛllʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
@@ -60,12 +60,13 @@ aŋnˈɛllʊ̃ > aŋnˈɛllʊ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
 aŋnˈɛllʊ > aŋnˈɛllu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
 aŋnˈɛllu > aŋnˈɛlu	Degemination of consonants except /n, l/
-aŋnˈɛlu > aɲˈɛlu	/ŋn/ -> /ɲ/
-aɲˈɛlu > ɨɲˈɛlu	/a/ -> /ɨ/ before nasals
+aŋnˈɛlu > amnˈɛlu	/ŋn/ -> /mn/
+amnˈɛlu > ɨmnˈɛlu	/a/ -> /ɨ/ before nasals
 STAGE 3: ROMANIAN
-ɨɲˈɛlu > ɨɲˈɛl	Loss of final /u/
-ɨɲˈɛl > ɨɲjˈel	/ˈɛ/ -> /jˈe/
-ɨɲjˈel		Final form
+ɨmnˈɛlu > ɨmnˈɛl	Loss of final /u/
+ɨmnˈɛl > ɨmnjˈel	/ˈɛ/ -> /jˈe/
+ɨmnjˈel > ɨmjˈel	Nasal cluster simplification
+ɨmjˈel		Final form
 
 "OTHER": /ˈaɫtɛrʊ̃/ <alterum>
 	>ROMANIAN: */ˈalter/ - /ˈalt/ <alt>
@@ -962,18 +963,6 @@ prˈɛtʲu > prˈɛtʲ	Loss of final /u/
 prˈɛtʲ > prjˈetʲ	/ˈɛ/ -> /jˈe/
 prjˈetʲ		Final form
 
-"FIST": /pˈʊŋnʊ̃/ <pugnum>
-	>ROMANIAN: */pˈuɲ/ - /pˈumn/ <pumn>
-pˈʊŋnʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊŋnʊ̃ > pˈʊŋnʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-pˈʊŋnʊ > pˈuŋnu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
-pˈuŋnu > pˈuɲu	/ŋn/ -> /ɲ/
-STAGE 3: ROMANIAN
-pˈuɲu > pˈuɲ	Loss of final /u/
-pˈuɲ		Final form
-
 "WELL": /pˈʊteʊ̃/ <puteum>
 	>ROMANIAN: */pˈutʲ/ - /pˈuʦ/ <puț>
 pˈʊteʊ̃		Etymon
@@ -1541,6 +1530,18 @@ STAGE 3: ROMANIAN
 pˈɛptu > pˈɛpt	Loss of final /u/
 pˈɛpt > pjˈept	/ˈɛ/ -> /jˈe/
 pjˈept		Final form
+
+"FIST": /pˈʊŋnʊ̃/ <pugnum>
+	>ROMANIAN: /pˈumn/ <pumn> (4 changes)
+pˈʊŋnʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊŋnʊ̃ > pˈʊŋnʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+pˈʊŋnʊ > pˈuŋnu	Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/
+pˈuŋnu > pˈumnu	/ŋn/ -> /mn/
+STAGE 3: ROMANIAN
+pˈumnu > pˈumn	Loss of final /u/
+pˈumn		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>ROMANIAN: /pˈatru/ <patru> (6 changes)

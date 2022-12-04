@@ -1988,13 +1988,11 @@ def EasternRomance(word):
     word.sub('ks', 'ps', description='')
     word.sub('sk', 'ʃt', description='')
 
-    #velar palatalization
-    #/kE, kI/ -> /ʧE, ʧI/
-    #/ɡE, ɡI/ -> /ʤE, ʤI/
+    #Palatalization
     word.multisub(
-        patterns=['k(?=ˈ*[eɛiy])', 'ɡ(?=ˈ*[eɛiy])'],
-        repls=['ʧ', 'ʤ'],
-        description='Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/'
+        patterns=['k(?=ˈ?[eɛiy])', 'ɡ(?=ˈ?[eɛiy])', 'd(?=ˈ?[iy])'],
+        repls=['ʧ', 'ʤ', 'ʣ'],
+        description='Palatalization before front vowels: /k, ɡ, d/ -> /ʧ, ʤ, ʣ/'
     )
 
     #/kl, ɡl/ -> /kʎ, ɡʎ/
@@ -2050,6 +2048,9 @@ def Romanian(word):
 
     #/ʎ/ -> /j/
     word.sub('ʎ', 'j', description='/ʎ/ -> /j/')
+
+    #/ʣ/ -> /z/
+    word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
     word.sub('u$', '', exception=['[^aeɛiɨou]{3,}$', '[^aeɛiɨou]r$'], description='Loss of final /u/')

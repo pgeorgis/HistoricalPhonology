@@ -2095,6 +2095,9 @@ def Aromanian(word):
     #Word-final /e/ -> /i/
     word.sub('e$', 'i', description='Word-final /e/ -> /i/')
 
+    #/awi/ -> /aj/
+    word.sub('awi', 'aj')
+
     #Syncope of final /u/, except where this would cause a final consonant cluster
     word.sub('u$', '', exception=['[^ˈaeəiɨou̯]{2,}$'], description='Syncope of final /u/, except where this would cause a final consonant cluster')
 

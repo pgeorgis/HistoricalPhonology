@@ -1959,8 +1959,8 @@ def EasternRomance(word):
 
     #/ɪ, ɔ, ʊ/ -> /e, o, u/
     word.multisub(
-        patterns=['ɪ', 'ɔ', 'ʊ'],
-        repls=['e', 'o', 'u'],
+        patterns=['ɪ(?=[nɲŋ].*ˈ)', 'ɪ', 'ɔ', 'ʊ'],
+        repls=['i', 'e', 'o', 'u'],
         description='Eastern Romance vowel shift: /ɪ, ɔ, ʊ/ -> /e, o, u/'
     )
 
@@ -2009,6 +2009,9 @@ def EasternRomance(word):
 
     #Final /o/ -> /u/
     word.sub('o$', 'u', description='Final /o/ -> /u/')
+
+    #/r/ lost between identical vowels
+    word.sub(r'([aeiou])r\1', r'\1', description='/r/ lost between identical vowels')
 
     #Stressed mid vowels diphthongize: /e, o/ -> /e̯a, o̯a/
     #not before nasals

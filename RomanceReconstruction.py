@@ -1971,11 +1971,6 @@ def EasternRomance(word):
         description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/'
     )
 
-    #/ˈe/ -> /ˈɛ/
-    #/ɛ/ -> /e/
-    #word.sub('ˈe', 'ˈɛ')
-    #word.sub('(?<!ˈ)ɛ', 'e')
-
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
@@ -1998,9 +1993,9 @@ def EasternRomance(word):
 
     #Palatalization
     word.multisub(
-        patterns=['k(?=ˈ?[eɛiy])', 'ɡ(?=ˈ?[eɛiy])', 'd(?=ˈ?[iy])'],
-        repls=['ʧ', 'ʤ', 'ʣ'],
-        description='Palatalization before front vowels: /k, ɡ, d/ -> /ʧ, ʤ, ʣ/'
+        patterns=['k(?=ˈ?[eɛiyj])', 'ɡ(?=ˈ?[eɛiyj])', 'd(?=ˈ?[iyj])', 's(?=[eɛiyj])'],
+        repls=['ʧ', 'ʤ', 'ʣ', 'ʃ'],
+        description='Palatalization before front vowels: /k, ɡ, d, s/ -> /ʧ, ʤ, ʣ, ʃ/'
     )
 
     #Nasal place assimilation

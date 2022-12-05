@@ -1944,6 +1944,9 @@ def Sicilian(word):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
+    #/st/ -> /ʃt/
+    word.sub('st', 'ʃt')
+
     #Final vowel reduction
     word.multisub(
         patterns=['[ei]$', '[ou]$'],

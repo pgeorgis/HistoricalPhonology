@@ -1958,6 +1958,9 @@ def EasternRomance(word):
     
     word.set_stage('Eastern Romance')
 
+    #Initial /j/ -> /ʤ/
+    word.sub('^j', 'ʤ', description='Initial /j/ -> /ʤ/')
+
     #Raising of pretonic mid vowels before nasals
     word.multisub(
         patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊeɔ](?=[nɲŋ])'],
@@ -2136,8 +2139,12 @@ def Romanian(word):
     #/jə/ -> /je/
     word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ -> /je/')
 
-    #/ʣ/ -> /z/
-    word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
+    #/ʣ, ʤ/ -> /z, ʒ/
+    word.multisub(
+        patterns=['ʣ', '(?<!n)ʤ'],
+        repls=['z', 'ʒ'], 
+        description='Spirantization: /ʣ, ʤ/ -> /z, ʒ/'
+    )
 
     #/Vu/ -> /Vw/
     word.sub('(?<=[aeiɨou])u(?!̯)', 'w', description='Diphthongization: /Vu/ -> /Vw/')

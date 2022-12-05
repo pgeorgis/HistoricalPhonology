@@ -1,4 +1,4 @@
-ROMANIAN: 58.1% [79/136] (average 4.6 changes)
+ROMANIAN: 58.8% [80/136] (average 4.6 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>ROMANIAN: */əzutˈare/ - /aʒutˈa/ <ajuta>
@@ -165,7 +165,7 @@ kapʦˈare > kəpʦˈare	Unstressed /a/ -> /ə/
 kəpʦˈare		Final form
 
 "CHERRY": /kɛrˈɛsia/ <ceresia>
-	>ROMANIAN: */ʧere̯ˈaʃə/ - /ʧire̯ˈaʃə/ <cireașă>
+	>ROMANIAN: */ʧare̯ˈaʃə/ - /ʧire̯ˈaʃə/ <cireașă>
 kɛrˈɛsia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɛrˈɛsia > kɛrˈɛsja	Diphthongization: /[iɪe]V/ -> /jV/
@@ -177,7 +177,8 @@ kerjˈesja > ʧerjˈesja	Velar palatalization before front vowels: /k, ɡ/ -> /�
 ʧerjˈeʃa > ʧerjˈeʃə	Unstressed /a/ -> /ə/
 ʧerjˈeʃə > ʧerˈeʃə	/rj/ -> /r/
 ʧerˈeʃə > ʧere̯ˈaʃə	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
-ʧere̯ˈaʃə		Final form
+ʧere̯ˈaʃə > ʧare̯ˈaʃə	/er/ -> /ar/ in closed syllables
+ʧare̯ˈaʃə		Final form
 
 "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
 	>ROMANIAN: */kjɨmˈare/ - /kemˈa/ <chema>
@@ -433,18 +434,8 @@ STAGE 4: ROMANIAN
 ɡjˈakjə > ɡjˈakje	/jə/ -> /je/
 ɡjˈakje		Final form
 
-"GRASS": /hˈɛrba/ <herba>
-	>ROMANIAN: */jˈerbə/ - /jˈarbə/ <iarbă>
-hˈɛrba		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-hˈɛrba > ˈɛrba	/h/ -> ø
-STAGE 2: EASTERN ROMANCE
-ˈɛrba > jˈerba	Diphthongization of stressed /ɛ/ -> /je/
-jˈerba > jˈerbə	Unstressed /a/ -> /ə/
-jˈerbə		Final form
-
 "WINTER": /hiːbˈɛrnʊ̃/ <hībernum>
-	>ROMANIAN: */ibjˈern/ - /jˈarnə/ <iarnă>
+	>ROMANIAN: */ijˈarn/ - /jˈarnə/ <iarnă>
 hiːbˈɛrnʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hiːbˈɛrnʊ̃ > hibˈɛrnʊ̃	Loss of vowel length distinctions
@@ -453,9 +444,11 @@ ibˈɛrnʊ̃ > ibˈɛrnʊ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
 ibˈɛrnʊ > ibjˈernʊ	Diphthongization of stressed /ɛ/ -> /je/
 ibjˈernʊ > ibjˈernu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+ibjˈernu > ijˈernu	Intervocalic /b/ -> /β/ -> /∅/
+ijˈernu > ijˈarnu	/er/ -> /ar/ in closed syllables
 STAGE 3: ROMANIAN
-ibjˈernu > ibjˈern	Loss of final /u/
-ibjˈern		Final form
+ijˈarnu > ijˈarn	Loss of final /u/
+ijˈarn		Final form
 
 "SHE": /ˈɪlʲlʲa/ <illa>
 	>ROMANIAN: */e̯ˈalə/ - /je̯ˈa/ <ea>
@@ -1185,6 +1178,17 @@ STAGE 2: EASTERN ROMANCE
 ɡˈutta > ɡˈuttə	Unstressed /a/ -> /ə/
 ɡˈuttə > ɡˈutə	Degemination of consonants
 ɡˈutə		Final form
+
+"GRASS": /hˈɛrba/ <herba>
+	>ROMANIAN: /jˈarbə/ <iarbă> (4 changes)
+hˈɛrba		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+hˈɛrba > ˈɛrba	/h/ -> ø
+STAGE 2: EASTERN ROMANCE
+ˈɛrba > jˈerba	Diphthongization of stressed /ɛ/ -> /je/
+jˈerba > jˈerbə	Unstressed /a/ -> /ə/
+jˈerbə > jˈarbə	/er/ -> /ar/ in closed syllables
+jˈarbə		Final form
 
 "MAN": /hˈɔmoː/ <homō>
 	>ROMANIAN: /ˈom/ <om> (5 changes)

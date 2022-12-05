@@ -55,11 +55,6 @@ def ProtoRomance(word):
     #Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar later in the following syllable
     word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
 
-    #/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-    word.sub('(?<=[pkf])l', 'ʎ', description='/pl, kl, fl/ -> /pʎ, kʎ, fʎ/')
-    #/tl/ -> /kl/ -> /ʎ/ word medially
-    #word.sub('(?<=.)tl', 'kl', description='/tl/ -> /kl/ word medially')
-
     #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
     word.sub('(?<=[ptkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/')
  
@@ -84,8 +79,8 @@ def ProtoRomance(word):
 def ContinentalRomance(word):
     word.set_stage('Continental Romance')
 
-    #/ɡl/ -> /ɡʎ/
-    word.sub('(?<=ɡ)l', 'ʎ', description='/ɡl/ -> /ɡʎ/')
+    #/kl, ɡl/ -> /kʎ, ɡʎ/
+    word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
 
     #/o, u/ lower to /ɔ/ before /β/
     word.multisub(
@@ -115,6 +110,9 @@ def ItaloWesternRomance(word):
         repls=['kʲ', 'ɡʲ'], #'ʃ', 
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
+
+    #/pl, fl/ -> /pʎ, fʎ/
+    word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
 
     #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
     word.sub(r'([sz])j', r'\1ʲ', description='Palatalization before /j/: /s, z/ -> /sʲ, zʲ/')
@@ -195,7 +193,7 @@ def WesternRomance(word):
 
     #/jl, jn/ -> /ʎ, ɲ/
     word.multisub(
-        patterns=['jn', 'jl'],
+        patterns=['jn', 'j[lʎ]'],
         repls=['ɲ', 'ʎ'],
         description='Palatalization: /jl, jn/ -> /ʎ, ɲ/'
     )
@@ -2015,9 +2013,6 @@ def EasternRomance(word):
         description='Nasal place assimilation'
     )
 
-    #/kl, ɡl/ -> /kʎ, ɡʎ/
-    word.sub('(?<=[kɡ])l', 'ʎ', description='/kl, ɡl/ -> /kʎ, ɡʎ/')
-
     #/y/ from Greek loanwords -> /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords -> /u/')
 
@@ -2168,6 +2163,10 @@ def Sardinian(word, dialect='LOGUDORESE'):
     
     word.set_stage('Sardinian')
 
+    #Campidanese dialect only:
+    if dialect == 'CAMPIDANESE':
+        word.sub('(?<=[kɡ])l', 'ʎ', description='Campidanese: /kl, ɡl/ -> /kʎ, ɡʎ/')
+
     #/ɛ, ɪ, ɔ, ʊ/ -> /e, i, o, u/
     word.multisub(
         patterns=['ɛ', 'ɪ', 'ɔ', 'ʊ'],
@@ -2192,12 +2191,15 @@ def Sardinian(word, dialect='LOGUDORESE'):
     #/β~v/ -> /b/
     word.sub('[βv]', 'b', description='Betacism: /β~v/ merged with /b/')
 
-    #/kʷ, ɡʷ/ -> /b/
-    word.multisub(
-        patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'], 
-        repls=['bb', 'b', 'mb'], 
-        description='Labialized /kʷ, ɡʷ/ -> /b(b)/'
-    )
+    #Logudorese: /kʷ, ɡʷ/ -> /b/
+    if dialect != 'CAMPIDANESE':
+        word.multisub(
+            patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'], 
+            repls=['bb', 'b', 'mb'], 
+            description='Logudorese: Labialized /kʷ, ɡʷ/ -> /b(b)/'
+        )
+    else: #Campidanese: /kʷ, ɡʷ/ -> /kw, ɡw/
+        word.sub(r'([kɡ])ʷ', r'\1w', description='Campidanese: /kʷ, ɡʷ/ -> /kw, ɡw/')
 
     #/kj, ɡj, dʲ/ -> / /ʦ, ʣ, z/
     word.multisub(
@@ -2212,10 +2214,13 @@ def Sardinian(word, dialect='LOGUDORESE'):
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/
     word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
 
-    #Cʎ -> Cr
-    #Cl -> Cj
-    word.sub('(?<=[pfkɡ])ʎ', 'r', description='Cʎ -> Cr')
-    word.sub('(?<=[pfkɡ])l', 'j', description='Cl -> Cj')
+    #Cl -> Cr
+    #Cʎ -> Cj
+    #word.sub('(?<=[pf])l', 'r', description='Cl -> Cr')
+    #word.sub('(?<=[kɡ])[ʎl]', 'j', description='Cʎ -> Cj')
+    word.sub('(?<=[kɡpf])l', 'r', description='Cʎ -> Cj')
+    word.sub('(?<=[kpɡpf])ʎ', 'j', description='Cʎ -> Cj')
+    word.sub('ɡj', 'ɡ')
 
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
@@ -2229,6 +2234,14 @@ def Sardinian(word, dialect='LOGUDORESE'):
             repls=['b', 'd', 'ɡ'],
             description='Intervocalic lenition of voiceless stops /p, t, k/ -> /b, d, ɡ/'
         )
+    #Campidanese only: palatalization of velars before front vowels
+    if dialect == 'CAMPIDANESE':
+        word.multisub(
+            patterns=['sk(?=ˈ?[ie])', 'k(?=ˈ?[ie])', 'ɡ(?=j?ˈ?[ie])'],
+            repls=['ʃʃ', 'ʧ', 'ʒ'],
+            description='Campidanese: palatalization and lenition of velars before front vowels /k, ɡ, sk/ -> /kʲ, ɡʲ, sʲkʲ/ -> /ʧ, ʒ, ʃʃ/'
+        )
+
     word.multisub(
         patterns=[
             '(?<=[aeiou])b(?=[ˈaeiouj])', 
@@ -2240,6 +2253,14 @@ def Sardinian(word, dialect='LOGUDORESE'):
 
     #/iɣi/ -> /iji/ -> /i/
     word.sub(r'([i])ɣ(ˈ?)\1', r'\2\1', description='/iɣi/ -> /iji/ -> /i/')
+
+    #Campidanese: Final unstressed /e, o/ reduce to /i, u/
+    if dialect == 'CAMPIDANESE':
+        word.multisub(
+            patterns=[r'(?<!ˈ)e$', r'(?<!ˈ)o$'], 
+            repls=['i', 'u'], 
+            description='Campidanese: Final unstressed /e, o/ reduce to /i, u/'
+        )
 
     if dialect != 'NUORESE':
         #/iβe, iβa/ -> /ie, ia/
@@ -2283,9 +2304,10 @@ def Sardinian(word, dialect='LOGUDORESE'):
 
 
 #Full paths from Latin to daughter languages
-def Latin2Sardinian(word):
+def Latin2Sardinian(word, dialect='LOGUDORESE'):
     return Sardinian(
-        ProtoRomance(word))
+        ProtoRomance(word), 
+        dialect=dialect)
 
 def Latin2Romanian(word):
     return Romanian(
@@ -2422,7 +2444,8 @@ if __name__ == "__main__":
     trace_correct = parse_bool(args['trace_correct'], default=True)
     warn_unused = parse_bool(args['warn_unused'], default=False)
 
-    lang_functions = {'SARDINIAN':Latin2Sardinian,
+    lang_functions = {'LOGUDORESE':(Latin2Sardinian, {'dialect':'LOGUDORESE'}),
+    'CAMPIDANESE':(Latin2Sardinian, {'dialect':'CAMPIDANESE'}),
     'ROMANIAN':Latin2Romanian,
     'AROMANIAN':Latin2Aromanian,
     'SICILIAN':Latin2Sicilian,
@@ -2447,7 +2470,11 @@ if __name__ == "__main__":
             for lang in args['langs']:
                 s = ''
                 func = lang_functions[lang.upper()]
-                reflex = func(word)
+                if type(func) == tuple:
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                reflex = func(word, **kwargs)
                 l1 = f'{args["ancestor"]} /{word}/' 
                 l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
                 s += '\n\n' + l1 + '\n' + l2
@@ -2464,7 +2491,11 @@ if __name__ == "__main__":
         lang = lang.upper()
         try:
             func = lang_functions[lang]
-            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt')
+            if isinstance(func, tuple):
+                func, kwargs = func
+            else:
+                kwargs = {}
+            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt', **kwargs)
             print('\n')
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')

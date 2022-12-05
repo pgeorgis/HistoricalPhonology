@@ -309,7 +309,7 @@ class LangStage:
         return self.transform(form, **kwargs)
 
 
-def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False, warn_unused=False, log=None):
+def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False, warn_unused=False, log=None, **kwargs):
     for lang in langs:
         correct = []
         incorrect = []
@@ -318,7 +318,7 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False
         for entry in test_data:
             concept, etymonOrth, etymonPhon = entry
             if lang in test_data[entry]:
-                reflex = func(etymonPhon)
+                reflex = func(etymonPhon, **kwargs)
                 hyp = reflex.form
                 refs = test_data[entry][lang]
                 phonRefs = [pair[-1] for pair in refs]

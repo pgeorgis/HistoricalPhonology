@@ -1,4 +1,4 @@
-ROMANIAN: 58.8% [80/136] (average 4.6 changes)
+ROMANIAN: 58.8% [80/136] (average 4.5 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>ROMANIAN: */əzutˈare/ - /aʒutˈa/ <ajuta>
@@ -36,11 +36,9 @@ STAGE 3: ROMANIAN
 afflˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 afflˈaːrɛ > afflˈarɛ	Loss of vowel length distinctions
-afflˈarɛ > affʎˈarɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: EASTERN ROMANCE
-affʎˈarɛ > affʎˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-affʎˈare > əffʎˈare	Unstressed /a/ -> /ə/
-əffʎˈare > əfflˈare	/pʎ, fʎ/ -> /pl, fl/
+afflˈarɛ > afflˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+afflˈare > əfflˈare	Unstressed /a/ -> /ə/
 əfflˈare > əflˈare	Degemination of consonants
 əflˈare		Final form
 
@@ -112,12 +110,13 @@ au̯rˈɪkʊɫa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫa > au̯rˈɪkʊla	Neutralization of /ɫ, lʲ/ -> /l/
 au̯rˈɪkʊla > au̯rˈɪkla	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-STAGE 2: EASTERN ROMANCE
-au̯rˈɪkla > au̯rˈekla	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-au̯rˈekla > au̯rˈekʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 2: CONTINENTAL ROMANCE
+au̯rˈɪkla > au̯rˈɪkʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: EASTERN ROMANCE
+au̯rˈɪkʎa > au̯rˈekʎa	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 au̯rˈekʎa > əu̯rˈekʎə	Unstressed /a/ -> /ə/
 əu̯rˈekʎə > əu̯re̯ˈakʎə	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
-STAGE 3: ROMANIAN
+STAGE 4: ROMANIAN
 əu̯re̯ˈakʎə > əu̯re̯ˈakjə	/ʎ/ -> /j/
 əu̯re̯ˈakjə > əu̯re̯ˈakje	/jə/ -> /je/
 əu̯re̯ˈakje		Final form
@@ -186,11 +185,12 @@ kɫaːmˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɫaːmˈaːrɛ > kɫamˈarɛ	Loss of vowel length distinctions
 kɫamˈarɛ > klamˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
-klamˈarɛ > kʎamˈarɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-STAGE 2: EASTERN ROMANCE
+STAGE 2: CONTINENTAL ROMANCE
+klamˈarɛ > kʎamˈarɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: EASTERN ROMANCE
 kʎamˈarɛ > kʎamˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 kʎamˈare > kʎɨmˈare	/a/ -> /ɨ/ before nasals
-STAGE 3: ROMANIAN
+STAGE 4: ROMANIAN
 kʎɨmˈare > kjɨmˈare	/ʎ/ -> /j/
 kjɨmˈare		Final form
 
@@ -200,9 +200,9 @@ klˈaːwɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 klˈaːwɛ̃ > klˈaːβɛ̃	Pre-vocalic /w/ -> /β/
 klˈaːβɛ̃ > klˈaβɛ̃	Loss of vowel length distinctions
-klˈaβɛ̃ > kʎˈaβɛ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-kʎˈaβɛ̃ > kʎˈaβɛ	Loss of vowel nasalization
+klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
+klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
 kʎˈaβɛ > kʎˈavɛ	/β/ -> /v/
 STAGE 3: EASTERN ROMANCE
 kʎˈavɛ > kʎˈave	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
@@ -426,7 +426,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡlˈakɪã > ɡlˈakjã	Diphthongization: /[iɪe]V/ -> /jV/
 ɡlˈakjã > ɡlˈakja	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
-ɡlˈakja > ɡʎˈakja	/ɡl/ -> /ɡʎ/
+ɡlˈakja > ɡʎˈakja	/kl, ɡl/ -> /kʎ, ɡʎ/
 STAGE 3: EASTERN ROMANCE
 ɡʎˈakja > ɡʎˈakjə	Unstressed /a/ -> /ə/
 STAGE 4: ROMANIAN
@@ -607,13 +607,11 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwia > pɫˈʊβia	Pre-vocalic /w/ -> /β/
 pɫˈʊβia > plˈʊβia	Neutralization of /ɫ, lʲ/ -> /l/
 plˈʊβia > plˈʊβja	Diphthongization: /[iɪe]V/ -> /jV/
-plˈʊβja > pʎˈʊβja	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: CONTINENTAL ROMANCE
-pʎˈʊβja > pʎˈʊvja	/β/ -> /v/
+plˈʊβja > plˈʊvja	/β/ -> /v/
 STAGE 3: EASTERN ROMANCE
-pʎˈʊvja > pʎˈuvja	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-pʎˈuvja > pʎˈuvjə	Unstressed /a/ -> /ə/
-pʎˈuvjə > plˈuvjə	/pʎ, fʎ/ -> /pl, fl/
+plˈʊvja > plˈuvja	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+plˈuvja > plˈuvjə	Unstressed /a/ -> /ə/
 plˈuvjə > plˈuwjə	/v/ -> /w/ after vowels
 STAGE 4: ROMANIAN
 plˈuwjə > plˈuwje	/jə/ -> /je/
@@ -1106,17 +1104,15 @@ fʲˈine > fˈine	Loss of palatalization: /Cʲ/ -> /Cj, C/
 fˈine		Final form
 
 "FLOWER": /fɫˈoːrɛ̃/ <flōrem>
-	>ROMANIAN: /flo̯ˈare/ <floare> (7 changes)
+	>ROMANIAN: /flo̯ˈare/ <floare> (5 changes)
 fɫˈoːrɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fɫˈoːrɛ̃ > fɫˈorɛ̃	Loss of vowel length distinctions
 fɫˈorɛ̃ > flˈorɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
-flˈorɛ̃ > fʎˈorɛ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-fʎˈorɛ̃ > fʎˈorɛ	Loss of vowel nasalization
+flˈorɛ̃ > flˈorɛ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
-fʎˈorɛ > fʎˈore	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-fʎˈore > fʎo̯ˈare	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
-fʎo̯ˈare > flo̯ˈare	/pʎ, fʎ/ -> /pl, fl/
+flˈorɛ > flˈore	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+flˈore > flo̯ˈare	Stressed mid vowels diphthongize /e, o/ -> /e̯a, o̯a/ when followed by a non-high vowel in next syllable
 flo̯ˈare		Final form
 
 "FIRE": /fˈɔkʊ̃/ <focum>
@@ -1400,10 +1396,11 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
 ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
 ˈɔklʊ̃ > ˈɔklʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-ˈɔklʊ > ˈoklu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-ˈoklu > ˈokʎu	/kl, ɡl/ -> /kʎ, ɡʎ/
-STAGE 3: ROMANIAN
+STAGE 2: CONTINENTAL ROMANCE
+ˈɔklʊ > ˈɔkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: EASTERN ROMANCE
+ˈɔkʎʊ > ˈokʎu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+STAGE 4: ROMANIAN
 ˈokʎu > ˈokju	/ʎ/ -> /j/
 ˈokju > ˈokj	Loss of final /u/
 ˈokj > ˈokʲ	Final /j/ palatalizes preceding consonant
@@ -1492,43 +1489,37 @@ pˈəru > pˈər	Loss of final /u/
 pˈər		Final form
 
 "PLAGUE": /plˈaːɡa/ <plāga>
-	>ROMANIAN: /plˈaɡə/ <plagă> (4 changes)
+	>ROMANIAN: /plˈaɡə/ <plagă> (2 changes)
 plˈaːɡa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 plˈaːɡa > plˈaɡa	Loss of vowel length distinctions
-plˈaɡa > pʎˈaɡa	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: EASTERN ROMANCE
-pʎˈaɡa > pʎˈaɡə	Unstressed /a/ -> /ə/
-pʎˈaɡə > plˈaɡə	/pʎ, fʎ/ -> /pl, fl/
+plˈaɡa > plˈaɡə	Unstressed /a/ -> /ə/
 plˈaɡə		Final form
 
 "BEWAIL": /pɫˈaŋɡɛrɛ/ <plangēre>
-	>ROMANIAN: /plˈɨnʤe/ <plânge> (8 changes)
+	>ROMANIAN: /plˈɨnʤe/ <plânge> (6 changes)
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ -> /l/
-plˈaŋɡɛrɛ > pʎˈaŋɡɛrɛ	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
 STAGE 2: EASTERN ROMANCE
-pʎˈaŋɡɛrɛ > pʎˈaŋɡere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-pʎˈaŋɡere > pʎˈaŋʤere	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
-pʎˈaŋʤere > pʎˈanʤere	Nasal place assimilation
-pʎˈanʤere > pʎˈɨnʤere	/a/ -> /ɨ/ before nasals
-pʎˈɨnʤere > pʎˈɨnʤe	/r/ lost between identical vowels
-pʎˈɨnʤe > plˈɨnʤe	/pʎ, fʎ/ -> /pl, fl/
+plˈaŋɡɛrɛ > plˈaŋɡere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+plˈaŋɡere > plˈaŋʤere	Velar palatalization before front vowels: /k, ɡ/ -> /ʧ, ʤ/
+plˈaŋʤere > plˈanʤere	Nasal place assimilation
+plˈanʤere > plˈɨnʤere	/a/ -> /ɨ/ before nasals
+plˈɨnʤere > plˈɨnʤe	/r/ lost between identical vowels
 plˈɨnʤe		Final form
 
 "FULL": /pɫˈeːnʊ̃/ <plēnum>
-	>ROMANIAN: /plˈin/ <plin> (8 changes)
+	>ROMANIAN: /plˈin/ <plin> (6 changes)
 pɫˈeːnʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈeːnʊ̃ > pɫˈenʊ̃	Loss of vowel length distinctions
 pɫˈenʊ̃ > plˈenʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-plˈenʊ̃ > pʎˈenʊ̃	/pl, kl, fl/ -> /pʎ, kʎ, fʎ/
-pʎˈenʊ̃ > pʎˈenʊ	Loss of vowel nasalization
+plˈenʊ̃ > plˈenʊ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
-pʎˈenʊ > pʎˈinʊ	Raising of mid vowels before nasals
-pʎˈinʊ > pʎˈinu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-pʎˈinu > plˈinu	/pʎ, fʎ/ -> /pl, fl/
+plˈenʊ > plˈinʊ	Raising of mid vowels before nasals
+plˈinʊ > plˈinu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 STAGE 3: ROMANIAN
 plˈinu > plˈin	Loss of final /u/
 plˈin		Final form
@@ -1644,7 +1635,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈʊŋɡʊlã > ˈʊŋɡlã	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
 ˈʊŋɡlã > ˈʊŋɡla	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
-ˈʊŋɡla > ˈʊŋɡʎa	/ɡl/ -> /ɡʎ/
+ˈʊŋɡla > ˈʊŋɡʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
 STAGE 3: EASTERN ROMANCE
 ˈʊŋɡʎa > ˈuŋɡʎa	Raising of mid vowels before nasals
 ˈuŋɡʎa > ˈuŋɡʎə	Unstressed /a/ -> /ə/
@@ -1687,11 +1678,11 @@ wˈɛtʊɫʊ̃ > βˈɛtʊɫʊ̃	Pre-vocalic /w/ -> /β/
 βˈɛtlʊ̃ > βˈɛklʊ̃	/tl/ -> /kl/
 βˈɛklʊ̃ > βˈɛklʊ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
-βˈɛklʊ > vˈɛklʊ	/β/ -> /v/
+βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+βˈɛkʎʊ > vˈɛkʎʊ	/β/ -> /v/
 STAGE 3: EASTERN ROMANCE
-vˈɛklʊ > vjˈeklʊ	Diphthongization of stressed /ɛ/ -> /je/
-vjˈeklʊ > vjˈeklu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-vjˈeklu > vjˈekʎu	/kl, ɡl/ -> /kʎ, ɡʎ/
+vˈɛkʎʊ > vjˈekʎʊ	Diphthongization of stressed /ɛ/ -> /je/
+vjˈekʎʊ > vjˈekʎu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 vjˈekʎu > vʲˈekʎu	Labials /p, b, f, v/ -> /pʲ, bʲ, fʲ, vʲ/ word-initially before /i, j/
 STAGE 4: ROMANIAN
 vʲˈekʎu > vˈekʎu	Loss of palatalization: /Cʲ/ -> /Cj, C/

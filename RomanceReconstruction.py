@@ -2051,7 +2051,7 @@ def EasternRomance(word):
     )
 
     #Intervocalic /l/ -> /r/
-    word.sub('(?<=[aeɛiɨou])l(?=ˈ*[aeɛiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
+    word.sub('(?<=[aeɛəiɨou])l(?=ˈ*[aeɛəiɨoɔu])', 'r', description='Intervocalic /l/ -> /r/')
 
     #/pʎ, fʎ/ -> /pl, fl/
     word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ -> /pl, fl/') 
@@ -2059,8 +2059,14 @@ def EasternRomance(word):
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
+    #Intervocalic /b/ -> /β/ -> /∅/
+    word.sub(r'([aeɛəiɨouy])b(ˈ?[aeɛəiɨouy])', r'\1\2', description='Intervocalic /b/ -> /β/ -> /∅/')
+
     #/v/ -> /w/ after vowels
     word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ -> /w/ after vowels')
+
+    #Resolution of hiatus
+    word.sub(r'ə(ˈ)?([aeɛo])', r'\1\2', description='Resolution of hiatus')
 
     return word
 

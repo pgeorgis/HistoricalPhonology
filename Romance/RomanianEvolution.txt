@@ -1,4 +1,4 @@
-ROMANIAN: 57.4% [78/136] (average 4.6 changes)
+ROMANIAN: 58.1% [79/136] (average 4.6 changes)
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>ROMANIAN: */əzutˈare/ - /aʒutˈa/ <ajuta>
@@ -150,20 +150,6 @@ STAGE 1: EASTERN ROMANCE
 au̯tˈʊmna > au̯tˈumna	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 au̯tˈumna > əu̯tˈumnə	Unstressed /a/ -> /ə/
 əu̯tˈumnə		Final form
-
-"HORSE": /kabˈalʲlʲʊ̃/ <caballum>
-	>ROMANIAN: */kəbˈal/ - /kˈal/ <cal>
-kabˈalʲlʲʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kabˈalʲlʲʊ̃ > kabˈallʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-kabˈallʊ̃ > kabˈallʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-kabˈallʊ > kabˈallu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
-kabˈallu > kəbˈallu	Unstressed /a/ -> /ə/
-kəbˈallu > kəbˈalu	Degemination of consonants
-STAGE 3: ROMANIAN
-kəbˈalu > kəbˈal	Loss of final /u/
-kəbˈal		Final form
 
 "HUNT": /kaptiˈaːrɛ/ <captiāre>
 	>ROMANIAN: */kəpʦˈare/ - /kəwtˈa/ <căuta>
@@ -872,6 +858,22 @@ bˈunʊ > bˈunu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
 STAGE 3: ROMANIAN
 bˈunu > bˈun	Loss of final /u/
 bˈun		Final form
+
+"HORSE": /kabˈalʲlʲʊ̃/ <caballum>
+	>ROMANIAN: /kˈal/ <cal> (8 changes)
+kabˈalʲlʲʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kabˈalʲlʲʊ̃ > kabˈallʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+kabˈallʊ̃ > kabˈallʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+kabˈallʊ > kabˈallu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ -> /e, e, o, u/
+kabˈallu > kəbˈallu	Unstressed /a/ -> /ə/
+kəbˈallu > kəbˈalu	Degemination of consonants
+kəbˈalu > kəˈalu	Intervocalic /b/ -> /β/ -> /∅/
+kəˈalu > kˈalu	Resolution of hiatus
+STAGE 3: ROMANIAN
+kˈalu > kˈal	Loss of final /u/
+kˈal		Final form
 
 "SKY": /kˈae̯ɫʊ̃/ <caelum>
 	>ROMANIAN: /ʧˈer/ <cer> (9 changes)

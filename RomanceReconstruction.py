@@ -860,6 +860,9 @@ def Portuguese(word, dialect='PRT'):
         description='Diphthongs raise: /ɛj, ɔj/ -> /ej, oj/'
     )
 
+    #/ɔ/ raises to /o/ before /v/
+    word.sub('ɔv', 'ov', description='/ɔ/ raises to /o/ before /v/')
+
     if dialect == 'PRT':
         word.set_stage('European Portuguese')
 
@@ -2521,7 +2524,7 @@ if __name__ == "__main__":
     'SPANISH':Latin2Spanish,
     'GALICIAN':Latin2Galician,
     'PORTUGUESE':(Latin2Portuguese, {'dialect':'PRT'}),    
-    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'})    
+    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'})  
     }
 
     #Test all available languages by default

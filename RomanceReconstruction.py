@@ -626,7 +626,7 @@ def GalicianPortuguese(word):
     )
 
     #Diphthongization before palatal obstruents (other vowels?)
-    word.sub('ɛ(?=[ʃʒ])', 'ɛj', description='Diphthongization before palatal obstruents')
+    #word.sub('ɛ(?=[ʃʒ])', 'ɛj', description='Diphthongization before palatal obstruents')
 
     #/n, ɲ/ -> /ŋ/ intervocalically and in syllable coda
     word.multisub(
@@ -722,6 +722,14 @@ def Galician(word):
     #Subsequent degemination of /l, n/
     word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
+    #Diphthongization before palatals /ʎ, ɲ, ʃ, ʒ/
+    word.multisub(
+        patterns=[r'e([ʃʒ])(?!$)'],
+        #r'ɛ([ʎɲ])(?!$)'],
+        repls=[r'ej\1'], #, r'ej\1'], 
+        description='Diphthongization before /ʃ, ʒ/'
+    )
+
     #/v/ -> /b/ --> /β/
     word.multisub(
         patterns=['v', '(?<=[aɐɑeɛiɪoɔuʊjwrɾl])b'],
@@ -788,11 +796,11 @@ def Portuguese(word, dialect='PRT'):
     #/s̪, z̪/ merged with /s, z/
     word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
 
-    #Diphthongization before /ʃ/
+    #Raising and diphthongization before /ʃ, ʒ/
     word.multisub(
-        patterns=[r'([ɛe])̃?(?=ʃ)', r'(?<=a)(?=ʃ)'],
-        repls=[r'\1j', 'j'],
-        description='Diphthongization before /ʃ/'
+        patterns=[r'e(?=[ʃʒ])', r'ɛ(?=[ʃʒ])', r'a(?=[ʃʒ])'],
+        repls=['ej', 'e', 'aj'],
+        description='Raising and diphthongization before /ʃ, ʒ/'
     )
     
     #Spirantization: /ʧ/ -> /ʃ/
@@ -881,8 +889,12 @@ def Portuguese(word, dialect='PRT'):
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')
     
-        #Diphthongization before palatals /ʎ, ɲ/
-        word.sub(r'([ɛe])(̃)?(?=[ʎɲ])', r'e\2j', description='Diphthongization before /ʎ, ɲ/')
+        #Diphthongization before palatals /ʎ, ɲ, ʃ, ʒ/
+        word.multisub(
+            patterns=[r'e(̃)?([ʎɲʃʒ])(?!$)', r'ɛ(̃)?([ʎɲ])(?!$)'],
+            repls=[r'e\1j\2', r'e\1j\2'], 
+            description='Diphthongization before /ʎ, ɲ, ʃ, ʒ/'
+        )
 
         #Diphthong shifts
         word.sub(r'e(̃)?j(̃)?', r'ɐ\1j\2', description='Diphthong raising: /ej, ẽj̃/ -> /ɐj, ɐ̃j̃/')

@@ -1,4 +1,4 @@
-GALICIAN: 56.8% [104/183] (average 5.5 changes)
+GALICIAN: 60.1% [110/183] (average 5.4 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>GALICIAN: */ˈɛʊ/ - /ˈew/ <eu>
@@ -22,7 +22,7 @@ mˈɛlɪ > mˈɛɪ	Deletion of intervocalic /l, n/
 mˈɛɪ		Final form
 
 "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
-	>GALICIAN: */ajðˈaɾ/ - /aʃuðˈaɾ/ <axudar>
+	>GALICIAN: */ejðˈaɾ/ - /aʃuðˈaɾ/ <axudar>
 adiuːtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 adiuːtˈaːrɛ > adiutˈarɛ	Loss of vowel length distinctions
@@ -35,14 +35,15 @@ ajutˈarɛ > ajudˈarɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð
 ajudˈarɛ > ajdˈarɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 4: IBERO-ROMANCE
 ajdˈarɛ > ajðˈarɛ	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+ajðˈarɛ > ejðˈarɛ	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
 STAGE 5: GALICIAN-PORTUGUESE
-ajðˈarɛ > ajðˈare	Unstressed /ɛ, ɔ/ -> /e, o/
-ajðˈare > ajðˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-ajðˈaɾe > ajðˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
-ajðˈaɾ		Final form
+ejðˈarɛ > ejðˈare	Unstressed /ɛ, ɔ/ -> /e, o/
+ejðˈare > ejðˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+ejðˈaɾe > ejðˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+ejðˈaɾ		Final form
 
 "HELP-1SG": /adiˈuːtoː/ <adiūtō>
-	>GALICIAN: */ajˈuðʊ/ - /aʃˈuðʊ/ <axudo>
+	>GALICIAN: */ejˈuðʊ/ - /aʃˈuðʊ/ <axudo>
 adiˈuːtoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 adiˈuːtoː > adiˈuto	Loss of vowel length distinctions
@@ -54,9 +55,10 @@ STAGE 3: WESTERN ROMANCE
 ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 4: IBERO-ROMANCE
 ajˈudo > ajˈuðo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+ajˈuðo > ejˈuðo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
 STAGE 5: MODERN GALICIAN
-ajˈuðo > ajˈuðʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-ajˈuðʊ		Final form
+ejˈuðo > ejˈuðʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ejˈuðʊ		Final form
 
 "BLOW-FIND": /afflˈaːrɛ/ <afflāre>
 	>GALICIAN: */aʧˈaɾ/ - /ɐʧˈaɾ/ <achar>
@@ -417,22 +419,6 @@ kˈulo > kˈulʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ,
 kˈulʊ > kˈuʊ	Deletion of intervocalic /l, n/
 kˈuʊ		Final form
 
-"CORNER": /kˈʊneʊ̃/ <cuneum>
-	>GALICIAN: */kˈoɲʊ/ - /kˈuɲʊ/ <cuño>
-kˈʊneʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈʊneʊ̃ > kˈʊnjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
-kˈʊnjʊ̃ > kˈʊɲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-kˈʊɲʊ̃ > kˈʊɲʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-kˈʊɲʊ > kˈoɲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALICIAN-PORTUGUESE
-kˈoɲo > kˈõɲo	Nasalization of vowels before /ŋ, m/
-STAGE 4: MODERN GALICIAN
-kˈõɲo > kˈõɲʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-kˈõɲʊ > kˈoɲʊ	Nasal vowels denasalize
-kˈoɲʊ		Final form
-
 "GOD": /dˈeʊs/ <deus>
 	>GALICIAN: */dˈeos/ - /dˈews/ <deus>
 dˈeʊs		Etymon
@@ -516,17 +502,6 @@ fˈɔɡo > fˈɔɣo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/
 STAGE 4: MODERN GALICIAN
 fˈɔɣo > fˈɔɣʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 fˈɔɣʊ		Final form
-
-"LEAF": /fˈɔlʲia/ <folia>
-	>GALICIAN: */fˈɔʎɐ/ - /fˈoʎɐ/ <folla>
-fˈɔlʲia		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔlʲia > fˈɔlia	Neutralization of /ɫ, lʲ/ -> /l/
-fˈɔlia > fˈɔlja	Diphthongization: /[iɪe]V/ -> /jV/
-fˈɔlja > fˈɔʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
-STAGE 2: MODERN GALICIAN
-fˈɔʎa > fˈɔʎɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-fˈɔʎɐ		Final form
 
 "COLD": /frˈiːɡɪdʊ̃/ <frīgidum>
 	>GALICIAN: */fɾˈijʊ/ - /fɾˈiʊ/ <frío>
@@ -748,21 +723,6 @@ STAGE 6: MODERN GALICIAN
 ʒˈuβnɪ > ʃˈuβnɪ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
 ʃˈuβnɪ		Final form
 
-"MILK": / ɫˈaktɛ̃/ <lactem>
-	>GALICIAN: */lˈajtɪ/ - /lˈejtɪ/ <leite>
- ɫˈaktɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
- ɫˈaktɛ̃ > ɫˈaktɛ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
-ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
-STAGE 2: WESTERN ROMANCE
-lˈaktɛ̃ > lˈaktɛ	Loss of vowel nasalization
-STAGE 3: GALICIAN-PORTUGUESE
-lˈaktɛ > lˈajtɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: MODERN GALICIAN
-lˈajtɛ > lˈajte	Unstressed /ɛ, ɔ/ -> /e, o/
-lˈajte > lˈajtɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-lˈajtɪ		Final form
-
 "WOOL": /ɫˈaːna/ <lāna>
 	>GALICIAN: */lˈɑŋɐ/ - /lˈa/ <la>
 ɫˈaːna		Etymon
@@ -850,18 +810,20 @@ mˈille > mˈillɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, �
 mˈillɪ > mˈilɪ	Degemination of /l, n/
 mˈilɪ		Final form
 
-"NIGHT": /nˈɔktɛ̃/ <noctem>
-	>GALICIAN: */nˈɔjtɪ/ - /nˈojtɪ/ <noite>
-nˈɔktɛ̃		Etymon
+"MANY": /mˈʊɫtʊ̃/ <multum>
+	>GALICIAN: */mˈujtʊ/ - /mˈojtʊ/ <moito>
+mˈʊɫtʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈɔktɛ̃ > nˈɔktɛ	Loss of vowel nasalization
+mˈʊɫtʊ̃ > mˈʊltʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+mˈʊltʊ̃ > mˈʊltʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-nˈɔktɛ > nˈɔjtɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: GALICIAN-PORTUGUESE
-nˈɔjtɛ > nˈɔjte	Unstressed /ɛ, ɔ/ -> /e, o/
+mˈʊltʊ > mˈolto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: IBERO-ROMANCE
+mˈolto > mˈojto	/l/ -> /j~w/ in clusters
+mˈojto > mˈujto	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
 STAGE 4: MODERN GALICIAN
-nˈɔjte > nˈɔjtɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-nˈɔjtɪ		Final form
+mˈujto > mˈujtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+mˈujtʊ		Final form
 
 "OUR": /nˈɔstrʊ̃/ <nostrum>
 	>GALICIAN: */nˈɔstɾʊ/ - /nˈɔsʊ/ <noso>
@@ -876,36 +838,8 @@ STAGE 4: MODERN GALICIAN
 nˈɔstɾo > nˈɔstɾʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 nˈɔstɾʊ		Final form
 
-"EIGHT": /ˈɔktoː/ <octō>
-	>GALICIAN: */ˈɔjtʊ/ - /ˈojtʊ/ <oito>
-ˈɔktoː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔktoː > ˈɔkto	Loss of vowel length distinctions
-STAGE 2: WESTERN ROMANCE
-ˈɔkto > ˈɔjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: MODERN GALICIAN
-ˈɔjto > ˈɔjtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-ˈɔjtʊ		Final form
-
-"EYE": /ˈɔkʊɫʊ̃/ <oculum>
-	>GALICIAN: */ˈɔʎʊ/ - /ˈoʎʊ/ <ollo>
-ˈɔkʊɫʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
-ˈɔklʊ̃ > ˈɔklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-ˈɔklʊ > ˈɔkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
-STAGE 3: WESTERN ROMANCE
-ˈɔkʎʊ > ˈɔkʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ˈɔkʎo > ˈɔjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-ˈɔjʎo > ˈɔʎo	Palatalization: /jl, jn/ -> /ʎ, ɲ/
-STAGE 4: MODERN GALICIAN
-ˈɔʎo > ˈɔʎʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-ˈɔʎʊ		Final form
-
 "WORKER": /ɔpɛrˈaːriʊ̃/ <operārium>
-	>GALICIAN: */oβɾˈajɾʊ/ - /ɔβɾˈejɾʊ/ <obreiro>
+	>GALICIAN: */oβɾˈejɾʊ/ - /ɔβɾˈejɾʊ/ <obreiro>
 ɔpɛrˈaːriʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔpɛrˈaːriʊ̃ > ɔpɛrˈariʊ̃	Loss of vowel length distinctions
@@ -919,12 +853,13 @@ STAGE 2: WESTERN ROMANCE
 STAGE 3: IBERO-ROMANCE
 ɔbrˈarʲo > ɔβrˈarʲo	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
 ɔβrˈarʲo > ɔβrˈajro	/rʲ/ -> /jr/
+ɔβrˈajro > ɔβrˈejro	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
 STAGE 4: GALICIAN-PORTUGUESE
-ɔβrˈajro > oβrˈajro	Unstressed /ɛ, ɔ/ -> /e, o/
-oβrˈajro > oβɾˈajɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+ɔβrˈejro > oβrˈejro	Unstressed /ɛ, ɔ/ -> /e, o/
+oβrˈejro > oβɾˈejɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 5: MODERN GALICIAN
-oβɾˈajɾo > oβɾˈajɾʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-oβɾˈajɾʊ		Final form
+oβɾˈejɾo > oβɾˈejɾʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+oβɾˈejɾʊ		Final form
 
 "FATHER": /pˈatrɛ̃/ <patrem>
 	>GALICIAN: */pˈaðɾɪ/ - /pˈaj/ <pai>
@@ -1045,7 +980,7 @@ STAGE 6: MODERN GALICIAN
 ʧˈeŋ		Final form
 
 "RAIN": /pɫˈʊwia/ <pluvia>
-	>GALICIAN: */ʧˈoβjɐ/ - /ʧˈojβɐ/ <choiva>
+	>GALICIAN: */ʧˈuβjɐ/ - /ʧˈojβɐ/ <choiva>
 pɫˈʊwia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwia > pɫˈʊβia	Pre-vocalic /w/ -> /β/
@@ -1059,12 +994,13 @@ STAGE 4: WESTERN ROMANCE
 pʎˈʊvja > pʎˈovja	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 5: IBERO-ROMANCE
 pʎˈovja > ʎˈovja	/kʎ, pʎ/ -> /ʎ/
+ʎˈovja > ʎˈuvja	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
 STAGE 6: GALICIAN-PORTUGUESE
-ʎˈovja > ʧˈovja	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
+ʎˈuvja > ʧˈuvja	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 STAGE 7: MODERN GALICIAN
-ʧˈovja > ʧˈovjɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-ʧˈovjɐ > ʧˈoβjɐ	Betacism: merger of /v/ with /b~β/
-ʧˈoβjɐ		Final form
+ʧˈuvja > ʧˈuvjɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ʧˈuvjɐ > ʧˈuβjɐ	Betacism: merger of /v/ with /b~β/
+ʧˈuβjɐ		Final form
 
 "PAIN": /pˈoe̯nã/ <poenam>
 	>GALICIAN: */pˈeŋɐ/ - /pˈenɐ/ <pena>
@@ -1102,21 +1038,6 @@ pɾˈɛz̪o > pɾˈɛz̪ʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -
 pɾˈɛz̪ʊ > pɾˈɛs̪ʊ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
 pɾˈɛs̪ʊ > pɾˈɛθʊ	/s̪/ -> /θ/
 pɾˈɛθʊ		Final form
-
-"FIST": /pˈʊŋnʊ̃/ <pugnum>
-	>GALICIAN: */pˈoɲʊ/ - /pˈuɲʊ/ <puño>
-pˈʊŋnʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊŋnʊ̃ > pˈʊŋnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈʊŋnʊ > pˈoŋno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-pˈoŋno > pˈoɲo	Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
-STAGE 3: GALICIAN-PORTUGUESE
-pˈoɲo > pˈõɲo	Nasalization of vowels before /ŋ, m/
-STAGE 4: MODERN GALICIAN
-pˈõɲo > pˈõɲʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-pˈõɲʊ > pˈoɲʊ	Nasal vowels denasalize
-pˈoɲʊ		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>GALICIAN: */kwˈatɾʊ/ - /kˈɑtɾʊ/ <catro>
@@ -1166,18 +1087,20 @@ reˈĩŋɐ > reˈiŋɐ	Nasal vowels denasalize
 reˈiŋɐ		Final form
 
 "ROCK": /sˈaksʊ̃/ <saksum>
-	>GALICIAN: */sˈɛʃʊ/ - /sˈejʃʊ/ <seixo>
+	>GALICIAN: */sˈeʃʊ/ - /sˈejʃʊ/ <seixo>
 sˈaksʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaksʊ̃ > sˈaksʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 sˈaksʊ > sˈakso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 sˈakso > sˈajso	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: GALICIAN-PORTUGUESE
-sˈajso > sˈɛʃo	/js/ -> /ʃ/ and raises preceding vowel
-STAGE 4: MODERN GALICIAN
-sˈɛʃo > sˈɛʃʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-sˈɛʃʊ		Final form
+STAGE 3: IBERO-ROMANCE
+sˈajso > sˈejso	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 4: GALICIAN-PORTUGUESE
+sˈejso > sˈeʃo	/js/ -> /ʃ/ and raises preceding vowel
+STAGE 5: MODERN GALICIAN
+sˈeʃo > sˈeʃʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+sˈeʃʊ		Final form
 
 "HEALTH": /saɫˈuːtɛ̃/ <salūtem>
 	>GALICIAN: */salˈuðɪ/ - /saˈuðɪ/ <saúde>
@@ -1694,15 +1617,35 @@ kˈɔsta > kˈɔstɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ,
 kˈɔstɐ		Final form
 
 "THIGH": /kˈɔksa/ <coxa>
-	>GALICIAN: /kˈoʃɐ/ <coxa> (3 changes)
+	>GALICIAN: /kˈoʃɐ/ <coxa> (4 changes)
 kˈɔksa		Etymon
 STAGE 1: WESTERN ROMANCE
 kˈɔksa > kˈɔjsa	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 2: GALICIAN-PORTUGUESE
-kˈɔjsa > kˈoʃa	/js/ -> /ʃ/ and raises preceding vowel
-STAGE 3: MODERN GALICIAN
+STAGE 2: IBERO-ROMANCE
+kˈɔjsa > kˈojsa	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 3: GALICIAN-PORTUGUESE
+kˈojsa > kˈoʃa	/js/ -> /ʃ/ and raises preceding vowel
+STAGE 4: MODERN GALICIAN
 kˈoʃa > kˈoʃɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 kˈoʃɐ		Final form
+
+"CORNER": /kˈʊneʊ̃/ <cuneum>
+	>GALICIAN: /kˈuɲʊ/ <cuño> (8 changes)
+kˈʊneʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈʊneʊ̃ > kˈʊnjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+kˈʊnjʊ̃ > kˈʊɲʊ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+kˈʊɲʊ̃ > kˈʊɲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈʊɲʊ > kˈoɲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: IBERO-ROMANCE
+kˈoɲo > kˈuɲo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 4: GALICIAN-PORTUGUESE
+kˈuɲo > kˈũɲo	Nasalization of vowels before /ŋ, m/
+STAGE 5: MODERN GALICIAN
+kˈũɲo > kˈũɲʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+kˈũɲʊ > kˈuɲʊ	Nasal vowels denasalize
+kˈuɲʊ		Final form
 
 "SUMMIT": /kˈyːma/ <cȳma>
 	>GALICIAN: /θˈimɐ/ <cima> (10 changes)
@@ -1987,6 +1930,19 @@ fʎˈore > ʧˈore	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 ʧˈoɾe > ʧˈoɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
 ʧˈoɾ		Final form
 
+"LEAF": /fˈɔlʲia/ <folia>
+	>GALICIAN: /fˈoʎɐ/ <folla> (5 changes)
+fˈɔlʲia		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔlʲia > fˈɔlia	Neutralization of /ɫ, lʲ/ -> /l/
+fˈɔlia > fˈɔlja	Diphthongization: /[iɪe]V/ -> /jV/
+fˈɔlja > fˈɔʎa	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: IBERO-ROMANCE
+fˈɔʎa > fˈoʎa	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 3: MODERN GALICIAN
+fˈoʎa > fˈoʎɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+fˈoʎɐ		Final form
+
 "STRONG": /fˈɔrtɛ̃/ <fortem>
 	>GALICIAN: /fˈɔɾtɪ/ <forte> (4 changes)
 fˈɔrtɛ̃		Etymon
@@ -2120,6 +2076,23 @@ STAGE 5: MODERN GALICIAN
 lˈaɣɾĩma > lˈaɣɾĩmɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 lˈaɣɾĩmɐ > lˈaɣɾimɐ	Nasal vowels denasalize
 lˈaɣɾimɐ		Final form
+
+"MILK": / ɫˈaktɛ̃/ <lactem>
+	>GALICIAN: /lˈejtɪ/ <leite> (6 changes)
+ ɫˈaktɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ ɫˈaktɛ̃ > ɫˈaktɛ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+lˈaktɛ̃ > lˈaktɛ	Loss of vowel nasalization
+STAGE 3: IBERO-ROMANCE
+lˈaktɛ > lˈajtɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALICIAN-PORTUGUESE
+lˈajtɛ > lˈejtɛ	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 5: MODERN GALICIAN
+lˈejtɛ > lˈejte	Unstressed /ɛ, ɔ/ -> /e, o/
+lˈejte > lˈejtɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+lˈejtɪ		Final form
 
 "LAKE": /lˈakʊ̃/ <lacum>
 	>GALICIAN: /lˈaɣʊ/ <lago> (5 changes)
@@ -2299,20 +2272,6 @@ STAGE 3: MODERN GALICIAN
 mˈɔɾte > mˈɔɾtɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 mˈɔɾtɪ		Final form
 
-"MANY": /mˈʊɫtʊ̃/ <multum>
-	>GALICIAN: /mˈojtʊ/ <moito> (5 changes)
-mˈʊɫtʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈʊɫtʊ̃ > mˈʊltʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
-mˈʊltʊ̃ > mˈʊltʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-mˈʊltʊ > mˈolto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-mˈolto > mˈojto	/l/ -> /j~w/ in clusters
-STAGE 4: MODERN GALICIAN
-mˈojto > mˈojtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-mˈojtʊ		Final form
-
 "BLACK": /nˈɪɡrʊ̃/ <nigrum>
 	>GALICIAN: /nˈeɣɾʊ/ <negro> (6 changes)
 nˈɪɡrʊ̃		Etymon
@@ -2342,6 +2301,21 @@ STAGE 4: MODERN GALICIAN
 nˈɛve > nˈɛvɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 nˈɛvɪ > nˈɛβɪ	Betacism: merger of /v/ with /b~β/
 nˈɛβɪ		Final form
+
+"NIGHT": /nˈɔktɛ̃/ <noctem>
+	>GALICIAN: /nˈojtɪ/ <noite> (5 changes)
+nˈɔktɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈɔktɛ̃ > nˈɔktɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈɔktɛ > nˈɔjtɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: IBERO-ROMANCE
+nˈɔjtɛ > nˈojtɛ	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 4: GALICIAN-PORTUGUESE
+nˈojtɛ > nˈojte	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 5: MODERN GALICIAN
+nˈojte > nˈojtɪ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+nˈojtɪ		Final form
 
 "NEW": /nˈɔwʊ̃/ <novum>
 	>GALICIAN: /nˈɔβʊ/ <novo> (7 changes)
@@ -2373,6 +2347,38 @@ eskˈuro > eskˈuɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 4: MODERN GALICIAN
 eskˈuɾo > eskˈuɾʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 eskˈuɾʊ		Final form
+
+"EIGHT": /ˈɔktoː/ <octō>
+	>GALICIAN: /ˈojtʊ/ <oito> (4 changes)
+ˈɔktoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɔktoː > ˈɔkto	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+ˈɔkto > ˈɔjto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: IBERO-ROMANCE
+ˈɔjto > ˈojto	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 4: MODERN GALICIAN
+ˈojto > ˈojtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ˈojtʊ		Final form
+
+"EYE": /ˈɔkʊɫʊ̃/ <oculum>
+	>GALICIAN: /ˈoʎʊ/ <ollo> (9 changes)
+ˈɔkʊɫʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɔkʊɫʊ̃ > ˈɔkʊlʊ̃	Neutralization of /ɫ, lʲ/ -> /l/
+ˈɔkʊlʊ̃ > ˈɔklʊ̃	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
+ˈɔklʊ̃ > ˈɔklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+ˈɔklʊ > ˈɔkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: WESTERN ROMANCE
+ˈɔkʎʊ > ˈɔkʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈɔkʎo > ˈɔjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+ˈɔjʎo > ˈɔʎo	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 4: IBERO-ROMANCE
+ˈɔʎo > ˈoʎo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 5: MODERN GALICIAN
+ˈoʎo > ˈoʎʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ˈoʎʊ		Final form
 
 "WORK": /ˈɔpɛra/ <opera>
 	>GALICIAN: /ˈɔβɾɐ/ <obra> (5 changes)
@@ -2616,6 +2622,23 @@ STAGE 5: MODERN GALICIAN
 pɾovˈejto > pɾovˈejtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 pɾovˈejtʊ > pɾoβˈejtʊ	Betacism: merger of /v/ with /b~β/
 pɾoβˈejtʊ		Final form
+
+"FIST": /pˈʊŋnʊ̃/ <pugnum>
+	>GALICIAN: /pˈuɲʊ/ <puño> (7 changes)
+pˈʊŋnʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊŋnʊ̃ > pˈʊŋnʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈʊŋnʊ > pˈoŋno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈoŋno > pˈoɲo	Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
+STAGE 3: IBERO-ROMANCE
+pˈoɲo > pˈuɲo	Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+STAGE 4: GALICIAN-PORTUGUESE
+pˈuɲo > pˈũɲo	Nasalization of vowels before /ŋ, m/
+STAGE 5: MODERN GALICIAN
+pˈũɲo > pˈũɲʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+pˈũɲʊ > pˈuɲʊ	Nasal vowels denasalize
+pˈuɲʊ		Final form
 
 "WELL": /pˈʊteʊ̃/ <puteum>
 	>GALICIAN: /pˈoθʊ/ <pozo> (11 changes)

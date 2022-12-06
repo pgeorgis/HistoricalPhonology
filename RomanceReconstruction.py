@@ -436,6 +436,19 @@ def IberianRomance(word):
     #/r, l/ are reversed in adjacent syllables
     word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔu]?)l', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
 
+    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    word.multisub(
+        patterns=[
+            #'e(?=[jʎɲ])', 
+            '[aε](?=[j])', #ʎɲ 
+            'o(?=([mpbβv]j)|[jʎɲ])', 
+            'ɔ(?=([mpbβv]j)|[jʎɲ])'],
+        repls=[
+            #'i', 
+            'e', 'u', 'o'],
+        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
+    )
+
     return word
 
 
@@ -470,19 +483,6 @@ def Spanish(word):
         patterns=['(?<![rl])ʲ', 'rʲ'],
         repls=['j', 'jr'],
         description='/Cʲ/ -> /Cj/ except /r/'
-    )
-
-    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-    word.multisub(
-        patterns=[
-            #'e(?=[jʎɲ])', 
-            '[aε](?=[j])', #ʎɲ 
-            'o(?=([mpbβ]j)|[jʎɲ])', 
-            'ɔ(?=([mpbβ]j)|[jʎɲ])'],
-        repls=[
-            #'i', 
-            'e', 'u', 'o'],
-        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
     )
 
     #Post-vocalic /ʎ/ fricativizes to /ɮ/

@@ -55,11 +55,12 @@ class Word:
         if new_form != form:
             self.subs[len(self.forms)] = matches, repl
 
-        #Cancel the substitution if it matches one of the exceptions
+        #Cancel the substitution if it matches one of the exceptions, if the exception was not previously present
         if exception:
             for exc in exception:
-                if re.search(exc, new_form):
-                    return 
+                if not re.search(exc, form):
+                    if re.search(exc, new_form):
+                        return 
 
         #Auto-generate a description if none is provided based on what matched
         if description == '':

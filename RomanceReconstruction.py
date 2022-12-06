@@ -765,7 +765,7 @@ def Portuguese(word, dialect='PRT'):
             r"ã[ou]", #/ão, ãu/ -> nasal diphthong /ãw̃/
             r"ã[ei]", #/ãe, ãi/ -> nasal diphthong /ãj̃/
             r"õ[ei]", #/õe, õi/ -> nasal diphthong /õj̃/
-            r'ẽo', #nasalization lost: /ẽo/ -> /ejo/
+            r'ẽ([oa])', #nasalization lost: /ẽo, ẽa/ -> /ejo, eja/
             r"([aeou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
             r"ĩ(?=[aeou])" #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
         ],
@@ -775,7 +775,7 @@ def Portuguese(word, dialect='PRT'):
             r"ãw̃",
             r"ãj̃",
             r"õj̃",
-            r'ejo',
+            r'ej\1',
             r"\1\2a",
             r'ĩj̃'
         ],
@@ -828,8 +828,8 @@ def Portuguese(word, dialect='PRT'):
 
     #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
     word.multisub(
-        patterns=[r'(?<!ˈ)[ɨie](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])'],
-        repls=[r'\1u', r'\1\2', r'\1\2'],
+        patterns=[r'(?<!ˈ)[ɨie](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])',],
+        repls=[r'\1u', r'\1\2', r'\1\2', r'\1j\2'],
         description='Resolution of hiatus'
     )
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')

@@ -620,7 +620,7 @@ def GalicianPortuguese(word):
 
     #/sʲ, zʲ/ -> /ʃ, ʒ/
     word.multisub(
-        patterns=['sʲ', 'zʲ'],
+        patterns=['sʲ(s̪)?', 'zʲ'],
         repls=['ʃ', 'ʒ'],
         description='/sʲ, zʲ/ -> /ʃ, ʒ/'
     )

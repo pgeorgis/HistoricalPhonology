@@ -185,7 +185,7 @@ def WesternRomance(word):
         repls=[r'\1\3', r'\1\3', r'\1\2\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]']
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]']
     )
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
@@ -650,6 +650,12 @@ def GalicianPortuguese(word):
         repls=['ã', 'ẽ', 'ĩ', 'õ', 'ũ'],
         description='Nasalization of vowels before /ŋ, m/'
     )
+
+    #/að/ -> /aj/ in syllable coda
+    #word.sub_syl('að$', 'aj', syl_type='CLOSED', description='/að/ -> /aj/ in syllable coda')
+
+    #Nasalization of diphthongs in closed syllables preceded by word-initial /m/
+    word.sub_syl(r'^m(ˈ?[aɐeɛioɔu])j', r'm\1̃j̃', syl_type='CLOSED', g_open=False, description='Nasalization of diphthongs in closed syllables preceded by word-initial /m/')
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(

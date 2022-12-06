@@ -788,11 +788,11 @@ def Portuguese(word, dialect='PRT'):
     #/s̪, z̪/ merged with /s, z/
     word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
 
-    #Diphthongization before palatals /ʃ, ʎ, ɲ/
+    #Diphthongization before /ʃ/
     word.multisub(
-        patterns=[r'([ɛe])̃?(?=[ʎɲʃ])', '(?<=a)(?=ʃ)'],
+        patterns=[r'([ɛe])̃?(?=ʃ)', r'(?<=a)(?=ʃ)'],
         repls=[r'\1j', 'j'],
-        description='Diphthongization before palatals /ʃ, ʎ, ɲ/'
+        description='Diphthongization before /ʃ/'
     )
     
     #Spirantization: /ʧ/ -> /ʃ/
@@ -807,11 +807,11 @@ def Portuguese(word, dialect='PRT'):
     #Subsequent degemination of /l, n/
     word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
-    #Unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɛ ɨ ɔ u/ and -> /ɐ ɨ u/ in final syllables
+    #Final unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɨ u/
     word.multisub(
-        patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o(?!w)', '(?<!ˈ)ɛ$', '(?<!ˈ)ɔ$'],
-        repls=['ɐ', 'ɨ', 'u', 'ɨ', 'u'],
-        description='Unstressed vowel reduction'
+        patterns=['(?<!ˈ)a$', '(?<!ˈ)[ɛe]$', '(?<!ˈ)[ɔou]$'],
+        repls=['ɐ', 'ɨ', 'u'],
+        description='Final unstressed vowel reduction'
     )
 
     #Unstressed /ow/ -> /ɔ/
@@ -826,16 +826,16 @@ def Portuguese(word, dialect='PRT'):
     #Resolution of identical vowels in hiatus
     word.sub(r'([aeɛioɔu]̃?)(ˈ)?\1', r'\2\1', description='Resolution of identical vowels in hiatus')
 
-    #Diphthongization after vowel reduction
-    word.sub('(?<=[aeɛioɔ])u', 'w', description='Diphthongization: /Vu/ -> /Vw/')
-
     #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
     word.multisub(
-        patterns=[r'[ɨi](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])'],
+        patterns=[r'(?<!ˈ)[ɨie](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])'],
         repls=[r'\1u', r'\1\2', r'\1\2'],
         description='Resolution of hiatus'
     )
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')
+
+    #Diphthongization: /Vu, Vo/ -> /Vw/
+    word.sub('(?<=[aeɛioɔ])[uo]', 'w', description='Diphthongization: /Vu, Vo/ -> /Vw/')
 
     #/uj/ -> /u/
     word.sub('uj', 'u', description='/uj/ -> /u/')
@@ -852,9 +852,24 @@ def Portuguese(word, dialect='PRT'):
 
     #/l/ darkens to /ɫ/ in syllable coda
     word.sub_syl('l$', 'ɫ', syl_type='CLOSED', description='/l/ darkens to /ɫ/ in syllable coda') 
+ 
+    #Diphthongs raise: /ɛj, ɔj/ -> /ej, oj/
+    word.multisub(
+        patterns=['ɔj', 'ɛj'],
+        repls=['oj', 'ej'],
+        description='Diphthongs raise: /ɛj, ɔj/ -> /ej, oj/'
+    )
 
-    #Portugal (but not Brazil): 
     if dialect == 'PRT':
+        word.set_stage('European Portuguese')
+
+        #Unstressed vowel reduction: /a e i o/ -> /ɐ ɨ u/
+        word.multisub(
+            patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o(?!w)'],
+            repls=['ɐ', 'ɨ', 'u'],
+            description='Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/'
+        )
+
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
         word.sub(r'̃(?=([mnɲŋ]|j̃)ˈ?[aɐeɛiɨoɔu])', r'', description='Nasal vowels in open syllables denasalize')
         #/j̃/ undergoes fortition to /ɲ/ after /i/
@@ -863,16 +878,55 @@ def Portuguese(word, dialect='PRT'):
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')
     
-    else: #Brazil
-        #Dark /ɫ/ is vocalized to /w/ in Brazil
-        word.sub('ɫ', 'w', description='Dark /ɫ/ is vocalized to /w/ in Brazil')
+        #Diphthongization before palatals /ʎ, ɲ/
+        word.sub(r'([ɛe])(̃)?(?=[ʎɲ])', r'e\2j', description='Diphthongization before /ʎ, ɲ/')
 
-    #Diphthong shifts
-    word.multisub(
-        patterns=[r'[ɛe](̃)?j(̃)?', 'ɔj'],
-        repls=[r'ɐ\1j\2', 'oj'],
-        description='Diphthong shifts'
-    )
+        #Diphthong shifts
+        word.sub(r'e(̃)?j(̃)?', r'ɐ\1j\2', description='Diphthong raising: /ej, ẽj̃/ -> /ɐj, ɐ̃j̃/')
+    
+    else: #Brazil
+        word.set_stage('Brazilian Portuguese')
+
+        #/ɨ/ -> /i/
+        word.sub('ɨ' ,'i')
+    
+        #Unstressed vowel reduction /a ɛ ɔ/ -> /ɐ e o/
+        word.multisub(
+            patterns=[r'(ˈ.+)a', '(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+            repls=[r'\1ɐ', 'e', 'o'],
+            description='Unstressed vowel reduction: /a, ɛ, ɔ/ -> /ɐ, e, o/'
+        )
+
+        #Dark /ɫ/ is vocalized to /w/ in Brazil
+        word.sub('ɫ', 'w', description='Dark /ɫ/ is vocalized to /w/')
+
+        #/ɲ/ -> /j̃/
+        word.sub('ɲ', 'j̃')
+
+        #Lenition of voiced stops is reversed
+        word.multisub(
+            patterns=['β', 'ð', 'ɣ'],
+            repls=['b', 'd', 'ɡ'],
+            description='Lenition of voiced stops is reversed'
+        )
+
+        #Brazilian palatalization: /t, d/ -> /ʧ, ʤ/ before /i/
+        word.multisub(
+            patterns=['t(?=ˈ?i)', 'd(?=ˈ?i)'],
+            repls=['ʧ', 'ʤ'],
+            description='Palatalization: /t, d/ -> /ʧ, ʤ/ before /i/'
+        )
+
+        #/ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
+        word.sub_syl('ɾ$', 'h', syl_type='CLOSED', description='Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/')
+        word.multisub(
+            patterns=['ʁ', 'h(?=[bvdzʒɡlʎmnɲŋ])'],
+            repls=['h', 'ɦ'],
+            description='Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/'
+        )
+
+        #Insertion of /j/ before word-final sibilants /s, z, ʃ, ʒ/
+        word.sub('(?<!j)(?=[szʃʒ]$)', 'j', description='Insertion of /j/ before word-final sibilants')
 
     return word
 
@@ -2417,14 +2471,15 @@ def Latin2Galician(word):
                         ContinentalRomance(
                             ProtoRomance(word)))))))
 
-def Latin2Portuguese(word):
+def Latin2Portuguese(word, dialect='PRT'):
     return Portuguese(
         GalicianPortuguese(
             IberianRomance(
                 WesternRomance(
                     ItaloWesternRomance(
                         ContinentalRomance(
-                            ProtoRomance(word)))))))
+                            ProtoRomance(word)))))),
+                            dialect=dialect)
 
 def parse_bool(val, default=True):
     if val != default:
@@ -2465,7 +2520,8 @@ if __name__ == "__main__":
     'CATALAN':Latin2Catalan,
     'SPANISH':Latin2Spanish,
     'GALICIAN':Latin2Galician,
-    'PORTUGUESE':Latin2Portuguese,    
+    'PORTUGUESE':(Latin2Portuguese, {'dialect':'PRT'}),    
+    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'})    
     }
 
     #Test all available languages by default
@@ -2502,7 +2558,8 @@ if __name__ == "__main__":
                 func, kwargs = func
             else:
                 kwargs = {}
-            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang[0]+lang[1:].lower()}Evolution.txt', **kwargs)
+            lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
             print('\n')
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')

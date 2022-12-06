@@ -925,8 +925,8 @@ def Portuguese(word, dialect='PRT'):
             description='Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/'
         )
 
-        #Insertion of /j/ before word-final sibilants /s, z, ʃ, ʒ/
-        word.sub('(?<!j)(?=[szʃʒ]$)', 'j', description='Insertion of /j/ before word-final sibilants')
+        #Insertion of /j/ before word-final sibilants /s, z, ʃ, ʒ/ (unless preceded by a palatal)
+        word.sub('(?<!j)(?=[szʃʒ]$)', 'j', exception=['[ʎɲj]ˈ?[aɐeɛioɔu]̃?j[szʃʒ]$'], description='Insertion of /j/ before word-final sibilants')
 
     return word
 

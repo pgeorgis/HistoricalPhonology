@@ -923,7 +923,7 @@ def Portuguese(word, dialect='PRT'):
         #/ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
         word.sub_syl('ɾ$', 'h', syl_type='CLOSED', description='Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/')
         word.multisub(
-            patterns=['ʁ', 'h(?=[bvdzʒɡlʎmnɲŋ])'],
+            patterns=['ʁ', 'h(?=[bvdʤzʒɡlʎmnɲŋ])'],
             repls=['h', 'ɦ'],
             description='Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/'
         )

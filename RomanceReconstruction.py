@@ -565,15 +565,18 @@ def Spanish(word):
         description='Stressed /ɛ, ɔ/ -> /je, we/'
     )
 
+    #Syncope of word-final /e/ after intervocalic coronals
+    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrlʎ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic coronals')
+
+    #Word-final /ʎ/ -> /l/
+    word.sub('ʎ$', 'l', description='Word-final /ʎ/ -> /l/')
+
     #/je/ -> /i/ before /ʎ/ (and syllable-final /s/, example?)
     word.multisub(
         patterns=['je(?=ʎ)', 'jˈe(?=ʎ)'],
         repls=['i', 'ˈi'],
         description='/je/ -> /i/ before /ʎ/'
     )
-
-    #Syncope of word-final /e/ after intervocalic coronals
-    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrl])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic coronals')
 
     #Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(

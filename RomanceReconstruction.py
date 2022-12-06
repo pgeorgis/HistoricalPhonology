@@ -478,6 +478,9 @@ def Spanish(word):
     #Word-initial /j/ -> /ɟ͡ʝ/
     word.sub('^j', 'ʝ', description='Word-initial /j/ -> /ʝ/')
 
+    #/sʲ/ -> /ʃ/
+    word.sub('sʲ', 'ʃ')
+
     #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
     word.multisub(
         patterns=['(?<![rl])ʲ', 'rʲ'],
@@ -529,11 +532,14 @@ def Spanish(word):
         description='Voiced sibilants devoice: /z̪, z, ʒ/ -> /s̪, s, ʃ/'
     )
 
-    #/ʃ/ -> /x/
-    word.sub('ʃ', 'x', description='/ʃ/ -> /x/')
+    #Sibilant assimilation
+    word.sub(r'(ʃ|s̪?)(ʃ|s̪?)', r'\2', description='Sibilant assimilation: /S1S2/ -> /S2/')
 
     #/s̪/ -> /θ/
     word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
+
+    #/ʃ/ -> /x/
+    word.sub('ʃ', 'x', description='/ʃ/ -> /x/')
 
     #/ow/ -> /o/
     word.sub('ow', 'o', description='/ow/ -> /o/')

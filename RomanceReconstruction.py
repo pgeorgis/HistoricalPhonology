@@ -2093,6 +2093,9 @@ def Sicilian(word):
         description='Vowel raising before palatals and coronal sonorants: /e, o/ -> /i, u/'
     )
 
+    #/aw/ -> /a/ before palatals
+    word.sub('aw(?=[ʎɲcɟɕʃ])', 'a', description='/aw/ -> /a/ before palatals')
+
     #/ll/ -> /ɭɭ/ -> /ɖɖ/
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')

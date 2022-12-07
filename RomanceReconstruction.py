@@ -2032,7 +2032,10 @@ def Neapolitan(word):
 
     #Final /ˈVɾə/ -> /ˈV/
     if word.pos == 'VERB':
-        word.sub(r'(ˈ[aeɛioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/ in verbs')
+        word.sub(r'(ˈ[aeɛəioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/ in verbs')
+
+    #/m/ always geminated intervocalically
+    word.sub('(?<=[aeɛəioɔu])m(?=ˈ?[aeɛəioɔu])', 'mm', description='/m/ always geminated intervocalically')
 
     return word
 

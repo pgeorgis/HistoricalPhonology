@@ -1794,6 +1794,10 @@ def ItaloDalmatian(word):
     
     word.set_stage('Italo-Dalmatian')
 
+    #Verbal endings in /-s/ shift to /-i/
+    if word.pos == 'VERB':
+        word.sub('[aeɛiɪ]s$', 'i', description='Verbal endings in /-Vs/ shift to /-i/')
+
     #/ŋ[kɡ]/ lengthens preceding vowel
     word.multisub(
         patterns=['(?<=[aeɛiɪoɔuʊ])(?=ŋ[kɡ])', 'ɪː', 'ʊː', 'ɛː', 'ɔː'],
@@ -2079,11 +2083,11 @@ def Sicilian(word):
     #/l/ -> /w/ in syllable coda
     word.sub('l(?=[^ˈaeɛiɪoɔuʊ]{2,})', 'w', description='/l/ -> /w/ before consonant clusters')
 
-    #Vowel raising before palatals and /r/: /e, o/ -> /i, u/
+    #Vowel raising before palatals and sonorants: /e, o/ -> /i, u/
     word.multisub(
-        patterns=['e(?=[ʎɲcɟɕʃr])', 'o(?=[jʎɲcɟɕʃr])'],
+        patterns=['e(?=[ʎɲcɟɕʃrnl])', 'o(?=[jʎɲcɟɕʃrnl])'],
         repls=['i', 'u'],
-        description='Vowel raising before palatals and /r/: /e, o/ -> /i, u/'
+        description='Vowel raising before palatals and coronal sonorants: /e, o/ -> /i, u/'
     )
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/

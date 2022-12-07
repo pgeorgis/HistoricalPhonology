@@ -2018,6 +2018,9 @@ def Sicilian(word):
     #/fj/ palatalizes to /ɕ/
     word.sub('fj', 'ɕ', description='/fj/ palatalizes to /ɕ/')
 
+    #/vj/ simplifies to /v/ (<chiova>?)
+    word.sub('vj', 'v', description='/vj/ simplifies to /v/')
+
     #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
     word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
 

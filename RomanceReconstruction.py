@@ -2077,6 +2077,9 @@ def Sicilian(word):
     #/vj/ simplifies to /v/ (<chiova>?)
     word.sub('vj', 'v', description='/vj/ simplifies to /v/')
 
+    #/m/ always geminated intervocalically
+    word.sub('(?<=[aeɛəioɔu])b(?=ˈ?[aeɛəioɔu])', 'v', description='/b/ -> /v/ intervocalically')
+
     #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
     word.sub('(?<![ʧ])ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
 

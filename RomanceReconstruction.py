@@ -2016,8 +2016,9 @@ def Neapolitan(word):
     #/r/ -> /ɾ/ intervocalically
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ -> /ɾ/ intervocalically')
 
-    #Unstressed vowels are reduced to /ə/
-    word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
+    #Posttonic vowels are reduced to /ə/
+    while re.search('(ˈ.+)[aeɛioɔu](?![wj])', word.form):
+        word.sub('(ˈ.+)[aeɛioɔu](?![wj])', r'\1ə', description='Posttonic vowels are reduced to /ə/')
 
     #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
     #word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')

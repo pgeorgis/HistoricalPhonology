@@ -1819,6 +1819,9 @@ def ItaloDalmatian(word):
         description='Vowel lowering before /k/'
     )
 
+    #Loss of posttonic /e/ in medial syllables
+    word.sub(r'(ˈ.*[aeɛioɔu][^ptkbdɡfvszr]*[ptkbdɡfvszr])[eɛ](?=[ptkbdɡfvszr][aeɛioɔu])', r'\1', description='Loss of post-tonic /e, ɛ/ between obstruents and /r/ in medial syllables')
+
     #Consonant clusters become geminates
     word.multisub(
         patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn', 'ŋn'],
@@ -2024,6 +2027,9 @@ def Sicilian(word):
 
     #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
     word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
+
+    #/l/ -> /w/ in syllable coda
+    word.sub('l(?=[^ˈaeɛiɪoɔuʊ]{2,})', 'w', description='/l/ -> /w/ before consonant clusters')
 
     #Vowel raising before palatals: /e, o/ -> /i, u/
     word.multisub(

@@ -2009,6 +2009,9 @@ def Neapolitan(word):
     #Unstressed vowels are reduced to /ə/
     word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
 
+    #Final /ˈVɾə/ -> /ˈV/
+    word.sub(r'(ˈ[aeɛioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/')
+
     return word
 
 def Sicilian(word):

@@ -2032,6 +2032,13 @@ def Sicilian(word):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
+    #/(t)tr/ -> /(ʈ)ʈɹ/
+    word.multisub(
+        patterns=['ttr', 'tr'],
+        repls=['ʈʈɹ', 'ʈɹ'],
+        description='/(t)tr/ -> /(ʈ)ʈɹ/'
+    )
+
     #/st, sp, sk/ -> /ʃt, ʃt, ʃk/
     word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ -> /ʃt, ʃt, ʃk/')
 

@@ -122,10 +122,14 @@ def ItaloWesternRomance(word):
     #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
     word.sub('(?<![nŋ])[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
 
-    #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels
-    #/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels
-    word.sub('(?<=[kɡ])ʷ(?=ˈ?[aoɔuʊ])', 'w', description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels')
-    word.sub('(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ -> /k, ɡ/ before front vowels')
+    #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
+    #/kʷ, ɡʷ/ -> /k, ɡ/ word initially before front vowels
+    word.sub(r'(?<=^)([kɡ])ʷ(?!ˈ?[aoɔuʊ])', r'\1', description='/kʷ, ɡʷ/ -> /k, ɡ/ before word-initial front vowels')
+    word.multisub(
+        patterns=[r'([kɡ])ʷ', r'([kɡ])ʷ(?=ˈ?[aoɔuʊ])'], 
+        repls=[r'\1w', r'\1w'], 
+        description='/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels'
+    )
 
     #Loss of intertonic /e/
     word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', description='Loss of intertonic /e/')
@@ -141,6 +145,9 @@ def ItaloWesternRomance(word):
 def WesternRomance(word):
     
     word.set_stage('Western Romance')
+
+    #/kw, ɡw/ -> /k, ɡ/
+    word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before front vowels')
 
     #/ɪ, ʊ/ -> /e, o/
     word.multisub(
@@ -2011,6 +2018,9 @@ def Neapolitan(word):
 
     #Unstressed vowels are reduced to /ə/
     word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
+
+    #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
+    word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')
 
     #Final /ˈVɾə/ -> /ˈV/
     if word.pos == 'VERB':

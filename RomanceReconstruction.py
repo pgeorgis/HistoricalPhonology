@@ -2027,6 +2027,9 @@ def Neapolitan(word):
         description='/kw, ɡw/ -> /k, ɡ/'
     )
 
+    #/mbj/ -> /ɲɲ/ (other labial palatalization?)
+    word.sub('mbj', 'ɲɲ')
+
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
     word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
 
@@ -2050,8 +2053,12 @@ def Sicilian(word):
         description='/pj, kj, ɡj/ palatalize to /cj, ɟj/'
     )
 
-    #/bj, ʤ/ palatalize to /j/
-    word.sub('bj|ʤ', 'j', description='/bj, ʤ/ palatalize to /j/')
+    #/bj, ʤ, mbj/ palatalize to /j, j, nʤ/
+    word.multisub(
+        patterns=['mbj', 'bj|(?<!n)ʤ'],
+        repls=['nʤ', 'j'], 
+        description='/bj, ʤ, mbj/ palatalize to /j, j, nʤ/'
+    )
 
     #/fj/ palatalizes to /ç/
     word.sub('fj', 'ç', description='/fj/ palatalizes to /ç/')

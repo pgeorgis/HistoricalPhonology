@@ -64,11 +64,13 @@ def ProtoRomance(word, pos=''):
     #Consonant cluster reduction
     word.sub(r'[nŋ][kɡ]([td])', r'n\1', description='Consonant cluster reduction')
 
-    #Loss of final -(u/i)s suffix
-    #word.sub('(?<=[ʊɪ])s$', '', description='Loss of nominative -(u/i)s suffix')
+    #Loss of final -(u/i/e)s nominative suffix
+    #if word.pos != 'VERB':
+    #    word.sub('(?<=[ʊɪe])s$', '', description='Loss of nominative -(u/i/e)s suffix')
 
     #Loss of final /-t/ suffix
-    word.sub('t$', '', description='Loss of final /-t/ suffix')
+    if word.pos == 'VERB':
+        word.sub('t$', '', description='Loss of final /-t/ suffix in 3SG verbs')
 
     #Loss of vowel nasalization
     word.sub('̃', '', description='Loss of vowel nasalization')
@@ -601,7 +603,8 @@ def Spanish(word):
     word.sub('i$', 'e', description='Word-final /i/ -> /e/')
 
     #Vowel inversion in certain -er verbs
-    word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
+    if word.pos == 'VERB':
+        word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
 
     #MODERN SPANISH
     word.set_stage('Modern Spanish')
@@ -2010,7 +2013,8 @@ def Neapolitan(word):
     word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
 
     #Final /ˈVɾə/ -> /ˈV/
-    word.sub(r'(ˈ[aeɛioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/')
+    if word.pos == 'VERB':
+        word.sub(r'(ˈ[aeɛioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/ in verbs')
 
     return word
 

@@ -1,4 +1,4 @@
-SICILIAN: 40.9% [36/88] (average 4.1 changes)
+SICILIAN: 42.0% [37/88] (average 4.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>SICILIAN: */jˈɛʊ/ - /ˈiʊ/ <iu>
@@ -694,26 +694,6 @@ STAGE 5: SICILIAN
 vˈeride > vˈeridɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
 vˈeridɪ		Final form
 
-"VOICE": /wˈoːkɛ̃/ <vōcem>
-	>SICILIAN: */vˈoɕɪ/ - /vˈuɕɪ/ <vuci>
-wˈoːkɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈoːkɛ̃ > βˈoːkɛ̃	Pre-vocalic /w/ -> /β/
-βˈoːkɛ̃ > βˈokɛ̃	Loss of vowel length distinctions
-βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈokɛ > vˈokɛ	/β/ -> /v/
-STAGE 3: ITALO-WESTERN ROMANCE
-vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 4: ITALO-DALMATIAN
-vˈokʲɛ > vˈoʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/
-STAGE 5: SOUTHERN ITALO-DALMATIAN
-vˈoʧɛ > vˈoʧe	Unstressed /ɛ, ɔ/ -> /e, o/
-STAGE 6: SICILIAN
-vˈoʧe > vˈoɕe	Spirantization: /ʧ/ -> /ɕ/
-vˈoɕe > vˈoɕɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
-vˈoɕɪ		Final form
-
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>SICILIAN: /ɡˈattʊ/ <gatto> (3 changes)
 ɡˈattʊ̃		Etymon
@@ -1167,3 +1147,24 @@ STAGE 4: SICILIAN
 vˈɛkkjo > vˈɛccjo	/pj, kj, ɡj/ palatalize to /cj, ɟj/
 vˈɛccjo > vˈɛccjʊ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
 vˈɛccjʊ		Final form
+
+"VOICE": /wˈoːkɛ̃/ <vōcem>
+	>SICILIAN: /vˈuɕɪ/ <vuci> (10 changes)
+wˈoːkɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈoːkɛ̃ > βˈoːkɛ̃	Pre-vocalic /w/ -> /β/
+βˈoːkɛ̃ > βˈokɛ̃	Loss of vowel length distinctions
+βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈokɛ > vˈokɛ	/β/ -> /v/
+STAGE 3: ITALO-WESTERN ROMANCE
+vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 4: ITALO-DALMATIAN
+vˈokʲɛ > vˈoʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 5: SOUTHERN ITALO-DALMATIAN
+vˈoʧɛ > vˈoʧe	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 6: SICILIAN
+vˈoʧe > vˈoɕe	Spirantization: /ʧ/ -> /ɕ/
+vˈoɕe > vˈuɕe	Vowel raising before palatals: /e, o/ -> /i, u/
+vˈuɕe > vˈuɕɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
+vˈuɕɪ		Final form

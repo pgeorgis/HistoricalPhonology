@@ -2023,7 +2023,7 @@ def Sicilian(word):
 
     #Vowel raising before palatals: /e, o/ -> /i, u/
     word.multisub(
-        patterns=['e(?=[ʎɲcɟ])', 'o(?=[jʎɲcɟ])'],
+        patterns=['e(?=[ʎɲcɟɕ])', 'o(?=[jʎɲcɟɕ])'],
         repls=['i', 'u'],
         description='Vowel raising before palatals: /e, o/ -> /i, u/'
     )

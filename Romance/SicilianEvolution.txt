@@ -1,4 +1,4 @@
-SICILIAN: 63.6% [56/88] (average 4.2 changes)
+SICILIAN: 64.8% [57/88] (average 4.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>SICILIAN: */ˈɛʊ/ - /ˈiʊ/ <iu>
@@ -419,23 +419,6 @@ STAGE 5: SICILIAN
 vˈenti > vˈentɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
 vˈentɪ		Final form
 
-"GREEN": /wˈɪrɪdɛ̃/ <viridem>
-	>SICILIAN: */vˈiridɪ/ - /vˈirdɪ/ <virdi>
-wˈɪrɪdɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɪrɪdɛ̃ > βˈɪrɪdɛ̃	Pre-vocalic /w/ -> /β/
-βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ -> /v/
-STAGE 3: ITALO-DALMATIAN
-vˈɪrɪdɛ > vˈeridɛ	Vowel shift: /ɪ, ʊ/ -> /e~i, o/
-STAGE 4: SOUTHERN ITALO-DALMATIAN
-vˈeridɛ > vˈeride	Unstressed /ɛ, ɔ/ -> /e, o/
-STAGE 5: SICILIAN
-vˈeride > vˈiride	Vowel raising before palatals and /r/: /e, o/ -> /i, u/
-vˈiride > vˈiridɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
-vˈiridɪ		Final form
-
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>SICILIAN: /ɡˈattʊ/ <gatto> (3 changes)
 ɡˈattʊ̃		Etymon
@@ -494,7 +477,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaltɛrʊ̃ > ˈaltɛrʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 ˈaltɛrʊ > ˈaltɛro	Vowel shift: /ɪ, ʊ/ -> /e~i, o/
-ˈaltɛro > ˈaltro	Loss of post-tonic /e, ɛ/ between obstruents and /r/ in medial syllables
+ˈaltɛro > ˈaltro	Loss of post-tonic /i, e, ɛ/ between obstruents and /r/ in medial syllables
 STAGE 3: SICILIAN
 ˈaltro > ˈawtro	/l/ -> /w/ before consonant clusters
 ˈawtro > ˈawʈɹo	/(t)tr/ -> /(ʈ)ʈɹ/
@@ -1127,6 +1110,24 @@ STAGE 4: SICILIAN
 vˈɛkkjo > vˈɛccjo	/pj, kj, ɡj/ palatalize to /cj, ɟj/
 vˈɛccjo > vˈɛccjʊ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
 vˈɛccjʊ		Final form
+
+"GREEN": /wˈɪrɪdɛ̃/ <viridem>
+	>SICILIAN: /vˈirdɪ/ <virdi> (9 changes)
+wˈɪrɪdɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɪrɪdɛ̃ > βˈɪrɪdɛ̃	Pre-vocalic /w/ -> /β/
+βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ -> /v/
+STAGE 3: ITALO-DALMATIAN
+vˈɪrɪdɛ > vˈeridɛ	Vowel shift: /ɪ, ʊ/ -> /e~i, o/
+vˈeridɛ > vˈerdɛ	Loss of post-tonic /i, e, ɛ/ between obstruents and /r/ in medial syllables
+STAGE 4: SOUTHERN ITALO-DALMATIAN
+vˈerdɛ > vˈerde	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 5: SICILIAN
+vˈerde > vˈirde	Vowel raising before palatals and /r/: /e, o/ -> /i, u/
+vˈirde > vˈirdɪ	Final vowel reduction: /e, i, o, u/ -> /ɪ, ʊ/
+vˈirdɪ		Final form
 
 "VOICE": /wˈoːkɛ̃/ <vōcem>
 	>SICILIAN: /vˈuɕɪ/ <vuci> (10 changes)

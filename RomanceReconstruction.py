@@ -1819,8 +1819,8 @@ def ItaloDalmatian(word):
         description='Vowel lowering before /k/'
     )
 
-    #Loss of posttonic /e/ in medial syllables
-    word.sub(r'(ˈ.*[aeɛioɔu][^ptkbdɡfvszr]*[ptkbdɡfvszr])[eɛ](?=[ptkbdɡfvszr][aeɛioɔu])', r'\1', description='Loss of post-tonic /e, ɛ/ between obstruents and /r/ in medial syllables')
+    #Loss of posttonic /i, e, ɛ/ in medial syllables
+    word.sub(r'(ˈ.*[aeɛioɔu][^ptkbdɡfvszr]*[ptkbdɡfvszr])[ieɛ](?=[ptkbdɡfvszr][aeɛioɔu])', r'\1', description='Loss of post-tonic /i, e, ɛ/ between obstruents and /r/ in medial syllables')
 
     #Consonant clusters become geminates
     word.multisub(

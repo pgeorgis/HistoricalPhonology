@@ -2066,13 +2066,10 @@ def Sicilian(word):
 
     #/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/
     word.multisub(
-        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', '(?<!n)ʤ'],
-        repls=['ccj', 'cj', 'ɟɟj', 'ɟj', 'j'],
-        description='/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/'
+        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', 'ŋ[ɡɟ]j', '(?<!n)ʤ', 'fj'],
+        repls=['ccj', 'cj', 'ɟɟj', 'ɟj', 'ɲɲ', 'j', 'ç'],
+        description='/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/'
     )
-
-    #/fj/ palatalizes to /ç/
-    word.sub('fj', 'ç', description='/fj/ palatalizes to /ç/')
 
     #/vj/ simplifies to /v/ (<chiova>?)
     word.sub('vj', 'v', description='/vj/ simplifies to /v/')

@@ -1894,6 +1894,12 @@ def ItaloDalmatian(word):
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
 
+    word.multisub(
+        patterns=[r'(?<=[^kpmnŋ])([pk])([jw])'],
+        repls=[r'\1\1\2'],
+        description='/p, k/ geminated before glides'
+    )
+
     return word
 
 
@@ -2030,7 +2036,7 @@ def Neapolitan(word):
     #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
     #word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')
     word.multisub(
-        patterns=['kw', r'(?<!a)(ŋ)?ɡw'], 
+        patterns=['(?<!k)kw', r'(?<!a)(ŋ)?ɡw'], 
         repls=['k', r'\1ɡ'],
         description='/kw, ɡw/ -> /k, ɡ/'
     )

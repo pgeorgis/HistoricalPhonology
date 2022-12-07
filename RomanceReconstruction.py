@@ -4,8 +4,8 @@ from reconstruction import Word, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, degeminate
 
 #%%
-def ProtoRomance(word):
-    word = Word(word)
+def ProtoRomance(word, pos=''):
+    word = Word(word, pos=pos)
     word.set_stage('Vulgar Latin/Proto-Romance')
     
     #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
@@ -2427,47 +2427,47 @@ def Sardinian(word, dialect='LOGUDORESE'):
 
 
 #Full paths from Latin to daughter languages
-def Latin2Sardinian(word, dialect='LOGUDORESE'):
+def Latin2Sardinian(word, dialect='LOGUDORESE', **kwargs):
     return Sardinian(
-        ProtoRomance(word), 
+        ProtoRomance(word, **kwargs), 
         dialect=dialect)
 
-def Latin2Romanian(word):
+def Latin2Romanian(word, **kwargs):
     return Romanian(
         EasternRomance(
             ContinentalRomance(
-                ProtoRomance(word))))
+                ProtoRomance(word, **kwargs))))
 
-def Latin2Aromanian(word):
+def Latin2Aromanian(word, **kwargs):
     return Aromanian(
         EasternRomance(
             ContinentalRomance(
-                ProtoRomance(word))))
+                ProtoRomance(word, **kwargs))))
 
-def Latin2Sicilian(word):
+def Latin2Sicilian(word, **kwargs):
     return Sicilian(
         SouthernItaloDalmatian(
             ItaloDalmatian(
                 ItaloWesternRomance(
                     ContinentalRomance(
-                        ProtoRomance(word))))))        
+                        ProtoRomance(word, **kwargs))))))        
 
-def Latin2Neapolitan(word):
+def Latin2Neapolitan(word, **kwargs):
     return Neapolitan(
         SouthernItaloDalmatian(
             ItaloDalmatian(
                 ItaloWesternRomance(
                     ContinentalRomance(
-                        ProtoRomance(word))))))
+                        ProtoRomance(word, **kwargs))))))
 
-def Latin2Italian(word):
+def Latin2Italian(word, **kwargs):
     return Italian(
         ItaloDalmatian(
             ItaloWesternRomance(
                 ContinentalRomance(
-                    ProtoRomance(word)))))
+                    ProtoRomance(word, **kwargs)))))
 
-def Latin2Friulian(word):
+def Latin2Friulian(word, **kwargs):
     return Friulian(
         RhaetoRomance(
             NorthernGalloRomance(
@@ -2475,9 +2475,9 @@ def Latin2Friulian(word):
                     WesternRomance(
                         ItaloWesternRomance(
                             ContinentalRomance(
-                                ProtoRomance(word))))))))
+                                ProtoRomance(word, **kwargs))))))))
 
-def Latin2Romansch(word):
+def Latin2Romansch(word, **kwargs):
     return Romansch(
         RhaetoRomance(
             NorthernGalloRomance(
@@ -2485,9 +2485,9 @@ def Latin2Romansch(word):
                     WesternRomance(
                         ItaloWesternRomance(
                             ContinentalRomance(
-                                ProtoRomance(word))))))))
+                                ProtoRomance(word, **kwargs))))))))
 
-def Latin2ModernFrench(word):
+def Latin2ModernFrench(word, **kwargs):
     return ModernFrench(
         MiddleFrench(
             OldFrench(
@@ -2496,51 +2496,51 @@ def Latin2ModernFrench(word):
                         WesternRomance(
                             ItaloWesternRomance(
                                 ContinentalRomance(
-                                    ProtoRomance(word)))))))))
+                                    ProtoRomance(word, **kwargs)))))))))
 
-def Latin2Occitan(word):
+def Latin2Occitan(word, **kwargs):
     return Occitan(
         OccitanoRomance(
             GalloRomance(
                 WesternRomance(
                     ItaloWesternRomance(
                         ContinentalRomance(
-                            ProtoRomance(word)))))))
+                            ProtoRomance(word, **kwargs)))))))
 
-def Latin2Catalan(word):
+def Latin2Catalan(word, **kwargs):
     return Catalan(
         OccitanoRomance(
             GalloRomance(
                 WesternRomance(
                     ItaloWesternRomance(
                         ContinentalRomance(
-                            ProtoRomance(word)))))))
+                            ProtoRomance(word, **kwargs)))))))
 
-def Latin2Spanish(word):
+def Latin2Spanish(word, **kwargs):
     return Spanish(
         IberianRomance(
             WesternRomance(
                 ItaloWesternRomance(
                     ContinentalRomance(
-                        ProtoRomance(word))))))
+                        ProtoRomance(word, **kwargs))))))
 
-def Latin2Galician(word):
+def Latin2Galician(word, **kwargs):
     return Galician(
         GalicianPortuguese(
             IberianRomance(
                 WesternRomance(
                     ItaloWesternRomance(
                         ContinentalRomance(
-                            ProtoRomance(word)))))))
+                            ProtoRomance(word, **kwargs)))))))
 
-def Latin2Portuguese(word, dialect='PRT'):
+def Latin2Portuguese(word, dialect='PRT', **kwargs):
     return Portuguese(
         GalicianPortuguese(
             IberianRomance(
                 WesternRomance(
                     ItaloWesternRomance(
                         ContinentalRomance(
-                            ProtoRomance(word)))))),
+                            ProtoRomance(word, **kwargs)))))),
                             dialect=dialect)
 
 def parse_bool(val, default=True):

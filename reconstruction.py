@@ -8,10 +8,11 @@ def strip_ch(string, to_remove):
     return ''.join([ch for ch in string if ch not in to_remove])
 
 class Word:
-    def __init__(self, form):
+    def __init__(self, form, pos=''):
         self.form = form
         self.forms = [form]
         self.etymon = self.forms[0]
+        self.pos = pos
         self.subs = {}
         self.n_transforms = 0
         self.n_changes = 0
@@ -220,19 +221,35 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
         contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
 
     header = contents[0]
-    languages = [l.upper() for l in header.split(sep)[1:]]
     try:
-        parent_i = languages.index(parent) + 1 # plus 1 because gloss is the first line item
-        languages = [lang for lang in languages if lang != parent]
+        concept_i = header.index('CONCEPT')
+    except ValueError:
+        raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
+    columns = [l.upper() for l in header.split(sep)]
+    pos = 'POS' in [c.upper().strip() for c in columns]
+    if pos:
+        pos_i = 0
+        for c in columns:
+            if re.match('\s*[Pp][Oo][Ss]\s*', c):
+                pos_i += columns.index(c)
+                break
+    try:
+        parent_i = columns.index(parent)
     except ValueError:
         raise ValueError(f'Error: parent "{parent}" not found in {input_file}')
+
+    languages = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [parent_i, concept_i, pos_i]]
     
     test_data = defaultdict(lambda:defaultdict(lambda:[]))
     for line in contents[1:]:
         line = line.split(sep)
-        concept = line[0]
-        reflexes = [line[i] for i in range(1,len(line)) if i != parent_i]
-        #reflexes = [reflex for reflex in reflexes if reflex.startswith('\*') == False]
+        concept = line[concept_i]
+        if pos:
+            pos_tag = line[pos_i].strip()
+        else:
+            pos_tag = ''
+            pos_i = None
+        reflexes = [line[i] for i in range(len(line)) if i not in [parent_i, concept_i, pos_i]]
         try:
             etymonOrth, etymonPhon = line[parent_i].split(' / ')
         except ValueError:
@@ -243,7 +260,7 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
                     if reflex[0] != '*':
                         phonForms = reflex.split(' / ')[-1].split('~')
                         orthForms = reflex.split(' / ')[0].split('~')
-                        test_data[(concept, etymonOrth, etymonPhon)][lang].extend(zip(orthForms, phonForms))
+                        test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
     return test_data
 
 class LangStage:
@@ -317,9 +334,12 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False
         changes = []
         all_reflexes = []
         for entry in test_data:
-            concept, etymonOrth, etymonPhon = entry
-            if lang in test_data[entry]:
-                reflex = func(etymonPhon, **kwargs)
+            concept, etymonOrth, etymonPhon, pos_tag = entry
+            if lang in test_data[entry]:         
+                if pos_tag != '':
+                    reflex = func(etymonPhon, pos=pos_tag, **kwargs)
+                else:
+                    reflex = func(etymonPhon, **kwargs)
                 hyp = reflex.form
                 refs = test_data[entry][lang]
                 phonRefs = [pair[-1] for pair in refs]

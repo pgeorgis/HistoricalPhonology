@@ -1312,19 +1312,19 @@ def OldFrench(word):
         description='Lenition of velar fricative /ɣ/ -> /j/ intervocalically after non-back vowels'
     )
 
-    #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal
+    #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or sonorant
     word.multisub(
         patterns=[
-            r'^([^aeɛəioɔu]*)ˈe([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈo([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈa([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
+            r'^([^aeɛəioɔu]*)ˈe([^mnɲŋrlʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈo([^mnɲŋrlʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈa([^mnɲŋrlʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
         ],
         repls=[r'\1ˈej\2', r'\1ˈow\2', r'\1ˈae̯\2'],
         syl_type='OPEN',
         use_context=True,
         illegal_coda=['v'], #e.g. œu.vre
         exception=['jˈej'], #e.g. pied
-        description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or nasal'
+        description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or sonorant'
     )
 
     #The same diphthongization of /e, o/ -> /ej, ow/ occurs in words ending in a single consonant (except nasals, palatals, glides)

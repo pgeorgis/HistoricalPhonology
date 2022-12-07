@@ -1791,6 +1791,9 @@ def ItaloDalmatian(word):
         description='/ŋk, ŋɡ/ lengthens preceding vowel'
     )
     
+    #Initial /ɪ/ deletes before /sC/ sequence
+    word.sub('^ɪs(?=[^ˈaeɛiɪoɔuʊ])', 's', description='Initial /ɪ/ deletes before /sC/ sequence')
+
     #/ɪ, ʊ/ -> /e, o/
     #/ɪ/ -> /i/ in posttonic, non-final syllables
     word.multisub(
@@ -2029,8 +2032,8 @@ def Sicilian(word):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
-    #/st/ -> /ʃt/
-    word.sub('st', 'ʃt')
+    #/st, sp, sk/ -> /ʃt, ʃt, ʃk/
+    word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ -> /ʃt, ʃt, ʃk/')
 
     #Final vowel reduction
     word.multisub(

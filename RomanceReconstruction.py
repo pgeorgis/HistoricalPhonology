@@ -1819,64 +1819,6 @@ def ItaloDalmatian(word):
         description='Vowel lowering before /k/'
     )
 
-    #Italian Lenition 
-    def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
-        original = form[:]
-        #Iterate through word and count syllables and record indices of vowels and stress
-        vowels_i = []
-        stressed_i = []
-        for i in range(len(form)):
-            ch = form[i]
-            if ch in ['a', 'e', 'ɛ', 'i', 'o', 'ɔ', 'u', 'ˌ']:
-                if ch == 'ˌ':
-                    vowels_i.append(i-1)
-                else:
-                    vowels_i.append(i)
-            if ch == "ˈ":
-                stressed_i.append(i+1)
-        try:
-            stressed_i = stressed_i[0]
-        except IndexError:
-            print(f'Error: form /{form}/ has no marked stress')
-            raise IndexError
-
-        for target, reflex in lenition_dict.items(): 
-            # Lenition:
-            # - between stressed and unstressed /a/: /p, t, k, b/ -> /b, d, ɡ, v/
-            form = re.sub(f'(?<!ˈ)a{target}(?=ˈa)', f'a{reflex}', form)
-            form = re.sub(f'(?<=ˈ)a{target}(?=a)', f'a{reflex}', form)
-            
-        #- after unstressed /a/, before stressed /o/
-        #    /k/
-        form = re.sub('(?<!ˈ)akˈo', 'aɡˈo', form)
-
-        #- after unstressed/a/, before stressed /e/
-        #    /t/
-        form = re.sub('(?<!ˈ)atˈe', 'adˈe', form)
-
-        #- after stressed /a/, followed by /r/
-        #   /t/
-        form = re.sub('(?<=ˈ)atr', 'adr', form)
-
-        #- after stressed /i, e, u/, followed by unstressed /a/
-        form = re.sub(r'ˈ([iue])ka', r'ˈ\1ɡa', form)
-
-        #- after stressed vowel (/e/, others?), followed by /r/: /ɡ/ -> /j/
-        form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form) 
-
-        #Paroxytone rules only
-        if len(vowels_i) >= 2:
-            if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
-                form = re.sub('ˈako', 'ˈaɡo', form)
-
-            #Proparoxytones rules only
-            # elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
-
-
-        return form
-
-    word.transform(ItalianLenition, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}, description='Italian sporadic VC(r)V lenition')
-
     #Consonant clusters become geminates
     word.multisub(
         patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn', 'ŋn'],
@@ -1944,6 +1886,65 @@ def ItaloDalmatian(word):
 
 def Italian(word):
     word.set_stage('Italian')
+
+
+    #Italian Lenition 
+    def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
+        original = form[:]
+        #Iterate through word and count syllables and record indices of vowels and stress
+        vowels_i = []
+        stressed_i = []
+        for i in range(len(form)):
+            ch = form[i]
+            if ch in ['a', 'e', 'ɛ', 'i', 'o', 'ɔ', 'u', 'ˌ']:
+                if ch == 'ˌ':
+                    vowels_i.append(i-1)
+                else:
+                    vowels_i.append(i)
+            if ch == "ˈ":
+                stressed_i.append(i+1)
+        try:
+            stressed_i = stressed_i[0]
+        except IndexError:
+            print(f'Error: form /{form}/ has no marked stress')
+            raise IndexError
+
+        for target, reflex in lenition_dict.items(): 
+            # Lenition:
+            # - between stressed and unstressed /a/: /p, t, k, b/ -> /b, d, ɡ, v/
+            form = re.sub(f'(?<!ˈ)a{target}(?=ˈa)', f'a{reflex}', form)
+            form = re.sub(f'(?<=ˈ)a{target}(?=a)', f'a{reflex}', form)
+            
+        #- after unstressed /a/, before stressed /o/
+        #    /k/
+        form = re.sub('(?<!ˈ)akˈo', 'aɡˈo', form)
+
+        #- after unstressed/a/, before stressed /e/
+        #    /t/
+        form = re.sub('(?<!ˈ)atˈe', 'adˈe', form)
+
+        #- after stressed /a/, followed by /r/
+        #   /t/
+        form = re.sub('(?<=ˈ)atr', 'adr', form)
+
+        #- after stressed /i, e, u/, followed by unstressed /a/
+        form = re.sub(r'ˈ([iue])ka', r'ˈ\1ɡa', form)
+
+        #- after stressed vowel (/e/, others?), followed by /r/: /ɡ/ -> /j/
+        form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form) 
+
+        #Paroxytone rules only
+        if len(vowels_i) >= 2:
+            if vowels_i[-2] == stressed_i: #stressed vowel index equals index of penultimate vowel
+                form = re.sub('ˈako', 'ˈaɡo', form)
+
+            #Proparoxytones rules only
+            # elif vowels_i[-3] == stressed_i: #stressed vowel index equals index of antepenultimate vowel
+
+
+        return form
+
+    word.transform(ItalianLenition, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}, description='Italian sporadic VC(r)V lenition')
 
     #Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables (not after /ʧ, ʤ/)
     word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ, ɛ/ -> /wɔ, jɛ/ in open syllables')

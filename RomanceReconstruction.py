@@ -2000,6 +2000,9 @@ def SouthernItaloDalmatian(word):
 def Neapolitan(word):
     word.set_stage('Neapolitan')
 
+    #Stressed /ɔ/ -> /wɔ/ in open syllables (not after /ʧ, ʤ/)
+    word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ/ -> /wɔ/ in open syllables')
+
     #/r/ -> /ɾ/ intervocalically
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ -> /ɾ/ intervocalically')
 

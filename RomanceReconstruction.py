@@ -2022,6 +2022,9 @@ def Neapolitan(word):
     #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
     word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')
 
+    #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
+    word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
+
     #Final /ˈVɾə/ -> /ˈV/
     if word.pos == 'VERB':
         word.sub(r'(ˈ[aeɛioɔu])ɾə', r'\1', description='Final /ˈVɾə/ -> /ˈV/ in verbs')

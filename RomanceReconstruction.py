@@ -646,8 +646,8 @@ def GalicianPortuguese(word):
 
     #Nasalization of vowels before /ŋ, m/
     word.multisub(
-        patterns=['a(?=[ŋɲm])', '[eɛ](?=[ŋɲm])', 'i(?=[ŋɲm])', '[oɔ](?=[ŋɲm])', 'u(?=[ŋɲm])'],
-        repls=['ã', 'ẽ', 'ĩ', 'õ', 'ũ'],
+        patterns=['a(?=[ŋɲm])', '[eɛ](?=[ŋɲm])', 'ˈi(?=[ŋɲm])', 'i(?=[ŋɲm].*ˈ)', '[oɔ](?=[ŋɲm])', 'u(?=[ŋɲm])'],
+        repls=['ã', 'ẽ', 'ˈĩ', r'ĩ', 'õ', 'ũ'],
         description='Nasalization of vowels before /ŋ, m/'
     )
 

@@ -2019,23 +2019,23 @@ def Sicilian(word):
     #/bj, ʤ/ palatalize to /j/
     word.sub('bj|ʤ', 'j', description='/bj, ʤ/ palatalize to /j/')
 
-    #/fj/ palatalizes to /ɕ/
-    word.sub('fj', 'ɕ', description='/fj/ palatalizes to /ɕ/')
+    #/fj/ palatalizes to /ç/
+    word.sub('fj', 'ç', description='/fj/ palatalizes to /ç/')
 
     #/vj/ simplifies to /v/ (<chiova>?)
     word.sub('vj', 'v', description='/vj/ simplifies to /v/')
 
     #Spirantization: /ʧ/ -> /ɕ/ (but not geminate)
-    word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
+    word.sub('(?<![ʧ])ʧ(?!ʧ)', 'ɕ', description='Spirantization: /ʧ/ -> /ɕ/')
 
     #/l/ -> /w/ in syllable coda
     word.sub('l(?=[^ˈaeɛiɪoɔuʊ]{2,})', 'w', description='/l/ -> /w/ before consonant clusters')
 
-    #Vowel raising before palatals: /e, o/ -> /i, u/
+    #Vowel raising before palatals and /r/: /e, o/ -> /i, u/
     word.multisub(
-        patterns=['e(?=[ʎɲcɟɕʃ])', 'o(?=[jʎɲcɟɕʃ])'],
+        patterns=['e(?=[ʎɲcɟɕʃr])', 'o(?=[jʎɲcɟɕʃr])'],
         repls=['i', 'u'],
-        description='Vowel raising before palatals: /e, o/ -> /i, u/'
+        description='Vowel raising before palatals and /r/: /e, o/ -> /i, u/'
     )
 
     #/ll/ -> /ɭɭ/ -> /ɖɖ/

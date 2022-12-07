@@ -2003,7 +2003,14 @@ def SouthernItaloDalmatian(word):
     )
 
     #/pj/ -> /kj/
-    word.sub('pj', 'kj', description='/pj/ -> /kj/')
+    #word.sub('pj', 'kj', description='/pj/ -> /kj/')
+
+    #Labial palatalization: /pj, bj, ʤ, mbj/ -> /kj, j, j, nʤ/
+    word.multisub(
+        patterns=['pj', 'mbj', 'bj'],
+        repls=['kj', 'nʤ', 'j'], 
+        description='Labial palatalization: /pj, bj, mbj/ -> /kj, j, nʤ/'
+    )
 
     return word
 
@@ -2028,8 +2035,8 @@ def Neapolitan(word):
         description='/kw, ɡw/ -> /k, ɡ/'
     )
 
-    #/mbj/ -> /ɲɲ/ (other labial palatalization?)
-    word.sub('mbj', 'ɲɲ')
+    #/nʤ/ -> /ɲɲ/
+    word.sub('nʤ', 'ɲɲ')
 
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
     word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')
@@ -2047,18 +2054,11 @@ def Sicilian(word):
     
     word.set_stage('Sicilian')
 
-    #/kj, ɡj/ palatalize to /cj, ɟj/
+    #/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/
     word.multisub(
-        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj'],
-        repls=['ccj', 'cj', 'ɟɟj', 'ɟj'],
-        description='/pj, kj, ɡj/ palatalize to /cj, ɟj/'
-    )
-
-    #/bj, ʤ, mbj/ palatalize to /j, j, nʤ/
-    word.multisub(
-        patterns=['mbj', 'bj|(?<!n)ʤ'],
-        repls=['nʤ', 'j'], 
-        description='/bj, ʤ, mbj/ palatalize to /j, j, nʤ/'
+        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', '(?<!n)ʤ'],
+        repls=['ccj', 'cj', 'ɟɟj', 'ɟj', 'j'],
+        description='/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/'
     )
 
     #/fj/ palatalizes to /ç/

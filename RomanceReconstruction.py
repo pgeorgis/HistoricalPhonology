@@ -1214,6 +1214,9 @@ def OldFrench(word):
     #/ɔ/ raised to /o/ before /β/
     word.sub('ɔ(?=β)', 'o', description='/ɔ/ raised to /o/ before /β/')
 
+    #/β/ -> /w/ in syllable coda
+    word.sub_syl('(?<=[aeɛəioɔu])β(?![jr])', 'w', syl_type='CLOSED', use_context=True, description='/β/ -> /w/ in syllable coda')
+
     #/β/ -> /v/, except after /r, l/ (or all consonants?) -> /b/
     word.multisub(
         patterns=['(?<=[rl])β', 'β'],

@@ -2000,6 +2000,9 @@ def SouthernItaloDalmatian(word):
 def Neapolitan(word):
     word.set_stage('Neapolitan')
 
+    #/r/ -> /ɾ/ intervocalically
+    word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ -> /ɾ/ intervocalically')
+
     #Unstressed vowels are reduced to /ə/
     word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
 

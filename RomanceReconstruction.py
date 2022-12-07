@@ -2020,7 +2020,12 @@ def Neapolitan(word):
     word.sub('(?<!ˈ)[aeɛioɔu](?![wj])', 'ə', description='Unstressed vowels are reduced to /ə/')
 
     #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
-    word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')
+    #word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')
+    word.multisub(
+        patterns=['kw', r'(?<!a)(ŋ)?ɡw'], 
+        repls=['k', r'\1ɡ'],
+        description='/kw, ɡw/ -> /k, ɡ/'
+    )
 
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
     word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')

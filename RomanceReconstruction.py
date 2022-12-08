@@ -1843,6 +1843,9 @@ def ItaloDalmatian(word):
         description='Consonant clusters become geminates'
     )
 
+    #/j/ -> /ʤ/ before stressed vowels
+    word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ -> /ʤ/ before stressed /i/')
+
     #/l/ palatalizes to /ʎ/ after /k, g, p, b, f/
     word.sub('(?<=[kɡpbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, ɡ, p, b, f/') 
 

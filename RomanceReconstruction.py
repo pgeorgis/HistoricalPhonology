@@ -2002,8 +2002,8 @@ def Italian(word):
 
     return word
 
-def SouthernItaloDalmatian(word):
-    word.set_stage('Southern Italo-Dalmatian')
+def SouthernItalian(word):
+    word.set_stage('Southern Italian')
 
     #/au̯/ -> /aw/
     word.sub('au̯', 'aw', description='/au̯/ -> /aw/')
@@ -2502,7 +2502,7 @@ def Latin2Aromanian(word, **kwargs):
 
 def Latin2Sicilian(word, **kwargs):
     return Sicilian(
-        SouthernItaloDalmatian(
+        SouthernItalian(
             ItaloDalmatian(
                 ItaloWesternRomance(
                     ContinentalRomance(
@@ -2510,7 +2510,7 @@ def Latin2Sicilian(word, **kwargs):
 
 def Latin2Neapolitan(word, **kwargs):
     return Neapolitan(
-        SouthernItaloDalmatian(
+        SouthernItalian(
             ItaloDalmatian(
                 ItaloWesternRomance(
                     ContinentalRomance(

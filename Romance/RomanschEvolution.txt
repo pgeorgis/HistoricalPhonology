@@ -1,16 +1,18 @@
-ROMANSCH: 22.2% [22/99] (average 6.2 changes)
+ROMANSCH: 22.0% [22/100] (average 6.2 changes)
 
 "I": /ˈɛɔ/ <*eo>
-	>ROMANSCH: */ʝˈe/ - /jˈaw/ <jau>
+	>ROMANSCH: */ʤˈe/ - /jˈaw/ <jau>
 ˈɛɔ		Etymon
 STAGE 1: GALLO-ROMANCE
 ˈɛɔ > jˈeɔ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 jˈeɔ > jˈeːɔ	Lengthening of vowels in stressed, open syllables
 jˈeːɔ > jˈeː	Loss of final unstressed vowels except /a/
-jˈeː > ʝˈeː	Palatal fortition: /j/ -> /ʝ/
-STAGE 2: ROMANSCH
-ʝˈeː > ʝˈe	Loss of Gallo-Romance vowel length except before /r/
-ʝˈe		Final form
+jˈeː > ʝˈeː	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 2: RHAETO-ROMANCE
+ʝˈeː > ʤˈeː	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+STAGE 3: ROMANSCH
+ʤˈeː > ʤˈe	Loss of Gallo-Romance vowel length except before /r/
+ʤˈe		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>ROMANSCH: */ɟˈat/ - /ʥˈat/ <giat>
@@ -632,7 +634,7 @@ frˈaðre > frˈaðrə	Unstressed vowels are reduced to /ə/
 frˈaðrə		Final form
 
 "COLD": /frˈiːɡɪdʊ̃/ <frīgidum>
-	>ROMANSCH: */frˈij/ - /frˈaɪt/ <fraid>
+	>ROMANSCH: */frˈiʧ/ - /frˈaɪt/ <fraid>
 frˈiːɡɪdʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 frˈiːɡɪdʊ̃ > frˈiɡɪdʊ̃	Loss of vowel length distinctions
@@ -647,7 +649,10 @@ frˈijeðo > frˈijðo	Loss of intertonic (unstressed, word medial) vowels excep
 STAGE 4: GALLO-ROMANCE
 frˈijðo > frˈijo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 frˈijo > frˈij	Loss of final unstressed vowels except /a/
-frˈij		Final form
+frˈij > frˈiç	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 5: RHAETO-ROMANCE
+frˈiç > frˈiʧ	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+frˈiʧ		Final form
 
 "GRASS": /hˈɛrba/ <herba>
 	>ROMANSCH: */ˈɛrβə/ - /ˈɛːrvə/ <erva>
@@ -693,8 +698,31 @@ STAGE 3: ROMANSCH
 wˈoːm > wˈom	Loss of Gallo-Romance vowel length except before /r/
 wˈom		Final form
 
+"GAME": /iˈɔkʊ̃/ <iocum>
+	>ROMANSCH: */ʤwˈok/ - /ʥjˈɛw/ <gieu>
+iˈɔkʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+iˈɔkʊ̃ > jˈɔkʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
+jˈɔkʊ̃ > jˈɔkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+jˈɔkʊ > jˈɔko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+jˈɔko > jˈɔɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+jˈɔɡo > jwˈoɡo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+jwˈoɡo > jwˈoːɡo	Lengthening of vowels in stressed, open syllables
+jwˈoːɡo > jwˈoːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+jwˈoːɣo > jwˈoːɣ	Loss of final unstressed vowels except /a/
+jwˈoːɣ > jwˈoːx	Final obstruent devoicing
+jwˈoːx > ʝwˈoːx	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 4: RHAETO-ROMANCE
+ʝwˈoːx > ʤwˈoːx	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+ʤwˈoːx > ʤwˈoːk	Fortition: /θ, x/ -> /t, k/
+STAGE 5: ROMANSCH
+ʤwˈoːk > ʤwˈok	Loss of Gallo-Romance vowel length except before /r/
+ʤwˈok		Final form
+
 "YOUNG": /iˈuwɛnɛ̃/ <iuvenem>
-	>ROMANSCH: */ʝˈivn/ - /ʥˈuvən/ <giuven>
+	>ROMANSCH: */ʤˈivn/ - /ʥˈuvən/ <giuven>
 iˈuwɛnɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 iˈuwɛnɛ̃ > iˈuβɛnɛ̃	Pre-vocalic /w/ -> /β/
@@ -706,11 +734,13 @@ STAGE 3: WESTERN ROMANCE
 jˈuvɛnɛ > jˈuvnɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 4: GALLO-ROMANCE
 jˈuvnɛ > jˈuvn	Loss of final unstressed vowels except /a/
-jˈuvn > ʝˈuvn	Palatal fortition: /j/ -> /ʝ/
-STAGE 5: ROMANSCH
-ʝˈuvn > ʝˈyvn	/u/ -> /y/
-ʝˈyvn > ʝˈivn	/y/ -> /i/
-ʝˈivn		Final form
+jˈuvn > ʝˈuvn	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 5: RHAETO-ROMANCE
+ʝˈuvn > ʤˈuvn	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+STAGE 6: ROMANSCH
+ʤˈuvn > ʤˈyvn	/u/ -> /y/
+ʤˈyvn > ʤˈivn	/y/ -> /i/
+ʤˈivn		Final form
 
 "TEAR": /ɫˈakrɪma/ <lacrima>
 	>ROMANSCH: */lˈaɣrəmə/ - /lˈarmə/ <larma>
@@ -780,7 +810,7 @@ mˈaːn > mˈan	Loss of Gallo-Romance vowel length except before /r/
 mˈan		Final form
 
 "MIDDLE": /mˈɛdiʊ̃/ <medium>
-	>ROMANSCH: */mjˈej/ - /mˈɛʦ/ <mez>
+	>ROMANSCH: */mjˈeʧ/ - /mˈɛʦ/ <mez>
 mˈɛdiʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ > mˈɛdjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
@@ -794,9 +824,12 @@ STAGE 4: GALLO-ROMANCE
 mˈɛjo > mjˈejo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 mjˈejo > mjˈeːjo	Lengthening of vowels in stressed, open syllables
 mjˈeːjo > mjˈeːj	Loss of final unstressed vowels except /a/
-STAGE 5: ROMANSCH
-mjˈeːj > mjˈej	Loss of Gallo-Romance vowel length except before /r/
-mjˈej		Final form
+mjˈeːj > mjˈeːç	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 5: RHAETO-ROMANCE
+mjˈeːç > mjˈeːʧ	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+STAGE 6: ROMANSCH
+mjˈeːʧ > mjˈeʧ	Loss of Gallo-Romance vowel length except before /r/
+mjˈeʧ		Final form
 
 "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
 	>ROMANSCH: */mˈil/ - /mˈiːli/ <milli>
@@ -1037,7 +1070,7 @@ pʎˈen > plˈen	/ʎ/ -> /l/ after /p, k, ɡ, f/
 plˈen		Final form
 
 "RAIN": /pɫˈʊwia/ <pluvia>
-	>ROMANSCH: */plˈijə/ - /plˈiəvʥə/ <plievgia>
+	>ROMANSCH: */plˈiʤə/ - /plˈiəvʥə/ <plievgia>
 pɫˈʊwia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwia > pɫˈʊβia	Pre-vocalic /w/ -> /β/
@@ -1052,12 +1085,14 @@ pʎˈʊvja > pʎˈovja	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 5: GALLO-ROMANCE
 pʎˈovja > pʎˈoja	Loss of intervocalic /v/ adjacent to rounded vowel
 pʎˈoja > pʎˈuja	/oj/ -> /uj/
-STAGE 6: ROMANSCH
-pʎˈuja > plˈuja	/ʎ/ -> /l/ after /p, k, ɡ, f/
-plˈuja > plˈyja	/u/ -> /y/
-plˈyja > plˈija	/y/ -> /i/
-plˈija > plˈijə	Unstressed vowels are reduced to /ə/
-plˈijə		Final form
+STAGE 6: RHAETO-ROMANCE
+pʎˈuja > pʎˈuʤa	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+STAGE 7: ROMANSCH
+pʎˈuʤa > plˈuʤa	/ʎ/ -> /l/ after /p, k, ɡ, f/
+plˈuʤa > plˈyʤa	/u/ -> /y/
+plˈyʤa > plˈiʤa	/y/ -> /i/
+plˈiʤa > plˈiʤə	Unstressed vowels are reduced to /ə/
+plˈiʤə		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>ROMANSCH: */kwˈatrə/ - /kuˈaːtər/ <quatter>
@@ -1219,7 +1254,7 @@ veˈeːr > vəˈeːr	Unstressed vowels are reduced to /ə/
 vəˈeːr		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>ROMANSCH: */vəjˈent/ - /vˈɛnʨ/ <ventg>
+	>ROMANSCH: */vəʤˈent/ - /vˈɛnʨ/ <ventg>
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ -> /β/
@@ -1233,9 +1268,11 @@ STAGE 4: WESTERN ROMANCE
 vijˈɪnti > vijˈenti	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 5: GALLO-ROMANCE
 vijˈenti > vijˈent	Loss of final unstressed vowels except /a/
-STAGE 6: ROMANSCH
-vijˈent > vəjˈent	Unstressed vowels are reduced to /ə/
-vəjˈent		Final form
+STAGE 6: RHAETO-ROMANCE
+vijˈent > viʤˈent	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+STAGE 7: ROMANSCH
+viʤˈent > vəʤˈent	Unstressed vowels are reduced to /ə/
+vəʤˈent		Final form
 
 "LIFE": /wˈiːtã/ <vītam>
 	>ROMANSCH: */vˈiðə/ - /vˈitə/ <vita>

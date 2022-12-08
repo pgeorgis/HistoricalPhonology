@@ -322,12 +322,13 @@ def GalloRomance(word):
     )
 
     #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants
+    #/j/ -> /ç/ word finally after /i/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j'],
-        repls=['ʝ', 'ʝ'],
-        description='Palatal fortition: /j/ -> /ʝ/'
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', r'([ie]ː?)j$'],
+        repls=['ʝ', 'ʝ', r'\1ç'],
+        description='Palatal fortition: /j/ -> /ʝ~ç/'
     )
-
+    
     return word
 
 def IberianRomance(word):
@@ -976,8 +977,14 @@ def OccitanoRomance(word):
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ'], description='De-geminate consonants')
 
-    #Fortition: Intervocalic /j/ -> /ʝ/
-    word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
+    #Palatal fortition: Intervocalic /j/ -> /ʝ/
+    # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
+    # word.sub('ç', 'ʧ')
+    word.multisub(
+        patterns=[r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', 'ç', 'ʝ'],
+        repls=[r'\1ʝ', 'ʧ', 'ʤ'],
+        description='Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/'
+    )
 
     #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
     word.multisub(
@@ -1236,7 +1243,12 @@ def OldFrench(word):
 
     # /c, ɟ/ -> /j/ when preceded by a consonant
     # /c, ɟ/ -> /ʧ, ʤ/ elsewhere
-    word.sub('(?<=[^aeɛəioɔu])[cɟ]', 'j', description='/c, ɟ/ -> /j/ when preceded by a consonant')
+    #word.sub('(?<=[^aeɛəioɔu])[cɟ]', 'j', description='/c, ɟ/ -> /j/ when preceded by a consonant')
+    word.multisub(
+        patterns=['(?<=[^aeɛəioɔu])[cɟç]', '[cɟç]$'], 
+        repls=['j', 'j'],
+        description='Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally'
+    )
     word.multisub(
         patterns=['c', 'ɟ'], 
         repls=['ʧ', 'ʤ'], 
@@ -1705,6 +1717,15 @@ def ModernFrench(word, metropolitan=True):
 
 def RhaetoRomance(word):
     word.set_stage('Rhaeto-Romance')
+
+    #Palatal fortition: Intervocalic /j/ -> /ʝ/
+    # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
+    # word.sub('ç', 'ʧ')
+    word.multisub(
+        patterns=[r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', 'ç', 'ʝ'],
+        repls=[r'\1ʝ', 'ʧ', 'ʤ'],
+        description='Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/'
+    )
 
     #Fortition: /θ, x/ -> /t, k/
     word.multisub(

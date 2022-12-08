@@ -2025,6 +2025,9 @@ def SouthernItaloDalmatian(word):
         description='Labial palatalization: /pj, bj, mbj/ -> /kj, j, nʤ/'
     )
 
+    #/ʣ/ merged with /ʦ/, except after /n/
+    word.sub('(?<!n)ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/, except after /n/')
+
     return word
 
 def Neapolitan(word):
@@ -2278,7 +2281,7 @@ def Aromanian(word):
     word.sub('awi', 'aj')
 
     #Syncope of final /u/, except where this would cause a final consonant cluster
-    word.sub('u$', '', exception=['[^ˈaeəiɨou̯]{2,}$'], description='Syncope of final /u/, except where this would cause a final consonant cluster')
+    word.sub('u$', '', exception=['[^ˈaeəiɨou̯]{2,}$', '[ʦʣ]$'], description='Syncope of final /u/, except where this would cause a final consonant cluster')
 
     return word
 

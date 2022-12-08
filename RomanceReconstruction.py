@@ -2030,6 +2030,13 @@ def SouthernItaloDalmatian(word):
 def Neapolitan(word):
     word.set_stage('Neapolitan')
 
+    #Palatal strengthening: /ɡj, nʤ/ -> /j, ɲɲ/
+    word.multisub(
+        patterns=['(?<![nŋ])ɡj', 'nʤ'],
+        repls=['j', 'ɲɲ'],
+        description='Palatal strengthening: /ɡj, nʤ/ -> /j, ɲɲ/'
+    )
+
     #/m/ always geminated intervocalically
     word.sub('(?<=[aeɛəioɔu])m(?=ˈ?[aeɛəioɔu])', 'mm', description='/m/ always geminated intervocalically')
 
@@ -2050,9 +2057,6 @@ def Neapolitan(word):
         repls=['k', r'\1ɡ'],
         description='/kw, ɡw/ -> /k, ɡ/'
     )
-
-    #/nʤ/ -> /ɲɲ/
-    word.sub('nʤ', 'ɲɲ')
 
     #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
     word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/')

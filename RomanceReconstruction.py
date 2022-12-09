@@ -299,7 +299,7 @@ def GalloRomance(word):
 
     #Syllable-final /k/ -> /x/
     #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
-    word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')
+    #word.sub(r'^(.*[^ŋk])k(?![ˈaeɛəioɔuk])', r'\1x', description='Syllable-final /k/ -> /x/')
 
     #Loss of intervocalic /v/ or /β/ adjacent to rounded vowel
     word.multisub(
@@ -329,10 +329,8 @@ def GalloRomance(word):
         description='Palatal fortition: /j/ -> /ʝ~ç/'
     )
 
-    #Final /x/ -> (-> /k/ -> ) /c/
-    #word.sub('(?<![nŋ])x$', 'k', description='Final /x/ -> /k/')
-    #word.sub('(?<![nŋ])k$', 'c', description='Final /k/ -> /c/')
-    word.sub('(?<![nŋk])[kx]$', 'c', description='Final /x/ -> /c/')
+    #Final /k/ -> /c/
+    word.sub('(?<![nŋk])k$', 'c', description='Final /k/ -> /c/')
     
     return word
 

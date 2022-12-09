@@ -1,4 +1,4 @@
-OCCITAN: 68.5% [135/197] (average 6.8 changes)
+OCCITAN: 69.0% [136/197] (average 6.8 changes)
 
 "STRIKE": /kˈɔɫpʊ̃/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -995,21 +995,6 @@ STAGE 4: GALLO-ROMANCE
 sˈaŋɡɛ > sˈaŋɡ	Loss of final unstressed vowels except /a/
 sˈaŋɡ > sˈaŋk	Final obstruent devoicing
 sˈaŋk		Final form
-
-"WISE": /sˈapɪdʊ̃/ <sapidum>
-	>OCCITAN: */sˈaβðe/ - /sˈaβi/ <savi>
-sˈapɪdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-sˈabðo > sˈabð	Loss of final unstressed vowels except /a/
-sˈabð > sˈaβð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-sˈaβð > sˈaβðe	Resolve word-final clusters by inserting /e/
-sˈaβðe		Final form
 
 "KNOWN": /sapˈuːtʊ̃/ <sapūtum>
 	>OCCITAN: */saˈyt/ - /sawpˈyt/ <sauput>
@@ -3121,6 +3106,24 @@ sˈapʲa > sˈapja	Loss of remaining palatalization
 STAGE 4: OCCITAN
 sˈapja > sˈapjɔ	Word-final unstressed /a/ -> /ɔ/
 sˈapjɔ		Final form
+
+"WISE": /sˈapɪdʊ̃/ <sapidum>
+	>OCCITAN: /sˈaβi/ <savi> (10 changes)
+sˈapɪdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+sˈabðo > sˈabjo	/Cð/ clusters reduced to /Cj/
+sˈabjo > sˈabj	Loss of final unstressed vowels except /a/
+sˈabj > sˈaβj	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+sˈaβj > sˈaβje	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+sˈaβje > sˈaβi	Word-final /je/ -> /Ci/
+sˈaβi		Final form
 
 "SAFE": /seːkˈuːrʊ̃/ <sēcūrum>
 	>OCCITAN: /seɣˈy/ <segur> (12 changes)

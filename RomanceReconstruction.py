@@ -255,6 +255,9 @@ def GalloRomance(word):
     #Word-medial labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=.[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Word-medial labials are palatalized adjacent to pre-vocalic /j/')
 
+    #/Cð/ clusters reduced to /Cj/
+    word.sub('(?<=[pbtdkɡ])ð', 'j', description='/Cð/ clusters reduced to /Cj/')
+
     #Loss of final unstressed vowels except /a/
     word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
 

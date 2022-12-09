@@ -1,4 +1,4 @@
-OCCITAN: 70.1% [138/197] (average 6.8 changes)
+OCCITAN: 70.6% [139/197] (average 6.8 changes)
 
 "STRIKE": /kˈɔɫpʊ̃/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -233,15 +233,6 @@ STAGE 4: OCCITANO-ROMANCE
 dˈiːx > dˈiːk	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
 dˈiːk > dˈik	Loss of Gallo-Romance vowel length
 dˈik		Final form
-
-"DAY": /dˈieːs/ <diēs>
-	>OCCITAN: */dˈis/ - /dˈiɔ/ <dia>
-dˈieːs		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈieːs > dˈies	Loss of vowel length distinctions
-STAGE 2: ITALO-WESTERN ROMANCE
-dˈies > dˈis	Loss of intertonic /e/
-dˈis		Final form
 
 "FINGER": /dˈɪɡɪtʊ̃/ <digitum>
 	>OCCITAN: */dˈeʧ/ - /dˈet~dˈit/ <det~dit>
@@ -1097,6 +1088,17 @@ STAGE 5: OCCITAN
 arʒˈilla > arʒˈila	Degemination of /l, n/
 arʒˈila > arʒˈilɔ	Word-final unstressed /a/ -> /ɔ/
 arʒˈilɔ		Final form
+
+"DAY": /dˈia/ <*dia>
+	>OCCITAN: /dˈiɔ/ <dia> (3 changes)
+dˈia		Etymon
+STAGE 1: GALLO-ROMANCE
+dˈia > dˈiːa	Lengthening of vowels in stressed, open syllables
+STAGE 2: OCCITANO-ROMANCE
+dˈiːa > dˈia	Loss of Gallo-Romance vowel length
+STAGE 3: OCCITAN
+dˈia > dˈiɔ	Word-final unstressed /a/ -> /ɔ/
+dˈiɔ		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>OCCITAN: /ɡˈat/ <gat> (4 changes)

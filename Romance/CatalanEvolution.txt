@@ -1,4 +1,4 @@
-CATALAN: 67.0% [136/203] (average 7.3 changes)
+CATALAN: 67.5% [137/203] (average 7.3 changes)
 
 "CLAY": /arɡˈiːlʲlʲã/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -241,15 +241,6 @@ dˈeos > dˈəos	Chain vowel shift: /e/ -> /ə/
 dˈəos > dˈɛos	Chain vowel shift: stressed /ə/ -> /ɛ/
 dˈɛos > dˈɛus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 dˈɛus		Final form
-
-"DAY": /dˈieːs/ <diēs>
-	>CATALAN: */dˈis/ - /dˈiə/ <dia>
-dˈieːs		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈieːs > dˈies	Loss of vowel length distinctions
-STAGE 2: ITALO-WESTERN ROMANCE
-dˈies > dˈis	Loss of intertonic /e/
-dˈis		Final form
 
 "FINGER": /dˈɪɡɪtʊ̃/ <digitum>
 	>CATALAN: */dˈɛjt/ - /dˈit/ <dit>
@@ -1261,6 +1252,17 @@ STAGE 7: CATALAN
 vˈoʣ > bˈoʣ	Betacism: merger of /v/ with /b~β/
 bˈoʣ > bˈow	/ʣ/ -> /w/ in syllable coda
 bˈow		Final form
+
+"DAY": /dˈia/ <*dia>
+	>CATALAN: /dˈiə/ <dia> (3 changes)
+dˈia		Etymon
+STAGE 1: GALLO-ROMANCE
+dˈia > dˈiːa	Lengthening of vowels in stressed, open syllables
+STAGE 2: OCCITANO-ROMANCE
+dˈiːa > dˈia	Loss of Gallo-Romance vowel length
+STAGE 3: CATALAN
+dˈia > dˈiə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+dˈiə		Final form
 
 "CAT_2": /ɡˈattʊ̃/ <*gattum>
 	>CATALAN: /ɡˈat/ <gat> (4 changes)

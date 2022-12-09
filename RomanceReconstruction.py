@@ -1889,8 +1889,8 @@ def ItaloDalmatian(word):
 
     #Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ -> /ʦ, ʣ, ʧ, ʤ/
     word.multisub(
-        patterns=['skʲ', 'kʲ', 'ɡʲ', 'tʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
-        repls=['ʃ', 'ʧ', 'ʤ', 'ʦ', 'ʣ', r'\1\1'],
+        patterns=['skʲ', 'kʲ', 'ɡʲ', '^tʲ', 'tʲ', '^dʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
+        repls=['ʃ', 'ʧ', 'ʤ', 'ʧ', 'ʦ', 'ʤ', 'ʣ', r'\1\1'],
         description='Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/'
     )
 

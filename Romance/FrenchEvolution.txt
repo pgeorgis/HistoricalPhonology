@@ -1,4 +1,4 @@
-FRENCH: 86.0% [185/215] (average 11.3 changes)
+FRENCH: 85.6% [184/215] (average 11.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -44,7 +44,7 @@ aɣˈuːʎa > aɣˈuʎa	Loss of Gallo-Romance vowel length
 aɣˈuʎa > aɣˈyʎa	/u/ -> /y/
 aɣˈyʎa > aɣˈyʎə	Unstressed /a/ -> /ə/
 STAGE 6: OLD FRENCH
-aɣˈyʎə > aˈyʎə	Loss of velar fricatives /ɣ, x/
+aɣˈyʎə > aˈyʎə	Loss of velar fricatives /ɣ, x, ç/
 aˈyʎə > ayʎə	Loss of distinctive stress
 STAGE 7: LATE OLD FRENCH
 ayʎə > yːʎə	Resolution of hiatus and double vowels
@@ -67,8 +67,8 @@ STAGE 3: WESTERN ROMANCE
 ajˈuto > ajˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 4: GALLO-ROMANCE
 ajˈudo > ajˈuːdo	Lengthening of vowels in stressed, open syllables
-ajˈuːdo > ajˈuːðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-ajˈuːðo > ajˈuːð	Loss of final unstressed vowels except /a/
+ajˈuːdo > ajˈuːd	Loss of final unstressed vowels except /a/
+ajˈuːd > ajˈuːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 ajˈuːð > ajˈuːθ	Final obstruent devoicing
 STAGE 5: EARLY OLD FRENCH
 ajˈuːθ > ajˈuθ	Loss of Gallo-Romance vowel length
@@ -397,7 +397,7 @@ lɥitə > lɥit	Elision of final /ə/ except after illicit consonant clusters
 lɥit		Final form
 
 "MIDDLE": /mˈɛdiʊ̃/ <medium>
-	>FRENCH: */mjwa/ - /mi/ <mi->
+	>FRENCH: */mje/ - /mi/ <mi->
 mˈɛdiʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ > mˈɛdjʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
@@ -413,16 +413,11 @@ mjˈejo > mjˈeːjo	Lengthening of vowels in stressed, open syllables
 mjˈeːjo > mjˈeːj	Loss of final unstressed vowels except /a/
 mjˈeːj > mjˈeːç	Palatal fortition: /j/ -> /ʝ~ç/
 STAGE 5: EARLY OLD FRENCH
-mjˈeːç > mjˈeːj	Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally
-mjˈeːj > mjˈej	Loss of Gallo-Romance vowel length
+mjˈeːç > mjˈeç	Loss of Gallo-Romance vowel length
 STAGE 6: OLD FRENCH
-mjˈej > mjˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-mjˈoj > mjoj	Loss of distinctive stress
-STAGE 7: LATE OLD FRENCH
-mjoj > mjwɛ	/oj, ɔj/ -> /wɛ/
-STAGE 8: EARLY MODERN FRENCH
-mjwɛ > mjwa	/wɛ/ -> /wa/
-mjwa		Final form
+mjˈeç > mjˈe	Loss of velar fricatives /ɣ, x, ç/
+mjˈe > mje	Loss of distinctive stress
+mje		Final form
 
 "CRUMB": /mˈiːkã/ <mīcam>
 	>FRENCH: */mwa/ - /mi/ <mie>
@@ -532,7 +527,7 @@ ovej > ovɛj	Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/
 ovɛj		Final form
 
 "LITTLE": /pˈau̯kʊ̃/ <paucum>
-	>FRENCH: */po/ - /pø/ <peu>
+	>FRENCH: */pwa/ - /pø/ <peu>
 pˈau̯kʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯kʊ̃ > pˈau̯kʊ	Loss of vowel nasalization
@@ -542,14 +537,17 @@ pˈau̯ko > pˈawko	/au̯/ -> /aw/
 STAGE 3: GALLO-ROMANCE
 pˈawko > pˈawk	Loss of final unstressed vowels except /a/
 pˈawk > pˈawx	Syllable-final /k/ -> /x/
+pˈawx > pˈawc	Final /x/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-pˈawx > pˈɔx	/aw/ -> /ɔ/
+pˈawc > pˈawj	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+pˈawj > pˈɔj	/aw/ -> /ɔ/
 STAGE 5: OLD FRENCH
-pˈɔx > pˈɔ	Loss of velar fricatives /ɣ, x/
-pˈɔ > pɔ	Loss of distinctive stress
-STAGE 6: MODERN METROPOLITAN FRENCH
-pɔ > po	Metropolitan merger of word final /ɔ/ with /o/
-po		Final form
+pˈɔj > pɔj	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+pɔj > pwɛ	/oj, ɔj/ -> /wɛ/
+STAGE 7: EARLY MODERN FRENCH
+pwɛ > pwa	/wɛ/ -> /wa/
+pwa		Final form
 
 "POOR": /pˈau̯pɛrɛ̃/ <pauperem>
 	>FRENCH: */pɔpʁ/ - /povʁ/ <pauvre>
@@ -586,7 +584,7 @@ STAGE 4: EARLY OLD FRENCH
 pˈɛrseɣa > pˈɛrsɣa	Second intertonic vowel loss
 pˈɛrsɣa > pˈɛrsɣə	Unstressed /a/ -> /ə/
 STAGE 5: OLD FRENCH
-pˈɛrsɣə > pˈɛrsə	Loss of velar fricatives /ɣ, x/
+pˈɛrsɣə > pˈɛrsə	Loss of velar fricatives /ɣ, x, ç/
 pˈɛrsə > pɛrsə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 pɛrsə > pɛʁsə	/r/ -> /ʁ/
@@ -655,8 +653,8 @@ pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 pˈotʲo > pˈodʲo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 pˈodʲo > pˈoːdʲo	Lengthening of vowels in stressed, open syllables
-pˈoːdʲo > pˈoːʣʲo	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-pˈoːʣʲo > pˈoːʣʲ	Loss of final unstressed vowels except /a/
+pˈoːdʲo > pˈoːdʲ	Loss of final unstressed vowels except /a/
+pˈoːdʲ > pˈoːʣʲ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: EARLY OLD FRENCH
 pˈoːʣʲ > pˈoːjʣʲ	Palatalization spreading: /VCʲ/ -> /VjCʲ/
 pˈoːjʣʲ > pˈoːjʣ	Loss of remaining palatalization
@@ -729,6 +727,33 @@ sɛ̃t > sɑ̃t	/ẽ, ɛ̃/ -> /ɑ̃/ in (early) closed syllables
 STAGE 8: EARLY MODERN FRENCH
 sɑ̃t > sɑ̃	Deletion of most final consonants
 sɑ̃		Final form
+
+"WISE": /sˈapɪdʊ̃/ <sapidum>
+	>FRENCH: */so/ - /saʒ/ <sage>
+sˈapɪdʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+sˈabðo > sˈabð	Loss of final unstressed vowels except /a/
+sˈabð > sˈaβð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+sˈaβð > sˈaβðe	Resolve word-final clusters by inserting /e/
+STAGE 4: EARLY OLD FRENCH
+sˈaβðe > sˈawðe	/β/ -> /w/ in syllable coda
+sˈawðe > sˈɔðe	/aw/ -> /ɔ/
+sˈɔðe > sˈɔːðe	/ɔ/ lengthened before voiced fricatives
+STAGE 5: OLD FRENCH
+sˈɔːðe > sˈɔːe	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+sˈɔːe > sˈɔːə	Unstressed /e/ -> /ə/
+sˈɔːə > sɔːə	Loss of distinctive stress
+STAGE 6: MIDDLE FRENCH
+sɔːə > soə	/ɔː/ -> /o/
+STAGE 7: MODERN FRENCH
+soə > so	Elision of final /ə/ except after illicit consonant clusters
+so		Final form
 
 "BEAR": /ˈʊrsʊ̃/ <ursum>
 	>FRENCH: */uʁ/ - /uʁs/ <ours>
@@ -881,8 +906,8 @@ STAGE 2: WESTERN ROMANCE
 ɛstˈatɛ > ɛstˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 ɛstˈadɛ > ɛstˈaːdɛ	Lengthening of vowels in stressed, open syllables
-ɛstˈaːdɛ > ɛstˈaːðɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-ɛstˈaːðɛ > ɛstˈaːð	Loss of final unstressed vowels except /a/
+ɛstˈaːdɛ > ɛstˈaːd	Loss of final unstressed vowels except /a/
+ɛstˈaːd > ɛstˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 ɛstˈaːð > ɛstˈaːθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
 ɛstˈaːθ > ɛstˈaθ	Loss of Gallo-Romance vowel length
@@ -1139,7 +1164,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: NORTHERN GALLO-ROMANCE
 ˈawka > ˈawca	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 3: EARLY OLD FRENCH
-ˈawca > ˈawja	Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally
+ˈawca > ˈawja	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
 ˈawja > ˈɔja	/aw/ -> /ɔ/
 ˈɔja > ˈɔjə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
@@ -1545,8 +1570,8 @@ STAGE 2: WESTERN ROMANCE
 kapˈɪllʊ > kapˈello	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 kapˈello > kabˈello	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
-kabˈello > kaβˈello	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-kaβˈello > kaβˈell	Loss of final unstressed vowels except /a/
+kabˈello > kabˈell	Loss of final unstressed vowels except /a/
+kabˈell > kaβˈell	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: NORTHERN GALLO-ROMANCE
 kaβˈell > caβˈell	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 5: EARLY OLD FRENCH
@@ -1599,8 +1624,8 @@ STAGE 2: WESTERN ROMANCE
 kaptʲˈarɛ > katʲtʲˈarɛ	Simplification of consonant clusters
 STAGE 3: GALLO-ROMANCE
 katʲtʲˈarɛ > katʲtʲˈaːrɛ	Lengthening of vowels in stressed, open syllables
-katʲtʲˈaːrɛ > kaʦʲʦʲˈaːrɛ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-kaʦʲʦʲˈaːrɛ > kaʦʲʦʲˈaːr	Loss of final unstressed vowels except /a/
+katʲtʲˈaːrɛ > katʲtʲˈaːr	Loss of final unstressed vowels except /a/
+katʲtʲˈaːr > kaʦʲʦʲˈaːr	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: NORTHERN GALLO-ROMANCE
 kaʦʲʦʲˈaːr > caʦʲʦʲˈaːr	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 5: EARLY OLD FRENCH
@@ -1630,8 +1655,8 @@ kˈapʊ > kˈapo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 kˈapo > kˈabo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 kˈabo > kˈaːbo	Lengthening of vowels in stressed, open syllables
-kˈaːbo > kˈaːβo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-kˈaːβo > kˈaːβ	Loss of final unstressed vowels except /a/
+kˈaːbo > kˈaːb	Loss of final unstressed vowels except /a/
+kˈaːb > kˈaːβ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: NORTHERN GALLO-ROMANCE
 kˈaːβ > cˈaːβ	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 5: EARLY OLD FRENCH
@@ -2159,7 +2184,7 @@ dɑ̃t > dɑ̃	Deletion of most final consonants
 dɑ̃		Final form
 
 "SAY-1SG": /dˈiːkoː/ <dīcō>
-	>FRENCH: /di/ <dis> (9 changes)
+	>FRENCH: /di/ <dis> (10 changes)
 dˈiːkoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiːkoː > dˈiko	Loss of vowel length distinctions
@@ -2167,13 +2192,14 @@ STAGE 2: WESTERN ROMANCE
 dˈiko > dˈiɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 dˈiɡo > dˈiːɡo	Lengthening of vowels in stressed, open syllables
-dˈiːɡo > dˈiːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-dˈiːɣo > dˈiːɣ	Loss of final unstressed vowels except /a/
-dˈiːɣ > dˈiːx	Final obstruent devoicing
+dˈiːɡo > dˈiːɡ	Loss of final unstressed vowels except /a/
+dˈiːɡ > dˈiːk	Final obstruent devoicing
+dˈiːk > dˈiːc	Final /x/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-dˈiːx > dˈix	Loss of Gallo-Romance vowel length
+dˈiːc > dˈiːç	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+dˈiːç > dˈiç	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
-dˈix > dˈi	Loss of velar fricatives /ɣ, x/
+dˈiç > dˈi	Loss of velar fricatives /ɣ, x, ç/
 dˈi > di	Loss of distinctive stress
 di		Final form
 
@@ -2303,8 +2329,8 @@ STAGE 2: WESTERN ROMANCE
 drakˈonɛ > draɡˈonɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 draɡˈonɛ > draɡˈoːnɛ	Lengthening of vowels in stressed, open syllables
-draɡˈoːnɛ > draɣˈoːnɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-draɣˈoːnɛ > draɣˈoːn	Loss of final unstressed vowels except /a/
+draɡˈoːnɛ > draɡˈoːn	Loss of final unstressed vowels except /a/
+draɡˈoːn > draɣˈoːn	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: EARLY OLD FRENCH
 draɣˈoːn > draɣˈon	Loss of Gallo-Romance vowel length
 draɣˈon > draɣˈõn	Vowel nasalization
@@ -2488,8 +2514,8 @@ fˈikatʊ > fˈikato	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 fˈikato > fˈiɡado	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 fˈiɡado > fˈiːɡado	Lengthening of vowels in stressed, open syllables
-fˈiːɡado > fˈiːɣaðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-fˈiːɣaðo > fˈiːɣað	Loss of final unstressed vowels except /a/
+fˈiːɡado > fˈiːɡad	Loss of final unstressed vowels except /a/
+fˈiːɡad > fˈiːɣað	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 fˈiːɣað > fˈiːɣaθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
 fˈiːɣaθ > fˈiɣaθ	Loss of Gallo-Romance vowel length
@@ -2595,7 +2621,7 @@ flœr > flœʁ	/r/ -> /ʁ/
 flœʁ		Final form
 
 "FIRE": /fˈɔkʊ̃/ <focum>
-	>FRENCH: /fø/ <feu> (14 changes)
+	>FRENCH: /fø/ <feu> (15 changes)
 fˈɔkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔkʊ̃ > fˈɔkʊ	Loss of vowel nasalization
@@ -2605,13 +2631,14 @@ fˈɔko > fˈɔɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 fˈɔɡo > fwˈoɡo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 fwˈoɡo > fwˈoːɡo	Lengthening of vowels in stressed, open syllables
-fwˈoːɡo > fwˈoːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-fwˈoːɣo > fwˈoːɣ	Loss of final unstressed vowels except /a/
-fwˈoːɣ > fwˈoːx	Final obstruent devoicing
+fwˈoːɡo > fwˈoːɡ	Loss of final unstressed vowels except /a/
+fwˈoːɡ > fwˈoːk	Final obstruent devoicing
+fwˈoːk > fwˈoːc	Final /x/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-fwˈoːx > fwˈox	Loss of Gallo-Romance vowel length
+fwˈoːc > fwˈoːç	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+fwˈoːç > fwˈoç	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
-fwˈox > fwˈo	Loss of velar fricatives /ɣ, x/
+fwˈoç > fwˈo	Loss of velar fricatives /ɣ, x, ç/
 fwˈo > fwˈe	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 fwˈe > fwe	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -2706,8 +2733,8 @@ frˈatrɛ̃ > frˈatrɛ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 frˈatrɛ > frˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
-frˈadrɛ > frˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-frˈaðrɛ > frˈaðr	Loss of final unstressed vowels except /a/
+frˈadrɛ > frˈadr	Loss of final unstressed vowels except /a/
+frˈadr > frˈaðr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 frˈaðr > frˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
 frˈaðre > frˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
@@ -2721,7 +2748,7 @@ fʁɛʁə > fʁɛʁ	Elision of final /ə/ except after illicit consonant cluster
 fʁɛʁ		Final form
 
 "COLD": /frˈiːɡɪdʊ̃/ <frīgidum>
-	>FRENCH: /fʁwa/ <froid> (18 changes)
+	>FRENCH: /fʁwa/ <froid> (19 changes)
 frˈiːɡɪdʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 frˈiːɡɪdʊ̃ > frˈiɡɪdʊ̃	Loss of vowel length distinctions
@@ -2734,12 +2761,13 @@ frˈijɪdʊ > frˈijedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 frˈijedo > frˈijeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 frˈijeðo > frˈijðo	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 4: GALLO-ROMANCE
-frˈijðo > frˈijo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-frˈijo > frˈij	Loss of final unstressed vowels except /a/
-frˈij > frˈiç	Palatal fortition: /j/ -> /ʝ~ç/
+frˈijðo > frˈijð	Loss of final unstressed vowels except /a/
+frˈijð > frˈijθ	Final obstruent devoicing
 STAGE 5: EARLY OLD FRENCH
-frˈiç > frˈij	Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally
+frˈijθ > frˈijθʲ	Palatalization spreading: /jC/ -> /jCʲ/
+frˈijθʲ > frˈijθ	Loss of remaining palatalization
 STAGE 6: OLD FRENCH
+frˈijθ > frˈij	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 frˈij > frˈej	Lowering of /i/ to /e/ before /j/ word medially
 frˈej > frˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 frˈoj > froj	Loss of distinctive stress
@@ -3040,7 +3068,7 @@ iːl > il	Loss of long vowels except /ɛː/
 il		Final form
 
 "GAME": /iˈɔkʊ̃/ <iocum>
-	>FRENCH: /ʒø/ <jeu> (18 changes)
+	>FRENCH: /ʒø/ <jeu> (19 changes)
 iˈɔkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 iˈɔkʊ̃ > jˈɔkʊ̃	Diphthongization: /[iɪe]V/ -> /jV/
@@ -3051,15 +3079,16 @@ jˈɔko > jˈɔɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 jˈɔɡo > jwˈoɡo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 jwˈoɡo > jwˈoːɡo	Lengthening of vowels in stressed, open syllables
-jwˈoːɡo > jwˈoːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-jwˈoːɣo > jwˈoːɣ	Loss of final unstressed vowels except /a/
-jwˈoːɣ > jwˈoːx	Final obstruent devoicing
-jwˈoːx > ʝwˈoːx	Palatal fortition: /j/ -> /ʝ~ç/
+jwˈoːɡo > jwˈoːɡ	Loss of final unstressed vowels except /a/
+jwˈoːɡ > jwˈoːk	Final obstruent devoicing
+jwˈoːk > ʝwˈoːk	Palatal fortition: /j/ -> /ʝ~ç/
+ʝwˈoːk > ʝwˈoːc	Final /x/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-ʝwˈoːx > ʤwˈoːx	Fortition: /ʝ/ -> /ʤ/
-ʤwˈoːx > ʤwˈox	Loss of Gallo-Romance vowel length
+ʝwˈoːc > ʤwˈoːc	Fortition: /ʝ/ -> /ʤ/
+ʤwˈoːc > ʤwˈoːç	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+ʤwˈoːç > ʤwˈoç	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
-ʤwˈox > ʤwˈo	Loss of velar fricatives /ɣ, x/
+ʤwˈoç > ʤwˈo	Loss of velar fricatives /ɣ, x, ç/
 ʤwˈo > ʤwˈe	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 ʤwˈe > ʤwe	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -3146,7 +3175,7 @@ STAGE 4: EARLY OLD FRENCH
 lˈaɣrema > lˈaɣrma	Second intertonic vowel loss
 lˈaɣrma > lˈaɣrmə	Unstressed /a/ -> /ə/
 STAGE 5: OLD FRENCH
-lˈaɣrmə > lˈarmə	Loss of velar fricatives /ɣ, x/
+lˈaɣrmə > lˈarmə	Loss of velar fricatives /ɣ, x, ç/
 lˈarmə > larmə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 larmə > laʁmə	/r/ -> /ʁ/
@@ -3325,7 +3354,7 @@ lwˈoːɣos > lwˈoɣos	Loss of Gallo-Romance vowel length
 lwˈoɣos > lwˈowɣos	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or sonorant
 lwˈowɣos > lwˈowɣs	Loss of unstressed post-tonic /o/
 STAGE 5: OLD FRENCH
-lwˈowɣs > lwˈows	Loss of velar fricatives /ɣ, x/
+lwˈowɣs > lwˈows	Loss of velar fricatives /ɣ, x, ç/
 lwˈows > lwˈews	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 lwˈews > lwews	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -3429,8 +3458,8 @@ mˈatrɛ̃ > mˈatrɛ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 mˈatrɛ > mˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
-mˈadrɛ > mˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-mˈaðrɛ > mˈaðr	Loss of final unstressed vowels except /a/
+mˈadrɛ > mˈadr	Loss of final unstressed vowels except /a/
+mˈadr > mˈaðr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 mˈaðr > mˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
 mˈaðre > mˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
@@ -3457,8 +3486,8 @@ STAGE 3: WESTERN ROMANCE
 mejtˈatɛ > mejtˈadɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 4: GALLO-ROMANCE
 mejtˈadɛ > mejtˈaːdɛ	Lengthening of vowels in stressed, open syllables
-mejtˈaːdɛ > mejtˈaːðɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-mejtˈaːðɛ > mejtˈaːð	Loss of final unstressed vowels except /a/
+mejtˈaːdɛ > mejtˈaːd	Loss of final unstressed vowels except /a/
+mejtˈaːd > mejtˈaːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 mejtˈaːð > mejtˈaːθ	Final obstruent devoicing
 STAGE 5: EARLY OLD FRENCH
 mejtˈaːθ > mejtʲˈaːθ	Palatalization spreading: /jC/ -> /jCʲ/
@@ -3578,7 +3607,7 @@ newkˈaːrɛ > newkˈaːr	Loss of final unstressed vowels except /a/
 STAGE 4: NORTHERN GALLO-ROMANCE
 newkˈaːr > newcˈaːr	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 5: EARLY OLD FRENCH
-newcˈaːr > newjˈaːr	Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally
+newcˈaːr > newjˈaːr	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
 newjˈaːr > nevjˈaːr	/w/ -> /v/ in syllable coda
 nevjˈaːr > neʤˈaːr	Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/
 neʤˈaːr > neʤjˈɛːr	Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/
@@ -3617,7 +3646,7 @@ nɥit > nɥi	Deletion of most final consonants
 nɥi		Final form
 
 "KNOT": /nˈoːdʊ̃/ <nōdum>
-	>FRENCH: /nø/ <nœud> (13 changes)
+	>FRENCH: /nø/ <nœud> (14 changes)
 nˈoːdʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːdʊ̃ > nˈodʊ̃	Loss of vowel length distinctions
@@ -3627,12 +3656,13 @@ nˈodʊ > nˈodo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 nˈodo > nˈoðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 nˈoðo > nˈoːðo	Lengthening of vowels in stressed, open syllables
-nˈoːðo > nˈoːo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-nˈoːo > nˈoː	Loss of final unstressed vowels except /a/
+nˈoːðo > nˈoːð	Loss of final unstressed vowels except /a/
+nˈoːð > nˈoːθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
-nˈoː > nˈo	Loss of Gallo-Romance vowel length
-nˈo > nˈow	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or sonorant
+nˈoːθ > nˈoθ	Loss of Gallo-Romance vowel length
+nˈoθ > nˈowθ	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 5: OLD FRENCH
+nˈowθ > nˈow	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 nˈow > nˈew	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 nˈew > new	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -3776,8 +3806,8 @@ STAGE 2: WESTERN ROMANCE
 ɔbɛrˈarʲo > ɔbrˈarʲo	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: GALLO-ROMANCE
 ɔbrˈarʲo > ɔbrˈaːrʲo	Lengthening of vowels in stressed, open syllables
-ɔbrˈaːrʲo > ɔβrˈaːrʲo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-ɔβrˈaːrʲo > ɔβrˈaːrʲ	Loss of final unstressed vowels except /a/
+ɔbrˈaːrʲo > ɔbrˈaːrʲ	Loss of final unstressed vowels except /a/
+ɔbrˈaːrʲ > ɔβrˈaːrʲ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: EARLY OLD FRENCH
 ɔβrˈaːrʲ > oβrˈaːrʲ	/ɔ/ raised to /o/ before /β/
 oβrˈaːrʲ > ovrˈaːrʲ	/β/ -> /v/, except after /r, l/ -> /b/
@@ -3865,8 +3895,8 @@ palˈatʲʊ > palˈatʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 palˈatʲo > palˈadʲo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 palˈadʲo > palˈaːdʲo	Lengthening of vowels in stressed, open syllables
-palˈaːdʲo > palˈaːʣʲo	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-palˈaːʣʲo > palˈaːʣʲ	Loss of final unstressed vowels except /a/
+palˈaːdʲo > palˈaːdʲ	Loss of final unstressed vowels except /a/
+palˈaːdʲ > palˈaːʣʲ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: EARLY OLD FRENCH
 palˈaːʣʲ > palˈaːjʣʲ	Palatalization spreading: /VCʲ/ -> /VjCʲ/
 palˈaːjʣʲ > palˈaːjʣ	Loss of remaining palatalization
@@ -3931,8 +3961,8 @@ pˈatrɛ̃ > pˈatrɛ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 pˈatrɛ > pˈadrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
-pˈadrɛ > pˈaðrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-pˈaðrɛ > pˈaðr	Loss of final unstressed vowels except /a/
+pˈadrɛ > pˈadr	Loss of final unstressed vowels except /a/
+pˈadr > pˈaðr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 pˈaðr > pˈaðre	Resolve word-final clusters by inserting /e/
 STAGE 4: OLD FRENCH
 pˈaðre > pˈajre	Lenition of pre-consonantal /ð, ɣ/ -> /j/
@@ -3946,7 +3976,7 @@ pɛʁə > pɛʁ	Elision of final /ə/ except after illicit consonant clusters
 pɛʁ		Final form
 
 "FOOT": /pˈɛdɛ̃/ <pedem>
-	>FRENCH: /pje/ <pied> (8 changes)
+	>FRENCH: /pje/ <pied> (9 changes)
 pˈɛdɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛdɛ̃ > pˈɛdɛ	Loss of vowel nasalization
@@ -3955,11 +3985,12 @@ pˈɛdɛ > pˈɛðɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, �
 STAGE 3: GALLO-ROMANCE
 pˈɛðɛ > pjˈeðɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
 pjˈeðɛ > pjˈeːðɛ	Lengthening of vowels in stressed, open syllables
-pjˈeːðɛ > pjˈeːɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-pjˈeːɛ > pjˈeː	Loss of final unstressed vowels except /a/
+pjˈeːðɛ > pjˈeːð	Loss of final unstressed vowels except /a/
+pjˈeːð > pjˈeːθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
-pjˈeː > pjˈe	Loss of Gallo-Romance vowel length
+pjˈeːθ > pjˈeθ	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
+pjˈeθ > pjˈe	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 pjˈe > pje	Loss of distinctive stress
 pje		Final form
 
@@ -4182,8 +4213,8 @@ STAGE 2: WESTERN ROMANCE
 potˈerɛ > podˈerɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 podˈerɛ > podˈeːrɛ	Lengthening of vowels in stressed, open syllables
-podˈeːrɛ > poðˈeːrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-poðˈeːrɛ > poðˈeːr	Loss of final unstressed vowels except /a/
+podˈeːrɛ > podˈeːr	Loss of final unstressed vowels except /a/
+podˈeːr > poðˈeːr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: EARLY OLD FRENCH
 poðˈeːr > poðˈer	Loss of Gallo-Romance vowel length
 poðˈer > poðˈejr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
@@ -4213,8 +4244,8 @@ prˈɛtʲʊ > prˈɛtʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 prˈɛtʲo > prˈɛdʲo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 prˈɛdʲo > prˈɛːdʲo	Lengthening of vowels in stressed, open syllables
-prˈɛːdʲo > prˈɛːʣʲo	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-prˈɛːʣʲo > prˈɛːʣʲ	Loss of final unstressed vowels except /a/
+prˈɛːdʲo > prˈɛːdʲ	Loss of final unstressed vowels except /a/
+prˈɛːdʲ > prˈɛːʣʲ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: EARLY OLD FRENCH
 prˈɛːʣʲ > prˈɛːjʣʲ	Palatalization spreading: /VCʲ/ -> /VjCʲ/
 prˈɛːjʣʲ > prˈiːʣʲ	/ɛj, je/ raised and simplified to /i/ before palatals
@@ -4451,8 +4482,8 @@ STAGE 2: WESTERN ROMANCE
 ratʲˈonɛ > radʲˈonɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 radʲˈonɛ > radʲˈoːnɛ	Lengthening of vowels in stressed, open syllables
-radʲˈoːnɛ > raʣʲˈoːnɛ	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-raʣʲˈoːnɛ > raʣʲˈoːn	Loss of final unstressed vowels except /a/
+radʲˈoːnɛ > radʲˈoːn	Loss of final unstressed vowels except /a/
+radʲˈoːn > raʣʲˈoːn	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: EARLY OLD FRENCH
 raʣʲˈoːn > rajʣʲˈoːn	Palatalization spreading: /ʦʲ, ʣʲ/ eject /j/ onto preceding syllable
 rajʣʲˈoːn > rajʣˈoːn	Loss of remaining palatalization
@@ -4473,7 +4504,7 @@ rɛzɔ̃ > ʁɛzɔ̃	/r/ -> /ʁ/
 ʁɛzɔ̃		Final form
 
 "KING": /rˈeːɡɛ̃/ <rēgem>
-	>FRENCH: /ʁwa/ <roi> (14 changes)
+	>FRENCH: /ʁwa/ <roi> (15 changes)
 rˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈeːɡɛ̃ > rˈeɡɛ̃	Loss of vowel length distinctions
@@ -4486,9 +4517,10 @@ rˈejɛ > rˈeːjɛ	Lengthening of vowels in stressed, open syllables
 rˈeːjɛ > rˈeːj	Loss of final unstressed vowels except /a/
 rˈeːj > rˈeːç	Palatal fortition: /j/ -> /ʝ~ç/
 STAGE 4: EARLY OLD FRENCH
-rˈeːç > rˈeːj	Palatal lenition /c, ɟ, ç/ -> /j/ when preceded by a consonant or word-finally
-rˈeːj > rˈej	Loss of Gallo-Romance vowel length
+rˈeːç > rˈeç	Loss of Gallo-Romance vowel length
+rˈeç > rˈejç	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 STAGE 5: OLD FRENCH
+rˈejç > rˈej	Loss of velar fricatives /ɣ, x, ç/
 rˈej > rˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
 rˈoj > roj	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -4552,8 +4584,8 @@ STAGE 2: WESTERN ROMANCE
 salˈutɛ > salˈudɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 salˈudɛ > salˈuːdɛ	Lengthening of vowels in stressed, open syllables
-salˈuːdɛ > salˈuːðɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-salˈuːðɛ > salˈuːð	Loss of final unstressed vowels except /a/
+salˈuːdɛ > salˈuːd	Loss of final unstressed vowels except /a/
+salˈuːd > salˈuːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 salˈuːð > salˈuːθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
 salˈuːθ > salˈuθ	Loss of Gallo-Romance vowel length
@@ -4651,31 +4683,6 @@ STAGE 6: MODERN FRENCH
 saʃə > saʃ	Elision of final /ə/ except after illicit consonant clusters
 saʃ		Final form
 
-"WISE": /sˈapɪdʊ̃/ <sapidum>
-	>FRENCH: /saʒ/ <sage> (15 changes)
-sˈapɪdʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈapɪdʊ̃ > sˈapɪdʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-sˈapɪdʊ > sˈapedo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sˈapedo > sˈabeðo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-sˈabeðo > sˈabðo	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-sˈabðo > sˈaβjo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-sˈaβjo > sˈaβj	Loss of final unstressed vowels except /a/
-sˈaβj > sˈaβje	Resolve word-final clusters by inserting /e/
-STAGE 4: EARLY OLD FRENCH
-sˈaβje > sˈavje	/β/ -> /v/, except after /r, l/ -> /b/
-sˈavje > sˈaʤe	Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/
-STAGE 5: OLD FRENCH
-sˈaʤe > sˈaʤə	Unstressed /e/ -> /ə/
-sˈaʤə > saʤə	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
-saʤə > saʒə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
-STAGE 7: MODERN FRENCH
-saʒə > saʒ	Elision of final /ə/ except after illicit consonant clusters
-saʒ		Final form
-
 "KNOWN": /sapˈuːtʊ̃/ <sapūtum>
 	>FRENCH: /sy/ <su> (16 changes)
 sapˈuːtʊ̃		Etymon
@@ -4687,8 +4694,8 @@ sapˈutʊ > sapˈuto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 sapˈuto > sabˈudo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 sabˈudo > sabˈuːdo	Lengthening of vowels in stressed, open syllables
-sabˈuːdo > saβˈuːðo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-saβˈuːðo > saβˈuːð	Loss of final unstressed vowels except /a/
+sabˈuːdo > sabˈuːd	Loss of final unstressed vowels except /a/
+sabˈuːd > saβˈuːð	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 saβˈuːð > saˈuːð	Loss of intervocalic /v/ adjacent to rounded vowel
 saˈuːð > saˈuːθ	Final obstruent devoicing
 STAGE 4: EARLY OLD FRENCH
@@ -4714,13 +4721,13 @@ sekˈurʊ > sekˈuro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 sekˈuro > seɡˈuro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 3: GALLO-ROMANCE
 seɡˈuro > seɡˈuːro	Lengthening of vowels in stressed, open syllables
-seɡˈuːro > seɣˈuːro	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-seɣˈuːro > seɣˈuːr	Loss of final unstressed vowels except /a/
+seɡˈuːro > seɡˈuːr	Loss of final unstressed vowels except /a/
+seɡˈuːr > seɣˈuːr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 4: EARLY OLD FRENCH
 seɣˈuːr > seɣˈur	Loss of Gallo-Romance vowel length
 seɣˈur > seɣˈyr	/u/ -> /y/
 STAGE 5: OLD FRENCH
-seɣˈyr > seˈyr	Loss of velar fricatives /ɣ, x/
+seɣˈyr > seˈyr	Loss of velar fricatives /ɣ, x, ç/
 seˈyr > səˈyr	Unstressed /e/ -> /ə/
 səˈyr > səyr	Loss of distinctive stress
 STAGE 6: LATE OLD FRENCH
@@ -4774,7 +4781,7 @@ sek > sɛk	/e/ -> /ɛ/ in certain closed syllables
 sɛk		Final form
 
 "EAR OF GRAIN": /spˈiːkʊ̃/ <spīcum>
-	>FRENCH: /epi/ <épi> (15 changes)
+	>FRENCH: /epi/ <épi> (16 changes)
 spˈiːkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 spˈiːkʊ̃ > spˈikʊ̃	Loss of vowel length distinctions
@@ -4785,13 +4792,14 @@ spˈiko > spˈiɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 spˈiɡo > espˈiɡo	Word-initial epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 espˈiɡo > espˈiːɡo	Lengthening of vowels in stressed, open syllables
-espˈiːɡo > espˈiːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-espˈiːɣo > espˈiːɣ	Loss of final unstressed vowels except /a/
-espˈiːɣ > espˈiːx	Final obstruent devoicing
+espˈiːɡo > espˈiːɡ	Loss of final unstressed vowels except /a/
+espˈiːɡ > espˈiːk	Final obstruent devoicing
+espˈiːk > espˈiːc	Final /x/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-espˈiːx > espˈix	Loss of Gallo-Romance vowel length
+espˈiːc > espˈiːç	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+espˈiːç > espˈiç	Loss of Gallo-Romance vowel length
 STAGE 5: OLD FRENCH
-espˈix > espˈi	Loss of velar fricatives /ɣ, x/
+espˈiç > espˈi	Loss of velar fricatives /ɣ, x, ç/
 espˈi > ehpˈi	Pre-consonantal /s, z/ debuccalize to /h/
 ehpˈi > eːpˈi	Loss of pre-consonantal /h/, lengthens preceding vowel
 eːpˈi > eːpi	Loss of distinctive stress
@@ -5086,8 +5094,8 @@ vɪdˈerɛ > vedˈerɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 vedˈerɛ > veðˈerɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 4: GALLO-ROMANCE
 veðˈerɛ > veðˈeːrɛ	Lengthening of vowels in stressed, open syllables
-veðˈeːrɛ > veˈeːrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-veˈeːrɛ > veˈeːr	Loss of final unstressed vowels except /a/
+veðˈeːrɛ > veðˈeːr	Loss of final unstressed vowels except /a/
+veðˈeːr > veˈeːr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
 STAGE 5: EARLY OLD FRENCH
 veˈeːr > veˈer	Loss of Gallo-Romance vowel length
 veˈer > veˈejr	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant

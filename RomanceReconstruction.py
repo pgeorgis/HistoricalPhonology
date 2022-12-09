@@ -119,8 +119,8 @@ def ItaloWesternRomance(word):
     #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
     word.sub(r'([sz])j', r'\1ʲ', description='Palatalization before /j/: /s, z/ -> /sʲ, zʲ/')
 
-    #Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/
-    word.sub('(?<![nŋ])[dɡ][jʲ]', 'j', description='Palatalization: /dj~dʲ, gj~ɡʲ/ -> /j/')
+    #Palatalization: /gj~ɡʲ/ -> /j/
+    word.sub('(?<![nŋ])[ɡ][jʲ]', 'j', description='Palatalization: /gj~ɡʲ/ -> /j/')
 
     #/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
     #/kʷ, ɡʷ/ -> /k, ɡ/ word initially before front vowels
@@ -167,7 +167,7 @@ def WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?!($|[ptkbdɡʦʧʤszʎljn]|ʲj))', lenited, form)
+            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
         return form
 
     #First lenition
@@ -193,9 +193,12 @@ def WesternRomance(word):
             r'(.*[aeɛioɔu].*)+([wj])[aeɛioɔu][wj](.*ˈ[aeɛioɔu].*)+'],
         repls=[r'\1\3', r'\1\3', r'\1\2\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
-        #Except where this would create a cluster of >3 consonants
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]']
+        #Except where this would create a cluster of >3 consonants or illegal sequences
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]']
     )
+
+    #Palatalization: /dj~dʲ/ -> /j/
+    word.sub('(?<![nŋ])[d][jʲ]', 'j', description='Palatalization: /dj~dʲ/ -> /j/')
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
     word.sub('(?<=[aeɛioɔu])[kɡ](?![ˈaeɛioɔurwjk]|$)', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants')
@@ -216,7 +219,7 @@ def WesternRomance(word):
 
     #Additional consonant cluster simplification
     word.multisub(
-        patterns=['[dð][ɡʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        patterns=['[dð][ɡʦʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
         repls=['ʤ', r'\2\3', r'\2\2'],
         description='Simplification of consonant clusters'
     )
@@ -258,8 +261,12 @@ def GalloRomance(word):
     #/Cð/ clusters reduced to /Cj/
     word.sub('(?<=[pbtdkɡ])ð', 'j', description='/Cð/ clusters reduced to /Cj/')
 
-    #Loss of final unstressed vowels except /a/
-    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
+    )
 
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
@@ -270,17 +277,14 @@ def GalloRomance(word):
             #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwrlː])b(?!ʲ)',
             '(?<=[aeɛəioɔuwrː])d(?!ʲ)',
+            '(?<=[aeɛəioɔuː])ʦ(?=ʲ?ˈ?[aeɛəioɔujwrl])',
             '(?<=[aeɛəioɔujwrlː])ɡ(?=ˈ?[aeɛəioɔujwrl])'],
-        repls=['', 'j', 'β', 'ð', 'ɣ'],
-        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
+        repls=['', 'j', 'β', 'ð', 'ʣ', 'ɣ'],
+        description='Gallo-Romance second lenition: /b, d, ɡ, ʦ, ð/ -> /β, ð, ɣ, ʣ, j~∅/'
     )
 
-    #Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-    word.multisub(
-        patterns=['tʲ', 'dʲ'],
-        repls=['ʦʲ', 'ʣʲ'],
-        description='Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
-    )
+    #Loss of final unstressed vowels except /a/
+    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
     
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
@@ -332,7 +336,7 @@ def GalloRomance(word):
         description='Palatal fortition: /j/ -> /ʝ~ç/'
     )
 
-    #Final /k/ -> /c/
+    #Final /k, x/ -> /c, ç/
     word.sub('(?<![nŋk])k$', 'c', description='Final /k/ -> /c/')
     
     return word
@@ -340,6 +344,9 @@ def GalloRomance(word):
 def IberianRomance(word):
     
     word.set_stage('Ibero-Romance')
+
+    #Intervocalic /j/ strengthens to /ʝ/
+    word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʝ', description='Intervocalic /j/ strengthens to /ʝ/')
 
     #Intertonic /e, o/ raise to /i, u/
     word.multisub(
@@ -362,6 +369,9 @@ def IberianRomance(word):
         description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/'
     )
 
+    #Resolution of identical vowels in hiatus
+    word.sub(r'([aeɛioɔu])\1', r'\1', description='Resolution of identical vowels in hiatus')
+
     #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
     word.multisub(
         patterns=['tʲ', 'dʲ'],
@@ -379,8 +389,18 @@ def IberianRomance(word):
         description='/l/ -> /j~w/ in clusters'
     )
 
+    #Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
+    
     #Metathesis: /rɛ/ -> /ɛr/ word-finally after non-continuants, stress also shifts
-    word.sub(r'^(.*)ˈ(.+)([pbtdkɡʦʣʧʤ])r[eɛ]$', r'\1\2\3ˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')
+    #word.sub(r'^(.*)ˈ(.+)([pbtdkɡʦʣʧʤ])r[eɛ]$', r'\1\2\3ˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')
+    #Stress in verbs shifts to penultimate syllable
+    if word.pos == 'VERB':
+        word.sub(r'^(.*)ˈ(.+)(?=[eai]re$)', r'\1\2ˈ', description='Stress in verbs shifts to penultimate syllable')
 
     #/kʎ, pʎ/ -> /ʎ/
     word.sub('[kp]ʎ', 'ʎ', description='/kʎ, pʎ/ -> /ʎ/')
@@ -456,13 +476,13 @@ def IberianRomance(word):
     word.multisub(
         patterns=[
             #'e(?=[jʎɲ])', 
-            '[aε](?=[j])', #ʎɲ 
-            'o(?=([mpbβv]j)|[jʎɲ])', 
-            'ɔ(?=([mpbβv]j)|[jʎɲ])'],
+            'ˈ[aε](?=[j])', #ʎɲ 
+            'ˈo(?=([mpbβv]j)|[jʎɲ])', 
+            'ˈɔ(?=([mpbβv]j)|[jʎɲ])'],
         repls=[
             #'i', 
-            'e', 'u', 'o'],
-        description='Vowel raising before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
+            'ˈe', 'ˈu', 'ˈo'],
+        description='Stressed vowels raise before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
     )
 
     return word
@@ -648,7 +668,14 @@ def GalicianPortuguese(word):
     word.multisub(
         patterns=['sʲ(s̪)?', 'zʲ'],
         repls=['ʃ', 'ʒ'],
-        description='/sʲ, zʲ/ -> /ʃ, ʒ/'
+        description='Palatal strengthening: /sʲ, zʲ/ -> /ʃ, ʒ/'
+    )
+
+    #/ʝ/ -> /ʒ/ when pretonic, else /j/
+    word.multisub(
+        patterns=['ʝ(?=.*ˈ)', 'ʝ'],
+        repls=['ʒ', 'j'],
+        description='/ʝ/ -> /ʒ/ when pretonic, else /j/'
     )
 
     #Diphthongization before palatal obstruents (other vowels?)
@@ -830,8 +857,8 @@ def Portuguese(word, dialect='PRT'):
 
     #Raising and diphthongization before /ʃ, ʒ/
     word.multisub(
-        patterns=[r'e(?=[ʃʒ])', r'ɛ(?=[ʃʒ])', r'a(?=[ʃʒ])'],
-        repls=['ej', 'e', 'aj'],
+        patterns=[r'ˈe(?=[ʃʒ])', r'ˈɛ(?=[ʃʒ])', r'ˈa(?=[ʃʒ])'],
+        repls=['ˈej', 'ˈe', 'ˈaj'],
         description='Raising and diphthongization before /ʃ, ʒ/'
     )
     

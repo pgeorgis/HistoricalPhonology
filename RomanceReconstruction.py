@@ -2139,8 +2139,18 @@ def Neapolitan(word):
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ -> /ɾ/ intervocalically')
 
     #Posttonic vowels are reduced to /ə/
-    while re.search('(ˈ.+)[aeɛioɔu](?![wj])', word.form):
-        word.sub('(ˈ.+)[aeɛioɔu](?![wj])', r'\1ə', description='Posttonic vowels are reduced to /ə/')
+    # while re.search('(ˈ.+)[aeɛioɔu](?![wj])', word.form):
+    #     word.sub('(ˈ.+)[aeɛioɔu](?![wj])', r'\1ə', description='Posttonic vowels are reduced to /ə/')
+    #Vowel reduction: 
+    # 7 stressed vowels /a, e, ɛ, i, o, ɔ, u/
+    # 4 unstressed non-final vowels /a, i, u, ə/
+    # 3 unstressed final vowels /i, u, ə/
+    #https://en.wikipedia.org/wiki/Vowel_reduction#:~:text=in%20stressed%20syllables.-,Neapolitan,in%20this%20position%20to%20three.
+    word.multisub(
+        patterns=['(?<=[^ˈ])a$', '(?<=[^ˈ])[eɛoɔ]'],
+        repls=['ə', 'ə'],
+        description='Unstressed vowel reduction'
+    )
 
     #/kw, ɡw/ -> /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
     #word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before /ə/')

@@ -476,9 +476,9 @@ def IberianRomance(word):
     word.multisub(
         patterns=[
             #'e(?=[jʎɲ])', 
-            'ˈ[aε](?=[j])', #ʎɲ 
-            'ˈo(?=([mpbβv]j)|[jʎɲ])', 
-            'ˈɔ(?=([mpbβv]j)|[jʎɲ])'],
+            'ˈ[aɛ](?=j|(.ʲ))', #ʎɲ 
+            'ˈo(?=([mpbβvsz][jʲ])|[jʎɲ])', 
+            'ˈɔ(?=([mpbβvsz][jʲ])|[jʎɲ])'],
         repls=[
             #'i', 
             'ˈe', 'ˈu', 'ˈo'],
@@ -514,8 +514,12 @@ def Spanish(word):
     #Word-initial /j/ -> /ɟ͡ʝ/
     word.sub('^j', 'ʝ', description='Word-initial /j/ -> /ʝ/')
 
-    #/sʲ/ -> /ʃ/
-    word.sub('sʲ', 'ʃ')
+    #/sʲ, zʲ/ merged with /s̪, z̪/ (unsure)
+    word.multisub(
+        patterns=['sʲ', 'zʲ'],
+        repls=['s̪', 'z̪'],
+        description='/sʲ, zʲ/ merged with /s̪, z̪/'
+    )
 
     #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
     word.multisub(
@@ -569,10 +573,10 @@ def Spanish(word):
     )
 
     #Sibilant assimilation
-    word.sub(r'(ʃ|s̪?)(ʃ|s̪?)', r'\2', description='Sibilant assimilation: /S1S2/ -> /S2/')
+    #word.sub(r'(ʃ|s̪?)(ʃ|s̪?)', r'\2', description='Sibilant assimilation: /S1S2/ -> /S2/')
 
     #/s̪/ -> /θ/
-    word.sub('s̪', 'θ', description='/s̪/ -> /θ/')
+    word.sub('(s̪)+', 'θ', description='/s̪/ -> /θ/')
 
     #/ʃ/ -> /x/
     word.sub('ʃ', 'x', description='/ʃ/ -> /x/')

@@ -258,8 +258,14 @@ def GalloRomance(word):
     #Word-medial labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=.[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Word-medial labials are palatalized adjacent to pre-vocalic /j/')
 
-    #/Cð/ clusters reduced to /Cj/
-    word.sub('(?<=[pbtdkɡ])ð', 'j', description='/Cð/ clusters reduced to /Cj/')
+    #Several types of consonant cluster simplification
+    #Cð -> Cj
+    #Double sibilants -> /ʃ/
+    word.multisub(
+        patterns=['(?<=[pbtdkɡ])[ðɣ]', r'([szʦʣ])ʲ?([szʦʣ]ʲ?)'],
+        repls=['j', r'\1ʲ'],
+        description='Simplification of consonant clusters'
+    )
 
     #Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
     word.multisub(
@@ -290,7 +296,7 @@ def GalloRomance(word):
     def ResolveFinalClusters(form):
         #Add schwa after two word-final consonants
         form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrj])$', 'e', form)
-        form = re.sub('(?<=[^ʦʣr]ʲ)$', 'e', form)
+        form = re.sub('(?<=[^ʦʣszr]ʲ)$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
         form = re.sub('(?<=[mɲŋ]n)$', 'e', form)
@@ -1012,7 +1018,7 @@ def OccitanoRomance(word):
     word.set_stage('Occitano-Romance')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
     #Palatal fortition: Intervocalic /j/ -> /ʝ/
     # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
@@ -1060,8 +1066,12 @@ def OccitanoRomance(word):
         description='Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally'
     )
 
+    #/sʲ, zʲ/ -> /js, jz/
+    word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ -> /js, jz/')
+
     #/zʲ/ -> /rʲ/ -> /jr/
-    word.sub('zʲ', 'jr', description='/zʲ/ -> /rʲ/ -> /jr/')
+    #word.sub('zʲ', 'jr', description='/zʲ/ -> /rʲ/ -> /jr/')
+    word.sub('jz', 'jr', description='/jz/ -> /jr/')
 
     #Loss of palatalization elsewhere
     word.multisub(
@@ -1071,7 +1081,7 @@ def OccitanoRomance(word):
     )
 
     #Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/
-    word.sub(r'(ˈ?[aeɛəoɔu])(ː)?jr', r'j\1\2r', description='Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/')
+    #word.sub(r'(ˈ?[aeɛəoɔu])(ː)?jr', r'j\1\2r', description='Metathesis of /j/ and vowel before /r/: /Vjr/ -> /jVr/')
 
 
     #Word-final /v, f/ -> /w/
@@ -1144,9 +1154,6 @@ def Catalan(word):
     #Word-initial /l/ -> /ʎ/
     word.sub('^l', 'ʎ', description='Word-initial /l/ -> /ʎ/')
 
-    #/js/ -> /ʃ/
-    word.sub('js', 'ʃ', description='/js/ -> /ʃ/')
-
     #Deletion of certain word-final consonants
     word.multisub(
         patterns=[r'(?<=[aeɛəioɔu])[nr]$', r'([mnŋ])([ptk])$'],
@@ -1168,10 +1175,13 @@ def Catalan(word):
 
     #Chain vowel shift: stressed /e/ -> /ə/ (not word initially), /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
     #preserve /ɛ/ before certain consonants, /l, w/ (r?)
-    word.sub(r'(.+)ˈe', r'\1ˈə', description='Chain vowel shift: /e/ -> /ə/')
+    word.sub(r'(.+)ˈe(?!j)', r'\1ˈə', description='Chain vowel shift: /e/ -> /ə/')
 
     word.sub('ɛ(?![lw])', 'e', description='Chain vowel shift: /ɛ/ -> /e/')
     word.sub('ˈə', 'ˈɛ', description='Chain vowel shift: stressed /ə/ -> /ɛ/')
+
+    #/js/ -> /ʃ/
+    word.sub('js', 'ʃ', description='/js/ -> /ʃ/')
 
     #Unstressed vowel reduction
     word.multisub(
@@ -1770,6 +1780,9 @@ def RhaetoRomance(word):
         description='Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/'
     )
 
+    #/sʲ/ -> /ʃ/
+    #word.sub('sʲ', 'ʃ')
+
     #Fortition: /θ, x/ -> /t, k/
     word.multisub(
         patterns=['θ', 'x'], 
@@ -1778,7 +1791,7 @@ def RhaetoRomance(word):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'ʃ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
     word.sub('[kc][kc]', 'k', description='De-geminate consonants')
 
     #Loss of Gallo-Roman vowel length
@@ -1831,15 +1844,19 @@ def Friulian(word):
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')
 
-    #Loss of palatalization word finally
-    word.sub('c$', 'k', description='Loss of palatalization word finally')
+    #Loss of palatalization word finally (what happens to /sʲ/ and /ʦʲ/ non-finally?)
+    word.multisub(
+        patterns=['c$', 'sʲ$', 'ʦʲ$'],
+        repls=['k', 's', 'ʦ'],
+        description='Loss of palatalization word finally'
+    )
 
     #Stressed /ˈaw/ -> /oː/
     word.sub_syl('ˈaw', 'ˈoː', syl_type='CLOSED', g_open=True, description='Stressed /ˈaw/ -> /oː/')
     word.sub_syl('ˈaw', 'ˈo', syl_type='OPEN', g_open=True, description='Stressed /ˈaw/ -> /oː/')
 
     #/ʦʲ/ -> /ʧ/
-    word.sub('ʦʲ', 'ʧ')
+    word.sub('ʦʲ?', 'ʧ', description='/ʦ, ʦʲ/ -> /ʧ/')
 
     #/β/ -> /v/
     word.sub('β', 'v')

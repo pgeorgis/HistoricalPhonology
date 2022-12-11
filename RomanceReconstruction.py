@@ -363,7 +363,12 @@ def GalloRomance(word):
         description='Palatal fortition: /j/ -> /ʝ~ç/'
     )
 
+    #De-geminate obstruents word-finally
+    #word.sub(r'([^ln]ʲ?)\1$', r'\1', description='De-geminate consonants word-finally')
+    #word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
+
     #Final /k, x/ -> /c, ç/
+    word.sub('kk$', 'cc', description='Final /k/ -> /c/')
     word.sub('(?<![nŋk])k$', 'c', description='Final /k/ -> /c/')
     
     return word
@@ -1039,7 +1044,7 @@ def OccitanoRomance(word):
     word.set_stage('Occitano-Romance')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
     #Palatal fortition: Intervocalic /j/ -> /ʝ/
     # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
@@ -1326,12 +1331,18 @@ def OldFrench(word):
     )
 
     # /c, ɟ/ -> /j/ when preceded by a consonant
+    # /c/ -> /k/ word finally
     # /c, ɟ/ -> /ʧ, ʤ/ elsewhere
     #word.sub('(?<=[^aeɛəioɔu])[cɟ]', 'j', description='/c, ɟ/ -> /j/ when preceded by a consonant')
     word.multisub(
-        patterns=['(?<=[^aeɛəioɔuː])[cɟ]', '[cɟ]$'], 
-        repls=['j', 'ç'],
-        description='Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally'
+        patterns=['cc$', 'c$'], 
+        repls=['kk', 'k'],
+        description='/c/ -> /k/ word finally'
+    )
+    word.multisub(
+        patterns=['(?<=[^aeɛəioɔuː])[cɟ]'], 
+        repls=['j'],
+        description='Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant'
     )
     word.multisub(
         patterns=['c', 'ɟ'], 
@@ -1825,8 +1836,8 @@ def RhaetoRomance(word):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'ʃ', 'f', 'v', 'm', 'n', 'ɲ', 'l', 'r'], description='De-geminate consonants')
-    word.sub('[kc][kc]', 'k', description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʦʲ', 'ʣʲ', 's', 'z', 'ʃ', 'f', 'v', 'm', 'n', 'ɲ', 'l', 'r'], description='De-geminate consonants')
+    #word.sub('[kc][kc]', 'k', description='De-geminate consonants')
 
     #Loss of Gallo-Roman vowel length
     #word.sub('ː(?!r)', '', description='Loss of Gallo-Roman vowel length, except preceding /r/')

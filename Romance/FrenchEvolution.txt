@@ -1,4 +1,4 @@
-FRENCH: 85.2% [184/216] (average 11.3 changes)
+FRENCH: 85.3% [185/217] (average 11.3 changes)
 
 "I": /ˈɛɔ/ <*eo>
 	>FRENCH: */ʒwa/ - /ʒə/ <je>
@@ -547,7 +547,7 @@ ovej > ovɛj	Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/
 ovɛj		Final form
 
 "LITTLE": /pˈau̯kʊ̃/ <paucum>
-	>FRENCH: */pwa/ - /pø/ <peu>
+	>FRENCH: */pɔk/ - /pø/ <peu>
 pˈau̯kʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯kʊ̃ > pˈau̯kʊ	Loss of vowel nasalization
@@ -558,15 +558,11 @@ STAGE 3: GALLO-ROMANCE
 pˈawko > pˈawk	Loss of final unstressed vowels except /a/
 pˈawk > pˈawc	Final /k/ -> /c/
 STAGE 4: EARLY OLD FRENCH
-pˈawc > pˈawj	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
-pˈawj > pˈɔj	/aw/ -> /ɔ/
+pˈawc > pˈawk	/c/ -> /k/ word finally
+pˈawk > pˈɔk	/aw/ -> /ɔ/
 STAGE 5: OLD FRENCH
-pˈɔj > pɔj	Loss of distinctive stress
-STAGE 6: LATE OLD FRENCH
-pɔj > pwɛ	/oj, ɔj/ -> /wɛ/
-STAGE 7: EARLY MODERN FRENCH
-pwɛ > pwa	/wɛ/ -> /wa/
-pwa		Final form
+pˈɔk > pɔk	Loss of distinctive stress
+pɔk		Final form
 
 "POOR": /pˈau̯pɛrɛ̃/ <pauperem>
 	>FRENCH: */pɔpʁ/ - /povʁ/ <pauvre>
@@ -1189,7 +1185,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: NORTHERN GALLO-ROMANCE
 ˈawka > ˈawca	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 3: EARLY OLD FRENCH
-ˈawca > ˈawja	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+ˈawca > ˈawja	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant
 ˈawja > ˈɔja	/aw/ -> /ɔ/
 ˈɔja > ˈɔjə	Unstressed /a/ -> /ə/
 STAGE 4: OLD FRENCH
@@ -3602,7 +3598,7 @@ newkˈaːrɛ > newkˈaːr	Loss of final unstressed vowels except /a/
 STAGE 4: NORTHERN GALLO-ROMANCE
 newkˈaːr > newcˈaːr	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
 STAGE 5: EARLY OLD FRENCH
-newcˈaːr > newjˈaːr	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant -> /ç/ word-finally
+newcˈaːr > newjˈaːr	Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant
 newjˈaːr > nevjˈaːr	/w/ -> /v/ in syllable coda
 nevjˈaːr > neʤˈaːr	Word medial palatalized labials become affricates: /pʲ~fʲ, bʲ~vʲ, mʲ/ -> /ʧ, ʤ, nʤ/
 neʤˈaːr > neʤjˈɛːr	Bartsch's law: /Cʲaː/ -> /Cʲjæː/ -> /Cʲjɛː/
@@ -4754,8 +4750,29 @@ STAGE 8: MODERN FRENCH
 swaə > swa	Elision of final /ə/ except after illicit consonant clusters
 swa		Final form
 
-"DRY": /sˈɪkkʊ̃/ <siccum>
-	>FRENCH: /sɛk/ <sec> (7 changes)
+"DRY (F)": /sˈɪkkã/ <siccam>
+	>FRENCH: /sɛʃ/ <sèche> (9 changes)
+sˈɪkkã		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈɪkkã > sˈɪkka	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈɪkka > sˈekka	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: NORTHERN GALLO-ROMANCE
+sˈekka > sˈeca	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/
+STAGE 4: EARLY OLD FRENCH
+sˈeca > sˈeʧa	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
+sˈeʧa > sˈeʧə	Unstressed /a/ -> /ə/
+STAGE 5: OLD FRENCH
+sˈeʧə > seʧə	Loss of distinctive stress
+STAGE 6: LATE OLD FRENCH
+seʧə > seʃə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
+STAGE 7: MODERN FRENCH
+seʃə > seʃ	Elision of final /ə/ except after illicit consonant clusters
+seʃ > sɛʃ	Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/
+sɛʃ		Final form
+
+"DRY (M)": /sˈɪkkʊ̃/ <siccum>
+	>FRENCH: /sɛk/ <sec> (9 changes)
 sˈɪkkʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈɪkkʊ̃ > sˈɪkkʊ	Loss of vowel nasalization
@@ -4763,7 +4780,9 @@ STAGE 2: WESTERN ROMANCE
 sˈɪkkʊ > sˈekko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: GALLO-ROMANCE
 sˈekko > sˈekk	Loss of final unstressed vowels except /a/
+sˈekk > sˈecc	Final /k/ -> /c/
 STAGE 4: EARLY OLD FRENCH
+sˈecc > sˈekk	/c/ -> /k/ word finally
 sˈekk > sˈek	De-geminate consonants
 STAGE 5: OLD FRENCH
 sˈek > sek	Loss of distinctive stress

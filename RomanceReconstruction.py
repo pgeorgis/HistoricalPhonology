@@ -1851,6 +1851,13 @@ def RhaetoRomance(word):
 def Romansch(word):
     word.set_stage('Romansch')
 
+    #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+    word.multisub(
+        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
+        repls=['ˈɛ', 'ˈɔ'],
+        description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
+    )
+
     #/v/ -> /w/ in syllable coda
     word.sub_syl('v$', 'w', syl_type='CLOSED', description='/v/ -> /w/ in syllable coda')
 

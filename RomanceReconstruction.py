@@ -1864,6 +1864,13 @@ def Romansch(word):
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː(?!r)', '', description='Loss of Gallo-Romance vowel length except before /r/')
 
+    #/a/ -> /aw/ before nasals
+    word.multisub(
+        patterns=['ˈa(?=n)'],
+        repls=['ˈaw'],
+        description='Diphthongization of stressed vowels before nasals: /a/ -> /aw/'
+    )
+
     #/l/ -> /ɫ/ -> /w/ in syllable coda'
     word.sub_syl(r'([aeɛioɔuy]+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
 

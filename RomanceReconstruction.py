@@ -1866,9 +1866,9 @@ def Romansch(word):
 
     #/a/ -> /aw/ before nasals
     word.multisub(
-        patterns=['ˈa(?=n)'],
-        repls=['ˈaw'],
-        description='Diphthongization of stressed vowels before nasals: /a/ -> /aw/'
+        patterns=['ˈa(?=n)', 'ˈe(?=n)'],
+        repls=['ˈaw', 'ˈaj'],
+        description='Diphthongization of stressed vowels before nasals: /a, e/ -> /aw, aj/'
     )
 
     #/l/ -> /ɫ/ -> /w/ in syllable coda'

@@ -2716,16 +2716,26 @@ def Latin2Romansch(word, **kwargs):
                             ContinentalRomance(
                                 ProtoRomance(word, **kwargs))))))))
 
-def Latin2ModernFrench(word, **kwargs):
-    return ModernFrench(
-        MiddleFrench(
-            OldFrench(
-                NorthernGalloRomance(
-                    GalloRomance(
-                        WesternRomance(
-                            ItaloWesternRomance(
-                                ContinentalRomance(
-                                    ProtoRomance(word, **kwargs)))))))))
+def Latin2French(word, period='MODERN', **kwargs):
+    period = period.upper().strip()
+    if period not in ['MODERN', 'MIDDLE', 'OLD']:
+        raise AssertionError(f'Error: French period "{period}" not recognized! Options are "OLD", "MIDDLE", "MODERN".')
+    of = OldFrench(
+        NorthernGalloRomance(
+            GalloRomance(
+                WesternRomance(
+                    ItaloWesternRomance(
+                        ContinentalRomance(
+                            ProtoRomance(word, **kwargs)))))))
+    if period == 'OLD':
+        return of
+    
+    elif period == 'MIDDLE':
+        return MiddleFrench(period)
+    
+    else:
+        period = 'MODERN'
+        return ModernFrench(MiddleFrench(of))
 
 def Latin2Occitan(word, **kwargs):
     return Occitan(
@@ -2806,7 +2816,9 @@ if __name__ == "__main__":
     'ITALIAN':Latin2Italian,
     'FRIULIAN':Latin2Friulian,
     'ROMANSCH':Latin2Romansch,
-    'FRENCH':Latin2ModernFrench,
+    #'OLD FRENCH':(Latin2French, {'period':'OLD'}),
+    #'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
+    'FRENCH':(Latin2French, {'period':'MODERN'}),
     'OCCITAN':Latin2Occitan,
     'CATALAN':Latin2Catalan,
     'SPANISH':Latin2Spanish,

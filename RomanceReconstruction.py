@@ -73,7 +73,12 @@ def ProtoRomance(word, pos=''):
         word.sub('t$', '', description='Loss of final /-t/ suffix in 3SG verbs')
 
     #Loss of vowel nasalization
-    word.sub('̃', '', description='Loss of vowel nasalization')
+    #/n/ added if followed by a fricative
+    word.multisub(
+        patterns=['̃(?=[fvszh])', '̃'],
+        repls=['n', ''],
+        description='Loss of vowel nasalization'
+    )
     
     return word
 

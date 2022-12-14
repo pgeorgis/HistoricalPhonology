@@ -2191,6 +2191,9 @@ def SouthernItalian(word):
     #/ʣ/ merged with /ʦ/, except after /n/
     word.sub('(?<!n)ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/, except after /n/')
 
+    #Rhotacism/d-tapping: single intervocalic /d/ -> /ɾ/
+    word.sub('(?<=[aeɛioɔu])d(?=ˈ?[aeɛioɔu])', 'ɾ', description='Rhotacism: single intervocalic /d/ -> /ɾ/')
+
     return word
 
 def Neapolitan(word):
@@ -2280,15 +2283,26 @@ def Sicilian(word):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
-    #/(t)tr/ -> /(ʈ)ʈɹ/
+    #/(t)tr, (d)dr, str, sdr/ -> /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/
     word.multisub(
-        patterns=['ttr', 'tr'],
-        repls=['ʈʈɹ', 'ʈɹ'],
-        description='/(t)tr/ -> /(ʈ)ʈɹ/'
+        patterns=['ttr', '(?<!s)tr', 'ddr', '(?<!s)dr', '(?<!^)str', '(?<!^)sdr'],
+        repls=['ʈʈɽ', 'ʈɽ', 'ɖɖɽ', 'ɖɽ', 'ʂʂɽ', 'ʐʐɽ'],
+        description='/(t)tr, (d)dr, str, sdr/ -> /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/'
     )
+
+    #/n/ -> /ɳ/ before retroflex /ʈ, ɖ/
+    word.sub('n(?=[ʈɖ])', 'ɳ', description='/n/ -> /ɳ/ before retroflex /ʈ, ɖ/')
 
     #/st, sp, sk/ -> /ʃt, ʃt, ʃk/
     word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ -> /ʃt, ʃt, ʃk/')
+
+    #/rr/ -> /ʐʐ/
+    #Word-initial /r/ -> /ʐ/
+    word.multisub(
+        patterns=['rr', '^r'],
+        repls=['ʐʐ', 'ʐ'],
+        description='Geminate and word-initial /r/ -> /ʐ/'
+    )
 
     #Final vowel reduction
     word.multisub(

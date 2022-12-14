@@ -21,11 +21,11 @@ def ProtoRomance(word, pos=''):
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
     #word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w',  description='/VwV/ -> /Vw/')
     #Unstressed vowel deleted between glide and obstruent
-    word.sub(r'([aeɛiɪoɔuʊ]̃?ː?[wj])([aeɛiɪoɔuʊ]̃?ː?)([^ˈaeɛiɪoɔuʊwjnmŋlɫr].+)', r'\1\3', description='Intertonic vowel deleted between glide and obstruent')
+    word.sub(r'([aeɛiɪoɔuʊ]̃?ː?[wj])([aeɛiɪoɔuʊ]̃?ː?)([pbtdkɡfvszh].+)', r'\1\3', description='Intertonic vowel deleted between glide and obstruent')
 
     #Glide insertion to break up hiatus
     word.multisub(
-        patterns=[r'(?<=[aeɛiɪoɔuʊw])(ˈ)?iː?(?=[ˈaeɛiɪoɔuʊ][^$])', r'(?<=[aeɛiɪoɔuʊw])(ˈ)?uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
+        patterns=[r'(?<=[aeɛiɪoɔuʊw])(ˈ)?iː?(?=[ˈaeɛiɪoɔuʊ][^̃ː$])', r'(?<=[aeɛiɪoɔuʊw])(ˈ)?uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
         repls=[r'\1ij', r'\1uw'], 
         description='Glide insertion to break up word-medial hiatus'
     )
@@ -74,9 +74,10 @@ def ProtoRomance(word, pos=''):
 
     #Loss of vowel nasalization
     #/n/ added if followed by a fricative
+    #lengthened nasal vowels then shortened
     word.multisub(
-        patterns=['̃(?=[fvszh])', '̃'],
-        repls=['n', ''],
+        patterns=['̃(?=[fvszh])', '̃', 'ː'],
+        repls=['n', '', ''],
         description='Loss of vowel nasalization'
     )
     

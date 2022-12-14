@@ -1971,14 +1971,6 @@ def ItaloDalmatian(word):
     #Initial /ɪ/ deletes before /sC/ sequence
     word.sub('^ɪs(?=[^ˈaeɛiɪoɔuʊ])', 's', description='Initial /ɪ/ deletes before /sC/ sequence')
 
-    #/ɪ, ʊ/ -> /e, o/
-    #/ɪ/ -> /i/ in posttonic, non-final syllables
-    word.multisub(
-        patterns=[r'(ˈ.+)ɪ(?=.*[aeɛiɪoɔuʊ])', 'ɪ', 'ʊ'],
-        repls=[r'\1i', 'e', 'o'],
-        description='Vowel shift: /ɪ, ʊ/ -> /e~i, o/'
-    )
-
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
@@ -1996,12 +1988,12 @@ def ItaloDalmatian(word):
         description='Vowel lowering before /k/'
     )
 
-    #Loss of posttonic /i, e, ɛ/ in medial syllables
-    word.sub(r'(ˈ.*[aeɛioɔu][^ptkbdɡfvszr]*[ptkbdɡfvszr])[ieɛ](?=[ptkbdɡfvszr][aeɛioɔu])', r'\1', description='Loss of post-tonic /i, e, ɛ/ between obstruents and /r/ in medial syllables')
+    #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
+    word.sub(r'(ˈ.*[aeɛiɪoɔuʊ][^ptkbdɡfvszr]*[ptkbdɡfvszr])[iɪeɛ](?=[ptkbdɡfvszr][aeɛiɪoɔuʊ])', r'\1', description='Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables')
 
     #Consonant clusters become geminates
     word.multisub(
-        patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=o)', 'mn', 'ɡn', 'ŋn'],
+        patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=[oʊ])', 'mn', 'ɡn', 'ŋn'],
         repls=['tt', 'ʧʧ', 'ʃʃ', 'ss', 'nn', 'ɲɲ', 'ɲɲ'],
         description='Consonant clusters become geminates'
     )
@@ -2030,7 +2022,7 @@ def ItaloDalmatian(word):
 
     #/eji, ej/ -> /i, e/
     word.multisub(
-        patterns=['eji', r'[ieɛ]j(ˈ?)[ieɛ]'],
+        patterns=['ej[iɪ]', r'[iɪeɛ]j(ˈ?)[iɪeɛ]'],
          #'ej', 'ije', 'ijˈe', 'iji'],
         repls=['i', r'\1e'],
         #'e', 'ˈe', 'e'],
@@ -2039,7 +2031,7 @@ def ItaloDalmatian(word):
 
     #Word-initial /j/ -> /ʤ, ʣ/
     word.sub('^j', 'ʤ', description='Word-initial /j/ -> /ʤ/')
-    word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʣ', description='Intervocalic /j/ -> /ʣ/')
+    word.sub('(?<=[aeɛiɪoɔuʊ])j(?=ˈ?[aeɛiɪoɔuʊ])', 'ʣ', description='Intervocalic /j/ -> /ʣ/')
 
 
     #Depalatalization: /Cʲ/ -> /Cj, C/
@@ -2055,11 +2047,11 @@ def ItaloDalmatian(word):
     #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
     word.multisub(
         patterns=[
-            '(?<=[aeɛioɔu])ʎ(?=ˈ?[aeɛioɔu])', 
-            '(?<=[aeɛioɔu])ɲ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʃ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʦ(?=ˈ?[aeɛioɔu])',
-            '(?<=[aeɛioɔu])ʣ(?=ˈ?[aeɛioɔu])'],
+            '(?<=[aeɛiɪoɔuʊ])ʎ(?=ˈ?[aeɛiɪoɔuʊ])', 
+            '(?<=[aeɛiɪoɔuʊ])ɲ(?=ˈ?[aeɛiɪoɔuʊ])',
+            '(?<=[aeɛiɪoɔuʊ])ʃ(?=ˈ?[aeɛiɪoɔuʊ])',
+            '(?<=[aeɛiɪoɔuʊ])ʦ(?=ˈ?[aeɛiɪoɔuʊ])',
+            '(?<=[aeɛiɪoɔuʊ])ʣ(?=ˈ?[aeɛiɪoɔuʊ])'],
         repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
@@ -2076,6 +2068,13 @@ def ItaloDalmatian(word):
 def Italian(word):
     word.set_stage('Italian')
 
+    #/ɪ, ʊ/ -> /e, o/ in unstressed syllables
+    #/ɪ/ -> /i/ in posttonic, non-final syllables
+    word.multisub(
+        patterns=[r'(ˈ.+)ɪ(?=.*[aeɛiɪoɔuʊ])', 'ɪ', 'ʊ'],
+        repls=[r'\1i', 'e', 'o'],
+        description='Vowel shift: /ɪ, ʊ/ -> /e~i, o/'
+    )
 
     #Italian Lenition 
     def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
@@ -2192,12 +2191,20 @@ def SouthernItalian(word):
     word.sub('(?<!n)ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/, except after /n/')
 
     #Rhotacism/d-tapping: single intervocalic /d/ -> /ɾ/
-    word.sub('(?<=[aeɛioɔu])d(?=ˈ?[aeɛioɔu])', 'ɾ', description='Rhotacism: single intervocalic /d/ -> /ɾ/')
+    word.sub('(?<=[aeɛiɪoɔuʊ])d(?=ˈ?[aeɛiɪoɔuʊ])', 'ɾ', description='Rhotacism: single intervocalic /d/ -> /ɾ/')
 
     return word
 
 def Neapolitan(word):
     word.set_stage('Neapolitan')
+
+    #/ɪ, ʊ/ -> /e, o/ in unstressed syllables
+    #/ɪ/ -> /i/ in posttonic, non-final syllables
+    word.multisub(
+        patterns=[r'(ˈ.+)ɪ(?=.*[aeɛiɪoɔuʊ])', 'ɪ', 'ʊ'],
+        repls=[r'\1i', 'e', 'o'],
+        description='Central Italian vowel shift: /ɪ, ʊ/ -> /e~i, o/'
+    )
 
     #Palatal strengthening: /ɡj, nʤ/ -> /j, ɲɲ/
     word.multisub(
@@ -2249,6 +2256,13 @@ def Neapolitan(word):
 def Sicilian(word):
     
     word.set_stage('Sicilian')
+
+    # /ɪ, ʊ/ -> /i, u/
+    word.multisub(
+        patterns=['ɪ(?!$)', 'ʊ(?!$)'],
+        repls=['i', 'u'],
+        description='/ɪ, ʊ/ -> /i, u/'
+    )
 
     #/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/
     word.multisub(

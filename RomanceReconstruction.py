@@ -1908,12 +1908,15 @@ def Romansch(word):
     #/l/ palatalizes to /ʎ/ word-initially before /i/
     word.sub('^l(?=ˈ?i)', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially before /i/')
 
-    #/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/
+    #/sʲ, ʦʲ, ʣʲ, tʲ/ -> /ʃ, ʧ, ʤ, ʨ/
     word.multisub(
-        patterns=['sʲ', 'ʦʲ', 'tʲ'],
-        repls=['ʃ', 'ʧ', 'ʨ'],
-        description='/sʲ, ʦʲ, tʲ/ -> /ʃ, ʧ, ʨ/'
+        patterns=['sʲ', 'ʦʲ', 'ʣʲ', 'tʲ'],
+        repls=['ʃ', 'ʧ', 'ʤ', 'ʨ'],
+        description='/sʲ, ʦʲ, ʣʲ, tʲ/ -> /ʃ, ʧ, ʤ, ʨ/'
     )
+
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'ʥ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #Unstressed vowels are reduced to /ə/
     word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')

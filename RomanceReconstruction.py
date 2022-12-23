@@ -2826,16 +2826,6 @@ def Latin2Portuguese(word, dialect='PRT', **kwargs):
                             ProtoRomance(word, **kwargs)))))),
                             dialect=dialect)
 
-def parse_bool(val, default=True):
-    if val != default:
-        if val.lower() in ['0', 'false', 'no', 'n']:
-            val = False
-        elif val.lower() in ['1', 'true', 'yes', 'y']:
-            val = True
-        else:
-            val = default
-    return val
-
 
 if __name__ == "__main__":
 
@@ -2843,13 +2833,11 @@ if __name__ == "__main__":
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
-    parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
-    parser.add_argument('-u','--warn_unused', default=False, help='Bool: whether to print warning about unused transforms that do not affect any reflexes')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
-    args = vars(parser.parse_args())
-
-    trace_correct = parse_bool(args['trace_correct'], default=True)
-    warn_unused = parse_bool(args['warn_unused'], default=False)
+    parser.add_argument('-u','--warn_unused', action='store_true', dest='warn_unused', default=False, help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('-s','--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False, )
+    args = parser.parse_args()
 
     lang_functions = {'LOGUDORESE':(Latin2Sardinian, {'dialect':'LOGUDORESE'}),
     'CAMPIDANESE':(Latin2Sardinian, {'dialect':'CAMPIDANESE'}),
@@ -2872,12 +2860,14 @@ if __name__ == "__main__":
     }
 
     #Test all available languages by default
-    if args['langs'] == None:
-        args['langs'] = list(lang_functions.keys())
+    if args.langs is None:
+        langs = list(lang_functions.keys())
+    else:
+        langs = args.langs
 
-    if args['words'] != None:
-        for word in args['words']:
-            for lang in args['langs']:
+    if args.words is not None:
+        for word in args.words:
+            for lang in langs:
                 s = ''
                 func = lang_functions[lang.upper()]
                 if type(func) == tuple:
@@ -2894,10 +2884,10 @@ if __name__ == "__main__":
             print('\n')
         exit()
 
-    test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
+    test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
 
-    for lang in args['langs']:
+    for lang in langs:
         lang = lang.upper()
         try:
             func = lang_functions[lang]
@@ -2906,7 +2896,7 @@ if __name__ == "__main__":
             else:
                 kwargs = {}
             lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-            test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
+            test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
 

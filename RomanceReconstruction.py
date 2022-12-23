@@ -546,6 +546,13 @@ def Spanish(word):
         description='Betacism: merger of /v/ with /b~β/'
     )
 
+    #Nasal place assimilation
+    word.multisub(
+        patterns=['n(?=[pbm])', 'n(?=[kɡxŋ])'],
+        repls=['m', 'ŋ'],
+        description='Nasal place assimilation'
+    )
+
     #/eo, ɛɔ/ -> /jo/
     word.sub(r'(ˈ?)[eɛ][oɔ]', r'j\1o', description='/eo, ɛɔ/ -> /jo/')
 
@@ -2899,8 +2906,7 @@ if __name__ == "__main__":
             else:
                 kwargs = {}
             lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
-            print('\n')
+            test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
         except KeyError:
             raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
 

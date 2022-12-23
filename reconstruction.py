@@ -327,7 +327,7 @@ class LangStage:
         return self.transform(form, **kwargs)
 
 
-def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False, warn_unused=False, log=None, **kwargs):
+def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=False, log=None, verbose=False, **kwargs):
     for lang in langs:
         correct = []
         incorrect = []
@@ -365,27 +365,32 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=False
                 phonRefs = [pair[-1] for pair in refs]
                 l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>' 
                 l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}>'
-                print(l1)
-                print(l2)
+                if verbose:
+                    print(l1)
+                    print(l2)
                 changes = reflex.trace_changes()
-                print(f'{changes}\n')
+                if verbose:
+                    print(f'{changes}\n')
                 s += '\n\n' + l1 + '\n' + l2 + '\n' + changes
-                
-        for concept, etymonOrth, etymonPhon, reflex, refs in correct:
-            hyp = reflex.form
-            orthRefs = [pair[0] for pair in refs]
-            phonRefs = [pair[-1] for pair in refs]
-            ref_i = phonRefs.index(hyp)
-            orthRef = orthRefs[ref_i]
-            l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>'
-            l2 = f'\t>{lang}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
-            print(l1)
-            print(l2)
-            s += '\n\n' + l1 + '\n' + l2
-            if trace_correct:
-                changes = reflex.trace_changes()
-                s += '\n' + changes
-            print('\n')
+
+        if trace_correct:
+            for concept, etymonOrth, etymonPhon, reflex, refs in correct:
+                hyp = reflex.form
+                orthRefs = [pair[0] for pair in refs]
+                phonRefs = [pair[-1] for pair in refs]
+                ref_i = phonRefs.index(hyp)
+                orthRef = orthRefs[ref_i]
+                l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>'
+                l2 = f'\t>{lang}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
+                if verbose:
+                    print(l1)
+                    print(l2)
+                s += '\n\n' + l1 + '\n' + l2
+                if trace_correct:
+                    changes = reflex.trace_changes()
+                    s += '\n' + changes
+                if verbose:
+                    print('\n')
         
         #Print warning about rules/transformations that are unused and do not affect the development of any reflex
         if warn_unused:

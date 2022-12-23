@@ -2875,7 +2875,7 @@ if __name__ == "__main__":
                 else:
                     kwargs = {}
                 reflex = func(word, **kwargs)
-                l1 = f'{args["ancestor"]} /{word}/' 
+                l1 = f'{args.ancestor} /{word}/' 
                 l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
                 s += '\n\n' + l1 + '\n' + l2
                 changes = reflex.trace_changes()
@@ -2898,5 +2898,5 @@ if __name__ == "__main__":
             lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
             test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
         except KeyError:
-            raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
+            raise KeyError(f'Variety "{lang}" not found in {args.file}')
 

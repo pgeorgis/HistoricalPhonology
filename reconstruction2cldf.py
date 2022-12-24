@@ -64,7 +64,7 @@ if __name__ == "__main__":
                     cldf_entry['Value'] = clean(orth)
                     cldf_entry['Form'] = clean(form)
                     cldf_entry['Segments'] = ' '.join(segment_word(cldf_entry['Form']))
-                    cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts[(concept, pos)])])
+                    cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts['_'.join([concept, pos])])])
                     if irregular:
                         cldf_entry['Comment'] = 'IRREGULAR OR LOAN'
                     cldf_dict[n] = cldf_entry

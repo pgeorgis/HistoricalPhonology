@@ -1,0 +1,74 @@
+import argparse
+from collections import defaultdict
+from reconstruction import strip_ch
+from phonTransforms import segment_word
+import re
+
+def clean(string):
+    return strip_ch(string, ['\*', '\ufeff'])
+
+def write_data(data_dict, output_file, features=None, sep='\t'):
+    if features is None:
+        features = set(feature for i in data_dict for feature in data_dict[i])
+    with open(output_file, 'w') as f:
+        header = sep.join(features)
+        f.write(f'{header}\n')
+        for i in data_dict:
+            values = sep.join([str(data_dict[i][feature]) for feature in features])
+            f.write(f'{values}\n')
+
+if __name__ == "__main__":
+
+    parser = argparse.ArgumentParser(description='')
+    parser.add_argument('-f','--file', required=True, help='Reconstruction input file')
+    parser.add_argument('-o','--outfile', required=True, help='Output CLDF file to write')
+    parser.add_argument('-s','--sep', default=',', help='Deliminator character for parsing input file')
+    args = parser.parse_args()
+
+    # Read input reconstruction file to dictionary compatible with CLDF format
+    cldf_dict = {}
+    with open(args.file, 'r') as f:
+        lines = [line.strip() for line in f.readlines()]
+        header = [clean(s) for s in lines[0].split(args.sep)]
+        concept_i = header.index('CONCEPT')
+        pos_i = header.index('POS')
+        doculects = [header[j] for j in range(len(header)) if j not in (concept_i, pos_i)]
+        entries = lines[1:]
+        n = 0
+        concept_counts = defaultdict(lambda:0)
+        for entry in entries:
+            entry = entry.split(args.sep)
+            concept = entry[concept_i]
+            pos = entry[pos_i]
+            concept_counts['_'.join([concept, pos])] += 1
+            forms = [entry[j] for j in range(len(header)) if j not in (concept_i, pos_i)]
+            for lect, form in zip(doculects, forms):
+                if form.strip() != '':
+                    try:
+                        orth, form = form.split(' / ')
+                    except ValueError:
+                        raise ValueError(f"Error: Couldn't parse reconstruction entry <{form}>")
+                else:
+                    orth, form = '', ''
+                form_vars = form.split('~')
+                orth_vars = orth.split('~')
+                for form, orth in zip(form_vars, orth_vars):
+                    if re.match('\*', orth):
+                        irregular = True
+                    else:
+                        irregular = False
+                    cldf_entry = defaultdict(lambda:'')
+                    cldf_entry['ID'] = lect
+                    cldf_entry['Language_ID'] = lect
+                    cldf_entry['Parameter_ID'] = '_'.join([concept, pos])
+                    cldf_entry['Value'] = clean(orth)
+                    cldf_entry['Form'] = clean(form)
+                    cldf_entry['Segments'] = ' '.join(segment_word(cldf_entry['Form']))
+                    cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts[(concept, pos)])])
+                    if irregular:
+                        cldf_entry['Comment'] = 'IRREGULAR OR LOAN'
+                    cldf_dict[n] = cldf_entry
+                    n += 1
+
+# Write the output CLDF file
+write_data(cldf_dict, args.outfile, features='ID	Language_ID	Glottocode	ISO 639-3	Parameter_ID	Value	Form	Segments	Source_Form	Cognate_ID	Loan	Comment	Source'.split('\t'))

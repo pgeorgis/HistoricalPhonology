@@ -5,7 +5,9 @@ from phonTransforms import Syllable, syllabify
 
 def strip_ch(string, to_remove):
     """Removes a set of characters from strings"""
-    return ''.join([ch for ch in string if ch not in to_remove])
+    for del_ch in set(to_remove):
+        string = re.sub(del_ch, '', string)
+    return string
 
 class Word:
     def __init__(self, form, pos=''):

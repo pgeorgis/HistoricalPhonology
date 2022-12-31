@@ -164,8 +164,12 @@ def WesternRomance(word):
 
     #/ŋ, l, s/ palatalized when preceding palatalized velar
     word.multisub(
-        patterns=['ŋ(?=[kɡ]ʲ)', 'l(?=[kɡ]ʲ)', 's(?=[kɡ]ʲ)'],
-        repls=['ɲ', 'ʎ', 'sʲ'],
+        patterns=['ŋ(?=[kɡ]ʲ)', 
+        #l(?=[kɡ]ʲ)', 
+        's(?=[kɡ]ʲ)'],
+        repls=['ɲ', 
+        #'ʎ', 
+        'sʲ'],
         description='/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar'
     )
 

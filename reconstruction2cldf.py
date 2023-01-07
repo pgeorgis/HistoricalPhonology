@@ -47,7 +47,8 @@ if __name__ == "__main__":
                     try:
                         orth, form = form.split(' / ')
                     except ValueError:
-                        raise ValueError(f"Error: Couldn't parse reconstruction entry <{form}>")
+                        #raise ValueError(f"Error: Couldn't parse reconstruction entry <{form}>")
+                        orth, form = '', form.strip()
                 else:
                     orth, form = '', ''
                 form_vars = form.split('~')

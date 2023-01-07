@@ -2838,10 +2838,12 @@ if __name__ == "__main__":
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
-    parser.add_argument('-u','--warn_unused', action='store_true', dest='warn_unused', default=False, help='Prints warning about unused transforms that do not affect any reflexes')
-    parser.add_argument('-s','--sep', default=',', help='Deliminator character for parsing input file')
-    parser.set_defaults(warn_unused=False, )
+    parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False)
     args = parser.parse_args()
+
 
     lang_functions = {'LOGUDORESE':(Latin2Sardinian, {'dialect':'LOGUDORESE'}),
     'CAMPIDANESE':(Latin2Sardinian, {'dialect':'CAMPIDANESE'}),
@@ -2852,18 +2854,25 @@ if __name__ == "__main__":
     'ITALIAN':Latin2Italian,
     'FRIULIAN':Latin2Friulian,
     'ROMANSCH':Latin2Romansch,
-    #'OLD FRENCH':(Latin2French, {'period':'OLD'}),
-    #'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
     'FRENCH':(Latin2French, {'period':'MODERN'}),
     'OCCITAN':Latin2Occitan,
     'CATALAN':Latin2Catalan,
     'SPANISH':Latin2Spanish,
     'GALICIAN':Latin2Galician,
     'PORTUGUESE':(Latin2Portuguese, {'dialect':'PRT'}),    
-    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'})  
+    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'}),
+
+    #Historical varieties
+    'OLD FRENCH':(Latin2French, {'period':'OLD'}),
+    'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
+    'GALICIAN-PORTUGUESE':lambda x:GalicianPortuguese(IberianRomance(WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))))),
+    'WESTERNROMANCE':lambda x:WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
+    'ITALO-DALMATIAN':lambda x:ItaloDalmatian(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
+    'EASTERNROMANCE':lambda x:EasternRomance(ContinentalRomance(ProtoRomance(x))),
+
     }
 
-    #Test all available languages by default
+    # Reconstruct all available languages by default
     if args.langs is None:
         langs = list(lang_functions.keys())
     else:
@@ -2888,19 +2897,21 @@ if __name__ == "__main__":
             print('\n')
         exit()
 
-    test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
+
+    if 'test' in args.do:
+        test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
 
-    for lang in langs:
-        lang = lang.upper()
-        try:
-            func = lang_functions[lang]
-            if isinstance(func, tuple):
-                func, kwargs = func
-            else:
-                kwargs = {}
-            lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-            test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
-        except KeyError:
-            raise KeyError(f'Variety "{lang}" not found in {args.file}')
+        for lang in langs:
+            lang = lang.upper()
+            try:
+                func = lang_functions[lang]
+                if isinstance(func, tuple):
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
+            except KeyError:
+                raise KeyError(f'Variety "{lang}" not found in {args.file}')
 

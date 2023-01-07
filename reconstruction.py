@@ -330,7 +330,11 @@ class LangStage:
 
 
 def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=False, log=None, verbose=False, **kwargs):
+    ref_langs = set(l for entry in test_data for l in entry)
     for lang in langs:
+        if lang not in ref_langs:
+            print(f'No references found for {lang}! Skipping.')
+            continue
         correct = []
         incorrect = []
         changes = []

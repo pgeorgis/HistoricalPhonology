@@ -2779,7 +2779,7 @@ def Latin2French(word, period='MODERN', **kwargs):
         return of
     
     elif period == 'MIDDLE':
-        return MiddleFrench(period)
+        return MiddleFrench(of)
     
     else:
         period = 'MODERN'

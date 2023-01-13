@@ -4,7 +4,7 @@ from more_itertools import consecutive_groups
 import random
 
 sys.path.insert(0, '../PhonSim/')
-from phonSim import phone_id, is_vowel, is_glide, segment_word, get_sonority
+from phonSim import phone_id, is_vowel, is_glide, segment_ipa, get_sonority
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):
@@ -72,7 +72,7 @@ class Syllable:
     def __init__(self, syl, g_open=True):
         if type(syl) == str:
             self.syl = syl
-            self.segments = segment_word(syl)
+            self.segments = segment_ipa(syl)
         elif type(syl) == list:
             self.syl = ''.join(syl)
             self.segments = syl
@@ -87,7 +87,7 @@ class Syllable:
         return self.syl
 
 def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
-    segments = segment_word(word)
+    segments = segment_ipa(word)
     syllabic_i = findSyllabic(segments)
     try:
         assert len(syllabic_i) >= 1
@@ -187,7 +187,7 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
     if type(syl) == list:
         onset, nucleus, coda = splitSyl(syl)
     elif type(syl) == str:
-        onset, nucleus, coda = splitSyl(segment_word(syl))
+        onset, nucleus, coda = splitSyl(segment_ipa(syl))
     elif type(syl) == Syllable:
         onset, nucleus, coda = syl.onset, syl.nucleus, syl.coda
     else:

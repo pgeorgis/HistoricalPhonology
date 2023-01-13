@@ -1,8 +1,9 @@
 import argparse
 from collections import defaultdict
 from reconstruction import strip_ch
-from phonTransforms import segment_word
+from phonTransforms import segment_ipa
 import re
+import os
 
 def clean(string):
     return strip_ch(string, ['\*', '\ufeff'])
@@ -64,9 +65,10 @@ if __name__ == "__main__":
                     cldf_entry['Parameter_ID'] = '_'.join([concept, pos])
                     cldf_entry['Value'] = clean(orth)
                     cldf_entry['Form'] = clean(form)
-                    cldf_entry['Segments'] = ' '.join(segment_word(cldf_entry['Form']))
+                    cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form']))
                     cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts['_'.join([concept, pos])])])
                     if irregular:
+                        cldf_entry['Loan'] = 'TRUE'
                         cldf_entry['Comment'] = 'IRREGULAR OR LOAN'
                     cldf_dict[n] = cldf_entry
                     n += 1

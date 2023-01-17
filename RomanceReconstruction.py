@@ -2007,7 +2007,24 @@ def GalloItalic(word):
 def Piedmontese(word):
     word.set_stage('Piedmontese')
 
+    # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    # Unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[ɔo]', '(?<!ˈ)ɛ'],
+        repls=['u', 'e'],
+        description='Unstressed vowel reduction'
+    )
+
+    # /ar/ -> /er/ in polysyllabic words
+    word.sub_nsyl('ar', 'er', op='>', n_syl=1, description='/ar/ -> /er/ in polysyllabic words')
+
+    # Loss of final /r/ after front vowels
+    word.sub('(?<=[eiy])r$', '', description='Loss of final /r/')
+
+    # Stressed /a/ -> /e/ in open syllables
+    #word.sub_syl('ˈa', 'ˈe', syl_type='OPEN', description='Stressed /a/ -> /e/ in open syllables')
 
     return word 
 

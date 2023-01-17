@@ -225,7 +225,7 @@ def WesternRomance(word):
 
     #Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/
     word.multisub(
-        patterns=['ŋn', 'nm', 'mb(?![jʲ])', 'bn'],
+        patterns=['ŋn', 'nm', 'mb(?![jʲl])', 'bn'],
         repls=['ɲ', 'mm', 'mm', 'nn'],
         description='Nasal assimilation: /gn, nn, mb, bn/ -> /ɲɲ, mm, nn/'
     )

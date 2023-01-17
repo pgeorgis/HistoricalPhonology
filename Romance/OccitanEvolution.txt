@@ -1,4 +1,4 @@
-OCCITAN: 62.8% [172/274] (average 6.5 changes)
+OCCITAN: 63.1% [173/274] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -1329,24 +1329,6 @@ wˈoːf > wˈof	Loss of Gallo-Romance vowel length
 wˈof > ˈɔf	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 ˈɔf > ˈɔw	Word-final /v/ -> /w/
 ˈɔw		Final form
-
-"POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
-	>OCCITAN: */pˈawβɾe/ - /pˈawɾe/ <paure>
-pˈau̯pɛrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
-pˈau̯pɛrɛ̃ > pˈau̯pɛrɛ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈau̯pɛrɛ > pˈau̯bɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-pˈau̯bɛrɛ > pˈawbɛrɛ	/au̯/ -> /aw/
-pˈawbɛrɛ > pˈawbrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-pˈawbrɛ > pˈawβrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-pˈawβrɛ > pˈawβr	Loss of final unstressed vowels except /a/
-pˈawβr > pˈawβre	Resolve word-final clusters by inserting /e/
-STAGE 4: OCCITANO-ROMANCE
-pˈawβre > pˈawβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-pˈawβɾe		Final form
 
 "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
 	>OCCITAN: */peɥˈɛl/ - /pezˈul/ <pesolh>
@@ -3837,6 +3819,26 @@ pˈawk > pˈawc	Final /k/ -> /c/
 STAGE 4: OCCITAN
 pˈawc > pˈawk	/c/ -> /k/
 pˈawk		Final form
+
+"POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
+	>OCCITAN: /pˈawɾe/ <paure> (10 changes)
+pˈau̯pɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
+pˈau̯pɛrɛ̃ > pˈau̯pɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈau̯pɛrɛ > pˈau̯bɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+pˈau̯bɛrɛ > pˈawbɛrɛ	/au̯/ -> /aw/
+pˈawbɛrɛ > pˈawbrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+pˈawbrɛ > pˈawβrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+pˈawβrɛ > pˈawβr	Loss of final unstressed vowels except /a/
+pˈawβr > pˈawβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+pˈawβre > pˈawβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+pˈawβɾe > pˈawɾe	/β/ deletes after /w/
+pˈawɾe		Final form
 
 "BREAST": /pˈɛktʊ̃ː/ <pectum>
 	>OCCITAN: /pjˈɛʧ/ <pièch> (8 changes)

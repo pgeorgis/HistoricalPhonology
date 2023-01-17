@@ -1264,8 +1264,9 @@ def Occitan(word):
     #/kwa, ɡwa/ -> /ka, ɡa/
     word.sub('(?<=[kɡ])w(?=ˈ?a)', '', description='/kwa, ɡwa/ -> /ka, ɡa/')
 
-    #/β/ -> /w/ before /l/
+    #/β/ -> /w/ before /l/ and deletes after /w/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
+    word.sub('wβ', 'w', description='/β/ deletes after /w/')
 
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='/jt/ -> /ʧ/')

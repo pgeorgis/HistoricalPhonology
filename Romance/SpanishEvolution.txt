@@ -1,4 +1,4 @@
-SPANISH: 77.7% [213/274] (average 5.2 changes)
+SPANISH: 78.1% [214/274] (average 5.2 changes)
 
 "BURN": /kajmˈaːre/ <*caimāre>
 	>SPANISH: */kajmˈaɾ/ - /kemˈaɾ/ <quemar>
@@ -682,23 +682,6 @@ pˈaʃre > pˈaxre	/ʃ/ -> /x/
 pˈaxre > pˈaxɾe	/rr, r/ -> /r, ɾ/
 pˈaxɾe		Final form
 
-"POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
-	>SPANISH: */pˈopɾe/ - /pˈoβɾe/ <pobre>
-pˈau̯pɛrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
-pˈau̯pɛrɛ̃ > pˈau̯pɛrɛ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈau̯pɛrɛ > pˈawpɛrɛ	/au̯/ -> /aw/
-pˈawpɛrɛ > pˈawprɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: IBERO-ROMANCE
-pˈawprɛ > pˈawpre	Unstressed /ɛ, ɔ/ -> /e, o/
-pˈawpre > pˈowpre	/aw/ -> /ow/
-STAGE 4: OLD SPANISH
-pˈowpre > pˈopre	/ow/ -> /o/
-pˈopre > pˈopɾe	/rr, r/ -> /r, ɾ/
-pˈopɾe		Final form
-
 "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
 	>SPANISH: */peðˈuxo/ - /pjˈoxo/ <piojo>
 peːdˈukʊɫʊ̃ː		Etymon
@@ -833,13 +816,17 @@ sˈaβolo > sˈaβlo	Loss of intertonic (unstressed, word medial) vowels except 
 sˈaβlo		Final form
 
 "KNOW-SBJ-1SG": /sˈapiãː/ <sapiam>
-	>SPANISH: */sˈapja/ - /sˈepa/ <sepa>
+	>SPANISH: */sˈaβja/ - /sˈepa/ <sepa>
 sˈapiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈapiãː > sˈapiã	Loss of vowel length distinctions
 sˈapiã > sˈapjã	Diphthongization: /[iɪe]V/ -> /jV/
 sˈapjã > sˈapja	Loss of vowel nasalization
-sˈapja		Final form
+STAGE 2: IBERO-ROMANCE
+sˈapja > sˈabja	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+STAGE 3: OLD SPANISH
+sˈabja > sˈaβja	Betacism: merger of /v/ with /b~β/
+sˈaβja		Final form
 
 "WRITE": /skrˈiːbɛrɛ/ <scrībere>
 	>SPANISH: */eskɾˈiβɾe/ - /eskɾiβˈiɾ/ <escribir>
@@ -3143,6 +3130,25 @@ pˈawko > pˈowko	/aw/ -> /ow/
 STAGE 4: OLD SPANISH
 pˈowko > pˈoko	/ow/ -> /o/
 pˈoko		Final form
+
+"POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
+	>SPANISH: /pˈoβɾe/ <pobre> (10 changes)
+pˈau̯pɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
+pˈau̯pɛrɛ̃ > pˈau̯pɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈau̯pɛrɛ > pˈawpɛrɛ	/au̯/ -> /aw/
+pˈawpɛrɛ > pˈawprɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: IBERO-ROMANCE
+pˈawprɛ > pˈawbrɛ	Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/
+pˈawbrɛ > pˈawbre	Unstressed /ɛ, ɔ/ -> /e, o/
+pˈawbre > pˈowbre	/aw/ -> /ow/
+STAGE 4: OLD SPANISH
+pˈowbre > pˈowβre	Betacism: merger of /v/ with /b~β/
+pˈowβre > pˈoβre	/ow/ -> /o/
+pˈoβre > pˈoβɾe	/rr, r/ -> /r, ɾ/
+pˈoβɾe		Final form
 
 "BREAST": /pˈɛktʊ̃ː/ <pectum>
 	>SPANISH: /pˈeʧo/ <pecho> (7 changes)

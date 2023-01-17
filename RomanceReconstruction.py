@@ -409,9 +409,10 @@ def IberianRomance(word):
             #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', 'j', 'β', 'ð', 'ɣ'],
-        description='Iberian second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, j~ø/'
+            '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujw])p(?=ˈ?[aeɛioɔujwrl])'],
+        repls=['', '', 'j', 'β', 'ð', 'ɣ', 'b'],
+        description='Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/'
     )
 
     #Resolution of identical vowels in hiatus

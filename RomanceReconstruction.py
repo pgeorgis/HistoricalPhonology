@@ -7,6 +7,9 @@ from phonTransforms import finalDevoicing, degeminate
 def ProtoRomance(word, pos=''):
     word = Word(word, pos=pos)
     word.set_stage('Vulgar Latin/Proto-Romance')
+
+    # Multiword expressions re-analized as single phonological word 
+    word.sub('‿', '', description='Multiword expressions re-analized as single phonological word ')
     
     #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
     word.multisub(
@@ -2114,8 +2117,9 @@ def Italian(word):
         try:
             stressed_i = stressed_i[0]
         except IndexError:
-            print(f'Error: form /{form}/ has no marked stress')
-            raise IndexError
+            vowel_i = vowels_i[0]
+            stressed_i = vowel_i
+            print(f'Warning: form /{form}/ has no marked stress: defaulting to first vowel: /{original[:vowel_i]}ˈ{original[vowel_i:]}/')
 
         for target, reflex in lenition_dict.items(): 
             # Lenition:
@@ -2862,13 +2866,13 @@ if __name__ == "__main__":
     'PORTUGUESE':(Latin2Portuguese, {'dialect':'PRT'}),    
     'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'}),
 
-    #Historical varieties
-    'OLD FRENCH':(Latin2French, {'period':'OLD'}),
-    'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
-    'GALICIAN-PORTUGUESE':lambda x:GalicianPortuguese(IberianRomance(WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))))),
-    'WESTERNROMANCE':lambda x:WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
-    'ITALO-DALMATIAN':lambda x:ItaloDalmatian(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
-    'EASTERNROMANCE':lambda x:EasternRomance(ContinentalRomance(ProtoRomance(x))),
+    # #Historical varieties
+    # 'OLD FRENCH':(Latin2French, {'period':'OLD'}),
+    # 'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
+    # 'GALICIAN-PORTUGUESE':lambda x:GalicianPortuguese(IberianRomance(WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))))),
+    # 'WESTERNROMANCE':lambda x:WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
+    # 'ITALO-DALMATIAN':lambda x:ItaloDalmatian(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
+    # 'EASTERNROMANCE':lambda x:EasternRomance(ContinentalRomance(ProtoRomance(x))),
 
     }
 

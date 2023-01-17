@@ -180,11 +180,16 @@ def WesternRomance(word):
         #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
         #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
-            form = re.sub(f'(?<=[aeɛioɔu]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
+            if phone == 'p':
+                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
+            else:
+                form = re.sub(f'(?<=[aeɛioɔu]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
+
         return form
 
     #First lenition
     #post-vocalic lenition of /p, t, k, b, d, ɡ/ -> /b, d, ɡ, v, ð, j/
+    #/p/ undergoes lenition after /w/ but other stops do not
     # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/, but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced. Consonants before /r/ are lenited, also, and /pl/ > /bl/. Final /t/ and /d/ when following a vowel are lenited.
     word.transform(FirstLenition, description='First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/')
 

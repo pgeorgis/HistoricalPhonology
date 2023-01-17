@@ -781,6 +781,9 @@ def GalicianPortuguese(word):
     #/β/ assimilates to following /l/
     word.sub('βl', 'll', description='/β/ assimilates to following /l/')
 
+    #/ow/ simplifies to /o/ before /b, β/
+    word.sub('ow(?=[bβ])', 'ɔ', description='/ow/ simplifies to /ɔ/ before /b, β/')
+
     #/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
     word.multisub(
         patterns=['(?<=[mnɲŋ])r', '^r', '(?<!r)r(?!r)', 'rr'],

@@ -2010,13 +2010,15 @@ def Piedmontese(word):
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    # /u/ fronted to /y/
+    word.sub(r'u', r'y', description='/u/ fronted to /y/')
+
     # Unstressed vowel reduction
     word.multisub(
         patterns=['(?<!ˈ)[ɔo]', '(?<!ˈ)ɛ'],
         repls=['u', 'e'],
         description='Unstressed vowel reduction'
     )
-
     # /ar/ -> /er/ in polysyllabic words
     word.sub_nsyl('ar', 'er', op='>', n_syl=1, description='/ar/ -> /er/ in polysyllabic words')
 

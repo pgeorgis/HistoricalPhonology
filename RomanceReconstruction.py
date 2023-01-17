@@ -1986,6 +1986,31 @@ def Friulian(word):
 
     return word
 
+def GalloItalic(word):
+    word.set_stage('Gallo-Italic')
+
+    return word
+
+def Piedmontese(word):
+    word.set_stage('Piedmontese')
+
+    return word 
+
+def Lombard(word):
+    word.set_stage('Lombard')
+
+    return word 
+
+def Ligurian(word):
+    word.set_stage('Ligurian')
+
+    return word 
+
+def Venetian(word):
+    word.set_stage('Venetian')
+
+    return word 
+
 def ItaloDalmatian(word):
     
     word.set_stage('Italo-Dalmatian')
@@ -2719,76 +2744,66 @@ def Sardinian(word, dialect='LOGUDORESE'):
 
 #Full paths from Latin to daughter languages
 def Latin2Sardinian(word, dialect='LOGUDORESE', **kwargs):
-    return Sardinian(
-        ProtoRomance(word, **kwargs), 
-        dialect=dialect)
+    return Sardinian(ProtoRomance(word, **kwargs), dialect=dialect)
+
+def Latin2EasternRomance(word, **kwargs):
+    return EasternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)))
 
 def Latin2Romanian(word, **kwargs):
-    return Romanian(
-        EasternRomance(
-            ContinentalRomance(
-                ProtoRomance(word, **kwargs))))
+    return Romanian(Latin2EasternRomance(word, **kwargs))
 
 def Latin2Aromanian(word, **kwargs):
-    return Aromanian(
-        EasternRomance(
+    return Aromanian(Latin2EasternRomance(word, **kwargs))
+
+def Latin2ItaloDalmatian(word, **kwargs):
+    return ItaloDalmatian(
+        ItaloWesternRomance(
             ContinentalRomance(
-                ProtoRomance(word, **kwargs))))
+                ProtoRomance(word, **kwargs)))) 
 
 def Latin2Sicilian(word, **kwargs):
-    return Sicilian(
-        SouthernItalian(
-            ItaloDalmatian(
-                ItaloWesternRomance(
-                    ContinentalRomance(
-                        ProtoRomance(word, **kwargs))))))        
+    return Sicilian(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))        
 
 def Latin2Neapolitan(word, **kwargs):
-    return Neapolitan(
-        SouthernItalian(
-            ItaloDalmatian(
-                ItaloWesternRomance(
-                    ContinentalRomance(
-                        ProtoRomance(word, **kwargs))))))
+    return Neapolitan(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))
 
 def Latin2Italian(word, **kwargs):
-    return Italian(
-        ItaloDalmatian(
+    return Italian(Latin2ItaloDalmatian(word, **kwargs))
+
+def Latin2GalloRomance(word, **kwargs):
+    return GalloRomance(
+        WesternRomance(
             ItaloWesternRomance(
                 ContinentalRomance(
                     ProtoRomance(word, **kwargs)))))
 
+def Latin2Piedmontese(word, **kwargs):
+    return Piedmontese(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+
+def Latin2Lombard(word, **kwargs):
+    return Lombard(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+
+def Latin2Ligurian(word, **kwargs):
+    return Ligurian(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+
+def Latin2Venetian(word, **kwargs):
+    return Venetian(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+
 def Latin2Friulian(word, **kwargs):
     return Friulian(
         RhaetoRomance(
-            NorthernGalloRomance(
-                GalloRomance(
-                    WesternRomance(
-                        ItaloWesternRomance(
-                            ContinentalRomance(
-                                ProtoRomance(word, **kwargs))))))))
+            NorthernGalloRomance(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2Romansch(word, **kwargs):
     return Romansch(
         RhaetoRomance(
-            NorthernGalloRomance(
-                GalloRomance(
-                    WesternRomance(
-                        ItaloWesternRomance(
-                            ContinentalRomance(
-                                ProtoRomance(word, **kwargs))))))))
+            NorthernGalloRomance(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2French(word, period='MODERN', **kwargs):
     period = period.upper().strip()
     if period not in ['MODERN', 'MIDDLE', 'OLD']:
         raise AssertionError(f'Error: French period "{period}" not recognized! Options are "OLD", "MIDDLE", "MODERN".')
-    of = OldFrench(
-        NorthernGalloRomance(
-            GalloRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word, **kwargs)))))))
+    of = OldFrench(NorthernGalloRomance(Latin2GalloRomance(word, **kwargs)))
     if period == 'OLD':
         return of
     
@@ -2800,50 +2815,26 @@ def Latin2French(word, period='MODERN', **kwargs):
         return ModernFrench(MiddleFrench(of))
 
 def Latin2Occitan(word, **kwargs):
-    return Occitan(
-        OccitanoRomance(
-            GalloRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word, **kwargs)))))))
+    return Occitan(OccitanoRomance(Latin2GalloRomance(word, **kwargs)))
 
 def Latin2Catalan(word, **kwargs):
-    return Catalan(
-        OccitanoRomance(
-            GalloRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word, **kwargs)))))))
+    return Catalan(OccitanoRomance(Latin2GalloRomance(word, **kwargs)))
+
+def Latin2IberianRomance(word, **kwargs):
+    return IberianRomance(
+        WesternRomance(
+            ItaloWesternRomance(
+                ContinentalRomance(
+                    ProtoRomance(word, **kwargs)))))
 
 def Latin2Spanish(word, **kwargs):
-    return Spanish(
-        IberianRomance(
-            WesternRomance(
-                ItaloWesternRomance(
-                    ContinentalRomance(
-                        ProtoRomance(word, **kwargs))))))
+    return Spanish(Latin2IberianRomance(word, **kwargs))
 
 def Latin2Galician(word, **kwargs):
-    return Galician(
-        GalicianPortuguese(
-            IberianRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word, **kwargs)))))))
+    return Galician(GalicianPortuguese(Latin2IberianRomance(word, **kwargs)))
 
 def Latin2Portuguese(word, dialect='PRT', **kwargs):
-    return Portuguese(
-        GalicianPortuguese(
-            IberianRomance(
-                WesternRomance(
-                    ItaloWesternRomance(
-                        ContinentalRomance(
-                            ProtoRomance(word, **kwargs)))))),
-                            dialect=dialect)
-
+    return Portuguese(GalicianPortuguese(Latin2IberianRomance(word, **kwargs)), dialect=dialect)
 
 if __name__ == "__main__":
 
@@ -2866,6 +2857,10 @@ if __name__ == "__main__":
     'SICILIAN':Latin2Sicilian,
     'NEAPOLITAN':Latin2Neapolitan,
     'ITALIAN':Latin2Italian,
+    'VENETIAN':Latin2Venetian,
+    'LIGURIAN':Latin2Ligurian,
+    'LOMBARD':Latin2Lombard,
+    'PIEDMONTESE':Latin2Piedmontese,
     'FRIULIAN':Latin2Friulian,
     'ROMANSCH':Latin2Romansch,
     'FRENCH':(Latin2French, {'period':'MODERN'}),

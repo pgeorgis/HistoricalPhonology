@@ -1989,10 +1989,16 @@ def Friulian(word):
 def GalloItalic(word):
     word.set_stage('Gallo-Italic')
 
+    #/kʎ, pʎ, bʎ, fʎ/ -> /kj, pj, bj, fj/
+    word.sub('([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
+
+
     return word
 
 def Piedmontese(word):
     word.set_stage('Piedmontese')
+
+    word.sub('ː', '', description='Loss of vowel length')
 
     return word 
 

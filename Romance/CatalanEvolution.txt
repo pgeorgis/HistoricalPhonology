@@ -1,4 +1,4 @@
-CATALAN: 67.0% [144/215] (average 7.0 changes)
+CATALAN: 61.7% [174/282] (average 7.0 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -20,6 +20,20 @@ STAGE 5: CATALAN
 arʒˈilla > arʒˈiʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 arʒˈiʎa > ərʒˈiʎə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ərʒˈiʎə		Final form
+
+"BURN": /kajmˈaːre/ <*caimāre>
+	>CATALAN: */kəjmˈa/ - /kɾəmˈa/ <cremar>
+kajmˈaːre		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kajmˈaːre > kajmˈare	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+kajmˈare > kajmˈar	Deletion of final unstressed /e/
+STAGE 3: OCCITANO-ROMANCE
+kajmˈar > kajmˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+kajmˈar > kajmˈa	Deletion of certain word-final consonants
+kajmˈa > kəjmˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+kəjmˈa		Final form
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>CATALAN: */kˈɔlp/ - /kˈɔp/ <cop>
@@ -49,6 +63,18 @@ STAGE 3: CATALAN
 ʒˈe > ʒˈə	Chain vowel shift: /e/ -> /ə/
 ʒˈə > ʒˈɛ	Chain vowel shift: stressed /ə/ -> /ɛ/
 ʒˈɛ		Final form
+
+"THIN": /fiːnũː/ <*fīnum>
+	>CATALAN: */fi/ - /fˈi/ <fin>
+fiːnũː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fiːnũː > finũ	Loss of vowel length distinctions
+finũ > finu	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+finu > fin	Loss of final unstressed vowels except /a/
+STAGE 3: CATALAN
+fin > fi	Deletion of certain word-final consonants
+fi		Final form
 
 "ICE": /ɡɫˈakiʊ̃ː/ <*glacium>
 	>CATALAN: */ɡlˈaw/ - /ɡlˈas/ <glaç>
@@ -105,6 +131,20 @@ STAGE 3: CATALAN
 ˈizla > ˈizlə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ˈizlə		Final form
 
+"ALL (PL)": /tˈoːttʊ̃ː/ <*tōttum>
+	>CATALAN: */tˈot/ - /tˈots/ <tots>
+tˈoːttʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈoːttʊ̃ː > tˈottʊ̃ː	Loss of vowel length distinctions
+tˈottʊ̃ː > tˈottʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈottʊ > tˈotto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈotto > tˈott	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+tˈott > tˈot	De-geminate consonants
+tˈot		Final form
+
 "HELP-1SG": /adiˈuːtoː/ <adiūtō>
 	>CATALAN: */əʒˈut/ - /əʒˈuðu/ <ajudo>
 adiˈuːtoː		Etymon
@@ -129,6 +169,28 @@ STAGE 5: CATALAN
 aʒˈut > əʒˈut	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 əʒˈut		Final form
 
+"EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
+	>CATALAN: */əɣwˈal/ - /iɣwˈal/ <igual>
+ae̯kʷˈaːlɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+ɛːkʷˈaːlɛ̃ > ɛkʷˈalɛ̃	Loss of vowel length distinctions
+ɛkʷˈalɛ̃ > ɛkʷˈalɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
+STAGE 3: WESTERN ROMANCE
+ɛkwˈalɛ > ɛɡwˈalɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+ɛɡwˈalɛ > ɛɡwˈaːlɛ	Lengthening of vowels in stressed, open syllables
+ɛɡwˈaːlɛ > ɛɣwˈaːlɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+ɛɣwˈaːlɛ > ɛɣwˈaːl	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+ɛɣwˈaːl > ɛɣwˈal	Loss of Gallo-Romance vowel length
+STAGE 6: CATALAN
+ɛɣwˈal > eɣwˈal	Chain vowel shift: /ɛ/ -> /e/
+eɣwˈal > əɣwˈal	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+əɣwˈal		Final form
+
 "WATER": /ˈakʷãː/ <aquam>
 	>CATALAN: */ˈaɣwə/ - /ˈajɣwə/ <aigua>
 ˈakʷãː		Etymon
@@ -144,6 +206,24 @@ STAGE 4: GALLO-ROMANCE
 STAGE 5: CATALAN
 ˈaɣwa > ˈaɣwə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ˈaɣwə		Final form
+
+"TREE": /ˈarbɔrɛ̃ː/ <arborem>
+	>CATALAN: */ˈarβɾə/ - /ˈaβɾə/ <arbre>
+ˈarbɔrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈarbɔrɛ̃ː > ˈarbɔrɛ̃	Loss of vowel length distinctions
+ˈarbɔrɛ̃ > ˈarbɔrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈarbɔrɛ > ˈarbrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+ˈarbrɛ > ˈarbr	Loss of final unstressed vowels except /a/
+ˈarbr > ˈarbre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+ˈarbre > ˈarbɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+ˈarbɾe > ˈarβɾe	Betacism: merger of /v/ with /b~β/
+ˈarβɾe > ˈarβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ˈarβɾə		Final form
 
 "DRINK": /bˈɪbɛrɛ/ <bibere>
 	>CATALAN: */bˈɛβɾə/ - /bˈɛwɾə/ <beure>
@@ -162,6 +242,28 @@ bˈeβɾe > bˈəβɾe	Chain vowel shift: /e/ -> /ə/
 bˈəβɾe > bˈɛβɾe	Chain vowel shift: stressed /ə/ -> /ɛ/
 bˈɛβɾe > bˈɛβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 bˈɛβɾə		Final form
+
+"GOOD (F.PL)": /bˈonaːs/ <bonās>
+	>CATALAN: */bˈonəs/ - /bˈɔnəs/ <bones>
+bˈonaːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈonaːs > bˈonas	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+bˈonas > bˈoːnas	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+bˈoːnas > bˈonas	Loss of Gallo-Romance vowel length
+STAGE 4: CATALAN
+bˈonas > bˈonəs	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bˈonəs		Final form
+
+"GOOD (M.PL)": /bɔnˈoːs/ <bonōs>
+	>CATALAN: */bunˈos/ - /bˈɔns/ <bons>
+bɔnˈoːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bɔnˈoːs > bɔnˈos	Loss of vowel length distinctions
+STAGE 2: CATALAN
+bɔnˈos > bunˈos	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bunˈos		Final form
 
 "DEAR": /kˈaːrʊ̃ː/ <cārum>
 	>CATALAN: */kˈa/ - /kˈar/ <car>
@@ -230,6 +332,23 @@ sɛɾˈɛɾa > seɾˈeɾa	Chain vowel shift: /ɛ/ -> /e/
 seɾˈeɾa > səɾˈeɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 səɾˈeɾə		Final form
 
+"TAIL": /kˈoːdãː/ <codam>
+	>CATALAN: */kˈoə/ - /kˈuə/ <cua>
+kˈoːdãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈoːdãː > kˈodã	Loss of vowel length distinctions
+kˈodã > kˈoda	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈoda > kˈoða	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+kˈoða > kˈoːða	Lengthening of vowels in stressed, open syllables
+kˈoːða > kˈoːa	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+STAGE 4: OCCITANO-ROMANCE
+kˈoːa > kˈoa	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+kˈoa > kˈoə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+kˈoə		Final form
+
 "HEART": /kˈɔrɛ̃ː/ <corem>
 	>CATALAN: */kˈɔ/ - /kˈɔr/ <cor>
 kˈɔrɛ̃ː		Etymon
@@ -259,6 +378,23 @@ STAGE 3: CATALAN
 kˈɔrpos > kˈɔrpus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 kˈɔrpus		Final form
 
+"FAT": /krˈassʊ̃ː/ <crassum>
+	>CATALAN: */kɾˈaʃ/ - /ɡrˈas/ <gras>
+krˈassʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈassʊ̃ː > krˈassʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+krˈassʊ > krˈasso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+krˈasso > krˈasʲo	Simplification of consonant clusters
+krˈasʲo > krˈasʲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+krˈasʲ > krˈajs	/sʲ, zʲ/ -> /js, jz/
+krˈajs > kɾˈajs	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+kɾˈajs > kɾˈaʃ	/js/ -> /ʃ/
+kɾˈaʃ		Final form
+
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>CATALAN: */kɾˈow/ - /kɾˈɛw/ <creu>
 krˈʊkɛ̃ː		Etymon
@@ -281,6 +417,19 @@ krˈoʣ > kɾˈoʣ	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or afte
 STAGE 6: CATALAN
 kɾˈoʣ > kɾˈow	/ʣ/ -> /w/ in syllable coda
 kɾˈow		Final form
+
+"SHORT": /kˈʊrtʊ̃ː/ <curtum>
+	>CATALAN: */kˈort/ - /kˈuɾt/ <curt>
+kˈʊrtʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈʊrtʊ̃ː > kˈʊrtʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈʊrtʊ > kˈorto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+kˈorto > kˈort	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+kˈort > kˈort	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+kˈort		Final form
 
 "GOD": /dˈeʊs/ <deus>
 	>CATALAN: */dˈɛus/ - /dˈew/ <déu>
@@ -314,10 +463,26 @@ dˈejdo > dˈejd	Loss of final unstressed vowels except /a/
 dˈejd > dˈejt	Final obstruent devoicing
 dˈejt		Final form
 
-"SWEET": /dˈʊɫkɛ̃/ <dulcem>
-	>CATALAN: */dˈolʦ/ - /dˈols/ <dolç>
-dˈʊɫkɛ̃		Etymon
+"LADY": /dˈɔmɪnãː/ <dominam>
+	>CATALAN: */dˈɔmmə/ - /dˈɔnə/ <dona>
+dˈɔmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɔmɪnãː > dˈɔmɪnã	Loss of vowel length distinctions
+dˈɔmɪnã > dˈɔmɪna	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+dˈɔmɪna > dˈɔmena	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+dˈɔmena > dˈɔmna	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+dˈɔmna > dˈɔmma	Nasal assimilation: /mn/ -> /mm/
+STAGE 4: CATALAN
+dˈɔmma > dˈɔmmə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+dˈɔmmə		Final form
+
+"SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
+	>CATALAN: */dˈolʦ/ - /dˈols/ <dolç>
+dˈʊɫkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈʊɫkɛ̃ː > dˈʊɫkɛ̃	Loss of vowel length distinctions
 dˈʊɫkɛ̃ > dˈʊlkɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
 dˈʊlkɛ̃ > dˈʊlkɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
@@ -330,6 +495,45 @@ dˈolʦʲɛ > dˈolʦʲ	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 dˈolʦʲ > dˈolʦ	Loss of remaining palatalization
 dˈolʦ		Final form
+
+"TWELVE": /duˈɔdɛkɛ̃ː/ <duodecem>
+	>CATALAN: */duˈɔʒə/ - /dˈoʣə/ <dotze>
+duˈɔdɛkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+duˈɔdɛkɛ̃ː > duˈɔdɛkɛ̃	Loss of vowel length distinctions
+duˈɔdɛkɛ̃ > duˈɔdɛkɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+duˈɔdɛkɛ > duˈɔdɛkʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+duˈɔdɛkʲɛ > duˈɔðɛkʲɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+duˈɔðɛkʲɛ > duˈɔðɛʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+duˈɔðɛʦʲɛ > duˈɔðʦʲɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+duˈɔðʦʲɛ > duˈɔʤɛ	Simplification of consonant clusters
+STAGE 4: GALLO-ROMANCE
+duˈɔʤɛ > duwˈoʤɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+duwˈoʤɛ > duwˈoːʤɛ	Lengthening of vowels in stressed, open syllables
+duwˈoːʤɛ > duwˈoːʤ	Loss of final unstressed vowels except /a/
+duwˈoːʤ > duwˈoːʤe	Resolve word-final clusters by inserting /e/
+STAGE 5: OCCITANO-ROMANCE
+duwˈoːʤe > duwˈoʤe	Loss of Gallo-Romance vowel length
+duwˈoʤe > duˈɔʤe	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+duˈɔʤe > duˈɔʒe	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+STAGE 6: CATALAN
+duˈɔʒe > duˈɔʒə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+duˈɔʒə		Final form
+
+"TWO (M)": /dˈuoːs/ <duōs>
+	>CATALAN: */dˈuus/ - /dˈos/ <dos>
+dˈuoːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈuoːs > dˈuos	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dˈuos > dˈuːos	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+dˈuːos > dˈuos	Loss of Gallo-Romance vowel length
+STAGE 4: CATALAN
+dˈuos > dˈuus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+dˈuus		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
 	>CATALAN: */fˈaw/ - /fˈaʧ/ <faig>
@@ -473,6 +677,27 @@ STAGE 4: CATALAN
 fˈɔʎa > fˈɔʎə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 fˈɔʎə		Final form
 
+"BEAUTIFUL (M)": /foːrmˈoːsʊ̃ː/ <fōrmōsum>
+	>CATALAN: */furmˈos/ - /fuɾmˈos/ <formós>
+foːrmˈoːsʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+foːrmˈoːsʊ̃ː > formˈosʊ̃ː	Loss of vowel length distinctions
+formˈosʊ̃ː > formˈosʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+formˈosʊ > formˈozʊ	/s, sʲ/ -> /z, zʲ/ intervocalically
+STAGE 3: WESTERN ROMANCE
+formˈozʊ > formˈozo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+formˈozo > formˈoːzo	Lengthening of vowels in stressed, open syllables
+formˈoːzo > formˈoːz	Loss of final unstressed vowels except /a/
+formˈoːz > formˈoːs	Final obstruent devoicing
+STAGE 5: OCCITANO-ROMANCE
+formˈoːs > formˈos	Loss of Gallo-Romance vowel length
+formˈos > formˈos	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 6: CATALAN
+formˈos > furmˈos	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+furmˈos		Final form
+
 "COLD": /frˈiːɡɪdʊ̃ː/ <frīgidum>
 	>CATALAN: */fɾˈijt/ - /fɾˈɛt/ <fred>
 frˈiːɡɪdʊ̃ː		Etymon
@@ -563,6 +788,23 @@ STAGE 7: CATALAN
 ʒeɲʒˈiβa > ʒəɲʒˈiβə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʒəɲʒˈiβə		Final form
 
+"THICK": /ɡrˈɔssʊ̃ː/ <grossum>
+	>CATALAN: */ɡɾˈɔʃ/ - /ɡɾˈɔs/ <gros>
+ɡrˈɔssʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈɔssʊ̃ː > ɡrˈɔssʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ɡrˈɔssʊ > ɡrˈɔsso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ɡrˈɔsso > ɡrˈɔsʲo	Simplification of consonant clusters
+ɡrˈɔsʲo > ɡrˈɔsʲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+ɡrˈɔsʲ > ɡrˈɔjs	/sʲ, zʲ/ -> /js, jz/
+ɡrˈɔjs > ɡɾˈɔjs	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+ɡɾˈɔjs > ɡɾˈɔʃ	/js/ -> /ʃ/
+ɡɾˈɔʃ		Final form
+
 "MAN": /hˈɔmɪnɛ̃ː/ <hominem>
 	>CATALAN: */ˈɔmmə/ - /ˈɔmə/ <home>
 hˈɔmɪnɛ̃ː		Etymon
@@ -634,7 +876,7 @@ STAGE 6: CATALAN
 	>CATALAN: */ʎˈajt/ - /ʎˈet/ <llet>
  ɫˈaktɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
- ɫˈaktɛ̃ː > ɫˈaktɛ̃ː	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+ ɫˈaktɛ̃ː > ɫˈaktɛ̃ː	Multiword expressions re-analized as single phonological word 
 ɫˈaktɛ̃ː > ɫˈaktɛ̃	Loss of vowel length distinctions
 ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
 STAGE 2: WESTERN ROMANCE
@@ -645,6 +887,28 @@ STAGE 4: CATALAN
 lˈajtɛ > lˈajt	Loss of final unstressed vowels except /a/
 lˈajt > ʎˈajt	Word-initial /l/ -> /ʎ/
 ʎˈajt		Final form
+
+"LAW": /lˈeːɡɛ̃/ <lēgem>
+	>CATALAN: */ʎˈɛʧ/ - /ʎˈej/ <llei>
+lˈeːɡɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈeːɡɛ̃ > lˈeɡɛ̃	Loss of vowel length distinctions
+lˈeɡɛ̃ > lˈeɡɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+lˈeɡɛ > lˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+lˈeɡʲɛ > lˈejɛ	Palatalization: /gj~ɡʲ/ -> /j/
+STAGE 3: GALLO-ROMANCE
+lˈejɛ > lˈeːjɛ	Lengthening of vowels in stressed, open syllables
+lˈeːjɛ > lˈeːj	Loss of final unstressed vowels except /a/
+lˈeːj > lˈeːç	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 4: OCCITANO-ROMANCE
+lˈeːç > lˈeːʧ	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+lˈeːʧ > lˈeʧ	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+lˈeʧ > ʎˈeʧ	Word-initial /l/ -> /ʎ/
+ʎˈeʧ > ʎˈəʧ	Chain vowel shift: /e/ -> /ə/
+ʎˈəʧ > ʎˈɛʧ	Chain vowel shift: stressed /ə/ -> /ɛ/
+ʎˈɛʧ		Final form
 
 "READ": /ɫˈɛɡɛrɛ/ <legere>
 	>CATALAN: */ʎˈiɾə/ - /ʎəʒˈi/ <llegir>
@@ -668,6 +932,25 @@ ljˈɛjɾe > lˈiɾe	Triphthong simplification: /jɛj, wuj/ -> /i, uj/
 lˈiɾe > ʎˈiɾe	Word-initial /l/ -> /ʎ/
 ʎˈiɾe > ʎˈiɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈiɾə		Final form
+
+"FREE": /lˈibɛrʊ̃/ <līberum>
+	>CATALAN: */ʎˈiβɾə/ - /ʎˈiwɾə/ <lliure>
+lˈibɛrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+lˈiβro > lˈiβr	Loss of final unstressed vowels except /a/
+lˈiβr > lˈiβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+lˈiβre > lˈiβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+lˈiβɾe > ʎˈiβɾe	Word-initial /l/ -> /ʎ/
+ʎˈiβɾe > ʎˈiβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎˈiβɾə		Final form
 
 "WOOD": /lˈɪɡnãː/ <lignam>
 	>CATALAN: */ʎˈɛɲə/ - /ʎˈeɲə/ <llenya>
@@ -728,6 +1011,17 @@ lˈoːβ > lˈoβ	Loss of Gallo-Romance vowel length
 STAGE 5: CATALAN
 lˈoβ > ʎˈoβ	Word-initial /l/ -> /ʎ/
 ʎˈoβ		Final form
+
+"KILL-2SG": /maktˈaːs/ <mactās>
+	>CATALAN: */məjtˈas/ - /mˈatəs/ <mates>
+maktˈaːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+maktˈaːs > maktˈas	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+maktˈas > majtˈas	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: CATALAN
+majtˈas > məjtˈas	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+məjtˈas		Final form
 
 "SEA": /mˈarɛ/ <mare>
 	>CATALAN: */mˈa/ - /mˈar/ <mar>
@@ -794,6 +1088,27 @@ STAGE 3: CATALAN
 mˈill > mˈiʎ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 mˈiʎ		Final form
 
+"BITE": /mɔrsɪkˈaːrɛ/ <morsicāre>
+	>CATALAN: */mursiɣˈa/ - /musəɣˈa/ <mossegar>
+mɔrsɪkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mɔrsɪkˈaːrɛ > mɔrsɪkˈarɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+mɔrsɪkˈarɛ > mɔrsekˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+mɔrsekˈarɛ > mɔrseɡˈarɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+mɔrseɡˈarɛ > mɔrseɡˈaːrɛ	Lengthening of vowels in stressed, open syllables
+mɔrseɡˈaːrɛ > mɔrseɡˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+mɔrseɡˈaːr > mɔrseɡˈar	Loss of Gallo-Romance vowel length
+mɔrseɡˈar > mɔrseɡˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+mɔrseɡˈar > mɔrseɣˈar	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: CATALAN
+mɔrseɣˈar > mɔrsiɣˈar	Intertonic /e, o/ raise to /i, u/
+mɔrsiɣˈar > mɔrsiɣˈa	Deletion of certain word-final consonants
+mɔrsiɣˈa > mursiɣˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+mursiɣˈa		Final form
+
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>CATALAN: */mˈolt/ - /mˈol/ <molt>
 mˈʊɫtʊ̃ː		Etymon
@@ -805,6 +1120,28 @@ mˈʊltʊ > mˈolto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: GALLO-ROMANCE
 mˈolto > mˈolt	Loss of final unstressed vowels except /a/
 mˈolt		Final form
+
+"NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
+	>CATALAN: */nəɣˈu/ - /niŋɡˈu/ <ningú>
+nɛk‿ˈuːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nɛk‿ˈuːnʊ̃ː > nɛkˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word 
+nɛkˈuːnʊ̃ː > nɛkˈunʊ̃ː	Loss of vowel length distinctions
+nɛkˈunʊ̃ː > nɛkˈunʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nɛkˈunʊ > nɛkˈuno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+nɛkˈuno > nɛɡˈuno	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+nɛɡˈuno > nɛɡˈuːno	Lengthening of vowels in stressed, open syllables
+nɛɡˈuːno > nɛɡˈuːn	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+nɛɡˈuːn > nɛɡˈun	Loss of Gallo-Romance vowel length
+nɛɡˈun > nɛɣˈun	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: CATALAN
+nɛɣˈun > nɛɣˈu	Deletion of certain word-final consonants
+nɛɣˈu > neɣˈu	Chain vowel shift: /ɛ/ -> /e/
+neɣˈu > nəɣˈu	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+nəɣˈu		Final form
 
 "SNOW": /nˈɪwɛ̃ː/ <nivem>
 	>CATALAN: */nˈɛw/ - /nˈew/ <neu>
@@ -842,6 +1179,62 @@ nwˈojt > nwˈujt	/oj/ -> /uj/
 STAGE 4: CATALAN
 nwˈujt > nˈujt	Triphthong simplification: /jɛj, wuj/ -> /i, uj/
 nˈujt		Final form
+
+"NAME": /nˈoːmɛ̃ː/ <nōmen>
+	>CATALAN: */nˈom/ - /nˈɔm/ <nom>
+nˈoːmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
+nˈomɛ̃ > nˈomɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+nˈomɛ > nˈoːmɛ	Lengthening of vowels in stressed, open syllables
+nˈoːmɛ > nˈoːm	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+nˈoːm > nˈom	Loss of Gallo-Romance vowel length
+nˈom		Final form
+
+"NOT": /noːn/ <nōn>
+	>CATALAN: */nu/ - /no/ <no>
+noːn		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+noːn > non	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+non > nun	/o/ -> /u/ before nasals in closed syllables
+STAGE 3: CATALAN
+nun > nu	Deletion of certain word-final consonants
+nu		Final form
+
+"CLOUD": /nˈuːbɛ̃ː/ <nūbem>
+	>CATALAN: */nˈuβ/ - /nˈiw/ <niu>
+nˈuːbɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈuːbɛ̃ː > nˈubɛ̃	Loss of vowel length distinctions
+nˈubɛ̃ > nˈubɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈubɛ > nˈuβɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+nˈuβɛ > nˈuːβɛ	Lengthening of vowels in stressed, open syllables
+nˈuːβɛ > nˈuːβ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+nˈuːβ > nˈuβ	Loss of Gallo-Romance vowel length
+nˈuβ		Final form
+
+"CLOUD": /nˈuːbɪɫʊ̃ː/ <nūbilum>
+	>CATALAN: */nˈuwl/ - /nˈuβul/ <núvol>
+nˈuːbɪɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈuːbɪɫʊ̃ː > nˈubɪɫʊ̃ː	Loss of vowel length distinctions
+nˈubɪɫʊ̃ː > nˈubɪlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+nˈubɪlʊ̃ː > nˈubɪlʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈubɪlʊ > nˈubelo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+nˈubelo > nˈuβelo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+nˈuβelo > nˈuβlo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+nˈuβlo > nˈuβl	Loss of final unstressed vowels except /a/
+STAGE 4: CATALAN
+nˈuβl > nˈuwl	/β/ -> /w/ before /l/
+nˈuwl		Final form
 
 "EYES": /ˈɔkʊɫoːs/ <oculōs>
 	>CATALAN: */ˈɔʎus/ - /ˈuʎs/ <ulls>
@@ -912,6 +1305,22 @@ STAGE 5: CATALAN
 ɔβɾˈa > uβɾˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 uβɾˈa		Final form
 
+"BONE": /ˈɔssʊ̃ː/ <ossum>
+	>CATALAN: */ˈɔʃ/ - /ˈɔs/ <os>
+ˈɔssʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɔssʊ̃ː > ˈɔssʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈɔssʊ > ˈɔsso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ˈɔsso > ˈɔsʲo	Simplification of consonant clusters
+ˈɔsʲo > ˈɔsʲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+ˈɔsʲ > ˈɔjs	/sʲ, zʲ/ -> /js, jz/
+STAGE 5: CATALAN
+ˈɔjs > ˈɔʃ	/js/ -> /ʃ/
+ˈɔʃ		Final form
+
 "POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
 	>CATALAN: */pˈɔpɾə/ - /pˈɔβɾə/ <pobre>
 pˈau̯pɛrɛ̃ː		Etymon
@@ -950,6 +1359,31 @@ pjˈe > pˈɛ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 STAGE 5: CATALAN
 pˈɛ > pˈe	Chain vowel shift: /ɛ/ -> /e/
 pˈe		Final form
+
+"LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
+	>CATALAN: */pəˈuʎ/ - /pˈoʎ/ <poll>
+peːdˈukʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+peːdˈukʊɫʊ̃ː > pedˈukʊɫʊ̃ː	Loss of vowel length distinctions
+pedˈukʊɫʊ̃ː > pedˈukʊlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+pedˈukʊlʊ̃ː > pedˈuklʊ̃ː	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
+pedˈuklʊ̃ː > pedˈuklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+pedˈuklʊ > pedˈukʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: WESTERN ROMANCE
+pedˈukʎʊ > pedˈukʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pedˈukʎo > peðˈukʎo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+peðˈukʎo > peðˈujʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+peðˈujʎo > peðˈuʎo	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 4: GALLO-ROMANCE
+peðˈuʎo > peðˈuːʎo	Lengthening of vowels in stressed, open syllables
+peðˈuːʎo > peˈuːʎo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+peˈuːʎo > peˈuːʎ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+peˈuːʎ > peˈuʎ	Loss of Gallo-Romance vowel length
+STAGE 6: CATALAN
+peˈuʎ > pəˈuʎ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+pəˈuʎ		Final form
 
 "PEACH": /pˈɛrsɪkʊ̃ː/ <persicum>
 	>CATALAN: */pˈersək/ - /pɾˈesək/ <préssec>
@@ -990,7 +1424,7 @@ pˈɛɾa > pˈeɾa	Chain vowel shift: /ɛ/ -> /e/
 pˈeɾa > pˈeɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 pˈeɾə		Final form
 
-"BEWAIL": /pɫˈaŋɡɛrɛ/ <plangēre>
+"WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
 	>CATALAN: */plˈaɲʤɾə/ - /plˈaɲə/ <plànyer>
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1011,6 +1445,24 @@ plˈaɲʤre > plˈaɲʤɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda,
 STAGE 6: CATALAN
 plˈaɲʤɾe > plˈaɲʤɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 plˈaɲʤɾə		Final form
+
+"FEATHER": /pɫˈuːmãː/ <plūmam>
+	>CATALAN: */plˈumə/ - /plˈomə/ <ploma>
+pɫˈuːmãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pɫˈuːmãː > pɫˈumã	Loss of vowel length distinctions
+pɫˈumã > plˈumã	Neutralization of /ɫ, lʲ/ -> /l/
+plˈumã > plˈuma	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+plˈuma > pʎˈuma	/pl, fl/ -> /pʎ, fʎ/
+STAGE 3: GALLO-ROMANCE
+pʎˈuma > pʎˈuːma	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+pʎˈuːma > pʎˈuma	Loss of Gallo-Romance vowel length
+pʎˈuma > plˈuma	/ʎ/ -> /l/ after /p, k, ɡ, f/
+STAGE 5: CATALAN
+plˈuma > plˈumə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+plˈumə		Final form
 
 "PUT-2SG": /pˈoːnɪs/ <pōnis>
 	>CATALAN: */pˈonəs/ - /pˈɔns/ <pons>
@@ -1165,6 +1617,26 @@ STAGE 5: CATALAN
 reʒˈina > rəʒˈinə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 rəʒˈinə		Final form
 
+"ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
+	>CATALAN: */ruðˈun/ - /ruðˈo/ <rodó>
+rɔtˈʊndʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rɔtˈʊndʊ̃ː > rɔtˈʊndʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rɔtˈʊndʊ > rɔtˈondo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+rɔtˈondo > rɔdˈondo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+rɔdˈondo > rɔdˈundo	/o/ -> /u/ before nasals in closed syllables
+STAGE 3: GALLO-ROMANCE
+rɔdˈundo > rɔdˈund	Loss of final unstressed vowels except /a/
+rɔdˈund > rɔdˈunt	Final obstruent devoicing
+STAGE 4: OCCITANO-ROMANCE
+rɔdˈunt > rɔdˈunt	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+rɔdˈunt > rɔðˈunt	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: CATALAN
+rɔðˈunt > rɔðˈun	Deletion of certain word-final consonants
+rɔðˈun > ruðˈun	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ruðˈun		Final form
+
 "RED": /rˈʊbeʊ̃ː/ <rubeum>
 	>CATALAN: */rˈoʤə/ - /rˈɔʧ/ <roig>
 rˈʊbeʊ̃ː		Etymon
@@ -1199,6 +1671,125 @@ STAGE 4: CATALAN
 sˈapja > sˈapjə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 sˈapjə		Final form
 
+"KNOW-2SG": /sˈapɪs/ <sapis>
+	>CATALAN: */sˈaβəs/ - /sˈaps/ <saps>
+sˈapɪs		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɪs > sˈapes	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapes > sˈabes	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 2: GALLO-ROMANCE
+sˈabes > sˈaːbes	Lengthening of vowels in stressed, open syllables
+sˈaːbes > sˈaːβes	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+STAGE 3: OCCITANO-ROMANCE
+sˈaːβes > sˈaβes	Loss of Gallo-Romance vowel length
+STAGE 4: CATALAN
+sˈaβes > sˈaβəs	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+sˈaβəs		Final form
+
+"BARK": /skˈɔrteãː/ <scorteam>
+	>CATALAN: */əskˈɔrsə/ - /əskˈɔɾsə/ <escorça>
+skˈɔrteãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+skˈɔrteãː > skˈɔrteã	Loss of vowel length distinctions
+skˈɔrteã > skˈɔrtjã	Diphthongization: /[iɪe]V/ -> /jV/
+skˈɔrtjã > skˈɔrtʲã	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+skˈɔrtʲã > skˈɔrtʲa	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+skˈɔrtʲa > eskˈɔrtʲa	Word-initial epenthesis /sC/ -> /esC/
+STAGE 3: GALLO-ROMANCE
+eskˈɔrtʲa > eskˈɔrʦʲa	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+STAGE 4: OCCITANO-ROMANCE
+eskˈɔrʦʲa > eskˈɔrsa	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+eskˈɔrsa > eskˈɔrsa	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+eskˈɔrsa > əskˈɔrsə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+əskˈɔrsə		Final form
+
+"WRITE": /skrˈiːbɛrɛ/ <scrībere>
+	>CATALAN: */əskɾˈiβɾə/ - /əskɾˈiwɾə/ <escriure>
+skrˈiːbɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+skrˈibɛrɛ > skrˈiβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+skrˈiβɛrɛ > skrˈiβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+skrˈiβrɛ > eskrˈiβrɛ	Word-initial epenthesis /sC/ -> /esC/
+STAGE 3: GALLO-ROMANCE
+eskrˈiβrɛ > eskrˈiβr	Loss of final unstressed vowels except /a/
+eskrˈiβr > eskrˈiβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+eskrˈiβre > eskɾˈiβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+eskɾˈiβɾe > əskɾˈiβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+əskɾˈiβɾə		Final form
+
+"SIT": /sɛdˈeːrɛ/ <sedēre>
+	>CATALAN: */səˈɛ/ - /sˈɛwɾə/ <seure>
+sɛdˈeːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sɛdˈeːrɛ > sɛdˈerɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sɛdˈerɛ > sɛðˈerɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+sɛðˈerɛ > sɛðˈeːrɛ	Lengthening of vowels in stressed, open syllables
+sɛðˈeːrɛ > sɛˈeːrɛ	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+sɛˈeːrɛ > sɛˈeːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+sɛˈeːr > sɛˈer	Loss of Gallo-Romance vowel length
+sɛˈer > sɛˈer	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+sɛˈer > sɛˈe	Deletion of certain word-final consonants
+sɛˈe > sɛˈə	Chain vowel shift: /e/ -> /ə/
+sɛˈə > seˈə	Chain vowel shift: /ɛ/ -> /e/
+seˈə > seˈɛ	Chain vowel shift: stressed /ə/ -> /ɛ/
+seˈɛ > səˈɛ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+səˈɛ		Final form
+
+"SEVEN": /sˈɛptɛ̃/ <septem>
+	>CATALAN: */sˈet/ - /sˈɛt/ <set>
+sˈɛptɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈɛptɛ̃ > sˈɛptɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sˈɛptɛ > sˈɛttɛ	Simplification of consonant clusters
+STAGE 3: GALLO-ROMANCE
+sˈɛttɛ > sˈɛtt	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+sˈɛtt > sˈɛt	De-geminate consonants
+STAGE 5: CATALAN
+sˈɛt > sˈet	Chain vowel shift: /ɛ/ -> /e/
+sˈet		Final form
+
+"SUN": /sˈoːɫɛ̃ː/ <sōlem>
+	>CATALAN: */sˈol/ - /sˈɔl/ <sol>
+sˈoːɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈoːɫɛ̃ː > sˈoɫɛ̃	Loss of vowel length distinctions
+sˈoɫɛ̃ > sˈolɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+sˈolɛ̃ > sˈolɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+sˈolɛ > sˈoːlɛ	Lengthening of vowels in stressed, open syllables
+sˈoːlɛ > sˈoːl	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+sˈoːl > sˈol	Loss of Gallo-Romance vowel length
+sˈol		Final form
+
+"STAR": /stˈeːlʲlʲãː/ <stēllam>
+	>CATALAN: */əstˈɛʎə/ - /əstɾˈeʎə/ <estrella>
+stˈeːlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+stˈeːlʲlʲãː > stˈelʲlʲã	Loss of vowel length distinctions
+stˈelʲlʲã > stˈellã	Neutralization of /ɫ, lʲ/ -> /l/
+stˈellã > stˈella	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+stˈella > estˈella	Word-initial epenthesis /sC/ -> /esC/
+STAGE 3: CATALAN
+estˈella > estˈeʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+estˈeʎa > estˈəʎa	Chain vowel shift: /e/ -> /ə/
+estˈəʎa > estˈɛʎa	Chain vowel shift: stressed /ə/ -> /ɛ/
+estˈɛʎa > əstˈɛʎə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+əstˈɛʎə		Final form
+
 "EARTH": /tˈɛrrãː/ <terram>
 	>CATALAN: */tˈerə/ - /tˈɛrə/ <terra>
 tˈɛrrãː		Etymon
@@ -1224,6 +1815,46 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: OCCITANO-ROMANCE
 ˈors > ˈors	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 ˈors		Final form
+
+"COME-1SG": /wˈɛnioː/ <veniō>
+	>CATALAN: */bˈeɲ/ - /bˈiŋ/ <vinc>
+wˈɛnioː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛnioː > βˈɛnioː	Pre-vocalic /w/ -> /β/
+βˈɛnioː > βˈɛnio	Loss of vowel length distinctions
+βˈɛnio > βˈɛnjo	Diphthongization: /[iɪe]V/ -> /jV/
+βˈɛnjo > βˈɛɲo	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: CONTINENTAL ROMANCE
+βˈɛɲo > vˈɛɲo	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+vˈɛɲo > vjˈeɲo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+vjˈeɲo > vjˈeːɲo	Lengthening of vowels in stressed, open syllables
+vjˈeːɲo > vjˈeːɲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vjˈeːɲ > vjˈeɲ	Loss of Gallo-Romance vowel length
+vjˈeɲ > vˈɛɲ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+STAGE 5: CATALAN
+vˈɛɲ > bˈɛɲ	Betacism: merger of /v/ with /b~β/
+bˈɛɲ > bˈeɲ	Chain vowel shift: /ɛ/ -> /e/
+bˈeɲ		Final form
+
+"WORM": /wˈɛrmɛ̃ː/ <vermem>
+	>CATALAN: */bˈerm/ - /bˈɛrm/ <verm>
+wˈɛrmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ -> /β/
+βˈɛrmɛ̃ː > βˈɛrmɛ̃	Loss of vowel length distinctions
+βˈɛrmɛ̃ > βˈɛrmɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɛrmɛ > vˈɛrmɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+vˈɛrmɛ > vˈɛrm	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vˈɛrm > vˈɛrm	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+vˈɛrm > bˈɛrm	Betacism: merger of /v/ with /b~β/
+bˈɛrm > bˈerm	Chain vowel shift: /ɛ/ -> /e/
+bˈerm		Final form
 
 "JOURNEY": /wiˈaːtɪkʊ̃ː/ <viāticum>
 	>CATALAN: */biʒˈaʒə/ - /biˈaʤə/ <viatge>
@@ -1379,7 +2010,7 @@ STAGE 3: CATALAN
 dˈia > dˈiə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 dˈiə		Final form
 
-"CAT_2": /ɡˈattʊ̃ː/ <*gattum>
+"CAT": /ɡˈattʊ̃ː/ <*gattum>
 	>CATALAN: /ɡˈat/ <gat> (5 changes)
 ɡˈattʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1406,6 +2037,42 @@ STAGE 3: OCCITANO-ROMANCE
 mjˈeːl > mjˈel	Loss of Gallo-Romance vowel length
 mjˈel > mˈɛl	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 mˈɛl		Final form
+
+"ALL (SG)": /tˈoːttʊ̃ː/ <*tōttum>
+	>CATALAN: /tˈot/ <tot> (6 changes)
+tˈoːttʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈoːttʊ̃ː > tˈottʊ̃ː	Loss of vowel length distinctions
+tˈottʊ̃ː > tˈottʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈottʊ > tˈotto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈotto > tˈott	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+tˈott > tˈot	De-geminate consonants
+tˈot		Final form
+
+"FLIGHT": /wˈɔɫʊ̃ː/ <*wolum>
+	>CATALAN: /bˈɔl/ <vol> (12 changes)
+wˈɔɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɔɫʊ̃ː > βˈɔɫʊ̃ː	Pre-vocalic /w/ -> /β/
+βˈɔɫʊ̃ː > βˈɔlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+βˈɔlʊ̃ː > βˈɔlʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɔlʊ > vˈɔlʊ	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+vˈɔlʊ > vˈɔlo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+vˈɔlo > vwˈolo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+vwˈolo > vwˈoːlo	Lengthening of vowels in stressed, open syllables
+vwˈoːlo > vwˈoːl	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+vwˈoːl > vwˈol	Loss of Gallo-Romance vowel length
+vwˈol > vˈɔl	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+STAGE 6: CATALAN
+vˈɔl > bˈɔl	Betacism: merger of /v/ with /b~β/
+bˈɔl		Final form
 
 "NEEDLE": /akˈuːkʊɫãː/ <acūculam>
 	>CATALAN: /əɣˈuʎə/ <agulla> (12 changes)
@@ -1809,7 +2476,7 @@ STAGE 4: CATALAN
 blˈaŋk > blˈaŋ	Deletion of certain word-final consonants
 blˈaŋ		Final form
 
-"GOOD (F)": /bˈɔnãː/ <bonam>
+"GOOD (F.SG)": /bˈɔnãː/ <bonam>
 	>CATALAN: /bˈɔnə/ <bona> (7 changes)
 bˈɔnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1825,7 +2492,7 @@ STAGE 4: CATALAN
 bˈɔna > bˈɔnə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 bˈɔnə		Final form
 
-"GOOD (M)": /bˈɔnʊ̃ː/ <bonum>
+"GOOD (M.SG)": /bˈɔnʊ̃ː/ <bonum>
 	>CATALAN: /bˈɔ/ <bo> (9 changes)
 bˈɔnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1842,6 +2509,20 @@ bwˈon > bˈɔn	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 STAGE 5: CATALAN
 bˈɔn > bˈɔ	Deletion of certain word-final consonants
 bˈɔ		Final form
+
+"MOUTH": /bˈʊkkãː/ <bucca>
+	>CATALAN: /bˈokə/ <boca> (5 changes)
+bˈʊkkãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈʊkkãː > bˈʊkkã	Loss of vowel length distinctions
+bˈʊkkã > bˈʊkka	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+bˈʊkka > bˈokka	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: OCCITANO-ROMANCE
+bˈokka > bˈoka	De-geminate consonants
+STAGE 4: CATALAN
+bˈoka > bˈokə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bˈokə		Final form
 
 "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
 	>CATALAN: /kəβˈaʎ/ <cavall> (8 changes)
@@ -2098,6 +2779,31 @@ sˈɛnt > sˈɛn	Deletion of certain word-final consonants
 sˈɛn > sˈen	Chain vowel shift: /ɛ/ -> /e/
 sˈen		Final form
 
+"ASH": /kˈɪnɛrɛ̃ː/ <cinerem>
+	>CATALAN: /sˈɛndɾə/ <cendre> (14 changes)
+kˈɪnɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɪnɛrɛ̃ː > kˈɪnɛrɛ̃	Loss of vowel length distinctions
+kˈɪnɛrɛ̃ > kˈɪnɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈɪnɛrɛ > kʲˈɪnɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲˈɪnɛrɛ > kʲˈenɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kʲˈenɛrɛ > ʦʲˈenɛrɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+ʦʲˈenɛrɛ > ʦʲˈenrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 4: GALLO-ROMANCE
+ʦʲˈenrɛ > ʦʲˈenr	Loss of final unstressed vowels except /a/
+ʦʲˈenr > ʦʲˈenre	Resolve word-final clusters by inserting /e/
+ʦʲˈenre > ʦʲˈendre	Insertion of homorganic stop between nasal and /r/
+STAGE 5: OCCITANO-ROMANCE
+ʦʲˈendre > sˈendre	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+sˈendre > sˈendɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 6: CATALAN
+sˈendɾe > sˈəndɾe	Chain vowel shift: /e/ -> /ə/
+sˈəndɾe > sˈɛndɾe	Chain vowel shift: stressed /ə/ -> /ɛ/
+sˈɛndɾe > sˈɛndɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+sˈɛndɾə		Final form
+
 "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
 	>CATALAN: /kləmˈa/ <clamar> (11 changes)
 kɫaːmˈaːrɛ		Etymon
@@ -2118,6 +2824,20 @@ klamˈar > klamˈa	Deletion of certain word-final consonants
 klamˈa > kləmˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 kləmˈa		Final form
 
+"NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
+	>CATALAN: /kˈɔʎ/ <coll> (6 changes)
+kˈɔlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈɔllʊ > kˈɔllo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+kˈɔllo > kˈɔll	Loss of final unstressed vowels except /a/
+STAGE 4: CATALAN
+kˈɔll > kˈɔʎ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+kˈɔʎ		Final form
+
 "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
 	>CATALAN: /kulˈo/ <color> (10 changes)
 koɫˈoːrɛ̃ː		Etymon
@@ -2135,6 +2855,17 @@ STAGE 4: CATALAN
 kolˈor > kolˈo	Deletion of certain word-final consonants
 kolˈo > kulˈo	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 kulˈo		Final form
+
+"HORN": /kˈɔrnuː/ <cornū>
+	>CATALAN: /kˈɔrn/ <corn> (4 changes)
+kˈɔrnuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔrnuː > kˈɔrnu	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kˈɔrnu > kˈɔrn	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+kˈɔrn > kˈɔrn	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+kˈɔrn		Final form
 
 "COAST": /kˈɔstãː/ <costam>
 	>CATALAN: /kˈɔstə/ <costa> (3 changes)
@@ -2284,6 +3015,40 @@ STAGE 5: CATALAN
 dˈon > dˈo	Deletion of certain word-final consonants
 dˈo		Final form
 
+"SLEEP": /dɔrmˈiːrɛ/ <dormīre>
+	>CATALAN: /durmˈi/ <dormir> (8 changes)
+dɔrmˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dɔrmˈiːrɛ > dɔrmˈirɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dɔrmˈirɛ > dɔrmˈiːrɛ	Lengthening of vowels in stressed, open syllables
+dɔrmˈiːrɛ > dɔrmˈiːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+dɔrmˈiːr > dɔrmˈir	Loss of Gallo-Romance vowel length
+dɔrmˈir > dɔrmˈir	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+dɔrmˈir > dɔrmˈi	Deletion of certain word-final consonants
+dɔrmˈi > durmˈi	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+durmˈi		Final form
+
+"DRAGON": /drˈakoː/ <dracō>
+	>CATALAN: /dɾˈak/ <drac> (9 changes)
+drˈakoː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+drˈakoː > drˈako	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+drˈako > drˈaɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+drˈaɡo > drˈaːɡo	Lengthening of vowels in stressed, open syllables
+drˈaːɡo > drˈaːɣo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+drˈaːɣo > drˈaːɣ	Loss of final unstressed vowels except /a/
+drˈaːɣ > drˈaːx	Final obstruent devoicing
+STAGE 4: OCCITANO-ROMANCE
+drˈaːx > drˈaːk	Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
+drˈaːk > drˈak	Loss of Gallo-Romance vowel length
+drˈak > dɾˈak	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+dɾˈak		Final form
+
 "DRAGON": /drakˈoːnɛ̃ː/ <dracōnem>
 	>CATALAN: /dɾəɣˈo/ <dragó> (10 changes)
 drakˈoːnɛ̃ː		Etymon
@@ -2303,6 +3068,19 @@ STAGE 5: CATALAN
 dɾaɣˈon > dɾaɣˈo	Deletion of certain word-final consonants
 dɾaɣˈo > dɾəɣˈo	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 dɾəɣˈo		Final form
+
+"TWO (F)": /dˈuaːs/ <duās>
+	>CATALAN: /dˈuəs/ <dues> (4 changes)
+dˈuaːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈuaːs > dˈuas	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dˈuas > dˈuːas	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+dˈuːas > dˈuas	Loss of Gallo-Romance vowel length
+STAGE 4: CATALAN
+dˈuas > dˈuəs	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+dˈuəs		Final form
 
 "FALSE": /fˈaɫsʊ̃ː/ <falsum>
 	>CATALAN: /fˈals/ <falso> (5 changes)
@@ -2328,6 +3106,21 @@ fˈaːmɛ > fˈaːm	Loss of final unstressed vowels except /a/
 STAGE 3: OCCITANO-ROMANCE
 fˈaːm > fˈam	Loss of Gallo-Romance vowel length
 fˈam		Final form
+
+"FLOUR": /farˈiːnãː/ <farīnam>
+	>CATALAN: /fəɾˈinə/ <farina> (6 changes)
+farˈiːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+farˈiːnãː > farˈinã	Loss of vowel length distinctions
+farˈinã > farˈina	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+farˈina > farˈiːna	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+farˈiːna > farˈina	Loss of Gallo-Romance vowel length
+farˈina > faɾˈina	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+faɾˈina > fəɾˈinə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+fəɾˈinə		Final form
 
 "FATE": /fˈaːtãː/ <fātam>
 	>CATALAN: /fˈaðə/ <fada> (7 changes)
@@ -2530,6 +3323,35 @@ STAGE 5: CATALAN
 ʒˈɛn > ʒˈen	Chain vowel shift: /ɛ/ -> /e/
 ʒˈen		Final form
 
+"KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
+	>CATALAN: /ʒənˈoʎ/ <genoll> (18 changes)
+ɡɛnˈʊkʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+ɡɛnˈʊkʊlʊ̃ː > ɡɛnˈʊklʊ̃ː	/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/
+ɡɛnˈʊklʊ̃ː > ɡɛnˈʊklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+ɡɛnˈʊklʊ > ɡɛnˈʊkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+ɡɛnˈʊkʎʊ > ɡʲɛnˈʊkʎʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+ɡʲɛnˈʊkʎʊ > jɛnˈʊkʎʊ	Palatalization: /gj~ɡʲ/ -> /j/
+STAGE 4: WESTERN ROMANCE
+jɛnˈʊkʎʊ > jɛnˈokʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+jɛnˈokʎo > jɛnˈojʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+jɛnˈojʎo > jɛnˈoʎo	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 5: GALLO-ROMANCE
+jɛnˈoʎo > jɛnˈoːʎo	Lengthening of vowels in stressed, open syllables
+jɛnˈoːʎo > jɛnˈoːʎ	Loss of final unstressed vowels except /a/
+jɛnˈoːʎ > ʝɛnˈoːʎ	Palatal fortition: /j/ -> /ʝ~ç/
+STAGE 6: OCCITANO-ROMANCE
+ʝɛnˈoːʎ > ʤɛnˈoːʎ	Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/
+ʤɛnˈoːʎ > ʤɛnˈoʎ	Loss of Gallo-Romance vowel length
+ʤɛnˈoʎ > ʒɛnˈoʎ	Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset
+STAGE 7: CATALAN
+ʒɛnˈoʎ > ʒenˈoʎ	Chain vowel shift: /ɛ/ -> /e/
+ʒenˈoʎ > ʒənˈoʎ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʒənˈoʎ		Final form
+
 "BROTHER": /ɡɛrmˈaːnʊ̃ː/ <germānum>
 	>CATALAN: /ʒərmˈa/ <germà> (17 changes)
 ɡɛrmˈaːnʊ̃ː		Etymon
@@ -2555,6 +3377,56 @@ STAGE 6: CATALAN
 ʒɛrmˈa > ʒermˈa	Chain vowel shift: /ɛ/ -> /e/
 ʒermˈa > ʒərmˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʒərmˈa		Final form
+
+"BIG": /ɡrˈandɛ̃ː/ <grandem>
+	>CATALAN: /ɡɾˈan/ <gran> (6 changes)
+ɡrˈandɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
+ɡrˈandɛ̃ > ɡrˈandɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+ɡrˈandɛ > ɡrˈand	Loss of final unstressed vowels except /a/
+ɡrˈand > ɡrˈant	Final obstruent devoicing
+STAGE 3: OCCITANO-ROMANCE
+ɡrˈant > ɡɾˈant	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+ɡɾˈant > ɡɾˈan	Deletion of certain word-final consonants
+ɡɾˈan		Final form
+
+"GRAIN": /ɡrˈaːnʊ̃ː/ <grānum>
+	>CATALAN: /ɡɾˈa/ <gra> (9 changes)
+ɡrˈaːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈaːnʊ̃ː > ɡrˈanʊ̃ː	Loss of vowel length distinctions
+ɡrˈanʊ̃ː > ɡrˈanʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ɡrˈanʊ > ɡrˈano	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ɡrˈano > ɡrˈaːno	Lengthening of vowels in stressed, open syllables
+ɡrˈaːno > ɡrˈaːn	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+ɡrˈaːn > ɡrˈan	Loss of Gallo-Romance vowel length
+ɡrˈan > ɡɾˈan	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+ɡɾˈan > ɡɾˈa	Deletion of certain word-final consonants
+ɡɾˈa		Final form
+
+"THROAT": /ɡˈʊɫãː/ <gulam>
+	>CATALAN: /ɡˈolə/ <gola> (7 changes)
+ɡˈʊɫãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈʊɫãː > ɡˈʊɫã	Loss of vowel length distinctions
+ɡˈʊɫã > ɡˈʊlã	Neutralization of /ɫ, lʲ/ -> /l/
+ɡˈʊlã > ɡˈʊla	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ɡˈʊla > ɡˈola	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ɡˈola > ɡˈoːla	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+ɡˈoːla > ɡˈola	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+ɡˈola > ɡˈolə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ɡˈolə		Final form
 
 "DROP": /ɡˈʊttãː/ <guttam>
 	>CATALAN: /ɡˈotə/ <gota> (5 changes)
@@ -2617,6 +3489,19 @@ STAGE 3: CATALAN
 ˈella > ˈeʎa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 ˈeʎa > ˈeʎə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ˈeʎə		Final form
+
+"HE": /ˈɪlʲlʲɛ/ <ille>
+	>CATALAN: /ˈeʎ/ <ell> (4 changes)
+ˈɪlʲlʲɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɪlʲlʲɛ > ˈɪllɛ	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: WESTERN ROMANCE
+ˈɪllɛ > ˈellɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ˈellɛ > ˈell	Loss of final unstressed vowels except /a/
+STAGE 4: CATALAN
+ˈell > ˈeʎ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+ˈeʎ		Final form
 
 "GAME": /iˈɔkʊ̃ː/ <iocum>
 	>CATALAN: /ʒˈɔk/ <joc> (16 changes)
@@ -2737,6 +3622,29 @@ ljˈɛjt > lˈit	Triphthong simplification: /jɛj, wuj/ -> /i, uj/
 lˈit > ʎˈit	Word-initial /l/ -> /ʎ/
 ʎˈit		Final form
 
+"CARRY": /ɫɛwˈaːrɛ/ <levāre>
+	>CATALAN: /ʎəβˈa/ <llevar> (15 changes)
+ɫɛwˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ -> /β/
+ɫɛβˈaːrɛ > ɫɛβˈarɛ	Loss of vowel length distinctions
+ɫɛβˈarɛ > lɛβˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: CONTINENTAL ROMANCE
+lɛβˈarɛ > lɛvˈarɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+lɛvˈarɛ > lɛvˈaːrɛ	Lengthening of vowels in stressed, open syllables
+lɛvˈaːrɛ > lɛvˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+lɛvˈaːr > lɛvˈar	Loss of Gallo-Romance vowel length
+lɛvˈar > lɛvˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+lɛvˈar > lɛβˈar	Betacism: merger of /v/ with /b~β/
+lɛβˈar > ʎɛβˈar	Word-initial /l/ -> /ʎ/
+ʎɛβˈar > ʎɛβˈa	Deletion of certain word-final consonants
+ʎɛβˈa > ʎeβˈa	Chain vowel shift: /ɛ/ -> /e/
+ʎeβˈa > ʎəβˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎəβˈa		Final form
+
 "TONGUE": /lˈɪŋɡʷãː/ <linguam>
 	>CATALAN: /ʎˈɛŋɡwə/ <llengua> (8 changes)
 lˈɪŋɡʷãː		Etymon
@@ -2790,6 +3698,22 @@ STAGE 3: CATALAN
 lˈujta > ʎˈujta	Word-initial /l/ -> /ʎ/
 ʎˈujta > ʎˈujtə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈujtə		Final form
+
+"LIGHT": /ɫˈuːmɛ̃ː/ <lūmen>
+	>CATALAN: /ʎˈum/ <llum> (7 changes)
+ɫˈuːmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːmɛ̃ː > ɫˈumɛ̃	Loss of vowel length distinctions
+ɫˈumɛ̃ > lˈumɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+lˈumɛ̃ > lˈumɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+lˈumɛ > lˈuːmɛ	Lengthening of vowels in stressed, open syllables
+lˈuːmɛ > lˈuːm	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+lˈuːm > lˈum	Loss of Gallo-Romance vowel length
+STAGE 4: CATALAN
+lˈum > ʎˈum	Word-initial /l/ -> /ʎ/
+ʎˈum		Final form
 
 "MOON": /ɫˈuːnãː/ <lunam>
 	>CATALAN: /ʎˈunə/ <lluna> (7 changes)
@@ -2902,6 +3826,22 @@ STAGE 4: CATALAN
 mɔntˈaɲa > muntˈaɲə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 muntˈaɲə		Final form
 
+"DIE": /mɔrˈiːrɛ/ <morīre>
+	>CATALAN: /muɾˈi/ <morir> (8 changes)
+mɔrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mɔrˈiːrɛ > mɔrˈirɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+mɔrˈirɛ > mɔrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+mɔrˈiːrɛ > mɔrˈiːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+mɔrˈiːr > mɔrˈir	Loss of Gallo-Romance vowel length
+mɔrˈir > mɔɾˈir	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+mɔɾˈir > mɔɾˈi	Deletion of certain word-final consonants
+mɔɾˈi > muɾˈi	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+muɾˈi		Final form
+
 "DEATH": /mˈɔrtɛ̃ː/ <mortem>
 	>CATALAN: /mˈɔrt/ <mort> (5 changes)
 mˈɔrtɛ̃ː		Etymon
@@ -2913,6 +3853,55 @@ mˈɔrtɛ > mˈɔrt	Loss of final unstressed vowels except /a/
 STAGE 3: OCCITANO-ROMANCE
 mˈɔrt > mˈɔrt	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 mˈɔrt		Final form
+
+"FLY": /mˈʊskãː/ <muscam>
+	>CATALAN: /mˈoskə/ <mosca> (4 changes)
+mˈʊskãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈʊskãː > mˈʊskã	Loss of vowel length distinctions
+mˈʊskã > mˈʊska	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mˈʊska > mˈoska	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: CATALAN
+mˈoska > mˈoskə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+mˈoskə		Final form
+
+"NOSE": /nˈaːsʊ̃ː/ <nāsum>
+	>CATALAN: /nˈas/ <nas> (9 changes)
+nˈaːsʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈaːsʊ̃ː > nˈasʊ̃ː	Loss of vowel length distinctions
+nˈasʊ̃ː > nˈasʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+nˈasʊ > nˈazʊ	/s, sʲ/ -> /z, zʲ/ intervocalically
+STAGE 3: WESTERN ROMANCE
+nˈazʊ > nˈazo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+nˈazo > nˈaːzo	Lengthening of vowels in stressed, open syllables
+nˈaːzo > nˈaːz	Loss of final unstressed vowels except /a/
+nˈaːz > nˈaːs	Final obstruent devoicing
+STAGE 5: OCCITANO-ROMANCE
+nˈaːs > nˈas	Loss of Gallo-Romance vowel length
+nˈas		Final form
+
+"SWIM": /natˈaːrɛ/ <natāre>
+	>CATALAN: /nəðˈa/ <nedar> (10 changes)
+natˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+natˈaːrɛ > natˈarɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+natˈarɛ > nadˈarɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+nadˈarɛ > nadˈaːrɛ	Lengthening of vowels in stressed, open syllables
+nadˈaːrɛ > nadˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+nadˈaːr > nadˈar	Loss of Gallo-Romance vowel length
+nadˈar > nadˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+nadˈar > naðˈar	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: CATALAN
+naðˈar > naðˈa	Deletion of certain word-final consonants
+naðˈa > nəðˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+nəðˈa		Final form
 
 "BLACK": /nˈɪɡrʊ̃ː/ <nigrum>
 	>CATALAN: /nˈɛɣɾə/ <negre> (11 changes)
@@ -2948,6 +3937,26 @@ nˈɔstre > nˈɔstɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or 
 STAGE 5: CATALAN
 nˈɔstɾe > nˈɔstɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 nˈɔstɾə		Final form
+
+"NINE": /nˈowɛ̃/ <novem>
+	>CATALAN: /nˈɔw/ <nou> (11 changes)
+nˈowɛ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈowɛ̃ > nˈoβɛ̃	Pre-vocalic /w/ -> /β/
+nˈoβɛ̃ > nˈoβɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+nˈoβɛ > nˈɔβɛ	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
+nˈɔβɛ > nˈɔvɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+nˈɔvɛ > nwˈovɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+nwˈovɛ > nwˈoːvɛ	Lengthening of vowels in stressed, open syllables
+nwˈoːvɛ > nwˈoːv	Loss of final unstressed vowels except /a/
+nwˈoːv > nwˈoːf	Final obstruent devoicing
+STAGE 4: OCCITANO-ROMANCE
+nwˈoːf > nwˈof	Loss of Gallo-Romance vowel length
+nwˈof > nˈɔf	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+nˈɔf > nˈɔw	Word-final /v/ -> /w/
+nˈɔw		Final form
 
 "NEW": /nˈɔwʊ̃ː/ <novum>
 	>CATALAN: /nˈɔw/ <nou> (12 changes)
@@ -3184,7 +4193,7 @@ pˈawc > pˈawk	/c/ -> /k/
 pˈawk > pˈɔk	/aw/ -> /ɔ/
 pˈɔk		Final form
 
-"CHEST": /pˈɛktʊ̃ː/ <pectum>
+"BREAST": /pˈɛktʊ̃ː/ <pectum>
 	>CATALAN: /pˈit/ <pit> (8 changes)
 pˈɛktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -3232,6 +4241,21 @@ STAGE 5: CATALAN
 pˈel > pˈəl	Chain vowel shift: /e/ -> /ə/
 pˈəl > pˈɛl	Chain vowel shift: stressed /ə/ -> /ɛ/
 pˈɛl		Final form
+
+"FEATHER": /pˈɪnnãː/ <pinnam>
+	>CATALAN: /pˈɛɲə/ <penya> (7 changes)
+pˈɪnnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɪnnãː > pˈɪnnã	Loss of vowel length distinctions
+pˈɪnnã > pˈɪnna	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈɪnna > pˈenna	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: CATALAN
+pˈenna > pˈeɲa	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+pˈeɲa > pˈəɲa	Chain vowel shift: /e/ -> /ə/
+pˈəɲa > pˈɛɲa	Chain vowel shift: stressed /ə/ -> /ɛ/
+pˈɛɲa > pˈɛɲə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+pˈɛɲə		Final form
 
 "FISH": /pˈɪskɛ̃ː/ <piscem>
 	>CATALAN: /pˈeʃ/ <peix> (10 changes)
@@ -3487,6 +4511,20 @@ STAGE 6: CATALAN
 sˈiŋk > sˈiŋ	Deletion of certain word-final consonants
 sˈiŋ		Final form
 
+"SALT": /sˈaɫɛ̃ː/ <salem>
+	>CATALAN: /sˈal/ <sal> (6 changes)
+sˈaɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaɫɛ̃ː > sˈaɫɛ̃	Loss of vowel length distinctions
+sˈaɫɛ̃ > sˈalɛ̃	Neutralization of /ɫ, lʲ/ -> /l/
+sˈalɛ̃ > sˈalɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+sˈalɛ > sˈaːlɛ	Lengthening of vowels in stressed, open syllables
+sˈaːlɛ > sˈaːl	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+sˈaːl > sˈal	Loss of Gallo-Romance vowel length
+sˈal		Final form
+
 "SAUCE": /sˈaɫsãː/ <salsam>
 	>CATALAN: /sˈalsə/ <salsa> (4 changes)
 sˈaɫsãː		Etymon
@@ -3662,6 +4700,19 @@ sˈəða > sˈɛða	Chain vowel shift: stressed /ə/ -> /ɛ/
 sˈɛða > sˈɛðə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 sˈɛðə		Final form
 
+"SIX": /sˈɛks/ <sex>
+	>CATALAN: /sˈis/ <sis> (4 changes)
+sˈɛks		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈɛks > sˈɛjs	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 2: GALLO-ROMANCE
+sˈɛjs > sjˈejs	Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables
+STAGE 3: OCCITANO-ROMANCE
+sjˈejs > sjˈɛjs	/jˈe/ -> /jˈɛ/
+STAGE 4: CATALAN
+sjˈɛjs > sˈis	Triphthong simplification: /jɛj, wuj/ -> /i, uj/
+sˈis		Final form
+
 "DRY (F)": /sˈɪkkãː/ <siccam>
 	>CATALAN: /sˈɛkə/ <seca> (7 changes)
 sˈɪkkãː		Etymon
@@ -3762,6 +4813,29 @@ tˈɛsta > tˈesta	Chain vowel shift: /ɛ/ -> /e/
 tˈesta > tˈestə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 tˈestə		Final form
 
+"THREE": /trˈeːs/ <trēs>
+	>CATALAN: /tɾˈɛs/ <tres> (4 changes)
+trˈeːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+trˈeːs > trˈes	Loss of vowel length distinctions
+STAGE 2: OCCITANO-ROMANCE
+trˈes > tɾˈes	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 3: CATALAN
+tɾˈes > tɾˈəs	Chain vowel shift: /e/ -> /ə/
+tɾˈəs > tɾˈɛs	Chain vowel shift: stressed /ə/ -> /ɛ/
+tɾˈɛs		Final form
+
+"THOU": /tˈuː/ <tū>
+	>CATALAN: /tˈu/ <tu> (3 changes)
+tˈuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈuː > tˈu	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+tˈu > tˈuː	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+tˈuː > tˈu	Loss of Gallo-Romance vowel length
+tˈu		Final form
+
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
 	>CATALAN: /ˈuŋɡlə/ <ungla> (9 changes)
 ˈʊŋɡʊɫãː		Etymon
@@ -3813,6 +4887,27 @@ STAGE 4: CATALAN
 vˈaka > bˈaka	Betacism: merger of /v/ with /b~β/
 bˈaka > bˈakə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 bˈakə		Final form
+
+"COME-INF": /wɛnˈiːrɛ/ <venīre>
+	>CATALAN: /bənˈi/ <venir> (12 changes)
+wɛnˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ -> /β/
+βɛnˈiːrɛ > βɛnˈirɛ	Loss of vowel length distinctions
+STAGE 2: CONTINENTAL ROMANCE
+βɛnˈirɛ > vɛnˈirɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+vɛnˈirɛ > vɛnˈiːrɛ	Lengthening of vowels in stressed, open syllables
+vɛnˈiːrɛ > vɛnˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vɛnˈiːr > vɛnˈir	Loss of Gallo-Romance vowel length
+vɛnˈir > vɛnˈir	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+vɛnˈir > bɛnˈir	Betacism: merger of /v/ with /b~β/
+bɛnˈir > bɛnˈi	Deletion of certain word-final consonants
+bɛnˈi > benˈi	Chain vowel shift: /ɛ/ -> /e/
+benˈi > bənˈi	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bənˈi		Final form
 
 "WIND": /wˈɛntʊ̃ː/ <ventum>
 	>CATALAN: /bˈen/ <vent> (9 changes)
@@ -3944,3 +5039,46 @@ STAGE 6: CATALAN
 vˈiða > bˈiða	Betacism: merger of /v/ with /b~β/
 bˈiða > bˈiðə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 bˈiðə		Final form
+
+"CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
+	>CATALAN: /bəðˈeʎ/ <vedell> (14 changes)
+wɪtˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ -> /β/
+βɪtˈɛlʲlʲʊ̃ː > βɪtˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+βɪtˈɛllʊ̃ː > βɪtˈɛllʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βɪtˈɛllʊ > vɪtˈɛllʊ	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+vɪtˈɛllʊ > vetˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+vetˈɛllo > vedˈɛllo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+vedˈɛllo > veðˈɛllo	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+veðˈɛllo > veðˈɛll	Loss of final unstressed vowels except /a/
+STAGE 5: CATALAN
+veðˈɛll > beðˈɛll	Betacism: merger of /v/ with /b~β/
+beðˈɛll > beðˈɛʎ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
+beðˈɛʎ > beðˈeʎ	Chain vowel shift: /ɛ/ -> /e/
+beðˈeʎ > bəðˈeʎ	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bəðˈeʎ		Final form
+
+"FLY": /wɔɫˈaːrɛ/ <volāre>
+	>CATALAN: /bulˈa/ <volar> (12 changes)
+wɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɔɫˈaːrɛ > βɔɫˈaːrɛ	Pre-vocalic /w/ -> /β/
+βɔɫˈaːrɛ > βɔɫˈarɛ	Loss of vowel length distinctions
+βɔɫˈarɛ > βɔlˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: CONTINENTAL ROMANCE
+βɔlˈarɛ > vɔlˈarɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+vɔlˈarɛ > vɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+vɔlˈaːrɛ > vɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vɔlˈaːr > vɔlˈar	Loss of Gallo-Romance vowel length
+vɔlˈar > vɔlˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+vɔlˈar > bɔlˈar	Betacism: merger of /v/ with /b~β/
+bɔlˈar > bɔlˈa	Deletion of certain word-final consonants
+bɔlˈa > bulˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+bulˈa		Final form

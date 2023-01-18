@@ -2044,6 +2044,10 @@ def Piedmontese(word):
     # /n/ -> /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or coronal or stressed vowel
     word.sub_syl(r'([^r])n(?![fvtdszˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ -> /ŋ/ in syllable coda')
 
+    # /l/ -> /w/ before another consonant in syllable coda
+    word.sub_syl(r'(?<=[aɛeiɔouy])l(?=\S)', 'w', syl_type='CLOSED', description='/l/ -> /w/ in syllable coda')
+
+
     return word 
 
 def Lombard(word):

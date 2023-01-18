@@ -2017,6 +2017,9 @@ def Piedmontese(word):
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
+
     # /u/ fronted to /y/
     word.sub(r'u', r'y', description='/u/ fronted to /y/')
 
@@ -2038,6 +2041,8 @@ def Piedmontese(word):
         repls=['iŋa'],
         description='/n/ -> /ŋ/ '
     )
+    # /n/ -> /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or coronal or stressed vowel
+    word.sub_syl(r'([^r])n(?![fvtdszˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ -> /ŋ/ in syllable coda')
 
     return word 
 

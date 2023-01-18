@@ -2001,13 +2001,13 @@ def GalloItalic(word):
 
     # Palatal assibilation
     word.multisub(
-        patterns=['ʣʲ', 'ʦʲ', 'kʲ'],
-        repls=['ʒ', 'ʧ', 'ʧ'],
+        patterns=['ʣʲ', 'kʲ'],
+        repls=['ʒ', 'ʧ'],
         description='Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ -> /ʒ, ʧ/'
     )
 
-    # Loss of remaining palatalization
-    word.sub('ʲ', '', description='Loss of remaining palatalization')
+    # Loss of remaining palatalization (except /ʦʲ/)
+    word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 
     return word
 
@@ -2016,6 +2016,8 @@ def Piedmontese(word):
 
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    word.sub('ʦʲ', 's')
 
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
@@ -2041,27 +2043,35 @@ def Piedmontese(word):
         repls=['iŋa'],
         description='/n/ -> /ŋ/ '
     )
-    # /n/ -> /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or coronal or stressed vowel
-    word.sub_syl(r'([^r])n(?![fvtdszˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ -> /ŋ/ in syllable coda')
+    # /n/ -> /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or stressed vowel
+    word.sub_syl(r'([^r])n(?![fvˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ -> /ŋ/ in syllable coda')
 
     # /l/ -> /w/ before another consonant in syllable coda
     word.sub_syl(r'(?<=[aɛeiɔouy])l(?=\S)', 'w', syl_type='CLOSED', description='/l/ -> /w/ in syllable coda')
 
+    # /ow/ -> /o/ before another consonant in syllable coda
+    word.sub_syl(r'ow(?=\S)', 'o', syl_type='CLOSED', description='/ow/ -> /o/ before another consonant in syllable coda')
 
     return word 
 
 def Lombard(word):
     word.set_stage('Lombard')
 
+    word.sub('ʦʲ', 'ʧ')
+
     return word 
 
 def Ligurian(word):
     word.set_stage('Ligurian')
 
+    word.sub('ʦʲ', 's')
+
     return word 
 
 def Venetian(word):
     word.set_stage('Venetian')
+
+    word.sub('ʦʲ', 's')
 
     return word 
 

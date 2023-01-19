@@ -1644,6 +1644,10 @@ def OldFrench(word):
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')
 
+    # Verbal infinitives in /-vrə/ lose the /v/ -> /-rə/
+    if word.pos == 'VERB':
+        word.sub('vrə$', 'rə', description='Verbal infinitives in /-vrə/ -> /-rə/')
+
     #/o/ -> /u/ (not when in a diphthong)
     word.sub('o(?=$|[^jw])', 'u', description='/o/ -> /u/')
 

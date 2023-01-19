@@ -1320,8 +1320,8 @@ def Occitan(word):
 
     return word
 
-def NorthernGalloRomance(word):
-    word.set_stage('Northern Gallo-Romance')
+def GalloRhaetian(word):
+    word.set_stage('Gallo-Rhaetian')
 
     #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
     word.multisub(
@@ -2861,21 +2861,21 @@ def Latin2Venetian(word, **kwargs):
 def Latin2Friulian(word, **kwargs):
     return Friulian(
         RhaetoRomance(
-            NorthernGalloRomance(Latin2GalloRomance(word, **kwargs))))
+            GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2Romansch(word, **kwargs):
     return Romansch(
         RhaetoRomance(
-            NorthernGalloRomance(Latin2GalloRomance(word, **kwargs))))
+            GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2FrancoProvencal(word, **kwargs):
-    return FrancoProvencal(NorthernGalloRomance(Latin2GalloRomance(word, **kwargs)))
+    return FrancoProvencal(GalloRhaetian(Latin2GalloRomance(word, **kwargs)))
 
 def Latin2French(word, period='MODERN', **kwargs):
     period = period.upper().strip()
     if period not in ['MODERN', 'MIDDLE', 'OLD']:
         raise AssertionError(f'Error: French period "{period}" not recognized! Options are "OLD", "MIDDLE", "MODERN".')
-    of = OldFrench(NorthernGalloRomance(Latin2GalloRomance(word, **kwargs)))
+    of = OldFrench(GalloRhaetian(Latin2GalloRomance(word, **kwargs)))
     if period == 'OLD':
         return of
     

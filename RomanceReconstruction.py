@@ -1371,9 +1371,9 @@ def Oil(word):
         description='/c/ -> /k/ word finally'
     )
     word.multisub(
-        patterns=['(?<=[^aeɛəioɔuː])[cɟ]'], 
+        patterns=['(?<=w)[cɟ]'], 
         repls=['j'],
-        description='Palatal lenition /c, ɟ/ -> /j/ when preceded by a consonant'
+        description='Palatal lenition /c, ɟ/ -> /j/ after /w/'
     )
     word.multisub(
         patterns=['c', 'ɟ'], 

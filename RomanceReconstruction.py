@@ -1332,15 +1332,11 @@ def GalloRhaetian(word):
 
     return word
 
-def FrancoProvencal(word):
-    word.set_stage('Franco-Provençal')
-
-    return word
-
-def OldFrench(word):
+def Oil(word):
+    word.set_stage('Oïl')
 
     #EARLY OLD FRENCH
-    word.set_stage('Early Old French')
+    #word.set_stage('Early Old French')
 
     #/ʧr, ʤr/ -> /tr, dr/ (e.g. plaindre, naître, tordre, vaincre)
     word.multisub(
@@ -1557,6 +1553,14 @@ def OldFrench(word):
     #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
     word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
 
+    return word
+
+def FrancoProvencal(word):
+    word.set_stage('Franco-Provençal')
+
+    return word
+
+def OldFrench(word):
 
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
@@ -2869,13 +2873,13 @@ def Latin2Romansch(word, **kwargs):
             GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2FrancoProvencal(word, **kwargs):
-    return FrancoProvencal(GalloRhaetian(Latin2GalloRomance(word, **kwargs)))
+    return FrancoProvencal(Oil(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2French(word, period='MODERN', **kwargs):
     period = period.upper().strip()
     if period not in ['MODERN', 'MIDDLE', 'OLD']:
         raise AssertionError(f'Error: French period "{period}" not recognized! Options are "OLD", "MIDDLE", "MODERN".')
-    of = OldFrench(GalloRhaetian(Latin2GalloRomance(word, **kwargs)))
+    of = OldFrench(Oil(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
     if period == 'OLD':
         return of
     

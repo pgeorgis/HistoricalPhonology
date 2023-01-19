@@ -1332,6 +1332,11 @@ def NorthernGalloRomance(word):
 
     return word
 
+def FrancoProvencal(word):
+    word.set_stage('Franco-Provençal')
+
+    return word
+
 def OldFrench(word):
 
     #EARLY OLD FRENCH
@@ -2863,6 +2868,9 @@ def Latin2Romansch(word, **kwargs):
         RhaetoRomance(
             NorthernGalloRomance(Latin2GalloRomance(word, **kwargs))))
 
+def Latin2FrancoProvencal(word, **kwargs):
+    return FrancoProvencal(NorthernGalloRomance(Latin2GalloRomance(word, **kwargs)))
+
 def Latin2French(word, period='MODERN', **kwargs):
     period = period.upper().strip()
     if period not in ['MODERN', 'MIDDLE', 'OLD']:
@@ -2927,6 +2935,7 @@ if __name__ == "__main__":
     'PIEDMONTESE':Latin2Piedmontese,
     'FRIULIAN':Latin2Friulian,
     'ROMANSCH':Latin2Romansch,
+    'FRANCO-PROVENÇAL':Latin2FrancoProvencal,
     'FRENCH':(Latin2French, {'period':'MODERN'}),
     'OCCITAN':Latin2Occitan,
     'CATALAN':Latin2Catalan,
@@ -2984,6 +2993,8 @@ if __name__ == "__main__":
                 else:
                     kwargs = {}
                 lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                if lang_name == 'Franco-provençal':
+                    lang_name = 'Franco-Provencal'
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

@@ -1093,15 +1093,18 @@ def OccitanoRomance(word):
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
-    #Merger of /ð/ with /ʣ/ (then -> /z/ in next step)
-    word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ~z/')
+    #/sʲ, zʲ/ -> /js, jz/
+    word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ -> /js, jz/')
 
-    #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
+    #/ʤ, ʧ/ -> /ʃ, ʒ/
     word.multisub(
-        patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ?(?=[ˈaeɛəioɔu])', 'ʣʲ?(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
-        repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
-        description='Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
+        patterns=['ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
+        repls=['ʃ', 'ʒ'],
+        description='Spirantization: /ʧ, ʤ/ -> /ʃ, ʒ/ in syllable onset'
     )
+
+    #Merger of /ð/ with /ʣ/
+    word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ/')
 
     #Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally
     word.multisub(
@@ -1110,17 +1113,14 @@ def OccitanoRomance(word):
         description='Palatalized labials become affricates /bʲ, vʲ/ -> /ʤ/ word-medially and finally'
     )
 
-    #/sʲ, zʲ/ -> /js, jz/
-    word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ -> /js, jz/')
-
     #/zʲ/ -> /rʲ/ -> /jr/
     #word.sub('zʲ', 'jr', description='/zʲ/ -> /rʲ/ -> /jr/')
     word.sub('jz', 'jr', description='/jz/ -> /jr/')
 
     #Loss of palatalization elsewhere
     word.multisub(
-        patterns=[r'^(.{1})ʲ', 'ʲ$', r'([ʦʣ])ʲ', 'ʲ'], 
-        repls=[r'\1', '', r'\1', 'j'], 
+        patterns=[r'^(.{1})ʲ', 'ʲ$', '(?<![ʦʣ])ʲ'], 
+        repls=[r'\1', '', 'j'], 
         description='Loss of remaining palatalization'
     )
 
@@ -1160,8 +1160,8 @@ def OccitanoRomance(word):
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
     word.sub_syl(r'ð([rɾ])', r'j\1', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
-    #Final obstruent devoicing (not affricates)
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     return word
 
@@ -1171,6 +1171,9 @@ def Catalan(word):
 
     #/c/ -> /k/
     word.sub('c', 'k')
+
+    #/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+    word.sub(r'([ʦʣ])ʲ', r'\1', description='/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/')
 
     #Intertonic /e, o/ raise to /i, u/
     word.multisub(
@@ -1225,10 +1228,11 @@ def Catalan(word):
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
 
-    #/ʣ/ -> /w/ in syllable coda
-    word.sub_syl('ʣ$', 'w', syl_type='CLOSED', description='/ʣ/ -> /w/ in syllable coda')
-    #/z/ deletes intervocalically before stressed vowel
-    word.sub('(?<=[aeɛəioɔu])z(?=ˈ[aeɛəioɔu])', '', description='/z/ deletes intervocalically before stressed vowel')
+    #/ʦ, ʣ/ -> /w/ in syllable coda, post-vocalically
+    word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ]$', 'w', syl_type='CLOSED', description='/ʣ, ʦ/ -> /w/ in post-vocalic syllable coda')
+    word.sub('ʦ', 's', description='/ʦ/ -> /s/ elsewhere')
+    #/ʣ/ deletes intervocalically
+    word.sub('(?<=[aeɛəioɔu])ʣ(?=ˈ?[aeɛəioɔu])', '', description='/ʣ/ deletes intervocalically')
 
     #Word-final /v/ -> /w/
     word.sub('v$', 'w', description='Word-final /v/ -> /w/')
@@ -1256,6 +1260,20 @@ def Occitan(word):
     
     word.set_stage('Occitan')
 
+    #Spirantization: /ʦʲ, ʣʲ, nʣ/ -> /s, z, ʒ/ in syllable onset
+    word.multisub(
+        patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ?(?=[ˈaeɛəioɔu])', 'ʣʲ(?=[ˈaeɛəioɔu])'],
+        repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
+        description='Spirantization: /ʦʲ, ʣʲ, nʣ/ -> /s, z, ʒ/ in syllable onset'
+    )
+
+    #/ʣʲ/ merged with /z/
+    #word.sub('ʣʲ', 'z', description='/ʣʲ/ merged with /z/')
+    
+    #/ʣ/ merged with /ʦ/, then with /s/ in syllable onset, then \
+    word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
+    word.sub_syl('^ʦ', 's', syl_type='ALL', description='/ʦ/ -> /s/ in syllable onset')
+
     #/kwa, ɡwa/ -> /ka, ɡa/
     word.sub('(?<=[kɡ])w(?=ˈ?a)', '', description='/kwa, ɡwa/ -> /ka, ɡa/')
 
@@ -1265,9 +1283,6 @@ def Occitan(word):
 
     #/jt/ -> /ʧ/
     word.sub('jt', 'ʧ', description='/jt/ -> /ʧ/')
-
-    #/ʣ/ merged with /ʦ/
-    word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
 
     #/l/ -> /w/ in syllable coda after back vowels
     word.sub_syl(r'(?<=[aoɔu])l(?!l)', 'w', syl_type='CLOSED', use_context=True, description='/l/ -> /w/ in syllable coda after back vowels')

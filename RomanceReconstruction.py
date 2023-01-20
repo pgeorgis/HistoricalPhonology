@@ -1141,6 +1141,7 @@ def OccitanoRomance(word):
 
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
+    word.sub_syl(r'([ei])[β]$', r'\1w', syl_type='CLOSED', description='/β/ -> /w/ in syllable coda following /e, i/')
 
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
     word.sub_syl('ðr', 'jr', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')

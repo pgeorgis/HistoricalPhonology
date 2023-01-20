@@ -1,4 +1,4 @@
-OCCITAN: 63.1% [173/274] (average 6.5 changes)
+OCCITAN: 64.2% [176/274] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -238,20 +238,6 @@ bjˈen > bˈɛn	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
 STAGE 3: OCCITAN
 bˈɛn > bˈɛ	Deletion of certain word-final consonants
 bˈɛ		Final form
-
-"DRINK": /bˈɪbɛrɛ/ <bibere>
-	>OCCITAN: */bˈeβɾe/ - /bˈewɾe/ <beure>
-bˈɪbɛrɛ		Etymon
-STAGE 1: WESTERN ROMANCE
-bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-bˈebɛrɛ > bˈeβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-bˈeβɛrɛ > bˈeβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 2: GALLO-ROMANCE
-bˈeβrɛ > bˈeβr	Loss of final unstressed vowels except /a/
-bˈeβr > bˈeβre	Resolve word-final clusters by inserting /e/
-STAGE 3: OCCITANO-ROMANCE
-bˈeβre > bˈeβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-bˈeβɾe		Final form
 
 "GOOD (F.PL)": /bˈonaːs/ <bonās>
 	>OCCITAN: */bˈonas/ - /bˈɔnas/ <bonas>
@@ -1007,22 +993,6 @@ ljˈɛjr > ljˈɛjre	/e/-epenthesis after word-final /Cr/ -> /Crə/
 ljˈɛjre > ljˈɛjɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 ljˈɛjɾe		Final form
 
-"FREE": /lˈibɛrʊ̃/ <līberum>
-	>OCCITAN: */lˈiβɾe/ - /lˈiwɾe/ <liure>
-lˈibɛrʊ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-lˈiβro > lˈiβr	Loss of final unstressed vowels except /a/
-lˈiβr > lˈiβre	Resolve word-final clusters by inserting /e/
-STAGE 4: OCCITANO-ROMANCE
-lˈiβre > lˈiβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-lˈiβɾe		Final form
-
 "PLACE": /ɫˈɔkʊ̃ː/ <locum>
 	>OCCITAN: */lˈɔk/ - /lɥˈɔk/ <luòc>
 ɫˈɔkʊ̃ː		Etymon
@@ -1567,22 +1537,6 @@ sabˈut > saβˈut	Voiced stops merged with voiced fricatives intervocalically
 STAGE 5: OCCITAN
 saβˈut > saβˈyt	Fronting: /wˈu, u/ -> /ɥɛ, y/
 saβˈyt		Final form
-
-"WRITE": /skrˈiːbɛrɛ/ <scrībere>
-	>OCCITAN: */eskɾˈiβɾe/ - /eskɾˈiwɾe/ <escriure>
-skrˈiːbɛrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
-STAGE 2: WESTERN ROMANCE
-skrˈibɛrɛ > skrˈiβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-skrˈiβɛrɛ > skrˈiβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-skrˈiβrɛ > eskrˈiβrɛ	Word-initial epenthesis /sC/ -> /esC/
-STAGE 3: GALLO-ROMANCE
-eskrˈiβrɛ > eskrˈiβr	Loss of final unstressed vowels except /a/
-eskrˈiβr > eskrˈiβre	Resolve word-final clusters by inserting /e/
-STAGE 4: OCCITANO-ROMANCE
-eskrˈiβre > eskɾˈiβɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-eskɾˈiβɾe		Final form
 
 "SIT": /sɛdˈeːrɛ/ <sedēre>
 	>OCCITAN: */seˈe/ - /sˈɛjre/ <sèire>
@@ -2256,6 +2210,21 @@ bˈɛllo > bˈɛll	Loss of final unstressed vowels except /a/
 STAGE 4: OCCITAN
 bˈɛll > bˈɛl	Degemination of /l, n/
 bˈɛl		Final form
+
+"DRINK": /bˈɪbɛrɛ/ <bibere>
+	>OCCITAN: /bˈewɾe/ <beure> (7 changes)
+bˈɪbɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+bˈebɛrɛ > bˈeβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+bˈeβɛrɛ > bˈeβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: GALLO-ROMANCE
+bˈeβrɛ > bˈeβr	Loss of final unstressed vowels except /a/
+bˈeβr > bˈeβre	Resolve word-final clusters by inserting /e/
+STAGE 3: OCCITANO-ROMANCE
+bˈeβre > bˈewre	/β/ -> /w/ in syllable coda following /e, i/
+bˈewre > bˈewɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+bˈewɾe		Final form
 
 "WHITE": /blˈaŋkʊ̃ː/ <blancum>
 	>OCCITAN: /blˈaŋk/ <blanc> (4 changes)
@@ -3259,6 +3228,23 @@ STAGE 5: OCCITAN
 lɛvˈar > lɛvˈa	Deletion of certain word-final consonants
 lɛvˈa > levˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
 levˈa		Final form
+
+"FREE": /lˈibɛrʊ̃/ <līberum>
+	>OCCITAN: /lˈiwɾe/ <liure> (8 changes)
+lˈibɛrʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+lˈiβro > lˈiβr	Loss of final unstressed vowels except /a/
+lˈiβr > lˈiβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+lˈiβre > lˈiwre	/β/ -> /w/ in syllable coda following /e, i/
+lˈiwre > lˈiwɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+lˈiwɾe		Final form
 
 "WOOD": /lˈɪɡnãː/ <lignam>
 	>OCCITAN: /lˈeɲɔ/ <lenha> (8 changes)
@@ -4375,6 +4361,23 @@ sˈaːbes > sˈaːβes	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð,
 STAGE 3: OCCITANO-ROMANCE
 sˈaːβes > sˈaβes	Loss of Gallo-Romance vowel length
 sˈaβes		Final form
+
+"WRITE": /skrˈiːbɛrɛ/ <scrībere>
+	>OCCITAN: /eskɾˈiwɾe/ <escriure> (8 changes)
+skrˈiːbɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+skrˈibɛrɛ > skrˈiβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+skrˈiβɛrɛ > skrˈiβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+skrˈiβrɛ > eskrˈiβrɛ	Word-initial epenthesis /sC/ -> /esC/
+STAGE 3: GALLO-ROMANCE
+eskrˈiβrɛ > eskrˈiβr	Loss of final unstressed vowels except /a/
+eskrˈiβr > eskrˈiβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+eskrˈiβre > eskrˈiwre	/β/ -> /w/ in syllable coda following /e, i/
+eskrˈiwre > eskɾˈiwɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+eskɾˈiwɾe		Final form
 
 "SAFE": /seːkˈuːrʊ̃ː/ <sēcūrum>
 	>OCCITAN: /seɣˈy/ <segur> (13 changes)

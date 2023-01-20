@@ -84,9 +84,9 @@ class Word:
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
             syl_type = syl_type.upper()
-            assert syl_type in {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}
+            assert syl_type in {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED', 'ALL'}
         except AssertionError:
-            raise ValueError('Error: syllable type arg must be one of {"OPEN", "CLOSED", "STRESSED", "UNSTRESSED"}')
+            raise ValueError('Error: syllable type arg must be one of {"OPEN", "CLOSED", "STRESSED", "UNSTRESSED", "ALL"}')
         
         syllables = syllabify(self.forms[-1], g_open=g_open, **kwargs)
         new_form = ''
@@ -95,7 +95,7 @@ class Word:
                 attr = syllables[syl].type
             elif syl_type in {'STRESSED', 'UNSTRESSED'}:
                 attr = syllables[syl].stressed
-            if attr == syl_type:
+            if syl_type == 'ALL' or attr == syl_type:
                 #print(syl_type, syllables[syl].syl)
                 if use_context:
                     nxt_syl = [syl_j for syl_j in syllables if syl_j > syl]

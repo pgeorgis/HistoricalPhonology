@@ -1235,6 +1235,8 @@ def Catalan(word):
 
     #/ʣ/ -> /w/ in syllable coda
     word.sub_syl('ʣ$', 'w', syl_type='CLOSED', description='/ʣ/ -> /w/ in syllable coda')
+    #/z/ deletes intervocalically before stressed vowel
+    word.sub('(?<=[aeɛəioɔu])z(?=ˈ[aeɛəioɔu])', '', description='/z/ deletes intervocalically before stressed vowel')
 
     #Word-final /v/ -> /w/
     word.sub('v$', 'w', description='Word-final /v/ -> /w/')

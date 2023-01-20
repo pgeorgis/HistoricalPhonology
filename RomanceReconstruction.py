@@ -370,10 +370,6 @@ def GalloRomance(word):
     #De-geminate obstruents word-finally
     #word.sub(r'([^ln]ʲ?)\1$', r'\1', description='De-geminate consonants word-finally')
     #word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
-
-    #Final /k, x/ -> /c, ç/
-    word.sub('kk$', 'cc', description='Final /k/ -> /c/')
-    word.sub('(?<![nŋk])k$', 'c', description='Final /k/ -> /c/')
     
     return word
 
@@ -1333,20 +1329,68 @@ def Occitan(word):
 def GalloRhaetian(word):
     word.set_stage('Gallo-Rhaetian')
 
+    # #/b/ -> /β/ postvocalically, except before stressed back vowels
+    #word.sub('(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])', 'β', description='/b/ -> /β/ intervocalically')
+    word.sub('(?<=[aeɛəioɔujwː])b', 'v', description='/b/ -> /v/ postvocalically')
+
+    # #Second lenition: intervocalic /b/ -> /β/
+    # word.multisub(
+    #     patterns=[
+
+    #         #/b/ -> /β/ intervocalically, except before stressed back vowels
+    #         '(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+    #     ],
+    #     repls=['β'],
+    #     description='Gallo-Romance second lenition: /b/ -> /β/'
+    # )
+
     #Final obstruent devoicing (not affricates)
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
+    #Final /k/ -> /c/
+    word.sub('(?<![nŋk])k$', 'c', description='Final /k/ -> /c/')
+
     #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
     word.multisub(
-        patterns=['k+(?=ˈ?a)', 'ɡ+(?=ˈ?a)'], 
-        repls=['c', 'ɟ'], 
-        description='Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa/'
+        patterns=['k+(?=ˈ?a)', '^ɡ+(?=ˈ?a)', 'ɡ+(?=ˈ?a)'], 
+        repls=['c', 'ɟ', 'j'], 
+        description='Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa, ja/'
     )
 
     return word
 
 def Oil(word):
     word.set_stage('Oïl')
+
+    # lenition of final postvocalic coronal stops
+    # /t, c/ -> /θ, x, ç/ word finally
+    word.multisub(
+        patterns=[r'([ieɛy]ː?)c$', 'c$', r'([aeɛioɔuyw]ː?)t$'], #[aoɔuw]c$
+        repls=[r'\1ç', 'x', r'\1θ'],
+        description='Lenition of final postvocalic coronal stops: /t, c/ -> /θ, x, ç/'
+    )
+
+    #Second lenition: intervocalic /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+    word.multisub(
+        patterns=[
+            #/ð/ -> ∅ between vowels, or between a vowel and a glide or liquid
+            '(?<=[aeɛəioɔuwː])ð(?=ˈ?[aeɛəioɔujwrl])',
+
+            #/ð/ -> /j/ following obstruents, and followed by a vowel 
+            '(?<=[^lrnmŋɲjw])ð(?=ˈ?[aeɛəioɔu])',
+
+            #/ɡ/ -> /ɣ/ intervocalically (+ liquids/glides), except before stressed back vowels
+            '(?<=[aeɛəioɔujwrlː])ɡ(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+
+            #/d/ -> /ð/ intervocalically, except before stressed back vowels
+            '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+
+            #/b/ -> /β/ intervocalically, except before stressed back vowels
+            #'(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+        ],
+        repls=['', 'j', 'ɣ', 'ð', 'β'],
+        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
+    )
 
     #EARLY OLD FRENCH
     #word.set_stage('Early Old French')
@@ -1362,7 +1406,7 @@ def Oil(word):
     word.sub('ʝ', 'ʤ', description='Fortition: /ʝ/ -> /ʤ/')
 
     #/ɔ/ raised to /o/ before /β/
-    word.sub('ɔ(?=β)', 'o', description='/ɔ/ raised to /o/ before /β/')
+    word.sub('ɔ(?=[βv])', 'o', description='/ɔ/ raised to /o/ before /β~v/')
 
     #/β/ -> /w/ in syllable coda
     word.sub_syl('(?<=[aeɛəioɔu])β(?![jr])', 'w', syl_type='CLOSED', use_context=True, description='/β/ -> /w/ in syllable coda')

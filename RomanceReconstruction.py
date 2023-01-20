@@ -1675,7 +1675,7 @@ def OldFrench(word):
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
     #/e/ -> /ɛ/ in other closed syllables (except before /p, t, s, z, ʦ, ʣ, r/)
-    word.sub_syl('e(?![ptszʦʣr])', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in certain closed syllables')
+    word.sub_syl('e(?=[^ptszʦʣrː])', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in certain closed syllables')
 
     #/wẽ/ -> /wɛ̃/ -> /ɔ̃/
     word.multisub(
@@ -1831,8 +1831,8 @@ def ModernFrench(word, metropolitan=True):
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
 
     #Lower vowels in closed syllables: /e, ø/ -> /ɛ, œ/ (not /o/ -> /ɔ/)
-    word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
-    word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
+    word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ -> /ɛ, œ/')
     
     if metropolitan:
         word.set_stage('Modern Metropolitan French')

@@ -105,10 +105,14 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
     #Automatically assign any non-syllabic units preceding the first syllabic nucleus to its onset, regardless of legality
     syl1_i = min(syllabic_i)
     if syl1_i > 0:
-        for i in range(min(syl1_i, min(onsets))-1,-1,-1):
+        if len(onsets) > 0:
+            o = min(syl1_i, min(onsets))
+        else:
+            o = syl1_i
+        for i in range(o-1,-1,-1):
             syllables[syl1_i].insert(0, segments[i])
             onsets.append(i)
-
+            
     #Automatically assign any non-syllabic units following the last syllabic nucleus to its code, regardless of legality
     sylN_i = max(syllabic_i)
     if sylN_i < len(segments)-1:

@@ -293,37 +293,26 @@ def GalloRomance(word):
     )
 
     #Second lenition: intervocalic /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
-    word.multisub(
-        patterns=[
-            #/ð/ -> ∅ between vowels, or between a vowel and a glide or liquid
-            '(?<=[aeɛəioɔuwː])ð(?=ˈ?[aeɛəioɔujwrl])',
+    # word.multisub(
+    #     patterns=[
+    #         #/ð/ -> ∅ between vowels, or between a vowel and a glide or liquid
+    #         '(?<=[aeɛəioɔuwː])ð(?=ˈ?[aeɛəioɔujwrl])',
 
-            #/ð/ -> /j/ following obstruents, and followed by a vowel 
-            '(?<=[^lrnmŋɲjw])ð(?=ˈ?[aeɛəioɔu])',
+    #         #/ð/ -> /j/ following obstruents, and followed by a vowel 
+    #         '(?<=[^lrnmŋɲjw])ð(?=ˈ?[aeɛəioɔu])',
 
-            #/ɡ/ -> /ɣ/ intervocalically (+ liquids/glides), except before stressed back vowels
-            '(?<=[aeɛəioɔujwrlː])ɡ(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+    #         #/ɡ/ -> /ɣ/ intervocalically (+ liquids/glides), except before stressed back vowels
+    #         '(?<=[aeɛəioɔujwrlː])ɡ(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
 
-            #/d/ -> /ð/ intervocalically, except before stressed back vowels
-            '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+    #         #/d/ -> /ð/ intervocalically, except before stressed back vowels
+    #         '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
 
-            #/b/ -> /β/ intervocalically, except before stressed back vowels
-            '(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
-        ],
-        repls=['', 'j', 'ɣ', 'ð', 'β'],
-
-            # #'(?<=[aeɛəioɔujwː])β(?=ˈ?[aeɛəioɔujwrl])',
-            # '(?<=[aeɛəioɔuwː])ð(?=ˈ?[aeɛəioɔujwrl])',
-            # '(?<=[bdɡ])ð(?=ˈ?[aeɛəioɔujwrl])',
-            # #'(?<=[aeɛəioɔujwː])ɣ(?=ˈ?[aeɛəioɔujwrl])',
-            # '(?<=[aeɛəioɔujwrlː])b(?=[aeɛəioɔujwrl])',
-            # '(?<=[aeɛəioɔujwrlː])b(?=ˈ?[eɛi])',
-            # '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl])',
-            # '(?<=[aeɛəioɔuwrː])d(?=ˈ?[eɛi])',
-            # '(?<=[aeɛəioɔujwrlː])ɡ(?=[aeɛəioɔujwrl])'],
-        #repls=['', 'j', 'β', 'β', 'ð', 'ð', 'ɣ'],
-        description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
-    )
+    #         #/b/ -> /β/ intervocalically, except before stressed back vowels
+    #         '(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+    #     ],
+    #     repls=['', 'j', 'ɣ', 'ð', 'β'],
+    #     description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
+    # )
 
     #/ʦ/ -> /ʣ/ intervocalically
     word.sub('(?<=[aeɛəioɔuː])ʦ(?=ʲ?ˈ?[aeɛəioɔujwrl])', 'ʣ', description='/ʦ/ -> /ʣ/ intervocalically')
@@ -362,9 +351,6 @@ def GalloRomance(word):
 
     #/oj/ -> /uj/ (unsure, but necessary for ploja > FR pluie / CA pluja, wˈojto > CA vuit)
     word.sub('oj', 'uj', description='/oj/ -> /uj/')
-
-    #Final obstruent devoicing (not affricates)
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(
@@ -1107,9 +1093,12 @@ def OccitanoRomance(word):
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
+    #Merger of /ð/ with /ʣ/ (then -> /z/ in next step)
+    word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ~z/')
+
     #/ʦ, ʣ, ʤ, ʧ/ -> /s, z, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ(?=[ˈaeɛəioɔu])', 'ʣʲ(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
+        patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ?(?=[ˈaeɛəioɔu])', 'ʣʲ?(?=[ˈaeɛəioɔu])', 'ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
         repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
         description='Spirantization: /ʦʲ, ʣʲ, ʧ, ʤ, nʣ/ -> /s, z, ʃ, ʒ, ʒ/ in syllable onset'
     )
@@ -1143,9 +1132,6 @@ def OccitanoRomance(word):
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
     word.sub_syl(r'([ei])[β]$', r'\1w', syl_type='CLOSED', description='/β/ -> /w/ in syllable coda following /e, i/')
 
-    #Lenition of /ð/ -> /j/ before /r/ in syllable coda
-    word.sub_syl('ðr', 'jr', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
-
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
 
@@ -1166,10 +1152,16 @@ def OccitanoRomance(word):
     #Voiced fricatives: elsewhere
     #word.transform(intervocalic_lenition, targets=['b', 'd', 'ɡ'], lenited=['β', 'ð', 'ɣ'], description='Voiced stops merged with voiced fricatives')
     word.multisub(
-        patterns=['(?<=[aeɛəioɔuwjlr])b(?=ˈ?[aeɛəioɔuwj])', '(?<=[aeɛəioɔuwjr])d(?=ˈ?[aeɛəioɔuwj])', '(?<=[aeɛəioɔuwjlr])ɡ(?=ˈ?[aeɛəioɔuwj])'],
+        patterns=['(?<=[aeɛəioɔuwjlrɾ])b(?=ˈ?[aeɛəioɔuwjrɾl])', '(?<=[aeɛəioɔuwjrɾ])d(?=ˈ?[aeɛəioɔuwjrɾl])', '(?<=[aeɛəioɔuwjlrɾ])ɡ(?=ˈ?[aeɛəioɔuwjrɾl])'],
         repls=['β', 'ð', 'ɣ'],
         description='Voiced stops merged with voiced fricatives intervocalically'
     )
+
+    #Lenition of /ð/ -> /j/ before /r/ in syllable coda
+    word.sub_syl(r'ð([rɾ])', r'j\1', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
+
+    #Final obstruent devoicing (not affricates)
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     return word
 
@@ -1325,6 +1317,9 @@ def Occitan(word):
 
 def GalloRhaetian(word):
     word.set_stage('Gallo-Rhaetian')
+
+    #Final obstruent devoicing (not affricates)
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     #Palatalization: /ka, ɡa/ -> /ca, ɟa/ 
     word.multisub(

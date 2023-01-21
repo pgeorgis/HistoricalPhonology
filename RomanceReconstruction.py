@@ -1610,6 +1610,20 @@ def Oil(word):
     #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
     word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
 
+    #Lenition of pre-consonantal /ð, ɣ/ -> /j/
+    word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
+    
+    #Loss of dental fricatives /θ, ð/ 
+    word.multisub(
+        patterns=[
+            'a(?=[θð][aeɛioɔuy])',  #where this results in /aV/, /a/ -> /ə/ (unless the following vowel is itself /ə/)
+            'jˈ?e(?=[θð][aeɛəioɔuy])', #/jeV/ resulting from deleted dental -> /ejV/ (unsure but seems to work, e.g. soie)
+            r'[eɛ][θð](ˈ?[eɛ])',
+            '[θð]'], #deleted elsewhere
+        repls=['ə', 'ej', r'\1', ''],
+        description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
+    )
+
     return word
 
 def FrancoProvencal(word):
@@ -1628,9 +1642,6 @@ def OldFrench(word):
     #Final /f, p, k/ deleted before coronals /t, ʦ, s/
     word.sub('[fpk](?=[tʦs]$)', '', description='Final /f, p, k/ deleted before coronals /t, ʦ, s/')
 
-    #Lenition of pre-consonantal /ð, ɣ/ -> /j/
-    word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
-    
     #Loss of remaining palatal and velar fricatives
     word.sub('[ɣxç]', '', description='Loss of velar fricatives /ɣ, x, ç/')
 
@@ -1641,16 +1652,6 @@ def OldFrench(word):
     word.sub('ˈɛjr', 'jˈɛr', description='Metathesis: /ɛjr/ -> /jɛr/') #as with /ajr/ after palatalization spreading
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')
-
-    #Loss of dental fricatives /θ, ð/ 
-    word.multisub(
-        patterns=[
-            'a(?=[θð][aeɛioɔuy])',  #where this results in /aV/, /a/ -> /ə/ (unless the following vowel is itself /ə/)
-            'jˈ?e(?=[θð][aeɛəioɔuy])', #/jeV/ resulting from deleted dental -> /ejV/ (unsure but seems to work, e.g. soie)
-            '[θð]'], #deleted elsewhere
-        repls=['ə', 'ej', ''],
-        description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
-    )
 
     #/a/ -> /ɛ/ after palatals in countertonic (unstressed) open syllables, not immediately followed by another vowel
     word.sub_syl(r'^([ʃʒʧʤ])a(?![ˈaeɛioɔuy])', r'\1ɛ', syl_type='OPEN', use_context=True, illegal_coda=['f', 'v'], description='/a/ -> /ɛ/ after palatals in countertonic open syllables')

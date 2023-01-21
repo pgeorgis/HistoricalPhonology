@@ -1694,10 +1694,7 @@ def OldFrench(word):
     word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
     #Unstressed /e/ -> /ə/ (except before a palatal?)
-    word.sub('(?<!ˈ)[eɛ](?![ː̃ʧʤʦʣjʎɲ])', 'ə', description='Unstressed /e/ -> /ə/')
-
-    #Loss of distinctive stress
-    word.sub('ˈ', '', description='Loss of distinctive stress')
+    word.sub('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ])', 'ə', description='Unstressed /e/ -> /ə/')
 
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')
@@ -1711,8 +1708,8 @@ def OldFrench(word):
 
     #/ew, we/ -> /œ/ (blocked if vowel is nasal or if part of triphthong /wew/)
     word.multisub(
-        patterns=[r'(?<!w)(ˈ)?ew', r'w(ˈ?)e(?![̃w])'],
-        repls=[r'\1œ']*2,
+        patterns=[r'(?<!w)ˈew', r'w(ˈ)?e(?![̃w])'],
+        repls=[r'ˈœ', r'\1œ'],
         description='/ew, we/ -> /œ/'
     )
 
@@ -1727,8 +1724,12 @@ def OldFrench(word):
     )
 
     #Word-final /el/ -> /ɛw/ (but not /jel/)
-    word.sub('(?<!j)el$', 'ɛw', description='Word-final /el/ -> /ɛw/')
-    
+    word.multisub(
+        patterns=[r'([^j])ˈel$', r'(?<=[^ˈj])el$'],
+        repls=[r'\1ɛw', 'ɛw'],
+        description='Word-final /el/ -> /ɛw/'
+    )
+
     #Final /r/ deleted after /e, ɛ/ in polysyllabic words
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
@@ -1737,24 +1738,28 @@ def OldFrench(word):
 
     #/wẽ/ -> /wɛ̃/ -> /ɔ̃/
     word.multisub(
-        patterns=['wẽ', 'wɛ̃'],
-        repls=['wɛ̃', 'ɔ̃'],
+        patterns=[r'w(ˈ)?ẽ', r'w(ˈ)?ɛ̃'],
+        repls=[r'w\1ɛ̃', r'\1ɔ̃'],
         description='/wẽ/ -> /wɛ̃/ -> /ɔ̃/'
     )
 
     #/oj, ɔj/ -> /wɛ/
     word.multisub(
-        patterns=['oj', 'ɔj'],
-        repls=['wɛ', 'wɛ'],
+        patterns=[r'(ˈ)?oj', r'(ˈ)?ɔj'],
+        repls=[r'w\1ɛ', r'w\1ɛ'],
         description='/oj, ɔj/ -> /wɛ/'
     )
 
     #/ɛl/ -> /ɛal/ in closed syllables, but not after glides
-    word.sub_syl('(?<![jw])ɛl', 'ɛal', syl_type='CLOSED', description='/ɛl/ -> /ɛal/ in closed syllables')
+    word.multisub(
+        patterns=['(?<![jw])ˈɛl', '(?<![jwˈ])ɛl'],
+        repls=['ɛal', 'ɛal'],
+        description='/ɛl/ -> /ɛal/ in closed syllables',
+        syl_type='CLOSED'
+    )
 
     #/wɛl/ -> /wɛw/ in non-final closed syllables, then /wɛw/ dissimilates to /jɛw/
-    word.sub_syl('(?<=[wj])ɛl(?!$)', 'ɛw', syl_type='CLOSED', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
-    #word.sub('(?<=[wj])ɛl(?=$|[ptkbdɡfvszʃʒnmŋ]{2,}|[ʦʧʤ])', 'ɛw', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
+    word.sub_syl(r'(?<=[wj])(ˈ)?ɛl(?!$)', r'\1ɛw', syl_type='CLOSED', description='/wɛl, jɛl/ -> /wɛw, jɛw/ in closed syllables')
     word.sub(r'w(ˈ?[ɛe])w', r'j\1w', description='Dissimilation: /wɛw, wew/ --> /jɛw, jew/')
 
     #/l/ -> /w/ in certain closed syllables, then deleted after high vowels
@@ -1773,8 +1778,8 @@ def OldFrench(word):
 
     #Simplification of hiatus and double vowels (except when second vowel is schwa, that is deleted later)
     word.multisub(
-        patterns=['ɛa(?!w)', r'([aeɛəioɔuy]{1})([aeɛioɔuy])̃', r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])'],
-        repls=['ɛja', r'\1̃ː', r'\2ː'],
+        patterns=[r'ɛ(ˈ)?a(?!w)', r'([aeɛəioɔuy]{1})(ˈ)?([aeɛioɔuy])̃', r'([aeɛəioɔuy]{1})(ˈ)?([aeɛioɔuy])(?![jw])'],
+        repls=[r'ɛj\1a', r'\2\1̃ː', r'\2\3ː'],
         description='Resolution of hiatus and double vowels'
     )
     #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 -> V2ː') #V1V2 -> V2ː
@@ -1784,7 +1789,11 @@ def OldFrench(word):
     word.sub(r'a(̃)?(ː)?j(?!ʎ)', r'ɛ\1\2', description='/aj/ -> /ɛ/') #chaîne, ail
 
     #/ɛw/ -> /ɛaw/
-    word.sub('(?<![jw])ɛw(?!$)', 'ɛaw', description='/ɛw/ -> /ɛaw/')
+    word.multisub(
+        patterns=['(?<![jw])ˈɛw(?!$)', '(?<![jwˈ])ɛw(?!$)'],
+        repls=['ˈɛaw', 'ɛaw'],
+        description='/ɛw/ -> /ɛaw/'
+    )
 
     #/ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
     word.multisub(
@@ -1804,13 +1813,16 @@ def MiddleFrench(word, metropolitan=True):
     word.sub('ɔː', 'o', description='/ɔː/ -> /o/')
 
     #/aw, ɛaw/ -> /o/
-    word.sub('ɛ?aw', 'o', description='/aw, ɛaw/ -> /o/')
+    word.sub('ɛ?(ˈ)?aw', r'\1o', description='/aw, ɛaw/ -> /o/')
 
     #/ũ/ -> /õ/ -> /ɔ̃/
     word.sub('ũ', 'ɔ̃', description='/ũ/ -> /õ/ -> /ɔ̃/')
 
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
+
+    #Loss of distinctive stress
+    word.sub('ˈ', '', description='Loss of distinctive stress')
 
     #/ej/ -> /ɛ/ (not in Québec)
     if metropolitan:

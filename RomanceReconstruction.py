@@ -2092,6 +2092,12 @@ def GalloItalic(word):
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 
+    # /u/ fronted to /y/
+    word.sub(r'u', r'y', description='/u/ fronted to /y/')
+
+    # /(w)o/ fronted to /u/ before nasals
+    word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
+
     return word
 
 def Piedmontese(word):
@@ -2105,8 +2111,8 @@ def Piedmontese(word):
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
-    # /u/ fronted to /y/
-    word.sub(r'u', r'y', description='/u/ fronted to /y/')
+    # /o/ fronted to /u/ before palatals (and nasals?)
+    word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')
 
     # Unstressed vowel reduction
     word.multisub(

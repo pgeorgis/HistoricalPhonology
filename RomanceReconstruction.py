@@ -2075,6 +2075,13 @@ def GalloItalic(word):
     #/kʎ, pʎ, bʎ, fʎ/ -> /kj, pj, bj, fj/
     word.sub('([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
 
+    # /k, ɡ/ -> /ʧ, ʤ/ before front vowels
+    word.multisub(
+        patterns=['ɡj', 'ɡ(?=ˈ?[eɛi])', 'kj', 'k(?=ˈ?[eɛi])'],
+        repls=['ʤ', 'ʤ', 'ʧ', 'ʧ'],
+        description='/k, ɡ/ -> /ʧ, ʤ/ before front vowels'
+    )
+
     # Vowel raising before palatal
     word.multisub(
         patterns=['o(?=.ʲ|ʎɲ)'],

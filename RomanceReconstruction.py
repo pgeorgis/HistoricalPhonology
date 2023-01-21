@@ -2141,7 +2141,33 @@ def Ligurian(word):
 def Venetian(word):
     word.set_stage('Venetian')
 
-    word.sub('ʦʲ', 's')
+    # /aw/ -> /ɔ/
+    word.sub('aw', 'ɔ')
+
+    # /tʲ/ -> /ʦ/
+    word.sub('tʲ', 'ʦ')
+
+    # Loss of palatalization elsewhere
+    word.sub('ʲ', '', description='Loss of palatalization elsewhere')
+
+    # /ʦ/ -> /s/
+    word.sub('ʦ', 's')
+
+    # Intervocalic /s/ -> /z/
+    word.sub('(?<=[aeɛioɔu])s(?=ˈ?[aeɛioɔu])', 'z', description='Intervocalic /s/ -> /z/')
+
+    # Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 's', 'z', 'm', 'n', 'l', 'r'], description='De-geminate consonants')
+
+    # /ɛ, ɔ/ -> /e, o/ in unstressed syllables
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='/ɛ, ɔ/ -> /e, o/ in unstressed syllables'
+    )
+
+    # Loss of word-final unstressed /e/ after /r, l/
+    word.sub('(?<=[rl])e$', '', description='Loss of word-final unstressed /e/ after /r, l/')
 
     return word 
 

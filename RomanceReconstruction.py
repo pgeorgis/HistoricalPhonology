@@ -359,12 +359,12 @@ def GalloRomance(word):
         description='Insertion of homorganic stop between nasal and /r/'
     )
 
-    #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants
+    #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants, then -> /ʤ/
     #/j/ -> /ç/ word finally after /i/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', r'([ie]ː?)j$'],
-        repls=['ʝ', 'ʝ', r'\1ç'],
-        description='Palatal fortition: /j/ -> /ʝ~ç/'
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', r'([ie]ː?)j$', 'ʝ'],
+        repls=['ʝ', 'ʝ', r'\1ç', 'ʤ'],
+        description='Palatal fortition: /j/ -> /ʝ~ç/ -> /ʤ/'
     )
 
     #De-geminate obstruents word-finally

@@ -2096,6 +2096,9 @@ def GalloItalic(word):
         description='Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ -> /ʒ, ʧ/'
     )
 
+    # /aw/ -> /ɔ/
+    word.sub('ˈaw', 'ˈɔ')
+
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 

@@ -1453,7 +1453,7 @@ def Oil(word):
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
     #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/ or another palatal
-    word.sub(r'([aeɛoɔu]ː)(?=.ʲ)', r'\1j', exception=[r'[jʎɲʧʤ]ˈ?([aeɛəioɔu]ː?)+j.ʲ'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    word.sub(r'(^|[^j])(ˈ?[aeɛoɔu]ː)(?=.ʲ|ʎ)', r'\1\2j', exception=[r'[jʎɲʧʤ]ˈ?([aeɛəioɔu]ː?)+j(.ʲ|ʎ)'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #Single (but not double) /ʦʲ, ʣʲ/ always (not only after long vowels) eject a preceding /j/ (unless preceded by a palatal)
     word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])ʲ(?!\2)', r'\1j\2ʲ', exception=[r'[jʎɲʧʤ]ˈ?[aeɛəioɔu]ː?j[ʦʣ]'], description='Palatalization spreading: /ʦʲ, ʣʲ/ eject /j/ onto preceding syllable')

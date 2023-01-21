@@ -2106,6 +2106,9 @@ def Piedmontese(word):
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    # /wo, wu/ -> /ø/
+    word.sub(r"w(ˈ)?[ou]", r"\1ø", description='/wo, wu/ -> /ø/')
+
     word.sub('ʦʲ', 's')
 
     #Degeminate consonants
@@ -2142,7 +2145,7 @@ def Piedmontese(word):
     word.sub_syl(r'ow(?=\S)', 'o', syl_type='CLOSED', description='/ow/ -> /o/ before another consonant in syllable coda')
 
     # /ʎ/ -> /j/ in syllable coda
-    word.sub_syl(r'([aeɛioɔuy].*)ʎ', r'\1j', syl_type='CLOSED', description='/ʎ/ -> /j/ in syllable coda')
+    word.sub_syl(r'([aeɛioɔøuy].*)ʎ', r'\1j', syl_type='CLOSED', description='/ʎ/ -> /j/ in syllable coda')
 
     return word 
 

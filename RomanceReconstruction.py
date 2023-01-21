@@ -2169,6 +2169,13 @@ def Venetian(word):
     # Loss of word-final unstressed /e/ after /r, l/
     word.sub('(?<=[rl])e$', '', description='Loss of word-final unstressed /e/ after /r, l/')
 
+    # /l/ between unstressed vowels  -> /e̯, ∅/ 
+    word.multisub(
+        patterns=['(?<=[eɛ])l(?=[aeɛioɔu])', '(?<=[aeɛioɔu])l(?=[eɛ])', '(?<=[aeɛioɔu])l(?=[aeɛioɔu])'],
+        repls=['', '', 'e̯'],
+        description='/l/ between unstressed vowels  -> /e̯, ∅/'
+    )
+
     return word 
 
 def ItaloDalmatian(word):

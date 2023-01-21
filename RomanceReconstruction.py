@@ -2147,11 +2147,21 @@ def Venetian(word):
     # /tʲ/ -> /ʦ/
     word.sub('tʲ', 'ʦ')
 
+    # /pʎ, fʎ, kʎ, ɡʎ/ -> /pj, fj, kj, ɡj/
+    word.sub('(?<=[pfkɡ])ʎ', 'j', description='/pʎ, fʎ, kʎ, ɡʎ/ -> /pj, fj, kj, ɡj/')
+
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     # /ʦ/ -> /s/
     word.sub('ʦ', 's')
+
+    # /ɡ/ -> /ʤ/ before front vowels
+    word.multisub(
+        patterns=['ɡj', 'ɡ(?=ˈ?[eɛi])'],
+        repls=['ʤ', 'ʤ'],
+        description='/ɡ/ -> /ʤ/ before front vowels'
+    )
 
     # Intervocalic /s/ -> /z/
     word.sub('(?<=[aeɛioɔu])s(?=ˈ?[aeɛioɔu])', 'z', description='Intervocalic /s/ -> /z/')
@@ -2168,6 +2178,9 @@ def Venetian(word):
 
     # Loss of word-final unstressed /e/ after /r, l/
     word.sub('(?<=[rl])e$', '', description='Loss of word-final unstressed /e/ after /r, l/')
+
+    # /u/ -> /o/ in closed syllables before a nasal
+    word.sub_syl('u(?=[mnɲŋ])', 'o', syl_type='CLOSED', description='/u/ -> /o/ in closed syllables before a nasal')
 
     # /l/ between unstressed vowels  -> /e̯, ∅/ 
     word.multisub(

@@ -2130,6 +2130,9 @@ def Piedmontese(word):
     # /o/ fronted to /u/ before palatals (and nasals?)
     word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')
 
+    word.sub('ʒ', 's')
+    #word.sub('z$', 's', description='Word-final /z/ devoices to /s/')
+
     # Unstressed vowel reduction
     word.multisub(
         patterns=['(?<!ˈ)[ɔo]', '(?<!ˈ)ɛ'],

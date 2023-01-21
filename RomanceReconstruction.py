@@ -2135,6 +2135,9 @@ def Piedmontese(word):
     # /ow/ -> /o/ before another consonant in syllable coda
     word.sub_syl(r'ow(?=\S)', 'o', syl_type='CLOSED', description='/ow/ -> /o/ before another consonant in syllable coda')
 
+    # /ʎ/ -> /j/ in syllable coda
+    word.sub_syl(r'([aeɛioɔuy].*)ʎ', r'\1j', syl_type='CLOSED', description='/ʎ/ -> /j/ in syllable coda')
+
     return word 
 
 def Lombard(word):

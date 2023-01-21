@@ -2179,6 +2179,9 @@ def Venetian(word):
     # Loss of word-final unstressed /e/ after /r, l/
     word.sub('(?<=[rl])e$', '', description='Loss of word-final unstressed /e/ after /r, l/')
 
+    # /n/ -> /ŋ/ in syllable coda
+    word.sub_syl('(?<=.)n', 'ŋ', syl_type='CLOSED', description='/n/ -> /ŋ/ in syllable coda')
+
     # /u/ -> /o/ in closed syllables before a nasal
     word.sub_syl('u(?=[mnɲŋ])', 'o', syl_type='CLOSED', description='/u/ -> /o/ in closed syllables before a nasal')
 

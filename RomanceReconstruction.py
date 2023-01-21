@@ -1632,6 +1632,18 @@ def Oil(word):
 def FrancoProvencal(word):
     word.set_stage('Franco-Provençal')
 
+    # /ʦ/ -> /s/
+    word.sub('ʦ', 's')
+
+    # /ɔ/ -> /ø/ before /r/
+    word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ -> /ø/ before /r/')
+
+    #/r/ -> /ʁ/
+    word.sub('r+', 'ʁ', description='/r/ -> /ʁ/')
+
+    # loss of final /t/ (which others?)
+    word.sub('t$', '', description='Loss of final /t/')
+
     return word
 
 def OldFrench(word):

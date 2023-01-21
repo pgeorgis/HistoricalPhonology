@@ -1362,6 +1362,9 @@ def GalloRhaetian(word):
 def Oil(word):
     word.set_stage('Oïl')
 
+    # palatal consonant causes following stressed /e/ in open syllable to raise to /i/
+    word.sub_syl(r'([ʣʦʤʧʒʃɲʎ]|.ʲ)ˈ[eɛ]', r'\1ˈi', syl_type='OPEN', description='/e/ raises to /i/ in open syllables after palatal consonant')
+
     # lenition of final postvocalic coronal stops
     # /t, c/ -> /θ, x, ç/ word finally
     word.multisub(

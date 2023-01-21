@@ -1,4 +1,4 @@
-FRENCH: 75.9% [217/286] (average 10.8 changes)
+FRENCH: 76.2% [218/286] (average 10.8 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>FRENCH: */om/ - /am/ <âme>
@@ -22,7 +22,7 @@ omə > om	Elision of final /ə/ except after illicit consonant clusters
 om		Final form
 
 "I": /ˈɛɔ/ <*eo>
-	>FRENCH: */ʒwa/ - /ʒə/ <je>
+	>FRENCH: */ʒi/ - /ʒə/ <je>
 ˈɛɔ		Etymon
 STAGE 1: GALLO-ROMANCE
 ˈɛɔ > jˈeɔ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
@@ -30,18 +30,13 @@ jˈeɔ > jˈeːɔ	Lengthening of vowels in stressed, open syllables
 jˈeːɔ > jˈeː	Loss of final unstressed vowels except /a/
 jˈeː > ʤˈeː	Palatal fortition: /j/ -> /ʝ~ç/ -> /ʤ/
 STAGE 2: OÏL
-ʤˈeː > ʤˈe	Loss of Gallo-Romance vowel length
-ʤˈe > ʤˈej	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
-STAGE 3: OLD FRENCH
-ʤˈej > ʤˈoj	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-STAGE 4: LATE OLD FRENCH
-ʤˈoj > ʤwˈɛ	/oj, ɔj/ -> /wɛ/
-ʤwˈɛ > ʒwˈɛ	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
-STAGE 5: MIDDLE FRENCH
-ʒwˈɛ > ʒwɛ	Loss of distinctive stress
-STAGE 6: EARLY MODERN FRENCH
-ʒwɛ > ʒwa	/wɛ/ -> /wa/
-ʒwa		Final form
+ʤˈeː > ʤˈiː	/e/ raises to /i/ in open syllables after palatal consonant
+ʤˈiː > ʤˈi	Loss of Gallo-Romance vowel length
+STAGE 3: LATE OLD FRENCH
+ʤˈi > ʒˈi	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
+STAGE 4: MIDDLE FRENCH
+ʒˈi > ʒi	Loss of distinctive stress
+ʒi		Final form
 
 "ALL (PL)": /tˈoːttʊ̃ː/ <*tōttum>
 	>FRENCH: */tu/ - /tus/ <tous>
@@ -287,38 +282,6 @@ bɔnˈœs > bɔnœs	Loss of distinctive stress
 STAGE 6: EARLY MODERN FRENCH
 bɔnœs > bɔnœ	Deletion of most final consonants
 bɔnœ		Final form
-
-"WAX": /kˈeːrãː/ <cēram>
-	>FRENCH: */swaʁ/ - /siʁ/ <cire>
-kˈeːrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈeːrãː > kˈerã	Loss of vowel length distinctions
-kˈerã > kˈera	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-kˈera > kʲˈera	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-kʲˈera > ʦʲˈera	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-STAGE 4: GALLO-ROMANCE
-ʦʲˈera > ʦʲˈeːra	Lengthening of vowels in stressed, open syllables
-STAGE 5: OÏL
-ʦʲˈeːra > ʦˈeːra	Loss of remaining palatalization
-ʦˈeːra > ʦˈera	Loss of Gallo-Romance vowel length
-ʦˈera > ʦˈejra	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
-ʦˈejra > ʦˈejrə	Unstressed /a/ -> /ə/
-STAGE 6: OLD FRENCH
-ʦˈejrə > ʦˈojrə	Diphthong shifts: /ej, ow, wo/ -> /oj, ew, we/
-STAGE 7: LATE OLD FRENCH
-ʦˈojrə > ʦwˈɛrə	/oj, ɔj/ -> /wɛ/
-ʦwˈɛrə > s̪wˈɛrə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
-STAGE 8: MIDDLE FRENCH
-s̪wˈɛrə > s̪wɛrə	Loss of distinctive stress
-s̪wɛrə > swɛrə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
-STAGE 9: EARLY MODERN FRENCH
-swɛrə > swarə	/wɛ/ -> /wa/
-STAGE 10: MODERN FRENCH
-swarə > swaʁə	/r/ -> /ʁ/
-swaʁə > swaʁ	Elision of final /ə/ except after illicit consonant clusters
-swaʁ		Final form
 
 "ASH": /kˈɪnɛrɛ̃ː/ <cinerem>
 	>FRENCH: */sɛ̃dʁ/ - /sɑ̃dʁ/ <cendre>
@@ -2902,6 +2865,33 @@ s̪ɑ̃t > sɑ̃t	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <
 STAGE 8: EARLY MODERN FRENCH
 sɑ̃t > sɑ̃	Deletion of most final consonants
 sɑ̃		Final form
+
+"WAX": /kˈeːrãː/ <cēram>
+	>FRENCH: /siʁ/ <cire> (14 changes)
+kˈeːrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈeːrãː > kˈerã	Loss of vowel length distinctions
+kˈerã > kˈera	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈera > kʲˈera	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲˈera > ʦʲˈera	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲˈera > ʦʲˈeːra	Lengthening of vowels in stressed, open syllables
+STAGE 5: OÏL
+ʦʲˈeːra > ʦʲˈiːra	/e/ raises to /i/ in open syllables after palatal consonant
+ʦʲˈiːra > ʦˈiːra	Loss of remaining palatalization
+ʦˈiːra > ʦˈira	Loss of Gallo-Romance vowel length
+ʦˈira > ʦˈirə	Unstressed /a/ -> /ə/
+STAGE 6: LATE OLD FRENCH
+ʦˈirə > s̪ˈirə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
+STAGE 7: MIDDLE FRENCH
+s̪ˈirə > s̪irə	Loss of distinctive stress
+s̪irə > sirə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
+STAGE 8: MODERN FRENCH
+sirə > siʁə	/r/ -> /ʁ/
+siʁə > siʁ	Elision of final /ə/ except after illicit consonant clusters
+siʁ		Final form
 
 "CHERRY": /kɛrˈɛsiãː/ <ceresiam>
 	>FRENCH: /səʁiz/ <cerise> (19 changes)

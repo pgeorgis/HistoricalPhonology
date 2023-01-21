@@ -2889,11 +2889,11 @@ def Latin2Romanian(word, **kwargs):
 def Latin2Aromanian(word, **kwargs):
     return Aromanian(Latin2EasternRomance(word, **kwargs))
 
+def Latin2ItaloWesternRomance(word, **kwargs):
+    return ItaloWesternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)))
+
 def Latin2ItaloDalmatian(word, **kwargs):
-    return ItaloDalmatian(
-        ItaloWesternRomance(
-            ContinentalRomance(
-                ProtoRomance(word, **kwargs)))) 
+    return ItaloDalmatian(Latin2ItaloWesternRomance(word, **kwargs))
 
 def Latin2Sicilian(word, **kwargs):
     return Sicilian(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))        
@@ -2905,11 +2905,7 @@ def Latin2Italian(word, **kwargs):
     return Italian(Latin2ItaloDalmatian(word, **kwargs))
 
 def Latin2GalloRomance(word, **kwargs):
-    return GalloRomance(
-        WesternRomance(
-            ItaloWesternRomance(
-                ContinentalRomance(
-                    ProtoRomance(word, **kwargs)))))
+    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
 
 def Latin2Piedmontese(word, **kwargs):
     return Piedmontese(GalloItalic(Latin2GalloRomance(word, **kwargs)))
@@ -2921,17 +2917,13 @@ def Latin2Ligurian(word, **kwargs):
     return Ligurian(GalloItalic(Latin2GalloRomance(word, **kwargs)))
 
 def Latin2Venetian(word, **kwargs):
-    return Venetian(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
 
 def Latin2Friulian(word, **kwargs):
-    return Friulian(
-        RhaetoRomance(
-            GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
+    return Friulian(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2Romansch(word, **kwargs):
-    return Romansch(
-        RhaetoRomance(
-            GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
+    return Romansch(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
 
 def Latin2FrancoProvencal(word, **kwargs):
     return FrancoProvencal(Oil(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
@@ -2958,11 +2950,7 @@ def Latin2Catalan(word, **kwargs):
     return Catalan(OccitanoRomance(Latin2GalloRomance(word, **kwargs)))
 
 def Latin2IberianRomance(word, **kwargs):
-    return IberianRomance(
-        WesternRomance(
-            ItaloWesternRomance(
-                ContinentalRomance(
-                    ProtoRomance(word, **kwargs)))))
+    return IberianRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
 
 def Latin2Spanish(word, **kwargs):
     return Spanish(Latin2IberianRomance(word, **kwargs))

@@ -1,4 +1,4 @@
-ROMANSCH: 29.5% [62/210] (average 6.6 changes)
+ROMANSCH: 30.0% [64/213] (average 6.7 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>ROMANSCH: */ˈawmə/ - /ˈolmə/ <olma>
@@ -1616,6 +1616,20 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːs > nˈos	Loss of vowel length distinctions
 nˈos		Final form
 
+"OUR": /nˈɔstrʊ̃ː/ <nostrum>
+	>ROMANSCH: */nˈɔstrə/ - /nˈɔs/ <noss>
+nˈɔstrʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈɔstrʊ̃ː > nˈɔstrʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nˈɔstrʊ > nˈɔstro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+nˈɔstro > nˈɔstr	Loss of final unstressed vowels except /a/
+nˈɔstr > nˈɔstre	Resolve word-final clusters by inserting /e/
+STAGE 4: ROMANSCH
+nˈɔstre > nˈɔstrə	Unstressed vowels are reduced to /ə/
+nˈɔstrə		Final form
+
 "CLOUD": /nˈuːbɪɫʊ̃ː/ <nūbilum>
 	>ROMANSCH: */nˈivl/ - /nˈivəl/ <nível>
 nˈuːbɪɫʊ̃ː		Etymon
@@ -2825,6 +2839,42 @@ cadˈena > ʨadˈena	/c, ɟ/ -> /ʨ, ʥ/ except after /w/
 ʨadˈena > ʨadˈajna	Diphthongization of stressed vowels before nasals: /a, e/ -> /aw, aj/
 ʨadˈajna > ʨədˈajnə	Unstressed vowels are reduced to /ə/
 ʨədˈajnə		Final form
+
+"CALL": /kɫaːmˈaːrɛ/ <clāmāre>
+	>ROMANSCH: /kləmˈaːr/ <clamar> (7 changes)
+kɫaːmˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɫaːmˈaːrɛ > kɫamˈarɛ	Loss of vowel length distinctions
+kɫamˈarɛ > klamˈarɛ	Neutralization of /ɫ, lʲ/ -> /l/
+STAGE 2: CONTINENTAL ROMANCE
+klamˈarɛ > kʎamˈarɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: GALLO-ROMANCE
+kʎamˈarɛ > kʎamˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kʎamˈaːrɛ > kʎamˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: ROMANSCH
+kʎamˈaːr > klamˈaːr	/ʎ/ -> /l/ after /p, k, ɡ, f/
+klamˈaːr > kləmˈaːr	Unstressed vowels are reduced to /ə/
+kləmˈaːr		Final form
+
+"KEY": /klˈaːwɛ̃ː/ <clāvem>
+	>ROMANSCH: /klˈaf/ <clav> (10 changes)
+klˈaːwɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ -> /β/
+klˈaːβɛ̃ː > klˈaβɛ̃	Loss of vowel length distinctions
+klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
+kʎˈaβɛ > kʎˈavɛ	/β/ -> /v/
+STAGE 3: GALLO-ROMANCE
+kʎˈavɛ > kʎˈaːvɛ	Lengthening of vowels in stressed, open syllables
+kʎˈaːvɛ > kʎˈaːv	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-RHAETIAN
+kʎˈaːv > kʎˈaːf	Final obstruent devoicing
+STAGE 5: ROMANSCH
+kʎˈaːf > kʎˈaf	Loss of Gallo-Romance vowel length except before /r/
+kʎˈaf > klˈaf	/ʎ/ -> /l/ after /p, k, ɡ, f/
+klˈaf		Final form
 
 "BODY": /kˈɔrpʊ̃ː/ <corpum>
 	>ROMANSCH: /kˈɔːrp/ <corp> (5 changes)

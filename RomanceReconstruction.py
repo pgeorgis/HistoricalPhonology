@@ -1362,7 +1362,7 @@ def GalloRhaetian(word):
 def Oil(word):
     word.set_stage('Oïl')
 
-    # palatal consonant causes following stressed /e/ in open syllable to raise to /i/
+    # Palatal consonant causes following stressed /e/ in open syllable to raise to /i/
     word.sub_syl(r'([ʣʦʤʧʒʃɲʎ]|.ʲ)ˈ[eɛ]', r'\1ˈi', syl_type='OPEN', description='/e/ raises to /i/ in open syllables after palatal consonant')
 
     # lenition of final postvocalic coronal stops
@@ -1610,9 +1610,6 @@ def Oil(word):
     #/ae̯/ -> /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ -> /ɛ/')
 
-    #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
-    word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
-
     #Lenition of pre-consonantal /ð, ɣ/ -> /j/
     word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
     
@@ -1650,6 +1647,9 @@ def OldFrench(word):
 
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
+
+    #Post-tonic /a/ -> /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
+    word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ -> /ə/')
 
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')

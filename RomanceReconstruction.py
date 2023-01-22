@@ -2250,7 +2250,9 @@ def Ligurian(word):
     )
 
     # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
-    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmnɲŋ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
+    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
+    # /n/ -> /ŋ/ instead in this context
+    word.sub(r'(ˈ[aeɛəioɔøuy])n([aeɛəioɔøuy])', r'\1ŋ\2', description='/n/ -> /ŋ/ intervocalically after short stressed vowels')
     # Short stressed vowels lengthen before single consonants 
     word.sub(r'(ˈ[aeɛəioɔøuy])([zʒr])([aeɛəioɔøuy]|$)', r'\1ː\2\3', description='Short stressed vowels lengthen before single consonants ')
 
@@ -2270,6 +2272,17 @@ def Ligurian(word):
     # Loss of /l, r/ in syllable coda (not when geminated)
     # Compensatory lengthening of preceding vowel (if not already long)
     word.sub('ː?[lr](?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel')
+
+    # /r/ deletes in word-medial syllable onsets
+    word.sub(r'([aeɛəioɔøuy].*)r(?=ˈ?[aeɛəioɔøuy])', r'\1', description='/r/ deletes in word-medial syllable onsets')
+    #word.sub_syl('(?<!^)r', '', syl_type='ALL', description='/r/ deletes in word-medial syllable onsets')
+
+    #Resolution of hiatus
+    word.multisub(
+        patterns=[r'oˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?'],
+        repls=[r'wˈ\1ː', 'ˈɛː'],
+        description='Resolution of hiatus'
+    )
 
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')

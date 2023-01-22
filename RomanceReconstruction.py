@@ -122,9 +122,6 @@ def ItaloWesternRomance(word):
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
 
-    #/pl, fl/ -> /pʎ, fʎ/
-    word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
-
     #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
     word.sub(r'([sz])j', r'\1ʲ', description='Palatalization before /j/: /s, z/ -> /sʲ, zʲ/')
 
@@ -154,6 +151,9 @@ def ItaloWesternRomance(word):
 def WesternRomance(word):
     
     word.set_stage('Western Romance')
+
+    #/pl, fl/ -> /pʎ, fʎ/
+    word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
 
     #/kw, ɡw/ -> /k, ɡ/
     word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before front vowels')
@@ -2298,8 +2298,8 @@ def ItaloDalmatian(word):
     #/j/ -> /ʤ/ before stressed vowels
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ -> /ʤ/ before stressed /i/')
 
-    #/l/ palatalizes to /ʎ/ after /k, g, p, b, f/
-    word.sub('(?<=[kɡpbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after /k, ɡ, p, b, f/') 
+    #/l/ palatalizes to /ʎ/ after labials /p, b, f/
+    word.sub('(?<=[pbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after labials /p, b, f/') 
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.multisub(

@@ -2237,6 +2237,10 @@ def Ligurian(word):
     # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
     word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
 
+    # Loss of /l/ in syllable coda (not when geminated)
+    # Compensatory lengthening of preceding vowel (if not already long)
+    word.sub('ː?l(?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l/ in syllable coda and compensatory lengthening of preceding vowel')
+    
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 

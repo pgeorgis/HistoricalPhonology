@@ -2214,8 +2214,15 @@ def Ligurian(word):
 
     word.sub('ʦʲ', 's')
 
+    #Monophthongization: /je, wo/ -> /eː, ø/
+    word.multisub(
+        patterns=[r'j(ˈ)?e', r'w(ˈ)?o'],
+        repls=[r'\1eː', r'\1ø'],
+        description='Monophthongization: /je, wo/ -> /eː, ø/'
+    )
+
     # Most single consonants geminated intervocalically after short vowels (not /z, r/)
-    word.sub(r'([aeɛəioɔuy])([pbtdkɡʤsʃʒlʎmnɲŋ])(ˈ?[aeɛəioɔuy])', r'\1\2\2\3', description='All single consonants geminated intervocalically')
+    word.sub(r'([aeɛəioɔøuy])([pbtdkɡʤsʃʒlʎmnɲŋ])(ˈ?[aeɛəioɔøuy])', r'\1\2\2\3', description='All single consonants geminated intervocalically')
 
     # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
     word.multisub(

@@ -257,7 +257,7 @@ def WesternRomance(word):
     return word
 
 
-def GalloRomance(word):
+def GalloRomance(word, ligurian=False):
     
     word.set_stage('Gallo-Romance')
 
@@ -318,7 +318,13 @@ def GalloRomance(word):
     word.sub('(?<=[aeɛəioɔuː])ʦ(?=ʲ?ˈ?[aeɛəioɔujwrl])', 'ʣ', description='/ʦ/ -> /ʣ/ intervocalically')
 
     #Loss of final unstressed vowels except /a/
-    word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+    #Occurs in all Gallo-Romance EXCEPT Ligurian
+    if not ligurian:
+        word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+    #In Ligurian varieties, final vowels /e, o/ are lost only following /n, l, r/
+    else:
+        word.sub(r'(?<=[^wnrl])([nlr])[eɛioɔu]$', r'\1', description='Ligurian: final vowels lost after /n, l, r/')
+
     
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
@@ -3022,8 +3028,8 @@ def Latin2Neapolitan(word, **kwargs):
 def Latin2Italian(word, **kwargs):
     return Italian(Latin2ItaloDalmatian(word, **kwargs))
 
-def Latin2GalloRomance(word, **kwargs):
-    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
+def Latin2GalloRomance(word, ligurian=False, **kwargs):
+    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)), ligurian=ligurian)
 
 def Latin2Piedmontese(word, **kwargs):
     return Piedmontese(GalloItalic(Latin2GalloRomance(word, **kwargs)))
@@ -3032,7 +3038,7 @@ def Latin2Lombard(word, **kwargs):
     return Lombard(GalloItalic(Latin2GalloRomance(word, **kwargs)))
 
 def Latin2Ligurian(word, **kwargs):
-    return Ligurian(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+    return Ligurian(GalloItalic(Latin2GalloRomance(word, ligurian=True, **kwargs)))
 
 def Latin2Venetian(word, **kwargs):
     return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))

@@ -154,7 +154,7 @@ def ItaloWesternRomance(word, italy=False):
 
     return word
 
-def WesternRomance(word):
+def WesternRomance(word, italy=False):
     
     word.set_stage('Western Romance')
 
@@ -246,7 +246,8 @@ def WesternRomance(word):
     )
 
     #Word-initial epenthesis /sC/ -> /esC/
-    word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
+    if not italy:
+        word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
 
     #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/') 
@@ -3103,7 +3104,7 @@ def Latin2Italian(word, **kwargs):
     return Italian(Latin2ItaloDalmatian(word, **kwargs))
 
 def Latin2GalloRomance(word, italy=False, ligurian=False, **kwargs):
-    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, italy=italy, **kwargs)), ligurian=ligurian)
+    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, italy=italy, **kwargs), italy=italy), ligurian=ligurian)
 
 def Latin2Piedmontese(word, **kwargs):
     return Piedmontese(LombardPiedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs))))

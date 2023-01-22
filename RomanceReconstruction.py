@@ -2227,6 +2227,9 @@ def Ligurian(word):
     # /ʎ/ -> /ʤ/
     word.sub('ʎ', 'ʤ')
 
+    # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
+    word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
+
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 

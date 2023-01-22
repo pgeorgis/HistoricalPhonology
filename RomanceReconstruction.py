@@ -2139,9 +2139,6 @@ def GalloItalic(word):
     # /aw/ -> /ɔ/
     word.sub('ˈaw', 'ˈɔ')
 
-    # Loss of remaining palatalization (except /ʦʲ/)
-    word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
-
     # /u/ fronted to /y/
     word.sub(r'u', r'y', description='/u/ fronted to /y/')
 
@@ -2157,6 +2154,14 @@ def GalloItalic(word):
 
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    return word
+
+def LombardPiedmontese(word):
+    word.set_stage('Lombard-Piedmontese')
+
+    # Loss of remaining palatalization (except /ʦʲ/)
+    word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 
     return word
 
@@ -2226,6 +2231,9 @@ def Ligurian(word):
         description='/o/ fronted to /u/ before palatals'
     )
 
+    # /zʲ/ -> /ʒ/
+    word.sub('zʲ', 'ʒ')
+
     # Spirantization: /ʤ, ʦʲ/ -> /z, s/
     # /ʤ/ ->  /z/ does not occur before /a/ (seems suspicious..?)
     word.multisub(
@@ -2241,8 +2249,10 @@ def Ligurian(word):
         description='Monophthongization: /je, wo/ -> /eː, ø/'
     )
 
-    # Most single consonants geminated intervocalically following short stressed vowel (not /z, r/)
-    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃʒlʎmnɲŋ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
+    # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
+    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmnɲŋ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
+    # Short stressed vowels lengthen before single consonants 
+    word.sub(r'(ˈ[aeɛəioɔøuy])([zʒr])([aeɛəioɔøuy]|$)', r'\1ː\2\3', description='Short stressed vowels lengthen before single consonants ')
 
     # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
     word.multisub(
@@ -2257,9 +2267,9 @@ def Ligurian(word):
     # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
     word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
 
-    # Loss of /l/ in syllable coda (not when geminated)
+    # Loss of /l, r/ in syllable coda (not when geminated)
     # Compensatory lengthening of preceding vowel (if not already long)
-    word.sub('ː?l(?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l/ in syllable coda and compensatory lengthening of preceding vowel')
+    word.sub('ː?[lr](?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel')
 
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
@@ -3083,10 +3093,10 @@ def Latin2GalloRomance(word, italy=False, ligurian=False, **kwargs):
     return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, italy=italy, **kwargs)), ligurian=ligurian)
 
 def Latin2Piedmontese(word, **kwargs):
-    return Piedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs)))
+    return Piedmontese(LombardPiedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs))))
 
 def Latin2Lombard(word, **kwargs):
-    return Lombard(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs)))
+    return Lombard(LombardPiedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs))))
 
 def Latin2Ligurian(word, **kwargs):
     return Ligurian(GalloItalic(Latin2GalloRomance(word, italy=True, ligurian=True, **kwargs)))

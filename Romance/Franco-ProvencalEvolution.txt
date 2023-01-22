@@ -1,4 +1,4 @@
-FRANCO-PROVENÇAL: 7.1% [16/226] (average 5.3 changes)
+FRANCO-PROVENÇAL: 12.4% [28/226] (average 6.1 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>FRANCO-PROVENÇAL: */ˈalma/ - /ˈɔʁma/ <ârma>
@@ -38,20 +38,6 @@ STAGE 2: OÏL
 STAGE 3: FRANCO-PROVENÇAL
 ʤˈi > ʒˈi	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 ʒˈi		Final form
-
-"THIN": /fˈiːnũː/ <*fīnum>
-	>FRANCO-PROVENÇAL: */fˈĩn/ - /fˈĩ/ <fin>
-fˈiːnũː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnũː > fˈinũ	Loss of vowel length distinctions
-fˈinũ > fˈinu	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-fˈinu > fˈiːnu	Lengthening of vowels in stressed, open syllables
-fˈiːnu > fˈiːn	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL
-fˈiːn > fˈin	Loss of Gallo-Romance vowel length
-fˈin > fˈĩn	Vowel nasalization
-fˈĩn		Final form
 
 "SHE": /ˈɪlʲlʲei/ <*illei>
 	>FRANCO-PROVENÇAL: */ˈelʎ/ - /lˈɛ~ʎˈɛ/ <lè~lyè>
@@ -153,7 +139,7 @@ STAGE 5: OÏL
 ɛstˈa		Final form
 
 "LAMB": /aŋnˈɛlʲlʲʊ̃ː/ <agnellum>
-	>FRANCO-PROVENÇAL: */ãɲˈɛl/ - /aɲˈel/ <agnél>
+	>FRANCO-PROVENÇAL: */aɲˈɛl/ - /aɲˈel/ <agnél>
 aŋnˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aŋnˈɛlʲlʲʊ̃ː > aŋnˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
@@ -166,7 +152,9 @@ aɲˈɛllo > aɲˈɛll	Loss of final unstressed vowels except /a/
 STAGE 4: OÏL
 aɲˈɛll > ãɲˈɛll	Vowel nasalization
 ãɲˈɛll > ãɲˈɛl	De-geminate consonants
-ãɲˈɛl		Final form
+STAGE 5: FRANCO-PROVENÇAL
+ãɲˈɛl > aɲˈɛl	Denasalization of nasal vowels in open syllables
+aɲˈɛl		Final form
 
 "DAWN": /ˈaɫbãː/ <albam>
 	>FRANCO-PROVENÇAL: */ˈalba/ - /ˈɔʁba/ <ârba>
@@ -213,7 +201,7 @@ STAGE 4: FRANCO-PROVENÇAL
 ˈaltʁe		Final form
 
 "RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
-	>FRANCO-PROVENÇAL: */ãnˈɛl/ - /anˈel/ <anél>
+	>FRANCO-PROVENÇAL: */anˈɛl/ - /anˈel/ <anél>
 aːnˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
@@ -226,10 +214,12 @@ anˈɛllo > anˈɛll	Loss of final unstressed vowels except /a/
 STAGE 4: OÏL
 anˈɛll > ãnˈɛll	Vowel nasalization
 ãnˈɛll > ãnˈɛl	De-geminate consonants
-ãnˈɛl		Final form
+STAGE 5: FRANCO-PROVENÇAL
+ãnˈɛl > anˈɛl	Denasalization of nasal vowels in open syllables
+anˈɛl		Final form
 
 "YEAR": /ˈannʊ̃ː/ <annum>
-	>FRANCO-PROVENÇAL: */ˈãn/ - /jˈɑ̃/ <an>
+	>FRANCO-PROVENÇAL: */ˈɑ̃/ - /jˈɑ̃/ <an>
 ˈannʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈannʊ̃ː > ˈannʊ	Loss of vowel nasalization
@@ -240,7 +230,10 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: OÏL
 ˈann > ˈãnn	Vowel nasalization
 ˈãnn > ˈãn	De-geminate consonants
-ˈãn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+ˈãn > ˈã	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ˈã > ˈɑ̃	/ã/ -> /ɑ̃/
+ˈɑ̃		Final form
 
 "BEE": /ˈapɛ̃ː/ <apem>
 	>FRANCO-PROVENÇAL: */ˈaf/ - /ˈɔvə/ <âve>
@@ -441,7 +434,7 @@ bˈɛll > bˈɛl	De-geminate consonants
 bˈɛl		Final form
 
 "WELL (ADV)": /bˈɛnɛ/ <bene>
-	>FRANCO-PROVENÇAL: */bjˈẽn/ - /bˈɛ̃/ <ben>
+	>FRANCO-PROVENÇAL: */bjˈẽ/ - /bˈɛ̃/ <ben>
 bˈɛnɛ		Etymon
 STAGE 1: GALLO-ROMANCE
 bˈɛnɛ > bjˈenɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
@@ -450,7 +443,9 @@ bjˈeːnɛ > bjˈeːn	Loss of final unstressed vowels except /a/
 STAGE 2: OÏL
 bjˈeːn > bjˈen	Loss of Gallo-Romance vowel length
 bjˈen > bjˈẽn	Vowel nasalization
-bjˈẽn		Final form
+STAGE 3: FRANCO-PROVENÇAL
+bjˈẽn > bjˈẽ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+bjˈẽ		Final form
 
 "DRINK": /bˈɪbɛrɛ/ <bibere>
 	>FRANCO-PROVENÇAL: */bˈejvʁe/ - /bˈɛðə/ <bêre>
@@ -469,22 +464,8 @@ STAGE 4: FRANCO-PROVENÇAL
 bˈejvre > bˈejvʁe	/r/ -> /ʁ/
 bˈejvʁe		Final form
 
-"WHITE": /blˈaŋkʊ̃ː/ <blancum>
-	>FRANCO-PROVENÇAL: */blˈãŋ/ - /blˈɑ̃/ <blanc>
-blˈaŋkʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-blˈaŋkʊ > blˈaŋko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALLO-ROMANCE
-blˈaŋko > blˈaŋk	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL
-blˈaŋk > blˈaŋ	Final /ŋk/ reduces to /ŋ/
-blˈaŋ > blˈãŋ	Vowel nasalization
-blˈãŋ		Final form
-
 "GOOD (F.SG)": /bˈɔnãː/ <bonam>
-	>FRANCO-PROVENÇAL: */bwˈõna/ - /bˈɔna/ <bonna>
+	>FRANCO-PROVENÇAL: */bwˈona/ - /bˈɔna/ <bonna>
 bˈɔnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnãː > bˈɔnã	Loss of vowel length distinctions
@@ -495,10 +476,12 @@ bwˈona > bwˈoːna	Lengthening of vowels in stressed, open syllables
 STAGE 3: OÏL
 bwˈoːna > bwˈona	Loss of Gallo-Romance vowel length
 bwˈona > bwˈõna	Vowel nasalization
-bwˈõna		Final form
+STAGE 4: FRANCO-PROVENÇAL
+bwˈõna > bwˈona	Denasalization of nasal vowels in open syllables
+bwˈona		Final form
 
 "GOOD (F.PL)": /bˈɔnaːs/ <bonās>
-	>FRANCO-PROVENÇAL: */bwˈõnɑs/ - /bˈɔnə/ <bonnes>
+	>FRANCO-PROVENÇAL: */bwˈonɑs/ - /bˈɔnə/ <bonnes>
 bˈɔnaːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnaːs > bˈɔnas	Loss of vowel length distinctions
@@ -509,20 +492,24 @@ STAGE 3: OÏL
 bwˈoːnas > bwˈonas	Loss of Gallo-Romance vowel length
 bwˈonas > bwˈõnas	Vowel nasalization
 bwˈõnas > bwˈõnɑs	/a/ -> /ɑ/ before /s/
-bwˈõnɑs		Final form
+STAGE 4: FRANCO-PROVENÇAL
+bwˈõnɑs > bwˈonɑs	Denasalization of nasal vowels in open syllables
+bwˈonɑs		Final form
 
 "GOOD (M.PL)": /bɔnˈoːs/ <bonōs>
-	>FRANCO-PROVENÇAL: */bɔ̃nˈows/ - /bˈɔ̃/ <bons>
+	>FRANCO-PROVENÇAL: */bɔnˈows/ - /bˈɔ̃/ <bons>
 bɔnˈoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bɔnˈoːs > bɔnˈos	Loss of vowel length distinctions
 STAGE 2: OÏL
 bɔnˈos > bɔnˈows	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant
 bɔnˈows > bɔ̃nˈows	Vowel nasalization
-bɔ̃nˈows		Final form
+STAGE 3: FRANCO-PROVENÇAL
+bɔ̃nˈows > bɔnˈows	Denasalization of nasal vowels in open syllables
+bɔnˈows		Final form
 
 "GOOD (M.SG)": /bˈɔnʊ̃ː/ <bonum>
-	>FRANCO-PROVENÇAL: */bwˈõn/ - /bˈɔ̃/ <bon>
+	>FRANCO-PROVENÇAL: */bwˈõ/ - /bˈɔ̃/ <bon>
 bˈɔnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnʊ̃ː > bˈɔnʊ	Loss of vowel nasalization
@@ -535,7 +522,9 @@ bwˈoːno > bwˈoːn	Loss of final unstressed vowels except /a/
 STAGE 4: OÏL
 bwˈoːn > bwˈon	Loss of Gallo-Romance vowel length
 bwˈon > bwˈõn	Vowel nasalization
-bwˈõn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+bwˈõn > bwˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+bwˈõ		Final form
 
 "MOUTH": /bˈʊkkãː/ <bucca>
 	>FRANCO-PROVENÇAL: */bˈoʃa/ - /bˈɔʃi/ <boche>
@@ -619,7 +608,7 @@ STAGE 6: FRANCO-PROVENÇAL
 ʃˈal		Final form
 
 "CHANGE": /kambiˈaːrɛ/ <cambiāre>
-	>FRANCO-PROVENÇAL: */ʃãmʒjˈɛʁ/ - /ʃĩʒjˈe/ <changiér>
+	>FRANCO-PROVENÇAL: */ʃɑ̃ʒjˈɛʁ/ - /ʃĩʒjˈe/ <changiér>
 kambiˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kambiˈaːrɛ > kambiˈarɛ	Loss of vowel length distinctions
@@ -638,31 +627,13 @@ cambʲˈaːr > ʧambʲˈaːr	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
 ʧamʤjˈɛr > ʧãmʤjˈɛr	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
 ʧãmʤjˈɛr > ʃãmʒjˈɛr	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʃãmʒjˈɛr > ʃãmʒjˈɛʁ	/r/ -> /ʁ/
-ʃãmʒjˈɛʁ		Final form
-
-"CHAMBER": /kˈamɛrãː/ <cameram>
-	>FRANCO-PROVENÇAL: */ʃˈãmbʁa/ - /ʃˈɑ̃bʁa/ <chambra>
-kˈamɛrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈamɛrãː > kˈamɛrã	Loss of vowel length distinctions
-kˈamɛrã > kˈamɛra	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-kˈamɛra > kˈamra	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-kˈamra > kˈambra	Insertion of homorganic stop between nasal and /r/
-STAGE 4: GALLO-RHAETIAN
-kˈambra > cˈambra	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa, ja/
-STAGE 5: OÏL
-cˈambra > ʧˈambra	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
-ʧˈambra > ʧˈãmbra	Vowel nasalization
-STAGE 6: FRANCO-PROVENÇAL
-ʧˈãmbra > ʃˈãmbra	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʃˈãmbra > ʃˈãmbʁa	/r/ -> /ʁ/
-ʃˈãmbʁa		Final form
+ʃãmʒjˈɛr > ʃãʒjˈɛr	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ʃãʒjˈɛr > ʃɑ̃ʒjˈɛr	/ã/ -> /ɑ̃/
+ʃɑ̃ʒjˈɛr > ʃɑ̃ʒjˈɛʁ	/r/ -> /ʁ/
+ʃɑ̃ʒjˈɛʁ		Final form
 
 "DOG": /kˈanɛ̃ː/ <canem>
-	>FRANCO-PROVENÇAL: */ʃjˈɛ̃n/ - /ʃˈĩ/ <chin>
+	>FRANCO-PROVENÇAL: */ʃjˈɛ̃/ - /ʃˈĩ/ <chin>
 kˈanɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈanɛ̃ː > kˈanɛ̃	Loss of vowel length distinctions
@@ -679,10 +650,11 @@ cˈaːn > ʧˈaːn	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
 ʧjˈɛn > ʧjˈɛ̃n	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
 ʧjˈɛ̃n > ʃjˈɛ̃n	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʃjˈɛ̃n		Final form
+ʃjˈɛ̃n > ʃjˈɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ʃjˈɛ̃		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
-	>FRANCO-PROVENÇAL: */ʃˈãn/ - /sˈɑ̃/ <chant>
+	>FRANCO-PROVENÇAL: */ʃˈɑ̃/ - /sˈɑ̃/ <chant>
 kˈantʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈantʊ̃ː > kˈantʊ	Loss of vowel nasalization
@@ -697,8 +669,10 @@ cˈant > ʧˈant	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
 ʧˈant > ʧˈãnt	Vowel nasalization
 STAGE 6: FRANCO-PROVENÇAL
 ʧˈãnt > ʃˈãnt	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʃˈãnt > ʃˈãn	Loss of final /t/
-ʃˈãn		Final form
+ʃˈãnt > ʃˈãt	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ʃˈãt > ʃˈɑ̃t	/ã/ -> /ɑ̃/
+ʃˈɑ̃t > ʃˈɑ̃	Loss of final /t/
+ʃˈɑ̃		Final form
 
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
 	>FRANCO-PROVENÇAL: */ʃavˈel/ - /ʃəvˈel/ <chevél>
@@ -870,7 +844,7 @@ STAGE 6: FRANCO-PROVENÇAL
 ʃɑstˈɛl		Final form
 
 "CHAIN": /katˈeːnãː/ <catēnam>
-	>FRANCO-PROVENÇAL: */ʃaˈẽjna/ - /ʃˈɔnə/ <châne>
+	>FRANCO-PROVENÇAL: */ʃaˈejna/ - /ʃˈɔnə/ <châne>
 katˈeːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 katˈeːnãː > katˈenã	Loss of vowel length distinctions
@@ -890,7 +864,8 @@ caðˈeːna > ʧaðˈeːna	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
 ʧaðˈẽjna > ʧaˈẽjna	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 STAGE 6: FRANCO-PROVENÇAL
 ʧaˈẽjna > ʃaˈẽjna	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʃaˈẽjna		Final form
+ʃaˈẽjna > ʃaˈejna	Denasalization of nasal vowels in open syllables
+ʃaˈejna		Final form
 
 "THING": /kˈau̯sãː/ <causam>
 	>FRANCO-PROVENÇAL: */ʃˈɔːza/ - /ʃˈøza~ʃwˈeza/ <chösa~chuesa>
@@ -913,7 +888,7 @@ STAGE 6: FRANCO-PROVENÇAL
 ʃˈɔːza		Final form
 
 "HUNDRED": /kˈɛntʊ̃ː/ <centum>
-	>FRANCO-PROVENÇAL: */sˈɛ̃n/ - /sˈɑ̃/ <cent>
+	>FRANCO-PROVENÇAL: */sˈɛ̃/ - /sˈɑ̃/ <cent>
 kˈɛntʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɛntʊ̃ː > kˈɛntʊ	Loss of vowel nasalization
@@ -929,8 +904,9 @@ STAGE 5: OÏL
 ʦˈɛnt > ʦˈɛ̃nt	Vowel nasalization
 STAGE 6: FRANCO-PROVENÇAL
 ʦˈɛ̃nt > sˈɛ̃nt	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-sˈɛ̃nt > sˈɛ̃n	Loss of final /t/
-sˈɛ̃n		Final form
+sˈɛ̃nt > sˈɛ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+sˈɛ̃t > sˈɛ̃	Loss of final /t/
+sˈɛ̃		Final form
 
 "CHERRY": /kɛrˈɛsiãː/ <ceresiam>
 	>FRANCO-PROVENÇAL: */sɛʁˈiza/ - /seʁˈizə/ <cerise>
@@ -958,7 +934,7 @@ sɛrˈiza > sɛʁˈiza	/r/ -> /ʁ/
 sɛʁˈiza		Final form
 
 "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
-	>FRANCO-PROVENÇAL: */kʎãmˈaʁ/ - /klamˈa/ <clamar>
+	>FRANCO-PROVENÇAL: */kʎamˈaʁ/ - /klamˈa/ <clamar>
 kɫaːmˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɫaːmˈaːrɛ > kɫamˈarɛ	Loss of vowel length distinctions
@@ -972,8 +948,9 @@ STAGE 4: OÏL
 kʎamˈaːr > kʎamˈar	Loss of Gallo-Romance vowel length
 kʎamˈar > kʎãmˈar	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-kʎãmˈar > kʎãmˈaʁ	/r/ -> /ʁ/
-kʎãmˈaʁ		Final form
+kʎãmˈar > kʎamˈar	Denasalization of nasal vowels in open syllables
+kʎamˈar > kʎamˈaʁ	/r/ -> /ʁ/
+kʎamˈaʁ		Final form
 
 "KEY": /klˈaːwɛ̃ː/ <clāvem>
 	>FRANCO-PROVENÇAL: */kʎˈaf/ - /kjˈɔ/ <cllâf>
@@ -1182,20 +1159,6 @@ STAGE 6: FRANCO-PROVENÇAL
 dˈiʦ > dˈis	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 dˈis		Final form
 
-"TOOTH": /dˈɛntɛ̃ː/ <dentem>
-	>FRANCO-PROVENÇAL: */dˈɛ̃n/ - /dˈɛ̃/ <dent>
-dˈɛntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
-dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-dˈɛntɛ > dˈɛnt	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL
-dˈɛnt > dˈɛ̃nt	Vowel nasalization
-STAGE 4: FRANCO-PROVENÇAL
-dˈɛ̃nt > dˈɛ̃n	Loss of final /t/
-dˈɛ̃n		Final form
-
 "GOD": /dˈeʊs/ <deus>
 	>FRANCO-PROVENÇAL: */dˈes/ - /dˈiw/ <diu>
 dˈeʊs		Etymon
@@ -1282,7 +1245,7 @@ STAGE 4: FRANCO-PROVENÇAL
 ʒˈoʁn		Final form
 
 "LADY": /dˈɔmɪnãː/ <dominam>
-	>FRANCO-PROVENÇAL: */dˈɔ̃ma/ - /dˈama/ <dama>
+	>FRANCO-PROVENÇAL: */dˈɔma/ - /dˈama/ <dama>
 dˈɔmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɔmɪnãː > dˈɔmɪnã	Loss of vowel length distinctions
@@ -1295,7 +1258,9 @@ dˈɔmna > dˈɔmma	Nasal assimilation: /mn/ -> /mm/
 STAGE 4: OÏL
 dˈɔmma > dˈɔ̃mma	Vowel nasalization
 dˈɔ̃mma > dˈɔ̃ma	De-geminate consonants
-dˈɔ̃ma		Final form
+STAGE 5: FRANCO-PROVENÇAL
+dˈɔ̃ma > dˈɔma	Denasalization of nasal vowels in open syllables
+dˈɔma		Final form
 
 "SLEEP": /dɔrmˈiːrɛ/ <dormīre>
 	>FRANCO-PROVENÇAL: */dɔʁmˈiʁ/ - /dʁɔmˈi/ <dormir>
@@ -1312,7 +1277,7 @@ dɔrmˈir > dɔʁmˈiʁ	/r/ -> /ʁ/
 dɔʁmˈiʁ		Final form
 
 "DRAGON": /drakˈoːnɛ̃ː/ <dracōnem>
-	>FRANCO-PROVENÇAL: */dʁaɡˈõn/ - /dʁaɡˈɔ̃/ <dragon>
+	>FRANCO-PROVENÇAL: */dʁaɡˈõ/ - /dʁaɡˈɔ̃/ <dragon>
 drakˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 drakˈoːnɛ̃ː > drakˈonɛ̃	Loss of vowel length distinctions
@@ -1326,8 +1291,9 @@ STAGE 4: OÏL
 draɡˈoːn > draɡˈon	Loss of Gallo-Romance vowel length
 draɡˈon > draɡˈõn	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-draɡˈõn > dʁaɡˈõn	/r/ -> /ʁ/
-dʁaɡˈõn		Final form
+draɡˈõn > draɡˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+draɡˈõ > dʁaɡˈõ	/r/ -> /ʁ/
+dʁaɡˈõ		Final form
 
 "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
 	>FRANCO-PROVENÇAL: */dˈols/ - /dˈows/ <dóuz>
@@ -1423,7 +1389,7 @@ fˈalso > fˈals	Loss of final unstressed vowels except /a/
 fˈals		Final form
 
 "HUNGER": /fˈamɛ̃ː/ <famem>
-	>FRANCO-PROVENÇAL: */fˈãjm/ - /fˈɑ̃/ <fam>
+	>FRANCO-PROVENÇAL: */fˈɑ̃jm/ - /fˈɑ̃/ <fam>
 fˈamɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
@@ -1435,7 +1401,9 @@ STAGE 3: OÏL
 fˈaːm > fˈam	Loss of Gallo-Romance vowel length
 fˈam > fˈajm	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 fˈajm > fˈãjm	Vowel nasalization
-fˈãjm		Final form
+STAGE 4: FRANCO-PROVENÇAL
+fˈãjm > fˈɑ̃jm	/ã/ -> /ɑ̃/
+fˈɑ̃jm		Final form
 
 "DO": /fˈarɛ/ <fare>
 	>FRANCO-PROVENÇAL: */fˈaʁ/ - /fˈɔðə/ <fâre>
@@ -1450,7 +1418,7 @@ fˈar > fˈaʁ	/r/ -> /ʁ/
 fˈaʁ		Final form
 
 "FLOUR": /farˈiːnãː/ <farīnam>
-	>FRANCO-PROVENÇAL: */faʁˈĩna/ - /faʁˈena/ <farena>
+	>FRANCO-PROVENÇAL: */faʁˈina/ - /faʁˈena/ <farena>
 farˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 farˈiːnãː > farˈinã	Loss of vowel length distinctions
@@ -1461,8 +1429,9 @@ STAGE 3: OÏL
 farˈiːna > farˈina	Loss of Gallo-Romance vowel length
 farˈina > farˈĩna	Vowel nasalization
 STAGE 4: FRANCO-PROVENÇAL
-farˈĩna > faʁˈĩna	/r/ -> /ʁ/
-faʁˈĩna		Final form
+farˈĩna > farˈina	Denasalization of nasal vowels in open syllables
+farˈina > faʁˈina	/r/ -> /ʁ/
+faʁˈina		Final form
 
 "FATE": /fˈaːtãː/ <fātam>
 	>FRANCO-PROVENÇAL: */fˈɛa/ - /fˈajə/ <faye>
@@ -1483,7 +1452,7 @@ fˈɛða > fˈɛa	Loss of dental fricatives /θ, ð/ and vowel shifts around del
 fˈɛa		Final form
 
 "WOMAN": /fˈeːmɪnãː/ <fēminam>
-	>FRANCO-PROVENÇAL: */fˈãma/ - /fˈɛna/ <fèna>
+	>FRANCO-PROVENÇAL: */fˈama/ - /fˈɛna/ <fèna>
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈeːmɪnãː > fˈemɪnã	Loss of vowel length distinctions
@@ -1497,7 +1466,9 @@ STAGE 4: OÏL
 fˈemma > fˈẽmma	Vowel nasalization
 fˈẽmma > fˈãmma	Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/
 fˈãmma > fˈãma	De-geminate consonants
-fˈãma		Final form
+STAGE 5: FRANCO-PROVENÇAL
+fˈãma > fˈama	Denasalization of nasal vowels in open syllables
+fˈama		Final form
 
 "IRON": /fˈɛrrʊ̃ː/ <ferrum>
 	>FRANCO-PROVENÇAL: */fˈɛʁ/ - /fˈeʁ/ <fér>
@@ -1577,22 +1548,8 @@ STAGE 5: FRANCO-PROVENÇAL
 fˈilʦ > fˈils	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 fˈils		Final form
 
-"END": /fˈiːnɛ̃ː/ <fīnem>
-	>FRANCO-PROVENÇAL: */fˈĩn/ - /fˈĩ/ <fin>
-fˈiːnɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
-fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-fˈinɛ > fˈiːnɛ	Lengthening of vowels in stressed, open syllables
-fˈiːnɛ > fˈiːn	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL
-fˈiːn > fˈin	Loss of Gallo-Romance vowel length
-fˈin > fˈĩn	Vowel nasalization
-fˈĩn		Final form
-
 "FLAME": /fɫˈammãː/ <flammam>
-	>FRANCO-PROVENÇAL: */fʎˈãma/ - /flˈama/ <flama>
+	>FRANCO-PROVENÇAL: */fʎˈama/ - /flˈama/ <flama>
 fɫˈammãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fɫˈammãː > fɫˈammã	Loss of vowel length distinctions
@@ -1603,7 +1560,9 @@ flˈamma > fʎˈamma	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: OÏL
 fʎˈamma > fʎˈãmma	Vowel nasalization
 fʎˈãmma > fʎˈãma	De-geminate consonants
-fʎˈãma		Final form
+STAGE 4: FRANCO-PROVENÇAL
+fʎˈãma > fʎˈama	Denasalization of nasal vowels in open syllables
+fʎˈama		Final form
 
 "FLOWER": /fɫˈoːrɛ̃ː/ <flōrem>
 	>FRANCO-PROVENÇAL: */fʎˈowʁ/ - /flˈøʁ/ <flör>
@@ -1732,7 +1691,7 @@ frˈij > fʁˈij	/r/ -> /ʁ/
 fʁˈij		Final form
 
 "SMOKE": /fuːmˈaːtãː/ <fūmātam>
-	>FRANCO-PROVENÇAL: */fỹmˈɛa/ - /fumjˈeʁ/ <fumiére>
+	>FRANCO-PROVENÇAL: */fymˈɛa/ - /fumjˈeʁ/ <fumiére>
 fuːmˈaːtãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fuːmˈaːtãː > fumˈatã	Loss of vowel length distinctions
@@ -1749,7 +1708,9 @@ fumˈae̯ða > fymˈae̯ða	/u/ -> /y/
 fymˈae̯ða > fỹmˈae̯ða	Vowel nasalization
 fỹmˈae̯ða > fỹmˈɛða	/ae̯/ -> /ɛ/
 fỹmˈɛða > fỹmˈɛa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-fỹmˈɛa		Final form
+STAGE 5: FRANCO-PROVENÇAL
+fỹmˈɛa > fymˈɛa	Denasalization of nasal vowels in open syllables
+fymˈɛa		Final form
 
 "YELLOW": /ɡˈaɫbɪnʊ̃ː/ <galbinum>
 	>FRANCO-PROVENÇAL: */ʒˈaln/ - /ʣˈono/ <jhôno>
@@ -1772,27 +1733,8 @@ STAGE 6: FRANCO-PROVENÇAL
 ʤˈaln > ʒˈaln	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 ʒˈaln		Final form
 
-"PEOPLE": /ɡˈɛntɛ̃ː/ <gentem>
-	>FRANCO-PROVENÇAL: */ʒˈɛ̃n/ - /ʒˈɛ̃/ <gent>
-ɡˈɛntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡˈɛntɛ̃ː > ɡˈɛntɛ̃	Loss of vowel length distinctions
-ɡˈɛntɛ̃ > ɡˈɛntɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-ɡˈɛntɛ > ɡʲˈɛntɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-ɡʲˈɛntɛ > jˈɛntɛ	Palatalization: /gj~ɡʲ/ -> /j/
-STAGE 3: GALLO-ROMANCE
-jˈɛntɛ > jˈɛnt	Loss of final unstressed vowels except /a/
-jˈɛnt > ʤˈɛnt	Palatal fortition: /j/ -> /ʝ~ç/ -> /ʤ/
-STAGE 4: OÏL
-ʤˈɛnt > ʤˈɛ̃nt	Vowel nasalization
-STAGE 5: FRANCO-PROVENÇAL
-ʤˈɛ̃nt > ʒˈɛ̃nt	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʒˈɛ̃nt > ʒˈɛ̃n	Loss of final /t/
-ʒˈɛ̃n		Final form
-
 "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
-	>FRANCO-PROVENÇAL: */ʒɛ̃nˈojʎ/ - /ʒənˈuʎ/ <genoly>
+	>FRANCO-PROVENÇAL: */ʒɛnˈojʎ/ - /ʒənˈuʎ/ <genoly>
 ɡɛnˈʊkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
@@ -1817,10 +1759,11 @@ STAGE 6: OÏL
 ʤɛnˈojʎ > ʤɛ̃nˈojʎ	Vowel nasalization
 STAGE 7: FRANCO-PROVENÇAL
 ʤɛ̃nˈojʎ > ʒɛ̃nˈojʎ	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-ʒɛ̃nˈojʎ		Final form
+ʒɛ̃nˈojʎ > ʒɛnˈojʎ	Denasalization of nasal vowels in open syllables
+ʒɛnˈojʎ		Final form
 
 "BIG": /ɡrˈandɛ̃ː/ <grandem>
-	>FRANCO-PROVENÇAL: */ɡʁˈãjn/ - /ɡʁˈɑ̃/ <grant>
+	>FRANCO-PROVENÇAL: */ɡʁˈɑ̃jn/ - /ɡʁˈɑ̃/ <grant>
 ɡrˈandɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
@@ -1833,9 +1776,10 @@ STAGE 4: OÏL
 ɡrˈant > ɡrˈajnt	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 ɡrˈajnt > ɡrˈãjnt	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-ɡrˈãjnt > ɡʁˈãjnt	/r/ -> /ʁ/
-ɡʁˈãjnt > ɡʁˈãjn	Loss of final /t/
-ɡʁˈãjn		Final form
+ɡrˈãjnt > ɡrˈɑ̃jnt	/ã/ -> /ɑ̃/
+ɡrˈɑ̃jnt > ɡʁˈɑ̃jnt	/r/ -> /ʁ/
+ɡʁˈɑ̃jnt > ɡʁˈɑ̃jn	Loss of final /t/
+ɡʁˈɑ̃jn		Final form
 
 "THICK": /ɡrˈɔssʊ̃ː/ <grossum>
 	>FRANCO-PROVENÇAL: */ɡʁˈɔs/ - /ɡʁˈo/ <grôs>
@@ -1872,7 +1816,7 @@ ivˈɛrn > ivˈɛʁn	/r/ -> /ʁ/
 ivˈɛʁn		Final form
 
 "MAN": /hˈɔmoː/ <homō>
-	>FRANCO-PROVENÇAL: */wˈõm/ - /ˈomo/ <homo>
+	>FRANCO-PROVENÇAL: */wˈõ/ - /ˈomo/ <homo>
 hˈɔmoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hˈɔmoː > hˈɔmo	Loss of vowel length distinctions
@@ -1884,7 +1828,9 @@ wˈoːmo > wˈoːm	Loss of final unstressed vowels except /a/
 STAGE 3: OÏL
 wˈoːm > wˈom	Loss of Gallo-Romance vowel length
 wˈom > wˈõm	Vowel nasalization
-wˈõm		Final form
+STAGE 4: FRANCO-PROVENÇAL
+wˈõm > wˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+wˈõ		Final form
 
 "HE": /ˈɪlʲlʲɛ/ <ille>
 	>FRANCO-PROVENÇAL: */ˈel/ - /ˈi/ <i>
@@ -1999,7 +1945,7 @@ lˈaːx > lˈax	Loss of Gallo-Romance vowel length
 lˈax		Final form
 
 "WOOL": /ɫˈaːnãː/ <lānam>
-	>FRANCO-PROVENÇAL: */lˈãjna/ - /lˈana/ <lana>
+	>FRANCO-PROVENÇAL: */lˈajna/ - /lˈana/ <lana>
 ɫˈaːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈaːnãː > ɫˈanã	Loss of vowel length distinctions
@@ -2011,7 +1957,9 @@ STAGE 3: OÏL
 lˈaːna > lˈana	Loss of Gallo-Romance vowel length
 lˈana > lˈajna	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 lˈajna > lˈãjna	Vowel nasalization
-lˈãjna		Final form
+STAGE 4: FRANCO-PROVENÇAL
+lˈãjna > lˈajna	Denasalization of nasal vowels in open syllables
+lˈajna		Final form
 
 "BED": /ɫˈɛktʊ̃ː/ <lectum>
 	>FRANCO-PROVENÇAL: */lˈi/ - /jˈø/ <lièt>
@@ -2052,7 +2000,7 @@ lˈivre > lˈivʁe	/r/ -> /ʁ/
 lˈivʁe		Final form
 
 "TONGUE": /lˈɪŋɡʷãː/ <linguam>
-	>FRANCO-PROVENÇAL: */lˈẽŋɡwa/ - /lˈɛ̃ɡa/ <lenga>
+	>FRANCO-PROVENÇAL: */lˈẽɡwa/ - /lˈɛ̃ɡa/ <lenga>
 lˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈɪŋɡʷãː > lˈɪŋɡʷã	Loss of vowel length distinctions
@@ -2063,27 +2011,12 @@ STAGE 3: WESTERN ROMANCE
 lˈɪŋɡwa > lˈeŋɡwa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 4: OÏL
 lˈeŋɡwa > lˈẽŋɡwa	Vowel nasalization
-lˈẽŋɡwa		Final form
-
-"LONG": /ɫˈɔŋɡʊ̃ː/ <longum>
-	>FRANCO-PROVENÇAL: */lˈɔ̃ŋ/ - /lˈɔ̃/ <long>
-ɫˈɔŋɡʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈɔŋɡʊ̃ː > lˈɔŋɡʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
-lˈɔŋɡʊ̃ː > lˈɔŋɡʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈɔŋɡʊ > lˈɔŋɡo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALLO-ROMANCE
-lˈɔŋɡo > lˈɔŋɡ	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-lˈɔŋɡ > lˈɔŋk	Final obstruent devoicing
-STAGE 5: OÏL
-lˈɔŋk > lˈɔŋ	Final /ŋk/ reduces to /ŋ/
-lˈɔŋ > lˈɔ̃ŋ	Vowel nasalization
-lˈɔ̃ŋ		Final form
+STAGE 5: FRANCO-PROVENÇAL
+lˈẽŋɡwa > lˈẽɡwa	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+lˈẽɡwa		Final form
 
 "MOON": /ɫˈuːnãː/ <lunam>
-	>FRANCO-PROVENÇAL: */lˈỹna/ - /lˈena~lˈuna/ <lena~luna>
+	>FRANCO-PROVENÇAL: */lˈyna/ - /lˈena~lˈuna/ <lena~luna>
 ɫˈuːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːnãː > ɫˈunã	Loss of vowel length distinctions
@@ -2095,7 +2028,9 @@ STAGE 3: OÏL
 lˈuːna > lˈuna	Loss of Gallo-Romance vowel length
 lˈuna > lˈyna	/u/ -> /y/
 lˈyna > lˈỹna	Vowel nasalization
-lˈỹna		Final form
+STAGE 4: FRANCO-PROVENÇAL
+lˈỹna > lˈyna	Denasalization of nasal vowels in open syllables
+lˈyna		Final form
 
 "WOLF": /ɫˈʊpʊ̃ː/ <lupum>
 	>FRANCO-PROVENÇAL: */lˈowf/ - /lˈo/ <lop>
@@ -2118,7 +2053,7 @@ lˈof > lˈowf	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a singl
 lˈowf		Final form
 
 "EAT": /manduːkˈaːre/ <mandūcāre>
-	>FRANCO-PROVENÇAL: */mãnʒˈaʁ/ - /mˈĩʒi/ <mangier>
+	>FRANCO-PROVENÇAL: */mɑ̃ʒˈaʁ/ - /mˈĩʒi/ <mangier>
 manduːkˈaːre		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 manduːkˈaːre > mandukˈare	Loss of vowel length distinctions
@@ -2131,11 +2066,13 @@ STAGE 3: OÏL
 manʤˈar > mãnʤˈar	Vowel nasalization
 STAGE 4: FRANCO-PROVENÇAL
 mãnʤˈar > mãnʒˈar	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-mãnʒˈar > mãnʒˈaʁ	/r/ -> /ʁ/
-mãnʒˈaʁ		Final form
+mãnʒˈar > mãʒˈar	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+mãʒˈar > mɑ̃ʒˈar	/ã/ -> /ɑ̃/
+mɑ̃ʒˈar > mɑ̃ʒˈaʁ	/r/ -> /ʁ/
+mɑ̃ʒˈaʁ		Final form
 
 "HAND": /mˈanʊ̃ː/ <manum>
-	>FRANCO-PROVENÇAL: */mˈãjn/ - /mˈɑ̃/ <man>
+	>FRANCO-PROVENÇAL: */mˈɑ̃jn/ - /mˈɑ̃/ <man>
 mˈanʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈanʊ̃ː > mˈanʊ	Loss of vowel nasalization
@@ -2148,7 +2085,9 @@ STAGE 4: OÏL
 mˈaːn > mˈan	Loss of Gallo-Romance vowel length
 mˈan > mˈajn	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 mˈajn > mˈãjn	Vowel nasalization
-mˈãjn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+mˈãjn > mˈɑ̃jn	/ã/ -> /ɑ̃/
+mˈɑ̃jn		Final form
 
 "SEA": /mˈarɛ/ <mare>
 	>FRANCO-PROVENÇAL: */mˈaʁ/ - /mˈɛʁ/ <mêr>
@@ -2240,7 +2179,7 @@ mjˈelʦ > mjˈels	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 mjˈels		Final form
 
 "MOUNTAIN": /mɔntˈaniãː/ <montaniam>
-	>FRANCO-PROVENÇAL: */mɔ̃ntˈãɲa/ - /mɔ̃tˈaɲi/ <montagne>
+	>FRANCO-PROVENÇAL: */mɔ̃tˈaɲa/ - /mɔ̃tˈaɲi/ <montagne>
 mɔntˈaniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔntˈaniãː > mɔntˈaniã	Loss of vowel length distinctions
@@ -2252,7 +2191,10 @@ mɔntˈaɲa > mɔntˈaːɲa	Lengthening of vowels in stressed, open syllables
 STAGE 3: OÏL
 mɔntˈaːɲa > mɔntˈaɲa	Loss of Gallo-Romance vowel length
 mɔntˈaɲa > mɔ̃ntˈãɲa	Vowel nasalization
-mɔ̃ntˈãɲa		Final form
+STAGE 4: FRANCO-PROVENÇAL
+mɔ̃ntˈãɲa > mɔ̃ntˈaɲa	Denasalization of nasal vowels in open syllables
+mɔ̃ntˈaɲa > mɔ̃tˈaɲa	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+mɔ̃tˈaɲa		Final form
 
 "BITE": /mˈɔrdeːrɛ/ <mordēre>
 	>FRANCO-PROVENÇAL: */mˈøʁe/ - /mˈuʁdʁə/ <mourdre>
@@ -2337,7 +2279,7 @@ nˈas > nˈɑs	/a/ -> /ɑ/ before /s/
 nˈɑs		Final form
 
 "NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
-	>FRANCO-PROVENÇAL: */nɛɣˈỹn/ - /njˈɔ̃/ <nion>
+	>FRANCO-PROVENÇAL: */nɛɣˈỹ/ - /njˈɔ̃/ <nion>
 nɛk‿ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɛk‿ˈuːnʊ̃ː > nɛkˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word 
@@ -2354,7 +2296,9 @@ nɛɡˈuːn > nɛɡˈun	Loss of Gallo-Romance vowel length
 nɛɡˈun > nɛɡˈyn	/u/ -> /y/
 nɛɡˈyn > nɛɣˈyn	/ɡ/ -> /ɣ/ between high(-mid) front vowels
 nɛɣˈyn > nɛɣˈỹn	Vowel nasalization
-nɛɣˈỹn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+nɛɣˈỹn > nɛɣˈỹ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+nɛɣˈỹ		Final form
 
 "BLACK": /nˈɪɡrʊ̃ː/ <nigrum>
 	>FRANCO-PROVENÇAL: */nˈejʁ/ - /nˈɛʁ/ <nêr>
@@ -2414,7 +2358,7 @@ nˈyjt > nˈyj	Loss of final /t/
 nˈyj		Final form
 
 "NAME": /nˈoːmɛ̃ː/ <nōmen>
-	>FRANCO-PROVENÇAL: */nˈõm/ - /nˈɔ̃/ <nom>
+	>FRANCO-PROVENÇAL: */nˈõ/ - /nˈɔ̃/ <nom>
 nˈoːmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
@@ -2425,7 +2369,9 @@ nˈoːmɛ > nˈoːm	Loss of final unstressed vowels except /a/
 STAGE 3: OÏL
 nˈoːm > nˈom	Loss of Gallo-Romance vowel length
 nˈom > nˈõm	Vowel nasalization
-nˈõm		Final form
+STAGE 4: FRANCO-PROVENÇAL
+nˈõm > nˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+nˈõ		Final form
 
 "WE": /nˈoːs/ <nōs>
 	>FRANCO-PROVENÇAL: */nˈows/ - /nˈo/ <nos>
@@ -2613,7 +2559,7 @@ wˈoːf > wˈof	Loss of Gallo-Romance vowel length
 wˈof		Final form
 
 "BREAD": /pˈaːnɛ̃ː/ <pānem>
-	>FRANCO-PROVENÇAL: */pˈãjn/ - /pˈɑ̃/ <pan>
+	>FRANCO-PROVENÇAL: */pˈɑ̃jn/ - /pˈɑ̃/ <pan>
 pˈaːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
@@ -2625,7 +2571,9 @@ STAGE 3: OÏL
 pˈaːn > pˈan	Loss of Gallo-Romance vowel length
 pˈan > pˈajn	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 pˈajn > pˈãjn	Vowel nasalization
-pˈãjn		Final form
+STAGE 4: FRANCO-PROVENÇAL
+pˈãjn > pˈɑ̃jn	/ã/ -> /ɑ̃/
+pˈɑ̃jn		Final form
 
 "FATHER": /pˈatrɛ̃ː/ <patrem>
 	>FRANCO-PROVENÇAL: */pˈajʁe/ - /pˈɔðə/ <pâre>
@@ -2773,7 +2721,7 @@ pˈel > pˈejl	Diphthongization of /e, o/ -> /ej, ow/ in words ending in a singl
 pˈejl		Final form
 
 "FISH": /pɪskˈoːnɛ̃ː/ <piscōnem>
-	>FRANCO-PROVENÇAL: */peskˈõn/ - /pˈɛsɔ̃/ <pêsson>
+	>FRANCO-PROVENÇAL: */peskˈõ/ - /pˈɛsɔ̃/ <pêsson>
 pɪskˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɪskˈoːnɛ̃ː > pɪskˈonɛ̃	Loss of vowel length distinctions
@@ -2786,10 +2734,12 @@ peskˈoːnɛ > peskˈoːn	Loss of final unstressed vowels except /a/
 STAGE 4: OÏL
 peskˈoːn > peskˈon	Loss of Gallo-Romance vowel length
 peskˈon > peskˈõn	Vowel nasalization
-peskˈõn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+peskˈõn > peskˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+peskˈõ		Final form
 
 "WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
-	>FRANCO-PROVENÇAL: */pʎˈãjndʁe/ - /plˈɛ̃dʁə/ <plendre>
+	>FRANCO-PROVENÇAL: */pʎˈɑ̃jndʁe/ - /plˈɛ̃dʁə/ <plendre>
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ -> /l/
@@ -2808,11 +2758,12 @@ pʎˈaɲʤre > pʎˈaɲdre	/ʧr, ʤr/ -> /tr, dr/
 pʎˈaɲdre > pʎˈajndre	/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda
 pʎˈajndre > pʎˈãjndre	Vowel nasalization
 STAGE 6: FRANCO-PROVENÇAL
-pʎˈãjndre > pʎˈãjndʁe	/r/ -> /ʁ/
-pʎˈãjndʁe		Final form
+pʎˈãjndre > pʎˈɑ̃jndre	/ã/ -> /ɑ̃/
+pʎˈɑ̃jndre > pʎˈɑ̃jndʁe	/r/ -> /ʁ/
+pʎˈɑ̃jndʁe		Final form
 
 "FULL": /pɫˈeːnʊ̃ː/ <plēnum>
-	>FRANCO-PROVENÇAL: */pʎˈẽn/ - /plˈɛ̃/ <plen>
+	>FRANCO-PROVENÇAL: */pʎˈẽ/ - /plˈɛ̃/ <plen>
 pɫˈeːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈeːnʊ̃ː > pɫˈenʊ̃ː	Loss of vowel length distinctions
@@ -2827,7 +2778,9 @@ pʎˈeːno > pʎˈeːn	Loss of final unstressed vowels except /a/
 STAGE 4: OÏL
 pʎˈeːn > pʎˈen	Loss of Gallo-Romance vowel length
 pʎˈen > pʎˈẽn	Vowel nasalization
-pʎˈẽn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+pʎˈẽn > pʎˈẽ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+pʎˈẽ		Final form
 
 "WEEP": /pɫoːrˈaːrɛ/ <plōrāre>
 	>FRANCO-PROVENÇAL: */pʎoʁˈaʁ/ - /ploʁˈa/ <plorar>
@@ -2847,7 +2800,7 @@ pʎorˈar > pʎoʁˈaʁ	/r/ -> /ʁ/
 pʎoʁˈaʁ		Final form
 
 "FEATHER": /pɫˈuːmãː/ <plūmam>
-	>FRANCO-PROVENÇAL: */pʎˈỹma/ - /plˈoma/ <ploma>
+	>FRANCO-PROVENÇAL: */pʎˈyma/ - /plˈoma/ <ploma>
 pɫˈuːmãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈuːmãː > pɫˈumã	Loss of vowel length distinctions
@@ -2861,7 +2814,9 @@ STAGE 4: OÏL
 pʎˈuːma > pʎˈuma	Loss of Gallo-Romance vowel length
 pʎˈuma > pʎˈyma	/u/ -> /y/
 pʎˈyma > pʎˈỹma	Vowel nasalization
-pʎˈỹma		Final form
+STAGE 5: FRANCO-PROVENÇAL
+pʎˈỹma > pʎˈyma	Denasalization of nasal vowels in open syllables
+pʎˈyma		Final form
 
 "RAIN": /pɫˈʊwiãː/ <pluviam>
 	>FRANCO-PROVENÇAL: */pʎˈyja/ - /pʎˈoʒə/ <plloge>
@@ -2883,20 +2838,6 @@ pʎˈoja > pʎˈuja	/oj/ -> /uj/
 STAGE 5: OÏL
 pʎˈuja > pʎˈyja	/u/ -> /y/
 pʎˈyja		Final form
-
-"BRIDGE": /pˈɔntɛ̃ː/ <pontem>
-	>FRANCO-PROVENÇAL: */pˈɔ̃n/ - /pˈɔ̃/ <pont>
-pˈɔntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɔntɛ̃ː > pˈɔntɛ̃	Loss of vowel length distinctions
-pˈɔntɛ̃ > pˈɔntɛ	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-pˈɔntɛ > pˈɔnt	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL
-pˈɔnt > pˈɔ̃nt	Vowel nasalization
-STAGE 4: FRANCO-PROVENÇAL
-pˈɔ̃nt > pˈɔ̃n	Loss of final /t/
-pˈɔ̃n		Final form
 
 "CAN": /poːtˈeːrɛ/ <pōtēre>
 	>FRANCO-PROVENÇAL: */poˈejʁ/ - /povˈɛʁ/ <povêr>
@@ -2952,30 +2893,8 @@ STAGE 6: FRANCO-PROVENÇAL
 kwˈatre > kwˈatʁe	/r/ -> /ʁ/
 kwˈatʁe		Final form
 
-"FIFTY": /kʷiːŋkʷaːɡˈɪntaː/ <quīnquāgintā>
-	>FRANCO-PROVENÇAL: */sĩŋkwˈãnta/ - /sĩkwˈɑ̃ta/ <cinquanta>
-kʷiːŋkʷaːɡˈɪntaː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kʷiːŋkʷaːɡˈɪntaː > kʷiŋkʷaɡˈɪnta	Loss of vowel length distinctions
-kʷiŋkʷaɡˈɪnta > kiŋkʷaɡˈɪnta	Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable
-STAGE 2: ITALO-WESTERN ROMANCE
-kiŋkʷaɡˈɪnta > kʲiŋkʷaɡʲˈɪnta	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-kʲiŋkʷaɡʲˈɪnta > kʲiŋkʷajˈɪnta	Palatalization: /gj~ɡʲ/ -> /j/
-kʲiŋkʷajˈɪnta > kʲiŋkwajˈɪnta	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
-STAGE 3: WESTERN ROMANCE
-kʲiŋkwajˈɪnta > kʲiŋkwajˈenta	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-kʲiŋkwajˈenta > ʦʲiŋkwajˈenta	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-ʦʲiŋkwajˈenta > ʦʲiŋkwˈenta	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 4: OÏL
-ʦʲiŋkwˈenta > ʦiŋkwˈenta	Loss of remaining palatalization
-ʦiŋkwˈenta > ʦĩŋkwˈẽnta	Vowel nasalization
-ʦĩŋkwˈẽnta > ʦĩŋkwˈãnta	Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/
-STAGE 5: FRANCO-PROVENÇAL
-ʦĩŋkwˈãnta > sĩŋkwˈãnta	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-sĩŋkwˈãnta		Final form
-
 "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
-	>FRANCO-PROVENÇAL: */sˈĩŋk/ - /sˈĩ/ <cinq>
+	>FRANCO-PROVENÇAL: */sˈĩk/ - /sˈĩ/ <cinq>
 kʷˈiːŋkʷɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈiːŋkʷɛ > kʷˈiŋkʷɛ	Loss of vowel length distinctions
@@ -2993,10 +2912,11 @@ STAGE 5: OÏL
 ʦˈiŋk > ʦˈĩŋk	Vowel nasalization
 STAGE 6: FRANCO-PROVENÇAL
 ʦˈĩŋk > sˈĩŋk	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-sˈĩŋk		Final form
+sˈĩŋk > sˈĩk	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+sˈĩk		Final form
 
 "ROOT": /raːdiːkˈiːnãː/ <rādīcīnam>
-	>FRANCO-PROVENÇAL: */ʁaʒˈĩna/ - /ʁasˈena/ <racena>
+	>FRANCO-PROVENÇAL: */ʁaʒˈina/ - /ʁasˈena/ <racena>
 raːdiːkˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 raːdiːkˈiːnãː > radikˈinã	Loss of vowel length distinctions
@@ -3015,11 +2935,12 @@ raʤˈiːna > raʤˈina	Loss of Gallo-Romance vowel length
 raʤˈina > raʤˈĩna	Vowel nasalization
 STAGE 6: FRANCO-PROVENÇAL
 raʤˈĩna > raʒˈĩna	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-raʒˈĩna > ʁaʒˈĩna	/r/ -> /ʁ/
-ʁaʒˈĩna		Final form
+raʒˈĩna > raʒˈina	Denasalization of nasal vowels in open syllables
+raʒˈina > ʁaʒˈina	/r/ -> /ʁ/
+ʁaʒˈina		Final form
 
 "REASON": /ratiˈoːnɛ̃ː/ <ratiōnem>
-	>FRANCO-PROVENÇAL: */ʁajzˈõn/ - /ʁɛzˈɔ̃/ <rêson>
+	>FRANCO-PROVENÇAL: */ʁajzˈõ/ - /ʁɛzˈɔ̃/ <rêson>
 ratiˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ratiˈoːnɛ̃ː > ratiˈonɛ̃	Loss of vowel length distinctions
@@ -3038,8 +2959,9 @@ rajʣˈoːn > rajʣˈon	Loss of Gallo-Romance vowel length
 rajʣˈon > rajʣˈõn	Vowel nasalization
 STAGE 4: FRANCO-PROVENÇAL
 rajʣˈõn > rajzˈõn	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
-rajzˈõn > ʁajzˈõn	/r/ -> /ʁ/
-ʁajzˈõn		Final form
+rajzˈõn > rajzˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+rajzˈõ > ʁajzˈõ	/r/ -> /ʁ/
+ʁajzˈõ		Final form
 
 "KING": /rˈeːɡɛ̃ː/ <rēgem>
 	>FRANCO-PROVENÇAL: */ʁˈejç/ - /ʁˈɛ/ <rê>
@@ -3062,7 +2984,7 @@ rˈejç > ʁˈejç	/r/ -> /ʁ/
 ʁˈejç		Final form
 
 "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
-	>FRANCO-PROVENÇAL: */ʁejˈĩna/ - /ʁˈɛna/ <rêna>
+	>FRANCO-PROVENÇAL: */ʁejˈina/ - /ʁˈɛna/ <rêna>
 reːɡˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
@@ -3076,8 +2998,9 @@ STAGE 4: OÏL
 rejˈiːna > rejˈina	Loss of Gallo-Romance vowel length
 rejˈina > rejˈĩna	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-rejˈĩna > ʁejˈĩna	/r/ -> /ʁ/
-ʁejˈĩna		Final form
+rejˈĩna > rejˈina	Denasalization of nasal vowels in open syllables
+rejˈina > ʁejˈina	/r/ -> /ʁ/
+ʁejˈina		Final form
 
 "RED": /rˈʊbeʊ̃ː/ <rubeum>
 	>FRANCO-PROVENÇAL: */ʁˈoʒe/ - /ʁˈuʃ/ <rox>
@@ -3148,7 +3071,7 @@ salˈyθ > salˈy	Loss of dental fricatives /θ, ð/ and vowel shifts around del
 salˈy		Final form
 
 "HEALTHY (F)": /sˈaːnãː/ <sānam>
-	>FRANCO-PROVENÇAL: */sˈãjna/ - /sˈana/ <sana>
+	>FRANCO-PROVENÇAL: */sˈajna/ - /sˈana/ <sana>
 sˈaːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːnãː > sˈanã	Loss of vowel length distinctions
@@ -3159,10 +3082,12 @@ STAGE 3: OÏL
 sˈaːna > sˈana	Loss of Gallo-Romance vowel length
 sˈana > sˈajna	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 sˈajna > sˈãjna	Vowel nasalization
-sˈãjna		Final form
+STAGE 4: FRANCO-PROVENÇAL
+sˈãjna > sˈajna	Denasalization of nasal vowels in open syllables
+sˈajna		Final form
 
 "SACRED": /sˈaːŋktʊ̃ː/ <sānctum>
-	>FRANCO-PROVENÇAL: */sˈãjn/ - /sˈɑ̃/ <sant>
+	>FRANCO-PROVENÇAL: */sˈɑ̃jn/ - /sˈɑ̃/ <sant>
 sˈaːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːŋktʊ̃ː > sˈaŋktʊ̃ː	Loss of vowel length distinctions
@@ -3176,30 +3101,12 @@ STAGE 4: OÏL
 sˈant > sˈajnt	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 sˈajnt > sˈãjnt	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-sˈãjnt > sˈãjn	Loss of final /t/
-sˈãjn		Final form
-
-"BLOOD": /sˈaŋɡʷɛ̃ː/ <sanguem>
-	>FRANCO-PROVENÇAL: */sˈãŋ/ - /sˈɑ̃/ <sang>
-sˈaŋɡʷɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaŋɡʷɛ̃ː > sˈaŋɡʷɛ̃	Loss of vowel length distinctions
-sˈaŋɡʷɛ̃ > sˈaŋɡʷɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-sˈaŋɡʷɛ > sˈaŋɡwɛ	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
-STAGE 3: WESTERN ROMANCE
-sˈaŋɡwɛ > sˈaŋɡɛ	/kw, ɡw/ -> /k, ɡ/ before front vowels
-STAGE 4: GALLO-ROMANCE
-sˈaŋɡɛ > sˈaŋɡ	Loss of final unstressed vowels except /a/
-STAGE 5: GALLO-RHAETIAN
-sˈaŋɡ > sˈaŋk	Final obstruent devoicing
-STAGE 6: OÏL
-sˈaŋk > sˈaŋ	Final /ŋk/ reduces to /ŋ/
-sˈaŋ > sˈãŋ	Vowel nasalization
-sˈãŋ		Final form
+sˈãjnt > sˈɑ̃jnt	/ã/ -> /ɑ̃/
+sˈɑ̃jnt > sˈɑ̃jn	Loss of final /t/
+sˈɑ̃jn		Final form
 
 "HEALTHY (M)": /sˈaːnʊ̃ː/ <sānum>
-	>FRANCO-PROVENÇAL: */sˈãjn/ - /sˈɑ̃/ <san>
+	>FRANCO-PROVENÇAL: */sˈɑ̃jn/ - /sˈɑ̃/ <san>
 sˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːnʊ̃ː > sˈanʊ̃ː	Loss of vowel length distinctions
@@ -3213,7 +3120,9 @@ STAGE 4: OÏL
 sˈaːn > sˈan	Loss of Gallo-Romance vowel length
 sˈan > sˈajn	/a, e/ -> /aj, ej/ before single nasals, unless preceded by palatal or glide
 sˈajn > sˈãjn	Vowel nasalization
-sˈãjn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+sˈãjn > sˈɑ̃jn	/ã/ -> /ɑ̃/
+sˈɑ̃jn		Final form
 
 "KNOW-SBJ-1SG": /sˈapiãː/ <sapiam>
 	>FRANCO-PROVENÇAL: */sˈaʃa/ - /sˈɔbjo/ <sâbio>
@@ -3413,7 +3322,7 @@ trˈejs > tʁˈejs	/r/ -> /ʁ/
 tʁˈejs		Final form
 
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
-	>FRANCO-PROVENÇAL: */ˈũŋɡʎa/ - /ˈɔ̃ɡʎə/ <onglle>
+	>FRANCO-PROVENÇAL: */ˈũɡʎa/ - /ˈɔ̃ɡʎə/ <onglle>
 ˈʊŋɡʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈʊŋɡʊɫãː > ˈʊŋɡʊɫã	Loss of vowel length distinctions
@@ -3427,10 +3336,12 @@ STAGE 3: WESTERN ROMANCE
 ˈoŋɡʎa > ˈuŋɡʎa	/o/ -> /u/ before nasals in closed syllables
 STAGE 4: OÏL
 ˈuŋɡʎa > ˈũŋɡʎa	Vowel nasalization
-ˈũŋɡʎa		Final form
+STAGE 5: FRANCO-PROVENÇAL
+ˈũŋɡʎa > ˈũɡʎa	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ˈũɡʎa		Final form
 
 "ONE": /ˈuːnʊ̃ː/ <unum>
-	>FRANCO-PROVENÇAL: */ˈỹn/ - /jˈɔ̃/ <yon>
+	>FRANCO-PROVENÇAL: */ˈỹ/ - /jˈɔ̃/ <yon>
 ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈuːnʊ̃ː > ˈunʊ̃ː	Loss of vowel length distinctions
@@ -3444,7 +3355,9 @@ STAGE 4: OÏL
 ˈuːn > ˈun	Loss of Gallo-Romance vowel length
 ˈun > ˈyn	/u/ -> /y/
 ˈyn > ˈỹn	Vowel nasalization
-ˈỹn		Final form
+STAGE 5: FRANCO-PROVENÇAL
+ˈỹn > ˈỹ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ˈỹ		Final form
 
 "COW": /wˈakkãː/ <vaccam>
 	>FRANCO-PROVENÇAL: */vˈaʃa/ - /vˈaʃi/ <vache>
@@ -3484,7 +3397,7 @@ vjˈejn > vjˈẽjn	Vowel nasalization
 vjˈẽjn		Final form
 
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>FRANCO-PROVENÇAL: */vɛ̃nˈiʁ/ - /vənˈi/ <venir>
+	>FRANCO-PROVENÇAL: */vɛnˈiʁ/ - /vənˈi/ <venir>
 wɛnˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ -> /β/
@@ -3498,11 +3411,12 @@ STAGE 4: OÏL
 vɛnˈiːr > vɛnˈir	Loss of Gallo-Romance vowel length
 vɛnˈir > vɛ̃nˈir	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-vɛ̃nˈir > vɛ̃nˈiʁ	/r/ -> /ʁ/
-vɛ̃nˈiʁ		Final form
+vɛ̃nˈir > vɛnˈir	Denasalization of nasal vowels in open syllables
+vɛnˈir > vɛnˈiʁ	/r/ -> /ʁ/
+vɛnˈiʁ		Final form
 
 "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>FRANCO-PROVENÇAL: */vˈɛ̃ntʁe/ - /vˈɛ̃tʁo/ <ventro>
+	>FRANCO-PROVENÇAL: */vˈɛ̃tʁe/ - /vˈɛ̃tʁo/ <ventro>
 wˈɛntrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ -> /β/
@@ -3516,26 +3430,9 @@ vˈɛntr > vˈɛntre	Resolve word-final clusters by inserting /e/
 STAGE 4: OÏL
 vˈɛntre > vˈɛ̃ntre	Vowel nasalization
 STAGE 5: FRANCO-PROVENÇAL
-vˈɛ̃ntre > vˈɛ̃ntʁe	/r/ -> /ʁ/
-vˈɛ̃ntʁe		Final form
-
-"WIND": /wˈɛntʊ̃ː/ <ventum>
-	>FRANCO-PROVENÇAL: */vˈɛ̃n/ - /vˈɛ̃/ <vent>
-wˈɛntʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ -> /β/
-βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈɛntʊ > vˈɛntʊ	/β/ -> /v/
-STAGE 3: WESTERN ROMANCE
-vˈɛntʊ > vˈɛnto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 4: GALLO-ROMANCE
-vˈɛnto > vˈɛnt	Loss of final unstressed vowels except /a/
-STAGE 5: OÏL
-vˈɛnt > vˈɛ̃nt	Vowel nasalization
-STAGE 6: FRANCO-PROVENÇAL
-vˈɛ̃nt > vˈɛ̃n	Loss of final /t/
-vˈɛ̃n		Final form
+vˈɛ̃ntre > vˈɛ̃tre	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+vˈɛ̃tre > vˈɛ̃tʁe	/r/ -> /ʁ/
+vˈɛ̃tʁe		Final form
 
 "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
 	>FRANCO-PROVENÇAL: */vjˈeʎ/ - /vjˈøʎ/ <viöly>
@@ -3600,7 +3497,7 @@ veˈejr > veˈejʁ	/r/ -> /ʁ/
 veˈejʁ		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>FRANCO-PROVENÇAL: */vijˈẽn/ - /vˈɛ̃t/ <vengt>
+	>FRANCO-PROVENÇAL: */vijˈẽ/ - /vˈɛ̃t/ <vengt>
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ -> /β/
@@ -3617,27 +3514,9 @@ vijˈenti > vijˈent	Loss of final unstressed vowels except /a/
 STAGE 6: OÏL
 vijˈent > vijˈẽnt	Vowel nasalization
 STAGE 7: FRANCO-PROVENÇAL
-vijˈẽnt > vijˈẽn	Loss of final /t/
-vijˈẽn		Final form
-
-"WINE": /wˈiːnʊ̃ː/ <vīnum>
-	>FRANCO-PROVENÇAL: */vˈĩn/ - /vˈĩ/ <vin>
-wˈiːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ -> /β/
-βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
-βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈinʊ > vˈinʊ	/β/ -> /v/
-STAGE 3: WESTERN ROMANCE
-vˈinʊ > vˈino	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 4: GALLO-ROMANCE
-vˈino > vˈiːno	Lengthening of vowels in stressed, open syllables
-vˈiːno > vˈiːn	Loss of final unstressed vowels except /a/
-STAGE 5: OÏL
-vˈiːn > vˈin	Loss of Gallo-Romance vowel length
-vˈin > vˈĩn	Vowel nasalization
-vˈĩn		Final form
+vijˈẽnt > vijˈẽt	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+vijˈẽt > vijˈẽ	Loss of final /t/
+vijˈẽ		Final form
 
 "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
 	>FRANCO-PROVENÇAL: */vˈeʁ/ - /vˈɛʁ/ <vèrd>
@@ -3708,6 +3587,22 @@ STAGE 7: FRANCO-PROVENÇAL
 vˈojʦ > vˈojs	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 vˈojs		Final form
 
+"THIN": /fˈiːnũː/ <*fīnum>
+	>FRANCO-PROVENÇAL: /fˈĩ/ <fin> (7 changes)
+fˈiːnũː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːnũː > fˈinũ	Loss of vowel length distinctions
+fˈinũ > fˈinu	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+fˈinu > fˈiːnu	Lengthening of vowels in stressed, open syllables
+fˈiːnu > fˈiːn	Loss of final unstressed vowels except /a/
+STAGE 3: OÏL
+fˈiːn > fˈin	Loss of Gallo-Romance vowel length
+fˈin > fˈĩn	Vowel nasalization
+STAGE 4: FRANCO-PROVENÇAL
+fˈĩn > fˈĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+fˈĩ		Final form
+
 "STRENGTH": /fˈɔrtɪãː/ <*fortiam>
 	>FRANCO-PROVENÇAL: /fˈøʁsa/ <förça> (9 changes)
 fˈɔrtɪãː		Etymon
@@ -3767,6 +3662,45 @@ STAGE 2: OÏL
 bˈɛlla > bˈɛla	De-geminate consonants
 bˈɛla		Final form
 
+"WHITE": /blˈaŋkʊ̃ː/ <blancum>
+	>FRANCO-PROVENÇAL: /blˈɑ̃/ <blanc> (8 changes)
+blˈaŋkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+blˈaŋkʊ > blˈaŋko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+blˈaŋko > blˈaŋk	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL
+blˈaŋk > blˈaŋ	Final /ŋk/ reduces to /ŋ/
+blˈaŋ > blˈãŋ	Vowel nasalization
+STAGE 5: FRANCO-PROVENÇAL
+blˈãŋ > blˈã	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+blˈã > blˈɑ̃	/ã/ -> /ɑ̃/
+blˈɑ̃		Final form
+
+"CHAMBER": /kˈamɛrãː/ <cameram>
+	>FRANCO-PROVENÇAL: /ʃˈɑ̃bʁa/ <chambra> (11 changes)
+kˈamɛrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈamɛrãː > kˈamɛrã	Loss of vowel length distinctions
+kˈamɛrã > kˈamɛra	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈamɛra > kˈamra	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+kˈamra > kˈambra	Insertion of homorganic stop between nasal and /r/
+STAGE 4: GALLO-RHAETIAN
+kˈambra > cˈambra	Velar palatalization before /a/: /ka, ɡa/ -> /ca, ɟa, ja/
+STAGE 5: OÏL
+cˈambra > ʧˈambra	Palatal spirantization: /c, ɟ/ -> /ʧ, ʤ/
+ʧˈambra > ʧˈãmbra	Vowel nasalization
+STAGE 6: FRANCO-PROVENÇAL
+ʧˈãmbra > ʃˈãmbra	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
+ʃˈãmbra > ʃˈãbra	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ʃˈãbra > ʃˈɑ̃bra	/ã/ -> /ɑ̃/
+ʃˈɑ̃bra > ʃˈɑ̃bʁa	/r/ -> /ʁ/
+ʃˈɑ̃bʁa		Final form
+
 "CAT": /kˈattʊ̃ː/ <cattum>
 	>FRANCO-PROVENÇAL: /ʃˈa/ <chat> (9 changes)
 kˈattʊ̃ː		Etymon
@@ -3821,6 +3755,57 @@ kˈort > kˈoʁt	/r/ -> /ʁ/
 kˈoʁt > kˈoʁ	Loss of final /t/
 kˈoʁ		Final form
 
+"TOOTH": /dˈɛntɛ̃ː/ <dentem>
+	>FRANCO-PROVENÇAL: /dˈɛ̃/ <dent> (6 changes)
+dˈɛntɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
+dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+dˈɛntɛ > dˈɛnt	Loss of final unstressed vowels except /a/
+STAGE 3: OÏL
+dˈɛnt > dˈɛ̃nt	Vowel nasalization
+STAGE 4: FRANCO-PROVENÇAL
+dˈɛ̃nt > dˈɛ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+dˈɛ̃t > dˈɛ̃	Loss of final /t/
+dˈɛ̃		Final form
+
+"END": /fˈiːnɛ̃ː/ <fīnem>
+	>FRANCO-PROVENÇAL: /fˈĩ/ <fin> (7 changes)
+fˈiːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
+fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+fˈinɛ > fˈiːnɛ	Lengthening of vowels in stressed, open syllables
+fˈiːnɛ > fˈiːn	Loss of final unstressed vowels except /a/
+STAGE 3: OÏL
+fˈiːn > fˈin	Loss of Gallo-Romance vowel length
+fˈin > fˈĩn	Vowel nasalization
+STAGE 4: FRANCO-PROVENÇAL
+fˈĩn > fˈĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+fˈĩ		Final form
+
+"PEOPLE": /ɡˈɛntɛ̃ː/ <gentem>
+	>FRANCO-PROVENÇAL: /ʒˈɛ̃/ <gent> (11 changes)
+ɡˈɛntɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛntɛ̃ː > ɡˈɛntɛ̃	Loss of vowel length distinctions
+ɡˈɛntɛ̃ > ɡˈɛntɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛntɛ > ɡʲˈɛntɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+ɡʲˈɛntɛ > jˈɛntɛ	Palatalization: /gj~ɡʲ/ -> /j/
+STAGE 3: GALLO-ROMANCE
+jˈɛntɛ > jˈɛnt	Loss of final unstressed vowels except /a/
+jˈɛnt > ʤˈɛnt	Palatal fortition: /j/ -> /ʝ~ç/ -> /ʤ/
+STAGE 4: OÏL
+ʤˈɛnt > ʤˈɛ̃nt	Vowel nasalization
+STAGE 5: FRANCO-PROVENÇAL
+ʤˈɛ̃nt > ʒˈɛ̃nt	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
+ʒˈɛ̃nt > ʒˈɛ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+ʒˈɛ̃t > ʒˈɛ̃	Loss of final /t/
+ʒˈɛ̃		Final form
+
 "DROP": /ɡˈʊttãː/ <guttam>
 	>FRANCO-PROVENÇAL: /ɡˈota/ <gota> (4 changes)
 ɡˈʊttãː		Etymon
@@ -3844,6 +3829,25 @@ STAGE 2: FRANCO-PROVENÇAL
 ˈɛrba > ˈɛʁba	/r/ -> /ʁ/
 ˈɛʁba		Final form
 
+"LONG": /ɫˈɔŋɡʊ̃ː/ <longum>
+	>FRANCO-PROVENÇAL: /lˈɔ̃/ <long> (9 changes)
+ɫˈɔŋɡʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈɔŋɡʊ̃ː > lˈɔŋɡʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+lˈɔŋɡʊ̃ː > lˈɔŋɡʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈɔŋɡʊ > lˈɔŋɡo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+lˈɔŋɡo > lˈɔŋɡ	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-RHAETIAN
+lˈɔŋɡ > lˈɔŋk	Final obstruent devoicing
+STAGE 5: OÏL
+lˈɔŋk > lˈɔŋ	Final /ŋk/ reduces to /ŋ/
+lˈɔŋ > lˈɔ̃ŋ	Vowel nasalization
+STAGE 6: FRANCO-PROVENÇAL
+lˈɔ̃ŋ > lˈɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+lˈɔ̃		Final form
+
 "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
 	>FRANCO-PROVENÇAL: /mˈil/ <mile> (4 changes)
 mˈiːlʲlʲɛ		Etymon
@@ -3855,6 +3859,21 @@ mˈillɛ > mˈill	Loss of final unstressed vowels except /a/
 STAGE 3: OÏL
 mˈill > mˈil	De-geminate consonants
 mˈil		Final form
+
+"BRIDGE": /pˈɔntɛ̃ː/ <pontem>
+	>FRANCO-PROVENÇAL: /pˈɔ̃/ <pont> (6 changes)
+pˈɔntɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɔntɛ̃ː > pˈɔntɛ̃	Loss of vowel length distinctions
+pˈɔntɛ̃ > pˈɔntɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+pˈɔntɛ > pˈɔnt	Loss of final unstressed vowels except /a/
+STAGE 3: OÏL
+pˈɔnt > pˈɔ̃nt	Vowel nasalization
+STAGE 4: FRANCO-PROVENÇAL
+pˈɔ̃nt > pˈɔ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+pˈɔ̃t > pˈɔ̃	Loss of final /t/
+pˈɔ̃		Final form
 
 "WHO": /kʷˈiː/ <quī>
 	>FRANCO-PROVENÇAL: /kˈi/ <qui> (4 changes)
@@ -3869,6 +3888,30 @@ STAGE 4: OÏL
 kˈiː > kˈi	Loss of Gallo-Romance vowel length
 kˈi		Final form
 
+"FIFTY": /kʷiːŋkʷaːɡˈɪntaː/ <quīnquāgintā>
+	>FRANCO-PROVENÇAL: /sĩkwˈɑ̃ta/ <cinquanta> (16 changes)
+kʷiːŋkʷaːɡˈɪntaː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kʷiːŋkʷaːɡˈɪntaː > kʷiŋkʷaɡˈɪnta	Loss of vowel length distinctions
+kʷiŋkʷaɡˈɪnta > kiŋkʷaɡˈɪnta	Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable
+STAGE 2: ITALO-WESTERN ROMANCE
+kiŋkʷaɡˈɪnta > kʲiŋkʷaɡʲˈɪnta	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+kʲiŋkʷaɡʲˈɪnta > kʲiŋkʷajˈɪnta	Palatalization: /gj~ɡʲ/ -> /j/
+kʲiŋkʷajˈɪnta > kʲiŋkwajˈɪnta	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
+STAGE 3: WESTERN ROMANCE
+kʲiŋkwajˈɪnta > kʲiŋkwajˈenta	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+kʲiŋkwajˈenta > ʦʲiŋkwajˈenta	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+ʦʲiŋkwajˈenta > ʦʲiŋkwˈenta	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 4: OÏL
+ʦʲiŋkwˈenta > ʦiŋkwˈenta	Loss of remaining palatalization
+ʦiŋkwˈenta > ʦĩŋkwˈẽnta	Vowel nasalization
+ʦĩŋkwˈẽnta > ʦĩŋkwˈãnta	Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/
+STAGE 5: FRANCO-PROVENÇAL
+ʦĩŋkwˈãnta > sĩŋkwˈãnta	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
+sĩŋkwˈãnta > sĩkwˈãta	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+sĩkwˈãta > sĩkwˈɑ̃ta	/ã/ -> /ɑ̃/
+sĩkwˈɑ̃ta		Final form
+
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>FRANCO-PROVENÇAL: /sˈal/ <sal> (6 changes)
 sˈaɫɛ̃ː		Etymon
@@ -3882,6 +3925,28 @@ sˈaːlɛ > sˈaːl	Loss of final unstressed vowels except /a/
 STAGE 3: OÏL
 sˈaːl > sˈal	Loss of Gallo-Romance vowel length
 sˈal		Final form
+
+"BLOOD": /sˈaŋɡʷɛ̃ː/ <sanguem>
+	>FRANCO-PROVENÇAL: /sˈɑ̃/ <sang> (10 changes)
+sˈaŋɡʷɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaŋɡʷɛ̃ː > sˈaŋɡʷɛ̃	Loss of vowel length distinctions
+sˈaŋɡʷɛ̃ > sˈaŋɡʷɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+sˈaŋɡʷɛ > sˈaŋɡwɛ	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
+STAGE 3: WESTERN ROMANCE
+sˈaŋɡwɛ > sˈaŋɡɛ	/kw, ɡw/ -> /k, ɡ/ before front vowels
+STAGE 4: GALLO-ROMANCE
+sˈaŋɡɛ > sˈaŋɡ	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-RHAETIAN
+sˈaŋɡ > sˈaŋk	Final obstruent devoicing
+STAGE 6: OÏL
+sˈaŋk > sˈaŋ	Final /ŋk/ reduces to /ŋ/
+sˈaŋ > sˈãŋ	Vowel nasalization
+STAGE 7: FRANCO-PROVENÇAL
+sˈãŋ > sˈã	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+sˈã > sˈɑ̃	/ã/ -> /ɑ̃/
+sˈɑ̃		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>FRANCO-PROVENÇAL: /tˈɛʁa/ <têra> (3 changes)
@@ -3906,6 +3971,25 @@ STAGE 4: FRANCO-PROVENÇAL
 ˈors > ˈoʁs	/r/ -> /ʁ/
 ˈoʁs		Final form
 
+"WIND": /wˈɛntʊ̃ː/ <ventum>
+	>FRANCO-PROVENÇAL: /vˈɛ̃/ <vent> (9 changes)
+wˈɛntʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ -> /β/
+βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɛntʊ > vˈɛntʊ	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+vˈɛntʊ > vˈɛnto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+vˈɛnto > vˈɛnt	Loss of final unstressed vowels except /a/
+STAGE 5: OÏL
+vˈɛnt > vˈɛ̃nt	Vowel nasalization
+STAGE 6: FRANCO-PROVENÇAL
+vˈɛ̃nt > vˈɛ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+vˈɛ̃t > vˈɛ̃	Loss of final /t/
+vˈɛ̃		Final form
+
 "CITY": /wˈiːlʲlʲãː/ <vīllam>
 	>FRANCO-PROVENÇAL: /vˈila/ <vila> (6 changes)
 wˈiːlʲlʲãː		Etymon
@@ -3919,6 +4003,27 @@ STAGE 2: CONTINENTAL ROMANCE
 STAGE 3: OÏL
 vˈilla > vˈila	De-geminate consonants
 vˈila		Final form
+
+"WINE": /wˈiːnʊ̃ː/ <vīnum>
+	>FRANCO-PROVENÇAL: /vˈĩ/ <vin> (11 changes)
+wˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ -> /β/
+βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
+βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈinʊ > vˈinʊ	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+vˈinʊ > vˈino	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+vˈino > vˈiːno	Lengthening of vowels in stressed, open syllables
+vˈiːno > vˈiːn	Loss of final unstressed vowels except /a/
+STAGE 5: OÏL
+vˈiːn > vˈin	Loss of Gallo-Romance vowel length
+vˈin > vˈĩn	Vowel nasalization
+STAGE 6: FRANCO-PROVENÇAL
+vˈĩn > vˈĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+vˈĩ		Final form
 
 "LIFE": /wˈiːtãː/ <vītam>
 	>FRANCO-PROVENÇAL: /vˈia/ <via> (9 changes)

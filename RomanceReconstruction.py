@@ -1633,6 +1633,15 @@ def FrancoProvencal(word):
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/'
     ) #dental?
 
+    #Denasalization of nasal vowels in open syllables
+    word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
+
+    #Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/')
+
+    # /ã/ -> /ɑ̃/
+    word.sub('ã', 'ɑ̃')
+
     # /ɔ/ -> /ø/ before /r/
     word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ -> /ø/ before /r/')
 

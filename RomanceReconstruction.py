@@ -2217,6 +2217,13 @@ def Ligurian(word):
     # Most single consonants geminated intervocalically after short vowels (not /z, r/)
     word.sub(r'([aeɛəioɔuy])([pbtdkɡʤsʃʒlʎmnɲŋ])(ˈ?[aeɛəioɔuy])', r'\1\2\2\3', description='All single consonants geminated intervocalically')
 
+    # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
+    word.multisub(
+        patterns=['pj', 'bj', 'fj'],
+        repls=['ʧ', 'ʤ', 'ʃ'],
+        description='Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/'
+    )
+
     # /ʎ/ -> /ʤ/
     word.sub('ʎ', 'ʤ')
 

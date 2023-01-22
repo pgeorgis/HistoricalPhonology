@@ -2148,6 +2148,13 @@ def GalloItalic(word):
     # /(w)o/ fronted to /u/ before nasals
     word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
 
+    # Unstressed /ɛ, ɔ/ -> /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɔ', '(?<!ˈ)ɛ'],
+        repls=['o', 'e'],
+        description='Unstressed /ɛ, ɔ/ -> /e, o/'
+    )
+
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
@@ -2212,7 +2219,20 @@ def Lombard(word):
 def Ligurian(word):
     word.set_stage('Ligurian')
 
-    word.sub('ʦʲ', 's')
+    # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
+    word.multisub(
+        patterns=[r'(?<!w)ˈo(?=[ʎ])', r'(?<!wˈ)o(?=[ʎ])'],
+        repls=['ˈu', 'u'],
+        description='/o/ fronted to /u/ before palatals'
+    )
+
+    # Spirantization: /ʤ, ʦʲ/ -> /z, s/
+    # /ʤ/ ->  /z/ does not occur before /a/ (seems suspicious..?)
+    word.multisub(
+        patterns=['ʤ(?!ˈ?a)', 'ʦʲ'],
+        repls=['z', 's'],
+        description='Spirantization: /ʤ, ʦʲ/ -> /z, s/'
+    )
 
     #Monophthongization: /je, wo/ -> /eː, ø/
     word.multisub(
@@ -2221,8 +2241,8 @@ def Ligurian(word):
         description='Monophthongization: /je, wo/ -> /eː, ø/'
     )
 
-    # Most single consonants geminated intervocalically after short vowels (not /z, r/)
-    word.sub(r'([aeɛəioɔøuy])([pbtdkɡʤsʃʒlʎmnɲŋ])(ˈ?[aeɛəioɔøuy])', r'\1\2\2\3', description='All single consonants geminated intervocalically')
+    # Most single consonants geminated intervocalically following short stressed vowel (not /z, r/)
+    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃʒlʎmnɲŋ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
 
     # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
     word.multisub(
@@ -2240,7 +2260,7 @@ def Ligurian(word):
     # Loss of /l/ in syllable coda (not when geminated)
     # Compensatory lengthening of preceding vowel (if not already long)
     word.sub('ː?l(?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l/ in syllable coda and compensatory lengthening of preceding vowel')
-    
+
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 

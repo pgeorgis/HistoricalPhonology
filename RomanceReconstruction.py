@@ -2145,13 +2145,13 @@ def GalloItalic(word):
     # /(w)o/ fronted to /u/ before nasals
     word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
 
+    # Loss of Gallo-Romance vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+
     return word
 
 def Piedmontese(word):
     word.set_stage('Piedmontese')
-
-    # Loss of Gallo-Romance vowel length
-    word.sub('ː', '', description='Loss of vowel length')
 
     # /wo, wu/ -> /ø/
     word.sub(r"w(ˈ)?[ou]", r"\1ø", description='/wo, wu/ -> /ø/')
@@ -2210,6 +2210,15 @@ def Ligurian(word):
     word.set_stage('Ligurian')
 
     word.sub('ʦʲ', 's')
+
+    # Most single consonants geminated intervocalically after short vowels (not /z, r/)
+    word.sub(r'([aeɛəioɔuy])([pbtdkɡʤsʃʒlʎmnɲŋ])(ˈ?[aeɛəioɔuy])', r'\1\2\2\3', description='All single consonants geminated intervocalically')
+
+    # /ʎ/ -> /ʤ/
+    word.sub('ʎ', 'ʤ')
+
+    # Final unstressed /o/ reduces to /u/
+    word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 
     return word 
 

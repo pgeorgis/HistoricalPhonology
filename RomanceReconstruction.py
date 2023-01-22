@@ -1395,9 +1395,6 @@ def Oil(word):
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
-    #EARLY OLD FRENCH
-    #word.set_stage('Early Old French')
-
     #/ʧr, ʤr/ -> /tr, dr/ (e.g. plaindre, naître, tordre, vaincre)
     word.multisub(
         patterns=['ʧr', 'ʤr'],
@@ -1629,8 +1626,12 @@ def Oil(word):
 def FrancoProvencal(word):
     word.set_stage('Franco-Provençal')
 
-    # /ʦ/ -> /s/
-    word.sub('ʦ', 's')
+    #/ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        repls=['s', 'z', 'ʃ', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/'
+    ) #dental?
 
     # /ɔ/ -> /ø/ before /r/
     word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ -> /ø/ before /r/')
@@ -1644,6 +1645,9 @@ def FrancoProvencal(word):
     return word
 
 def OldFrench(word):
+
+    #EARLY OLD FRENCH
+    #word.set_stage('Early Old French')
 
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')

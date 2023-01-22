@@ -108,7 +108,7 @@ def ContinentalRomance(word):
 
     return word 
 
-def ItaloWesternRomance(word):
+def ItaloWesternRomance(word, italy=False):
     
     word.set_stage('Italo-Western Romance')
 
@@ -121,6 +121,12 @@ def ItaloWesternRomance(word):
         repls=['kʲ', 'ɡʲ'], #'ʃ', 
         description='Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/'
     )
+
+    #/pl, fl/ -> /pʎ, fʎ/ everywhere
+    word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
+    #In languages of the Italy region (Gallo-Italic, Venetian, Italo-Romance, but not Rhaeto-Romance) additionally /bl/ -> /bʎ/
+    if italy:
+        word.sub('(?<=b)l', 'ʎ', description='Italian region: /bl/ -> /bʎ/')
 
     #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
     word.sub(r'([sz])j', r'\1ʲ', description='Palatalization before /j/: /s, z/ -> /sʲ, zʲ/')
@@ -151,9 +157,6 @@ def ItaloWesternRomance(word):
 def WesternRomance(word):
     
     word.set_stage('Western Romance')
-
-    #/pl, fl/ -> /pʎ, fʎ/
-    word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
 
     #/kw, ɡw/ -> /k, ɡ/
     word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before front vowels')
@@ -2231,8 +2234,8 @@ def Venetian(word):
     # /tʲ/ -> /ʦ/
     word.sub('tʲ', 'ʦ')
 
-    # /pʎ, fʎ, kʎ, ɡʎ/ -> /pj, fj, kj, ɡj/
-    word.sub('(?<=[pfkɡ])ʎ', 'j', description='/pʎ, fʎ, kʎ, ɡʎ/ -> /pj, fj, kj, ɡj/')
+    # /pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/
+    word.sub('(?<=[pbfkɡ])ʎ', 'j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
@@ -2325,9 +2328,6 @@ def ItaloDalmatian(word):
 
     #/j/ -> /ʤ/ before stressed vowels
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ -> /ʤ/ before stressed /i/')
-
-    #/l/ palatalizes to /ʎ/ after labials /p, b, f/
-    word.sub('(?<=[pbf])l', 'ʎ', description='/l/ palatalizes to /ʎ/ after labials /p, b, f/') 
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.multisub(
@@ -3022,11 +3022,12 @@ def Latin2Romanian(word, **kwargs):
 def Latin2Aromanian(word, **kwargs):
     return Aromanian(Latin2EasternRomance(word, **kwargs))
 
-def Latin2ItaloWesternRomance(word, **kwargs):
-    return ItaloWesternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)))
+def Latin2ItaloWesternRomance(word, italy=False, **kwargs):
+    return ItaloWesternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)), italy=italy)
 
 def Latin2ItaloDalmatian(word, **kwargs):
-    return ItaloDalmatian(Latin2ItaloWesternRomance(word, **kwargs))
+    return ItaloDalmatian(Latin2ItaloWesternRomance(word, italy=True, **kwargs))
+    # TODO: when Dalmatian is added, it should not have italy=True
 
 def Latin2Sicilian(word, **kwargs):
     return Sicilian(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))        
@@ -3037,20 +3038,20 @@ def Latin2Neapolitan(word, **kwargs):
 def Latin2Italian(word, **kwargs):
     return Italian(Latin2ItaloDalmatian(word, **kwargs))
 
-def Latin2GalloRomance(word, ligurian=False, **kwargs):
-    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)), ligurian=ligurian)
+def Latin2GalloRomance(word, italy=False, ligurian=False, **kwargs):
+    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, italy=italy, **kwargs)), ligurian=ligurian)
 
 def Latin2Piedmontese(word, **kwargs):
-    return Piedmontese(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+    return Piedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs)))
 
 def Latin2Lombard(word, **kwargs):
-    return Lombard(GalloItalic(Latin2GalloRomance(word, **kwargs)))
+    return Lombard(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs)))
 
 def Latin2Ligurian(word, **kwargs):
-    return Ligurian(GalloItalic(Latin2GalloRomance(word, ligurian=True, **kwargs)))
+    return Ligurian(GalloItalic(Latin2GalloRomance(word, italy=True, ligurian=True, **kwargs)))
 
 def Latin2Venetian(word, **kwargs):
-    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
+    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, italy=True, **kwargs)))
 
 def Latin2Friulian(word, **kwargs):
     return Friulian(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))

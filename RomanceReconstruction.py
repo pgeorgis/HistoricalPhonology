@@ -2120,8 +2120,8 @@ def GalloItalic(word):
         description='/k, ɡ/ -> /ʧ, ʤ/ before front vowels'
     )
 
-    # Loss of post-vocalic /ð/
-    word.sub(r'([aeɛioɔøuy]ː?)ð(?!ˈ)', r'\1', description='Loss of /ð/')
+    # Loss of post-vocalic /d, ð/
+    word.sub(r'([aeɛioɔøuy]ː?)[ðd](?!ˈ)', r'\1', description='Loss of postvocalic /d, ð/')
 
     # Vowel raising before palatal
     word.multisub(

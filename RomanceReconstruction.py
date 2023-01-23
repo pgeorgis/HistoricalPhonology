@@ -409,8 +409,9 @@ def IberianRomance(word):
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujw])p(?=ˈ?[aeɛioɔujwrl])'],
-        repls=['', '', 'j', 'β', 'ð', 'ɣ', 'b'],
+            '(?<=[aeɛioɔujw])p(?=ˈ?[aeɛioɔujwrl])',
+            '(?<=[aeɛioɔujw])tʲ(?=ˈ?[aeɛioɔujwrl])'],
+        repls=['', '', 'j', 'β', 'ð', 'ɣ', 'b', 'dʲ'],
         description='Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/'
     )
 
@@ -924,8 +925,8 @@ def Portuguese(word, dialect='PRT'):
     #/ã/ -> /ɐ̃/
     word.sub('ã', 'ɐ̃', description='/ã/ -> /ɐ̃/')
 
-    #/s̪, z̪/ merged with /s, z/
-    word.sub('̪', '', description='/s̪, z̪/ merged with /s, z/')
+    #/s̪, z̪/ merged with /s/
+    word.sub('[sz]̪', 's', description='/s̪, z̪/ merged with /s/')
 
     #Raising and diphthongization before /ʃ, ʒ/
     word.multisub(

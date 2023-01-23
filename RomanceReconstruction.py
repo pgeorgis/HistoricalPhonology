@@ -172,10 +172,12 @@ def WesternRomance(word, italy=False):
     word.multisub(
         patterns=['ŋ(?=[kɡ]ʲ)', 
         #l(?=[kɡ]ʲ)', 
-        's(?=[kɡ]ʲ)'],
+        #'s(?=[kɡ]ʲ)'
+        ],
         repls=['ɲ', 
         #'ʎ', 
-        'sʲ'],
+        #'sʲ'
+        ],
         description='/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar'
     )
 
@@ -482,7 +484,7 @@ def IberianRomance(word):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtdsz]ʦ', 'rs', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'rs', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
         repls=[r'\2', 'ʦ', 'ss', 'ŋ'],
         description='Simplification of consonant clusters'
     )
@@ -505,27 +507,20 @@ def IberianRomance(word):
     #Simplification of double vowels in hiatus
     word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
-    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
-    )
-
     #/r, l/ are reversed in adjacent syllables
     word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔu]?)l', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
 
     #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
     word.multisub(
         patterns=[
-            #'e(?=[jʎɲ])', 
+            #'e(?=.ʲ)', 
             'ˈ[aɛ](?=j|(.ʲ))', #ʎɲ 
             'ˈo(?=([mpbβvsz][jʲ])|[jʎɲ])', 
             'ˈɔ(?=([mpbβvsz][jʲ])|[jʎɲ])'],
         repls=[
             #'i', 
             'ˈe', 'ˈu', 'ˈo'],
-        description='Stressed vowels raise before palatals: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/'
+        description='Stressed vowels raise before palatals: /a, ε, ɔ, o/ -> /e, e, o, u/'
     )
 
     return word
@@ -534,6 +529,16 @@ def IberianRomance(word):
 def Spanish(word):
     #OLD SPANISH
     word.set_stage('Old Spanish')
+
+    #Resolution of adjacent sibilants
+    word.sub(r'([sz])([ʦʣ])', r'\2', description='Resolution of adjacent sibilants')
+
+    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    ) 
 
     #/ɲʒ/ -> /nz̪/
     word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ -> /nz̪/')
@@ -718,9 +723,19 @@ def GalicianPortuguese(word):
     
     word.set_stage('Galician-Portuguese')
 
+    #Resolution of adjacent sibilants (unsure how or when exactly this works, but needed for <peixe>)
+    word.multisub(patterns=['s[ʦʣ]', 'z[ʦʣ]'], repls=['ʃ', 'ʒ'], description='Resolution of adjacent sibilants')
+
+    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    )
+
     #/sʲ, zʲ/ -> /ʃ, ʒ/
     word.multisub(
-        patterns=['sʲ(s̪)?', 'zʲ'],
+        patterns=['sʲ', 'zʲ'],
         repls=['ʃ', 'ʒ'],
         description='Palatal strengthening: /sʲ, zʲ/ -> /ʃ, ʒ/'
     )

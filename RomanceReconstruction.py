@@ -1254,7 +1254,9 @@ def Catalan(word):
     word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ]$', 'w', syl_type='CLOSED', description='/ʣ, ʦ/ -> /w/ in post-vocalic syllable coda')
     word.sub('ʦ', 's', description='/ʦ/ -> /s/ elsewhere')
     #/ʣ/ deletes intervocalically
+    word.sub('ʣ(?=ˈ)', 'w', description='/ʣ/ -> /w/ in stressed syllables')
     word.sub('(?<=[aeɛəioɔu])ʣ(?=ˈ?[aeɛəioɔu])', '', description='/ʣ/ deletes intervocalically')
+    word.sub('(?<=[aeɛəioɔu])w(?=ˈ?[aeɛəioɔu])', '', description='/w/ deletes intervocalically')
 
     #Word-final /v/ -> /w/
     word.sub('v$', 'w', description='Word-final /v/ -> /w/')

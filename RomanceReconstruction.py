@@ -448,8 +448,8 @@ def IberianRomance(word):
     if word.pos == 'VERB':
         word.sub(r'^(.*)ˈ(.+)(?=[eai]re$)', r'\1\2ˈ', description='Stress in verbs shifts to penultimate syllable')
 
-    #/kʎ, pʎ/ -> /ʎ/
-    word.sub('[kp]ʎ', 'ʎ', description='/kʎ, pʎ/ -> /ʎ/')
+    #/kʎ, pʎ, fʎ/ -> /ʎ/
+    word.sub('[kpf]ʎ', 'ʎ', description='/kʎ, pʎ, fʎ/ -> /ʎ/')
 
     #Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/
     #word.sub('[kpf]ʎ', 'jʎ', description='Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/')
@@ -480,18 +480,15 @@ def IberianRomance(word):
         description='/ej, ɛj/ -> /e, ej/ word-medially'
     )
 
-    #/ss/ -> /ʃ/
-    word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
-
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'rs', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
-        repls=[r'\2', 'ʦ', 'ss', 'ŋ'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
+        repls=[r'\2', 'ʦ', 'ŋ'],
         description='Simplification of consonant clusters'
     )
 
-    #Degeminate consonants except /n, l/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
+    #Degeminate consonants except /n, l, s/
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #Lenition of intervocalic /f/ -> /v/ (actually /ɸ/ -> /β/)
     word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ -> /v/')
@@ -534,16 +531,6 @@ def Spanish(word):
     #Resolution of adjacent sibilants
     word.sub(r'([sz])([ʦʣ])', r'\2', description='Resolution of adjacent sibilants')
 
-    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
-    ) 
-
-    #/ɲʒ/ -> /nz̪/
-    word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ -> /nz̪/')
-
     #/Nʎ/ -> /ɲ/
     word.sub('[nŋ]ʎ', 'ɲ', description='/Nʎ/ -> /ɲ/')
 
@@ -576,6 +563,9 @@ def Spanish(word):
         repls=['s̪', 'z̪'],
         description='/sʲ, zʲ/ merged with /s̪, z̪/'
     )
+
+    #/ss/ -> /ʃ/
+    word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
 
     #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
     word.multisub(
@@ -618,8 +608,48 @@ def Spanish(word):
         description='Vowel raising before syllable-final nasal: /ɔ, ɛ/ -> /o, e/'
     )
 
+    #Stressed /ɛ, ɔ/ -> /je, we/
+    word.multisub(
+        patterns=['j?ˈɛ', 'w?ˈɔ'],
+        repls=['jˈe', 'wˈe'],
+        description='Stressed /ɛ, ɔ/ -> /je, we/'
+    )
+
     #Final /m/ -> /n/
     word.sub('m$', 'n', description='Final /m/ -> /n/')
+
+    #Syncope of word-final /e/ after intervocalic coronals
+    word.sub('([aeɛioɔu][tdʦʣθðsznrlʎ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+
+    #/f/ -> /h/ in prevocalic (+ /j/) position in early Old Spanish
+    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
+
+    #Word-final /ʎ/ -> /l/
+    word.sub('ʎ$', 'l', description='Word-final /ʎ/ -> /l/')
+
+    #Diphthong simplification: /ije, ij/ -> /ej, i/
+    word.multisub(
+        patterns=[r'ij(ˈ?)e', 'ij'],
+        repls=[r'\1ej', 'i'],
+        description='Diphthong simplification: /ije, ij/ -> /ej, i/'
+    )
+
+    #/jt/ -> /tʲ/ -> /ʧ/
+    word.sub('jt', 'tʲ', description='/jt/ -> /tʲ/')
+    word.sub('tʲ', 'ʧ', description='/tʲ/ -> /ʧ/') 
+
+    #MODERN SPANISH
+    word.set_stage('Modern Spanish')
+
+    #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʤ'],
+        repls=['s̪', 'z̪', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
+    ) 
+
+    #/ɲʒ/ -> /nz̪/
+    word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ -> /nz̪/')
 
     #/z, ʒ/ -> /s, ʃ/
     word.multisub(
@@ -634,38 +664,16 @@ def Spanish(word):
     #/s̪/ -> /θ/
     word.sub('(s̪)+', 'θ', description='/s̪/ -> /θ/')
 
-    #/ʃ/ -> /x/
-    word.sub('ʃ', 'x', description='/ʃ/ -> /x/')
+    #/ʃ/ -> /x/, /s/ after /e/
+    word.sub(r'(^|[^e])ʃ', r'\1x', description='/ʃ/ -> /x/')
+    word.sub(r'([^w]ˈ)eʃ', r'\1ex', description='/ʃ/ -> /x/')
+    word.sub('ʃ', 's', description='/ʃ/ -> /s/ elsewhere')
 
     #/ow/ -> /o/
     word.sub('ow', 'o', description='/ow/ -> /o/')
 
     #/ejr/ -> /er/
     word.sub('ejr', 'er', description='/ejr/ -> /er/')
-
-    #Diphthong simplification: /ije, ij/ -> /ej, i/
-    word.multisub(
-        patterns=[r'ij(ˈ?)e', 'ij'],
-        repls=[r'\1ej', 'i'],
-        description='Diphthong simplification: /ije, ij/ -> /ej, i/'
-    )
-
-    #/jt/ -> /tʲ/ -> /ʧ/
-    word.sub('jt', 'tʲ', description='/jt/ -> /tʲ/')
-    word.sub('tʲ', 'ʧ', description='/tʲ/ -> /ʧ/')
-
-    #Stressed /ɛ, ɔ/ -> /je, we/
-    word.multisub(
-        patterns=['j?ˈɛ', 'w?ˈɔ'],
-        repls=['jˈe', 'wˈe'],
-        description='Stressed /ɛ, ɔ/ -> /je, we/'
-    )
-
-    #Syncope of word-final /e/ after intervocalic coronals
-    word.sub('(?<=[aeɛioɔu][tdʦʣθðsznrlʎ])[eɛ]$', '', description='Syncope of word-final /e/ after intervocalic coronals')
-
-    #Word-final /ʎ/ -> /l/
-    word.sub('ʎ$', 'l', description='Word-final /ʎ/ -> /l/')
 
     #/je/ -> /i/ before /ʎ/ (and syllable-final /s/, example?)
     word.multisub(
@@ -682,7 +690,6 @@ def Spanish(word):
     )
 
     #/f/ -> /h/ -> ∅
-    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
     word.sub('(?<!^)f', '', description='/f/ deleted word-medially')
     word.sub('h', '', description='/h/ -> ∅')
 
@@ -699,9 +706,6 @@ def Spanish(word):
     #Vowel inversion in certain -er verbs
     if word.pos == 'VERB':
         word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
-
-    #MODERN SPANISH
-    word.set_stage('Modern Spanish')
 
     #Word-initial and post-nasal /ʝ/ -> /ɟ͡ʝ/
     word.multisub(
@@ -724,9 +728,6 @@ def GalicianPortuguese(word):
     
     word.set_stage('Galician-Portuguese')
 
-    #Resolution of adjacent sibilants (unsure how or when exactly this works, but needed for <peixe>)
-    word.multisub(patterns=['s[ʦʣ]', 'z[ʦʣ]'], repls=['ʃ', 'ʒ'], description='Resolution of adjacent sibilants')
-
     #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʣ', 'ʤ'],
@@ -740,6 +741,9 @@ def GalicianPortuguese(word):
         repls=['ʃ', 'ʒ'],
         description='Palatal strengthening: /sʲ, zʲ/ -> /ʃ, ʒ/'
     )
+
+    #/ss/ -> /ʃ/
+    word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
 
     #/ʝ/ -> /ʒ/ when pretonic, else /j/
     word.multisub(

@@ -1210,8 +1210,8 @@ def Catalan(word):
 
     #Vowel raising adjacent to palatal sibilants
     word.multisub(
-        patterns=['o(?=[ʦʣʃ])'], #not ɲʎ
-        repls=['u'],
+        patterns=['ˈo(?=[ʦʣʃ])', 'ˈe(?=[ʦʣʃ])', '(?<=[ʦʣʃ])[oɔ]', '(?<=[ʦʣʃ])[eɛ]'], #not ɲʎ
+        repls=['ˈu', 'ˈi', 'u', 'i'],
         description='Vowel raising adjacent to palatal sibilants')
 
     #Intertonic /e, o/ raise to /i, u/

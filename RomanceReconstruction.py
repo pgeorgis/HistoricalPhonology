@@ -346,9 +346,7 @@ def GalloRomance(word, ligurian=False):
 
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
- 
-    #Nasal assimilation: /mn/ -> /mm/
-    word.sub('mn', 'mm', description='Nasal assimilation: /mn/ -> /mm/')
+
 
     #Syllable-final /k/ -> /x/
     #word.sub_syl(r'([^k]+)k(?!k)', r'\1x', syl_type='CLOSED', use_context=True, description='Syllable-final /k/ -> /x/')
@@ -1399,6 +1397,9 @@ def Occitan(word):
 
 def GalloRhaetian(word):
     word.set_stage('Gallo-Rhaetian')
+
+    #Nasal assimilation: /mn/ -> /mm/
+    word.sub('mn', 'mm', description='Nasal assimilation: /mn/ -> /mm/')
 
     #/j/ -> /ç/ word finally after /i/
     word.sub(r'([ie]ː?)j$', r'\1ç', description='/j/ -> /ç/ word finally after /i/')

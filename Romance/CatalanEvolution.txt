@@ -1,4 +1,4 @@
-CATALAN: 69.3% [199/287] (average 7.3 changes)
+CATALAN: 69.7% [200/287] (average 7.3 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -314,15 +314,16 @@ kˈɔr > kˈɔ	Deletion of certain word-final consonants
 kˈɔ		Final form
 
 "BODY": /kˈɔrpʊs/ <corpus>
-	>CATALAN: */kˈɔrpus/ - /kˈɔs/ <cos>
+	>CATALAN: */kɾˈɔpus/ - /kˈɔs/ <cos>
 kˈɔrpʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 kˈɔrpʊs > kˈɔrpos	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 2: OCCITANO-ROMANCE
 kˈɔrpos > kˈɔrpos	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 3: CATALAN
-kˈɔrpos > kˈɔrpus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-kˈɔrpus		Final form
+kˈɔrpos > kɾˈɔpos	Metathesis of /r/: /C(ɾ)VrCV/ -> /CɾVCV/
+kɾˈɔpos > kɾˈɔpus	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+kɾˈɔpus		Final form
 
 "FAT": /krˈassʊ̃ː/ <crassum>
 	>CATALAN: */kɾˈaʃ/ - /ɡrˈas/ <gras>
@@ -1086,23 +1087,6 @@ STAGE 4: OCCITANO-ROMANCE
 STAGE 5: CATALAN
 ˈɔjs > ˈɔʃ	/js/ -> /ʃ/
 ˈɔʃ		Final form
-
-"PEACH": /pˈɛrsɪkʊ̃ː/ <persicum>
-	>CATALAN: */pˈɛrsək/ - /pɾˈesək/ <préssec>
-pˈɛrsɪkʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛrsɪkʊ̃ː > pˈɛrsɪkʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈɛrsɪkʊ > pˈɛrseko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-pˈɛrseko > pˈɛrseɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-pˈɛrseɡo > pˈɛrseɡ	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-pˈɛrseɡ > pˈɛrseɡ	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-pˈɛrseɡ > pˈɛrsek	Final obstruent devoicing
-STAGE 5: CATALAN
-pˈɛrsek > pˈɛrsək	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-pˈɛrsək		Final form
 
 "STONE": /pˈɛtrãː/ <petram>
 	>CATALAN: */pˈeɾə/ - /pˈeðɾə/ <pedra>
@@ -4219,6 +4203,25 @@ STAGE 3: CATALAN
 pˈɛll > pˈɛʎ	Palatalization of geminate /ll, nn/ -> /ʎ, ɲ/
 pˈɛʎ > pˈeʎ	Chain vowel shift: /ɛ/ -> /e/
 pˈeʎ		Final form
+
+"PEACH": /pˈɛrsɪkʊ̃ː/ <persicum>
+	>CATALAN: /pɾˈesək/ <préssec> (12 changes)
+pˈɛrsɪkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛrsɪkʊ̃ː > pˈɛrsɪkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈɛrsɪkʊ > pˈɛrseko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈɛrseko > pˈɛrseɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+pˈɛrseɡo > pˈɛrseɡ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pˈɛrseɡ > pˈɛrseɡ	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+pˈɛrseɡ > pˈɛrsek	Final obstruent devoicing
+STAGE 5: CATALAN
+pˈɛrsek > pɾˈɛsek	Metathesis of /r/: /C(ɾ)VrCV/ -> /CɾVCV/
+pɾˈɛsek > pɾˈesek	Chain vowel shift: /ɛ/ -> /e/
+pɾˈesek > pɾˈesək	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+pɾˈesək		Final form
 
 "HAIR": /pˈɪɫʊ̃ː/ <pilum>
 	>CATALAN: /pˈɛl/ <pèl> (10 changes)

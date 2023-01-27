@@ -1216,6 +1216,9 @@ def Catalan(word):
     #/c/ -> /k/
     word.sub('c', 'k')
 
+    #Metathesis of /r/: /C(r)VCrV/ -> /CrVCV/ (copied from Sardinian, plus schwa)
+    word.sub(r'([ptkf])(r)?(ˈ)?([aeɛəioɔu])r([ptkβfvszʃʒɣ])(ˈ?)([aeɛəioɔu])', r'\1ɾ\3\4\5\6\7', description='Metathesis of /r/: /C(ɾ)VrCV/ -> /CɾVCV/')
+
     #/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
     word.sub(r'([ʦʣ])ʲ', r'\1', description='/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/')
 

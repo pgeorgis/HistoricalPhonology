@@ -1,4 +1,4 @@
-CATALAN: 66.6% [191/287] (average 7.2 changes)
+CATALAN: 67.2% [193/287] (average 7.2 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -794,7 +794,7 @@ lˈajt > ʎˈajt	Word-initial /l/ -> /ʎ/
 ʎˈajt		Final form
 
 "LAW": /lˈeːɡɛ̃/ <lēgem>
-	>CATALAN: */ʎˈɛʧ/ - /ʎˈej/ <llei>
+	>CATALAN: */ʎˈeʧ/ - /ʎˈej/ <llei>
 lˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈeːɡɛ̃ > lˈeɡɛ̃	Loss of vowel length distinctions
@@ -813,7 +813,8 @@ STAGE 5: CATALAN
 lˈeʧ > ʎˈeʧ	Word-initial /l/ -> /ʎ/
 ʎˈeʧ > ʎˈəʧ	Chain vowel shift: /e/ -> /ə/
 ʎˈəʧ > ʎˈɛʧ	Chain vowel shift: stressed /ə/ -> /ɛ/
-ʎˈɛʧ		Final form
+ʎˈɛʧ > ʎˈeʧ	Chain vowel shift: /ɛ/ raises to /e/ after /ʎ/
+ʎˈeʧ		Final form
 
 "READ": /ɫˈɛɡɛrɛ/ <legere>
 	>CATALAN: */ʎˈiɾə/ - /ʎəʒˈi/ <llegir>
@@ -859,47 +860,6 @@ lˈɛβɾe > ʎˈɛβɾe	Word-initial /l/ -> /ʎ/
 ʎˈɛβɾe > ʎˈeβɾe	Chain vowel shift: /ɛ/ -> /e/
 ʎˈeβɾe > ʎˈeβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈeβɾə		Final form
-
-"WOOD": /lˈɪɡnãː/ <lignam>
-	>CATALAN: */ʎˈɛɲə/ - /ʎˈeɲə/ <llenya>
-lˈɪɡnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈɪɡnãː > lˈɪɡnã	Loss of vowel length distinctions
-lˈɪɡnã > lˈɪɡna	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈɪɡna > lˈeɡna	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-lˈeɡna > lˈejna	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-lˈejna > lˈeɲa	Palatalization: /jl, jn/ -> /ʎ, ɲ/
-STAGE 3: GALLO-ROMANCE
-lˈeɲa > lˈeːɲa	Lengthening of vowels in stressed, open syllables
-STAGE 4: OCCITANO-ROMANCE
-lˈeːɲa > lˈeɲa	Loss of Gallo-Romance vowel length
-STAGE 5: CATALAN
-lˈeɲa > ʎˈeɲa	Word-initial /l/ -> /ʎ/
-ʎˈeɲa > ʎˈəɲa	Chain vowel shift: /e/ -> /ə/
-ʎˈəɲa > ʎˈɛɲa	Chain vowel shift: stressed /ə/ -> /ɛ/
-ʎˈɛɲa > ʎˈɛɲə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-ʎˈɛɲə		Final form
-
-"LETTER": /lʲˈɪttɛrãː/ <litteram>
-	>CATALAN: */ʎˈɛtɾə/ - /ʎˈetɾə/ <lletra>
-lʲˈɪttɛrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lʲˈɪttɛrãː > lʲˈɪttɛrã	Loss of vowel length distinctions
-lʲˈɪttɛrã > lˈɪttɛrã	Neutralization of /ɫ, lʲ/ -> /l/
-lˈɪttɛrã > lˈɪttɛra	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈɪttɛra > lˈettɛra	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-lˈettɛra > lˈettra	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: OCCITANO-ROMANCE
-lˈettra > lˈetra	De-geminate consonants
-lˈetra > lˈetɾa	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 4: CATALAN
-lˈetɾa > ʎˈetɾa	Word-initial /l/ -> /ʎ/
-ʎˈetɾa > ʎˈətɾa	Chain vowel shift: /e/ -> /ə/
-ʎˈətɾa > ʎˈɛtɾa	Chain vowel shift: stressed /ə/ -> /ɛ/
-ʎˈɛtɾa > ʎˈɛtɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-ʎˈɛtɾə		Final form
 
 "KILL-2SG": /maktˈaːs/ <mactās>
 	>CATALAN: */məjtˈas/ - /mˈatəs/ <mates>
@@ -3603,6 +3563,28 @@ lˈiwɾe > ʎˈiwɾe	Word-initial /l/ -> /ʎ/
 ʎˈiwɾe > ʎˈiwɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈiwɾə		Final form
 
+"WOOD": /lˈɪɡnãː/ <lignam>
+	>CATALAN: /ʎˈeɲə/ <llenya> (12 changes)
+lˈɪɡnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈɪɡnãː > lˈɪɡnã	Loss of vowel length distinctions
+lˈɪɡnã > lˈɪɡna	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈɪɡna > lˈeɡna	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈeɡna > lˈejna	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+lˈejna > lˈeɲa	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 3: GALLO-ROMANCE
+lˈeɲa > lˈeːɲa	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+lˈeːɲa > lˈeɲa	Loss of Gallo-Romance vowel length
+STAGE 5: CATALAN
+lˈeɲa > ʎˈeɲa	Word-initial /l/ -> /ʎ/
+ʎˈeɲa > ʎˈəɲa	Chain vowel shift: /e/ -> /ə/
+ʎˈəɲa > ʎˈɛɲa	Chain vowel shift: stressed /ə/ -> /ɛ/
+ʎˈɛɲa > ʎˈeɲa	Chain vowel shift: /ɛ/ raises to /e/ after /ʎ/
+ʎˈeɲa > ʎˈeɲə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎˈeɲə		Final form
+
 "TONGUE": /lˈɪŋɡʷãː/ <linguam>
 	>CATALAN: /ʎˈɛŋɡwə/ <llengua> (8 changes)
 lˈɪŋɡʷãː		Etymon
@@ -3619,6 +3601,27 @@ lˈeŋɡwa > ʎˈeŋɡwa	Word-initial /l/ -> /ʎ/
 ʎˈəŋɡwa > ʎˈɛŋɡwa	Chain vowel shift: stressed /ə/ -> /ɛ/
 ʎˈɛŋɡwa > ʎˈɛŋɡwə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈɛŋɡwə		Final form
+
+"LETTER": /lʲˈɪttɛrãː/ <litteram>
+	>CATALAN: /ʎˈetɾə/ <lletra> (12 changes)
+lʲˈɪttɛrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lʲˈɪttɛrãː > lʲˈɪttɛrã	Loss of vowel length distinctions
+lʲˈɪttɛrã > lˈɪttɛrã	Neutralization of /ɫ, lʲ/ -> /l/
+lˈɪttɛrã > lˈɪttɛra	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈɪttɛra > lˈettɛra	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+lˈettɛra > lˈettra	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+lˈettra > lˈetra	De-geminate consonants
+lˈetra > lˈetɾa	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: CATALAN
+lˈetɾa > ʎˈetɾa	Word-initial /l/ -> /ʎ/
+ʎˈetɾa > ʎˈətɾa	Chain vowel shift: /e/ -> /ə/
+ʎˈətɾa > ʎˈɛtɾa	Chain vowel shift: stressed /ə/ -> /ɛ/
+ʎˈɛtɾa > ʎˈetɾa	Chain vowel shift: /ɛ/ raises to /e/ after /ʎ/
+ʎˈetɾa > ʎˈetɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+ʎˈetɾə		Final form
 
 "PLACE": /ɫˈɔkʊ̃ː/ <locum>
 	>CATALAN: /ʎˈɔk/ <lloc> (12 changes)

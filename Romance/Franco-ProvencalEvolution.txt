@@ -1,4 +1,4 @@
-FRANCO-PROVENÇAL: 13.2% [30/228] (average 6.3 changes)
+FRANCO-PROVENÇAL: 13.1% [30/229] (average 6.3 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>FRANCO-PROVENÇAL: */ˈalma/ - /ˈɔʁma/ <ârma>
@@ -38,6 +38,22 @@ STAGE 2: OÏL
 STAGE 3: FRANCO-PROVENÇAL
 ʤˈi > ʒˈi	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
 ʒˈi		Final form
+
+"FAT": /ɡrˈassãː/ <*grassam>
+	>FRANCO-PROVENÇAL: */ɡʁˈɛsa/ - /ɡʁˈɛsə/ <grésse>
+ɡrˈassãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈassãː > ɡrˈassã	Loss of vowel length distinctions
+ɡrˈassã > ɡrˈassa	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+ɡrˈassa > ɡrˈasʲa	Simplification of consonant clusters
+STAGE 3: OÏL
+ɡrˈasʲa > ɡrˈasa	Loss of remaining palatalization
+ɡrˈasa > ɡrˈae̯sa	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
+ɡrˈae̯sa > ɡrˈɛsa	/ae̯/ -> /ɛ/
+STAGE 4: FRANCO-PROVENÇAL
+ɡrˈɛsa > ɡʁˈɛsa	/r/ -> /ʁ/
+ɡʁˈɛsa		Final form
 
 "SHE": /ˈɪlʲlʲei/ <*illei>
 	>FRANCO-PROVENÇAL: */ˈelʎ/ - /lˈɛ~ʎˈɛ/ <lè~lyè>
@@ -1072,23 +1088,6 @@ kwˈujsʲa > kˈujsʲa	Triphthong simplification: /jej, wuj/ -> /i, uj/
 kˈujsʲa > kˈujsa	Loss of remaining palatalization
 kˈujsa > kˈyjsa	/u/ -> /y/
 kˈyjsa		Final form
-
-"FAT": /krˈassʊ̃ː/ <crassum>
-	>FRANCO-PROVENÇAL: */kʁˈɑs/ - /ɡʁˈɛsə/ <grésse>
-krˈassʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-krˈassʊ̃ː > krˈassʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-krˈassʊ > krˈasso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALLO-ROMANCE
-krˈasso > krˈasʲo	Simplification of consonant clusters
-krˈasʲo > krˈasʲ	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL
-krˈasʲ > krˈas	Loss of remaining palatalization
-krˈas > krˈɑs	/a/ -> /ɑ/ before /s/
-STAGE 5: FRANCO-PROVENÇAL
-krˈɑs > kʁˈɑs	/r/ -> /ʁ/
-kʁˈɑs		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>FRANCO-PROVENÇAL: */kʁˈojs/ - /kʁwˈeːʃ/ <crouêx>
@@ -2148,6 +2147,28 @@ mˈeː > mˈe	Loss of Gallo-Romance vowel length
 mˈe > mˈej	Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
 mˈej		Final form
 
+"DOCTOR": /mˈɛdɪkʊ̃ː/ <medicum>
+	>FRANCO-PROVENÇAL: */mˈiʒe/ - /mˈeːʒo/ <mêjo>
+mˈɛdɪkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɛdɪkʊ̃ː > mˈɛdɪkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mˈɛdɪkʊ > mˈɛdeko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+mˈɛdeko > mˈɛðeɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+mˈɛðeɡo > mˈɛðɡo	Loss of intertonic (unstressed, word medial) vowels except /a/
+mˈɛðɡo > mˈɛʤo	Simplification of consonant clusters
+STAGE 3: GALLO-ROMANCE
+mˈɛʤo > mjˈeʤo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+mjˈeʤo > mjˈeːʤo	Lengthening of vowels in stressed, open syllables
+mjˈeːʤo > mjˈeːʤ	Loss of final unstressed vowels except /a/
+mjˈeːʤ > mjˈeːʤe	Resolve word-final clusters by inserting /e/
+STAGE 4: OÏL
+mjˈeːʤe > mˈiːʤe	/ɛj, je/ raised and simplified to /i/ before palatals
+mˈiːʤe > mˈiʤe	Loss of Gallo-Romance vowel length
+STAGE 5: FRANCO-PROVENÇAL
+mˈiʤe > mˈiʒe	Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s, z, ʃ, ʒ/
+mˈiʒe		Final form
+
 "HALF": /medjetˈaːtɛ̃/ <medietātem>
 	>FRANCO-PROVENÇAL: */mejtjˈɛ/ - /meːtjˈa/ <mêtiat>
 medjetˈaːtɛ̃		Etymon
@@ -2751,7 +2772,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 plˈaŋɡɛrɛ > plˈaŋɡʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 plˈaŋɡʲɛrɛ > pʎˈaŋɡʲɛrɛ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: WESTERN ROMANCE
-pʎˈaŋɡʲɛrɛ > pʎˈaɲɡʲɛrɛ	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+pʎˈaŋɡʲɛrɛ > pʎˈaɲɡʲɛrɛ	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 pʎˈaɲɡʲɛrɛ > pʎˈaɲʤɛrɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 pʎˈaɲʤɛrɛ > pʎˈaɲʤrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 4: GALLO-ROMANCE

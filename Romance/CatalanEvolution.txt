@@ -1,4 +1,4 @@
-CATALAN: 65.3% [186/285] (average 7.1 changes)
+CATALAN: 65.0% [186/286] (average 7.1 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>CATALAN: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -170,6 +170,22 @@ tˈotto > tˈott	Loss of final unstressed vowels except /a/
 STAGE 4: OCCITANO-ROMANCE
 tˈott > tˈot	De-geminate consonants
 tˈot		Final form
+
+"BEAR": /ˈʊssʊ̃ː/ <*ussum>
+	>CATALAN: */ˈoʃ/ - /ˈos/ <ós>
+ˈʊssʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈʊssʊ̃ː > ˈʊssʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈʊssʊ > ˈosso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: GALLO-ROMANCE
+ˈosso > ˈosʲo	Simplification of consonant clusters
+ˈosʲo > ˈosʲ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+ˈosʲ > ˈojs	/sʲ, zʲ/ -> /js, jz/
+STAGE 5: CATALAN
+ˈojs > ˈoʃ	/js/ -> /ʃ/
+ˈoʃ		Final form
 
 "HELP-1SG": /adiˈuːtoː/ <adiūtō>
 	>CATALAN: */əʒˈut/ - /əʒˈuðu/ <ajudo>
@@ -756,7 +772,7 @@ STAGE 3: ITALO-WESTERN ROMANCE
 ɡʲɪŋɡʲˈiva > jɪŋɡʲˈiva	Palatalization: /gj~ɡʲ/ -> /j/
 STAGE 4: WESTERN ROMANCE
 jɪŋɡʲˈiva > jeŋɡʲˈiva	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-jeŋɡʲˈiva > jeɲɡʲˈiva	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+jeŋɡʲˈiva > jeɲɡʲˈiva	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 jeɲɡʲˈiva > jeɲʤˈiva	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 STAGE 5: GALLO-ROMANCE
 jeɲʤˈiva > jeɲʤˈiːva	Lengthening of vowels in stressed, open syllables
@@ -990,6 +1006,30 @@ STAGE 4: CATALAN
 mˈe > mˈə	Chain vowel shift: /e/ -> /ə/
 mˈə > mˈɛ	Chain vowel shift: stressed /ə/ -> /ɛ/
 mˈɛ		Final form
+
+"DOCTOR": /mˈɛdɪkʊ̃ː/ <medicum>
+	>CATALAN: */mˈeʒə/ - /mˈeʤə/ <metge>
+mˈɛdɪkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɛdɪkʊ̃ː > mˈɛdɪkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mˈɛdɪkʊ > mˈɛdeko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+mˈɛdeko > mˈɛðeɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+mˈɛðeɡo > mˈɛðɡo	Loss of intertonic (unstressed, word medial) vowels except /a/
+mˈɛðɡo > mˈɛʤo	Simplification of consonant clusters
+STAGE 3: GALLO-ROMANCE
+mˈɛʤo > mjˈeʤo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+mjˈeʤo > mjˈeːʤo	Lengthening of vowels in stressed, open syllables
+mjˈeːʤo > mjˈeːʤ	Loss of final unstressed vowels except /a/
+mjˈeːʤ > mjˈeːʤe	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+mjˈeːʤe > mjˈeʤe	Loss of Gallo-Romance vowel length
+mjˈeʤe > mˈɛʤe	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+mˈɛʤe > mˈɛʒe	Spirantization: /ʧ, ʤ/ -> /ʃ, ʒ/ in syllable onset
+STAGE 5: CATALAN
+mˈɛʒe > mˈeʒe	Chain vowel shift: /ɛ/ -> /e/
+mˈeʒe > mˈeʒə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+mˈeʒə		Final form
 
 "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
 	>CATALAN: */mˈeʧ/ - /mˈiʧ/ <mig>
@@ -1327,7 +1367,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 plˈaŋɡɛrɛ > plˈaŋɡʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 plˈaŋɡʲɛrɛ > pʎˈaŋɡʲɛrɛ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: WESTERN ROMANCE
-pʎˈaŋɡʲɛrɛ > pʎˈaɲɡʲɛrɛ	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+pʎˈaŋɡʲɛrɛ > pʎˈaɲɡʲɛrɛ	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 pʎˈaɲɡʲɛrɛ > pʎˈaɲʤɛrɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 pʎˈaɲʤɛrɛ > pʎˈaɲʤrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 4: GALLO-ROMANCE
@@ -1617,19 +1657,6 @@ STAGE 3: CATALAN
 tˈɛra > tˈera	Chain vowel shift: /ɛ/ -> /e/
 tˈera > tˈerə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 tˈerə		Final form
-
-"BEAR": /ˈʊrsʊ̃ː/ <ursum>
-	>CATALAN: */ˈors/ - /ˈos/ <ós>
-ˈʊrsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ˈʊrsʊ > ˈorso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALLO-ROMANCE
-ˈorso > ˈors	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-ˈors > ˈors	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-ˈors		Final form
 
 "COME-1SG": /wˈɛnioː/ <veniō>
 	>CATALAN: */bˈeɲ/ - /bˈiŋ/ <vinc>
@@ -2114,7 +2141,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 ˈaŋɡɛlʊ > ˈaŋɡʲɛlʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 STAGE 3: WESTERN ROMANCE
 ˈaŋɡʲɛlʊ > ˈaŋɡʲɛlo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ˈaŋɡʲɛlo > ˈaɲɡʲɛlo	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+ˈaŋɡʲɛlo > ˈaɲɡʲɛlo	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 ˈaɲɡʲɛlo > ˈaɲʤɛlo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 STAGE 4: GALLO-ROMANCE
 ˈaɲʤɛlo > ˈaɲʤɛl	Loss of final unstressed vowels except /a/

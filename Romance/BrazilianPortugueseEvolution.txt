@@ -1,4 +1,4 @@
-BRAZILIAN PORTUGUESE: 62.2% [181/291] (average 5.8 changes)
+BRAZILIAN PORTUGUESE: 61.9% [180/291] (average 5.8 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>BRAZILIAN PORTUGUESE: */ahsˈilɐ/ - /aɦʒˈilɐ/ <argila>
@@ -108,6 +108,20 @@ STAGE 5: BRAZILIAN PORTUGUESE
 fˈɔɾsɐ > fˈɔhsɐ	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
 fˈɔhsɐ		Final form
 
+"FAT": /ɡrˈassãː/ <*grassam>
+	>BRAZILIAN PORTUGUESE: */ɡɾˈasɐ/ - /ɡɾˈaʃɐ/ <graxa>
+ɡrˈassãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈassãː > ɡrˈassã	Loss of vowel length distinctions
+ɡrˈassã > ɡrˈassa	Loss of vowel nasalization
+STAGE 2: IBERO-ROMANCE
+ɡrˈassa > ɡrˈasa	Degemination of consonants except /n, l/
+STAGE 3: GALICIAN-PORTUGUESE
+ɡrˈasa > ɡɾˈasa	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: OLD PORTUGUESE
+ɡɾˈasa > ɡɾˈasɐ	Final unstressed vowel reduction
+ɡɾˈasɐ		Final form
+
 "ISLAND": /ˈisʊla/ <*isula>
 	>BRAZILIAN PORTUGUESE: */ˈizlɐ/ - /ˈiʎɐ/ <ilha>
 ˈisʊla		Etymon
@@ -121,7 +135,7 @@ STAGE 3: OLD PORTUGUESE
 ˈizlɐ		Final form
 
 "BE BORN": /nˈaskɛrɛ/ <*nascere>
-	>BRAZILIAN PORTUGUESE: */naʃˈeh/ - /nasˈeh/ <nascer>
+	>BRAZILIAN PORTUGUESE: */naʃ̪ˈeh/ - /nasˈeh/ <nascer>
 nˈaskɛrɛ		Etymon
 STAGE 1: ITALO-WESTERN ROMANCE
 nˈaskɛrɛ > nˈaskʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
@@ -132,12 +146,13 @@ nˈasʦʲɛrɛ > nˈasʦɛrɛ	Loss of palatalization on affricates: /ʦʲ, ʣʲ/
 nˈasʦɛrɛ > nˈasʦere	Unstressed /ɛ, ɔ/ -> /e, o/
 nˈasʦere > nasʦˈere	Stress in verbs shifts to penultimate syllable
 STAGE 4: GALICIAN-PORTUGUESE
-nasʦˈere > naʃˈere	Resolution of adjacent sibilants
-naʃˈere > naʃˈeɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-naʃˈeɾe > naʃˈeɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+nasʦˈere > nass̪ˈere	Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+nass̪ˈere > naʃ̪ˈere	/ss/ -> /ʃ/
+naʃ̪ˈere > naʃ̪ˈeɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+naʃ̪ˈeɾe > naʃ̪ˈeɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
 STAGE 5: BRAZILIAN PORTUGUESE
-naʃˈeɾ > naʃˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
-naʃˈeh		Final form
+naʃ̪ˈeɾ > naʃ̪ˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
+naʃ̪ˈeh		Final form
 
 "SIT": /sɛdɛntˈaːrɛ/ <*sedentāre>
 	>BRAZILIAN PORTUGUESE: */sedŋtˈah/ - /sẽtˈah/ <sentar>
@@ -171,6 +186,19 @@ tˈotto > tˈoto	Simplification of consonant clusters
 STAGE 4: OLD PORTUGUESE
 tˈoto > tˈotu	Final unstressed vowel reduction
 tˈotu		Final form
+
+"BEAR": /ˈʊssʊ̃ː/ <*ussum>
+	>BRAZILIAN PORTUGUESE: */ˈosu/ - /ˈusu/ <usso>
+ˈʊssʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈʊssʊ̃ː > ˈʊssʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+ˈʊssʊ > ˈosso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 3: IBERO-ROMANCE
+ˈosso > ˈoso	Degemination of consonants except /n, l/
+STAGE 4: OLD PORTUGUESE
+ˈoso > ˈosu	Final unstressed vowel reduction
+ˈosu		Final form
 
 "FLIGHT": /wˈɔɫʊ̃ː/ <*wolum>
 	>BRAZILIAN PORTUGUESE: */vˈɔw/ - /vˈou/ <voo>
@@ -447,7 +475,7 @@ STAGE 2: CONTINENTAL ROMANCE
 klamˈarɛ > kʎamˈarɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
 STAGE 3: IBERO-ROMANCE
 kʎamˈarɛ > kʎamˈare	Unstressed /ɛ, ɔ/ -> /e, o/
-kʎamˈare > ʎamˈare	/kʎ, pʎ/ -> /ʎ/
+kʎamˈare > ʎamˈare	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 4: GALICIAN-PORTUGUESE
 ʎamˈare > ʎãmˈare	Nasalization of vowels before /ŋ, m/
 ʎãmˈare > ʧãmˈare	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
@@ -510,22 +538,6 @@ koɾtˈesa > koɾtˈesɐ	Final unstressed vowel reduction
 STAGE 7: BRAZILIAN PORTUGUESE
 koɾtˈesɐ > kohtˈesɐ	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
 kohtˈesɐ		Final form
-
-"FAT": /krˈassʊ̃ː/ <crassum>
-	>BRAZILIAN PORTUGUESE: */kɾˈajʃu/ - /ɡɾˈaʃɐ/ <graxa>
-krˈassʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-krˈassʊ̃ː > krˈassʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-krˈassʊ > krˈasso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-krˈasso > krˈaʃo	/ss/ -> /ʃ/
-STAGE 4: GALICIAN-PORTUGUESE
-krˈaʃo > kɾˈaʃo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 5: OLD PORTUGUESE
-kɾˈaʃo > kɾˈajʃo	Raising and diphthongization before /ʃ, ʒ/
-kɾˈajʃo > kɾˈajʃu	Final unstressed vowel reduction
-kɾˈajʃu		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>BRAZILIAN PORTUGUESE: */kɾˈojʃ/ - /kɾˈujʃ/ <cruz>
@@ -904,7 +916,7 @@ STAGE 3: ITALO-WESTERN ROMANCE
 ɡʲɪŋɡʲˈiva > jɪŋɡʲˈiva	Palatalization: /gj~ɡʲ/ -> /j/
 STAGE 4: WESTERN ROMANCE
 jɪŋɡʲˈiva > jeŋɡʲˈiva	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-jeŋɡʲˈiva > jeɲɡʲˈiva	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+jeŋɡʲˈiva > jeɲɡʲˈiva	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 jeɲɡʲˈiva > jeɲʤˈiva	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 STAGE 5: IBERO-ROMANCE
 jeɲʤˈiva > eɲʤˈiva	Word-initial /j/ deleted in unstressed syllables
@@ -918,19 +930,19 @@ ẽʒˈiva > ẽʒˈivɐ	Final unstressed vowel reduction
 ẽʒˈivɐ		Final form
 
 "THICK": /ɡrˈɔssʊ̃ː/ <grossum>
-	>BRAZILIAN PORTUGUESE: */ɡɾˈɔʃu/ - /ɡɾˈosu/ <grosso>
+	>BRAZILIAN PORTUGUESE: */ɡɾˈɔsu/ - /ɡɾˈosu/ <grosso>
 ɡrˈɔssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈɔssʊ̃ː > ɡrˈɔssʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 ɡrˈɔssʊ > ɡrˈɔsso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: IBERO-ROMANCE
-ɡrˈɔsso > ɡrˈɔʃo	/ss/ -> /ʃ/
+ɡrˈɔsso > ɡrˈɔso	Degemination of consonants except /n, l/
 STAGE 4: GALICIAN-PORTUGUESE
-ɡrˈɔʃo > ɡɾˈɔʃo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+ɡrˈɔso > ɡɾˈɔso	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 5: OLD PORTUGUESE
-ɡɾˈɔʃo > ɡɾˈɔʃu	Final unstressed vowel reduction
-ɡɾˈɔʃu		Final form
+ɡɾˈɔso > ɡɾˈɔsu	Final unstressed vowel reduction
+ɡɾˈɔsu		Final form
 
 "THROAT": /ɡˈʊɫãː/ <gulam>
 	>BRAZILIAN PORTUGUESE: */ɡˈoɐ/ - /ɡˈɔlɐ/ <gola>
@@ -1244,8 +1256,7 @@ STAGE 3: IBERO-ROMANCE
 mɔrseɡˈarɛ > mɔrsiɡˈarɛ	Intertonic /e, o/ raise to /i, u/
 mɔrsiɡˈarɛ > mɔrsiɣˈarɛ	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/
 mɔrsiɣˈarɛ > morsiɣˈare	Unstressed /ɛ, ɔ/ -> /e, o/
-morsiɣˈare > mossiɣˈare	Simplification of consonant clusters
-mossiɣˈare > mosiɣˈare	Degemination of consonants except /n, l/
+morsiɣˈare > mosiɣˈare	Simplification of consonant clusters
 STAGE 4: GALICIAN-PORTUGUESE
 mosiɣˈare > mosiɣˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 mosiɣˈaɾe > mosiɣˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
@@ -1418,17 +1429,17 @@ STAGE 5: MODERN PORTUGUESE
 ˈoʎoʃ		Final form
 
 "BONE": /ˈɔssʊ̃ː/ <ossum>
-	>BRAZILIAN PORTUGUESE: */ˈɔʃu/ - /ˈosu/ <osso>
+	>BRAZILIAN PORTUGUESE: */ˈɔsu/ - /ˈosu/ <osso>
 ˈɔssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔssʊ̃ː > ˈɔssʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 ˈɔssʊ > ˈɔsso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: IBERO-ROMANCE
-ˈɔsso > ˈɔʃo	/ss/ -> /ʃ/
+ˈɔsso > ˈɔso	Degemination of consonants except /n, l/
 STAGE 4: OLD PORTUGUESE
-ˈɔʃo > ˈɔʃu	Final unstressed vowel reduction
-ˈɔʃu		Final form
+ˈɔso > ˈɔsu	Final unstressed vowel reduction
+ˈɔsu		Final form
 
 "BELLY": /pˈantɪkɛ̃ː/ <panticem>
 	>BRAZILIAN PORTUGUESE: */pˈɐ̃ʧijʃ/ - /pˈɐ̃sɐ/ <pança>
@@ -1485,7 +1496,7 @@ pˈaβɾɐ > pˈabɾɐ	Lenition of voiced stops is reversed
 pˈabɾɐ		Final form
 
 "BIRD": /pˈassɛrɛ̃ː/ <passerem>
-	>BRAZILIAN PORTUGUESE: */pˈajʃɾi/ - /pˈasɐɾu/ <pássaro>
+	>BRAZILIAN PORTUGUESE: */pˈasɾi/ - /pˈasɐɾu/ <pássaro>
 pˈassɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈassɛrɛ̃ː > pˈassɛrɛ̃	Loss of vowel length distinctions
@@ -1494,15 +1505,14 @@ STAGE 2: WESTERN ROMANCE
 pˈassɛrɛ > pˈassrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: IBERO-ROMANCE
 pˈassrɛ > pˈassre	Unstressed /ɛ, ɔ/ -> /e, o/
-pˈassre > pˈaʃre	/ss/ -> /ʃ/
+pˈassre > pˈasre	Degemination of consonants except /n, l/
 STAGE 4: GALICIAN-PORTUGUESE
-pˈaʃre > pˈaʃɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+pˈasre > pˈasɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 5: OLD PORTUGUESE
-pˈaʃɾe > pˈajʃɾe	Raising and diphthongization before /ʃ, ʒ/
-pˈajʃɾe > pˈajʃɾɨ	Final unstressed vowel reduction
+pˈasɾe > pˈasɾɨ	Final unstressed vowel reduction
 STAGE 6: BRAZILIAN PORTUGUESE
-pˈajʃɾɨ > pˈajʃɾi	/ɨ/ -> /i/
-pˈajʃɾi		Final form
+pˈasɾɨ > pˈasɾi	/ɨ/ -> /i/
+pˈasɾi		Final form
 
 "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
 	>BRAZILIAN PORTUGUESE: */pedˈuʎu/ - /piˈoʎu/ <piolho>
@@ -1536,8 +1546,7 @@ pˈɛrseko > pˈɛrseɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, �
 STAGE 3: IBERO-ROMANCE
 pˈɛrseɡo > pˈɛrsiɡo	Intertonic /e, o/ raise to /i, u/
 pˈɛrsiɡo > pˈɛrsiɣo	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/
-pˈɛrsiɣo > pˈɛssiɣo	Simplification of consonant clusters
-pˈɛssiɣo > pˈɛsiɣo	Degemination of consonants except /n, l/
+pˈɛrsiɣo > pˈɛsiɣo	Simplification of consonant clusters
 STAGE 4: OLD PORTUGUESE
 pˈɛsiɣo > pˈɛsiɣu	Final unstressed vowel reduction
 STAGE 5: BRAZILIAN PORTUGUESE
@@ -1559,6 +1568,30 @@ STAGE 4: MODERN PORTUGUESE
 pˈeu > pˈew	Diphthongization: /Vu, Vo/ -> /Vw/
 pˈew		Final form
 
+"FISH": /pˈɪskɛ̃ː/ <piscem>
+	>BRAZILIAN PORTUGUESE: */pˈejʃ̪i/ - /pˈejʃi/ <peixe>
+pˈɪskɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɪskɛ̃ː > pˈɪskɛ̃	Loss of vowel length distinctions
+pˈɪskɛ̃ > pˈɪskɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+pˈɪskɛ > pˈɪskʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+pˈɪskʲɛ > pˈeskʲɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈeskʲɛ > pˈesʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: IBERO-ROMANCE
+pˈesʦʲɛ > pˈesʦɛ	Loss of palatalization on affricates: /ʦʲ, ʣʲ/ -> /ʦ, ʣ/
+pˈesʦɛ > pˈesʦe	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 5: GALICIAN-PORTUGUESE
+pˈesʦe > pˈess̪e	Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+pˈess̪e > pˈeʃ̪e	/ss/ -> /ʃ/
+STAGE 6: OLD PORTUGUESE
+pˈeʃ̪e > pˈejʃ̪e	Raising and diphthongization before /ʃ, ʒ/
+pˈejʃ̪e > pˈejʃ̪ɨ	Final unstressed vowel reduction
+STAGE 7: BRAZILIAN PORTUGUESE
+pˈejʃ̪ɨ > pˈejʃ̪i	/ɨ/ -> /i/
+pˈejʃ̪i		Final form
+
 "RAIN": /pɫˈʊwiãː/ <pluviam>
 	>BRAZILIAN PORTUGUESE: */ʃˈuvjɐ/ - /ʃˈuvɐ/ <chuva>
 pɫˈʊwiãː		Etymon
@@ -1575,7 +1608,7 @@ plˈʊvja > pʎˈʊvja	/pl, fl/ -> /pʎ, fʎ/
 STAGE 4: WESTERN ROMANCE
 pʎˈʊvja > pʎˈovja	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 5: IBERO-ROMANCE
-pʎˈovja > ʎˈovja	/kʎ, pʎ/ -> /ʎ/
+pʎˈovja > ʎˈovja	/kʎ, pʎ, fʎ/ -> /ʎ/
 ʎˈovja > ʎˈuvja	Stressed vowels raise before palatals: /a, ε, ɔ, o/ -> /e, e, o, u/
 STAGE 6: GALICIAN-PORTUGUESE
 ʎˈuvja > ʧˈuvja	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
@@ -1995,20 +2028,6 @@ STAGE 4: OLD PORTUGUESE
 ˈũo > ˈũu	Final unstressed vowel reduction
 ˈũu		Final form
 
-"BEAR": /ˈʊrsʊ̃ː/ <ursum>
-	>BRAZILIAN PORTUGUESE: */ˈosu/ - /ˈusu/ <usso>
-ˈʊrsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ˈʊrsʊ > ˈorso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-ˈorso > ˈosso	Simplification of consonant clusters
-ˈosso > ˈoso	Degemination of consonants except /n, l/
-STAGE 4: OLD PORTUGUESE
-ˈoso > ˈosu	Final unstressed vowel reduction
-ˈosu		Final form
-
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
 	>BRAZILIAN PORTUGUESE: */veˈih/ - /vˈih/ <vir>
 wɛnˈiːrɛ		Etymon
@@ -2117,6 +2136,25 @@ STAGE 4: MODERN PORTUGUESE
 STAGE 5: BRAZILIAN PORTUGUESE
 ˈaɫmɐ > ˈawmɐ	Dark /ɫ/ is vocalized to /w/
 ˈawmɐ		Final form
+
+"LOW": /bˈassiʊ̃ː/ <*bassium>
+	>BRAZILIAN PORTUGUESE: /bˈajʃu/ <baixo> (9 changes)
+bˈassiʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈassiʊ̃ː > bˈassjʊ̃ː	Diphthongization: /[iɪe]V/ -> /jV/
+bˈassjʊ̃ː > bˈassjʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+bˈassjʊ > bˈassʲʊ	Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
+STAGE 3: WESTERN ROMANCE
+bˈassʲʊ > bˈassʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: IBERO-ROMANCE
+bˈassʲo > bˈasʲo	Degemination of consonants except /n, l/
+STAGE 5: GALICIAN-PORTUGUESE
+bˈasʲo > bˈaʃo	Palatal strengthening: /sʲ, zʲ/ -> /ʃ, ʒ/
+STAGE 6: OLD PORTUGUESE
+bˈaʃo > bˈajʃo	Raising and diphthongization before /ʃ, ʒ/
+bˈajʃo > bˈajʃu	Final unstressed vowel reduction
+bˈajʃu		Final form
 
 "DAY": /dˈia/ <*dia>
 	>BRAZILIAN PORTUGUESE: /ʤˈiɐ/ <ʤia> (2 changes)
@@ -2267,7 +2305,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 afflˈarɛ > affʎˈarɛ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: IBERO-ROMANCE
 affʎˈarɛ > affʎˈare	Unstressed /ɛ, ɔ/ -> /e, o/
-affʎˈare > afʎˈare	Degemination of consonants except /n, l/
+affʎˈare > afʎˈare	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 4: GALICIAN-PORTUGUESE
 afʎˈare > aʧˈare	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 aʧˈare > aʧˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
@@ -2357,7 +2395,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 ˈaŋɡɛlʊ > ˈaŋɡʲɛlʊ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
 STAGE 3: WESTERN ROMANCE
 ˈaŋɡʲɛlʊ > ˈaŋɡʲɛlo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ˈaŋɡʲɛlo > ˈaɲɡʲɛlo	/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar
+ˈaŋɡʲɛlo > ˈaɲɡʲɛlo	/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar
 ˈaɲɡʲɛlo > ˈaɲʤɛlo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 STAGE 4: IBERO-ROMANCE
 ˈaɲʤɛlo > ˈaɲʤelo	Unstressed /ɛ, ɔ/ -> /e, o/
@@ -2490,20 +2528,6 @@ bˈɐ̃ɲo > bˈɐ̃ɲu	Final unstressed vowel reduction
 STAGE 5: BRAZILIAN PORTUGUESE
 bˈɐ̃ɲu > bˈɐ̃j̃u	/ɲ/ -> /j̃/
 bˈɐ̃j̃u		Final form
-
-"LOW": /bˈassʊ̃ː/ <bassum>
-	>BRAZILIAN PORTUGUESE: /bˈajʃu/ <baixo> (6 changes)
-bˈassʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈassʊ̃ː > bˈassʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-bˈassʊ > bˈasso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-bˈasso > bˈaʃo	/ss/ -> /ʃ/
-STAGE 4: OLD PORTUGUESE
-bˈaʃo > bˈajʃo	Raising and diphthongization before /ʃ, ʒ/
-bˈajʃo > bˈajʃu	Final unstressed vowel reduction
-bˈajʃu		Final form
 
 "BEAUTIFUL (F)": /bˈɛlʲlʲãː/ <bellam>
 	>BRAZILIAN PORTUGUESE: /bˈɛlɐ/ <bela> (5 changes)
@@ -2891,7 +2915,7 @@ klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ -> /kʎ, ɡʎ/
 kʎˈaβɛ > kʎˈavɛ	/β/ -> /v/
 STAGE 3: IBERO-ROMANCE
 kʎˈavɛ > kʎˈave	Unstressed /ɛ, ɔ/ -> /e, o/
-kʎˈave > ʎˈave	/kʎ, pʎ/ -> /ʎ/
+kʎˈave > ʎˈave	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 4: GALICIAN-PORTUGUESE
 ʎˈave > ʧˈave	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 STAGE 5: OLD PORTUGUESE
@@ -3367,7 +3391,7 @@ fˈĩŋ > fˈĩ	Deletion of /ŋ/ after nasalized vowels
 fˈĩ		Final form
 
 "FLAME": /fɫˈammãː/ <flammam>
-	>BRAZILIAN PORTUGUESE: /ʃˈɐ̃mɐ/ <chama> (10 changes)
+	>BRAZILIAN PORTUGUESE: /ʃˈɐ̃mɐ/ <chama> (11 changes)
 fɫˈammãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fɫˈammãː > fɫˈammã	Loss of vowel length distinctions
@@ -3376,10 +3400,11 @@ flˈammã > flˈamma	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 flˈamma > fʎˈamma	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: IBERO-ROMANCE
-fʎˈamma > fʎˈama	Degemination of consonants except /n, l/
+fʎˈamma > ʎˈamma	/kʎ, pʎ, fʎ/ -> /ʎ/
+ʎˈamma > ʎˈama	Degemination of consonants except /n, l/
 STAGE 4: GALICIAN-PORTUGUESE
-fʎˈama > fʎˈãma	Nasalization of vowels before /ŋ, m/
-fʎˈãma > ʧˈãma	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
+ʎˈama > ʎˈãma	Nasalization of vowels before /ŋ, m/
+ʎˈãma > ʧˈãma	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 STAGE 5: OLD PORTUGUESE
 ʧˈãma > ʧˈɐ̃ma	/ã/ -> /ɐ̃/
 ʧˈɐ̃ma > ʃˈɐ̃ma	Spirantization: /ʧ/ -> /ʃ/
@@ -3387,7 +3412,7 @@ STAGE 5: OLD PORTUGUESE
 ʃˈɐ̃mɐ		Final form
 
 "FLOWER": /fɫˈoːrɛ̃ː/ <flōrem>
-	>BRAZILIAN PORTUGUESE: /ʃˈoh/ <chor> (10 changes)
+	>BRAZILIAN PORTUGUESE: /ʃˈoh/ <chor> (11 changes)
 fɫˈoːrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fɫˈoːrɛ̃ː > fɫˈorɛ̃	Loss of vowel length distinctions
@@ -3397,8 +3422,9 @@ STAGE 2: ITALO-WESTERN ROMANCE
 flˈorɛ > fʎˈorɛ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: IBERO-ROMANCE
 fʎˈorɛ > fʎˈore	Unstressed /ɛ, ɔ/ -> /e, o/
+fʎˈore > ʎˈore	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 4: GALICIAN-PORTUGUESE
-fʎˈore > ʧˈore	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
+ʎˈore > ʧˈore	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 ʧˈore > ʧˈoɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 ʧˈoɾe > ʧˈoɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
 STAGE 5: OLD PORTUGUESE
@@ -4449,29 +4475,6 @@ pˈẽŋna > pˈẽna	Deletion of /ŋ/ after nasalized vowels
 pˈẽna > pˈẽnɐ	Final unstressed vowel reduction
 pˈẽnɐ		Final form
 
-"FISH": /pˈɪskɛ̃ː/ <piscem>
-	>BRAZILIAN PORTUGUESE: /pˈejʃi/ <peixe> (11 changes)
-pˈɪskɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɪskɛ̃ː > pˈɪskɛ̃	Loss of vowel length distinctions
-pˈɪskɛ̃ > pˈɪskɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-pˈɪskɛ > pˈɪskʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-pˈɪskʲɛ > pˈeskʲɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-pˈeskʲɛ > pˈesʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-STAGE 4: IBERO-ROMANCE
-pˈesʦʲɛ > pˈesʦɛ	Loss of palatalization on affricates: /ʦʲ, ʣʲ/ -> /ʦ, ʣ/
-pˈesʦɛ > pˈesʦe	Unstressed /ɛ, ɔ/ -> /e, o/
-STAGE 5: GALICIAN-PORTUGUESE
-pˈesʦe > pˈeʃe	Resolution of adjacent sibilants
-STAGE 6: OLD PORTUGUESE
-pˈeʃe > pˈejʃe	Raising and diphthongization before /ʃ, ʒ/
-pˈejʃe > pˈejʃɨ	Final unstressed vowel reduction
-STAGE 7: BRAZILIAN PORTUGUESE
-pˈejʃɨ > pˈejʃi	/ɨ/ -> /i/
-pˈejʃi		Final form
-
 "PLAGUE": /plˈaːɡãː/ <plāgam>
 	>BRAZILIAN PORTUGUESE: /ʃˈaɡɐ/ <chaga> (9 changes)
 plˈaːɡãː		Etymon
@@ -4483,7 +4486,7 @@ plˈaɡa > pʎˈaɡa	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: WESTERN ROMANCE
 pʎˈaɡa > pʎˈaɣa	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 STAGE 4: IBERO-ROMANCE
-pʎˈaɣa > ʎˈaɣa	/kʎ, pʎ/ -> /ʎ/
+pʎˈaɣa > ʎˈaɣa	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 5: GALICIAN-PORTUGUESE
 ʎˈaɣa > ʧˈaɣa	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 STAGE 6: OLD PORTUGUESE
@@ -4505,7 +4508,7 @@ plˈenʊ > pʎˈenʊ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: WESTERN ROMANCE
 pʎˈenʊ > pʎˈeno	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 4: IBERO-ROMANCE
-pʎˈeno > ʎˈeno	/kʎ, pʎ/ -> /ʎ/
+pʎˈeno > ʎˈeno	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 5: GALICIAN-PORTUGUESE
 ʎˈeno > ʎˈeŋo	/m, n/ -> /ŋ/ intervocalically and in syllable coda
 ʎˈeŋo > ʎˈẽŋo	Nasalization of vowels before /ŋ, m/
@@ -4527,7 +4530,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 plorˈarɛ > pʎorˈarɛ	/pl, fl/ -> /pʎ, fʎ/
 STAGE 3: IBERO-ROMANCE
 pʎorˈarɛ > pʎorˈare	Unstressed /ɛ, ɔ/ -> /e, o/
-pʎorˈare > ʎorˈare	/kʎ, pʎ/ -> /ʎ/
+pʎorˈare > ʎorˈare	/kʎ, pʎ, fʎ/ -> /ʎ/
 STAGE 4: GALICIAN-PORTUGUESE
 ʎorˈare > ʧorˈare	/pʎ, fʎ, kʎ/ -> /ʎ/ -> /ʧ/
 ʧorˈare > ʧoɾˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
@@ -4675,21 +4678,25 @@ s̪ĩkwˈẽta > sĩkwˈẽta	/s̪, z̪/ merged with /s/
 sĩkwˈẽta > sĩkwˈẽtɐ	Final unstressed vowel reduction
 sĩkwˈẽtɐ		Final form
 
-"RED": /rˈʊssʊ̃ː/ <russum>
-	>BRAZILIAN PORTUGUESE: /hˈoʃu/ <roxo> (9 changes)
-rˈʊssʊ̃ː		Etymon
+"RED": /rˈʊsseʊ̃ː/ <*russeum>
+	>BRAZILIAN PORTUGUESE: /hˈoʃu/ <roxo> (12 changes)
+rˈʊsseʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-rˈʊssʊ̃ː > rˈʊssʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-rˈʊssʊ > rˈosso	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: IBERO-ROMANCE
-rˈosso > rˈoʃo	/ss/ -> /ʃ/
-STAGE 4: GALICIAN-PORTUGUESE
+rˈʊsseʊ̃ː > rˈʊssjʊ̃ː	Diphthongization: /[iɪe]V/ -> /jV/
+rˈʊssjʊ̃ː > rˈʊssjʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+rˈʊssjʊ > rˈʊssʲʊ	Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
+STAGE 3: WESTERN ROMANCE
+rˈʊssʲʊ > rˈossʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: IBERO-ROMANCE
+rˈossʲo > rˈosʲo	Degemination of consonants except /n, l/
+STAGE 5: GALICIAN-PORTUGUESE
+rˈosʲo > rˈoʃo	Palatal strengthening: /sʲ, zʲ/ -> /ʃ, ʒ/
 rˈoʃo > rˈoʃo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 5: OLD PORTUGUESE
+STAGE 6: OLD PORTUGUESE
 rˈoʃo > ʁˈoʃo	/r/ -> /ʁ/
 ʁˈoʃo > ʁˈoʃu	Final unstressed vowel reduction
-STAGE 6: BRAZILIAN PORTUGUESE
+STAGE 7: BRAZILIAN PORTUGUESE
 ʁˈoʃu > hˈoʃu	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
 hˈoʃu		Final form
 

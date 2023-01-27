@@ -178,7 +178,7 @@ def WesternRomance(word, italy=False):
         #'ʎ', 
         #'sʲ'
         ],
-        description='/ŋ, l, s/ palatalize to /ɲ, ʎ, sʲ/ when preceding palatalized velar'
+        description='/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar'
     )
 
     def FirstLenition(form):
@@ -451,9 +451,6 @@ def IberianRomance(word):
     #/kʎ, pʎ, fʎ/ -> /ʎ/
     word.sub('[kpf]ʎ', 'ʎ', description='/kʎ, pʎ, fʎ/ -> /ʎ/')
 
-    #Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/
-    #word.sub('[kpf]ʎ', 'jʎ', description='Word-medial /kʎ, pʎ, fʎ/ -> /jʎ/')
-
     #Word-initial /j/ deleted in unstressed syllables
     word.sub('^j(?!ˈ)', '', description='Word-initial /j/ deleted in unstressed syllables')
 
@@ -482,13 +479,16 @@ def IberianRomance(word):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])'],
-        repls=[r'\2', 'ʦ', 'ŋ'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
+        repls=[r'\2', 'ʦ', 'ŋ', 's'],
         description='Simplification of consonant clusters'
     )
 
+    #/ss/ -> /ʃ/ except adjacent to a low-mid vowel (unsure)
+    #word.sub('(?=[^ɔɛ])ss', 'ʃ', description='/ss/ -> /ʃ/ except adjacent to a low-mid vowel')
+
     #Degeminate consonants except /n, l, s/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #Lenition of intervocalic /f/ -> /v/ (actually /ɸ/ -> /β/)
     word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ -> /v/')
@@ -508,18 +508,22 @@ def IberianRomance(word):
     #/r, l/ are reversed in adjacent syllables
     word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔu]?)l', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
 
-    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    #Mid-low vowels also raise before palatalized /Cʲ/
     word.multisub(
         patterns=[
             #'e(?=.ʲ)', 
-            'ˈ[aɛ](?=j|(.ʲ))', #ʎɲ 
-            'ˈo(?=([mpbβvsz][jʲ])|[jʎɲ])', 
+            'ˈa(?=j)', #ʎɲ 
+            'ˈɛ(?=j|(.ʲ))', #ʎɲ 
+            'ˈo(?=[jʎɲ]|[mpbβvsz]j)', 
             'ˈɔ(?=([mpbβvsz][jʲ])|[jʎɲ])'],
         repls=[
             #'i', 
-            'ˈe', 'ˈu', 'ˈo'],
+            'ˈe', 'ˈe', 'ˈu', 'ˈo'],
         description='Stressed vowels raise before palatals: /a, ε, ɔ, o/ -> /e, e, o, u/'
     )
+
+    
 
     return word
 
@@ -557,15 +561,15 @@ def Spanish(word):
     #Word-initial /j/ -> /ɟ͡ʝ/
     word.sub('^j', 'ʝ', description='Word-initial /j/ -> /ʝ/')
 
-    #/sʲ, zʲ/ merged with /s̪, z̪/ (unsure)
+    #/sʲ, zʲ/ merged with /ʃ, z̪/ (unsure)
     word.multisub(
         patterns=['sʲ', 'zʲ'],
-        repls=['s̪', 'z̪'],
-        description='/sʲ, zʲ/ merged with /s̪, z̪/'
+        repls=['ʃ', 'z̪'],
+        description='/sʲ, zʲ/ merged with /ʃ, z̪/'
     )
 
     #/ss/ -> /ʃ/
-    word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
+    #word.sub('ss', 'ʃ', description='/ss/ -> /ʃ/')
 
     #Loss of palatalization except /lʲ/: /Cʲ/ -> /Cj/ or /C/
     word.multisub(

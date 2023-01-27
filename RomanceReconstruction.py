@@ -1286,6 +1286,13 @@ def Catalan(word):
     word.sub('(?<=[aeɛəioɔu])ʣ(?=ˈ?[aeɛəioɔu])', '', description='/ʣ/ deletes intervocalically')
     word.sub('(?<=[aeɛəioɔu])w(?=ˈ?[aeɛəioɔu])', '', description='/w/ deletes intervocalically')
 
+    #Resolution of hiatus
+    word.multisub(
+        patterns=[r'[eə](ˈ)?u'],
+        repls=[r'\1o'],
+        description='Resolution of hiatus'
+    )
+
     #Word-final /v/ -> /w/
     word.sub('v$', 'w', description='Word-final /v/ -> /w/')
 

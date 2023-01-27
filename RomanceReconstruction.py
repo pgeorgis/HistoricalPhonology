@@ -242,8 +242,8 @@ def WesternRomance(word, italy=False):
 
     #Additional consonant cluster simplification
     word.multisub(
-        patterns=['[dð][ɡʦʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
-        repls=['ʤ', r'\2\3', r'\2\2'],
+        patterns=['n[dð][ɡʦʣ]ʲ?', '[dð][ɡʦʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        repls=['nʤ', 'ʤʤ', r'\2\3', r'\2\2'],
         description='Simplification of consonant clusters'
     )
 
@@ -1103,9 +1103,6 @@ def Portuguese(word, dialect='PRT'):
 def OccitanoRomance(word):
     word.set_stage('Occitano-Romance')
 
-    #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
-
     #Palatal fortition: Intervocalic /j/ -> /ʝ/
     # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ -> /ʝ/')
     # word.sub('ç', 'ʧ')
@@ -1115,6 +1112,16 @@ def OccitanoRomance(word):
         description='Palatal fortition: /ç, ʝ, j/ -> /ʧ, ʤ, ʝ/'
     )
 
+    #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+    word.multisub(
+        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
+        repls=['ˈɛ', 'ˈɔ'],
+        description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
+    )
+
+    #Shortening of vowels which has been lengthened in stressed open syllables
+    word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
+
     #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
     word.multisub(
         patterns=['ʝ', 'x', 'θ'], 
@@ -1122,15 +1129,15 @@ def OccitanoRomance(word):
         description='Fortition: /ʝ, x, θ/ -> /ʤ, k, t/'
     )
 
-    #Shortening of vowels which has been lengthened in stressed open syllables
-    word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
-
-    #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+    #/ʤ, ʧ/ -> /ʃ, ʒ/
     word.multisub(
-        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
-        repls=['ˈɛ', 'ˈɔ'],
-        description='Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/'
+        patterns=[r'(^|[^ʧʤ])ʧ(?=[ˈaeɛəioɔu])', r'(^|[^ʧʤ])ʤ(?=[ˈaeɛəioɔu])'],
+        repls=[r'\1ʃ', r'\1ʒ'],
+        description='Spirantization: /ʧ, ʤ/ -> /ʃ, ʒ/ in syllable onset'
     )
+
+    #De-geminate consonants
+    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
     #/jˈe/ -> /jˈɛ/
     word.sub('jˈe', 'jˈɛ', description='/jˈe/ -> /jˈɛ/')
@@ -1140,13 +1147,6 @@ def OccitanoRomance(word):
 
     #/sʲ, zʲ/ -> /js, jz/
     word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ -> /js, jz/')
-
-    #/ʤ, ʧ/ -> /ʃ, ʒ/
-    word.multisub(
-        patterns=['ʧ(?=[ˈaeɛəioɔu])', 'ʤ(?=[ˈaeɛəioɔu])'],
-        repls=['ʃ', 'ʒ'],
-        description='Spirantization: /ʧ, ʤ/ -> /ʃ, ʒ/ in syllable onset'
-    )
 
     #Merger of /ð/ with /ʣ/
     word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ/')
@@ -1661,7 +1661,7 @@ def Oil(word):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 's', 'z', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #/a/ -> /ɑ/ before /s/
     word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')

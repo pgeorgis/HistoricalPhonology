@@ -372,11 +372,10 @@ def GalloRomance(word, ligurian=False):
     )
 
     #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants, then -> /ʤ/
-    #/j/ -> /ç/ word finally after /i/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', r'([ie]ː?)j$', 'ʝ'],
-        repls=['ʝ', 'ʝ', r'\1ç', 'ʤ'],
-        description='Palatal fortition: /j/ -> /ʝ~ç/ -> /ʤ/'
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', 'ʝ'],
+        repls=['ʝ', 'ʝ', 'ʤ'],
+        description='Palatal fortition: /j/ -> /ʝ/ -> /ʤ/'
     )
 
     #De-geminate obstruents word-finally
@@ -1390,6 +1389,9 @@ def Occitan(word):
 
 def GalloRhaetian(word):
     word.set_stage('Gallo-Rhaetian')
+
+    #/j/ -> /ç/ word finally after /i/
+    word.sub(r'([ie]ː?)j$', r'\1ç', description='/j/ -> /ç/ word finally after /i/')
 
     # #/b/ -> /β/ postvocalically, except before stressed back vowels
     #word.sub('(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])', 'β', description='/b/ -> /β/ intervocalically')

@@ -1208,6 +1208,12 @@ def Catalan(word):
     #/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
     word.sub(r'([ʦʣ])ʲ', r'\1', description='/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/')
 
+    #Vowel raising adjacent to palatal sibilants
+    word.multisub(
+        patterns=['o(?=[ʦʣʃ])'], #not ɲʎ
+        repls=['u'],
+        description='Vowel raising adjacent to palatal sibilants')
+
     #Intertonic /e, o/ raise to /i, u/
     word.multisub(
         patterns=[r'([aeɛioɔu].*[^ˈ])e([^̯].*[aeɛioɔu])', r'([aeɛioɔu].*[^ˈ])o([^̯].*[aeɛioɔu])'],
@@ -1271,6 +1277,9 @@ def Catalan(word):
 
     #Word-final /v/ -> /w/
     word.sub('v$', 'w', description='Word-final /v/ -> /w/')
+
+    #/uw/ -> /ew/ (dissimilation?)
+    word.sub('uw', 'ɛw')
 
     #Chain vowel shift: stressed /e/ -> /ə/ (not word initially), /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
     #preserve /ɛ/ before certain consonants, /l, w/ (r?)

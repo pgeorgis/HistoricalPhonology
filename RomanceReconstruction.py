@@ -739,6 +739,9 @@ def GalicianPortuguese(word):
         description='Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/'
     )
 
+    #Sibilant assimilation
+    word.sub(r'([sz]̪?|[ʃʒ])([sz]̪?|[ʃʒ])', r'\1\1', description='Sibilant assimilation')
+
     #/sʲ, zʲ/ -> /ʃ, ʒ/
     word.multisub(
         patterns=['sʲ', 'zʲ'],

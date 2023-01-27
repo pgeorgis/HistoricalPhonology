@@ -228,7 +228,7 @@ def WesternRomance(word, italy=False):
 
     #/jl, jn/ -> /ʎ, ɲ/
     word.multisub(
-        patterns=['jn', 'j[lʎ]'],
+        patterns=['jn(?!ˈ?[^aeɛioɔu])', 'j[lʎ]'],
         repls=['ɲ', 'ʎ'],
         description='Palatalization: /jl, jn/ -> /ʎ, ɲ/'
     )
@@ -388,6 +388,8 @@ def GalloRomance(word, ligurian=False):
 def IberianRomance(word):
     
     word.set_stage('Ibero-Romance')
+
+    word.sub(r'[aeɛioɔu]([jw])ˈ([eɛi])', r'ˈ\2\1', description='/VjˈV/ -> /ˈVj/')
 
     #Intervocalic /j/ strengthens to /ʝ/
     word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʝ', description='Intervocalic /j/ strengthens to /ʝ/')
@@ -732,6 +734,9 @@ def GalicianPortuguese(word):
     
     word.set_stage('Galician-Portuguese')
 
+    #before another consonant, /jn/ -> /n/, e.g. /jnt/ -> /nt/
+    word.sub('jn(?=[^aeɛioɔu])', 'n', description='Before another consonant, /jn/ -> /n/')
+
     #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
     word.multisub(
         patterns=['ʦ', 'ʣ', 'ʤ'],
@@ -768,6 +773,13 @@ def GalicianPortuguese(word):
         repls=['ŋ', 'ŋ', 'ŋ'],
         description='/m, n/ -> /ŋ/ intervocalically and in syllable coda'
     )
+
+    #Raising of vowels before /ŋ/ plus another consonant
+    # word.multisub(
+    #     patterns=['ej?ŋ(?!ˈ?[aeɛioɔu]|$)'], #'oj?ŋ(?!ˈ?[aeɛioɔu]|$)'],
+    #     repls=['iŋ'], #'uŋ'],
+    #     description='Vowel raising before /ŋC/'
+    # )
 
     #Nasalization of vowels before /ŋ, m/
     word.multisub(
@@ -1019,8 +1031,8 @@ def Portuguese(word, dialect='PRT'):
 
         #Unstressed vowel reduction: /a e i o/ -> /ɐ ɨ u/
         word.multisub(
-            patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)o(?!w)'],
-            repls=['ɐ', 'ɨ', 'u'],
+            patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)i$', '(?<!ˈ)o(?!w)'],
+            repls=['ɐ', 'ɨ', 'ɨ', 'u'],
             description='Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/'
         )
 

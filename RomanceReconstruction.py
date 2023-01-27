@@ -1303,9 +1303,9 @@ def Catalan(word):
     word.sub('uw', 'ɛw')
 
     #Chain vowel shift: stressed /e/ -> /ə/ (not word initially), /ɛ/ -> /e/, stressed /ə/ -> /ɛ/
-    #preserve /ɛ/ before certain consonants, /l, w, ŋ/, /r/ + vowel or coronal consonant
+    #preserve /ɛ/ before certain consonants, /l, w, ŋ/, /r/ + vowel or coronal consonant or /m/
     word.sub(r'(.+)ˈe(?!j)', r'\1ˈə', description='Chain vowel shift: /e/ -> /ə/')
-    word.sub('ɛ(?![lwŋ]|r(ˈ?[aeɛəioɔu]|[tdnsz]))', 'e', description='Chain vowel shift: /ɛ/ -> /e/')
+    word.sub('ɛ(?![lwŋ]|r(ˈ?[aeɛəioɔu]|[tdnszm]))', 'e', description='Chain vowel shift: /ɛ/ -> /e/')
     word.sub('ˈə', 'ˈɛ', description='Chain vowel shift: stressed /ə/ -> /ɛ/')
     
     #/ɛ/ raises to /e/ after /ʎ/, unless followed by any of the conditioning contexts for /ɛ/, listed above

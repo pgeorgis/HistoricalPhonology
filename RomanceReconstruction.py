@@ -19,7 +19,7 @@ def ProtoRomance(word, pos=''):
     )
 
     #/uɔ/ -> /ɔ/ (unsure of timing)
-    word.sub('uɔ', 'ɔ', description='/uɔ/ -> /ɔ/')
+    word.sub(r'u(ˈ)?ɔ', r'\1ɔ', description='/uɔ/ -> /ɔ/')
 
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ -> /Vw/
     #word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w',  description='/VwV/ -> /Vw/')

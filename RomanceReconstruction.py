@@ -448,16 +448,14 @@ def IberianRomance(word):
     )
     
     #Metathesis: /rɛ/ -> /ɛr/ word-finally after non-continuants, stress also shifts
-    #word.sub(r'^(.*)ˈ(.+)([pbtdkɡʦʣʧʤ])r[eɛ]$', r'\1\2\3ˈer', description='Metathesis: /rɛ, re/ -> /ˈɛr/ word-finally after non-continuants')
     #Stress in verbs shifts to penultimate syllable
     if word.pos == 'VERB':
-        # word.multisub(
-        #     patterns=[r'^(.*)ˈ(.+)(?=[eai]re$)', r'^(.*)ˈ(.+[^aei])re$'],
-        #     repls=[r'\1\2ˈ', r'\1\2ˈer'], 
-        #     description='Stress in verbs shifts to penultimate syllable'
-        # )
         word.sub(r'^(.*)ˈ(.+)(?=[eai]re$)', r'\1\2ˈ', description='Stress in verbs shifts to penultimate syllable')
-        word.sub(r'^(.*)ˈ(.+[^aei])re$', r'\1\2ˈer', description='Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress')
+        word.multisub(
+            patterns=[r'^(.*)ˈ([aɔ])(.*[^aei])re$', r'^(.*)ˈ([ie])(.*[^aei])re$'], 
+            repls=[r'\1\2\3ˈer', r'\1\2\3ˈ\2r'], 
+            description='Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress'
+        )
 
     #/kʎ, pʎ, fʎ/ -> /ʎ/
     word.sub('[kpf]ʎ', 'ʎ', description='/kʎ, pʎ, fʎ/ -> /ʎ/')

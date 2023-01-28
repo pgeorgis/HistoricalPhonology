@@ -242,9 +242,14 @@ def WesternRomance(word, italy=False):
 
     #Additional consonant cluster simplification
     word.multisub(
-        patterns=['n[dð][ɡʦʣ]ʲ?', '[dð][ɡʦʣ]ʲ?', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
-        repls=['nʤ', 'ʤʤ', r'\2\3', r'\2\2'],
-        description='Simplification of consonant clusters'
+        patterns=['n[ðd][ʦʣ]ʲ?', '[ðd][ʦʣ]ʲ?', 'n[ðd]ɡʲ?', '[ðd]ɡʲ?'],
+        repls=['nʣ', 'ʣʣ', 'nʤ', 'ʤʤ'],
+        description='Simplification of consonant clusters: /ðɡ/ -> /jɡ/ -> /ɡʲ/ -> /ʤ/, /ðʦʲ/ -> /ʣ/'
+    )
+    word.multisub(
+        patterns=[r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        repls=[r'\2\3', r'\2\2'],
+        description='Simplification of consonant clusters: C1C2C3 -> C2C3, C1C2 -> C2C2'
     )
 
     #Word-initial epenthesis /sC/ -> /esC/

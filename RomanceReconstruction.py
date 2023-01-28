@@ -919,6 +919,10 @@ def Portuguese(word, dialect='PRT'):
     
     word.set_stage('Old Portuguese')
     
+    # Verbal infinitives /-ir/ -> /-er/ if any preceded by consonant except /n/, or /Cɾ/
+    if word.pos == 'VERB':
+        word.sub(r'([^ɾ][^naeɛioɔu])ˈiɾ$', r'\1ˈeɾ', description='Verbal infinitives: /-ir/ -> /-er/')
+
     #Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels
     word.multisub(
             patterns=['(?<=[ao]̃)ŋ$', '(?<=[eɛ]̃)ŋ$'], 

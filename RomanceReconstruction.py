@@ -510,7 +510,7 @@ def IberianRomance(word):
     word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
     #/r, l/ are reversed in adjacent syllables
-    word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔu]?)l', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
+    word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔul]?)l(?!l)', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
 
     #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
     #Mid-low vowels also raise before palatalized /Cʲ/

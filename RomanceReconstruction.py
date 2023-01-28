@@ -407,14 +407,15 @@ def IberianRomance(word):
     word.multisub(
         patterns=[
             '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
-            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw])',
+            '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw]|ˈ[i])',
             '(?<=[bdɡ])ð(?=ˈ?[aeɛioɔujwrl])',
             #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujwrl])b(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwr])d(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujwrl])ɡ(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujw])p(?=ˈ?[aeɛioɔujwrl])',
-            '(?<=[aeɛioɔujw])tʲ(?=ˈ?[aeɛioɔujwrl])'],
+            '(?<=[aeɛioɔujw])tʲ(?=ˈ?[aeɛioɔujwrl])',
+            ],
         repls=['', '', 'j', 'β', 'ð', 'ɣ', 'b', 'dʲ'],
         description='Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/'
     )

@@ -627,13 +627,15 @@ def Spanish(word):
     word.sub('m$', 'n', description='Final /m/ -> /n/')
 
     #Syncope of word-final /e/ after intervocalic coronals (not ʣ)
-    word.sub('([aeɛioɔu][tdʦθðsznrlʎ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    word.sub('([aeɛioɔu][tdʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
 
     #/f/ -> /h/ in prevocalic (+ /j/) position in early Old Spanish
     word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
 
     #Word-final /ʎ/ -> /l/
     word.sub('ʎ$', 'l', description='Word-final /ʎ/ -> /l/')
+    #Word-final /ʝ/ -> /j/
+    word.sub('ʝ$', 'j', description='Word-final /ʝ/ -> /j/')
 
     #Diphthong simplification: /ije, ij/ -> /ej, i/
     word.multisub(

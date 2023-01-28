@@ -688,6 +688,13 @@ def Spanish(word):
     word.sub(r'([^w]ˈ)eʃ', r'\1ex', description='/ʃ/ -> /x/')
     word.sub('ʃ', 's', description='/ʃ/ -> /s/ elsewhere')
 
+    if word.pos == 'VERB':
+        #how else to access that the verb would have had /ɛ/ -> /je/ in root,  
+        #since distinction between /ɛ/ and /e/ would have been lost already in unstressed syllables?
+        # e.g. llevar, from levare, earlier conjugated forms lievo, lievas, etc. /lj/ -> /ʎ/ and influences other forms; later >llevar, llevo, llevas, etc.
+        if re.match('ɫˈ?ɛ(?!ɡ)', word.etymon):
+            word.sub('^lj?', 'ʎ', description='/l/-initial verbs with /e-je/ root paradigm shift /lj/ -> /ʎ/ in all forms')
+
     #/ow/ -> /o/
     word.sub('ow', 'o', description='/ow/ -> /o/')
 

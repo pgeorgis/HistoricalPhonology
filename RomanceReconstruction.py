@@ -403,10 +403,13 @@ def IberianRomance(word):
         description='Intertonic /e, o/ raise to /i, u/'
     )
 
+    #Western Romance /β/ -> /v/ in syllable onset
+    word.sub_syl('β(?!$)', 'v', syl_type='OPEN', description='Western Romance /β/ -> /v/')
+
     #Second lenition: intervocalic /b, d, ɡ, β, ð, ɣ/ -> /β, ð, ɣ, ø/
     word.multisub(
         patterns=[
-            '(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
+            #'(?<=[aeɛioɔujw])β(?=[aeɛioɔujw])',
             '(?<=[aeɛioɔujw])ð(?=[aeɛioɔujw]|ˈ[i])',
             '(?<=[bdɡ])ð(?=ˈ?[aeɛioɔujwrl])',
             #'(?<=[aeɛioɔujw])ɣ(?=[aeɛioɔujw])',
@@ -416,7 +419,8 @@ def IberianRomance(word):
             '(?<=[aeɛioɔujw])p(?=ˈ?[aeɛioɔujwrl])',
             '(?<=[aeɛioɔujw])tʲ(?=ˈ?[aeɛioɔujwrl])',
             ],
-        repls=['', '', 'j', 'β', 'ð', 'ɣ', 'b', 'dʲ'],
+        repls=[#'', 
+        '', 'j', 'β', 'ð', 'ɣ', 'b', 'dʲ'],
         description='Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/'
     )
 

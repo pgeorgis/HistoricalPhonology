@@ -291,8 +291,8 @@ def GalloRomance(word, ligurian=False):
     #Cð -> Cj
     #Double sibilants -> /ʃ/
     word.multisub(
-        patterns=['(?<=[pbtdkɡ])[ðɣ]', r'([szʦʣ])ʲ?([szʦʣ]ʲ?)'],
-        repls=['j', r'\1ʲ'],
+        patterns=['(?<=[pbtdkɡ])[ðɣ]', 's[sʦ]ʲ?'], #r'([szʦʣ])ʲ?([szʦʣ]ʲ?)'
+        repls=['j', 'sʲ'], #r'\1ʲ'
         description='Simplification of consonant clusters'
     )
 
@@ -1306,8 +1306,10 @@ def Catalan(word):
     #/β/ -> /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ -> /w/ before /l/')
 
+    #Geminate /ʣʣ/ -> /ʣ/
+
     #/ʦ, ʣ/ -> /w/ in syllable coda, post-vocalically
-    word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ]$', 'w', syl_type='CLOSED', description='/ʣ, ʦ/ -> /w/ in post-vocalic syllable coda')
+    word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ](?=$|[^ʦʣ])', 'w', syl_type='CLOSED', use_context=True, description='/ʣ, ʦ/ -> /w/ in post-vocalic syllable coda')
     word.sub('ʦ', 's', description='/ʦ/ -> /s/ elsewhere')
     #/ʣ/ deletes intervocalically
     word.sub('ʣ(?=ˈ)', 'w', description='/ʣ/ -> /w/ in stressed syllables')

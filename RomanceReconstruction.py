@@ -3234,7 +3234,7 @@ def Latin2Ligurian(word, **kwargs):
     return Ligurian(GalloItalic(Latin2GalloRomance(word, italy=True, ligurian=True, **kwargs)))
 
 def Latin2Venetian(word, **kwargs):
-    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, italy=True, **kwargs)))
+    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, italy=True, **kwargs), italy=True))
 
 def Latin2Friulian(word, **kwargs):
     return Friulian(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))

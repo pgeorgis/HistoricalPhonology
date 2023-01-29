@@ -2165,6 +2165,9 @@ def Romansch(word):
     word.sub('u', 'y', description='/u/ -> /y/')
     word.sub('y', 'i', description='/y/ -> /i/')
 
+    #/o/ -> /u/ before palatals /ɲ, ʎ/
+    word.sub('o(?=[ʎɲ])', 'u', description='/o/ -> /u/ before palatals /ɲ, ʎ/')
+
     #/l/ palatalizes to /ʎ/ word-initially before /i/
     word.sub('^l(?=ˈ?i)', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially before /i/')
 

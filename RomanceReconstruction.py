@@ -2158,6 +2158,9 @@ def Romansch(word):
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
 
+    #/ɔ/ fronts to /ɛ/ before /ʎ/
+    word.sub('ɔ(?=ʎ)', 'ɛ', description='/ɔ/ fronts to /ɛ/ before /ʎ/')
+
     #/u/ -> /y/ -> /i/
     word.sub('u', 'y', description='/u/ -> /y/')
     word.sub('y', 'i', description='/y/ -> /i/')

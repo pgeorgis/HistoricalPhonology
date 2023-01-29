@@ -217,7 +217,7 @@ def WesternRomance(word, italy=False):
         repls=[r'\1\3', r'\1\3', r'\1\2\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants or illegal sequences
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]']
+        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', 'vn']
     )
 
     #Palatalization: /dj~dʲ/ -> /j/

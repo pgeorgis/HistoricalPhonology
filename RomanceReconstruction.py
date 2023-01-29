@@ -332,6 +332,9 @@ def GalloRomance(word, ligurian=False):
     #Occurs in all Gallo-Romance EXCEPT Ligurian
     if not ligurian:
         word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
+        if word.pos == 'NOUN' or word.pos == 'ADJ':
+            # /o/ also lost before plural suffix /-s/
+            word.sub('(?<!ˈ)os$', 's', description='Loss of final unstressed vowels except /a/')
     #In Ligurian varieties, final vowels /e, o/ are lost only following /n, l, r/
     else:
         word.sub(r'(?<=[^wnrl])([nlr])[eɛioɔu]$', r'\1', description='Ligurian: final vowels lost after /n, l, r/')
@@ -348,6 +351,9 @@ def GalloRomance(word, ligurian=False):
 
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
+
+        #Excepted: /ts, ps/
+        form = re.sub(r'([tp])se$', r'\1s', form)
 
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
@@ -1648,8 +1654,9 @@ def Oil(word):
     )
 
     #The same diphthongization of /e, o/ -> /ej, ow/ occurs in words ending in a single consonant (except nasals, palatals, glides)
+    #also not with /os/, which derives from plurals
     word.multisub(
-        patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$', r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$'],
+        patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$', r'(?<!w)ˈo([^smnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$'],
         repls=[r'ˈej\1', r'ˈow\1'],
         description='Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant'
     )

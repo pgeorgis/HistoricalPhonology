@@ -1466,6 +1466,17 @@ def GalloRhaetian(word):
 def Oil(word):
     word.set_stage('Oïl')
 
+    #Certain personal pronouns lose stress/become unstressed 
+    if word.pos == 'PRON':
+        word.multisub(
+            patterns=[
+                r'^(.)ˈos$', # <nous>, <vous>
+                r'^ʤˈ' # <je>
+                ],
+            repls=[r'\1os', 'ʤ'],
+            description='Certain personal pronouns lose stress'
+        )
+
     # Palatal consonant causes following stressed /e/ in open syllable to raise to /i/
     word.sub_syl(r'([ʣʦʤʧʒʃɲʎ]|.ʲ)ˈ[eɛ]', r'\1ˈi', syl_type='OPEN', description='/e/ raises to /i/ in open syllables after palatal consonant')
 
@@ -1638,7 +1649,7 @@ def Oil(word):
 
     #The same diphthongization of /e, o/ -> /ej, ow/ occurs in words ending in a single consonant (except nasals, palatals, glides)
     word.multisub(
-        patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦw])$', r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦw])$'],
+        patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$', r'(?<!w)ˈo([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$'],
         repls=[r'ˈej\1', r'ˈow\1'],
         description='Diphthongization of /e, o/ -> /ej, ow/ in words ending in a single consonant'
     )
@@ -2012,7 +2023,7 @@ def ModernFrench(word, metropolitan=True):
     word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
     
     #Elision of final /ə/ except where a 3-consonant cluster at the end of the word would be produced
-    word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ])ə$', '', description='Elision of final /ə/ except after illicit consonant clusters')
+    word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ])ə$', '', exception=['^[^aeɛioɔuy]$'], description='Elision of final /ə/ except after illicit consonant clusters')
 
     #/ɛ/ -> /e/ in word-medial open syllables
     word.sub_syl('ɛː?(?=[^̃]+)', 'e', syl_type='OPEN', g_open=False, description='/ɛ/ -> /e/ in word-medial open syllables')

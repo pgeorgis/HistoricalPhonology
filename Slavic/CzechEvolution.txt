@@ -1,4 +1,4 @@
-CZECH: 36.6% [15/41] (average 5.0 changes)
+CZECH: 39.0% [16/41] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -171,26 +171,17 @@ ôbolkŭ > ôbolk	Loss of weak yers: /ĭ, ŭ/ -> ∅
 ôbolk > obolk	Loss of pitch accent
 obolk		Final form
 
-"FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>CZECH: */oɦɲ/ - /oɦɛɲ/ <oɦɛɲ>
-ǒɡnʲĭ		Etymon
-STAGE 1: WEST SLAVIC
-ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ǒɡnʲ > oɡnʲ	Loss of pitch accent
-STAGE 2: CZECH-SLOVAK
-oɡnʲ > oɡɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
-oɡɲ > oɦɲ	/ɡ/ -> /ɦ/
-oɦɲ		Final form
-
 "EIGHT_1": /osmĭ/ <osmь>
-	>CZECH: */osm/ - /osm̩/ <osm̩>
+	>CZECH: */osɛm/ - /osm̩/ <osm̩>
 osmĭ		Etymon
 STAGE 1: WEST SLAVIC
 osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 osmʲĭ > osmʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH
-osmʲ > osm	Loss of palatalization elsewhere
-osm		Final form
+osmʲ > osemʲ	Fleeting vowel epenthesis: CN# -> CeN#
+osemʲ > osem	Loss of palatalization elsewhere
+osem > osɛm	/e, æ/ -> /ɛ/
+osɛm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>CZECH: */pjɛpjɛl/ - /popɛl/ <popɛl>
@@ -350,6 +341,20 @@ STAGE 2: CZECH
 lʲet > let	Loss of palatalization elsewhere
 let > lɛt	/e, æ/ -> /ɛ/
 lɛt		Final form
+
+"FIRE_1": /ǒɡnʲĭ/ <ògňь>
+	>CZECH: /oɦɛɲ/ <oheň> (6 changes)
+ǒɡnʲĭ		Etymon
+STAGE 1: WEST SLAVIC
+ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+ǒɡnʲ > oɡnʲ	Loss of pitch accent
+STAGE 2: CZECH-SLOVAK
+oɡnʲ > oɡɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+oɡɲ > oɦɲ	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+oɦɲ > oɦeɲ	Fleeting vowel epenthesis: CN# -> CeN#
+oɦeɲ > oɦɛɲ	/e, æ/ -> /ɛ/
+oɦɛɲ		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>CZECH: /oko/ <oko> (1 changes)

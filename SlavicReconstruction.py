@@ -348,6 +348,10 @@ def CzechSlovak(word):
 def Czech(word):
     word.set_stage('Czech')
 
+    #Fleeting vowel epenthesis to break up consonant clusters
+    word.sub(r'(?<![aeɛiɨous]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    word.sub(r'(?<![aeɛiɨous])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
 

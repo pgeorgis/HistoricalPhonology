@@ -30,21 +30,34 @@ def HavliksLaw(word):
 
     return weak, strong
 
-def TransformStrongYers(form, strong_yer):
+def TransformYers(form, weak_yer=None, strong_yer=None, type='ALL', exception=None, exc_repl=None):
     weak, strong = HavliksLaw(form)
+    original = form[:]
     form = list(form)
-    for i in strong:
-        form[i-1] = strong_yer
-        form[i] = ''
-    return ''.join(form)
+    if type in ('ALL', 'WEAK'):
+        assert weak_yer is not None
+        for i in weak:
+            form[i-1] = weak_yer
+            form[i] = ''
+    if type in ('ALL', 'STRONG'):
+        assert strong_yer is not None
+        for i in strong:
+            form[i-1] = strong_yer
+            form[i] = ''
+    form = ''.join(form)
+    if exception:
+        assert exc_repl
+        for exc, repl in zip(exception, exc_repl):
+            if re.search(exc, form):
+                if not re.search(exc, original):
+                    form = re.sub(exc, repl, form)
+    return form
 
-def TransformWeakYers(form, weak_yer):
-    weak, strong = HavliksLaw(form)
-    form = list(form)
-    for i in weak:
-        form[i-1] = weak_yer
-        form[i] = ''
-    return ''.join(form)
+def TransformWeakYers(form, weak_yer, exception=None, exc_repl=None):
+    return TransformYers(form, type='WEAK', weak_yer=weak_yer, exception=exception, exc_repl=exc_repl)
+
+def TransformStrongYers(form, strong_yer, exception=None, exc_repl=None):
+    return TransformYers(form, type='STRONG', strong_yer=strong_yer, exception=exception, exc_repl=exc_repl)
 
 def NeostokavianShift(form):
     """Shift the pitch accent to the preceding syllabic unit"""
@@ -88,8 +101,6 @@ def SlovakRhythmicRule(form):
                     form = form[:start] + shorten_dict[group] + form[end:]
     return form
 
-
-#%%
 def CommonSlavic(word):
     word = Word(word)
     word.set_stage('Common Slavic')

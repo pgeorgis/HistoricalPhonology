@@ -526,20 +526,13 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='')
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Slavic/SlavicReconstruction.csv', help='Reconstruction input file')
-    parser.add_argument('-a','--ancestor', default='Proto-Slavic', help='Ancestral variety')
-    parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
-    args = vars(parser.parse_args())
-
-    trace_correct = args['trace_correct']
-    if trace_correct != True:
-        if trace_correct.lower() in ['0', 'false', 'no', 'n']:
-            trace_correct = False
-        elif trace_correct.lower() in ['1', 'true', 'yes', 'y']:
-            trace_correct = True
-        else:
-            trace_correct = True
-
-    test_data = load_reconstruction_file(args['file'], args['ancestor'].upper(), sep=',')
+    parser.add_argument('-a','--ancestor', default='PROTO-SLAVIC', help='Ancestral variety')
+    parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False)
+    args = parser.parse_args()
 
     lang_functions = {
         'CZECH':ProtoSlavic2Czech,
@@ -557,29 +550,47 @@ if __name__ == "__main__":
         'SLOVENIAN':ProtoSlavic2Slovenian,
     }
 
-    #Test all available languages by default
-    if args['langs'] == None:
-        args['langs'] = list(lang_functions.keys())
+    # Reconstruct all available languages by default
+    if args.langs is None:
+        langs = list(lang_functions.keys())
+    else:
+        langs = args.langs
 
-    for lang in args['langs']:
-        lang = lang.upper()
-        try:
-            func = lang_functions[lang]
-            test_forms([lang], func, test_data, print_correct=trace_correct, log=f'Slavic/{lang[0]+lang[1:].lower()}Evolution.txt')
+    if args.words is not None:
+        for word in args.words:
+            for lang in langs:
+                s = ''
+                func = lang_functions[lang.upper()]
+                if type(func) == tuple:
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                reflex = func(word, **kwargs)
+                l1 = f'{args.ancestor} /{word}/' 
+                l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
+                s += '\n\n' + l1 + '\n' + l2
+                changes = reflex.trace_changes()
+                s += '\n' + changes
+                print(s)
             print('\n')
-        except KeyError:
-            raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
+        exit()
 
 
+    if 'test' in args.do:
+        test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
 
-
-# if __name__ == "__main__":
-#     test_data = load_reconstruction_file('SlavicReconstruction.csv', 'Proto-Slavic', sep=',')
-
-#     for lang, func in zip(['Štokavian', 'Slovak', 'Czech', 'Polish'], [Slavic2Croatian, Slavic2Slovak, Slavic2Czech, Slavic2Polish]):
-#         test_forms([lang], func, test_data, print_correct=True)
-#         print('\n')
-#         #write_forms(start_forms=[entry[1] for entry in test_data if 'FRENCH' in test_data[entry]], funcs=[Latin2Romance, Latin2WesternRomance, Latin2GalloRomance, Latin2OldFrench, Latin2MiddleFrench, Latin2ModernFrench],
-#         #func_labels=['ROMANCE', 'WESTERN ROMANCE', 'GALLO-ROMANCE', 'OLD FRENCH', 'MIDDLE FRENCH' 'FRENCH'], outfile='French_evolution.tsv')
-        
+        for lang in langs:
+            lang = lang.upper()
+            try:
+                func = lang_functions[lang]
+                if isinstance(func, tuple):
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                if lang_name == 'Štokavian':
+                    lang_name = 'Serbo-Croatian'
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Slavic/{lang_name}Evolution.txt', **kwargs)
+            except KeyError:
+                raise KeyError(f'Variety "{lang}" not found in {args.file}')

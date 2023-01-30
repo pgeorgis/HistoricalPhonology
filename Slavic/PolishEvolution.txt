@@ -30,13 +30,14 @@ dʲervo > ʥervo	Palatalization strengthening: /dʲ/ -> /ʥ/
 ʥɛrvɔ		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>POLISH: */dɔ́br/ - /dɔbrɨ/ <dobry>
+	>POLISH: */dɔbr/ - /dɔbrɨ/ <dobry>
 dóbrŭ		Etymon
 STAGE 1: WEST SLAVIC
 dóbrŭ > dóbr	Loss of weak yers: /ĭ, ŭ/ -> ∅
+dóbr > dobr	Loss of pitch accent
 STAGE 2: POLISH
-dóbr > dɔ́br	/o/ -> /ɔ/
-dɔ́br		Final form
+dobr > dɔbr	/o/ -> /ɔ/
+dɔbr		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>POLISH: */ɡɔʥina/ - /ɡɔʥˈina/ <godzina>
@@ -49,13 +50,15 @@ STAGE 2: POLISH
 ɡɔʥina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>POLISH: */ɡɔwvá/ - /ɡwɔva/ <głowa>
+	>POLISH: */ɡɔwva/ - /ɡwɔva/ <głowa>
 ɡolvá		Etymon
-STAGE 1: POLISH
-ɡolvá > ɡoɫvá	/l/ -> /ɫ/
-ɡoɫvá > ɡowvá	/ɫ/ -> /w/
-ɡowvá > ɡɔwvá	/o/ -> /ɔ/
-ɡɔwvá		Final form
+STAGE 1: WEST SLAVIC
+ɡolvá > ɡolva	Loss of pitch accent
+STAGE 2: POLISH
+ɡolva > ɡoɫva	/l/ -> /ɫ/
+ɡoɫva > ɡowva	/ɫ/ -> /w/
+ɡowva > ɡɔwva	/o/ -> /ɔ/
+ɡɔwva		Final form
 
 "BLOOD_1": /krɨː/ <kry̑>
 	>POLISH: */krɨ/ - /krɛf/ <krew>
@@ -79,25 +82,28 @@ lot > lɔt	/o/ -> /ɔ/
 lɔt		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
-	>POLISH: */lɛ́tɔ/ - /lˈatɔ/ <lato>
+	>POLISH: */latɔ/ - /lˈatɔ/ <lato>
 lɛ́to		Etymon
 STAGE 1: WEST SLAVIC
 lɛ́to > lʲɛ́to	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲɛ́to > lʲɛto	Loss of pitch accent
 STAGE 2: POLISH
-lʲɛ́to > lɛ́to	/lʲ/ -> /l/
-lɛ́to > lɛ́tɔ	/o/ -> /ɔ/
-lɛ́tɔ		Final form
+lʲɛto > lʲato	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+lʲato > lato	/lʲ/ -> /l/
+lato > latɔ	/o/ -> /ɔ/
+latɔ		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>POLISH: */nɔ́c/ - /nɔʦ/ <noc>
+	>POLISH: */nɔc/ - /nɔʦ/ <noc>
 nócĭ		Etymon
 STAGE 1: WEST SLAVIC
 nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nócʲ > nocʲ	Loss of pitch accent
 STAGE 2: POLISH
-nócʲ > nóc	Loss of palatalization elsewhere
-nóc > nɔ́c	/o/ -> /ɔ/
-nɔ́c		Final form
+nocʲ > noc	Loss of palatalization elsewhere
+noc > nɔc	/o/ -> /ɔ/
+nɔc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>POLISH: */ɔbɔwk/ - /ɔbwɔk/ <obłok>
@@ -141,12 +147,14 @@ pʲas > pjas	Labial Cʲ -> Cj
 pjas		Final form
 
 "HAND_1": /rõká/ <rǫkà>
-	>POLISH: */rɔŋká/ - /rɛŋka/ <ręka>
+	>POLISH: */rɔŋka/ - /rɛŋka/ <ręka>
 rõká		Etymon
-STAGE 1: POLISH
-rõká > rɔ̃ká	/o/ -> /ɔ/
-rɔ̃ká > rɔŋká	ṼC -> VNC
-rɔŋká		Final form
+STAGE 1: WEST SLAVIC
+rõká > rõka	Loss of pitch accent
+STAGE 2: POLISH
+rõka > rɔ̃ka	/o/ -> /ɔ/
+rɔ̃ka > rɔŋka	ṼC -> VNC
+rɔŋka		Final form
 
 "DRY_1": /sûːxŭ/ <sȗxъ>
 	>POLISH: */sux/ - /suxɨ/ <suchy>

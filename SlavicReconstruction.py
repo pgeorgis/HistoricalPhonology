@@ -314,7 +314,7 @@ def WestSlavic(word):
     word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
 
     #Loss of pitch accent
-    word.sub('[̂̌]', '', description='Loss of pitch accent')
+    word.sub('[̂̌́]', '', description='Loss of pitch accent')
 
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')

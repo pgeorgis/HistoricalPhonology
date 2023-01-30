@@ -1,4 +1,4 @@
-SLOVAK: 41.5% [17/41] (average 5.9 changes)
+SLOVAK: 43.9% [18/41] (average 5.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -32,13 +32,14 @@ STAGE 3: SLOVAK
 ɟɛsæc		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>SLOVAK: */dɔ́br/ - /dɔbriː/ <dɔbriː>
+	>SLOVAK: */dɔbr/ - /dɔbriː/ <dɔbriː>
 dóbrŭ		Etymon
 STAGE 1: WEST SLAVIC
 dóbrŭ > dóbr	Loss of weak yers: /ĭ, ŭ/ -> ∅
+dóbr > dobr	Loss of pitch accent
 STAGE 2: SLOVAK
-dóbr > dɔ́br	/o/ -> /ɔ/
-dɔ́br		Final form
+dobr > dɔbr	/o/ -> /ɔ/
+dɔbr		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>SLOVAK: */jɛzɛrɔ/ - /jazɛrɔ/ <jazɛrɔ>
@@ -79,15 +80,17 @@ STAGE 3: SLOVAK
 ɦɔɟina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>SLOVAK: */ɦɔɫʋá/ - /ɦɫaʋa/ <ɦɫaʋa>
+	>SLOVAK: */ɦɔɫʋa/ - /ɦɫaʋa/ <ɦɫaʋa>
 ɡolvá		Etymon
-STAGE 1: CZECH-SLOVAK
-ɡolvá > ɦolvá	/ɡ/ -> /ɦ/
-STAGE 2: SLOVAK
-ɦolvá > ɦoɫvá	/l/ darkening
-ɦoɫvá > ɦoɫʋá	/v/ -> /ʋ/
-ɦoɫʋá > ɦɔɫʋá	/o/ -> /ɔ/
-ɦɔɫʋá		Final form
+STAGE 1: WEST SLAVIC
+ɡolvá > ɡolva	Loss of pitch accent
+STAGE 2: CZECH-SLOVAK
+ɡolva > ɦolva	/ɡ/ -> /ɦ/
+STAGE 3: SLOVAK
+ɦolva > ɦoɫva	/l/ darkening
+ɦoɫva > ɦoɫʋa	/v/ -> /ʋ/
+ɦoɫʋa > ɦɔɫʋa	/o/ -> /ɔ/
+ɦɔɫʋa		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>SLOVAK: */kɔra/ - /kʊ̯ɔra/ <kʊ̯ɔra>
@@ -133,15 +136,16 @@ let > ɫet	/l/ darkening
 ɫɛt		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
-	>SLOVAK: */ɫɛ́tɔ/ - /lˈɛtɔ/ <leto>
+	>SLOVAK: */ɫɛtɔ/ - /lˈɛtɔ/ <leto>
 lɛ́to		Etymon
 STAGE 1: WEST SLAVIC
 lɛ́to > lʲɛ́to	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲɛ́to > lʲɛto	Loss of pitch accent
 STAGE 2: SLOVAK
-lʲɛ́to > lɛ́to	Loss of palatalization elsewhere
-lɛ́to > ɫɛ́to	/l/ darkening
-ɫɛ́to > ɫɛ́tɔ	/o/ -> /ɔ/
-ɫɛ́tɔ		Final form
+lʲɛto > lɛto	Loss of palatalization elsewhere
+lɛto > ɫɛto	/l/ darkening
+ɫɛto > ɫɛtɔ	/o/ -> /ɔ/
+ɫɛtɔ		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>SLOVAK: */ɫiːst/ - /ɫist/ <ɫist>
@@ -156,15 +160,16 @@ liːst > ɫiːst	/l/ darkening
 ɫiːst		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>SLOVAK: */nɔ́c/ - /nɔʦ/ <noc>
+	>SLOVAK: */nɔc/ - /nɔʦ/ <noc>
 nócĭ		Etymon
 STAGE 1: WEST SLAVIC
 nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nócʲ > nocʲ	Loss of pitch accent
 STAGE 2: SLOVAK
-nócʲ > nóc	Loss of palatalization elsewhere
-nóc > nɔ́c	/o/ -> /ɔ/
-nɔ́c		Final form
+nocʲ > noc	Loss of palatalization elsewhere
+noc > nɔc	/o/ -> /ɔ/
+nɔc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>SLOVAK: */ɔbɔɫk/ - /ɔbɫak/ <ɔbɫak>
@@ -196,13 +201,6 @@ pŭtakŭ		Etymon
 STAGE 1: WEST SLAVIC
 pŭtakŭ > ptak	Loss of weak yers: /ĭ, ŭ/ -> ∅
 ptak		Final form
-
-"HAND_1": /rõká/ <rǫkà>
-	>SLOVAK: */ruká/ - /ruka/ <ruka>
-rõká		Etymon
-STAGE 1: CZECH-SLOVAK
-rõká > ruká	Vowel denasalization: /õ/ -> /u/
-ruká		Final form
 
 "DRY_1": /sûːxŭ/ <sȗxъ>
 	>SLOVAK: */suːx/ - /suxiː/ <suxiː>
@@ -415,6 +413,15 @@ STAGE 2: SLOVAK
 rʲɛːka > rɛːka	Loss of palatalization elsewhere
 rɛːka > rɪ̯ɛka	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
 rɪ̯ɛka		Final form
+
+"HAND_1": /rõká/ <rǫkà>
+	>SLOVAK: /ruka/ <ruka> (2 changes)
+rõká		Etymon
+STAGE 1: WEST SLAVIC
+rõká > rõka	Loss of pitch accent
+STAGE 2: CZECH-SLOVAK
+rõka > ruka	Vowel denasalization: /õ/ -> /u/
+ruka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>SLOVAK: /riba/ <ryba> (2 changes)

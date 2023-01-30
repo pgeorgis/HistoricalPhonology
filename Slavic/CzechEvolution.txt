@@ -1,4 +1,4 @@
-CZECH: 34.1% [14/41] (average 5.1 changes)
+CZECH: 36.6% [15/41] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -48,11 +48,12 @@ STAGE 3: CZECH
 ɟɛvjɛt		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>CZECH: */dóbr/ - /dobriː/ <dobriː>
+	>CZECH: */dobr/ - /dobriː/ <dobriː>
 dóbrŭ		Etymon
 STAGE 1: WEST SLAVIC
 dóbrŭ > dóbr	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dóbr		Final form
+dóbr > dobr	Loss of pitch accent
+dobr		Final form
 
 "TONGUE_1": /ẽzɨkŭ/ <ęzỳkъ>
 	>CZECH: */jɛzɪk/ - /jazɪk/ <jazɪk>
@@ -82,11 +83,13 @@ STAGE 3: CZECH
 ɦoɟɪna		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>CZECH: */ɦolvá/ - /ɦlava/ <ɦlava>
+	>CZECH: */ɦolva/ - /ɦlava/ <ɦlava>
 ɡolvá		Etymon
-STAGE 1: CZECH-SLOVAK
-ɡolvá > ɦolvá	/ɡ/ -> /ɦ/
-ɦolvá		Final form
+STAGE 1: WEST SLAVIC
+ɡolvá > ɡolva	Loss of pitch accent
+STAGE 2: CZECH-SLOVAK
+ɡolva > ɦolva	/ɡ/ -> /ɦ/
+ɦolva		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>CZECH: */ɦviːzda/ - /ɦvjɛzda/ <ɦvjɛzda>
@@ -128,13 +131,14 @@ kvjɛːt > kviːt	Reflex of yat /jɛː/ -> /iː/
 kviːt		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
-	>CZECH: */lɛ́to/ - /lˈɛːto/ <léto>
+	>CZECH: */lɛto/ - /lˈɛːto/ <léto>
 lɛ́to		Etymon
 STAGE 1: WEST SLAVIC
 lɛ́to > lʲɛ́to	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲɛ́to > lʲɛto	Loss of pitch accent
 STAGE 2: CZECH
-lʲɛ́to > lɛ́to	Loss of palatalization elsewhere
-lɛ́to		Final form
+lʲɛto > lɛto	Loss of palatalization elsewhere
+lɛto		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>CZECH: */liːst/ - /lɪst/ <lɪst>
@@ -148,15 +152,16 @@ lʲiːst > liːst	Loss of palatalization elsewhere
 liːst		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>CZECH: */nót/ - /noʦ/ <noc>
+	>CZECH: */not/ - /noʦ/ <noc>
 nócĭ		Etymon
 STAGE 1: WEST SLAVIC
 nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nócʲ > nocʲ	Loss of pitch accent
 STAGE 2: CZECH
-nócʲ > nóc	Loss of palatalization elsewhere
-nóc > nót	Depalatalization of word-final obstruents: /c/ -> /t/
-nót		Final form
+nocʲ > noc	Loss of palatalization elsewhere
+noc > not	Depalatalization of word-final obstruents: /c/ -> /t/
+not		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>CZECH: */obolk/ - /oblak/ <oblak>
@@ -217,13 +222,6 @@ pʲɛ̌s > pʲɛs	Loss of pitch accent
 STAGE 2: CZECH
 pʲɛs > pjɛs	Labial Cʲ -> Cj
 pjɛs		Final form
-
-"HAND_1": /rõká/ <rǫkà>
-	>CZECH: */ruká/ - /ruka/ <ruka>
-rõká		Etymon
-STAGE 1: CZECH-SLOVAK
-rõká > ruká	Vowel denasalization: /õ/ -> /u/
-ruká		Final form
 
 "DRY_1": /sûːxŭ/ <sȗxъ>
 	>CZECH: */suːx/ - /suxiː/ <suxiː>
@@ -385,6 +383,15 @@ STAGE 2: CZECH
 rʲɛːka > r̝ɛːka	/rʲ/ -> /r̝/
 r̝ɛːka > r̝ɛka	Reflex of yat /ɛː/ -> /ɛ/
 r̝ɛka		Final form
+
+"HAND_1": /rõká/ <rǫkà>
+	>CZECH: /ruka/ <ruka> (2 changes)
+rõká		Etymon
+STAGE 1: WEST SLAVIC
+rõká > rõka	Loss of pitch accent
+STAGE 2: CZECH-SLOVAK
+rõka > ruka	Vowel denasalization: /õ/ -> /u/
+ruka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>CZECH: /rɪba/ <ryba> (3 changes)

@@ -131,6 +131,13 @@ def EastSlavic(word):
 def Russian(word):
     word.set_stage('Russian')
 
+    # Unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[æieɛ]', '(?<!ˈ)[oɔa]', '(?<!ˈ)u'],
+        repls=['ɪ', 'ə', 'ʊ'],
+        description='Unstressed vowel reduction'
+    )
+
     return word
 
 def Belarusian(word):

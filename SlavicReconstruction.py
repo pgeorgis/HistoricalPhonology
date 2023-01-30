@@ -302,7 +302,10 @@ def WestSlavic(word):
     word.set_stage('West Slavic')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.sub('(?<![ʲjʦʃʒ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+    word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+
+    #Palatal assibilation
+    word.sub('c(?=[ieɛ])', 'ʦ', description='Palatal assibilation')
 
     #/mlʲ/ -> /mj/
     word.sub('mlʲ', 'mj', description='/mlʲ/ -> /mj/')

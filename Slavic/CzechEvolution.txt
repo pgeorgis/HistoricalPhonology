@@ -1,4 +1,4 @@
-CZECH: 39.0% [16/41] (average 5.1 changes)
+CZECH: 41.5% [17/41] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -150,18 +150,6 @@ lʲîːst > lʲiːst	Loss of pitch accent
 STAGE 2: CZECH
 lʲiːst > liːst	Loss of palatalization elsewhere
 liːst		Final form
-
-"NIGHT_1": /nócĭ/ <nòťь>
-	>CZECH: */not/ - /noʦ/ <noc>
-nócĭ		Etymon
-STAGE 1: WEST SLAVIC
-nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-nócʲ > nocʲ	Loss of pitch accent
-STAGE 2: CZECH
-nocʲ > noc	Loss of palatalization elsewhere
-noc > not	Depalatalization of word-final obstruents: /c/ -> /t/
-not		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>CZECH: */obolk/ - /oblak/ <oblak>
@@ -341,6 +329,15 @@ STAGE 2: CZECH
 lʲet > let	Loss of palatalization elsewhere
 let > lɛt	/e, æ/ -> /ɛ/
 lɛt		Final form
+
+"NIGHT_1": /nócĭ/ <nòťь>
+	>CZECH: /noʦ/ <noc> (3 changes)
+nócĭ		Etymon
+STAGE 1: WEST SLAVIC
+nócĭ > nóʦĭ	Palatal assibilation
+nóʦĭ > nóʦ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nóʦ > noʦ	Loss of pitch accent
+noʦ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>CZECH: /oɦɛɲ/ <oheň> (6 changes)

@@ -1,4 +1,4 @@
-POLISH: 55.0% [22/40] (average 5.9 changes)
+POLISH: 57.5% [23/40] (average 5.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -92,18 +92,6 @@ lʲɛto > lʲato	Ablaut of vowels before hard (non-palatalized) alveolar consona
 lʲato > lato	/lʲ/ -> /l/
 lato > latɔ	/o/ -> /ɔ/
 latɔ		Final form
-
-"NIGHT_1": /nócĭ/ <nòťь>
-	>POLISH: */nɔc/ - /nɔʦ/ <noc>
-nócĭ		Etymon
-STAGE 1: WEST SLAVIC
-nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-nócʲ > nocʲ	Loss of pitch accent
-STAGE 2: POLISH
-nocʲ > noc	Loss of palatalization elsewhere
-noc > nɔc	/o/ -> /ɔ/
-nɔc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>POLISH: */ɔbɔwk/ - /ɔbwɔk/ <obłok>
@@ -340,6 +328,17 @@ kvʲɛːt > kvʲat	Ablaut of vowels before hard (non-palatalized) alveolar conso
 kvʲat > kfʲat	Voicing assimilation
 kfʲat > kfjat	Labial Cʲ -> Cj
 kfjat		Final form
+
+"NIGHT_1": /nócĭ/ <nòťь>
+	>POLISH: /nɔʦ/ <noc> (4 changes)
+nócĭ		Etymon
+STAGE 1: WEST SLAVIC
+nócĭ > nóʦĭ	Palatal assibilation
+nóʦĭ > nóʦ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nóʦ > noʦ	Loss of pitch accent
+STAGE 2: POLISH
+noʦ > nɔʦ	/o/ -> /ɔ/
+nɔʦ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>POLISH: /ɔɡʲɛɲ/ <ogień> (7 changes)

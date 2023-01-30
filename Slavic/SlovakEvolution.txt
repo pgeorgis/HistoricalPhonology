@@ -1,4 +1,4 @@
-SLOVAK: 43.9% [18/41] (average 5.8 changes)
+SLOVAK: 46.3% [19/41] (average 5.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -158,18 +158,6 @@ STAGE 2: SLOVAK
 lʲiːst > liːst	Loss of palatalization elsewhere
 liːst > ɫiːst	/l/ darkening
 ɫiːst		Final form
-
-"NIGHT_1": /nócĭ/ <nòťь>
-	>SLOVAK: */nɔc/ - /nɔʦ/ <noc>
-nócĭ		Etymon
-STAGE 1: WEST SLAVIC
-nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-nócʲĭ > nócʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-nócʲ > nocʲ	Loss of pitch accent
-STAGE 2: SLOVAK
-nocʲ > noc	Loss of palatalization elsewhere
-noc > nɔc	/o/ -> /ɔ/
-nɔc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>SLOVAK: */ɔbɔɫk/ - /ɔbɫak/ <ɔbɫak>
@@ -340,6 +328,17 @@ krʲiːdlo > kriːdlo	Loss of palatalization elsewhere
 kriːdlo > kriːdɫo	/l/ darkening
 kriːdɫo > kriːdɫɔ	/o/ -> /ɔ/
 kriːdɫɔ		Final form
+
+"NIGHT_1": /nócĭ/ <nòťь>
+	>SLOVAK: /nɔʦ/ <noc> (4 changes)
+nócĭ		Etymon
+STAGE 1: WEST SLAVIC
+nócĭ > nóʦĭ	Palatal assibilation
+nóʦĭ > nóʦ	Loss of weak yers: /ĭ, ŭ/ -> ∅
+nóʦ > noʦ	Loss of pitch accent
+STAGE 2: SLOVAK
+noʦ > nɔʦ	/o/ -> /ɔ/
+nɔʦ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>SLOVAK: /ɔɦɛɲ/ <ɔɦɛɲ> (7 changes)

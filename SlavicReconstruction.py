@@ -113,8 +113,18 @@ def EastSlavic(word):
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
 
+    #Loss of weak yers /ĭ, ŭ/
+    word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
+
+    #Pitch accent becomes stress accent
+    word.sub(r'(.)[́̀̂̌]', r'ˈ\1', description='Pitch accent becomes stress accent')
+
     #/tl, dl/ -> /l/
     word.sub('[td]l', 'l', description='/tl, dl/ -> /l/')
+
+    #Vowel denasalization
+    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
+    word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
     return word
 

@@ -147,8 +147,8 @@ def Russian(word):
 
     # Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<!ˈ)[æieɛ]', '(?<!ˈ)[oɔa]', '(?<!ˈ)u'],
-        repls=['ɪ', 'ə', 'ʊ'],
+        patterns=['(?<!ˈ)[æieɛ]', '(?<!ˈ)[oɔa]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        repls=['ɪ', 'ə', 'ʊ', 'ɐ'],
         description='Unstressed vowel reduction'
     )
 

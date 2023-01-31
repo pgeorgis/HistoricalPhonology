@@ -140,6 +140,9 @@ def EastSlavic(word):
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
+    #Non-palatalized /l/ -> /ɫ/
+    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
+
     return word
 
 def Russian(word):

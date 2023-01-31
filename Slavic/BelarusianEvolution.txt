@@ -1,4 +1,4 @@
-BELARUSIAN: 4.9% [2/41] (average 2.5 changes)
+BELARUSIAN: 7.3% [3/41] (average 3.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>BELARUSIAN: */bʲˈɛːlŭj/ - /bʲˈeɫɨ/ <белы>
@@ -126,13 +126,15 @@ kvʲɛ̂ːt > kvʲˈɛːt	Pitch accent becomes stress accent
 kvʲˈɛːt		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
-	>BELARUSIAN: */lʲˈed/ - /lʲˈɵt/ <lʲˈɵt>
+	>BELARUSIAN: */lʲˈet/ - /lʲˈɵt/ <lʲˈɵt>
 lêdŭ		Etymon
 STAGE 1: EAST SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 lʲêdŭ > lʲêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
 lʲêd > lʲˈed	Pitch accent becomes stress accent
-lʲˈed		Final form
+STAGE 2: BELARUSIAN
+lʲˈed > lʲˈet	Final obstruent devoicing
+lʲˈet		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
 	>BELARUSIAN: */lʲˈɛto/ - /lʲˈeta/ <лета>
@@ -306,14 +308,6 @@ STAGE 1: EAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>BELARUSIAN: */zoˈ̃b/ - /zup/ <зуб>
-zõ̂bŭ		Etymon
-STAGE 1: EAST SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zõ̂b > zoˈ̃b	Pitch accent becomes stress accent
-zoˈ̃b		Final form
-
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>BELARUSIAN: */ʒiˈ̆lt/ - /ʐˈowtɨ/ <жоўты>
 ʒĭ̂ltŭ		Etymon
@@ -336,3 +330,14 @@ rɨ̌ba		Etymon
 STAGE 1: EAST SLAVIC
 rɨ̌ba > rˈɨba	Pitch accent becomes stress accent
 rˈɨba		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>BELARUSIAN: /zˈup/ <зуб> (4 changes)
+zõ̂bŭ		Etymon
+STAGE 1: EAST SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
+STAGE 2: BELARUSIAN
+zˈub > zˈup	Final obstruent devoicing
+zˈup		Final form

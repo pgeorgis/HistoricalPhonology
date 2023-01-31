@@ -1,4 +1,4 @@
-RUSSIAN: 15.0% [6/40] (average 4.2 changes)
+RUSSIAN: 17.5% [7/40] (average 4.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛːlʊ̆j/ - /bʲˈeɫɨɪ̯/ <белый>
@@ -128,13 +128,15 @@ kvʲɛ̂ːt > kvʲˈɛːt	Pitch accent becomes stress accent
 kvʲˈɛːt		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
-	>RUSSIAN: */lʲˈed/ - /lʲɵt/ <лёд>
+	>RUSSIAN: */lʲˈet/ - /lʲɵt/ <лёд>
 lêdŭ		Etymon
 STAGE 1: EAST SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 lʲêdŭ > lʲêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
 lʲêd > lʲˈed	Pitch accent becomes stress accent
-lʲˈed		Final form
+STAGE 2: RUSSIAN
+lʲˈed > lʲˈet	Final obstruent devoicing
+lʲˈet		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
 	>RUSSIAN: */lʲˈɛtə/ - /lʲˈetə/ <лето>
@@ -314,16 +316,6 @@ STAGE 2: RUSSIAN
 ʒenˈa > ʒɪnˈa	Unstressed vowel reduction
 ʒɪnˈa		Final form
 
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>RUSSIAN: */zəˈ̃b/ - /zup/ <зуб>
-zõ̂bŭ		Etymon
-STAGE 1: EAST SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zõ̂b > zoˈ̃b	Pitch accent becomes stress accent
-STAGE 2: RUSSIAN
-zoˈ̃b > zəˈ̃b	Unstressed vowel reduction
-zəˈ̃b		Final form
-
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>RUSSIAN: */ʒɪˈ̆lt/ - /ʐˈoɫtɨɪ̯/ <жёлтый>
 ʒĭ̂ltŭ		Etymon
@@ -397,3 +389,14 @@ zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 zʲemlʲˈa > zʲɪmlʲˈa	Unstressed vowel reduction
 zʲɪmlʲˈa		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>RUSSIAN: /zˈup/ <зуб> (4 changes)
+zõ̂bŭ		Etymon
+STAGE 1: EAST SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
+STAGE 2: RUSSIAN
+zˈub > zˈup	Final obstruent devoicing
+zˈup		Final form

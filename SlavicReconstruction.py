@@ -128,7 +128,7 @@ def EastSlavic(word):
     word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
 
     #Pitch accent becomes stress accent
-    word.sub(r'(.)[́̀̂̌]', r'ˈ\1', description='Pitch accent becomes stress accent')
+    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
 
     #/tl, dl/ -> /l/
     word.sub('[td]l', 'l', description='/tl, dl/ -> /l/')
@@ -142,6 +142,9 @@ def EastSlavic(word):
 def Russian(word):
     word.set_stage('Russian')
 
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+
     # Unstressed vowel reduction
     word.multisub(
         patterns=['(?<!ˈ)[æieɛ]', '(?<!ˈ)[oɔa]', '(?<!ˈ)u'],
@@ -153,6 +156,10 @@ def Russian(word):
 
 def Belarusian(word):
     word.set_stage('Belarusian')
+
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+
 
     return word
 

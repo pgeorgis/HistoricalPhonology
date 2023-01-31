@@ -1,4 +1,4 @@
-UKRAINIAN: 0.0% [0/39] (average 0 changes)
+UKRAINIAN: 2.6% [1/39] (average 4.0 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>UKRAINIAN: */bʲˈɛːlŭj/ - /bʲˈiɫɪi̯/ <білий>
@@ -304,14 +304,6 @@ STAGE 1: EAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>UKRAINIAN: */zoˈ̃b/ - /zub/ <зуб>
-zõ̂bŭ		Etymon
-STAGE 1: EAST SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zõ̂b > zoˈ̃b	Pitch accent becomes stress accent
-zoˈ̃b		Final form
-
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>UKRAINIAN: */ʒiˈ̆lt/ - /ʒˈɔʍtɪi̯/ <жовтий>
 ʒĭ̂ltŭ		Etymon
@@ -319,3 +311,12 @@ STAGE 1: EAST SLAVIC
 ʒĭ̂ltŭ > ʒĭ̂lt	Loss of weak yers: /ĭ, ŭ/ -> ∅
 ʒĭ̂lt > ʒiˈ̆lt	Pitch accent becomes stress accent
 ʒiˈ̆lt		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>UKRAINIAN: /zˈub/ <зуб> (3 changes)
+zõ̂bŭ		Etymon
+STAGE 1: EAST SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
+zˈub		Final form

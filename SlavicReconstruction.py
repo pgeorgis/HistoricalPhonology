@@ -125,7 +125,10 @@ def EastSlavic(word):
     word.sub('(?<![ʲjʦʃʒ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
 
     #Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, weak_yer='', strong_yer='ɨ', description='Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅')
+
+    #Strong yers become /ɨ/
+    #word.transform(TransformStrongYers, strong_yer='ɨ', description='Strong yers become /ɨ/')
 
     #Pitch accent becomes stress accent
     word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
@@ -160,6 +163,8 @@ def Belarusian(word):
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
+    #Loss of /j/ word-finally (only after /ɨ/?)
+    word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
 
     return word
 

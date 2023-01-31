@@ -124,16 +124,16 @@ def EastSlavic(word):
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦʃʒ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
 
+    #Pitch accent becomes stress accent
+    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+    #Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, weak_yer='', strong_yer='ɨ', description='Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅')
 
     #Strong yers become /ɨ/
     #word.transform(TransformStrongYers, strong_yer='ɨ', description='Strong yers become /ɨ/')
-
-    #Pitch accent becomes stress accent
-    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
-    #Loss of vowel length
-    word.sub('ː', '', description='Loss of vowel length')
 
     #/tl, dl/ -> /l/
     word.sub('[td]l', 'l', description='/tl, dl/ -> /l/')
@@ -327,14 +327,15 @@ def WestSlavic(word):
     #/mlʲ/ -> /mj/
     word.sub('mlʲ', 'mj', description='/mlʲ/ -> /mj/')
 
-    #Strong yers /ĭ, ŭ/ -> /e/
-    word.transform(TransformStrongYers, strong_yer='ɛ', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
-
-    #Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
-
     #Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
+
+    #Strong yers /ĭ, ŭ/ -> /e/
+    word.transform(TransformYers, strong_yer='ɛ', weak_yer='', description='Strong yers -> /ɛ/, weak yers -> ∅')
+    # word.transform(TransformStrongYers, strong_yer='ɛ', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
+
+    # #Loss of weak yers /ĭ, ŭ/
+    # word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
 
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')

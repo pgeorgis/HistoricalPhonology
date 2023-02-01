@@ -1,4 +1,4 @@
-BELARUSIAN: 9.8% [4/41] (average 3.5 changes)
+BELARUSIAN: 12.2% [5/41] (average 3.8 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>BELARUSIAN: */bʲˈɛɫɨ/ - /bʲˈeɫɨ/ <белы>
@@ -114,7 +114,7 @@ krʲilˈo > krʲiɫˈo	Non-palatalized /l/ -> /ɫ/
 krʲiɫˈo		Final form
 
 "BLOOD_1": /krɨː/ <kry̑>
-	>BELARUSIAN: */krɨ/ - /krow/ <krow>
+	>BELARUSIAN: */krɨ/ - /krˈow/ <krˈow>
 krɨː		Etymon
 STAGE 1: EAST SLAVIC
 krɨː > krɨ	Loss of vowel length
@@ -149,24 +149,14 @@ lɛ́to > lʲɛ́to	Palatalization before front vowels <i, ь, e, ę, ě> /i, i�
 lʲɛ́to > lʲˈɛto	Pitch accent becomes stress accent
 lʲˈɛto		Final form
 
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>BELARUSIAN: */lʲˈist/ - /lʲist/ <lʲist>
-lîːstŭ		Etymon
-STAGE 1: EAST SLAVIC
-lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lʲîːstŭ > lʲˈiːstŭ	Pitch accent becomes stress accent
-lʲˈiːstŭ > lʲˈistŭ	Loss of vowel length
-lʲˈistŭ > lʲˈist	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-lʲˈist		Final form
-
 "NIGHT_1": /nócĭ/ <nòťь>
-	>BELARUSIAN: */nˈocʲ/ - /noʧ/ <ноч>
+	>BELARUSIAN: */nˈoʨ/ - /noʧ/ <ноч>
 nócĭ		Etymon
 STAGE 1: EAST SLAVIC
-nócĭ > nócʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-nócʲĭ > nˈocʲĭ	Pitch accent becomes stress accent
-nˈocʲĭ > nˈocʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-nˈocʲ		Final form
+nócĭ > nóʨĭ	Palatal assibilation
+nóʨĭ > nˈoʨĭ	Pitch accent becomes stress accent
+nˈoʨĭ > nˈoʨ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+nˈoʨ		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BELARUSIAN: */ˈoboɫk/ - /vˈobɫaka/ <vˈobɫaka>
@@ -211,7 +201,7 @@ pʲˈepʲel > pʲˈepʲeɫ	Non-palatalized /l/ -> /ɫ/
 pʲˈepʲeɫ		Final form
 
 "FIVE_1": /pẽtĭ/ <pętь>
-	>BELARUSIAN: */pʲætʲ/ - /pʲæʦʲ/ <pʲæʦʲ>
+	>BELARUSIAN: */pʲætʲ/ - /pʲˈæʦʲ/ <pʲˈæʦʲ>
 pẽtĭ		Etymon
 STAGE 1: EAST SLAVIC
 pẽtĭ > pʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
@@ -220,7 +210,7 @@ pʲẽtʲ > pʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
 pʲætʲ		Final form
 
 "BIRD_1": /pŭtakŭ/ <pъtakъ>
-	>BELARUSIAN: */ptak/ - /ptax~ptˈuʂka/ <ptax~ptˈuʂka>
+	>BELARUSIAN: */ptak/ - /ptˈax~ptˈuʂka/ <ptˈax~ptˈuʂka>
 pŭtakŭ		Etymon
 STAGE 1: EAST SLAVIC
 pŭtakŭ > ptak	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
@@ -348,6 +338,16 @@ dˈobrŭjĭ > dˈobrɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> �
 STAGE 2: BELARUSIAN
 dˈobrɨj > dˈobrɨ	Loss of /j/ word-finally
 dˈobrɨ		Final form
+
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>BELARUSIAN: /lʲˈist/ <lʲˈist> (4 changes)
+lîːstŭ		Etymon
+STAGE 1: EAST SLAVIC
+lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲîːstŭ > lʲˈiːstŭ	Pitch accent becomes stress accent
+lʲˈiːstŭ > lʲˈistŭ	Loss of vowel length
+lʲˈistŭ > lʲˈist	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+lʲˈist		Final form
 
 "HAND_1": /rõká/ <rǫkà>
 	>BELARUSIAN: /rukˈa/ <rukˈa> (2 changes)

@@ -122,7 +122,10 @@ def EastSlavic(word):
     word.set_stage('East Slavic')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.sub('(?<![ʲjʦʃʒ])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+    word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+
+    #Palatal assibilation
+    word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
 
     #Pitch accent becomes stress accent
     word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')

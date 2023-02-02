@@ -432,6 +432,7 @@ def IberianRomance(word):
 
     #Resolution of identical vowels in hiatus
     word.sub(r'([aeɛioɔu])\1', r'\1', description='Resolution of identical vowels in hiatus')
+    word.sub('ij(?=ˈ?[aeɛioɔu])', 'i', description='/ijV/ -> /iV/')
 
     #Second palatal assibilation: /tʲ, dʲ/ -> /ʦ, ʣ/
     word.multisub(
@@ -1032,7 +1033,7 @@ def Portuguese(word, dialect='PRT'):
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')
 
     #Diphthongization: /Vu, Vo/ -> /Vw/
-    word.sub('(?<=[aeɛioɔ])[uo]', 'w', description='Diphthongization: /Vu, Vo/ -> /Vw/')
+    word.sub('(?<=[aeɛɔ])[uo]', 'w', description='Diphthongization: /Vu, Vo/ -> /Vw/')
 
     #/uj/ -> /u/
     word.sub('uj', 'u', description='/uj/ -> /u/')

@@ -1000,6 +1000,10 @@ def Portuguese(word, dialect='PRT'):
     #Subsequent degemination of /l, n/
     word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
+    #/ɔ/ raises to /o/ when preceding word-final /o/ in the next syllable
+    #https://estudogeral.sib.uc.pt/bitstream/10316/102606/1/Directions-and-rhythms-of-linguistic-change-Vowel-alternation-and-number-inflexion-in-PortugueseEstudos-de-Linguistica-Galega.pdf
+    word.sub(r'ɔ(?=[^ˈaɐeɛioɔuwj̃l]*o$)', 'o', description='/ɔ/ raises to /o/ when preceding word-final /o/ in the next syllable')
+
     #Final unstressed vowel reduction /a ɛ e ɔ o/ -> /ɐ ɨ u/
     word.multisub(
         patterns=['(?<!ˈ)a$', '(?<!ˈ)[ɛe]$', '(?<!ˈ)[ɔou]$'],
@@ -1052,9 +1056,6 @@ def Portuguese(word, dialect='PRT'):
         repls=['oj', 'ej'],
         description='Diphthongs raise: /ɛj, ɔj/ -> /ej, oj/'
     )
-
-    #/ɔ/ raises to /o/ before /v/
-    word.sub('ɔv', 'ov', description='/ɔ/ raises to /o/ before /v/')
 
     if dialect == 'PRT':
         word.set_stage('European Portuguese')

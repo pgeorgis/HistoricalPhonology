@@ -1072,6 +1072,9 @@ def Portuguese(word, dialect='PRT'):
             description='Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/'
         )
 
+        #/uˈV/ -> /uˈV/
+        word.sub('u(?=ˈ[aeɛioɔ])', 'w', description='Diphthongization: /uˈV/ -> /wˈV/')
+
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')
     

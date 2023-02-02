@@ -1059,17 +1059,17 @@ def Portuguese(word, dialect='PRT'):
     if dialect == 'PRT':
         word.set_stage('European Portuguese')
 
-        #Unstressed vowel reduction: /a e i o/ -> /ɐ ɨ u/
-        word.multisub(
-            patterns=['(?<!ˈ)a', '(?<!ˈ)e', '(?<!ˈ)i$', '(?<!ˈ)o(?!w)'],
-            repls=['ɐ', 'ɨ', 'ɨ', 'u'],
-            description='Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/'
-        )
-
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
         word.sub(r'̃(?=([mnɲŋ]|j̃)ˈ?[aɐeɛiɨoɔu])', r'', description='Nasal vowels in open syllables denasalize')
         #/j̃/ undergoes fortition to /ɲ/ after /i/
         word.sub('(?<=[iu])j̃', 'ɲ', description='/j̃/ undergoes fortition to /ɲ/ after /i, u/')
+
+        #Unstressed vowel reduction: /a e i o/ -> /ɐ ɨ u/
+        word.multisub(
+            patterns=['(?<!ˈ)a(?!̃)', '(?<!ˈ)e(?!̃)', '(?<!ˈ)i$', '(?<!ˈ)o(?![w̃])'],
+            repls=['ɐ', 'ɨ', 'ɨ', 'u'],
+            description='Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/'
+        )
 
         #Initial /ɨ/ is fronted to /i/
         word.sub('^ɨ', 'i', description='Initial /ɨ/ is fronted to /i/')

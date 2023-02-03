@@ -121,12 +121,6 @@ def CommonSlavic(word):
 def EastSlavic(word):
     word.set_stage('East Slavic')
 
-    #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
-
-    #Palatal assibilation
-    word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
-
     #Pitch accent becomes stress accent
     word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
     #Loss of vowel length
@@ -135,7 +129,13 @@ def EastSlavic(word):
     #Pleophony: (R = /r/ or /l/)
     #CoRC -> CoRoC
     #CeRC -> CeReC
-    word.sub(r'([^ˈaeɛioɔuỹ])([oe])([rl])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CoRC -> CoRoC, CeRC -> CeReC')
+    word.sub(r'([^aeɛioɔuỹ])([oe])([rl])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CoRC -> CoRoC, CeRC -> CeReC')
+
+    #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+    word.sub('([^aeɛioɔuỹˈʲjʦʃʒc])(?=ˈ?[ieɛ])', r'\1ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+
+    #Palatal assibilation
+    word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
 
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, weak_yer='', strong_yer='ɨ', description='Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅')

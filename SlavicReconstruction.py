@@ -143,15 +143,15 @@ def EastSlavic(word):
     #Strong yers become /ɨ/
     #word.transform(TransformStrongYers, strong_yer='ɨ', description='Strong yers become /ɨ/')
 
-    #/tl, dl/ -> /l/
-    word.sub('[td]l', 'l', description='/tl, dl/ -> /l/')
-
     #Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
     #Non-palatalized /l/ -> /ɫ/
     word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
+
+    #/tl, dl/ -> /l/
+    word.sub('[td]l(?!ʲ)', 'l', description='/tl, dl/ -> /l/')
 
     return word
 

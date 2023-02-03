@@ -165,8 +165,19 @@ def Russian(word):
 
     return word
 
+def Ruthenian(word):
+    word.set_stage('Ruthenian')
+
+    #/ɡ/ -> /ɣ/
+    word.sub('ɡ', 'ɣ')
+
+    return word
+
 def Belarusian(word):
     word.set_stage('Belarusian')
+
+    #/ɣ/ -> /ʁ/
+    word.sub('ɣ', 'ʁ')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
@@ -181,6 +192,9 @@ def Belarusian(word):
 
 def Ukrainian(word):
     word.set_stage('Ukrainian')
+
+    #/ɣ/ -> /ɦ/
+    word.sub('ɣ', 'ɦ')
 
     return word
 
@@ -504,80 +518,43 @@ def Polish(word):
 
 #Full paths from Latin to daughter languages
 def ProtoSlavic2Czech(word):
-    return Czech(
-        CzechSlovak(
-            WestSlavic(
-                CommonSlavic(word))))
+    return Czech(CzechSlovak(WestSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Slovak(word):
-    return Slovak(
-        CzechSlovak(
-            WestSlavic(
-                CommonSlavic(word))))
+    return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Polish(word):
-    return Polish(
-        WestSlavic(
-            CommonSlavic(word)))
+    return Polish(WestSlavic(CommonSlavic(word)))
 
 def ProtoSlavic2Ukrainian(word):
-    return Ukrainian(
-        EastSlavic(
-            CommonSlavic(word)))
+    return Ukrainian(Ruthenian(EastSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Belarusian(word):
-    return Belarusian(
-        EastSlavic(
-            CommonSlavic(word)))
+    return Belarusian(Ruthenian(EastSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Russian(word):
-    return Russian(
-        EastSlavic(
-            CommonSlavic(word)))
+    return Russian(EastSlavic(CommonSlavic(word)))
 
 def ProtoSlavic2Bulgarian(word):
-    return Bulgarian(
-        SoutheastSlavic(
-            SouthSlavic(
-                CommonSlavic(word))))
+    return Bulgarian(SoutheastSlavic(SouthSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Macedonian(word):
-    return Macedonian(
-        SoutheastSlavic(
-            SouthSlavic(
-                CommonSlavic(word))))
+    return Macedonian(SoutheastSlavic(SouthSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Serbian(word):
-    return Serbian(
-        SerboCroatian(
-            SouthwestSlavic(
-                SouthSlavic(
-                    CommonSlavic(word)))))
+    return Serbian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word)))))
 
 def ProtoSlavic2Croatian(word):
-    return Croatian(
-        SerboCroatian(
-            SouthwestSlavic(
-                SouthSlavic(
-                    CommonSlavic(word)))))
+    return Croatian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word)))))
 
 def ProtoSlavic2Chakavian(word):
-    return Chakavian(
-        SouthwestSlavic(
-            SouthSlavic(
-                CommonSlavic(word))))
+    return Chakavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Kajkavian(word):
-    return Kajkavian(
-        SouthwestSlavic(
-            SouthSlavic(
-                CommonSlavic(word))))
+    return Kajkavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
 
 def ProtoSlavic2Slovenian(word):
-    return Slovenian(
-        SouthwestSlavic(
-            SouthSlavic(
-                CommonSlavic(word))))
+    return Slovenian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
 
 
 if __name__ == "__main__":

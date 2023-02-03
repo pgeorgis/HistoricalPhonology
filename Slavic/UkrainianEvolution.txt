@@ -79,19 +79,27 @@ jẽzɨk > jæzɨk	Vowel denasalization: /ẽ/ -> /æ/
 jæzɨk		Final form
 
 "HOUR_1": /ɡodina/ <godina>
-	>UKRAINIAN: */ɡodʲina/ - /ɦɔdˈɪnɐ/ <година>
+	>UKRAINIAN: */ɦodʲina/ - /ɦɔdˈɪnɐ/ <година>
 ɡodina		Etymon
 STAGE 1: EAST SLAVIC
 ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ɡodʲina		Final form
+STAGE 2: RUTHENIAN
+ɡodʲina > ɣodʲina	/ɡ/ -> /ɣ/
+STAGE 3: UKRAINIAN
+ɣodʲina > ɦodʲina	/ɣ/ -> /ɦ/
+ɦodʲina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>UKRAINIAN: */ɡoɫvˈa/ - /ɦɔɫɔʋˈɑ/ <голова>
+	>UKRAINIAN: */ɦoɫvˈa/ - /ɦɔɫɔʋˈɑ/ <голова>
 ɡolvá		Etymon
 STAGE 1: EAST SLAVIC
 ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
 ɡolvˈa > ɡoɫvˈa	Non-palatalized /l/ -> /ɫ/
-ɡoɫvˈa		Final form
+STAGE 2: RUTHENIAN
+ɡoɫvˈa > ɣoɫvˈa	/ɡ/ -> /ɣ/
+STAGE 3: UKRAINIAN
+ɣoɫvˈa > ɦoɫvˈa	/ɣ/ -> /ɦ/
+ɦoɫvˈa		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
 	>UKRAINIAN: */kolʲˈɛno/ - /kɔlʲˈinɔ/ <коліно>
@@ -173,12 +181,16 @@ nˈoʨĭ > nˈoʨ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 nˈoʨ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>UKRAINIAN: */ˈoɡnʲ/ - /wɔɦˈɔnʲ/ <вогонь>
+	>UKRAINIAN: */ˈoɦnʲ/ - /wɔɦˈɔnʲ/ <вогонь>
 ǒɡnʲĭ		Etymon
 STAGE 1: EAST SLAVIC
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲĭ > ˈoɡnʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-ˈoɡnʲ		Final form
+STAGE 2: RUTHENIAN
+ˈoɡnʲ > ˈoɣnʲ	/ɡ/ -> /ɣ/
+STAGE 3: UKRAINIAN
+ˈoɣnʲ > ˈoɦnʲ	/ɣ/ -> /ɦ/
+ˈoɦnʲ		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>UKRAINIAN: */ˈoko/ - /ˈɔkɔ/ <око>

@@ -1,4 +1,4 @@
-POLISH: 62.5% [25/40] (average 5.6 changes)
+POLISH: 61.0% [25/41] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -110,6 +110,20 @@ pʲepʲow > pjepjow	Labial Cʲ -> Cj
 pjepjow > pjɛpjow	/e/ -> /ɛ/
 pjɛpjow > pjɛpjɔw	/o/ -> /ɔ/
 pjɛpjɔw		Final form
+
+"FULL_1": /pĭ̌lnŭjĭ/ <pь̀lnъjь>
+	>POLISH: */pjwnɨ/ - /pɛwnɨ/ <pełny>
+pĭ̌lnŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pʲĭ̌lnŭjĭ > pʲĭlnŭjĭ	Loss of pitch accent
+pʲĭlnŭjĭ > pʲlnɛj	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 2: POLISH
+pʲlnɛj > pʲlnɨ	Contraction of diphthong /ɛj/ -> /ɨ/
+pʲlnɨ > pʲɫnɨ	/l/ -> /ɫ/
+pʲɫnɨ > pʲwnɨ	/ɫ/ -> /w/
+pʲwnɨ > pjwnɨ	Labial Cʲ -> Cj
+pjwnɨ		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>POLISH: */pjas/ - /pjɛs/ <pies>

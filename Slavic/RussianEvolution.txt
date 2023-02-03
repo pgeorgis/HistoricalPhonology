@@ -1,4 +1,4 @@
-RUSSIAN: 40.0% [16/40] (average 4.2 changes)
+RUSSIAN: 39.0% [16/41] (average 4.2 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -168,6 +168,18 @@ pʲẽtʲ > pʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 2: RUSSIAN
 pʲætʲ > pʲɪtʲ	Unstressed vowel reduction
 pʲɪtʲ		Final form
+
+"FULL_1": /pĭ̌lnŭjĭ/ <pь̀lnъjь>
+	>RUSSIAN: */pʲɪɫnɨj/ - /pˈoɫnɨj/ <полный>
+pĭ̌lnŭjĭ		Etymon
+STAGE 1: EAST SLAVIC
+pĭ̌lnŭjĭ > piˈ̆lnŭjĭ	Pitch accent becomes stress accent
+piˈ̆lnŭjĭ > pʲiˈ̆lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pʲiˈ̆lnŭjĭ > pʲilnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+pʲilnɨj > pʲiɫnɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 2: RUSSIAN
+pʲiɫnɨj > pʲɪɫnɨj	Unstressed vowel reduction
+pʲɪɫnɨj		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>RUSSIAN: */pʲɪɨs/ - /pʲˈɵs/ <пёс>

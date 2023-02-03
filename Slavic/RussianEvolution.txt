@@ -1,4 +1,4 @@
-RUSSIAN: 39.0% [16/41] (average 4.2 changes)
+RUSSIAN: 38.1% [16/42] (average 4.2 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -147,6 +147,19 @@ STAGE 1: EAST SLAVIC
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲĭ > ˈoɡnʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 ˈoɡnʲ		Final form
+
+"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
+	>RUSSIAN: */ˈoɫəkɨtʲ/ - /ɫˈokətʲ/ <локоть>
+ôlkŭtĭ		Etymon
+STAGE 1: EAST SLAVIC
+ôlkŭtĭ > ˈolkŭtĭ	Pitch accent becomes stress accent
+ˈolkŭtĭ > ˈolokŭtĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ˈolokŭtĭ > ˈolokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ˈolokŭtʲĭ > ˈolokɨtʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+ˈolokɨtʲ > ˈoɫokɨtʲ	Non-palatalized /l/ -> /ɫ/
+STAGE 2: RUSSIAN
+ˈoɫokɨtʲ > ˈoɫəkɨtʲ	Unstressed vowel reduction
+ˈoɫəkɨtʲ		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>RUSSIAN: */əsmʲ/ - /vˈosʲɪmʲ/ <восемь>

@@ -1,4 +1,4 @@
-CZECH: 42.9% [18/42] (average 4.8 changes)
+CZECH: 41.9% [18/43] (average 4.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -150,6 +150,19 @@ STAGE 1: WEST SLAVIC
 ôbolkŭ > obolkŭ	Loss of pitch accent
 obolkŭ > obolk	Strong yers -> /ɛ/, weak yers -> ∅
 obolk		Final form
+
+"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
+	>CZECH: */olkɛt/ - /lˈokɛt/ <loket>
+ôlkŭtĭ		Etymon
+STAGE 1: WEST SLAVIC
+ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ôlkŭtʲĭ > olkŭtʲĭ	Loss of pitch accent
+olkŭtʲĭ > olkɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 2: CZECH-SLOVAK
+olkɛtʲ > olkɛc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: CZECH
+olkɛc > olkɛt	Depalatalization of word-final obstruents: /c/ -> /t/
+olkɛt		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>CZECH: */osɛm/ - /osm̩/ <osm̩>

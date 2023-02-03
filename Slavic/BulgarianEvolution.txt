@@ -1,65 +1,60 @@
-BULGARIAN: 0.0% [0/43] (average 0 changes)
-
-"WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
-	>BULGARIAN: */bʲɛ̌ːl/ - /bʲaɫ/ <бял>
-bɛ̌ːlŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-bɛ̌ːlŭ > bʲɛ̌ːlŭ	Palatalization of certain consonants before <ě> /ɛː/
-bʲɛ̌ːlŭ > bʲɛ̌ːl	Loss of weak yers: /ĭ, ŭ/ -> ∅
-bʲɛ̌ːl		Final form
+BULGARIAN: 23.3% [10/43] (average 4.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>BULGARIAN: */ʧelovʲɛːk/ - /ʧovˈɛk/ <човек>
+	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
 ʧelovɛːkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʧelovɛːkŭ > ʧelovʲɛːkŭ	Palatalization of certain consonants before <ě> /ɛː/
 ʧelovʲɛːkŭ > ʧelovʲɛːk	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ʧelovʲɛːk		Final form
-
-"TEN_1": /dêsẽtĭ/ <dȅsętь>
-	>BULGARIAN: */dêsẽt/ - /dˈɛsɛt/ <десет>
-dêsẽtĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dêsẽtĭ > dêsẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dêsẽt		Final form
-
-"NINE_1": /dêvẽtĭ/ <dȅvętь>
-	>BULGARIAN: */dêvẽt/ - /dˈɛvɛt/ <девет>
-dêvẽtĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dêvẽtĭ > dêvẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dêvẽt		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ʧelovʲɛːk > ʧelovʲɛk	Loss of vowel length
+STAGE 3: BULGARIAN
+ʧelovʲɛk > ʧeɫovʲɛk	Non-palatalized /l/ -> /ɫ/
+ʧeɫovʲɛk > ʧɛɫovʲɛk	Mid vowels open
+ʧɛɫovʲɛk		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>BULGARIAN: */dóbr/ - /dobˈɤr/ <добър>
+	>BULGARIAN: */dˈobr/ - /dobˈɤr/ <добър>
 dóbrŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 dóbrŭ > dóbr	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dóbr		Final form
+STAGE 2: SOUTHEAST SLAVIC
+dóbr > dˈobr	Pitch accent becomes stress accent
+dˈobr		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
-	>BULGARIAN: */dr̂vo/ - /dɐrvˈɔ/ <дърво>
+	>BULGARIAN: */dˈrvo/ - /dɐrvˈɔ/ <дърво>
 drŭ̂vo		Etymon
 STAGE 1: SOUTH SLAVIC
 drŭ̂vo > dr̂vo	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dr̂vo		Final form
+STAGE 2: SOUTHEAST SLAVIC
+dr̂vo > dˈrvo	Pitch accent becomes stress accent
+dˈrvo		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
-	>BULGARIAN: */jêzero/ - /ˈɛzɛro/ <езеро>
+	>BULGARIAN: */jˈɛzɛro/ - /ˈɛzɛro/ <езеро>
 êzero		Etymon
 STAGE 1: COMMON SLAVIC
 êzero > jêzero	Addition of /j/ before word-initial front vowels
-jêzero		Final form
+STAGE 2: SOUTHEAST SLAVIC
+jêzero > jˈezero	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+jˈezero > jˈɛzɛro	Mid vowels open
+jˈɛzɛro		Final form
 
 "TONGUE_1": /ẽzɨkŭ/ <ęzỳkъ>
-	>BULGARIAN: */jẽzik/ - /ɛzˈik/ <език>
+	>BULGARIAN: */jɛzik/ - /ɛzˈik/ <език>
 ẽzɨkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ẽzɨkŭ > jẽzɨkŭ	Addition of /j/ before word-initial front vowels
 STAGE 2: SOUTH SLAVIC
 jẽzɨkŭ > jẽzɨk	Loss of weak yers: /ĭ, ŭ/ -> ∅
 jẽzɨk > jẽzik	/ɨ/ -> /i/
-jẽzik		Final form
+STAGE 3: SOUTHEAST SLAVIC
+jẽzik > jezik	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: BULGARIAN
+jezik > jɛzik	Mid vowels open
+jɛzik		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>BULGARIAN: */ɡodina/ - /ɡodˈinɐ/ <година>
@@ -67,109 +62,135 @@ jẽzik		Final form
 ɡodina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>BULGARIAN: */ɡolvá/ - /ɡɫɐvˈa/ <глава>
+	>BULGARIAN: */ɡoɫvˈa/ - /ɡɫɐvˈa/ <глава>
 ɡolvá		Etymon
-ɡolvá		Final form
+STAGE 1: SOUTHEAST SLAVIC
+ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
+STAGE 2: BULGARIAN
+ɡolvˈa > ɡoɫvˈa	Non-palatalized /l/ -> /ɫ/
+ɡoɫvˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>BULGARIAN: */ʣvʲɛːzdǎ/ - /zvɛzdˈa/ <звезда>
+	>BULGARIAN: */ʣvʲazdˈa/ - /zvɛzdˈa/ <звезда>
 ɡvɛːzdǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization of certain consonants before <ě> /ɛː/
 ɡvʲɛːzdǎ > ɡʲvʲɛːzdǎ	Palatal assimilation: CCʲ -> CʲCʲ
 ɡʲvʲɛːzdǎ > ʣvʲɛːzdǎ	/ɡʲ/ -> /ʣ/
-ʣvʲɛːzdǎ		Final form
-
-"KNEE_1": /kolɛ̌no/ <kolě̀no>
-	>BULGARIAN: */kolʲɛ̌no/ - /kolʲˈano/ <коляно>
-kolɛ̌no		Etymon
-STAGE 1: SOUTH SLAVIC
-kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
-kolʲɛ̌no		Final form
-
-"BARK_1": /korǎ/ <korà>
-	>BULGARIAN: */korǎ/ - /korˈa/ <кора>
-korǎ		Etymon
-korǎ		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ʣvʲɛːzdǎ > ʣvʲɛːzdˈa	Pitch accent becomes stress accent
+ʣvʲɛːzdˈa > ʣvʲɛzdˈa	Loss of vowel length
+STAGE 3: BULGARIAN
+ʣvʲɛzdˈa > ʣvʲazdˈa	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ʣvʲazdˈa		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
-	>BULGARIAN: */kriːlǒ/ - /kriɫˈɔ/ <крило>
+	>BULGARIAN: */kriɫˈo/ - /kriɫˈɔ/ <крило>
 kriːdlǒ		Etymon
 STAGE 1: SOUTH SLAVIC
 kriːdlǒ > kriːlǒ	/tl, dl/ -> /l/
-kriːlǒ		Final form
+STAGE 2: SOUTHEAST SLAVIC
+kriːlǒ > kriːlˈo	Pitch accent becomes stress accent
+kriːlˈo > krilˈo	Loss of vowel length
+STAGE 3: BULGARIAN
+krilˈo > kriɫˈo	Non-palatalized /l/ -> /ɫ/
+kriɫˈo		Final form
 
 "BLOOD_1": /krɨː/ <kry̑>
-	>BULGARIAN: */kriː/ - /krɤf/ <кръв>
+	>BULGARIAN: */kri/ - /krɤf/ <кръв>
 krɨː		Etymon
 STAGE 1: SOUTH SLAVIC
 krɨː > kriː	/ɨ/ -> /i/
-kriː		Final form
+STAGE 2: SOUTHEAST SLAVIC
+kriː > kri	Loss of vowel length
+kri		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>BULGARIAN: */ʦvʲɛ̂ːt/ - /ʦvˈɛtɛ/ <цвете>
+	>BULGARIAN: */ʦvʲˈat/ - /ʦvˈɛtɛ/ <цвете>
 kvɛ̂ːtŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization of certain consonants before <ě> /ɛː/
 kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
 kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
 ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ʦvʲɛ̂ːt		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ʦvʲɛ̂ːt > ʦvʲˈɛːt	Pitch accent becomes stress accent
+ʦvʲˈɛːt > ʦvʲˈɛt	Loss of vowel length
+STAGE 3: BULGARIAN
+ʦvʲˈɛt > ʦvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ʦvʲˈat		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
-	>BULGARIAN: */lêd/ - /lɛt/ <лед>
+	>BULGARIAN: */ɫˈɛd/ - /lɛt/ <лед>
 lêdŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 lêdŭ > lêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
-lêd		Final form
-
-"SUMMER_1": /lɛ́to/ <lě̀to>
-	>BULGARIAN: */lʲɛ́to/ - /lʲˈato/ <лято>
-lɛ́to		Etymon
-STAGE 1: SOUTH SLAVIC
-lɛ́to > lʲɛ́to	Palatalization of certain consonants before <ě> /ɛː/
-lʲɛ́to		Final form
+STAGE 2: SOUTHEAST SLAVIC
+lêd > lˈed	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+lˈed > ɫˈed	Non-palatalized /l/ -> /ɫ/
+ɫˈed > ɫˈɛd	Mid vowels open
+ɫˈɛd		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
-	>BULGARIAN: */lîːst/ - /list/ <лист>
+	>BULGARIAN: */ɫˈist/ - /list/ <лист>
 lîːstŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 lîːstŭ > lîːst	Loss of weak yers: /ĭ, ŭ/ -> ∅
-lîːst		Final form
+STAGE 2: SOUTHEAST SLAVIC
+lîːst > lˈiːst	Pitch accent becomes stress accent
+lˈiːst > lˈist	Loss of vowel length
+STAGE 3: BULGARIAN
+lˈist > ɫˈist	Non-palatalized /l/ -> /ɫ/
+ɫˈist		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>BULGARIAN: */nóc/ - /nɔʃt/ <нощ>
+	>BULGARIAN: */nˈoc/ - /nɔʃt/ <нощ>
 nócĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 nócĭ > nóc	Loss of weak yers: /ĭ, ŭ/ -> ∅
-nóc		Final form
+STAGE 2: SOUTHEAST SLAVIC
+nóc > nˈoc	Pitch accent becomes stress accent
+nˈoc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>BULGARIAN: */ôbolk/ - /ˈɔbɫɐk/ <облак>
+	>BULGARIAN: */ˈoboɫk/ - /ˈɔbɫɐk/ <облак>
 ôbolkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôbolkŭ > ôbolk	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ôbolk		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ôbolk > ˈobolk	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+ˈobolk > ˈoboɫk	Non-palatalized /l/ -> /ɫ/
+ˈoboɫk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>BULGARIAN: */ǒɡnʲ/ - /ˈɔɡɐn/ <огън>
+	>BULGARIAN: */ˈoɡnʲ/ - /ˈɔɡɐn/ <огън>
 ǒɡnʲĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ǒɡnʲ		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ǒɡnʲ > ˈoɡnʲ	Pitch accent becomes stress accent
+ˈoɡnʲ		Final form
 
 "EYE_1": /ôko/ <ȍko>
-	>BULGARIAN: */ôko/ - /okˈɔ/ <око>
+	>BULGARIAN: */ˈoko/ - /okˈɔ/ <око>
 ôko		Etymon
-ôko		Final form
+STAGE 1: SOUTHEAST SLAVIC
+ôko > ˈoko	Pitch accent becomes stress accent
+ˈoko		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>BULGARIAN: */ôlkət/ - /ɫˈakɐt/ <лакът>
+	>BULGARIAN: */ˈoɫkət/ - /ɫˈakɐt/ <лакът>
 ôlkŭtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôlkŭtĭ > ôlkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
 ôlkətĭ > ôlkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ôlkət		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ôlkət > ˈolkət	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+ˈolkət > ˈoɫkət	Non-palatalized /l/ -> /ɫ/
+ˈoɫkət		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>BULGARIAN: */osm/ - /ˈɔsɛm/ <осем>
@@ -178,123 +199,252 @@ STAGE 1: SOUTH SLAVIC
 osmĭ > osm	Loss of weak yers: /ĭ, ŭ/ -> ∅
 osm		Final form
 
-"ASH_1": /pêpelŭ/ <pȅpelъ>
-	>BULGARIAN: */pêpel/ - /pˈɛpɛɫ/ <пепел>
-pêpelŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
-pêpel		Final form
-
-"FIVE_1": /pẽtĭ/ <pętь>
-	>BULGARIAN: */pẽt/ - /pɛt/ <пет>
-pẽtĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pẽtĭ > pẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-pẽt		Final form
-
 "BIRD_1": /pŭtǐʦa/ <pъtìca>
-	>BULGARIAN: */ptǐʦa/ - /ptˈiʦɐ/ <птица>
+	>BULGARIAN: */ptˈiʦa/ - /ptˈiʦɐ/ <птица>
 pŭtǐʦa		Etymon
 STAGE 1: SOUTH SLAVIC
 pŭtǐʦa > ptǐʦa	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ptǐʦa		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ptǐʦa > ptˈiʦa	Pitch accent becomes stress accent
+ptˈiʦa		Final form
 
 "FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
-	>BULGARIAN: */pə̌ln/ - /pˈɤlɛn/ <пълен>
+	>BULGARIAN: */pˈəɫn/ - /pˈɤlɛn/ <пълен>
 pĭ̌lnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 pĭ̌lnŭ > pə̌lnŭ	Strong yers /ĭ, ŭ/ -> /ə/
 pə̌lnŭ > pə̌ln	Loss of weak yers: /ĭ, ŭ/ -> ∅
-pə̌ln		Final form
+STAGE 2: SOUTHEAST SLAVIC
+pə̌ln > pˈəln	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+pˈəln > pˈəɫn	Non-palatalized /l/ -> /ɫ/
+pˈəɫn		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
-	>BULGARIAN: */rʲɛːkǎ/ - /rɛkˈa/ <река>
+	>BULGARIAN: */rʲɛkˈa/ - /rɛkˈa/ <река>
 rɛːkǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 rɛːkǎ > rʲɛːkǎ	Palatalization of certain consonants before <ě> /ɛː/
-rʲɛːkǎ		Final form
+STAGE 2: SOUTHEAST SLAVIC
+rʲɛːkǎ > rʲɛːkˈa	Pitch accent becomes stress accent
+rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
+rʲɛkˈa		Final form
 
 "HAND_1": /rõká/ <rǫkà>
-	>BULGARIAN: */rõká/ - /rɐkˈa/ <ръка>
+	>BULGARIAN: */rukˈa/ - /rɐkˈa/ <ръка>
 rõká		Etymon
-rõká		Final form
+STAGE 1: SOUTHEAST SLAVIC
+rõká > rõkˈa	Pitch accent becomes stress accent
+rõkˈa > rukˈa	Vowel denasalization: /õ/ -> /u/
+rukˈa		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
-	>BULGARIAN: */rǐba/ - /rˈibɐ/ <риба>
+	>BULGARIAN: */rˈiba/ - /rˈibɐ/ <риба>
 rɨ̌ba		Etymon
 STAGE 1: SOUTH SLAVIC
 rɨ̌ba > rǐba	/ɨ/ -> /i/
-rǐba		Final form
+STAGE 2: SOUTHEAST SLAVIC
+rǐba > rˈiba	Pitch accent becomes stress accent
+rˈiba		Final form
 
 "OLD_1": /stǎrŭ/ <stàrъ>
-	>BULGARIAN: */stǎr/ - /star/ <star>
+	>BULGARIAN: */stˈar/ - /star/ <star>
 stǎrŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 stǎrŭ > stǎr	Loss of weak yers: /ĭ, ŭ/ -> ∅
-stǎr		Final form
+STAGE 2: SOUTHEAST SLAVIC
+stǎr > stˈar	Pitch accent becomes stress accent
+stˈar		Final form
 
 "DRY_1": /sûːxŭ/ <sȗxъ>
-	>BULGARIAN: */sûːx/ - /sux/ <сух>
+	>BULGARIAN: */sˈux/ - /sux/ <сух>
 sûːxŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 sûːxŭ > sûːx	Loss of weak yers: /ĭ, ŭ/ -> ∅
-sûːx		Final form
+STAGE 2: SOUTHEAST SLAVIC
+sûːx > sˈuːx	Pitch accent becomes stress accent
+sˈuːx > sˈux	Loss of vowel length
+sˈux		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>BULGARIAN: */sə̂rʦe/ - /sɐrʦˈɛ/ <сърце>
+	>BULGARIAN: */sˈərʦɛ/ - /sɐrʦˈɛ/ <сърце>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: SOUTH SLAVIC
 sĭ̂rdĭʦe > sə̂rdĭʦe	Strong yers /ĭ, ŭ/ -> /ə/
 sə̂rdĭʦe > sə̂rdʦe	Loss of weak yers: /ĭ, ŭ/ -> ∅
 sə̂rdʦe > sə̂rʦe	/tʦ, dʦ/ -> /ʦ/
-sə̂rʦe		Final form
+STAGE 2: SOUTHEAST SLAVIC
+sə̂rʦe > sˈərʦe	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+sˈərʦe > sˈərʦɛ	Mid vowels open
+sˈərʦɛ		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>BULGARIAN: */tẽʒək/ - /tˈɛʒɐk/ <тежък>
+	>BULGARIAN: */tɛʒək/ - /tˈɛʒɐk/ <тежък>
 tẽʒĭkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 tẽʒĭkŭ > tẽʒəkŭ	Strong yers /ĭ, ŭ/ -> /ə/
 tẽʒəkŭ > tẽʒək	Loss of weak yers: /ĭ, ŭ/ -> ∅
-tẽʒək		Final form
-
-"MOUTH_1": /uːstǎ/ <ūstà>
-	>BULGARIAN: */uːstǎ/ - /ustˈa/ <уста>
-uːstǎ		Etymon
-uːstǎ		Final form
+STAGE 2: SOUTHEAST SLAVIC
+tẽʒək > teʒək	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: BULGARIAN
+teʒək > tɛʒək	Mid vowels open
+tɛʒək		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
-	>BULGARIAN: */ûːxo/ - /uxˈɔ/ <ухо>
+	>BULGARIAN: */ˈuxo/ - /uxˈɔ/ <ухо>
 ûːxo		Etymon
-ûːxo		Final form
+STAGE 1: SOUTHEAST SLAVIC
+ûːxo > ˈuːxo	Pitch accent becomes stress accent
+ˈuːxo > ˈuxo	Loss of vowel length
+ˈuxo		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
-	>BULGARIAN: */zelěn/ - /зелен/ zɛlˈɛn/ <зелен/ zɛlˈɛn>
+	>BULGARIAN: */zɛɫˈɛn/ - /зелен/ zɛlˈɛn/ <зелен/ zɛlˈɛn>
 zelěnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 zelěnŭ > zelěn	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zelěn		Final form
+STAGE 2: SOUTHEAST SLAVIC
+zelěn > zelˈen	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+zelˈen > zeɫˈen	Non-palatalized /l/ -> /ɫ/
+zeɫˈen > zɛɫˈɛn	Mid vowels open
+zɛɫˈɛn		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
-	>BULGARIAN: */zemlʲǎ/ - /zɛmʲˈa/ <земя>
+	>BULGARIAN: */zɛmlʲˈa/ - /zɛmʲˈa/ <земя>
 zemlʲǎ		Etymon
-zemlʲǎ		Final form
-
-"WOMAN_1": /ʒenǎ/ <ženà>
-	>BULGARIAN: */ʒenǎ/ - /ʒɛnˈa/ <жена>
-ʒenǎ		Etymon
-ʒenǎ		Final form
+STAGE 1: SOUTHEAST SLAVIC
+zemlʲǎ > zemlʲˈa	Pitch accent becomes stress accent
+STAGE 2: BULGARIAN
+zemlʲˈa > zɛmlʲˈa	Mid vowels open
+zɛmlʲˈa		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>BULGARIAN: */zõ̂b/ - /zɤp/ <зъб>
+	>BULGARIAN: */zˈub/ - /zɤp/ <зъб>
 zõ̂bŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zõ̂b		Final form
+STAGE 2: SOUTHEAST SLAVIC
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
+zˈub		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
-	>BULGARIAN: */ʒə̂lt/ - /ʒˈɤɫt/ <жълт>
+	>BULGARIAN: */ʒˈəɫt/ - /ʒˈɤɫt/ <жълт>
 ʒĭ̂ltŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʒĭ̂ltŭ > ʒə̂ltŭ	Strong yers /ĭ, ŭ/ -> /ə/
 ʒə̂ltŭ > ʒə̂lt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ʒə̂lt		Final form
+STAGE 2: SOUTHEAST SLAVIC
+ʒə̂lt > ʒˈəlt	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+ʒˈəlt > ʒˈəɫt	Non-palatalized /l/ -> /ɫ/
+ʒˈəɫt		Final form
+
+"WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
+	>BULGARIAN: /bʲˈaɫ/ <бял> (6 changes)
+bɛ̌ːlŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+bɛ̌ːlŭ > bʲɛ̌ːlŭ	Palatalization of certain consonants before <ě> /ɛː/
+bʲɛ̌ːlŭ > bʲɛ̌ːl	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+bʲɛ̌ːl > bʲˈɛːl	Pitch accent becomes stress accent
+bʲˈɛːl > bʲˈɛl	Loss of vowel length
+STAGE 3: BULGARIAN
+bʲˈɛl > bʲˈal	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+bʲˈal > bʲˈaɫ	Non-palatalized /l/ -> /ɫ/
+bʲˈaɫ		Final form
+
+"TEN_1": /dêsẽtĭ/ <dȅsętь>
+	>BULGARIAN: /dˈɛsɛt/ <десет> (4 changes)
+dêsẽtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dêsẽtĭ > dêsẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dêsẽt > dˈesẽt	Pitch accent becomes stress accent
+dˈesẽt > dˈeset	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: BULGARIAN
+dˈeset > dˈɛsɛt	Mid vowels open
+dˈɛsɛt		Final form
+
+"NINE_1": /dêvẽtĭ/ <dȅvętь>
+	>BULGARIAN: /dˈɛvɛt/ <девет> (4 changes)
+dêvẽtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dêvẽtĭ > dêvẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dêvẽt > dˈevẽt	Pitch accent becomes stress accent
+dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: BULGARIAN
+dˈevet > dˈɛvɛt	Mid vowels open
+dˈɛvɛt		Final form
+
+"KNEE_1": /kolɛ̌no/ <kolě̀no>
+	>BULGARIAN: /kolʲˈano/ <коляно> (3 changes)
+kolɛ̌no		Etymon
+STAGE 1: SOUTH SLAVIC
+kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
+STAGE 2: SOUTHEAST SLAVIC
+kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+kolʲˈɛno > kolʲˈano	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+kolʲˈano		Final form
+
+"BARK_1": /korǎ/ <korà>
+	>BULGARIAN: /korˈa/ <кора> (1 changes)
+korǎ		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+korǎ > korˈa	Pitch accent becomes stress accent
+korˈa		Final form
+
+"SUMMER_1": /lɛ́to/ <lě̀to>
+	>BULGARIAN: /lʲˈato/ <лято> (3 changes)
+lɛ́to		Etymon
+STAGE 1: SOUTH SLAVIC
+lɛ́to > lʲɛ́to	Palatalization of certain consonants before <ě> /ɛː/
+STAGE 2: SOUTHEAST SLAVIC
+lʲɛ́to > lʲˈɛto	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+lʲˈɛto > lʲˈato	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+lʲˈato		Final form
+
+"ASH_1": /pêpelŭ/ <pȅpelъ>
+	>BULGARIAN: /pˈɛpɛɫ/ <пепел> (4 changes)
+pêpelŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+pêpel > pˈepel	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+pˈepel > pˈepeɫ	Non-palatalized /l/ -> /ɫ/
+pˈepeɫ > pˈɛpɛɫ	Mid vowels open
+pˈɛpɛɫ		Final form
+
+"FIVE_1": /pẽtĭ/ <pętь>
+	>BULGARIAN: /pɛt/ <пет> (3 changes)
+pẽtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pẽtĭ > pẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+pẽt > pet	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: BULGARIAN
+pet > pɛt	Mid vowels open
+pɛt		Final form
+
+"MOUTH_1": /uːstǎ/ <ūstà>
+	>BULGARIAN: /ustˈa/ <уста> (2 changes)
+uːstǎ		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+uːstǎ > uːstˈa	Pitch accent becomes stress accent
+uːstˈa > ustˈa	Loss of vowel length
+ustˈa		Final form
+
+"WOMAN_1": /ʒenǎ/ <ženà>
+	>BULGARIAN: /ʒɛnˈa/ <жена> (2 changes)
+ʒenǎ		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
+STAGE 2: BULGARIAN
+ʒenˈa > ʒɛnˈa	Mid vowels open
+ʒɛnˈa		Final form

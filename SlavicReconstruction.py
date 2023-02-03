@@ -243,10 +243,32 @@ def SouthSlavic(word):
 def SoutheastSlavic(word):
     word.set_stage('Southeast Slavic')
 
+    #Pitch accent becomes stress accent
+    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+    #Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+
+    #Vowel denasalization
+    word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ -> /e/')
+    word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
+
     return word
 
 def Bulgarian(word):
     word.set_stage('Bulgarian')
+
+    #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
+    word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+
+    #Non-palatalized /l/ -> /ɫ/
+    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
+
+    #All mid vowels -> open
+    word.multisub(
+        patterns=['e', 'ɔ'],
+        repls=['ɛ', 'o'],
+        description='Mid vowels open'
+    )
 
     return word
 

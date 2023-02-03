@@ -84,22 +84,23 @@ jæzɨk		Final form
 STAGE 1: EAST SLAVIC
 ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 STAGE 2: RUTHENIAN
-ɡodʲina > ɣodʲina	/ɡ/ -> /ɣ/
+ɡodʲina > ɣodʲina	Lenition: /ɡ/ -> /ɣ/
 STAGE 3: UKRAINIAN
 ɣodʲina > ɦodʲina	/ɣ/ -> /ɦ/
 ɦodʲina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>UKRAINIAN: */ɦoɫvˈa/ - /ɦɔɫɔʋˈɑ/ <голова>
+	>UKRAINIAN: */ɦoɫovˈa/ - /ɦɔɫɔʋˈɑ/ <голова>
 ɡolvá		Etymon
 STAGE 1: EAST SLAVIC
 ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa > ɡoɫvˈa	Non-palatalized /l/ -> /ɫ/
+ɡolvˈa > ɡolovˈa	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ɡolovˈa > ɡoɫovˈa	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUTHENIAN
-ɡoɫvˈa > ɣoɫvˈa	/ɡ/ -> /ɣ/
+ɡoɫovˈa > ɣoɫovˈa	Lenition: /ɡ/ -> /ɣ/
 STAGE 3: UKRAINIAN
-ɣoɫvˈa > ɦoɫvˈa	/ɣ/ -> /ɦ/
-ɦoɫvˈa		Final form
+ɣoɫovˈa > ɦoɫovˈa	/ɣ/ -> /ɦ/
+ɦoɫovˈa		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
 	>UKRAINIAN: */kolʲˈɛno/ - /kɔlʲˈinɔ/ <коліно>
@@ -172,13 +173,15 @@ lʲˈistŭ > lʲˈist	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 lʲˈist		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>UKRAINIAN: */nˈoʨ/ - /nʲiʧ/ <ніч>
+	>UKRAINIAN: */nˈoʧ/ - /nʲiʧ/ <ніч>
 nócĭ		Etymon
 STAGE 1: EAST SLAVIC
 nócĭ > nóʨĭ	Palatal assibilation
 nóʨĭ > nˈoʨĭ	Pitch accent becomes stress accent
 nˈoʨĭ > nˈoʨ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-nˈoʨ		Final form
+STAGE 2: RUTHENIAN
+nˈoʨ > nˈoʧ	/ʨ/ -> /ʧ/
+nˈoʧ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>UKRAINIAN: */ˈoɦnʲ/ - /wɔɦˈɔnʲ/ <вогонь>
@@ -187,7 +190,7 @@ STAGE 1: EAST SLAVIC
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲĭ > ˈoɡnʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUTHENIAN
-ˈoɡnʲ > ˈoɣnʲ	/ɡ/ -> /ɣ/
+ˈoɡnʲ > ˈoɣnʲ	Lenition: /ɡ/ -> /ɣ/
 STAGE 3: UKRAINIAN
 ˈoɣnʲ > ˈoɦnʲ	/ɣ/ -> /ɦ/
 ˈoɦnʲ		Final form
@@ -301,13 +304,14 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 ˈuxo		Final form
 
 "COLD_2": /xoldĭnŭjĭ/ <xoldьnъjь>
-	>UKRAINIAN: */xoɫdʲnɨj/ - /xɔɫˈɔdnɪi̯/ <холодний>
+	>UKRAINIAN: */xoɫodʲnɨj/ - /xɔɫˈɔdnɪi̯/ <холодний>
 xoldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
 xoldĭnŭjĭ > xoldʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-xoldʲĭnŭjĭ > xoldʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-xoldʲnɨj > xoɫdʲnɨj	Non-palatalized /l/ -> /ɫ/
-xoɫdʲnɨj		Final form
+xoldʲĭnŭjĭ > xolodʲĭnŭjĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+xolodʲĭnŭjĭ > xolodʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+xolodʲnɨj > xoɫodʲnɨj	Non-palatalized /l/ -> /ɫ/
+xoɫodʲnɨj		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>UKRAINIAN: */zʲelʲˈenɨj/ - /zɛɫˈɛnɪi̯/ <зелений>

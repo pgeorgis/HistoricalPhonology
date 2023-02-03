@@ -132,6 +132,11 @@ def EastSlavic(word):
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    #Pleophony: (R = /r/ or /l/)
+    #CoRC -> CoRoC
+    #CeRC -> CeReC
+    word.sub(r'([^ˈaeɛioɔuỹ])([oe])([rl])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CoRC -> CoRoC, CeRC -> CeReC')
+
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, weak_yer='', strong_yer='ɨ', description='Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅')
 
@@ -168,8 +173,11 @@ def Russian(word):
 def Ruthenian(word):
     word.set_stage('Ruthenian')
 
-    #/ɡ/ -> /ɣ/
-    word.sub('ɡ', 'ɣ')
+    #/ɡ/ -> /ɣ/, except in cluster /zɡ/
+    word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ -> /ɣ/')
+
+    #/ʨ/ -> /ʧ/
+    word.sub('ʨ', 'ʧ')
 
     return word
 

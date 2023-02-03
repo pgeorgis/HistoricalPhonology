@@ -1,4 +1,4 @@
-RUSSIAN: 35.0% [14/40] (average 4.1 changes)
+RUSSIAN: 37.5% [15/40] (average 4.1 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -66,16 +66,6 @@ STAGE 1: EAST SLAVIC
 STAGE 2: RUSSIAN
 ɡodʲina > ɡədʲɪnə	Unstressed vowel reduction
 ɡədʲɪnə		Final form
-
-"HEAD_1": /ɡolvá/ <golvà>
-	>RUSSIAN: */ɡɐɫvˈa/ - /ɡəɫɐvˈa/ <голова>
-ɡolvá		Etymon
-STAGE 1: EAST SLAVIC
-ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa > ɡoɫvˈa	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
-ɡoɫvˈa > ɡɐɫvˈa	Unstressed vowel reduction
-ɡɐɫvˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>RUSSIAN: */ɡvʲɪzdˈa/ - /zvʲɪzdˈa/ <звезда>
@@ -150,15 +140,16 @@ lʲˈɛto > lʲˈɛtə	Unstressed vowel reduction
 lʲˈɛtə		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>RUSSIAN: */ˈobəɫk/ - /ˈobɫəkə/ <облоко>
+	>RUSSIAN: */ˈobəɫək/ - /ˈobɫəkə/ <облоко>
 ôbolkŭ		Etymon
 STAGE 1: EAST SLAVIC
 ôbolkŭ > ˈobolkŭ	Pitch accent becomes stress accent
-ˈobolkŭ > ˈobolk	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-ˈobolk > ˈoboɫk	Non-palatalized /l/ -> /ɫ/
+ˈobolkŭ > ˈobolokŭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ˈobolokŭ > ˈobolok	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+ˈobolok > ˈoboɫok	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
-ˈoboɫk > ˈobəɫk	Unstressed vowel reduction
-ˈobəɫk		Final form
+ˈoboɫok > ˈobəɫək	Unstressed vowel reduction
+ˈobəɫək		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>RUSSIAN: */ˈoɡnʲ/ - /ɐɡˈonʲ/ <огонь>
@@ -232,15 +223,16 @@ tʲæʒɨk > tʲɪʒɨk	Unstressed vowel reduction
 tʲɪʒɨk		Final form
 
 "COLD_2": /xoldĭnŭjĭ/ <xoldьnъjь>
-	>RUSSIAN: */xəɫdʲnɨj/ - /xɐɫˈodnɨj/ <холодный>
+	>RUSSIAN: */xəɫədʲnɨj/ - /xɐɫˈodnɨj/ <холодный>
 xoldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
 xoldĭnŭjĭ > xoldʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-xoldʲĭnŭjĭ > xoldʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-xoldʲnɨj > xoɫdʲnɨj	Non-palatalized /l/ -> /ɫ/
+xoldʲĭnŭjĭ > xolodʲĭnŭjĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+xolodʲĭnŭjĭ > xolodʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+xolodʲnɨj > xoɫodʲnɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
-xoɫdʲnɨj > xəɫdʲnɨj	Unstressed vowel reduction
-xəɫdʲnɨj		Final form
+xoɫodʲnɨj > xəɫədʲnɨj	Unstressed vowel reduction
+xəɫədʲnɨj		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>RUSSIAN: */zʲɪlʲˈenɨj/ - /zʲɪlʲˈɵnɨj/ <зелёный>
@@ -296,6 +288,17 @@ dʲˈevʲẽtʲ > dʲˈevʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 2: RUSSIAN
 dʲˈevʲætʲ > dʲˈevʲɪtʲ	Unstressed vowel reduction
 dʲˈevʲɪtʲ		Final form
+
+"HEAD_1": /ɡolvá/ <golvà>
+	>RUSSIAN: /ɡəɫɐvˈa/ <голова> (5 changes)
+ɡolvá		Etymon
+STAGE 1: EAST SLAVIC
+ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
+ɡolvˈa > ɡolovˈa	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ɡolovˈa > ɡoɫovˈa	Non-palatalized /l/ -> /ɫ/
+STAGE 2: RUSSIAN
+ɡoɫovˈa > ɡəɫɐvˈa	Unstressed vowel reduction
+ɡəɫɐvˈa		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>RUSSIAN: /kɐrˈa/ <кора> (3 changes)

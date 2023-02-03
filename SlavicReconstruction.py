@@ -174,6 +174,9 @@ def Belarusian(word):
     #Loss of /j/ word-finally (only after /ɨ/?)
     word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
 
+    #Central and low-central vowels /ə, ɐ/ vowels merged with /a/
+    word.sub('(?<!ˈ)[oɔ]', 'a', description='Akanye: unstressed /o, ɔ/ merged with /a/')
+
     return word
 
 def Ukrainian(word):

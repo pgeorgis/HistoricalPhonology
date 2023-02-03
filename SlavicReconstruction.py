@@ -294,10 +294,67 @@ def SouthwestSlavic(word):
 def Slovenian(word):
     word.set_stage('Slovenian')
 
+    #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
+    word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
+    word.sub(r'ẽ([̀́̂̌])?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
+
+    #Pitch accent shifts: monosyllabic words
+    word.multisub(
+        patterns=[
+            '(?<!ː)̂(?!ː)', #short falling (short)
+            '̂ː', #long falling (circumflex)
+        ],
+        repls=[
+            '́ː', #short falling (short) becomes long high (circumflex)
+            '́ː', #long falling (circumflex) becomes long high (circumflex)
+        ],
+        description='Pitch accent shifts',
+        n_syl=1,
+        op='='
+    )
+    #Pitch accent shifts: bisyllabic words
+    word.multisub(
+        patterns=[
+            r'(?<!ː)̂(.*)([aeɛəioɔu])(ː?)(.*)', #short falling (short)
+        ],
+        repls=[
+            r'\1\2́ː\4', #short falling (short) becomes long high (circumflex) on second syllable
+        ],
+        description='Pitch accent shifts',
+        n_syl=2,
+        op='='
+    )
+
+    #Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+    word.multisub(
+        patterns=[r'([ɛe])([́̂̌̀])(?!ː)', r'([ɔo])([́̂̌̀])(?!ː)'],
+        repls=[r'ɛ\2', r'ɔ\2'],
+        description='Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/'
+    )
+    #Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
+    word.multisub(
+        patterns=['[oɔ](?=.+[̀́̂̌])', '[eɛ](?=.+[̀́̂̌])'],
+        repls=['o', 'e'],
+        description='Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables'
+    )
+    #Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+    word.multisub(
+        patterns=[r'([̀́̂̌])(.*)[oɔ]', r'([̀́̂̌])(.*)[eɛ]'],
+        repls=[r'\1\2ɔ', r'\1\2ɛ'],
+        description='Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables'
+    )
+
+    #Final devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+
     return word
 
 def Kajkavian(word):
     word.set_stage('Kajkavian')
+
+    #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
+    word.sub(r'o([̀́̂̌])?̃', r'o\1ː', description='Vowel denasalization: /õ/ -> /ɔː/')
+    word.sub(r'e([̀́̂̌])?̃', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
 
     return word
 

@@ -1,4 +1,4 @@
-SLOVENIAN: 0.0% [0/42] (average 0 changes)
+SLOVENIAN: 7.1% [3/42] (average 3.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>SLOVENIAN: */bɛ̌ːl/ - /bɛ̀ːu̯/ <bẹ́ł>
@@ -22,51 +22,66 @@ STAGE 2: SOUTHWEST SLAVIC
 ʧeloʋɛːk		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
-	>SLOVENIAN: */dêːrʋo/ - /drɛʋɔ̀ː/ <drɛʋɔ̀ː>
+	>SLOVENIAN: */deːrʋóː/ - /drɛʋóː/ <drevọ̑>
 dêːrvo		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 dêːrvo > dêːrʋo	/v/ -> /ʋ/
-dêːrʋo		Final form
+STAGE 2: SLOVENIAN
+dêːrʋo > deːrʋóː	Pitch accent shifts
+deːrʋóː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
-	>SLOVENIAN: */dêsẽt/ - /dɛsɛ̀ːt/ <dɛsɛ̀ːt>
+	>SLOVENIAN: */desɛ́ːt/ - /dɛsɛ́ːt/ <desẹ̑t>
 dêsẽtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 dêsẽtĭ > dêsẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dêsẽt		Final form
+STAGE 2: SLOVENIAN
+dêsẽt > dêsɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
+dêsɛːt > desɛ́ːt	Pitch accent shifts
+desɛ́ːt		Final form
 
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
-	>SLOVENIAN: */dêʋẽt/ - /dɛʋɛ̀ːt/ <devẹ̑t>
+	>SLOVENIAN: */deʋɛ́ːt/ - /dɛʋɛ́ːt/ <devẹ̑t>
 dêvẽtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 dêvẽtĭ > dêvẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 dêvẽt > dêʋẽt	/v/ -> /ʋ/
-dêʋẽt		Final form
+STAGE 3: SLOVENIAN
+dêʋẽt > dêʋɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
+dêʋɛːt > deʋɛ́ːt	Pitch accent shifts
+deʋɛ́ːt		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>SLOVENIAN: */dóbr/ - /dɔ̀ːbɛr/ <dɔ̀ːbɛr>
+	>SLOVENIAN: */dɔ́br/ - /dɔ̀ːbɛr/ <dɔ̀ːbɛr>
 dóbrŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 dóbrŭ > dóbr	Loss of weak yers: /ĭ, ŭ/ -> ∅
-dóbr		Final form
+STAGE 2: SLOVENIAN
+dóbr > dɔ́br	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+dɔ́br		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
-	>SLOVENIAN: */jêzero/ - /jɛ̀ːzɛrɔ/ <jɛ̀ːzɛrɔ>
+	>SLOVENIAN: */jɛ̂zɛrɔ/ - /jɛ̀ːzɛrɔ/ <jɛ̀ːzɛrɔ>
 êzero		Etymon
 STAGE 1: COMMON SLAVIC
 êzero > jêzero	Addition of /j/ before word-initial front vowels
-jêzero		Final form
+STAGE 2: SLOVENIAN
+jêzero > jɛ̂zero	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+jɛ̂zero > jɛ̂zɛrɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+jɛ̂zɛrɔ		Final form
 
 "TONGUE_1": /ẽzɨkŭ/ <ęzỳkъ>
-	>SLOVENIAN: */jẽzik/ - /jéːzik/ <jéːzik>
+	>SLOVENIAN: */jɛːzik/ - /jéːzik/ <jéːzik>
 ẽzɨkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ẽzɨkŭ > jẽzɨkŭ	Addition of /j/ before word-initial front vowels
 STAGE 2: SOUTH SLAVIC
 jẽzɨkŭ > jẽzɨk	Loss of weak yers: /ĭ, ŭ/ -> ∅
 jẽzɨk > jẽzik	/ɨ/ -> /i/
-jẽzik		Final form
+STAGE 3: SLOVENIAN
+jẽzik > jɛːzik	Vowel denasalization: /ẽ/ -> /ɛː/
+jɛːzik		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
 	>SLOVENIAN: */ɡolʋá/ - /ɡlàːʋa/ <ɡlàːʋa>
@@ -76,7 +91,7 @@ STAGE 1: SOUTHWEST SLAVIC
 ɡolʋá		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>SLOVENIAN: */zʋɛːzdǎ/ - /zʋɛ̀ːzda/ <zʋɛ̀ːzda>
+	>SLOVENIAN: */zʋeːzdǎ/ - /zʋɛ̀ːzda/ <zʋɛ̀ːzda>
 ɡvɛːzdǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization of certain consonants before <ě> /ɛː/
@@ -86,14 +101,18 @@ STAGE 2: SOUTHWEST SLAVIC
 ʣvʲɛːzdǎ > ʣvɛːzdǎ	Loss of palatalization except /lʲ, nʲ/
 ʣvɛːzdǎ > zvɛːzdǎ	/ʣ/ -> /z/
 zvɛːzdǎ > zʋɛːzdǎ	/v/ -> /ʋ/
-zʋɛːzdǎ		Final form
+STAGE 3: SLOVENIAN
+zʋɛːzdǎ > zʋeːzdǎ	Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
+zʋeːzdǎ		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
-	>SLOVENIAN: */kolʲɛ̌no/ - /kɔlɛ̀ːnɔ/ <kɔlɛ̀ːnɔ>
+	>SLOVENIAN: */kolʲɛ̌nɔ/ - /kɔlɛ̀ːnɔ/ <kɔlɛ̀ːnɔ>
 kolɛ̌no		Etymon
 STAGE 1: SOUTH SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
-kolʲɛ̌no		Final form
+STAGE 2: SLOVENIAN
+kolʲɛ̌no > kolʲɛ̌nɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+kolʲɛ̌nɔ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>SLOVENIAN: */korǎ/ - /skɔ̀ːra/ <skɔ̀ːra>
@@ -101,11 +120,13 @@ korǎ		Etymon
 korǎ		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
-	>SLOVENIAN: */kriːlǒ/ - /krìːlɔ/ <krìːlɔ>
+	>SLOVENIAN: */kriːlɔ̌/ - /krìːlɔ/ <krìːlɔ>
 kriːdlǒ		Etymon
 STAGE 1: SOUTH SLAVIC
 kriːdlǒ > kriːlǒ	/tl, dl/ -> /l/
-kriːlǒ		Final form
+STAGE 2: SLOVENIAN
+kriːlǒ > kriːlɔ̌	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+kriːlɔ̌		Final form
 
 "BLOOD_1": /krɨː/ <kry̑>
 	>SLOVENIAN: */kriː/ - /krìː/ <krìː>
@@ -115,7 +136,7 @@ krɨː > kriː	/ɨ/ -> /i/
 kriː		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>SLOVENIAN: */ʦʋɛ̂ːt/ - /ʦʋéːt/ <ʦʋéːt>
+	>SLOVENIAN: */ʦʋɛ́ːt/ - /ʦʋéːt/ <ʦʋéːt>
 kvɛ̂ːtŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization of certain consonants before <ě> /ɛː/
@@ -125,54 +146,54 @@ kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
 STAGE 2: SOUTHWEST SLAVIC
 ʦvʲɛ̂ːt > ʦvɛ̂ːt	Loss of palatalization except /lʲ, nʲ/
 ʦvɛ̂ːt > ʦʋɛ̂ːt	/v/ -> /ʋ/
-ʦʋɛ̂ːt		Final form
-
-"ICE_1": /lêdŭ/ <lȅdъ>
-	>SLOVENIAN: */lêd/ - /lɛ̀ːt/ <lɛ̀ːt>
-lêdŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-lêdŭ > lêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
-lêd		Final form
+STAGE 3: SLOVENIAN
+ʦʋɛ̂ːt > ʦʋɛ́ːt	Pitch accent shifts
+ʦʋɛ́ːt		Final form
 
 "SUMMER_1": /lɛ́to/ <lě̀to>
-	>SLOVENIAN: */lʲɛ́to/ - /lɛ̀ːtɔ/ <lẹ́to>
+	>SLOVENIAN: */lʲɛ́tɔ/ - /lɛ̀ːtɔ/ <lẹ́to>
 lɛ́to		Etymon
 STAGE 1: SOUTH SLAVIC
 lɛ́to > lʲɛ́to	Palatalization of certain consonants before <ě> /ɛː/
-lʲɛ́to		Final form
+STAGE 2: SLOVENIAN
+lʲɛ́to > lʲɛ́tɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+lʲɛ́tɔ		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
-	>SLOVENIAN: */lîːst/ - /lìːst/ <lìːst>
+	>SLOVENIAN: */líːst/ - /lìːst/ <lìːst>
 lîːstŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 lîːstŭ > lîːst	Loss of weak yers: /ĭ, ŭ/ -> ∅
-lîːst		Final form
+STAGE 2: SLOVENIAN
+lîːst > líːst	Pitch accent shifts
+líːst		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
-	>SLOVENIAN: */nóc/ - /nɔ̀ːʧ/ <nọ̑č>
+	>SLOVENIAN: */nɔ́c/ - /nɔ̀ːʧ/ <nọ̑č>
 nócĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 nócĭ > nóc	Loss of weak yers: /ĭ, ŭ/ -> ∅
-nóc		Final form
+STAGE 2: SLOVENIAN
+nóc > nɔ́c	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+nɔ́c		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>SLOVENIAN: */ôbolk/ - /ɔblàːk/ <ɔblàːk>
+	>SLOVENIAN: */obóːlk/ - /ɔblàːk/ <ɔblàːk>
 ôbolkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôbolkŭ > ôbolk	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ôbolk		Final form
+STAGE 2: SLOVENIAN
+ôbolk > obóːlk	Pitch accent shifts
+obóːlk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>SLOVENIAN: */ǒɡnʲ/ - /óːɡɛn/ <óːɡɛn>
+	>SLOVENIAN: */ɔ̌ɡnʲ/ - /óːɡɛn/ <óːɡɛn>
 ǒɡnʲĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ǒɡnʲ		Final form
-
-"EYE_1": /ôko/ <ȍko>
-	>SLOVENIAN: */ôko/ - /ɔkɔ̀ː/ <ɔkɔ̀ː>
-ôko		Etymon
-ôko		Final form
+STAGE 2: SLOVENIAN
+ǒɡnʲ > ɔ̌ɡnʲ	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+ɔ̌ɡnʲ		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>SLOVENIAN: */osm/ - /ɔ̀ːsɛm/ <ɔ̀ːsɛm>
@@ -182,18 +203,22 @@ osmĭ > osm	Loss of weak yers: /ĭ, ŭ/ -> ∅
 osm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
-	>SLOVENIAN: */pêpel/ - /pɛpɛ̀ːu̯/ <pɛpɛ̀ːu̯>
+	>SLOVENIAN: */pepéːl/ - /pɛpɛ̀ːu̯/ <pɛpɛ̀ːu̯>
 pêpelŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
-pêpel		Final form
+STAGE 2: SLOVENIAN
+pêpel > pepéːl	Pitch accent shifts
+pepéːl		Final form
 
 "FIVE_1": /pẽtĭ/ <pętь>
-	>SLOVENIAN: */pẽt/ - /pɛ̀ːt/ <pɛ̀ːt>
+	>SLOVENIAN: */pɛːt/ - /péːt/ <pẹ̑t>
 pẽtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 pẽtĭ > pẽt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-pẽt		Final form
+STAGE 2: SLOVENIAN
+pẽt > pɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
+pɛːt		Final form
 
 "BIRD_1": /pŭtǐʦa/ <pъtìca>
 	>SLOVENIAN: */ptǐʦa/ - /ptíʧ~ptìːʦa/ <ptíʧ~ptìːʦa>
@@ -219,18 +244,22 @@ pə̌sŭ > pə̌s	Loss of weak yers: /ĭ, ŭ/ -> ∅
 pə̌s		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
-	>SLOVENIAN: */rɛːkǎ/ - /rɛ̀ːka/ <rɛ̀ːka>
+	>SLOVENIAN: */reːkǎ/ - /rɛ̀ːka/ <rɛ̀ːka>
 rɛːkǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 rɛːkǎ > rʲɛːkǎ	Palatalization of certain consonants before <ě> /ɛː/
 STAGE 2: SOUTHWEST SLAVIC
 rʲɛːkǎ > rɛːkǎ	Loss of palatalization except /lʲ, nʲ/
-rɛːkǎ		Final form
+STAGE 3: SLOVENIAN
+rɛːkǎ > reːkǎ	Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
+reːkǎ		Final form
 
 "HAND_1": /rõká/ <rǫkà>
-	>SLOVENIAN: */rõká/ - /róːka/ <róːka>
+	>SLOVENIAN: */roːká/ - /róːka/ <róːka>
 rõká		Etymon
-rõká		Final form
+STAGE 1: SLOVENIAN
+rõká > roːká	Vowel denasalization: /õ/ -> /oː/
+roːká		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>SLOVENIAN: */rǐba/ - /rìːba/ <ríba>
@@ -247,28 +276,34 @@ stǎrŭ > stǎr	Loss of weak yers: /ĭ, ŭ/ -> ∅
 stǎr		Final form
 
 "DRY_1": /sûːxŭ/ <sȗxъ>
-	>SLOVENIAN: */sûːx/ - /sùːx/ <sȗh>
+	>SLOVENIAN: */súːx/ - /sùːx/ <sȗh>
 sûːxŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 sûːxŭ > sûːx	Loss of weak yers: /ĭ, ŭ/ -> ∅
-sûːx		Final form
+STAGE 2: SLOVENIAN
+sûːx > súːx	Pitch accent shifts
+súːx		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>SLOVENIAN: */sə̂rʦe/ - /srʦɛ̀ː/ <srʦɛ̀ː>
+	>SLOVENIAN: */sərʦéː/ - /srʦɛ̀ː/ <srʦɛ̀ː>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: SOUTH SLAVIC
 sĭ̂rdĭʦe > sə̂rdĭʦe	Strong yers /ĭ, ŭ/ -> /ə/
 sə̂rdĭʦe > sə̂rdʦe	Loss of weak yers: /ĭ, ŭ/ -> ∅
 sə̂rdʦe > sə̂rʦe	/tʦ, dʦ/ -> /ʦ/
-sə̂rʦe		Final form
+STAGE 2: SLOVENIAN
+sə̂rʦe > sərʦéː	Pitch accent shifts
+sərʦéː		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>SLOVENIAN: */tẽʒək/ - /téːʒɛk/ <téːʒɛk>
+	>SLOVENIAN: */tɛːʒək/ - /téːʒɛk/ <téːʒɛk>
 tẽʒĭkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 tẽʒĭkŭ > tẽʒəkŭ	Strong yers /ĭ, ŭ/ -> /ə/
 tẽʒəkŭ > tẽʒək	Loss of weak yers: /ĭ, ŭ/ -> ∅
-tẽʒək		Final form
+STAGE 2: SLOVENIAN
+tẽʒək > tɛːʒək	Vowel denasalization: /ẽ/ -> /ɛː/
+tɛːʒək		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>SLOVENIAN: */uːstǎ/ - /ùːsta/ <ùːsta>
@@ -276,9 +311,11 @@ uːstǎ		Etymon
 uːstǎ		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
-	>SLOVENIAN: */ûːxo/ - /uxɔ̀ː/ <uxɔ̀ː>
+	>SLOVENIAN: */uːxóː/ - /uxɔ̀ː/ <uxɔ̀ː>
 ûːxo		Etymon
-ûːxo		Final form
+STAGE 1: SLOVENIAN
+ûːxo > uːxóː	Pitch accent shifts
+uːxóː		Final form
 
 "COLD_2": /xoldĭnŭ/ <xoldьnъ>
 	>SLOVENIAN: */xoldən/ - /xlàːdən/ <hlȃdən>
@@ -289,28 +326,53 @@ xoldənŭ > xoldən	Loss of weak yers: /ĭ, ŭ/ -> ∅
 xoldən		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
-	>SLOVENIAN: */zelěn/ - /zɛlɛ́n/ <zɛlɛ́n>
+	>SLOVENIAN: */zelɛ̌n/ - /zɛlɛ́n/ <zɛlɛ́n>
 zelěnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 zelěnŭ > zelěn	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zelěn		Final form
+STAGE 2: SLOVENIAN
+zelěn > zelɛ̌n	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+zelɛ̌n		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>SLOVENIAN: */zemlʲǎ/ - /zéːmla/ <zémlja>
 zemlʲǎ		Etymon
 zemlʲǎ		Final form
 
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>SLOVENIAN: */zõ̂b/ - /zɔ̀ːp/ <zọ̑b>
-zõ̂bŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-zõ̂b		Final form
-
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
-	>SLOVENIAN: */ʒə̂lt/ - /ʒɔ̀ːu̯t/ <žȏłt>
+	>SLOVENIAN: */ʒə́ːlt/ - /ʒɔ̀ːu̯t/ <žȏłt>
 ʒĭ̂ltŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʒĭ̂ltŭ > ʒə̂ltŭ	Strong yers /ĭ, ŭ/ -> /ə/
 ʒə̂ltŭ > ʒə̂lt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ʒə̂lt		Final form
+STAGE 2: SLOVENIAN
+ʒə̂lt > ʒə́ːlt	Pitch accent shifts
+ʒə́ːlt		Final form
+
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>SLOVENIAN: /léːt/ <lẹ̑d> (3 changes)
+lêdŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+lêdŭ > lêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+lêd > léːd	Pitch accent shifts
+léːd > léːt	Final obstruent devoicing
+léːt		Final form
+
+"EYE_1": /ôko/ <ȍko>
+	>SLOVENIAN: /okóː/ <okọ̑> (1 changes)
+ôko		Etymon
+STAGE 1: SLOVENIAN
+ôko > okóː	Pitch accent shifts
+okóː		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>SLOVENIAN: /zóːp/ <zọ̑b> (4 changes)
+zõ̂bŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+zõ̂b > zôːb	Vowel denasalization: /õ/ -> /oː/
+zôːb > zóːb	Pitch accent shifts
+zóːb > zóːp	Final obstruent devoicing
+zóːp		Final form

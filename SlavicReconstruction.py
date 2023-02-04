@@ -538,21 +538,11 @@ def Chakavian(word):
 def SerboCroatian(word):
     word.set_stage('Štokavian')
 
-    #/l/ -> /w/ in syllable coda
-    word.sub('l(?=[ptkbdɡʦʣʧʤfvszʃʒxrmn]([ptkbdɡʦʣʧʤfvszʃʒxrmn]|$))', 'w', description='/l/ -> /w/ in syllable coda')
+    #Syllabification of /r, l/
+    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], label='Syllabification of /r, l/')
 
     #/c/ -> /ʨ/
     word.sub('c', 'ʨ')
-
-    #/Vw/ -> /uː/
-    word.sub('[aeɛəiou][̂̌]?ː?w', 'uː')
-
-    #/ə/ -> /a, ∅/
-    word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
-    word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
-
-    #Syllabification of /r, l/
-    word.sub(r'([rl][̂̌])', r'\1̩', description='Syllabification of /r, l/')
 
     #Denasalization: /ẽ, õ/ -> /eː, uː/
     word.sub('ẽ', 'eː', description='Denasalization: /ẽ/ -> /eː/')
@@ -578,6 +568,19 @@ def SerboCroatian(word):
     #/ɛ/ -> /je/
     word.sub('(?<!ʲ)ɛ', 'je', description='/ɛ/ -> /je/')
     word.sub('(?<=ʲ)ɛ', 'e', description='/ɛ/ -> /(j)e/')
+
+    #/l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
+    word.sub_syl(r'([aeɛəiou].*)l(?=.*$)', r'\1w', syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
+
+    #/Vw/ -> /uː/
+    word.sub(r'[əiou]([̂̌]?)ː?w', r'u\1ː', description='/Vw/ -> /uː/')
+
+    #Final /w/ is fully vocalized to /o/
+    word.sub('w$', 'o', description='Word-final /w/ vocalized to /o/')
+
+    #/ə/ -> /a, ∅/
+    word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
+    word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
     #Palatal fortition: /lʲ, nʲ/ -> /ʎ, ɲ/
     word.sub('lʲ', 'ʎ', description='Palatal fortition: /lʲ/ -> /ʎ/')

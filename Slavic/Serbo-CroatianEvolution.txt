@@ -1,4 +1,4 @@
-ŠTOKAVIAN: 62.5% [30/48] (average 3.9 changes)
+ŠTOKAVIAN: 64.6% [31/48] (average 3.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>ŠTOKAVIAN: */ʧeloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -41,13 +41,14 @@ jěːzik		Final form
 ɡodina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>ŠTOKAVIAN: */ɡólʋa/ - /ɡlǎːʋa/ <gláva>
+	>ŠTOKAVIAN: */ɡówʋa/ - /ɡlǎːʋa/ <gláva>
 ɡolvá		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 ɡolvá > ɡolʋá	/v/ -> /ʋ/
 STAGE 2: ŠTOKAVIAN
 ɡolʋá > ɡólʋa	Neo-Štokavian accent shift
-ɡólʋa		Final form
+ɡólʋa > ɡówʋa	/l/ -> /w/ in syllable coda
+ɡówʋa		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>ŠTOKAVIAN: */kǒra/ - /kôra/ <kȍra>
@@ -71,11 +72,12 @@ lêdŭ > lêd	Loss of weak yers /ĭ, ŭ/ -> ∅
 lêd		Final form
 
 "MILK_1": /melkǒ/ <melkò>
-	>ŠTOKAVIAN: */mělko/ - /mljěːko/ <mlijéko>
+	>ŠTOKAVIAN: */měwko/ - /mljěːko/ <mlijéko>
 melkǒ		Etymon
 STAGE 1: ŠTOKAVIAN
 melkǒ > mělko	Neo-Štokavian accent shift
-mělko		Final form
+mělko > měwko	/l/ -> /w/ in syllable coda
+měwko		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
 	>ŠTOKAVIAN: */nóʨ/ - /nôːʨ/ <nȏć>
@@ -93,7 +95,7 @@ STAGE 1: SOUTH SLAVIC
 ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: ŠTOKAVIAN
 ôbolk > ôbowk	/l/ -> /w/ in syllable coda
-ôbowk > ôbuːk	/ow/ -> /uː/
+ôbowk > ôbuːk	/Vw/ -> /uː/
 ôbuːk		Final form
 
 "PLOUGH_1": /ǒrdlo/ <òrdlo>
@@ -115,13 +117,6 @@ ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /Ra�
 râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
 râst		Final form
 
-"ASH_1": /pêpelŭ/ <pȅpelъ>
-	>ŠTOKAVIAN: */pêpel/ - /pêpeo/ <pȅpeo>
-pêpelŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pêpelŭ > pêpel	Loss of weak yers /ĭ, ŭ/ -> ∅
-pêpel		Final form
-
 "FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
 	>ŠTOKAVIAN: */pûːn/ - /pûn/ <pȕn>
 pĭ̌lnŭ		Etymon
@@ -130,9 +125,9 @@ pĭ̌lnŭ > pĭ̌ln	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 pĭ̌ln > pə̌ln	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: ŠTOKAVIAN
-pə̌ln > pə̌wn	/l/ -> /w/ in syllable coda
-pə̌wn > puːn	/ə̌w/ -> /uː/
-puːn > pûːn	Falling tones added to unaccented monosyllabic words
+pə̌ln > pə̂ln	Rising tones shift to falling tones in monosyllabic words
+pə̂ln > pə̂wn	/l/ -> /w/ in syllable coda
+pə̂wn > pûːn	/Vw/ -> /uː/
 pûːn		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
@@ -143,8 +138,8 @@ tẽʒĭkŭ > tẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 tẽʒĭk > tẽʒək	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: ŠTOKAVIAN
-tẽʒək > tẽʒak	Strong yer reflex /ə/ -> /a/
-tẽʒak > teːʒak	Denasalization: /ẽ/ -> /eː/
+tẽʒək > teːʒək	Denasalization: /ẽ/ -> /eː/
+teːʒək > teːʒak	Strong yer reflex /ə/ -> /a/
 teːʒak		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
@@ -153,15 +148,17 @@ ûːxo		Etymon
 ûːxo		Final form
 
 "COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
-	>ŠTOKAVIAN: */xôːldan/ - /xlǎːdan/ <hládan>
+	>ŠTOKAVIAN: */xûːdan/ - /xlǎːdan/ <hládan>
 xôːldĭnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 xôːldĭnŭ > xôːldĭn	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 xôːldĭn > xôːldən	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: ŠTOKAVIAN
-xôːldən > xôːldan	Strong yer reflex /ə/ -> /a/
-xôːldan		Final form
+xôːldən > xôːwdən	/l/ -> /w/ in syllable coda
+xôːwdən > xûːdən	/Vw/ -> /uː/
+xûːdən > xûːdan	Strong yer reflex /ə/ -> /a/
+xûːdan		Final form
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>ŠTOKAVIAN: /bjêːl/ <bijȇl> (5 changes)
@@ -320,6 +317,16 @@ osm > ôsm	Falling tones added to unaccented monosyllabic words
 ôsm > ôsam	Fleeting vowel epenthesis to break up consonant clusters
 ôsam		Final form
 
+"ASH_1": /pêpelŭ/ <pȅpelъ>
+	>ŠTOKAVIAN: /pêpeo/ <pȅpeo> (3 changes)
+pêpelŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pêpelŭ > pêpel	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+pêpel > pêpew	/l/ -> /w/ in syllable coda
+pêpew > pêpeo	Word-final /w/ vocalized to /o/
+pêpeo		Final form
+
 "FIVE_1": /pẽtĭ/ <pętь>
 	>ŠTOKAVIAN: /pêːt/ <pȇt> (3 changes)
 pẽtĭ		Etymon
@@ -347,8 +354,8 @@ pĭ̌sŭ > pĭ̌s	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 pĭ̌s > pə̌s	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: ŠTOKAVIAN
-pə̌s > pǎs	Strong yer reflex /ə/ -> /a/
-pǎs > pâs	Rising tones shift to falling tones in monosyllabic words
+pə̌s > pə̂s	Rising tones shift to falling tones in monosyllabic words
+pə̂s > pâs	Strong yer reflex /ə/ -> /a/
 pâs		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
@@ -451,7 +458,7 @@ zuː̂b > zûːb	Neo-Štokavian accent shift
 zûːb		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
-	>ŠTOKAVIAN: /ʒûːt/ <žȗt> (5 changes)
+	>ŠTOKAVIAN: /ʒûːt/ <žȗt> (4 changes)
 ʒĭ̂ltŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʒĭ̂ltŭ > ʒĭ̂lt	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -459,6 +466,5 @@ STAGE 2: SOUTHWEST SLAVIC
 ʒĭ̂lt > ʒə̂lt	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: ŠTOKAVIAN
 ʒə̂lt > ʒə̂wt	/l/ -> /w/ in syllable coda
-ʒə̂wt > ʒuːt	/ə̂w/ -> /uː/
-ʒuːt > ʒûːt	Falling tones added to unaccented monosyllabic words
+ʒə̂wt > ʒûːt	/Vw/ -> /uː/
 ʒûːt		Final form

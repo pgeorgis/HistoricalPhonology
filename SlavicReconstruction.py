@@ -81,6 +81,35 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                     form = re.sub(exc, repl, form)
     return form
 
+def RegressivePalatalizationAssimilation(form, mod_dict=None, verbose=False):
+    depalatal_dict = {
+        'ɲ':'n',
+        'ʎ':'l'
+    }
+    if mod_dict:
+        for palatal in mod_dict:
+            depalatal_dict[palatal] = mod_dict[palatal]
+
+    original = form[:]
+
+    # /CʲC/ -> /CC/
+    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', r'\1\2', form)
+    for soft, hard in depalatal_dict.items():
+        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
+
+    # /CCʲ/ -> /CʲCʲ/
+    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ)', r'\1ʲ\2', form)
+    for soft, hard in depalatal_dict.items():
+        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ)', rf'{soft}\1', form)
+    #form = re.sub('nʲ', 'ɲ')
+    #form = re.sub('lʲ', 'ʎ')
+
+    if verbose and form != original:
+        print(f'Applying rule: /{original}/ -> /{form}/')
+
+    return form
+
+
 def NeostokavianShift(form):
     """Shift the pitch accent to the preceding syllabic unit"""
     form = list(form)
@@ -612,8 +641,15 @@ def Serbian(word):
 def WestSlavic(word):
     word.set_stage('West Slavic')
 
+    word.set_rule(RegressivePalatalizationAssimilation, immediate=False, label='Regressive palatalization assimilation')
+
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+    word.multisub(
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
+        description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
+    )
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
@@ -622,7 +658,7 @@ def WestSlavic(word):
     word.sub('c(?=[ieɛ])', 'ʦ', description='Palatal assibilation')
 
     #/mlʲ/ -> /mj/
-    word.sub('mlʲ', 'mj', description='/mlʲ/ -> /mj/')
+    word.sub('mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/')
 
     #Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
@@ -750,8 +786,8 @@ def Polish(word):
     word.sub('ː', '', description='Loss of vowel length')
 
     #Voicing assimilation
-    word.sub('(?<=[ptkf])ʐ', 'ʂ', description='Voicing assimilation')
-    word.sub('(?<=[ptkfsʃx])v', 'f', description='Voicing assimilation')
+    word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')
+    word.sub(r'([ptkfsʃx]ʲ?)v(ʲ?)', r'\1f\2', description='Voicing assimilation')
 
     #/l/ -> /ɫ/ -> /w/
     word.sub('l(?!ʲ)', 'ɫ', description='/l/ -> /ɫ/')
@@ -768,11 +804,11 @@ def Polish(word):
     word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
 
     #/tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+    word.sub('rʲ', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')
     word.sub('tʲ', 'ʨ', description='Palatalization strengthening: /tʲ/ -> /ʨ/')
     word.sub('dʲ', 'ʥ', description='Palatalization strengthening: /dʲ/ -> /ʥ/')
     word.sub('sʲ', 'ɕ', description='Palatalization strengthening: /sʲ/ -> /ɕ/')
     word.sub('zʲ', 'ʑ', description='Palatalization strengthening: /zʲ/ -> /ʑ/')
-    word.sub('rʲ', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')
     word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
 
     #Loss of palatalization elsewhere, except after velar stops

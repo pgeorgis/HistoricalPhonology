@@ -1,4 +1,4 @@
-POLISH: 60.0% [27/45] (average 6.0 changes)
+POLISH: 62.2% [28/45] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -15,19 +15,6 @@ STAGE 2: POLISH
 ʧʲowovjɛk > ʧowovjɛk	Loss of palatalization elsewhere
 ʧowovjɛk > ʧɔwɔvjɛk	/o/ -> /ɔ/
 ʧɔwɔvjɛk		Final form
-
-"TREE_1": /dêːrvo/ <dȇrvo>
-	>POLISH: */ʥɛrvɔ/ - /dʐɛvɔ/ <drzewo>
-dêːrvo		Etymon
-STAGE 1: WEST SLAVIC
-dêːrvo > dʲêːrvo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-dʲêːrvo > dʲeːrvo	Loss of pitch accent
-STAGE 2: POLISH
-dʲeːrvo > dʲervo	Loss of vowel length
-dʲervo > ʥervo	Palatalization strengthening: /dʲ/ -> /ʥ/
-ʥervo > ʥɛrvo	/e/ -> /ɛ/
-ʥɛrvo > ʥɛrvɔ	/o/ -> /ɔ/
-ʥɛrvɔ		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>POLISH: */ɡɔʥina/ - /ɡɔʥˈina/ <godzina>
@@ -145,19 +132,19 @@ pjɛpjow > pjɛpjɔw	/o/ -> /ɔ/
 pjɛpjɔw		Final form
 
 "FULL_1": /pĭ̌lnŭjĭ/ <pь̀lnъjь>
-	>POLISH: */pjwnɨ/ - /pɛwnɨ/ <pełny>
+	>POLISH: */pwnɨ/ - /pɛwnɨ/ <pełny>
 pĭ̌lnŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 pʲĭ̌lnŭjĭ > pʲĭlnŭjĭ	Loss of pitch accent
 pʲĭlnŭjĭ > pʲlnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲlnŭj > pʲlnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+pʲlnŭj > plnŭj	Regressive palatalization assimilation
+plnŭj > plnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: POLISH
-pʲlnɨː > pʲlnɨ	Loss of vowel length
-pʲlnɨ > pʲɫnɨ	/l/ -> /ɫ/
-pʲɫnɨ > pʲwnɨ	/ɫ/ -> /w/
-pʲwnɨ > pjwnɨ	Labial Cʲ -> Cj
-pjwnɨ		Final form
+plnɨː > plnɨ	Loss of vowel length
+plnɨ > pɫnɨ	/l/ -> /ɫ/
+pɫnɨ > pwnɨ	/ɫ/ -> /w/
+pwnɨ		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>POLISH: */pjas/ - /pjɛs/ <pies>
@@ -183,20 +170,21 @@ rɔ̃ka > rɔŋka	ṼC -> VNC
 rɔŋka		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>POLISH: */ɕarʦɛ/ - /sɛrʦɛ/ <serce>
+	>POLISH: */ɕɛrʦɛ/ - /sɛrʦɛ/ <serce>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: WEST SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-sʲĭ̂rdʲĭʦe > sʲĭrdʲĭʦe	Loss of pitch accent
-sʲĭrdʲĭʦe > sʲĭrdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲĭ̂rdʲĭʦe > sʲĭ̂rʲdʲĭʦe	Regressive palatalization assimilation
+sʲĭ̂rʲdʲĭʦe > sʲĭrʲdʲĭʦe	Loss of pitch accent
+sʲĭrʲdʲĭʦe > sʲĭrʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-sʲĭrdʲʦe > sʲɛrdʲʦe	Strong yers /ĭ, ŭ/ -> /ɛ/
-sʲɛrdʲʦe > sʲardʲʦe	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-sʲardʲʦe > sʲardʦe	Palatal assimilation: CʲC -> CC
-sʲardʦe > ɕardʦe	Palatalization strengthening: /sʲ/ -> /ɕ/
-ɕardʦe > ɕarʦe	Consonant cluster simplification: /tʦ, dʦ/ -> /ʦ/
-ɕarʦe > ɕarʦɛ	/e/ -> /ɛ/
-ɕarʦɛ		Final form
+sʲĭrʲdʲʦe > sʲɛrʲdʲʦe	Strong yers /ĭ, ŭ/ -> /ɛ/
+sʲɛrʲdʲʦe > sʲɛrʲdʦe	Palatal assimilation: CʲC -> CC
+sʲɛrʲdʦe > sʲɛrdʦe	Regressive palatalization assimilation
+sʲɛrdʦe > ɕɛrdʦe	Palatalization strengthening: /sʲ/ -> /ɕ/
+ɕɛrdʦe > ɕɛrʦe	Consonant cluster simplification: /tʦ, dʦ/ -> /ʦ/
+ɕɛrʦe > ɕɛrʦɛ	/e/ -> /ɛ/
+ɕɛrʦɛ		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>POLISH: */ʨɛw̃ʒɛk/ - /ʨɛw̃ʂkʲi/ <ciężki>
@@ -212,20 +200,20 @@ tʲẽʒɛk > ʨẽʒɛk	Palatalization strengthening: /tʲ/ -> /ʨ/
 ʨɛw̃ʒɛk		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>POLISH: */xɔwdnɨ/ - /xwɔdnɨ/ <chłodny>
+	>POLISH: */xwadnɨ/ - /xwɔdnɨ/ <chłodny>
 xôːldĭnŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-xôːldʲĭnŭjĭ > xoːldʲĭnŭjĭ	Loss of pitch accent
-xoːldʲĭnŭjĭ > xoːldʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xoːldʲnŭj > xoːldʲnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+xôːldĭnŭjĭ > xlâːdĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xlâːdĭnŭjĭ > xlâːdʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+xlâːdʲĭnŭjĭ > xlaːdʲĭnŭjĭ	Loss of pitch accent
+xlaːdʲĭnŭjĭ > xlaːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlaːdʲnŭj > xlaːdnŭj	Regressive palatalization assimilation
+xlaːdnŭj > xlaːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: POLISH
-xoːldʲnɨː > xoldʲnɨ	Loss of vowel length
-xoldʲnɨ > xoɫdʲnɨ	/l/ -> /ɫ/
-xoɫdʲnɨ > xowdʲnɨ	/ɫ/ -> /w/
-xowdʲnɨ > xowdnɨ	Palatal assimilation: CʲC -> CC
-xowdnɨ > xɔwdnɨ	/o/ -> /ɔ/
-xɔwdnɨ		Final form
+xlaːdnɨː > xladnɨ	Loss of vowel length
+xladnɨ > xɫadnɨ	/l/ -> /ɫ/
+xɫadnɨ > xwadnɨ	/ɫ/ -> /w/
+xwadnɨ		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>POLISH: */ʒwtɨ/ - /ʐuwtɨ/ <żółty>
@@ -255,6 +243,22 @@ bʲalɨ > bʲaɫɨ	/l/ -> /ɫ/
 bʲaɫɨ > bʲawɨ	/ɫ/ -> /w/
 bʲawɨ > bjawɨ	Labial Cʲ -> Cj
 bjawɨ		Final form
+
+"TREE_1": /dêːrvo/ <dȇrvo>
+	>POLISH: /dʐɛvɔ/ <drzewo> (9 changes)
+dêːrvo		Etymon
+STAGE 1: WEST SLAVIC
+dêːrvo > drêːvo	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+drêːvo > drʲêːvo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+drʲêːvo > dʲrʲêːvo	Regressive palatalization assimilation
+dʲrʲêːvo > dʲrʲeːvo	Loss of pitch accent
+STAGE 2: POLISH
+dʲrʲeːvo > dʲrʲevo	Loss of vowel length
+dʲrʲevo > dʲʐevo	Palatalization strengthening: /rʲ/ -> /ʐ/
+dʲʐevo > dʐevo	Regressive palatalization assimilation
+dʐevo > dʐɛvo	/e/ -> /ɛ/
+dʐɛvo > dʐɛvɔ	/o/ -> /ɔ/
+dʐɛvɔ		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>POLISH: /ʥɛɕɛɲʨ/ <dziesięć> (8 changes)
@@ -327,14 +331,16 @@ jɛ̃zɨk > jɛw̃zɨk	Nasal diphthongization: Ṽ -> Vw̃
 jɛw̃zɨk		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>POLISH: /ɡvjazda/ <gwiazda> (4 changes)
+	>POLISH: /ɡvjazda/ <gwiazda> (6 changes)
 ɡvɛːzdǎ		Etymon
 STAGE 1: WEST SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ɡvʲɛːzdǎ > ɡvʲɛːzda	Loss of pitch accent
+ɡvʲɛːzdǎ > ɡʲvʲɛːzdǎ	Regressive palatalization assimilation
+ɡʲvʲɛːzdǎ > ɡʲvʲɛːzda	Loss of pitch accent
 STAGE 2: POLISH
-ɡvʲɛːzda > ɡvʲazda	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-ɡvʲazda > ɡvjazda	Labial Cʲ -> Cj
+ɡʲvʲɛːzda > ɡʲvʲazda	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ɡʲvʲazda > ɡʲvjazda	Labial Cʲ -> Cj
+ɡʲvjazda > ɡvjazda	Regressive palatalization assimilation
 ɡvjazda		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
@@ -359,16 +365,18 @@ kora > kɔra	/o/ -> /ɔ/
 kɔra		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>POLISH: /kfjat/ <kwiat> (6 changes)
+	>POLISH: /kfjat/ <kwiat> (8 changes)
 kvɛ̂ːtŭ		Etymon
 STAGE 1: WEST SLAVIC
 kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-kvʲɛ̂ːtŭ > kvʲɛːtŭ	Loss of pitch accent
-kvʲɛːtŭ > kvʲɛːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Regressive palatalization assimilation
+kʲvʲɛ̂ːtŭ > kʲvʲɛːtŭ	Loss of pitch accent
+kʲvʲɛːtŭ > kʲvʲɛːt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-kvʲɛːt > kvʲat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-kvʲat > kfʲat	Voicing assimilation
-kfʲat > kfjat	Labial Cʲ -> Cj
+kʲvʲɛːt > kʲvʲat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+kʲvʲat > kʲfʲat	Voicing assimilation
+kʲfʲat > kʲfjat	Labial Cʲ -> Cj
+kʲfjat > kfjat	Regressive palatalization assimilation
 kfjat		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
@@ -386,10 +394,10 @@ nɔʦ		Final form
 	>POLISH: /ɔɡʲɛɲ/ <ogień> (7 changes)
 ǒɡnʲĭ		Etymon
 STAGE 1: WEST SLAVIC
-ǒɡnʲĭ > oɡnʲĭ	Loss of pitch accent
-oɡnʲĭ > oɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ǒɡnʲĭ > ǒɡʲnʲĭ	Regressive palatalization assimilation
+ǒɡʲnʲĭ > oɡʲnʲĭ	Loss of pitch accent
+oɡʲnʲĭ > oɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-oɡnʲ > oɡʲnʲ	Palatal assimilation: CCʲ -> CʲCʲ
 oɡʲnʲ > oɡʲɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
 oɡʲɲ > oɡʲeɲ	Fleeting vowel epenthesis: CN# -> CeN#
 oɡʲeɲ > oɡʲɛɲ	/e/ -> /ɛ/
@@ -436,9 +444,9 @@ rɔst		Final form
 osmĭ		Etymon
 STAGE 1: WEST SLAVIC
 osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
+osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-osmʲ > osʲmʲ	Palatal assimilation: CCʲ -> CʲCʲ
 osʲmʲ > oɕmʲ	Palatalization strengthening: /sʲ/ -> /ɕ/
 oɕmʲ > oɕm	Loss of palatalization elsewhere
 oɕm > oɕem	Fleeting vowel epenthesis: CN# -> CeN#
@@ -543,11 +551,12 @@ zʲelonɨ > ʑelonɨ	Palatalization strengthening: /zʲ/ -> /ʑ/
 ʑɛlɔnɨ		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
-	>POLISH: /ʑɛmja/ <ziemia> (5 changes)
+	>POLISH: /ʑɛmja/ <ziemia> (6 changes)
 zemlʲǎ		Etymon
 STAGE 1: WEST SLAVIC
-zemlʲǎ > zʲemlʲǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-zʲemlʲǎ > zʲemjǎ	/mlʲ/ -> /mj/
+zemlʲǎ > zemʲlʲǎ	Regressive palatalization assimilation
+zemʲlʲǎ > zʲemʲlʲǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+zʲemʲlʲǎ > zʲemjǎ	/mlʲ/ -> /mj/
 zʲemjǎ > zʲemja	Loss of pitch accent
 STAGE 2: POLISH
 zʲemja > ʑemja	Palatalization strengthening: /zʲ/ -> /ʑ/

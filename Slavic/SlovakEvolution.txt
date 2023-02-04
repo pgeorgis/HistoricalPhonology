@@ -1,4 +1,4 @@
-SLOVAK: 48.9% [22/45] (average 5.5 changes)
+SLOVAK: 47.8% [22/46] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -139,6 +139,19 @@ lʲɛto > lɛto	Loss of palatalization elsewhere
 lɛto > ɫɛto	/l/ darkening
 ɫɛto > ɫɛtɔ	/o/ -> /ɔ/
 ɫɛtɔ		Final form
+
+"MILK_1": /melkǒ/ <melkò>
+	>SLOVAK: */mɛɫkɔ/ - /mlɪ̯ɛkɔ/ <mlieko>
+melkǒ		Etymon
+STAGE 1: WEST SLAVIC
+melkǒ > mʲelkǒ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+mʲelkǒ > mʲelko	Loss of pitch accent
+STAGE 2: SLOVAK
+mʲelko > melko	Loss of palatalization elsewhere
+melko > meɫko	/l/ darkening
+meɫko > mɛɫko	/e/ -> /ɛ/
+mɛɫko > mɛɫkɔ	/o/ -> /ɔ/
+mɛɫkɔ		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>SLOVAK: */ɫiːst/ - /ɫist/ <ɫist>

@@ -664,6 +664,14 @@ def WestSlavic(word):
         label='Regressive palatalization assimilation'
     )
 
+    # Set fleeting vowel epenthesis rule
+    word.set_rule(
+        patterns=[r'([^aeɛiɨous])(ː?)([mnɲ]ʲ?)(?=$)'],
+        repls=[r'\1\2e\3'],
+        immediate=False,
+        label='Fleeting vowel epenthesis: CN# -> CeN#'
+    )
+
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
     word.multisub(
@@ -707,7 +715,7 @@ def CzechSlovak(word):
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
 
     #/ɡ/ -> /ɦ/
-    word.sub('ɡ', 'ɦ', description='/ɡ/ -> /ɦ/')
+    word.sub('ɡʲ?', 'ɦ', description='/ɡ/ -> /ɦ/')
 
     #Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
@@ -723,9 +731,9 @@ def CzechSlovak(word):
 def Czech(word):
     word.set_stage('Czech')
 
-    #Fleeting vowel epenthesis to break up consonant clusters
-    word.sub(r'(?<![aeɛiɨous]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
-    word.sub(r'(?<![aeɛiɨous])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # #Fleeting vowel epenthesis to break up consonant clusters
+    # word.sub(r'(?<![aeɛiɨous]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # word.sub(r'(?<![aeɛiɨous])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
 
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -761,9 +769,9 @@ def Czech(word):
 def Slovak(word):
     word.set_stage('Slovak')
 
-    #Fleeting vowel epenthesis to break up consonant clusters
-    word.sub(r'(?<![aeɛiɨou]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
-    word.sub(r'(?<![aeɛiɨou])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # #Fleeting vowel epenthesis to break up consonant clusters
+    # word.sub(r'(?<![aeɛiɨou]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # word.sub(r'(?<![aeɛiɨou])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
 
     #Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
@@ -835,8 +843,8 @@ def Polish(word):
     #Loss of palatalization elsewhere, except after velar stops
     word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
 
-    #Fleeting vowel epenthesis to break up consonant clusters
-    word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # #Fleeting vowel epenthesis to break up consonant clusters
+    # word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
 
     #Consonant cluster simplification
     word.sub('[td]ʦ', 'ʦ', description='Consonant cluster simplification: /tʦ, dʦ/ -> /ʦ/')

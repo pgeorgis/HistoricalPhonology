@@ -635,10 +635,10 @@ def WestSlavic(word):
         label='Regressive palatalization assimilation'
     )
 
-    # Set fleeting vowel epenthesis rule
-    word.set_rule(
-        patterns=[r'([^aeɛiɨous])(ʲː?)([mnɲ]ʲ?)(?=$)'],
-        repls=[r'\1\2e\3'],
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.add_illegal_sequence(
+        pattern=r'([^aeɛiɨousʲ])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
+        repl=r'\1\2e\3',
         immediate=False,
         label='Fleeting vowel epenthesis: CN# -> CeN#'
     )
@@ -767,7 +767,7 @@ def Slovak(word):
 
 def Polish(word):
     word.set_stage('Polish')
-
+    
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')

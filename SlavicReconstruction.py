@@ -113,29 +113,7 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
     if verbose and form != original:
         print(f'Applying rule: /{original}/ -> /{form}/')
 
-    return form
-
-
-def NeostokavianShift(form):
-    """Shift the pitch accent to the preceding syllabic unit"""
-    form = list(form)
-    pitch_accents = ['́', '̀', '̂', '̌']
-    pitch_accent_i = 0
-    for p in pitch_accents:
-        if p in form:
-            pitch_accent = p
-            pitch_accent_i += form.index(pitch_accent)
-            break
-    if pitch_accent_i > 1:
-        shifted = False
-        for i in range(max(pitch_accent_i-2, 0),-1,-1): #start from after the vowel preceding the pitch accent diacritic
-            if form[i] in ['a', 'e', 'ɛ', 'i', 'ɨ', 'o', 'u', '̩']: #vowels + syllabic diacritic
-                form[i] += pitch_accent
-                shifted = True
-                break
-        if shifted:
-            del form[pitch_accent_i]
-    return ''.join(form)
+    return form 
 
 def SlovakRhythmicRule(form):
     #Rhythmic rule: shorten syllable when the preceding syllable is also long
@@ -600,10 +578,6 @@ def SerboCroatian(word):
     word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ -> /eː/')
     word.sub(r'õ([̀́̂̌])?ː?', r'u\1ː', description='Denasalization: /õ/ -> /uː/')
 
-    #Rising tones in initial syllables of polysyllabic words shift to falling tones 
-    if len(re.findall('[aeɛiou̩]', word.form)) > 1:
-        word.sub(r'(^[^aeɛiou̩]*[aeɛiou̩])̌(?=.*[aeɛiou̩])', r'\1̂', description='Rising tones in initial syllables of polysyllabic words shift to falling tones')
-
     #Fleeting vowel epenthesis to break up word-final consonant clusters
     word.set_rule(
         patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
@@ -611,14 +585,11 @@ def SerboCroatian(word):
         label='Fleeting vowel epenthesis to break up consonant clusters'
     )
 
-    #word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    #word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-
-    #Shift pitch accent to preceding syllable
-    word.transform(NeostokavianShift, description='Neo-Štokavian accent shift')
-
-    #Rising tones shift to falling tones in monosyllabic words
-    word.sub('̌(?!.*[aeɛiou̩])', '̂', description='Rising tones shift to falling tones in monosyllabic words')
+    # Neo-Štokavian accent retraction/shift    
+    # Step 1: Loss of pitch distinction, all rising accents become falling
+    word.sub('̌', '̂', description='Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling')
+    # Step 2: All non-initial accents are shifted backwards one syllable; when this results in initial stress, the pitch becomes rising
+    word.sub(r'([aeɛiou̩])(.+)̂', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
 
     #/ɛ/ -> /je/
     word.sub('(?<!ʲ)ɛ', 'je', description='/ɛ/ -> /je/')

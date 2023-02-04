@@ -660,7 +660,7 @@ def WestSlavic(word):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲrʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
         label='Regressive palatalization assimilation'
     )
 

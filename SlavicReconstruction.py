@@ -637,7 +637,7 @@ def WestSlavic(word):
 
     # Set fleeting vowel epenthesis rule
     word.set_rule(
-        patterns=[r'([^aeɛiɨous])(ː?)([mnɲ]ʲ?)(?=$)'],
+        patterns=[r'([^aeɛiɨous])(ʲː?)([mnɲ]ʲ?)(?=$)'],
         repls=[r'\1\2e\3'],
         immediate=False,
         label='Fleeting vowel epenthesis: CN# -> CeN#'

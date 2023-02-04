@@ -1,4 +1,4 @@
-POLISH: 64.4% [29/45] (average 6.1 changes)
+POLISH: 62.2% [28/45] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -104,6 +104,19 @@ lokɛtʲ > ɫokɛtʲ	/l/ -> /ɫ/
 wokɛtʲ > wokɛʨ	Palatalization strengthening: /tʲ/ -> /ʨ/
 wokɛʨ > wɔkɛʨ	/o/ -> /ɔ/
 wɔkɛʨ		Final form
+
+"EIGHT_1": /osmĭ/ <osmь>
+	>POLISH: */ɔɕm/ - /ɔɕɛm/ <osiem>
+osmĭ		Etymon
+STAGE 1: WEST SLAVIC
+osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
+osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+osʲmʲ > oɕmʲ	Palatalization strengthening: /sʲ/ -> /ɕ/
+oɕmʲ > oɕm	Loss of palatalization elsewhere
+oɕm > ɔɕm	/o/ -> /ɔ/
+ɔɕm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>POLISH: */pjɛpjɔw/ - /pɔpjuw/ <popiół>
@@ -434,21 +447,6 @@ rostŭ > rost	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: POLISH
 rost > rɔst	/o/ -> /ɔ/
 rɔst		Final form
-
-"EIGHT_1": /osmĭ/ <osmь>
-	>POLISH: /ɔɕɛm/ <osiem> (8 changes)
-osmĭ		Etymon
-STAGE 1: WEST SLAVIC
-osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
-osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-osʲmʲ > osʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
-STAGE 2: POLISH
-osʲemʲ > oɕemʲ	Palatalization strengthening: /sʲ/ -> /ɕ/
-oɕemʲ > oɕem	Loss of palatalization elsewhere
-oɕem > oɕɛm	/e/ -> /ɛ/
-oɕɛm > ɔɕɛm	/o/ -> /ɔ/
-ɔɕɛm		Final form
 
 "FIVE_1": /pẽtĭ/ <pętь>
 	>POLISH: /pjɛɲʨ/ <pięć> (6 changes)

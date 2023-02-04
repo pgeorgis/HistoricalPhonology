@@ -1,4 +1,4 @@
-POLISH: 62.2% [28/45] (average 6.2 changes)
+POLISH: 64.4% [29/45] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -15,16 +15,6 @@ STAGE 2: POLISH
 ʧʲowovjɛk > ʧowovjɛk	Loss of palatalization elsewhere
 ʧowovjɛk > ʧɔwɔvjɛk	/o/ -> /ɔ/
 ʧɔwɔvjɛk		Final form
-
-"HOUR_1": /ɡodina/ <godina>
-	>POLISH: */ɡɔʥina/ - /ɡɔʥˈina/ <godzina>
-ɡodina		Etymon
-STAGE 1: WEST SLAVIC
-ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: POLISH
-ɡodʲina > ɡoʥina	Palatalization strengthening: /dʲ/ -> /ʥ/
-ɡoʥina > ɡɔʥina	/o/ -> /ɔ/
-ɡɔʥina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
 	>POLISH: */ɡɔwva/ - /ɡwɔva/ <głowa>
@@ -327,6 +317,16 @@ STAGE 3: POLISH
 jẽzɨk > jɛ̃zɨk	/e/ -> /ɛ/
 jɛ̃zɨk > jɛw̃zɨk	Nasal diphthongization: Ṽ -> Vw̃
 jɛw̃zɨk		Final form
+
+"HOUR_1": /ɡodina/ <godina>
+	>POLISH: /ɡɔʥina/ <godzina> (3 changes)
+ɡodina		Etymon
+STAGE 1: WEST SLAVIC
+ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 2: POLISH
+ɡodʲina > ɡoʥina	Palatalization strengthening: /dʲ/ -> /ʥ/
+ɡoʥina > ɡɔʥina	/o/ -> /ɔ/
+ɡɔʥina		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>POLISH: /ɡvjazda/ <gwiazda> (6 changes)

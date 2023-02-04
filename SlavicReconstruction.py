@@ -400,12 +400,14 @@ def Slovenian(word):
         patterns=[
             '(?<!ː)̂(?!ː)', #short falling (short)
             '̂ː', #long falling (circumflex)
-            '̌', #short rising (grave)
+            '̌(?!ː)', #short rising (grave)
+            '̌ː', #long rising (neoacute)
         ],
         repls=[
             '́ː', #short falling (short) becomes long high (circumflex)
             '́ː', #long falling (circumflex) becomes long high (circumflex)
             '́', #short rising (grave) becomes short high (double grave)
+            '̀ː', #long rising (neoacute) becomes long low (acute)
         ],
         description='Pitch accent shifts',
         n_syl=1,

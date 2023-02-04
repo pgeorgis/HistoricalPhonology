@@ -1,4 +1,4 @@
-SLOVAK: 46.5% [20/43] (average 5.5 changes)
+SLOVAK: 44.4% [20/45] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -176,6 +176,26 @@ STAGE 3: SLOVAK
 olkɛc > oɫkɛc	/l/ darkening
 oɫkɛc > ɔɫkɛc	/o/ -> /ɔ/
 ɔɫkɛc		Final form
+
+"PLOUGH_1": /ôrdlo/ <őrdlo>
+	>SLOVAK: */ɔrdɫɔ/ - /radlɔ/ <radlo>
+ôrdlo		Etymon
+STAGE 1: WEST SLAVIC
+ôrdlo > ordlo	Loss of pitch accent
+STAGE 2: SLOVAK
+ordlo > ordɫo	/l/ darkening
+ordɫo > ɔrdɫɔ	/o/ -> /ɔ/
+ɔrdɫɔ		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>SLOVAK: */ɔrst/ - /rast/ <rast>
+ôrstŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôrstŭ > orstŭ	Loss of pitch accent
+orstŭ > orst	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 2: SLOVAK
+orst > ɔrst	/o/ -> /ɔ/
+ɔrst		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>SLOVAK: */pɛpɛɫ/ - /pɔpɔɫ/ <pɔpɔɫ>

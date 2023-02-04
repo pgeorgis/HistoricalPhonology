@@ -101,8 +101,8 @@ def SlovakRhythmicRule(form):
                     form = form[:start] + shorten_dict[group] + form[end:]
     return form
 
-def CommonSlavic(word):
-    word = Word(word)
+def CommonSlavic(word, pos=''):
+    word = Word(word, pos=pos)
     word.set_stage('Common Slavic')
 
     #Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
@@ -662,44 +662,44 @@ def Polish(word):
     return word
 
 #Full paths from Latin to daughter languages
-def ProtoSlavic2Czech(word):
-    return Czech(CzechSlovak(WestSlavic(CommonSlavic(word))))
+def ProtoSlavic2Czech(word, **kwargs):
+    return Czech(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Slovak(word):
-    return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word))))
+def ProtoSlavic2Slovak(word, **kwargs):
+    return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Polish(word):
-    return Polish(WestSlavic(CommonSlavic(word)))
+def ProtoSlavic2Polish(word, **kwargs):
+    return Polish(WestSlavic(CommonSlavic(word, **kwargs)))
 
-def ProtoSlavic2Ukrainian(word):
-    return Ukrainian(Ruthenian(EastSlavic(CommonSlavic(word))))
+def ProtoSlavic2Ukrainian(word, **kwargs):
+    return Ukrainian(Ruthenian(EastSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Belarusian(word):
-    return Belarusian(Ruthenian(EastSlavic(CommonSlavic(word))))
+def ProtoSlavic2Belarusian(word, **kwargs):
+    return Belarusian(Ruthenian(EastSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Russian(word):
-    return Russian(EastSlavic(CommonSlavic(word)))
+def ProtoSlavic2Russian(word, **kwargs):
+    return Russian(EastSlavic(CommonSlavic(word, **kwargs)))
 
-def ProtoSlavic2Bulgarian(word):
-    return Bulgarian(SoutheastSlavic(SouthSlavic(CommonSlavic(word))))
+def ProtoSlavic2Bulgarian(word, **kwargs):
+    return Bulgarian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Macedonian(word):
-    return Macedonian(SoutheastSlavic(SouthSlavic(CommonSlavic(word))))
+def ProtoSlavic2Macedonian(word, **kwargs):
+    return Macedonian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Serbian(word):
-    return Serbian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word)))))
+def ProtoSlavic2Serbian(word, **kwargs):
+    return Serbian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
 
-def ProtoSlavic2Croatian(word):
-    return Croatian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word)))))
+def ProtoSlavic2Croatian(word, **kwargs):
+    return Croatian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
 
-def ProtoSlavic2Chakavian(word):
-    return Chakavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
+def ProtoSlavic2Chakavian(word, **kwargs):
+    return Chakavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Kajkavian(word):
-    return Kajkavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
+def ProtoSlavic2Kajkavian(word, **kwargs):
+    return Kajkavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
-def ProtoSlavic2Slovenian(word):
-    return Slovenian(SouthwestSlavic(SouthSlavic(CommonSlavic(word))))
+def ProtoSlavic2Slovenian(word, **kwargs):
+    return Slovenian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
 
 if __name__ == "__main__":

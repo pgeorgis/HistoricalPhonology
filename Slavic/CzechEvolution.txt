@@ -1,4 +1,4 @@
-CZECH: 41.9% [18/43] (average 4.8 changes)
+CZECH: 40.0% [18/45] (average 4.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -166,6 +166,21 @@ olkɛtʲ > olkɛc	Palatalization strengthening: /tʲ/ -> /c/
 STAGE 3: CZECH
 olkɛc > olkɛt	Depalatalization of word-final obstruents: /c/ -> /t/
 olkɛt		Final form
+
+"PLOUGH_1": /ôrdlo/ <őrdlo>
+	>CZECH: */ordlo/ - /raːdlo/ <rádlo>
+ôrdlo		Etymon
+STAGE 1: WEST SLAVIC
+ôrdlo > ordlo	Loss of pitch accent
+ordlo		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>CZECH: */orst/ - /ruːst/ <růst>
+ôrstŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôrstŭ > orstŭ	Loss of pitch accent
+orstŭ > orst	Strong yers -> /ɛ/, weak yers -> ∅
+orst		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>CZECH: */osɛm/ - /osm̩/ <osm̩>

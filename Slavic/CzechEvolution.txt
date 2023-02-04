@@ -1,4 +1,4 @@
-CZECH: 40.0% [18/45] (average 4.8 changes)
+CZECH: 42.2% [19/45] (average 4.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -155,32 +155,27 @@ obolkŭ > obolk	Strong yers -> /ɛ/, weak yers -> ∅
 obolk		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>CZECH: */olkɛt/ - /lˈokɛt/ <loket>
+	>CZECH: */lakɛt/ - /lokɛt/ <loket>
 ôlkŭtĭ		Etymon
 STAGE 1: WEST SLAVIC
-ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ôlkŭtʲĭ > olkŭtʲĭ	Loss of pitch accent
-olkŭtʲĭ > olkɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
+ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+lâkŭtĭ > lâkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lâkŭtʲĭ > lakŭtʲĭ	Loss of pitch accent
+lakŭtʲĭ > lakɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
 STAGE 2: CZECH-SLOVAK
-olkɛtʲ > olkɛc	Palatalization strengthening: /tʲ/ -> /c/
+lakɛtʲ > lakɛc	Palatalization strengthening: /tʲ/ -> /c/
 STAGE 3: CZECH
-olkɛc > olkɛt	Depalatalization of word-final obstruents: /c/ -> /t/
-olkɛt		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>CZECH: */ordlo/ - /raːdlo/ <rádlo>
-ôrdlo		Etymon
-STAGE 1: WEST SLAVIC
-ôrdlo > ordlo	Loss of pitch accent
-ordlo		Final form
+lakɛc > lakɛt	Depalatalization of word-final obstruents: /c/ -> /t/
+lakɛt		Final form
 
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>CZECH: */orst/ - /ruːst/ <růst>
+	>CZECH: */rast/ - /ruːst/ <růst>
 ôrstŭ		Etymon
 STAGE 1: WEST SLAVIC
-ôrstŭ > orstŭ	Loss of pitch accent
-orstŭ > orst	Strong yers -> /ɛ/, weak yers -> ∅
-orst		Final form
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > rastŭ	Loss of pitch accent
+rastŭ > rast	Strong yers -> /ɛ/, weak yers -> ∅
+rast		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>CZECH: */osɛm/ - /osm̩/ <osm̩>
@@ -404,6 +399,15 @@ ôko		Etymon
 STAGE 1: WEST SLAVIC
 ôko > oko	Loss of pitch accent
 oko		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>CZECH: /raːdlo/ <rádlo> (2 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: WEST SLAVIC
+rǎːdlo > raːdlo	Loss of pitch accent
+raːdlo		Final form
 
 "FIVE_1": /pẽtĭ/ <pętь>
 	>CZECH: /pjɛt/ <pjɛt> (7 changes)

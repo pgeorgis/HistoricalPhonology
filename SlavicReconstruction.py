@@ -115,7 +115,21 @@ def CommonSlavic(word, pos=''):
 
     #Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
+
+    #Liquid metathesis: /oRC/ -> /RaC/
+    #Acute syllable (+ grave, to include former acute syllables; rising, either long or short)
+    word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/')
+    #word.sub(r'^(o)(̌ː?|̂)([rl])([^aeɛioɔuỹ])', r'\3a\2\4', description='Liquid metathesis: /oRC/ -> /RaC/')
     
+    return word
+
+def NorthSlavic(word):
+    #East Slavic + Lechitic
+    word.set_stage('North Slavic')
+
+    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
+    word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1\3', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/')
+
     return word
 
 def EastSlavic(word):
@@ -151,7 +165,7 @@ def EastSlavic(word):
     word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
 
     #/tl, dl/ -> /l/
-    word.sub('[td]l(?!ʲ)', 'l', description='/tl, dl/ -> /l/')
+    word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ -> /l/')
 
     return word
 
@@ -208,6 +222,9 @@ def Ukrainian(word):
 
 def SouthSlavic(word):
     word.set_stage('South Slavic')
+
+    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
+    word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
 
     #Palatalization of certain consonants before <ě> /ɛː/
     word.sub('(?<![ʲjʦ])(?=ɛ)', 'ʲ', description='Palatalization of certain consonants before <ě> /ɛː/')
@@ -483,6 +500,9 @@ def Serbian(word):
 def WestSlavic(word):
     word.set_stage('West Slavic')
 
+    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
+    word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
 
@@ -669,16 +689,16 @@ def ProtoSlavic2Slovak(word, **kwargs):
     return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
 
 def ProtoSlavic2Polish(word, **kwargs):
-    return Polish(WestSlavic(CommonSlavic(word, **kwargs)))
+    return Polish(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs))))
 
 def ProtoSlavic2Ukrainian(word, **kwargs):
-    return Ukrainian(Ruthenian(EastSlavic(CommonSlavic(word, **kwargs))))
+    return Ukrainian(Ruthenian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
 
 def ProtoSlavic2Belarusian(word, **kwargs):
-    return Belarusian(Ruthenian(EastSlavic(CommonSlavic(word, **kwargs))))
+    return Belarusian(Ruthenian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
 
 def ProtoSlavic2Russian(word, **kwargs):
-    return Russian(EastSlavic(CommonSlavic(word, **kwargs)))
+    return Russian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs))))
 
 def ProtoSlavic2Bulgarian(word, **kwargs):
     return Bulgarian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))

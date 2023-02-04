@@ -120,14 +120,15 @@ korǎ > korˈa	Pitch accent becomes stress accent
 korˈa		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
-	>UKRAINIAN: */krʲidɫˈo/ - /krɪɫˈɔ/ <крило>
+	>UKRAINIAN: */krʲiɫˈo/ - /krɪɫˈɔ/ <крило>
 kriːdlǒ		Etymon
 STAGE 1: EAST SLAVIC
 kriːdlǒ > kriːdlˈo	Pitch accent becomes stress accent
 kriːdlˈo > kridlˈo	Loss of vowel length
 kridlˈo > krʲidlˈo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
-krʲidɫˈo		Final form
+krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
+krʲiɫˈo		Final form
 
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>UKRAINIAN: */krˈɨ/ - /krˈɔu̯/ <кров>
@@ -205,33 +206,38 @@ ôko > ˈoko	Pitch accent becomes stress accent
 ˈoko		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>UKRAINIAN: */ˈoɫokɨtʲ/ - /lʲˈikɔtʲ/ <лікоть>
+	>UKRAINIAN: */ɫˈokɨtʲ/ - /lʲˈikɔtʲ/ <лікоть>
 ôlkŭtĭ		Etymon
-STAGE 1: EAST SLAVIC
-ôlkŭtĭ > ˈolkŭtĭ	Pitch accent becomes stress accent
-ˈolkŭtĭ > ˈolokŭtĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈolokŭtĭ > ˈolokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ˈolokŭtʲĭ > ˈolokɨtʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-ˈolokɨtʲ > ˈoɫokɨtʲ	Non-palatalized /l/ -> /ɫ/
-ˈoɫokɨtʲ		Final form
+STAGE 1: NORTH SLAVIC
+ôlkŭtĭ > lôkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: EAST SLAVIC
+lôkŭtĭ > lˈokŭtĭ	Pitch accent becomes stress accent
+lˈokŭtĭ > lˈokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lˈokŭtʲĭ > lˈokɨtʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+lˈokɨtʲ > ɫˈokɨtʲ	Non-palatalized /l/ -> /ɫ/
+ɫˈokɨtʲ		Final form
 
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>UKRAINIAN: */ˈorodɫo/ - /rˈaɫɔ/ <рало>
-ôrdlo		Etymon
-STAGE 1: EAST SLAVIC
-ôrdlo > ˈordlo	Pitch accent becomes stress accent
-ˈordlo > ˈorodlo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈorodlo > ˈorodɫo	Non-palatalized /l/ -> /ɫ/
-ˈorodɫo		Final form
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>UKRAINIAN: */rˈaɫo/ - /rˈaɫɔ/ <рало>
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: EAST SLAVIC
+rǎːdlo > rˈaːdlo	Pitch accent becomes stress accent
+rˈaːdlo > rˈadlo	Loss of vowel length
+rˈadlo > rˈadɫo	Non-palatalized /l/ -> /ɫ/
+rˈadɫo > rˈaɫo	/tl, dl/ -> /l/
+rˈaɫo		Final form
 
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>UKRAINIAN: */ˈorost/ - /rʲˈist/ <ріст>
+	>UKRAINIAN: */rˈost/ - /rʲˈist/ <ріст>
 ôrstŭ		Etymon
-STAGE 1: EAST SLAVIC
-ôrstŭ > ˈorstŭ	Pitch accent becomes stress accent
-ˈorstŭ > ˈorostŭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈorostŭ > ˈorost	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-ˈorost		Final form
+STAGE 1: NORTH SLAVIC
+ôrstŭ > rôstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: EAST SLAVIC
+rôstŭ > rˈostŭ	Pitch accent becomes stress accent
+rˈostŭ > rˈost	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+rˈost		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>UKRAINIAN: */osmʲ/ - /ʋʲˈisʲim/ <вісім>

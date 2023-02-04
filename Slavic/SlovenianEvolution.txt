@@ -1,4 +1,4 @@
-SLOVENIAN: 47.7% [21/44] (average 3.6 changes)
+SLOVENIAN: 52.3% [23/44] (average 3.6 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>SLOVENIAN: */béːu̯/ - /bèːu̯/ <bẹ́ł>
@@ -125,24 +125,6 @@ ǒɡnʲ > ǒɡənʲ	Fleeting vowel epenthesis to break up consonant clusters
 ǒɡənʲ > òːɡənʲ	Pitch accent shifts
 òːɡənʲ > òːɡən	/nʲ/ merged with /n/
 òːɡən		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>SLOVENIAN: */orlóː/ - /ràːlɔ/ <rálo>
-ôrdlo		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrdlo > ôrlo	/tl, dl/ -> /l/
-STAGE 2: SLOVENIAN
-ôrlo > orlóː	Pitch accent shifts
-orlóː		Final form
-
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>SLOVENIAN: */óːrst/ - /ráːst/ <rȃst>
-ôrstŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrstŭ > ôrst	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVENIAN
-ôrst > óːrst	Pitch accent shifts
-óːrst		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>SLOVENIAN: */osəm/ - /òːsəm/ <ọ́səm>
@@ -340,6 +322,28 @@ ôko		Etymon
 STAGE 1: SLOVENIAN
 ôko > okóː	Pitch accent shifts
 okóː		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>SLOVENIAN: /ràːlɔ/ <rálo> (4 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: SOUTH SLAVIC
+rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+STAGE 3: SLOVENIAN
+rǎːlo > ràːlo	Pitch accent shifts
+ràːlo > ràːlɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+ràːlɔ		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>SLOVENIAN: /ráːst/ <rȃst> (3 changes)
+ôrstŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > râst	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+râst > ráːst	Pitch accent shifts
+ráːst		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>SLOVENIAN: /pepéːu̯/ <pepẹ̑ł> (3 changes)

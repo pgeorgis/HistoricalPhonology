@@ -1,4 +1,4 @@
-MACEDONIAN: 5.7% [2/35] (average 5.0 changes)
+MACEDONIAN: 11.4% [4/35] (average 4.8 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bel/ <бел>
@@ -156,32 +156,15 @@ ôko > ˈoko	Pitch accent becomes stress accent
 ˈoko		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>MACEDONIAN: */ˈolkət/ - /ɫakt/ <лакт>
+	>MACEDONIAN: */lˈakət/ - /ɫakt/ <лакт>
 ôlkŭtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
-ôlkŭtĭ > ôlkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
-ôlkətĭ > ôlkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
+ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+lâkŭtĭ > lâkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
+lâkətĭ > lâkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-ôlkət > ˈolkət	Pitch accent becomes stress accent
-ˈolkət		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>MACEDONIAN: */ˈorlo/ - /rˈalo/ <рало>
-ôrdlo		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrdlo > ôrlo	/tl, dl/ -> /l/
-STAGE 2: SOUTHEAST SLAVIC
-ôrlo > ˈorlo	Pitch accent becomes stress accent
-ˈorlo		Final form
-
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>MACEDONIAN: */ˈorst/ - /rˈast/ <раст>
-ôrstŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrstŭ > ôrst	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-ôrst > ˈorst	Pitch accent becomes stress accent
-ˈorst		Final form
+lâkət > lˈakət	Pitch accent becomes stress accent
+lˈakət		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>MACEDONIAN: */pˈepel/ - /pepel/ <pepel>
@@ -310,6 +293,28 @@ STAGE 2: SOUTHEAST SLAVIC
 dêvẽt > dˈevẽt	Pitch accent becomes stress accent
 dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 dˈevet		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>MACEDONIAN: /rˈalo/ <рало> (4 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: SOUTH SLAVIC
+rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+STAGE 3: SOUTHEAST SLAVIC
+rǎːlo > rˈaːlo	Pitch accent becomes stress accent
+rˈaːlo > rˈalo	Loss of vowel length
+rˈalo		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>MACEDONIAN: /rˈast/ <раст> (3 changes)
+ôrstŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > râst	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+râst > rˈast	Pitch accent becomes stress accent
+rˈast		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>MACEDONIAN: /zˈap/ <заб> (5 changes)

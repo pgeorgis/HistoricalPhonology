@@ -1,4 +1,4 @@
-BULGARIAN: 31.1% [14/45] (average 4.2 changes)
+BULGARIAN: 33.3% [15/45] (average 4.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -187,36 +187,27 @@ ôko > ˈoko	Pitch accent becomes stress accent
 ˈoko		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>BULGARIAN: */ˈoɫkət/ - /ɫˈakɐt/ <лакът>
+	>BULGARIAN: */ɫˈakət/ - /ɫˈakɐt/ <лакът>
 ôlkŭtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
-ôlkŭtĭ > ôlkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
-ôlkətĭ > ôlkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
+ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+lâkŭtĭ > lâkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
+lâkətĭ > lâkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-ôlkət > ˈolkət	Pitch accent becomes stress accent
+lâkət > lˈakət	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
-ˈolkət > ˈoɫkət	Non-palatalized /l/ -> /ɫ/
-ˈoɫkət		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>BULGARIAN: */ˈorɫo/ - /rˈaɫo/ <рало>
-ôrdlo		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrdlo > ôrlo	/tl, dl/ -> /l/
-STAGE 2: SOUTHEAST SLAVIC
-ôrlo > ˈorlo	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-ˈorlo > ˈorɫo	Non-palatalized /l/ -> /ɫ/
-ˈorɫo		Final form
+lˈakət > ɫˈakət	Non-palatalized /l/ -> /ɫ/
+ɫˈakət		Final form
 
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>BULGARIAN: */ˈorst/ - /rˈɤst/ <ръст>
+	>BULGARIAN: */rˈast/ - /rˈɤst/ <ръст>
 ôrstŭ		Etymon
 STAGE 1: SOUTH SLAVIC
-ôrstŭ > ôrst	Loss of weak yers: /ĭ, ŭ/ -> ∅
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > râst	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-ôrst > ˈorst	Pitch accent becomes stress accent
-ˈorst		Final form
+râst > rˈast	Pitch accent becomes stress accent
+rˈast		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>BULGARIAN: */osm/ - /ˈɔsɛm/ <осем>
@@ -398,6 +389,20 @@ lʲɛ́to > lʲˈɛto	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
 lʲˈɛto > lʲˈato	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 lʲˈato		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>BULGARIAN: /rˈaɫo/ <рало> (5 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: SOUTH SLAVIC
+rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+STAGE 3: SOUTHEAST SLAVIC
+rǎːlo > rˈaːlo	Pitch accent becomes stress accent
+rˈaːlo > rˈalo	Loss of vowel length
+STAGE 4: BULGARIAN
+rˈalo > rˈaɫo	Non-palatalized /l/ -> /ɫ/
+rˈaɫo		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>BULGARIAN: /pˈɛpɛɫ/ <пепел> (4 changes)

@@ -1,4 +1,4 @@
-POLISH: 56.8% [25/44] (average 5.7 changes)
+POLISH: 61.4% [27/44] (average 5.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -98,39 +98,20 @@ obowk > ɔbɔwk	/o/ -> /ɔ/
 ɔbɔwk		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>POLISH: */ɔwkɛʨ/ - /wɔkjɛʨ/ <łokieć>
+	>POLISH: */wɔkɛʨ/ - /wɔkjɛʨ/ <łokieć>
 ôlkŭtĭ		Etymon
-STAGE 1: WEST SLAVIC
-ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ôlkŭtʲĭ > olkŭtʲĭ	Loss of pitch accent
-olkŭtʲĭ > olkɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
-STAGE 2: POLISH
-olkɛtʲ > oɫkɛtʲ	/l/ -> /ɫ/
-oɫkɛtʲ > owkɛtʲ	/ɫ/ -> /w/
-owkɛtʲ > owkɛʨ	Palatalization strengthening: /tʲ/ -> /ʨ/
-owkɛʨ > ɔwkɛʨ	/o/ -> /ɔ/
-ɔwkɛʨ		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>POLISH: */ɔrdwɔ/ - /radwɔ/ <radło>
-ôrdlo		Etymon
-STAGE 1: WEST SLAVIC
-ôrdlo > ordlo	Loss of pitch accent
-STAGE 2: POLISH
-ordlo > ordɫo	/l/ -> /ɫ/
-ordɫo > ordwo	/ɫ/ -> /w/
-ordwo > ɔrdwɔ	/o/ -> /ɔ/
-ɔrdwɔ		Final form
-
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>POLISH: */ɔrst/ - /rɔst/ <rost>
-ôrstŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôrstŭ > orstŭ	Loss of pitch accent
-orstŭ > orst	Strong yers -> /ɛ/, weak yers -> ∅
-STAGE 2: POLISH
-orst > ɔrst	/o/ -> /ɔ/
-ɔrst		Final form
+STAGE 1: NORTH SLAVIC
+ôlkŭtĭ > lôkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: WEST SLAVIC
+lôkŭtĭ > lôkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lôkŭtʲĭ > lokŭtʲĭ	Loss of pitch accent
+lokŭtʲĭ > lokɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 3: POLISH
+lokɛtʲ > ɫokɛtʲ	/l/ -> /ɫ/
+ɫokɛtʲ > wokɛtʲ	/ɫ/ -> /w/
+wokɛtʲ > wokɛʨ	Palatalization strengthening: /tʲ/ -> /ʨ/
+wokɛʨ > wɔkɛʨ	/o/ -> /ɔ/
+wɔkɛʨ		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>POLISH: */pjɛpjɔw/ - /pɔpjuw/ <popiół>
@@ -399,6 +380,32 @@ ôko > oko	Loss of pitch accent
 STAGE 2: POLISH
 oko > ɔkɔ	/o/ -> /ɔ/
 ɔkɔ		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>POLISH: /radwɔ/ <radło> (6 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: WEST SLAVIC
+rǎːdlo > raːdlo	Loss of pitch accent
+STAGE 3: POLISH
+raːdlo > radlo	Loss of vowel length
+radlo > radɫo	/l/ -> /ɫ/
+radɫo > radwo	/ɫ/ -> /w/
+radwo > radwɔ	/o/ -> /ɔ/
+radwɔ		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>POLISH: /rɔst/ <rost> (4 changes)
+ôrstŭ		Etymon
+STAGE 1: NORTH SLAVIC
+ôrstŭ > rôstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: WEST SLAVIC
+rôstŭ > rostŭ	Loss of pitch accent
+rostŭ > rost	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 3: POLISH
+rost > rɔst	/o/ -> /ɔ/
+rɔst		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>POLISH: /ɔɕɛm/ <osiem> (8 changes)

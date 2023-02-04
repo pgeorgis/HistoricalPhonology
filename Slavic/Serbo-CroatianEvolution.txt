@@ -1,4 +1,4 @@
-ŠTOKAVIAN: 59.6% [28/47] (average 3.9 changes)
+ŠTOKAVIAN: 61.7% [29/47] (average 3.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>ŠTOKAVIAN: */ʧeloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -99,29 +99,24 @@ ôbolk > ôbowk	/l/ -> /w/ in syllable coda
 ôbowk > ôbuːk	/ow/ -> /uː/
 ôbuːk		Final form
 
-"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>ŠTOKAVIAN: */ôlkat/ - /lâkat/ <lȁkat>
-ôlkŭtĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ôlkŭtĭ > ôlkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
-ôlkətĭ > ôlkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: ŠTOKAVIAN
-ôlkət > ôlkat	Strong yer reflex /ə/ -> /a/
-ôlkat		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>ŠTOKAVIAN: */ôrlo/ - /râlo/ <rȁlo>
-ôrdlo		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrdlo > ôrlo	/tl, dl/ -> /l/
-ôrlo		Final form
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>ŠTOKAVIAN: */râːlo/ - /râlo/ <rȁlo>
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: SOUTH SLAVIC
+rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+STAGE 3: ŠTOKAVIAN
+rǎːlo > râːlo	Rising tones in initial syllables of polysyllabic words shift to falling tones
+râːlo		Final form
 
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>ŠTOKAVIAN: */ôrst/ - /râːst/ <rȃst>
+	>ŠTOKAVIAN: */râst/ - /râːst/ <rȃst>
 ôrstŭ		Etymon
 STAGE 1: SOUTH SLAVIC
-ôrstŭ > ôrst	Loss of weak yers: /ĭ, ŭ/ -> ∅
-ôrst		Final form
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > râst	Loss of weak yers: /ĭ, ŭ/ -> ∅
+râst		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>ŠTOKAVIAN: */pêpel/ - /pêpeo/ <pȅpeo>
@@ -291,6 +286,17 @@ ǒɡaɲ		Final form
 	>ŠTOKAVIAN: /ôko/ <ȍko> (0 changes)
 ôko		Etymon
 ôko		Final form
+
+"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
+	>ŠTOKAVIAN: /lâkat/ <lȁkat> (4 changes)
+ôlkŭtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+lâkŭtĭ > lâkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
+lâkətĭ > lâkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+lâkət > lâkat	Strong yer reflex /ə/ -> /a/
+lâkat		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>ŠTOKAVIAN: /ôsam/ <ȍsam> (3 changes)

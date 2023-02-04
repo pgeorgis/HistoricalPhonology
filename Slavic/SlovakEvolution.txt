@@ -1,4 +1,4 @@
-SLOVAK: 44.4% [20/45] (average 5.5 changes)
+SLOVAK: 48.9% [22/45] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -163,39 +163,17 @@ obolk > oboɫk	/l/ darkening
 oboɫk > ɔbɔɫk	/o/ -> /ɔ/
 ɔbɔɫk		Final form
 
-"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>SLOVAK: */ɔɫkɛc/ - /ɫˈakɛc/ <lakeť>
-ôlkŭtĭ		Etymon
-STAGE 1: WEST SLAVIC
-ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ôlkŭtʲĭ > olkŭtʲĭ	Loss of pitch accent
-olkŭtʲĭ > olkɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
-STAGE 2: CZECH-SLOVAK
-olkɛtʲ > olkɛc	Palatalization strengthening: /tʲ/ -> /c/
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>SLOVAK: */raːdɫɔ/ - /radlɔ/ <radlo>
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: WEST SLAVIC
+rǎːdlo > raːdlo	Loss of pitch accent
 STAGE 3: SLOVAK
-olkɛc > oɫkɛc	/l/ darkening
-oɫkɛc > ɔɫkɛc	/o/ -> /ɔ/
-ɔɫkɛc		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>SLOVAK: */ɔrdɫɔ/ - /radlɔ/ <radlo>
-ôrdlo		Etymon
-STAGE 1: WEST SLAVIC
-ôrdlo > ordlo	Loss of pitch accent
-STAGE 2: SLOVAK
-ordlo > ordɫo	/l/ darkening
-ordɫo > ɔrdɫɔ	/o/ -> /ɔ/
-ɔrdɫɔ		Final form
-
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>SLOVAK: */ɔrst/ - /rast/ <rast>
-ôrstŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôrstŭ > orstŭ	Loss of pitch accent
-orstŭ > orst	Strong yers -> /ɛ/, weak yers -> ∅
-STAGE 2: SLOVAK
-orst > ɔrst	/o/ -> /ɔ/
-ɔrst		Final form
+raːdlo > raːdɫo	/l/ darkening
+raːdɫo > raːdɫɔ	/o/ -> /ɔ/
+raːdɫɔ		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>SLOVAK: */pɛpɛɫ/ - /pɔpɔɫ/ <pɔpɔɫ>
@@ -418,6 +396,29 @@ ôko > oko	Loss of pitch accent
 STAGE 2: SLOVAK
 oko > ɔkɔ	/o/ -> /ɔ/
 ɔkɔ		Final form
+
+"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
+	>SLOVAK: /ɫakɛc/ <lakeť> (6 changes)
+ôlkŭtĭ		Etymon
+STAGE 1: WEST SLAVIC
+ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+lâkŭtĭ > lâkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lâkŭtʲĭ > lakŭtʲĭ	Loss of pitch accent
+lakŭtʲĭ > lakɛtʲ	Strong yers -> /ɛ/, weak yers -> ∅
+STAGE 2: CZECH-SLOVAK
+lakɛtʲ > lakɛc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: SLOVAK
+lakɛc > ɫakɛc	/l/ darkening
+ɫakɛc		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>SLOVAK: /rast/ <rast> (3 changes)
+ôrstŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > rastŭ	Loss of pitch accent
+rastŭ > rast	Strong yers -> /ɛ/, weak yers -> ∅
+rast		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>SLOVAK: /ɔsɛm/ <ɔsɛm> (6 changes)

@@ -1,4 +1,4 @@
-RUSSIAN: 38.6% [17/44] (average 4.4 changes)
+RUSSIAN: 43.2% [19/44] (average 4.4 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -66,16 +66,17 @@ kolʲˈɛno > kɐlʲˈɛnə	Unstressed vowel reduction
 kɐlʲˈɛnə		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
-	>RUSSIAN: */krʲɪdɫˈo/ - /krɨɫˈo/ <крыло>
+	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
 kriːdlǒ		Etymon
 STAGE 1: EAST SLAVIC
 kriːdlǒ > kriːdlˈo	Pitch accent becomes stress accent
 kriːdlˈo > kridlˈo	Loss of vowel length
 kridlˈo > krʲidlˈo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
+krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
 STAGE 2: RUSSIAN
-krʲidɫˈo > krʲɪdɫˈo	Unstressed vowel reduction
-krʲɪdɫˈo		Final form
+krʲiɫˈo > krʲɪɫˈo	Unstressed vowel reduction
+krʲɪɫˈo		Final form
 
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>RUSSIAN: */krˈɨ/ - /krˈofʲ/ <кровь>
@@ -137,39 +138,16 @@ ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>RUSSIAN: */ˈoɫəkɨtʲ/ - /ɫˈokətʲ/ <локоть>
+	>RUSSIAN: */ɫˈokɨtʲ/ - /ɫˈokətʲ/ <локоть>
 ôlkŭtĭ		Etymon
-STAGE 1: EAST SLAVIC
-ôlkŭtĭ > ˈolkŭtĭ	Pitch accent becomes stress accent
-ˈolkŭtĭ > ˈolokŭtĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈolokŭtĭ > ˈolokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ˈolokŭtʲĭ > ˈolokɨtʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-ˈolokɨtʲ > ˈoɫokɨtʲ	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
-ˈoɫokɨtʲ > ˈoɫəkɨtʲ	Unstressed vowel reduction
-ˈoɫəkɨtʲ		Final form
-
-"PLOUGH_1": /ôrdlo/ <őrdlo>
-	>RUSSIAN: */ˈorədɫə/ - /rˈaɫə/ <рало>
-ôrdlo		Etymon
-STAGE 1: EAST SLAVIC
-ôrdlo > ˈordlo	Pitch accent becomes stress accent
-ˈordlo > ˈorodlo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈorodlo > ˈorodɫo	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
-ˈorodɫo > ˈorədɫə	Unstressed vowel reduction
-ˈorədɫə		Final form
-
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>RUSSIAN: */ˈorəst/ - /rˈost/ <рост>
-ôrstŭ		Etymon
-STAGE 1: EAST SLAVIC
-ôrstŭ > ˈorstŭ	Pitch accent becomes stress accent
-ˈorstŭ > ˈorostŭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-ˈorostŭ > ˈorost	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUSSIAN
-ˈorost > ˈorəst	Unstressed vowel reduction
-ˈorəst		Final form
+STAGE 1: NORTH SLAVIC
+ôlkŭtĭ > lôkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: EAST SLAVIC
+lôkŭtĭ > lˈokŭtĭ	Pitch accent becomes stress accent
+lˈokŭtĭ > lˈokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lˈokŭtʲĭ > lˈokɨtʲ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+lˈokɨtʲ > ɫˈokɨtʲ	Non-palatalized /l/ -> /ɫ/
+ɫˈokɨtʲ		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
 	>RUSSIAN: */əsmʲ/ - /vˈosʲɪmʲ/ <восемь>
@@ -376,6 +354,30 @@ nócĭ > nˈocĭ	Pitch accent becomes stress accent
 nˈocĭ > nˈoʨĭ	Palatal assibilation
 nˈoʨĭ > nˈoʨ	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 nˈoʨ		Final form
+
+"PLOUGH_1": /ǒrdlo/ <òrdlo>
+	>RUSSIAN: /rˈaɫə/ <рало> (6 changes)
+ǒrdlo		Etymon
+STAGE 1: COMMON SLAVIC
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+STAGE 2: EAST SLAVIC
+rǎːdlo > rˈaːdlo	Pitch accent becomes stress accent
+rˈaːdlo > rˈadlo	Loss of vowel length
+rˈadlo > rˈadɫo	Non-palatalized /l/ -> /ɫ/
+rˈadɫo > rˈaɫo	/tl, dl/ -> /l/
+STAGE 3: RUSSIAN
+rˈaɫo > rˈaɫə	Unstressed vowel reduction
+rˈaɫə		Final form
+
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>RUSSIAN: /rˈost/ <рост> (3 changes)
+ôrstŭ		Etymon
+STAGE 1: NORTH SLAVIC
+ôrstŭ > rôstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/
+STAGE 2: EAST SLAVIC
+rôstŭ > rˈostŭ	Pitch accent becomes stress accent
+rˈostŭ > rˈost	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+rˈost		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>RUSSIAN: /pʲˈepʲɪɫ/ <пепел> (5 changes)

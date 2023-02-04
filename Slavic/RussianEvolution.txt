@@ -1,4 +1,4 @@
-RUSSIAN: 38.1% [16/42] (average 4.2 changes)
+RUSSIAN: 40.5% [17/42] (average 4.4 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -34,18 +34,6 @@ jˈezero > jˈezʲero	Palatalization before front vowels <i, ь, e, ę, ě> /i, 
 STAGE 3: RUSSIAN
 jˈezʲero > jˈezʲɪrə	Unstressed vowel reduction
 jˈezʲɪrə		Final form
-
-"TONGUE_1": /ẽzɨkŭ/ <ęzỳkъ>
-	>RUSSIAN: */jɪzɨk/ - /jɪzˈɨk/ <язык>
-ẽzɨkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ẽzɨkŭ > jẽzɨkŭ	Addition of /j/ before word-initial front vowels
-STAGE 2: EAST SLAVIC
-jẽzɨkŭ > jẽzɨk	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-jẽzɨk > jæzɨk	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: RUSSIAN
-jæzɨk > jɪzɨk	Unstressed vowel reduction
-jɪzɨk		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>RUSSIAN: */ɡədʲɪnə/ - /ɡɐdʲˈinə/ <година>
@@ -313,6 +301,19 @@ dʲˈevʲẽtʲ > dʲˈevʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 2: RUSSIAN
 dʲˈevʲætʲ > dʲˈevʲɪtʲ	Unstressed vowel reduction
 dʲˈevʲɪtʲ		Final form
+
+"TONGUE_1": /ẽzɨ̌kŭ/ <ęzỳkъ>
+	>RUSSIAN: /jɪzˈɨk/ <язык> (5 changes)
+ẽzɨ̌kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jẽzɨ̌kŭ > jẽzˈɨkŭ	Pitch accent becomes stress accent
+jẽzˈɨkŭ > jẽzˈɨk	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+jẽzˈɨk > jæzˈɨk	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: RUSSIAN
+jæzˈɨk > jɪzˈɨk	Unstressed vowel reduction
+jɪzˈɨk		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
 	>RUSSIAN: /ɡəɫɐvˈa/ <голова> (5 changes)

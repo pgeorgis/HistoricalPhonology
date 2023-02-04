@@ -1,4 +1,4 @@
-BELARUSIAN: 14.0% [6/43] (average 3.7 changes)
+BELARUSIAN: 16.3% [7/43] (average 3.9 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>BELARUSIAN: */bʲˈɛɫɨ/ - /bʲˈeɫɨ/ <белы>
@@ -68,16 +68,6 @@ jˈezero > jˈezʲero	Palatalization before front vowels <i, ь, e, ę, ě> /i, 
 STAGE 3: BELARUSIAN
 jˈezʲero > jˈezʲera	Akanye: unstressed /o, ɔ/ merged with /a/
 jˈezʲera		Final form
-
-"TONGUE_1": /ẽzɨkŭ/ <ęzỳkъ>
-	>BELARUSIAN: */jæzɨk/ - /jæzˈɨk/ <jæzˈɨk>
-ẽzɨkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ẽzɨkŭ > jẽzɨkŭ	Addition of /j/ before word-initial front vowels
-STAGE 2: EAST SLAVIC
-jẽzɨkŭ > jẽzɨk	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
-jẽzɨk > jæzɨk	Vowel denasalization: /ẽ/ -> /æ/
-jæzɨk		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>BELARUSIAN: */ʁadʲina/ - /ʁaʣʲˈina/ <гадзіна>
@@ -394,6 +384,17 @@ dˈobrŭjĭ > dˈobrɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> �
 STAGE 2: BELARUSIAN
 dˈobrɨj > dˈobrɨ	Loss of /j/ word-finally
 dˈobrɨ		Final form
+
+"TONGUE_1": /ẽzɨ̌kŭ/ <ęzỳkъ>
+	>BELARUSIAN: /jæzˈɨk/ <язык> (4 changes)
+ẽzɨ̌kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jẽzɨ̌kŭ > jẽzˈɨkŭ	Pitch accent becomes stress accent
+jẽzˈɨkŭ > jẽzˈɨk	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
+jẽzˈɨk > jæzˈɨk	Vowel denasalization: /ẽ/ -> /æ/
+jæzˈɨk		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>BELARUSIAN: /karˈa/ <кара> (2 changes)

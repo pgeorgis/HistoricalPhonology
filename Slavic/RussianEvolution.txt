@@ -1,4 +1,4 @@
-RUSSIAN: 42.2% [19/45] (average 4.4 changes)
+RUSSIAN: 44.4% [20/45] (average 4.4 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>RUSSIAN: */bʲˈɛɫɨj/ - /bʲˈeɫɨj/ <белый>
@@ -117,23 +117,12 @@ STAGE 2: RUSSIAN
 lʲˈɛto > lʲˈɛtə	Unstressed vowel reduction
 lʲˈɛtə		Final form
 
-"MILK_1": /melkǒ/ <melkò>
-	>RUSSIAN: */mʲɪlʲɪkˈo/ - /məɫɐkˈo/ <молоко>
-melkǒ		Etymon
-STAGE 1: EAST SLAVIC
-melkǒ > melkˈo	Pitch accent becomes stress accent
-melkˈo > melekˈo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-melekˈo > mʲelʲekˈo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
-mʲelʲekˈo > mʲɪlʲɪkˈo	Unstressed vowel reduction
-mʲɪlʲɪkˈo		Final form
-
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>RUSSIAN: */ˈobəɫək/ - /ˈobɫəkə/ <облоко>
 ôbolkŭ		Etymon
 STAGE 1: EAST SLAVIC
 ôbolkŭ > ˈobolkŭ	Pitch accent becomes stress accent
-ˈobolkŭ > ˈobolokŭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ˈobolkŭ > ˈobolokŭ	Pleophony: CalC~CelC~ColC -> ColoC
 ˈobolokŭ > ˈobolok	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 ˈobolok > ˈoboɫok	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
@@ -239,7 +228,7 @@ tʲɪʒɨk		Final form
 	>RUSSIAN: */xəɫədʲnɨj/ - /xɐɫˈodnɨj/ <холодный>
 xoldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
-xoldĭnŭjĭ > xolodĭnŭjĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+xoldĭnŭjĭ > xolodĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
 xolodĭnŭjĭ > xolodʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 xolodʲĭnŭjĭ > xolodʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 xolodʲnɨj > xoɫodʲnɨj	Non-palatalized /l/ -> /ɫ/
@@ -284,7 +273,7 @@ dêːrvo		Etymon
 STAGE 1: EAST SLAVIC
 dêːrvo > dˈeːrvo	Pitch accent becomes stress accent
 dˈeːrvo > dˈervo	Loss of vowel length
-dˈervo > dˈerevo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+dˈervo > dˈerevo	Pleophony: CorC -> CoroC, CerC -> CereC
 dˈerevo > dʲˈerʲevo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 STAGE 2: RUSSIAN
 dʲˈerʲevo > dʲˈerʲɪvə	Unstressed vowel reduction
@@ -332,7 +321,7 @@ jɪzˈɨk		Final form
 ɡolvá		Etymon
 STAGE 1: EAST SLAVIC
 ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa > ɡolovˈa	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ɡolvˈa > ɡolovˈa	Pleophony: CalC~CelC~ColC -> ColoC
 ɡolovˈa > ɡoɫovˈa	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
 ɡoɫovˈa > ɡəɫɐvˈa	Unstressed vowel reduction
@@ -346,6 +335,17 @@ korǎ > korˈa	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 korˈa > kɐrˈa	Unstressed vowel reduction
 kɐrˈa		Final form
+
+"MILK_1": /melkǒ/ <melkò>
+	>RUSSIAN: /məɫɐkˈo/ <молоко> (5 changes)
+melkǒ		Etymon
+STAGE 1: EAST SLAVIC
+melkǒ > melkˈo	Pitch accent becomes stress accent
+melkˈo > molokˈo	Pleophony: CalC~CelC~ColC -> ColoC
+molokˈo > moɫokˈo	Non-palatalized /l/ -> /ɫ/
+STAGE 2: RUSSIAN
+moɫokˈo > məɫɐkˈo	Unstressed vowel reduction
+məɫɐkˈo		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>RUSSIAN: /lʲˈist/ <лист> (4 changes)

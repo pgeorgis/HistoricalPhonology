@@ -1,4 +1,4 @@
-BELARUSIAN: 19.6% [9/46] (average 4.2 changes)
+BELARUSIAN: 21.7% [10/46] (average 4.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>BELARUSIAN: */bʲˈɛɫɨ/ - /bʲˈeɫɨ/ <белы>
@@ -31,7 +31,7 @@ dêːrvo		Etymon
 STAGE 1: EAST SLAVIC
 dêːrvo > dˈeːrvo	Pitch accent becomes stress accent
 dˈeːrvo > dˈervo	Loss of vowel length
-dˈervo > dˈerevo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+dˈervo > dˈerevo	Pleophony: CorC -> CoroC, CerC -> CereC
 dˈerevo > dʲˈerʲevo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 STAGE 2: BELARUSIAN
 dʲˈerʲevo > dʲˈerʲeva	Akanye: unstressed /o, ɔ/ merged with /a/
@@ -86,7 +86,7 @@ STAGE 3: BELARUSIAN
 ɡolvá		Etymon
 STAGE 1: EAST SLAVIC
 ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa > ɡolovˈa	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ɡolvˈa > ɡolovˈa	Pleophony: CalC~CelC~ColC -> ColoC
 ɡolovˈa > ɡoɫovˈa	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUTHENIAN
 ɡoɫovˈa > ɣoɫovˈa	Lenition: /ɡ/ -> /ɣ/
@@ -155,15 +155,6 @@ STAGE 2: BELARUSIAN
 lʲˈɛto > lʲˈɛta	Akanye: unstressed /o, ɔ/ merged with /a/
 lʲˈɛta		Final form
 
-"MILK_1": /melkǒ/ <melkò>
-	>BELARUSIAN: */mʲelʲekˈo/ - /maɫakˈo/ <малако>
-melkǒ		Etymon
-STAGE 1: EAST SLAVIC
-melkǒ > melkˈo	Pitch accent becomes stress accent
-melkˈo > melekˈo	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
-melekˈo > mʲelʲekˈo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-mʲelʲekˈo		Final form
-
 "NIGHT_1": /nócĭ/ <nòťь>
 	>BELARUSIAN: */nˈoʧ/ - /noʧ/ <ноч>
 nócĭ		Etymon
@@ -180,7 +171,7 @@ nˈoʧ		Final form
 ôbolkŭ		Etymon
 STAGE 1: EAST SLAVIC
 ôbolkŭ > ˈobolkŭ	Pitch accent becomes stress accent
-ˈobolkŭ > ˈobolokŭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+ˈobolkŭ > ˈobolokŭ	Pleophony: CalC~CelC~ColC -> ColoC
 ˈobolokŭ > ˈobolok	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 ˈobolok > ˈoboɫok	Non-palatalized /l/ -> /ɫ/
 STAGE 2: BELARUSIAN
@@ -339,7 +330,7 @@ STAGE 2: BELARUSIAN
 	>BELARUSIAN: */xaɫadʲnɨ/ - /xaɫˈodnɨ/ <xaɫˈodnɨ>
 xoldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
-xoldĭnŭjĭ > xolodĭnŭjĭ	Pleophony: CoRC -> CoRoC, CeRC -> CeReC
+xoldĭnŭjĭ > xolodĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
 xolodĭnŭjĭ > xolodʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 xolodʲĭnŭjĭ > xolodʲnɨj	Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅
 xolodʲnɨj > xoɫodʲnɨj	Non-palatalized /l/ -> /ɫ/
@@ -414,6 +405,17 @@ korǎ > korˈa	Pitch accent becomes stress accent
 STAGE 2: BELARUSIAN
 korˈa > karˈa	Akanye: unstressed /o, ɔ/ merged with /a/
 karˈa		Final form
+
+"MILK_1": /melkǒ/ <melkò>
+	>BELARUSIAN: /maɫakˈo/ <малако> (4 changes)
+melkǒ		Etymon
+STAGE 1: EAST SLAVIC
+melkǒ > melkˈo	Pitch accent becomes stress accent
+melkˈo > molokˈo	Pleophony: CalC~CelC~ColC -> ColoC
+molokˈo > moɫokˈo	Non-palatalized /l/ -> /ɫ/
+STAGE 2: BELARUSIAN
+moɫokˈo > maɫakˈo	Akanye: unstressed /o, ɔ/ merged with /a/
+maɫakˈo		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>BELARUSIAN: /lʲˈist/ <lʲˈist> (4 changes)

@@ -143,7 +143,8 @@ def EastSlavic(word):
     #Pleophony: (R = /r/ or /l/)
     #CoRC -> CoRoC
     #CeRC -> CeReC
-    word.sub(r'([^aeɛioɔuỹ])([oe])([rl])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CoRC -> CoRoC, CeRC -> CeReC')
+    word.sub(r'([^aeɛioɔuỹ])([oe])([r])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC, CerC -> CereC')
+    word.sub(r'([^aeɛioɔuỹ])([aeo])([l])([^ˈaeɛioɔuỹʲ])', r'\1o\3o\4', description='Pleophony: CalC~CelC~ColC -> ColoC')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('([^aeɛioɔuỹˈʲjʦʃʒc])(?=ˈ?[ieɛ])', r'\1ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
@@ -217,6 +218,34 @@ def Ukrainian(word):
 
     #/ɣ/ -> /ɦ/
     word.sub('ɣ', 'ɦ')
+
+    #/v/ -> /ʋ, w/
+    word.multisub(
+        patterns=['v(?=ˈ?[ɔou])', 'v'],
+        repls=['w', 'ʋ'],
+        description='/v/ -> /ʋ~w/'
+    )
+
+    #Palatalized labials /Bʲ/ -> /Bj/
+    #except before /i/
+    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i)', 'j', description='Palatalized labials /Bʲ/ -> /Bj/')
+
+    #/o/ -> /ɔ/
+    word.sub('o', 'ɔ')
+
+    #Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+    word.multisub(
+        patterns=['ˈa', '(?<!ˈ)a'],
+        repls=['ˈɑ', 'ɐ'],
+        description='Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/'
+    )
+
+    #Unstressed /ɪ, u/ -> /e, ʊ/
+    word.multisub(
+        patterns=['(?<!ˈ)ɪ', '(?<!ˈ)u'],
+        repls=['e', 'ʊ'],
+        description='Unstressed /ɪ, u/ -> /e, ʊ/'
+    )
 
     return word
 

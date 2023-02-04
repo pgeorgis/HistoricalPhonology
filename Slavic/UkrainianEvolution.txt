@@ -1,4 +1,4 @@
-UKRAINIAN: 31.8% [14/44] (average 5.1 changes)
+UKRAINIAN: 31.8% [14/44] (average 5.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>UKRAINIAN: */bʲˈiɫij/ - /bʲˈiɫej/ <білий>
@@ -137,17 +137,18 @@ krˈɨ > krˈɪ	/ɨ/ -> /ɪ/
 krˈɪ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>UKRAINIAN: */kʋʲˈit/ - /kʋʲˈitkɐ/ <квітка>
+	>UKRAINIAN: */kʲʋʲˈit/ - /kʋʲˈitkɐ/ <квітка>
 kvɛ̂ːtŭ		Etymon
 STAGE 1: EAST SLAVIC
 kvɛ̂ːtŭ > kvˈɛːtŭ	Pitch accent becomes stress accent
 kvˈɛːtŭ > kvˈɛtŭ	Loss of vowel length
 kvˈɛtŭ > kvʲˈɛtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-kvʲˈɛtŭ > kvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
+kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: UKRAINIAN
-kvʲˈɛt > kvʲˈit	/ɛ/ (reflex of CS <ě>) -> /i/
-kvʲˈit > kʋʲˈit	/v/ -> /ʋ~w/
-kʋʲˈit		Final form
+kʲvʲˈɛt > kʲvʲˈit	/ɛ/ (reflex of CS <ě>) -> /i/
+kʲvʲˈit > kʲʋʲˈit	/v/ -> /ʋ~w/
+kʲʋʲˈit		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>UKRAINIAN: */lʲˈist/ - /ɫˈɪst/ <лист>
@@ -160,17 +161,18 @@ lʲˈistŭ > lʲˈist	Loss of weak yers /ĭ, ŭ/ -> ∅
 lʲˈist		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>UKRAINIAN: */ʲˈiɦnʲ/ - /wɔɦˈɔnʲ/ <вогонь>
+	>UKRAINIAN: */ʲˈiɦʲnʲ/ - /wɔɦˈɔnʲ/ <вогонь>
 ǒɡnʲĭ		Etymon
 STAGE 1: EAST SLAVIC
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
-ˈoɡnʲĭ > ˈoɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ˈoɡnʲĭ > ˈoɡʲnʲĭ	Regressive palatalization assimilation
+ˈoɡʲnʲĭ > ˈoɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUTHENIAN
-ˈoɡnʲ > ˈoɣnʲ	Lenition: /ɡ/ -> /ɣ/
+ˈoɡʲnʲ > ˈoɣʲnʲ	Lenition: /ɡ/ -> /ɣ/
 STAGE 3: UKRAINIAN
-ˈoɣnʲ > ʲˈiɣnʲ	/ʲe, o/ -> /ʲi/ in closed syllables
-ʲˈiɣnʲ > ʲˈiɦnʲ	/ɣ/ -> /ɦ/
-ʲˈiɦnʲ		Final form
+ˈoɣʲnʲ > ʲˈiɣʲnʲ	/ʲe, o/ -> /ʲi/ in closed syllables
+ʲˈiɣʲnʲ > ʲˈiɦʲnʲ	/ɣ/ -> /ɦ/
+ʲˈiɦʲnʲ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>UKRAINIAN: */ɫˈɔkʲitʲ/ - /lʲˈikɔtʲ/ <лікоть>
@@ -193,10 +195,12 @@ STAGE 3: UKRAINIAN
 osmĭ		Etymon
 STAGE 1: EAST SLAVIC
 osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
+osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: UKRAINIAN
-osmʲ > ʲismʲ	/ʲe, o/ -> /ʲi/ in closed syllables
-ʲismʲ > ʲismj	Palatalized labials /Bʲ/ -> /Bj/
+osʲmʲ > ʲisʲmʲ	/ʲe, o/ -> /ʲi/ in closed syllables
+ʲisʲmʲ > ʲisʲmj	Palatalized labials /Bʲ/ -> /Bj/
+ʲisʲmj > ʲismj	Regressive palatalization assimilation
 ʲismj		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
@@ -276,15 +280,17 @@ sˈuxŭj > sˈuxij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /
 sˈuxij		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>UKRAINIAN: */sʲirdʲʦe/ - /sˈɛrʦɛ/ <серце>
+	>UKRAINIAN: */sʲirdʦe/ - /sˈɛrʦɛ/ <серце>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: EAST SLAVIC
 sĭ̂rdĭʦe > siˈ̆rdĭʦe	Pitch accent becomes stress accent
 siˈ̆rdĭʦe > sʲiˈ̆rdʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-sʲiˈ̆rdʲĭʦe > sʲiˈ̆rdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲiˈ̆rdʲĭʦe > sʲiˈ̆rʲdʲĭʦe	Regressive palatalization assimilation
+sʲiˈ̆rʲdʲĭʦe > sʲiˈ̆rʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲiˈ̆rʲdʲʦe > sʲiˈ̆rdʦe	Regressive palatalization assimilation
 STAGE 2: UKRAINIAN
-sʲiˈ̆rdʲʦe > sʲirdʲʦe	/ʲe, o/ -> /ʲi/ in closed syllables
-sʲirdʲʦe		Final form
+sʲiˈ̆rdʦe > sʲirdʦe	/ʲe, o/ -> /ʲi/ in closed syllables
+sʲirdʦe		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
 	>UKRAINIAN: */ˈuxɔ/ - /wˈuxɔ/ <вухо>
@@ -297,7 +303,7 @@ STAGE 2: UKRAINIAN
 ˈuxɔ		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>UKRAINIAN: */xˈɔɫʲidʲnij/ - /xɔɫˈɔdnej/ <холодний>
+	>UKRAINIAN: */xˈɔɫʲidnij/ - /xɔɫˈɔdnej/ <холодний>
 xôːldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
 xôːldĭnŭjĭ > xˈoːldĭnŭjĭ	Pitch accent becomes stress accent
@@ -305,12 +311,13 @@ xˈoːldĭnŭjĭ > xˈoldĭnŭjĭ	Loss of vowel length
 xˈoldĭnŭjĭ > xˈolodĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
 xˈolodĭnŭjĭ > xˈolodʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 xˈolodʲĭnŭjĭ > xˈolodʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xˈolodʲnŭj > xˈolodʲnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-xˈolodʲnij > xˈoɫodʲnij	Non-palatalized /l/ -> /ɫ/
+xˈolodʲnŭj > xˈolodnŭj	Regressive palatalization assimilation
+xˈolodnŭj > xˈolodnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+xˈolodnij > xˈoɫodnij	Non-palatalized /l/ -> /ɫ/
 STAGE 2: UKRAINIAN
-xˈoɫodʲnij > xˈoɫʲidʲnij	/ʲe, o/ -> /ʲi/ in closed syllables
-xˈoɫʲidʲnij > xˈɔɫʲidʲnij	/o/ -> /ɔ/
-xˈɔɫʲidʲnij		Final form
+xˈoɫodnij > xˈoɫʲidnij	/ʲe, o/ -> /ʲi/ in closed syllables
+xˈoɫʲidnij > xˈɔɫʲidnij	/o/ -> /ɔ/
+xˈɔɫʲidnij		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>UKRAINIAN: */zʲelʲˈenij/ - /zɛɫˈɛnej/ <зелений>

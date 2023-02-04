@@ -93,14 +93,14 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
     original = form[:]
 
     # /CʲC/ -> /CC/
-    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
+        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ -> /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
+        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     #form = re.sub('nʲ', 'ɲ')
     #form = re.sub('lʲ', 'ʎ')
 
@@ -197,6 +197,14 @@ def EastSlavic(word):
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation, 
+        immediate=False, 
+        exception=['[pbtdkɡ]ʲrʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        label='Regressive palatalization assimilation'
+    )
+
     #Pleophony: (R = /r/ or /l/)
     #CoRC -> CoRoC
     #CeRC -> CeReC
@@ -277,7 +285,8 @@ def Belarusian(word):
     )
 
     #/ɣ/ -> /ʁ/
-    word.sub('ɣ', 'ʁ')
+    word.sub('ɣ(?!ʲ)', 'ʁ')
+    word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, label='/ʁʲ/ -> /ɣʲ/')
 
     #Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing') #'ʤ'
@@ -647,7 +656,13 @@ def Serbian(word):
 def WestSlavic(word):
     word.set_stage('West Slavic')
 
-    word.set_rule(RegressivePalatalizationAssimilation, immediate=False, exception=['[pbtdkɡ]ʲrʲ'], label='Regressive palatalization assimilation')
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation, 
+        immediate=False, 
+        exception=['[pbtdkɡ]ʲrʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        label='Regressive palatalization assimilation'
+    )
 
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')

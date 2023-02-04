@@ -1,4 +1,4 @@
-BELARUSIAN: 26.1% [12/46] (average 4.4 changes)
+BELARUSIAN: 26.1% [12/46] (average 4.5 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
 	>BELARUSIAN: */bʲˈeɫij/ - /bʲˈeɫɨ/ <белы>
@@ -126,16 +126,17 @@ krˈɨː > krˈɨ	Loss of vowel length
 krˈɨ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>BELARUSIAN: */kvʲˈet/ - /kʲvʲˈetka/ <kʲvʲˈetka>
+	>BELARUSIAN: */kʲvʲˈet/ - /kʲvʲˈetka/ <kʲvʲˈetka>
 kvɛ̂ːtŭ		Etymon
 STAGE 1: EAST SLAVIC
 kvɛ̂ːtŭ > kvˈɛːtŭ	Pitch accent becomes stress accent
 kvˈɛːtŭ > kvˈɛtŭ	Loss of vowel length
 kvˈɛtŭ > kvʲˈɛtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-kvʲˈɛtŭ > kvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
+kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: BELARUSIAN
-kvʲˈɛt > kvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-kvʲˈet		Final form
+kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+kʲvʲˈet		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>BELARUSIAN: */lʲˈet/ - /lʲˈɵt/ <lʲˈɵt>
@@ -172,16 +173,15 @@ STAGE 2: BELARUSIAN
 ˈobaɫak		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>BELARUSIAN: */ˈoʁnʲ/ - /aʁˈonʲ/ <aʁˈonʲ>
+	>BELARUSIAN: */ˈoɣʲnʲ/ - /aʁˈonʲ/ <aʁˈonʲ>
 ǒɡnʲĭ		Etymon
 STAGE 1: EAST SLAVIC
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
-ˈoɡnʲĭ > ˈoɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ˈoɡnʲĭ > ˈoɡʲnʲĭ	Regressive palatalization assimilation
+ˈoɡʲnʲĭ > ˈoɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUTHENIAN
-ˈoɡnʲ > ˈoɣnʲ	Lenition: /ɡ/ -> /ɣ/
-STAGE 3: BELARUSIAN
-ˈoɣnʲ > ˈoʁnʲ	/ɣ/ -> /ʁ/
-ˈoʁnʲ		Final form
+ˈoɡʲnʲ > ˈoɣʲnʲ	Lenition: /ɡ/ -> /ɣ/
+ˈoɣʲnʲ		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>BELARUSIAN: */ˈoka/ - /vˈoka/ <vˈoka>
@@ -208,14 +208,15 @@ STAGE 3: BELARUSIAN
 ɫˈokatʲ		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
-	>BELARUSIAN: */asmʲ/ - /vˈosʲem/ <vˈosʲem>
+	>BELARUSIAN: */asʲmʲ/ - /vˈosʲem/ <vˈosʲem>
 osmĭ		Etymon
 STAGE 1: EAST SLAVIC
 osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
+osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: BELARUSIAN
-osmʲ > asmʲ	Akanye: unstressed /o, ɔ/ merged with /a/
-asmʲ		Final form
+osʲmʲ > asʲmʲ	Akanye: unstressed /o, ɔ/ merged with /a/
+asʲmʲ		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>BELARUSIAN: */pʲˈepʲeɫ/ - /pˈopʲeɫ/ <pˈopʲeɫ>
@@ -283,13 +284,15 @@ sˈuxŭj > sˈuxij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /
 sˈuxij		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>BELARUSIAN: */sʲiˈ̆rdʲʦe/ - /sˈɛrʦa/ <sˈɛrʦa>
+	>BELARUSIAN: */sʲiˈ̆rdʦe/ - /sˈɛrʦa/ <sˈɛrʦa>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: EAST SLAVIC
 sĭ̂rdĭʦe > siˈ̆rdĭʦe	Pitch accent becomes stress accent
 siˈ̆rdĭʦe > sʲiˈ̆rdʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-sʲiˈ̆rdʲĭʦe > sʲiˈ̆rdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲiˈ̆rdʲʦe		Final form
+sʲiˈ̆rdʲĭʦe > sʲiˈ̆rʲdʲĭʦe	Regressive palatalization assimilation
+sʲiˈ̆rʲdʲĭʦe > sʲiˈ̆rʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲiˈ̆rʲdʲʦe > sʲiˈ̆rdʦe	Regressive palatalization assimilation
+sʲiˈ̆rdʦe		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>BELARUSIAN: */tʲæʒek/ - /ʦʲˈæʂkʲi/ <ʦʲˈæʂkʲi>
@@ -312,7 +315,7 @@ STAGE 2: BELARUSIAN
 ˈuxa		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>BELARUSIAN: */xˈoɫadʲnij/ - /xaɫˈodnɨ/ <xaɫˈodnɨ>
+	>BELARUSIAN: */xˈoɫadnij/ - /xaɫˈodnɨ/ <xaɫˈodnɨ>
 xôːldĭnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
 xôːldĭnŭjĭ > xˈoːldĭnŭjĭ	Pitch accent becomes stress accent
@@ -320,11 +323,12 @@ xˈoːldĭnŭjĭ > xˈoldĭnŭjĭ	Loss of vowel length
 xˈoldĭnŭjĭ > xˈolodĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
 xˈolodĭnŭjĭ > xˈolodʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 xˈolodʲĭnŭjĭ > xˈolodʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xˈolodʲnŭj > xˈolodʲnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-xˈolodʲnij > xˈoɫodʲnij	Non-palatalized /l/ -> /ɫ/
+xˈolodʲnŭj > xˈolodnŭj	Regressive palatalization assimilation
+xˈolodnŭj > xˈolodnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+xˈolodnij > xˈoɫodnij	Non-palatalized /l/ -> /ɫ/
 STAGE 2: BELARUSIAN
-xˈoɫodʲnij > xˈoɫadʲnij	Akanye: unstressed /o, ɔ/ merged with /a/
-xˈoɫadʲnij		Final form
+xˈoɫodnij > xˈoɫadnij	Akanye: unstressed /o, ɔ/ merged with /a/
+xˈoɫadnij		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>BELARUSIAN: */zʲelʲˈenij/ - /zʲælʲˈɵnɨ/ <zʲælʲˈɵnɨ>

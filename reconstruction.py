@@ -177,60 +177,59 @@ class Word:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
-    def set_rule(self, func=None, patterns=None, repls=None, label=None, immediate=True, **kwargs):
+    def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, **kwargs):
         index = len(self.rules)
-        if label is None:
-            label = f'Rule {index+1}'
+        if description is None:
+            description = f'Rule {index+1}'
         if func:
             if immediate:
-                self.transform(func, description=label, **kwargs)
-            self.rules[index] = ('TRANSFORM', func, label, kwargs)
+                self.transform(func, description=description, **kwargs)
+            self.rules[index] = ('TRANSFORM', func, description, kwargs)
         elif patterns:
             try:
                 assert repls
                 pattern_repl = {pattern:repl for pattern, repl in zip(patterns, repls)}
                 if immediate:
-                        self.multisub(patterns=patterns, repls=repls, description=label, **kwargs)    
-                self.rules[index] = ('PATTERN', pattern_repl, label, kwargs)
+                        self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)    
+                self.rules[index] = ('PATTERN', pattern_repl, description, kwargs)
             except AssertionError:
-                raise AssertionError(f'Error in rule "{label}": must provide a replacement pattern!')
+                raise AssertionError(f'Error in rule "{description}": must provide a replacement pattern!')
         else:
-            raise ValueError('Error in rule "{label}": must provide either a transformation or a pattern with replacements!')
+            raise ValueError('Error in rule "{description}": must provide either a transformation or a pattern with replacements!')
 
     def apply_rules(self):
         for index in sorted(self.rules.keys()):
             rule_type = self.rules[index][0]
             if rule_type == 'TRANSFORM':
-                func, label, kwargs = self.rules[index][1:]
-                self.transform(func, apply_rules=False, description=label, **kwargs)
+                func, description, kwargs = self.rules[index][1:]
+                self.transform(func, apply_rules=False, description=description, **kwargs)
             else: # rule_type = 'PATTERN'
-                pattern_repl, label, kwargs = self.rules[index][1:]
+                pattern_repl, description, kwargs = self.rules[index][1:]
                 self.multisub(
                     patterns=pattern_repl.keys(),
                     repls=pattern_repl.values(),
-                    description=label,
+                    description=description,
                     apply_rules=False,
                     **kwargs
                 )
 
-    def add_illegal_sequence(self, pattern, repl, label, immediate=True):
+    def add_illegal_sequence(self, pattern, repl, description, immediate=True):
         if immediate:
-            # self.multisub(patterns=patterns, repls=repls, description=label)
-            self.sub(pattern, repl, description=label)
+            # self.multisub(patterns=patterns, repls=repls, description=description)
+            self.sub(pattern, repl, description=description)
         
         # Compile patterns and replacements
         #for pattern, repl in zip(patterns, repls):
         pattern = re.compile(pattern)
         #repl = re.compile(repl)
-        self.illegal_sequences[(pattern, repl)] = label
+        self.illegal_sequences[(pattern, repl)] = description
 
     def resolve_illegal_sequences(self):
         for pattern, repl in self.illegal_sequences.keys():
-            label = self.illegal_sequences[(pattern, repl)]
+            description = self.illegal_sequences[(pattern, repl)]
             form = self.forms[-1]
             new_form = pattern.sub(repl, form)
-            self.add_form(new_form, description=label, resolve_illegal_seqs=False, apply_rules=False)
-            #sub(pattern, repl, description=label, resolve_illegal_seqs=False)
+            self.add_form(new_form, description=description, resolve_illegal_seqs=False, apply_rules=False)
 
     def trace_changes(self):
         if len(self.forms) < 2:

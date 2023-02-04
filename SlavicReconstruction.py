@@ -180,7 +180,7 @@ def EastSlavic(word):
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
         exception=['[pbtdkɡ]ʲrʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
-        label='Regressive palatalization assimilation'
+        description='Regressive palatalization assimilation'
     )
 
     #Pleophony: (R = /r/ or /l/)
@@ -230,7 +230,7 @@ def Russian(word):
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 
     #Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing') #'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
     # Unstressed vowel reduction
     word.multisub(
@@ -264,10 +264,10 @@ def Belarusian(word):
 
     #/ɣ/ -> /ʁ/
     word.sub('ɣ(?!ʲ)', 'ʁ')
-    word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, label='/ʁʲ/ -> /ɣʲ/')
+    word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
 
     #Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing') #'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
     #Loss of /j/ word-finally (only after /ɨ/?)
     word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
@@ -377,7 +377,7 @@ def SoutheastSlavic(word):
     word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ -> /ɤ/')
 
     #Final devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     return word
 
@@ -454,8 +454,8 @@ def Slovenian(word):
     word.sub('c', 'ʧ')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', label='Fleeting vowel epenthesis to break up consonant clusters')
-    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', label='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
@@ -535,7 +535,7 @@ def Slovenian(word):
     word.sub('(?<![̀́̂̌])ː', '', description='Loss of vowel length distinction in unstressed syllables')
 
     #Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #/nʲ, lʲ/ merged with /n, l/
     word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
@@ -566,7 +566,7 @@ def SerboCroatian(word):
     word.set_stage('Štokavian')
 
     #Syllabification of /r, l/
-    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], label='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
 
     #Falling tones added to unaccented monosyllabic words
     word.sub_nsyl(r'([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
@@ -582,7 +582,7 @@ def SerboCroatian(word):
     word.set_rule(
         patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
         repls=[r'\1a\2', r'\1a\2'],
-        label='Fleeting vowel epenthesis to break up consonant clusters'
+        description='Fleeting vowel epenthesis to break up consonant clusters'
     )
 
     # Neo-Štokavian accent retraction/shift    
@@ -632,7 +632,7 @@ def WestSlavic(word):
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
         exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
-        label='Regressive palatalization assimilation'
+        description='Regressive palatalization assimilation'
     )
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
@@ -640,7 +640,7 @@ def WestSlavic(word):
         pattern=r'([^aeɛiɨousʲ])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
         repl=r'\1\2e\3',
         immediate=False,
-        label='Fleeting vowel epenthesis: CN# -> CeN#'
+        description='Fleeting vowel epenthesis: CN# -> CeN#'
     )
 
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
@@ -667,7 +667,7 @@ def WestSlavic(word):
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
     #Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
@@ -741,10 +741,10 @@ def Slovak(word):
     word.set_stage('Slovak')
 
     # Make fleeting vowel epenthesis stricter
-    word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, label='Fleeting vowel epenthesis: CN# -> CeN#')
+    word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
 
     #Rhythmic rule: shorten syllable when the preceding syllable is also long
-    word.set_rule(func=SlovakRhythmicRule, label='Rhythmic rule: shortening of the second of two consecutive long syllables')
+    word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
     #Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')

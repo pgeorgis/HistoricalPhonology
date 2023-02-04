@@ -310,6 +310,13 @@ def Slovenian(word):
     #/ɛ/ -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ <ě> -> /e/')
 
+    #/c/ -> /ʧ/
+    word.sub('c', 'ʧ')
+
+    #Fleeting vowel epenthesis to break up word-final consonant clusters
+    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
     word.sub(r'ẽ([̀́̂̌])?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
@@ -388,6 +395,9 @@ def Slovenian(word):
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
+    #/nʲ/ merged with /n/
+    word.sub('nʲ', 'n', description='/nʲ/ merged with /n/')
+
     #/l/ vocalizes to /u̯/ in syllable coda
     word.sub_syl(r'([aeɛəioɔu].*)l$', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
 
@@ -399,6 +409,9 @@ def Kajkavian(word):
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'o([̀́̂̌])?̃', r'o\1ː', description='Vowel denasalization: /õ/ -> /ɔː/')
     word.sub(r'e([̀́̂̌])?̃', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
+
+    #/c/ -> /ʧ/
+    word.sub('c', 'ʧ')
 
     return word
 
@@ -412,6 +425,9 @@ def SerboCroatian(word):
 
     #/l/ -> /w/ in syllable coda
     word.sub('l(?=[ptkbdɡʦʣʧʤfvszʃʒxrmn]([ptkbdɡʦʣʧʤfvszʃʒxrmn]|$))', 'w', description='/l/ -> /w/ in syllable coda')
+
+    #/c/ -> /ʨ/
+    word.sub('c', 'ʨ')
 
     #/Vw/ -> /uː/
     word.sub('[aeɛəiou][̂̌]?ː?w', 'uː')

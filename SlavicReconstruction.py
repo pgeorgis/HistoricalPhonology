@@ -183,7 +183,7 @@ def Russian(word):
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 
     #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing') #'ʤ'
 
     # Unstressed vowel reduction
     word.multisub(
@@ -219,7 +219,7 @@ def Belarusian(word):
     word.sub('ɣ', 'ʁ')
 
     #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing') #'ʤ'
 
     #Loss of /j/ word-finally (only after /ɨ/?)
     word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
@@ -327,13 +327,13 @@ def SoutheastSlavic(word):
     word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ -> /ɤ/')
 
     #Final devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
 
     return word
 
 def Bulgarian(word):
     word.set_stage('Bulgarian')
-
+    
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
 
@@ -468,8 +468,8 @@ def Slovenian(word):
     #Loss of vowel length distinction in unstressed syllables
     word.sub('(?<![̀́̂̌])ː', '', description='Loss of vowel length distinction in unstressed syllables')
 
-    #Final devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    #Final obstruent devoicing
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
 
     #/nʲ, lʲ/ merged with /n, l/
     word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
@@ -581,8 +581,8 @@ def WestSlavic(word):
     # #Loss of weak yers /ĭ, ŭ/
     # word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
 
-    #Final devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    #Final obstruent devoicing
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
 
     return word
 

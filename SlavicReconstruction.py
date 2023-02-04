@@ -162,6 +162,12 @@ def EastSlavic(word):
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
+    #Word-initial /ɛ/ (reflex of CS <ě>) -> /jɛ/
+    word.sub(r'^(ˈ?)ɛ', r'j\1ɛ', description='Word-initial /ɛ/ (reflex of CS <ě>) -> /jɛ/')
+
+    #/ɛ/ (reflex of CS <ě>) -> /a/ after postalveolar sibilants
+    word.sub(r'(?<=[ʃʒ])(ˈ?)ɛ', r'\1a', description='/ɛ/ (reflex of CS <ě>) -> /a/ after postalveolar sibilants')
+
     #Non-palatalized /l/ -> /ɫ/
     word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
 
@@ -172,6 +178,9 @@ def EastSlavic(word):
 
 def Russian(word):
     word.set_stage('Russian')
+
+    #/ɛ/ (reflex of CS <ě>) -> /e/
+    word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
@@ -199,6 +208,13 @@ def Ruthenian(word):
 def Belarusian(word):
     word.set_stage('Belarusian')
 
+    #/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+    word.multisub(
+        patterns=['ˈɛ', '(?<!ˈ)ʲɛ'], 
+        repls=['ˈe', 'a'], 
+        description='/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere'
+    )
+
     #/ɣ/ -> /ʁ/
     word.sub('ɣ', 'ʁ')
 
@@ -219,11 +235,8 @@ def Ukrainian(word):
     #/ɛ/ (reflex of CS <ě>) -> /i/
     # -> /ji/ word initially
     # -> /a/ after postalveolar sibilants
-    word.multisub(
-        patterns=[r'([^ʃʒ])ɛ', '^ɛ', '(?<=[ʃʒ])ɛ'], 
-        repls=[r'\1i', 'ji', 'a'], 
-        description='/ɛ/ (reflex of CS <ě>) -> /i, ji, a/'
-    )
+    #/ɛ/ (reflex of CS <ě>) -> /e/
+    word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) -> /i/')
 
     #/ɨ/ -> /ɪ/ (unsure)
     word.sub('ɨ', 'ɪ')

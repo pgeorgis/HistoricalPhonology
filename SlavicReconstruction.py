@@ -216,6 +216,18 @@ def Belarusian(word):
 def Ukrainian(word):
     word.set_stage('Ukrainian')
 
+    #/ɛ/ (reflex of CS <ě>) -> /i/
+    # -> /ji/ word initially
+    # -> /a/ after postalveolar sibilants
+    word.multisub(
+        patterns=[r'([^ʃʒ])ɛ', '^ɛ', '(?<=[ʃʒ])ɛ'], 
+        repls=[r'\1i', 'ji', 'a'], 
+        description='/ɛ/ (reflex of CS <ě>) -> /i, ji, a/'
+    )
+
+    #/ɨ/ -> /ɪ/ (unsure)
+    word.sub('ɨ', 'ɪ')
+
     #/ɣ/ -> /ɦ/
     word.sub('ɣ', 'ɦ')
 

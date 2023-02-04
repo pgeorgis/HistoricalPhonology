@@ -1,4 +1,4 @@
-SLOVENIAN: 51.1% [23/45] (average 3.6 changes)
+SLOVENIAN: 53.3% [24/45] (average 3.7 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>SLOVENIAN: */béːu̯/ - /bèːu̯/ <bẹ́ł>
@@ -68,7 +68,7 @@ STAGE 2: SLOVENIAN
 ɡou̯ʋá		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
-	>SLOVENIAN: */kolʲɛ̌nɔ/ - /kɔlèːnɔ/ <kolẹ́no>
+	>SLOVENIAN: */kolɛ̌nɔ/ - /kɔlèːnɔ/ <kolẹ́no>
 kolɛ̌no		Etymon
 STAGE 1: SOUTH SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
@@ -76,7 +76,8 @@ STAGE 2: SLOVENIAN
 kolʲɛ̌no > kolʲěno	/ɛ/ <ě> -> /e/
 kolʲěno > kolʲɛ̌no	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
 kolʲɛ̌no > kolʲɛ̌nɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
-kolʲɛ̌nɔ		Final form
+kolʲɛ̌nɔ > kolɛ̌nɔ	/nʲ, lʲ/ merged with /n, l/
+kolɛ̌nɔ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>SLOVENIAN: */kòːra/ - /skòːrja/ <skọ̄rja>
@@ -84,17 +85,6 @@ korǎ		Etymon
 STAGE 1: SLOVENIAN
 korǎ > kòːra	Pitch accent shifts
 kòːra		Final form
-
-"SUMMER_1": /lɛ̌to/ <lě̀to>
-	>SLOVENIAN: */lʲèːtɔ/ - /lɛ̀ːtɔ/ <lẹ́to>
-lɛ̌to		Etymon
-STAGE 1: SOUTH SLAVIC
-lɛ̌to > lʲɛ̌to	Palatalization of certain consonants before <ě> /ɛː/
-STAGE 2: SLOVENIAN
-lʲɛ̌to > lʲěto	/ɛ/ <ě> -> /e/
-lʲěto > lʲèːto	Pitch accent shifts
-lʲèːto > lʲèːtɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
-lʲèːtɔ		Final form
 
 "MILK_1": /melkǒ/ <melkò>
 	>SLOVENIAN: */mèːu̯kɔ/ - /mlèːkɔ/ <mlẹ́ko>
@@ -132,7 +122,7 @@ ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVENIAN
 ǒɡnʲ > ǒɡənʲ	Fleeting vowel epenthesis to break up consonant clusters
 ǒɡənʲ > òːɡənʲ	Pitch accent shifts
-òːɡənʲ > òːɡən	/nʲ/ merged with /n/
+òːɡənʲ > òːɡən	/nʲ, lʲ/ merged with /n, l/
 òːɡən		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
@@ -206,11 +196,12 @@ zèːlen > zèːlɛn	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in postt
 zèːlɛn		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
-	>SLOVENIAN: */zèːmlʲa/ - /zɛ̀ːmlja/ <zémlja>
+	>SLOVENIAN: */zèːmla/ - /zɛ̀ːmlja/ <zémlja>
 zemlʲǎ		Etymon
 STAGE 1: SLOVENIAN
 zemlʲǎ > zèːmlʲa	Pitch accent shifts
-zèːmlʲa		Final form
+zèːmlʲa > zèːmla	/nʲ, lʲ/ merged with /n, l/
+zèːmla		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>SLOVENIAN: */ʒə́ːlt/ - /ʒɔ́ːu̯t/ <žȏłt>
@@ -317,6 +308,18 @@ STAGE 2: SLOVENIAN
 lêd > léːd	Pitch accent shifts
 léːd > léːt	Final obstruent devoicing
 léːt		Final form
+
+"SUMMER_1": /lɛ̌to/ <lě̀to>
+	>SLOVENIAN: /lèːtɔ/ <lẹ́to> (5 changes)
+lɛ̌to		Etymon
+STAGE 1: SOUTH SLAVIC
+lɛ̌to > lʲɛ̌to	Palatalization of certain consonants before <ě> /ɛː/
+STAGE 2: SLOVENIAN
+lʲɛ̌to > lʲěto	/ɛ/ <ě> -> /e/
+lʲěto > lʲèːto	Pitch accent shifts
+lʲèːto > lʲèːtɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+lʲèːtɔ > lèːtɔ	/nʲ, lʲ/ merged with /n, l/
+lèːtɔ		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>SLOVENIAN: /líːst/ <lȋst> (2 changes)

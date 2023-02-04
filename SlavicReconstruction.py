@@ -469,8 +469,8 @@ def Slovenian(word):
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
-    #/nʲ/ merged with /n/
-    word.sub('nʲ', 'n', description='/nʲ/ merged with /n/')
+    #/nʲ, lʲ/ merged with /n, l/
+    word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
 
     #/l/ vocalizes to /u̯/ in syllable coda
     word.sub_syl(r'([aeɛəioɔu].*)l$', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')

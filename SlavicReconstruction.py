@@ -273,6 +273,13 @@ def Bulgarian(word):
         description='Mid vowels open'
     )
 
+    #Unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)ɔ'], #'(?<!ˈ)ɛ'
+        repls=['ɐ', 'o'], #'ɤ'
+        description='Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/'
+    )
+
     return word
 
 def Macedonian(word):

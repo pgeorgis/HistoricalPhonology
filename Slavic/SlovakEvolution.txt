@@ -1,4 +1,4 @@
-SLOVAK: 44.7% [21/47] (average 5.9 changes)
+SLOVAK: 46.8% [22/47] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -187,18 +187,6 @@ STAGE 3: SLOVAK
 raːdlo > raːdɫo	/l/ darkening
 raːdɫo > raːdɫɔ	/o/ -> /ɔ/
 raːdɫɔ		Final form
-
-"EIGHT_1": /osmĭ/ <osmь>
-	>SLOVAK: */ɔsm/ - /ɔsɛm/ <ɔsɛm>
-osmĭ		Etymon
-STAGE 1: WEST SLAVIC
-osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
-osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVAK
-osʲmʲ > osm	Loss of palatalization elsewhere
-osm > ɔsm	/o/ -> /ɔ/
-ɔsm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>SLOVAK: */pɛpɛɫ/ - /pɔpɔɫ/ <pɔpɔɫ>
@@ -474,6 +462,20 @@ ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /Ra�
 râstŭ > rastŭ	Loss of pitch accent
 rastŭ > rast	Loss of weak yers /ĭ, ŭ/ -> ∅
 rast		Final form
+
+"EIGHT_1": /osmĭ/ <osmь>
+	>SLOVAK: /ɔsɛm/ <osem> (7 changes)
+osmĭ		Etymon
+STAGE 1: WEST SLAVIC
+osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
+osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+osʲmʲ > osm	Loss of palatalization elsewhere
+osm > osem	Fleeting vowel epenthesis: CN# -> CeN#
+osem > osɛm	/e/ -> /ɛ/
+osɛm > ɔsɛm	/o/ -> /ɔ/
+ɔsɛm		Final form
 
 "FIVE_1": /pẽtĭ/ <pętь>
 	>SLOVAK: /pæc/ <pæc> (5 changes)

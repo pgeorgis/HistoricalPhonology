@@ -740,9 +740,8 @@ def Czech(word):
 def Slovak(word):
     word.set_stage('Slovak')
 
-    # #Fleeting vowel epenthesis to break up consonant clusters
-    # word.sub(r'(?<![aeɛiɨou]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
-    # word.sub(r'(?<![aeɛiɨou])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # Make fleeting vowel epenthesis stricter
+    word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, label='Fleeting vowel epenthesis: CN# -> CeN#')
 
     #Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
@@ -767,7 +766,7 @@ def Slovak(word):
 
 def Polish(word):
     word.set_stage('Polish')
-    
+
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')

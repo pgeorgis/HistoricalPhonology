@@ -30,21 +30,49 @@ def HavliksLaw(word):
 
     return weak, strong
 
-def TransformYers(form, weak_yer=None, strong_yer=None, type='ALL', exception=None, exc_repl=None):
-    weak, strong = HavliksLaw(form)
-    original = form[:]
-    form = list(form)
-    if type in ('ALL', 'WEAK'):
-        assert weak_yer is not None
-        for i in weak:
-            form[i-1] = weak_yer
-            form[i] = ''
-    if type in ('ALL', 'STRONG'):
-        assert strong_yer is not None
-        for i in strong:
-            form[i-1] = strong_yer
-            form[i] = ''
-    form = ''.join(form)
+def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', exception=None, exc_repl=None):
+    if type in ('WEAK', 'STRONG'):
+        weak, strong = HavliksLaw(form)
+        original = form[:]
+        form = list(form)
+        if type == 'WEAK':
+            assert weak_front is not None
+            assert weak_back is not None
+            for i in weak:
+                form[i-1] = ''
+                if form[i] == 'i':
+                    form[i] = weak_front
+                else: # form[i] == 'u'
+                    form[i] = weak_back
+        else: # type == 'STRONG'
+            assert strong_front is not None
+            assert strong_back is not None
+            for i in strong:
+                form[i-1] = ''
+                if form[i] == 'i':
+                    form[i] = strong_front
+                else: # form[i] == 'u'
+                    form[i] = strong_back 
+        form = ''.join(form)           
+    
+    elif type == 'ALL':
+        assert strong_front is not None
+        assert strong_back is not None
+        form = re.sub('ĭ', strong_front, form)
+        form = re.sub('ŭ', strong_back, form)
+        #weak? needed?
+
+    elif type == 'FRONT':
+        assert strong_front is not None
+        form = re.sub('ĭ', strong_front)
+    
+    elif type == 'BACK':
+        assert strong_back is not None
+        form = re.sub('ŭ', strong_back)
+
+    else:
+        raise ValueError(f'Error: type must be one of {"WEAK", "STRONG", "FRONT", "BACK", "ALL"}, not "{type}"!')
+    
     if exception:
         assert exc_repl
         for exc, repl in zip(exception, exc_repl):
@@ -52,12 +80,6 @@ def TransformYers(form, weak_yer=None, strong_yer=None, type='ALL', exception=No
                 if not re.search(exc, original):
                     form = re.sub(exc, repl, form)
     return form
-
-def TransformWeakYers(form, weak_yer, exception=None, exc_repl=None):
-    return TransformYers(form, type='WEAK', weak_yer=weak_yer, exception=exception, exc_repl=exc_repl)
-
-def TransformStrongYers(form, strong_yer, exception=None, exc_repl=None):
-    return TransformYers(form, type='STRONG', strong_yer=strong_yer, exception=exception, exc_repl=exc_repl)
 
 def NeostokavianShift(form):
     """Shift the pitch accent to the preceding syllabic unit"""
@@ -153,10 +175,14 @@ def EastSlavic(word):
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
 
     #Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, weak_yer='', strong_yer='ɨ', description='Strong yers become /ɨ/ and weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    
+    #Diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+    word.sub('[iu]̆j', 'ij', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/')
 
-    #Strong yers become /ɨ/
-    #word.transform(TransformStrongYers, strong_yer='ɨ', description='Strong yers become /ɨ/')
+    #Strong yers /ĭ, ŭ/ -> /e, o/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_front='e', strong_back='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e, o/')
 
     #Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
@@ -298,11 +324,8 @@ def SouthSlavic(word):
     word.sub('kʲ', 'ʦ')
     word.sub('ɡʲ', 'ʣ')
 
-    #Strong yers /ĭ, ŭ/ -> /ə/
-    word.transform(TransformStrongYers, strong_yer='ə', exception=[r'([ʒʃ])(ˈ?)ə', r'ə([̀́̂̌]ː?)l'], exc_repl=[r'\1\2o', r'o\1l'], description='Strong yers /ĭ, ŭ/ -> /ə~o/')
-    
     #Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
     #Simplification of consonant clusters
     #/tl, dl/ -> /l/
@@ -318,7 +341,7 @@ def SoutheastSlavic(word):
     word.set_stage('Southeast Slavic')
 
     #Pitch accent becomes stress accent
-    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+    word.sub(r'(.)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
@@ -333,6 +356,10 @@ def SoutheastSlavic(word):
 
 def Bulgarian(word):
     word.set_stage('Bulgarian')
+
+    #Strong yers /ĭ, ŭ/ -> /ɤ~e/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
     
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
@@ -359,6 +386,10 @@ def Bulgarian(word):
 def Macedonian(word):
     word.set_stage('Macedonian')
 
+    #Strong yers /ĭ, ŭ/ -> /o/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /o/')
+
     #/ɤ/ merged with /a/
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')
 
@@ -366,6 +397,10 @@ def Macedonian(word):
 
 def SouthwestSlavic(word):
     word.set_stage('Southwest Slavic')
+
+    #Strong yers /ĭ, ŭ/ -> /ə/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ə/')
 
     #Loss of palatalization except /lʲ, nʲ/
     word.sub('(?<![ln])ʲ', '', description='Loss of palatalization except /lʲ, nʲ/')
@@ -380,6 +415,10 @@ def SouthwestSlavic(word):
 
 def Slovenian(word):
     word.set_stage('Slovenian')
+
+    #Strong yers /ĭ, ŭ/ -> /e, o/
+    #type='ALL' because weak yers were already lost
+    #word.transform(TransformYers, strong_back='e', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e/')
 
     #/ɛ/ -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ <ě> -> /e/')
@@ -574,15 +613,14 @@ def WestSlavic(word):
     #Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
 
-    #Strong yers /ĭ, ŭ/ -> /e/
-    word.transform(TransformYers, strong_yer='ɛ', weak_yer='', description='Strong yers -> /ɛ/, weak yers -> ∅')
-    # word.transform(TransformStrongYers, strong_yer='ɛ', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
-
-    # #Loss of weak yers /ĭ, ŭ/
-    # word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
+    #Loss of weak yers /ĭ, ŭ/
+    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
     #Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], label='Final obstruent devoicing')
+
+    #Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
+    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
 
     return word
 
@@ -604,8 +642,9 @@ def CzechSlovak(word):
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
-    #Contraction of diphthongs /ej/ -> /iː/
-    word.sub('ɛj', 'iː', description='/ɛj/ -> /iː/')
+    #Strong yers /ĭ, ŭ/ -> /e/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='e', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e/')
 
     return word
 
@@ -678,6 +717,10 @@ def Slovak(word):
 
 def Polish(word):
     word.set_stage('Polish')
+
+    #Strong yers /ĭ, ŭ/ -> /e, o/
+    #type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
 
     #/õ/ -> /võ/ word-initially
     word.sub('^õ', 'võ', description='/õ/ -> /võ/ word-initially')

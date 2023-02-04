@@ -299,7 +299,7 @@ def SouthSlavic(word):
     word.sub('ɡʲ', 'ʣ')
 
     #Strong yers /ĭ, ŭ/ -> /ə/
-    word.transform(TransformStrongYers, strong_yer='ə', description='Strong yers /ĭ, ŭ/ -> /ə/')
+    word.transform(TransformStrongYers, strong_yer='ə', exception=[r'([ʒʃ])(ˈ?)ə', r'ə([̀́̂̌]ː?)l'], exc_repl=[r'\1\2o', r'o\1l'], description='Strong yers /ĭ, ŭ/ -> /ə~o/')
     
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformWeakYers, weak_yer='', description='Loss of weak yers: /ĭ, ŭ/ -> ∅')
@@ -475,7 +475,7 @@ def Slovenian(word):
     word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
 
     #/l/ vocalizes to /u̯/ in syllable coda
-    word.sub_syl(r'([aeɛəioɔu].*)l$', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
+    word.sub_syl(r'([aeɛəioɔu].*)l(?=.*$)', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
 
     return word
 

@@ -1,4 +1,4 @@
-MACEDONIAN: 11.1% [4/36] (average 4.8 changes)
+MACEDONIAN: 19.4% [7/36] (average 4.4 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bel/ <бел>
@@ -167,7 +167,7 @@ ôko > ˈoko	Pitch accent becomes stress accent
 ôlkŭtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
-lâkŭtĭ > lâkətĭ	Strong yers /ĭ, ŭ/ -> /ə/
+lâkŭtĭ > lâkətĭ	Strong yers /ĭ, ŭ/ -> /ə~o/
 lâkətĭ > lâkət	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
 lâkət > lˈakət	Pitch accent becomes stress accent
@@ -181,16 +181,6 @@ pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
 pêpel > pˈepel	Pitch accent becomes stress accent
 pˈepel		Final form
-
-"FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
-	>MACEDONIAN: */pˈəln/ - /poln/ <полн>
-pĭ̌lnŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pĭ̌lnŭ > pə̌lnŭ	Strong yers /ĭ, ŭ/ -> /ə/
-pə̌lnŭ > pə̌ln	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-pə̌ln > pˈəln	Pitch accent becomes stress accent
-pˈəln		Final form
 
 "HAND_1": /rõkǎ/ <rǫkà>
 	>MACEDONIAN: */rakˈa/ - /raka/ <raka>
@@ -225,22 +215,12 @@ sˈux		Final form
 	>MACEDONIAN: */sˈərʦe/ - /sr̩ʦe/ <sr̩ʦe>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: SOUTH SLAVIC
-sĭ̂rdĭʦe > sə̂rdĭʦe	Strong yers /ĭ, ŭ/ -> /ə/
+sĭ̂rdĭʦe > sə̂rdĭʦe	Strong yers /ĭ, ŭ/ -> /ə~o/
 sə̂rdĭʦe > sə̂rdʦe	Loss of weak yers: /ĭ, ŭ/ -> ∅
 sə̂rdʦe > sə̂rʦe	/tʦ, dʦ/ -> /ʦ/
 STAGE 2: SOUTHEAST SLAVIC
 sə̂rʦe > sˈərʦe	Pitch accent becomes stress accent
 sˈərʦe		Final form
-
-"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>MACEDONIAN: */teʒək/ - /teʒok/ <teʒok>
-tẽʒĭkŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-tẽʒĭkŭ > tẽʒəkŭ	Strong yers /ĭ, ŭ/ -> /ə/
-tẽʒəkŭ > tẽʒək	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-tẽʒək > teʒək	Vowel denasalization: /ẽ/ -> /e/
-teʒək		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>MACEDONIAN: */ustˈa/ - /usta/ <usta>
@@ -281,16 +261,6 @@ STAGE 1: SOUTHEAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
-"YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
-	>MACEDONIAN: */ʒˈəlt/ - /ʒˈolt/ <жолт>
-ʒĭ̂ltŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ʒĭ̂ltŭ > ʒə̂ltŭ	Strong yers /ĭ, ŭ/ -> /ə/
-ʒə̂ltŭ > ʒə̂lt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-ʒə̂lt > ʒˈəlt	Pitch accent becomes stress accent
-ʒˈəlt		Final form
-
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
 	>MACEDONIAN: /dˈevet/ <девет> (3 changes)
 dêvẽtĭ		Etymon
@@ -323,6 +293,26 @@ STAGE 2: SOUTHEAST SLAVIC
 râst > rˈast	Pitch accent becomes stress accent
 rˈast		Final form
 
+"FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
+	>MACEDONIAN: /pˈoln/ <полн> (3 changes)
+pĭ̌lnŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pĭ̌lnŭ > pǒlnŭ	Strong yers /ĭ, ŭ/ -> /ə~o/
+pǒlnŭ > pǒln	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+pǒln > pˈoln	Pitch accent becomes stress accent
+pˈoln		Final form
+
+"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
+	>MACEDONIAN: /teʒok/ <тежок> (3 changes)
+tẽʒĭkŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tẽʒĭkŭ > tẽʒokŭ	Strong yers /ĭ, ŭ/ -> /ə~o/
+tẽʒokŭ > tẽʒok	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+tẽʒok > teʒok	Vowel denasalization: /ẽ/ -> /e/
+teʒok		Final form
+
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>MACEDONIAN: /zˈap/ <заб> (5 changes)
 zõ̂bŭ		Etymon
@@ -335,3 +325,13 @@ zˈɤb > zˈɤp	Final obstruent devoicing
 STAGE 3: MACEDONIAN
 zˈɤp > zˈap	/ɤ/ merged with /a/
 zˈap		Final form
+
+"YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
+	>MACEDONIAN: /ʒˈolt/ <жолт> (3 changes)
+ʒĭ̂ltŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ʒĭ̂ltŭ > ʒôltŭ	Strong yers /ĭ, ŭ/ -> /ə~o/
+ʒôltŭ > ʒôlt	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ʒôlt > ʒˈolt	Pitch accent becomes stress accent
+ʒˈolt		Final form

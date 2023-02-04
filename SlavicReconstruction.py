@@ -347,6 +347,9 @@ def Slovenian(word):
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
+    #/l/ vocalizes to /u̯/ in syllable coda
+    word.sub_syl(r'([aeɛəioɔu].*)l$', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
+
     return word
 
 def Kajkavian(word):

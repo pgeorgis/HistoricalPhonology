@@ -1,14 +1,16 @@
-SLOVENIAN: 7.1% [3/42] (average 3.3 changes)
+SLOVENIAN: 9.5% [4/42] (average 3.5 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
-	>SLOVENIAN: */bɛ̌ːl/ - /bɛ̀ːu̯/ <bẹ́ł>
+	>SLOVENIAN: */bɛ̌ːu̯/ - /bɛ̀ːu̯/ <bẹ́ł>
 bɛ̌ːlŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 bɛ̌ːlŭ > bʲɛ̌ːlŭ	Palatalization of certain consonants before <ě> /ɛː/
 bʲɛ̌ːlŭ > bʲɛ̌ːl	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 bʲɛ̌ːl > bɛ̌ːl	Loss of palatalization except /lʲ, nʲ/
-bɛ̌ːl		Final form
+STAGE 3: SLOVENIAN
+bɛ̌ːl > bɛ̌ːu̯	/l/ vocalizes to /u̯/ in syllable coda
+bɛ̌ːu̯		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧeloʋɛːk/ - /ʧlóːʋɛk/ <člóvek>
@@ -84,11 +86,13 @@ jẽzik > jɛːzik	Vowel denasalization: /ẽ/ -> /ɛː/
 jɛːzik		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>SLOVENIAN: */ɡolʋá/ - /ɡlàːʋa/ <ɡlàːʋa>
+	>SLOVENIAN: */ɡou̯ʋá/ - /ɡlàːʋa/ <ɡlàːʋa>
 ɡolvá		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 ɡolvá > ɡolʋá	/v/ -> /ʋ/
-ɡolʋá		Final form
+STAGE 2: SLOVENIAN
+ɡolʋá > ɡou̯ʋá	/l/ vocalizes to /u̯/ in syllable coda
+ɡou̯ʋá		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>SLOVENIAN: */zʋeːzdǎ/ - /zʋɛ̀ːzda/ <zʋɛ̀ːzda>
@@ -202,15 +206,6 @@ STAGE 1: SOUTH SLAVIC
 osmĭ > osm	Loss of weak yers: /ĭ, ŭ/ -> ∅
 osm		Final form
 
-"ASH_1": /pêpelŭ/ <pȅpelъ>
-	>SLOVENIAN: */pepéːl/ - /pɛpɛ̀ːu̯/ <pɛpɛ̀ːu̯>
-pêpelŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVENIAN
-pêpel > pepéːl	Pitch accent shifts
-pepéːl		Final form
-
 "FIVE_1": /pẽtĭ/ <pętь>
 	>SLOVENIAN: */pɛːt/ - /péːt/ <pẹ̑t>
 pẽtĭ		Etymon
@@ -318,15 +313,17 @@ ûːxo > uːxóː	Pitch accent shifts
 uːxóː		Final form
 
 "COLD_2": /xoldĭnŭ/ <xoldьnъ>
-	>SLOVENIAN: */xoldən/ - /xlàːdən/ <hlȃdən>
+	>SLOVENIAN: */xou̯dən/ - /xlàːdən/ <hlȃdən>
 xoldĭnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 xoldĭnŭ > xoldənŭ	Strong yers /ĭ, ŭ/ -> /ə/
 xoldənŭ > xoldən	Loss of weak yers: /ĭ, ŭ/ -> ∅
-xoldən		Final form
+STAGE 2: SLOVENIAN
+xoldən > xou̯dən	/l/ vocalizes to /u̯/ in syllable coda
+xou̯dən		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
-	>SLOVENIAN: */zelɛ̌n/ - /zɛlɛ́n/ <zɛlɛ́n>
+	>SLOVENIAN: */zelɛ̌n/ - /zɛlɛ́n/ <zelȅn>
 zelěnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 zelěnŭ > zelěn	Loss of weak yers: /ĭ, ŭ/ -> ∅
@@ -365,6 +362,16 @@ ôko		Etymon
 STAGE 1: SLOVENIAN
 ôko > okóː	Pitch accent shifts
 okóː		Final form
+
+"ASH_1": /pêpelŭ/ <pȅpelъ>
+	>SLOVENIAN: /pepéːu̯/ <pepẹ̑ł> (3 changes)
+pêpelŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pêpelŭ > pêpel	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+pêpel > pepéːl	Pitch accent shifts
+pepéːl > pepéːu̯	/l/ vocalizes to /u̯/ in syllable coda
+pepéːu̯		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>SLOVENIAN: /zóːp/ <zọ̑b> (4 changes)

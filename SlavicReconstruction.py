@@ -307,6 +307,9 @@ def SouthwestSlavic(word):
 def Slovenian(word):
     word.set_stage('Slovenian')
 
+    #/ɛ/ -> /e/
+    word.sub('ɛ', 'e', description='/ɛ/ <ě> -> /e/')
+
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
     word.sub(r'ẽ([̀́̂̌])?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')

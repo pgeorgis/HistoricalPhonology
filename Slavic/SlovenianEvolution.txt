@@ -1,7 +1,7 @@
-SLOVENIAN: 38.1% [16/42] (average 3.0 changes)
+SLOVENIAN: 45.2% [19/42] (average 3.6 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
-	>SLOVENIAN: */bɛ́ːu̯/ - /bɛ̀ːu̯/ <bẹ́ł>
+	>SLOVENIAN: */béːu̯/ - /bèːu̯/ <bẹ́ł>
 bɛ̌ːlŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 bɛ̌ːlŭ > bʲɛ̌ːlŭ	Palatalization of certain consonants before <ě> /ɛː/
@@ -9,12 +9,13 @@ bʲɛ̌ːlŭ > bʲɛ̌ːl	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 bʲɛ̌ːl > bɛ̌ːl	Loss of palatalization except /lʲ, nʲ/
 STAGE 3: SLOVENIAN
-bɛ̌ːl > bɛ́ːl	Pitch accent shifts
-bɛ́ːl > bɛ́ːu̯	/l/ vocalizes to /u̯/ in syllable coda
-bɛ́ːu̯		Final form
+bɛ̌ːl > běːl	/ɛ/ <ě> -> /e/
+běːl > béːl	Pitch accent shifts
+béːl > béːu̯	/l/ vocalizes to /u̯/ in syllable coda
+béːu̯		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>SLOVENIAN: */ʧeloʋɛk/ - /ʧlóːʋɛk/ <člóvek>
+	>SLOVENIAN: */ʧeloʋek/ - /ʧlóːʋɛk/ <člóvek>
 ʧelovɛːkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʧelovɛːkŭ > ʧelovʲɛːkŭ	Palatalization of certain consonants before <ě> /ɛː/
@@ -23,8 +24,9 @@ STAGE 2: SOUTHWEST SLAVIC
 ʧelovʲɛːk > ʧelovɛːk	Loss of palatalization except /lʲ, nʲ/
 ʧelovɛːk > ʧeloʋɛːk	/v/ -> /ʋ/
 STAGE 3: SLOVENIAN
-ʧeloʋɛːk > ʧeloʋɛk	Loss of vowel length distinction in unstressed syllables
-ʧeloʋɛk		Final form
+ʧeloʋɛːk > ʧeloʋeːk	/ɛ/ <ě> -> /e/
+ʧeloʋeːk > ʧeloʋek	Loss of vowel length distinction in unstressed syllables
+ʧeloʋek		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>SLOVENIAN: */derʋóː/ - /drɛʋóː/ <drevọ̑>
@@ -77,27 +79,14 @@ STAGE 2: SLOVENIAN
 ɡolʋá > ɡou̯ʋá	/l/ vocalizes to /u̯/ in syllable coda
 ɡou̯ʋá		Final form
 
-"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>SLOVENIAN: */zʋɛ̀ːzda/ - /zʋèːzda/ <zvẹ́zda>
-ɡvɛːzdǎ		Etymon
-STAGE 1: SOUTH SLAVIC
-ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization of certain consonants before <ě> /ɛː/
-ɡvʲɛːzdǎ > ɡʲvʲɛːzdǎ	Palatal assimilation: CCʲ -> CʲCʲ
-ɡʲvʲɛːzdǎ > ʣvʲɛːzdǎ	/ɡʲ/ -> /ʣ/
-STAGE 2: SOUTHWEST SLAVIC
-ʣvʲɛːzdǎ > ʣvɛːzdǎ	Loss of palatalization except /lʲ, nʲ/
-ʣvɛːzdǎ > zvɛːzdǎ	/ʣ/ -> /z/
-zvɛːzdǎ > zʋɛːzdǎ	/v/ -> /ʋ/
-STAGE 3: SLOVENIAN
-zʋɛːzdǎ > zʋɛ̀ːzda	Pitch accent shifts
-zʋɛ̀ːzda		Final form
-
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
 	>SLOVENIAN: */kolʲɛ̌nɔ/ - /kɔlɛ̀ːnɔ/ <kɔlɛ̀ːnɔ>
 kolɛ̌no		Etymon
 STAGE 1: SOUTH SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
 STAGE 2: SLOVENIAN
+kolʲɛ̌no > kolʲěno	/ɛ/ <ě> -> /e/
+kolʲěno > kolʲɛ̌no	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
 kolʲɛ̌no > kolʲɛ̌nɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
 kolʲɛ̌nɔ		Final form
 
@@ -108,27 +97,14 @@ STAGE 1: SLOVENIAN
 korǎ > kòːra	Pitch accent shifts
 kòːra		Final form
 
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>SLOVENIAN: */ʦʋɛ́ːt/ - /ʦʋéːt/ <ʦʋéːt>
-kvɛ̂ːtŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization of certain consonants before <ě> /ɛː/
-kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
-kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
-ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHWEST SLAVIC
-ʦvʲɛ̂ːt > ʦvɛ̂ːt	Loss of palatalization except /lʲ, nʲ/
-ʦvɛ̂ːt > ʦʋɛ̂ːt	/v/ -> /ʋ/
-STAGE 3: SLOVENIAN
-ʦʋɛ̂ːt > ʦʋɛ́ːt	Pitch accent shifts
-ʦʋɛ́ːt		Final form
-
 "SUMMER_1": /lɛ́to/ <lě̀to>
 	>SLOVENIAN: */lʲɛ́tɔ/ - /lɛ̀ːtɔ/ <lẹ́to>
 lɛ́to		Etymon
 STAGE 1: SOUTH SLAVIC
 lɛ́to > lʲɛ́to	Palatalization of certain consonants before <ě> /ɛː/
 STAGE 2: SLOVENIAN
+lʲɛ́to > lʲéto	/ɛ/ <ě> -> /e/
+lʲéto > lʲɛ́to	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
 lʲɛ́to > lʲɛ́tɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
 lʲɛ́tɔ		Final form
 
@@ -195,17 +171,6 @@ pə̌lnŭ > pə̌ln	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVENIAN
 pə̌ln > pə́ln	Pitch accent shifts
 pə́ln		Final form
-
-"RIVER_1": /rɛːkǎ/ <rěkà>
-	>SLOVENIAN: */rɛ̀ːka/ - /rèːka/ <rẹ́ka>
-rɛːkǎ		Etymon
-STAGE 1: SOUTH SLAVIC
-rɛːkǎ > rʲɛːkǎ	Palatalization of certain consonants before <ě> /ɛː/
-STAGE 2: SOUTHWEST SLAVIC
-rʲɛːkǎ > rɛːkǎ	Loss of palatalization except /lʲ, nʲ/
-STAGE 3: SLOVENIAN
-rɛːkǎ > rɛ̀ːka	Pitch accent shifts
-rɛ̀ːka		Final form
 
 "HAND_1": /rõkǎ/ <rǫkà>
 	>SLOVENIAN: */ròːka/ - /rɔ̀ːka/ <róka>
@@ -285,6 +250,22 @@ dêʋẽt > dêʋɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
 dêʋɛːt > deʋɛ́ːt	Pitch accent shifts
 deʋɛ́ːt		Final form
 
+"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
+	>SLOVENIAN: /zʋèːzda/ <zvẹ́zda> (8 changes)
+ɡvɛːzdǎ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization of certain consonants before <ě> /ɛː/
+ɡvʲɛːzdǎ > ɡʲvʲɛːzdǎ	Palatal assimilation: CCʲ -> CʲCʲ
+ɡʲvʲɛːzdǎ > ʣvʲɛːzdǎ	/ɡʲ/ -> /ʣ/
+STAGE 2: SOUTHWEST SLAVIC
+ʣvʲɛːzdǎ > ʣvɛːzdǎ	Loss of palatalization except /lʲ, nʲ/
+ʣvɛːzdǎ > zvɛːzdǎ	/ʣ/ -> /z/
+zvɛːzdǎ > zʋɛːzdǎ	/v/ -> /ʋ/
+STAGE 3: SLOVENIAN
+zʋɛːzdǎ > zʋeːzdǎ	/ɛ/ <ě> -> /e/
+zʋeːzdǎ > zʋèːzda	Pitch accent shifts
+zʋèːzda		Final form
+
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>SLOVENIAN: /krìːlɔ/ <krílo> (3 changes)
 kriːdlǒ		Etymon
@@ -303,6 +284,22 @@ krɨ̂ː > krîː	/ɨ/ -> /i/
 STAGE 2: SLOVENIAN
 krîː > kríː	Pitch accent shifts
 kríː		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>SLOVENIAN: /ʦʋéːt/ <cvẹ̑t> (8 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization of certain consonants before <ě> /ɛː/
+kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
+kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
+ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+ʦvʲɛ̂ːt > ʦvɛ̂ːt	Loss of palatalization except /lʲ, nʲ/
+ʦvɛ̂ːt > ʦʋɛ̂ːt	/v/ -> /ʋ/
+STAGE 3: SLOVENIAN
+ʦʋɛ̂ːt > ʦʋêːt	/ɛ/ <ě> -> /e/
+ʦʋêːt > ʦʋéːt	Pitch accent shifts
+ʦʋéːt		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>SLOVENIAN: /léːt/ <lẹ̑d> (3 changes)
@@ -349,6 +346,18 @@ pə̌sŭ > pə̌s	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVENIAN
 pə̌s > pə́s	Pitch accent shifts
 pə́s		Final form
+
+"RIVER_1": /rɛːkǎ/ <rěkà>
+	>SLOVENIAN: /rèːka/ <rẹ́ka> (4 changes)
+rɛːkǎ		Etymon
+STAGE 1: SOUTH SLAVIC
+rɛːkǎ > rʲɛːkǎ	Palatalization of certain consonants before <ě> /ɛː/
+STAGE 2: SOUTHWEST SLAVIC
+rʲɛːkǎ > rɛːkǎ	Loss of palatalization except /lʲ, nʲ/
+STAGE 3: SLOVENIAN
+rɛːkǎ > reːkǎ	/ɛ/ <ě> -> /e/
+reːkǎ > rèːka	Pitch accent shifts
+rèːka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>SLOVENIAN: /rìːba/ <ríba> (2 changes)

@@ -19,12 +19,13 @@ class Word:
         self.n_transforms = 0
         self.n_changes = 0
         self.transforms = {}
+        self.illegal_sequences = {}
         self.rules = {}
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         
-    def add_form(self, new_form, description='', apply_rules=True):
+    def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True):
         self.n_transforms += 1
         self.transforms[self.n_transforms] = description, self.form, new_form
         if new_form != self.form:
@@ -34,22 +35,10 @@ class Word:
         self.form = new_form
         if self.stage != '':
             self.stages[self.stage].append(new_form)
+        if resolve_illegal_seqs:
+            self.resolve_illegal_sequences()
         if apply_rules:
-            for index in sorted(self.rules.keys()):
-                rule_type = self.rules[index][0]
-                if rule_type == 'TRANSFORM':
-                    func, label, kwargs = self.rules[index][1:]
-                    self.transform(func, apply_rules=False, description=label, **kwargs)
-                else: # rule_type = 'PATTERN'
-                    pattern_repl, label, kwargs = self.rules[index][1:]
-                    self.multisub(
-                        patterns=pattern_repl.keys(),
-                        repls=pattern_repl.values(),
-                        description=label,
-                        apply_rules=False,
-                        **kwargs
-                    )
-
+            self.apply_rules()
     
     def getNchanges(self):
         n_changes = 1
@@ -68,7 +57,7 @@ class Word:
         new_form = func(form, **kwargs)
         self.add_form(new_form, description, apply_rules=apply_rules)
 
-    def sub(self, pattern, repl, description='', exception=None, apply_rules=True):
+    def sub(self, pattern, repl, description='', exception=None, resolve_illegal_seqs=True, apply_rules=True):
         form = self.forms[-1]
         matches = re.findall(pattern, form) 
         new_form = re.sub(pattern, repl, form)
@@ -94,7 +83,7 @@ class Word:
             matches = ', '.join(set(m))
             description = f'/{matches}/ -> /{repl}/'
 
-        self.add_form(new_form, description, apply_rules=apply_rules)
+        self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules)
     
     def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, apply_rules=True, **kwargs):
         """Performs substitution only in open/closed syllables
@@ -208,8 +197,40 @@ class Word:
         else:
             raise ValueError('Error in rule "{label}": must provide either a transformation or a pattern with replacements!')
 
+    def apply_rules(self):
+        for index in sorted(self.rules.keys()):
+            rule_type = self.rules[index][0]
+            if rule_type == 'TRANSFORM':
+                func, label, kwargs = self.rules[index][1:]
+                self.transform(func, apply_rules=False, description=label, **kwargs)
+            else: # rule_type = 'PATTERN'
+                pattern_repl, label, kwargs = self.rules[index][1:]
+                self.multisub(
+                    patterns=pattern_repl.keys(),
+                    repls=pattern_repl.values(),
+                    description=label,
+                    apply_rules=False,
+                    **kwargs
+                )
 
-        #self.rules[label] = transformation
+    def add_illegal_sequence(self, pattern, repl, label, immediate=True):
+        if immediate:
+            # self.multisub(patterns=patterns, repls=repls, description=label)
+            self.sub(pattern, repl, description=label)
+        
+        # Compile patterns and replacements
+        #for pattern, repl in zip(patterns, repls):
+        pattern = re.compile(pattern)
+        #repl = re.compile(repl)
+        self.illegal_sequences[(pattern, repl)] = label
+
+    def resolve_illegal_sequences(self):
+        for pattern, repl in self.illegal_sequences.keys():
+            label = self.illegal_sequences[(pattern, repl)]
+            form = self.forms[-1]
+            new_form = pattern.sub(repl, form)
+            self.add_form(new_form, description=label, resolve_illegal_seqs=False, apply_rules=False)
+            #sub(pattern, repl, description=label, resolve_illegal_seqs=False)
 
     def trace_changes(self):
         if len(self.forms) < 2:

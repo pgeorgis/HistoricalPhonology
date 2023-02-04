@@ -454,9 +454,9 @@ def Slovenian(word):
     word.sub('c', 'ʧ')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', label='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', label='Fleeting vowel epenthesis to break up consonant clusters')
+    
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
     word.sub(r'ẽ([̀́̂̌])?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')

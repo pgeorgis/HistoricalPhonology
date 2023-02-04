@@ -1,7 +1,7 @@
-MACEDONIAN: 19.4% [7/36] (average 4.4 changes)
+MACEDONIAN: 30.2% [13/43] (average 3.8 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
-	>MACEDONIAN: */bʲˈɛl/ - /bel/ <бел>
+	>MACEDONIAN: */bʲˈɛl/ - /bˈel/ <бел>
 bɛ̌ːlŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 bɛ̌ːlŭ > bʲɛ̌ːlŭ	Palatalization of certain consonants before <ě> /ɛː/
@@ -12,7 +12,7 @@ bʲˈɛːl > bʲˈɛl	Loss of vowel length
 bʲˈɛl		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>MACEDONIAN: */ʧelovʲɛk/ - /ʧojek/ <човек>
+	>MACEDONIAN: */ʧelovʲɛk/ - /ʧˈovek/ <човек>
 ʧelovɛːkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ʧelovɛːkŭ > ʧelovʲɛːkŭ	Palatalization of certain consonants before <ě> /ɛː/
@@ -22,7 +22,7 @@ STAGE 2: SOUTHEAST SLAVIC
 ʧelovʲɛk		Final form
 
 "GOOD_1": /dóbrŭ/ <dòbrъ>
-	>MACEDONIAN: */dˈobr/ - /dober/ <dober>
+	>MACEDONIAN: */dˈobr/ - /dˈobar/ <добар>
 dóbrŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 dóbrŭ > dóbr	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -31,7 +31,7 @@ dóbr > dˈobr	Pitch accent becomes stress accent
 dˈobr		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
-	>MACEDONIAN: */dˈrvo/ - /dr̩vo/ <dr̩vo>
+	>MACEDONIAN: */dˈrvo/ - /dˈr̩vo/ <дрво>
 drŭ̂vo		Etymon
 STAGE 1: SOUTH SLAVIC
 drŭ̂vo > dr̂vo	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -39,8 +39,17 @@ STAGE 2: SOUTHEAST SLAVIC
 dr̂vo > dˈrvo	Pitch accent becomes stress accent
 dˈrvo		Final form
 
+"LAKE_1": /êzero/ <ȅzero>
+	>MACEDONIAN: */jˈezero/ - /ˈezero/ <езеро>
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTHEAST SLAVIC
+jêzero > jˈezero	Pitch accent becomes stress accent
+jˈezero		Final form
+
 "TONGUE_1": /ẽzɨ̌kŭ/ <ęzỳkъ>
-	>MACEDONIAN: */jezˈik/ - /jazik/ <jazik>
+	>MACEDONIAN: */jezˈik/ - /jˈazik/ <јазик>
 ẽzɨ̌kŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
@@ -58,14 +67,14 @@ jezˈik		Final form
 ɡodina		Final form
 
 "HEAD_1": /ɡolvá/ <golvà>
-	>MACEDONIAN: */ɡolvˈa/ - /ɡlava/ <ɡlava>
+	>MACEDONIAN: */ɡolvˈa/ - /ɡlˈava/ <глава>
 ɡolvá		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
 ɡolvˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>MACEDONIAN: */ʣvʲɛzdˈa/ - /ʣvezda/ <ʣvezda>
+	>MACEDONIAN: */ʣvʲɛzdˈa/ - /ʣvˈezda/ <ѕвезда>
 ɡvɛːzdǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization of certain consonants before <ě> /ɛː/
@@ -77,7 +86,7 @@ STAGE 2: SOUTHEAST SLAVIC
 ʣvʲɛzdˈa		Final form
 
 "KNEE_1": /kolɛ̌no/ <kolě̀no>
-	>MACEDONIAN: */kolʲˈɛno/ - /koʎeno/ <koʎeno>
+	>MACEDONIAN: */kolʲˈɛno/ - /kˈoleno/ <колено>
 kolɛ̌no		Etymon
 STAGE 1: SOUTH SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
@@ -86,14 +95,24 @@ kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
 kolʲˈɛno		Final form
 
 "BARK_1": /korǎ/ <korà>
-	>MACEDONIAN: */korˈa/ - /kora/ <kora>
+	>MACEDONIAN: */korˈa/ - /kˈora/ <кора>
 korǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 korǎ > korˈa	Pitch accent becomes stress accent
 korˈa		Final form
 
+"WING_1": /kriːdlǒ/ <krīdlò>
+	>MACEDONIAN: */krilˈo/ - /krˈilo/ <крило>
+kriːdlǒ		Etymon
+STAGE 1: SOUTH SLAVIC
+kriːdlǒ > kriːlǒ	/tl, dl/ -> /l/
+STAGE 2: SOUTHEAST SLAVIC
+kriːlǒ > kriːlˈo	Pitch accent becomes stress accent
+kriːlˈo > krilˈo	Loss of vowel length
+krilˈo		Final form
+
 "BLOOD_1": /krɨ̂ː/ <kry̑>
-	>MACEDONIAN: */krˈi/ - /kr̩f/ <kr̩f>
+	>MACEDONIAN: */krˈi/ - /kˈr̩f/ <крв>
 krɨ̂ː		Etymon
 STAGE 1: SOUTH SLAVIC
 krɨ̂ː > krîː	/ɨ/ -> /i/
@@ -101,6 +120,19 @@ STAGE 2: SOUTHEAST SLAVIC
 krîː > krˈiː	Pitch accent becomes stress accent
 krˈiː > krˈi	Loss of vowel length
 krˈi		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>MACEDONIAN: */ʦvʲˈɛt/ - /ʦvˈet/ <цвет>
+kvɛ̂ːtŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization of certain consonants before <ě> /ɛː/
+kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
+kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
+ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ʦvʲɛ̂ːt > ʦvʲˈɛːt	Pitch accent becomes stress accent
+ʦvʲˈɛːt > ʦvʲˈɛt	Loss of vowel length
+ʦvʲˈɛt		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>MACEDONIAN: */lʲˈɛto/ - /lˈeto/ <лето>
@@ -118,27 +150,8 @@ STAGE 1: SOUTHEAST SLAVIC
 melkǒ > melkˈo	Pitch accent becomes stress accent
 melkˈo		Final form
 
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>MACEDONIAN: */lˈist/ - /ʎis/ <ʎis>
-lîːstŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-lîːstŭ > lîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-lîːst > lˈiːst	Pitch accent becomes stress accent
-lˈiːst > lˈist	Loss of vowel length
-lˈist		Final form
-
-"NIGHT_1": /nócĭ/ <nòťь>
-	>MACEDONIAN: */nˈoc/ - /noc/ <ноќ>
-nócĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-nócĭ > nóc	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-nóc > nˈoc	Pitch accent becomes stress accent
-nˈoc		Final form
-
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>MACEDONIAN: */ˈobolk/ - /oblak/ <oblak>
+	>MACEDONIAN: */ˈobolk/ - /ˈoblak/ <облак>
 ôbolkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -147,7 +160,7 @@ ôbolk > ˈobolk	Pitch accent becomes stress accent
 ˈobolk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>MACEDONIAN: */ˈoɡnʲ/ - /oɡan/ <oɡan>
+	>MACEDONIAN: */ˈoɡnʲ/ - /ˈoɡan/ <оган>
 ǒɡnʲĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -155,15 +168,8 @@ STAGE 2: SOUTHEAST SLAVIC
 ǒɡnʲ > ˈoɡnʲ	Pitch accent becomes stress accent
 ˈoɡnʲ		Final form
 
-"EYE_1": /ôko/ <ȍko>
-	>MACEDONIAN: */ˈoko/ - /oko/ <oko>
-ôko		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-ôko > ˈoko	Pitch accent becomes stress accent
-ˈoko		Final form
-
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>MACEDONIAN: */lˈakot/ - /ɫakt/ <лакт>
+	>MACEDONIAN: */lˈakot/ - /ɫˈakt/ <лакт>
 ôlkŭtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
@@ -174,17 +180,24 @@ STAGE 3: MACEDONIAN
 lˈakŭt > lˈakot	Strong yers /ĭ, ŭ/ -> /o/
 lˈakot		Final form
 
-"ASH_1": /pêpelŭ/ <pȅpelъ>
-	>MACEDONIAN: */pˈepel/ - /pepel/ <pepel>
-pêpelŭ		Etymon
+"EIGHT_1": /osmĭ/ <osmь>
+	>MACEDONIAN: */osm/ - /ˈosum/ <осум>
+osmĭ		Etymon
 STAGE 1: SOUTH SLAVIC
-pêpelŭ > pêpel	Loss of weak yers /ĭ, ŭ/ -> ∅
+osmĭ > osm	Loss of weak yers /ĭ, ŭ/ -> ∅
+osm		Final form
+
+"FIVE_1": /pẽtĭ/ <pętь>
+	>MACEDONIAN: */pet/ - /pˈet/ <пет>
+pẽtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pẽtĭ > pẽt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-pêpel > pˈepel	Pitch accent becomes stress accent
-pˈepel		Final form
+pẽt > pet	Vowel denasalization: /ẽ/ -> /e/
+pet		Final form
 
 "HAND_1": /rõkǎ/ <rǫkà>
-	>MACEDONIAN: */rakˈa/ - /raka/ <raka>
+	>MACEDONIAN: */rakˈa/ - /rˈaka/ <рака>
 rõkǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 rõkǎ > rõkˈa	Pitch accent becomes stress accent
@@ -193,17 +206,8 @@ STAGE 2: MACEDONIAN
 rɤkˈa > rakˈa	/ɤ/ merged with /a/
 rakˈa		Final form
 
-"FISH_1": /rɨ̌ba/ <rỳba>
-	>MACEDONIAN: */rˈiba/ - /riba/ <риба>
-rɨ̌ba		Etymon
-STAGE 1: SOUTH SLAVIC
-rɨ̌ba > rǐba	/ɨ/ -> /i/
-STAGE 2: SOUTHEAST SLAVIC
-rǐba > rˈiba	Pitch accent becomes stress accent
-rˈiba		Final form
-
 "DRY_1": /sûːxŭ/ <sȗxъ>
-	>MACEDONIAN: */sˈux/ - /suf/ <suf>
+	>MACEDONIAN: */sˈux/ - /sˈuf/ <сув>
 sûːxŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 sûːxŭ > sûːx	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -213,7 +217,7 @@ sˈuːx > sˈux	Loss of vowel length
 sˈux		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>MACEDONIAN: */sˈorʦe/ - /sr̩ʦe/ <sr̩ʦe>
+	>MACEDONIAN: */sˈorʦe/ - /sˈr̩ʦe/ <срце>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: SOUTH SLAVIC
 sĭ̂rdĭʦe > sĭ̂rdʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -224,8 +228,19 @@ STAGE 3: MACEDONIAN
 sˈĭrʦe > sˈorʦe	Strong yers /ĭ, ŭ/ -> /o/
 sˈorʦe		Final form
 
+"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
+	>MACEDONIAN: */teʒok/ - /tˈeʒok/ <тежок>
+tẽʒĭkŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tẽʒĭkŭ > tẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+tẽʒĭk > teʒĭk	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: MACEDONIAN
+teʒĭk > teʒok	Strong yers /ĭ, ŭ/ -> /o/
+teʒok		Final form
+
 "MOUTH_1": /uːstǎ/ <ūstà>
-	>MACEDONIAN: */ustˈa/ - /usta/ <usta>
+	>MACEDONIAN: */ustˈa/ - /ˈusta/ <уста>
 uːstǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 uːstǎ > uːstˈa	Pitch accent becomes stress accent
@@ -233,7 +248,7 @@ uːstˈa > ustˈa	Loss of vowel length
 ustˈa		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
-	>MACEDONIAN: */ˈuxo/ - /uvo/ <uvo>
+	>MACEDONIAN: */ˈuxo/ - /ˈuvo/ <уво>
 ûːxo		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 ûːxo > ˈuːxo	Pitch accent becomes stress accent
@@ -241,7 +256,7 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 ˈuxo		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
-	>MACEDONIAN: */zelˈen/ - /zeʎen/ <zeʎen>
+	>MACEDONIAN: */zelˈen/ - /zˈɛlɛn/ <зелен>
 zelěnŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 zelěnŭ > zelěn	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -263,6 +278,16 @@ STAGE 1: SOUTHEAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
+"TEN_1": /dêsẽtĭ/ <dȅsętь>
+	>MACEDONIAN: /dˈeset/ <десет> (3 changes)
+dêsẽtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dêsẽtĭ > dêsẽt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dêsẽt > dˈesẽt	Pitch accent becomes stress accent
+dˈesẽt > dˈeset	Vowel denasalization: /ẽ/ -> /e/
+dˈeset		Final form
+
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
 	>MACEDONIAN: /dˈevet/ <девет> (3 changes)
 dêvẽtĭ		Etymon
@@ -272,6 +297,42 @@ STAGE 2: SOUTHEAST SLAVIC
 dêvẽt > dˈevẽt	Pitch accent becomes stress accent
 dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 dˈevet		Final form
+
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>MACEDONIAN: /lˈet/ <лед> (3 changes)
+lêdŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+lêdŭ > lêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+lêd > lˈed	Pitch accent becomes stress accent
+lˈed > lˈet	Final obstruent devoicing
+lˈet		Final form
+
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>MACEDONIAN: /lˈist/ <лист> (3 changes)
+lîːstŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+lîːstŭ > lîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+lîːst > lˈiːst	Pitch accent becomes stress accent
+lˈiːst > lˈist	Loss of vowel length
+lˈist		Final form
+
+"NIGHT_1": /nócĭ/ <nòťь>
+	>MACEDONIAN: /nˈoc/ <ноќ> (2 changes)
+nócĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+nócĭ > nóc	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+nóc > nˈoc	Pitch accent becomes stress accent
+nˈoc		Final form
+
+"EYE_1": /ôko/ <ȍko>
+	>MACEDONIAN: /ˈoko/ <око> (1 changes)
+ôko		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+ôko > ˈoko	Pitch accent becomes stress accent
+ˈoko		Final form
 
 "PLOUGH_1": /ǒrdlo/ <òrdlo>
 	>MACEDONIAN: /rˈalo/ <рало> (4 changes)
@@ -295,6 +356,15 @@ STAGE 2: SOUTHEAST SLAVIC
 râst > rˈast	Pitch accent becomes stress accent
 rˈast		Final form
 
+"ASH_1": /pêpelŭ/ <pȅpelъ>
+	>MACEDONIAN: /pˈepel/ <пепел> (2 changes)
+pêpelŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+pêpelŭ > pêpel	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+pêpel > pˈepel	Pitch accent becomes stress accent
+pˈepel		Final form
+
 "FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
 	>MACEDONIAN: /pˈoln/ <полн> (3 changes)
 pĭ̌lnŭ		Etymon
@@ -306,16 +376,14 @@ STAGE 3: MACEDONIAN
 pˈĭln > pˈoln	Strong yers /ĭ, ŭ/ -> /o/
 pˈoln		Final form
 
-"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>MACEDONIAN: /teʒok/ <тежок> (3 changes)
-tẽʒĭkŭ		Etymon
+"FISH_1": /rɨ̌ba/ <rỳba>
+	>MACEDONIAN: /rˈiba/ <риба> (2 changes)
+rɨ̌ba		Etymon
 STAGE 1: SOUTH SLAVIC
-tẽʒĭkŭ > tẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+rɨ̌ba > rǐba	/ɨ/ -> /i/
 STAGE 2: SOUTHEAST SLAVIC
-tẽʒĭk > teʒĭk	Vowel denasalization: /ẽ/ -> /e/
-STAGE 3: MACEDONIAN
-teʒĭk > teʒok	Strong yers /ĭ, ŭ/ -> /o/
-teʒok		Final form
+rǐba > rˈiba	Pitch accent becomes stress accent
+rˈiba		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>MACEDONIAN: /zˈap/ <заб> (5 changes)

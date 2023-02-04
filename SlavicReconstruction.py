@@ -328,16 +328,30 @@ def Slovenian(word):
     #Pitch accent shifts: bisyllabic words
     word.multisub(
         patterns=[
-            r'(?<!ː)̂(.*)([aeɛəioɔu])(ː?)(.*)', #short falling (short)
-            r'(?<!ː)̂', #short falling (short)
-            r'([aeɛəioɔu])(ː?)(.*)̌ː', #long rising (acute)
-            r'̌ː', #long rising (acute)
+            #short falling (short)
+            r'(?<!ː)̂(.*)([aeɛəioɔu])(ː?)(.*)', 
+            r'(?<!ː)̂', 
+
+            #long rising (acute)
+            r'([aeɛəioɔu])(ː?)(.*)̌ː', 
+            r'̌ː', 
+
+            #short rising (grave)
+            r'([aeɛəioɔu])(ː?)(.*)̌(?!ː)', 
+            r'̌(?!ː)', 
         ],
         repls=[
-            r'\1\2́ː\4', #short falling (short) becomes long high (circumflex) on second syllable
-            r'́ː', #short falling (short) becomes long high (circumflex) on second syllable
-            r'\1̀ː\3', #long rising (acute) becomes long low
-            r'̀ː', #long rising (acute) becomes long low
+            ##short falling (short) becomes long high (circumflex) on second syllable
+            r'\1\2́ː\4', 
+            r'́ː', 
+            
+            #long rising (acute) becomes long low on first syllable
+            r'\1̀ː\3', 
+            r'̀ː',
+
+            #short rising (grave) becomes long low (acute) on first syllable 
+            r'\1̀ː\3', 
+            r'̀ː', 
         ],
         description='Pitch accent shifts',
         n_syl=2,

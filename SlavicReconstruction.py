@@ -81,7 +81,7 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                     form = re.sub(exc, repl, form)
     return form
 
-def RegressivePalatalizationAssimilation(form, mod_dict=None, verbose=False):
+def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verbose=False):
     depalatal_dict = {
         'ɲ':'n',
         'ʎ':'l'
@@ -93,16 +93,22 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, verbose=False):
     original = form[:]
 
     # /CʲC/ -> /CC/
-    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', r'\1\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{soft}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ -> /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ)', rf'{soft}\1', form)
+        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     #form = re.sub('nʲ', 'ɲ')
     #form = re.sub('lʲ', 'ʎ')
+
+    # Cancel the assimilationn if it results in an illegal sequence
+    for exc in exception:
+        if re.search(exc, form):
+            if not re.search(exc, original):
+                return original
 
     if verbose and form != original:
         print(f'Applying rule: /{original}/ -> /{form}/')
@@ -641,7 +647,7 @@ def Serbian(word):
 def WestSlavic(word):
     word.set_stage('West Slavic')
 
-    word.set_rule(RegressivePalatalizationAssimilation, immediate=False, label='Regressive palatalization assimilation')
+    word.set_rule(RegressivePalatalizationAssimilation, immediate=False, exception=['[pbtdkɡ]ʲrʲ'], label='Regressive palatalization assimilation')
 
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
@@ -799,9 +805,9 @@ def Polish(word):
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
 
-    #Palatal assimilation (not labials)
-    word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
-    word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
+    # #Palatal assimilation (not labials)
+    # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
+    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
 
     #/tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
     word.sub('rʲ', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')

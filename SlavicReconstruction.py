@@ -316,9 +316,15 @@ def Slovenian(word):
     word.multisub(
         patterns=[
             r'(?<!ː)̂(.*)([aeɛəioɔu])(ː?)(.*)', #short falling (short)
+            r'(?<!ː)̂', #short falling (short)
+            r'([aeɛəioɔu])(ː?)(.*)̌ː', #long rising (acute)
+            r'̌ː', #long rising (acute)
         ],
         repls=[
             r'\1\2́ː\4', #short falling (short) becomes long high (circumflex) on second syllable
+            r'́ː', #short falling (short) becomes long high (circumflex) on second syllable
+            r'\1̀ː\3', #long rising (acute) becomes long low
+            r'̀ː', #long rising (acute) becomes long low
         ],
         description='Pitch accent shifts',
         n_syl=2,

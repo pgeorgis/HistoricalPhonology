@@ -1,4 +1,4 @@
-BULGARIAN: 23.3% [10/43] (average 4.2 changes)
+BULGARIAN: 25.6% [11/43] (average 4.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -121,16 +121,17 @@ STAGE 3: BULGARIAN
 ʦvʲˈat		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
-	>BULGARIAN: */ɫˈɛd/ - /lɛt/ <лед>
+	>BULGARIAN: */ɫˈɛt/ - /lɛt/ <лед>
 lêdŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 lêdŭ > lêd	Loss of weak yers: /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
 lêd > lˈed	Pitch accent becomes stress accent
+lˈed > lˈet	Final obstruent devoicing
 STAGE 3: BULGARIAN
-lˈed > ɫˈed	Non-palatalized /l/ -> /ɫ/
-ɫˈed > ɫˈɛd	Mid vowels open
-ɫˈɛd		Final form
+lˈet > ɫˈet	Non-palatalized /l/ -> /ɫ/
+ɫˈet > ɫˈɛt	Mid vowels open
+ɫˈɛt		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>BULGARIAN: */ɫˈist/ - /list/ <лист>
@@ -231,12 +232,12 @@ rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
 rʲɛkˈa		Final form
 
 "HAND_1": /rõkǎ/ <rǫkà>
-	>BULGARIAN: */rukˈa/ - /rɐkˈa/ <ръка>
+	>BULGARIAN: */rɤkˈa/ - /rɐkˈa/ <ръка>
 rõkǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 rõkǎ > rõkˈa	Pitch accent becomes stress accent
-rõkˈa > rukˈa	Vowel denasalization: /õ/ -> /u/
-rukˈa		Final form
+rõkˈa > rɤkˈa	Vowel denasalization: /õ/ -> /ɤ/
+rɤkˈa		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>BULGARIAN: */rˈiba/ - /rˈibɐ/ <риба>
@@ -319,16 +320,6 @@ zemlʲǎ > zemlʲˈa	Pitch accent becomes stress accent
 STAGE 2: BULGARIAN
 zemlʲˈa > zɛmlʲˈa	Mid vowels open
 zɛmlʲˈa		Final form
-
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>BULGARIAN: */zˈub/ - /zɤp/ <зъб>
-zõ̂bŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-zõ̂b > zˈõb	Pitch accent becomes stress accent
-zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
-zˈub		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>BULGARIAN: */ʒˈəɫt/ - /ʒˈɤɫt/ <жълт>
@@ -448,3 +439,14 @@ STAGE 1: SOUTHEAST SLAVIC
 STAGE 2: BULGARIAN
 ʒenˈa > ʒɛnˈa	Mid vowels open
 ʒɛnˈa		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>BULGARIAN: /zˈɤp/ <зъб> (4 changes)
+zõ̂bŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈɤb	Vowel denasalization: /õ/ -> /ɤ/
+zˈɤb > zˈɤp	Final obstruent devoicing
+zˈɤp		Final form

@@ -250,7 +250,10 @@ def SoutheastSlavic(word):
 
     #Vowel denasalization
     word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ -> /e/')
-    word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
+    word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ -> /ɤ/')
+
+    #Final devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     return word
 
@@ -274,6 +277,9 @@ def Bulgarian(word):
 
 def Macedonian(word):
     word.set_stage('Macedonian')
+
+    #/ɤ/ merged with /a/
+    word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')
 
     return word
 

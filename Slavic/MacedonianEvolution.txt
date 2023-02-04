@@ -1,4 +1,4 @@
-MACEDONIAN: 3.0% [1/33] (average 4.0 changes)
+MACEDONIAN: 6.1% [2/33] (average 5.0 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bel/ <бел>
@@ -183,12 +183,14 @@ pə̌ln > pˈəln	Pitch accent becomes stress accent
 pˈəln		Final form
 
 "HAND_1": /rõkǎ/ <rǫkà>
-	>MACEDONIAN: */rukˈa/ - /raka/ <raka>
+	>MACEDONIAN: */rakˈa/ - /raka/ <raka>
 rõkǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 rõkǎ > rõkˈa	Pitch accent becomes stress accent
-rõkˈa > rukˈa	Vowel denasalization: /õ/ -> /u/
-rukˈa		Final form
+rõkˈa > rɤkˈa	Vowel denasalization: /õ/ -> /ɤ/
+STAGE 2: MACEDONIAN
+rɤkˈa > rakˈa	/ɤ/ merged with /a/
+rakˈa		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>MACEDONIAN: */rˈiba/ - /riba/ <риба>
@@ -269,16 +271,6 @@ STAGE 1: SOUTHEAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>MACEDONIAN: */zˈub/ - /zap/ <заб>
-zõ̂bŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-zõ̂b > zˈõb	Pitch accent becomes stress accent
-zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
-zˈub		Final form
-
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>MACEDONIAN: */ʒˈəlt/ - /ʒˈolt/ <жолт>
 ʒĭ̂ltŭ		Etymon
@@ -298,3 +290,16 @@ STAGE 2: SOUTHEAST SLAVIC
 dêvẽt > dˈevẽt	Pitch accent becomes stress accent
 dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 dˈevet		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>MACEDONIAN: /zˈap/ <заб> (5 changes)
+zõ̂bŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers: /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+zõ̂b > zˈõb	Pitch accent becomes stress accent
+zˈõb > zˈɤb	Vowel denasalization: /õ/ -> /ɤ/
+zˈɤb > zˈɤp	Final obstruent devoicing
+STAGE 3: MACEDONIAN
+zˈɤp > zˈap	/ɤ/ merged with /a/
+zˈap		Final form

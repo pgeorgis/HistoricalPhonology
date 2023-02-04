@@ -314,7 +314,7 @@ def Slovenian(word):
     word.sub('c', 'ʧ')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
@@ -448,12 +448,10 @@ def SerboCroatian(word):
         word.sub(r'(^[^aeɛiou̩]*[aeɛiou̩])̌(?=.*[aeɛiou̩])', r'\1̂', description='Rising tones in initial syllables of polysyllabic words shift to falling tones')
         
     #Falling tones added to unaccented monosyllabic words
-    if len(re.findall('[aeɛiou̩]', word.form)) == 1:
-        if len(re.findall('[̂̌]', word.form)) == 0:
-            word.sub(r'([aeɛiou̩])', r'\1̂', 'Falling tones added to unaccented monosyllabic words')
+    word.sub_nsyl(r'([aeɛiou̩])(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmn]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     #Shift pitch accent to preceding syllable

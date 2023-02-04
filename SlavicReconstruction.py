@@ -743,14 +743,14 @@ def Slovak(word):
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, label='Fleeting vowel epenthesis: CN# -> CeN#')
 
+    #Rhythmic rule: shorten syllable when the preceding syllable is also long
+    word.set_rule(func=SlovakRhythmicRule, label='Rhythmic rule: shortening of the second of two consecutive long syllables')
+
     #Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     #/ɛː/ -> /ɪ̯ɛ/
     word.sub('ɛː', 'ɪ̯ɛ', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
-
-    #Rhythmic rule: shorten syllable when the preceding syllable is also long
-    word.transform(SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
     #/l/ -> /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkening')

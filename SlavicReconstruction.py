@@ -344,6 +344,9 @@ def Slovenian(word):
         description='Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables'
     )
 
+    #Loss of vowel length distinction in unstressed syllables
+    word.sub('(?<![̀́̂̌])ː', '', description='Loss of vowel length distinction in unstressed syllables')
+
     #Final devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 

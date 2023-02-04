@@ -238,6 +238,9 @@ def Ukrainian(word):
     #/ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) -> /i/')
 
+    #/ʲe, o/ -> /ʲi/ in closed syllables
+    word.sub_syl(r'ʲ?(ˈ?)[eo]', r'ʲ\1i', syl_type='CLOSED', illegal_coda=['b'], description='/ʲe, o/ -> /ʲi/ in closed syllables') 
+
     #/ɨ/ -> /ɪ/ (unsure)
     word.sub('ɨ', 'ɪ')
 

@@ -541,23 +541,29 @@ def SerboCroatian(word):
     #Syllabification of /r, l/
     word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], label='Syllabification of /r, l/')
 
+    #Falling tones added to unaccented monosyllabic words
+    word.sub_nsyl(r'([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
+
     #/c/ -> /ʨ/
     word.sub('c', 'ʨ')
 
     #Denasalization: /ẽ, õ/ -> /eː, uː/
-    word.sub('ẽ', 'eː', description='Denasalization: /ẽ/ -> /eː/')
-    word.sub('õ', 'uː', description='Denasalization: /õ/ -> /uː/')
+    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ -> /eː/')
+    word.sub(r'õ([̀́̂̌])?ː?', r'u\1ː', description='Denasalization: /õ/ -> /uː/')
 
     #Rising tones in initial syllables of polysyllabic words shift to falling tones 
     if len(re.findall('[aeɛiou̩]', word.form)) > 1:
         word.sub(r'(^[^aeɛiou̩]*[aeɛiou̩])̌(?=.*[aeɛiou̩])', r'\1̂', description='Rising tones in initial syllables of polysyllabic words shift to falling tones')
-        
-    #Falling tones added to unaccented monosyllabic words
-    word.sub_nsyl(r'([aeɛiou̩])(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.set_rule(
+        patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
+        repls=[r'\1a\2', r'\1a\2'],
+        label='Fleeting vowel epenthesis to break up consonant clusters'
+    )
+
+    #word.sub(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    #word.sub(r'([fvszʃʒx])([mn]ʲ?)$', r'\1a\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     #Shift pitch accent to preceding syllable
     word.transform(NeostokavianShift, description='Neo-Štokavian accent shift')

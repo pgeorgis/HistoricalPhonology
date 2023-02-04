@@ -19,11 +19,12 @@ class Word:
         self.n_transforms = 0
         self.n_changes = 0
         self.transforms = {}
+        self.rules = {}
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         
-    def add_form(self, new_form, description=''):
+    def add_form(self, new_form, description='', apply_rules=True):
         self.n_transforms += 1
         self.transforms[self.n_transforms] = description, self.form, new_form
         if new_form != self.form:
@@ -33,6 +34,22 @@ class Word:
         self.form = new_form
         if self.stage != '':
             self.stages[self.stage].append(new_form)
+        if apply_rules:
+            for index in sorted(self.rules.keys()):
+                rule_type = self.rules[index][0]
+                if rule_type == 'TRANSFORM':
+                    func, label, kwargs = self.rules[index][1:]
+                    self.transform(func, apply_rules=False, description=label, **kwargs)
+                else: # rule_type = 'PATTERN'
+                    pattern_repl, label, kwargs = self.rules[index][1:]
+                    self.multisub(
+                        patterns=pattern_repl.keys(),
+                        repls=pattern_repl.values(),
+                        description=label,
+                        apply_rules=False,
+                        **kwargs
+                    )
+
     
     def getNchanges(self):
         n_changes = 1
@@ -46,14 +63,14 @@ class Word:
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
 
-    def transform(self, func, description='', **kwargs):
+    def transform(self, func, description='', apply_rules=True, **kwargs):
         form = self.form
         new_form = func(form, **kwargs)
-        self.add_form(new_form, description)
+        self.add_form(new_form, description, apply_rules=apply_rules)
 
-    def sub(self, pattern, repl, description='', exception=None):
+    def sub(self, pattern, repl, description='', exception=None, apply_rules=True):
         form = self.forms[-1]
-        matches = re.findall(pattern, form)
+        matches = re.findall(pattern, form) 
         new_form = re.sub(pattern, repl, form)
         if new_form != form:
             self.subs[len(self.forms)] = matches, repl
@@ -77,9 +94,9 @@ class Word:
             matches = ', '.join(set(m))
             description = f'/{matches}/ -> /{repl}/'
 
-        self.add_form(new_form, description)
+        self.add_form(new_form, description, apply_rules=apply_rules)
     
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, **kwargs):
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, apply_rules=True, **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -131,9 +148,9 @@ class Word:
                 if re.search(exc, new_form):
                     return 
 
-        self.add_form(new_form, description)
+        self.add_form(new_form, description, apply_rules=apply_rules)
     
-    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None):
+    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None, apply_rules=True):
         """Performs substitution only in words with specified length in syllables"""
         try:
             op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
@@ -152,17 +169,17 @@ class Word:
                     if re.search(exc, new_form):
                         return 
 
-            self.add_form(new_form, description)
+            self.add_form(new_form, description, apply_rules=apply_rules)
     
-    def multisub(self, patterns, repls, n_syl=None, syl_type=None, **kwargs):
+    def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
         #n = self.n_transforms
         for pattern, repl in zip(patterns, repls):
             if n_syl != None:
-                self.sub_nsyl(pattern, repl, n_syl=n_syl, **kwargs)
+                self.sub_nsyl(pattern, repl, n_syl=n_syl, apply_rules=apply_rules, **kwargs)
             elif syl_type != None:
-                self.sub_syl(pattern, repl, syl_type=syl_type, **kwargs)
+                self.sub_syl(pattern, repl, syl_type=syl_type, apply_rules=apply_rules, **kwargs)
             else:
-                self.sub(pattern, repl, **kwargs)
+                self.sub(pattern, repl, apply_rules=apply_rules, **kwargs)
         # for i in range(len(patterns)-1):
         #     n += 1
         #     del self.transforms[n]
@@ -170,6 +187,29 @@ class Word:
         # for i in range(n, total):
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
+    
+    def set_rule(self, func=None, patterns=None, repls=None, label=None, immediate=True, **kwargs):
+        index = len(self.rules)
+        if label is None:
+            label = f'Rule {index+1}'
+        if func:
+            if immediate:
+                self.transform(func, description=label, **kwargs)
+            self.rules[index] = ('TRANSFORM', func, label, kwargs)
+        elif patterns:
+            try:
+                assert repls
+                pattern_repl = {pattern:repl for pattern, repl in zip(patterns, repls)}
+                if immediate:
+                        self.multisub(patterns=patterns, repls=repls, description=label, **kwargs)    
+                self.rules[index] = ('PATTERN', pattern_repl, label, kwargs)
+            except AssertionError:
+                raise AssertionError(f'Error in rule "{label}": must provide a replacement pattern!')
+        else:
+            raise ValueError('Error in rule "{label}": must provide either a transformation or a pattern with replacements!')
+
+
+        #self.rules[label] = transformation
 
     def trace_changes(self):
         if len(self.forms) < 2:

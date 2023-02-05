@@ -1,4 +1,4 @@
-BULGARIAN: 35.7% [20/56] (average 4.5 changes)
+BULGARIAN: 37.5% [21/56] (average 4.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -84,17 +84,6 @@ jɛzˈik		Final form
 STAGE 1: BULGARIAN
 ɡodina > ɡodinɐ	Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/
 ɡodinɐ		Final form
-
-"HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>BULGARIAN: */ɡoɫvˈa/ - /ɡɫɐvˈa/ <глава>
-ɡolvaˀ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: SOUTHEAST SLAVIC
-ɡolvǎ > ɡolvˈa	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-ɡolvˈa > ɡoɫvˈa	Non-palatalized /l/ -> /ɫ/
-ɡoɫvˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>BULGARIAN: */zvʲɐzdˈa/ - /zvɛzdˈa/ <звезда>
@@ -230,15 +219,18 @@ nˈoːkt > nˈokt	Loss of vowel length
 nˈokt		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>BULGARIAN: */ˈoboɫk/ - /ˈɔbɫɐk/ <облак>
+	>BULGARIAN: */ˈobɫɐk/ - /ˈɔbɫɐk/ <облак>
 ôbolkŭ		Etymon
 STAGE 1: SOUTH SLAVIC
-ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-ôbolk > ˈobolk	Pitch accent becomes stress accent
+ôblaːk > ˈoblaːk	Pitch accent becomes stress accent
+ˈoblaːk > ˈoblak	Loss of vowel length
 STAGE 3: BULGARIAN
-ˈobolk > ˈoboɫk	Non-palatalized /l/ -> /ɫ/
-ˈoboɫk		Final form
+ˈoblak > ˈobɫak	Non-palatalized /l/ -> /ɫ/
+ˈobɫak > ˈobɫɐk	Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/
+ˈobɫɐk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>BULGARIAN: */ˈoɡnʲ/ - /ˈɔɡɐn/ <огън>
@@ -436,6 +428,21 @@ dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 STAGE 3: BULGARIAN
 dˈevet > dˈɛvɛt	Mid vowels open
 dˈɛvɛt		Final form
+
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
+	>BULGARIAN: /ɡɫɐvˈa/ <глава> (6 changes)
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SOUTHEAST SLAVIC
+ɡlaːvǎ > ɡlaːvˈa	Pitch accent becomes stress accent
+ɡlaːvˈa > ɡlavˈa	Loss of vowel length
+STAGE 4: BULGARIAN
+ɡlavˈa > ɡɫavˈa	Non-palatalized /l/ -> /ɫ/
+ɡɫavˈa > ɡɫɐvˈa	Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/
+ɡɫɐvˈa		Final form
 
 "KNEE_1": /kolɛˀno/ <kolě̋no>
 	>BULGARIAN: /kolʲˈano/ <коляно> (4 changes)

@@ -375,7 +375,7 @@ def SouthSlavic(word):
    
    #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
@@ -679,7 +679,7 @@ def WestSlavic(word):
     
     #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )

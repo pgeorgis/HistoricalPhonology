@@ -98,15 +98,17 @@ STAGE 3: CZECH
 ɦoɟɪna		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>CZECH: */ɦolva/ - /ɦlava/ <hlava>
+	>CZECH: */ɦlaːva/ - /ɦlava/ <hlava>
 ɡolvaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: CZECH-SLOVAK
-ɡolvǎ > ɦolvǎ	/ɡ/ -> /ɦ/
-STAGE 3: CZECH
-ɦolvǎ > ɦolva	Loss of other pitch accents
-ɦolva		Final form
+STAGE 2: WEST SLAVIC
+ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: CZECH-SLOVAK
+ɡlaːvǎ > ɦlaːvǎ	/ɡ/ -> /ɦ/
+STAGE 4: CZECH
+ɦlaːvǎ > ɦlaːva	Loss of other pitch accents
+ɦlaːva		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>CZECH: */ɦviːzda/ - /ɦvjɛzda/ <hvězda>
@@ -248,13 +250,14 @@ nuːkc > nuːkt	Depalatalization of word-final obstruents: /c/ -> /t/
 nuːkt		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>CZECH: */obolk/ - /oblak/ <oblak>
+	>CZECH: */oblaːk/ - /oblak/ <oblak>
 ôbolkŭ		Etymon
 STAGE 1: WEST SLAVIC
-ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH
-ôbolk > obolk	Loss of other pitch accents
-obolk		Final form
+ôblaːk > oblaːk	Loss of other pitch accents
+oblaːk		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>CZECH: */luːkɛt/ - /lokɛt/ <loket>

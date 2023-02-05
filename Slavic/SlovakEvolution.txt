@@ -84,18 +84,19 @@ jæzǐk > jæzik	Other pitch accents are lost
 jæzik		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>SLOVAK: */ɦɔɫʋa/ - /ɦɫaʋa/ <hlava>
+	>SLOVAK: */ɦɫaːʋa/ - /ɦɫaʋa/ <hlava>
 ɡolvaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: CZECH-SLOVAK
-ɡolvǎ > ɦolvǎ	/ɡ/ -> /ɦ/
-STAGE 3: SLOVAK
-ɦolvǎ > ɦolva	Other pitch accents are lost
-ɦolva > ɦoɫva	/l/ darkening
-ɦoɫva > ɦoɫʋa	/v/ -> /ʋ/
-ɦoɫʋa > ɦɔɫʋa	/o/ -> /ɔ/
-ɦɔɫʋa		Final form
+STAGE 2: WEST SLAVIC
+ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: CZECH-SLOVAK
+ɡlaːvǎ > ɦlaːvǎ	/ɡ/ -> /ɦ/
+STAGE 4: SLOVAK
+ɦlaːvǎ > ɦlaːva	Other pitch accents are lost
+ɦlaːva > ɦɫaːva	/l/ darkening
+ɦɫaːva > ɦɫaːʋa	/v/ -> /ʋ/
+ɦɫaːʋa		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>SLOVAK: */kɔraː/ - /kʊ̯ɔra/ <kôra>
@@ -213,15 +214,16 @@ nokc > nɔkc	/o/ -> /ɔ/
 nɔkc		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>SLOVAK: */ɔbɔɫk/ - /ɔbɫak/ <oblak>
+	>SLOVAK: */ɔbɫaːk/ - /ɔbɫak/ <oblak>
 ôbolkŭ		Etymon
 STAGE 1: WEST SLAVIC
-ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
-ôbolk > obolk	Other pitch accents are lost
-obolk > oboɫk	/l/ darkening
-oboɫk > ɔbɔɫk	/o/ -> /ɔ/
-ɔbɔɫk		Final form
+ôblaːk > oblaːk	Other pitch accents are lost
+oblaːk > obɫaːk	/l/ darkening
+obɫaːk > ɔbɫaːk	/o/ -> /ɔ/
+ɔbɫaːk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>SLOVAK: */ɔːɦɛɲ/ - /ɔɦɛɲ/ <oheň>

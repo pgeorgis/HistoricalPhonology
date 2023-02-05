@@ -1,4 +1,4 @@
-MACEDONIAN: 26.4% [14/53] (average 3.9 changes)
+MACEDONIAN: 28.3% [15/53] (average 3.9 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bˈel/ <бел>
@@ -86,13 +86,16 @@ jezˈik		Final form
 ɡodina		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>MACEDONIAN: */ɡolvˈa/ - /ɡlˈava/ <глава>
+	>MACEDONIAN: */ɡlavˈa/ - /ɡlˈava/ <глава>
 ɡolvaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: SOUTHEAST SLAVIC
-ɡolvǎ > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa		Final form
+STAGE 2: SOUTH SLAVIC
+ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SOUTHEAST SLAVIC
+ɡlaːvǎ > ɡlaːvˈa	Pitch accent becomes stress accent
+ɡlaːvˈa > ɡlavˈa	Loss of vowel length
+ɡlavˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>MACEDONIAN: */ʣvʲɛzdˈa/ - /ʣvˈezda/ <ѕвезда>
@@ -217,15 +220,6 @@ STAGE 2: SOUTHEAST SLAVIC
 nôːkt > nˈoːkt	Pitch accent becomes stress accent
 nˈoːkt > nˈokt	Loss of vowel length
 nˈokt		Final form
-
-"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>MACEDONIAN: */ˈobolk/ - /ˈoblak/ <облак>
-ôbolkŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-ôbolk > ˈobolk	Pitch accent becomes stress accent
-ˈobolk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>MACEDONIAN: */ˈoɡnʲ/ - /ˈoɡan/ <оган>
@@ -430,6 +424,17 @@ STAGE 2: SOUTHEAST SLAVIC
 lîːst > lˈiːst	Pitch accent becomes stress accent
 lˈiːst > lˈist	Loss of vowel length
 lˈist		Final form
+
+"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
+	>MACEDONIAN: /ˈoblak/ <облак> (4 changes)
+ôbolkŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ôblaːk > ˈoblaːk	Pitch accent becomes stress accent
+ˈoblaːk > ˈoblak	Loss of vowel length
+ˈoblak		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>MACEDONIAN: /ˈoko/ <око> (1 changes)

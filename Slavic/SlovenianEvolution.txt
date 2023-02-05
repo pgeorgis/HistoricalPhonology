@@ -1,4 +1,4 @@
-SLOVENIAN: 63.0% [29/46] (average 4.3 changes)
+SLOVENIAN: 65.2% [30/46] (average 4.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧeloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -13,18 +13,6 @@ STAGE 3: SLOVENIAN
 ʧeloʋɛːk > ʧeloʋeːk	/ɛ/ <ě> -> /e/
 ʧeloʋeːk > ʧeloʋek	Loss of vowel length distinction in unstressed syllables
 ʧeloʋek		Final form
-
-"TREE_1": /dêːrvo/ <dȇrvo>
-	>SLOVENIAN: */dreʋóː/ - /drɛʋóː/ <drevọ̑>
-dêːrvo		Etymon
-STAGE 1: SOUTH SLAVIC
-dêːrvo > drêːvo	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 2: SOUTHWEST SLAVIC
-drêːvo > drêːʋo	/v/ -> /ʋ/
-STAGE 3: SLOVENIAN
-drêːʋo > dreːʋóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
-dreːʋóː > dreʋóː	Loss of vowel length distinction in unstressed syllables
-dreʋóː		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>SLOVENIAN: */jɛ̂zɛrɔ/ - /jéːzɛrɔ/ <jẹ̑zero>
@@ -214,6 +202,18 @@ krǎːva > krǎːʋa	/v/ -> /ʋ/
 STAGE 4: SLOVENIAN
 krǎːʋa > kràːʋa	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 kràːʋa		Final form
+
+"TREE_1": /dêːrvo/ <dȇrvo>
+	>SLOVENIAN: /dreʋóː/ <drevọ̑> (4 changes)
+dêːrvo		Etymon
+STAGE 1: SOUTH SLAVIC
+dêːrvo > drêːvo	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 2: SOUTHWEST SLAVIC
+drêːvo > drêːʋo	/v/ -> /ʋ/
+STAGE 3: SLOVENIAN
+drêːʋo > dreːʋóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
+dreːʋóː > dreʋóː	Loss of vowel length distinction in unstressed syllables
+dreʋóː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>SLOVENIAN: /desɛ́ːt/ <desẹ̑t> (3 changes)

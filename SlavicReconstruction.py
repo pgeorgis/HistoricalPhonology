@@ -766,15 +766,12 @@ def Czech(word):
 def Slovak(word):
     word.set_stage('Slovak')
 
-    #Pitch accent turns into vowel length contrast (monosyllabic words only?)
-    word.multisub(
-        patterns=['̌ː?', '̂ː?'],
-        repls=['ː', ''],
-        description='Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/',
-        n_syl=1, op='='
-    )
-    #Loss of pitch accent
-    word.sub('[̂̌́]', '', description='Loss of pitch accent elsewhere')
+    #Pitch accent turns into vowel length contrast
+    if word.accent == 'NEOACUTE':
+        word.sub('̌ː?', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
+    else:
+        #Loss of pitch accent
+        word.sub('[̂̌́]ː?', '', description='Pitch accents other than neoacute become distinctive short vowel length')
 
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')

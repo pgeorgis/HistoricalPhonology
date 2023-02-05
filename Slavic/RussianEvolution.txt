@@ -1,4 +1,4 @@
-RUSSIAN: 47.8% [22/46] (average 5.5 changes)
+RUSSIAN: 43.6% [24/55] (average 5.5 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>RUSSIAN: */bʲˈeɫɪj/ - /bʲˈeɫɨj/ <белый>
@@ -28,17 +28,26 @@ STAGE 2: RUSSIAN
 ʧʲeɫovʲek > ʧʲɪɫəvʲɪk	Unstressed vowel reduction
 ʧʲɪɫəvʲɪk		Final form
 
-"COW_1": /koˀrva/ <kőrva>
-	>RUSSIAN: */kˈorəvə/ - /kɐrˈovə/ <корова>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-kǒrva > kˈorva	Pitch accent becomes stress accent
-kˈorva > kˈorova	Pleophony: CorC -> CoroC, CerC -> CereC
-STAGE 3: RUSSIAN
-kˈorova > kˈorəvə	Unstressed vowel reduction
-kˈorəvə		Final form
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>RUSSIAN: */ʧʲɪrnɪj/ - /ʨˈɵrnɨj/ <чёрный>
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: EAST SLAVIC
+ʧĭ̌rnŭjĭ > ʧiˈ̆rnŭjĭ	Pitch accent becomes stress accent
+ʧiˈ̆rnŭjĭ > ʧʲiˈ̆rnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ʧʲiˈ̆rnŭjĭ > ʧʲirnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲirnŭj > ʧʲirnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 2: RUSSIAN
+ʧʲirnij > ʧʲɪrnɪj	Unstressed vowel reduction
+ʧʲɪrnɪj		Final form
+
+"TWO_1": /dŭ̏va/ <dъ̏va>
+	>RUSSIAN: */d̏və/ - /dvˈa/ <два>
+dŭ̏va		Etymon
+STAGE 1: EAST SLAVIC
+dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUSSIAN
+d̏va > d̏və	Unstressed vowel reduction
+d̏və		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>RUSSIAN: */jˈezʲɪrə/ - /ˈozʲɪrə/ <озеро>
@@ -73,6 +82,28 @@ STAGE 2: RUSSIAN
 ɡʲvʲɛzdˈa > ɡʲvʲezdˈa	/ɛ/ (reflex of CS <ě>) -> /e/
 ɡʲvʲezdˈa > ɡʲvʲɪzdˈa	Unstressed vowel reduction
 ɡʲvʲɪzdˈa		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>RUSSIAN: */kˈorəvə/ - /kɐrˈovə/ <корова>
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+kǒrva > kˈorva	Pitch accent becomes stress accent
+kˈorva > kˈorova	Pleophony: CorC -> CoroC, CerC -> CereC
+STAGE 3: RUSSIAN
+kˈorova > kˈorəvə	Unstressed vowel reduction
+kˈorəvə		Final form
+
+"BONE_1": /kôstĭ/ <kȍstь>
+	>RUSSIAN: */kˈosʲtʲ/ - /kosʲtʲ/ <kosʲtʲ>
+kôstĭ		Etymon
+STAGE 1: EAST SLAVIC
+kôstĭ > kˈostĭ	Pitch accent becomes stress accent
+kˈostĭ > kˈostʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kˈostʲĭ > kˈosʲtʲĭ	Regressive palatalization assimilation
+kˈosʲtʲĭ > kˈosʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kˈosʲtʲ		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
@@ -118,6 +149,18 @@ lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUSSIAN
 lʲˈed > lʲˈet	Final obstruent devoicing
 lʲˈet		Final form
+
+"MEAT_1": /mẽ̂ːso/ <mę̑so>
+	>RUSSIAN: */mʲˈæsə/ - /mʲˈasə/ <мясо>
+mẽ̂ːso		Etymon
+STAGE 1: EAST SLAVIC
+mẽ̂ːso > mˈẽːso	Pitch accent becomes stress accent
+mˈẽːso > mˈẽso	Loss of vowel length
+mˈẽso > mʲˈẽso	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+mʲˈẽso > mʲˈæso	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 2: RUSSIAN
+mʲˈæso > mʲˈæsə	Unstressed vowel reduction
+mʲˈæsə		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>RUSSIAN: */nˈokʲtʲ/ - /nˈoʨ/ <ночь>
@@ -187,6 +230,16 @@ STAGE 2: RUSSIAN
 pʲiˈ̆s > pʲɪˈ̆s	Unstressed vowel reduction
 pʲɪˈ̆s		Final form
 
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>RUSSIAN: */rˈok/ - /rok/ <рог>
+rôɡŭ		Etymon
+STAGE 1: EAST SLAVIC
+rôɡŭ > rˈoɡŭ	Pitch accent becomes stress accent
+rˈoɡŭ > rˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUSSIAN
+rˈoɡ > rˈok	Final obstruent devoicing
+rˈok		Final form
+
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>RUSSIAN: */stˈarɪj/ - /stˈarɨj/ <старый>
 staˀrŭjĭ		Etymon
@@ -212,6 +265,20 @@ STAGE 2: RUSSIAN
 sˈuxij > sˈuxɪj	Unstressed vowel reduction
 sˈuxɪj		Final form
 
+"SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
+	>RUSSIAN: */sʊˈ̆ɫnʦɪ/ - /sˈonʦə/ <солнце>
+sŭ̂lnĭʦe		Etymon
+STAGE 1: EAST SLAVIC
+sŭ̂lnĭʦe > suˈ̆lnĭʦe	Pitch accent becomes stress accent
+suˈ̆lnĭʦe > suˈ̆lnʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+suˈ̆lnʲĭʦe > suˈ̆lʲnʲĭʦe	Regressive palatalization assimilation
+suˈ̆lʲnʲĭʦe > suˈ̆lʲnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+suˈ̆lʲnʲʦe > suˈ̆lnʦe	Regressive palatalization assimilation
+suˈ̆lnʦe > suˈ̆ɫnʦe	Non-palatalized /l/ -> /ɫ/
+STAGE 2: RUSSIAN
+suˈ̆ɫnʦe > sʊˈ̆ɫnʦɪ	Unstressed vowel reduction
+sʊˈ̆ɫnʦɪ		Final form
+
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>RUSSIAN: */sʲɪˈ̆rdʦɪ/ - /sʲˈerʦə/ <сердце>
 sĭ̂rdĭʦe		Etymon
@@ -236,6 +303,15 @@ tʲẽʒek > tʲæʒek	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 2: RUSSIAN
 tʲæʒek > tʲɪʒɪk	Unstressed vowel reduction
 tʲɪʒɪk		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>RUSSIAN: */tˈopɫ/ - /tʲˈɵpɫɨj/ <tʲˈɵpɫɨj>
+tǒplŭ		Etymon
+STAGE 1: EAST SLAVIC
+tǒplŭ > tˈoplŭ	Pitch accent becomes stress accent
+tˈoplŭ > tˈopl	Loss of weak yers /ĭ, ŭ/ -> ∅
+tˈopl > tˈopɫ	Non-palatalized /l/ -> /ɫ/
+tˈopɫ		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>RUSSIAN: */xˈoɫədnɪj/ - /xɐɫˈodnɨj/ <холодный>
@@ -403,6 +479,18 @@ STAGE 2: RUSSIAN
 moɫokˈo > məɫɐkˈo	Unstressed vowel reduction
 məɫɐkˈo		Final form
 
+"FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
+	>RUSSIAN: /nˈoɡətʲ/ <ноготь> (5 changes)
+nôɡŭtĭ		Etymon
+STAGE 1: EAST SLAVIC
+nôɡŭtĭ > nˈoɡŭtĭ	Pitch accent becomes stress accent
+nˈoɡŭtĭ > nˈoɡŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+nˈoɡŭtʲĭ > nˈoɡŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+nˈoɡŭtʲ > nˈoɡotʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 2: RUSSIAN
+nˈoɡotʲ > nˈoɡətʲ	Unstressed vowel reduction
+nˈoɡətʲ		Final form
+
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>RUSSIAN: /ɫˈokətʲ/ <локоть> (8 changes)
 ôlkŭtĭ		Etymon
@@ -512,6 +600,15 @@ rɨ̌ba > rˈɨba	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 rˈɨba > rˈɨbə	Unstressed vowel reduction
 rˈɨbə		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>RUSSIAN: /sˈolʲ/ <соль> (3 changes)
+sôlĭ		Etymon
+STAGE 1: EAST SLAVIC
+sôlĭ > sˈolĭ	Pitch accent becomes stress accent
+sˈolĭ > sˈolʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+sˈolʲĭ > sˈolʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sˈolʲ		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
 	>RUSSIAN: /ˈuxə/ <ухо> (3 changes)

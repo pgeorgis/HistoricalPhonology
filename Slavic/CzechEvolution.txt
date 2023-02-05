@@ -1,4 +1,4 @@
-CZECH: 39.6% [19/48] (average 4.9 changes)
+CZECH: 34.5% [20/58] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -12,6 +12,20 @@ STAGE 2: CZECH
 ʧelovjɛːk > ʧeloviːk	Reflex of yat /jɛː/ -> /iː/
 ʧeloviːk > ʧɛloviːk	/e, æ/ -> /ɛ/
 ʧɛloviːk		Final form
+
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>CZECH: */ʧrniː/ - /ʧɛrniː/ <černý>
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ʧʲĭ̌rnŭjĭ > ʧʲ̌rnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲ̌rnŭj > ʧʲ̌rnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ʧʲ̌rnɨː > ʧʲ̌rniː	/ɨ/ -> /i/
+STAGE 3: CZECH
+ʧʲ̌rniː > ʧʲrniː	Loss of other pitch accents
+ʧʲrniː > ʧrniː	Regressive palatalization assimilation
+ʧrniː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>CZECH: */ɟɛsɛt/ - /dɛsɛt/ <deset>
@@ -46,6 +60,13 @@ STAGE 3: CZECH
 ɟevjæc > ɟevjæt	Depalatalization of word-final obstruents: /c/ -> /t/
 ɟevjæt > ɟɛvjɛt	/e, æ/ -> /ɛ/
 ɟɛvjɛt		Final form
+
+"TWO_1": /dŭ̏va/ <dъ̏va>
+	>CZECH: */d̏va/ - /dva/ <dva>
+dŭ̏va		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
+d̏va		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>CZECH: */jɛzɪk/ - /jazɪk/ <jazyk>
@@ -162,6 +183,53 @@ mjeːko > mɲeːko	Nasal assimilation: /mj/ -> /mɲ/
 mɲeːko > mɲɛːko	/e, æ/ -> /ɛ/
 mɲɛːko		Final form
 
+"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
+	>CZECH: */mɲɛsɛːʦ/ - /mɲɛsiːʦ/ <mɲɛsiːʦ>
+mɛ̌sẽːcĭ		Etymon
+STAGE 1: WEST SLAVIC
+mɛ̌sẽːcĭ > mʲɛ̌sʲẽːcĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+mʲɛ̌sʲẽːcĭ > mʲɛ̌sʲẽːʦĭ	Palatal assibilation
+mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+mʲɛ̌sʲẽːʦ > mʲɛ̌sʲæːʦ	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: CZECH
+mʲɛ̌sʲæːʦ > mʲɛsʲæːʦ	Loss of other pitch accents
+mʲɛsʲæːʦ > mjɛsʲæːʦ	Labial Cʲ -> Cj
+mjɛsʲæːʦ > mjɛsæːʦ	Loss of palatalization elsewhere
+mjɛsæːʦ > mɲɛsæːʦ	Nasal assimilation: /mj/ -> /mɲ/
+mɲɛsæːʦ > mɲɛsɛːʦ	/e, æ/ -> /ɛ/
+mɲɛsɛːʦ		Final form
+
+"MEAT_1": /mẽ̂ːso/ <mę̑so>
+	>CZECH: */mɲɛːso/ - /maso/ <maso>
+mẽ̂ːso		Etymon
+STAGE 1: WEST SLAVIC
+mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 2: CZECH-SLOVAK
+mʲẽ̂ːso > mʲæ̂ːso	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: CZECH
+mʲæ̂ːso > mʲæːso	Loss of other pitch accents
+mʲæːso > mjæːso	Labial Cʲ -> Cj
+mjæːso > mɲæːso	Nasal assimilation: /mj/ -> /mɲ/
+mɲæːso > mɲɛːso	/e, æ/ -> /ɛ/
+mɲɛːso		Final form
+
+"FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
+	>CZECH: */noɦɛt/ - /nɛɦɛt/ <nehet>
+nôɡŭtĭ		Etymon
+STAGE 1: WEST SLAVIC
+nôɡŭtĭ > nôɡŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+nôɡŭtʲĭ > nôɡŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+nôɡŭtʲ > nôɡŭc	Palatalization strengthening: /tʲ/ -> /c/
+nôɡŭc > nôɦŭc	/ɡ/ -> /ɦ/
+nôɦŭc > nôɦec	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 3: CZECH
+nôɦec > noɦec	Loss of other pitch accents
+noɦec > noɦet	Depalatalization of word-final obstruents: /c/ -> /t/
+noɦet > noɦɛt	/e, æ/ -> /ɛ/
+noɦɛt		Final form
+
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>CZECH: */nuːkt/ - /noʦ/ <noc>
 nôːktĭ		Etymon
@@ -277,6 +345,16 @@ pʲes > pjes	Labial Cʲ -> Cj
 pjes > pjɛs	/e, æ/ -> /ɛ/
 pjɛs		Final form
 
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>CZECH: */rok/ - /rox/ <roh>
+rôɡŭ		Etymon
+STAGE 1: WEST SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+rôɡ > rôk	Final obstruent devoicing
+STAGE 2: CZECH
+rôk > rok	Loss of other pitch accents
+rok		Final form
+
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>CZECH: */ruːka/ - /ruka/ <ruka>
 rõːkǎ		Etymon
@@ -285,6 +363,17 @@ rõːkǎ > ruːkǎ	Vowel denasalization: /õ/ -> /u/
 STAGE 2: CZECH
 ruːkǎ > ruːka	Loss of other pitch accents
 ruːka		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>CZECH: */sol/ - /suːl/ <sůl>
+sôlĭ		Etymon
+STAGE 1: WEST SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+sôlʲ > solʲ	Loss of other pitch accents
+solʲ > sol	Loss of palatalization elsewhere
+sol		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>CZECH: */suːxiː/ - /suxiː/ <suchý>
@@ -297,6 +386,21 @@ sûːxɨː > sûːxiː	/ɨ/ -> /i/
 STAGE 3: CZECH
 sûːxiː > suːxiː	Loss of other pitch accents
 suːxiː		Final form
+
+"SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
+	>CZECH: */sɛlnʦɛ/ - /slunʦɛ/ <slunce>
+sŭ̂lnĭʦe		Etymon
+STAGE 1: WEST SLAVIC
+sŭ̂lnĭʦe > sŭ̂lnʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+sŭ̂lnʲĭʦe > sŭ̂lʲnʲĭʦe	Regressive palatalization assimilation
+sŭ̂lʲnʲĭʦe > sŭ̂lʲnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sŭ̂lʲnʲʦe > sŭ̂lnʦe	Regressive palatalization assimilation
+STAGE 2: CZECH-SLOVAK
+sŭ̂lnʦe > sêlnʦe	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 3: CZECH
+sêlnʦe > selnʦe	Loss of other pitch accents
+selnʦe > sɛlnʦɛ	/e, æ/ -> /ɛ/
+sɛlnʦɛ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>CZECH: */sɛrdʦɛ/ - /sr̩ʦɛ/ <srdce>
@@ -327,6 +431,15 @@ cæʒĭk > cæʒek	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 3: CZECH
 cæʒek > cɛʒɛk	/e, æ/ -> /ɛ/
 cɛʒɛk		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>CZECH: */topl/ - /tɛpliː/ <teplý>
+tǒplŭ		Etymon
+STAGE 1: WEST SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+tǒpl > topl	Loss of other pitch accents
+topl		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
 	>CZECH: */uːxo/ - /uxo/ <ucho>
@@ -390,17 +503,6 @@ bʲɛːliː > bjɛːliː	Labial Cʲ -> Cj
 bjɛːliː > biːliː	Reflex of yat /jɛː/ -> /iː/
 biːliː		Final form
 
-"COW_1": /koˀrva/ <kőrva>
-	>CZECH: /kraːva/ <kráva> (3 changes)
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: CZECH
-krǎːva > kraːva	Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/
-kraːva		Final form
-
 "GOOD_1": /dǒbrŭjĭ/ <dòbrъjь>
 	>CZECH: /dobriː/ <dobrý> (4 changes)
 dǒbrŭjĭ		Etymon
@@ -438,6 +540,32 @@ kolʲɛ̌no > kolʲɛːno	Old acute accent becomes distinctive vowel length in p
 kolʲɛːno > kolɛːno	Loss of palatalization elsewhere
 kolɛːno > kolɛno	Reflex of yat /ɛː/ -> /ɛ/
 kolɛno		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>CZECH: /kraːva/ <kráva> (3 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: CZECH
+krǎːva > kraːva	Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/
+kraːva		Final form
+
+"BONE_1": /kôstĭ/ <kȍstь>
+	>CZECH: /kost/ <kost> (7 changes)
+kôstĭ		Etymon
+STAGE 1: WEST SLAVIC
+kôstĭ > kôstʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kôstʲĭ > kôsʲtʲĭ	Regressive palatalization assimilation
+kôsʲtʲĭ > kôsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+kôsʲtʲ > kôsʲc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: CZECH
+kôsʲc > kosʲc	Loss of other pitch accents
+kosʲc > kosc	Loss of palatalization elsewhere
+kosc > kost	Depalatalization of word-final obstruents: /c/ -> /t/
+kost		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>CZECH: /kr̝̊iːdlo/ <křídlo> (4 changes)

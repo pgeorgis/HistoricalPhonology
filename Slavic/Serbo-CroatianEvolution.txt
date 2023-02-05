@@ -1,4 +1,4 @@
-ŠTOKAVIAN: 63.3% [31/49] (average 4.2 changes)
+ŠTOKAVIAN: 55.9% [33/59] (average 4.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>ŠTOKAVIAN: */ʧeloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -13,18 +13,29 @@ STAGE 3: ŠTOKAVIAN
 ʧeloʋɛːk > ʧeloʋjeːk	/ɛ/ -> /je/
 ʧeloʋjeːk		Final form
 
-"COW_1": /koˀrva/ <kőrva>
-	>ŠTOKAVIAN: */krâːʋa/ - /krâʋa/ <krȁva>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: SOUTH SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: SOUTHWEST SLAVIC
-krǎːva > krǎːʋa	/v/ -> /ʋ/
-STAGE 4: ŠTOKAVIAN
-krǎːʋa > krâːʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-krâːʋa		Final form
+"BLACK_1": /ʧĭ̌rnŭ/ <čь̀rnъ>
+	>ŠTOKAVIAN: */ʧr̩̂n/ - /ʦr̩̂ːn/ <cȓn>
+ʧĭ̌rnŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ʧĭ̌rnŭ > ʧĭ̌rn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+ʧĭ̌rn > ʧə̌rn	Strong yers /ĭ, ŭ/ -> /ə/
+STAGE 3: ŠTOKAVIAN
+ʧə̌rn > ʧə̂rn	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+ʧə̂rn > ʧr̂n	Strong yer reflex /ə/ deleted before /r/
+ʧr̂n > ʧr̩̂n	Syllabification of /r, l/
+ʧr̩̂n		Final form
+
+"TWO_1": /dŭ̏va/ <dъ̏va>
+	>ŠTOKAVIAN: */d̏ʋâ/ - /dʋâː/ <dvȃ>
+dŭ̏va		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+d̏va > d̏ʋa	/v/ -> /ʋ/
+STAGE 3: ŠTOKAVIAN
+d̏ʋa > d̏ʋâ	Falling tones added to unaccented monosyllabic words
+d̏ʋâ		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>ŠTOKAVIAN: */jěːzik/ - /jězik/ <jèzik>
@@ -68,6 +79,26 @@ korǎ > korâ	Neo-Štokavian shift: Loss of pitch distinction, all rising acce
 korâ > kǒra	Neo-Štokavian shift: non-initial accents are retracted and become rising
 kǒra		Final form
 
+"COW_1": /koˀrva/ <kőrva>
+	>ŠTOKAVIAN: */krâːʋa/ - /krâʋa/ <krȁva>
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SOUTHWEST SLAVIC
+krǎːva > krǎːʋa	/v/ -> /ʋ/
+STAGE 4: ŠTOKAVIAN
+krǎːʋa > krâːʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+krâːʋa		Final form
+
+"BONE_1": /kôstĭ/ <kȍstь>
+	>ŠTOKAVIAN: */kôst/ - /kôːst/ <kȏst>
+kôstĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kôstĭ > kôst	Loss of weak yers /ĭ, ŭ/ -> ∅
+kôst		Final form
+
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>ŠTOKAVIAN: */krîː/ - /kr̩̂ːʋ/ <kȓv>
 krɨ̂ː		Etymon
@@ -91,6 +122,32 @@ STAGE 2: ŠTOKAVIAN
 mleːkǒ > mleːkô	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 mleːkô > mlěːko	Neo-Štokavian shift: non-initial accents are retracted and become rising
 mlěːko		Final form
+
+"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
+	>ŠTOKAVIAN: */mjêseːʨ/ - /mjêseːʦ/ <mjêseːʦ>
+mɛ̌sẽːcĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+mɛ̌sẽːcĭ > mʲɛ̌sẽːcĭ	Palatalization of certain consonants before <ě> /ɛː/
+mʲɛ̌sẽːcĭ > mʲɛ̌sẽːc	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+mʲɛ̌sẽːc > mɛ̌sẽːc	Loss of palatalization except /lʲ, nʲ/
+STAGE 3: ŠTOKAVIAN
+mɛ̌sẽːc > mɛ̌sẽːʨ	/c/ -> /ʨ/
+mɛ̌sẽːʨ > mɛ̌seːʨ	Denasalization: /ẽ/ -> /eː/
+mɛ̌seːʨ > mɛ̂seːʨ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+mɛ̂seːʨ > mjêseːʨ	/ɛ/ -> /je/
+mjêseːʨ		Final form
+
+"FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
+	>ŠTOKAVIAN: */nôɡat/ - /nôkat/ <nȍkat>
+nôɡŭtĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+nôɡŭtĭ > nôɡŭt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+nôɡŭt > nôɡət	Strong yers /ĭ, ŭ/ -> /ə/
+STAGE 3: ŠTOKAVIAN
+nôɡət > nôɡat	Strong yer reflex /ə/ -> /a/
+nôɡat		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>ŠTOKAVIAN: */nôːkat/ - /nôːʨ/ <nȏć>
@@ -157,6 +214,23 @@ pə̂ln > pə̂wn	/l/ -> /w/ in syllable coda
 pə̂wn > pûːn	/Vw/ -> /uː/
 pûːn		Final form
 
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>ŠTOKAVIAN: */rôɡ/ - /rôːɡ/ <rȏg>
+rôɡŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+rôɡ		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>ŠTOKAVIAN: */sûː/ - /sôːl/ <sȏl>
+sôlĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+sôlĭ > sôl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+sôl > sôw	/l/ -> /w/ in syllable coda
+sôw > sûː	/Vw/ -> /uː/
+sûː		Final form
+
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>ŠTOKAVIAN: */teːʒak/ - /těːʒak/ <téžak>
 tẽʒĭkŭ		Etymon
@@ -168,6 +242,17 @@ STAGE 3: ŠTOKAVIAN
 tẽʒək > teːʒək	Denasalization: /ẽ/ -> /eː/
 teːʒək > teːʒak	Strong yer reflex /ə/ -> /a/
 teːʒak		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>ŠTOKAVIAN: */tôpo/ - /tôpao/ <tȍpao>
+tǒplŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+tǒpl > tôpl	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+tôpl > tôpw	/l/ -> /w/ in syllable coda
+tôpw > tôpo	Word-final /w/ vocalized to /o/
+tôpo		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
 	>ŠTOKAVIAN: */ûːxo/ - /ûxo/ <ȕho>
@@ -321,6 +406,13 @@ STAGE 1: SOUTH SLAVIC
 lîːstŭ > lîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
 lîːst		Final form
 
+"MEAT_1": /mẽ̂ːso/ <mę̑so>
+	>ŠTOKAVIAN: /mêːso/ <mȇso> (1 changes)
+mẽ̂ːso		Etymon
+STAGE 1: ŠTOKAVIAN
+mẽ̂ːso > mêːso	Denasalization: /ẽ/ -> /eː/
+mêːso		Final form
+
 "EYE_1": /ôko/ <ȍko>
 	>ŠTOKAVIAN: /ôko/ <ȍko> (0 changes)
 ôko		Etymon
@@ -438,6 +530,18 @@ sûːxŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 sûːxŭ > sûːx	Loss of weak yers /ĭ, ŭ/ -> ∅
 sûːx		Final form
+
+"SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
+	>ŠTOKAVIAN: /sûːnʦe/ <sȗnce> (4 changes)
+sŭ̂lnĭʦe		Etymon
+STAGE 1: SOUTH SLAVIC
+sŭ̂lnĭʦe > sŭ̂lnʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+sŭ̂lnʦe > sə̂lnʦe	Strong yers /ĭ, ŭ/ -> /ə/
+STAGE 3: ŠTOKAVIAN
+sə̂lnʦe > sə̂wnʦe	/l/ -> /w/ in syllable coda
+sə̂wnʦe > sûːnʦe	/Vw/ -> /uː/
+sûːnʦe		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>ŠTOKAVIAN: /sr̩̂ʦe/ <sȑce> (5 changes)

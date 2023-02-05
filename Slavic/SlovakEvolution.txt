@@ -1,4 +1,4 @@
-SLOVAK: 45.8% [22/48] (average 6.2 changes)
+SLOVAK: 41.4% [24/58] (average 6.3 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>SLOVAK: */bɛɫiː/ - /bɪ̯ɛɫi/ <biely>
@@ -30,17 +30,19 @@ STAGE 2: SLOVAK
 ʧɛɫoʋɪ̯ɛk > ʧɛɫɔʋɪ̯ɛk	/o/ -> /ɔ/
 ʧɛɫɔʋɪ̯ɛk		Final form
 
-"COW_1": /koˀrva/ <kőrva>
-	>SLOVAK: */kraʋa/ - /krˈava/ <krava>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>SLOVAK: */ʧrniː/ - /ʧɪ̯ɛrni/ <čierny>
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ʧʲĭ̌rnŭjĭ > ʧʲ̌rnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲ̌rnŭj > ʧʲ̌rnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ʧʲ̌rnɨː > ʧʲ̌rniː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
-krǎːva > krava	Other pitch accents are lost
-krava > kraʋa	/v/ -> /ʋ/
-kraʋa		Final form
+ʧʲ̌rniː > ʧʲrniː	Other pitch accents are lost
+ʧʲrniː > ʧrniː	Regressive palatalization assimilation
+ʧrniː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>SLOVAK: */ɟɛsæc/ - /ɟɛsac/ <desať>
@@ -57,6 +59,15 @@ STAGE 3: SLOVAK
 ɟesʲæc > ɟesæc	Loss of palatalization elsewhere
 ɟesæc > ɟɛsæc	/e/ -> /ɛ/
 ɟɛsæc		Final form
+
+"TWO_1": /dŭ̏va/ <dъ̏va>
+	>SLOVAK: */d̏ʋa/ - /dʋa/ <dva>
+dŭ̏va		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+d̏va > d̏ʋa	/v/ -> /ʋ/
+d̏ʋa		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>SLOVAK: */jɛzɛrɔ/ - /jazɛrɔ/ <jazero>
@@ -121,6 +132,18 @@ korǎ > koraː	Neoacute (rising) pitch accent becomes distinctive vowel length:
 koraː > kɔraː	/o/ -> /ɔ/
 kɔraː		Final form
 
+"COW_1": /koˀrva/ <kőrva>
+	>SLOVAK: */kraʋa/ - /krˈava/ <krava>
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SLOVAK
+krǎːva > krava	Other pitch accents are lost
+krava > kraʋa	/v/ -> /ʋ/
+kraʋa		Final form
+
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>SLOVAK: */kri/ - /kr̩ʋ/ <krv>
 krɨ̂ː		Etymon
@@ -170,6 +193,36 @@ mjeːkoː > mjeːko	Rhythmic rule: shortening of the second of two consecutive l
 mjeːko > mjɛːko	/e/ -> /ɛ/
 mjɛːko > mjɛːkɔ	/o/ -> /ɔ/
 mjɛːkɔ		Final form
+
+"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
+	>SLOVAK: */mɛsæːʦ/ - /mɛsɪ̯aʦ/ <mɛsɪ̯aʦ>
+mɛ̌sẽːcĭ		Etymon
+STAGE 1: WEST SLAVIC
+mɛ̌sẽːcĭ > mʲɛ̌sʲẽːcĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+mʲɛ̌sʲẽːcĭ > mʲɛ̌sʲẽːʦĭ	Palatal assibilation
+mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+mʲɛ̌sʲẽːʦ > mʲɛ̌sʲæːʦ	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: SLOVAK
+mʲɛ̌sʲæːʦ > mʲɛsʲæːʦ	Other pitch accents are lost
+mʲɛsʲæːʦ > mɛsæːʦ	Loss of palatalization elsewhere
+mɛsæːʦ		Final form
+
+"FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
+	>SLOVAK: */nɔɦɛc/ - /ɲɛxt/ <necht>
+nôɡŭtĭ		Etymon
+STAGE 1: WEST SLAVIC
+nôɡŭtĭ > nôɡŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+nôɡŭtʲĭ > nôɡŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+nôɡŭtʲ > nôɡŭc	Palatalization strengthening: /tʲ/ -> /c/
+nôɡŭc > nôɦŭc	/ɡ/ -> /ɦ/
+nôɦŭc > nôɦec	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 3: SLOVAK
+nôɦec > noɦec	Other pitch accents are lost
+noɦec > noɦɛc	/e/ -> /ɛ/
+noɦɛc > nɔɦɛc	/o/ -> /ɔ/
+nɔɦɛc		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>SLOVAK: */nɔkc/ - /nɔʦ/ <noc>
@@ -252,6 +305,17 @@ pʲlniː > plniː	Regressive palatalization assimilation
 plniː > pɫniː	/l/ darkening
 pɫniː		Final form
 
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>SLOVAK: */rɔk/ - /rɔx/ <roh>
+rôɡŭ		Etymon
+STAGE 1: WEST SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+rôɡ > rôk	Final obstruent devoicing
+STAGE 2: SLOVAK
+rôk > rok	Other pitch accents are lost
+rok > rɔk	/o/ -> /ɔ/
+rɔk		Final form
+
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>SLOVAK: */ruːka/ - /ruka/ <ruka>
 rõːkǎ		Etymon
@@ -270,6 +334,35 @@ rɨ̌ba > rǐba	/ɨ/ -> /i/
 STAGE 2: SLOVAK
 rǐba > riːba	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
 riːba		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>SLOVAK: */sɔɫ/ - /sɔʎ/ <soľ>
+sôlĭ		Etymon
+STAGE 1: WEST SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+sôlʲ > solʲ	Other pitch accents are lost
+solʲ > sol	Loss of palatalization elsewhere
+sol > soɫ	/l/ darkening
+soɫ > sɔɫ	/o/ -> /ɔ/
+sɔɫ		Final form
+
+"SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
+	>SLOVAK: */sɛɫnʦɛ/ - /sˈɫ̩nʦɛ/ <slnce>
+sŭ̂lnĭʦe		Etymon
+STAGE 1: WEST SLAVIC
+sŭ̂lnĭʦe > sŭ̂lnʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+sŭ̂lnʲĭʦe > sŭ̂lʲnʲĭʦe	Regressive palatalization assimilation
+sŭ̂lʲnʲĭʦe > sŭ̂lʲnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sŭ̂lʲnʲʦe > sŭ̂lnʦe	Regressive palatalization assimilation
+STAGE 2: CZECH-SLOVAK
+sŭ̂lnʦe > sêlnʦe	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 3: SLOVAK
+sêlnʦe > selnʦe	Other pitch accents are lost
+selnʦe > seɫnʦe	/l/ darkening
+seɫnʦe > sɛɫnʦɛ	/e/ -> /ɛ/
+sɛɫnʦɛ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>SLOVAK: */sɛrdʦɛ/ - /sr̩ʦɛ/ <srdce>
@@ -300,6 +393,17 @@ cæʒĭk > cæʒek	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 3: SLOVAK
 cæʒek > cæʒɛk	/e/ -> /ɛ/
 cæʒɛk		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>SLOVAK: */tɔpɫ/ - /cɛpɫiː/ <teplý>
+tǒplŭ		Etymon
+STAGE 1: WEST SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+tǒpl > topl	Other pitch accents are lost
+topl > topɫ	/l/ darkening
+topɫ > tɔpɫ	/o/ -> /ɔ/
+tɔpɫ		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>SLOVAK: */zɛmjaː/ - /zɛm/ <zem>
@@ -393,6 +497,21 @@ kolɛno > koɫɛno	/l/ darkening
 koɫɛno > kɔɫɛnɔ	/o/ -> /ɔ/
 kɔɫɛnɔ		Final form
 
+"BONE_1": /kôstĭ/ <kȍstь>
+	>SLOVAK: /kɔsc/ <kosť> (7 changes)
+kôstĭ		Etymon
+STAGE 1: WEST SLAVIC
+kôstĭ > kôstʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kôstʲĭ > kôsʲtʲĭ	Regressive palatalization assimilation
+kôsʲtʲĭ > kôsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+kôsʲtʲ > kôsʲc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: SLOVAK
+kôsʲc > kosʲc	Other pitch accents are lost
+kosʲc > kosc	Loss of palatalization elsewhere
+kosc > kɔsc	/o/ -> /ɔ/
+kɔsc		Final form
+
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>SLOVAK: /kriːdɫɔ/ <krídlo> (6 changes)
 kriːdlǒ		Etymon
@@ -429,6 +548,19 @@ lʲîːst > lʲist	Other pitch accents are lost
 lʲist > list	Loss of palatalization elsewhere
 list > ɫist	/l/ darkening
 ɫist		Final form
+
+"MEAT_1": /mẽ̂ːso/ <mę̑so>
+	>SLOVAK: /mæsɔ/ <mäso> (5 changes)
+mẽ̂ːso		Etymon
+STAGE 1: WEST SLAVIC
+mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 2: CZECH-SLOVAK
+mʲẽ̂ːso > mʲæ̂ːso	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: SLOVAK
+mʲæ̂ːso > mʲæso	Other pitch accents are lost
+mʲæso > mæso	Loss of palatalization elsewhere
+mæso > mæsɔ	/o/ -> /ɔ/
+mæsɔ		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>SLOVAK: /ɔkɔ/ <oko> (2 changes)

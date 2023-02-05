@@ -1,4 +1,4 @@
-CZECH: 37.5% [18/48] (average 4.8 changes)
+CZECH: 39.6% [19/48] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -186,31 +186,16 @@ STAGE 2: CZECH
 ôbolk > obolk	Loss of pitch accent
 obolk		Final form
 
-"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>CZECH: */lakɛt/ - /lokɛt/ <loket>
-ôlkŭtĭ		Etymon
-STAGE 1: WEST SLAVIC
-ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
-lâkŭtĭ > lâkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lâkŭtʲĭ > lâkŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH-SLOVAK
-lâkŭtʲ > lâkŭc	Palatalization strengthening: /tʲ/ -> /c/
-lâkŭc > lâkec	Strong yers /ĭ, ŭ/ -> /e/
-STAGE 3: CZECH
-lâkec > lakec	Loss of pitch accent
-lakec > laket	Depalatalization of word-final obstruents: /c/ -> /t/
-laket > lakɛt	/e, æ/ -> /ɛ/
-lakɛt		Final form
-
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>CZECH: */rast/ - /ruːst/ <růst>
+	>CZECH: */rost/ - /ruːst/ <růst>
 ôrstŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
-râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-râst > rast	Loss of pitch accent
-rast		Final form
+STAGE 1: NORTH SLAVIC
+ôrstŭ > rôstŭ	Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/
+STAGE 2: WEST SLAVIC
+rôstŭ > rôst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+rôst > rost	Loss of pitch accent
+rost		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
 	>CZECH: */osm/ - /osm̩/ <osm>
@@ -488,6 +473,23 @@ ôko		Etymon
 STAGE 1: CZECH
 ôko > oko	Loss of pitch accent
 oko		Final form
+
+"ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
+	>CZECH: /lokɛt/ <loket> (8 changes)
+ôlkŭtĭ		Etymon
+STAGE 1: NORTH SLAVIC
+ôlkŭtĭ > lôkŭtĭ	Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/
+STAGE 2: WEST SLAVIC
+lôkŭtĭ > lôkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lôkŭtʲĭ > lôkŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+lôkŭtʲ > lôkŭc	Palatalization strengthening: /tʲ/ -> /c/
+lôkŭc > lôkec	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 4: CZECH
+lôkec > lokec	Loss of pitch accent
+lokec > loket	Depalatalization of word-final obstruents: /c/ -> /t/
+loket > lokɛt	/e, æ/ -> /ɛ/
+lokɛt		Final form
 
 "PLOUGH_1": /oˀrdlo/ <őrdlo>
 	>CZECH: /raːdlo/ <rádlo> (3 changes)

@@ -196,7 +196,7 @@ def CommonSlavic(word, pos=''):
     return word
 
 def NorthSlavic(word):
-    #East Slavic + Lechitic
+    #East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
     word.set_stage('North Slavic')
 
     #Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
@@ -870,7 +870,7 @@ def Polish(word):
 
 #Full paths from Latin to daughter languages
 def ProtoSlavic2Czech(word, **kwargs):
-    return Czech(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
+    return Czech(CzechSlovak(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
 
 def ProtoSlavic2Slovak(word, **kwargs):
     return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))

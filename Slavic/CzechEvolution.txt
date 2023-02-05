@@ -1,4 +1,4 @@
-CZECH: 40.4% [19/47] (average 5.0 changes)
+CZECH: 37.5% [18/48] (average 4.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -47,10 +47,11 @@ STAGE 3: CZECH
 ɟevjæt > ɟɛvjɛt	/e, æ/ -> /ɛ/
 ɟɛvjɛt		Final form
 
-"TONGUE_1": /ẽzɨ̌kŭ/ <ęzỳkъ>
+"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>CZECH: */jɛzɪk/ - /jazɪk/ <jazɪk>
-ẽzɨ̌kŭ		Etymon
+ẽzɨˀkŭ		Etymon
 STAGE 1: COMMON SLAVIC
+ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
 ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
 STAGE 2: WEST SLAVIC
 jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -75,13 +76,15 @@ STAGE 3: CZECH
 ɦoɟina > ɦoɟɪna	Short /i/ -> /ɪ/
 ɦoɟɪna		Final form
 
-"HEAD_1": /ɡolvá/ <golvà>
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CZECH: */ɦolva/ - /ɦlava/ <ɦlava>
-ɡolvá		Etymon
-STAGE 1: CZECH-SLOVAK
-ɡolvá > ɦolvá	/ɡ/ -> /ɦ/
-STAGE 2: CZECH
-ɦolvá > ɦolva	Loss of pitch accent
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: CZECH-SLOVAK
+ɡolvǎ > ɦolvǎ	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+ɦolvǎ > ɦolva	Loss of pitch accent
 ɦolva		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
@@ -135,6 +138,17 @@ lʲɛ̌to > lʲɛto	Loss of pitch accent
 lʲɛto > lɛto	Loss of palatalization elsewhere
 lɛto		Final form
 
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>CZECH: */liːst/ - /lɪst/ <lɪst>
+lîːstŭ		Etymon
+STAGE 1: WEST SLAVIC
+lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+lʲîːst > lʲiːst	Loss of pitch accent
+lʲiːst > liːst	Loss of palatalization elsewhere
+liːst		Final form
+
 "MILK_1": /melkǒ/ <melkò>
 	>CZECH: */mɲɛːko/ - /mlɛːko/ <mléko>
 melkǒ		Etymon
@@ -148,16 +162,20 @@ mjeːko > mɲeːko	Nasal assimilation: /mj/ -> /mɲ/
 mɲeːko > mɲɛːko	/e, æ/ -> /ɛ/
 mɲɛːko		Final form
 
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>CZECH: */liːst/ - /lɪst/ <lɪst>
-lîːstŭ		Etymon
+"NIGHT_1": /nôːktĭ/ <nȏktь>
+	>CZECH: */noːkt/ - /noʦ/ <noc>
+nôːktĭ		Etymon
 STAGE 1: WEST SLAVIC
-lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-lʲîːst > lʲiːst	Loss of pitch accent
-lʲiːst > liːst	Loss of palatalization elsewhere
-liːst		Final form
+nôːktĭ > nôːktʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+nôːktʲĭ > nôːkʲtʲĭ	Regressive palatalization assimilation
+nôːkʲtʲĭ > nôːkʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+nôːkʲtʲ > nôːkʲc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: CZECH
+nôːkʲc > noːkʲc	Loss of pitch accent
+noːkʲc > noːkc	Loss of palatalization elsewhere
+noːkc > noːkt	Depalatalization of word-final obstruents: /c/ -> /t/
+noːkt		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>CZECH: */obolk/ - /oblak/ <oblak>
@@ -194,14 +212,15 @@ STAGE 2: CZECH
 râst > rast	Loss of pitch accent
 rast		Final form
 
-"EIGHT_1": /osmĭ/ <osmь>
+"EIGHT_1": /ǒsmĭ/ <òsmь>
 	>CZECH: */osm/ - /osm̩/ <osm>
-osmĭ		Etymon
+ǒsmĭ		Etymon
 STAGE 1: WEST SLAVIC
-osmĭ > osmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-osmʲĭ > osʲmʲĭ	Regressive palatalization assimilation
-osʲmʲĭ > osʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+ǒsmʲĭ > ǒsʲmʲĭ	Regressive palatalization assimilation
+ǒsʲmʲĭ > ǒsʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH
+ǒsʲmʲ > osʲmʲ	Loss of pitch accent
 osʲmʲ > osm	Loss of palatalization elsewhere
 osm		Final form
 
@@ -217,23 +236,34 @@ pʲepʲel > pjepjel	Labial Cʲ -> Cj
 pjepjel > pjɛpjɛl	/e, æ/ -> /ɛ/
 pjɛpjɛl		Final form
 
-"BIRD_1": /pŭtakŭ/ <pъtakъ>
-	>CZECH: */ptak/ - /ptaːk/ <ptaːk>
-pŭtakŭ		Etymon
+"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
+	>CZECH: */pjɛːt/ - /pjɛt/ <pjɛt>
+pẽ̂ːtĭ		Etymon
 STAGE 1: WEST SLAVIC
-pŭtakŭ > ptak	Loss of weak yers /ĭ, ŭ/ -> ∅
-ptak		Final form
+pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pʲẽ̂ːtʲĭ > pʲẽ̂ːtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+pʲẽ̂ːtʲ > pʲẽ̂ːc	Palatalization strengthening: /tʲ/ -> /c/
+pʲẽ̂ːc > pʲæ̂ːc	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: CZECH
+pʲæ̂ːc > pʲæːc	Loss of pitch accent
+pʲæːc > pjæːc	Labial Cʲ -> Cj
+pjæːc > pjæːt	Depalatalization of word-final obstruents: /c/ -> /t/
+pjæːt > pjɛːt	/e, æ/ -> /ɛ/
+pjɛːt		Final form
 
-"FULL_1": /pĭ̌lnŭjĭ/ <pь̀lnъjь>
+"FULL_1": /pĭˀlnŭjĭ/ <pь̋lnъjь>
 	>CZECH: */plniː/ - /pl̩niː/ <plný>
-pĭ̌lnŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
+pĭˀlnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭˀlnŭjĭ > pĭ̌lnŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
 pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 pʲĭ̌lnŭjĭ > pʲ̌lnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 pʲ̌lnŭj > pʲ̌lnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
+STAGE 3: CZECH-SLOVAK
 pʲ̌lnɨː > pʲ̌lniː	/ɨ/ -> /i/
-STAGE 3: CZECH
+STAGE 4: CZECH
 pʲ̌lniː > pʲlniː	Loss of pitch accent
 pʲlniː > plniː	Regressive palatalization assimilation
 plniː		Final form
@@ -251,6 +281,15 @@ pʲěs > pʲes	Loss of pitch accent
 pʲes > pjes	Labial Cʲ -> Cj
 pjes > pjɛs	/e, æ/ -> /ɛ/
 pjɛs		Final form
+
+"HAND_1": /rõːkǎ/ <rǭkà>
+	>CZECH: */ruːka/ - /ruka/ <ruka>
+rõːkǎ		Etymon
+STAGE 1: CZECH-SLOVAK
+rõːkǎ > ruːkǎ	Vowel denasalization: /õ/ -> /u/
+STAGE 2: CZECH
+ruːkǎ > ruːka	Loss of pitch accent
+ruːka		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>CZECH: */suːxiː/ - /suxiː/ <suxiː>
@@ -341,7 +380,7 @@ STAGE 3: CZECH
 ʒ̂ltiː > ʒltiː	Loss of pitch accent
 ʒltiː		Final form
 
-"WHITE_1": /bɛ̌ːlŭjĭ/ <bělъjь>
+"WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>CZECH: /biːliː/ <bílý> (7 changes)
 bɛ̌ːlŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
@@ -355,6 +394,17 @@ bʲɛ̌ːliː > bʲɛːliː	Loss of pitch accent
 bʲɛːliː > bjɛːliː	Labial Cʲ -> Cj
 bjɛːliː > biːliː	Reflex of yat /jɛː/ -> /iː/
 biːliː		Final form
+
+"COW_1": /koˀrva/ <kȍrva>
+	>CZECH: /kraːva/ <kráva> (3 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: CZECH
+krǎːva > kraːva	Loss of pitch accent
+kraːva		Final form
 
 "GOOD_1": /dǒbrŭjĭ/ <dòbrъjь>
 	>CZECH: /dobriː/ <dobriː> (4 changes)
@@ -381,12 +431,14 @@ jezʲero > jezero	Loss of palatalization elsewhere
 jezero > jɛzɛro	/e, æ/ -> /ɛ/
 jɛzɛro		Final form
 
-"KNEE_1": /kolɛ̌no/ <kolě̀no>
-	>CZECH: /kolɛno/ <kolɛno> (3 changes)
-kolɛ̌no		Etymon
-STAGE 1: WEST SLAVIC
+"KNEE_1": /kolɛˀno/ <kolě̋no>
+	>CZECH: /kolɛno/ <kolɛno> (4 changes)
+kolɛˀno		Etymon
+STAGE 1: COMMON SLAVIC
+kolɛˀno > kolɛ̌no	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: CZECH
+STAGE 3: CZECH
 kolʲɛ̌no > kolʲɛno	Loss of pitch accent
 kolʲɛno > kolɛno	Loss of palatalization elsewhere
 kolɛno		Final form
@@ -415,16 +467,6 @@ lʲet > let	Loss of palatalization elsewhere
 let > lɛt	/e, æ/ -> /ɛ/
 lɛt		Final form
 
-"NIGHT_1": /nócĭ/ <nòťь>
-	>CZECH: /noʦ/ <noc> (3 changes)
-nócĭ		Etymon
-STAGE 1: WEST SLAVIC
-nócĭ > nóʦĭ	Palatal assibilation
-nóʦĭ > nóʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-nóʦ > noʦ	Loss of pitch accent
-noʦ		Final form
-
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>CZECH: /oɦɛɲ/ <oheň> (7 changes)
 ǒɡnʲĭ		Etymon
@@ -447,29 +489,24 @@ STAGE 1: CZECH
 ôko > oko	Loss of pitch accent
 oko		Final form
 
-"PLOUGH_1": /ǒrdlo/ <òrdlo>
-	>CZECH: /raːdlo/ <rádlo> (2 changes)
-ǒrdlo		Etymon
+"PLOUGH_1": /oˀrdlo/ <őrdlo>
+	>CZECH: /raːdlo/ <rádlo> (3 changes)
+oˀrdlo		Etymon
 STAGE 1: COMMON SLAVIC
+oˀrdlo > ǒrdlo	Glottalization in old acute syllables becomes rising pitch
 ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
 STAGE 2: CZECH
 rǎːdlo > raːdlo	Loss of pitch accent
 raːdlo		Final form
 
-"FIVE_1": /pẽtĭ/ <pętь>
-	>CZECH: /pjɛt/ <pjɛt> (7 changes)
-pẽtĭ		Etymon
+"BIRD_1": /pŭtǎːkŭ/ <pъtãkъ>
+	>CZECH: /ptaːk/ <ptaːk> (2 changes)
+pŭtǎːkŭ		Etymon
 STAGE 1: WEST SLAVIC
-pẽtĭ > pʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-pʲẽtʲĭ > pʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH-SLOVAK
-pʲẽtʲ > pʲẽc	Palatalization strengthening: /tʲ/ -> /c/
-pʲẽc > pʲæc	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: CZECH
-pʲæc > pjæc	Labial Cʲ -> Cj
-pjæc > pjæt	Depalatalization of word-final obstruents: /c/ -> /t/
-pjæt > pjɛt	/e, æ/ -> /ɛ/
-pjɛt		Final form
+pŭtǎːkŭ > ptǎːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+ptǎːk > ptaːk	Loss of pitch accent
+ptaːk		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>CZECH: /r̝ɛka/ <r̝ɛka> (4 changes)
@@ -482,15 +519,6 @@ rʲɛːka > r̝ɛːka	/rʲ/ -> /r̝/
 r̝ɛːka > r̝ɛka	Reflex of yat /ɛː/ -> /ɛ/
 r̝ɛka		Final form
 
-"HAND_1": /rõkǎ/ <rǫkà>
-	>CZECH: /ruka/ <ruka> (2 changes)
-rõkǎ		Etymon
-STAGE 1: CZECH-SLOVAK
-rõkǎ > rukǎ	Vowel denasalization: /õ/ -> /u/
-STAGE 2: CZECH
-rukǎ > ruka	Loss of pitch accent
-ruka		Final form
-
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>CZECH: /rɪba/ <ryba> (3 changes)
 rɨ̌ba		Etymon
@@ -501,15 +529,17 @@ rǐba > riba	Loss of pitch accent
 riba > rɪba	Short /i/ -> /ɪ/
 rɪba		Final form
 
-"OLD_1": /stǎrŭjĭ/ <stàrъjь>
-	>CZECH: /stariː/ <stariː> (4 changes)
-stǎrŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
+"OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
+	>CZECH: /stariː/ <stariː> (5 changes)
+staˀrŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+staˀrŭjĭ > stǎrŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
 stǎrŭjĭ > stǎrŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 stǎrŭj > stǎrɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
+STAGE 3: CZECH-SLOVAK
 stǎrɨː > stǎriː	/ɨ/ -> /i/
-STAGE 3: CZECH
+STAGE 4: CZECH
 stǎriː > stariː	Loss of pitch accent
 stariː		Final form
 

@@ -141,9 +141,28 @@ def AccentualParadigm(form):
     syllables = syllabify(form)
     nSyl = len(syllables)
 
-    # Forms without pitch accent
-    if not re.search('[̀́̂̌]', form):
-        return 'none'
+    # Unaccented: no pitch accent or glottalization
+    if not re.search('[̀́̂̌ˀ]', form):
+        return 'UNACCENTED'
+    
+    # Circumflex: long falling pitch
+    elif re.search('̂ː', form):
+        return 'CIRCUMFLEX'
+    
+    # (Old) Short: short falling pitch
+    elif re.search('̂(?!ː)', form):
+        return 'SHORT' 
+    
+    # (Old) Acute: glottalization
+    elif re.search('ˀ', form):
+        return 'ACUTE'
+
+    # Neoacute: rising pitch
+    elif re.search('̌', form):
+        return 'NEOACUTE'
+    
+    else:
+        return 'UNKNOWN'
 
 class SlavicWord(Word):
     def __init__(self, word, pos):
@@ -155,7 +174,11 @@ def CommonSlavic(word, pos=''):
     word.set_stage('Common Slavic')
 
     if word.accent is not None:
-        print(word.form, word.accent)
+        print(f'ACCENT: /{word.form}/ - {word.accent}')
+    # Acute accent glottalization becomes rising pitch
+    word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
+
+    # TODO: is Ivšić's law needed? could specify Proto-Slavic neoacute forms with original medial circumflex accent and apply Ivšić's law to yield neoacute
 
     #Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
     word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')

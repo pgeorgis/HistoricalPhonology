@@ -1,4 +1,4 @@
-SLOVAK: 43.1% [25/58] (average 6.4 changes)
+SLOVAK: 44.8% [26/58] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -82,18 +82,6 @@ jẽzǐk > jæzǐk	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 4: SLOVAK
 jæzǐk > jæzik	Other pitch accents are lost
 jæzik		Final form
-
-"HOUR_1": /ɡodina/ <godina>
-	>SLOVAK: */ɦɔɟina/ - /ɦˈɔɟina/ <hodina>
-ɡodina		Etymon
-STAGE 1: WEST SLAVIC
-ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: CZECH-SLOVAK
-ɡodʲina > ɡoɟina	Palatalization strengthening: /dʲ/ -> /ɟ/
-ɡoɟina > ɦoɟina	/ɡ/ -> /ɦ/
-STAGE 3: SLOVAK
-ɦoɟina > ɦɔɟina	/o/ -> /ɔ/
-ɦɔɟina		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>SLOVAK: */ɦɔɫʋa/ - /ɦɫaʋa/ <hlava>
@@ -468,6 +456,18 @@ STAGE 3: SLOVAK
 dǒbriː > dobriː	Other pitch accents are lost
 dobriː > dɔbriː	/o/ -> /ɔ/
 dɔbriː		Final form
+
+"HOUR_1": /ɡodina/ <godina>
+	>SLOVAK: /ɦɔɟina/ <hodina> (4 changes)
+ɡodina		Etymon
+STAGE 1: WEST SLAVIC
+ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 2: CZECH-SLOVAK
+ɡodʲina > ɡoɟina	Palatalization strengthening: /dʲ/ -> /ɟ/
+ɡoɟina > ɦoɟina	/ɡ/ -> /ɦ/
+STAGE 3: SLOVAK
+ɦoɟina > ɦɔɟina	/o/ -> /ɔ/
+ɦɔɟina		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>SLOVAK: /ɦʋɪ̯ɛzda/ <hviezda> (7 changes)

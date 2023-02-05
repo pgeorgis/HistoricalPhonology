@@ -388,6 +388,9 @@ def Bulgarian(word):
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
     
+    #/ʣ/ -> /z/
+    word.sub('ʣ', 'z')
+
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
 

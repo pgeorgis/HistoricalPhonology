@@ -1,19 +1,4 @@
-SLOVAK: 41.4% [24/58] (average 6.3 changes)
-
-"WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
-	>SLOVAK: */bɛɫiː/ - /bɪ̯ɛɫi/ <biely>
-bɛ̌ːlŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-bʲɛ̌ːlŭjĭ > bʲɛ̌ːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-bʲɛ̌ːlŭj > bʲɛ̌ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
-STAGE 3: SLOVAK
-bʲɛ̌ːliː > bʲɛliː	Other pitch accents are lost
-bʲɛliː > bɛliː	Loss of palatalization elsewhere
-bɛliː > bɛɫiː	/l/ darkening
-bɛɫiː		Final form
+SLOVAK: 43.1% [25/58] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -22,8 +7,8 @@ STAGE 1: WEST SLAVIC
 ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 ʧʲelovʲɛːkŭ > ʧʲelovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
-ʧʲelovʲɛːk > ʧelovɛːk	Loss of palatalization elsewhere
-ʧelovɛːk > ʧelovɪ̯ɛk	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+ʧʲelovʲɛːk > ʧʲelovʲɪ̯ɛk	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+ʧʲelovʲɪ̯ɛk > ʧelovɪ̯ɛk	Loss of palatalization elsewhere
 ʧelovɪ̯ɛk > ʧeɫovɪ̯ɛk	/l/ darkening
 ʧeɫovɪ̯ɛk > ʧeɫoʋɪ̯ɛk	/v/ -> /ʋ/
 ʧeɫoʋɪ̯ɛk > ʧɛɫoʋɪ̯ɛk	/e/ -> /ɛ/
@@ -174,8 +159,8 @@ STAGE 1: WEST SLAVIC
 lɛ̌to > lʲɛ̌to	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 STAGE 2: SLOVAK
 lʲɛ̌to > lʲɛːto	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
-lʲɛːto > lɛːto	Loss of palatalization elsewhere
-lɛːto > lɪ̯ɛto	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+lʲɛːto > lʲɪ̯ɛto	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+lʲɪ̯ɛto > lɪ̯ɛto	Loss of palatalization elsewhere
 lɪ̯ɛto > ɫɪ̯ɛto	/l/ darkening
 ɫɪ̯ɛto > ɫɪ̯ɛtɔ	/o/ -> /ɔ/
 ɫɪ̯ɛtɔ		Final form
@@ -438,6 +423,22 @@ STAGE 3: SLOVAK
 ʒltiː > ʒɫtiː	/l/ darkening
 ʒɫtiː		Final form
 
+"WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
+	>SLOVAK: /bɪ̯ɛɫi/ <biely> (8 changes)
+bɛ̌ːlŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+bʲɛ̌ːlŭjĭ > bʲɛ̌ːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+bʲɛ̌ːlŭj > bʲɛ̌ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
+STAGE 3: SLOVAK
+bʲɛ̌ːliː > bʲɪ̯ɛliː	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+bʲɪ̯ɛliː > bʲɪ̯ɛli	Rhythmic rule: shortening of the second of two consecutive long syllables
+bʲɪ̯ɛli > bɪ̯ɛli	Loss of palatalization elsewhere
+bɪ̯ɛli > bɪ̯ɛɫi	/l/ darkening
+bɪ̯ɛɫi		Final form
+
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
 	>SLOVAK: /ɟɛʋæc/ <deväť> (9 changes)
 dêvẽtĭ		Etymon
@@ -477,9 +478,9 @@ STAGE 2: CZECH-SLOVAK
 ɡvʲɛːzdǎ > ɦvʲɛːzdǎ	/ɡ/ -> /ɦ/
 STAGE 3: SLOVAK
 ɦvʲɛːzdǎ > ɦvʲɛːzdaː	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
-ɦvʲɛːzdaː > ɦvʲɛːzda	Rhythmic rule: shortening of the second of two consecutive long syllables
-ɦvʲɛːzda > ɦvɛːzda	Loss of palatalization elsewhere
-ɦvɛːzda > ɦvɪ̯ɛzda	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+ɦvʲɛːzdaː > ɦvʲɪ̯ɛzdaː	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+ɦvʲɪ̯ɛzdaː > ɦvʲɪ̯ɛzda	Rhythmic rule: shortening of the second of two consecutive long syllables
+ɦvʲɪ̯ɛzda > ɦvɪ̯ɛzda	Loss of palatalization elsewhere
 ɦvɪ̯ɛzda > ɦʋɪ̯ɛzda	/v/ -> /ʋ/
 ɦʋɪ̯ɛzda		Final form
 
@@ -658,9 +659,9 @@ STAGE 1: WEST SLAVIC
 rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 STAGE 2: SLOVAK
 rʲɛːkǎ > rʲɛːkaː	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
-rʲɛːkaː > rʲɛːka	Rhythmic rule: shortening of the second of two consecutive long syllables
-rʲɛːka > rɛːka	Loss of palatalization elsewhere
-rɛːka > rɪ̯ɛka	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+rʲɛːkaː > rʲɪ̯ɛkaː	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+rʲɪ̯ɛkaː > rʲɪ̯ɛka	Rhythmic rule: shortening of the second of two consecutive long syllables
+rʲɪ̯ɛka > rɪ̯ɛka	Loss of palatalization elsewhere
 rɪ̯ɛka		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>

@@ -781,6 +781,12 @@ def Slovak(word):
     if word.accent == 'NEOACUTE':
         word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])|$))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
         #unless there is already a long vowel in following syllable
+
+    #/ɛː/ -> /ɪ̯ɛ/
+    word.sub_nsyl('ɛ[̀́̂̌]?ː', 'ɪ̯ɛ', n_syl=1, op='>', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
+    #/ɛː/ -> /ɪ̯ɛ/
+    #word.sub('ɛ[̀́̂̌]?ː', 'ɪ̯ɛ', description='/ɛː/ -> /ɪ̯ɛ/')
+    
     #Loss of pitch accent
     word.sub('[̂̌́]ː?', '', description='Other pitch accents are lost')
 
@@ -793,8 +799,6 @@ def Slovak(word):
     #Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
-    #/ɛː/ -> /ɪ̯ɛ/
-    word.sub('ɛː', 'ɪ̯ɛ', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
 
     #/l/ -> /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkening')

@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate
+from phonTransforms import finalDevoicing, syllabify
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -136,9 +136,47 @@ def SlovakRhythmicRule(form):
                     form = form[:start] + shorten_dict[group] + form[end:]
     return form
 
+def AccentualParadigm(form):
+    """Returns the Proto-Slavic accentual paradigm of the word: acute, neoacute, circumflex, short, unaccented, or unknown"""
+    syllables = syllabify(form)
+    nSyl = len(syllables)
+
+    # Unaccented: no pitch accent or glottalization
+    if not re.search('[̀́̂̌ˀ]', form):
+        return 'UNACCENTED'
+    
+    # Circumflex: long falling pitch
+    elif re.search('̂ː', form):
+        return 'CIRCUMFLEX'
+    
+    # (Old) Short: short falling pitch
+    elif re.search('̂(?!ː)', form):
+        return 'SHORT' 
+    
+    # (Old) Acute: glottalization
+    elif re.search('ˀ', form):
+        return 'ACUTE'
+
+    # Neoacute: rising pitch
+    elif re.search('̌', form):
+        return 'NEOACUTE'
+    
+    else:
+        return 'UNKNOWN'
+
+class SlavicWord(Word):
+    def __init__(self, word, pos):
+        super().__init__(word, pos)
+        self.accent = AccentualParadigm(word)
+
 def CommonSlavic(word, pos=''):
-    word = Word(word, pos=pos)
+    word = SlavicWord(word, pos=pos)
     word.set_stage('Common Slavic')
+
+    # Acute accent glottalization becomes rising pitch
+    word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
+
+    # TODO: is Ivšić's law needed? could specify Proto-Slavic neoacute forms with original medial circumflex accent and apply Ivšić's law to yield neoacute
 
     #Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
     word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')
@@ -151,10 +189,9 @@ def CommonSlavic(word, pos=''):
     #Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
 
-    #Liquid metathesis: /oRC/ -> /RaC/
-    #Acute syllable (+ grave, to include former acute syllables; rising, either long or short)
-    word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/')
-    #word.sub(r'^(o)(̌ː?|̂)([rl])([^aeɛioɔuỹ])', r'\3a\2\4', description='Liquid metathesis: /oRC/ -> /RaC/')
+    #Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
+    if word.accent in ('ACUTE', 'NEOACUTE'):
+        word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/')
     
     return word
 
@@ -162,8 +199,9 @@ def NorthSlavic(word):
     #East Slavic + Lechitic
     word.set_stage('North Slavic')
 
-    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
-    word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1\3', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RôC/')
+    #Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+    if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
+        word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1\3', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
 
     return word
 
@@ -328,20 +366,19 @@ def Ukrainian(word):
 def SouthSlavic(word):
     word.set_stage('South Slavic')
 
-    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
-    word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+    #Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+    if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
+        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+   
+   #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
 
     #Palatalization of certain consonants before <ě> /ɛː/
     word.sub('(?<![ʲjʦ])(?=ɛ)', 'ʲ', description='Palatalization of certain consonants before <ě> /ɛː/')
-
-    #Loss of short vowels
-    #word.sub(r'(?<![aeɛiourl])[iu]̆([̂̌])([aeɛiourl])', r'\2\1', 'Loss of short vowels')
-    #word.sub('[iu]̆', '', 'Loss of short vowels')
 
     #Palatal assimilation
     word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
@@ -461,59 +498,46 @@ def Slovenian(word):
     word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
-    word.sub(r'õ([̀́̂̌])?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
-    word.sub(r'ẽ([̀́̂̌])?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
+    word.sub(r'õ([̀́̂̌])?ː?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
+    word.sub(r'ẽ([̀́̂̌])?ː?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
 
-    #Pitch accent shifts: monosyllabic words
-    word.multisub(
-        patterns=[
-            '(?<!ː)̂(?!ː)', #short falling (short)
-            '̂ː', #long falling (circumflex)
-            '̌(?!ː)', #short rising (grave)
-            '̌ː', #long rising (neoacute)
-        ],
-        repls=[
-            '́ː', #short falling (short) becomes long high (circumflex)
-            '́ː', #long falling (circumflex) becomes long high (circumflex)
-            '́', #short rising (grave) becomes short high (double grave)
-            '̀ː', #long rising (neoacute) becomes long low (acute)
-        ],
-        description='Pitch accent shifts',
-        n_syl=1,
-        op='='
-    )
-    #Pitch accent shifts: bisyllabic words
-    word.multisub(
-        patterns=[
-            #short falling (short)
-            r'(?<!ː)̂(.*)([aeɛəioɔu])(ː?)(.*)', 
-            r'(?<!ː)̂', 
+    #Pitch accent shifts
+    if word.accent in ('SHORT', 'CIRCUMFLEX'): # falling pitch
+        word.sub_nsyl('̂ː?', '́ː', n_syl=1, op='=', description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/')
+        word.multisub(
+            patterns=[r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'̂ː?'],
+            repls=[r'\1\2́ː\4', r'́ː'],
+            n_syl=2,
+            op='>=',
+            description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/')
+    
+    elif word.accent == 'NEOACUTE': # rising pitch without earlier glottalization
+        # Long neoacute
+        word.sub_nsyl('̌ː', '̀ː', n_syl=1, op='=', description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ː/ -> /V̀ː/')
+        word.multisub(
+            patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː', r'̌ː'],
+            repls=[r'\1̀ː\3', r'̀ː'],
+            n_syl=2,
+            op='=',
+            description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ːV, VV̌ː/ -> /V̀ːV/')
 
-            #long rising (acute)
-            r'([aeɛəioɔu])(ː?)(.*)̌ː', 
-            r'̌ː', 
-
-            #short rising (grave)
-            r'([aeɛəioɔu])(ː?)(.*)̌(?!ː)', 
-            r'̌(?!ː)', 
-        ],
-        repls=[
-            ##short falling (short) becomes long high (circumflex) on second syllable
-            r'\1\2́ː\4', 
-            r'́ː', 
-            
-            #long rising (acute) becomes long low on first syllable
-            r'\1̀ː\3', 
-            r'̀ː',
-
-            #short rising (grave) becomes long low (acute) on first syllable 
-            r'\1̀ː\3', 
-            r'̀ː', 
-        ],
-        description='Pitch accent shifts',
-        n_syl=2,
-        op='='
-    )
+        # Short neoacute
+        word.sub_nsyl('̌(?!ː)', '́', n_syl=1, op='=', description='Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ -> /V́/')
+        word.multisub(
+            patterns=[r'([aeɛəioɔu])(ː?)(.*)̌(?!ː)', r'̌(?!ː)'],
+            repls=[r'\1̀ː\3', r'̀ː'], 
+            n_syl=2, 
+            op='>=', 
+            description='Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
+    
+    elif word.accent == 'ACUTE': # rising pitch with earlier glottalization
+        word.sub_nsyl('̌ː?', '́', n_syl=1, op='=', description='Old acute (rising) accent becomes short high pitch accent: /V̌/ -> /V́/')
+        word.multisub(
+            patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː?(?!.*[aeɛəioɔu])', r'([aeɛəioɔu])(ː?)(.*)̌ː?(?=.*[aeɛəioɔu].*$)', r'̌ː?'],
+            repls=[r'\1̀ː\3', r'\1\2\3̀ː', r'̀ː'], #doesn't change position in >2 syllabic words
+            n_syl=2, 
+            op='>=', 
+            description='Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
 
     #Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
     word.multisub(
@@ -646,10 +670,13 @@ def WestSlavic(word):
         description='Fleeting vowel epenthesis: CN# -> CeN#'
     )
 
-    #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
-    word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+    #Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+    if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
+        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+    
+    #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
@@ -662,9 +689,6 @@ def WestSlavic(word):
 
     #/mlʲ/ -> /mj/
     word.sub('mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/')
-
-    #Loss of pitch accent
-    word.sub('[̂̌́]', '', description='Loss of pitch accent')
 
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
@@ -705,9 +729,8 @@ def CzechSlovak(word):
 def Czech(word):
     word.set_stage('Czech')
 
-    # #Fleeting vowel epenthesis to break up consonant clusters
-    # word.sub(r'(?<![aeɛiɨous]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
-    # word.sub(r'(?<![aeɛiɨous])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    #Loss of pitch accent
+    word.sub('[̂̌́]', '', description='Loss of pitch accent')
 
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -743,6 +766,13 @@ def Czech(word):
 def Slovak(word):
     word.set_stage('Slovak')
 
+    #Pitch accent turns into vowel length contrast
+    if word.accent == 'NEOACUTE':
+        word.sub('̌ː?', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
+    else:
+        #Loss of pitch accent
+        word.sub('[̂̌́]ː?', '', description='Pitch accents other than neoacute become distinctive short vowel length')
+
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
 
@@ -770,6 +800,9 @@ def Slovak(word):
 def Polish(word):
     word.set_stage('Polish')
 
+    #Loss of pitch accent
+    word.sub('[̂̌́]', '', description='Loss of pitch accent')
+
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
@@ -784,7 +817,7 @@ def Polish(word):
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
 
-    #Loss of vowel length
+    #Loss of vowel length and pitch accent
     word.sub('ː', '', description='Loss of vowel length')
 
     #Voicing assimilation

@@ -1,4 +1,4 @@
-MACEDONIAN: 30.2% [13/43] (average 3.8 changes)
+MACEDONIAN: 31.8% [14/44] (average 3.9 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bˈel/ <бел>
@@ -21,13 +21,13 @@ STAGE 2: SOUTHEAST SLAVIC
 ʧelovʲɛːk > ʧelovʲɛk	Loss of vowel length
 ʧelovʲɛk		Final form
 
-"GOOD_1": /dóbrŭ/ <dòbrъ>
+"GOOD_1": /dǒbrŭ/ <dòbrъ>
 	>MACEDONIAN: */dˈobr/ - /dˈobar/ <добар>
-dóbrŭ		Etymon
+dǒbrŭ		Etymon
 STAGE 1: SOUTH SLAVIC
-dóbrŭ > dóbr	Loss of weak yers /ĭ, ŭ/ -> ∅
+dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-dóbr > dˈobr	Pitch accent becomes stress accent
+dǒbr > dˈobr	Pitch accent becomes stress accent
 dˈobr		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
@@ -48,10 +48,11 @@ STAGE 2: SOUTHEAST SLAVIC
 jêzero > jˈezero	Pitch accent becomes stress accent
 jˈezero		Final form
 
-"TONGUE_1": /ẽzɨ̌kŭ/ <ęzỳkъ>
+"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>MACEDONIAN: */jezˈik/ - /jˈazik/ <јазик>
-ẽzɨ̌kŭ		Etymon
+ẽzɨˀkŭ		Etymon
 STAGE 1: COMMON SLAVIC
+ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
 ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
 STAGE 2: SOUTH SLAVIC
 jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -66,11 +67,13 @@ jezˈik		Final form
 ɡodina		Etymon
 ɡodina		Final form
 
-"HEAD_1": /ɡolvá/ <golvà>
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>MACEDONIAN: */ɡolvˈa/ - /ɡlˈava/ <глава>
-ɡolvá		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-ɡolvá > ɡolvˈa	Pitch accent becomes stress accent
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTHEAST SLAVIC
+ɡolvǎ > ɡolvˈa	Pitch accent becomes stress accent
 ɡolvˈa		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
@@ -85,12 +88,14 @@ STAGE 2: SOUTHEAST SLAVIC
 ʣvʲɛːzdˈa > ʣvʲɛzdˈa	Loss of vowel length
 ʣvʲɛzdˈa		Final form
 
-"KNEE_1": /kolɛ̌no/ <kolě̀no>
+"KNEE_1": /kolɛˀno/ <kolě̋no>
 	>MACEDONIAN: */kolʲˈɛno/ - /kˈoleno/ <колено>
-kolɛ̌no		Etymon
-STAGE 1: SOUTH SLAVIC
+kolɛˀno		Etymon
+STAGE 1: COMMON SLAVIC
+kolɛˀno > kolɛ̌no	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization of certain consonants before <ě> /ɛː/
-STAGE 2: SOUTHEAST SLAVIC
+STAGE 3: SOUTHEAST SLAVIC
 kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
 kolʲˈɛno		Final form
 
@@ -144,11 +149,24 @@ lʲɛ̌to > lʲˈɛto	Pitch accent becomes stress accent
 lʲˈɛto		Final form
 
 "MILK_1": /melkǒ/ <melkò>
-	>MACEDONIAN: */melkˈo/ - /mlˈeko/ <млеко>
+	>MACEDONIAN: */mlekˈo/ - /mlˈeko/ <млеко>
 melkǒ		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-melkǒ > melkˈo	Pitch accent becomes stress accent
-melkˈo		Final form
+STAGE 1: SOUTH SLAVIC
+melkǒ > mleːkǒ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 2: SOUTHEAST SLAVIC
+mleːkǒ > mleːkˈo	Pitch accent becomes stress accent
+mleːkˈo > mlekˈo	Loss of vowel length
+mlekˈo		Final form
+
+"NIGHT_1": /nôːktĭ/ <nȏktь>
+	>MACEDONIAN: */nˈokt/ - /nˈoc/ <ноќ>
+nôːktĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+nôːktĭ > nôːkt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+nôːkt > nˈoːkt	Pitch accent becomes stress accent
+nˈoːkt > nˈokt	Loss of vowel length
+nˈokt		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>MACEDONIAN: */ˈobolk/ - /ˈoblak/ <облак>
@@ -180,27 +198,21 @@ STAGE 3: MACEDONIAN
 lˈakŭt > lˈakot	Strong yers /ĭ, ŭ/ -> /o/
 lˈakot		Final form
 
-"EIGHT_1": /osmĭ/ <osmь>
-	>MACEDONIAN: */osm/ - /ˈosum/ <осум>
-osmĭ		Etymon
+"EIGHT_1": /ǒsmĭ/ <òsmь>
+	>MACEDONIAN: */ˈosm/ - /ˈosum/ <осум>
+ǒsmĭ		Etymon
 STAGE 1: SOUTH SLAVIC
-osmĭ > osm	Loss of weak yers /ĭ, ŭ/ -> ∅
-osm		Final form
-
-"FIVE_1": /pẽtĭ/ <pętь>
-	>MACEDONIAN: */pet/ - /pˈet/ <пет>
-pẽtĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-pẽtĭ > pẽt	Loss of weak yers /ĭ, ŭ/ -> ∅
+ǒsmĭ > ǒsm	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-pẽt > pet	Vowel denasalization: /ẽ/ -> /e/
-pet		Final form
+ǒsm > ˈosm	Pitch accent becomes stress accent
+ˈosm		Final form
 
-"HAND_1": /rõkǎ/ <rǫkà>
+"HAND_1": /rõːkǎ/ <rǭkà>
 	>MACEDONIAN: */rakˈa/ - /rˈaka/ <рака>
-rõkǎ		Etymon
+rõːkǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
-rõkǎ > rõkˈa	Pitch accent becomes stress accent
+rõːkǎ > rõːkˈa	Pitch accent becomes stress accent
+rõːkˈa > rõkˈa	Loss of vowel length
 rõkˈa > rɤkˈa	Vowel denasalization: /õ/ -> /ɤ/
 STAGE 2: MACEDONIAN
 rɤkˈa > rakˈa	/ɤ/ merged with /a/
@@ -278,6 +290,18 @@ STAGE 1: SOUTHEAST SLAVIC
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa		Final form
 
+"COW_1": /koˀrva/ <kȍrva>
+	>MACEDONIAN: /krˈava/ <крава> (4 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SOUTHEAST SLAVIC
+krǎːva > krˈaːva	Pitch accent becomes stress accent
+krˈaːva > krˈava	Loss of vowel length
+krˈava		Final form
+
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>MACEDONIAN: /dˈeset/ <десет> (3 changes)
 dêsẽtĭ		Etymon
@@ -318,15 +342,6 @@ lîːst > lˈiːst	Pitch accent becomes stress accent
 lˈiːst > lˈist	Loss of vowel length
 lˈist		Final form
 
-"NIGHT_1": /nócĭ/ <nòťь>
-	>MACEDONIAN: /nˈoc/ <ноќ> (2 changes)
-nócĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-nócĭ > nóc	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-nóc > nˈoc	Pitch accent becomes stress accent
-nˈoc		Final form
-
 "EYE_1": /ôko/ <ȍko>
 	>MACEDONIAN: /ˈoko/ <око> (1 changes)
 ôko		Etymon
@@ -334,11 +349,12 @@ STAGE 1: SOUTHEAST SLAVIC
 ôko > ˈoko	Pitch accent becomes stress accent
 ˈoko		Final form
 
-"PLOUGH_1": /ǒrdlo/ <òrdlo>
-	>MACEDONIAN: /rˈalo/ <рало> (4 changes)
-ǒrdlo		Etymon
+"PLOUGH_1": /oˀrdlo/ <őrdlo>
+	>MACEDONIAN: /rˈalo/ <рало> (5 changes)
+oˀrdlo		Etymon
 STAGE 1: COMMON SLAVIC
-ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
+oˀrdlo > ǒrdlo	Glottalization in old acute syllables becomes rising pitch
+ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
 STAGE 2: SOUTH SLAVIC
 rǎːdlo > rǎːlo	/tl, dl/ -> /l/
 STAGE 3: SOUTHEAST SLAVIC
@@ -365,14 +381,27 @@ STAGE 2: SOUTHEAST SLAVIC
 pêpel > pˈepel	Pitch accent becomes stress accent
 pˈepel		Final form
 
-"FULL_1": /pĭ̌lnŭ/ <pь̀lnъ>
-	>MACEDONIAN: /pˈoln/ <полн> (3 changes)
-pĭ̌lnŭ		Etymon
+"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
+	>MACEDONIAN: /pˈet/ <пет> (4 changes)
+pẽ̂ːtĭ		Etymon
 STAGE 1: SOUTH SLAVIC
-pĭ̌lnŭ > pĭ̌ln	Loss of weak yers /ĭ, ŭ/ -> ∅
+pẽ̂ːtĭ > pẽ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
+pẽ̂ːt > pˈẽːt	Pitch accent becomes stress accent
+pˈẽːt > pˈẽt	Loss of vowel length
+pˈẽt > pˈet	Vowel denasalization: /ẽ/ -> /e/
+pˈet		Final form
+
+"FULL_1": /pĭˀlnŭ/ <pь̋lnъ>
+	>MACEDONIAN: /pˈoln/ <полн> (4 changes)
+pĭˀlnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭˀlnŭ > pĭ̌lnŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+pĭ̌lnŭ > pĭ̌ln	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
 pĭ̌ln > pˈĭln	Pitch accent becomes stress accent
-STAGE 3: MACEDONIAN
+STAGE 4: MACEDONIAN
 pˈĭln > pˈoln	Strong yers /ĭ, ŭ/ -> /o/
 pˈoln		Final form
 

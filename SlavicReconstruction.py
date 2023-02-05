@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate
+from phonTransforms import finalDevoicing, syllabify
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -136,9 +136,26 @@ def SlovakRhythmicRule(form):
                     form = form[:start] + shorten_dict[group] + form[end:]
     return form
 
+def AccentualParadigm(form):
+    """Returns the Proto-Slavic accentual paradigm of the word: acute, neoacute, or circumflex"""
+    syllables = syllabify(form)
+    nSyl = len(syllables)
+
+    # Forms without pitch accent
+    if not re.search('[̀́̂̌]', form):
+        return 'none'
+
+class SlavicWord(Word):
+    def __init__(self, word, pos):
+        super().__init__(word, pos)
+        self.accent = AccentualParadigm(word)
+
 def CommonSlavic(word, pos=''):
-    word = Word(word, pos=pos)
+    word = SlavicWord(word, pos=pos)
     word.set_stage('Common Slavic')
+
+    if word.accent is not None:
+        print(word.form, word.accent)
 
     #Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
     word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')

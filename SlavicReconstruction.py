@@ -331,17 +331,13 @@ def SouthSlavic(word):
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
 
     #Palatalization of certain consonants before <ě> /ɛː/
     word.sub('(?<![ʲjʦ])(?=ɛ)', 'ʲ', description='Palatalization of certain consonants before <ě> /ɛː/')
-
-    #Loss of short vowels
-    #word.sub(r'(?<![aeɛiourl])[iu]̆([̂̌])([aeɛiourl])', r'\2\1', 'Loss of short vowels')
-    #word.sub('[iu]̆', '', 'Loss of short vowels')
 
     #Palatal assimilation
     word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
@@ -649,7 +645,7 @@ def WestSlavic(word):
     #Liquid metathesis: /oRC/ -> / RoC/ in circumflex ((long?) falling) syllables
     word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌])ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )

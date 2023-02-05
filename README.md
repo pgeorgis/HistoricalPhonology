@@ -2,7 +2,26 @@
 
 
 ## Table of Contents
+* [Introduction](#introduction)
 * [Setup](#setup)
+
+# Introduction
+This package introduces a number of tools for reconstructing, tracing, and testing historical sound changes from an ancestral variety to one or more daughter languages or dialects. 
+
+These tools operate on phonetic transcriptions of words transcribed in the International Phonetic Alphabet (IPA). Sound changes are defined as regular expression transformations that are grouped into stages of linguistic evolution, associated with a phylogenetic innovation or regional feature, which are then applied in sequence and/or as recurring rules or constraints.
+
+These tools can be used by linguists to:
+- Validate proposed sound changes on large sets of lexical data
+- Trace the phonological history of individual word forms
+- Validate phylogenetic classifications
+- Automatically reconstruct intermediate (possibly unattested) historical varieties
+- Identify irregular or borrowed forms
+- Identify errors or inconsistencies in IPA transcriptions
+
+Three example datasets with sound changes are included:
+- Romance, with Latin as the ancestral variety
+- Slavic, with Proto-Slavic as the ancestral variety
+- Sinosphere (Sinitic + Sino-Korean, Sino-Japanese, and Sino-Vietnamese), with Classical Chinese as the ancestral variety
 
 # Setup 
 When setting up for the first time, please create and activate the virtual environment (venv) and install required packages. After the initial set up, only activation of the venv is required. 

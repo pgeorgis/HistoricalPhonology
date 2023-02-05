@@ -659,9 +659,6 @@ def WestSlavic(word):
     #/mlʲ/ -> /mj/
     word.sub('mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/')
 
-    #Loss of pitch accent
-    word.sub('[̂̌́]', '', description='Loss of pitch accent')
-
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
@@ -701,9 +698,8 @@ def CzechSlovak(word):
 def Czech(word):
     word.set_stage('Czech')
 
-    # #Fleeting vowel epenthesis to break up consonant clusters
-    # word.sub(r'(?<![aeɛiɨous]ː)([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
-    # word.sub(r'(?<![aeɛiɨous])([mnɲ]ʲ?)(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    #Loss of pitch accent
+    word.sub('[̂̌́]', '', description='Loss of pitch accent')
 
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -739,6 +735,16 @@ def Czech(word):
 def Slovak(word):
     word.set_stage('Slovak')
 
+    #Pitch accent turns into vowel length contrast (monosyllabic words only?)
+    word.multisub(
+        patterns=['̌ː?', '̂ː?'],
+        repls=['ː', ''],
+        description='Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/',
+        n_syl=1, op='='
+    )
+    #Loss of pitch accent
+    word.sub('[̂̌́]', '', description='Loss of pitch accent elsewhere')
+
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
 
@@ -766,6 +772,9 @@ def Slovak(word):
 def Polish(word):
     word.set_stage('Polish')
 
+    #Loss of pitch accent
+    word.sub('[̂̌́]', '', description='Loss of pitch accent')
+
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
@@ -780,7 +789,7 @@ def Polish(word):
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
 
-    #Loss of vowel length
+    #Loss of vowel length and pitch accent
     word.sub('ː', '', description='Loss of vowel length')
 
     #Voicing assimilation

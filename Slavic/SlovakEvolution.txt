@@ -1,4 +1,4 @@
-SLOVAK: 46.8% [22/47] (average 5.9 changes)
+SLOVAK: 48.9% [23/47] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -20,13 +20,13 @@ STAGE 2: SLOVAK
 dêsẽtĭ		Etymon
 STAGE 1: WEST SLAVIC
 dêsẽtĭ > dʲêsʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-dʲêsʲẽtʲĭ > dʲesʲẽtʲĭ	Loss of pitch accent
-dʲesʲẽtʲĭ > dʲesʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲêsʲẽtʲĭ > dʲêsʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH-SLOVAK
-dʲesʲẽtʲ > dʲesʲẽc	Palatalization strengthening: /tʲ/ -> /c/
-dʲesʲẽc > ɟesʲẽc	Palatalization strengthening: /dʲ/ -> /ɟ/
-ɟesʲẽc > ɟesʲæc	Vowel denasalization: /ẽ/ -> /æ/
+dʲêsʲẽtʲ > dʲêsʲẽc	Palatalization strengthening: /tʲ/ -> /c/
+dʲêsʲẽc > ɟêsʲẽc	Palatalization strengthening: /dʲ/ -> /ɟ/
+ɟêsʲẽc > ɟêsʲæc	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: SLOVAK
+ɟêsʲæc > ɟesʲæc	Loss of pitch accent elsewhere
 ɟesʲæc > ɟesæc	Loss of palatalization elsewhere
 ɟesæc > ɟɛsæc	/e/ -> /ɛ/
 ɟɛsæc		Final form
@@ -38,8 +38,8 @@ STAGE 1: COMMON SLAVIC
 êzero > jêzero	Addition of /j/ before word-initial front vowels
 STAGE 2: WEST SLAVIC
 jêzero > jêzʲero	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-jêzʲero > jezʲero	Loss of pitch accent
 STAGE 3: SLOVAK
+jêzʲero > jezʲero	Loss of pitch accent elsewhere
 jezʲero > jezero	Loss of palatalization elsewhere
 jezero > jɛzɛro	/e/ -> /ɛ/
 jɛzɛro > jɛzɛrɔ	/o/ -> /ɔ/
@@ -51,11 +51,12 @@ ẽzɨ̌kŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
 STAGE 2: WEST SLAVIC
-jẽzɨ̌kŭ > jẽzɨkŭ	Loss of pitch accent
-jẽzɨkŭ > jẽzɨk	Loss of weak yers /ĭ, ŭ/ -> ∅
+jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
-jẽzɨk > jẽzik	/ɨ/ -> /i/
-jẽzik > jæzik	Vowel denasalization: /ẽ/ -> /æ/
+jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
+jẽzǐk > jæzǐk	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 4: SLOVAK
+jæzǐk > jæzik	Loss of pitch accent elsewhere
 jæzik		Final form
 
 "HOUR_1": /ɡodina/ <godina>
@@ -73,11 +74,10 @@ STAGE 3: SLOVAK
 "HEAD_1": /ɡolvá/ <golvà>
 	>SLOVAK: */ɦɔɫʋa/ - /ɦɫaʋa/ <ɦɫaʋa>
 ɡolvá		Etymon
-STAGE 1: WEST SLAVIC
-ɡolvá > ɡolva	Loss of pitch accent
-STAGE 2: CZECH-SLOVAK
-ɡolva > ɦolva	/ɡ/ -> /ɦ/
-STAGE 3: SLOVAK
+STAGE 1: CZECH-SLOVAK
+ɡolvá > ɦolvá	/ɡ/ -> /ɦ/
+STAGE 2: SLOVAK
+ɦolvá > ɦolva	Loss of pitch accent elsewhere
 ɦolva > ɦoɫva	/l/ darkening
 ɦoɫva > ɦoɫʋa	/v/ -> /ʋ/
 ɦoɫʋa > ɦɔɫʋa	/o/ -> /ɔ/
@@ -86,43 +86,29 @@ STAGE 3: SLOVAK
 "BARK_1": /korǎ/ <korà>
 	>SLOVAK: */kɔra/ - /kʊ̯ɔra/ <kʊ̯ɔra>
 korǎ		Etymon
-STAGE 1: WEST SLAVIC
-korǎ > kora	Loss of pitch accent
-STAGE 2: SLOVAK
+STAGE 1: SLOVAK
+korǎ > kora	Loss of pitch accent elsewhere
 kora > kɔra	/o/ -> /ɔ/
 kɔra		Final form
 
 "BLOOD_1": /krɨ̂ː/ <kry̑>
-	>SLOVAK: */kriː/ - /kr̩ʋ/ <kr̩ʋ>
+	>SLOVAK: */kri/ - /kr̩ʋ/ <kr̩ʋ>
 krɨ̂ː		Etymon
-STAGE 1: WEST SLAVIC
-krɨ̂ː > krɨː	Loss of pitch accent
-STAGE 2: CZECH-SLOVAK
-krɨː > kriː	/ɨ/ -> /i/
-kriː		Final form
-
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>SLOVAK: */kʋɪ̯ɛt/ - /kʋɛt/ <kʋɛt>
-kvɛ̂ːtŭ		Etymon
-STAGE 1: WEST SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-kvʲɛ̂ːtŭ > kvʲɛːtŭ	Loss of pitch accent
-kvʲɛːtŭ > kvʲɛːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 1: CZECH-SLOVAK
+krɨ̂ː > krîː	/ɨ/ -> /i/
 STAGE 2: SLOVAK
-kvʲɛːt > kvɛːt	Loss of palatalization elsewhere
-kvɛːt > kvɪ̯ɛt	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
-kvɪ̯ɛt > kʋɪ̯ɛt	/v/ -> /ʋ/
-kʋɪ̯ɛt		Final form
+krîː > kri	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
+kri		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>SLOVAK: */ɫɛt/ - /ʎat/ <ʎat>
 lêdŭ		Etymon
 STAGE 1: WEST SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lʲêdŭ > lʲedŭ	Loss of pitch accent
-lʲedŭ > lʲed	Loss of weak yers /ĭ, ŭ/ -> ∅
-lʲed > lʲet	Final obstruent devoicing
+lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+lʲêd > lʲêt	Final obstruent devoicing
 STAGE 2: SLOVAK
+lʲêt > lʲet	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
 lʲet > let	Loss of palatalization elsewhere
 let > ɫet	/l/ darkening
 ɫet > ɫɛt	/e/ -> /ɛ/
@@ -133,8 +119,8 @@ let > ɫet	/l/ darkening
 lɛ̌to		Etymon
 STAGE 1: WEST SLAVIC
 lɛ̌to > lʲɛ̌to	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lʲɛ̌to > lʲɛto	Loss of pitch accent
 STAGE 2: SLOVAK
+lʲɛ̌to > lʲɛto	Loss of pitch accent elsewhere
 lʲɛto > lɛto	Loss of palatalization elsewhere
 lɛto > ɫɛto	/l/ darkening
 ɫɛto > ɫɛtɔ	/o/ -> /ɔ/
@@ -147,31 +133,19 @@ STAGE 1: WEST SLAVIC
 melkǒ > mleːkǒ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
 mleːkǒ > mlʲeːkǒ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 mlʲeːkǒ > mjeːkǒ	/mlʲ/ -> /mj/
-mjeːkǒ > mjeːko	Loss of pitch accent
 STAGE 2: SLOVAK
+mjeːkǒ > mjeːko	Loss of pitch accent elsewhere
 mjeːko > mjɛːko	/e/ -> /ɛ/
 mjɛːko > mjɛːkɔ	/o/ -> /ɔ/
 mjɛːkɔ		Final form
-
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>SLOVAK: */ɫiːst/ - /ɫist/ <ɫist>
-lîːstŭ		Etymon
-STAGE 1: WEST SLAVIC
-lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lʲîːstŭ > lʲiːstŭ	Loss of pitch accent
-lʲiːstŭ > lʲiːst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVAK
-lʲiːst > liːst	Loss of palatalization elsewhere
-liːst > ɫiːst	/l/ darkening
-ɫiːst		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>SLOVAK: */ɔbɔɫk/ - /ɔbɫak/ <ɔbɫak>
 ôbolkŭ		Etymon
 STAGE 1: WEST SLAVIC
-ôbolkŭ > obolkŭ	Loss of pitch accent
-obolkŭ > obolk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ôbolkŭ > ôbolk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
+ôbolk > obolk	Loss of pitch accent elsewhere
 obolk > oboɫk	/l/ darkening
 oboɫk > ɔbɔɫk	/o/ -> /ɔ/
 ɔbɔɫk		Final form
@@ -181,9 +155,8 @@ oboɫk > ɔbɔɫk	/o/ -> /ɔ/
 ǒrdlo		Etymon
 STAGE 1: COMMON SLAVIC
 ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in (old) acute syllables: /ǒRC/ -> /RǎːC/
-STAGE 2: WEST SLAVIC
-rǎːdlo > raːdlo	Loss of pitch accent
-STAGE 3: SLOVAK
+STAGE 2: SLOVAK
+rǎːdlo > raːdlo	Loss of pitch accent elsewhere
 raːdlo > raːdɫo	/l/ darkening
 raːdɫo > raːdɫɔ	/o/ -> /ɔ/
 raːdɫɔ		Final form
@@ -193,9 +166,9 @@ raːdɫɔ		Final form
 pêpelŭ		Etymon
 STAGE 1: WEST SLAVIC
 pêpelŭ > pʲêpʲelŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-pʲêpʲelŭ > pʲepʲelŭ	Loss of pitch accent
-pʲepʲelŭ > pʲepʲel	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲêpʲelŭ > pʲêpʲel	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
+pʲêpʲel > pʲepʲel	Loss of pitch accent elsewhere
 pʲepʲel > pepel	Loss of palatalization elsewhere
 pepel > pepeɫ	/l/ darkening
 pepeɫ > pɛpɛɫ	/e/ -> /ɛ/
@@ -209,30 +182,44 @@ pŭtakŭ > ptak	Loss of weak yers /ĭ, ŭ/ -> ∅
 ptak		Final form
 
 "FULL_1": /pĭ̌lnŭjĭ/ <pь̀lnъjь>
-	>SLOVAK: */pɫniː/ - /pɫ̩niː/ <plný>
+	>SLOVAK: */pːɫniː/ - /pɫ̩niː/ <plný>
 pĭ̌lnŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-pʲĭ̌lnŭjĭ > pʲĭlnŭjĭ	Loss of pitch accent
-pʲĭlnŭjĭ > pʲlnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲlnŭj > plnŭj	Regressive palatalization assimilation
-plnŭj > plnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+pʲĭ̌lnŭjĭ > pʲ̌lnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲ̌lnŭj > pʲ̌lnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-plnɨː > plniː	/ɨ/ -> /i/
+pʲ̌lnɨː > pʲ̌lniː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
-plniː > pɫniː	/l/ darkening
-pɫniː		Final form
+pʲ̌lniː > pʲːlniː	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
+pʲːlniː > pːlniː	Loss of palatalization elsewhere
+pːlniː > pːɫniː	/l/ darkening
+pːɫniː		Final form
+
+"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
+	>SLOVAK: */pɛːs/ - /pɛs/ <pes>
+pĭ̌sŭ		Etymon
+STAGE 1: WEST SLAVIC
+pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pʲĭ̌sŭ > pʲĭ̌s	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+pʲĭ̌s > pʲěs	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 3: SLOVAK
+pʲěs > pʲeːs	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
+pʲeːs > peːs	Loss of palatalization elsewhere
+peːs > pɛːs	/e/ -> /ɛ/
+pɛːs		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>SLOVAK: */suːxi/ - /suxiː/ <suxiː>
 sûːxŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-sûːxŭjĭ > suːxŭjĭ	Loss of pitch accent
-suːxŭjĭ > suːxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-suːxŭj > suːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+sûːxŭjĭ > sûːxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+sûːxŭj > sûːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-suːxɨː > suːxiː	/ɨ/ -> /i/
+sûːxɨː > sûːxiː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+sûːxiː > suːxiː	Loss of pitch accent elsewhere
 suːxiː > suːxi	Rhythmic rule: shortening of the second of two consecutive long syllables
 suːxi		Final form
 
@@ -242,12 +229,12 @@ sĭ̂rdĭʦe		Etymon
 STAGE 1: WEST SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 sʲĭ̂rdʲĭʦe > sʲĭ̂rʲdʲĭʦe	Regressive palatalization assimilation
-sʲĭ̂rʲdʲĭʦe > sʲĭrʲdʲĭʦe	Loss of pitch accent
-sʲĭrʲdʲĭʦe > sʲĭrʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲĭrʲdʲʦe > sʲĭrdʦe	Regressive palatalization assimilation
+sʲĭ̂rʲdʲĭʦe > sʲĭ̂rʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲĭ̂rʲdʲʦe > sʲĭ̂rdʦe	Regressive palatalization assimilation
 STAGE 2: CZECH-SLOVAK
-sʲĭrdʦe > sʲerdʦe	Strong yers /ĭ, ŭ/ -> /e/
+sʲĭ̂rdʦe > sʲêrdʦe	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 3: SLOVAK
+sʲêrdʦe > sʲerdʦe	Loss of pitch accent elsewhere
 sʲerdʦe > serdʦe	Loss of palatalization elsewhere
 serdʦe > sɛrdʦɛ	/e/ -> /ɛ/
 sɛrdʦɛ		Final form
@@ -269,25 +256,24 @@ cæʒɛk		Final form
 "EAR_1": /ûːxo/ <ȗxo>
 	>SLOVAK: */uːxɔ/ - /uxɔ/ <uxɔ>
 ûːxo		Etymon
-STAGE 1: WEST SLAVIC
-ûːxo > uːxo	Loss of pitch accent
-STAGE 2: SLOVAK
+STAGE 1: SLOVAK
+ûːxo > uːxo	Loss of pitch accent elsewhere
 uːxo > uːxɔ	/o/ -> /ɔ/
 uːxɔ		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>SLOVAK: */xɫaːdni/ - /xladniː/ <chladný>
+	>SLOVAK: */xɫaːdni/ - /xɫadniː/ <chladný>
 xôːldĭnŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 xôːldĭnŭjĭ > xlâːdĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
 xlâːdĭnŭjĭ > xlâːdʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-xlâːdʲĭnŭjĭ > xlaːdʲĭnŭjĭ	Loss of pitch accent
-xlaːdʲĭnŭjĭ > xlaːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlaːdʲnŭj > xlaːdnŭj	Regressive palatalization assimilation
-xlaːdnŭj > xlaːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+xlâːdʲĭnŭjĭ > xlâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlâːdʲnŭj > xlâːdnŭj	Regressive palatalization assimilation
+xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-xlaːdnɨː > xlaːdniː	/ɨ/ -> /i/
+xlâːdnɨː > xlâːdniː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+xlâːdniː > xlaːdniː	Loss of pitch accent elsewhere
 xlaːdniː > xlaːdni	Rhythmic rule: shortening of the second of two consecutive long syllables
 xlaːdni > xɫaːdni	/l/ darkening
 xɫaːdni		Final form
@@ -298,8 +284,8 @@ zemlʲǎ		Etymon
 STAGE 1: WEST SLAVIC
 zemlʲǎ > zʲemlʲǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
 zʲemlʲǎ > zʲemjǎ	/mlʲ/ -> /mj/
-zʲemjǎ > zʲemja	Loss of pitch accent
 STAGE 2: SLOVAK
+zʲemjǎ > zʲemja	Loss of pitch accent elsewhere
 zʲemja > zemja	Loss of palatalization elsewhere
 zemja > zɛmja	/e/ -> /ɛ/
 zɛmja		Final form
@@ -308,12 +294,12 @@ zɛmja		Final form
 	>SLOVAK: */ʒɫtiː/ - /ʒɫ̩tiː/ <žltý>
 ʒĭ̂ltŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-ʒĭ̂ltŭjĭ > ʒĭltŭjĭ	Loss of pitch accent
-ʒĭltŭjĭ > ʒltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʒltŭj > ʒltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+ʒĭ̂ltŭjĭ > ʒ̂ltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʒ̂ltŭj > ʒ̂ltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-ʒltɨː > ʒltiː	/ɨ/ -> /i/
+ʒ̂ltɨː > ʒ̂ltiː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+ʒ̂ltiː > ʒltiː	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
 ʒltiː > ʒɫtiː	/l/ darkening
 ʒɫtiː		Final form
 
@@ -322,12 +308,12 @@ STAGE 3: SLOVAK
 bɛ̌ːlŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-bʲɛ̌ːlŭjĭ > bʲɛːlŭjĭ	Loss of pitch accent
-bʲɛːlŭjĭ > bʲɛːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-bʲɛːlŭj > bʲɛːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+bʲɛ̌ːlŭjĭ > bʲɛ̌ːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+bʲɛ̌ːlŭj > bʲɛ̌ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-bʲɛːlɨː > bʲɛːliː	/ɨ/ -> /i/
+bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+bʲɛ̌ːliː > bʲɛːliː	Loss of pitch accent elsewhere
 bʲɛːliː > bʲɛːli	Rhythmic rule: shortening of the second of two consecutive long syllables
 bʲɛːli > bɛːli	Loss of palatalization elsewhere
 bɛːli > bɪ̯ɛli	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
@@ -339,28 +325,28 @@ bɪ̯ɛɫi		Final form
 dêvẽtĭ		Etymon
 STAGE 1: WEST SLAVIC
 dêvẽtĭ > dʲêvʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-dʲêvʲẽtʲĭ > dʲevʲẽtʲĭ	Loss of pitch accent
-dʲevʲẽtʲĭ > dʲevʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲêvʲẽtʲĭ > dʲêvʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH-SLOVAK
-dʲevʲẽtʲ > dʲevʲẽc	Palatalization strengthening: /tʲ/ -> /c/
-dʲevʲẽc > ɟevʲẽc	Palatalization strengthening: /dʲ/ -> /ɟ/
-ɟevʲẽc > ɟevʲæc	Vowel denasalization: /ẽ/ -> /æ/
+dʲêvʲẽtʲ > dʲêvʲẽc	Palatalization strengthening: /tʲ/ -> /c/
+dʲêvʲẽc > ɟêvʲẽc	Palatalization strengthening: /dʲ/ -> /ɟ/
+ɟêvʲẽc > ɟêvʲæc	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: SLOVAK
+ɟêvʲæc > ɟevʲæc	Loss of pitch accent elsewhere
 ɟevʲæc > ɟevæc	Loss of palatalization elsewhere
 ɟevæc > ɟeʋæc	/v/ -> /ʋ/
 ɟeʋæc > ɟɛʋæc	/e/ -> /ɛ/
 ɟɛʋæc		Final form
 
-"GOOD_1": /dóbrŭjĭ/ <dòbrъjь>
+"GOOD_1": /dǒbrŭjĭ/ <dòbrъjь>
 	>SLOVAK: /dɔbriː/ <dɔbriː> (5 changes)
-dóbrŭjĭ		Etymon
+dǒbrŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-dóbrŭjĭ > dobrŭjĭ	Loss of pitch accent
-dobrŭjĭ > dobrŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-dobrŭj > dobrɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+dǒbrŭjĭ > dǒbrŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dǒbrŭj > dǒbrɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-dobrɨː > dobriː	/ɨ/ -> /i/
+dǒbrɨː > dǒbriː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+dǒbriː > dobriː	Loss of pitch accent elsewhere
 dobriː > dɔbriː	/o/ -> /ɔ/
 dɔbriː		Final form
 
@@ -369,10 +355,10 @@ dɔbriː		Final form
 ɡvɛːzdǎ		Etymon
 STAGE 1: WEST SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-ɡvʲɛːzdǎ > ɡvʲɛːzda	Loss of pitch accent
 STAGE 2: CZECH-SLOVAK
-ɡvʲɛːzda > ɦvʲɛːzda	/ɡ/ -> /ɦ/
+ɡvʲɛːzdǎ > ɦvʲɛːzdǎ	/ɡ/ -> /ɦ/
 STAGE 3: SLOVAK
+ɦvʲɛːzdǎ > ɦvʲɛːzda	Loss of pitch accent elsewhere
 ɦvʲɛːzda > ɦvɛːzda	Loss of palatalization elsewhere
 ɦvɛːzda > ɦvɪ̯ɛzda	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
 ɦvɪ̯ɛzda > ɦʋɪ̯ɛzda	/v/ -> /ʋ/
@@ -383,8 +369,8 @@ STAGE 3: SLOVAK
 kolɛ̌no		Etymon
 STAGE 1: WEST SLAVIC
 kolɛ̌no > kolʲɛ̌no	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-kolʲɛ̌no > kolʲɛno	Loss of pitch accent
 STAGE 2: SLOVAK
+kolʲɛ̌no > kolʲɛno	Loss of pitch accent elsewhere
 kolʲɛno > kolɛno	Loss of palatalization elsewhere
 kolɛno > koɫɛno	/l/ darkening
 koɫɛno > kɔɫɛnɔ	/o/ -> /ɔ/
@@ -395,21 +381,45 @@ kɔɫɛnɔ		Final form
 kriːdlǒ		Etymon
 STAGE 1: WEST SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-krʲiːdlǒ > krʲiːdlo	Loss of pitch accent
 STAGE 2: SLOVAK
+krʲiːdlǒ > krʲiːdlo	Loss of pitch accent elsewhere
 krʲiːdlo > kriːdlo	Loss of palatalization elsewhere
 kriːdlo > kriːdɫo	/l/ darkening
 kriːdɫo > kriːdɫɔ	/o/ -> /ɔ/
 kriːdɫɔ		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>SLOVAK: /kʋɛt/ <kʋɛt> (5 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: WEST SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kvʲɛ̂ːtŭ > kvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+kvʲɛ̂ːt > kvʲɛt	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
+kvʲɛt > kvɛt	Loss of palatalization elsewhere
+kvɛt > kʋɛt	/v/ -> /ʋ/
+kʋɛt		Final form
+
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>SLOVAK: /ɫist/ <ɫist> (5 changes)
+lîːstŭ		Etymon
+STAGE 1: WEST SLAVIC
+lîːstŭ > lʲîːstŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+lʲîːst > lʲist	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
+lʲist > list	Loss of palatalization elsewhere
+list > ɫist	/l/ darkening
+ɫist		Final form
 
 "NIGHT_1": /nócĭ/ <nòťь>
 	>SLOVAK: /nɔʦ/ <noc> (4 changes)
 nócĭ		Etymon
 STAGE 1: WEST SLAVIC
 nócĭ > nóʦĭ	Palatal assibilation
-nóʦĭ > noʦĭ	Loss of pitch accent
-noʦĭ > noʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+nóʦĭ > nóʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
+nóʦ > noʦ	Loss of pitch accent elsewhere
 noʦ > nɔʦ	/o/ -> /ɔ/
 nɔʦ		Final form
 
@@ -418,13 +428,13 @@ nɔʦ		Final form
 ǒɡnʲĭ		Etymon
 STAGE 1: WEST SLAVIC
 ǒɡnʲĭ > ǒɡʲnʲĭ	Regressive palatalization assimilation
-ǒɡʲnʲĭ > oɡʲnʲĭ	Loss of pitch accent
-oɡʲnʲĭ > oɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-oɡʲnʲ > oɡʲenʲ	Fleeting vowel epenthesis: CN# -> CeN#
+ǒɡʲnʲĭ > ǒɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ǒɡʲnʲ > ǒɡʲenʲ	Fleeting vowel epenthesis: CN# -> CeN#
 STAGE 2: CZECH-SLOVAK
-oɡʲenʲ > oɡʲeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
-oɡʲeɲ > oɦeɲ	/ɡ/ -> /ɦ/
+ǒɡʲenʲ > ǒɡʲeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+ǒɡʲeɲ > ǒɦeɲ	/ɡ/ -> /ɦ/
 STAGE 3: SLOVAK
+ǒɦeɲ > oɦeɲ	Loss of pitch accent elsewhere
 oɦeɲ > oɦɛɲ	/e/ -> /ɛ/
 oɦɛɲ > ɔɦɛɲ	/o/ -> /ɔ/
 ɔɦɛɲ		Final form
@@ -432,9 +442,8 @@ oɦɛɲ > ɔɦɛɲ	/o/ -> /ɔ/
 "EYE_1": /ôko/ <ȍko>
 	>SLOVAK: /ɔkɔ/ <ɔkɔ> (2 changes)
 ôko		Etymon
-STAGE 1: WEST SLAVIC
-ôko > oko	Loss of pitch accent
-STAGE 2: SLOVAK
+STAGE 1: SLOVAK
+ôko > oko	Loss of pitch accent elsewhere
 oko > ɔkɔ	/o/ -> /ɔ/
 ɔkɔ		Final form
 
@@ -444,12 +453,12 @@ ôlkŭtĭ		Etymon
 STAGE 1: WEST SLAVIC
 ôlkŭtĭ > lâkŭtĭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
 lâkŭtĭ > lâkŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-lâkŭtʲĭ > lakŭtʲĭ	Loss of pitch accent
-lakŭtʲĭ > lakŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+lâkŭtʲĭ > lâkŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH-SLOVAK
-lakŭtʲ > lakŭc	Palatalization strengthening: /tʲ/ -> /c/
-lakŭc > lakec	Strong yers /ĭ, ŭ/ -> /e/
+lâkŭtʲ > lâkŭc	Palatalization strengthening: /tʲ/ -> /c/
+lâkŭc > lâkec	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 3: SLOVAK
+lâkec > lakec	Loss of pitch accent elsewhere
 lakec > ɫakec	/l/ darkening
 ɫakec > ɫakɛc	/e/ -> /ɛ/
 ɫakɛc		Final form
@@ -459,8 +468,9 @@ lakec > ɫakec	/l/ darkening
 ôrstŭ		Etymon
 STAGE 1: WEST SLAVIC
 ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
-râstŭ > rastŭ	Loss of pitch accent
-rastŭ > rast	Loss of weak yers /ĭ, ŭ/ -> ∅
+râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+râst > rast	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
 rast		Final form
 
 "EIGHT_1": /osmĭ/ <osmь>
@@ -490,27 +500,13 @@ STAGE 3: SLOVAK
 pʲæc > pæc	Loss of palatalization elsewhere
 pæc		Final form
 
-"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
-	>SLOVAK: /pɛs/ <pes> (6 changes)
-pĭ̌sŭ		Etymon
-STAGE 1: WEST SLAVIC
-pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-pʲĭ̌sŭ > pʲĭsŭ	Loss of pitch accent
-pʲĭsŭ > pʲĭs	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH-SLOVAK
-pʲĭs > pʲes	Strong yers /ĭ, ŭ/ -> /e/
-STAGE 3: SLOVAK
-pʲes > pes	Loss of palatalization elsewhere
-pes > pɛs	/e/ -> /ɛ/
-pɛs		Final form
-
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>SLOVAK: /rɪ̯ɛka/ <rɪ̯ɛka> (4 changes)
 rɛːkǎ		Etymon
 STAGE 1: WEST SLAVIC
 rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-rʲɛːkǎ > rʲɛːka	Loss of pitch accent
 STAGE 2: SLOVAK
+rʲɛːkǎ > rʲɛːka	Loss of pitch accent elsewhere
 rʲɛːka > rɛːka	Loss of palatalization elsewhere
 rɛːka > rɪ̯ɛka	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
 rɪ̯ɛka		Final form
@@ -518,37 +514,38 @@ rɪ̯ɛka		Final form
 "HAND_1": /rõkǎ/ <rǫkà>
 	>SLOVAK: /ruka/ <ruka> (2 changes)
 rõkǎ		Etymon
-STAGE 1: WEST SLAVIC
-rõkǎ > rõka	Loss of pitch accent
-STAGE 2: CZECH-SLOVAK
-rõka > ruka	Vowel denasalization: /õ/ -> /u/
+STAGE 1: CZECH-SLOVAK
+rõkǎ > rukǎ	Vowel denasalization: /õ/ -> /u/
+STAGE 2: SLOVAK
+rukǎ > ruka	Loss of pitch accent elsewhere
 ruka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>SLOVAK: /riba/ <ryba> (2 changes)
 rɨ̌ba		Etymon
-STAGE 1: WEST SLAVIC
-rɨ̌ba > rɨba	Loss of pitch accent
-STAGE 2: CZECH-SLOVAK
-rɨba > riba	/ɨ/ -> /i/
+STAGE 1: CZECH-SLOVAK
+rɨ̌ba > rǐba	/ɨ/ -> /i/
+STAGE 2: SLOVAK
+rǐba > riba	Loss of pitch accent elsewhere
 riba		Final form
 
 "OLD_1": /stǎrŭjĭ/ <stàrъjь>
 	>SLOVAK: /stariː/ <stariː> (4 changes)
 stǎrŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-stǎrŭjĭ > starŭjĭ	Loss of pitch accent
-starŭjĭ > starŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-starŭj > starɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+stǎrŭjĭ > stǎrŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+stǎrŭj > stǎrɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-starɨː > stariː	/ɨ/ -> /i/
+stǎrɨː > stǎriː	/ɨ/ -> /i/
+STAGE 3: SLOVAK
+stǎriː > stariː	Loss of pitch accent elsewhere
 stariː		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>SLOVAK: /uːsta/ <uːsta> (1 changes)
 uːstǎ		Etymon
-STAGE 1: WEST SLAVIC
-uːstǎ > uːsta	Loss of pitch accent
+STAGE 1: SLOVAK
+uːstǎ > uːsta	Loss of pitch accent elsewhere
 uːsta		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
@@ -556,12 +553,12 @@ uːsta		Final form
 zelěnŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 zelěnŭjĭ > zʲelʲěnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-zʲelʲěnŭjĭ > zʲelʲenŭjĭ	Loss of pitch accent
-zʲelʲenŭjĭ > zʲelʲenŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-zʲelʲenŭj > zʲelʲenɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+zʲelʲěnŭjĭ > zʲelʲěnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+zʲelʲěnŭj > zʲelʲěnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: CZECH-SLOVAK
-zʲelʲenɨː > zʲelʲeniː	/ɨ/ -> /i/
+zʲelʲěnɨː > zʲelʲěniː	/ɨ/ -> /i/
 STAGE 3: SLOVAK
+zʲelʲěniː > zʲelʲeniː	Loss of pitch accent elsewhere
 zʲelʲeniː > zeleniː	Loss of palatalization elsewhere
 zeleniː > zeɫeniː	/l/ darkening
 zeɫeniː > zɛɫɛniː	/e/ -> /ɛ/
@@ -570,9 +567,8 @@ zɛɫɛniː		Final form
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>SLOVAK: /ʒɛna/ <žena> (2 changes)
 ʒenǎ		Etymon
-STAGE 1: WEST SLAVIC
-ʒenǎ > ʒena	Loss of pitch accent
-STAGE 2: SLOVAK
+STAGE 1: SLOVAK
+ʒenǎ > ʒena	Loss of pitch accent elsewhere
 ʒena > ʒɛna	/e/ -> /ɛ/
 ʒɛna		Final form
 
@@ -580,9 +576,10 @@ STAGE 2: SLOVAK
 	>SLOVAK: /zup/ <zub> (4 changes)
 zõ̂bŭ		Etymon
 STAGE 1: WEST SLAVIC
-zõ̂bŭ > zõbŭ	Loss of pitch accent
-zõbŭ > zõb	Loss of weak yers /ĭ, ŭ/ -> ∅
-zõb > zõp	Final obstruent devoicing
+zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ -> ∅
+zõ̂b > zõ̂p	Final obstruent devoicing
 STAGE 2: CZECH-SLOVAK
-zõp > zup	Vowel denasalization: /õ/ -> /u/
+zõ̂p > zûp	Vowel denasalization: /õ/ -> /u/
+STAGE 3: SLOVAK
+zûp > zup	Pitch accent turns into vowel length contrast on monosyllabic words: /V̂, V̌/ -> /V, Vː/
 zup		Final form

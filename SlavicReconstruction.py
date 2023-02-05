@@ -527,16 +527,16 @@ def Slovenian(word):
             patterns=[r'([aeɛəioɔu])(ː?)(.*)̌(?!ː)', r'̌(?!ː)'],
             repls=[r'\1̀ː\3', r'̀ː'], 
             n_syl=2, 
-            op='=', 
+            op='>=', 
             description='Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
     
     elif word.accent == 'ACUTE': # rising pitch with earlier glottalization
         word.sub_nsyl('̌ː?', '́', n_syl=1, op='=', description='Old acute (rising) accent becomes short high pitch accent: /V̌/ -> /V́/')
         word.multisub(
-            patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː?', r'̌ː?'],
-            repls=[r'\1̀ː\3', r'̀ː'], 
+            patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː?(?!.*[aeɛəioɔu])', r'([aeɛəioɔu])(ː?)(.*)̌ː?(?=.*[aeɛəioɔu].*$)', r'̌ː?'],
+            repls=[r'\1̀ː\3', r'\1\2\3̀ː', r'̀ː'], #doesn't change position in >2 syllabic words
             n_syl=2, 
-            op='=', 
+            op='>=', 
             description='Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
 
     #Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/

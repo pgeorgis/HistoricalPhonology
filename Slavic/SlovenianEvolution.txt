@@ -1,4 +1,4 @@
-SLOVENIAN: 67.4% [31/46] (average 4.4 changes)
+SLOVENIAN: 69.6% [32/46] (average 4.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧeloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -13,16 +13,6 @@ STAGE 3: SLOVENIAN
 ʧeloʋɛːk > ʧeloʋeːk	/ɛ/ <ě> -> /e/
 ʧeloʋeːk > ʧeloʋek	Loss of vowel length distinction in unstressed syllables
 ʧeloʋek		Final form
-
-"LAKE_1": /êzero/ <ȅzero>
-	>SLOVENIAN: */jɛ̂zɛrɔ/ - /jéːzɛrɔ/ <jẹ̑zero>
-êzero		Etymon
-STAGE 1: COMMON SLAVIC
-êzero > jêzero	Addition of /j/ before word-initial front vowels
-STAGE 2: SLOVENIAN
-jêzero > jɛ̂zero	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
-jɛ̂zero > jɛ̂zɛrɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
-jɛ̂zɛrɔ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>SLOVENIAN: */ɡòːu̯ʋa/ - /ɡlàːʋa/ <gláva>
@@ -232,6 +222,16 @@ STAGE 2: SLOVENIAN
 dǒbr > dǒbər	Fleeting vowel epenthesis to break up consonant clusters
 dǒbər > dòːbər	Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 dòːbər		Final form
+
+"LAKE_1": /êzero/ <ȅzero>
+	>SLOVENIAN: /jéːzɛrɔ/ <jẹ̑zero> (4 changes)
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+STAGE 2: SLOVENIAN
+jêzero > jéːzero	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
+jéːzero > jéːzɛrɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+jéːzɛrɔ		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>SLOVENIAN: /jɛ̀ːzik/ <jézik> (6 changes)

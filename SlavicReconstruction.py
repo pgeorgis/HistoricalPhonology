@@ -505,10 +505,10 @@ def Slovenian(word):
     if word.accent in ('SHORT', 'CIRCUMFLEX'): # falling pitch
         word.sub_nsyl('̂ː?', '́ː', n_syl=1, op='=', description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/')
         word.multisub(
-            patterns=[r'̂(.*)([aeɛəioɔu])(ː?)(.*)', r'̂ː?'],
+            patterns=[r'̂([^aeɛəioɔu]*)([aeɛəioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'̂ː?'],
             repls=[r'\1\2́ː\4', r'́ː'],
             n_syl=2,
-            op='=',
+            op='>=',
             description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/')
     
     elif word.accent == 'NEOACUTE': # rising pitch without earlier glottalization

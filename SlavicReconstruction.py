@@ -195,13 +195,16 @@ def CommonSlavic(word, pos=''):
     
     return word
 
-def NorthSlavic(word):
+def NorthSlavic(word, lechitic=False):
     #East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
     word.set_stage('North Slavic')
 
     #Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-        word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1\3', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+        if lechitic: #no lengthening
+            word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+        else: 
+            word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
 
     return word
 
@@ -729,8 +732,14 @@ def CzechSlovak(word):
 def Czech(word):
     word.set_stage('Czech')
 
+    if word.accent == 'ACUTE':
+        word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/')
+        #unless another long vowel immediately follows
     #Loss of pitch accent
-    word.sub('[̂̌́]', '', description='Loss of pitch accent')
+    word.sub('[̂̌́]', '', description='Loss of other pitch accents')
+
+    #/oː/ diphthongizes to /ʊ̯o/
+    word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
     #Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -747,6 +756,8 @@ def Czech(word):
     #/ɛː/ -> /iː, ɛ/
     word.sub('jɛː', 'iː', description='Reflex of yat /jɛː/ -> /iː/')
     word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ -> /ɛ/')
+    #/ʊ̯o/ -> /uː/
+    word.sub('ʊ̯o', 'uː', description='Monophthongization: /ʊ̯o/ -> /uː/')
 
     #Short /i/ -> /ɪ/
     word.sub('i(?!ː)', 'ɪ', description='Short /i/ -> /ɪ/')
@@ -817,7 +828,12 @@ def Polish(word):
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
 
-    #Loss of vowel length and pitch accent
+    #Certain long vowels raise (in modern Polish all but /oː/ merged back with short vowels so not adding unless necessary later)
+    #/oː/ -> /u/
+    #/oː/ -> /u/
+    word.sub('[oɔ]ː', 'u', description='Certain long vowels raise: /oː/ -> /u/')
+
+    #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
     #Voicing assimilation
@@ -876,7 +892,7 @@ def ProtoSlavic2Slovak(word, **kwargs):
     return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
 
 def ProtoSlavic2Polish(word, **kwargs):
-    return Polish(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs))))
+    return Polish(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs), lechitic=True)))
 
 def ProtoSlavic2Ukrainian(word, **kwargs):
     return Ukrainian(Ruthenian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))

@@ -919,6 +919,8 @@ def Polish(word):
 
     #Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
+    #Stress fixed on penultimate syllable
+    word.transform(shiftStress, n_syl=-2, description='Stress fixed on penultimate syllable')
 
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost

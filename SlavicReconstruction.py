@@ -716,7 +716,7 @@ def WestSlavic(word):
     word.sub('c(?=[ieɛ])', 'ʦ', description='Palatal assibilation')
 
     #/mlʲ/ -> /mj/
-    word.sub('mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/')
+    word.sub('(?<!^)mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/ word medially')
 
     #Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
@@ -826,7 +826,7 @@ def Slovak(word):
 
 
     #/l/ -> /ɫ/
-    word.sub('l', 'ɫ', description='/l/ darkening')
+    word.sub('l(?![iɪeɛ])', 'ɫ', description='/l/ darkening')
 
     #/v/ -> /ʋ/
     word.sub('v', 'ʋ', description='/v/ -> /ʋ/')

@@ -745,7 +745,7 @@ def WestSlavic(word):
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(
-        pattern=r'([^aeɛiɨousʲː])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
+        pattern=r'([^aeɛiɨoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
         repl=r'\1\2e\3',
         immediate=False,
         description='Fleeting vowel epenthesis: CN# -> CeN#'

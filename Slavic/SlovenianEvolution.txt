@@ -1,4 +1,4 @@
-SLOVENIAN: 67.8% [40/59] (average 4.2 changes)
+SLOVENIAN: 69.5% [41/59] (average 4.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧeloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -167,17 +167,6 @@ STAGE 3: SLOVENIAN
 tẽʒək > tɛːʒək	Vowel denasalization: /ẽ/ -> /ɛː/
 tɛːʒək > tɛʒək	Loss of vowel length distinction in unstressed syllables
 tɛʒək		Final form
-
-"WARM_2": /tǒplŭ/ <tòplъ>
-	>SLOVENIAN: */tɔ́pu̯/ - /tɔ̀ːpəu̯~tòːpəu̯/ <tópəł~tọ́pəł>
-tǒplŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVENIAN
-tǒpl > tópl	Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ -> /V́/
-tópl > tɔ́pl	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
-tɔ́pl > tɔ́pu̯	/l/ vocalizes to /u̯/ in syllable coda
-tɔ́pu̯		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
 	>SLOVENIAN: */zèːlɛn/ - /zɛlɛ́n/ <zelȅn>
@@ -596,6 +585,17 @@ sĭ̂rʦe > sə̂rʦe	Strong yers /ĭ, ŭ/ -> /ə/
 STAGE 3: SLOVENIAN
 sə̂rʦe > sərʦéː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 sərʦéː		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>SLOVENIAN: /tòːpəu̯/ <tọ́pəł> (4 changes)
+tǒplŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+tǒpl > tǒpəl	Fleeting vowel epenthesis to break up consonant clusters
+tǒpəl > tòːpəl	Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+tòːpəl > tòːpəu̯	/l/ vocalizes to /u̯/ in syllable coda
+tòːpəu̯		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>SLOVENIAN: /tràːʋa/ <tráva> (2 changes)

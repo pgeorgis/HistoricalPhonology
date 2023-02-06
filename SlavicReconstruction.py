@@ -446,7 +446,7 @@ def Bulgarian(word):
     word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     #/ʣ/ -> /z/
@@ -522,7 +522,7 @@ def Slovenian(word):
     word.sub('c', 'ʧ')
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
-    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     
     #Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
@@ -635,7 +635,7 @@ def SerboCroatian(word):
 
     #Fleeting vowel epenthesis to break up word-final consonant clusters
     word.set_rule(
-        patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
         repls=[r'\1a\2', r'\1a\2'],
         description='Fleeting vowel epenthesis to break up consonant clusters'
     )

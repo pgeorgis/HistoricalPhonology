@@ -1,4 +1,4 @@
-BULGARIAN: 44.1% [26/59] (average 4.8 changes)
+BULGARIAN: 45.8% [27/59] (average 4.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -338,18 +338,6 @@ teʒɤk > teʒɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 teʒɐk > tɛʒɐk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 tɛʒɐk		Final form
 
-"WARM_2": /tǒplŭ/ <tòplъ>
-	>BULGARIAN: */tˈɔpɫ/ - /tˈɔpɐɫ/ <топъл>
-tǒplŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-tǒpl > tˈopl	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-tˈopl > tˈopɫ	Loss of palatalization
-tˈopɫ > tˈɔpɫ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-tˈɔpɫ		Final form
-
 "GRASS_1": /traːvǎ/ <trāvà>
 	>BULGARIAN: */trɐvˈa/ - /trɛvˈa/ <трева>
 traːvǎ		Etymon
@@ -662,6 +650,20 @@ STAGE 2: SOUTHEAST SLAVIC
 sûːx > sˈuːx	Pitch accent becomes stress accent
 sˈuːx > sˈux	Loss of vowel length
 sˈux		Final form
+
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>BULGARIAN: /tˈɔpɐɫ/ <топъл> (6 changes)
+tǒplŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+tǒpl > tˈopl	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+tˈopl > tˈopɤl	Fleeting vowel epenthesis to break up consonant clusters
+tˈopɤl > tˈopɤɫ	Loss of palatalization
+tˈopɤɫ > tˈopɐɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+tˈopɐɫ > tˈɔpɐɫ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+tˈɔpɐɫ		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>BULGARIAN: /ustˈa/ <уста> (2 changes)

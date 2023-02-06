@@ -1,4 +1,4 @@
-RUSSIAN: 51.7% [30/58] (average 5.6 changes)
+RUSSIAN: 52.5% [31/59] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -445,6 +445,17 @@ STAGE 3: RUSSIAN
 kolʲˈɛno > kolʲˈeno	/ɛ/ (reflex of CS <ě>) -> /e/
 kolʲˈeno > kɐlʲˈenə	Unstressed vowel reduction
 kɐlʲˈenə		Final form
+
+"HORSE": /kǒɲĭ/ <kòňь>
+	>RUSSIAN: /kˈonʲ/ <конь> (4 changes)
+kǒɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kǒɲĭ > kǒɲʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kǒɲʲĭ > kˈoɲʲĭ	Pitch accent becomes stress accent
+kˈoɲʲĭ > kˈonʲĭ	Regressive palatalization assimilation
+kˈonʲĭ > kˈonʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kˈonʲ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>RUSSIAN: /kɐrˈa/ <кора> (3 changes)

@@ -1,4 +1,4 @@
-SLOVAK: 44.3% [27/61] (average 6.2 changes)
+SLOVAK: 43.5% [27/62] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -112,6 +112,23 @@ STAGE 4: SLOVAK
 ɦlaːva > ɦɫaːva	/l/ darkening
 ɦɫaːva > ɦɫaːʋa	/v/ -> /ʋ/
 ɦɫaːʋa		Final form
+
+"HORSE": /kǒɲĭ/ <kòňь>
+	>SLOVAK: */kɔːɛɲ/ - /kʊ̯ɔɲ/ <kôň>
+kǒɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kǒɲĭ > kǒɲʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+kǒɲʲĭ > kǒnʲĭ	Regressive palatalization assimilation
+kǒnʲĭ > kǒnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kǒnʲ > kǒenʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: CZECH-SLOVAK
+kǒenʲ > kǒeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 4: SLOVAK
+kǒeɲ > koːeɲ	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
+koːeɲ > koːɛɲ	/e/ -> /ɛ/
+koːɛɲ > kɔːɛɲ	/o/ -> /ɔ/
+kɔːɛɲ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>SLOVAK: */kɔraː/ - /kʊ̯ɔra/ <kôra>

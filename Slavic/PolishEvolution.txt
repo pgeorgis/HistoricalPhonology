@@ -1,4 +1,4 @@
-POLISH: 59.6% [34/57] (average 6.4 changes)
+POLISH: 58.6% [34/58] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -65,6 +65,22 @@ STAGE 3: POLISH
 ɡlava > ɡɫava	/l/ -> /ɫ/
 ɡɫava > ɡwava	/ɫ/ -> /w/
 ɡwava		Final form
+
+"HORSE": /kǒɲĭ/ <kòňь>
+	>POLISH: */kɔɛɲ/ - /koɲ/ <koń>
+kǒɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kǒɲĭ > kǒɲʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+kǒɲʲĭ > kǒnʲĭ	Regressive palatalization assimilation
+kǒnʲĭ > kǒnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kǒnʲ > kǒenʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: POLISH
+kǒenʲ > koenʲ	Loss of pitch accent
+koenʲ > koeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+koeɲ > koɛɲ	/e/ -> /ɛ/
+koɛɲ > kɔɛɲ	/o/ -> /ɔ/
+kɔɛɲ		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>POLISH: */krava/ - /krˈɔva/ <krowa>

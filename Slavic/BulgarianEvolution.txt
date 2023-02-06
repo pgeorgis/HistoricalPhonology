@@ -1,4 +1,4 @@
-BULGARIAN: 62.7% [37/59] (average 5.9 changes)
+BULGARIAN: 61.7% [37/60] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -101,6 +101,20 @@ STAGE 2: BULGARIAN
 ɡodʲina > ɡodina	Loss of palatalization except before stressed yat <ě>
 ɡodina > ɡodinɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 ɡodinɐ		Final form
+
+"HORSE": /kǒɲĭ/ <kòňь>
+	>BULGARIAN: */kˈɔɲ/ - /kˈon/ <кон>
+kǒɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kǒɲĭ > kǒɲʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+kǒɲʲĭ > kǒɲʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+kǒɲʲ > kˈoɲʲ	Pitch accent becomes stress accent
+STAGE 4: BULGARIAN
+kˈoɲʲ > kˈoɲ	Loss of palatalization except before stressed yat <ě>
+kˈoɲ > kˈɔɲ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+kˈɔɲ		Final form
 
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>BULGARIAN: */krˈi/ - /krˈɤf/ <кръв>

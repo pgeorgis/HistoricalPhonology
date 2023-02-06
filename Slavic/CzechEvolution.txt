@@ -1,4 +1,4 @@
-CZECH: 34.4% [21/61] (average 4.9 changes)
+CZECH: 33.9% [21/62] (average 4.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -141,6 +141,22 @@ STAGE 3: CZECH
 ɦvʲɛːzda > ɦvjɛːzda	Labial Cʲ -> Cj
 ɦvjɛːzda > ɦviːzda	Reflex of yat /jɛː/ -> /iː/
 ɦviːzda		Final form
+
+"HORSE": /kǒɲĭ/ <kòňь>
+	>CZECH: */koɛɲ/ - /kuːɲ/ <kůň>
+kǒɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kǒɲĭ > kǒɲʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+kǒɲʲĭ > kǒnʲĭ	Regressive palatalization assimilation
+kǒnʲĭ > kǒnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kǒnʲ > kǒenʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: CZECH-SLOVAK
+kǒenʲ > kǒeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 4: CZECH
+kǒeɲ > koeɲ	Loss of other pitch accents
+koeɲ > koɛɲ	/e, æ/ -> /ɛ/
+koɛɲ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>CZECH: */kora/ - /kuːra/ <kůra>

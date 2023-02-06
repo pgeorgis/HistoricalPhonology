@@ -1,4 +1,4 @@
-MACEDONIAN: 33.3% [19/57] (average 5.2 changes)
+MACEDONIAN: 36.8% [21/57] (average 5.2 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bˈel/ <бел>
@@ -52,15 +52,6 @@ STAGE 4: MACEDONIAN
 ʧʲˈĭrn > ʧʲˈorn	Strong yers /ĭ, ŭ/ -> /o/
 ʧʲˈorn > ʧˈorn	Loss of palatalization except before stressed yat <ě>
 ʧˈorn		Final form
-
-"GOOD_1": /dǒbrŭ/ <dòbrъ>
-	>MACEDONIAN: */dˈobr/ - /dˈobar/ <добар>
-dǒbrŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-dǒbr > dˈobr	Pitch accent becomes stress accent
-dˈobr		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
 	>MACEDONIAN: */dˈrvo/ - /dˈr̩vo/ <дрво>
@@ -270,17 +261,6 @@ nˈoɡŭtʲ > nˈoɡotʲ	Strong yers /ĭ, ŭ/ -> /o/
 nˈoɡotʲ > nˈoɡot	Loss of palatalization except before stressed yat <ě>
 nˈoɡot		Final form
 
-"FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>MACEDONIAN: */ˈoɡn/ - /ˈoɡan/ <оган>
-ǒɡnʲĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-ǒɡnʲ > ˈoɡnʲ	Pitch accent becomes stress accent
-STAGE 3: MACEDONIAN
-ˈoɡnʲ > ˈoɡn	Loss of palatalization except before stressed yat <ě>
-ˈoɡn		Final form
-
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>MACEDONIAN: */lˈakot/ - /ɫˈakt/ <лакт>
 ôlkŭtĭ		Etymon
@@ -297,7 +277,7 @@ lˈakotʲ > lˈakot	Loss of palatalization except before stressed yat <ě>
 lˈakot		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
-	>MACEDONIAN: */ˈosm/ - /ˈosum/ <осум>
+	>MACEDONIAN: */ˈosem/ - /ˈosum/ <осум>
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -305,9 +285,11 @@ STAGE 2: SOUTH SLAVIC
 ǒsmʲĭ > ǒsmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
 ǒsmʲ > ˈosmʲ	Pitch accent becomes stress accent
+ˈosmʲ > ˈosemʲ	Fleeting vowel epenthesis to break up consonant clusters
+ˈosemʲ > ˈosʲemʲ	Palatalization before front vowels
 STAGE 4: MACEDONIAN
-ˈosmʲ > ˈosm	Loss of palatalization except before stressed yat <ě>
-ˈosm		Final form
+ˈosʲemʲ > ˈosem	Loss of palatalization except before stressed yat <ě>
+ˈosem		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>MACEDONIAN: */rakˈa/ - /rˈaka/ <рака>
@@ -387,13 +369,16 @@ tʲeʒok > teʒok	Loss of palatalization except before stressed yat <ě>
 teʒok		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
-	>MACEDONIAN: */tˈopl/ - /topol/ <топол>
+	>MACEDONIAN: */tˈopal/ - /topol/ <топол>
 tǒplŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
 tǒpl > tˈopl	Pitch accent becomes stress accent
-tˈopl		Final form
+tˈopl > tˈopɤl	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 3: MACEDONIAN
+tˈopɤl > tˈopal	/ɤ/ merged with /a/
+tˈopal		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>MACEDONIAN: */travˈa/ - /trˈɛva/ <трева>
@@ -478,6 +463,18 @@ dʲˈevʲẽtʲ > dʲˈevʲetʲ	Vowel denasalization: /ẽ/ -> /e/
 STAGE 4: MACEDONIAN
 dʲˈevʲetʲ > dˈevet	Loss of palatalization except before stressed yat <ě>
 dˈevet		Final form
+
+"GOOD_1": /dǒbrŭ/ <dòbrъ>
+	>MACEDONIAN: /dˈobar/ <добар> (4 changes)
+dǒbrŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dǒbr > dˈobr	Pitch accent becomes stress accent
+dˈobr > dˈobɤr	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 3: MACEDONIAN
+dˈobɤr > dˈobar	/ɤ/ merged with /a/
+dˈobar		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>MACEDONIAN: /ˈezero/ <езеро> (5 changes)
@@ -568,6 +565,19 @@ STAGE 2: SOUTHEAST SLAVIC
 ôblaːk > ˈoblaːk	Pitch accent becomes stress accent
 ˈoblaːk > ˈoblak	Loss of vowel length
 ˈoblak		Final form
+
+"FIRE_1": /ǒɡnʲĭ/ <ògňь>
+	>MACEDONIAN: /ˈoɡan/ <оган> (5 changes)
+ǒɡnʲĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ǒɡnʲ > ˈoɡnʲ	Pitch accent becomes stress accent
+ˈoɡnʲ > ˈoɡɤnʲ	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 3: MACEDONIAN
+ˈoɡɤnʲ > ˈoɡanʲ	/ɤ/ merged with /a/
+ˈoɡanʲ > ˈoɡan	Loss of palatalization except before stressed yat <ě>
+ˈoɡan		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>MACEDONIAN: /ˈoko/ <око> (1 changes)

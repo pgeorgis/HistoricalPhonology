@@ -463,6 +463,12 @@ def SoutheastSlavic(word):
     #Final devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
+    #Fleeting vowel epenthesis to break up word-final consonant clusters
+    #/ɤ/ between plain consonants, /e/ between palatal(ized)
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ)$', r'\1e\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+
     return word
 
 def Bulgarian(word):
@@ -471,12 +477,6 @@ def Bulgarian(word):
     #Strong yers /ĭ, ŭ/ -> /ɤ~e/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
-
-    #Fleeting vowel epenthesis to break up word-final consonant clusters
-    #/ɤ/ between plain consonants, /e/ between palatal(ized)
-    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ)$', r'\1e\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z')

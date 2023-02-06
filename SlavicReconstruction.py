@@ -189,10 +189,22 @@ def CommonSlavic(word, pos=''):
     #Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
 
+    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
+
     #Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
     if word.accent in ('ACUTE', 'NEOACUTE'):
         word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/')
-    
+
+    #Illegal sequences
+    word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ -> /ʦ/')
+    #Disallow palatalized stops before a liquid
+    word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in /Cr/ clusters')
+
+    #Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+
+    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
+
     return word
 
 def NorthSlavic(word, lechitic=False):
@@ -227,11 +239,9 @@ def EastSlavic(word):
     #Pleophony: (R = /r/ or /l/)
     #CoRC -> CoRoC
     #CeRC -> CeReC
-    word.sub(r'([^aeɛioɔuỹ])([oeɛ])([r])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC, CerC -> CereC')
-    word.sub(r'([^aeɛioɔuỹ])([aeɛo])([l])([^ˈaeɛioɔuỹʲ])', r'\1o\3o\4', description='Pleophony: CalC~CelC~ColC -> ColoC')
-
-    #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.sub('([^aeɛioɔuỹˈʲjʦʃʒc])(?=ˈ?[ieɛ])', r'\1ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC -> CerʲeC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?([aeɛo])([l])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1o\3o\4', description='Pleophony: CalC~CelC~ColC -> ColoC')
 
     #Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
@@ -240,7 +250,7 @@ def EastSlavic(word):
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
     
     #Diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-    word.sub('[iu]̆j', 'ij', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/')
+    word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/')
 
     #Strong yers /ĭ, ŭ/ -> /e, o/
     #type='ALL' because weak yers were already lost
@@ -344,8 +354,8 @@ def Ukrainian(word):
     #/ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) -> /i/')
 
-    #/ʲe, o/ -> /ʲi/ in closed syllables
-    word.sub_syl(r'ʲ?(ˈ?)[eo]', r'ʲ\1i', syl_type='CLOSED', illegal_coda=['b'], description='/ʲe, o/ -> /ʲi/ in closed syllables') 
+    #/e, o/ -> /i/ in closed syllables
+    word.sub_syl(r'(ˈ?)[eo]', r'\1i', syl_type='CLOSED', illegal_coda=['b'], description='/e, o/ -> /i/ in closed syllables') 
 
     #/ɨ/ -> /ɪ/ (unsure)
     word.sub('ɨ', 'ɪ')
@@ -392,8 +402,18 @@ def SouthSlavic(word):
    
    #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
-        repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
+        patterns=[
+            r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
+            r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])', 
+            r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
+            r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])',
+            ], 
+        repls=[
+            r'\1\4\2\3ː\5', 
+            r'\1\4\2\3ː\5', 
+            r'\1\4a\3ː\5',
+            r'\1\4a\3ː\5'
+            ], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
 
@@ -414,7 +434,6 @@ def SouthSlavic(word):
     #Simplification of consonant clusters
     #/tl, dl/ -> /l/
     word.sub('[td]l', 'l', '/tl, dl/ -> /l/')
-    word.sub('[td]ʦ', 'ʦ', '/tʦ, dʦ/ -> /ʦ/')
 
     #/ɨ/ -> /i/
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
@@ -461,9 +480,10 @@ def Bulgarian(word):
     word.sub('ʣ', 'z')
 
     #Loss of palatalization
+    word.end_rule('palatalization')
     word.multisub(
-        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ)'],
-        repls=['ɫ', ''],
+        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ)', 'lʲ?$'],
+        repls=['ɫ', '', 'ɫ'],
         description='Loss of palatalization except before stressed yat <ě>' #except before /ɛ/ (<ě>)
     )
 
@@ -496,6 +516,14 @@ def Macedonian(word):
     #/ɤ/ merged with /a/
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')
 
+    #Loss of palatalization
+    word.end_rule('palatalization')
+    word.multisub(
+        patterns=['ʲ(?!ˈɛ)'],
+        repls=[''],
+        description='Loss of palatalization except before stressed yat <ě>' #except before /ɛ/ (<ě>)
+    )
+
     return word
 
 def SouthwestSlavic(word):
@@ -506,6 +534,7 @@ def SouthwestSlavic(word):
     word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ə/')
 
     #Loss of palatalization except /lʲ, nʲ/
+    word.end_rule('palatalization')
     word.sub('(?<![ln])ʲ', '', description='Loss of palatalization except /lʲ, nʲ/')
 
     #/ʣ/ -> /z/
@@ -712,13 +741,23 @@ def WestSlavic(word):
     
     #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
-        repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
+        patterns=[
+            r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
+            r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])', 
+            r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
+            r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'
+            ], 
+        repls=[
+            r'\1\4\2\3ː\5', 
+            r'\1\4\2\3ː\5', 
+            r'\1\4a\3ː\5',
+            r'\1\4a\3ː\5'
+            ], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
 
-    #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.sub('(?<![ʲjʦʃʒc])(?=[ieɛ])', 'ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
+    # End of automatic palatalization before front vowels
+    word.end_rule('palatalization')
 
     #Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʦ', description='Palatal assibilation')

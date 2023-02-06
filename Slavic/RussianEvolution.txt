@@ -1,14 +1,15 @@
-RUSSIAN: 50.0% [29/58] (average 5.6 changes)
+RUSSIAN: 51.7% [30/58] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
 ʧelovɛːkŭ		Etymon
-STAGE 1: EAST SLAVIC
-ʧelovɛːkŭ > ʧelovɛkŭ	Loss of vowel length
-ʧelovɛkŭ > ʧʲelovʲɛkŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲelovʲɛːkŭ > ʧʲelovʲɛkŭ	Loss of vowel length
 ʧʲelovʲɛkŭ > ʧʲelovʲɛk	Loss of weak yers /ĭ, ŭ/ -> ∅
 ʧʲelovʲɛk > ʧʲeɫovʲɛk	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 ʧʲeɫovʲɛk > ʧʲeɫovʲek	/ɛ/ (reflex of CS <ě>) -> /e/
 ʧʲeɫovʲek > ʨeɫovʲek	/ʧ/ becomes soft /ʨ/
 ʨeɫovʲek > ʨɪɫəvʲɪk	Unstressed vowel reduction
@@ -17,14 +18,14 @@ STAGE 2: RUSSIAN
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
 	>RUSSIAN: */ʨɪrnɨj/ - /ʨˈɵrnɨj/ <чёрный>
 ʧĭ̌rnŭjĭ		Etymon
-STAGE 1: EAST SLAVIC
-ʧĭ̌rnŭjĭ > ʧiˈ̆rnŭjĭ	Pitch accent becomes stress accent
-ʧiˈ̆rnŭjĭ > ʧʲiˈ̆rnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲĭ̌rnŭjĭ > ʧʲiˈ̆rnŭjĭ	Pitch accent becomes stress accent
 ʧʲiˈ̆rnŭjĭ > ʧʲirnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲirnŭj > ʧʲirnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 2: RUSSIAN
-ʧʲirnij > ʨirnij	/ʧ/ becomes soft /ʨ/
-ʨirnij > ʨirnɨj	/i/ -> /ɨ/ after non-palatal consonants
+ʧʲirnŭj > ʧʲirnɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: RUSSIAN
+ʧʲirnɨj > ʨirnɨj	/ʧ/ becomes soft /ʨ/
 ʨirnɨj > ʨɪrnɨj	Unstressed vowel reduction
 ʨɪrnɨj		Final form
 
@@ -42,9 +43,9 @@ d̏və		Final form
 êzero		Etymon
 STAGE 1: COMMON SLAVIC
 êzero > jêzero	Addition of /j/ before word-initial front vowels
+jêzero > jêzʲero	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-jêzero > jˈezero	Pitch accent becomes stress accent
-jˈezero > jˈezʲero	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+jêzʲero > jˈezʲero	Pitch accent becomes stress accent
 STAGE 3: RUSSIAN
 jˈezʲero > jˈezʲɪrə	Unstressed vowel reduction
 jˈezʲɪrə		Final form
@@ -52,8 +53,8 @@ jˈezʲɪrə		Final form
 "HOUR_1": /ɡodina/ <godina>
 	>RUSSIAN: */ɡədʲɪnə/ - /ɡɐdʲˈinə/ <година>
 ɡodina		Etymon
-STAGE 1: EAST SLAVIC
-ɡodina > ɡodʲina	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ɡodina > ɡodʲina	Palatalization before front vowels
 STAGE 2: RUSSIAN
 ɡodʲina > ɡədʲɪnə	Unstressed vowel reduction
 ɡədʲɪnə		Final form
@@ -61,12 +62,13 @@ STAGE 2: RUSSIAN
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>RUSSIAN: */ɡʲvʲɪzdˈa/ - /zvʲɪzdˈa/ <звезда>
 ɡvɛːzdǎ		Etymon
-STAGE 1: EAST SLAVIC
-ɡvɛːzdǎ > ɡvɛːzdˈa	Pitch accent becomes stress accent
-ɡvɛːzdˈa > ɡvɛzdˈa	Loss of vowel length
-ɡvɛzdˈa > ɡvʲɛzdˈa	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡvʲɛːzdǎ > ɡvʲɛːzdˈa	Pitch accent becomes stress accent
+ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
 ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 ɡʲvʲɛzdˈa > ɡʲvʲezdˈa	/ɛ/ (reflex of CS <ě>) -> /e/
 ɡʲvʲezdˈa > ɡʲvʲɪzdˈa	Unstressed vowel reduction
 ɡʲvʲɪzdˈa		Final form
@@ -78,7 +80,7 @@ STAGE 1: COMMON SLAVIC
 koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: EAST SLAVIC
 kǒrva > kˈorva	Pitch accent becomes stress accent
-kˈorva > kˈorova	Pleophony: CorC -> CoroC, CerC -> CereC
+kˈorva > kˈorova	Pleophony: CorC -> CoroC
 STAGE 3: RUSSIAN
 kˈorova > kˈorəvə	Unstressed vowel reduction
 kˈorəvə		Final form
@@ -86,9 +88,10 @@ kˈorəvə		Final form
 "BONE_1": /kôstĭ/ <kȍstь>
 	>RUSSIAN: */kˈosʲtʲ/ - /kosʲtʲ/ <kosʲtʲ>
 kôstĭ		Etymon
-STAGE 1: EAST SLAVIC
-kôstĭ > kˈostĭ	Pitch accent becomes stress accent
-kˈostĭ > kˈostʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+kôstĭ > kôstʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kôstʲĭ > kˈostʲĭ	Pitch accent becomes stress accent
 kˈostʲĭ > kˈosʲtʲĭ	Regressive palatalization assimilation
 kˈosʲtʲĭ > kˈosʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 kˈosʲtʲ		Final form
@@ -96,13 +99,14 @@ kˈosʲtʲ		Final form
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
 kriːdlǒ		Etymon
-STAGE 1: EAST SLAVIC
-kriːdlǒ > kriːdlˈo	Pitch accent becomes stress accent
-kriːdlˈo > kridlˈo	Loss of vowel length
-kridlˈo > krʲidlˈo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+krʲiːdlǒ > krʲiːdlˈo	Pitch accent becomes stress accent
+krʲiːdlˈo > krʲidlˈo	Loss of vowel length
 krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
 krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 krʲiɫˈo > krʲɪɫˈo	Unstressed vowel reduction
 krʲɪɫˈo		Final form
 
@@ -117,49 +121,41 @@ krˈɨ		Final form
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>RUSSIAN: */kʲvʲˈet/ - /ʦvʲɪtˈok/ <цветок>
 kvɛ̂ːtŭ		Etymon
-STAGE 1: EAST SLAVIC
-kvɛ̂ːtŭ > kvˈɛːtŭ	Pitch accent becomes stress accent
-kvˈɛːtŭ > kvˈɛtŭ	Loss of vowel length
-kvˈɛtŭ > kvʲˈɛtŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
+kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
 kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
 kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/
 kʲvʲˈet		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>RUSSIAN: */lʲˈet/ - /lʲˈɵt/ <лёд>
 lêdŭ		Etymon
-STAGE 1: EAST SLAVIC
-lêdŭ > lˈedŭ	Pitch accent becomes stress accent
-lˈedŭ > lʲˈedŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲêdŭ > lʲˈedŭ	Pitch accent becomes stress accent
 lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 lʲˈed > lʲˈet	Final obstruent devoicing
 lʲˈet		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>RUSSIAN: */mʲˈæsə/ - /mʲˈasə/ <мясо>
 mẽ̂ːso		Etymon
-STAGE 1: EAST SLAVIC
-mẽ̂ːso > mˈẽːso	Pitch accent becomes stress accent
-mˈẽːso > mˈẽso	Loss of vowel length
-mˈẽso > mʲˈẽso	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲẽ̂ːso > mʲˈẽːso	Pitch accent becomes stress accent
+mʲˈẽːso > mʲˈẽso	Loss of vowel length
 mʲˈẽso > mʲˈæso	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 mʲˈæso > mʲˈæsə	Unstressed vowel reduction
 mʲˈæsə		Final form
-
-"NIGHT_1": /nôːktĭ/ <nȏktь>
-	>RUSSIAN: */nˈokʲtʲ/ - /nˈoʨ/ <ночь>
-nôːktĭ		Etymon
-STAGE 1: EAST SLAVIC
-nôːktĭ > nˈoːktĭ	Pitch accent becomes stress accent
-nˈoːktĭ > nˈoktĭ	Loss of vowel length
-nˈoktĭ > nˈoktʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-nˈoktʲĭ > nˈokʲtʲĭ	Regressive palatalization assimilation
-nˈokʲtʲĭ > nˈokʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-nˈokʲtʲ		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>RUSSIAN: */ˈobəɫək/ - /ˈobɫəkə/ <облоко>
@@ -185,9 +181,10 @@ ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 "EIGHT_1": /ǒsmĭ/ <òsmь>
 	>RUSSIAN: */ˈosʲmʲ/ - /vˈosʲɪmʲ/ <восемь>
 ǒsmĭ		Etymon
-STAGE 1: EAST SLAVIC
-ǒsmĭ > ˈosmĭ	Pitch accent becomes stress accent
-ˈosmĭ > ˈosmʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 ˈosʲmʲ		Final form
@@ -197,25 +194,25 @@ ǒsmĭ > ˈosmĭ	Pitch accent becomes stress accent
 pĭˀlnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 pĭˀlnŭjĭ > pĭ̌lnŭjĭ	Glottalization in old acute syllables becomes rising pitch
+pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-pĭ̌lnŭjĭ > piˈ̆lnŭjĭ	Pitch accent becomes stress accent
-piˈ̆lnŭjĭ > pʲiˈ̆lnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pʲĭ̌lnŭjĭ > pʲiˈ̆lnŭjĭ	Pitch accent becomes stress accent
 pʲiˈ̆lnŭjĭ > pʲilnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲilnŭj > pʲilnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-pʲilnij > pʲiɫnij	Non-palatalized /l/ -> /ɫ/
+pʲilnŭj > pʲilnɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+pʲilnɨj > pʲiɫnɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: RUSSIAN
-pʲiɫnij > pʲiɫnɨj	/i/ -> /ɨ/ after non-palatal consonants
 pʲiɫnɨj > pʲɪɫnɨj	Unstressed vowel reduction
 pʲɪɫnɨj		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>RUSSIAN: */pʲɪˈ̆s/ - /pʲˈɵs/ <пёс>
 pĭ̌sŭ		Etymon
-STAGE 1: EAST SLAVIC
-pĭ̌sŭ > piˈ̆sŭ	Pitch accent becomes stress accent
-piˈ̆sŭ > pʲiˈ̆sŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲĭ̌sŭ > pʲiˈ̆sŭ	Pitch accent becomes stress accent
 pʲiˈ̆sŭ > pʲiˈ̆s	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 pʲiˈ̆s > pʲɪˈ̆s	Unstressed vowel reduction
 pʲɪˈ̆s		Final form
 
@@ -236,47 +233,49 @@ STAGE 1: EAST SLAVIC
 sûːxŭjĭ > sˈuːxŭjĭ	Pitch accent becomes stress accent
 sˈuːxŭjĭ > sˈuxŭjĭ	Loss of vowel length
 sˈuxŭjĭ > sˈuxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-sˈuxŭj > sˈuxij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 2: RUSSIAN
-sˈuxij > sˈuxɨj	/i/ -> /ɨ/ after non-palatal consonants
+sˈuxŭj > sˈuxɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 sˈuxɨj		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>RUSSIAN: */sʊˈ̆ɫnʦɪ/ - /sˈonʦə/ <солнце>
 sŭ̂lnĭʦe		Etymon
-STAGE 1: EAST SLAVIC
-sŭ̂lnĭʦe > suˈ̆lnĭʦe	Pitch accent becomes stress accent
-suˈ̆lnĭʦe > suˈ̆lnʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+sŭ̂lnĭʦe > sŭ̂lnʲĭʦe	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭ̂lnʲĭʦe > suˈ̆lnʲĭʦe	Pitch accent becomes stress accent
 suˈ̆lnʲĭʦe > suˈ̆lʲnʲĭʦe	Regressive palatalization assimilation
 suˈ̆lʲnʲĭʦe > suˈ̆lʲnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 suˈ̆lʲnʲʦe > suˈ̆lnʦe	Regressive palatalization assimilation
 suˈ̆lnʦe > suˈ̆ɫnʦe	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 suˈ̆ɫnʦe > sʊˈ̆ɫnʦɪ	Unstressed vowel reduction
 sʊˈ̆ɫnʦɪ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>RUSSIAN: */sʲɪˈ̆rdʦɪ/ - /sʲˈerʦə/ <сердце>
+	>RUSSIAN: */sʲɪˈ̆rʦɪ/ - /sʲˈerʦə/ <сердце>
 sĭ̂rdĭʦe		Etymon
-STAGE 1: EAST SLAVIC
-sĭ̂rdĭʦe > siˈ̆rdĭʦe	Pitch accent becomes stress accent
-siˈ̆rdĭʦe > sʲiˈ̆rdʲĭʦe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sʲĭ̂rdʲĭʦe > sʲiˈ̆rdʲĭʦe	Pitch accent becomes stress accent
 sʲiˈ̆rdʲĭʦe > sʲiˈ̆rʲdʲĭʦe	Regressive palatalization assimilation
 sʲiˈ̆rʲdʲĭʦe > sʲiˈ̆rʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲiˈ̆rʲdʲʦe > sʲiˈ̆rdʦe	Regressive palatalization assimilation
-STAGE 2: RUSSIAN
-sʲiˈ̆rdʦe > sʲɪˈ̆rdʦɪ	Unstressed vowel reduction
-sʲɪˈ̆rdʦɪ		Final form
+sʲiˈ̆rʲdʲʦe > sʲiˈ̆rʲʦe	/tʦ, dʦ/ -> /ʦ/
+sʲiˈ̆rʲʦe > sʲiˈ̆rʦe	Regressive palatalization assimilation
+STAGE 3: RUSSIAN
+sʲiˈ̆rʦe > sʲɪˈ̆rʦɪ	Unstressed vowel reduction
+sʲɪˈ̆rʦɪ		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>RUSSIAN: */tʲɪʒɪk/ - /tʲˈaʂkʲɪj/ <тяжкий>
 tẽʒĭkŭ		Etymon
-STAGE 1: EAST SLAVIC
-tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
 tʲẽʒĭkŭ > tʲẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
 tʲẽʒĭk > tʲẽʒek	Strong yers /ĭ, ŭ/ -> /e, o/
 tʲẽʒek > tʲæʒek	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 tʲæʒek > tʲɪʒɪk	Unstressed vowel reduction
 tʲɪʒɪk		Final form
 
@@ -292,30 +291,31 @@ tˈopɫ		Final form
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>RUSSIAN: */xˈoɫədnɨj/ - /xɐɫˈodnɨj/ <холодный>
 xôːldĭnŭjĭ		Etymon
-STAGE 1: EAST SLAVIC
-xôːldĭnŭjĭ > xˈoːldĭnŭjĭ	Pitch accent becomes stress accent
-xˈoːldĭnŭjĭ > xˈoldĭnŭjĭ	Loss of vowel length
-xˈoldĭnŭjĭ > xˈolodĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
-xˈolodĭnŭjĭ > xˈolodʲĭnŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+xôːldʲĭnŭjĭ > xˈoːldʲĭnŭjĭ	Pitch accent becomes stress accent
+xˈoːldʲĭnŭjĭ > xˈoldʲĭnŭjĭ	Loss of vowel length
+xˈoldʲĭnŭjĭ > xˈolʲdʲĭnŭjĭ	Regressive palatalization assimilation
+xˈolʲdʲĭnŭjĭ > xˈolodʲĭnŭjĭ	Pleophony: CalC~CelC~ColC -> ColoC
 xˈolodʲĭnŭjĭ > xˈolodʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 xˈolodʲnŭj > xˈolodnŭj	Regressive palatalization assimilation
-xˈolodnŭj > xˈolodnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-xˈolodnij > xˈoɫodnij	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
-xˈoɫodnij > xˈoɫodnɨj	/i/ -> /ɨ/ after non-palatal consonants
+xˈolodnŭj > xˈolodnɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+xˈolodnɨj > xˈoɫodnɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: RUSSIAN
 xˈoɫodnɨj > xˈoɫədnɨj	Unstressed vowel reduction
 xˈoɫədnɨj		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>RUSSIAN: */zʲɪlʲˈenɨj/ - /zʲɪlʲˈɵnɨj/ <зелёный>
 zelěnŭjĭ		Etymon
-STAGE 1: EAST SLAVIC
-zelěnŭjĭ > zelˈenŭjĭ	Pitch accent becomes stress accent
-zelˈenŭjĭ > zʲelʲˈenŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+zelěnŭjĭ > zʲelʲěnŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zʲelʲěnŭjĭ > zʲelʲˈenŭjĭ	Pitch accent becomes stress accent
 zʲelʲˈenŭjĭ > zʲelʲˈenŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-zʲelʲˈenŭj > zʲelʲˈenij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 2: RUSSIAN
-zʲelʲˈenij > zʲelʲˈenɨj	/i/ -> /ɨ/ after non-palatal consonants
+zʲelʲˈenŭj > zʲelʲˈenɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: RUSSIAN
 zʲelʲˈenɨj > zʲɪlʲˈenɨj	Unstressed vowel reduction
 zʲɪlʲˈenɨj		Final form
 
@@ -334,34 +334,35 @@ STAGE 2: RUSSIAN
 STAGE 1: EAST SLAVIC
 ʒĭ̂ltŭjĭ > ʒiˈ̆ltŭjĭ	Pitch accent becomes stress accent
 ʒiˈ̆ltŭjĭ > ʒiltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʒiltŭj > ʒiltij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-ʒiltij > ʒiɫtij	Non-palatalized /l/ -> /ɫ/
+ʒiltŭj > ʒiltɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+ʒiltɨj > ʒiɫtɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
-ʒiɫtij > ʒɨɫtɨj	/i/ -> /ɨ/ after non-palatal consonants
+ʒiɫtɨj > ʒɨɫtɨj	/i/ -> /ɨ/ after non-palatal consonants
 ʒɨɫtɨj		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
-	>RUSSIAN: /bʲˈeɫɨj/ <белый> (8 changes)
+	>RUSSIAN: /bʲˈeɫɨj/ <белый> (7 changes)
 bɛ̌ːlŭjĭ		Etymon
-STAGE 1: EAST SLAVIC
-bɛ̌ːlŭjĭ > bˈɛːlŭjĭ	Pitch accent becomes stress accent
-bˈɛːlŭjĭ > bˈɛlŭjĭ	Loss of vowel length
-bˈɛlŭjĭ > bʲˈɛlŭjĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+bʲɛ̌ːlŭjĭ > bʲˈɛːlŭjĭ	Pitch accent becomes stress accent
+bʲˈɛːlŭjĭ > bʲˈɛlŭjĭ	Loss of vowel length
 bʲˈɛlŭjĭ > bʲˈɛlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-bʲˈɛlŭj > bʲˈɛlij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-bʲˈɛlij > bʲˈɛɫij	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
-bʲˈɛɫij > bʲˈeɫij	/ɛ/ (reflex of CS <ě>) -> /e/
-bʲˈeɫij > bʲˈeɫɨj	/i/ -> /ɨ/ after non-palatal consonants
+bʲˈɛlŭj > bʲˈɛlɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+bʲˈɛlɨj > bʲˈɛɫɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: RUSSIAN
+bʲˈɛɫɨj > bʲˈeɫɨj	/ɛ/ (reflex of CS <ě>) -> /e/
 bʲˈeɫɨj		Final form
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>RUSSIAN: /ʨɪtˈɨrʲɪ/ <четыре> (4 changes)
 ʧetɨ̌re		Etymon
-STAGE 1: EAST SLAVIC
-ʧetɨ̌re > ʧetˈɨre	Pitch accent becomes stress accent
-ʧetˈɨre > ʧʲetˈɨrʲe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
+STAGE 1: COMMON SLAVIC
+ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲetɨ̌rʲe > ʧʲetˈɨrʲe	Pitch accent becomes stress accent
+STAGE 3: RUSSIAN
 ʧʲetˈɨrʲe > ʨetˈɨrʲe	/ʧ/ becomes soft /ʨ/
 ʨetˈɨrʲe > ʨɪtˈɨrʲɪ	Unstressed vowel reduction
 ʨɪtˈɨrʲɪ		Final form
@@ -369,36 +370,39 @@ STAGE 2: RUSSIAN
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>RUSSIAN: /dʲˈerʲɪvə/ <дерево> (6 changes)
 dêːrvo		Etymon
-STAGE 1: EAST SLAVIC
-dêːrvo > dˈeːrvo	Pitch accent becomes stress accent
-dˈeːrvo > dˈervo	Loss of vowel length
-dˈervo > dˈerevo	Pleophony: CorC -> CoroC, CerC -> CereC
-dˈerevo > dʲˈerʲevo	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
+STAGE 1: COMMON SLAVIC
+dêːrvo > dʲêːrvo	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲêːrvo > dʲˈeːrvo	Pitch accent becomes stress accent
+dʲˈeːrvo > dʲˈervo	Loss of vowel length
+dʲˈervo > dʲˈerʲevo	Pleophony: CerC -> CerʲeC
+STAGE 3: RUSSIAN
 dʲˈerʲevo > dʲˈerʲɪvə	Unstressed vowel reduction
 dʲˈerʲɪvə		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>RUSSIAN: /dʲˈesʲɪtʲ/ <десять> (5 changes)
 dêsẽtĭ		Etymon
-STAGE 1: EAST SLAVIC
-dêsẽtĭ > dˈesẽtĭ	Pitch accent becomes stress accent
-dˈesẽtĭ > dʲˈesʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+dêsẽtĭ > dʲêsʲẽtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲêsʲẽtʲĭ > dʲˈesʲẽtʲĭ	Pitch accent becomes stress accent
 dʲˈesʲẽtʲĭ > dʲˈesʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 dʲˈesʲẽtʲ > dʲˈesʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 dʲˈesʲætʲ > dʲˈesʲɪtʲ	Unstressed vowel reduction
 dʲˈesʲɪtʲ		Final form
 
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
 	>RUSSIAN: /dʲˈevʲɪtʲ/ <девять> (5 changes)
 dêvẽtĭ		Etymon
-STAGE 1: EAST SLAVIC
-dêvẽtĭ > dˈevẽtĭ	Pitch accent becomes stress accent
-dˈevẽtĭ > dʲˈevʲẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+dêvẽtĭ > dʲêvʲẽtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲêvʲẽtʲĭ > dʲˈevʲẽtʲĭ	Pitch accent becomes stress accent
 dʲˈevʲẽtʲĭ > dʲˈevʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 dʲˈevʲẽtʲ > dʲˈevʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 dʲˈevʲætʲ > dʲˈevʲɪtʲ	Unstressed vowel reduction
 dʲˈevʲɪtʲ		Final form
 
@@ -434,9 +438,9 @@ STAGE 3: RUSSIAN
 kolɛˀno		Etymon
 STAGE 1: COMMON SLAVIC
 kolɛˀno > kolɛ̌no	Glottalization in old acute syllables becomes rising pitch
+kolɛ̌no > kolʲɛ̌no	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-kolɛ̌no > kolˈɛno	Pitch accent becomes stress accent
-kolˈɛno > kolʲˈɛno	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
 STAGE 3: RUSSIAN
 kolʲˈɛno > kolʲˈeno	/ɛ/ (reflex of CS <ě>) -> /e/
 kolʲˈeno > kɐlʲˈenə	Unstressed vowel reduction
@@ -454,11 +458,12 @@ kɐrˈa		Final form
 "ROOT_1": /kôrɛnĭ/ <kȍrěnь>
 	>RUSSIAN: /kˈorʲɪnʲ/ <корень> (5 changes)
 kôrɛnĭ		Etymon
-STAGE 1: EAST SLAVIC
-kôrɛnĭ > kˈorɛnĭ	Pitch accent becomes stress accent
-kˈorɛnĭ > kˈorʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+kôrɛnĭ > kôrʲɛnʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kôrʲɛnʲĭ > kˈorʲɛnʲĭ	Pitch accent becomes stress accent
 kˈorʲɛnʲĭ > kˈorʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
 kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
 kˈorʲɪnʲ		Final form
@@ -466,10 +471,11 @@ kˈorʲɪnʲ		Final form
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>RUSSIAN: /lʲˈetə/ <лето> (4 changes)
 lɛ̌to		Etymon
-STAGE 1: EAST SLAVIC
-lɛ̌to > lˈɛto	Pitch accent becomes stress accent
-lˈɛto > lʲˈɛto	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
+STAGE 1: COMMON SLAVIC
+lɛ̌to > lʲɛ̌to	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲɛ̌to > lʲˈɛto	Pitch accent becomes stress accent
+STAGE 3: RUSSIAN
 lʲˈɛto > lʲˈeto	/ɛ/ (reflex of CS <ě>) -> /e/
 lʲˈeto > lʲˈetə	Unstressed vowel reduction
 lʲˈetə		Final form
@@ -477,49 +483,67 @@ lʲˈetə		Final form
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>RUSSIAN: /lʲˈist/ <лист> (4 changes)
 lîːstŭ		Etymon
-STAGE 1: EAST SLAVIC
-lîːstŭ > lˈiːstŭ	Pitch accent becomes stress accent
-lˈiːstŭ > lˈistŭ	Loss of vowel length
-lˈistŭ > lʲˈistŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+lîːstŭ > lʲîːstŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲîːstŭ > lʲˈiːstŭ	Pitch accent becomes stress accent
+lʲˈiːstŭ > lʲˈistŭ	Loss of vowel length
 lʲˈistŭ > lʲˈist	Loss of weak yers /ĭ, ŭ/ -> ∅
 lʲˈist		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
-	>RUSSIAN: /məɫɐkˈo/ <молоко> (5 changes)
+	>RUSSIAN: /məɫɐkˈo/ <молоко> (6 changes)
 mɛlkǒ		Etymon
-STAGE 1: EAST SLAVIC
-mɛlkǒ > mɛlkˈo	Pitch accent becomes stress accent
-mɛlkˈo > molokˈo	Pleophony: CalC~CelC~ColC -> ColoC
+STAGE 1: COMMON SLAVIC
+mɛlkǒ > mʲɛlkǒ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲɛlkǒ > mʲɛlkˈo	Pitch accent becomes stress accent
+mʲɛlkˈo > molokˈo	Pleophony: CalC~CelC~ColC -> ColoC
 molokˈo > moɫokˈo	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 moɫokˈo > məɫɐkˈo	Unstressed vowel reduction
 məɫɐkˈo		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>RUSSIAN: /nˈoɡətʲ/ <ноготь> (5 changes)
 nôɡŭtĭ		Etymon
-STAGE 1: EAST SLAVIC
-nôɡŭtĭ > nˈoɡŭtĭ	Pitch accent becomes stress accent
-nˈoɡŭtĭ > nˈoɡŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+nôɡŭtĭ > nôɡŭtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+nôɡŭtʲĭ > nˈoɡŭtʲĭ	Pitch accent becomes stress accent
 nˈoɡŭtʲĭ > nˈoɡŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 nˈoɡŭtʲ > nˈoɡotʲ	Strong yers /ĭ, ŭ/ -> /e, o/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 nˈoɡotʲ > nˈoɡətʲ	Unstressed vowel reduction
 nˈoɡətʲ		Final form
+
+"NIGHT_1": /nôːktĭ/ <nȏktь>
+	>RUSSIAN: /nˈoʨ/ <ночь> (6 changes)
+nôːktĭ		Etymon
+STAGE 1: COMMON SLAVIC
+nôːktĭ > nôːktʲĭ	Palatalization before front vowels
+nôːktʲĭ > nôːcĭ	/kt, ɡd/ -> /c, ɟ/
+STAGE 2: EAST SLAVIC
+nôːcĭ > nˈoːcĭ	Pitch accent becomes stress accent
+nˈoːcĭ > nˈocĭ	Loss of vowel length
+nˈocĭ > nˈoʨĭ	Palatal assibilation
+nˈoʨĭ > nˈoʨ	Loss of weak yers /ĭ, ŭ/ -> ∅
+nˈoʨ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>RUSSIAN: /ɫˈokətʲ/ <локоть> (8 changes)
 ôlkŭtĭ		Etymon
-STAGE 1: NORTH SLAVIC
-ôlkŭtĭ > lôːkŭtĭ	Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/
-STAGE 2: EAST SLAVIC
-lôːkŭtĭ > lˈoːkŭtĭ	Pitch accent becomes stress accent
-lˈoːkŭtĭ > lˈokŭtĭ	Loss of vowel length
-lˈokŭtĭ > lˈokŭtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels
+STAGE 2: NORTH SLAVIC
+ôlkŭtʲĭ > lôːkŭtʲĭ	Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/
+STAGE 3: EAST SLAVIC
+lôːkŭtʲĭ > lˈoːkŭtʲĭ	Pitch accent becomes stress accent
+lˈoːkŭtʲĭ > lˈokŭtʲĭ	Loss of vowel length
 lˈokŭtʲĭ > lˈokŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 lˈokŭtʲ > lˈokotʲ	Strong yers /ĭ, ŭ/ -> /e, o/
 lˈokotʲ > ɫˈokotʲ	Non-palatalized /l/ -> /ɫ/
-STAGE 3: RUSSIAN
+STAGE 4: RUSSIAN
 ɫˈokotʲ > ɫˈokətʲ	Unstressed vowel reduction
 ɫˈokətʲ		Final form
 
@@ -552,22 +576,24 @@ rˈost		Final form
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>RUSSIAN: /pʲˈepʲɪɫ/ <пепел> (5 changes)
 pêpelŭ		Etymon
-STAGE 1: EAST SLAVIC
-pêpelŭ > pˈepelŭ	Pitch accent becomes stress accent
-pˈepelŭ > pʲˈepʲelŭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+pêpelŭ > pʲêpʲelŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲêpʲelŭ > pʲˈepʲelŭ	Pitch accent becomes stress accent
 pʲˈepʲelŭ > pʲˈepʲel	Loss of weak yers /ĭ, ŭ/ -> ∅
 pʲˈepʲel > pʲˈepʲeɫ	Non-palatalized /l/ -> /ɫ/
-STAGE 2: RUSSIAN
+STAGE 3: RUSSIAN
 pʲˈepʲeɫ > pʲˈepʲɪɫ	Unstressed vowel reduction
 pʲˈepʲɪɫ		Final form
 
 "FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
 	>RUSSIAN: /pʲˈætʲ/ <пять> (5 changes)
 pẽ̂ːtĭ		Etymon
-STAGE 1: EAST SLAVIC
-pẽ̂ːtĭ > pˈẽːtĭ	Pitch accent becomes stress accent
-pˈẽːtĭ > pˈẽtĭ	Loss of vowel length
-pˈẽtĭ > pʲˈẽtʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲẽ̂ːtʲĭ > pʲˈẽːtʲĭ	Pitch accent becomes stress accent
+pʲˈẽːtʲĭ > pʲˈẽtʲĭ	Loss of vowel length
 pʲˈẽtʲĭ > pʲˈẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 pʲˈẽtʲ > pʲˈætʲ	Vowel denasalization: /ẽ/ -> /æ/
 pʲˈætʲ		Final form
@@ -577,9 +603,9 @@ pʲˈætʲ		Final form
 pŭtiˀʦa		Etymon
 STAGE 1: COMMON SLAVIC
 pŭtiˀʦa > pŭtǐʦa	Glottalization in old acute syllables becomes rising pitch
+pŭtǐʦa > pŭtʲǐʦa	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-pŭtǐʦa > pŭtˈiʦa	Pitch accent becomes stress accent
-pŭtˈiʦa > pŭtʲˈiʦa	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+pŭtʲǐʦa > pŭtʲˈiʦa	Pitch accent becomes stress accent
 pŭtʲˈiʦa > ptʲˈiʦa	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: RUSSIAN
 ptʲˈiʦa > ptʲˈiʦə	Unstressed vowel reduction
@@ -588,11 +614,12 @@ ptʲˈiʦə		Final form
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>RUSSIAN: /rʲɪkˈa/ <река> (5 changes)
 rɛːkǎ		Etymon
-STAGE 1: EAST SLAVIC
-rɛːkǎ > rɛːkˈa	Pitch accent becomes stress accent
-rɛːkˈa > rɛkˈa	Loss of vowel length
-rɛkˈa > rʲɛkˈa	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
+STAGE 1: COMMON SLAVIC
+rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+rʲɛːkǎ > rʲɛːkˈa	Pitch accent becomes stress accent
+rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
+STAGE 3: RUSSIAN
 rʲɛkˈa > rʲekˈa	/ɛ/ (reflex of CS <ě>) -> /e/
 rʲekˈa > rʲɪkˈa	Unstressed vowel reduction
 rʲɪkˈa		Final form
@@ -620,23 +647,22 @@ rˈɨbə		Final form
 "SALT_1": /sôlĭ/ <sȍlь>
 	>RUSSIAN: /sˈolʲ/ <соль> (3 changes)
 sôlĭ		Etymon
-STAGE 1: EAST SLAVIC
-sôlĭ > sˈolĭ	Pitch accent becomes stress accent
-sˈolĭ > sˈolʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 1: COMMON SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sôlʲĭ > sˈolʲĭ	Pitch accent becomes stress accent
 sˈolʲĭ > sˈolʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 sˈolʲ		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
-	>RUSSIAN: /stˈarɨj/ <старый> (5 changes)
+	>RUSSIAN: /stˈarɨj/ <старый> (4 changes)
 staˀrŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 staˀrŭjĭ > stǎrŭjĭ	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: EAST SLAVIC
 stǎrŭjĭ > stˈarŭjĭ	Pitch accent becomes stress accent
 stˈarŭjĭ > stˈarŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-stˈarŭj > stˈarij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 3: RUSSIAN
-stˈarij > stˈarɨj	/i/ -> /ɨ/ after non-palatal consonants
+stˈarŭj > stˈarɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 stˈarɨj		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
@@ -662,10 +688,11 @@ STAGE 2: RUSSIAN
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>RUSSIAN: /zʲɪmlʲˈa/ <земля> (3 changes)
 zemlʲǎ		Etymon
-STAGE 1: EAST SLAVIC
-zemlʲǎ > zemlʲˈa	Pitch accent becomes stress accent
-zemlʲˈa > zʲemlʲˈa	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-STAGE 2: RUSSIAN
+STAGE 1: COMMON SLAVIC
+zemlʲǎ > zʲemlʲǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
+STAGE 3: RUSSIAN
 zʲemlʲˈa > zʲɪmlʲˈa	Unstressed vowel reduction
 zʲɪmlʲˈa		Final form
 

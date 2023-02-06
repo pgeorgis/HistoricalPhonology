@@ -1,4 +1,4 @@
-SLOVAK: 45.9% [28/61] (average 6.2 changes)
+SLOVAK: 44.3% [27/61] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -120,6 +120,22 @@ STAGE 1: SLOVAK
 korǎ > koraː	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
 koraː > kɔraː	/o/ -> /ɔ/
 kɔraː		Final form
+
+"ROOT_1": /kôrɛːnĭ/ <kȍrě̄nь>
+	>SLOVAK: */kɔrɪ̯ɛɲ/ - /kɔrɛɲ/ <koreň>
+kôrɛːnĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kôrɛːnĭ > kôrʲɛːnʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+kôrʲɛːnʲĭ > kôrʲɛːnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+kôrʲɛːnʲ > kôrʲɛːɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 4: SLOVAK
+kôrʲɛːɲ > kôrʲɪ̯ɛɲ	Reflex of yat /jɛː/ -> /ɪ̯ɛ/
+kôrʲɪ̯ɛɲ > korʲɪ̯ɛɲ	Other pitch accents are lost
+korʲɪ̯ɛɲ > korɪ̯ɛɲ	Loss of palatalization elsewhere
+korɪ̯ɛɲ > kɔrɪ̯ɛɲ	/o/ -> /ɔ/
+kɔrɪ̯ɛɲ		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>SLOVAK: */kraʋa/ - /krˈava/ <krava>
@@ -520,21 +536,6 @@ kolʲɛ̌no > kolʲɛno	Other pitch accents are lost
 kolʲɛno > kolɛno	Loss of palatalization elsewhere
 kolɛno > kɔlɛnɔ	/o/ -> /ɔ/
 kɔlɛnɔ		Final form
-
-"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
-	>SLOVAK: /kɔrɛɲ/ <koreň> (6 changes)
-kôrɛnĭ		Etymon
-STAGE 1: COMMON SLAVIC
-kôrɛnĭ > kôrʲɛnʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-kôrʲɛnʲĭ > kôrʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-kôrʲɛnʲ > kôrʲɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
-STAGE 4: SLOVAK
-kôrʲɛɲ > korʲɛɲ	Other pitch accents are lost
-korʲɛɲ > korɛɲ	Loss of palatalization elsewhere
-korɛɲ > kɔrɛɲ	/o/ -> /ɔ/
-kɔrɛɲ		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>SLOVAK: /kɔsc/ <kosť> (7 changes)

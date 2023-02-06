@@ -273,6 +273,13 @@ def Russian(word):
     #Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
+    #/i/ -> /ɨ/ after non-palatal consonants
+    word.set_rule(
+        patterns=[r'([^ɲʎʨʲɕ])ˈi', r'([^ɲʎʨʲɕˈ])i'],
+        repls=[r'\1ˈɨ', r'\1ɨ'],
+        description='/i/ -> /ɨ/ after non-palatal consonants'
+    )
+
     # Unstressed vowel reduction
     word.multisub(
         patterns=['(?<!ˈ)[æieɛ]', '(?<!ˈ)[oɔa]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
@@ -301,6 +308,13 @@ def Belarusian(word):
         patterns=['ˈɛ', '(?<!ˈ)ʲɛ'], 
         repls=['ˈe', 'a'], 
         description='/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere'
+    )
+
+    #/i/ -> /ɨ/ after non-palatal consonants
+    word.set_rule(
+        patterns=[r'([^ɲʎʨʲɕ])ˈi', r'([^ɲʎʨʲɕˈ])i'],
+        repls=[r'\1ˈɨ', r'\1ɨ'],
+        description='/i/ -> /ɨ/ after non-palatal consonants'
     )
 
     #/ɣ/ -> /ʁ/

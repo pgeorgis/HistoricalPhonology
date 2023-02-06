@@ -1,4 +1,4 @@
-BULGARIAN: 55.9% [33/59] (average 5.0 changes)
+BULGARIAN: 57.6% [34/59] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -222,18 +222,6 @@ STAGE 4: BULGARIAN
 pˈĭln > pˈɤln	Strong yers /ĭ, ŭ/ -> /ɤ/
 pˈɤln > pˈɤɫn	Loss of palatalization except before stressed yat <ě>
 pˈɤɫn		Final form
-
-"HORN_1": /rôɡŭ/ <rȍgъ>
-	>BULGARIAN: */rˈɔk/ - /rɔk/ <rɔk>
-rôɡŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-rôɡ > rˈoɡ	Pitch accent becomes stress accent
-rˈoɡ > rˈok	Final obstruent devoicing
-STAGE 3: BULGARIAN
-rˈok > rˈɔk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-rˈɔk		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>BULGARIAN: */sˈɤɫnʦɛ/ - /sɫˈɤnʦɛ/ <слънце>
@@ -581,6 +569,18 @@ rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
 STAGE 3: BULGARIAN
 rʲɛkˈa > rɛkˈa	Loss of palatalization except before stressed yat <ě>
 rɛkˈa		Final form
+
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>BULGARIAN: /rˈɔk/ <рог> (4 changes)
+rôɡŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+rôɡ > rˈoɡ	Pitch accent becomes stress accent
+rˈoɡ > rˈok	Final obstruent devoicing
+STAGE 3: BULGARIAN
+rˈok > rˈɔk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+rˈɔk		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>BULGARIAN: /rɐkˈa/ <ръка> (4 changes)

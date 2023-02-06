@@ -444,15 +444,23 @@ def Bulgarian(word):
     #Strong yers /ĭ, ŭ/ -> /ɤ~e/
     #type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
-    
+
+    #Fleeting vowel epenthesis to break up word-final consonant clusters
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnr]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+
     #/ʣ/ -> /z/
     word.sub('ʣ', 'z')
 
-    #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
-    word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    #Loss of palatalization
+    word.multisub(
+        patterns=['l(?!ʲ)', 'ʲ(?!ˈ?ɛ)'],
+        repls=['ɫ', ''],
+        description='Loss of palatalization' #except before /ɛ/ (<ě>)
+    )
 
-    #Non-palatalized /l/ -> /ɫ/
-    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
+    #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
+    word.sub(r'ɛː?([tdszʦrlɫn])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
 
     #Unstressed vowel reduction
     word.multisub(

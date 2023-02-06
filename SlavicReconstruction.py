@@ -424,6 +424,11 @@ def SouthSlavic(word):
 def SoutheastSlavic(word):
     word.set_stage('Southeast Slavic')
 
+    #Pitch accent shifts to second syllable in circumflex accented words
+    if word.accent == 'CIRCUMFLEX': # long falling pitch
+        word.sub_nsyl(r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'\1\2̂\4', n_syl=2, op='>=',
+            description='Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/')
+    
     #Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
     #Loss of vowel length

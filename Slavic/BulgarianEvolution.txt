@@ -1,4 +1,4 @@
-BULGARIAN: 57.6% [34/59] (average 5.0 changes)
+BULGARIAN: 61.0% [36/59] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -139,17 +139,6 @@ mlʲɛkˈo > mlɛkˈo	Loss of palatalization except before stressed yat <ě>
 mlɛkˈo > mlɛkˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 mlɛkˈɔ		Final form
 
-"MEAT_1": /mẽ̂ːso/ <mę̑so>
-	>BULGARIAN: */mˈɛso/ - /mɛsˈɔ/ <месо>
-mẽ̂ːso		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-mẽ̂ːso > mˈẽːso	Pitch accent becomes stress accent
-mˈẽːso > mˈẽso	Loss of vowel length
-mˈẽso > mˈeso	Vowel denasalization: /ẽ/ -> /e/
-STAGE 2: BULGARIAN
-mˈeso > mˈɛso	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-mˈɛso		Final form
-
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>BULGARIAN: */nˈɔɡɐt/ - /nˈɔkɐt/ <нокът>
 nôɡŭtĭ		Etymon
@@ -271,14 +260,6 @@ traːvˈa > travˈa	Loss of vowel length
 STAGE 2: BULGARIAN
 travˈa > trɐvˈa	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 trɐvˈa		Final form
-
-"EAR_1": /ûːxo/ <ȗxo>
-	>BULGARIAN: */ˈuxo/ - /uxˈɔ/ <ухо>
-ûːxo		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-ûːxo > ˈuːxo	Pitch accent becomes stress accent
-ˈuːxo > ˈuxo	Loss of vowel length
-ˈuxo		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>BULGARIAN: */zɛmlˈa/ - /zɛmʲˈa/ <земя>
@@ -461,6 +442,18 @@ STAGE 2: SOUTHEAST SLAVIC
 lîːst > lˈiːst	Pitch accent becomes stress accent
 lˈiːst > lˈist	Loss of vowel length
 lˈist		Final form
+
+"MEAT_1": /mẽ̂ːso/ <mę̑so>
+	>BULGARIAN: /mɛsˈɔ/ <месо> (6 changes)
+mẽ̂ːso		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+mẽ̂ːso > mẽːsô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+mẽːsô > mẽːsˈo	Pitch accent becomes stress accent
+mẽːsˈo > mẽsˈo	Loss of vowel length
+mẽsˈo > mesˈo	Vowel denasalization: /ẽ/ -> /e/
+STAGE 2: BULGARIAN
+mesˈo > mɛsˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+mɛsˈɔ		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BULGARIAN: /ˈɔbɫɐk/ <облак> (7 changes)
@@ -658,6 +651,17 @@ STAGE 1: SOUTHEAST SLAVIC
 uːstǎ > uːstˈa	Pitch accent becomes stress accent
 uːstˈa > ustˈa	Loss of vowel length
 ustˈa		Final form
+
+"EAR_1": /ûːxo/ <ȗxo>
+	>BULGARIAN: /uxˈɔ/ <ухо> (4 changes)
+ûːxo		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+ûːxo > uːxô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+uːxô > uːxˈo	Pitch accent becomes stress accent
+uːxˈo > uxˈo	Loss of vowel length
+STAGE 2: BULGARIAN
+uxˈo > uxˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+uxˈɔ		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
 	>BULGARIAN: /zɛlˈɛn/ <зелен> (3 changes)

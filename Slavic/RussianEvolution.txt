@@ -1,7 +1,7 @@
-RUSSIAN: 48.2% [27/56] (average 5.6 changes)
+RUSSIAN: 49.1% [28/57] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>RUSSIAN: */ʧʲɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
+	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
 ʧelovɛːkŭ		Etymon
 STAGE 1: EAST SLAVIC
 ʧelovɛːkŭ > ʧelovɛkŭ	Loss of vowel length
@@ -10,11 +10,12 @@ STAGE 1: EAST SLAVIC
 ʧʲelovʲɛk > ʧʲeɫovʲɛk	Non-palatalized /l/ -> /ɫ/
 STAGE 2: RUSSIAN
 ʧʲeɫovʲɛk > ʧʲeɫovʲek	/ɛ/ (reflex of CS <ě>) -> /e/
-ʧʲeɫovʲek > ʧʲɪɫəvʲɪk	Unstressed vowel reduction
-ʧʲɪɫəvʲɪk		Final form
+ʧʲeɫovʲek > ʨeɫovʲek	/ʧ/ becomes soft /ʨ/
+ʨeɫovʲek > ʨɪɫəvʲɪk	Unstressed vowel reduction
+ʨɪɫəvʲɪk		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>RUSSIAN: */ʧʲɪrnɨj/ - /ʨˈɵrnɨj/ <чёрный>
+	>RUSSIAN: */ʨɪrnɨj/ - /ʨˈɵrnɨj/ <чёрный>
 ʧĭ̌rnŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
 ʧĭ̌rnŭjĭ > ʧiˈ̆rnŭjĭ	Pitch accent becomes stress accent
@@ -22,9 +23,10 @@ STAGE 1: EAST SLAVIC
 ʧʲiˈ̆rnŭjĭ > ʧʲirnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 ʧʲirnŭj > ʧʲirnij	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 STAGE 2: RUSSIAN
-ʧʲirnij > ʧʲirnɨj	/i/ -> /ɨ/ after non-palatal consonants
-ʧʲirnɨj > ʧʲɪrnɨj	Unstressed vowel reduction
-ʧʲɪrnɨj		Final form
+ʧʲirnij > ʨirnij	/ʧ/ becomes soft /ʨ/
+ʨirnij > ʨirnɨj	/i/ -> /ɨ/ after non-palatal consonants
+ʨirnɨj > ʨɪrnɨj	Unstressed vowel reduction
+ʨɪrnɨj		Final form
 
 "TWO_1": /dŭ̏va/ <dъ̏va>
 	>RUSSIAN: */d̏və/ - /dvˈa/ <два>
@@ -352,6 +354,17 @@ STAGE 2: RUSSIAN
 bʲˈɛɫij > bʲˈeɫij	/ɛ/ (reflex of CS <ě>) -> /e/
 bʲˈeɫij > bʲˈeɫɨj	/i/ -> /ɨ/ after non-palatal consonants
 bʲˈeɫɨj		Final form
+
+"FOUR_1": /ʧetɨ̌re/ <četỳre>
+	>RUSSIAN: /ʨɪtˈɨrʲɪ/ <четыре> (4 changes)
+ʧetɨ̌re		Etymon
+STAGE 1: EAST SLAVIC
+ʧetɨ̌re > ʧetˈɨre	Pitch accent becomes stress accent
+ʧetˈɨre > ʧʲetˈɨrʲe	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+STAGE 2: RUSSIAN
+ʧʲetˈɨrʲe > ʨetˈɨrʲe	/ʧ/ becomes soft /ʨ/
+ʨetˈɨrʲe > ʨɪtˈɨrʲɪ	Unstressed vowel reduction
+ʨɪtˈɨrʲɪ		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>RUSSIAN: /dʲˈerʲɪvə/ <дерево> (6 changes)

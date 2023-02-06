@@ -273,6 +273,9 @@ def Russian(word):
     #Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') #'ʤ'
 
+    #/ʧ/ becomes soft /ʨ/
+    word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
+
     #/i/ -> /ɨ/ after non-palatal consonants
     word.set_rule(
         patterns=[r'([^ɲʎʨʲɕ])ˈi', r'([^ɲʎʨʲɕˈ])i'],

@@ -262,3 +262,26 @@ def finalDevoicing(word, phones):
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word
+
+def shiftStress(word, n_syl, type='PRIMARY'):
+    """Shifts or adds stress to the nth syllable"""
+
+    if type == 'PRIMARY':
+        ch = 'ˈ'
+    elif type == 'SECONDARY':
+        ch = 'ˌ'
+    else:
+        raise ValueError(f'Error: unrecognized type "{type}". Must be one of "PRIMARY", "SECONDARY"')
+
+    nostress = re.sub('[ˈˌ]','', word)
+    syls = syllabify(nostress)
+    syls = [syls[i].syl for i in syls]
+    n_syl = min(n_syl, len(syls)-1)
+    n_syl = max(n_syl, -len(syls))
+    target_syl = segment_ipa(syls[n_syl])
+    syllabic_i = findSyllabic(target_syl)[0]
+    target_syl.insert(syllabic_i, ch)
+    target_syl = ''.join(target_syl)
+    syls[n_syl] = target_syl
+    
+    return ''.join(syls)

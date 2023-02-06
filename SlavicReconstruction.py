@@ -227,8 +227,8 @@ def EastSlavic(word):
     #Pleophony: (R = /r/ or /l/)
     #CoRC -> CoRoC
     #CeRC -> CeReC
-    word.sub(r'([^aeɛioɔuỹ])([oe])([r])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC, CerC -> CereC')
-    word.sub(r'([^aeɛioɔuỹ])([aeo])([l])([^ˈaeɛioɔuỹʲ])', r'\1o\3o\4', description='Pleophony: CalC~CelC~ColC -> ColoC')
+    word.sub(r'([^aeɛioɔuỹ])([oeɛ])([r])([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC, CerC -> CereC')
+    word.sub(r'([^aeɛioɔuỹ])([aeɛo])([l])([^ˈaeɛioɔuỹʲ])', r'\1o\3o\4', description='Pleophony: CalC~CelC~ColC -> ColoC')
 
     #Palatalization of certain consonants before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.sub('([^aeɛioɔuỹˈʲjʦʃʒc])(?=ˈ?[ieɛ])', r'\1ʲ', description='Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/')
@@ -392,7 +392,7 @@ def SouthSlavic(word):
    
    #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
@@ -454,13 +454,13 @@ def Bulgarian(word):
 
     #Loss of palatalization
     word.multisub(
-        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈ?ɛ)'],
+        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ)'],
         repls=['ɫ', ''],
-        description='Loss of palatalization' #except before /ɛ/ (<ě>)
+        description='Loss of palatalization except before stressed yat <ě>' #except before /ɛ/ (<ě>)
     )
 
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
-    word.sub(r'ɛː?([tdszʦrlɫn])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
 
     #Unstressed vowel reduction
     word.multisub(
@@ -704,7 +704,7 @@ def WestSlavic(word):
     
     #Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
-        patterns=[r'([^aeɛioɔuỹ])([ea])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
+        patterns=[r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^aeɛioɔuỹ])'], 
         repls=[r'\1\4\2\3ː\5', r'\1\4a\3ː\5'], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )

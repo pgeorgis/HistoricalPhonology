@@ -177,28 +177,36 @@ class Word:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
-    def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, **kwargs):
-        index = len(self.rules)
+    def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, **kwargs):
+        n = len(self.rules)
+        if id is None:
+            id = n
         if description is None:
-            description = f'Rule {index+1}'
+            description = f'Rule {n+1}'
         if func:
             if immediate:
                 self.transform(func, description=description, **kwargs)
-            self.rules[index] = ('TRANSFORM', func, description, kwargs)
+            self.rules[id] = ('TRANSFORM', func, description, kwargs)
         elif patterns:
             try:
                 assert repls
                 pattern_repl = {pattern:repl for pattern, repl in zip(patterns, repls)}
                 if immediate:
                         self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)    
-                self.rules[index] = ('PATTERN', pattern_repl, description, kwargs)
+                self.rules[id] = ('PATTERN', pattern_repl, description, kwargs)
             except AssertionError:
                 raise AssertionError(f'Error in rule "{description}": must provide a replacement pattern!')
         else:
             raise ValueError('Error in rule "{description}": must provide either a transformation or a pattern with replacements!')
 
+    def end_rule(self, id):
+        try:
+            del self.rules[id]
+        except KeyError:
+            raise KeyError(f'Error: no rule with ID "{id}" found!')
+
     def apply_rules(self):
-        for index in sorted(self.rules.keys()):
+        for index in self.rules.keys():
             rule_type = self.rules[index][0]
             if rule_type == 'TRANSFORM':
                 func, description, kwargs = self.rules[index][1:]

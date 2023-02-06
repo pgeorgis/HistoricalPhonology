@@ -51,6 +51,10 @@ class Word:
     def set_stage(self, stage):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
+    
+    def count_syllables(self, **kwargs):
+        self.syllables = syllabify(self.form, **kwargs)
+        self.n_syl = len(self.syllables)
 
     def transform(self, func, description='', apply_rules=True, **kwargs):
         form = self.form

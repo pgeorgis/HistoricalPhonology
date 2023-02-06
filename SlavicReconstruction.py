@@ -454,7 +454,7 @@ def Bulgarian(word):
 
     #Loss of palatalization
     word.multisub(
-        patterns=['l(?!ʲ)', 'ʲ(?!ˈ?ɛ)'],
+        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈ?ɛ)'],
         repls=['ɫ', ''],
         description='Loss of palatalization' #except before /ɛ/ (<ě>)
     )
@@ -592,7 +592,7 @@ def Slovenian(word):
     #Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
-    #/nʲ, lʲ/ merged with /n, l/
+    #/nʲ, lʲ/ merged with /n, l/ 
     word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
 
     #/l/ vocalizes to /u̯/ in syllable coda

@@ -1,4 +1,4 @@
-BULGARIAN: 45.8% [27/59] (average 4.9 changes)
+BULGARIAN: 50.8% [30/59] (average 4.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -155,33 +155,8 @@ STAGE 3: BULGARIAN
 ʦvʲˈɛt > ʦvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 ʦvʲˈat		Final form
 
-"ICE_1": /lêdŭ/ <lȅdъ>
-	>BULGARIAN: */ɫˈɛt/ - /lˈɛt/ <лед>
-lêdŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-lêdŭ > lêd	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-lêd > lˈed	Pitch accent becomes stress accent
-lˈed > lˈet	Final obstruent devoicing
-STAGE 3: BULGARIAN
-lˈet > ɫˈet	Loss of palatalization
-ɫˈet > ɫˈɛt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-ɫˈɛt		Final form
-
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>BULGARIAN: */ɫˈist/ - /lˈist/ <лист>
-lîːstŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-lîːstŭ > lîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-lîːst > lˈiːst	Pitch accent becomes stress accent
-lˈiːst > lˈist	Loss of vowel length
-STAGE 3: BULGARIAN
-lˈist > ɫˈist	Loss of palatalization
-ɫˈist		Final form
-
 "MILK_1": /melkǒ/ <melkò>
-	>BULGARIAN: */mɫɛkˈɔ/ - /mlʲˈako/ <мляко>
+	>BULGARIAN: */mlɛkˈɔ/ - /mlʲˈako/ <мляко>
 melkǒ		Etymon
 STAGE 1: SOUTH SLAVIC
 melkǒ > mleːkǒ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
@@ -189,9 +164,8 @@ STAGE 2: SOUTHEAST SLAVIC
 mleːkǒ > mleːkˈo	Pitch accent becomes stress accent
 mleːkˈo > mlekˈo	Loss of vowel length
 STAGE 3: BULGARIAN
-mlekˈo > mɫekˈo	Loss of palatalization
-mɫekˈo > mɫɛkˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-mɫɛkˈɔ		Final form
+mlekˈo > mlɛkˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+mlɛkˈɔ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>BULGARIAN: */mˈɛso/ - /mɛsˈɔ/ <месо>
@@ -356,18 +330,6 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 ˈuːxo > ˈuxo	Loss of vowel length
 ˈuxo		Final form
 
-"GREEN_1": /zelěnŭ/ <zelènъ>
-	>BULGARIAN: */zɛɫˈɛn/ - /зелен/ zɛlˈɛn/ <зелен/ zɛlˈɛn>
-zelěnŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-zelěnŭ > zelěn	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-zelěn > zelˈen	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-zelˈen > zeɫˈen	Loss of palatalization
-zeɫˈen > zɛɫˈɛn	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-zɛɫˈɛn		Final form
-
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>BULGARIAN: */zɛmlˈa/ - /zɛmʲˈa/ <земя>
 zemlʲǎ		Etymon
@@ -489,6 +451,18 @@ krilˈo > kriɫˈo	Loss of palatalization
 kriɫˈo > kriɫˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 kriɫˈɔ		Final form
 
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>BULGARIAN: /lˈɛt/ <лед> (4 changes)
+lêdŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+lêdŭ > lêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+lêd > lˈed	Pitch accent becomes stress accent
+lˈed > lˈet	Final obstruent devoicing
+STAGE 3: BULGARIAN
+lˈet > lˈɛt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+lˈɛt		Final form
+
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>BULGARIAN: /lʲˈato/ <лято> (3 changes)
 lɛ̌to		Etymon
@@ -499,6 +473,16 @@ lʲɛ̌to > lʲˈɛto	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
 lʲˈɛto > lʲˈato	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 lʲˈato		Final form
+
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>BULGARIAN: /lˈist/ <лист> (3 changes)
+lîːstŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+lîːstŭ > lîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+lîːst > lˈiːst	Pitch accent becomes stress accent
+lˈiːst > lˈist	Loss of vowel length
+lˈist		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BULGARIAN: /ˈɔbɫɐk/ <облак> (7 changes)
@@ -672,6 +656,17 @@ STAGE 1: SOUTHEAST SLAVIC
 uːstǎ > uːstˈa	Pitch accent becomes stress accent
 uːstˈa > ustˈa	Loss of vowel length
 ustˈa		Final form
+
+"GREEN_1": /zelěnŭ/ <zelènъ>
+	>BULGARIAN: /zɛlˈɛn/ <зелен> (3 changes)
+zelěnŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+zelěnŭ > zelěn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+zelěn > zelˈen	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+zelˈen > zɛlˈɛn	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+zɛlˈɛn		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>BULGARIAN: /ʒɛnˈa/ <жена> (2 changes)

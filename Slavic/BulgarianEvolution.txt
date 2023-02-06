@@ -1,4 +1,4 @@
-BULGARIAN: 61.7% [37/60] (average 5.9 changes)
+BULGARIAN: 63.3% [38/60] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -210,22 +210,6 @@ râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
 râst > rˈast	Pitch accent becomes stress accent
 rˈast		Final form
-
-"EIGHT_1": /ǒsmĭ/ <òsmь>
-	>BULGARIAN: */ˈɔsɐm/ - /ˈɔsɛm/ <осем>
-ǒsmĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ǒsmʲĭ > ǒsmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-ǒsmʲ > ˈosmʲ	Pitch accent becomes stress accent
-STAGE 4: BULGARIAN
-ˈosmʲ > ˈosɤmʲ	Fleeting vowel epenthesis to break up consonant clusters
-ˈosɤmʲ > ˈosɤm	Loss of palatalization except before stressed yat <ě>
-ˈosɤm > ˈosɐm	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
-ˈosɐm > ˈɔsɐm	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-ˈɔsɐm		Final form
 
 "FULL_1": /pĭˀlnŭ/ <pь̋lnъ>
 	>BULGARIAN: */pˈɤɫn/ - /pˈɤlɛn/ <пълен>
@@ -592,6 +576,22 @@ rˈaːlo > rˈalo	Loss of vowel length
 STAGE 4: BULGARIAN
 rˈalo > rˈaɫo	Loss of palatalization except before stressed yat <ě>
 rˈaɫo		Final form
+
+"EIGHT_1": /ǒsmĭ/ <òsmь>
+	>BULGARIAN: /ˈɔsɛm/ <осем> (8 changes)
+ǒsmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ǒsmʲĭ > ǒsmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+ǒsmʲ > ˈosmʲ	Pitch accent becomes stress accent
+STAGE 4: BULGARIAN
+ˈosmʲ > ˈosemʲ	Fleeting vowel epenthesis to break up consonant clusters
+ˈosemʲ > ˈosʲemʲ	Palatalization before front vowels
+ˈosʲemʲ > ˈosem	Loss of palatalization except before stressed yat <ě>
+ˈosem > ˈɔsɛm	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+ˈɔsɛm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>BULGARIAN: /pˈɛpɛɫ/ <пепел> (6 changes)

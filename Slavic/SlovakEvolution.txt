@@ -1,4 +1,4 @@
-SLOVAK: 45.0% [27/60] (average 6.3 changes)
+SLOVAK: 45.9% [28/61] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVAK: */ʧɛɫɔʋɪ̯ɛk/ - /ʧɫɔʋɛk/ <človek>
@@ -512,6 +512,20 @@ kolʲɛno > kolɛno	Loss of palatalization elsewhere
 kolɛno > koɫɛno	/l/ darkening
 koɫɛno > kɔɫɛnɔ	/o/ -> /ɔ/
 kɔɫɛnɔ		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>SLOVAK: /kɔrɛɲ/ <koreň> (6 changes)
+kôrɛnĭ		Etymon
+STAGE 1: WEST SLAVIC
+kôrɛnĭ > kôrʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kôrʲɛnʲĭ > kôrʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+kôrʲɛnʲ > kôrʲɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 3: SLOVAK
+kôrʲɛɲ > korʲɛɲ	Other pitch accents are lost
+korʲɛɲ > korɛɲ	Loss of palatalization elsewhere
+korɛɲ > kɔrɛɲ	/o/ -> /ɔ/
+kɔrɛɲ		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>SLOVAK: /kɔsc/ <kosť> (7 changes)

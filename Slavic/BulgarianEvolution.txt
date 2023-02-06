@@ -1,4 +1,4 @@
-BULGARIAN: 36.2% [21/58] (average 4.6 changes)
+BULGARIAN: 35.6% [21/59] (average 4.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovʲɛk/ - /ʧovˈɛk/ <човек>
@@ -111,6 +111,19 @@ STAGE 3: BULGARIAN
 zvʲɛzdˈa > zvʲazdˈa	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 zvʲazdˈa > zvʲɐzdˈa	Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/
 zvʲɐzdˈa		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>BULGARIAN: */kˈorʲɐn/ - /kˈɔrɛn/ <корен>
+kôrɛnĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kôrɛnĭ > kôrʲɛnĭ	Palatalization of certain consonants before <ě> /ɛː/
+kôrʲɛnĭ > kôrʲɛn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+kôrʲɛn > kˈorʲɛn	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+kˈorʲɛn > kˈorʲan	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+kˈorʲan > kˈorʲɐn	Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/
+kˈorʲɐn		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>BULGARIAN: */kˈost/ - /kˈɔst/ <кост>

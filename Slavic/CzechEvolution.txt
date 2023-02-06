@@ -1,4 +1,4 @@
-CZECH: 35.0% [21/60] (average 4.9 changes)
+CZECH: 34.4% [21/61] (average 4.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: */ʧɛloviːk/ - /ʧlovjɛk/ <člověk>
@@ -144,6 +144,19 @@ korǎ		Etymon
 STAGE 1: CZECH
 korǎ > kora	Loss of other pitch accents
 kora		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>CZECH: */kor̝ɛɲ/ - /kor̝ɛn/ <kořen>
+kôrɛnĭ		Etymon
+STAGE 1: WEST SLAVIC
+kôrɛnĭ > kôrʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kôrʲɛnʲĭ > kôrʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+kôrʲɛnʲ > kôrʲɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 3: CZECH
+kôrʲɛɲ > korʲɛɲ	Loss of other pitch accents
+korʲɛɲ > kor̝ɛɲ	/rʲ/ -> /r̝/
+kor̝ɛɲ		Final form
 
 "BLOOD_1": /krɨ̂ː/ <kry̑>
 	>CZECH: */kriː/ - /krɛf/ <krev>

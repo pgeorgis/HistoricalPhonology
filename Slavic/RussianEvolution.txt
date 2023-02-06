@@ -1,4 +1,4 @@
-RUSSIAN: 49.1% [28/57] (average 5.6 changes)
+RUSSIAN: 50.0% [29/58] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -450,6 +450,18 @@ korǎ > korˈa	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 korˈa > kɐrˈa	Unstressed vowel reduction
 kɐrˈa		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>RUSSIAN: /kˈorʲɪnʲ/ <корень> (5 changes)
+kôrɛnĭ		Etymon
+STAGE 1: EAST SLAVIC
+kôrɛnĭ > kˈorɛnĭ	Pitch accent becomes stress accent
+kˈorɛnĭ > kˈorʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kˈorʲɛnʲĭ > kˈorʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUSSIAN
+kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
+kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
+kˈorʲɪnʲ		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>RUSSIAN: /lʲˈetə/ <лето> (4 changes)

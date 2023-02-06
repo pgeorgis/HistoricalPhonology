@@ -1,4 +1,4 @@
-POLISH: 57.1% [32/56] (average 6.3 changes)
+POLISH: 57.9% [33/57] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>POLISH: */ʧɔwɔvjɛk/ - /ʈ͡ʂwɔvjɛk/ <człowiek>
@@ -466,6 +466,19 @@ STAGE 1: POLISH
 korǎ > kora	Loss of pitch accent
 kora > kɔra	/o/ -> /ɔ/
 kɔra		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>POLISH: /kɔʐɛɲ/ <korzeń> (6 changes)
+kôrɛnĭ		Etymon
+STAGE 1: WEST SLAVIC
+kôrɛnĭ > kôrʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kôrʲɛnʲĭ > kôrʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+kôrʲɛnʲ > korʲɛnʲ	Loss of pitch accent
+korʲɛnʲ > koʐɛnʲ	Palatalization strengthening: /rʲ/ -> /ʐ/
+koʐɛnʲ > koʐɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+koʐɛɲ > kɔʐɛɲ	/o/ -> /ɔ/
+kɔʐɛɲ		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>POLISH: /kɔɕʨ/ <kość> (7 changes)

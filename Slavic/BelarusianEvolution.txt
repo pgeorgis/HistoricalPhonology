@@ -1,4 +1,4 @@
-BELARUSIAN: 28.8% [17/59] (average 5.0 changes)
+BELARUSIAN: 30.0% [18/60] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavak/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -544,6 +544,17 @@ korǎ > korˈa	Pitch accent becomes stress accent
 STAGE 2: BELARUSIAN
 korˈa > karˈa	Akanye: unstressed /o, ɔ/ merged with /a/
 karˈa		Final form
+
+"ROOT_1": /kôrɛnĭ/ <kȍrěnь>
+	>BELARUSIAN: /kˈoranʲ/ <корань> (4 changes)
+kôrɛnĭ		Etymon
+STAGE 1: EAST SLAVIC
+kôrɛnĭ > kˈorɛnĭ	Pitch accent becomes stress accent
+kˈorɛnĭ > kˈorʲɛnʲĭ	Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
+kˈorʲɛnʲĭ > kˈorʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: BELARUSIAN
+kˈorʲɛnʲ > kˈoranʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+kˈoranʲ		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>BELARUSIAN: /lʲˈeta/ <лета> (4 changes)

@@ -454,18 +454,18 @@ def Bulgarian(word):
     #Non-palatalized /l/ -> /ɫ/
     word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
 
-    #All mid vowels -> open
-    word.multisub(
-        patterns=['e', 'ɔ'],
-        repls=['ɛ', 'o'],
-        description='Mid vowels open'
-    )
-
     #Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)ɔ'], #'(?<!ˈ)ɛ'
+        patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)[oɔ]'], #'(?<!ˈ)ɛ'
         repls=['ɐ', 'o'], #'ɤ'
-        description='Unstressed vowel reduction: /a~ɤ, ɔ, ɛ/ -> /ɐ, o/'
+        description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/'
+    )
+
+    #Stressed mid vowels vowels -> open
+    word.multisub(
+        patterns=['e', 'ˈo'],
+        repls=['ɛ', 'ˈɔ'],
+        description='Mid vowels open: /e, o/ -> /ɛ, ɔ/'
     )
 
     return word

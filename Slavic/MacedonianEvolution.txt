@@ -1,4 +1,4 @@
-MACEDONIAN: 28.6% [16/56] (average 3.9 changes)
+MACEDONIAN: 30.4% [17/56] (average 3.9 changes)
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: */bʲˈɛl/ - /bˈel/ <бел>
@@ -65,15 +65,6 @@ dŭ̏va		Etymon
 STAGE 1: SOUTH SLAVIC
 dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
 d̏va		Final form
-
-"LAKE_1": /êzero/ <ȅzero>
-	>MACEDONIAN: */jˈezero/ - /ˈezero/ <езеро>
-êzero		Etymon
-STAGE 1: COMMON SLAVIC
-êzero > jêzero	Addition of /j/ before word-initial front vowels
-STAGE 2: SOUTHEAST SLAVIC
-jêzero > jˈezero	Pitch accent becomes stress accent
-jˈezero		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>MACEDONIAN: */jezˈik/ - /jˈazik/ <јазик>
@@ -412,6 +403,16 @@ STAGE 2: SOUTHEAST SLAVIC
 dêvẽt > dˈevẽt	Pitch accent becomes stress accent
 dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 dˈevet		Final form
+
+"LAKE_1": /êzero/ <ȅzero>
+	>MACEDONIAN: /ˈezero/ <езеро> (3 changes)
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTHEAST SLAVIC
+jêzero > jˈezero	Pitch accent becomes stress accent
+jˈezero > ˈezero	Initial /je/ -> /e/
+ˈezero		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>MACEDONIAN: /krˈava/ <крава> (4 changes)

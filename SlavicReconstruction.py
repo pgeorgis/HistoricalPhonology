@@ -438,6 +438,9 @@ def SoutheastSlavic(word):
     word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ -> /e/')
     word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ -> /ɤ/')
 
+    #Initial /je/ -> /e/
+    word.sub(r'^j(ˈ)e', r'\1e', description='Initial /je/ -> /e/')
+
     #Final devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 

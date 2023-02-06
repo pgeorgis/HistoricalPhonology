@@ -1,4 +1,4 @@
-BULGARIAN: 61.0% [36/59] (average 5.0 changes)
+BULGARIAN: 62.7% [37/59] (average 5.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -65,17 +65,6 @@ dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: BULGARIAN
 d̏va > d̏vɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 d̏vɐ		Final form
-
-"LAKE_1": /êzero/ <ȅzero>
-	>BULGARIAN: */jˈɛzɛro/ - /ˈɛzɛro/ <езеро>
-êzero		Etymon
-STAGE 1: COMMON SLAVIC
-êzero > jêzero	Addition of /j/ before word-initial front vowels
-STAGE 2: SOUTHEAST SLAVIC
-jêzero > jˈezero	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-jˈezero > jˈɛzɛro	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-jˈɛzɛro		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>BULGARIAN: */jɛzˈik/ - /ɛzˈik/ <език>
@@ -308,6 +297,18 @@ dˈevẽt > dˈevet	Vowel denasalization: /ẽ/ -> /e/
 STAGE 3: BULGARIAN
 dˈevet > dˈɛvɛt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 dˈɛvɛt		Final form
+
+"LAKE_1": /êzero/ <ȅzero>
+	>BULGARIAN: /ˈɛzɛro/ <езеро> (4 changes)
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTHEAST SLAVIC
+jêzero > jˈezero	Pitch accent becomes stress accent
+jˈezero > ˈezero	Initial /je/ -> /e/
+STAGE 3: BULGARIAN
+ˈezero > ˈɛzɛro	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+ˈɛzɛro		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>BULGARIAN: /ɡɫɐvˈa/ <глава> (6 changes)

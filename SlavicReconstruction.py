@@ -201,7 +201,7 @@ def CommonSlavic(word, pos=''):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in /Cr/ clusters')
 
     #Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 
@@ -222,6 +222,13 @@ def NorthSlavic(word, lechitic=False):
 
 def EastSlavic(word):
     word.set_stage('East Slavic')
+
+    #/ɲ, ʎ/ merged with /nʲ, lʲ/
+    word.multisub(
+        patterns=['ɲ', 'ʎ'],
+        repls=['nʲ', 'lʲ'],
+        description='Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/'
+    )
 
     #Pitch accent becomes stress accent
     word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
@@ -636,7 +643,10 @@ def Slovenian(word):
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     #/nʲ, lʲ/ merged with /n, l/ 
-    word.sub(r'([nl])ʲ', r'\1', description='/nʲ, lʲ/ merged with /n, l/')
+    word.multisub(
+        patterns=['ɲ|nʲ', 'ʎ|lʲ'],
+        repls=['n', 'l'],
+        description='/nʲ~ɲ, lʲ~ʎ/ merged with /n, l/')
 
     #/l/ vocalizes to /u̯/ in syllable coda
     word.sub_syl(r'([aeɛəioɔu].*)l(?=.*$)', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')

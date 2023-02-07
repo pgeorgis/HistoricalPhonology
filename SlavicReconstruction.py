@@ -792,6 +792,9 @@ def WestSlavic(word):
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
 
+    #Pretonic short /e/ is deleted after palatals
+    word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', description='Pretonic /e/ is deleted after palatal consonants')
+
     # End of automatic palatalization before front vowels
     word.end_rule('palatalization')
 
@@ -979,6 +982,9 @@ def Polish(word):
     word.sub('sʲ', 'ɕ', description='Palatalization strengthening: /sʲ/ -> /ɕ/')
     word.sub('zʲ', 'ʑ', description='Palatalization strengthening: /zʲ/ -> /ʑ/')
     word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
+
+    #/ʧ/ -> /ʈ͡ʂ/
+    word.sub('ʧ', 'ʈ͡ʂ')
 
     #Loss of palatalization elsewhere, except after velar stops
     word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')

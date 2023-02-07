@@ -1,40 +1,23 @@
-POLISH: 60.3% [35/58] (average 7.3 changes)
-
-"PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>POLISH: */ʧɔwˈɔvjɛk/ - /ʈ͡ʂwˈɔvjɛk/ <człowiek>
-ʧelovɛːkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲelovʲɛːkŭ > ʧʲelovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: POLISH
-ʧʲelovʲɛːk > ʧʲelˈovʲɛːk	Stress fixed on penultimate syllable
-ʧʲelˈovʲɛːk > ʧʲolˈovʲɛːk	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
-ʧʲolˈovʲɛːk > ʧʲolˈovʲɛk	Loss of vowel length
-ʧʲolˈovʲɛk > ʧʲoɫˈovʲɛk	/l/ -> /ɫ/
-ʧʲoɫˈovʲɛk > ʧʲowˈovʲɛk	/ɫ/ -> /w/
-ʧʲowˈovʲɛk > ʧʲowˈovjɛk	Labial Cʲ -> Cj
-ʧʲowˈovjɛk > ʧowˈovjɛk	Loss of palatalization elsewhere
-ʧowˈovjɛk > ʧɔwˈɔvjɛk	/o/ -> /ɔ/
-ʧɔwˈɔvjɛk		Final form
+POLISH: 62.1% [36/58] (average 7.4 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
-	>POLISH: */ʧɔtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
+	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
 ʧetɨ̌re		Etymon
 STAGE 1: COMMON SLAVIC
 ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
-STAGE 2: POLISH
-ʧʲetɨ̌rʲe > ʧʲetɨrʲe	Loss of pitch accent
-ʧʲetɨrʲe > ʧʲetˈɨrʲe	Stress fixed on penultimate syllable
-ʧʲetˈɨrʲe > ʧʲotˈɨrʲe	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
-ʧʲotˈɨrʲe > ʧʲotˈɨʐe	Palatalization strengthening: /rʲ/ -> /ʐ/
-ʧʲotˈɨʐe > ʧotˈɨʐe	Loss of palatalization elsewhere
-ʧotˈɨʐe > ʧotˈɨʐɛ	/e/ -> /ɛ/
-ʧotˈɨʐɛ > ʧɔtˈɨʐɛ	/o/ -> /ɔ/
-ʧɔtˈɨʐɛ		Final form
+STAGE 2: WEST SLAVIC
+ʧʲetɨ̌rʲe > ʧʲtɨ̌rʲe	Pretonic /e/ is deleted after palatal consonants
+ʧʲtɨ̌rʲe > ʧtɨ̌rʲe	Regressive palatalization assimilation
+STAGE 3: POLISH
+ʧtɨ̌rʲe > ʧtɨrʲe	Loss of pitch accent
+ʧtɨrʲe > ʧtˈɨrʲe	Stress fixed on penultimate syllable
+ʧtˈɨrʲe > ʧtˈɨʐe	Palatalization strengthening: /rʲ/ -> /ʐ/
+ʧtˈɨʐe > ʈ͡ʂtˈɨʐe	/ʧ/ -> /ʈ͡ʂ/
+ʈ͡ʂtˈɨʐe > ʈ͡ʂtˈɨʐɛ	/e/ -> /ɛ/
+ʈ͡ʂtˈɨʐɛ		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>POLISH: */ʧrnˈɨ/ - /ʈ͡ʂˈarnɨ/ <czarny>
+	>POLISH: */ʈ͡ʂrnˈɨ/ - /ʈ͡ʂˈarnɨ/ <czarny>
 ʧĭ̌rnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
@@ -45,8 +28,9 @@ STAGE 3: POLISH
 ʧʲ̌rnɨː > ʧʲrnɨː	Loss of pitch accent
 ʧʲrnɨː > ʧʲrnˈɨː	Stress fixed on penultimate syllable
 ʧʲrnˈɨː > ʧʲrnˈɨ	Loss of vowel length
-ʧʲrnˈɨ > ʧrnˈɨ	Loss of palatalization elsewhere
-ʧrnˈɨ		Final form
+ʧʲrnˈɨ > ʈ͡ʂʲrnˈɨ	/ʧ/ -> /ʈ͡ʂ/
+ʈ͡ʂʲrnˈɨ > ʈ͡ʂrnˈɨ	Loss of palatalization elsewhere
+ʈ͡ʂrnˈɨ		Final form
 
 "TWO_1": /dŭ̏va/ <dъ̏va>
 	>POLISH: */d̏vˈa/ - /dvˈa/ <dwa>
@@ -362,6 +346,25 @@ bʲˈalɨ > bʲˈaɫɨ	/l/ -> /ɫ/
 bʲˈaɫɨ > bʲˈawɨ	/ɫ/ -> /w/
 bʲˈawɨ > bjˈawɨ	Labial Cʲ -> Cj
 bjˈawɨ		Final form
+
+"PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
+	>POLISH: /ʈ͡ʂwˈɔvjɛk/ <człowiek> (11 changes)
+ʧelovɛːkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲelovʲɛːkŭ > ʧʲlovʲɛːkŭ	Pretonic /e/ is deleted after palatal consonants
+ʧʲlovʲɛːkŭ > ʧlovʲɛːkŭ	Regressive palatalization assimilation
+ʧlovʲɛːkŭ > ʧlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+ʧlovʲɛːk > ʧlˈovʲɛːk	Stress fixed on penultimate syllable
+ʧlˈovʲɛːk > ʧlˈovʲɛk	Loss of vowel length
+ʧlˈovʲɛk > ʧɫˈovʲɛk	/l/ -> /ɫ/
+ʧɫˈovʲɛk > ʧwˈovʲɛk	/ɫ/ -> /w/
+ʧwˈovʲɛk > ʧwˈovjɛk	Labial Cʲ -> Cj
+ʧwˈovjɛk > ʈ͡ʂwˈovjɛk	/ʧ/ -> /ʈ͡ʂ/
+ʈ͡ʂwˈovjɛk > ʈ͡ʂwˈɔvjɛk	/o/ -> /ɔ/
+ʈ͡ʂwˈɔvjɛk		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>POLISH: /dʐˈɛvɔ/ <drzewo> (9 changes)

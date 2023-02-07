@@ -1,4 +1,4 @@
-BULGARIAN: 66.7% [40/60] (average 6.2 changes)
+BULGARIAN: 68.3% [41/60] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -191,35 +191,21 @@ pʲˈɤln > pˈɤɫn	Loss of palatalization except before stressed yat <ě>
 pˈɤɫn		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
-	>BULGARIAN: */sˈɤɫnʦɛ/ - /sɫˈɤnʦɛ/ <слънце>
+	>BULGARIAN: */sɐɫnʦˈɛ/ - /sɫˈɤnʦɛ/ <слънце>
 sŭ̂lnĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sŭ̂lnĭʦe > sŭ̂lnʲĭʦe	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 sŭ̂lnʲĭʦe > sŭ̂lnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
-sŭ̂lnʲʦe > sˈŭlnʲʦe	Pitch accent becomes stress accent
+sŭ̂lnʲʦe > sŭlnʲʦê	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+sŭlnʲʦê > sŭlnʲʦˈe	Pitch accent becomes stress accent
 STAGE 4: BULGARIAN
-sˈŭlnʲʦe > sˈɤlnʲʦe	Strong yers /ĭ, ŭ/ -> /ɤ/
-sˈɤlnʲʦe > sˈɤɫnʦe	Loss of palatalization except before stressed yat <ě>
-sˈɤɫnʦe > sˈɤɫnʦɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-sˈɤɫnʦɛ		Final form
-
-"HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>BULGARIAN: */sˈɤrʦɛ/ - /sɐrʦˈɛ/ <сърце>
-sĭ̂rdĭʦe		Etymon
-STAGE 1: COMMON SLAVIC
-sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-sʲĭ̂rdʲĭʦe > sʲĭ̂rdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲĭ̂rdʲʦe > sʲĭ̂rʦe	/tʦ, dʦ/ -> /ʦ/
-STAGE 3: SOUTHEAST SLAVIC
-sʲĭ̂rʦe > sʲˈĭrʦe	Pitch accent becomes stress accent
-STAGE 4: BULGARIAN
-sʲˈĭrʦe > sʲˈɤrʦe	Strong yers /ĭ, ŭ/ -> /ɤ/
-sʲˈɤrʦe > sˈɤrʦe	Loss of palatalization except before stressed yat <ě>
-sˈɤrʦe > sˈɤrʦɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-sˈɤrʦɛ		Final form
+sŭlnʲʦˈe > sɤlnʲʦˈe	Strong yers /ĭ, ŭ/ -> /ɤ/
+sɤlnʲʦˈe > sɤɫnʦˈe	Loss of palatalization except before stressed yat <ě>
+sɤɫnʦˈe > sɐɫnʦˈe	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+sɐɫnʦˈe > sɐɫnʦˈɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+sɐɫnʦˈɛ		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>BULGARIAN: */tɛʒɐk/ - /tˈɛʒɐk/ <тежък>
@@ -719,6 +705,24 @@ STAGE 2: SOUTHEAST SLAVIC
 sûːx > sˈuːx	Pitch accent becomes stress accent
 sˈuːx > sˈux	Loss of vowel length
 sˈux		Final form
+
+"HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
+	>BULGARIAN: /sɐrʦˈɛ/ <сърце> (9 changes)
+sĭ̂rdĭʦe		Etymon
+STAGE 1: COMMON SLAVIC
+sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sʲĭ̂rdʲĭʦe > sʲĭ̂rdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲĭ̂rdʲʦe > sʲĭ̂rʦe	/tʦ, dʦ/ -> /ʦ/
+STAGE 3: SOUTHEAST SLAVIC
+sʲĭ̂rʦe > sʲĭrʦê	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+sʲĭrʦê > sʲĭrʦˈe	Pitch accent becomes stress accent
+STAGE 4: BULGARIAN
+sʲĭrʦˈe > sʲɤrʦˈe	Strong yers /ĭ, ŭ/ -> /ɤ/
+sʲɤrʦˈe > sɤrʦˈe	Loss of palatalization except before stressed yat <ě>
+sɤrʦˈe > sɐrʦˈe	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+sɐrʦˈe > sɐrʦˈɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+sɐrʦˈɛ		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>BULGARIAN: /tˈɔpɐɫ/ <топъл> (6 changes)

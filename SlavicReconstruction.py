@@ -145,8 +145,8 @@ def AccentualParadigm(form):
     if not re.search('[̀́̂̌ˀ]', form):
         return 'UNACCENTED'
     
-    # Circumflex: long falling pitch
-    elif re.search('̂ː', form):
+    # Circumflex: long falling pitch, or falling pitch on a yer
+    elif re.search('̂ː|̆̂', form):
         return 'CIRCUMFLEX'
     
     # (Old) Short: short falling pitch

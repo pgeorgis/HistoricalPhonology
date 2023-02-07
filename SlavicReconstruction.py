@@ -423,9 +423,10 @@ def SouthSlavic(word):
             ], 
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
-
-    #Palatalization of certain consonants before <ě> /ɛː/
-    word.sub('(?<![ʲjʦ])(?=ɛ)', 'ʲ', description='Palatalization of certain consonants before <ě> /ɛː/')
+    
+    #Pretonic short /e/ is deleted after palatals
+    #Except where this would produce an illegal sequence (stricter than in West Slavic)
+    word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?'], description='Pretonic /e/ is deleted after palatal consonants')
 
     #Palatal assimilation
     word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')

@@ -1,4 +1,4 @@
-RUSSIAN: 52.5% [31/59] (average 5.6 changes)
+RUSSIAN: 51.7% [31/60] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -232,6 +232,23 @@ sˈuːxŭjĭ > sˈuxŭjĭ	Loss of vowel length
 sˈuxŭjĭ > sˈuxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 sˈuxŭj > sˈuxɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 sˈuxɨj		Final form
+
+"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
+	>RUSSIAN: */sʲʨˈæsʲtʲjɪ/ - /ɕːˈæsʲtʲje/ <счастье>
+sŭʧẽ̂ːstĭje		Etymon
+STAGE 1: COMMON SLAVIC
+sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭʧʲẽ̂ːstʲĭje > sŭʧʲˈẽːstʲĭje	Pitch accent becomes stress accent
+sŭʧʲˈẽːstʲĭje > sŭʧʲˈẽstʲĭje	Loss of vowel length
+sŭʧʲˈẽstʲĭje > sŭʧʲˈẽsʲtʲĭje	Regressive palatalization assimilation
+sŭʧʲˈẽsʲtʲĭje > sʧʲˈẽsʲtʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʧʲˈẽsʲtʲje > sʲʧʲˈẽsʲtʲje	Regressive palatalization assimilation
+sʲʧʲˈẽsʲtʲje > sʲʧʲˈæsʲtʲje	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: RUSSIAN
+sʲʧʲˈæsʲtʲje > sʲʨˈæsʲtʲje	/ʧ/ becomes soft /ʨ/
+sʲʨˈæsʲtʲje > sʲʨˈæsʲtʲjɪ	Unstressed vowel reduction
+sʲʨˈæsʲtʲjɪ		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>RUSSIAN: */sˈoɫnʦɪ/ - /sˈonʦə/ <солнце>

@@ -1,4 +1,4 @@
-CZECH: 40.3% [25/62] (average 6.1 changes)
+CZECH: 39.7% [25/63] (average 6.1 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -440,6 +440,25 @@ STAGE 3: CZECH
 sûːxiː > suːxiː	Loss of other pitch accents
 suːxiː > sˈuːxiː	Stress fixed on first syllable
 sˈuːxiː		Final form
+
+"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
+	>CZECH: */sʧˈɛːscjɛ/ - /ʃcˈɛsciː/ <štěstí>
+sŭʧẽ̂ːstĭje		Etymon
+STAGE 1: COMMON SLAVIC
+sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭʧʲẽ̂ːstʲĭje > sŭʧʲẽ̂ːsʲtʲĭje	Regressive palatalization assimilation
+sŭʧʲẽ̂ːsʲtʲĭje > sʧʲẽ̂ːsʲtʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʧʲẽ̂ːsʲtʲje > sʲʧʲẽ̂ːsʲtʲje	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+sʲʧʲẽ̂ːsʲtʲje > sʲʧʲẽ̂ːsʲcje	Palatalization strengthening: /tʲ/ -> /c/
+sʲʧʲẽ̂ːsʲcje > sʲʧʲæ̂ːsʲcje	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 4: CZECH
+sʲʧʲæ̂ːsʲcje > sʲʧʲæːsʲcje	Loss of other pitch accents
+sʲʧʲæːsʲcje > sʲʧʲˈæːsʲcje	Stress fixed on first syllable
+sʲʧʲˈæːsʲcje > sʧˈæːscje	Loss of palatalization elsewhere
+sʧˈæːscje > sʧˈɛːscjɛ	/e, æ/ -> /ɛ/
+sʧˈɛːscjɛ		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>CZECH: */sˈɛlnʦɛ/ - /slˈunʦɛ/ <slunce>

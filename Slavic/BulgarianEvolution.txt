@@ -1,4 +1,4 @@
-BULGARIAN: 70.5% [43/61] (average 6.4 changes)
+BULGARIAN: 69.4% [43/62] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -175,6 +175,24 @@ STAGE 4: BULGARIAN
 pʲˈĭln > pʲˈɤln	Strong yers /ĭ, ŭ/ -> /ɤ/
 pʲˈɤln > pˈɤɫn	Loss of palatalization except before stressed yat <ě> or /j/
 pˈɤɫn		Final form
+
+"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
+	>BULGARIAN: */sʧɛstˈɛ/ - /ʃtˈastiɛ/ <щастие>
+sŭʧẽ̂ːstĭje		Etymon
+STAGE 1: COMMON SLAVIC
+sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sŭʧʲẽ̂ːstʲĭje > sʧʲẽ̂ːstʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+sʧʲẽ̂ːstʲje > sʧʲẽːstʲjê	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+sʧʲẽːstʲjê > sʧʲẽːstʲjˈe	Pitch accent becomes stress accent
+sʧʲẽːstʲjˈe > sʧʲẽstʲjˈe	Loss of vowel length
+sʧʲẽstʲjˈe > sʧʲestʲjˈe	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: BULGARIAN
+sʧʲestʲjˈe > sʧestʲˈe	Loss of palatalization except before stressed yat <ě> or /j/
+sʧestʲˈe > sʧestˈe	Loss of remaining palatalization except before stressed /a/
+sʧestˈe > sʧɛstˈɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+sʧɛstˈɛ		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>BULGARIAN: */sɐɫnʦˈɛ/ - /sɫˈɤnʦɛ/ <слънце>

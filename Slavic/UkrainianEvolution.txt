@@ -1,4 +1,4 @@
-UKRAINIAN: 33.3% [20/60] (average 6.2 changes)
+UKRAINIAN: 32.8% [20/61] (average 6.2 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>UKRAINIAN: */bʲˈiɫʲej/ - /bʲˈiɫej/ <білий>
@@ -427,6 +427,22 @@ sˈuxɨj > sˈuxɪj	/ɨ/ -> /ɪ/
 sˈuxɪj > sˈuxej	Unstressed /ɪ, u/ -> /e, ʊ/
 sˈuxej > sˈuxʲej	Palatalization before front vowels
 sˈuxʲej		Final form
+
+"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
+	>UKRAINIAN: */sʲʧʲˈɑsʲtʲje/ - /ʃʧˈɑsʲtʲɐ/ <щастя>
+sŭʧẽ̂ːstĭje		Etymon
+STAGE 1: COMMON SLAVIC
+sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭʧʲẽ̂ːstʲĭje > sŭʧʲˈẽːstʲĭje	Pitch accent becomes stress accent
+sŭʧʲˈẽːstʲĭje > sŭʧʲˈẽstʲĭje	Loss of vowel length
+sŭʧʲˈẽstʲĭje > sŭʧʲˈẽsʲtʲĭje	Regressive palatalization assimilation
+sŭʧʲˈẽsʲtʲĭje > sʧʲˈẽsʲtʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʧʲˈẽsʲtʲje > sʲʧʲˈẽsʲtʲje	Regressive palatalization assimilation
+sʲʧʲˈẽsʲtʲje > sʲʧʲˈæsʲtʲje	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: UKRAINIAN
+sʲʧʲˈæsʲtʲje > sʲʧʲˈɑsʲtʲje	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+sʲʧʲˈɑsʲtʲje		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>UKRAINIAN: */sʲˈiɫnʦe/ - /sˈɔnʦɛ/ <сонце>

@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, syllabify, shiftStress
+from phonTransforms import finalDevoicing, syllabify, shiftStress, devoice_dict
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -115,6 +115,38 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
 
     return form 
 
+
+# Change standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
+devoice_dict['ɦ'] = 'x'
+
+def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
+
+    original = form[:]
+    voicing_dict = {devoice_dict[p]:p for p in devoice_dict}
+    all_voiced = devoice_dict.keys()
+    voiced_str = ''.join(all_voiced)
+    all_voiceless = devoice_dict.values()
+    voiceless_str = ''.join(all_voiceless)
+
+    # Voiced C1, voiceless C2
+    for voiced, voiceless in devoice_dict.items():
+        form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
+
+    # Voiceless C1, voiced C2
+    for voiceless, voiced in voicing_dict.items():
+        form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
+
+    # Cancel the assimilationn if it results in an illegal sequence
+    for exc in exception:
+        if re.search(exc, form):
+            if not re.search(exc, original):
+                return original
+
+    if verbose and form != original:
+        print(f'Applying rule: /{original}/ -> /{form}/')
+    
+    return form
+
 def SlovakRhythmicRule(form):
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     syllables = {}
@@ -205,6 +237,10 @@ def CommonSlavic(word, pos=''):
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
+
+    # Set regressive voicing assimilation constraint
+    # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
+    word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], description='Regressive voicing assimilation')
 
     return word
 
@@ -766,7 +802,6 @@ def Croatian(word, yat_reflex='IJE'):
 
     # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
     word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
-
 
     return word
 

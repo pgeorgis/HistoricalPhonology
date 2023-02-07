@@ -1,4 +1,4 @@
-CZECH: 38.7% [24/62] (average 5.9 changes)
+CZECH: 40.3% [25/62] (average 6.1 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -30,8 +30,8 @@ STAGE 3: CZECH-SLOVAK
 ʧʲ̌rnɨː > ʧʲ̌rniː	/ɨ/ -> /i/
 STAGE 4: CZECH
 ʧʲ̌rniː > ʧʲrniː	Loss of other pitch accents
-ʧʲrniː > ʧʲrnˈiː	Stress fixed on first syllable
-ʧʲrnˈiː > ʧrnˈiː	Loss of palatalization elsewhere
+ʧʲrniː > ʧrniː	Regressive palatalization assimilation
+ʧrniː > ʧrnˈiː	Stress fixed on first syllable
 ʧrnˈiː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
@@ -477,23 +477,6 @@ sʲˈerʦe > sˈerʦe	Loss of palatalization elsewhere
 sˈerʦe > sˈɛrʦɛ	/e, æ/ -> /ɛ/
 sˈɛrʦɛ		Final form
 
-"HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>CZECH: */cˈɛʒkiː/ - /cˈɛʃkiː/ <těžký>
-tẽʒĭkŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-tʲẽʒkŭj > tʲẽʒkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: CZECH-SLOVAK
-tʲẽʒkɨː > cẽʒkɨː	Palatalization strengthening: /tʲ/ -> /c/
-cẽʒkɨː > cẽʒkiː	/ɨ/ -> /i/
-cẽʒkiː > cæʒkiː	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 4: CZECH
-cæʒkiː > cˈæʒkiː	Stress fixed on first syllable
-cˈæʒkiː > cˈɛʒkiː	/e, æ/ -> /ɛ/
-cˈɛʒkiː		Final form
-
 "WARM_2": /tǒplŭjĭ/ <tòplъjь>
 	>CZECH: */tˈopliː/ - /tˈɛpliː/ <teplý>
 tǒplŭjĭ		Etymon
@@ -808,6 +791,24 @@ STAGE 4: CZECH
 stǎriː > stariː	Loss of other pitch accents
 stariː > stˈariː	Stress fixed on first syllable
 stˈariː		Final form
+
+"HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
+	>CZECH: /cˈɛʃkiː/ <těžký> (9 changes)
+tẽʒĭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲẽʒkŭj > tʲẽʃkŭj	Regressive voicing assimilation
+tʲẽʃkŭj > tʲẽʃkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+tʲẽʃkɨː > cẽʃkɨː	Palatalization strengthening: /tʲ/ -> /c/
+cẽʃkɨː > cẽʃkiː	/ɨ/ -> /i/
+cẽʃkiː > cæʃkiː	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 4: CZECH
+cæʃkiː > cˈæʃkiː	Stress fixed on first syllable
+cˈæʃkiː > cˈɛʃkiː	/e, æ/ -> /ɛ/
+cˈɛʃkiː		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>CZECH: /trˈaːva/ <tráva> (2 changes)

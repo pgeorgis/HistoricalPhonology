@@ -1,4 +1,4 @@
-BULGARIAN: 68.3% [41/60] (average 6.3 changes)
+BULGARIAN: 70.0% [42/60] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -107,22 +107,6 @@ krʲˈiː > krʲˈi	Loss of vowel length
 STAGE 3: BULGARIAN
 krʲˈi > krˈi	Loss of palatalization except before stressed yat <ě>
 krˈi		Final form
-
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>BULGARIAN: */ʦvʲˈat/ - /ʦvˈɛtɛ/ <цвете>
-kvɛ̂ːtŭ		Etymon
-STAGE 1: COMMON SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
-kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
-ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-ʦvʲɛ̂ːt > ʦvʲˈɛːt	Pitch accent becomes stress accent
-ʦvʲˈɛːt > ʦvʲˈɛt	Loss of vowel length
-STAGE 4: BULGARIAN
-ʦvʲˈɛt > ʦvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-ʦvʲˈat		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>BULGARIAN: */mlɛkˈɔ/ - /mlʲˈako/ <мляко>
@@ -430,6 +414,22 @@ STAGE 4: BULGARIAN
 krʲilˈo > kriɫˈo	Loss of palatalization except before stressed yat <ě>
 kriɫˈo > kriɫˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 kriɫˈɔ		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>BULGARIAN: /ʦvʲˈat/ <цвят> (7 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+kvʲɛ̂ːtŭ > kʲvʲɛ̂ːtŭ	Palatal assimilation: CCʲ -> CʲCʲ
+kʲvʲɛ̂ːtŭ > ʦvʲɛ̂ːtŭ	/kʲ/ -> /ʦ/
+ʦvʲɛ̂ːtŭ > ʦvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʦvʲɛ̂ːt > ʦvʲˈɛːt	Pitch accent becomes stress accent
+ʦvʲˈɛːt > ʦvʲˈɛt	Loss of vowel length
+STAGE 4: BULGARIAN
+ʦvʲˈɛt > ʦvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ʦvʲˈat		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>BULGARIAN: /lˈɛt/ <лед> (6 changes)

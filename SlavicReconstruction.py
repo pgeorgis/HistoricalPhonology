@@ -698,7 +698,7 @@ def Chakavian(word):
 
     return word
 
-def SerboCroatian(word):
+def Shtokavian(word):
     word.set_stage('Štokavian')
 
     # Syllabification of /r, l/
@@ -727,18 +727,11 @@ def SerboCroatian(word):
     # Step 2: All non-initial accents are shifted backwards one syllable; when this results in initial stress, the pitch becomes rising
     word.sub(r'([aeɛiou̩])(.+)̂', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
 
-    # /ɛ/ -> /je/
-    word.sub('(?<!ʲ)ɛ', 'je', description='/ɛ/ -> /je/')
-    word.sub('(?<=ʲ)ɛ', 'e', description='/ɛ/ -> /(j)e/')
-
-    # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
-    word.sub_syl(r'([aeɛəiou].*)l(?=.*$)', r'\1w', syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
-
     # /Vw/ -> /uː/
-    word.sub(r'[əiou]([̂̌]?)ː?w', r'u\1ː', description='/Vw/ -> /uː/')
+    word.set_rule(patterns=[r'[aəiou]([̂̌])ː?w'], repls=[r'u\1ː'], immediate=True, description='/Vw/ -> /uː/')
 
     # Final /w/ is fully vocalized to /o/
-    word.sub('w$', 'o', description='Word-final /w/ vocalized to /o/')
+    word.set_rule(patterns=['w$'], repls=['o'], description='Word-final /w/ vocalized to /o/')
 
     # /ə/ -> /a, ∅/
     word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
@@ -750,13 +743,55 @@ def SerboCroatian(word):
 
     return word
 
-def Croatian(word):
-    word.set_stage('Croatian')
+def Croatian(word, yat_reflex='IJE'):
+
+    if yat_reflex.strip().upper() not in {'IJE', 'E', 'I'}:
+        raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", or "I", not {yat_reflex} !')
+
+    yat_reflex = yat_reflex.strip().upper()
+    if yat_reflex != 'IJE':
+        word.set_stage(f'Croatian ({yat_reflex[0]}{yat_reflex[1:].lower()}kavian)')
+    else:
+        word.set_stage(f'Standard Croatian')
+
+    # Yat <ě> reflex
+    # Ijekavian: /ɛ/ -> /je/
+    if yat_reflex == 'IJE':
+        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ -> /je/')
+        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/')
+    # Ekavian: /ɛ/ -> /e/, Ikavian /ɛ/ -> /i/
+    else:
+        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ -> /{yat_reflex.lower()}/')
+
+    # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
+    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
+
 
     return word
 
-def Serbian(word):
-    word.set_stage('Serbian')
+def Serbian(word, yat_reflex='E'):
+
+    if yat_reflex.upper() not in {'IJE', 'E'}:
+        raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", not {yat_reflex} !')
+
+    yat_reflex = yat_reflex.strip().upper()
+    if yat_reflex != 'E':
+        word.set_stage(f'Serbian ({yat_reflex[0]}{yat_reflex[1:].lower()}kavian)')
+    else:
+        word.set_stage(f'Standard Serbian')
+
+    # Yat <ě> reflex
+    # Ijekavian: /ɛ/ -> /je/
+    if yat_reflex == 'IJE':
+        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ -> /je/')
+        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/')
+    # Ekavian: /ɛ/ -> /e/
+    else:
+        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ -> /{yat_reflex.lower()}/')
+        
+    # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
+    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
+
 
     return word
 
@@ -1042,10 +1077,10 @@ def ProtoSlavic2Macedonian(word, **kwargs):
     return Macedonian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
 
 def ProtoSlavic2Serbian(word, **kwargs):
-    return Serbian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
+    return Serbian(Shtokavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
 
 def ProtoSlavic2Croatian(word, **kwargs):
-    return Croatian(SerboCroatian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
+    return Croatian(Shtokavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
 
 def ProtoSlavic2Chakavian(word, **kwargs):
     return Chakavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))

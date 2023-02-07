@@ -423,7 +423,7 @@ def Ukrainian(word):
 
     # Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
     word.multisub(
-        patterns=['ˈa', '(?<!ˈ)a'],
+        patterns=['ˈ[aæ]', '(?<!ˈ)[aæ]'],
         repls=['ˈɑ', 'ɐ'],
         description='Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/'
     )

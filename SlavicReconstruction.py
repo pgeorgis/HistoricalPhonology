@@ -496,6 +496,9 @@ def Bulgarian(word):
         description='Loss of palatalization except before stressed yat <ě>' #except before /ɛ/ (<ě>)
     )
 
+    #/c/ -> /ʧ/ -> /ʃt/
+    word.sub('c', 'ʃt', description='/c/ -> /ʧ/ -> /ʃt/')
+
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
     word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
 

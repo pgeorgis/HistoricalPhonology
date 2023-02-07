@@ -1,4 +1,4 @@
-BULGARIAN: 63.3% [38/60] (average 6.0 changes)
+BULGARIAN: 65.0% [39/60] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -173,21 +173,6 @@ nˈoɡɤtʲ > nˈoɡɤt	Loss of palatalization except before stressed yat <ě>
 nˈoɡɤt > nˈoɡɐt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 nˈoɡɐt > nˈɔɡɐt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 nˈɔɡɐt		Final form
-
-"NIGHT_1": /nôːktĭ/ <nȏktь>
-	>BULGARIAN: */nˈɔc/ - /nˈɔʃt/ <нощ>
-nôːktĭ		Etymon
-STAGE 1: COMMON SLAVIC
-nôːktĭ > nôːktʲĭ	Palatalization before front vowels
-nôːktʲĭ > nôːcĭ	/kt, ɡd/ -> /c, ɟ/
-STAGE 2: SOUTH SLAVIC
-nôːcĭ > nôːc	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-nôːc > nˈoːc	Pitch accent becomes stress accent
-nˈoːc > nˈoc	Loss of vowel length
-STAGE 4: BULGARIAN
-nˈoc > nˈɔc	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-nˈɔc		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>BULGARIAN: */ˈɔko/ - /okˈɔ/ <око>
@@ -513,6 +498,22 @@ STAGE 3: BULGARIAN
 mʲesˈo > mesˈo	Loss of palatalization except before stressed yat <ě>
 mesˈo > mɛsˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 mɛsˈɔ		Final form
+
+"NIGHT_1": /nôːktĭ/ <nȏktь>
+	>BULGARIAN: /nˈɔʃt/ <нощ> (7 changes)
+nôːktĭ		Etymon
+STAGE 1: COMMON SLAVIC
+nôːktĭ > nôːktʲĭ	Palatalization before front vowels
+nôːktʲĭ > nôːcĭ	/kt, ɡd/ -> /c, ɟ/
+STAGE 2: SOUTH SLAVIC
+nôːcĭ > nôːc	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+nôːc > nˈoːc	Pitch accent becomes stress accent
+nˈoːc > nˈoc	Loss of vowel length
+STAGE 4: BULGARIAN
+nˈoc > nˈoʃt	/c/ -> /ʧ/ -> /ʃt/
+nˈoʃt > nˈɔʃt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+nˈɔʃt		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BULGARIAN: /ˈɔbɫɐk/ <облак> (7 changes)

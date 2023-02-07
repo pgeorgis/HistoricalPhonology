@@ -1,4 +1,4 @@
-UKRAINIAN: 28.8% [17/59] (average 5.9 changes)
+UKRAINIAN: 28.3% [17/60] (average 5.9 changes)
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>UKRAINIAN: */bʲˈiɫʲej/ - /bʲˈiɫej/ <білий>
@@ -499,17 +499,36 @@ STAGE 3: UKRAINIAN
 sʲˈerʦe > sʲˈirʦe	/e, o/ -> /i/ in closed syllables
 sʲˈirʦe		Final form
 
-"WARM_2": /tǒplŭ/ <tòplъ>
-	>UKRAINIAN: */tʲˈipɫ/ - /tˈɛpɫɪi̯/ <tˈɛpɫɪi̯>
-tǒplŭ		Etymon
+"HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
+	>UKRAINIAN: */tʲæʒkʲej/ - /tʲɐʒkˈej/ <тяжкий>
+tẽʒĭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲẽʒkŭj > tʲẽʒkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+tʲẽʒkɨj > tʲæʒkɨj	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: UKRAINIAN
+tʲæʒkɨj > tʲæʒkɪj	/ɨ/ -> /ɪ/
+tʲæʒkɪj > tʲæʒkej	Unstressed /ɪ, u/ -> /e, ʊ/
+tʲæʒkej > tʲæʒkʲej	Palatalization before front vowels
+tʲæʒkʲej		Final form
+
+"WARM_2": /tǒplŭjĭ/ <tòplъjь>
+	>UKRAINIAN: */tʲˈipɫʲej/ - /tˈɛpɫej/ <теплий>
+tǒplŭjĭ		Etymon
 STAGE 1: EAST SLAVIC
-tǒplŭ > tˈoplŭ	Pitch accent becomes stress accent
-tˈoplŭ > tˈopl	Loss of weak yers /ĭ, ŭ/ -> ∅
-tˈopl > tˈopɫ	Non-palatalized /l/ -> /ɫ/
+tǒplŭjĭ > tˈoplŭjĭ	Pitch accent becomes stress accent
+tˈoplŭjĭ > tˈoplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tˈoplŭj > tˈoplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+tˈoplɨj > tˈopɫɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 2: UKRAINIAN
-tˈopɫ > tˈipɫ	/e, o/ -> /i/ in closed syllables
-tˈipɫ > tʲˈipɫ	Palatalization before front vowels
-tʲˈipɫ		Final form
+tˈopɫɨj > tˈipɫɨj	/e, o/ -> /i/ in closed syllables
+tˈipɫɨj > tʲˈipɫɨj	Palatalization before front vowels
+tʲˈipɫɨj > tʲˈipɫɪj	/ɨ/ -> /ɪ/
+tʲˈipɫɪj > tʲˈipɫej	Unstressed /ɪ, u/ -> /e, ʊ/
+tʲˈipɫej > tʲˈipɫʲej	Palatalization before front vowels
+tʲˈipɫʲej		Final form
 
 "EAR_1": /ûːxo/ <ȗxo>
 	>UKRAINIAN: */ˈuxɔ/ - /wˈuxɔ/ <вухо>

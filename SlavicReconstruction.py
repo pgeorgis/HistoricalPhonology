@@ -118,7 +118,7 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
 def SlovakRhythmicRule(form):
     #Rhythmic rule: shorten syllable when the preceding syllable is also long
     syllables = {}
-    for pattern, label in zip(['([ɪʊ]̯)[aeɛo)]', '[aeɛiou]ː', '[rɫ]̩ː', '(?<![ɪʊ]̯)[aeɛiou](?!ː)'], ['long', 'long', 'long', 'short']):
+    for pattern, label in zip(['([ɪʊ]̯)ˈ?[aeɛo)]', '[aeɛiou]ː', '[rɫ]̩ː', '(?<![ɪʊ]̯)(^|[^ˈ])[aeɛiou](?!ː)'], ['long', 'long', 'long', 'short']):
         for match in re.finditer(pattern, form):
             start = match.start()
             end = match.end()
@@ -839,6 +839,8 @@ def Czech(word):
         #unless another long vowel immediately follows
     #Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of other pitch accents')
+    #Stress fixed on first syllable
+    word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     #/oː/ diphthongizes to /ʊ̯o/
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
@@ -856,7 +858,7 @@ def Czech(word):
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     #/ɛː/ -> /iː, ɛ/
-    word.sub('jɛː', 'iː', description='Reflex of yat /jɛː/ -> /iː/')
+    word.sub(r'j(ˈ?)ɛː', r'\1iː', description='Reflex of yat /jɛː/ -> /iː/')
     word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ -> /ɛ/')
     #/ʊ̯o/ -> /uː/
     word.sub('ʊ̯o', 'uː', description='Monophthongization: /ʊ̯o/ -> /uː/')
@@ -885,12 +887,14 @@ def Slovak(word):
         #unless there is already a long vowel in following syllable
 
     #/ɛː/ -> /ɪ̯ɛ/
-    word.sub_nsyl('ɛ[̀́̂̌]?ː', 'ɪ̯ɛ', n_syl=1, op='>', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
+    word.sub_nsyl(r'(ˈ)?ɛ[̀́̂̌]?ː', r'ɪ̯\1ɛ', n_syl=1, op='>', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
     #/ɛː/ -> /ɪ̯ɛ/
     #word.sub('ɛ[̀́̂̌]?ː', 'ɪ̯ɛ', description='/ɛː/ -> /ɪ̯ɛ/')
     
     #Loss of pitch accent
     word.sub('[̂̌́]ː?', '', description='Other pitch accents are lost')
+    #Stress fixed on first syllable
+    word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
@@ -903,7 +907,7 @@ def Slovak(word):
 
 
     #/l/ -> /ɫ/
-    word.sub('l(?![iɪeɛ])', 'ɫ', description='/l/ darkening')
+    word.sub('l(?!ˈ?[iɪeɛ])', 'ɫ', description='/l/ darkening')
 
     #/v/ -> /ʋ/
     word.sub('v', 'ʋ', description='/v/ -> /ʋ/')

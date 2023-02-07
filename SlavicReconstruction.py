@@ -232,7 +232,7 @@ def EastSlavic(word):
     )
 
     # Pitch accent becomes stress accent
-    word.sub(r'(.)(̃)?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+    word.sub(r'(.)([̃̆])?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 

@@ -491,9 +491,9 @@ def Bulgarian(word):
     #Loss of palatalization
     word.end_rule('palatalization')
     word.multisub(
-        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ)', 'lʲ?$'],
-        repls=['ɫ', '', 'ɫ'],
-        description='Loss of palatalization except before stressed yat <ě>' #except before /ɛ/ (<ě>)
+        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ|j)', 'ʲj', 'lʲ?$'],
+        repls=['ɫ', '', 'ʲ', 'ɫ'],
+        description='Loss of palatalization except before stressed yat <ě> or /j/' #except before /ɛ/ (<ě>)
     )
 
     #/c/ -> /ʧ/ -> /ʃt/
@@ -501,6 +501,9 @@ def Bulgarian(word):
 
     #Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
     word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+
+    #Loss of remaining palatalization except before stressed /a/
+    word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
 
     #Unstressed vowel reduction
     word.multisub(

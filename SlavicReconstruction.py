@@ -282,7 +282,7 @@ def EastSlavic(word):
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(
-        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])',
+        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])',
         repl=r'\2\3ˈo\6',
         immediate=False,
         description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'

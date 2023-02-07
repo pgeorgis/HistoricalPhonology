@@ -1,4 +1,4 @@
-RUSSIAN: 58.3% [35/60] (average 5.8 changes)
+RUSSIAN: 60.7% [37/61] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -61,7 +61,7 @@ STAGE 2: RUSSIAN
 ɡədʲɪnə		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>RUSSIAN: */ɡʲvʲɪzdˈa/ - /zvʲɪzdˈa/ <звезда>
+	>RUSSIAN: */zʲvʲɪzdˈa/ - /zvʲɪzdˈa/ <звезда>
 ɡvɛːzdǎ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
@@ -70,9 +70,12 @@ STAGE 2: EAST SLAVIC
 ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
 ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
 STAGE 3: RUSSIAN
-ɡʲvʲɛzdˈa > ɡʲvʲezdˈa	/ɛ/ (reflex of CS <ě>) -> /e/
-ɡʲvʲezdˈa > ɡʲvʲɪzdˈa	Unstressed vowel reduction
-ɡʲvʲɪzdˈa		Final form
+ɡʲvʲɛzdˈa > ʣvʲɛzdˈa	/ɡʲ/ -> /ʣ/
+ʣvʲɛzdˈa > zvʲɛzdˈa	/ʣ/ -> /z/
+zvʲɛzdˈa > zʲvʲɛzdˈa	Regressive palatalization assimilation
+zʲvʲɛzdˈa > zʲvʲezdˈa	/ɛ/ (reflex of CS <ě>) -> /e/
+zʲvʲezdˈa > zʲvʲɪzdˈa	Unstressed vowel reduction
+zʲvʲɪzdˈa		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>RUSSIAN: */kˈorəvə/ - /kɐrˈovə/ <корова>
@@ -118,20 +121,6 @@ STAGE 1: EAST SLAVIC
 krɨ̂ː > krˈɨː	Pitch accent becomes stress accent
 krˈɨː > krˈɨ	Loss of vowel length
 krˈɨ		Final form
-
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>RUSSIAN: */kʲvʲˈet/ - /ʦvʲɪtˈok/ <цветок>
-kvɛ̂ːtŭ		Etymon
-STAGE 1: COMMON SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
-kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
-kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
-kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: RUSSIAN
-kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/
-kʲvʲˈet		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>RUSSIAN: */lʲˈet/ - /lʲˈɵt/ <лёд>
@@ -449,6 +438,37 @@ STAGE 3: RUSSIAN
 kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
 kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
 kˈorʲɪnʲ		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>RUSSIAN: /ʦvʲˈet/ <цвет> (7 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
+kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
+kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
+kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: RUSSIAN
+kʲvʲˈɛt > ʦvʲˈɛt	/kʲ/ -> /ʦ/
+ʦvʲˈɛt > ʦvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/
+ʦvʲˈet		Final form
+
+"FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
+	>RUSSIAN: /ʦvʲɪtˈok/ <цветок> (8 changes)
+kvɛtŭ̂kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛtŭ̂kŭ > kvʲɛtŭ̂kŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kvʲɛtŭ̂kŭ > kvʲɛtˈŭkŭ	Pitch accent becomes stress accent
+kvʲɛtˈŭkŭ > kʲvʲɛtˈŭkŭ	Regressive palatalization assimilation
+kʲvʲɛtˈŭkŭ > kʲvʲɛtˈŭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+kʲvʲɛtˈŭk > kʲvʲɛtˈok	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUSSIAN
+kʲvʲɛtˈok > ʦvʲɛtˈok	/kʲ/ -> /ʦ/
+ʦvʲɛtˈok > ʦvʲetˈok	/ɛ/ (reflex of CS <ě>) -> /e/
+ʦvʲetˈok > ʦvʲɪtˈok	Unstressed vowel reduction
+ʦvʲɪtˈok		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>RUSSIAN: /lʲˈetə/ <лето> (4 changes)

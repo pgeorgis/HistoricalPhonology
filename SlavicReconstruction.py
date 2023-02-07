@@ -329,6 +329,11 @@ def EastSlavic(word):
 def Russian(word):
     word.set_stage('Russian')
 
+    # /kʲ, ɡʲ/ -> /ʦ, ʣ/, then /ʣ/ merges with /z/
+    word.sub('kʲ', 'ʦ')
+    word.sub('ɡʲ', 'ʣ')
+    word.sub('ʣ', 'z')
+
     # /ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 

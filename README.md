@@ -12,8 +12,9 @@ These tools operate on phonetic transcriptions of words transcribed in the Inter
 
 These tools can be used by linguists to:
 - Validate proposed sound changes on large sets of lexical data
+- Validate reconstructed or historical word forms
 - Trace the phonological history of individual word forms
-- Validate phylogenetic classifications
+- Validate phylogenetic groupings on the basis of shared sound changes
 - Automatically reconstruct intermediate (possibly unattested) historical varieties
 - Identify irregular or borrowed forms
 - Identify errors or inconsistencies in IPA transcriptions

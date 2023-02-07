@@ -175,7 +175,7 @@ def AccentualParadigm(form):
 
     # Unaccented: no pitch accent or glottalization
     if not re.search('[̀́̂̌ˀ]', form):
-        print(f"WARNING: /{form}/ has no pitch accent")
+        #print(f"WARNING: /{form}/ has no pitch accent")
         return 'UNACCENTED'
     
     # Circumflex: long falling pitch, or falling pitch on a yer
@@ -276,8 +276,16 @@ def EastSlavic(word):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲrʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
         description='Regressive palatalization assimilation'
+    )
+
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.add_illegal_sequence(
+        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])',
+        repl=r'\2\3ˈo\6',
+        immediate=False,
+        description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'
     )
 
     # Pleophony: (R = /r/ or /l/)
@@ -329,6 +337,13 @@ def Russian(word):
 
     # /ʧ/ becomes soft /ʨ/
     word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
+
+    # /ʃ, ʒ/ harden to /ʂ, ʐ/
+    word.multisub(
+        patterns=['ʃʲ?', 'ʒʲ?'],
+        repls=['ʂ', 'ʐ'],
+        description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
+    )
 
     # /i/ -> /ɨ/ after non-palatal consonants
     word.set_rule(

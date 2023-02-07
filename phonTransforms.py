@@ -257,8 +257,22 @@ def degeminate(word, phones):
         word = re.sub(f'{phone}ː', phone, word)
     return word
 
-def finalDevoicing(word, phones):
-    devoice_dict = {'b':'p', 'd':'t', 'ɟ':'c', 'ɡ':'k', 'ʣ':'ʦ', 'ʤ':'ʧ', 'ʥ':'ʨ', 'v':'f', 'ð':'θ', 'z':'s', 'ʒ':'ʃ', 'ɣ':'x'}
+devoice_dict = {
+    'b':'p', 
+    'd':'t', 
+    'ɟ':'c', 
+    'ɡ':'k', 
+    'ʣ':'ʦ', 
+    'ʤ':'ʧ', 
+    'ʥ':'ʨ', 
+    'v':'f', 
+    'ð':'θ', 
+    'z':'s', 
+    'ʒ':'ʃ', 
+    'ɣ':'x',
+    'ɦ':'h',
+    }
+def finalDevoicing(word, phones, devoice_dict=devoice_dict):
     for phone in phones:
         word = re.sub(f'{phone}$', devoice_dict[phone], word)
     return word

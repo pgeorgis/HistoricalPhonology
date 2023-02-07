@@ -21,6 +21,7 @@ class Word:
         self.transforms = {}
         self.illegal_sequences = {}
         self.rules = {}
+        self.rule_counter = 0
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
@@ -182,11 +183,11 @@ class Word:
         #     self.n_transforms -= 1
     
     def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, **kwargs):
-        n = len(self.rules)
+        self.rule_counter += 1
         if id is None:
-            id = n
+            id = self.rule_counter
         if description is None:
-            description = f'Rule {n+1}'
+            description = f'Rule {self.rule_counter}'
         if func:
             if immediate:
                 self.transform(func, description=description, **kwargs)

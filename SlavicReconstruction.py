@@ -896,16 +896,15 @@ def Slovak(word):
         word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
         #unless there is already a long vowel in following syllable, or unless the accented syllable is final
 
-    #/ɛː/ -> /ɪ̯ɛ/
-    word.sub_nsyl(r'(ˈ)?ɛ[̀́̂̌]?ː', r'ɪ̯\1ɛ', n_syl=1, op='>', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')
-    #/ɛː/ -> /ɪ̯ɛ/
-    #word.sub('ɛ[̀́̂̌]?ː', 'ɪ̯ɛ', description='/ɛː/ -> /ɪ̯ɛ/')
-    
     #Loss of pitch accent
     word.sub('[̂̌́]ː?', '', description='Other pitch accents are lost')
     #Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
+    #/ɛː/ -> /ɪ̯ɛ, ɛ/
+    word.sub_nsyl(r'ˈɛ[̀́̂̌]?ː?', r'ɪ̯ˈɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables')
+    word.sub_nsyl(r'ɛ[̀́̂̌]?ː?', r'ɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɛ/ in unstressed syllables')
+    
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
 

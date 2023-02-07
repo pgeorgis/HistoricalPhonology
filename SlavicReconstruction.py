@@ -143,6 +143,7 @@ def AccentualParadigm(form):
 
     # Unaccented: no pitch accent or glottalization
     if not re.search('[̀́̂̌ˀ]', form):
+        print(f"WARNING: /{form}/ has no pitch accent")
         return 'UNACCENTED'
     
     # Circumflex: long falling pitch, or falling pitch on a yer

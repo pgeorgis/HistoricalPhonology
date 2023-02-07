@@ -1,4 +1,4 @@
-SLOVAK: 48.4% [30/62] (average 7.2 changes)
+SLOVAK: 50.0% [31/62] (average 7.1 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːrɛ/ - /ʃtˈiri/ <štyri>
@@ -50,16 +50,6 @@ STAGE 4: SLOVAK
 ɟˈesʲæc > ɟˈesæc	Loss of palatalization elsewhere
 ɟˈesæc > ɟˈɛsæc	/e/ -> /ɛ/
 ɟˈɛsæc		Final form
-
-"TWO_1": /dŭ̏va/ <dъ̏va>
-	>SLOVAK: */d̏ʋˈa/ - /dʋˈa/ <dva>
-dŭ̏va		Etymon
-STAGE 1: WEST SLAVIC
-dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVAK
-d̏va > d̏vˈa	Stress fixed on first syllable
-d̏vˈa > d̏ʋˈa	/v/ -> /ʋ/
-d̏ʋˈa		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>SLOVAK: */jˈɛzɛrɔ/ - /jˈazɛrɔ/ <jazero>
@@ -523,6 +513,17 @@ dǒbriː > dobriː	Other pitch accents are lost
 dobriː > dˈobriː	Stress fixed on first syllable
 dˈobriː > dˈɔbriː	/o/ -> /ɔ/
 dˈɔbriː		Final form
+
+"TWO_1": /dŭ̂va/ <dъ̏va>
+	>SLOVAK: /dʋˈa/ <dva> (4 changes)
+dŭ̂va		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+d̂va > dva	Other pitch accents are lost
+dva > dvˈa	Stress fixed on first syllable
+dvˈa > dʋˈa	/v/ -> /ʋ/
+dʋˈa		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>SLOVAK: /ɦˈɔɟina/ <hodina> (5 changes)

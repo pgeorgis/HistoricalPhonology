@@ -1,4 +1,4 @@
-MACEDONIAN: 66.7% [38/57] (average 5.6 changes)
+MACEDONIAN: 68.4% [39/57] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -55,15 +55,6 @@ dr̂vo > dˈrvo	Pitch accent becomes stress accent
 STAGE 3: MACEDONIAN
 dˈrvo > drvˈo	Stress added to unaccented words
 drvˈo		Final form
-
-"TWO_1": /dŭ̏va/ <dъ̏va>
-	>MACEDONIAN: */d̏vˈa/ - /dvˈa/ <два>
-dŭ̏va		Etymon
-STAGE 1: SOUTH SLAVIC
-dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: MACEDONIAN
-d̏va > d̏vˈa	Stress added to unaccented words
-d̏vˈa		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>MACEDONIAN: */ˈezik/ - /jˈazik/ <јазик>
@@ -313,6 +304,17 @@ dˈobr > dˈobɤr	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 3: MACEDONIAN
 dˈobɤr > dˈobar	/ɤ/ merged with /a/
 dˈobar		Final form
+
+"TWO_1": /dŭ̂va/ <dъ̏va>
+	>MACEDONIAN: /dvˈa/ <два> (3 changes)
+dŭ̂va		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+d̂va > ˈdva	Pitch accent becomes stress accent
+STAGE 3: MACEDONIAN
+ˈdva > dvˈa	Stress added to unaccented words
+dvˈa		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>MACEDONIAN: /ˈezero/ <езеро> (5 changes)

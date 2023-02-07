@@ -1,4 +1,4 @@
-CZECH: 37.1% [23/62] (average 6.0 changes)
+CZECH: 38.7% [24/62] (average 5.9 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -71,15 +71,6 @@ STAGE 4: CZECH
 ɟˈevjæc > ɟˈevjæt	Depalatalization of word-final obstruents: /c/ -> /t/
 ɟˈevjæt > ɟˈɛvjɛt	/e, æ/ -> /ɛ/
 ɟˈɛvjɛt		Final form
-
-"TWO_1": /dŭ̏va/ <dъ̏va>
-	>CZECH: */d̏vˈa/ - /dvˈa/ <dva>
-dŭ̏va		Etymon
-STAGE 1: WEST SLAVIC
-dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-d̏va > d̏vˈa	Stress fixed on first syllable
-d̏vˈa		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>CZECH: */jˈɛzɪk/ - /jˈazɪk/ <jazyk>
@@ -611,6 +602,16 @@ STAGE 3: CZECH
 dǒbriː > dobriː	Loss of other pitch accents
 dobriː > dˈobriː	Stress fixed on first syllable
 dˈobriː		Final form
+
+"TWO_1": /dŭ̂va/ <dъ̏va>
+	>CZECH: /dvˈa/ <dva> (3 changes)
+dŭ̂va		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+d̂va > dva	Loss of other pitch accents
+dva > dvˈa	Stress fixed on first syllable
+dvˈa		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>CZECH: /jˈɛzɛro/ <jezero> (6 changes)

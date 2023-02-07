@@ -1,4 +1,4 @@
-BULGARIAN: 65.0% [39/60] (average 6.1 changes)
+BULGARIAN: 66.7% [40/60] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɛɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -73,24 +73,6 @@ dŭ̏va > d̏va	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: BULGARIAN
 d̏va > d̏vɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 d̏vɐ		Final form
-
-"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
-	>BULGARIAN: */jɛzˈik/ - /ɛzˈik/ <език>
-ẽzɨˀkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
-ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
-STAGE 2: SOUTH SLAVIC
-jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
-jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
-jẽzǐk > jẽzʲǐk	Palatalization before front vowels
-STAGE 3: SOUTHEAST SLAVIC
-jẽzʲǐk > jẽzʲˈik	Pitch accent becomes stress accent
-jẽzʲˈik > jezʲˈik	Vowel denasalization: /ẽ/ -> /e/
-STAGE 4: BULGARIAN
-jezʲˈik > jezˈik	Loss of palatalization except before stressed yat <ě>
-jezˈik > jɛzˈik	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-jɛzˈik		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>BULGARIAN: */ɡodinɐ/ - /ɡodˈinɐ/ <година>
@@ -335,6 +317,25 @@ STAGE 3: BULGARIAN
 ˈezʲero > ˈezero	Loss of palatalization except before stressed yat <ě>
 ˈezero > ˈɛzɛro	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 ˈɛzɛro		Final form
+
+"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
+	>BULGARIAN: /ɛzˈik/ <език> (10 changes)
+ẽzɨˀkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
+ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTH SLAVIC
+jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
+jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
+jẽzǐk > jẽzʲǐk	Palatalization before front vowels
+STAGE 3: SOUTHEAST SLAVIC
+jẽzʲǐk > jẽzʲˈik	Pitch accent becomes stress accent
+jẽzʲˈik > jezʲˈik	Vowel denasalization: /ẽ/ -> /e/
+jezʲˈik > ezʲˈik	Initial /je/ -> /e/
+STAGE 4: BULGARIAN
+ezʲˈik > ezˈik	Loss of palatalization except before stressed yat <ě>
+ezˈik > ɛzˈik	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+ɛzˈik		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>BULGARIAN: /ɡɫɐvˈa/ <глава> (6 changes)

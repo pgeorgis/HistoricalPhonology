@@ -535,9 +535,9 @@ def Macedonian(word):
     # Loss of palatalization
     word.end_rule('palatalization')
     word.multisub(
-        patterns=['ʲ(?!ˈɛ)'],
+        patterns=['ʲ'],
         repls=[''],
-        description='Loss of palatalization except before stressed yat <ě>' # except before /ɛ/ (<ě>)
+        description='Loss of palatalization'
     )
 
     # Stress becomes fixed on penultimate syllable in 2-syllabic words, antepenultimate in 3-syllabic words
@@ -553,6 +553,13 @@ def Macedonian(word):
         ):
         if word.n_syl == n_syl:
             word.transform(shiftStress, n_syl=target_syl, description=descr)
+
+    # Mid vowels vowels -> closed
+    word.multisub(
+        patterns=['ɛ', 'ɔ'],
+        repls=['e', 'ˈo'],
+        description='Mid vowels close: /ɛ, ɔ/ -> /e, o/'
+    )
 
     return word
 

@@ -391,6 +391,10 @@ def Belarusian(word):
 
 def Ukrainian(word):
     word.set_stage('Ukrainian')
+    
+    # End of automatic palatalization before front vowels except /i/
+    word.end_rule('palatalization')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
 
     # /ɛ/ (reflex of CS <ě>) -> /i/
     # -> /ji/ word initially

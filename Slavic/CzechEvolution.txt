@@ -1,19 +1,4 @@
-CZECH: 35.5% [22/62] (average 5.9 changes)
-
-"PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>CZECH: */ʧlˈoviːk/ - /ʧlˈovjɛk/ <člověk>
-ʧelovɛːkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲelovʲɛːkŭ > ʧʲlovʲɛːkŭ	Pretonic /e/ is deleted after palatal consonants
-ʧʲlovʲɛːkŭ > ʧlovʲɛːkŭ	Regressive palatalization assimilation
-ʧlovʲɛːkŭ > ʧlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH
-ʧlovʲɛːk > ʧlˈovʲɛːk	Stress fixed on first syllable
-ʧlˈovʲɛːk > ʧlˈovjɛːk	Labial Cʲ -> Cj
-ʧlˈovjɛːk > ʧlˈoviːk	Reflex of yat /jɛː/ -> /iː/
-ʧlˈoviːk		Final form
+CZECH: 37.1% [23/62] (average 6.0 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -139,7 +124,7 @@ STAGE 3: CZECH
 ɦvʲɛːzdǎ > ɦvʲɛːzda	Loss of other pitch accents
 ɦvʲɛːzda > ɦvʲˈɛːzda	Stress fixed on first syllable
 ɦvʲˈɛːzda > ɦvjˈɛːzda	Labial Cʲ -> Cj
-ɦvjˈɛːzda > ɦvˈiːzda	Reflex of yat /jɛː/ -> /iː/
+ɦvjˈɛːzda > ɦvˈiːzda	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 ɦvˈiːzda		Final form
 
 "HORSE": /kǒɲĭ/ <kòňь>
@@ -197,7 +182,7 @@ STAGE 3: CZECH
 kvʲɛ̂ːt > kvʲɛːt	Loss of other pitch accents
 kvʲɛːt > kvʲˈɛːt	Stress fixed on first syllable
 kvʲˈɛːt > kvjˈɛːt	Labial Cʲ -> Cj
-kvjˈɛːt > kvˈiːt	Reflex of yat /jɛː/ -> /iː/
+kvjˈɛːt > kvˈiːt	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 kvˈiːt		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
@@ -596,8 +581,23 @@ STAGE 4: CZECH
 bʲɛ̌ːliː > bʲɛːliː	Loss of other pitch accents
 bʲɛːliː > bʲˈɛːliː	Stress fixed on first syllable
 bʲˈɛːliː > bjˈɛːliː	Labial Cʲ -> Cj
-bjˈɛːliː > bˈiːliː	Reflex of yat /jɛː/ -> /iː/
+bjˈɛːliː > bˈiːliː	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 bˈiːliː		Final form
+
+"PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
+	>CZECH: /ʧlˈovjɛk/ <člověk> (7 changes)
+ʧelovɛːkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲelovʲɛːkŭ > ʧʲlovʲɛːkŭ	Pretonic /e/ is deleted after palatal consonants
+ʧʲlovʲɛːkŭ > ʧlovʲɛːkŭ	Regressive palatalization assimilation
+ʧlovʲɛːkŭ > ʧlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+ʧlovʲɛːk > ʧlˈovʲɛːk	Stress fixed on first syllable
+ʧlˈovʲɛːk > ʧlˈovjɛːk	Labial Cʲ -> Cj
+ʧlˈovjɛːk > ʧlˈovjɛk	Reflex of yat /(j)ɛː/ -> /ɛ/ in unstressed syllables
+ʧlˈovjɛk		Final form
 
 "GOOD_1": /dǒbrŭjĭ/ <dòbrъjь>
 	>CZECH: /dˈobriː/ <dobrý> (5 changes)

@@ -867,7 +867,8 @@ def Czech(word):
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     #/ɛː/ -> /iː, ɛ/
-    word.sub(r'j(ˈ?)ɛː', r'\1iː', description='Reflex of yat /jɛː/ -> /iː/')
+    word.sub(r'jˈɛː', r'ˈiː', description='Reflex of yat /jɛː/ -> /iː/ in stressed syllables')
+    word.sub(r'jɛː', r'jɛ', description='Reflex of yat /(j)ɛː/ -> /ɛ/ in unstressed syllables')
     word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ -> /ɛ/')
     #/ʊ̯o/ -> /uː/
     word.sub('ʊ̯o', 'uː', description='Monophthongization: /ʊ̯o/ -> /uː/')

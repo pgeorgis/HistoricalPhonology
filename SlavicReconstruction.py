@@ -883,8 +883,8 @@ def Slovak(word):
 
     #Pitch accent turns into vowel length contrast
     if word.accent == 'NEOACUTE':
-        word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])|$))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
-        #unless there is already a long vowel in following syllable
+        word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
+        #unless there is already a long vowel in following syllable, or unless the accented syllable is final
 
     #/ɛː/ -> /ɪ̯ɛ/
     word.sub_nsyl(r'(ˈ)?ɛ[̀́̂̌]?ː', r'ɪ̯\1ɛ', n_syl=1, op='>', description='Reflex of yat /jɛː/ -> /ɪ̯ɛ/')

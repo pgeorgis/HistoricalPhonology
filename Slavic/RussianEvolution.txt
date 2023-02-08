@@ -1,4 +1,4 @@
-RUSSIAN: 62.3% [38/61] (average 5.9 changes)
+RUSSIAN: 63.9% [39/61] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -88,17 +88,6 @@ kˈorva > kˈorova	Pleophony: CorC -> CoroC
 STAGE 3: RUSSIAN
 kˈorova > kˈorəvə	Unstressed vowel reduction
 kˈorəvə		Final form
-
-"BONE_1": /kôstĭ/ <kȍstь>
-	>RUSSIAN: */kˈosʲtʲ/ - /kosʲtʲ/ <kosʲtʲ>
-kôstĭ		Etymon
-STAGE 1: COMMON SLAVIC
-kôstĭ > kôstʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-kôstʲĭ > kˈostʲĭ	Pitch accent becomes stress accent
-kˈostʲĭ > kˈosʲtʲĭ	Regressive palatalization assimilation
-kˈosʲtʲĭ > kˈosʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-kˈosʲtʲ		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
@@ -427,6 +416,17 @@ STAGE 3: RUSSIAN
 kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
 kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
 kˈorʲɪnʲ		Final form
+
+"BONE_1": /kôstĭ/ <kȍstь>
+	>RUSSIAN: /kˈosʲtʲ/ <кость> (4 changes)
+kôstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kôstĭ > kôstʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kôstʲĭ > kˈostʲĭ	Pitch accent becomes stress accent
+kˈostʲĭ > kˈosʲtʲĭ	Regressive palatalization assimilation
+kˈosʲtʲĭ > kˈosʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kˈosʲtʲ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>RUSSIAN: /ʦvʲˈet/ <цвет> (7 changes)

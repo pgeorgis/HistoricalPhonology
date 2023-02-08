@@ -1,4 +1,4 @@
-RUSSIAN: 68.9% [42/61] (average 6.0 changes)
+RUSSIAN: 70.5% [43/61] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -14,22 +14,6 @@ STAGE 3: RUSSIAN
 ʧʲeɫovʲek > ʨeɫovʲek	/ʧ/ becomes soft /ʨ/
 ʨeɫovʲek > ʨɪɫəvʲɪk	Unstressed vowel reduction
 ʨɪɫəvʲɪk		Final form
-
-"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>RUSSIAN: */ʨˈɵˈornɨj/ - /ʨˈɵrnɨj/ <чёрный>
-ʧĭ̌rnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ʧʲĭ̌rnŭjĭ > ʧʲˈĭrnŭjĭ	Pitch accent becomes stress accent
-ʧʲˈĭrnŭjĭ > ʧʲˈrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲˈrnŭj > ʧˈornŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
-ʧˈornŭj > ʧˈornɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 3: RUSSIAN
-ʧˈornɨj > ʨˈornɨj	/ʧ/ becomes soft /ʨ/
-ʨˈornɨj > ʨˈɵrnɨj	/o/ -> /ɵ/ after palatal consonants
-ʨˈɵrnɨj > ʨˈɵˈornɨj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
-ʨˈɵˈornɨj		Final form
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -203,7 +187,7 @@ sˈoɫnʦe > sˈoɫnʦə	Unstressed vowel reduction
 sˈoɫnʦə		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>RUSSIAN: */sʲˈɵˈorʦə/ - /sʲˈerʦə/ <сердце>
+	>RUSSIAN: */sʲˈɵrʦə/ - /sʲˈerʦə/ <сердце>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
@@ -217,9 +201,8 @@ sʲˈĭrʦe > sʲˈerʦe	Strong yers /ĭ, ŭ/ -> /e, o/
 STAGE 3: RUSSIAN
 sʲˈerʦe > sʲˈorʦe	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
 sʲˈorʦe > sʲˈɵrʦe	/o/ -> /ɵ/ after palatal consonants
-sʲˈɵrʦe > sʲˈɵˈorʦe	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
-sʲˈɵˈorʦe > sʲˈɵˈorʦə	Unstressed vowel reduction
-sʲˈɵˈorʦə		Final form
+sʲˈɵrʦe > sʲˈɵrʦə	Unstressed vowel reduction
+sʲˈɵrʦə		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>RUSSIAN: */tʲɪʂkɨj/ - /tʲˈaʂkʲɪj/ <тяжкий>
@@ -280,6 +263,21 @@ STAGE 3: RUSSIAN
 ʧʲetˈɨrʲe > ʨetˈɨrʲe	/ʧ/ becomes soft /ʨ/
 ʨetˈɨrʲe > ʨɪtˈɨrʲɪ	Unstressed vowel reduction
 ʨɪtˈɨrʲɪ		Final form
+
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>RUSSIAN: /ʨˈɵrnɨj/ <чёрный> (7 changes)
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲĭ̌rnŭjĭ > ʧʲˈĭrnŭjĭ	Pitch accent becomes stress accent
+ʧʲˈĭrnŭjĭ > ʧʲˈrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲˈrnŭj > ʧˈornŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+ʧˈornŭj > ʧˈornɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: RUSSIAN
+ʧˈornɨj > ʨˈornɨj	/ʧ/ becomes soft /ʨ/
+ʨˈornɨj > ʨˈɵrnɨj	/o/ -> /ɵ/ after palatal consonants
+ʨˈɵrnɨj		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>RUSSIAN: /dʲˈerʲɪvə/ <дерево> (6 changes)

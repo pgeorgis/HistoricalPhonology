@@ -276,13 +276,13 @@ def EastSlavic(word):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
         description='Regressive palatalization assimilation'
     )
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(
-        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔuʊʉsʲ̆ː̀́̂̌])',
+        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])',
         repl=r'\2\3ˈo\6',
         immediate=False,
         description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'

@@ -9,6 +9,56 @@ def strip_ch(string, to_remove):
         string = re.sub(del_ch, '', string)
     return string
 
+class Lect:
+    def __init__(
+        self,
+        name=None,
+        recipe=None,
+        transforms=None,
+        ancestor=None,
+        regions=None,
+        ):
+        self.name = name
+
+        # Specify another lect as an ancestor and it will inherit all sound changes 
+        # that occurred until and inclusive of that ancestor
+        self.ancestor = ancestor
+        if self.ancestor:
+            self.get_ancestors()
+
+        # Recipe: list of additional sound change transformations to apply, 
+        # specific to this lect, after inheriting ancestors' sound changes
+        self.recipe = recipe
+
+        # Regions: list of regional sound changes to be applied at this stage
+        # or keyword arguments to functions in recipe, in order to generate regional variations,
+        # e.g. Northern East Slavic (RU + BE) although genetically BE is more closely related to UK (both ancestors of Ruthenian, Russian is not)
+        # some sound changes needed to have occurred during common East Slavic stage, but then another occurs only in BE and RU but not UK
+        # could possibly set regional functions to take a "stage" argument and apply sound changes that are shared regionally, but possibly restrict to a certain stage 
+        # TODO determine how this will work
+        self.regions = regions
+
+        self.transforms = []
+    
+    def get_ancestors(self):
+        self.transforms.extend(
+            self.ancestor.transforms
+            )
+    
+    def compile_recipe(self):
+        #self.transforms.extend(transforms)
+        def recipe(form):
+            for trans
+        return recipe
+
+    def add_regional_flavor():
+        pass
+    
+    def transform(self, form):
+        for transform, kwargs in self.transforms:
+            form = transform(form, **kwargs)
+
+
 class Word:
     def __init__(self, form, pos=''):
         self.form = form

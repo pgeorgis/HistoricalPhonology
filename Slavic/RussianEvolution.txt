@@ -1,4 +1,4 @@
-RUSSIAN: 63.9% [39/61] (average 5.9 changes)
+RUSSIAN: 68.9% [42/61] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -16,7 +16,7 @@ STAGE 3: RUSSIAN
 ʨɪɫəvʲɪk		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>RUSSIAN: */ʨˈornɨj/ - /ʨˈɵrnɨj/ <чёрный>
+	>RUSSIAN: */ʨˈɵˈornɨj/ - /ʨˈɵrnɨj/ <чёрный>
 ʧĭ̌rnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
@@ -27,7 +27,9 @@ STAGE 2: EAST SLAVIC
 ʧˈornŭj > ʧˈornɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 STAGE 3: RUSSIAN
 ʧˈornɨj > ʨˈornɨj	/ʧ/ becomes soft /ʨ/
-ʨˈornɨj		Final form
+ʨˈornɨj > ʨˈɵrnɨj	/o/ -> /ɵ/ after palatal consonants
+ʨˈɵrnɨj > ʨˈɵˈornɨj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+ʨˈɵˈornɨj		Final form
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -111,18 +113,6 @@ krɨ̂ː > krˈɨː	Pitch accent becomes stress accent
 krˈɨː > krˈɨ	Loss of vowel length
 krˈɨ		Final form
 
-"ICE_1": /lêdŭ/ <lȅdъ>
-	>RUSSIAN: */lʲˈet/ - /lʲˈɵt/ <лёд>
-lêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lêdŭ > lʲêdŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-lʲêdŭ > lʲˈedŭ	Pitch accent becomes stress accent
-lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: RUSSIAN
-lʲˈed > lʲˈet	Final obstruent devoicing
-lʲˈet		Final form
-
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>RUSSIAN: */mʲˈæsə/ - /mʲˈasə/ <мясо>
 mẽ̂ːso		Etymon
@@ -158,17 +148,6 @@ ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 ˈosʲmʲ		Final form
-
-"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
-	>RUSSIAN: */pʲˈes/ - /pʲˈɵs/ <пёс>
-pĭ̌sŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-pʲĭ̌sŭ > pʲˈĭsŭ	Pitch accent becomes stress accent
-pʲˈĭsŭ > pʲˈĭs	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
-pʲˈes		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>
 	>RUSSIAN: */rˈok/ - /rok/ <рог>
@@ -223,17 +202,24 @@ STAGE 3: RUSSIAN
 sˈoɫnʦe > sˈoɫnʦə	Unstressed vowel reduction
 sˈoɫnʦə		Final form
 
-"WARM_2": /těplŭjĭ/ <tèplъjь>
-	>RUSSIAN: */tʲˈepɫɨj/ - /tʲˈɵpɫɨj/ <тёплый>
-těplŭjĭ		Etymon
+"HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
+	>RUSSIAN: */sʲˈɵˈorʦə/ - /sʲˈerʦə/ <сердце>
+sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
-těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
+sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-tʲěplŭjĭ > tʲˈeplŭjĭ	Pitch accent becomes stress accent
-tʲˈeplŭjĭ > tʲˈeplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-tʲˈeplŭj > tʲˈeplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-tʲˈeplɨj > tʲˈepɫɨj	Non-palatalized /l/ -> /ɫ/
-tʲˈepɫɨj		Final form
+sʲĭ̂rdʲĭʦe > sʲˈĭrdʲĭʦe	Pitch accent becomes stress accent
+sʲˈĭrdʲĭʦe > sʲˈĭrʲdʲĭʦe	Regressive palatalization assimilation
+sʲˈĭrʲdʲĭʦe > sʲˈĭrʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲˈĭrʲdʲʦe > sʲˈĭrʲʦe	/tʦ, dʦ/ -> /ʦ/
+sʲˈĭrʲʦe > sʲˈĭrʦe	Regressive palatalization assimilation
+sʲˈĭrʦe > sʲˈerʦe	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUSSIAN
+sʲˈerʦe > sʲˈorʦe	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+sʲˈorʦe > sʲˈɵrʦe	/o/ -> /ɵ/ after palatal consonants
+sʲˈɵrʦe > sʲˈɵˈorʦe	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+sʲˈɵˈorʦe > sʲˈɵˈorʦə	Unstressed vowel reduction
+sʲˈɵˈorʦə		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>RUSSIAN: */tʲɪʂkɨj/ - /tʲˈaʂkʲɪj/ <тяжкий>
@@ -267,19 +253,6 @@ xˈolodnɨj > xˈoɫodnɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: RUSSIAN
 xˈoɫodnɨj > xˈoɫədnɨj	Unstressed vowel reduction
 xˈoɫədnɨj		Final form
-
-"GREEN_1": /zelěnŭjĭ/ <zelènъjь>
-	>RUSSIAN: */zʲɪlʲˈenɨj/ - /zʲɪlʲˈɵnɨj/ <зелёный>
-zelěnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-zelěnŭjĭ > zʲelʲěnŭjĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-zʲelʲěnŭjĭ > zʲelʲˈenŭjĭ	Pitch accent becomes stress accent
-zʲelʲˈenŭjĭ > zʲelʲˈenŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-zʲelʲˈenŭj > zʲelʲˈenɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-STAGE 3: RUSSIAN
-zʲelʲˈenɨj > zʲɪlʲˈenɨj	Unstressed vowel reduction
-zʲɪlʲˈenɨj		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>RUSSIAN: /bʲˈeɫɨj/ <белый> (7 changes)
@@ -461,6 +434,20 @@ kʲvʲɛtˈok > ʦvʲɛtˈok	/kʲ/ -> /ʦ/
 ʦvʲetˈok > ʦvʲɪtˈok	Unstressed vowel reduction
 ʦvʲɪtˈok		Final form
 
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>RUSSIAN: /lʲˈɵt/ <лёд> (6 changes)
+lêdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲêdŭ > lʲˈedŭ	Pitch accent becomes stress accent
+lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: RUSSIAN
+lʲˈed > lʲˈod	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+lʲˈod > lʲˈot	Final obstruent devoicing
+lʲˈot > lʲˈɵt	/o/ -> /ɵ/ after palatal consonants
+lʲˈɵt		Final form
+
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>RUSSIAN: /lʲˈetə/ <лето> (4 changes)
 lɛ̌to		Etymon
@@ -629,6 +616,20 @@ pˈolnŭj > pˈolnɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -
 pˈolnɨj > pˈoɫnɨj	Non-palatalized /l/ -> /ɫ/
 pˈoɫnɨj		Final form
 
+"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
+	>RUSSIAN: /pʲˈɵs/ <пёс> (6 changes)
+pĭ̌sŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲĭ̌sŭ > pʲˈĭsŭ	Pitch accent becomes stress accent
+pʲˈĭsŭ > pʲˈĭs	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUSSIAN
+pʲˈes > pʲˈos	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+pʲˈos > pʲˈɵs	/o/ -> /ɵ/ after palatal consonants
+pʲˈɵs		Final form
+
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>RUSSIAN: /rʲɪkˈa/ <река> (5 changes)
 rɛːkǎ		Etymon
@@ -683,21 +684,20 @@ stˈarŭjĭ > stˈarŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 stˈarŭj > stˈarɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 stˈarɨj		Final form
 
-"HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>RUSSIAN: /sʲˈerʦə/ <сердце> (8 changes)
-sĭ̂rdĭʦe		Etymon
+"WARM_2": /těplŭjĭ/ <tèplъjь>
+	>RUSSIAN: /tʲˈɵpɫɨj/ <тёплый> (7 changes)
+těplŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
-sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
+těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-sʲĭ̂rdʲĭʦe > sʲˈĭrdʲĭʦe	Pitch accent becomes stress accent
-sʲˈĭrdʲĭʦe > sʲˈĭrʲdʲĭʦe	Regressive palatalization assimilation
-sʲˈĭrʲdʲĭʦe > sʲˈĭrʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲˈĭrʲdʲʦe > sʲˈĭrʲʦe	/tʦ, dʦ/ -> /ʦ/
-sʲˈĭrʲʦe > sʲˈĭrʦe	Regressive palatalization assimilation
-sʲˈĭrʦe > sʲˈerʦe	Strong yers /ĭ, ŭ/ -> /e, o/
+tʲěplŭjĭ > tʲˈeplŭjĭ	Pitch accent becomes stress accent
+tʲˈeplŭjĭ > tʲˈeplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲˈeplŭj > tʲˈeplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+tʲˈeplɨj > tʲˈepɫɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: RUSSIAN
-sʲˈerʦe > sʲˈerʦə	Unstressed vowel reduction
-sʲˈerʦə		Final form
+tʲˈepɫɨj > tʲˈopɫɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+tʲˈopɫɨj > tʲˈɵpɫɨj	/o/ -> /ɵ/ after palatal consonants
+tʲˈɵpɫɨj		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>RUSSIAN: /trɐvˈa/ <трава> (4 changes)
@@ -718,6 +718,21 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 ˈuxo > ˈuxə	Unstressed vowel reduction
 ˈuxə		Final form
+
+"GREEN_1": /zelěnŭjĭ/ <zelènъjь>
+	>RUSSIAN: /zʲɪlʲˈɵnɨj/ <зелёный> (7 changes)
+zelěnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zelěnŭjĭ > zʲelʲěnŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zʲelʲěnŭjĭ > zʲelʲˈenŭjĭ	Pitch accent becomes stress accent
+zʲelʲˈenŭjĭ > zʲelʲˈenŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+zʲelʲˈenŭj > zʲelʲˈenɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: RUSSIAN
+zʲelʲˈenɨj > zʲelʲˈonɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+zʲelʲˈonɨj > zʲelʲˈɵnɨj	/o/ -> /ɵ/ after palatal consonants
+zʲelʲˈɵnɨj > zʲɪlʲˈɵnɨj	Unstressed vowel reduction
+zʲɪlʲˈɵnɨj		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>RUSSIAN: /zʲɪmlʲˈa/ <земля> (3 changes)

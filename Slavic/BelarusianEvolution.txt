@@ -1,4 +1,4 @@
-BELARUSIAN: 35.5% [22/62] (average 5.3 changes)
+BELARUSIAN: 38.7% [24/62] (average 5.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavak/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -163,18 +163,6 @@ STAGE 3: BELARUSIAN
 kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 kʲvʲˈet		Final form
 
-"ICE_1": /lêdŭ/ <lȅdъ>
-	>BELARUSIAN: */lʲˈet/ - /lʲˈɵt/ <лёд>
-lêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lêdŭ > lʲêdŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-lʲêdŭ > lʲˈedŭ	Pitch accent becomes stress accent
-lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: BELARUSIAN
-lʲˈed > lʲˈet	Final obstruent devoicing
-lʲˈet		Final form
-
 "MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
 	>BELARUSIAN: */mʲˈesʲæʧ/ - /mʲˈesʲæʦ/ <mʲˈesʲæʦ>
 mɛ̌sẽːcĭ		Etymon
@@ -305,17 +293,6 @@ STAGE 3: BELARUSIAN
 pˈoɫnɨj > pˈoɫnɨ	Loss of /j/ word-finally
 pˈoɫnɨ		Final form
 
-"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
-	>BELARUSIAN: */pʲˈes/ - /pʲˈɵs/ <пёс>
-pĭ̌sŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-pʲĭ̌sŭ > pʲˈĭsŭ	Pitch accent becomes stress accent
-pʲˈĭsŭ > pʲˈĭs	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
-pʲˈes		Final form
-
 "HORN_1": /rôɡŭ/ <rȍgъ>
 	>BELARUSIAN: */rˈoʁ/ - /roʁ̥/ <рог>
 rôɡŭ		Etymon
@@ -382,7 +359,7 @@ sˈolnʦe > sˈoɫnʦe	Non-palatalized /l/ -> /ɫ/
 sˈoɫnʦe		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>BELARUSIAN: */sʲˈerʦe/ - /sˈɛrʦa/ <сэрца>
+	>BELARUSIAN: */sʲˈɵˈorʦe/ - /sˈɛrʦa/ <сэрца>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
@@ -393,10 +370,14 @@ sʲˈĭrʲdʲĭʦe > sʲˈĭrʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 sʲˈĭrʲdʲʦe > sʲˈĭrʲʦe	/tʦ, dʦ/ -> /ʦ/
 sʲˈĭrʲʦe > sʲˈĭrʦe	Regressive palatalization assimilation
 sʲˈĭrʦe > sʲˈerʦe	Strong yers /ĭ, ŭ/ -> /e, o/
-sʲˈerʦe		Final form
+STAGE 3: BELARUSIAN
+sʲˈerʦe > sʲˈorʦe	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+sʲˈorʦe > sʲˈɵrʦe	/o/ -> /ɵ/ after palatal consonants
+sʲˈɵrʦe > sʲˈɵˈorʦe	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+sʲˈɵˈorʦe		Final form
 
 "WARM_2": /těplŭjĭ/ <tèplъjь>
-	>BELARUSIAN: */tʲˈepɫɨ/ - /ʦʲˈɵpɫɨ/ <цёплы>
+	>BELARUSIAN: */tʲˈɵpɫɨ/ - /ʦʲˈɵpɫɨ/ <цёплы>
 těplŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
@@ -406,8 +387,10 @@ tʲˈeplŭjĭ > tʲˈeplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 tʲˈeplŭj > tʲˈeplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 tʲˈeplɨj > tʲˈepɫɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: BELARUSIAN
-tʲˈepɫɨj > tʲˈepɫɨ	Loss of /j/ word-finally
-tʲˈepɫɨ		Final form
+tʲˈepɫɨj > tʲˈopɫɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+tʲˈopɫɨj > tʲˈɵpɫɨj	/o/ -> /ɵ/ after palatal consonants
+tʲˈɵpɫɨj > tʲˈɵpɫɨ	Loss of /j/ word-finally
+tʲˈɵpɫɨ		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>BELARUSIAN: */tʲæʃkɨ/ - /ʦʲˈæʂkʲi/ <цяжкі>
@@ -453,7 +436,7 @@ xˈoɫodnɨ > xˈoɫadnɨ	Akanye: unstressed /o, ɔ/ merged with /a/
 xˈoɫadnɨ		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
-	>BELARUSIAN: */zʲelʲˈenɨ/ - /zʲælʲˈɵnɨ/ <зялёны>
+	>BELARUSIAN: */zʲelʲˈɵnɨ/ - /zʲælʲˈɵnɨ/ <зялёны>
 zelěnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 zelěnŭjĭ > zʲelʲěnŭjĭ	Palatalization before front vowels
@@ -462,8 +445,10 @@ zʲelʲěnŭjĭ > zʲelʲˈenŭjĭ	Pitch accent becomes stress accent
 zʲelʲˈenŭjĭ > zʲelʲˈenŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 zʲelʲˈenŭj > zʲelʲˈenɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
 STAGE 3: BELARUSIAN
-zʲelʲˈenɨj > zʲelʲˈenɨ	Loss of /j/ word-finally
-zʲelʲˈenɨ		Final form
+zʲelʲˈenɨj > zʲelʲˈonɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+zʲelʲˈonɨj > zʲelʲˈɵnɨj	/o/ -> /ɵ/ after palatal consonants
+zʲelʲˈɵnɨj > zʲelʲˈɵnɨ	Loss of /j/ word-finally
+zʲelʲˈɵnɨ		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>BELARUSIAN: */zʲemlʲˈa/ - /zʲæmlʲˈæ/ <зямля>
@@ -591,6 +576,20 @@ STAGE 3: BELARUSIAN
 kˈorʲɛnʲ > kˈoranʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 kˈoranʲ		Final form
 
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>BELARUSIAN: /lʲˈɵt/ <лёд> (6 changes)
+lêdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲêdŭ > lʲˈedŭ	Pitch accent becomes stress accent
+lʲˈedŭ > lʲˈed	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: BELARUSIAN
+lʲˈed > lʲˈod	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+lʲˈod > lʲˈɵd	/o/ -> /ɵ/ after palatal consonants
+lʲˈɵd > lʲˈɵt	Final obstruent devoicing
+lʲˈɵt		Final form
+
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>BELARUSIAN: /lʲˈeta/ <лета> (4 changes)
 lɛ̌to		Etymon
@@ -694,6 +693,20 @@ rôːstŭ > rˈoːstŭ	Pitch accent becomes stress accent
 rˈoːstŭ > rˈostŭ	Loss of vowel length
 rˈostŭ > rˈost	Loss of weak yers /ĭ, ŭ/ -> ∅
 rˈost		Final form
+
+"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
+	>BELARUSIAN: /pʲˈɵs/ <пёс> (6 changes)
+pĭ̌sŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲĭ̌sŭ > pʲˈĭsŭ	Pitch accent becomes stress accent
+pʲˈĭsŭ > pʲˈĭs	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: BELARUSIAN
+pʲˈes > pʲˈos	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+pʲˈos > pʲˈɵs	/o/ -> /ɵ/ after palatal consonants
+pʲˈɵs		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>BELARUSIAN: /rakˈa/ <рака> (4 changes)

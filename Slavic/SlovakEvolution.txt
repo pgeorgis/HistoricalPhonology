@@ -1,4 +1,4 @@
-SLOVAK: 49.2% [31/63] (average 7.1 changes)
+SLOVAK: 50.8% [32/63] (average 7.2 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːrɛ/ - /ʃtˈiri/ <štyri>
@@ -395,20 +395,6 @@ cẽʃkiː > cæʃkiː	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 4: SLOVAK
 cæʃkiː > cˈæʃkiː	Stress fixed on first syllable
 cˈæʃkiː		Final form
-
-"WARM_2": /tǒplŭjĭ/ <tòplъjь>
-	>SLOVAK: */tˈɔpliː/ - /cˈɛpliː/ <teplý>
-tǒplŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-tǒplŭjĭ > tǒplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-tǒplŭj > tǒplɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-tǒplɨː > tǒpliː	/ɨ/ -> /i/
-STAGE 3: SLOVAK
-tǒpliː > topliː	Other pitch accents are lost
-topliː > tˈopliː	Stress fixed on first syllable
-tˈopliː > tˈɔpliː	/o/ -> /ɔ/
-tˈɔpliː		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>SLOVAK: */trˈaːʋa/ - /trˈaːva/ <tráva>
@@ -846,6 +832,23 @@ STAGE 3: SLOVAK
 sûːxiː > suxiː	Other pitch accents are lost
 suxiː > sˈuxiː	Stress fixed on first syllable
 sˈuxiː		Final form
+
+"WARM_2": /těplŭjĭ/ <tèplъjь>
+	>SLOVAK: /cˈɛpliː/ <teplý> (8 changes)
+těplŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tʲěplŭjĭ > tʲěplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲěplŭj > tʲěplɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+tʲěplɨː > cěplɨː	Palatalization strengthening: /tʲ/ -> /c/
+cěplɨː > cěpliː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+cěpliː > cepliː	Other pitch accents are lost
+cepliː > cˈepliː	Stress fixed on first syllable
+cˈepliː > cˈɛpliː	/e/ -> /ɛ/
+cˈɛpliː		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>SLOVAK: /ˈuːsta/ <ústa> (2 changes)

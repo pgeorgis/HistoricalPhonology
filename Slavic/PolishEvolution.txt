@@ -1,4 +1,4 @@
-POLISH: 64.4% [38/59] (average 7.5 changes)
+POLISH: 66.1% [39/59] (average 7.6 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -12,7 +12,7 @@ STAGE 3: POLISH
 ʧtɨ̌rʲe > ʧtɨrʲe	Loss of pitch accent
 ʧtɨrʲe > ʧtˈɨrʲe	Stress fixed on penultimate syllable
 ʧtˈɨrʲe > ʧtˈɨʐe	Palatalization strengthening: /rʲ/ -> /ʐ/
-ʧtˈɨʐe > ʈ͡ʂtˈɨʐe	/ʧ/ -> /ʈ͡ʂ/
+ʧtˈɨʐe > ʈ͡ʂtˈɨʐe	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂtˈɨʐe > ʈ͡ʂtˈɨʐɛ	/e/ -> /ɛ/
 ʈ͡ʂtˈɨʐɛ		Final form
 
@@ -29,7 +29,7 @@ STAGE 3: POLISH
 ʧʲrnɨː > ʧrnɨː	Regressive palatalization assimilation
 ʧrnɨː > ʧrnˈɨː	Stress fixed on penultimate syllable
 ʧrnˈɨː > ʧrnˈɨ	Loss of vowel length
-ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ/ -> /ʈ͡ʂ/
+ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂrnˈɨ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
@@ -222,28 +222,6 @@ sˈolʲ > sˈol	/lʲ/ -> /l/
 sˈol > sˈɔl	/o/ -> /ɔ/
 sˈɔl		Final form
 
-"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
-	>POLISH: */ɕʈ͡ʂˈɛw̃ɕʨjɛ/ - /ʂt͡ʂˈɛɲɕʨɛ/ <szczęście>
-sŭʧẽ̂ːstĭje		Etymon
-STAGE 1: COMMON SLAVIC
-sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-sŭʧʲẽ̂ːstʲĭje > sŭʧʲẽ̂ːsʲtʲĭje	Regressive palatalization assimilation
-sŭʧʲẽ̂ːsʲtʲĭje > sʧʲẽ̂ːsʲtʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʧʲẽ̂ːsʲtʲje > sʲʧʲẽ̂ːsʲtʲje	Regressive palatalization assimilation
-STAGE 3: POLISH
-sʲʧʲẽ̂ːsʲtʲje > sʲʧʲẽːsʲtʲje	Loss of pitch accent
-sʲʧʲẽːsʲtʲje > sʲʧʲˈẽːsʲtʲje	Stress fixed on penultimate syllable
-sʲʧʲˈẽːsʲtʲje > sʲʧʲˈẽsʲtʲje	Loss of vowel length
-sʲʧʲˈẽsʲtʲje > sʲʧʲˈẽsʲʨje	Palatalization strengthening: /tʲ/ -> /ʨ/
-sʲʧʲˈẽsʲʨje > ɕʧʲˈẽɕʨje	Palatalization strengthening: /sʲ/ -> /ɕ/
-ɕʧʲˈẽɕʨje > ɕʈ͡ʂʲˈẽɕʨje	/ʧ/ -> /ʈ͡ʂ/
-ɕʈ͡ʂʲˈẽɕʨje > ɕʈ͡ʲʂʲˈẽɕʨje	Regressive palatalization assimilation
-ɕʈ͡ʲʂʲˈẽɕʨje > ɕʈ͡ʂˈẽɕʨje	Loss of palatalization elsewhere
-ɕʈ͡ʂˈẽɕʨje > ɕʈ͡ʂˈɛ̃ɕʨjɛ	/e/ -> /ɛ/
-ɕʈ͡ʂˈɛ̃ɕʨjɛ > ɕʈ͡ʂˈɛw̃ɕʨjɛ	Nasal diphthongization: Ṽ -> Vw̃
-ɕʈ͡ʂˈɛw̃ɕʨjɛ		Final form
-
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>POLISH: */sˈawnʦɛ/ - /swˈɔɲʦɛ/ <słońce>
 sŭ̂lnĭʦe		Etymon
@@ -283,7 +261,7 @@ sʲˈarʦe > ɕˈarʦe	Palatalization strengthening: /sʲ/ -> /ɕ/
 ɕˈarʦɛ		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>POLISH: */ʨˈɛw̃ʃkɨ/ - /ʨˈɛw̃ʂkʲi/ <ciężki>
+	>POLISH: */ʨˈɛw̃ʂkɨ/ - /ʨˈɛw̃ʂkʲi/ <ciężki>
 tẽʒĭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
@@ -295,9 +273,10 @@ STAGE 3: POLISH
 tʲẽʃkɨː > tʲˈẽʃkɨː	Stress fixed on penultimate syllable
 tʲˈẽʃkɨː > tʲˈẽʃkɨ	Loss of vowel length
 tʲˈẽʃkɨ > ʨˈẽʃkɨ	Palatalization strengthening: /tʲ/ -> /ʨ/
-ʨˈẽʃkɨ > ʨˈɛ̃ʃkɨ	/e/ -> /ɛ/
-ʨˈɛ̃ʃkɨ > ʨˈɛw̃ʃkɨ	Nasal diphthongization: Ṽ -> Vw̃
-ʨˈɛw̃ʃkɨ		Final form
+ʨˈẽʃkɨ > ʨˈẽʂkɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʨˈẽʂkɨ > ʨˈɛ̃ʂkɨ	/e/ -> /ɛ/
+ʨˈɛ̃ʂkɨ > ʨˈɛw̃ʂkɨ	Nasal diphthongization: Ṽ -> Vw̃
+ʨˈɛw̃ʂkɨ		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>POLISH: */xlˈadnɨ/ - /xwˈɔdnɨ/ <chłodny>
@@ -318,7 +297,7 @@ xlˈadʲnɨ > xlˈadnɨ	Regressive palatalization assimilation
 xlˈadnɨ		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
-	>POLISH: */ʒwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
+	>POLISH: */ʐwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
 ʒĭ̂ltŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 ʒĭ̂ltŭjĭ > ʒ̂ltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -329,7 +308,8 @@ STAGE 2: POLISH
 ʒltˈɨː > ʒltˈɨ	Loss of vowel length
 ʒltˈɨ > ʒɫtˈɨ	/l/ -> /ɫ/
 ʒɫtˈɨ > ʒwtˈɨ	/ɫ/ -> /w/
-ʒwtˈɨ		Final form
+ʒwtˈɨ > ʐwtˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʐwtˈɨ		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>POLISH: /bjˈawɨ/ <biały> (10 changes)
@@ -364,7 +344,7 @@ STAGE 3: POLISH
 ʧlˈovʲɛk > ʧɫˈovʲɛk	/l/ -> /ɫ/
 ʧɫˈovʲɛk > ʧwˈovʲɛk	/ɫ/ -> /w/
 ʧwˈovʲɛk > ʧwˈovjɛk	Labial Cʲ -> Cj
-ʧwˈovjɛk > ʈ͡ʂwˈovjɛk	/ʧ/ -> /ʈ͡ʂ/
+ʧwˈovjɛk > ʈ͡ʂwˈovjɛk	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂwˈovjɛk > ʈ͡ʂwˈɔvjɛk	/o/ -> /ɔ/
 ʈ͡ʂwˈɔvjɛk		Final form
 
@@ -765,6 +745,27 @@ sûːxɨː > suːxɨː	Loss of pitch accent
 suːxɨː > sˈuːxɨː	Stress fixed on penultimate syllable
 sˈuːxɨː > sˈuxɨ	Loss of vowel length
 sˈuxɨ		Final form
+
+"HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
+	>POLISH: /ʂʈ͡ʂˈɛɲɕʨɛ/ <szczęście> (13 changes)
+sŭʧẽ̂ːstĭje		Etymon
+STAGE 1: COMMON SLAVIC
+sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭʧʲẽ̂ːstʲĭje > sŭʧʲẽ̂ːsʲtʲĭje	Regressive palatalization assimilation
+sŭʧʲẽ̂ːsʲtʲĭje > sʧʲẽ̂ːsʲtʲje	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʧʲẽ̂ːsʲtʲje > sʲʧʲẽ̂ːsʲtʲje	Regressive palatalization assimilation
+STAGE 3: POLISH
+sʲʧʲẽ̂ːsʲtʲje > sʲʧʲẽːsʲtʲje	Loss of pitch accent
+sʲʧʲẽːsʲtʲje > sʲʧʲˈẽːsʲtʲje	Stress fixed on penultimate syllable
+sʲʧʲˈẽːsʲtʲje > sʲʧʲˈẽsʲtʲje	Loss of vowel length
+sʲʧʲˈẽsʲtʲje > sʲʧʲˈẽsʲʨe	Palatalization strengthening: /tʲ/ -> /ʨ/
+sʲʧʲˈẽsʲʨe > ɕʧʲˈẽɕʨe	Palatalization strengthening: /sʲ/ -> /ɕ/
+ɕʧʲˈẽɕʨe > ɕʈ͡ʂˈẽɕʨe	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ɕʈ͡ʂˈẽɕʨe > ʂʈ͡ʂˈẽɕʨe	Regressive palatalization assimilation
+ʂʈ͡ʂˈẽɕʨe > ʂʈ͡ʂˈɛ̃ɕʨɛ	/e/ -> /ɛ/
+ʂʈ͡ʂˈɛ̃ɕʨɛ > ʂʈ͡ʂˈɛɲɕʨɛ	ṼC -> VNC
+ʂʈ͡ʂˈɛɲɕʨɛ		Final form
 
 "WARM_2": /těplŭjĭ/ <tèplъjь>
 	>POLISH: /ʨˈɛpwɨ/ <ciepły> (10 changes)

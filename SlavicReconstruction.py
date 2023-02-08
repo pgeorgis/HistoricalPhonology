@@ -1079,15 +1079,16 @@ def Polish(word):
     # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
 
     # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-    word.sub('rʲ', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')
-    word.sub('tʲ', 'ʨ', description='Palatalization strengthening: /tʲ/ -> /ʨ/')
-    word.sub('dʲ', 'ʥ', description='Palatalization strengthening: /dʲ/ -> /ʥ/')
-    word.sub('sʲ', 'ɕ', description='Palatalization strengthening: /sʲ/ -> /ɕ/')
-    word.sub('zʲ', 'ʑ', description='Palatalization strengthening: /zʲ/ -> /ʑ/')
-    word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
+    word.sub('rʲj?', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')
+    word.sub('tʲj?', 'ʨ', description='Palatalization strengthening: /tʲ/ -> /ʨ/')
+    word.sub('dʲj?', 'ʥ', description='Palatalization strengthening: /dʲ/ -> /ʥ/')
+    word.sub('sʲj?', 'ɕ', description='Palatalization strengthening: /sʲ/ -> /ɕ/')
+    word.sub('zʲj?', 'ʑ', description='Palatalization strengthening: /zʲ/ -> /ʑ/')
+    word.sub('nʲj?', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
 
-    # /ʧ/ -> /ʈ͡ʂ/
-    word.sub('ʧ', 'ʈ͡ʂ')
+    # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+    word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')
+    word.add_illegal_sequence('ɕʈ͡ʂ', 'ʂʈ͡ʂ', description='Regressive palatalization assimilation')
 
     # Loss of palatalization elsewhere, except after velar stops
     word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
@@ -1103,10 +1104,10 @@ def Polish(word):
     word.sub('o', 'ɔ', description='/o/ -> /ɔ/')
 
     # Ṽ(C) -> /VNC, Vw̃(C)/
-    word.sub('̃(?=[pb])', 'm', description='ṼC -> VNC')
-    word.sub('̃(?=[td])', 'n', description='ṼC -> VNC')
-    word.sub('̃(?=[ʨʥ])', 'ɲ', description='ṼC -> VNC')
-    word.sub('̃(?=[kɡ])', 'ŋ', description='ṼC -> VNC')
+    word.sub('̃(?=[pbfv])', 'm', description='ṼC -> VNC')
+    word.sub('̃(?=[tdʈ])', 'n', description='ṼC -> VNC')
+    word.sub('̃(?=[ʨʥɕʑ])', 'ɲ', description='ṼC -> VNC')
+    word.sub('̃(?=[kɡx])', 'ŋ', description='ṼC -> VNC')
     word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ -> Vw̃')
 
     return word

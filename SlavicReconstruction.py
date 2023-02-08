@@ -276,7 +276,7 @@ def EastSlavic(word):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ'], 
         description='Regressive palatalization assimilation'
     )
 
@@ -337,6 +337,10 @@ def Russian(word):
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
     # (shared with Belarusian)
     word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/')
+
+    # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+    # shared with Belarusian
+    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
     # /ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')

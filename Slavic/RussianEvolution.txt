@@ -1,4 +1,4 @@
-RUSSIAN: 60.7% [37/61] (average 5.9 changes)
+RUSSIAN: 62.3% [38/61] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>RUSSIAN: */ʨɪɫəvʲɪk/ - /ʨɪɫɐvʲˈek/ <человек>
@@ -289,17 +289,6 @@ zʲelʲˈenŭj > zʲelʲˈenɨj	Contraction of diphthongs with strong yers /ĭ
 STAGE 3: RUSSIAN
 zʲelʲˈenɨj > zʲɪlʲˈenɨj	Unstressed vowel reduction
 zʲɪlʲˈenɨj		Final form
-
-"WOMAN_1": /ʒenǎ/ <ženà>
-	>RUSSIAN: */ʐʲɪnˈa/ - /ʐɨnˈa/ <жена>
-ʒenǎ		Etymon
-STAGE 1: EAST SLAVIC
-ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
-STAGE 2: RUSSIAN
-ʒenˈa > ʐenˈa	/ʃ, ʒ/ harden to /ʂ, ʐ/
-ʐenˈa > ʐʲenˈa	Palatalization before front vowels
-ʐʲenˈa > ʐʲɪnˈa	Unstressed vowel reduction
-ʐʲɪnˈa		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>RUSSIAN: /bʲˈeɫɨj/ <белый> (7 changes)
@@ -738,6 +727,17 @@ zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
 STAGE 3: RUSSIAN
 zʲemlʲˈa > zʲɪmlʲˈa	Unstressed vowel reduction
 zʲɪmlʲˈa		Final form
+
+"WOMAN_1": /ʒenǎ/ <ženà>
+	>RUSSIAN: /ʐɨnˈa/ <жена> (4 changes)
+ʒenǎ		Etymon
+STAGE 1: EAST SLAVIC
+ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
+STAGE 2: RUSSIAN
+ʒenˈa > ʐenˈa	/ʃ, ʒ/ harden to /ʂ, ʐ/
+ʐenˈa > ʐɪnˈa	Unstressed vowel reduction
+ʐɪnˈa > ʐɨnˈa	/i/ -> /ɨ/ after non-palatal consonants
+ʐɨnˈa		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>RUSSIAN: /zˈup/ <зуб> (4 changes)

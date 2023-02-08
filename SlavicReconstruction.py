@@ -234,7 +234,7 @@ def CommonSlavic(word, pos=''):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in /Cr/ clusters')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 
@@ -352,14 +352,14 @@ def Russian(word):
 
     # /i/ -> /ɨ/ after non-palatal consonants
     word.set_rule(
-        patterns=[r'([^ɲʎʨʲɕ])ˈi', r'([^ɲʎʨʲɕˈ])i'],
+        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)'],
         repls=[r'\1ˈɨ', r'\1ɨ'],
         description='/i/ -> /ɨ/ after non-palatal consonants'
     )
 
     # Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<![ˈʦʂʐ])[æieɛ]', '(?<!ˈ)[oɔaæieɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        patterns=['(?<![ˈʦ])[æieɛ]', '(?<!ˈ)[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
         repls=['ɪ', 'ə', 'ʊ', 'ɐ'],
         description='Unstressed vowel reduction'
     )

@@ -393,6 +393,9 @@ def Ruthenian(word):
     # /ɡ/ -> /ɣ/, except in cluster /zɡ/
     word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ -> /ɣ/')
 
+    # /v/ epenthesis word initially before stressed /o, u/
+    word.sub('^(?=ˈ[ou])', 'v', description='/v/ epenthesis word initially before stressed /o, u/')
+
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
 

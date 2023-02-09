@@ -1,4 +1,4 @@
-BELARUSIAN: 58.7% [37/63] (average 6.2 changes)
+BELARUSIAN: 61.9% [39/63] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -114,27 +114,20 @@ STAGE 3: BELARUSIAN
 ʦvatˈok		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>BELARUSIAN: */ˈobaɫak/ - /vˈobɫaka/ <воблака>
+	>BELARUSIAN: */vˈobaɫak/ - /vˈobɫaka/ <воблака>
 ôbolkŭ		Etymon
 STAGE 1: EAST SLAVIC
 ôbolkŭ > ˈobolkŭ	Pitch accent becomes stress accent
 ˈobolkŭ > ˈoboɫokŭ	Pleophony: CalC~CelC~ColC -> ColoC
 ˈoboɫokŭ > ˈoboɫok	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: BELARUSIAN
-ˈoboɫok > ˈobaɫak	Akanye: unstressed /o, ɔ/ merged with /a/
-ˈobaɫak		Final form
-
-"EYE_1": /ôko/ <ȍko>
-	>BELARUSIAN: */ˈoka/ - /vˈoka/ <вока>
-ôko		Etymon
-STAGE 1: EAST SLAVIC
-ôko > ˈoko	Pitch accent becomes stress accent
-STAGE 2: BELARUSIAN
-ˈoko > ˈoka	Akanye: unstressed /o, ɔ/ merged with /a/
-ˈoka		Final form
+STAGE 2: RUTHENIAN
+ˈoboɫok > vˈoboɫok	/v/ epenthesis word initially before stressed /o, u/
+STAGE 3: BELARUSIAN
+vˈoboɫok > vˈobaɫak	Akanye: unstressed /o, ɔ/ merged with /a/
+vˈobaɫak		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
-	>BELARUSIAN: */ˈosʲmʲ/ - /vˈosʲem/ <восем>
+	>BELARUSIAN: */vˈosʲmʲ/ - /vˈosʲem/ <восем>
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -142,7 +135,9 @@ STAGE 2: EAST SLAVIC
 ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-ˈosʲmʲ		Final form
+STAGE 3: RUTHENIAN
+ˈosʲmʲ > vˈosʲmʲ	/v/ epenthesis word initially before stressed /o, u/
+vˈosʲmʲ		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>BELARUSIAN: */pʲˈepʲeɫ/ - /pˈopʲeɫ/ <попел>
@@ -269,16 +264,6 @@ STAGE 4: BELARUSIAN
 tʲˈæʂkɨj > ʦʲˈæʂkɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 ʦʲˈæʂkɨj > ʦʲˈæʂkɨ	Loss of /j/ word-finally
 ʦʲˈæʂkɨ		Final form
-
-"EAR_1": /ûːxo/ <ȗxo>
-	>BELARUSIAN: */ˈuxa/ - /vˈuxa/ <вуха>
-ûːxo		Etymon
-STAGE 1: EAST SLAVIC
-ûːxo > ˈuːxo	Pitch accent becomes stress accent
-ˈuːxo > ˈuxo	Loss of vowel length
-STAGE 2: BELARUSIAN
-ˈuxo > ˈuxa	Akanye: unstressed /o, ɔ/ merged with /a/
-ˈuxa		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>BELARUSIAN: */zʲelʲˈɵnɨ/ - /zʲælʲˈɵnɨ/ <зялёны>
@@ -632,6 +617,17 @@ oɣˈonʲ > oʁˈonʲ	/ɣ/ -> /ʁ/
 oʁˈonʲ > aʁˈonʲ	Akanye: unstressed /o, ɔ/ merged with /a/
 aʁˈonʲ		Final form
 
+"EYE_1": /ôko/ <ȍko>
+	>BELARUSIAN: /vˈoka/ <вока> (3 changes)
+ôko		Etymon
+STAGE 1: EAST SLAVIC
+ôko > ˈoko	Pitch accent becomes stress accent
+STAGE 2: RUTHENIAN
+ˈoko > vˈoko	/v/ epenthesis word initially before stressed /o, u/
+STAGE 3: BELARUSIAN
+vˈoko > vˈoka	Akanye: unstressed /o, ɔ/ merged with /a/
+vˈoka		Final form
+
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>BELARUSIAN: /ɫˈokaʦʲ/ <локаць> (9 changes)
 ôlkŭtĭ		Etymon
@@ -780,6 +776,18 @@ STAGE 1: EAST SLAVIC
 traːvǎ > traːvˈa	Pitch accent becomes stress accent
 traːvˈa > travˈa	Loss of vowel length
 travˈa		Final form
+
+"EAR_1": /ûːxo/ <ȗxo>
+	>BELARUSIAN: /vˈuxa/ <вуха> (4 changes)
+ûːxo		Etymon
+STAGE 1: EAST SLAVIC
+ûːxo > ˈuːxo	Pitch accent becomes stress accent
+ˈuːxo > ˈuxo	Loss of vowel length
+STAGE 2: RUTHENIAN
+ˈuxo > vˈuxo	/v/ epenthesis word initially before stressed /o, u/
+STAGE 3: BELARUSIAN
+vˈuxo > vˈuxa	Akanye: unstressed /o, ɔ/ merged with /a/
+vˈuxa		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>BELARUSIAN: /xaɫˈodnɨ/ <халодны> (10 changes)

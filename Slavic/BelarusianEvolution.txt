@@ -1,4 +1,4 @@
-BELARUSIAN: 54.0% [34/63] (average 6.2 changes)
+BELARUSIAN: 55.6% [35/63] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -57,21 +57,6 @@ jêzʲero > jˈezʲero	Pitch accent becomes stress accent
 STAGE 3: BELARUSIAN
 jˈezʲero > jˈezʲera	Akanye: unstressed /o, ɔ/ merged with /a/
 jˈezʲera		Final form
-
-"HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>BELARUSIAN: */ʁaɫavˈa/ - /ʁʌɫavˈa/ <галава>
-ɡolvaˀ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-ɡolvǎ > ɡolvˈa	Pitch accent becomes stress accent
-ɡolvˈa > ɡoɫovˈa	Pleophony: CalC~CelC~ColC -> ColoC
-STAGE 3: RUTHENIAN
-ɡoɫovˈa > ɣoɫovˈa	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: BELARUSIAN
-ɣoɫovˈa > ʁoɫovˈa	/ɣ/ -> /ʁ/
-ʁoɫovˈa > ʁaɫavˈa	Akanye: unstressed /o, ɔ/ merged with /a/
-ʁaɫavˈa		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>BELARUSIAN: */kˈorava/ - /karˈova/ <карова>
@@ -457,6 +442,22 @@ STAGE 4: BELARUSIAN
 ʁoʣʲˈina > ʁaʣʲˈina	Akanye: unstressed /o, ɔ/ merged with /a/
 ʁaʣʲˈina		Final form
 
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
+	>BELARUSIAN: /ʁʌɫavˈa/ <галава> (7 changes)
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ɡolvǎ > ɡolvˈa	Pitch accent becomes stress accent
+ɡolvˈa > ɡoɫovˈa	Pleophony: CalC~CelC~ColC -> ColoC
+STAGE 3: RUTHENIAN
+ɡoɫovˈa > ɣoɫovˈa	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: BELARUSIAN
+ɣoɫovˈa > ʁoɫovˈa	/ɣ/ -> /ʁ/
+ʁoɫovˈa > ʁaɫavˈa	Akanye: unstressed /o, ɔ/ merged with /a/
+ʁaɫavˈa > ʁʌɫavˈa	/a/ raises to /ʌ/ 
+ʁʌɫavˈa		Final form
+
 "KNEE_1": /kolɛˀno/ <kolě̋no>
 	>BELARUSIAN: /kalʲˈena/ <калена> (5 changes)
 kolɛˀno		Etymon
@@ -552,7 +553,7 @@ lʲˈistŭ > lʲˈist	Loss of weak yers /ĭ, ŭ/ -> ∅
 lʲˈist		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
-	>BELARUSIAN: /maɫakˈo/ <малако> (4 changes)
+	>BELARUSIAN: /mʌɫakˈo/ <малако> (5 changes)
 mɛlkǒ		Etymon
 STAGE 1: COMMON SLAVIC
 mɛlkǒ > mʲɛlkǒ	Palatalization before front vowels
@@ -561,7 +562,8 @@ mʲɛlkǒ > mʲɛlkˈo	Pitch accent becomes stress accent
 mʲɛlkˈo > moɫokˈo	Pleophony: CalC~CelC~ColC -> ColoC
 STAGE 3: BELARUSIAN
 moɫokˈo > maɫakˈo	Akanye: unstressed /o, ɔ/ merged with /a/
-maɫakˈo		Final form
+maɫakˈo > mʌɫakˈo	/a/ raises to /ʌ/ 
+mʌɫakˈo		Final form
 
 "MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
 	>BELARUSIAN: /mʲˈesʲæʦ/ <месяц> (7 changes)

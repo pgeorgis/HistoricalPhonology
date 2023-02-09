@@ -452,6 +452,9 @@ def Belarusian(word):
     # Central and low-central vowels /ə, ɐ/ vowels merged with /a/
     word.sub('(?<!ˈ)[oɔ]', 'a', description='Akanye: unstressed /o, ɔ/ merged with /a/')
 
+    # /a/ raises to /ʌ/ in /aCVCˈV/ -> /ʌCVCˈV/ sequences
+    word.set_rule(patterns=[r'a(?=(([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)([aæɑɐeɛəiɨɪoɔuʊʉ])([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)*)ˈ)'], repls=[r'ʌ'], description='/a/ raises to /ʌ/ ')
+
     return word
 
 def Ukrainian(word):

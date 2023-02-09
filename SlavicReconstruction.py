@@ -349,15 +349,15 @@ def EastSlavic(word):
     # /tl, dl/ -> /l/
     word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ -> /l/')
 
-    return word
-
-def Russian(word):
-    word.set_stage('Russian')
-
     # /kʲ, ɡʲ/ -> /ʦ, ʣ/, then /ʣ/ merges with /z/
     word.sub('kʲ', 'ʦ')
     word.sub('ɡʲ', 'ʣ')
     word.sub('ʣ', 'z')
+
+    return word
+
+def Russian(word):
+    word.set_stage('Russian')
 
     # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
     word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')

@@ -1,4 +1,4 @@
-BELARUSIAN: 53.2% [33/62] (average 6.1 changes)
+BELARUSIAN: 52.4% [33/63] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -107,7 +107,7 @@ krˈɨː > krˈɨ	Loss of vowel length
 krˈɨ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>BELARUSIAN: */kʲvʲˈet/ - /kʲvʲˈetka/ <кветка>
+	>BELARUSIAN: */ʦvʲˈet/ - /ʦʲvʲˈet/ <цвет>
 kvɛ̂ːtŭ		Etymon
 STAGE 1: COMMON SLAVIC
 kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
@@ -116,9 +116,25 @@ kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
 kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
 kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
 kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kʲvʲˈɛt > ʦvʲˈɛt	/kʲ/ -> /ʦ/
 STAGE 3: BELARUSIAN
-kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-kʲvʲˈet		Final form
+ʦvʲˈɛt > ʦvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+ʦvʲˈet		Final form
+
+"FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
+	>BELARUSIAN: */ʦvatˈok/ - /kʲvʲˈetka/ <кветка>
+kvɛtŭ̂kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛtŭ̂kŭ > kvʲɛtŭ̂kŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kvʲɛtŭ̂kŭ > kvʲɛtˈŭkŭ	Pitch accent becomes stress accent
+kvʲɛtˈŭkŭ > kʲvʲɛtˈŭkŭ	Regressive palatalization assimilation
+kʲvʲɛtˈŭkŭ > kʲvʲɛtˈŭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+kʲvʲɛtˈŭk > kʲvʲɛtˈok	Strong yers /ĭ, ŭ/ -> /e, o/
+kʲvʲɛtˈok > ʦvʲɛtˈok	/kʲ/ -> /ʦ/
+STAGE 3: BELARUSIAN
+ʦvʲɛtˈok > ʦvatˈok	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+ʦvatˈok		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BELARUSIAN: */ˈobaɫak/ - /vˈobɫaka/ <воблака>

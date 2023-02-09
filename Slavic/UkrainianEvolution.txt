@@ -1,4 +1,4 @@
-UKRAINIAN: 36.1% [22/61] (average 6.4 changes)
+UKRAINIAN: 37.1% [23/62] (average 6.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧʲeɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -176,20 +176,23 @@ STAGE 2: UKRAINIAN
 krˈɨ > krˈɪ	/ɨ/ -> /ɪ/
 krˈɪ		Final form
 
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>UKRAINIAN: */kʲʋʲˈit/ - /kʋʲˈitkɐ/ <квітка>
-kvɛ̂ːtŭ		Etymon
+"FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
+	>UKRAINIAN: */ʦʋʲitʲˈik/ - /kʋʲˈitkɐ/ <квітка>
+kvɛtŭ̂kŭ		Etymon
 STAGE 1: COMMON SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+kvɛtŭ̂kŭ > kvʲɛtŭ̂kŭ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
-kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
-kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
-kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
-kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kvʲɛtŭ̂kŭ > kvʲɛtˈŭkŭ	Pitch accent becomes stress accent
+kvʲɛtˈŭkŭ > kʲvʲɛtˈŭkŭ	Regressive palatalization assimilation
+kʲvʲɛtˈŭkŭ > kʲvʲɛtˈŭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+kʲvʲɛtˈŭk > kʲvʲɛtˈok	Strong yers /ĭ, ŭ/ -> /e, o/
+kʲvʲɛtˈok > ʦvʲɛtˈok	/kʲ/ -> /ʦ/
 STAGE 3: UKRAINIAN
-kʲvʲˈɛt > kʲvʲˈit	/ɛ/ (reflex of CS <ě>) -> /i/
-kʲvʲˈit > kʲʋʲˈit	/v/ -> /ʋ~w/
-kʲʋʲˈit		Final form
+ʦvʲɛtˈok > ʦvʲitˈok	/ɛ/ (reflex of CS <ě>) -> /i/
+ʦvʲitˈok > ʦvʲitˈik	/e, o/ -> /i/ in closed syllables
+ʦvʲitˈik > ʦvʲitʲˈik	Palatalization before /i/
+ʦvʲitʲˈik > ʦʋʲitʲˈik	/v/ -> /ʋ~w/
+ʦʋʲitʲˈik		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>UKRAINIAN: */lʲˈist/ - /ɫˈɪst/ <лист>
@@ -673,6 +676,22 @@ STAGE 3: UKRAINIAN
 kˈorʲɛnʲ > kˈorʲinʲ	/ɛ/ (reflex of CS <ě>) -> /i/
 kˈorʲinʲ > kˈɔrʲinʲ	/o/ -> /ɔ/
 kˈɔrʲinʲ		Final form
+
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>UKRAINIAN: /ʦʋʲˈit/ <цвіт> (8 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kvʲɛ̂ːtŭ > kvʲˈɛːtŭ	Pitch accent becomes stress accent
+kvʲˈɛːtŭ > kvʲˈɛtŭ	Loss of vowel length
+kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
+kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
+kʲvʲˈɛt > ʦvʲˈɛt	/kʲ/ -> /ʦ/
+STAGE 3: UKRAINIAN
+ʦvʲˈɛt > ʦvʲˈit	/ɛ/ (reflex of CS <ě>) -> /i/
+ʦvʲˈit > ʦʋʲˈit	/v/ -> /ʋ~w/
+ʦʋʲˈit		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>UKRAINIAN: /lʲˈid/ <лід> (4 changes)

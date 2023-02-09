@@ -1,4 +1,4 @@
-MACEDONIAN: 68.4% [39/57] (average 5.5 changes)
+MACEDONIAN: 70.2% [40/57] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -87,22 +87,6 @@ krʲˈiː > krʲˈi	Loss of vowel length
 STAGE 3: MACEDONIAN
 krʲˈi > krˈi	Loss of palatalization
 krˈi		Final form
-
-"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
-	>MACEDONIAN: */mˈesec/ - /meseʧina/ <meseʧina>
-mɛ̌sẽːcĭ		Etymon
-STAGE 1: COMMON SLAVIC
-mɛ̌sẽːcĭ > mʲɛ̌sʲẽːcĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-mʲɛ̌sʲẽːcĭ > mʲɛ̌sʲẽːc	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-mʲɛ̌sʲẽːc > mʲˈɛsʲẽːc	Pitch accent becomes stress accent
-mʲˈɛsʲẽːc > mʲˈɛsʲẽc	Loss of vowel length
-mʲˈɛsʲẽc > mʲˈɛsʲec	Vowel denasalization: /ẽ/ -> /e/
-STAGE 4: MACEDONIAN
-mʲˈɛsʲec > mˈɛsec	Loss of palatalization
-mˈɛsec > mˈesec	Mid vowels close: /ɛ, ɔ/ -> /e, o/
-mˈesec		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>MACEDONIAN: */nˈoɡot/ - /nˈokt/ <нокт>
@@ -517,6 +501,23 @@ mʲlʲɛkˈo > mlɛkˈo	Loss of palatalization
 mlɛkˈo > mlˈɛko	Stress fixed on penultimate syllable in bisyllabic words
 mlˈɛko > mlˈeko	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 mlˈeko		Final form
+
+"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
+	>MACEDONIAN: /mˈeseʦ/ <месец> (8 changes)
+mɛˀsẽːʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲɛ̌sʲẽːʦ > mʲˈɛsʲẽːʦ	Pitch accent becomes stress accent
+mʲˈɛsʲẽːʦ > mʲˈɛsʲẽʦ	Loss of vowel length
+mʲˈɛsʲẽʦ > mʲˈɛsʲeʦ	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: MACEDONIAN
+mʲˈɛsʲeʦ > mˈɛseʦ	Loss of palatalization
+mˈɛseʦ > mˈeseʦ	Mid vowels close: /ɛ, ɔ/ -> /e, o/
+mˈeseʦ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>MACEDONIAN: /mˈeso/ <месо> (7 changes)

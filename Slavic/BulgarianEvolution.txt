@@ -1,4 +1,4 @@
-BULGARIAN: 69.4% [43/62] (average 6.4 changes)
+BULGARIAN: 68.3% [43/63] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -125,6 +125,24 @@ STAGE 4: BULGARIAN
 mʲlʲɛkˈo > mlɛkˈo	Loss of palatalization except before stressed yat <ě> or /j/
 mlɛkˈo > mlɛkˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 mlɛkˈɔ		Final form
+
+"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
+	>BULGARIAN: */mʲˈasɛʦ/ - /mˈɛsɛʦ/ <месец>
+mɛˀsẽːʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲɛ̌sʲẽːʦ > mʲˈɛsʲẽːʦ	Pitch accent becomes stress accent
+mʲˈɛsʲẽːʦ > mʲˈɛsʲẽʦ	Loss of vowel length
+mʲˈɛsʲẽʦ > mʲˈɛsʲeʦ	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: BULGARIAN
+mʲˈɛsʲeʦ > mʲˈɛseʦ	Loss of palatalization except before stressed yat <ě> or /j/
+mʲˈɛseʦ > mʲˈaseʦ	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+mʲˈaseʦ > mʲˈasɛʦ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+mʲˈasɛʦ		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>BULGARIAN: */nˈɔɡɐt/ - /nˈɔkɐt/ <нокът>

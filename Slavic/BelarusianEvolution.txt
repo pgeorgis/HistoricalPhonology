@@ -1,4 +1,4 @@
-BELARUSIAN: 51.6% [32/62] (average 6.0 changes)
+BELARUSIAN: 53.2% [33/62] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -119,23 +119,6 @@ kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: BELARUSIAN
 kʲvʲˈɛt > kʲvʲˈet	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 kʲvʲˈet		Final form
-
-"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
-	>BELARUSIAN: */mʲˈesʲæʧ/ - /mʲˈesʲæʦ/ <mʲˈesʲæʦ>
-mɛ̌sẽːcĭ		Etymon
-STAGE 1: COMMON SLAVIC
-mɛ̌sẽːcĭ > mʲɛ̌sʲẽːcĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-mʲɛ̌sʲẽːcĭ > mʲˈɛsʲẽːcĭ	Pitch accent becomes stress accent
-mʲˈɛsʲẽːcĭ > mʲˈɛsʲẽcĭ	Loss of vowel length
-mʲˈɛsʲẽcĭ > mʲˈɛsʲẽʨĭ	Palatal assibilation
-mʲˈɛsʲẽʨĭ > mʲˈɛsʲẽʨ	Loss of weak yers /ĭ, ŭ/ -> ∅
-mʲˈɛsʲẽʨ > mʲˈɛsʲæʨ	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: RUTHENIAN
-mʲˈɛsʲæʨ > mʲˈɛsʲæʧ	/ʨ/ -> /ʧ/
-STAGE 4: BELARUSIAN
-mʲˈɛsʲæʧ > mʲˈesʲæʧ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-mʲˈesʲæʧ		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BELARUSIAN: */ˈobaɫak/ - /vˈobɫaka/ <воблака>
@@ -585,6 +568,21 @@ molokˈo > moɫokˈo	Non-palatalized /l/ -> /ɫ/
 STAGE 3: BELARUSIAN
 moɫokˈo > maɫakˈo	Akanye: unstressed /o, ɔ/ merged with /a/
 maɫakˈo		Final form
+
+"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
+	>BELARUSIAN: /mʲˈesʲæʦ/ <месяц> (7 changes)
+mɛˀsẽːʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲɛ̌sʲẽːʦĭ > mʲˈɛsʲẽːʦĭ	Pitch accent becomes stress accent
+mʲˈɛsʲẽːʦĭ > mʲˈɛsʲẽʦĭ	Loss of vowel length
+mʲˈɛsʲẽʦĭ > mʲˈɛsʲẽʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲˈɛsʲẽʦ > mʲˈɛsʲæʦ	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: BELARUSIAN
+mʲˈɛsʲæʦ > mʲˈesʲæʦ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+mʲˈesʲæʦ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>BELARUSIAN: /mʲˈæsa/ <мяса> (5 changes)

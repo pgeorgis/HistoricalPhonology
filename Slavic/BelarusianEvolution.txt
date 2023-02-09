@@ -1,4 +1,4 @@
-BELARUSIAN: 55.6% [35/63] (average 6.2 changes)
+BELARUSIAN: 57.1% [36/63] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -57,18 +57,6 @@ jêzʲero > jˈezʲero	Pitch accent becomes stress accent
 STAGE 3: BELARUSIAN
 jˈezʲero > jˈezʲera	Akanye: unstressed /o, ɔ/ merged with /a/
 jˈezʲera		Final form
-
-"COW_1": /koˀrva/ <kőrva>
-	>BELARUSIAN: */kˈorava/ - /karˈova/ <карова>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-kǒrva > kˈorva	Pitch accent becomes stress accent
-kˈorva > kˈorova	Pleophony: CorC -> CoroC
-STAGE 3: BELARUSIAN
-kˈorova > kˈorava	Akanye: unstressed /o, ɔ/ merged with /a/
-kˈorava		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>BELARUSIAN: */krʲiɫˈo/ - /krɨɫˈo/ <крыло>
@@ -501,6 +489,18 @@ kˈorʲɛnʲĭ > kˈorʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: BELARUSIAN
 kˈorʲɛnʲ > kˈoranʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 kˈoranʲ		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>BELARUSIAN: /karˈova/ <карова> (4 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+kǒrva > kˈorva	Pitch accent becomes stress accent
+kˈorva > korˈova	Pleophony: CorC -> CoroC
+STAGE 3: BELARUSIAN
+korˈova > karˈova	Akanye: unstressed /o, ɔ/ merged with /a/
+karˈova		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>BELARUSIAN: /kˈosʲʦʲ/ <косць> (5 changes)

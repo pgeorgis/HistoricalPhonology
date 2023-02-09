@@ -1,4 +1,4 @@
-UKRAINIAN: 37.1% [23/62] (average 6.4 changes)
+UKRAINIAN: 38.7% [24/62] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧʲeɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -123,20 +123,6 @@ STAGE 4: UKRAINIAN
 ɦodʲˈina > ɦɔdʲˈina	/o/ -> /ɔ/
 ɦɔdʲˈina > ɦɔdʲˈinɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 ɦɔdʲˈinɐ		Final form
-
-"COW_1": /koˀrva/ <kőrva>
-	>UKRAINIAN: */kˈɔrɔʋɐ/ - /kɔrˈɔʋɐ/ <корова>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-kǒrva > kˈorva	Pitch accent becomes stress accent
-kˈorva > kˈorova	Pleophony: CorC -> CoroC
-STAGE 3: UKRAINIAN
-kˈorova > kˈoroʋa	/v/ -> /ʋ~w/
-kˈoroʋa > kˈɔrɔʋa	/o/ -> /ɔ/
-kˈɔrɔʋa > kˈɔrɔʋɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
-kˈɔrɔʋɐ		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>UKRAINIAN: */kʲˈisʲtʲ/ - /kʲˈistʲ/ <кість>
@@ -674,6 +660,20 @@ STAGE 3: UKRAINIAN
 kˈorʲɛnʲ > kˈorʲinʲ	/ɛ/ (reflex of CS <ě>) -> /i/
 kˈorʲinʲ > kˈɔrʲinʲ	/o/ -> /ɔ/
 kˈɔrʲinʲ		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>UKRAINIAN: /kɔrˈɔʋɐ/ <корова> (6 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+kǒrva > kˈorva	Pitch accent becomes stress accent
+kˈorva > korˈova	Pleophony: CorC -> CoroC
+STAGE 3: UKRAINIAN
+korˈova > korˈoʋa	/v/ -> /ʋ~w/
+korˈoʋa > kɔrˈɔʋa	/o/ -> /ɔ/
+kɔrˈɔʋa > kɔrˈɔʋɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+kɔrˈɔʋɐ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>UKRAINIAN: /ʦʋʲˈit/ <цвіт> (8 changes)

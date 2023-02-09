@@ -1,4 +1,4 @@
-RUSSIAN: 75.8% [47/62] (average 6.2 changes)
+RUSSIAN: 77.4% [48/62] (average 6.2 changes)
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -38,18 +38,6 @@ STAGE 3: RUSSIAN
 zʲvʲɛzdˈa > zʲvʲezdˈa	/ɛ/ (reflex of CS <ě>) -> /e/
 zʲvʲezdˈa > zʲvʲɪzdˈa	Unstressed vowel reduction
 zʲvʲɪzdˈa		Final form
-
-"COW_1": /koˀrva/ <kőrva>
-	>RUSSIAN: */kˈorəvə/ - /kɐrˈovə/ <корова>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-kǒrva > kˈorva	Pitch accent becomes stress accent
-kˈorva > kˈorova	Pleophony: CorC -> CoroC
-STAGE 3: RUSSIAN
-kˈorova > kˈorəvə	Unstressed vowel reduction
-kˈorəvə		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
@@ -376,6 +364,18 @@ STAGE 3: RUSSIAN
 kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
 kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
 kˈorʲɪnʲ		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>RUSSIAN: /kɐrˈovə/ <корова> (5 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+kǒrva > kˈorva	Pitch accent becomes stress accent
+kˈorva > korˈova	Pleophony: CorC -> CoroC
+STAGE 3: RUSSIAN
+korˈova > kɐrˈovə	Unstressed vowel reduction
+kɐrˈovə		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>RUSSIAN: /kˈosʲtʲ/ <кость> (4 changes)

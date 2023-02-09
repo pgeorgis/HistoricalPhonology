@@ -313,9 +313,9 @@ def EastSlavic(word):
     # CoRC -> CoRoC
     # CeRC -> CeReC
     # In 
-    word.sub(r'([^aeɛioɔuỹ])ʲ?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3\2\4', description='Pleophony: CorC -> CoroC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC -> CoroC')
     word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC -> CerʲeC')
-    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([l])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC -> ColoC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC -> ColoC')
 
     # Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')

@@ -1,4 +1,4 @@
-BELARUSIAN: 57.1% [36/63] (average 6.2 changes)
+BELARUSIAN: 58.7% [37/63] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -179,18 +179,6 @@ pˈolnɨj > pˈoɫnɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: BELARUSIAN
 pˈoɫnɨj > pˈoɫnɨ	Loss of /j/ word-finally
 pˈoɫnɨ		Final form
-
-"HORN_1": /rôɡŭ/ <rȍgъ>
-	>BELARUSIAN: */rˈoʁ/ - /roʁ̥/ <рог>
-rôɡŭ		Etymon
-STAGE 1: EAST SLAVIC
-rôɡŭ > rˈoɡŭ	Pitch accent becomes stress accent
-rˈoɡŭ > rˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: RUTHENIAN
-rˈoɡ > rˈoɣ	Lenition: /ɡ/ -> /ɣ/
-STAGE 3: BELARUSIAN
-rˈoɣ > rˈoʁ	/ɣ/ -> /ʁ/
-rˈoʁ		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>BELARUSIAN: */stˈarɨ/ - /starˈɨ/ <стары>
@@ -727,6 +715,19 @@ rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
 STAGE 3: BELARUSIAN
 rʲɛkˈa > rakˈa	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 rakˈa		Final form
+
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>BELARUSIAN: /rˈoχ/ <рог> (5 changes)
+rôɡŭ		Etymon
+STAGE 1: EAST SLAVIC
+rôɡŭ > rˈoɡŭ	Pitch accent becomes stress accent
+rˈoɡŭ > rˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUTHENIAN
+rˈoɡ > rˈoɣ	Lenition: /ɡ/ -> /ɣ/
+STAGE 3: BELARUSIAN
+rˈoɣ > rˈoʁ	/ɣ/ -> /ʁ/
+rˈoʁ > rˈoχ	Final obstruent devoicing
+rˈoχ		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>BELARUSIAN: /rukˈa/ <рука> (3 changes)

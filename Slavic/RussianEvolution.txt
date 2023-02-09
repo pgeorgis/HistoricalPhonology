@@ -1,4 +1,4 @@
-RUSSIAN: 85.5% [53/62] (average 6.4 changes)
+RUSSIAN: 87.1% [54/62] (average 6.4 changes)
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -57,16 +57,6 @@ ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 ˈosʲmʲ		Final form
-
-"HORN_1": /rôɡŭ/ <rȍgъ>
-	>RUSSIAN: */rˈok/ - /rok/ <рог>
-rôɡŭ		Etymon
-STAGE 1: EAST SLAVIC
-rôɡŭ > rˈoɡŭ	Pitch accent becomes stress accent
-rˈoɡŭ > rˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: NORTHEAST SLAVIC
-rˈoɡ > rˈok	Final obstruent devoicing
-rˈok		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>RUSSIAN: */sˈuxɨj/ - /sʊxˈoj/ <сухой>
@@ -612,6 +602,16 @@ STAGE 3: RUSSIAN
 rʲɛkˈa > rʲekˈa	/ɛ/ (reflex of CS <ě>) -> /e/
 rʲekˈa > rʲɪkˈa	Unstressed vowel reduction
 rʲɪkˈa		Final form
+
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>RUSSIAN: /rˈok/ <рог> (3 changes)
+rôɡŭ		Etymon
+STAGE 1: EAST SLAVIC
+rôɡŭ > rˈoɡŭ	Pitch accent becomes stress accent
+rˈoɡŭ > rˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: NORTHEAST SLAVIC
+rˈoɡ > rˈok	Final obstruent devoicing
+rˈok		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>RUSSIAN: /rʊkˈa/ <рука> (4 changes)

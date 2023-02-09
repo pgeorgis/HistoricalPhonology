@@ -269,7 +269,10 @@ def EastSlavic(word):
 
     # Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
-    # Loss of vowel length
+
+    # Loss of vowel length, becomes stress in unaccented words (unsure)
+    if word.accent == 'UNACCENTED':
+        word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː', r'ˈ\1ː', description='Long vowels acquire stress in unaccented words')
     word.sub('ː', '', description='Loss of vowel length')
 
     # Set regressive palatalization assimilation rule
@@ -300,7 +303,11 @@ def EastSlavic(word):
 
     # Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
-    
+
+    # Unaccented words without stress get stress accent on penultimate syllable (unsure)
+    if word.accent == 'UNACCENTED' and not re.search('ˈ', word.form):
+        word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
+
     # Diphthongs with strong yers /ĭj, ŭj/ -> /ij/
     word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/')
 

@@ -294,6 +294,8 @@ def shiftStress(word, n_syl, type='PRIMARY'):
     n_syl = max(n_syl, -len(syls))
     target_syl = segment_ipa(syls[n_syl])
     syllabic_i = findSyllabic(target_syl)[0]
+    if word == 'tʲẽʒĭkŭjĭ':
+        breakpoint()
     target_syl.insert(syllabic_i, ch)
     target_syl = ''.join(target_syl)
     syls[n_syl] = target_syl

@@ -22,11 +22,10 @@ STAGE 3: POLISH
 STAGE 1: COMMON SLAVIC
 ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-ʧʲĭ̌rnŭjĭ > ʧʲ̌rnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲ̌rnŭj > ʧʲ̌rnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
+ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 3: POLISH
-ʧʲ̌rnɨː > ʧʲrnɨː	Loss of pitch accent
-ʧʲrnɨː > ʧrnɨː	Regressive palatalization assimilation
 ʧrnɨː > ʧrnˈɨː	Stress fixed on penultimate syllable
 ʧrnˈɨː > ʧrnˈɨ	Loss of vowel length
 ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
@@ -159,11 +158,10 @@ STAGE 1: COMMON SLAVIC
 pĭˀlnŭjĭ > pĭ̌lnŭjĭ	Glottalization in old acute syllables becomes rising pitch
 pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-pʲĭ̌lnŭjĭ > pʲ̌lnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲ̌lnŭj > pʲ̌lnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+pʲĭ̌lnŭjĭ > pʲlnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲlnŭj > plnŭj	Plosives lose palatalization in clusters with liquids
+plnŭj > plnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 3: POLISH
-pʲ̌lnɨː > pʲlnɨː	Loss of pitch accent
-pʲlnɨː > plnɨː	Plosives lose palatalization in /Cr/ clusters
 plnɨː > plnˈɨː	Stress fixed on penultimate syllable
 plnˈɨː > plnˈɨ	Loss of vowel length
 plnˈɨ > pɫnˈɨ	/l/ -> /ɫ/
@@ -300,10 +298,9 @@ xlˈadnɨ		Final form
 	>POLISH: */ʐwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
 ʒĭ̂ltŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
-ʒĭ̂ltŭjĭ > ʒ̂ltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʒ̂ltŭj > ʒ̂ltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+ʒĭ̂ltŭjĭ > ʒltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʒltŭj > ʒltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 2: POLISH
-ʒ̂ltɨː > ʒltɨː	Loss of pitch accent
 ʒltɨː > ʒltˈɨː	Stress fixed on penultimate syllable
 ʒltˈɨː > ʒltˈɨ	Loss of vowel length
 ʒltˈɨ > ʒɫtˈɨ	/l/ -> /ɫ/
@@ -413,12 +410,11 @@ dˈobrɨ > dˈɔbrɨ	/o/ -> /ɔ/
 dˈɔbrɨ		Final form
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
-	>POLISH: /dvˈa/ <dwa> (3 changes)
+	>POLISH: /dvˈa/ <dwa> (2 changes)
 dŭ̂va		Etymon
 STAGE 1: WEST SLAVIC
-dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
+dŭ̂va > dva	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-d̂va > dva	Loss of pitch accent
 dva > dvˈa	Stress fixed on penultimate syllable
 dvˈa		Final form
 

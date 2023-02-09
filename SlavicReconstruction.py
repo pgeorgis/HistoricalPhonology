@@ -30,11 +30,21 @@ def HavliksLaw(word):
 
     return weak, strong
 
-def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', exception=None, exc_repl=None):
+def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', remove_accent=False, exception=None, exc_repl=None):
     if type in ('WEAK', 'STRONG'):
         weak, strong = HavliksLaw(form)
         original = form[:]
         form = list(form)
+
+        if remove_accent:
+            def remove_accent(form, i):
+                try:
+                    if re.search('[̀́̂̌]', form[i+1]):
+                        form[i+1] = ''
+                except IndexError:
+                    pass
+                return form
+
         if type == 'WEAK':
             assert weak_front is not None
             assert weak_back is not None
@@ -42,8 +52,12 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                 form[i-1] = ''
                 if form[i] == 'i':
                     form[i] = weak_front
+                    if remove_accent:
+                        form = remove_accent(form, i)
                 else: # form[i] == 'u'
                     form[i] = weak_back
+                    if remove_accent:
+                        form = remove_accent(form, i)
         else: # type == 'STRONG'
             assert strong_front is not None
             assert strong_back is not None
@@ -51,8 +65,12 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                 form[i-1] = ''
                 if form[i] == 'i':
                     form[i] = strong_front
+                    if remove_accent:
+                        form = remove_accent(form, i)
                 else: # form[i] == 'u'
                     form[i] = strong_back 
+                    if remove_accent:
+                        form = remove_accent(form, i)
         form = ''.join(form)           
     
     elif type == 'ALL':
@@ -231,7 +249,7 @@ def CommonSlavic(word, pos=''):
     # Illegal sequences
     word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ -> /ʦ/')
     # Disallow palatalized stops before a liquid
-    word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in /Cr/ clusters')
+    word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
@@ -952,7 +970,7 @@ def WestSlavic(word):
     word.sub('(?<!^)mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/ word medially')
 
     # Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
     # Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
@@ -964,6 +982,9 @@ def WestSlavic(word):
 
 def CzechSlovak(word):
     word.set_stage('Czech-Slovak')
+
+    # Syllabification of /r, l/ between consonants, or after a consonant word finally
+    word.set_rule(patterns=[r'([^aeɛiɨoɔũ])([lɫr])(?=$|[^ˈaeɛiɨoɔũʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')

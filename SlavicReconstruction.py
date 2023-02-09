@@ -431,6 +431,13 @@ def Belarusian(word):
         description='/o/ -> /ɵ/ after palatal consonants'
     )
 
+    # Palatal assibilation
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
+    )
+
     # /ɣ/ -> /ʁ/
     word.sub('ɣ(?!ʲ)', 'ʁ')
     word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')

@@ -297,7 +297,7 @@ def EastSlavic(word):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[szʃʒ]ʲ[fv]ʲ'], 
         description='Regressive palatalization assimilation'
     )
 

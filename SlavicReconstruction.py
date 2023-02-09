@@ -365,20 +365,23 @@ def Russian(word):
     # /ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 
-    # /æ/ backed to /a/ if not surrounded by palatals on both sides
-    word.multisub(
-        patterns=[r'(?<=[^ʲjɕʨˈ])ˈæ', r'ˈæ(?![jɕʨ]|.ʲ)'],
-        repls=[r'a', 'ˈa'],
-        description='/æ/ backed to /a/ if not surrounded by palatals on both sides'
-    )
-
     # /ʧ/ becomes soft /ʨ/
     word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
 
+    # /s(ʲ)ʨ/ -> /ɕː/
+    word.sub('sʲ?ʨ', 'ɕː', description='/s(ʲ)ʨ/ -> /ɕː/')
+
+    # /æ/ backed to /a/ if not surrounded by palatals on both sides
+    word.set_rule(
+        patterns=[r'([^ʲjɕʨˈ(ɕː)])ˈæ', r'ˈæ(?![jɕʨ]|.ʲ)'],
+        repls=[r'\1ˈa', 'ˈa'],
+        description='/æ/ backed to /a/ if not surrounded by palatals on both sides'
+    )
+
     # Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<![ˈʦ])[æieɛ]', '(?<!ˈ)[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
-        repls=['ɪ', 'ə', 'ʊ', 'ɐ'],
+        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e', '(?<![ˈj])[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        repls=['ɪ', 'ɪ', 'ə', 'ʊ', 'ɐ'],
         description='Unstressed vowel reduction'
     )
 

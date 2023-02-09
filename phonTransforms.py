@@ -274,7 +274,7 @@ devoice_dict = {
     }
 def finalDevoicing(word, phones, devoice_dict=devoice_dict):
     for phone in phones:
-        word = re.sub(f'{phone}$', devoice_dict[phone], word)
+        word = re.sub(f'{phone}ʲ?$', devoice_dict[phone], word)
     return word
 
 def shiftStress(word, n_syl, type='PRIMARY'):

@@ -1,4 +1,4 @@
-POLISH: 65.0% [39/60] (average 7.6 changes)
+POLISH: 66.7% [40/60] (average 7.6 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -58,15 +58,6 @@ krǎːva > kraːva	Loss of pitch accent
 kraːva > krˈaːva	Stress fixed on penultimate syllable
 krˈaːva > krˈava	Loss of vowel length
 krˈava		Final form
-
-"BLOOD_1": /krɨ̂ː/ <kry̑>
-	>POLISH: */krˈɨ/ - /krˈɛf/ <krew>
-krɨ̂ː		Etymon
-STAGE 1: POLISH
-krɨ̂ː > krɨː	Loss of pitch accent
-krɨː > krˈɨː	Stress fixed on penultimate syllable
-krˈɨː > krˈɨ	Loss of vowel length
-krˈɨ		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>POLISH: */lˈɔt/ - /lˈut/ <lód>
@@ -554,6 +545,20 @@ kˈosʲtʲ > kˈosʲʨ	Palatalization strengthening: /tʲ/ -> /ʨ/
 kˈosʲʨ > kˈoɕʨ	Palatalization strengthening: /sʲ/ -> /ɕ/
 kˈoɕʨ > kˈɔɕʨ	/o/ -> /ɔ/
 kˈɔɕʨ		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>POLISH: /krˈɛf/ <krew> (6 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+krŭ̂vʲ > krŭ̂f	Final obstruent devoicing
+STAGE 3: POLISH
+krŭ̂f > krŭf	Loss of pitch accent
+krŭf > krˈŭf	Stress fixed on penultimate syllable
+krˈŭf > krˈɛf	Strong yers /ĭ, ŭ/ -> /ɛ/
+krˈɛf		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>POLISH: /kfjˈat/ <kwiat> (9 changes)

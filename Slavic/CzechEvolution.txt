@@ -1,4 +1,4 @@
-CZECH: 41.3% [26/63] (average 6.1 changes)
+CZECH: 42.9% [27/63] (average 6.2 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -151,16 +151,6 @@ korʲɛːɲ > kˈorʲɛːɲ	Stress fixed on first syllable
 kˈorʲɛːɲ > kˈor̝ɛːɲ	/rʲ/ -> /r̝/
 kˈor̝ɛːɲ > kˈor̝ɛɲ	Reflex of yat /ɛː/ -> /ɛ/
 kˈor̝ɛɲ		Final form
-
-"BLOOD_1": /krɨ̂ː/ <kry̑>
-	>CZECH: */krˈiː/ - /krˈɛf/ <krev>
-krɨ̂ː		Etymon
-STAGE 1: CZECH-SLOVAK
-krɨ̂ː > krîː	/ɨ/ -> /i/
-STAGE 2: CZECH
-krîː > kriː	Loss of other pitch accents
-kriː > krˈiː	Stress fixed on first syllable
-krˈiː		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>CZECH: */kvˈiːt/ - /kvjˈɛt/ <květ>
@@ -686,6 +676,22 @@ krʲiːdlo > krʲˈiːdlo	Stress fixed on first syllable
 krʲˈiːdlo > kr̝ˈiːdlo	/rʲ/ -> /r̝/
 kr̝ˈiːdlo > kr̝̊ˈiːdlo	Voicing assimilation
 kr̝̊ˈiːdlo		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>CZECH: /krˈɛf/ <krev> (7 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+krŭ̂vʲ > krŭ̂f	Final obstruent devoicing
+STAGE 3: CZECH-SLOVAK
+krŭ̂f > krêf	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 4: CZECH
+krêf > kref	Loss of other pitch accents
+kref > krˈef	Stress fixed on first syllable
+krˈef > krˈɛf	/e, æ/ -> /ɛ/
+krˈɛf		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>CZECH: /lˈɛt/ <led> (7 changes)

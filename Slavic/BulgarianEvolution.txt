@@ -1,4 +1,4 @@
-BULGARIAN: 68.3% [43/63] (average 6.4 changes)
+BULGARIAN: 69.8% [44/63] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -96,19 +96,6 @@ kǒɲ > kˈoɲ	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
 kˈoɲ > kˈɔɲ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 kˈɔɲ		Final form
-
-"BLOOD_1": /krɨ̂ː/ <kry̑>
-	>BULGARIAN: */krˈi/ - /krˈɤf/ <кръв>
-krɨ̂ː		Etymon
-STAGE 1: SOUTH SLAVIC
-krɨ̂ː > krîː	/ɨ/ -> /i/
-krîː > krʲîː	Palatalization before front vowels
-STAGE 2: SOUTHEAST SLAVIC
-krʲîː > krʲˈiː	Pitch accent becomes stress accent
-krʲˈiː > krʲˈi	Loss of vowel length
-STAGE 3: BULGARIAN
-krʲˈi > krˈi	Loss of palatalization except before stressed yat <ě> or /j/
-krˈi		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>BULGARIAN: */mlɛkˈɔ/ - /mlʲˈako/ <мляко>
@@ -452,6 +439,20 @@ STAGE 4: BULGARIAN
 krʲilˈo > kriɫˈo	Loss of palatalization except before stressed yat <ě> or /j/
 kriɫˈo > kriɫˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 kriɫˈɔ		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>BULGARIAN: /krˈɤf/ <кръв> (5 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+krŭ̂vʲ > krˈŭvʲ	Pitch accent becomes stress accent
+krˈŭvʲ > krˈŭf	Final obstruent devoicing
+STAGE 4: BULGARIAN
+krˈŭf > krˈɤf	Strong yers /ĭ, ŭ/ -> /ɤ/
+krˈɤf		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>BULGARIAN: /ʦvʲˈat/ <цвят> (7 changes)

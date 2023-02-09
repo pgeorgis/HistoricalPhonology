@@ -312,7 +312,6 @@ def EastSlavic(word):
     # Pleophony: (R = /r/ or /l/)
     # CoRC -> CoRoC
     # CeRC -> CeReC
-    # In 
     word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC -> CoroC')
     word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC -> CerʲeC')
     word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC -> ColoC')
@@ -365,6 +364,13 @@ def Russian(word):
 
     # /ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
+
+    # /æ/ backed to /a/ if not surrounded by palatals on both sides
+    word.multisub(
+        patterns=[r'(?<=[^ʲjɕʨˈ])ˈæ', r'ˈæ(?![jɕʨ]|.ʲ)'],
+        repls=[r'a', 'ˈa'],
+        description='/æ/ backed to /a/ if not surrounded by palatals on both sides'
+    )
 
     # /ʧ/ becomes soft /ʨ/
     word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')

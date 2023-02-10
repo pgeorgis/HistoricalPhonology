@@ -1,4 +1,4 @@
-BULGARIAN: 69.8% [44/63] (average 6.4 changes)
+BULGARIAN: 71.4% [45/63] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -112,24 +112,6 @@ STAGE 4: BULGARIAN
 mʲlʲɛkˈo > mlɛkˈo	Loss of palatalization except before stressed yat <ě> or /j/
 mlɛkˈo > mlɛkˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 mlɛkˈɔ		Final form
-
-"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
-	>BULGARIAN: */mʲˈasɛʦ/ - /mˈɛsɛʦ/ <месец>
-mɛˀsẽːʦĭ		Etymon
-STAGE 1: COMMON SLAVIC
-mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
-mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-mʲɛ̌sʲẽːʦ > mʲˈɛsʲẽːʦ	Pitch accent becomes stress accent
-mʲˈɛsʲẽːʦ > mʲˈɛsʲẽʦ	Loss of vowel length
-mʲˈɛsʲẽʦ > mʲˈɛsʲeʦ	Vowel denasalization: /ẽ/ -> /e/
-STAGE 4: BULGARIAN
-mʲˈɛsʲeʦ > mʲˈɛseʦ	Loss of palatalization except before stressed yat <ě> or /j/
-mʲˈɛseʦ > mʲˈaseʦ	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-mʲˈaseʦ > mʲˈasɛʦ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-mʲˈasɛʦ		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>BULGARIAN: */nˈɔɡɐt/ - /nˈɔkɐt/ <нокът>
@@ -266,7 +248,7 @@ bʲɛ̌ːl > bʲˈɛːl	Pitch accent becomes stress accent
 bʲˈɛːl > bʲˈɛl	Loss of vowel length
 STAGE 4: BULGARIAN
 bʲˈɛl > bʲˈɛɫ	Loss of palatalization except before stressed yat <ě> or /j/
-bʲˈɛɫ > bʲˈaɫ	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+bʲˈɛɫ > bʲˈaɫ	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 bʲˈaɫ		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
@@ -372,7 +354,7 @@ kolɛ̌no > kolʲɛ̌no	Palatalization before front vowels
 STAGE 2: SOUTHEAST SLAVIC
 kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
-kolʲˈɛno > kolʲˈano	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+kolʲˈɛno > kolʲˈano	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 kolʲˈano		Final form
 
 "BARK_1": /korǎ/ <korà>
@@ -468,7 +450,7 @@ STAGE 3: SOUTHEAST SLAVIC
 ʦvʲɛ̂ːt > ʦvʲˈɛːt	Pitch accent becomes stress accent
 ʦvʲˈɛːt > ʦvʲˈɛt	Loss of vowel length
 STAGE 4: BULGARIAN
-ʦvʲˈɛt > ʦvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ʦvʲˈɛt > ʦvʲˈat	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 ʦvʲˈat		Final form
 
 "FLOWERS_1": /kvɛ̂tĭje/ <kvě̏tьje>
@@ -511,7 +493,7 @@ lɛ̌to > lʲɛ̌to	Palatalization before front vowels
 STAGE 2: SOUTHEAST SLAVIC
 lʲɛ̌to > lʲˈɛto	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
-lʲˈɛto > lʲˈato	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+lʲˈɛto > lʲˈato	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 lʲˈato		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
@@ -527,6 +509,24 @@ lʲˈiːst > lʲˈist	Loss of vowel length
 STAGE 4: BULGARIAN
 lʲˈist > lˈist	Loss of palatalization except before stressed yat <ě> or /j/
 lˈist		Final form
+
+"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
+	>BULGARIAN: /mˈɛsɛʦ/ <месец> (9 changes)
+mɛˀsẽːʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲɛ̌sʲẽːʦ > mʲˈɛsʲẽːʦ	Pitch accent becomes stress accent
+mʲˈɛsʲẽːʦ > mʲˈɛsʲẽʦ	Loss of vowel length
+mʲˈɛsʲẽʦ > mʲˈɛsʲeʦ	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: BULGARIAN
+mʲˈɛsʲeʦ > mʲˈɛseʦ	Loss of palatalization except before stressed yat <ě> or /j/
+mʲˈɛseʦ > mˈɛseʦ	Loss of remaining palatalization except before stressed /a/
+mˈɛseʦ > mˈɛsɛʦ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+mˈɛsɛʦ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>BULGARIAN: /mɛsˈɔ/ <месо> (8 changes)

@@ -622,8 +622,9 @@ def Bulgarian(word):
     # /c/ -> /ʧ/ -> /ʃt/
     word.sub('c', 'ʃt', description='/c/ -> /ʧ/ -> /ʃt/')
 
-    # Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a (copied from Polish)
-    word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    # /ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable
+    #word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    word.sub(r'ˈɛː?(?=([^aeɛioɔuˈ]ʲ?)+($|[^eɛiʲ]))', r'ˈa', description='/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a')
 
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')

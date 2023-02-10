@@ -1,4 +1,4 @@
-CZECH: 42.9% [27/63] (average 6.2 changes)
+CZECH: 41.8% [28/67] (average 6.2 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -71,6 +71,42 @@ STAGE 4: CZECH
 ɟˈevjæc > ɟˈevjæt	Depalatalization of word-final obstruents: /c/ -> /t/
 ɟˈevjæt > ɟˈɛvjɛt	/e, æ/ -> /ɛ/
 ɟˈɛvjɛt		Final form
+
+"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
+	>CZECH: */dˈl̩ɦiː/ - /dlˈou̯ɦiː/ <dlouhý>
+dĭˀlɡŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲĭ̌lɡŭjĭ > dʲlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲlɡŭj > dlɡŭj	Plosives lose palatalization in clusters with liquids
+dlɡŭj > dlɡɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+dlɡɨː > dl̩ɡɨː	Syllabification of /r, l/
+dl̩ɡɨː > dl̩ɡiː	/ɨ/ -> /i/
+dl̩ɡiː > dl̩ɦiː	/ɡ/ -> /ɦ/
+STAGE 4: CZECH
+dl̩ɦiː > dˈl̩ɦiː	Stress fixed on first syllable
+dˈl̩ɦiː		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>CZECH: */jˈɛɟɪɛn/ - /jˈɛdɛn/ <jeden>
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jedʲǐnŭ > jedʲǐn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+jedʲǐn > jeɟǐn	Palatalization strengthening: /dʲ/ -> /ɟ/
+STAGE 4: CZECH
+jeɟǐn > jeɟin	Loss of other pitch accents
+jeɟin > jˈeɟin	Stress fixed on first syllable
+jˈeɟin > jˈeɟɪn	Short /i/ -> /ɪ/
+jˈeɟɪn > jˈeɟɪen	Fleeting vowel epenthesis: CN# -> CeN#
+jˈeɟɪen > jˈɛɟɪɛn	/e, æ/ -> /ɛ/
+jˈɛɟɪɛn		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>CZECH: */jˈɛzɪk/ - /jˈazɪk/ <jazyk>
@@ -387,6 +423,24 @@ STAGE 2: CZECH
 ruːkǎ > ruːka	Loss of other pitch accents
 ruːka > rˈuːka	Stress fixed on first syllable
 rˈuːka		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>CZECH: */sˈɛɟɛm/ - /sˈɛdm̩/ <sedm>
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
+sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲědʲmʲ > sʲědʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: CZECH-SLOVAK
+sʲědʲemʲ > sʲěɟemʲ	Palatalization strengthening: /dʲ/ -> /ɟ/
+STAGE 4: CZECH
+sʲěɟemʲ > sʲeɟemʲ	Loss of other pitch accents
+sʲeɟemʲ > sʲˈeɟemʲ	Stress fixed on first syllable
+sʲˈeɟemʲ > sˈeɟem	Loss of palatalization elsewhere
+sˈeɟem > sˈɛɟɛm	/e, æ/ -> /ɛ/
+sˈɛɟɛm		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>CZECH: */sˈol/ - /sˈuːl/ <sůl>
@@ -708,6 +762,16 @@ lʲet > lʲˈet	Stress fixed on first syllable
 lʲˈet > lˈet	Loss of palatalization elsewhere
 lˈet > lˈɛt	/e, æ/ -> /ɛ/
 lˈɛt		Final form
+
+"SEA_1": /môrʲe/ <mȍře>
+	>CZECH: /mˈor̝ɛ/ <moře> (4 changes)
+môrʲe		Etymon
+STAGE 1: CZECH
+môrʲe > morʲe	Loss of other pitch accents
+morʲe > mˈorʲe	Stress fixed on first syllable
+mˈorʲe > mˈor̝e	/rʲ/ -> /r̝/
+mˈor̝e > mˈor̝ɛ	/e, æ/ -> /ɛ/
+mˈor̝ɛ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>CZECH: /ˈoɦɛɲ/ <oheň> (8 changes)

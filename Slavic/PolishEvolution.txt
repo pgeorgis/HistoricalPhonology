@@ -1,4 +1,4 @@
-POLISH: 66.7% [40/60] (average 7.6 changes)
+POLISH: 64.1% [41/64] (average 7.6 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -30,6 +30,38 @@ STAGE 3: POLISH
 ʧrnˈɨː > ʧrnˈɨ	Loss of vowel length
 ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂrnˈɨ		Final form
+
+"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
+	>POLISH: */dwɡˈɨ/ - /dwˈuɡʲi/ <długi>
+dĭˀlɡŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲĭ̌lɡŭjĭ > dʲlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲlɡŭj > dlɡŭj	Plosives lose palatalization in clusters with liquids
+dlɡŭj > dlɡɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+dlɡɨː > dlɡˈɨː	Stress fixed on penultimate syllable
+dlɡˈɨː > dlɡˈɨ	Loss of vowel length
+dlɡˈɨ > dɫɡˈɨ	/l/ -> /ɫ/
+dɫɡˈɨ > dwɡˈɨ	/ɫ/ -> /w/
+dwɡˈɨ		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>POLISH: */jˈɛʥin/ - /jˈɛdɛn/ <jeden>
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jedʲǐnŭ > jedʲǐn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+jedʲǐn > jedʲin	Loss of pitch accent
+jedʲin > jˈedʲin	Stress fixed on penultimate syllable
+jˈedʲin > jˈeʥin	Palatalization strengthening: /dʲ/ -> /ʥ/
+jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
+jˈɛʥin		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>POLISH: */ɡwˈava/ - /ɡwˈɔva/ <głowa>
@@ -214,6 +246,24 @@ rˈõːka > rˈõka	Loss of vowel length
 rˈõka > rˈɔ̃ka	/o/ -> /ɔ/
 rˈɔ̃ka > rˈɔŋka	ṼC -> VNC
 rˈɔŋka		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>POLISH: */ɕˈɛʥɛm/ - /ɕˈɛdɛm/ <siedem>
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
+sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲědʲmʲ > sʲědʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: POLISH
+sʲědʲemʲ > sʲedʲemʲ	Loss of pitch accent
+sʲedʲemʲ > sʲˈedʲemʲ	Stress fixed on penultimate syllable
+sʲˈedʲemʲ > sʲˈeʥemʲ	Palatalization strengthening: /dʲ/ -> /ʥ/
+sʲˈeʥemʲ > ɕˈeʥemʲ	Palatalization strengthening: /sʲ/ -> /ɕ/
+ɕˈeʥemʲ > ɕˈeʥem	Loss of palatalization elsewhere
+ɕˈeʥem > ɕˈɛʥɛm	/e/ -> /ɛ/
+ɕˈɛʥɛm		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>POLISH: */sˈɔl/ - /sˈul/ <sól>
@@ -621,6 +671,17 @@ mjˈẽso > mjˈɛ̃so	/e/ -> /ɛ/
 mjˈɛ̃so > mjˈɛ̃sɔ	/o/ -> /ɔ/
 mjˈɛ̃sɔ > mjˈɛw̃sɔ	Nasal diphthongization: Ṽ -> Vw̃
 mjˈɛw̃sɔ		Final form
+
+"SEA_1": /môrʲe/ <mȍře>
+	>POLISH: /mˈɔʐɛ/ <morze> (5 changes)
+môrʲe		Etymon
+STAGE 1: POLISH
+môrʲe > morʲe	Loss of pitch accent
+morʲe > mˈorʲe	Stress fixed on penultimate syllable
+mˈorʲe > mˈoʐe	Palatalization strengthening: /rʲ/ -> /ʐ/
+mˈoʐe > mˈoʐɛ	/e/ -> /ɛ/
+mˈoʐɛ > mˈɔʐɛ	/o/ -> /ɔ/
+mˈɔʐɛ		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>POLISH: /ˈɔɡʲɛɲ/ <ogień> (8 changes)

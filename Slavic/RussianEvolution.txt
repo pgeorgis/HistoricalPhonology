@@ -1,4 +1,4 @@
-RUSSIAN: 87.1% [54/62] (average 6.4 changes)
+RUSSIAN: 81.8% [54/66] (average 6.4 changes)
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -9,6 +9,35 @@ dˈŭva > dˈva	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUSSIAN
 dˈva > dˈvə	Unstressed vowel reduction
 dˈvə		Final form
+
+"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
+	>RUSSIAN: */dˈoɫʲɡʲɪj/ - /dˈoɫɡʲɪj/ <долгий>
+dĭˀlɡŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲĭ̌lɡŭjĭ > dʲˈĭlɡŭjĭ	Pitch accent becomes stress accent
+dʲˈĭlɡŭjĭ > dʲˈlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲˈlɡŭj > dˈolɡŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+dˈolɡŭj > dˈolɡɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+dˈolɡɨj > dˈoɫɡɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: RUSSIAN
+dˈoɫɡɨj > dˈoɫɡʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+dˈoɫɡʲij > dˈoɫʲɡʲij	Regressive palatalization assimilation
+dˈoɫʲɡʲij > dˈoɫʲɡʲɪj	Unstressed vowel reduction
+dˈoɫʲɡʲɪj		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>RUSSIAN: */jedʲˈin/ - /ɐdʲˈin/ <один>
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
+jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
+jedʲˈin		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>RUSSIAN: */jˈezʲɪrə/ - /ˈozʲɪrə/ <озеро>
@@ -36,6 +65,15 @@ STAGE 3: RUSSIAN
 krʲiɫˈo > krʲɪɫˈo	Unstressed vowel reduction
 krʲɪɫˈo		Final form
 
+"SEA_1": /môrʲe/ <mȍře>
+	>RUSSIAN: */mˈorʲɪ/ - /mˈorʲe/ <море>
+môrʲe		Etymon
+STAGE 1: EAST SLAVIC
+môrʲe > mˈorʲe	Pitch accent becomes stress accent
+STAGE 2: RUSSIAN
+mˈorʲe > mˈorʲɪ	Unstressed vowel reduction
+mˈorʲɪ		Final form
+
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>RUSSIAN: */ˈobəɫək/ - /ˈobɫəkə/ <облоко>
 ôbolkŭ		Etymon
@@ -57,6 +95,20 @@ ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 ˈosʲmʲ		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>RUSSIAN: */sʲˈɵdˈomʲ/ - /sʲˈemʲ/ <семь>
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
+sʲˈedmʲĭ > sʲˈedmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲˈedmʲ > sʲˈedˈomʲ	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+STAGE 3: NORTHEAST SLAVIC
+sʲˈedˈomʲ > sʲˈodˈomʲ	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+sʲˈodˈomʲ > sʲˈɵdˈomʲ	/o/ -> /ɵ/ after palatal consonants
+sʲˈɵdˈomʲ		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>RUSSIAN: */sˈuxɨj/ - /sʊxˈoj/ <сухой>

@@ -290,7 +290,7 @@ def EastSlavic(word):
 
     # Loss of vowel length, becomes stress in unaccented words (unsure)
     if word.accent == 'UNACCENTED':
-        word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː', r'ˈ\1ː', description='Long vowels acquire stress in unaccented words')
+        word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː(?!.*ˈ)', r'ˈ\1ː', description='Long vowels acquire stress in unaccented words')
     word.sub('ː', '', description='Loss of vowel length')
 
     # Set regressive palatalization assimilation rule

@@ -1,4 +1,4 @@
-ŠTOKAVIAN: 60.3% [38/63] (average 5.1 changes)
+ŠTOKAVIAN: 58.2% [39/67] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>ŠTOKAVIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -56,6 +56,40 @@ d̂va > d̂ʋa	/v/ -> /ʋ/
 STAGE 3: ŠTOKAVIAN
 d̂ʋa > d̂ʋâ	Falling tones added to unaccented monosyllabic words
 d̂ʋâ		Final form
+
+"LONG_1": /dĭˀlɡŭ/ <dь̀lgъ>
+	>ŠTOKAVIAN: */dûːɡ/ - /dûɡ/ <dȕg>
+dĭˀlɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭ > dĭ̌lɡŭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭ > dʲĭ̌lɡŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+dʲĭ̌lɡŭ > dʲĭ̌lɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+dʲĭ̌lɡ > dʲə̌lɡ	Strong yers /ĭ, ŭ/ -> /ə/
+dʲə̌lɡ > də̌lɡ	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: ŠTOKAVIAN
+də̌lɡ > də̂lɡ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+də̂lɡ > dâlɡ	Strong yer reflex /ə/ -> /a/
+STAGE 5: STANDARD CROATIAN
+dâlɡ > dâwɡ	/l/ -> /w/ in syllable coda
+dâwɡ > dûːɡ	/Vw/ -> /uː/
+dûːɡ		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>ŠTOKAVIAN: */jědin/ - /jědan/ <jèdan>
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+jedʲǐnŭ > jedʲǐn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+jedʲǐn > jedǐn	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: ŠTOKAVIAN
+jedǐn > jedîn	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+jedîn > jědin	Neo-Štokavian shift: non-initial accents are retracted and become rising
+jědin		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>ŠTOKAVIAN: */jěːzik/ - /jězik/ <jèzik>
@@ -170,6 +204,13 @@ mlʲɛ̌ːko > mʎɛ̌ːko	Palatal fortition: /lʲ/ -> /ʎ/
 STAGE 5: STANDARD CROATIAN
 mʎɛ̌ːko > mʎěːko	Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/
 mʎěːko		Final form
+
+"SEA_1": /môrʲe/ <mȍře>
+	>ŠTOKAVIAN: */môre/ - /môːre/ <mȏre>
+môrʲe		Etymon
+STAGE 1: SOUTHWEST SLAVIC
+môrʲe > môre	Loss of palatalization except medial /lʲ, nʲ/
+môre		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>ŠTOKAVIAN: */nôɡat/ - /nôkat/ <nȍkat>
@@ -680,6 +721,20 @@ rʲǐba > rǐba	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 3: ŠTOKAVIAN
 rǐba > rîba	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 rîba		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>ŠTOKAVIAN: /sêdam/ <sȅdam> (5 changes)
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sʲědmʲĭ > sʲědmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+sʲědmʲ > sědm	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: ŠTOKAVIAN
+sědm > sědam	Fleeting vowel epenthesis to break up consonant clusters
+sědam > sêdam	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+sêdam		Final form
 
 "OLD_1": /staˀrŭ/ <sta̋rъ>
 	>ŠTOKAVIAN: /stâr/ <stȁr> (3 changes)

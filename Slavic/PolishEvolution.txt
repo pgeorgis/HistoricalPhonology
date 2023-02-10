@@ -1,4 +1,4 @@
-POLISH: 64.1% [41/64] (average 7.6 changes)
+POLISH: 65.2% [45/69] (average 7.7 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -62,6 +62,23 @@ jedʲin > jˈedʲin	Stress fixed on penultimate syllable
 jˈedʲin > jˈeʥin	Palatalization strengthening: /dʲ/ -> /ʥ/
 jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
 jˈɛʥin		Final form
+
+"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
+	>POLISH: */ɡwˈatkɨ/ - /ɡwˈatkʲi/ <gładki>
+ɡlaˀdŭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡlǎdŭkŭjĭ > ɡlǎdkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǎdkŭj > ɡlǎtkŭj	Regressive voicing assimilation
+ɡlǎtkŭj > ɡlǎtkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+ɡlǎtkɨː > ɡlatkɨː	Loss of pitch accent
+ɡlatkɨː > ɡlˈatkɨː	Stress fixed on penultimate syllable
+ɡlˈatkɨː > ɡlˈatkɨ	Loss of vowel length
+ɡlˈatkɨ > ɡɫˈatkɨ	/l/ -> /ɫ/
+ɡɫˈatkɨ > ɡwˈatkɨ	/ɫ/ -> /w/
+ɡwˈatkɨ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>POLISH: */ɡwˈava/ - /ɡwˈɔva/ <głowa>
@@ -801,6 +818,41 @@ rɨ̌ba > rɨba	Loss of pitch accent
 rɨba > rˈɨba	Stress fixed on penultimate syllable
 rˈɨba		Final form
 
+"SIX_1": /ʃêːstĭ/ <šȇstь>
+	>POLISH: /ʂˈɛɕʨ/ <sześć> (10 changes)
+ʃêːstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʃêːstʲĭ > ʃêːsʲtʲĭ	Regressive palatalization assimilation
+ʃêːsʲtʲĭ > ʃêːsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+ʃêːsʲtʲ > ʃeːsʲtʲ	Loss of pitch accent
+ʃeːsʲtʲ > ʃˈeːsʲtʲ	Stress fixed on penultimate syllable
+ʃˈeːsʲtʲ > ʃˈesʲtʲ	Loss of vowel length
+ʃˈesʲtʲ > ʃˈesʲʨ	Palatalization strengthening: /tʲ/ -> /ʨ/
+ʃˈesʲʨ > ʃˈeɕʨ	Palatalization strengthening: /sʲ/ -> /ɕ/
+ʃˈeɕʨ > ʂˈeɕʨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʂˈeɕʨ > ʂˈɛɕʨ	/e/ -> /ɛ/
+ʂˈɛɕʨ		Final form
+
+"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
+	>POLISH: /ɕɲˈɛk/ <śnieg> (9 changes)
+snɛ̂ːɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
+sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲnʲɛ̂ːɡ > sʲnʲɛ̂ːk	Final obstruent devoicing
+STAGE 3: POLISH
+sʲnʲɛ̂ːk > sʲnʲɛːk	Loss of pitch accent
+sʲnʲɛːk > sʲnʲˈɛːk	Stress fixed on penultimate syllable
+sʲnʲˈɛːk > sʲnʲˈɛk	Loss of vowel length
+sʲnʲˈɛk > ɕnʲˈɛk	Palatalization strengthening: /sʲ/ -> /ɕ/
+ɕnʲˈɛk > ɕɲˈɛk	Palatalization strengthening: /nʲ/ -> /ɲ/
+ɕɲˈɛk		Final form
+
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>POLISH: /stˈarɨ/ <stary> (6 changes)
 staˀrŭjĭ		Etymon
@@ -848,6 +900,21 @@ sʲʧʲˈẽsʲʨe > ɕʧʲˈẽɕʨe	Palatalization strengthening: /sʲ/ -> /ɕ
 ʂʈ͡ʂˈɛ̃ɕʨɛ > ʂʈ͡ʂˈɛɲɕʨɛ	ṼC -> VNC
 ʂʈ͡ʂˈɛɲɕʨɛ		Final form
 
+"BODY_1": /tɛ̂ːlo/ <tě̑lo>
+	>POLISH: /ʨˈawɔ/ <ciało> (8 changes)
+tɛ̂ːlo		Etymon
+STAGE 1: COMMON SLAVIC
+tɛ̂ːlo > tʲɛ̂ːlo	Palatalization before front vowels
+STAGE 2: POLISH
+tʲɛ̂ːlo > tʲɛːlo	Loss of pitch accent
+tʲɛːlo > tʲˈɛːlo	Stress fixed on penultimate syllable
+tʲˈɛːlo > tʲˈalo	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+tʲˈalo > tʲˈaɫo	/l/ -> /ɫ/
+tʲˈaɫo > tʲˈawo	/ɫ/ -> /w/
+tʲˈawo > ʨˈawo	Palatalization strengthening: /tʲ/ -> /ʨ/
+ʨˈawo > ʨˈawɔ	/o/ -> /ɔ/
+ʨˈawɔ		Final form
+
 "WARM_2": /těplŭjĭ/ <tèplъjь>
 	>POLISH: /ʨˈɛpwɨ/ <ciepły> (10 changes)
 těplŭjĭ		Etymon
@@ -893,6 +960,21 @@ uːxo > ˈuːxo	Stress fixed on penultimate syllable
 ˈuːxo > ˈuxo	Loss of vowel length
 ˈuxo > ˈuxɔ	/o/ -> /ɔ/
 ˈuxɔ		Final form
+
+"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
+	>POLISH: /vjˈatr/ <wiatr> (7 changes)
+vɛˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
+vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+vʲɛ̌tr > vʲɛtr	Loss of pitch accent
+vʲɛtr > vʲˈɛtr	Stress fixed on penultimate syllable
+vʲˈɛtr > vʲˈatr	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+vʲˈatr > vjˈatr	Labial Cʲ -> Cj
+vjˈatr		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>POLISH: /ʑɛlˈɔnɨ/ <zielony> (11 changes)

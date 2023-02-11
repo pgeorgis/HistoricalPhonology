@@ -1,10 +1,9 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, load_reconstruction_file, test_forms
+from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, degeminate
 
-#%%
-def ProtoRomance(word, pos=''):
+def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('Vulgar Latin/Proto-Romance')
 
@@ -87,7 +86,7 @@ def ProtoRomance(word, pos=''):
     return word
 
 
-def ContinentalRomance(word):
+def ContinentalRomance(word, **kwargs):
     word.set_stage('Continental Romance')
 
     #/kl, ɡl/ -> /kʎ, ɡʎ/
@@ -108,7 +107,7 @@ def ContinentalRomance(word):
 
     return word 
 
-def ItaloWesternRomance(word, italy=False):
+def ItaloWesternRomance(word, regions=[], **kwargs):
     
     word.set_stage('Italo-Western Romance')
 
@@ -125,7 +124,7 @@ def ItaloWesternRomance(word, italy=False):
     #/pl, fl/ -> /pʎ, fʎ/ everywhere
     word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ -> /pʎ, fʎ/')
     #In languages of the Italy region (Gallo-Italic, Venetian, Italo-Romance, but not Rhaeto-Romance) additionally /bl/ -> /bʎ/
-    if italy:
+    if 'Italy' in regions:
         word.sub('(?<=b)l', 'ʎ', description='Italian region: /bl/ -> /bʎ/')
 
     #Palatalization before /j/: /s, z/ -> /sʲ, zʲ/
@@ -154,7 +153,7 @@ def ItaloWesternRomance(word, italy=False):
 
     return word
 
-def WesternRomance(word, italy=False):
+def WesternRomance(word, regions=[], **kwargs):
     
     word.set_stage('Western Romance')
 
@@ -253,7 +252,7 @@ def WesternRomance(word, italy=False):
     )
 
     #Word-initial epenthesis /sC/ -> /esC/
-    if not italy:
+    if 'Italy' not in regions:
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
 
     #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
@@ -268,7 +267,7 @@ def WesternRomance(word, italy=False):
     return word
 
 
-def GalloRomance(word, ligurian=False):
+def GalloRomance(word, regions=[], **kwargs):
     
     word.set_stage('Gallo-Romance')
 
@@ -330,7 +329,7 @@ def GalloRomance(word, ligurian=False):
 
     #Loss of final unstressed vowels except /a/
     #Occurs in all Gallo-Romance EXCEPT Ligurian
-    if not ligurian:
+    if 'Liguria' not in regions:
         word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
         if word.pos == 'NOUN' or word.pos == 'ADJ':
             # /o/ also lost before plural suffix /-s/
@@ -393,7 +392,7 @@ def GalloRomance(word, ligurian=False):
     
     return word
 
-def IberianRomance(word):
+def IberianRomance(word, **kwargs):
     
     word.set_stage('Ibero-Romance')
 
@@ -548,7 +547,7 @@ def IberianRomance(word):
     return word
 
 
-def Spanish(word):
+def Iberian2Spanish(word, **kwargs):
     #OLD SPANISH
     word.set_stage('Old Spanish')
 
@@ -757,7 +756,7 @@ def Spanish(word):
     return word
 
 
-def GalicianPortuguese(word):
+def Iberian2GalicianPortuguese(word, **kwargs):
     
     word.set_stage('Galician-Portuguese')
 
@@ -867,7 +866,7 @@ def GalicianPortuguese(word):
 
     return word
 
-def Galician(word):
+def GaPt2Galician(word, **kwargs):
     
     word.set_stage('Medieval Galician')
     word.set_stage('Modern Galician')
@@ -931,10 +930,7 @@ def Galician(word):
 
     return word
 
-def Portuguese(word, dialect='PRT'):
-    if dialect not in {'PRT', 'BRA'}:
-        raise AssertionError(f'Error: dialect "{dialect}" not recognized. Must be one of {"PRT", "BRA"}')
-    
+def GaPt2Portuguese(word, regions=[], **kwargs):
     word.set_stage('Old Portuguese')
     
     # Verbal infinitives /-ir/ -> /-er/ if any preceded by consonant except /n/, or /Cɾ/
@@ -1058,7 +1054,7 @@ def Portuguese(word, dialect='PRT'):
         description='Diphthongs raise: /ɛj, ɔj/ -> /ej, oj/'
     )
 
-    if dialect == 'PRT':
+    if 'Brazil' not in regions:
         word.set_stage('European Portuguese')
 
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
@@ -1135,7 +1131,7 @@ def Portuguese(word, dialect='PRT'):
 
     return word
 
-def OccitanoRomance(word):
+def OccitanoRomance(word, **kwargs):
     word.set_stage('Occitano-Romance')
 
     #Palatal fortition: Intervocalic /j/ -> /ʝ/
@@ -1245,7 +1241,7 @@ def OccitanoRomance(word):
 
     return word
 
-def Catalan(word):
+def OccitanoRomance2Catalan(word, **kwargs):
     
     word.set_stage('Catalan')
 
@@ -1361,7 +1357,7 @@ def Catalan(word):
 
     return word
 
-def Occitan(word):
+def Old2ModernOccitan(word, **kwargs):
     
     word.set_stage('Occitan')
 
@@ -1435,7 +1431,7 @@ def Occitan(word):
 
     return word
 
-def GalloRhaetian(word):
+def GalloRhaetian(word, **kwargs):
     word.set_stage('Gallo-Rhaetian')
 
     #Nasal assimilation: /mn/ -> /mm/
@@ -1474,7 +1470,7 @@ def GalloRhaetian(word):
 
     return word
 
-def Oil(word):
+def Oil(word, **kwargs):
     word.set_stage('Oïl')
 
     #Certain personal pronouns lose stress/become unstressed 
@@ -1750,7 +1746,7 @@ def Oil(word):
 
     return word
 
-def FrancoProvencal(word):
+def Oil2FrancoProvencal(word, **kwargs):
     word.set_stage('Franco-Provençal')
 
     #/ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/
@@ -1780,7 +1776,7 @@ def FrancoProvencal(word):
 
     return word
 
-def OldFrench(word):
+def Oil2OldFrench(word, **kwargs):
 
     #EARLY OLD FRENCH
     #word.set_stage('Early Old French')
@@ -1959,7 +1955,7 @@ def OldFrench(word):
 
     return word
 
-def MiddleFrench(word, metropolitan=True):
+def Old2MiddleFrench(word, metropolitan=True, **kwargs):
     
     #MIDDLE FRENCH, c. 1500
     word.set_stage('Middle French')
@@ -1995,7 +1991,7 @@ def MiddleFrench(word, metropolitan=True):
     
     return word
 
-def ModernFrench(word, metropolitan=True):
+def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 
     #EARLY MODERN FRENCH, c. 1700
     word.set_stage('Early Modern French')
@@ -2078,7 +2074,7 @@ def ModernFrench(word, metropolitan=True):
 
     return word
 
-def RhaetoRomance(word):
+def RhaetoRomance(word, **kwargs):
     word.set_stage('Rhaeto-Romance')
 
     #/β/ -> /v/
@@ -2116,7 +2112,7 @@ def RhaetoRomance(word):
 
     return word
 
-def Romansch(word):
+def Rhaeto2Romansch(word, **kwargs):
     word.set_stage('Romansch')
 
     #Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
@@ -2191,7 +2187,7 @@ def Romansch(word):
 
     return word
 
-def Friulian(word):
+def Rhaeto2Friulian(word, **kwargs):
     word.set_stage('Friulian')
 
     #/n/ palatalizes to /ɲ/ word-initially
@@ -2230,7 +2226,7 @@ def Friulian(word):
 
     return word
 
-def GalloItalic(word):
+def GalloItalic(word, **kwargs):
     word.set_stage('Gallo-Italic')
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /kj, pj, bj, fj/
@@ -2281,7 +2277,7 @@ def GalloItalic(word):
 
     return word
 
-def LombardPiedmontese(word):
+def LombardPiedmontese(word, **kwargs):
     word.set_stage('Lombard-Piedmontese')
 
     # Loss of remaining palatalization (except /ʦʲ/)
@@ -2289,7 +2285,7 @@ def LombardPiedmontese(word):
 
     return word
 
-def Piedmontese(word):
+def LdPd2Piedmontese(word, **kwargs):
     word.set_stage('Piedmontese')
 
     # /wo, wu/ -> /ø/
@@ -2338,14 +2334,14 @@ def Piedmontese(word):
 
     return word 
 
-def Lombard(word):
+def LdPd2Lombard(word, **kwargs):
     word.set_stage('Lombard')
 
     word.sub('ʦʲ', 'ʧ')
 
     return word 
 
-def Ligurian(word):
+def GalloItalic2Ligurian(word, **kwargs):
     word.set_stage('Ligurian')
 
     # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
@@ -2413,7 +2409,7 @@ def Ligurian(word):
 
     return word 
 
-def Venetian(word):
+def WRomance2Venetian(word, **kwargs):
     word.set_stage('Venetian')
 
     # /aw/ -> /ɔ/
@@ -2469,7 +2465,7 @@ def Venetian(word):
 
     return word 
 
-def ItaloDalmatian(word):
+def ItaloDalmatian(word, **kwargs):
     
     word.set_stage('Italo-Dalmatian')
 
@@ -2578,7 +2574,7 @@ def ItaloDalmatian(word):
     return word
 
 
-def Italian(word):
+def ItaloDalmatian2Italian(word, **kwargs):
     word.set_stage('Italian')
 
     #/ɪ, ʊ/ -> /e, o/ in unstressed syllables
@@ -2678,7 +2674,7 @@ def Italian(word):
 
     return word
 
-def SouthernItalian(word):
+def SouthernItalian(word, **kwargs):
     word.set_stage('Southern Italian')
 
     #/au̯/ -> /aw/
@@ -2709,7 +2705,7 @@ def SouthernItalian(word):
 
     return word
 
-def Neapolitan(word):
+def SouthItalian2Neapolitan(word, **kwargs):
     word.set_stage('Neapolitan')
 
     #/ɪ, ʊ/ -> /e, o/ in unstressed syllables
@@ -2767,7 +2763,7 @@ def Neapolitan(word):
 
     return word
 
-def Sicilian(word):
+def SouthItalian2Sicilian(word, **kwargs):
     
     word.set_stage('Sicilian')
 
@@ -2841,7 +2837,7 @@ def Sicilian(word):
 
     return word
 
-def EasternRomance(word):
+def EasternRomance(word, **kwargs):
     
     word.set_stage('Eastern Romance')
 
@@ -2958,7 +2954,7 @@ def EasternRomance(word):
 
     return word
 
-def Aromanian(word):
+def ERomance2Aromanian(word, **kwargs):
     word.set_stage('Aromanian')
 
     #/mn, mj/ -> /ɲ/
@@ -3000,7 +2996,7 @@ def Aromanian(word):
 
     return word
 
-def Romanian(word):
+def ERomance2Romanian(word, **kwargs):
     
     word.set_stage('Romanian')
 
@@ -3053,8 +3049,7 @@ def Romanian(word):
 
     return word
 
-def Sardinian(word, dialect='LOGUDORESE'):
-    
+def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     word.set_stage('Sardinian')
 
     #Campidanese dialect only:
@@ -3196,92 +3191,217 @@ def Sardinian(word, dialect='LOGUDORESE'):
 
     return word
 
+# Define regions
+Italy = Region(name='Italy')
+Liguria = Region(name='Liguria', macroregion=Italy)
 
-#Full paths from Latin to daughter languages
-def Latin2Sardinian(word, dialect='LOGUDORESE', **kwargs):
-    return Sardinian(ProtoRomance(word, **kwargs), dialect=dialect)
+# Define lects
+ProtoRomance = Lect(
+    name = "Proto-Romance",
+    innovations = [VulgarLatin2ProtoRomance]
+)
 
-def Latin2EasternRomance(word, **kwargs):
-    return EasternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)))
+Logudorese = Lect(
+    name = "Logudorese",
+    ancestor = ProtoRomance,
+    innovations = [(Sardinian, {'dialect':'LOGUDORESE'})], # TODO: change Logudorese/Campidanese distinction into a region 
+)
 
-def Latin2Romanian(word, **kwargs):
-    return Romanian(Latin2EasternRomance(word, **kwargs))
+Campidanese = Lect(
+    name = "Campidanese",
+    ancestor = ProtoRomance,
+    innovations = [(Sardinian, {'dialect':'CAMPIDANESE'})], # TODO: change Logudorese/Campidanese distinction into a region 
+)
 
-def Latin2Aromanian(word, **kwargs):
-    return Aromanian(Latin2EasternRomance(word, **kwargs))
+ProtoEasternRomance = Lect(
+    name = "Proto-Eastern Romance",
+    ancestor = ProtoRomance,
+    innovations = [ContinentalRomance, EasternRomance] # TODO: maybe change Continental into a region
+)
 
-def Latin2ItaloWesternRomance(word, italy=False, **kwargs):
-    return ItaloWesternRomance(ContinentalRomance(ProtoRomance(word, **kwargs)), italy=italy)
+Romanian = Lect(
+    name = "Romanian",
+    ancestor = ProtoEasternRomance,
+    innovations = [ERomance2Romanian]
+)
 
-def Latin2ItaloDalmatian(word, **kwargs):
-    return ItaloDalmatian(Latin2ItaloWesternRomance(word, italy=True, **kwargs))
-    # TODO: when Dalmatian is added, it should not have italy=True
+Aromanian = Lect(
+    name = "Aromanian",
+    ancestor = ProtoEasternRomance,
+    innovations = [ERomance2Aromanian]
+)
 
-def Latin2Sicilian(word, **kwargs):
-    return Sicilian(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))        
+ProtoItaloDalmatian = Lect(
+    name = "Proto-Italo-Dalmatian",
+    ancestor = ProtoRomance,
+    innovations = [ContinentalRomance, ItaloWesternRomance, ItaloDalmatian]
+)
 
-def Latin2Neapolitan(word, **kwargs):
-    return Neapolitan(SouthernItalian(Latin2ItaloDalmatian(word, **kwargs)))
+Dalmatian = Lect(
+    name = "Dalmatian",
+    ancestor = ProtoItaloDalmatian,
+    innovations = []
+    # not part of Italy region
+)
 
-def Latin2Italian(word, **kwargs):
-    return Italian(Latin2ItaloDalmatian(word, **kwargs))
+Sicilian = Lect(
+    name = "Sicilian",
+    ancestor = ProtoItaloDalmatian,
+    innovations = [SouthernItalian, SouthItalian2Sicilian], # TODO: could set Southern Italian as a region
+    regions = [Italy]
+)    
 
-def Latin2GalloRomance(word, italy=False, ligurian=False, **kwargs):
-    return GalloRomance(WesternRomance(Latin2ItaloWesternRomance(word, italy=italy, **kwargs), italy=italy), ligurian=ligurian)
+Neapolitan = Lect(
+    name = "Neapolitan",
+    ancestor = ProtoItaloDalmatian,
+    innovations = [SouthernItalian, SouthItalian2Neapolitan], # TODO: could set Southern Italian as a region
+    regions = [Italy]
+)
 
-def Latin2Piedmontese(word, **kwargs):
-    return Piedmontese(LombardPiedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs))))
+Italian = Lect(
+    name = "Italian",
+    ancestor = ProtoItaloDalmatian,
+    innovations = [ItaloDalmatian2Italian],
+    regions = [Italy]
+)
 
-def Latin2Lombard(word, **kwargs):
-    return Lombard(LombardPiedmontese(GalloItalic(Latin2GalloRomance(word, italy=True, **kwargs))))
+ProtoWesternRomance = Lect(
+    name = "Proto-Western Romance",
+    ancestor = ProtoRomance,
+    innovations = [ContinentalRomance, ItaloWesternRomance, WesternRomance]
+)
 
-def Latin2Ligurian(word, **kwargs):
-    return Ligurian(GalloItalic(Latin2GalloRomance(word, italy=True, ligurian=True, **kwargs)))
+Venetian = Lect(
+    name = "Venetian",
+    ancestor = ProtoWesternRomance,
+    innovations = [WRomance2Venetian],
+    regions = [Italy]
+)
 
-def Latin2Venetian(word, **kwargs):
-    return Venetian(WesternRomance(Latin2ItaloWesternRomance(word, italy=True, **kwargs), italy=True))
+GalloRoman = Lect(
+    name = "Gallo-Roman",
+    ancestor = ProtoWesternRomance,
+    innovations = [GalloRomance]
+)
 
-def Latin2Friulian(word, **kwargs):
-    return Friulian(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
+OldFrench = Lect(
+    name = "Old French",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, Oil, Oil2OldFrench] # TODO: rethink status of Oil
+)
 
-def Latin2Romansch(word, **kwargs):
-    return Romansch(RhaetoRomance(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
+MiddleFrench = Lect(
+    name = "Middle French",
+    ancestor = OldFrench,
+    innovations = [Old2MiddleFrench]
+)
 
-def Latin2FrancoProvencal(word, **kwargs):
-    return FrancoProvencal(Oil(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
+ModernFrench = Lect(
+    name = "Modern French",
+    ancestor = MiddleFrench,
+    innovations = [Middle2ModernFrench]
+)
 
-def Latin2French(word, period='MODERN', **kwargs):
-    period = period.upper().strip()
-    if period not in ['MODERN', 'MIDDLE', 'OLD']:
-        raise AssertionError(f'Error: French period "{period}" not recognized! Options are "OLD", "MIDDLE", "MODERN".')
-    of = OldFrench(Oil(GalloRhaetian(Latin2GalloRomance(word, **kwargs))))
-    if period == 'OLD':
-        return of
-    
-    elif period == 'MIDDLE':
-        return MiddleFrench(of)
-    
-    else:
-        period = 'MODERN'
-        return ModernFrench(MiddleFrench(of))
+FrancoProvencal = Lect(
+    name = "Franco-Provençal",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, Oil, Oil2FrancoProvencal] # TODO: rethink status of Oil
+)
 
-def Latin2Occitan(word, **kwargs):
-    return Occitan(OccitanoRomance(Latin2GalloRomance(word, **kwargs)))
+ProtoGalloItalic = Lect(
+    name = "Proto-Gallo-Italic",
+    ancestor = GalloRoman,
+    innovations = [GalloItalic],
+    regions = [Italy]
+)
 
-def Latin2Catalan(word, **kwargs):
-    return Catalan(OccitanoRomance(Latin2GalloRomance(word, **kwargs)))
+Piedmontese = Lect(
+    name = "Piedmontese",
+    ancestor = ProtoGalloItalic,
+    innovations = [LombardPiedmontese, LdPd2Piedmontese]
+)
 
-def Latin2IberianRomance(word, **kwargs):
-    return IberianRomance(WesternRomance(Latin2ItaloWesternRomance(word, **kwargs)))
+Lombard = Lect(
+    name = "Lombard",
+    ancestor = ProtoGalloItalic,
+    innovations = [LombardPiedmontese, LdPd2Lombard]
+)
 
-def Latin2Spanish(word, **kwargs):
-    return Spanish(Latin2IberianRomance(word, **kwargs))
+Ligurian = Lect(
+    name = "Ligurian",
+    ancestor = ProtoGalloItalic,
+    innovations = [GalloItalic2Ligurian],
+    regions = [Liguria]
+)
 
-def Latin2Galician(word, **kwargs):
-    return Galician(GalicianPortuguese(Latin2IberianRomance(word, **kwargs)))
+Friulian = Lect(
+    name = "Friulian",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Friulian]
+    # TODO: add relevant regions
+)
 
-def Latin2Portuguese(word, dialect='PRT', **kwargs):
-    return Portuguese(GalicianPortuguese(Latin2IberianRomance(word, **kwargs)), dialect=dialect)
+Romansch = Lect(
+    name = "Romansch",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Romansch]
+    # TODO: add relevant regions
+)
+
+OldOccitan = Lect(
+    name = "Old Occitan",
+    ancestor = GalloRoman,
+    innovations = [OccitanoRomance]
+)
+
+Occitan = Lect(
+    name = "Occitan",
+    ancestor = OldOccitan,
+    innovations = [Old2ModernOccitan]
+)
+
+Catalan = Lect(
+    name = "Catalan",
+    ancestor = OldOccitan,
+    innovations = [OccitanoRomance2Catalan]
+)
+
+ProtoIberianRomance = Lect(
+    name = "Proto-Iberian Romance",
+    ancestor = ProtoWesternRomance,
+    innovations = [IberianRomance]
+)
+
+Spanish = Lect(
+    name = "Spanish",
+    ancestor = ProtoIberianRomance,
+    innovations = [Iberian2Spanish]
+)
+
+GalicianPortuguese = Lect(
+    name = "Galician-Portuguese",
+    ancestor = ProtoIberianRomance,
+    innovations = [Iberian2GalicianPortuguese]    
+)
+
+Galician = Lect(
+    name = "Galician",
+    ancestor = GalicianPortuguese,
+    innovations = [GaPt2Galician]
+)
+
+Portuguese = Lect(
+    name = "Portuguese",
+    ancestor = GalicianPortuguese,
+    innovations = [GaPt2Portuguese],
+)
+
+BrazilianPortuguese = Lect(
+    name = "Portuguese",
+    ancestor = GalicianPortuguese,
+    innovations = [GaPt2Portuguese],
+    regions = ['Brazil']
+)
 
 if __name__ == "__main__":
 
@@ -3297,36 +3417,33 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
 
-    lang_functions = {'LOGUDORESE':(Latin2Sardinian, {'dialect':'LOGUDORESE'}),
-    'CAMPIDANESE':(Latin2Sardinian, {'dialect':'CAMPIDANESE'}),
-    'ROMANIAN':Latin2Romanian,
-    'AROMANIAN':Latin2Aromanian,
-    'SICILIAN':Latin2Sicilian,
-    'NEAPOLITAN':Latin2Neapolitan,
-    'ITALIAN':Latin2Italian,
-    'VENETIAN':Latin2Venetian,
-    'LIGURIAN':Latin2Ligurian,
-    'LOMBARD':Latin2Lombard,
-    'PIEDMONTESE':Latin2Piedmontese,
-    'FRIULIAN':Latin2Friulian,
-    'ROMANSCH':Latin2Romansch,
-    'FRANCO-PROVENÇAL':Latin2FrancoProvencal,
-    'FRENCH':(Latin2French, {'period':'MODERN'}),
-    'OCCITAN':Latin2Occitan,
-    'CATALAN':Latin2Catalan,
-    'SPANISH':Latin2Spanish,
-    'GALICIAN':Latin2Galician,
-    'PORTUGUESE':(Latin2Portuguese, {'dialect':'PRT'}),    
-    'BRAZILIAN PORTUGUESE':(Latin2Portuguese, {'dialect':'BRA'}),
+    lang_functions = {'LOGUDORESE':Logudorese,
+    'CAMPIDANESE':Campidanese,
+    'ROMANIAN':Romanian,
+    'AROMANIAN':Aromanian,
+    'SICILIAN':Sicilian,
+    'NEAPOLITAN':Neapolitan,
+    'ITALIAN':Italian,
+    'VENETIAN':Venetian,
+    'LIGURIAN':Ligurian,
+    'LOMBARD':Lombard,
+    'PIEDMONTESE':Piedmontese,
+    'FRIULIAN':Friulian,
+    'ROMANSCH':Romansch,
+    'FRANCO-PROVENÇAL':FrancoProvencal,
+    'FRENCH':ModernFrench,
+    'OCCITAN':Occitan,
+    'CATALAN':Catalan,
+    'SPANISH':Spanish,
+    'GALICIAN':Galician,
+    'PORTUGUESE':Portuguese,    
+    'BRAZILIAN PORTUGUESE':BrazilianPortuguese,
 
     # #Historical varieties
-    # 'OLD FRENCH':(Latin2French, {'period':'OLD'}),
-    # 'MIDDLE FRENCH':(Latin2French, {'period':'MIDDLE'}),
-    # 'GALICIAN-PORTUGUESE':lambda x:GalicianPortuguese(IberianRomance(WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))))),
-    # 'WESTERNROMANCE':lambda x:WesternRomance(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
-    # 'ITALO-DALMATIAN':lambda x:ItaloDalmatian(ItaloWesternRomance(ContinentalRomance(ProtoRomance(x)))),
-    # 'EASTERNROMANCE':lambda x:EasternRomance(ContinentalRomance(ProtoRomance(x))),
-
+    'PROTO-ROMANCE':ProtoRomance,
+    'GALICIAN-PORTUGUESE':GalicianPortuguese,
+    'OLD FRENCH':OldFrench,
+    'MIDDLE FRENCH':MiddleFrench,
     }
 
     # Reconstruct all available languages by default
@@ -3339,7 +3456,7 @@ if __name__ == "__main__":
         for word in args.words:
             for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()]
+                func = lang_functions[lang.upper()].reflex
                 if type(func) == tuple:
                     func, kwargs = func
                 else:
@@ -3362,7 +3479,7 @@ if __name__ == "__main__":
         for lang in langs:
             lang = lang.upper()
             try:
-                func = lang_functions[lang]
+                func = lang_functions[lang].reflex
                 if isinstance(func, tuple):
                     func, kwargs = func
                 else:

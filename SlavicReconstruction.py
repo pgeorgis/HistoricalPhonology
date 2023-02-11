@@ -526,7 +526,8 @@ def Ruthenian2Ukrainian(word, **kwargs):
 
     # Palatalized labials /Bʲ/ -> /Bj/
     # except before /i/
-    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i)', 'j', description='Palatalized labials /Bʲ/ -> /Bj/')
+    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i|$)', 'j', description='Palatalized labials /Bʲ/ -> /Bj/')
+    word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
 
     # /o/ -> /ɔ/
     word.sub('o', 'ɔ')

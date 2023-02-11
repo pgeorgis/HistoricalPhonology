@@ -1,4 +1,4 @@
-UKRAINIAN: 37.5% [27/72] (average 6.6 changes)
+UKRAINIAN: 38.9% [28/72] (average 6.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧʲeɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -203,7 +203,7 @@ krʲiɫˈo > krʲiɫˈɔ	/o/ -> /ɔ/
 krʲiɫˈɔ		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
-	>UKRAINIAN: */krʲˈiʋj/ - /krˈɔu̯/ <кров>
+	>UKRAINIAN: */krʲˈiʋ/ - /krˈɔu̯/ <кров>
 krŭ̂vĭ		Etymon
 STAGE 1: COMMON SLAVIC
 krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
@@ -215,8 +215,8 @@ STAGE 3: UKRAINIAN
 krˈovʲ > krˈivʲ	/e, o/ -> /i/ in closed syllables
 krˈivʲ > krʲˈivʲ	Palatalization before /i/
 krʲˈivʲ > krʲˈiʋʲ	/v/ -> /ʋ~w/
-krʲˈiʋʲ > krʲˈiʋj	Palatalized labials /Bʲ/ -> /Bj/
-krʲˈiʋj		Final form
+krʲˈiʋʲ > krʲˈiʋ	Palatalization lost on labials word finally
+krʲˈiʋ		Final form
 
 "FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
 	>UKRAINIAN: */ʦʋʲitʲˈik/ - /kʋʲˈitkɐ/ <квітка>
@@ -338,7 +338,7 @@ STAGE 4: UKRAINIAN
 ɫˈɔkʲitʲ		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
-	>UKRAINIAN: */ʋʲˈismj/ - /ʋʲˈisʲim/ <вісім>
+	>UKRAINIAN: */ʋʲˈism/ - /ʋʲˈisʲim/ <вісім>
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -352,9 +352,9 @@ STAGE 4: UKRAINIAN
 vˈosʲmʲ > vˈisʲmʲ	/e, o/ -> /i/ in closed syllables
 vˈisʲmʲ > vʲˈisʲmʲ	Palatalization before /i/
 vʲˈisʲmʲ > ʋʲˈisʲmʲ	/v/ -> /ʋ~w/
-ʋʲˈisʲmʲ > ʋʲˈisʲmj	Palatalized labials /Bʲ/ -> /Bj/
-ʋʲˈisʲmj > ʋʲˈismj	Regressive palatalization assimilation
-ʋʲˈismj		Final form
+ʋʲˈisʲmʲ > ʋʲˈisʲm	Palatalization lost on labials word finally
+ʋʲˈisʲm > ʋʲˈism	Regressive palatalization assimilation
+ʋʲˈism		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>UKRAINIAN: */pjˈepʲiɫ/ - /pˈɔpʲiɫ/ <попіл>
@@ -427,21 +427,6 @@ pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
 STAGE 3: UKRAINIAN
 pʲˈes > pʲˈis	/e, o/ -> /i/ in closed syllables
 pʲˈis		Final form
-
-"SEVEN_1": /sědmĭ/ <sèdmь>
-	>UKRAINIAN: */sʲˈimj/ - /sʲˈim/ <сім>
-sědmĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sědmĭ > sʲědmʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
-sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
-sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
-STAGE 3: UKRAINIAN
-sʲˈemʲ > sʲˈimʲ	/e, o/ -> /i/ in closed syllables
-sʲˈimʲ > sʲˈimj	Palatalized labials /Bʲ/ -> /Bj/
-sʲˈimj		Final form
 
 "SIX_1": /ʃêːstĭ/ <šȇstь>
 	>UKRAINIAN: */ʃˈisʲtʲ/ - /ʃʲˈistʲ/ <шість>
@@ -1000,6 +985,21 @@ STAGE 2: UKRAINIAN
 rˈɨba > rˈɪba	/ɨ/ -> /ɪ/
 rˈɪba > rˈɪbɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 rˈɪbɐ		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>UKRAINIAN: /sʲˈim/ <сім> (7 changes)
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
+sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
+sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
+STAGE 3: UKRAINIAN
+sʲˈemʲ > sʲˈimʲ	/e, o/ -> /i/ in closed syllables
+sʲˈimʲ > sʲˈim	Palatalization lost on labials word finally
+sʲˈim		Final form
 
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>UKRAINIAN: /tʲˈiɫɔ/ <тіло> (6 changes)

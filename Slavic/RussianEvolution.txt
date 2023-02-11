@@ -1,4 +1,4 @@
-RUSSIAN: 77.8% [56/72] (average 6.4 changes)
+RUSSIAN: 79.2% [57/72] (average 6.4 changes)
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
 	>RUSSIAN: */dˈvə/ - /dvˈa/ <два>
@@ -9,24 +9,6 @@ dˈŭva > dˈva	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: RUSSIAN
 dˈva > dˈvə	Unstressed vowel reduction
 dˈvə		Final form
-
-"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
-	>RUSSIAN: */dˈoɫʲɡʲɪj/ - /dˈoɫɡʲɪj/ <долгий>
-dĭˀlɡŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
-dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-dʲĭ̌lɡŭjĭ > dʲˈĭlɡŭjĭ	Pitch accent becomes stress accent
-dʲˈĭlɡŭjĭ > dʲˈlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-dʲˈlɡŭj > dˈolɡŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
-dˈolɡŭj > dˈolɡɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-dˈolɡɨj > dˈoɫɡɨj	Non-palatalized /l/ -> /ɫ/
-STAGE 3: RUSSIAN
-dˈoɫɡɨj > dˈoɫɡʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
-dˈoɫɡʲij > dˈoɫʲɡʲij	Regressive palatalization assimilation
-dˈoɫʲɡʲij > dˈoɫʲɡʲɪj	Unstressed vowel reduction
-dˈoɫʲɡʲɪj		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>RUSSIAN: */jedʲˈin/ - /ɐdʲˈin/ <один>
@@ -311,6 +293,23 @@ dʲˈevʲẽtʲ > dʲˈevʲætʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: RUSSIAN
 dʲˈevʲætʲ > dʲˈevʲɪtʲ	Unstressed vowel reduction
 dʲˈevʲɪtʲ		Final form
+
+"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
+	>RUSSIAN: /dˈoɫɡʲɪj/ <долгий> (9 changes)
+dĭˀlɡŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲĭ̌lɡŭjĭ > dʲˈĭlɡŭjĭ	Pitch accent becomes stress accent
+dʲˈĭlɡŭjĭ > dʲˈlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲˈlɡŭj > dˈolɡŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+dˈolɡŭj > dˈolɡɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+dˈolɡɨj > dˈoɫɡɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: RUSSIAN
+dˈoɫɡɨj > dˈoɫɡʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+dˈoɫɡʲij > dˈoɫɡʲɪj	Unstressed vowel reduction
+dˈoɫɡʲɪj		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>RUSSIAN: /jɪzˈɨk/ <язык> (6 changes)

@@ -295,7 +295,7 @@ def EastSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[szʃʒ]ʲ[fv]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ'], 
         description='Regressive palatalization assimilation'
     )
 
@@ -1327,14 +1327,13 @@ if __name__ == "__main__":
         'RUSSIAN':Russian,
         'BULGARIAN':Bulgarian,
         'MACEDONIAN':Macedonian,
-        # 'SERBIAN':Serbian,
-        'ŠTOKAVIAN':Croatian,
-        # 'ČAKAVIANCRES':Chakavian,
-        # 'KAJKAVIAN':Kajkavian,
+        #'SERBIAN':Serbian,
+        'CROATIAN':Croatian,
+        #'ČAKAVIAN (CRES)':CresChakavian,
+        #'ČAKAVIAN (ISTRA)':IstrianChakavian,
+        #'KAJKAVIAN':Kajkavian,
         'SLOVENIAN':Slovenian,
     }
-
-    # TODO: add .reflex into the parts below
 
     # Reconstruct all available languages by default
     if args.langs is None:
@@ -1375,8 +1374,6 @@ if __name__ == "__main__":
                 else:
                     kwargs = {}
                 lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-                if lang_name == 'Štokavian':
-                    lang_name = 'Serbo-Croatian'
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Slavic/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

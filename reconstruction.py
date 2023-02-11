@@ -269,23 +269,25 @@ class Word:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
-    def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, **kwargs):
+    def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, priority=None, **kwargs):
         self.rule_counter += 1
         if id is None:
             id = self.rule_counter
         if description is None:
             description = f'Rule {self.rule_counter}'
+        if priority is None:
+            priority = self.rule_counter
         if func:
             if immediate:
                 self.transform(func, description=description, **kwargs)
-            self.rules[id] = ('TRANSFORM', func, description, kwargs)
+            self.rules[id] = ('TRANSFORM', priority, func, description, kwargs)
         elif patterns:
             try:
                 assert repls
                 pattern_repl = {pattern:repl for pattern, repl in zip(patterns, repls)}
                 if immediate:
                         self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)    
-                self.rules[id] = ('PATTERN', pattern_repl, description, kwargs)
+                self.rules[id] = ('PATTERN', priority, pattern_repl, description, kwargs)
             except AssertionError:
                 raise AssertionError(f'Error in rule "{description}": must provide a replacement pattern!')
         else:
@@ -298,13 +300,15 @@ class Word:
             raise KeyError(f'Error: no rule with ID "{id}" found!')
 
     def apply_rules(self):
-        for index in self.rules.keys():
-            rule_type = self.rules[index][0]
+        # Sort rules by priority
+        rules = sorted(list(self.rules.values()), key=lambda x:x[1])
+        for rule in rules:
+            rule_type = rule[0]
             if rule_type == 'TRANSFORM':
-                func, description, kwargs = self.rules[index][1:]
+                func, description, kwargs = rule[2:]
                 self.transform(func, apply_rules=False, description=description, **kwargs)
             else: # rule_type = 'PATTERN'
-                pattern_repl, description, kwargs = self.rules[index][1:]
+                pattern_repl, description, kwargs = rule[2:]
                 self.multisub(
                     patterns=pattern_repl.keys(),
                     repls=pattern_repl.values(),

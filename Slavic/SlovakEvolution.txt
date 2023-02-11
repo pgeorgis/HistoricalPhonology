@@ -1,4 +1,4 @@
-SLOVAK: 50.8% [32/63] (average 7.2 changes)
+SLOVAK: 52.1% [38/73] (average 7.3 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːrɛ/ - /ʃtˈiri/ <štyri>
@@ -18,20 +18,20 @@ STAGE 4: SLOVAK
 ʧtˈiːrɛ		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>SLOVAK: */ʧrnˈiː/ - /ʧɪ̯ˈɛrni/ <čierny>
+	>SLOVAK: */ʧˈr̩niː/ - /ʧɪ̯ˈɛrni/ <čierny>
 ʧĭ̌rnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-ʧʲĭ̌rnŭjĭ > ʧʲ̌rnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲ̌rnŭj > ʧʲ̌rnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
+ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 3: CZECH-SLOVAK
-ʧʲ̌rnɨː > ʧʲ̌rniː	/ɨ/ -> /i/
+ʧrnɨː > ʧr̩nɨː	Syllabification of /r, l/
+ʧr̩nɨː > ʧr̩niː	/ɨ/ -> /i/
 STAGE 4: SLOVAK
-ʧʲ̌rniː > ʧʲrniː	Other pitch accents are lost
-ʧʲrniː > ʧrniː	Regressive palatalization assimilation
-ʧrniː > ʧrnˈiː	Stress fixed on first syllable
-ʧrnˈiː		Final form
+ʧr̩niː > ʧˈr̩niː	Stress fixed on first syllable
+ʧˈr̩niː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>SLOVAK: */ɟˈɛsæc/ - /ɟˈɛsac/ <desať>
@@ -50,6 +50,22 @@ STAGE 4: SLOVAK
 ɟˈesʲæc > ɟˈesæc	Loss of palatalization elsewhere
 ɟˈesæc > ɟˈɛsæc	/e/ -> /ɛ/
 ɟˈɛsæc		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>SLOVAK: */jˈɛɟin/ - /jˈɛdɛn/ <jeden>
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jedʲǐnŭ > jedʲǐn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+jedʲǐn > jeɟǐn	Palatalization strengthening: /dʲ/ -> /ɟ/
+STAGE 4: SLOVAK
+jeɟǐn > jeɟin	Other pitch accents are lost
+jeɟin > jˈeɟin	Stress fixed on first syllable
+jˈeɟin > jˈɛɟin	/e/ -> /ɛ/
+jˈɛɟin		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>SLOVAK: */jˈɛzɛrɔ/ - /jˈazɛrɔ/ <jazero>
@@ -130,15 +146,22 @@ krava > krˈava	Stress fixed on first syllable
 krˈava > krˈaʋa	/v/ -> /ʋ/
 krˈaʋa		Final form
 
-"BLOOD_1": /krɨ̂ː/ <kry̑>
-	>SLOVAK: */krˈi/ - /kˈr̩ʋ/ <krv>
-krɨ̂ː		Etymon
-STAGE 1: CZECH-SLOVAK
-krɨ̂ː > krîː	/ɨ/ -> /i/
-STAGE 2: SLOVAK
-krîː > kri	Other pitch accents are lost
-kri > krˈi	Stress fixed on first syllable
-krˈi		Final form
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>SLOVAK: */krˈɛf/ - /kˈr̩ʋ/ <krv>
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
+STAGE 3: CZECH-SLOVAK
+krŭ̂fʲ > krêfʲ	Strong yers /ĭ, ŭ/ -> /e/
+STAGE 4: SLOVAK
+krêfʲ > krefʲ	Other pitch accents are lost
+krefʲ > krˈefʲ	Stress fixed on first syllable
+krˈefʲ > krˈef	Loss of palatalization elsewhere
+krˈef > krˈɛf	/e/ -> /ɛ/
+krˈɛf		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>SLOVAK: */lˈɛt/ - /ʎˈat/ <ľad>
@@ -168,13 +191,13 @@ lʲɪ̯ˈɛto > lɪ̯ˈɛto	Loss of palatalization elsewhere
 lɪ̯ˈɛto > lɪ̯ˈɛtɔ	/o/ -> /ɔ/
 lɪ̯ˈɛtɔ		Final form
 
-"MOON_2": /mɛ̌sẽːcĭ/ <mě̀sę̄cь>
+"MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
 	>SLOVAK: */mɪ̯ˈɛsæːʦ/ - /mˈɛsɪ̯aʦ/ <mesiac>
-mɛ̌sẽːcĭ		Etymon
+mɛˀsẽːʦĭ		Etymon
 STAGE 1: COMMON SLAVIC
-mɛ̌sẽːcĭ > mʲɛ̌sʲẽːcĭ	Palatalization before front vowels
+mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sẽːʦĭ > mʲɛ̌sʲẽːʦĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-mʲɛ̌sʲẽːcĭ > mʲɛ̌sʲẽːʦĭ	Palatal assibilation
 mʲɛ̌sʲẽːʦĭ > mʲɛ̌sʲẽːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
 mʲɛ̌sʲẽːʦ > mʲɛ̌sʲæːʦ	Vowel denasalization: /ẽ/ -> /æ/
@@ -258,23 +281,22 @@ ptǎːk > ptak	Other pitch accents are lost
 ptak > ptˈak	Stress fixed on first syllable
 ptˈak		Final form
 
-"FULL_1": /pĭˀlnŭjĭ/ <pь̋lnъjь>
-	>SLOVAK: */pɫnˈiː/ - /pˈɫ̩niː/ <plný>
-pĭˀlnŭjĭ		Etymon
+"FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
+	>SLOVAK: */pˈɛr̩st/ - /pˈr̩st/ <prst>
+pĭ́ːrstŭ		Etymon
 STAGE 1: COMMON SLAVIC
-pĭˀlnŭjĭ > pĭ̌lnŭjĭ	Glottalization in old acute syllables becomes rising pitch
-pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels
+pĭ́ːrstŭ > pʲĭ́ːrstŭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-pʲĭ̌lnŭjĭ > pʲ̌lnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲ̌lnŭj > pʲ̌lnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+pʲĭ́ːrstŭ > pʲĭ́ːrst	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
-pʲ̌lnɨː > pʲ̌lniː	/ɨ/ -> /i/
+pʲĭ́ːrst > pʲĭ́ːr̩st	Syllabification of /r, l/
+pʲĭ́ːr̩st > pʲéːr̩st	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: SLOVAK
-pʲ̌lniː > pʲlniː	Other pitch accents are lost
-pʲlniː > plniː	Plosives lose palatalization in /Cr/ clusters
-plniː > plnˈiː	Stress fixed on first syllable
-plnˈiː > pɫnˈiː	/l/ darkening
-pɫnˈiː		Final form
+pʲéːr̩st > pʲer̩st	Other pitch accents are lost
+pʲer̩st > pʲˈer̩st	Stress fixed on first syllable
+pʲˈer̩st > pˈer̩st	Loss of palatalization elsewhere
+pˈer̩st > pˈɛr̩st	/e/ -> /ɛ/
+pˈɛr̩st		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>
 	>SLOVAK: */rˈɔk/ - /rˈɔx/ <roh>
@@ -307,6 +329,41 @@ STAGE 2: SLOVAK
 rǐba > riːba	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
 riːba > rˈiːba	Stress fixed on first syllable
 rˈiːba		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>SLOVAK: */sˈɛːɟɛm/ - /sˈɛɟɛm/ <sedem>
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
+sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲědʲmʲ > sʲědʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
+STAGE 3: CZECH-SLOVAK
+sʲědʲemʲ > sʲěɟemʲ	Palatalization strengthening: /dʲ/ -> /ɟ/
+STAGE 4: SLOVAK
+sʲěɟemʲ > sʲeːɟemʲ	Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/
+sʲeːɟemʲ > sʲˈeːɟemʲ	Stress fixed on first syllable
+sʲˈeːɟemʲ > sˈeːɟem	Loss of palatalization elsewhere
+sˈeːɟem > sˈɛːɟɛm	/e/ -> /ɛ/
+sˈɛːɟɛm		Final form
+
+"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
+	>SLOVAK: */sɲˈɛk/ - /sɲˈɛx/ <sneh>
+snɛ̂ːɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
+sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲnʲɛ̂ːɡ > sʲnʲɛ̂ːk	Final obstruent devoicing
+STAGE 3: CZECH-SLOVAK
+sʲnʲɛ̂ːk > sʲɲɛ̂ːk	Palatalization strengthening: /nʲ/ -> /ɲ/
+STAGE 4: SLOVAK
+sʲɲɛ̂ːk > sʲɲɛk	Other pitch accents are lost
+sʲɲɛk > sʲɲˈɛk	Stress fixed on first syllable
+sʲɲˈɛk > sɲˈɛk	Loss of palatalization elsewhere
+sɲˈɛk		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>SLOVAK: */sˈɔɫ/ - /sˈɔʎ/ <soľ>
@@ -343,7 +400,7 @@ sʧˈæscje > sʧˈæscjɛ	/e/ -> /ɛ/
 sʧˈæscjɛ		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
-	>SLOVAK: */sˈɛɫnʦɛ/ - /sˈɫ̩nʦɛ/ <slnce>
+	>SLOVAK: */sˈɛɫ̩nʦɛ/ - /sˈɫ̩nʦɛ/ <slnce>
 sŭ̂lnĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sŭ̂lnĭʦe > sŭ̂lnʲĭʦe	Palatalization before front vowels
@@ -352,16 +409,17 @@ sŭ̂lnʲĭʦe > sŭ̂lʲnʲĭʦe	Regressive palatalization assimilation
 sŭ̂lʲnʲĭʦe > sŭ̂lʲnʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 sŭ̂lʲnʲʦe > sŭ̂lnʦe	Regressive palatalization assimilation
 STAGE 3: CZECH-SLOVAK
-sŭ̂lnʦe > sêlnʦe	Strong yers /ĭ, ŭ/ -> /e/
+sŭ̂lnʦe > sŭ̂l̩nʦe	Syllabification of /r, l/
+sŭ̂l̩nʦe > sêl̩nʦe	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: SLOVAK
-sêlnʦe > selnʦe	Other pitch accents are lost
-selnʦe > sˈelnʦe	Stress fixed on first syllable
-sˈelnʦe > sˈeɫnʦe	/l/ darkening
-sˈeɫnʦe > sˈɛɫnʦɛ	/e/ -> /ɛ/
-sˈɛɫnʦɛ		Final form
+sêl̩nʦe > sel̩nʦe	Other pitch accents are lost
+sel̩nʦe > sˈel̩nʦe	Stress fixed on first syllable
+sˈel̩nʦe > sˈeɫ̩nʦe	/l/ darkening
+sˈeɫ̩nʦe > sˈɛɫ̩nʦɛ	/e/ -> /ɛ/
+sˈɛɫ̩nʦɛ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>SLOVAK: */sˈɛrʦɛ/ - /sˈr̩ʦɛ/ <srdce>
+	>SLOVAK: */sˈɛr̩ʦɛ/ - /sˈr̩ʦɛ/ <srdce>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦe	Palatalization before front vowels
@@ -371,13 +429,29 @@ sʲĭ̂rʲdʲĭʦe > sʲĭ̂rʲdʲʦe	Loss of weak yers /ĭ, ŭ/ -> ∅
 sʲĭ̂rʲdʲʦe > sʲĭ̂rʲʦe	/tʦ, dʦ/ -> /ʦ/
 sʲĭ̂rʲʦe > sʲĭ̂rʦe	Regressive palatalization assimilation
 STAGE 3: CZECH-SLOVAK
-sʲĭ̂rʦe > sʲêrʦe	Strong yers /ĭ, ŭ/ -> /e/
+sʲĭ̂rʦe > sʲĭ̂r̩ʦe	Syllabification of /r, l/
+sʲĭ̂r̩ʦe > sʲêr̩ʦe	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: SLOVAK
-sʲêrʦe > sʲerʦe	Other pitch accents are lost
-sʲerʦe > sʲˈerʦe	Stress fixed on first syllable
-sʲˈerʦe > sˈerʦe	Loss of palatalization elsewhere
-sˈerʦe > sˈɛrʦɛ	/e/ -> /ɛ/
-sˈɛrʦɛ		Final form
+sʲêr̩ʦe > sʲer̩ʦe	Other pitch accents are lost
+sʲer̩ʦe > sʲˈer̩ʦe	Stress fixed on first syllable
+sʲˈer̩ʦe > sˈer̩ʦe	Loss of palatalization elsewhere
+sˈer̩ʦe > sˈɛr̩ʦɛ	/e/ -> /ɛ/
+sˈɛr̩ʦɛ		Final form
+
+"BODY_1": /tɛ̂ːlo/ <tě̑lo>
+	>SLOVAK: */cɪ̯ˈɛɫɔ/ - /cˈɛɫɔ/ <telo>
+tɛ̂ːlo		Etymon
+STAGE 1: COMMON SLAVIC
+tɛ̂ːlo > tʲɛ̂ːlo	Palatalization before front vowels
+STAGE 2: CZECH-SLOVAK
+tʲɛ̂ːlo > cɛ̂ːlo	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 3: SLOVAK
+cɛ̂ːlo > cɛlo	Other pitch accents are lost
+cɛlo > cˈɛlo	Stress fixed on first syllable
+cˈɛlo > cɪ̯ˈɛlo	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+cɪ̯ˈɛlo > cɪ̯ˈɛɫo	/l/ darkening
+cɪ̯ˈɛɫo > cɪ̯ˈɛɫɔ	/o/ -> /ɔ/
+cɪ̯ˈɛɫɔ		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>SLOVAK: */cˈæʃkiː/ - /cˈaʃkiː/ <ťažký>
@@ -404,6 +478,24 @@ traːvǎ > traːva	Other pitch accents are lost
 traːva > trˈaːva	Stress fixed on first syllable
 trˈaːva > trˈaːʋa	/v/ -> /ʋ/
 trˈaːʋa		Final form
+
+"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
+	>SLOVAK: */ʋɪ̯ˈɛtr̩/ - /vɪ̯ˈɛtɔr/ <vietor>
+vɛˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
+vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+vʲɛ̌tr > vʲɛ̌tr̩	Syllabification of /r, l/
+STAGE 4: SLOVAK
+vʲɛ̌tr̩ > vʲɛtr̩	Other pitch accents are lost
+vʲɛtr̩ > vʲˈɛtr̩	Stress fixed on first syllable
+vʲˈɛtr̩ > vʲɪ̯ˈɛtr̩	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+vʲɪ̯ˈɛtr̩ > vɪ̯ˈɛtr̩	Loss of palatalization elsewhere
+vɪ̯ˈɛtr̩ > ʋɪ̯ˈɛtr̩	/v/ -> /ʋ/
+ʋɪ̯ˈɛtr̩		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>SLOVAK: */xɫˈaɟniː/ - /xɫˈadniː/ <chladný>
@@ -438,20 +530,6 @@ zʲemja > zʲˈemja	Stress fixed on first syllable
 zʲˈemja > zˈemja	Loss of palatalization elsewhere
 zˈemja > zˈɛmja	/e/ -> /ɛ/
 zˈɛmja		Final form
-
-"YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
-	>SLOVAK: */ʒɫtˈiː/ - /ʒˈɫ̩tiː/ <žltý>
-ʒĭ̂ltŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-ʒĭ̂ltŭjĭ > ʒ̂ltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʒ̂ltŭj > ʒ̂ltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-ʒ̂ltɨː > ʒ̂ltiː	/ɨ/ -> /i/
-STAGE 3: SLOVAK
-ʒ̂ltiː > ʒltiː	Other pitch accents are lost
-ʒltiː > ʒltˈiː	Stress fixed on first syllable
-ʒltˈiː > ʒɫtˈiː	/l/ darkening
-ʒɫtˈiː		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>SLOVAK: /bɪ̯ˈɛli/ <biely> (9 changes)
@@ -523,15 +601,51 @@ dˈobriː > dˈɔbriː	/o/ -> /ɔ/
 dˈɔbriː		Final form
 
 "TWO_1": /dŭ̂va/ <dъ̏va>
-	>SLOVAK: /dʋˈa/ <dva> (4 changes)
+	>SLOVAK: /dʋˈa/ <dva> (3 changes)
 dŭ̂va		Etymon
 STAGE 1: WEST SLAVIC
-dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
+dŭ̂va > dva	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
-d̂va > dva	Other pitch accents are lost
 dva > dvˈa	Stress fixed on first syllable
 dvˈa > dʋˈa	/v/ -> /ʋ/
 dʋˈa		Final form
+
+"LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
+	>SLOVAK: /dˈɫ̩ɦiː/ <dlhý> (10 changes)
+dĭˀlɡŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
+dĭ̌lɡŭjĭ > dʲĭ̌lɡŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲĭ̌lɡŭjĭ > dʲlɡŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+dʲlɡŭj > dlɡŭj	Plosives lose palatalization in clusters with liquids
+dlɡŭj > dlɡɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+dlɡɨː > dl̩ɡɨː	Syllabification of /r, l/
+dl̩ɡɨː > dl̩ɡiː	/ɨ/ -> /i/
+dl̩ɡiː > dl̩ɦiː	/ɡ/ -> /ɦ/
+STAGE 4: SLOVAK
+dl̩ɦiː > dˈl̩ɦiː	Stress fixed on first syllable
+dˈl̩ɦiː > dˈɫ̩ɦiː	/l/ darkening
+dˈɫ̩ɦiː		Final form
+
+"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
+	>SLOVAK: /ɦɫˈatkiː/ <hladký> (9 changes)
+ɡlaˀdŭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡlǎdŭkŭjĭ > ɡlǎdkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǎdkŭj > ɡlǎtkŭj	Regressive voicing assimilation
+ɡlǎtkŭj > ɡlǎtkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+ɡlǎtkɨː > ɡlǎtkiː	/ɨ/ -> /i/
+ɡlǎtkiː > ɦlǎtkiː	/ɡ/ -> /ɦ/
+STAGE 4: SLOVAK
+ɦlǎtkiː > ɦlatkiː	Other pitch accents are lost
+ɦlatkiː > ɦlˈatkiː	Stress fixed on first syllable
+ɦlˈatkiː > ɦɫˈatkiː	/l/ darkening
+ɦɫˈatkiː		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>SLOVAK: /ɦˈɔɟina/ <hodina> (5 changes)
@@ -678,6 +792,17 @@ mʲˈæso > mˈæso	Loss of palatalization elsewhere
 mˈæso > mˈæsɔ	/o/ -> /ɔ/
 mˈæsɔ		Final form
 
+"SEA_1": /môrʲe/ <mȍře>
+	>SLOVAK: /mˈɔrɛ/ <more> (5 changes)
+môrʲe		Etymon
+STAGE 1: SLOVAK
+môrʲe > morʲe	Other pitch accents are lost
+morʲe > mˈorʲe	Stress fixed on first syllable
+mˈorʲe > mˈore	Loss of palatalization elsewhere
+mˈore > mˈorɛ	/e/ -> /ɛ/
+mˈorɛ > mˈɔrɛ	/o/ -> /ɔ/
+mˈɔrɛ		Final form
+
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>SLOVAK: /nˈɔʦ/ <noc> (7 changes)
 nôːktĭ		Etymon
@@ -777,6 +902,24 @@ pʲæc > pʲˈæc	Stress fixed on first syllable
 pʲˈæc > pˈæc	Loss of palatalization elsewhere
 pˈæc		Final form
 
+"FULL_1": /pĭˀlnŭjĭ/ <pь̋lnъjь>
+	>SLOVAK: /pˈɫ̩niː/ <plný> (9 changes)
+pĭˀlnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭˀlnŭjĭ > pĭ̌lnŭjĭ	Glottalization in old acute syllables becomes rising pitch
+pĭ̌lnŭjĭ > pʲĭ̌lnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲĭ̌lnŭjĭ > pʲlnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+pʲlnŭj > plnŭj	Plosives lose palatalization in clusters with liquids
+plnŭj > plnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+plnɨː > pl̩nɨː	Syllabification of /r, l/
+pl̩nɨː > pl̩niː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+pl̩niː > pˈl̩niː	Stress fixed on first syllable
+pˈl̩niː > pˈɫ̩niː	/l/ darkening
+pˈɫ̩niː		Final form
+
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>SLOVAK: /pˈɛs/ <pes> (7 changes)
 pĭ̌sŭ		Etymon
@@ -804,6 +947,23 @@ rʲɛːka > rʲˈɛːka	Stress fixed on first syllable
 rʲˈɛːka > rʲɪ̯ˈɛka	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
 rʲɪ̯ˈɛka > rɪ̯ˈɛka	Loss of palatalization elsewhere
 rɪ̯ˈɛka		Final form
+
+"SIX_1": /ʃêːstĭ/ <šȇstь>
+	>SLOVAK: /ʃˈɛsc/ <šesť> (8 changes)
+ʃêːstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʃêːstʲĭ > ʃêːsʲtʲĭ	Regressive palatalization assimilation
+ʃêːsʲtʲĭ > ʃêːsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+ʃêːsʲtʲ > ʃêːsʲc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 4: SLOVAK
+ʃêːsʲc > ʃesʲc	Other pitch accents are lost
+ʃesʲc > ʃˈesʲc	Stress fixed on first syllable
+ʃˈesʲc > ʃˈesc	Loss of palatalization elsewhere
+ʃˈesc > ʃˈɛsc	/e/ -> /ɛ/
+ʃˈɛsc		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>SLOVAK: /stˈariː/ <starý> (6 changes)
@@ -905,3 +1065,17 @@ STAGE 3: SLOVAK
 zûp > zup	Other pitch accents are lost
 zup > zˈup	Stress fixed on first syllable
 zˈup		Final form
+
+"YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
+	>SLOVAK: /ʒˈɫ̩tiː/ <žltý> (6 changes)
+ʒĭ̂ltŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ʒĭ̂ltŭjĭ > ʒltŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʒltŭj > ʒltɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ʒltɨː > ʒl̩tɨː	Syllabification of /r, l/
+ʒl̩tɨː > ʒl̩tiː	/ɨ/ -> /i/
+STAGE 3: SLOVAK
+ʒl̩tiː > ʒˈl̩tiː	Stress fixed on first syllable
+ʒˈl̩tiː > ʒˈɫ̩tiː	/l/ darkening
+ʒˈɫ̩tiː		Final form

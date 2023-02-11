@@ -12,8 +12,13 @@ GOOD_1,ADJ,dòbrъ / dǒbrŭ,добър / dobˈɤr,добар / dˈobar,dȍbar
 GOOD_1,ADJ,dòbrъjь / dǒbrŭjĭ,,,,,,,,,dobrý / dˈɔbriː,dobrý / dˈobriː,dobry / dˈɔbrɨ,добрий / dˈɔbrej,добры / dˈobrɨ,,,
 TREE_1,NOUN,drъ̏vo / drŭ̂vo,дърво / dɐrvˈɔ,дрво / dˈr̩vo,dȑvo / dr̩̂ʋo,,,,,,,,,,,,,
 TWO_1,NUM,dъ̏va / dŭ̂va,два / dva,два / dvˈa,dvȃ / dʋâː,dvâː,dvâː,dvǎː,dvaː,dvȃ / dʋáː,dva / dʋˈa,dva / dvˈa,dwa / dvˈa,два / dʋˈɑ,два / dvˈa,два / dvˈa,divi,dʊ
+LONG_1,ADJ,dь̀lgъ / dĭˀlɡŭ,дълъг / dˈɤɫɐk,долг / dˈolk,dȕg / dûɡ,dǔːx,,dˈuʒiʧak,,dȏlg / dɔ́ːu̯k,,,,,,,,îɫɡɐs
+LONG_1,ADJ,dь̀lgъjь / dĭˀlɡŭjĭ,,,,,děːlɡi,,dˈowɡi,,dlhý / dˈɫ̩ɦiː,dlouhý / dlˈou̯ɦiː,długi / dwˈuɡʲi,довгий / dˈɔʋɦɪj,доўгі / dˈowɣʲi,долгий / dˈoɫɡʲɪj,,
+ONE_1,NUM,edìnъ / edǐnŭ,един / ɛdˈin,eden,jèdan / jědan,jɛdǎːn,jɛdˈɛn,jˈɛdaːn~jˈɛdan,jˈædæn,édən / ɛ̀ːdən,jeden / jˈɛdɛn,jeden / jˈɛdɛn,jeden / jˈɛdɛn,один / ɔdˈɪn,адзін / aʣʲˈin,один / ɐdʲˈin,vjêns,vʲjênɐs
 LAKE_1,NOUN,ȅzero / êzero,езеро / ˈɛzɛro,езеро / ˈezero,jȅzero / jêzero,,,,,jẹ̑zero / jéːzɛrɔ,jazero / jˈazɛrɔ,jezero / jˈɛzɛro,jezioro / jɛʑˈɔrɔ,озеро / ˈɔzɛrɔ,возера / vˈozʲera,озеро / ˈozʲɪrə,,
 TONGUE_1,NOUN,ęzy̋kъ / ẽzɨˀkŭ,език / ɛzˈik,јазик / jˈazik,jèzik / jězik,zajˈik,zajˈik,jˈɛziːk,jˈæzik,jézik / jɛ̀ːzik,jazyk /jˈazik,jazyk / jˈazɪk,język / jˈɛw̃zɨk,язик / jɐzˈɪk,язык / jæzˈɨk,язык / jɪzˈɨk,,lʲjɛʒˈʊvʲɪs
+SMOOTH_1,ADJ,glàdъkъ / ɡlaˀdŭkŭ,гладък / ɡɫˈadɐk,гладок / ɡlˈadok,glȁdak / ɡlâdak,,,,,gládək / ɡlàːdək,,,,,,,,
+SMOOTH_1,ADJ,glàdъkъjь / ɡlaˀdŭkŭjĭ,,,glàtkī / ɡlǎtkiː,,,,,,hladký / ɦɫˈatkiː,hladký / ɦlˈatkiː,gładki / ɡwˈatkʲi,гладкий / ɦɫɐdkˈɪj,гладкі / ʁɫˈatʲkʲi,гладкий / ɡɫˈatkʲɪj,,
 HOUR_1,NOUN,godina / ɡodina,година / ɡodˈinɐ,година / ɡˈodina,gȍdina / ɡôdina,,,,,,hodina / ɦˈɔɟina,hodina / ɦˈoɟɪna,godzina / ɡɔʥˈina,година / ɦɔdˈɪnɐ,гадзіна / ʁaʣʲˈina,година / ɡɐdʲˈinə,,
 HEAD_1,NOUN,golvȁ / ɡolvaˀ,глава / ɡɫɐvˈa,глава / ɡlˈava,gláva / ɡlǎːʋa,ɡlaːvˈa,ɡlavˈa,ɡlâːva,ɡlˈaːvɒ~ɡlˈɒvɒ,gláva / ɡlàːʋa,hlava / ɦɫˈaʋa,hlava / ɦlˈava,głowa / ɡwˈɔva,голова / ɦɔɫɔʋˈɑ,галава / ʁʌɫavˈa,голова / ɡəɫɐvˈa,ɡâlva,ɡɐɫvˈɐ
 STAR_1,NOUN,gvě̄zdà / ɡvɛːzdǎ,звезда / zvɛzdˈa,ѕвезда / ʣvˈezda,zvijézda / zʋjěːzda,zvjezdˈa,zvɛzdˈa,zvjêzda,zvˈejzdɒ,zvẹ́zda / zʋèːzda,hviezda / ɦʋɪ̯ˈɛzda,hvězda / ɦvjˈɛzda,gwiazda / ɡvjˈazda,,,звезда / zvʲɪzdˈa,zvǎjɡznɛ,ʒvɐjɡʒʲdʲěː
@@ -22,18 +27,20 @@ HORSE,NOUN,kòňь / kǒɲĭ,кон / kˈon,коњ / kˈoɲ,kȍnj / kôɲ,,,,
 BARK_1,NOUN,korà / korǎ,кора / korˈa,кора / kˈora,kȍra / kôra,kˈɔra,kɔ̌ːra,ku̯ɔ̌ra,kˈu̯orɒ,skọ̄rja / skòːrja~skóːrja,kôra / kʊ̯ˈɔra,kůra / kˈuːra,kora / kˈɔra,кора / kɔrˈɑ,кара / karˈa,кора / kɐrˈa,,
 ROOT_1,NOUN,kȍrě̄nь / kôrɛːnĭ,корен / kˈɔrɛn,корен / kˈoren,kȍrijēn / kôrjeːn,kˈɔrɛn,kɔ̌ːrɛn,ku̯ɔ̌rɛn,kˈu̯orænɒ,korẹ̑n / kɔrе́ːn,koreň / kˈɔrɛɲ,kořen / kˈor̝ɛn,korzeń / kˈɔʐɛɲ,корінь / kˈɔrʲinʲ,корань / kˈoranʲ,корень / kˈorʲɪnʲ,,
 COW_1,NOUN,kőrva / koˀrva,крава / krˈavɐ,крава / krˈava,krȁva / krâʋa,,,,,kráva / kràːʋa,krava / krˈava,kráva / krˈaːva,krowa / krˈɔva,корова / kɔrˈɔʋɐ,карова / karˈova,корова / kɐrˈovə,,
-BONE_1,NOUN,kȍstь / kôstĭ,кост / kˈɔst,* коска / kˈoska,kȏst / kôːst,ku̯ôs,kôːst,ku̯ôst,kows,kọ̑st / kóːst,kosť / kˈɔsc,kost / kˈost,kość / kˈɔɕʨ,кість / kʲˈistʲ,косць / kosʲʦʲ,кость / kˈosʲtʲ,,
+BONE_1,NOUN,kȍstь / kôstĭ,кост / kˈɔst,* коска / kˈoska,kȏst / kôːst,ku̯ôs,kôːst,ku̯ôst,kows,kọ̑st / kóːst,kosť / kˈɔsc,kost / kˈost,kość / kˈɔɕʨ,кість / kʲˈistʲ,косць / kˈosʲʦʲ,кость / kˈosʲtʲ,,
 WING_1,NOUN,krīdlò / kriːdlǒ,крило / kriɫˈɔ,крило / krˈilo,krílo / krǐːlo,,,,,krílo / krìːlɔ,krídlo / krˈiːdɫɔ,křídlo / kr̝̊ˈiːdlo,*skrzydło / skʂˈɨdwɔ,крило / krɪɫˈɔ,крыло / krɨɫˈo,крыло / krɨɫˈo,,
-BLOOD_1,NOUN,kry̑ / krɨ̂ː,кръв / krˈɤf,крв / kˈr̩f,kȓv / kr̩̂ːʋ,kr̩̂f,krîːj,kr̩v,kɛrv,krȋ / kríː,krv / kˈr̩ʋ,krev / krˈɛf,krew / krˈɛf,кров / krˈɔu̯,кроў / krˈow,кровь / krˈofʲ,,krɐ̌wjɐs
-FLOWER_1,NOUN,kvě̑tъ / kvɛ̂ːtŭ,цвят / ʦvʲˈat,цвет / ʦvˈet,cvijȇt / ʦʋjêːt,,,,,cvẹ̑t / ʦʋéːt,kvet / kʋˈɛt,květ / kvjˈɛt,kwiat / kfjˈat,квітка / kʋʲˈitkɐ,кветка / kʲvʲˈetka,цвет / ʦvʲˈet,,
-FLOWER_1,NOUN,kvě̑tъkъ / kvɛtŭ̂kŭ,,,,,,,,,,,,,,цветок / ʦvʲɪtˈok,,
+BLOOD_1,NOUN,kry̑ / krɨ̂ː,,,,,krîːj,,,krȋ / kríː,,,,,,,,
+BLOOD_1,NOUN,krъ̏vь / krŭ̂vĭ,кръв / krˈɤf,крв / kˈr̩f,kȓv / kr̩̂ːʋ,kr̩̂f,,kr̩v,kɛrv,,krv / kˈr̩ʋ,krev / krˈɛf,krew / krˈɛf,кров / krˈɔu̯,кроў / krˈow,кровь / krˈofʲ,,krɐ̌wjɐs
+FLOWER_1,NOUN,kvě̑tъ / kvɛ̂ːtŭ,цвят / ʦvʲˈat,цвет / ʦvˈet,cvijȇt / ʦʋjêːt,,,,,cvẹ̑t / ʦʋéːt,kvet / kʋˈɛt,květ / kvjˈɛt,kwiat / kfjˈat,цвіт / ʦʋʲˈit,цвет / ʦʲvʲˈet,цвет / ʦvʲˈet,,
+FLOWER_1,NOUN,kvě̑tъkъ / kvɛtŭ̂kŭ,,,,,,,,,,,,квітка / kʋʲˈitkɐ,кветка / kʲvʲˈetka,цветок / ʦvʲɪtˈok,,
 FLOWERS_1,NOUN,kvě̏tьje / kvɛ̂tĭje,цвете / ʦvˈɛtɛ,,,,,,,,,,,,,,,
 ICE_1,NOUN,lȅdъ / lêdŭ,лед / lˈɛt,лед / lˈet,lȇd / lêːd,,,,,lẹ̑d / léːt,ľad / ʎˈat,led / lˈɛt,lód / lˈut,лід / lʲˈid,лёд / lʲˈɵt,лёд / lʲˈɵt,,
 SUMMER_1,NOUN,lě̀to / lɛ̌to,лято / lʲˈato,лето / lˈeto,ljȅto / ʎêto,lȅto / lˈɛtɔ,lěːtɔ,ljětɔ,ljˈetɔ,lẹ́to / lèːtɔ,leto / lˈɛtɔ,léto / lˈɛːto,lato / lˈatɔ,літо / lʲˈitɔ,лета / lʲˈeta,лето / lʲˈetə,,
 LEAF_1,NOUN,lȋstъ / lîːstŭ,лист / lˈist,лист / lˈist,lȋst / lîːst,lîːs,,lîːst,lˈiːʃʧæ,lȋst / líːst,list / lˈist,list / lˈɪst,*liść / lʲˈiɕʨ,лист / ɫˈɪst,ліст / lʲˈist,лист / lʲˈist,,
-MILK_1,NOUN,mělkò / mɛlkǒ,мляко / mlʲˈako,млеко / mlˈeko,mlijéko / mljěːko,,,,,mlẹ́ko / mlèːkɔ,mlieko / mlɪ̯ˈɛkɔ,mléko / mlˈɛːko,mleko / mlˈɛkɔ,молоко / mɔɫɔkˈɔ,малако / maɫakˈo,молоко / məɫɐkˈo,,
-MOON_2,NOUN,mě̀sę̄cь / mɛ̌sẽːcĭ,,meseʧina,mjêseːʦ,mˈɛsɛʦ,měːsɛʦ,misɛʦ,,mɛ̀ːsɛʦ,mesiac / mˈɛsɪ̯aʦ,měsíc / mɲˈɛsiːʦ,,mʲˈisʲɐʦʲ,mʲˈesʲæʦ,,mɛːnɛss,mʲeːnˈʊlʲɪs
+MILK_1,NOUN,mělkò / mɛlkǒ,мляко / mlʲˈako,млеко / mlˈeko,mlijéko / mljěːko,,,,,mlẹ́ko / mlèːkɔ,mlieko / mlɪ̯ˈɛkɔ,mléko / mlˈɛːko,mleko / mlˈɛkɔ,молоко / mɔɫɔkˈɔ,малако / mʌɫakˈo,молоко / məɫɐkˈo,,
+MONTH_1,NOUN,mě̀sę̄cь / mɛˀsẽːʦĭ,месец / mˈɛsɛʦ,месец / mˈeseʦ,mjȅsēc / mjêseːʦ,mˈɛsɛʦ,měːsɛʦ,misɛʦ,,mẹ̑səc / méːsəʦ,mesiac / mˈɛsɪ̯aʦ,měsíc / mɲˈɛsiːʦ,miesiąc / mjˈɛɕɔnʦ,місяць / mʲˈisʲɐʦʲ,месяц / mʲˈesʲæʦ,месяц / mʲˈesʲɪʦ,mɛːnɛss,mʲeːnˈʊlʲɪs
 MEAT_1,NOUN,mę̑so / mẽ̂ːso,месо / mɛsˈɔ,месо / mˈeso,mȇso / mêːso,mjêsɔ,mêːsɔ,mjêsɔ,mˈejsɔ,mesọ̑ / mesóː,mäso / mˈæsɔ,maso / mˈaso,mięso / mjˈɛw̃sɔ,м'ясо / mjˈɑsɔ,мяса / mʲˈæsa,мясо / mʲˈasə,,(mʲeːsˈɐ)
+SEA_1,NOUN,mȍře / môrʲe,море / morˈɛ,море / mˈore,mȏre / môːre,,,,,mọ̑rje~morjẹ̑ / móːrjɛ~mɔrjéː,more / mˈɔrɛ,moře / mˈor̝ɛ,morze / mˈɔʐɛ,море / mˈɔrɛ,мора / mˈora,море / mˈorʲe,,
 FINGERNAIL_1,NOUN,nȍgъtь / nôɡŭtĭ,нокът / nˈɔkɐt,нокт / nˈokt,nȍkat / nôkat,nˈɔxat,nɔ̌ːxɛt~nɔ̌ːfɛt,nu̯ɔ̌ɦat,nˈu̯ovæt,nọ̑ht / nóːxt,necht / ɲˈɛxt,nehet / nˈɛɦɛt,*paznokieć / paznˈɔkʲɛʨ,ніготь / nʲˈiɦɔtʲ,ногаць / nˈoʁaʦʲ,ноготь / nˈoɡətʲ,naks,nɐ̌ɡɐs
 NIGHT_1,NOUN,nȏktь / nôːktĭ,нощ / nˈɔʃt,ноќ / nˈoc,nȏć / nôːʨ,nu̯ôc,nôːc,nu̯ôc,nowʧ,nọ̑č / nóːʧ,noc / nˈɔʦ,noc / nˈoʦ,noc / nˈɔʦ,ніч / nʲˈiʧ,ноч / nˈoʧ,ночь / nˈoʨ,nakts,nɐktʲˈɪs
 CLOUD_1,NOUN,ȍbolkъ / ôbolkŭ,облак / ˈɔbɫɐk,облак / ˈoblak,ȍblāk / ôblaːk,ˈɔblak,ɔ̌ːblak,u̯ɔ̌blak~ʔˈɔblak,ˈu̯oblɒk,oblȃk / obláːk,oblak / ˈɔbɫak,oblak / ˈoblak,obłok / ˈɔbwɔk,,воблака / vˈobɫaka,облоко / ˈobɫəkə,,
@@ -49,12 +56,15 @@ BIRD_1,NOUN,pъtãkъ / pŭtǎːkŭ,,,,,,,,,vták / ftˈaːk,pták / ptˈaː
 BIRD_1,NOUN,pъti̋ca / pŭtiˀʦa,птица / ptˈiʦɐ,,ptȉca / ptîʦa,tic,ftˈiʦa,ptˈiʦa~tˈiʦa,tˈiʦːa,ptíca / ptìːʦa,,,,,,птица / ptʲˈiʦə,putns,
 FULL_1,ADJ,pь̋lnъ / pĭˀlnŭ,пълен / pˈɤlɛn,полн / pˈoln,pȕn / pûn,pǔːn,,pûːn,pun,pȏłn / pɔ́ːu̯n,,,,,,,pīlns,pîɫnɐs
 FULL_1,ADJ,pь̋lnъjь / pĭˀlnŭjĭ,,,,,pˈɛlni,,,,plný / pˈɫ̩niː,plný / pˈl̩niː,pełny / pˈɛwnɨ,повний / pˈɔʋnej,поўны / pˈownɨ,полный / pˈoɫnɨj,,
-FINGER_1,NOUN,pь̃rstъ / pĭ́ːrstŭ,,,,,,,,,,,,,,,,
+FINGER_1,NOUN,pь̃rstъ / pĭ́ːrstŭ,пръст / prˈɤst,прст / pˈr̩st,pȑst / pr̩̂st,,,,,pȓst / pə́rst,prst / pˈr̩st,prst / pˈr̩st,,перст / pˈɛrst,,перст / pʲˈerst,,
 DOG_2,NOUN,pь̀sъ / pĭ̌sŭ,,,pȁs / pâs,,pɛs,pas,,pə̏s / pə́s,pes / pˈɛs,pes / pˈɛs,pies / pjˈɛs,пес / pˈɛs,пёс / pʲˈɵs,пёс / pʲˈɵs,,
 RIVER_1,NOUN,rěkà / rɛːkǎ,река / rɛkˈa,,rijéka / rjěːka,,,,,rẹ́ka / rèːka,rieka / rɪ̯ˈɛka,řeka / r̝ˈɛka,rzeka / ʐˈɛka,ріка / rʲikˈɑ,рака / rakˈa,река / rʲɪkˈa,,
-HORN_1,NOUN,rȍgъ / rôɡŭ,рог / rˈɔk,рог / rˈok,rȏg / rôːɡ,ru̯ôx,rôːx,ru̯ôɡ,ru̯oɡ,rọ̑g / róːk,roh / rˈɔx,roh / rˈox,róg / rˈuk,ріг / rʲiɦ,рог / roʁ̥,рог / rok,raks,rɐ̌ɡɐs
+HORN_1,NOUN,rȍgъ / rôɡŭ,рог / rˈɔk,рог / rˈok,rȏg / rôːɡ,ru̯ôx,rôːx,ru̯ôɡ,ru̯oɡ,rọ̑g / róːk,roh / rˈɔx,roh / rˈox,róg / rˈuk,ріг / rʲˈiɦ,рог / rˈoχ,рог / rˈok,raks,rɐ̌ɡɐs
 HAND_1,NOUN,rǭkà / rõːkǎ,ръка / rɐkˈa,рака / rˈaka,rúka / rǔːka,ru̯okˈa,rukˈa,rˈuka,rˈowka,róka / rɔ̀ːka,ruka / rˈuka,ruka / rˈuka,ręka / rˈɛŋka,рука / rʊkˈɑ,рука / rukˈa,рука / rʊkˈa,ruɔ̯̌ka,rɐŋkˈɐ
 FISH_1,NOUN,rỳba / rɨ̌ba,риба / rˈibɐ,риба / rˈiba,rȉba / rîba,rˈiba,rˈiba,rˈiba,rˈibɒ,ríba / rìːba,ryba / rˈiba,ryba / rˈɪba,ryba / rˈɨba,риба / rˈɪbɐ,рыба / rˈɨba,рыба / rˈɨbə,,
+SEVEN_1,NUM,sèdmь / sědmĭ,седем / sˈɛdɛm,седум / sˈedum,sȅdam / sêdam,,,,,sẹ́dəm / sèːdəm,sedem / sˈɛɟɛm,sedm / sˈɛdm̩,siedem / ɕˈɛdɛm,сім / sʲˈim,сем / sʲˈem,семь / sʲˈemʲ,,
+SIX_1,NUM,šȇstь / ʃêːstĭ,шест / ʃˈɛst,шест / ʃˈest,šȇst / ʃêːst,,,,,šẹ̑st / ʃéːst,šesť / ʃˈɛsc,šest / ʃˈɛst,sześć / ʂˈɛɕʨ,шість / ʃʲˈistʲ,шэсць / ʂˈesʲʦʲ,шесть / ʂˈɛsʲtʲ,,
+SNOW_1,NOUN,sně̑gъ / snɛ̂ːɡŭ,сняг / snʲˈak,снег / snˈek,snijȇg / snjêːɡ,,,,,snẹ̑g / snéːk,sneh / sɲˈɛx,sníh / sɲˈiːx,śnieg / ɕɲˈɛk,сніг / snʲˈiɦ,снег / sʲnʲˈeχ,снег / sʲnʲˈek,,
 SALT_1,NOUN,sȍlь / sôlĭ,сол / sˈɔɫ,сол / sˈol,sȏl / sôːl,su̯ôl,sôːl,su̯ôl,sowj,sọ̑ł / sóːu̯,soľ / sˈɔʎ,sůl / sˈuːl,sól / sˈul,сіль / sˈilʲ,соль / sˈolʲ,соль / sˈolʲ,sǎːls,
 OLD_1,ADJ,sta̋rъ / staˀrŭ,стар / stˈar,,stȁr / stâr,,,,,stȁr / stár,,,,,,,,
 OLD_1,ADJ,sta̋rъjь / staˀrŭjĭ,,,,,,,,,starý / stˈariː,starý / stˈariː,stary / stˈarɨ,старий / stɐrˈɪj,стары / starˈɨ,старый / stˈarɨj,,
@@ -63,6 +73,7 @@ DRY_1,ADJ,sȗxъjь / sûːxŭjĭ,,,,,,,,,suchý / sˈuxiː,suchý / sˈuxiː
 HAPPINESS_1,NOUN,sъčę̑stьje / sŭʧẽ̂ːstĭje,щастие / ʃtˈastiɛ,,,,,,,,šťastie / ʃcˈascɪ̯ɛ,štěstí / ʃcˈɛsciː,szczęście / ʂʈ͡ʂˈɛɲɕʨɛ,щастя / ʃʧˈɑsʲtʲɐ,шчасце / ʃʧˈasʲʦʲe,счастье / ɕːˈæsʲtʲje,,
 SUN_1,NOUN,sъ̏lnьce / sŭ̂lnĭʦe,слънце / sɫˈɤnʦɛ,сонце / sˈonʦe,sȗnce / sûːnʦe,sǔːnʦe,sěːnʦɛ,sûːnʦɛ,sˈownʦæ~sˈu̯onʦæ,sọ̑nce / sóːnʦɛ,slnce / sˈɫ̩nʦɛ,slunce / slˈunʦɛ,słońce / swˈɔɲʦɛ,сонце / sˈɔnʦɛ,сонца / sˈonʦa,солнце / sˈonʦə,sāwlɛ,sɐ̂wlʲeː
 HEART_1,NOUN,sь̑rdьce / sĭ̂rdĭʦe,сърце / sɐrʦˈɛ,срце / sˈr̩ʦe,sȑce / sr̩̂ʦe,sˈr̩ʦɛ,sˈɛrʦɛ,sˈr̩ʦɛ,sˈɛrʦæ,srcẹ̑ / sərʦéː,srdce / sˈr̩ʦɛ,srdce / sˈr̩ʦɛ,serce / sˈɛrʦɛ,серце / sˈɛrʦɛ,сэрца / sˈɛrʦa,сердце / sʲˈerʦə,sîrts,ʃʲɪrʲdʲˈɪs
+BODY_1,NOUN,tě̑lo / tɛ̂ːlo,тяло / tʲˈaɫo,тело / tˈelo,tijȇlo / tjêːlo,,,,,telọ̑ / telóː,telo / cˈɛɫɔ,tělo / cˈɛlo,ciało / ʨˈawɔ,тіло / tʲˈiɫɔ,цела / ʦʲˈeɫa,тело / tʲˈeɫə,,
 WARM_2,ADJ,tèplъjь / těplŭjĭ,,,,,,,,,teplý / cˈɛpliː,teplý / tˈɛpliː,ciepły / ʨˈɛpwɨ,теплий / tˈɛpɫej,цёплы / ʦʲˈɵpɫɨ,тёплый / tʲˈɵpɫɨj,,
 HEAVY_1,ADJ,tęžьkъ / tẽʒĭkŭ,тежък / tˈɛʒɐk,тежок / tˈeʒok,téžak / těːʒak,tˈɛʒak,těːʃki,tjêʒak,tˈæʒæk,téžək / tɛ̀ːʒək,,,,,,,,
 HEAVY_1,ADJ,tęžьkъjь / tẽʒĭkŭjĭ,,,,,,,,,ťažký / cˈaʃkiː,těžký / cˈɛʃkiː,ciężki / ʨˈɛw̃ʂkʲi,тяжкий / tʲɐʒkˈej,цяжкі / ʦʲˈæʂkʲi,тяжкий / tʲˈaʂkʲɪj,,
@@ -70,6 +81,7 @@ WARM_2,ADJ,tòplъ / tǒplŭ,топъл / tˈɔpɐɫ,топол / tˈopol,tȍ
 GRASS_1,NOUN,trāvà / traːvǎ,трева / trɛvˈa,трева / trˈɛva,tráva / trǎːʋa,,,,,tráva / tràːʋa,tráva / trˈaːva,tráva / trˈaːva,trawa / trˈava,трава / trɐʋˈɑ,трава / travˈa,трава / trɐvˈa,,
 MOUTH_1,NOUN,ūstà / uːstǎ,уста / ustˈa,уста / ˈusta,ústa / ǔːsta,ǔːsta,ǔːsta,ʔûːsta,,ústa / ùːsta,ústa / ˈuːsta,ústa / ˈuːsta,usta / ˈusta,,,,,
 EAR_1,NOUN,ȗxo / ûːxo,ухо / uxˈɔ,уво / ˈuvo,ȕho / ûxo,ûːxɔ,ûːxɔ,ǔːɦɔ,vuʃˈejso,uhọ̑ / uxóː,ucho / ˈuxɔ,ucho / ˈuxo,ucho / ˈuxɔ,вухо / wˈuxɔ,вуха / vˈuxa,ухо / ˈuxə,ǎwss,ɐwsʲˈɪs
+WIND_1,NOUN,vě̀trъ / vɛˀtrŭ,вятър / vʲˈatɐr,ветер / vˈeter,vjȅtar / ʋjêtar,vˈɛtar,věːtɛr,vjětar,vjˈetær,vẹ̑tər / ʋéːtər,vietor / vɪ̯ˈɛtɔr,vítr / vˈiːtr̩,wiatr / vjˈatr,вітер / ʋʲˈitɛr,вецер / vʲˈeʦʲer,ветер / vʲˈetʲɪr,vɛːjʃ,vʲêːjɛs
 COLD_2,ADJ,xȏldьnъ / xôːldĭnŭ,,,hládan / xlǎːdan,xlâːdan,,,,hlȃdən / xláːdən,,,,,,,,
 COLD_2,ADJ,xȏldьnъjь / xôːldĭnŭjĭ,,,,,xlǎːdni,,,,chladný / xɫˈadniː,chladný / xlˈadniː,chłodny / xwˈɔdnɨ,холодний / xɔɫˈɔdnej,халодны / xaɫˈodnɨ,холодный / xɐɫˈodnɨj,,
 GREEN_1,ADJ,zelènъ / zelěnŭ,зелен / zɛlˈɛn,зелен / zˈɛlɛn,zèlen / zělen,zˈɛlɛn,,zˈɛljɛn,zˈælæn,zelȅn / zɛlɛ́n,,,,,,,zǎʎʃ,ʒɐ̌lʲɛs
@@ -91,13 +103,11 @@ GIVE_1,,,dam,daj,dâti,dat,dat,dat,dɒt~daːt,dàːti,dac,daːt,daʨ,dˈɑtɪ,
 I_1,,,as,jas,jâː,jǎː,ja,jâː,jaː,jás,ja,jaː,ja,jɑ,jæ,ja,ɛs,ɐʃ
 KILL_1,,,ubˈijɐ,ubije,ǔbiti,ubˈit,ubˈit,ʔˈubit,ˈubit,ubìːti,zabic,zabiːt,zabʲiʨ,ʊbˈɪtɪ,zabʲˈiʦʲ,ʊbʲˈitʲ,,
 LIE_1,,,lɛʒˈɤ,ʎeʒi,lěʒati,lɛʒˈat,lɛʒˈat,lˈɛʒat,lˈæʒɒt,lɛʒàːti,ɫɛʒac,lɛʒɛt,lɛʐɛʨ,ɫɛʒˈɑtɪ,lʲæʐˈaʦʲ,lʲɪʐˈatʲ,,
-LONG_1,,,dˈɤɫɐk,dolk~dok,dûɡ~dûɡaʧak,dǔːx,děːlɡi,dˈuʒiʧak,dˈowɡi,dɔ̀ːu̯k,dɫ̩ɦiː,dlou̯ɦiː,dwuɡʲi,dˈɔʋɦɪi̯,dˈowɣʲi,dˈoɫɡʲɪj,,îɫɡɐs
 LOUSE_1,,,vˈɤʃkɐ,voʃka,ûːʃ,ʃɛnˈaʦ,svɛnˈɛʦ,vûːʃ,vuːʃ,ùːʃ,ʋɔʃ,vɛʃ,vɛʂ,wˈɔʃɐ,voʂ,voʂ,,
 NAME_1,,,ˈimɛ,ime,îme,ˈimɛ,ˈimɛ~jˈimɛ,ʔimɛ,ˈimæ,imɛ̀ː,mɛnɔ,jmɛːno,imjɛ,imjˈɑ,imʲˈæ,ˈimʲə,,
 NEW_1,,,nɔf,nof,nôʋ,nu̯ǒf,nɔ̌ːvi,nu̯ôv,nowv,nɔ́u̯,nɔʋiː,noviː,nɔvɨ,nɔʋˈɪi̯,nˈovɨ,nˈovɨj,,nɐ̌wjɛs
 NOSE_1,,,nɔs,nos,nôːs,nu̯ôs,nôːs,nu̯ôs,nu̯os~nows,nɔ̀ːs,nɔs,nos,nɔs,nʲis,nos,nos,,nôːsʲɪs
 NOT_1,,,nɛ,ne,nê,nɛ,nɛ,nɛ,næ,nɛ,ɲɪ̯ɛ,nɛ,ɲɛ,nɛ,nʲe,nʲɪ,nɛ,nʲɛ
-ONE_1,,,ɛdˈin,eden,jědan,jɛdǎːn,jɛdˈɛn,jˈɛdaːn~jˈɛdan,jˈædæn,éːdɛn,jɛdɛn,jɛdɛn,jɛdɛn,ɔdˈɪn,aʣʲˈin,ɐdʲˈin,vjêns,vʲjênɐs
 SEED_1,,,sˈɛmɛ,seme,sjême,sˈɛmɛn,sěːmɛ,sˈimɛ,sjˈemæ,sɛ̀ːmɛ,sɛmɛnɔ,sɛmɛno,naɕɔnɔ,sʲˈimjɐ,sʲˈemʲæ,sʲˈemʲə,sǣːkla,sʲêːkɫɐ
 SIT_1,,,sɛdʲˈɤ,sedi,sjěditi,sɛdˈɛt,sɛdˈɛt,sˈidit,sjˈedit,sɛdɛ̀ːti,sɛɟɪ̯ɛc,sɛɟɛt,ɕɛʥɛʨ,sɪdʲˈitɪ,sʲæʣʲˈeʦʲ,sʲɪdʲˈetʲ,sêːdêːt,sʲeːdʲêːtʲɪ
 SLEEP_1,,,spʲɤ,spije,spâti,spat,spat,spat,spaːt,spàːti,spac,spaːt,spaʨ,spˈɑtɪ,spaʦʲ,spatʲ,,
@@ -110,7 +120,6 @@ THOU_1,,,ti,ti,tîː,tîː,tîː,tîː,tiː,tìː,ti,tɪ,tɨ,tɪ,tɨ,tɨ,tu
 WATER_1,,,vodˈa,voda,ʋǒda,vɔdˈa,vɔdˈa,vu̯ɔ̌da,vˈu̯odɒ,ʋóːda,ʋɔda,voda,vɔda,wɔdˈɑ,vadˈa,vɐdˈa,ûːděns,vɐnduə̌
 WE_1,,,nˈiɛ,nije,mîː,mîː,mîː,mîː,miː,mìː,mi,mɪ,mɨ,mɪ,mɨ,mɨ,mɛːs,mʲæ̌s
 WHO_1,,,kɔj,koj,tkô,kiː,kîː,ɡdɔ~dɔ,kow,kdɔ̀ː,ktɔ,ɡdo,ktɔ,xtɔ,xto,kto,kas,kɐs
-WIND_1,,,vʲˈatɐr,veter,ʋjêtar,vˈɛtar,věːtɛr,vjětar,vjˈetær,ʋɛ̀ːtɛr,ʋɪ̯ɛtɔr,viːtr̩,vjatr,ʋʲˈitɛr,vʲˈeʦʲer,vʲˈetʲɪr,vɛːjʃ,vʲêːjɛs
 FAR_1,,,dɐlˈɛʧɛ,daʎeko,dalěko,,děːlɡɔ,dǎːlɛkɔ,dˈaːlkɔ,dàːlɛʧ,ɟaɫɛkɔ,dalɛko,dalɛkɔ,dɐɫˈɛkɔ,dalʲˈɵka,dəlʲɪkˈo,,
 MAN_1,,,mɤʃ,maʃ,muʃkǎːraʦ,(muʃkîː),mûːʃ~mǔːʃki~mˈuʃki,mûːʒ,mowʃ~mɔʃkiː,mɔ̀ːʃ~móːʃki,muʃ,muʃ,mɛw̃ʐʈ͡ʂɨzna,,muʂʧˈɨna,mʊɕːˈinə,,
 NEAR_1,,,blˈizɐk,bʎizu,blîzak,blǐːzu,blǐːzu,,blˈizu~blˈiːzu,blìːʒni,bɫiːski,bliːskiː,blʲiskʲi,bɫɪzʲkˈɪi̯,blʲˈisʲkʲi,blʲˈiskʲɪj,,
@@ -141,16 +150,11 @@ MOTHER_1,,,mˈajkɐ,,mâːjka,,,,,màːti,mac~matka,matka,matka,mˈɑtɪ,mˈa�
 MOUNTAIN_2,,,,,,ɡɔrˈa,ɡɔrˈa,ɡu̯ɔ̌ra,,ɡóːra,,ɦora,ɡura,ɦɔrˈɑ,ʁarˈa,ɡɐrˈa,,
 PLAY_1,,,iɡrˈajɐ,,ǐɡratise,,,,,iɡràːtisɛ,ɦrac,ɦraːt,ɡraʨ,ɦrˈɑtɪ,iʁrˈaʦʲ,ɪɡrˈatʲ,,
 RUB_1,,,trˈijɐ,,tr̩̂ti,,,,,trɛ̀ːti,trɪ̯ɛc,tr̝̊iːt,tʂɛʨ,tˈɛrtɪ,ʦʲˈerʦʲi,tʲɪrʲˈetʲ,,
-SEA_1,,,morˈɛ,,môːre,,,,,mɔ̀ːrɛ,mɔrɛ,mor̝ɛ,mɔʐɛ,mˈɔrɛ,mˈora,mˈorʲe,,
-SEVEN_1,,,sˈɛdɛm,,sêdam,,,,,sɛ̀ːdɛm,sɛɟɛm,sɛdm̩,ɕɛdɛm,sʲim,sʲem,sʲemʲ,,
 SEW_1,,,ʃˈijɐ,,ʃîti,,,,,ʃìːʋati,ʃic,ʃiːt,ʂɨʨ,ʃˈɪtɪ,ʂɨʦʲ,ʂɨtʲ,,
 SHARP_1,,,ˈɔstɐr,,ôʃtar,,,,,ɔ̀ːstɛr,ɔstriː,ostriː,ɔstrɨ,ɦˈɔstrɪi̯,vˈostrɨ,ˈostrɨj,,
 SHOOT_1,,,strˈɛlʲɐm,,strjěːʎati,,,,,strɛ̀ːlati,strɛɫic~strɪ̯ɛʎac,str̝̊iːlɛt,stʂɛlaʨ,strʲilʲˈɑtɪ,stralʲˈæʦʲ,strʲɪlʲˈætʲ,,
 SING_1,,,pˈɛjɐ,,pjêʋati,,,,,pɛ̀ːti,spɪ̯ɛʋac,spiːvat,ɕpjɛvaʨ,spʲiʋˈɑtɪ,pʲeʦʲ~sʲpʲævˈaʦʲ,pʲetʲ,,
-SIX_1,,,ʃɛst,,ʃêːst,,,,,ʃɛ̀ːst,ʃɛsc,ʃɛst,sześć / ʂɛɕʨ,ʃʲistʲ,ʂʲesʲʦʲ,ʂɛsʲtʲ,,
 SKY_1,,,nɛbˈɛ,,nêbo,,,,,nɛbɔ̀ː,ɲɛbɔ,nɛbɛ,ɲɛbɔ,nˈɛbɔ,nʲˈeba,nʲˈebə,,
-SMOOTH_1,,,ɡɫˈadɐk,,ɡlâdak,,,,,ɡlàːdɛk,ɦɫatkiː,ɦlatkiː,ɡwatkʲi,ɦɫɐdkˈɪi̯,ʁɫˈatʲkʲi,ɡɫˈatkʲɪj,,
-SNOW_1,,,snʲak,,snjêːɡ,,,,,snɛ̀ːk,sɲɛx,sɲiːx,ɕɲɛk,snʲiɦ,snʲeʁ̥,sʲnʲek,,
 THERE_1,,,tam,,tâmo,,,,,tám,tam,tam,tam,tɑm,tam,tam,,
 THREE_1,,,tri,,trîː,,,,,trìː,tri,tr̝̊ɪ,tʂɨ,trɪ,trɨ,trʲi,,
 TWENTY_1,,,dvˈajsɛt~dvˈadɛsɛt,,dʋǎːdeseːt,,,,,dʋàːjsɛt,dʋatsac,dvaʦɛt,dvaʥɛɕʨa,dʋˈɑdʦʲɐtʲ,dvˈaʦʦaʦʲ,dvˈatʦɨtʲ,,

@@ -1,27 +1,4 @@
-RUSSIAN: 80.6% [58/72] (average 6.4 changes)
-
-"ONE_1": /edǐnŭ/ <edìnъ>
-	>RUSSIAN: */jedʲˈin/ - /ɐdʲˈin/ <один>
-edǐnŭ		Etymon
-STAGE 1: COMMON SLAVIC
-edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
-jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
-jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
-jedʲˈin		Final form
-
-"LAKE_1": /êzero/ <ȅzero>
-	>RUSSIAN: */jˈezʲɪrə/ - /ˈozʲɪrə/ <озеро>
-êzero		Etymon
-STAGE 1: COMMON SLAVIC
-êzero > jêzero	Addition of /j/ before word-initial front vowels
-jêzero > jêzʲero	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-jêzʲero > jˈezʲero	Pitch accent becomes stress accent
-STAGE 3: RUSSIAN
-jˈezʲero > jˈezʲɪrə	Unstressed vowel reduction
-jˈezʲɪrə		Final form
+RUSSIAN: 83.3% [60/72] (average 6.5 changes)
 
 "SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
 	>RUSSIAN: */ɡɫˈatʲkʲɪj/ - /ɡɫˈatkʲɪj/ <гладкий>
@@ -310,6 +287,33 @@ STAGE 3: RUSSIAN
 dˈoɫɡɨj > dˈoɫɡʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
 dˈoɫɡʲij > dˈoɫɡʲɪj	Unstressed vowel reduction
 dˈoɫɡʲɪj		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>RUSSIAN: /ɐdʲˈin/ <один> (7 changes)
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
+jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
+jedʲˈin > odʲˈin	Word-initial /je/ -> /o/
+STAGE 3: RUSSIAN
+odʲˈin > ɐdʲˈin	Unstressed vowel reduction
+ɐdʲˈin		Final form
+
+"LAKE_1": /êzero/ <ȅzero>
+	>RUSSIAN: /ˈozʲɪrə/ <озеро> (6 changes)
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+jêzero > jêzʲero	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jêzʲero > jˈezʲero	Pitch accent becomes stress accent
+jˈezʲero > ˈozʲero	Word-initial /je/ -> /o/
+STAGE 3: RUSSIAN
+ˈozʲero > ˈozʲɪrə	Unstressed vowel reduction
+ˈozʲɪrə		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>RUSSIAN: /jɪzˈɨk/ <язык> (6 changes)

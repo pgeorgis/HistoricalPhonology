@@ -1,4 +1,4 @@
-BELARUSIAN: 59.7% [43/72] (average 6.2 changes)
+BELARUSIAN: 62.5% [45/72] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -57,31 +57,6 @@ STAGE 4: BELARUSIAN
 dˈoɫɣɨj > dˈoɫʁɨj	/ɣ/ -> /ʁ/
 dˈoɫʁɨj > dˈoɫʁɨ	Loss of /j/ word-finally
 dˈoɫʁɨ		Final form
-
-"ONE_1": /edǐnŭ/ <edìnъ>
-	>BELARUSIAN: */jeʣʲˈin/ - /aʣʲˈin/ <адзін>
-edǐnŭ		Etymon
-STAGE 1: COMMON SLAVIC
-edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
-jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
-jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: BELARUSIAN
-jedʲˈin > jeʣʲˈin	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-jeʣʲˈin		Final form
-
-"LAKE_1": /êzero/ <ȅzero>
-	>BELARUSIAN: */jˈezʲera/ - /vˈozʲera/ <возера>
-êzero		Etymon
-STAGE 1: COMMON SLAVIC
-êzero > jêzero	Addition of /j/ before word-initial front vowels
-jêzero > jêzʲero	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-jêzʲero > jˈezʲero	Pitch accent becomes stress accent
-STAGE 3: BELARUSIAN
-jˈezʲero > jˈezʲera	Akanye: unstressed /o, ɔ/ merged with /a/
-jˈezʲera		Final form
 
 "SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
 	>BELARUSIAN: */ʁɫˈatkɨ/ - /ʁɫˈatʲkʲi/ <гладкі>
@@ -468,6 +443,36 @@ dŭ̂va > dˈŭva	Pitch accent becomes stress accent
 dˈŭva > dva	Loss of weak yers /ĭ, ŭ/ -> ∅
 dva > dvˈa	Unaccented words acquire stress on penultimate syllable
 dvˈa		Final form
+
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>BELARUSIAN: /aʣʲˈin/ <адзін> (7 changes)
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
+jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
+jedʲˈin > odʲˈin	Word-initial /je/ -> /o/
+STAGE 3: BELARUSIAN
+odʲˈin > oʣʲˈin	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+oʣʲˈin > aʣʲˈin	Akanye: unstressed /o, ɔ/ merged with /a/
+aʣʲˈin		Final form
+
+"LAKE_1": /êzero/ <ȅzero>
+	>BELARUSIAN: /vˈozʲera/ <возера> (6 changes)
+êzero		Etymon
+STAGE 1: COMMON SLAVIC
+êzero > jêzero	Addition of /j/ before word-initial front vowels
+jêzero > jêzʲero	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jêzʲero > jˈezʲero	Pitch accent becomes stress accent
+jˈezʲero > ˈozʲero	Word-initial /je/ -> /o/
+STAGE 3: RUTHENIAN
+ˈozʲero > vˈozʲero	/v/ epenthesis word initially before stressed /o, u/
+STAGE 4: BELARUSIAN
+vˈozʲero > vˈozʲera	Akanye: unstressed /o, ɔ/ merged with /a/
+vˈozʲera		Final form
 
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>BELARUSIAN: /jæzˈɨk/ <язык> (5 changes)

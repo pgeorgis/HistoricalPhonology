@@ -359,6 +359,9 @@ def EastSlavic(word, regions=[], **kwargs):
     word.sub('ɡʲ', 'ʣ')
     word.sub('ʣ', 'z')
 
+    # Word-initial /je/ -> /o/
+    word.sub(r'^j(ˈ?)[ɛe]', r'\1o', description='Word-initial /je/ -> /o/')
+
     return word
 
 def ESlavic2Russian(word, **kwargs):

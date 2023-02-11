@@ -1,7 +1,6 @@
 from collections import defaultdict
 import os, re
 from operator import lt, gt, le, ge, eq, ne
-from functools import reduce
 from phonTransforms import Syllable, syllabify
 
 def strip_ch(string, to_remove):
@@ -66,7 +65,10 @@ class Lect:
         if self.ancestor is not None:
             all_regions.extend(self.ancestor.regions)
         for region in self.regions:
-            all_regions.extend(region.regions)
+            if isinstance(region, str):
+                all_regions.append(region)
+            else:
+                all_regions.extend(region.regions)
         self.regions = set(all_regions)
     
     def compile_recipe(self):

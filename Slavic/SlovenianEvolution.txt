@@ -1,4 +1,4 @@
-SLOVENIAN: 68.6% [48/70] (average 5.5 changes)
+SLOVENIAN: 70.0% [49/70] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -93,20 +93,6 @@ korǎ		Etymon
 STAGE 1: SLOVENIAN
 korǎ > kòːra	Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 kòːra		Final form
-
-"ROOT_1": /kôrɛːnĭ/ <kȍrě̄nь>
-	>SLOVENIAN: */koréːn/ - /kɔrе́ːn/ <korẹ̑n>
-kôrɛːnĭ		Etymon
-STAGE 1: COMMON SLAVIC
-kôrɛːnĭ > kôrʲɛːnʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-kôrʲɛːnʲĭ > kôrʲɛːnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-kôrʲɛːnʲ > kôrɛːn	Loss of palatalization except medial /lʲ, nʲ/
-STAGE 4: SLOVENIAN
-kôrɛːn > kôreːn	/ɛ/ <ě> -> /e/
-kôreːn > koréːn	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
-koréːn		Final form
 
 "MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
 	>SLOVENIAN: */mèːsɛʦ/ - /méːsəʦ/ <mẹ̑səc>
@@ -463,6 +449,20 @@ kǒɲ > kóɲ	Short neoacute (rising) accent becomes short high pitch accent i
 kóɲ > kɔ́ɲ	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
 kɔ́ɲ > kɔ́n	/nʲ~ɲ, lʲ~ʎ/ merged with /n, l/
 kɔ́n		Final form
+
+"ROOT_1": /kôrɛːnĭ/ <kȍrě̄nь>
+	>SLOVENIAN: /koréːn/ <korẹ̑n> (6 changes)
+kôrɛːnĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kôrɛːnĭ > kôrʲɛːnʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+kôrʲɛːnʲĭ > kôrʲɛːnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+kôrʲɛːnʲ > kôrɛːn	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: SLOVENIAN
+kôrɛːn > kôreːn	/ɛ/ <ě> -> /e/
+kôreːn > koréːn	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
+koréːn		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>SLOVENIAN: /kràːʋa/ <kráva> (4 changes)

@@ -1,4 +1,4 @@
-UKRAINIAN: 41.7% [30/72] (average 6.7 changes)
+UKRAINIAN: 43.1% [31/72] (average 6.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧʲeɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -429,19 +429,6 @@ STAGE 4: UKRAINIAN
 sʲnʲˈɛɣ > sʲnʲˈiɣ	/ɛ/ (reflex of CS <ě>) -> /i/
 sʲnʲˈiɣ > sʲnʲˈiɦ	/ɣ/ -> /ɦ/
 sʲnʲˈiɦ		Final form
-
-"SALT_1": /sôlĭ/ <sȍlь>
-	>UKRAINIAN: */sʲˈilʲ/ - /sˈilʲ/ <сіль>
-sôlĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sôlĭ > sôlʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-sôlʲĭ > sˈolʲĭ	Pitch accent becomes stress accent
-sˈolʲĭ > sˈolʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: UKRAINIAN
-sˈolʲ > sˈilʲ	/e, o/ -> /i/ in closed syllables
-sˈilʲ > sʲˈilʲ	Palatalization before /i/
-sʲˈilʲ		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>UKRAINIAN: */stˈɑrej/ - /stɐrˈɪj/ <старий>
@@ -1004,6 +991,19 @@ STAGE 3: UKRAINIAN
 ʃˈestʲ > ʃˈistʲ	/e, o/ -> /i/ in closed syllables
 ʃˈistʲ > ʃʲˈistʲ	Palatalization before /i/
 ʃʲˈistʲ		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>UKRAINIAN: /sʲˈilʲ/ <сіль> (5 changes)
+sôlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sôlʲĭ > sˈolʲĭ	Pitch accent becomes stress accent
+sˈolʲĭ > sˈolʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: UKRAINIAN
+sˈolʲ > sˈilʲ	/e, o/ -> /i/ in closed syllables
+sˈilʲ > sʲˈilʲ	Palatalization before /i/
+sʲˈilʲ		Final form
 
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>UKRAINIAN: /tʲˈiɫɔ/ <тіло> (6 changes)

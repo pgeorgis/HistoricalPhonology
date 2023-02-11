@@ -320,6 +320,7 @@ def EastSlavic(word, regions=[], **kwargs):
         immediate=False, 
         exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]'], 
         priority=2,
+        id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
     )
 
@@ -503,7 +504,10 @@ def Ruthenian2Ukrainian(word, **kwargs):
     
     # End of automatic palatalization before front vowels except /i/
     word.end_rule('palatalization')
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
+    # Undo some palatalization assimilation
+    word.end_rule('regressive palatalization assimilation')
+    word.sub('sʲtʲ', 'stʲ', description='Reversal of palatalization assimilation')
 
     # /ɛ/ (reflex of CS <ě>) -> /i/
     # -> /ji/ word initially

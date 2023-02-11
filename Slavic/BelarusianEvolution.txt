@@ -1,4 +1,4 @@
-BELARUSIAN: 62.5% [45/72] (average 6.3 changes)
+BELARUSIAN: 63.9% [46/72] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -152,7 +152,7 @@ vˈoboɫok > vˈobaɫak	Akanye: unstressed /o, ɔ/ merged with /a/
 vˈobaɫak		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
-	>BELARUSIAN: */vˈosʲmʲ/ - /vˈosʲem/ <восем>
+	>BELARUSIAN: */vˈosm/ - /vˈosʲem/ <восем>
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -162,7 +162,10 @@ ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: RUTHENIAN
 ˈosʲmʲ > vˈosʲmʲ	/v/ epenthesis word initially before stressed /o, u/
-vˈosʲmʲ		Final form
+STAGE 4: BELARUSIAN
+vˈosʲmʲ > vˈosʲm	Palatalization lost on labials word finally
+vˈosʲm > vˈosm	Regressive palatalization assimilation
+vˈosm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>BELARUSIAN: */pʲˈepʲeɫ/ - /pˈopʲeɫ/ <попел>
@@ -200,18 +203,6 @@ pˈolnɨj > pˈoɫnɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: BELARUSIAN
 pˈoɫnɨj > pˈoɫnɨ	Loss of /j/ word-finally
 pˈoɫnɨ		Final form
-
-"SEVEN_1": /sědmĭ/ <sèdmь>
-	>BELARUSIAN: */sʲˈemʲ/ - /sʲˈem/ <сем>
-sědmĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sědmĭ > sʲědmʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
-sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
-sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
-sʲˈemʲ		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>BELARUSIAN: */stˈarɨ/ - /starˈɨ/ <стары>
@@ -831,6 +822,20 @@ rɨ̌ba		Etymon
 STAGE 1: EAST SLAVIC
 rɨ̌ba > rˈɨba	Pitch accent becomes stress accent
 rˈɨba		Final form
+
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>BELARUSIAN: /sʲˈem/ <сем> (6 changes)
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
+sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
+sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
+STAGE 3: BELARUSIAN
+sʲˈemʲ > sʲˈem	Palatalization lost on labials word finally
+sʲˈem		Final form
 
 "SIX_1": /ʃêːstĭ/ <šȇstь>
 	>BELARUSIAN: /ʂˈɛsʲʦʲ/ <шэсць> (10 changes)

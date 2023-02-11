@@ -484,6 +484,9 @@ def Ruthenian2Belarusian(word, **kwargs):
     word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
     word.set_rule(patterns=['ʁ$'], repls=['χ'], description='Final obstruent devoicing')
 
+    # Palatalization lost on labials word finally
+    word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
+
     # Loss of /j/ word-finally (only after /ɨ/?)
     word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
 

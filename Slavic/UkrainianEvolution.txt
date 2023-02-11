@@ -1,4 +1,4 @@
-UKRAINIAN: 43.1% [31/72] (average 6.7 changes)
+UKRAINIAN: 44.4% [32/72] (average 6.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧʲeɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -412,23 +412,6 @@ pʲˈĭs > pʲˈes	Strong yers /ĭ, ŭ/ -> /e, o/
 STAGE 3: UKRAINIAN
 pʲˈes > pʲˈis	/e, o/ -> /i/ in closed syllables
 pʲˈis		Final form
-
-"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
-	>UKRAINIAN: */sʲnʲˈiɦ/ - /snʲˈiɦ/ <сніг>
-snɛ̂ːɡŭ		Etymon
-STAGE 1: COMMON SLAVIC
-snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-snʲɛ̂ːɡŭ > snʲˈɛːɡŭ	Pitch accent becomes stress accent
-snʲˈɛːɡŭ > snʲˈɛɡŭ	Loss of vowel length
-snʲˈɛɡŭ > sʲnʲˈɛɡŭ	Regressive palatalization assimilation
-sʲnʲˈɛɡŭ > sʲnʲˈɛɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: RUTHENIAN
-sʲnʲˈɛɡ > sʲnʲˈɛɣ	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: UKRAINIAN
-sʲnʲˈɛɣ > sʲnʲˈiɣ	/ɛ/ (reflex of CS <ě>) -> /i/
-sʲnʲˈiɣ > sʲnʲˈiɦ	/ɣ/ -> /ɦ/
-sʲnʲˈiɦ		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>UKRAINIAN: */stˈɑrej/ - /stɐrˈɪj/ <старий>
@@ -991,6 +974,24 @@ STAGE 3: UKRAINIAN
 ʃˈestʲ > ʃˈistʲ	/e, o/ -> /i/ in closed syllables
 ʃˈistʲ > ʃʲˈistʲ	Palatalization before /i/
 ʃʲˈistʲ		Final form
+
+"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
+	>UKRAINIAN: /snʲˈiɦ/ <сніг> (9 changes)
+snɛ̂ːɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+snʲɛ̂ːɡŭ > snʲˈɛːɡŭ	Pitch accent becomes stress accent
+snʲˈɛːɡŭ > snʲˈɛɡŭ	Loss of vowel length
+snʲˈɛɡŭ > sʲnʲˈɛɡŭ	Regressive palatalization assimilation
+sʲnʲˈɛɡŭ > sʲnʲˈɛɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: RUTHENIAN
+sʲnʲˈɛɡ > sʲnʲˈɛɣ	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: UKRAINIAN
+sʲnʲˈɛɣ > snʲˈɛɣ	Reversal of palatalization assimilation
+snʲˈɛɣ > snʲˈiɣ	/ɛ/ (reflex of CS <ě>) -> /i/
+snʲˈiɣ > snʲˈiɦ	/ɣ/ -> /ɦ/
+snʲˈiɦ		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>UKRAINIAN: /sʲˈilʲ/ <сіль> (5 changes)

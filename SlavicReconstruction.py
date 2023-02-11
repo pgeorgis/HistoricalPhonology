@@ -507,7 +507,7 @@ def Ruthenian2Ukrainian(word, **kwargs):
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
     # Undo some palatalization assimilation
     word.end_rule('regressive palatalization assimilation')
-    word.sub('sʲtʲ', 'stʲ', description='Reversal of palatalization assimilation')
+    word.sub(r'sʲ([tn])ʲ', r's\1ʲ', description='Reversal of palatalization assimilation')
 
     # /ɛ/ (reflex of CS <ě>) -> /i/
     # -> /ji/ word initially

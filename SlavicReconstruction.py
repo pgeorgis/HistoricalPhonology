@@ -435,11 +435,11 @@ def NESlavic(word): # RU + BE
         description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
     )
 
-    # /i/ -> /ɨ/ after non-palatal consonants
+    # /i, e/ -> /ɨ, ɛ/ after non-palatal consonants
     word.set_rule(
-        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)'],
-        repls=[r'\1ˈɨ', r'\1ɨ'],
-        description='/i/ -> /ɨ/ after non-palatal consonants'
+        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe'],
+        repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ'],
+        description='/i, e/ -> /ɨ, ɛ/ after non-palatal consonants'
     )
 
     # Stressed /o/ -> /ɵ/ after palatal consonants

@@ -1,4 +1,4 @@
-RUSSIAN: 87.5% [63/72] (average 6.4 changes)
+RUSSIAN: 88.9% [64/72] (average 6.5 changes)
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
@@ -50,20 +50,6 @@ STAGE 3: NORTHEAST SLAVIC
 pʲˈerst > pʲˈorst	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
 pʲˈorst > pʲˈɵrst	/o/ -> /ɵ/ after palatal consonants
 pʲˈɵrst		Final form
-
-"SIX_1": /ʃêːstĭ/ <šȇstь>
-	>RUSSIAN: */ʂˈesʲtʲ/ - /ʂˈɛsʲtʲ/ <шесть>
-ʃêːstĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ʃêːstʲĭ > ʃˈeːstʲĭ	Pitch accent becomes stress accent
-ʃˈeːstʲĭ > ʃˈestʲĭ	Loss of vowel length
-ʃˈestʲĭ > ʃˈesʲtʲĭ	Regressive palatalization assimilation
-ʃˈesʲtʲĭ > ʃˈesʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: NORTHEAST SLAVIC
-ʃˈesʲtʲ > ʂˈesʲtʲ	/ʃ, ʒ/ harden to /ʂ, ʐ/
-ʂˈesʲtʲ		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>RUSSIAN: */sˈuxɨj/ - /sʊxˈoj/ <сухой>
@@ -744,6 +730,24 @@ sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
 sʲˈemʲ		Final form
 
+"SIX_1": /ʃêːstĭ/ <šȇstь>
+	>RUSSIAN: /ʂˈɛsʲtʲ/ <шесть> (9 changes)
+ʃêːstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʃêːstʲĭ > ʃˈeːstʲĭ	Pitch accent becomes stress accent
+ʃˈeːstʲĭ > ʃˈestʲĭ	Loss of vowel length
+ʃˈestʲĭ > ʃˈesʲtʲĭ	Regressive palatalization assimilation
+ʃˈesʲtʲĭ > ʃˈesʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: NORTHEAST SLAVIC
+ʃˈesʲtʲ > ʂˈesʲtʲ	/ʃ, ʒ/ harden to /ʂ, ʐ/
+ʂˈesʲtʲ > ʂˈɛsʲtʲ	/i, e/ -> /ɨ, ɛ/ after non-palatal consonants
+STAGE 4: RUSSIAN
+ʂˈɛsʲtʲ > ʂˈesʲtʲ	/ɛ/ (reflex of CS <ě>) -> /e/
+ʂˈesʲtʲ > ʂˈɛsʲtʲ	/i, e/ -> /ɨ, ɛ/ after non-palatal consonants
+ʂˈɛsʲtʲ		Final form
+
 "SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
 	>RUSSIAN: /sʲnʲˈek/ <снег> (7 changes)
 snɛ̂ːɡŭ		Etymon
@@ -919,7 +923,7 @@ STAGE 2: NORTHEAST SLAVIC
 ʒenˈa > ʐenˈa	/ʃ, ʒ/ harden to /ʂ, ʐ/
 STAGE 3: RUSSIAN
 ʐenˈa > ʐɪnˈa	Unstressed vowel reduction
-ʐɪnˈa > ʐɨnˈa	/i/ -> /ɨ/ after non-palatal consonants
+ʐɪnˈa > ʐɨnˈa	/i, e/ -> /ɨ, ɛ/ after non-palatal consonants
 ʐɨnˈa		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>

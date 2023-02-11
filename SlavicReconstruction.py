@@ -1,6 +1,6 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, load_reconstruction_file, test_forms
+from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, syllabify, shiftStress, devoice_dict
 
 def HavliksLaw(word):
@@ -220,7 +220,7 @@ class SlavicWord(Word):
         super().__init__(word, pos)
         self.accent = AccentualParadigm(word)
 
-def CommonSlavic(word, pos=''):
+def Proto2CommonSlavic(word, pos='', regions=[], **kwargs):
     word = SlavicWord(word, pos=pos)
     word.set_stage('Common Slavic')
 
@@ -260,22 +260,20 @@ def CommonSlavic(word, pos=''):
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
     word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], description='Regressive voicing assimilation')
 
-    return word
+    if 'North Slavic' in regions:
+        # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
+        word.set_stage('North Slavic')
 
-def NorthSlavic(word, lechitic=False):
-    # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
-    word.set_stage('North Slavic')
-
-    # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
-    if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-        if lechitic: # no lengthening
-            word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
-        else: 
-            word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+        # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+        if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
+            if 'Lechitic' in regions: # no lengthening
+                word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+            else:
+                word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
 
     return word
 
-def EastSlavic(word):
+def EastSlavic(word, regions=[], **kwargs):
     word.set_stage('East Slavic')
 
     # /ɲ, ʎ/ merged with /nʲ, lʲ/
@@ -356,7 +354,11 @@ def EastSlavic(word):
 
     return word
 
-def Russian(word):
+def ESlavic2Russian(word, **kwargs):
+
+    # Northeast Slavic sound changes, shared with Belarusian
+    word = NESlavic(word)
+    
     word.set_stage('Russian')
 
     # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
@@ -387,7 +389,7 @@ def Russian(word):
 
     return word
 
-def Ruthenian(word):
+def ESlavic2Ruthenian(word, **kwargs):
     word.set_stage('Ruthenian')
 
     # /ɡ/ -> /ɣ/, except in cluster /zɡ/
@@ -401,7 +403,7 @@ def Ruthenian(word):
 
     return word
 
-def NortheastSlavic(word): # RU + BE
+def NESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
 
     # Final obstruent devoicing
@@ -433,7 +435,11 @@ def NortheastSlavic(word): # RU + BE
 
     return word
 
-def Belarusian(word):
+def Ruthenian2Belarusian(word, **kwargs):
+
+    # Northeast Slavic sound changes, shared with Russian
+    word = NESlavic(word)
+
     word.set_stage('Belarusian')
 
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
@@ -470,7 +476,7 @@ def Belarusian(word):
 
     return word
 
-def Ukrainian(word):
+def Ruthenian2Ukrainian(word, **kwargs):
     word.set_stage('Ukrainian')
     
     # End of automatic palatalization before front vowels except /i/
@@ -522,7 +528,7 @@ def Ukrainian(word):
 
     return word
 
-def SouthSlavic(word):
+def SouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
 
     # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
@@ -570,7 +576,7 @@ def SouthSlavic(word):
 
     return word
 
-def SoutheastSlavic(word):
+def SoutheastSlavic(word, **kwargs):
     word.set_stage('Southeast Slavic')
 
     # Pitch accent shifts to second syllable in circumflex accented words
@@ -601,7 +607,7 @@ def SoutheastSlavic(word):
 
     return word
 
-def Bulgarian(word):
+def SESlavic2Bulgarian(word, **kwargs):
     word.set_stage('Bulgarian')
 
     # Strong yers /ĭ, ŭ/ -> /ɤ~e/
@@ -645,7 +651,7 @@ def Bulgarian(word):
 
     return word
 
-def Macedonian(word):
+def SESlavic2Macedonian(word, **kwargs):
     word.set_stage('Macedonian')
 
     # Strong yers /ĭ, ŭ/ -> /o/
@@ -686,7 +692,7 @@ def Macedonian(word):
 
     return word
 
-def SouthwestSlavic(word):
+def SouthwestSlavic(word, **kwargs):
     word.set_stage('Southwest Slavic')
 
     # Strong yers /ĭ, ŭ/ -> /ə/
@@ -709,7 +715,7 @@ def SouthwestSlavic(word):
 
     return word
 
-def Slovenian(word):
+def SWSlavic2Slovenian(word, **kwargs):
     word.set_stage('Slovenian')
 
     # Strong yers /ĭ, ŭ/ -> /e, o/
@@ -804,7 +810,7 @@ def Slovenian(word):
 
     return word
 
-def Kajkavian(word):
+def SWSlavic2Kajkavian(word, **kwargs):
     word.set_stage('Kajkavian')
 
     # Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
@@ -816,12 +822,12 @@ def Kajkavian(word):
 
     return word
 
-def Chakavian(word):
+def SWSlavic2Chakavian(word, **kwargs):
     word.set_stage('Čakavian')
 
     return word
 
-def Shtokavian(word):
+def SWSlavic2Shtokavian(word, regions=[], **kwargs):
     word.set_stage('Štokavian')
 
     # Syllabification of /r, l/
@@ -866,7 +872,7 @@ def Shtokavian(word):
 
     return word
 
-def Croatian(word, yat_reflex='IJE'):
+def Shtokavian2Croatian(word, yat_reflex='IJE', **kwargs):
 
     if yat_reflex.strip().upper() not in {'IJE', 'E', 'I'}:
         raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", or "I", not {yat_reflex} !')
@@ -891,7 +897,7 @@ def Croatian(word, yat_reflex='IJE'):
 
     return word
 
-def Serbian(word, yat_reflex='E'):
+def Shtokavian2Serbian(word, yat_reflex='E', **kwargs):
 
     if yat_reflex.upper() not in {'IJE', 'E'}:
         raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", not {yat_reflex} !')
@@ -917,7 +923,7 @@ def Serbian(word, yat_reflex='E'):
 
     return word
 
-def WestSlavic(word):
+def WestSlavic(word, **kwargs):
     word.set_stage('West Slavic')
 
     # Set regressive palatalization assimilation rule
@@ -980,7 +986,7 @@ def WestSlavic(word):
 
     return word
 
-def CzechSlovak(word):
+def CzechSlovak(word, **kwargs):
     word.set_stage('Czech-Slovak')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
@@ -1008,7 +1014,7 @@ def CzechSlovak(word):
     return word
 
 
-def Czech(word):
+def WSlavic2Czech(word, **kwargs):
     word.set_stage('Czech')
 
     if word.accent == 'ACUTE':
@@ -1056,7 +1062,7 @@ def Czech(word):
 
     return word
 
-def Slovak(word):
+def WSlavic2Slovak(word, **kwargs):
     word.set_stage('Slovak')
 
     # Pitch accent turns into vowel length contrast
@@ -1095,7 +1101,7 @@ def Slovak(word):
 
     return word
 
-def Polish(word):
+def WSlavic2Polish(word, **kwargs):
     word.set_stage('Polish')
 
     # Loss of pitch accent
@@ -1177,46 +1183,127 @@ def Polish(word):
 
     return word
 
-# Full paths from Latin to daughter languages
-def ProtoSlavic2Czech(word, **kwargs):
-    return Czech(CzechSlovak(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
+# Define regions
+NorthSlavic = Region(name = 'North Slavic')
+NortheastSlavic = Region(name = 'Northeast Slavic', macroregion=NorthSlavic)
+Lechitic = Region(name = 'Lechitic', macroregion=NorthSlavic) # TODO: region for now, can be a Lect later
 
-def ProtoSlavic2Slovak(word, **kwargs):
-    return Slovak(CzechSlovak(WestSlavic(CommonSlavic(word, **kwargs))))
+# Define lects
+CommonSlavic = Lect(
+    name = "Common Slavic",
+    innovations = [Proto2CommonSlavic]
+)
 
-def ProtoSlavic2Polish(word, **kwargs):
-    return Polish(WestSlavic(NorthSlavic(CommonSlavic(word, **kwargs), lechitic=True)))
+ProtoWestSlavic = Lect(
+    name = "Proto-West Slavic",
+    ancestor = CommonSlavic,
+    innovations = [WestSlavic]   
+)
 
-def ProtoSlavic2Ukrainian(word, **kwargs):
-    return Ukrainian(Ruthenian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
+Czech = Lect(
+    name = "Czech",
+    ancestor = ProtoWestSlavic,
+    innovations = [CzechSlovak, WSlavic2Czech],
+    regions = [NorthSlavic]
+)
 
-def ProtoSlavic2Belarusian(word, **kwargs):
-    return Belarusian(NortheastSlavic(Ruthenian(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs))))))
+Slovak = Lect(
+    name = "Slovak",
+    ancestor = ProtoWestSlavic,
+    innovations = [CzechSlovak, WSlavic2Slovak]
+)
 
-def ProtoSlavic2Russian(word, **kwargs):
-    return Russian(NortheastSlavic(EastSlavic(NorthSlavic(CommonSlavic(word, **kwargs)))))
+Polish = Lect(
+    name = "Polish",
+    ancestor = ProtoWestSlavic,
+    innovations = [WSlavic2Polish],
+    regions = [Lechitic]
+)
 
-def ProtoSlavic2Bulgarian(word, **kwargs):
-    return Bulgarian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
+ProtoEastSlavic = Lect(
+    name = "Proto-East Slavic",
+    ancestor = CommonSlavic,
+    innovations = [EastSlavic],
+    regions = [NorthSlavic]
+)
 
-def ProtoSlavic2Macedonian(word, **kwargs):
-    return Macedonian(SoutheastSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
+Russian = Lect(
+    name = "Russian",
+    ancestor = ProtoEastSlavic,
+    innovations = [ESlavic2Russian],
+    regions = [NortheastSlavic]
+)
 
-def ProtoSlavic2Serbian(word, **kwargs):
-    return Serbian(Shtokavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
+Ruthenian = Lect(
+    name = "Ruthenian",
+    ancestor = ProtoEastSlavic,
+    innovations = [ESlavic2Ruthenian],
+)
 
-def ProtoSlavic2Croatian(word, **kwargs):
-    return Croatian(Shtokavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs)))))
+Belarusian = Lect(
+    name = "Belarusian",
+    ancestor = Ruthenian,
+    innovations = [Ruthenian2Belarusian],
+    regions = [NortheastSlavic]
+)
 
-def ProtoSlavic2Chakavian(word, **kwargs):
-    return Chakavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
+Ukrainian = Lect(
+    name = "Ukrainian",
+    ancestor = Ruthenian,
+    innovations = [Ruthenian2Ukrainian],
+    regions = [NorthSlavic]
+)
 
-def ProtoSlavic2Kajkavian(word, **kwargs):
-    return Kajkavian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
+ProtoSouthSlavic = Lect(
+    name = "Proto-South Slavic",
+    ancestor = CommonSlavic,
+    innovations = [SouthSlavic]
+)
 
-def ProtoSlavic2Slovenian(word, **kwargs):
-    return Slovenian(SouthwestSlavic(SouthSlavic(CommonSlavic(word, **kwargs))))
+Slovenian = Lect(
+    name = 'Slovenian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SouthwestSlavic, SWSlavic2Slovenian]
+)
 
+Kajkavian = Lect(
+    name = 'Kajkavian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SouthwestSlavic, SWSlavic2Kajkavian]
+)
+
+Chakavian = Lect(
+    name = 'Čakavian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SouthwestSlavic, SWSlavic2Chakavian]
+)
+
+Croatian = Lect(
+    name = 'Croatian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SouthwestSlavic, SWSlavic2Shtokavian, Shtokavian2Croatian]
+)
+
+Serbian = Lect(
+    name = 'Serbian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SouthwestSlavic, SWSlavic2Shtokavian, Shtokavian2Serbian]
+)
+
+Bulgarian = Lect(
+    name = 'Bulgarian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SoutheastSlavic, SESlavic2Bulgarian]
+)
+
+Macedonian = Lect(
+    name = 'Macedonian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [SoutheastSlavic, SESlavic2Macedonian]
+)
+
+# TODO: can make Southeast/Southwest Slavic into regions within South Slavic?
+# TODO: can make Czech/Slovak as region within West Slavic?
 
 if __name__ == "__main__":
 
@@ -1232,20 +1319,22 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     lang_functions = {
-        'CZECH':ProtoSlavic2Czech,
-        'SLOVAK':ProtoSlavic2Slovak,
-        'POLISH':ProtoSlavic2Polish,
-        'UKRAINIAN':ProtoSlavic2Ukrainian,
-        'BELARUSIAN':ProtoSlavic2Belarusian,
-        'RUSSIAN':ProtoSlavic2Russian,
-        'BULGARIAN':ProtoSlavic2Bulgarian,
-        'MACEDONIAN':ProtoSlavic2Macedonian,
-        # 'SERBIAN':ProtoSlavic2Serbian,
-        'ŠTOKAVIAN':ProtoSlavic2Croatian,
-        # 'ČAKAVIANCRES':ProtoSlavic2Chakavian,
-        # 'KAJKAVIAN':ProtoSlavic2Kajkavian,
-        'SLOVENIAN':ProtoSlavic2Slovenian,
+        'CZECH':Czech,
+        'SLOVAK':Slovak,
+        'POLISH':Polish,
+        'UKRAINIAN':Ukrainian,
+        'BELARUSIAN':Belarusian,
+        'RUSSIAN':Russian,
+        'BULGARIAN':Bulgarian,
+        'MACEDONIAN':Macedonian,
+        # 'SERBIAN':Serbian,
+        'ŠTOKAVIAN':Croatian,
+        # 'ČAKAVIANCRES':Chakavian,
+        # 'KAJKAVIAN':Kajkavian,
+        'SLOVENIAN':Slovenian,
     }
+
+    # TODO: add .reflex into the parts below
 
     # Reconstruct all available languages by default
     if args.langs is None:
@@ -1257,7 +1346,7 @@ if __name__ == "__main__":
         for word in args.words:
             for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()]
+                func = lang_functions[lang.upper()].reflex
                 if type(func) == tuple:
                     func, kwargs = func
                 else:
@@ -1280,7 +1369,7 @@ if __name__ == "__main__":
         for lang in langs:
             lang = lang.upper()
             try:
-                func = lang_functions[lang]
+                func = lang_functions[lang].reflex
                 if isinstance(func, tuple):
                     func, kwargs = func
                 else:

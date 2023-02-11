@@ -1,6 +1,7 @@
 from collections import defaultdict
 import os, re
 from operator import lt, gt, le, ge, eq, ne
+from functools import reduce
 from phonTransforms import Syllable, syllabify
 
 def strip_ch(string, to_remove):
@@ -9,55 +10,89 @@ def strip_ch(string, to_remove):
         string = re.sub(del_ch, '', string)
     return string
 
+class Region:
+    def __init__(self, name, macroregion=None):
+        self.name = name
+        self.regions = []
+        self.macroregion = macroregion
+        self.compile_regions()
+    
+    def compile_regions(self):
+        if self.macroregion is not None:
+            self.regions.extend(self.macroregion.regions)
+        self.regions.append(self.name)
+
 class Lect:
     def __init__(
         self,
         name=None,
-        recipe=None,
-        transforms=None,
         ancestor=None,
-        regions=None,
+        innovations=[],
+        regions=[],
         ):
         self.name = name
 
         # Specify another lect as an ancestor and it will inherit all sound changes 
         # that occurred until and inclusive of that ancestor
         self.ancestor = ancestor
-        if self.ancestor:
-            self.get_ancestors()
+        self.stages = []
+        self.compile_stages()
 
-        # Recipe: list of additional sound change transformations to apply, 
-        # specific to this lect, after inheriting ancestors' sound changes
-        self.recipe = recipe
-
-        # Regions: list of regional sound changes to be applied at this stage
-        # or keyword arguments to functions in recipe, in order to generate regional variations,
-        # e.g. Northern East Slavic (RU + BE) although genetically BE is more closely related to UK (both ancestors of Ruthenian, Russian is not)
-        # some sound changes needed to have occurred during common East Slavic stage, but then another occurs only in BE and RU but not UK
-        # could possibly set regional functions to take a "stage" argument and apply sound changes that are shared regionally, but possibly restrict to a certain stage 
-        # TODO determine how this will work
+        # Phylogenetic functions can accept an optional "regions" argument to allow regional variations to sound changes
+        # Any regions a Lect is initialized with will be passed to all ancestral stages to generate a region-specific recipe
         self.regions = regions
+        self.compile_regions()
 
-        self.transforms = []
+        # Innovations: list of additional sound change transformations (functions) to apply, 
+        # specific to this lect, after inheriting ancestors' sound changes
+        self.innovations = innovations
+
+        # Compile all ancestral sound changes and regional variations into a single recipe
+        self.recipe = self.compile_recipe()
+
+        # Phonological inventory and constraints
+        # self.constraints = []
+        # self.vowels = []
+        # self.consonants = []
+        # self.tonemes = []
+
+    def compile_stages(self):
+        if self.ancestor:
+            self.stages.extend(self.ancestor.stages)
+        self.stages.append(self)
     
-    def get_ancestors(self):
-        self.transforms.extend(
-            self.ancestor.transforms
-            )
+    def compile_regions(self):
+        all_regions = []
+        if self.ancestor is not None:
+            all_regions.extend(self.ancestor.regions)
+        for region in self.regions:
+            all_regions.extend(region.regions)
+        self.regions = set(all_regions)
     
     def compile_recipe(self):
-        #self.transforms.extend(transforms)
-        def recipe(form):
-            for trans
-        return recipe
+        # Inherit all sound changes from ancestors with any regional variations
+        components = []
+        for stage in self.stages:
+            for transform in stage.innovations:
+                if isinstance(transform, tuple):
+                    transform, kwargs = transform
+                    kwargs['regions'] = self.regions
+                else:
+                    kwargs = {'regions':self.regions}
+                components.append((transform, kwargs))
 
-    def add_regional_flavor():
-        pass
-    
-    def transform(self, form):
-        for transform, kwargs in self.transforms:
-            form = transform(form, **kwargs)
+        # Chain component functions into a single "recipe" of sound changes for the lect
+        def recipe(form, components, **kwargs):
+            r = form
+            for transform, args in components:
+                r = transform(r, **args, **kwargs)
+            return r
 
+        func = lambda form, **kwargs: recipe(form, components, **kwargs)
+        return func
+
+    def reflex(self, form, **kwargs):
+        return self.recipe(form, **kwargs)
 
 class Word:
     def __init__(self, form, pos=''):

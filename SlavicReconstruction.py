@@ -298,20 +298,29 @@ def EastSlavic(word, regions=[], **kwargs):
 
     word.sub('ː', '', description='Loss of vowel length')
 
+    # Simplification of some word-final clusters
+    word.set_rule(
+        patterns=[r'[pbtdkɡ]ʲ?(mʲ?)$'], 
+        repls=[r'\1'], 
+        priority=0, 
+        description='Simplification of some word-final clusters')
+
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.set_rule(
+        patterns=[r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'],
+        repls=[r'\2\3ˈo\6'],
+        immediate=True,
+        priority=1,
+        description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'
+    )
+
     # Set regressive palatalization assimilation rule
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
         exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]'], 
+        priority=2,
         description='Regressive palatalization assimilation'
-    )
-
-    # Fleeting vowel epenthesis to resolve illegal sequences 
-    word.add_illegal_sequence(
-        pattern=r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])',
-        repl=r'\2\3ˈo\6',
-        immediate=False,
-        description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'
     )
 
     # Pleophony: (R = /r/ or /l/)

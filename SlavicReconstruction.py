@@ -392,7 +392,7 @@ def ESlavic2Russian(word, **kwargs):
 
     # Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e', '(?<![ˈj])[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e(?!$)', '(?<![ˈjʲ])[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
         repls=['ɪ', 'ɪ', 'ə', 'ʊ', 'ɐ'],
         description='Unstressed vowel reduction'
     )

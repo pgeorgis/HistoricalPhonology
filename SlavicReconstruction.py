@@ -37,10 +37,15 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
         form = list(form)
 
         if remove_accent:
-            def remove_accent(form, i):
+            def remove_accents(form, i):
                 try:
                     if re.search('[̀́̂̌]', form[i+1]):
                         form[i+1] = ''
+                except IndexError:
+                    pass
+                try:
+                    if re.search('ˈ', form[i-2]):
+                        form[i-2] = ''
                 except IndexError:
                     pass
                 return form
@@ -49,15 +54,16 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
             assert weak_front is not None
             assert weak_back is not None
             for i in weak:
+                yer = form[i-1][:]
                 form[i-1] = ''
-                if form[i] == 'i':
+                if yer == 'i':
                     form[i] = weak_front
                     if remove_accent:
-                        form = remove_accent(form, i)
-                else: # form[i] == 'u'
+                        form = remove_accents(form, i)
+                else: # yer == 'u'
                     form[i] = weak_back
                     if remove_accent:
-                        form = remove_accent(form, i)
+                        form = remove_accents(form, i)
         else: # type == 'STRONG'
             assert strong_front is not None
             assert strong_back is not None
@@ -66,11 +72,11 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                 if form[i] == 'i':
                     form[i] = strong_front
                     if remove_accent:
-                        form = remove_accent(form, i)
+                        form = remove_accents(form, i)
                 else: # form[i] == 'u'
                     form[i] = strong_back 
                     if remove_accent:
-                        form = remove_accent(form, i)
+                        form = remove_accents(form, i)
         form = ''.join(form)           
     
     elif type == 'ALL':
@@ -289,6 +295,7 @@ def EastSlavic(word, regions=[], **kwargs):
     # Loss of vowel length, becomes stress in unaccented words (unsure)
     if word.accent == 'UNACCENTED':
         word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː(?!.*ˈ)', r'ˈ\1ː', description='Long vowels acquire stress in unaccented words')
+
     word.sub('ː', '', description='Loss of vowel length')
 
     # Set regressive palatalization assimilation rule
@@ -318,10 +325,10 @@ def EastSlavic(word, regions=[], **kwargs):
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
 
     # Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
     # Unaccented words without stress get stress accent on penultimate syllable (unsure)
-    if word.accent == 'UNACCENTED' and not re.search('ˈ', word.form):
+    if not re.search('ˈ', word.form):
         word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
 
     # Diphthongs with strong yers /ĭj, ŭj/ -> /ij/

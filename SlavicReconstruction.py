@@ -741,7 +741,7 @@ def SWSlavic2Slovenian(word, **kwargs):
     
     # Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
     word.sub(r'õ([̀́̂̌])?ː?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
-    word.sub(r'ẽ([̀́̂̌])?ː?', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
+    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Vowel denasalization: /ẽ/ -> /eː/')
 
     # Pitch accent shifts
     if word.accent in ('SHORT', 'CIRCUMFLEX'): # falling pitch
@@ -787,6 +787,16 @@ def SWSlavic2Slovenian(word, **kwargs):
         repls=[r'ɛ\2', r'ɔ\2'],
         description='Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/'
     )
+    # # Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ -> /ɛ̀ː, ɔ̀ː/
+    # word.count_syllables()
+    # # if word.accent not in ('NEOACUTE', 'ACUTE'):
+    # if word.accent == 'NEOACUTE' and word.n_syl == 2:
+    #     word.multisub(
+    #         patterns=['òː'],# 'èː'],
+    #         repls=['ɔ̀ː'],# 'ɛ̀ː'],
+    #         #description='Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ -> /ɛ̀ː, ɔ̀ː/'
+    #         description='Long low pitch causes mid vowels to open in disyllabic words: /òː/ -> /ɔ̀ː/'
+    #         )
     # Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
     word.multisub(
         patterns=['[oɔ](?=.+[̀́̂̌])', '[eɛ](?=.+[̀́̂̌])'],

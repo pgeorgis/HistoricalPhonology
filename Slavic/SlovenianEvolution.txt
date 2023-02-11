@@ -87,6 +87,23 @@ STAGE 4: SLOVENIAN
 jedǐn > jèːdin	Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 jèːdin		Final form
 
+"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
+	>SLOVENIAN: */jèːzik/ - /jɛ̀ːzik/ <jézik>
+ẽzɨˀkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
+ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTH SLAVIC
+jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
+jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
+jẽzǐk > jẽzʲǐk	Palatalization before front vowels
+STAGE 3: SOUTHWEST SLAVIC
+jẽzʲǐk > jẽzǐk	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: SLOVENIAN
+jẽzǐk > jeːzǐk	Vowel denasalization: /ẽ/ -> /eː/
+jeːzǐk > jèːzik	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+jèːzik		Final form
+
 "BARK_1": /korǎ/ <korà>
 	>SLOVENIAN: */kòːra/ - /skòːrja/ <skọ̄rja>
 korǎ		Etymon
@@ -106,8 +123,9 @@ STAGE 3: SOUTHWEST SLAVIC
 mʲɛ̌sʲẽːʦ > mɛ̌sẽːʦ	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 4: SLOVENIAN
 mɛ̌sẽːʦ > měsẽːʦ	/ɛ/ <ě> -> /e/
-měsẽːʦ > měsɛːʦ	Vowel denasalization: /ẽ/ -> /ɛː/
-měsɛːʦ > mèːsɛːʦ	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+měsẽːʦ > měseːʦ	Vowel denasalization: /ẽ/ -> /eː/
+měseːʦ > mèːseːʦ	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+mèːseːʦ > mèːsɛːʦ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
 mèːsɛːʦ > mèːsɛʦ	Loss of vowel length distinction in unstressed syllables
 mèːsɛʦ		Final form
 
@@ -145,20 +163,6 @@ STAGE 3: SLOVENIAN
 ǒɡn > ǒɡən	Fleeting vowel epenthesis to break up consonant clusters
 ǒɡən > òːɡən	Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 òːɡən		Final form
-
-"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
-	>SLOVENIAN: */pɛ́ːt/ - /péːt/ <pẹ̑t>
-pẽ̂ːtĭ		Etymon
-STAGE 1: COMMON SLAVIC
-pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-pʲẽ̂ːtʲĭ > pʲẽ̂ːtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-pʲẽ̂ːtʲ > pẽ̂ːt	Loss of palatalization except medial /lʲ, nʲ/
-STAGE 4: SLOVENIAN
-pẽ̂ːt > pɛ̂ːt	Vowel denasalization: /ẽ/ -> /ɛː/
-pɛ̂ːt > pɛ́ːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
-pɛ́ːt		Final form
 
 "FULL_1": /pĭˀlnŭ/ <pь̋lnъ>
 	>SLOVENIAN: */pə́u̯n/ - /pɔ́ːu̯n/ <pȏłn>
@@ -212,7 +216,7 @@ səlnʦéː > səu̯nʦéː	/l/ vocalizes to /u̯/ in syllable coda
 səu̯nʦéː		Final form
 
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>SLOVENIAN: */tɛʒək/ - /tɛ̀ːʒək/ <téžək>
+	>SLOVENIAN: */teʒək/ - /tɛ̀ːʒək/ <téžək>
 tẽʒĭkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels
@@ -222,9 +226,9 @@ STAGE 3: SOUTHWEST SLAVIC
 tʲẽʒĭk > tʲẽʒək	Strong yers /ĭ, ŭ/ -> /ə/
 tʲẽʒək > tẽʒək	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 4: SLOVENIAN
-tẽʒək > tɛːʒək	Vowel denasalization: /ẽ/ -> /ɛː/
-tɛːʒək > tɛʒək	Loss of vowel length distinction in unstressed syllables
-tɛʒək		Final form
+tẽʒək > teːʒək	Vowel denasalization: /ẽ/ -> /eː/
+teːʒək > teʒək	Loss of vowel length distinction in unstressed syllables
+teʒək		Final form
 
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>SLOVENIAN: */ʋèːtər/ - /ʋéːtər/ <vẹ̑tər>
@@ -315,7 +319,7 @@ dreːʋóː > dreʋóː	Loss of vowel length distinction in unstressed syllabl
 dreʋóː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
-	>SLOVENIAN: /desɛ́ːt/ <desẹ̑t> (5 changes)
+	>SLOVENIAN: /deséːt/ <desẹ̑t> (5 changes)
 dêsẽtĭ		Etymon
 STAGE 1: COMMON SLAVIC
 dêsẽtĭ > dʲêsʲẽtʲĭ	Palatalization before front vowels
@@ -324,12 +328,12 @@ dʲêsʲẽtʲĭ > dʲêsʲẽtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHWEST SLAVIC
 dʲêsʲẽtʲ > dêsẽt	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 4: SLOVENIAN
-dêsẽt > dêsɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
-dêsɛːt > desɛ́ːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
-desɛ́ːt		Final form
+dêsẽt > dêseːt	Vowel denasalization: /ẽ/ -> /eː/
+dêseːt > deséːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
+deséːt		Final form
 
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
-	>SLOVENIAN: /deʋɛ́ːt/ <devẹ̑t> (6 changes)
+	>SLOVENIAN: /deʋéːt/ <devẹ̑t> (6 changes)
 dêvẽtĭ		Etymon
 STAGE 1: COMMON SLAVIC
 dêvẽtĭ > dʲêvʲẽtʲĭ	Palatalization before front vowels
@@ -339,9 +343,9 @@ STAGE 3: SOUTHWEST SLAVIC
 dʲêvʲẽtʲ > dêvẽt	Loss of palatalization except medial /lʲ, nʲ/
 dêvẽt > dêʋẽt	/v/ -> /ʋ/
 STAGE 4: SLOVENIAN
-dêʋẽt > dêʋɛːt	Vowel denasalization: /ẽ/ -> /ɛː/
-dêʋɛːt > deʋɛ́ːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
-deʋɛ́ːt		Final form
+dêʋẽt > dêʋeːt	Vowel denasalization: /ẽ/ -> /eː/
+dêʋeːt > deʋéːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
+deʋéːt		Final form
 
 "GOOD_1": /dǒbrŭ/ <dòbrъ>
 	>SLOVENIAN: /dòːbər/ <dọ́bər> (3 changes)
@@ -365,23 +369,6 @@ STAGE 3: SLOVENIAN
 jêzero > jéːzero	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 jéːzero > jéːzɛrɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
 jéːzɛrɔ		Final form
-
-"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
-	>SLOVENIAN: /jɛ̀ːzik/ <jézik> (8 changes)
-ẽzɨˀkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
-ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
-STAGE 2: SOUTH SLAVIC
-jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
-jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
-jẽzǐk > jẽzʲǐk	Palatalization before front vowels
-STAGE 3: SOUTHWEST SLAVIC
-jẽzʲǐk > jẽzǐk	Loss of palatalization except medial /lʲ, nʲ/
-STAGE 4: SLOVENIAN
-jẽzǐk > jɛːzǐk	Vowel denasalization: /ẽ/ -> /ɛː/
-jɛːzǐk > jɛ̀ːzik	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
-jɛ̀ːzik		Final form
 
 "SMOOTH_1": /ɡlaˀdŭkŭ/ <glàdъkъ>
 	>SLOVENIAN: /ɡlàːdək/ <gládək> (4 changes)
@@ -588,16 +575,15 @@ mlʲèːkɔ > mlèːkɔ	/nʲ~ɲ, lʲ~ʎ/ merged with /n, l/
 mlèːkɔ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
-	>SLOVENIAN: /mesóː/ <mesọ̑> (6 changes)
+	>SLOVENIAN: /mesóː/ <mesọ̑> (5 changes)
 mẽ̂ːso		Etymon
 STAGE 1: COMMON SLAVIC
 mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 mʲẽ̂ːso > mẽ̂ːso	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 3: SLOVENIAN
-mẽ̂ːso > mɛ̂ːso	Vowel denasalization: /ẽ/ -> /ɛː/
-mɛ̂ːso > mɛːsóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
-mɛːsóː > meːsóː	Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
+mẽ̂ːso > mêːso	Vowel denasalization: /ẽ/ -> /eː/
+mêːso > meːsóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 meːsóː > mesóː	Loss of vowel length distinction in unstressed syllables
 mesóː		Final form
 
@@ -681,6 +667,20 @@ STAGE 4: SLOVENIAN
 pêpel > pepéːl	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 pepéːl > pepéːu̯	/l/ vocalizes to /u̯/ in syllable coda
 pepéːu̯		Final form
+
+"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
+	>SLOVENIAN: /péːt/ <pẹ̑t> (5 changes)
+pẽ̂ːtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+pʲẽ̂ːtʲĭ > pʲẽ̂ːtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+pʲẽ̂ːtʲ > pẽ̂ːt	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: SLOVENIAN
+pẽ̂ːt > pêːt	Vowel denasalization: /ẽ/ -> /eː/
+pêːt > péːt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+péːt		Final form
 
 "BIRD_1": /pŭtiˀʦa/ <pъti̋ca>
 	>SLOVENIAN: /ptìːʦa/ <ptíca> (5 changes)

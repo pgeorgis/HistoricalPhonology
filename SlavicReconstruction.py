@@ -302,7 +302,7 @@ def EastSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]'], 
         description='Regressive palatalization assimilation'
     )
 

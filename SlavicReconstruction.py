@@ -508,8 +508,12 @@ def Ruthenian2Ukrainian(word, **kwargs):
     # End of automatic palatalization before front vowels except /i/
     word.end_rule('palatalization')
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
-    # Undo some palatalization assimilation
     word.end_rule('regressive palatalization assimilation')
+    
+    # /i/ merged with /ɪ/, causing preceding palatalization to be lost
+    word.sub(r'ʲ(ˈ)?i', r'\1ɪ', description='/i/ merged with /ɪ/')
+
+    # Undo some palatalization assimilation
     word.sub(r'sʲ([tn])ʲ', r's\1ʲ', description='Reversal of palatalization assimilation')
 
     # /ɛ/ (reflex of CS <ě>) -> /i/

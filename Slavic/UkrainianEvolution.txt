@@ -1,4 +1,4 @@
-UKRAINIAN: 54.2% [39/72] (average 7.3 changes)
+UKRAINIAN: 56.9% [41/72] (average 7.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -46,20 +46,6 @@ STAGE 3: UKRAINIAN
 ʧʲˈirnɪj > ʧʲˈirnej	Unstressed /ɪ, u/ -> /e, ʊ/
 ʧʲˈirnej		Final form
 
-"ONE_1": /edǐnŭ/ <edìnъ>
-	>UKRAINIAN: */ɔdʲˈin/ - /ɔdˈɪn/ <один>
-edǐnŭ		Etymon
-STAGE 1: COMMON SLAVIC
-edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
-jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
-jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
-jedʲˈin > odʲˈin	Word-initial /je/ -> /o/
-STAGE 3: UKRAINIAN
-odʲˈin > ɔdʲˈin	/o/ -> /ɔ/
-ɔdʲˈin		Final form
-
 "LAKE_1": /êzero/ <ȅzero>
 	>UKRAINIAN: */wˈɔzɛrɔ/ - /ˈɔzɛrɔ/ <озеро>
 êzero		Etymon
@@ -97,23 +83,8 @@ STAGE 4: UKRAINIAN
 ɦɫˈɑtkɪj > ɦɫˈɑtkej	Unstressed /ɪ, u/ -> /e, ʊ/
 ɦɫˈɑtkej		Final form
 
-"HOUR_1": /ɡodina/ <godina>
-	>UKRAINIAN: */ɦɔdʲˈinɐ/ - /ɦɔdˈɪnɐ/ <година>
-ɡodina		Etymon
-STAGE 1: COMMON SLAVIC
-ɡodina > ɡodʲina	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ɡodʲina > ɡodʲˈina	Unaccented words acquire stress on penultimate syllable
-STAGE 3: RUTHENIAN
-ɡodʲˈina > ɣodʲˈina	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: UKRAINIAN
-ɣodʲˈina > ɦodʲˈina	/ɣ/ -> /ɦ/
-ɦodʲˈina > ɦɔdʲˈina	/o/ -> /ɔ/
-ɦɔdʲˈina > ɦɔdʲˈinɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
-ɦɔdʲˈinɐ		Final form
-
 "WING_1": /kriːdlǒ/ <krīdlò>
-	>UKRAINIAN: */krʲiɫˈɔ/ - /krɪɫˈɔ/ <крило>
+	>UKRAINIAN: */kreɫˈɔ/ - /krɪɫˈɔ/ <крило>
 kriːdlǒ		Etymon
 STAGE 1: COMMON SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
@@ -123,8 +94,10 @@ krʲiːdlˈo > krʲidlˈo	Loss of vowel length
 krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
 krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
 STAGE 3: UKRAINIAN
-krʲiɫˈo > krʲiɫˈɔ	/o/ -> /ɔ/
-krʲiɫˈɔ		Final form
+krʲiɫˈo > krɪɫˈo	/i/ merged with /ɪ/
+krɪɫˈo > krɪɫˈɔ	/o/ -> /ɔ/
+krɪɫˈɔ > kreɫˈɔ	Unstressed /ɪ, u/ -> /e, ʊ/
+kreɫˈɔ		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>UKRAINIAN: */krʲˈiʋ/ - /krˈɔu̯/ <кров>
@@ -161,7 +134,7 @@ STAGE 3: UKRAINIAN
 ʦʋʲitʲˈik		Final form
 
 "LEAF_1": /lîːstŭ/ <lȋstъ>
-	>UKRAINIAN: */lʲˈist/ - /ɫˈɪst/ <лист>
+	>UKRAINIAN: */lˈɪst/ - /ɫˈɪst/ <лист>
 lîːstŭ		Etymon
 STAGE 1: COMMON SLAVIC
 lîːstŭ > lʲîːstŭ	Palatalization before front vowels
@@ -169,7 +142,9 @@ STAGE 2: EAST SLAVIC
 lʲîːstŭ > lʲˈiːstŭ	Pitch accent becomes stress accent
 lʲˈiːstŭ > lʲˈistŭ	Loss of vowel length
 lʲˈistŭ > lʲˈist	Loss of weak yers /ĭ, ŭ/ -> ∅
-lʲˈist		Final form
+STAGE 3: UKRAINIAN
+lʲˈist > lˈɪst	/i/ merged with /ɪ/
+lˈɪst		Final form
 
 "MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
 	>UKRAINIAN: */mʲˈisʲɐʦ/ - /mʲˈisʲɐʦʲ/ <місяць>
@@ -626,6 +601,21 @@ dˈoʋɦɪj > dˈɔʋɦɪj	/o/ -> /ɔ/
 dˈɔʋɦɪj > dˈɔʋɦej	Unstressed /ɪ, u/ -> /e, ʊ/
 dˈɔʋɦej		Final form
 
+"ONE_1": /edǐnŭ/ <edìnъ>
+	>UKRAINIAN: /ɔdˈɪn/ <один> (7 changes)
+edǐnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+edǐnŭ > jedǐnŭ	Addition of /j/ before word-initial front vowels
+jedǐnŭ > jedʲǐnŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+jedʲǐnŭ > jedʲˈinŭ	Pitch accent becomes stress accent
+jedʲˈinŭ > jedʲˈin	Loss of weak yers /ĭ, ŭ/ -> ∅
+jedʲˈin > odʲˈin	Word-initial /je/ -> /o/
+STAGE 3: UKRAINIAN
+odʲˈin > odˈɪn	/i/ merged with /ɪ/
+odˈɪn > ɔdˈɪn	/o/ -> /ɔ/
+ɔdˈɪn		Final form
+
 "TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
 	>UKRAINIAN: /jɐzˈɪk/ <язик> (7 changes)
 ẽzɨˀkŭ		Etymon
@@ -640,6 +630,22 @@ STAGE 3: UKRAINIAN
 jæzˈɨk > jæzˈɪk	/ɨ/ -> /ɪ/
 jæzˈɪk > jɐzˈɪk	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 jɐzˈɪk		Final form
+
+"HOUR_1": /ɡodina/ <godina>
+	>UKRAINIAN: /ɦɔdˈɪnɐ/ <година> (7 changes)
+ɡodina		Etymon
+STAGE 1: COMMON SLAVIC
+ɡodina > ɡodʲina	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡodʲina > ɡodʲˈina	Unaccented words acquire stress on penultimate syllable
+STAGE 3: RUTHENIAN
+ɡodʲˈina > ɣodʲˈina	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: UKRAINIAN
+ɣodʲˈina > ɣodˈɪna	/i/ merged with /ɪ/
+ɣodˈɪna > ɦodˈɪna	/ɣ/ -> /ɦ/
+ɦodˈɪna > ɦɔdˈɪna	/o/ -> /ɔ/
+ɦɔdˈɪna > ɦɔdˈɪnɐ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+ɦɔdˈɪnɐ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>UKRAINIAN: /ɦɔɫɔʋˈɑ/ <голова> (8 changes)

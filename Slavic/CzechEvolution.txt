@@ -1,4 +1,4 @@
-CZECH: 47.4% [37/78] (average 6.5 changes)
+CZECH: 48.7% [38/78] (average 6.5 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -177,17 +177,6 @@ korʲɛːɲ > kˈorʲɛːɲ	Stress fixed on first syllable
 kˈorʲɛːɲ > kˈorʲɛɲ	Czech vowel length conditioned by syllable structure and morphology
 kˈorʲɛɲ > kˈor̝ɛɲ	/rʲ/ -> /r̝/
 kˈor̝ɛɲ		Final form
-
-"KING_1": /kǒːrʎŭ/ <kõrľь>
-	>CZECH: */krˈaːʎ/ - /krˈaːl/ <král>
-kǒːrʎŭ		Etymon
-STAGE 1: WEST SLAVIC
-kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-krǎːʎ > kraːʎ	Loss of other pitch accents
-kraːʎ > krˈaːʎ	Stress fixed on first syllable
-krˈaːʎ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>CZECH: */kvˈiːt/ - /kvjˈɛt/ <květ>
@@ -779,6 +768,18 @@ kˈoɲ > kˈoːɲ	Czech vowel length conditioned by syllable structure and morph
 kˈoːɲ > kˈʊ̯oɲ	/oː/ diphthongizes to /ʊ̯o/
 kˈʊ̯oɲ > kˈuːɲ	Monophthongization: /ʊ̯o/ -> /uː/
 kˈuːɲ		Final form
+
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>CZECH: /krˈaːl/ <král> (5 changes)
+kǒːrʎŭ		Etymon
+STAGE 1: WEST SLAVIC
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+krǎːʎ > kraːʎ	Loss of other pitch accents
+kraːʎ > krˈaːʎ	Stress fixed on first syllable
+krˈaːʎ > krˈaːl	/ʎ/ merged with /l/
+krˈaːl		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>CZECH: /krˈaːva/ <kráva> (4 changes)

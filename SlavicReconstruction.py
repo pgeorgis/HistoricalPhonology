@@ -1126,7 +1126,7 @@ def CzechVowelLength(form, n_syl, pos):
             ]
 
             if n_syl == 2:
-                # Disyllabic words should be trimoraic 
+                # Disyllabic roots should be trimoraic 
                 # If the theme is one which is allowed to be long, shorten the root
                 # Else shorten the theme
                 if (pos, theme) in long_themes:
@@ -1159,7 +1159,6 @@ def toCzech(word, **kwargs):
     word.count_syllables()
     word.transform(CzechVowelLength, n_syl=word.n_syl, pos=word.pos, description='Czech vowel length conditioned by syllable structure and morphology')
 
-
     # /oː/ diphthongizes to /ʊ̯o/
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
@@ -1174,6 +1173,8 @@ def toCzech(word, **kwargs):
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
+    # /ʎ/ merged with /l/
+    word.sub('ʎ', 'l', description='/ʎ/ merged with /l/')
 
     # /ɛː/ -> /iː, ɛ/
     word.sub(r'jˈɛː', r'ˈiː', description='Reflex of yat /jɛː/ -> /iː/ in stressed syllables')

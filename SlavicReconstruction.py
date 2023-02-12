@@ -1129,10 +1129,10 @@ def CzechVowelLength(form, n_syl, pos):
                 ('ADJ', 'iː') # <-ý> : ADJ; MASC, NOM, SG 
             ]
             long_root_short_themes = [
-                ('NOUN', 'o') # <-o> : NOUN; NEU, NOM, SG
+                ('NOUN', 'o'), # <-o> : NOUN; NEU, NOM, SG
+                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
             ]
             short_themes = [
-                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
             ]
 
             if n_syl == 2:
@@ -1140,8 +1140,9 @@ def CzechVowelLength(form, n_syl, pos):
                 # If the theme is one which is allowed to be long, shorten the root
                 if (pos, theme) in long_themes:
                     root = re.sub('(?<!ɛ)ː', '', root)
+                # If the theme is one which allows long root, lengthen (non-initial) /o/ in root
                 elif (pos, theme) in long_root_short_themes:
-                    pass
+                    root = re.sub(r'(^[^ˈ]+.*)o', r'\1oː', root)
 
                 # Else shorten the theme
                 else:

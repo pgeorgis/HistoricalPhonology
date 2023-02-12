@@ -1,4 +1,4 @@
-CZECH: 51.3% [40/78] (average 6.6 changes)
+CZECH: 52.6% [41/78] (average 6.6 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -153,14 +153,6 @@ STAGE 3: CZECH
 ɦvʲˈɛːzda > ɦvjˈɛːzda	Labial Cʲ -> Cj
 ɦvjˈɛːzda > ɦvˈiːzda	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 ɦvˈiːzda		Final form
-
-"BARK_1": /korǎ/ <korà>
-	>CZECH: */kˈora/ - /kˈuːra/ <kůra>
-korǎ		Etymon
-STAGE 1: CZECH
-korǎ > kora	Loss of other pitch accents
-kora > kˈora	Stress fixed on first syllable
-kˈora		Final form
 
 "ROOT_1": /kôrɛːnĭ/ <kȍrě̄nь>
 	>CZECH: */kˈor̝ɛɲ/ - /kˈor̝ɛn/ <kořen>
@@ -738,6 +730,17 @@ kˈoɲ > kˈoːɲ	Czech vowel length conditioned by syllable structure and morph
 kˈoːɲ > kˈʊ̯oɲ	/oː/ diphthongizes to /ʊ̯o/
 kˈʊ̯oɲ > kˈuːɲ	Monophthongization: /ʊ̯o/ -> /uː/
 kˈuːɲ		Final form
+
+"BARK_1": /korǎ/ <korà>
+	>CZECH: /kˈuːra/ <kůra> (5 changes)
+korǎ		Etymon
+STAGE 1: CZECH
+korǎ > kora	Loss of other pitch accents
+kora > kˈora	Stress fixed on first syllable
+kˈora > kˈoːra	Czech vowel length conditioned by syllable structure and morphology
+kˈoːra > kˈʊ̯ora	/oː/ diphthongizes to /ʊ̯o/
+kˈʊ̯ora > kˈuːra	Monophthongization: /ʊ̯o/ -> /uː/
+kˈuːra		Final form
 
 "KING_1": /kǒːrʎŭ/ <kõrľь>
 	>CZECH: /krˈaːl/ <král> (5 changes)

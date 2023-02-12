@@ -1,4 +1,4 @@
-CZECH: 52.6% [41/78] (average 6.6 changes)
+CZECH: 56.4% [44/78] (average 6.7 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -170,20 +170,6 @@ kˈorʲɛːɲ > kˈorʲɛɲ	Czech vowel length conditioned by syllable structure
 kˈorʲɛɲ > kˈor̝ɛɲ	/rʲ/ -> /r̝/
 kˈor̝ɛɲ		Final form
 
-"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
-	>CZECH: */kvˈiːt/ - /kvjˈɛt/ <květ>
-kvɛ̂ːtŭ		Etymon
-STAGE 1: COMMON SLAVIC
-kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-kvʲɛ̂ːtŭ > kvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH
-kvʲɛ̂ːt > kvʲɛːt	Loss of other pitch accents
-kvʲɛːt > kvʲˈɛːt	Stress fixed on first syllable
-kvʲˈɛːt > kvjˈɛːt	Labial Cʲ -> Cj
-kvjˈɛːt > kvˈiːt	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
-kvˈiːt		Final form
-
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>CZECH: */lˈɛto/ - /lˈɛːto/ <léto>
 lɛ̌to		Etymon
@@ -231,19 +217,20 @@ mɲˈɛsæ > mɲˈɛsɛ	/e, æ/ -> /ɛ/
 mɲˈɛsɛ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
-	>CZECH: */mɲˈɛːso/ - /mˈaso/ <maso>
+	>CZECH: */mɲˈɛso/ - /mˈaso/ <maso>
 mẽ̂ːso		Etymon
 STAGE 1: COMMON SLAVIC
 mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels
 STAGE 2: CZECH-SLOVAK
 mʲẽ̂ːso > mʲæ̂ːso	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: CZECH
-mʲæ̂ːso > mʲæːso	Loss of other pitch accents
-mʲæːso > mʲˈæːso	Stress fixed on first syllable
-mʲˈæːso > mjˈæːso	Labial Cʲ -> Cj
-mjˈæːso > mɲˈæːso	Nasal assimilation: /mj/ -> /mɲ/
-mɲˈæːso > mɲˈɛːso	/e, æ/ -> /ɛ/
-mɲˈɛːso		Final form
+mʲæ̂ːso > mʲæ̂so	Non-final vowels shortened in words with circumflex accent
+mʲæ̂so > mʲæso	Loss of other pitch accents
+mʲæso > mʲˈæso	Stress fixed on first syllable
+mʲˈæso > mjˈæso	Labial Cʲ -> Cj
+mjˈæso > mɲˈæso	Nasal assimilation: /mj/ -> /mɲ/
+mɲˈæso > mɲˈɛso	/e, æ/ -> /ɛ/
+mɲˈɛso		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>CZECH: */nˈoɦɛt/ - /nˈɛɦɛt/ <nehet>
@@ -273,8 +260,10 @@ STAGE 2: WEST SLAVIC
 nôːcĭ > nôːʦĭ	Palatal assibilation
 nôːʦĭ > nôːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH
-nôːʦ > noːʦ	Loss of other pitch accents
-noːʦ > nˈoːʦ	Stress fixed on first syllable
+nôːʦ > nôʦ	Non-final vowels shortened in words with circumflex accent
+nôʦ > noʦ	Loss of other pitch accents
+noʦ > nˈoʦ	Stress fixed on first syllable
+nˈoʦ > nˈoːʦ	Czech vowel length conditioned by syllable structure and morphology
 nˈoːʦ > nˈʊ̯oʦ	/oː/ diphthongizes to /ʊ̯o/
 nˈʊ̯oʦ > nˈuːʦ	Monophthongization: /ʊ̯o/ -> /uː/
 nˈuːʦ		Final form
@@ -327,24 +316,6 @@ pʲepʲel > pʲˈepʲel	Stress fixed on first syllable
 pʲˈepʲel > pjˈepjel	Labial Cʲ -> Cj
 pjˈepjel > pjˈɛpjɛl	/e, æ/ -> /ɛ/
 pjˈɛpjɛl		Final form
-
-"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
-	>CZECH: */pjˈɛːt/ - /pjˈɛt/ <pět>
-pẽ̂ːtĭ		Etymon
-STAGE 1: COMMON SLAVIC
-pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-pʲẽ̂ːtʲĭ > pʲẽ̂ːtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-pʲẽ̂ːtʲ > pʲẽ̂ːc	Palatalization strengthening: /tʲ/ -> /c/
-pʲẽ̂ːc > pʲæ̂ːc	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 4: CZECH
-pʲæ̂ːc > pʲæːc	Loss of other pitch accents
-pʲæːc > pʲˈæːc	Stress fixed on first syllable
-pʲˈæːc > pjˈæːc	Labial Cʲ -> Cj
-pjˈæːc > pjˈæːt	Depalatalization of word-final obstruents: /c/ -> /t/
-pjˈæːt > pjˈɛːt	/e, æ/ -> /ɛ/
-pjˈɛːt		Final form
 
 "FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
 	>CZECH: */pjˈɛrst/ - /pˈr̩st/ <prst>
@@ -433,14 +404,14 @@ sʲnʲɛ̂ːɡ > sʲnʲɛ̂ːk	Final obstruent devoicing
 STAGE 3: CZECH-SLOVAK
 sʲnʲɛ̂ːk > sʲɲɛ̂ːk	Palatalization strengthening: /nʲ/ -> /ɲ/
 STAGE 4: CZECH
-sʲɲɛ̂ːk > sʲɲɛːk	Loss of other pitch accents
-sʲɲɛːk > sʲɲˈɛːk	Stress fixed on first syllable
-sʲɲˈɛːk > sɲˈɛːk	Loss of palatalization elsewhere
-sɲˈɛːk > sɲˈɛk	Reflex of yat /ɛː/ -> /ɛ/
+sʲɲɛ̂ːk > sʲɲɛ̂k	Non-final vowels shortened in words with circumflex accent
+sʲɲɛ̂k > sʲɲɛk	Loss of other pitch accents
+sʲɲɛk > sʲɲˈɛk	Stress fixed on first syllable
+sʲɲˈɛk > sɲˈɛk	Loss of palatalization elsewhere
 sɲˈɛk		Final form
 
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
-	>CZECH: */sʧˈɛːscjɛ/ - /ʃcˈɛsciː/ <štěstí>
+	>CZECH: */sʧˈɛscjɛ/ - /ʃcˈɛsciː/ <štěstí>
 sŭʧẽ̂ːstĭje		Etymon
 STAGE 1: COMMON SLAVIC
 sŭʧẽ̂ːstĭje > sŭʧʲẽ̂ːstʲĭje	Palatalization before front vowels
@@ -452,11 +423,12 @@ STAGE 3: CZECH-SLOVAK
 sʲʧʲẽ̂ːsʲtʲje > sʲʧʲẽ̂ːsʲcje	Palatalization strengthening: /tʲ/ -> /c/
 sʲʧʲẽ̂ːsʲcje > sʲʧʲæ̂ːsʲcje	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 4: CZECH
-sʲʧʲæ̂ːsʲcje > sʲʧʲæːsʲcje	Loss of other pitch accents
-sʲʧʲæːsʲcje > sʲʧʲˈæːsʲcje	Stress fixed on first syllable
-sʲʧʲˈæːsʲcje > sʧˈæːscje	Loss of palatalization elsewhere
-sʧˈæːscje > sʧˈɛːscjɛ	/e, æ/ -> /ɛ/
-sʧˈɛːscjɛ		Final form
+sʲʧʲæ̂ːsʲcje > sʲʧʲæ̂sʲcje	Non-final vowels shortened in words with circumflex accent
+sʲʧʲæ̂sʲcje > sʲʧʲæsʲcje	Loss of other pitch accents
+sʲʧʲæsʲcje > sʲʧʲˈæsʲcje	Stress fixed on first syllable
+sʲʧʲˈæsʲcje > sʧˈæscje	Loss of palatalization elsewhere
+sʧˈæscje > sʧˈɛscjɛ	/e, æ/ -> /ɛ/
+sʧˈɛscjɛ		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>CZECH: */sˈɛlnʦɛ/ - /slˈunʦɛ/ <slunce>
@@ -525,14 +497,6 @@ cěpliː > cepliː	Loss of other pitch accents
 cepliː > cˈepliː	Stress fixed on first syllable
 cˈepliː > cˈɛpliː	/e, æ/ -> /ɛ/
 cˈɛpliː		Final form
-
-"EAR_1": /ûːxo/ <ȗxo>
-	>CZECH: */ˈuːxo/ - /ˈuxo/ <ucho>
-ûːxo		Etymon
-STAGE 1: CZECH
-ûːxo > uːxo	Loss of other pitch accents
-uːxo > ˈuːxo	Stress fixed on first syllable
-ˈuːxo		Final form
 
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>CZECH: */vjˈɛtr̩/ - /vˈiːtr̩/ <vítr>
@@ -692,7 +656,7 @@ STAGE 3: CZECH
 ɦˈoɟɪna		Final form
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
-	>CZECH: /ɦrˈaːt/ <hrád> (6 changes)
+	>CZECH: /ɦrˈaːt/ <hrád> (8 changes)
 ɡôːrdŭ		Etymon
 STAGE 1: WEST SLAVIC
 ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
@@ -701,8 +665,10 @@ STAGE 1: WEST SLAVIC
 STAGE 2: CZECH-SLOVAK
 ɡrâːt > ɦrâːt	/ɡ/ -> /ɦ/
 STAGE 3: CZECH
-ɦrâːt > ɦraːt	Loss of other pitch accents
-ɦraːt > ɦrˈaːt	Stress fixed on first syllable
+ɦrâːt > ɦrât	Non-final vowels shortened in words with circumflex accent
+ɦrât > ɦrat	Loss of other pitch accents
+ɦrat > ɦrˈat	Stress fixed on first syllable
+ɦrˈat > ɦrˈaːt	Czech vowel length conditioned by syllable structure and morphology
 ɦrˈaːt		Final form
 
 "KNEE_1": /kolɛˀno/ <kolě̋no>
@@ -812,6 +778,20 @@ krˈefʲ > krˈef	Loss of palatalization elsewhere
 krˈef > krˈɛf	/e, æ/ -> /ɛ/
 krˈɛf		Final form
 
+"FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
+	>CZECH: /kvjˈɛt/ <květ> (6 changes)
+kvɛ̂ːtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+kvɛ̂ːtŭ > kvʲɛ̂ːtŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+kvʲɛ̂ːtŭ > kvʲɛ̂ːt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+kvʲɛ̂ːt > kvʲɛ̂t	Non-final vowels shortened in words with circumflex accent
+kvʲɛ̂t > kvʲɛt	Loss of other pitch accents
+kvʲɛt > kvʲˈɛt	Stress fixed on first syllable
+kvʲˈɛt > kvjˈɛt	Labial Cʲ -> Cj
+kvjˈɛt		Final form
+
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>CZECH: /lˈɛt/ <led> (7 changes)
 lêdŭ		Etymon
@@ -835,9 +815,9 @@ lîːstŭ > lʲîːstŭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH
-lʲîːst > lʲiːst	Loss of other pitch accents
-lʲiːst > lʲˈiːst	Stress fixed on first syllable
-lʲˈiːst > lʲˈist	Czech vowel length conditioned by syllable structure and morphology
+lʲîːst > lʲîst	Non-final vowels shortened in words with circumflex accent
+lʲîst > lʲist	Loss of other pitch accents
+lʲist > lʲˈist	Stress fixed on first syllable
 lʲˈist > lˈist	Loss of palatalization elsewhere
 lˈist > lˈɪst	Short /i/ -> /ɪ/
 lˈɪst		Final form
@@ -913,6 +893,25 @@ rˈoːst > rˈʊ̯ost	/oː/ diphthongizes to /ʊ̯o/
 rˈʊ̯ost > rˈuːst	Monophthongization: /ʊ̯o/ -> /uː/
 rˈuːst		Final form
 
+"FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
+	>CZECH: /pjˈɛt/ <pět> (10 changes)
+pẽ̂ːtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+pẽ̂ːtĭ > pʲẽ̂ːtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲẽ̂ːtʲĭ > pʲẽ̂ːtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+pʲẽ̂ːtʲ > pʲẽ̂ːc	Palatalization strengthening: /tʲ/ -> /c/
+pʲẽ̂ːc > pʲæ̂ːc	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 4: CZECH
+pʲæ̂ːc > pʲæ̂c	Non-final vowels shortened in words with circumflex accent
+pʲæ̂c > pʲæc	Loss of other pitch accents
+pʲæc > pʲˈæc	Stress fixed on first syllable
+pʲˈæc > pjˈæc	Labial Cʲ -> Cj
+pjˈæc > pjˈæt	Depalatalization of word-final obstruents: /c/ -> /t/
+pjˈæt > pjˈɛt	/e, æ/ -> /ɛ/
+pjˈɛt		Final form
+
 "BIRD_1": /pŭtǎːkŭ/ <pъtãkъ>
 	>CZECH: /ptˈaːk/ <pták> (3 changes)
 pŭtǎːkŭ		Etymon
@@ -974,9 +973,9 @@ STAGE 2: WEST SLAVIC
 STAGE 3: CZECH-SLOVAK
 ʃêːsʲtʲ > ʃêːsʲc	Palatalization strengthening: /tʲ/ -> /c/
 STAGE 4: CZECH
-ʃêːsʲc > ʃeːsʲc	Loss of other pitch accents
-ʃeːsʲc > ʃˈeːsʲc	Stress fixed on first syllable
-ʃˈeːsʲc > ʃˈesʲc	Czech vowel length conditioned by syllable structure and morphology
+ʃêːsʲc > ʃêsʲc	Non-final vowels shortened in words with circumflex accent
+ʃêsʲc > ʃesʲc	Loss of other pitch accents
+ʃesʲc > ʃˈesʲc	Stress fixed on first syllable
 ʃˈesʲc > ʃˈesc	Loss of palatalization elsewhere
 ʃˈesc > ʃˈest	Depalatalization of word-final obstruents: /c/ -> /t/
 ʃˈest > ʃˈɛst	/e, æ/ -> /ɛ/
@@ -1022,9 +1021,9 @@ sûːxŭj > sûːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj
 STAGE 2: CZECH-SLOVAK
 sûːxɨː > sûːxiː	/ɨ/ -> /i/
 STAGE 3: CZECH
-sûːxiː > suːxiː	Loss of other pitch accents
-suːxiː > sˈuːxiː	Stress fixed on first syllable
-sˈuːxiː > sˈuxiː	Czech vowel length conditioned by syllable structure and morphology
+sûːxiː > sûxiː	Non-final vowels shortened in words with circumflex accent
+sûxiː > suxiː	Loss of other pitch accents
+suxiː > sˈuxiː	Stress fixed on first syllable
 sˈuxiː		Final form
 
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
@@ -1035,9 +1034,9 @@ tɛ̂ːlo > tʲɛ̂ːlo	Palatalization before front vowels
 STAGE 2: CZECH-SLOVAK
 tʲɛ̂ːlo > cɛ̂ːlo	Palatalization strengthening: /tʲ/ -> /c/
 STAGE 3: CZECH
-cɛ̂ːlo > cɛːlo	Loss of other pitch accents
-cɛːlo > cˈɛːlo	Stress fixed on first syllable
-cˈɛːlo > cˈɛlo	Reflex of yat /ɛː/ -> /ɛ/
+cɛ̂ːlo > cɛ̂lo	Non-final vowels shortened in words with circumflex accent
+cɛ̂lo > cɛlo	Loss of other pitch accents
+cɛlo > cˈɛlo	Stress fixed on first syllable
 cˈɛlo		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
@@ -1074,6 +1073,15 @@ uːstǎ > uːsta	Loss of other pitch accents
 uːsta > ˈuːsta	Stress fixed on first syllable
 ˈuːsta		Final form
 
+"EAR_1": /ûːxo/ <ȗxo>
+	>CZECH: /ˈuxo/ <ucho> (3 changes)
+ûːxo		Etymon
+STAGE 1: CZECH
+ûːxo > ûxo	Non-final vowels shortened in words with circumflex accent
+ûxo > uxo	Loss of other pitch accents
+uxo > ˈuxo	Stress fixed on first syllable
+ˈuxo		Final form
+
 "OX_1": /vǒlŭ/ <vòlъ>
 	>CZECH: /vˈuːl/ <vůl> (6 changes)
 vǒlŭ		Etymon
@@ -1100,9 +1108,9 @@ xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, 
 STAGE 3: CZECH-SLOVAK
 xlâːdnɨː > xlâːdniː	/ɨ/ -> /i/
 STAGE 4: CZECH
-xlâːdniː > xlaːdniː	Loss of other pitch accents
-xlaːdniː > xlˈaːdniː	Stress fixed on first syllable
-xlˈaːdniː > xlˈadniː	Czech vowel length conditioned by syllable structure and morphology
+xlâːdniː > xlâdniː	Non-final vowels shortened in words with circumflex accent
+xlâdniː > xladniː	Loss of other pitch accents
+xladniː > xlˈadniː	Stress fixed on first syllable
 xlˈadniː		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>

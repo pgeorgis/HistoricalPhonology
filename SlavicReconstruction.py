@@ -1112,8 +1112,9 @@ def CzechVowelLength(form, n_syl, pos):
         # Monosyllabic nouns should be bi- or trimoraic so the vowel must be long
         # Unless the syllable is superheavy, i.e. the coda contains >1 consonant
         nMorae = countMorae(form, codaMora=True)
+        # Lengthen non-final vowels in roots with fewer than 3 morae
         if nMorae < 3:
-            new_form = re.sub(r'o(?!ː)', r'oː', new_form)
+            new_form = re.sub(r'([oa])(?!ː|$)', r'\1ː', new_form)
         # If the syllable is superheavy, also shorten any long vowels except /oː/
         elif nMorae > 3:
             new_form = re.sub('(?<!o)ː', '', new_form)
@@ -1130,6 +1131,9 @@ def CzechVowelLength(form, n_syl, pos):
             ]
             long_root_short_themes = [
                 ('NOUN', 'o'), # <-o> : NOUN; NEU, NOM, SG
+                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+            ]
+            short_root_themes = [
                 ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
             ]
             short_themes = [
@@ -1149,6 +1153,7 @@ def CzechVowelLength(form, n_syl, pos):
                     if (pos, theme) in short_themes:
                         pass
                     theme = re.sub('ː', '', theme)
+
                 new_form = root + theme
                 
             else:
@@ -1164,7 +1169,8 @@ def toCzech(word, **kwargs):
     if word.accent == 'ACUTE':
         word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/')
         # unless another long vowel immediately follows
-
+    elif word.accent == 'CIRCUMFLEX':
+        word.sub('ː(?!$)', '', description='Non-final vowels shortened in words with circumflex accent')
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of other pitch accents')
 

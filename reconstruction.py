@@ -293,6 +293,53 @@ class Word:
         else:
             raise ValueError('Error in rule "{description}": must provide either a transformation or a pattern with replacements!')
 
+    def modify_rule(
+        self, 
+        id, new_id=None,
+        priority=None, 
+        func=None, 
+        add_patterns=None, add_repls=None, rm_patterns=None, 
+        add_exceptions=None, rm_exceptions=None, 
+        description=None,
+        **kwargs):
+        if id in self.rules:
+            if priority:
+                self.rules[id][1] = priority
+            if add_exceptions:
+                self.rules[id][-1]['exception'].extend(add_exceptions)
+            if rm_exceptions:
+                for exc in rm_exceptions:
+                    try:
+                        self.rules[id][-1]['exception'].remove(exc)
+                    except ValueError: # don't do anything if the exception to remove wasn't already there
+                        pass
+            if description:
+                self.rules[id][3] = description
+            if func:
+                self.rules[id][2] = func
+                for arg, val in kwargs.items():
+                    self.rules[id][-1][arg] = val
+            else:
+                if add_patterns:
+                    assert add_repls is not None
+                    for pattern, repl in zip(add_patterns, add_repls):
+                        self.rules[id][2][pattern] = repl
+                if rm_patterns:
+                    for pattern in rm_patterns:
+                        try:
+                            del self.rules[id][2][pattern]
+                        except KeyError: # don't do anything if the pattern to remove wasn't already there
+                            pass
+                for arg, val in kwargs.items():
+                    self.rules[id][-1][arg] = val
+        
+        if new_id:
+            self.rules[new_id] = self.rules[id]
+            del self.rules[id]
+
+        else:
+            raise KeyError(f'Error: no rule with ID "{id}" found!')
+
     def end_rule(self, id):
         try:
             del self.rules[id]

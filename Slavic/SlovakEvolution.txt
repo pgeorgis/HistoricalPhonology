@@ -1,4 +1,4 @@
-SLOVAK: 50.0% [39/78] (average 7.3 changes)
+SLOVAK: 51.3% [40/78] (average 7.4 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːrɛ/ - /ʃtˈiri/ <štyri>
@@ -558,26 +558,6 @@ vˈeɫ̩k > ʋˈeɫ̩k	/v/ -> /ʋ/
 ʋˈeɫ̩k > ʋˈɛɫ̩k	/e/ -> /ɛ/
 ʋˈɛɫ̩k		Final form
 
-"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>SLOVAK: */xɫˈaɟniː/ - /xɫˈadniː/ <chladný>
-xôːldĭnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-xôːldʲĭnŭjĭ > xôːlʲdʲĭnŭjĭ	Regressive palatalization assimilation
-xôːlʲdʲĭnŭjĭ > xlʲâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-xlʲâːdʲĭnŭjĭ > xlʲâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlʲâːdʲnŭj > xlʲâːdʲnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: CZECH-SLOVAK
-xlʲâːdʲnɨː > xlʲâːɟnɨː	Palatalization strengthening: /dʲ/ -> /ɟ/
-xlʲâːɟnɨː > xlʲâːɟniː	/ɨ/ -> /i/
-STAGE 4: SLOVAK
-xlʲâːɟniː > xlʲaɟniː	Other pitch accents are lost
-xlʲaɟniː > xlʲˈaɟniː	Stress fixed on first syllable
-xlʲˈaɟniː > xlˈaɟniː	Loss of palatalization elsewhere
-xlˈaɟniː > xɫˈaɟniː	/l/ darkening
-xɫˈaɟniː		Final form
-
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>SLOVAK: */zˈɛmja/ - /zˈɛm/ <zem>
 zemlʲǎ		Etymon
@@ -1101,6 +1081,24 @@ ûːxo > uxo	Other pitch accents are lost
 uxo > ˈuxo	Stress fixed on first syllable
 ˈuxo > ˈuxɔ	/o/ -> /ɔ/
 ˈuxɔ		Final form
+
+"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
+	>SLOVAK: /xɫˈadniː/ <chladný> (9 changes)
+xôːldĭnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xôːldʲĭnŭjĭ > xlâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xlâːdʲĭnŭjĭ > xlâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlâːdʲnŭj > xlâːdnŭj	Regressive palatalization assimilation
+xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+xlâːdnɨː > xlâːdniː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+xlâːdniː > xladniː	Other pitch accents are lost
+xladniː > xlˈadniː	Stress fixed on first syllable
+xlˈadniː > xɫˈadniː	/l/ darkening
+xɫˈadniː		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>SLOVAK: /zˈɛlɛniː/ <zelený> (8 changes)

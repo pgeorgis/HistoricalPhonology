@@ -1015,14 +1015,6 @@ def toSerbian(word, yat_reflex='E', **kwargs):
 def toWestSlavic(word, regions=[], **kwargs):
     word.set_stage('West Slavic')
 
-    # Set regressive palatalization assimilation rule
-    word.set_rule(
-        func=RegressivePalatalizationAssimilation, 
-        immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
-        description='Regressive palatalization assimilation'
-    )
-
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(
         pattern=r'([^aeɛiɨoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
@@ -1050,6 +1042,14 @@ def toWestSlavic(word, regions=[], **kwargs):
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     word.multisub(patterns=patterns, repls=repls, description=description)
+
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation, 
+        immediate=False, 
+        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
+        description='Regressive palatalization assimilation'
+    )
 
     # Pretonic short /e/ is deleted after palatals
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', description='Pretonic /e/ is deleted after palatal consonants')

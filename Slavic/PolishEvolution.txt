@@ -1,4 +1,4 @@
-POLISH: 69.9% [51/73] (average 7.8 changes)
+POLISH: 71.2% [52/73] (average 7.9 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -317,25 +317,6 @@ vʲˈalk > vʲˈaɫk	/l/ -> /ɫ/
 vʲˈaɫk > vʲˈawk	/ɫ/ -> /w/
 vʲˈawk > vjˈawk	Labial Cʲ -> Cj
 vjˈawk		Final form
-
-"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>POLISH: */xlˈɔdnɨ/ - /xwˈɔdnɨ/ <chłodny>
-xôːldĭnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-xôːldʲĭnŭjĭ > xôːlʲdʲĭnŭjĭ	Regressive palatalization assimilation
-xôːlʲdʲĭnŭjĭ > xlʲôdʲĭnŭjĭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
-xlʲôdʲĭnŭjĭ > xlʲôdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlʲôdʲnŭj > xlʲôdʲnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: POLISH
-xlʲôdʲnɨː > xlʲodʲnɨː	Loss of pitch accent
-xlʲodʲnɨː > xlʲˈodʲnɨː	Stress fixed on penultimate syllable
-xlʲˈodʲnɨː > xlʲˈodʲnɨ	Loss of vowel length
-xlʲˈodʲnɨ > xlˈodʲnɨ	/lʲ/ -> /l/
-xlˈodʲnɨ > xlˈodnɨ	Regressive palatalization assimilation
-xlˈodnɨ > xlˈɔdnɨ	/o/ -> /ɔ/
-xlˈɔdnɨ		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>POLISH: */ʐwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
@@ -1035,6 +1016,25 @@ vʲɛtr > vʲˈɛtr	Stress fixed on penultimate syllable
 vʲˈɛtr > vʲˈatr	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 vʲˈatr > vjˈatr	Labial Cʲ -> Cj
 vjˈatr		Final form
+
+"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
+	>POLISH: /xwˈɔdnɨ/ <chłodny> (11 changes)
+xôːldĭnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xôːldʲĭnŭjĭ > xlôdʲĭnŭjĭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+xlôdʲĭnŭjĭ > xlôdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlôdʲnŭj > xlôdnŭj	Regressive palatalization assimilation
+xlôdnŭj > xlôdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+xlôdnɨː > xlodnɨː	Loss of pitch accent
+xlodnɨː > xlˈodnɨː	Stress fixed on penultimate syllable
+xlˈodnɨː > xlˈodnɨ	Loss of vowel length
+xlˈodnɨ > xɫˈodnɨ	/l/ -> /ɫ/
+xɫˈodnɨ > xwˈodnɨ	/ɫ/ -> /w/
+xwˈodnɨ > xwˈɔdnɨ	/o/ -> /ɔ/
+xwˈɔdnɨ		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>POLISH: /ʑɛlˈɔnɨ/ <zielony> (11 changes)

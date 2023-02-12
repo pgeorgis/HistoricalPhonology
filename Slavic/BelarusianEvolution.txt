@@ -1,4 +1,4 @@
-BELARUSIAN: 78.1% [57/73] (average 6.9 changes)
+BELARUSIAN: 79.5% [58/73] (average 6.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -48,19 +48,6 @@ STAGE 5: BELARUSIAN
 ɣɫˈatkʲij > ʁɫˈatkʲij	/ɣ/ -> /ʁ/
 ʁɫˈatkʲij > ʁɫˈatkʲi	Loss of /j/ word-finally
 ʁɫˈatkʲi		Final form
-
-"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
-	>BELARUSIAN: */krˈofʲ/ - /krˈow/ <кроў>
-krŭ̂vĭ		Etymon
-STAGE 1: COMMON SLAVIC
-krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-krŭ̂vʲĭ > krˈŭvʲĭ	Pitch accent becomes stress accent
-krˈŭvʲĭ > krˈŭvʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-krˈŭvʲ > krˈovʲ	Strong yers /ĭ, ŭ/ -> /e, o/
-STAGE 3: NORTHEAST SLAVIC
-krˈovʲ > krˈofʲ	Final obstruent devoicing
-krˈofʲ		Final form
 
 "FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
 	>BELARUSIAN: */ʦʲvʲætˈok/ - /kʲvʲˈetka/ <кветка>
@@ -519,6 +506,19 @@ STAGE 3: BELARUSIAN
 krʲiɫˈo > kriɫˈo	Palatalization lost on /r/
 kriɫˈo > krɨɫˈo	/i, e/ -> /ɨ, ɛ/ after non-palatal consonants
 krɨɫˈo		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>BELARUSIAN: /krˈow/ <кроў> (5 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+krŭ̂vʲĭ > krˈŭvʲĭ	Pitch accent becomes stress accent
+krˈŭvʲĭ > krˈŭvʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+krˈŭvʲ > krˈovʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUTHENIAN
+krˈovʲ > krˈow	/v/ -> /w/ in syllable coda
+krˈow		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>BELARUSIAN: /ʦʲvʲˈet/ <цвет> (10 changes)

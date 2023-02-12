@@ -418,6 +418,9 @@ def toRuthenian(word, **kwargs):
     # /ɫ/ -> /w/ in syllable coda, but not word finally
     word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/ɫ/ -> /w/ in syllable coda')
 
+    # /v/ -> /w/ in syllable coda
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)vʲ?', r'\1w', syl_type='CLOSED', description='/v/ -> /w/ in syllable coda')
+
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
 
@@ -558,8 +561,8 @@ def toUkrainian(word, **kwargs):
 
     # /v, w/ merged as /ʋ~w~ʍ/
     word.multisub(
-        patterns=['v(?=ˈ?[ɔou])', 'v', 'w(?!ˈ?[ɔou])', 'ʋ(?=[ptksʃx])'],
-        repls=['w', 'ʋ', 'ʋ', 'ʍ'],
+        patterns=['v(?=ˈ?[ɔou])', 'v', 'w(?!ˈ?[ɔou])', 'ʋ(?=[ptksʃx])', 'ʋ$'],
+        repls=['w', 'ʋ', 'ʋ', 'ʍ', 'w'],
         description='/v, w/ merged as /ʋ~w~ʍ/'
     )
 

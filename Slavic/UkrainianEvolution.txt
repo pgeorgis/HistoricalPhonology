@@ -1,4 +1,4 @@
-UKRAINIAN: 60.3% [44/73] (average 7.5 changes)
+UKRAINIAN: 61.6% [45/73] (average 7.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -82,22 +82,6 @@ STAGE 4: UKRAINIAN
 ɦɫˈatkɪj > ɦɫˈɑtkɪj	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 ɦɫˈɑtkɪj > ɦɫˈɑtkej	Unstressed /ɪ, u/ -> /e, ʊ/
 ɦɫˈɑtkej		Final form
-
-"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
-	>UKRAINIAN: */krʲˈiʋ/ - /krˈɔu̯/ <кров>
-krŭ̂vĭ		Etymon
-STAGE 1: COMMON SLAVIC
-krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-krŭ̂vʲĭ > krˈŭvʲĭ	Pitch accent becomes stress accent
-krˈŭvʲĭ > krˈŭvʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-krˈŭvʲ > krˈovʲ	Strong yers /ĭ, ŭ/ -> /e, o/
-STAGE 3: UKRAINIAN
-krˈovʲ > krˈivʲ	/e, o/ -> /i/ in closed syllables
-krˈivʲ > krʲˈivʲ	Palatalization before /i/
-krʲˈivʲ > krʲˈiʋʲ	/v, w/ merged as /ʋ~w~ʍ/
-krʲˈiʋʲ > krʲˈiʋ	Palatalization lost on labials word finally
-krʲˈiʋ		Final form
 
 "FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
 	>UKRAINIAN: */ʦʋʲitʲˈik/ - /kʋʲˈitkɐ/ <квітка>
@@ -736,6 +720,22 @@ STAGE 3: UKRAINIAN
 krʲiɫˈo > krɪɫˈo	/i/ merged with /ɪ/
 krɪɫˈo > krɪɫˈɔ	/o/ -> /ɔ/
 krɪɫˈɔ		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>UKRAINIAN: /krˈɔw/ <кров> (8 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+krŭ̂vʲĭ > krˈŭvʲĭ	Pitch accent becomes stress accent
+krˈŭvʲĭ > krˈŭvʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+krˈŭvʲ > krˈovʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUTHENIAN
+krˈovʲ > krˈow	/v/ -> /w/ in syllable coda
+STAGE 4: UKRAINIAN
+krˈow > krˈow	/v, w/ merged as /ʋ~w~ʍ/
+krˈow > krˈɔw	/o/ -> /ɔ/
+krˈɔw		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>UKRAINIAN: /ʦʋʲˈit/ <цвіт> (10 changes)

@@ -1182,9 +1182,9 @@ def toCzech(word, **kwargs):
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-    word.sub('tʲ(?=ˈ?[æɛi]|$)', 'c', description='Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>')
-    word.sub('dʲ(?=ˈ?[æɛi]|$)', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/ before reflexes of <ě>, <ę>, <i>')
-    word.sub('nʲ(?=ˈ?[æɛi]|$)', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/ before reflexes of <ě>, <ę>, <i>')
+    word.sub('tʲ(?=ˈ?[æɛi])', 'c', description='Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>')
+    word.sub('dʲ(?=ˈ?[æɛi])', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/ before reflexes of <ě>, <ę>, <i>')
+    word.sub('nʲ(?=ˈ?[æɛi]|$)', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/ before reflexes of <ě>, <ę>, <i> and word finally')
 
     # Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')

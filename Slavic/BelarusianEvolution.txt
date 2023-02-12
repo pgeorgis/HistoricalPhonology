@@ -1,4 +1,4 @@
-BELARUSIAN: 76.7% [56/73] (average 6.9 changes)
+BELARUSIAN: 78.1% [57/73] (average 6.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -205,26 +205,6 @@ sʲˈerʦe > sʲˈerʦʲe	Palatalization before front vowels
 sʲˈerʦʲe > sʲˈorʦʲe	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
 sʲˈorʦʲe > sʲˈɵrʦʲe	/o/ -> /ɵ/ after palatal consonants
 sʲˈɵrʦʲe		Final form
-
-"WARM_2": /těplŭjĭ/ <tèplъjь>
-	>BELARUSIAN: */ʦʲˈɵpwɨɫɨ/ - /ʦʲˈɵpɫɨ/ <цёплы>
-těplŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-tʲěplŭjĭ > tʲˈeplŭjĭ	Pitch accent becomes stress accent
-tʲˈeplŭjĭ > tʲˈeplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-tʲˈeplŭj > tʲˈeplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-tʲˈeplɨj > tʲˈepɫɨj	Non-palatalized /l/ -> /ɫ/
-STAGE 3: RUTHENIAN
-tʲˈepɫɨj > tʲˈepwɨɫɨj	/ɫ/ -> /w/ in syllable coda
-STAGE 4: NORTHEAST SLAVIC
-tʲˈepwɨɫɨj > tʲˈopwɨɫɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
-tʲˈopwɨɫɨj > tʲˈɵpwɨɫɨj	/o/ -> /ɵ/ after palatal consonants
-STAGE 5: BELARUSIAN
-tʲˈɵpwɨɫɨj > ʦʲˈɵpwɨɫɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-ʦʲˈɵpwɨɫɨj > ʦʲˈɵpwɨɫɨ	Loss of /j/ word-finally
-ʦʲˈɵpwɨɫɨ		Final form
 
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>BELARUSIAN: */vʲˈetˈor/ - /vʲˈeʦʲer/ <вецер>
@@ -915,6 +895,24 @@ tʲˈɛɫo > tʲˈeɫo	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ els
 tʲˈeɫo > ʦʲˈeɫo	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 ʦʲˈeɫo > ʦʲˈeɫa	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 ʦʲˈeɫa		Final form
+
+"WARM_2": /těplŭjĭ/ <tèplъjь>
+	>BELARUSIAN: /ʦʲˈɵpɫɨ/ <цёплы> (9 changes)
+těplŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲěplŭjĭ > tʲˈeplŭjĭ	Pitch accent becomes stress accent
+tʲˈeplŭjĭ > tʲˈeplŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲˈeplŭj > tʲˈeplɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+tʲˈeplɨj > tʲˈepɫɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: NORTHEAST SLAVIC
+tʲˈepɫɨj > tʲˈopɫɨj	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+tʲˈopɫɨj > tʲˈɵpɫɨj	/o/ -> /ɵ/ after palatal consonants
+STAGE 4: BELARUSIAN
+tʲˈɵpɫɨj > ʦʲˈɵpɫɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+ʦʲˈɵpɫɨj > ʦʲˈɵpɫɨ	Loss of /j/ word-finally
+ʦʲˈɵpɫɨ		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>BELARUSIAN: /ʦʲˈæʂkʲi/ <цяжкі> (10 changes)

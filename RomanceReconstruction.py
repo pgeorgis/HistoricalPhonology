@@ -1234,7 +1234,7 @@ def OccitanoRomance(word, **kwargs):
     )
 
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
-    word.sub_syl(r'ð([rɾ])', r'j\1', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
+    word.sub_syl(r'ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
@@ -1642,11 +1642,11 @@ def Oil(word, **kwargs):
     #Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
     word.multisub(
         patterns=[
-            r'^([^aeɛəioɔu]*)ˈeː?([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈoː?([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈaː?([^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
+            r'^([^aeɛəioɔu]*)ˈeː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈoː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈaː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
         ],
-        repls=[r'\1ˈej\2', r'\1ˈow\2', r'\1ˈae̯\2'],
+        repls=[r'\1ˈej', r'\1ˈow', r'\1ˈae̯'],
         syl_type='OPEN',
         use_context=True,
         illegal_coda=['v'], #e.g. œu.vre

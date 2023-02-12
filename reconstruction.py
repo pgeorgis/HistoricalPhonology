@@ -194,24 +194,50 @@ class Word:
             elif syl_type in {'STRESSED', 'UNSTRESSED'}:
                 attr = syllables[syl].stressed
             if syl_type == 'ALL' or attr == syl_type:
-                #print(syl_type, syllables[syl].syl)
                 if use_context:
+
+                    # Find following syllables
                     nxt_syl = [syl_j for syl_j in syllables if syl_j > syl]
+                    
+                    # Retrieve onset and nucleus of next syllable
                     if len(nxt_syl) > 0:
                         nxt_onset = ''.join(syllables[nxt_syl[0]].onset)
                         nxt_nucleus = ''.join(syllables[nxt_syl[0]].nucleus)
                     else:
                         nxt_onset = ''
                         nxt_nucleus = ''
+                    
+                    # Find preceding syllables
                     prev_syl = [syl_j for syl_j in syllables if syl_j < syl]
+
+                    # Retrieve the coda of the preceding syllable
                     if len(prev_syl) > 0:
                         prev_coda = ''.join(syllables[prev_syl[-1]].coda)
                     else:
                         prev_coda = ''
-
+                    
+                    # Define the current syllable, target of transformation
                     nucleus = ''.join(syllables[syl].syl)
+
+                    # Define wider context
                     tr = prev_coda+nucleus+nxt_onset+nxt_nucleus
-                    tr = re.sub(pattern, repl, tr)
+
+                    # Define indices of target syllable and context
+                    if prev_coda != '':
+                        coda_i = (0, len(prev_coda)-1)
+                        syl_i = (coda_i[-1]+1, coda_i[-1]+len(nucleus))
+                    else:
+                        syl_i = 0, len(nucleus)-1
+                    
+                    # Perform the substitution only if the match to be substituted does not extend beyond the indices of the syllable
+                    if re.search(pattern, tr):
+                        match_i = re.search(pattern, tr).span()
+                        if min(match_i) < min(syl_i) or max(match_i)-1 > max(syl_i):
+                            pass
+                        else:
+                            tr = re.sub(pattern, repl, tr)
+                    
+                    # Remove the context
                     if prev_coda != '':
                         tr = re.sub(f'^{prev_coda}', '', tr)
                     if nxt_onset+nxt_nucleus != '':

@@ -1,4 +1,4 @@
-CZECH: 39.7% [31/78] (average 6.3 changes)
+CZECH: 42.3% [33/78] (average 6.4 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -153,16 +153,6 @@ STAGE 3: CZECH
 ɦvʲˈɛːzda > ɦvjˈɛːzda	Labial Cʲ -> Cj
 ɦvjˈɛːzda > ɦvˈiːzda	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 ɦvˈiːzda		Final form
-
-"HORSE_1": /kǒɲĭ/ <kòňь>
-	>CZECH: */kˈoɲ/ - /kˈuːɲ/ <kůň>
-kǒɲĭ		Etymon
-STAGE 1: WEST SLAVIC
-kǒɲĭ > kǒɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-kǒɲ > koɲ	Loss of other pitch accents
-koɲ > kˈoɲ	Stress fixed on first syllable
-kˈoɲ		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>CZECH: */kˈora/ - /kˈuːra/ <kůra>
@@ -399,21 +389,20 @@ pjˈæːt > pjˈɛːt	/e, æ/ -> /ɛ/
 pjˈɛːt		Final form
 
 "FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
-	>CZECH: */pjˈɛːr̩st/ - /pˈr̩st/ <prst>
+	>CZECH: */pjˈɛːrst/ - /pˈr̩st/ <prst>
 pĭ́ːrstŭ		Etymon
 STAGE 1: COMMON SLAVIC
 pĭ́ːrstŭ > pʲĭ́ːrstŭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 pʲĭ́ːrstŭ > pʲĭ́ːrst	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
-pʲĭ́ːrst > pʲĭ́ːr̩st	Syllabification of /r, l/
-pʲĭ́ːr̩st > pʲéːr̩st	Strong yers /ĭ, ŭ/ -> /e/
+pʲĭ́ːrst > pʲéːrst	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: CZECH
-pʲéːr̩st > pʲeːr̩st	Loss of other pitch accents
-pʲeːr̩st > pʲˈeːr̩st	Stress fixed on first syllable
-pʲˈeːr̩st > pjˈeːr̩st	Labial Cʲ -> Cj
-pjˈeːr̩st > pjˈɛːr̩st	/e, æ/ -> /ɛ/
-pjˈɛːr̩st		Final form
+pʲéːrst > pʲeːrst	Loss of other pitch accents
+pʲeːrst > pʲˈeːrst	Stress fixed on first syllable
+pʲˈeːrst > pjˈeːrst	Labial Cʲ -> Cj
+pjˈeːrst > pjˈɛːrst	/e, æ/ -> /ɛ/
+pjˈɛːrst		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>CZECH: */pjˈɛs/ - /pˈɛs/ <pes>
@@ -432,7 +421,7 @@ pjˈes > pjˈɛs	/e, æ/ -> /ɛ/
 pjˈɛs		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>
-	>CZECH: */rˈok/ - /rˈox/ <roh>
+	>CZECH: */rˈuːk/ - /rˈox/ <roh>
 rôɡŭ		Etymon
 STAGE 1: WEST SLAVIC
 rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -440,7 +429,10 @@ rôɡ > rôk	Final obstruent devoicing
 STAGE 2: CZECH
 rôk > rok	Loss of other pitch accents
 rok > rˈok	Stress fixed on first syllable
-rˈok		Final form
+rˈok > rˈoːk	Czech vowel length conditioned by syllable structure and morphology
+rˈoːk > rˈʊ̯ok	/oː/ diphthongizes to /ʊ̯o/
+rˈʊ̯ok > rˈuːk	Monophthongization: /ʊ̯o/ -> /uː/
+rˈuːk		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>CZECH: */rˈuːka/ - /rˈuka/ <ruka>
@@ -505,19 +497,6 @@ sʲɲɛːk > sʲɲˈɛːk	Stress fixed on first syllable
 sʲɲˈɛːk > sɲˈɛːk	Loss of palatalization elsewhere
 sɲˈɛːk > sɲˈɛk	Reflex of yat /ɛː/ -> /ɛ/
 sɲˈɛk		Final form
-
-"SALT_1": /sôlĭ/ <sȍlь>
-	>CZECH: */sˈol/ - /sˈuːl/ <sůl>
-sôlĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sôlĭ > sôlʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH
-sôlʲ > solʲ	Loss of other pitch accents
-solʲ > sˈolʲ	Stress fixed on first syllable
-sˈolʲ > sˈol	Loss of palatalization elsewhere
-sˈol		Final form
 
 "DRY_1": /sûːxŭjĭ/ <sȗxъjь>
 	>CZECH: */sˈuːxiː/ - /sˈuxiː/ <suchý>
@@ -845,6 +824,19 @@ kˈolʲɛːno > kˈolɛːno	Loss of palatalization elsewhere
 kˈolɛːno > kˈolɛno	Reflex of yat /ɛː/ -> /ɛ/
 kˈolɛno		Final form
 
+"HORSE_1": /kǒɲĭ/ <kòňь>
+	>CZECH: /kˈuːɲ/ <kůň> (6 changes)
+kǒɲĭ		Etymon
+STAGE 1: WEST SLAVIC
+kǒɲĭ > kǒɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+kǒɲ > koɲ	Loss of other pitch accents
+koɲ > kˈoɲ	Stress fixed on first syllable
+kˈoɲ > kˈoːɲ	Czech vowel length conditioned by syllable structure and morphology
+kˈoːɲ > kˈʊ̯oɲ	/oː/ diphthongizes to /ʊ̯o/
+kˈʊ̯oɲ > kˈuːɲ	Monophthongization: /ʊ̯o/ -> /uː/
+kˈuːɲ		Final form
+
 "COW_1": /koˀrva/ <kőrva>
 	>CZECH: /krˈaːva/ <kráva> (4 changes)
 koˀrva		Etymon
@@ -1026,6 +1018,22 @@ rǐba > riba	Loss of other pitch accents
 riba > rˈiba	Stress fixed on first syllable
 rˈiba > rˈɪba	Short /i/ -> /ɪ/
 rˈɪba		Final form
+
+"SALT_1": /sôlĭ/ <sȍlь>
+	>CZECH: /sˈuːl/ <sůl> (8 changes)
+sôlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+sôlʲ > solʲ	Loss of other pitch accents
+solʲ > sˈolʲ	Stress fixed on first syllable
+sˈolʲ > sˈoːlʲ	Czech vowel length conditioned by syllable structure and morphology
+sˈoːlʲ > sˈʊ̯olʲ	/oː/ diphthongizes to /ʊ̯o/
+sˈʊ̯olʲ > sˈʊ̯ol	Loss of palatalization elsewhere
+sˈʊ̯ol > sˈuːl	Monophthongization: /ʊ̯o/ -> /uː/
+sˈuːl		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>CZECH: /stˈariː/ <starý> (6 changes)

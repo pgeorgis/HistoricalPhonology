@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, syllabify, shiftStress, devoice_dict
+from phonTransforms import finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -1078,7 +1078,7 @@ def toCzechSlovak(word, **kwargs):
     word.set_stage('Czech-Slovak')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũ])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')
@@ -1101,6 +1101,39 @@ def toCzechSlovak(word, **kwargs):
 
     return word
 
+def CzechVowelLength(form, n_syl, pos=None):
+    # oversimplification because it seems to be morphosyntactically conditioned, but may work
+    # at least nouns appear to require nominative singular with 1-2 syllables to be 2 morae
+    # if one syllable: vowel must be long
+    # if 2 syllables, both vowels must be short
+
+    # Split form into root and theme
+    # match = re.search('(.*)([aeɛiɪoɔu]ː?[^aeɛiɪoɔuː]*)', form)
+    # if match:
+    #     root, theme = match.groups()
+
+    #     # Themes which are allowed to be long
+    #     # /iː/ <-ý>
+
+    #     # Themes which should be short
+    
+    new_form = form[:]
+    if n_syl == 1:
+        # Monosyllabic nouns should be bi- or trimoraic so the vowel must be long
+        # Unless the syllable is superheavy, i.e. the coda contains >1 consonant
+        nMorae = countMorae(form, codaMora=True)
+        if nMorae < 3:
+            new_form = re.sub(r'o(?!ː)', r'oː', new_form)
+
+    elif n_syl == 2:
+        # Disyllabic words should be bimoraic so both vowels must be short
+        #new_form = re.sub(r'ː', r'', new_form)
+        pass
+        
+    else:
+        print('Warning: not yet implemented Czech vowel length rules for words with >2 syllables')
+    
+    return new_form
 
 def toCzech(word, **kwargs):
     word.set_stage('Czech')
@@ -1108,10 +1141,18 @@ def toCzech(word, **kwargs):
     if word.accent == 'ACUTE':
         word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/')
         # unless another long vowel immediately follows
+
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of other pitch accents')
+
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
+
+    # Morphosyntactically determined vowel length (WIP)
+    word.count_syllables()
+    if word.pos == 'NOUN':
+        word.transform(CzechVowelLength, n_syl=word.n_syl, description='Czech vowel length conditioned by syllable structure and morphology')
+
 
     # /oː/ diphthongizes to /ʊ̯o/
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')

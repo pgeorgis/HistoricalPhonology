@@ -460,8 +460,8 @@ def NESlavic(word): # RU + BE
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
     word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/')
 
-    # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
-    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
+    # Velars  become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+    word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
     return word
 
@@ -493,7 +493,7 @@ def Ruthenian2Belarusian(word, **kwargs):
     # /ɣ/ -> /ʁ/
     word.sub('ɣ(?!ʲ)', 'ʁ')
     word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
-    word.set_rule(patterns=['ʁ$'], repls=['χ'], description='Final obstruent devoicing')
+    word.set_rule(patterns=['ʁ$'], repls=['χ'], description='Final obstruent devoicing') # TODO: modify original final obstruent devoicing rule
 
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')

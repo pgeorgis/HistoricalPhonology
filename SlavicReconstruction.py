@@ -381,9 +381,6 @@ def ESlavic2Russian(word, **kwargs):
     
     word.set_stage('Russian')
 
-    # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
-    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
-
     # /ɛ/ (reflex of CS <ě>) -> /e/
     word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
 
@@ -463,6 +460,9 @@ def NESlavic(word): # RU + BE
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
     word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/')
 
+    # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
+
     return word
 
 def Ruthenian2Belarusian(word, **kwargs):
@@ -500,8 +500,8 @@ def Ruthenian2Belarusian(word, **kwargs):
     # Palatalization lost on /r/
     word.sub('rʲ', 'r', description='Palatalization lost on /r/')
 
-    # Loss of /j/ word-finally (only after /ɨ/?)
-    word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
+    # Loss of /j/ word-finally (only after /i~ɨ/?)
+    word.sub(r'([ɨi])j$', r'\1', description='Loss of /j/ word-finally')
 
     # Central and low-central vowels /ə, ɐ/ vowels merged with /a/
     word.sub('(?<!ˈ)[oɔ]', 'a', description='Akanye: unstressed /o, ɔ/ merged with /a/')

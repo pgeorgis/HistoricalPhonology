@@ -1,4 +1,4 @@
-BELARUSIAN: 67.1% [49/73] (average 6.6 changes)
+BELARUSIAN: 68.5% [50/73] (average 6.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -65,7 +65,7 @@ dˈowʁɨj > dˈowʁɨ	Loss of /j/ word-finally
 dˈowʁɨ		Final form
 
 "SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
-	>BELARUSIAN: */ʁɫˈatkɨ/ - /ʁɫˈatʲkʲi/ <гладкі>
+	>BELARUSIAN: */ʁɫˈatkʲi/ - /ʁɫˈatʲkʲi/ <гладкі>
 ɡlaˀdŭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
@@ -77,10 +77,12 @@ STAGE 2: EAST SLAVIC
 ɡlˈatkɨj > ɡɫˈatkɨj	Non-palatalized /l/ -> /ɫ/
 STAGE 3: RUTHENIAN
 ɡɫˈatkɨj > ɣɫˈatkɨj	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: BELARUSIAN
-ɣɫˈatkɨj > ʁɫˈatkɨj	/ɣ/ -> /ʁ/
-ʁɫˈatkɨj > ʁɫˈatkɨ	Loss of /j/ word-finally
-ʁɫˈatkɨ		Final form
+STAGE 4: NORTHEAST SLAVIC
+ɣɫˈatkɨj > ɣɫˈatkʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+STAGE 5: BELARUSIAN
+ɣɫˈatkʲij > ʁɫˈatkʲij	/ɣ/ -> /ʁ/
+ʁɫˈatkʲij > ʁɫˈatkʲi	Loss of /j/ word-finally
+ʁɫˈatkʲi		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>BELARUSIAN: */krʲiɫˈo/ - /krɨɫˈo/ <крыло>
@@ -282,24 +284,6 @@ STAGE 5: BELARUSIAN
 tʲˈɵpwɨɫɨj > ʦʲˈɵpwɨɫɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 ʦʲˈɵpwɨɫɨj > ʦʲˈɵpwɨɫɨ	Loss of /j/ word-finally
 ʦʲˈɵpwɨɫɨ		Final form
-
-"HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>BELARUSIAN: */ʦʲˈæʂkɨ/ - /ʦʲˈæʂkʲi/ <цяжкі>
-tẽʒĭkŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-tʲẽʒkŭj > tʲẽʃkŭj	Regressive voicing assimilation
-tʲẽʃkŭj > tʲˈẽʃkŭj	Unaccented words acquire stress on penultimate syllable
-tʲˈẽʃkŭj > tʲˈẽʃkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-tʲˈẽʃkɨj > tʲˈæʃkɨj	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: NORTHEAST SLAVIC
-tʲˈæʃkɨj > tʲˈæʂkɨj	/ʃ, ʒ/ harden to /ʂ, ʐ/
-STAGE 4: BELARUSIAN
-tʲˈæʂkɨj > ʦʲˈæʂkɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-ʦʲˈæʂkɨj > ʦʲˈæʂkɨ	Loss of /j/ word-finally
-ʦʲˈæʂkɨ		Final form
 
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>BELARUSIAN: */vʲˈetˈor/ - /vʲˈeʦʲer/ <вецер>
@@ -953,6 +937,25 @@ tʲˈɛɫo > tʲˈeɫo	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ els
 tʲˈeɫo > ʦʲˈeɫo	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 ʦʲˈeɫo > ʦʲˈeɫa	Akanye: unstressed /o, ɔ/ merged with /a/
 ʦʲˈeɫa		Final form
+
+"HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
+	>BELARUSIAN: /ʦʲˈæʂkʲi/ <цяжкі> (10 changes)
+tẽʒĭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲẽʒkŭj > tʲẽʃkŭj	Regressive voicing assimilation
+tʲẽʃkŭj > tʲˈẽʃkŭj	Unaccented words acquire stress on penultimate syllable
+tʲˈẽʃkŭj > tʲˈẽʃkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+tʲˈẽʃkɨj > tʲˈæʃkɨj	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: NORTHEAST SLAVIC
+tʲˈæʃkɨj > tʲˈæʂkɨj	/ʃ, ʒ/ harden to /ʂ, ʐ/
+tʲˈæʂkɨj > tʲˈæʂkʲij	Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+STAGE 4: BELARUSIAN
+tʲˈæʂkʲij > ʦʲˈæʂkʲij	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+ʦʲˈæʂkʲij > ʦʲˈæʂkʲi	Loss of /j/ word-finally
+ʦʲˈæʂkʲi		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>BELARUSIAN: /travˈa/ <трава> (2 changes)

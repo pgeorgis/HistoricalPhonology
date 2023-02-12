@@ -536,6 +536,9 @@ def Ruthenian2Ukrainian(word, **kwargs):
     word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i|$)', 'j', description='Palatalized labials /Bʲ/ -> /Bj/')
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
 
+    # Loss of palatalization before /e/
+    word.sub(r'ʲ(ˈ)?[eɛ]', r'\1ɛ', description='Loss of palatalization before /e/')
+
     # /o/ -> /ɔ/
     word.sub('o', 'ɔ')
 

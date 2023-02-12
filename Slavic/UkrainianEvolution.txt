@@ -1,4 +1,4 @@
-UKRAINIAN: 56.9% [41/72] (average 7.4 changes)
+UKRAINIAN: 58.3% [42/72] (average 7.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -82,22 +82,6 @@ STAGE 4: UKRAINIAN
 ɦɫˈatkɪj > ɦɫˈɑtkɪj	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 ɦɫˈɑtkɪj > ɦɫˈɑtkej	Unstressed /ɪ, u/ -> /e, ʊ/
 ɦɫˈɑtkej		Final form
-
-"WING_1": /kriːdlǒ/ <krīdlò>
-	>UKRAINIAN: */kreɫˈɔ/ - /krɪɫˈɔ/ <крило>
-kriːdlǒ		Etymon
-STAGE 1: COMMON SLAVIC
-kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-krʲiːdlǒ > krʲiːdlˈo	Pitch accent becomes stress accent
-krʲiːdlˈo > krʲidlˈo	Loss of vowel length
-krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
-krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
-STAGE 3: UKRAINIAN
-krʲiɫˈo > krɪɫˈo	/i/ merged with /ɪ/
-krɪɫˈo > krɪɫˈɔ	/o/ -> /ɔ/
-krɪɫˈɔ > kreɫˈɔ	Unstressed /ɪ, u/ -> /e, ʊ/
-kreɫˈɔ		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>UKRAINIAN: */krʲˈiʋ/ - /krˈɔu̯/ <кров>
@@ -381,7 +365,7 @@ sʲˈerʦe > sʲˈirʦe	/e, o/ -> /i/ in closed syllables
 sʲˈirʦe		Final form
 
 "WARM_2": /těplŭjĭ/ <tèplъjь>
-	>UKRAINIAN: */tʲˈipʋeɫej/ - /tˈɛpɫej/ <теплий>
+	>UKRAINIAN: */tʲˈipʋɪɫej/ - /tˈɛpɫej/ <теплий>
 těplŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 těplŭjĭ > tʲěplŭjĭ	Palatalization before front vowels
@@ -396,8 +380,8 @@ STAGE 4: UKRAINIAN
 tʲˈepwɨɫɨj > tʲˈipwɨɫɨj	/e, o/ -> /i/ in closed syllables
 tʲˈipwɨɫɨj > tʲˈipwɪɫɪj	/ɨ/ -> /ɪ/
 tʲˈipwɪɫɪj > tʲˈipʋɪɫɪj	/v, w/ merged as /ʋ~w~ʍ/
-tʲˈipʋɪɫɪj > tʲˈipʋeɫej	Unstressed /ɪ, u/ -> /e, ʊ/
-tʲˈipʋeɫej		Final form
+tʲˈipʋɪɫɪj > tʲˈipʋɪɫej	Unstressed /ɪ, u/ -> /e, ʊ/
+tʲˈipʋɪɫej		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
 	>UKRAINIAN: */tʲˈɑʃkej/ - /tʲɐʒkˈej/ <тяжкий>
@@ -741,6 +725,21 @@ kˈosʲtʲ > kˈostʲ	Reversal of palatalization assimilation
 kˈostʲ > kˈistʲ	/e, o/ -> /i/ in closed syllables
 kˈistʲ > kʲˈistʲ	Palatalization before /i/
 kʲˈistʲ		Final form
+
+"WING_1": /kriːdlǒ/ <krīdlò>
+	>UKRAINIAN: /krɪɫˈɔ/ <крило> (7 changes)
+kriːdlǒ		Etymon
+STAGE 1: COMMON SLAVIC
+kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+krʲiːdlǒ > krʲiːdlˈo	Pitch accent becomes stress accent
+krʲiːdlˈo > krʲidlˈo	Loss of vowel length
+krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
+krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
+STAGE 3: UKRAINIAN
+krʲiɫˈo > krɪɫˈo	/i/ merged with /ɪ/
+krɪɫˈo > krɪɫˈɔ	/o/ -> /ɔ/
+krɪɫˈɔ		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>UKRAINIAN: /ʦʋʲˈit/ <цвіт> (8 changes)

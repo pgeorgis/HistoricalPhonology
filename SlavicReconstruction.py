@@ -557,9 +557,10 @@ def Ruthenian2Ukrainian(word, **kwargs):
     )
 
     # Unstressed /ɪ, u/ -> /e, ʊ/
+    # /ɪ/ -> /e/ only in post-tonic position
     word.multisub(
-        patterns=['(?<!ˈ)ɪ', '(?<!ˈ)u'],
-        repls=['e', 'ʊ'],
+        patterns=['(ˈ.+)ɪ', '(?<!ˈ)u'],
+        repls=[r'\1e', 'ʊ'],
         description='Unstressed /ɪ, u/ -> /e, ʊ/'
     )
 

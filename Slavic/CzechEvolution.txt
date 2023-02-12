@@ -1,4 +1,4 @@
-CZECH: 56.4% [44/78] (average 6.7 changes)
+CZECH: 57.7% [45/78] (average 6.8 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -351,18 +351,20 @@ pjˈes > pjˈɛs	/e, æ/ -> /ɛ/
 pjˈɛs		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>
-	>CZECH: */rˈuːk/ - /rˈox/ <roh>
+	>CZECH: */rˈuːx/ - /rˈox/ <roh>
 rôɡŭ		Etymon
 STAGE 1: WEST SLAVIC
 rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-rôɡ > rôk	Final obstruent devoicing
-STAGE 2: CZECH
-rôk > rok	Loss of other pitch accents
-rok > rˈok	Stress fixed on first syllable
-rˈok > rˈoːk	Czech vowel length conditioned by syllable structure and morphology
-rˈoːk > rˈʊ̯ok	/oː/ diphthongizes to /ʊ̯o/
-rˈʊ̯ok > rˈuːk	Monophthongization: /ʊ̯o/ -> /uː/
-rˈuːk		Final form
+STAGE 2: CZECH-SLOVAK
+rôɡ > rôɦ	/ɡ/ -> /ɦ/
+rôɦ > rôx	Final obstruent devoicing
+STAGE 3: CZECH
+rôx > rox	Loss of other pitch accents
+rox > rˈox	Stress fixed on first syllable
+rˈox > rˈoːx	Czech vowel length conditioned by syllable structure and morphology
+rˈoːx > rˈʊ̯ox	/oː/ diphthongizes to /ʊ̯o/
+rˈʊ̯ox > rˈuːx	Monophthongization: /ʊ̯o/ -> /uː/
+rˈuːx		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>CZECH: */rˈuːka/ - /rˈuka/ <ruka>
@@ -391,24 +393,6 @@ sʲeɟemʲ > sʲˈeɟemʲ	Stress fixed on first syllable
 sʲˈeɟemʲ > sˈeɟem	Loss of palatalization elsewhere
 sˈeɟem > sˈɛɟɛm	/e, æ/ -> /ɛ/
 sˈɛɟɛm		Final form
-
-"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
-	>CZECH: */sɲˈɛk/ - /sɲˈiːx/ <sníh>
-snɛ̂ːɡŭ		Etymon
-STAGE 1: COMMON SLAVIC
-snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
-sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲnʲɛ̂ːɡ > sʲnʲɛ̂ːk	Final obstruent devoicing
-STAGE 3: CZECH-SLOVAK
-sʲnʲɛ̂ːk > sʲɲɛ̂ːk	Palatalization strengthening: /nʲ/ -> /ɲ/
-STAGE 4: CZECH
-sʲɲɛ̂ːk > sʲɲɛ̂k	Non-final vowels shortened in words with circumflex accent
-sʲɲɛ̂k > sʲɲɛk	Loss of other pitch accents
-sʲɲɛk > sʲɲˈɛk	Stress fixed on first syllable
-sʲɲˈɛk > sɲˈɛk	Loss of palatalization elsewhere
-sɲˈɛk		Final form
 
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>CZECH: */sʧˈɛscjɛ/ - /ʃcˈɛsciː/ <štěstí>
@@ -661,9 +645,9 @@ STAGE 3: CZECH
 STAGE 1: WEST SLAVIC
 ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
 ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡrâːd > ɡrâːt	Final obstruent devoicing
 STAGE 2: CZECH-SLOVAK
-ɡrâːt > ɦrâːt	/ɡ/ -> /ɦ/
+ɡrâːd > ɦrâːd	/ɡ/ -> /ɦ/
+ɦrâːd > ɦrâːt	Final obstruent devoicing
 STAGE 3: CZECH
 ɦrâːt > ɦrât	Non-final vowels shortened in words with circumflex accent
 ɦrât > ɦrat	Loss of other pitch accents
@@ -768,8 +752,8 @@ STAGE 1: COMMON SLAVIC
 krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
 STAGE 3: CZECH-SLOVAK
+krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
 krŭ̂fʲ > krêfʲ	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: CZECH
 krêfʲ > krefʲ	Loss of other pitch accents
@@ -799,8 +783,9 @@ STAGE 1: COMMON SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
 lʲêd > lʲêt	Final obstruent devoicing
-STAGE 3: CZECH
+STAGE 4: CZECH
 lʲêt > lʲet	Loss of other pitch accents
 lʲet > lʲˈet	Stress fixed on first syllable
 lʲˈet > lˈet	Loss of palatalization elsewhere
@@ -981,6 +966,26 @@ STAGE 4: CZECH
 ʃˈest > ʃˈɛst	/e, æ/ -> /ɛ/
 ʃˈɛst		Final form
 
+"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
+	>CZECH: /sɲˈiːx/ <sníh> (11 changes)
+snɛ̂ːɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
+sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+sʲnʲɛ̂ːɡ > sʲɲɛ̂ːɡ	Palatalization strengthening: /nʲ/ -> /ɲ/
+sʲɲɛ̂ːɡ > sʲɲɛ̂ːɦ	/ɡ/ -> /ɦ/
+sʲɲɛ̂ːɦ > sʲɲɛ̂ːx	Final obstruent devoicing
+STAGE 4: CZECH
+sʲɲɛ̂ːx > sʲɲɛ̂x	Non-final vowels shortened in words with circumflex accent
+sʲɲɛ̂x > sʲɲɛx	Loss of other pitch accents
+sʲɲɛx > sʲɲˈɛx	Stress fixed on first syllable
+sʲɲˈɛx > sɲˈɛx	Loss of palatalization elsewhere
+sɲˈɛx > sɲˈiːx	Reflex of yat /Jɛ/ -> /iː/ in closed syllables
+sɲˈiːx		Final form
+
 "SALT_1": /sôlĭ/ <sȍlь>
 	>CZECH: /sˈuːl/ <sůl> (8 changes)
 sôlĭ		Etymon
@@ -1144,8 +1149,8 @@ STAGE 1: CZECH
 zõ̂bŭ		Etymon
 STAGE 1: WEST SLAVIC
 zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ -> ∅
-zõ̂b > zõ̂p	Final obstruent devoicing
 STAGE 2: CZECH-SLOVAK
+zõ̂b > zõ̂p	Final obstruent devoicing
 zõ̂p > zûp	Vowel denasalization: /õ/ -> /u/
 STAGE 3: CZECH
 zûp > zup	Loss of other pitch accents

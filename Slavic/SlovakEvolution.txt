@@ -1,4 +1,4 @@
-SLOVAK: 51.3% [40/78] (average 7.4 changes)
+SLOVAK: 53.8% [42/78] (average 7.4 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːrɛ/ - /ʃtˈiri/ <štyri>
@@ -164,8 +164,8 @@ STAGE 1: COMMON SLAVIC
 krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
 STAGE 3: CZECH-SLOVAK
+krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
 krŭ̂fʲ > krêfʲ	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: SLOVAK
 krêfʲ > krefʲ	Other pitch accents are lost
@@ -181,8 +181,9 @@ STAGE 1: COMMON SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
 lʲêd > lʲêt	Final obstruent devoicing
-STAGE 3: SLOVAK
+STAGE 4: SLOVAK
 lʲêt > lʲet	Other pitch accents are lost
 lʲet > lʲˈet	Stress fixed on first syllable
 lʲˈet > lˈet	Loss of palatalization elsewhere
@@ -308,18 +309,6 @@ pʲˈerst > pˈerst	Loss of palatalization elsewhere
 pˈerst > pˈɛrst	/e/ -> /ɛ/
 pˈɛrst		Final form
 
-"HORN_1": /rôɡŭ/ <rȍgъ>
-	>SLOVAK: */rˈɔk/ - /rˈɔx/ <roh>
-rôɡŭ		Etymon
-STAGE 1: WEST SLAVIC
-rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-rôɡ > rôk	Final obstruent devoicing
-STAGE 2: SLOVAK
-rôk > rok	Other pitch accents are lost
-rok > rˈok	Stress fixed on first syllable
-rˈok > rˈɔk	/o/ -> /ɔ/
-rˈɔk		Final form
-
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>SLOVAK: */rˈuːka/ - /rˈuka/ <ruka>
 rõːkǎ		Etymon
@@ -357,23 +346,6 @@ sʲeːɟemʲ > sʲˈeːɟemʲ	Stress fixed on first syllable
 sʲˈeːɟemʲ > sˈeːɟem	Loss of palatalization elsewhere
 sˈeːɟem > sˈɛːɟɛm	/e/ -> /ɛ/
 sˈɛːɟɛm		Final form
-
-"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
-	>SLOVAK: */sɲˈɛk/ - /sɲˈɛx/ <sneh>
-snɛ̂ːɡŭ		Etymon
-STAGE 1: COMMON SLAVIC
-snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
-sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲnʲɛ̂ːɡ > sʲnʲɛ̂ːk	Final obstruent devoicing
-STAGE 3: CZECH-SLOVAK
-sʲnʲɛ̂ːk > sʲɲɛ̂ːk	Palatalization strengthening: /nʲ/ -> /ɲ/
-STAGE 4: SLOVAK
-sʲɲɛ̂ːk > sʲɲɛk	Other pitch accents are lost
-sʲɲɛk > sʲɲˈɛk	Stress fixed on first syllable
-sʲɲˈɛk > sɲˈɛk	Loss of palatalization elsewhere
-sɲˈɛk		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>SLOVAK: */sˈɔɫ/ - /sˈɔʎ/ <soľ>
@@ -701,9 +673,9 @@ STAGE 3: SLOVAK
 STAGE 1: WEST SLAVIC
 ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
 ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡrâːd > ɡrâːt	Final obstruent devoicing
 STAGE 2: CZECH-SLOVAK
-ɡrâːt > ɦrâːt	/ɡ/ -> /ɦ/
+ɡrâːd > ɦrâːd	/ɡ/ -> /ɦ/
+ɦrâːd > ɦrâːt	Final obstruent devoicing
 STAGE 3: SLOVAK
 ɦrâːt > ɦrat	Other pitch accents are lost
 ɦrat > ɦrˈat	Stress fixed on first syllable
@@ -997,6 +969,20 @@ rʲˈɛːka > rʲɪ̯ˈɛka	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syll
 rʲɪ̯ˈɛka > rɪ̯ˈɛka	Loss of palatalization elsewhere
 rɪ̯ˈɛka		Final form
 
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>SLOVAK: /rˈɔx/ <roh> (6 changes)
+rôɡŭ		Etymon
+STAGE 1: WEST SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+rôɡ > rôɦ	/ɡ/ -> /ɦ/
+rôɦ > rôx	Final obstruent devoicing
+STAGE 3: SLOVAK
+rôx > rox	Other pitch accents are lost
+rox > rˈox	Stress fixed on first syllable
+rˈox > rˈɔx	/o/ -> /ɔ/
+rˈɔx		Final form
+
 "SIX_1": /ʃêːstĭ/ <šȇstь>
 	>SLOVAK: /ʃˈɛsc/ <šesť> (8 changes)
 ʃêːstĭ		Etymon
@@ -1013,6 +999,24 @@ STAGE 4: SLOVAK
 ʃˈesʲc > ʃˈesc	Loss of palatalization elsewhere
 ʃˈesc > ʃˈɛsc	/e/ -> /ɛ/
 ʃˈɛsc		Final form
+
+"SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
+	>SLOVAK: /sɲˈɛx/ <sneh> (9 changes)
+snɛ̂ːɡŭ		Etymon
+STAGE 1: COMMON SLAVIC
+snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+snʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡŭ	Regressive palatalization assimilation
+sʲnʲɛ̂ːɡŭ > sʲnʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+sʲnʲɛ̂ːɡ > sʲɲɛ̂ːɡ	Palatalization strengthening: /nʲ/ -> /ɲ/
+sʲɲɛ̂ːɡ > sʲɲɛ̂ːɦ	/ɡ/ -> /ɦ/
+sʲɲɛ̂ːɦ > sʲɲɛ̂ːx	Final obstruent devoicing
+STAGE 4: SLOVAK
+sʲɲɛ̂ːx > sʲɲɛx	Other pitch accents are lost
+sʲɲɛx > sʲɲˈɛx	Stress fixed on first syllable
+sʲɲˈɛx > sɲˈɛx	Loss of palatalization elsewhere
+sɲˈɛx		Final form
 
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>SLOVAK: /stˈariː/ <starý> (6 changes)
@@ -1125,8 +1129,8 @@ STAGE 1: SLOVAK
 zõ̂bŭ		Etymon
 STAGE 1: WEST SLAVIC
 zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ -> ∅
-zõ̂b > zõ̂p	Final obstruent devoicing
 STAGE 2: CZECH-SLOVAK
+zõ̂b > zõ̂p	Final obstruent devoicing
 zõ̂p > zûp	Vowel denasalization: /õ/ -> /u/
 STAGE 3: SLOVAK
 zûp > zup	Other pitch accents are lost

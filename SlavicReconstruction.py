@@ -1066,9 +1066,6 @@ def toWestSlavic(word, regions=[], **kwargs):
     # Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
-    # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
-
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
 
@@ -1090,6 +1087,11 @@ def toCzechSlovak(word, **kwargs):
 
     # /ɡ/ -> /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ -> /ɦ/')
+
+    # Final obstruent devoicing
+    devoice_dict_cz_sk = devoice_dict
+    devoice_dict_cz_sk['ɦ'] = 'x'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], devoice_dict=devoice_dict_cz_sk, description='Final obstruent devoicing')
 
     # Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
@@ -1200,6 +1202,7 @@ def toCzech(word, **kwargs):
 
     # /ɛː/ -> /iː, ɛ/
     word.sub(r'jˈɛː', r'ˈiː', description='Reflex of yat /jɛː/ -> /iː/ in stressed syllables')
+    word.sub_syl(r'([ɲʎcɟ])ˈɛː?', r'\1ˈiː', syl_type='CLOSED', description='Reflex of yat /Jɛ/ -> /iː/ in closed syllables')
     word.sub(r'jɛː', r'jɛ', description='Reflex of yat /(j)ɛː/ -> /ɛ/ in unstressed syllables')
     word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ -> /ɛ/')
     # /ʊ̯o/ -> /uː/
@@ -1261,6 +1264,9 @@ def toSlovak(word, **kwargs):
 
 def toPolish(word, **kwargs):
     word.set_stage('Polish')
+
+    # Final obstruent devoicing
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], description='Final obstruent devoicing')
 
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')

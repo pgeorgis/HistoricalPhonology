@@ -434,7 +434,7 @@ def toNESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
     
     # /ʃ, ʒ/ harden to /ʂ, ʐ/
     word.multisub(
@@ -494,8 +494,8 @@ def toBelarusian(word, **kwargs):
     )
 
     # /ɣ/ -> /ʁ/
-    word.sub('ɣ(?!ʲ)', 'ʁ')
-    word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
+    #word.sub('ɣ(?!ʲ)', 'ʁ')
+    #word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
     
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
@@ -547,7 +547,6 @@ def toUkrainian(word, **kwargs):
                 repls=[f'{voiced}'],
                 description='Underlyingly voiced obstruents no longer regressively assimilate in voice'
                 )
-    # word.if_inhistory(hist_patterns=['[bdɡʣʤʥvzʒɣ]ʲ?[ptkʦʧʨfsʃɕx]'])
     
     # /i/ merged with /ɪ/, causing preceding palatalization to be lost
     word.sub(r'ʲ(ˈ)?i', r'\1ɪ', description='/i/ merged with /ɪ/')

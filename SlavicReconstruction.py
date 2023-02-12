@@ -431,7 +431,7 @@ def NESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing') # 'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
     
     # /ʃ, ʒ/ harden to /ʂ, ʐ/
     word.multisub(
@@ -493,8 +493,7 @@ def Ruthenian2Belarusian(word, **kwargs):
     # /ɣ/ -> /ʁ/
     word.sub('ɣ(?!ʲ)', 'ʁ')
     word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
-    word.set_rule(patterns=['ʁ$'], repls=['χ'], description='Final obstruent devoicing') # TODO: modify original final obstruent devoicing rule
-
+    
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
     # Palatalization lost on /r/

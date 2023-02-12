@@ -270,6 +270,7 @@ devoice_dict = {
     'z':'s', 
     'ʒ':'ʃ', 
     'ɣ':'x',
+    'ʁ':'χ',
     'ɦ':'h',
     }
 def finalDevoicing(word, phones, devoice_dict=devoice_dict):

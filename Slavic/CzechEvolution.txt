@@ -1,4 +1,4 @@
-CZECH: 48.7% [38/78] (average 6.5 changes)
+CZECH: 51.3% [40/78] (average 6.6 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -203,19 +203,6 @@ lʲɛto > lʲˈɛto	Stress fixed on first syllable
 lʲˈɛto > lˈɛto	Loss of palatalization elsewhere
 lˈɛto		Final form
 
-"LEAF_1": /lîːstŭ/ <lȋstъ>
-	>CZECH: */lˈiːst/ - /lˈɪst/ <list>
-lîːstŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lîːstŭ > lʲîːstŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH
-lʲîːst > lʲiːst	Loss of other pitch accents
-lʲiːst > lʲˈiːst	Stress fixed on first syllable
-lʲˈiːst > lˈiːst	Loss of palatalization elsewhere
-lˈiːst		Final form
-
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>CZECH: */mlˈɛko/ - /mlˈɛːko/ <mléko>
 mɛlkǒ		Etymon
@@ -368,7 +355,7 @@ pjˈæːt > pjˈɛːt	/e, æ/ -> /ɛ/
 pjˈɛːt		Final form
 
 "FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
-	>CZECH: */pjˈɛːrst/ - /pˈr̩st/ <prst>
+	>CZECH: */pjˈɛrst/ - /pˈr̩st/ <prst>
 pĭ́ːrstŭ		Etymon
 STAGE 1: COMMON SLAVIC
 pĭ́ːrstŭ > pʲĭ́ːrstŭ	Palatalization before front vowels
@@ -379,9 +366,10 @@ pʲĭ́ːrst > pʲéːrst	Strong yers /ĭ, ŭ/ -> /e/
 STAGE 4: CZECH
 pʲéːrst > pʲeːrst	Loss of other pitch accents
 pʲeːrst > pʲˈeːrst	Stress fixed on first syllable
-pʲˈeːrst > pjˈeːrst	Labial Cʲ -> Cj
-pjˈeːrst > pjˈɛːrst	/e, æ/ -> /ɛ/
-pjˈɛːrst		Final form
+pʲˈeːrst > pʲˈerst	Czech vowel length conditioned by syllable structure and morphology
+pʲˈerst > pjˈerst	Labial Cʲ -> Cj
+pjˈerst > pjˈɛrst	/e, æ/ -> /ɛ/
+pjˈɛrst		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>CZECH: */pjˈɛs/ - /pˈɛs/ <pes>
@@ -440,24 +428,6 @@ sʲeɟemʲ > sʲˈeɟemʲ	Stress fixed on first syllable
 sʲˈeɟemʲ > sˈeɟem	Loss of palatalization elsewhere
 sˈeɟem > sˈɛɟɛm	/e, æ/ -> /ɛ/
 sˈɛɟɛm		Final form
-
-"SIX_1": /ʃêːstĭ/ <šȇstь>
-	>CZECH: */ʃˈɛːst/ - /ʃˈɛst/ <šest>
-ʃêːstĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʃêːstʲĭ > ʃêːsʲtʲĭ	Regressive palatalization assimilation
-ʃêːsʲtʲĭ > ʃêːsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-ʃêːsʲtʲ > ʃêːsʲc	Palatalization strengthening: /tʲ/ -> /c/
-STAGE 4: CZECH
-ʃêːsʲc > ʃeːsʲc	Loss of other pitch accents
-ʃeːsʲc > ʃˈeːsʲc	Stress fixed on first syllable
-ʃˈeːsʲc > ʃˈeːsc	Loss of palatalization elsewhere
-ʃˈeːsc > ʃˈeːst	Depalatalization of word-final obstruents: /c/ -> /t/
-ʃˈeːst > ʃˈɛːst	/e, æ/ -> /ɛ/
-ʃˈɛːst		Final form
 
 "SNOW_1": /snɛ̂ːɡŭ/ <sně̑gъ>
 	>CZECH: */sɲˈɛk/ - /sɲˈiːx/ <sníh>
@@ -854,6 +824,21 @@ lʲˈet > lˈet	Loss of palatalization elsewhere
 lˈet > lˈɛt	/e, æ/ -> /ɛ/
 lˈɛt		Final form
 
+"LEAF_1": /lîːstŭ/ <lȋstъ>
+	>CZECH: /lˈɪst/ <list> (7 changes)
+lîːstŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lîːstŭ > lʲîːstŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+lʲîːstŭ > lʲîːst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+lʲîːst > lʲiːst	Loss of other pitch accents
+lʲiːst > lʲˈiːst	Stress fixed on first syllable
+lʲˈiːst > lʲˈist	Czech vowel length conditioned by syllable structure and morphology
+lʲˈist > lˈist	Loss of palatalization elsewhere
+lˈist > lˈɪst	Short /i/ -> /ɪ/
+lˈɪst		Final form
+
 "SEA_1": /môrʲe/ <mȍře>
 	>CZECH: /mˈor̝ɛ/ <moře> (4 changes)
 môrʲe		Etymon
@@ -974,6 +959,25 @@ rǐba > riba	Loss of other pitch accents
 riba > rˈiba	Stress fixed on first syllable
 rˈiba > rˈɪba	Short /i/ -> /ɪ/
 rˈɪba		Final form
+
+"SIX_1": /ʃêːstĭ/ <šȇstь>
+	>CZECH: /ʃˈɛst/ <šest> (10 changes)
+ʃêːstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʃêːstĭ > ʃêːstʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʃêːstʲĭ > ʃêːsʲtʲĭ	Regressive palatalization assimilation
+ʃêːsʲtʲĭ > ʃêːsʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+ʃêːsʲtʲ > ʃêːsʲc	Palatalization strengthening: /tʲ/ -> /c/
+STAGE 4: CZECH
+ʃêːsʲc > ʃeːsʲc	Loss of other pitch accents
+ʃeːsʲc > ʃˈeːsʲc	Stress fixed on first syllable
+ʃˈeːsʲc > ʃˈesʲc	Czech vowel length conditioned by syllable structure and morphology
+ʃˈesʲc > ʃˈesc	Loss of palatalization elsewhere
+ʃˈesc > ʃˈest	Depalatalization of word-final obstruents: /c/ -> /t/
+ʃˈest > ʃˈɛst	/e, æ/ -> /ɛ/
+ʃˈɛst		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>CZECH: /sˈuːl/ <sůl> (8 changes)

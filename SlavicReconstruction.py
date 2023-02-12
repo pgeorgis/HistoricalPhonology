@@ -1114,6 +1114,10 @@ def CzechVowelLength(form, n_syl, pos):
         nMorae = countMorae(form, codaMora=True)
         if nMorae < 3:
             new_form = re.sub(r'o(?!ː)', r'oː', new_form)
+        # If the syllable is superheavy, also shorten any long vowels except /oː/
+        elif nMorae > 3:
+            new_form = re.sub('(?<!o)ː', '', new_form)
+
 
     else:
         # Split form into root and theme
@@ -1124,14 +1128,25 @@ def CzechVowelLength(form, n_syl, pos):
             long_themes = [
                 ('ADJ', 'iː') # <-ý> : ADJ; MASC, NOM, SG 
             ]
+            long_root_short_themes = [
+                ('NOUN', 'o') # <-o> : NOUN; NEU, NOM, SG
+            ]
+            short_themes = [
+                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+            ]
 
             if n_syl == 2:
-                # Disyllabic roots should be trimoraic 
+                # Disyllabic words with monosyllabic roots should be trimoraic 
                 # If the theme is one which is allowed to be long, shorten the root
-                # Else shorten the theme
                 if (pos, theme) in long_themes:
                     root = re.sub('(?<!ɛ)ː', '', root)
+                elif (pos, theme) in long_root_short_themes:
+                    pass
+
+                # Else shorten the theme
                 else:
+                    if (pos, theme) in short_themes:
+                        pass
                     theme = re.sub('ː', '', theme)
                 new_form = root + theme
                 

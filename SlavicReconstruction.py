@@ -1019,7 +1019,7 @@ def toWestSlavic(word, **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
+        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
         description='Regressive palatalization assimilation'
     )
 

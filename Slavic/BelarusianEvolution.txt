@@ -1,4 +1,4 @@
-BELARUSIAN: 65.8% [48/73] (average 6.5 changes)
+BELARUSIAN: 67.1% [49/73] (average 6.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲeɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -22,6 +22,9 @@ STAGE 1: COMMON SLAVIC
 ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
 ʧʲetɨ̌rʲe > ʧʲetˈɨrʲe	Pitch accent becomes stress accent
+STAGE 3: BELARUSIAN
+ʧʲetˈɨrʲe > ʧʲetˈɨre	Palatalization lost on /r/
+ʧʲetˈɨre > ʧʲetˈɨrʲe	Palatalization before front vowels
 ʧʲetˈɨrʲe		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
@@ -35,6 +38,8 @@ dʲˈeːrvo > dʲˈervo	Loss of vowel length
 dʲˈervo > dʲˈerʲevo	Pleophony: CerC -> CerʲeC
 STAGE 3: BELARUSIAN
 dʲˈerʲevo > ʣʲˈerʲevo	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+ʣʲˈerʲevo > ʣʲˈerevo	Palatalization lost on /r/
+ʣʲˈerevo > ʣʲˈerʲevo	Palatalization before front vowels
 ʣʲˈerʲevo > ʣʲˈerʲeva	Akanye: unstressed /o, ɔ/ merged with /a/
 ʣʲˈerʲeva		Final form
 
@@ -77,24 +82,6 @@ STAGE 4: BELARUSIAN
 ʁɫˈatkɨj > ʁɫˈatkɨ	Loss of /j/ word-finally
 ʁɫˈatkɨ		Final form
 
-"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>BELARUSIAN: */zvazdˈa/ - /zʲvʲæzdˈa/ <звязда>
-ɡvɛːzdǎ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ɡvʲɛːzdǎ > ɡvʲɛːzdˈa	Pitch accent becomes stress accent
-ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
-ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
-ɡʲvʲɛzdˈa > ʣvʲɛzdˈa	/ɡʲ/ -> /ʣ/
-ʣvʲɛzdˈa > zvʲɛzdˈa	/ʣ/ -> /z/
-STAGE 3: RUTHENIAN
-zvʲɛzdˈa > zʲvʲɛzdˈa	Sibilants also become palatalized regressively
-STAGE 4: BELARUSIAN
-zʲvʲɛzdˈa > zʲvazdˈa	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-zʲvazdˈa > zvazdˈa	Regressive palatalization assimilation
-zvazdˈa		Final form
-
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>BELARUSIAN: */krʲiɫˈo/ - /krɨɫˈo/ <крыло>
 kriːdlǒ		Etymon
@@ -105,6 +92,9 @@ krʲiːdlǒ > krʲiːdlˈo	Pitch accent becomes stress accent
 krʲiːdlˈo > krʲidlˈo	Loss of vowel length
 krʲidlˈo > krʲidɫˈo	Non-palatalized /l/ -> /ɫ/
 krʲidɫˈo > krʲiɫˈo	/tl, dl/ -> /l/
+STAGE 3: BELARUSIAN
+krʲiɫˈo > kriɫˈo	Palatalization lost on /r/
+kriɫˈo > krʲiɫˈo	Palatalization before front vowels
 krʲiɫˈo		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
@@ -121,7 +111,7 @@ krˈovʲ > krˈofʲ	Final obstruent devoicing
 krˈofʲ		Final form
 
 "FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
-	>BELARUSIAN: */ʦvatˈok/ - /kʲvʲˈetka/ <кветка>
+	>BELARUSIAN: */ʦʲvʲætˈok/ - /kʲvʲˈetka/ <кветка>
 kvɛtŭ̂kŭ		Etymon
 STAGE 1: COMMON SLAVIC
 kvɛtŭ̂kŭ > kvʲɛtŭ̂kŭ	Palatalization before front vowels
@@ -137,15 +127,18 @@ STAGE 4: NORTHEAST SLAVIC
 ʦʲvʲɛtˈok > ʦvʲɛtˈok	/ʦʲ/ hardens to /ʦ/
 ʦvʲɛtˈok > ʦʲvʲɛtˈok	Sibilants also become palatalized regressively
 STAGE 5: BELARUSIAN
-ʦʲvʲɛtˈok > ʦʲvatˈok	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-ʦʲvatˈok > ʦvatˈok	Regressive palatalization assimilation
-ʦvatˈok		Final form
+ʦʲvʲɛtˈok > ʦʲvʲatˈok	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+ʦʲvʲatˈok > ʦʲvʲætˈok	/a/ -> /æ/ after palatal consonants
+ʦʲvʲætˈok		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
 	>BELARUSIAN: */mˈorʲe/ - /mˈora/ <мора>
 môrʲe		Etymon
 STAGE 1: EAST SLAVIC
 môrʲe > mˈorʲe	Pitch accent becomes stress accent
+STAGE 2: BELARUSIAN
+mˈorʲe > mˈore	Palatalization lost on /r/
+mˈore > mˈorʲe	Palatalization before front vowels
 mˈorʲe		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
@@ -339,13 +332,15 @@ zʲelʲˈɵnɨj > zʲelʲˈɵnɨ	Loss of /j/ word-finally
 zʲelʲˈɵnɨ		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
-	>BELARUSIAN: */zʲemlʲˈa/ - /zʲæmlʲˈæ/ <зямля>
+	>BELARUSIAN: */zʲemlʲæ/ - /zʲæmlʲˈæ/ <зямля>
 zemlʲǎ		Etymon
 STAGE 1: COMMON SLAVIC
 zemlʲǎ > zʲemlʲǎ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
 zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
-zʲemlʲˈa		Final form
+STAGE 3: BELARUSIAN
+zʲemlʲˈa > zʲemlʲæ	/a/ -> /æ/ after palatal consonants
+zʲemlʲæ		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>BELARUSIAN: */ʐenˈa/ - /ʐɨnˈa/ <жына>
@@ -505,6 +500,24 @@ STAGE 4: BELARUSIAN
 ʁaɫavˈa > ʁʌɫavˈa	/a/ raises to /ʌ/ 
 ʁʌɫavˈa		Final form
 
+"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
+	>BELARUSIAN: /zʲvʲæzdˈa/ <звязда> (9 changes)
+ɡvɛːzdǎ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡvʲɛːzdǎ > ɡvʲɛːzdˈa	Pitch accent becomes stress accent
+ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
+ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
+ɡʲvʲɛzdˈa > ʣvʲɛzdˈa	/ɡʲ/ -> /ʣ/
+ʣvʲɛzdˈa > zvʲɛzdˈa	/ʣ/ -> /z/
+STAGE 3: RUTHENIAN
+zvʲɛzdˈa > zʲvʲɛzdˈa	Sibilants also become palatalized regressively
+STAGE 4: BELARUSIAN
+zʲvʲɛzdˈa > zʲvʲazdˈa	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+zʲvʲazdˈa > zʲvʲæzdˈa	/a/ -> /æ/ after palatal consonants
+zʲvʲæzdˈa		Final form
+
 "KNEE_1": /kolɛˀno/ <kolě̋no>
 	>BELARUSIAN: /kalʲˈena/ <калена> (5 changes)
 kolɛˀno		Etymon
@@ -537,7 +550,7 @@ korˈa > karˈa	Akanye: unstressed /o, ɔ/ merged with /a/
 karˈa		Final form
 
 "ROOT_1": /kôrɛːnĭ/ <kȍrě̄nь>
-	>BELARUSIAN: /kˈoranʲ/ <корань> (5 changes)
+	>BELARUSIAN: /kˈoranʲ/ <корань> (6 changes)
 kôrɛːnĭ		Etymon
 STAGE 1: COMMON SLAVIC
 kôrɛːnĭ > kôrʲɛːnʲĭ	Palatalization before front vowels
@@ -546,7 +559,8 @@ kôrʲɛːnʲĭ > kˈorʲɛːnʲĭ	Pitch accent becomes stress accent
 kˈorʲɛːnʲĭ > kˈorʲɛnʲĭ	Loss of vowel length
 kˈorʲɛnʲĭ > kˈorʲɛnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: BELARUSIAN
-kˈorʲɛnʲ > kˈoranʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+kˈorʲɛnʲ > kˈorʲanʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+kˈorʲanʲ > kˈoranʲ	Palatalization lost on /r/
 kˈoranʲ		Final form
 
 "COW_1": /koˀrva/ <kőrva>
@@ -823,7 +837,7 @@ pʲˈos > pʲˈɵs	/o/ -> /ɵ/ after palatal consonants
 pʲˈɵs		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
-	>BELARUSIAN: /rakˈa/ <рака> (4 changes)
+	>BELARUSIAN: /rakˈa/ <рака> (5 changes)
 rɛːkǎ		Etymon
 STAGE 1: COMMON SLAVIC
 rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels
@@ -831,7 +845,8 @@ STAGE 2: EAST SLAVIC
 rʲɛːkǎ > rʲɛːkˈa	Pitch accent becomes stress accent
 rʲɛːkˈa > rʲɛkˈa	Loss of vowel length
 STAGE 3: BELARUSIAN
-rʲɛkˈa > rakˈa	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+rʲɛkˈa > rʲakˈa	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+rʲakˈa > rakˈa	Palatalization lost on /r/
 rakˈa		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>

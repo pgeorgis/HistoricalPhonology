@@ -479,7 +479,7 @@ def Ruthenian2Belarusian(word, **kwargs):
     # /ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
     word.multisub(
         patterns=['ˈɛ', '(?<!ˈ)ʲɛ'], 
-        repls=['ˈe', 'a'], 
+        repls=['ˈe', 'ʲa'], 
         description='/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere'
     )
 
@@ -497,12 +497,21 @@ def Ruthenian2Belarusian(word, **kwargs):
 
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
+    # Palatalization lost on /r/
+    word.sub('rʲ', 'r', description='Palatalization lost on /r/')
 
     # Loss of /j/ word-finally (only after /ɨ/?)
     word.sub('ɨj$', 'ɨ', description='Loss of /j/ word-finally')
 
     # Central and low-central vowels /ə, ɐ/ vowels merged with /a/
     word.sub('(?<!ˈ)[oɔ]', 'a', description='Akanye: unstressed /o, ɔ/ merged with /a/')
+
+    # Stressed /a/ -> /æ/ after palatal consonants in stressed or pretonic syllabics
+    word.multisub(
+        patterns=[r'(?<=[ɲʎʨʲɕj])ˈa', '(?<=[ɲʎʨʲɕj])a(?=.*ˈ)'], 
+        repls=['æ', 'æ'], 
+        description='/a/ -> /æ/ after palatal consonants'
+    )
 
     # /a/ raises to /ʌ/ in /aCVCˈV/ -> /ʌCVCˈV/ sequences
     word.set_rule(patterns=[r'a(?=(([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)([aæɑɐeɛəiɨɪoɔuʊʉ])([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)*)ˈ)'], repls=[r'ʌ'], description='/a/ raises to /ʌ/ ')

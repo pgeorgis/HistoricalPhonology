@@ -119,10 +119,10 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
     # /CʲC/ -> /CC/
     form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
+        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ -> /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʃʒɕʑʦʣʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʦʣʃʒɕʑʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     # form = re.sub('nʲ', 'ɲ')
@@ -258,7 +258,7 @@ def Proto2CommonSlavic(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʦʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 
@@ -318,7 +318,7 @@ def EastSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]'], 
+        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
         priority=2,
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
@@ -424,6 +424,10 @@ def ESlavic2Ruthenian(word, **kwargs):
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
 
+    # /ʦ, ʣ/ also become palatalized regressively -> /ʦʲ, ʣʲ/
+    # TODO : would be better to directly modify existing regressive palatalization assimilation rule
+    word.set_rule(patterns=[r'([ʦʣ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Regressive palatalization assimilation')
+
     return word
 
 def NESlavic(word): # RU + BE
@@ -438,6 +442,9 @@ def NESlavic(word): # RU + BE
         repls=['ʂ', 'ʐ'],
         description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
     )
+
+    # /ʦʲ/ -> /ʦ/ (unsure)
+    word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
 
     # /i, e/ -> /ɨ, ɛ/ after non-palatal consonants
     word.set_rule(
@@ -509,12 +516,16 @@ def Ruthenian2Ukrainian(word, **kwargs):
     word.end_rule('palatalization')
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
     word.end_rule('regressive palatalization assimilation')
+    word.end_rule('Ruthenian regressive palatalization assimilation')
     
     # /i/ merged with /ɪ/, causing preceding palatalization to be lost
     word.sub(r'ʲ(ˈ)?i', r'\1ɪ', description='/i/ merged with /ɪ/')
 
     # Undo some palatalization assimilation
     word.sub(r'sʲ([tn])ʲ', r's\1ʲ', description='Reversal of palatalization assimilation')
+
+    # /ʦʲ/ hardens to /ʦ/ before other consonants (unsure)
+    word.sub('ʦʲ(?=[^aeɛioɔuỹˈ])', 'ʦ', description='/ʦʲ/ hardens to /ʦ/ before other consonants')
 
     # /ɛ/ (reflex of CS <ě>) -> /i/
     # -> /ji/ word initially
@@ -978,7 +989,7 @@ def WestSlavic(word, **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ'], 
+        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋ]ʲ', 'rʲ[tdʦʣ]'], 
         description='Regressive palatalization assimilation'
     )
 

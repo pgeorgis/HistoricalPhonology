@@ -1,4 +1,4 @@
-CZECH: 62.8% [49/78] (average 6.8 changes)
+CZECH: 64.1% [50/78] (average 6.9 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -246,20 +246,6 @@ lˈʊ̯oketʲ > lˈʊ̯oket	Loss of palatalization elsewhere
 lˈʊ̯oket > lˈuːket	Monophthongization: /ʊ̯o/ -> /uː/
 lˈuːket > lˈuːkɛt	/e, æ/ -> /ɛ/
 lˈuːkɛt		Final form
-
-"EIGHT_1": /ǒsmĭ/ <òsmь>
-	>CZECH: */ˈosm/ - /ˈosm̩/ <osm>
-ǒsmĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ǒsmʲĭ > ǒsʲmʲĭ	Regressive palatalization assimilation
-ǒsʲmʲĭ > ǒsʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH
-ǒsʲmʲ > osʲmʲ	Loss of other pitch accents
-osʲmʲ > ˈosʲmʲ	Stress fixed on first syllable
-ˈosʲmʲ > ˈosm	Loss of palatalization elsewhere
-ˈosm		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
 	>CZECH: */pjˈɛpjɛl/ - /pˈopɛl/ <popel>
@@ -828,6 +814,21 @@ roːst > rˈoːst	Stress fixed on first syllable
 rˈoːst > rˈʊ̯ost	/oː/ diphthongizes to /ʊ̯o/
 rˈʊ̯ost > rˈuːst	Monophthongization: /ʊ̯o/ -> /uː/
 rˈuːst		Final form
+
+"EIGHT_1": /ǒsmĭ/ <òsmь>
+	>CZECH: /ˈosm̩/ <osm> (7 changes)
+ǒsmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ǒsmʲĭ > ǒsʲmʲĭ	Regressive palatalization assimilation
+ǒsʲmʲĭ > ǒsʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+ǒsʲmʲ > osʲmʲ	Loss of other pitch accents
+osʲmʲ > ˈosʲmʲ	Stress fixed on first syllable
+ˈosʲmʲ > ˈosm	Loss of palatalization elsewhere
+ˈosm > ˈosm̩	Syllabification of /m/
+ˈosm̩		Final form
 
 "FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
 	>CZECH: /pjˈɛt/ <pět> (9 changes)

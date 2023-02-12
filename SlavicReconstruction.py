@@ -1143,7 +1143,7 @@ def CzechVowelLength(form, n_syl, pos):
                     root = re.sub('(?<!ɛ)ː', '', root)
                 # If the theme is one which allows long root, lengthen (non-initial) /o/ in root
                 elif (pos, theme) in long_root_short_themes:
-                    root = re.sub(r'(^[^ˈ]+.*)o', r'\1oː', root)
+                    root = re.sub(r'(^[^ˈ]+.*)([o])', r'\1\2ː', root)
 
                 # Else shorten the theme
                 else:
@@ -1188,6 +1188,9 @@ def toCzech(word, **kwargs):
 
     # Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
+
+    # Syllabification of /m/
+    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([m])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /m/')
 
     # /rʲ/ -> /r̝/
     word.sub('rʲ', 'r̝', description='/rʲ/ -> /r̝/')

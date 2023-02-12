@@ -1130,7 +1130,7 @@ def CzechVowelLength(form, n_syl, pos):
                 # If the theme is one which is allowed to be long, shorten the root
                 # Else shorten the theme
                 if (pos, theme) in long_themes:
-                    root = re.sub('ː', '', root)
+                    root = re.sub('(?<!ɛ)ː', '', root)
                 else:
                     theme = re.sub('ː', '', theme)
                 new_form = root + theme

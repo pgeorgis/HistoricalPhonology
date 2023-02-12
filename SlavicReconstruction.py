@@ -497,6 +497,7 @@ def Ruthenian2Belarusian(word, **kwargs):
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
     # Palatalization lost on /r/
+    word.modify_rule(id='palatalization', add_exceptions=['rʲ'])
     word.sub('rʲ', 'r', description='Palatalization lost on /r/')
 
     # Loss of /j/ word-finally (only after /i~ɨ/?)

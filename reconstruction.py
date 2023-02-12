@@ -306,7 +306,10 @@ class Word:
             if priority:
                 self.rules[id][1] = priority
             if add_exceptions:
-                self.rules[id][-1]['exception'].extend(add_exceptions)
+                if 'exception' in self.rules[id][-1]:
+                    self.rules[id][-1]['exception'].extend(add_exceptions)
+                else:
+                    self.rules[id][-1]['exception'] = add_exceptions
             if rm_exceptions:
                 for exc in rm_exceptions:
                     try:
@@ -332,13 +335,13 @@ class Word:
                             pass
                 for arg, val in kwargs.items():
                     self.rules[id][-1][arg] = val
+        else:
+            raise KeyError(f'Error: no rule with ID "{id}" found!')
         
         if new_id:
             self.rules[new_id] = self.rules[id]
             del self.rules[id]
 
-        else:
-            raise KeyError(f'Error: no rule with ID "{id}" found!')
 
     def end_rule(self, id):
         try:

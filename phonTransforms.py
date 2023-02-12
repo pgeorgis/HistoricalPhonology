@@ -4,7 +4,7 @@ from more_itertools import consecutive_groups
 import random
 
 sys.path.insert(0, '../PhonSim/')
-from phonSim import phone_id, is_vowel, is_glide, segment_ipa, get_sonority
+from phonSim import phone_id, is_vowel, is_glide, segment_ipa, get_sonority, vowels
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):
@@ -16,6 +16,20 @@ def isSyllabic(segment):
 def findSyllabic(segments):
     """Returns indices of syllabic segments"""
     return [i for i in range(len(segments)) if isSyllabic(segments[i])]
+
+def countMorae(form, codaMora=False, **kwargs):
+    """Returns the number of morae in an IPA string
+    codaMora: if True, the length of the syllable coda is counted toward the number of morae"""
+    syls = syllabify(form, **kwargs)
+    morae = 0
+    vowel_str = ''.join(vowels)
+    for syl in syls:
+        nucleus = syls[syl].nucleus[0]
+        morae += len(re.findall(fr'[{vowel_str}ˑː̩]', nucleus))
+        if codaMora:
+            coda = syls[syl].coda
+            morae += len(coda)
+    return morae
 
 def splitSyl(syl):
     """Splits a syllable into onset, nucleus, coda"""

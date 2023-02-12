@@ -264,7 +264,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
 
     # Set regressive voicing assimilation constraint
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
-    word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], description='Regressive voicing assimilation')
+    word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
     if 'North Slavic' in regions:
         # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
@@ -534,6 +534,20 @@ def toUkrainian(word, **kwargs):
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
     word.end_rule('regressive palatalization assimilation')
     word.end_rule('Ruthenian regressive palatalization assimilation')
+
+    # Voiced sounds no longer assimilate to voiceless sounds, i.e. C[+voice]C[-voice] -> C[+voice]C[-voice] (stays unchanged)
+    # whereas earlier it would have been C[-voice]C[-voice], as in the rest of Slavic
+    # the opposite still occurs, i.e. C[-voice][+voice] -> C[+voice]C[+voice]
+    word.modify_rule(id='regressive voicing assimilation', add_exceptions=['[ptkʦʧʨfsʃɕx]ʲ?[ptkʦʧʨfsʃɕx]'])
+    for voiced, voiceless in devoice_dict.items():
+        if re.search(fr'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])', word.form):
+            word.if_inhistory(
+                hist_patterns=[rf'{voiced}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
+                patterns=[rf'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
+                repls=[f'{voiced}'],
+                description='Underlyingly voiced obstruents no longer regressively assimilate in voice'
+                )
+    # word.if_inhistory(hist_patterns=['[bdɡʣʤʥvzʒɣ]ʲ?[ptkʦʧʨfsʃɕx]'])
     
     # /i/ merged with /ɪ/, causing preceding palatalization to be lost
     word.sub(r'ʲ(ˈ)?i', r'\1ɪ', description='/i/ merged with /ɪ/')

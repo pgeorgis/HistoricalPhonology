@@ -295,6 +295,31 @@ class Word:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
+    def if_inhistory(self, hist_patterns, stage=None, func=None, patterns=None, repls=None, description=None, **kwargs):
+        # specify a change that should only apply if some condition is met by an earlier form of the word
+        if stage:
+            try:
+                earlier_forms = set(self.stages[stage])
+            except KeyError:
+                raise KeyError(f'Error: word has no stage "{stage}"')
+        else:
+            earlier_forms = set(self.forms[:-1])
+        
+        inhistory = False
+        for pattern in hist_patterns:
+            for form in earlier_forms:
+                if re.search(pattern, form):
+                    inhistory = True
+                    break
+        
+        if inhistory:
+            if func:
+                self.transform(func, description=description, **kwargs)
+            elif patterns:
+                assert repls
+                self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
+        
+    
     def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, priority=None, **kwargs):
         self.rule_counter += 1
         if id is None:

@@ -418,6 +418,9 @@ def ESlavic2Ruthenian(word, **kwargs):
     # /v/ epenthesis word initially before stressed /o, u/
     word.sub('^(?=ˈ[ou])', 'v', description='/v/ epenthesis word initially before stressed /o, u/')
 
+    # /ɫ/ -> /w/ in syllable coda
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ -> /w/ in syllable coda')
+
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
 

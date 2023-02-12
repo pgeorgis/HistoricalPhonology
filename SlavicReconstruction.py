@@ -1078,7 +1078,7 @@ def toCzechSlovak(word, **kwargs):
     word.set_stage('Czech-Slovak')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')

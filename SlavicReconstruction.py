@@ -1012,7 +1012,7 @@ def toSerbian(word, yat_reflex='E', **kwargs):
 
     return word
 
-def toWestSlavic(word, **kwargs):
+def toWestSlavic(word, regions=[], **kwargs):
     word.set_stage('West Slavic')
 
     # Set regressive palatalization assimilation rule
@@ -1034,23 +1034,22 @@ def toWestSlavic(word, **kwargs):
     # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
         word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
-    
+
     # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-    word.multisub(
-        patterns=[
-            r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
-            r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])', 
-            r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
-            r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'
-            ], 
-        repls=[
-            r'\1\4\2\3ː\5', 
-            r'\1\4\2\3ː\5', 
-            r'\1\4a\3ː\5',
-            r'\1\4a\3ː\5'
-            ], 
+    # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /aː/ (lengthened and change in quality)
+    patterns=[
+        r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
+        r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
+    repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
+    if 'Lechitic' in regions:
+        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
+        repls.extend([r'\1\4\2\3\5', r'\1\4\2\3\5'])
+        description='Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/'
+    else:
+        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
+        repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
-    )
+    word.multisub(patterns=patterns, repls=repls, description=description)
 
     # Pretonic short /e/ is deleted after palatals
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', description='Pretonic /e/ is deleted after palatal consonants')

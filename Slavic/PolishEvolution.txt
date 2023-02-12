@@ -1,4 +1,4 @@
-POLISH: 65.8% [48/73] (average 7.9 changes)
+POLISH: 69.9% [51/73] (average 7.8 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -64,58 +64,30 @@ jˈedʲin > jˈeʥin	Palatalization strengthening: /dʲ/ -> /ʥ/
 jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
 jˈɛʥin		Final form
 
-"HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>POLISH: */ɡwˈava/ - /ɡwˈɔva/ <głowa>
-ɡolvaˀ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: POLISH
-ɡlaːvǎ > ɡlaːva	Loss of pitch accent
-ɡlaːva > ɡlˈaːva	Stress fixed on penultimate syllable
-ɡlˈaːva > ɡlˈava	Loss of vowel length
-ɡlˈava > ɡɫˈava	/l/ -> /ɫ/
-ɡɫˈava > ɡwˈava	/ɫ/ -> /w/
-ɡwˈava		Final form
-
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
-	>POLISH: */ɡrˈat/ - /ɡrˈut/ <gród>
+	>POLISH: */ɡrˈɔt/ - /ɡrˈut/ <gród>
 ɡôːrdŭ		Etymon
 STAGE 1: WEST SLAVIC
-ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡrâːd > ɡrâːt	Final obstruent devoicing
+ɡôːrdŭ > ɡrôdŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+ɡrôdŭ > ɡrôd	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡrôd > ɡrôt	Final obstruent devoicing
 STAGE 2: POLISH
-ɡrâːt > ɡraːt	Loss of pitch accent
-ɡraːt > ɡrˈaːt	Stress fixed on penultimate syllable
-ɡrˈaːt > ɡrˈat	Loss of vowel length
-ɡrˈat		Final form
+ɡrôt > ɡrot	Loss of pitch accent
+ɡrot > ɡrˈot	Stress fixed on penultimate syllable
+ɡrˈot > ɡrˈɔt	/o/ -> /ɔ/
+ɡrˈɔt		Final form
 
 "KING_1": /kǒːrʎŭ/ <kõrľь>
-	>POLISH: */krˈaʎ/ - /krˈul/ <król>
+	>POLISH: */krˈɔʎ/ - /krˈul/ <król>
 kǒːrʎŭ		Etymon
 STAGE 1: WEST SLAVIC
-kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+kǒːrʎŭ > krǒʎŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+krǒʎŭ > krǒʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
-krǎːʎ > kraːʎ	Loss of pitch accent
-kraːʎ > krˈaːʎ	Stress fixed on penultimate syllable
-krˈaːʎ > krˈaʎ	Loss of vowel length
-krˈaʎ		Final form
-
-"COW_1": /koˀrva/ <kőrva>
-	>POLISH: */krˈava/ - /krˈɔva/ <krowa>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: POLISH
-krǎːva > kraːva	Loss of pitch accent
-kraːva > krˈaːva	Stress fixed on penultimate syllable
-krˈaːva > krˈava	Loss of vowel length
-krˈava		Final form
+krǒʎ > kroʎ	Loss of pitch accent
+kroʎ > krˈoʎ	Stress fixed on penultimate syllable
+krˈoʎ > krˈɔʎ	/o/ -> /ɔ/
+krˈɔʎ		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>POLISH: */lˈɔt/ - /lˈut/ <lód>
@@ -166,21 +138,6 @@ nôːʦ > noːʦ	Loss of pitch accent
 noːʦ > nˈoːʦ	Stress fixed on penultimate syllable
 nˈoːʦ > nˈuʦ	Certain long vowels raise: /oː/ -> /u/
 nˈuʦ		Final form
-
-"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>POLISH: */ˈɔbwak/ - /ˈɔbwɔk/ <obłok>
-ôbolkŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: POLISH
-ôblaːk > oblaːk	Loss of pitch accent
-oblaːk > ˈoblaːk	Stress fixed on penultimate syllable
-ˈoblaːk > ˈoblak	Loss of vowel length
-ˈoblak > ˈobɫak	/l/ -> /ɫ/
-ˈobɫak > ˈobwak	/ɫ/ -> /w/
-ˈobwak > ˈɔbwak	/o/ -> /ɔ/
-ˈɔbwak		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>POLISH: */wˈɔkɛʨ/ - /wˈɔkjɛʨ/ <łokieć>
@@ -362,22 +319,23 @@ vʲˈawk > vjˈawk	Labial Cʲ -> Cj
 vjˈawk		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>POLISH: */xlˈadnɨ/ - /xwˈɔdnɨ/ <chłodny>
+	>POLISH: */xlˈɔdnɨ/ - /xwˈɔdnɨ/ <chłodny>
 xôːldĭnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 xôːldʲĭnŭjĭ > xôːlʲdʲĭnŭjĭ	Regressive palatalization assimilation
-xôːlʲdʲĭnŭjĭ > xlʲâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-xlʲâːdʲĭnŭjĭ > xlʲâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlʲâːdʲnŭj > xlʲâːdʲnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+xôːlʲdʲĭnŭjĭ > xlʲôdʲĭnŭjĭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+xlʲôdʲĭnŭjĭ > xlʲôdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlʲôdʲnŭj > xlʲôdʲnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 3: POLISH
-xlʲâːdʲnɨː > xlʲaːdʲnɨː	Loss of pitch accent
-xlʲaːdʲnɨː > xlʲˈaːdʲnɨː	Stress fixed on penultimate syllable
-xlʲˈaːdʲnɨː > xlʲˈadʲnɨ	Loss of vowel length
-xlʲˈadʲnɨ > xlˈadʲnɨ	/lʲ/ -> /l/
-xlˈadʲnɨ > xlˈadnɨ	Regressive palatalization assimilation
-xlˈadnɨ		Final form
+xlʲôdʲnɨː > xlʲodʲnɨː	Loss of pitch accent
+xlʲodʲnɨː > xlʲˈodʲnɨː	Stress fixed on penultimate syllable
+xlʲˈodʲnɨː > xlʲˈodʲnɨ	Loss of vowel length
+xlʲˈodʲnɨ > xlˈodʲnɨ	/lʲ/ -> /l/
+xlˈodʲnɨ > xlˈodnɨ	Regressive palatalization assimilation
+xlˈodnɨ > xlˈɔdnɨ	/o/ -> /ɔ/
+xlˈɔdnɨ		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>POLISH: */ʐwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
@@ -436,7 +394,7 @@ dêːrvo		Etymon
 STAGE 1: COMMON SLAVIC
 dêːrvo > dʲêːrvo	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-dʲêːrvo > drêːvo	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+dʲêːrvo > drêːvo	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
 drêːvo > drʲêːvo	Palatalization before front vowels
 STAGE 3: POLISH
 drʲêːvo > drʲeːvo	Loss of pitch accent
@@ -562,6 +520,21 @@ STAGE 2: POLISH
 ɡoʥˈina > ɡɔʥˈina	/o/ -> /ɔ/
 ɡɔʥˈina		Final form
 
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
+	>POLISH: /ɡwˈɔva/ <głowa> (7 changes)
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡolvǎ > ɡlovǎ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: POLISH
+ɡlovǎ > ɡlova	Loss of pitch accent
+ɡlova > ɡlˈova	Stress fixed on penultimate syllable
+ɡlˈova > ɡɫˈova	/l/ -> /ɫ/
+ɡɫˈova > ɡwˈova	/ɫ/ -> /w/
+ɡwˈova > ɡwˈɔva	/o/ -> /ɔ/
+ɡwˈɔva		Final form
+
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>POLISH: /ɡvjˈazda/ <gwiazda> (5 changes)
 ɡvɛːzdǎ		Etymon
@@ -623,6 +596,19 @@ kˈorʲɛnʲ > kˈoʐɛnʲ	Palatalization strengthening: /rʲ/ -> /ʐ/
 kˈoʐɛnʲ > kˈoʐɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
 kˈoʐɛɲ > kˈɔʐɛɲ	/o/ -> /ɔ/
 kˈɔʐɛɲ		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>POLISH: /krˈɔva/ <krowa> (5 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kǒrva > krǒva	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: POLISH
+krǒva > krova	Loss of pitch accent
+krova > krˈova	Stress fixed on penultimate syllable
+krˈova > krˈɔva	/o/ -> /ɔ/
+krˈɔva		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>POLISH: /kˈɔɕʨ/ <kość> (8 changes)
@@ -691,7 +677,7 @@ mɛlkǒ		Etymon
 STAGE 1: COMMON SLAVIC
 mɛlkǒ > mʲɛlkǒ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-mʲɛlkǒ > mlɛːkǒ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+mʲɛlkǒ > mlɛːkǒ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
 mlɛːkǒ > mlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: POLISH
 mlʲɛːkǒ > mlʲɛːko	Loss of pitch accent
@@ -726,6 +712,20 @@ mˈorʲe > mˈoʐe	Palatalization strengthening: /rʲ/ -> /ʐ/
 mˈoʐe > mˈoʐɛ	/e/ -> /ɛ/
 mˈoʐɛ > mˈɔʐɛ	/o/ -> /ɔ/
 mˈɔʐɛ		Final form
+
+"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
+	>POLISH: /ˈɔbwɔk/ <obłok> (7 changes)
+ôbolkŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôbolkŭ > ôblokŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+ôblokŭ > ôblok	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+ôblok > oblok	Loss of pitch accent
+oblok > ˈoblok	Stress fixed on penultimate syllable
+ˈoblok > ˈobɫok	/l/ -> /ɫ/
+ˈobɫok > ˈobwok	/ɫ/ -> /w/
+ˈobwok > ˈɔbwɔk	/o/ -> /ɔ/
+ˈɔbwɔk		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>POLISH: /ˈɔɡʲɛɲ/ <ogień> (8 changes)

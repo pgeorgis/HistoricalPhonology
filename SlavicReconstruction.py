@@ -418,8 +418,8 @@ def ESlavic2Ruthenian(word, **kwargs):
     # /v/ epenthesis word initially before stressed /o, u/
     word.sub('^(?=ˈ[ou])', 'v', description='/v/ epenthesis word initially before stressed /o, u/')
 
-    # /ɫ/ -> /w/ in syllable coda
-    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ -> /w/ in syllable coda')
+    # /ɫ/ -> /w/ in syllable coda, but not word finally
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/ɫ/ -> /w/ in syllable coda')
 
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
@@ -527,11 +527,11 @@ def Ruthenian2Ukrainian(word, **kwargs):
     # /ɣ/ -> /ɦ/
     word.sub('ɣ', 'ɦ')
 
-    # /v/ -> /ʋ, w/
+    # /v, w/ merged as /ʋ~w~ʍ/
     word.multisub(
-        patterns=['v(?=ˈ?[ɔou])', 'v'],
-        repls=['w', 'ʋ'],
-        description='/v/ -> /ʋ~w/'
+        patterns=['v(?=ˈ?[ɔou])', 'v', 'w(?!ˈ?[ɔou])', 'ʋ(?=[ptksʃx])'],
+        repls=['w', 'ʋ', 'ʋ', 'ʍ'],
+        description='/v, w/ merged as /ʋ~w~ʍ/'
     )
 
     # Palatalized labials /Bʲ/ -> /Bj/

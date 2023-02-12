@@ -1,4 +1,4 @@
-POLISH: 63.0% [46/73] (average 7.7 changes)
+POLISH: 64.4% [47/73] (average 7.8 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -32,7 +32,7 @@ STAGE 3: POLISH
 ʈ͡ʂrnˈɨ		Final form
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
-	>POLISH: */dwɡˈɨ/ - /dwˈuɡʲi/ <długi>
+	>POLISH: */dwɡʲˈi/ - /dwˈuɡʲi/ <długi>
 dĭˀlɡŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 dĭˀlɡŭjĭ > dĭ̌lɡŭjĭ	Glottalization in old acute syllables becomes rising pitch
@@ -46,7 +46,8 @@ dlɡɨː > dlɡˈɨː	Stress fixed on penultimate syllable
 dlɡˈɨː > dlɡˈɨ	Loss of vowel length
 dlɡˈɨ > dɫɡˈɨ	/l/ -> /ɫ/
 dɫɡˈɨ > dwɡˈɨ	/ɫ/ -> /w/
-dwɡˈɨ		Final form
+dwɡˈɨ > dwɡʲˈi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+dwɡʲˈi		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>POLISH: */jˈɛʥin/ - /jˈɛdɛn/ <jeden>
@@ -62,23 +63,6 @@ jedʲin > jˈedʲin	Stress fixed on penultimate syllable
 jˈedʲin > jˈeʥin	Palatalization strengthening: /dʲ/ -> /ʥ/
 jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
 jˈɛʥin		Final form
-
-"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
-	>POLISH: */ɡwˈatkɨ/ - /ɡwˈatkʲi/ <gładki>
-ɡlaˀdŭkŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-ɡlǎdŭkŭjĭ > ɡlǎdkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡlǎdkŭj > ɡlǎtkŭj	Regressive voicing assimilation
-ɡlǎtkŭj > ɡlǎtkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: POLISH
-ɡlǎtkɨː > ɡlatkɨː	Loss of pitch accent
-ɡlatkɨː > ɡlˈatkɨː	Stress fixed on penultimate syllable
-ɡlˈatkɨː > ɡlˈatkɨ	Loss of vowel length
-ɡlˈatkɨ > ɡɫˈatkɨ	/l/ -> /ɫ/
-ɡɫˈatkɨ > ɡwˈatkɨ	/ɫ/ -> /w/
-ɡwˈatkɨ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>POLISH: */ɡwˈava/ - /ɡwˈɔva/ <głowa>
@@ -361,7 +345,7 @@ sʲˈarʦʲe > ɕˈarʦʲe	Palatalization strengthening: /sʲ/ -> /ɕ/
 ɕˈarʦɛ		Final form
 
 "HEAVY_1": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>POLISH: */ʨˈɛw̃ʂkɨ/ - /ʨˈɛw̃ʂkʲi/ <ciężki>
+	>POLISH: */ʨˈɛw̃ʂʲkʲi/ - /ʨˈɛw̃ʂkʲi/ <ciężki>
 tẽʒĭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
@@ -372,11 +356,15 @@ tʲẽʃkŭj > tʲẽʃkɨː	Contraction of diphthongs with strong yers /ĭj, 
 STAGE 3: POLISH
 tʲẽʃkɨː > tʲˈẽʃkɨː	Stress fixed on penultimate syllable
 tʲˈẽʃkɨː > tʲˈẽʃkɨ	Loss of vowel length
-tʲˈẽʃkɨ > ʨˈẽʃkɨ	Palatalization strengthening: /tʲ/ -> /ʨ/
-ʨˈẽʃkɨ > ʨˈẽʂkɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
-ʨˈẽʂkɨ > ʨˈɛ̃ʂkɨ	/e/ -> /ɛ/
-ʨˈɛ̃ʂkɨ > ʨˈɛw̃ʂkɨ	Nasal diphthongization: Ṽ -> Vw̃
-ʨˈɛw̃ʂkɨ		Final form
+tʲˈẽʃkɨ > tʲˈẽʃkʲi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+tʲˈẽʃkʲi > ʨˈẽʃkʲi	Palatalization strengthening: /tʲ/ -> /ʨ/
+ʨˈẽʃkʲi > ʨˈẽʂkʲi	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʨˈẽʂkʲi > ʨˈẽʂʲkʲi	Regressive palatalization assimilation
+ʨˈẽʂʲkʲi > ʨˈẽʂkʲi	Loss of palatalization elsewhere
+ʨˈẽʂkʲi > ʨˈẽʂʲkʲi	Regressive palatalization assimilation
+ʨˈẽʂʲkʲi > ʨˈɛ̃ʂʲkʲi	/e/ -> /ɛ/
+ʨˈɛ̃ʂʲkʲi > ʨˈɛw̃ʂʲkʲi	Nasal diphthongization: Ṽ -> Vw̃
+ʨˈɛw̃ʂʲkʲi		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
@@ -566,6 +554,24 @@ jẽzɨk > jˈẽzɨk	Stress fixed on penultimate syllable
 jˈẽzɨk > jˈɛ̃zɨk	/e/ -> /ɛ/
 jˈɛ̃zɨk > jˈɛw̃zɨk	Nasal diphthongization: Ṽ -> Vw̃
 jˈɛw̃zɨk		Final form
+
+"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
+	>POLISH: /ɡwˈatkʲi/ <gładki> (10 changes)
+ɡlaˀdŭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡlǎdŭkŭjĭ > ɡlǎdkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǎdkŭj > ɡlǎtkŭj	Regressive voicing assimilation
+ɡlǎtkŭj > ɡlǎtkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+ɡlǎtkɨː > ɡlatkɨː	Loss of pitch accent
+ɡlatkɨː > ɡlˈatkɨː	Stress fixed on penultimate syllable
+ɡlˈatkɨː > ɡlˈatkɨ	Loss of vowel length
+ɡlˈatkɨ > ɡɫˈatkɨ	/l/ -> /ɫ/
+ɡɫˈatkɨ > ɡwˈatkɨ	/ɫ/ -> /w/
+ɡwˈatkɨ > ɡwˈatkʲi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+ɡwˈatkʲi		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>POLISH: /ɡɔʥˈina/ <godzina> (4 changes)

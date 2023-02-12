@@ -1,4 +1,4 @@
-UKRAINIAN: 61.6% [45/73] (average 7.6 changes)
+UKRAINIAN: 63.0% [46/73] (average 7.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -62,27 +62,6 @@ vˈozʲero > wˈozʲero	/v, w/ merged as /ʋ~w~ʍ/
 wˈozʲero > wˈozɛro	Loss of palatalization before /e/
 wˈozɛro > wˈɔzɛrɔ	/o/ -> /ɔ/
 wˈɔzɛrɔ		Final form
-
-"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
-	>UKRAINIAN: */ɦɫˈɑdkej/ - /ɦɫɐdkˈɪj/ <гладкий>
-ɡlaˀdŭkŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-ɡlǎdŭkŭjĭ > ɡlˈadŭkŭjĭ	Pitch accent becomes stress accent
-ɡlˈadŭkŭjĭ > ɡlˈadkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡlˈadkŭj > ɡlˈatkŭj	Regressive voicing assimilation
-ɡlˈatkŭj > ɡlˈatkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-ɡlˈatkɨj > ɡɫˈatkɨj	Non-palatalized /l/ -> /ɫ/
-STAGE 3: RUTHENIAN
-ɡɫˈatkɨj > ɣɫˈatkɨj	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: UKRAINIAN
-ɣɫˈatkɨj > ɣɫˈadkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
-ɣɫˈadkɨj > ɣɫˈadkɪj	/ɨ/ -> /ɪ/
-ɣɫˈadkɪj > ɦɫˈadkɪj	/ɣ/ -> /ɦ/
-ɦɫˈadkɪj > ɦɫˈɑdkɪj	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
-ɦɫˈɑdkɪj > ɦɫˈɑdkej	Unstressed /ɪ, u/ -> /e, ʊ/
-ɦɫˈɑdkej		Final form
 
 "FLOWER_1": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
 	>UKRAINIAN: */ʦʋʲitʲˈik/ - /kʋʲˈitkɐ/ <квітка>
@@ -577,6 +556,27 @@ STAGE 3: UKRAINIAN
 jæzˈɨk > jæzˈɪk	/ɨ/ -> /ɪ/
 jæzˈɪk > jɐzˈɪk	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 jɐzˈɪk		Final form
+
+"SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
+	>UKRAINIAN: /ɦɫˈɑdkej/ <гладкий> (12 changes)
+ɡlaˀdŭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ɡlǎdŭkŭjĭ > ɡlˈadŭkŭjĭ	Pitch accent becomes stress accent
+ɡlˈadŭkŭjĭ > ɡlˈadkŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlˈadkŭj > ɡlˈatkŭj	Regressive voicing assimilation
+ɡlˈatkŭj > ɡlˈatkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+ɡlˈatkɨj > ɡɫˈatkɨj	Non-palatalized /l/ -> /ɫ/
+STAGE 3: RUTHENIAN
+ɡɫˈatkɨj > ɣɫˈatkɨj	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: UKRAINIAN
+ɣɫˈatkɨj > ɣɫˈadkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
+ɣɫˈadkɨj > ɣɫˈadkɪj	/ɨ/ -> /ɪ/
+ɣɫˈadkɪj > ɦɫˈadkɪj	/ɣ/ -> /ɦ/
+ɦɫˈadkɪj > ɦɫˈɑdkɪj	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+ɦɫˈɑdkɪj > ɦɫˈɑdkej	Unstressed /ɪ, u/ -> /e, ʊ/
+ɦɫˈɑdkej		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>UKRAINIAN: /ɦɔdˈɪnɐ/ <година> (7 changes)

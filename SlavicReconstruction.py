@@ -1077,11 +1077,6 @@ def toCzechSlovak(word, **kwargs):
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
-    # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-    word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')
-    word.sub('dʲ', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/')
-    word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
-
     # /ɨ/ -> /i/
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
 
@@ -1186,6 +1181,11 @@ def toCzech(word, **kwargs):
     # /oː/ diphthongizes to /ʊ̯o/
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
+    # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+    word.sub('tʲ(?=ˈ?[æɛi]|$)', 'c', description='Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>')
+    word.sub('dʲ(?=ˈ?[æɛi]|$)', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/ before reflexes of <ě>, <ę>, <i>')
+    word.sub('nʲ(?=ˈ?[æɛi]|$)', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/ before reflexes of <ě>, <ę>, <i>')
+
     # Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
 
@@ -1225,6 +1225,11 @@ def toCzech(word, **kwargs):
 
 def toSlovak(word, **kwargs):
     word.set_stage('Slovak')
+
+    # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+    word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')
+    word.sub('dʲ', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/')
+    word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
 
     # Pitch accent turns into vowel length contrast
     if word.accent == 'NEOACUTE':

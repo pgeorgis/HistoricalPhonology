@@ -1,4 +1,4 @@
-UKRAINIAN: 58.9% [43/73] (average 7.4 changes)
+UKRAINIAN: 60.3% [44/73] (average 7.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -83,23 +83,6 @@ STAGE 4: UKRAINIAN
 ɦɫˈɑtkɪj > ɦɫˈɑtkej	Unstressed /ɪ, u/ -> /e, ʊ/
 ɦɫˈɑtkej		Final form
 
-"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
-	>UKRAINIAN: */zʋʲizdˈɑ/ - /zʲʋʲizdˈɑ/ <звізда>
-ɡvɛːzdǎ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ɡvʲɛːzdǎ > ɡvʲɛːzdˈa	Pitch accent becomes stress accent
-ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
-ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
-ɡʲvʲɛzdˈa > ʣvʲɛzdˈa	/ɡʲ/ -> /ʣ/
-ʣvʲɛzdˈa > zvʲɛzdˈa	/ʣ/ -> /z/
-STAGE 3: UKRAINIAN
-zvʲɛzdˈa > zvʲizdˈa	/ɛ/ (reflex of CS <ě>) -> /i/
-zvʲizdˈa > zʋʲizdˈa	/v, w/ merged as /ʋ~w~ʍ/
-zʋʲizdˈa > zʋʲizdˈɑ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
-zʋʲizdˈɑ		Final form
-
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>UKRAINIAN: */krʲˈiʋ/ - /krˈɔu̯/ <кров>
 krŭ̂vĭ		Etymon
@@ -128,7 +111,7 @@ kʲvʲɛtˈŭkŭ > kʲvʲɛtˈŭk	Loss of weak yers /ĭ, ŭ/ -> ∅
 kʲvʲɛtˈŭk > kʲvʲɛtˈok	Strong yers /ĭ, ŭ/ -> /e, o/
 kʲvʲɛtˈok > ʦvʲɛtˈok	/kʲ/ -> /ʦ/
 STAGE 3: RUTHENIAN
-ʦvʲɛtˈok > ʦʲvʲɛtˈok	Regressive palatalization assimilation
+ʦvʲɛtˈok > ʦʲvʲɛtˈok	Sibilants also become palatalized regressively
 STAGE 4: UKRAINIAN
 ʦʲvʲɛtˈok > ʦvʲɛtˈok	/ʦʲ/ hardens to /ʦ/ before other consonants
 ʦvʲɛtˈok > ʦvʲitˈok	/ɛ/ (reflex of CS <ě>) -> /i/
@@ -645,6 +628,25 @@ STAGE 4: UKRAINIAN
 ɦɔɫɔʋˈa > ɦɔɫɔʋˈɑ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 ɦɔɫɔʋˈɑ		Final form
 
+"STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
+	>UKRAINIAN: /zʲʋʲizdˈɑ/ <звізда> (10 changes)
+ɡvɛːzdǎ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡvɛːzdǎ > ɡvʲɛːzdǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡvʲɛːzdǎ > ɡvʲɛːzdˈa	Pitch accent becomes stress accent
+ɡvʲɛːzdˈa > ɡvʲɛzdˈa	Loss of vowel length
+ɡvʲɛzdˈa > ɡʲvʲɛzdˈa	Regressive palatalization assimilation
+ɡʲvʲɛzdˈa > ʣvʲɛzdˈa	/ɡʲ/ -> /ʣ/
+ʣvʲɛzdˈa > zvʲɛzdˈa	/ʣ/ -> /z/
+STAGE 3: RUTHENIAN
+zvʲɛzdˈa > zʲvʲɛzdˈa	Sibilants also become palatalized regressively
+STAGE 4: UKRAINIAN
+zʲvʲɛzdˈa > zʲvʲizdˈa	/ɛ/ (reflex of CS <ě>) -> /i/
+zʲvʲizdˈa > zʲʋʲizdˈa	/v, w/ merged as /ʋ~w~ʍ/
+zʲʋʲizdˈa > zʲʋʲizdˈɑ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+zʲʋʲizdˈɑ		Final form
+
 "KNEE_1": /kolɛˀno/ <kolě̋no>
 	>UKRAINIAN: /kɔlʲˈinɔ/ <коліно> (5 changes)
 kolɛˀno		Etymon
@@ -750,7 +752,7 @@ kvʲˈɛtŭ > kʲvʲˈɛtŭ	Regressive palatalization assimilation
 kʲvʲˈɛtŭ > kʲvʲˈɛt	Loss of weak yers /ĭ, ŭ/ -> ∅
 kʲvʲˈɛt > ʦvʲˈɛt	/kʲ/ -> /ʦ/
 STAGE 3: RUTHENIAN
-ʦvʲˈɛt > ʦʲvʲˈɛt	Regressive palatalization assimilation
+ʦvʲˈɛt > ʦʲvʲˈɛt	Sibilants also become palatalized regressively
 STAGE 4: UKRAINIAN
 ʦʲvʲˈɛt > ʦvʲˈɛt	/ʦʲ/ hardens to /ʦ/ before other consonants
 ʦvʲˈɛt > ʦvʲˈit	/ɛ/ (reflex of CS <ě>) -> /i/

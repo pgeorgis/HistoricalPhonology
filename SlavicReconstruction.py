@@ -424,9 +424,9 @@ def ESlavic2Ruthenian(word, **kwargs):
     # /ʨ/ -> /ʧ/
     word.sub('ʨ', 'ʧ')
 
-    # /ʦ, ʣ/ also become palatalized regressively -> /ʦʲ, ʣʲ/
+    # Ruthenian: sibilants also become palatalized regressively
     # TODO : would be better to directly modify existing regressive palatalization assimilation rule
-    word.set_rule(patterns=[r'([ʦʣ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Regressive palatalization assimilation')
+    word.set_rule(patterns=[r'([ʦʣszʃʒ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Sibilants also become palatalized regressively')
 
     return word
 

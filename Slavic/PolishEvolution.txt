@@ -1,4 +1,4 @@
-POLISH: 65.2% [45/69] (average 7.7 changes)
+POLISH: 63.0% [46/73] (average 7.7 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɛ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -94,6 +94,31 @@ STAGE 3: POLISH
 ɡlˈava > ɡɫˈava	/l/ -> /ɫ/
 ɡɫˈava > ɡwˈava	/ɫ/ -> /w/
 ɡwˈava		Final form
+
+"CITY_1": /ɡôːrdŭ/ <gôrdъ>
+	>POLISH: */ɡrˈat/ - /ɡrˈut/ <gród>
+ɡôːrdŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡrâːd > ɡrâːt	Final obstruent devoicing
+STAGE 2: POLISH
+ɡrâːt > ɡraːt	Loss of pitch accent
+ɡraːt > ɡrˈaːt	Stress fixed on penultimate syllable
+ɡrˈaːt > ɡrˈat	Loss of vowel length
+ɡrˈat		Final form
+
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>POLISH: */krˈaʎ/ - /krˈul/ <król>
+kǒːrʎŭ		Etymon
+STAGE 1: WEST SLAVIC
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+krǎːʎ > kraːʎ	Loss of pitch accent
+kraːʎ > krˈaːʎ	Stress fixed on penultimate syllable
+krˈaːʎ > krˈaʎ	Loss of vowel length
+krˈaʎ		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>POLISH: */krˈava/ - /krˈɔva/ <krowa>
@@ -353,6 +378,23 @@ tʲˈẽʃkɨ > ʨˈẽʃkɨ	Palatalization strengthening: /tʲ/ -> /ʨ/
 ʨˈɛ̃ʂkɨ > ʨˈɛw̃ʂkɨ	Nasal diphthongization: Ṽ -> Vw̃
 ʨˈɛw̃ʂkɨ		Final form
 
+"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
+	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
+vĭ̂lkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+vʲĭ̂lk > vʲĭlk	Loss of pitch accent
+vʲĭlk > vʲˈĭlk	Stress fixed on penultimate syllable
+vʲˈĭlk > vʲˈɛlk	Strong yers /ĭ, ŭ/ -> /ɛ/
+vʲˈɛlk > vʲˈalk	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+vʲˈalk > vʲˈaɫk	/l/ -> /ɫ/
+vʲˈaɫk > vʲˈawk	/ɫ/ -> /w/
+vʲˈawk > vjˈawk	Labial Cʲ -> Cj
+vjˈawk		Final form
+
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>POLISH: */xlˈadnɨ/ - /xwˈɔdnɨ/ <chłodny>
 xôːldĭnŭjĭ		Etymon
@@ -562,7 +604,7 @@ kolʲˈano > kolˈano	/lʲ/ -> /l/
 kolˈano > kɔlˈanɔ	/o/ -> /ɔ/
 kɔlˈanɔ		Final form
 
-"HORSE": /kǒɲĭ/ <kòňь>
+"HORSE_1": /kǒɲĭ/ <kòňь>
 	>POLISH: /kˈɔɲ/ <koń> (4 changes)
 kǒɲĭ		Etymon
 STAGE 1: WEST SLAVIC
@@ -900,6 +942,20 @@ sʲʧʲˈẽsʲʨe > ɕʧʲˈẽɕʨe	Palatalization strengthening: /sʲ/ -> /ɕ
 ʂʈ͡ʂˈẽɕʨe > ʂʈ͡ʂˈɛ̃ɕʨɛ	/e/ -> /ɛ/
 ʂʈ͡ʂˈɛ̃ɕʨɛ > ʂʈ͡ʂˈɛɲɕʨɛ	ṼC -> VNC
 ʂʈ͡ʂˈɛɲɕʨɛ		Final form
+
+"CALF_1": /telẽ̌/ <telę̀>
+	>POLISH: /ʨˈɛlɛw̃/ <cielę> (7 changes)
+telẽ̌		Etymon
+STAGE 1: COMMON SLAVIC
+telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
+STAGE 2: POLISH
+tʲelʲẽ̌ > tʲelʲẽ	Loss of pitch accent
+tʲelʲẽ > tʲˈelʲẽ	Stress fixed on penultimate syllable
+tʲˈelʲẽ > tʲˈelẽ	/lʲ/ -> /l/
+tʲˈelẽ > ʨˈelẽ	Palatalization strengthening: /tʲ/ -> /ʨ/
+ʨˈelẽ > ʨˈɛlɛ̃	/e/ -> /ɛ/
+ʨˈɛlɛ̃ > ʨˈɛlɛw̃	Nasal diphthongization: Ṽ -> Vw̃
+ʨˈɛlɛw̃		Final form
 
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>POLISH: /ʨˈawɔ/ <ciało> (8 changes)

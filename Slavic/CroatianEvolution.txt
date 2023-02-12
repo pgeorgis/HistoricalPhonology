@@ -1,4 +1,4 @@
-CROATIAN: 58.1% [43/74] (average 5.1 changes)
+CROATIAN: 58.2% [46/79] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -358,6 +358,20 @@ sâlɲʦe > sâwɲʦe	/l/ -> /w/ in syllable coda
 sâwɲʦe > sûːɲʦe	/Vw/ -> /uː/
 sûːɲʦe		Final form
 
+"CALF_1": /telẽ̌/ <telę̀>
+	>CROATIAN: */těʎeː/ - /těle/ <tèle>
+telẽ̌		Etymon
+STAGE 1: COMMON SLAVIC
+telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
+STAGE 2: SOUTHWEST SLAVIC
+tʲelʲẽ̌ > telʲẽ̌	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 3: ŠTOKAVIAN
+telʲẽ̌ > telʲěː	Denasalization: /ẽ/ -> /eː/
+telʲěː > telʲêː	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+telʲêː > tělʲeː	Neo-Štokavian shift: non-initial accents are retracted and become rising
+tělʲeː > těʎeː	Palatal fortition: /lʲ/ -> /ʎ/
+těʎeː		Final form
+
 "HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
 	>CROATIAN: */teːʒak/ - /těːʒak/ <téžak>
 tẽʒĭkŭ		Etymon
@@ -377,6 +391,20 @@ teːʒak		Final form
 	>CROATIAN: */ûːxo/ - /ûxo/ <ȕho>
 ûːxo		Etymon
 ûːxo		Final form
+
+"OX_1": /vǒlŭ/ <vòlъ>
+	>CROATIAN: */ʋûː/ - /ʋôːl/ <vȏl>
+vǒlŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+vǒlŭ > vǒl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+vǒl > ʋǒl	/v/ -> /ʋ/
+STAGE 3: ŠTOKAVIAN
+ʋǒl > ʋôl	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+STAGE 4: STANDARD CROATIAN
+ʋôl > ʋôw	/l/ -> /w/ in syllable coda
+ʋôw > ʋûː	/Vw/ -> /uː/
+ʋûː		Final form
 
 "COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
 	>CROATIAN: */xlâːdan/ - /xlǎːdan/ <hládan>
@@ -509,6 +537,14 @@ STAGE 4: ŠTOKAVIAN
 ɡlaːʋâ > ɡlǎːʋa	Neo-Štokavian shift: non-initial accents are retracted and become rising
 ɡlǎːʋa		Final form
 
+"CITY_1": /ɡôːrdŭ/ <gôrdъ>
+	>CROATIAN: /ɡrâːd/ <grȃd> (2 changes)
+ɡôːrdŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡrâːd		Final form
+
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>CROATIAN: /zʋjěːzda/ <zvijézda> (9 changes)
 ɡvɛːzdǎ		Etymon
@@ -542,7 +578,7 @@ STAGE 3: STANDARD CROATIAN
 kǒʎɛno > kǒʎeno	Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/
 kǒʎeno		Final form
 
-"HORSE": /kǒɲĭ/ <kòňь>
+"HORSE_1": /kǒɲĭ/ <kòňь>
 	>CROATIAN: /kôɲ/ <kȍnj> (2 changes)
 kǒɲĭ		Etymon
 STAGE 1: SOUTH SLAVIC
@@ -563,6 +599,16 @@ kôrʲɛːnʲ > kôrɛːn	Loss of palatalization except medial /lʲ, nʲ/
 STAGE 4: STANDARD CROATIAN
 kôrɛːn > kôrjeːn	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 kôrjeːn		Final form
+
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>CROATIAN: /krâːʎ/ <krȃlj> (3 changes)
+kǒːrʎŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+krǎːʎ > krâːʎ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+krâːʎ		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>CROATIAN: /krǐːlo/ <krílo> (5 changes)
@@ -897,6 +943,24 @@ STAGE 4: ŠTOKAVIAN
 STAGE 5: STANDARD CROATIAN
 ʋɛ̂tar > ʋjêtar	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 ʋjêtar		Final form
+
+"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
+	>CROATIAN: /ʋûːk/ <vȗk> (8 changes)
+vĭ̂lkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+vʲĭ̂lk > vʲə̂lk	Strong yers /ĭ, ŭ/ -> /ə/
+vʲə̂lk > və̂lk	Loss of palatalization except medial /lʲ, nʲ/
+və̂lk > ʋə̂lk	/v/ -> /ʋ/
+STAGE 4: ŠTOKAVIAN
+ʋə̂lk > ʋâlk	Strong yer reflex /ə/ -> /a/
+STAGE 5: STANDARD CROATIAN
+ʋâlk > ʋâwk	/l/ -> /w/ in syllable coda
+ʋâwk > ʋûːk	/Vw/ -> /uː/
+ʋûːk		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>CROATIAN: /zěmʎa/ <zèmlja> (5 changes)

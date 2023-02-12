@@ -1,4 +1,4 @@
-MACEDONIAN: 68.7% [46/67] (average 5.6 changes)
+MACEDONIAN: 68.1% [49/72] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -91,6 +91,17 @@ ezʲˈik > ezˈik	Loss of palatalization
 ezˈik > ˈezik	Stress fixed on penultimate syllable in bisyllabic words
 ˈezik		Final form
 
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>MACEDONIAN: */krˈaʎ/ - /krˈal/ <крал>
+kǒːrʎŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+krǎːʎ > krˈaːʎ	Pitch accent becomes stress accent
+krˈaːʎ > krˈaʎ	Loss of vowel length
+krˈaʎ		Final form
+
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>MACEDONIAN: */krˈof/ - /kˈr̩f/ <крв>
 krŭ̂vĭ		Etymon
@@ -121,7 +132,7 @@ nˈoɡotʲ > nˈoɡot	Loss of palatalization
 nˈoɡot		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>MACEDONIAN: */lˈakot/ - /ɫˈakt/ <лакт>
+	>MACEDONIAN: */lˈakot/ - /lˈakt/ <лакт>
 ôlkŭtĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels
@@ -222,6 +233,19 @@ sʲĭrʦʲˈe > sʲorʦʲˈe	Strong yers /ĭ, ŭ/ -> /o/
 sʲorʦʲˈe > sorʦˈe	Loss of palatalization
 sorʦˈe > sˈorʦe	Stress fixed on penultimate syllable in bisyllabic words
 sˈorʦe		Final form
+
+"CALF_1": /telẽ̌/ <telę̀>
+	>MACEDONIAN: */tˈele/ - /tˈɛlɛ/ <теле>
+telẽ̌		Etymon
+STAGE 1: COMMON SLAVIC
+telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+tʲelʲẽ̌ > tʲelʲˈẽ	Pitch accent becomes stress accent
+tʲelʲˈẽ > tʲelʲˈe	Vowel denasalization: /ẽ/ -> /e/
+STAGE 3: MACEDONIAN
+tʲelʲˈe > telˈe	Loss of palatalization
+telˈe > tˈele	Stress fixed on penultimate syllable in bisyllabic words
+tˈele		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>MACEDONIAN: */tˈopal/ - /tˈopol/ <топол>
@@ -431,6 +455,18 @@ STAGE 4: MACEDONIAN
 ɡlavˈa > ɡlˈava	Stress fixed on penultimate syllable in bisyllabic words
 ɡlˈava		Final form
 
+"CITY_1": /ɡôːrdŭ/ <gôrdъ>
+	>MACEDONIAN: /ɡrˈat/ <град> (5 changes)
+ɡôːrdŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ɡrâːd > ɡrˈaːd	Pitch accent becomes stress accent
+ɡrˈaːd > ɡrˈad	Loss of vowel length
+ɡrˈad > ɡrˈat	Final obstruent devoicing
+ɡrˈat		Final form
+
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>MACEDONIAN: /ʣvˈezda/ <ѕвезда> (8 changes)
 ɡvɛːzdǎ		Etymon
@@ -462,7 +498,7 @@ kolˈɛno > kˈolɛno	Stress fixed on antepenultimate syllable in trisyllabic wo
 kˈolɛno > kˈoleno	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 kˈoleno		Final form
 
-"HORSE": /kǒɲĭ/ <kòňь>
+"HORSE_1": /kǒɲĭ/ <kòňь>
 	>MACEDONIAN: /kˈoɲ/ <коњ> (2 changes)
 kǒɲĭ		Etymon
 STAGE 1: SOUTH SLAVIC
@@ -863,6 +899,29 @@ uːstˈa > ustˈa	Loss of vowel length
 STAGE 2: MACEDONIAN
 ustˈa > ˈusta	Stress fixed on penultimate syllable in bisyllabic words
 ˈusta		Final form
+
+"OX_1": /vǒlŭ/ <vòlъ>
+	>MACEDONIAN: /vˈol/ <вол> (2 changes)
+vǒlŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+vǒlŭ > vǒl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+vǒl > vˈol	Pitch accent becomes stress accent
+vˈol		Final form
+
+"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
+	>MACEDONIAN: /vˈolk/ <волк> (5 changes)
+vĭ̂lkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+vʲĭ̂lk > vʲˈĭlk	Pitch accent becomes stress accent
+STAGE 4: MACEDONIAN
+vʲˈĭlk > vʲˈolk	Strong yers /ĭ, ŭ/ -> /o/
+vʲˈolk > vˈolk	Loss of palatalization
+vˈolk		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>MACEDONIAN: /ʒˈena/ <жена> (2 changes)

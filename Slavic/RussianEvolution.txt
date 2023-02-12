@@ -1,4 +1,18 @@
-RUSSIAN: 88.9% [64/72] (average 6.5 changes)
+RUSSIAN: 87.0% [67/77] (average 6.5 changes)
+
+"CITY_1": /ɡôːrdŭ/ <gôrdъ>
+	>RUSSIAN: */ɡɐrˈot/ - /ɡˈorət/ <город>
+ɡôːrdŭ		Etymon
+STAGE 1: EAST SLAVIC
+ɡôːrdŭ > ɡˈoːrdŭ	Pitch accent becomes stress accent
+ɡˈoːrdŭ > ɡˈordŭ	Loss of vowel length
+ɡˈordŭ > ɡorˈodŭ	Pleophony: CorC -> CoroC
+ɡorˈodŭ > ɡorˈod	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: NORTHEAST SLAVIC
+ɡorˈod > ɡorˈot	Final obstruent devoicing
+STAGE 3: RUSSIAN
+ɡorˈot > ɡɐrˈot	Unstressed vowel reduction
+ɡɐrˈot		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>RUSSIAN: */krʲɪɫˈo/ - /krɨɫˈo/ <крыло>
@@ -106,6 +120,18 @@ vʲˈɛtr > vʲˈɛtˈor	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoC
 STAGE 3: RUSSIAN
 vʲˈɛtˈor > vʲˈetˈor	/ɛ/ (reflex of CS <ě>) -> /e/
 vʲˈetˈor		Final form
+
+"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
+	>RUSSIAN: */vʲˈeɫk/ - /vˈoɫk/ <волк>
+vĭ̂lkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+vʲĭ̂lkŭ > vʲˈĭlkŭ	Pitch accent becomes stress accent
+vʲˈĭlkŭ > vʲˈĭlk	Loss of weak yers /ĭ, ŭ/ -> ∅
+vʲˈĭlk > vʲˈelk	Strong yers /ĭ, ŭ/ -> /e, o/
+vʲˈelk > vʲˈeɫk	Non-palatalized /l/ -> /ɫ/
+vʲˈeɫk		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>RUSSIAN: /bʲˈeɫɨj/ <белый> (7 changes)
@@ -342,7 +368,7 @@ kolʲˈɛno > kolʲˈeno	/ɛ/ (reflex of CS <ě>) -> /e/
 kolʲˈeno > kɐlʲˈenə	Unstressed vowel reduction
 kɐlʲˈenə		Final form
 
-"HORSE": /kǒɲĭ/ <kòňь>
+"HORSE_1": /kǒɲĭ/ <kòňь>
 	>RUSSIAN: /kˈonʲ/ <конь> (3 changes)
 kǒɲĭ		Etymon
 STAGE 1: EAST SLAVIC
@@ -373,6 +399,19 @@ STAGE 3: RUSSIAN
 kˈorʲɛnʲ > kˈorʲenʲ	/ɛ/ (reflex of CS <ě>) -> /e/
 kˈorʲenʲ > kˈorʲɪnʲ	Unstressed vowel reduction
 kˈorʲɪnʲ		Final form
+
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>RUSSIAN: /kɐrˈolʲ/ <кароль> (7 changes)
+kǒːrʎŭ		Etymon
+STAGE 1: EAST SLAVIC
+kǒːrʎŭ > kǒːrlʲŭ	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
+kǒːrlʲŭ > kˈoːrlʲŭ	Pitch accent becomes stress accent
+kˈoːrlʲŭ > kˈorlʲŭ	Loss of vowel length
+kˈorlʲŭ > korˈolʲŭ	Pleophony: CorC -> CoroC
+korˈolʲŭ > korˈolʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUSSIAN
+korˈolʲ > kɐrˈolʲ	Unstressed vowel reduction
+kɐrˈolʲ		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>RUSSIAN: /kɐrˈovə/ <корова> (5 changes)
@@ -803,6 +842,19 @@ sʲʧʲˈæsʲtʲje > sʲʨˈæsʲtʲje	/ʧ/ becomes soft /ʨ/
 sʲʨˈæsʲtʲje > ɕːˈæsʲtʲje	/s(ʲ)ʨ/ -> /ɕː/
 ɕːˈæsʲtʲje		Final form
 
+"CALF_1": /telẽ̌/ <telę̀>
+	>RUSSIAN: /tʲɪlʲˈa/ <теля> (5 changes)
+telẽ̌		Etymon
+STAGE 1: COMMON SLAVIC
+telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲelʲẽ̌ > tʲelʲˈẽ	Pitch accent becomes stress accent
+tʲelʲˈẽ > tʲelʲˈæ	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: RUSSIAN
+tʲelʲˈæ > tʲelʲˈa	/æ/ backed to /a/ if not surrounded by palatals on both sides
+tʲelʲˈa > tʲɪlʲˈa	Unstressed vowel reduction
+tʲɪlʲˈa		Final form
+
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>RUSSIAN: /tʲˈeɫə/ <тело> (6 changes)
 tɛ̂ːlo		Etymon
@@ -870,6 +922,15 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 ˈuxo > ˈuxə	Unstressed vowel reduction
 ˈuxə		Final form
+
+"OX_1": /vǒlŭ/ <vòlъ>
+	>RUSSIAN: /vˈoɫ/ <вол> (3 changes)
+vǒlŭ		Etymon
+STAGE 1: EAST SLAVIC
+vǒlŭ > vˈolŭ	Pitch accent becomes stress accent
+vˈolŭ > vˈol	Loss of weak yers /ĭ, ŭ/ -> ∅
+vˈol > vˈoɫ	Non-palatalized /l/ -> /ɫ/
+vˈoɫ		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>RUSSIAN: /xɐɫˈodnɨj/ <холодный> (10 changes)

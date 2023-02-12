@@ -1101,21 +1101,11 @@ def toCzechSlovak(word, **kwargs):
 
     return word
 
-def CzechVowelLength(form, n_syl, pos=None):
+def CzechVowelLength(form, n_syl, pos):
     # oversimplification because it seems to be morphosyntactically conditioned, but may work
     # at least nouns appear to require nominative singular with 1-2 syllables to be 2 morae
     # if one syllable: vowel must be long
     # if 2 syllables, both vowels must be short
-
-    # Split form into root and theme
-    # match = re.search('(.*)([aeɛiɪoɔu]ː?[^aeɛiɪoɔuː]*)', form)
-    # if match:
-    #     root, theme = match.groups()
-
-    #     # Themes which are allowed to be long
-    #     # /iː/ <-ý>
-
-    #     # Themes which should be short
     
     new_form = form[:]
     if n_syl == 1:
@@ -1125,13 +1115,30 @@ def CzechVowelLength(form, n_syl, pos=None):
         if nMorae < 3:
             new_form = re.sub(r'o(?!ː)', r'oː', new_form)
 
-    elif n_syl == 2:
-        # Disyllabic words should be bimoraic so both vowels must be short
-        #new_form = re.sub(r'ː', r'', new_form)
-        pass
-        
     else:
-        print('Warning: not yet implemented Czech vowel length rules for words with >2 syllables')
+        # Split form into root and theme
+        match = re.search('(.*)([aeɛiɪoɔu]ː?[^aeɛiɪoɔuː]*)', form)
+        if match:
+            root, theme = match.groups()
+
+            long_themes = [
+                ('ADJ', 'iː') # <-ý> : ADJ; MASC, NOM, SG 
+            ]
+
+            if n_syl == 2:
+                # Disyllabic words should be trimoraic 
+                # If the theme is one which is allowed to be long, shorten the root
+                # Else shorten the theme
+                if (pos, theme) in long_themes:
+                    root = re.sub('ː', '', root)
+                else:
+                    theme = re.sub('ː', '', theme)
+                new_form = root + theme
+                
+            else:
+                #print(f'Warning: not yet implemented Czech vowel length rules for words with >2 syllables: {form}')
+                # no relevant words found yet
+                pass
     
     return new_form
 
@@ -1150,8 +1157,7 @@ def toCzech(word, **kwargs):
 
     # Morphosyntactically determined vowel length (WIP)
     word.count_syllables()
-    if word.pos == 'NOUN':
-        word.transform(CzechVowelLength, n_syl=word.n_syl, description='Czech vowel length conditioned by syllable structure and morphology')
+    word.transform(CzechVowelLength, n_syl=word.n_syl, pos=word.pos, description='Czech vowel length conditioned by syllable structure and morphology')
 
 
     # /oː/ diphthongizes to /ʊ̯o/

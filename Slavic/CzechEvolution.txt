@@ -1,4 +1,21 @@
-CZECH: 43.6% [34/78] (average 6.4 changes)
+CZECH: 46.2% [36/78] (average 6.4 changes)
+
+"WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
+	>CZECH: */bjˈɛliː/ - /bˈiːliː/ <bílý>
+bɛ̌ːlŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+bʲɛ̌ːlŭjĭ > bʲɛ̌ːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+bʲɛ̌ːlŭj > bʲɛ̌ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
+STAGE 4: CZECH
+bʲɛ̌ːliː > bʲɛːliː	Loss of other pitch accents
+bʲɛːliː > bʲˈɛːliː	Stress fixed on first syllable
+bʲˈɛːliː > bʲˈɛliː	Czech vowel length conditioned by syllable structure and morphology
+bʲˈɛliː > bjˈɛliː	Labial Cʲ -> Cj
+bjˈɛliː		Final form
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -174,8 +191,8 @@ kôrʲɛːnʲ > kôrʲɛːɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
 STAGE 4: CZECH
 kôrʲɛːɲ > korʲɛːɲ	Loss of other pitch accents
 korʲɛːɲ > kˈorʲɛːɲ	Stress fixed on first syllable
-kˈorʲɛːɲ > kˈor̝ɛːɲ	/rʲ/ -> /r̝/
-kˈor̝ɛːɲ > kˈor̝ɛɲ	Reflex of yat /ɛː/ -> /ɛ/
+kˈorʲɛːɲ > kˈorʲɛɲ	Czech vowel length conditioned by syllable structure and morphology
+kˈorʲɛɲ > kˈor̝ɛɲ	/rʲ/ -> /r̝/
 kˈor̝ɛɲ		Final form
 
 "KING_1": /kǒːrʎŭ/ <kõrľь>
@@ -243,7 +260,7 @@ mlˈɛːko > mlˈɛko	Reflex of yat /ɛː/ -> /ɛ/
 mlˈɛko		Final form
 
 "MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
-	>CZECH: */mɲˈɛsɛːʦ/ - /mɲˈɛsiːʦ/ <měsíc>
+	>CZECH: */mɲˈɛsɛ/ - /mɲˈɛsiːʦ/ <měsíc>
 mɛˀsẽːʦĭ		Etymon
 STAGE 1: COMMON SLAVIC
 mɛˀsẽːʦĭ > mɛ̌sẽːʦĭ	Glottalization in old acute syllables becomes rising pitch
@@ -255,11 +272,12 @@ mʲɛ̌sʲẽːʦʲ > mʲɛ̌sʲæːʦʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 4: CZECH
 mʲɛ̌sʲæːʦʲ > mʲɛsʲæːʦʲ	Loss of other pitch accents
 mʲɛsʲæːʦʲ > mʲˈɛsʲæːʦʲ	Stress fixed on first syllable
-mʲˈɛsʲæːʦʲ > mjˈɛsʲæːʦʲ	Labial Cʲ -> Cj
-mjˈɛsʲæːʦʲ > mjˈɛsæːʦ	Loss of palatalization elsewhere
-mjˈɛsæːʦ > mɲˈɛsæːʦ	Nasal assimilation: /mj/ -> /mɲ/
-mɲˈɛsæːʦ > mɲˈɛsɛːʦ	/e, æ/ -> /ɛ/
-mɲˈɛsɛːʦ		Final form
+mʲˈɛsʲæːʦʲ > mʲˈɛsʲæ	Czech vowel length conditioned by syllable structure and morphology
+mʲˈɛsʲæ > mjˈɛsʲæ	Labial Cʲ -> Cj
+mjˈɛsʲæ > mjˈɛsæ	Loss of palatalization elsewhere
+mjˈɛsæ > mɲˈɛsæ	Nasal assimilation: /mj/ -> /mɲ/
+mɲˈɛsæ > mɲˈɛsɛ	/e, æ/ -> /ɛ/
+mɲˈɛsɛ		Final form
 
 "MEAT_1": /mẽ̂ːso/ <mę̑so>
 	>CZECH: */mɲˈɛːso/ - /mˈaso/ <maso>
@@ -309,17 +327,6 @@ noːʦ > nˈoːʦ	Stress fixed on first syllable
 nˈoːʦ > nˈʊ̯oʦ	/oː/ diphthongizes to /ʊ̯o/
 nˈʊ̯oʦ > nˈuːʦ	Monophthongization: /ʊ̯o/ -> /uː/
 nˈuːʦ		Final form
-
-"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>CZECH: */ˈoblaːk/ - /ˈoblak/ <oblak>
-ôbolkŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: CZECH
-ôblaːk > oblaːk	Loss of other pitch accents
-oblaːk > ˈoblaːk	Stress fixed on first syllable
-ˈoblaːk		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>CZECH: */lˈuːkɛt/ - /lˈokɛt/ <loket>
@@ -498,19 +505,6 @@ sʲɲˈɛːk > sɲˈɛːk	Loss of palatalization elsewhere
 sɲˈɛːk > sɲˈɛk	Reflex of yat /ɛː/ -> /ɛ/
 sɲˈɛk		Final form
 
-"DRY_1": /sûːxŭjĭ/ <sȗxъjь>
-	>CZECH: */sˈuːxiː/ - /sˈuxiː/ <suchý>
-sûːxŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-sûːxŭjĭ > sûːxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-sûːxŭj > sûːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-sûːxɨː > sûːxiː	/ɨ/ -> /i/
-STAGE 3: CZECH
-sûːxiː > suːxiː	Loss of other pitch accents
-suːxiː > sˈuːxiː	Stress fixed on first syllable
-sˈuːxiː		Final form
-
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>CZECH: */sʧˈɛːscjɛ/ - /ʃcˈɛsciː/ <štěstí>
 sŭʧẽ̂ːstĭje		Etymon
@@ -638,23 +632,6 @@ vʲˈelk > vjˈelk	Labial Cʲ -> Cj
 vjˈelk > vjˈɛlk	/e, æ/ -> /ɛ/
 vjˈɛlk		Final form
 
-"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>CZECH: */xlˈaːdniː/ - /xlˈadniː/ <chladný>
-xôːldĭnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-xôːldʲĭnŭjĭ > xlâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-xlâːdʲĭnŭjĭ > xlâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlâːdʲnŭj > xlâːdnŭj	Regressive palatalization assimilation
-xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: CZECH-SLOVAK
-xlâːdnɨː > xlâːdniː	/ɨ/ -> /i/
-STAGE 4: CZECH
-xlâːdniː > xlaːdniː	Loss of other pitch accents
-xlaːdniː > xlˈaːdniː	Stress fixed on first syllable
-xlˈaːdniː		Final form
-
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>CZECH: */zˈɛmɲa/ - /zˈɛmɲɛ/ <země>
 zemlʲǎ		Etymon
@@ -683,23 +660,6 @@ STAGE 3: CZECH
 ʒl̩tiː > ʒˈl̩tiː	Stress fixed on first syllable
 ʒˈl̩tiː		Final form
 
-"WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
-	>CZECH: /bˈiːliː/ <bílý> (8 changes)
-bɛ̌ːlŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-bɛ̌ːlŭjĭ > bʲɛ̌ːlŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-bʲɛ̌ːlŭjĭ > bʲɛ̌ːlŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-bʲɛ̌ːlŭj > bʲɛ̌ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: CZECH-SLOVAK
-bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
-STAGE 4: CZECH
-bʲɛ̌ːliː > bʲɛːliː	Loss of other pitch accents
-bʲɛːliː > bʲˈɛːliː	Stress fixed on first syllable
-bʲˈɛːliː > bjˈɛːliː	Labial Cʲ -> Cj
-bjˈɛːliː > bˈiːliː	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
-bˈiːliː		Final form
-
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: /ʧlˈovjɛk/ <člověk> (7 changes)
 ʧelovɛːkŭ		Etymon
@@ -711,8 +671,8 @@ STAGE 2: WEST SLAVIC
 ʧlovʲɛːkŭ > ʧlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH
 ʧlovʲɛːk > ʧlˈovʲɛːk	Stress fixed on first syllable
-ʧlˈovʲɛːk > ʧlˈovjɛːk	Labial Cʲ -> Cj
-ʧlˈovjɛːk > ʧlˈovjɛk	Reflex of yat /(j)ɛː/ -> /ɛ/ in unstressed syllables
+ʧlˈovʲɛːk > ʧlˈovʲɛk	Czech vowel length conditioned by syllable structure and morphology
+ʧlˈovʲɛk > ʧlˈovjɛk	Labial Cʲ -> Cj
 ʧlˈovjɛk		Final form
 
 "GOOD_1": /dǒbrŭjĭ/ <dòbrъjь>
@@ -903,6 +863,18 @@ mˈorʲe > mˈor̝e	/rʲ/ -> /r̝/
 mˈor̝e > mˈor̝ɛ	/e, æ/ -> /ɛ/
 mˈor̝ɛ		Final form
 
+"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
+	>CZECH: /ˈoblak/ <oblak> (5 changes)
+ôbolkŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+ôblaːk > oblaːk	Loss of other pitch accents
+oblaːk > ˈoblaːk	Stress fixed on first syllable
+ˈoblaːk > ˈoblak	Czech vowel length conditioned by syllable structure and morphology
+ˈoblak		Final form
+
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>CZECH: /ˈoɦɛɲ/ <oheň> (8 changes)
 ǒɡnʲĭ		Etymon
@@ -1033,6 +1005,20 @@ stǎriː > stariː	Loss of other pitch accents
 stariː > stˈariː	Stress fixed on first syllable
 stˈariː		Final form
 
+"DRY_1": /sûːxŭjĭ/ <sȗxъjь>
+	>CZECH: /sˈuxiː/ <suchý> (6 changes)
+sûːxŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+sûːxŭjĭ > sûːxŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+sûːxŭj > sûːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+sûːxɨː > sûːxiː	/ɨ/ -> /i/
+STAGE 3: CZECH
+sûːxiː > suːxiː	Loss of other pitch accents
+suːxiː > sˈuːxiː	Stress fixed on first syllable
+sˈuːxiː > sˈuxiː	Czech vowel length conditioned by syllable structure and morphology
+sˈuxiː		Final form
+
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>CZECH: /cˈɛlo/ <tělo> (5 changes)
 tɛ̂ːlo		Etymon
@@ -1092,6 +1078,24 @@ vˈol > vˈoːl	Czech vowel length conditioned by syllable structure and morphol
 vˈoːl > vˈʊ̯ol	/oː/ diphthongizes to /ʊ̯o/
 vˈʊ̯ol > vˈuːl	Monophthongization: /ʊ̯o/ -> /uː/
 vˈuːl		Final form
+
+"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
+	>CZECH: /xlˈadniː/ <chladný> (9 changes)
+xôːldĭnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xôːldʲĭnŭjĭ > xlâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xlâːdʲĭnŭjĭ > xlâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlâːdʲnŭj > xlâːdnŭj	Regressive palatalization assimilation
+xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+xlâːdnɨː > xlâːdniː	/ɨ/ -> /i/
+STAGE 4: CZECH
+xlâːdniː > xlaːdniː	Loss of other pitch accents
+xlaːdniː > xlˈaːdniː	Stress fixed on first syllable
+xlˈaːdniː > xlˈadniː	Czech vowel length conditioned by syllable structure and morphology
+xlˈadniː		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>CZECH: /zˈɛlɛniː/ <zelený> (8 changes)

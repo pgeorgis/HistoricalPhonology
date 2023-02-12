@@ -504,7 +504,7 @@ def Ruthenian2Belarusian(word, **kwargs):
     word.sub(r'([ɨi])j$', r'\1', description='Loss of /j/ word-finally')
 
     # Central and low-central vowels /ə, ɐ/ vowels merged with /a/
-    word.sub('(?<!ˈ)[oɔ]', 'a', description='Akanye: unstressed /o, ɔ/ merged with /a/')
+    word.sub('(?<![ˈʲ])[oɔeɛ]', 'a', description='Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/')
 
     # Stressed /a/ -> /æ/ after palatal consonants in stressed or pretonic syllabics
     word.multisub(

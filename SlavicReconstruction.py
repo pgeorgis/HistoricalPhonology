@@ -1234,6 +1234,14 @@ def toCzech(word, **kwargs):
     # /mj/ -> /mɲ/
     word.sub('mj', 'mɲ', description='Nasal assimilation: /mj/ -> /mɲ/')
 
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.add_illegal_sequence(
+        pattern=r'([ʧʦ]|[^aeɛiɨoɔusʲːˈ̩]{2,})(ˈ)?([^aeɛiɨoɔusʲː])(̩)?([mnɲ])',
+        repl=r'\1\2ɛ\3\5',
+        immediate=False,
+        description='Fleeting vowel epenthesis: CN# -> CɛN#'
+    )
+
     # Depalatalization of word-final obstruents
     word.sub('c$', 't', description='Depalatalization of word-final obstruents: /c/ -> /t/')
     word.sub('ɟ$', 'd', description='Depalatalization of word-final obstruents: /ɟ/ -> /d/')

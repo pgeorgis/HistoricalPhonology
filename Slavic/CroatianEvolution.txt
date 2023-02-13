@@ -1,4 +1,4 @@
-CROATIAN: 58.8% [47/80] (average 5.1 changes)
+CROATIAN: 58.0% [47/81] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -435,6 +435,21 @@ zelʲěn > zelʲên	Neo-Štokavian shift: Loss of pitch distinction, all risin
 zelʲên > zělʲen	Neo-Štokavian shift: non-initial accents are retracted and become rising
 zělʲen > zěʎen	Palatal fortition: /lʲ/ -> /ʎ/
 zěʎen		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>CROATIAN: */zʋjêːr/ - /zvjêːr/ <zvijȇr>
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Palatal assimilation: CCʲ -> CʲCʲ
+zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+zʲvʲɛ̂ːrʲ > zvɛ̂ːr	Loss of palatalization except medial /lʲ, nʲ/
+zvɛ̂ːr > zʋɛ̂ːr	/v/ -> /ʋ/
+STAGE 4: STANDARD CROATIAN
+zʋɛ̂ːr > zʋjêːr	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
+zʋjêːr		Final form
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>CROATIAN: /bjêːl/ <bijȇl> (5 changes)

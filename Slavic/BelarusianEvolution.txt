@@ -1,4 +1,4 @@
-BELARUSIAN: 78.5% [62/79] (average 6.7 changes)
+BELARUSIAN: 78.8% [63/80] (average 6.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -1087,6 +1087,22 @@ zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
 STAGE 2: NORTHEAST SLAVIC
 zˈub > zˈup	Final obstruent devoicing
 zˈup		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>BELARUSIAN: /zʲvʲˈer/ <звер> (7 changes)
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zvʲɛ̂ːrʲĭ > zvʲˈɛːrʲĭ	Pitch accent becomes stress accent
+zvʲˈɛːrʲĭ > zvʲˈɛrʲĭ	Loss of vowel length
+zvʲˈɛrʲĭ > zvʲˈɛrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: RUTHENIAN
+zvʲˈɛrʲ > zʲvʲˈɛrʲ	Sibilants also become palatalized regressively
+STAGE 4: BELARUSIAN
+zʲvʲˈɛrʲ > zʲvʲˈerʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+zʲvʲˈerʲ > zʲvʲˈer	Palatalization lost on /r/
+zʲvʲˈer		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>BELARUSIAN: /ʐˈowtɨ/ <жоўты> (8 changes)

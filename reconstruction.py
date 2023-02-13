@@ -354,6 +354,7 @@ class Word:
         description=None,
         **kwargs):
         if id in self.rules:
+            self.rules[id] = list(self.rules[id])
             if priority:
                 self.rules[id][1] = priority
             if add_exceptions:

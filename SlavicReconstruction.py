@@ -1084,9 +1084,9 @@ def toCzechSlovak(word, **kwargs):
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ -> /ɦ/')
 
     # Final obstruent devoicing
-    devoice_dict_cz_sk = devoice_dict
-    devoice_dict_cz_sk['ɦ'] = 'x'
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], devoice_dict=devoice_dict_cz_sk, description='Final obstruent devoicing')
+    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
+    word.devoice_dict['ɦ'] = 'x'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
@@ -1194,6 +1194,8 @@ def toCzech(word, **kwargs):
 
     # /rʲ/ -> /r̝/
     word.sub('rʲ', 'r̝', description='/rʲ/ -> /r̝/')
+    word.devoice_dict['r̝'] = 'r̝̊' # TODO: set dictionary of consonants to devoice as attibute of word/lect that finalDevoicing function can access  
+    word.modify_rule(id='final devoicing', func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'r̝'], devoice_dict=word.devoice_dict)
 
     # Voicing assimilation
     word.sub('(?<=[ptkfsʃx])r̝', 'r̝̊', description='Voicing assimilation')
@@ -1274,7 +1276,7 @@ def toPolish(word, **kwargs):
     word.set_stage('Polish')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
 
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')

@@ -1,4 +1,4 @@
-SLOVENIAN: 68.0% [51/75] (average 5.4 changes)
+SLOVENIAN: 68.4% [52/76] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -977,3 +977,19 @@ zõ̂b > zôːb	Vowel denasalization: /õ/ -> /oː/
 zôːb > zóːb	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 zóːb > zóːp	Final obstruent devoicing
 zóːp		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>SLOVENIAN: /zʋéːr/ <zvẹ̑r> (7 changes)
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Palatal assimilation: CCʲ -> CʲCʲ
+zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+zʲvʲɛ̂ːrʲ > zvɛ̂ːr	Loss of palatalization except medial /lʲ, nʲ/
+zvɛ̂ːr > zʋɛ̂ːr	/v/ -> /ʋ/
+STAGE 4: SLOVENIAN
+zʋɛ̂ːr > zʋêːr	/ɛ/ <ě> -> /e/
+zʋêːr > zʋéːr	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+zʋéːr		Final form

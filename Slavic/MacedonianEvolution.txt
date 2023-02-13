@@ -1,4 +1,4 @@
-MACEDONIAN: 68.5% [50/73] (average 5.6 changes)
+MACEDONIAN: 67.6% [50/74] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -322,6 +322,22 @@ STAGE 3: MACEDONIAN
 zʲemlʲˈa > zemlˈa	Loss of palatalization
 zemlˈa > zˈemla	Stress fixed on penultimate syllable in bisyllabic words
 zˈemla		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>MACEDONIAN: */zvˈer/ - /ʣvˈеr/ <ѕвер>
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Palatal assimilation: CCʲ -> CʲCʲ
+zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+zʲvʲɛ̂ːrʲ > zʲvʲˈɛːrʲ	Pitch accent becomes stress accent
+zʲvʲˈɛːrʲ > zʲvʲˈɛrʲ	Loss of vowel length
+STAGE 4: MACEDONIAN
+zʲvʲˈɛrʲ > zvˈɛr	Loss of palatalization
+zvˈɛr > zvˈer	Mid vowels close: /ɛ, ɔ/ -> /e, o/
+zvˈer		Final form
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>MACEDONIAN: /bˈel/ <бел> (6 changes)

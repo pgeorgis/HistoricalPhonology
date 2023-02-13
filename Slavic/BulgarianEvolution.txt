@@ -1,4 +1,4 @@
-BULGARIAN: 69.6% [55/79] (average 6.5 changes)
+BULGARIAN: 70.0% [56/80] (average 6.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -1070,6 +1070,22 @@ zõ̂b > zˈõb	Pitch accent becomes stress accent
 zˈõb > zˈɤb	Vowel denasalization: /õ/ -> /ɤ/
 zˈɤb > zˈɤp	Final obstruent devoicing
 zˈɤp		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>BULGARIAN: /zvʲˈar/ <звяр> (7 changes)
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Palatal assimilation: CCʲ -> CʲCʲ
+zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+zʲvʲɛ̂ːrʲ > zʲvʲˈɛːrʲ	Pitch accent becomes stress accent
+zʲvʲˈɛːrʲ > zʲvʲˈɛrʲ	Loss of vowel length
+STAGE 4: BULGARIAN
+zʲvʲˈɛrʲ > zvʲˈɛr	Loss of palatalization except before stressed yat <ě> or /j/
+zvʲˈɛr > zvʲˈar	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+zvʲˈar		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>
 	>BULGARIAN: /ʒˈɤɫt/ <жълт> (4 changes)

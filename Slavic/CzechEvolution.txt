@@ -1,4 +1,4 @@
-CZECH: 64.6% [51/79] (average 6.9 changes)
+CZECH: 65.0% [52/80] (average 7.0 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -1151,3 +1151,21 @@ STAGE 3: CZECH
 zûp > zup	Loss of other pitch accents
 zup > zˈup	Stress fixed on first syllable
 zˈup		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>CZECH: /zvjˈɛr̝̊/ <zvěř> (10 changes)
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Regressive palatalization assimilation
+zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+zʲvʲɛ̂ːrʲ > zʲvʲɛ̂rʲ	Non-final vowels shortened in words with circumflex accent
+zʲvʲɛ̂rʲ > zʲvʲɛrʲ	Loss of other pitch accents
+zʲvʲɛrʲ > zʲvʲˈɛrʲ	Stress fixed on first syllable
+zʲvʲˈɛrʲ > zʲvjˈɛrʲ	Labial Cʲ -> Cj
+zʲvjˈɛrʲ > zvjˈɛrʲ	Regressive palatalization assimilation
+zvjˈɛrʲ > zvjˈɛr̝	/rʲ/ -> /r̝/
+zvjˈɛr̝ > zvjˈɛr̝̊	Final obstruent devoicing
+zvjˈɛr̝̊		Final form

@@ -1,4 +1,4 @@
-RUSSIAN: 87.0% [67/77] (average 6.5 changes)
+RUSSIAN: 87.2% [68/78] (average 6.5 changes)
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>RUSSIAN: */ɡɐrˈot/ - /ɡˈorət/ <город>
@@ -998,6 +998,19 @@ zˈõb > zˈub	Vowel denasalization: /õ/ -> /u/
 STAGE 2: NORTHEAST SLAVIC
 zˈub > zˈup	Final obstruent devoicing
 zˈup		Final form
+
+"BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
+	>RUSSIAN: /zvʲˈerʲ/ <зверь> (5 changes)
+zvɛ̂ːrĭ		Etymon
+STAGE 1: COMMON SLAVIC
+zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zvʲɛ̂ːrʲĭ > zvʲˈɛːrʲĭ	Pitch accent becomes stress accent
+zvʲˈɛːrʲĭ > zvʲˈɛrʲĭ	Loss of vowel length
+zvʲˈɛrʲĭ > zvʲˈɛrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: RUSSIAN
+zvʲˈɛrʲ > zvʲˈerʲ	/ɛ/ (reflex of CS <ě>) -> /e/
+zvʲˈerʲ		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>RUSSIAN: /ʐˈoɫtɨj/ <жёлтый> (6 changes)

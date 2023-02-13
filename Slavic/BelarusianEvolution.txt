@@ -1,4 +1,4 @@
-BELARUSIAN: 78.2% [61/78] (average 6.8 changes)
+BELARUSIAN: 78.5% [62/79] (average 6.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -265,6 +265,19 @@ STAGE 3: BELARUSIAN
 bʲˈɛɫɨj > bʲˈeɫɨj	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 bʲˈeɫɨj > bʲˈeɫɨ	Loss of /j/ word-finally
 bʲˈeɫɨ		Final form
+
+"GOD_1": /bôːɡŭ/ <bȏgъ>
+	>BELARUSIAN: /bˈox/ <бог> (5 changes)
+bôːɡŭ		Etymon
+STAGE 1: EAST SLAVIC
+bôːɡŭ > bˈoːɡŭ	Pitch accent becomes stress accent
+bˈoːɡŭ > bˈoɡŭ	Loss of vowel length
+bˈoɡŭ > bˈoɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUTHENIAN
+bˈoɡ > bˈoɣ	Lenition: /ɡ/ -> /ɣ/
+STAGE 3: NORTHEAST SLAVIC
+bˈoɣ > bˈox	Final obstruent devoicing
+bˈox		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
 	>BELARUSIAN: /ʧˈornɨ/ <чорны> (6 changes)

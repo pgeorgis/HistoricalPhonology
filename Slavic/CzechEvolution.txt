@@ -1,4 +1,4 @@
-CZECH: 64.1% [50/78] (average 6.9 changes)
+CZECH: 64.6% [51/79] (average 6.9 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
@@ -465,6 +465,23 @@ bʲɛːliː > bʲˈɛːliː	Stress fixed on first syllable
 bʲˈɛːliː > bjˈɛːliː	Labial Cʲ -> Cj
 bjˈɛːliː > bˈiːliː	Reflex of yat /jɛː/ -> /iː/ in stressed syllables
 bˈiːliː		Final form
+
+"GOD_1": /bôːɡŭ/ <bȏgъ>
+	>CZECH: /bˈuːx/ <bůh> (9 changes)
+bôːɡŭ		Etymon
+STAGE 1: WEST SLAVIC
+bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+bôːɡ > bôːɦ	/ɡ/ -> /ɦ/
+bôːɦ > bôːx	Final obstruent devoicing
+STAGE 3: CZECH
+bôːx > bôx	Non-final vowels shortened in words with circumflex accent
+bôx > box	Loss of other pitch accents
+box > bˈox	Stress fixed on first syllable
+bˈox > bˈoːx	Czech vowel length conditioned by syllable structure and morphology
+bˈoːx > bˈʊ̯ox	/oː/ diphthongizes to /ʊ̯o/
+bˈʊ̯ox > bˈuːx	Monophthongization: /ʊ̯o/ -> /uː/
+bˈuːx		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CZECH: /ʧlˈovjɛk/ <člověk> (7 changes)

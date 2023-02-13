@@ -1,4 +1,4 @@
-MACEDONIAN: 68.1% [49/72] (average 5.6 changes)
+MACEDONIAN: 68.5% [50/73] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -337,6 +337,17 @@ STAGE 4: MACEDONIAN
 bʲˈɛl > bˈɛl	Loss of palatalization
 bˈɛl > bˈel	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 bˈel		Final form
+
+"GOD_1": /bôːɡŭ/ <bȏgъ>
+	>MACEDONIAN: /bˈok/ <бог> (4 changes)
+bôːɡŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+bôːɡ > bˈoːɡ	Pitch accent becomes stress accent
+bˈoːɡ > bˈoɡ	Loss of vowel length
+bˈoɡ > bˈok	Final obstruent devoicing
+bˈok		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>MACEDONIAN: /dˈeset/ <десет> (5 changes)

@@ -266,9 +266,6 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
     word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
-    # Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/
-    word.sub('([iɨ]([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1i', description='Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/')
-
     if 'North Slavic' in regions:
         # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')
@@ -411,6 +408,9 @@ def toRussian(word, **kwargs):
 
 def toRuthenian(word, **kwargs):
     word.set_stage('Ruthenian')
+
+    # Final /e/ raises if preceding syllable has /i/ or /ɨ/
+    word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/')
 
     # /ɡ/ -> /ɣ/, except in cluster /zɡ/
     word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ -> /ɣ/')
@@ -690,6 +690,9 @@ def toSoutheastSlavic(word, **kwargs):
     word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ)$', r'\1e\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
+    # Final /e/ raises if preceding syllable has /i/ or /ɨ/
+    word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
+
     return word
 
 def toBulgarian(word, **kwargs):
@@ -779,6 +782,9 @@ def toMacedonian(word, **kwargs):
 
 def toSouthwestSlavic(word, **kwargs):
     word.set_stage('Southwest Slavic')
+
+    # Final /e/ raises if preceding syllable has /i/ or /ɨ/
+    word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
     # Strong yers /ĭ, ŭ/ -> /ə/
     # type='ALL' because weak yers were already lost
@@ -1020,6 +1026,9 @@ def toSerbian(word, yat_reflex='E', **kwargs):
 
 def toWestSlavic(word, regions=[], **kwargs):
     word.set_stage('West Slavic')
+
+    # Final /e/ raises if preceding syllable has /i/ or /ɨ/
+    word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(

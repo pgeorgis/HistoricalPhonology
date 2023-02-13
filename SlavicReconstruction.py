@@ -587,6 +587,9 @@ def toUkrainian(word, **kwargs):
     # Loss of palatalization before /e/
     word.sub(r'ʲ(ˈ)?[eɛ]', r'\1ɛ', description='Loss of palatalization before /e/')
 
+    # Palatalization lost on /r/ word finally
+    word.sub('rʲ$', 'r', description='Palatalization lost on /r/')
+
     # /o/ -> /ɔ/
     word.sub('o', 'ɔ')
 

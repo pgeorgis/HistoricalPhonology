@@ -1269,6 +1269,14 @@ def toSlovak(word, **kwargs):
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.add_illegal_sequence(
+        pattern=r'([ʧʦ]|[^aeɛiɨoɔusʲːˈ̩]{2,})(ˈ)?([^aeɛiɨoɔusʲː])(̩)?([mnɲ])',
+        repl=r'\1\2ɛ\3\5',
+        immediate=True,
+        description='Fleeting vowel epenthesis: CN# -> CɛN#'
+    )
+
     # /ɛː/ -> /ɪ̯ɛ, ɛ/
     word.sub_nsyl(r'ˈɛ[̀́̂̌]?ː?', r'ɪ̯ˈɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables')
     word.sub_nsyl(r'ɛ[̀́̂̌]?ː?', r'ɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɛ/ in unstressed syllables')
@@ -1281,7 +1289,6 @@ def toSlovak(word, **kwargs):
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
-
 
     # /l/ -> /ɫ/
     word.sub('l(?!ˈ?[iɪeɛ])', 'ɫ', description='/l/ darkening')

@@ -1,4 +1,4 @@
-SLOVAK: 55.0% [44/80] (average 7.4 changes)
+SLOVAK: 56.2% [45/80] (average 7.5 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>SLOVAK: */ʧtˈiːri/ - /ʃtˈiri/ <štyri>
@@ -16,22 +16,6 @@ STAGE 4: SLOVAK
 ʧtiːrʲi > ʧtˈiːrʲi	Stress fixed on first syllable
 ʧtˈiːrʲi > ʧtˈiːri	Loss of palatalization elsewhere
 ʧtˈiːri		Final form
-
-"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>SLOVAK: */ʧˈr̩niː/ - /ʧɪ̯ˈɛrni/ <čierny>
-ʧĭ̌rnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
-ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: CZECH-SLOVAK
-ʧrnɨː > ʧr̩nɨː	Syllabification of /r, l/
-ʧr̩nɨː > ʧr̩niː	/ɨ/ -> /i/
-STAGE 4: SLOVAK
-ʧr̩niː > ʧˈr̩niː	Stress fixed on first syllable
-ʧˈr̩niː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>SLOVAK: */ɟˈɛsæc/ - /ɟˈɛsac/ <desať>
@@ -584,6 +568,25 @@ STAGE 3: SLOVAK
 ʧɫˈovɛk > ʧɫˈoʋɛk	/v/ -> /ʋ/
 ʧɫˈoʋɛk > ʧɫˈɔʋɛk	/o/ -> /ɔ/
 ʧɫˈɔʋɛk		Final form
+
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>SLOVAK: /ʧɪ̯ˈɛrni/ <čierny> (10 changes)
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
+ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+ʧrnɨː > ʧr̩nɨː	Syllabification of /r, l/
+ʧr̩nɨː > ʧr̩niː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+ʧr̩niː > ʧˈr̩niː	Stress fixed on first syllable
+ʧˈr̩niː > ʧˈɛrniː	Fleeting vowel epenthesis: CN# -> CɛN#
+ʧˈɛrniː > ʧɪ̯ˈɛrniː	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+ʧɪ̯ˈɛrniː > ʧɪ̯ˈɛrni	Rhythmic rule: shortening of the second of two consecutive long syllables
+ʧɪ̯ˈɛrni		Final form
 
 "NINE_1": /dêvẽtĭ/ <dȅvętь>
 	>SLOVAK: /ɟˈɛʋæc/ <deväť> (10 changes)

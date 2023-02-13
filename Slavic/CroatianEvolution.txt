@@ -1,4 +1,4 @@
-CROATIAN: 58.0% [47/81] (average 5.1 changes)
+CROATIAN: 59.3% [48/81] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -14,21 +14,6 @@ STAGE 3: SOUTHWEST SLAVIC
 STAGE 4: STANDARD CROATIAN
 ʧloʋɛːk > ʧloʋjeːk	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 ʧloʋjeːk		Final form
-
-"FOUR_1": /ʧetɨ̌re/ <četỳre>
-	>CROATIAN: */ʧětire/ - /ʧětiri/ <čètiri>
-ʧetɨ̌re		Etymon
-STAGE 1: COMMON SLAVIC
-ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ʧʲetɨ̌rʲe > ʧʲetǐrʲe	/ɨ/ -> /i/
-ʧʲetǐrʲe > ʧʲetʲǐrʲe	Palatalization before front vowels
-STAGE 3: SOUTHWEST SLAVIC
-ʧʲetʲǐrʲe > ʧetǐre	Loss of palatalization except medial /lʲ, nʲ/
-STAGE 4: ŠTOKAVIAN
-ʧetǐre > ʧetîre	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-ʧetîre > ʧětire	Neo-Štokavian shift: non-initial accents are retracted and become rising
-ʧětire		Final form
 
 "BLACK_1": /ʧĭ̌rnŭ/ <čь̀rnъ>
 	>CROATIAN: */ʧr̩̂n/ - /ʦr̩̂ːn/ <cȓn>
@@ -472,6 +457,22 @@ bôːɡŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
 bôːɡ		Final form
+
+"FOUR_1": /ʧetɨ̌re/ <četỳre>
+	>CROATIAN: /ʧětiri/ <čètiri> (7 changes)
+ʧetɨ̌re		Etymon
+STAGE 1: COMMON SLAVIC
+ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
+ʧʲetɨ̌rʲe > ʧʲetɨ̌rʲi	Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/
+STAGE 2: SOUTH SLAVIC
+ʧʲetɨ̌rʲi > ʧʲetǐrʲi	/ɨ/ -> /i/
+ʧʲetǐrʲi > ʧʲetʲǐrʲi	Palatalization before front vowels
+STAGE 3: SOUTHWEST SLAVIC
+ʧʲetʲǐrʲi > ʧetǐri	Loss of palatalization except medial /lʲ, nʲ/
+STAGE 4: ŠTOKAVIAN
+ʧetǐri > ʧetîri	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+ʧetîri > ʧětiri	Neo-Štokavian shift: non-initial accents are retracted and become rising
+ʧětiri		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>CROATIAN: /dêseːt/ <dȅset> (4 changes)

@@ -266,6 +266,9 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
     word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
+    # Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/
+    word.sub('([iɨ]([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1i', description='Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/')
+
     if 'North Slavic' in regions:
         # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')

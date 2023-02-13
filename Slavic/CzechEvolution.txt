@@ -1,22 +1,4 @@
-CZECH: 65.0% [52/80] (average 7.0 changes)
-
-"FOUR_1": /ʧetɨ̌re/ <četỳre>
-	>CZECH: */ʧtˈɪr̝ɛ/ - /ʧtˈɪr̝ɪ/ <čtyři>
-ʧetɨ̌re		Etymon
-STAGE 1: COMMON SLAVIC
-ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲetɨ̌rʲe > ʧʲtɨ̌rʲe	Pretonic /e/ is deleted after palatal consonants
-ʧʲtɨ̌rʲe > ʧtɨ̌rʲe	Regressive palatalization assimilation
-STAGE 3: CZECH-SLOVAK
-ʧtɨ̌rʲe > ʧtǐrʲe	/ɨ/ -> /i/
-STAGE 4: CZECH
-ʧtǐrʲe > ʧtirʲe	Loss of other pitch accents
-ʧtirʲe > ʧtˈirʲe	Stress fixed on first syllable
-ʧtˈirʲe > ʧtˈir̝e	/rʲ/ -> /r̝/
-ʧtˈir̝e > ʧtˈɪr̝e	Short /i/ -> /ɪ/
-ʧtˈɪr̝e > ʧtˈɪr̝ɛ	/e, æ/ -> /ɛ/
-ʧtˈɪr̝ɛ		Final form
+CZECH: 66.2% [53/80] (average 7.1 changes)
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
 	>CZECH: */ʧˈr̩niː/ - /ʧˈɛrniː/ <černý>
@@ -497,6 +479,24 @@ STAGE 3: CZECH
 ʧlˈovʲɛːk > ʧlˈovʲɛk	Czech vowel length conditioned by syllable structure and morphology
 ʧlˈovʲɛk > ʧlˈovjɛk	Labial Cʲ -> Cj
 ʧlˈovjɛk		Final form
+
+"FOUR_1": /ʧetɨ̌re/ <četỳre>
+	>CZECH: /ʧtˈɪr̝ɪ/ <čtyři> (9 changes)
+ʧetɨ̌re		Etymon
+STAGE 1: COMMON SLAVIC
+ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
+ʧʲetɨ̌rʲe > ʧʲetɨ̌rʲi	Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/
+STAGE 2: WEST SLAVIC
+ʧʲetɨ̌rʲi > ʧʲtɨ̌rʲi	Pretonic /e/ is deleted after palatal consonants
+ʧʲtɨ̌rʲi > ʧtɨ̌rʲi	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+ʧtɨ̌rʲi > ʧtǐrʲi	/ɨ/ -> /i/
+STAGE 4: CZECH
+ʧtǐrʲi > ʧtirʲi	Loss of other pitch accents
+ʧtirʲi > ʧtˈirʲi	Stress fixed on first syllable
+ʧtˈirʲi > ʧtˈir̝i	/rʲ/ -> /r̝/
+ʧtˈir̝i > ʧtˈɪr̝ɪ	Short /i/ -> /ɪ/
+ʧtˈɪr̝ɪ		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>CZECH: /dˈɛsɛt/ <deset> (7 changes)

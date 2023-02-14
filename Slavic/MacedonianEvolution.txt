@@ -1,4 +1,4 @@
-MACEDONIAN: 65.8% [50/76] (average 5.6 changes)
+MACEDONIAN: 69.7% [53/76] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -192,16 +192,6 @@ sʲˈedɤmʲ > sʲˈedamʲ	/ɤ/ merged with /a/
 sʲˈedamʲ > sˈedam	Loss of palatalization
 sˈedam		Final form
 
-"DRY_1": /sûːxŭ/ <sȗxъ>
-	>MACEDONIAN: */sˈux/ - /sˈuf/ <сув>
-sûːxŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-sûːxŭ > sûːx	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-sûːx > sˈuːx	Pitch accent becomes stress accent
-sˈuːx > sˈux	Loss of vowel length
-sˈux		Final form
-
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>MACEDONIAN: */sˈolnʦe/ - /sˈonʦe/ <сонце>
 sŭ̂lnĭʦe		Etymon
@@ -270,17 +260,6 @@ STAGE 2: MACEDONIAN
 travˈa > trˈava	Stress fixed on penultimate syllable in bisyllabic words
 trˈava		Final form
 
-"EAR_1": /ûːxo/ <ȗxo>
-	>MACEDONIAN: */ˈuxo/ - /ˈuvo/ <уво>
-ûːxo		Etymon
-STAGE 1: SOUTHEAST SLAVIC
-ûːxo > uːxô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
-uːxô > uːxˈo	Pitch accent becomes stress accent
-uːxˈo > uxˈo	Loss of vowel length
-STAGE 2: MACEDONIAN
-uxˈo > ˈuxo	Stress fixed on penultimate syllable in bisyllabic words
-ˈuxo		Final form
-
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>MACEDONIAN: */vˈetar/ - /vˈeter/ <ветер>
 vɛˀtrŭ		Etymon
@@ -298,23 +277,8 @@ vʲˈɛtar > vˈɛtar	Loss of palatalization
 vˈɛtar > vˈetar	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 vˈetar		Final form
 
-"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
-	>MACEDONIAN: */xlˈep/ - /lˈep/ <леб>
-xlɛ̌bŭ		Etymon
-STAGE 1: COMMON SLAVIC
-xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-xlʲɛ̌b > xlʲˈɛb	Pitch accent becomes stress accent
-xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
-STAGE 4: MACEDONIAN
-xlʲˈɛp > xlˈɛp	Loss of palatalization
-xlˈɛp > xlˈep	Mid vowels close: /ɛ, ɔ/ -> /e, o/
-xlˈep		Final form
-
 "COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
-	>MACEDONIAN: */xlˈadon/ - /lˈadеn/ <ладен>
+	>MACEDONIAN: */lˈadon/ - /lˈadеn/ <ладен>
 xôːldĭnŭ		Etymon
 STAGE 1: COMMON SLAVIC
 xôːldĭnŭ > xôːldʲĭnŭ	Palatalization before front vowels
@@ -328,8 +292,9 @@ xlaːdʲˈĭn > xladʲˈĭn	Loss of vowel length
 STAGE 4: MACEDONIAN
 xladʲˈĭn > xladʲˈon	Strong yers /ĭ, ŭ/ -> /o/
 xladʲˈon > xladˈon	Loss of palatalization
-xladˈon > xlˈadon	Stress fixed on penultimate syllable in bisyllabic words
-xlˈadon		Final form
+xladˈon > ladˈon	/x/ lost or merged with /v/
+ladˈon > lˈadon	Stress fixed on penultimate syllable in bisyllabic words
+lˈadon		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
 	>MACEDONIAN: */zˈelen/ - /zˈɛlɛn/ <зелен>
@@ -921,6 +886,19 @@ STAGE 4: MACEDONIAN
 sˈolʲ > sˈol	Loss of palatalization
 sˈol		Final form
 
+"DRY_1": /sûːxŭ/ <sȗxъ>
+	>MACEDONIAN: /sˈuf/ <сув> (5 changes)
+sûːxŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+sûːxŭ > sûːx	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+sûːx > sˈuːx	Pitch accent becomes stress accent
+sˈuːx > sˈux	Loss of vowel length
+STAGE 3: MACEDONIAN
+sˈux > sˈuv	/x/ lost or merged with /v/
+sˈuv > sˈuf	Final obstruent devoicing
+sˈuf		Final form
+
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>MACEDONIAN: /tˈelo/ <тело> (7 changes)
 tɛ̂ːlo		Etymon
@@ -961,6 +939,18 @@ STAGE 2: MACEDONIAN
 ustˈa > ˈusta	Stress fixed on penultimate syllable in bisyllabic words
 ˈusta		Final form
 
+"EAR_1": /ûːxo/ <ȗxo>
+	>MACEDONIAN: /ˈuvo/ <уво> (5 changes)
+ûːxo		Etymon
+STAGE 1: SOUTHEAST SLAVIC
+ûːxo > uːxô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+uːxô > uːxˈo	Pitch accent becomes stress accent
+uːxˈo > uxˈo	Loss of vowel length
+STAGE 2: MACEDONIAN
+uxˈo > uvˈo	/x/ lost or merged with /v/
+uvˈo > ˈuvo	Stress fixed on penultimate syllable in bisyllabic words
+ˈuvo		Final form
+
 "OX_1": /vǒlŭ/ <vòlъ>
 	>MACEDONIAN: /vˈol/ <вол> (2 changes)
 vǒlŭ		Etymon
@@ -983,6 +973,22 @@ STAGE 4: MACEDONIAN
 vʲˈĭlk > vʲˈolk	Strong yers /ĭ, ŭ/ -> /o/
 vʲˈolk > vˈolk	Loss of palatalization
 vˈolk		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>MACEDONIAN: /lˈep/ <леб> (7 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+xlʲɛ̌b > xlʲˈɛb	Pitch accent becomes stress accent
+xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
+STAGE 4: MACEDONIAN
+xlʲˈɛp > xlˈɛp	Loss of palatalization
+xlˈɛp > lˈɛp	/x/ lost or merged with /v/
+lˈɛp > lˈep	Mid vowels close: /ɛ, ɔ/ -> /e, o/
+lˈep		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>MACEDONIAN: /ʒˈena/ <жена> (2 changes)

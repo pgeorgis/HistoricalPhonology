@@ -757,6 +757,12 @@ def toMacedonian(word, **kwargs):
         description='Loss of palatalization'
     )
 
+    # /x/ lost or merged with /v/ in post-vocalic position
+    word.multisub(
+        patterns=['(?<=[aeiou])x', 'x'], 
+        repls=['v', ''], 
+        description='/x/ lost or merged with /v/')
+
     # Stress becomes fixed on penultimate syllable in 2-syllabic words, antepenultimate in 3-syllabic words
     word.count_syllables()
     for n_syl, target_syl, descr in zip(

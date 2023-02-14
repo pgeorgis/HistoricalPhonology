@@ -1,4 +1,4 @@
-BULGARIAN: 70.0% [56/80] (average 6.5 changes)
+BULGARIAN: 69.5% [57/82] (average 6.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -306,6 +306,24 @@ traːvˈa > travˈa	Loss of vowel length
 STAGE 2: BULGARIAN
 travˈa > trɐvˈa	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 trɐvˈa		Final form
+
+"COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
+	>BULGARIAN: */xɫɐdˈɤn/ - /xɫˈadɛn/ <хладен>
+xôːldĭnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭ > xôːldʲĭnŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xôːldʲĭnŭ > xlâːdʲĭnŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xlâːdʲĭnŭ > xlâːdʲĭn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+xlâːdʲĭn > xlaːdʲî̆n	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+xlaːdʲî̆n > xlaːdʲˈĭn	Pitch accent becomes stress accent
+xlaːdʲˈĭn > xladʲˈĭn	Loss of vowel length
+STAGE 4: BULGARIAN
+xladʲˈĭn > xladʲˈɤn	Strong yers /ĭ, ŭ/ -> /ɤ/
+xladʲˈɤn > xɫadˈɤn	Loss of palatalization except before stressed yat <ě> or /j/
+xɫadˈɤn > xɫɐdˈɤn	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+xɫɐdˈɤn		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>BULGARIAN: */zɛmlˈa/ - /zɛmʲˈa/ <земя>
@@ -1037,6 +1055,20 @@ STAGE 4: BULGARIAN
 vʲˈĭlk > vʲˈɤlk	Strong yers /ĭ, ŭ/ -> /ɤ/
 vʲˈɤlk > vˈɤɫk	Loss of palatalization except before stressed yat <ě> or /j/
 vˈɤɫk		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>BULGARIAN: /xlʲˈap/ <хляб> (5 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+xlʲɛ̌b > xlʲˈɛb	Pitch accent becomes stress accent
+xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
+STAGE 4: BULGARIAN
+xlʲˈɛp > xlʲˈap	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+xlʲˈap		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
 	>BULGARIAN: /zɛlˈɛn/ <зелен> (5 changes)

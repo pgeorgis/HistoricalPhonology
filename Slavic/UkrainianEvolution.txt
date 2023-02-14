@@ -1,4 +1,4 @@
-UKRAINIAN: 62.5% [50/80] (average 7.6 changes)
+UKRAINIAN: 63.0% [51/81] (average 7.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -1161,6 +1161,18 @@ vˈoɫ > vˈiɫ	/e, o/ -> /i/ in closed syllables
 vˈiɫ > vʲˈiɫ	Palatalization before /i/
 vʲˈiɫ > ʋʲˈiɫ	/v, w/ merged as /ʋ~w~ʍ/
 ʋʲˈiɫ		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>UKRAINIAN: /xlʲˈib/ <хліб> (4 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+xlʲɛ̌bŭ > xlʲˈɛbŭ	Pitch accent becomes stress accent
+xlʲˈɛbŭ > xlʲˈɛb	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: UKRAINIAN
+xlʲˈɛb > xlʲˈib	/ɛ/ (reflex of CS <ě>) -> /i/
+xlʲˈib		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>UKRAINIAN: /zˈub/ <зуб> (3 changes)

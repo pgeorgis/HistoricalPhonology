@@ -1,4 +1,4 @@
-CZECH: 67.5% [54/80] (average 7.1 changes)
+CZECH: 66.7% [54/81] (average 7.1 changes)
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
 	>CZECH: */dˈl̩ɦiː/ - /dlˈou̯ɦiː/ <dlouhý>
@@ -386,6 +386,21 @@ vʲelk > vʲˈelk	Stress fixed on first syllable
 vʲˈelk > vjˈelk	Labial Cʲ -> Cj
 vjˈelk > vjˈɛlk	/e, æ/ -> /ɛ/
 vjˈɛlk		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>CZECH: */xlˈɛp/ - /xlˈɛːp/ <chléb>
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+xlʲɛ̌b > xlʲɛ̌p	Final obstruent devoicing
+STAGE 4: CZECH
+xlʲɛ̌p > xlʲɛp	Loss of other pitch accents
+xlʲɛp > xlʲˈɛp	Stress fixed on first syllable
+xlʲˈɛp > xlˈɛp	Loss of palatalization elsewhere
+xlˈɛp		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>CZECH: */zˈɛmɲa/ - /zˈɛmɲɛ/ <země>

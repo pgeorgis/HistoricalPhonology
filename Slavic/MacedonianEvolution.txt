@@ -1,4 +1,4 @@
-MACEDONIAN: 67.6% [50/74] (average 5.6 changes)
+MACEDONIAN: 65.8% [50/76] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -297,6 +297,39 @@ vʲˈɛtɤr > vʲˈɛtar	/ɤ/ merged with /a/
 vʲˈɛtar > vˈɛtar	Loss of palatalization
 vˈɛtar > vˈetar	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 vˈetar		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>MACEDONIAN: */xlˈep/ - /lˈep/ <леб>
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+xlʲɛ̌b > xlʲˈɛb	Pitch accent becomes stress accent
+xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
+STAGE 4: MACEDONIAN
+xlʲˈɛp > xlˈɛp	Loss of palatalization
+xlˈɛp > xlˈep	Mid vowels close: /ɛ, ɔ/ -> /e, o/
+xlˈep		Final form
+
+"COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
+	>MACEDONIAN: */xlˈadon/ - /lˈadеn/ <ладен>
+xôːldĭnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭ > xôːldʲĭnŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xôːldʲĭnŭ > xlâːdʲĭnŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xlâːdʲĭnŭ > xlâːdʲĭn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+xlâːdʲĭn > xlaːdʲî̆n	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+xlaːdʲî̆n > xlaːdʲˈĭn	Pitch accent becomes stress accent
+xlaːdʲˈĭn > xladʲˈĭn	Loss of vowel length
+STAGE 4: MACEDONIAN
+xladʲˈĭn > xladʲˈon	Strong yers /ĭ, ŭ/ -> /o/
+xladʲˈon > xladˈon	Loss of palatalization
+xladˈon > xlˈadon	Stress fixed on penultimate syllable in bisyllabic words
+xlˈadon		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
 	>MACEDONIAN: */zˈelen/ - /zˈɛlɛn/ <зелен>

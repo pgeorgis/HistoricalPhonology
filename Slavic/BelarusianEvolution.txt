@@ -1,4 +1,4 @@
-BELARUSIAN: 78.8% [63/80] (average 6.8 changes)
+BELARUSIAN: 79.0% [64/81] (average 6.8 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -1030,6 +1030,20 @@ vǒlŭ > vˈolŭ	Pitch accent becomes stress accent
 vˈolŭ > vˈol	Loss of weak yers /ĭ, ŭ/ -> ∅
 vˈol > vˈoɫ	Non-palatalized /l/ -> /ɫ/
 vˈoɫ		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>BELARUSIAN: /xlʲˈep/ <хлеб> (5 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+xlʲɛ̌bŭ > xlʲˈɛbŭ	Pitch accent becomes stress accent
+xlʲˈɛbŭ > xlʲˈɛb	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: NORTHEAST SLAVIC
+xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
+STAGE 4: BELARUSIAN
+xlʲˈɛp > xlʲˈep	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+xlʲˈep		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>BELARUSIAN: /xaɫˈodnɨ/ <халодны> (10 changes)

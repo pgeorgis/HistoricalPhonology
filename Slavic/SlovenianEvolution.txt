@@ -1,4 +1,4 @@
-SLOVENIAN: 68.4% [52/76] (average 5.5 changes)
+SLOVENIAN: 68.8% [53/77] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -951,6 +951,21 @@ STAGE 1: SLOVENIAN
 ûːxo > uːxóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 uːxóː > uxóː	Loss of vowel length distinction in unstressed syllables
 uxóː		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>SLOVENIAN: /xlɛ́p/ <hlȅb> (7 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SLOVENIAN
+xlʲɛ̌b > xlʲěb	/ɛ/ <ě> -> /e/
+xlʲěb > xlʲéb	Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ -> /V́/
+xlʲéb > xlʲɛ́b	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
+xlʲɛ́b > xlʲɛ́p	Final obstruent devoicing
+xlʲɛ́p > xlɛ́p	/nʲ~ɲ, lʲ~ʎ/ merged with /n, l/
+xlɛ́p		Final form
 
 "COLD_2": /xôːldĭnŭ/ <xȏldьnъ>
 	>SLOVENIAN: /xláːdən/ <hlȃdən> (6 changes)

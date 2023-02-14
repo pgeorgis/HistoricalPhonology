@@ -1,4 +1,4 @@
-CROATIAN: 59.3% [48/81] (average 5.1 changes)
+CROATIAN: 59.8% [49/82] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -984,6 +984,20 @@ STAGE 5: STANDARD CROATIAN
 ʋâlk > ʋâwk	/l/ -> /w/ in syllable coda
 ʋâwk > ʋûːk	/Vw/ -> /uː/
 ʋûːk		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>CROATIAN: /xʎêb/ <hljȅb> (5 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: ŠTOKAVIAN
+xlʲɛ̌b > xlʲɛ̂b	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+xlʲɛ̂b > xʎɛ̂b	Palatal fortition: /lʲ/ -> /ʎ/
+STAGE 4: STANDARD CROATIAN
+xʎɛ̂b > xʎêb	Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/
+xʎêb		Final form
 
 "EARTH_1": /zemlʲǎ/ <zemľà>
 	>CROATIAN: /zěmʎa/ <zèmlja> (5 changes)

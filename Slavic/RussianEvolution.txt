@@ -1,4 +1,4 @@
-RUSSIAN: 87.2% [68/78] (average 6.5 changes)
+RUSSIAN: 87.3% [69/79] (average 6.4 changes)
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>RUSSIAN: */ɡɐrˈot/ - /ɡˈorət/ <город>
@@ -931,6 +931,20 @@ vǒlŭ > vˈolŭ	Pitch accent becomes stress accent
 vˈolŭ > vˈol	Loss of weak yers /ĭ, ŭ/ -> ∅
 vˈol > vˈoɫ	Non-palatalized /l/ -> /ɫ/
 vˈoɫ		Final form
+
+"BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
+	>RUSSIAN: /xlʲˈep/ <хлеб> (5 changes)
+xlɛ̌bŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+xlʲɛ̌bŭ > xlʲˈɛbŭ	Pitch accent becomes stress accent
+xlʲˈɛbŭ > xlʲˈɛb	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: NORTHEAST SLAVIC
+xlʲˈɛb > xlʲˈɛp	Final obstruent devoicing
+STAGE 4: RUSSIAN
+xlʲˈɛp > xlʲˈep	/ɛ/ (reflex of CS <ě>) -> /e/
+xlʲˈep		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>RUSSIAN: /xɐɫˈodnɨj/ <холодный> (10 changes)

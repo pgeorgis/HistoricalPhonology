@@ -1,7 +1,7 @@
 from collections import defaultdict
 import os, re
 from operator import lt, gt, le, ge, eq, ne
-from phonTransforms import Syllable, syllabify
+from phonTransforms import Syllable, syllabify, normalize_ipa_ch
 
 def strip_ch(string, to_remove):
     """Removes a set of characters from strings"""
@@ -527,6 +527,7 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
                 if reflex != '':
                     if reflex[0] != '*':
                         phonForms = reflex.split(' / ')[-1].split('~')
+                        phonForms = map(normalize_ipa_ch, phonForms)
                         orthForms = reflex.split(' / ')[0].split('~')
                         test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
     return test_data

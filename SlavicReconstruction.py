@@ -787,11 +787,11 @@ def toSouthwestSlavic(word, **kwargs):
 
     # Loss of palatalization, except medial /lʲ/ and /nʲ/, which are merged with /ʎ, ɲ/
     word.end_rule('palatalization')
-    word.multisub(
-        patterns=['(?<!^)lʲ(?!$)', '(?<!^)nʲ(?!$)'],
-        repls=['ʎ', 'ɲ'],
-        description='Medial /lʲ, nʲ/ are merged with /ʎ, ɲ/'
-    )
+    # word.multisub(
+    #     patterns=['(?<!^)lʲ(?!$)', '(?<!^)nʲ(?!$)'],
+    #     repls=['ʎ', 'ɲ'],
+    #     description='Medial /lʲ, nʲ/ are merged with /ʎ, ɲ/'
+    # )
     word.sub('ʲ', '', description='Loss of palatalization')
 
     # /ʣ/ -> /z/

@@ -764,18 +764,7 @@ def toMacedonian(word, **kwargs):
         description='/x/ lost or merged with /v/')
 
     # Stress becomes fixed on penultimate syllable in 2-syllabic words, antepenultimate in 3-syllabic words
-    word.count_syllables()
-    for n_syl, target_syl, descr in zip(
-        [1, 2, 3], 
-        [0, -2, -3],
-        [ 
-            'Stress added to unaccented words',
-            'Stress fixed on penultimate syllable in bisyllabic words',
-            'Stress fixed on antepenultimate syllable in trisyllabic words'
-        ]
-        ):
-        if word.n_syl == n_syl:
-            word.transform(shiftStress, n_syl=target_syl, description=descr)
+    word.transform(shiftStress, n_syl=-3, description='Stress fixed on antepenultimate syllable')
 
     # Mid vowels vowels -> closed
     word.multisub(

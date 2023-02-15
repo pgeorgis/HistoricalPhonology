@@ -785,13 +785,14 @@ def toSouthwestSlavic(word, **kwargs):
     # type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ə/')
 
-    # Loss of palatalization except /lʲ, nʲ/
+    # Loss of palatalization, except medial /lʲ/ and /nʲ/, which are merged with /ʎ, ɲ/
     word.end_rule('palatalization')
     word.multisub(
-        patterns=['(?<![ln])ʲ', '(?<=[ln])ʲ$'], 
-        repls=['', ''], 
-        description='Loss of palatalization except medial /lʲ, nʲ/'
+        patterns=['(?<!^)lʲ(?!$)', '(?<!^)nʲ(?!$)'],
+        repls=['ʎ', 'ɲ'],
+        description='Medial /lʲ, nʲ/ are merged with /ʎ, ɲ/'
     )
+    word.sub('ʲ', '', description='Loss of palatalization')
 
     # /ʣ/ -> /z/
     word.sub('ʣ', 'z')
@@ -962,9 +963,12 @@ def toShtokavian(word, regions=[], **kwargs):
     word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
     word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
-    # Palatal fortition: /lʲ, nʲ/ -> /ʎ, ɲ/
-    word.sub('lʲ', 'ʎ', description='Palatal fortition: /lʲ/ -> /ʎ/')
-    word.sub('nʲ', 'ɲ', description='Palatal fortition: /nʲ/ -> /ɲ/')
+    # /lj, nj/ sequences will be merged with /ʎ, ɲ/
+    word.set_rule(
+        patterns=['lj', 'nj'],
+        repls=['ʎ', 'ɲ'],
+        description='/lj, nj/ sequences merged with /ʎ, ɲ/'
+    ) 
 
     return word
 

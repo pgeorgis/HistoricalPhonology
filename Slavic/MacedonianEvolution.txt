@@ -1,4 +1,4 @@
-MACEDONIAN: 69.7% [53/76] (average 5.6 changes)
+MACEDONIAN: 72.4% [55/76] (average 5.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -91,17 +91,6 @@ STAGE 4: MACEDONIAN
 ezʲˈik > ezˈik	Loss of palatalization
 ezˈik > ˈezik	Stress fixed on antepenultimate syllable
 ˈezik		Final form
-
-"KING_1": /kǒːrʎŭ/ <kõrľь>
-	>MACEDONIAN: */krˈaʎ/ - /krˈal/ <крал>
-kǒːrʎŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-krǎːʎ > krˈaːʎ	Pitch accent becomes stress accent
-krˈaːʎ > krˈaʎ	Loss of vowel length
-krˈaʎ		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>MACEDONIAN: */krˈof/ - /kˈr̩f/ <крв>
@@ -309,18 +298,6 @@ STAGE 4: MACEDONIAN
 zʲelʲˈen > zelˈen	Loss of palatalization
 zelˈen > zˈelen	Stress fixed on antepenultimate syllable
 zˈelen		Final form
-
-"EARTH_1": /zemʎǎ/ <zemľà>
-	>MACEDONIAN: */zˈemʎa/ - /zˈemʲa/ <земја>
-zemʎǎ		Etymon
-STAGE 1: COMMON SLAVIC
-zemʎǎ > zʲemʎǎ	Palatalization before front vowels
-STAGE 2: SOUTHEAST SLAVIC
-zʲemʎǎ > zʲemʎˈa	Pitch accent becomes stress accent
-STAGE 3: MACEDONIAN
-zʲemʎˈa > zemʎˈa	Loss of palatalization
-zemʎˈa > zˈemʎa	Stress fixed on antepenultimate syllable
-zˈemʎa		Final form
 
 "BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
 	>MACEDONIAN: */zvˈer/ - /ʣvˈer/ <ѕвер>
@@ -556,6 +533,19 @@ STAGE 4: MACEDONIAN
 kˈorʲɛnʲ > kˈorɛn	Loss of palatalization
 kˈorɛn > kˈoren	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 kˈoren		Final form
+
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>MACEDONIAN: /krˈal/ <крал> (5 changes)
+kǒːrʎŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+krǎːʎ > krˈaːʎ	Pitch accent becomes stress accent
+krˈaːʎ > krˈaʎ	Loss of vowel length
+STAGE 3: MACEDONIAN
+krˈaʎ > krˈal	Loss of palatalization
+krˈal		Final form
 
 "COW_1": /koˀrva/ <kőrva>
 	>MACEDONIAN: /krˈava/ <крава> (4 changes)
@@ -989,6 +979,18 @@ xlʲˈɛp > xlˈɛp	Loss of palatalization
 xlˈɛp > lˈɛp	/x/ lost or merged with /v/
 lˈɛp > lˈep	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 lˈep		Final form
+
+"EARTH_1": /zemʎǎ/ <zemľà>
+	>MACEDONIAN: /zˈemja/ <земја> (5 changes)
+zemʎǎ		Etymon
+STAGE 1: COMMON SLAVIC
+zemʎǎ > zʲemʎǎ	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+zʲemʎǎ > zʲemʎˈa	Pitch accent becomes stress accent
+STAGE 3: MACEDONIAN
+zʲemʎˈa > zemjˈa	Loss of palatalization
+zemjˈa > zˈemja	Stress fixed on antepenultimate syllable
+zˈemja		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>MACEDONIAN: /ʒˈena/ <жена> (2 changes)

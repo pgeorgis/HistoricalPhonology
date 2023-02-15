@@ -752,8 +752,8 @@ def toMacedonian(word, **kwargs):
     # Loss of palatalization
     word.end_rule('palatalization')
     word.multisub(
-        patterns=['ʲ'],
-        repls=[''],
+        patterns=['ʲ', r'(^|[aeɛiɨɤoɔu])ʎ', 'ʎ'],
+        repls=['', r'\1l', 'j'],
         description='Loss of palatalization'
     )
 
@@ -785,13 +785,8 @@ def toSouthwestSlavic(word, **kwargs):
     # type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ə/')
 
-    # Loss of palatalization, except medial /lʲ/ and /nʲ/, which are merged with /ʎ, ɲ/
+    # Loss of palatalization
     word.end_rule('palatalization')
-    # word.multisub(
-    #     patterns=['(?<!^)lʲ(?!$)', '(?<!^)nʲ(?!$)'],
-    #     repls=['ʎ', 'ɲ'],
-    #     description='Medial /lʲ, nʲ/ are merged with /ʎ, ɲ/'
-    # )
     word.sub('ʲ', '', description='Loss of palatalization')
 
     # /ʣ/ -> /z/

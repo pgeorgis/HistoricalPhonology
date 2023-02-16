@@ -958,9 +958,9 @@ def toShtokavian(word, regions=[], **kwargs):
     word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
     word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
-    # /lj, nj/ sequences will be merged with /ʎ, ɲ/
+    # /lj, nj/ sequences will be merged with /ʎ, ɲ/ if not part of a long diphthong
     word.set_rule(
-        patterns=['lj', 'nj'],
+        patterns=['(?<!^)lj(?!e[̀́̂̌]?ː)', '(?<!^)nj(?!e[̀́̂̌]?ː)'],
         repls=['ʎ', 'ɲ'],
         description='/lj, nj/ sequences merged with /ʎ, ɲ/'
     ) 

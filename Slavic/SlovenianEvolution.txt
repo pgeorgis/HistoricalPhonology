@@ -1,4 +1,4 @@
-SLOVENIAN: 69.2% [54/78] (average 5.5 changes)
+SLOVENIAN: 69.2% [54/78] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -533,16 +533,17 @@ krǎːʋa > kràːʋa	Old acute (rising) accent becomes long low pitch accent 
 kràːʋa		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
-	>SLOVENIAN: /kóːst/ <kọ̑st> (4 changes)
+	>SLOVENIAN: /kóːst/ <kọ̑st> (5 changes)
 kôstĭ		Etymon
 STAGE 1: COMMON SLAVIC
 kôstĭ > kôstʲĭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 kôstʲĭ > kôstʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHWEST SLAVIC
-kôstʲ > kôst	Loss of palatalization
+kôstʲ > kôːstʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+kôːstʲ > kôːst	Loss of palatalization
 STAGE 4: SLOVENIAN
-kôst > kóːst	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+kôːst > kóːst	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 kóːst		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
@@ -589,16 +590,17 @@ STAGE 4: SLOVENIAN
 ʦʋéːt		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
-	>SLOVENIAN: /léːt/ <lẹ̑d> (5 changes)
+	>SLOVENIAN: /léːt/ <lẹ̑d> (6 changes)
 lêdŭ		Etymon
 STAGE 1: COMMON SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHWEST SLAVIC
-lʲêd > lêd	Loss of palatalization
+lʲêd > lʲêːd	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+lʲêːd > lêːd	Loss of palatalization
 STAGE 4: SLOVENIAN
-lêd > léːd	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+lêːd > léːd	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 léːd > léːt	Final obstruent devoicing
 léːt		Final form
 
@@ -715,13 +717,15 @@ ràːlo > ràːlɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in postton
 ràːlɔ		Final form
 
 "GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>SLOVENIAN: /ráːst/ <rȃst> (3 changes)
+	>SLOVENIAN: /ráːst/ <rȃst> (4 changes)
 ôrstŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
 râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVENIAN
-râst > ráːst	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+STAGE 2: SOUTHWEST SLAVIC
+râst > râːst	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+STAGE 3: SLOVENIAN
+râːst > ráːst	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 ráːst		Final form
 
 "EIGHT_1": /ǒsmĭ/ <òsmь>
@@ -807,12 +811,14 @@ reːkǎ > rèːka	Short neoacute (rising) accent becomes long low pitch accent
 rèːka		Final form
 
 "HORN_1": /rôɡŭ/ <rȍgъ>
-	>SLOVENIAN: /róːk/ <rọ̑g> (3 changes)
+	>SLOVENIAN: /róːk/ <rọ̑g> (4 changes)
 rôɡŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVENIAN
-rôɡ > róːɡ	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+STAGE 2: SOUTHWEST SLAVIC
+rôɡ > rôːɡ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+STAGE 3: SLOVENIAN
+rôːɡ > róːɡ	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 róːɡ > róːk	Final obstruent devoicing
 róːk		Final form
 
@@ -871,16 +877,17 @@ snéːɡ > snéːk	Final obstruent devoicing
 snéːk		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
-	>SLOVENIAN: /sóːu̯/ <sọ̑ł> (5 changes)
+	>SLOVENIAN: /sóːu̯/ <sọ̑ł> (6 changes)
 sôlĭ		Etymon
 STAGE 1: COMMON SLAVIC
 sôlĭ > sôlʲĭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHWEST SLAVIC
-sôlʲ > sôl	Loss of palatalization
+sôlʲ > sôːlʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+sôːlʲ > sôːl	Loss of palatalization
 STAGE 4: SLOVENIAN
-sôl > sóːl	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+sôːl > sóːl	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 sóːl > sóːu̯	/l/ vocalizes to /u̯/ in syllable coda
 sóːu̯		Final form
 

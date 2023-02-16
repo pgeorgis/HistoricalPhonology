@@ -619,7 +619,7 @@ def toSouthSlavic(word, **kwargs):
     # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
         word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
-   
+
    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
     word.multisub(
         patterns=[
@@ -777,6 +777,11 @@ def toMacedonian(word, **kwargs):
 
 def toSouthwestSlavic(word, **kwargs):
     word.set_stage('Southwest Slavic')
+
+    word.count_syllables()
+    if word.accent == 'SHORT' and word.n_syl == 1:
+        word.sub(r'([aeɛioɔu][̀́̂̌])(?!ː)', r'\1ː', description='Proto-Slavic falling accents merge as circumflex in monosyllabic words')
+        word.accent = 'CIRCUMFLEX'
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')

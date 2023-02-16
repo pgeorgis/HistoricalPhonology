@@ -1,4 +1,4 @@
-CROATIAN: 66.3% [55/83] (average 5.2 changes)
+CROATIAN: 71.1% [59/83] (average 5.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -139,17 +139,6 @@ STAGE 4: ŠTOKAVIAN
 krǎːʋa > krâːʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 krâːʋa		Final form
 
-"BONE_1": /kôstĭ/ <kȍstь>
-	>CROATIAN: */kôst/ - /kôːst/ <kȏst>
-kôstĭ		Etymon
-STAGE 1: COMMON SLAVIC
-kôstĭ > kôstʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-kôstʲĭ > kôstʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-kôstʲ > kôst	Loss of palatalization
-kôst		Final form
-
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>CROATIAN: */krâʋ/ - /kr̩̂ːʋ/ <kȓv>
 krŭ̂vĭ		Etymon
@@ -164,17 +153,6 @@ krə̂v > krə̂ʋ	/v/ -> /ʋ/
 STAGE 4: ŠTOKAVIAN
 krə̂ʋ > krâʋ	Strong yer reflex /ə/ -> /a/
 krâʋ		Final form
-
-"ICE_1": /lêdŭ/ <lȅdъ>
-	>CROATIAN: */lêd/ - /lêːd/ <lȇd>
-lêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lêdŭ > lʲêdŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-lʲêd > lêd	Loss of palatalization
-lêd		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>CROATIAN: */mljěːko/ - /mljěːko/ <mlijéko>
@@ -238,14 +216,6 @@ STAGE 3: ŠTOKAVIAN
 rǎːlo > râːlo	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 râːlo		Final form
 
-"GROWTH_1": /ôrstŭ/ <ȍrstъ>
-	>CROATIAN: */râst/ - /râːst/ <rȃst>
-ôrstŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
-râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
-râst		Final form
-
 "FULL_1": /pĭˀlnŭ/ <pь̋lnъ>
 	>CROATIAN: */pûːn/ - /pûn/ <pȕn>
 pĭˀlnŭ		Etymon
@@ -279,13 +249,6 @@ STAGE 4: ŠTOKAVIAN
 pə́ːrst > páːrst	Strong yer reflex /ə/ -> /a/
 páːrst		Final form
 
-"HORN_1": /rôɡŭ/ <rȍgъ>
-	>CROATIAN: */rôɡ/ - /rôːɡ/ <rȏg>
-rôɡŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
-rôɡ		Final form
-
 "SALT_1": /sôlĭ/ <sȍlь>
 	>CROATIAN: */sûː/ - /sôːl/ <sȏl>
 sôlĭ		Etymon
@@ -294,10 +257,11 @@ sôlĭ > sôlʲĭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHWEST SLAVIC
-sôlʲ > sôl	Loss of palatalization
+sôlʲ > sôːlʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+sôːlʲ > sôːl	Loss of palatalization
 STAGE 4: STANDARD CROATIAN
-sôl > sôw	/l/ -> /w/ in syllable coda
-sôw > sûː	/Vw/ -> /uː/
+sôːl > sôːw	/l/ -> /w/ in syllable coda
+sôːw > sûː	/Vw/ -> /uː/
 sûː		Final form
 
 "CALF_1": /telẽ̌/ <telę̀>
@@ -561,6 +525,18 @@ STAGE 2: ŠTOKAVIAN
 krǎːʎ > krâːʎ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 krâːʎ		Final form
 
+"BONE_1": /kôstĭ/ <kȍstь>
+	>CROATIAN: /kôːst/ <kȏst> (4 changes)
+kôstĭ		Etymon
+STAGE 1: COMMON SLAVIC
+kôstĭ > kôstʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+kôstʲĭ > kôstʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+kôstʲ > kôːstʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+kôːstʲ > kôːst	Loss of palatalization
+kôːst		Final form
+
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>CROATIAN: /krǐːlo/ <krílo> (5 changes)
 kriːdlǒ		Etymon
@@ -590,6 +566,18 @@ STAGE 3: SOUTHWEST SLAVIC
 STAGE 4: STANDARD CROATIAN
 ʦʋɛ̂ːt > ʦʋjêːt	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 ʦʋjêːt		Final form
+
+"ICE_1": /lêdŭ/ <lȅdъ>
+	>CROATIAN: /lêːd/ <lȇd> (4 changes)
+lêdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+lʲêd > lʲêːd	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+lʲêːd > lêːd	Loss of palatalization
+lêːd		Final form
 
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>CROATIAN: /ljêto/ <ljȅto> (4 changes)
@@ -697,6 +685,16 @@ STAGE 4: ŠTOKAVIAN
 lâkət > lâkat	Strong yer reflex /ə/ -> /a/
 lâkat		Final form
 
+"GROWTH_1": /ôrstŭ/ <ȍrstъ>
+	>CROATIAN: /râːst/ <rȃst> (3 changes)
+ôrstŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ôrstŭ > râstŭ	Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/
+râstŭ > râst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+râst > râːst	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+râːst		Final form
+
 "EIGHT_1": /ǒsmĭ/ <òsmь>
 	>CROATIAN: /ôsam/ <ȍsam> (5 changes)
 ǒsmĭ		Etymon
@@ -780,6 +778,15 @@ rɛːkâ > rɛ̌ːka	Neo-Štokavian shift: non-initial accents are retracted an
 STAGE 4: STANDARD CROATIAN
 rɛ̌ːka > rjěːka	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 rjěːka		Final form
+
+"HORN_1": /rôɡŭ/ <rȍgъ>
+	>CROATIAN: /rôːɡ/ <rȏg> (2 changes)
+rôɡŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHWEST SLAVIC
+rôɡ > rôːɡ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+rôːɡ		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>CROATIAN: /rǔːka/ <rúka> (3 changes)

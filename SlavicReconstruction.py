@@ -258,7 +258,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 
@@ -651,6 +651,9 @@ def toSouthSlavic(word, **kwargs):
 
     # Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
+    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
 
     # Simplification of consonant clusters
     # /tl, dl/ -> /l/

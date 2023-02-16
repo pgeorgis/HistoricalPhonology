@@ -1,4 +1,4 @@
-BELARUSIAN: 79.0% [64/81] (average 6.8 changes)
+BELARUSIAN: 79.3% [65/82] (average 6.7 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -677,6 +677,19 @@ mʲˈẽso > mʲˈæso	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: BELARUSIAN
 mʲˈæso > mʲˈæsa	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 mʲˈæsa		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>BELARUSIAN: /mʲˈesta/ <места> (5 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲɛ̌sto > mʲˈɛsto	Pitch accent becomes stress accent
+STAGE 3: BELARUSIAN
+mʲˈɛsto > mʲˈesto	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+mʲˈesto > mʲˈesta	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+mʲˈesta		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
 	>BELARUSIAN: /mˈora/ <мора> (3 changes)

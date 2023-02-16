@@ -1,4 +1,4 @@
-CROATIAN: 65.9% [54/82] (average 5.3 changes)
+CROATIAN: 66.3% [55/83] (average 5.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -644,6 +644,20 @@ mʲẽ̂ːso > mẽ̂ːso	Loss of palatalization
 STAGE 3: ŠTOKAVIAN
 mẽ̂ːso > mêːso	Denasalization: /ẽ/ -> /eː/
 mêːso		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>CROATIAN: /mjêsto/ <mjȅsto> (5 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: SOUTHWEST SLAVIC
+mʲɛ̌sto > mɛ̌sto	Loss of palatalization
+STAGE 3: ŠTOKAVIAN
+mɛ̌sto > mɛ̂sto	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+STAGE 4: STANDARD CROATIAN
+mɛ̂sto > mjêsto	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
+mjêsto		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>CROATIAN: /nôːʨ/ <nȏć> (4 changes)

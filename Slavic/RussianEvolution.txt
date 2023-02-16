@@ -1,4 +1,4 @@
-RUSSIAN: 87.3% [69/79] (average 6.5 changes)
+RUSSIAN: 87.5% [70/80] (average 6.4 changes)
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>RUSSIAN: */ɡɐrˈot/ - /ɡˈorət/ <город>
@@ -560,6 +560,19 @@ STAGE 3: RUSSIAN
 mʲˈæso > mʲˈaso	/æ/ backed to /a/ if not surrounded by palatals on both sides
 mʲˈaso > mʲˈasə	Unstressed vowel reduction
 mʲˈasə		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>RUSSIAN: /mʲˈestə/ <место> (5 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲɛ̌sto > mʲˈɛsto	Pitch accent becomes stress accent
+STAGE 3: RUSSIAN
+mʲˈɛsto > mʲˈesto	/ɛ/ (reflex of CS <ě>) -> /e/
+mʲˈesto > mʲˈestə	Unstressed vowel reduction
+mʲˈestə		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
 	>RUSSIAN: /mˈorʲe/ <море> (1 changes)

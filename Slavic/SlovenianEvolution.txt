@@ -1,4 +1,4 @@
-SLOVENIAN: 68.8% [53/77] (average 5.5 changes)
+SLOVENIAN: 69.2% [54/78] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -656,6 +656,20 @@ mẽ̂ːso > mêːso	Vowel denasalization: /ẽ/ -> /eː/
 mêːso > meːsóː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/
 meːsóː > mesóː	Loss of vowel length distinction in unstressed syllables
 mesóː		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>SLOVENIAN: /mèːstɔ/ <mẹ́sto> (6 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: SOUTHWEST SLAVIC
+mʲɛ̌sto > mɛ̌sto	Loss of palatalization
+STAGE 3: SLOVENIAN
+mɛ̌sto > město	/ɛ/ <ě> -> /e/
+město > mèːsto	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+mèːsto > mèːstɔ	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+mèːstɔ		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>SLOVENIAN: /nóːʧ/ <nọ̑č> (5 changes)

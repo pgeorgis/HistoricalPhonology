@@ -1,4 +1,4 @@
-MACEDONIAN: 72.4% [55/76] (average 5.7 changes)
+MACEDONIAN: 72.7% [56/77] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧlˈovek/ - /ʧˈovek/ <човек>
@@ -679,6 +679,19 @@ STAGE 3: MACEDONIAN
 mʲesˈo > mesˈo	Loss of palatalization
 mesˈo > mˈeso	Stress fixed on antepenultimate syllable
 mˈeso		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>MACEDONIAN: /mˈesto/ <место> (5 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+mʲɛ̌sto > mʲˈɛsto	Pitch accent becomes stress accent
+STAGE 3: MACEDONIAN
+mʲˈɛsto > mˈɛsto	Loss of palatalization
+mˈɛsto > mˈesto	Mid vowels close: /ɛ, ɔ/ -> /e, o/
+mˈesto		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
 	>MACEDONIAN: /mˈore/ <море> (2 changes)

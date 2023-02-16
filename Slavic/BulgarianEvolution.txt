@@ -1,4 +1,4 @@
-BULGARIAN: 69.5% [57/82] (average 6.5 changes)
+BULGARIAN: 69.9% [58/83] (average 6.4 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
@@ -699,6 +699,18 @@ STAGE 3: BULGARIAN
 mʲesˈo > mesˈo	Loss of palatalization except before stressed yat <ě> or /j/
 mesˈo > mɛsˈɔ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 mɛsˈɔ		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>BULGARIAN: /mʲˈasto/ <място> (4 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+mʲɛ̌sto > mʲˈɛsto	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+mʲˈɛsto > mʲˈasto	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+mʲˈasto		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>BULGARIAN: /nˈɔʃt/ <нощ> (7 changes)

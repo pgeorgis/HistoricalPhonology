@@ -1,4 +1,4 @@
-UKRAINIAN: 63.0% [51/81] (average 7.6 changes)
+UKRAINIAN: 63.4% [52/82] (average 7.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>UKRAINIAN: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік>
@@ -892,6 +892,19 @@ mʲˈæso > mjˈæso	Palatalized labials /Bʲ/ -> /Bj/
 mjˈæso > mjˈæsɔ	/o/ -> /ɔ/
 mjˈæsɔ > mjˈɑsɔ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
 mjˈɑsɔ		Final form
+
+"PLACE_1": /mɛˀsto/ <mě̀sto>
+	>UKRAINIAN: /mʲˈistɔ/ <місто> (5 changes)
+mɛˀsto		Etymon
+STAGE 1: COMMON SLAVIC
+mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
+mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲɛ̌sto > mʲˈɛsto	Pitch accent becomes stress accent
+STAGE 3: UKRAINIAN
+mʲˈɛsto > mʲˈisto	/ɛ/ (reflex of CS <ě>) -> /i/
+mʲˈisto > mʲˈistɔ	/o/ -> /ɔ/
+mʲˈistɔ		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
 	>UKRAINIAN: /mˈɔrɛ/ <море> (3 changes)

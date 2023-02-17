@@ -1349,7 +1349,7 @@ def toPolish(word, **kwargs):
     word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
     # /lʲ/ -> /l/
-    word.sub('lʲ', 'l', description='/lʲ/ -> /l/')
+    word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')
 
     # Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')

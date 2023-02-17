@@ -1,4 +1,4 @@
-CZECH: 67.1% [55/82] (average 7.1 changes)
+CZECH: 68.3% [56/82] (average 7.0 changes)
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
 	>CZECH: */dˈl̩ɦiː/ - /dlˈou̯ɦiː/ <dlouhý>
@@ -275,16 +275,6 @@ rˈox > rˈoːx	Czech vowel length conditioned by syllable structure and morphol
 rˈoːx > rˈʊ̯ox	/oː/ diphthongizes to /ʊ̯o/
 rˈʊ̯ox > rˈuːx	Monophthongization: /ʊ̯o/ -> /uː/
 rˈuːx		Final form
-
-"HAND_1": /rõːkǎ/ <rǭkà>
-	>CZECH: */rˈuːka/ - /rˈuka/ <ruka>
-rõːkǎ		Etymon
-STAGE 1: CZECH-SLOVAK
-rõːkǎ > ruːkǎ	Vowel denasalization: /õ/ -> /u/
-STAGE 2: CZECH
-ruːkǎ > ruːka	Loss of other pitch accents
-ruːka > rˈuːka	Stress fixed on first syllable
-rˈuːka		Final form
 
 "SEVEN_1": /sědmĭ/ <sèdmь>
 	>CZECH: */sˈɛdɛm/ - /sˈɛdm̩/ <sedm>
@@ -930,6 +920,16 @@ rʲɛːka > rʲˈɛːka	Stress fixed on first syllable
 rʲˈɛːka > r̝ˈɛːka	/rʲ/ -> /r̝/
 r̝ˈɛːka > r̝ˈɛka	Reflex of yat /ɛː/ -> /ɛ/
 r̝ˈɛka		Final form
+
+"HAND_1": /rõːkǎ/ <rǭkà>
+	>CZECH: /rˈuka/ <ruka> (3 changes)
+rõːkǎ		Etymon
+STAGE 1: CZECH-SLOVAK
+rõːkǎ > rukǎ	Vowel denasalization: /õ/ -> /u/
+STAGE 2: CZECH
+rukǎ > ruka	Loss of other pitch accents
+ruka > rˈuka	Stress fixed on first syllable
+rˈuka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>CZECH: /rˈɪba/ <ryba> (4 changes)

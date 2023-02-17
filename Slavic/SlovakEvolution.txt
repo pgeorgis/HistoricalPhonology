@@ -1,4 +1,4 @@
-SLOVAK: 69.5% [57/82] (average 7.6 changes)
+SLOVAK: 70.7% [58/82] (average 7.5 changes)
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>SLOVAK: */jˈɛɟin/ - /jˈɛdɛn/ <jeden>
@@ -221,16 +221,6 @@ pʲerst > pʲˈerst	Stress fixed on first syllable
 pʲˈerst > pˈerst	Loss of palatalization elsewhere
 pˈerst > pˈɛrst	/e/ -> /ɛ/
 pˈɛrst		Final form
-
-"HAND_1": /rõːkǎ/ <rǭkà>
-	>SLOVAK: */rˈuːka/ - /rˈuka/ <ruka>
-rõːkǎ		Etymon
-STAGE 1: CZECH-SLOVAK
-rõːkǎ > ruːkǎ	Vowel denasalization: /õ/ -> /u/
-STAGE 2: SLOVAK
-ruːkǎ > ruːka	Pitch accents are lost (neoacute: vowel length preserved)
-ruːka > rˈuːka	Stress fixed on first syllable
-rˈuːka		Final form
 
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>SLOVAK: */sʧˈascjɛ/ - /ʃcˈascɪ̯ɛ/ <šťastie>
@@ -944,6 +934,16 @@ rôx > rox	Pitch accents are lost
 rox > rˈox	Stress fixed on first syllable
 rˈox > rˈɔx	/o/ -> /ɔ/
 rˈɔx		Final form
+
+"HAND_1": /rõːkǎ/ <rǭkà>
+	>SLOVAK: /rˈuka/ <ruka> (3 changes)
+rõːkǎ		Etymon
+STAGE 1: CZECH-SLOVAK
+rõːkǎ > rukǎ	Vowel denasalization: /õ/ -> /u/
+STAGE 2: SLOVAK
+rukǎ > ruka	Pitch accents are lost (neoacute: vowel length preserved)
+ruka > rˈuka	Stress fixed on first syllable
+rˈuka		Final form
 
 "FISH_1": /rɨ̌ba/ <rỳba>
 	>SLOVAK: /rˈiba/ <ryba> (3 changes)

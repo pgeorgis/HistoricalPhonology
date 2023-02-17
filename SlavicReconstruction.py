@@ -1107,7 +1107,7 @@ def toCzechSlovak(word, **kwargs):
 
     # Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
-    word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
+    word.sub('õː?', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
     # Strong yers /ĭ, ŭ/ -> /e/
     # type='ALL' because weak yers were already lost

@@ -1296,7 +1296,7 @@ def toSlovak(word, **kwargs):
     word.sub('l(?!ˈ?[iɪeɛ])', 'ɫ', description='/l/ darkening')
 
     # /v/ -> /ʋ/
-    word.sub('v', 'ʋ', description='/v/ -> /ʋ/')
+    word.sub('v(?![pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ -> /ʋ/')
 
     # Lenition of certain stops/affricates before another stop
     # /p/ -> /f~v/

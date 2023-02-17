@@ -1261,13 +1261,13 @@ def toSlovak(word, **kwargs):
     word.sub('dʲ', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/')
     word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
 
-    # Pitch accent turns into vowel length contrast
-    if word.accent == 'NEOACUTE':
-        word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
-        # unless there is already a long vowel in following syllable, or unless the accented syllable is final
+    # # Pitch accent turns into vowel length contrast
+    # if word.accent == 'NEOACUTE':
+    #     word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
+    #     # unless there is already a long vowel in following syllable, or unless the accented syllable is final
 
     # Loss of pitch accent
-    word.sub('[̂̌́]ː?', '', description='Other pitch accents are lost')
+    word.sub('[̂̌́]ː?', '', description='Pitch accents are lost')
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 

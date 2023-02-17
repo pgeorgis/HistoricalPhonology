@@ -1,4 +1,4 @@
-SLOVAK: 64.6% [53/82] (average 7.6 changes)
+SLOVAK: 67.1% [55/82] (average 7.7 changes)
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>SLOVAK: */jˈɛɟin/ - /jˈɛdɛn/ <jeden>
@@ -254,21 +254,6 @@ ruːkǎ > ruːka	Pitch accents are lost
 ruːka > rˈuːka	Stress fixed on first syllable
 rˈuːka		Final form
 
-"SALT_1": /sôlĭ/ <sȍlь>
-	>SLOVAK: */sˈɔɫ/ - /sˈɔʎ/ <soľ>
-sôlĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sôlĭ > sôlʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SLOVAK
-sôlʲ > solʲ	Pitch accents are lost
-solʲ > sˈolʲ	Stress fixed on first syllable
-sˈolʲ > sˈol	Loss of palatalization elsewhere
-sˈol > sˈoɫ	/l/ darkening
-sˈoɫ > sˈɔɫ	/o/ -> /ɔ/
-sˈɔɫ		Final form
-
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>SLOVAK: */sʧˈascjɛ/ - /ʃcˈascɪ̯ɛ/ <šťastie>
 sŭʧẽ̂ːstĭje		Etymon
@@ -325,23 +310,6 @@ sʲerʦʲe > sʲˈerʦʲe	Stress fixed on first syllable
 sʲˈerʦʲe > sˈerʦe	Loss of palatalization elsewhere
 sˈerʦe > sˈɛrʦɛ	/e/ -> /ɛ/
 sˈɛrʦɛ		Final form
-
-"CALF_1": /telẽ̌/ <telę̀>
-	>SLOVAK: */cˈɛɫa/ - /cˈɛʎa/ <teľa>
-telẽ̌		Etymon
-STAGE 1: COMMON SLAVIC
-telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
-STAGE 2: CZECH-SLOVAK
-tʲelʲẽ̌ > tʲelʲæ̌	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: SLOVAK
-tʲelʲæ̌ > celʲæ̌	Palatalization strengthening: /tʲ/ -> /c/
-celʲæ̌ > celʲæ	Pitch accents are lost
-celʲæ > cˈelʲæ	Stress fixed on first syllable
-cˈelʲæ > cˈelæ	Loss of palatalization elsewhere
-cˈelæ > cˈeɫæ	/l/ darkening
-cˈeɫæ > cˈeɫa	/æ/ merged with /a/ except after labials
-cˈeɫa > cˈɛɫa	/e/ -> /ɛ/
-cˈɛɫa		Final form
 
 "BODY_1": /tɛ̂ːlo/ <tě̑lo>
 	>SLOVAK: */cɪ̯ˈɛɫɔ/ - /cˈɛɫɔ/ <telo>
@@ -1038,6 +1006,20 @@ sʲɲɛx > sʲɲˈɛx	Stress fixed on first syllable
 sʲɲˈɛx > sɲˈɛx	Loss of palatalization elsewhere
 sɲˈɛx		Final form
 
+"SALT_1": /sôlĭ/ <sȍlь>
+	>SLOVAK: /sˈɔʎ/ <soľ> (6 changes)
+sôlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sôlĭ > sôlʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SLOVAK
+sôlʲ > solʲ	Pitch accents are lost
+solʲ > sˈolʲ	Stress fixed on first syllable
+sˈolʲ > sˈoʎ	/lʲ/ -> /ʎ/ word finally and before /æ/
+sˈoʎ > sˈɔʎ	/o/ -> /ɔ/
+sˈɔʎ		Final form
+
 "OLD_1": /staˀrŭjĭ/ <sta̋rъjь>
 	>SLOVAK: /stˈariː/ <starý> (6 changes)
 staˀrŭjĭ		Etymon
@@ -1065,6 +1047,22 @@ STAGE 3: SLOVAK
 sûːxiː > suxiː	Pitch accents are lost
 suxiː > sˈuxiː	Stress fixed on first syllable
 sˈuxiː		Final form
+
+"CALF_1": /telẽ̌/ <telę̀>
+	>SLOVAK: /cˈɛʎa/ <teľa> (8 changes)
+telẽ̌		Etymon
+STAGE 1: COMMON SLAVIC
+telẽ̌ > tʲelʲẽ̌	Palatalization before front vowels
+STAGE 2: CZECH-SLOVAK
+tʲelʲẽ̌ > tʲelʲæ̌	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: SLOVAK
+tʲelʲæ̌ > celʲæ̌	Palatalization strengthening: /tʲ/ -> /c/
+celʲæ̌ > celʲæ	Pitch accents are lost
+celʲæ > cˈelʲæ	Stress fixed on first syllable
+cˈelʲæ > cˈeʎæ	/lʲ/ -> /ʎ/ word finally and before /æ/
+cˈeʎæ > cˈeʎa	/æ/ merged with /a/ except after labials
+cˈeʎa > cˈɛʎa	/e/ -> /ɛ/
+cˈɛʎa		Final form
 
 "WARM_2": /těplŭjĭ/ <tèplъjь>
 	>SLOVAK: /cˈɛpliː/ <teplý> (8 changes)

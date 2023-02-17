@@ -1289,11 +1289,14 @@ def toSlovak(word, **kwargs):
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
+    # /lʲ/ -> /ʎ/ word finally and before /æ/ (why? unsure)
+    word.sub('lʲ(?=$|æ)', 'ʎ', description='/lʲ/ -> /ʎ/ word finally and before /æ/')
+
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     # /l/ -> /ɫ/
-    word.sub('l(?!ˈ?[iɪeɛ])', 'ɫ', description='/l/ darkening')
+    word.sub('l(?!ˈ?[iɪeɛæ])', 'ɫ', description='/l/ darkening')
 
     # /v/ -> /ʋ/
     word.sub('v(?![pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ -> /ʋ/')

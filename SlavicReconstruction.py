@@ -1308,6 +1308,9 @@ def toSlovak(word, **kwargs):
         description='Lenition of certain stops/affricates before another stop'
     )
 
+    # /æ/ merged with /a/ except after labials
+    word.sub(r'(?<![ˈmpbvʋ])(ˈ)?æ', r'\1a', description='/æ/ merged with /a/ except after labials')
+
     # /e, o/ -> /ɛ, ɔ/
     word.sub('e', 'ɛ', description='/e/ -> /ɛ/')
     word.sub('o', 'ɔ', description='/o/ -> /ɔ/')

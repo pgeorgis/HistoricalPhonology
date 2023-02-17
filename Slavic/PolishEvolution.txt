@@ -1,4 +1,4 @@
-POLISH: 71.4% [55/77] (average 7.9 changes)
+POLISH: 72.7% [56/77] (average 7.8 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɨ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -64,32 +64,6 @@ jˈedʲin > jˈeʥin	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ
 jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
 jˈɛʥin		Final form
 
-"CITY_1": /ɡôːrdŭ/ <gôrdъ>
-	>POLISH: */ɡrˈɔt/ - /ɡrˈut/ <gród>
-ɡôːrdŭ		Etymon
-STAGE 1: WEST SLAVIC
-ɡôːrdŭ > ɡrôdŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
-ɡrôdŭ > ɡrôd	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: POLISH
-ɡrôd > ɡrôt	Final obstruent devoicing
-ɡrôt > ɡrot	Loss of pitch accent
-ɡrot > ɡrˈot	Stress fixed on penultimate syllable
-ɡrˈot > ɡrˈɔt	/o/ -> /ɔ/
-ɡrˈɔt		Final form
-
-"KING_1": /kǒːrʎŭ/ <kõrľь>
-	>POLISH: */krˈɔl/ - /krˈul/ <król>
-kǒːrʎŭ		Etymon
-STAGE 1: WEST SLAVIC
-kǒːrʎŭ > krǒʎŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
-krǒʎŭ > krǒʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: POLISH
-krǒʎ > kroʎ	Loss of pitch accent
-kroʎ > krˈoʎ	Stress fixed on penultimate syllable
-krˈoʎ > krˈol	/lʲ, ʎ/ merged with /l/
-krˈol > krˈɔl	/o/ -> /ɔ/
-krˈɔl		Final form
-
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>POLISH: */lˈɔt/ - /lˈut/ <lód>
 lêdŭ		Etymon
@@ -137,7 +111,8 @@ nôːʦĭ > nôːʦ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: POLISH
 nôːʦ > noːʦ	Loss of pitch accent
 noːʦ > nˈoːʦ	Stress fixed on penultimate syllable
-nˈoːʦ > nˈuʦ	Certain long vowels raise: /oː/ -> /u/
+nˈoːʦ > nˈuːʦ	Certain long vowels raise: /oː/ -> /uː/
+nˈuːʦ > nˈuʦ	Loss of vowel length
 nˈuʦ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
@@ -318,6 +293,25 @@ vʲˈaɫk > vʲˈawk	/ɫ/ -> /w/
 vʲˈawk > vjˈawk	Labial Cʲ -> Cj
 vjˈawk		Final form
 
+"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
+	>POLISH: */xwˈudnɨ/ - /xwˈɔdnɨ/ <chłodny>
+xôːldĭnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xôːldʲĭnŭjĭ > xlôːdʲĭnŭjĭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+xlôːdʲĭnŭjĭ > xlôːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+xlôːdʲnŭj > xlôːdnŭj	Regressive palatalization assimilation
+xlôːdnŭj > xlôːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+xlôːdnɨː > xloːdnɨː	Loss of pitch accent
+xloːdnɨː > xlˈoːdnɨː	Stress fixed on penultimate syllable
+xlˈoːdnɨː > xlˈuːdnɨː	Certain long vowels raise: /oː/ -> /uː/
+xlˈuːdnɨː > xlˈudnɨ	Loss of vowel length
+xlˈudnɨ > xɫˈudnɨ	/l/ -> /ɫ/
+xɫˈudnɨ > xwˈudnɨ	/ɫ/ -> /w/
+xwˈudnɨ		Final form
+
 "EARTH_1": /zemʎǎ/ <zemľà>
 	>POLISH: */ʑˈɛmla/ - /ʑˈɛmja/ <ziemia>
 zemʎǎ		Etymon
@@ -364,7 +358,7 @@ bʲˈawɨ > bjˈawɨ	Labial Cʲ -> Cj
 bjˈawɨ		Final form
 
 "GOD_1": /bôːɡŭ/ <bȏgъ>
-	>POLISH: /bˈuk/ <bóg> (5 changes)
+	>POLISH: /bˈuk/ <bóg> (6 changes)
 bôːɡŭ		Etymon
 STAGE 1: WEST SLAVIC
 bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
@@ -372,7 +366,8 @@ STAGE 2: POLISH
 bôːɡ > bôːk	Final obstruent devoicing
 bôːk > boːk	Loss of pitch accent
 boːk > bˈoːk	Stress fixed on penultimate syllable
-bˈoːk > bˈuk	Certain long vowels raise: /oː/ -> /u/
+bˈoːk > bˈuːk	Certain long vowels raise: /oː/ -> /uː/
+bˈuːk > bˈuk	Loss of vowel length
 bˈuk		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
@@ -400,7 +395,7 @@ dêːrvo		Etymon
 STAGE 1: COMMON SLAVIC
 dêːrvo > dʲêːrvo	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-dʲêːrvo > drêːvo	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+dʲêːrvo > drêːvo	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 drêːvo > drʲêːvo	Palatalization before front vowels
 STAGE 3: POLISH
 drʲêːvo > drʲeːvo	Loss of pitch accent
@@ -529,7 +524,7 @@ STAGE 2: POLISH
 STAGE 1: COMMON SLAVIC
 ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: WEST SLAVIC
-ɡolvǎ > ɡlovǎ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+ɡolvǎ > ɡlovǎ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 STAGE 3: POLISH
 ɡlovǎ > ɡlova	Loss of pitch accent
 ɡlova > ɡlˈova	Stress fixed on penultimate syllable
@@ -537,6 +532,20 @@ STAGE 3: POLISH
 ɡɫˈova > ɡwˈova	/ɫ/ -> /w/
 ɡwˈova > ɡwˈɔva	/o/ -> /ɔ/
 ɡwˈɔva		Final form
+
+"CITY_1": /ɡôːrdŭ/ <gôrdъ>
+	>POLISH: /ɡrˈut/ <gród> (7 changes)
+ɡôːrdŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːrdŭ > ɡrôːdŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+ɡrôːdŭ > ɡrôːd	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+ɡrôːd > ɡrôːt	Final obstruent devoicing
+ɡrôːt > ɡroːt	Loss of pitch accent
+ɡroːt > ɡrˈoːt	Stress fixed on penultimate syllable
+ɡrˈoːt > ɡrˈuːt	Certain long vowels raise: /oː/ -> /uː/
+ɡrˈuːt > ɡrˈut	Loss of vowel length
+ɡrˈut		Final form
 
 "STAR_1": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>POLISH: /ɡvjˈazda/ <gwiazda> (5 changes)
@@ -599,13 +608,27 @@ kˈorʲɛnʲ > kˈoʐɛɲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ
 kˈoʐɛɲ > kˈɔʐɛɲ	/o/ -> /ɔ/
 kˈɔʐɛɲ		Final form
 
+"KING_1": /kǒːrʎŭ/ <kõrľь>
+	>POLISH: /krˈul/ <król> (7 changes)
+kǒːrʎŭ		Etymon
+STAGE 1: WEST SLAVIC
+kǒːrʎŭ > krǒːʎŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+krǒːʎŭ > krǒːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+krǒːʎ > kroːʎ	Loss of pitch accent
+kroːʎ > krˈoːʎ	Stress fixed on penultimate syllable
+krˈoːʎ > krˈuːʎ	Certain long vowels raise: /oː/ -> /uː/
+krˈuːʎ > krˈuʎ	Loss of vowel length
+krˈuʎ > krˈul	/lʲ, ʎ/ merged with /l/
+krˈul		Final form
+
 "COW_1": /koˀrva/ <kőrva>
 	>POLISH: /krˈɔva/ <krowa> (5 changes)
 koˀrva		Etymon
 STAGE 1: COMMON SLAVIC
 koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: WEST SLAVIC
-kǒrva > krǒva	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+kǒrva > krǒva	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 STAGE 3: POLISH
 krǒva > krova	Loss of pitch accent
 krova > krˈova	Stress fixed on penultimate syllable
@@ -678,7 +701,7 @@ mɛlkǒ		Etymon
 STAGE 1: COMMON SLAVIC
 mɛlkǒ > mʲɛlkǒ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-mʲɛlkǒ > mlɛːkǒ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+mʲɛlkǒ > mlɛːkǒ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 mlɛːkǒ > mlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: POLISH
 mlʲɛːkǒ > mlʲɛːko	Loss of pitch accent
@@ -732,7 +755,7 @@ mˈɔʐɛ		Final form
 	>POLISH: /ˈɔbwɔk/ <obłok> (7 changes)
 ôbolkŭ		Etymon
 STAGE 1: WEST SLAVIC
-ôbolkŭ > ôblokŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
+ôbolkŭ > ôblokŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 ôblokŭ > ôblok	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
 ôblok > oblok	Loss of pitch accent
@@ -1061,25 +1084,6 @@ xlʲɛ̌p > xlʲɛp	Loss of pitch accent
 xlʲɛp > xlʲˈɛp	Stress fixed on penultimate syllable
 xlʲˈɛp > xlˈɛp	/lʲ, ʎ/ merged with /l/
 xlˈɛp		Final form
-
-"COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
-	>POLISH: /xwˈɔdnɨ/ <chłodny> (11 changes)
-xôːldĭnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-xôːldʲĭnŭjĭ > xlôdʲĭnŭjĭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/
-xlôdʲĭnŭjĭ > xlôdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-xlôdʲnŭj > xlôdnŭj	Regressive palatalization assimilation
-xlôdnŭj > xlôdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: POLISH
-xlôdnɨː > xlodnɨː	Loss of pitch accent
-xlodnɨː > xlˈodnɨː	Stress fixed on penultimate syllable
-xlˈodnɨː > xlˈodnɨ	Loss of vowel length
-xlˈodnɨ > xɫˈodnɨ	/l/ -> /ɫ/
-xɫˈodnɨ > xwˈodnɨ	/ɫ/ -> /w/
-xwˈodnɨ > xwˈɔdnɨ	/o/ -> /ɔ/
-xwˈɔdnɨ		Final form
 
 "GREEN_1": /zelěnŭjĭ/ <zelènъjь>
 	>POLISH: /ʑɛlˈɔnɨ/ <zielony> (11 changes)

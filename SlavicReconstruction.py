@@ -1051,9 +1051,9 @@ def toWestSlavic(word, regions=[], **kwargs):
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
     repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
     if 'Lechitic' in regions:
-        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
-        repls.extend([r'\1\4\2\3\5', r'\1\4\2\3\5'])
-        description='Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVːC/'
+        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
+        repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
+        description='Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/'
     else:
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
@@ -1331,8 +1331,7 @@ def toPolish(word, **kwargs):
 
     # Certain long vowels raise (in modern Polish all but /oː/ merged back with short vowels so not adding unless necessary later)
     # /oː/ -> /u/
-    # /oː/ -> /u/
-    word.sub('[oɔ]ː', 'u', description='Certain long vowels raise: /oː/ -> /u/')
+    word.sub('[oɔ]ː', 'uː', description='Certain long vowels raise: /oː/ -> /uː/')
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')

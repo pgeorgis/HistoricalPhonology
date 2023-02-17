@@ -1359,12 +1359,11 @@ def toPolish(word, **kwargs):
     # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
 
     # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-    word.sub('rʲj?', 'ʐ', description='Palatalization strengthening: /rʲ/ -> /ʐ/')
-    word.sub('tʲj?', 'ʨ', description='Palatalization strengthening: /tʲ/ -> /ʨ/')
-    word.sub('dʲj?', 'ʥ', description='Palatalization strengthening: /dʲ/ -> /ʥ/')
-    word.sub('sʲj?', 'ɕ', description='Palatalization strengthening: /sʲ/ -> /ɕ/')
-    word.sub('zʲj?', 'ʑ', description='Palatalization strengthening: /zʲ/ -> /ʑ/')
-    word.sub('nʲj?', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
+    word.multisub(
+        patterns=['rʲj?', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
+        repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
+    )
 
     # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
     word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')

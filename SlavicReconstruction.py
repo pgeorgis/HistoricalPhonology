@@ -1319,9 +1319,6 @@ def toPolish(word, **kwargs):
     # type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
 
-    # /õ/ -> /võ/ word-initially
-    word.sub('^õ', 'võ', description='/õ/ -> /võ/ word-initially')
-
    # Contraction of diphthong /ɛj/ -> /ɨ/
     word.sub('ɛj', 'ɨ', description='Contraction of diphthong /ɛj/ -> /ɨ/')
 
@@ -1329,9 +1326,23 @@ def toPolish(word, **kwargs):
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
 
-    # Certain long vowels raise (in modern Polish all but /oː/ merged back with short vowels so not adding unless necessary later)
-    # /oː/ -> /u/
-    word.sub('[oɔ]ː', 'uː', description='Certain long vowels raise: /oː/ -> /uː/')
+    # Nasal vowels /ẽ/ and /õ/ merge as /ã/ (c. 12th century)
+    word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
+
+    # Certain long vowels raise before being shortened
+    # /oː/ -> /uː/
+    # /ãː/ -> /ɔ̃ː/
+    # Omitted for simplicity since they revert back to how they were before in Standard Polish, add later if necessary
+    # /aː/ > /ɑ/ or /ɒ/, originally written á or å, but eventually merged back to short /a/ by the 18th century
+    # /ɛː/ > /e/ > /i/ or /ɨ/, written as é in the 19th century, but eventually it merged with short /ɛ/
+    word.multisub(
+        patterns=['[oɔ]ː', r'ãː(?!.ʲ|ʎɲ)'], 
+        repls=['uː', r'ɔ̃ː'], 
+        description='Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/')
+
+    # Short /ã/ -> /ɛ̃/
+    #word.sub(r'(?<![ʲˈ])(ˈ)?ã', r'\1ɔ̃', description='Short /ã/ -> /ɔ̃/')
+    word.sub('ãː?', 'ɛ̃', description='Short /ã/ -> /ɛ̃/')
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
@@ -1383,7 +1394,7 @@ def toPolish(word, **kwargs):
 
     # Ṽ(C) -> /VNC, Vw̃(C)/
     word.sub('̃(?=[pbfv])', 'm', description='ṼC -> VNC')
-    word.sub('̃(?=[tdʈ])', 'n', description='ṼC -> VNC')
+    word.sub('̃(?=[tdʈʦ])', 'n', description='ṼC -> VNC')
     word.sub('̃(?=[ʨʥɕʑ])', 'ɲ', description='ṼC -> VNC')
     word.sub('̃(?=[kɡx])', 'ŋ', description='ṼC -> VNC')
     word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ -> Vw̃')

@@ -1,4 +1,4 @@
-SLOVAK: 70.7% [58/82] (average 7.5 changes)
+SLOVAK: 72.0% [59/82] (average 7.5 changes)
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>SLOVAK: */jˈɛɟin/ - /jˈɛdɛn/ <jeden>
@@ -81,19 +81,6 @@ korǎ > kora	Pitch accents are lost (neoacute: vowel length preserved)
 kora > kˈora	Stress fixed on first syllable
 kˈora > kˈɔra	/o/ -> /ɔ/
 kˈɔra		Final form
-
-"COW_1": /koˀrva/ <kőrva>
-	>SLOVAK: */krˈaʋa/ - /krˈava/ <krava>
-koˀrva		Etymon
-STAGE 1: COMMON SLAVIC
-koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: SLOVAK
-krǎːva > krava	Pitch accents are lost
-krava > krˈava	Stress fixed on first syllable
-krˈava > krˈaʋa	/v/ -> /ʋ/
-krˈaʋa		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>SLOVAK: */krˈɛf/ - /kˈr̩ʋ/ <krv>
@@ -636,6 +623,19 @@ STAGE 2: SLOVAK
 krǎːʎ > kraːʎ	Pitch accents are lost (neoacute: vowel length preserved)
 kraːʎ > krˈaːʎ	Stress fixed on first syllable
 krˈaːʎ		Final form
+
+"COW_1": /koˀrva/ <kőrva>
+	>SLOVAK: /krˈaʋa/ <krava> (5 changes)
+koˀrva		Etymon
+STAGE 1: COMMON SLAVIC
+koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+STAGE 3: SLOVAK
+krǎːva > krava	Pitch accents are lost
+krava > krˈava	Stress fixed on first syllable
+krˈava > krˈaʋa	/v/ -> /ʋ/
+krˈaʋa		Final form
 
 "BONE_1": /kôstĭ/ <kȍstь>
 	>SLOVAK: /kˈɔsc/ <kosť> (8 changes)

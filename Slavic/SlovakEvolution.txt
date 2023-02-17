@@ -1,21 +1,4 @@
-SLOVAK: 59.8% [49/82] (average 7.6 changes)
-
-"FOUR_1": /ʧetɨ̌re/ <četỳre>
-	>SLOVAK: */ʧtˈiri/ - /ʃtˈiri/ <štyri>
-ʧetɨ̌re		Etymon
-STAGE 1: COMMON SLAVIC
-ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲetɨ̌rʲe > ʧʲetɨ̌rʲɨ	Final /e/ raises to /i/ if preceding syllable also has /i/
-ʧʲetɨ̌rʲɨ > ʧʲtɨ̌rʲɨ	Pretonic /e/ is deleted after palatal consonants
-ʧʲtɨ̌rʲɨ > ʧtɨ̌rʲɨ	Regressive palatalization assimilation
-STAGE 3: CZECH-SLOVAK
-ʧtɨ̌rʲɨ > ʧtǐrʲi	/ɨ/ -> /i/
-STAGE 4: SLOVAK
-ʧtǐrʲi > ʧtirʲi	Pitch accents are lost
-ʧtirʲi > ʧtˈirʲi	Stress fixed on first syllable
-ʧtˈirʲi > ʧtˈiri	Loss of palatalization elsewhere
-ʧtˈiri		Final form
+SLOVAK: 61.0% [50/82] (average 7.6 changes)
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>SLOVAK: */ɟˈɛsæc/ - /ɟˈɛsac/ <desať>
@@ -250,14 +233,15 @@ pˈepeɫ > pˈɛpɛɫ	/e/ -> /ɛ/
 pˈɛpɛɫ		Final form
 
 "BIRD_1": /pŭtǎːkŭ/ <pъtãkъ>
-	>SLOVAK: */ptˈak/ - /ftˈaːk/ <vták>
+	>SLOVAK: */ftˈak/ - /ftˈaːk/ <vták>
 pŭtǎːkŭ		Etymon
 STAGE 1: WEST SLAVIC
 pŭtǎːkŭ > ptǎːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
 ptǎːk > ptak	Pitch accents are lost
 ptak > ptˈak	Stress fixed on first syllable
-ptˈak		Final form
+ptˈak > ftˈak	Lenition of certain stops/affricates before another stop
+ftˈak		Final form
 
 "FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
 	>SLOVAK: */pˈɛrst/ - /pˈr̩st/ <prst>
@@ -537,6 +521,24 @@ STAGE 3: SLOVAK
 ʧɫˈovɛk > ʧɫˈoʋɛk	/v/ -> /ʋ/
 ʧɫˈoʋɛk > ʧɫˈɔʋɛk	/o/ -> /ɔ/
 ʧɫˈɔʋɛk		Final form
+
+"FOUR_1": /ʧetɨ̌re/ <četỳre>
+	>SLOVAK: /ʃtˈiri/ <štyri> (9 changes)
+ʧetɨ̌re		Etymon
+STAGE 1: COMMON SLAVIC
+ʧetɨ̌re > ʧʲetɨ̌rʲe	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲetɨ̌rʲe > ʧʲetɨ̌rʲɨ	Final /e/ raises to /i/ if preceding syllable also has /i/
+ʧʲetɨ̌rʲɨ > ʧʲtɨ̌rʲɨ	Pretonic /e/ is deleted after palatal consonants
+ʧʲtɨ̌rʲɨ > ʧtɨ̌rʲɨ	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+ʧtɨ̌rʲɨ > ʧtǐrʲi	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+ʧtǐrʲi > ʧtirʲi	Pitch accents are lost
+ʧtirʲi > ʧtˈirʲi	Stress fixed on first syllable
+ʧtˈirʲi > ʧtˈiri	Loss of palatalization elsewhere
+ʧtˈiri > ʃtˈiri	Lenition of certain stops/affricates before another stop
+ʃtˈiri		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
 	>SLOVAK: /ʧɪ̯ˈɛrni/ <čierny> (10 changes)

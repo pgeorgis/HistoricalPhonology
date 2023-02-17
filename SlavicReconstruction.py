@@ -1298,6 +1298,16 @@ def toSlovak(word, **kwargs):
     # /v/ -> /ʋ/
     word.sub('v', 'ʋ', description='/v/ -> /ʋ/')
 
+    # Lenition of certain stops/affricates before another stop
+    # /p/ -> /f~v/
+    # /ʧ/ -> /ʃ/
+    # /k/ -> /x/ ?
+    word.multisub(
+        patterns=['p(?=[tkcɟdɡ])', 'b(?=[tkcɟdɡ])', 'ʧ(?=[pbtkcɟdɡ])', '[kɡ](?=[pbtkcɟdɡ])'],
+        repls=['f', 'v', 'ʃ', 'x'],
+        description='Lenition of certain stops/affricates before another stop'
+    )
+
     # /e, o/ -> /ɛ, ɔ/
     word.sub('e', 'ɛ', description='/e/ -> /ɛ/')
     word.sub('o', 'ɔ', description='/o/ -> /ɔ/')

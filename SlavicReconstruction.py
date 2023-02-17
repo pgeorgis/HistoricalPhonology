@@ -1267,7 +1267,11 @@ def toSlovak(word, **kwargs):
     #     # unless there is already a long vowel in following syllable, or unless the accented syllable is final
 
     # Loss of pitch accent
-    word.sub('[̂̌́]ː?', '', description='Pitch accents are lost')
+    # Quantity is preserved in neoacute accent, quantity in other accents lost (to be confirmed)
+    if word.accent == 'NEOACUTE':
+        word.sub('[̂̌́]', '', description='Pitch accents are lost (neoacute: vowel length preserved)')
+    else:
+        word.sub('[̂̌́]ː?', '', description='Pitch accents are lost')
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 

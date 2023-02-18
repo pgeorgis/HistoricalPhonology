@@ -1,4 +1,4 @@
-RUSSIAN: 85.2% [75/88] (average 6.4 changes)
+RUSSIAN: 87.5% [77/88] (average 6.4 changes)
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>RUSSIAN: */ɡɐrˈot/ - /ɡˈorət/ <город>
@@ -134,31 +134,6 @@ vʲˈɛtr > vʲˈɛtˈor	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoC
 STAGE 3: RUSSIAN
 vʲˈɛtˈor > vʲˈetˈor	/ɛ/ (reflex of CS <ě>) -> /e/
 vʲˈetˈor		Final form
-
-"TIE_1": /vẽːzǎti/ <vę̄zàti>
-	>RUSSIAN: */vʲɪzˈatʲɪ/ - /vʲɪzˈatʲ/ <вязать>
-vẽːzǎti		Etymon
-STAGE 1: COMMON SLAVIC
-vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-vʲẽːzǎtʲi > vʲẽːzˈatʲi	Pitch accent becomes stress accent
-vʲẽːzˈatʲi > vʲẽzˈatʲi	Loss of vowel length
-vʲẽzˈatʲi > vʲæzˈatʲi	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: RUSSIAN
-vʲæzˈatʲi > vʲɪzˈatʲɪ	Unstressed vowel reduction
-vʲɪzˈatʲɪ		Final form
-
-"SEE_1": /vǐdɛti/ <vìděti>
-	>RUSSIAN: */vʲˈidʲɪtʲɪ/ - /vʲˈidʲɪtʲ/ <видеть>
-vǐdɛti		Etymon
-STAGE 1: COMMON SLAVIC
-vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-vʲǐdʲɛtʲi > vʲˈidʲɛtʲi	Pitch accent becomes stress accent
-STAGE 3: RUSSIAN
-vʲˈidʲɛtʲi > vʲˈidʲetʲi	/ɛ/ (reflex of CS <ě>) -> /e/
-vʲˈidʲetʲi > vʲˈidʲɪtʲɪ	Unstressed vowel reduction
-vʲˈidʲɪtʲɪ		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>RUSSIAN: */vʲˈeɫk/ - /vˈoɫk/ <волк>
@@ -1021,6 +996,35 @@ ûːxo > ˈuːxo	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 ˈuxo > ˈuxə	Unstressed vowel reduction
 ˈuxə		Final form
+
+"TIE_1": /vẽːzǎti/ <vę̄zàti>
+	>RUSSIAN: /vʲɪzˈatʲ/ <вязать> (6 changes)
+vẽːzǎti		Etymon
+STAGE 1: COMMON SLAVIC
+vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+vʲẽːzǎtʲi > vʲẽːzˈatʲi	Pitch accent becomes stress accent
+vʲẽːzˈatʲi > vʲẽzˈatʲi	Loss of vowel length
+vʲẽzˈatʲi > vʲæzˈatʲi	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: NORTHEAST SLAVIC
+vʲæzˈatʲi > vʲæzˈatʲ	Loss of final /i/ on verbal infinitives
+STAGE 4: RUSSIAN
+vʲæzˈatʲ > vʲɪzˈatʲ	Unstressed vowel reduction
+vʲɪzˈatʲ		Final form
+
+"SEE_1": /vǐdɛti/ <vìděti>
+	>RUSSIAN: /vʲˈidʲɪtʲ/ <видеть> (5 changes)
+vǐdɛti		Etymon
+STAGE 1: COMMON SLAVIC
+vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+vʲǐdʲɛtʲi > vʲˈidʲɛtʲi	Pitch accent becomes stress accent
+STAGE 3: NORTHEAST SLAVIC
+vʲˈidʲɛtʲi > vʲˈidʲɛtʲ	Loss of final /i/ on verbal infinitives
+STAGE 4: RUSSIAN
+vʲˈidʲɛtʲ > vʲˈidʲetʲ	/ɛ/ (reflex of CS <ě>) -> /e/
+vʲˈidʲetʲ > vʲˈidʲɪtʲ	Unstressed vowel reduction
+vʲˈidʲɪtʲ		Final form
 
 "WATER_1": /vodǎ/ <vodà>
 	>RUSSIAN: /vɐdˈa/ <вода> (3 changes)

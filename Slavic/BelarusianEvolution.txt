@@ -1,4 +1,4 @@
-BELARUSIAN: 77.8% [70/90] (average 6.6 changes)
+BELARUSIAN: 78.9% [71/90] (average 6.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BELARUSIAN: */ʧʲæɫavʲˈek/ - /ʧʌɫavʲˈek/ <чалавек>
@@ -240,30 +240,19 @@ STAGE 3: BELARUSIAN
 vʲˈɛtˈor > vʲˈetˈor	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
 vʲˈetˈor		Final form
 
-"TIE_1": /vẽːzǎti/ <vę̄zàti>
-	>BELARUSIAN: */vʲæzˈaʦʲi/ - /vʲæzˈaʦʲ/ <вязаць>
-vẽːzǎti		Etymon
-STAGE 1: COMMON SLAVIC
-vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-vʲẽːzǎtʲi > vʲẽːzˈatʲi	Pitch accent becomes stress accent
-vʲẽːzˈatʲi > vʲẽzˈatʲi	Loss of vowel length
-vʲẽzˈatʲi > vʲæzˈatʲi	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 3: BELARUSIAN
-vʲæzˈatʲi > vʲæzˈaʦʲi	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-vʲæzˈaʦʲi		Final form
-
 "SEE_1": /vǐdɛti/ <vìděti>
-	>BELARUSIAN: */vʲˈiʣʲaʦʲi/ - /vʲˈiʣʲeʦʲ/ <відзець>
+	>BELARUSIAN: */vʲˈiʣʲaʦʲ/ - /vʲˈiʣʲeʦʲ/ <відзець>
 vǐdɛti		Etymon
 STAGE 1: COMMON SLAVIC
 vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
 vʲǐdʲɛtʲi > vʲˈidʲɛtʲi	Pitch accent becomes stress accent
-STAGE 3: BELARUSIAN
-vʲˈidʲɛtʲi > vʲˈidʲatʲi	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
-vʲˈidʲatʲi > vʲˈiʣʲaʦʲi	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
-vʲˈiʣʲaʦʲi		Final form
+STAGE 3: NORTHEAST SLAVIC
+vʲˈidʲɛtʲi > vʲˈidʲɛtʲ	Loss of final /i/ on verbal infinitives
+STAGE 4: BELARUSIAN
+vʲˈidʲɛtʲ > vʲˈidʲatʲ	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+vʲˈidʲatʲ > vʲˈiʣʲaʦʲ	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+vʲˈiʣʲaʦʲ		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>BELARUSIAN: */vʲˈɵwk/ - /vˈowk/ <воўк>
@@ -1124,6 +1113,21 @@ STAGE 2: RUTHENIAN
 STAGE 3: BELARUSIAN
 vˈuxo > vˈuxa	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 vˈuxa		Final form
+
+"TIE_1": /vẽːzǎti/ <vę̄zàti>
+	>BELARUSIAN: /vʲæzˈaʦʲ/ <вязаць> (6 changes)
+vẽːzǎti		Etymon
+STAGE 1: COMMON SLAVIC
+vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+vʲẽːzǎtʲi > vʲẽːzˈatʲi	Pitch accent becomes stress accent
+vʲẽːzˈatʲi > vʲẽzˈatʲi	Loss of vowel length
+vʲẽzˈatʲi > vʲæzˈatʲi	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 3: NORTHEAST SLAVIC
+vʲæzˈatʲi > vʲæzˈatʲ	Loss of final /i/ on verbal infinitives
+STAGE 4: BELARUSIAN
+vʲæzˈatʲ > vʲæzˈaʦʲ	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+vʲæzˈaʦʲ		Final form
 
 "WATER_1": /vodǎ/ <vodà>
 	>BELARUSIAN: /vadˈa/ <вада> (2 changes)

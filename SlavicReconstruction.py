@@ -454,6 +454,10 @@ def toNESlavic(word): # RU + BE
     # Velars  become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
     word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
+    # Loss of final /i/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub(r'([tʧ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
+
     return word
 
 def toBelarusian(word, **kwargs):
@@ -1075,6 +1079,10 @@ def toWestSlavic(word, regions=[], **kwargs):
 
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
+
+    # Loss of final /i/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub(r'(tʲ|ʦ)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
     return word
 

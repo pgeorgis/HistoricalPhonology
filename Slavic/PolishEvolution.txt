@@ -1,4 +1,4 @@
-POLISH: 70.6% [60/85] (average 7.8 changes)
+POLISH: 71.8% [61/85] (average 7.9 changes)
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>POLISH: */ʈ͡ʂtˈɨʐɨ/ - /ʈ͡ʂtˈɛrɨ/ <cztery>
@@ -293,33 +293,19 @@ sʲˈarʦʲe > ɕˈarʦʲe	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, r�
 ɕˈarʦe > ɕˈarʦɛ	/e/ -> /ɛ/
 ɕˈarʦɛ		Final form
 
-"TIE_1": /vẽːzǎti/ <vę̄zàti>
-	>POLISH: */vjɔw̃zˈaʨi/ - /vjˈɔw̃zaʨ/ <wiązać>
-vẽːzǎti		Etymon
-STAGE 1: COMMON SLAVIC
-vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
-STAGE 2: POLISH
-vʲẽːzǎtʲi > vʲẽːzatʲi	Loss of pitch accent
-vʲẽːzatʲi > vʲẽːzˈatʲi	Stress fixed on penultimate syllable
-vʲẽːzˈatʲi > vʲãːzˈatʲi	Nasal vowels /ẽ/ and /õ/ merge as /ã/
-vʲãːzˈatʲi > vʲɔ̃ːzˈatʲi	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
-vʲɔ̃ːzˈatʲi > vʲɔ̃zˈatʲi	Loss of vowel length
-vʲɔ̃zˈatʲi > vjɔ̃zˈatʲi	Labial Cʲ -> Cj
-vjɔ̃zˈatʲi > vjɔ̃zˈaʨi	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-vjɔ̃zˈaʨi > vjɔw̃zˈaʨi	Nasal diphthongization: Ṽ -> Vw̃
-vjɔw̃zˈaʨi		Final form
-
 "SEE_1": /vǐdɛti/ <vìděti>
-	>POLISH: */vjiʥˈɛʨi/ - /vʲˈiʥɛʨ/ <widzieć>
+	>POLISH: */vjˈiʥɛʨ/ - /vʲˈiʥɛʨ/ <widzieć>
 vǐdɛti		Etymon
 STAGE 1: COMMON SLAVIC
 vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
-STAGE 2: POLISH
-vʲǐdʲɛtʲi > vʲidʲɛtʲi	Loss of pitch accent
-vʲidʲɛtʲi > vʲidʲˈɛtʲi	Stress fixed on penultimate syllable
-vʲidʲˈɛtʲi > vjidʲˈɛtʲi	Labial Cʲ -> Cj
-vjidʲˈɛtʲi > vjiʥˈɛʨi	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-vjiʥˈɛʨi		Final form
+STAGE 2: WEST SLAVIC
+vʲǐdʲɛtʲi > vʲǐdʲɛtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: POLISH
+vʲǐdʲɛtʲ > vʲidʲɛtʲ	Loss of pitch accent
+vʲidʲɛtʲ > vʲˈidʲɛtʲ	Stress fixed on penultimate syllable
+vʲˈidʲɛtʲ > vjˈidʲɛtʲ	Labial Cʲ -> Cj
+vjˈidʲɛtʲ > vjˈiʥɛʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vjˈiʥɛʨ		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
@@ -1190,6 +1176,24 @@ vʲɛtr > vʲˈɛtr	Stress fixed on penultimate syllable
 vʲˈɛtr > vʲˈatr	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 vʲˈatr > vjˈatr	Labial Cʲ -> Cj
 vjˈatr		Final form
+
+"TIE_1": /vẽːzǎti/ <vę̄zàti>
+	>POLISH: /vjˈɔw̃zaʨ/ <wiązać> (10 changes)
+vẽːzǎti		Etymon
+STAGE 1: COMMON SLAVIC
+vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲẽːzǎtʲi > vʲẽːzǎtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: POLISH
+vʲẽːzǎtʲ > vʲẽːzatʲ	Loss of pitch accent
+vʲẽːzatʲ > vʲˈẽːzatʲ	Stress fixed on penultimate syllable
+vʲˈẽːzatʲ > vʲˈãːzatʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
+vʲˈãːzatʲ > vʲˈɔ̃ːzatʲ	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
+vʲˈɔ̃ːzatʲ > vʲˈɔ̃zatʲ	Loss of vowel length
+vʲˈɔ̃zatʲ > vjˈɔ̃zatʲ	Labial Cʲ -> Cj
+vjˈɔ̃zatʲ > vjˈɔ̃zaʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vjˈɔ̃zaʨ > vjˈɔw̃zaʨ	Nasal diphthongization: Ṽ -> Vw̃
+vjˈɔw̃zaʨ		Final form
 
 "WATER_1": /vodǎ/ <vodà>
 	>POLISH: /vˈɔda/ <woda> (3 changes)

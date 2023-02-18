@@ -1021,9 +1021,10 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.set_rule(
         patterns=[
             r'([^aæeɛiɨɪoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)', 
-            r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)?([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+)([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$', 
+            r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)?([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+)([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
+            r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?))([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
             r'(kʲ?)(tʲ?)$'],
-        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2'],
+        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2', r'\1e\2'],
         immediate=False,
         priority=0,
         description='Fleeting vowel epenthesis to resolve illegal clusters'

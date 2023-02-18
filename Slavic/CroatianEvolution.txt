@@ -1,4 +1,4 @@
-CROATIAN: 73.5% [61/83] (average 5.2 changes)
+CROATIAN: 75.8% [69/91] (average 5.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -383,6 +383,21 @@ STAGE 3: ŠTOKAVIAN
 dr̂ʋo > dr̩̂ʋo	Syllabification of /r, l/
 dr̩̂ʋo		Final form
 
+"SMOKE_1": /dɨˀmŭ/ <dỳmъ>
+	>CROATIAN: /dîm/ <dȉm> (6 changes)
+dɨˀmŭ		Etymon
+STAGE 1: COMMON SLAVIC
+dɨˀmŭ > dɨ̌mŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+dɨ̌mŭ > dɨ̌m	Loss of weak yers /ĭ, ŭ/ -> ∅
+dɨ̌m > dǐm	/ɨ/ -> /i/
+dǐm > dʲǐm	Palatalization before front vowels
+STAGE 3: SOUTHWEST SLAVIC
+dʲǐm > dǐm	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+dǐm > dîm	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+dîm		Final form
+
 "LAKE_1": /êzero/ <ȅzero>
 	>CROATIAN: /jêzero/ <jȅzero> (3 changes)
 êzero		Etymon
@@ -574,6 +589,22 @@ STAGE 3: SOUTHWEST SLAVIC
 lʲîːst > lîːst	Loss of palatalization
 lîːst		Final form
 
+"LION_1": /lĭ̌vŭ/ <lь̀vъ>
+	>CROATIAN: /lâʋ/ <lȁv> (7 changes)
+lĭ̌vŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lĭ̌vŭ > lʲĭ̌vŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+lʲĭ̌vŭ > lʲĭ̌v	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+lʲĭ̌v > lʲə̌v	Strong yers /ĭ, ŭ/ -> /ə/
+lʲə̌v > lə̌v	Loss of palatalization
+lə̌v > lə̌ʋ	/v/ -> /ʋ/
+STAGE 4: ŠTOKAVIAN
+lə̌ʋ > lə̂ʋ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+lə̂ʋ > lâʋ	Strong yer reflex /ə/ -> /a/
+lâʋ		Final form
+
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>CROATIAN: /mljěːko/ <mlijéko> (7 changes)
 mɛlkǒ		Etymon
@@ -632,6 +663,23 @@ mɛ̌sto > mɛ̂sto	Neo-Štokavian shift: Loss of pitch distinction, all rising 
 STAGE 4: STANDARD CROATIAN
 mɛ̂sto > mjêsto	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 mjêsto		Final form
+
+"HUSBAND_1": /mõ̂ːʒĭ/ <mǫ̑žь>
+	>CROATIAN: /mûːʒ/ <mȗž> (2 changes)
+mõ̂ːʒĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+mõ̂ːʒĭ > mõ̂ːʒ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+mõ̂ːʒ > mûːʒ	Denasalization: /õ/ -> /uː/
+mûːʒ		Final form
+
+"FOOT_2": /noɡǎ/ <nogà>
+	>CROATIAN: /nǒɡa/ <nòga> (2 changes)
+noɡǎ		Etymon
+STAGE 1: ŠTOKAVIAN
+noɡǎ > noɡâ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+noɡâ > nǒɡa	Neo-Štokavian shift: non-initial accents are retracted and become rising
+nǒɡa		Final form
 
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>CROATIAN: /nôːʨ/ <nȏć> (4 changes)
@@ -710,6 +758,24 @@ STAGE 4: STANDARD CROATIAN
 pêpel > pêpew	/l/ -> /w/ in syllable coda
 pêpew > pêpeo	Word-final /w/ vocalized to /o/
 pêpeo		Final form
+
+"SAND_1": /pɛːsŭ̌kŭ/ <pě̄sъ̀kъ>
+	>CROATIAN: /pjěːsak/ <pijésak> (8 changes)
+pɛːsŭ̌kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pɛːsŭ̌kŭ > pʲɛːsŭ̌kŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+pʲɛːsŭ̌kŭ > pʲɛːsŭ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+pʲɛːsŭ̌k > pʲɛːsə̌k	Strong yers /ĭ, ŭ/ -> /ə/
+pʲɛːsə̌k > pɛːsə̌k	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+pɛːsə̌k > pɛːsə̂k	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+pɛːsə̂k > pɛ̌ːsək	Neo-Štokavian shift: non-initial accents are retracted and become rising
+pɛ̌ːsək > pɛ̌ːsak	Strong yer reflex /ə/ -> /a/
+STAGE 5: STANDARD CROATIAN
+pɛ̌ːsak > pjěːsak	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
+pjěːsak		Final form
 
 "FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
 	>CROATIAN: /pêːt/ <pȇt> (4 changes)
@@ -961,6 +1027,44 @@ STAGE 4: ŠTOKAVIAN
 STAGE 5: STANDARD CROATIAN
 ʋɛ̂tar > ʋjêtar	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 ʋjêtar		Final form
+
+"TIE_1": /vẽːzǎti/ <vę̄zàti>
+	>CROATIAN: /ʋěːzati/ <vézati> (6 changes)
+vẽːzǎti		Etymon
+STAGE 1: COMMON SLAVIC
+vẽːzǎti > vʲẽːzǎtʲi	Palatalization before front vowels
+STAGE 2: SOUTHWEST SLAVIC
+vʲẽːzǎtʲi > vẽːzǎti	Loss of palatalization
+vẽːzǎti > ʋẽːzǎti	/v/ -> /ʋ/
+STAGE 3: ŠTOKAVIAN
+ʋẽːzǎti > ʋeːzǎti	Denasalization: /ẽ/ -> /eː/
+ʋeːzǎti > ʋeːzâti	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+ʋeːzâti > ʋěːzati	Neo-Štokavian shift: non-initial accents are retracted and become rising
+ʋěːzati		Final form
+
+"SEE_1": /vǐdɛti/ <vìděti>
+	>CROATIAN: /ʋîdjeti/ <vȉdjeti> (5 changes)
+vǐdɛti		Etymon
+STAGE 1: COMMON SLAVIC
+vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
+STAGE 2: SOUTHWEST SLAVIC
+vʲǐdʲɛtʲi > vǐdɛti	Loss of palatalization
+vǐdɛti > ʋǐdɛti	/v/ -> /ʋ/
+STAGE 3: ŠTOKAVIAN
+ʋǐdɛti > ʋîdɛti	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+STAGE 4: STANDARD CROATIAN
+ʋîdɛti > ʋîdjeti	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
+ʋîdjeti		Final form
+
+"WATER_1": /vodǎ/ <vodà>
+	>CROATIAN: /ʋǒda/ <vòda> (3 changes)
+vodǎ		Etymon
+STAGE 1: SOUTHWEST SLAVIC
+vodǎ > ʋodǎ	/v/ -> /ʋ/
+STAGE 2: ŠTOKAVIAN
+ʋodǎ > ʋodâ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+ʋodâ > ʋǒda	Neo-Štokavian shift: non-initial accents are retracted and become rising
+ʋǒda		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>CROATIAN: /ʋûːk/ <vȗk> (8 changes)

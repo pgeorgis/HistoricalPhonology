@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
+from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -10,96 +10,81 @@ def HavliksLaw(word):
     until a full vowel is reached, and then the pattern is started 
     again with alternating weak then strong yers."""
 
-    # Identify indices of yers in reverse order
-    yers_i = defaultdict(lambda:[])
-    yer = ['weak', 'strong']
-    for i in range(len(word)-1,-1,-1):
-        ch = word[i]
-        if ch == '̆': # short diacritic, only found with yers
-            yers_i[yer[0]].append(i)
-            yer.reverse()
-        elif ch in ['a', 'e', 'i', 'o', 'u']:
-            try:
-                if word[i+1] != '̆':
-                    yer = ['weak', 'strong']
-            except IndexError:
-                pass
+    segments = segment_ipa(word)
+    yers_i = {i:None for i, seg in enumerate(segments) if re.search('̆', seg)} # short diacritic, only found with yers
+    yer_type = ['WEAK', 'STRONG']
+    for i in range(len(segments)-1, -1, -1):
+        seg = segments[i]
+        if i in yers_i:
+            yers_i[i] = yer_type[0]
+            yer_type.reverse()
+        elif re.search('[aeɛiɨoɔu]', seg):
+            yer_type = ['WEAK', 'STRONG']
+    weak = [i for i in yers_i if yers_i[i] == 'WEAK']
+    strong = [i for i in yers_i if yers_i[i] == 'STRONG']
 
-    weak = sorted([i for i in yers_i['weak']], reverse=True)
-    strong = sorted([i for i in yers_i['strong']], reverse=True)
+    return segments, weak, strong
 
-    return weak, strong
+def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', remove_accent=False, exc=None, exc_repl=None):
+    original = form[:]
+    segments, weak, strong = HavliksLaw(form)
 
-def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', remove_accent=False, exception=None, exc_repl=None):
-    if type in ('WEAK', 'STRONG'):
-        weak, strong = HavliksLaw(form)
-        original = form[:]
-        form = list(form)
+    def remove_accents(seg):
+        return re.sub('[̀́̂̌ˈ]', '', seg)
 
+    def replace_yers(segments, i, front_repl, back_repl, remove_accent=False):
         if remove_accent:
-            def remove_accents(form, i):
-                try:
-                    if re.search('[̀́̂̌]', form[i+1]):
-                        form[i+1] = ''
-                except IndexError:
-                    pass
-                try:
-                    if re.search('ˈ', form[i-2]):
-                        form[i-2] = ''
-                except IndexError:
-                    pass
-                return form
+            segments[i] = remove_accents(segments[i])
+        if re.search('ĭ', segments[i]):
+            segments[i] = re.sub('ĭ', front_repl, segments[i])
+        elif re.search('ŭ', segments[i]):
+            segments[i] = re.sub('ŭ', back_repl, segments[i])
+        return segments
 
+    if type in ('WEAK', 'STRONG'):
         if type == 'WEAK':
             assert weak_front is not None
             assert weak_back is not None
             for i in weak:
-                yer = form[i-1][:]
-                form[i-1] = ''
-                if yer == 'i':
-                    form[i] = weak_front
-                    if remove_accent:
-                        form = remove_accents(form, i)
-                else: # yer == 'u'
-                    form[i] = weak_back
-                    if remove_accent:
-                        form = remove_accents(form, i)
+                segments = replace_yers(segments, i, weak_front, weak_back, remove_accent)
+                
         else: # type == 'STRONG'
             assert strong_front is not None
             assert strong_back is not None
             for i in strong:
-                form[i-1] = ''
-                if form[i] == 'i':
-                    form[i] = strong_front
-                    if remove_accent:
-                        form = remove_accents(form, i)
-                else: # form[i] == 'u'
-                    form[i] = strong_back 
-                    if remove_accent:
-                        form = remove_accents(form, i)
-        form = ''.join(form)           
+                segments = replace_yers(segments, i, strong_front, strong_back, remove_accent)
     
     elif type == 'ALL':
         assert strong_front is not None
         assert strong_back is not None
-        form = re.sub('ĭ', strong_front, form)
-        form = re.sub('ŭ', strong_back, form)
-        # weak? needed?
+        # weak needed?
+        for i in weak+strong:
+            segments = replace_yers(segments, i, strong_front, strong_back, remove_accent)
 
     elif type == 'FRONT':
         assert strong_front is not None
-        form = re.sub('ĭ', strong_front)
+        for i in weak+strong:
+            if remove_accent:
+                segments[i] = remove_accents(segments[i])
+            if re.search('ĭ', segments[i]):
+                segments[i] = re.sub('ĭ', strong_front, segments[i])
     
     elif type == 'BACK':
         assert strong_back is not None
-        form = re.sub('ŭ', strong_back)
+        for i in weak+strong:
+            if remove_accent:
+                segments[i] = remove_accents(segments[i])
+            if re.search('ŭ', segments[i]):
+                segments[i] = re.sub('ŭ', strong_back, segments[i])
 
     else:
         raise ValueError(f'Error: type must be one of {"WEAK", "STRONG", "FRONT", "BACK", "ALL"}, not "{type}"!')
     
-    if exception:
+    form = ''.join(segments)
+
+    if exc:
         assert exc_repl
-        for exc, repl in zip(exception, exc_repl):
+        for exc, repl in zip(exc, exc_repl):
             if re.search(exc, form):
                 if not re.search(exc, original):
                     form = re.sub(exc, repl, form)
@@ -1033,11 +1018,11 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
-    word.add_illegal_sequence(
-        pattern=r'([^aeɛiɨoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
-        repl=r'\1\2e\3',
+    word.set_rule(
+        patterns=[r'([^aæeɛiɨɪoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)', r'^(([^aæeɛiɨɪoɔũː̀́̂̌]ʲ?){1,2})([^aæeɛiɨɪoɔũː̀́̂̌]ʲ?)$', r'(kʲ?)(tʲ?)$'],
+        repls=[r'\1\2e\3', r'\1e\2', r'\1e\2'],
         immediate=False,
-        description='Fleeting vowel epenthesis: CN# -> CeN#'
+        description='Fleeting vowel epenthesis to resolve illegal clusters'
     )
 
     # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
@@ -1092,7 +1077,7 @@ def toCzechSlovak(word, **kwargs):
     word.set_stage('Czech-Slovak')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
     # /ɨ/ -> /i/
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
@@ -1109,9 +1094,14 @@ def toCzechSlovak(word, **kwargs):
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õː?', 'u', description='Vowel denasalization: /õ/ -> /u/')
 
-    # Strong yers /ĭ, ŭ/ -> /e/
+    # Strong yers /ĭ, ŭ/ -> deleted
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='e', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e/')
+    word.transform(
+        TransformYers, 
+        strong_back='', strong_front='', type='ALL', remove_accent=True,
+        # exc=[r'^(([^aeɛiɨɪoɔũː̀́̂̌]ʲ?)+)(([^aeɛiɨɪoɔũː̀́̂̌]ʲ?)+)$'],
+        # exc_repl=[r'\1e\3'],
+        description='Strong yers /ĭ, ŭ/ deleted')
 
     return word
 

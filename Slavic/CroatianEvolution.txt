@@ -1,4 +1,4 @@
-CROATIAN: 72.3% [60/83] (average 5.2 changes)
+CROATIAN: 73.5% [61/83] (average 5.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -219,20 +219,6 @@ STAGE 5: STANDARD CROATIAN
 pâln > pâwn	/l/ -> /w/ in syllable coda
 pâwn > pûːn	/Vw/ -> /uː/
 pûːn		Final form
-
-"FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
-	>CROATIAN: */páːrst/ - /pr̩̂st/ <pȑst>
-pĭ́ːrstŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pĭ́ːrstŭ > pʲĭ́ːrstŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-pʲĭ́ːrstŭ > pʲĭ́ːrst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-pʲĭ́ːrst > pʲə́ːrst	Strong yers /ĭ, ŭ/ -> /ə/
-pʲə́ːrst > pə́ːrst	Loss of palatalization
-STAGE 4: ŠTOKAVIAN
-pə́ːrst > páːrst	Strong yer reflex /ə/ -> /a/
-páːrst		Final form
 
 "SALT_1": /sôlĭ/ <sȍlь>
 	>CROATIAN: */sûː/ - /sôːl/ <sȏl>
@@ -751,6 +737,22 @@ ptʲǐʦa > ptǐʦa	Loss of palatalization
 STAGE 4: ŠTOKAVIAN
 ptǐʦa > ptîʦa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 ptîʦa		Final form
+
+"FINGER_1": /pĭ̌rstŭ/ <pь̀rstъ>
+	>CROATIAN: /pr̩̂st/ <pȑst> (7 changes)
+pĭ̌rstŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭ̌rstŭ > pʲĭ̌rstŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+pʲĭ̌rstŭ > pʲĭ̌rst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+pʲĭ̌rst > pʲə̌rst	Strong yers /ĭ, ŭ/ -> /ə/
+pʲə̌rst > pə̌rst	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+pə̌rst > pə̂rst	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+pə̂rst > pr̂st	Strong yer reflex /ə/ deleted before /r/
+pr̂st > pr̩̂st	Syllabification of /r, l/
+pr̩̂st		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>CROATIAN: /pâs/ <pȁs> (6 changes)

@@ -1,4 +1,4 @@
-SLOVENIAN: 69.2% [54/78] (average 5.6 changes)
+SLOVENIAN: 70.5% [55/78] (average 5.6 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -184,18 +184,6 @@ STAGE 4: SLOVENIAN
 pə̌ln > pə́ln	Old acute (rising) accent becomes short high pitch accent: /V̌/ -> /V́/
 pə́ln > pə́u̯n	/l/ vocalizes to /u̯/ in syllable coda
 pə́u̯n		Final form
-
-"FINGER_1": /pĭ́ːrstŭ/ <pь̃rstъ>
-	>SLOVENIAN: */pə́ːrst/ - /pə́rst/ <pȓst>
-pĭ́ːrstŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pĭ́ːrstŭ > pʲĭ́ːrstŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-pʲĭ́ːrstŭ > pʲĭ́ːrst	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHWEST SLAVIC
-pʲĭ́ːrst > pʲə́ːrst	Strong yers /ĭ, ŭ/ -> /ə/
-pʲə́ːrst > pə́ːrst	Loss of palatalization
-pə́ːrst		Final form
 
 "HAND_1": /rõːkǎ/ <rǭkà>
 	>SLOVENIAN: */ròːka/ - /rɔ̀ːka/ <róka>
@@ -783,6 +771,20 @@ ptʲǐʦa > ptǐʦa	Loss of palatalization
 STAGE 4: SLOVENIAN
 ptǐʦa > ptìːʦa	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 ptìːʦa		Final form
+
+"FINGER_1": /pĭ̌rstŭ/ <pь̀rstъ>
+	>SLOVENIAN: /pə́rst/ <pȓst> (5 changes)
+pĭ̌rstŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭ̌rstŭ > pʲĭ̌rstŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+pʲĭ̌rstŭ > pʲĭ̌rst	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+pʲĭ̌rst > pʲə̌rst	Strong yers /ĭ, ŭ/ -> /ə/
+pʲə̌rst > pə̌rst	Loss of palatalization
+STAGE 4: SLOVENIAN
+pə̌rst > pə́rst	Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ -> /V́/
+pə́rst		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
 	>SLOVENIAN: /pə́s/ <pə̏s> (5 changes)

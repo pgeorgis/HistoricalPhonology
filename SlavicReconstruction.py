@@ -1320,6 +1320,9 @@ def toSlovak(word, **kwargs):
         description='Lenition of certain stops/affricates before another stop'
     )
 
+    # Long stressed /æː/ -> /ɪ̯a/
+    word.sub('ˈæː', 'ɪ̯ˈa', description='Long stressed /æː/ -> /ɪ̯a/')
+
     # /æ/ merged with /a/ except after labials
     word.sub(r'(?<![ˈmpbvʋ])(ˈ)?æ', r'\1a', description='/æ/ merged with /a/ except after labials')
 

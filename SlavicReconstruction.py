@@ -1131,7 +1131,7 @@ def CzechVowelLength(form, n_syl, pos):
         nMorae = countMorae(form, codaMora=True)
         # Lengthen non-final vowels in roots with fewer than 3 morae
         if nMorae < 3:
-            new_form = re.sub(r'([oa])(?!ː|$)', r'\1ː', new_form)
+            new_form = re.sub(r'([oai])(?!ː|$)', r'\1ː', new_form)
         # If the syllable is superheavy, also shorten any long vowels except /oː/
         elif nMorae > 3:
             new_form = re.sub('(?<!o)ː', '', new_form)

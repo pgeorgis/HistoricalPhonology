@@ -1017,11 +1017,15 @@ def toWestSlavic(word, regions=[], **kwargs):
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
-    # Fleeting vowel epenthesis to resolve illegal sequences 
+    # Fleeting vowel epenthesis to resolve illegal sequences  #^([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+$
     word.set_rule(
-        patterns=[r'([^aæeɛiɨɪoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)', r'^(([^aæeɛiɨɪoɔũː̀́̂̌]ʲ?){1,2})([^aæeɛiɨɪoɔũː̀́̂̌]ʲ?)$', r'(kʲ?)(tʲ?)$'],
-        repls=[r'\1\2e\3', r'\1e\2', r'\1e\2'],
+        patterns=[
+            r'([^aæeɛiɨɪoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)', 
+            r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)?([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+)([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$', 
+            r'(kʲ?)(tʲ?)$'],
+        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2'],
         immediate=False,
+        priority=0,
         description='Fleeting vowel epenthesis to resolve illegal clusters'
     )
 
@@ -1179,6 +1183,8 @@ def toCzech(word, **kwargs):
     word.sub('[̂̌́]', '', description='Loss of other pitch accents')
 
     # Stress fixed on first syllable
+    # if word.etymon == 'pĭ̌sŭ':
+    #     breakpoint()
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     # Morphosyntactically determined vowel length (WIP)
@@ -1293,7 +1299,7 @@ def toSlovak(word, **kwargs):
     word.sub('l(?!ˈ?[iɪeɛæ])', 'ɫ', description='/l/ darkening')
 
     # /v/ -> /ʋ/
-    word.sub('v(?![pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ -> /ʋ/')
+    word.sub('v(?!ˈ?[pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ -> /ʋ/')
 
     # Lenition of certain stops/affricates before another stop
     # /p/ -> /f~v/

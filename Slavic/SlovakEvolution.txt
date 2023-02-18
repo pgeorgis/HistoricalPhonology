@@ -1,4 +1,4 @@
-SLOVAK: 74.4% [61/82] (average 7.6 changes)
+SLOVAK: 76.8% [63/82] (average 7.7 changes)
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>SLOVAK: */jˈɛɟin/ - /jˈɛdɛn/ <jeden>
@@ -83,7 +83,7 @@ kˈora > kˈɔra	/o/ -> /ɔ/
 kˈɔra		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
-	>SLOVAK: */krˈɛr/ - /kˈr̩ʋ/ <krv>
+	>SLOVAK: */kˈr̩f/ - /kˈr̩ʋ/ <krv>
 krŭ̂vĭ		Etymon
 STAGE 1: COMMON SLAVIC
 krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
@@ -92,11 +92,13 @@ krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
 krŭ̂vʲ > krŭ̂fʲ	Final obstruent devoicing
 krŭ̂fʲ > krfʲ	Strong yers /ĭ, ŭ/ deleted
-krfʲ > krer	Fleeting vowel epenthesis to resolve illegal clusters
+krfʲ > krʲfʲ	Regressive palatalization assimilation
+krʲfʲ > kr̩fʲ	Syllabification of /r, l/
 STAGE 4: SLOVAK
-krer > krˈer	Stress fixed on first syllable
-krˈer > krˈɛr	/e/ -> /ɛ/
-krˈɛr		Final form
+kr̩fʲ > krʲ̩ʲfʲ	Regressive palatalization assimilation
+krʲ̩ʲfʲ > kˈrʲ̩ʲfʲ	Stress fixed on first syllable
+kˈrʲ̩ʲfʲ > kˈr̩f	Loss of palatalization elsewhere
+kˈr̩f		Final form
 
 "ICE_1": /lêdŭ/ <lȅdъ>
 	>SLOVAK: */lˈɛt/ - /ʎˈat/ <ľad>
@@ -192,22 +194,6 @@ pˈepel > pˈepeɫ	/l/ darkening
 pˈepeɫ > pˈɛpɛɫ	/e/ -> /ɛ/
 pˈɛpɛɫ		Final form
 
-"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
-	>SLOVAK: */pˈɛp/ - /pˈɛs/ <pes>
-pĭ̌sŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-pʲĭ̌sŭ > pʲĭ̌s	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-pʲĭ̌s > pʲs	Strong yers /ĭ, ŭ/ deleted
-pʲs > pʲepʲ	Fleeting vowel epenthesis to resolve illegal clusters
-STAGE 4: SLOVAK
-pʲepʲ > pʲˈepʲ	Stress fixed on first syllable
-pʲˈepʲ > pˈep	Loss of palatalization elsewhere
-pˈep > pˈɛp	/e/ -> /ɛ/
-pˈɛp		Final form
-
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>SLOVAK: */sʧˈascjɛ/ - /ʃcˈascɪ̯ɛ/ <šťastie>
 sŭʧẽ̂ːstĭje		Etymon
@@ -272,23 +258,6 @@ vˈol > vˈoɫ	/l/ darkening
 vˈoɫ > ʋˈoɫ	/v/ -> /ʋ/
 ʋˈoɫ > ʋˈɔɫ	/o/ -> /ɔ/
 ʋˈɔɫ		Final form
-
-"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
-	>SLOVAK: */vlˈɛɫ/ - /vˈɫ̩k/ <vlk>
-vĭ̂lkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-vʲĭ̂lk > vʲlk	Strong yers /ĭ, ŭ/ deleted
-vʲlk > vʲlel	Fleeting vowel epenthesis to resolve illegal clusters
-vʲlel > vlel	Regressive palatalization assimilation
-STAGE 4: SLOVAK
-vlel > vlˈel	Stress fixed on first syllable
-vlˈel > vlˈeɫ	/l/ darkening
-vlˈeɫ > vlˈɛɫ	/e/ -> /ɛ/
-vlˈɛɫ		Final form
 
 "BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
 	>SLOVAK: */xlˈɛp/ - /xlɪ̯ˈɛp/ <chlieb>
@@ -870,6 +839,22 @@ STAGE 4: SLOVAK
 pr̩st > pˈr̩st	Stress fixed on first syllable
 pˈr̩st		Final form
 
+"DOG_2": /pĭ̌sŭ/ <pь̀sъ>
+	>SLOVAK: /pˈɛs/ <pes> (7 changes)
+pĭ̌sŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲĭ̌sŭ > pʲĭ̌s	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+pʲĭ̌s > pʲs	Strong yers /ĭ, ŭ/ deleted
+pʲs > pʲes	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 4: SLOVAK
+pʲes > pʲˈes	Stress fixed on first syllable
+pʲˈes > pˈes	Loss of palatalization elsewhere
+pˈes > pˈɛs	/e/ -> /ɛ/
+pˈɛs		Final form
+
 "RIVER_1": /rɛːkǎ/ <rěkà>
 	>SLOVAK: /rɪ̯ˈɛka/ <rieka> (5 changes)
 rɛːkǎ		Etymon
@@ -1125,6 +1110,22 @@ ûːxo > uxo	Pitch accents are lost
 uxo > ˈuxo	Stress fixed on first syllable
 ˈuxo > ˈuxɔ	/o/ -> /ɔ/
 ˈuxɔ		Final form
+
+"WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
+	>SLOVAK: /vˈɫ̩k/ <vlk> (7 changes)
+vĭ̂lkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̂lkŭ > vʲĭ̂lkŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+vʲĭ̂lk > vʲlk	Strong yers /ĭ, ŭ/ deleted
+vʲlk > vlk	Regressive palatalization assimilation
+vlk > vl̩k	Syllabification of /r, l/
+STAGE 4: SLOVAK
+vl̩k > vˈl̩k	Stress fixed on first syllable
+vˈl̩k > vˈɫ̩k	/l/ darkening
+vˈɫ̩k		Final form
 
 "COLD_2": /xôːldĭnŭjĭ/ <xȏldьnъjь>
 	>SLOVAK: /xɫˈadniː/ <chladný> (9 changes)

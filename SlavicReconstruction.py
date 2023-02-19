@@ -623,10 +623,6 @@ def toSouthSlavic(word, **kwargs):
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
     )
     
-    # Pretonic short /e/ is deleted after palatals
-    # Except where this would produce an illegal sequence (stricter than in West Slavic)
-    word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?'], description='Pretonic /e/ is deleted after palatal consonants')
-
     # Palatal assimilation
     word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
     # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
@@ -637,6 +633,10 @@ def toSouthSlavic(word, **kwargs):
 
     # Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+
+    # Pretonic short /e/ is deleted after palatals
+    # Except where this would produce an illegal sequence (stricter than in West Slavic)
+    word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?', '([^aeɛioɔuỹ̀́̂̌ː̆ʲ]ʲ?){3,}'], description='Pretonic /e/ is deleted after palatal consonants')
 
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')

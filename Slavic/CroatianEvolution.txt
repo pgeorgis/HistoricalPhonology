@@ -1,19 +1,4 @@
-CROATIAN: 75.3% [70/93] (average 5.3 changes)
-
-"BEE_1": /bĭʧelǎ/ <bьčelà>
-	>CROATIAN: */pʧlâ/ - /pʧěla/ <pčèla>
-bĭʧelǎ		Etymon
-STAGE 1: COMMON SLAVIC
-bĭʧelǎ > bʲĭʧʲelǎ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-bʲĭʧʲelǎ > bʲĭʧʲlǎ	Pretonic /e/ is deleted after palatal consonants
-bʲĭʧʲlǎ > bʲʧʲlǎ	Loss of weak yers /ĭ, ŭ/ -> ∅
-bʲʧʲlǎ > pʲʧʲlǎ	Regressive voicing assimilation
-STAGE 3: SOUTHWEST SLAVIC
-pʲʧʲlǎ > pʧlǎ	Loss of palatalization
-STAGE 4: ŠTOKAVIAN
-pʧlǎ > pʧlâ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-pʧlâ		Final form
+CROATIAN: 76.3% [71/93] (average 5.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -21,8 +6,8 @@ pʧlâ		Final form
 STAGE 1: COMMON SLAVIC
 ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-ʧʲelovʲɛːkŭ > ʧʲlovʲɛːkŭ	Pretonic /e/ is deleted after palatal consonants
-ʧʲlovʲɛːkŭ > ʧʲlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲelovʲɛːkŭ > ʧʲelovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲelovʲɛːk > ʧʲlovʲɛːk	Pretonic /e/ is deleted after palatal consonants
 STAGE 3: SOUTHWEST SLAVIC
 ʧʲlovʲɛːk > ʧlovɛːk	Loss of palatalization
 ʧlovɛːk > ʧloʋɛːk	/v/ -> /ʋ/
@@ -333,6 +318,21 @@ bôːɡŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ -> ∅
 bôːɡ		Final form
+
+"BEE_1": /bĭʧelǎ/ <bьčelà>
+	>CROATIAN: /pʧěla/ <pčèla> (6 changes)
+bĭʧelǎ		Etymon
+STAGE 1: COMMON SLAVIC
+bĭʧelǎ > bʲĭʧʲelǎ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+bʲĭʧʲelǎ > bʲʧʲelǎ	Loss of weak yers /ĭ, ŭ/ -> ∅
+bʲʧʲelǎ > pʲʧʲelǎ	Regressive voicing assimilation
+STAGE 3: SOUTHWEST SLAVIC
+pʲʧʲelǎ > pʧelǎ	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+pʧelǎ > pʧelâ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+pʧelâ > pʧěla	Neo-Štokavian shift: non-initial accents are retracted and become rising
+pʧěla		Final form
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>CROATIAN: /ʧětiri/ <čètiri> (7 changes)

@@ -697,13 +697,20 @@ def toBulgarian(word, **kwargs):
     # Loss of palatalization
     word.end_rule('palatalization')
     word.multisub(
-        patterns=['l(?!ˈ?[ʲɛei])', 'ʲ(?!ˈɛ|j)', 'ʲj', 'lʲ?$'],
-        repls=['ɫ', '', 'ʲ', 'ɫ'],
+        patterns=['ʲ(?!ˈɛ|j)', 'ʲj'],
+        repls=['', 'ʲ'],
         description='Loss of palatalization except before stressed yat <ě> or /j/' # except before /ɛ/ (<ě>)
     )
 
-    # /ɲ/ merged with /n/
-    word.sub('ɲ', 'n', description='/ɲ/ merged with /n/')
+    # /l/ darkening
+    word.set_rule(
+        patterns=['l(?!ˈ?[ʲɛei])', 'lʲ?$'],
+        repls=['ɫ', 'ɫ'],
+        description='/l/ darkening'
+    )
+
+    # /ɲ, ʎ/ merged with /n, l/
+    word.multisub(['ɲ', 'ʎ'], ['n', 'l'], description='/ɲ, ʎ/ merged with /n, l/')
 
     # /c/ -> /ʧ/ -> /ʃt/
     word.sub('c', 'ʃt', description='/c/ -> /ʧ/ -> /ʃt/')

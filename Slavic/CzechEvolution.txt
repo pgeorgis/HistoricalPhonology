@@ -1,4 +1,16 @@
-CZECH: 64.1% [59/92] (average 7.0 changes)
+CZECH: 61.0% [61/100] (average 7.0 changes)
+
+"BERRY_3": /aˀɡoda/ <a̋goda>
+	>CZECH: */ˈaːɦoda/ - /jˈaɦoda/ <jahoda>
+aˀɡoda		Etymon
+STAGE 1: COMMON SLAVIC
+aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: CZECH-SLOVAK
+ǎɡoda > ǎɦoda	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+ǎɦoda > aːɦoda	Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/
+aːɦoda > ˈaːɦoda	Stress fixed on first syllable
+ˈaːɦoda		Final form
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>CZECH: */pʧlˈa/ - / fʧˈela/ <včela>
@@ -15,6 +27,22 @@ STAGE 3: CZECH
 pʧlǎ > pʧla	Loss of other pitch accents
 pʧla > pʧlˈa	Stress fixed on first syllable
 pʧlˈa		Final form
+
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>CZECH: */dʒˈɛʤ/ - /dˈɛːʃc/ <déšť>
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dŭ̌ʒʤʲĭ > dŭ̌ʒʤʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+dŭ̌ʒʤʲ > dʒʤʲ	Strong yers /ĭ, ŭ/ deleted
+dʒʤʲ > dʒeʤʲ	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 4: CZECH
+dʒeʤʲ > dʒˈeʤʲ	Stress fixed on first syllable
+dʒˈeʤʲ > dʒˈeʤ	Loss of palatalization elsewhere
+dʒˈeʤ > dʒˈɛʤ	/e, æ/ -> /ɛ/
+dʒˈɛʤ		Final form
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
 	>CZECH: */dˈl̩ɦiː/ - /dlˈou̯ɦiː/ <dlouhý>
@@ -67,6 +95,21 @@ jæzik > jˈæzik	Stress fixed on first syllable
 jˈæzik > jˈæzɪk	Short /i/ -> /ɪ/
 jˈæzɪk > jˈɛzɪk	/e, æ/ -> /ɛ/
 jˈɛzɪk		Final form
+
+"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
+	>CZECH: */ɦlˈupiː/ - /ɦlou̯piː/ <hloupý>
+ɡlǔːpŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ɡlǔːpɨː > ɡlǔːpiː	/ɨ/ -> /i/
+ɡlǔːpiː > ɦlǔːpiː	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+ɦlǔːpiː > ɦluːpiː	Loss of other pitch accents
+ɦluːpiː > ɦlˈuːpiː	Stress fixed on first syllable
+ɦlˈuːpiː > ɦlˈupiː	Czech vowel length conditioned by syllable structure and morphology
+ɦlˈupiː		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CZECH: */ɦlˈaːva/ - /ɦlˈava/ <hlava>
@@ -123,6 +166,17 @@ kˈorʲɛːnʲ > kˈorʲɛnʲ	Czech vowel length conditioned by syllable structu
 kˈorʲɛnʲ > kˈorʲɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/ before reflexes of <ě>, <ę>, <i> and word finally
 kˈorʲɛɲ > kˈor̝ɛɲ	/rʲ/ -> /r̝/
 kˈor̝ɛɲ		Final form
+
+"SKIN_1": /kǒʒa/ <kòža>
+	>CZECH: */kˈuːʒa/ - /kˈuːʒɛ/ <kůže>
+kǒʒa		Etymon
+STAGE 1: CZECH
+kǒʒa > koʒa	Loss of other pitch accents
+koʒa > kˈoʒa	Stress fixed on first syllable
+kˈoʒa > kˈoːʒa	Czech vowel length conditioned by syllable structure and morphology
+kˈoːʒa > kˈʊ̯oʒa	/oː/ diphthongizes to /ʊ̯o/
+kˈʊ̯oʒa > kˈuːʒa	Monophthongization: /ʊ̯o/ -> /uː/
+kˈuːʒa		Final form
 
 "BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
 	>CZECH: */kˈr̝̩f/ - /krˈɛf/ <krev>
@@ -270,6 +324,20 @@ nˈoʦ > nˈoːʦ	Czech vowel length conditioned by syllable structure and morph
 nˈoːʦ > nˈʊ̯oʦ	/oː/ diphthongizes to /ʊ̯o/
 nˈʊ̯oʦ > nˈuːʦ	Monophthongization: /ʊ̯o/ -> /uː/
 nˈuːʦ		Final form
+
+"NOSE_1": /nôːsŭ/ <nȏsъ>
+	>CZECH: */nˈuːs/ - /nˈos/ <nos>
+nôːsŭ		Etymon
+STAGE 1: WEST SLAVIC
+nôːsŭ > nôːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH
+nôːs > nôs	Non-final vowels shortened in words with circumflex accent
+nôs > nos	Loss of other pitch accents
+nos > nˈos	Stress fixed on first syllable
+nˈos > nˈoːs	Czech vowel length conditioned by syllable structure and morphology
+nˈoːs > nˈʊ̯os	/oː/ diphthongizes to /ʊ̯o/
+nˈʊ̯os > nˈuːs	Monophthongization: /ʊ̯o/ -> /uː/
+nˈuːs		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>CZECH: */lˈuːkɛt/ - /lˈokɛt/ <loket>
@@ -502,6 +570,23 @@ xlʲɛ̌p > xlʲɛp	Loss of other pitch accents
 xlʲɛp > xlʲˈɛp	Stress fixed on first syllable
 xlʲˈɛp > xlˈɛp	Loss of palatalization elsewhere
 xlˈɛp		Final form
+
+"SPINE_1": /xrĭbĭtŭ/ <xrьbьtъ>
+	>CZECH: */xˈr̩pt/ - /ɦr̝bˈɛt/ <hřbet>
+xrĭbĭtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+xrʲbʲĭt > xr̩bʲĭt	Syllabification of /r, l/
+xr̩bʲĭt > xrʲ̩ʲbʲĭt	Regressive palatalization assimilation
+xrʲ̩ʲbʲĭt > xrʲ̩ʲbʲt	Strong yers /ĭ, ŭ/ deleted
+xrʲ̩ʲbʲt > xrʲ̩ʲpʲt	Regressive voicing assimilation
+STAGE 4: CZECH
+xrʲ̩ʲpʲt > xˈrʲ̩ʲpʲt	Stress fixed on first syllable
+xˈrʲ̩ʲpʲt > xˈr̩pt	Regressive palatalization assimilation
+xˈr̩pt		Final form
 
 "EARTH_1": /zemʎǎ/ <zemľà>
 	>CZECH: */zˈɛmla/ - /zˈɛmɲɛ/ <země>
@@ -859,6 +944,20 @@ lʲˈet > lˈet	Loss of palatalization elsewhere
 lˈet > lˈɛt	/e, æ/ -> /ɛ/
 lˈɛt		Final form
 
+"FOREST_3": /lɛ̂ːsŭ/ <lě̑sъ>
+	>CZECH: /lˈɛs/ <les> (6 changes)
+lɛ̂ːsŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lɛ̂ːsŭ > lʲɛ̂ːsŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+lʲɛ̂ːsŭ > lʲɛ̂ːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH
+lʲɛ̂ːs > lʲɛ̂s	Non-final vowels shortened in words with circumflex accent
+lʲɛ̂s > lʲɛs	Loss of other pitch accents
+lʲɛs > lʲˈɛs	Stress fixed on first syllable
+lʲˈɛs > lˈɛs	Loss of palatalization elsewhere
+lˈɛs		Final form
+
 "LEAF_1": /lîːstŭ/ <lȋstъ>
 	>CZECH: /lˈɪst/ <list> (7 changes)
 lîːstŭ		Etymon
@@ -910,6 +1009,25 @@ mûːʃ > mûʃ	Non-final vowels shortened in words with circumflex accent
 mûʃ > muʃ	Loss of other pitch accents
 muʃ > mˈuʃ	Stress fixed on first syllable
 mˈuʃ		Final form
+
+"THOUGHT_1": /mɨ̂ːslĭ/ <my̑slь>
+	>CZECH: /mˈɪsl̩/ <mysl> (10 changes)
+mɨ̂ːslĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɨ̂ːslĭ > mɨ̂ːslʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mɨ̂ːslʲĭ > mɨ̂ːsʲlʲĭ	Regressive palatalization assimilation
+mɨ̂ːsʲlʲĭ > mɨ̂ːsʲlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+mɨ̂ːsʲlʲ > mɨ̂ːsʲl̩	Syllabification of /r, l/
+mɨ̂ːsʲl̩ > mɨ̂ːsl̩	Regressive palatalization assimilation
+mɨ̂ːsl̩ > mîːsl̩	/ɨ/ -> /i/
+STAGE 4: CZECH
+mîːsl̩ > mîsl̩	Non-final vowels shortened in words with circumflex accent
+mîsl̩ > misl̩	Loss of other pitch accents
+misl̩ > mˈisl̩	Stress fixed on first syllable
+mˈisl̩ > mˈɪsl̩	Short /i/ -> /ɪ/
+mˈɪsl̩		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>CZECH: /ˈoblak/ <oblak> (5 changes)

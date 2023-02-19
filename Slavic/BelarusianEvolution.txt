@@ -1,4 +1,17 @@
-BELARUSIAN: 78.3% [72/92] (average 6.6 changes)
+BELARUSIAN: 76.5% [75/98] (average 6.5 changes)
+
+"BERRY_3": /aˀɡoda/ <a̋goda>
+	>BELARUSIAN: */ˈaɣada/ - /jˈæɣada/ <ягада>
+aˀɡoda		Etymon
+STAGE 1: COMMON SLAVIC
+aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ǎɡoda > ˈaɡoda	Pitch accent becomes stress accent
+STAGE 3: RUTHENIAN
+ˈaɡoda > ˈaɣoda	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: BELARUSIAN
+ˈaɣoda > ˈaɣada	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+ˈaɣada		Final form
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BELARUSIAN: */pʲʧʲæɫˈa/ - /pʧaɫˈa/ <пчала>
@@ -45,6 +58,21 @@ STAGE 4: BELARUSIAN
 ʧʲetˈɨrɨ > ʧʲatˈɨrɨ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 ʧʲatˈɨrɨ > ʧʲætˈɨrɨ	/a/ -> /æ/ after palatal consonants
 ʧʲætˈɨrɨ		Final form
+
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>BELARUSIAN: */dˈoʐʤʲ/ - /dˈoʂʧ/ <дождж>
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dŭ̌ʒʤʲĭ > dˈŭʒʤʲĭ	Pitch accent becomes stress accent
+dˈŭʒʤʲĭ > dˈŭʒʤʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dˈŭʒʤʲ > dˈoʒʤʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUTHENIAN
+dˈoʒʤʲ > dˈoʒʲʤʲ	Sibilants also become palatalized regressively
+STAGE 4: NORTHEAST SLAVIC
+dˈoʒʲʤʲ > dˈoʐʤʲ	/ʃ, ʒ/ harden to /ʂ, ʐ/
+dˈoʐʤʲ		Final form
 
 "SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
 	>BELARUSIAN: */ɣɫˈatkʲi/ - /ɣɫˈatʲkʲi/ <гладкі>
@@ -285,6 +313,20 @@ STAGE 4: NORTHEAST SLAVIC
 vʲˈewk > vʲˈowk	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
 vʲˈowk > vʲˈɵwk	/o/ -> /ɵ/ after palatal consonants
 vʲˈɵwk		Final form
+
+"SPINE_1": /xrĭbĭtŭ/ <xrьbьtъ>
+	>BELARUSIAN: */xˈorʲbʲet/ - /xrɨbʲˈet/ <хрыбет>
+xrĭbĭtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
+xrʲbʲĭt > xˈorʲbʲĭt	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+xˈorʲbʲĭt > xˈorʲbʲet	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: BELARUSIAN
+xˈorʲbʲet > xˈorbʲet	Palatalization lost on /r/
+xˈorbʲet > xˈorʲbʲet	Regressive palatalization assimilation
+xˈorʲbʲet		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>BELARUSIAN: */ʐanˈa/ - /ʐɨnˈa/ <жына>
@@ -678,6 +720,19 @@ lʲˈet > lʲˈot	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC
 lʲˈot > lʲˈɵt	/o/ -> /ɵ/ after palatal consonants
 lʲˈɵt		Final form
 
+"FOREST_3": /lɛ̂ːsŭ/ <lě̑sъ>
+	>BELARUSIAN: /lʲˈes/ <лес> (5 changes)
+lɛ̂ːsŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lɛ̂ːsŭ > lʲɛ̂ːsŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+lʲɛ̂ːsŭ > lʲˈɛːsŭ	Pitch accent becomes stress accent
+lʲˈɛːsŭ > lʲˈɛsŭ	Loss of vowel length
+lʲˈɛsŭ > lʲˈɛs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: BELARUSIAN
+lʲˈɛs > lʲˈes	/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+lʲˈes		Final form
+
 "SUMMER_1": /lɛ̌to/ <lě̀to>
 	>BELARUSIAN: /lʲˈeta/ <лета> (4 changes)
 lɛ̌to		Etymon
@@ -780,6 +835,18 @@ mˈuʒ > mˈuʃ	Final obstruent devoicing
 mˈuʃ > mˈuʂ	/ʃ, ʒ/ harden to /ʂ, ʐ/
 mˈuʂ		Final form
 
+"THOUGHT_1": /mɨ̂ːslĭ/ <my̑slь>
+	>BELARUSIAN: /mˈɨsʲlʲ/ <мысль> (5 changes)
+mɨ̂ːslĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɨ̂ːslĭ > mɨ̂ːslʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mɨ̂ːslʲĭ > mˈɨːslʲĭ	Pitch accent becomes stress accent
+mˈɨːslʲĭ > mˈɨslʲĭ	Loss of vowel length
+mˈɨslʲĭ > mˈɨsʲlʲĭ	Regressive palatalization assimilation
+mˈɨsʲlʲĭ > mˈɨsʲlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+mˈɨsʲlʲ		Final form
+
 "FOOT_2": /noɡǎ/ <nogà>
 	>BELARUSIAN: /naɣˈa/ <нага> (3 changes)
 noɡǎ		Etymon
@@ -821,6 +888,15 @@ nˈoʨĭ > nˈoʨ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: RUTHENIAN
 nˈoʨ > nˈoʧ	/ʨ/ -> /ʧ/
 nˈoʧ		Final form
+
+"NOSE_1": /nôːsŭ/ <nȏsъ>
+	>BELARUSIAN: /nˈos/ <нос> (3 changes)
+nôːsŭ		Etymon
+STAGE 1: EAST SLAVIC
+nôːsŭ > nˈoːsŭ	Pitch accent becomes stress accent
+nˈoːsŭ > nˈosŭ	Loss of vowel length
+nˈosŭ > nˈos	Loss of weak yers /ĭ, ŭ/ -> ∅
+nˈos		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>BELARUSIAN: /aɣˈonʲ/ <агонь> (5 changes)

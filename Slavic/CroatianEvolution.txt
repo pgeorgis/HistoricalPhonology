@@ -1,4 +1,13 @@
-CROATIAN: 76.3% [71/93] (average 5.3 changes)
+CROATIAN: 74.0% [74/100] (average 5.2 changes)
+
+"BERRY_3": /aˀɡoda/ <a̋goda>
+	>CROATIAN: */âɡoda/ - /jâɡoda/ <jȁgoda>
+aˀɡoda		Etymon
+STAGE 1: COMMON SLAVIC
+aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: ŠTOKAVIAN
+ǎɡoda > âɡoda	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+âɡoda		Final form
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -41,6 +50,21 @@ d̂va > d̂ʋa	/v/ -> /ʋ/
 STAGE 3: ŠTOKAVIAN
 d̂ʋa > d̂ʋâ	Falling tones added to unaccented monosyllabic words
 d̂ʋâ		Final form
+
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>CROATIAN: */dâʒʤ/ - /dâʒd/ <dȁžd>
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: COMMON SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+dŭ̌ʒʤʲĭ > dŭ̌ʒʤʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+dŭ̌ʒʤʲ > də̌ʒʤʲ	Strong yers /ĭ, ŭ/ -> /ə/
+də̌ʒʤʲ > də̌ʒʤ	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+də̌ʒʤ > də̂ʒʤ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+də̂ʒʤ > dâʒʤ	Strong yer reflex /ə/ -> /a/
+dâʒʤ		Final form
 
 "LONG_1": /dĭˀlɡŭ/ <dь̀lgъ>
 	>CROATIAN: */dûːɡ/ - /dûɡ/ <dȕg>
@@ -162,6 +186,22 @@ môrʲe		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 môrʲe > môre	Loss of palatalization
 môre		Final form
+
+"THOUGHT_1": /mɨ̂ːslĭ/ <my̑slь>
+	>CROATIAN: */mîːso/ - /mîːsao/ <mȋsao>
+mɨ̂ːslĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɨ̂ːslĭ > mɨ̂ːslʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mɨ̂ːslʲĭ > mɨ̂ːslʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+mɨ̂ːslʲ > mîːslʲ	/ɨ/ -> /i/
+mîːslʲ > mʲîːslʲ	Palatalization before front vowels
+STAGE 3: SOUTHWEST SLAVIC
+mʲîːslʲ > mîːsl	Loss of palatalization
+STAGE 4: STANDARD CROATIAN
+mîːsl > mîːsw	/l/ -> /w/ in syllable coda
+mîːsw > mîːso	Word-final /w/ vocalized to /o/
+mîːso		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>CROATIAN: */nôɡat/ - /nôkat/ <nȍkat>
@@ -296,6 +336,20 @@ xlâːdʲən > xlâːdən	Loss of palatalization
 STAGE 4: ŠTOKAVIAN
 xlâːdən > xlâːdan	Strong yer reflex /ə/ -> /a/
 xlâːdan		Final form
+
+"SPINE_1": /xrĭbĭtŭ/ <xrьbьtъ>
+	>CROATIAN: */xrbat/ - /xr̩̂bat/ <hȑbat>
+xrĭbĭtŭ		Etymon
+STAGE 1: COMMON SLAVIC
+xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+xrʲbʲĭt > xrʲbʲət	Strong yers /ĭ, ŭ/ -> /ə/
+xrʲbʲət > xrbət	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+xrbət > xrbat	Strong yer reflex /ə/ -> /a/
+xrbat		Final form
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>CROATIAN: /bjêːl/ <bijȇl> (5 changes)
@@ -436,6 +490,15 @@ STAGE 4: ŠTOKAVIAN
 ɡlâdək > ɡlâdak	Strong yer reflex /ə/ -> /a/
 ɡlâdak		Final form
 
+"STUPID_1": /ɡlǔːpŭ/ <glũpъ>
+	>CROATIAN: /ɡlûːp/ <glȗp> (2 changes)
+ɡlǔːpŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡlǔːpŭ > ɡlǔːp	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: ŠTOKAVIAN
+ɡlǔːp > ɡlûːp	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+ɡlûːp		Final form
+
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CROATIAN: /ɡlǎːʋa/ <gláva> (5 changes)
 ɡolvaˀ		Etymon
@@ -544,6 +607,13 @@ STAGE 3: SOUTHWEST SLAVIC
 kôstʲ > kôːstʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
 kôːstʲ > kôːst	Loss of palatalization
 kôːst		Final form
+
+"SKIN_1": /kǒʒa/ <kòža>
+	>CROATIAN: /kôʒa/ <kȍža> (1 changes)
+kǒʒa		Etymon
+STAGE 1: ŠTOKAVIAN
+kǒʒa > kôʒa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+kôʒa		Final form
 
 "WING_1": /kriːdlǒ/ <krīdlò>
 	>CROATIAN: /krǐːlo/ <krílo> (5 changes)
@@ -714,6 +784,13 @@ nôːcĭ > nôːc	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: ŠTOKAVIAN
 nôːc > nôːʨ	/c/ -> /ʨ/
 nôːʨ		Final form
+
+"NOSE_1": /nôːsŭ/ <nȏsъ>
+	>CROATIAN: /nôːs/ <nȏs> (1 changes)
+nôːsŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+nôːsŭ > nôːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+nôːs		Final form
 
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>CROATIAN: /ôblaːk/ <ȍblāk> (2 changes)

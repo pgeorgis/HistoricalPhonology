@@ -226,7 +226,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.sub('ej', 'i', 'Monophthongization: /ej/ -> /i/')
 
     # Addition of /j/ before word-initial front vowels
-    word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
+    word.sub('(?<!.)(?=[ieɛa])', 'j', description='Addition of /j/ before word-initial front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 

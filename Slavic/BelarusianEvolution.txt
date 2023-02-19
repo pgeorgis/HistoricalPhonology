@@ -1,17 +1,4 @@
-BELARUSIAN: 76.5% [75/98] (average 6.5 changes)
-
-"BERRY_3": /aˀɡoda/ <a̋goda>
-	>BELARUSIAN: */ˈaɣada/ - /jˈæɣada/ <ягада>
-aˀɡoda		Etymon
-STAGE 1: COMMON SLAVIC
-aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-ǎɡoda > ˈaɡoda	Pitch accent becomes stress accent
-STAGE 3: RUTHENIAN
-ˈaɡoda > ˈaɣoda	Lenition: /ɡ/ -> /ɣ/
-STAGE 4: BELARUSIAN
-ˈaɣoda > ˈaɣada	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
-ˈaɣada		Final form
+BELARUSIAN: 77.6% [76/98] (average 6.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BELARUSIAN: */pʲʧʲæɫˈa/ - /pʧaɫˈa/ <пчала>
@@ -338,6 +325,21 @@ STAGE 2: NORTHEAST SLAVIC
 STAGE 3: BELARUSIAN
 ʐenˈa > ʐanˈa	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 ʐanˈa		Final form
+
+"BERRY_3": /aˀɡoda/ <a̋goda>
+	>BELARUSIAN: /jˈæɣada/ <ягада> (6 changes)
+aˀɡoda		Etymon
+STAGE 1: COMMON SLAVIC
+aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
+ǎɡoda > jǎɡoda	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jǎɡoda > jˈaɡoda	Pitch accent becomes stress accent
+STAGE 3: RUTHENIAN
+jˈaɡoda > jˈaɣoda	Lenition: /ɡ/ -> /ɣ/
+STAGE 4: BELARUSIAN
+jˈaɣoda > jˈaɣada	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+jˈaɣada > jˈæɣada	/a/ -> /æ/ after palatal consonants
+jˈæɣada		Final form
 
 "WHITE_1": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>BELARUSIAN: /bʲˈeɫɨ/ <белы> (8 changes)

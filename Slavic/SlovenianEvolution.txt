@@ -1,14 +1,4 @@
-SLOVENIAN: 66.3% [63/95] (average 5.6 changes)
-
-"BERRY_3": /aˀɡoda/ <a̋goda>
-	>SLOVENIAN: */àːɡɔda/ - /jàːɡɔda/ <jágoda>
-aˀɡoda		Etymon
-STAGE 1: COMMON SLAVIC
-aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: SLOVENIAN
-ǎɡoda > àːɡoda	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
-àːɡoda > àːɡɔda	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
-àːɡɔda		Final form
+SLOVENIAN: 67.4% [64/95] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -418,6 +408,17 @@ STAGE 3: SLOVENIAN
 ʒə̂lt > ʒə́ːlt	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
 ʒə́ːlt > ʒə́ːu̯t	/l/ vocalizes to /u̯/ in syllable coda
 ʒə́ːu̯t		Final form
+
+"BERRY_3": /aˀɡoda/ <a̋goda>
+	>SLOVENIAN: /jàːɡɔda/ <jágoda> (4 changes)
+aˀɡoda		Etymon
+STAGE 1: COMMON SLAVIC
+aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
+ǎɡoda > jǎɡoda	Addition of /j/ before word-initial front vowels
+STAGE 2: SLOVENIAN
+jǎɡoda > jàːɡoda	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
+jàːɡoda > jàːɡɔda	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+jàːɡɔda		Final form
 
 "WHITE_1": /bɛ̌ːlŭ/ <bě̃lъ>
 	>SLOVENIAN: /bèːu̯/ <bẹ́ł> (6 changes)

@@ -1173,7 +1173,8 @@ def CzechVowelLength(form, n_syl, pos):
                 # Disyllabic words with monosyllabic roots should be trimoraic 
                 # If the theme is one which is allowed to be long, shorten the root
                 if (pos, theme) in long_themes:
-                    root = re.sub('(?<!ɛ)ː', '', root)
+                    root = re.sub('(?<![ɛu])ː', '', root)
+                    root = re.sub('uː', 'ou̯', root)
                 # If the theme is one which allows long root, lengthen (non-initial) /o/ in root
                 elif (pos, theme) in long_root_short_themes:
                     root = re.sub(r'(^[^ˈ]+.*)([o])', r'\1\2ː', root)

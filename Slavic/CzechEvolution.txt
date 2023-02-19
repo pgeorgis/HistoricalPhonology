@@ -1,4 +1,4 @@
-CZECH: 61.0% [61/100] (average 7.0 changes)
+CZECH: 62.0% [62/100] (average 7.0 changes)
 
 "BERRY_3": /aˀɡoda/ <a̋goda>
 	>CZECH: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -96,21 +96,6 @@ jæzik > jˈæzik	Stress fixed on first syllable
 jˈæzik > jˈæzɪk	Short /i/ -> /ɪ/
 jˈæzɪk > jˈɛzɪk	/e, æ/ -> /ɛ/
 jˈɛzɪk		Final form
-
-"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
-	>CZECH: */ɦlˈupiː/ - /ɦlou̯piː/ <hloupý>
-ɡlǔːpŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-ɡlǔːpɨː > ɡlǔːpiː	/ɨ/ -> /i/
-ɡlǔːpiː > ɦlǔːpiː	/ɡ/ -> /ɦ/
-STAGE 3: CZECH
-ɦlǔːpiː > ɦluːpiː	Loss of other pitch accents
-ɦluːpiː > ɦlˈuːpiː	Stress fixed on first syllable
-ɦlˈuːpiː > ɦlˈupiː	Czech vowel length conditioned by syllable structure and morphology
-ɦlˈupiː		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CZECH: */ɦlˈaːva/ - /ɦlˈava/ <hlava>
@@ -798,6 +783,21 @@ STAGE 4: CZECH
 ɦlǎtkiː > ɦlatkiː	Loss of other pitch accents
 ɦlatkiː > ɦlˈatkiː	Stress fixed on first syllable
 ɦlˈatkiː		Final form
+
+"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
+	>CZECH: /ɦlˈou̯piː/ <hloupý> (7 changes)
+ɡlǔːpŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ɡlǔːpɨː > ɡlǔːpiː	/ɨ/ -> /i/
+ɡlǔːpiː > ɦlǔːpiː	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+ɦlǔːpiː > ɦluːpiː	Loss of other pitch accents
+ɦluːpiː > ɦlˈuːpiː	Stress fixed on first syllable
+ɦlˈuːpiː > ɦlˈou̯piː	Czech vowel length conditioned by syllable structure and morphology
+ɦlˈou̯piː		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>CZECH: /ɦˈoɟɪna/ <hodina> (5 changes)

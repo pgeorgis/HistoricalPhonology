@@ -1,4 +1,4 @@
-SLOVAK: 72.0% [72/100] (average 7.4 changes)
+SLOVAK: 73.0% [73/100] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -78,22 +78,6 @@ jæzǐk > jæzik	Pitch accents are lost
 jæzik > jˈæzik	Stress fixed on first syllable
 jˈæzik > jˈazik	/æ/ merged with /a/ except after labials
 jˈazik		Final form
-
-"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
-	>SLOVAK: */ɦɫˈuːpi/ - /ɦɫuːpi/ <hlúpy>
-ɡlǔːpŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: CZECH-SLOVAK
-ɡlǔːpɨː > ɡlǔːpiː	/ɨ/ -> /i/
-ɡlǔːpiː > ɦlǔːpiː	/ɡ/ -> /ɦ/
-STAGE 3: SLOVAK
-ɦlǔːpiː > ɦluːpiː	Pitch accents are lost (neoacute: vowel length preserved)
-ɦluːpiː > ɦlˈuːpiː	Stress fixed on first syllable
-ɦlˈuːpiː > ɦlˈuːpi	Rhythmic rule: shortening of the second of two consecutive long syllables
-ɦlˈuːpi > ɦɫˈuːpi	/l/ darkening
-ɦɫˈuːpi		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>SLOVAK: */ɦɫˈaːʋa/ - /ɦɫˈaʋa/ <hlava>
@@ -645,6 +629,22 @@ STAGE 4: SLOVAK
 ɦlatkiː > ɦlˈatkiː	Stress fixed on first syllable
 ɦlˈatkiː > ɦɫˈatkiː	/l/ darkening
 ɦɫˈatkiː		Final form
+
+"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
+	>SLOVAK: /ɦɫˈuːpi/ <hlúpy> (8 changes)
+ɡlǔːpŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: CZECH-SLOVAK
+ɡlǔːpɨː > ɡlǔːpiː	/ɨ/ -> /i/
+ɡlǔːpiː > ɦlǔːpiː	/ɡ/ -> /ɦ/
+STAGE 3: SLOVAK
+ɦlǔːpiː > ɦluːpiː	Pitch accents are lost (neoacute: vowel length preserved)
+ɦluːpiː > ɦlˈuːpiː	Stress fixed on first syllable
+ɦlˈuːpiː > ɦlˈuːpi	Rhythmic rule: shortening of the second of two consecutive long syllables
+ɦlˈuːpi > ɦɫˈuːpi	/l/ darkening
+ɦɫˈuːpi		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>SLOVAK: /ɦˈɔɟina/ <hodina> (5 changes)

@@ -1,4 +1,4 @@
-MACEDONIAN: 71.3% [62/87] (average 5.7 changes)
+MACEDONIAN: 72.4% [63/87] (average 5.7 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>MACEDONIAN: */pʧˈela/ - /pʧˈeɫa/ <пчела>
@@ -60,17 +60,6 @@ STAGE 4: MACEDONIAN
 ʧʲˈĭrn > ʧʲˈorn	Strong yers /ĭ, ŭ/ -> /o/
 ʧʲˈorn > ʧˈorn	Loss of palatalization
 ʧˈorn		Final form
-
-"TREE_1": /drŭ̂vo/ <drъ̏vo>
-	>MACEDONIAN: */drvˈo/ - /dˈr̩vo/ <дрво>
-drŭ̂vo		Etymon
-STAGE 1: SOUTH SLAVIC
-drŭ̂vo > dr̂vo	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-dr̂vo > dˈrvo	Pitch accent becomes stress accent
-STAGE 3: MACEDONIAN
-dˈrvo > drvˈo	Stress fixed on antepenultimate syllable
-drvˈo		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>MACEDONIAN: */ˈedin/ - /eden/ <eden>
@@ -433,6 +422,19 @@ dˈobr > dˈobɤr	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 3: MACEDONIAN
 dˈobɤr > dˈobar	/ɤ/ merged with /a/
 dˈobar		Final form
+
+"TREE_1": /drŭ̂vo/ <drъ̏vo>
+	>MACEDONIAN: /dˈr̩vo/ <дрво> (5 changes)
+drŭ̂vo		Etymon
+STAGE 1: SOUTH SLAVIC
+drŭ̂vo > dr̂vo	Loss of weak yers /ĭ, ŭ/ -> ∅
+dr̂vo > dr̩̂vo	Syllabification of /r, l/
+STAGE 2: SOUTHEAST SLAVIC
+dr̩̂vo > dr̩vô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
+dr̩vô > dr̩vˈo	Pitch accent becomes stress accent
+STAGE 3: MACEDONIAN
+dr̩vˈo > dˈr̩vo	Stress fixed on antepenultimate syllable
+dˈr̩vo		Final form
 
 "SMOKE_1": /dɨˀmŭ/ <dỳmъ>
 	>MACEDONIAN: /dˈim/ <дим> (6 changes)

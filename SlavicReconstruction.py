@@ -631,6 +631,9 @@ def toSouthSlavic(word, **kwargs):
     word.sub('kʲ', 'ʦ')
     word.sub('ɡʲ', 'ʣ')
 
+    # Syllabification of /r, l/
+    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
+
     # Loss of weak yers /ĭ, ŭ/
     word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
 
@@ -725,15 +728,18 @@ def toBulgarian(word, **kwargs):
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
 
+    # /ɤ/ inserted before syllabic liquids
+    word.sub(r'([rlɫ])̩', r'ɤ\1', description='/ɤ/ inserted before syllabic liquids')
+
     # Unstressed vowel reduction
-    word.multisub(
+    word.set_rule(
         patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)[oɔ]'], # '(?<!ˈ)ɛ'
         repls=['ɐ', 'o'], # 'ɤ'
         description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/'
     )
 
     # Stressed mid vowels vowels -> open
-    word.multisub(
+    word.set_rule(
         patterns=['e', 'ˈo'],
         repls=['ɛ', 'ˈɔ'],
         description='Mid vowels open: /e, o/ -> /ɛ, ɔ/'
@@ -928,9 +934,6 @@ def toChakavian(word, **kwargs):
 
 def toShtokavian(word, regions=[], **kwargs):
     word.set_stage('Štokavian')
-
-    # Syllabification of /r, l/
-    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
 
     # Falling tones added to unaccented monosyllabic words
     word.sub_nsyl(r'([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')

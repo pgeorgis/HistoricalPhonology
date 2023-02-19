@@ -1,4 +1,4 @@
-BULGARIAN: 67.7% [63/93] (average 6.2 changes)
+BULGARIAN: 68.8% [64/93] (average 6.2 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BULGARIAN: */pʧɫˈa/ - /pʧɛɫˈa/ <пчела>
@@ -117,17 +117,6 @@ STAGE 2: BULGARIAN
 ɡodʲina > ɡodina	Loss of palatalization except before stressed yat <ě> or /j/
 ɡodina > ɡodinɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 ɡodinɐ		Final form
-
-"HORSE_1": /kǒɲĭ/ <kòňь>
-	>BULGARIAN: */kˈɔɲ/ - /kˈon/ <кон>
-kǒɲĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-kǒɲĭ > kǒɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-kǒɲ > kˈoɲ	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-kˈoɲ > kˈɔɲ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-kˈɔɲ		Final form
 
 "KING_1": /kǒːrʎŭ/ <kõrľь>
 	>BULGARIAN: */krˈaʎ/ - /krˈaɫ/ <крал>
@@ -604,6 +593,18 @@ kolʲɛ̌no > kolʲˈɛno	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
 kolʲˈɛno > kolʲˈano	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 kolʲˈano		Final form
+
+"HORSE_1": /kǒɲĭ/ <kòňь>
+	>BULGARIAN: /kˈɔn/ <кон> (4 changes)
+kǒɲĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+kǒɲĭ > kǒɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+kǒɲ > kˈoɲ	Pitch accent becomes stress accent
+STAGE 3: BULGARIAN
+kˈoɲ > kˈon	/ɲ/ merged with /n/
+kˈon > kˈɔn	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+kˈɔn		Final form
 
 "BARK_1": /korǎ/ <korà>
 	>BULGARIAN: /korˈa/ <кора> (1 changes)

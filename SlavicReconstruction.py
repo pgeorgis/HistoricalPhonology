@@ -224,9 +224,6 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')
     word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ -> /u/')
     word.sub('ej', 'i', 'Monophthongization: /ej/ -> /i/')
-    # word.sub('aj', 'eː')
-    # word.sub('j?aw', 'u')
-    # word.sub('ej', 'i')
 
     # Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
@@ -704,6 +701,9 @@ def toBulgarian(word, **kwargs):
         repls=['ɫ', '', 'ʲ', 'ɫ'],
         description='Loss of palatalization except before stressed yat <ě> or /j/' # except before /ɛ/ (<ě>)
     )
+
+    # /ɲ/ merged with /n/
+    word.sub('ɲ', 'n', description='/ɲ/ merged with /n/')
 
     # /c/ -> /ʧ/ -> /ʃt/
     word.sub('c', 'ʃt', description='/c/ -> /ʧ/ -> /ʃt/')

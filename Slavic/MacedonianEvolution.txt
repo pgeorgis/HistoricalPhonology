@@ -1,4 +1,4 @@
-MACEDONIAN: 71.3% [62/87] (average 5.6 changes)
+MACEDONIAN: 71.3% [62/87] (average 5.7 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>MACEDONIAN: */pʧlˈa/ - /pʧˈeɫa/ <пчела>
@@ -218,7 +218,7 @@ sŭ̂lnĭʦe > sŭ̂lnʲĭʦʲe	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 sŭ̂lnʲĭʦʲe > sŭ̂lnʲʦʲe	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
-sŭ̂lnʲʦʲe > sŭlnʲʦʲê	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+sŭ̂lnʲʦʲe > sŭlnʲʦʲê	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 sŭlnʲʦʲê > sŭlnʲʦʲˈe	Pitch accent becomes stress accent
 STAGE 4: MACEDONIAN
 sŭlnʲʦʲˈe > solnʲʦʲˈe	Strong yers /ĭ, ŭ/ -> /o/
@@ -235,7 +235,7 @@ STAGE 2: SOUTH SLAVIC
 sʲĭ̂rdʲĭʦʲe > sʲĭ̂rdʲʦʲe	Loss of weak yers /ĭ, ŭ/ -> ∅
 sʲĭ̂rdʲʦʲe > sʲĭ̂rʦʲe	/tʦ, dʦ/ -> /ʦ/
 STAGE 3: SOUTHEAST SLAVIC
-sʲĭ̂rʦʲe > sʲĭrʦʲê	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+sʲĭ̂rʦʲe > sʲĭrʦʲê	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 sʲĭrʦʲê > sʲĭrʦʲˈe	Pitch accent becomes stress accent
 STAGE 4: MACEDONIAN
 sʲĭrʦʲˈe > sʲorʦʲˈe	Strong yers /ĭ, ŭ/ -> /o/
@@ -330,14 +330,12 @@ STAGE 2: SOUTH SLAVIC
 xôːldʲĭnŭ > xlâːdʲĭnŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
 xlâːdʲĭnŭ > xlâːdʲĭn	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
-xlâːdʲĭn > xlaːdʲî̆n	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
-xlaːdʲî̆n > xlaːdʲˈĭn	Pitch accent becomes stress accent
-xlaːdʲˈĭn > xladʲˈĭn	Loss of vowel length
+xlâːdʲĭn > xlˈaːdʲĭn	Pitch accent becomes stress accent
+xlˈaːdʲĭn > xlˈadʲĭn	Loss of vowel length
 STAGE 4: MACEDONIAN
-xladʲˈĭn > xladʲˈon	Strong yers /ĭ, ŭ/ -> /o/
-xladʲˈon > xladˈon	Loss of palatalization
-xladˈon > ladˈon	/x/ lost or merged with /v/
-ladˈon > lˈadon	Stress fixed on antepenultimate syllable
+xlˈadʲĭn > xlˈadʲon	Strong yers /ĭ, ŭ/ -> /o/
+xlˈadʲon > xlˈadon	Loss of palatalization
+xlˈadon > lˈadon	/x/ lost or merged with /v/
 lˈadon		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
@@ -721,9 +719,9 @@ mʲlɛːkǒ > mʲlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: SOUTHEAST SLAVIC
 mʲlʲɛːkǒ > mʲlʲɛːkˈo	Pitch accent becomes stress accent
 mʲlʲɛːkˈo > mʲlʲɛkˈo	Loss of vowel length
+mʲlʲɛkˈo > mʲlʲˈɛko	Stress is attracted to reflex of Proto-Slavic yat <ě>
 STAGE 4: MACEDONIAN
-mʲlʲɛkˈo > mlɛkˈo	Loss of palatalization
-mlɛkˈo > mlˈɛko	Stress fixed on antepenultimate syllable
+mʲlʲˈɛko > mlˈɛko	Loss of palatalization
 mlˈɛko > mlˈeko	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 mlˈeko		Final form
 
@@ -750,7 +748,7 @@ mẽ̂ːso		Etymon
 STAGE 1: COMMON SLAVIC
 mẽ̂ːso > mʲẽ̂ːso	Palatalization before front vowels
 STAGE 2: SOUTHEAST SLAVIC
-mʲẽ̂ːso > mʲẽːsô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+mʲẽ̂ːso > mʲẽːsô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 mʲẽːsô > mʲẽːsˈo	Pitch accent becomes stress accent
 mʲẽːsˈo > mʲẽsˈo	Loss of vowel length
 mʲẽsˈo > mʲesˈo	Vowel denasalization: /ẽ/ -> /e/
@@ -773,12 +771,14 @@ mˈɛsto > mˈesto	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 mˈesto		Final form
 
 "SEA_1": /môrʲe/ <mȍře>
-	>MACEDONIAN: /mˈore/ <море> (2 changes)
+	>MACEDONIAN: /mˈore/ <море> (4 changes)
 môrʲe		Etymon
 STAGE 1: SOUTHEAST SLAVIC
-môrʲe > mˈorʲe	Pitch accent becomes stress accent
+môrʲe > morʲê	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
+morʲê > morʲˈe	Pitch accent becomes stress accent
 STAGE 2: MACEDONIAN
-mˈorʲe > mˈore	Loss of palatalization
+morʲˈe > morˈe	Loss of palatalization
+morˈe > mˈore	Stress fixed on antepenultimate syllable
 mˈore		Final form
 
 "HUSBAND_1": /mõ̂ːʒĭ/ <mǫ̑žь>
@@ -842,10 +842,13 @@ STAGE 3: MACEDONIAN
 ˈoɡan		Final form
 
 "EYE_1": /ôko/ <ȍko>
-	>MACEDONIAN: /ˈoko/ <око> (1 changes)
+	>MACEDONIAN: /ˈoko/ <око> (3 changes)
 ôko		Etymon
 STAGE 1: SOUTHEAST SLAVIC
-ôko > ˈoko	Pitch accent becomes stress accent
+ôko > okô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
+okô > okˈo	Pitch accent becomes stress accent
+STAGE 2: MACEDONIAN
+okˈo > ˈoko	Stress fixed on antepenultimate syllable
 ˈoko		Final form
 
 "PLOUGH_1": /oˀrdlo/ <őrdlo>
@@ -894,10 +897,10 @@ pʲɛːsŭ̌kŭ > pʲɛːsŭ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
 pʲɛːsŭ̌k > pʲɛːsˈŭk	Pitch accent becomes stress accent
 pʲɛːsˈŭk > pʲɛsˈŭk	Loss of vowel length
+pʲɛsˈŭk > pʲˈɛsŭk	Stress is attracted to reflex of Proto-Slavic yat <ě>
 STAGE 4: MACEDONIAN
-pʲɛsˈŭk > pʲɛsˈok	Strong yers /ĭ, ŭ/ -> /o/
-pʲɛsˈok > pɛsˈok	Loss of palatalization
-pɛsˈok > pˈɛsok	Stress fixed on antepenultimate syllable
+pʲˈɛsŭk > pʲˈɛsok	Strong yers /ĭ, ŭ/ -> /o/
+pʲˈɛsok > pˈɛsok	Loss of palatalization
 pˈɛsok > pˈesok	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 pˈesok		Final form
 
@@ -1027,12 +1030,12 @@ tɛ̂ːlo		Etymon
 STAGE 1: COMMON SLAVIC
 tɛ̂ːlo > tʲɛ̂ːlo	Palatalization before front vowels
 STAGE 2: SOUTHEAST SLAVIC
-tʲɛ̂ːlo > tʲɛːlô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+tʲɛ̂ːlo > tʲɛːlô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 tʲɛːlô > tʲɛːlˈo	Pitch accent becomes stress accent
 tʲɛːlˈo > tʲɛlˈo	Loss of vowel length
+tʲɛlˈo > tʲˈɛlo	Stress is attracted to reflex of Proto-Slavic yat <ě>
 STAGE 3: MACEDONIAN
-tʲɛlˈo > tɛlˈo	Loss of palatalization
-tɛlˈo > tˈɛlo	Stress fixed on antepenultimate syllable
+tʲˈɛlo > tˈɛlo	Loss of palatalization
 tˈɛlo > tˈelo	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 tˈelo		Final form
 
@@ -1065,7 +1068,7 @@ ustˈa > ˈusta	Stress fixed on antepenultimate syllable
 	>MACEDONIAN: /ˈuvo/ <уво> (5 changes)
 ûːxo		Etymon
 STAGE 1: SOUTHEAST SLAVIC
-ûːxo > uːxô	Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/
+ûːxo > uːxô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 uːxô > uːxˈo	Pitch accent becomes stress accent
 uːxˈo > uxˈo	Loss of vowel length
 STAGE 2: MACEDONIAN

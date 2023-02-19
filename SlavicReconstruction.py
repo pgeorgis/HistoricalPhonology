@@ -653,15 +653,18 @@ def toSouthSlavic(word, **kwargs):
 def toSoutheastSlavic(word, **kwargs):
     word.set_stage('Southeast Slavic')
 
-    # Pitch accent shifts to second syllable in circumflex accented words
-    if word.accent == 'CIRCUMFLEX': # long falling pitch
+    # Pitch accent shifts to second syllable in circumflex/short accented words ending in /e, o/ (neuter words?)
+    if word.accent in ('CIRCUMFLEX', 'SHORT') and re.search('[eo]$', word.form): # long falling pitch
         word.sub_nsyl(r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'\1\2̂\4', n_syl=2, op='>=',
-            description='Circumflex (long falling) pitch accent shifts to second syllable: /V̂V/ -> /VV̂/')
-    
+            description='Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/')
+
     # Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    # Proto-Slavic yat attracts stress, except away from stressed /a/
+    word.sub(r'ɛ(.*)ˈ(?!a)', r'ˈɛ\1', description='Stress is attracted to reflex of Proto-Slavic yat <ě>')
 
     # Vowel denasalization
     word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ -> /e/')

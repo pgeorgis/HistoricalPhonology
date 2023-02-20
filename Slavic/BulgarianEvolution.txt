@@ -1,7 +1,7 @@
-BULGARIAN: 76.2% [77/101] (average 6.3 changes)
+BULGARIAN: 78.2% [79/101] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
-	>BULGARIAN: */ʧɫovɛk/ - /ʧovˈɛk/ <човек>
+	>BULGARIAN: */ʧɫˈɔvɛk/ - /ʧovˈɛk/ <човек>
 ʧelovɛːkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ʧelovɛːkŭ > ʧʲelovʲɛːkŭ	Palatalization before front vowels
@@ -9,11 +9,13 @@ STAGE 2: SOUTH SLAVIC
 ʧʲelovʲɛːkŭ > ʧʲelovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 ʧʲelovʲɛːk > ʧʲlovʲɛːk	Pretonic /e/ is deleted after palatal consonants
 STAGE 3: SOUTHEAST SLAVIC
-ʧʲlovʲɛːk > ʧʲlovʲɛk	Loss of vowel length
+ʧʲlovʲɛːk > ʧʲlˈovʲɛːk	Unaccented words acquire stress on penultimate syllable
+ʧʲlˈovʲɛːk > ʧʲlˈovʲɛk	Loss of vowel length
 STAGE 4: BULGARIAN
-ʧʲlovʲɛk > ʧlovɛk	Loss of palatalization except before stressed yat <ě> or /j/
-ʧlovɛk > ʧɫovɛk	/l/ darkening
-ʧɫovɛk		Final form
+ʧʲlˈovʲɛk > ʧlˈovɛk	Loss of palatalization except before stressed yat <ě> or /j/
+ʧlˈovɛk > ʧɫˈovɛk	/l/ darkening
+ʧɫˈovɛk > ʧɫˈɔvɛk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+ʧɫˈɔvɛk		Final form
 
 "FOUR_1": /ʧetɨ̌re/ <četỳre>
 	>BULGARIAN: */ʧɛtˈiri/ - /ʧˈɛtiri/ <четири>
@@ -99,16 +101,6 @@ dʲˈĭlk > dʲˈɤlk	Strong yers /ĭ, ŭ/ -> /ɤ/
 dʲˈɤlk > dˈɤlk	Loss of palatalization except before stressed yat <ě> or /j/
 dˈɤlk > dˈɤɫk	/l/ darkening
 dˈɤɫk		Final form
-
-"HOUR_1": /ɡodina/ <godina>
-	>BULGARIAN: */ɡodinɐ/ - /ɡodˈinɐ/ <година>
-ɡodina		Etymon
-STAGE 1: COMMON SLAVIC
-ɡodina > ɡodʲina	Palatalization before front vowels
-STAGE 2: BULGARIAN
-ɡodʲina > ɡodina	Loss of palatalization except before stressed yat <ě> or /j/
-ɡodina > ɡodinɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
-ɡodinɐ		Final form
 
 "FOREST_3": /lɛ̂ːsŭ/ <lě̑sъ>
 	>BULGARIAN: */lʲˈas/ - /lʲˈɛs/ <лес>
@@ -249,22 +241,6 @@ sɤɫnʦˈe > sɐɫnʦˈe	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 sɐɫnʦˈe > sɐɫnʦˈɛ	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 sɐɫnʦˈɛ		Final form
 
-"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
-	>BULGARIAN: */tɛʒɐk/ - /tˈɛʒɐk/ <тежък>
-tẽʒĭkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-tʲẽʒĭkŭ > tʲẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-tʲẽʒĭk > tʲeʒĭk	Vowel denasalization: /ẽ/ -> /e/
-STAGE 4: BULGARIAN
-tʲeʒĭk > tʲeʒɤk	Strong yers /ĭ, ŭ/ -> /ɤ/
-tʲeʒɤk > teʒɤk	Loss of palatalization except before stressed yat <ě> or /j/
-teʒɤk > teʒɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
-teʒɐk > tɛʒɐk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
-tɛʒɐk		Final form
-
 "GRASS_1": /traːvǎ/ <trāvà>
 	>BULGARIAN: */trɐvˈa/ - /trɛvˈa/ <трева>
 traːvǎ		Etymon
@@ -319,17 +295,18 @@ xɫˈadɤn > xɫˈadɐn	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 xɫˈadɐn		Final form
 
 "SPINE_1": /xrĭbĭtŭ/ <xrьbьtъ>
-	>BULGARIAN: */xrbɐt/ - /xrɐbˈɛt/ <хръбет>
+	>BULGARIAN: */xrbˈɤt/ - /xrɐbˈɛt/ <хръбет>
 xrĭbĭtŭ		Etymon
 STAGE 1: COMMON SLAVIC
 xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: BULGARIAN
-xrʲbʲĭt > xrʲbʲɤt	Strong yers /ĭ, ŭ/ -> /ɤ/
-xrʲbʲɤt > xrbɤt	Loss of palatalization except before stressed yat <ě> or /j/
-xrbɤt > xrbɐt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
-xrbɐt		Final form
+STAGE 3: SOUTHEAST SLAVIC
+xrʲbʲĭt > xrʲbʲˈĭt	Unaccented words acquire stress on penultimate syllable
+STAGE 4: BULGARIAN
+xrʲbʲˈĭt > xrʲbʲˈɤt	Strong yers /ĭ, ŭ/ -> /ɤ/
+xrʲbʲˈɤt > xrbˈɤt	Loss of palatalization except before stressed yat <ě> or /j/
+xrbˈɤt		Final form
 
 "EARTH_1": /zemʎǎ/ <zemľà>
 	>BULGARIAN: */zɛmɫˈa/ - /zɛmʲˈa/ <земя>
@@ -536,6 +513,18 @@ STAGE 2: SOUTHEAST SLAVIC
 STAGE 3: BULGARIAN
 ɡlˈup > ɡɫˈup	/l/ darkening
 ɡɫˈup		Final form
+
+"HOUR_1": /ɡodina/ <godina>
+	>BULGARIAN: /ɡodˈinɐ/ <година> (4 changes)
+ɡodina		Etymon
+STAGE 1: COMMON SLAVIC
+ɡodina > ɡodʲina	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+ɡodʲina > ɡodʲˈina	Unaccented words acquire stress on penultimate syllable
+STAGE 3: BULGARIAN
+ɡodʲˈina > ɡodˈina	Loss of palatalization except before stressed yat <ě> or /j/
+ɡodˈina > ɡodˈinɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+ɡodˈinɐ		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>BULGARIAN: /ɡɫɐvˈa/ <глава> (6 changes)
@@ -1236,6 +1225,23 @@ STAGE 3: BULGARIAN
 tʲˈɛlo > tʲˈɛɫo	/l/ darkening
 tʲˈɛɫo > tʲˈaɫo	/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 tʲˈaɫo		Final form
+
+"HEAVY_1": /tẽʒĭkŭ/ <tęžьkъ>
+	>BULGARIAN: /tˈɛʒɐk/ <тежък> (8 changes)
+tẽʒĭkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tʲẽʒĭkŭ > tʲẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+tʲẽʒĭk > tʲˈẽʒĭk	Unaccented words acquire stress on penultimate syllable
+tʲˈẽʒĭk > tʲˈeʒĭk	Vowel denasalization: /ẽ/ -> /e/
+STAGE 4: BULGARIAN
+tʲˈeʒĭk > tʲˈeʒɤk	Strong yers /ĭ, ŭ/ -> /ɤ/
+tʲˈeʒɤk > tˈeʒɤk	Loss of palatalization except before stressed yat <ě> or /j/
+tˈeʒɤk > tˈeʒɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+tˈeʒɐk > tˈɛʒɐk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
+tˈɛʒɐk		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>BULGARIAN: /tˈɔpɐɫ/ <топъл> (6 changes)

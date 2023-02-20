@@ -663,6 +663,11 @@ def toSoutheastSlavic(word, **kwargs):
 
     # Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
+
+    # Unaccented words acquire stress on penultimate syllable
+    if word.accent == 'UNACCENTED':
+        word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
+
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 

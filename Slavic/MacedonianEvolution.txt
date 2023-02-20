@@ -1,4 +1,4 @@
-MACEDONIAN: 70.2% [66/94] (average 5.5 changes)
+MACEDONIAN: 70.2% [66/94] (average 5.6 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>MACEDONIAN: */pʧˈela/ - /pʧˈeɫa/ <пчела>
@@ -24,10 +24,10 @@ STAGE 2: SOUTH SLAVIC
 ʧʲelovʲɛːkŭ > ʧʲelovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 ʧʲelovʲɛːk > ʧʲlovʲɛːk	Pretonic /e/ is deleted after palatal consonants
 STAGE 3: SOUTHEAST SLAVIC
-ʧʲlovʲɛːk > ʧʲlovʲɛk	Loss of vowel length
+ʧʲlovʲɛːk > ʧʲlˈovʲɛːk	Unaccented words acquire stress on penultimate syllable
+ʧʲlˈovʲɛːk > ʧʲlˈovʲɛk	Loss of vowel length
 STAGE 4: MACEDONIAN
-ʧʲlovʲɛk > ʧlovɛk	Loss of palatalization
-ʧlovɛk > ʧlˈovɛk	Stress fixed on antepenultimate syllable
+ʧʲlˈovʲɛk > ʧlˈovɛk	Loss of palatalization
 ʧlˈovɛk > ʧlˈovek	Mid vowels close: /ɛ, ɔ/ -> /e, o/
 ʧlˈovek		Final form
 
@@ -374,11 +374,12 @@ STAGE 1: COMMON SLAVIC
 xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: MACEDONIAN
-xrʲbʲĭt > xrʲbʲot	Strong yers /ĭ, ŭ/ -> /o/
-xrʲbʲot > xrbot	Loss of palatalization
-xrbot > rbot	/x/ lost or merged with /v/
-rbot > rbˈot	Stress fixed on antepenultimate syllable
+STAGE 3: SOUTHEAST SLAVIC
+xrʲbʲĭt > xrʲbʲˈĭt	Unaccented words acquire stress on penultimate syllable
+STAGE 4: MACEDONIAN
+xrʲbʲˈĭt > xrʲbʲˈot	Strong yers /ĭ, ŭ/ -> /o/
+xrʲbʲˈot > xrbˈot	Loss of palatalization
+xrbˈot > rbˈot	/x/ lost or merged with /v/
 rbˈot		Final form
 
 "GREEN_1": /zelěnŭ/ <zelènъ>
@@ -569,13 +570,15 @@ STAGE 4: MACEDONIAN
 ɡlˈadok		Final form
 
 "HOUR_1": /ɡodina/ <godina>
-	>MACEDONIAN: /ɡˈodina/ <година> (3 changes)
+	>MACEDONIAN: /ɡˈodina/ <година> (4 changes)
 ɡodina		Etymon
 STAGE 1: COMMON SLAVIC
 ɡodina > ɡodʲina	Palatalization before front vowels
-STAGE 2: MACEDONIAN
-ɡodʲina > ɡodina	Loss of palatalization
-ɡodina > ɡˈodina	Stress fixed on antepenultimate syllable
+STAGE 2: SOUTHEAST SLAVIC
+ɡodʲina > ɡodʲˈina	Unaccented words acquire stress on penultimate syllable
+STAGE 3: MACEDONIAN
+ɡodʲˈina > ɡodˈina	Loss of palatalization
+ɡodˈina > ɡˈodina	Stress fixed on antepenultimate syllable
 ɡˈodina		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
@@ -1130,11 +1133,11 @@ tẽʒĭkŭ > tʲẽʒĭkŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
 tʲẽʒĭkŭ > tʲẽʒĭk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
-tʲẽʒĭk > tʲeʒĭk	Vowel denasalization: /ẽ/ -> /e/
+tʲẽʒĭk > tʲˈẽʒĭk	Unaccented words acquire stress on penultimate syllable
+tʲˈẽʒĭk > tʲˈeʒĭk	Vowel denasalization: /ẽ/ -> /e/
 STAGE 4: MACEDONIAN
-tʲeʒĭk > tʲeʒok	Strong yers /ĭ, ŭ/ -> /o/
-tʲeʒok > teʒok	Loss of palatalization
-teʒok > tˈeʒok	Stress fixed on antepenultimate syllable
+tʲˈeʒĭk > tʲˈeʒok	Strong yers /ĭ, ŭ/ -> /o/
+tʲˈeʒok > tˈeʒok	Loss of palatalization
 tˈeʒok		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>

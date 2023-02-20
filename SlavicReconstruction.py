@@ -634,9 +634,22 @@ def toSouthSlavic(word, **kwargs):
     # Syllabification of /r, l/
     word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
 
-    # Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    def SouthSlavicWeakYers(form):
+        # Loss of weak yers /ĭ, ŭ/ -> ∅
+        form = TransformYers(form, type='WEAK')
 
+        # Syllabify liquids
+        form = re.sub(r'([^̩ː̆aɐeɛəiɨoɔɤũ̀́̂̌])([rlɫ]ʲ?)([^̩ʲaɐeɛəiɨoɔɤũˈ])', r'\1\2̩\3', form)
+
+        # Pitch accent from lost yer moves to next possible syllable nucleus
+        form = re.sub(r'(?<![̩ː̆aɐeɛəiɨoɔɤũ])([̀́̂̌])([^aɐeɛəiɨoɔɤu]*)([aɐeɛəiɨoɔɤu])', r'\2\3\1', form)
+
+        return form
+    
+    # Loss of weak yers /ĭ, ŭ/
+    # Pitch accent from lost yer moves to next possible syllable nucleus
+    word.transform(SouthSlavicWeakYers, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    
     # Pretonic short /e/ is deleted after palatals
     # Except where this would produce an illegal sequence (stricter than in West Slavic)
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?', '([^aeɛioɔuỹ̀́̂̌ː̆ʲ]ʲ?){3,}'], description='Pretonic /e/ is deleted after palatal consonants')

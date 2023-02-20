@@ -1,4 +1,4 @@
-BULGARIAN: 78.2% [79/101] (average 6.3 changes)
+BULGARIAN: 79.2% [80/101] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫˈɔvɛk/ - /ʧovˈɛk/ <човек>
@@ -59,17 +59,6 @@ STAGE 3: BULGARIAN
 dˈobɤr > dˈobɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 dˈobɐr > dˈɔbɐr	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 dˈɔbɐr		Final form
-
-"TWO_1": /dŭ̂va/ <dъ̏va>
-	>BULGARIAN: */ˈdvɐ/ - /dvˈa/ <два>
-dŭ̂va		Etymon
-STAGE 1: SOUTH SLAVIC
-dŭ̂va > d̂va	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-d̂va > ˈdva	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
-ˈdva > ˈdvɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
-ˈdvɐ		Final form
 
 "RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
 	>BULGARIAN: */dˈɤʒʤ/ - /dˈɤʃt/ <дъжд>
@@ -295,18 +284,20 @@ xɫˈadɤn > xɫˈadɐn	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 xɫˈadɐn		Final form
 
 "SPINE_1": /xrĭbĭtŭ/ <xrьbьtъ>
-	>BULGARIAN: */xrbˈɤt/ - /xrɐbˈɛt/ <хръбет>
+	>BULGARIAN: */xˈɤrbɐt/ - /xrɐbˈɛt/ <хръбет>
 xrĭbĭtŭ		Etymon
 STAGE 1: COMMON SLAVIC
 xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-xrʲĭbʲĭtŭ > xrʲbʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
+xrʲĭbʲĭtŭ > xrʲ̩bʲĭt	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SOUTHEAST SLAVIC
-xrʲbʲĭt > xrʲbʲˈĭt	Unaccented words acquire stress on penultimate syllable
+xrʲ̩bʲĭt > xˈrʲ̩bʲĭt	Unaccented words acquire stress on penultimate syllable
 STAGE 4: BULGARIAN
-xrʲbʲˈĭt > xrʲbʲˈɤt	Strong yers /ĭ, ŭ/ -> /ɤ/
-xrʲbʲˈɤt > xrbˈɤt	Loss of palatalization except before stressed yat <ě> or /j/
-xrbˈɤt		Final form
+xˈrʲ̩bʲĭt > xˈrʲ̩bʲɤt	Strong yers /ĭ, ŭ/ -> /ɤ/
+xˈrʲ̩bʲɤt > xˈr̩bɤt	Loss of palatalization except before stressed yat <ě> or /j/
+xˈr̩bɤt > xˈɤrbɤt	/ɤ/ inserted before syllabic liquids
+xˈɤrbɤt > xˈɤrbɐt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+xˈɤrbɐt		Final form
 
 "EARTH_1": /zemʎǎ/ <zemľà>
 	>BULGARIAN: */zɛmɫˈa/ - /zɛmʲˈa/ <земя>
@@ -409,13 +400,12 @@ dˈevet > dˈɛvɛt	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 dˈɛvɛt		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
-	>BULGARIAN: /dɐrvˈɔ/ <дърво> (7 changes)
+	>BULGARIAN: /dɐrvˈɔ/ <дърво> (6 changes)
 drŭ̂vo		Etymon
 STAGE 1: SOUTH SLAVIC
-drŭ̂vo > dr̂vo	Loss of weak yers /ĭ, ŭ/ -> ∅
-dr̂vo > dr̩̂vo	Syllabification of /r, l/
+drŭ̂vo > dr̩̂vo	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHEAST SLAVIC
-dr̩̂vo > dr̩vô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
+dr̩̂vo > dr̩vô	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/
 dr̩vô > dr̩vˈo	Pitch accent becomes stress accent
 STAGE 3: BULGARIAN
 dr̩vˈo > dɤrvˈo	/ɤ/ inserted before syllabic liquids
@@ -437,6 +427,15 @@ dʲǐm > dʲˈim	Pitch accent becomes stress accent
 STAGE 4: BULGARIAN
 dʲˈim > dˈim	Loss of palatalization except before stressed yat <ě> or /j/
 dˈim		Final form
+
+"TWO_1": /dŭ̂va/ <dъ̏va>
+	>BULGARIAN: /dvˈa/ <два> (2 changes)
+dŭ̂va		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̂va > dvâ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dvâ > dvˈa	Pitch accent becomes stress accent
+dvˈa		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>BULGARIAN: /ɛdˈin/ <един> (7 changes)

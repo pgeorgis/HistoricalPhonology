@@ -941,6 +941,9 @@ def toShtokavian(word, regions=[], **kwargs):
     # /c/ -> /ʨ/
     word.sub('c', 'ʨ')
 
+    # /ʧ/ -> /ʦ/ before /r/
+    word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ -> /ʦ/ before /r/')
+
     # Denasalization: /ẽ, õ/ -> /eː, uː/
     word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ -> /eː/')
     word.sub(r'õ([̀́̂̌])?ː?', r'u\1ː', description='Denasalization: /õ/ -> /uː/')

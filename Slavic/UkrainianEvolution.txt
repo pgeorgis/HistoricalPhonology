@@ -1,4 +1,4 @@
-UKRAINIAN: 64.4% [65/101] (average 7.4 changes)
+UKRAINIAN: 63.1% [65/103] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>UKRAINIAN: */bjʧɛɫˈɑ/ - /bʤɔɫˈa/ <бджола>
@@ -197,6 +197,25 @@ STAGE 4: UKRAINIAN
 lʲˈew > lʲˈew	/v, w/ merged as /ʋ~w~ʍ/
 lʲˈew > lˈɛw	Loss of palatalization before /e/
 lˈɛw		Final form
+
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>UKRAINIAN: */mʲˈirtʋej/ - /mˈɛrtʋej/ <мертвий>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲˈĭːrtvŭjĭ	Pitch accent becomes stress accent
+mʲˈĭːrtvŭjĭ > mʲˈĭrtvŭjĭ	Loss of vowel length
+mʲˈĭrtvŭjĭ > mʲrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲrtvŭj > mˈortvŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+mˈortvŭj > mˈortvɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: UKRAINIAN
+mˈortvɨj > mˈirtvɨj	/e, o/ -> /i/ in closed syllables
+mˈirtvɨj > mʲˈirtvɨj	Palatalization before /i/
+mʲˈirtvɨj > mʲˈirtvɪj	/ɨ/ -> /ɪ/
+mʲˈirtvɪj > mʲˈirtʋɪj	/v, w/ merged as /ʋ~w~ʍ/
+mʲˈirtʋɪj > mʲˈirtʋej	Unstressed /ɪ, u/ -> /e, ʊ/
+mʲˈirtʋej		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>UKRAINIAN: */nˈɔɦʲitʲ/ - /nʲˈiɦɔtʲ/ <ніготь>
@@ -408,6 +427,21 @@ sˈolʲnʲʦʲe > sˈilʲnʲʦʲe	/e, o/ -> /i/ in closed syllables
 sˈilʲnʲʦʲe > sʲˈilʲnʲʦʲe	Palatalization before /i/
 sʲˈilʲnʲʦʲe > sʲˈilʲnʲʦɛ	Loss of palatalization before /e/
 sʲˈilʲnʲʦɛ		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>UKRAINIAN: */sʲmʲˈirtʲ/ - /smˈɛrtʲ/ <смерть>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+smʲĭrtʲ > smʲˈĭrtʲ	Unaccented words acquire stress on penultimate syllable
+smʲˈĭrtʲ > smʲˈertʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUTHENIAN
+smʲˈertʲ > sʲmʲˈertʲ	Sibilants also become palatalized regressively
+STAGE 4: UKRAINIAN
+sʲmʲˈertʲ > sʲmʲˈirtʲ	/e, o/ -> /i/ in closed syllables
+sʲmʲˈirtʲ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>UKRAINIAN: */sʲˈirʦɛ/ - /sˈɛrʦɛ/ <серце>

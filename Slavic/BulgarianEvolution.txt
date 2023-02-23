@@ -1,4 +1,4 @@
-BULGARIAN: 79.6% [82/103] (average 6.2 changes)
+BULGARIAN: 80.0% [84/105] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫˈɔvɛk/ - /ʧovˈɛk/ <човек>
@@ -893,6 +893,24 @@ mˈõʒ > mˈɤʒ	Vowel denasalization: /õ/ -> /ɤ/
 mˈɤʒ > mˈɤʃ	Final obstruent devoicing
 mˈɤʃ		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
+	>BULGARIAN: /mˈɤrtɐf/ <мъртъв> (9 changes)
+mĭ̌ːrtvŭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭ > mʲĭ̌ːrtvŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭ̌ːrtvŭ > mʲĭ̌ːrtv	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲĭ̌ːrtv > mʲˈĭːrtv	Pitch accent becomes stress accent
+mʲˈĭːrtv > mʲˈĭrtv	Loss of vowel length
+mʲˈĭrtv > mʲˈĭrtf	Final obstruent devoicing
+mʲˈĭrtf > mʲˈĭrtɤf	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 4: BULGARIAN
+mʲˈĭrtɤf > mʲˈɤrtɤf	Strong yers /ĭ, ŭ/ -> /ɤ/
+mʲˈɤrtɤf > mˈɤrtɤf	Loss of palatalization except before stressed yat <ě> or /j/
+mˈɤrtɤf > mˈɤrtɐf	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
+mˈɤrtɐf		Final form
+
 "FOOT_2": /noɡǎ/ <nogà>
 	>BULGARIAN: /noɡˈa/ <нога> (1 changes)
 noɡǎ		Etymon
@@ -1191,6 +1209,20 @@ STAGE 2: SOUTHEAST SLAVIC
 sûːx > sˈuːx	Pitch accent becomes stress accent
 sˈuːx > sˈux	Loss of vowel length
 sˈux		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>BULGARIAN: /smˈɤrt/ <смърт> (5 changes)
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+smʲĭrtʲ > smʲˈĭrtʲ	Unaccented words acquire stress on penultimate syllable
+STAGE 4: BULGARIAN
+smʲˈĭrtʲ > smʲˈɤrtʲ	Strong yers /ĭ, ŭ/ -> /ɤ/
+smʲˈɤrtʲ > smˈɤrt	Loss of palatalization except before stressed yat <ě> or /j/
+smˈɤrt		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>BULGARIAN: /sɐrʦˈɛ/ <сърце> (9 changes)

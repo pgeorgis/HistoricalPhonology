@@ -1,4 +1,4 @@
-SLOVAK: 73.5% [75/102] (average 7.4 changes)
+SLOVAK: 73.1% [76/104] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -229,6 +229,22 @@ mîːsl̩ > misl̩	Pitch accents are lost
 misl̩ > mˈisl̩	Stress fixed on first syllable
 mˈisl̩ > mˈisɫ̩	/l/ darkening
 mˈisɫ̩		Final form
+
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>SLOVAK: */mːrtʋˈiː/ - /mˈr̩ːtvi/ <mŕtvy>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲːrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲːrtvŭj > mʲːrtvɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+mʲːrtvɨː > mʲːrtviː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+mʲːrtviː > mʲːrtvˈiː	Stress fixed on first syllable
+mʲːrtvˈiː > mːrtvˈiː	Loss of palatalization elsewhere
+mːrtvˈiː > mːrtʋˈiː	/v/ -> /ʋ/
+mːrtʋˈiː		Final form
 
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>SLOVAK: */nˈɔxc/ - /ɲˈɛxt/ <necht>
@@ -1258,6 +1274,23 @@ sˈʎ̩ɲʦe > sˈl̩nʦe	Regressive palatalization assimilation
 sˈl̩nʦe > sˈɫ̩nʦe	/l/ darkening
 sˈɫ̩nʦe > sˈɫ̩nʦɛ	/e/ -> /ɛ/
 sˈɫ̩nʦɛ		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>SLOVAK: /smˈr̩c/ <smrť> (9 changes)
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+smʲĭrtʲ > smʲĭr̩tʲ	Syllabification of /r, l/
+smʲĭr̩tʲ > sʲmʲĭrʲ̩ʲtʲ	Regressive palatalization assimilation
+sʲmʲĭrʲ̩ʲtʲ > sʲmʲrʲ̩ʲtʲ	Strong yers /ĭ, ŭ/ deleted
+STAGE 4: SLOVAK
+sʲmʲrʲ̩ʲtʲ > sʲmʲrʲ̩ʲc	Palatalization strengthening: /tʲ/ -> /c/
+sʲmʲrʲ̩ʲc > sʲmʲˈrʲ̩ʲc	Stress fixed on first syllable
+sʲmʲˈrʲ̩ʲc > smˈr̩c	Loss of palatalization elsewhere
+smˈr̩c		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>SLOVAK: /sˈr̩ʦɛ/ <srdce> (11 changes)

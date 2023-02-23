@@ -1,4 +1,4 @@
-BELARUSIAN: 76.0% [76/100] (average 6.5 changes)
+BELARUSIAN: 74.5% [76/102] (average 6.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BELARUSIAN: */pʲʧʲæɫˈa/ - /pʧaɫˈa/ <пчала>
@@ -147,6 +147,21 @@ lʲˈew > lʲˈow	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC
 lʲˈow > lʲˈɵw	/o/ -> /ɵ/ after palatal consonants
 lʲˈɵw		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>BELARUSIAN: */mˈortvɨ/ - /mʲˈɵrtvɨ/ <мёртвы>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲˈĭːrtvŭjĭ	Pitch accent becomes stress accent
+mʲˈĭːrtvŭjĭ > mʲˈĭrtvŭjĭ	Loss of vowel length
+mʲˈĭrtvŭjĭ > mʲrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲrtvŭj > mˈortvŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+mˈortvŭj > mˈortvɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: BELARUSIAN
+mˈortvɨj > mˈortvɨ	Loss of /j/ word-finally
+mˈortvɨ		Final form
+
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>BELARUSIAN: */vˈobaɫak/ - /vˈobɫaka/ <воблака>
 ôbolkŭ		Etymon
@@ -252,6 +267,24 @@ STAGE 3: NORTHEAST SLAVIC
 sˈolʲnʲʦʲe > sˈolʲnʲʦe	/ʦʲ/ hardens to /ʦ/
 sˈolʲnʲʦe > sˈolʲnʲʦʲe	Palatalization before front vowels
 sˈolʲnʲʦʲe		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>BELARUSIAN: */sʲmʲˈɵrʦʲ/ - /sʲmʲˈerʦʲ/ <смерць>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+smʲĭrtʲ > smʲˈĭrtʲ	Unaccented words acquire stress on penultimate syllable
+smʲˈĭrtʲ > smʲˈertʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: RUTHENIAN
+smʲˈertʲ > sʲmʲˈertʲ	Sibilants also become palatalized regressively
+STAGE 4: NORTHEAST SLAVIC
+sʲmʲˈertʲ > sʲmʲˈortʲ	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+sʲmʲˈortʲ > sʲmʲˈɵrtʲ	/o/ -> /ɵ/ after palatal consonants
+STAGE 5: BELARUSIAN
+sʲmʲˈɵrtʲ > sʲmʲˈɵrʦʲ	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+sʲmʲˈɵrʦʲ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>BELARUSIAN: */sʲˈɵrʦʲe/ - /sˈɛrʦa/ <сэрца>

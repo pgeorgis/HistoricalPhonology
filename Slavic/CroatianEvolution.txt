@@ -1,4 +1,4 @@
-CROATIAN: 75.5% [77/102] (average 5.1 changes)
+CROATIAN: 73.3% [77/105] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -193,6 +193,36 @@ mîːsl > mîːsw	/l/ -> /w/ in syllable coda
 mîːsw > mîːso	Word-final /w/ vocalized to /o/
 mîːso		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
+	>CROATIAN: */mâːrtʋ/ - /mřtaʋ/ <mr̀tav>
+mĭ̌ːrtvŭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭ > mʲĭ̌ːrtvŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭ̌ːrtvŭ > mʲĭ̌ːrtv	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+mʲĭ̌ːrtv > mʲə̌ːrtv	Strong yers /ĭ, ŭ/ -> /ə/
+mʲə̌ːrtv > mə̌ːrtv	Loss of palatalization
+mə̌ːrtv > mə̌ːrtʋ	/v/ -> /ʋ/
+STAGE 4: ŠTOKAVIAN
+mə̌ːrtʋ > mə̂ːrtʋ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+mə̂ːrtʋ > mâːrtʋ	Strong yer reflex /ə/ -> /a/
+mâːrtʋ		Final form
+
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>CROATIAN: */mːrtʋû̆j/ - /mr̂ːtʋiː/ <mȓtvī>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲːrtvǔ̆j	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+mʲːrtvǔ̆j > mːrtvǔ̆j	Loss of palatalization
+mːrtvǔ̆j > mːrtʋǔ̆j	/v/ -> /ʋ/
+STAGE 4: ŠTOKAVIAN
+mːrtʋǔ̆j > mːrtʋû̆j	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+mːrtʋû̆j		Final form
+
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>CROATIAN: */nôɡat/ - /nôkat/ <nȍkat>
 nôɡŭtĭ		Etymon
@@ -264,6 +294,20 @@ STAGE 4: STANDARD CROATIAN
 sôːl > sôːw	/l/ -> /w/ in syllable coda
 sôːw > sûː	/Vw/ -> /uː/
 sûː		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>CROATIAN: */smart/ - /smr̩̂t/ <smȑt>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+smʲĭrtʲ > smʲərtʲ	Strong yers /ĭ, ŭ/ -> /ə/
+smʲərtʲ > smərt	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+smərt > smart	Strong yer reflex /ə/ -> /a/
+smart		Final form
 
 "CALF_1": /telẽ̌/ <telę̀>
 	>CROATIAN: */těleː/ - /těle/ <tèle>

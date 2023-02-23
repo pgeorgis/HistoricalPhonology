@@ -1,4 +1,4 @@
-POLISH: 66.0% [64/97] (average 7.8 changes)
+POLISH: 64.6% [64/99] (average 7.8 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -203,6 +203,21 @@ mˈɨsʲlʲ > mˈɨsʲl	/lʲ, ʎ/ merged with /l/
 mˈɨsʲl > mˈɨsl	Regressive palatalization assimilation
 mˈɨsl		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>POLISH: */mrtfˈɨ/ - /mˈartfɨ/ <martwy>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲːrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲːrtvŭj > mʲːrtvɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+mʲːrtvɨː > mʲːrtvˈɨː	Stress fixed on penultimate syllable
+mʲːrtvˈɨː > mʲrtvˈɨ	Loss of vowel length
+mʲrtvˈɨ > mrtvˈɨ	Regressive palatalization assimilation
+mrtvˈɨ > mrtfˈɨ	Voicing assimilation
+mrtfˈɨ		Final form
+
 "NIGHT_1": /nôːktĭ/ <nȏktь>
 	>POLISH: */nˈuʦ/ - /nˈɔʦ/ <noc>
 nôːktĭ		Etymon
@@ -374,6 +389,21 @@ sˈɛlʲɲʦʲe > sˈɛlɲʦe	Loss of palatalization elsewhere
 sˈɛlɲʦe > sˈɛlnʦe	Regressive palatalization assimilation
 sˈɛlnʦe > sˈɛlnʦɛ	/e/ -> /ɛ/
 sˈɛlnʦɛ		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>POLISH: */smjˈarʨ/ - /ɕmjˈɛrʨ/ <śmierć>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+smʲĭrtʲ > smʲˈĭrtʲ	Stress fixed on penultimate syllable
+smʲˈĭrtʲ > smʲˈɛrtʲ	Strong yers /ĭ, ŭ/ -> /ɛ/
+smʲˈɛrtʲ > smʲˈartʲ	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+smʲˈartʲ > smjˈartʲ	Labial Cʲ -> Cj
+smjˈartʲ > smjˈarʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+smjˈarʨ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>POLISH: */ɕˈarʦɛ/ - /sˈɛrʦɛ/ <serce>

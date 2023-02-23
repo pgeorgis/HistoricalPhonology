@@ -1,4 +1,4 @@
-RUSSIAN: 84.0% [84/100] (average 6.2 changes)
+RUSSIAN: 82.4% [84/102] (average 6.2 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>RUSSIAN: */pʲʨɪɫˈa/ - /pʨɪɫˈa/ <пчела>
@@ -83,6 +83,19 @@ lʲˈef > lʲˈof	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC
 lʲˈof > lʲˈɵf	/o/ -> /ɵ/ after palatal consonants
 lʲˈɵf		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>RUSSIAN: */mˈortvɨj/ - /mʲˈɵrtvɨj/ <мёртвый>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲˈĭːrtvŭjĭ	Pitch accent becomes stress accent
+mʲˈĭːrtvŭjĭ > mʲˈĭrtvŭjĭ	Loss of vowel length
+mʲˈĭrtvŭjĭ > mʲrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲrtvŭj > mˈortvŭj	Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/
+mˈortvŭj > mˈortvɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+mˈortvɨj		Final form
+
 "CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
 	>RUSSIAN: */ˈobəɫək/ - /ˈobɫəkə/ <облоко>
 ôbolkŭ		Etymon
@@ -143,6 +156,20 @@ STAGE 3: NORTHEAST SLAVIC
 sˈolʲnʲʦʲe > sˈolʲnʲʦe	/ʦʲ/ hardens to /ʦ/
 sˈolʲnʲʦe > sˈolʲnʲʦʲe	Palatalization before front vowels
 sˈolʲnʲʦʲe		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>RUSSIAN: */smʲˈɵrtʲ/ - /smʲˈertʲ/ <смерть>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+smʲĭrtʲ > smʲˈĭrtʲ	Unaccented words acquire stress on penultimate syllable
+smʲˈĭrtʲ > smʲˈertʲ	Strong yers /ĭ, ŭ/ -> /e, o/
+STAGE 3: NORTHEAST SLAVIC
+smʲˈertʲ > smʲˈortʲ	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
+smʲˈortʲ > smʲˈɵrtʲ	/o/ -> /ɵ/ after palatal consonants
+smʲˈɵrtʲ		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>RUSSIAN: */sʲˈɵrʦʲe/ - /sʲˈerʦə/ <сердце>

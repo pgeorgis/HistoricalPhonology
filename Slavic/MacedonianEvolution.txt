@@ -1,4 +1,4 @@
-MACEDONIAN: 68.8% [66/96] (average 5.5 changes)
+MACEDONIAN: 67.3% [66/98] (average 5.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>MACEDONIAN: */pʧˈela/ - /pʧˈeɫa/ <пчела>
@@ -177,6 +177,24 @@ STAGE 4: MACEDONIAN
 mʲˈislʲ > mˈisl	Loss of palatalization
 mˈisl		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
+	>MACEDONIAN: */mˈortaf/ - /mˈr̩tof/ <мртов>
+mĭ̌ːrtvŭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭ > mʲĭ̌ːrtvŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭ̌ːrtvŭ > mʲĭ̌ːrtv	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲĭ̌ːrtv > mʲˈĭːrtv	Pitch accent becomes stress accent
+mʲˈĭːrtv > mʲˈĭrtv	Loss of vowel length
+mʲˈĭrtv > mʲˈĭrtf	Final obstruent devoicing
+mʲˈĭrtf > mʲˈĭrtɤf	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 4: MACEDONIAN
+mʲˈĭrtɤf > mʲˈortɤf	Strong yers /ĭ, ŭ/ -> /o/
+mʲˈortɤf > mʲˈortaf	/ɤ/ merged with /a/
+mʲˈortaf > mˈortaf	Loss of palatalization
+mˈortaf		Final form
+
 "FINGERNAIL_1": /nôɡŭtĭ/ <nȍgъtь>
 	>MACEDONIAN: */nˈoɡot/ - /nˈokt/ <нокт>
 nôɡŭtĭ		Etymon
@@ -265,6 +283,20 @@ sŭlnʲʦʲˈe > solnʲʦʲˈe	Strong yers /ĭ, ŭ/ -> /o/
 solnʲʦʲˈe > solnʦˈe	Loss of palatalization
 solnʦˈe > sˈolnʦe	Stress fixed on antepenultimate syllable
 sˈolnʦe		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>MACEDONIAN: */smˈort/ - /smˈr̩t/ <смрт>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+smʲĭrtʲ > smʲˈĭrtʲ	Unaccented words acquire stress on penultimate syllable
+STAGE 4: MACEDONIAN
+smʲˈĭrtʲ > smʲˈortʲ	Strong yers /ĭ, ŭ/ -> /o/
+smʲˈortʲ > smˈort	Loss of palatalization
+smˈort		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>MACEDONIAN: */sˈorʦe/ - /sˈr̩ʦe/ <срце>

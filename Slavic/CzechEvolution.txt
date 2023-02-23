@@ -1,4 +1,4 @@
-CZECH: 61.8% [63/102] (average 7.1 changes)
+CZECH: 60.6% [63/104] (average 7.1 changes)
 
 "BERRY_3": /aˀɡoda/ <a̋goda>
 	>CZECH: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -278,6 +278,22 @@ mjˈæso > mɲˈæso	Nasal assimilation: /mj/ -> /mɲ/
 mɲˈæso > mɲˈɛso	/e, æ/ -> /ɛ/
 mɲˈɛso		Final form
 
+"DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
+	>CZECH: */mɲːrtvˈiː/ - /mˈr̩tviː/ <mrtvý>
+mĭ̌ːrtvŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭ̌ːrtvŭjĭ > mʲĭ̌ːrtvŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲĭ̌ːrtvŭjĭ > mʲːrtvŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+mʲːrtvŭj > mʲːrtvɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+mʲːrtvɨː > mʲːrtviː	/ɨ/ -> /i/
+STAGE 4: CZECH
+mʲːrtviː > mʲːrtvˈiː	Stress fixed on first syllable
+mʲːrtvˈiː > mjːrtvˈiː	Labial Cʲ -> Cj
+mjːrtvˈiː > mɲːrtvˈiː	Nasal assimilation: /mj/ -> /mɲ/
+mɲːrtvˈiː		Final form
+
 "FOOT_2": /noɡǎ/ <nogà>
 	>CZECH: */nˈuːɦa/ - /nˈoɦa/ <noha>
 noɡǎ		Etymon
@@ -476,6 +492,27 @@ sˈʎ̩ʲnʲʦʲe > sˈʎ̩nʦe	Loss of palatalization elsewhere
 sˈʎ̩nʦe > sˈl̩nʦe	Regressive palatalization assimilation
 sˈl̩nʦe > sˈl̩nʦɛ	/e, æ/ -> /ɛ/
 sˈl̩nʦɛ		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>CZECH: */sm̩jˈr̝̩t/ - /smˈr̩t/ <smrt>
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+smʲĭrtʲ > smʲĭr̩tʲ	Syllabification of /r, l/
+smʲĭr̩tʲ > sʲmʲĭrʲ̩ʲtʲ	Regressive palatalization assimilation
+sʲmʲĭrʲ̩ʲtʲ > sʲmʲrʲ̩ʲtʲ	Strong yers /ĭ, ŭ/ deleted
+STAGE 4: CZECH
+sʲmʲrʲ̩ʲtʲ > sʲmʲˈrʲ̩ʲtʲ	Stress fixed on first syllable
+sʲmʲˈrʲ̩ʲtʲ > sʲmjˈrʲ̩ʲtʲ	Labial Cʲ -> Cj
+sʲmjˈrʲ̩ʲtʲ > smjˈrʲ̩ʲtʲ	Regressive palatalization assimilation
+smjˈrʲ̩ʲtʲ > sm̩jˈrʲ̩ʲtʲ	Syllabification of /m/
+sm̩jˈrʲ̩ʲtʲ > sm̩jˈr̝̩ʲtʲ	/rʲ/ -> /r̝/
+sm̩jˈr̝̩ʲtʲ > sm̩jˈrʲ̝ʲ̩ʲtʲ	Regressive palatalization assimilation
+sm̩jˈrʲ̝ʲ̩ʲtʲ > sm̩jˈr̝̩t	Loss of palatalization elsewhere
+sm̩jˈr̝̩t		Final form
 
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>CZECH: */sˈr̝̩ʦɛ/ - /sˈr̩ʦɛ/ <srdce>

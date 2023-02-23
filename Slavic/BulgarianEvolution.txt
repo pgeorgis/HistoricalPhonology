@@ -1,4 +1,4 @@
-BULGARIAN: 79.2% [80/101] (average 6.2 changes)
+BULGARIAN: 79.6% [82/103] (average 6.2 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫˈɔvɛk/ - /ʧovˈɛk/ <човек>
@@ -524,6 +524,19 @@ STAGE 3: BULGARIAN
 ɡodʲˈina > ɡodˈina	Loss of palatalization except before stressed yat <ě> or /j/
 ɡodˈina > ɡodˈinɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 ɡodˈinɐ		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>BULGARIAN: /ɡɫˈas/ <глас> (5 changes)
+ɡôːlsŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ɡlâːs > ɡlˈaːs	Pitch accent becomes stress accent
+ɡlˈaːs > ɡlˈas	Loss of vowel length
+STAGE 3: BULGARIAN
+ɡlˈas > ɡɫˈas	/l/ darkening
+ɡɫˈas		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>BULGARIAN: /ɡɫɐvˈa/ <глава> (6 changes)
@@ -1241,6 +1254,19 @@ tʲˈeʒɤk > tˈeʒɤk	Loss of palatalization except before stressed yat <ě> 
 tˈeʒɤk > tˈeʒɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 tˈeʒɐk > tˈɛʒɐk	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 tˈɛʒɐk		Final form
+
+"QUIET_1": /tixŭ/ <tixъ>
+	>BULGARIAN: /tˈix/ <тих> (4 changes)
+tixŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭ > tʲixŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tʲixŭ > tʲix	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+tʲix > tʲˈix	Unaccented words acquire stress on penultimate syllable
+STAGE 4: BULGARIAN
+tʲˈix > tˈix	Loss of palatalization except before stressed yat <ě> or /j/
+tˈix		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>BULGARIAN: /tˈɔpɐɫ/ <топъл> (6 changes)

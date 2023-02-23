@@ -1,4 +1,4 @@
-UKRAINIAN: 64.6% [64/99] (average 7.4 changes)
+UKRAINIAN: 64.4% [65/101] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>UKRAINIAN: */bjʧɛɫˈɑ/ - /bʤɔɫˈa/ <бджола>
@@ -98,6 +98,23 @@ vˈozʲero > wˈozʲero	/v, w/ merged as /ʋ~w~ʍ/
 wˈozʲero > wˈozɛro	Loss of palatalization before /e/
 wˈozɛro > wˈɔzɛrɔ	/o/ -> /ɔ/
 wˈɔzɛrɔ		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>UKRAINIAN: */ɦɔɫʲˈis/ - /ɦˈɔɫɔs/ <голос>
+ɡôːlsŭ		Etymon
+STAGE 1: EAST SLAVIC
+ɡôːlsŭ > ɡˈoːlsŭ	Pitch accent becomes stress accent
+ɡˈoːlsŭ > ɡˈolsŭ	Loss of vowel length
+ɡˈolsŭ > ɡoɫˈosŭ	Pleophony: CalC~CelC~ColC -> ColoC
+ɡoɫˈosŭ > ɡoɫˈos	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUTHENIAN
+ɡoɫˈos > ɣoɫˈos	Lenition: /ɡ/ -> /ɣ/
+STAGE 3: UKRAINIAN
+ɣoɫˈos > ɣoɫˈis	/e, o/ -> /i/ in closed syllables
+ɣoɫˈis > ɣoɫʲˈis	Palatalization before /i/
+ɣoɫʲˈis > ɦoɫʲˈis	/ɣ/ -> /ɦ/
+ɦoɫʲˈis > ɦɔɫʲˈis	/o/ -> /ɔ/
+ɦɔɫʲˈis		Final form
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>UKRAINIAN: */ɦɔrʲˈid/ - /ɦˈɔrɔd/ <город>
@@ -1336,6 +1353,21 @@ STAGE 3: UKRAINIAN
 tʲˈɛɫo > tʲˈiɫo	/ɛ/ (reflex of CS <ě>) -> /i/
 tʲˈiɫo > tʲˈiɫɔ	/o/ -> /ɔ/
 tʲˈiɫɔ		Final form
+
+"QUIET_1": /tixŭjĭ/ <tixъjь>
+	>UKRAINIAN: /tˈɪxej/ <тихий> (7 changes)
+tixŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭjĭ > tʲixŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲixŭjĭ > tʲixŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲixŭj > tʲˈixŭj	Unaccented words acquire stress on penultimate syllable
+tʲˈixŭj > tʲˈixɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: UKRAINIAN
+tʲˈixɨj > tˈɪxɨj	/i/ merged with /ɪ/
+tˈɪxɨj > tˈɪxɪj	/ɨ/ -> /ɪ/
+tˈɪxɪj > tˈɪxej	Unstressed /ɪ, u/ -> /e, ʊ/
+tˈɪxej		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>UKRAINIAN: /trɐʋˈɑ/ <трава> (5 changes)

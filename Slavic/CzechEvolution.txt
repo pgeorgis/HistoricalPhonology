@@ -1,4 +1,4 @@
-CZECH: 62.0% [62/100] (average 7.0 changes)
+CZECH: 61.8% [63/102] (average 7.1 changes)
 
 "BERRY_3": /aˀɡoda/ <a̋goda>
 	>CZECH: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -96,6 +96,21 @@ jæzik > jˈæzik	Stress fixed on first syllable
 jˈæzik > jˈæzɪk	Short /i/ -> /ɪ/
 jˈæzɪk > jˈɛzɪk	/e, æ/ -> /ɛ/
 jˈɛzɪk		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>CZECH: */ɦlˈaːs/ - /ɦlˈas/ <hlas>
+ɡôːlsŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+ɡlâːs > ɦlâːs	/ɡ/ -> /ɦ/
+STAGE 3: CZECH
+ɦlâːs > ɦlâs	Non-final vowels shortened in words with circumflex accent
+ɦlâs > ɦlas	Loss of other pitch accents
+ɦlas > ɦlˈas	Stress fixed on first syllable
+ɦlˈas > ɦlˈaːs	Czech vowel length conditioned by syllable structure and morphology
+ɦlˈaːs		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CZECH: */ɦlˈaːva/ - /ɦlˈava/ <hlava>
@@ -1340,6 +1355,22 @@ tʲæʃkiː > tʲˈæʃkiː	Stress fixed on first syllable
 tʲˈæʃkiː > cˈæʃkiː	Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>
 cˈæʃkiː > cˈɛʃkiː	/e, æ/ -> /ɛ/
 cˈɛʃkiː		Final form
+
+"QUIET_1": /tixŭjĭ/ <tixъjь>
+	>CZECH: /cˈɪxiː/ <tichý> (7 changes)
+tixŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭjĭ > tʲixŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tʲixŭjĭ > tʲixŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲixŭj > tʲixɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+tʲixɨː > tʲixiː	/ɨ/ -> /i/
+STAGE 4: CZECH
+tʲixiː > tʲˈixiː	Stress fixed on first syllable
+tʲˈixiː > cˈixiː	Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>
+cˈixiː > cˈɪxiː	Short /i/ -> /ɪ/
+cˈɪxiː		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>CZECH: /trˈaːva/ <tráva> (2 changes)

@@ -1,4 +1,4 @@
-POLISH: 67.0% [63/94] (average 7.8 changes)
+POLISH: 66.0% [64/97] (average 7.8 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -111,6 +111,21 @@ STAGE 2: POLISH
 ɡlˈupɨ > ɡɫˈupɨ	/l/ -> /ɫ/
 ɡɫˈupɨ > ɡwˈupɨ	/ɫ/ -> /w/
 ɡwˈupɨ		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>POLISH: */ɡwˈus/ - /ɡwˈɔs/ <głos>
+ɡôːlsŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːlsŭ > ɡlôːsŭ	Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+ɡlôːsŭ > ɡlôːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+ɡlôːs > ɡloːs	Loss of pitch accent
+ɡloːs > ɡlˈoːs	Stress fixed on penultimate syllable
+ɡlˈoːs > ɡlˈuːs	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
+ɡlˈuːs > ɡlˈus	Loss of vowel length
+ɡlˈus > ɡɫˈus	/l/ -> /ɫ/
+ɡɫˈus > ɡwˈus	/ɫ/ -> /w/
+ɡwˈus		Final form
 
 "MOUNTAIN_2": /ɡorǎ/ <gorà>
 	>POLISH: */ɡˈɔra/ - /ɡˈura/ <góra>
@@ -391,6 +406,19 @@ vʲidʲɛtʲ > vʲˈidʲɛtʲ	Stress fixed on penultimate syllable
 vʲˈidʲɛtʲ > vjˈidʲɛtʲ	Labial Cʲ -> Cj
 vjˈidʲɛtʲ > vjˈiʥɛʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 vjˈiʥɛʨ		Final form
+
+"OX_1": /vǒlŭ/ <vòlъ>
+	>POLISH: */vˈɔw/ - /vˈuw/ <wół>
+vǒlŭ		Etymon
+STAGE 1: WEST SLAVIC
+vǒlŭ > vǒl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+vǒl > vol	Loss of pitch accent
+vol > vˈol	Stress fixed on penultimate syllable
+vˈol > vˈoɫ	/l/ -> /ɫ/
+vˈoɫ > vˈow	/ɫ/ -> /w/
+vˈow > vˈɔw	/o/ -> /ɔ/
+vˈɔw		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
@@ -1259,6 +1287,20 @@ tʲˈɛ̃ʃkʲi > ʨˈɛ̃ʃkʲi	Palatalization strengthening: /tʲ, dʲ, sʲ, z
 ʨˈɛ̃ʃkʲi > ʨˈɛ̃ʂkʲi	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʨˈɛ̃ʂkʲi > ʨˈɛw̃ʂkʲi	Nasal diphthongization: Ṽ -> Vw̃
 ʨˈɛw̃ʂkʲi		Final form
+
+"QUIET_1": /tixŭjĭ/ <tixъjь>
+	>POLISH: /ʨˈixɨ/ <cichy> (6 changes)
+tixŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭjĭ > tʲixŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tʲixŭjĭ > tʲixŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲixŭj > tʲixɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+tʲixɨː > tʲˈixɨː	Stress fixed on penultimate syllable
+tʲˈixɨː > tʲˈixɨ	Loss of vowel length
+tʲˈixɨ > ʨˈixɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ʨˈixɨ		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>POLISH: /trˈava/ <trawa> (3 changes)

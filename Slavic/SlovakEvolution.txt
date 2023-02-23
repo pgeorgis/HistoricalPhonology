@@ -1,4 +1,4 @@
-SLOVAK: 73.0% [73/100] (average 7.4 changes)
+SLOVAK: 73.5% [75/102] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -659,6 +659,20 @@ STAGE 3: SLOVAK
 ɦˈoɟina > ɦˈɔɟina	/o/ -> /ɔ/
 ɦˈɔɟina		Final form
 
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>SLOVAK: /ɦɫˈas/ <hlas> (6 changes)
+ɡôːlsŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: CZECH-SLOVAK
+ɡlâːs > ɦlâːs	/ɡ/ -> /ɦ/
+STAGE 3: SLOVAK
+ɦlâːs > ɦlas	Pitch accents are lost
+ɦlas > ɦlˈas	Stress fixed on first syllable
+ɦlˈas > ɦɫˈas	/l/ darkening
+ɦɫˈas		Final form
+
 "MOUNTAIN_2": /ɡorǎ/ <gorà>
 	>SLOVAK: /ɦˈɔra/ <hora> (4 changes)
 ɡorǎ		Etymon
@@ -1313,6 +1327,21 @@ tʲæʃkiː > cæʃkiː	Palatalization strengthening: /tʲ/ -> /c/
 cæʃkiː > cˈæʃkiː	Stress fixed on first syllable
 cˈæʃkiː > cˈaʃkiː	/æ/ merged with /a/ except after labials
 cˈaʃkiː		Final form
+
+"QUIET_1": /tixŭjĭ/ <tixъjь>
+	>SLOVAK: /cˈixiː/ <tichý> (6 changes)
+tixŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭjĭ > tʲixŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tʲixŭjĭ > tʲixŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲixŭj > tʲixɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: CZECH-SLOVAK
+tʲixɨː > tʲixiː	/ɨ/ -> /i/
+STAGE 4: SLOVAK
+tʲixiː > cixiː	Palatalization strengthening: /tʲ/ -> /c/
+cixiː > cˈixiː	Stress fixed on first syllable
+cˈixiː		Final form
 
 "GRASS_1": /traːvǎ/ <trāvà>
 	>SLOVAK: /trˈaːʋa/ <tráva> (3 changes)

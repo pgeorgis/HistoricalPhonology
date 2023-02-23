@@ -1,4 +1,4 @@
-SLOVENIAN: 68.4% [65/95] (average 5.5 changes)
+SLOVENIAN: 68.0% [66/97] (average 5.5 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>SLOVENIAN: */ʧloʋek/ - /ʧlɔ̀ːʋɛk/ <člóvek>
@@ -293,6 +293,17 @@ tẽʒək > teːʒək	Vowel denasalization: /ẽ/ -> /eː/
 teːʒək > teʒək	Loss of vowel length distinction in unstressed syllables
 teʒək		Final form
 
+"QUIET_1": /tixŭ/ <tixъ>
+	>SLOVENIAN: */tix/ - /tíːx/ <tȋh>
+tixŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭ > tʲixŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tʲixŭ > tʲix	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+tʲix > tix	Loss of palatalization
+tix		Final form
+
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>SLOVENIAN: */ʋèːtər/ - /ʋéːtər/ <vẹ̑tər>
 vɛˀtrŭ		Etymon
@@ -541,6 +552,16 @@ STAGE 3: SOUTHWEST SLAVIC
 STAGE 4: SLOVENIAN
 ɡlǎdək > ɡlàːdək	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/
 ɡlàːdək		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>SLOVENIAN: /ɡláːs/ <glȃs> (3 changes)
+ɡôːlsŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVENIAN
+ɡlâːs > ɡláːs	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/
+ɡláːs		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>SLOVENIAN: /ɡlàːʋa/ <gláva> (4 changes)

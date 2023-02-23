@@ -1,4 +1,4 @@
-BELARUSIAN: 77.6% [76/98] (average 6.5 changes)
+BELARUSIAN: 76.0% [76/100] (average 6.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BELARUSIAN: */pʲʧʲæɫˈa/ - /pʧaɫˈa/ <пчала>
@@ -79,6 +79,20 @@ STAGE 4: NORTHEAST SLAVIC
 STAGE 5: BELARUSIAN
 ɣɫˈatkʲij > ɣɫˈatkʲi	Loss of /j/ word-finally
 ɣɫˈatkʲi		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>BELARUSIAN: */ɣaɫˈos/ - /ɣˈoɫas/ <голас>
+ɡôːlsŭ		Etymon
+STAGE 1: EAST SLAVIC
+ɡôːlsŭ > ɡˈoːlsŭ	Pitch accent becomes stress accent
+ɡˈoːlsŭ > ɡˈolsŭ	Loss of vowel length
+ɡˈolsŭ > ɡoɫˈosŭ	Pleophony: CalC~CelC~ColC -> ColoC
+ɡoɫˈosŭ > ɡoɫˈos	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: RUTHENIAN
+ɡoɫˈos > ɣoɫˈos	Lenition: /ɡ/ -> /ɣ/
+STAGE 3: BELARUSIAN
+ɣoɫˈos > ɣaɫˈos	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+ɣaɫˈos		Final form
 
 "CITY_1": /ɡôːrdŭ/ <gôrdъ>
 	>BELARUSIAN: */ɣarˈot/ - /ɣˈorat/ <горад>
@@ -255,6 +269,20 @@ sʲˈerʦe > sʲˈerʦʲe	Palatalization before front vowels
 sʲˈerʦʲe > sʲˈorʦʲe	Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/
 sʲˈorʦʲe > sʲˈɵrʦʲe	/o/ -> /ɵ/ after palatal consonants
 sʲˈɵrʦʲe		Final form
+
+"QUIET_1": /tixŭjĭ/ <tixъjь>
+	>BELARUSIAN: */ʦʲˈixɨ/ - /ʦʲˈixʲi/ <ціхі>
+tixŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭjĭ > tʲixŭjĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tʲixŭjĭ > tʲixŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+tʲixŭj > tʲˈixŭj	Unaccented words acquire stress on penultimate syllable
+tʲˈixŭj > tʲˈixɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/
+STAGE 3: BELARUSIAN
+tʲˈixɨj > ʦʲˈixɨj	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
+ʦʲˈixɨj > ʦʲˈixɨ	Loss of /j/ word-finally
+ʦʲˈixɨ		Final form
 
 "WIND_1": /vɛˀtrŭ/ <vě̀trъ>
 	>BELARUSIAN: */vʲˈetˈor/ - /vʲˈeʦʲer/ <вецер>

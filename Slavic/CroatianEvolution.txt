@@ -1,4 +1,4 @@
-CROATIAN: 75.0% [75/100] (average 5.1 changes)
+CROATIAN: 75.5% [77/102] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -497,6 +497,14 @@ STAGE 1: SOUTH SLAVIC
 STAGE 2: ŠTOKAVIAN
 ɡlǔːp > ɡlûːp	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 ɡlûːp		Final form
+
+"VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
+	>CROATIAN: /ɡlâːs/ <glȃs> (2 changes)
+ɡôːlsŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlâːs		Final form
 
 "HEAD_1": /ɡolvaˀ/ <golvȁ>
 	>CROATIAN: /ɡlǎːʋa/ <gláva> (5 changes)
@@ -1076,6 +1084,19 @@ tʲɛ̂ːlo > tɛ̂ːlo	Loss of palatalization
 STAGE 3: STANDARD CROATIAN
 tɛ̂ːlo > tjêːlo	Ijekavian: yat of yat <ě> /ɛ/ -> /je/
 tjêːlo		Final form
+
+"QUIET_1": /tixŭ/ <tixъ>
+	>CROATIAN: /tîx/ <tȉh> (4 changes)
+tixŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭ > tʲixŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tʲixŭ > tʲix	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHWEST SLAVIC
+tʲix > tix	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+tix > tîx	Falling tones added to unaccented monosyllabic words
+tîx		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>CROATIAN: /tôpao/ <tȍpao> (5 changes)

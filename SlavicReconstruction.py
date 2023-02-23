@@ -1109,7 +1109,35 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.sub('(?<!^)mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/ word medially')
 
     # Loss of weak yers /ĭ, ŭ/
+    # def WestSlavicWeakYers(form):
+    #     # loss of yer causes compensatory lengthening in preceding syllable
+    #     with_yers = form[:]
+    #     without_yers = TransformYers(form, type='WEAK', remove_accent=True)
+    #     pre_syls = syllabify(with_yers)
+    #     post_syls = syllabify(without_yers)
+    #     sorted_pre_syls = sorted(list(pre_syls.keys()))
+    #     syls_to_lengthen = []
+    #     for i in pre_syls:
+    #         if re.search('̆', pre_syls[i].syl):
+    #             index = sorted_pre_syls.index(i)
+    #             if (index - 1) >= 0:
+    #                 syls_to_lengthen.append(sorted_pre_syls[index-1])
+    #     new_form = ''
+    #     for i in post_syls:
+    #         if i in syls_to_lengthen:
+    #             if not re.search('ː', post_syls[i].nucleus[0]):
+    #                 lengthened = ''.join(post_syls[i].onset) + ''.join(post_syls[i].nucleus) + 'ː' + ''.join(post_syls[i].coda)
+    #                 new_form += lengthened
+    #             else:
+    #                 new_form += post_syls[i].syl
+    #         else:
+    #             new_form += post_syls[i].syl
+    #     return new_form
+
+    # if word.etymon == 'sôlĭ' and 'Lechitic' in regions:
+    #     word.transform(WestSlavicWeakYers)
     word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+
 
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')

@@ -1,4 +1,4 @@
-POLISH: 66.7% [66/99] (average 7.9 changes)
+POLISH: 67.7% [67/99] (average 7.9 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -49,21 +49,6 @@ STAGE 3: POLISH
 ʧrnˈɨː > ʧrnˈɨ	Loss of vowel length
 ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂrnˈɨ		Final form
-
-"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
-	>POLISH: */dˈɛʐʤj/ - /dˈɛʂʈ͡ʂ/ <deszcz>
-dŭ̌ʒʤĭ		Etymon
-STAGE 1: COMMON SLAVIC
-dŭ̌ʒʤĭ > dŭ̌ʒʤʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-dŭ̌ʒʤʲĭ > dŭ̌ʒʤʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: POLISH
-dŭ̌ʒʤʲ > dŭʒʤʲ	Loss of pitch accent
-dŭʒʤʲ > dˈŭʒʤʲ	Stress fixed on penultimate syllable
-dˈŭʒʤʲ > dˈɛʒʤʲ	Strong yers /ĭ, ŭ/ -> /ɛ/
-dˈɛʒʤʲ > dˈɛʐʤʲ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
-dˈɛʐʤʲ > dˈɛʐʤj	Loss of palatalization elsewhere
-dˈɛʐʤj		Final form
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
 	>POLISH: */dwɡˈi/ - /dwˈuɡi/ <długi>
@@ -665,6 +650,20 @@ dŭ̂va > dva	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: POLISH
 dva > dvˈa	Stress fixed on penultimate syllable
 dvˈa		Final form
+
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>POLISH: /dˈɛʂʈ͡ʂ/ <deszcz> (8 changes)
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+dŭ̌ʒʤ > dŭ̌ʒʧ	Final obstruent devoicing
+dŭ̌ʒʧ > dŭ̌ʃʧ	Regressive voicing assimilation
+dŭ̌ʃʧ > dŭʃʧ	Loss of pitch accent
+dŭʃʧ > dˈŭʃʧ	Stress fixed on penultimate syllable
+dˈŭʃʧ > dˈɛʃʧ	Strong yers /ĭ, ŭ/ -> /ɛ/
+dˈɛʃʧ > dˈɛʂʈ͡ʂ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+dˈɛʂʈ͡ʂ		Final form
 
 "LAKE_1": /êzero/ <ȅzero>
 	>POLISH: /jɛʑˈɔrɔ/ <jezioro> (8 changes)

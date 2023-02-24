@@ -240,7 +240,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʤʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
 
@@ -419,7 +419,7 @@ def toNESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
     
     # /ʃ, ʒ/ harden to /ʂ, ʐ/
     word.multisub(
@@ -695,7 +695,7 @@ def toSoutheastSlavic(word, **kwargs):
     word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ -> /e/')
 
     # Final devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     # /ɤ/ between plain consonants, /e/ between palatal(ized)
@@ -920,7 +920,7 @@ def toSlovenian(word, **kwargs):
     word.sub('(?<![̀́̂̌])ː', '', description='Loss of vowel length distinction in unstressed syllables')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʤ'], description='Final obstruent devoicing')
 
     # /nʲ, lʲ/ merged with /n, l/ 
     word.multisub(
@@ -1163,7 +1163,7 @@ def toCzechSlovak(word, **kwargs):
     # Final obstruent devoicing
     word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
     word.devoice_dict['ɦ'] = 'x'
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
@@ -1280,7 +1280,7 @@ def toCzech(word, **kwargs):
     # /rʲ/ -> /r̝/
     word.sub('rʲ', 'r̝', description='/rʲ/ -> /r̝/')
     word.devoice_dict['r̝'] = 'r̝̊' # TODO: set dictionary of consonants to devoice as attibute of word/lect that finalDevoicing function can access  
-    word.modify_rule(id='final devoicing', func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'r̝'], devoice_dict=word.devoice_dict)
+    word.modify_rule(id='final devoicing', func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ', 'r̝'], devoice_dict=word.devoice_dict)
 
     # Voicing assimilation
     word.sub('(?<=[ptkfsʃx])r̝', 'r̝̊', description='Voicing assimilation')
@@ -1399,7 +1399,7 @@ def toPolish(word, **kwargs):
     word.set_stage('Polish')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
 
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')

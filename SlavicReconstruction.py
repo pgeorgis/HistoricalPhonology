@@ -1420,6 +1420,9 @@ def toPolish(word, **kwargs):
     # Nasal vowels /ẽ/ and /õ/ merge as /ã/ (c. 12th century)
     word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
 
+    # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
+    word.sub('o(?=[bdɡvzʒʐɣɦlɫr]+$)', 'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+
     # Certain long vowels raise before being shortened
     # /oː/ -> /uː/
     # /ãː/ -> /ɔ̃ː/

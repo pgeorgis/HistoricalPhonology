@@ -1,4 +1,4 @@
-POLISH: 64.6% [64/99] (average 7.8 changes)
+POLISH: 65.7% [65/99] (average 7.8 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -266,7 +266,7 @@ wˈokɛʨ > wˈɔkɛʨ	/o/ -> /ɔ/
 wˈɔkɛʨ		Final form
 
 "ASH_1": /pêpelŭ/ <pȅpelъ>
-	>POLISH: */pjˈɛpjɔw/ - /pˈɔpjuw/ <popiół>
+	>POLISH: */pjˈɛpjuw/ - /pˈɔpjuw/ <popiół>
 pêpelŭ		Etymon
 STAGE 1: COMMON SLAVIC
 pêpelŭ > pʲêpʲelŭ	Palatalization before front vowels
@@ -276,12 +276,14 @@ STAGE 3: POLISH
 pʲêpʲel > pʲepʲel	Loss of pitch accent
 pʲepʲel > pʲˈepʲel	Stress fixed on penultimate syllable
 pʲˈepʲel > pʲˈepʲol	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
-pʲˈepʲol > pʲˈepʲoɫ	/l/ -> /ɫ/
-pʲˈepʲoɫ > pʲˈepʲow	/ɫ/ -> /w/
-pʲˈepʲow > pjˈepjow	Labial Cʲ -> Cj
-pjˈepjow > pjˈɛpjow	/e/ -> /ɛ/
-pjˈɛpjow > pjˈɛpjɔw	/o/ -> /ɔ/
-pjˈɛpjɔw		Final form
+pʲˈepʲol > pʲˈepʲoːl	/o/ lengthens to /oː/ before word-final voiced consonants
+pʲˈepʲoːl > pʲˈepʲuːl	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
+pʲˈepʲuːl > pʲˈepʲul	Loss of vowel length
+pʲˈepʲul > pʲˈepʲuɫ	/l/ -> /ɫ/
+pʲˈepʲuɫ > pʲˈepʲuw	/ɫ/ -> /w/
+pʲˈepʲuw > pjˈepjuw	Labial Cʲ -> Cj
+pjˈepjuw > pjˈɛpjuw	/e/ -> /ɛ/
+pjˈɛpjuw		Final form
 
 "FULL_1": /pĭˀlnŭjĭ/ <pь̋lnъjь>
 	>POLISH: */pwnˈɨ/ - /pˈɛwnɨ/ <pełny>
@@ -436,19 +438,6 @@ vʲidʲɛtʲ > vʲˈidʲɛtʲ	Stress fixed on penultimate syllable
 vʲˈidʲɛtʲ > vjˈidʲɛtʲ	Labial Cʲ -> Cj
 vjˈidʲɛtʲ > vjˈiʥɛʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 vjˈiʥɛʨ		Final form
-
-"OX_1": /vǒlŭ/ <vòlъ>
-	>POLISH: */vˈɔw/ - /vˈuw/ <wół>
-vǒlŭ		Etymon
-STAGE 1: WEST SLAVIC
-vǒlŭ > vǒl	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: POLISH
-vǒl > vol	Loss of pitch accent
-vol > vˈol	Stress fixed on penultimate syllable
-vˈol > vˈoɫ	/l/ -> /ɫ/
-vˈoɫ > vˈow	/ɫ/ -> /w/
-vˈow > vˈɔw	/o/ -> /ɔ/
-vˈɔw		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
@@ -1401,6 +1390,21 @@ vodǎ > voda	Loss of pitch accent
 voda > vˈoda	Stress fixed on penultimate syllable
 vˈoda > vˈɔda	/o/ -> /ɔ/
 vˈɔda		Final form
+
+"OX_1": /vǒlŭ/ <vòlъ>
+	>POLISH: /vˈuw/ <wół> (8 changes)
+vǒlŭ		Etymon
+STAGE 1: WEST SLAVIC
+vǒlŭ > vǒl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+vǒl > vol	Loss of pitch accent
+vol > vˈol	Stress fixed on penultimate syllable
+vˈol > vˈoːl	/o/ lengthens to /oː/ before word-final voiced consonants
+vˈoːl > vˈuːl	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
+vˈuːl > vˈul	Loss of vowel length
+vˈul > vˈuɫ	/l/ -> /ɫ/
+vˈuɫ > vˈuw	/ɫ/ -> /w/
+vˈuw		Final form
 
 "BREAD_1": /xlɛ̌bŭ/ <xlě̀bъ>
 	>POLISH: /xlˈɛp/ <chleb> (6 changes)

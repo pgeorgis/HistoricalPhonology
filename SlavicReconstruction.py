@@ -1455,8 +1455,20 @@ def toPolish(word, **kwargs):
     # /lʲ/ -> /l/
     word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')
 
+    # Make fleeting vowel epenthesis stricter
+    word.set_rule(
+        patterns=[r's(ʲ?)([mnɲ]ʲ?)(?=$)'], 
+        repls=[r's\1e\2'], 
+        immediate=True, 
+        priority=0,
+        description='Fleeting vowel epenthesis: CN# -> CeN#')
+
     # Labial Cʲ -> Cj
-    word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
+    word.multisub(
+        patterns=['(?<=[pbfvm])ʲ(?!$|ˈ?i)', '(?<=[pbfvm])ʲ'], 
+        repls=['j', ''], 
+        description='Labial Cʲ -> Cj~C'
+    )
 
     # # Palatal assimilation (not labials)
     # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
@@ -1473,8 +1485,13 @@ def toPolish(word, **kwargs):
     word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')
     word.add_illegal_sequence('ɕʈ͡ʂ', 'ʂʈ͡ʂ', description='Regressive palatalization assimilation')
 
-    # Loss of palatalization elsewhere, except after velar stops
-    word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
+    # Loss of palatalization elsewhere # except after velar stops
+    #word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
+    word.multisub(
+        patterns=['ʲ(?=ˈ?i|[^ˈaɑɐeɛəiɪoɔuʊ])', 'ʲ'],
+        repls=['', 'j'],
+        description='Loss of palatalization elsewhere'
+    )
 
     # # Fleeting vowel epenthesis to break up consonant clusters
     # word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')

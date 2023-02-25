@@ -792,6 +792,13 @@ def toMacedonian(word, **kwargs):
     # Stress becomes fixed on penultimate syllable in 2-syllabic words, antepenultimate in 3-syllabic words
     word.transform(shiftStress, n_syl=-3, description='Stress fixed on antepenultimate syllable')
 
+    # /l/ darkening
+    word.set_rule(
+        patterns=['l(?!ˈ?[ʲɛei])', 'lʲ?$'],
+        repls=['ɫ', 'ɫ'],
+        description='/l/ darkening'
+    )
+
     # Stressed mid vowels vowels -> /ɛ, o/
     word.set_rule(
         patterns=['e', '[oɔ]'],

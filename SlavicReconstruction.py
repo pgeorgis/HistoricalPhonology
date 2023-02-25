@@ -1352,13 +1352,12 @@ def toSlovak(word, **kwargs):
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
-    # Fleeting vowel epenthesis to resolve illegal sequences 
-    word.add_illegal_sequence(
-        pattern=r'([ʧʦ]|[^aeɛiɨoɔusʲːˈ̩]{2,})(ˈ)?([^aeɛiɨoɔusʲː])(̩)?([mnɲ])',
-        repl=r'\1\2ɛ\3\5',
-        immediate=True,
-        description='Fleeting vowel epenthesis: CN# -> CɛN#'
-    )
+    # Make fleeting vowel epenthesis to resolve illegal sequences stricter 
+    word.modify_rule(
+        id='fleeting vowel epenthesis',
+        add_patterns=[r's(ʲ?)([mnɲ]ʲ?)(?=$)', r'([st])([kr])̩?$'],
+        add_repls=[r's\1e\2', r'\1o\2'],
+        immediate=True)
 
     # /ɛː/ -> /ɪ̯ɛ, ɛ/
     word.multisub(
@@ -1368,9 +1367,6 @@ def toSlovak(word, **kwargs):
         description='Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/'
     )
     
-    # Make fleeting vowel epenthesis stricter
-    word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')
-
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 

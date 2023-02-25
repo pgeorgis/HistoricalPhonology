@@ -1,4 +1,4 @@
-SLOVAK: 75.0% [78/104] (average 7.4 changes)
+SLOVAK: 76.9% [80/104] (average 7.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -237,20 +237,6 @@ oblaːk > ˈoblaːk	Stress fixed on first syllable
 ˈobɫaːk > ˈɔbɫaːk	/o/ -> /ɔ/
 ˈɔbɫaːk		Final form
 
-"SAND_1": /pɛːsŭ̌kŭ/ <pě̄sъ̀kъ>
-	>SLOVAK: */pˈɛːsk/ - /pɪ̯ˈɛsɔk/ <piesok>
-pɛːsŭ̌kŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pɛːsŭ̌kŭ > pʲɛːsŭ̌kŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-pʲɛːsŭ̌kŭ > pʲɛːsŭ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-pʲɛːsŭ̌k > pʲɛːsk	Strong yers /ĭ, ŭ/ deleted
-STAGE 4: SLOVAK
-pʲɛːsk > pʲˈɛːsk	Stress fixed on first syllable
-pʲˈɛːsk > pˈɛːsk	Loss of palatalization elsewhere
-pˈɛːsk		Final form
-
 "ASH_1": /pôpelŭ/ <pȍpelъ>
 	>SLOVAK: */pˈɔpɛɫ/ - /pˈɔpɔɫ/ <popol>
 pôpelŭ		Etymon
@@ -318,24 +304,6 @@ cˈɛlo > cɪ̯ˈɛlo	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 cɪ̯ˈɛlo > cɪ̯ˈɛɫo	/l/ darkening
 cɪ̯ˈɛɫo > cɪ̯ˈɛɫɔ	/o/ -> /ɔ/
 cɪ̯ˈɛɫɔ		Final form
-
-"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
-	>SLOVAK: */ʋɪ̯ˈɛtr̩/ - /vɪ̯ˈɛtɔr/ <vietor>
-vɛˀtrŭ		Etymon
-STAGE 1: COMMON SLAVIC
-vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
-vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-vʲɛ̌tr > vʲɛ̌tr̩	Syllabification of /r, l/
-STAGE 4: SLOVAK
-vʲɛ̌tr̩ > vʲɛtr̩	Pitch accents are lost
-vʲɛtr̩ > vʲˈɛtr̩	Stress fixed on first syllable
-vʲˈɛtr̩ > vʲɪ̯ˈɛtr̩	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
-vʲɪ̯ˈɛtr̩ > vɪ̯ˈɛtr̩	Loss of palatalization elsewhere
-vɪ̯ˈɛtr̩ > ʋɪ̯ˈɛtr̩	/v/ -> /ʋ/
-ʋɪ̯ˈɛtr̩		Final form
 
 "OX_1": /vǒlŭ/ <vòlъ>
 	>SLOVAK: */ʋˈɔɫ/ - /vʊ̯ˈɔɫ/ <vôl>
@@ -1020,11 +988,28 @@ ǒsʲmʲĭ > ǒsʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SLOVAK
 ǒsʲmʲ > osʲmʲ	Pitch accents are lost (neoacute: vowel length preserved)
 osʲmʲ > ˈosʲmʲ	Stress fixed on first syllable
-ˈosʲmʲ > ˈosʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
+ˈosʲmʲ > ˈosʲemʲ	Fleeting vowel epenthesis to resolve illegal clusters
 ˈosʲemʲ > ˈosem	Loss of palatalization elsewhere
 ˈosem > ˈosɛm	/e/ -> /ɛ/
 ˈosɛm > ˈɔsɛm	/o/ -> /ɔ/
 ˈɔsɛm		Final form
+
+"SAND_1": /pɛːsŭ̌kŭ/ <pě̄sъ̀kъ>
+	>SLOVAK: /pɪ̯ˈɛsɔk/ <piesok> (8 changes)
+pɛːsŭ̌kŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pɛːsŭ̌kŭ > pʲɛːsŭ̌kŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲɛːsŭ̌kŭ > pʲɛːsŭ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+pʲɛːsŭ̌k > pʲɛːsk	Strong yers /ĭ, ŭ/ deleted
+STAGE 4: SLOVAK
+pʲɛːsk > pʲˈɛːsk	Stress fixed on first syllable
+pʲˈɛːsk > pʲˈɛːsok	Fleeting vowel epenthesis to resolve illegal clusters
+pʲˈɛːsok > pʲɪ̯ˈɛsok	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
+pʲɪ̯ˈɛsok > pɪ̯ˈɛsok	Loss of palatalization elsewhere
+pɪ̯ˈɛsok > pɪ̯ˈɛsɔk	/o/ -> /ɔ/
+pɪ̯ˈɛsɔk		Final form
 
 "FIVE_1": /pẽ̂ːtĭ/ <pę̑tь>
 	>SLOVAK: /pˈæc/ <päť> (7 changes)
@@ -1372,6 +1357,26 @@ ûːxo > uxo	Pitch accents are lost
 uxo > ˈuxo	Stress fixed on first syllable
 ˈuxo > ˈuxɔ	/o/ -> /ɔ/
 ˈuxɔ		Final form
+
+"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
+	>SLOVAK: /ʋɪ̯ˈɛtɔr/ <vietor> (11 changes)
+vɛˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
+vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+vʲɛ̌tr > vʲɛ̌tr̩	Syllabification of /r, l/
+STAGE 4: SLOVAK
+vʲɛ̌tr̩ > vʲɛtr̩	Pitch accents are lost
+vʲɛtr̩ > vʲˈɛtr̩	Stress fixed on first syllable
+vʲˈɛtr̩ > vʲˈɛtor	Fleeting vowel epenthesis to resolve illegal clusters
+vʲˈɛtor > vʲɪ̯ˈɛtor	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
+vʲɪ̯ˈɛtor > vɪ̯ˈɛtor	Loss of palatalization elsewhere
+vɪ̯ˈɛtor > ʋɪ̯ˈɛtor	/v/ -> /ʋ/
+ʋɪ̯ˈɛtor > ʋɪ̯ˈɛtɔr	/o/ -> /ɔ/
+ʋɪ̯ˈɛtɔr		Final form
 
 "TIE_1": /vẽːzǎti/ <vę̄zàti>
 	>SLOVAK: /ʋɪ̯ˈazac/ <viazať> (9 changes)

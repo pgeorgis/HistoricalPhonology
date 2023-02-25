@@ -792,11 +792,11 @@ def toMacedonian(word, **kwargs):
     # Stress becomes fixed on penultimate syllable in 2-syllabic words, antepenultimate in 3-syllabic words
     word.transform(shiftStress, n_syl=-3, description='Stress fixed on antepenultimate syllable')
 
-    # Mid vowels vowels -> closed
-    word.multisub(
-        patterns=['ɛ', 'ɔ'],
-        repls=['e', 'ˈo'],
-        description='Mid vowels close: /ɛ, ɔ/ -> /e, o/'
+    # Stressed mid vowels vowels -> /ɛ, o/
+    word.set_rule(
+        patterns=['e', '[oɔ]'],
+        repls=['ɛ', 'o'],
+        description='Mid vowels: /e, o/ -> /ɛ, o/'
     )
 
     return word

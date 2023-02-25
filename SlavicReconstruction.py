@@ -1061,10 +1061,12 @@ def toWestSlavic(word, regions=[], **kwargs):
             r'([^aæeɛiɨɪoɔusʲː̀́̂̌])(ʲ?ː?)([mnɲ]ʲ?)(?=$)', 
             r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)?([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+)([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
             r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?))([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
+            r'^([ʧ]ʲ?)(([^ˈaæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?){2,})',
             r'(kʲ?)(tʲ?)$'],
-        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2', r'\1e\2'],
+        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2', r'\1ɛ\2', r'\1e\2'],
         immediate=False,
         priority=0,
+        id='fleeting vowel epenthesis',
         description='Fleeting vowel epenthesis to resolve illegal clusters'
     )
 
@@ -1468,12 +1470,11 @@ def toPolish(word, **kwargs):
     word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')
 
     # Make fleeting vowel epenthesis stricter
-    word.set_rule(
-        patterns=[r's(ʲ?)([mnɲ]ʲ?)(?=$)'], 
-        repls=[r's\1e\2'], 
-        immediate=True, 
-        priority=0,
-        description='Fleeting vowel epenthesis: CN# -> CeN#')
+    word.modify_rule(
+        id='fleeting vowel epenthesis',
+        add_patterns=[r's(ʲ?)([mnɲ]ʲ?)(?=$)'], 
+        add_repls=[r's\1e\2'], 
+        immediate=True)
 
     # Labial Cʲ -> Cj
     word.multisub(

@@ -1,4 +1,4 @@
-CZECH: 62.5% [65/104] (average 7.2 changes)
+CZECH: 62.5% [65/104] (average 7.1 changes)
 
 "BERRY_3": /aˀɡoda/ <a̋goda>
 	>CZECH: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -674,20 +674,19 @@ STAGE 4: CZECH
 ʧtˈɪr̝ɪ		Final form
 
 "BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>CZECH: /ʧˈɛrniː/ <černý> (8 changes)
+	>CZECH: /ʧˈɛrniː/ <černý> (7 changes)
 ʧĭ̌rnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
-ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+ʧʲrnŭj > ʧʲɛrnŭj	Fleeting vowel epenthesis to resolve illegal clusters
+ʧʲɛrnŭj > ʧʲɛrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
 STAGE 3: CZECH-SLOVAK
-ʧrnɨː > ʧr̩nɨː	Syllabification of /r, l/
-ʧr̩nɨː > ʧr̩niː	/ɨ/ -> /i/
+ʧʲɛrnɨː > ʧʲɛrniː	/ɨ/ -> /i/
 STAGE 4: CZECH
-ʧr̩niː > ʧˈr̩niː	Stress fixed on first syllable
-ʧˈr̩niː > ʧˈɛrniː	Fleeting vowel epenthesis: CN# -> CɛN#
+ʧʲɛrniː > ʧʲˈɛrniː	Stress fixed on first syllable
+ʧʲˈɛrniː > ʧˈɛrniː	Loss of palatalization elsewhere
 ʧˈɛrniː		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>

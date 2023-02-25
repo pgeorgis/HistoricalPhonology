@@ -1,4 +1,4 @@
-POLISH: 79.8% [79/99] (average 8.3 changes)
+POLISH: 80.8% [80/99] (average 8.3 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -34,21 +34,6 @@ STAGE 3: POLISH
 ʧtˈɨrʲɨ > ʧtˈɨʐɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 ʧtˈɨʐɨ > ʈ͡ʂtˈɨʐɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂtˈɨʐɨ		Final form
-
-"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
-	>POLISH: */ʈ͡ʂrnˈɨ/ - /ʈ͡ʂˈarnɨ/ <czarny>
-ʧĭ̌rnŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ʧʲrnŭj > ʧrnŭj	Regressive palatalization assimilation
-ʧrnŭj > ʧrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 3: POLISH
-ʧrnɨː > ʧrnˈɨː	Stress fixed on penultimate syllable
-ʧrnˈɨː > ʧrnˈɨ	Loss of vowel length on oral vowels
-ʧrnˈɨ > ʈ͡ʂrnˈɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
-ʈ͡ʂrnˈɨ		Final form
 
 "LONG_1": /dĭˀlɡŭjĭ/ <dь̀lgъjь>
 	>POLISH: */dwɡˈi/ - /dwˈuɡi/ <długi>
@@ -379,6 +364,22 @@ STAGE 3: POLISH
 ʧwˈovjɛk > ʈ͡ʂwˈovjɛk	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʈ͡ʂwˈovjɛk > ʈ͡ʂwˈɔvjɛk	/o/ -> /ɔ/
 ʈ͡ʂwˈɔvjɛk		Final form
+
+"BLACK_1": /ʧĭ̌rnŭjĭ/ <čь̀rnъjь>
+	>POLISH: /ʈ͡ʂˈarnɨ/ <czarny> (8 changes)
+ʧĭ̌rnŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭ̌rnŭjĭ > ʧʲĭ̌rnŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲĭ̌rnŭjĭ > ʧʲrnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ʧʲrnŭj > ʧʲɛrnŭj	Fleeting vowel epenthesis to resolve illegal clusters
+ʧʲɛrnŭj > ʧʲɛrnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 3: POLISH
+ʧʲɛrnɨː > ʧʲˈɛrnɨː	Stress fixed on penultimate syllable
+ʧʲˈɛrnɨː > ʧʲˈarnɨː	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+ʧʲˈarnɨː > ʧʲˈarnɨ	Loss of vowel length on oral vowels
+ʧʲˈarnɨ > ʈ͡ʂˈarnɨ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʈ͡ʂˈarnɨ		Final form
 
 "TREE_1": /dêːrvo/ <dȇrvo>
 	>POLISH: /dʐˈɛvɔ/ <drzewo> (9 changes)

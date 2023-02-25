@@ -352,6 +352,7 @@ class Word:
         add_patterns=None, add_repls=None, rm_patterns=None, 
         add_exceptions=None, rm_exceptions=None, 
         description=None,
+        immediate=True,
         **kwargs):
         if id in self.rules:
             self.rules[id] = list(self.rules[id])
@@ -393,6 +394,9 @@ class Word:
         if new_id:
             self.rules[new_id] = self.rules[id]
             del self.rules[id]
+        
+        if immediate:
+            self.apply_rules()
 
 
     def end_rule(self, id):

@@ -1,4 +1,4 @@
-BULGARIAN: 80.0% [84/105] (average 6.2 changes)
+BULGARIAN: 81.0% [85/105] (average 6.3 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>BULGARIAN: */ʧɫˈɔvɛk/ - /ʧovˈɛk/ <човек>
@@ -59,19 +59,6 @@ STAGE 3: BULGARIAN
 dˈobɤr > dˈobɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/
 dˈobɐr > dˈɔbɐr	Mid vowels open: /e, o/ -> /ɛ, ɔ/
 dˈɔbɐr		Final form
-
-"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
-	>BULGARIAN: */dˈɤʃʧ/ - /dˈɤʃt/ <дъжд>
-dŭ̌ʒʤĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-dŭ̌ʒʤ > dˈŭʒʤ	Pitch accent becomes stress accent
-dˈŭʒʤ > dˈŭʒʧ	Final obstruent devoicing
-dˈŭʒʧ > dˈŭʃʧ	Regressive voicing assimilation
-STAGE 3: BULGARIAN
-dˈŭʃʧ > dˈɤʃʧ	Strong yers /ĭ, ŭ/ -> /ɤ/
-dˈɤʃʧ		Final form
 
 "LONG_1": /dĭˀlɡŭ/ <dь̀lgъ>
 	>BULGARIAN: */dˈɤɫk/ - /dˈɤɫɐk/ <дълъг>
@@ -436,6 +423,20 @@ STAGE 2: SOUTHEAST SLAVIC
 dvâ > dvˈa	Pitch accent becomes stress accent
 dvˈa		Final form
 
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>BULGARIAN: /dˈɤʃt/ <дъжд> (6 changes)
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dŭ̌ʒʤ > dŭ̌ʒd	Simplification of consonant clusters
+STAGE 2: SOUTHEAST SLAVIC
+dŭ̌ʒd > dˈŭʒd	Pitch accent becomes stress accent
+dˈŭʒd > dˈŭʒt	Final obstruent devoicing
+dˈŭʒt > dˈŭʃt	Regressive voicing assimilation
+STAGE 3: BULGARIAN
+dˈŭʃt > dˈɤʃt	Strong yers /ĭ, ŭ/ -> /ɤ/
+dˈɤʃt		Final form
+
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>BULGARIAN: /ɛdˈin/ <един> (7 changes)
 edǐnŭ		Etymon
@@ -691,7 +692,7 @@ kriːdlǒ		Etymon
 STAGE 1: COMMON SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-krʲiːdlǒ > krʲiːlǒ	/tl, dl/ -> /l/
+krʲiːdlǒ > krʲiːlǒ	Simplification of consonant clusters
 STAGE 3: SOUTHEAST SLAVIC
 krʲiːlǒ > krʲiːlˈo	Pitch accent becomes stress accent
 krʲiːlˈo > krʲilˈo	Loss of vowel length
@@ -1008,7 +1009,7 @@ STAGE 1: COMMON SLAVIC
 oˀrdlo > ǒrdlo	Glottalization in old acute syllables becomes rising pitch
 ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
 STAGE 2: SOUTH SLAVIC
-rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+rǎːdlo > rǎːlo	Simplification of consonant clusters
 STAGE 3: SOUTHEAST SLAVIC
 rǎːlo > rˈaːlo	Pitch accent becomes stress accent
 rˈaːlo > rˈalo	Loss of vowel length

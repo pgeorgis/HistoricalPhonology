@@ -1,4 +1,4 @@
-CROATIAN: 73.3% [77/105] (average 5.1 changes)
+CROATIAN: 74.3% [78/105] (average 5.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>CROATIAN: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek>
@@ -40,18 +40,6 @@ dŭ̂va > dvâ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SOUTHWEST SLAVIC
 dvâ > dʋâ	/v/ -> /ʋ/
 dʋâ		Final form
-
-"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
-	>CROATIAN: */dâʒʤ/ - /dâʒd/ <dȁžd>
-dŭ̌ʒʤĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHWEST SLAVIC
-dŭ̌ʒʤ > də̌ʒʤ	Strong yers /ĭ, ŭ/ -> /ə/
-STAGE 3: ŠTOKAVIAN
-də̌ʒʤ > də̂ʒʤ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-də̂ʒʤ > dâʒʤ	Strong yer reflex /ə/ -> /a/
-dâʒʤ		Final form
 
 "LONG_1": /dĭˀlɡŭ/ <dь̀lgъ>
 	>CROATIAN: */dûːɡ/ - /dûɡ/ <dȕg>
@@ -250,7 +238,7 @@ STAGE 1: COMMON SLAVIC
 oˀrdlo > ǒrdlo	Glottalization in old acute syllables becomes rising pitch
 ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
 STAGE 2: SOUTH SLAVIC
-rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+rǎːdlo > rǎːlo	Simplification of consonant clusters
 STAGE 3: ŠTOKAVIAN
 rǎːlo > râːlo	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 râːlo		Final form
@@ -503,6 +491,19 @@ STAGE 4: ŠTOKAVIAN
 dǐm > dîm	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 dîm		Final form
 
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>CROATIAN: /dâʒd/ <dȁžd> (5 changes)
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dŭ̌ʒʤ > dŭ̌ʒd	Simplification of consonant clusters
+STAGE 2: SOUTHWEST SLAVIC
+dŭ̌ʒd > də̌ʒd	Strong yers /ĭ, ŭ/ -> /ə/
+STAGE 3: ŠTOKAVIAN
+də̌ʒd > də̂ʒd	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+də̂ʒd > dâʒd	Strong yer reflex /ə/ -> /a/
+dâʒd		Final form
+
 "LAKE_1": /êzero/ <ȅzero>
 	>CROATIAN: /jêzero/ <jȅzero> (3 changes)
 êzero		Etymon
@@ -666,7 +667,7 @@ kriːdlǒ		Etymon
 STAGE 1: COMMON SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-krʲiːdlǒ > krʲiːlǒ	/tl, dl/ -> /l/
+krʲiːdlǒ > krʲiːlǒ	Simplification of consonant clusters
 STAGE 3: SOUTHWEST SLAVIC
 krʲiːlǒ > kriːlǒ	Loss of palatalization
 STAGE 4: ŠTOKAVIAN

@@ -659,7 +659,11 @@ def toSouthSlavic(word, **kwargs):
 
     # Simplification of consonant clusters
     # /tl, dl/ -> /l/
-    word.sub('[td]l', 'l', '/tl, dl/ -> /l/')
+    # /ʒʤ/ -> /ʒd/
+    word.multisub(
+        patterns=['[td]l', 'ʒʤ'], 
+        repls=['l', 'ʒd'], 
+        description='Simplification of consonant clusters')
 
     # /ɨ/ -> /i/
     word.sub('ɨ', 'i', description='/ɨ/ -> /i/')

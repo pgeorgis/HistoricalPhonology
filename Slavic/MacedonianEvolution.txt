@@ -1,4 +1,4 @@
-MACEDONIAN: 72.4% [71/98] (average 5.9 changes)
+MACEDONIAN: 73.5% [72/98] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -29,19 +29,6 @@ STAGE 4: MACEDONIAN
 ʧʲˈĭrn > ʧʲˈorn	Strong yers /ĭ, ŭ/ -> /o/
 ʧʲˈorn > ʧˈorn	Loss of palatalization
 ʧˈorn		Final form
-
-"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
-	>MACEDONIAN: */dˈoʃʧ/ - /dˈoʃt/ <дожд>
-dŭ̌ʒʤĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-dŭ̌ʒʤ > dˈŭʒʤ	Pitch accent becomes stress accent
-dˈŭʒʤ > dˈŭʒʧ	Final obstruent devoicing
-dˈŭʒʧ > dˈŭʃʧ	Regressive voicing assimilation
-STAGE 3: MACEDONIAN
-dˈŭʃʧ > dˈoʃʧ	Strong yers /ĭ, ŭ/ -> /o/
-dˈoʃʧ		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>MACEDONIAN: */ˈɛdin/ - /ˈɛdɛn/ <еден>
@@ -557,6 +544,20 @@ STAGE 2: SOUTHEAST SLAVIC
 dvâ > dvˈa	Pitch accent becomes stress accent
 dvˈa		Final form
 
+"RAIN_1": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
+	>MACEDONIAN: /dˈoʃt/ <дожд> (6 changes)
+dŭ̌ʒʤĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dŭ̌ʒʤĭ > dŭ̌ʒʤ	Loss of weak yers /ĭ, ŭ/ -> ∅
+dŭ̌ʒʤ > dŭ̌ʒd	Simplification of consonant clusters
+STAGE 2: SOUTHEAST SLAVIC
+dŭ̌ʒd > dˈŭʒd	Pitch accent becomes stress accent
+dˈŭʒd > dˈŭʒt	Final obstruent devoicing
+dˈŭʒt > dˈŭʃt	Regressive voicing assimilation
+STAGE 3: MACEDONIAN
+dˈŭʃt > dˈoʃt	Strong yers /ĭ, ŭ/ -> /o/
+dˈoʃt		Final form
+
 "LONG_1": /dĭˀlɡŭ/ <dь̀lgъ>
 	>MACEDONIAN: /dˈoɫk/ <долг> (8 changes)
 dĭˀlɡŭ		Etymon
@@ -775,7 +776,7 @@ kriːdlǒ		Etymon
 STAGE 1: COMMON SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-krʲiːdlǒ > krʲiːlǒ	/tl, dl/ -> /l/
+krʲiːdlǒ > krʲiːlǒ	Simplification of consonant clusters
 STAGE 3: SOUTHEAST SLAVIC
 krʲiːlǒ > krʲiːlˈo	Pitch accent becomes stress accent
 krʲiːlˈo > krʲilˈo	Loss of vowel length
@@ -990,7 +991,7 @@ STAGE 1: COMMON SLAVIC
 oˀrdlo > ǒrdlo	Glottalization in old acute syllables becomes rising pitch
 ǒrdlo > rǎːdlo	Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
 STAGE 2: SOUTH SLAVIC
-rǎːdlo > rǎːlo	/tl, dl/ -> /l/
+rǎːdlo > rǎːlo	Simplification of consonant clusters
 STAGE 3: SOUTHEAST SLAVIC
 rǎːlo > rˈaːlo	Pitch accent becomes stress accent
 rˈaːlo > rˈalo	Loss of vowel length

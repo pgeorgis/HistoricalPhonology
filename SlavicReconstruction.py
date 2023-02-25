@@ -1162,11 +1162,6 @@ def toCzechSlovak(word, **kwargs):
     # /ɡ/ -> /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ -> /ɦ/')
 
-    # Final obstruent devoicing
-    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
-    word.devoice_dict['ɦ'] = 'x'
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
-
     # Vowel denasalization
     word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
     word.sub('õː?', 'u', description='Vowel denasalization: /õ/ -> /u/')
@@ -1246,6 +1241,11 @@ def CzechVowelLength(form, n_syl, pos):
 def toCzech(word, **kwargs):
     word.set_stage('Czech')
 
+    # Final obstruent devoicing
+    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
+    word.devoice_dict['ɦ'] = 'x'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
+
     if word.accent == 'ACUTE':
         word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/')
         # unless another long vowel immediately follows
@@ -1323,6 +1323,11 @@ def toCzech(word, **kwargs):
 
 def toSlovak(word, **kwargs):
     word.set_stage('Slovak')
+
+    # Final obstruent devoicing
+    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
+    word.devoice_dict['ɦ'] = 'x'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')

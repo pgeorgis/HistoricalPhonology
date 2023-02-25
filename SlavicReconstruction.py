@@ -107,7 +107,7 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
         form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ -> /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲɲʎjʦʣʃʒɕʑʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩ɲʎjʦʣʃʒɕʑʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     # form = re.sub('nʲ', 'ɲ')
@@ -1174,8 +1174,6 @@ def toCzechSlovak(word, **kwargs):
     word.transform(
         TransformYers, 
         strong_back='', strong_front='', type='ALL', remove_accent=True,
-        # exc=[r'^(([^aeɛiɨɪoɔũː̀́̂̌]ʲ?)+)(([^aeɛiɨɪoɔũː̀́̂̌]ʲ?)+)$'],
-        # exc_repl=[r'\1e\3'],
         description='Strong yers /ĭ, ŭ/ deleted')
 
     return word

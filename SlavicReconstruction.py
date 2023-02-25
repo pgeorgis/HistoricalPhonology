@@ -1408,6 +1408,9 @@ def toPolish(word, **kwargs):
    # Contraction of diphthong /ɛj/ -> /ɨ/
     word.sub('ɛj', 'ɨ', description='Contraction of diphthong /ɛj/ -> /ɨ/')
 
+    # /ʦʲ/ -> /ʦ/ (unsure)
+    word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
+
     # Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o, ě > a
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')

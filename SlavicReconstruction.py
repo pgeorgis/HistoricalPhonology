@@ -1396,9 +1396,6 @@ def toSlovak(word, **kwargs):
 def toPolish(word, **kwargs):
     word.set_stage('Polish')
 
-    # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
-
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
     # Stress fixed on penultimate syllable
@@ -1415,11 +1412,14 @@ def toPolish(word, **kwargs):
     word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
     word.sub(r'e([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
 
+    # Loss of vowel length on oral vowels
+    word.sub('(?<!̃)ː', '', description='Loss of vowel length on oral vowels')
+
     # Nasal vowels /ẽ/ and /õ/ merge as /ã/ (c. 12th century)
     word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
 
     # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
-    word.sub('o(?=[bdɡvzʒʐɣɦlɫr]+$)', 'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+    word.sub('o(?=[bdɡvzʒʐɣɦlɫʎr]+$)', 'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
     # Certain long vowels raise before being shortened
     # /oː/ -> /uː/
@@ -1438,6 +1438,9 @@ def toPolish(word, **kwargs):
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    # Final obstruent devoicing
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
 
     # Voicing assimilation
     word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')

@@ -1,4 +1,4 @@
-POLISH: 68.7% [68/99] (average 7.9 changes)
+POLISH: 69.7% [69/99] (average 7.9 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -65,7 +65,7 @@ dlɡɨː > dlɡˈɨː	Stress fixed on penultimate syllable
 dlɡˈɨː > dlɡˈɨ	Loss of vowel length
 dlɡˈɨ > dɫɡˈɨ	/l/ -> /ɫ/
 dɫɡˈɨ > dwɡˈɨ	/ɫ/ -> /w/
-dwɡˈɨ > dwɡʲˈi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+dwɡˈɨ > dwɡʲˈi	Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
 dwɡʲˈi > dwɡˈi	Loss of palatalization elsewhere
 dwɡˈi		Final form
 
@@ -83,20 +83,6 @@ jedʲin > jˈedʲin	Stress fixed on penultimate syllable
 jˈedʲin > jˈeʥin	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 jˈeʥin > jˈɛʥin	/e/ -> /ɛ/
 jˈɛʥin		Final form
-
-"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
-	>POLISH: */ɡwˈupɨ/ - /ɡwupi/ <głupi>
-ɡlǔːpŭjĭ		Etymon
-STAGE 1: WEST SLAVIC
-ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
-ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
-STAGE 2: POLISH
-ɡlǔːpɨː > ɡluːpɨː	Loss of pitch accent
-ɡluːpɨː > ɡlˈuːpɨː	Stress fixed on penultimate syllable
-ɡlˈuːpɨː > ɡlˈupɨ	Loss of vowel length
-ɡlˈupɨ > ɡɫˈupɨ	/l/ -> /ɫ/
-ɡɫˈupɨ > ɡwˈupɨ	/ɫ/ -> /w/
-ɡwˈupɨ		Final form
 
 "VOICE_1": /ɡôːlsŭ/ <gȏlsъ>
 	>POLISH: */ɡwˈus/ - /ɡwˈɔs/ <głos>
@@ -698,9 +684,25 @@ STAGE 3: POLISH
 ɡlˈatkɨː > ɡlˈatkɨ	Loss of vowel length
 ɡlˈatkɨ > ɡɫˈatkɨ	/l/ -> /ɫ/
 ɡɫˈatkɨ > ɡwˈatkɨ	/ɫ/ -> /w/
-ɡwˈatkɨ > ɡwˈatkʲi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+ɡwˈatkɨ > ɡwˈatkʲi	Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
 ɡwˈatkʲi > ɡwˈatki	Loss of palatalization elsewhere
 ɡwˈatki		Final form
+
+"STUPID_1": /ɡlǔːpŭjĭ/ <glũpъjь>
+	>POLISH: /ɡwˈupi/ <głupi> (9 changes)
+ɡlǔːpŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡlǔːpŭjĭ > ɡlǔːpŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
+ɡlǔːpŭj > ɡlǔːpɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/
+STAGE 2: POLISH
+ɡlǔːpɨː > ɡluːpɨː	Loss of pitch accent
+ɡluːpɨː > ɡlˈuːpɨː	Stress fixed on penultimate syllable
+ɡlˈuːpɨː > ɡlˈupɨ	Loss of vowel length
+ɡlˈupɨ > ɡɫˈupɨ	/l/ -> /ɫ/
+ɡɫˈupɨ > ɡwˈupɨ	/ɫ/ -> /w/
+ɡwˈupɨ > ɡwˈupʲi	Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+ɡwˈupʲi > ɡwˈupi	Labial Cʲ -> Cj~C
+ɡwˈupi		Final form
 
 "HOUR_1": /ɡodina/ <godina>
 	>POLISH: /ɡɔʥˈina/ <godzina> (4 changes)
@@ -1293,7 +1295,7 @@ tʲẽʃkɨː > tʲˈẽʃkɨː	Stress fixed on penultimate syllable
 tʲˈẽʃkɨː > tʲˈãʃkɨː	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 tʲˈãʃkɨː > tʲˈɛ̃ʃkɨː	Short /ã/ -> /ɛ̃/
 tʲˈɛ̃ʃkɨː > tʲˈɛ̃ʃkɨ	Loss of vowel length
-tʲˈɛ̃ʃkɨ > tʲˈɛ̃ʃkʲi	Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
+tʲˈɛ̃ʃkɨ > tʲˈɛ̃ʃkʲi	Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
 tʲˈɛ̃ʃkʲi > ʨˈɛ̃ʃkʲi	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 ʨˈɛ̃ʃkʲi > ʨˈɛ̃ʂkʲi	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 ʨˈɛ̃ʂkʲi > ʨˈɛ̃ʂki	Loss of palatalization elsewhere

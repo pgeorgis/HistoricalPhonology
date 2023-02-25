@@ -1447,8 +1447,9 @@ def toPolish(word, **kwargs):
     word.sub('l(?!ʲ)', 'ɫ', description='/l/ -> /ɫ/')
     word.sub('ɫ', 'w', description='/ɫ/ -> /w/')
 
-    # Velars  become palatalized before /i~ɨ/, causes /ɨ/ -> /i/ (shared with RU+BE)
-    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
+    # Velar plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/ (shared with RU+BE)
+    # PL only: also labial plosives
+    word.sub(r'([kɡpb])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
     # /lʲ/ -> /l/
     word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')

@@ -1,4 +1,4 @@
-BELARUSIAN: 75.5% [77/102] (average 6.5 changes)
+BELARUSIAN: 76.5% [78/102] (average 6.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>BELARUSIAN: */pʲʧʲæɫˈa/ - /pʧaɫˈa/ <пчала>
@@ -175,17 +175,6 @@ STAGE 4: BELARUSIAN
 vˈosʲmʲ > vˈosʲm	Palatalization lost on labials word finally
 vˈosʲm > vˈosm	Regressive palatalization assimilation
 vˈosm		Final form
-
-"ASH_1": /pêpelŭ/ <pȅpelъ>
-	>BELARUSIAN: */pʲˈepʲeɫ/ - /pˈopʲeɫ/ <попел>
-pêpelŭ		Etymon
-STAGE 1: COMMON SLAVIC
-pêpelŭ > pʲêpʲelŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-pʲêpʲelŭ > pʲˈepʲelŭ	Pitch accent becomes stress accent
-pʲˈepʲelŭ > pʲˈepʲel	Loss of weak yers /ĭ, ŭ/ -> ∅
-pʲˈepʲel > pʲˈepʲeɫ	Non-palatalized /l/ -> /ɫ/
-pʲˈepʲeɫ		Final form
 
 "BIRD_1": /pŭtǎːkŭ/ <pъtãkъ>
 	>BELARUSIAN: */ptˈak/ - /ptˈax/ <птах>
@@ -1055,6 +1044,17 @@ pʲˈẽtʲ > pʲˈætʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 3: BELARUSIAN
 pʲˈætʲ > pʲˈæʦʲ	Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 pʲˈæʦʲ		Final form
+
+"ASH_1": /pôpelŭ/ <pȍpelъ>
+	>BELARUSIAN: /pˈopʲeɫ/ <попел> (4 changes)
+pôpelŭ		Etymon
+STAGE 1: COMMON SLAVIC
+pôpelŭ > pôpʲelŭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pôpʲelŭ > pˈopʲelŭ	Pitch accent becomes stress accent
+pˈopʲelŭ > pˈopʲel	Loss of weak yers /ĭ, ŭ/ -> ∅
+pˈopʲel > pˈopʲeɫ	Non-palatalized /l/ -> /ɫ/
+pˈopʲeɫ		Final form
 
 "FULL_1": /pĭˀlnŭjĭ/ <pь̋lnъjь>
 	>BELARUSIAN: /pˈownɨ/ <поўны> (10 changes)

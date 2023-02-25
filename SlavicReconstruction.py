@@ -1075,19 +1075,24 @@ def toWestSlavic(word, regions=[], **kwargs):
         word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
 
     # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-    # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /aː/ (lengthened and change in quality)
+    # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /a/
+    # In Czech, it is additionally lengthened to /aː/ (not in Slovak) (unsure -- source said it is lengthened in both CZ/SK, but doesn't seem to be the case)
     patterns=[
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
     repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
-    if 'Lechitic' in regions:
+    if 'Lechitic' in regions: # PL
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
         description='Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/'
-    else:
+    elif 'North Slavic' in regions: # CZ
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
+    else: # SK
+        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲaeɛioɔuỹ])'])
+        repls.extend([r'\1\5a\3\4\6', r'\1\5a\3\4\6'])
+        description='Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/'
     word.multisub(patterns=patterns, repls=repls, description=description)
 
     # Set regressive palatalization assimilation rule

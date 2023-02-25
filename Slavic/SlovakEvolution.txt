@@ -1,4 +1,4 @@
-SLOVAK: 76.9% [80/104] (average 7.5 changes)
+SLOVAK: 78.8% [82/104] (average 7.5 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -75,22 +75,6 @@ jæzǐk > jæzik	Pitch accents are lost
 jæzik > jˈæzik	Stress fixed on first syllable
 jˈæzik > jˈazik	/æ/ merged with /a/ except after labials
 jˈazik		Final form
-
-"HEAD_1": /ɡolvaˀ/ <golvȁ>
-	>SLOVAK: */ɦɫˈaːʋa/ - /ɦɫˈaʋa/ <hlava>
-ɡolvaˀ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: WEST SLAVIC
-ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-STAGE 3: CZECH-SLOVAK
-ɡlaːvǎ > ɦlaːvǎ	/ɡ/ -> /ɦ/
-STAGE 4: SLOVAK
-ɦlaːvǎ > ɦlaːva	Pitch accents are lost
-ɦlaːva > ɦlˈaːva	Stress fixed on first syllable
-ɦlˈaːva > ɦɫˈaːva	/l/ darkening
-ɦɫˈaːva > ɦɫˈaːʋa	/v/ -> /ʋ/
-ɦɫˈaːʋa		Final form
 
 "HORSE_1": /kǒɲĭ/ <kòňь>
 	>SLOVAK: */kˈɔɲ/ - /kʊ̯ˈɔɲ/ <kôň>
@@ -223,19 +207,6 @@ nôxc > noxc	Pitch accents are lost
 noxc > nˈoxc	Stress fixed on first syllable
 nˈoxc > nˈɔxc	/o/ -> /ɔ/
 nˈɔxc		Final form
-
-"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
-	>SLOVAK: */ˈɔbɫaːk/ - /ˈɔbɫak/ <oblak>
-ôbolkŭ		Etymon
-STAGE 1: WEST SLAVIC
-ôbolkŭ > ôblaːkŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
-ôblaːkŭ > ôblaːk	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SLOVAK
-ôblaːk > oblaːk	Pitch accents are lost
-oblaːk > ˈoblaːk	Stress fixed on first syllable
-ˈoblaːk > ˈobɫaːk	/l/ darkening
-ˈobɫaːk > ˈɔbɫaːk	/o/ -> /ɔ/
-ˈɔbɫaːk		Final form
 
 "ASH_1": /pôpelŭ/ <pȍpelъ>
 	>SLOVAK: */pˈɔpɛɫ/ - /pˈɔpɔɫ/ <popol>
@@ -605,7 +576,7 @@ STAGE 3: SLOVAK
 	>SLOVAK: /ɦɫˈas/ <hlas> (6 changes)
 ɡôːlsŭ		Etymon
 STAGE 1: WEST SLAVIC
-ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡôːlsŭ > ɡlâːsŭ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 ɡlâːsŭ > ɡlâːs	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH-SLOVAK
 ɡlâːs > ɦlâːs	/ɡ/ -> /ɦ/
@@ -614,6 +585,22 @@ STAGE 3: SLOVAK
 ɦlas > ɦlˈas	Stress fixed on first syllable
 ɦlˈas > ɦɫˈas	/l/ darkening
 ɦɫˈas		Final form
+
+"HEAD_1": /ɡolvaˀ/ <golvȁ>
+	>SLOVAK: /ɦɫˈaʋa/ <hlava> (7 changes)
+ɡolvaˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡolvǎ > ɡlavǎ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+STAGE 3: CZECH-SLOVAK
+ɡlavǎ > ɦlavǎ	/ɡ/ -> /ɦ/
+STAGE 4: SLOVAK
+ɦlavǎ > ɦlava	Pitch accents are lost
+ɦlava > ɦlˈava	Stress fixed on first syllable
+ɦlˈava > ɦɫˈava	/l/ darkening
+ɦɫˈava > ɦɫˈaʋa	/v/ -> /ʋ/
+ɦɫˈaʋa		Final form
 
 "MOUNTAIN_2": /ɡorǎ/ <gorà>
 	>SLOVAK: /ɦˈɔra/ <hora> (4 changes)
@@ -630,7 +617,7 @@ STAGE 2: SLOVAK
 	>SLOVAK: /ɦrˈat/ <hrad> (6 changes)
 ɡôːrdŭ		Etymon
 STAGE 1: WEST SLAVIC
-ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+ɡôːrdŭ > ɡrâːdŭ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 ɡrâːdŭ > ɡrâːd	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: CZECH-SLOVAK
 ɡrâːd > ɦrâːd	/ɡ/ -> /ɦ/
@@ -688,7 +675,7 @@ kˈɔrɛɲ		Final form
 	>SLOVAK: /krˈaːʎ/ <kráľ> (4 changes)
 kǒːrʎŭ		Etymon
 STAGE 1: WEST SLAVIC
-kǒːrʎŭ > krǎːʎŭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+kǒːrʎŭ > krǎːʎŭ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 krǎːʎŭ > krǎːʎ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 2: SLOVAK
 krǎːʎ > kraːʎ	Pitch accents are lost (neoacute: vowel length preserved)
@@ -701,9 +688,9 @@ koˀrva		Etymon
 STAGE 1: COMMON SLAVIC
 koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: WEST SLAVIC
-kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+kǒrva > krǎva	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 STAGE 3: SLOVAK
-krǎːva > krava	Pitch accents are lost
+krǎva > krava	Pitch accents are lost
 krava > krˈava	Stress fixed on first syllable
 krˈava > krˈaʋa	/v/ -> /ʋ/
 krˈaʋa		Final form
@@ -811,7 +798,7 @@ mɛlkǒ		Etymon
 STAGE 1: COMMON SLAVIC
 mɛlkǒ > mʲɛlkǒ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-mʲɛlkǒ > mlɛːkǒ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+mʲɛlkǒ > mlɛːkǒ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 mlɛːkǒ > mlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: SLOVAK
 mlʲɛːkǒ > mlʲɛːko	Pitch accents are lost (neoacute: vowel length preserved)
@@ -909,6 +896,19 @@ nôːs > nos	Pitch accents are lost
 nos > nˈos	Stress fixed on first syllable
 nˈos > nˈɔs	/o/ -> /ɔ/
 nˈɔs		Final form
+
+"CLOUD_1": /ôbolkŭ/ <ȍbolkъ>
+	>SLOVAK: /ˈɔbɫak/ <oblak> (6 changes)
+ôbolkŭ		Etymon
+STAGE 1: WEST SLAVIC
+ôbolkŭ > ôblakŭ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
+ôblakŭ > ôblak	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SLOVAK
+ôblak > oblak	Pitch accents are lost
+oblak > ˈoblak	Stress fixed on first syllable
+ˈoblak > ˈobɫak	/l/ darkening
+ˈobɫak > ˈɔbɫak	/o/ -> /ɔ/
+ˈɔbɫak		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
 	>SLOVAK: /ˈɔɦɛɲ/ <oheň> (8 changes)
@@ -1444,7 +1444,7 @@ xôːldĭnŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 xôːldĭnŭjĭ > xôːldʲĭnŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-xôːldʲĭnŭjĭ > xlâːdʲĭnŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+xôːldʲĭnŭjĭ > xlâːdʲĭnŭjĭ	Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/
 xlâːdʲĭnŭjĭ > xlâːdʲnŭj	Loss of weak yers /ĭ, ŭ/ -> ∅
 xlâːdʲnŭj > xlâːdnŭj	Regressive palatalization assimilation
 xlâːdnŭj > xlâːdnɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/

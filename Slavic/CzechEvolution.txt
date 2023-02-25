@@ -1,4 +1,4 @@
-CZECH: 62.5% [65/104] (average 7.1 changes)
+CZECH: 63.5% [66/104] (average 7.1 changes)
 
 "BERRY_3": /aˀɡoda/ <a̋goda>
 	>CZECH: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -205,22 +205,6 @@ lʲɛ̌to > lʲɛto	Loss of other pitch accents
 lʲɛto > lʲˈɛto	Stress fixed on first syllable
 lʲˈɛto > lˈɛto	Loss of palatalization elsewhere
 lˈɛto		Final form
-
-"LION_1": /lĭ̌vŭ/ <lь̀vъ>
-	>CZECH: */lˈɛl/ - /lˈɛf/ <lev>
-lĭ̌vŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lĭ̌vŭ > lʲĭ̌vŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-lʲĭ̌vŭ > lʲĭ̌v	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-lʲĭ̌v > lʲĭ̌f	Final obstruent devoicing
-lʲĭ̌f > lʲf	Strong yers /ĭ, ŭ/ deleted
-lʲf > lʲɛlʲ	Fleeting vowel epenthesis to resolve illegal clusters
-STAGE 4: CZECH
-lʲɛlʲ > lʲˈɛlʲ	Stress fixed on first syllable
-lʲˈɛlʲ > lˈɛl	Loss of palatalization elsewhere
-lˈɛl		Final form
 
 "MILK_1": /mɛlkǒ/ <mělkò>
 	>CZECH: */mlˈɛko/ - /mlˈɛːko/ <mléko>
@@ -975,6 +959,22 @@ lʲist > lʲˈist	Stress fixed on first syllable
 lʲˈist > lˈist	Loss of palatalization elsewhere
 lˈist > lˈɪst	Short /i/ -> /ɪ/
 lˈɪst		Final form
+
+"LION_1": /lĭ̌vŭ/ <lь̀vъ>
+	>CZECH: /lˈɛf/ <lev> (7 changes)
+lĭ̌vŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lĭ̌vŭ > lʲĭ̌vŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+lʲĭ̌vŭ > lʲĭ̌v	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+lʲĭ̌v > lʲĭ̌f	Final obstruent devoicing
+lʲĭ̌f > lʲf	Strong yers /ĭ, ŭ/ deleted
+lʲf > lʲɛf	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 4: CZECH
+lʲɛf > lʲˈɛf	Stress fixed on first syllable
+lʲˈɛf > lˈɛf	Loss of palatalization elsewhere
+lˈɛf		Final form
 
 "PLACE_1": /mɛˀsto/ <mě̀sto>
 	>CZECH: /mˈiːsto/ <místo> (6 changes)

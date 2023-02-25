@@ -1,4 +1,4 @@
-POLISH: 75.8% [75/99] (average 8.1 changes)
+POLISH: 76.8% [76/99] (average 8.1 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -357,20 +357,6 @@ zʲˈemʎa > zʲˈemla	/lʲ, ʎ/ merged with /l/
 zʲˈemla > ʑˈemla	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
 ʑˈemla > ʑˈɛmla	/e/ -> /ɛ/
 ʑˈɛmla		Final form
-
-"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
-	>POLISH: */zˈɛmp/ - /zˈɔmp/ <ząb>
-zõ̂bŭ		Etymon
-STAGE 1: WEST SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: POLISH
-zõ̂b > zõb	Loss of pitch accent
-zõb > zˈõb	Stress fixed on penultimate syllable
-zˈõb > zˈãb	Nasal vowels /ẽ/ and /õ/ merge as /ã/
-zˈãb > zˈɛ̃b	Short /ã/ -> /ɛ̃/
-zˈɛ̃b > zˈɛ̃p	Final obstruent devoicing
-zˈɛ̃p > zˈɛmp	ṼC -> VNC
-zˈɛmp		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
 	>POLISH: */ʐwtˈɨ/ - /ʐˈuwtɨ/ <żółty>
@@ -1457,6 +1443,22 @@ zʲelˈonɨ > ʑelˈonɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ,
 ʑelˈonɨ > ʑɛlˈonɨ	/e/ -> /ɛ/
 ʑɛlˈonɨ > ʑɛlˈɔnɨ	/o/ -> /ɔ/
 ʑɛlˈɔnɨ		Final form
+
+"TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
+	>POLISH: /zˈɔmp/ <ząb> (9 changes)
+zõ̂bŭ		Etymon
+STAGE 1: WEST SLAVIC
+zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: POLISH
+zõ̂b > zõb	Loss of pitch accent
+zõb > zˈõb	Stress fixed on penultimate syllable
+zˈõb > zˈõːb	/o/ lengthens to /oː/ before word-final voiced consonants
+zˈõːb > zˈãːb	Nasal vowels /ẽ/ and /õ/ merge as /ã/
+zˈãːb > zˈɔ̃ːb	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
+zˈɔ̃ːb > zˈɔ̃b	Loss of vowel length
+zˈɔ̃b > zˈɔ̃p	Final obstruent devoicing
+zˈɔ̃p > zˈɔmp	ṼC -> VNC
+zˈɔmp		Final form
 
 "BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
 	>POLISH: /zvjˈɛʂ/ <zwierz> (8 changes)

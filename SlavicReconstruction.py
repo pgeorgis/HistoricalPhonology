@@ -1415,11 +1415,11 @@ def toPolish(word, **kwargs):
     # Loss of vowel length on oral vowels
     word.sub('(?<!̃)ː', '', description='Loss of vowel length on oral vowels')
 
+    # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
+    word.sub(r'o(̃)?(?=[bdɡvzʒʐɣɦlɫʎr]+$)', r'o\1ː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+
     # Nasal vowels /ẽ/ and /õ/ merge as /ã/ (c. 12th century)
     word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
-
-    # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
-    word.sub('o(?=[bdɡvzʒʐɣɦlɫʎr]+$)', 'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
     # Certain long vowels raise before being shortened
     # /oː/ -> /uː/

@@ -26,11 +26,10 @@ STAGE 2: CZECH-SLOVAK
 dŭ̌ʒʤ > dŭ̌ʒʧ	Final obstruent devoicing
 dŭ̌ʒʧ > dŭ̌ʃʧ	Regressive voicing assimilation
 dŭ̌ʃʧ > dʃʧ	Strong yers /ĭ, ŭ/ deleted
-dʃʧ > dʃeʧ	Fleeting vowel epenthesis to resolve illegal clusters
-dʃeʧ > tʃeʧ	Regressive voicing assimilation
+dʃʧ > dʃɛʧ	Fleeting vowel epenthesis to resolve illegal clusters
+dʃɛʧ > tʃɛʧ	Regressive voicing assimilation
 STAGE 3: SLOVAK
-tʃeʧ > tʃˈeʧ	Stress fixed on first syllable
-tʃˈeʧ > tʃˈɛʧ	/e/ -> /ɛ/
+tʃɛʧ > tʃˈɛʧ	Stress fixed on first syllable
 tʃˈɛʧ		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
@@ -184,12 +183,11 @@ lʲĭ̌vŭ > lʲĭ̌v	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
 lʲĭ̌v > lʲĭ̌f	Final obstruent devoicing
 lʲĭ̌f > lʲf	Strong yers /ĭ, ŭ/ deleted
-lʲf > lʲelʲ	Fleeting vowel epenthesis to resolve illegal clusters
+lʲf > lʲɛlʲ	Fleeting vowel epenthesis to resolve illegal clusters
 STAGE 4: SLOVAK
-lʲelʲ > lʲˈelʲ	Stress fixed on first syllable
-lʲˈelʲ > lʲˈeʎ	/lʲ/ -> /ʎ/ word finally and before /æ/
-lʲˈeʎ > lˈeʎ	Loss of palatalization elsewhere
-lˈeʎ > lˈɛʎ	/e/ -> /ɛ/
+lʲɛlʲ > lʲˈɛlʲ	Stress fixed on first syllable
+lʲˈɛlʲ > lʲˈɛʎ	/lʲ/ -> /ʎ/ word finally and before /æ/
+lʲˈɛʎ > lˈɛʎ	Loss of palatalization elsewhere
 lˈɛʎ		Final form
 
 "MONTH_1": /mɛˀsẽːʦĭ/ <mě̀sę̄cь>
@@ -951,19 +949,18 @@ nˈos > nˈɔs	/o/ -> /ɔ/
 nˈɔs		Final form
 
 "FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>SLOVAK: /ˈɔɦɛɲ/ <oheň> (9 changes)
+	>SLOVAK: /ˈɔɦɛɲ/ <oheň> (8 changes)
 ǒɡnʲĭ		Etymon
 STAGE 1: WEST SLAVIC
 ǒɡnʲĭ > ǒɡʲnʲĭ	Regressive palatalization assimilation
 ǒɡʲnʲĭ > ǒɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-ǒɡʲnʲ > ǒɡʲenʲ	Fleeting vowel epenthesis to resolve illegal clusters
+ǒɡʲnʲ > ǒɡʲɛnʲ	Fleeting vowel epenthesis to resolve illegal clusters
 STAGE 2: CZECH-SLOVAK
-ǒɡʲenʲ > ǒɦenʲ	/ɡ/ -> /ɦ/
+ǒɡʲɛnʲ > ǒɦɛnʲ	/ɡ/ -> /ɦ/
 STAGE 3: SLOVAK
-ǒɦenʲ > ǒɦeɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
-ǒɦeɲ > oɦeɲ	Pitch accents are lost (neoacute: vowel length preserved)
-oɦeɲ > ˈoɦeɲ	Stress fixed on first syllable
-ˈoɦeɲ > ˈoɦɛɲ	/e/ -> /ɛ/
+ǒɦɛnʲ > ǒɦɛɲ	Palatalization strengthening: /nʲ/ -> /ɲ/
+ǒɦɛɲ > oɦɛɲ	Pitch accents are lost (neoacute: vowel length preserved)
+oɦɛɲ > ˈoɦɛɲ	Stress fixed on first syllable
 ˈoɦɛɲ > ˈɔɦɛɲ	/o/ -> /ɔ/
 ˈɔɦɛɲ		Final form
 
@@ -977,7 +974,7 @@ oko > ˈoko	Stress fixed on first syllable
 ˈɔkɔ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
-	>SLOVAK: /ɫˈakɛc/ <lakeť> (10 changes)
+	>SLOVAK: /ɫˈakɛc/ <lakeť> (9 changes)
 ôlkŭtĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ôlkŭtĭ > ôlkŭtʲĭ	Palatalization before front vowels
@@ -986,13 +983,12 @@ ôlkŭtʲĭ > lâkŭtʲĭ	Liquid metathesis in circumflex syllables: /ôR
 lâkŭtʲĭ > lâkŭtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
 lâkŭtʲ > lâktʲ	Strong yers /ĭ, ŭ/ deleted
-lâktʲ > lâketʲ	Fleeting vowel epenthesis to resolve illegal clusters
+lâktʲ > lâkɛtʲ	Fleeting vowel epenthesis to resolve illegal clusters
 STAGE 4: SLOVAK
-lâketʲ > lâkec	Palatalization strengthening: /tʲ/ -> /c/
-lâkec > lakec	Pitch accents are lost
-lakec > lˈakec	Stress fixed on first syllable
-lˈakec > ɫˈakec	/l/ darkening
-ɫˈakec > ɫˈakɛc	/e/ -> /ɛ/
+lâkɛtʲ > lâkɛc	Palatalization strengthening: /tʲ/ -> /c/
+lâkɛc > lakɛc	Pitch accents are lost
+lakɛc > lˈakɛc	Stress fixed on first syllable
+lˈakɛc > ɫˈakɛc	/l/ darkening
 ɫˈakɛc		Final form
 
 "PLOUGH_1": /oˀrdlo/ <őrdlo>
@@ -1097,7 +1093,7 @@ pr̩st > pˈr̩st	Stress fixed on first syllable
 pˈr̩st		Final form
 
 "DOG_2": /pĭ̌sŭ/ <pь̀sъ>
-	>SLOVAK: /pˈɛs/ <pes> (7 changes)
+	>SLOVAK: /pˈɛs/ <pes> (6 changes)
 pĭ̌sŭ		Etymon
 STAGE 1: COMMON SLAVIC
 pĭ̌sŭ > pʲĭ̌sŭ	Palatalization before front vowels
@@ -1105,11 +1101,10 @@ STAGE 2: WEST SLAVIC
 pʲĭ̌sŭ > pʲĭ̌s	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: CZECH-SLOVAK
 pʲĭ̌s > pʲs	Strong yers /ĭ, ŭ/ deleted
-pʲs > pʲes	Fleeting vowel epenthesis to resolve illegal clusters
+pʲs > pʲɛs	Fleeting vowel epenthesis to resolve illegal clusters
 STAGE 4: SLOVAK
-pʲes > pʲˈes	Stress fixed on first syllable
-pʲˈes > pˈes	Loss of palatalization elsewhere
-pˈes > pˈɛs	/e/ -> /ɛ/
+pʲɛs > pʲˈɛs	Stress fixed on first syllable
+pʲˈɛs > pˈɛs	Loss of palatalization elsewhere
 pˈɛs		Final form
 
 "RIVER_1": /rɛːkǎ/ <rěkà>
@@ -1166,13 +1161,13 @@ sědmĭ > sʲědmʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
 sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲědʲmʲ > sʲědʲemʲ	Fleeting vowel epenthesis to resolve illegal clusters
+sʲědʲmʲ > sʲědʲɛmʲ	Fleeting vowel epenthesis to resolve illegal clusters
 STAGE 3: SLOVAK
-sʲědʲemʲ > sʲěɟemʲ	Palatalization strengthening: /dʲ/ -> /ɟ/
-sʲěɟemʲ > sʲeɟemʲ	Pitch accents are lost (neoacute: vowel length preserved)
-sʲeɟemʲ > sʲˈeɟemʲ	Stress fixed on first syllable
-sʲˈeɟemʲ > sˈeɟem	Loss of palatalization elsewhere
-sˈeɟem > sˈɛɟɛm	/e/ -> /ɛ/
+sʲědʲɛmʲ > sʲěɟɛmʲ	Palatalization strengthening: /dʲ/ -> /ɟ/
+sʲěɟɛmʲ > sʲeɟɛmʲ	Pitch accents are lost (neoacute: vowel length preserved)
+sʲeɟɛmʲ > sʲˈeɟɛmʲ	Stress fixed on first syllable
+sʲˈeɟɛmʲ > sˈeɟɛm	Loss of palatalization elsewhere
+sˈeɟɛm > sˈɛɟɛm	/e/ -> /ɛ/
 sˈɛɟɛm		Final form
 
 "SIX_1": /ʃêːstĭ/ <šȇstь>

@@ -1063,7 +1063,7 @@ def toWestSlavic(word, regions=[], **kwargs):
             r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?))([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
             r'^([ʧ]ʲ?)(([^ˈaæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?){2,})',
             r'(kʲ?)(tʲ?)$'],
-        repls=[r'\1\2e\3', r'\1e\4', r'\1e\2', r'\1ɛ\2', r'\1e\2'],
+        repls=[r'\1\2ɛ\3', r'\1ɛ\4', r'\1ɛ\2', r'\1ɛ\2', r'\1ɛ\2'],
         immediate=False,
         priority=0,
         id='fleeting vowel epenthesis',

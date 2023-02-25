@@ -1,4 +1,4 @@
-POLISH: 77.8% [77/99] (average 8.2 changes)
+POLISH: 78.8% [78/99] (average 8.2 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -108,22 +108,6 @@ mʲˈɔ̃so > mjˈɔ̃so	Labial Cʲ -> Cj~C
 mjˈɔ̃so > mjˈɔ̃sɔ	/o/ -> /ɔ/
 mjˈɔ̃sɔ > mjˈɔw̃sɔ	Nasal diphthongization: Ṽ -> Vw̃
 mjˈɔw̃sɔ		Final form
-
-"THOUGHT_1": /mɨ̂ːslĭ/ <my̑slь>
-	>POLISH: */mˈɨsl/ - /mˈɨɕl/ <myśl>
-mɨ̂ːslĭ		Etymon
-STAGE 1: COMMON SLAVIC
-mɨ̂ːslĭ > mɨ̂ːslʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-mɨ̂ːslʲĭ > mɨ̂ːsʲlʲĭ	Regressive palatalization assimilation
-mɨ̂ːsʲlʲĭ > mɨ̂ːsʲlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: POLISH
-mɨ̂ːsʲlʲ > mɨːsʲlʲ	Loss of pitch accent
-mɨːsʲlʲ > mˈɨːsʲlʲ	Stress fixed on penultimate syllable
-mˈɨːsʲlʲ > mˈɨsʲlʲ	Loss of vowel length on oral vowels
-mˈɨsʲlʲ > mˈɨsʲl	/lʲ, ʎ/ merged with /l/
-mˈɨsʲl > mˈɨsl	Regressive palatalization assimilation
-mˈɨsl		Final form
 
 "DEAD_1": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
 	>POLISH: */mrtfˈɨ/ - /mˈartfɨ/ <martwy>
@@ -333,8 +317,8 @@ zemʎǎ > zʲemʎǎ	Palatalization before front vowels
 STAGE 2: POLISH
 zʲemʎǎ > zʲemʎa	Loss of pitch accent
 zʲemʎa > zʲˈemʎa	Stress fixed on penultimate syllable
-zʲˈemʎa > zʲˈemla	/lʲ, ʎ/ merged with /l/
-zʲˈemla > ʑˈemla	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+zʲˈemʎa > ʑˈemʎa	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ʑˈemʎa > ʑˈemla	/lʲ, ʎ/ merged with /l/
 ʑˈemla > ʑˈɛmla	/e/ -> /ɛ/
 ʑˈɛmla		Final form
 
@@ -913,6 +897,22 @@ mˈɔ̃ʃ > mˈɔ̃ʂ	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
 mˈɔ̃ʂ > mˈɔw̃ʂ	Nasal diphthongization: Ṽ -> Vw̃
 mˈɔw̃ʂ		Final form
 
+"THOUGHT_1": /mɨ̂ːslĭ/ <my̑slь>
+	>POLISH: /mˈɨɕl/ <myśl> (8 changes)
+mɨ̂ːslĭ		Etymon
+STAGE 1: COMMON SLAVIC
+mɨ̂ːslĭ > mɨ̂ːslʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mɨ̂ːslʲĭ > mɨ̂ːsʲlʲĭ	Regressive palatalization assimilation
+mɨ̂ːsʲlʲĭ > mɨ̂ːsʲlʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: POLISH
+mɨ̂ːsʲlʲ > mɨːsʲlʲ	Loss of pitch accent
+mɨːsʲlʲ > mˈɨːsʲlʲ	Stress fixed on penultimate syllable
+mˈɨːsʲlʲ > mˈɨsʲlʲ	Loss of vowel length on oral vowels
+mˈɨsʲlʲ > mˈɨɕlʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+mˈɨɕlʲ > mˈɨɕl	/lʲ, ʎ/ merged with /l/
+mˈɨɕl		Final form
+
 "FOOT_2": /noɡǎ/ <nogà>
 	>POLISH: /nˈɔɡa/ <noga> (3 changes)
 noɡǎ		Etymon
@@ -1028,8 +1028,8 @@ ǒsʲmʲĭ > ǒsʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: POLISH
 ǒsʲmʲ > osʲmʲ	Loss of pitch accent
 osʲmʲ > ˈosʲmʲ	Stress fixed on penultimate syllable
-ˈosʲmʲ > ˈosʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
-ˈosʲemʲ > ˈoɕemʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ˈosʲmʲ > ˈoɕmʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ˈoɕmʲ > ˈoɕemʲ	Fleeting vowel epenthesis to resolve illegal clusters
 ˈoɕemʲ > ˈoɕem	Labial Cʲ -> Cj~C
 ˈoɕem > ˈoɕɛm	/e/ -> /ɛ/
 ˈoɕɛm > ˈɔɕɛm	/o/ -> /ɔ/
@@ -1219,8 +1219,8 @@ tʲelʲẽ̌ > tʲelʲẽ	Loss of pitch accent
 tʲelʲẽ > tʲˈelʲẽ	Stress fixed on penultimate syllable
 tʲˈelʲẽ > tʲˈelʲã	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 tʲˈelʲã > tʲˈelʲɛ̃	Short /ã/ -> /ɛ̃/
-tʲˈelʲɛ̃ > tʲˈelɛ̃	/lʲ, ʎ/ merged with /l/
-tʲˈelɛ̃ > ʨˈelɛ̃	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+tʲˈelʲɛ̃ > ʨˈelʲɛ̃	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ʨˈelʲɛ̃ > ʨˈelɛ̃	/lʲ, ʎ/ merged with /l/
 ʨˈelɛ̃ > ʨˈɛlɛ̃	/e/ -> /ɛ/
 ʨˈɛlɛ̃ > ʨˈɛlɛw̃	Nasal diphthongization: Ṽ -> Vw̃
 ʨˈɛlɛw̃		Final form
@@ -1438,8 +1438,8 @@ zʲelʲěnɨː > zʲelʲenɨː	Loss of pitch accent
 zʲelʲenɨː > zʲelʲˈenɨː	Stress fixed on penultimate syllable
 zʲelʲˈenɨː > zʲelʲˈonɨː	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
 zʲelʲˈonɨː > zʲelʲˈonɨ	Loss of vowel length on oral vowels
-zʲelʲˈonɨ > zʲelˈonɨ	/lʲ, ʎ/ merged with /l/
-zʲelˈonɨ > ʑelˈonɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+zʲelʲˈonɨ > ʑelʲˈonɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ʑelʲˈonɨ > ʑelˈonɨ	/lʲ, ʎ/ merged with /l/
 ʑelˈonɨ > ʑɛlˈonɨ	/e/ -> /ɛ/
 ʑɛlˈonɨ > ʑɛlˈɔnɨ	/o/ -> /ɔ/
 ʑɛlˈɔnɨ		Final form

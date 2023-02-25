@@ -1457,6 +1457,13 @@ def toPolish(word, **kwargs):
     # PL only: also labial plosives
     word.sub(r'([kɡpb])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
 
+    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+    word.multisub(
+        patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
+        repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
+    )
+
     # /lʲ/ -> /l/
     word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')
 
@@ -1467,13 +1474,6 @@ def toPolish(word, **kwargs):
         immediate=True, 
         priority=0,
         description='Fleeting vowel epenthesis: CN# -> CeN#')
-
-    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-    word.multisub(
-        patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
-        repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
-    )
 
     # Labial Cʲ -> Cj
     word.multisub(

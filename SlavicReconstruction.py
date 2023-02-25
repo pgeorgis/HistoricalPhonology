@@ -1361,8 +1361,12 @@ def toSlovak(word, **kwargs):
     )
 
     # /ɛː/ -> /ɪ̯ɛ, ɛ/
-    word.sub_nsyl(r'ˈɛ[̀́̂̌]?ː?', r'ɪ̯ˈɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables')
-    word.sub_nsyl(r'ɛ[̀́̂̌]?ː?', r'ɛ', n_syl=1, op='>', description='Reflex of yat /jɛ(ː)/ -> /ɛ/ in unstressed syllables')
+    word.multisub(
+        patterns=[r'(?<=[cɟɲ])ɛ[̀́̂̌]?ː?', r'ˈɛ[̀́̂̌]?ː?', r'ɛ[̀́̂̌]?ː?'],
+        repls=[r'ɪ̯ɛ', r'ɪ̯ˈɛ', r'ɛ'],
+        n_syl=1, op='>',
+        description='Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/'
+    )
     
     # Make fleeting vowel epenthesis stricter
     word.add_illegal_sequence(r's(ʲ?)([mnɲ]ʲ?)(?=$)', r's\1e\2', immediate=False, description='Fleeting vowel epenthesis: CN# -> CeN#')

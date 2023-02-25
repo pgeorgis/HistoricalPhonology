@@ -148,7 +148,7 @@ lɛ̌to > lʲɛ̌to	Palatalization before front vowels
 STAGE 2: SLOVAK
 lʲɛ̌to > lʲɛto	Pitch accents are lost (neoacute: vowel length preserved)
 lʲɛto > lʲˈɛto	Stress fixed on first syllable
-lʲˈɛto > lʲɪ̯ˈɛto	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+lʲˈɛto > lʲɪ̯ˈɛto	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 lʲɪ̯ˈɛto > lɪ̯ˈɛto	Loss of palatalization elsewhere
 lɪ̯ˈɛto > lɪ̯ˈɛtɔ	/o/ -> /ɔ/
 lɪ̯ˈɛtɔ		Final form
@@ -166,7 +166,7 @@ mʲɛ̌sʲẽːʦʲ > mʲɛ̌sʲæːʦʲ	Vowel denasalization: /ẽ/ -> /æ/
 STAGE 4: SLOVAK
 mʲɛ̌sʲæːʦʲ > mʲɛsʲæːʦʲ	Pitch accents are lost
 mʲɛsʲæːʦʲ > mʲˈɛsʲæːʦʲ	Stress fixed on first syllable
-mʲˈɛsʲæːʦʲ > mʲɪ̯ˈɛsʲæːʦʲ	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+mʲˈɛsʲæːʦʲ > mʲɪ̯ˈɛsʲæːʦʲ	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 mʲɪ̯ˈɛsʲæːʦʲ > mɪ̯ˈɛsæːʦ	Loss of palatalization elsewhere
 mɪ̯ˈɛsæːʦ > mɪ̯ˈɛsaːʦ	/æ/ merged with /a/ except after labials
 mɪ̯ˈɛsaːʦ > mɪ̯ˈɛsaʦ	Rhythmic rule: shortening of the second of two consecutive long syllables
@@ -267,6 +267,24 @@ pˈopeɫ > pˈopɛɫ	/e/ -> /ɛ/
 pˈopɛɫ > pˈɔpɛɫ	/o/ -> /ɔ/
 pˈɔpɛɫ		Final form
 
+"SEVEN_1": /sědmĭ/ <sèdmь>
+	>SLOVAK: */sˈɛɟɪ̯ɛm/ - /sˈɛɟɛm/ <sedem>
+sědmĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sědmĭ > sʲědmʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
+sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲědʲmʲ > sʲědʲɛmʲ	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 3: SLOVAK
+sʲědʲɛmʲ > sʲěɟɛmʲ	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+sʲěɟɛmʲ > sʲeɟɛmʲ	Pitch accents are lost (neoacute: vowel length preserved)
+sʲeɟɛmʲ > sʲˈeɟɛmʲ	Stress fixed on first syllable
+sʲˈeɟɛmʲ > sʲˈeɟɪ̯ɛmʲ	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
+sʲˈeɟɪ̯ɛmʲ > sˈeɟɪ̯ɛm	Loss of palatalization elsewhere
+sˈeɟɪ̯ɛm > sˈɛɟɪ̯ɛm	/e/ -> /ɛ/
+sˈɛɟɪ̯ɛm		Final form
+
 "HAPPINESS_1": /sŭʧẽ̂ːstĭje/ <sъčę̑stьje>
 	>SLOVAK: */sʧˈascjɛ/ - /ʃcˈascɪ̯ɛ/ <šťastie>
 sŭʧẽ̂ːstĭje		Etymon
@@ -296,7 +314,7 @@ STAGE 2: SLOVAK
 tʲɛ̂ːlo > cɛ̂ːlo	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
 cɛ̂ːlo > cɛlo	Pitch accents are lost
 cɛlo > cˈɛlo	Stress fixed on first syllable
-cˈɛlo > cɪ̯ˈɛlo	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+cˈɛlo > cɪ̯ˈɛlo	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 cɪ̯ˈɛlo > cɪ̯ˈɛɫo	/l/ darkening
 cɪ̯ˈɛɫo > cɪ̯ˈɛɫɔ	/o/ -> /ɔ/
 cɪ̯ˈɛɫɔ		Final form
@@ -314,25 +332,10 @@ vʲɛ̌tr > vʲɛ̌tr̩	Syllabification of /r, l/
 STAGE 4: SLOVAK
 vʲɛ̌tr̩ > vʲɛtr̩	Pitch accents are lost
 vʲɛtr̩ > vʲˈɛtr̩	Stress fixed on first syllable
-vʲˈɛtr̩ > vʲɪ̯ˈɛtr̩	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+vʲˈɛtr̩ > vʲɪ̯ˈɛtr̩	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 vʲɪ̯ˈɛtr̩ > vɪ̯ˈɛtr̩	Loss of palatalization elsewhere
 vɪ̯ˈɛtr̩ > ʋɪ̯ˈɛtr̩	/v/ -> /ʋ/
 ʋɪ̯ˈɛtr̩		Final form
-
-"SEE_1": /vǐdɛti/ <vìděti>
-	>SLOVAK: */ʋˈiɟɛc/ - /ʋˈiɟɪ̯ɛc/ <vidieť>
-vǐdɛti		Etymon
-STAGE 1: COMMON SLAVIC
-vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-vʲǐdʲɛtʲi > vʲǐdʲɛtʲ	Loss of final /i/ on verbal infinitives
-STAGE 3: SLOVAK
-vʲǐdʲɛtʲ > vʲǐɟɛc	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-vʲǐɟɛc > vʲiɟɛc	Pitch accents are lost (neoacute: vowel length preserved)
-vʲiɟɛc > vʲˈiɟɛc	Stress fixed on first syllable
-vʲˈiɟɛc > vˈiɟɛc	Loss of palatalization elsewhere
-vˈiɟɛc > ʋˈiɟɛc	/v/ -> /ʋ/
-ʋˈiɟɛc		Final form
 
 "OX_1": /vǒlŭ/ <vòlъ>
 	>SLOVAK: */ʋˈɔɫ/ - /vʊ̯ˈɔɫ/ <vôl>
@@ -417,7 +420,7 @@ bʲɛ̌ːlɨː > bʲɛ̌ːliː	/ɨ/ -> /i/
 STAGE 4: SLOVAK
 bʲɛ̌ːliː > bʲɛːliː	Pitch accents are lost (neoacute: vowel length preserved)
 bʲɛːliː > bʲˈɛːliː	Stress fixed on first syllable
-bʲˈɛːliː > bʲɪ̯ˈɛliː	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+bʲˈɛːliː > bʲɪ̯ˈɛliː	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 bʲɪ̯ˈɛliː > bʲɪ̯ˈɛli	Rhythmic rule: shortening of the second of two consecutive long syllables
 bʲɪ̯ˈɛli > bɪ̯ˈɛli	Loss of palatalization elsewhere
 bɪ̯ˈɛli		Final form
@@ -447,7 +450,7 @@ STAGE 2: WEST SLAVIC
 ʧlovʲɛːkŭ > ʧlovʲɛːk	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: SLOVAK
 ʧlovʲɛːk > ʧlˈovʲɛːk	Stress fixed on first syllable
-ʧlˈovʲɛːk > ʧlˈovʲɛk	Reflex of yat /jɛ(ː)/ -> /ɛ/ in unstressed syllables
+ʧlˈovʲɛːk > ʧlˈovʲɛk	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 ʧlˈovʲɛk > ʧlˈovɛk	Loss of palatalization elsewhere
 ʧlˈovɛk > ʧɫˈovɛk	/l/ darkening
 ʧɫˈovɛk > ʧɫˈoʋɛk	/v/ -> /ʋ/
@@ -485,7 +488,7 @@ STAGE 3: CZECH-SLOVAK
 ʧʲɛrnɨː > ʧʲɛrniː	/ɨ/ -> /i/
 STAGE 4: SLOVAK
 ʧʲɛrniː > ʧʲˈɛrniː	Stress fixed on first syllable
-ʧʲˈɛrniː > ʧʲɪ̯ˈɛrniː	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+ʧʲˈɛrniː > ʧʲɪ̯ˈɛrniː	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 ʧʲɪ̯ˈɛrniː > ʧʲɪ̯ˈɛrni	Rhythmic rule: shortening of the second of two consecutive long syllables
 ʧʲɪ̯ˈɛrni > ʧɪ̯ˈɛrni	Loss of palatalization elsewhere
 ʧɪ̯ˈɛrni		Final form
@@ -679,7 +682,7 @@ STAGE 2: CZECH-SLOVAK
 STAGE 3: SLOVAK
 ɦvʲɛːzdǎ > ɦvʲɛːzda	Pitch accents are lost (neoacute: vowel length preserved)
 ɦvʲɛːzda > ɦvʲˈɛːzda	Stress fixed on first syllable
-ɦvʲˈɛːzda > ɦvʲɪ̯ˈɛzda	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+ɦvʲˈɛːzda > ɦvʲɪ̯ˈɛzda	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 ɦvʲɪ̯ˈɛzda > ɦvɪ̯ˈɛzda	Loss of palatalization elsewhere
 ɦvɪ̯ˈɛzda > ɦʋɪ̯ˈɛzda	/v/ -> /ʋ/
 ɦʋɪ̯ˈɛzda		Final form
@@ -708,7 +711,7 @@ STAGE 3: SLOVAK
 kôrʲɛːnʲ > kôrʲɛːɲ	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
 kôrʲɛːɲ > korʲɛːɲ	Pitch accents are lost
 korʲɛːɲ > kˈorʲɛːɲ	Stress fixed on first syllable
-kˈorʲɛːɲ > kˈorʲɛɲ	Reflex of yat /jɛ(ː)/ -> /ɛ/ in unstressed syllables
+kˈorʲɛːɲ > kˈorʲɛɲ	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 kˈorʲɛɲ > kˈorɛɲ	Loss of palatalization elsewhere
 kˈorɛɲ > kˈɔrɛɲ	/o/ -> /ɔ/
 kˈɔrɛɲ		Final form
@@ -845,7 +848,7 @@ mlɛːkǒ > mlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: SLOVAK
 mlʲɛːkǒ > mlʲɛːko	Pitch accents are lost (neoacute: vowel length preserved)
 mlʲɛːko > mlʲˈɛːko	Stress fixed on first syllable
-mlʲˈɛːko > mlʲɪ̯ˈɛko	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+mlʲˈɛːko > mlʲɪ̯ˈɛko	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 mlʲɪ̯ˈɛko > mlɪ̯ˈɛko	Loss of palatalization elsewhere
 mlɪ̯ˈɛko > mlɪ̯ˈɛkɔ	/o/ -> /ɔ/
 mlɪ̯ˈɛkɔ		Final form
@@ -873,7 +876,7 @@ mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
 STAGE 2: SLOVAK
 mʲɛ̌sto > mʲɛsto	Pitch accents are lost
 mʲɛsto > mʲˈɛsto	Stress fixed on first syllable
-mʲˈɛsto > mʲɪ̯ˈɛsto	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+mʲˈɛsto > mʲɪ̯ˈɛsto	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 mʲɪ̯ˈɛsto > mɪ̯ˈɛsto	Loss of palatalization elsewhere
 mɪ̯ˈɛsto > mɪ̯ˈɛstɔ	/o/ -> /ɔ/
 mɪ̯ˈɛstɔ		Final form
@@ -1106,7 +1109,7 @@ rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels
 STAGE 2: SLOVAK
 rʲɛːkǎ > rʲɛːka	Pitch accents are lost (neoacute: vowel length preserved)
 rʲɛːka > rʲˈɛːka	Stress fixed on first syllable
-rʲˈɛːka > rʲɪ̯ˈɛka	Reflex of yat /jɛ(ː)/ -> /ɪ̯ɛ/ in stressed syllables
+rʲˈɛːka > rʲɪ̯ˈɛka	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
 rʲɪ̯ˈɛka > rɪ̯ˈɛka	Loss of palatalization elsewhere
 rɪ̯ˈɛka		Final form
 
@@ -1143,23 +1146,6 @@ STAGE 2: SLOVAK
 rǐba > riba	Pitch accents are lost (neoacute: vowel length preserved)
 riba > rˈiba	Stress fixed on first syllable
 rˈiba		Final form
-
-"SEVEN_1": /sědmĭ/ <sèdmь>
-	>SLOVAK: /sˈɛɟɛm/ <sedem> (9 changes)
-sědmĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sědmĭ > sʲědmʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-sʲědmʲĭ > sʲědʲmʲĭ	Regressive palatalization assimilation
-sʲědʲmʲĭ > sʲědʲmʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲědʲmʲ > sʲědʲɛmʲ	Fleeting vowel epenthesis to resolve illegal clusters
-STAGE 3: SLOVAK
-sʲědʲɛmʲ > sʲěɟɛmʲ	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-sʲěɟɛmʲ > sʲeɟɛmʲ	Pitch accents are lost (neoacute: vowel length preserved)
-sʲeɟɛmʲ > sʲˈeɟɛmʲ	Stress fixed on first syllable
-sʲˈeɟɛmʲ > sˈeɟɛm	Loss of palatalization elsewhere
-sˈeɟɛm > sˈɛɟɛm	/e/ -> /ɛ/
-sˈɛɟɛm		Final form
 
 "SIX_1": /ʃêːstĭ/ <šȇstь>
 	>SLOVAK: /ʃˈɛsc/ <šesť> (8 changes)
@@ -1404,6 +1390,22 @@ vʲˈæːzac > vˈæːzac	Loss of palatalization elsewhere
 vˈæːzac > ʋˈæːzac	/v/ -> /ʋ/
 ʋˈæːzac > ʋɪ̯ˈazac	Long stressed /æː/ -> /ɪ̯a/
 ʋɪ̯ˈazac		Final form
+
+"SEE_1": /vǐdɛti/ <vìděti>
+	>SLOVAK: /ʋˈiɟɪ̯ɛc/ <vidieť> (9 changes)
+vǐdɛti		Etymon
+STAGE 1: COMMON SLAVIC
+vǐdɛti > vʲǐdʲɛtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲǐdʲɛtʲi > vʲǐdʲɛtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: SLOVAK
+vʲǐdʲɛtʲ > vʲǐɟɛc	Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+vʲǐɟɛc > vʲiɟɛc	Pitch accents are lost (neoacute: vowel length preserved)
+vʲiɟɛc > vʲˈiɟɛc	Stress fixed on first syllable
+vʲˈiɟɛc > vʲˈiɟɪ̯ɛc	Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/
+vʲˈiɟɪ̯ɛc > vˈiɟɪ̯ɛc	Loss of palatalization elsewhere
+vˈiɟɪ̯ɛc > ʋˈiɟɪ̯ɛc	/v/ -> /ʋ/
+ʋˈiɟɪ̯ɛc		Final form
 
 "WATER_1": /vodǎ/ <vodà>
 	>SLOVAK: /ʋˈɔda/ <voda> (4 changes)

@@ -1,4 +1,4 @@
-POLISH: 80.8% [80/99] (average 8.2 changes)
+POLISH: 79.8% [79/99] (average 8.2 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -108,6 +108,18 @@ mʲːrtvˈɨː > mʲrtvˈɨ	Loss of vowel length on oral vowels
 mʲrtvˈɨ > mrtvˈɨ	Regressive palatalization assimilation
 mrtvˈɨ > mrtfˈɨ	Voicing assimilation
 mrtfˈɨ		Final form
+
+"FIRE_1": /ǒɡɲĭ/ <ògňь>
+	>POLISH: */ˈɔɡɛɲ/ - /ˈɔɡjɛɲ/ <ogień>
+ǒɡɲĭ		Etymon
+STAGE 1: WEST SLAVIC
+ǒɡɲĭ > ǒɡɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+ǒɡɲ > ǒɡɛɲ	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 2: POLISH
+ǒɡɛɲ > oɡɛɲ	Loss of pitch accent
+oɡɛɲ > ˈoɡɛɲ	Stress fixed on penultimate syllable
+ˈoɡɛɲ > ˈɔɡɛɲ	/o/ -> /ɔ/
+ˈɔɡɛɲ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>POLISH: */wˈɔkɛʨ/ - /wˈɔkjɛʨ/ <łokieć>
@@ -944,21 +956,6 @@ oblok > ˈoblok	Stress fixed on penultimate syllable
 ˈobɫok > ˈobwok	/ɫ/ -> /w/
 ˈobwok > ˈɔbwɔk	/o/ -> /ɔ/
 ˈɔbwɔk		Final form
-
-"FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>POLISH: /ˈɔɡjɛɲ/ <ogień> (8 changes)
-ǒɡnʲĭ		Etymon
-STAGE 1: WEST SLAVIC
-ǒɡnʲĭ > ǒɡʲnʲĭ	Regressive palatalization assimilation
-ǒɡʲnʲĭ > ǒɡʲnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-ǒɡʲnʲ > ǒɡʲɛnʲ	Fleeting vowel epenthesis to resolve illegal clusters
-STAGE 2: POLISH
-ǒɡʲɛnʲ > oɡʲɛnʲ	Loss of pitch accent
-oɡʲɛnʲ > ˈoɡʲɛnʲ	Stress fixed on penultimate syllable
-ˈoɡʲɛnʲ > ˈoɡʲɛɲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-ˈoɡʲɛɲ > ˈoɡjɛɲ	Loss of palatalization elsewhere
-ˈoɡjɛɲ > ˈɔɡjɛɲ	/o/ -> /ɔ/
-ˈɔɡjɛɲ		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>POLISH: /ˈɔkɔ/ <oko> (3 changes)

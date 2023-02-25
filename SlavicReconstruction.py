@@ -1280,9 +1280,9 @@ def toCzech(word, **kwargs):
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
     word.multisub(
-        patterns=['tʲ(?=ˈ?[æɛi])', 'dʲ(?=ˈ?[æɛi])', 'nʲ(?=ˈ?[æɛi]|$)'],
+        patterns=['tʲ(?=ˈ?[æɛi])', 'dʲ(?=ˈ?[æɛi])', 'nʲ(?=ˈ?[æɛi])'],
         repls=['c', 'ɟ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>, or word finally'
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>'
     )
 
     # Labial Cʲ -> Cj

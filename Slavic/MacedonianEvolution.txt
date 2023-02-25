@@ -1,4 +1,4 @@
-MACEDONIAN: 73.5% [72/98] (average 5.9 changes)
+MACEDONIAN: 72.4% [71/98] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -159,6 +159,15 @@ STAGE 4: MACEDONIAN
 nˈoɡŭtʲ > nˈoɡotʲ	Strong yers /ĭ, ŭ/ -> /o/
 nˈoɡotʲ > nˈoɡot	Loss of palatalization
 nˈoɡot		Final form
+
+"FIRE_1": /ǒɡɲĭ/ <ògňь>
+	>MACEDONIAN: */ˈoɡɲ/ - /ˈoɡan/ <оган>
+ǒɡɲĭ		Etymon
+STAGE 1: SOUTH SLAVIC
+ǒɡɲĭ > ǒɡɲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+ǒɡɲ > ˈoɡɲ	Pitch accent becomes stress accent
+ˈoɡɲ		Final form
 
 "ELBOW_1": /ôlkŭtĭ/ <ȍlkъtь>
 	>MACEDONIAN: */ɫˈakot/ - /ɫˈakt/ <лакт>
@@ -963,19 +972,6 @@ ôblaːk > ˈoblaːk	Pitch accent becomes stress accent
 STAGE 3: MACEDONIAN
 ˈoblak > ˈobɫak	/l/ darkening
 ˈobɫak		Final form
-
-"FIRE_1": /ǒɡnʲĭ/ <ògňь>
-	>MACEDONIAN: /ˈoɡan/ <оган> (5 changes)
-ǒɡnʲĭ		Etymon
-STAGE 1: SOUTH SLAVIC
-ǒɡnʲĭ > ǒɡnʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-ǒɡnʲ > ˈoɡnʲ	Pitch accent becomes stress accent
-ˈoɡnʲ > ˈoɡɤnʲ	Fleeting vowel epenthesis to break up consonant clusters
-STAGE 3: MACEDONIAN
-ˈoɡɤnʲ > ˈoɡanʲ	/ɤ/ merged with /a/
-ˈoɡanʲ > ˈoɡan	Loss of palatalization
-ˈoɡan		Final form
 
 "EYE_1": /ôko/ <ȍko>
 	>MACEDONIAN: /ˈoko/ <око> (3 changes)

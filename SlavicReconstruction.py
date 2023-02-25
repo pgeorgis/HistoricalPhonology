@@ -1267,9 +1267,11 @@ def toCzech(word, **kwargs):
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-    word.sub('tʲ(?=ˈ?[æɛi])', 'c', description='Palatalization strengthening: /tʲ/ -> /c/ before reflexes of <ě>, <ę>, <i>')
-    word.sub('dʲ(?=ˈ?[æɛi])', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/ before reflexes of <ě>, <ę>, <i>')
-    word.sub('nʲ(?=ˈ?[æɛi]|$)', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/ before reflexes of <ě>, <ę>, <i> and word finally')
+    word.multisub(
+        patterns=['tʲ(?=ˈ?[æɛi])', 'dʲ(?=ˈ?[æɛi])', 'nʲ(?=ˈ?[æɛi]|$)'],
+        repls=['c', 'ɟ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>, or word finally'
+    )
 
     # Labial Cʲ -> Cj
     word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
@@ -1330,9 +1332,11 @@ def toSlovak(word, **kwargs):
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
-    word.sub('tʲ', 'c', description='Palatalization strengthening: /tʲ/ -> /c/')
-    word.sub('dʲ', 'ɟ', description='Palatalization strengthening: /dʲ/ -> /ɟ/')
-    word.sub('nʲ', 'ɲ', description='Palatalization strengthening: /nʲ/ -> /ɲ/')
+    word.multisub(
+        patterns=['tʲ', 'dʲ', 'nʲ'],
+        repls=['c', 'ɟ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/'
+    )
 
     # # Pitch accent turns into vowel length contrast
     # if word.accent == 'NEOACUTE':

@@ -1092,7 +1092,7 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
+        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'ʲvʲ'], #'rʲ[tdʦʣ]' 
         description='Regressive palatalization assimilation'
     )
 
@@ -1461,6 +1461,13 @@ def toPolish(word, **kwargs):
         priority=0,
         description='Fleeting vowel epenthesis: CN# -> CeN#')
 
+    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+    word.multisub(
+        patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
+        repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
+    )
+
     # Labial Cʲ -> Cj
     word.multisub(
         patterns=['(?<=[pbfvm])ʲ(?!$|ˈ?i)', '(?<=[pbfvm])ʲ'], 
@@ -1471,13 +1478,6 @@ def toPolish(word, **kwargs):
     # # Palatal assimilation (not labials)
     # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
     # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
-
-    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-    word.multisub(
-        patterns=['rʲj?', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
-        repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
-    )
 
     # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
     word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')

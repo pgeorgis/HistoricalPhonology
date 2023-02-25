@@ -1,4 +1,4 @@
-POLISH: 67.7% [67/99] (average 7.9 changes)
+POLISH: 68.7% [68/99] (average 7.9 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>POLISH: */pʈ͡ʂwˈa/ - /pʂʈ͡ʂˈɔwa/ <pszczoła>
@@ -151,8 +151,8 @@ mʲɛ̌sʲẽːʦʲ > mʲɛsʲẽːʦʲ	Loss of pitch accent
 mʲɛsʲẽːʦʲ > mʲˈɛsʲẽːʦʲ	Stress fixed on penultimate syllable
 mʲˈɛsʲẽːʦʲ > mʲˈɛsʲãːʦʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 mʲˈɛsʲãːʦʲ > mʲˈɛsʲɛ̃ʦʲ	Short /ã/ -> /ɛ̃/
-mʲˈɛsʲɛ̃ʦʲ > mjˈɛsʲɛ̃ʦʲ	Labial Cʲ -> Cj~C
-mjˈɛsʲɛ̃ʦʲ > mjˈɛɕɛ̃ʦʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+mʲˈɛsʲɛ̃ʦʲ > mʲˈɛɕɛ̃ʦʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+mʲˈɛɕɛ̃ʦʲ > mjˈɛɕɛ̃ʦʲ	Labial Cʲ -> Cj~C
 mjˈɛɕɛ̃ʦʲ > mjˈɛɕɛ̃ʦj	Loss of palatalization elsewhere
 mjˈɛɕɛ̃ʦj > mjˈɛɕɛnʦj	ṼC -> VNC
 mjˈɛɕɛnʦj		Final form
@@ -339,8 +339,8 @@ sʲědʲmʲ > sʲědʲemʲ	Fleeting vowel epenthesis to resolve illegal cluste
 STAGE 3: POLISH
 sʲědʲemʲ > sʲedʲemʲ	Loss of pitch accent
 sʲedʲemʲ > sʲˈedʲemʲ	Stress fixed on penultimate syllable
-sʲˈedʲemʲ > sʲˈedʲem	Labial Cʲ -> Cj~C
-sʲˈedʲem > ɕˈeʥem	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+sʲˈedʲemʲ > ɕˈeʥemʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ɕˈeʥemʲ > ɕˈeʥem	Labial Cʲ -> Cj~C
 ɕˈeʥem > ɕˈɛʥɛm	/e/ -> /ɛ/
 ɕˈɛʥɛm		Final form
 
@@ -378,38 +378,25 @@ sˈɛlɲʦje > sˈɛlnʦje	Regressive palatalization assimilation
 sˈɛlnʦje > sˈɛlnʦjɛ	/e/ -> /ɛ/
 sˈɛlnʦjɛ		Final form
 
-"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
-	>POLISH: */smjˈarʨ/ - /ɕmjˈɛrʨ/ <śmierć>
-sŭmĭrtĭ		Etymon
-STAGE 1: COMMON SLAVIC
-sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-sŭmʲĭrtʲĭ > smʲĭrtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: POLISH
-smʲĭrtʲ > smʲˈĭrtʲ	Stress fixed on penultimate syllable
-smʲˈĭrtʲ > smʲˈɛrtʲ	Strong yers /ĭ, ŭ/ -> /ɛ/
-smʲˈɛrtʲ > smʲˈartʲ	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-smʲˈartʲ > smjˈartʲ	Labial Cʲ -> Cj~C
-smjˈartʲ > smjˈarʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-smjˈarʨ		Final form
-
 "HEART_1": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>POLISH: */ɕˈarʦjɛ/ - /sˈɛrʦɛ/ <serce>
+	>POLISH: */ɕˈɛrjʦjɛ/ - /sˈɛrʦɛ/ <serce>
 sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦʲe	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-sʲĭ̂rdʲĭʦʲe > sʲĭ̂rdʲʦʲe	Loss of weak yers /ĭ, ŭ/ -> ∅
-sʲĭ̂rdʲʦʲe > sʲĭ̂rʦʲe	/tʦ, dʦ/ -> /ʦ/
+sʲĭ̂rdʲĭʦʲe > sʲĭ̂rʲdʲĭʦʲe	Regressive palatalization assimilation
+sʲĭ̂rʲdʲĭʦʲe > sʲĭ̂rʲdʲʦʲe	Loss of weak yers /ĭ, ŭ/ -> ∅
+sʲĭ̂rʲdʲʦʲe > sʲĭ̂rʲʦʲe	/tʦ, dʦ/ -> /ʦ/
 STAGE 3: POLISH
-sʲĭ̂rʦʲe > sʲĭrʦʲe	Loss of pitch accent
-sʲĭrʦʲe > sʲˈĭrʦʲe	Stress fixed on penultimate syllable
-sʲˈĭrʦʲe > sʲˈɛrʦʲe	Strong yers /ĭ, ŭ/ -> /ɛ/
-sʲˈɛrʦʲe > sʲˈarʦʲe	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
-sʲˈarʦʲe > ɕˈarʦʲe	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-ɕˈarʦʲe > ɕˈarʦje	Loss of palatalization elsewhere
-ɕˈarʦje > ɕˈarʦjɛ	/e/ -> /ɛ/
-ɕˈarʦjɛ		Final form
+sʲĭ̂rʲʦʲe > sʲĭrʲʦʲe	Loss of pitch accent
+sʲĭrʲʦʲe > sʲˈĭrʲʦʲe	Stress fixed on penultimate syllable
+sʲˈĭrʲʦʲe > sʲˈɛrʲʦʲe	Strong yers /ĭ, ŭ/ -> /ɛ/
+sʲˈɛrʲʦʲe > ɕˈɛrʲʦʲe	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ɕˈɛrʲʦʲe > ɕˈɛrʦʲe	Loss of palatalization elsewhere
+ɕˈɛrʦʲe > ɕˈɛrʲʦʲe	Regressive palatalization assimilation
+ɕˈɛrʲʦʲe > ɕˈɛrjʦje	Loss of palatalization elsewhere
+ɕˈɛrjʦje > ɕˈɛrjʦjɛ	/e/ -> /ɛ/
+ɕˈɛrjʦjɛ		Final form
 
 "WOLF_1": /vĭ̂lkŭ/ <vь̑lkъ>
 	>POLISH: */vjˈawk/ - /vˈilk/ <wilk>
@@ -611,8 +598,8 @@ dʲêvʲẽtʲ > dʲevʲẽtʲ	Loss of pitch accent
 dʲevʲẽtʲ > dʲˈevʲẽtʲ	Stress fixed on penultimate syllable
 dʲˈevʲẽtʲ > dʲˈevʲãtʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 dʲˈevʲãtʲ > dʲˈevʲɛ̃tʲ	Short /ã/ -> /ɛ̃/
-dʲˈevʲɛ̃tʲ > dʲˈevjɛ̃tʲ	Labial Cʲ -> Cj~C
-dʲˈevjɛ̃tʲ > ʥˈevjɛ̃ʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+dʲˈevʲɛ̃tʲ > ʥˈevʲɛ̃ʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ʥˈevʲɛ̃ʨ > ʥˈevjɛ̃ʨ	Labial Cʲ -> Cj~C
 ʥˈevjɛ̃ʨ > ʥˈɛvjɛ̃ʨ	/e/ -> /ɛ/
 ʥˈɛvjɛ̃ʨ > ʥˈɛvjɛɲʨ	ṼC -> VNC
 ʥˈɛvjɛɲʨ		Final form
@@ -1077,8 +1064,8 @@ STAGE 3: POLISH
 ǒsʲmʲ > osʲmʲ	Loss of pitch accent
 osʲmʲ > ˈosʲmʲ	Stress fixed on penultimate syllable
 ˈosʲmʲ > ˈosʲemʲ	Fleeting vowel epenthesis: CN# -> CeN#
-ˈosʲemʲ > ˈosʲem	Labial Cʲ -> Cj~C
-ˈosʲem > ˈoɕem	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ˈosʲemʲ > ˈoɕemʲ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ˈoɕemʲ > ˈoɕem	Labial Cʲ -> Cj~C
 ˈoɕem > ˈoɕɛm	/e/ -> /ɛ/
 ˈoɕɛm > ˈɔɕɛm	/o/ -> /ɔ/
 ˈɔɕɛm		Final form
@@ -1110,8 +1097,8 @@ pʲẽ̂ːtʲ > pʲẽːtʲ	Loss of pitch accent
 pʲẽːtʲ > pʲˈẽːtʲ	Stress fixed on penultimate syllable
 pʲˈẽːtʲ > pʲˈãːtʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 pʲˈãːtʲ > pʲˈɛ̃tʲ	Short /ã/ -> /ɛ̃/
-pʲˈɛ̃tʲ > pjˈɛ̃tʲ	Labial Cʲ -> Cj~C
-pjˈɛ̃tʲ > pjˈɛ̃ʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+pʲˈɛ̃tʲ > pʲˈɛ̃ʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+pʲˈɛ̃ʨ > pjˈɛ̃ʨ	Labial Cʲ -> Cj~C
 pjˈɛ̃ʨ > pjˈɛɲʨ	ṼC -> VNC
 pjˈɛɲʨ		Final form
 
@@ -1225,6 +1212,23 @@ sʲʧʲˈɛ̃sʲtʲje > ɕʧʲˈɛ̃ɕʨe	Palatalization strengthening: /tʲ, d�
 ʂʈ͡ʂˈɛ̃ɕʨe > ʂʈ͡ʂˈɛ̃ɕʨɛ	/e/ -> /ɛ/
 ʂʈ͡ʂˈɛ̃ɕʨɛ > ʂʈ͡ʂˈɛɲɕʨɛ	ṼC -> VNC
 ʂʈ͡ʂˈɛɲɕʨɛ		Final form
+
+"DEATH_1": /sŭmĭrtĭ/ <sъmьrtь>
+	>POLISH: /ɕmjˈɛrʨ/ <śmierć> (10 changes)
+sŭmĭrtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+sŭmʲĭrtʲĭ > sŭmʲĭrʲtʲĭ	Regressive palatalization assimilation
+sŭmʲĭrʲtʲĭ > smʲĭrʲtʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+smʲĭrʲtʲ > sʲmʲĭrʲtʲ	Regressive palatalization assimilation
+STAGE 3: POLISH
+sʲmʲĭrʲtʲ > sʲmʲˈĭrʲtʲ	Stress fixed on penultimate syllable
+sʲmʲˈĭrʲtʲ > sʲmʲˈɛrʲtʲ	Strong yers /ĭ, ŭ/ -> /ɛ/
+sʲmʲˈɛrʲtʲ > ɕmʲˈɛrʲʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ɕmʲˈɛrʲʨ > ɕmjˈɛrʲʨ	Labial Cʲ -> Cj~C
+ɕmjˈɛrʲʨ > ɕmjˈɛrʨ	Loss of palatalization elsewhere
+ɕmjˈɛrʨ		Final form
 
 "CALF_1": /telẽ̌/ <telę̀>
 	>POLISH: /ʨˈɛlɛw̃/ <cielę> (9 changes)
@@ -1366,8 +1370,8 @@ vʲẽːzatʲ > vʲˈẽːzatʲ	Stress fixed on penultimate syllable
 vʲˈẽːzatʲ > vʲˈãːzatʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
 vʲˈãːzatʲ > vʲˈɔ̃ːzatʲ	Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/
 vʲˈɔ̃ːzatʲ > vʲˈɔ̃zatʲ	Loss of vowel length
-vʲˈɔ̃zatʲ > vjˈɔ̃zatʲ	Labial Cʲ -> Cj~C
-vjˈɔ̃zatʲ > vjˈɔ̃zaʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vʲˈɔ̃zatʲ > vʲˈɔ̃zaʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vʲˈɔ̃zaʨ > vjˈɔ̃zaʨ	Labial Cʲ -> Cj~C
 vjˈɔ̃zaʨ > vjˈɔw̃zaʨ	Nasal diphthongization: Ṽ -> Vw̃
 vjˈɔw̃zaʨ		Final form
 
@@ -1381,8 +1385,8 @@ vʲǐdʲɛtʲi > vʲǐdʲɛtʲ	Loss of final /i/ on verbal infinitives
 STAGE 3: POLISH
 vʲǐdʲɛtʲ > vʲidʲɛtʲ	Loss of pitch accent
 vʲidʲɛtʲ > vʲˈidʲɛtʲ	Stress fixed on penultimate syllable
-vʲˈidʲɛtʲ > vˈidʲɛtʲ	Labial Cʲ -> Cj~C
-vˈidʲɛtʲ > vˈiʥɛʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vʲˈidʲɛtʲ > vʲˈiʥɛʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+vʲˈiʥɛʨ > vˈiʥɛʨ	Labial Cʲ -> Cj~C
 vˈiʥɛʨ		Final form
 
 "WATER_1": /vodǎ/ <vodà>
@@ -1443,19 +1447,17 @@ zʲelˈonɨ > ʑelˈonɨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ,
 ʑɛlˈɔnɨ		Final form
 
 "BEAST_1": /zvɛ̂ːrĭ/ <zvě̑rь >
-	>POLISH: /zvjˈɛʂ/ <zwierz> (10 changes)
+	>POLISH: /zvjˈɛʂ/ <zwierz> (8 changes)
 zvɛ̂ːrĭ		Etymon
 STAGE 1: COMMON SLAVIC
 zvɛ̂ːrĭ > zvʲɛ̂ːrʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-zvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲĭ	Regressive palatalization assimilation
-zʲvʲɛ̂ːrʲĭ > zʲvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+zvʲɛ̂ːrʲĭ > zvʲɛ̂ːrʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
 STAGE 3: POLISH
-zʲvʲɛ̂ːrʲ > zʲvʲɛːrʲ	Loss of pitch accent
-zʲvʲɛːrʲ > zʲvʲˈɛːrʲ	Stress fixed on penultimate syllable
-zʲvʲˈɛːrʲ > zʲvʲˈɛrʲ	Loss of vowel length
-zʲvʲˈɛrʲ > zʲvjˈɛrʲ	Labial Cʲ -> Cj~C
-zʲvjˈɛrʲ > zvjˈɛrʲ	Regressive palatalization assimilation
-zvjˈɛrʲ > zvjˈɛʐ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-zvjˈɛʐ > zvjˈɛʂ	Final obstruent devoicing
+zvʲɛ̂ːrʲ > zvʲɛːrʲ	Loss of pitch accent
+zvʲɛːrʲ > zvʲˈɛːrʲ	Stress fixed on penultimate syllable
+zvʲˈɛːrʲ > zvʲˈɛrʲ	Loss of vowel length
+zvʲˈɛrʲ > zvʲˈɛʐ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+zvʲˈɛʐ > zvʲˈɛʂ	Final obstruent devoicing
+zvʲˈɛʂ > zvjˈɛʂ	Labial Cʲ -> Cj~C
 zvjˈɛʂ		Final form

@@ -772,9 +772,17 @@ def toBulgarian(word, **kwargs):
 def toMacedonian(word, **kwargs):
     word.set_stage('Macedonian')
 
+    # Syllabification of /r, l/ between consonants, or after a consonant word finally
+    word.set_rule(patterns=[r'([^aeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+
     # Strong yers /ĭ, ŭ/ -> /o/
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /o/')
+    #word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /o/')
+    word.multisub(
+        patterns=['[iu]̆(?!r)', '[iu]̆'],
+        repls=['o', ''],
+        description='Strong yers /ĭ, ŭ/ -> /o/ or deleted'
+    )
 
     # /ɤ/ merged with /a/
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')

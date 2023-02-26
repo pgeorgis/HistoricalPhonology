@@ -1,4 +1,4 @@
-MACEDONIAN: 78.6% [77/98] (average 6.0 changes)
+MACEDONIAN: 79.6% [78/98] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -52,21 +52,6 @@ ezʲˈik > ezˈik	Loss of palatalization
 ezˈik > ˈezik	Stress fixed on antepenultimate syllable
 ˈezik > ˈɛzik	Mid vowels: /e, o/ -> /ɛ, o/
 ˈɛzik		Final form
-
-"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
-	>MACEDONIAN: */krˈof/ - /kˈr̩f/ <крв>
-krŭ̂vĭ		Etymon
-STAGE 1: COMMON SLAVIC
-krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-krŭ̂vʲ > krˈŭvʲ	Pitch accent becomes stress accent
-krˈŭvʲ > krˈŭfʲ	Final obstruent devoicing
-STAGE 4: MACEDONIAN
-krˈŭfʲ > krˈofʲ	Strong yers /ĭ, ŭ/ -> /o/ or deleted
-krˈofʲ > krˈof	Loss of palatalization
-krˈof		Final form
 
 "LION_1": /lĭ̌vŭ/ <lь̀vъ>
 	>MACEDONIAN: */ɫˈof/ - /ɫˈaf/ <лав>
@@ -728,6 +713,23 @@ krʲilˈo > krilˈo	Loss of palatalization
 krilˈo > krˈilo	Stress fixed on antepenultimate syllable
 krˈilo > krˈiɫo	/l/ darkening
 krˈiɫo		Final form
+
+"BLOOD_1": /krŭ̂vĭ/ <krъ̏vь>
+	>MACEDONIAN: /kˈr̩f/ <крв> (8 changes)
+krŭ̂vĭ		Etymon
+STAGE 1: COMMON SLAVIC
+krŭ̂vĭ > krŭ̂vʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+krŭ̂vʲĭ > krŭ̂vʲ	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+krŭ̂vʲ > krˈŭvʲ	Pitch accent becomes stress accent
+krˈŭvʲ > krˈŭfʲ	Final obstruent devoicing
+STAGE 4: MACEDONIAN
+krˈŭfʲ > krfʲ	Strong yers /ĭ, ŭ/ -> /o/ or deleted
+krfʲ > kr̩fʲ	Syllabification of /r, l/
+kr̩fʲ > kr̩f	Loss of palatalization
+kr̩f > kˈr̩f	Stress fixed on antepenultimate syllable
+kˈr̩f		Final form
 
 "FLOWER_1": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>MACEDONIAN: /ʦvˈɛt/ <цвет> (7 changes)

@@ -779,8 +779,8 @@ def toMacedonian(word, **kwargs):
     # type='ALL' because weak yers were already lost
     #word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /o/')
     word.multisub(
-        patterns=['[iu]̆(?!r)', '[iu]̆'],
-        repls=['o', ''],
+        patterns=['rˈ[iu]̆', '[iu]̆(?!r)', '[iu]̆'],
+        repls=['r', 'o', ''],
         description='Strong yers /ĭ, ŭ/ -> /o/ or deleted'
     )
 

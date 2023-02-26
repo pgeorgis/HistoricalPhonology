@@ -795,6 +795,9 @@ def toMacedonian(word, **kwargs):
         description='Loss of palatalization'
     )
 
+    # /ʧ/ -> /ʦ/ before /r/ (shared with Shtokavian)
+    word.set_rule(patterns=[r'ʧ(ˈ)?r'], repls=[r'ʦ\1r'], immediate=True, description='/ʧ/ -> /ʦ/ before /r/')
+
     # /x/ lost or merged with /v/ in post-vocalic (back vowels only) position
     word.multisub(
         patterns=['(?<=[aou])x', '(?<![aeoiu])x'], 
@@ -978,7 +981,7 @@ def toShtokavian(word, regions=[], **kwargs):
     # /c/ -> /ʨ/
     word.sub('c', 'ʨ')
 
-    # /ʧ/ -> /ʦ/ before /r/
+    # /ʧ/ -> /ʦ/ before /r/ (shared with Macedonian)
     word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ -> /ʦ/ before /r/')
 
     # Denasalization: /ẽ, õ/ -> /eː, uː/

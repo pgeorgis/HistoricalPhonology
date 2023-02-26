@@ -1,4 +1,4 @@
-MACEDONIAN: 77.6% [76/98] (average 6.0 changes)
+MACEDONIAN: 78.6% [77/98] (average 6.0 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -15,21 +15,6 @@ STAGE 4: MACEDONIAN
 ʧʲlˈovʲɛk > ʧlˈovɛk	Loss of palatalization
 ʧlˈovɛk > ʧɫˈovɛk	/l/ darkening
 ʧɫˈovɛk		Final form
-
-"BLACK_1": /ʧĭ̌rnŭ/ <čь̀rnъ>
-	>MACEDONIAN: */ʧˈr̩n/ - /ʦˈr̩n/ <црн>
-ʧĭ̌rnŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ʧĭ̌rnŭ > ʧʲĭ̌rnŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ʧʲĭ̌rnŭ > ʧʲĭ̌rn	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-ʧʲĭ̌rn > ʧʲˈĭrn	Pitch accent becomes stress accent
-STAGE 4: MACEDONIAN
-ʧʲˈĭrn > ʧʲˈrn	Strong yers /ĭ, ŭ/ -> /o/ or deleted
-ʧʲˈrn > ʧʲˈr̩n	Syllabification of /r, l/
-ʧʲˈr̩n > ʧˈr̩n	Loss of palatalization
-ʧˈr̩n		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>MACEDONIAN: */ˈɛdin/ - /ˈɛdɛn/ <еден>
@@ -407,6 +392,22 @@ STAGE 4: MACEDONIAN
 ʧetˈiri > ʧˈetiri	Stress fixed on antepenultimate syllable
 ʧˈetiri > ʧˈɛtiri	Mid vowels: /e, o/ -> /ɛ, o/
 ʧˈɛtiri		Final form
+
+"BLACK_1": /ʧĭ̌rnŭ/ <čь̀rnъ>
+	>MACEDONIAN: /ʦˈr̩n/ <црн> (7 changes)
+ʧĭ̌rnŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭ̌rnŭ > ʧʲĭ̌rnŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʧʲĭ̌rnŭ > ʧʲĭ̌rn	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʧʲĭ̌rn > ʧʲˈĭrn	Pitch accent becomes stress accent
+STAGE 4: MACEDONIAN
+ʧʲˈĭrn > ʧʲˈrn	Strong yers /ĭ, ŭ/ -> /o/ or deleted
+ʧʲˈrn > ʧʲˈr̩n	Syllabification of /r, l/
+ʧʲˈr̩n > ʧˈr̩n	Loss of palatalization
+ʧˈr̩n > ʦˈr̩n	/ʧ/ -> /ʦ/ before /r/
+ʦˈr̩n		Final form
 
 "TEN_1": /dêsẽtĭ/ <dȅsętь>
 	>MACEDONIAN: /dˈɛsɛt/ <десет> (6 changes)

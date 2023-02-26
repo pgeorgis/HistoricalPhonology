@@ -787,9 +787,9 @@ def toMacedonian(word, **kwargs):
         description='Loss of palatalization'
     )
 
-    # /x/ lost or merged with /v/ in post-vocalic position
+    # /x/ lost or merged with /v/ in post-vocalic (back vowels only) position
     word.multisub(
-        patterns=['(?<=[aeiou])x', 'x'], 
+        patterns=['(?<=[aou])x', '(?<![aeoiu])x'], 
         repls=['v', ''], 
         description='/x/ lost or merged with /v/')
 

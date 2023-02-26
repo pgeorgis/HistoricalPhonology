@@ -1,4 +1,4 @@
-MACEDONIAN: 73.5% [72/98] (average 5.9 changes)
+MACEDONIAN: 74.5% [73/98] (average 5.9 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -267,21 +267,6 @@ sʲorʦʲˈe > sorʦˈe	Loss of palatalization
 sorʦˈe > sˈorʦe	Stress fixed on antepenultimate syllable
 sˈorʦe > sˈorʦɛ	Mid vowels: /e, o/ -> /ɛ, o/
 sˈorʦɛ		Final form
-
-"QUIET_1": /tixŭ/ <tixъ>
-	>MACEDONIAN: */tˈif/ - /tˈix/ <тих>
-tixŭ		Etymon
-STAGE 1: COMMON SLAVIC
-tixŭ > tʲixŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-tʲixŭ > tʲix	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-tʲix > tʲˈix	Unaccented words acquire stress on penultimate syllable
-STAGE 4: MACEDONIAN
-tʲˈix > tˈix	Loss of palatalization
-tˈix > tˈiv	/x/ lost or merged with /v/
-tˈiv > tˈif	Final obstruent devoicing
-tˈif		Final form
 
 "WARM_2": /tǒplŭ/ <tòplъ>
 	>MACEDONIAN: */tˈopaɫ/ - /tˈopoɫ/ <топол>
@@ -1207,6 +1192,19 @@ tʲˈeʒĭk > tʲˈeʒok	Strong yers /ĭ, ŭ/ -> /o/
 tʲˈeʒok > tˈeʒok	Loss of palatalization
 tˈeʒok > tˈɛʒok	Mid vowels: /e, o/ -> /ɛ, o/
 tˈɛʒok		Final form
+
+"QUIET_1": /tixŭ/ <tixъ>
+	>MACEDONIAN: /tˈix/ <тих> (4 changes)
+tixŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tixŭ > tʲixŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tʲixŭ > tʲix	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+tʲix > tʲˈix	Unaccented words acquire stress on penultimate syllable
+STAGE 4: MACEDONIAN
+tʲˈix > tˈix	Loss of palatalization
+tˈix		Final form
 
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>MACEDONIAN: /ˈusta/ <уста> (3 changes)

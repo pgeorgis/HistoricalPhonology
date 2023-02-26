@@ -1,4 +1,4 @@
-MACEDONIAN: 79.6% [78/98] (average 6.0 changes)
+MACEDONIAN: 80.6% [79/98] (average 6.1 changes)
 
 "PERSON_1": /ʧelovɛːkŭ/ <čelověkъ>
 	>MACEDONIAN: */ʧɫˈovɛk/ - /ʧˈovɛk/ <човек>
@@ -15,6 +15,18 @@ STAGE 4: MACEDONIAN
 ʧʲlˈovʲɛk > ʧlˈovɛk	Loss of palatalization
 ʧlˈovɛk > ʧɫˈovɛk	/l/ darkening
 ʧɫˈovɛk		Final form
+
+"GOOD_1": /dǒbrŭ/ <dòbrъ>
+	>MACEDONIAN: */dˈobor/ - /dˈobar/ <добар>
+dǒbrŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+dǒbr > dˈobr	Pitch accent becomes stress accent
+dˈobr > dˈobɤr	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 3: MACEDONIAN
+dˈobɤr > dˈobor	/ɤ/ harmonizes to preceding vowel
+dˈobor		Final form
 
 "ONE_1": /edǐnŭ/ <edìnъ>
 	>MACEDONIAN: */ˈɛdin/ - /ˈɛdɛn/ <еден>
@@ -102,7 +114,7 @@ mʲˈĭrtf > mʲˈĭrtɤf	Fleeting vowel epenthesis to break up consonant clus
 STAGE 4: MACEDONIAN
 mʲˈĭrtɤf > mʲˈrtɤf	Strong yers /ĭ, ŭ/ -> /o/ or deleted
 mʲˈrtɤf > mʲˈr̩tɤf	Syllabification of /r, l/
-mʲˈr̩tɤf > mʲˈr̩taf	/ɤ/ merged with /a/
+mʲˈr̩tɤf > mʲˈr̩taf	/ɤ/ merged with /a/ elsewhere
 mʲˈr̩taf > mˈr̩taf	Loss of palatalization
 mˈr̩taf		Final form
 
@@ -162,7 +174,7 @@ STAGE 4: MACEDONIAN
 ˈosɛm		Final form
 
 "SEVEN_1": /sědmĭ/ <sèdmь>
-	>MACEDONIAN: */sˈɛdam/ - /sˈɛdum/ <седум>
+	>MACEDONIAN: */sˈɛdɛm/ - /sˈɛdum/ <седум>
 sědmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 sědmĭ > sʲědmʲĭ	Palatalization before front vowels
@@ -172,10 +184,11 @@ STAGE 3: SOUTHEAST SLAVIC
 sʲědmʲ > sʲˈedmʲ	Pitch accent becomes stress accent
 sʲˈedmʲ > sʲˈedɤmʲ	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 4: MACEDONIAN
-sʲˈedɤmʲ > sʲˈedamʲ	/ɤ/ merged with /a/
-sʲˈedamʲ > sˈedam	Loss of palatalization
-sˈedam > sˈɛdam	Mid vowels: /e, o/ -> /ɛ, o/
-sˈɛdam		Final form
+sʲˈedɤmʲ > sʲˈedemʲ	/ɤ/ harmonizes to preceding vowel
+sʲˈedemʲ > sʲˈedʲemʲ	Palatalization before front vowels
+sʲˈedʲemʲ > sˈedem	Loss of palatalization
+sˈedem > sˈɛdɛm	Mid vowels: /e, o/ -> /ɛ, o/
+sˈɛdɛm		Final form
 
 "SUN_1": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>MACEDONIAN: */sˈoɫnʦɛ/ - /sˈonʦɛ/ <сонце>
@@ -195,19 +208,6 @@ sˈolnʦe > sˈoɫnʦe	/l/ darkening
 sˈoɫnʦe > sˈoɫnʦɛ	Mid vowels: /e, o/ -> /ɛ, o/
 sˈoɫnʦɛ		Final form
 
-"WARM_2": /tǒplŭ/ <tòplъ>
-	>MACEDONIAN: */tˈopaɫ/ - /tˈopoɫ/ <топол>
-tǒplŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-tǒpl > tˈopl	Pitch accent becomes stress accent
-tˈopl > tˈopɤl	Fleeting vowel epenthesis to break up consonant clusters
-STAGE 3: MACEDONIAN
-tˈopɤl > tˈopal	/ɤ/ merged with /a/
-tˈopal > tˈopaɫ	/l/ darkening
-tˈopaɫ		Final form
-
 "GRASS_1": /traːvǎ/ <trāvà>
 	>MACEDONIAN: */trˈava/ - /trˈɛva/ <трева>
 traːvǎ		Etymon
@@ -217,22 +217,6 @@ traːvˈa > travˈa	Loss of vowel length
 STAGE 2: MACEDONIAN
 travˈa > trˈava	Stress fixed on antepenultimate syllable
 trˈava		Final form
-
-"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
-	>MACEDONIAN: */vˈɛtar/ - /vˈɛtɛr/ <ветер>
-vɛˀtrŭ		Etymon
-STAGE 1: COMMON SLAVIC
-vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
-vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: SOUTHEAST SLAVIC
-vʲɛ̌tr > vʲˈɛtr	Pitch accent becomes stress accent
-vʲˈɛtr > vʲˈɛtɤr	Fleeting vowel epenthesis to break up consonant clusters
-STAGE 4: MACEDONIAN
-vʲˈɛtɤr > vʲˈɛtar	/ɤ/ merged with /a/
-vʲˈɛtar > vˈɛtar	Loss of palatalization
-vˈɛtar		Final form
 
 "TIE_1": /vẽːzǎti/ <vę̄zàti>
 	>MACEDONIAN: */vˈɛzati/ - /vˈɛzɛ/ <везе>
@@ -423,18 +407,6 @@ STAGE 4: MACEDONIAN
 dʲˈevʲetʲ > dˈevet	Loss of palatalization
 dˈevet > dˈɛvɛt	Mid vowels: /e, o/ -> /ɛ, o/
 dˈɛvɛt		Final form
-
-"GOOD_1": /dǒbrŭ/ <dòbrъ>
-	>MACEDONIAN: /dˈobar/ <добар> (4 changes)
-dǒbrŭ		Etymon
-STAGE 1: SOUTH SLAVIC
-dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 2: SOUTHEAST SLAVIC
-dǒbr > dˈobr	Pitch accent becomes stress accent
-dˈobr > dˈobɤr	Fleeting vowel epenthesis to break up consonant clusters
-STAGE 3: MACEDONIAN
-dˈobɤr > dˈobar	/ɤ/ merged with /a/
-dˈobar		Final form
 
 "TREE_1": /drŭ̂vo/ <drъ̏vo>
 	>MACEDONIAN: /dˈr̩vo/ <дрво> (4 changes)
@@ -871,7 +843,7 @@ mˈõːʒ > mˈõʒ	Loss of vowel length
 mˈõʒ > mˈɤʒ	Vowel denasalization: /õ/ -> /ɤ/
 mˈɤʒ > mˈɤʃ	Final obstruent devoicing
 STAGE 3: MACEDONIAN
-mˈɤʃ > mˈaʃ	/ɤ/ merged with /a/
+mˈɤʃ > mˈaʃ	/ɤ/ merged with /a/ elsewhere
 mˈaʃ		Final form
 
 "FOOT_2": /noɡǎ/ <nogà>
@@ -1050,7 +1022,7 @@ rõːkǎ > rõːkˈa	Pitch accent becomes stress accent
 rõːkˈa > rõkˈa	Loss of vowel length
 rõkˈa > rɤkˈa	Vowel denasalization: /õ/ -> /ɤ/
 STAGE 2: MACEDONIAN
-rɤkˈa > rakˈa	/ɤ/ merged with /a/
+rɤkˈa > rakˈa	/ɤ/ merged with /a/ elsewhere
 rakˈa > rˈaka	Stress fixed on antepenultimate syllable
 rˈaka		Final form
 
@@ -1215,6 +1187,19 @@ STAGE 4: MACEDONIAN
 tʲˈix > tˈix	Loss of palatalization
 tˈix		Final form
 
+"WARM_2": /tǒplŭ/ <tòplъ>
+	>MACEDONIAN: /tˈopoɫ/ <топол> (5 changes)
+tǒplŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+tǒplŭ > tǒpl	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 2: SOUTHEAST SLAVIC
+tǒpl > tˈopl	Pitch accent becomes stress accent
+tˈopl > tˈopɤl	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 3: MACEDONIAN
+tˈopɤl > tˈopol	/ɤ/ harmonizes to preceding vowel
+tˈopol > tˈopoɫ	/l/ darkening
+tˈopoɫ		Final form
+
 "MOUTH_1": /uːstǎ/ <ūstà>
 	>MACEDONIAN: /ˈusta/ <уста> (3 changes)
 uːstǎ		Etymon
@@ -1236,6 +1221,23 @@ STAGE 2: MACEDONIAN
 uxˈo > uvˈo	/x/ lost or merged with /v/
 uvˈo > ˈuvo	Stress fixed on antepenultimate syllable
 ˈuvo		Final form
+
+"WIND_1": /vɛˀtrŭ/ <vě̀trъ>
+	>MACEDONIAN: /vˈɛtɛr/ <ветер> (8 changes)
+vɛˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+vɛˀtrŭ > vɛ̌trŭ	Glottalization in old acute syllables becomes rising pitch
+vɛ̌trŭ > vʲɛ̌trŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+vʲɛ̌trŭ > vʲɛ̌tr	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: SOUTHEAST SLAVIC
+vʲɛ̌tr > vʲˈɛtr	Pitch accent becomes stress accent
+vʲˈɛtr > vʲˈɛtɤr	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 4: MACEDONIAN
+vʲˈɛtɤr > vʲˈɛtɛr	/ɤ/ harmonizes to preceding vowel
+vʲˈɛtɛr > vʲˈɛtʲɛr	Palatalization before front vowels
+vʲˈɛtʲɛr > vˈɛtɛr	Loss of palatalization
+vˈɛtɛr		Final form
 
 "WATER_1": /vodǎ/ <vodà>
 	>MACEDONIAN: /vˈoda/ <вода> (2 changes)
@@ -1335,7 +1337,7 @@ zõ̂b > zˈõb	Pitch accent becomes stress accent
 zˈõb > zˈɤb	Vowel denasalization: /õ/ -> /ɤ/
 zˈɤb > zˈɤp	Final obstruent devoicing
 STAGE 3: MACEDONIAN
-zˈɤp > zˈap	/ɤ/ merged with /a/
+zˈɤp > zˈap	/ɤ/ merged with /a/ elsewhere
 zˈap		Final form
 
 "YELLOW_1": /ʒĭ̂ltŭ/ <žь̑ltъ>

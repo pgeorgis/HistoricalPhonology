@@ -785,7 +785,12 @@ def toMacedonian(word, **kwargs):
     )
 
     # /ɤ/ merged with /a/
-    word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')
+    word.multisub(
+        patterns=[r'([aeɛiɨɪoɔɤu])([^aeɛiɨɪoɔɤu]*)ɤ'],
+        repls=[r'\1\2\1'],
+        description='/ɤ/ harmonizes to preceding vowel'
+    )
+    word.sub('ɤ', 'a', description='/ɤ/ merged with /a/ elsewhere')
 
     # Loss of palatalization
     word.end_rule('palatalization')

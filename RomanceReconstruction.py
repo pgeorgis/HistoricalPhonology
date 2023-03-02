@@ -2501,7 +2501,9 @@ def ItaloDalmatian(word, **kwargs):
     )
 
     #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
-    word.sub(r'(ˈ.*[aeɛiɪoɔuʊ][^ptkbdɡfvszr]*[ptkbdɡfvszr])[iɪeɛ](?=[ptkbdɡfvszr][aeɛiɪoɔuʊ])', r'\1', description='Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables')
+    # except in verbs, e.g. IT <scrivere>
+    if word.pos != 'VERB':
+        word.sub(r'(ˈ.*[aeɛiɪoɔuʊ][^ptkbdɡfvszr]*[ptkbdɡfvszr])[iɪeɛ](?=[ptkbdɡfvszr][aeɛiɪoɔuʊ])', r'\1', description='Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables')
 
     #Consonant clusters become geminates
     word.multisub(

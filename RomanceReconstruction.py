@@ -45,7 +45,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word.sub('ɫ|lʲ', 'l', description='Neutralization of /ɫ, lʲ/ -> /l/')
 
     #Diphthongization: /[iɪe]V/ -> /jV/
-    word.sub('(?<!ˈ)[ɪie](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /[iɪe]V/ -> /jV/')
+    word.sub('(?<!ˈ)[ɪieɛ](?=ˈ*[aeɛiɪoɔuʊ])', 'j', description='Diphthongization: /IV, EV/ -> /jV/')
 
     #Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
     word.multisub(

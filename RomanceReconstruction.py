@@ -2493,13 +2493,6 @@ def ItaloDalmatian(word, **kwargs):
         description='Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ -> /ʦ, ʣ, ʧ, ʤ, ʃ/'
     )
 
-    #Vowel lowering before velars (unsure)
-    word.multisub(
-        patterns=['i(?=[k])', 'u(?=[k])'], #ɡ
-        repls=['e', 'ɔ'],
-        description='Vowel lowering before /k/'
-    )
-
     #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
     # except in verbs, e.g. IT <scrivere>
     if word.pos != 'VERB':

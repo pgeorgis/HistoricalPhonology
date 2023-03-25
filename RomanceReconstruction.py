@@ -2505,6 +2505,13 @@ def ItaloDalmatian(word, **kwargs):
     if word.pos != 'VERB':
         word.sub(r'(ˈ.*[aeɛiɪoɔuʊ][^ptkbdɡfvszr]*[ptkbdɡfvszr])[iɪeɛ](?=[ptkbdɡfvszr][aeɛiɪoɔuʊ])', r'\1', description='Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables')
 
+    #Lenition in certain consonant clusters
+    word.multisub(
+        patterns=['pd'],
+        repls=['vj'],
+        description='Lenition in certain consonant clusters'
+    )
+
     #Consonant clusters become geminates
     word.multisub(
         patterns=['[pk]t', '[pk][ʦʧ]', 'ks(?=a)', 'ks(?=[oʊ])', 'mn', 'ɡn', 'ŋn'],
@@ -2516,13 +2523,8 @@ def ItaloDalmatian(word, **kwargs):
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ -> /ʤ/ before stressed /i/')
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
-    # word.multisub(
-    #     #patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
-    #     #repls=[r'\1\2j', r'\1\1j'],
-    #     patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
-    #     description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /(p)pj, (b)bj, (f)fj, (k)kj, (ɡ)ɡj/'
-    # )
     word.sub(r'([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
+    # /Cj/ -> /CCj/ intervocalically
     word.sub(r'([aeɛiɪoɔuʊ])([pbkɡf])j', r'\1\2\2j', description='/Cj/ -> /CCj/ intervocalically')
 
     #Word medial palatalized labials become affricates (rules modified from French)
@@ -2787,7 +2789,7 @@ def SouthItalian2Sicilian(word, **kwargs):
     )
 
     #/vj/ simplifies to /v/ (<chiova>?)
-    word.sub('vj', 'v', description='/vj/ simplifies to /v/')
+    word.sub('vj(?=a)', 'v', description='/vj/ simplifies to /v/')
 
     #/m/ always geminated intervocalically
     word.sub('(?<=[aeɛəioɔu])b(?=ˈ?[aeɛəioɔu])', 'v', description='/b/ -> /v/ intervocalically')

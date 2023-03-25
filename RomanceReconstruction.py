@@ -58,7 +58,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word.sub('ʷ(?=.+ʷ)', '', description='Dissimilation: /kʷ, ɡʷ/ -> /k, ɡ/ when there is a labialized velar in the following syllable')
 
     #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
-    word.sub('(?<=[ptkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/')
+    word.sub('(?<=[pbtkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='/ʊ/ deleted between /k, ɡ, t/ and intervocalic /l, r/')
  
     #/tl/ -> /kl/
     word.sub('tl', 'kl', description='/tl/ -> /kl/')

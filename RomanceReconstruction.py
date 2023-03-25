@@ -2524,8 +2524,9 @@ def ItaloDalmatian(word, **kwargs):
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.sub(r'([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
-    # /Cj/ -> /CCj/ intervocalically
-    word.sub(r'([aeɛiɪoɔuʊ])([pbkɡf])j', r'\1\2\2j', description='/Cj/ -> /CCj/ intervocalically')
+
+    # Invervocalic plosives geminated before glides
+    word.sub(r'([aeɛiɪoɔuʊ])([pbkɡf])([jw])(?!ˈ)', r'\1\2\2\3', description='Invervocalic plosives geminated before glides')
 
     #Word medial palatalized labials become affricates (rules modified from French)
     #/vʲ/ -> /ʤ/
@@ -2570,12 +2571,6 @@ def ItaloDalmatian(word, **kwargs):
             '(?<=[aeɛiɪoɔuʊ])ʣ(?=ˈ?[aeɛiɪoɔuʊ])'],
         repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
-    )
-
-    word.multisub(
-        patterns=[r'(?<=[^kpmnŋ])([pk])([jw])'],
-        repls=[r'\1\1\2'],
-        description='/p, k/ geminated before glides'
     )
 
     return word

@@ -2516,11 +2516,14 @@ def ItaloDalmatian(word, **kwargs):
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ -> /ʤ/ before stressed /i/')
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
-    word.multisub(
-        patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
-        repls=[r'\1\2j', r'\1\1j'],
-        description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /(p)pj, (b)bj, (f)fj, (k)kj, (ɡ)ɡj/'
-    )
+    # word.multisub(
+    #     #patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
+    #     #repls=[r'\1\2j', r'\1\1j'],
+    #     patterns=[r'(^|[mnŋ])([pbkɡf])ʎ', r'([pbkɡf])ʎ'], 
+    #     description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /(p)pj, (b)bj, (f)fj, (k)kj, (ɡ)ɡj/'
+    # )
+    word.sub(r'([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
+    word.sub(r'([aeɛiɪoɔuʊ])([pbkɡf])j', r'\1\2\2j', description='/Cj/ -> /CCj/ intervocalically')
 
     #Word medial palatalized labials become affricates (rules modified from French)
     #/vʲ/ -> /ʤ/

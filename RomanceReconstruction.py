@@ -342,7 +342,7 @@ def GalloRomance(word, regions=[], **kwargs):
     #Resolve resulting word-final clusters (except double consonants) by inserting /e/
     def ResolveFinalClusters(form):
         #Add schwa after two word-final consonants
-        form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrj])$', 'e', form)
+        form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjl])$', 'e', form)
         form = re.sub('(?<=[^ʦʣszr]ʲ)$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
@@ -1442,7 +1442,7 @@ def GalloRhaetian(word, **kwargs):
 
     # #/b/ -> /β/ postvocalically, except before stressed back vowels
     #word.sub('(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])', 'β', description='/b/ -> /β/ intervocalically')
-    word.sub('(?<=[aeɛəioɔujwː])b', 'v', description='/b/ -> /v/ postvocalically')
+    word.sub('(?<=[aeɛəioɔujwː])b(?!l)', 'v', description='/b/ -> /v/ postvocalically')
 
     # #Second lenition: intervocalic /b/ -> /β/
     # word.multisub(

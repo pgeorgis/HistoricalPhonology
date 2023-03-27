@@ -1709,10 +1709,10 @@ def Oil(word, **kwargs):
         description='Vowel nasalization'
     )
 
-    #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal 
+    #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal sonorant
     word.multisub(
         patterns=[
-            r'(?<![jʎɲʃʒʧʤʣʦ])ˈ[eɛ]̃(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
+            r'(?<![jʎɲ])ˈ[eɛ]̃(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
         ],
         repls=[r'ˈã'],
         syl_type='CLOSED',

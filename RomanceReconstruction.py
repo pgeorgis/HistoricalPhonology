@@ -1954,6 +1954,9 @@ def Oil2OldFrench(word, **kwargs):
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/'
     )
 
+    #/ʎ/ lost word finally after back vowels (unsure)
+    word.sub(r'([ou])ʎ', r'\1', description='/ʎ/ lost word finally after back vowels')
+
     return word
 
 def Old2MiddleFrench(word, metropolitan=True, **kwargs):

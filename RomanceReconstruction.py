@@ -1576,7 +1576,7 @@ def Oil(word, **kwargs):
 
     #Palatalization spreading: /VCʲ/ -> /VjCʲ/
     #/j/ ejected onto end of preceding Gallo-Roman open syllable (marked by long vowel) when preceding a palatalized consonant, unless the preceding syllable onset already has /j/ or another palatal
-    word.sub(r'(^|[^j])(ˈ?[aeɛoɔu]ː)(?=.ʲ|ʎ)', r'\1\2j', exception=[r'[jʎɲʧʤ]ˈ?([aeɛəioɔu]ː?)+j(.ʲ|ʎ)'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
+    word.sub(r'(^|[^j])(ˈ?[aeɛoɔu]ː)(?=.ʲ)', r'\1\2j', exception=[r'[jʎɲʧʤ]ˈ?([aeɛəioɔu]ː?)+j(.ʲ|ʎ)'], description='Palatalization spreading: /VCʲ/ -> /VjCʲ/')
 
     #Single (but not double) /ʦʲ, ʣʲ/ always (not only after long vowels) eject a preceding /j/ (unless preceded by a palatal)
     word.sub(r'([aeɛəioɔu]ː?)([ʦʣ])ʲ(?!\2)', r'\1j\2ʲ', exception=[r'[jʎɲʧʤ]ˈ?[aeɛəioɔu]ː?j[ʦʣ]'], description='Palatalization spreading: /ʦʲ, ʣʲ/ eject /j/ onto preceding syllable')
@@ -1884,7 +1884,7 @@ def Oil2OldFrench(word, **kwargs):
     word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
 
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
-    
+
     #/e/ -> /ɛ/ in other closed syllables (except before /p, t, s, z, ʦ, ʣ, r/)
     word.sub_syl('e(?=[^ptszʦʣrː])', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in certain closed syllables')
 
@@ -1897,7 +1897,7 @@ def Oil2OldFrench(word, **kwargs):
 
     #/oj, ɔj/ -> /wɛ/
     word.multisub(
-        patterns=[r'(ˈ)?oj', r'(ˈ)?ɔj'],
+        patterns=[r'(ˈ)?oj(?!ʎ)', r'(ˈ)?ɔj(?!ʎ)'],
         repls=[r'w\1ɛ', r'w\1ɛ'],
         description='/oj, ɔj/ -> /wɛ/'
     )

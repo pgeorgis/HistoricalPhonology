@@ -1796,12 +1796,8 @@ def Oil2OldFrench(word, **kwargs):
     #Loss of remaining palatal and velar fricatives
     word.sub('[ɣxç]', '', description='Loss of velar fricatives /ɣ, x, ç/')
 
-    #Word final /rm, rn/ -> /r/
-    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
-
     #Stressed vowel changes before /r/ 
     word.sub('ˈɛjr', 'jˈɛr', description='Metathesis: /ɛjr/ -> /jɛr/') #as with /ajr/ after palatalization spreading
-    word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
     word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1er', n_syl=1, op='>', description='/ar/ -> /er/ in polysyllabic words')
 
     #/a/ -> /ɛ/ after palatals in countertonic (unstressed) open syllables, not immediately followed by another vowel
@@ -1884,6 +1880,11 @@ def Oil2OldFrench(word, **kwargs):
     #Final /r/ deleted after /e, ɛ/ in polysyllabic words
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')
 
+    #Word final /rm, rn/ -> /r/
+    word.sub('(?<=r)[mn]$', '', description='Word final /rm, rn/ -> /r/')
+
+    word.sub_nsyl(r'(?<!j)(ˈ)?ar$', r'\1ajr', n_syl=1, op='=', description='/ar/ -> /ajr/ in monosyllabic words')
+    
     #/e/ -> /ɛ/ in other closed syllables (except before /p, t, s, z, ʦ, ʣ, r/)
     word.sub_syl('e(?=[^ptszʦʣrː])', 'ɛ', syl_type='CLOSED', description='/e/ -> /ɛ/ in certain closed syllables')
 

@@ -1514,6 +1514,7 @@ def Oil(word, **kwargs):
             #'(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
         ],
         repls=['', 'j', 'ɣ', 'ð', 'β'],
+        exception=[r'[rl][jɣðβ][rl]'],
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
 
@@ -2030,7 +2031,7 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
     
     #Elision of final /ə/ except where a 3-consonant cluster at the end of the word would be produced
-    word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ])ə$', '', exception=['^[^aeɛioɔuy]$'], description='Elision of final /ə/ except after illicit consonant clusters')
+    word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒljwmnɲŋ])ə$', '', exception=['^[^aeɛioɔuy]$'], description='Elision of final /ə/ except after illicit consonant clusters')
 
     #/ɛ/ -> /e/ in word-medial open syllables
     word.sub_syl('ɛː?(?=[^̃]+)', 'e', syl_type='OPEN', g_open=False, description='/ɛ/ -> /e/ in word-medial open syllables')

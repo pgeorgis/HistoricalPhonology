@@ -1678,12 +1678,12 @@ def Oil(word, **kwargs):
     #/u/ -> /uj/ before /nC/
     word.sub('(?<![jʎɲʃʒʧʤʣʦ])ˈu(?=n[^ˈaeɛəioɔuy])', 'uj', description='/u/ -> /uj/ before /nC/')
 
-    #/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda
+    #/ɲ, ʎ/ depalatalize to /(j)n, l/ in syllable coda
     word.multisub(
-        patterns=[r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu].*)ʎ(.+)$'],
-        repls=[r'\1jn\2', r'\1l\2'],
+        patterns=[r'(^.*jˈ?[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu].*)ɲ(.*)$', r'(^.*[aeɛəioɔu].*)ʎ(.+)$'],
+        repls=[r'\1n\2', r'\1jn\2', r'\1l\2'],
         syl_type='CLOSED',
-        description='/ɲ, ʎ/ depalatalize to /jn, l/ in syllable coda'
+        description='/ɲ, ʎ/ depalatalize to /(j)n, l/ in syllable coda'
     )
 
     #/u/ -> /y/ (except before a nasal + consonant)

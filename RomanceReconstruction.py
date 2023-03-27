@@ -1712,13 +1712,12 @@ def Oil(word, **kwargs):
     #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal 
     word.multisub(
         patterns=[
-            r'(?<![jʎɲʃʒʧʤʣʦ])ˈã(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
-            r'(?<![jʎɲʃʒʧʤʣʦ])ˈẽ(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))'
+            r'(?<![jʎɲʃʒʧʤʣʦ])ˈ[eɛ]̃(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
         ],
-        repls=[r'ˈɛ̃', r'ˈã'],
+        repls=[r'ˈã'],
         syl_type='CLOSED',
         use_context=True,
-        description='Nasal vowel shifts in stressed, late closed syllables: /CãC, CẽC/ -> /Cɛ̃C, CãC/'
+        description='Nasal vowel shifts in stressed, late closed syllables: /Cɛ̃C, CẽC/ -> /CãC/'
     )
 
     #De-geminate consonants

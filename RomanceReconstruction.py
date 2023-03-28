@@ -330,10 +330,7 @@ def GalloRomance(word, regions=[], **kwargs):
     #Loss of final unstressed vowels except /a/
     #Occurs in all Gallo-Romance EXCEPT Ligurian
     if 'Liguria' not in regions:
-        word.sub('(?<!ˈ)[eɛioɔu]$', '', description='Loss of final unstressed vowels except /a/')
-        if word.pos == 'NOUN' or word.pos == 'ADJ':
-            # /o/ also lost before plural suffix /-s/
-            word.sub('(?<!ˈ)os$', 's', description='Loss of final unstressed vowels except /a/')
+        word.sub(r'(?<!ˈ)[eɛioɔu]([st])?$', r'\1', description='Loss of final unstressed vowels except /a/')
     #In Ligurian varieties, final vowels /e, o/ are lost only following /n, l, r/
     else:
         word.sub(r'(?<=[^wnrl])([nlr])[eɛioɔu]$', r'\1', description='Ligurian: final vowels lost after /n, l, r/')
@@ -351,8 +348,8 @@ def GalloRomance(word, regions=[], **kwargs):
         #Excepted: two of the same consonant
         form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
 
-        #Excepted: /ts, ps/
-        form = re.sub(r'([tp])se$', r'\1s', form)
+        #Excepted: /ts, ps, bs/
+        form = re.sub(r'([tpb])se$', r'\1s', form)
 
         return form
     word.transform(ResolveFinalClusters, description='Resolve word-final clusters by inserting /e/')
@@ -1923,6 +1920,9 @@ def Oil2OldFrench(word, **kwargs):
     word.sub_syl(r'al(?!$)', r'aw', syl_type='CLOSED', use_context=True, description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub_syl(r'([ɔoiuy])l', r'\1w', syl_type='CLOSED', description='/l/ -> /ɫ/ -> /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
+
+    #/v/ weakens to /j/ before another obstruent (unsure)
+    word.sub('v(?=[pbtdkɡfvszʃʒh])', 'j', description='/v/ weakens to /j/ before another obstruent')
 
     #/ɔw/ -> /u/
     word.sub('ɔw', 'u', description='/ɔw/ -> /u/')

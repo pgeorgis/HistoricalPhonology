@@ -1,4 +1,4 @@
-OCCITAN: 65.7% [188/286] (average 6.4 changes)
+OCCITAN: 65.4% [187/286] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -580,18 +580,18 @@ dˈɔʦʦe > dˈɔʦse	/ʦ/ -> /s/ in syllable onset
 dˈɔʦse		Final form
 
 "TWO (M)": /dˈuoːs/ <duōs>
-	>OCCITAN: */dˈyus/ - /dˈos/ <dos>
+	>OCCITAN: */dˈys/ - /dˈos/ <dos>
 dˈuoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈuoːs > dˈuos	Loss of vowel length distinctions
 STAGE 2: GALLO-ROMANCE
 dˈuos > dˈuːos	Lengthening of vowels in stressed, open syllables
+dˈuːos > dˈuːs	Loss of final unstressed vowels except /a/
 STAGE 3: OCCITANO-ROMANCE
-dˈuːos > dˈuos	Loss of Gallo-Romance vowel length
+dˈuːs > dˈus	Loss of Gallo-Romance vowel length
 STAGE 4: OCCITAN
-dˈuos > dˈyos	Fronting: /wˈu, u/ -> /ɥɛ, y/
-dˈyos > dˈyus	/o/ -> /u/ except before nasals
-dˈyus		Final form
+dˈus > dˈys	Fronting: /wˈu, u/ -> /ɥɛ, y/
+dˈys		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
 	>OCCITAN: */fˈaʦ/ - /fˈaw/ <fau>
@@ -1486,6 +1486,19 @@ sˈaŋɡɛ > sˈaŋɡ	Loss of final unstressed vowels except /a/
 STAGE 5: OCCITANO-ROMANCE
 sˈaŋɡ > sˈaŋk	Final obstruent devoicing
 sˈaŋk		Final form
+
+"KNOW-2SG": /sˈapɪs/ <sapis>
+	>OCCITAN: */sˈabs/ - /sˈaβes~sˈas/ <sabes~sas>
+sˈapɪs		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɪs > sˈapes	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈapes > sˈabes	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 2: GALLO-ROMANCE
+sˈabes > sˈaːbes	Lengthening of vowels in stressed, open syllables
+sˈaːbes > sˈaːbs	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+sˈaːbs > sˈabs	Loss of Gallo-Romance vowel length
+sˈabs		Final form
 
 "KNOWN": /sapˈuːtʊ̃ː/ <sapūtum>
 	>OCCITAN: */saβˈyt/ - /sawpˈyt/ <sauput>
@@ -4534,19 +4547,6 @@ STAGE 4: OCCITANO-ROMANCE
 sˈabje > sˈabi	Word-final /je/ -> /Ci/
 sˈabi > sˈaβi	Voiced stops merged with voiced fricatives intervocalically
 sˈaβi		Final form
-
-"KNOW-2SG": /sˈapɪs/ <sapis>
-	>OCCITAN: /sˈaβes/ <sabes> (5 changes)
-sˈapɪs		Etymon
-STAGE 1: WESTERN ROMANCE
-sˈapɪs > sˈapes	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sˈapes > sˈabes	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 2: GALLO-ROMANCE
-sˈabes > sˈaːbes	Lengthening of vowels in stressed, open syllables
-STAGE 3: OCCITANO-ROMANCE
-sˈaːbes > sˈabes	Loss of Gallo-Romance vowel length
-sˈabes > sˈaβes	Voiced stops merged with voiced fricatives intervocalically
-sˈaβes		Final form
 
 "WRITE": /skrˈiːbɛrɛ/ <scrībere>
 	>OCCITAN: /eskɾˈiwɾe/ <escriure> (8 changes)

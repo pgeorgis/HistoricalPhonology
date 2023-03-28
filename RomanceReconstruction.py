@@ -1724,8 +1724,12 @@ def Oil(word, **kwargs):
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
-    #/a/ -> /ɑ/ before /s/
-    word.sub('a(?=s)', 'ɑ', description='/a/ -> /ɑ/ before /s/')
+    #/a/ -> /ɑ/ before /s/ in tonic and pretonic syllables
+    word.multisub(
+        patterns=['ˈas', 'as(?=.*ˈ)'],
+        repls=['ˈɑs', 'ɑs'],
+        description='/a/ -> /ɑ/ before /s/'
+    )
 
     #/ae̯/ -> /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ -> /ɛ/')

@@ -1864,7 +1864,7 @@ def Oil2OldFrench(word, **kwargs):
     word.sub('(?<=[kɡ])w', '', description='/kw, ɡw/ -> /k, ɡ/')
 
     #Rising diphthongs emerge
-    word.multisub(
+    word.set_rule(
         patterns=['yj', 'uj', 'ỹj', 'ũj'],
         repls=['ɥi', 'wi', 'ɥĩ', 'wĩ'],
         description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/'
@@ -1954,8 +1954,8 @@ def Oil2OldFrench(word, **kwargs):
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ -> /s̪, z̪, ʃ, ʒ/'
     )
 
-    #/ʎ/ lost word finally after back vowels (unsure)
-    word.sub(r'([ou])ʎ', r'\1', description='/ʎ/ lost word finally after back vowels')
+    #/ʎ/ lost word finally except after /e, i/
+    word.sub(r'(?<![ieɛaœy])ʎ$', r'', description='/ʎ/ lost word finally except after front vowels')
 
     return word
 

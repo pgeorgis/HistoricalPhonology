@@ -2014,7 +2014,7 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     )
 
     #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
-    word.sub('[ptsz]$', '', description='Deletion of most final consonants')
+    word.sub('[ptz]?s?$', '', description='Deletion of most final consonants')
 
     #/ɛw/ -> /ø/ in late closed syllables 
     word.sub('ɛw(?=($|[ptkbdɡfvszʃʒnmŋlʎrjw]))', 'ø', description='/ɛw/ -> /ø/ in late closed syllables')

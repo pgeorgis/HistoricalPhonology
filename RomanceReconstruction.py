@@ -208,6 +208,9 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('au̯', 'aw', description='/au̯/ -> /aw/')
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
+    exception = [r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', r'[vð]n']
+    if 'Iberia' in regions:
+        exception.extend([r'rbr'])
     word.multisub(
         patterns=[
             r'(.*ˈ[aeɛioɔu].*)+([eɛioɔu])(.*[aeɛioɔu].*)+',
@@ -216,7 +219,7 @@ def WesternRomance(word, regions=[], **kwargs):
         repls=[r'\1\3', r'\1\3', r'\1\2\3'],
         description='Loss of intertonic (unstressed, word medial) vowels except /a/',
         #Except where this would create a cluster of >3 consonants or illegal sequences
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', r'[vð]n']
+        exception=exception
     )
 
     #Palatalization: /dj~dʲ/ -> /j/
@@ -3197,6 +3200,7 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
 # Define regions
 Italy = Region(name='Italy')
 Liguria = Region(name='Liguria', macroregion=Italy)
+Iberia = Region(name='Iberia')
 
 # Define lects
 ProtoRomance = Lect(
@@ -3372,7 +3376,8 @@ Catalan = Lect(
 ProtoIberianRomance = Lect(
     name = "Proto-Iberian Romance",
     ancestor = ProtoWesternRomance,
-    innovations = [IberianRomance]
+    innovations = [IberianRomance],
+    regions = [Iberia]
 )
 
 Spanish = Lect(

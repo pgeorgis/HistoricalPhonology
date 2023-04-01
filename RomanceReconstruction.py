@@ -622,13 +622,13 @@ def Iberian2Spanish(word, **kwargs):
         description='Insertion of homorganic stop between nasal and /r/'
     )
 
-    #Vowel raising before syllable-final nasal (if not preceded by a stop): /ɔ, ɛ/ -> /o, e/
+    #Vowel raising before syllable-final nasal (if not preceded by a stop or affricate): /ɔ, ɛ/ -> /o, e/
     word.multisub(
         patterns=[
-            r'(?<![ptkbdɡˈ])ɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
-            r'(?<![ptkbdɡ])ˈɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
-            r'(?<![ptkbdɡˈ])ɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
-            r'(?<![ptkbdɡ])ˈɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))'],
+            r'(?<![ptkbdɡʦʣˈ])ɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
+            r'(?<![ptkbdɡʦʣ])ˈɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))', 
+            r'(?<![ptkbdɡʦʣˈ])ɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
+            r'(?<![ptkbdɡʦʣ])ˈɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))'],
         repls=[r'o', r'ˈo', r'e', r'ˈe'],
         description='Vowel raising before syllable-final nasal: /ɔ, ɛ/ -> /o, e/'
     )

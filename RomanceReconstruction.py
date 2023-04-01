@@ -542,7 +542,9 @@ def IberianRomance(word, **kwargs):
         description='Stressed vowels raise before palatals: /a, ε, ɔ, o/ -> /e, e, o, u/'
     )
 
-    
+    # Unstressed initial /e/ raises to /i/ before velars (unsure)
+    # needed for <egual> -> <igual>, not sure if valid elsewhere
+    word.sub('^[eɛ](?=[kɡɣx])', 'i', description='Unstressed initial /e/ raises to /i/ before velars')  
 
     return word
 

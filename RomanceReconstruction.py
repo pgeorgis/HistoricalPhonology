@@ -1528,8 +1528,8 @@ def Oil(word, **kwargs):
             #/ɡ/ -> /ɣ/ intervocalically (+ liquids/glides), except before stressed back vowels
             '(?<=[aeɛəioɔujwrlː])ɡ(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
 
-            #/d/ -> /ð/ intervocalically, except before stressed back vowels
-            '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
+            #/d/ -> /ð/ intervocalically, except before stressed /a, o/
+            '(?<=[aeɛəioɔuwrː])d(?=[aeɛəioɔujwrl]|ˈ[eɛiu])',
 
             #/b/ -> /β/ intervocalically, except before stressed back vowels
             #'(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',

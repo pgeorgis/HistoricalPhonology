@@ -1,4 +1,4 @@
-FRENCH: 82.6% [242/293] (average 10.9 changes)
+FRENCH: 82.9% [243/293] (average 10.9 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>FRENCH: */om/ - /am/ <âme>
@@ -666,27 +666,6 @@ STAGE 7: MODERN FRENCH
 lɥitə > lɥit	Elision of final /ə/ except after illicit consonant clusters
 lɥit		Final form
 
-"MATURE": /maːtˈuːrʊ̃ː/ <mātūrum>
-	>FRENCH: */madyʁ/ - /myʁ/ <mûr>
-maːtˈuːrʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-maːtˈuːrʊ̃ː > matˈurʊ̃ː	Loss of vowel length distinctions
-matˈurʊ̃ː > matˈurʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-matˈurʊ > matˈuro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-matˈuro > madˈuro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-madˈuro > madˈuːro	Lengthening of vowels in stressed, open syllables
-madˈuːro > madˈuːr	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL
-madˈuːr > madˈur	Loss of Gallo-Romance vowel length
-madˈur > madˈyr	/u/ -> /y/
-STAGE 5: MIDDLE FRENCH
-madˈyr > madyr	Loss of distinctive stress
-STAGE 6: MODERN FRENCH
-madyr > madyʁ	/r/ -> /ʁ/
-madyʁ		Final form
-
 "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
 	>FRENCH: */mje/ - /mi/ <mi->
 mˈɛdiʊ̃ː		Etymon
@@ -1125,7 +1104,7 @@ rwaːnə > ʁwaːnə	/r/ -> /ʁ/
 ʁwan		Final form
 
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
-	>FRENCH: */ʁɔdwɛ̃/ - /ʁɔ̃/ <rond>
+	>FRENCH: */ʁowɛ̃/ - /ʁɔ̃/ <rond>
 rɔtˈʊndʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rɔtˈʊndʊ̃ː > rɔtˈʊndʊ	Loss of vowel nasalization
@@ -1138,18 +1117,22 @@ rɔdˈundo > rɔdˈund	Loss of final unstressed vowels except /a/
 STAGE 4: GALLO-RHAETIAN
 rɔdˈund > rɔdˈunt	Final obstruent devoicing
 STAGE 5: OÏL
-rɔdˈunt > rɔdujnt	/u/ -> /uj/ before /nC/
-rɔdujnt > rɔdũjnt	Vowel nasalization
+rɔdˈunt > rɔðˈunt	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+rɔðˈunt > rɔːðˈunt	/ɔ/ lengthened before voiced fricatives
+rɔːðˈunt > rɔːðujnt	/u/ -> /uj/ before /nC/
+rɔːðujnt > rɔːðũjnt	Vowel nasalization
+rɔːðũjnt > rɔːũjnt	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
 STAGE 6: LATE OLD FRENCH
-rɔdũjnt > rɔdwĩnt	Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/
+rɔːũjnt > rɔːwĩnt	Rising diphthongs emerge: /yj, ỹj, uj, ũj/ -> /ɥi, ɥĩ, wi, wĩ/
 STAGE 7: MIDDLE FRENCH
-rɔdwĩnt > rɔdwĩt	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
+rɔːwĩnt > rowĩnt	/ɔː/ -> /o/
+rowĩnt > rowĩt	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
 STAGE 8: EARLY MODERN FRENCH
-rɔdwĩt > rɔdwĩ	Deletion of most final consonants
+rowĩt > rowĩ	Deletion of most final consonants
 STAGE 9: MODERN FRENCH
-rɔdwĩ > ʁɔdwĩ	/r/ -> /ʁ/
-ʁɔdwĩ > ʁɔdwɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ -> /œ̃, ɛ̃/
-ʁɔdwɛ̃		Final form
+rowĩ > ʁowĩ	/r/ -> /ʁ/
+ʁowĩ > ʁowɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ -> /œ̃, ɛ̃/
+ʁowɛ̃		Final form
 
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>FRENCH: */sal/ - /sɛl/ <sel>
@@ -4589,6 +4572,32 @@ STAGE 8: MODERN FRENCH
 mɛrə > mɛʁə	/r/ -> /ʁ/
 mɛʁə > mɛʁ	Elision of final /ə/ except after illicit consonant clusters
 mɛʁ		Final form
+
+"MATURE": /maːtˈuːrʊ̃ː/ <mātūrum>
+	>FRENCH: /myʁ/ <mûr> (15 changes)
+maːtˈuːrʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+maːtˈuːrʊ̃ː > matˈurʊ̃ː	Loss of vowel length distinctions
+matˈurʊ̃ː > matˈurʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+matˈurʊ > matˈuro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+matˈuro > madˈuro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+madˈuro > madˈuːro	Lengthening of vowels in stressed, open syllables
+madˈuːro > madˈuːr	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL
+madˈuːr > maðˈuːr	Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/
+maðˈuːr > maðˈur	Loss of Gallo-Romance vowel length
+maðˈur > maðˈyr	/u/ -> /y/
+maðˈyr > maˈyr	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+STAGE 5: LATE OLD FRENCH
+maˈyr > mˈyːr	Resolution of hiatus and double vowels
+STAGE 6: MIDDLE FRENCH
+mˈyːr > myːr	Loss of distinctive stress
+STAGE 7: MODERN FRENCH
+myːr > myːʁ	/r/ -> /ʁ/
+myːʁ > myʁ	Loss of long vowels except /ɛː/
+myʁ		Final form
 
 "I_OBL": /mˈeː/ <mē>
 	>FRENCH: /mwa/ <moi> (8 changes)

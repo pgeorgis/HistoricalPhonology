@@ -678,6 +678,8 @@ def Iberian2Spanish(word, **kwargs):
 
     #Unstressed /ej, ɛj/ -> /i/
     word.sub('(?<!ˈ)[eɛ]j(?!$|ˈ?[aeɛioɔu])', 'i', description='Unstressed /ej, ɛj/ -> /i/')
+    #Unstressed /aj/ -> /e/
+    word.sub('(?<!ˈ)aj(?!$|ˈ?[aeɛioɔu])', 'e', description='Unstressed /aj/ -> /e/')
 
     #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
     word.multisub(

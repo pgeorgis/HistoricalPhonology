@@ -502,7 +502,7 @@ def IberianRomance(word, **kwargs):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
+        patterns=[r'([ptkbdɡ])(?!\1)([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
         repls=[r'\2', 'ʦ', 'ŋ', 's'],
         description='Simplification of consonant clusters'
     )

@@ -466,7 +466,7 @@ def IberianRomance(word, **kwargs):
     if word.pos == 'VERB':
         word.sub(r'^(.*)ˈ(.+)(?=[eai]re$)', r'\1\2ˈ', description='Stress in verbs shifts to penultimate syllable')
         word.multisub(
-            patterns=[r'^(.*)ˈ([aɔ])(.*[^aei])re$', r'^(.*)ˈ([ie])(.*[^aei])re$'], 
+            patterns=[r'^(.*)ˈ([aɔ])(.*[^aei])re$', r'^(.*)ˈ([ieɛ])(.*[^aei])re$'], 
             repls=[r'\1\2\3ˈer', r'\1\2\3ˈ\2r'], 
             description='Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress'
         )

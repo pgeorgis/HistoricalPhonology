@@ -647,8 +647,8 @@ def Iberian2Spanish(word, **kwargs):
     #Final /m/ -> /n/
     word.sub('m$', 'n', description='Final /m/ -> /n/')
 
-    #Syncope of word-final /e/ after intervocalic coronals (not ʣ)
-    word.sub('([aeɛioɔu][tdʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    #Syncope of word-final /e/ after intervocalic coronal continuants + /ʦ/ (but not /ʣ/ nor plosives)
+    word.sub('([aeɛioɔu][ʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
 
     #/f/ -> /h/ in prevocalic (+ /j/) position in early Old Spanish
     word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')

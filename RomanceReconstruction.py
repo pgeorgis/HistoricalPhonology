@@ -495,8 +495,8 @@ def IberianRomance(word, **kwargs):
 
     #/ej, ɛj/ -> /e, ej/ word-medially
     word.multisub(
-        patterns=['ej(?!$)', 'ɛj(?!$)'],
-        repls=['e', 'ej'],
+        patterns=['ˈej(?!$)', 'ˈɛj(?!$)'],
+        repls=['ˈe', 'ˈej'],
         description='/ej, ɛj/ -> /e, ej/ word-medially'
     )
 
@@ -666,11 +666,18 @@ def Iberian2Spanish(word, **kwargs):
     )
 
     #/jt/ -> /tʲ/ -> /ʧ/
-    word.sub('jt', 'tʲ', description='/jt/ -> /tʲ/')
+    word.multisub(
+        patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'], 
+        repls=['tʲ', 'tʲ'], 
+        description='/jt/ -> /tʲ/'
+    )
     word.sub('tʲ', 'ʧ', description='/tʲ/ -> /ʧ/') 
 
     #MODERN SPANISH
     word.set_stage('Modern Spanish')
+
+    #Unstressed /ej, ɛj/ -> /i/
+    word.sub('(?<!ˈ)[eɛ]j(?!$|ˈ?[aeɛioɔu])', 'i', description='Unstressed /ej, ɛj/ -> /i/')
 
     #Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
     word.multisub(
@@ -765,6 +772,9 @@ def Iberian2Spanish(word, **kwargs):
 def Iberian2GalicianPortuguese(word, **kwargs):
     
     word.set_stage('Galician-Portuguese')
+
+    #Unstressed /ej, ɛj/ -> /e/
+    word.sub('(?<!ˈ)[eɛ]j(?!($|ˈ?[aeɛioɔu]))', 'e', description='Unstressed /ej, ɛj/ -> /e/')
 
     #before another consonant, /jn/ -> /n/, e.g. /jnt/ -> /nt/
     word.sub('jn(?=[^aeɛioɔu])', 'n', description='Before another consonant, /jn/ -> /n/')

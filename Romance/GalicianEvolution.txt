@@ -1,4 +1,4 @@
-GALICIAN: 58.2% [164/282] (average 5.2 changes)
+GALICIAN: 58.5% [165/282] (average 5.2 changes)
 
 "LOW": /bˈassiʊ̃ː/ <*bassium>
 	>GALICIAN: */bˈaʃʊ/ - /bˈajʃʊ/ <baixo>
@@ -1311,21 +1311,6 @@ STAGE 5: MODERN GALICIAN
 mˈũj̃to > mˈũj̃tʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 mˈũj̃tʊ > mˈuj̃tʊ	Nasal vowels denasalize
 mˈuj̃tʊ		Final form
-
-"NOSE": /nˈaːsʊ̃ː/ <nāsum>
-	>GALICIAN: */nˈasʊ/ - /naˈɾiθ/ <nariz>
-nˈaːsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈaːsʊ̃ː > nˈasʊ̃ː	Loss of vowel length distinctions
-nˈasʊ̃ː > nˈasʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-nˈasʊ > nˈazʊ	/s, sʲ/ -> /z, zʲ/ intervocalically
-STAGE 3: WESTERN ROMANCE
-nˈazʊ > nˈazo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 4: MODERN GALICIAN
-nˈazo > nˈazʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-nˈazʊ > nˈasʊ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
-nˈasʊ		Final form
 
 "FOG": /nˈɛbʊɫãː/ <nebulam>
 	>GALICIAN: */nˈɛlɐ/ - /nˈɛβoɐ/ <néboa>
@@ -3633,6 +3618,27 @@ mˈʊska > mˈoska	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 STAGE 3: MODERN GALICIAN
 mˈoska > mˈoskɐ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 mˈoskɐ		Final form
+
+"NOSE": /naːrˈiːkɛ̃ː/ <nārīcem>
+	>GALICIAN: /naɾˈiθ/ <nariz> (10 changes)
+naːrˈiːkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+naːrˈiːkɛ̃ː > narˈikɛ̃	Loss of vowel length distinctions
+narˈikɛ̃ > narˈikɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+narˈikɛ > narˈikʲɛ	Velar palatalization before front vowels: /k, ɡ/ -> /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+narˈikʲɛ > narˈiʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ -> /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: IBERO-ROMANCE
+narˈiʦʲɛ > narˈiʦɛ	Loss of palatalization on affricates: /ʦʲ, ʣʲ/ -> /ʦ, ʣ/
+narˈiʦɛ > narˈiʦe	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 5: GALICIAN-PORTUGUESE
+narˈiʦe > narˈis̪e	Spirantization: /ʦ, ʣ, ʤ/ -> /s̪, z̪, ʒ/
+narˈis̪e > naɾˈis̪e	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+naɾˈis̪e > naɾˈis̪	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+STAGE 6: MODERN GALICIAN
+naɾˈis̪ > naɾˈiθ	/s̪/ -> /θ/
+naɾˈiθ		Final form
 
 "SWIM": /natˈaːrɛ/ <natāre>
 	>GALICIAN: /naðˈaɾ/ <nadar> (6 changes)

@@ -151,6 +151,10 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     #/au̯/ reduces to /a/ before consonant clusters/in closed syllables
     word.sub_syl('au̯', 'a', syl_type='CLOSED', description='/au̯/ reduces to /a/ in closed syllables')
 
+    #/u/ -> /o/ before /v/
+    word.sub('uv', 'ov', description='/u/ -> /o/ before /v/')
+    
+
     return word
 
 def WesternRomance(word, regions=[], **kwargs):

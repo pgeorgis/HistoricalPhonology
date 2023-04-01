@@ -1,11 +1,9 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, load_reconstruction_file, test_forms
+from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import finalDevoicing, degeminate
 
-#%%
-
-def MiddleChinese(word):
+def Old2MiddleChinese(word, pos='', **kwargs):
     word = Word(word)
     word.set_stage('Middle Chinese')
 
@@ -23,86 +21,99 @@ def MiddleChinese(word):
 
     return word
 
-def Mandarin(word):
+def MiddleChinese2Mandarin(word, **kwargs):
     word.set_stage('Mandarin')
 
     return word
 
-def Cantonese(word):
+def MiddleChinese2Cantonese(word, **kwargs):
     word.set_stage('Cantonese')
 
     return word
 
-def Wu(word):
+def MiddleChinese2Wu(word, **kwargs):
     word.set_stage('Wu')
 
     return word
 
-def Shanghainese(word):
-    word.set_stage('Wu')
+def Wu2Shanghainese(word, **kwargs):
+    word.set_stage('Shanghainese')
 
     return word
 
-def Min(word):
+def OldChinese2Min(word, **kwargs):
     word = Word(word)
     word.set_stage('Min')
 
     return word
 
-def Korean(word):
-    word.set_stage('Korean')
+def MiddleChinese2Korean(word, **kwargs):
+    word.set_stage('Sino-Korean')
 
     return word
 
-def Japanese(word):
-    word.set_stage('Japanese')
+def MiddleChinese2Japanese(word, **kwargs):
+    word.set_stage('Sino-Japanese')
 
     return word
 
-def Vietnamese(word):
-    word.set_stage('Vietnamese')
+def MiddleChinese2Vietnamese(word, **kwargs):
+    word.set_stage('Sino-Vietnamese')
 
     return word
 
-#Full paths from Latin to daughter languages
-def Sinitic2Korean(word):
-    return Korean(
-        MiddleChinese(word))
+# Define lects
+MiddleChinese = Lect(
+    name = "Middle Chinese",
+    innovations = [Old2MiddleChinese]
+)
 
-def Sinitic2Japanese(word):
-    return Japanese(
-        MiddleChinese(word))
+Mandarin = Lect(
+    name = "Mandarin",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Mandarin]
+)
 
-def Sinitic2Vietnamese(word):
-    return Vietnamese(
-        MiddleChinese(word))
+Cantonese = Lect(
+    name = "Cantonese",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Cantonese]
+)
 
-def Sinitic2Mandarin(word):
-    return Mandarin(
-        MiddleChinese(word))
+Wu = Lect(
+    name = "Wu",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Wu]
+)
 
-def Sinitic2Cantonese(word):
-    return Cantonese(
-        MiddleChinese(word))
+Shanghainese = Lect(
+    name = "Shanghainese",
+    ancestor = Wu,
+    innovations = [Wu2Shanghainese]
+)
 
-def Sinitic2Shanghainese(word):
-    return Shanghainese(
-        Wu(
-            MiddleChinese(word)))
+Min = Lect(
+    name = "Min",
+    innovations = [OldChinese2Min]
+)
 
-def Sinitic2Min(word):
-    return Min(word)
+SinoKorean = Lect(
+    name = "Sino-Korean",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Korean]
+)
 
-def parse_bool(val, default=True):
-    if val != default:
-        if val.lower() in ['0', 'false', 'no', 'n']:
-            val = False
-        elif val.lower() in ['1', 'true', 'yes', 'y']:
-            val = True
-        else:
-            val = default
-    return val
+SinoJapanese = Lect(
+    name = "Sino-Japanese",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Japanese]
+)
 
+SinoVietnamese = Lect(
+    name = "Sino-Vietnamese",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Vietnamese]
+)
 
 if __name__ == "__main__":
 
@@ -110,36 +121,41 @@ if __name__ == "__main__":
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Sinitic/SiniticReconstruction.csv', help='Reconstruction input file')
     parser.add_argument('-a','--ancestor', default='OLD CHINESE', help='Ancestral variety')
-    parser.add_argument('-t','--trace_correct', default=True, help='Bool: whether to trace correctly reconstructed forms')
-    parser.add_argument('-u','--warn_unused', default=False, help='Bool: whether to print warning about unused transforms that do not affect any reflexes')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
-    args = vars(parser.parse_args())
-
-    trace_correct = parse_bool(args['trace_correct'], default=True)
-    warn_unused = parse_bool(args['warn_unused'], default=False)
+    parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False)
+    args = parser.parse_args()
 
     lang_functions = {
         'MIDDLE CHINESE':MiddleChinese,
-        'MANDARIN':Sinitic2Mandarin,
-        'CANTONESE':Sinitic2Cantonese,
-        'SHANGHAINESE':Sinitic2Shanghainese,
-        'MIN':Sinitic2Min,
-        'VIETNAMESE':Sinitic2Vietnamese,
-        'KOREAN':Sinitic2Korean,
-        'JAPANESE':Sinitic2Japanese 
+        'MANDARIN':Mandarin,
+        'CANTONESE':Cantonese,
+        'SHANGHAINESE':Shanghainese,
+        'MIN':Min,
+        'VIETNAMESE':SinoVietnamese,
+        'KOREAN':SinoKorean,
+        'JAPANESE':SinoJapanese 
     }
 
-    #Test all available languages by default
-    if args['langs'] == None:
-        args['langs'] = list(lang_functions.keys())
+    # Reconstruct all available languages by default
+    if args.langs is None:
+        langs = list(lang_functions.keys())
+    else:
+        langs = args.langs
 
-    if args['words'] != None:
-        for word in args['words']:
-            for lang in args['langs']:
+    if args.words is not None:
+        for word in args.words:
+            for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()]
-                reflex = func(word)
-                l1 = f'{args["ancestor"]} /{word}/' 
+                func = lang_functions[lang.upper()].reflex
+                if type(func) == tuple:
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                reflex = func(word, **kwargs)
+                l1 = f'{args.ancestor} /{word}/' 
                 l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
                 s += '\n\n' + l1 + '\n' + l2
                 changes = reflex.trace_changes()
@@ -148,15 +164,21 @@ if __name__ == "__main__":
             print('\n')
         exit()
 
-    test_data = load_reconstruction_file(args['file'], args['ancestor'], sep=',')
+
+    if 'test' in args.do:
+        test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
 
-    for lang in args['langs']:
-        lang = lang.upper()
-        try:
-            func = lang_functions[lang]
-            test_forms([lang], func, test_data, trace_correct=trace_correct, warn_unused=warn_unused, log=f'Sinitic/{lang[0]+lang[1:].lower()}Evolution.txt')
-            print('\n')
-        except KeyError:
-            raise KeyError(f'Variety "{lang}" not found in {args["file"]}')
+        for lang in langs:
+            lang = lang.upper()
+            try:
+                func = lang_functions[lang].reflex
+                if isinstance(func, tuple):
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Sinitic/{lang_name}Evolution.txt', **kwargs)
+            except KeyError:
+                raise KeyError(f'Variety "{lang}" not found in {args.file}')
 

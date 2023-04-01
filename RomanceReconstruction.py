@@ -190,6 +190,9 @@ def WesternRomance(word, regions=[], **kwargs):
         for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ']):
             if phone == 'p':
                 form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
+            elif phone == 'd':
+                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=[aeɛioɔuwr])', lenited, form)
+                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=ˈ?[iu])', lenited, form)
             else:
                 form = re.sub(f'(?<=[aeɛioɔu]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
 

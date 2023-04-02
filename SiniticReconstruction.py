@@ -31,6 +31,11 @@ def MiddleChinese2Cantonese(word, **kwargs):
 
     return word
 
+def MiddleChinese2Hakka(word, **kwargs):
+    word.set_stage('Hakka')
+
+    return word
+
 def MiddleChinese2Wu(word, **kwargs):
     word.set_stage('Wu')
 
@@ -44,6 +49,31 @@ def Wu2Shanghainese(word, **kwargs):
 def OldChinese2Min(word, **kwargs):
     word = Word(word)
     word.set_stage('Min')
+
+    return word
+
+def Min2MinDong(word, **kwargs):
+    word.set_stage('Min Dong')
+
+    return word
+
+def MinDong2Fuzhounese(word, **kwargs):
+    word.set_stage('Fuzhounese')
+
+    return word
+
+def Min2MinNan(word, **kwargs):
+    word.set_stage('Min Nan')
+
+    return word
+
+def MinNan2Taiwanese(word, **kwargs):
+    word.set_stage('Taiwanese Hokkien')
+
+    return word
+
+def MinNan2Teochew(word, **kwargs):
+    word.set_stage('Teochew')
 
     return word
 
@@ -61,6 +91,9 @@ def MiddleChinese2Vietnamese(word, **kwargs):
     word.set_stage('Sino-Vietnamese')
 
     return word
+
+#Define regions
+SouthChina = Region(name='Southern China')
 
 # Define lects
 MiddleChinese = Lect(
@@ -92,9 +125,33 @@ Shanghainese = Lect(
     innovations = [Wu2Shanghainese]
 )
 
+Meixian = Lect(
+    name = "Meixian Hakka",
+    ancestor = MiddleChinese,
+    innovations = [MiddleChinese2Hakka]
+)
+
 Min = Lect(
     name = "Min",
     innovations = [OldChinese2Min]
+)
+
+Teochew = Lect(
+    name = "Teochew",
+    ancestor = Min,
+    innovations = [Min2MinNan, MinNan2Teochew]
+)
+
+Taiwanese = Lect(
+    name = "Taiwanese",
+    ancestor = Min,
+    innovations = [Min2MinNan, MinNan2Taiwanese]
+)
+
+Fuzhounese = Lect(
+    name = "Taiwanese",
+    ancestor = Min,
+    innovations = [Min2MinDong, MinDong2Fuzhounese]
 )
 
 SinoKorean = Lect(
@@ -131,9 +188,12 @@ if __name__ == "__main__":
     lang_functions = {
         'MIDDLE CHINESE':MiddleChinese,
         'MANDARIN':Mandarin,
+        'SHANGHAINESE':Shanghainese, #Wu
         'CANTONESE':Cantonese,
-        'SHANGHAINESE':Shanghainese,
-        'MIN':Min,
+        'MEIXIAN':Meixian, #Meixian Hakka (literary)
+        'FUZHOUNESE':Fuzhounese, #Fuzhounese Min Dong (literary)
+        'TEOCHEW':Teochew, #Min Nan, southern mainland China 
+        'TAIWANESE':Taiwanese, #Taiwanese Hokkien (literary), Min Nan 
         'VIETNAMESE':SinoVietnamese,
         'KOREAN':SinoKorean,
         'JAPANESE':SinoJapanese 

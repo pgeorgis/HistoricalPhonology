@@ -283,7 +283,7 @@ def GalloRomance(word, regions=[], **kwargs):
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     word.sub_syl('(?<!r)ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
-    word.sub_syl('(?<!r)ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
+    word.sub_syl('(?<![rv])ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')

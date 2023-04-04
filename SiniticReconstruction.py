@@ -7,6 +7,9 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word = Word(word)
     word.set_stage('Middle Chinese')
 
+    #/Cr/ initial sequence becomes velarized /Cˠ/
+    word.sub_syl(r'^(.)r', r'\1ˠ', syl_type='ALL', description='/Cr/ initial sequence becomes velarized /Cˠ/')
+
     #Stops devoice
     word.multisub(
         patterns=['b', 'd', 'ɡ'],
@@ -18,6 +21,10 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word.sub_syl(r'([ptk])$', r'\1̚', syl_type='CLOSED', description='Syllable-final stops are unreleased')
 
     word.sub('ɯː', 'ə')
+
+    # Tonogenesis
+    # Syllables ending in /ʔ/ acquire rising tone, loss of glottalized consonant
+    word.sub_syl('.ʔ$', '³⁵', syl_type='CLOSED', description='Syllables ending in /ʔ/ acquire rising tone')
 
     return word
 
@@ -80,15 +87,41 @@ def MinNan2Teochew(word, **kwargs):
 def MiddleChinese2Korean(word, **kwargs):
     word.set_stage('Sino-Korean')
 
+    # Loss of tones
+    word.sub('[¹²³⁴⁵]', '', description='Loss of tones')
+
+    # Syllable-initial /ŋ/ deleted
+    word.sub_syl('^ŋ', '', syl_type='ALL', description='Syllable-initial /ŋ/ deleted')
+
     return word
 
 def MiddleChinese2Japanese(word, **kwargs):
     word.set_stage('Sino-Japanese')
 
+    # Loss of tones
+    word.sub('[¹²³⁴⁵]', '', description='Loss of tones')
+
+    # Syllable-final nasals neutralized to /ɴ/
+    word.sub_syl('[mnŋɲ]$', 'ɴ', syl_type='CLOSED', description='Syllable-final nasals neutralized to /ɴ/')
+
+    # Syllable-initial /ŋ/ -> /ɡ/
+    word.sub_syl('^ŋ', 'ɡ', syl_type='ALL', description='Syllable-initial /ŋ/ -> /ɡ/')
+
     return word
 
 def MiddleChinese2Vietnamese(word, **kwargs):
     word.set_stage('Sino-Vietnamese')
+
+    #/p, pʰ, t~d/ -> /ɓ, f, ɗ/
+    #/tʰ/ remains the same
+    word.multisub(
+        patterns=['pʰ', 'p(?!̚)', '[td](?![ʰ̚])'],
+        repls=['f', 'ɓ', 'ɗ'],
+        description='Vietnamese sound changes: /p, pʰ, t~d/ -> /ɓ, f, ɗ/'
+    )
+
+    # Syllable-final nasals neutralized to /ɴ/
+    #word.sub_syl('[mnŋɲ](?=[˩˨˧˦˥ˀ]*$)$', 'ŋ͡m', syl_type='CLOSED', description='Syllable-final nasals neutralized to /ɴ/')
 
     return word
 

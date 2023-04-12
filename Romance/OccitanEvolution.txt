@@ -1,4 +1,4 @@
-OCCITAN: 64.8% [188/290] (average 6.5 changes)
+OCCITAN: 65.2% [189/290] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -1584,26 +1584,6 @@ STAGE 4: OCCITAN
 sɛðˈer > sɛðˈe	Deletion of certain word-final consonants
 sɛðˈe > seðˈe	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
 seðˈe		Final form
-
-"WEEK": /sɛptɪmˈaːnãː/ <septimānam>
-	>OCCITAN: */setmˈanɔ/ - /semmˈanɔ/ <setmana>
-sɛptɪmˈaːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
-sɛptɪmˈanã > sɛptɪmˈana	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-sɛptɪmˈana > sɛptemˈana	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-sɛptemˈana > sɛptmˈana	Loss of intertonic (unstressed, word medial) vowels except /a/
-sɛptmˈana > sɛttmˈana	Simplification of consonant clusters: C1C2C3 -> C2C3, C1C2 -> C2C2
-STAGE 3: GALLO-ROMANCE
-sɛttmˈana > sɛttmˈaːna	Lengthening of vowels in stressed, open syllables
-STAGE 4: OCCITANO-ROMANCE
-sɛttmˈaːna > sɛttmˈana	Loss of Gallo-Romance vowel length
-sɛttmˈana > sɛtmˈana	De-geminate consonants
-STAGE 5: OCCITAN
-sɛtmˈana > setmˈana	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
-setmˈana > setmˈanɔ	Word-final unstressed /a/ -> /ɔ/
-setmˈanɔ		Final form
 
 "EVENING": /sˈeːrãː/ <sēram>
 	>OCCITAN: */sˈeɾɔ/ - /sˈejr/ <seir>
@@ -4681,6 +4661,27 @@ sˈɛttɛ > sˈɛtt	Loss of final unstressed vowels except /a/
 STAGE 4: OCCITANO-ROMANCE
 sˈɛtt > sˈɛt	De-geminate consonants
 sˈɛt		Final form
+
+"WEEK": /sɛptɪmˈaːnãː/ <septimānam>
+	>OCCITAN: /semmˈanɔ/ <setmana> (11 changes)
+sɛptɪmˈaːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
+sɛptɪmˈanã > sɛptɪmˈana	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sɛptɪmˈana > sɛptemˈana	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sɛptemˈana > sɛptmˈana	Loss of intertonic (unstressed, word medial) vowels except /a/
+sɛptmˈana > sɛttmˈana	Simplification of consonant clusters: C1C2C3 -> C2C3, C1C2 -> C2C2
+STAGE 3: GALLO-ROMANCE
+sɛttmˈana > sɛttmˈaːna	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+sɛttmˈaːna > sɛttmˈana	Loss of Gallo-Romance vowel length
+sɛttmˈana > sɛtmˈana	De-geminate consonants
+sɛtmˈana > sɛmmˈana	Emergence of new geminate consonants from <tm>, <tn>, <tll>
+STAGE 5: OCCITAN
+sɛmmˈana > semmˈana	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
+semmˈana > semmˈanɔ	Word-final unstressed /a/ -> /ɔ/
+semmˈanɔ		Final form
 
 "SILK": /sˈeːtãː/ <sētam>
 	>OCCITAN: /sˈeðɔ/ <seda> (7 changes)

@@ -1191,11 +1191,15 @@ def OccitanoRomance(word, **kwargs):
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
+
     #/jˈe/ -> /jˈɛ/
     word.sub('jˈe', 'jˈɛ', description='/jˈe/ -> /jˈɛ/')
 
     #/ʎ/ -> /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ -> /l/ after /p, k, ɡ, f/')
+
+    # Emergence of new geminate consonants from <tm>, <tn>, <tll>
+    word.sub(r't([mnʎ])', r'\1\1', description='Emergence of new geminate consonants from <tm>, <tn>, <tll>')
 
     #/sʲ, zʲ/ -> /js, jz/
     word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ -> /js, jz/')

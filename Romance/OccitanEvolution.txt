@@ -1,4 +1,4 @@
-OCCITAN: 64.9% [187/288] (average 6.5 changes)
+OCCITAN: 64.8% [188/290] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -1585,6 +1585,26 @@ sɛðˈer > sɛðˈe	Deletion of certain word-final consonants
 sɛðˈe > seðˈe	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
 seðˈe		Final form
 
+"WEEK": /sɛptɪmˈaːnãː/ <septimānam>
+	>OCCITAN: */setmˈanɔ/ - /semmˈanɔ/ <setmana>
+sɛptɪmˈaːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
+sɛptɪmˈanã > sɛptɪmˈana	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+sɛptɪmˈana > sɛptemˈana	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sɛptemˈana > sɛptmˈana	Loss of intertonic (unstressed, word medial) vowels except /a/
+sɛptmˈana > sɛttmˈana	Simplification of consonant clusters: C1C2C3 -> C2C3, C1C2 -> C2C2
+STAGE 3: GALLO-ROMANCE
+sɛttmˈana > sɛttmˈaːna	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+sɛttmˈaːna > sɛttmˈana	Loss of Gallo-Romance vowel length
+sɛttmˈana > sɛtmˈana	De-geminate consonants
+STAGE 5: OCCITAN
+sɛtmˈana > setmˈana	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
+setmˈana > setmˈanɔ	Word-final unstressed /a/ -> /ɔ/
+setmˈanɔ		Final form
+
 "EVENING": /sˈeːrãː/ <sēram>
 	>OCCITAN: */sˈeɾɔ/ - /sˈejr/ <seir>
 sˈeːrãː		Etymon
@@ -1947,6 +1967,28 @@ njˈeːv > nˈɛːv	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ,
 nˈɛːv > nˈɛv	Loss of Gallo-Romance vowel length
 nˈɛv > nˈɛw	Word-final /v/ -> /w/
 nˈɛw		Final form
+
+"QUAIL": /kʷˈaklãː/ <*quaclam>
+	>OCCITAN: /kˈaʎɔ/ <calha> (10 changes)
+kʷˈaklãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kʷˈaklãː > kʷˈaklã	Loss of vowel length distinctions
+kʷˈaklã > kʷˈakla	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+kʷˈakla > kʷˈakʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+kʷˈakʎa > kwˈakʎa	/kʷ, ɡʷ/ -> /kw, ɡw/ before back vowels and word medially before front vowels
+STAGE 4: WESTERN ROMANCE
+kwˈakʎa > kwˈajʎa	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+kwˈajʎa > kwˈaʎa	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 5: GALLO-ROMANCE
+kwˈaʎa > kwˈaːʎa	Lengthening of vowels in stressed, open syllables
+STAGE 6: OCCITANO-ROMANCE
+kwˈaːʎa > kwˈaʎa	Loss of Gallo-Romance vowel length
+STAGE 7: OCCITAN
+kwˈaʎa > kˈaʎa	/kwa, ɡwa/ -> /ka, ɡa/
+kˈaʎa > kˈaʎɔ	Word-final unstressed /a/ -> /ɔ/
+kˈaʎɔ		Final form
 
 "ALL (PL)": /tˈoːttoːs/ <*tōttōs>
 	>OCCITAN: /tˈuts/ <tots> (4 changes)

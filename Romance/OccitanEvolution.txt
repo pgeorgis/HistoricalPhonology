@@ -1,4 +1,4 @@
-OCCITAN: 65.4% [187/286] (average 6.5 changes)
+OCCITAN: 64.9% [187/288] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -1329,6 +1329,27 @@ STAGE 6: OCCITAN
 plˈaɲʤɾe > plˈanʤɾe	Depalatalization of /ɲ/ in word-medial syllable coda
 plˈanʤɾe		Final form
 
+"PODIUM": /pˈɔdiʊ̃ː/ <podium>
+	>OCCITAN: */pɥˈɛj/ - /pɥˈɛʧ/ <puèg>
+pˈɔdiʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɔdiʊ̃ː > pˈɔdjʊ̃ː	Diphthongization: /IV, EV/ -> /jV/
+pˈɔdjʊ̃ː > pˈɔdʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
+pˈɔdʲʊ̃ː > pˈɔdʲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈɔdʲʊ > pˈɔdʲo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈɔdʲo > pˈɔjo	Palatalization: /dj~dʲ/ -> /j/
+STAGE 3: GALLO-ROMANCE
+pˈɔjo > pwˈojo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+pwˈojo > pwˈoːjo	Lengthening of vowels in stressed, open syllables
+pwˈoːjo > pwˈoːj	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+pwˈoːj > pˈɔːj	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+pˈɔːj > pˈɔj	Loss of Gallo-Romance vowel length
+STAGE 5: OCCITAN
+pˈɔj > pɥˈɛj	Diphthongization of stressed vowels before palatals
+pɥˈɛj		Final form
+
 "FIST": /pˈʊŋnʊ̃ː/ <pugnum>
 	>OCCITAN: */pˈoɲ/ - /pˈyɲ/ <punh>
 pˈʊŋnʊ̃ː		Etymon
@@ -1458,6 +1479,33 @@ STAGE 3: OCCITAN
 sˈaβla > sˈawla	/β/ -> /w/ before /l/
 sˈawla > sˈawlɔ	Word-final unstressed /a/ -> /ɔ/
 sˈawlɔ		Final form
+
+"CENTURY": /sˈae̯kʊɫʊ̃ː/ <saeculum>
+	>OCCITAN: */sjˈɛl/ - /sˈɛɡle/ <sègle>
+sˈae̯kʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈae̯kʊɫʊ̃ː > sˈɛːkʊɫʊ̃ː	Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
+sˈɛːkʊɫʊ̃ː > sˈɛkʊɫʊ̃ː	Loss of vowel length distinctions
+sˈɛkʊɫʊ̃ː > sˈɛkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ -> /l/
+sˈɛkʊlʊ̃ː > sˈɛklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+sˈɛklʊ̃ː > sˈɛklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+sˈɛklʊ > sˈɛkʎʊ	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: WESTERN ROMANCE
+sˈɛkʎʊ > sˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈɛkʎo > sˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+sˈɛjʎo > sˈɛʎo	Palatalization: /jl, jn/ -> /ʎ, ɲ/
+STAGE 4: GALLO-ROMANCE
+sˈɛʎo > sjˈeʎo	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+sjˈeʎo > sjˈeːʎo	Lengthening of vowels in stressed, open syllables
+sjˈeːʎo > sjˈeːʎ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+sjˈeːʎ > sˈɛːʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ -> /ɛ, ɔ/
+sˈɛːʎ > sˈɛʎ	Loss of Gallo-Romance vowel length
+STAGE 6: OCCITAN
+sˈɛʎ > sjˈɛʎ	Diphthongization of stressed vowels before palatals
+sjˈɛʎ > sjˈɛl	Depalatalization of /ʎ/ in syllable coda
+sjˈɛl		Final form
 
 "SAUCE": /sˈaɫsãː/ <salsam>
 	>OCCITAN: */sˈawsɔ/ - /sˈalsɔ/ <salsa>

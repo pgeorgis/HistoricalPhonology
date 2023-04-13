@@ -1176,12 +1176,25 @@ def OccitanoRomance(word, **kwargs):
 
     #Fortition: /ʝ, x, θ/ -> /ʤ, k, t/
     word.multisub(
-        patterns=['ʝ', 'x', 'θ'], 
-        repls=['ʤ', 'k', 't'], 
-        description='Fortition: /ʝ, x, θ/ -> /ʤ, k, t/'
+        patterns=['ʝ', 'x', 'θ', 'j$'], 
+        repls=['ʤ', 'k', 't', 'ʤ'], 
+        description='Fortition: /ʝ~j, x, θ/ -> /ʤ, k, t/'
     )
 
-    #/ʤ, ʧ/ -> /ʃ, ʒ/
+    #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
+    #Mid-low vowels also raise before palatalized /Cʲ/
+    word.multisub(
+        patterns=[
+            #'ˈ[eɛ](?=[jʎɲʧʤ])',
+            'ˈ[oɔ](?=[jʎɲʧʤ])'],
+        repls=[
+            #'ˈi', 
+            'ˈu'],
+        #description='Stressed mid vowels raise before palatals: /ε~e, ɔ~o/ -> /i, u/'
+        description='Stressed /ɔ~o/ raise to /u/ before palatals'
+    )
+
+    #/ʤ, ʧ/ -> /ʃ, ʒ/ in syllable onset
     word.multisub(
         patterns=[r'(^|[^ʧʤ])ʧ(?=[ˈaeɛəioɔu])', r'(^|[^ʧʤ])ʤ(?=[ˈaeɛəioɔu])'],
         repls=[r'\1ʃ', r'\1ʒ'],
@@ -1262,7 +1275,7 @@ def OccitanoRomance(word, **kwargs):
     word.sub_syl(r'ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
     #Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
 
     return word
 

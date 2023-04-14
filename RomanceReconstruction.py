@@ -230,7 +230,12 @@ def WesternRomance(word, regions=[], **kwargs):
     )
 
     #Palatalization: /dj~dʲ/ -> /j/
-    word.sub('(?<![nŋ])[d][jʲ]', 'j', description='Palatalization: /dj~dʲ/ -> /j/')
+    word.multisub(
+        patterns=['(?<![nŋw])[d][jʲ](?=(ˈ[aeɛəiɪoɔuʊ])|$)', '(?<![nŋ])[d][jʲ]'],
+        repls=['ʝ', 'j'],
+        description='Palatalization: /dj~dʲ/ -> /ʝ~j/'
+    )
+    word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ -> /j/')
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
     word.sub('(?<=[aeɛioɔu])[kɡ](?![ˈaeɛioɔurwjk]|$)', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants')
@@ -388,7 +393,7 @@ def GalloRomance(word, regions=[], **kwargs):
 
     #Fortition of /j/ -> /ʝ/ word initially, or medially when preceded by certain consonants, then -> /ʤ/
     word.multisub(
-        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', 'ʝ'],
+        patterns=['^j', '(?<=[aeɛəioɔu][rlʎjmnɲŋ])j', 'ʝ(?!$)'],
         repls=['ʝ', 'ʝ', 'ʤ'],
         description='Palatal fortition: /j/ -> /ʝ/ -> /ʤ/'
     )
@@ -1181,8 +1186,7 @@ def OccitanoRomance(word, **kwargs):
         description='Fortition: /ʝ~j, x, θ/ -> /ʤ, k, t/'
     )
 
-    #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ -> /e, e, o, i, u/
-    #Mid-low vowels also raise before palatalized /Cʲ/
+    #Vowel raising before palatals
     word.multisub(
         patterns=[
             #'ˈ[eɛ](?=[jʎɲʧʤ])',

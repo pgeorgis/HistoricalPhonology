@@ -1053,10 +1053,10 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     #Resolution of identical vowels in hiatus
     word.sub(r'([aeɛioɔu]̃?)(ˈ)?\1', r'\2\1', description='Resolution of identical vowels in hiatus')
 
-    #Resolution of unstressed vowels in hiatus: /eo/ -> /o/
+    #Resolution of other vowels in hiatus: /eo/ -> /o/
     word.multisub(
-        patterns=[r'(?<!ˈ)[ɨie](ˈ)?u', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])',],
-        repls=[r'\1u', r'\1\2', r'\1\2', r'\1j\2'],
+        patterns=[r'(?<!ˈ)[ɨie](ˈ)?([ui])', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])',],
+        repls=[r'\1\2', r'\1\2', r'\1\2', r'\1j\2'],
         description='Resolution of hiatus'
     )
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')

@@ -840,6 +840,13 @@ def Iberian2GalicianPortuguese(word, **kwargs):
         description='Nasalization of vowels before /ŋ, m/'
     )
 
+    #/ẽ, õ/ raise to /ĩ, ũ/ before syllable final /ŋ/ + velar
+    word.multisub(
+        patterns=['ẽŋ(?=[kɡ])', 'õŋ(?=[kɡ])'],
+        repls=['ĩŋ', 'ũŋ'],
+        description='/ẽ, õ/ raise to /ĩ, ũ/ before syllable final /ŋ/'
+    )
+
     #/að/ -> /aj/ in syllable coda
     #word.sub_syl('að$', 'aj', syl_type='CLOSED', description='/að/ -> /aj/ in syllable coda')
 

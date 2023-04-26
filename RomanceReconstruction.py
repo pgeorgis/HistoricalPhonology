@@ -897,6 +897,9 @@ def Iberian2GalicianPortuguese(word, **kwargs):
     #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
     word.sub(r'([aeɛioɔu]̃?[ŋnɾlzs]̪?)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals and /ŋ/')
 
+    # Consonant cluster reduction: /str/ -> /s/
+    word.sub(r'st[rɾ]', r's', description='Consonant cluster reduction')
+
     return word
 
 def GaPt2Galician(word, **kwargs):

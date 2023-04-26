@@ -983,6 +983,8 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     #Resolution of nasal vowels in hiatus
     word.multisub(
         patterns=[
+            r"ĩ(?=[aeou])", #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
+            #r"ũa", # /m/ inserted between /ũ/ and /a/: /ũa/ -> /ũma/
             r"ˈ([aeiou])̃\1", #stressed nasal followed by identical oral vowel becomes a single nasal vowel
             r"([aeiou])ˈ\1̃", #stressed nasal following identical oral vowel becomes a single nasal vowel
             r"ã[ou]", #/ão, ãu/ -> nasal diphthong /ãw̃/
@@ -990,9 +992,11 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
             r"õ[ei]", #/õe, õi/ -> nasal diphthong /õj̃/
             r'ẽ([oa])', #nasalization lost: /ẽo, ẽa/ -> /ejo, eja/
             r"([aeou])̃(ˈ?)a(?!̃)", #Ṽa -> Va 
-            r"ĩ(?=[aeou])" #nasal glide /j̃/ inserted between /ĩ/ and an oral vowel, e.g. <vinho>
+            r"ũo", # /ũo/ simplifies to /ũ/
         ],
         repls=[
+            r'ĩj̃',
+            #r'ũma',
             r"ˈ\1̃",
             r"ˈ\1̃",
             r"ãw̃",
@@ -1000,7 +1004,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
             r"õj̃",
             r'ej\1',
             r"\1\2a",
-            r'ĩj̃'
+            r'ũ',
         ],
         description='Resolution of nasal vowels in hiatus'
     )

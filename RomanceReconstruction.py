@@ -49,7 +49,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
 
     #Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
     word.multisub(
-        patterns=['(?<=[tdr])j', 'nj', 'lj'],
+        patterns=['(?<=[tdr])j', 'n+j', 'l+j'],
         repls=['ʲ', 'ɲ', 'ʎ'],
         description='Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/'
     )

@@ -277,7 +277,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('(?<!ˈ)e$', '', exception=['ʣʣ$'], description='Deletion of final unstressed /e/')
 
     #/o/ -> /u/ before nasals in closed syllables
-    word.sub_syl('o(?=[nɲŋ])', 'u', syl_type='CLOSED', description='/o/ -> /u/ before nasals in closed syllables')
+    #word.sub_syl('o(?=[nɲŋ])', 'u', syl_type='CLOSED', description='/o/ -> /u/ before nasals in closed syllables')
 
     return word
 
@@ -530,9 +530,6 @@ def IberianRomance(word, **kwargs):
     #/rʲ/ -> /jr/
     word.sub('rʲ', 'jr', description='/rʲ/ -> /jr/')
 
-    #Final /-ono/ -> /-on/ (unsure)
-    word.sub('ono$', 'on', description='Final /-ono/ -> /-on/')
-
     #Simplification of double vowels in hiatus
     word.sub(r'([aeɛioɔu])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
@@ -564,6 +561,9 @@ def IberianRomance(word, **kwargs):
 def Iberian2Spanish(word, **kwargs):
     #OLD SPANISH
     word.set_stage('Old Spanish')
+
+    #/o/ -> /u/ before nasals in closed syllables
+    word.sub_syl('ˈo(?=[nɲŋ])', 'ˈu', syl_type='CLOSED', description='/o/ -> /u/ before nasals in closed syllables')
 
     #Resolution of adjacent sibilants
     word.sub(r'([sz])([ʦʣ])', r'\2', description='Resolution of adjacent sibilants')
@@ -657,6 +657,8 @@ def Iberian2Spanish(word, **kwargs):
 
     #Syncope of word-final /e/ after intervocalic coronal continuants + /ʦ/ (but not /ʣ/ nor plosives)
     word.sub('([aeɛioɔu][ʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    #Final /-ono/ -> /-on/ (unsure: needed for <don>)
+    word.sub('ono$', 'on', description='Final /-ono/ -> /-on/')    
 
     #/f/ -> /h/ in prevocalic (+ /j/) position in early Old Spanish
     word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ -> /h/ in polysyllabic words except before /r, w/')
@@ -2519,9 +2521,6 @@ def WRomance2Venetian(word, **kwargs):
 
     # /n/ -> /ŋ/ in syllable coda
     word.sub_syl('(?<=.)n', 'ŋ', syl_type='CLOSED', description='/n/ -> /ŋ/ in syllable coda')
-
-    # /u/ -> /o/ in closed syllables before a nasal
-    word.sub_syl('u(?=[mnɲŋ])', 'o', syl_type='CLOSED', description='/u/ -> /o/ in closed syllables before a nasal')
 
     # /l/ between unstressed vowels  -> /e̯, ∅/ 
     word.multisub(

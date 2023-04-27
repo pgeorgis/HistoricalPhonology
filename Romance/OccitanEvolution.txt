@@ -1,4 +1,4 @@
-OCCITAN: 65.2% [189/290] (average 6.5 changes)
+OCCITAN: 64.8% [188/290] (average 6.5 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>OCCITAN: */kˈɔwp/ - /kˈɔp/ <còp>
@@ -1108,16 +1108,14 @@ nˈoːm > nˈom	Loss of Gallo-Romance vowel length
 nˈom		Final form
 
 "NOT": /noːn/ <nōn>
-	>OCCITAN: */ny/ - /nun/ <non>
+	>OCCITAN: */nu/ - /nun/ <non>
 noːn		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 noːn > non	Loss of vowel length distinctions
-STAGE 2: WESTERN ROMANCE
-non > nun	/o/ -> /u/ before nasals in closed syllables
-STAGE 3: OCCITAN
-nun > nyn	Fronting: /wˈu, u/ -> /ɥɛ, y/
-nyn > ny	Deletion of certain word-final consonants
-ny		Final form
+STAGE 2: OCCITAN
+non > no	Deletion of certain word-final consonants
+no > nu	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
+nu		Final form
 
 "CLOUD": /nˈuːbɛ̃ː/ <nūbem>
 	>OCCITAN: */nˈyβ/ - /nˈiw/ <niu>
@@ -1659,6 +1657,24 @@ omblˈiɡ > omblˈik	Final obstruent devoicing
 STAGE 5: OCCITAN
 omblˈik > umblˈik	Unstressed vowel reduction: /e, ɛ, o, ɔ/ -> /e, u/
 umblˈik		Final form
+
+"FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
+	>OCCITAN: */ˈoŋɡlɔ/ - /ˈuŋɡlɔ~ˈyŋɡlɔ/ <ongla~ungla>
+ˈʊŋɡʊɫãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈʊŋɡʊɫãː > ˈʊŋɡʊɫã	Loss of vowel length distinctions
+ˈʊŋɡʊɫã > ˈʊŋɡʊlã	Neutralization of /ɫ, lʲ/ -> /l/
+ˈʊŋɡʊlã > ˈʊŋɡlã	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+ˈʊŋɡlã > ˈʊŋɡla	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+ˈʊŋɡla > ˈʊŋɡʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
+STAGE 3: WESTERN ROMANCE
+ˈʊŋɡʎa > ˈoŋɡʎa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: OCCITANO-ROMANCE
+ˈoŋɡʎa > ˈoŋɡla	/ʎ/ -> /l/ after /p, k, ɡ, f/
+STAGE 5: OCCITAN
+ˈoŋɡla > ˈoŋɡlɔ	Word-final unstressed /a/ -> /ɔ/
+ˈoŋɡlɔ		Final form
 
 "ONE": /ˈuːnʊ̃ː/ <unum>
 	>OCCITAN: */ˈy/ - /ˈyn/ <un>
@@ -4866,26 +4882,6 @@ tˈuː > tˈu	Loss of Gallo-Romance vowel length
 STAGE 4: OCCITAN
 tˈu > tˈy	Fronting: /wˈu, u/ -> /ɥɛ, y/
 tˈy		Final form
-
-"FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
-	>OCCITAN: /ˈyŋɡlɔ/ <ungla> (10 changes)
-ˈʊŋɡʊɫãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈʊŋɡʊɫãː > ˈʊŋɡʊɫã	Loss of vowel length distinctions
-ˈʊŋɡʊɫã > ˈʊŋɡʊlã	Neutralization of /ɫ, lʲ/ -> /l/
-ˈʊŋɡʊlã > ˈʊŋɡlã	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-ˈʊŋɡlã > ˈʊŋɡla	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-ˈʊŋɡla > ˈʊŋɡʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
-STAGE 3: WESTERN ROMANCE
-ˈʊŋɡʎa > ˈoŋɡʎa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-ˈoŋɡʎa > ˈuŋɡʎa	/o/ -> /u/ before nasals in closed syllables
-STAGE 4: OCCITANO-ROMANCE
-ˈuŋɡʎa > ˈuŋɡla	/ʎ/ -> /l/ after /p, k, ɡ, f/
-STAGE 5: OCCITAN
-ˈuŋɡla > ˈyŋɡla	Fronting: /wˈu, u/ -> /ɥɛ, y/
-ˈyŋɡla > ˈyŋɡlɔ	Word-final unstressed /a/ -> /ɔ/
-ˈyŋɡlɔ		Final form
 
 "COW": /wˈakkãː/ <vaccam>
 	>OCCITAN: /vˈakɔ/ <vaca> (6 changes)

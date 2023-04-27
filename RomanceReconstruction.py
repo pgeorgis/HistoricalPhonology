@@ -981,6 +981,8 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
             repls=['w̃', 'j̃'], 
             description='Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels'
     )
+    # Then /õw̃/ changes to /ãw̃/
+    word.sub('õw̃', 'ãw̃')
 
     #Deletion of /ŋ/ after nasalized vowels elsewhere
     word.sub('(?<=̃)ŋ', '', description='Deletion of /ŋ/ after nasalized vowels')

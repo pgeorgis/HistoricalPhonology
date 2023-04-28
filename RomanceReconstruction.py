@@ -266,18 +266,22 @@ def WesternRomance(word, regions=[], **kwargs):
         description='Simplification of consonant clusters: C1C2C3 -> C2C3, C1C2 -> C2C2'
     )
 
-    #Word-initial epenthesis /sC/ -> /esC/
-    if 'Italy' not in regions:
-        word.sub('^(?=s[ptkf])', 'e', description='Word-initial epenthesis /sC/ -> /esC/')
-
-    #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
-    word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/') 
-
     #Final unstressed /e/ -> ∅
     word.sub('(?<!ˈ)e$', '', exception=['ʣʣ$'], description='Deletion of final unstressed /e/')
 
-    #/o/ -> /u/ before nasals in closed syllables
-    #word.sub_syl('o(?=[nɲŋ])', 'u', syl_type='CLOSED', description='/o/ -> /u/ before nasals in closed syllables')
+    # Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ -> /esC/
+    word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ -> /esC/') 
+
+    # Sound changes that occurred everywhere except Italy
+    if 'Italy' not in regions:
+        #Word-initial epenthesis /sC/ -> /esC/
+        word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ -> /esC/')
+
+        #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
+        #word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/') 
+
+        # Everywhere except Italy (Gallo-Italic, Friulian, Venetian): /o/ -> /u/ before /ŋ/
+        word.sub_syl('o(?=ŋ)', 'u', syl_type='CLOSED', description='/o/ -> /u/ before /ŋ/')
 
     return word
 

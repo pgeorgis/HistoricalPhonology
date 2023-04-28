@@ -79,7 +79,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 stˈeːlãː > stˈelã	Loss of vowel length distinctions
 stˈelã > stˈela	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-stˈela > estˈela	Word-initial epenthesis /sC/ -> /esC/
+stˈela > estˈela	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 estˈela > estˈeːla	Lengthening of vowels in stressed, open syllables
 STAGE 4: OÏL
@@ -1865,7 +1865,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 au̯skʊltˈarɛ > askʊltˈarɛ	/au̯/ reduces to /a/ in closed syllables
 STAGE 3: WESTERN ROMANCE
 askʊltˈarɛ > askoltˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-askoltˈarɛ > eskoltˈarɛ	Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
+askoltˈarɛ > eskoltˈarɛ	Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ -> /esC/
 STAGE 4: GALLO-ROMANCE
 eskoltˈarɛ > eskoltˈaːrɛ	Lengthening of vowels in stressed, open syllables
 eskoltˈaːrɛ > eskoltˈaːr	Loss of final unstressed vowels except /a/
@@ -6312,7 +6312,7 @@ skˈɔrteã > skˈɔrtjã	Diphthongization: /IV, EV/ -> /jV/
 skˈɔrtjã > skˈɔrtʲã	Coronal palatalization: /tj, dj, rj, nj, lj/ -> /tʲ, dʲ, rʲ, ɲ, ʎ/
 skˈɔrtʲã > skˈɔrtʲa	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-skˈɔrtʲa > eskˈɔrtʲa	Word-initial epenthesis /sC/ -> /esC/
+skˈɔrtʲa > eskˈɔrtʲa	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 eskˈɔrtʲa > eskˈɔrʦʲa	Second palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/
 STAGE 4: OÏL
@@ -6340,7 +6340,7 @@ skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
 skrˈibɛrɛ > skrˈiβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 skrˈiβɛrɛ > skrˈiβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-skrˈiβrɛ > eskrˈiβrɛ	Word-initial epenthesis /sC/ -> /esC/
+skrˈiβrɛ > eskrˈiβrɛ	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 eskrˈiβrɛ > eskrˈiβr	Loss of final unstressed vowels except /a/
 eskrˈiβr > eskrˈiβre	Resolve word-final clusters by inserting /e/
@@ -6532,7 +6532,7 @@ spˈikʊ̃ː > spˈikʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 spˈikʊ > spˈiko	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 spˈiko > spˈiɡo	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-spˈiɡo > espˈiɡo	Word-initial epenthesis /sC/ -> /esC/
+spˈiɡo > espˈiɡo	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 espˈiɡo > espˈiːɡo	Lengthening of vowels in stressed, open syllables
 espˈiːɡo > espˈiːɡ	Loss of final unstressed vowels except /a/
@@ -6559,7 +6559,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 spˈiːnãː > spˈinã	Loss of vowel length distinctions
 spˈinã > spˈina	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-spˈina > espˈina	Word-initial epenthesis /sC/ -> /esC/
+spˈina > espˈina	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: GALLO-ROMANCE
 espˈina > espˈiːna	Lengthening of vowels in stressed, open syllables
 STAGE 4: OÏL
@@ -6677,18 +6677,17 @@ STAGE 2: CONTINENTAL ROMANCE
 ˈʊŋɡla > ˈʊŋɡʎa	/kl, ɡl/ -> /kʎ, ɡʎ/
 STAGE 3: WESTERN ROMANCE
 ˈʊŋɡʎa > ˈoŋɡʎa	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+ˈoŋɡʎa > ˈuŋɡʎa	/o/ -> /u/ before /ŋ/
 STAGE 4: OÏL
-ˈoŋɡʎa > ˈõŋɡʎa	Vowel nasalization
+ˈuŋɡʎa > ˈũŋɡʎa	Vowel nasalization
 STAGE 5: OLD FRENCH
-ˈõŋɡʎa > ˈõŋɡʎə	Unstressed /a/ -> /ə/
-ˈõŋɡʎə > ˈõŋɡlə	/ʎ/ -> /l/ after /p, k, ɡ, f/
-STAGE 6: LATE OLD FRENCH
-ˈõŋɡlə > ˈũŋɡlə	/o/ -> /u/
-STAGE 7: MIDDLE FRENCH
+ˈũŋɡʎa > ˈũŋɡʎə	Unstressed /a/ -> /ə/
+ˈũŋɡʎə > ˈũŋɡlə	/ʎ/ -> /l/ after /p, k, ɡ, f/
+STAGE 6: MIDDLE FRENCH
 ˈũŋɡlə > ˈɔ̃ŋɡlə	/ũ/ -> /õ/ -> /ɔ̃/
 ˈɔ̃ŋɡlə > ɔ̃ŋɡlə	Loss of distinctive stress
 ɔ̃ŋɡlə > ɔ̃ɡlə	Loss of nasal consonants after nasalized vowels: /ṼN/ -> /Ṽ/
-STAGE 8: MODERN FRENCH
+STAGE 7: MODERN FRENCH
 ɔ̃ɡlə > ɔ̃ɡl	Elision of final /ə/ except after illicit consonant clusters
 ɔ̃ɡl		Final form
 

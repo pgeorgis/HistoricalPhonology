@@ -1031,7 +1031,10 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     word.sub('ã', 'ɐ̃', description='/ã/ -> /ɐ̃/')
 
     #/s̪, z̪/ merged with /s/
-    word.sub('[sz]̪', 's', description='/s̪, z̪/ merged with /s/')
+    word.multisub(
+        patterns=['s̪', 'z̪(?=ˈ)', 'z̪'], 
+        repls=['s', 'z', 's'], 
+        description='/s̪, z̪/ merged with /s, z/')
 
     #Raising and diphthongization before /ʃ, ʒ/
     word.multisub(

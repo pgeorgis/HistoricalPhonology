@@ -543,7 +543,7 @@ def IberianRomance(word, **kwargs):
             #'e(?=.ʲ)', 
             'ˈa(?=j)', #ʎɲ 
             'ˈɛ(?=j|(.ʲ))', #ʎɲ 
-            'ˈo(?=[jʎɲ]|[mpbβvsz]j)', 
+            'ˈo(?=[jʎɲ][^a]|[mpbβvsz]j)', # apparently not if next vowel is /a/ (PT vergonha vs. cunho/punho)?
             'ˈɔ(?=([mpbβvsz][jʲ])|[jʎɲʣ])'],
         repls=[
             #'i', 

@@ -2414,6 +2414,9 @@ def LdPd2Lombard(word, **kwargs):
 
     word.sub('ʦʲ', 'ʧ')
 
+    # Loss of final /r/
+    word.sub('(?<=[eɛiy])r$', '', description='Loss of final /r/')
+
     return word 
 
 def GalloItalic2Ligurian(word, **kwargs):

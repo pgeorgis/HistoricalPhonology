@@ -1,4 +1,4 @@
-GALICIAN: 58.9% [169/287] (average 5.2 changes)
+GALICIAN: 59.4% [171/288] (average 5.2 changes)
 
 "LOW": /bˈassiʊ̃ː/ <*bassium>
 	>GALICIAN: */bˈaʃʊ/ - /bˈajʃʊ/ <baixo>
@@ -1567,23 +1567,6 @@ pɾˈɛz̪ʊ > pɾˈɛs̪ʊ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
 pɾˈɛs̪ʊ > pɾˈɛθʊ	/s̪/ -> /θ/
 pɾˈɛθʊ		Final form
 
-"POINT": /pˈʊŋktʊ̃ː/ <punctum>
-	>GALICIAN: */pˈontʊ/ - /pˈuntʊ/ <punto>
-pˈʊŋktʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊŋktʊ̃ː > pˈʊntʊ̃ː	Consonant cluster reduction
-pˈʊntʊ̃ː > pˈʊntʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈʊntʊ > pˈonto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALICIAN-PORTUGUESE
-pˈonto > pˈoŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
-pˈoŋto > pˈõŋto	Nasalization of vowels before /ŋ, m/
-STAGE 4: MODERN GALICIAN
-pˈõŋto > pˈõŋtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
-pˈõŋtʊ > pˈoŋtʊ	Nasal vowels denasalize
-pˈoŋtʊ > pˈontʊ	Nasal place assimilation
-pˈontʊ		Final form
-
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>GALICIAN: */kwˈatɾʊ/ - /kˈɑtɾʊ/ <catro>
 kʷˈattuɔr		Etymon
@@ -1714,10 +1697,11 @@ sˈɑŋɐ		Final form
 sˈaːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːŋktʊ̃ː > sˈaŋktʊ̃ː	Loss of vowel length distinctions
-sˈaŋktʊ̃ː > sˈantʊ̃ː	Consonant cluster reduction
-sˈantʊ̃ː > sˈantʊ	Loss of vowel nasalization
+sˈaŋktʊ̃ː > sˈaŋtʊ̃ː	Consonant cluster reduction
+sˈaŋtʊ̃ː > sˈaŋtʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-sˈantʊ > sˈanto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈaŋtʊ > sˈaŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈaŋto > sˈanto	/ŋ/ assimilates in place to adjacent consonants
 STAGE 3: GALICIAN-PORTUGUESE
 sˈanto > sˈaŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
 sˈaŋto > sˈãŋto	Nasalization of vowels before /ŋ, m/
@@ -3353,6 +3337,29 @@ STAGE 4: MODERN GALICIAN
 ʒˈɔɣʊ > ʃˈɔɣʊ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
 ʃˈɔɣʊ		Final form
 
+"JOINED": /iˈuːŋktʊ̃ː/ <iūnctum>
+	>GALICIAN: /ʃˈuntʊ/ <xunto> (14 changes)
+iˈuːŋktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+iˈuːŋktʊ̃ː > iˈuŋktʊ̃ː	Loss of vowel length distinctions
+iˈuŋktʊ̃ː > jˈuŋktʊ̃ː	Diphthongization: /IV, EV/ -> /jV/
+jˈuŋktʊ̃ː > jˈuŋtʊ̃ː	Consonant cluster reduction
+jˈuŋtʊ̃ː > jˈuŋtʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+jˈuŋtʊ > jˈuŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+jˈuŋto > jˈunto	/ŋ/ assimilates in place to adjacent consonants
+STAGE 3: IBERO-ROMANCE
+jˈunto > ʒˈunto	Word-initial /j/ -> /ʒ/ in stressed syllables
+STAGE 4: GALICIAN-PORTUGUESE
+ʒˈunto > ʒˈuŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
+ʒˈuŋto > ʒˈũŋto	Nasalization of vowels before /ŋ, m/
+STAGE 5: MODERN GALICIAN
+ʒˈũŋto > ʒˈũŋtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+ʒˈũŋtʊ > ʒˈuŋtʊ	Nasal vowels denasalize
+ʒˈuŋtʊ > ʒˈuntʊ	Nasal place assimilation
+ʒˈuntʊ > ʃˈuntʊ	Voiced sibilants devoice: /z, ʒ/ -> /s, ʃ/
+ʃˈuntʊ		Final form
+
 "JUNE": /iˈuːniʊ̃ː/ <iūnium>
 	>GALICIAN: /ʃˈuɲʊ/ <xuño> (11 changes)
 iˈuːniʊ̃ː		Etymon
@@ -4284,6 +4291,25 @@ STAGE 5: MODERN GALICIAN
 pˈũɲo > pˈũɲʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
 pˈũɲʊ > pˈuɲʊ	Nasal vowels denasalize
 pˈuɲʊ		Final form
+
+"POINT": /pˈʊŋktʊ̃ː/ <punctum>
+	>GALICIAN: /pˈuntʊ/ <punto> (11 changes)
+pˈʊŋktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊŋktʊ̃ː > pˈʊŋtʊ̃ː	Consonant cluster reduction
+pˈʊŋtʊ̃ː > pˈʊŋtʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈʊŋtʊ > pˈoŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈoŋto > pˈuŋto	/o/ -> /u/ before /ŋ/
+pˈuŋto > pˈunto	/ŋ/ assimilates in place to adjacent consonants
+STAGE 3: GALICIAN-PORTUGUESE
+pˈunto > pˈuŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
+pˈuŋto > pˈũŋto	Nasalization of vowels before /ŋ, m/
+STAGE 4: MODERN GALICIAN
+pˈũŋto > pˈũŋtʊ	Word-final unstressed vowel reduction /e~i, o~u, a/ -> /ɪ, ʊ, ɐ/
+pˈũŋtʊ > pˈuŋtʊ	Nasal vowels denasalize
+pˈuŋtʊ > pˈuntʊ	Nasal place assimilation
+pˈuntʊ		Final form
 
 "WELL": /pˈʊteʊ̃ː/ <puteum>
 	>GALICIAN: /pˈoθʊ/ <pozo> (12 changes)

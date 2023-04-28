@@ -64,7 +64,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word.sub('tl', 'kl', description='/tl/ -> /kl/')
 
     #Consonant cluster reduction
-    word.sub(r'[nŋ][kɡ]([td])', r'n\1', description='Consonant cluster reduction')
+    word.sub(r'([nŋ])[kɡ]([td])', r'\1\2', description='Consonant cluster reduction')
 
     #Loss of final -(u/i/e)s nominative suffix
     #if word.pos != 'VERB':
@@ -272,7 +272,7 @@ def WesternRomance(word, regions=[], **kwargs):
     # Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ -> /esC/
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ -> /esC/') 
 
-    # Sound changes that occurred everywhere except Italy
+    # Sound changes that occurred everywhere except Italy (Gallo-Italic, Friulian, Venetian)
     if 'Italy' not in regions:
         #Word-initial epenthesis /sC/ -> /esC/
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ -> /esC/')
@@ -280,8 +280,15 @@ def WesternRomance(word, regions=[], **kwargs):
         #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
         #word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/') 
 
-        # Everywhere except Italy (Gallo-Italic, Friulian, Venetian): /o/ -> /u/ before /ŋ/
+        # /o/ -> /u/ before /ŋ/
         word.sub_syl('o(?=ŋ)', 'u', syl_type='CLOSED', description='/o/ -> /u/ before /ŋ/')
+        
+        # Then /ŋ/ can assimilate in place to adjacent consonants
+        word.multisub(
+            patterns=['ŋ(?=[ʦʣʧʤʃʒʎɲ]|.ʲ)', 'ŋ(?=[tdszrln])', 'ŋ(?=[pbfvm])'],
+            repls=['ɲ', 'n', 'm'],
+            description='/ŋ/ assimilates in place to adjacent consonants'
+            )
 
     return word
 
@@ -1756,6 +1763,9 @@ def Oil(word, **kwargs):
     #/ɡ/ -> /ɣ/ between high(-mid) front vowels
     word.sub('(?<=[iyeɛ])ɡ(?=ˈ?[iyeɛ])', 'ɣ', description='/ɡ/ -> /ɣ/ between high(-mid) front vowels')
 
+    #/u/ -> /uj/ before /NC/ (needed for <point> but unsure still)
+    word.sub('u(?=[mnɲŋ][^ˈaeɛəioɔuy]($|[ˈaeɛəioɔuy]))', 'uj', description='/u/ -> /uj/ before /NC/')
+
     #Vowel nasalization (all rules not yet here)
     word.multisub(
         patterns=[
@@ -2544,6 +2554,13 @@ def ItaloDalmatian(word, **kwargs):
     
     word.set_stage('Italo-Dalmatian')
 
+    # /ŋ/ assimilates in place to adjacent consonants
+    word.multisub(
+        patterns=['ŋ(?=[ʦʣʧʤʃʒʎ]|.ʲ)', 'ŋ(?=[tdszrl])', 'ŋ(?=[pbfv])'],
+        repls=['ɲ', 'n', 'm'],
+        description='/ŋ/ assimilates in place to adjacent consonants'
+        )
+
     #Verbal endings in /-s/ shift to /-i/
     if word.pos == 'VERB':
         word.sub('[aeɛiɪ]s$', 'i', description='Verbal endings in /-Vs/ shift to /-i/')
@@ -3121,6 +3138,13 @@ def ERomance2Romanian(word, **kwargs):
 
 def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     word.set_stage('Sardinian')
+
+    # /ŋ/ assimilates in place to adjacent consonants
+    word.multisub(
+        patterns=['ŋ(?=[ʦʣʧʤʃʒʎ]|.ʲ)', 'ŋ(?=[tdszrl])', 'ŋ(?=[pbfv])'],
+        repls=['ɲ', 'n', 'm'],
+        description='/ŋ/ assimilates in place to adjacent consonants'
+        )
 
     #Campidanese dialect only:
     if dialect == 'CAMPIDANESE':

@@ -1,4 +1,4 @@
-PORTUGUESE: 73.8% [222/301] (average 5.8 changes)
+PORTUGUESE: 73.5% [222/302] (average 5.8 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>PORTUGUESE: */ɐɾsˈilɐ/ - /ɐɾʒˈilɐ/ <argila>
@@ -1173,6 +1173,24 @@ STAGE 5: OLD PORTUGUESE
 pɾˈɛz̪o > pɾˈɛso	/s̪, z̪/ merged with /s/
 pɾˈɛso > pɾˈɛsu	Final unstressed vowel reduction
 pɾˈɛsu		Final form
+
+"POINT": /pˈʊŋktʊ̃ː/ <punctum>
+	>PORTUGUESE: */pˈũtu/ - /pˈõtu/ <ponto>
+pˈʊŋktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊŋktʊ̃ː > pˈʊŋtʊ̃ː	Consonant cluster reduction
+pˈʊŋtʊ̃ː > pˈʊŋtʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈʊŋtʊ > pˈoŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+pˈoŋto > pˈuŋto	/o/ -> /u/ before /ŋ/
+pˈuŋto > pˈunto	/ŋ/ assimilates in place to adjacent consonants
+STAGE 3: GALICIAN-PORTUGUESE
+pˈunto > pˈuŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
+pˈuŋto > pˈũŋto	Nasalization of vowels before /ŋ, m/
+STAGE 4: OLD PORTUGUESE
+pˈũŋto > pˈũto	Deletion of /ŋ/ after nasalized vowels
+pˈũto > pˈũtu	Final unstressed vowel reduction
+pˈũtu		Final form
 
 "WHO": /kʷˈɛ̃ː/ <quem>
 	>PORTUGUESE: */kˈɛ/ - /kˈɐ̃j̃/ <quem>
@@ -3468,6 +3486,27 @@ STAGE 4: OLD PORTUGUESE
 ʒˈoɣo > ʒˈoɣu	Final unstressed vowel reduction
 ʒˈoɣu		Final form
 
+"JOINED": /iˈuːŋktʊ̃ː/ <iūnctum>
+	>PORTUGUESE: /ʒˈũtu/ <junto> (12 changes)
+iˈuːŋktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+iˈuːŋktʊ̃ː > iˈuŋktʊ̃ː	Loss of vowel length distinctions
+iˈuŋktʊ̃ː > jˈuŋktʊ̃ː	Diphthongization: /IV, EV/ -> /jV/
+jˈuŋktʊ̃ː > jˈuŋtʊ̃ː	Consonant cluster reduction
+jˈuŋtʊ̃ː > jˈuŋtʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+jˈuŋtʊ > jˈuŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+jˈuŋto > jˈunto	/ŋ/ assimilates in place to adjacent consonants
+STAGE 3: IBERO-ROMANCE
+jˈunto > ʒˈunto	Word-initial /j/ -> /ʒ/ in stressed syllables
+STAGE 4: GALICIAN-PORTUGUESE
+ʒˈunto > ʒˈuŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
+ʒˈuŋto > ʒˈũŋto	Nasalization of vowels before /ŋ, m/
+STAGE 5: OLD PORTUGUESE
+ʒˈũŋto > ʒˈũto	Deletion of /ŋ/ after nasalized vowels
+ʒˈũto > ʒˈũtu	Final unstressed vowel reduction
+ʒˈũtu		Final form
+
 "JUNE": /iˈuːniʊ̃ː/ <iūnium>
 	>PORTUGUESE: /ʒˈuɲu/ <junho> (10 changes)
 iˈuːniʊ̃ː		Etymon
@@ -4586,22 +4625,6 @@ STAGE 6: EUROPEAN PORTUGUESE
 pˈũɲu > pˈuɲu	Nasal vowels in open syllables denasalize
 pˈuɲu		Final form
 
-"POINT": /pˈʊŋktʊ̃ː/ <punctum>
-	>PORTUGUESE: /pˈõtu/ <ponto> (8 changes)
-pˈʊŋktʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊŋktʊ̃ː > pˈʊntʊ̃ː	Consonant cluster reduction
-pˈʊntʊ̃ː > pˈʊntʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈʊntʊ > pˈonto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-STAGE 3: GALICIAN-PORTUGUESE
-pˈonto > pˈoŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
-pˈoŋto > pˈõŋto	Nasalization of vowels before /ŋ, m/
-STAGE 4: OLD PORTUGUESE
-pˈõŋto > pˈõto	Deletion of /ŋ/ after nasalized vowels
-pˈõto > pˈõtu	Final unstressed vowel reduction
-pˈõtu		Final form
-
 "WELL": /pˈʊteʊ̃ː/ <puteum>
 	>PORTUGUESE: /pˈosu/ <poço> (11 changes)
 pˈʊteʊ̃ː		Etymon
@@ -4776,14 +4799,15 @@ sˈã > sˈɐ̃	/ã/ -> /ɐ̃/
 sˈɐ̃		Final form
 
 "SACRED": /sˈaːŋktʊ̃ː/ <sānctum>
-	>PORTUGUESE: /sˈɐ̃tu/ <santo> (10 changes)
+	>PORTUGUESE: /sˈɐ̃tu/ <santo> (11 changes)
 sˈaːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːŋktʊ̃ː > sˈaŋktʊ̃ː	Loss of vowel length distinctions
-sˈaŋktʊ̃ː > sˈantʊ̃ː	Consonant cluster reduction
-sˈantʊ̃ː > sˈantʊ	Loss of vowel nasalization
+sˈaŋktʊ̃ː > sˈaŋtʊ̃ː	Consonant cluster reduction
+sˈaŋtʊ̃ː > sˈaŋtʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
-sˈantʊ > sˈanto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈaŋtʊ > sˈaŋto	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+sˈaŋto > sˈanto	/ŋ/ assimilates in place to adjacent consonants
 STAGE 3: GALICIAN-PORTUGUESE
 sˈanto > sˈaŋto	/m, n/ -> /ŋ/ intervocalically and in syllable coda
 sˈaŋto > sˈãŋto	Nasalization of vowels before /ŋ, m/

@@ -1,0 +1,386 @@
+from collections import defaultdict
+import argparse, os, re
+from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
+
+def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
+
+    original = form[:]
+    voicing_dict = {devoice_dict[p]:p for p in devoice_dict}
+    all_voiced = devoice_dict.keys()
+    voiced_str = ''.join(all_voiced)
+    all_voiceless = devoice_dict.values()
+    voiceless_str = ''.join(all_voiceless)
+
+    # Voiced C1, voiceless C2
+    for voiced, voiceless in devoice_dict.items():
+        form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
+
+    # Voiceless C1, voiced C2
+    for voiceless, voiced in voicing_dict.items():
+        form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
+
+    # Cancel the assimilationn if it results in an illegal sequence
+    for exc in exception:
+        if re.search(exc, form):
+            if not re.search(exc, original):
+                return original
+
+    if verbose and form != original:
+        print(f'Applying rule: /{original}/ -> /{form}/')
+    
+    return form
+
+
+def toNorthGermanic(word, pos='', regions=[], **kwargs):
+    word = Word(word, pos=pos)
+    word.set_stage('North Germanic')
+
+    return word
+
+def toOldNorse(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Norse')
+
+    return word
+
+def toEScandinavian(word, pos='', regions=[], **kwargs):
+    word.set_stage('East Scandinavian')
+
+    return word
+
+def toDanish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Danish')
+
+    return word
+
+def toSwedish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Swedish')
+
+    return word
+
+def toWScandinavian(word, pos='', regions=[], **kwargs):
+    word = Word(word, pos=pos)
+    word.set_stage('West Scandinavian')
+
+    return word
+
+def toNorwegian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Norwegian')
+
+    return word
+
+def toFaroese(word, pos='', regions=[], **kwargs):
+    word.set_stage('Faroese')
+
+    return word
+
+def toIcelandic(word, pos='', regions=[], **kwargs):
+    word.set_stage('Icelandic')
+
+    return word
+
+def toWestGermanic(word, pos='', regions=[], **kwargs):
+    word = Word(word, pos=pos)
+    word.set_stage('West Germanic')
+
+    return word
+
+def toIngvaeonic(word, pos='', regions=[], **kwargs):
+    word.set_stage('North Sea Germanic')
+
+    return word
+
+def toLowGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Low German')
+
+    return word
+
+def toFrisian(word, pos='', regions=[], **kwargs):
+    word.set_stage('West Frisian')
+
+    return word
+
+def toOldEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old English')
+
+    return word
+
+def toMiddleEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Middle English')
+
+    return word
+
+def toModernEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Modern English')
+
+    return word
+
+def toBritishEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('British English')
+
+    return word
+
+def toAmericanEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('American English')
+
+    return word
+
+def toScots(word, pos='', regions=[], **kwargs):
+    word.set_stage('Scots')
+
+    return word
+
+def toOldDutch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Dutch')
+
+    return word
+
+def toModernDutch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Dutch')
+
+    return word
+
+def toAfrikaans(word, pos='', regions=[], **kwargs):
+    word.set_stage('Afrikaans')
+
+    return word
+
+def toHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old High German')
+
+    return word
+
+def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Middle High German')
+
+    return word
+
+def toStandardGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Standard German')
+
+    return word
+
+def toYiddish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Yiddish')
+
+    return word
+
+def toSwissGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Swiss German')
+
+    return word
+
+def toLuxembourgish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Luxembourgish')
+
+    return word
+
+# Define lects
+OldNorse = Lect(
+    name = "Old Norse",
+    innovations = [toNorthGermanic, toOldNorse]
+)
+
+Swedish = Lect(
+    name = "Swedish",
+    ancestor = OldNorse,
+    innovations = [toEScandinavian, toSwedish]   
+)
+
+Danish = Lect(
+    name = "Danish",
+    ancestor = OldNorse,
+    innovations = [toEScandinavian, toDanish]   
+)
+
+Bokmal = Lect(
+    name = "Bokmål",
+    ancestor = OldNorse,
+    innovations = [toEScandinavian, toNorwegian]   
+)
+
+Nynorsk = Lect(
+    name = "Nynorsk",
+    ancestor = OldNorse,
+    innovations = [toWScandinavian, toNorwegian]   
+)
+
+Faroese = Lect(
+    name = "Faroese",
+    ancestor = OldNorse,
+    innovations = [toWScandinavian, toFaroese]   
+)
+
+Icelandic = Lect(
+    name = "Icelandic",
+    ancestor = OldNorse,
+    innovations = [toWScandinavian, toIcelandic]   
+)
+
+OldHighGerman = Lect(
+    name = "Old High German",
+    innovations = [toWestGermanic, toHighGerman]
+)
+
+MiddleHighGerman = Lect(
+    name = "Middle High German",
+    ancestor = OldHighGerman,
+    innovations = [toMiddleHighGerman]
+)
+
+StandardGerman = Lect(
+    name = "Standard German",
+    ancestor = MiddleHighGerman,
+    innovations = [toStandardGerman]
+)
+
+SwissGerman = Lect(
+    name = "Swiss German",
+    ancestor = MiddleHighGerman,
+    innovations = [toSwissGerman]
+)
+
+Yiddish = Lect(
+    name = "Yiddish",
+    ancestor = MiddleHighGerman,
+    innovations = [toYiddish]
+)
+
+Luxembourgish = Lect(
+    name = "Luxembourgish",
+    ancestor = MiddleHighGerman,
+    innovations = [toLuxembourgish]
+)
+
+OldDutch = Lect(
+    name = "Old Dutch",
+    innovations = [toWestGermanic, toOldDutch]
+)
+
+Dutch = Lect(
+    name = "Dutch",
+    ancestor = OldDutch,
+    innovations = [toModernDutch]
+)
+
+Afrikaans = Lect(
+    name = "Afrikaans",
+    ancestor = OldDutch,
+    innovations = [toAfrikaans]
+)
+
+WestFrisian = Lect(
+    name = "West Frisian",
+    innovations = [toWestGermanic, toIngvaeonic, toFrisian]
+)
+
+LowGerman = Lect(
+    name = "Low German",
+    innovations = [toWestGermanic, toIngvaeonic, toFrisian]
+)
+
+OldEnglish = Lect(
+    name = "Old English",
+    innovations = [toWestGermanic, toIngvaeonic, toOldEnglish]
+)
+
+Scots = Lect(
+    name = "Scots",
+    ancestor = OldEnglish,
+    innovations = [toScots]
+)
+
+MiddleEnglish = Lect(
+    name = "British English",
+    ancestor = OldEnglish,
+    innovations = [toMiddleEnglish]
+)
+
+BritishEnglish = Lect(
+    name = "British English",
+    ancestor = MiddleEnglish,
+    innovations = [toModernEnglish, toBritishEnglish]
+)
+
+AmericanEnglish = Lect(
+    name = "American English",
+    ancestor = MiddleEnglish,
+    innovations = [toModernEnglish, toAmericanEnglish]
+)
+
+if __name__ == "__main__":
+
+    parser = argparse.ArgumentParser(description='')
+    parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-f','--file', default='Germanic/GermanicReconstruction.csv', help='Reconstruction input file')
+    parser.add_argument('-a','--ancestor', default='Proto-Germanic', help='Ancestral variety')
+    parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False)
+    args = parser.parse_args()
+
+    lang_functions = {
+        'Icelandic':Icelandic,
+        'Faroese':Faroese,
+        'Norwegian Nynorsk':Nynorsk,
+        'Norwegian Bokmål':Bokmal,
+        'Danish':Danish,
+        'Swedish':Swedish,
+        'Old English':OldEnglish,
+        'English':BritishEnglish,
+        'American English':AmericanEnglish,
+        'Scots':Scots,
+        'Frisian':WestFrisian,
+        'Low German':LowGerman,
+        'Dutch':Dutch,
+        'Afrikaans':Afrikaans,
+        'German':StandardGerman,
+        'Yiddish':Yiddish,
+        'Swiss German':SwissGerman,
+        'Luxembourgish':Luxembourgish,
+    }
+
+    # Reconstruct all available languages by default
+    if args.langs is None:
+        langs = list(lang_functions.keys())
+    else:
+        langs = args.langs
+
+    if args.words is not None:
+        for word in args.words:
+            for lang in langs:
+                s = ''
+                func = lang_functions[lang].reflex
+                if type(func) == tuple:
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                reflex = func(word, **kwargs)
+                l1 = f'{args.ancestor} /{word}/' 
+                l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
+                s += '\n\n' + l1 + '\n' + l2
+                changes = reflex.trace_changes()
+                s += '\n' + changes
+                print(s)
+            print('\n')
+        exit()
+
+
+    if 'test' in args.do:
+        test_data = load_reconstruction_file(args.file, args.ancestor.upper(), sep=args.sep)
+
+
+        for lang in langs:
+            #lang = lang.upper()
+            try:
+                func = lang_functions[lang].reflex
+                if isinstance(func, tuple):
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Germanic/{lang_name}Evolution.txt', **kwargs)
+            except KeyError:
+                raise KeyError(f'Variety "{lang}" not found in {args.file}')

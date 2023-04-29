@@ -59,7 +59,6 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     return word
 
 def toWScandinavian(word, pos='', regions=[], **kwargs):
-    word = Word(word, pos=pos)
     word.set_stage('West Scandinavian')
 
     return word

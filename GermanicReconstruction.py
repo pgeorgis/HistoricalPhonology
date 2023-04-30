@@ -228,7 +228,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         )
 
     # High German consonant shift: Phase 3 (~8-9th century)
-    word.sub('d', 't', description='High German consonant shift: /t/ -> /d/')
+    word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
     # /b, ɡ/ -> /p, k/ occurs only in geminates except in Upper German
     if 'Upper German' in regions:
         word.multisub(
@@ -290,6 +290,12 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
+
+    # /r/ -> /ʀ/
+    word.sub('r', 'ʀ')
+
+    # /ɑ/ -> /a/
+    word.sub('ɑ', 'a')
 
     return word
 

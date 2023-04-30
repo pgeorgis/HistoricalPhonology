@@ -105,6 +105,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Then merged with voiced sonorants
     word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
 
+    # /z/ -> /r/
+    word.sub('z', 'r')
+
     return word
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):

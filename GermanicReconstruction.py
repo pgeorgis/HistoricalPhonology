@@ -227,6 +227,21 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             description='Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant'
         )
 
+    # High German consonant shift: Phase 3 (~8-9th century)
+    word.sub('d', 't', description='High German consonant shift: /t/ -> /d/')
+    # /b, ɡ/ -> /p, k/ occurs only in geminates except in Upper German
+    if 'Upper German' in regions:
+        word.multisub(
+            patterns=['b', 'ɡ'], 
+            repls=['p', 'k'],
+            description='High German consonant shift: /b, ɡ/ -> /p, k/')
+    else:
+        word.multisub(
+            patterns=['bb', 'ɡɡ'], 
+            repls=['pp', 'kk'],
+            description='High German consonant shift: /b, ɡ/ -> /p, k/')
+
+
     # /β/ -> /b/ intervocalically and after /l/
     word.sub(f'([{vowels}l]ː̯?)β', r'\1b', description='/β/ -> /b/ intervocalically and after /l/')
     

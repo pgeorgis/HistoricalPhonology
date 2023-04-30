@@ -452,7 +452,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     word.sub('r', 'ʁ')
 
     # Postvocalic /ʁ/ is vocalized to /ɐ̯/
-    word.sub(rf'([{vowels}]ː̯?)ʁ', r'\1ɐ̯', description='Postvocalic /ʁ/ is vocalized to /ɐ̯/')
+    word.sub(rf'([{vowels}][ː̯]?)ʁ', r'\1ɐ̯', description='Postvocalic /ʁ/ is vocalized to /ɐ̯/')
 
     return word
 

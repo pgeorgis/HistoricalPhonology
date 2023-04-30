@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
+from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, vowels, consonants, obstruents
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 
@@ -35,6 +35,9 @@ def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[],
 def toNorthGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('North Germanic')
+
+    # /z/ -> /r/
+    word.sub('z', 'r', description='/z/ -> /r/')
 
     return word
 
@@ -82,6 +85,23 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('West Germanic')
 
+    # Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
+    word.sub(f'((ɑ?z)|((?<![nx{vowels}̯ː])s)|ɑ̃)$', '', description='Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes')
+
+    # /x/ -> /h/ except before obstruents
+    word.sub(f'x(?![{obstruents}])', 'h')
+
+    # /ɸ/ -> /f/
+    word.sub('ɸ', 'f')
+
+    # /ð/ -> /d/
+    word.sub('ð', 'd')
+
+    # /hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+    word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/')
+    # Then merged with voiced sonorants
+    word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
+
     return word
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):
@@ -90,17 +110,46 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
     return word
 
 def toLowGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Saxon')
+
+    # /θ/ -> /d/
+    word.sub('θ', 'd')
+
     word.set_stage('Low German')
+
+
+    return word
+
+def toAngloFrisian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Anglo-Frisian')
+
+    # /ɣ/ palatalizes to /j/ adjacent to front vowels
+    word.multisub(
+        patterns=[r'([eɛiɪyʏ]̯?ː?)ɣ', r'ɣ([eɛiɪyʏ])'],
+        repls=[r'\1j', r'j'],
+        description='/ɣ/ palatalizes to /j/ adjacent to front vowels'
+    )
 
     return word
 
 def toFrisian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Frisian')
+
+    # /θ/ -> /d/
+    word.sub('θ', 'd')
+
     word.set_stage('West Frisian')
 
     return word
 
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
+
+    # /sk/ -> /ʃ/
+    word.sub('sk', 'ʃ')
+
+    # /ɣ/ -> /ɡ/ in all positions, ~10th century
+    word.sub('ɣ', 'ɡ')
 
     return word
 
@@ -132,6 +181,9 @@ def toScots(word, pos='', regions=[], **kwargs):
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
+    # /θ/ -> /d/
+    word.sub('θ', 'd')
+
     return word
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
@@ -147,20 +199,82 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
+    # High German consonant shift: Phase 1
+    # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives 
+    # except in word-final position where they were shortened and merged with the existing single consonants
+    word.multisub(
+        patterns=[
+        rf'([{vowels}]̯?ː?)p(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)p(?=$)',
+        rf'([{vowels}]̯?ː?)t(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)t(?=$)',
+        rf'([{vowels}]̯?ː?)k(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)k(?=$)'],
+        repls=[r'\1ff', r'\1f', r'\1s̻s̻', r'\1s̻', r'\1xx', r'\1x'],
+        description='High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/'
+    )
+
+    # High German consonant shift: Phase 2 (by 8th century)
+    word.multisub(
+        patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
+        repls=['p͡f', 'p͡f', 'p͡f', 'ʦ', 'ʦ', 'ʦ'],
+        description='High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
+    )
+    if 'Upper German' in regions:
+        word.multisub(
+            patterns=['kk', '^k', '(?<=[lrmnŋ])k'],
+            repls=['k͡x', 'k͡x', 'k͡x'],
+            description='Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant'
+        )
+
+    # /β/ -> /b/ intervocalically and after /l/
+    word.sub(f'([{vowels}l]ː̯?)β', r'\1b', description='/β/ -> /b/ intervocalically and after /l/')
+    
+    # /ɣ/ -> /ɡ/ in all positions
+    word.sub('ɣ', 'ɡ')
+
+    # /sk/ -> /ʃ/ in all positions
+    word.sub('sk', 'ʃ')
+
+    # /θ/ -> /d/
+    word.sub('θ', 'd')
+
     return word
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
+
+    # /s̻/ merged with /s/
+    word.sub('s̻', 's', description='/s̻/ merged with /s/')
 
     return word
 
 def toStandardGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Standard German')
 
+    # Final devoicing
+    word.set_rule(
+        func=finalDevoicing, 
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+        #devoice_dict=defaultdict(lambda x: x+'̥'),
+        description='Final obstruent devoicing')
+
+    # /ɑ/ -> /a/
+    word.sub('ɑ', 'a')
+
+    # /r/ -> /ʁ/
+    word.sub('r', 'ʁ')
+
+    # Postvocalic /ʁ/ is vocalized to /ɐ̯/
+    word.sub(rf'([{vowels}]ː̯?)ʁ', r'\1ɐ̯', description='Postvocalic /ʁ/ is vocalized to /ɐ̯/')
+
     return word
 
 def toYiddish(word, pos='', regions=[], **kwargs):
     word.set_stage('Yiddish')
+
+    # /p͡f/ simplified to /f/
+    word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
 
     return word
 
@@ -173,6 +287,9 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
 
     return word
+
+# Define regions
+UpperGerman = Region(name='Upper German')
 
 # Define lects
 OldNorse = Lect(
@@ -218,7 +335,7 @@ Icelandic = Lect(
 
 OldHighGerman = Lect(
     name = "Old High German",
-    innovations = [toWestGermanic, toHighGerman]
+    innovations = [toWestGermanic, toHighGerman],
 )
 
 MiddleHighGerman = Lect(
@@ -236,7 +353,8 @@ StandardGerman = Lect(
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
-    innovations = [toSwissGerman]
+    innovations = [toSwissGerman],
+    regions = [UpperGerman]
 )
 
 Yiddish = Lect(
@@ -268,19 +386,19 @@ Afrikaans = Lect(
     innovations = [toAfrikaans]
 )
 
-WestFrisian = Lect(
-    name = "West Frisian",
-    innovations = [toWestGermanic, toIngvaeonic, toFrisian]
-)
-
 LowGerman = Lect(
     name = "Low German",
     innovations = [toWestGermanic, toIngvaeonic, toFrisian]
 )
 
+WestFrisian = Lect(
+    name = "West Frisian",
+    innovations = [toWestGermanic, toIngvaeonic, toAngloFrisian, toFrisian]
+)
+
 OldEnglish = Lect(
     name = "Old English",
-    innovations = [toWestGermanic, toIngvaeonic, toOldEnglish]
+    innovations = [toWestGermanic, toIngvaeonic, toAngloFrisian, toOldEnglish]
 )
 
 Scots = Lect(

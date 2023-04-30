@@ -4,7 +4,9 @@ from more_itertools import consecutive_groups
 import random
 
 sys.path.insert(0, '../PhonSim/')
-from phonSim import normalize_ipa_ch, phone_id, is_vowel, is_glide, segment_ipa, get_sonority, vowels
+from phonSim import normalize_ipa_ch, phone_id, is_vowel, is_glide, segment_ipa, get_sonority
+from phonSim import vowels, consonants, plosive, affricate, fricative, nasals, liquids, rhotic, approximants, glides, tonemes
+obstruents = set(plosive + affricate + fricative)
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):

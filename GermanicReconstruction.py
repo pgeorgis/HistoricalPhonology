@@ -89,8 +89,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('West Germanic')
 
+    # Loss of word-final /z/
+    word.sub('ɑ?z$', '', description='Loss of /-(ɑ)z/ suffix')
     # Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-    word.sub(f'((ɑ?z)|((?<![nx{vowels}̯ː])s)|ɑ̃)$', '', description='Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes')
+    #word.sub(f'((ɑ?z)|((?<![nx{vowels}̯ː])s)|ɑ̃)$', '', description='Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes')
 
     # /x/ -> /h/ except before obstruents
     word.sub(f'x(?![{obstruents}])', 'h', description='/x/ -> /h/ except before obstruents')
@@ -137,12 +139,23 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
     # with nasalization and compensatory lengthening of the preceding vowel
     word.sub(fr'ː?[{nasals}]([{fricative}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
-    # /ɑ̃/ merged with /õ/
-    word.sub('ɑ̃ː', 'õː', description='/ɑ̃ː/ merged with /õː/')
-
     # Anglo-Frisian "brightening" of /ɑ/ -> /æ/
-    # unless followed by a geminate, by a back vowel in the next syllable, or in certain other cases
-    word.sub(rf'ɑ(?!([{consonants}]*[oɔuʊ])|.̯)', 'æ', exception=[rf'æ([{consonants}])\1'], description='Anglo-Frisian brightening: /ɑ/ -> /æ/')
+    # unless followed by a geminate, by a back vowel in the next syllable, or a nasal
+    word.multisub(
+        patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])', r'ɑː(?!w|.̯)'], 
+        repls=['æ', 'æː'], 
+        exception=[rf'æ([{consonants}])\1'], 
+        description='Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/')
+
+    # /ɑ̃ː, ɑːN/ merged with /õː, oːN/
+    word.multisub(
+        patterns=['ɑ̃ː', r'ɑː([mnŋ])'], 
+        repls=['õː', r'oː\1'], 
+        description='/ɑ̃ː, ɑːN/ merged with /õː, oːN/')
+    
+    # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
+    # This must follow Anglo-Frisian brightening because these vowels condition it in some words
+    word.sub('(æ|ɑ̃?)$', '', description='Loss of word-final /æ/, /ɑ/ and /ɑ̃/')
 
     # /ɣ/ palatalizes to /j/ adjacent to front vowels
     word.multisub(
@@ -168,6 +181,16 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # Denasalization of vowels
     word.sub('̃', '', description='Vowel denasalization')
+
+    # "Breaking" (diphthongization) of (stressed?) front vowels before /r, l, x, w/
+    word.sub(r'(ˈ[æeɛiɪyʏ]ː?)(?=[rlxw])', r'\1u̯', description='"Breaking" (diphthongization) of front vowels before /r, l, x, w/')
+
+    # Diphthong height harmonization
+    word.multisub(
+        patterns=[r'ɑ(ː)?u̯', r'(æː?)u̯', r'[eɛ](ː)?u̯'], #iu-iy?
+        repls=[r'æ\1u̯', r'\1ɑ̯', r'e\1o̯'],
+        description='Diphthong height harmonization'
+    )
 
     # /sk/ -> /ʃ/
     word.sub('sk', 'ʃ')

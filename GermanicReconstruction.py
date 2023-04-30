@@ -194,6 +194,9 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 def toAfrikaans(word, pos='', regions=[], **kwargs):
     word.set_stage('Afrikaans')
 
+    # /ɣ, x/ merged to /χ/
+    word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')
+
     return word
 
 def toHighGerman(word, pos='', regions=[], **kwargs):

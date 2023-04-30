@@ -187,8 +187,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # Diphthong height harmonization
     word.multisub(
-        patterns=[r'ɑ(ː)?u̯', r'(æː?)u̯', r'[eɛ](ː)?u̯'], #iu-iy?
-        repls=[r'æ\1u̯', r'\1ɑ̯', r'e\1o̯'],
+        patterns=[r'ɑ(ː)?u̯', r'(æː?)u̯', r'[eɛ](ː)?u̯', r'ɑ(ː)?i̯', r'ɑ(ː)?æ̯'], #iu-iy?
+        repls=[r'æ\1u̯', r'\1ɑ̯', r'e\1o̯', r'ɑ\1æ̯', r'ɑː'],
         description='Diphthong height harmonization'
     )
 

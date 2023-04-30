@@ -89,7 +89,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(f'((ɑ?z)|((?<![nx{vowels}̯ː])s)|ɑ̃)$', '', description='Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes')
 
     # /x/ -> /h/ except before obstruents
-    word.sub(f'x(?![{obstruents}])', 'h')
+    word.sub(f'x(?![{obstruents}])', 'h', description='/x/ -> /h/ except before obstruents')
 
     # /ɸ/ -> /f/
     word.sub('ɸ', 'f')

@@ -79,6 +79,9 @@ def toFaroese(word, pos='', regions=[], **kwargs):
 def toIcelandic(word, pos='', regions=[], **kwargs):
     word.set_stage('Icelandic')
 
+    # /r/ is devoiced word-finally
+    word.sub('r$', 'r̥', description='/r/ is devoiced word-finally')
+
     return word
 
 def toWestGermanic(word, pos='', regions=[], **kwargs):
@@ -125,9 +128,9 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # /ɣ/ palatalizes to /j/ adjacent to front vowels
     word.multisub(
-        patterns=[r'([eɛiɪyʏ]̯?ː?)ɣ', r'ɣ([eɛiɪyʏ])'],
-        repls=[r'\1j', r'j'],
-        description='/ɣ/ palatalizes to /j/ adjacent to front vowels'
+        patterns=[r'([eɛiɪyʏ]̯?ː?)ɣ', r'ɣ(?=ˈ?[eɛiɪyʏ])'],
+        repls=[r'\1ʝ', r'ʝ'],
+        description='/ɣ/ palatalizes to /ʝ/ adjacent to front vowels'
     )
 
     return word
@@ -156,20 +159,93 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
 
+    word.set_stage('Late Middle English') # (c. 1400)
+
+    # Great Vowel Shift, stage 1: c.1400-1500
+    word.multisub(
+        patterns=['iː(?!.̯)', 'eː(?!.̯)', 'ɛː(?!.̯)', 'aː(?!.̯)', 'æj', 'uː(?!.̯)', 'oː(?!.̯)', 'ɔu̯', 'ɑu̯', '[ei]u̯', 'ɛu̯'],
+        repls=['iɪ̯', 'iː', 'eː', 'æː', 'æːi̯', 'ʊu̯', 'uː', 'ou̯', 'ɔːʊ̯', 'i̯uː', 'eːu̯'],
+        description='Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ -> /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/'
+    )
+
     return word
 
 def toModernEnglish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Early Modern English')
+
+    # Great Vowel Shift, stage 2: c.1500-1550
+    word.multisub(
+        patterns=['æːi̯', 'ɔː(?!.̯)', 'eːu̯'],
+        repls=['ɛːi̯', 'oː', 'iu̯'],
+        description='Great Vowel Shift (c.1500-1550): /æːi̯, ɔː, eːu̯/ -> /ɛːi̯, oː, iu̯/'
+    )
+
+    # Great Vowel Shift, stage 3: c.1550-1600
+    word.multisub(
+        patterns=['æː(?!.̯)', 'ɛːi̯', 'ʊu̯', 'ɔːʊ̯', 'iu̯', 'a(?!.̯|ː)', 'o(?!.̯|ː)', 'ʊ(?!̯|ː)'],
+        repls=['ɛː', 'ɛː', 'əu̯', 'ɔː', 'i̯uː', 'æ', 'ɔ', 'ɤ'],
+        description='Great Vowel Shift (c.1550-1600): /æː~ɛːi̯, ʊu̯, ɔːʊ̯, iu̯, a, o, ʊ/ -> /ɛː, əu̯, ɔː, i̯uː, æ, ɔ, ɤ/'
+    )
+
     word.set_stage('Modern English')
+    # Modern English vowel shift, stage 4 (numbering cont'd from Great Vowel Shift): c.1600-1700
+    word.multisub(
+        patterns=['iɪ̯', 'eː(?!.̯)', 'ou̯', 'i̯uː'],
+        repls=['əɪ̯', 'iː', 'oː', 'juː'],
+        description='Modern English vowel shift (c.1600-1700): /iɪ̯, eː, ou̯, i̯uː/ -> /əɪ̯, iː, oː, juː/'
+    )
+
+    # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
+    word.multisub(
+        patterns=['əɪ̯', 'ɛː(?!.̯)', 'əu̯', 'oː(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eː(?!.̯)'],
+        repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
+        description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ -> /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
+    )
+
+    # /r/ becomes alveolar approximant /ɹ/
+    word.sub('r', 'ɹ')
 
     return word
 
 def toBritishEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('British English')
 
+    # /oːu̯/ -> /oʊ̯/ (c. 1850-1900)
+    word.sub('oːu̯', 'oʊ̯')
+
+    # /ɔ/ -> /ɒ/
+    word.sub('ɔ(?!.̯|ː)', 'ɒ')
+
+    # /ʌɪ̯/ -> /aɪ̯/ (20th century)
+    word.sub('ʌɪ̯', 'aɪ̯')
+    # /oʊ̯/ -> /əɪ̯/ (20th century)
+    word.sub('oʊ̯', 'əʊ̯')
+
+    # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
+    word.multisub(
+        patterns=[r'əɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
+        repls=[r'ɹ', r'\1ː', r''],
+        description='/ɹ/ lost post-vocalically and causes compensatory lengthening')
+
+    # /ʍ/ merged with /w/
+    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
+
     return word
 
 def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('American English')
+
+    # /oːu̯/ -> /oʊ̯/ (c. 1850-1900)
+    word.sub('oːu̯', 'oʊ̯')
+
+    # /ʌɪ̯/ -> /aɪ̯/ (20th century)
+    word.sub('ʌɪ̯', 'aɪ̯')
+
+    # Long vowels are shortened
+    word.sub('ː', '', description='Long vowels are shortened')
+
+    # /ʍ/ merged with /w/
+    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
 
     return word
 
@@ -465,8 +541,8 @@ if __name__ == "__main__":
     lang_functions = {
         'Icelandic':Icelandic,
         'Faroese':Faroese,
-        'Norwegian Nynorsk':Nynorsk,
-        'Norwegian Bokmål':Bokmal,
+        'Nynorsk Norwegian':Nynorsk,
+        'Bokmål Norwegian':Bokmal,
         'Danish':Danish,
         'Swedish':Swedish,
         'Old English':OldEnglish,
@@ -522,6 +598,8 @@ if __name__ == "__main__":
                 else:
                     kwargs = {}
                 lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                if re.search('Norwegian', lang_name):
+                    lang_name = re.sub(r'(\S+) ?Norwegian', r'Norwegian\1', lang_name)
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Germanic/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

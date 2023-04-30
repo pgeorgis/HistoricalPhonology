@@ -1,4 +1,4 @@
-Scots: 0.0% [0/67] (average 0 changes)
+Scots: 0.0% [0/66] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Scots: */ˈɑxtɔːu̯/ - /eːxt/ <eːxt>
@@ -27,11 +27,12 @@ STAGE 1: WEST GERMANIC
 ˈɑll		Final form
 
 "ash_1": /ˈɑskɔ̃ː/ <askǭ>
-	>Scots: */ˈɑʃɔ̃ː/ - /ɛs/ <ɛs>
+	>Scots: */ˈɑʃɔː/ - /ɛs/ <ɛs>
 ˈɑskɔ̃ː		Etymon
 STAGE 1: OLD ENGLISH
-ˈɑskɔ̃ː > ˈɑʃɔ̃ː	/sk/ -> /ʃ/
-ˈɑʃɔ̃ː		Final form
+ˈɑskɔ̃ː > ˈɑskɔː	Vowel denasalization
+ˈɑskɔː > ˈɑʃɔː	/sk/ -> /ʃ/
+ˈɑʃɔː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
 	>Scots: */ˈɑu̯ɡɔː/ - /iː/ <iː>
@@ -53,19 +54,23 @@ bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 bˈɑi̯n		Final form
 
 "bite_1": /bˈiːtɑnɑ̃/ <bītaną>
-	>Scots: */bˈiːtɑn/ - /bəi̯t/ <bəi̯t>
+	>Scots: */bˈiːtæn/ - /bəi̯t/ <bəi̯t>
 bˈiːtɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-bˈiːtɑn		Final form
+STAGE 2: ANGLO-FRISIAN
+bˈiːtɑn > bˈiːtæn	Anglo-Frisian brightening: /ɑ/ -> /æ/
+bˈiːtæn		Final form
 
 "leaf_2": /blˈɑðɑ̃/ <bladą>
-	>Scots: */blˈɑd/ - /bled/ <bled>
+	>Scots: */blˈæd/ - /bled/ <bled>
 blˈɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɑðɑ̃ > blˈɑð	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 blˈɑð > blˈɑd	/ð/ -> /d/
-blˈɑd		Final form
+STAGE 2: ANGLO-FRISIAN
+blˈɑd > blˈæd	Anglo-Frisian brightening: /ɑ/ -> /æ/
+blˈæd		Final form
 
 "blood_1": /blˈɔːθɑ̃/ <blōþą>
 	>Scots: */blˈɔːθ/ - /blød/ <blød>
@@ -75,20 +80,25 @@ blˈɔːθɑ̃ > blˈɔːθ	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 blˈɔːθ		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
-	>Scots: */dˈɑɡ/ - /deː/ <deː>
+	>Scots: */dˈæj/ - /deː/ <deː>
 dˈɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑɣɑz > dˈɑɣ	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-STAGE 2: OLD ENGLISH
-dˈɑɣ > dˈɑɡ	/ɣ/ -> /ɡ/
-dˈɑɡ		Final form
+STAGE 2: ANGLO-FRISIAN
+dˈɑɣ > dˈæɣ	Anglo-Frisian brightening: /ɑ/ -> /æ/
+dˈæɣ > dˈæʝ	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
+STAGE 3: OLD ENGLISH
+dˈæʝ > dˈæj	/ʝ/ -> /j/
+dˈæj		Final form
 
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>Scots: */drˈiŋkɑn/ - /drɪŋk/ <drɪŋk>
+	>Scots: */drˈiŋkæn/ - /drɪŋk/ <drɪŋk>
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-drˈiŋkɑn		Final form
+STAGE 2: ANGLO-FRISIAN
+drˈiŋkɑn > drˈiŋkæn	Anglo-Frisian brightening: /ɑ/ -> /æ/
+drˈiŋkæn		Final form
 
 "I_1": /ˈek/ <ek>
 	>Scots: */ˈek/ - /ɑː/ <ɑː>
@@ -96,19 +106,23 @@ drˈiŋkɑn		Final form
 ˈek		Final form
 
 "eat_1": /ˈetɑnɑ̃/ <etaną>
-	>Scots: */ˈetɑn/ - /ei̯t/ <ei̯t>
+	>Scots: */ˈetæn/ - /ei̯t/ <ei̯t>
 ˈetɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈetɑnɑ̃ > ˈetɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-ˈetɑn		Final form
+STAGE 2: ANGLO-FRISIAN
+ˈetɑn > ˈetæn	Anglo-Frisian brightening: /ɑ/ -> /æ/
+ˈetæn		Final form
 
 "father_1": /ɸˈɑðɛːr/ <fadēr>
-	>Scots: */fˈɑdɛːr/ - /fˈeðər/ <fˈeðər>
+	>Scots: */fˈædɛːr/ - /fˈeðər/ <fˈeðər>
 ɸˈɑðɛːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɑðɛːr > fˈɑðɛːr	/ɸ/ -> /f/
 fˈɑðɛːr > fˈɑdɛːr	/ð/ -> /d/
-fˈɑdɛːr		Final form
+STAGE 2: ANGLO-FRISIAN
+fˈɑdɛːr > fˈædɛːr	Anglo-Frisian brightening: /ɑ/ -> /æ/
+fˈædɛːr		Final form
 
 "four_1": /ɸˈeðwɔːr/ <fedwōr>
 	>Scots: */fˈedwɔːr/ - /fʌu̯r/ <fʌu̯r>
@@ -119,11 +133,15 @@ fˈeðwɔːr > fˈedwɔːr	/ð/ -> /d/
 fˈedwɔːr		Final form
 
 "five_1": /ɸˈimɸ/ <fimf>
-	>Scots: */fˈimf/ - /faːɪ̯v/ <faːɪ̯v>
+	>Scots: */fˈiːf/ - /faːɪ̯v/ <faːɪ̯v>
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ -> /f/
-fˈimf		Final form
+STAGE 2: ANGLO-FRISIAN
+fˈimf > fˈĩːf	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
+STAGE 3: OLD ENGLISH
+fˈĩːf > fˈiːf	Vowel denasalization
+fˈiːf		Final form
 
 "fish_1": /ɸˈiskɑz/ <fiskaz>
 	>Scots: */fˈiʃ/ - /fɪʃ/ <fɪʃ>
@@ -151,23 +169,16 @@ STAGE 1: WEST GERMANIC
 ɸˈull > fˈull	/ɸ/ -> /f/
 fˈull		Final form
 
-"give_1": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Scots: */ʝˈeβɑn/ - /ɡiː/ <ɡiː>
-ɣˈeβɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-STAGE 2: ANGLO-FRISIAN
-ɣˈeβɑn > ʝˈeβɑn	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
-ʝˈeβɑn		Final form
-
 "yellow_1": /ɣˈelwɑz/ <gelwaz>
-	>Scots: */ʝˈelw/ - /jˈɛlei̯/ <jˈɛlei̯>
+	>Scots: */jˈelw/ - /jˈɛlei̯/ <jˈɛlei̯>
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelw	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 STAGE 2: ANGLO-FRISIAN
 ɣˈelw > ʝˈelw	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
-ʝˈelw		Final form
+STAGE 3: OLD ENGLISH
+ʝˈelw > jˈelw	/ʝ/ -> /j/
+jˈelw		Final form
 
 "good_1": /ɣˈɔːðɑz/ <gōdaz>
 	>Scots: */ɡˈɔːd/ - /ɡød/ <ɡød>
@@ -229,11 +240,13 @@ xˈurn > hˈurn	/x/ -> /h/ except before obstruents
 hˈurn		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
-	>Scots: */hʷˈɑt/ - /ʍɪt/ <ʍɪt>
+	>Scots: */hʷˈæt/ - /ʍɪt/ <ʍɪt>
 xʷˈɑt		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈɑt > hʷˈɑt	/x/ -> /h/ except before obstruents
-hʷˈɑt		Final form
+STAGE 2: ANGLO-FRISIAN
+hʷˈɑt > hʷˈæt	Anglo-Frisian brightening: /ɑ/ -> /æ/
+hʷˈæt		Final form
 
 "white_1": /xʷˈiːtɑz/ <hwītaz>
 	>Scots: */hʷˈiːt/ - /ʍaːɪ̯t/ <ʍaːɪ̯t>
@@ -263,11 +276,13 @@ jˈɛːrɑ̃ > jˈɛːr	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 jˈɛːr		Final form
 
 "cold_1": /kˈɑldɑz/ <kaldaz>
-	>Scots: */kˈɑld/ - /kʰɑːld/ <kʰɑːld>
+	>Scots: */kˈæld/ - /kʰɑːld/ <kʰɑːld>
 kˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑldɑz > kˈɑld	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-kˈɑld		Final form
+STAGE 2: ANGLO-FRISIAN
+kˈɑld > kˈæld	Anglo-Frisian brightening: /ɑ/ -> /æ/
+kˈæld		Final form
 
 "knee_1": /knˈewɑ̃/ <knewą>
 	>Scots: */knˈew/ - /kniː/ <kniː>
@@ -277,11 +292,13 @@ knˈewɑ̃ > knˈew	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 knˈew		Final form
 
 "long_1": /lˈɑŋɡɑz/ <langaz>
-	>Scots: */lˈɑŋɡ/ - /lɑŋ/ <lɑŋ>
+	>Scots: */lˈæŋɡ/ - /lɑŋ/ <lɑŋ>
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡ	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-lˈɑŋɡ		Final form
+STAGE 2: ANGLO-FRISIAN
+lˈɑŋɡ > lˈæŋɡ	Anglo-Frisian brightening: /ɑ/ -> /æ/
+lˈæŋɡ		Final form
 
 "leaf_1": /lˈɑu̯βɑ̃/ <laubą>
 	>Scots: */lˈɑu̯β/ - /lei̯f/ <lei̯f>
@@ -308,27 +325,36 @@ mˈɔːðɛːr > mˈɔːdɛːr	/ð/ -> /d/
 mˈɔːdɛːr		Final form
 
 "mouth_1": /mˈunθɑz/ <munþaz>
-	>Scots: */mˈunθ/ - /muːθ/ <muːθ>
+	>Scots: */mˈuːθ/ - /muːθ/ <muːθ>
 mˈunθɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈunθɑz > mˈunθ	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-mˈunθ		Final form
+STAGE 2: ANGLO-FRISIAN
+mˈunθ > mˈũːθ	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
+STAGE 3: OLD ENGLISH
+mˈũːθ > mˈuːθ	Vowel denasalization
+mˈuːθ		Final form
 
 "fingernail_1": /nˈɑɣlɑz/ <naglaz>
-	>Scots: */nˈɑɡl/ - /nel/ <nel>
+	>Scots: */nˈæjl/ - /nel/ <nel>
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣl	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-STAGE 2: OLD ENGLISH
-nˈɑɣl > nˈɑɡl	/ɣ/ -> /ɡ/
-nˈɑɡl		Final form
+STAGE 2: ANGLO-FRISIAN
+nˈɑɣl > nˈæɣl	Anglo-Frisian brightening: /ɑ/ -> /æ/
+nˈæɣl > nˈæʝl	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
+STAGE 3: OLD ENGLISH
+nˈæʝl > nˈæjl	/ʝ/ -> /j/
+nˈæjl		Final form
 
 "night_1": /nˈɑxts/ <nahts>
-	>Scots: */nˈɑxt/ - /nɪxt/ <nɪxt>
+	>Scots: */nˈæxt/ - /nɪxt/ <nɪxt>
 nˈɑxts		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑxts > nˈɑxt	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-nˈɑxt		Final form
+STAGE 2: ANGLO-FRISIAN
+nˈɑxt > nˈæxt	Anglo-Frisian brightening: /ɑ/ -> /æ/
+nˈæxt		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
 	>Scots: */nˈɑmɔː/ - /nem/ <nem>
@@ -356,13 +382,15 @@ rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
 rˈɑu̯d		Final form
 
 "rain_1": /rˈeɣnɑ̃/ <regną>
-	>Scots: */rˈeʝn/ - /rei̯n/ <rei̯n>
+	>Scots: */rˈejn/ - /rei̯n/ <rei̯n>
 rˈeɣnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 STAGE 2: ANGLO-FRISIAN
 rˈeɣn > rˈeʝn	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
-rˈeʝn		Final form
+STAGE 3: OLD ENGLISH
+rˈeʝn > rˈejn	/ʝ/ -> /j/
+rˈejn		Final form
 
 "right_2": /rˈextɑz/ <rehtaz>
 	>Scots: */rˈext/ - /rɪxt/ <rɪxt>
@@ -372,11 +400,13 @@ rˈextɑz > rˈext	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 rˈext		Final form
 
 "salt_1": /sˈɑltɑ̃/ <saltą>
-	>Scots: */sˈɑlt/ - /sɑːt/ <sɑːt>
+	>Scots: */sˈælt/ - /sɑːt/ <sɑːt>
 sˈɑltɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑltɑ̃ > sˈɑlt	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-sˈɑlt		Final form
+STAGE 2: ANGLO-FRISIAN
+sˈɑlt > sˈælt	Anglo-Frisian brightening: /ɑ/ -> /æ/
+sˈælt		Final form
 
 "seven_1": /sˈeβun/ <sebun>
 	>Scots: */sˈeβun/ - /sˈei̯vən/ <sˈei̯vən>
@@ -389,29 +419,35 @@ sˈexs		Etymon
 sˈexs		Final form
 
 "see_1": /sˈexʷɑnɑ̃/ <sehwaną>
-	>Scots: */sˈehʷɑn/ - /siː/ <siː>
+	>Scots: */sˈehʷæn/ - /siː/ <siː>
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 sˈexʷɑn > sˈehʷɑn	/x/ -> /h/ except before obstruents
-sˈehʷɑn		Final form
+STAGE 2: ANGLO-FRISIAN
+sˈehʷɑn > sˈehʷæn	Anglo-Frisian brightening: /ɑ/ -> /æ/
+sˈehʷæn		Final form
 
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
-	>Scots: */sˈittjɑn/ - /sɪt/ <sɪt>
+	>Scots: */sˈittjæn/ - /sɪt/ <sɪt>
 sˈitjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 sˈitjɑn > sˈittjɑn	West Germanic gemination before /j/
-sˈittjɑn		Final form
+STAGE 2: ANGLO-FRISIAN
+sˈittjɑn > sˈittjæn	Anglo-Frisian brightening: /ɑ/ -> /æ/
+sˈittjæn		Final form
 
 "sharp_1": /skˈɑrpɑz/ <skarpaz>
-	>Scots: */ʃˈɑrp/ - /ʃerp/ <ʃerp>
+	>Scots: */ʃˈærp/ - /ʃerp/ <ʃerp>
 skˈɑrpɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑrpɑz > skˈɑrp	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-STAGE 2: OLD ENGLISH
-skˈɑrp > ʃˈɑrp	/sk/ -> /ʃ/
-ʃˈɑrp		Final form
+STAGE 2: ANGLO-FRISIAN
+skˈɑrp > skˈærp	Anglo-Frisian brightening: /ɑ/ -> /æ/
+STAGE 3: OLD ENGLISH
+skˈærp > ʃˈærp	/sk/ -> /ʃ/
+ʃˈærp		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Scots: */snˈɑi̯w/ - /snɑː/ <snɑː>
@@ -428,16 +464,23 @@ stˈɑi̯nɑz > stˈɑi̯n	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
 stˈɑi̯n		Final form
 
 "star_1": /stˈernɔ̃ː/ <sternǭ>
-	>Scots: */stˈernɔ̃ː/ - /stɑrn/ <stɑrn>
+	>Scots: */stˈernɔː/ - /stɑrn/ <stɑrn>
 stˈernɔ̃ː		Etymon
-stˈernɔ̃ː		Final form
+STAGE 1: OLD ENGLISH
+stˈernɔ̃ː > stˈernɔː	Vowel denasalization
+stˈernɔː		Final form
 
 "tooth_1": /tˈɑnθs/ <tanþs>
-	>Scots: */tˈɑnθ/ - /tʰøθ/ <tʰøθ>
+	>Scots: */tˈoːθ/ - /tʰøθ/ <tʰøθ>
 tˈɑnθs		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑnθs > tˈɑnθ	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-tˈɑnθ		Final form
+STAGE 2: ANGLO-FRISIAN
+tˈɑnθ > tˈɑ̃ːθ	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
+tˈɑ̃ːθ > tˈõːθ	/ɑ̃ː/ merged with /õː/
+STAGE 3: OLD ENGLISH
+tˈõːθ > tˈoːθ	Vowel denasalization
+tˈoːθ		Final form
 
 "ten_1": /tˈexun/ <tehun>
 	>Scots: */tˈehun/ - /tʰɛn/ <tʰɛn>
@@ -447,9 +490,11 @@ tˈexun > tˈehun	/x/ -> /h/ except before obstruents
 tˈehun		Final form
 
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
-	>Scots: */tˈuŋɡɔ̃ː/ - /tʰɔŋ/ <tʰɔŋ>
+	>Scots: */tˈuŋɡɔː/ - /tʰɔŋ/ <tʰɔŋ>
 tˈuŋɡɔ̃ː		Etymon
-tˈuŋɡɔ̃ː		Final form
+STAGE 1: OLD ENGLISH
+tˈuŋɡɔ̃ː > tˈuŋɡɔː	Vowel denasalization
+tˈuŋɡɔː		Final form
 
 "two_1": /twˈɑi̯/ <twai>
 	>Scots: */twˈɑi̯/ - /tʰwɑː/ <tʰwɑː>
@@ -457,11 +502,13 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
-	>Scots: */wˈɑrm/ - /wei̯rm/ <wei̯rm>
+	>Scots: */wˈærm/ - /wei̯rm/ <wei̯rm>
 wˈɑrmɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈɑrmɑz > wˈɑrm	Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-wˈɑrm		Final form
+STAGE 2: ANGLO-FRISIAN
+wˈɑrm > wˈærm	Anglo-Frisian brightening: /ɑ/ -> /æ/
+wˈærm		Final form
 
 "wind_1": /wˈindɑz/ <windaz>
 	>Scots: */wˈind/ - /wɪnd/ <wɪnd>

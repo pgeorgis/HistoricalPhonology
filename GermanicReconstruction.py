@@ -1,7 +1,8 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, vowels, consonants, obstruents
+from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict
+from phonTransforms import vowels, consonants, obstruents, fricative, nasals
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 
@@ -132,9 +133,20 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 def toAngloFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage('Anglo-Frisian')
 
+    # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
+    # with nasalization and compensatory lengthening of the preceding vowel
+    word.sub(fr'ː?[{nasals}]([{fricative}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+
+    # /ɑ̃/ merged with /õ/
+    word.sub('ɑ̃ː', 'õː', description='/ɑ̃ː/ merged with /õː/')
+
+    # Anglo-Frisian "brightening" of /ɑ/ -> /æ/
+    # unless followed by a geminate, by a back vowel in the next syllable, or in certain other cases
+    word.sub(rf'ɑ(?!([{consonants}]*[oɔuʊ])|.̯)', 'æ', exception=[rf'æ([{consonants}])\1'], description='Anglo-Frisian brightening: /ɑ/ -> /æ/')
+
     # /ɣ/ palatalizes to /j/ adjacent to front vowels
     word.multisub(
-        patterns=[r'([eɛiɪyʏ]̯?ː?)ɣ', r'ɣ(?=ˈ?[eɛiɪyʏ])'],
+        patterns=[r'([æeɛiɪyʏ]̯?ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪyʏ])'],
         repls=[r'\1ʝ', r'ʝ'],
         description='/ɣ/ palatalizes to /ʝ/ adjacent to front vowels'
     )
@@ -154,11 +166,17 @@ def toFrisian(word, pos='', regions=[], **kwargs):
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
 
+    # Denasalization of vowels
+    word.sub('̃', '', description='Vowel denasalization')
+
     # /sk/ -> /ʃ/
     word.sub('sk', 'ʃ')
 
     # /ɣ/ -> /ɡ/ in all positions, ~10th century
     word.sub('ɣ', 'ɡ')
+
+    # /ʝ/ -> /j/
+    word.sub('ʝ', 'j')
 
     return word
 
@@ -216,11 +234,16 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
 def toBritishEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('British English')
 
+    # /ʍ/ merged with /w/
+    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
+
     # /oːu̯/ -> /oʊ̯/ (c. 1850-1900)
     word.sub('oːu̯', 'oʊ̯')
 
     # /ɔ/ -> /ɒ/
     word.sub('ɔ(?!.̯|ː)', 'ɒ')
+    # /oː/ -> /ɔː/
+    word.sub('oː', 'ɔː')
 
     # /ʌɪ̯/ -> /aɪ̯/ (20th century)
     word.sub('ʌɪ̯', 'aɪ̯')
@@ -233,25 +256,27 @@ def toBritishEnglish(word, pos='', regions=[], **kwargs):
         repls=[r'ɹ', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening')
 
-    # /ʍ/ merged with /w/
-    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
-
     return word
 
 def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('American English')
+    
+    # /ʍ/ merged with /w/
+    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
 
     # /oːu̯/ -> /oʊ̯/ (c. 1850-1900)
     word.sub('oːu̯', 'oʊ̯')
-
-    # /ʌɪ̯/ -> /aɪ̯/ (20th century)
-    word.sub('ʌɪ̯', 'aɪ̯')
+    
+    # /oː/ -> /ɔː/
+    word.sub('oː', 'ɔː')
 
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
 
-    # /ʍ/ merged with /w/
-    word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
+    # Cot-caught merger: /ɔ/ merged with /ɑ/ (except before /ɹ/)
+    word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
+
+    word.sub('ʌɪ̯', 'aɪ̯')
 
     return word
 

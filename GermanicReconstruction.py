@@ -108,6 +108,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /z/ -> /r/
     word.sub('z', 'r')
 
+    # West Germanic gemination: consonants (but not /r/) after a short vowel and before /j/ are geminated
+    word.sub(rf'(?<={[vowels]})([^{vowels}rː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+
     return word
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):
@@ -309,6 +312,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             description='Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant'
         )
 
+    # /ɣ/ -> /ɡ/ in all positions
+    word.sub('ɣ', 'ɡ')
+
     # High German consonant shift: Phase 3 (~8-9th century)
     word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
     # /b, ɡ/ -> /p, k/ occurs only in geminates except in Upper German
@@ -326,9 +332,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /β/ -> /b/ intervocalically and after /l/
     word.sub(f'([{vowels}l]ː̯?)β', r'\1b', description='/β/ -> /b/ intervocalically and after /l/')
-    
-    # /ɣ/ -> /ɡ/ in all positions
-    word.sub('ɣ', 'ɡ')
 
     # /sk/ -> /ʃ/ in all positions
     word.sub('sk', 'ʃ')

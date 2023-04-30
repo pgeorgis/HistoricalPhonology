@@ -22,17 +22,21 @@ STAGE 1: OLD HIGH GERMAN
 ˈɑʃɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Swiss German: */ˈɑu̯kɔː/ - /ou̯ɡ̥/ <ou̯ɡ̥>
+	>Swiss German: */ˈɑu̯ko/ - /ou̯ɡ̥/ <ou̯ɡ̥>
 ˈɑu̯ɣɔː		Etymon
-STAGE 1: OLD HIGH GERMAN
-ˈɑu̯ɣɔː > ˈɑu̯ɡɔː	/ɣ/ -> /ɡ/
-ˈɑu̯ɡɔː > ˈɑu̯kɔː	High German consonant shift: /b, ɡ/ -> /p, k/
-ˈɑu̯kɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+STAGE 2: OLD HIGH GERMAN
+ˈɑu̯ɣo > ˈɑu̯ɡo	/ɣ/ -> /ɡ/
+ˈɑu̯ɡo > ˈɑu̯ko	High German consonant shift: /b, ɡ/ -> /p, k/
+ˈɑu̯ko		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Swiss German: */ˈɑu̯sɔː/ - /oːr/ <oːr>
+	>Swiss German: */ˈɑu̯so/ - /oːr/ <oːr>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bite_1": /bˈiːtɑnɑ̃/ <bītaną>
 	>Swiss German: */pˈiːssɑnɑ̃/ - /b̥iːs/ <b̥iːs>
@@ -142,12 +146,14 @@ STAGE 1: WEST GERMANIC
 fˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Swiss German: */fˈull/ - /fol/ <fol>
+	>Swiss German: */fˈoll/ - /fol/ <fol>
 ɸˈullɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈullɑz > ɸˈull	Loss of /-(ɑ)z/ suffix
-ɸˈull > fˈull	/ɸ/ -> /f/
-fˈull		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈoll	Loss of /-(ɑ)z/ suffix
+ɸˈoll > fˈoll	/ɸ/ -> /f/
+fˈoll		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Swiss German: */kˈeβɑnɑ̃/ - /ɡ̥æː/ <ɡ̥æː>
@@ -200,13 +206,15 @@ hˈɑndu > hˈɑntu	High German consonant shift: /d/ -> /t/
 hˈɑntu		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Swiss German: */hˈerʦɔː/ - /hæːrʦ/ <hæːrʦ>
+	>Swiss German: */hˈerʦo/ - /hæːrʦ/ <hæːrʦ>
 xˈertɔː		Etymon
-STAGE 1: WEST GERMANIC
-xˈertɔː > hˈertɔː	/x/ -> /h/ except before obstruents
-STAGE 2: OLD HIGH GERMAN
-hˈertɔː > hˈerʦɔː	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-hˈerʦɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+xˈerto > hˈerto	/x/ -> /h/ except before obstruents
+STAGE 3: OLD HIGH GERMAN
+hˈerto > hˈerʦo	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+hˈerʦo		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Swiss German: */hˈunt/ - /huŋ/ <huŋ>
@@ -219,11 +227,13 @@ hˈund > hˈunt	High German consonant shift: /d/ -> /t/
 hˈunt		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Swiss German: */hˈurnɑ̃/ - /horn/ <horn>
+	>Swiss German: */hˈornɑ̃/ - /horn/ <horn>
 xˈurnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈurnɑ̃ > hˈurnɑ̃	/x/ -> /h/ except before obstruents
-hˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/ except before obstruents
+hˈornɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Swiss German: */hʷˈɑs/ - /ʋɒs/ <ʋɒs>
@@ -266,14 +276,16 @@ knˈewɑ̃ > k͡xnˈewɑ̃	Upper High consonant shift: /k/ -> /k͡x/ when word-i
 k͡xnˈewɑ̃		Final form
 
 "head_2": /kˈuppaz/ <kuppaz>
-	>Swiss German: */k͡xˈup͡fa/ - /xop͡f/ <xop͡f>
+	>Swiss German: */k͡xˈop͡fa/ - /xop͡f/ <xop͡f>
 kˈuppaz		Etymon
-STAGE 1: WEST GERMANIC
-kˈuppaz > kˈuppa	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-kˈuppa > kˈup͡fa	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-kˈup͡fa > k͡xˈup͡fa	Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant
-k͡xˈup͡fa		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈuppaz > kˈoppaz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+kˈoppaz > kˈoppa	Loss of /-(ɑ)z/ suffix
+STAGE 3: OLD HIGH GERMAN
+kˈoppa > kˈop͡fa	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+kˈop͡fa > k͡xˈop͡fa	Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant
+k͡xˈop͡fa		Final form
 
 "long_1": /lˈɑŋɡɑz/ <langaz>
 	>Swiss German: */lˈɑŋk/ - /læŋ/ <læŋ>
@@ -285,14 +297,18 @@ lˈɑŋɡ > lˈɑŋk	High German consonant shift: /b, ɡ/ -> /p, k/
 lˈɑŋk		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Swiss German: */lˈiβrɔː/ - /læb̥ərə/ <læb̥ərə>
+	>Swiss German: */lˈiβro/ - /læb̥ərə/ <læb̥ərə>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Swiss German: */mˈɛːnɔː/ - /mond̥/ <mond̥>
+	>Swiss German: */mˈɛːno/ - /mond̥/ <mond̥>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Swiss German: */mˈɔːtɛːr/ - /muə̯tər/ <muə̯tər>
@@ -328,9 +344,11 @@ nˈɑxts		Etymon
 nˈɑxts		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Swiss German: */nˈɑmɔː/ - /nɒmə/ <nɒmə>
+	>Swiss German: */nˈɑmo/ - /nɒmə/ <nɒmə>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Swiss German: */nˈiu̯j/ - /nøi̯/ <nøi̯>

@@ -1,4 +1,4 @@
-Bokmål Norwegian: 0.0% [0/96] (average 0 changes)
+Bokmål Norwegian: 0.0% [0/97] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Bokmål Norwegian: */ˈɑxtɔːu̯/ - /ˈɔh͡tːə/ <ˈɔh͡tːə>
@@ -30,14 +30,18 @@ STAGE 1: NORTH GERMANIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Bokmål Norwegian: */ˈɑu̯ɣɔː/ - /ˈøːjə/ <ˈøːjə>
+	>Bokmål Norwegian: */ˈɑu̯ɣo/ - /ˈøːjə/ <ˈøːjə>
 ˈɑu̯ɣɔː		Etymon
-ˈɑu̯ɣɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+ˈɑu̯ɣo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Bokmål Norwegian: */ˈɑu̯sɔː/ - /ˈøːɾə/ <ˈøːɾə>
+	>Bokmål Norwegian: */ˈɑu̯so/ - /ˈøːɾə/ <ˈøːɾə>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Bokmål Norwegian: */bˈɑi̯nɑ̃/ - /bæjn/ <bæjn>
@@ -45,11 +49,14 @@ bˈɑi̯nɑ̃		Etymon
 bˈɑi̯nɑ̃		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Bokmål Norwegian: */bˈɑtirɔː/ - /bˈeːdɾə/ <bˈeːdɾə>
+	>Bokmål Norwegian: */bˈætiro/ - /bˈeːdɾə/ <bˈeːdɾə>
 bˈɑtizɔː		Etymon
-STAGE 1: NORTH GERMANIC
-bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
-bˈɑtirɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+bˈætizɔː > bˈætizo	/ɔː/ -> /o/
+STAGE 2: NORTH GERMANIC
+bˈætizo > bˈætiro	/z/ -> /r/
+bˈætiro		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Bokmål Norwegian: */bˈɑθɑ̃/ - /bɑːd/ <bɑːd>
@@ -83,15 +90,24 @@ STAGE 1: NORTH GERMANIC
 dˈɑɣɑz > dˈɑɣɑr	/z/ -> /r/
 dˈɑɣɑr		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Bokmål Norwegian: */dˈɑu̯θur/ - /døːd/ <døːd>
+dˈɑu̯θuz		Etymon
+STAGE 1: NORTH GERMANIC
+dˈɑu̯θuz > dˈɑu̯θur	/z/ -> /r/
+dˈɑu̯θur		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Bokmål Norwegian: */drˈiŋkɑnɑ̃/ - /drɪk/ <drɪk>
 drˈiŋkɑnɑ̃		Etymon
 drˈiŋkɑnɑ̃		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Bokmål Norwegian: */dˈuxtɛːr/ - /dˈah͡təɾ/ <dˈah͡təɾ>
+	>Bokmål Norwegian: */dˈoxtɛːr/ - /dˈah͡təɾ/ <dˈah͡təɾ>
 dˈuxtɛːr		Etymon
-dˈuxtɛːr		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Bokmål Norwegian: */ˈek/ - /jæj/ <jæj>
@@ -133,11 +149,13 @@ STAGE 1: NORTH GERMANIC
 ɸˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Bokmål Norwegian: */ɸˈullɑr/ - /fʊlː/ <fʊlː>
+	>Bokmål Norwegian: */ɸˈollɑr/ - /fʊlː/ <fʊlː>
 ɸˈullɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ɸˈullɑz > ɸˈullɑr	/z/ -> /r/
-ɸˈullɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ɸˈollɑz > ɸˈollɑr	/z/ -> /r/
+ɸˈollɑr		Final form
 
 "goose_1": /ɣˈɑns/ <gans>
 	>Bokmål Norwegian: */ɣˈɑns/ - /ɡoːs/ <ɡoːs>
@@ -192,14 +210,18 @@ xˈɑnduz > xˈɑndur	/z/ -> /r/
 xˈɑndur		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Bokmål Norwegian: */xˈɑu̯βuðɑ̃/ - /hˈoːdə/ <hˈoːdə>
+	>Bokmål Norwegian: */xˈɑu̯βoðɑ̃/ - /hˈoːdə/ <hˈoːdə>
 xˈɑu̯βuðɑ̃		Etymon
-xˈɑu̯βuðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈɑu̯βoðɑ̃		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Bokmål Norwegian: */xˈertɔː/ - /jˈɛrtɛ/ <jˈɛrtɛ>
+	>Bokmål Norwegian: */xˈerto/ - /jˈɛrtɛ/ <jˈɛrtɛ>
 xˈertɔː		Etymon
-xˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+xˈerto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Bokmål Norwegian: */xrˈiŋɡɑr/ - /ɾɪŋ/ <ɾɪŋ>
@@ -209,9 +231,11 @@ xrˈiŋɡɑz > xrˈiŋɡɑr	/z/ -> /r/
 xrˈiŋɡɑr		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Bokmål Norwegian: */xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ - /hˈunːɪŋ/ <hˈunːɪŋ>
+	>Bokmål Norwegian: */xˈonɑɣɑ̃~xˈonɑŋɡɑ̃/ - /hˈunːɪŋ/ <hˈunːɪŋ>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Bokmål Norwegian: */xˈundɑrɑðɑ̃/ - /hˈʊndɾə/ <hˈʊndɾə>
@@ -233,14 +257,18 @@ xˈuŋɡruz > xˈuŋɡrur	/z/ -> /r/
 xˈuŋɡrur		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Bokmål Norwegian: */xˈurnɑ̃/ - /hʊɳ/ <hʊɳ>
+	>Bokmål Norwegian: */xˈornɑ̃/ - /hʊɳ/ <hʊɳ>
 xˈurnɑ̃		Etymon
-xˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈornɑ̃		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Bokmål Norwegian: */xˈuːsɑ̃/ - /hʉːs/ <hʉːs>
+	>Bokmål Norwegian: */xˈoːsɑ̃/ - /hʉːs/ <hʉːs>
 xˈuːsɑ̃		Etymon
-xˈuːsɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈoːsɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Bokmål Norwegian: */xʷˈɑt/ - /vɑ/ <vɑ>
@@ -296,9 +324,11 @@ knˈewɑ̃		Etymon
 knˈewɑ̃		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Bokmål Norwegian: */kˈurnɑ̃/ - /kʰʊɾn/ <kʰʊɾn>
+	>Bokmål Norwegian: */kˈornɑ̃/ - /kʰʊɾn/ <kʰʊɾn>
 kˈurnɑ̃		Etymon
-kˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+kˈornɑ̃		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Bokmål Norwegian: */kˈuːr/ - /kʰʉː/ <kʰʉː>
@@ -327,9 +357,11 @@ lˈɑu̯βɑ̃		Etymon
 lˈɑu̯βɑ̃		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Bokmål Norwegian: */lˈiβrɔː/ - /lˈeːvə/ <lˈeːvə>
+	>Bokmål Norwegian: */lˈiβro/ - /lˈeːvə/ <lˈeːvə>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Bokmål Norwegian: */mˈeluks/ - /mɛlk/ <mɛlk>
@@ -337,9 +369,11 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Bokmål Norwegian: */mˈɛːnɔː/ - /mˈoːnə/ <mˈoːnə>
+	>Bokmål Norwegian: */mˈɛːno/ - /mˈoːnə/ <mˈoːnə>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Bokmål Norwegian: */mˈɔːðɛːr/ - /muːɾ/ <muːɾ>
@@ -378,9 +412,11 @@ nˈɑkʷɑðɑz > nˈɑkʷɑðɑr	/z/ -> /r/
 nˈɑkʷɑðɑr		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Bokmål Norwegian: */nˈɑmɔː/ - /nɑʋn/ <nɑʋn>
+	>Bokmål Norwegian: */nˈɑmo/ - /nɑʋn/ <nɑʋn>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Bokmål Norwegian: */nˈewun/ - /niː/ <niː>
@@ -388,9 +424,11 @@ nˈewun		Etymon
 nˈewun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Bokmål Norwegian: */nˈɛːθlɔː/ - /noːl/ <noːl>
+	>Bokmål Norwegian: */nˈɛːθlo/ - /noːl/ <noːl>
 nˈɛːθlɔː		Etymon
-nˈɛːθlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+nˈɛːθlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Bokmål Norwegian: */nˈiu̯jɑr/ - /nyː/ <nyː>
@@ -400,9 +438,11 @@ nˈiu̯jɑz > nˈiu̯jɑr	/z/ -> /r/
 nˈiu̯jɑr		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Bokmål Norwegian: */nˈurθrɑ̃/ - /nuːɾ/ <nuːɾ>
+	>Bokmål Norwegian: */nˈorθrɑ̃/ - /nuːɾ/ <nuːɾ>
 nˈurθrɑ̃		Etymon
-nˈurθrɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+nˈorθrɑ̃		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Bokmål Norwegian: */rˈɑu̯ðɑr/ - /ɾøː/ <ɾøː>
@@ -475,11 +515,13 @@ stˈɔːlɑz > stˈɔːlɑr	/z/ -> /r/
 stˈɔːlɑr		Final form
 
 "storm_1": /stˈurmɑz/ <sturmaz>
-	>Bokmål Norwegian: */stˈurmɑr/ - /stɔɾm/ <stɔɾm>
+	>Bokmål Norwegian: */stˈormɑr/ - /stɔɾm/ <stɔɾm>
 stˈurmɑz		Etymon
-STAGE 1: NORTH GERMANIC
-stˈurmɑz > stˈurmɑr	/z/ -> /r/
-stˈurmɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+stˈormɑz > stˈormɑr	/z/ -> /r/
+stˈormɑr		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Bokmål Norwegian: */sˈunur/ - /sœn/ <sœn>
@@ -514,11 +556,13 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Bokmål Norwegian: */ˈuxnɑr/ - /ɔʋn/ <ɔʋn>
+	>Bokmål Norwegian: */ˈoxnɑr/ - /ɔʋn/ <ɔʋn>
 ˈuxnɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ˈuxnɑz > ˈuxnɑr	/z/ -> /r/
-ˈuxnɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ˈoxnɑz > ˈoxnɑr	/z/ -> /r/
+ˈoxnɑr		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Bokmål Norwegian: */wˈɑrmɑr/ - /vɑɾm/ <vɑɾm>
@@ -535,14 +579,19 @@ wˈindɑz > wˈindɑr	/z/ -> /r/
 wˈindɑr		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Bokmål Norwegian: */wˈullɔː/ - /ʉlː/ <ʉlː>
+	>Bokmål Norwegian: */wˈollo/ - /ʉlː/ <ʉlː>
 wˈullɔː		Etymon
-wˈullɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Bokmål Norwegian: */wˈurðɑ̃/ - /uːɾ/ <uːɾ>
+	>Bokmål Norwegian: */wˈorðɑ̃/ - /uːɾ/ <uːɾ>
 wˈurðɑ̃		Etymon
-wˈurðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈorðɑ̃		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Bokmål Norwegian: */θˈiŋɡɑ̃/ - /tʰɪŋ/ <tʰɪŋ>

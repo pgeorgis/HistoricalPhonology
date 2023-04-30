@@ -1,4 +1,4 @@
-Icelandic: 0.0% [0/96] (average 0 changes)
+Icelandic: 0.0% [0/97] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Icelandic: */ˈɑxtɔːu̯/ - /ˈɑuh͡ta/ <ˈɑuh͡ta>
@@ -34,14 +34,18 @@ STAGE 2: ICELANDIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Icelandic: */ˈɑu̯ɣɔː/ - /ˈœːyɣa/ <ˈœːyɣa>
+	>Icelandic: */ˈɑu̯ɣo/ - /ˈœːyɣa/ <ˈœːyɣa>
 ˈɑu̯ɣɔː		Etymon
-ˈɑu̯ɣɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+ˈɑu̯ɣo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Icelandic: */ˈɑu̯sɔː/ - /ˈɛːira/ <ˈɛːira>
+	>Icelandic: */ˈɑu̯so/ - /ˈɛːira/ <ˈɛːira>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Icelandic: */bˈɑi̯nɑ̃/ - /b̥ɛːin/ <b̥ɛːin>
@@ -49,11 +53,14 @@ bˈɑi̯nɑ̃		Etymon
 bˈɑi̯nɑ̃		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Icelandic: */bˈɑtirɔː/ - /b̥ˈɛːtɾɪ/ <b̥ˈɛːtɾɪ>
+	>Icelandic: */bˈætiro/ - /b̥ˈɛːtɾɪ/ <b̥ˈɛːtɾɪ>
 bˈɑtizɔː		Etymon
-STAGE 1: NORTH GERMANIC
-bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
-bˈɑtirɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+bˈætizɔː > bˈætizo	/ɔː/ -> /o/
+STAGE 2: NORTH GERMANIC
+bˈætizo > bˈætiro	/z/ -> /r/
+bˈætiro		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Icelandic: */bˈɑθɑ̃/ - /b̥aːθ/ <b̥aːθ>
@@ -91,17 +98,28 @@ STAGE 2: ICELANDIC
 dˈɑɣɑr > dˈɑɣɑr̥	/r/ is devoiced word-finally
 dˈɑɣɑr̥		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Icelandic: */dˈɑu̯θur̥/ - /d̥ˈœːyðɪ/ <d̥ˈœːyðɪ>
+dˈɑu̯θuz		Etymon
+STAGE 1: NORTH GERMANIC
+dˈɑu̯θuz > dˈɑu̯θur	/z/ -> /r/
+STAGE 2: ICELANDIC
+dˈɑu̯θur > dˈɑu̯θur̥	/r/ is devoiced word-finally
+dˈɑu̯θur̥		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Icelandic: */drˈiŋkɑnɑ̃/ - /d̥rɛkː/ <d̥rɛkː>
 drˈiŋkɑnɑ̃		Etymon
 drˈiŋkɑnɑ̃		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Icelandic: */dˈuxtɛːr̥/ - /d̥ˈɔuh͡tɪr̥/ <d̥ˈɔuh͡tɪr̥>
+	>Icelandic: */dˈoxtɛːr̥/ - /d̥ˈɔuh͡tɪr̥/ <d̥ˈɔuh͡tɪr̥>
 dˈuxtɛːr		Etymon
-STAGE 1: ICELANDIC
-dˈuxtɛːr > dˈuxtɛːr̥	/r/ is devoiced word-finally
-dˈuxtɛːr̥		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: ICELANDIC
+dˈoxtɛːr > dˈoxtɛːr̥	/r/ is devoiced word-finally
+dˈoxtɛːr̥		Final form
 
 "I_1": /ˈek/ <ek>
 	>Icelandic: */ˈek/ - /jɛːɣ̥/ <jɛːɣ̥>
@@ -147,13 +165,15 @@ STAGE 2: ICELANDIC
 ɸˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Icelandic: */ɸˈullɑr̥/ - /fˈʏt͡ɬʏr̥/ <fˈʏt͡ɬʏr̥>
+	>Icelandic: */ɸˈollɑr̥/ - /fˈʏt͡ɬʏr̥/ <fˈʏt͡ɬʏr̥>
 ɸˈullɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ɸˈullɑz > ɸˈullɑr	/z/ -> /r/
-STAGE 2: ICELANDIC
-ɸˈullɑr > ɸˈullɑr̥	/r/ is devoiced word-finally
-ɸˈullɑr̥		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ɸˈollɑz > ɸˈollɑr	/z/ -> /r/
+STAGE 3: ICELANDIC
+ɸˈollɑr > ɸˈollɑr̥	/r/ is devoiced word-finally
+ɸˈollɑr̥		Final form
 
 "goose_1": /ɣˈɑns/ <gans>
 	>Icelandic: */ɣˈɑns/ - /ɟ̥aːis/ <ɟ̥aːis>
@@ -220,14 +240,18 @@ xˈɑndur > xˈɑndur̥	/r/ is devoiced word-finally
 xˈɑndur̥		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Icelandic: */xˈɑu̯βuðɑ̃/ - /hˈœːvʏθ/ <hˈœːvʏθ>
+	>Icelandic: */xˈɑu̯βoðɑ̃/ - /hˈœːvʏθ/ <hˈœːvʏθ>
 xˈɑu̯βuðɑ̃		Etymon
-xˈɑu̯βuðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈɑu̯βoðɑ̃		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Icelandic: */xˈertɔː/ - /hjˈarta/ <hjˈarta>
+	>Icelandic: */xˈerto/ - /hjˈarta/ <hjˈarta>
 xˈertɔː		Etymon
-xˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+xˈerto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Icelandic: */xrˈiŋɡɑr̥/ - /hrˈiŋɡ̥ʏr/ <hrˈiŋɡ̥ʏr>
@@ -239,9 +263,11 @@ xrˈiŋɡɑr > xrˈiŋɡɑr̥	/r/ is devoiced word-finally
 xrˈiŋɡɑr̥		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Icelandic: */xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ - /hˈʏːnɑuŋɡ̥/ <hˈʏːnɑuŋɡ̥>
+	>Icelandic: */xˈonɑɣɑ̃~xˈonɑŋɡɑ̃/ - /hˈʏːnɑuŋɡ̥/ <hˈʏːnɑuŋɡ̥>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Icelandic: */xˈundɑrɑðɑ̃/ - /hˈʏnd̥ɾaθ/ <hˈʏnd̥ɾaθ>
@@ -267,14 +293,18 @@ xˈuŋɡrur > xˈuŋɡrur̥	/r/ is devoiced word-finally
 xˈuŋɡrur̥		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Icelandic: */xˈurnɑ̃/ - /hɔrt͡n̥/ <hɔrt͡n̥>
+	>Icelandic: */xˈornɑ̃/ - /hɔrt͡n̥/ <hɔrt͡n̥>
 xˈurnɑ̃		Etymon
-xˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈornɑ̃		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Icelandic: */xˈuːsɑ̃/ - /huːs/ <huːs>
+	>Icelandic: */xˈoːsɑ̃/ - /huːs/ <huːs>
 xˈuːsɑ̃		Etymon
-xˈuːsɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈoːsɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Icelandic: */xʷˈɑt/ - /kʰvaːθ/ <kʰvaːθ>
@@ -338,9 +368,11 @@ knˈewɑ̃		Etymon
 knˈewɑ̃		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Icelandic: */kˈurnɑ̃/ - /kʰɔrt͡n̥/ <kʰɔrt͡n̥>
+	>Icelandic: */kˈornɑ̃/ - /kʰɔrt͡n̥/ <kʰɔrt͡n̥>
 kˈurnɑ̃		Etymon
-kˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+kˈornɑ̃		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Icelandic: */kˈuːr̥/ - /cʰiːr̥/ <cʰiːr̥>
@@ -375,9 +407,11 @@ lˈɑu̯βɑ̃		Etymon
 lˈɑu̯βɑ̃		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Icelandic: */lˈiβrɔː/ - /lˈɪːvʏr̥/ <lˈɪːvʏr̥>
+	>Icelandic: */lˈiβro/ - /lˈɪːvʏr̥/ <lˈɪːvʏr̥>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Icelandic: */mˈeluks/ - /mjɔul̥k/ <mjɔul̥k>
@@ -385,9 +419,11 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Icelandic: */mˈɛːnɔː/ - /mˈɑːunɪ/ <mˈɑːunɪ>
+	>Icelandic: */mˈɛːno/ - /mˈɑːunɪ/ <mˈɑːunɪ>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Icelandic: */mˈɔːðɛːr̥/ - /mˈɔːuðɪr̥/ <mˈɔːuðɪr̥>
@@ -434,9 +470,11 @@ nˈɑkʷɑðɑr > nˈɑkʷɑðɑr̥	/r/ is devoiced word-finally
 nˈɑkʷɑðɑr̥		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Icelandic: */nˈɑmɔː/ - /napn̥/ <napn̥>
+	>Icelandic: */nˈɑmo/ - /napn̥/ <napn̥>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Icelandic: */nˈewun/ - /nˈiːjʏ/ <nˈiːjʏ>
@@ -444,9 +482,11 @@ nˈewun		Etymon
 nˈewun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Icelandic: */nˈɛːθlɔː/ - /nɑːul/ <nɑːul>
+	>Icelandic: */nˈɛːθlo/ - /nɑːul/ <nɑːul>
 nˈɛːθlɔː		Etymon
-nˈɛːθlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+nˈɛːθlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Icelandic: */nˈiu̯jɑr̥/ - /niːr̥/ <niːr̥>
@@ -458,9 +498,11 @@ nˈiu̯jɑr > nˈiu̯jɑr̥	/r/ is devoiced word-finally
 nˈiu̯jɑr̥		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Icelandic: */nˈurθrɑ̃/ - /nˈɔrðʏr̥/ <nˈɔrðʏr̥>
+	>Icelandic: */nˈorθrɑ̃/ - /nˈɔrðʏr̥/ <nˈɔrðʏr̥>
 nˈurθrɑ̃		Etymon
-nˈurθrɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+nˈorθrɑ̃		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Icelandic: */rˈɑu̯ðɑr̥/ - /rˈœːyðʏr̥/ <rˈœːyðʏr̥>
@@ -543,13 +585,15 @@ stˈɔːlɑr > stˈɔːlɑr̥	/r/ is devoiced word-finally
 stˈɔːlɑr̥		Final form
 
 "storm_1": /stˈurmɑz/ <sturmaz>
-	>Icelandic: */stˈurmɑr̥/ - /stˈɔrmʏr̥/ <stˈɔrmʏr̥>
+	>Icelandic: */stˈormɑr̥/ - /stˈɔrmʏr̥/ <stˈɔrmʏr̥>
 stˈurmɑz		Etymon
-STAGE 1: NORTH GERMANIC
-stˈurmɑz > stˈurmɑr	/z/ -> /r/
-STAGE 2: ICELANDIC
-stˈurmɑr > stˈurmɑr̥	/r/ is devoiced word-finally
-stˈurmɑr̥		Final form
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+stˈormɑz > stˈormɑr	/z/ -> /r/
+STAGE 3: ICELANDIC
+stˈormɑr > stˈormɑr̥	/r/ is devoiced word-finally
+stˈormɑr̥		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Icelandic: */sˈunur̥/ - /sˈɔːnʏr̥/ <sˈɔːnʏr̥>
@@ -586,13 +630,15 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Icelandic: */ˈuxnɑr̥/ - /ɔpn̥/ <ɔpn̥>
+	>Icelandic: */ˈoxnɑr̥/ - /ɔpn̥/ <ɔpn̥>
 ˈuxnɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ˈuxnɑz > ˈuxnɑr	/z/ -> /r/
-STAGE 2: ICELANDIC
-ˈuxnɑr > ˈuxnɑr̥	/r/ is devoiced word-finally
-ˈuxnɑr̥		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ˈoxnɑz > ˈoxnɑr	/z/ -> /r/
+STAGE 3: ICELANDIC
+ˈoxnɑr > ˈoxnɑr̥	/r/ is devoiced word-finally
+ˈoxnɑr̥		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Icelandic: */wˈɑrmɑr̥/ - /vˈarmʏr̥/ <vˈarmʏr̥>
@@ -613,14 +659,19 @@ wˈindɑr > wˈindɑr̥	/r/ is devoiced word-finally
 wˈindɑr̥		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Icelandic: */wˈullɔː/ - /ʏt͡ɬ/ <ʏt͡ɬ>
+	>Icelandic: */wˈollo/ - /ʏt͡ɬ/ <ʏt͡ɬ>
 wˈullɔː		Etymon
-wˈullɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Icelandic: */wˈurðɑ̃/ - /ɔrð/ <ɔrð>
+	>Icelandic: */wˈorðɑ̃/ - /ɔrð/ <ɔrð>
 wˈurðɑ̃		Etymon
-wˈurðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈorðɑ̃		Final form
 
 "three_1": /θrˈiːz/ <þrīz>
 	>Icelandic: */θrˈiːr̥/ - /θriːr̥/ <θriːr̥>
@@ -632,10 +683,12 @@ STAGE 2: ICELANDIC
 θrˈiːr̥		Final form
 
 "thorn_1": /θˈurnɑz/ <þurnaz>
-	>Icelandic: */θˈurnɑr̥/ - /θˈɪrt͡nɪr̥/ <θˈɪrt͡nɪr̥>
+	>Icelandic: */θˈornɑr̥/ - /θˈɪrt͡nɪr̥/ <θˈɪrt͡nɪr̥>
 θˈurnɑz		Etymon
-STAGE 1: NORTH GERMANIC
-θˈurnɑz > θˈurnɑr	/z/ -> /r/
-STAGE 2: ICELANDIC
-θˈurnɑr > θˈurnɑr̥	/r/ is devoiced word-finally
-θˈurnɑr̥		Final form
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+θˈornɑz > θˈornɑr	/z/ -> /r/
+STAGE 3: ICELANDIC
+θˈornɑr > θˈornɑr̥	/r/ is devoiced word-finally
+θˈornɑr̥		Final form

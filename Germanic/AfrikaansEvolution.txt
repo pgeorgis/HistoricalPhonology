@@ -1,4 +1,4 @@
-Afrikaans: 0.0% [0/98] (average 0 changes)
+Afrikaans: 0.0% [0/99] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Afrikaans: */ˈɑχtɔːu̯/ - /aχt/ <aχt>
@@ -32,16 +32,20 @@ STAGE 1: WEST GERMANIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Afrikaans: */ˈɑu̯χɔː/ - /ʊə̯χ/ <ʊə̯χ>
+	>Afrikaans: */ˈɑu̯χo/ - /ʊə̯χ/ <ʊə̯χ>
 ˈɑu̯ɣɔː		Etymon
-STAGE 1: AFRIKAANS
-ˈɑu̯ɣɔː > ˈɑu̯χɔː	/ɣ, x/ merged to /χ/
-ˈɑu̯χɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+STAGE 2: AFRIKAANS
+ˈɑu̯ɣo > ˈɑu̯χo	/ɣ, x/ merged to /χ/
+ˈɑu̯χo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Afrikaans: */ˈɑu̯sɔː/ - /ʊə̯ɾ/ <ʊə̯ɾ>
+	>Afrikaans: */ˈɑu̯so/ - /ʊə̯ɾ/ <ʊə̯ɾ>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Afrikaans: */bˈɑi̯nɑ̃/ - /bɪə̯n/ <bɪə̯n>
@@ -49,11 +53,14 @@ bˈɑi̯nɑ̃		Etymon
 bˈɑi̯nɑ̃		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Afrikaans: */bˈɑtirɔː/ - /bɪə̯təɾ/ <bɪə̯təɾ>
+	>Afrikaans: */bˈætiro/ - /bɪə̯təɾ/ <bɪə̯təɾ>
 bˈɑtizɔː		Etymon
-STAGE 1: WEST GERMANIC
-bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
-bˈɑtirɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+bˈætizɔː > bˈætizo	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+bˈætizo > bˈætiro	/z/ -> /r/
+bˈætiro		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Afrikaans: */bˈɑdɑ̃/ - /bad̥/ <bad̥>
@@ -89,13 +96,15 @@ brˈɔːθɛːr > brˈɔːdɛːr	/θ/ -> /d/
 brˈɔːdɛːr		Final form
 
 "bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Afrikaans: */brˈuχχjɔ̃ː/ - /brˈœχ/ <brug>
+	>Afrikaans: */brˈyχχjɔ̃ː/ - /brˈœχ/ <brug>
 brˈuɣjɔ̃ː		Etymon
-STAGE 1: WEST GERMANIC
-brˈuɣjɔ̃ː > brˈuɣɣjɔ̃ː	West Germanic gemination before /j/
-STAGE 2: AFRIKAANS
-brˈuɣɣjɔ̃ː > brˈuχχjɔ̃ː	/ɣ, x/ merged to /χ/
-brˈuχχjɔ̃ː		Final form
+STAGE 1: NORTHWEST GERMANIC
+brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+brˈyɣjɔ̃ː > brˈyɣɣjɔ̃ː	West Germanic gemination before /j/
+STAGE 3: AFRIKAANS
+brˈyɣɣjɔ̃ː > brˈyχχjɔ̃ː	/ɣ, x/ merged to /χ/
+brˈyχχjɔ̃ː		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Afrikaans: */dˈɑχ/ - /daχ/ <daχ>
@@ -106,17 +115,28 @@ STAGE 2: AFRIKAANS
 dˈɑɣ > dˈɑχ	/ɣ, x/ merged to /χ/
 dˈɑχ		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Afrikaans: */dˈɑu̯du/ - /dʊə̯d̥/ <dʊə̯d̥>
+dˈɑu̯θuz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑu̯θuz > dˈɑu̯θu	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD DUTCH
+dˈɑu̯θu > dˈɑu̯du	/θ/ -> /d/
+dˈɑu̯du		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Afrikaans: */drˈiŋkɑnɑ̃/ - /drəŋk/ <drəŋk>
 drˈiŋkɑnɑ̃		Etymon
 drˈiŋkɑnɑ̃		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Afrikaans: */dˈuχtɛːr/ - /dɔχtəɾ/ <dɔχtəɾ>
+	>Afrikaans: */dˈoχtɛːr/ - /dɔχtəɾ/ <dɔχtəɾ>
 dˈuxtɛːr		Etymon
-STAGE 1: AFRIKAANS
-dˈuxtɛːr > dˈuχtɛːr	/ɣ, x/ merged to /χ/
-dˈuχtɛːr		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: AFRIKAANS
+dˈoxtɛːr > dˈoχtɛːr	/ɣ, x/ merged to /χ/
+dˈoχtɛːr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Afrikaans: */ˈek/ - /æk/ <æk>
@@ -167,12 +187,14 @@ STAGE 1: WEST GERMANIC
 fˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Afrikaans: */fˈull/ - /fɔɫ/ <fɔɫ>
+	>Afrikaans: */fˈoll/ - /fɔɫ/ <fɔɫ>
 ɸˈullɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈullɑz > ɸˈull	Loss of /-(ɑ)z/ suffix
-ɸˈull > fˈull	/ɸ/ -> /f/
-fˈull		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈoll	Loss of /-(ɑ)z/ suffix
+ɸˈoll > fˈoll	/ɸ/ -> /f/
+fˈoll		Final form
 
 "goose_1": /ɣˈɑns/ <gans>
 	>Afrikaans: */χˈɑns/ - /χans/ <χans>
@@ -235,19 +257,23 @@ xˈɑndu > hˈɑndu	/x/ -> /h/ except before obstruents
 hˈɑndu		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Afrikaans: */hˈɑu̯βudɑ̃/ - /ɦʊə̯f/ <ɦʊə̯f>
+	>Afrikaans: */hˈɑu̯βodɑ̃/ - /ɦʊə̯f/ <ɦʊə̯f>
 xˈɑu̯βuðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑu̯βuðɑ̃ > hˈɑu̯βuðɑ̃	/x/ -> /h/ except before obstruents
-hˈɑu̯βuðɑ̃ > hˈɑu̯βudɑ̃	/ð/ -> /d/
-hˈɑu̯βudɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/ except before obstruents
+hˈɑu̯βoðɑ̃ > hˈɑu̯βodɑ̃	/ð/ -> /d/
+hˈɑu̯βodɑ̃		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Afrikaans: */hˈertɔː/ - /ɦart/ <ɦart>
+	>Afrikaans: */hˈerto/ - /ɦart/ <ɦart>
 xˈertɔː		Etymon
-STAGE 1: WEST GERMANIC
-xˈertɔː > hˈertɔː	/x/ -> /h/ except before obstruents
-hˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+xˈerto > hˈerto	/x/ -> /h/ except before obstruents
+hˈerto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Afrikaans: */rˈiŋɡ/ - /rəŋ/ <rəŋ>
@@ -260,13 +286,15 @@ r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equ
 rˈiŋɡ		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Afrikaans: */hˈunɑχɑ̃~hˈunɑŋɡɑ̃/ - /ɦɪø̯nəŋ/ <ɦɪø̯nəŋ>
+	>Afrikaans: */hˈonɑχɑ̃~hˈonɑŋɡɑ̃/ - /ɦɪø̯nəŋ/ <ɦɪø̯nəŋ>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > hˈunɑɣɑ̃~hˈunɑŋɡɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: AFRIKAANS
-hˈunɑɣɑ̃~hˈunɑŋɡɑ̃ > hˈunɑχɑ̃~hˈunɑŋɡɑ̃	/ɣ, x/ merged to /χ/
-hˈunɑχɑ̃~hˈunɑŋɡɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃ > hˈonɑɣɑ̃~hˈonɑŋɡɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: AFRIKAANS
+hˈonɑɣɑ̃~hˈonɑŋɡɑ̃ > hˈonɑχɑ̃~hˈonɑŋɡɑ̃	/ɣ, x/ merged to /χ/
+hˈonɑχɑ̃~hˈonɑŋɡɑ̃		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Afrikaans: */hˈundɑrɑdɑ̃/ - /ɦɔndərd̥/ <ɦɔndərd̥>
@@ -293,18 +321,22 @@ xˈuŋɡru > hˈuŋɡru	/x/ -> /h/ except before obstruents
 hˈuŋɡru		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Afrikaans: */hˈurnɑ̃/ - /ɦʊə̯rəŋ/ <ɦʊə̯rəŋ>
+	>Afrikaans: */hˈornɑ̃/ - /ɦʊə̯rəŋ/ <ɦʊə̯rəŋ>
 xˈurnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈurnɑ̃ > hˈurnɑ̃	/x/ -> /h/ except before obstruents
-hˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/ except before obstruents
+hˈornɑ̃		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Afrikaans: */hˈuːsɑ̃/ - /ɦœi̯s/ <ɦœi̯s>
+	>Afrikaans: */hˈoːsɑ̃/ - /ɦœi̯s/ <ɦœi̯s>
 xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > hˈuːsɑ̃	/x/ -> /h/ except before obstruents
-hˈuːsɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈoːsɑ̃ > hˈoːsɑ̃	/x/ -> /h/ except before obstruents
+hˈoːsɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Afrikaans: */hʷˈɑt/ - /vat/ <vat>
@@ -363,9 +395,11 @@ knˈewɑ̃		Etymon
 knˈewɑ̃		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Afrikaans: */kˈurnɑ̃/ - /kʊə̯rəŋ/ <kʊə̯rəŋ>
+	>Afrikaans: */kˈornɑ̃/ - /kʊə̯rəŋ/ <kʊə̯rəŋ>
 kˈurnɑ̃		Etymon
-kˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+kˈornɑ̃		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Afrikaans: */kˈuː/ - /kuːi̯/ <kuːi̯>
@@ -389,9 +423,11 @@ lˈɑŋɡɑz > lˈɑŋɡ	Loss of /-(ɑ)z/ suffix
 lˈɑŋɡ		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Afrikaans: */lˈiβrɔː/ - /ɫɪə̯vər/ <ɫɪə̯vər>
+	>Afrikaans: */lˈiβro/ - /ɫɪə̯vər/ <ɫɪə̯vər>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Afrikaans: */mˈeluks/ - /mɛɫk/ <mɛɫk>
@@ -399,9 +435,11 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Afrikaans: */mˈɛːnɔː/ - /mɑːn/ <mɑːn>
+	>Afrikaans: */mˈɛːno/ - /mɑːn/ <mɑːn>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Afrikaans: */mˈɔːdɛːr/ - /mudəɾ/ <mudəɾ>
@@ -449,9 +487,11 @@ nˈɑkʷɑð > nˈɑkʷɑd	/ð/ -> /d/
 nˈɑkʷɑd		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Afrikaans: */nˈɑmɔː/ - /nɑːm/ <nɑːm>
+	>Afrikaans: */nˈɑmo/ - /nɑːm/ <nɑːm>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Afrikaans: */nˈewun/ - /nɪə̯χə/ <nɪə̯χə>
@@ -459,11 +499,13 @@ nˈewun		Etymon
 nˈewun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Afrikaans: */nˈɛːdlɔː/ - /nɑːɫd̥/ <nɑːɫd̥>
+	>Afrikaans: */nˈɛːdlo/ - /nɑːɫd̥/ <nɑːɫd̥>
 nˈɛːθlɔː		Etymon
-STAGE 1: OLD DUTCH
-nˈɛːθlɔː > nˈɛːdlɔː	/θ/ -> /d/
-nˈɛːdlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+STAGE 2: OLD DUTCH
+nˈɛːθlo > nˈɛːdlo	/θ/ -> /d/
+nˈɛːdlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Afrikaans: */nˈiu̯j/ - /nit/ <nit>
@@ -473,11 +515,13 @@ nˈiu̯jɑz > nˈiu̯j	Loss of /-(ɑ)z/ suffix
 nˈiu̯j		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Afrikaans: */nˈurdrɑ̃/ - /nʊə̯ɾd̥/ <nʊə̯ɾd̥>
+	>Afrikaans: */nˈordrɑ̃/ - /nʊə̯ɾd̥/ <nʊə̯ɾd̥>
 nˈurθrɑ̃		Etymon
-STAGE 1: OLD DUTCH
-nˈurθrɑ̃ > nˈurdrɑ̃	/θ/ -> /d/
-nˈurdrɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: OLD DUTCH
+nˈorθrɑ̃ > nˈordrɑ̃	/θ/ -> /d/
+nˈordrɑ̃		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Afrikaans: */rˈɑu̯d/ - /roːi/ <roːi>
@@ -568,11 +612,13 @@ stˈɔːlɑz > stˈɔːl	Loss of /-(ɑ)z/ suffix
 stˈɔːl		Final form
 
 "storm_1": /stˈurmɑz/ <sturmaz>
-	>Afrikaans: */stˈurm/ - /stɔɾəm/ <stɔɾəm>
+	>Afrikaans: */stˈorm/ - /stɔɾəm/ <stɔɾəm>
 stˈurmɑz		Etymon
-STAGE 1: WEST GERMANIC
-stˈurmɑz > stˈurm	Loss of /-(ɑ)z/ suffix
-stˈurm		Final form
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+stˈormɑz > stˈorm	Loss of /-(ɑ)z/ suffix
+stˈorm		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Afrikaans: */sˈunu/ - /sɪø̯n/ <sɪø̯n>
@@ -616,14 +662,16 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Afrikaans: */ˈun/ - /ʊə̯nt/ <ʊə̯nt>
+	>Afrikaans: */ˈon/ - /ʊə̯nt/ <ʊə̯nt>
 ˈuxnɑz		Etymon
-STAGE 1: WEST GERMANIC
-ˈuxnɑz > ˈuxn	Loss of /-(ɑ)z/ suffix
-ˈuxn > ˈuhn	/x/ -> /h/ except before obstruents
-ˈuhn > ˈun̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-ˈun̥ > ˈun	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-ˈun		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈoxnɑz > ˈoxn	Loss of /-(ɑ)z/ suffix
+ˈoxn > ˈohn	/x/ -> /h/ except before obstruents
+ˈohn > ˈon̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+ˈon̥ > ˈon	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+ˈon		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Afrikaans: */wˈɑrm/ - /varm/ <varm>
@@ -640,16 +688,21 @@ wˈindɑz > wˈind	Loss of /-(ɑ)z/ suffix
 wˈind		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Afrikaans: */wˈullɔː/ - /vɔɫ/ <vɔɫ>
+	>Afrikaans: */wˈollo/ - /vɔɫ/ <vɔɫ>
 wˈullɔː		Etymon
-wˈullɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Afrikaans: */wˈurdɑ̃/ - /vʊə̯rd̥/ <vʊə̯rd̥>
+	>Afrikaans: */wˈordɑ̃/ - /vʊə̯rd̥/ <vʊə̯rd̥>
 wˈurðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-wˈurðɑ̃ > wˈurdɑ̃	/ð/ -> /d/
-wˈurdɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+wˈorðɑ̃ > wˈordɑ̃	/ð/ -> /d/
+wˈordɑ̃		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Afrikaans: */dˈiŋɡɑ̃/ - /dəŋ/ <dəŋ>
@@ -677,10 +730,12 @@ STAGE 2: OLD DUTCH
 dˈunr		Final form
 
 "thorn_1": /θˈurnɑz/ <þurnaz>
-	>Afrikaans: */dˈurn/ - /dʊə̯rəŋ/ <dʊə̯rəŋ>
+	>Afrikaans: */dˈorn/ - /dʊə̯rəŋ/ <dʊə̯rəŋ>
 θˈurnɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈurnɑz > θˈurn	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD DUTCH
-θˈurn > dˈurn	/θ/ -> /d/
-dˈurn		Final form
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+θˈornɑz > θˈorn	Loss of /-(ɑ)z/ suffix
+STAGE 3: OLD DUTCH
+θˈorn > dˈorn	/θ/ -> /d/
+dˈorn		Final form

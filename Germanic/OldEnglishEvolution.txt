@@ -1,4 +1,4 @@
-Old English: 32.0% [32/100] (average 2.1 changes)
+Old English: 34.7% [35/101] (average 3.2 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Old English: */ˈɑxtɔːu̯/ - /ˈæɑ̯xtɑ/ <eahta>
@@ -28,19 +28,23 @@ STAGE 1: OLD ENGLISH
 ˈɑʃɔː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Old English: */ˈæɑ̯ɡɔː/ - /ˈæːɑ̯je/ <ēaġe>
+	>Old English: */ˈæɑ̯ɡo/ - /ˈæːɑ̯je/ <ēaġe>
 ˈɑu̯ɣɔː		Etymon
-STAGE 1: OLD ENGLISH
-ˈɑu̯ɣɔː > ˈæɑ̯ɣɔː	Diphthong height harmonization
-ˈæɑ̯ɣɔː > ˈæɑ̯ɡɔː	/ɣ/ -> /ɡ/
-ˈæɑ̯ɡɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+STAGE 2: OLD ENGLISH
+ˈɑu̯ɣo > ˈæɑ̯ɣo	Diphthong height harmonization
+ˈæɑ̯ɣo > ˈæɑ̯ɡo	/ɣ/ -> /ɡ/
+ˈæɑ̯ɡo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Old English: */ˈæɑ̯sɔː/ - /ˈæːɑ̯re/ <ēare>
+	>Old English: */ˈæɑ̯so/ - /ˈæːɑ̯re/ <ēare>
 ˈɑu̯sɔː		Etymon
-STAGE 1: OLD ENGLISH
-ˈɑu̯sɔː > ˈæɑ̯sɔː	Diphthong height harmonization
-ˈæɑ̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+STAGE 2: OLD ENGLISH
+ˈɑu̯so > ˈæɑ̯so	Diphthong height harmonization
+ˈæɑ̯so		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Old English: */bˈɑθ/ - /bˈæθ/ <bæþ>
@@ -71,19 +75,35 @@ brˈɔːθɛːr		Etymon
 brˈɔːθɛːr		Final form
 
 "bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Old English: */brˈuɡɡjɔː/ - /brˈyʤ/ <bryċġ>
+	>Old English: */brˈyjɡjɔː/ - /brˈyʤ/ <bryċġ>
 brˈuɣjɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+brˈyɣjɔ̃ː > brˈyɣɣjɔ̃ː	West Germanic gemination before /j/
+STAGE 3: ANGLO-FRISIAN
+brˈyɣɣjɔ̃ː > brˈyʝɣjɔ̃ː	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
+STAGE 4: OLD ENGLISH
+brˈyʝɣjɔ̃ː > brˈyʝɣjɔː	Vowel denasalization
+brˈyʝɣjɔː > brˈyʝɡjɔː	/ɣ/ -> /ɡ/
+brˈyʝɡjɔː > brˈyjɡjɔː	/ʝ/ -> /j/
+brˈyjɡjɔː		Final form
+
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Old English: */dˈæɑ̯θu/ - /dˈæːɑ̯θ/ <dēaþ>
+dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
-brˈuɣjɔ̃ː > brˈuɣɣjɔ̃ː	West Germanic gemination before /j/
+dˈɑu̯θuz > dˈɑu̯θu	Loss of /-(ɑ)z/ suffix
 STAGE 2: OLD ENGLISH
-brˈuɣɣjɔ̃ː > brˈuɣɣjɔː	Vowel denasalization
-brˈuɣɣjɔː > brˈuɡɡjɔː	/ɣ/ -> /ɡ/
-brˈuɡɡjɔː		Final form
+dˈɑu̯θu > dˈæɑ̯θu	Diphthong height harmonization
+dˈæɑ̯θu		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Old English: */dˈuxtɛːr/ - /dˈoxtor/ <dohtor>
+	>Old English: */dˈoxtɛːr/ - /dˈoxtor/ <dohtor>
 dˈuxtɛːr		Etymon
-dˈuxtɛːr		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Old English: */ˈek/ - /ˈiʧ/ <iċ>
@@ -122,6 +142,16 @@ fˈedwɔːr		Final form
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
 fˈɔːts		Final form
+
+"full_1": /ɸˈullɑz/ <fullaz>
+	>Old English: */fˈoll/ - /fˈull/ <full>
+ɸˈullɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈoll	Loss of /-(ɑ)z/ suffix
+ɸˈoll > fˈoll	/ɸ/ -> /f/
+fˈoll		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Old English: */jˈeβɑn/ - /jˈiy̯vɑn/ <ġiefan>
@@ -188,26 +218,30 @@ xˈɑndu > hˈɑndu	/x/ -> /h/ except before obstruents
 hˈɑndu		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Old English: */hˈæɑ̯βud/ - /hˈæːɑ̯vod/ <hēafod>
+	>Old English: */hˈæɑ̯βod/ - /hˈæːɑ̯vod/ <hēafod>
 xˈɑu̯βuðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑu̯βuðɑ̃ > hˈɑu̯βuðɑ̃	/x/ -> /h/ except before obstruents
-hˈɑu̯βuðɑ̃ > hˈɑu̯βudɑ̃	/ð/ -> /d/
-STAGE 2: ANGLO-FRISIAN
-hˈɑu̯βudɑ̃ > hˈɑu̯βud	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-STAGE 3: OLD ENGLISH
-hˈɑu̯βud > hˈæɑ̯βud	Diphthong height harmonization
-hˈæɑ̯βud		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/ except before obstruents
+hˈɑu̯βoðɑ̃ > hˈɑu̯βodɑ̃	/ð/ -> /d/
+STAGE 3: ANGLO-FRISIAN
+hˈɑu̯βodɑ̃ > hˈɑu̯βod	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+STAGE 4: OLD ENGLISH
+hˈɑu̯βod > hˈæɑ̯βod	Diphthong height harmonization
+hˈæɑ̯βod		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Old English: */hˈeo̯rtɔː/ - /hˈeo̯rte/ <heorte>
+	>Old English: */hˈeo̯rto/ - /hˈeo̯rte/ <heorte>
 xˈertɔː		Etymon
-STAGE 1: WEST GERMANIC
-xˈertɔː > hˈertɔː	/x/ -> /h/ except before obstruents
-STAGE 2: OLD ENGLISH
-hˈertɔː > hˈeu̯rtɔː	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-hˈeu̯rtɔː > hˈeo̯rtɔː	Diphthong height harmonization
-hˈeo̯rtɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+xˈerto > hˈerto	/x/ -> /h/ except before obstruents
+STAGE 3: OLD ENGLISH
+hˈerto > hˈeu̯rto	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+hˈeu̯rto > hˈeo̯rto	Diphthong height harmonization
+hˈeo̯rto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Old English: */rˈiŋɡ/ - /r̥ˈiŋɡ/ <hring>
@@ -220,16 +254,18 @@ r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equ
 rˈiŋɡ		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Old English: */hˈunɑɡɑ~hˈunɑŋɡ/ - /hˈunij/ <huniġ>
+	>Old English: */hˈonɑɡɑ~hˈonɑŋɡ/ - /hˈunij/ <huniġ>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > hˈunɑɣɑ̃~hˈunɑŋɡɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈunɑɣɑ̃~hˈunɑŋɡɑ̃ > hˈunɑɣɑ̃~hˈunɑŋɡ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-STAGE 3: OLD ENGLISH
-hˈunɑɣɑ̃~hˈunɑŋɡ > hˈunɑɣɑ~hˈunɑŋɡ	Vowel denasalization
-hˈunɑɣɑ~hˈunɑŋɡ > hˈunɑɡɑ~hˈunɑŋɡ	/ɣ/ -> /ɡ/
-hˈunɑɡɑ~hˈunɑŋɡ		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃ > hˈonɑɣɑ̃~hˈonɑŋɡɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈonɑɣɑ̃~hˈonɑŋɡɑ̃ > hˈonɑɣɑ̃~hˈonɑŋɡ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+STAGE 4: OLD ENGLISH
+hˈonɑɣɑ̃~hˈonɑŋɡ > hˈonɑɣɑ~hˈonɑŋɡ	Vowel denasalization
+hˈonɑɣɑ~hˈonɑŋɡ > hˈonɑɡɑ~hˈonɑŋɡ	/ɣ/ -> /ɡ/
+hˈonɑɡɑ~hˈonɑŋɡ		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Old English: */hˈundɑrɑd/ - /hˈundred/ <hundred>
@@ -249,14 +285,16 @@ xˈuŋɡruz > xˈuŋɡru	Loss of /-(ɑ)z/ suffix
 xˈuŋɡru > hˈuŋɡru	/x/ -> /h/ except before obstruents
 hˈuŋɡru		Final form
 
-"horn_1": /xˈurnɑ̃/ <hurną>
-	>Old English: */hˈurn/ - /hˈorn/ <horn>
-xˈurnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈurnɑ̃ > hˈurnɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈurnɑ̃ > hˈurn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈurn		Final form
+"house_1": /xˈuːsɑ̃/ <hūsą>
+	>Old English: */hˈoːs/ - /hˈuːs/ <hūs>
+xˈuːsɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈoːsɑ̃ > hˈoːsɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈoːsɑ̃ > hˈoːs	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈoːs		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Old English: */hʷˈæt/ - /ʍˈæt/ <hwæt>
@@ -319,13 +357,6 @@ knˈew > knˈeu̯w	"Breaking" (diphthongization) of front vowels before /r, l, x
 knˈeu̯w > knˈeo̯w	Diphthong height harmonization
 knˈeo̯w		Final form
 
-"grain_1": /kˈurnɑ̃/ <kurną>
-	>Old English: */kˈurn/ - /kˈorn/ <corn>
-kˈurnɑ̃		Etymon
-STAGE 1: ANGLO-FRISIAN
-kˈurnɑ̃ > kˈurn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-kˈurn		Final form
-
 "leaf_1": /lˈɑu̯βɑ̃/ <laubą>
 	>Old English: */lˈæɑ̯β/ - /lˈæːɑ̯f/ <lēaf>
 lˈɑu̯βɑ̃		Etymon
@@ -336,9 +367,11 @@ lˈɑu̯β > lˈæɑ̯β	Diphthong height harmonization
 lˈæɑ̯β		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Old English: */lˈiβrɔː/ - /lˈiver/ <lifer>
+	>Old English: */lˈiβro/ - /lˈiver/ <lifer>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Old English: */mˈeo̯luks/ - /mˈeo̯ɫk/ <meolc>
@@ -349,9 +382,11 @@ mˈeu̯luks > mˈeo̯luks	Diphthong height harmonization
 mˈeo̯luks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Old English: */mˈɛːnɔː/ - /mˈoːnɑ/ <mōna>
+	>Old English: */mˈɛːno/ - /mˈoːnɑ/ <mōna>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Old English: */mˈɔːdɛːr/ - /mˈoːdor/ <mōdor>
@@ -381,9 +416,11 @@ nˈɑkʷɑd > nˈækʷæd	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 nˈækʷæd		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Old English: */nˈɑmɔː/ - /nˈɑmɑ/ <nama>
+	>Old English: */nˈɑmo/ - /nˈɑmɑ/ <nama>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Old English: */nˈeo̯wun/ - /nˈiɣon/ <nigon>
@@ -394,9 +431,11 @@ nˈeu̯wun > nˈeo̯wun	Diphthong height harmonization
 nˈeo̯wun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Old English: */nˈɛːθlɔː/ - /nˈæːdl/ <nǣdl>
+	>Old English: */nˈɛːθlo/ - /nˈæːdl/ <nǣdl>
 nˈɛːθlɔː		Etymon
-nˈɛːθlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+nˈɛːθlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Old English: */nˈiu̯j/ - /nˈiːy̯we/ <nīewe>
@@ -406,11 +445,13 @@ nˈiu̯jɑz > nˈiu̯j	Loss of /-(ɑ)z/ suffix
 nˈiu̯j		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Old English: */nˈurθr/ - /nˈorθ/ <norþ>
+	>Old English: */nˈorθr/ - /nˈorθ/ <norþ>
 nˈurθrɑ̃		Etymon
-STAGE 1: ANGLO-FRISIAN
-nˈurθrɑ̃ > nˈurθr	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-nˈurθr		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: ANGLO-FRISIAN
+nˈorθrɑ̃ > nˈorθr	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+nˈorθr		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Old English: */rˈæɑ̯d/ - /rˈæːɑ̯d/ <rēad>
@@ -486,13 +527,6 @@ STAGE 1: WEST GERMANIC
 stˈɔːlɑz > stˈɔːl	Loss of /-(ɑ)z/ suffix
 stˈɔːl		Final form
 
-"storm_1": /stˈurmɑz/ <sturmaz>
-	>Old English: */stˈurm/ - /stˈorm/ <storm>
-stˈurmɑz		Etymon
-STAGE 1: WEST GERMANIC
-stˈurmɑz > stˈurm	Loss of /-(ɑ)z/ suffix
-stˈurm		Final form
-
 "tear_1": /tˈɑxrɑ̃/ <tahrą>
 	>Old English: */tˈɑr/ - /tˈæːɑ̯r/ <tēar>
 tˈɑxrɑ̃		Etymon
@@ -529,28 +563,24 @@ tˈuŋɡɔ̃ː > tˈuŋɡɔː	Vowel denasalization
 tˈuŋɡɔː		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Old English: */ˈun/ - /ˈovn/ <ofn>
+	>Old English: */ˈon/ - /ˈovn/ <ofn>
 ˈuxnɑz		Etymon
-STAGE 1: WEST GERMANIC
-ˈuxnɑz > ˈuxn	Loss of /-(ɑ)z/ suffix
-ˈuxn > ˈuhn	/x/ -> /h/ except before obstruents
-ˈuhn > ˈun̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-ˈun̥ > ˈun	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-ˈun		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈoxnɑz > ˈoxn	Loss of /-(ɑ)z/ suffix
+ˈoxn > ˈohn	/x/ -> /h/ except before obstruents
+ˈohn > ˈon̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+ˈon̥ > ˈon	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+ˈon		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Old English: */wˈullɔː/ - /wˈuɫ/ <wool>
+	>Old English: */wˈollo/ - /wˈuɫ/ <wool>
 wˈullɔː		Etymon
-wˈullɔː		Final form
-
-"word_1": /wˈurðɑ̃/ <wurdą>
-	>Old English: */wˈurd/ - /wˈord/ <word>
-wˈurðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-wˈurðɑ̃ > wˈurdɑ̃	/ð/ -> /d/
-STAGE 2: ANGLO-FRISIAN
-wˈurdɑ̃ > wˈurd	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-wˈurd		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "thunder_1": /θˈunrɑz/ <þunraz>
 	>Old English: */θˈunr/ - /θˈunor/ <þunor>
@@ -558,13 +588,6 @@ wˈurd		Final form
 STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunr	Loss of /-(ɑ)z/ suffix
 θˈunr		Final form
-
-"thorn_1": /θˈurnɑz/ <þurnaz>
-	>Old English: */θˈurn/ - /θˈorn/ <þorn>
-θˈurnɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈurnɑz > θˈurn	Loss of /-(ɑ)z/ suffix
-θˈurn		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Old English: /ˈɑːn/ <ān> (3 changes)
@@ -638,14 +661,6 @@ STAGE 2: OLD ENGLISH
 fˈisk > fˈiʃ	/sk/ -> /ʃ/
 fˈiʃ		Final form
 
-"full_1": /ɸˈullɑz/ <fullaz>
-	>Old English: /fˈull/ <full> (2 changes)
-ɸˈullɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈullɑz > ɸˈull	Loss of /-(ɑ)z/ suffix
-ɸˈull > fˈull	/ɸ/ -> /f/
-fˈull		Final form
-
 "goose_1": /ɣˈɑns/ <gans>
 	>Old English: /ɡˈoːs/ <gōs> (4 changes)
 ɣˈɑns		Etymon
@@ -675,14 +690,16 @@ xˈundɑz > xˈund	Loss of /-(ɑ)z/ suffix
 xˈund > hˈund	/x/ -> /h/ except before obstruents
 hˈund		Final form
 
-"house_1": /xˈuːsɑ̃/ <hūsą>
-	>Old English: /hˈuːs/ <hūs> (2 changes)
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > hˈuːsɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈuːsɑ̃ > hˈuːs	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈuːs		Final form
+"horn_1": /xˈurnɑ̃/ <hurną>
+	>Old English: /hˈorn/ <horn> (3 changes)
+xˈurnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈornɑ̃ > hˈorn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈorn		Final form
 
 "in_1": /ˈin/ <in>
 	>Old English: /ˈin/ <in> (0 changes)
@@ -702,6 +719,15 @@ jˈuŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuŋɡɑz > jˈuŋɡ	Loss of /-(ɑ)z/ suffix
 jˈuŋɡ		Final form
+
+"grain_1": /kˈurnɑ̃/ <kurną>
+	>Old English: /kˈorn/ <corn> (2 changes)
+kˈurnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: ANGLO-FRISIAN
+kˈornɑ̃ > kˈorn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+kˈorn		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Old English: /kˈuː/ <cū> (1 changes)
@@ -793,6 +819,15 @@ STAGE 2: OLD ENGLISH
 stˈɑi̯n > stˈɑːn	Diphthong height harmonization
 stˈɑːn		Final form
 
+"storm_1": /stˈurmɑz/ <sturmaz>
+	>Old English: /stˈorm/ <storm> (2 changes)
+stˈurmɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+stˈormɑz > stˈorm	Loss of /-(ɑ)z/ suffix
+stˈorm		Final form
+
 "son_1": /sˈunuz/ <sunuz>
 	>Old English: /sˈunu/ <sunu> (1 changes)
 sˈunuz		Etymon
@@ -826,6 +861,17 @@ STAGE 1: WEST GERMANIC
 wˈindɑz > wˈind	Loss of /-(ɑ)z/ suffix
 wˈind		Final form
 
+"word_1": /wˈurðɑ̃/ <wurdą>
+	>Old English: /wˈord/ <word> (3 changes)
+wˈurðɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+wˈorðɑ̃ > wˈordɑ̃	/ð/ -> /d/
+STAGE 3: ANGLO-FRISIAN
+wˈordɑ̃ > wˈord	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+wˈord		Final form
+
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Old English: /θˈiŋɡ/ <þing> (1 changes)
 θˈiŋɡɑ̃		Etymon
@@ -839,3 +885,12 @@ STAGE 1: ANGLO-FRISIAN
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiː	Loss of /-(ɑ)z/ suffix
 θrˈiː		Final form
+
+"thorn_1": /θˈurnɑz/ <þurnaz>
+	>Old English: /θˈorn/ <þorn> (2 changes)
+θˈurnɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+θˈornɑz > θˈorn	Loss of /-(ɑ)z/ suffix
+θˈorn		Final form

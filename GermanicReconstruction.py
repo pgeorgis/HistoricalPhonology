@@ -32,9 +32,29 @@ def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[],
     
     return form
 
+def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
+    word = Word(word, pos=pos)
+    word.set_stage('Northwest Germanic')
+
+    # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'o(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        repls=['æ', 'ø', 'y'],
+        id='Germanic umlaut',
+        description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    )
+
+    # /a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+    word.sub(rf'u(?=ː?[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+             exception=[rf'oː?[{nasals}][{consonants}]', rf'oː?[{consonants}]+j'],
+             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
+
+    # Final /ɔː/ -> /o/
+    word.sub('ɔː$', 'o')
+
+    return word
 
 def toNorthGermanic(word, pos='', regions=[], **kwargs):
-    word = Word(word, pos=pos)
     word.set_stage('North Germanic')
 
     # /z/ -> /r/
@@ -86,7 +106,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     return word
 
 def toWestGermanic(word, pos='', regions=[], **kwargs):
-    word = Word(word, pos=pos)
     word.set_stage('West Germanic')
 
     # Loss of word-final /z/
@@ -206,6 +225,25 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
 
+    # Diphthong smoothing
+    word.multisub(
+        patterns=[r'(æː?)ɑ̯', r'e(ː)?o̯'],
+        repls=[r'\1', r'ø\1'],
+        description='Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯/ -> /æ(ː), ø(ː)/'
+    )
+
+    # Middle English stressed vowel changes
+    word.sub('ˈæː', 'ˈɑː', description='Stressed /æː/ -> /ɑː/')
+    word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
+    word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/')
+    word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ -> /i(ː)/')
+
+    # Most unstressed vowels reduced to schwa
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+
+    # Loss of word-final schwa
+    word.sub('ə$', '', description='Loss of word-final schwa')
+
     word.set_stage('Late Middle English') # (c. 1400)
 
     # Great Vowel Shift, stage 1: c.1400-1500
@@ -229,7 +267,7 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
 
     # Great Vowel Shift, stage 3: c.1550-1600
     word.multisub(
-        patterns=['æː(?!.̯)', 'ɛːi̯', 'ʊu̯', 'ɔːʊ̯', 'iu̯', 'a(?!.̯|ː)', 'o(?!.̯|ː)', 'ʊ(?!̯|ː)'],
+        patterns=['æː(?!.̯)', 'ɛːi̯', 'ʊu̯', 'ɔːʊ̯', 'iu̯', 'a(?!(.?̯)|ː)', 'o(?!(.?̯)|ː)', 'ʊ(?!̯|ː)'],
         repls=['ɛː', 'ɛː', 'əu̯', 'ɔː', 'i̯uː', 'æ', 'ɔ', 'ɤ'],
         description='Great Vowel Shift (c.1550-1600): /æː~ɛːi̯, ʊu̯, ɔːʊ̯, iu̯, a, o, ʊ/ -> /ɛː, əu̯, ɔː, i̯uː, æ, ɔ, ɤ/'
     )
@@ -444,11 +482,12 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
 # Define regions
 UpperGerman = Region(name='Upper German')
+Anglia = Region(name='Anglia')
 
 # Define lects
 OldNorse = Lect(
     name = "Old Norse",
-    innovations = [toNorthGermanic, toOldNorse]
+    innovations = [toNorthwestGermanic, toNorthGermanic, toOldNorse]
 )
 
 Swedish = Lect(
@@ -489,7 +528,7 @@ Icelandic = Lect(
 
 OldHighGerman = Lect(
     name = "Old High German",
-    innovations = [toWestGermanic, toHighGerman],
+    innovations = [toNorthwestGermanic, toWestGermanic, toHighGerman],
 )
 
 MiddleHighGerman = Lect(
@@ -525,7 +564,7 @@ Luxembourgish = Lect(
 
 OldDutch = Lect(
     name = "Old Dutch",
-    innovations = [toWestGermanic, toOldDutch]
+    innovations = [toNorthwestGermanic, toWestGermanic, toOldDutch]
 )
 
 Dutch = Lect(
@@ -542,17 +581,17 @@ Afrikaans = Lect(
 
 LowGerman = Lect(
     name = "Low German",
-    innovations = [toWestGermanic, toIngvaeonic, toFrisian]
+    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toLowGerman]
 )
 
 WestFrisian = Lect(
     name = "West Frisian",
-    innovations = [toWestGermanic, toIngvaeonic, toAngloFrisian, toFrisian]
+    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toAngloFrisian, toFrisian]
 )
 
 OldEnglish = Lect(
     name = "Old English",
-    innovations = [toWestGermanic, toIngvaeonic, toAngloFrisian, toOldEnglish]
+    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toAngloFrisian, toOldEnglish]
 )
 
 Scots = Lect(
@@ -562,9 +601,10 @@ Scots = Lect(
 )
 
 MiddleEnglish = Lect(
-    name = "British English",
+    name = "Middle English",
     ancestor = OldEnglish,
-    innovations = [toMiddleEnglish]
+    innovations = [toMiddleEnglish],
+    regions = [Anglia]
 )
 
 BritishEnglish = Lect(

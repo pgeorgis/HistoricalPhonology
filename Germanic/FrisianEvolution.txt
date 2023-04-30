@@ -1,4 +1,4 @@
-Frisian: 0.0% [0/98] (average 0 changes)
+Frisian: 0.0% [0/99] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Frisian: */ˈɑxtɔːu̯/ - /aχt/ <aχt>
@@ -30,14 +30,18 @@ STAGE 1: WEST GERMANIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Frisian: */ˈɑu̯ɣɔː/ - /ɪə̯χ/ <ɪə̯χ>
+	>Frisian: */ˈɑu̯ɣo/ - /ɪə̯χ/ <ɪə̯χ>
 ˈɑu̯ɣɔː		Etymon
-ˈɑu̯ɣɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+ˈɑu̯ɣo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Frisian: */ˈɑu̯sɔː/ - /ɪə̯r/ <ɪə̯r>
+	>Frisian: */ˈɑu̯so/ - /ɪə̯r/ <ɪə̯r>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Frisian: */bˈɑi̯n/ - /biə̯n/ <biə̯n>
@@ -47,13 +51,14 @@ bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 bˈɑi̯n		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Frisian: */bˈætirɔː/ - /bˈɛtər̥/ <bˈɛtər̥>
+	>Frisian: */bˈætiro/ - /bˈɛtər̥/ <bˈɛtər̥>
 bˈɑtizɔː		Etymon
-STAGE 1: WEST GERMANIC
-bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
-STAGE 2: ANGLO-FRISIAN
-bˈɑtirɔː > bˈætirɔː	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
-bˈætirɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+bˈætizɔː > bˈætizo	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+bˈætizo > bˈætiro	/z/ -> /r/
+bˈætiro		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Frisian: */bˈɑd/ - /bad/ <bad>
@@ -97,6 +102,15 @@ dˈɑɣ > dˈæɣ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 dˈæɣ > dˈæʝ	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
 dˈæʝ		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Frisian: */dˈɑu̯du/ - /dɪə̯/ <dɪə̯>
+dˈɑu̯θuz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑu̯θuz > dˈɑu̯θu	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD FRISIAN
+dˈɑu̯θu > dˈɑu̯du	/θ/ -> /d/
+dˈɑu̯du		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Frisian: */drˈiŋkɑn/ - /drɪnk/ <drɪnk>
 drˈiŋkɑnɑ̃		Etymon
@@ -105,9 +119,11 @@ drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 drˈiŋkɑn		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Frisian: */dˈuxtɛːr/ - /dˈɔχtər̥/ <dˈɔχtər̥>
+	>Frisian: */dˈoxtɛːr/ - /dˈɔχtər̥/ <dˈɔχtər̥>
 dˈuxtɛːr		Etymon
-dˈuxtɛːr		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Frisian: */ˈek/ - /ɪk/ <ɪk>
@@ -164,12 +180,14 @@ STAGE 1: WEST GERMANIC
 fˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Frisian: */fˈull/ - /fɔɫ/ <fɔɫ>
+	>Frisian: */fˈoll/ - /fɔɫ/ <fɔɫ>
 ɸˈullɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈullɑz > ɸˈull	Loss of /-(ɑ)z/ suffix
-ɸˈull > fˈull	/ɸ/ -> /f/
-fˈull		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈoll	Loss of /-(ɑ)z/ suffix
+ɸˈoll > fˈoll	/ɸ/ -> /f/
+fˈoll		Final form
 
 "goose_1": /ɣˈɑns/ <gans>
 	>Frisian: */ɣˈõːs/ - /ɡuə̯s/ <ɡuə̯s>
@@ -239,21 +257,25 @@ xˈɑndu > hˈɑndu	/x/ -> /h/ except before obstruents
 hˈɑndu		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Frisian: */hˈɑu̯βud/ - /haːd̥/ <haːd̥>
+	>Frisian: */hˈɑu̯βod/ - /haːd̥/ <haːd̥>
 xˈɑu̯βuðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑu̯βuðɑ̃ > hˈɑu̯βuðɑ̃	/x/ -> /h/ except before obstruents
-hˈɑu̯βuðɑ̃ > hˈɑu̯βudɑ̃	/ð/ -> /d/
-STAGE 2: ANGLO-FRISIAN
-hˈɑu̯βudɑ̃ > hˈɑu̯βud	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈɑu̯βud		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/ except before obstruents
+hˈɑu̯βoðɑ̃ > hˈɑu̯βodɑ̃	/ð/ -> /d/
+STAGE 3: ANGLO-FRISIAN
+hˈɑu̯βodɑ̃ > hˈɑu̯βod	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈɑu̯βod		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Frisian: */hˈertɔː/ - /hɛrt/ <hɛrt>
+	>Frisian: */hˈerto/ - /hɛrt/ <hɛrt>
 xˈertɔː		Etymon
-STAGE 1: WEST GERMANIC
-xˈertɔː > hˈertɔː	/x/ -> /h/ except before obstruents
-hˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+xˈerto > hˈerto	/x/ -> /h/ except before obstruents
+hˈerto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Frisian: */rˈiŋɡ/ - /rɪŋ/ <rɪŋ>
@@ -266,13 +288,15 @@ r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equ
 rˈiŋɡ		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Frisian: */hˈunɑɣɑ̃~hˈunɑŋɡ/ - /hˈynɪŋ/ <hˈynɪŋ>
+	>Frisian: */hˈonɑɣɑ̃~hˈonɑŋɡ/ - /hˈynɪŋ/ <hˈynɪŋ>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > hˈunɑɣɑ̃~hˈunɑŋɡɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈunɑɣɑ̃~hˈunɑŋɡɑ̃ > hˈunɑɣɑ̃~hˈunɑŋɡ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈunɑɣɑ̃~hˈunɑŋɡ		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃ > hˈonɑɣɑ̃~hˈonɑŋɡɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈonɑɣɑ̃~hˈonɑŋɡɑ̃ > hˈonɑɣɑ̃~hˈonɑŋɡ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈonɑɣɑ̃~hˈonɑŋɡ		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Frisian: */hˈundɑrɑd/ - /hˈundərt/ <hˈundərt>
@@ -301,22 +325,26 @@ xˈuŋɡru > hˈuŋɡru	/x/ -> /h/ except before obstruents
 hˈuŋɡru		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Frisian: */hˈurn/ - /hõə̯̃n/ <hõə̯̃n>
+	>Frisian: */hˈorn/ - /hõə̯̃n/ <hõə̯̃n>
 xˈurnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈurnɑ̃ > hˈurnɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈurnɑ̃ > hˈurn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈurn		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈornɑ̃ > hˈorn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈorn		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Frisian: */hˈuːs/ - /huːs/ <huːs>
+	>Frisian: */hˈoːs/ - /huːs/ <huːs>
 xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > hˈuːsɑ̃	/x/ -> /h/ except before obstruents
-STAGE 2: ANGLO-FRISIAN
-hˈuːsɑ̃ > hˈuːs	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-hˈuːs		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈoːsɑ̃ > hˈoːsɑ̃	/x/ -> /h/ except before obstruents
+STAGE 3: ANGLO-FRISIAN
+hˈoːsɑ̃ > hˈoːs	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+hˈoːs		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Frisian: */hʷˈæt/ - /vat/ <vat>
@@ -387,11 +415,13 @@ knˈewɑ̃ > knˈew	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 knˈew		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Frisian: */kˈurn/ - /koərn/ <koərn>
+	>Frisian: */kˈorn/ - /koərn/ <koərn>
 kˈurnɑ̃		Etymon
-STAGE 1: ANGLO-FRISIAN
-kˈurnɑ̃ > kˈurn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-kˈurn		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: ANGLO-FRISIAN
+kˈornɑ̃ > kˈorn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+kˈorn		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Frisian: */kˈuː/ - /koː/ <koː>
@@ -422,9 +452,11 @@ lˈɑu̯βɑ̃ > lˈɑu̯β	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 lˈɑu̯β		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Frisian: */lˈiβrɔː/ - /ɫˈeːvr̩/ <ɫˈeːvr̩>
+	>Frisian: */lˈiβro/ - /ɫˈeːvr̩/ <ɫˈeːvr̩>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Frisian: */mˈeluks/ - /mˈɔɫkə/ <mˈɔɫkə>
@@ -432,9 +464,11 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Frisian: */mˈɛːnɔː/ - /mwˈanə/ <mwˈanə>
+	>Frisian: */mˈɛːno/ - /mwˈanə/ <mwˈanə>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Frisian: */mˈɔːdɛːr/ - /muə̯r̥/ <muə̯r̥>
@@ -487,9 +521,11 @@ nˈɑkʷɑd > nˈækʷæd	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 nˈækʷæd		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Frisian: */nˈɑmɔː/ - /nˈamə/ <nˈamə>
+	>Frisian: */nˈɑmo/ - /nˈamə/ <nˈamə>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Frisian: */nˈewun/ - /njˈɔɣən/ <njˈɔɣən>
@@ -497,11 +533,13 @@ nˈewun		Etymon
 nˈewun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Frisian: */nˈɛːdlɔː/ - /nˈøɫə/ <nˈøɫə>
+	>Frisian: */nˈɛːdlo/ - /nˈøɫə/ <nˈøɫə>
 nˈɛːθlɔː		Etymon
-STAGE 1: OLD FRISIAN
-nˈɛːθlɔː > nˈɛːdlɔː	/θ/ -> /d/
-nˈɛːdlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+STAGE 2: OLD FRISIAN
+nˈɛːθlo > nˈɛːdlo	/θ/ -> /d/
+nˈɛːdlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Frisian: */nˈiu̯j/ - /nɛi̯/ <nɛi̯>
@@ -511,13 +549,15 @@ nˈiu̯jɑz > nˈiu̯j	Loss of /-(ɑ)z/ suffix
 nˈiu̯j		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Frisian: */nˈurdr/ - /noərd/ <noərd>
+	>Frisian: */nˈordr/ - /noərd/ <noərd>
 nˈurθrɑ̃		Etymon
-STAGE 1: ANGLO-FRISIAN
-nˈurθrɑ̃ > nˈurθr	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-STAGE 2: OLD FRISIAN
-nˈurθr > nˈurdr	/θ/ -> /d/
-nˈurdr		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: ANGLO-FRISIAN
+nˈorθrɑ̃ > nˈorθr	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+STAGE 3: OLD FRISIAN
+nˈorθr > nˈordr	/θ/ -> /d/
+nˈordr		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Frisian: */rˈɑu̯d/ - /rɪə̯d̥/ <rɪə̯d̥>
@@ -613,11 +653,13 @@ stˈɔːlɑz > stˈɔːl	Loss of /-(ɑ)z/ suffix
 stˈɔːl		Final form
 
 "storm_1": /stˈurmɑz/ <sturmaz>
-	>Frisian: */stˈurm/ - /stwˈaɾəm/ <stwˈaɾəm>
+	>Frisian: */stˈorm/ - /stwˈaɾəm/ <stwˈaɾəm>
 stˈurmɑz		Etymon
-STAGE 1: WEST GERMANIC
-stˈurmɑz > stˈurm	Loss of /-(ɑ)z/ suffix
-stˈurm		Final form
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+stˈormɑz > stˈorm	Loss of /-(ɑ)z/ suffix
+stˈorm		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Frisian: */sˈunu/ - /soə̯n/ <soə̯n>
@@ -664,14 +706,16 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Frisian: */ˈun/ - /ũn/ <ũn>
+	>Frisian: */ˈon/ - /ũn/ <ũn>
 ˈuxnɑz		Etymon
-STAGE 1: WEST GERMANIC
-ˈuxnɑz > ˈuxn	Loss of /-(ɑ)z/ suffix
-ˈuxn > ˈuhn	/x/ -> /h/ except before obstruents
-ˈuhn > ˈun̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-ˈun̥ > ˈun	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-ˈun		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈoxnɑz > ˈoxn	Loss of /-(ɑ)z/ suffix
+ˈoxn > ˈohn	/x/ -> /h/ except before obstruents
+ˈohn > ˈon̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+ˈon̥ > ˈon	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+ˈon		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Frisian: */wˈærm/ - /ʋˈaːɾəm/ <ʋˈaːɾəm>
@@ -690,18 +734,23 @@ wˈindɑz > wˈind	Loss of /-(ɑ)z/ suffix
 wˈind		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Frisian: */wˈullɔː/ - /ʋˈɔɫə/ <ʋˈɔɫə>
+	>Frisian: */wˈollo/ - /ʋˈɔɫə/ <ʋˈɔɫə>
 wˈullɔː		Etymon
-wˈullɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Frisian: */wˈurd/ - /vørd/ <vørd>
+	>Frisian: */wˈord/ - /vørd/ <vørd>
 wˈurðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-wˈurðɑ̃ > wˈurdɑ̃	/ð/ -> /d/
-STAGE 2: ANGLO-FRISIAN
-wˈurdɑ̃ > wˈurd	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
-wˈurd		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+wˈorðɑ̃ > wˈordɑ̃	/ð/ -> /d/
+STAGE 3: ANGLO-FRISIAN
+wˈordɑ̃ > wˈord	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+wˈord		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Frisian: */dˈiŋɡ/ - /dɪŋ/ <dɪŋ>
@@ -731,10 +780,12 @@ STAGE 2: OLD FRISIAN
 dˈunr		Final form
 
 "thorn_1": /θˈurnɑz/ <þurnaz>
-	>Frisian: */dˈurn/ - /twˈarnə/ <twˈarnə>
+	>Frisian: */dˈorn/ - /twˈarnə/ <twˈarnə>
 θˈurnɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈurnɑz > θˈurn	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD FRISIAN
-θˈurn > dˈurn	/θ/ -> /d/
-dˈurn		Final form
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+θˈornɑz > θˈorn	Loss of /-(ɑ)z/ suffix
+STAGE 3: OLD FRISIAN
+θˈorn > dˈorn	/θ/ -> /d/
+dˈorn		Final form

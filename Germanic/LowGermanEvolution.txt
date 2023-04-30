@@ -20,14 +20,18 @@ STAGE 1: WEST GERMANIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Low German: */ˈɑu̯ɣɔː/ - /ɔʊ̯ɣ̥/ <ɔʊ̯ɣ̥>
+	>Low German: */ˈɑu̯ɣo/ - /ɔʊ̯ɣ̥/ <ɔʊ̯ɣ̥>
 ˈɑu̯ɣɔː		Etymon
-ˈɑu̯ɣɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+ˈɑu̯ɣo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Low German: */ˈɑu̯sɔː/ - /oːr/ <oːr>
+	>Low German: */ˈɑu̯so/ - /oːr/ <oːr>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Low German: */bˈɑi̯nɑ̃/ - /beɪ̯n/ <beɪ̯n>
@@ -42,7 +46,7 @@ bˈiːtɑnɑ̃		Final form
 "blood_1": /blˈɔːθɑ̃/ <blōþą>
 	>Low German: */blˈɔːdɑ̃/ - /blɔʊ̯t/ <blɔʊ̯t>
 blˈɔːθɑ̃		Etymon
-STAGE 1: OLD FRISIAN
+STAGE 1: OLD SAXON
 blˈɔːθɑ̃ > blˈɔːdɑ̃	/θ/ -> /d/
 blˈɔːdɑ̃		Final form
 
@@ -107,12 +111,14 @@ STAGE 1: WEST GERMANIC
 fˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Low German: */fˈull/ - /vʊɫ/ <vʊɫ>
+	>Low German: */fˈoll/ - /vʊɫ/ <vʊɫ>
 ɸˈullɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈullɑz > ɸˈull	Loss of /-(ɑ)z/ suffix
-ɸˈull > fˈull	/ɸ/ -> /f/
-fˈull		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈoll	Loss of /-(ɑ)z/ suffix
+ɸˈoll > fˈoll	/ɸ/ -> /f/
+fˈoll		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Low German: */ɣˈeβɑnɑ̃/ - /ɡeɪ̯v/ <ɡeɪ̯v>
@@ -150,19 +156,23 @@ xˈɑndu > hˈɑndu	/x/ -> /h/ except before obstruents
 hˈɑndu		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Low German: */hˈɑu̯βudɑ̃/ - /høʏ̯ft/ <høʏ̯ft>
+	>Low German: */hˈɑu̯βodɑ̃/ - /høʏ̯ft/ <høʏ̯ft>
 xˈɑu̯βuðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑu̯βuðɑ̃ > hˈɑu̯βuðɑ̃	/x/ -> /h/ except before obstruents
-hˈɑu̯βuðɑ̃ > hˈɑu̯βudɑ̃	/ð/ -> /d/
-hˈɑu̯βudɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/ except before obstruents
+hˈɑu̯βoðɑ̃ > hˈɑu̯βodɑ̃	/ð/ -> /d/
+hˈɑu̯βodɑ̃		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Low German: */hˈertɔː/ - /hart/ <hart>
+	>Low German: */hˈerto/ - /hart/ <hart>
 xˈertɔː		Etymon
-STAGE 1: WEST GERMANIC
-xˈertɔː > hˈertɔː	/x/ -> /h/ except before obstruents
-hˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+xˈerto > hˈerto	/x/ -> /h/ except before obstruents
+hˈerto		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Low German: */hˈund/ - /hʊnd̥/ <hʊnd̥>
@@ -173,11 +183,13 @@ xˈund > hˈund	/x/ -> /h/ except before obstruents
 hˈund		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Low German: */hˈurnɑ̃/ - /hoːɐn/ <hoːɐn>
+	>Low German: */hˈornɑ̃/ - /hoːɐn/ <hoːɐn>
 xˈurnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈurnɑ̃ > hˈurnɑ̃	/x/ -> /h/ except before obstruents
-hˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/ except before obstruents
+hˈornɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Low German: */hʷˈɑt/ - /vat/ <vat>
@@ -207,11 +219,13 @@ knˈewɑ̃		Etymon
 knˈewɑ̃		Final form
 
 "head_2": /kˈuppaz/ <kuppaz>
-	>Low German: */kˈuppa/ - /kʰɔp/ <kʰɔp>
+	>Low German: */kˈoppa/ - /kʰɔp/ <kʰɔp>
 kˈuppaz		Etymon
-STAGE 1: WEST GERMANIC
-kˈuppaz > kˈuppa	Loss of /-(ɑ)z/ suffix
-kˈuppa		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈuppaz > kˈoppaz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+kˈoppaz > kˈoppa	Loss of /-(ɑ)z/ suffix
+kˈoppa		Final form
 
 "long_1": /lˈɑŋɡɑz/ <langaz>
 	>Low German: */lˈɑŋɡ/ - /laŋ/ <laŋ>
@@ -226,14 +240,18 @@ lˈɑu̯βɑ̃		Etymon
 lˈɑu̯βɑ̃		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Low German: */lˈiβrɔː/ - /leɪ̯vər/ <leɪ̯vər>
+	>Low German: */lˈiβro/ - /leɪ̯vər/ <leɪ̯vər>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Low German: */mˈɛːnɔː/ - /maːn/ <maːn>
+	>Low German: */mˈɛːno/ - /maːn/ <maːn>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Low German: */mˈɔːdɛːr/ - /mɔʊ̯dər/ <mɔʊ̯dər>
@@ -247,7 +265,7 @@ mˈɔːdɛːr		Final form
 mˈunθɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈunθɑz > mˈunθ	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD FRISIAN
+STAGE 2: OLD SAXON
 mˈunθ > mˈund	/θ/ -> /d/
 mˈund		Final form
 
@@ -257,9 +275,11 @@ nˈɑxts		Etymon
 nˈɑxts		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Low German: */nˈɑmɔː/ - /naːm/ <naːm>
+	>Low German: */nˈɑmo/ - /naːm/ <naːm>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Low German: */nˈiu̯j/ - /neɪ̯/ <neɪ̯>
@@ -303,7 +323,7 @@ stˈernɔ̃ː		Final form
 "tooth_1": /tˈɑnθs/ <tanþs>
 	>Low German: */tˈɑnds/ - /tʰɛːn/ <tʰɛːn>
 tˈɑnθs		Etymon
-STAGE 1: OLD FRISIAN
+STAGE 1: OLD SAXON
 tˈɑnθs > tˈɑnds	/θ/ -> /d/
 tˈɑnds		Final form
 
@@ -336,6 +356,6 @@ wˈind		Final form
 θrˈiːz		Etymon
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiː	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD FRISIAN
+STAGE 2: OLD SAXON
 θrˈiː > drˈiː	/θ/ -> /d/
 drˈiː		Final form

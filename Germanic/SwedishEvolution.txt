@@ -1,4 +1,4 @@
-Swedish: 0.0% [0/99] (average 0 changes)
+Swedish: 0.0% [0/100] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Swedish: */ˈɑxtɔːu̯/ - /ˈɔtta/ <åtta>
@@ -30,14 +30,18 @@ STAGE 1: NORTH GERMANIC
 ˈɑskɔ̃ː		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Swedish: */ˈɑu̯ɣɔː/ - /ˈøːɡa/ <öga>
+	>Swedish: */ˈɑu̯ɣo/ - /ˈøːɡa/ <öga>
 ˈɑu̯ɣɔː		Etymon
-ˈɑu̯ɣɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
+ˈɑu̯ɣo		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Swedish: */ˈɑu̯sɔː/ - /ˈœːra/ <öra>
+	>Swedish: */ˈɑu̯so/ - /ˈœːra/ <öra>
 ˈɑu̯sɔː		Etymon
-ˈɑu̯sɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
+ˈɑu̯so		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
 	>Swedish: */bˈɑi̯nɑ̃/ - /bˈeːn/ <ben>
@@ -45,11 +49,14 @@ bˈɑi̯nɑ̃		Etymon
 bˈɑi̯nɑ̃		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Swedish: */bˈɑtirɔː/ - /bˈɛtːɾɛ/ <bättre>
+	>Swedish: */bˈætiro/ - /bˈɛtːɾɛ/ <bättre>
 bˈɑtizɔː		Etymon
-STAGE 1: NORTH GERMANIC
-bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
-bˈɑtirɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+bˈætizɔː > bˈætizo	/ɔː/ -> /o/
+STAGE 2: NORTH GERMANIC
+bˈætizo > bˈætiro	/z/ -> /r/
+bˈætiro		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Swedish: */bˈɑθɑ̃/ - /bˈɑːd/ <bad>
@@ -77,9 +84,11 @@ brˈɔːθɛːr		Etymon
 brˈɔːθɛːr		Final form
 
 "bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Swedish: */brˈuɣjɔ̃ː/ - /brˈʏɡɡa/ <brygga>
+	>Swedish: */brˈyɣjɔ̃ː/ - /brˈʏɡɡa/ <brygga>
 brˈuɣjɔ̃ː		Etymon
-brˈuɣjɔ̃ː		Final form
+STAGE 1: NORTHWEST GERMANIC
+brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+brˈyɣjɔ̃ː		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Swedish: */dˈɑɣɑr/ - /dˈɑːɡ/ <dag>
@@ -88,15 +97,24 @@ STAGE 1: NORTH GERMANIC
 dˈɑɣɑz > dˈɑɣɑr	/z/ -> /r/
 dˈɑɣɑr		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Swedish: */dˈɑu̯θur/ - /dˈøːd/ <död>
+dˈɑu̯θuz		Etymon
+STAGE 1: NORTH GERMANIC
+dˈɑu̯θuz > dˈɑu̯θur	/z/ -> /r/
+dˈɑu̯θur		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Swedish: */drˈiŋkɑnɑ̃/ - /drˈɪkka/ <dricka>
 drˈiŋkɑnɑ̃		Etymon
 drˈiŋkɑnɑ̃		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Swedish: */dˈuxtɛːr/ - /dˈɔtːɛɾ/ <dotter>
+	>Swedish: */dˈoxtɛːr/ - /dˈɔtːɛɾ/ <dotter>
 dˈuxtɛːr		Etymon
-dˈuxtɛːr		Final form
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Swedish: */ˈek/ - /jˈɑːɡ/ <jag>
@@ -136,11 +154,13 @@ STAGE 1: NORTH GERMANIC
 ɸˈɔːts		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
-	>Swedish: */ɸˈullɑr/ - /fˈɵlː/ <full>
+	>Swedish: */ɸˈollɑr/ - /fˈɵlː/ <full>
 ɸˈullɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ɸˈullɑz > ɸˈullɑr	/z/ -> /r/
-ɸˈullɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ɸˈollɑz > ɸˈollɑr	/z/ -> /r/
+ɸˈollɑr		Final form
 
 "goose_1": /ɣˈɑns/ <gans>
 	>Swedish: */ɣˈɑns/ - /ɡoːs/ <gås>
@@ -195,14 +215,18 @@ xˈɑnduz > xˈɑndur	/z/ -> /r/
 xˈɑndur		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Swedish: */xˈɑu̯βuðɑ̃/ - /hˈʉːvɵd/ <huvud>
+	>Swedish: */xˈɑu̯βoðɑ̃/ - /hˈʉːvɵd/ <huvud>
 xˈɑu̯βuðɑ̃		Etymon
-xˈɑu̯βuðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈɑu̯βoðɑ̃		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Swedish: */xˈertɔː/ - /jˈɛrta/ <hjärta>
+	>Swedish: */xˈerto/ - /jˈɛrta/ <hjärta>
 xˈertɔː		Etymon
-xˈertɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈertɔː > xˈerto	/ɔː/ -> /o/
+xˈerto		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Swedish: */xrˈiŋɡɑr/ - /rˈɪŋ/ <ring>
@@ -212,9 +236,11 @@ xrˈiŋɡɑz > xrˈiŋɡɑr	/z/ -> /r/
 xrˈiŋɡɑr		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
-	>Swedish: */xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ - /hˈoːnɵŋ/ <honung>
+	>Swedish: */xˈonɑɣɑ̃~xˈonɑŋɡɑ̃/ - /hˈoːnɵŋ/ <honung>
 xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Etymon
-xˈunɑɣɑ̃~xˈunɑŋɡɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃~xˈunɑŋɡɑ̃ > xˈonɑɣɑ̃~xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈonɑɣɑ̃~xˈonɑŋɡɑ̃		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
 	>Swedish: */xˈundɑrɑðɑ̃/ - /hˈʊndɾa/ <hundra>
@@ -236,14 +262,18 @@ xˈuŋɡruz > xˈuŋɡrur	/z/ -> /r/
 xˈuŋɡrur		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Swedish: */xˈurnɑ̃/ - /hˈuːɳ/ <horn>
+	>Swedish: */xˈornɑ̃/ - /hˈuːɳ/ <horn>
 xˈurnɑ̃		Etymon
-xˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈornɑ̃		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Swedish: */xˈuːsɑ̃/ - /hˈʉːs/ <hus>
+	>Swedish: */xˈoːsɑ̃/ - /hˈʉːs/ <hus>
 xˈuːsɑ̃		Etymon
-xˈuːsɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+xˈoːsɑ̃		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Swedish: */xʷˈɑt/ - /vˈɑːd/ <vad>
@@ -299,9 +329,11 @@ knˈewɑ̃		Etymon
 knˈewɑ̃		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Swedish: */kˈurnɑ̃/ - /kˈuːɳ/ <korn>
+	>Swedish: */kˈornɑ̃/ - /kˈuːɳ/ <korn>
 kˈurnɑ̃		Etymon
-kˈurnɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+kˈornɑ̃		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Swedish: */kˈuːr/ - /kʰˈuː/ <ko>
@@ -330,9 +362,11 @@ lˈɑu̯βɑ̃		Etymon
 lˈɑu̯βɑ̃		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Swedish: */lˈiβrɔː/ - /lˈeːvɛr/ <lever>
+	>Swedish: */lˈiβro/ - /lˈeːvɛr/ <lever>
 lˈiβrɔː		Etymon
-lˈiβrɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
+lˈiβro		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Swedish: */mˈeluks/ - /mjˈœlk/ <mjölk>
@@ -340,9 +374,11 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Swedish: */mˈɛːnɔː/ - /mˈoːnɛ/ <mˈoːnɛ>
+	>Swedish: */mˈɛːno/ - /mˈoːnɛ/ <mˈoːnɛ>
 mˈɛːnɔː		Etymon
-mˈɛːnɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔː > mˈɛːno	/ɔː/ -> /o/
+mˈɛːno		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Swedish: */mˈɔːðɛːr/ - /mˈuːr/ <mor>
@@ -381,9 +417,11 @@ nˈɑkʷɑðɑz > nˈɑkʷɑðɑr	/z/ -> /r/
 nˈɑkʷɑðɑr		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Swedish: */nˈɑmɔː/ - /nˈamn/ <namn>
+	>Swedish: */nˈɑmo/ - /nˈamn/ <namn>
 nˈɑmɔː		Etymon
-nˈɑmɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔː > nˈɑmo	/ɔː/ -> /o/
+nˈɑmo		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Swedish: */nˈewun/ - /nˈiːʊ/ <nio>
@@ -391,9 +429,11 @@ nˈewun		Etymon
 nˈewun		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
-	>Swedish: */nˈɛːθlɔː/ - /nˈoːl/ <nål>
+	>Swedish: */nˈɛːθlo/ - /nˈoːl/ <nål>
 nˈɛːθlɔː		Etymon
-nˈɛːθlɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlo	/ɔː/ -> /o/
+nˈɛːθlo		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
 	>Swedish: */nˈiu̯jɑr/ - /nˈyː/ <ny>
@@ -403,9 +443,11 @@ nˈiu̯jɑz > nˈiu̯jɑr	/z/ -> /r/
 nˈiu̯jɑr		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Swedish: */nˈurθrɑ̃/ - /nɔrː/ <nɔrː>
+	>Swedish: */nˈorθrɑ̃/ - /nɔrː/ <nɔrː>
 nˈurθrɑ̃		Etymon
-nˈurθrɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+nˈorθrɑ̃		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Swedish: */rˈɑu̯ðɑr/ - /rˈøːd/ <röd>
@@ -478,11 +520,13 @@ stˈɔːlɑz > stˈɔːlɑr	/z/ -> /r/
 stˈɔːlɑr		Final form
 
 "storm_1": /stˈurmɑz/ <sturmaz>
-	>Swedish: */stˈurmɑr/ - /stˈɔrm/ <storm>
+	>Swedish: */stˈormɑr/ - /stˈɔrm/ <storm>
 stˈurmɑz		Etymon
-STAGE 1: NORTH GERMANIC
-stˈurmɑz > stˈurmɑr	/z/ -> /r/
-stˈurmɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+stˈormɑz > stˈormɑr	/z/ -> /r/
+stˈormɑr		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Swedish: */sˈunur/ - /sˈoːn/ <son>
@@ -517,11 +561,13 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Swedish: */ˈuxnɑr/ - /ɵŋn/ <ɵŋn>
+	>Swedish: */ˈoxnɑr/ - /ɵŋn/ <ɵŋn>
 ˈuxnɑz		Etymon
-STAGE 1: NORTH GERMANIC
-ˈuxnɑz > ˈuxnɑr	/z/ -> /r/
-ˈuxnɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+ˈoxnɑz > ˈoxnɑr	/z/ -> /r/
+ˈoxnɑr		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Swedish: */wˈɑrmɑr/ - /vˈarm/ <varm>
@@ -538,14 +584,19 @@ wˈindɑz > wˈindɑr	/z/ -> /r/
 wˈindɑr		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Swedish: */wˈullɔː/ - /ɵlː/ <ɵlː>
+	>Swedish: */wˈollo/ - /ɵlː/ <ɵlː>
 wˈullɔː		Etymon
-wˈullɔː		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollo	/ɔː/ -> /o/
+wˈollo		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Swedish: */wˈurðɑ̃/ - /ˈuːrd/ <ord>
+	>Swedish: */wˈorðɑ̃/ - /ˈuːrd/ <ord>
 wˈurðɑ̃		Etymon
-wˈurðɑ̃		Final form
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈorðɑ̃		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Swedish: */θˈiŋɡɑ̃/ - /tʰɪŋː/ <ting>
@@ -567,8 +618,10 @@ STAGE 1: NORTH GERMANIC
 θˈunrɑr		Final form
 
 "thorn_1": /θˈurnɑz/ <þurnaz>
-	>Swedish: */θˈurnɑr/ - /tʰˈœɳːɛ/ <tʰˈœɳːɛ>
+	>Swedish: */θˈornɑr/ - /tʰˈœɳːɛ/ <tʰˈœɳːɛ>
 θˈurnɑz		Etymon
-STAGE 1: NORTH GERMANIC
-θˈurnɑz > θˈurnɑr	/z/ -> /r/
-θˈurnɑr		Final form
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: NORTH GERMANIC
+θˈornɑz > θˈornɑr	/z/ -> /r/
+θˈornɑr		Final form

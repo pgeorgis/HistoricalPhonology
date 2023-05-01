@@ -243,8 +243,8 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Late Middle English') # (c. 1400)
 
-    # /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
-    if word.pos in ('VERB', 'NOUN'):
+    # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
+    if word.pos in 'VERB':
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
     # Loss of word-final schwa

@@ -1,4 +1,4 @@
-German: 5.9% [7/118] (average 5.1 changes)
+German: 5.1% [6/118] (average 5.2 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>German: */ˈaxteːu̯/ - /ˈaxt/ <acht>
@@ -17,7 +17,7 @@ STAGE 1: STANDARD GERMAN
 ˈai̯ks		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
-	>German: */ˈai̯n/ - /ˈaɪ̯ns/ <eins>
+	>German: */ˈai̯n/ - /ˈaɪ̯n/ <ein>
 ˈɑi̯nɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯n	Loss of /-(ɑ)z/ suffix
@@ -727,6 +727,20 @@ STAGE 5: STANDARD GERMAN
 lˈibʀe > lˈibʁe	/ʀ/ -> /ʁ/
 lˈibʁe		Final form
 
+"sea_1": /mˈɑri/ <mari>
+	>German: */mˈæɐ̯e/ - /mˈeːɐ̯/ <Meer>
+mˈɑri		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɑri > mˈæri	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: MIDDLE HIGH GERMAN
+mˈæri > mˈære	Unstressed vowels reduce to /e/
+STAGE 3: EARLY NEW HIGH GERMAN
+mˈære > mˈæʀe	/r/ -> /ʀ/
+STAGE 4: STANDARD GERMAN
+mˈæʀe > mˈæʁe	/ʀ/ -> /ʁ/
+mˈæʁe > mˈæɐ̯e	Postvocalic /ʁ/ is vocalized to /ɐ̯/
+mˈæɐ̯e		Final form
+
 "milk_1": /mˈeluks/ <meluks>
 	>German: */mˈeleks/ - /mˈɪlç/ <Milch>
 mˈeluks		Etymon
@@ -937,20 +951,6 @@ sˈækkjenɑ̃ > zˈækkjenɑ̃	Initial and intervocalic /s/ -> /z/
 STAGE 5: STANDARD GERMAN
 zˈækkjenɑ̃ > zˈækkjenã	/ɑ/ -> /a/
 zˈækkjenã		Final form
-
-"sea_1": /mˈɑri/ <mari>
-	>German: */mˈæɐ̯e/ - /mˈeːɐ̯/ <Meer>
-mˈɑri		Etymon
-STAGE 1: NORTHWEST GERMANIC
-mˈɑri > mˈæri	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 2: MIDDLE HIGH GERMAN
-mˈæri > mˈære	Unstressed vowels reduce to /e/
-STAGE 3: EARLY NEW HIGH GERMAN
-mˈære > mˈæʀe	/r/ -> /ʀ/
-STAGE 4: STANDARD GERMAN
-mˈæʀe > mˈæʁe	/ʀ/ -> /ʁ/
-mˈæʁe > mˈæɐ̯e	Postvocalic /ʁ/ is vocalized to /ɐ̯/
-mˈæɐ̯e		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
 	>German: */zˈai̯ve/ - /zˈeː/ <See>
@@ -1252,6 +1252,18 @@ vˈasseʀ > vˈasseʁ	/ʀ/ -> /ʁ/
 vˈasseʁ > vˈasseɐ̯	Postvocalic /ʁ/ is vocalized to /ɐ̯/
 vˈasseɐ̯		Final form
 
+"wife_4": /wˈiːβɑ̃/ <wībą>
+	>German: */vˈaɪ̯bã/ - /vˈaɪ̯p/ <Weib>
+wˈiːβɑ̃		Etymon
+STAGE 1: OLD HIGH GERMAN
+wˈiːβɑ̃ > wˈiːbɑ̃	/β, ɣ/ -> /b, ɡ/ in all positions
+STAGE 2: EARLY NEW HIGH GERMAN
+wˈiːbɑ̃ > vˈiːbɑ̃	/w/ -> /v/
+STAGE 3: STANDARD GERMAN
+vˈiːbɑ̃ > vˈaɪ̯bɑ̃	Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
+vˈaɪ̯bɑ̃ > vˈaɪ̯bã	/ɑ/ -> /a/
+vˈaɪ̯bã		Final form
+
 "wind_1": /wˈindɑz/ <windaz>
 	>German: */vˈint/ - /vˈɪnd̥/ <Wind>
 wˈindɑz		Etymon
@@ -1419,19 +1431,6 @@ vˈɑʀm > vˈaʀm	/ɑ/ -> /a/
 vˈaʀm > vˈaʁm	/ʀ/ -> /ʁ/
 vˈaʁm > vˈaɐ̯m	Postvocalic /ʁ/ is vocalized to /ɐ̯/
 vˈaɐ̯m		Final form
-
-"wife_4": /wˈiːβ/ <wīb>
-	>German: /vˈaɪ̯p/ <Weib> (4 changes)
-wˈiːβ		Etymon
-STAGE 1: OLD HIGH GERMAN
-wˈiːβ > wˈiːb	/β, ɣ/ -> /b, ɡ/ in all positions
-STAGE 2: MIDDLE HIGH GERMAN
-wˈiːb > wˈiːp	Final obstruent devoicing
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈiːp > vˈiːp	/w/ -> /v/
-STAGE 4: STANDARD GERMAN
-vˈiːp > vˈaɪ̯p	Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
-vˈaɪ̯p		Final form
 
 "three_1": /θrˈiːz/ <þrīz>
 	>German: /dʁˈaɪ̯/ <drei> (5 changes)

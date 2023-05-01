@@ -54,8 +54,8 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toNorthGermanic(word, pos='', regions=[], **kwargs):
-    word.set_stage('North Germanic')
+def toProtoNorse(word, pos='', regions=[], **kwargs):
+    word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
 
     # /z/ -> /r/
     word.sub('z', 'r', description='/z/ -> /r/')
@@ -63,7 +63,7 @@ def toNorthGermanic(word, pos='', regions=[], **kwargs):
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old Norse')
+    word.set_stage('Old Norse') # c. 800 CE
 
     return word
 
@@ -551,9 +551,15 @@ UpperGerman = Region(name='Upper German')
 Anglia = Region(name='Anglia')
 
 # Define lects
+ProtoNorse = Lect(
+    name = "Proto-Norse",
+    innovations = [toNorthwestGermanic, toProtoNorse]
+)
+
 OldNorse = Lect(
     name = "Old Norse",
-    innovations = [toNorthwestGermanic, toNorthGermanic, toOldNorse]
+    ancestor = ProtoNorse,
+    innovations = [toOldNorse]
 )
 
 Swedish = Lect(
@@ -592,9 +598,15 @@ Icelandic = Lect(
     innovations = [toWScandinavian, toIcelandic]   
 )
 
+ProtoWestGermanic = Lect(
+    name = 'Proto-West Germanic',
+    innovations = [toNorthwestGermanic, toWestGermanic]
+)
+
 OldHighGerman = Lect(
     name = "Old High German",
-    innovations = [toNorthwestGermanic, toWestGermanic, toHighGerman],
+    ancestor = ProtoWestGermanic,
+    innovations = [toHighGerman],
 )
 
 MiddleHighGerman = Lect(
@@ -630,7 +642,8 @@ Luxembourgish = Lect(
 
 OldDutch = Lect(
     name = "Old Dutch",
-    innovations = [toNorthwestGermanic, toWestGermanic, toOldDutch]
+    ancestor = ProtoWestGermanic,
+    innovations = [toOldDutch]
 )
 
 Dutch = Lect(
@@ -647,17 +660,20 @@ Afrikaans = Lect(
 
 LowGerman = Lect(
     name = "Low German",
-    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toLowGerman]
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toLowGerman]
 )
 
 WestFrisian = Lect(
     name = "West Frisian",
-    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toAngloFrisian, toFrisian]
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toFrisian]
 )
 
 OldEnglish = Lect(
     name = "Old English",
-    innovations = [toNorthwestGermanic, toWestGermanic, toIngvaeonic, toAngloFrisian, toOldEnglish]
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toOldEnglish]
 )
 
 Scots = Lect(

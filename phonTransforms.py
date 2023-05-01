@@ -6,9 +6,20 @@ import random
 sys.path.insert(0, '../PhonSim/')
 from phonSim import normalize_ipa_ch, phone_id, is_vowel, is_glide, segment_ipa, get_sonority
 from phonSim import vowels, consonants, plosive, affricate, fricative, nasals, liquids, rhotic, approximants, glides, tonemes
-obstruents = set(plosive + affricate + fricative)
-nasals = set(nasals)
-fricative = set(fricative)
+
+# Designate some sound class strings for reference in regexes
+consonants = ''.join(consonants)
+vowels = ''.join(vowels)
+glides = ''.join(glides)
+tonemes = ''.join(tonemes)
+obstruents = ''.join(set(plosive + affricate + fricative))
+plosive = ''.join(plosive)
+affricate = ''.join(affricate)
+fricative = ''.join(fricative)
+nasals = ''.join(nasals)
+liquids = ''.join(liquids)
+rhotic = ''.join(rhotic)
+approximants = ''.join(approximants)
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):

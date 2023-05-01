@@ -398,8 +398,8 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             description='Upper High consonant shift: /k/ -> /k͡x/ when word-initial, geminate, or post-sonorant'
         )
 
-    # /ɣ/ -> /ɡ/ in all positions
-    word.sub('ɣ', 'ɡ')
+    # /β, ɣ/ -> /b, ɡ/ in all positions
+    word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ -> /b, ɡ/ in all positions')
 
     # High German consonant shift: Phase 3 (~8-9th century)
     word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
@@ -422,21 +422,28 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /sk/ -> /ʃ/ in all positions
     word.sub('sk', 'ʃ')
 
+    # /s/ -> /ʃ/ before another consonant
+    word.sub(rf's(?=[{consonants}])', 'ʃ', description='/s/ -> /ʃ/ before another consonant')
+
     # /θ/ -> /d/
     word.sub('θ', 'd')
+
+    # Initial /w, h/ are dropped before another consonant
+    word.sub(rf'^[wh](?=[{consonants}])', '', description='Initial /w, h/ are dropped before another consonant')
 
     return word
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
 
+    # Unstressed vowels reduce to /e/
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'e', description='Unstressed vowels reduce to /e/')
+
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
 
-    return word
-
-def toStandardGerman(word, pos='', regions=[], **kwargs):
-    word.set_stage('Standard German')
+    # Initial and intervocalic /s/ -> /z/
+    word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ -> /z/')
 
     # Final devoicing
     word.set_rule(
@@ -444,12 +451,41 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
         phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
         #devoice_dict=defaultdict(lambda x: x+'̥'),
         description='Final obstruent devoicing')
+    
+    return word
+
+def toNewHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Early New High German')
+
+    # Lengthening of stressed short vowels in open syllables
+    #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
+
+    # /r/ -> /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
+    # same with /w/ -> /v/, though Swiss German also has this
+    word.sub('r', 'ʀ')
+    word.sub('w', 'v')
+
+    return word
+
+def toStandardGerman(word, pos='', regions=[], **kwargs):
+
+    word.set_stage('Standard German')
+
+    # Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː', 'yː', 'uː'],
+        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/'
+    )
+
+    # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
+    word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/')
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
 
-    # /r/ -> /ʁ/
-    word.sub('r', 'ʁ')
+    # /ʀ/ -> /ʁ/
+    word.sub('ʀ', 'ʁ')
 
     # Postvocalic /ʁ/ is vocalized to /ɐ̯/
     word.sub(rf'([{vowels}][ː̯]?)ʁ', r'\1ɐ̯', description='Postvocalic /ʁ/ is vocalized to /ɐ̯/')
@@ -462,21 +498,51 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
 
-    # /r/ -> /ʀ/
-    word.sub('r', 'ʀ')
+    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
+    word.multisub(
+        patterns=['œ', 'øː', 'ʏ', 'yː'],
+        repls=['ɛ', 'eː', 'ɪ', 'iː'],
+        description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
+    )
+
+    # Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, ɔɪ̯/
+    word.multisub(
+        patterns=['iː', 'uː'],
+        repls=['aɪ̯', 'ɔɪ̯'],
+        description='Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, ɔɪ̯/'
+    )
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
 
     return word
 
-def toSwissGerman(word, pos='', regions=[], **kwargs):
-    word.set_stage('Swiss German')
+def toLuxembourgish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Luxembourgish')
+
+    # Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
+    word.multisub(
+        patterns=['[iy]ː', 'uː'],
+        repls=['æːɪ̯', 'æːʊ̯'],
+        description='Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/'
+    )
+
+    # /aʊ̯, aɪ̯/ -> /æːʊ̯, æːɪ̯/
+    word.sub(r'a(?=[ʊɪ]̯)', r'æː', description='/aʊ̯, aɪ̯/ -> /æːʊ̯, æːɪ̯/')
+
+    # Postvocalic /ʀ/ is lost, lengthens preceding vowel
+    word.multisub(
+        patterns=[rf'([{vowels}])ː?ʀ', rf'([{vowels}]̯)ʀ'],
+        repls=[r'\1ː', r'\1'],
+        description='Postvocalic /ʀ/ is lost, lengthens preceding vowel')
+
 
     return word
 
-def toLuxembourgish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Luxembourgish')
+def toSwissGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Swiss German')
+
+    word.sub('w', 'v')
 
     return word
 
@@ -537,12 +603,6 @@ MiddleHighGerman = Lect(
     innovations = [toMiddleHighGerman]
 )
 
-StandardGerman = Lect(
-    name = "Standard German",
-    ancestor = MiddleHighGerman,
-    innovations = [toStandardGerman]
-)
-
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
@@ -550,16 +610,22 @@ SwissGerman = Lect(
     regions = [UpperGerman]
 )
 
+StandardGerman = Lect(
+    name = "Standard German",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toStandardGerman]
+)
+
 Yiddish = Lect(
     name = "Yiddish",
     ancestor = MiddleHighGerman,
-    innovations = [toYiddish]
+    innovations = [toNewHighGerman, toYiddish]
 )
 
 Luxembourgish = Lect(
     name = "Luxembourgish",
     ancestor = MiddleHighGerman,
-    innovations = [toLuxembourgish]
+    innovations = [toNewHighGerman, toLuxembourgish]
 )
 
 OldDutch = Lect(

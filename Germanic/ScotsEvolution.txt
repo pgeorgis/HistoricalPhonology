@@ -1,4 +1,4 @@
-Scots: 0.0% [0/66] (average 0 changes)
+Scots: 0.0% [0/73] (average 0 changes)
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Scots: */ˈɑxtɔːu̯/ - /eːxt/ <eːxt>
@@ -156,6 +156,15 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD ENGLISH
 fˈisk > fˈiʃ	/sk/ -> /ʃ/
 fˈiʃ		Final form
+
+"meat_1": /flˈɑi̯ski/ <flaiski>
+	>Scots: */flˈæːʃi/ - /flɛʃ/ <flɛʃ>
+flˈɑi̯ski		Etymon
+STAGE 1: OLD ENGLISH
+flˈɑi̯ski > flˈɑːski	Diphthong height harmonization
+flˈɑːski > flˈæːski	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+flˈæːski > flˈæːʃi	/sk/ -> /ʃ/
+flˈæːʃi		Final form
 
 "foot_1": /ɸˈɔːts/ <fōts>
 	>Scots: */fˈɔːts/ - /fɪt/ <fɪt>
@@ -422,6 +431,15 @@ STAGE 2: OLD ENGLISH
 rˈɑu̯d > rˈæɑ̯d	Diphthong height harmonization
 rˈæɑ̯d		Final form
 
+"smoke_1": /rˈɑu̯kiz/ <raukiz>
+	>Scots: */rˈæɑ̯ki/ - /riːk/ <riːk>
+rˈɑu̯kiz		Etymon
+STAGE 1: WEST GERMANIC
+rˈɑu̯kiz > rˈɑu̯ki	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD ENGLISH
+rˈɑu̯ki > rˈæɑ̯ki	Diphthong height harmonization
+rˈæɑ̯ki		Final form
+
 "rain_1": /rˈeɣnɑ̃/ <regną>
 	>Scots: */rˈejn/ - /rei̯n/ <rei̯n>
 rˈeɣnɑ̃		Etymon
@@ -441,6 +459,31 @@ STAGE 2: OLD ENGLISH
 rˈext > rˈeu̯xt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 rˈeu̯xt > rˈeo̯xt	Diphthong height harmonization
 rˈeo̯xt		Final form
+
+"say_1": /sˈɑɣjɑnɑ̃/ <sagjaną>
+	>Scots: */sˈæjɡjɑn/ - /seː/ <seː>
+sˈɑɣjɑnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑɣjɑnɑ̃ > sˈæɣjɑnɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+sˈæɣjɑnɑ̃ > sˈæɣɣjɑnɑ̃	West Germanic gemination before /j/
+STAGE 3: ANGLO-FRISIAN
+sˈæɣɣjɑnɑ̃ > sˈæɣɣjɑn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+sˈæɣɣjɑn > sˈæʝɣjɑn	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
+STAGE 4: OLD ENGLISH
+sˈæʝɣjɑn > sˈæʝɡjɑn	/ɣ/ -> /ɡ/
+sˈæʝɡjɑn > sˈæjɡjɑn	/ʝ/ -> /j/
+sˈæjɡjɑn		Final form
+
+"sea_2": /sˈɑi̯wiz/ <saiwiz>
+	>Scots: */sˈæːwi/ - /sei̯/ <sei̯>
+sˈɑi̯wiz		Etymon
+STAGE 1: WEST GERMANIC
+sˈɑi̯wiz > sˈɑi̯wi	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD ENGLISH
+sˈɑi̯wi > sˈɑːwi	Diphthong height harmonization
+sˈɑːwi > sˈæːwi	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+sˈæːwi		Final form
 
 "salt_1": /sˈɑltɑ̃/ <saltą>
 	>Scots: */sˈɑlt/ - /sɑːt/ <sɑːt>
@@ -493,6 +536,13 @@ skˈæu̯rp > skˈæɑ̯rp	Diphthong height harmonization
 skˈæɑ̯rp > ʃˈæɑ̯rp	/sk/ -> /ʃ/
 ʃˈæɑ̯rp		Final form
 
+"sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
+	>Scots: */slˈɛːpɑn/ - /sliːp/ <sliːp>
+slˈɛːpɑnɑ̃		Etymon
+STAGE 1: ANGLO-FRISIAN
+slˈɛːpɑnɑ̃ > slˈɛːpɑn	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+slˈɛːpɑn		Final form
+
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Scots: */snˈɑːw/ - /snɑː/ <snɑː>
 snˈɑi̯wɑz		Etymon
@@ -519,6 +569,18 @@ stˈernɔ̃ː > stˈernɔː	Vowel denasalization
 stˈernɔː > stˈeu̯rnɔː	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 stˈeu̯rnɔː > stˈeo̯rnɔː	Diphthong height harmonization
 stˈeo̯rnɔː		Final form
+
+"black_2": /swˈɑrtɑz/ <swartaz>
+	>Scots: */swˈæɑ̯rt/ - /swɑrt/ <swɑrt>
+swˈɑrtɑz		Etymon
+STAGE 1: WEST GERMANIC
+swˈɑrtɑz > swˈɑrt	Loss of /-(ɑ)z/ suffix
+STAGE 2: ANGLO-FRISIAN
+swˈɑrt > swˈært	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+swˈært > swˈæu̯rt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+swˈæu̯rt > swˈæɑ̯rt	Diphthong height harmonization
+swˈæɑ̯rt		Final form
 
 "tooth_1": /tˈɑnθs/ <tanþs>
 	>Scots: */tˈoːθs/ - /tʰøθ/ <tʰøθ>
@@ -562,6 +624,11 @@ STAGE 3: OLD ENGLISH
 wˈærm > wˈæu̯rm	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 wˈæu̯rm > wˈæɑ̯rm	Diphthong height harmonization
 wˈæɑ̯rm		Final form
+
+"water_1": /wˈɑtɔːr/ <watōr>
+	>Scots: */wˈɑtɔːr/ - /wˈɑtər/ <wˈɑtər>
+wˈɑtɔːr		Etymon
+wˈɑtɔːr		Final form
 
 "wind_1": /wˈindɑz/ <windaz>
 	>Scots: */wˈind/ - /wɪnd/ <wɪnd>

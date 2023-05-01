@@ -211,8 +211,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         description='Diphthong height harmonization'
     )
 
-    # /sk/ -> /ʃ/
-    word.sub('sk', 'ʃ')
+    # /sk(i)/ -> /ʃ/
+    word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk(i)/ -> /ʃ/')
 
     # /ɣ/ -> /ɡ/ in all positions, ~10th century
     word.sub('ɣ', 'ɡ')

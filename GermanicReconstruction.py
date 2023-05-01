@@ -241,10 +241,14 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     # Most unstressed vowels reduced to schwa
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
 
+    word.set_stage('Late Middle English') # (c. 1400)
+
+    # /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
+    if word.pos in ('VERB', 'NOUN'):
+        word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
+
     # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')
-
-    word.set_stage('Late Middle English') # (c. 1400)
 
     # Great Vowel Shift, stage 1: c.1400-1500
     word.multisub(

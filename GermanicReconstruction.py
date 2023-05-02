@@ -32,6 +32,15 @@ def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[],
     
     return form
 
+def GermanicAspiration(word):
+    # Aspirate initial voiceless plosives
+    word = re.sub(r'^([ptck])(?!ʰ)', r'\1ʰ', word)
+
+    # Aspirate voiceless plosives before a stressed syllable
+    word = re.sub(rf'(?<![szʃ])([ptck])(?=[^{vowels}{nasals}{obstruents}ˈʰ]*ˈ)', r'\1ʰ', word)
+
+    return word
+
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('Northwest Germanic')
@@ -265,6 +274,9 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 def toModernEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Early Modern English')
 
+    # Allophonic aspiration of voiceless stops before stressed syllables (when?)
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
     # Great Vowel Shift, stage 2: c.1500-1550
     word.multisub(
         patterns=['æːi̯', 'ɔː(?!.̯)', 'eːu̯'],
@@ -478,6 +490,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Standard German')
 
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
     # Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
     word.multisub(
         patterns=['iː', 'yː', 'uː'],
@@ -526,6 +541,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
 def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
     # Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
     word.multisub(

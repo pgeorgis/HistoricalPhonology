@@ -1,4 +1,4 @@
-Swiss German: 1.6% [1/61] (average 4.0 changes)
+Swiss German: 1.4% [1/73] (average 4.0 changes)
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Swiss German: */ˈɑi̯n/ - /ˈei̯s/ <ˈei̯s>
@@ -6,6 +6,15 @@ Swiss German: 1.6% [1/61] (average 4.0 changes)
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯n	Loss of /-(ɑ)z/ suffix
 ˈɑi̯n		Final form
+
+"egg_1": /ˈɑjjɑ̃/ <ajją>
+	>Swiss German: */ˈæjjjɑ̃/ - /ˈei̯/ <ˈei̯>
+ˈɑjjɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈɑjjɑ̃ > ˈæjjɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+ˈæjjɑ̃ > ˈæjjjɑ̃	West Germanic gemination before /j/
+ˈæjjjɑ̃		Final form
 
 "all_1": /ˈɑllɑz/ <allaz>
 	>Swiss German: */ˈɑll/ - /ˈɒl/ <ˈɒl>
@@ -52,6 +61,16 @@ STAGE 2: OLD HIGH GERMAN
 bˈɑu̯m > pˈɑu̯m	High German consonant shift: /b, ɡ/ -> /p, k/
 pˈɑu̯m		Final form
 
+"mountain_2": /bˈerɣɑz/ <bergaz>
+	>Swiss German: */pˈerk/ - /b̥ˈærɡ̥/ <b̥ˈærɡ̥>
+bˈerɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+bˈerɣɑz > bˈerɣ	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+bˈerɣ > bˈerɡ	/β, ɣ/ -> /b, ɡ/ in all positions
+bˈerɡ > pˈerk	High German consonant shift: /b, ɡ/ -> /p, k/
+pˈerk		Final form
+
 "bite_1": /bˈiːtɑnɑ̃/ <bītaną>
 	>Swiss German: */pˈiːssenɑ̃/ - /b̥ˈiːs/ <b̥ˈiːs>
 bˈiːtɑnɑ̃		Etymon
@@ -81,6 +100,14 @@ blˈɔːθɑ̃ > plˈɔːθɑ̃	High German consonant shift: /b, ɡ/ -> /p, k/
 plˈɔːθɑ̃ > plˈɔːdɑ̃	/θ/ -> /d/
 plˈɔːdɑ̃		Final form
 
+"breast_1": /brˈeu̯stɑ̃/ <breustą>
+	>Swiss German: */prˈeu̯ʃtɑ̃/ - /b̥rˈuʃt/ <b̥rˈuʃt>
+brˈeu̯stɑ̃		Etymon
+STAGE 1: OLD HIGH GERMAN
+brˈeu̯stɑ̃ > prˈeu̯stɑ̃	High German consonant shift: /b, ɡ/ -> /p, k/
+prˈeu̯stɑ̃ > prˈeu̯ʃtɑ̃	/s/ -> /ʃ/ before another consonant
+prˈeu̯ʃtɑ̃		Final form
+
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Swiss German: */tˈɑk/ - /tˈɒːɡ̥/ <tˈɒːɡ̥>
 dˈɑɣɑz		Etymon
@@ -108,6 +135,17 @@ trˈiŋk͡xenɑ̃		Final form
 STAGE 1: OLD HIGH GERMAN
 ˈek > ˈex	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 ˈex		Final form
+
+"earth_1": /ˈerθɔː/ <erþō>
+	>Swiss German: */ˈerde/ - /hˈærd̥/ <hˈærd̥>
+ˈerθɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈerθɔː > ˈerθo	/ɔː/ -> /o/
+STAGE 2: OLD HIGH GERMAN
+ˈerθo > ˈerdo	/θ/ -> /d/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈerdo > ˈerde	Unstressed vowels reduce to /e/
+ˈerde		Final form
 
 "eat_1": /ˈetɑnɑ̃/ <etaną>
 	>Swiss German: */ˈessenɑ̃/ - /ˈæs/ <ˈæs>
@@ -145,6 +183,19 @@ STAGE 4: SWISS GERMAN
 fˈetwer > fˈetver	/w/ -> /v/
 fˈetver		Final form
 
+"feather_1": /ɸˈeθrɔː/ <feþrō>
+	>Swiss German: */fˈedre/ - /fˈæd̥ərə/ <fˈæd̥ərə>
+ɸˈeθrɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈeθrɔː > ɸˈeθro	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+ɸˈeθro > fˈeθro	/ɸ/ -> /f/
+STAGE 3: OLD HIGH GERMAN
+fˈeθro > fˈedro	/θ/ -> /d/
+STAGE 4: MIDDLE HIGH GERMAN
+fˈedro > fˈedre	Unstressed vowels reduce to /e/
+fˈedre		Final form
+
 "five_1": /ɸˈimɸ/ <fimf>
 	>Swiss German: */fˈimf/ - /fˈyːf/ <fˈyːf>
 ɸˈimɸ		Etymon
@@ -161,12 +212,44 @@ STAGE 2: MIDDLE HIGH GERMAN
 flˈɑi̯ʃi > flˈɑi̯ʃe	Unstressed vowels reduce to /e/
 flˈɑi̯ʃe		Final form
 
+"fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
+	>Swiss German: */flˈeu̯kenɑ̃/ - /flˈyɡ̥/ <flˈyɡ̥>
+ɸlˈeu̯ɣɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɸlˈeu̯ɣɑnɑ̃ > flˈeu̯ɣɑnɑ̃	/ɸ/ -> /f/
+STAGE 2: OLD HIGH GERMAN
+flˈeu̯ɣɑnɑ̃ > flˈeu̯ɡɑnɑ̃	/β, ɣ/ -> /b, ɡ/ in all positions
+flˈeu̯ɡɑnɑ̃ > flˈeu̯kɑnɑ̃	High German consonant shift: /b, ɡ/ -> /p, k/
+STAGE 3: MIDDLE HIGH GERMAN
+flˈeu̯kɑnɑ̃ > flˈeu̯kenɑ̃	Unstressed vowels reduce to /e/
+flˈeu̯kenɑ̃		Final form
+
+"fire_1": /ɸˈɔːr/ <fōr>
+	>Swiss German: */fˈɔːr/ - /fˈyːr/ <fˈyːr>
+ɸˈɔːr		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɔːr > fˈɔːr	/ɸ/ -> /f/
+fˈɔːr		Final form
+
 "foot_1": /ɸˈɔːts/ <fōts>
 	>Swiss German: */fˈɔːts/ - /fˈuə̯s/ <fˈuə̯s>
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
 fˈɔːts		Final form
+
+"bird_2": /ɸˈuɣlɑz/ <fuglaz>
+	>Swiss German: */fˈokl/ - /fˈoɡ̥l/ <fˈoɡ̥l>
+ɸˈuɣlɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈoɣlɑz > ɸˈoɣl	Loss of /-(ɑ)z/ suffix
+ɸˈoɣl > fˈoɣl	/ɸ/ -> /f/
+STAGE 3: OLD HIGH GERMAN
+fˈoɣl > fˈoɡl	/β, ɣ/ -> /b, ɡ/ in all positions
+fˈoɡl > fˈokl	High German consonant shift: /b, ɡ/ -> /p, k/
+fˈokl		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Swiss German: */fˈoll/ - /fˈol/ <fˈol>
@@ -237,6 +320,13 @@ STAGE 3: MIDDLE HIGH GERMAN
 hˈɑntu > hˈɑnte	Unstressed vowels reduce to /e/
 hˈɑnte		Final form
 
+"hair_1": /xˈɛːrɑ̃/ <hērą>
+	>Swiss German: */hˈɛːrɑ̃/ - /hˈɒːr/ <hˈɒːr>
+xˈɛːrɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈɛːrɑ̃ > hˈɛːrɑ̃	/x/ -> /h/ except before obstruents
+hˈɛːrɑ̃		Final form
+
 "heart_1": /xˈertɔː/ <hertô>
 	>Swiss German: */hˈerʦe/ - /hˈæːrʦ/ <Härz>
 xˈertɔː		Etymon
@@ -249,6 +339,21 @@ hˈerto > hˈerʦo	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-i
 STAGE 4: MIDDLE HIGH GERMAN
 hˈerʦo > hˈerʦe	Unstressed vowels reduce to /e/
 hˈerʦe		Final form
+
+"skin_1": /xˈuːðiz/ <hūdiz>
+	>Swiss German: */hˈyːte/ - /hˈut/ <hˈut>
+xˈuːðiz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈuːðiz > xˈyːðiz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+xˈyːðiz > xˈyːði	Loss of /-(ɑ)z/ suffix
+xˈyːði > hˈyːði	/x/ -> /h/ except before obstruents
+hˈyːði > hˈyːdi	/ð/ -> /d/
+STAGE 3: OLD HIGH GERMAN
+hˈyːdi > hˈyːti	High German consonant shift: /d/ -> /t/
+STAGE 4: MIDDLE HIGH GERMAN
+hˈyːti > hˈyːte	Unstressed vowels reduce to /e/
+hˈyːte		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Swiss German: */hˈunt/ - /hˈuŋ/ <hˈuŋ>
@@ -351,6 +456,19 @@ lˈibro > lˈipro	High German consonant shift: /b, ɡ/ -> /p, k/
 STAGE 3: MIDDLE HIGH GERMAN
 lˈipro > lˈipre	Unstressed vowels reduce to /e/
 lˈipre		Final form
+
+"person_1": /mˈɑnniskɑz/ <manniskaz>
+	>Swiss German: */mˈænneʃ/ - /mˈænʃ/ <mˈænʃ>
+mˈɑnniskɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɑnniskɑz > mˈænniskɑz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+mˈænniskɑz > mˈænnisk	Loss of /-(ɑ)z/ suffix
+STAGE 3: OLD HIGH GERMAN
+mˈænnisk > mˈænniʃ	/sk/ -> /ʃ/
+STAGE 4: MIDDLE HIGH GERMAN
+mˈænniʃ > mˈænneʃ	Unstressed vowels reduce to /e/
+mˈænneʃ		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
 	>Swiss German: */mˈɛːne/ - /mˈond̥/ <mˈond̥>
@@ -609,6 +727,15 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 θrˈiː > drˈiː	/θ/ -> /d/
 drˈiː		Final form
+
+"thou_1": /θuː/ <þū>
+	>Swiss German: */de/ - /d̥ˈu/ <d̥ˈu>
+θuː		Etymon
+STAGE 1: OLD HIGH GERMAN
+θuː > duː	/θ/ -> /d/
+STAGE 2: MIDDLE HIGH GERMAN
+duː > de	Unstressed vowels reduce to /e/
+de		Final form
 
 "fish_1": /ɸˈiskɑz/ <fiskaz>
 	>Swiss German: /fˈiʃ/ <fˈiʃ> (3 changes)

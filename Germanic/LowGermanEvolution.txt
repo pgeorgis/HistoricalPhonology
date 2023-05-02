@@ -1,4 +1,4 @@
-Low German: 0.0% [0/59] (average 0 changes)
+Low German: 0.0% [0/71] (average 0 changes)
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Low German: */ˈɑi̯n/ - /ˈeɪ̯n/ <ˈeɪ̯n>
@@ -6,6 +6,15 @@ Low German: 0.0% [0/59] (average 0 changes)
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯n	Loss of /-(ɑ)z/ suffix
 ˈɑi̯n		Final form
+
+"egg_1": /ˈɑjjɑ̃/ <ajją>
+	>Low German: */ˈæjjjɑ̃/ - /ˈaɪ̯/ <ˈaɪ̯>
+ˈɑjjɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈɑjjɑ̃ > ˈæjjɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+ˈæjjɑ̃ > ˈæjjjɑ̃	West Germanic gemination before /j/
+ˈæjjjɑ̃		Final form
 
 "all_1": /ˈɑllɑz/ <allaz>
 	>Low German: */ˈɑll/ - /ˈaɫ/ <ˈaɫ>
@@ -45,6 +54,13 @@ STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯m	Loss of /-(ɑ)z/ suffix
 bˈɑu̯m		Final form
 
+"mountain_2": /bˈerɣɑz/ <bergaz>
+	>Low German: */bˈerɣ/ - /bˈaɐɣ̥/ <bˈaɐɣ̥>
+bˈerɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+bˈerɣɑz > bˈerɣ	Loss of /-(ɑ)z/ suffix
+bˈerɣ		Final form
+
 "bite_1": /bˈiːtɑnɑ̃/ <bītaną>
 	>Low German: */bˈiːtɑnɑ̃/ - /bˈiːt/ <bˈiːt>
 bˈiːtɑnɑ̃		Etymon
@@ -64,6 +80,11 @@ STAGE 1: OLD SAXON
 blˈɔːθɑ̃ > blˈɔːdɑ̃	/θ/ -> /d/
 blˈɔːdɑ̃		Final form
 
+"breast_1": /brˈeu̯stɑ̃/ <breustą>
+	>Low German: */brˈeu̯stɑ̃/ - /bˈɔst/ <bˈɔst>
+brˈeu̯stɑ̃		Etymon
+brˈeu̯stɑ̃		Final form
+
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Low German: */dˈɑɣ/ - /dˈaɣ̥/ <dˈaɣ̥>
 dˈɑɣɑz		Etymon
@@ -80,6 +101,15 @@ drˈiŋkɑnɑ̃		Final form
 	>Low German: */ˈek/ - /ˈɪk/ <ˈɪk>
 ˈek		Etymon
 ˈek		Final form
+
+"earth_1": /ˈerθɔː/ <erþō>
+	>Low German: */ˈerdo/ - /ˈeːɐd̥/ <ˈeːɐd̥>
+ˈerθɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈerθɔː > ˈerθo	/ɔː/ -> /o/
+STAGE 2: OLD SAXON
+ˈerθo > ˈerdo	/θ/ -> /d/
+ˈerdo		Final form
 
 "eat_1": /ˈetɑnɑ̃/ <etaną>
 	>Low German: */ˈetɑnɑ̃/ - /ˈeɪ̯t/ <ˈeɪ̯t>
@@ -102,6 +132,17 @@ STAGE 1: WEST GERMANIC
 fˈeðwɔːr > fˈedwɔːr	/ð/ -> /d/
 fˈedwɔːr		Final form
 
+"feather_1": /ɸˈeθrɔː/ <feþrō>
+	>Low German: */fˈedro/ - /fˈɛdər/ <fˈɛdər>
+ɸˈeθrɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈeθrɔː > ɸˈeθro	/ɔː/ -> /o/
+STAGE 2: WEST GERMANIC
+ɸˈeθro > fˈeθro	/ɸ/ -> /f/
+STAGE 3: OLD SAXON
+fˈeθro > fˈedro	/θ/ -> /d/
+fˈedro		Final form
+
 "five_1": /ɸˈimɸ/ <fimf>
 	>Low German: */fˈimf/ - /fˈiːf/ <fˈiːf>
 ɸˈimɸ		Etymon
@@ -122,12 +163,36 @@ fˈisk		Final form
 flˈɑi̯ski		Etymon
 flˈɑi̯ski		Final form
 
+"fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
+	>Low German: */flˈeu̯ɣɑnɑ̃/ - /flˈeɪ̯ɡ/ <flˈeɪ̯ɡ>
+ɸlˈeu̯ɣɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɸlˈeu̯ɣɑnɑ̃ > flˈeu̯ɣɑnɑ̃	/ɸ/ -> /f/
+flˈeu̯ɣɑnɑ̃		Final form
+
+"fire_1": /ɸˈɔːr/ <fōr>
+	>Low German: */fˈɔːr/ - /fˈyːɐ/ <fˈyːɐ>
+ɸˈɔːr		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɔːr > fˈɔːr	/ɸ/ -> /f/
+fˈɔːr		Final form
+
 "foot_1": /ɸˈɔːts/ <fōts>
 	>Low German: */fˈɔːts/ - /fˈɔʊ̯t/ <fˈɔʊ̯t>
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
 fˈɔːts		Final form
+
+"bird_2": /ɸˈuɣlɑz/ <fuglaz>
+	>Low German: */fˈoɣl/ - /vˈɑːɡəl/ <vˈɑːɡəl>
+ɸˈuɣlɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈoɣlɑz > ɸˈoɣl	Loss of /-(ɑ)z/ suffix
+ɸˈoɣl > fˈoɣl	/ɸ/ -> /f/
+fˈoɣl		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Low German: */fˈoll/ - /vˈʊɫ/ <vˈʊɫ>
@@ -184,6 +249,13 @@ xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/ except before obstruents
 hˈɑu̯βoðɑ̃ > hˈɑu̯βodɑ̃	/ð/ -> /d/
 hˈɑu̯βodɑ̃		Final form
 
+"hair_1": /xˈɛːrɑ̃/ <hērą>
+	>Low German: */hˈɛːrɑ̃/ - /hˈoːɐ/ <hˈoːɐ>
+xˈɛːrɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈɛːrɑ̃ > hˈɛːrɑ̃	/x/ -> /h/ except before obstruents
+hˈɛːrɑ̃		Final form
+
 "heart_1": /xˈertɔː/ <hertô>
 	>Low German: */hˈerto/ - /hˈart/ <Hart>
 xˈertɔː		Etymon
@@ -192,6 +264,17 @@ xˈertɔː > xˈerto	/ɔː/ -> /o/
 STAGE 2: WEST GERMANIC
 xˈerto > hˈerto	/x/ -> /h/ except before obstruents
 hˈerto		Final form
+
+"skin_1": /xˈuːðiz/ <hūdiz>
+	>Low German: */hˈyːdi/ - /hˈuːt/ <hˈuːt>
+xˈuːðiz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈuːðiz > xˈyːðiz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+xˈyːðiz > xˈyːði	Loss of /-(ɑ)z/ suffix
+xˈyːði > hˈyːði	/x/ -> /h/ except before obstruents
+hˈyːði > hˈyːdi	/ð/ -> /d/
+hˈyːdi		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Low German: */hˈund/ - /hˈʊnd̥/ <hˈʊnd̥>
@@ -259,6 +342,15 @@ lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβro	/ɔː/ -> /o/
 lˈiβro		Final form
+
+"person_1": /mˈɑnniskɑz/ <manniskaz>
+	>Low German: */mˈænnisk/ - /mˈɪnʃ/ <mˈɪnʃ>
+mˈɑnniskɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɑnniskɑz > mˈænniskɑz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+mˈænniskɑz > mˈænnisk	Loss of /-(ɑ)z/ suffix
+mˈænnisk		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
 	>Low German: */mˈɛːno/ - /mˈaːn/ <mˈaːn>
@@ -406,3 +498,10 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD SAXON
 θrˈiː > drˈiː	/θ/ -> /d/
 drˈiː		Final form
+
+"thou_1": /θuː/ <þū>
+	>Low German: */duː/ - /dˈuː/ <dˈuː>
+θuː		Etymon
+STAGE 1: OLD SAXON
+θuː > duː	/θ/ -> /d/
+duː		Final form

@@ -564,6 +564,13 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toBavarian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Bavarian')
+
+    word.sub('w', 'v')
+
+    return word
+
 def toSwissGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Swiss German')
 
@@ -644,6 +651,13 @@ SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
     innovations = [toSwissGerman],
+    regions = [UpperGerman]
+)
+
+Bavarian = Lect(
+    name = "Bavarian",
+    ancestor = MiddleHighGerman,
+    innovations = [toBavarian],
     regions = [UpperGerman]
 )
 
@@ -750,12 +764,13 @@ if __name__ == "__main__":
         'English':BritishEnglish,
         'American English':AmericanEnglish,
         'Scots':Scots,
-        'Frisian':WestFrisian,
+        'West Frisian':WestFrisian,
         'Low German':LowGerman,
         'Dutch':Dutch,
         'Afrikaans':Afrikaans,
         'German':StandardGerman,
         'Yiddish':Yiddish,
+        'Bavarian':Bavarian,
         'Swiss German':SwissGerman,
         'Luxembourgish':Luxembourgish,
     }

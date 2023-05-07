@@ -24,6 +24,7 @@ if __name__ == "__main__":
     parser.add_argument('-f','--file', required=True, help='Reconstruction input file')
     parser.add_argument('-o','--outfile', required=True, help='Output CLDF file to write')
     parser.add_argument('-s','--sep', default=',', help='Deliminator character for parsing input file')
+    parser.add_argument('--combine_diphthongs', dest='combine_diphthongs', action='store_true', default=False, help='Combine diphthongs into single segments')
     args = parser.parse_args()
 
     # Read input reconstruction file to dictionary compatible with CLDF format
@@ -65,7 +66,7 @@ if __name__ == "__main__":
                     cldf_entry['Parameter_ID'] = '_'.join([concept, pos])
                     cldf_entry['Value'] = clean(orth)
                     cldf_entry['Form'] = clean(form)
-                    cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form']))
+                    cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form'], combine_diphthongs=args.combine_diphthongs))
                     cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts['_'.join([concept, pos])])])
                     if irregular:
                         cldf_entry['Loan'] = 'TRUE'

@@ -58,6 +58,12 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
              exception=[rf'oː?[{nasals}][{consonants}]', rf'oː?[{consonants}]+j'],
              description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
+    # Long vowels are shortened in unstressed syllables
+    word.sub(fr'(?<!ˈ)([{vowels}]+)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
+
+    # /ɛː/ -> /aː/
+    word.sub('ɛː', 'aː')
+
     # Final /ɔː/ -> /o/
     word.sub('ɔː$', 'o')
 
@@ -124,7 +130,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /zw, ðw/ -> /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ -> /ww/')
-    
+
     # /x/ -> /h/ except before obstruents
     word.multisub(
         patterns=['xʷ', f'x(?![{obstruents}])'], 
@@ -136,7 +142,6 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /ð/ -> /d/
     word.sub('ð', 'd')
-
 
     # /hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
     word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/')
@@ -379,12 +384,27 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /uː/ -> /yː/
     word.sub('uː', 'yː')
 
-    # Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/
+    # Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, u̯o/
     word.multisub(
-        patterns=['iː', 'yː'],
-        repls=['ɛi̯', 'œy̯'],
-        description='Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/'
+        patterns=['iː', 'yː', 'ɔː'],
+        repls=['ɛi̯', 'œy̯', 'uo̯'],
+        description='Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, uo̯/'
     )
+
+    # /ɑu̯/ -> /ou̯/
+    word.sub('ɑu̯', 'ou̯')
+
+    word.set_stage('Middle Dutch')
+
+    # /ou̯, uo̯/ -> /oː, uː/ (do these occur during/before/after Middle Dutch? what was IN Middle Dutch?)
+    word.sub('ou̯', 'oː')
+    word.sub('uo̯', 'uː')
+
+    # /uː/ -> /yː/ before /r/
+    word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')
+
+    # Unstressed vowels reduce to /ə/
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə', description='Unstressed vowels reduce to /ə/')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
@@ -404,6 +424,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         repls=['v', 'z', 'ɦ'],
         description='Initial fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
     )
+
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
 
     # Final devoicing
     word.set_rule(
@@ -428,10 +451,12 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 
     # Short high vowels become high mid/lax
     word.multisub(
-        patterns=[r'i(?![ː̯])', r'y(?![ː̯])', r'u(?![ː̯])'],
+        patterns=[rf'i(?!(ː|[{vowels}]?̯))', rf'y(?!(ː|[{vowels}]?̯))', rf'u(?!(ː|[{vowels}]?̯))'],
         repls=['ɪ', 'ʏ', 'ʊ'],
         description='Short high vowels become high mid/lax'
     )
+    # Then long high vowels shorten
+    word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ -> /i, u/')
 
     # /ɣ, x/ merged to /χ/
     word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')

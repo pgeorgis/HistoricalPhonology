@@ -697,7 +697,7 @@ Afrikaans = Lect(
     innovations = [toAfrikaans]
 )
 
-LowGerman = Lect(
+LowSaxon = Lect(
     name = "Low German",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toLowGerman]
@@ -765,7 +765,7 @@ if __name__ == "__main__":
         'American English':AmericanEnglish,
         'Scots':Scots,
         'West Frisian':WestFrisian,
-        'Low German':LowGerman,
+        'Low Saxon':LowSaxon,
         'Dutch':Dutch,
         'Afrikaans':Afrikaans,
         'German':StandardGerman,

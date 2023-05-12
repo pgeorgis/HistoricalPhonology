@@ -118,10 +118,13 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
 
     # Loss of word-final /z/
-    word.sub('ɑ?z$', '', description='Loss of /-(ɑ)z/ suffix')
-    # Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes
-    #word.sub(f'((ɑ?z)|((?<![nx{vowels}̯ː])s)|ɑ̃)$', '', description='Loss of /-(ɑ)z/ and /-ɑ̃/ suffixes')
+    word.sub('z$', '', description='Loss of word final /-z/ suffix')
+    # Loss of /-ɑ/ and /-ɑ̃/ suffixes
+    word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
 
+    # /zw, ðw/ -> /ww/
+    word.sub(r'[zð]w', 'ww', description='/zw, ðw/ -> /ww/')
+    
     # /x/ -> /h/ except before obstruents
     word.multisub(
         patterns=['xʷ', f'x(?![{obstruents}])'], 
@@ -133,6 +136,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /ð/ -> /d/
     word.sub('ð', 'd')
+
 
     # /hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
     word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/')
@@ -396,7 +400,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # Initial fricatives become voiced
     word.multisub(
-        patterns=['^f', '^s(?![tpkxχ])', '^h'],
+        patterns=['^f', '^s(?![tpkxχɫ])', '^h'],
         repls=['v', 'z', 'ɦ'],
         description='Initial fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
     )

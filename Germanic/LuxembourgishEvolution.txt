@@ -1,4 +1,4 @@
-Luxembourgish: 9.1% [13/143] (average 5.1 changes)
+Luxembourgish: 9.8% [14/143] (average 5.1 changes)
 
 "cheese_1": /kˈaːsiː/ <*kāsī>
 	>Luxembourgish: */kʰˈaːze/ - /kʰˈɜɪ̯s/ <Kéis>
@@ -1324,14 +1324,6 @@ STAGE 4: EARLY NEW HIGH GERMAN
 ʃwˈɔːsse > ʃvˈɔːsse	/w/ -> /v/
 ʃvˈɔːsse		Final form
 
-"tooth_1": /tˈɑnθs/ <tanþs>
-	>Luxembourgish: */ʦˈɑnds/ - /ʦˈɑnt/ <Zand>
-tˈɑnθs		Etymon
-STAGE 1: OLD HIGH GERMAN
-tˈɑnθs > ʦˈɑnθs	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-ʦˈɑnθs > ʦˈɑnds	/θ/ -> /d/
-ʦˈɑnds		Final form
-
 "ten_1": /tˈexun/ <tehun>
 	>Luxembourgish: */ʦˈehen/ - /ʦˈeŋ/ <zéng>
 tˈexun		Etymon
@@ -1727,6 +1719,18 @@ stˈei̯n > ʃtˈei̯n	/s/ -> /ʃ/ before another consonant
 STAGE 3: LUXEMBOURGISH
 ʃtˈei̯n > ʃtˈeːn	/ei̯/ -> /eː/
 ʃtˈeːn		Final form
+
+"tooth_1": /tˈɑnθs/ <tanþs>
+	>Luxembourgish: /ʦˈɑnt/ <Zand> (4 changes)
+tˈɑnθs		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑnθs > tˈɑnθ	Loss of word final /-z/ suffix
+STAGE 2: OLD HIGH GERMAN
+tˈɑnθ > ʦˈɑnθ	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈɑnθ > ʦˈɑnd	/θ/ -> /d/
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈɑnd > ʦˈɑnt	Final obstruent devoicing
+ʦˈɑnt		Final form
 
 "two_1": /twˈɑi̯/ <twai>
 	>Luxembourgish: /ʦvˈeː/ <zwee> (4 changes)

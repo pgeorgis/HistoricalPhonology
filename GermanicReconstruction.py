@@ -391,14 +391,16 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, uo̯/'
     )
 
-    # /ɑu̯/ -> /ou̯/
+    # /ɑu̯, ɑi̯/ -> /ou̯, ei̯/
     word.sub('ɑu̯', 'ou̯')
+    word.sub('ɑi̯', 'ei̯')
 
     word.set_stage('Middle Dutch')
 
-    # /ou̯, uo̯/ -> /oː, uː/ (do these occur during/before/after Middle Dutch? what was IN Middle Dutch?)
+    # /ou̯, uo̯, ei̯/ -> /oː, uː, eː/ (do these occur during/before/after Middle Dutch? what was IN Middle Dutch?)
     word.sub('ou̯', 'oː')
     word.sub('uo̯', 'uː')
+    word.sub('ei̯', 'eː')
 
     # /uː/ -> /yː/ before /r/
     word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')

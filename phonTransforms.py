@@ -23,7 +23,7 @@ approximants = ''.join(approximants)
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):
-    if phone_id(segment)['syllabic'] == 1:
+    if phone_id(segment)['syllabic'] > 0:
         return True
     else:
         return False

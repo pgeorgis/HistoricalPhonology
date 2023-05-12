@@ -368,13 +368,69 @@ def toScots(word, pos='', regions=[], **kwargs):
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
-    # /θ/ -> /d/
+    # /β, θ/ -> /v, d/
+    word.sub('β', 'v')
     word.sub('θ', 'd')
+
+    # /uː/ -> /yː/
+    word.sub('uː', 'yː')
+
+    # Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/
+    word.multisub(
+        patterns=['iː', 'yː'],
+        repls=['ɛi̯', 'œy̯'],
+        description='Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/'
+    )
+
+    # /l/ darkens to /ɫ/ everywhere # Middle Dutch
+    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
+
+    # /ɫ/ becomes /u̯/ in syllable coda
+    word.sub_syl(rf'({vowels}.*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ becomes /u̯/ in syllable coda')
+
+    # /ft/ -> /xt/ (e.g. <lucht>)
+    word.sub('ft', 'xt')
+
+    # /w, v/ merged to /ʋ/
+    word.sub('[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
+
+    # Initial fricatives become voiced
+    word.multisub(
+        patterns=['^f', '^s(?![tpkxχ])', '^h'],
+        repls=['v', 'z', 'ɦ'],
+        description='Initial fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
+    )
+
+    # Final devoicing
+    word.set_rule(
+        func=finalDevoicing, 
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+        #devoice_dict=defaultdict(lambda x: x+'̥'),
+        description='Final obstruent devoicing')
 
     return word
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Dutch')
+
+    # /sk/ -> /sx/
+    word.sub('sk', 'sx')
+    
+    # Word-final /sx/ simplified to /s/
+    word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
+
+    # /r/ -> /ɾ/
+    word.sub('r', 'ɾ')
+
+    # Short high vowels become high mid/lax
+    word.multisub(
+        patterns=[r'i(?![ː̯])', r'y(?![ː̯])', r'u(?![ː̯])'],
+        repls=['ɪ', 'ʏ', 'ʊ'],
+        description='Short high vowels become high mid/lax'
+    )
+
+    # /ɣ, x/ merged to /χ/
+    word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')
 
     return word
 

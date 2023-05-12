@@ -417,12 +417,12 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /ft/ -> /xt/ (e.g. <lucht>)
     word.sub('ft', 'xt')
 
-    # /w, v/ merged to /ʋ/
-    word.sub('[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
+    # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
+    word.sub('(?<!ː)[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
 
     # Initial fricatives become voiced
     word.multisub(
-        patterns=['^f', '^s(?![tpkxχɫ])', '^h'],
+        patterns=['^f', '^s(?![tpkxχɫnm])', '^h'],
         repls=['v', 'z', 'ɦ'],
         description='Initial fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
     )

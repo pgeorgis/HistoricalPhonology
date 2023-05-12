@@ -389,6 +389,12 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
+    # /ɑu̯/ -> /ou̯/
+    word.sub('ɑu̯', 'ou̯')
+
+    # /ɑi̯/ -> /ei̯/
+    word.sub('ɑi̯', 'ei̯')
+
     # High German consonant shift: Phase 1
     # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives 
     # except in word-final position where they were shortened and merged with the existing single consonants
@@ -455,6 +461,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
 
+    # /au̯/ -> /ou̯/
+    word.sub('ɑu̯', 'ou̯')
+
     # Unstressed vowels reduce to /e/
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'e', description='Unstressed vowels reduce to /e/')
 
@@ -479,6 +488,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # Lengthening of stressed short vowels in open syllables
     #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
 
+    # /ou̯/ -> /au̯/
+    word.sub('ou̯', 'au̯')
+
     # /r/ -> /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
     # same with /w/ -> /v/, though Swiss German also has this
     word.sub('r', 'ʀ')
@@ -490,6 +502,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Standard German')
 
+
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
@@ -499,6 +512,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
         repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
         description='Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/'
     )
+    word.sub('ei̯', 'ai̯')
 
     # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
     word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/')
@@ -544,6 +558,9 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # /ei̯/ -> /eː/
+    word.sub('ei̯', 'eː')
 
     # Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
     word.multisub(

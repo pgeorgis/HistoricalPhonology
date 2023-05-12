@@ -1,4 +1,4 @@
-Luxembourgish: 2.8% [4/143] (average 4.2 changes)
+Luxembourgish: 5.6% [8/143] (average 4.9 changes)
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Luxembourgish: */ɡˈebenɑ̃/ - /ɡˈin/ <ginn>
@@ -57,11 +57,15 @@ bˈɑθɑ̃ > bˈɑdɑ̃	/θ/ -> /d/
 bˈɑdɑ̃		Final form
 
 "tree_1": /bˈɑu̯mɑz/ <baumaz>
-	>Luxembourgish: */bˈɑu̯m/ - /bˈaːm/ <Bam>
+	>Luxembourgish: */bˈau̯m/ - /bˈaːm/ <Bam>
 bˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯m	Loss of /-(ɑ)z/ suffix
-bˈɑu̯m		Final form
+STAGE 2: OLD HIGH GERMAN
+bˈɑu̯m > bˈou̯m	/ɑu̯/ -> /ou̯/
+STAGE 3: EARLY NEW HIGH GERMAN
+bˈou̯m > bˈau̯m	/ou̯/ -> /au̯/
+bˈau̯m		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
 	>Luxembourgish: */bˈæsseːe/ - /bˈɛsɐ/ <besser>
@@ -120,9 +124,13 @@ blˈɔːmo > blˈɔːme	Unstressed vowels reduce to /e/
 blˈɔːme		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
-	>Luxembourgish: */bˈɑi̯nɑ̃/ - /bˈeːn/ <Been>
+	>Luxembourgish: */bˈeːnɑ̃/ - /bˈeːn/ <Been>
 bˈɑi̯nɑ̃		Etymon
-bˈɑi̯nɑ̃		Final form
+STAGE 1: OLD HIGH GERMAN
+bˈɑi̯nɑ̃ > bˈei̯nɑ̃	/ɑi̯/ -> /ei̯/
+STAGE 2: LUXEMBOURGISH
+bˈei̯nɑ̃ > bˈeːnɑ̃	/ei̯/ -> /eː/
+bˈeːnɑ̃		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
 	>Luxembourgish: */bʀˈeu̯ʃtɑ̃/ - /bʀˈoʃt/ <Broscht>
@@ -261,18 +269,21 @@ tˈɑk > tʰˈɑk	Allophonic aspiration of voiceless stops before stressed sylla
 tʰˈɑk		Final form
 
 "death_1": /dˈɑu̯θuz/ <dauþuz>
-	>Luxembourgish: */tʰˈɑu̯de/ - /dˈɜʊ̯t/ <Doud>
+	>Luxembourgish: */tʰˈau̯de/ - /dˈɜʊ̯t/ <Doud>
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of /-(ɑ)z/ suffix
 STAGE 2: OLD HIGH GERMAN
-dˈɑu̯θu > tˈɑu̯θu	High German consonant shift: /d/ -> /t/
-tˈɑu̯θu > tˈɑu̯du	/θ/ -> /d/
+dˈɑu̯θu > dˈou̯θu	/ɑu̯/ -> /ou̯/
+dˈou̯θu > tˈou̯θu	High German consonant shift: /d/ -> /t/
+tˈou̯θu > tˈou̯du	/θ/ -> /d/
 STAGE 3: MIDDLE HIGH GERMAN
-tˈɑu̯du > tˈɑu̯de	Unstressed vowels reduce to /e/
-STAGE 4: LUXEMBOURGISH
-tˈɑu̯de > tʰˈɑu̯de	Allophonic aspiration of voiceless stops before stressed syllables
-tʰˈɑu̯de		Final form
+tˈou̯du > tˈou̯de	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+tˈou̯de > tˈau̯de	/ou̯/ -> /au̯/
+STAGE 5: LUXEMBOURGISH
+tˈau̯de > tʰˈau̯de	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈau̯de		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Luxembourgish: */tʰˈeu̯ɑ̃/ - /dˈɜɪ̯ɐ/ <Déier>
@@ -302,14 +313,18 @@ tʀˈiŋkenɑ̃ > tʰʀˈiŋkenɑ̃	Allophonic aspiration of voiceless stops bef
 tʰʀˈiŋkenɑ̃		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Luxembourgish: */ˈɑu̯ze/ - /ˈɜʊ̯ɐ/ <Ouer>
+	>Luxembourgish: */ˈau̯ze/ - /ˈɜʊ̯ɐ/ <Ouer>
 ˈɑu̯sɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔː > ˈɑu̯so	/ɔː/ -> /o/
-STAGE 2: MIDDLE HIGH GERMAN
-ˈɑu̯so > ˈɑu̯se	Unstressed vowels reduce to /e/
-ˈɑu̯se > ˈɑu̯ze	Initial and intervocalic /s/ -> /z/
-ˈɑu̯ze		Final form
+STAGE 2: OLD HIGH GERMAN
+ˈɑu̯so > ˈou̯so	/ɑu̯/ -> /ou̯/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈou̯so > ˈou̯se	Unstressed vowels reduce to /e/
+ˈou̯se > ˈou̯ze	Initial and intervocalic /s/ -> /z/
+STAGE 4: EARLY NEW HIGH GERMAN
+ˈou̯ze > ˈau̯ze	/ou̯/ -> /au̯/
+ˈau̯ze		Final form
 
 "earth_1": /ˈerθɔː/ <erþō>
 	>Luxembourgish: */ˈeːde/ - /ˈɛːɐ̯t/ <Äerd>
@@ -353,15 +368,18 @@ STAGE 1: MIDDLE HIGH GERMAN
 ˈɑxteːu̯		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Luxembourgish: */ˈɑu̯ɡe/ - /ˈaː/ <A>
+	>Luxembourgish: */ˈau̯ɡe/ - /ˈaː/ <A>
 ˈɑu̯ɣɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔː > ˈɑu̯ɣo	/ɔː/ -> /o/
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯ɣo > ˈɑu̯ɡo	/β, ɣ/ -> /b, ɡ/ in all positions
+ˈɑu̯ɣo > ˈou̯ɣo	/ɑu̯/ -> /ou̯/
+ˈou̯ɣo > ˈou̯ɡo	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
-ˈɑu̯ɡo > ˈɑu̯ɡe	Unstressed vowels reduce to /e/
-ˈɑu̯ɡe		Final form
+ˈou̯ɡo > ˈou̯ɡe	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+ˈou̯ɡe > ˈau̯ɡe	/ou̯/ -> /au̯/
+ˈau̯ɡe		Final form
 
 "feather_1": /ɸˈeθrɔː/ <feþrō>
 	>Luxembourgish: */fˈedʀe/ - /fˈiə̯dɐ/ <Fieder>
@@ -417,13 +435,16 @@ STAGE 1: WEST GERMANIC
 fˈimf		Final form
 
 "flesh_1": /flˈɑi̯ski/ <flaiski>
-	>Luxembourgish: */flˈɑi̯ʃe/ - /flˈeːʃ/ <Fleesch>
+	>Luxembourgish: */flˈeːʃe/ - /flˈeːʃ/ <Fleesch>
 flˈɑi̯ski		Etymon
 STAGE 1: OLD HIGH GERMAN
-flˈɑi̯ski > flˈɑi̯ʃi	/sk/ -> /ʃ/
+flˈɑi̯ski > flˈei̯ski	/ɑi̯/ -> /ei̯/
+flˈei̯ski > flˈei̯ʃi	/sk/ -> /ʃ/
 STAGE 2: MIDDLE HIGH GERMAN
-flˈɑi̯ʃi > flˈɑi̯ʃe	Unstressed vowels reduce to /e/
-flˈɑi̯ʃe		Final form
+flˈei̯ʃi > flˈei̯ʃe	Unstressed vowels reduce to /e/
+STAGE 3: LUXEMBOURGISH
+flˈei̯ʃe > flˈeːʃe	/ei̯/ -> /eː/
+flˈeːʃe		Final form
 
 "fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
 	>Luxembourgish: */flˈeu̯ɡenɑ̃/ - /flˈɜɪ̯ən/ <fléien>
@@ -613,25 +634,20 @@ hˈyːte > hˈæːɪ̯te	Diphthongization of long high vowels /iː~yː, uː/ -> 
 hˈæːɪ̯te		Final form
 
 "holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Luxembourgish: */hˈɑi̯lek/ - /hˈɛləɕ/ <helleg>
+	>Luxembourgish: */hˈeːlek/ - /hˈɛləɕ/ <helleg>
 xˈɑi̯lɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣ	Loss of /-(ɑ)z/ suffix
 xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents
 STAGE 2: OLD HIGH GERMAN
-hˈɑi̯lɑɣ > hˈɑi̯lɑɡ	/β, ɣ/ -> /b, ɡ/ in all positions
+hˈɑi̯lɑɣ > hˈei̯lɑɣ	/ɑi̯/ -> /ei̯/
+hˈei̯lɑɣ > hˈei̯lɑɡ	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
-hˈɑi̯lɑɡ > hˈɑi̯leɡ	Unstressed vowels reduce to /e/
-hˈɑi̯leɡ > hˈɑi̯lek	Final obstruent devoicing
-hˈɑi̯lek		Final form
-
-"home_1": /xˈɑi̯mɑz/ <haimaz>
-	>Luxembourgish: */hˈɑi̯m/ - /hˈeːm/ <Heem>
-xˈɑi̯mɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯mɑz > xˈɑi̯m	Loss of /-(ɑ)z/ suffix
-xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents
-hˈɑi̯m		Final form
+hˈei̯lɑɡ > hˈei̯leɡ	Unstressed vowels reduce to /e/
+hˈei̯leɡ > hˈei̯lek	Final obstruent devoicing
+STAGE 4: LUXEMBOURGISH
+hˈei̯lek > hˈeːlek	/ei̯/ -> /eː/
+hˈeːlek		Final form
 
 "honey_1": /xˈunɑɣɑ̃~xˈunɑŋɡɑ̃/ <hunagą~hunangą>
 	>Luxembourgish: */hˈoneɡɑ̃~hˈoneŋɡɑ̃/ - /hˈunəɕ/ <Hunneg>
@@ -658,18 +674,6 @@ hˈornɑ̃ > hˈoʀnɑ̃	/r/ -> /ʀ/
 STAGE 4: LUXEMBOURGISH
 hˈoʀnɑ̃ > hˈoːnɑ̃	Postvocalic /ʀ/ is lost, lengthens preceding vowel
 hˈoːnɑ̃		Final form
-
-"hot_1": /xˈɑi̯tɑz/ <haitaz>
-	>Luxembourgish: */hˈɑi̯s/ - /hˈeːs/ <heeß>
-xˈɑi̯tɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯tɑz > xˈɑi̯t	Loss of /-(ɑ)z/ suffix
-xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
-STAGE 2: OLD HIGH GERMAN
-hˈɑi̯t > hˈɑi̯s̻	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-hˈɑi̯s̻ > hˈɑi̯s	/s̻/ merged with /s/
-hˈɑi̯s		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Luxembourgish: */hˈunt/ - /hˈont/ <Hond>
@@ -760,11 +764,14 @@ lˈɑmb > lˈɑmp	Final obstruent devoicing
 lˈɑmp		Final form
 
 "leaf_1": /lˈɑu̯βɑ̃/ <laubą>
-	>Luxembourgish: */lˈɑu̯bɑ̃/ - /lˈaːf/ <Laf>
+	>Luxembourgish: */lˈau̯bɑ̃/ - /lˈaːf/ <Laf>
 lˈɑu̯βɑ̃		Etymon
 STAGE 1: OLD HIGH GERMAN
-lˈɑu̯βɑ̃ > lˈɑu̯bɑ̃	/β, ɣ/ -> /b, ɡ/ in all positions
-lˈɑu̯bɑ̃		Final form
+lˈɑu̯βɑ̃ > lˈou̯βɑ̃	/ɑu̯/ -> /ou̯/
+lˈou̯βɑ̃ > lˈou̯bɑ̃	/β, ɣ/ -> /b, ɡ/ in all positions
+STAGE 2: EARLY NEW HIGH GERMAN
+lˈou̯bɑ̃ > lˈau̯bɑ̃	/ou̯/ -> /au̯/
+lˈau̯bɑ̃		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
 	>Luxembourgish: */lˈibʀe/ - /lˈiə̯vɐ/ <Liewer>
@@ -907,9 +914,13 @@ nˈɑse > nˈɑze	Initial and intervocalic /s/ -> /z/
 nˈɑze		Final form
 
 "oak_1": /ˈɑi̯ks/ <aiks>
-	>Luxembourgish: */ˈɑi̯ks/ - /ˈeːɕ/ <Eech>
+	>Luxembourgish: */ˈeːks/ - /ˈeːɕ/ <Eech>
 ˈɑi̯ks		Etymon
-ˈɑi̯ks		Final form
+STAGE 1: OLD HIGH GERMAN
+ˈɑi̯ks > ˈei̯ks	/ɑi̯/ -> /ei̯/
+STAGE 2: LUXEMBOURGISH
+ˈei̯ks > ˈeːks	/ei̯/ -> /eː/
+ˈeːks		Final form
 
 "old_1": /ˈɑldɑz/ <aldaz>
 	>Luxembourgish: */ˈɑlt/ - /ˈaːl/ <al>
@@ -921,11 +932,15 @@ STAGE 2: OLD HIGH GERMAN
 ˈɑlt		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
-	>Luxembourgish: */ˈɑi̯n/ - /ˈeːnt/ <eent>
+	>Luxembourgish: */ˈeːn/ - /ˈeːnt/ <eent>
 ˈɑi̯nɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯n	Loss of /-(ɑ)z/ suffix
-ˈɑi̯n		Final form
+STAGE 2: OLD HIGH GERMAN
+ˈɑi̯n > ˈei̯n	/ɑi̯/ -> /ei̯/
+STAGE 3: LUXEMBOURGISH
+ˈei̯n > ˈeːn	/ei̯/ -> /eː/
+ˈeːn		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
 	>Luxembourgish: */ˈon/ - /ˈuə̯vən/ <Uewen>
@@ -949,29 +964,33 @@ rˈeɡnɑ̃ > ʀˈeɡnɑ̃	/r/ -> /ʀ/
 ʀˈeɡnɑ̃		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
-	>Luxembourgish: */ʀˈɑu̯t/ - /ʀˈɜʊ̯t/ <rout>
+	>Luxembourgish: */ʀˈau̯t/ - /ʀˈɜʊ̯t/ <rout>
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ð	Loss of /-(ɑ)z/ suffix
 rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯d > rˈɑu̯t	High German consonant shift: /d/ -> /t/
+rˈɑu̯d > rˈou̯d	/ɑu̯/ -> /ou̯/
+rˈou̯d > rˈou̯t	High German consonant shift: /d/ -> /t/
 STAGE 3: EARLY NEW HIGH GERMAN
-rˈɑu̯t > ʀˈɑu̯t	/r/ -> /ʀ/
-ʀˈɑu̯t		Final form
+rˈou̯t > rˈau̯t	/ou̯/ -> /au̯/
+rˈau̯t > ʀˈau̯t	/r/ -> /ʀ/
+ʀˈau̯t		Final form
 
 "smoke_1": /rˈɑu̯kiz/ <raukiz>
-	>Luxembourgish: */ʀˈɑu̯xxe/ - /ʀˈaːχ/ <Raach>
+	>Luxembourgish: */ʀˈau̯xxe/ - /ʀˈaːχ/ <Raach>
 rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of /-(ɑ)z/ suffix
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯ki > rˈɑu̯xxi	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
+rˈɑu̯ki > rˈou̯ki	/ɑu̯/ -> /ou̯/
+rˈou̯ki > rˈou̯xxi	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
-rˈɑu̯xxi > rˈɑu̯xxe	Unstressed vowels reduce to /e/
+rˈou̯xxi > rˈou̯xxe	Unstressed vowels reduce to /e/
 STAGE 4: EARLY NEW HIGH GERMAN
-rˈɑu̯xxe > ʀˈɑu̯xxe	/r/ -> /ʀ/
-ʀˈɑu̯xxe		Final form
+rˈou̯xxe > rˈau̯xxe	/ou̯/ -> /au̯/
+rˈau̯xxe > ʀˈau̯xxe	/r/ -> /ʀ/
+ʀˈau̯xxe		Final form
 
 "right_2": /rˈextɑz/ <rehtaz>
 	>Luxembourgish: */ʀˈext/ - /ʀˈiːɕt/ <riicht>
@@ -1097,16 +1116,19 @@ STAGE 2: MIDDLE HIGH GERMAN
 ʃlˈɛːffenɑ̃		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
-	>Luxembourgish: */ʃnˈɑi̯f/ - /ʃnˈɜɪ̯/ <Schnéi>
+	>Luxembourgish: */ʃnˈeːf/ - /ʃnˈɜɪ̯/ <Schnéi>
 snˈɑi̯wɑz		Etymon
 STAGE 1: WEST GERMANIC
 snˈɑi̯wɑz > snˈɑi̯w	Loss of /-(ɑ)z/ suffix
 STAGE 2: OLD HIGH GERMAN
-snˈɑi̯w > ʃnˈɑi̯w	/s/ -> /ʃ/ before another consonant
+snˈɑi̯w > snˈei̯w	/ɑi̯/ -> /ei̯/
+snˈei̯w > ʃnˈei̯w	/s/ -> /ʃ/ before another consonant
 STAGE 3: EARLY NEW HIGH GERMAN
-ʃnˈɑi̯w > ʃnˈɑi̯v	/w/ -> /v/
-ʃnˈɑi̯v > ʃnˈɑi̯f	Final obstruent devoicing
-ʃnˈɑi̯f		Final form
+ʃnˈei̯w > ʃnˈei̯v	/w/ -> /v/
+ʃnˈei̯v > ʃnˈei̯f	Final obstruent devoicing
+STAGE 4: LUXEMBOURGISH
+ʃnˈei̯f > ʃnˈeːf	/ei̯/ -> /eː/
+ʃnˈeːf		Final form
 
 "star_1": /stˈernɔ̃ː/ <sternǭ>
 	>Luxembourgish: */ʃtˈeːnɔ̃ː/ - /ʃtˈɛːɐ̯/ <Stär>
@@ -1118,15 +1140,6 @@ STAGE 2: EARLY NEW HIGH GERMAN
 STAGE 3: LUXEMBOURGISH
 ʃtˈeʀnɔ̃ː > ʃtˈeːnɔ̃ː	Postvocalic /ʀ/ is lost, lengthens preceding vowel
 ʃtˈeːnɔ̃ː		Final form
-
-"stone_1": /stˈɑi̯nɑz/ <stainaz>
-	>Luxembourgish: */ʃtˈɑi̯n/ - /ʃtˈeːn/ <Steen>
-stˈɑi̯nɑz		Etymon
-STAGE 1: WEST GERMANIC
-stˈɑi̯nɑz > stˈɑi̯n	Loss of /-(ɑ)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-stˈɑi̯n > ʃtˈɑi̯n	/s/ -> /ʃ/ before another consonant
-ʃtˈɑi̯n		Final form
 
 "chair_2": /stˈɔːlɑz/ <stōlaz>
 	>Luxembourgish: */ʃtˈɔːl/ - /ʃtˈul/ <Stull>
@@ -1287,15 +1300,6 @@ STAGE 1: OLD HIGH GERMAN
 tˈɑnθs > ʦˈɑnθs	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ʦˈɑnθs > ʦˈɑnds	/θ/ -> /d/
 ʦˈɑnds		Final form
-
-"two_1": /twˈɑi̯/ <twai>
-	>Luxembourgish: */ʦvˈɑi̯/ - /ʦvˈeː/ <zwee>
-twˈɑi̯		Etymon
-STAGE 1: OLD HIGH GERMAN
-twˈɑi̯ > ʦwˈɑi̯	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 2: EARLY NEW HIGH GERMAN
-ʦwˈɑi̯ > ʦvˈɑi̯	/w/ -> /v/
-ʦvˈɑi̯		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Luxembourgish: */vˈɑːm/ - /vˈaːm/ <waarm>
@@ -1526,6 +1530,33 @@ STAGE 3: MIDDLE HIGH GERMAN
 dˈiu̯tiʃ > dˈiu̯teʃ	Unstressed vowels reduce to /e/
 dˈiu̯teʃ		Final form
 
+"home_1": /xˈɑi̯mɑz/ <haimaz>
+	>Luxembourgish: /hˈeːm/ <Heem> (4 changes)
+xˈɑi̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯mɑz > xˈɑi̯m	Loss of /-(ɑ)z/ suffix
+xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents
+STAGE 2: OLD HIGH GERMAN
+hˈɑi̯m > hˈei̯m	/ɑi̯/ -> /ei̯/
+STAGE 3: LUXEMBOURGISH
+hˈei̯m > hˈeːm	/ei̯/ -> /eː/
+hˈeːm		Final form
+
+"hot_1": /xˈɑi̯tɑz/ <haitaz>
+	>Luxembourgish: /hˈeːs/ <heeß> (6 changes)
+xˈɑi̯tɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯tɑz > xˈɑi̯t	Loss of /-(ɑ)z/ suffix
+xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
+STAGE 2: OLD HIGH GERMAN
+hˈɑi̯t > hˈei̯t	/ɑi̯/ -> /ei̯/
+hˈei̯t > hˈei̯s̻	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+hˈei̯s̻ > hˈei̯s	/s̻/ merged with /s/
+STAGE 4: LUXEMBOURGISH
+hˈei̯s > hˈeːs	/ei̯/ -> /eː/
+hˈeːs		Final form
+
 "louse_1": /lˈuːs/ <lūs>
 	>Luxembourgish: /lˈæːʊ̯s/ <Laus> (1 changes)
 lˈuːs		Etymon
@@ -1540,6 +1571,18 @@ STAGE 1: LUXEMBOURGISH
 mˈuːs > mˈæːʊ̯s	Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
 mˈæːʊ̯s		Final form
 
+"stone_1": /stˈɑi̯nɑz/ <stainaz>
+	>Luxembourgish: /ʃtˈeːn/ <Steen> (4 changes)
+stˈɑi̯nɑz		Etymon
+STAGE 1: WEST GERMANIC
+stˈɑi̯nɑz > stˈɑi̯n	Loss of /-(ɑ)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+stˈɑi̯n > stˈei̯n	/ɑi̯/ -> /ei̯/
+stˈei̯n > ʃtˈei̯n	/s/ -> /ʃ/ before another consonant
+STAGE 3: LUXEMBOURGISH
+ʃtˈei̯n > ʃtˈeːn	/ei̯/ -> /eː/
+ʃtˈeːn		Final form
+
 "three_1": /θrˈiːz/ <þrīz>
 	>Luxembourgish: /dʀˈæːɪ̯/ <dräi> (4 changes)
 θrˈiːz		Etymon
@@ -1552,6 +1595,18 @@ drˈiː > dʀˈiː	/r/ -> /ʀ/
 STAGE 4: LUXEMBOURGISH
 dʀˈiː > dʀˈæːɪ̯	Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
 dʀˈæːɪ̯		Final form
+
+"two_1": /twˈɑi̯/ <twai>
+	>Luxembourgish: /ʦvˈeː/ <zwee> (4 changes)
+twˈɑi̯		Etymon
+STAGE 1: OLD HIGH GERMAN
+twˈɑi̯ > twˈei̯	/ɑi̯/ -> /ei̯/
+twˈei̯ > ʦwˈei̯	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 2: EARLY NEW HIGH GERMAN
+ʦwˈei̯ > ʦvˈei̯	/w/ -> /v/
+STAGE 3: LUXEMBOURGISH
+ʦvˈei̯ > ʦvˈeː	/ei̯/ -> /eː/
+ʦvˈeː		Final form
 
 "white_1": /xʷˈiːtɑz/ <hwītaz>
 	>Luxembourgish: /vˈæːɪ̯s/ <wäiss> (7 changes)

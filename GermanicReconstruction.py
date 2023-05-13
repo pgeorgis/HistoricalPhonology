@@ -420,11 +420,13 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
     word.sub('(?<!ː)[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
 
-    # Initial fricatives become voiced
+    # Initial and intervocalic fricatives become voiced
     word.multisub(
-        patterns=['^f', '^s(?![tpkxχɫnm])', '^h'],
-        repls=['v', 'z', 'ɦ'],
-        description='Initial fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
+        patterns=['^f', fr'([{vowels}][ː̯̃]?)f(?=ˈ?[{vowels}])', 
+                  '^s(?![tpkxχɫnm])', fr'([{vowels}][ː̯̃]?)s(?=ˈ?[{vowels}])',
+                  '^h', fr'([{vowels}][ː̯̃]?)h(?=ˈ?[{vowels}])'],
+        repls=['v', r'\1v', 'z', r'\1z', 'ɦ', r'\1ɦ'],
+        description='Initial and intervocalic fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
     )
 
     # Final /ə/ is dropped

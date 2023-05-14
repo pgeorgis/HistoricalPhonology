@@ -1,4 +1,4 @@
-Old English: 32.2% [49/152] (average 3.8 changes)
+Old English: 32.9% [50/152] (average 3.8 changes)
 
 "cheese_1": /kˈaːsiː/ <*kāsī>
 	>Old English: */kˈaːsi/ - /ʧˈiːy̯ze/ <ċīese>
@@ -453,17 +453,6 @@ hˈertɔ > hˈeu̯rtɔ	"Breaking" (diphthongization) of front vowels before /r, 
 hˈeu̯rtɔ > hˈeo̯rtɔ	Diphthong height harmonization
 hˈeo̯rtɔ		Final form
 
-"ring_1": /xrˈiŋɡɑz/ <hringaz>
-	>Old English: */rˈiŋɡ/ - /r̥ˈiŋɡ/ <hring>
-xrˈiŋɡɑz		Etymon
-STAGE 1: WEST GERMANIC
-xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-z/ suffix
-xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xrˈiŋɡ > hrˈiŋɡ	/x/ -> /h/ except before obstruents
-hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-rˈiŋɡ		Final form
-
 "skin_1": /xˈuːðiz/ <hūdiz>
 	>Old English: */hˈyːdi/ - /hˈyːd/ <hȳd>
 xˈuːðiz		Etymon
@@ -865,19 +854,18 @@ swˈɔːtuz > swˈɔːtu	Loss of word final /-z/ suffix
 swˈɔːtu		Final form
 
 "tear_1": /tˈɑxrɑ̃/ <tahrą>
-	>Old English: */tˈæɑ̯r/ - /tˈæːɑ̯r/ <tēar>
+	>Old English: */tˈæɑ̯r̥/ - /tˈæːɑ̯r/ <tēar>
 tˈɑxrɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑxrɑ̃ > tˈɑxr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 tˈɑxr > tˈɑhr	/x/ -> /h/ except before obstruents
 tˈɑhr > tˈɑr̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-tˈɑr̥ > tˈɑr	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
 STAGE 2: ANGLO-FRISIAN
-tˈɑr > tˈær	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+tˈɑr̥ > tˈær̥	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 STAGE 3: OLD ENGLISH
-tˈær > tˈæu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-tˈæu̯r > tˈæɑ̯r	Diphthong height harmonization
-tˈæɑ̯r		Final form
+tˈær̥ > tˈæu̯r̥	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+tˈæu̯r̥ > tˈæɑ̯r̥	Diphthong height harmonization
+tˈæɑ̯r̥		Final form
 
 "ten_1": /tˈexun/ <tehun>
 	>Old English: */tˈehun/ - /tˈiːy̯n/ <tīen>
@@ -904,7 +892,7 @@ tˈuŋɡɔ̃ː > tˈuŋɡɔː	Vowel denasalization
 tˈuŋɡɔː		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Old English: */ˈon/ - /ˈovn/ <ofn>
+	>Old English: */ˈon̥/ - /ˈovn/ <ofn>
 ˈuxnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -913,8 +901,7 @@ STAGE 2: WEST GERMANIC
 ˈoxnɑ > ˈoxn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈoxn > ˈohn	/x/ -> /h/ except before obstruents
 ˈohn > ˈon̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-ˈon̥ > ˈon	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-ˈon		Final form
+ˈon̥		Final form
 
 "water_1": /wˈɑtɔːr/ <watōr>
 	>Old English: */wˈɑtɔr/ - /wˈæter/ <wæter>
@@ -1162,6 +1149,16 @@ xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
 STAGE 2: OLD ENGLISH
 hˈɑi̯t > hˈɑːt	Diphthong height harmonization
 hˈɑːt		Final form
+
+"ring_1": /xrˈiŋɡɑz/ <hringaz>
+	>Old English: /r̥ˈiŋɡ/ <hring> (4 changes)
+xrˈiŋɡɑz		Etymon
+STAGE 1: WEST GERMANIC
+xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-z/ suffix
+xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xrˈiŋɡ > hrˈiŋɡ	/x/ -> /h/ except before obstruents
+hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+r̥ˈiŋɡ		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
 	>Old English: /hˈund/ <hund> (3 changes)

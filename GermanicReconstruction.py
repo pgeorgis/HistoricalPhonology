@@ -145,8 +145,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
     word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/')
-    # Then merged with voiced sonorants
-    word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
+    # Then merged with voiced sonorants except in the North Sea Germanic languages
+    if 'North Sea' not in regions:
+        word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
 
     # /z/ -> /r/
     word.sub('z', 'r')
@@ -700,6 +701,7 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
 # Define regions
 UpperGerman = Region(name='Upper German')
 Anglia = Region(name='Anglia')
+NorthSea = Region(name='North Sea')
 
 # Define lects
 ProtoNorse = Lect(
@@ -819,19 +821,22 @@ Afrikaans = Lect(
 LowSaxon = Lect(
     name = "Low German",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toLowGerman]
+    innovations = [toIngvaeonic, toLowGerman],
+    regions=[NorthSea]
 )
 
 WestFrisian = Lect(
     name = "West Frisian",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toFrisian]
+    innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
+    regions=[NorthSea]
 )
 
 OldEnglish = Lect(
     name = "Old English",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toOldEnglish]
+    innovations = [toIngvaeonic, toAngloFrisian, toOldEnglish],
+    regions=[NorthSea]
 )
 
 Scots = Lect(

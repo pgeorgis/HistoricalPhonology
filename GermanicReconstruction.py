@@ -152,7 +152,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub('z', 'r')
 
     # West Germanic gemination: consonants (but not /r/) after a short vowel and before /j/ are geminated
-    word.sub(rf'(?<={[vowels]})([^{vowels}rː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+    word.sub(rf'(?<={[vowels]})([^{vowels}jrː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
 
     return word
 

@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict
+from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict
 from phonTransforms import vowels, consonants, obstruents, fricative, nasals
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
@@ -423,8 +423,8 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /xs/ becomes geminate /ss/
     word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
 
-    # /l/ darkens to /ɫ/ between a back vowel and a coronal
-    word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a coronal')
+    # /l/ darkens to /ɫ/ between a back vowel and a dental consonant
+    word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
 
     # Short /u/ lowered to /o/
     word.sub('u(?![̯ː])', 'o', description='Short /u/ lowered to /o/')
@@ -459,7 +459,8 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/'
     )
 
-    # Dental fricatives /θ, ð/ merged with /d/
+    # Dental fricatives /θ, ð/ merged with /d/, geminate /θθ/ becomes /ss/
+    word.sub('θθ', 'ss')
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Unstressed vowels reduce to /ə/
@@ -471,13 +472,38 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /ft/ -> /xt/ (e.g. <lucht>)
     word.sub('ft', 'xt')
 
+    # Short /i, y/ lowered to /ɪ, ʏ/
+    word.multisub(
+        patterns=[
+            'i(?![ː̯]|.̯)',
+            'y(?![ː̯]|.̯)'],
+        repls=['ɪ', 'ʏ'],
+        description='Short /i, y/ lowered to /ɪ, ʏ/'
+    )
+
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+
+    # Lengthened /ɪː, ʏː/ lowered to /eː, øː/
+    word.multisub(
+        patterns=['ɪː', 'ʏː'],
+        repls=['eː', 'øː'],
+        description='Lengthened /ɪː, ʏː/ lowered to /eː, øː/')
+
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant
+    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([td])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
+
 
     return word
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Dutch')
+
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     # /sk/ -> /sx/
     word.sub('sk', 'sx')
@@ -493,11 +519,11 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 
     # Short vowels lower/laxen
     word.multisub(
-        patterns=[rf'i(?!(ː|[{vowels}]?̯))', 
-                  rf'y(?!(ː|[{vowels}]?̯))', 
-                  rf'u(?!(ː|[{vowels}]?̯))',
-                  rf'o(?!(ː|[{vowels}]?̯))',
-                  rf'e(?!(ː|[{vowels}]?̯))',
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)', 
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
                   ],
         repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
         description='Short high and mid vowels laxen and/or lower'

@@ -414,6 +414,13 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /uː/ -> /yː/ before /r/
     word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')
 
+    # Final obstruent devoicing
+    word.set_rule(
+        func=finalDevoicing, 
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+        #devoice_dict=defaultdict(lambda x: x+'̥'),
+        description='Final obstruent devoicing')
+
     # MIDDLE DUTCH (c. 1150-1500 CE)
     word.set_stage('Middle Dutch')
 
@@ -445,13 +452,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
-
-    # Final devoicing
-    word.set_rule(
-        func=finalDevoicing, 
-        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
-        #devoice_dict=defaultdict(lambda x: x+'̥'),
-        description='Final obstruent devoicing')
 
     return word
 

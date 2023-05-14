@@ -379,31 +379,56 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # /β, θ/ -> /v, d/
     word.sub('β', 'v')
-    word.sub('θ', 'd')
+
+    # /-jɑn/ suffix becomes /-jen/
+    word.sub('jɑn$', 'jen', description='/-jɑn/ suffix becomes /-jen/')
+
+    # /j/ is lost following two consonants
+    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
     # /uː/ -> /yː/
     word.sub('uː', 'yː')
 
     # Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, u̯o/
     word.multisub(
-        patterns=['iː', 'yː', 'ɔː'],
-        repls=['ɛi̯', 'œy̯', 'uo̯'],
-        description='Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, uo̯/'
+        patterns=['iː', 'yː', 'ɔː', 'eː'],
+        repls=['ɛi̯', 'œy̯', 'uo̯', 'iə̯'],
+        description='Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/'
     )
 
-    # /ɑu̯, ɑi̯/ -> /ou̯, ei̯/
-    word.sub('ɑu̯', 'ou̯')
-    word.sub('ɑi̯', 'ei̯')
+    # Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+    word.multisub(
+        patterns=['ɑi̯', 'ɑu̯'],
+        repls=['ei̯', 'ou̯'],
+        description='Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/'
+    )
 
-    word.set_stage('Middle Dutch')
-
-    # /ou̯, uo̯, ei̯/ -> /oː, uː, eː/ (do these occur during/before/after Middle Dutch? what was IN Middle Dutch?)
-    word.sub('ou̯', 'oː')
-    word.sub('uo̯', 'uː')
-    word.sub('ei̯', 'eː')
+    # Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+    word.multisub(
+        patterns=['ei̯', 'ou̯', 'uo̯'],
+        repls=['eː', 'oː', 'uː'],
+        description='Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/'
+    )
 
     # /uː/ -> /yː/ before /r/
     word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')
+
+    # MIDDLE DUTCH (c. 1150-1500 CE)
+    word.set_stage('Middle Dutch')
+
+    # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
+    word.sub('(?<!ː)[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
+
+    # Voiceless fricatives become voiced syllable-initially
+    word.multisub(
+        patterns=['^f', '^θ', '^s(?![tpkxχlɫnm])', '^x', '^h'],
+        repls=['v', 'ð', 'z', 'ɣ', 'ɦ'],
+        syl_type='ALL',
+        description='Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/'
+    )
+
+    # Dental fricatives /θ, ð/ merged with /d/
+    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Unstressed vowels reduce to /ə/
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə', description='Unstressed vowels reduce to /ə/')
@@ -416,18 +441,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # /ft/ -> /xt/ (e.g. <lucht>)
     word.sub('ft', 'xt')
-
-    # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
-    word.sub('(?<!ː)[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
-
-    # Initial and intervocalic fricatives become voiced
-    word.multisub(
-        patterns=['^f', fr'([{vowels}][ː̯̃]?)f(?=ˈ?[{vowels}])', 
-                  '^s(?![tpkxχɫnm])', fr'([{vowels}][ː̯̃]?)s(?=ˈ?[{vowels}])',
-                  '^h', fr'([{vowels}][ː̯̃]?)h(?=ˈ?[{vowels}])'],
-        repls=['v', r'\1v', 'z', r'\1z', 'ɦ', r'\1ɦ'],
-        description='Initial and intervocalic fricatives become voiced: /f, s, h/ -> /v, z, ɦ/'
-    )
 
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')

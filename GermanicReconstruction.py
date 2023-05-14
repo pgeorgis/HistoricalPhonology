@@ -494,7 +494,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Lengthened /ɪː, ʏː/ lowered to /eː, øː/')
 
     # Lengthening of (non-low?) vowels before /r/ + dental consonant
-    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([td])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')

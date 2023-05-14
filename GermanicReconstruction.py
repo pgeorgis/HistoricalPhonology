@@ -384,6 +384,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /β/ -> /v/
     word.sub('β', 'v')
 
+    # Intervocalic /w/ becomes /ɣ/ (unsure, needed for <negen>)
+    word.sub(rf'([{vowels}][ː̯̃]?)w(?=ˈ?[{vowels}])', r'\1ɣ', description='Intervocalic /w/ becomes /ɣ/')
+
     # /-jɑn/ suffix becomes /-jen/
     word.sub('jɑn$', 'jen', description='/-jɑn/ suffix becomes /-jen/')
 

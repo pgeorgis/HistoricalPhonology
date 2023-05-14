@@ -1,4 +1,4 @@
-Dutch: 46.1% [70/152] (average 6.4 changes)
+Dutch: 46.7% [71/152] (average 6.4 changes)
 
 "church_1": /kˈirikaː/ <*kirikā>
 	>Dutch: */kˈeːɾək/ - /kˈɛɾk/ <kerk>
@@ -737,17 +737,6 @@ nˈɑːzə > nˈɑːz	Final /ə/ is dropped
 nˈɑːz > nˈɑːs	Final obstruent devoicing
 nˈɑːs		Final form
 
-"nine_1": /nˈewun/ <newun>
-	>Dutch: */nˈeːʋən/ - /nˈeːχən/ <negen>
-nˈewun		Etymon
-STAGE 1: OLD DUTCH
-nˈewun > nˈewon	Short /u/ lowered to /o/
-STAGE 2: MIDDLE DUTCH
-nˈewon > nˈeʋon	/w, v/ merged to /ʋ/
-nˈeʋon > nˈeʋən	Unstressed vowels reduce to /ə/
-nˈeʋən > nˈeːʋən	Short vowels in stressed open syllables become long
-nˈeːʋən		Final form
-
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
 	>Dutch: */nˈaːdɫ/ - /nˈaːɫt/ <naald>
 nˈɛːθlɔː		Etymon
@@ -831,19 +820,23 @@ zˈæɣən > zˈæχən	/ɣ, x/ merged to /χ/
 zˈæχən		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
-	>Dutch: */zˈeːw/ - /zˈeː/ <zee>
+	>Dutch: */zˈeːχ/ - /zˈeː/ <zee>
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-z/ suffix
 STAGE 2: OLD DUTCH
-sˈɑi̯wi > sˈei̯wi	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
-sˈei̯wi > sˈeːwi	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-sˈeːwi > sˈeːwe	Unstressed short /i/ merged with /e/
+sˈɑi̯wi > sˈɑi̯ɣi	Intervocalic /w/ becomes /ɣ/
+sˈɑi̯ɣi > sˈei̯ɣi	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+sˈei̯ɣi > sˈeːɣi	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+sˈeːɣi > sˈeːɣe	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-sˈeːwe > zˈeːwe	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-zˈeːwe > zˈeːwə	Unstressed vowels reduce to /ə/
-zˈeːwə > zˈeːw	Final /ə/ is dropped
-zˈeːw		Final form
+sˈeːɣe > zˈeːɣe	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zˈeːɣe > zˈeːɣə	Unstressed vowels reduce to /ə/
+zˈeːɣə > zˈeːɣ	Final /ə/ is dropped
+zˈeːɣ > zˈeːx	Final obstruent devoicing
+STAGE 4: DUTCH
+zˈeːx > zˈeːχ	/ɣ, x/ merged to /χ/
+zˈeːχ		Final form
 
 "sand_1": /sˈɑmdɑz/ <samdaz>
 	>Dutch: */zˈɑmt/ - /zˈɑnt/ <zand>
@@ -1766,6 +1759,19 @@ STAGE 1: OLD DUTCH
 mˈuːs > mˈyːs	/uː/ -> /yː/
 mˈyːs > mˈœy̯s	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 mˈœy̯s		Final form
+
+"nine_1": /nˈewun/ <newun>
+	>Dutch: /nˈeːχən/ <negen> (5 changes)
+nˈewun		Etymon
+STAGE 1: OLD DUTCH
+nˈewun > nˈeɣun	Intervocalic /w/ becomes /ɣ/
+nˈeɣun > nˈeɣon	Short /u/ lowered to /o/
+STAGE 2: MIDDLE DUTCH
+nˈeɣon > nˈeɣən	Unstressed vowels reduce to /ə/
+nˈeɣən > nˈeːɣən	Short vowels in stressed open syllables become long
+STAGE 3: DUTCH
+nˈeːɣən > nˈeːχən	/ɣ, x/ merged to /χ/
+nˈeːχən		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Dutch: /ɾˈoːt/ <rood> (7 changes)

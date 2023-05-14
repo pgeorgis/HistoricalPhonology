@@ -1,4 +1,4 @@
-Luxembourgish: 9.7% [14/144] (average 5.1 changes)
+Luxembourgish: 9.7% [14/145] (average 5.1 changes)
 
 "cheese_1": /kˈaːsiː/ <*kāsī>
 	>Luxembourgish: */kʰˈaːze/ - /kʰˈɜɪ̯s/ <Kéis>
@@ -509,6 +509,19 @@ STAGE 2: WEST GERMANIC
 STAGE 3: OLD HIGH GERMAN
 fˈoɣl > fˈoɡl	/β, ɣ/ -> /b, ɡ/ in all positions
 fˈoɡl		Final form
+
+"fox_1": /ɸˈuxsɑz/ <fuhsaz>
+	>Luxembourgish: */fˈoss/ - /fˈuːs/ <Fuuss>
+ɸˈuxsɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈoxsɑz > ɸˈoxsɑ	Loss of word final /-z/ suffix
+ɸˈoxsɑ > ɸˈoxs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈoxs > fˈoxs	/ɸ/ -> /f/
+STAGE 3: CENTRAL FRANCONIAN
+fˈoxs > fˈoss	/xs/ becomes geminate /ss/
+fˈoss		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Luxembourgish: */fˈoll/ - /fˈʊl/ <foll>
@@ -1178,11 +1191,13 @@ sˈeben > zˈeben	Initial and intervocalic /s/ -> /z/
 zˈeben		Final form
 
 "six_1": /sˈexs/ <sehs>
-	>Luxembourgish: */zˈexs/ - /zˈɛks/ <sechs>
+	>Luxembourgish: */zˈess/ - /zˈɛks/ <sechs>
 sˈexs		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈexs > zˈexs	Initial and intervocalic /s/ -> /z/
-zˈexs		Final form
+STAGE 2: CENTRAL FRANCONIAN
+zˈexs > zˈess	/xs/ becomes geminate /ss/
+zˈess		Final form
 
 "see_1": /sˈexʷɑnɑ̃/ <sehwaną>
 	>Luxembourgish: */zˈehven/ - /ɡəzˈin/ <gesinn>

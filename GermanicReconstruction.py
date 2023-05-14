@@ -180,6 +180,9 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
     # with nasalization and compensatory lengthening of the preceding vowel
     word.sub(fr'ː?[{nasals}]([{fricative}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
+    # /xs/ -> /ks/
+    word.sub('xs', 'ks')
+
     # Anglo-Frisian "brightening" of /ɑ/ -> /æ/
     # unless followed by a geminate, by a back vowel in the next syllable, or a nasal
     word.multisub(
@@ -378,7 +381,7 @@ def toScots(word, pos='', regions=[], **kwargs):
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
-    # /β, θ/ -> /v, d/
+    # /β/ -> /v/
     word.sub('β', 'v')
 
     # /-jɑn/ suffix becomes /-jen/
@@ -414,6 +417,27 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /uː/ -> /yː/ before /r/
     word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')
 
+    # Intervocalic /h/ is deleted
+    word.sub(fr'([{vowels}][ː̯̃]?)h(ˈ?[{vowels}])', r'\1\2', description='Intervocalic /h/ is deleted')
+
+    # /xs/ becomes geminate /ss/
+    word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
+
+    # /l/ darkens to /ɫ/ between a back vowel and a coronal
+    word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a coronal')
+
+    # Short /u/ lowered to /o/
+    word.sub('u(?![̯ː])', 'o', description='Short /u/ lowered to /o/')
+
+    # Unstressed short /i/ merged with /e/
+    word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
+
+    # /ɑ/ merged with /o/ before /ɫ/
+    word.sub('ɑɫ', 'oɫ', description='/ɑ/ merged with /o/ before /ɫ/')
+
+    # /ɫ/ vocalizes to /u̯/ in syllable coda
+    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ vocalizes to /u̯/ in syllable coda')
+
     # Final obstruent devoicing
     word.set_rule(
         func=finalDevoicing, 
@@ -442,10 +466,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə', description='Unstressed vowels reduce to /ə/')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
-    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
-
-    # /ɫ/ becomes /u̯/ in syllable coda
-    word.sub_syl(rf'({vowels}.*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ becomes /u̯/ in syllable coda')
+    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
 
     # /ft/ -> /xt/ (e.g. <lucht>)
     word.sub('ft', 'xt')
@@ -467,11 +488,19 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
     # /r/ -> /ɾ/
     word.sub('r', 'ɾ')
 
-    # Short high vowels become high mid/lax
+    # /ou̯/ -> /ɑu̯/ (alternatively /ɔu̯/)
+    word.sub('ou̯', 'ɑu̯')
+
+    # Short vowels lower/laxen
     word.multisub(
-        patterns=[rf'i(?!(ː|[{vowels}]?̯))', rf'y(?!(ː|[{vowels}]?̯))', rf'u(?!(ː|[{vowels}]?̯))'],
-        repls=['ɪ', 'ʏ', 'ʊ'],
-        description='Short high vowels become high mid/lax'
+        patterns=[rf'i(?!(ː|[{vowels}]?̯))', 
+                  rf'y(?!(ː|[{vowels}]?̯))', 
+                  rf'u(?!(ː|[{vowels}]?̯))',
+                  rf'o(?!(ː|[{vowels}]?̯))',
+                  rf'e(?!(ː|[{vowels}]?̯))',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        description='Short high and mid vowels laxen and/or lower'
     )
     # Then long high vowels shorten
     word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ -> /i, u/')
@@ -657,6 +686,11 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     return word
 
 def toLuxembourgish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Central Franconian')
+
+    # /xs/ becomes geminate /ss/
+    word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
+
     word.set_stage('Luxembourgish')
 
     # Allophonic aspiration of voiceless stops before stressed syllables

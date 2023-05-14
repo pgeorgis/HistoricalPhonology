@@ -1,4 +1,4 @@
-West Frisian: 2.7% [4/148] (average 1.2 changes)
+West Frisian: 2.7% [4/149] (average 1.2 changes)
 
 "cheese_1": /kˈaːsiː/ <*kāsī>
 	>West Frisian: */kˈaːsi/ - /ʦˈiːs/ <tsiis>
@@ -372,6 +372,19 @@ STAGE 2: WEST GERMANIC
 ɸˈoɣlɑ > ɸˈoɣl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈoɣl > fˈoɣl	/ɸ/ -> /f/
 fˈoɣl		Final form
+
+"fox_1": /ɸˈuxsɑz/ <fuhsaz>
+	>West Frisian: */fˈoks/ - /fˈɔks/ <foks>
+ɸˈuxsɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈoxsɑz > ɸˈoxsɑ	Loss of word final /-z/ suffix
+ɸˈoxsɑ > ɸˈoxs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈoxs > fˈoxs	/ɸ/ -> /f/
+STAGE 3: ANGLO-FRISIAN
+fˈoxs > fˈoks	/xs/ -> /ks/
+fˈoks		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>West Frisian: */fˈoll/ - /fˈɔl/ <fol>
@@ -933,9 +946,11 @@ sˈeβun		Etymon
 sˈeβun		Final form
 
 "six_1": /sˈexs/ <sehs>
-	>West Frisian: */sˈexs/ - /sˈai̯s/ <seis>
+	>West Frisian: */sˈeks/ - /sˈai̯s/ <seis>
 sˈexs		Etymon
-sˈexs		Final form
+STAGE 1: ANGLO-FRISIAN
+sˈexs > sˈeks	/xs/ -> /ks/
+sˈeks		Final form
 
 "see_1": /sˈexʷɑnɑ̃/ <sehwaną>
 	>West Frisian: */sˈehwɑn/ - /ɕˈɛn/ <sjen>

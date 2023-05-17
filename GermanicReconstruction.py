@@ -396,6 +396,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /uː/ -> /yː/
     word.sub('uː', 'yː')
 
+    # /iu̯/ -> /yː/
+    word.sub('iu̯', 'yː')
+
     # Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, u̯o/
     word.multisub(
         patterns=['iː', 'yː', 'ɔː', 'eː'],

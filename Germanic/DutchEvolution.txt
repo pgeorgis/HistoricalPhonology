@@ -1,4 +1,4 @@
-Dutch: 48.0% [73/152] (average 6.4 changes)
+Dutch: 48.7% [74/152] (average 6.4 changes)
 
 "church_1": /kˈirikaː/ <*kirikā>
 	>Dutch: */kˈeːɾək/ - /kˈɛɾk/ <kerk>
@@ -527,19 +527,6 @@ STAGE 3: DUTCH
 jˈoŋk > jˈɔŋk	Short high and mid vowels laxen and/or lower
 jˈɔŋk		Final form
 
-"chicken_1": /kˈiu̯kiːnɑ̃/ <kiukīną>
-	>Dutch: */kˈiu̯kən/ - /kˈœy̯kən/ <kuiken>
-kˈiu̯kiːnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-kˈiu̯kiːnɑ̃ > kˈiu̯kinɑ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-kˈiu̯kinɑ̃ > kˈiu̯kin	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD DUTCH
-kˈiu̯kin > kˈiu̯ken	Unstressed short /i/ merged with /e/
-STAGE 4: MIDDLE DUTCH
-kˈiu̯ken > kˈiu̯kən	Unstressed vowels reduce to /ə/
-kˈiu̯kən		Final form
-
 "knee_1": /knˈewɑ̃/ <knewą>
 	>Dutch: */knˈɛʋ/ - /knˈi/ <knie>
 knˈewɑ̃		Etymon
@@ -737,12 +724,15 @@ nˈaːdɫə > nˈaːdɫ	Final /ə/ is dropped
 nˈaːdɫ		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
-	>Dutch: */nˈiu̯j/ - /nˈiw/ <nieuw>
+	>Dutch: */nˈœy̯j/ - /nˈiw/ <nieuw>
 nˈiu̯jɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈiu̯jɑz > nˈiu̯jɑ	Loss of word final /-z/ suffix
 nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-nˈiu̯j		Final form
+STAGE 2: OLD DUTCH
+nˈiu̯j > nˈyːj	/iu̯/ -> /yː/
+nˈyːj > nˈœy̯j	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+nˈœy̯j		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
 	>Dutch: */nˈoːɾdɾ/ - /nˈoːɾt/ <noord>
@@ -1029,22 +1019,24 @@ dˈiŋk > dˈɪŋk	Short /i, y/ lowered to /ɪ, ʏ/
 dˈɪŋk		Final form
 
 "Teutonic_1": /θˈiu̯ðiskɑz/ <þiudiskaz>
-	>Dutch: */dˈiu̯dəs/ - /dˈœy̯ts/ <duits>
+	>Dutch: */dˈœy̯dəs/ - /dˈœy̯ts/ <duits>
 θˈiu̯ðiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
 θˈiu̯ðiskɑ > θˈiu̯ðisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 θˈiu̯ðisk > θˈiu̯disk	/ð/ -> /d/
 STAGE 2: OLD DUTCH
-θˈiu̯disk > θˈiu̯desk	Unstressed short /i/ merged with /e/
+θˈiu̯disk > θˈyːdisk	/iu̯/ -> /yː/
+θˈyːdisk > θˈœy̯disk	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+θˈœy̯disk > θˈœy̯desk	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-θˈiu̯desk > ðˈiu̯desk	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-ðˈiu̯desk > dˈiu̯desk	Dental fricatives /θ, ð/ merged with /d/
-dˈiu̯desk > dˈiu̯dəsk	Unstressed vowels reduce to /ə/
+θˈœy̯desk > ðˈœy̯desk	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ðˈœy̯desk > dˈœy̯desk	Dental fricatives /θ, ð/ merged with /d/
+dˈœy̯desk > dˈœy̯dəsk	Unstressed vowels reduce to /ə/
 STAGE 4: DUTCH
-dˈiu̯dəsk > dˈiu̯dəsx	/sk/ -> /sx/
-dˈiu̯dəsx > dˈiu̯dəs	Word-final /sx/ simplified to /s/
-dˈiu̯dəs		Final form
+dˈœy̯dəsk > dˈœy̯dəsx	/sk/ -> /sx/
+dˈœy̯dəsx > dˈœy̯dəs	Word-final /sx/ simplified to /s/
+dˈœy̯dəs		Final form
 
 "three_1": /θrˈiːz/ <þrīz>
 	>Dutch: */dɾˈɛi̯/ - /dɾˈi/ <drie>
@@ -1670,6 +1662,21 @@ kˈinθ > kˈind	Dental fricatives /θ, ð/ merged with /d/
 kˈind > kˈint	Final obstruent devoicing
 kˈint > kˈɪnt	Short /i, y/ lowered to /ɪ, ʏ/
 kˈɪnt		Final form
+
+"chicken_1": /kˈiu̯kiːnɑ̃/ <kiukīną>
+	>Dutch: /kˈœy̯kən/ <kuiken> (6 changes)
+kˈiu̯kiːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈiu̯kiːnɑ̃ > kˈiu̯kinɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+kˈiu̯kinɑ̃ > kˈiu̯kin	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD DUTCH
+kˈiu̯kin > kˈyːkin	/iu̯/ -> /yː/
+kˈyːkin > kˈœy̯kin	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+kˈœy̯kin > kˈœy̯ken	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
+kˈœy̯ken > kˈœy̯kən	Unstressed vowels reduce to /ə/
+kˈœy̯kən		Final form
 
 "leaf_1": /lˈɑu̯βɑ̃/ <laubą>
 	>Dutch: /ɫˈoːf/ <loof> (6 changes)

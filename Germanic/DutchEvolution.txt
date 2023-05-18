@@ -1,4 +1,4 @@
-Dutch: 50.0% [76/152] (average 6.5 changes)
+Dutch: 50.7% [77/152] (average 6.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -347,22 +347,21 @@ STAGE 3: DUTCH
 χˈɛɫʋ		Final form
 
 "green_1": /ɣrˈɔːniz/ <grōniz>
-	>Dutch: */χɾˈyːn/ - /χɾˈun/ <groen>
+	>Dutch: */χɾˈøːn/ - /χɾˈun/ <groen>
 ɣrˈɔːniz		Etymon
-STAGE 1: WEST GERMANIC
-ɣrˈɔːniz > ɣrˈɔːni	Loss of word final /-z/ suffix
-STAGE 2: OLD DUTCH
-ɣrˈɔːni > ɣrˈuo̯ni	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-ɣrˈuo̯ni > ɣrˈuːni	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-ɣrˈuːni > ɣrˈyːni	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-ɣrˈyːni > ɣrˈyːne	Unstressed short /i/ merged with /e/
-STAGE 3: MIDDLE DUTCH
-ɣrˈyːne > ɣrˈyːnə	Unstressed vowels reduce to /ə/
-ɣrˈyːnə > ɣrˈyːn	Final /ə/ is dropped
-STAGE 4: DUTCH
-ɣrˈyːn > ɣɾˈyːn	/r/ -> /ɾ/
-ɣɾˈyːn > χɾˈyːn	/ɣ, x/ merged to /χ/
-χɾˈyːn		Final form
+STAGE 1: NORTHWEST GERMANIC
+ɣrˈɔːniz > ɣrˈøːniz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: WEST GERMANIC
+ɣrˈøːniz > ɣrˈøːni	Loss of word final /-z/ suffix
+STAGE 3: OLD DUTCH
+ɣrˈøːni > ɣrˈøːne	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
+ɣrˈøːne > ɣrˈøːnə	Unstressed vowels reduce to /ə/
+ɣrˈøːnə > ɣrˈøːn	Final /ə/ is dropped
+STAGE 5: DUTCH
+ɣrˈøːn > ɣɾˈøːn	/r/ -> /ɾ/
+ɣɾˈøːn > χɾˈøːn	/ɣ, x/ merged to /χ/
+χɾˈøːn		Final form
 
 "holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
 	>Dutch: */ɦˈeːɫəχ/ - /ɦˈɛi̯ɫəχ/ <heilig>
@@ -765,23 +764,6 @@ nˈordr > nˈoːrdr	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: DUTCH
 nˈoːrdr > nˈoːɾdɾ	/r/ -> /ɾ/
 nˈoːɾdɾ		Final form
-
-"smoke_1": /rˈɑu̯kiz/ <raukiz>
-	>Dutch: */ɾˈøːk/ - /ɾˈoːk/ <rook>
-rˈɑu̯kiz		Etymon
-STAGE 1: WEST GERMANIC
-rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-z/ suffix
-STAGE 2: OLD DUTCH
-rˈɑu̯ki > rˈou̯ki	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
-rˈou̯ki > rˈoːki	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-rˈoːki > rˈøːki	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-rˈøːki > rˈøːke	Unstressed short /i/ merged with /e/
-STAGE 3: MIDDLE DUTCH
-rˈøːke > rˈøːkə	Unstressed vowels reduce to /ə/
-rˈøːkə > rˈøːk	Final /ə/ is dropped
-STAGE 4: DUTCH
-rˈøːk > ɾˈøːk	/r/ -> /ɾ/
-ɾˈøːk		Final form
 
 "rain_1": /rˈeɣnɑ̃/ <regną>
 	>Dutch: */ɾˈɛχn/ - /ɾˈeːχən/ <regen>
@@ -1811,6 +1793,22 @@ rˈoːd > rˈoːt	Final obstruent devoicing
 STAGE 3: DUTCH
 rˈoːt > ɾˈoːt	/r/ -> /ɾ/
 ɾˈoːt		Final form
+
+"smoke_1": /rˈɑu̯kiz/ <raukiz>
+	>Dutch: /ɾˈoːk/ <rook> (7 changes)
+rˈɑu̯kiz		Etymon
+STAGE 1: WEST GERMANIC
+rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+rˈɑu̯ki > rˈou̯ki	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+rˈou̯ki > rˈoːki	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+rˈoːki > rˈoːke	Unstressed short /i/ merged with /e/
+STAGE 3: MIDDLE DUTCH
+rˈoːke > rˈoːkə	Unstressed vowels reduce to /ə/
+rˈoːkə > rˈoːk	Final /ə/ is dropped
+STAGE 4: DUTCH
+rˈoːk > ɾˈoːk	/r/ -> /ɾ/
+ɾˈoːk		Final form
 
 "right_2": /rˈextɑz/ <rehtaz>
 	>Dutch: /ɾˈɛχt/ <recht> (5 changes)

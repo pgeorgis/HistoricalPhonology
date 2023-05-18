@@ -47,7 +47,7 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
 
     # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
     word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'o(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
         repls=['æ', 'ø', 'y'],
         id='Germanic umlaut',
         description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
@@ -250,6 +250,20 @@ def toFrisian(word, pos='', regions=[], **kwargs):
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
 
+    # Old English i-mutation (continuation of Germanic umlaut):
+    # /æɑ̯, eo̯/ -> /iy̯/ (later -> /yː/)
+    # /e/ -> /i/
+    word.modify_rule(
+        id='Germanic umlaut',
+        new_id='Old English i-mutation',
+        add_patterns=[
+            '(æɑ̯|eo̯)(?=[{consonants}]*(i(?!̯)|j))',
+            '(æːɑ̯|eːo̯)(?=[{consonants}]*(i(?!̯)|j))',
+            'e(?=([{consonants}]*i(?!̯))|([{consonants}]+j))'],
+        add_repls=['iy̯', 'iːy̯', 'i'],
+        immediate=True
+    )
+
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
     word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ', 
              exception=[rf'ɑ([{consonants}])\1'],
@@ -305,6 +319,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # Late Old English
     word.set_stage('Late Old English')
 
+    # /ø/ unrounds to /e/
+    word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/')
+
     # /ɣ/ -> /x/ word finally
     word.sub('ɣ$', 'x', description='/ɣ/ -> /x/ word finally')
 
@@ -333,7 +350,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ˈæː', 'ˈɛː', description='Stressed /æː/ -> /ɛː/')
     word.sub('ˈɑː', 'ˈɔː', description='Stressed /ɑː/ -> /ɔː/')
     word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
-    word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/')
+    word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/') # happens again, separate from Old English
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ -> /i(ː)/')
 
     # Most unstressed vowels reduced to schwa

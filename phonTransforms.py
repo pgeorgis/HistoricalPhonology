@@ -112,9 +112,18 @@ class Syllable:
     def __str__(self):
         return self.syl
 
-def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True):
+def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], default_coda=True, g_open=True, split_affricate=False):
+    
     segments = segment_ipa(word)
     syllabic_i = findSyllabic(segments)
+
+    # Split affricates across syllable boundaries (False by default)
+    # Doesn't make any difference for monosyllabic words, so skip if <2 syllables
+    if split_affricate and len(syllabic_i) > 1:
+        word, matched_affricates = split_affricates(word)
+        segments = segment_ipa(word)
+        syllabic_i = findSyllabic(segments)
+    
     try:
         assert len(syllabic_i) >= 1
     except AssertionError:
@@ -139,7 +148,7 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
             syllables[syl1_i].insert(0, segments[i])
             onsets.append(i)
             
-    #Automatically assign any non-syllabic units following the last syllabic nucleus to its code, regardless of legality
+    #Automatically assign any non-syllabic units following the last syllabic nucleus to its coda, regardless of legality
     sylN_i = max(syllabic_i)
     if sylN_i < len(segments)-1:
         for i in range(sylN_i+1, len(segments)):
@@ -188,6 +197,21 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
 
         syllables[positions[start_index-1]] = newPre
         syllables[positions[end_index+1]] = newPost
+    
+    # Convert split affricates back
+    if split_affricate and len(syllabic_i) > 1:
+        syllable_indices = list(syllables.keys())
+        for i in range(1, len(syllable_indices)):
+            index1, index2 = syllable_indices[i-1], syllable_indices[i]
+            syl1, syl2 = syllables[index1], syllables[index2]
+            for affr, split_affr in matched_affricates.items():
+                plosive_part, fricative_part = list(split_affr)
+                if syl1[-1] == plosive_part and syl2[0] == fricative_part:
+                    syllables[index2] = syllables[index2][1:]
+                    syllables[index1][-1] = affr
+                elif syl2[-2:] == plosive_part+fricative_part:
+                    syllables[index2] = syllables[index2][:-2]
+                    syllables[index2] = syllables[index2] + [affr]
     
     #Initialize syllables as Syllable class objects
     syllables = {i:Syllable(syllables[i], g_open=g_open) for i in syllables}
@@ -282,6 +306,29 @@ def degeminate(word, phones):
         word = re.sub(f'{phone}{phone}', phone, word)
         word = re.sub(f'{phone}ː', phone, word)
     return word
+
+def split_affricates(word):
+    affricate_map = {
+        'ʦ':'ts',
+        'ʣ':'dz',
+        'ʧ':'tʃ',
+        'ʤ':'dʒ',
+        'ʨ':'tɕ',
+        'ʥ':'dʑ',
+    }
+    matched = {}
+    for match in re.findall(rf'([{plosive}][͜͡][{fricative}])', word):
+        split_affr = re.sub('[͜͡]', '', match)
+        word = re.sub(match, split_affr, word)
+        matched[match] = split_affr
+
+    for ligature, digraph in affricate_map.items():
+        if ligature in word:
+            word.replace(ligature, digraph)
+            matched[ligature] = digraph
+
+    return word, matched
+
 
 devoice_dict = {
     'b':'p', 

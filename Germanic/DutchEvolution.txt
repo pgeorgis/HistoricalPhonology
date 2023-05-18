@@ -1,19 +1,35 @@
-Dutch: 50.0% [76/152] (average 6.5 changes)
+Dutch: 49.3% [75/152] (average 6.5 changes)
 
-"church_1": /kˈirikaː/ <*kirikā>
-	>Dutch: */kˈeːɾək/ - /kˈɛɾk/ <kerk>
-kˈirikaː		Etymon
+"cheese_1": /kˈɑːsiː/ <*kāsī>
+	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
+kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-kˈirikaː > kˈirika	Long vowels are shortened in unstressed syllables
+kˈɑːsiː > kˈæːsiː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+kˈæːsiː > kˈæːsi	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD DUTCH
-kˈirika > kˈireka	Unstressed short /i/ merged with /e/
+kˈæːsi > kˈæːse	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-kˈireka > kˈirəkə	Unstressed vowels reduce to /ə/
-kˈirəkə > kˈɪrəkə	Short /i, y/ lowered to /ɪ, ʏ/
-kˈɪrəkə > kˈɪːrəkə	Short vowels in stressed open syllables become long
-kˈɪːrəkə > kˈeːrəkə	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
-kˈeːrəkə > kˈeːrək	Final /ə/ is dropped
-STAGE 4: DUTCH
+kˈæːse > kˈæːze	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+kˈæːze > kˈæːzə	Unstressed vowels reduce to /ə/
+kˈæːzə > kˈæːz	Final /ə/ is dropped
+kˈæːz > kˈæːs	Final obstruent devoicing
+kˈæːs		Final form
+
+"church_1": /kˈirikɑː/ <*kirikā>
+	>Dutch: */kˈeːɾək/ - /kˈɛɾk/ <kerk>
+kˈirikɑː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+kˈirikɑ > kˈirik	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD DUTCH
+kˈirik > kˈirek	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
+kˈirek > kˈirək	Unstressed vowels reduce to /ə/
+kˈirək > kˈɪrək	Short /i, y/ lowered to /ɪ, ʏ/
+kˈɪrək > kˈɪːrək	Short vowels in stressed open syllables become long
+kˈɪːrək > kˈeːrək	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
+STAGE 5: DUTCH
 kˈeːrək > kˈeːɾək	/r/ -> /ɾ/
 kˈeːɾək		Final form
 
@@ -1093,20 +1109,6 @@ STAGE 4: DUTCH
 dˈonr > dˈonɾ	/r/ -> /ɾ/
 dˈonɾ > dˈɔnɾ	Short high and mid vowels laxen and/or lower
 dˈɔnɾ		Final form
-
-"cheese_1": /kˈaːsiː/ <*kāsī>
-	>Dutch: /kˈaːs/ <kaas> (6 changes)
-kˈaːsiː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-kˈaːsiː > kˈaːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD DUTCH
-kˈaːsi > kˈaːse	Unstressed short /i/ merged with /e/
-STAGE 3: MIDDLE DUTCH
-kˈaːse > kˈaːze	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-kˈaːze > kˈaːzə	Unstressed vowels reduce to /ə/
-kˈaːzə > kˈaːz	Final /ə/ is dropped
-kˈaːz > kˈaːs	Final obstruent devoicing
-kˈaːs		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Dutch: /ˈeːn/ <één> (4 changes)

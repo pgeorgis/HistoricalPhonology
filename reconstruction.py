@@ -177,7 +177,7 @@ class Word:
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules)
     
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, g_open=True, description='', exception=None, apply_rules=True, **kwargs):
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, description='', exception=None, apply_rules=True, **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -186,7 +186,7 @@ class Word:
         except AssertionError:
             raise ValueError('Error: syllable type arg must be one of {"OPEN", "CLOSED", "STRESSED", "UNSTRESSED", "ALL"}')
         
-        syllables = syllabify(self.forms[-1], g_open=g_open, **kwargs)
+        syllables = syllabify(self.forms[-1], **kwargs)
         new_form = ''
         for syl in syllables:
             if syl_type in {'OPEN', 'CLOSED'}:
@@ -257,7 +257,7 @@ class Word:
 
         self.add_form(new_form, description, apply_rules=apply_rules)
     
-    def sub_nsyl(self, pattern, repl, n_syl, op, g_open=True, description='', exception=None, apply_rules=True):
+    def sub_nsyl(self, pattern, repl, n_syl, op, description='', exception=None, apply_rules=True, **kwargs):
         """Performs substitution only in words with specified length in syllables"""
         try:
             op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
@@ -265,7 +265,7 @@ class Word:
             op = op_dict[op]
         except AssertionError:
             raise ValueError('Error: operation must be one of {"<", ">", ">=", "<=", "=", "==", "!="}')
-        syllables = syllabify(self.forms[-1], g_open=g_open)
+        syllables = syllabify(self.forms[-1], **kwargs)
         Nsyl = len(syllables)
         if op(Nsyl, n_syl):
             new_form = re.sub(pattern, repl, self.forms[-1])

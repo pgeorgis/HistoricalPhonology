@@ -54,8 +54,8 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     )
 
     # /a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    word.sub(rf'u(?=ː?[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
-             exception=[rf'oː?[{nasals}][{consonants}]', rf'oː?[{consonants}]+j'],
+    word.sub(rf'u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+             exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]+j'],
              description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
     # Long vowels are shortened in unstressed syllables

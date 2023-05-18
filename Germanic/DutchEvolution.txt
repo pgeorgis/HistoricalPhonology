@@ -1,4 +1,4 @@
-Dutch: 49.3% [75/152] (average 6.5 changes)
+Dutch: 50.0% [76/152] (average 6.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -499,18 +499,6 @@ STAGE 4: DUTCH
 ɦˈoŋɡr > ɦˈoŋɡɾ	/r/ -> /ɾ/
 ɦˈoŋɡɾ > ɦˈɔŋɡɾ	Short high and mid vowels laxen and/or lower
 ɦˈɔŋɡɾ		Final form
-
-"house_1": /xˈuːsɑ̃/ <hūsą>
-	>Dutch: */ɦˈoːs/ - /ɦˈœy̯s/ <huis>
-xˈuːsɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-xˈoːsɑ̃ > xˈoːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈoːs > hˈoːs	/x/ -> /h/ except before obstruents
-STAGE 3: MIDDLE DUTCH
-hˈoːs > ɦˈoːs	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-ɦˈoːs		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Dutch: */ɦʋˈɑt/ - /ʋˈɑt/ <wat>
@@ -1624,6 +1612,19 @@ hˈorn > ɦˈorn	Voiceless fricatives become voiced syllable-initially: /f, θ, 
 STAGE 4: DUTCH
 ɦˈoːrn > ɦˈoːɾn	/r/ -> /ɾ/
 ɦˈoːɾn		Final form
+
+"house_1": /xˈuːsɑ̃/ <hūsą>
+	>Dutch: /ɦˈœy̯s/ <huis> (5 changes)
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ -> /h/ except before obstruents
+STAGE 2: OLD DUTCH
+hˈuːs > hˈyːs	/uː/ -> /yː/
+hˈyːs > hˈœy̯s	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+STAGE 3: MIDDLE DUTCH
+hˈœy̯s > ɦˈœy̯s	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ɦˈœy̯s		Final form
 
 "in_1": /ˈin/ <in>
 	>Dutch: /ˈɪn/ <in> (1 changes)

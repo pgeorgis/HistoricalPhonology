@@ -127,6 +127,8 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(fr'(z|(?<=[pfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
+    # (unsure) /ɔ̃ː/ suffix -> /ɑ/
+    word.sub('ɔ̃?ː?$', 'ɑ', description='/ɔ̃ː, ɔː/ suffix -> /ɑ/')
 
     # /zw, ðw/ -> /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ -> /ww/')
@@ -165,11 +167,29 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
 def toLowGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Saxon')
 
+    # /ɑi̯, ɑu̯/ -> /eː, oː/
+    word.multisub(
+        patterns=['ɑi̯', 'ɑu̯'],
+        repls=['eː', 'oː'],
+        description='/ɑi̯, ɑu̯/ -> /eː, oː/'
+    )
+
     # /θ/ -> /d/
     word.sub('θ', 'd')
 
-    word.set_stage('Low German')
+    word.set_stage('Middle Low German')
 
+    word.set_stage('Modern Low German')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # /eː, oː/ -> /eɪ̯, ɔʊ̯/
+    word.multisub(
+        patterns=['eː', 'oː'],
+        repls=['eɪ̯', 'ɔʊ̯'],
+        description='/eː, oː/ -> /eɪ̯, ɔʊ̯/'
+    )
 
     return word
 
@@ -559,16 +579,19 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         id='Germanic umlaut',
         new_id='High German umlaut',
         add_patterns=['(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))'],
-        add_repls=['iu̯']
+        add_repls=['iu̯'],
+        immediate=True
     )
     word.sub('eu̯', 'io̯', description='/eu̯/ -> /io̯/ when not umlauted')
 
+    # /j/ is lost following two consonants
+    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
-    # Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/
+    # Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
     word.multisub(
-        patterns=['eː', 'oː'],
+        patterns=['eː', '[oɔ]ː'],
         repls=['ie̯', 'uo̯'],
-        description='Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/',
+        description='Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/',
     )
 
     # /ɑi̯, ɑu̯/ -> /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
@@ -648,7 +671,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('ɑu̯', 'ou̯')
 
     # Unstressed vowels reduce to /e/
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'e', description='Unstressed vowels reduce to /e/')
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|̃)', r'e', description='Unstressed vowels reduce to /e/')
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
@@ -671,6 +694,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # Lengthening of stressed short vowels in open syllables
     #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
 
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+
     # /ou̯/ -> /au̯/
     word.sub('ou̯', 'au̯')
 
@@ -678,6 +704,22 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # same with /w/ -> /v/, though Swiss German also has this
     word.sub('r', 'ʀ')
     word.sub('w', 'v')
+
+    # Unstressed /e/ reduces to /ə/
+    word.sub('(?<!ˈ)e', 'ə', description='Unstressed /e/ reduces to /ə/')
+
+    # Short vowels lower/laxen
+    word.set_rule(
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)', 
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        id='Germanic short vowel laxening',
+        description='Short high and mid vowels laxen and/or lower'
+    )
 
     return word
 

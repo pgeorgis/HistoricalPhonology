@@ -1,18 +1,22 @@
-Low Saxon: 2.6% [3/117] (average 1.7 changes)
+Low Saxon: 6.8% [8/117] (average 3.9 changes)
 
 "cheese_1": /kˈaːsiː/ <*kāsī>
-	>Low Saxon: */kˈaːsi/ - /kʰˈeɪ̯s/ <Kees>
+	>Low Saxon: */kʰˈaːsi/ - /kʰˈeɪ̯s/ <Kees>
 kˈaːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈaːsiː > kˈaːsi	Long vowels are shortened in unstressed syllables
-kˈaːsi		Final form
+STAGE 2: MODERN LOW GERMAN
+kˈaːsi > kʰˈaːsi	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈaːsi		Final form
 
 "church_1": /kˈirikaː/ <*kirikā>
-	>Low Saxon: */kˈirika/ - /kʰˈark/ <Kark>
+	>Low Saxon: */kʰˈirika/ - /kʰˈark/ <Kark>
 kˈirikaː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈirikaː > kˈirika	Long vowels are shortened in unstressed syllables
-kˈirika		Final form
+STAGE 2: MODERN LOW GERMAN
+kˈirika > kʰˈirika	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈirika		Final form
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
 	>Low Saxon: */ˈɑxtɔu̯/ - /ˈaxt/ <acht>
@@ -22,17 +26,13 @@ STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔu̯		Final form
 
 "oak_1": /ˈɑi̯ks/ <aiks>
-	>Low Saxon: */ˈɑi̯ks/ - /ˈeɪ̯k/ <Eek>
+	>Low Saxon: */ˈeɪ̯ks/ - /ˈeɪ̯k/ <Eek>
 ˈɑi̯ks		Etymon
-ˈɑi̯ks		Final form
-
-"one_1": /ˈɑi̯nɑz/ <ainaz>
-	>Low Saxon: */ˈɑi̯n/ - /ˈeɪ̯n/ <een>
-ˈɑi̯nɑz		Etymon
-STAGE 1: WEST GERMANIC
-ˈɑi̯nɑz > ˈɑi̯nɑ	Loss of word final /-z/ suffix
-ˈɑi̯nɑ > ˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈɑi̯n		Final form
+STAGE 1: OLD SAXON
+ˈɑi̯ks > ˈeːks	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 2: MODERN LOW GERMAN
+ˈeːks > ˈeɪ̯ks	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+ˈeɪ̯ks		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
 	>Low Saxon: */ˈæjj/ - /ˈaɪ̯/ <Ei>
@@ -68,38 +68,37 @@ STAGE 1: WEST GERMANIC
 ˈɑrm		Final form
 
 "ash_1": /ˈɑskɔ̃ː/ <askǭ>
-	>Low Saxon: */ˈɑskɔ̃ː/ - /ˈaʃ/ <Asch>
+	>Low Saxon: */ˈɑskɑ/ - /ˈaʃ/ <Asch>
 ˈɑskɔ̃ː		Etymon
-ˈɑskɔ̃ː		Final form
+STAGE 1: WEST GERMANIC
+ˈɑskɔ̃ː > ˈɑskɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+ˈɑskɑ		Final form
 
 "eye_1": /ˈɑu̯ɣɔː/ <augô>
-	>Low Saxon: */ˈɑu̯ɣɔ/ - /ˈɔʊ̯x/ <Oog>
+	>Low Saxon: */ˈɔʊ̯ɣɑ/ - /ˈɔʊ̯x/ <Oog>
 ˈɑu̯ɣɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔː > ˈɑu̯ɣɔ	Long vowels are shortened in unstressed syllables
-ˈɑu̯ɣɔ		Final form
+STAGE 2: WEST GERMANIC
+ˈɑu̯ɣɔ > ˈɑu̯ɣɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+STAGE 3: OLD SAXON
+ˈɑu̯ɣɑ > ˈoːɣɑ	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 4: MODERN LOW GERMAN
+ˈoːɣɑ > ˈɔʊ̯ɣɑ	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+ˈɔʊ̯ɣɑ		Final form
 
 "ear_1": /ˈɑu̯sɔː/ <ausô>
-	>Low Saxon: */ˈɑu̯sɔ/ - /ˈoːr/ <Ohr>
+	>Low Saxon: */ˈɔʊ̯sɑ/ - /ˈoːr/ <Ohr>
 ˈɑu̯sɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔː > ˈɑu̯sɔ	Long vowels are shortened in unstressed syllables
-ˈɑu̯sɔ		Final form
-
-"bone_1": /bˈɑi̯nɑ̃/ <bainą>
-	>Low Saxon: */bˈɑi̯n/ - /bˈeɪ̯n/ <Been>
-bˈɑi̯nɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-bˈɑi̯n		Final form
-
-"tree_1": /bˈɑu̯mɑz/ <baumaz>
-	>Low Saxon: */bˈɑu̯m/ - /bˈɔʊ̯m/ <Boom>
-bˈɑu̯mɑz		Etymon
-STAGE 1: WEST GERMANIC
-bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
-bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-bˈɑu̯m		Final form
+STAGE 2: WEST GERMANIC
+ˈɑu̯sɔ > ˈɑu̯sɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+STAGE 3: OLD SAXON
+ˈɑu̯sɑ > ˈoːsɑ	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 4: MODERN LOW GERMAN
+ˈoːsɑ > ˈɔʊ̯sɑ	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+ˈɔʊ̯sɑ		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Low Saxon: */bˈɑd/ - /bˈaːt/ <Baad>
@@ -159,13 +158,14 @@ brˈɔːθɛr > brˈɔːdɛr	/θ/ -> /d/
 brˈɔːdɛr		Final form
 
 "bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Low Saxon: */brˈyɣɣjɔ̃ː/ - /brˈʊɡə/ <Brugge>
+	>Low Saxon: */brˈyɣɣjɑ/ - /brˈʊɡə/ <Brugge>
 brˈuɣjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 2: WEST GERMANIC
-brˈyɣjɔ̃ː > brˈyɣɣjɔ̃ː	West Germanic gemination before /j/
-brˈyɣɣjɔ̃ː		Final form
+brˈyɣjɔ̃ː > brˈyɣjɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+brˈyɣjɑ > brˈyɣɣjɑ	West Germanic gemination before /j/
+brˈyɣɣjɑ		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Low Saxon: */dˈɑɣ/ - /dˈax/ <Dag>
@@ -204,13 +204,15 @@ dˈoxtɛr		Final form
 ˈek		Final form
 
 "earth_1": /ˈerθɔː/ <erþō>
-	>Low Saxon: */ˈerdɔ/ - /ˈeːɐ̯t/ <Eerd>
+	>Low Saxon: */ˈerdɑ/ - /ˈeːɐ̯t/ <Eerd>
 ˈerθɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD SAXON
-ˈerθɔ > ˈerdɔ	/θ/ -> /d/
-ˈerdɔ		Final form
+STAGE 2: WEST GERMANIC
+ˈerθɔ > ˈerθɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+STAGE 3: OLD SAXON
+ˈerθɑ > ˈerdɑ	/θ/ -> /d/
+ˈerdɑ		Final form
 
 "eat_1": /ˈetɑnɑ̃/ <etaną>
 	>Low Saxon: */ˈetɑn/ - /ˈeɪ̯tən/ <eten>
@@ -240,15 +242,16 @@ STAGE 2: WEST GERMANIC
 fˈewwɔr		Final form
 
 "feather_1": /ɸˈeθrɔː/ <feþrō>
-	>Low Saxon: */fˈedrɔ/ - /fˈɛdər/ <Fedder>
+	>Low Saxon: */fˈedrɑ/ - /fˈɛdər/ <Fedder>
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
-ɸˈeθrɔ > fˈeθrɔ	/ɸ/ -> /f/
+ɸˈeθrɔ > ɸˈeθrɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+ɸˈeθrɑ > fˈeθrɑ	/ɸ/ -> /f/
 STAGE 3: OLD SAXON
-fˈeθrɔ > fˈedrɔ	/θ/ -> /d/
-fˈedrɔ		Final form
+fˈeθrɑ > fˈedrɑ	/θ/ -> /d/
+fˈedrɑ		Final form
 
 "five_1": /ɸˈimɸ/ <fimf>
 	>Low Saxon: */fˈimf/ - /fˈiːf/ <fief>
@@ -276,9 +279,13 @@ STAGE 1: WEST GERMANIC
 fˈisk		Final form
 
 "flesh_1": /flˈɑi̯ski/ <flaiski>
-	>Low Saxon: */flˈɑi̯ski/ - /flˈeɪ̯ʃ/ <Fleesch>
+	>Low Saxon: */flˈeɪ̯ski/ - /flˈeɪ̯ʃ/ <Fleesch>
 flˈɑi̯ski		Etymon
-flˈɑi̯ski		Final form
+STAGE 1: OLD SAXON
+flˈɑi̯ski > flˈeːski	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 2: MODERN LOW GERMAN
+flˈeːski > flˈeɪ̯ski	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+flˈeɪ̯ski		Final form
 
 "fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
 	>Low Saxon: */flˈeu̯ɣɑn/ - /flˈeɪ̯ɡən/ <flegen>
@@ -400,31 +407,17 @@ STAGE 3: OLD SAXON
 ɣˈold		Final form
 
 "holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Low Saxon: */hˈɑi̯lɑɣ/ - /hˈaɪ̯lɪx/ <heilich>
+	>Low Saxon: */hˈeɪ̯lɑɣ/ - /hˈaɪ̯lɪx/ <heilich>
 xˈɑi̯lɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
 xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents
-hˈɑi̯lɑɣ		Final form
-
-"home_1": /xˈɑi̯mɑz/ <haimaz>
-	>Low Saxon: */hˈɑi̯m/ - /hˈeɪ̯m~hˈaɪ̯m/ <Heem~Heim>
-xˈɑi̯mɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯mɑz > xˈɑi̯mɑ	Loss of word final /-z/ suffix
-xˈɑi̯mɑ > xˈɑi̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents
-hˈɑi̯m		Final form
-
-"hot_1": /xˈɑi̯tɑz/ <haitaz>
-	>Low Saxon: */hˈɑi̯t/ - /hˈeɪ̯t/ <heet>
-xˈɑi̯tɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
-xˈɑi̯tɑ > xˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
-hˈɑi̯t		Final form
+STAGE 2: OLD SAXON
+hˈɑi̯lɑɣ > hˈeːlɑɣ	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+hˈeːlɑɣ > hˈeɪ̯lɑɣ	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+hˈeɪ̯lɑɣ		Final form
 
 "hand_1": /xˈɑnduz/ <handuz>
 	>Low Saxon: */hˈɑndu/ - /hˈant/ <Hand>
@@ -435,7 +428,7 @@ xˈɑndu > hˈɑndu	/x/ -> /h/ except before obstruents
 hˈɑndu		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Low Saxon: */hˈɑu̯βod/ - /hˈøʏ̯ft/ <Hööft>
+	>Low Saxon: */hˈɔʊ̯βod/ - /hˈøʏ̯ft/ <Hööft>
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -443,7 +436,11 @@ STAGE 2: WEST GERMANIC
 xˈɑu̯βoðɑ̃ > xˈɑu̯βoð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑu̯βoð > hˈɑu̯βoð	/x/ -> /h/ except before obstruents
 hˈɑu̯βoð > hˈɑu̯βod	/ð/ -> /d/
-hˈɑu̯βod		Final form
+STAGE 3: OLD SAXON
+hˈɑu̯βod > hˈoːβod	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 4: MODERN LOW GERMAN
+hˈoːβod > hˈɔʊ̯βod	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+hˈɔʊ̯βod		Final form
 
 "hair_1": /xˈɛːrɑ̃/ <hērą>
 	>Low Saxon: */hˈaːr/ - /hˈoːɐ̯/ <Hoor>
@@ -456,13 +453,14 @@ xˈaːr > hˈaːr	/x/ -> /h/ except before obstruents
 hˈaːr		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Low Saxon: */hˈertɔ/ - /hˈaɐ̯t/ <Hart>
+	>Low Saxon: */hˈertɑ/ - /hˈaɐ̯t/ <Hart>
 xˈertɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈertɔː > xˈertɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
-xˈertɔ > hˈertɔ	/x/ -> /h/ except before obstruents
-hˈertɔ		Final form
+xˈertɔ > xˈertɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+xˈertɑ > hˈertɑ	/x/ -> /h/ except before obstruents
+hˈertɑ		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
 	>Low Saxon: */r̥ˈiŋɡ/ - /rˈɪŋk/ <Ring>
@@ -538,37 +536,45 @@ jˈaːrɑ̃ > jˈaːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 jˈaːr		Final form
 
 "cold_1": /kˈɑldɑz/ <kaldaz>
-	>Low Saxon: */kˈɑld/ - /kʰˈɔʊ̯ɫt/ <koolt>
+	>Low Saxon: */kʰˈɑld/ - /kʰˈɔʊ̯ɫt/ <koolt>
 kˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
 kˈɑldɑ > kˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-kˈɑld		Final form
+STAGE 2: MODERN LOW GERMAN
+kˈɑld > kʰˈɑld	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈɑld		Final form
 
 "child_2": /kˈinθɑ̃/ <kinþą>
-	>Low Saxon: */kˈind/ - /kʰˈɪnt/ <Kind>
+	>Low Saxon: */kʰˈind/ - /kʰˈɪnt/ <Kind>
 kˈinθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 kˈinθ > kˈind	/θ/ -> /d/
-kˈind		Final form
+STAGE 3: MODERN LOW GERMAN
+kˈind > kʰˈind	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈind		Final form
 
 "knee_1": /knˈewɑ̃/ <knewą>
-	>Low Saxon: */knˈew/ - /kʰnˈeɪ̯/ <Knee>
+	>Low Saxon: */kʰnˈew/ - /kʰnˈeɪ̯/ <Knee>
 knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-knˈew		Final form
+STAGE 2: MODERN LOW GERMAN
+knˈew > kʰnˈew	Allophonic aspiration of voiceless stops before stressed syllables
+kʰnˈew		Final form
 
 "head_2": /kˈuppaz/ <kuppaz>
-	>Low Saxon: */kˈoppa/ - /kʰˈɔp/ <Kopp>
+	>Low Saxon: */kʰˈoppa/ - /kʰˈɔp/ <Kopp>
 kˈuppaz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈuppaz > kˈoppaz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 kˈoppaz > kˈoppa	Loss of word final /-z/ suffix
-kˈoppa		Final form
+STAGE 3: MODERN LOW GERMAN
+kˈoppa > kʰˈoppa	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈoppa		Final form
 
 "lamb_1": /lˈɑmbɑz/ <lambaz>
 	>Low Saxon: */lˈɑmb/ - /lˈam/ <Lamm>
@@ -587,11 +593,13 @@ lˈɑŋɡɑ > lˈɑŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 lˈɑŋɡ		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
-	>Low Saxon: */lˈiβrɔ/ - /lˈeɪ̯vər/ <Lever>
+	>Low Saxon: */lˈiβrɑ/ - /lˈeɪ̯vər/ <Lever>
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
-lˈiβrɔ		Final form
+STAGE 2: WEST GERMANIC
+lˈiβrɔ > lˈiβrɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+lˈiβrɑ		Final form
 
 "man_1": /mˈann/ <mann->
 	>Low Saxon: */mˈann/ - /mˈan/ <Mann>
@@ -614,12 +622,14 @@ mˈeluks		Etymon
 mˈeluks		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
-	>Low Saxon: */mˈaːnɔ/ - /mˈaːn/ <Maan>
+	>Low Saxon: */mˈaːnɑ/ - /mˈaːn/ <Maan>
 mˈɛːnɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔː > mˈɛːnɔ	Long vowels are shortened in unstressed syllables
 mˈɛːnɔ > mˈaːnɔ	/ɛː/ -> /aː/
-mˈaːnɔ		Final form
+STAGE 2: WEST GERMANIC
+mˈaːnɔ > mˈaːnɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+mˈaːnɑ		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
 	>Low Saxon: */mˈɔːdɛr/ - /mˈɔʊ̯dər/ <Moder>
@@ -654,18 +664,22 @@ nˈɑxts		Etymon
 nˈɑxts		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
-	>Low Saxon: */nˈɑmɔ/ - /nˈaːm/ <Naam>
+	>Low Saxon: */nˈɑmɑ/ - /nˈaːm/ <Naam>
 nˈɑmɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑmɔː > nˈɑmɔ	Long vowels are shortened in unstressed syllables
-nˈɑmɔ		Final form
+STAGE 2: WEST GERMANIC
+nˈɑmɔ > nˈɑmɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+nˈɑmɑ		Final form
 
 "nose_1": /nˈɑsɔː/ <nasō>
-	>Low Saxon: */nˈɑsɔ/ - /nˈeɪ̯s/ <Nees>
+	>Low Saxon: */nˈɑsɑ/ - /nˈeɪ̯s/ <Nees>
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-nˈɑsɔ		Final form
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑsɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+nˈɑsɑ		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Low Saxon: */nˈewun/ - / nˈeɪ̯ɡən/ <negen>
@@ -681,20 +695,27 @@ nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈiu̯j		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
-	>Low Saxon: */rˈɑu̯d/ - /rˈɔʊ̯t/ <root>
+	>Low Saxon: */rˈɔʊ̯d/ - /rˈɔʊ̯t/ <root>
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
 rˈɑu̯ðɑ > rˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
-rˈɑu̯d		Final form
+STAGE 2: OLD SAXON
+rˈɑu̯d > rˈoːd	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+rˈoːd > rˈɔʊ̯d	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+rˈɔʊ̯d		Final form
 
 "smoke_1": /rˈɑu̯kiz/ <raukiz>
-	>Low Saxon: */rˈɑu̯ki/ - /rˈɔʊ̯k/ <Rook>
+	>Low Saxon: */rˈøːki/ - /rˈɔʊ̯k/ <Rook>
 rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-z/ suffix
-rˈɑu̯ki		Final form
+STAGE 2: OLD SAXON
+rˈɑu̯ki > rˈoːki	/ɑi̯, ɑu̯/ -> /eː, oː/
+rˈoːki > rˈøːki	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+rˈøːki		Final form
 
 "rain_1": /rˈeɣnɑ̃/ <regną>
 	>Low Saxon: */rˈeɣn/ - /rˈeɪ̯ɡən/ <Regen>
@@ -714,11 +735,15 @@ sˈæɣjɑn > sˈæɣɣjɑn	West Germanic gemination before /j/
 sˈæɣɣjɑn		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
-	>Low Saxon: */sˈɑi̯wi/ - /sˈeɪ̯/ <See>
+	>Low Saxon: */sˈeɪ̯wi/ - /sˈeɪ̯/ <See>
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-z/ suffix
-sˈɑi̯wi		Final form
+STAGE 2: OLD SAXON
+sˈɑi̯wi > sˈeːwi	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+sˈeːwi > sˈeɪ̯wi	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+sˈeɪ̯wi		Final form
 
 "sand_1": /sˈɑmdɑz/ <samdaz>
 	>Low Saxon: */sˈɑmd/ - /sˈant/ <Sand>
@@ -764,17 +789,23 @@ slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 slˈaːpɑn		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
-	>Low Saxon: */snˈɑi̯w/ - /snˈeɪ̯/ <Snee>
+	>Low Saxon: */snˈeɪ̯w/ - /snˈeɪ̯/ <Snee>
 snˈɑi̯wɑz		Etymon
 STAGE 1: WEST GERMANIC
 snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-z/ suffix
 snˈɑi̯wɑ > snˈɑi̯w	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-snˈɑi̯w		Final form
+STAGE 2: OLD SAXON
+snˈɑi̯w > snˈeːw	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+snˈeːw > snˈeɪ̯w	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+snˈeɪ̯w		Final form
 
 "star_1": /stˈernɔ̃ː/ <sternǭ>
-	>Low Saxon: */stˈernɔ̃ː/ - /stˈeːɐ̯n/ <Steern>
+	>Low Saxon: */stˈernɑ/ - /stˈeːɐ̯n/ <Steern>
 stˈernɔ̃ː		Etymon
-stˈernɔ̃ː		Final form
+STAGE 1: WEST GERMANIC
+stˈernɔ̃ː > stˈernɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+stˈernɑ		Final form
 
 "son_1": /sˈunuz/ <sunuz>
 	>Low Saxon: */sˈunu/ - /sˈʏn/ <Sünn>
@@ -799,23 +830,34 @@ swˈɔːtuz > swˈɔːtu	Loss of word final /-z/ suffix
 swˈɔːtu		Final form
 
 "tooth_1": /tˈɑnθs/ <tanþs>
-	>Low Saxon: */tˈɑnd/ - /tʰˈɛːn/ <Tähn>
+	>Low Saxon: */tʰˈɑnd/ - /tʰˈɛːn/ <Tähn>
 tˈɑnθs		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑnθs > tˈɑnθ	Loss of word final /-z/ suffix
 STAGE 2: OLD SAXON
 tˈɑnθ > tˈɑnd	/θ/ -> /d/
-tˈɑnd		Final form
+STAGE 3: MODERN LOW GERMAN
+tˈɑnd > tʰˈɑnd	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈɑnd		Final form
 
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
-	>Low Saxon: */tˈuŋɡɔ̃ː/ - /tʰˈʊŋ/ <Tung>
+	>Low Saxon: */tʰˈuŋɡɑ/ - /tʰˈʊŋ/ <Tung>
 tˈuŋɡɔ̃ː		Etymon
-tˈuŋɡɔ̃ː		Final form
+STAGE 1: WEST GERMANIC
+tˈuŋɡɔ̃ː > tˈuŋɡɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+STAGE 2: MODERN LOW GERMAN
+tˈuŋɡɑ > tʰˈuŋɡɑ	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈuŋɡɑ		Final form
 
 "two_1": /twˈɑi̯/ <twai>
-	>Low Saxon: */twˈɑi̯/ - /tʰvˈeɪ̯/ <twee>
+	>Low Saxon: */tʰwˈeɪ̯/ - /tʰvˈeɪ̯/ <twee>
 twˈɑi̯		Etymon
-twˈɑi̯		Final form
+STAGE 1: OLD SAXON
+twˈɑi̯ > twˈeː	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 2: MODERN LOW GERMAN
+twˈeː > tʰwˈeː	Allophonic aspiration of voiceless stops before stressed syllables
+tʰwˈeː > tʰwˈeɪ̯	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+tʰwˈeɪ̯		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Low Saxon: */wˈɑrm/ - /vˈarm/ <warm>
@@ -863,12 +905,14 @@ wˈitɑnɑ̃ > wˈitɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈitɑn		Final form
 
 "wool_1": /wˈullɔː/ <wullō>
-	>Low Saxon: */wˈollɔ/ - /vˈʊɫ/ <Wull>
+	>Low Saxon: */wˈollɑ/ - /vˈʊɫ/ <Wull>
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
-wˈollɔ		Final form
+STAGE 2: WEST GERMANIC
+wˈollɔ > wˈollɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+wˈollɑ		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
 	>Low Saxon: */wˈord/ - /vˈoʊ̯rt/ <Woord>
@@ -911,6 +955,67 @@ STAGE 2: WEST GERMANIC
 STAGE 3: OLD SAXON
 θˈorn > dˈorn	/θ/ -> /d/
 dˈorn		Final form
+
+"one_1": /ˈɑi̯nɑz/ <ainaz>
+	>Low Saxon: /ˈeɪ̯n/ <een> (4 changes)
+ˈɑi̯nɑz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑi̯nɑz > ˈɑi̯nɑ	Loss of word final /-z/ suffix
+ˈɑi̯nɑ > ˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+ˈɑi̯n > ˈeːn	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+ˈeːn > ˈeɪ̯n	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+ˈeɪ̯n		Final form
+
+"bone_1": /bˈɑi̯nɑ̃/ <bainą>
+	>Low Saxon: /bˈeɪ̯n/ <Been> (3 changes)
+bˈɑi̯nɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+bˈɑi̯n > bˈeːn	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+bˈeːn > bˈeɪ̯n	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+bˈeɪ̯n		Final form
+
+"tree_1": /bˈɑu̯mɑz/ <baumaz>
+	>Low Saxon: /bˈɔʊ̯m/ <Boom> (4 changes)
+bˈɑu̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
+bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+bˈɑu̯m > bˈoːm	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+bˈoːm > bˈɔʊ̯m	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+bˈɔʊ̯m		Final form
+
+"home_1": /xˈɑi̯mɑz/ <haimaz>
+	>Low Saxon: /hˈeɪ̯m/ <Heem> (5 changes)
+xˈɑi̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯mɑz > xˈɑi̯mɑ	Loss of word final /-z/ suffix
+xˈɑi̯mɑ > xˈɑi̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents
+STAGE 2: OLD SAXON
+hˈɑi̯m > hˈeːm	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+hˈeːm > hˈeɪ̯m	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+hˈeɪ̯m		Final form
+
+"hot_1": /xˈɑi̯tɑz/ <haitaz>
+	>Low Saxon: /hˈeɪ̯t/ <heet> (5 changes)
+xˈɑi̯tɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
+xˈɑi̯tɑ > xˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
+STAGE 2: OLD SAXON
+hˈɑi̯t > hˈeːt	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+hˈeːt > hˈeɪ̯t	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+hˈeɪ̯t		Final form
 
 "ice_1": /ˈiːsɑ̃/ <īsą>
 	>Low Saxon: /ˈiːs/ <Ies> (1 changes)

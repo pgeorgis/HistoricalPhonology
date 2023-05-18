@@ -23,7 +23,7 @@ STAGE 1: NORTHWEST GERMANIC
 	>Bavarian: */ˈei̯ks/ - /ˈoɐ̯x/ <Oach>
 ˈɑi̯ks		Etymon
 STAGE 1: OLD HIGH GERMAN
-ˈɑi̯ks > ˈei̯ks	/ɑi̯/ -> /ei̯/
+ˈɑi̯ks > ˈei̯ks	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈei̯ks		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
@@ -33,7 +33,7 @@ STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯nɑ	Loss of word final /-z/ suffix
 ˈɑi̯nɑ > ˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ˈɑi̯n > ˈei̯n	/ɑi̯/ -> /ei̯/
+ˈɑi̯n > ˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈei̯n		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
@@ -69,7 +69,7 @@ STAGE 1: WEST GERMANIC
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔː > ˈɑu̯ɣɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈou̯ɣɔ > ˈou̯ɡɔ	/β, ɣ/ -> /b, ɡ/ in all positions
 ˈou̯ɡɔ > ˈou̯kɔ	High German consonant shift: /b, ɡ/ -> /p, k/
 STAGE 3: MIDDLE HIGH GERMAN
@@ -82,7 +82,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔː > ˈɑu̯sɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯sɔ > ˈou̯sɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯sɔ > ˈou̯sɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
 ˈou̯sɔ > ˈou̯se	Unstressed vowels reduce to /e/
 ˈou̯se > ˈou̯ze	Initial and intervocalic /s/ -> /z/
@@ -94,7 +94,7 @@ bˈɑi̯nɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-bˈɑi̯n > bˈei̯n	/ɑi̯/ -> /ei̯/
+bˈɑi̯n > bˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 bˈei̯n > pˈei̯n	High German consonant shift: /b, ɡ/ -> /p, k/
 pˈei̯n		Final form
 
@@ -105,7 +105,7 @@ STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
 bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-bˈɑu̯m > bˈou̯m	/ɑu̯/ -> /ou̯/
+bˈɑu̯m > bˈou̯m	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 bˈou̯m > pˈou̯m	High German consonant shift: /b, ɡ/ -> /p, k/
 pˈou̯m		Final form
 
@@ -222,11 +222,13 @@ krˈɔːni > krˈɔːne	Unstressed vowels reduce to /e/
 krˈɔːne		Final form
 
 "here_1": /xˈeːr/ <hē₂r>
-	>Bavarian: */hˈeːr/ - /hˈiɐ̯/ <hia>
+	>Bavarian: */hˈie̯r/ - /hˈiɐ̯/ <hia>
 xˈeːr		Etymon
 STAGE 1: WEST GERMANIC
 xˈeːr > hˈeːr	/x/ -> /h/ except before obstruents
-hˈeːr		Final form
+STAGE 2: OLD HIGH GERMAN
+hˈeːr > hˈie̯r	Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/
+hˈie̯r		Final form
 
 "hair_1": /xˈɛːrɑ̃/ <hērą>
 	>Bavarian: */hˈaːr/ - /hˈoɐ̯/ <Hoar>
@@ -252,14 +254,16 @@ hˈerʦɔ > hˈerʦe	Unstressed vowels reduce to /e/
 hˈerʦe		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Bavarian: */hˈoːs/ - /hˈao̯s/ <Haus>
+	>Bavarian: */hˈuo̯s/ - /hˈao̯s/ <Haus>
 xˈuːsɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 xˈoːsɑ̃ > xˈoːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈoːs > hˈoːs	/x/ -> /h/ except before obstruents
-hˈoːs		Final form
+STAGE 3: OLD HIGH GERMAN
+hˈoːs > hˈuo̯s	Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/
+hˈuo̯s		Final form
 
 "white_1": /xʷˈiːtɑz/ <hwītaz>
 	>Bavarian: */vˈiːs/ - /ʋˈai̯s/ <weiß>
@@ -370,7 +374,7 @@ rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
 rˈɑu̯ðɑ > rˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯d > rˈou̯d	/ɑu̯/ -> /ou̯/
+rˈɑu̯d > rˈou̯d	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 rˈou̯d > rˈou̯t	High German consonant shift: /d/ -> /t/
 rˈou̯t		Final form
 
@@ -424,14 +428,14 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʦˈehen		Final form
 
 "two_1": /twˈɑi̯/ <twai>
-	>Bavarian: */ʦvˈei̯/ - /ʦʋˈoɐ̯/ <zwoa>
+	>Bavarian: */ʦvˈeː/ - /ʦʋˈoɐ̯/ <zwoa>
 twˈɑi̯		Etymon
 STAGE 1: OLD HIGH GERMAN
-twˈɑi̯ > twˈei̯	/ɑi̯/ -> /ei̯/
-twˈei̯ > ʦwˈei̯	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+twˈɑi̯ > twˈeː	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+twˈeː > ʦwˈeː	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 2: BAVARIAN
-ʦwˈei̯ > ʦvˈei̯	/w/ -> /v/
-ʦvˈei̯		Final form
+ʦwˈeː > ʦvˈeː	/w/ -> /v/
+ʦvˈeː		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Bavarian: */vˈɑrm/ - /ʋˈɒɐ̯m/ <wårm>

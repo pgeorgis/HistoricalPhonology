@@ -39,7 +39,7 @@ STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯nɑ	Loss of word final /-z/ suffix
 ˈɑi̯nɑ > ˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ˈɑi̯n > ˈei̯n	/ɑi̯/ -> /ei̯/
+ˈɑi̯n > ˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈei̯n		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
@@ -88,7 +88,7 @@ STAGE 2: YIDDISH
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔː > ˈɑu̯ɣɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈou̯ɣɔ > ˈou̯ɡɔ	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
 ˈou̯ɡɔ > ˈou̯ɡe	Unstressed vowels reduce to /e/
@@ -102,7 +102,7 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔː > ˈɑu̯sɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯sɔ > ˈou̯sɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯sɔ > ˈou̯sɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
 ˈou̯sɔ > ˈou̯se	Unstressed vowels reduce to /e/
 ˈou̯se > ˈou̯ze	Initial and intervocalic /s/ -> /z/
@@ -116,7 +116,7 @@ bˈɑi̯nɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-bˈɑi̯n > bˈei̯n	/ɑi̯/ -> /ei̯/
+bˈɑi̯n > bˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 bˈei̯n		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
@@ -143,7 +143,7 @@ STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
 bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-bˈɑu̯m > bˈou̯m	/ɑu̯/ -> /ou̯/
+bˈɑu̯m > bˈou̯m	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 STAGE 3: EARLY NEW HIGH GERMAN
 bˈou̯m > bˈau̯m	/ou̯/ -> /au̯/
 bˈau̯m		Final form
@@ -197,15 +197,16 @@ blˈɔːd > blˈɔːt	Final obstruent devoicing
 blˈɔːt		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
-	>Yiddish: */bʀˈeu̯ʃt/ - /bʀˈʊst/ <bʀˈʊst>
+	>Yiddish: */bʀˈio̯ʃt/ - /bʀˈʊst/ <bʀˈʊst>
 brˈeu̯stɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈeu̯stɑ̃ > brˈeu̯st	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-brˈeu̯st > brˈeu̯ʃt	/s/ -> /ʃ/ before another consonant
+brˈeu̯st > brˈio̯st	/eu̯/ -> /io̯/ when not umlauted
+brˈio̯st > brˈio̯ʃt	/s/ -> /ʃ/ before another consonant
 STAGE 3: EARLY NEW HIGH GERMAN
-brˈeu̯ʃt > bʀˈeu̯ʃt	/r/ -> /ʀ/
-bʀˈeu̯ʃt		Final form
+brˈio̯ʃt > bʀˈio̯ʃt	/r/ -> /ʀ/
+bʀˈio̯ʃt		Final form
 
 "brother_1": /brˈɔːθɛːr/ <brōþēr>
 	>Yiddish: */bʀˈɔːdeʀ/ - /bʀˈʊdɜʀ/ <bʀˈʊdɜʀ>
@@ -250,19 +251,17 @@ tˈɑk > tˈak	/ɑ/ -> /a/
 tˈak		Final form
 
 "death_1": /dˈɑu̯θuz/ <dauþuz>
-	>Yiddish: */tˈau̯de/ - /tˈɔɪ̯t/ <טויט>
+	>Yiddish: */tˈoːde/ - /tˈɔɪ̯t/ <טויט>
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-z/ suffix
 STAGE 2: OLD HIGH GERMAN
-dˈɑu̯θu > dˈou̯θu	/ɑu̯/ -> /ou̯/
-dˈou̯θu > tˈou̯θu	High German consonant shift: /d/ -> /t/
-tˈou̯θu > tˈou̯du	/θ/ -> /d/
+dˈɑu̯θu > dˈoːθu	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+dˈoːθu > tˈoːθu	High German consonant shift: /d/ -> /t/
+tˈoːθu > tˈoːdu	/θ/ -> /d/
 STAGE 3: MIDDLE HIGH GERMAN
-tˈou̯du > tˈou̯de	Unstressed vowels reduce to /e/
-STAGE 4: EARLY NEW HIGH GERMAN
-tˈou̯de > tˈau̯de	/ou̯/ -> /au̯/
-tˈau̯de		Final form
+tˈoːdu > tˈoːde	Unstressed vowels reduce to /e/
+tˈoːde		Final form
 
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Yiddish: */tʀˈiŋken/ - /tʀˈɪŋk/ <tʀˈɪŋk>
@@ -404,32 +403,34 @@ fˈiʃ		Final form
 	>Yiddish: */flˈei̯ʃe/ - /flˈɛɪ̯ʃ/ <פֿלייש>
 flˈɑi̯ski		Etymon
 STAGE 1: OLD HIGH GERMAN
-flˈɑi̯ski > flˈei̯ski	/ɑi̯/ -> /ei̯/
+flˈɑi̯ski > flˈei̯ski	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 flˈei̯ski > flˈei̯ʃi	/sk/ -> /ʃ/
 STAGE 2: MIDDLE HIGH GERMAN
 flˈei̯ʃi > flˈei̯ʃe	Unstressed vowels reduce to /e/
 flˈei̯ʃe		Final form
 
 "fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Yiddish: */flˈeu̯ɡen/ - /flˈɪ/ <flˈɪ>
+	>Yiddish: */flˈio̯ɡen/ - /flˈɪ/ <flˈɪ>
 ɸlˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸlˈeu̯ɣɑn > flˈeu̯ɣɑn	/ɸ/ -> /f/
 STAGE 2: OLD HIGH GERMAN
-flˈeu̯ɣɑn > flˈeu̯ɡɑn	/β, ɣ/ -> /b, ɡ/ in all positions
+flˈeu̯ɣɑn > flˈio̯ɣɑn	/eu̯/ -> /io̯/ when not umlauted
+flˈio̯ɣɑn > flˈio̯ɡɑn	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
-flˈeu̯ɡɑn > flˈeu̯ɡen	Unstressed vowels reduce to /e/
-flˈeu̯ɡen		Final form
+flˈio̯ɡɑn > flˈio̯ɡen	Unstressed vowels reduce to /e/
+flˈio̯ɡen		Final form
 
 "housefly_1": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
-	>Yiddish: */flˈeu̯ɡɔ̃ː/ - /flˈɪɡ/ <flˈɪɡ>
+	>Yiddish: */flˈio̯ɡɔ̃ː/ - /flˈɪɡ/ <flˈɪɡ>
 ɸlˈeu̯ɣɔ̃ː		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɔ̃ː > flˈeu̯ɣɔ̃ː	/ɸ/ -> /f/
 STAGE 2: OLD HIGH GERMAN
-flˈeu̯ɣɔ̃ː > flˈeu̯ɡɔ̃ː	/β, ɣ/ -> /b, ɡ/ in all positions
-flˈeu̯ɡɔ̃ː		Final form
+flˈeu̯ɣɔ̃ː > flˈio̯ɣɔ̃ː	/eu̯/ -> /io̯/ when not umlauted
+flˈio̯ɣɔ̃ː > flˈio̯ɡɔ̃ː	/β, ɣ/ -> /b, ɡ/ in all positions
+flˈio̯ɡɔ̃ː		Final form
 
 "fire_1": /ɸˈɔːr/ <fōr>
 	>Yiddish: */fˈɔːʀ/ - /fˈaɪ̯ɜʀ/ <fˈaɪ̯ɜʀ>
@@ -588,7 +589,7 @@ xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
 xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents
 STAGE 2: OLD HIGH GERMAN
-hˈɑi̯lɑɣ > hˈei̯lɑɣ	/ɑi̯/ -> /ei̯/
+hˈɑi̯lɑɣ > hˈei̯lɑɣ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 hˈei̯lɑɣ > hˈei̯lɑɡ	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
 hˈei̯lɑɡ > hˈei̯leɡ	Unstressed vowels reduce to /e/
@@ -603,7 +604,7 @@ xˈɑi̯mɑz > xˈɑi̯mɑ	Loss of word final /-z/ suffix
 xˈɑi̯mɑ > xˈɑi̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents
 STAGE 2: OLD HIGH GERMAN
-hˈɑi̯m > hˈei̯m	/ɑi̯/ -> /ei̯/
+hˈɑi̯m > hˈei̯m	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 hˈei̯m		Final form
 
 "hot_1": /xˈɑi̯tɑz/ <haitaz>
@@ -614,7 +615,7 @@ xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
 xˈɑi̯tɑ > xˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents
 STAGE 2: OLD HIGH GERMAN
-hˈɑi̯t > hˈei̯t	/ɑi̯/ -> /ei̯/
+hˈɑi̯t > hˈei̯t	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 hˈei̯t > hˈei̯s̻	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
 hˈei̯s̻ > hˈei̯s	/s̻/ merged with /s/
@@ -760,14 +761,16 @@ hˈorn > hˈoʀn	/r/ -> /ʀ/
 hˈoʀn		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Yiddish: */hˈoːs/ - /hˈɔɪ̯z/ <הויז>
+	>Yiddish: */hˈuo̯s/ - /hˈɔɪ̯z/ <הויז>
 xˈuːsɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈuːsɑ̃ > xˈoːsɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 xˈoːsɑ̃ > xˈoːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈoːs > hˈoːs	/x/ -> /h/ except before obstruents
-hˈoːs		Final form
+STAGE 3: OLD HIGH GERMAN
+hˈoːs > hˈuo̯s	Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/
+hˈuo̯s		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
 	>Yiddish: */vˈas/ - /vˈɔs/ <וואָס>
@@ -1088,7 +1091,7 @@ rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
 rˈɑu̯ðɑ > rˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯d > rˈou̯d	/ɑu̯/ -> /ou̯/
+rˈɑu̯d > rˈou̯d	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 rˈou̯d > rˈou̯t	High German consonant shift: /d/ -> /t/
 STAGE 3: EARLY NEW HIGH GERMAN
 rˈou̯t > rˈau̯t	/ou̯/ -> /au̯/
@@ -1101,7 +1104,7 @@ rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-z/ suffix
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯ki > rˈou̯ki	/ɑu̯/ -> /ou̯/
+rˈɑu̯ki > rˈou̯ki	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 rˈou̯ki > rˈou̯xxi	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
 rˈou̯xxi > rˈou̯xxe	Unstressed vowels reduce to /e/
@@ -1232,18 +1235,18 @@ STAGE 4: MIDDLE HIGH GERMAN
 ʃlˈaːffen		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
-	>Yiddish: */ʃnˈei̯f/ - /ʃnˈɛɪ̯/ <ʃnˈɛɪ̯>
+	>Yiddish: */ʃnˈeːf/ - /ʃnˈɛɪ̯/ <ʃnˈɛɪ̯>
 snˈɑi̯wɑz		Etymon
 STAGE 1: WEST GERMANIC
 snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-z/ suffix
 snˈɑi̯wɑ > snˈɑi̯w	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-snˈɑi̯w > snˈei̯w	/ɑi̯/ -> /ei̯/
-snˈei̯w > ʃnˈei̯w	/s/ -> /ʃ/ before another consonant
+snˈɑi̯w > snˈeːw	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+snˈeːw > ʃnˈeːw	/s/ -> /ʃ/ before another consonant
 STAGE 3: EARLY NEW HIGH GERMAN
-ʃnˈei̯w > ʃnˈei̯v	/w/ -> /v/
-ʃnˈei̯v > ʃnˈei̯f	Final obstruent devoicing
-ʃnˈei̯f		Final form
+ʃnˈeːw > ʃnˈeːv	/w/ -> /v/
+ʃnˈeːv > ʃnˈeːf	Final obstruent devoicing
+ʃnˈeːf		Final form
 
 "stone_1": /stˈɑi̯nɑz/ <stainaz>
 	>Yiddish: */ʃtˈei̯n/ - /ʃtˈɛɪ̯n/ <ʃtˈɛɪ̯n>
@@ -1252,7 +1255,7 @@ STAGE 1: WEST GERMANIC
 stˈɑi̯nɑz > stˈɑi̯nɑ	Loss of word final /-z/ suffix
 stˈɑi̯nɑ > stˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-stˈɑi̯n > stˈei̯n	/ɑi̯/ -> /ei̯/
+stˈɑi̯n > stˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 stˈei̯n > ʃtˈei̯n	/s/ -> /ʃ/ before another consonant
 ʃtˈei̯n		Final form
 
@@ -1363,14 +1366,14 @@ tˈuŋɡɔ̃ː > ʦˈuŋɡɔ̃ː	High German consonant shift: /p, t/ -> /p͡f, �
 ʦˈuŋɡɔ̃ː		Final form
 
 "two_1": /twˈɑi̯/ <twai>
-	>Yiddish: */ʦvˈei̯/ - /ʦvˈɛɪ̯/ <ʦvˈɛɪ̯>
+	>Yiddish: */ʦvˈeː/ - /ʦvˈɛɪ̯/ <ʦvˈɛɪ̯>
 twˈɑi̯		Etymon
 STAGE 1: OLD HIGH GERMAN
-twˈɑi̯ > twˈei̯	/ɑi̯/ -> /ei̯/
-twˈei̯ > ʦwˈei̯	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+twˈɑi̯ > twˈeː	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+twˈeː > ʦwˈeː	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 2: EARLY NEW HIGH GERMAN
-ʦwˈei̯ > ʦvˈei̯	/w/ -> /v/
-ʦvˈei̯		Final form
+ʦwˈeː > ʦvˈeː	/w/ -> /v/
+ʦvˈeː		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
 	>Yiddish: */ˈon/ - /ˈɔɪ̯vn̩/ <ˈɔɪ̯vn̩>

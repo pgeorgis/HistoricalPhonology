@@ -553,11 +553,30 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
-    # /ɑu̯/ -> /ou̯/
-    word.sub('ɑu̯', 'ou̯')
+    # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
+    # /eu̯/ -> /io̯/ when not umlauted
+    word.modify_rule(
+        id='Germanic umlaut',
+        new_id='High German umlaut',
+        add_patterns=['(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))'],
+        add_repls=['iu̯']
+    )
+    word.sub('eu̯', 'io̯', description='/eu̯/ -> /io̯/ when not umlauted')
 
-    # /ɑi̯/ -> /ei̯/
-    word.sub('ɑi̯', 'ei̯')
+
+    # Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/
+    word.multisub(
+        patterns=['eː', 'oː'],
+        repls=['ie̯', 'uo̯'],
+        description='Long mid vowels diphthongize: /eː, oː/ -> /ie̯, uo̯/',
+    )
+
+    # /ɑi̯, ɑu̯/ -> /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
+    # /ɑi̯, ɑu̯/ -> /ei̯, ou̯/ elsewhere
+    word.multisub(
+        patterns=['ɑi̯(?=[rhw]|$)', 'ɑi̯', 'ɑu̯(?=[rhwθð]|$)', 'ɑu̯'], 
+        repls=['eː', 'ei̯', 'oː', 'ou̯'],
+        description='/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/')
 
     # High German consonant shift: Phase 1
     # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives 

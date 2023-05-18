@@ -38,7 +38,7 @@ STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯nɑ	Loss of word final /-z/ suffix
 ˈɑi̯nɑ > ˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ˈɑi̯n > ˈei̯n	/ɑi̯/ -> /ei̯/
+ˈɑi̯n > ˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈei̯n		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
@@ -71,7 +71,7 @@ STAGE 1: OLD HIGH GERMAN
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔː > ˈɑu̯ɣɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯ɣɔ > ˈou̯ɣɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 ˈou̯ɣɔ > ˈou̯ɡɔ	/β, ɣ/ -> /b, ɡ/ in all positions
 ˈou̯ɡɔ > ˈou̯kɔ	High German consonant shift: /b, ɡ/ -> /p, k/
 STAGE 3: MIDDLE HIGH GERMAN
@@ -84,7 +84,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔː > ˈɑu̯sɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯sɔ > ˈou̯sɔ	/ɑu̯/ -> /ou̯/
+ˈɑu̯sɔ > ˈou̯sɔ	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
 ˈou̯sɔ > ˈou̯se	Unstressed vowels reduce to /e/
 ˈou̯se > ˈou̯ze	Initial and intervocalic /s/ -> /z/
@@ -97,7 +97,7 @@ STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
 bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-bˈɑu̯m > bˈou̯m	/ɑu̯/ -> /ou̯/
+bˈɑu̯m > bˈou̯m	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 bˈou̯m > pˈou̯m	High German consonant shift: /b, ɡ/ -> /p, k/
 pˈou̯m		Final form
 
@@ -149,14 +149,15 @@ plˈɔːd > plˈɔːt	Final obstruent devoicing
 plˈɔːt		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
-	>Swiss German: */prˈeu̯ʃt/ - /b̥rˈuʃt/ <Bruscht>
+	>Swiss German: */prˈio̯ʃt/ - /b̥rˈuʃt/ <Bruscht>
 brˈeu̯stɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈeu̯stɑ̃ > brˈeu̯st	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-brˈeu̯st > prˈeu̯st	High German consonant shift: /b, ɡ/ -> /p, k/
-prˈeu̯st > prˈeu̯ʃt	/s/ -> /ʃ/ before another consonant
-prˈeu̯ʃt		Final form
+brˈeu̯st > brˈio̯st	/eu̯/ -> /io̯/ when not umlauted
+brˈio̯st > prˈio̯st	High German consonant shift: /b, ɡ/ -> /p, k/
+prˈio̯st > prˈio̯ʃt	/s/ -> /ʃ/ before another consonant
+prˈio̯ʃt		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Swiss German: */tˈɑk/ - /tˈɒːɡ̊/ <Taag>
@@ -264,24 +265,25 @@ fˈimf		Final form
 	>Swiss German: */flˈei̯ʃe/ - /flˈei̯ʃ/ <Fleisch>
 flˈɑi̯ski		Etymon
 STAGE 1: OLD HIGH GERMAN
-flˈɑi̯ski > flˈei̯ski	/ɑi̯/ -> /ei̯/
+flˈɑi̯ski > flˈei̯ski	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 flˈei̯ski > flˈei̯ʃi	/sk/ -> /ʃ/
 STAGE 2: MIDDLE HIGH GERMAN
 flˈei̯ʃi > flˈei̯ʃe	Unstressed vowels reduce to /e/
 flˈei̯ʃe		Final form
 
 "fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Swiss German: */flˈeu̯ken/ - /flˈyɡ̊ə/ <flüge>
+	>Swiss German: */flˈio̯ken/ - /flˈyɡ̊ə/ <flüge>
 ɸlˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸlˈeu̯ɣɑn > flˈeu̯ɣɑn	/ɸ/ -> /f/
 STAGE 2: OLD HIGH GERMAN
-flˈeu̯ɣɑn > flˈeu̯ɡɑn	/β, ɣ/ -> /b, ɡ/ in all positions
-flˈeu̯ɡɑn > flˈeu̯kɑn	High German consonant shift: /b, ɡ/ -> /p, k/
+flˈeu̯ɣɑn > flˈio̯ɣɑn	/eu̯/ -> /io̯/ when not umlauted
+flˈio̯ɣɑn > flˈio̯ɡɑn	/β, ɣ/ -> /b, ɡ/ in all positions
+flˈio̯ɡɑn > flˈio̯kɑn	High German consonant shift: /b, ɡ/ -> /p, k/
 STAGE 3: MIDDLE HIGH GERMAN
-flˈeu̯kɑn > flˈeu̯ken	Unstressed vowels reduce to /e/
-flˈeu̯ken		Final form
+flˈio̯kɑn > flˈio̯ken	Unstressed vowels reduce to /e/
+flˈio̯ken		Final form
 
 "fire_1": /ɸˈɔːr/ <fōr>
 	>Swiss German: */fˈɔːr/ - /fˈyːr/ <Füür>
@@ -639,7 +641,7 @@ rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
 rˈɑu̯ðɑ > rˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 rˈɑu̯ð > rˈɑu̯d	/ð/ -> /d/
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯d > rˈou̯d	/ɑu̯/ -> /ou̯/
+rˈɑu̯d > rˈou̯d	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 rˈou̯d > rˈou̯t	High German consonant shift: /d/ -> /t/
 rˈou̯t		Final form
 
@@ -649,7 +651,7 @@ rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-z/ suffix
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯ki > rˈou̯ki	/ɑu̯/ -> /ou̯/
+rˈɑu̯ki > rˈou̯ki	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 rˈou̯ki > rˈou̯xxi	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
 rˈou̯xxi > rˈou̯xxe	Unstressed vowels reduce to /e/
@@ -740,7 +742,7 @@ STAGE 1: WEST GERMANIC
 stˈɑi̯nɑz > stˈɑi̯nɑ	Loss of word final /-z/ suffix
 stˈɑi̯nɑ > stˈɑi̯n	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-stˈɑi̯n > stˈei̯n	/ɑi̯/ -> /ei̯/
+stˈɑi̯n > stˈei̯n	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
 stˈei̯n > ʃtˈei̯n	/s/ -> /ʃ/ before another consonant
 ʃtˈei̯n		Final form
 
@@ -785,14 +787,14 @@ tˈuŋɡɔ̃ː > ʦˈuŋɡɔ̃ː	High German consonant shift: /p, t/ -> /p͡f, �
 ʦˈuŋkɔ̃ː		Final form
 
 "two_1": /twˈɑi̯/ <twai>
-	>Swiss German: */ʦvˈei̯/ - /ʦʋˈøi̯/ <zwöi>
+	>Swiss German: */ʦvˈeː/ - /ʦʋˈøi̯/ <zwöi>
 twˈɑi̯		Etymon
 STAGE 1: OLD HIGH GERMAN
-twˈɑi̯ > twˈei̯	/ɑi̯/ -> /ei̯/
-twˈei̯ > ʦwˈei̯	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+twˈɑi̯ > twˈeː	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+twˈeː > ʦwˈeː	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 2: SWISS GERMAN
-ʦwˈei̯ > ʦvˈei̯	/w/ -> /v/
-ʦvˈei̯		Final form
+ʦwˈeː > ʦvˈeː	/w/ -> /v/
+ʦvˈeː		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Swiss German: */vˈɑrm/ - /ʋˈɒrm/ <warm>

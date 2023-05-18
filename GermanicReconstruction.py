@@ -262,6 +262,13 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /ɣ/ -> /ɡ/ in all positions, ~10th century
     word.sub('ɣ', 'ɡ')
 
+    # /β/ merged with /v/ intervocalically, /f/ elsewhere
+    word.multisub(
+        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}])', r'^[fβv]', rf'[fβv](?=$|[{consonants}])'],
+        repls=[r'\1v', 'f', 'f'],
+        description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
+    )
+
     # /ʝ/ -> /j/
     word.sub('ʝ', 'j')
 
@@ -269,6 +276,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
+
+    # Lengthening of stressed short vowels in open syllables
+    word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
 
     # Diphthong smoothing
     word.multisub(
@@ -278,7 +288,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     )
 
     # Middle English stressed vowel changes
-    word.sub('ˈæː', 'ˈɑː', description='Stressed /æː/ -> /ɑː/')
+    word.sub('ˈæː', 'ˈɛː', description='Stressed /æː/ -> /ɛː/')
     word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/')
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ -> /i(ː)/')
@@ -291,6 +301,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
     if word.pos in 'VERB':
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
+
 
     # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')

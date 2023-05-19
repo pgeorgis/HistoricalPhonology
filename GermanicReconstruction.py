@@ -123,8 +123,8 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
 
-    # Loss of word-final /z/
-    word.sub(fr'(z|(?<=[pfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
+    # Loss of word-final /z/ suffix
+    word.sub(fr'(z|(?<=[pfɸθk])s)$', '', description='Loss of word final /-z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # (unsure) /ɔ̃ː/ suffix -> /ɑ/
@@ -523,11 +523,15 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     )
 
     # Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+    # Diphthong /ei̯/ remains and merges with /ɛi̯/ in certain cases (before velars + /l/?): <eik>, <eigen>, <heilig>
     word.multisub(
-        patterns=['ei̯', 'ou̯', 'uo̯'],
+        patterns=['ei̯(?![kɡɣxɫl])', 'ou̯', 'uo̯'],
         repls=['eː', 'oː', 'uː'],
         description='Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/'
     )
+
+    # /ei̯/ -> /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
+    word.sub('ei̯', 'ɛi̯', description='/ei̯/ -> /ɛi̯/ elsewhere')
 
     # /uː/ -> /yː/ before /r/
     word.sub('uːr', 'yːr', description='/uː/ -> /yː/ before /r/')

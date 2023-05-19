@@ -1,4 +1,4 @@
-Low Saxon: 6.8% [8/117] (average 3.9 changes)
+Low Saxon: 7.7% [9/117] (average 3.9 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Low Saxon: */kʰˈæːsi/ - /kʰˈeɪ̯s/ <Kees>
@@ -27,15 +27,6 @@ kʰˈirik		Final form
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
 ˈɑxtɔu̯		Final form
-
-"oak_1": /ˈɑi̯ks/ <aiks>
-	>Low Saxon: */ˈeɪ̯ks/ - /ˈeɪ̯k/ <Eek>
-ˈɑi̯ks		Etymon
-STAGE 1: OLD SAXON
-ˈɑi̯ks > ˈeːks	/ɑi̯, ɑu̯/ -> /eː, oː/
-STAGE 2: MODERN LOW GERMAN
-ˈeːks > ˈeɪ̯ks	/eː, oː/ -> /eɪ̯, ɔʊ̯/
-ˈeɪ̯ks		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
 	>Low Saxon: */ˈæjj/ - /ˈaɪ̯/ <Ei>
@@ -624,9 +615,11 @@ mˈænniskɑ > mˈænnisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈænnisk		Final form
 
 "milk_1": /mˈeluks/ <meluks>
-	>Low Saxon: */mˈeluks/ - /mˈɛɫk/ <Melk>
+	>Low Saxon: */mˈeluk/ - /mˈɛɫk/ <Melk>
 mˈeluks		Etymon
-mˈeluks		Final form
+STAGE 1: WEST GERMANIC
+mˈeluks > mˈeluk	Loss of word final /-z/ suffix
+mˈeluk		Final form
 
 "moon_1": /mˈɛːnɔː/ <mēnô>
 	>Low Saxon: */mˈaːnɑ/ - /mˈaːn/ <Maan>
@@ -967,6 +960,17 @@ STAGE 2: WEST GERMANIC
 STAGE 3: OLD SAXON
 θˈorn > dˈorn	/θ/ -> /d/
 dˈorn		Final form
+
+"oak_1": /ˈɑi̯ks/ <aiks>
+	>Low Saxon: /ˈeɪ̯k/ <Eek> (3 changes)
+ˈɑi̯ks		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑi̯ks > ˈɑi̯k	Loss of word final /-z/ suffix
+STAGE 2: OLD SAXON
+ˈɑi̯k > ˈeːk	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 3: MODERN LOW GERMAN
+ˈeːk > ˈeɪ̯k	/eː, oː/ -> /eɪ̯, ɔʊ̯/
+ˈeɪ̯k		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Low Saxon: /ˈeɪ̯n/ <een> (4 changes)

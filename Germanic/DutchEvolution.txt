@@ -1,4 +1,4 @@
-Dutch: 52.0% [79/152] (average 6.5 changes)
+Dutch: 53.3% [81/152] (average 6.6 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -41,14 +41,6 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: DUTCH
 ˈɑxtɔu̯ > ˈɑχtɔu̯	/ɣ, x/ merged to /χ/
 ˈɑχtɔu̯		Final form
-
-"oak_1": /ˈɑi̯ks/ <aiks>
-	>Dutch: */ˈeːks/ - /ˈɛi̯k/ <eik>
-ˈɑi̯ks		Etymon
-STAGE 1: OLD DUTCH
-ˈɑi̯ks > ˈei̯ks	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
-ˈei̯ks > ˈeːks	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-ˈeːks		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
 	>Dutch: */ˈæːj/ - /ˈɛi̯/ <ei>
@@ -350,25 +342,6 @@ STAGE 5: DUTCH
 ɣɾˈøːn > χɾˈøːn	/ɣ, x/ merged to /χ/
 χɾˈøːn		Final form
 
-"holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Dutch: */ɦˈeːɫəχ/ - /ɦˈɛi̯ɫəχ/ <heilig>
-xˈɑi̯lɑɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
-xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents
-STAGE 2: OLD DUTCH
-hˈɑi̯lɑɣ > hˈei̯lɑɣ	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
-hˈei̯lɑɣ > hˈeːlɑɣ	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-hˈeːlɑɣ > hˈeːlɑx	Final obstruent devoicing
-STAGE 3: MIDDLE DUTCH
-hˈeːlɑx > ɦˈeːlɑx	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-ɦˈeːlɑx > ɦˈeːləx	Unstressed vowels reduce to /ə/
-ɦˈeːləx > ɦˈeːɫəx	/l/ darkens to /ɫ/ everywhere
-STAGE 4: DUTCH
-ɦˈeːɫəx > ɦˈeːɫəχ	/ɣ, x/ merged to /χ/
-ɦˈeːɫəχ		Final form
-
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
 	>Dutch: */ɦˈoːvət/ - /ɦˈoːft/ <hoofd>
 xˈɑu̯βuðɑ̃		Etymon
@@ -642,15 +615,17 @@ mˈæːr > mˈæːɾ	/r/ -> /ɾ/
 mˈæːɾ		Final form
 
 "milk_1": /mˈeluks/ <meluks>
-	>Dutch: */mˈeːɫəks/ - /mˈɛɫk/ <melk>
+	>Dutch: */mˈeːɫək/ - /mˈɛɫk/ <melk>
 mˈeluks		Etymon
-STAGE 1: OLD DUTCH
-mˈeluks > mˈeloks	Short /u/ lowered to /o/
-STAGE 2: MIDDLE DUTCH
-mˈeloks > mˈeləks	Unstressed vowels reduce to /ə/
-mˈeləks > mˈeɫəks	/l/ darkens to /ɫ/ everywhere
-mˈeɫəks > mˈeːɫəks	Short vowels in stressed open syllables become long
-mˈeːɫəks		Final form
+STAGE 1: WEST GERMANIC
+mˈeluks > mˈeluk	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+mˈeluk > mˈelok	Short /u/ lowered to /o/
+STAGE 3: MIDDLE DUTCH
+mˈelok > mˈelək	Unstressed vowels reduce to /ə/
+mˈelək > mˈeɫək	/l/ darkens to /ɫ/ everywhere
+mˈeɫək > mˈeːɫək	Short vowels in stressed open syllables become long
+mˈeːɫək		Final form
 
 "fingernail_1": /nˈɑɣlɑz/ <naglaz>
 	>Dutch: */nˈɑːχəɫ/ - /nˈaːχəɫ/ <nagel>
@@ -782,23 +757,23 @@ zˈæɣən > zˈæχən	/ɣ, x/ merged to /χ/
 zˈæχən		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
-	>Dutch: */zˈeːχ/ - /zˈeː/ <zee>
+	>Dutch: */zˈɛi̯χ/ - /zˈeː/ <zee>
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-z/ suffix
 STAGE 2: OLD DUTCH
 sˈɑi̯wi > sˈɑi̯ɣi	Intervocalic /w/ becomes /ɣ/
 sˈɑi̯ɣi > sˈei̯ɣi	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
-sˈei̯ɣi > sˈeːɣi	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-sˈeːɣi > sˈeːɣe	Unstressed short /i/ merged with /e/
+sˈei̯ɣi > sˈɛi̯ɣi	/ei̯/ -> /ɛi̯/ elsewhere
+sˈɛi̯ɣi > sˈɛi̯ɣe	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-sˈeːɣe > zˈeːɣe	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-zˈeːɣe > zˈeːɣə	Unstressed vowels reduce to /ə/
-zˈeːɣə > zˈeːɣ	Final /ə/ is dropped
-zˈeːɣ > zˈeːx	Final obstruent devoicing
+sˈɛi̯ɣe > zˈɛi̯ɣe	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zˈɛi̯ɣe > zˈɛi̯ɣə	Unstressed vowels reduce to /ə/
+zˈɛi̯ɣə > zˈɛi̯ɣ	Final /ə/ is dropped
+zˈɛi̯ɣ > zˈɛi̯x	Final obstruent devoicing
 STAGE 4: DUTCH
-zˈeːx > zˈeːχ	/ɣ, x/ merged to /χ/
-zˈeːχ		Final form
+zˈɛi̯x > zˈɛi̯χ	/ɣ, x/ merged to /χ/
+zˈɛi̯χ		Final form
 
 "sand_1": /sˈɑmdɑz/ <samdaz>
 	>Dutch: */zˈɑmt/ - /zˈɑnt/ <zand>
@@ -1065,6 +1040,16 @@ STAGE 4: DUTCH
 dˈonr > dˈonɾ	/r/ -> /ɾ/
 dˈonɾ > dˈɔnɾ	Short high and mid vowels laxen and/or lower
 dˈɔnɾ		Final form
+
+"oak_1": /ˈɑi̯ks/ <aiks>
+	>Dutch: /ˈɛi̯k/ <eik> (3 changes)
+ˈɑi̯ks		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑi̯ks > ˈɑi̯k	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+ˈɑi̯k > ˈei̯k	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+ˈei̯k > ˈɛi̯k	/ei̯/ -> /ɛi̯/ elsewhere
+ˈɛi̯k		Final form
 
 "one_1": /ˈɑi̯nɑz/ <ainaz>
 	>Dutch: /ˈeːn/ <één> (4 changes)
@@ -1493,6 +1478,25 @@ STAGE 5: DUTCH
 ɣˈou̯t > ɣˈɑu̯t	/ou̯/ -> /ɑu̯/
 ɣˈɑu̯t > χˈɑu̯t	/ɣ, x/ merged to /χ/
 χˈɑu̯t		Final form
+
+"holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
+	>Dutch: /ɦˈɛi̯ɫəχ/ <heilig> (10 changes)
+xˈɑi̯lɑɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
+xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents
+STAGE 2: OLD DUTCH
+hˈɑi̯lɑɣ > hˈei̯lɑɣ	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+hˈei̯lɑɣ > hˈɛi̯lɑɣ	/ei̯/ -> /ɛi̯/ elsewhere
+hˈɛi̯lɑɣ > hˈɛi̯lɑx	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+hˈɛi̯lɑx > ɦˈɛi̯lɑx	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ɦˈɛi̯lɑx > ɦˈɛi̯ləx	Unstressed vowels reduce to /ə/
+ɦˈɛi̯ləx > ɦˈɛi̯ɫəx	/l/ darkens to /ɫ/ everywhere
+STAGE 4: DUTCH
+ɦˈɛi̯ɫəx > ɦˈɛi̯ɫəχ	/ɣ, x/ merged to /χ/
+ɦˈɛi̯ɫəχ		Final form
 
 "home_1": /xˈɑi̯mɑz/ <haimaz>
 	>Dutch: /ɦˈeːm/ <heem> (6 changes)

@@ -2,7 +2,7 @@ from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict
-from phonTransforms import vowels, consonants, obstruents, fricative, nasals
+from phonTransforms import vowels, consonants, obstruents, fricative, nasals, liquids
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 
@@ -482,6 +482,13 @@ def toScots(word, pos='', regions=[], **kwargs):
 
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
+
+    # Break up illegal consonant clusters at end of words (which vowel?)
+    word.add_illegal_sequence(fr'([{obstruents}])([{liquids+nasals}])$', 
+                              r'\1ɑ\2', 
+                              description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
+                              immediate=True
+                              )
 
     # /β/ -> /v/
     word.sub('β', 'v')

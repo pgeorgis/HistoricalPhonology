@@ -1,4 +1,4 @@
-Dutch: 53.3% [81/152] (average 6.6 changes)
+Dutch: 54.6% [83/152] (average 6.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -281,20 +281,6 @@ vɫˈeu̯ɣ > vɫˈeu̯x	Final obstruent devoicing
 STAGE 3: DUTCH
 vɫˈeu̯x > vɫˈeu̯χ	/ɣ, x/ merged to /χ/
 vɫˈeu̯χ		Final form
-
-"foot_1": /ɸˈɔːts/ <fōts>
-	>Dutch: */vˈuts/ - /vˈut/ <voet>
-ɸˈɔːts		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
-STAGE 2: OLD DUTCH
-fˈɔːts > fˈuo̯ts	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-fˈuo̯ts > fˈuːts	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
-STAGE 3: MIDDLE DUTCH
-fˈuːts > vˈuːts	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-STAGE 4: DUTCH
-vˈuːts > vˈuts	Long high vowels shorten: /iː, uː/ -> /i, u/
-vˈuts		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Dutch: */χˈeːʋən/ - /χˈeːvən/ <geven>
@@ -642,13 +628,6 @@ nˈɑɣəɫ > nˈɑːɣəɫ	Short vowels in stressed open syllables become long
 STAGE 4: DUTCH
 nˈɑːɣəɫ > nˈɑːχəɫ	/ɣ, x/ merged to /χ/
 nˈɑːχəɫ		Final form
-
-"night_1": /nˈɑxts/ <nahts>
-	>Dutch: */nˈɑχts/ - /nˈɑχt/ <nacht>
-nˈɑxts		Etymon
-STAGE 1: DUTCH
-nˈɑxts > nˈɑχts	/ɣ, x/ merged to /χ/
-nˈɑχts		Final form
 
 "naked_1": /nˈɑkʷɑðɑz/ <nakwadaz>
 	>Dutch: */nˈɑːkʷət/ - /nˈaːkt/ <naakt>
@@ -1358,6 +1337,21 @@ STAGE 4: DUTCH
 vˈyːr > vˈyːɾ	/r/ -> /ɾ/
 vˈyːɾ		Final form
 
+"foot_1": /ɸˈɔːts/ <fōts>
+	>Dutch: /vˈut/ <voet> (6 changes)
+ɸˈɔːts		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɔːts > ɸˈɔːt	Loss of word final /-z/ suffix
+ɸˈɔːt > fˈɔːt	/ɸ/ -> /f/
+STAGE 2: OLD DUTCH
+fˈɔːt > fˈuo̯t	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+fˈuo̯t > fˈuːt	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+STAGE 3: MIDDLE DUTCH
+fˈuːt > vˈuːt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+STAGE 4: DUTCH
+vˈuːt > vˈut	Long high vowels shorten: /iː, uː/ -> /i, u/
+vˈut		Final form
+
 "bird_2": /ɸˈuɣlɑz/ <fuglaz>
 	>Dutch: /vˈoːχəɫ/ <vogel> (10 changes)
 ɸˈuɣlɑz		Etymon
@@ -1775,6 +1769,15 @@ STAGE 1: OLD DUTCH
 mˈuːs > mˈyːs	/uː/ -> /yː/
 mˈyːs > mˈœy̯s	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 mˈœy̯s		Final form
+
+"night_1": /nˈɑxts/ <nahts>
+	>Dutch: /nˈɑχt/ <nacht> (2 changes)
+nˈɑxts		Etymon
+STAGE 1: WEST GERMANIC
+nˈɑxts > nˈɑxt	Loss of word final /-z/ suffix
+STAGE 2: DUTCH
+nˈɑxt > nˈɑχt	/ɣ, x/ merged to /χ/
+nˈɑχt		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Dutch: /nˈeːχən/ <negen> (5 changes)

@@ -588,17 +588,20 @@ fˈuə̯ʀ > fˈuə̯	Postvocalic /ʀ/ is lost, lengthens preceding vowel
 fˈuə̯		Final form
 
 "foot_1": /ɸˈɔːts/ <fōts>
-	>Luxembourgish: */fˈuə̯ts/ - /fˈɜʊ̯s/ <Fouss>
+	>Luxembourgish: */fˈuə̯s/ - /fˈɜʊ̯s/ <Fouss>
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
-ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
+ɸˈɔːts > ɸˈɔːt	Loss of word final /-z/ suffix
+ɸˈɔːt > fˈɔːt	/ɸ/ -> /f/
 STAGE 2: OLD HIGH GERMAN
-fˈɔːts > fˈuo̯ts	Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
+fˈɔːt > fˈuo̯t	Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
+fˈuo̯t > fˈuo̯s̻	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
-fˈuo̯ts > fˈue̯ts	Unstressed vowels reduce to /e/
+fˈuo̯s̻ > fˈue̯s̻	Unstressed vowels reduce to /e/
+fˈue̯s̻ > fˈue̯s	/s̻/ merged with /s/
 STAGE 4: EARLY NEW HIGH GERMAN
-fˈue̯ts > fˈuə̯ts	Unstressed /e/ reduces to /ə/
-fˈuə̯ts		Final form
+fˈue̯s > fˈuə̯s	Unstressed /e/ reduces to /ə/
+fˈuə̯s		Final form
 
 "bird_2": /ɸˈuɣlɑz/ <fuglaz>
 	>Luxembourgish: */fˈɔɡl/ - /fˈul/ <Vull>
@@ -1254,9 +1257,11 @@ nˈɑɣl > nˈɑɡl	/β, ɣ/ -> /b, ɡ/ in all positions
 nˈɑɡl		Final form
 
 "night_1": /nˈɑxts/ <nahts>
-	>Luxembourgish: */nˈɑxts/ - /nˈuə̯ɕt/ <Nuecht>
+	>Luxembourgish: */nˈɑxt/ - /nˈuə̯ɕt/ <Nuecht>
 nˈɑxts		Etymon
-nˈɑxts		Final form
+STAGE 1: WEST GERMANIC
+nˈɑxts > nˈɑxt	Loss of word final /-z/ suffix
+nˈɑxt		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
 	>Luxembourgish: */nˈɑːmə/ - /nˈum/ <Numm>

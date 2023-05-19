@@ -1,4 +1,4 @@
-German: 36.4% [56/154] (average 7.4 changes)
+German: 37.7% [58/154] (average 7.3 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>German: */kʰˈæːzə/ - /kʰˈɛːzə/ <Käse>
@@ -372,21 +372,6 @@ fˈuə̯ʀ > fˈuːʀ	Monophthongization of the high centering diphthongs /iə̯
 fˈuːʀ > fˈuːʁ	/ʀ/ -> /ʁ/
 fˈuːʁ > fˈuːɐ̯	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 fˈuːɐ̯		Final form
-
-"foot_1": /ɸˈɔːts/ <fōts>
-	>German: */fˈuːts/ - /fˈuːs/ <Fuß>
-ɸˈɔːts		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈɔːts > fˈɔːts	/ɸ/ -> /f/
-STAGE 2: OLD HIGH GERMAN
-fˈɔːts > fˈuo̯ts	Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
-STAGE 3: MIDDLE HIGH GERMAN
-fˈuo̯ts > fˈue̯ts	Unstressed vowels reduce to /e/
-STAGE 4: EARLY NEW HIGH GERMAN
-fˈue̯ts > fˈuə̯ts	Unstressed /e/ reduces to /ə/
-STAGE 5: STANDARD GERMAN
-fˈuə̯ts > fˈuːts	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
-fˈuːts		Final form
 
 "bird_2": /ɸˈuɣlɑz/ <fuglaz>
 	>German: */fˈɔɡl/ - /fˈoːɡl̩/ <Vogel>
@@ -884,13 +869,6 @@ nˈɑɣl > nˈɑɡl	/β, ɣ/ -> /b, ɡ/ in all positions
 STAGE 3: STANDARD GERMAN
 nˈɑɡl > nˈaɡl	/ɑ/ -> /a/
 nˈaɡl		Final form
-
-"night_1": /nˈɑxts/ <nahts>
-	>German: */nˈaxts/ - /nˈaxt/ <Nacht>
-nˈɑxts		Etymon
-STAGE 1: STANDARD GERMAN
-nˈɑxts > nˈaxts	/ɑ/ -> /a/
-nˈaxts		Final form
 
 "naked_1": /nˈɑkʷɑðɑz/ <nakwadaz>
 	>German: */nˈaːkʷət/ - /nˈakt/ <nackt>
@@ -1844,6 +1822,24 @@ STAGE 5: STANDARD GERMAN
 flˈiə̯ɡə > flˈiːɡə	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
 flˈiːɡə		Final form
 
+"foot_1": /ɸˈɔːts/ <fōts>
+	>German: /fˈuːs/ <Fuß> (8 changes)
+ɸˈɔːts		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɔːts > ɸˈɔːt	Loss of word final /-z/ suffix
+ɸˈɔːt > fˈɔːt	/ɸ/ -> /f/
+STAGE 2: OLD HIGH GERMAN
+fˈɔːt > fˈuo̯t	Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
+fˈuo̯t > fˈuo̯s̻	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+fˈuo̯s̻ > fˈue̯s̻	Unstressed vowels reduce to /e/
+fˈue̯s̻ > fˈue̯s	/s̻/ merged with /s/
+STAGE 4: EARLY NEW HIGH GERMAN
+fˈue̯s > fˈuə̯s	Unstressed /e/ reduces to /ə/
+STAGE 5: STANDARD GERMAN
+fˈuə̯s > fˈuːs	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
+fˈuːs		Final form
+
 "full_1": /ɸˈullɑz/ <fullaz>
 	>German: /fˈɔl/ <voll> (6 changes)
 ɸˈullɑz		Etymon
@@ -2136,6 +2132,15 @@ mˈuːs		Etymon
 STAGE 1: STANDARD GERMAN
 mˈuːs > mˈaʊ̯s	Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
 mˈaʊ̯s		Final form
+
+"night_1": /nˈɑxts/ <nahts>
+	>German: /nˈaxt/ <Nacht> (2 changes)
+nˈɑxts		Etymon
+STAGE 1: WEST GERMANIC
+nˈɑxts > nˈɑxt	Loss of word final /-z/ suffix
+STAGE 2: STANDARD GERMAN
+nˈɑxt > nˈaxt	/ɑ/ -> /a/
+nˈaxt		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
 	>German: /nˈaːmə/ <Name> (6 changes)

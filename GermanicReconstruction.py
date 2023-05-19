@@ -124,7 +124,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
 
     # Loss of word-final /z/ suffix
-    word.sub(fr'(z|(?<=[pfɸθk])s)$', '', description='Loss of word final /-z/ suffix')
+    word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # (unsure) /ɔ̃ː/ suffix -> /ɑ/

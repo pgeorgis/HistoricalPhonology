@@ -578,6 +578,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/'
     )
 
+    # /ɛ/ -> /ɛi̯/ before /n/ plus another consonant, e.g. <einde>
+    word.sub(fr'ɛ(?=n[{consonants}])', 'ɛi̯', description='/ɛ/ -> /ɛi̯/ before /n/ plus another consonant')
+
     # Dental fricatives /θ, ð/ merged with /d/, geminate /θθ/ becomes /ss/
     word.sub('θθ', 'ss')
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')

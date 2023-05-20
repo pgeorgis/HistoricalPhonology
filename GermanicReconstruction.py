@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict
+from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict, countMorae
 from phonTransforms import vowels, consonants, obstruents, fricative, nasals, liquids, velar
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
@@ -211,7 +211,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     #     word.sub(rf'([ptklns])[{vowels}]ʀ$', r'\1ʀ', description='Loss of vowels in inflectional endings between certain consonants and /ʀ/')
     # Most short unstressed vowels are lost (exceptions: verbal infinitive -a)
     if word.pos != 'VERB':
-        word.sub(rf'(?<!ˈ)[{vowels}](?!̃?[ː̯])', '', description='Most short unstressed vowels are lost')
+        word.sub(rf'(?<!ˈ)[{vowels}](?!̃?[ː̯]|.̯)', '', description='Most short unstressed vowels are lost')
 
     # Assimilation or elision of inflectional /ʀ/
     if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
@@ -230,7 +230,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Danish')
 
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
-    word.sub('(ɑː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
+    word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
     
     word.sub('θ', 't') # c. 1300s
@@ -246,11 +246,48 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Danish consonant shift: /p, t, k/ following long stressed vowels become voiced'
     )
 
+    # Emergence of stød by 16th century (possibly as early as 1300s)
+
+    # Heavy stressed syllables with sonorant or semivowel in coda: /r, j, v, m, n, ŋ, l, ð/
+    # def stød(form):
+    #     syllables = syllabify(form)
+    #     #nMorae = [countMorae(syllables[i].syl, codaMora=True) for i in syllables]
+    #     stød_syls = []
+    #     #for syl, morae in zip(syllables, nMorae):
+    #     for syl in syllables:
+    #         syl_form = syllables[syl].syl
+    #         #if morae >= 3:
+    #         # Heavy syllables according to stød: CVV (long vowel), VC with sonorant coda (including diphthongs)
+    #             stød_syl = re.sub(rf'(ˈ[{vowels}])ː([{vowels}]̯)?(?=[mnŋlrjwvð])', r'\1\2ˀ', syl_form)
+    #             stød_syl = re.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?(?=[mnŋlrjwvð])', r'\1\2ˀ', stød_syl)
+    #             stød_syls.append(stød_syl)
+    #         else:
+    #             stød_syls.append(syl_form)
+        
+    #     return ''.join(stød_syls)
+    
+    # word.transform(stød, description='Heavy stressed syllables develop stød')
+
+    # Heavy syllables according to stød:
+    # - (C)VVC : long vowel or diphthong with any coda
+    # - (C)VS : short vowel with sonorant coda
+    word.multisub(
+        patterns=[rf'(ˈ[{vowels}])ː([{consonants}]|[{vowels}]̯)',
+                  rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])',
+                  ],
+        repls=[r'\1ˀ\2', r'\1ˀ\2'],
+        syl_type='ALL',
+        description='Heavy stressed syllables develop stød'
+    )
+
     # Postvocalic /d/ lenited to /ð/
-    word.sub(rf'([{vowels}][ː̯̃]?)d', r'\1ð', description='Postvocalic /d/ lenited to /ð/')
+    word.sub(rf'([{vowels}][ː̯̃ˀ]?)d', r'\1ð', description='Postvocalic /d/ lenited to /ð/')
 
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
+
+    # Most unstressed vowels reduced to schwa
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
 
     word.set_stage('Modern Danish')
 
@@ -268,7 +305,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525
 
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
-    word.sub('(ɑː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
+    word.sub('([ɒɑ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
 
     # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/

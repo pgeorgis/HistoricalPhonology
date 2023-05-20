@@ -1,4 +1,4 @@
-Nynorsk Norwegian: 0.0% [0/146] (average 0 changes)
+Nynorsk Norwegian: 1.4% [2/146] (average 2.0 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Nynorsk Norwegian: */kˈirikɑ/ - /çˈʏɾçɑ/ <kyrkja>
@@ -8,11 +8,14 @@ kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
 kˈirikɑ		Final form
 
 "eight_1": /ˈɑxtɔːu̯/ <ahtōu>
-	>Nynorsk Norwegian: */ˈɑxtɔu̯/ - /ˈɔh͡tːə/ <åtte>
+	>Nynorsk Norwegian: */ˈɑtɔu̯/ - /ˈɔh͡tːə/ <åtte>
 ˈɑxtɔːu̯		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
-ˈɑxtɔu̯		Final form
+STAGE 2: PROTO-NORSE
+ˈɑxtɔu̯ > ˈɑhtɔu̯	/x/ -> /h/
+ˈɑhtɔu̯ > ˈɑtɔu̯	Loss of non-initial /h/
+ˈɑtɔu̯		Final form
 
 "oak_1": /ˈɑi̯ks/ <aiks>
 	>Nynorsk Norwegian: */ˈɑi̯ks/ - /ˈæɪ̯k/ <eik>
@@ -34,11 +37,12 @@ STAGE 1: PROTO-NORSE
 ˈɑi̯nɑr		Final form
 
 "egg_1": /ˈɑjjɑ̃/ <ajją>
-	>Nynorsk Norwegian: */ˈæjjɑ̃/ - /ˈɛɡː/ <egg>
+	>Nynorsk Norwegian: */ˈɛjj/ - /ˈɛɡː/ <egg>
 ˈɑjjɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ˈɑjjɑ̃ > ˈæjjɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-ˈæjjɑ̃		Final form
+STAGE 1: PROTO-NORSE
+ˈɑjjɑ̃ > ˈɑjj	Loss of  /-ɑ̃/ suffix
+ˈɑjj > ˈɛjj	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+ˈɛjj		Final form
 
 "all_1": /ˈɑllɑz/ <allaz>
 	>Nynorsk Norwegian: */ˈɑllɑr/ - /ˈɑlː/ <all>
@@ -74,29 +78,35 @@ STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔ		Final form
 
 "bone_1": /bˈɑi̯nɑ̃/ <bainą>
-	>Nynorsk Norwegian: */bˈɑi̯nɑ̃/ - /bˈæːɪ̯̯n/ <bein>
+	>Nynorsk Norwegian: */bˈɑi̯n/ - /bˈæːɪ̯̯n/ <bein>
 bˈɑi̯nɑ̃		Etymon
-bˈɑi̯nɑ̃		Final form
+STAGE 1: PROTO-NORSE
+bˈɑi̯nɑ̃ > bˈɑi̯n	Loss of  /-ɑ̃/ suffix
+bˈɑi̯n		Final form
 
 "child_1": /bˈɑrnɑ̃/ <barną>
-	>Nynorsk Norwegian: */bˈɑrnɑ̃/ - /bˈɑːɾn/ <barn>
+	>Nynorsk Norwegian: */bˈɑrn/ - /bˈɑːɾn/ <barn>
 bˈɑrnɑ̃		Etymon
-bˈɑrnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+bˈɑrnɑ̃ > bˈɑrn	Loss of  /-ɑ̃/ suffix
+bˈɑrn		Final form
 
 "better_1": /bˈɑtizɔː/ <batizô>
-	>Nynorsk Norwegian: */bˈætirɔ/ - /bˈeːtɾə/ <betre>
+	>Nynorsk Norwegian: */bˈɛtirɔ/ - /bˈeːtɾə/ <betre>
 bˈɑtizɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-bˈætizɔː > bˈætizɔ	Long vowels are shortened in unstressed syllables
+bˈɑtizɔː > bˈɑtizɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: PROTO-NORSE
-bˈætizɔ > bˈætirɔ	/z/ -> /r/
-bˈætirɔ		Final form
+bˈɑtizɔ > bˈɑtirɔ	/z/ -> /r/
+bˈɑtirɔ > bˈɛtirɔ	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+bˈɛtirɔ		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
-	>Nynorsk Norwegian: */bˈɑθɑ̃/ - /bˈɑːd/ <bad>
+	>Nynorsk Norwegian: */bˈɑθ/ - /bˈɑːd/ <bad>
 bˈɑθɑ̃		Etymon
-bˈɑθɑ̃		Final form
+STAGE 1: PROTO-NORSE
+bˈɑθɑ̃ > bˈɑθ	Loss of  /-ɑ̃/ suffix
+bˈɑθ		Final form
 
 "mountain_2": /bˈerɣɑz/ <bergaz>
 	>Nynorsk Norwegian: */bˈerɣɑr/ - /bˈæɾɡ/ <berg>
@@ -106,14 +116,18 @@ bˈerɣɑz > bˈerɣɑr	/z/ -> /r/
 bˈerɣɑr		Final form
 
 "bite_1": /bˈiːtɑnɑ̃/ <bītaną>
-	>Nynorsk Norwegian: */bˈiːtɑnɑ̃/ - /bˈiːtɑ/ <bita>
+	>Nynorsk Norwegian: */bˈiːtɑn/ - /bˈiːtɑ/ <bita>
 bˈiːtɑnɑ̃		Etymon
-bˈiːtɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of  /-ɑ̃/ suffix
+bˈiːtɑn		Final form
 
 "leaf_2": /blˈɑðɑ̃/ <bladą>
-	>Nynorsk Norwegian: */blˈɑðɑ̃/ - /blˈɑːd/ <blad>
+	>Nynorsk Norwegian: */blˈɑð/ - /blˈɑːd/ <blad>
 blˈɑðɑ̃		Etymon
-blˈɑðɑ̃		Final form
+STAGE 1: PROTO-NORSE
+blˈɑðɑ̃ > blˈɑð	Loss of  /-ɑ̃/ suffix
+blˈɑð		Final form
 
 "flower_1": /blˈɔːmɔː/ <blōmô>
 	>Nynorsk Norwegian: */blˈɔːmɔ/ - /blˈuːm/ <blom>
@@ -123,14 +137,18 @@ blˈɔːmɔː > blˈɔːmɔ	Long vowels are shortened in unstressed syllables
 blˈɔːmɔ		Final form
 
 "blood_1": /blˈɔːθɑ̃/ <blōþą>
-	>Nynorsk Norwegian: */blˈɔːθɑ̃/ - /blˈuː/ <blod>
+	>Nynorsk Norwegian: */blˈɔːθ/ - /blˈuː/ <blod>
 blˈɔːθɑ̃		Etymon
-blˈɔːθɑ̃		Final form
+STAGE 1: PROTO-NORSE
+blˈɔːθɑ̃ > blˈɔːθ	Loss of  /-ɑ̃/ suffix
+blˈɔːθ		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
-	>Nynorsk Norwegian: */brˈeu̯stɑ̃/ - /bɾˈʏst/ <bryst>
+	>Nynorsk Norwegian: */brˈeu̯st/ - /bɾˈʏst/ <bryst>
 brˈeu̯stɑ̃		Etymon
-brˈeu̯stɑ̃		Final form
+STAGE 1: PROTO-NORSE
+brˈeu̯stɑ̃ > brˈeu̯st	Loss of  /-ɑ̃/ suffix
+brˈeu̯st		Final form
 
 "brother_1": /brˈɔːθɛːr/ <brōþēr>
 	>Nynorsk Norwegian: */brˈɔːθɛr/ - /bɾˈuːdəɾ~bɾˈuːɾ/ <broder~bror>
@@ -142,8 +160,8 @@ brˈɔːθɛr		Final form
 "bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
 	>Nynorsk Norwegian: */brˈyɣjɔ̃ː/ - /bɾˈʏɡːə/ <brygge>
 brˈuɣjɔ̃ː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 1: PROTO-NORSE
+brˈuɣjɔ̃ː > brˈyɣjɔ̃ː	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
 brˈyɣjɔ̃ː		Final form
 
 "day_1": /dˈɑɣɑz/ <dagaz>
@@ -154,24 +172,30 @@ dˈɑɣɑz > dˈɑɣɑr	/z/ -> /r/
 dˈɑɣɑr		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
-	>Nynorsk Norwegian: */dˈeu̯rɑ̃/ - /dˈyːɾ/ <dyr>
+	>Nynorsk Norwegian: */dˈeu̯r/ - /dˈyːɾ/ <dyr>
 dˈeu̯zɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 dˈeu̯zɑ̃ > dˈeu̯rɑ̃	/z/ -> /r/
-dˈeu̯rɑ̃		Final form
+dˈeu̯rɑ̃ > dˈeu̯r	Loss of  /-ɑ̃/ suffix
+dˈeu̯r		Final form
 
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>Nynorsk Norwegian: */drˈiŋkɑnɑ̃/ - /dɾˈɪkːa/ <drikka>
+	>Nynorsk Norwegian: */drˈiŋkɑn/ - /dɾˈɪkːa/ <drikka>
 drˈiŋkɑnɑ̃		Etymon
-drˈiŋkɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of  /-ɑ̃/ suffix
+drˈiŋkɑn		Final form
 
 "daughter_1": /dˈuxtɛːr/ <duhtēr>
-	>Nynorsk Norwegian: */dˈoxtɛr/ - /dˈɔtːəɾ/ <datter>
+	>Nynorsk Norwegian: */dˈotɛr/ - /dˈɔtːəɾ/ <datter>
 dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 dˈoxtɛːr > dˈoxtɛr	Long vowels are shortened in unstressed syllables
-dˈoxtɛr		Final form
+STAGE 2: PROTO-NORSE
+dˈoxtɛr > dˈohtɛr	/x/ -> /h/
+dˈohtɛr > dˈotɛr	Loss of non-initial /h/
+dˈotɛr		Final form
 
 "I_1": /ˈek/ <ek>
 	>Nynorsk Norwegian: */ˈek/ - /ˈeːɡ/ <eg>
@@ -186,9 +210,11 @@ STAGE 1: NORTHWEST GERMANIC
 ˈerθɔ		Final form
 
 "eat_1": /ˈetɑnɑ̃/ <etaną>
-	>Nynorsk Norwegian: */ˈetɑnɑ̃/ - /ˈeːtɑ/ <eta>
+	>Nynorsk Norwegian: */ˈetɑn/ - /ˈeːtɑ/ <eta>
 ˈetɑnɑ̃		Etymon
-ˈetɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+ˈetɑnɑ̃ > ˈetɑn	Loss of  /-ɑ̃/ suffix
+ˈetɑn		Final form
 
 "father_1": /ɸˈɑðɛːr/ <fadēr>
 	>Nynorsk Norwegian: */ɸˈɑðɛr/ - /fˈɑːɾ/ <far>
@@ -198,11 +224,12 @@ STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛr		Final form
 
 "few_1": /ɸˈɑwɑz/ <fawaz>
-	>Nynorsk Norwegian: */ɸˈɑwɑr/ - /fˈoː/ <få>
+	>Nynorsk Norwegian: */ɸˈɔwɑr/ - /fˈoː/ <få>
 ɸˈɑwɑz		Etymon
 STAGE 1: PROTO-NORSE
 ɸˈɑwɑz > ɸˈɑwɑr	/z/ -> /r/
-ɸˈɑwɑr		Final form
+ɸˈɑwɑr > ɸˈɔwɑr	Proto-Norse u-umlaut: /i, e, ɑ/ -> /y, ø, ɔ/ when /u, w/ follow in the next syllable
+ɸˈɔwɑr		Final form
 
 "four_1": /ɸˈeðwɔːr/ <fedwōr>
 	>Nynorsk Norwegian: */ɸˈeðwɔr/ - /fˈiːɾə/ <fire>
@@ -238,9 +265,11 @@ STAGE 1: PROTO-NORSE
 ɸˈiskɑr		Final form
 
 "fly_1": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Nynorsk Norwegian: */ɸlˈeu̯ɣɑnɑ̃/ - /flˈyː~flˈyːɡe/ <fly~flyge>
+	>Nynorsk Norwegian: */ɸlˈeu̯ɣɑn/ - /flˈyː~flˈyːɡe/ <fly~flyge>
 ɸlˈeu̯ɣɑnɑ̃		Etymon
-ɸlˈeu̯ɣɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of  /-ɑ̃/ suffix
+ɸlˈeu̯ɣɑn		Final form
 
 "housefly_1": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
 	>Nynorsk Norwegian: */ɸlˈeu̯ɣɔ̃ː/ - /flˈʉːɡe/ <fluge>
@@ -281,9 +310,11 @@ STAGE 2: PROTO-NORSE
 ɣˈɑns		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Nynorsk Norwegian: */ɣˈeβɑnɑ̃/ - /jˈeːʋɑ/ <gjeva>
+	>Nynorsk Norwegian: */ɣˈeβɑn/ - /jˈeːʋɑ/ <gjeva>
 ɣˈeβɑnɑ̃		Etymon
-ɣˈeβɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of  /-ɑ̃/ suffix
+ɣˈeβɑn		Final form
 
 "yellow_1": /ɣˈelwɑz/ <gelwaz>
 	>Nynorsk Norwegian: */ɣˈelwɑr/ - /ɡˈʉːl/ <gul>
@@ -300,148 +331,178 @@ STAGE 1: PROTO-NORSE
 ɣˈɔːðɑr		Final form
 
 "grass_1": /ɣrˈɑsɑ̃/ <grasą>
-	>Nynorsk Norwegian: */ɣrˈɑsɑ̃/ - /ɡɾˈɑːs/ <gras>
+	>Nynorsk Norwegian: */ɣrˈɑs/ - /ɡɾˈɑːs/ <gras>
 ɣrˈɑsɑ̃		Etymon
-ɣrˈɑsɑ̃		Final form
+STAGE 1: PROTO-NORSE
+ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of  /-ɑ̃/ suffix
+ɣrˈɑs		Final form
 
 "green_1": /ɣrˈɔːniz/ <grōniz>
 	>Nynorsk Norwegian: */ɣrˈøːnir/ - /ɡɾˈøːn/ <grøn>
 ɣrˈɔːniz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɣrˈɔːniz > ɣrˈøːniz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 2: PROTO-NORSE
-ɣrˈøːniz > ɣrˈøːnir	/z/ -> /r/
+STAGE 1: PROTO-NORSE
+ɣrˈɔːniz > ɣrˈɔːnir	/z/ -> /r/
+ɣrˈɔːnir > ɣrˈøːnir	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
 ɣrˈøːnir		Final form
 
 "god_1": /ɣˈuðɑ̃/ <gudą>
-	>Nynorsk Norwegian: */ɣˈoðɑ̃/ - /ɡˈʉːd/ <gud>
+	>Nynorsk Norwegian: */ɣˈoð/ - /ɡˈʉːd/ <gud>
 ɣˈuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-ɣˈoðɑ̃		Final form
+STAGE 2: PROTO-NORSE
+ɣˈoðɑ̃ > ɣˈoð	Loss of  /-ɑ̃/ suffix
+ɣˈoð		Final form
 
 "gold_1": /ɣˈulθɑ̃/ <gulþą>
-	>Nynorsk Norwegian: */ɣˈolθɑ̃/ - /ɡˈʉlː/ <gull>
+	>Nynorsk Norwegian: */ɣˈolθ/ - /ɡˈʉlː/ <gull>
 ɣˈulθɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈulθɑ̃ > ɣˈolθɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-ɣˈolθɑ̃		Final form
+STAGE 2: PROTO-NORSE
+ɣˈolθɑ̃ > ɣˈolθ	Loss of  /-ɑ̃/ suffix
+ɣˈolθ		Final form
 
 "home_1": /xˈɑi̯mɑz/ <haimaz>
-	>Nynorsk Norwegian: */xˈɑi̯mɑr/ - /hˈæɪ̯m/ <heim>
+	>Nynorsk Norwegian: */hˈɑi̯mɑr/ - /hˈæɪ̯m/ <heim>
 xˈɑi̯mɑz		Etymon
 STAGE 1: PROTO-NORSE
-xˈɑi̯mɑz > xˈɑi̯mɑr	/z/ -> /r/
-xˈɑi̯mɑr		Final form
+xˈɑi̯mɑz > hˈɑi̯mɑz	/x/ -> /h/
+hˈɑi̯mɑz > hˈɑi̯mɑr	/z/ -> /r/
+hˈɑi̯mɑr		Final form
 
 "hot_1": /xˈɑi̯tɑz/ <haitaz>
-	>Nynorsk Norwegian: */xˈɑi̯tɑr/ - /hˈæɪ̯̯t/ <heit>
+	>Nynorsk Norwegian: */hˈɑi̯tɑr/ - /hˈæɪ̯̯t/ <heit>
 xˈɑi̯tɑz		Etymon
 STAGE 1: PROTO-NORSE
-xˈɑi̯tɑz > xˈɑi̯tɑr	/z/ -> /r/
-xˈɑi̯tɑr		Final form
+xˈɑi̯tɑz > hˈɑi̯tɑz	/x/ -> /h/
+hˈɑi̯tɑz > hˈɑi̯tɑr	/z/ -> /r/
+hˈɑi̯tɑr		Final form
 
 "hand_1": /xˈɑnduz/ <handuz>
-	>Nynorsk Norwegian: */xˈɑndur/ - /hˈɑnː/ <hand>
+	>Nynorsk Norwegian: */hˈɔndur/ - /hˈɑnː/ <hand>
 xˈɑnduz		Etymon
 STAGE 1: PROTO-NORSE
-xˈɑnduz > xˈɑndur	/z/ -> /r/
-xˈɑndur		Final form
+xˈɑnduz > hˈɑnduz	/x/ -> /h/
+hˈɑnduz > hˈɑndur	/z/ -> /r/
+hˈɑndur > hˈɔndur	Proto-Norse u-umlaut: /i, e, ɑ/ -> /y, ø, ɔ/ when /u, w/ follow in the next syllable
+hˈɔndur		Final form
 
 "head_1": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Nynorsk Norwegian: */xˈɑu̯βoðɑ̃/ - /hˈoːʋʉ/ <hovud>
+	>Nynorsk Norwegian: */hˈɑu̯βoð/ - /hˈoːʋʉ/ <hovud>
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-xˈɑu̯βoðɑ̃		Final form
+STAGE 2: PROTO-NORSE
+xˈɑu̯βoðɑ̃ > hˈɑu̯βoðɑ̃	/x/ -> /h/
+hˈɑu̯βoðɑ̃ > hˈɑu̯βoð	Loss of  /-ɑ̃/ suffix
+hˈɑu̯βoð		Final form
 
 "here_1": /xˈeːr/ <hē₂r>
-	>Nynorsk Norwegian: */xˈeːr/ - /hˈeːɾ/ <her>
+	>Nynorsk Norwegian: */hˈeːr/ - /hˈeːɾ/ <her>
 xˈeːr		Etymon
-xˈeːr		Final form
+STAGE 1: PROTO-NORSE
+xˈeːr > hˈeːr	/x/ -> /h/
+hˈeːr		Final form
 
 "hair_1": /xˈɛːrɑ̃/ <hērą>
-	>Nynorsk Norwegian: */xˈaːrɑ̃/ - /hˈoːɾ/ <hår>
+	>Nynorsk Norwegian: */hˈaːr/ - /hˈoːɾ/ <hår>
 xˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɛːrɑ̃ > xˈaːrɑ̃	/ɛː/ -> /aː/
-xˈaːrɑ̃		Final form
+STAGE 2: PROTO-NORSE
+xˈaːrɑ̃ > hˈaːrɑ̃	/x/ -> /h/
+hˈaːrɑ̃ > hˈaːr	Loss of  /-ɑ̃/ suffix
+hˈaːr		Final form
 
 "heart_1": /xˈertɔː/ <hertô>
-	>Nynorsk Norwegian: */xˈertɔ/ - /jˈɑɾtɑ/ <hjarta>
+	>Nynorsk Norwegian: */hˈertɔ/ - /jˈɑɾtɑ/ <hjarta>
 xˈertɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈertɔː > xˈertɔ	Long vowels are shortened in unstressed syllables
-xˈertɔ		Final form
+STAGE 2: PROTO-NORSE
+xˈertɔ > hˈertɔ	/x/ -> /h/
+hˈertɔ		Final form
 
 "ring_1": /xrˈiŋɡɑz/ <hringaz>
-	>Nynorsk Norwegian: */xrˈiŋɡɑr/ - /ɾˈɪŋː/ <ring>
+	>Nynorsk Norwegian: */hrˈiŋɡɑr/ - /ɾˈɪŋː/ <ring>
 xrˈiŋɡɑz		Etymon
 STAGE 1: PROTO-NORSE
-xrˈiŋɡɑz > xrˈiŋɡɑr	/z/ -> /r/
-xrˈiŋɡɑr		Final form
+xrˈiŋɡɑz > hrˈiŋɡɑz	/x/ -> /h/
+hrˈiŋɡɑz > hrˈiŋɡɑr	/z/ -> /r/
+hrˈiŋɡɑr		Final form
 
 "skin_1": /xˈuːðiz/ <hūdiz>
-	>Nynorsk Norwegian: */xˈyːðir/ - /hˈʉːd/ <hud>
+	>Nynorsk Norwegian: */hˈyːðir/ - /hˈʉːd/ <hud>
 xˈuːðiz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-xˈuːðiz > xˈyːðiz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 2: PROTO-NORSE
-xˈyːðiz > xˈyːðir	/z/ -> /r/
-xˈyːðir		Final form
+STAGE 1: PROTO-NORSE
+xˈuːðiz > hˈuːðiz	/x/ -> /h/
+hˈuːðiz > hˈuːðir	/z/ -> /r/
+hˈuːðir > hˈyːðir	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+hˈyːðir		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Nynorsk Norwegian: */xˈundɑrɑðɑ̃/ - /hˈʉndɾɑ/ <hundrad>
+	>Nynorsk Norwegian: */hˈundɑrɑð/ - /hˈʉndɾɑ/ <hundrad>
 xˈundɑrɑðɑ̃		Etymon
-xˈundɑrɑðɑ̃		Final form
+STAGE 1: PROTO-NORSE
+xˈundɑrɑðɑ̃ > hˈundɑrɑðɑ̃	/x/ -> /h/
+hˈundɑrɑðɑ̃ > hˈundɑrɑð	Loss of  /-ɑ̃/ suffix
+hˈundɑrɑð		Final form
 
 "dog_2": /xˈundɑz/ <hundaz>
-	>Nynorsk Norwegian: */xˈundɑr/ - /hˈʊnd/ <hund>
+	>Nynorsk Norwegian: */hˈundɑr/ - /hˈʊnd/ <hund>
 xˈundɑz		Etymon
 STAGE 1: PROTO-NORSE
-xˈundɑz > xˈundɑr	/z/ -> /r/
-xˈundɑr		Final form
+xˈundɑz > hˈundɑz	/x/ -> /h/
+hˈundɑz > hˈundɑr	/z/ -> /r/
+hˈundɑr		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
-	>Nynorsk Norwegian: */xˈornɑ̃/ - /hˈʊɾn/ <horn>
+	>Nynorsk Norwegian: */hˈorn/ - /hˈʊɾn/ <horn>
 xˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-xˈornɑ̃		Final form
+STAGE 2: PROTO-NORSE
+xˈornɑ̃ > hˈornɑ̃	/x/ -> /h/
+hˈornɑ̃ > hˈorn	Loss of  /-ɑ̃/ suffix
+hˈorn		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
-	>Nynorsk Norwegian: */xˈuːsɑ̃/ - /hˈʉːs/ <hus>
+	>Nynorsk Norwegian: */hˈuːs/ - /hˈʉːs/ <hus>
 xˈuːsɑ̃		Etymon
-xˈuːsɑ̃		Final form
+STAGE 1: PROTO-NORSE
+xˈuːsɑ̃ > hˈuːsɑ̃	/x/ -> /h/
+hˈuːsɑ̃ > hˈuːs	Loss of  /-ɑ̃/ suffix
+hˈuːs		Final form
 
 "what_1": /xʷˈɑt/ <hwat>
-	>Nynorsk Norwegian: */xʷˈɑt/ - /kʋˈɑː/ <kva>
+	>Nynorsk Norwegian: */hʷˈɑt/ - /kʋˈɑː/ <kva>
 xʷˈɑt		Etymon
-xʷˈɑt		Final form
+STAGE 1: PROTO-NORSE
+xʷˈɑt > hʷˈɑt	/x/ -> /h/
+hʷˈɑt		Final form
 
 "white_1": /xʷˈiːtɑz/ <hwītaz>
-	>Nynorsk Norwegian: */xʷˈiːtɑr/ - /kʋˈiːt/ <kvit>
+	>Nynorsk Norwegian: */hʷˈiːtɑr/ - /kʋˈiːt/ <kvit>
 xʷˈiːtɑz		Etymon
 STAGE 1: PROTO-NORSE
-xʷˈiːtɑz > xʷˈiːtɑr	/z/ -> /r/
-xʷˈiːtɑr		Final form
+xʷˈiːtɑz > hʷˈiːtɑz	/x/ -> /h/
+hʷˈiːtɑz > hʷˈiːtɑr	/z/ -> /r/
+hʷˈiːtɑr		Final form
 
 "in_1": /ˈin/ <in>
 	>Nynorsk Norwegian: */ˈin/ - /ˈiː/ <i>
 ˈin		Etymon
 ˈin		Final form
 
-"ice_1": /ˈiːsɑ̃/ <īsą>
-	>Nynorsk Norwegian: */ˈiːsɑ̃/ - /ˈiːs/ <is>
-ˈiːsɑ̃		Etymon
-ˈiːsɑ̃		Final form
-
 "year_1": /jˈɛːrɑ̃/ <jērą>
-	>Nynorsk Norwegian: */jˈaːrɑ̃/ - /ˈoːɾ/ <år>
+	>Nynorsk Norwegian: */jˈaːr/ - /ˈoːɾ/ <år>
 jˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 jˈɛːrɑ̃ > jˈaːrɑ̃	/ɛː/ -> /aː/
-jˈaːrɑ̃		Final form
+STAGE 2: PROTO-NORSE
+jˈaːrɑ̃ > jˈaːr	Loss of  /-ɑ̃/ suffix
+jˈaːr		Final form
 
 "young_1": /jˈuŋɡɑz/ <jungaz>
 	>Nynorsk Norwegian: */jˈuŋɡɑr/ - /ˈʊŋː/ <ung>
@@ -465,31 +526,37 @@ kˈɑldɑz > kˈɑldɑr	/z/ -> /r/
 kˈɑldɑr		Final form
 
 "meat_2": /kˈetwɑ̃/ <ketwą>
-	>Nynorsk Norwegian: */kˈetwɑ̃/ - /çˈøːt/ <kjøt>
+	>Nynorsk Norwegian: */kˈetw/ - /çˈøːt/ <kjøt>
 kˈetwɑ̃		Etymon
-kˈetwɑ̃		Final form
+STAGE 1: PROTO-NORSE
+kˈetwɑ̃ > kˈetw	Loss of  /-ɑ̃/ suffix
+kˈetw		Final form
 
 "chicken_2": /kˈeu̯kiliːŋɡaz~kˈukkiliːŋɡaz/ <keukilīngaz~kukkilīngaz>
 	>Nynorsk Norwegian: */kˈeu̯kiliŋɡar~kˈykkiliŋɡar/ - /çˈʉklɪŋ/ <kjukling>
 kˈeu̯kiliːŋɡaz~kˈukkiliːŋɡaz		Etymon
 STAGE 1: NORTHWEST GERMANIC
-kˈeu̯kiliːŋɡaz~kˈukkiliːŋɡaz > kˈeu̯kiliːŋɡaz~kˈykkiliːŋɡaz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-kˈeu̯kiliːŋɡaz~kˈykkiliːŋɡaz > kˈeu̯kiliŋɡaz~kˈykkiliŋɡaz	Long vowels are shortened in unstressed syllables
+kˈeu̯kiliːŋɡaz~kˈukkiliːŋɡaz > kˈeu̯kiliŋɡaz~kˈukkiliŋɡaz	Long vowels are shortened in unstressed syllables
 STAGE 2: PROTO-NORSE
-kˈeu̯kiliŋɡaz~kˈykkiliŋɡaz > kˈeu̯kiliŋɡar~kˈykkiliŋɡar	/z/ -> /r/
+kˈeu̯kiliŋɡaz~kˈukkiliŋɡaz > kˈeu̯kiliŋɡar~kˈukkiliŋɡar	/z/ -> /r/
+kˈeu̯kiliŋɡar~kˈukkiliŋɡar > kˈeu̯kiliŋɡar~kˈykkiliŋɡar	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
 kˈeu̯kiliŋɡar~kˈykkiliŋɡar		Final form
 
 "knee_1": /knˈewɑ̃/ <knewą>
-	>Nynorsk Norwegian: */knˈewɑ̃/ - /kʰnˈeː/ <kne>
+	>Nynorsk Norwegian: */knˈew/ - /kʰnˈeː/ <kne>
 knˈewɑ̃		Etymon
-knˈewɑ̃		Final form
+STAGE 1: PROTO-NORSE
+knˈewɑ̃ > knˈew	Loss of  /-ɑ̃/ suffix
+knˈew		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
-	>Nynorsk Norwegian: */kˈornɑ̃/ - /kʰˈʊɾn/ <korn>
+	>Nynorsk Norwegian: */kˈorn/ - /kʰˈʊɾn/ <korn>
 kˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-kˈornɑ̃		Final form
+STAGE 2: PROTO-NORSE
+kˈornɑ̃ > kˈorn	Loss of  /-ɑ̃/ suffix
+kˈorn		Final form
 
 "cow_1": /kˈuːz/ <kūz>
 	>Nynorsk Norwegian: */kˈuːr/ - /kʰˈʉː/ <ku>
@@ -513,9 +580,11 @@ lˈɑŋɡɑz > lˈɑŋɡɑr	/z/ -> /r/
 lˈɑŋɡɑr		Final form
 
 "leaf_1": /lˈɑu̯βɑ̃/ <laubą>
-	>Nynorsk Norwegian: */lˈɑu̯βɑ̃/ - /lˈæʉ̯ʋ/ <lauv>
+	>Nynorsk Norwegian: */lˈɑu̯β/ - /lˈæʉ̯ʋ/ <lauv>
 lˈɑu̯βɑ̃		Etymon
-lˈɑu̯βɑ̃		Final form
+STAGE 1: PROTO-NORSE
+lˈɑu̯βɑ̃ > lˈɑu̯β	Loss of  /-ɑ̃/ suffix
+lˈɑu̯β		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
 	>Nynorsk Norwegian: */lˈiβrɔ/ - /lˈeːʋəɾ/ <lever>
@@ -535,13 +604,12 @@ mˈann		Etymon
 mˈann		Final form
 
 "person_1": /mˈɑnniskɑz/ <manniskaz>
-	>Nynorsk Norwegian: */mˈænniskɑr/ - /mˈɛnːɛʃə/ <menneske>
+	>Nynorsk Norwegian: */mˈɛnniskɑr/ - /mˈɛnːɛʃə/ <menneske>
 mˈɑnniskɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-mˈɑnniskɑz > mˈænniskɑz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 2: PROTO-NORSE
-mˈænniskɑz > mˈænniskɑr	/z/ -> /r/
-mˈænniskɑr		Final form
+STAGE 1: PROTO-NORSE
+mˈɑnniskɑz > mˈɑnniskɑr	/z/ -> /r/
+mˈɑnniskɑr > mˈɛnniskɑr	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+mˈɛnniskɑr		Final form
 
 "milk_1": /mˈeluks/ <meluks>
 	>Nynorsk Norwegian: */mˈeluks/ - /mjˈœlk/ <mjølk>
@@ -583,9 +651,12 @@ nˈɑɣlɑz > nˈɑɣlɑr	/z/ -> /r/
 nˈɑɣlɑr		Final form
 
 "night_1": /nˈɑxts/ <nahts>
-	>Nynorsk Norwegian: */nˈɑxts/ - /nˈɑtː/ <natt>
+	>Nynorsk Norwegian: */nˈɑts/ - /nˈɑtː/ <natt>
 nˈɑxts		Etymon
-nˈɑxts		Final form
+STAGE 1: PROTO-NORSE
+nˈɑxts > nˈɑhts	/x/ -> /h/
+nˈɑhts > nˈɑts	Loss of non-initial /h/
+nˈɑts		Final form
 
 "naked_1": /nˈɑkʷɑðɑz/ <nakwadaz>
 	>Nynorsk Norwegian: */nˈɑkʷɑðɑr/ - /nˈɑːçən/ <naken>
@@ -629,11 +700,13 @@ nˈiu̯jɑz > nˈiu̯jɑr	/z/ -> /r/
 nˈiu̯jɑr		Final form
 
 "north_1": /nˈurθrɑ̃/ <nurþrą>
-	>Nynorsk Norwegian: */nˈorθrɑ̃/ - /nˈuːɾ/ <nord>
+	>Nynorsk Norwegian: */nˈorθr/ - /nˈuːɾ/ <nord>
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-nˈorθrɑ̃		Final form
+STAGE 2: PROTO-NORSE
+nˈorθrɑ̃ > nˈorθr	Loss of  /-ɑ̃/ suffix
+nˈorθr		Final form
 
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
 	>Nynorsk Norwegian: */rˈɑu̯ðɑr/ - /ɾˈæʉ̯/ <raud>
@@ -643,30 +716,36 @@ rˈɑu̯ðɑz > rˈɑu̯ðɑr	/z/ -> /r/
 rˈɑu̯ðɑr		Final form
 
 "smoke_1": /rˈɑu̯kiz/ <raukiz>
-	>Nynorsk Norwegian: */rˈɑu̯kir/ - /ɾˈœʏ̯k/ <røyk>
+	>Nynorsk Norwegian: */rˈøy̯kir/ - /ɾˈœʏ̯k/ <røyk>
 rˈɑu̯kiz		Etymon
 STAGE 1: PROTO-NORSE
 rˈɑu̯kiz > rˈɑu̯kir	/z/ -> /r/
-rˈɑu̯kir		Final form
+rˈɑu̯kir > rˈøy̯kir	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+rˈøy̯kir		Final form
 
 "rain_1": /rˈeɣnɑ̃/ <regną>
-	>Nynorsk Norwegian: */rˈeɣnɑ̃/ - /ɾˈɛɡn/ <regn>
+	>Nynorsk Norwegian: */rˈeɣn/ - /ɾˈɛɡn/ <regn>
 rˈeɣnɑ̃		Etymon
-rˈeɣnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+rˈeɣnɑ̃ > rˈeɣn	Loss of  /-ɑ̃/ suffix
+rˈeɣn		Final form
 
 "right_2": /rˈextɑz/ <rehtaz>
-	>Nynorsk Norwegian: */rˈextɑr/ - /ɾˈɛtː/ <rett>
+	>Nynorsk Norwegian: */rˈetɑr/ - /ɾˈɛtː/ <rett>
 rˈextɑz		Etymon
 STAGE 1: PROTO-NORSE
-rˈextɑz > rˈextɑr	/z/ -> /r/
-rˈextɑr		Final form
+rˈextɑz > rˈehtɑz	/x/ -> /h/
+rˈehtɑz > rˈetɑz	Loss of non-initial /h/
+rˈetɑz > rˈetɑr	/z/ -> /r/
+rˈetɑr		Final form
 
 "say_1": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>Nynorsk Norwegian: */sˈæɣjɑnɑ̃/ - /sˈæɪ̯jɑ/ <seia>
+	>Nynorsk Norwegian: */sˈɛɣjɑn/ - /sˈæɪ̯jɑ/ <seia>
 sˈɑɣjɑnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-sˈɑɣjɑnɑ̃ > sˈæɣjɑnɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-sˈæɣjɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of  /-ɑ̃/ suffix
+sˈɑɣjɑn > sˈɛɣjɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
+sˈɛɣjɑn		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
 	>Nynorsk Norwegian: */sˈɑi̯wir/ - /ʃˈøː/ <sjø>
@@ -674,11 +753,6 @@ sˈɑi̯wiz		Etymon
 STAGE 1: PROTO-NORSE
 sˈɑi̯wiz > sˈɑi̯wir	/z/ -> /r/
 sˈɑi̯wir		Final form
-
-"salt_1": /sˈɑltɑ̃/ <saltą>
-	>Nynorsk Norwegian: */sˈɑltɑ̃/ - /sˈɑlt/ <salt>
-sˈɑltɑ̃		Etymon
-sˈɑltɑ̃		Final form
 
 "sand_1": /sˈɑmdɑz/ <samdaz>
 	>Nynorsk Norwegian: */sˈɑmdɑr/ - /sˈɑnː/ <sand>
@@ -693,19 +767,28 @@ sˈeβun		Etymon
 sˈeβun		Final form
 
 "six_1": /sˈexs/ <sehs>
-	>Nynorsk Norwegian: */sˈexs/ - /sˈɛks/ <seks>
+	>Nynorsk Norwegian: */sˈes/ - /sˈɛks/ <seks>
 sˈexs		Etymon
-sˈexs		Final form
+STAGE 1: PROTO-NORSE
+sˈexs > sˈehs	/x/ -> /h/
+sˈehs > sˈes	Loss of non-initial /h/
+sˈes		Final form
 
 "see_1": /sˈexʷɑnɑ̃/ <sehwaną>
-	>Nynorsk Norwegian: */sˈexʷɑnɑ̃/ - /ʃˈɔː/ <sjå>
+	>Nynorsk Norwegian: */sˈeʷɑn/ - /ʃˈɔː/ <sjå>
 sˈexʷɑnɑ̃		Etymon
-sˈexʷɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+sˈexʷɑnɑ̃ > sˈehʷɑnɑ̃	/x/ -> /h/
+sˈehʷɑnɑ̃ > sˈeʷɑnɑ̃	Loss of non-initial /h/
+sˈeʷɑnɑ̃ > sˈeʷɑn	Loss of  /-ɑ̃/ suffix
+sˈeʷɑn		Final form
 
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
-	>Nynorsk Norwegian: */sˈitjɑnɑ̃/ - /sˈɪçːɑ/ <sitja>
+	>Nynorsk Norwegian: */sˈitjɑn/ - /sˈɪçːɑ/ <sitja>
 sˈitjɑnɑ̃		Etymon
-sˈitjɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+sˈitjɑnɑ̃ > sˈitjɑn	Loss of  /-ɑ̃/ suffix
+sˈitjɑn		Final form
 
 "sharp_1": /skˈɑrpɑz/ <skarpaz>
 	>Nynorsk Norwegian: */skˈɑrpɑr/ - /skˈɑɾp/ <skarp>
@@ -722,11 +805,13 @@ slˈɑŋɡɔː > slˈɑŋɡɔ	Long vowels are shortened in unstressed syllables
 slˈɑŋɡɔ		Final form
 
 "sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Nynorsk Norwegian: */slˈaːpɑnɑ̃/ - /sˈoːʋɑ/ <sova>
+	>Nynorsk Norwegian: */slˈaːpɑn/ - /sˈoːʋɑ/ <sova>
 slˈɛːpɑnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 slˈɛːpɑnɑ̃ > slˈaːpɑnɑ̃	/ɛː/ -> /aː/
-slˈaːpɑnɑ̃		Final form
+STAGE 2: PROTO-NORSE
+slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of  /-ɑ̃/ suffix
+slˈaːpɑn		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Nynorsk Norwegian: */snˈɑi̯wɑr/ - /snˈøː/ <snø>
@@ -792,9 +877,13 @@ swˈɔːtuz > swˈɔːtur	/z/ -> /r/
 swˈɔːtur		Final form
 
 "tear_1": /tˈɑxrɑ̃/ <tahrą>
-	>Nynorsk Norwegian: */tˈɑxrɑ̃/ - /tʰˈoːɾə/ <tåre>
+	>Nynorsk Norwegian: */tˈɑr/ - /tʰˈoːɾə/ <tåre>
 tˈɑxrɑ̃		Etymon
-tˈɑxrɑ̃		Final form
+STAGE 1: PROTO-NORSE
+tˈɑxrɑ̃ > tˈɑhrɑ̃	/x/ -> /h/
+tˈɑhrɑ̃ > tˈɑrɑ̃	Loss of non-initial /h/
+tˈɑrɑ̃ > tˈɑr	Loss of  /-ɑ̃/ suffix
+tˈɑr		Final form
 
 "tooth_1": /tˈɑnθs/ <tanþs>
 	>Nynorsk Norwegian: */tˈɑnθs/ - /tʰˈɑnː/ <tann>
@@ -802,14 +891,19 @@ tˈɑnθs		Etymon
 tˈɑnθs		Final form
 
 "ten_1": /tˈexun/ <tehun>
-	>Nynorsk Norwegian: */tˈexun/ - /tʰˈiː/ <ti>
+	>Nynorsk Norwegian: */tˈeun/ - /tʰˈiː/ <ti>
 tˈexun		Etymon
-tˈexun		Final form
+STAGE 1: PROTO-NORSE
+tˈexun > tˈehun	/x/ -> /h/
+tˈehun > tˈeun	Loss of non-initial /h/
+tˈeun		Final form
 
 "tree_2": /trˈewɑ̃/ <trewą>
-	>Nynorsk Norwegian: */trˈewɑ̃/ - /tʰɾˈeː/ <tre>
+	>Nynorsk Norwegian: */trˈew/ - /tʰɾˈeː/ <tre>
 trˈewɑ̃		Etymon
-trˈewɑ̃		Final form
+STAGE 1: PROTO-NORSE
+trˈewɑ̃ > trˈew	Loss of  /-ɑ̃/ suffix
+trˈew		Final form
 
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Nynorsk Norwegian: */tˈuŋɡɔ̃ː/ - /tʰˈʊŋːə/ <tunge>
@@ -822,13 +916,15 @@ twˈɑi̯		Etymon
 twˈɑi̯		Final form
 
 "oven_1": /ˈuxnɑz/ <uhnaz>
-	>Nynorsk Norwegian: */ˈoxnɑr/ - /ˈɔmn/ <omn>
+	>Nynorsk Norwegian: */ˈonɑr/ - /ˈɔmn/ <omn>
 ˈuxnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: PROTO-NORSE
-ˈoxnɑz > ˈoxnɑr	/z/ -> /r/
-ˈoxnɑr		Final form
+ˈoxnɑz > ˈohnɑz	/x/ -> /h/
+ˈohnɑz > ˈonɑz	Loss of non-initial /h/
+ˈonɑz > ˈonɑr	/z/ -> /r/
+ˈonɑr		Final form
 
 "warm_1": /wˈɑrmɑz/ <warmaz>
 	>Nynorsk Norwegian: */wˈɑrmɑr/ - /ʋˈɑɾm/ <varm>
@@ -859,9 +955,11 @@ wˈindɑz > wˈindɑr	/z/ -> /r/
 wˈindɑr		Final form
 
 "know_1": /wˈitɑnɑ̃/ <witaną>
-	>Nynorsk Norwegian: */wˈitɑnɑ̃/ - /ʋˈiːtɑ/ <vita>
+	>Nynorsk Norwegian: */wˈitɑn/ - /ʋˈiːtɑ/ <vita>
 wˈitɑnɑ̃		Etymon
-wˈitɑnɑ̃		Final form
+STAGE 1: PROTO-NORSE
+wˈitɑnɑ̃ > wˈitɑn	Loss of  /-ɑ̃/ suffix
+wˈitɑn		Final form
 
 "root_1": /wrˈɔːts/ <wrōts>
 	>Nynorsk Norwegian: */wrˈɔːts/ - /ɾˈuːt/ <rot>
@@ -877,19 +975,20 @@ wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
 wˈollɔ		Final form
 
 "word_1": /wˈurðɑ̃/ <wurdą>
-	>Nynorsk Norwegian: */wˈorðɑ̃/ - /ˈuːɾ/ <ord>
+	>Nynorsk Norwegian: */wˈorð/ - /ˈuːɾ/ <ord>
 wˈurðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-wˈorðɑ̃		Final form
+STAGE 2: PROTO-NORSE
+wˈorðɑ̃ > wˈorð	Loss of  /-ɑ̃/ suffix
+wˈorð		Final form
 
 "worm_2": /wˈurmiz/ <wurmiz>
 	>Nynorsk Norwegian: */wˈyrmir/ - /ˈɔɾm/ <orm>
 wˈurmiz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-wˈurmiz > wˈyrmiz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 2: PROTO-NORSE
-wˈyrmiz > wˈyrmir	/z/ -> /r/
+STAGE 1: PROTO-NORSE
+wˈurmiz > wˈurmir	/z/ -> /r/
+wˈurmir > wˈyrmir	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
 wˈyrmir		Final form
 
 "thick_1": /θˈekuz/ <þekuz>
@@ -900,9 +999,11 @@ STAGE 1: PROTO-NORSE
 θˈekur		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
-	>Nynorsk Norwegian: */θˈiŋɡɑ̃/ - /tʰˈɪŋː/ <ting>
+	>Nynorsk Norwegian: */θˈiŋɡ/ - /tʰˈɪŋː/ <ting>
 θˈiŋɡɑ̃		Etymon
-θˈiŋɡɑ̃		Final form
+STAGE 1: PROTO-NORSE
+θˈiŋɡɑ̃ > θˈiŋɡ	Loss of  /-ɑ̃/ suffix
+θˈiŋɡ		Final form
 
 "Teutonic_1": /θˈiu̯ðiskɑz/ <þiudiskaz>
 	>Nynorsk Norwegian: */θˈiu̯ðiskɑr/ - /tʰˈʏsk/ <tˈysk>
@@ -943,6 +1044,21 @@ STAGE 2: PROTO-NORSE
 	>Nynorsk Norwegian: */θˈuːsyndi/ - /tʰˈʉːsən/ <tusen>
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-θˈuːsundiː > θˈuːsyndiː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-θˈuːsyndiː > θˈuːsyndi	Long vowels are shortened in unstressed syllables
+θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+θˈuːsundi > θˈuːsyndi	Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable
 θˈuːsyndi		Final form
+
+"ice_1": /ˈiːsɑ̃/ <īsą>
+	>Nynorsk Norwegian: /ˈiːs/ <is> (1 changes)
+ˈiːsɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ˈiːsɑ̃ > ˈiːs	Loss of  /-ɑ̃/ suffix
+ˈiːs		Final form
+
+"salt_1": /sˈɑltɑ̃/ <saltą>
+	>Nynorsk Norwegian: /sˈɑlt/ <salt> (1 changes)
+sˈɑltɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈɑltɑ̃ > sˈɑlt	Loss of  /-ɑ̃/ suffix
+sˈɑlt		Final form

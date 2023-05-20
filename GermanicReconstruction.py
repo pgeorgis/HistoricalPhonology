@@ -45,14 +45,6 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('Northwest Germanic')
 
-    # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
-    word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
-        repls=['æ', 'ø', 'y'],
-        id='Germanic umlaut',
-        description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
-    )
-
     # /a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     word.sub(rf'u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
              exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]+j'],
@@ -72,8 +64,45 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
 def toProtoNorse(word, pos='', regions=[], **kwargs):
     word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
 
+    # /x/ -> /h/, then lost everywhere but word-initially
+    word.sub('x', 'h')
+    word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
+
     # /z/ -> /r/
     word.sub('z', 'r', description='/z/ -> /r/')
+
+    # Loss of /-ɑ̃/ suffix
+    word.sub(f'ɑ̃$', '', description='Loss of  /-ɑ̃/ suffix')
+
+    # Appearance of umlauts: i-umlaut, a-umlaut, u-umlaut
+    # Simultaneous i-umlaut + u-umlaut of /a/ -> /œ/, e.g. gøra (gjǫra, geyra) < Proto-Germanic *garwijaną, søkkva < *sankwijaną
+    word.set_rule(
+        patterns=[rf'ɑ(?=(ː?[{consonants}]*([iu](?!̯)|[jw]))){2,}'],
+        repls=[r'œ'],
+        description='Simultaneous i-umlaut + u-umlaut of /a/ -> /œ/'
+    )
+    # i-umlaut (c. 500 CE)
+    word.set_rule(
+        patterns=[rf'ɑ(ː)?u̯(?=[{consonants}]*(i(?!̯)|j))',
+                  rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
+        id='Proto-Norse i-umlaut',
+        description='Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable'
+    )
+    # u-umlaut (primarily in Old West Norse, only sparse examples in Old East Norse, e.g. Swedish <jord>, <mjölk>)
+    if 'West Scandinavia' in regions:
+        word.set_rule(
+            patterns=[rf'i(?=ː?[{consonants}]*(u(?!̯)|w))', 
+                    rf'ɛ(?=ː?[{consonants}]*(u(?!̯)|w))', 
+                    rf'ɑ(?=ː?[{consonants}]*(u(?!̯)|w))'],
+            repls=['y', 'ø', 'ɔ'],
+            id='Proto-Norse u-umlaut',
+            description='Proto-Norse u-umlaut: /i, e, ɑ/ -> /y, ø, ɔ/ when /u, w/ follow in the next syllable'
+        )
+
+    #Others were formed via ʀ-umlaut from /u/, /uː/, /a/, /aː/, and /au/.[6] # TODO
 
     return word
 
@@ -122,6 +151,22 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
 def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
+
+    # TODO umlaut actually emerges later, separately within each branch of West Germanic
+    # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        repls=['æ', 'ø', 'y'],
+        id='Germanic umlaut',
+        description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    )
+
+    # Unstressed /ɑi̯, ɑu̯/ -> /ɛː, ɔː/
+    word.multisub(
+        patterns=[r'(?<!ˈ)ɑi̯', r'(?<!ˈ)ɑu̯'],
+        repls=['ɛː', 'ɔː'],
+        description='Unstressed /ɑi̯, ɑu̯/ -> /ɛː, ɔː/'
+    )
 
     # Loss of word-final /z/ suffix
     word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
@@ -928,6 +973,8 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
 UpperGerman = Region(name='Upper German')
 Anglia = Region(name='Anglia')
 NorthSea = Region(name='North Sea')
+EastScandinavia = Region(name='East Scandinavia')
+WestScandinavia = Region(name='West Scandinavia')
 
 # Define lects
 ProtoNorse = Lect(
@@ -935,46 +982,54 @@ ProtoNorse = Lect(
     innovations = [toNorthwestGermanic, toProtoNorse]
 )
 
-OldNorse = Lect(
-    name = "Old Norse",
+OldWestNorse = Lect(
+    name = "Old West Norse",
     ancestor = ProtoNorse,
-    innovations = [toOldNorse]
+    innovations = [toOldNorse],
+    regions = [WestScandinavia]
+)
+
+OldEastNorse = Lect(
+    name = "Old East Norse",
+    ancestor = ProtoNorse,
+    innovations = [toOldNorse],
+    regions = [EastScandinavia]
 )
 
 Swedish = Lect(
     name = "Swedish",
-    ancestor = OldNorse,
-    innovations = [toEScandinavian, toSwedish]   
+    ancestor = OldEastNorse,
+    innovations = [toEScandinavian, toSwedish]
 )
 
 Danish = Lect(
     name = "Danish",
-    ancestor = OldNorse,
-    innovations = [toEScandinavian, toDanish]   
+    ancestor = OldEastNorse,
+    innovations = [toEScandinavian, toDanish]
 )
 
 Bokmal = Lect(
     name = "Bokmål",
-    ancestor = OldNorse,
-    innovations = [toEScandinavian, toNorwegian]   
+    ancestor = OldEastNorse,
+    innovations = [toEScandinavian, toNorwegian]
 )
 
 Nynorsk = Lect(
     name = "Nynorsk",
-    ancestor = OldNorse,
-    innovations = [toWScandinavian, toNorwegian]   
+    ancestor = OldWestNorse,
+    innovations = [toWScandinavian, toNorwegian]
 )
 
 Faroese = Lect(
     name = "Faroese",
-    ancestor = OldNorse,
-    innovations = [toWScandinavian, toFaroese]   
+    ancestor = OldWestNorse,
+    innovations = [toWScandinavian, toFaroese]
 )
 
 Icelandic = Lect(
     name = "Icelandic",
-    ancestor = OldNorse,
-    innovations = [toWScandinavian, toIcelandic]   
+    ancestor = OldWestNorse,
+    innovations = [toWScandinavian, toIcelandic]
 )
 
 ProtoWestGermanic = Lect(

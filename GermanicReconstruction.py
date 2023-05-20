@@ -195,7 +195,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /w/ lost before rounded vowels
     word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
 
-    # /ʀ/ from former /z/ merged with /r/ (when? during Old Norse or after?)
+    # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
     return word
@@ -1275,6 +1275,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     lang_functions = {
+        'Old Norse':OldEastNorse,
         'Icelandic':Icelandic,
         'Faroese':Faroese,
         'Nynorsk Norwegian':Nynorsk,

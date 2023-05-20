@@ -1,4 +1,4 @@
-Nynorsk Norwegian: 1.4% [2/146] (average 2.0 changes)
+Nynorsk Norwegian: 1.4% [2/147] (average 2.0 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Nynorsk Norwegian: */kˈirk/ - /çˈʏɾçɑ/ <kyrkja>
@@ -433,6 +433,17 @@ fˈollr		Final form
 	>Nynorsk Norwegian: */ɣˈɑns/ - /ɡˈoːs/ <gås>
 ɣˈɑns		Etymon
 ɣˈɑns		Final form
+
+"guest_1": /ɣˈɑstiz/ <gastiz>
+	>Nynorsk Norwegian: */ɣˈɛstr/ - /jˈɛst/ <gjest>
+ɣˈɑstiz		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑstiz > ɣˈɑstiʀ	/z/ -> /ʀ/
+ɣˈɑstiʀ > ɣˈɛstiʀ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+ɣˈɛstiʀ > ɣˈɛstʀ	Most short unstressed vowels are lost
+ɣˈɛstʀ > ɣˈɛstr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+ɣˈɛstr		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Nynorsk Norwegian: */ɣjˈɑβn/ - /jˈeːʋɑ/ <gjeva>
@@ -1087,17 +1098,6 @@ STAGE 2: OLD WEST NORSE
 slˈɑŋɡɔ > slˈɑŋɡ	Most short unstressed vowels are lost
 slˈɑŋɡ		Final form
 
-"sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Nynorsk Norwegian: */slˈaːpn/ - /sˈoːʋɑ/ <sova>
-slˈɛːpɑnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-slˈɛːpɑnɑ̃ > slˈaːpɑnɑ̃	/ɛː/ -> /aː/
-STAGE 2: PROTO-NORSE
-slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of  /-ɑ̃/ suffix
-STAGE 3: OLD WEST NORSE
-slˈaːpɑn > slˈaːpn	Most short unstressed vowels are lost
-slˈaːpn		Final form
-
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Nynorsk Norwegian: */snˈɑi̯wr/ - /snˈøː/ <snø>
 snˈɑi̯wɑz		Etymon
@@ -1184,6 +1184,17 @@ swˈɑrtɛʀ > swˈɑrtʀ	Most short unstressed vowels are lost
 swˈɑrtʀ > swˈɑrtr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 swˈɑrtr		Final form
 
+"sleep_2": /swˈeɸɑnɑ̃/ <swefaną>
+	>Nynorsk Norwegian: */swˈefn/ - /sˈoːʋɑ/ <sova>
+swˈeɸɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈeɸɑnɑ̃ > swˈeɸɑn	Loss of  /-ɑ̃/ suffix
+STAGE 2: OLD NORSE
+swˈeɸɑn > swˈefɑn	/ɸ/ -> /f/
+STAGE 3: OLD WEST NORSE
+swˈefɑn > swˈefn	Most short unstressed vowels are lost
+swˈefn		Final form
+
 "sweet_1": /swˈɔːtuz/ <swōtuz>
 	>Nynorsk Norwegian: */sˈɔːtr/ - /sˈøːt/ <søt>
 swˈɔːtuz		Etymon
@@ -1269,14 +1280,14 @@ wˈɑrmɛʀ > wˈɑrmʀ	Most short unstressed vowels are lost
 wˈɑrmʀ > wˈɑrmr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 wˈɑrmr		Final form
 
-"water_1": /wˈɑtɔːr/ <watōr>
-	>Nynorsk Norwegian: */wˈɑtr/ - /ʋˈɑtn/ <vatn>
-wˈɑtɔːr		Etymon
+"water_2": /wˈɑtnɔː/ <watnō>
+	>Nynorsk Norwegian: */wˈɑtn/ - /ʋˈɑtn/ <vatn>
+wˈɑtnɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
+wˈɑtnɔː > wˈɑtnɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD WEST NORSE
-wˈɑtɔr > wˈɑtr	Most short unstressed vowels are lost
-wˈɑtr		Final form
+wˈɑtnɔ > wˈɑtn	Most short unstressed vowels are lost
+wˈɑtn		Final form
 
 "way_1": /wˈeɣɑz/ <wegaz>
 	>Nynorsk Norwegian: */wˈeɣr/ - /ʋˈeːɡ/ <veg>

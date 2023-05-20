@@ -1,4 +1,4 @@
-Yiddish: 12.1% [17/141] (average 5.8 changes)
+Yiddish: 11.9% [17/143] (average 5.8 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Yiddish: */kˈæːzə/ - /kˈɛz/ <קעז>
@@ -598,6 +598,22 @@ fˈoll > fˈol	Loss of gemination
 fˈol > fˈɔl	Short high and mid vowels laxen and/or lower
 fˈɔl		Final form
 
+"ghost_1": /ɣˈɑi̯stɑz/ <gaistaz>
+	>Yiddish: */ɡˈeə̯ʃt/ - /ɡˈaɪ̯st/ <גײַסט>
+ɣˈɑi̯stɑz		Etymon
+STAGE 1: WEST GERMANIC
+ɣˈɑi̯stɑz > ɣˈɑi̯stɑ	Loss of word final /-z/ suffix
+ɣˈɑi̯stɑ > ɣˈɑi̯st	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ɣˈɑi̯st > ɣˈei̯st	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+ɣˈei̯st > ɡˈei̯st	/β, ɣ/ -> /b, ɡ/ in all positions
+ɡˈei̯st > ɡˈei̯ʃt	/s/ -> /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ɡˈei̯ʃt > ɡˈee̯ʃt	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+ɡˈee̯ʃt > ɡˈeə̯ʃt	Unstressed /e/ reduces to /ə/
+ɡˈeə̯ʃt		Final form
+
 "goose_1": /ɣˈɑns/ <gans>
 	>Yiddish: */ɡˈans/ - /ɡˈanʣ/ <ɡˈanʣ>
 ɣˈɑns		Etymon
@@ -606,6 +622,21 @@ STAGE 1: OLD HIGH GERMAN
 STAGE 2: YIDDISH
 ɡˈɑns > ɡˈans	/ɑ/ -> /a/
 ɡˈans		Final form
+
+"guest_1": /ɣˈɑstiz/ <gastiz>
+	>Yiddish: */ɡˈæʃtə/ - /ɡˈast/ <גאַסט>
+ɣˈɑstiz		Etymon
+STAGE 1: WEST GERMANIC
+ɣˈɑstiz > ɣˈæstiz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+ɣˈæstiz > ɣˈæsti	Loss of word final /-z/ suffix
+STAGE 2: OLD HIGH GERMAN
+ɣˈæsti > ɡˈæsti	/β, ɣ/ -> /b, ɡ/ in all positions
+ɡˈæsti > ɡˈæʃti	/s/ -> /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ɡˈæʃti > ɡˈæʃte	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+ɡˈæʃte > ɡˈæʃtə	Unstressed /e/ reduces to /ə/
+ɡˈæʃtə		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Yiddish: */ɡˈeːbən/ - /ɡˈɛb/ <ɡˈɛb>

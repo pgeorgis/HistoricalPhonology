@@ -1,4 +1,4 @@
-Icelandic: 4.0% [6/150] (average 2.0 changes)
+Icelandic: 3.9% [6/152] (average 2.0 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Icelandic: */kˈirk/ - /cʰˈɪrca/ <kirkja>
@@ -149,6 +149,20 @@ STAGE 4: ICELANDIC
 bˈɛtr > bˈɛtʏr	/ʏ/ is inserted between a consonant and word-final /r/
 bˈɛtʏr > bˈɛtʏr̥	/r/ is devoiced word-finally
 bˈɛtʏr̥		Final form
+
+"tree_1": /bˈɑu̯mɑz/ <baumaz>
+	>Icelandic: */bˈɑu̯mʏr̥/ - /pˈaðmʏr̥/ <baðmur>
+bˈɑu̯mɑz		Etymon
+STAGE 1: PROTO-NORSE
+bˈɑu̯mɑz > bˈɑu̯mɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+bˈɑu̯mɑʀ > bˈɑu̯mɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+bˈɑu̯mɛʀ > bˈɑu̯mʀ	Most short unstressed vowels are lost
+bˈɑu̯mʀ > bˈɑu̯mr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+bˈɑu̯mr > bˈɑu̯mʏr	/ʏ/ is inserted between a consonant and word-final /r/
+bˈɑu̯mʏr > bˈɑu̯mʏr̥	/r/ is devoiced word-finally
+bˈɑu̯mʏr̥		Final form
 
 "bath_1": /bˈɑθɑ̃/ <baþą>
 	>Icelandic: */bˈɑθ/ - /pˈaːθ/ <bað>
@@ -357,7 +371,7 @@ fˈɔvʏr > fˈɔvʏr̥	/r/ is devoiced word-finally
 fˈɔvʏr̥		Final form
 
 "four_1": /ɸˈeðwɔːr/ <fedwōr>
-	>Icelandic: */fjˈɔðvʏr̥/ - /fjˈoːu̯rɪr/ <fjórir>
+	>Icelandic: */fjˈɔðvʏr̥/ - /fjˈoːu̯rɪr̥/ <fjórir>
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -512,6 +526,20 @@ fˈollʏr̥		Final form
 ɣˈɑns		Etymon
 ɣˈɑns		Final form
 
+"guest_1": /ɣˈɑstiz/ <gastiz>
+	>Icelandic: */ɣˈɛstʏr̥/ - /cˈɛstʏr̥/ <gestur>
+ɣˈɑstiz		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑstiz > ɣˈɑstiʀ	/z/ -> /ʀ/
+ɣˈɑstiʀ > ɣˈɛstiʀ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+ɣˈɛstiʀ > ɣˈɛstʀ	Most short unstressed vowels are lost
+ɣˈɛstʀ > ɣˈɛstr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+ɣˈɛstr > ɣˈɛstʏr	/ʏ/ is inserted between a consonant and word-final /r/
+ɣˈɛstʏr > ɣˈɛstʏr̥	/r/ is devoiced word-finally
+ɣˈɛstʏr̥		Final form
+
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Icelandic: */ɣjˈɑβn/ - /cˈɛːva/ <gefa>
 ɣˈeβɑnɑ̃		Etymon
@@ -605,7 +633,7 @@ hˈɑi̯lɣʏr > hˈɑi̯lɣʏr̥	/r/ is devoiced word-finally
 hˈɑi̯lɣʏr̥		Final form
 
 "home_1": /xˈɑi̯mɑz/ <haimaz>
-	>Icelandic: */hˈɑi̯mʏr̥/ - /hˈɛːi̯m/ <heim>
+	>Icelandic: */hˈɑi̯mʏr̥/ - /hˈɛːi̯mʏr̥/ <heimur>
 xˈɑi̯mɑz		Etymon
 STAGE 1: PROTO-NORSE
 xˈɑi̯mɑz > hˈɑi̯mɑz	/x/ -> /h/
@@ -1311,17 +1339,6 @@ STAGE 2: OLD WEST NORSE
 slˈɑŋɡɔ > slˈɑŋɡ	Most short unstressed vowels are lost
 slˈɑŋɡ		Final form
 
-"sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Icelandic: */slˈaːpn/ - /sˈɔːva/ <sofa>
-slˈɛːpɑnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-slˈɛːpɑnɑ̃ > slˈaːpɑnɑ̃	/ɛː/ -> /aː/
-STAGE 2: PROTO-NORSE
-slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of  /-ɑ̃/ suffix
-STAGE 3: OLD WEST NORSE
-slˈaːpɑn > slˈaːpn	Most short unstressed vowels are lost
-slˈaːpn		Final form
-
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Icelandic: */snˈɑi̯vʏr̥/ - /stnjˈɔːu̯r̥/ <snjór>
 snˈɑi̯wɑz		Etymon
@@ -1422,6 +1439,19 @@ svˈɑrtr > svˈɑrtʏr	/ʏ/ is inserted between a consonant and word-final /r/
 svˈɑrtʏr > svˈɑrtʏr̥	/r/ is devoiced word-finally
 svˈɑrtʏr̥		Final form
 
+"sleep_2": /swˈeɸɑnɑ̃/ <swefaną>
+	>Icelandic: */svˈefn/ - /sˈɔːva/ <sofa>
+swˈeɸɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈeɸɑnɑ̃ > swˈeɸɑn	Loss of  /-ɑ̃/ suffix
+STAGE 2: OLD NORSE
+swˈeɸɑn > swˈefɑn	/ɸ/ -> /f/
+STAGE 3: OLD WEST NORSE
+swˈefɑn > swˈefn	Most short unstressed vowels are lost
+STAGE 4: ICELANDIC
+swˈefn > svˈefn	/w/ -> /v/
+svˈefn		Final form
+
 "sweet_1": /swˈɔːtuz/ <swōtuz>
 	>Icelandic: */sˈɔːtʏr̥/ - /sˈaːi̯tʏr̥/ <sætur>
 swˈɔːtuz		Etymon
@@ -1438,7 +1468,7 @@ sˈɔːtʏr > sˈɔːtʏr̥	/r/ is devoiced word-finally
 sˈɔːtʏr̥		Final form
 
 "tear_1": /tˈɑxrɑ̃/ <tahrą>
-	>Icelandic: */tˈɑr̥/ - /tʰˈɑːu̯r/ <tár>
+	>Icelandic: */tˈɑr̥/ - /tʰˈɑːu̯r̥/ <tár>
 tˈɑxrɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 tˈɑxrɑ̃ > tˈɑhrɑ̃	/x/ -> /h/
@@ -1523,18 +1553,16 @@ vˈɑrmr > vˈɑrmʏr	/ʏ/ is inserted between a consonant and word-final /r/
 vˈɑrmʏr > vˈɑrmʏr̥	/r/ is devoiced word-finally
 vˈɑrmʏr̥		Final form
 
-"water_1": /wˈɑtɔːr/ <watōr>
-	>Icelandic: */vˈɑtʏr̥/ - /vˈah͡tt͡n̥/ <vatn>
-wˈɑtɔːr		Etymon
+"water_2": /wˈɑtnɔː/ <watnō>
+	>Icelandic: */vˈɑtn/ - /vˈah͡tt͡n̥/ <vatn>
+wˈɑtnɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
+wˈɑtnɔː > wˈɑtnɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD WEST NORSE
-wˈɑtɔr > wˈɑtr	Most short unstressed vowels are lost
+wˈɑtnɔ > wˈɑtn	Most short unstressed vowels are lost
 STAGE 3: ICELANDIC
-wˈɑtr > vˈɑtr	/w/ -> /v/
-vˈɑtr > vˈɑtʏr	/ʏ/ is inserted between a consonant and word-final /r/
-vˈɑtʏr > vˈɑtʏr̥	/r/ is devoiced word-finally
-vˈɑtʏr̥		Final form
+wˈɑtn > vˈɑtn	/w/ -> /v/
+vˈɑtn		Final form
 
 "way_1": /wˈeɣɑz/ <wegaz>
 	>Icelandic: */vˈeɣʏr̥/ - /vˈɛːɣʏr̥/ <vegur>

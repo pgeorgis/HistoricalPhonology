@@ -393,13 +393,6 @@ STAGE 2: OLD EAST NORSE
 flˈeu̯ɣɔ̃ː > fljˈɒu̯ɣɔ̃ː	/eu̯/ breaks to /jɒu̯/
 fljˈɒu̯ɣɔ̃ː		Final form
 
-"fire_1": /ɸˈɔːr/ <fōr>
-	>Danish: */fˈɔːr/ - /fˈyɐˀ̯/ <fyr>
-ɸˈɔːr		Etymon
-STAGE 1: OLD NORSE
-ɸˈɔːr > fˈɔːr	/ɸ/ -> /f/
-fˈɔːr		Final form
-
 "foot_1": /ɸˈɔːts/ <fōts>
 	>Danish: */fˈɔːtr/ - /fˈoˀð̞ˠ/ <foot>
 ɸˈɔːts		Etymon
@@ -445,6 +438,17 @@ fˈollr		Final form
 	>Danish: */ɣˈɑns/ - /ɡ̊ˈɔˀs/ <gås>
 ɣˈɑns		Etymon
 ɣˈɑns		Final form
+
+"guest_1": /ɣˈɑstiz/ <gastiz>
+	>Danish: */ɣˈɛstr/ - /ɡ̊ˈɛst/ <gæst>
+ɣˈɑstiz		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑstiz > ɣˈɑstiʀ	/z/ -> /ʀ/
+ɣˈɑstiʀ > ɣˈɛstiʀ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD EAST NORSE
+ɣˈɛstiʀ > ɣˈɛstʀ	Most short unstressed vowels are lost
+ɣˈɛstʀ > ɣˈɛstr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+ɣˈɛstr		Final form
 
 "give_1": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Danish: */ɣjˈɑβn/ - /ɡ̊ˈiː/ <give>
@@ -1127,17 +1131,6 @@ STAGE 2: OLD EAST NORSE
 slˈɑŋɡɔ > slˈɑŋɡ	Most short unstressed vowels are lost
 slˈɑŋɡ		Final form
 
-"sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Danish: */slˈaːpn/ - /sˈɔw/ <sove>
-slˈɛːpɑnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-slˈɛːpɑnɑ̃ > slˈaːpɑnɑ̃	/ɛː/ -> /aː/
-STAGE 2: PROTO-NORSE
-slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of  /-ɑ̃/ suffix
-STAGE 3: OLD EAST NORSE
-slˈaːpɑn > slˈaːpn	Most short unstressed vowels are lost
-slˈaːpn		Final form
-
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
 	>Danish: */snˈɑi̯wr/ - /snˈeˀ/ <sne>
 snˈɑi̯wɑz		Etymon
@@ -1224,6 +1217,17 @@ swˈɑrtɛʀ > swˈɑrtʀ	Most short unstressed vowels are lost
 swˈɑrtʀ > swˈɑrtr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 swˈɑrtr		Final form
 
+"sleep_2": /swˈeɸɑnɑ̃/ <swefaną>
+	>Danish: */swˈefn/ - /sˈɔw/ <sove>
+swˈeɸɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈeɸɑnɑ̃ > swˈeɸɑn	Loss of  /-ɑ̃/ suffix
+STAGE 2: OLD NORSE
+swˈeɸɑn > swˈefɑn	/ɸ/ -> /f/
+STAGE 3: OLD EAST NORSE
+swˈefɑn > swˈefn	Most short unstressed vowels are lost
+swˈefn		Final form
+
 "sweet_1": /swˈɔːtuz/ <swōtuz>
 	>Danish: */sˈɔːtr/ - /sˈøˀð̞ˠ/ <sød>
 swˈɔːtuz		Etymon
@@ -1309,14 +1313,14 @@ wˈɑrmɛʀ > wˈɑrmʀ	Most short unstressed vowels are lost
 wˈɑrmʀ > wˈɑrmr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 wˈɑrmr		Final form
 
-"water_1": /wˈɑtɔːr/ <watōr>
-	>Danish: */wˈɑtr/ - /vˈaˀn/ <vand>
-wˈɑtɔːr		Etymon
+"water_2": /wˈɑtnɔː/ <watnō>
+	>Danish: */wˈɑtn/ - /vˈaˀn/ <vand>
+wˈɑtnɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
-wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
+wˈɑtnɔː > wˈɑtnɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD EAST NORSE
-wˈɑtɔr > wˈɑtr	Most short unstressed vowels are lost
-wˈɑtr		Final form
+wˈɑtnɔ > wˈɑtn	Most short unstressed vowels are lost
+wˈɑtn		Final form
 
 "way_1": /wˈeɣɑz/ <wegaz>
 	>Danish: */wˈeɣr/ - /vˈɑˀj/ <vej>

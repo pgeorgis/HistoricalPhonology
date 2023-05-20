@@ -68,8 +68,23 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     word.sub('x', 'h')
     word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
 
-    # /z/ -> /r/
-    word.sub('z', 'r', description='/z/ -> /r/')
+    # /b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal
+    word.multisub(
+        patterns=[r'([bβ])(ː|\1)', rf'(?<=[{nasals}])[bβ]', rf'([{vowels}][ː̯̃]?)[bβ](?=ˈ?[{vowels}])',
+                  r'([dð])(ː|\1)', rf'(?<=[{nasals}])[dð]', rf'([{vowels}][ː̯̃]?)[dð](?=ˈ?[{vowels}])',
+                  r'([ɡɣ])(ː|\1)', rf'(?<=[{nasals}])[ɡɣ]', rf'([{vowels}][ː̯̃]?)[ɡɣ](?=ˈ?[{vowels}])',
+                  ],
+        repls=['bb', 'b', r'\1β', 'dd', 'd', r'\1ð', 'ɡɡ', 'ɡ', r'\1ɣ'],
+        description='/b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal')
+
+    # Word-final /b, d, ɡ/ are devoiced and merged with /p, t, k/
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Word-final /b, d, ɡ/ are devoiced and merged with /p, t, k/')
+
+    # /z/ -> /ʀ/
+    word.multisub(
+        patterns=['z', '(?<=[ptkfɸθ])s$'],
+        repls=['ʀ', 'ʀ'],
+        description='/z/ -> /ʀ/')
 
     # Loss of /-ɑ̃/ suffix
     word.sub(f'ɑ̃$', '', description='Loss of  /-ɑ̃/ suffix')
@@ -89,45 +104,129 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
                   rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
         repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
         id='Proto-Norse i-umlaut',
-        description='Proto-Norse i-umlaut: /ɑ, ɔ, u/ -> /ɛ, ø, y/ when /i, j/ follow in the next syllable'
+        description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'
     )
-    # u-umlaut (primarily in Old West Norse, only sparse examples in Old East Norse, e.g. Swedish <jord>, <mjölk>)
-    if 'West Scandinavia' in regions:
-        word.set_rule(
-            patterns=[rf'i(?=ː?[{consonants}]*(u(?!̯)|w))', 
-                    rf'ɛ(?=ː?[{consonants}]*(u(?!̯)|w))', 
-                    rf'ɑ(?=ː?[{consonants}]*(u(?!̯)|w))'],
-            repls=['y', 'ø', 'ɔ'],
-            id='Proto-Norse u-umlaut',
-            description='Proto-Norse u-umlaut: /i, e, ɑ/ -> /y, ø, ɔ/ when /u, w/ follow in the next syllable'
-        )
-
-    #Others were formed via ʀ-umlaut from /u/, /uː/, /a/, /aː/, and /au/.[6] # TODO
 
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
+    
     word.set_stage('Old Norse') # c. 800 CE
 
-    return word
+    # /ɸ/ -> /f/
+    word.sub('ɸ', 'f')
 
-def toEScandinavian(word, pos='', regions=[], **kwargs):
-    word.set_stage('East Scandinavian')
+    def Norse_U_umlaut():
+        word.set_rule(
+            patterns=[rf'i(?=ː?[{consonants}]*(u(?!̯)|w))', 
+                    rf'ɛ(?=ː?[{consonants}]*(u(?!̯)|w))', 
+                    rf'ɑ(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    rf'ɑu̯(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    ],
+            repls=['y', 'ø', 'ɔ', 'ɒu̯'],
+            id='Proto-Norse u-umlaut',
+            description='Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ -> /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable'
+        )
+    
+    def Norse_R_umlaut():
+        # ʀ-umlaut also primarily in OWN
+        word.set_rule(
+            patterns=[rf'ɑ(ː)?u̯(?=ʀ)',
+                      rf'ɑ(?=ː?ʀ)',
+                      rf'u(?=ː?ʀ)',
+                      ],
+            repls=[r'ø\1y̯', 'ɛ', 'y'],
+            id='Proto-Norse ʀ-umlaut',
+            description='Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/'
+        )
+
+    # Vowel breaking: front vowel split into a semivowel-vowel sequence before a back vowel in the following syllable
+    # (blocked by preceding /w, l, ʀ/)
+    def Norse_vowel_breaking():
+        word.set_rule(
+            patterns=[rf'(?<![wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*[ɑoɔu](?!̯))'],
+            repls=[r'j\1ɑ'],
+            description='Vowel breaking: /e, / -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable'
+        )
+        word.sub(r'(ˈ)?eu̯', r'j\1ɒu̯', description='/eu̯/ breaks to /jɒu̯/')
+
+    if 'West Scandinavia' in regions:
+        word.set_stage('Old West Norse')
+    else:
+        word.set_stage('Old East Norse')
+
+    # u-umlaut (primarily in Old West Norse, only sparse examples in Old East Norse, e.g. Swedish <jord>, <mjölk>)
+    # then r-umlaut after
+    # u-umlaut seems to emerge earlier in Old West Norse than in Old East Norse, in OEN only after other changes block some of its effects 
+    if 'West Scandinavia' in regions:
+        Norse_U_umlaut()
+        # Vowel breaking
+         # Old West Norse: only /e/ breaks
+        Norse_vowel_breaking()
+        Norse_R_umlaut()
+    
+
+    if 'East Scandinavia' in regions:
+
+        # Vowel breaking
+        # Old East Norse: both /e/ and /i/ break
+        Norse_vowel_breaking()
+        # word.set_rule(
+        #     patterns=[],
+        #     repls=[],
+        #     description=''
+        # )
+        pass # TODO what does /i/ break to? example?
+
+        Norse_U_umlaut()
+        Norse_R_umlaut()
+
+    # Loss of vowels in inflectional endings between certain consonants and /ʀ/
+    if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
+        word.sub(rf'([ptklns])[{vowels}]ʀ$', r'\1ʀ', description='Loss of vowels in inflectional endings between certain consonants and /ʀ/')
+
+    # Assimilation or elision of inflectional /ʀ/
+    if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
+        word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
+        word.sub(rf'(ˈ[{vowels}](?!ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\2', description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
 
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Danish')
+    word.set_stage('Old Danish')
+    word.set_stage('Modern Danish')
 
     return word
 
 def toSwedish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Swedish')
+    word.set_stage('Old Swedish') # c. 1225-1525
 
-    return word
+    # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
+    word.multisub(
+        patterns=['uː', 'oː', 'aː'],
+        repls=['ʉː', 'uː', 'oː'],
+        description='Late Old Swedish vowel chain shift: /uː, oː, aː/ -> /ʉː, uː, oː/'
+    )
 
-def toWScandinavian(word, pos='', regions=[], **kwargs):
-    word.set_stage('West Scandinavian')
+    #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [t͡ʃ] and [ʃ], respectively,
+
+    word.set_stage('Modern Swedish')
+
+    # Fricatives /ð, ɣ/ become stops /d, ɡ/
+    word.multisub(
+        patterns=['θ', 'ð', 'ɣ'],
+        repls=['t', 'd', 'ɡ'],
+        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
+    
+    # Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/
+    word.multisub(
+        patterns=['k(?=ˈ?[æɛeiɪøœyʏj])', 'ɡ(?=ˈ?[æɛeiɪøœyʏj])'],
+        repls=['ɕ', 'ʝ'],
+        description='Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/'
+    )
+
+    # /sk, skj, stj, sj/ > /sɕ/ > /ɧ/
+    word.sub('s[ɕj]', 'ɧ', description='/sk, skj, stj, sj/ > /sɕ/ > /ɧ/')
 
     return word
 
@@ -999,37 +1098,37 @@ OldEastNorse = Lect(
 Swedish = Lect(
     name = "Swedish",
     ancestor = OldEastNorse,
-    innovations = [toEScandinavian, toSwedish]
+    innovations = [toSwedish]
 )
 
 Danish = Lect(
     name = "Danish",
     ancestor = OldEastNorse,
-    innovations = [toEScandinavian, toDanish]
+    innovations = [toDanish]
 )
 
 Bokmal = Lect(
     name = "Bokmål",
     ancestor = OldEastNorse,
-    innovations = [toEScandinavian, toNorwegian]
+    innovations = [toNorwegian]
 )
 
 Nynorsk = Lect(
     name = "Nynorsk",
     ancestor = OldWestNorse,
-    innovations = [toWScandinavian, toNorwegian]
+    innovations = [toNorwegian]
 )
 
 Faroese = Lect(
     name = "Faroese",
     ancestor = OldWestNorse,
-    innovations = [toWScandinavian, toFaroese]
+    innovations = [toFaroese]
 )
 
 Icelandic = Lect(
     name = "Icelandic",
     ancestor = OldWestNorse,
-    innovations = [toWScandinavian, toIcelandic]
+    innovations = [toIcelandic]
 )
 
 ProtoWestGermanic = Lect(

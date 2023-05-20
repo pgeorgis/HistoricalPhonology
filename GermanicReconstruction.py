@@ -182,13 +182,21 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         Norse_R_umlaut()
 
     # Loss of vowels in inflectional endings between certain consonants and /ʀ/
-    if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
-        word.sub(rf'([ptklns])[{vowels}]ʀ$', r'\1ʀ', description='Loss of vowels in inflectional endings between certain consonants and /ʀ/')
+    # if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
+    #     word.sub(rf'([ptklns])[{vowels}]ʀ$', r'\1ʀ', description='Loss of vowels in inflectional endings between certain consonants and /ʀ/')
+    # Most short unstressed vowels are lost
+    word.sub(rf'(?<!ˈ)[{vowels}](?!̃?[ː̯])', '', description='Most short unstressed vowels are lost')
 
     # Assimilation or elision of inflectional /ʀ/
     if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
         word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
         word.sub(rf'(ˈ[{vowels}](?!ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\2', description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
+
+    # /w/ lost before rounded vowels
+    word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
+
+    # /ʀ/ from former /z/ merged with /r/ (when? during Old Norse or after?)
+    word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
     return word
 
@@ -233,6 +241,8 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 def toNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Norwegian')
 
+    # TODO In Norwegian a kind of vocalic harmony developed, in which a syllable after a stressed syllable with a high vowel ([i], [u]) exhibited only a high vowel (systir 'sister', cf. Icelandic systir), while a syllable after a stressed syllable with a mid vowel ([e], [o]) showed only a mid vowel (broþer "brother", cf. Icelandic bróðir). Such innovation was only accepted in eastern Norwegian and in Swedish (Mod. Norwegian, Swedish bro[de]r), while in Icelandic there is no trace of it.
+
     return word
 
 def toFaroese(word, pos='', regions=[], **kwargs):
@@ -241,7 +251,14 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     return word
 
 def toIcelandic(word, pos='', regions=[], **kwargs):
+
     word.set_stage('Icelandic')
+
+    # /w/ -> /v/ (when?)
+    word.sub('w', 'v')
+
+    # /ʏ/ is inserted between a consonant and word-final /r/
+    word.sub(fr'(?<=[{consonants}])r$', 'ʏr', description='/ʏ/ is inserted between a consonant and word-final /r/')
 
     # /r/ is devoiced word-finally
     word.sub('r$', 'r̥', description='/r/ is devoiced word-finally')

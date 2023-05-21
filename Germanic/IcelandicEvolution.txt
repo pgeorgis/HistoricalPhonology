@@ -1,4 +1,4 @@
-Icelandic: 3.9% [6/152] (average 2.0 changes)
+Icelandic: 3.8% [6/160] (average 2.0 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Icelandic: */kˈirk/ - /cʰˈɪrca/ <kirkja>
@@ -331,6 +331,23 @@ dˈotr > dˈotʏr	/ʏ/ is inserted between a consonant and word-final /r/
 dˈotʏr > dˈotʏr̥	/r/ is devoiced word-finally
 dˈotʏr̥		Final form
 
+"dwarf_1": /dwˈerɣɑz/ <dwergaz>
+	>Icelandic: */dvjˈɑrɣʏr̥/ - /tvˈɛrkʏr̥/ <dvergur>
+dwˈerɣɑz		Etymon
+STAGE 1: PROTO-NORSE
+dwˈerɣɑz > dwˈerɣɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD NORSE
+dwˈerɣɑʀ > dvˈerɣɑʀ	/w/ -> /v/
+STAGE 3: OLD WEST NORSE
+dvˈerɣɑʀ > dvjˈɑrɣɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+dvjˈɑrɣɑʀ > dvjˈɑrɣɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+dvjˈɑrɣɛʀ > dvjˈɑrɣʀ	Most short unstressed vowels are lost
+dvjˈɑrɣʀ > dvjˈɑrɣr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 4: ICELANDIC
+dvjˈɑrɣr > dvjˈɑrɣʏr	/ʏ/ is inserted between a consonant and word-final /r/
+dvjˈɑrɣʏr > dvjˈɑrɣʏr̥	/r/ is devoiced word-finally
+dvjˈɑrɣʏr̥		Final form
+
 "I_1": /ˈek/ <ek>
 	>Icelandic: */ˈek/ - /jˈɛːx/ <ég>
 ˈek		Etymon
@@ -516,6 +533,16 @@ STAGE 4: ICELANDIC
 fˈoɣlr > fˈoɣlʏr	/ʏ/ is inserted between a consonant and word-final /r/
 fˈoɣlʏr > fˈoɣlʏr̥	/r/ is devoiced word-finally
 fˈoɣlʏr̥		Final form
+
+"folk_1": /ɸˈulkɑ̃/ <fulką>
+	>Icelandic: */fˈolk/ - /fˈou̯l̥k/ <fólk>
+ɸˈulkɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: PROTO-NORSE
+ɸˈolkɑ̃ > fˈolkɑ̃	/ɸ, β/ -> /f, v/
+fˈolkɑ̃ > fˈolk	Loss of  /-ɑ̃/ suffix
+fˈolk		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Icelandic: */fˈollʏr̥/ - /fˈʏt͡ɬʏr̥/ <fullur>
@@ -712,6 +739,21 @@ hˈɑu̯voðɑ̃ > hˈɑu̯voð	Loss of  /-ɑ̃/ suffix
 STAGE 3: OLD WEST NORSE
 hˈɑu̯voð > hˈɑu̯vð	Most short unstressed vowels are lost
 hˈɑu̯vð		Final form
+
+"high_1": /xˈɑu̯xɑz/ <hauhaz>
+	>Icelandic: */hˈɑu̯r̥/ - /haːu̯r̥/ <hár>
+xˈɑu̯xɑz		Etymon
+STAGE 1: PROTO-NORSE
+xˈɑu̯xɑz > hˈɑu̯hɑz	/x/ -> /h/
+hˈɑu̯hɑz > hˈɑu̯ɑz	Loss of non-initial /h/
+hˈɑu̯ɑz > hˈɑu̯ɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+hˈɑu̯ɑʀ > hˈɑu̯ɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+hˈɑu̯ɛʀ > hˈɑu̯ʀ	Most short unstressed vowels are lost
+hˈɑu̯ʀ > hˈɑu̯r	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+hˈɑu̯r > hˈɑu̯r̥	/r/ is devoiced word-finally
+hˈɑu̯r̥		Final form
 
 "here_1": /xˈeːr/ <hē₂r>
 	>Icelandic: */hˈeːr̥/ - /çˈɛːr̥/ <hér>
@@ -1009,6 +1051,17 @@ STAGE 1: PROTO-NORSE
 lˈɑu̯βɑ̃ > lˈɑu̯vɑ̃	/ɸ, β/ -> /f, v/
 lˈɑu̯vɑ̃ > lˈɑu̯v	Loss of  /-ɑ̃/ suffix
 lˈɑu̯v		Final form
+
+"light_1": /lˈeu̯xsɑ̃/ <leuhsą>
+	>Icelandic: */ljˈɒu̯s/ - /ljˈoːu̯s/ <ljós>
+lˈeu̯xsɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+lˈeu̯xsɑ̃ > lˈeu̯hsɑ̃	/x/ -> /h/
+lˈeu̯hsɑ̃ > lˈeu̯sɑ̃	Loss of non-initial /h/
+lˈeu̯sɑ̃ > lˈeu̯s	Loss of  /-ɑ̃/ suffix
+STAGE 2: OLD WEST NORSE
+lˈeu̯s > ljˈɒu̯s	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+ljˈɒu̯s		Final form
 
 "liver_1": /lˈiβrɔː/ <librō>
 	>Icelandic: */lˈivʏr̥/ - /lˈɪːvʏr̥/ <lifur>
@@ -1341,6 +1394,22 @@ STAGE 2: OLD NORSE
 sˈeʷɑn > sˈeʷɑ	/-n/ of verbal infinitives is lost
 sˈeʷɑ		Final form
 
+"side_1": /sˈiːðɔ̃ː/ <sīdǭ>
+	>Icelandic: */sˈiːðø̃ː/ - /sˈiːða/ <síða>
+sˈiːðɔ̃ː		Etymon
+STAGE 1: ICELANDIC
+sˈiːðɔ̃ː > sˈiːðø̃ː	Short /ɔ/ merges with /ø/
+sˈiːðø̃ː		Final form
+
+"sing_1": /sˈiŋɡʷɑnɑ̃/ <singwaną>
+	>Icelandic: */sˈiŋɡʷɑ/ - /sˈiɲca/ <syngja>
+sˈiŋɡʷɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of  /-ɑ̃/ suffix
+STAGE 2: OLD NORSE
+sˈiŋɡʷɑn > sˈiŋɡʷɑ	/-n/ of verbal infinitives is lost
+sˈiŋɡʷɑ		Final form
+
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
 	>Icelandic: */sˈitjɑ/ - /sˈɪːtja/ <sitja>
 sˈitjɑnɑ̃		Etymon
@@ -1546,6 +1615,19 @@ tjˈɔun > tjˈɔn	Most short unstressed vowels are lost
 STAGE 3: ICELANDIC
 tjˈɔn > tjˈøn	Short /ɔ/ merges with /ø/
 tjˈøn		Final form
+
+"time_1": /tˈiːðiz/ <tīdiz>
+	>Icelandic: */tˈiːðʏr̥/ - /tʰˈiːð/ <tíð>
+tˈiːðiz		Etymon
+STAGE 1: PROTO-NORSE
+tˈiːðiz > tˈiːðiʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+tˈiːðiʀ > tˈiːðʀ	Most short unstressed vowels are lost
+tˈiːðʀ > tˈiːðr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+tˈiːðr > tˈiːðʏr	/ʏ/ is inserted between a consonant and word-final /r/
+tˈiːðʏr > tˈiːðʏr̥	/r/ is devoiced word-finally
+tˈiːðʏr̥		Final form
 
 "tree_2": /trˈewɑ̃/ <trewą>
 	>Icelandic: */trˈev/ - /tʰrjˈɛː/ <tré>
@@ -1787,6 +1869,22 @@ STAGE 2: PROTO-NORSE
 STAGE 3: OLD WEST NORSE
 θˈuːsyndi > θˈuːsnd	Most short unstressed vowels are lost
 θˈuːsnd		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>Icelandic: */lˈĩːtʏr̥/ - /ljˈɛh͡tʏr̥/ <léttur>
+lˈĩːxtɑz		Etymon
+STAGE 1: PROTO-NORSE
+lˈĩːxtɑz > lˈĩːhtɑz	/x/ -> /h/
+lˈĩːhtɑz > lˈĩːtɑz	Loss of non-initial /h/
+lˈĩːtɑz > lˈĩːtɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+lˈĩːtɑʀ > lˈĩːtɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+lˈĩːtɛʀ > lˈĩːtʀ	Most short unstressed vowels are lost
+lˈĩːtʀ > lˈĩːtr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+lˈĩːtr > lˈĩːtʏr	/ʏ/ is inserted between a consonant and word-final /r/
+lˈĩːtʏr > lˈĩːtʏr̥	/r/ is devoiced word-finally
+lˈĩːtʏr̥		Final form
 
 "house_1": /xˈuːsɑ̃/ <hūsą>
 	>Icelandic: /hˈuːs/ <hús> (2 changes)

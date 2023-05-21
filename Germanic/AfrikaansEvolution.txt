@@ -1,4 +1,4 @@
-Afrikaans: 1.4% [2/145] (average 7.5 changes)
+Afrikaans: 1.3% [2/155] (average 7.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Afrikaans: */kˈæːs/ - /kˈɑːs/ <kaas>
@@ -84,6 +84,20 @@ STAGE 1: WEST GERMANIC
 STAGE 2: MIDDLE DUTCH
 ˈɑll > ˈɑɫɫ	/l/ darkens to /ɫ/ everywhere
 ˈɑɫɫ		Final form
+
+"apple_2": /ˈɑpluz/ <apluz>
+	>Afrikaans: */ˈɑpɑɫ/ - /ˈapəl/ <appel>
+ˈɑpluz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑpluz > ˈɑplu	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+ˈɑplu > ˈɑplo	Short /u/ lowered to /o/
+STAGE 3: MIDDLE DUTCH
+ˈɑplo > ˈɑplə	Unstressed vowels reduce to /ə/
+ˈɑplə > ˈɑpɫə	/l/ darkens to /ɫ/ everywhere
+ˈɑpɫə > ˈɑpɫ	Final /ə/ is dropped
+ˈɑpɫ > ˈɑpɑɫ	Insert /ɑ/ to break up illegal consonant clusters at end of words
+ˈɑpɑɫ		Final form
 
 "arm_1": /ˈɑrmɑz/ <armaz>
 	>Afrikaans: */ˈɑrm/ - /ˈarm/ <arm>
@@ -349,6 +363,20 @@ STAGE 3: AFRIKAANS
 dˈoxtər > dˈoχtər	/ɣ, x/ merged to /χ/
 dˈoχtər		Final form
 
+"dwarf_1": /dwˈerɣɑz/ <dwergaz>
+	>Afrikaans: */dʋˈerχ/ - /dvˈɛrχ/ <dwerg>
+dwˈerɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+dwˈerɣɑz > dwˈerɣɑ	Loss of word final /-z/ suffix
+dwˈerɣɑ > dwˈerɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+dwˈerɣ > dwˈerx	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+dwˈerx > dʋˈerx	/w, v/ merged to /ʋ/
+STAGE 4: AFRIKAANS
+dʋˈerx > dʋˈerχ	/ɣ, x/ merged to /χ/
+dʋˈerχ		Final form
+
 "I_1": /ˈek/ <ek>
 	>Afrikaans: */ˈek/ - /ˈæk/ <ek>
 ˈek		Etymon
@@ -531,6 +559,20 @@ STAGE 3: MIDDLE DUTCH
 fˈuːt > vˈuːt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 vˈuːt		Final form
 
+"free_1": /ɸrˈijɑz/ <frijaz>
+	>Afrikaans: */vrˈeːj/ - /frˈəi̯/ <vry>
+ɸrˈijɑz		Etymon
+STAGE 1: WEST GERMANIC
+ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
+ɸrˈijɑ > ɸrˈij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸrˈij > frˈij	/ɸ/ -> /f/
+STAGE 2: MIDDLE DUTCH
+frˈij > vrˈij	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vrˈij > vrˈɪj	Short /i, y/ lowered to /ɪ, ʏ/
+vrˈɪj > vrˈɪːj	Short vowels in stressed open syllables become long
+vrˈɪːj > vrˈeːj	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
+vrˈeːj		Final form
+
 "bird_2": /ɸˈuɣlɑz/ <fuglaz>
 	>Afrikaans: */vˈoːχəɫ/ - /fˈʊə̯ɫ/ <voël>
 ɸˈuɣlɑz		Etymon
@@ -565,6 +607,19 @@ fˈoxs > fˈoss	/xs/ becomes geminate /ss/
 STAGE 4: MIDDLE DUTCH
 fˈoss > vˈoss	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 vˈoss		Final form
+
+"folk_1": /ɸˈulkɑ̃/ <fulką>
+	>Afrikaans: */vˈoɫk/ - /fˈɔlk/ <volk>
+ɸˈulkɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈolkɑ̃ > ɸˈolk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolk > fˈolk	/ɸ/ -> /f/
+STAGE 3: MIDDLE DUTCH
+fˈolk > vˈolk	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vˈolk > vˈoɫk	/l/ darkens to /ɫ/ everywhere
+vˈoɫk		Final form
 
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Afrikaans: */vˈoɫɫ/ - /fˈɔɫ/ <vol>
@@ -779,6 +834,20 @@ STAGE 4: MIDDLE DUTCH
 hˈoːvot > ɦˈoːvot	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 ɦˈoːvot > ɦˈoːvət	Unstressed vowels reduce to /ə/
 ɦˈoːvət		Final form
+
+"high_1": /xˈɑu̯xɑz/ <hauhaz>
+	>Afrikaans: */ɦˈoːh/ - /ɦˈʊə̯χ/ <hoog>
+xˈɑu̯xɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑu̯xɑz > xˈɑu̯xɑ	Loss of word final /-z/ suffix
+xˈɑu̯xɑ > xˈɑu̯x	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑu̯x > hˈɑu̯h	/x/ -> /h/ except before obstruents
+STAGE 2: OLD DUTCH
+hˈɑu̯h > hˈou̯h	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+hˈou̯h > hˈoːh	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+STAGE 3: MIDDLE DUTCH
+hˈoːh > ɦˈoːh	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ɦˈoːh		Final form
 
 "here_1": /xˈeːr/ <hē₂r>
 	>Afrikaans: */ɦˈiə̯r/ - /ɦˈiɾ/ <hier>
@@ -1422,6 +1491,32 @@ sˈehʋɑn > zˈehʋɑn	Voiceless fricatives become voiced syllable-initially: /
 zˈehʋɑn > zˈehʋən	Unstressed vowels reduce to /ə/
 zˈehʋən		Final form
 
+"side_1": /sˈiːðɔ̃ː/ <sīdǭ>
+	>Afrikaans: */zˈɛi̯t/ - /sˈəi̯/ <sy>
+sˈiːðɔ̃ː		Etymon
+STAGE 1: WEST GERMANIC
+sˈiːðɔ̃ː > sˈiːðɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+sˈiːðɑ > sˈiːdɑ	/ð/ -> /d/
+STAGE 2: OLD DUTCH
+sˈiːdɑ > sˈɛi̯dɑ	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+STAGE 3: MIDDLE DUTCH
+sˈɛi̯dɑ > zˈɛi̯dɑ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zˈɛi̯dɑ > zˈɛi̯də	Unstressed vowels reduce to /ə/
+zˈɛi̯də > zˈɛi̯d	Final /ə/ is dropped
+zˈɛi̯d > zˈɛi̯t	Final obstruent devoicing
+zˈɛi̯t		Final form
+
+"sing_1": /sˈiŋɡʷɑnɑ̃/ <singwaną>
+	>Afrikaans: */zˈɪŋɡʷən/ - /sˈəŋ/ <sing>
+sˈiŋɡʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+sˈiŋɡʷɑn > zˈiŋɡʷɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zˈiŋɡʷɑn > zˈiŋɡʷən	Unstressed vowels reduce to /ə/
+zˈiŋɡʷən > zˈɪŋɡʷən	Short /i, y/ lowered to /ɪ, ʏ/
+zˈɪŋɡʷən		Final form
+
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
 	>Afrikaans: */zˈɪttən/ - /sˈət/ <sit>
 sˈitjɑnɑ̃		Etymon
@@ -1590,6 +1685,21 @@ STAGE 3: MIDDLE DUTCH
 tˈeon > tˈeən	Unstressed vowels reduce to /ə/
 tˈeən > tˈeːən	Short vowels in stressed open syllables become long
 tˈeːən		Final form
+
+"time_1": /tˈiːðiz/ <tīdiz>
+	>Afrikaans: */tˈɛi̯t/ - /tˈœi̯t/ <tyd>
+tˈiːðiz		Etymon
+STAGE 1: WEST GERMANIC
+tˈiːðiz > tˈiːði	Loss of word final /-z/ suffix
+tˈiːði > tˈiːdi	/ð/ -> /d/
+STAGE 2: OLD DUTCH
+tˈiːdi > tˈɛi̯di	Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+tˈɛi̯di > tˈɛi̯de	Unstressed short /i/ merged with /e/
+STAGE 3: MIDDLE DUTCH
+tˈɛi̯de > tˈɛi̯də	Unstressed vowels reduce to /ə/
+tˈɛi̯də > tˈɛi̯d	Final /ə/ is dropped
+tˈɛi̯d > tˈɛi̯t	Final obstruent devoicing
+tˈɛi̯t		Final form
 
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Afrikaans: */tˈoŋk/ - /tˈɔŋ/ <tong>
@@ -1847,6 +1957,30 @@ dˈœy̯zynde > dˈœy̯zəndə	Unstressed vowels reduce to /ə/
 dˈœy̯zəndə > dˈœy̯zənd	Final /ə/ is dropped
 dˈœy̯zənd > dˈœy̯zənt	Final obstruent devoicing
 dˈœy̯zənt		Final form
+
+"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
+	>Afrikaans: */ɫˈeu̯χt/ - /lˈəχ/ <lig>
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+lˈeu̯xt > ɫˈeu̯xt	/l/ darkens to /ɫ/ everywhere
+STAGE 3: AFRIKAANS
+ɫˈeu̯xt > ɫˈeu̯χt	/ɣ, x/ merged to /χ/
+ɫˈeu̯χt		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>Afrikaans: */ɫˈɪ̃ːχt/ - /lˈəχ/ <lig>
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
+ɫˈĩːxt > ɫˈɪ̃ːxt	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 3: AFRIKAANS
+ɫˈɪ̃ːxt > ɫˈɪ̃ːχt	/ɣ, x/ merged to /χ/
+ɫˈɪ̃ːχt		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
 	>Afrikaans: /nˈɑːm/ <naam> (5 changes)

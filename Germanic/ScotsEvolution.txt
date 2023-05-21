@@ -1,4 +1,4 @@
-Scots: 4.7% [5/107] (average 3.4 changes)
+Scots: 4.3% [5/116] (average 3.4 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Scots: */ʧˈæːzi/ - /ʧˈiːz/ <cheese>
@@ -79,6 +79,13 @@ STAGE 1: WEST GERMANIC
 ˈɑllɑz > ˈɑllɑ	Loss of word final /-z/ suffix
 ˈɑllɑ > ˈɑll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈɑll		Final form
+
+"apple_2": /ˈɑpluz/ <apluz>
+	>Scots: */ˈɑplu/ - /ˈeːpl̩/ <aipple>
+ˈɑpluz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑpluz > ˈɑplu	Loss of word final /-z/ suffix
+ˈɑplu		Final form
 
 "ash_1": /ˈɑskɔ̃ː/ <askǭ>
 	>Scots: */ˈɑʃ/ - /ˈɛs/ <ess>
@@ -220,6 +227,19 @@ drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 drˈiŋkɑn		Final form
+
+"dwarf_1": /dwˈerɣɑz/ <dwergaz>
+	>Scots: */dwˈeo̯rx/ - /drˈoe̯ç/ <droich>
+dwˈerɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+dwˈerɣɑz > dwˈerɣɑ	Loss of word final /-z/ suffix
+dwˈerɣɑ > dwˈerɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+dwˈerɣ > dwˈeu̯rɣ	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+dwˈeu̯rɣ > dwˈeo̯rɣ	Diphthong height harmonization
+STAGE 3: LATE OLD ENGLISH
+dwˈeo̯rɣ > dwˈeo̯rx	/ɣ/ -> /x/ word finally
+dwˈeo̯rx		Final form
 
 "I_1": /ˈek/ <ek>
 	>Scots: */ˈeʧ/ - /ˈɑː/ <A>
@@ -374,6 +394,16 @@ STAGE 3: LATE OLD ENGLISH
 fˈoɣl > fˈoɡl	/ɣ/ -> /ɡ/
 fˈoɡl		Final form
 
+"folk_1": /ɸˈulkɑ̃/ <fulką>
+	>Scots: */fˈolk/ - /fˈɔːk/ <fowk>
+ɸˈulkɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈolkɑ̃ > ɸˈolk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolk > fˈolk	/ɸ/ -> /f/
+fˈolk		Final form
+
 "full_1": /ɸˈullɑz/ <fullaz>
 	>Scots: */fˈoll/ - /fˈu/ <fou>
 ɸˈullɑz		Etymon
@@ -464,6 +494,17 @@ STAGE 3: OLD ENGLISH
 hˈɑu̯βod > hˈæɑ̯βod	Diphthong height harmonization
 hˈæɑ̯βod > hˈæɑ̯vod	/β/ merged with /v/ intervocalically, /f/ elsewhere
 hˈæɑ̯vod		Final form
+
+"high_1": /xˈɑu̯xɑz/ <hauhaz>
+	>Scots: */hˈæɑ̯h/ - /hˈiːx/ <heech>
+xˈɑu̯xɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑu̯xɑz > xˈɑu̯xɑ	Loss of word final /-z/ suffix
+xˈɑu̯xɑ > xˈɑu̯x	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑu̯x > hˈɑu̯h	/x/ -> /h/ except before obstruents
+STAGE 2: OLD ENGLISH
+hˈɑu̯h > hˈæɑ̯h	Diphthong height harmonization
+hˈæɑ̯h		Final form
 
 "here_1": /xˈeːr/ <hē₂r>
 	>Scots: */hˈeːo̯r/ - /hˈir/ <here>
@@ -835,6 +876,24 @@ sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 sˈexʷɑn > sˈehwɑn	/x/ -> /h/ except before obstruents
 sˈehwɑn		Final form
 
+"side_1": /sˈiːðɔ̃ː/ <sīdǭ>
+	>Scots: */sˈiːd/ - /sˈəi̯d/ <side>
+sˈiːðɔ̃ː		Etymon
+STAGE 1: WEST GERMANIC
+sˈiːðɔ̃ː > sˈiːðɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+sˈiːðɑ > sˈiːdɑ	/ð/ -> /d/
+STAGE 2: ANGLO-FRISIAN
+sˈiːdɑ > sˈiːdæ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+sˈiːdæ > sˈiːd	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+sˈiːd		Final form
+
+"sing_1": /sˈiŋɡʷɑnɑ̃/ <singwaną>
+	>Scots: */sˈiŋɡʷɑn/ - /sˈɪŋ/ <sing>
+sˈiŋɡʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+sˈiŋɡʷɑn		Final form
+
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
 	>Scots: */sˈittɑn/ - /sˈɪt/ <sit>
 sˈitjɑnɑ̃		Etymon
@@ -933,6 +992,14 @@ tˈexun		Etymon
 STAGE 1: WEST GERMANIC
 tˈexun > tˈehun	/x/ -> /h/ except before obstruents
 tˈehun		Final form
+
+"time_1": /tˈiːðiz/ <tīdiz>
+	>Scots: */tˈiːdi/ - /tʰˈəi̯d/ <tide>
+tˈiːðiz		Etymon
+STAGE 1: WEST GERMANIC
+tˈiːðiz > tˈiːði	Loss of word final /-z/ suffix
+tˈiːði > tˈiːdi	/ð/ -> /d/
+tˈiːdi		Final form
 
 "tree_2": /trˈewɑ̃/ <trewą>
 	>Scots: */trˈeo̯w/ - /tʰrˈiː/ <three>
@@ -1045,6 +1112,26 @@ STAGE 1: WEST GERMANIC
 θˈunniz > θˈynniz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 θˈynniz > θˈynni	Loss of word final /-z/ suffix
 θˈynni		Final form
+
+"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
+	>Scots: */lˈeo̯xt/ - /lˈɪxt/ <licht>
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+lˈeu̯xt > lˈeo̯xt	Diphthong height harmonization
+lˈeo̯xt		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>Scots: */lˈiːu̯xt/ - /lˈɪxt/ <licht>
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+lˈĩːxt > lˈiːxt	Vowel denasalization
+lˈiːxt > lˈiːu̯xt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+lˈiːu̯xt		Final form
 
 "fox_1": /ɸˈuxsɑz/ <fuhsaz>
 	>Scots: /fˈoks/ <fox> (5 changes)

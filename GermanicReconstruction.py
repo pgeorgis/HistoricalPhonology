@@ -425,9 +425,9 @@ def toFaroese(word, pos='', regions=[], **kwargs):
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
-        patterns=['ɔː', 'ɑː'],
-        repls=['ɔːu̯', 'ɛːa̯'],
-        description='Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/'
+        patterns=['ɔː', 'ɑː', 'iː'],
+        repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː'],
+        description='Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/'
     )
 
     return word

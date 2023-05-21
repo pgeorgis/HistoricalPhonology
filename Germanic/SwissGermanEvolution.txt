@@ -1,4 +1,4 @@
-Swiss German: 2.5% [2/81] (average 2.0 changes)
+Swiss German: 2.4% [2/85] (average 2.0 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Swiss German: */k͡xˈæːze/ - /χˈæːs/ <Chääs>
@@ -64,6 +64,15 @@ STAGE 1: WEST GERMANIC
 ˈɑllɑz > ˈɑllɑ	Loss of word final /-z/ suffix
 ˈɑllɑ > ˈɑll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈɑll		Final form
+
+"apple_2": /ˈɑpluz/ <apluz>
+	>Swiss German: */ˈɑple/ - /ˈœp͡fəl/ <Öpfel>
+ˈɑpluz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑpluz > ˈɑplu	Loss of word final /-z/ suffix
+STAGE 2: MIDDLE HIGH GERMAN
+ˈɑplu > ˈɑple	Unstressed vowels reduce to /e/
+ˈɑple		Final form
 
 "ash_1": /ˈɑskɔ̃ː/ <askǭ>
 	>Swiss German: */ˈɑʃʃe/ - /ˈæʃʃə/ <Äsche>
@@ -772,6 +781,31 @@ STAGE 3: SWISS GERMAN
 zˈehwen > zˈehven	/w/ -> /v/
 zˈehven		Final form
 
+"side_1": /sˈiːðɔ̃ː/ <sīdǭ>
+	>Swiss German: */zˈiːte/ - /sˈiːtə/ <Siite>
+sˈiːðɔ̃ː		Etymon
+STAGE 1: WEST GERMANIC
+sˈiːðɔ̃ː > sˈiːðɑ	/ɔ̃ː, ɔː/ suffix -> /ɑ/
+sˈiːðɑ > sˈiːdɑ	/ð/ -> /d/
+STAGE 2: OLD HIGH GERMAN
+sˈiːdɑ > sˈiːtɑ	High German consonant shift: /d/ -> /t/
+STAGE 3: MIDDLE HIGH GERMAN
+sˈiːtɑ > sˈiːte	Unstressed vowels reduce to /e/
+sˈiːte > zˈiːte	Initial and intervocalic /s/ -> /z/
+zˈiːte		Final form
+
+"sing_1": /sˈiŋɡʷɑnɑ̃/ <singwaną>
+	>Swiss German: */zˈiŋkʷen/ - /sˈiŋə/ <singe>
+sˈiŋɡʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+sˈiŋɡʷɑn > sˈiŋkʷɑn	High German consonant shift: /b, ɡ/ -> /p, k/
+STAGE 3: MIDDLE HIGH GERMAN
+sˈiŋkʷɑn > sˈiŋkʷen	Unstressed vowels reduce to /e/
+sˈiŋkʷen > zˈiŋkʷen	Initial and intervocalic /s/ -> /z/
+zˈiŋkʷen		Final form
+
 "sit_1": /sˈitjɑnɑ̃/ <sitjaną>
 	>Swiss German: */zˈiʦen/ - /z̥ˈiʦə/ <sitze>
 sˈitjɑnɑ̃		Etymon
@@ -848,6 +882,19 @@ tˈɑnθ > ʦˈɑnθ	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word
 STAGE 3: MIDDLE HIGH GERMAN
 ʦˈɑnd > ʦˈɑnt	Final obstruent devoicing
 ʦˈɑnt		Final form
+
+"time_1": /tˈiːðiz/ <tīdiz>
+	>Swiss German: */ʦˈiːte/ - /ʦˈiːt/ <Ziit>
+tˈiːðiz		Etymon
+STAGE 1: WEST GERMANIC
+tˈiːðiz > tˈiːði	Loss of word final /-z/ suffix
+tˈiːði > tˈiːdi	/ð/ -> /d/
+STAGE 2: OLD HIGH GERMAN
+tˈiːdi > ʦˈiːdi	High German consonant shift: /p, t/ -> /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈiːdi > ʦˈiːti	High German consonant shift: /d/ -> /t/
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈiːti > ʦˈiːte	Unstressed vowels reduce to /e/
+ʦˈiːte		Final form
 
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Swiss German: */ʦˈuŋke/ - /ʦˈuŋə/ <Zunge>

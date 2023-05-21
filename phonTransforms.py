@@ -14,6 +14,7 @@ globals().update(phone_classes)
 consonants = ''.join(consonants)
 vowels = ''.join(vowels)
 obstruents = ''.join(set(plosive + affricate + fricative))
+sonorants = ''.join(set(nasals + liquids + glides + approximants + list(vowels)))
 for phone_class in phone_classes:
     phone_classes[phone_class] = ''.join(phone_classes[phone_class])
 globals().update(phone_classes)

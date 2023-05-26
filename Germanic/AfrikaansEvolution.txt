@@ -1,4 +1,4 @@
-Afrikaans: 1.3% [2/155] (average 7.5 changes)
+Afrikaans: 1.3% [2/157] (average 7.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Afrikaans: */kˈæːs/ - /kˈɑːs/ <kaas>
@@ -608,6 +608,23 @@ STAGE 4: MIDDLE DUTCH
 fˈoss > vˈoss	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 vˈoss		Final form
 
+"follow_1": /ɸˈulɣɑːnɑ̃/ <fulgāną>
+	>Afrikaans: */vˈoɫχən/ - /fˈɔɫχ/ <volg>
+ɸˈulɣɑːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolɣɑn > fˈolɣɑn	/ɸ/ -> /f/
+STAGE 3: MIDDLE DUTCH
+fˈolɣɑn > vˈolɣɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vˈolɣɑn > vˈolɣən	Unstressed vowels reduce to /ə/
+vˈolɣən > vˈoɫɣən	/l/ darkens to /ɫ/ everywhere
+STAGE 4: AFRIKAANS
+vˈoɫɣən > vˈoɫχən	/ɣ, x/ merged to /χ/
+vˈoɫχən		Final form
+
 "folk_1": /ɸˈulkɑ̃/ <fulką>
 	>Afrikaans: */vˈoɫk/ - /fˈɔlk/ <volk>
 ɸˈulkɑ̃		Etymon
@@ -1139,6 +1156,17 @@ STAGE 3: MIDDLE DUTCH
 lˈɑŋk > ɫˈɑŋk	/l/ darkens to /ɫ/ everywhere
 ɫˈɑŋk		Final form
 
+"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
+	>Afrikaans: */ɫˈeu̯χt/ - /ɫˈəχ/ <lig>
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+lˈeu̯xt > ɫˈeu̯xt	/l/ darkens to /ɫ/ everywhere
+STAGE 3: AFRIKAANS
+ɫˈeu̯xt > ɫˈeu̯χt	/ɣ, x/ merged to /χ/
+ɫˈeu̯χt		Final form
+
 "liver_1": /lˈiβrɔː/ <librō>
 	>Afrikaans: */ɫˈɪʋr/ - /ɫˈɪə̯vər/ <lewer>
 lˈiβrɔː		Etymon
@@ -1155,6 +1183,19 @@ lˈiʋrə > ɫˈiʋrə	/l/ darkens to /ɫ/ everywhere
 ɫˈiʋrə > ɫˈɪʋrə	Short /i, y/ lowered to /ɪ, ʏ/
 ɫˈɪʋrə > ɫˈɪʋr	Final /ə/ is dropped
 ɫˈɪʋr		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>Afrikaans: */ɫˈɪ̃ːχt/ - /ɫˈəχ/ <lig>
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
+ɫˈĩːxt > ɫˈɪ̃ːxt	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 3: AFRIKAANS
+ɫˈɪ̃ːxt > ɫˈɪ̃ːχt	/ɣ, x/ merged to /χ/
+ɫˈɪ̃ːχt		Final form
 
 "louse_1": /lˈuːs/ <lūs>
 	>Afrikaans: */ɫˈœy̯s/ - /ɫˈœi̯s/ <luis>
@@ -1647,6 +1688,17 @@ swˈɑrt > sʋˈɑrt	/w, v/ merged to /ʋ/
 sʋˈɑrt > zʋˈɑrt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 zʋˈɑrt		Final form
 
+"sister_1": /swˈestɛːr/ <swestēr>
+	>Afrikaans: */zʋˈestər/ - /sˈœstər/ <suster>
+swˈestɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
+STAGE 2: MIDDLE DUTCH
+swˈestɛr > sʋˈestɛr	/w, v/ merged to /ʋ/
+sʋˈestɛr > zʋˈestɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zʋˈestɛr > zʋˈestər	Unstressed vowels reduce to /ə/
+zʋˈestər		Final form
+
 "sweet_1": /swˈɔːtuz/ <swōtuz>
 	>Afrikaans: */zʋˈuːt/ - /sˈut/ <soet>
 swˈɔːtuz		Etymon
@@ -1957,30 +2009,6 @@ dˈœy̯zynde > dˈœy̯zəndə	Unstressed vowels reduce to /ə/
 dˈœy̯zəndə > dˈœy̯zənd	Final /ə/ is dropped
 dˈœy̯zənd > dˈœy̯zənt	Final obstruent devoicing
 dˈœy̯zənt		Final form
-
-"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
-	>Afrikaans: */ɫˈeu̯χt/ - /lˈəχ/ <lig>
-lˈeu̯xtɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE DUTCH
-lˈeu̯xt > ɫˈeu̯xt	/l/ darkens to /ɫ/ everywhere
-STAGE 3: AFRIKAANS
-ɫˈeu̯xt > ɫˈeu̯χt	/ɣ, x/ merged to /χ/
-ɫˈeu̯χt		Final form
-
-"light_1": /lˈĩːxtɑz/ <linhtaz>
-	>Afrikaans: */ɫˈɪ̃ːχt/ - /lˈəχ/ <lig>
-lˈĩːxtɑz		Etymon
-STAGE 1: WEST GERMANIC
-lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
-lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE DUTCH
-lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
-ɫˈĩːxt > ɫˈɪ̃ːxt	Short /i, y/ lowered to /ɪ, ʏ/
-STAGE 3: AFRIKAANS
-ɫˈɪ̃ːxt > ɫˈɪ̃ːχt	/ɣ, x/ merged to /χ/
-ɫˈɪ̃ːχt		Final form
 
 "name_1": /nˈɑmɔː/ <namô>
 	>Afrikaans: /nˈɑːm/ <naam> (5 changes)

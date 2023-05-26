@@ -1,4 +1,4 @@
-Scots: 4.3% [5/116] (average 3.4 changes)
+Scots: 4.2% [5/118] (average 3.4 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Scots: */ʧˈæːzi/ - /ʧˈiːz/ <cheese>
@@ -394,6 +394,19 @@ STAGE 3: LATE OLD ENGLISH
 fˈoɣl > fˈoɡl	/ɣ/ -> /ɡ/
 fˈoɡl		Final form
 
+"follow_1": /ɸˈulɣɑːnɑ̃/ <fulgāną>
+	>Scots: */fˈolɡɑn/ - /fˈɔle/ <follae>
+ɸˈulɣɑːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolɣɑn > fˈolɣɑn	/ɸ/ -> /f/
+STAGE 3: LATE OLD ENGLISH
+fˈolɣɑn > fˈolɡɑn	/ɣ/ -> /ɡ/
+fˈolɡɑn		Final form
+
 "folk_1": /ɸˈulkɑ̃/ <fulką>
 	>Scots: */fˈolk/ - /fˈɔːk/ <fowk>
 ɸˈulkɑ̃		Etymon
@@ -662,6 +675,15 @@ lˈɑu̯β > lˈæɑ̯β	Diphthong height harmonization
 lˈæɑ̯β > lˈæɑ̯f	/β/ merged with /v/ intervocalically, /f/ elsewhere
 lˈæɑ̯f		Final form
 
+"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
+	>Scots: */lˈeo̯xt/ - /lˈɪxt/ <licht>
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+lˈeu̯xt > lˈeo̯xt	Diphthong height harmonization
+lˈeo̯xt		Final form
+
 "liver_1": /lˈiβrɔː/ <librō>
 	>Scots: */lˈifr/ - /lˈɪvər/ <liver>
 lˈiβrɔː		Etymon
@@ -675,6 +697,17 @@ lˈiβræ > lˈiβr	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 STAGE 4: OLD ENGLISH
 lˈiβr > lˈifr	/β/ merged with /v/ intervocalically, /f/ elsewhere
 lˈifr		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>Scots: */lˈiːu̯xt/ - /lˈɪxt/ <licht>
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+lˈĩːxt > lˈiːxt	Vowel denasalization
+lˈiːxt > lˈiːu̯xt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+lˈiːu̯xt		Final form
 
 "man_1": /mˈann/ <mann->
 	>Scots: */mˈann/ - /mˈɑn/ <man>
@@ -974,6 +1007,13 @@ swˈært > swˈæu̯rt	"Breaking" (diphthongization) of front vowels before /r, 
 swˈæu̯rt > swˈæɑ̯rt	Diphthong height harmonization
 swˈæɑ̯rt		Final form
 
+"sister_1": /swˈestɛːr/ <swestēr>
+	>Scots: */swˈestɛr/ - /sˈɪstər/ <sister>
+swˈestɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
+swˈestɛr		Final form
+
 "tooth_1": /tˈɑnθs/ <tanþs>
 	>Scots: */tˈoːθ/ - /tʰˈøθ/ <tuith>
 tˈɑnθs		Etymon
@@ -1112,26 +1152,6 @@ STAGE 1: WEST GERMANIC
 θˈunniz > θˈynniz	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 θˈynniz > θˈynni	Loss of word final /-z/ suffix
 θˈynni		Final form
-
-"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
-	>Scots: */lˈeo̯xt/ - /lˈɪxt/ <licht>
-lˈeu̯xtɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD ENGLISH
-lˈeu̯xt > lˈeo̯xt	Diphthong height harmonization
-lˈeo̯xt		Final form
-
-"light_1": /lˈĩːxtɑz/ <linhtaz>
-	>Scots: */lˈiːu̯xt/ - /lˈɪxt/ <licht>
-lˈĩːxtɑz		Etymon
-STAGE 1: WEST GERMANIC
-lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
-lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD ENGLISH
-lˈĩːxt > lˈiːxt	Vowel denasalization
-lˈiːxt > lˈiːu̯xt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-lˈiːu̯xt		Final form
 
 "fox_1": /ɸˈuxsɑz/ <fuhsaz>
 	>Scots: /fˈoks/ <fox> (5 changes)

@@ -1,4 +1,4 @@
-German: 36.1% [60/166] (average 7.1 changes)
+German: 36.3% [61/168] (average 7.1 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>German: */kʰˈæːzə/ - /kʰˈɛːzə/ <Käse>
@@ -838,6 +838,21 @@ STAGE 4: EARLY NEW HIGH GERMAN
 lˈoe̯p > lˈoə̯p	Unstressed /e/ reduces to /ə/
 lˈoə̯p		Final form
 
+"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
+	>German: */lˈiːxt/ - /lˈɪçt/ <Licht>
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈeu̯xt > lˈio̯xt	/eu̯/ -> /io̯/ when not umlauted
+STAGE 3: MIDDLE HIGH GERMAN
+lˈio̯xt > lˈie̯xt	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+lˈie̯xt > lˈiə̯xt	Unstressed /e/ reduces to /ə/
+STAGE 5: STANDARD GERMAN
+lˈiə̯xt > lˈiːxt	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
+lˈiːxt		Final form
+
 "liver_1": /lˈiβrɔː/ <librō>
 	>German: */lˈɪbʁə/ - /lˈeːbɐ/ <Leber>
 lˈiβrɔː		Etymon
@@ -856,6 +871,16 @@ lˈibʀə > lˈɪbʀə	Short high and mid vowels laxen and/or lower
 STAGE 6: STANDARD GERMAN
 lˈɪbʀə > lˈɪbʁə	/ʀ/ -> /ʁ/
 lˈɪbʁə		Final form
+
+"light_1": /lˈĩːxtɑz/ <linhtaz>
+	>German: */lˈɪ̃ːxt/ - /lˈaɪ̯çt/ <leicht>
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: EARLY NEW HIGH GERMAN
+lˈĩːxt > lˈɪ̃ːxt	Short high and mid vowels laxen and/or lower
+lˈɪ̃ːxt		Final form
 
 "louse_1": /lˈuːs/ <lūs>
 	>German: */lˈaʊ̯s/ - /laʊ̯s/ <Laus>
@@ -1329,6 +1354,25 @@ STAGE 4: STANDARD GERMAN
 zˈuːnə > zˈaʊ̯nə	Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
 zˈaʊ̯nə		Final form
 
+"sister_1": /swˈestɛːr/ <swestēr>
+	>German: */ʃvˈɛʃtɐ/ - /ʃvˈɛstɐ/ <Schwester>
+swˈestɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+swˈestɛr > ʃwˈeʃtɛr	/s/ -> /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃwˈeʃtɛr > ʃwˈeʃter	Unstressed vowels reduce to /e/
+STAGE 4: EARLY NEW HIGH GERMAN
+ʃwˈeʃter > ʃwˈeʃteʀ	/r/ -> /ʀ/
+ʃwˈeʃteʀ > ʃvˈeʃteʀ	/w/ -> /v/
+ʃvˈeʃteʀ > ʃvˈeʃtəʀ	Unstressed /e/ reduces to /ə/
+ʃvˈeʃtəʀ > ʃvˈɛʃtəʀ	Short high and mid vowels laxen and/or lower
+STAGE 5: STANDARD GERMAN
+ʃvˈɛʃtəʀ > ʃvˈɛʃtəʁ	/ʀ/ -> /ʁ/
+ʃvˈɛʃtəʁ > ʃvˈɛʃtɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
+ʃvˈɛʃtɐ		Final form
+
 "sweet_1": /swˈɔːtuz/ <swōtuz>
 	>German: */ʃvˈuːsə/ - /zˈyːs/ <süß>
 swˈɔːtuz		Etymon
@@ -1612,31 +1656,6 @@ dˈuːzente > dˈuːzəntə	Unstressed /e/ reduces to /ə/
 STAGE 6: STANDARD GERMAN
 dˈuːzəntə > dˈaʊ̯zəntə	Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/
 dˈaʊ̯zəntə		Final form
-
-"light_2": /lˈeu̯xtɑ̃/ <leuhtą>
-	>German: */lˈiːxt/ - /lˈɪçt/ <Licht>
-lˈeu̯xtɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-lˈeu̯xt > lˈio̯xt	/eu̯/ -> /io̯/ when not umlauted
-STAGE 3: MIDDLE HIGH GERMAN
-lˈio̯xt > lˈie̯xt	Unstressed vowels reduce to /e/
-STAGE 4: EARLY NEW HIGH GERMAN
-lˈie̯xt > lˈiə̯xt	Unstressed /e/ reduces to /ə/
-STAGE 5: STANDARD GERMAN
-lˈiə̯xt > lˈiːxt	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
-lˈiːxt		Final form
-
-"light_1": /lˈĩːxtɑz/ <linhtaz>
-	>German: */lˈɪ̃ːxt/ - /lˈaɪ̯çt/ <leicht>
-lˈĩːxtɑz		Etymon
-STAGE 1: WEST GERMANIC
-lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
-lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: EARLY NEW HIGH GERMAN
-lˈĩːxt > lˈɪ̃ːxt	Short high and mid vowels laxen and/or lower
-lˈɪ̃ːxt		Final form
 
 "old_1": /ˈɑldɑz/ <aldaz>
 	>German: /ˈalt/ <alt> (4 changes)
@@ -1978,6 +1997,24 @@ fˈue̯s > fˈuə̯s	Unstressed /e/ reduces to /ə/
 STAGE 5: STANDARD GERMAN
 fˈuə̯s > fˈuːs	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
 fˈuːs		Final form
+
+"follow_1": /ɸˈulɣɑːnɑ̃/ <fulgāną>
+	>German: /fˈɔlɡən/ <folgen> (8 changes)
+ɸˈulɣɑːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolɣɑn > fˈolɣɑn	/ɸ/ -> /f/
+STAGE 3: OLD HIGH GERMAN
+fˈolɣɑn > fˈolɡɑn	/β, ɣ/ -> /b, ɡ/ in all positions
+STAGE 4: MIDDLE HIGH GERMAN
+fˈolɡɑn > fˈolɡen	Unstressed vowels reduce to /e/
+STAGE 5: EARLY NEW HIGH GERMAN
+fˈolɡen > fˈolɡən	Unstressed /e/ reduces to /ə/
+fˈolɡən > fˈɔlɡən	Short high and mid vowels laxen and/or lower
+fˈɔlɡən		Final form
 
 "folk_1": /ɸˈulkɑ̃/ <fulką>
 	>German: /fˈɔlk/ <Volk> (4 changes)

@@ -533,19 +533,53 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # /θ/ -> /d/
     word.sub('θ', 'd')
 
+    # /β/ -> /v/
+    word.sub('β', 'v')
+
+    # Final obstruent devoicing (fricatives first, later stops)
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'], description='Final obstruent devoicing (fricatives first, later stops)')
+
     word.set_stage('Middle Low German')
 
+    # /w/ -> /v/
+    word.sub('w', 'v')
+
+    # /sk, sʧ(i)/ -> /ʃ/
+    word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ -> /ʃ/')
+
     word.set_stage('Modern Low German')
+
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Dutch)
+    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
-    # /eː, oː/ -> /eɪ̯, ɔʊ̯/
+    # /eː, oː, øː/ -> /eɪ̯, ɔʊ̯/
     word.multisub(
-        patterns=['eː', 'oː'],
-        repls=['eɪ̯', 'ɔʊ̯'],
-        description='/eː, oː/ -> /eɪ̯, ɔʊ̯/'
+        patterns=['eː', 'oː', 'øː'],
+        repls=['eɪ̯', 'ɔʊ̯', 'øʏ̯'],
+        description='/eː, oː, øː/ -> /eɪ̯, ɔʊ̯, øʏ̯/'
     )
+
+    # Short vowels lower/laxen
+    word.set_rule(
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)', 
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        id='Germanic short vowel laxening',
+        description='Short high and mid vowels laxen and/or lower'
+    )
+
+    # Postvocalic /r/ is vocalized to /ɐ̯/
+    word.multisub(
+        patterns=['ər', rf'([{vowels}][ː̯]?)r'], 
+        repls=['ɐ', r'\1ɐ̯'], 
+        description='Postvocalic /r/ is vocalized to /ɐ~ɐ̯/')
 
     return word
 
@@ -976,7 +1010,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         repls=['eː', 'øː'],
         description='Lengthened /ɪː, ʏː/ lowered to /eː, øː/')
 
-    # Lengthening of (non-low?) vowels before /r/ + dental consonant
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Low German)
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Final /ə/ is dropped

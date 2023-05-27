@@ -56,9 +56,6 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     # /ɛː/ -> /aː/
     word.sub('ɛː', 'aː')
 
-    # Final /ɔː/ -> /o/
-    word.sub('ɔː$', 'o')
-
     return word
 
 def toProtoNorse(word, pos='', regions=[], **kwargs):
@@ -124,6 +121,11 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
         description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'
     )
     #word.end_rule('Norse i-umlaut')
+
+    # Final short /ɔ/ becomes /u/
+    word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
+    # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
+    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 
     return word
 
@@ -612,6 +614,11 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         immediate=True
     )
 
+    # Final short /ɔ/ becomes /u/
+    word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
+    # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
+    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
+
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
     word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ', 
              exception=[rf'ɑ([{consonants}])\1'],
@@ -696,7 +703,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     # Middle English stressed vowel changes
     word.sub('ˈæː', 'ˈɛː', description='Stressed /æː/ -> /ɛː/')
-    word.sub('ˈɑː', 'ˈɔː', description='Stressed /ɑː/ -> /ɔː/')
+    word.sub(f'ˈɑː(?![{consonants}]*ɑ)', 'ˈɔː', description='Stressed /ɑː/ -> /ɔː/') # unless followed by /ɑ/ in the next syllable, e.g. <name>
     word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ -> /e(ː)/') # happens again, separate from Old English
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ -> /i(ː)/')
@@ -858,9 +865,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, u̯o/
     word.multisub(
-        patterns=['iː', 'yː', 'ɔː', 'eː'],
-        repls=['ɛi̯', 'œy̯', 'uo̯', 'iə̯'],
-        description='Long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/'
+        patterns=['ˈiː', 'ˈyː', 'ˈɔː', 'ˈeː'],
+        repls=['ˈɛi̯', 'ˈœy̯', 'ˈuo̯', 'ˈiə̯'],
+        description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/'
     )
 
     # Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
@@ -1036,11 +1043,14 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
+    # Final short /ɔ/ becomes /ɑ/
+    word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
+
     # Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/
     word.multisub(
-        patterns=['eː', '[oɔ]ː'],
-        repls=['ie̯', 'uo̯'],
-        description='Long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/',
+        patterns=['ˈeː', 'ˈ[oɔ]ː'],
+        repls=['ˈie̯', 'ˈuo̯'],
+        description='Stressed long mid vowels diphthongize: /eː, oː~ɔː/ -> /ie̯, uo̯/',
     )
 
     # /ɑi̯, ɑu̯/ -> /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)

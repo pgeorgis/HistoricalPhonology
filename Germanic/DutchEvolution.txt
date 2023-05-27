@@ -1,4 +1,4 @@
-Dutch: 53.0% [88/166] (average 6.5 changes)
+Dutch: 55.4% [92/166] (average 6.6 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -85,7 +85,7 @@ STAGE 3: MIDDLE DUTCH
 ˈoːs		Final form
 
 "better_1": /bˈɑtizɔːː/ <batizô>
-	>Dutch: */bˈæːtəɾ/ - /bˈeːtəɾ/ <beter>
+	>Dutch: */bˈætɑɾ/ - /bˈeːtəɾ/ <beter>
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -93,14 +93,14 @@ STAGE 2: WEST GERMANIC
 bˈɑtizɔː > bˈætizɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 bˈætizɔː > bˈætirɔː	/z/ -> /r/
 STAGE 3: OLD DUTCH
-bˈætirɔː > bˈæterɔː	Unstressed short /i/ merged with /e/
+bˈætirɔː > bˈætrɔː	Elision of intertonic unstressed vowels
 STAGE 4: MIDDLE DUTCH
-bˈæterɔː > bˈætərə	Unstressed vowels reduce to /ə/
-bˈætərə > bˈæːtərə	Short vowels in stressed open syllables become long
-bˈæːtərə > bˈæːtər	Final /ə/ is dropped
+bˈætrɔː > bˈætrə	Unstressed vowels reduce to /ə/
+bˈætrə > bˈætr	Final /ə/ is dropped
+bˈætr > bˈætɑr	Insert /ɑ/ to break up illegal consonant clusters at end of words
 STAGE 5: DUTCH
-bˈæːtər > bˈæːtəɾ	/r/ -> /ɾ/
-bˈæːtəɾ		Final form
+bˈætɑr > bˈætɑɾ	/r/ -> /ɾ/
+bˈætɑɾ		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
 	>Dutch: */bɾˈeu̯st/ - /bˈɔɾst/ <borst>
@@ -164,22 +164,6 @@ STAGE 2: MIDDLE DUTCH
 STAGE 3: DUTCH
 ˈeːrt > ˈeːɾt	/r/ -> /ɾ/
 ˈeːɾt		Final form
-
-"father_1": /ɸˈɑðɛːr/ <fadēr>
-	>Dutch: */vˈɑːdəɾ/ - /vˈaːdəɾ/ <vader>
-ɸˈɑðɛːr		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-ɸˈɑðɛr > fˈɑðɛr	/ɸ/ -> /f/
-fˈɑðɛr > fˈɑdɛr	/ð/ -> /d/
-STAGE 3: MIDDLE DUTCH
-fˈɑdɛr > vˈɑdɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-vˈɑdɛr > vˈɑdər	Unstressed vowels reduce to /ə/
-vˈɑdər > vˈɑːdər	Short vowels in stressed open syllables become long
-STAGE 4: DUTCH
-vˈɑːdər > vˈɑːdəɾ	/r/ -> /ɾ/
-vˈɑːdəɾ		Final form
 
 "four_1": /ɸˈeðwɔːr/ <fedwōr>
 	>Dutch: */vˈɛʋəɾ/ - /vˈiɾ/ <vier>
@@ -463,22 +447,23 @@ hˈonɑŋk > ɦˈonɑŋk	Voiceless fricatives become voiced syllable-initially: 
 ɦˈoːnəŋk		Final form
 
 "hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Dutch: */ɦˈɔndəɾət/ - /ɦˈɔndəɾt/ <honderd>
+	>Dutch: */ɦˈɔndɾət/ - /ɦˈɔndəɾt/ <honderd>
 xˈundɑrɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈundɑrɑð > hˈundɑrɑð	/x/ -> /h/ except before obstruents
 hˈundɑrɑð > hˈundɑrɑd	/ð/ -> /d/
 STAGE 2: OLD DUTCH
-hˈundɑrɑd > hˈondɑrɑd	Short /u/ lowered to /o/
-hˈondɑrɑd > hˈondɑrɑt	Final obstruent devoicing
+hˈundɑrɑd > hˈundrɑd	Elision of intertonic unstressed vowels
+hˈundrɑd > hˈondrɑd	Short /u/ lowered to /o/
+hˈondrɑd > hˈondrɑt	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
-hˈondɑrɑt > ɦˈondɑrɑt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-ɦˈondɑrɑt > ɦˈondərət	Unstressed vowels reduce to /ə/
+hˈondrɑt > ɦˈondrɑt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ɦˈondrɑt > ɦˈondrət	Unstressed vowels reduce to /ə/
 STAGE 4: DUTCH
-ɦˈondərət > ɦˈondəɾət	/r/ -> /ɾ/
-ɦˈondəɾət > ɦˈɔndəɾət	Short high and mid vowels laxen and/or lower
-ɦˈɔndəɾət		Final form
+ɦˈondrət > ɦˈondɾət	/r/ -> /ɾ/
+ɦˈondɾət > ɦˈɔndɾət	Short high and mid vowels laxen and/or lower
+ɦˈɔndɾət		Final form
 
 "hunger_2": /xˈuŋɡruz/ <hungruz>
 	>Dutch: */ɦˈɔŋɡɑɾ/ - /ɦˈɔŋəɾ/ <honger>
@@ -686,24 +671,8 @@ mˈelək > mˈeɫək	/l/ darkens to /ɫ/ everywhere
 mˈeɫək > mˈeːɫək	Short vowels in stressed open syllables become long
 mˈeːɫək		Final form
 
-"fingernail_1": /nˈɑɣlɑz/ <naglaz>
-	>Dutch: */nˈɑːχəɫ/ - /nˈaːχəɫ/ <nagel>
-nˈɑɣlɑz		Etymon
-STAGE 1: WEST GERMANIC
-nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-z/ suffix
-nˈɑɣlɑ > nˈɑɣl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-nˈɑɣl > nˈɑɣɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
-STAGE 3: MIDDLE DUTCH
-nˈɑɣɑl > nˈɑɣəl	Unstressed vowels reduce to /ə/
-nˈɑɣəl > nˈɑɣəɫ	/l/ darkens to /ɫ/ everywhere
-nˈɑɣəɫ > nˈɑːɣəɫ	Short vowels in stressed open syllables become long
-STAGE 4: DUTCH
-nˈɑːɣəɫ > nˈɑːχəɫ	/ɣ, x/ merged to /χ/
-nˈɑːχəɫ		Final form
-
 "naked_1": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Dutch: */nˈɑːkʷət/ - /nˈaːkt/ <naakt>
+	>Dutch: */nˈaːkʷət/ - /nˈaːkt/ <naakt>
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -714,21 +683,12 @@ nˈɑkʷɑd > nˈɑkʷɑt	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
 nˈɑkʷɑt > nˈɑkʷət	Unstressed vowels reduce to /ə/
 nˈɑkʷət > nˈɑːkʷət	Short vowels in stressed open syllables become long
-nˈɑːkʷət		Final form
-
-"name_1": /nˈɑmɔːː/ <namô>
-	>Dutch: */nˈɑːm/ - /nˈaːm/ <naam>
-nˈɑmɔːː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
-STAGE 2: MIDDLE DUTCH
-nˈɑmɔː > nˈɑmə	Unstressed vowels reduce to /ə/
-nˈɑmə > nˈɑːmə	Short vowels in stressed open syllables become long
-nˈɑːmə > nˈɑːm	Final /ə/ is dropped
-nˈɑːm		Final form
+STAGE 4: DUTCH
+nˈɑːkʷət > nˈaːkʷət	Long /ɑː/ is fronted to /aː/
+nˈaːkʷət		Final form
 
 "nose_1": /nˈɑsɔː/ <nasō>
-	>Dutch: */nˈɑːs/ - /nˈøːs/ <neus>
+	>Dutch: */nˈaːs/ - /nˈøːs/ <neus>
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -738,20 +698,24 @@ nˈɑzɔ > nˈɑzə	Unstressed vowels reduce to /ə/
 nˈɑzə > nˈɑːzə	Short vowels in stressed open syllables become long
 nˈɑːzə > nˈɑːz	Final /ə/ is dropped
 nˈɑːz > nˈɑːs	Final obstruent devoicing
-nˈɑːs		Final form
+STAGE 3: DUTCH
+nˈɑːs > nˈaːs	Long /ɑː/ is fronted to /aː/
+nˈaːs		Final form
 
 "needle_1": /nˈɛːθlɔː/ <nēþlō>
 	>Dutch: */nˈaːdɑɫ/ - /nˈaːɫt/ <naald>
 nˈɛːθlɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːθlɔː > nˈɛːθlɔ	Long vowels are shortened in unstressed syllables
-nˈɛːθlɔ > nˈaːθlɔ	/ɛː/ -> /aː/
+nˈɛːθlɔ > nˈɑːθlɔ	/ɛː/ -> /ɑː/
 STAGE 2: MIDDLE DUTCH
-nˈaːθlɔ > nˈaːdlɔ	Dental fricatives /θ, ð/ merged with /d/
-nˈaːdlɔ > nˈaːdlə	Unstressed vowels reduce to /ə/
-nˈaːdlə > nˈaːdɫə	/l/ darkens to /ɫ/ everywhere
-nˈaːdɫə > nˈaːdɫ	Final /ə/ is dropped
-nˈaːdɫ > nˈaːdɑɫ	Insert /ɑ/ to break up illegal consonant clusters at end of words
+nˈɑːθlɔ > nˈɑːdlɔ	Dental fricatives /θ, ð/ merged with /d/
+nˈɑːdlɔ > nˈɑːdlə	Unstressed vowels reduce to /ə/
+nˈɑːdlə > nˈɑːdɫə	/l/ darkens to /ɫ/ everywhere
+nˈɑːdɫə > nˈɑːdɫ	Final /ə/ is dropped
+nˈɑːdɫ > nˈɑːdɑɫ	Insert /ɑ/ to break up illegal consonant clusters at end of words
+STAGE 3: DUTCH
+nˈɑːdɑɫ > nˈaːdɑɫ	Long /ɑː/ is fronted to /aː/
 nˈaːdɑɫ		Final form
 
 "new_1": /nˈiu̯jɑz/ <niwjaz>
@@ -971,24 +935,6 @@ tˈeon > tˈeən	Unstressed vowels reduce to /ə/
 tˈeən > tˈeːən	Short vowels in stressed open syllables become long
 tˈeːən		Final form
 
-"tear_2": /trˈɑxnuz/ <trahnuz>
-	>Dutch: */tɾˈɑːn/ - /tɾˈaːn/ <traan>
-trˈɑxnuz		Etymon
-STAGE 1: WEST GERMANIC
-trˈɑxnuz > trˈɑxnu	Loss of word final /-z/ suffix
-trˈɑxnu > trˈɑhnu	/x/ -> /h/ except before obstruents
-trˈɑhnu > trˈɑn̥u	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
-trˈɑn̥u > trˈɑnu	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-STAGE 2: OLD DUTCH
-trˈɑnu > trˈɑno	Short /u/ lowered to /o/
-STAGE 3: MIDDLE DUTCH
-trˈɑno > trˈɑnə	Unstressed vowels reduce to /ə/
-trˈɑnə > trˈɑːnə	Short vowels in stressed open syllables become long
-trˈɑːnə > trˈɑːn	Final /ə/ is dropped
-STAGE 4: DUTCH
-trˈɑːn > tɾˈɑːn	/r/ -> /ɾ/
-tɾˈɑːn		Final form
-
 "tongue_1": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Dutch: */tˈɔŋk/ - /tˈɔŋ/ <tong>
 tˈuŋɡɔ̃ː		Etymon
@@ -1020,19 +966,6 @@ STAGE 2: WEST GERMANIC
 STAGE 3: DUTCH
 ˈon > ˈɔn	Short high and mid vowels laxen and/or lower
 ˈɔn		Final form
-
-"water_1": /wˈɑtɔːr/ <watōr>
-	>Dutch: */ʋˈɑːtəɾ/ - /ʋˈaːtəɾ/ <water>
-wˈɑtɔːr		Etymon
-STAGE 1: NORTHWEST GERMANIC
-wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
-STAGE 2: MIDDLE DUTCH
-wˈɑtɔr > ʋˈɑtɔr	/w, v/ merged to /ʋ/
-ʋˈɑtɔr > ʋˈɑtər	Unstressed vowels reduce to /ə/
-ʋˈɑtər > ʋˈɑːtər	Short vowels in stressed open syllables become long
-STAGE 3: DUTCH
-ʋˈɑːtər > ʋˈɑːtəɾ	/r/ -> /ɾ/
-ʋˈɑːtəɾ		Final form
 
 "worm_2": /wˈurmiz/ <wurmiz>
 	>Dutch: */ʋˈʏɾm/ - /ʋˈɔɾm/ <worm>
@@ -1128,6 +1061,26 @@ STAGE 4: DUTCH
 dˈonr > dˈonɾ	/r/ -> /ɾ/
 dˈonɾ > dˈɔnɾ	Short high and mid vowels laxen and/or lower
 dˈɔnɾ		Final form
+
+"thousand_1": /θˈuːsundiː/ <þūsundī>
+	>Dutch: */dˈœy̯snt/ - /dˈœy̯zənt/ <duizend>
+θˈuːsundiː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːsyndi	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 3: OLD DUTCH
+θˈuːsyndi > θˈuːsndi	Elision of intertonic unstressed vowels
+θˈuːsndi > θˈyːsndi	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+θˈyːsndi > θˈœy̯sndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+θˈœy̯sndi > θˈœy̯snde	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
+θˈœy̯snde > ðˈœy̯snde	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ðˈœy̯snde > dˈœy̯snde	Dental fricatives /θ, ð/ merged with /d/
+dˈœy̯snde > dˈœy̯sndə	Unstressed vowels reduce to /ə/
+dˈœy̯sndə > dˈœy̯snd	Final /ə/ is dropped
+dˈœy̯snd > dˈœy̯snt	Final obstruent devoicing
+dˈœy̯snt		Final form
 
 "oak_1": /ˈɑi̯ks/ <aiks>
 	>Dutch: /ˈɛi̯k/ <eik> (3 changes)
@@ -1415,6 +1368,23 @@ STAGE 2: MIDDLE DUTCH
 ˈetɑn > ˈetən	Unstressed vowels reduce to /ə/
 ˈetən > ˈeːtən	Short vowels in stressed open syllables become long
 ˈeːtən		Final form
+
+"father_1": /ɸˈɑðɛːr/ <fadēr>
+	>Dutch: /vˈaːdəɾ/ <vader> (8 changes)
+ɸˈɑðɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸˈɑðɛr > fˈɑðɛr	/ɸ/ -> /f/
+fˈɑðɛr > fˈɑdɛr	/ð/ -> /d/
+STAGE 3: MIDDLE DUTCH
+fˈɑdɛr > vˈɑdɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vˈɑdɛr > vˈɑdər	Unstressed vowels reduce to /ə/
+vˈɑdər > vˈɑːdər	Short vowels in stressed open syllables become long
+STAGE 4: DUTCH
+vˈɑːdər > vˈɑːdəɾ	/r/ -> /ɾ/
+vˈɑːdəɾ > vˈaːdəɾ	Long /ɑː/ is fronted to /aː/
+vˈaːdəɾ		Final form
 
 "fast_2": /ɸˈɑstuz/ <fastuz>
 	>Dutch: /vˈɑst/ <vast> (6 changes)
@@ -1707,17 +1677,18 @@ hˈɑndo > ɦˈɑndo	Voiceless fricatives become voiced syllable-initially: /f, 
 ɦˈɑnt		Final form
 
 "hair_1": /xˈɛːrɑ̃/ <hērą>
-	>Dutch: /ɦˈaːɾ/ <haar> (5 changes)
+	>Dutch: /ɦˈaːɾ/ <haar> (6 changes)
 xˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
-xˈɛːrɑ̃ > xˈaːrɑ̃	/ɛː/ -> /aː/
+xˈɛːrɑ̃ > xˈɑːrɑ̃	/ɛː/ -> /ɑː/
 STAGE 2: WEST GERMANIC
-xˈaːrɑ̃ > xˈaːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈaːr > hˈaːr	/x/ -> /h/ except before obstruents
+xˈɑːrɑ̃ > xˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑːr > hˈɑːr	/x/ -> /h/ except before obstruents
 STAGE 3: MIDDLE DUTCH
-hˈaːr > ɦˈaːr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+hˈɑːr > ɦˈɑːr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
 STAGE 4: DUTCH
-ɦˈaːr > ɦˈaːɾ	/r/ -> /ɾ/
+ɦˈɑːr > ɦˈɑːɾ	/r/ -> /ɾ/
+ɦˈɑːɾ > ɦˈaːɾ	Long /ɑː/ is fronted to /aː/
 ɦˈaːɾ		Final form
 
 "skin_1": /xˈuːðiz/ <hūdiz>
@@ -1799,14 +1770,15 @@ STAGE 2: OLD DUTCH
 ˈɛi̯s		Final form
 
 "year_1": /jˈɛːrɑ̃/ <jērą>
-	>Dutch: /jˈaːɾ/ <jaar> (3 changes)
+	>Dutch: /jˈaːɾ/ <jaar> (4 changes)
 jˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
-jˈɛːrɑ̃ > jˈaːrɑ̃	/ɛː/ -> /aː/
+jˈɛːrɑ̃ > jˈɑːrɑ̃	/ɛː/ -> /ɑː/
 STAGE 2: WEST GERMANIC
-jˈaːrɑ̃ > jˈaːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+jˈɑːrɑ̃ > jˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: DUTCH
-jˈaːr > jˈaːɾ	/r/ -> /ɾ/
+jˈɑːr > jˈɑːɾ	/r/ -> /ɾ/
+jˈɑːɾ > jˈaːɾ	Long /ɑː/ is fronted to /aː/
 jˈaːɾ		Final form
 
 "calf_1": /kˈɑlβɑz/ <kalbaz>
@@ -1888,14 +1860,16 @@ lˈœy̯s > ɫˈœy̯s	/l/ darkens to /ɫ/ everywhere
 ɫˈœy̯s		Final form
 
 "moon_1": /mˈɛːnɔːː/ <mēnô>
-	>Dutch: /mˈaːn/ <maan> (4 changes)
+	>Dutch: /mˈaːn/ <maan> (5 changes)
 mˈɛːnɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːː > mˈɛːnɔː	Long vowels are shortened in unstressed syllables
-mˈɛːnɔː > mˈaːnɔː	/ɛː/ -> /aː/
+mˈɛːnɔː > mˈɑːnɔː	/ɛː/ -> /ɑː/
 STAGE 2: MIDDLE DUTCH
-mˈaːnɔː > mˈaːnə	Unstressed vowels reduce to /ə/
-mˈaːnə > mˈaːn	Final /ə/ is dropped
+mˈɑːnɔː > mˈɑːnə	Unstressed vowels reduce to /ə/
+mˈɑːnə > mˈɑːn	Final /ə/ is dropped
+STAGE 3: DUTCH
+mˈɑːn > mˈaːn	Long /ɑː/ is fronted to /aː/
 mˈaːn		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
@@ -1938,6 +1912,23 @@ mˈuːs > mˈyːs	/uː/ -> /yː/
 mˈyːs > mˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 mˈœy̯s		Final form
 
+"fingernail_1": /nˈɑɣlɑz/ <naglaz>
+	>Dutch: /nˈaːχəɫ/ <nagel> (8 changes)
+nˈɑɣlɑz		Etymon
+STAGE 1: WEST GERMANIC
+nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-z/ suffix
+nˈɑɣlɑ > nˈɑɣl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+nˈɑɣl > nˈɑɣɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
+STAGE 3: MIDDLE DUTCH
+nˈɑɣɑl > nˈɑɣəl	Unstressed vowels reduce to /ə/
+nˈɑɣəl > nˈɑɣəɫ	/l/ darkens to /ɫ/ everywhere
+nˈɑɣəɫ > nˈɑːɣəɫ	Short vowels in stressed open syllables become long
+STAGE 4: DUTCH
+nˈɑːɣəɫ > nˈaːɣəɫ	Long /ɑː/ is fronted to /aː/
+nˈaːɣəɫ > nˈaːχəɫ	/ɣ, x/ merged to /χ/
+nˈaːχəɫ		Final form
+
 "night_1": /nˈɑxts/ <nahts>
 	>Dutch: /nˈɑχt/ <nacht> (2 changes)
 nˈɑxts		Etymon
@@ -1946,6 +1937,19 @@ nˈɑxts > nˈɑxt	Loss of word final /-z/ suffix
 STAGE 2: DUTCH
 nˈɑxt > nˈɑχt	/ɣ, x/ merged to /χ/
 nˈɑχt		Final form
+
+"name_1": /nˈɑmɔːː/ <namô>
+	>Dutch: /nˈaːm/ <naam> (5 changes)
+nˈɑmɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: MIDDLE DUTCH
+nˈɑmɔː > nˈɑmə	Unstressed vowels reduce to /ə/
+nˈɑmə > nˈɑːmə	Short vowels in stressed open syllables become long
+nˈɑːmə > nˈɑːm	Final /ə/ is dropped
+STAGE 3: DUTCH
+nˈɑːm > nˈaːm	Long /ɑː/ is fronted to /aː/
+nˈaːm		Final form
 
 "nine_1": /nˈewun/ <newun>
 	>Dutch: /nˈeːχən/ <negen> (5 changes)
@@ -2063,15 +2067,17 @@ zˈɪttən > zˈɪtən	Loss of gemination
 zˈɪtən		Final form
 
 "sleep_1": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Dutch: /sɫˈaːpən/ <slapen> (4 changes)
+	>Dutch: /sɫˈaːpən/ <slapen> (5 changes)
 slˈɛːpɑnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
-slˈɛːpɑnɑ̃ > slˈaːpɑnɑ̃	/ɛː/ -> /aː/
+slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ -> /ɑː/
 STAGE 2: WEST GERMANIC
-slˈaːpɑnɑ̃ > slˈaːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+slˈɑːpɑnɑ̃ > slˈɑːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: MIDDLE DUTCH
-slˈaːpɑn > slˈaːpən	Unstressed vowels reduce to /ə/
-slˈaːpən > sɫˈaːpən	/l/ darkens to /ɫ/ everywhere
+slˈɑːpɑn > slˈɑːpən	Unstressed vowels reduce to /ə/
+slˈɑːpən > sɫˈɑːpən	/l/ darkens to /ɫ/ everywhere
+STAGE 4: DUTCH
+sɫˈɑːpən > sɫˈaːpən	Long /ɑː/ is fronted to /aː/
 sɫˈaːpən		Final form
 
 "snow_1": /snˈɑi̯wɑz/ <snaiwaz>
@@ -2176,6 +2182,25 @@ tˈɛi̯də > tˈɛi̯d	Final /ə/ is dropped
 tˈɛi̯d > tˈɛi̯t	Final obstruent devoicing
 tˈɛi̯t		Final form
 
+"tear_2": /trˈɑxnuz/ <trahnuz>
+	>Dutch: /tɾˈaːn/ <traan> (10 changes)
+trˈɑxnuz		Etymon
+STAGE 1: WEST GERMANIC
+trˈɑxnuz > trˈɑxnu	Loss of word final /-z/ suffix
+trˈɑxnu > trˈɑhnu	/x/ -> /h/ except before obstruents
+trˈɑhnu > trˈɑn̥u	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+trˈɑn̥u > trˈɑnu	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+STAGE 2: OLD DUTCH
+trˈɑnu > trˈɑno	Short /u/ lowered to /o/
+STAGE 3: MIDDLE DUTCH
+trˈɑno > trˈɑnə	Unstressed vowels reduce to /ə/
+trˈɑnə > trˈɑːnə	Short vowels in stressed open syllables become long
+trˈɑːnə > trˈɑːn	Final /ə/ is dropped
+STAGE 4: DUTCH
+trˈɑːn > tɾˈɑːn	/r/ -> /ɾ/
+tɾˈɑːn > tɾˈaːn	Long /ɑː/ is fronted to /aː/
+tɾˈaːn		Final form
+
 "two_1": /twˈɑi̯/ <twai>
 	>Dutch: /tʋˈeː/ <twee> (3 changes)
 twˈɑi̯		Etymon
@@ -2197,6 +2222,20 @@ wˈɑrm > ʋˈɑrm	/w, v/ merged to /ʋ/
 STAGE 3: DUTCH
 ʋˈɑrm > ʋˈɑɾm	/r/ -> /ɾ/
 ʋˈɑɾm		Final form
+
+"water_1": /wˈɑtɔːr/ <watōr>
+	>Dutch: /ʋˈaːtəɾ/ <water> (6 changes)
+wˈɑtɔːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
+STAGE 2: MIDDLE DUTCH
+wˈɑtɔr > ʋˈɑtɔr	/w, v/ merged to /ʋ/
+ʋˈɑtɔr > ʋˈɑtər	Unstressed vowels reduce to /ə/
+ʋˈɑtər > ʋˈɑːtər	Short vowels in stressed open syllables become long
+STAGE 3: DUTCH
+ʋˈɑːtər > ʋˈɑːtəɾ	/r/ -> /ɾ/
+ʋˈɑːtəɾ > ʋˈaːtəɾ	Long /ɑː/ is fronted to /aː/
+ʋˈaːtəɾ		Final form
 
 "way_1": /wˈeɣɑz/ <wegaz>
 	>Dutch: /ʋˈɛχ/ <weg> (6 changes)
@@ -2318,22 +2357,3 @@ dˈorn > dˈoːrn	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: DUTCH
 dˈoːrn > dˈoːɾn	/r/ -> /ɾ/
 dˈoːɾn		Final form
-
-"thousand_1": /θˈuːsundiː/ <þūsundī>
-	>Dutch: /dˈœy̯zənt/ <duizend> (11 changes)
-θˈuːsundiː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-θˈuːsundi > θˈuːsyndi	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: OLD DUTCH
-θˈuːsyndi > θˈyːsyndi	/uː/ -> /yː/
-θˈyːsyndi > θˈœy̯syndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-θˈœy̯syndi > θˈœy̯synde	Unstressed short /i/ merged with /e/
-STAGE 4: MIDDLE DUTCH
-θˈœy̯synde > ðˈœy̯zynde	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
-ðˈœy̯zynde > dˈœy̯zynde	Dental fricatives /θ, ð/ merged with /d/
-dˈœy̯zynde > dˈœy̯zəndə	Unstressed vowels reduce to /ə/
-dˈœy̯zəndə > dˈœy̯zənd	Final /ə/ is dropped
-dˈœy̯zənd > dˈœy̯zənt	Final obstruent devoicing
-dˈœy̯zənt		Final form

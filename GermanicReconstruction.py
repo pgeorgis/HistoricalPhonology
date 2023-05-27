@@ -54,7 +54,7 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # /ɛː/ -> /aː/
-    word.sub('ɛː', 'aː')
+    word.sub('ɛː', 'ɑː')
 
     return word
 
@@ -350,9 +350,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
-        patterns=['uː', 'oː', 'aː'],
+        patterns=['uː', 'oː', 'ɑː'],
         repls=['ʉː', 'uː', 'oː'],
-        description='Late Old Swedish vowel chain shift: /uː, oː, aː/ -> /ʉː, uː, oː/'
+        description='Late Old Swedish vowel chain shift: /uː, oː, ɑː/ -> /ʉː, uː, oː/'
     )
 
     #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [t͡ʃ] and [ʃ], respectively,
@@ -360,6 +360,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     word.sub('sj', 'ʃ')
 
     word.set_stage('Modern Swedish')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/
     word.multisub(
@@ -845,6 +848,12 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
                               immediate=True
                               )
 
+    # Elision of intertonic unstressed vowels
+    word.sub(fr'([{vowels}][̃ː]*([{vowels}]̯)?[{consonants}]+)([{vowels}])([{consonants}]*[{vowels}][ː̃]*)(?!̯)',
+             r'\1\4',
+             exception=[f'[{consonants}]{3,}'],
+             description='Elision of intertonic unstressed vowels')
+
     # /β/ -> /v/
     word.sub('β', 'v')
 
@@ -1007,6 +1016,8 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
     )
     # Then long high vowels shorten
     word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ -> /i, u/')
+    # Long /ɑː/ fronts to /aː/ (when? Afrikaans still has back vowel)
+    word.sub('ɑː', 'aː', description='Long /ɑː/ is fronted to /aː/')
 
     # /ɣ, x/ merged to /χ/
     word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')

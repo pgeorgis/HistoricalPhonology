@@ -1,4 +1,4 @@
-Afrikaans: 3.2% [5/157] (average 5.4 changes)
+Afrikaans: 3.1% [5/160] (average 5.4 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Afrikaans: */kˈæːs/ - /kˈɑːs/ <kaas>
@@ -259,6 +259,28 @@ blˈuːθ > blˈuːd	Dental fricatives /θ, ð/ merged with /d/
 blˈuːd > blˈuːt	Final obstruent devoicing
 blˈuːt > bɫˈuːt	/l/ darkens to /ɫ/ everywhere
 bɫˈuːt		Final form
+
+"book_1": /bˈɔːks/ <bōks>
+	>Afrikaans: */bˈuːk/ - /bˈuk/ <boek>
+bˈɔːks		Etymon
+STAGE 1: WEST GERMANIC
+bˈɔːks > bˈɔːk	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+bˈɔːk > bˈuo̯k	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+bˈuo̯k > bˈuːk	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+bˈuːk		Final form
+
+"bread_1": /brˈɑu̯ðɑ̃/ <braudą>
+	>Afrikaans: */brˈoːt/ - /brˈʊə̯t/ <brood>
+brˈɑu̯ðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑu̯ð > brˈɑu̯d	/ð/ -> /d/
+STAGE 2: OLD DUTCH
+brˈɑu̯d > brˈou̯d	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+brˈou̯d > brˈoːd	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+brˈoːd > brˈoːt	Final obstruent devoicing
+brˈoːt		Final form
 
 "breast_1": /brˈeu̯stɑ̃/ <breustą>
 	>Afrikaans: */brˈeu̯st/ - /bˈɔːrs/ <bors>
@@ -528,6 +550,21 @@ vɫˈeu̯ɣ > vɫˈeu̯x	Final obstruent devoicing
 STAGE 4: AFRIKAANS
 vɫˈeu̯x > vɫˈeu̯χ	/ɣ, x/ merged to /χ/
 vɫˈeu̯χ		Final form
+
+"feel_1": /fˈɔlijɑnɑ̃/ <fōlijaną>
+	>Afrikaans: */vˈøɫjən/ - /fˈuɫ/ <voel>
+fˈɔlijɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+fˈɔlijɑnɑ̃ > fˈølijɑnɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+fˈølijɑnɑ̃ > fˈølijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+fˈølijɑn > fˈøljɑn	Elision of intertonic unstressed vowels
+fˈøljɑn > fˈøljen	/-jɑn/ suffix becomes /-jen/
+STAGE 3: MIDDLE DUTCH
+fˈøljen > vˈøljen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vˈøljen > vˈøljən	Unstressed vowels reduce to /ə/
+vˈøljən > vˈøɫjən	/l/ darkens to /ɫ/ everywhere
+vˈøɫjən		Final form
 
 "fire_1": /ɸˈɔːr/ <fōr>
 	>Afrikaans: */vˈyːr/ - /fˈyːr/ <vuur>

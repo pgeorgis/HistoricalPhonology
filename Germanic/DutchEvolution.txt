@@ -1,4 +1,4 @@
-Dutch: 55.4% [92/166] (average 6.6 changes)
+Dutch: 55.3% [94/170] (average 6.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Dutch: */kˈæːs/ - /kˈaːs/ <kaas>
@@ -259,6 +259,21 @@ vɫˈeu̯ɣ > vɫˈeu̯x	Final obstruent devoicing
 STAGE 4: DUTCH
 vɫˈeu̯x > vɫˈeu̯χ	/ɣ, x/ merged to /χ/
 vɫˈeu̯χ		Final form
+
+"feel_1": /fˈɔlijɑnɑ̃/ <fōlijaną>
+	>Dutch: */vˈøɫjən/ - /vˈuɫən/ <voelen>
+fˈɔlijɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+fˈɔlijɑnɑ̃ > fˈølijɑnɑ̃	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+fˈølijɑnɑ̃ > fˈølijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+fˈølijɑn > fˈøljɑn	Elision of intertonic unstressed vowels
+fˈøljɑn > fˈøljen	/-jɑn/ suffix becomes /-jen/
+STAGE 3: MIDDLE DUTCH
+fˈøljen > vˈøljen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+vˈøljen > vˈøljən	Unstressed vowels reduce to /ə/
+vˈøljən > vˈøɫjən	/l/ darkens to /ɫ/ everywhere
+vˈøɫjən		Final form
 
 "free_1": /ɸrˈijɑz/ <frijaz>
 	>Dutch: */vɾˈeːj/ - /vɾˈɛi̯/ <vrij>
@@ -530,6 +545,20 @@ knˈew > knˈeʋ	/w, v/ merged to /ʋ/
 STAGE 3: DUTCH
 knˈeʋ > knˈɛʋ	Short high and mid vowels laxen and/or lower
 knˈɛʋ		Final form
+
+"can_1": /kˈunnɑnɑ̃/ <kunnaną>
+	>Dutch: */kˈɔnən/ - /kˈʏnən/ <kunnen>
+kˈunnɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+kˈunnɑnɑ̃ > kˈunnɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+kˈunnɑn > kˈonnɑn	Short /u/ lowered to /o/
+STAGE 3: MIDDLE DUTCH
+kˈonnɑn > kˈonnən	Unstressed vowels reduce to /ə/
+STAGE 4: DUTCH
+kˈonnən > kˈonən	Loss of gemination
+kˈonən > kˈɔnən	Short high and mid vowels laxen and/or lower
+kˈɔnən		Final form
 
 "grain_1": /kˈurnɑ̃/ <kurną>
 	>Dutch: */kˈoːɾn/ - /kˈoːɾən/ <koren>
@@ -1270,6 +1299,32 @@ blˈuːt > bɫˈuːt	/l/ darkens to /ɫ/ everywhere
 STAGE 4: DUTCH
 bɫˈuːt > bɫˈut	Long high vowels shorten: /iː, uː/ -> /i, u/
 bɫˈut		Final form
+
+"book_1": /bˈɔːks/ <bōks>
+	>Dutch: /bˈuk/ <boek> (4 changes)
+bˈɔːks		Etymon
+STAGE 1: WEST GERMANIC
+bˈɔːks > bˈɔːk	Loss of word final /-z/ suffix
+STAGE 2: OLD DUTCH
+bˈɔːk > bˈuo̯k	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+bˈuo̯k > bˈuːk	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+STAGE 3: DUTCH
+bˈuːk > bˈuk	Long high vowels shorten: /iː, uː/ -> /i, u/
+bˈuk		Final form
+
+"bread_1": /brˈɑu̯ðɑ̃/ <braudą>
+	>Dutch: /bɾˈoːt/ <brood> (6 changes)
+brˈɑu̯ðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑu̯ð > brˈɑu̯d	/ð/ -> /d/
+STAGE 2: OLD DUTCH
+brˈɑu̯d > brˈou̯d	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+brˈou̯d > brˈoːd	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+brˈoːd > brˈoːt	Final obstruent devoicing
+STAGE 3: DUTCH
+brˈoːt > bɾˈoːt	/r/ -> /ɾ/
+bɾˈoːt		Final form
 
 "brother_1": /brˈɔːθɛːr/ <brōþēr>
 	>Dutch: /bɾˈudəɾ/ <broeder> (8 changes)

@@ -51,7 +51,7 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
              description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
     # Long vowels are shortened in unstressed syllables
-    word.sub(fr'(?<!ˈ)([{vowels}]+)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # /ɛː/ -> /aː/
     word.sub('ɛː', 'aː')
@@ -102,6 +102,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
 
     # Loss of /-ɑ̃/ suffix
     word.sub(f'ɑ̃$', '', description='Loss of  /-ɑ̃/ suffix')
+
+    # /-ɔ̃/ suffix becomes /-ɑ/
+    word.sub('ɔ̃$', 'ɑ', description='/-ɔ̃/ suffix becomes /-ɑ/')
 
     # Appearance of umlauts: i-umlaut, a-umlaut, u-umlaut
     # Simultaneous i-umlaut + u-umlaut of /a/ -> /œ/, e.g. gøra (gjǫra, geyra) < Proto-Germanic *garwijaną, søkkva < *sankwijaną
@@ -204,10 +207,12 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # Both dialects
     # Most short unstressed vowels are lost 
     # exceptions: 
-    #   - verbal infinitive -a
+    #   - verbal infinitive /-ɑ/
+    #   - final /-ɑ/ on (feminine) nouns
     #   - where an illegal consonant cluster would be produced: *ðr
     if word.pos != 'VERB':
-        word.sub(rf'(?<!ˈ)[{vowels}](?!̃?[ː̯]|.̯)', '', 
+        vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels
+        word.sub(rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)', '', 
                  exception=['ðr'],
                  description='Most short unstressed vowels are lost')
 
@@ -470,8 +475,8 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
-    # (unsure) /ɔ̃ː/ suffix -> /ɑ/
-    word.sub('ɔ̃?ː?$', 'ɑ', description='/ɔ̃ː, ɔː/ suffix -> /ɑ/')
+    # (unsure) /ɔ̃/ suffix -> /ɑ/
+    word.sub('ɔ̃$', 'ɑ', description='/ɔ̃, ɔ/ suffix -> /ɑ/')
 
     # /zw, ðw/ -> /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ -> /ww/')

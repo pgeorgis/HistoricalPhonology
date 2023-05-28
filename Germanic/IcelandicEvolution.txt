@@ -1,4 +1,4 @@
-Icelandic: 3.6% [6/165] (average 2.0 changes)
+Icelandic: 3.6% [6/168] (average 2.0 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Icelandic: */kˈirkɑ/ - /cʰˈɪr̥ca/ <kirkja>
@@ -310,6 +310,21 @@ STAGE 3: ICELANDIC
 dˈɒu̯ðr > dˈɒu̯ðʏr	/ʏ/ is inserted between a consonant and word-final /r/
 dˈɒu̯ðʏr > dˈɒu̯ðʏr̥	/r/ is devoiced word-finally
 dˈɒu̯ðʏr̥		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Icelandic: */djˈɒu̯pʏr̥/ - /d̥jˈuːpʏr̥/ <djúpur>
+dˈeu̯pɑz		Etymon
+STAGE 1: PROTO-NORSE
+dˈeu̯pɑz > dˈeu̯pɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+dˈeu̯pɑʀ > djˈɒu̯pɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+djˈɒu̯pɑʀ > djˈɒu̯pɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+djˈɒu̯pɛʀ > djˈɒu̯pʀ	Most short unstressed vowels are lost
+djˈɒu̯pʀ > djˈɒu̯pr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+djˈɒu̯pr > djˈɒu̯pʏr	/ʏ/ is inserted between a consonant and word-final /r/
+djˈɒu̯pʏr > djˈɒu̯pʏr̥	/r/ is devoiced word-finally
+djˈɒu̯pʏr̥		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Icelandic: */djˈɒu̯r̥/ - /d̥ˈiːr̥/ <dýr>
@@ -1396,6 +1411,17 @@ STAGE 2: OLD NORSE
 sˈɛɣjɑn > sˈɛɣjɑ	/-n/ of verbal infinitives is lost
 sˈɛɣjɑ		Final form
 
+"soul_1": /sˈɑi̯wɑlu/ <saiwalu>
+	>Icelandic: */sˈɛi̯vl/ - /sˈaːu̯l/ <sál>
+sˈɑi̯wɑlu		Etymon
+STAGE 1: OLD NORSE
+sˈɑi̯wɑlu > sˈɛi̯wɑlu	/ɑi̯/ -> /ɛi̯/
+sˈɛi̯wɑlu > sˈɛi̯vɑlu	/w/ -> /v/
+STAGE 2: OLD WEST NORSE
+sˈɛi̯vɑlu > sˈɛi̯vɔlu	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ -> /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+sˈɛi̯vɔlu > sˈɛi̯vl	Most short unstressed vowels are lost
+sˈɛi̯vl		Final form
+
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
 	>Icelandic: */sˈɛi̯vʏr̥/ - /sjˈɔːu̯r̥/ <sjór>
 sˈɑi̯wiz		Etymon
@@ -1906,6 +1932,22 @@ STAGE 3: ICELANDIC
 θjˈøkr > θjˈøkʏr	/ʏ/ is inserted between a consonant and word-final /r/
 θjˈøkʏr > θjˈøkʏr̥	/r/ is devoiced word-finally
 θjˈøkʏr̥		Final form
+
+"thief_1": /θˈeu̯βɑz/ <þeubaz>
+	>Icelandic: */θjˈɒu̯vʏr̥/ - /θjˈoːu̯vʏr̥/ <þjófur>
+θˈeu̯βɑz		Etymon
+STAGE 1: PROTO-NORSE
+θˈeu̯βɑz > θˈeu̯βɑʀ	/z/ -> /ʀ/
+θˈeu̯βɑʀ > θˈeu̯vɑʀ	/ɸ, β/ -> /f, v/
+STAGE 2: OLD WEST NORSE
+θˈeu̯vɑʀ > θjˈɒu̯vɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+θjˈɒu̯vɑʀ > θjˈɒu̯vɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+θjˈɒu̯vɛʀ > θjˈɒu̯vʀ	Most short unstressed vowels are lost
+θjˈɒu̯vʀ > θjˈɒu̯vr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: ICELANDIC
+θjˈɒu̯vr > θjˈɒu̯vʏr	/ʏ/ is inserted between a consonant and word-final /r/
+θjˈɒu̯vʏr > θjˈɒu̯vʏr̥	/r/ is devoiced word-finally
+θjˈɒu̯vʏr̥		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Icelandic: */θˈiŋɡ/ - /θˈiŋɡ̊/ <þing>

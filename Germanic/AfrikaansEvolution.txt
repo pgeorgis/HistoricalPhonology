@@ -1,4 +1,4 @@
-Afrikaans: 3.7% [6/161] (average 5.3 changes)
+Afrikaans: 3.7% [6/164] (average 5.3 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Afrikaans: */kˈeːrək/ - /kˈɛrk/ <kerk>
@@ -333,6 +333,14 @@ dˈoːdo > dˈoːdə	Unstressed vowels reduce to /ə/
 dˈoːdə > dˈoːd	Final /ə/ is dropped
 dˈoːd > dˈoːt	Final obstruent devoicing
 dˈoːt		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Afrikaans: */dˈeu̯p/ - /dˈip/ <diep>
+dˈeu̯pɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
+dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+dˈeu̯p		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Afrikaans: */dˈeu̯r/ - /dˈiːr/ <dier>
@@ -1441,6 +1449,21 @@ STAGE 4: AFRIKAANS
 zˈɑɣɣən > zˈɑχχən	/ɣ, x/ merged to /χ/
 zˈɑχχən		Final form
 
+"soul_1": /sˈɑi̯wɑlu/ <saiwalu>
+	>Afrikaans: */zˈeːwɫ/ - /sˈiɫ/ <ziel>
+sˈɑi̯wɑlu		Etymon
+STAGE 1: OLD DUTCH
+sˈɑi̯wɑlu > sˈɑi̯wlu	Elision of intertonic unstressed vowels
+sˈɑi̯wlu > sˈei̯wlu	Diphthong shifts: /ɑi̯, ɑu̯/ -> /ei̯, ou̯/
+sˈei̯wlu > sˈeːwlu	Monophthongization: /ei̯, ou̯, uo̯/ -> /eː, oː, uː/
+sˈeːwlu > sˈeːwlo	Short /u/ lowered to /o/
+STAGE 2: MIDDLE DUTCH
+sˈeːwlo > zˈeːwlo	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+zˈeːwlo > zˈeːwlə	Unstressed vowels reduce to /ə/
+zˈeːwlə > zˈeːwɫə	/l/ darkens to /ɫ/ everywhere
+zˈeːwɫə > zˈeːwɫ	Final /ə/ is dropped
+zˈeːwɫ		Final form
+
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
 	>Afrikaans: */zˈɛi̯χ/ - /sˈɪə̯/ <see>
 sˈɑi̯wiz		Etymon
@@ -1912,6 +1935,20 @@ dˈekiː > dˈekə	Unstressed vowels reduce to /ə/
 dˈekə > dˈeːkə	Short vowels in stressed open syllables become long
 dˈeːkə > dˈeːk	Final /ə/ is dropped
 dˈeːk		Final form
+
+"thief_1": /θˈeu̯βɑz/ <þeubaz>
+	>Afrikaans: */dˈeu̯f/ - /dˈif/ <dief>
+θˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-z/ suffix
+θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+θˈeu̯β > θˈeu̯v	/β/ -> /v/
+θˈeu̯v > θˈeu̯f	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+θˈeu̯f > ðˈeu̯f	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ -> /v, ð, z, ɣ, ɦ/
+ðˈeu̯f > dˈeu̯f	Dental fricatives /θ, ð/ merged with /d/
+dˈeu̯f		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Afrikaans: */dˈɪŋ/ - /dˈəŋ/ <ding>

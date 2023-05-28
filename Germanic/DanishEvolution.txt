@@ -1,4 +1,4 @@
-Danish: 7.5% [12/161] (average 6.1 changes)
+Danish: 7.4% [12/163] (average 6.1 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Danish: */kʰˈiˀɐ̯kə/ - /kʰˈiɐ̯kə/ <kirke>
@@ -333,6 +333,24 @@ dˈɑɣʀ > dˈɑɣ	Loss of word-final /ʀ/ following another consonant
 STAGE 3: MODERN DANISH
 dˈɑɣ > d̥ˈɑɣ	Voicing distinction lost on stops
 d̥ˈɑɣ		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Danish: */d̥jˈøˀb̥/ - /d̥ˈyˀb̥/ <dyb>
+dˈeu̯pɑz		Etymon
+STAGE 1: PROTO-NORSE
+dˈeu̯pɑz > dˈeu̯pɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD EAST NORSE
+dˈeu̯pɑʀ > djˈɒu̯pɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+djˈɒu̯pɑʀ > djˈɒu̯pɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+djˈɒu̯pɛʀ > djˈɒu̯pʀ	Most short unstressed vowels are lost
+djˈɒu̯pʀ > djˈɒu̯p	Loss of word-final /ʀ/ following another consonant
+STAGE 3: OLD DANISH
+djˈɒu̯p > djˈøːp	Monophthongization: /ɑu̯, øy̯/ -> /øː/
+djˈøːp > djˈøːb	Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j, b, d, ɡ/
+djˈøːb > djˈøˀb	Heavy stressed syllables develop stød
+STAGE 4: MODERN DANISH
+djˈøˀb > d̥jˈøˀb̥	Voicing distinction lost on stops
+d̥jˈøˀb̥		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Danish: */d̥jˈøˀɐ̯/ - /d̥ˈyɐ̯ˀ/ <dyr>
@@ -2092,6 +2110,27 @@ STAGE 4: MODERN DANISH
 tjˈɔk > tʰjˈɔk	Aspiration of voiceless stops before stressed syllables
 tʰjˈɔk > ʦʰjˈɔk	Aspirated /tʰ/ becomes affricated
 ʦʰjˈɔk		Final form
+
+"thief_1": /θˈeu̯βɑz/ <þeubaz>
+	>Danish: */ʦʰjˈøˀw/ - /ʦʰˈyˀw/ <tyv>
+θˈeu̯βɑz		Etymon
+STAGE 1: PROTO-NORSE
+θˈeu̯βɑz > θˈeu̯βɑʀ	/z/ -> /ʀ/
+θˈeu̯βɑʀ > θˈeu̯vɑʀ	/ɸ, β/ -> /f, v/
+STAGE 2: OLD EAST NORSE
+θˈeu̯vɑʀ > θjˈɒu̯vɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+θjˈɒu̯vɑʀ > θjˈɒu̯vɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+θjˈɒu̯vɛʀ > θjˈɒu̯vʀ	Most short unstressed vowels are lost
+θjˈɒu̯vʀ > θjˈɒu̯v	Loss of word-final /ʀ/ following another consonant
+STAGE 3: OLD DANISH
+θjˈɒu̯v > θjˈøːv	Monophthongization: /ɑu̯, øy̯/ -> /øː/
+θjˈøːv > tjˈøːv	/θ/ -> /t/
+tjˈøːv > tjˈøːw	Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j/
+tjˈøːw > tjˈøˀw	Heavy stressed syllables develop stød
+STAGE 4: MODERN DANISH
+tjˈøˀw > tʰjˈøˀw	Aspiration of voiceless stops before stressed syllables
+tʰjˈøˀw > ʦʰjˈøˀw	Aspirated /tʰ/ becomes affricated
+ʦʰjˈøˀw		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Danish: */ʦʰˈiˀŋɡ̊/ - /ʦʰˈeˀŋ/ <ting>

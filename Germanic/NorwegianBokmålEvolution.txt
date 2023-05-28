@@ -1,4 +1,4 @@
-Bokmål Norwegian: 3.1% [5/163] (average 4.8 changes)
+Bokmål Norwegian: 3.0% [5/165] (average 4.8 changes)
 
 "church_1": /kˈirikɑː/ <*kirikā>
 	>Bokmål Norwegian: */kˈiɾkɑ/ - /çˈɪɾkə/ <kirke>
@@ -270,6 +270,18 @@ dˈɒu̯ðuʀ > dˈɒu̯ðyʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, �
 dˈɒu̯ðyʀ > dˈɒu̯ðʀ	Most short unstressed vowels are lost
 dˈɒu̯ðʀ > dˈɒu̯ð	Loss of word-final /ʀ/ following another consonant
 dˈɒu̯ð		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Bokmål Norwegian: */djˈɒu̯p/ - /dˈyːp/ <dyp>
+dˈeu̯pɑz		Etymon
+STAGE 1: PROTO-NORSE
+dˈeu̯pɑz > dˈeu̯pɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD EAST NORSE
+dˈeu̯pɑʀ > djˈɒu̯pɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+djˈɒu̯pɑʀ > djˈɒu̯pɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+djˈɒu̯pɛʀ > djˈɒu̯pʀ	Most short unstressed vowels are lost
+djˈɒu̯pʀ > djˈɒu̯p	Loss of word-final /ʀ/ following another consonant
+djˈɒu̯p		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Bokmål Norwegian: */djˈɒu̯ɾ/ - /dˈyːɾ/ <dyr>
@@ -1746,6 +1758,21 @@ STAGE 2: OLD EAST NORSE
 θjˈɔkyʀ > θjˈɔkʀ	Most short unstressed vowels are lost
 θjˈɔkʀ > θjˈɔk	Loss of word-final /ʀ/ following another consonant
 θjˈɔk		Final form
+
+"thief_1": /θˈeu̯βɑz/ <þeubaz>
+	>Bokmål Norwegian: */θjˈɒu̯ʋ/ - /tʰˈyːʋ/ <tyv>
+θˈeu̯βɑz		Etymon
+STAGE 1: PROTO-NORSE
+θˈeu̯βɑz > θˈeu̯βɑʀ	/z/ -> /ʀ/
+θˈeu̯βɑʀ > θˈeu̯vɑʀ	/ɸ, β/ -> /f, v/
+STAGE 2: OLD EAST NORSE
+θˈeu̯vɑʀ > θjˈɒu̯vɑʀ	Vowel breaking: /e, eu̯/ -> /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+θjˈɒu̯vɑʀ > θjˈɒu̯vɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+θjˈɒu̯vɛʀ > θjˈɒu̯vʀ	Most short unstressed vowels are lost
+θjˈɒu̯vʀ > θjˈɒu̯v	Loss of word-final /ʀ/ following another consonant
+STAGE 3: NORWEGIAN
+θjˈɒu̯v > θjˈɒu̯ʋ	/v/ -> /ʋ/
+θjˈɒu̯ʋ		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Bokmål Norwegian: */θˈiŋɡ/ - /tʰˈɪŋː/ <ting>

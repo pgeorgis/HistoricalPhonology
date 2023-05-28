@@ -1,4 +1,4 @@
-Low Saxon: 15.7% [22/140] (average 4.8 changes)
+Low Saxon: 15.4% [22/143] (average 4.8 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Low Saxon: */kʰˈæːsɪ/ - /kʰˈeɪ̯s/ <Kees>
@@ -217,6 +217,14 @@ dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 dˈɑɣ > dˈɑx	Final obstruent devoicing (fricatives first, later stops)
 dˈɑx		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Low Saxon: */dˈeu̯p/ - /dˈɛɪ̯p/ <deep>
+dˈeu̯pɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
+dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+dˈeu̯p		Final form
 
 "animal_1": /dˈeu̯zɑ̃/ <deuzą>
 	>Low Saxon: */dˈeu̯ɐ̯/ - /dˈeɪ̯t/ <Deert>
@@ -919,6 +927,18 @@ sˈɑɣɣjɑn > sˈæɣɣjɑn	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø,
 sˈæɣɣjɑn > sˈæɣɣɑn	/j/ is lost following two consonants
 sˈæɣɣɑn		Final form
 
+"soul_1": /sˈɑi̯wɑlu/ <saiwalu>
+	>Low Saxon: */sˈeɪ̯vɑlʊ/ - /sˈeɪ̯l/ <Seel>
+sˈɑi̯wɑlu		Etymon
+STAGE 1: OLD SAXON
+sˈɑi̯wɑlu > sˈeːwɑlu	/ɑi̯, ɑu̯/ -> /eː, oː/
+STAGE 2: MIDDLE LOW GERMAN
+sˈeːwɑlu > sˈeːvɑlu	/w/ -> /v/
+STAGE 3: MODERN LOW GERMAN
+sˈeːvɑlu > sˈeɪ̯vɑlu	/eː, oː, øː/ -> /eɪ̯, ɔʊ̯, øʏ̯/
+sˈeɪ̯vɑlu > sˈeɪ̯vɑlʊ	Short high and mid vowels laxen and/or lower
+sˈeɪ̯vɑlʊ		Final form
+
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
 	>Low Saxon: */sˈeɪ̯vɪ/ - /sˈeɪ̯/ <See>
 sˈɑi̯wiz		Etymon
@@ -1195,6 +1215,18 @@ STAGE 2: OLD SAXON
 STAGE 3: MODERN LOW GERMAN
 dˈekiː > dˈɛkiː	Short high and mid vowels laxen and/or lower
 dˈɛkiː		Final form
+
+"thief_1": /θˈeu̯βɑz/ <þeubaz>
+	>Low Saxon: */dˈeu̯f/ - /dˈɛɪ̯f/ <Deev>
+θˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-z/ suffix
+θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+θˈeu̯β > dˈeu̯β	/θ/ -> /d/
+dˈeu̯β > dˈeu̯v	/β/ -> /v/
+dˈeu̯v > dˈeu̯f	Final obstruent devoicing (fricatives first, later stops)
+dˈeu̯f		Final form
 
 "thing_3": /θˈiŋɡɑ̃/ <þingą>
 	>Low Saxon: */dˈɪŋk/ - /dˈɪŋ/ <Ding>

@@ -1,4 +1,4 @@
-Swiss German: 2.2% [2/92] (average 1.5 changes)
+Swiss German: 2.1% [2/94] (average 1.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Swiss German: */k͡xˈɛːzə/ - /χˈæːs/ <Chääs>
@@ -212,6 +212,18 @@ dˈɑɣ > dˈɑɡ	/β, ɣ/ -> /b, ɡ/ in all positions
 dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ -> /t/
 tˈɑɡ > tˈɑk	High German consonant shift: /b, ɡ/ -> /p, k/
 tˈɑk		Final form
+
+"deep_1": /dˈeu̯pɑz/ <deupaz>
+	>Swiss German: */tˈio̯f/ - /tˈyːf/ <tüüf>
+dˈeu̯pɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
+dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈeu̯p > dˈio̯p	/eu̯/ -> /io̯/ when not umlauted
+dˈio̯p > dˈio̯f	High German consonant shift: /p, t, k/ -> /(f)f, (s̻)s̻, (x)x/
+dˈio̯f > tˈio̯f	High German consonant shift: /d/ -> /t/
+tˈio̯f		Final form
 
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Swiss German: */trˈiŋk͡xən/ - /trˈiŋkə/ <trinke>
@@ -792,6 +804,18 @@ sˈɛkkɑn > sˈɛkkən	Unstressed vowels reduce to schwa
 sˈɛkkən > zˈɛkkən	Initial and intervocalic /s/ -> /z/
 zˈɛkkən		Final form
 
+"soul_1": /sˈɑi̯wɑlu/ <saiwalu>
+	>Swiss German: */zˈeːvələ/ - /sˈeːl/ <Seel>
+sˈɑi̯wɑlu		Etymon
+STAGE 1: OLD HIGH GERMAN
+sˈɑi̯wɑlu > sˈeːwɑlu	/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/
+STAGE 2: MIDDLE HIGH GERMAN
+sˈeːwɑlu > sˈeːwələ	Unstressed vowels reduce to schwa
+sˈeːwələ > zˈeːwələ	Initial and intervocalic /s/ -> /z/
+STAGE 3: SWISS GERMAN
+zˈeːwələ > zˈeːvələ	/w/ -> /v/
+zˈeːvələ		Final form
+
 "sand_1": /sˈɑmdɑz/ <samdaz>
 	>Swiss German: */zˈɑmt/ - /z̥ˈɒŋ/ <Sang>
 sˈɑmdɑz		Etymon
@@ -1038,7 +1062,7 @@ wˈissən > vˈissən	/w/ -> /v/
 vˈissən		Final form
 
 "Teutonic_1": /θˈiu̯ðiskɑz/ <þiudiskaz>
-	>Swiss German: */dˈiu̯təʃʃ/ - /tʰˈyːtʃ~d̥ˈytʃ/ <tüütsch~dütsch>
+	>Swiss German: */dˈiu̯təʃʃ/ - /tˈyːtʃ~d̥ˈytʃ/ <tüütsch~dütsch>
 θˈiu̯ðiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
@@ -1053,7 +1077,7 @@ dˈiu̯tiʃʃ > dˈiu̯təʃʃ	Unstressed vowels reduce to schwa
 dˈiu̯təʃʃ		Final form
 
 "three_1": /θrˈiːz/ <þrīz>
-	>Swiss German: */drˈiː/ - /trˈyː/ <drüü>
+	>Swiss German: */drˈiː/ - /d̥rˈyː/ <drüü>
 θrˈiːz		Etymon
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiː	Loss of word final /-z/ suffix
@@ -1062,7 +1086,7 @@ STAGE 2: OLD HIGH GERMAN
 drˈiː		Final form
 
 "thou_1": /θˈuː/ <þū>
-	>Swiss German: */dˈuː/ - /tˈu/ <du>
+	>Swiss German: */dˈuː/ - /d̥ˈu/ <du>
 θˈuː		Etymon
 STAGE 1: OLD HIGH GERMAN
 θˈuː > dˈuː	/θ/ -> /d/

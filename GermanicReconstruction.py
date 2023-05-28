@@ -1091,6 +1091,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
+    # /w/ lost between a consonant and a rounded vowel
+    word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
+
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
 

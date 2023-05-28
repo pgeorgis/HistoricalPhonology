@@ -1,4 +1,4 @@
-Scots: 4.1% [5/123] (average 3.2 changes)
+Scots: 1.2% [2/165] (average 2.5 changes)
 
 "cheese_1": /kˈɑːsiː/ <*kāsī>
 	>Scots: */ʧˈæːzi/ - /ʧˈiːz/ <cheese>
@@ -32,7 +32,7 @@ STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔu̯		Final form
 
 "oak_1": /ˈɑi̯ks/ <aiks>
-	>Scots: */ˈɑːʧ/ - /ˈek/ <aik>
+	>Scots: */ˈɑːʧ/ - /ˈeːk/ <aik>
 ˈɑi̯ks		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯ks > ˈɑi̯k	Loss of word final /-z/ suffix
@@ -88,6 +88,19 @@ STAGE 1: WEST GERMANIC
 ˈɑpluz > ˈɑplu	Loss of word final /-z/ suffix
 ˈɑplu		Final form
 
+"arm_1": /ˈɑrmɑz/ <armaz>
+	>Scots: */ˈæɑ̯rm/ - /ˈɛrm/ <airm>
+ˈɑrmɑz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑrmɑz > ˈɑrmɑ	Loss of word final /-z/ suffix
+ˈɑrmɑ > ˈɑrm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: ANGLO-FRISIAN
+ˈɑrm > ˈærm	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+ˈærm > ˈæu̯rm	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+ˈæu̯rm > ˈæɑ̯rm	Diphthong height harmonization
+ˈæɑ̯rm		Final form
+
 "ash_1": /ˈɑskɔ̃ː/ <askǭ>
 	>Scots: */ˈɑʃ/ - /ˈɛs/ <ess>
 ˈɑskɔ̃ː		Etymon
@@ -135,7 +148,7 @@ bˈɑi̯n > bˈɑːn	Diphthong height harmonization
 bˈɑːn		Final form
 
 "child_1": /bˈɑrnɑ̃/ <barną>
-	>Scots: */bˈæɑ̯rn/ - /bˈeːrn/ <bairn>
+	>Scots: */bˈæɑ̯rn/ - /bˈɛrn/ <bairn>
 bˈɑrnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑrnɑ̃ > bˈɑrn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -145,6 +158,38 @@ STAGE 3: OLD ENGLISH
 bˈærn > bˈæu̯rn	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 bˈæu̯rn > bˈæɑ̯rn	Diphthong height harmonization
 bˈæɑ̯rn		Final form
+
+"better_1": /bˈɑtizɔːː/ <batizô>
+	>Scots: */bˈætirɑ/ - /bˈɛtər/ <better>
+bˈɑtizɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+bˈɑtizɔː > bˈɑtirɔː	/z/ -> /r/
+STAGE 3: NORTH SEA GERMANIC
+bˈɑtirɔː > bˈætirɔː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 4: OLD ENGLISH
+bˈætirɔː > bˈætirɑ	Final long /ɔː/ becomes /ɑ/
+bˈætirɑ		Final form
+
+"tree_1": /bˈɑu̯mɑz/ <baumaz>
+	>Scots: */bˈæɑ̯m/ - /bˈei̯m/ <beam>
+bˈɑu̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-z/ suffix
+bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+bˈɑu̯m > bˈæɑ̯m	Diphthong height harmonization
+bˈæɑ̯m		Final form
+
+"bath_1": /bˈɑθɑ̃/ <baþą>
+	>Scots: */bˈæθ/ - /bˈɑθ/ <bath>
+bˈɑθɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑθɑ̃ > bˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: ANGLO-FRISIAN
+bˈɑθ > bˈæθ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+bˈæθ		Final form
 
 "mountain_2": /bˈerɣɑz/ <bergaz>
 	>Scots: */bˈeo̯rx/ - /bˈʌre/ <burrae>
@@ -177,7 +222,7 @@ blˈɑd > blˈæd	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 blˈæd		Final form
 
 "flower_1": /blˈɔːmɔːː/ <blōmô>
-	>Scots: */blˈɔːmɑ/ - /bløːm/ <bluim>
+	>Scots: */blˈɔːmɑ/ - /blˈøm/ <bluim>
 blˈɔːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 blˈɔːmɔːː > blˈɔːmɔː	Long vowels are shortened in unstressed syllables
@@ -218,6 +263,32 @@ STAGE 2: OLD ENGLISH
 brˈeu̯st > brˈeo̯st	Diphthong height harmonization
 brˈeo̯st		Final form
 
+"brother_1": /brˈɔːθɛːr/ <brōþēr>
+	>Scots: */brˈɔːθɛr/ - /brˈɪðər/ <brither>
+brˈɔːθɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+brˈɔːθɛːr > brˈɔːθɛr	Long vowels are shortened in unstressed syllables
+brˈɔːθɛr		Final form
+
+"bridge_1": /brˈuɣjɔ̃ː/ <brugjǭ>
+	>Scots: */brˈyʤ/ - /brˈɪɡ/ <brig>
+brˈuɣjɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+brˈuɣjɔ̃ > brˈuɣjɑ	/ɔ̃, ɔ/ suffix -> /ɑ/
+brˈuɣjɑ > brˈuɣɣjɑ	West Germanic gemination before /j/
+STAGE 3: NORTH SEA GERMANIC
+brˈuɣɣjɑ > brˈyɣɣjɑ	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+brˈyɣɣjɑ > brˈyɣɣɑ	/j/ is lost following two consonants
+STAGE 4: ANGLO-FRISIAN
+brˈyɣɣɑ > brˈyɣɣæ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+brˈyɣɣæ > brˈyɣɣ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+STAGE 5: OLD ENGLISH
+brˈyɣɣ > brˈyʝʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+brˈyʝʝ > brˈyʤ	/ʝʝ/ -> /ʤ/
+brˈyʤ		Final form
+
 "day_1": /dˈɑɣɑz/ <dagaz>
 	>Scots: */dˈæj/ - /dˈeː/ <day>
 dˈɑɣɑz		Etymon
@@ -231,12 +302,39 @@ dˈæɣ > dˈæʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent 
 dˈæʝ > dˈæj	/ʝ/ -> /j/
 dˈæj		Final form
 
+"death_1": /dˈɑu̯θuz/ <dauþuz>
+	>Scots: */dˈæɑ̯θu/ - /dˈeːθ/ <daith>
+dˈɑu̯θuz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-z/ suffix
+STAGE 2: OLD ENGLISH
+dˈɑu̯θu > dˈæɑ̯θu	Diphthong height harmonization
+dˈæɑ̯θu		Final form
+
+"animal_1": /dˈeu̯zɑ̃/ <deuzą>
+	>Scots: */dˈeo̯r/ - /dˈer~dˈei̯r/ <dere~deir>
+dˈeu̯zɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯zɑ̃ > dˈeu̯z	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+dˈeu̯z > dˈeu̯r	/z/ -> /r/
+STAGE 2: OLD ENGLISH
+dˈeu̯r > dˈeo̯r	Diphthong height harmonization
+dˈeo̯r		Final form
+
 "drink_1": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Scots: */drˈiŋkɑn/ - /drˈɪŋk/ <drink>
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 drˈiŋkɑn		Final form
+
+"daughter_1": /dˈuxtɛːr/ <duhtēr>
+	>Scots: */dˈoxtɛr/ - /dˈɔxtər/ <dochter>
+dˈuxtɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr > dˈoxtɛr	Long vowels are shortened in unstressed syllables
+dˈoxtɛr		Final form
 
 "dwarf_1": /dwˈerɣɑz/ <dwergaz>
 	>Scots: */dwˈeo̯rx/ - /drˈoe̯ç/ <droich>
@@ -277,7 +375,7 @@ STAGE 1: WEST GERMANIC
 ˈetɑn		Final form
 
 "father_1": /ɸˈɑðɛːr/ <fadēr>
-	>Scots: */fˈædɛr/ - /fˈeðər/ <faither>
+	>Scots: */fˈædɛr/ - /fˈeːðər/ <faither>
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -303,7 +401,7 @@ fˈæu̯w > fˈæɑ̯w	Diphthong height harmonization
 fˈæɑ̯w		Final form
 
 "four_1": /ɸˈeðwɔːr/ <fedwōr>
-	>Scots: */fˈeo̯wwɔr/ - /fˈʌu̯r/ <fower>
+	>Scots: */fˈeo̯wwɔr/ - /fˈʌu̯ər/ <fower>
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -336,6 +434,15 @@ fˈimf > fˈĩːf	Ingvaeonic nasal spirant law: Loss of nasals before fricative
 STAGE 3: OLD ENGLISH
 fˈĩːf > fˈiːf	Vowel denasalization
 fˈiːf		Final form
+
+"finger_1": /ɸˈiŋɡrɑz/ <fingraz>
+	>Scots: */fˈiŋɡr/ - /fˈɪŋɡər/ <finger>
+ɸˈiŋɡrɑz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of word final /-z/ suffix
+ɸˈiŋɡrɑ > ɸˈiŋɡr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈiŋɡr > fˈiŋɡr	/ɸ/ -> /f/
+fˈiŋɡr		Final form
 
 "fish_1": /ɸˈiskɑz/ <fiskaz>
 	>Scots: */fˈiʃ/ - /fˈɪʃ/ <fish>
@@ -370,6 +477,23 @@ STAGE 3: LATE OLD ENGLISH
 flˈeo̯ɣɑn > flˈeo̯ɡɑn	/ɣ/ -> /ɡ/
 flˈeo̯ɡɑn		Final form
 
+"housefly_1": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
+	>Scots: */flˈeo̯x/ - /flˈɛ/ <fle>
+ɸlˈeu̯ɣɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸlˈeu̯ɣɔ̃ː > ɸlˈeu̯ɣɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸlˈeu̯ɣɔ̃ > ɸlˈeu̯ɣɑ	/ɔ̃, ɔ/ suffix -> /ɑ/
+ɸlˈeu̯ɣɑ > flˈeu̯ɣɑ	/ɸ/ -> /f/
+STAGE 3: ANGLO-FRISIAN
+flˈeu̯ɣɑ > flˈeu̯ɣæ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+flˈeu̯ɣæ > flˈeu̯ɣ	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+STAGE 4: OLD ENGLISH
+flˈeu̯ɣ > flˈeo̯ɣ	Diphthong height harmonization
+STAGE 5: LATE OLD ENGLISH
+flˈeo̯ɣ > flˈeo̯x	/ɣ/ -> /x/ word finally
+flˈeo̯x		Final form
+
 "feel_1": /fˈɔlijɑnɑ̃/ <fōlijaną>
 	>Scots: */fˈelijɑn/ - /fˈil/ <fele>
 fˈɔlijɑnɑ̃		Etymon
@@ -382,7 +506,7 @@ fˈølijɑn > fˈelijɑn	Stressed /ø(ː)/ -> /e(ː)/
 fˈelijɑn		Final form
 
 "fire_1": /ɸˈɔːr/ <fōr>
-	>Scots: */fˈɔːr/ - /fˈaːɪ̯r/ <fire>
+	>Scots: */fˈɔːr/ - /fˈəi̯r/ <fire>
 ɸˈɔːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːr > fˈɔːr	/ɸ/ -> /f/
@@ -396,6 +520,15 @@ STAGE 1: WEST GERMANIC
 ɸˈɔːt > fˈɔːt	/ɸ/ -> /f/
 fˈɔːt		Final form
 
+"free_1": /ɸrˈijɑz/ <frijaz>
+	>Scots: */frˈij/ - /frˈɛ/ <fre>
+ɸrˈijɑz		Etymon
+STAGE 1: WEST GERMANIC
+ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
+ɸrˈijɑ > ɸrˈij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸrˈij > frˈij	/ɸ/ -> /f/
+frˈij		Final form
+
 "bird_2": /ɸˈuɣlɑz/ <fuglaz>
 	>Scots: */fˈoɡl/ - /fˈul/ <foul>
 ɸˈuɣlɑz		Etymon
@@ -408,6 +541,19 @@ STAGE 2: WEST GERMANIC
 STAGE 3: LATE OLD ENGLISH
 fˈoɣl > fˈoɡl	/ɣ/ -> /ɡ/
 fˈoɡl		Final form
+
+"fox_1": /ɸˈuxsɑz/ <fuhsaz>
+	>Scots: */fˈoks/ - /fˈɔks/ <fox>
+ɸˈuxsɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈoxsɑz > ɸˈoxsɑ	Loss of word final /-z/ suffix
+ɸˈoxsɑ > ɸˈoxs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈoxs > fˈoxs	/ɸ/ -> /f/
+STAGE 3: ANGLO-FRISIAN
+fˈoxs > fˈoks	/xs/ -> /ks/
+fˈoks		Final form
 
 "follow_1": /ɸˈulɣɑːnɑ̃/ <fulgāną>
 	>Scots: */fˈolɡɑn/ - /fˈɔle/ <follae>
@@ -423,7 +569,7 @@ fˈolɣɑn > fˈolɡɑn	/ɣ/ -> /ɡ/
 fˈolɡɑn		Final form
 
 "folk_1": /ɸˈulkɑ̃/ <fulką>
-	>Scots: */fˈolk/ - /fˈɔːk/ <fowk>
+	>Scots: */fˈolk/ - /fˈʌu̯k/ <fowk>
 ɸˈulkɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -455,8 +601,20 @@ STAGE 3: LATE OLD ENGLISH
 ɣˈɑːst > ɡˈɑːst	/ɣ/ -> /ɡ/
 ɡˈɑːst		Final form
 
+"goose_1": /ɣˈɑns/ <gans>
+	>Scots: */ɡˈoːs/ - /ɡˈus/ <guse>
+ɣˈɑns		Etymon
+STAGE 1: ANGLO-FRISIAN
+ɣˈɑns > ɣˈɑ̃ːs	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
+ɣˈɑ̃ːs > ɣˈõːs	/ɑ̃ː, ɑːN/ merged with /õː, oːN/
+STAGE 2: OLD ENGLISH
+ɣˈõːs > ɣˈoːs	Vowel denasalization
+STAGE 3: LATE OLD ENGLISH
+ɣˈoːs > ɡˈoːs	/ɣ/ -> /ɡ/
+ɡˈoːs		Final form
+
 "yellow_1": /ɣˈelwɑz/ <gelwaz>
-	>Scots: */jˈeo̯lw/ - /jˈɛlei̯/ <yellae>
+	>Scots: */jˈeo̯lw/ - /jˈɛle/ <yellae>
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelwɑ	Loss of word final /-z/ suffix
@@ -501,6 +659,66 @@ STAGE 3: LATE OLD ENGLISH
 ɣrˈøːni > ɣrˈeːni	Stressed /ø(ː)/ -> /e(ː)/
 ɣrˈeːni > ɡrˈeːni	/ɣ/ -> /ɡ/
 ɡrˈeːni		Final form
+
+"god_1": /ɣˈuðɑ̃/ <gudą>
+	>Scots: */ɡˈod/ - /ɡˈɔd/ <god>
+ɣˈuðɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɣˈoðɑ̃ > ɣˈoð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣˈoð > ɣˈod	/ð/ -> /d/
+STAGE 3: LATE OLD ENGLISH
+ɣˈod > ɡˈod	/ɣ/ -> /ɡ/
+ɡˈod		Final form
+
+"gold_1": /ɣˈulθɑ̃/ <gulþą>
+	>Scots: */ɡˈolθ/ - /ɡˈʌu̯d/ <gowd>
+ɣˈulθɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɣˈulθɑ̃ > ɣˈolθɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɣˈolθɑ̃ > ɣˈolθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: LATE OLD ENGLISH
+ɣˈolθ > ɡˈolθ	/ɣ/ -> /ɡ/
+ɡˈolθ		Final form
+
+"holy_1": /xˈɑi̯lɑɣɑz/ <hailagaz>
+	>Scots: */hˈɑːlæj/ - /hˈɑləi̯/ <haly>
+xˈɑi̯lɑɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
+xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ -> /h/ except before obstruents or word-finally
+STAGE 2: ANGLO-FRISIAN
+hˈɑi̯lɑɣ > hˈɑi̯læɣ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+hˈɑi̯læɣ > hˈɑi̯læʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+hˈɑi̯læʝ > hˈɑːlæʝ	Diphthong height harmonization
+hˈɑːlæʝ > hˈɑːlæj	/ʝ/ -> /j/
+hˈɑːlæj		Final form
+
+"home_1": /xˈɑi̯mɑz/ <haimaz>
+	>Scots: */hˈɑːm/ - /hˈem/ <hame>
+xˈɑi̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯mɑz > xˈɑi̯mɑ	Loss of word final /-z/ suffix
+xˈɑi̯mɑ > xˈɑi̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯m > hˈɑi̯m	/x/ -> /h/ except before obstruents or word-finally
+STAGE 2: OLD ENGLISH
+hˈɑi̯m > hˈɑːm	Diphthong height harmonization
+hˈɑːm		Final form
+
+"hot_1": /xˈɑi̯tɑz/ <haitaz>
+	>Scots: */hˈɑːt/ - /hˈeːt/ <hait>
+xˈɑi̯tɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
+xˈɑi̯tɑ > xˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯t > hˈɑi̯t	/x/ -> /h/ except before obstruents or word-finally
+STAGE 2: OLD ENGLISH
+hˈɑi̯t > hˈɑːt	Diphthong height harmonization
+hˈɑːt		Final form
 
 "hand_1": /xˈɑnduz/ <handuz>
 	>Scots: */hˈɑndu/ - /hˈɑːnd/ <haund>
@@ -573,6 +791,16 @@ hˈertɑ > hˈeu̯rtɑ	"Breaking" (diphthongization) of front vowels before /r, 
 hˈeu̯rtɑ > hˈeo̯rtɑ	Diphthong height harmonization
 hˈeo̯rtɑ		Final form
 
+"ring_1": /xrˈiŋɡɑz/ <hringaz>
+	>Scots: */r̥ˈiŋɡ/ - /rˈɪŋ/ <ring>
+xrˈiŋɡɑz		Etymon
+STAGE 1: WEST GERMANIC
+xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-z/ suffix
+xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xrˈiŋɡ > hrˈiŋɡ	/x/ -> /h/ except before obstruents or word-finally
+hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+r̥ˈiŋɡ		Final form
+
 "skin_1": /xˈuːðiz/ <hūdiz>
 	>Scots: */hˈyːdi/ - /hˈaːɪ̯d/ <hide>
 xˈuːðiz		Etymon
@@ -583,6 +811,40 @@ hˈuːði > hˈuːdi	/ð/ -> /d/
 STAGE 2: NORTH SEA GERMANIC
 hˈuːdi > hˈyːdi	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 hˈyːdi		Final form
+
+"honey_2": /xˈunɑɣɑ̃/ <hunagą>
+	>Scots: */hˈonæj/ - /hˈʌnəi̯/ <huny>
+xˈunɑɣɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈunɑɣɑ̃ > xˈonɑɣɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+xˈonɑɣɑ̃ > xˈonɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈonɑɣ > hˈonɑɣ	/x/ -> /h/ except before obstruents or word-finally
+STAGE 3: ANGLO-FRISIAN
+hˈonɑɣ > hˈonæɣ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 4: OLD ENGLISH
+hˈonæɣ > hˈonæʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+hˈonæʝ > hˈonæj	/ʝ/ -> /j/
+hˈonæj		Final form
+
+"hundred_1": /xˈundɑrɑðɑ̃/ <hundaradą>
+	>Scots: */hˈundɑræd/ - /hˈʌndər/ <hunder>
+xˈundɑrɑðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈundɑrɑð > hˈundɑrɑð	/x/ -> /h/ except before obstruents or word-finally
+hˈundɑrɑð > hˈundɑrɑd	/ð/ -> /d/
+STAGE 2: ANGLO-FRISIAN
+hˈundɑrɑd > hˈundɑræd	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+hˈundɑræd		Final form
+
+"hunger_2": /xˈuŋɡruz/ <hungruz>
+	>Scots: */hˈuŋɡru/ - /hˈʌŋɡər/ <hunger>
+xˈuŋɡruz		Etymon
+STAGE 1: WEST GERMANIC
+xˈuŋɡruz > xˈuŋɡru	Loss of word final /-z/ suffix
+xˈuŋɡru > hˈuŋɡru	/x/ -> /h/ except before obstruents or word-finally
+hˈuŋɡru		Final form
 
 "horn_1": /xˈurnɑ̃/ <hurną>
 	>Scots: */hˈorn/ - /hˈɔrn/ <horn>
@@ -612,7 +874,7 @@ hwˈɑt > hwˈæt	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
 hwˈæt		Final form
 
 "white_1": /xʷˈiːtɑz/ <hwītaz>
-	>Scots: */hwˈiːt/ - /ʍˈaːɪ̯t/ <white>
+	>Scots: */hwˈiːt/ - /ʍˈəi̯t/ <white>
 xʷˈiːtɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈiːtɑz > xʷˈiːtɑ	Loss of word final /-z/ suffix
@@ -626,14 +888,14 @@ hwˈiːt		Final form
 ˈin		Final form
 
 "ice_1": /ˈiːsɑ̃/ <īsą>
-	>Scots: */ˈiːs/ - /ˈaːɪ̯s/ <ice>
+	>Scots: */ˈiːs/ - /ˈəi̯s/ <ice>
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈiːs		Final form
 
 "year_1": /jˈɛːrɑ̃/ <jērą>
-	>Scots: */jˈæːɑ̯r/ - /jˈei̯r/ <year>
+	>Scots: */jˈæːɑ̯r/ - /jˈɛr/ <year>
 jˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 jˈɛːrɑ̃ > jˈɑːrɑ̃	/ɛː/ -> /ɑː/
@@ -645,6 +907,29 @@ STAGE 4: OLD ENGLISH
 jˈæːr > jˈæːu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 jˈæːu̯r > jˈæːɑ̯r	Diphthong height harmonization
 jˈæːɑ̯r		Final form
+
+"young_1": /jˈuŋɡɑz/ <jungaz>
+	>Scots: */jˈuŋɡ/ - /jˈuŋ/ <young>
+jˈuŋɡɑz		Etymon
+STAGE 1: WEST GERMANIC
+jˈuŋɡɑz > jˈuŋɡɑ	Loss of word final /-z/ suffix
+jˈuŋɡɑ > jˈuŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+jˈuŋɡ		Final form
+
+"calf_1": /kˈɑlβɑz/ <kalbaz>
+	>Scots: */ʧˈæɑ̯lf/ - /kʰˈɑːf/ <cauf>
+kˈɑlβɑz		Etymon
+STAGE 1: WEST GERMANIC
+kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-z/ suffix
+kˈɑlβɑ > kˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: ANGLO-FRISIAN
+kˈɑlβ > kˈælβ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+kˈælβ > ʧˈælβ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+ʧˈælβ > ʧˈæu̯lβ	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+ʧˈæu̯lβ > ʧˈæɑ̯lβ	Diphthong height harmonization
+ʧˈæɑ̯lβ > ʧˈæɑ̯lf	/β/ merged with /v/ intervocalically, /f/ elsewhere
+ʧˈæɑ̯lf		Final form
 
 "cold_1": /kˈɑldɑz/ <kaldaz>
 	>Scots: */ʧˈæɑ̯ld/ - /kʰˈɑːld/ <cauld>
@@ -680,6 +965,30 @@ STAGE 2: OLD ENGLISH
 knˈew > knˈeu̯w	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 knˈeu̯w > knˈeo̯w	Diphthong height harmonization
 knˈeo̯w		Final form
+
+"grain_1": /kˈurnɑ̃/ <kurną>
+	>Scots: */kˈorn/ - /kʰˈɔrn/ <horn>
+kˈurnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+kˈornɑ̃ > kˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+kˈorn		Final form
+
+"cow_1": /kˈuːz/ <kūz>
+	>Scots: */kˈuː/ - /kʰˈu/ <cou>
+kˈuːz		Etymon
+STAGE 1: WEST GERMANIC
+kˈuːz > kˈuː	Loss of word final /-z/ suffix
+kˈuː		Final form
+
+"lamb_1": /lˈɑmbɑz/ <lambaz>
+	>Scots: */lˈɑmb/ - /lˈɑm/ <lam>
+lˈɑmbɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈɑmbɑz > lˈɑmbɑ	Loss of word final /-z/ suffix
+lˈɑmbɑ > lˈɑmb	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+lˈɑmb		Final form
 
 "long_1": /lˈɑŋɡɑz/ <langaz>
 	>Scots: */lˈɑŋɡ/ - /lˈɑŋ/ <lang>
@@ -729,13 +1038,38 @@ lˈĩːxt > lˈiːxt	Vowel denasalization
 lˈiːxt > lˈiːu̯xt	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 lˈiːu̯xt		Final form
 
+"louse_1": /lˈuːs/ <lūs>
+	>Scots: */lˈuːs/ - /lˈus/ <loose>
+lˈuːs		Etymon
+lˈuːs		Final form
+
 "man_1": /mˈann/ <mann->
 	>Scots: */mˈann/ - /mˈɑn/ <man>
 mˈann		Etymon
 mˈann		Final form
 
+"sea_1": /mˈɑri/ <mari>
+	>Scots: */mˈæɑ̯ri/ - /mˈir/ <mere>
+mˈɑri		Etymon
+STAGE 1: NORTH SEA GERMANIC
+mˈɑri > mˈæri	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 2: OLD ENGLISH
+mˈæri > mˈæu̯ri	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+mˈæu̯ri > mˈæɑ̯ri	Diphthong height harmonization
+mˈæɑ̯ri		Final form
+
+"milk_1": /mˈeluks/ <meluks>
+	>Scots: */mˈeo̯luk/ - /mˈɪlk/ <milk>
+mˈeluks		Etymon
+STAGE 1: WEST GERMANIC
+mˈeluks > mˈeluk	Loss of word final /-z/ suffix
+STAGE 2: OLD ENGLISH
+mˈeluk > mˈeu̯luk	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+mˈeu̯luk > mˈeo̯luk	Diphthong height harmonization
+mˈeo̯luk		Final form
+
 "moon_1": /mˈɛːnɔːː/ <mēnô>
-	>Scots: */mˈæːnɑ/ - /mˈøn/ <mˈøn>
+	>Scots: */mˈæːnɑ/ - /mˈøn/ <muin>
 mˈɛːnɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːː > mˈɛːnɔː	Long vowels are shortened in unstressed syllables
@@ -747,7 +1081,7 @@ mˈæːnɔː > mˈæːnɑ	Final long /ɔː/ becomes /ɑ/
 mˈæːnɑ		Final form
 
 "mother_1": /mˈɔːðɛːr/ <mōdēr>
-	>Scots: */mˈɔːdɛr/ - /mˈɪðər/ <mˈɪðər>
+	>Scots: */mˈɔːdɛr/ - /mˈɪðər/ <mither>
 mˈɔːðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɔːðɛːr > mˈɔːðɛr	Long vowels are shortened in unstressed syllables
@@ -755,8 +1089,25 @@ STAGE 2: WEST GERMANIC
 mˈɔːðɛr > mˈɔːdɛr	/ð/ -> /d/
 mˈɔːdɛr		Final form
 
+"mouth_1": /mˈunθɑz/ <munþaz>
+	>Scots: */mˈuːθ/ - /mˈuθ/ <mooth>
+mˈunθɑz		Etymon
+STAGE 1: WEST GERMANIC
+mˈunθɑz > mˈunθɑ	Loss of word final /-z/ suffix
+mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: ANGLO-FRISIAN
+mˈunθ > mˈũːθ	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
+STAGE 3: OLD ENGLISH
+mˈũːθ > mˈuːθ	Vowel denasalization
+mˈuːθ		Final form
+
+"mouse_1": /mˈuːs/ <mūs>
+	>Scots: */mˈuːs/ - /mˈus/ <moose>
+mˈuːs		Etymon
+mˈuːs		Final form
+
 "fingernail_1": /nˈɑɣlɑz/ <naglaz>
-	>Scots: */nˈæjl/ - /nˈel/ <nˈel>
+	>Scots: */nˈæjl/ - /nˈeːl/ <nail>
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-z/ suffix
@@ -769,7 +1120,7 @@ nˈæʝl > nˈæjl	/ʝ/ -> /j/
 nˈæjl		Final form
 
 "night_1": /nˈɑxts/ <nahts>
-	>Scots: */nˈæçt/ - /nˈɪxt/ <nˈɪxt>
+	>Scots: */nˈæçt/ - /nˈɪxt/ <nicht>
 nˈɑxts		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑxts > nˈɑxt	Loss of word final /-z/ suffix
@@ -780,7 +1131,7 @@ nˈæxt > nˈæçt	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent
 nˈæçt		Final form
 
 "name_1": /nˈɑmɔːː/ <namô>
-	>Scots: */nˈɑmɑ/ - /nˈem/ <nˈem>
+	>Scots: */nˈɑmɑ/ - /nˈem/ <name>
 nˈɑmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
@@ -789,7 +1140,7 @@ nˈɑmɔː > nˈɑmɑ	Final long /ɔː/ becomes /ɑ/
 nˈɑmɑ		Final form
 
 "nose_1": /nˈɑsɔː/ <nasō>
-	>Scots: */nˈɑzu/ - /nˈoːs/ <nˈoːs>
+	>Scots: */nˈɑzu/ - /nˈɔs/ <nos>
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -799,23 +1150,44 @@ nˈɑsu > nˈɑzu	Intervocalic /s/ -> /z/
 nˈɑzu		Final form
 
 "nine_1": /nˈewun/ <newun>
-	>Scots: */nˈeo̯wun/ - /nˈəi̯n/ <nˈəi̯n>
+	>Scots: */nˈeo̯wun/ - /nˈəi̯n/ <nine>
 nˈewun		Etymon
 STAGE 1: OLD ENGLISH
 nˈewun > nˈeu̯wun	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 nˈeu̯wun > nˈeo̯wun	Diphthong height harmonization
 nˈeo̯wun		Final form
 
+"needle_1": /nˈɛːθlɔː/ <nēþlō>
+	>Scots: */nˈæːθlu/ - /nˈei̯dɪl/ <neidil>
+nˈɛːθlɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+nˈɛːθlɔː > nˈɛːθlɔ	Long vowels are shortened in unstressed syllables
+nˈɛːθlɔ > nˈɑːθlɔ	/ɛː/ -> /ɑː/
+STAGE 2: ANGLO-FRISIAN
+nˈɑːθlɔ > nˈæːθlɔ	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+nˈæːθlɔ > nˈæːθlu	Final short /ɔ/ becomes /u/
+nˈæːθlu		Final form
+
 "new_1": /nˈiu̯jɑz/ <niwjaz>
-	>Scots: */nˈiu̯j/ - /njˈu/ <njˈu>
+	>Scots: */nˈiu̯j/ - /njˈu/ <new>
 nˈiu̯jɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈiu̯jɑz > nˈiu̯jɑ	Loss of word final /-z/ suffix
 nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈiu̯j		Final form
 
+"north_1": /nˈurθrɑ̃/ <nurþrą>
+	>Scots: */nˈorθr/ - /nˈɔrθ/ <north>
+nˈurθrɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+nˈorθrɑ̃ > nˈorθr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+nˈorθr		Final form
+
 "red_1": /rˈɑu̯ðɑz/ <raudaz>
-	>Scots: */rˈæɑ̯d/ - /rˈei̯d/ <rˈei̯d>
+	>Scots: */rˈæɑ̯d/ - /rˈei̯d~rˈed/ <reid~rede>
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -836,7 +1208,7 @@ rˈɑu̯ʧi > rˈæɑ̯ʧi	Diphthong height harmonization
 rˈæɑ̯ʧi		Final form
 
 "rain_1": /rˈeɣnɑ̃/ <regną>
-	>Scots: */rˈejn/ - /rˈei̯n/ <rˈei̯n>
+	>Scots: */rˈejn/ - /rˈeːn/ <rayn>
 rˈeɣnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -870,7 +1242,7 @@ sˈæʝʝɑn > sˈæʤɑn	/ʝʝ/ -> /ʤ/
 sˈæʤɑn		Final form
 
 "sea_2": /sˈɑi̯wiz/ <saiwiz>
-	>Scots: */sˈæːwi/ - /sˈei̯/ <sea>
+	>Scots: */sˈæːwi/ - /sˈiː/ <sea>
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-z/ suffix
@@ -907,7 +1279,7 @@ sˈeβun > sˈevun	/β/ merged with /v/ intervocalically, /f/ elsewhere
 sˈevun		Final form
 
 "six_1": /sˈexs/ <sehs>
-	>Scots: */sˈeʧs/ - /sˈaks/ <sax>
+	>Scots: */sˈeʧs/ - /sˈɑks/ <sax>
 sˈexs		Etymon
 STAGE 1: ANGLO-FRISIAN
 sˈexs > sˈeks	/xs/ -> /ks/
@@ -954,7 +1326,7 @@ sˈittjɑn > sˈittɑn	/j/ is lost following two consonants
 sˈittɑn		Final form
 
 "sharp_1": /skˈɑrpɑz/ <skarpaz>
-	>Scots: */ʃˈæɑ̯rp/ - /ʃˈerp/ <shairp>
+	>Scots: */ʃˈæɑ̯rp/ - /ʃˈɛrp/ <shairp>
 skˈɑrpɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑrpɑz > skˈɑrpɑ	Loss of word final /-z/ suffix
@@ -1000,7 +1372,7 @@ stˈɑi̯n > stˈɑːn	Diphthong height harmonization
 stˈɑːn		Final form
 
 "star_1": /stˈernɔ̃ː/ <sternǭ>
-	>Scots: */stˈeo̯rn/ - /stˈɑrn/ <starn>
+	>Scots: */stˈeo̯rn/ - /stˈɛr/ <ster>
 stˈernɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
@@ -1013,6 +1385,31 @@ STAGE 4: OLD ENGLISH
 stˈern > stˈeu̯rn	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 stˈeu̯rn > stˈeo̯rn	Diphthong height harmonization
 stˈeo̯rn		Final form
+
+"chair_2": /stˈɔːlɑz/ <stōlaz>
+	>Scots: */stˈɔːl/ - /stˈøl/ <stule>
+stˈɔːlɑz		Etymon
+STAGE 1: WEST GERMANIC
+stˈɔːlɑz > stˈɔːlɑ	Loss of word final /-z/ suffix
+stˈɔːlɑ > stˈɔːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+stˈɔːl		Final form
+
+"storm_1": /stˈurmɑz/ <sturmaz>
+	>Scots: */stˈorm/ - /stˈɔrm/ <storm>
+stˈurmɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+stˈormɑz > stˈormɑ	Loss of word final /-z/ suffix
+stˈormɑ > stˈorm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+stˈorm		Final form
+
+"son_1": /sˈunuz/ <sunuz>
+	>Scots: */sˈunu/ - /sˈɔn/ <son>
+sˈunuz		Etymon
+STAGE 1: WEST GERMANIC
+sˈunuz > sˈunu	Loss of word final /-z/ suffix
+sˈunu		Final form
 
 "black_2": /swˈɑrtɑz/ <swartaz>
 	>Scots: */swˈæɑ̯rt/ - /swˈɑrt/ <swart>
@@ -1045,6 +1442,20 @@ swˈɔːtiː > swˈøːtiː	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y
 STAGE 3: LATE OLD ENGLISH
 swˈøːtiː > swˈeːtiː	Stressed /ø(ː)/ -> /e(ː)/
 swˈeːtiː		Final form
+
+"tear_1": /tˈɑxrɑ̃/ <tahrą>
+	>Scots: */tˈæɑ̯r̥/ - /tʰˈɛr/ <tear>
+tˈɑxrɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑxrɑ̃ > tˈɑxr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+tˈɑxr > tˈɑhr	/x/ -> /h/ except before obstruents or word-finally
+tˈɑhr > tˈɑr̥	/hr, hl, hn/ -> voiceless /r̥, l̥, n̥/
+STAGE 2: ANGLO-FRISIAN
+tˈɑr̥ > tˈær̥	Anglo-Frisian brightening: /ɑ, ɑː/ -> /æ, æː/
+STAGE 3: OLD ENGLISH
+tˈær̥ > tˈæu̯r̥	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+tˈæu̯r̥ > tˈæɑ̯r̥	Diphthong height harmonization
+tˈæɑ̯r̥		Final form
 
 "tooth_1": /tˈɑnθs/ <tanþs>
 	>Scots: */tˈoːθ/ - /tʰˈøθ/ <tuith>
@@ -1133,6 +1544,15 @@ wˈeɣ > wˈeʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to
 wˈeʝ > wˈej	/ʝ/ -> /j/
 wˈej		Final form
 
+"wife_4": /wˈiːβɑ̃/ <wībą>
+	>Scots: */wˈiːf/ - /wˈəi̯f/ <wife>
+wˈiːβɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD ENGLISH
+wˈiːβ > wˈiːf	/β/ merged with /v/ intervocalically, /f/ elsewhere
+wˈiːf		Final form
+
 "wind_1": /wˈindɑz/ <windaz>
 	>Scots: */wˈind/ - /wˈɪnd/ <wind>
 wˈindɑz		Etymon
@@ -1155,6 +1575,26 @@ STAGE 1: WEST GERMANIC
 wrˈɔːts > wrˈɔːt	Loss of word final /-z/ suffix
 wrˈɔːt		Final form
 
+"wool_1": /wˈullɔː/ <wullō>
+	>Scots: */wˈollu/ - /wˈɔl/ <woll>
+wˈullɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD ENGLISH
+wˈollɔ > wˈollu	Final short /ɔ/ becomes /u/
+wˈollu		Final form
+
+"word_1": /wˈurðɑ̃/ <wurdą>
+	>Scots: */wˈord/ - /wˈɔrd/ <word>
+wˈurðɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+wˈorðɑ̃ > wˈorð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+wˈorð > wˈord	/ð/ -> /d/
+wˈord		Final form
+
 "worm_2": /wˈurmiz/ <wurmiz>
 	>Scots: */wˈyu̯rmi/ - /wˈɪrm/ <wirm>
 wˈurmiz		Etymon
@@ -1176,8 +1616,15 @@ STAGE 2: OLD ENGLISH
 θˈekiː > θˈeʧiː	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
 θˈeʧiː		Final form
 
+"thing_3": /θˈiŋɡɑ̃/ <þingą>
+	>Scots: */θˈiŋɡ/ - /θˈɪŋ/ <thing>
+θˈiŋɡɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+θˈiŋɡ		Final form
+
 "thou_1": /θˈuː/ <þū>
-	>Scots: */θˈuː/ - /ðˈuː/ <thou>
+	>Scots: */θˈuː/ - /ðˈu/ <thou>
 θˈuː		Etymon
 θˈuː		Final form
 
@@ -1190,6 +1637,24 @@ STAGE 2: NORTH SEA GERMANIC
 θˈunni > θˈynni	Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable
 θˈynni		Final form
 
+"thunder_1": /θˈunrɑz/ <þunraz>
+	>Scots: */θˈunr/ - /θˈʌndər/ <thunder>
+θˈunrɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈunrɑz > θˈunrɑ	Loss of word final /-z/ suffix
+θˈunrɑ > θˈunr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+θˈunr		Final form
+
+"thorn_1": /θˈurnɑz/ <þurnaz>
+	>Scots: */θˈorn/ - /θˈɔrn/ <thorn>
+θˈurnɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+θˈornɑz > θˈornɑ	Loss of word final /-z/ suffix
+θˈornɑ > θˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+θˈorn		Final form
+
 "thousand_1": /θˈuːsundiː/ <þūsundī>
 	>Scots: */θˈuːzyndi/ - /θˈuzənd/ <thousand>
 θˈuːsundiː		Etymon
@@ -1201,19 +1666,6 @@ STAGE 3: OLD ENGLISH
 θˈuːsyndi > θˈuːzyndi	Intervocalic /s/ -> /z/
 θˈuːzyndi		Final form
 
-"fox_1": /ɸˈuxsɑz/ <fuhsaz>
-	>Scots: /fˈoks/ <fox> (5 changes)
-ɸˈuxsɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-ɸˈoxsɑz > ɸˈoxsɑ	Loss of word final /-z/ suffix
-ɸˈoxsɑ > ɸˈoxs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈoxs > fˈoxs	/ɸ/ -> /f/
-STAGE 3: ANGLO-FRISIAN
-fˈoxs > fˈoks	/xs/ -> /ks/
-fˈoks		Final form
-
 "dog_2": /xˈundɑz/ <hundaz>
 	>Scots: /hˈund/ <hoond> (3 changes)
 xˈundɑz		Etymon
@@ -1223,25 +1675,8 @@ xˈundɑ > xˈund	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈund > hˈund	/x/ -> /h/ except before obstruents or word-finally
 hˈund		Final form
 
-"louse_1": /lˈuːs/ <lūs>
-	>Scots: /lˈuːs/ <loose> (0 changes)
-lˈuːs		Etymon
-lˈuːs		Final form
-
-"mouth_1": /mˈunθɑz/ <munþaz>
-	>Scots: /mˈuːθ/ <mˈuːθ> (4 changes)
-mˈunθɑz		Etymon
-STAGE 1: WEST GERMANIC
-mˈunθɑz > mˈunθɑ	Loss of word final /-z/ suffix
-mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: ANGLO-FRISIAN
-mˈunθ > mˈũːθ	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
-STAGE 3: OLD ENGLISH
-mˈũːθ > mˈuːθ	Vowel denasalization
-mˈuːθ		Final form
-
 "three_1": /θrˈiːz/ <þrīz>
-	>Scots: /θrˈiː/ <θrˈiː> (1 changes)
+	>Scots: /θrˈiː/ <three> (1 changes)
 θrˈiːz		Etymon
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiː	Loss of word final /-z/ suffix

@@ -460,15 +460,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
 
-    # TODO umlaut actually emerges later, separately within each branch of West Germanic
-    # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
-    word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
-        repls=['æ', 'ø', 'y'],
-        id='Germanic umlaut',
-        description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
-    )
-
     # Unstressed /ɑi̯, ɑu̯/ -> /ɛː, ɔː/
     word.multisub(
         patterns=[r'(?<!ˈ)ɑi̯', r'(?<!ˈ)ɑu̯'],
@@ -518,6 +509,15 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):
     word.set_stage('North Sea Germanic')
+
+    # TODO this is copied from where it originally was within West Germanic stage, need to adapt to specific Ingvaeonic or Anglo-Frisian + Low German umlaut
+    # Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        repls=['æ', 'ø', 'y'],
+        id='Germanic umlaut',
+        description='Germanic allophonic umlaut: /ɑ, o, u/ -> [æ, ø, y] when /i~j/ follow in the next syllable'
+    )
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
@@ -1081,15 +1081,19 @@ def toLimburgish(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
+    # High German umlaut: /ɑ, o, u/ -> [ɛ, ø, y] when /i~j/ follow in the next syllable'
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
-    # /eu̯/ -> /io̯/ when not umlauted
-    word.modify_rule(
-        id='Germanic umlaut',
-        new_id='High German umlaut',
-        add_patterns=['(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))'],
-        add_repls=['iu̯'],
-        immediate=True
+    # unsure if /ɑ/ -> /ɛ/ or /æ/, TBD # TODO 
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
+                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))'],
+        repls=['ɛ', 'ø', 'y', 'iu̯'],
+        id='High German umlaut',
+        description='High German umlaut: /ɑ, o, u/ -> /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
     )
+    # /eu̯/ -> /io̯/ when not umlauted
     word.sub('eu̯', 'io̯', description='/eu̯/ -> /io̯/ when not umlauted')
 
     # /j/ is lost following two consonants

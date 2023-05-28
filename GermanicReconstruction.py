@@ -483,6 +483,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # (unsure) /ɔ̃/ suffix -> /ɑ/
     word.sub('ɔ̃$', 'ɑ', description='/ɔ̃, ɔ/ suffix -> /ɑ/')
 
+    # Adjectival /u/ suffix -> /iː/
+    if word.pos == 'ADJ':
+        word.sub('u$', 'iː', description='Adjectival /u/ suffix -> /iː/')
+
     # /zw, ðw/ -> /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ -> /ww/')
 

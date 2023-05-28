@@ -1190,8 +1190,8 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /au̯/ -> /ou̯/
     word.sub('ɑu̯', 'ou̯')
 
-    # Unstressed vowels reduce to /e/
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|̃)', r'e', description='Unstressed vowels reduce to /e/')
+    # Unstressed vowels reduce to /ə/
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', r'ə', description='Unstressed vowels reduce to schwa')
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
@@ -1219,6 +1219,13 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
 
     # /ou̯/ -> /au̯/
     word.sub('ou̯', 'au̯')
+
+    # /uo̯/ -> /uə̯/
+    word.multisub(
+        patterns=['uo̯', 'io̯'],
+        repls=['uə̯', 'iə̯'],
+        description='/uo̯, io̯/ reduced to /uə̯, iə̯/'
+    )
 
     # /r/ -> /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
     # same with /w/ -> /v/, though Swiss German also has this

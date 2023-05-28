@@ -1023,6 +1023,8 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
 
+    # /ŋɡ/ simplifies to /ŋ/
+    word.sub('ŋ[ɡk]', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
     return word
 

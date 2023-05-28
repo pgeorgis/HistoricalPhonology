@@ -483,9 +483,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /x/ -> /h/ except before obstruents
     word.multisub(
-        patterns=['xʷ', f'x(?![{obstruents}])'], 
-        repls=['hw', 'h'], 
-        description='/x/ -> /h/ except before obstruents')
+        patterns=['xʷ', f'x(?![{obstruents}]|$)'], 
+        repls=['hw', 'h'],
+        description='/x/ -> /h/ except before obstruents or word-finally')
 
     # /ɸ/ -> /f/
     word.sub('ɸ', 'f')

@@ -53,6 +53,7 @@ if __name__ == "__main__":
                         orth, form = '', form.strip()
                 else:
                     orth, form = '', ''
+                    continue
                 form_vars = form.split('~')
                 orth_vars = orth.split('~')
                 for form, orth in zip(form_vars, orth_vars):

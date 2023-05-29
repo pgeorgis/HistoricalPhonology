@@ -229,6 +229,17 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
+    # Palatalization of velars before front vowels
+    word.multisub(
+        patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
+                  'ɡ(?=ˈ?[jiɪeɛyʏæ])',
+                  'x(?=ˈ?[jiɪeɛyʏæ])',
+                  'ɣ(?=ˈ?[jiɪeɛyʏæ])',
+                  ],
+        repls=['c', 'ɟ', 'ç', 'ʝ'],
+        description='Palatalization of velars before front vowels'
+    )
+
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
 

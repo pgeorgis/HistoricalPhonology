@@ -735,6 +735,16 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /ɣ/ -> /ɡ/ in all positions, ~10th century
     word.sub('ɣ', 'ɡ')
 
+    # Unstressed vowel reduction
+    # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
+    word.multisub(
+        patterns=[r'(?<!ˈ)[æei](?!̯)',
+                  r'(?<!ˈ)[ɑo](?!̯)'
+                  ],
+        repls=[r'e', r'ɑ'],
+        description='Unstressed vowel reduction'
+    )
+
     return word
 
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):

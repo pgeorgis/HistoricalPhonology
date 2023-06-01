@@ -1184,8 +1184,8 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /sk/ -> /ʃʃ/ in all positions
     word.sub('sk', 'ʃʃ')
 
-    # /s/ -> /ʃ/ before another consonant
-    word.sub(rf's(?=[{consonants}])', 'ʃ', description='/s/ -> /ʃ/ before another consonant')
+    # /s/ -> /ʃ/ before another consonant (not before another /s/)
+    word.sub(rf's(?=[{consonants}])', 'ʃ', exception=['ʃs'], description='/s/ -> /ʃ/ before another consonant')
 
     # /θ/ -> /d/
     word.sub('θ', 'd')

@@ -127,6 +127,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 
+    # Elsewhere /ɔ/ -> /o/
+    word.sub('ɔ', 'o', description='/ɔ/ -> /o/')
+
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
@@ -467,7 +470,7 @@ def toFaroese(word, pos='', regions=[], **kwargs):
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
-        patterns=['ɔː', 'ɑː', 'iː'],
+        patterns=['[ɔo]ː', 'ɑː', 'iː'],
         repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː'],
         description='Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/'
     )

@@ -473,14 +473,28 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
 def toFaroese(word, pos='', regions=[], **kwargs):
     word.set_stage('Faroese')
 
-    # /ʊ/ is inserted between a consonant and word-final /r/
-    word.sub(fr'(?<=[{consonants}])r$', 'ʊr', description='/ʊ/ is inserted between a consonant and word-final /r/')
+    # /u/ is inserted between a consonant and word-final /r/
+    word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
+
+    # Short /i, u, ɑ/ -> /ɪ, ʏ, a/
+    word.multisub(
+        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɑ(?![ː̯])'], 
+        repls=['ɪ', 'ʊ', 'a'], 
+        description='Short /i, u, ɑ/ -> /ɪ, ʊ, a/'
+    )
 
     # Geminate voiceless stops become preaspirated
     word.multisub(
         patterns=['pp', 'tt', 'kk'],
         repls=['ʰpp', 'ʰtt', 'ʰkk'],
         description='Geminate voiceless stops develop preaspiration'
+    )
+
+    # Voicing distinction lost on stops
+    word.multisub(
+        patterns=['b', 'd', 'ɡ'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Voicing distinction lost on stops'
     )
 
     # /r/ -> /ɹ/
@@ -494,6 +508,8 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         syl_type='ALL',
         description='/ð/ -> /w/ or deleted'
     )
+    # /θ/ merged with /t/
+    word.sub('θ', 't', description='/θ/ merged with /t/')
 
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
@@ -514,11 +530,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
-    # Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, ø, a/
+    # Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, œ, a/
     word.multisub(
         patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɔ(?![ː̯])', 'ɑ(?![ː̯])'], 
-        repls=['ɪ', 'ʏ', 'ø', 'a'], 
-        description='Short /i, u, ɔ/ -> /ɪ, ʏ, ø/'
+        repls=['ɪ', 'ʏ', 'œ', 'a'], 
+        description='Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, œ, a/'
     )
 
     # /ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/

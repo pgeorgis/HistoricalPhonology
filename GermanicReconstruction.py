@@ -63,6 +63,7 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
 
     # /x/ -> /h/, then lost everywhere but word-initially
     word.sub('x', 'h')
+    word.sub(rf'([^ː̯])h([{obstruents}])', r'\1\2\2', description='Loss of non-initial /h/ with gemination of following obstruent')
     word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
 
     # /b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal

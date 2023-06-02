@@ -141,6 +141,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /w/ lost before another consonant
     word.sub(rf'w(?=[{consonants}])', '', description='/w/ lost before another consonant')
 
+    # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
+    word.multisub(
+        patterns=['jj$', 'jj', 'ww'],
+        repls=['ɡɡ', 'ɡɡj', 'ɡɡv'],
+        description="Holtzmann's Law: /jj, ww/ -> /ɡɡ(j), ɡɡv/"
+    )
+
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
         word.sub('n$', '', description='/-n/ of verbal infinitives is lost')
@@ -238,16 +245,18 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
-    # Palatalization of velars before front vowels
-    word.multisub(
-        patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
-                  'ɡ(?=ˈ?[jiɪeɛyʏæ])',
-                  'x(?=ˈ?[jiɪeɛyʏæ])',
-                  'ɣ(?=ˈ?[jiɪeɛyʏæ])',
-                  ],
-        repls=['c', 'ɟ', 'ç', 'ʝ'],
-        description='Palatalization of velars before front vowels'
-    )
+    if 'West Scandinavia' in regions:
+        # Palatalization of velars before front vowels in Old West Norse
+        word.multisub(
+            patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
+                    '(?<!ɡ)ɡ(?=ˈ?[jiɪeɛyʏæ])',
+                    'x(?=ˈ?[jiɪeɛyʏæ])',
+                    'ɣ(?=ˈ?[jiɪeɛyʏæ])',
+                    r'([cɟ])j'
+                    ],
+            repls=['c', 'ɟɟ', 'ɟ', 'ç', 'ʝ', r'\1'],
+            description='Palatalization of velars before front vowels'
+        )
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
@@ -264,7 +273,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub('θ', 't') # c. 1300s
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=False, description='Short vowels in stressed open syllables become long')
 
     # Danish lenition/occlusive weakening, c. 1375
     # /p, t, k/ following long stressed vowels become voiced
@@ -303,11 +312,11 @@ def toDanish(word, pos='', regions=[], **kwargs):
     
     # word.transform(stød, description='Heavy stressed syllables develop stød')
 
-    # Postvocalic /v, d, ɡ/ lenited to /w, ð, j/
+    # Postvocalic single /v, d, ɡ/ lenited to /w, ð, j/
     word.multisub(
-        patterns=[rf'([{vowels}][ː̯̃ˀ]?)v',
-                  rf'([{vowels}][ː̯̃ˀ]?)d',
-                  rf'([{vowels}][ː̯̃ˀ]?)ɡ'],
+        patterns=[rf'([{vowels}][ː̯̃ˀ]?)v(?!v)',
+                  rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
+                  rf'([{vowels}][ː̯̃ˀ]?)ɡ(?!ɡ)'],
         repls=[r'\1w', r'\1ð', r'\1j'],
         description='Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j/'
     )
@@ -390,7 +399,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
     
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=False, description='Short vowels in stressed open syllables become long')
     
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(

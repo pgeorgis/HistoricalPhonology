@@ -91,10 +91,10 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     
     # Postvocalic /f, θ/ are voiced to /v, ð/
     word.multisub(
-        patterns=[rf'([{vowels}][ː̯̃]?)θ(?=ˈ?[{vowels}])', 
-                  rf'([{vowels}][ː̯̃]?)f'],
+        patterns=[rf'([{sonorants}][ː̯̃]?)θ(?!$)', 
+                  rf'([{sonorants}][ː̯̃]?)f(?!$)'],
         repls=[r'\1ð', r'\1v'],
-        description='Intervocalic /f, θ/ voiced to /v, ð/'
+        description='Post-sonorant /f, θ/ voiced to /v, ð/'
     )
 
     # Loss of /-ɑ̃/ suffix

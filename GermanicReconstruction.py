@@ -278,6 +278,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Then /jøː/ -> /yː/
     word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ -> /yː/')
 
+    # /ɑ/ fronted to /a/ except before nasals and /r/
+    word.sub(fr'ɑ(?![{nasals}r])', 'a', description='/ɑ/ fronted to /a/')
+
     word.sub('θ', 't') # c. 1300s
 
     # Short vowels in stressed open syllables become long
@@ -285,26 +288,29 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # Danish lenition/occlusive weakening, c. 1375
     # /p, t, k/ following long stressed vowels become voiced
+    # /ɣ/ becomes a glide, either /j/ or /w/ depending on preceding vowel
     word.multisub(
-        patterns=[rf'([{vowels}]ː({vowels}̯)?)ɣ(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː({vowels}̯)?)p(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː({vowels}̯)?)t(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː({vowels}̯)?)k(?=$|[{sonorants}l])',
+        patterns=[rf'([aeiøœɪyʏɛæ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
+                  rf'([ɑɒɐɔouʌʊ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
+                  rf'([{vowels}]ː([{vowels}]̯)?)p(?=$|[{sonorants}l])',
+                  rf'([{vowels}]ː([{vowels}]̯)?)t(?=$|[{sonorants}l])',
+                  rf'([{vowels}]ː([{vowels}]̯)?)k(?=$|[{sonorants}l])',
                   ],
-        repls=[r'\1j', r'\1b', r'\1d', r'\1ɡ'],
-        description='Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j, b, d, ɡ/'
+        repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɡ'],
+        description='Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j~w, b, d, ɡ/'
     )
 
     # /ɑ/ fronted to /æ/ before /j/ (unsure)
-    word.sub(r'ɑ(ː)?j', r'æ\1j', description='/ɑ/ fronted to /æ/ before /j/')
+    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
 
-    # Postvocalic single /v, d, ɡ/ lenited to /w, ð, j/
+    # Postvocalic single /v, d, ɡ/ lenited to /w, ð, j~w/
     word.multisub(
         patterns=[rf'([{vowels}][ː̯̃ˀ]?)v(?!v)',
                   rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
-                  rf'([{vowels}][ː̯̃ˀ]?)ɡ(?!ɡ)'],
-        repls=[r'\1w', r'\1ð', r'\1j'],
-        description='Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j/'
+                  rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɡ(?!ɡ)',
+                  rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɡ(?!ɡ)'],
+        repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
+        description='Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j~w/'
     )
 
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/

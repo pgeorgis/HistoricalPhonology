@@ -473,9 +473,15 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     # /ʊ/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ʊr', description='/ʊ/ is inserted between a consonant and word-final /r/')
 
+    # Geminate voiceless stops become preaspirated
+    word.multisub(
+        patterns=['pp', 'tt', 'kk'],
+        repls=['ʰpp', 'ʰtt', 'ʰkk'],
+        description='Geminate voiceless stops develop preaspiration'
+    )
+
     # /r/ -> /ɹ/
     word.sub('r', 'ɹ', description='/r/ -> /ɹ/')
-
 
     # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
     # /ð/ -> /w/ elsewhere 
@@ -517,6 +523,13 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         patterns=['ɑː', 'oː'],
         repls=['ɑu̯', 'ɔu̯'],
         description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/'
+    )
+
+    # Geminate voiceless stops become preaspirated
+    word.multisub(
+        patterns=['pp', 'tt', 'kk'],
+        repls=['ʰp', 'ʰt', 'ʰk'],
+        description='Geminate voiceless stops develop preaspiration'
     )
 
     # Voicing distinction lost on stops

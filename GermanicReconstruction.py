@@ -141,6 +141,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
     # /w/ lost before another consonant
     word.sub(rf'w(?=[{consonants}])', '', description='/w/ lost before another consonant')
+    # Word-initial /j/ lost
+    word.sub('^j', '', description='Word-initial /j/ lost')
 
     # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
     word.multisub(
@@ -331,7 +333,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Short vowel with sonorant coda: (C)VS -> (C)VˀS
     word.multisub(
         patterns=[rf'(ˈ[{vowels}])ː([{consonants}]|[{vowels}]̯)',
-                  rf'(ˈ[{vowels}][ː̯]?)([{consonants}])([{consonants}])',
+                  rf'(ˈ[{vowels}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{consonants}])',
                   #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
                   ],
         repls=[
@@ -342,7 +344,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
         syl_type='ALL',
         # /s/ in coda never triggers stød
         exception=['sˀ'],
-        description='Heavy stressed syllables develop stød'
+        description='Heavy stressed syllables with voiced coda develop stød'
     )
 
     # Loss of any voiced obstruents in post-stød complex coda
@@ -500,11 +502,32 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Icelandic')
 
-    # /ɔ/ merges with /ø/
-    word.sub('ɔ(?![ː̯])', 'ø', description='Short /ɔ/ merges with /ø/')
+    # /u/ is inserted between a consonant and word-final /r/
+    word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
-    # /ʏ/ is inserted between a consonant and word-final /r/
-    word.sub(fr'(?<=[{consonants}])r$', 'ʏr', description='/ʏ/ is inserted between a consonant and word-final /r/')
+    # Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, ø, a/
+    word.multisub(
+        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɔ(?![ː̯])', 'ɑ(?![ː̯])'], 
+        repls=['ɪ', 'ʏ', 'ø', 'a'], 
+        description='Short /i, u, ɔ/ -> /ɪ, ʏ, ø/'
+    )
+
+    # /ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/
+    word.multisub(
+        patterns=['ɑː', 'oː'],
+        repls=['ɑu̯', 'ɔu̯'],
+        description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/'
+    )
+
+    # Voicing distinction lost on stops
+    word.multisub(
+        patterns=['b', 'd', 'ɡ'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Voicing distinction lost on stops'
+    )
+
+    # /ll/ -> /tɬ/
+    word.sub('ll', 'tɬ')
 
     # /r/ is devoiced word-finally
     word.sub('r$', 'r̥', description='/r/ is devoiced word-finally')

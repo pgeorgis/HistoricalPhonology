@@ -300,20 +300,34 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j/'
     )
 
+    # /ð/ undergoes lenition and velarization > /ð̞ˠ/
+    word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
+    
     # Heavy syllables according to stød:
-    # - (C)VVC : long vowel or diphthong with any coda
-    # - (C)VS : short vowel with sonorant coda
+    # Long vowel or diphthong with any coda: (C)VVC -> (C)VVˀC
+    # Any vowel with a complex coda: (C)V(V)CC -> (C)V(V)CˀC
+    # Short vowel with sonorant coda: (C)VS -> (C)VˀS
     word.multisub(
         patterns=[rf'(ˈ[{vowels}])ː([{consonants}]|[{vowels}]̯)',
-                  rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])',
+                  rf'(ˈ[{vowels}][ː̯]?)([{consonants}])([{consonants}])',
+                  #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
                   ],
-        repls=[r'\1ˀ\2', r'\1ˀ\2'],
+        repls=[
+            r'\1ˀ\2', 
+            r'\1\2ˀ\3'
+            #r'\1ˀ\2', 
+            ],
         syl_type='ALL',
+        # /s/ in coda never triggers stød
+        exception=['sˀ'],
         description='Heavy stressed syllables develop stød'
     )
 
-    # /ð/ undergoes lenition and velarization > /ð̞ˠ/
-    word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
+    # Loss of any voiced obstruents in post-stød complex coda
+    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡ]', r'', syl_type='ALL', description='Loss of voiced obstruents in post-stød complex coda')
+
+    # Loss of gemination
+    word.sub(fr'([{consonants}])(ˀ)?\1', r'\1\2', description='Loss of gemination')
 
     # Most unstressed vowels reduced to schwa, 11th to 14th centuries,
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
@@ -340,6 +354,13 @@ def toDanish(word, pos='', regions=[], **kwargs):
         patterns=['əʁ', rf'([{vowels}][ː̯ˀ]?)ʁ'], 
         repls=['ɐ', r'\1ɐ̯'], 
         description='Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/')
+    
+    # Schwa assimilation # TODO not everything yet here
+    word.multisub(
+        patterns=['ɑɐ̯'],
+        repls=['ɑ'],
+        description='/ɐ, ə/ assimilate to preceding vowel'
+    )
 
     return word
 

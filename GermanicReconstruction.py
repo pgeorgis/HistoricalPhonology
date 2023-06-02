@@ -264,6 +264,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
 
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')
+
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):

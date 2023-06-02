@@ -227,7 +227,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub(rf'(ˈ[{vowels}](?!ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\2', description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
 
     if 'East Scandinavia' in regions:
+        # /ɑː/ -> /ɔː/
+        word.sub('ɑː', 'ɔː')
+
         word.sub(rf'(?<=[{consonants}])ʀ$', '', 'Loss of word-final /ʀ/ following another consonant') # unsure
+
+        # Vowels lengthen if followed by only a single consonant
+        word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
@@ -271,6 +277,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
         repls=[r'\1j', r'\1b', r'\1d', r'\1ɡ'],
         description='Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j, b, d, ɡ/'
     )
+
+    # /ɑ/ fronted to /æ/ before /j/ (unsure)
+    word.sub(r'ɑ(ː)?j', r'æ\1j', description='/ɑ/ fronted to /æ/ before /j/')
 
     # Emergence of stød by 16th century (possibly as early as 1300s)
 
@@ -385,9 +394,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
-        patterns=['uː', 'oː', 'ɑː'],
+        patterns=['uː', 'oː', 'ɔː'],
         repls=['ʉː', 'uː', 'oː'],
-        description='Late Old Swedish vowel chain shift: /uː, oː, ɑː/ -> /ʉː, uː, oː/'
+        description='Late Old Swedish vowel chain shift: /uː, oː, ɔː/ -> /ʉː, uː, oː/'
     )
 
     #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [t͡ʃ] and [ʃ], respectively,

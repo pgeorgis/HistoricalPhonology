@@ -275,7 +275,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
     word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
-    
+    # Then /jøː/ -> /yː/
+    word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ -> /yː/')
+
     word.sub('θ', 't') # c. 1300s
 
     # Short vowels in stressed open syllables become long

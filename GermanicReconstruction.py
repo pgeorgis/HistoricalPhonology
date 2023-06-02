@@ -296,28 +296,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # /ɑ/ fronted to /æ/ before /j/ (unsure)
     word.sub(r'ɑ(ː)?j', r'æ\1j', description='/ɑ/ fronted to /æ/ before /j/')
 
-    # Emergence of stød by 16th century (possibly as early as 1300s)
-
-    # Heavy stressed syllables with sonorant or semivowel in coda: /r, j, v, m, n, ŋ, l, ð/
-    # def stød(form):
-    #     syllables = syllabify(form)
-    #     #nMorae = [countMorae(syllables[i].syl, codaMora=True) for i in syllables]
-    #     stød_syls = []
-    #     #for syl, morae in zip(syllables, nMorae):
-    #     for syl in syllables:
-    #         syl_form = syllables[syl].syl
-    #         #if morae >= 3:
-    #         # Heavy syllables according to stød: CVV (long vowel), VC with sonorant coda (including diphthongs)
-    #             stød_syl = re.sub(rf'(ˈ[{vowels}])ː([{vowels}]̯)?(?=[mnŋlrjwvð])', r'\1\2ˀ', syl_form)
-    #             stød_syl = re.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?(?=[mnŋlrjwvð])', r'\1\2ˀ', stød_syl)
-    #             stød_syls.append(stød_syl)
-    #         else:
-    #             stød_syls.append(syl_form)
-        
-    #     return ''.join(stød_syls)
-    
-    # word.transform(stød, description='Heavy stressed syllables develop stød')
-
     # Postvocalic single /v, d, ɡ/ lenited to /w, ð, j/
     word.multisub(
         patterns=[rf'([{vowels}][ː̯̃ˀ]?)v(?!v)',
@@ -330,6 +308,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
     
+    # Emergence of stød by 16th century (possibly as early as 1300s)
     # Heavy syllables according to stød:
     # Long vowel or diphthong with any coda: (C)VVC -> (C)VVˀC
     # Any vowel with a complex coda: (C)V(V)CC -> (C)V(V)CˀC
@@ -381,6 +360,13 @@ def toDanish(word, pos='', regions=[], **kwargs):
         patterns=['əʁ', rf'([{vowels}][ː̯ˀ]?)ʁ'], 
         repls=['ɐ', r'\1ɐ'], 
         description='Postvocalic /ʁ/ is vocalized to /ɐ/')
+    
+    # Vowel changes (when?)
+    word.multisub(
+        patterns=['i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])'],
+        repls=['e', r'œ\1'],
+        description='Danish vowel reduction'
+    )
     
     # Schwa assimilation # TODO not everything yet here
     word.multisub(

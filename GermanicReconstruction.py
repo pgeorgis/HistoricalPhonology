@@ -571,7 +571,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
         description='Geminate voiceless stops develop preaspiration'
     )
     # Voiceless stops preaspirated also before /n, l, r/
-    word.sub(rf'(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
+    word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
 
     # Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/
     # /nn/ only dissimilates word-finally
@@ -643,6 +643,9 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # /ɔ/ -> /œ/
     word.sub('ɔ', 'œ')
 
+    # /hj/ -> /ç/ (when?)
+    word.sub('hj', 'ç')
+
     # MODERN ICELANDIC
     word.set_stage('Modern Icelandic')
 
@@ -673,11 +676,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Voicing distinction lost on stops'
     )
 
-    # /n, l/ devoice adjacent to a voiceless (not devoiced) plosive
-    word.multisub(
-        patterns=[r'([nl])(?=([ptk]))', r'([ptk])([nl])'],
+    # Sonorants devoice adjacent to a voiceless (not devoiced) plosive
+    word.set_rule(
+        patterns=[r'([mnɲŋlr])(?=([ptk]))', r'([ptk])([nl])(?!̥)'],
         repls=[r'\1̥', r'\1\2̥'],
-        description='/n, l/ devoice adjacent to a voiceless plosive'
+        description='Sonorants devoice adjacent to a voiceless plosive'
     )
 
     # /r/ is devoiced word-finally

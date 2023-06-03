@@ -98,11 +98,19 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
         description='Post-sonorant /f, θ/ voiced to /v, ð/'
     )
 
-    # Loss of /-ɑ̃/ suffix
-    word.sub(f'ɑ̃$', '', description='Loss of  /-ɑ̃/ suffix')
+    # Loss of /-(j)ɑ̃/ suffix
+    #word.sub(fr'(ɑ̃|(?<=[{vowels}])(ː̯)?jɑ̃)$', r'\2', description='Loss of  /-ɑ̃/ suffix')
+    word.multisub(
+        patterns=[rf'([{vowels}][ː̯]*)jɑ̃', 'ɑ̃$'],
+        repls=[r'\1', ''],
+        description='Loss of /-(j)ɑ̃/ suffix'
+    )
 
     # /-ɔ̃/ suffix becomes /-ɑ/
     word.sub('ɔ̃$', 'ɑ', description='/-ɔ̃/ suffix becomes /-ɑ/')
+
+    # Word final /-ij/ reduces to /i/
+    #word.sub('ij$', 'i', description='Word final /ij/ reduces to /i/')
 
     # Appearance of umlauts: i-umlaut, a-umlaut, u-umlaut
     # Simultaneous i-umlaut + u-umlaut of /a/ -> /œ/, e.g. gøra (gjǫra, geyra) < Proto-Germanic *garwijaną, søkkva < *sankwijaną
@@ -112,16 +120,18 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
         description='Simultaneous i-umlaut + u-umlaut of /a/ -> /œ/'
     )
     # i-umlaut (c. 500 CE)
-    word.multisub(
-        patterns=[rf'ɑ(ː)?u̯(?=[{consonants}]*(i(?!̯)|j))',
-                  rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
-                  rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
-                  rf'u(?=[{consonants}]*(i(?!̯)|j))'],
-        repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
-        #id='Norse i-umlaut',
-        description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'
-    )
-    #word.end_rule('Norse i-umlaut')
+    for i in range(2):
+        word.set_rule(
+            patterns=[rf'ɑ(ː)?u̯(?=[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))',
+                    rf'ɑ(?=ː?[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))', 
+                    rf'ɔ(?=ː?[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))', 
+                    rf'u(?=[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))'],
+            repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
+            id='Norse i-umlaut',
+            immediate=True,
+            description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'
+        )
+    word.end_rule('Norse i-umlaut')
 
     # Final short /ɔ/ becomes /u/
     word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
@@ -237,12 +247,12 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     if word.pos != 'VERB':
         vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels, except before inflectional /ʀ/
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}])+([{vowels_to_drop}])', 
+            patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}]+)([{vowels_to_drop}])', 
                       rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
                       rf'([{vowels}])ʀ'
                       ], 
             repls=[r'\1\2', '', 'ʀ'], 
-            exception=['ðr', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
+            exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
             description='Most short unstressed vowels are lost')
 
     # /w/ -> /v/ (when?)
@@ -426,7 +436,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     return word
 
 def toSwedish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old Swedish') # c. 1225-1525
+    word.set_stage('Old Swedish') # c. 1225-1525 
 
     # /eː/ -> /ɛː/ (shared with Danish)
     word.sub('eː', 'ɛː')
@@ -518,8 +528,8 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toFaroese(word, pos='', regions=[], **kwargs):
-    word.set_stage('Faroese')
+def toInsularScandinavian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Insular West Norse')
 
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
@@ -527,18 +537,25 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
 
-    # Short /i, u, ɑ/ -> /ɪ, ʏ, a/
-    word.multisub(
-        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɑ(?![ː̯])'], 
-        repls=['ɪ', 'ʊ', 'a'], 
-        description='Short /i, u, ɑ/ -> /ɪ, ʊ, a/'
-    )
-
     # Geminate voiceless stops become preaspirated
     word.multisub(
         patterns=['pp', 'tt', 'kk'],
         repls=['ʰpp', 'ʰtt', 'ʰkk'],
         description='Geminate voiceless stops develop preaspiration'
+    )
+    # Voiceless stops preaspirated also before /n, l, r/
+    word.sub(rf'(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
+
+    return word 
+
+def toFaroese(word, pos='', regions=[], **kwargs):
+    word.set_stage('Faroese')
+
+    # Short /i, u, ɑ/ -> /ɪ, ʏ, a/
+    word.multisub(
+        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɑ(?![ː̯])'], 
+        repls=['ɪ', 'ʊ', 'a'], 
+        description='Short /i, u, ɑ/ -> /ɪ, ʊ, a/'
     )
 
     # Palatal spirantization: /c, ɟ, sc/ -> /ʧ, ʤ, ʃ/
@@ -586,18 +603,14 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # OLD ICELANDIC
     word.set_stage('Old Icelandic')
 
-    # /u/ is inserted between a consonant and word-final /r/
-    word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
-
-    # Geminate voiceless stops become preaspirated
-    word.multisub(
-        patterns=['pp', 'tt', 'kk'],
-        repls=['ʰp', 'ʰt', 'ʰk'],
-        description='Geminate voiceless stops develop preaspiration'
-    )
-
     # MODERN ICELANDIC
     word.set_stage('Modern Icelandic')
+
+    # /ll/ -> /tɬ/
+    word.sub('ll', 'tɬ')
+
+    # Loss of gemination in preaspirated plosives
+    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
 
     # Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, œ, a/
     word.multisub(
@@ -619,9 +632,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         repls=['b̥', 'd̥', 'ɡ̊'],
         description='Voicing distinction lost on stops'
     )
-
-    # /ll/ -> /tɬ/
-    word.sub('ll', 'tɬ')
 
     # /r/ is devoiced word-finally
     word.sub('r$', 'r̥', description='/r/ is devoiced word-finally')
@@ -1590,13 +1600,13 @@ Nynorsk = Lect(
 Faroese = Lect(
     name = "Faroese",
     ancestor = OldWestNorse,
-    innovations = [toFaroese]
+    innovations = [toInsularScandinavian, toFaroese]
 )
 
 Icelandic = Lect(
     name = "Icelandic",
     ancestor = OldWestNorse,
-    innovations = [toIcelandic]
+    innovations = [toInsularScandinavian, toIcelandic]
 )
 
 ProtoWestGermanic = Lect(

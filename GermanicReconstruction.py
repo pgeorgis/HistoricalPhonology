@@ -411,6 +411,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
 def toSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525
 
+    # /eː/ -> /ɛː/ (shared with Danish)
+    word.sub('eː', 'ɛː')
+
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
     word.sub('([ɒɑ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
@@ -472,6 +475,11 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         description='Short high and mid vowels laxen and/or centralize'
     )
 
+    # /ɛ(ː), øː/ lower to /æ(ː), œː/ before /r/
+    word.multisub(
+        patterns=['ɛ(?=ː?r)', 'øː(?=r)'], 
+        repls=['æ', 'œː'], 
+        description='/ɛ(ː), øː/ lower to /æ(ː), œː/ before /r/')
 
     return word
 

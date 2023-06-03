@@ -165,7 +165,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
-        word.sub('n$', '', description='/-n/ of verbal infinitives is lost')
+        word.sub('[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
 
     # /ɑi̯/ -> /ɛi̯/
     word.sub('ɑi̯', 'ɛi̯')
@@ -302,8 +302,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Then /jøː/ -> /yː/
     word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ -> /yː/')
 
-    # /ɑ/ fronted to /a/ except before nasals and /r/
-    word.sub(fr'ɑ(?![{nasals}r])', 'a', description='/ɑ/ fronted to /a/')
+    # /ɑ/ fronted to /a/ except before nasals, velars, and /r/
+    word.sub(fr'ɑ(?![{nasals}{velar}r])', 'a', description='/ɑ/ fronted to /a/')
 
     word.sub('θ', 't') # c. 1300s
 

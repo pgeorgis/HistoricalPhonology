@@ -235,10 +235,15 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     #   - final /-ɑ/ on (feminine) nouns
     #   - where an illegal consonant cluster would be produced: *ðr
     if word.pos != 'VERB':
-        vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels
-        word.sub(rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)', '', 
-                 exception=['ðr'],
-                 description='Most short unstressed vowels are lost')
+        vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels, except before inflectional /ʀ/
+        word.multisub(
+            patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}])+([{vowels_to_drop}])', 
+                      rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
+                      rf'([{vowels}])ʀ'
+                      ], 
+            repls=[r'\1\2', '', 'ʀ'], 
+            exception=['ðr', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
+            description='Most short unstressed vowels are lost')
 
     # /w/ -> /v/ (when?)
     word.sub_syl(rf'(?<=^)([{consonants}])*w', r'\1v', syl_type='ALL', g_open=False, description='/w/ -> /v/ in syllable onset')
@@ -464,6 +469,8 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     
     # /ɡ/ nasalizes to /ŋ/ before /n/
     word.sub('ɡ(?=n)', 'ŋ', description='/ɡ/ nasalizes to /ŋ/ before /n/')
+    # /ŋɡ/ simplifies to /ŋ/
+    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
     # /ɡ/ undergoes lenition to /j/ following /r/
     word.sub('rɡ', 'rj', description='/ɡ/ undergoes lenition to /j/ following /r/')
@@ -477,13 +484,14 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(
         patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)',
                   rf'ʉ(?![ː̯]|.̯)',
                   rf'u(?![ː̯]|.̯)',
                   rf'o(?![ː̯]|.̯)',
                   rf'e(?![ː̯]|.̯)',
                   rf'ɑ(?![ː̯]|.̯)',
                   ],
-        repls=['ɪ', 'ɵ', 'ʊ', 'ɔ', 'ɛ', 'a'],
+        repls=['ɪ', 'ʏ', 'ɵ', 'ʊ', 'ɔ', 'ɛ', 'a'],
         description='Short high and mid vowels laxen and/or centralize'
     )
 
@@ -516,6 +524,9 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
+
     # Short /i, u, ɑ/ -> /ɪ, ʏ, a/
     word.multisub(
         patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɑ(?![ː̯])'], 
@@ -530,11 +541,18 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         description='Geminate voiceless stops develop preaspiration'
     )
 
-    # Voicing distinction lost on stops
+    # Palatal spirantization: /c, ɟ, sc/ -> /ʧ, ʤ, ʃ/
     word.multisub(
-        patterns=['b', 'd', 'ɡ'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
-        description='Voicing distinction lost on stops'
+        patterns=['c', 'ɟ', 's[cʧ]'],
+        repls=['ʧ', 'ʤ', 'ʃ'],
+        description='Palatal spirantization: /c, ɟ, sc/ -> /ʧ, ʤ, ʃ/'
+    )
+
+    # Voicing distinction lost on stops and affricates
+    word.multisub(
+        patterns=['b', 'd', 'ɡ', 'ʤ'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'ʤ̊'],
+        description='Voicing distinction lost on stops and affricates'
     )
 
     # /r/ -> /ɹ/

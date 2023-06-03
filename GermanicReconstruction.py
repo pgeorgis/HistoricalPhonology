@@ -164,9 +164,6 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # Unstressed /ɛ/ raised to /i/ (unsure, but makes <faðir>, <bróðir>, <móðir> work)
     word.sub('(?<!ˈ)ɛ', 'i', description='Unstressed /ɛ/ raised to /i/')
 
-    # /w/ -> /v/ (when?)
-    word.sub('w', 'v')
-
     # Norse u-umlaut, r-umlaut, and vowel breaking appear to have occurred in different sequences in East vs. West Old Norse
     # u-umlaut primarily occurs in Old West Norse (seems to emerge earlier than in the Eastern dialect), only sparse examples in Old East Norse, e.g. Swedish <jord>, <mjölk>
     # r-umlaut occurs after u-umlaut
@@ -233,6 +230,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub(rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)', '', 
                  exception=['ðr'],
                  description='Most short unstressed vowels are lost')
+
+    # /w/ -> /v/ (when?)
+    word.sub_syl(rf'(?<=^)([{consonants}])*w', r'\1v', syl_type='ALL', g_open=False, description='/w/ -> /v/ in syllable onset')
 
     # Assimilation or elision of inflectional /ʀ/
     if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):

@@ -461,6 +461,8 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['ʉː', 'uː', 'oː'],
         description='Late Old Swedish vowel chain shift: /uː, oː, ɔː/ -> /ʉː, uː, oː/'
     )
+    # /jøː/ -> /yː/
+    word.sub(r'j(ˈ)?øː', r'j\1ʉː', description='/jøː/ -> /jʉː/')
 
     # Swedish palatalization before /j/
     # Velars also palatalized before front vowels

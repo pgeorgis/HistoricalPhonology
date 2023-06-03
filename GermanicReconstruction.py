@@ -278,6 +278,12 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Loss of /h/ before another consonant
     word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
 
+    # /eː/ -> /ɛː/
+    word.sub('eː', 'ɛː')
+    # Word final /eː/ diphthongizes to /eːi̯/ (unsure, but allows for stød in <træ>, <knæ>)
+    # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
+    word.sub('ɛː$', 'ɛːi̯', description='Word final /ɛː/ diphthongizes to /ɛːi̯/')
+
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
     word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
@@ -330,12 +336,14 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Any vowel with a complex coda: (C)V(V)CC -> (C)V(V)CˀC
     # Short vowel with sonorant coda: (C)VS -> (C)VˀS
     word.multisub(
-        patterns=[rf'(ˈ[{vowels}])ː([{consonants}]|[{vowels}]̯)',
+        patterns=[rf'(ˈ[{vowels}])ː([{consonants}])',
+                  rf'(ˈ[{vowels}])ː([{vowels}]̯)',
                   rf'(ˈ[{vowels}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{consonants}])',
                   #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
                   ],
         repls=[
             r'\1ˀ\2', 
+            r'\1ˀ', 
             r'\1\2ˀ\3'
             #r'\1ˀ\2', 
             ],
@@ -359,6 +367,13 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')
 
+    # /r/ affects surrounding vowels
+    word.multisub(
+        patterns=[r'(rˈ?)e'],
+        repls=[r'\1ɛ'],
+        description='/r/ affects surrounding vowels'
+    )
+
     # Aspirated /tʰ/ becomes affricated
     word.sub('tʰ', 'ʦʰ', description='Aspirated /tʰ/ becomes affricated')
 
@@ -379,8 +394,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
     
     # Vowel changes (when?)
     word.multisub(
-        patterns=['i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])'],
-        repls=['e', r'œ\1'],
+        patterns=[r'(?<![rʁˈ])(ˈ)?ɛ(ː)?(?!=[rʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])'],
+        repls=[r'\1e\2', 'e', r'œ\1'],
         description='Danish vowel reduction'
     )
     

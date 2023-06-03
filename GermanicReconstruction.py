@@ -450,6 +450,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     # /ɡ/ nasalizes to /ŋ/ before /n/
     word.sub('ɡ(?=n)', 'ŋ', description='/ɡ/ nasalizes to /ŋ/ before /n/')
 
+    # /ɡ/ undergoes lenition to /j/ following /r/
+    word.sub('rɡ', 'rj', description='/ɡ/ undergoes lenition to /j/ following /r/')
+
     # /tj/ sequence > /ʧ/ > /ɕ/
     word.sub('ʧ', 'ɕ')
 

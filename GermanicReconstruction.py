@@ -279,6 +279,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
         word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
         
+        # Loss of /h/ before another consonant
+        word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
 
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
@@ -315,8 +317,6 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
 def toDanish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Danish') # ~ c. 1000
 
-    # Loss of /h/ before another consonant
-    word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
 
     # Word final /eː/ diphthongizes to /eːi̯/ (unsure, but allows for stød in <træ>, <knæ>)
     # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
@@ -462,35 +462,53 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         description='Late Old Swedish vowel chain shift: /uː, oː, ɔː/ -> /ʉː, uː, oː/'
     )
 
-    #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [t͡ʃ] and [ʃ], respectively,
-    word.sub('tj', 'ʧ')
-    word.sub('sj', 'ʃ')
+    # Swedish palatalization before /j/
+    # Velars also palatalized before front vowels
+    word.multisub(
+        patterns=[
+            r't(ʰ)?j', 
+            'dj', 
+            r'k(ʰ)?j', r'k(ʰ)?(?=ˈ?[æɛeiɪøœyʏ])',
+            'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
+            'sj',
+            'lj'
+            ],
+        repls=[r't\1ʲ', 'dʲ', r'k\1ʲ', r'k\1ʲ', 'ɡʲ', 'ɡʲ', 'sʲ', 'lʲ'],
+        description='Palatalization: /tj, dj, kj, ɡj, sj, lj/ -> /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/'
+    )
+
+    #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [ʧ] and [ʃ], respectively
+    # Palatal strengthening/spirantization
+    word.sub('[tk]ʰ?ʲ', 'ʧ', description='Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/')
+    word.sub('[dɡ]ʲ', 'ʤ', description='Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/')
+    word.sub('sʲ', 'ʃ')
+    word.sub('lʲ', 'ʎ')
 
     word.set_stage('Modern Swedish')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
-    # Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/
+    # /ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
     word.multisub(
-        patterns=['kʰ?(?=ˈ?[æɛeiɪøœyʏj])', 'ɡ(?=ˈ?[æɛeiɪøœyʏj])'],
-        repls=['ɕ', 'j'],
-        description='Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, j/'
+        patterns=['ʧ', 'ʤ'],
+        repls=['ɕ', 'ʝ'],
+        description='/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/'
     )
+
+    # /sk, skj, stj, sj/ > /sʧ/ > /sɕ/ > /ɧ/
+    word.sub('(sɕ|ʃ)', 'ɧ', description='/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/')
     
+    # /ɡ/ undergoes lenition to /j/ following /r/
+    word.sub('rɡ', 'rʝ', description='/ɡ/ undergoes lenition to /ʝ/ following /r/')
+
+    # /ʝ, ʎ/ merged with /j/
+    word.sub('[ʝʎj]', 'j', description='/ʝ, ʎ/ merged with /j/')
+
     # /ɡ/ nasalizes to /ŋ/ before /n/
     word.sub('ɡ(?=n)', 'ŋ', description='/ɡ/ nasalizes to /ŋ/ before /n/')
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
-
-    # /ɡ/ undergoes lenition to /j/ following /r/
-    word.sub('rɡ', 'rj', description='/ɡ/ undergoes lenition to /j/ following /r/')
-
-    # /tj/ sequence > /ʧ/ > /ɕ/
-    word.sub('ʧ', 'ɕ')
-
-    # /sk, skj, stj, sj/ > /sɕ/ > /ɧ/
-    word.sub('(sɕ|ʃ)', 'ɧ', description='/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/')
 
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(

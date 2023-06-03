@@ -154,6 +154,15 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         description="Holtzmann's Law: /jj, ww/ -> /ɡɡ(j), ɡɡv/"
     )
 
+    # Nasals lost preceding certain consonants
+    # Nasalizes and lengthens vowel (TODO), geminates following consonant
+    word.multisub(
+        patterns=[rf'ː?([{nasals}])([k])'],
+        #repls=[r'̃ː\2\2'],
+        repls=[r'̃\2\2'],
+        description='Nasals lost preceding certain consonants: /VNC/ -> /ṼCC/'
+    )
+
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
         word.sub('n$', '', description='/-n/ of verbal infinitives is lost')
@@ -266,6 +275,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
+
+    # Nasal vowels merge with oral vowels
+    word.sub('̃', '', description='Nasal vowels merge with oral vowels')
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')

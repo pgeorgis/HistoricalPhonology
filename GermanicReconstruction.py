@@ -131,6 +131,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     # Elsewhere /ɔ/ -> /o/
     word.sub('ɔ', 'o', description='/ɔ/ -> /o/')
 
+    # /w/ in coda lost and lengthens preceding vowel
+    word.sub_syl(rf'(?<=[{vowels}̯])ː?w([^{vowels}ˈ])*$', r'ː\1', syl_type='ALL', description='/w/ in coda lost and lengthens preceding vowel')
+
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
@@ -524,10 +527,21 @@ def toFaroese(word, pos='', regions=[], **kwargs):
 
 def toIcelandic(word, pos='', regions=[], **kwargs):
 
-    word.set_stage('Icelandic')
+    # OLD ICELANDIC
+    word.set_stage('Old Icelandic')
 
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
+
+    # Geminate voiceless stops become preaspirated
+    word.multisub(
+        patterns=['pp', 'tt', 'kk'],
+        repls=['ʰp', 'ʰt', 'ʰk'],
+        description='Geminate voiceless stops develop preaspiration'
+    )
+
+    # MODERN ICELANDIC
+    word.set_stage('Modern Icelandic')
 
     # Short /i, u, ɔ, ɑ/ -> /ɪ, ʏ, œ, a/
     word.multisub(
@@ -541,13 +555,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         patterns=['ɑː', 'oː'],
         repls=['ɑu̯', 'ɔu̯'],
         description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/'
-    )
-
-    # Geminate voiceless stops become preaspirated
-    word.multisub(
-        patterns=['pp', 'tt', 'kk'],
-        repls=['ʰp', 'ʰt', 'ʰk'],
-        description='Geminate voiceless stops develop preaspiration'
     )
 
     # Voicing distinction lost on stops

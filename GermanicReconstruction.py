@@ -442,9 +442,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 
     # Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/
     word.multisub(
-        patterns=['k(?=ˈ?[æɛeiɪøœyʏj])', 'ɡ(?=ˈ?[æɛeiɪøœyʏj])'],
-        repls=['ɕ', 'ʝ'],
-        description='Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, ʝ/'
+        patterns=['kʰ?(?=ˈ?[æɛeiɪøœyʏj])', 'ɡ(?=ˈ?[æɛeiɪøœyʏj])'],
+        repls=['ɕ', 'j'],
+        description='Velar palatalization before front vowels: /k, ɡ/ -> /ɕ, j/'
     )
     
     # /ɡ/ nasalizes to /ŋ/ before /n/

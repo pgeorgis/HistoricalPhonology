@@ -272,6 +272,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # Vowels lengthen if followed by only a single consonant
         word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
+        # /eː/ -> /ɛː/
+        word.sub('eː', 'ɛː')
+
+        # Monophthongization: /ɑu̯, øy̯/ -> /øː/
+        word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
+        word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
+        
+
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
@@ -299,22 +307,22 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Continental Scandinavian')
+
+    return word
+
 def toDanish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Danish') # ~ c. 1000
 
     # Loss of /h/ before another consonant
     word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
 
-    # /eː/ -> /ɛː/
-    word.sub('eː', 'ɛː')
     # Word final /eː/ diphthongizes to /eːi̯/ (unsure, but allows for stød in <træ>, <knæ>)
     # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
     word.sub('ɛː$', 'ɛːi̯', description='Word final /ɛː/ diphthongizes to /ɛːi̯/')
 
-    # Monophthongization: /ɑu̯, øy̯/ -> /øː/
-    word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
-    word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
-    # Then /jøː/ -> /yː/
+    # /jøː/ -> /yː/
     word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ -> /yː/')
 
     # /ɑ/ fronted to /a/ except before nasals, velars, and /r/
@@ -437,13 +445,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
 def toSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525 
-
-    # /eː/ -> /ɛː/ (shared with Danish)
-    word.sub('eː', 'ɛː')
-
-    # Monophthongization: /ɑu̯, øy̯/ -> /øː/
-    word.sub('([ɒɑ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
-    word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
 
     # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
     word.multisub(
@@ -1576,25 +1577,25 @@ OldEastNorse = Lect(
 Swedish = Lect(
     name = "Swedish",
     ancestor = OldEastNorse,
-    innovations = [toSwedish]
+    innovations = [toContinentalScandinavian, toSwedish]
 )
 
 Danish = Lect(
     name = "Danish",
     ancestor = OldEastNorse,
-    innovations = [toDanish]
+    innovations = [toContinentalScandinavian, toDanish]
 )
 
 Bokmal = Lect(
     name = "Bokmål",
     ancestor = OldEastNorse,
-    innovations = [toNorwegian]
+    innovations = [toContinentalScandinavian, toNorwegian]
 )
 
 Nynorsk = Lect(
     name = "Nynorsk",
     ancestor = OldWestNorse,
-    innovations = [toNorwegian]
+    innovations = [toContinentalScandinavian, toNorwegian]
 )
 
 Faroese = Lect(

@@ -258,6 +258,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /w/ -> /v/ (when?)
     word.sub_syl(rf'(?<=^)([{consonants}])*w', r'\1v', syl_type='ALL', g_open=False, description='/w/ -> /v/ in syllable onset')
 
+    # /hʷ/ -> /hw/
+    word.sub('hʷ', 'hw')
+
     # Assimilation or elision of inflectional /ʀ/
     if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
         word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
@@ -311,6 +314,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
 def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     word.set_stage('Continental Scandinavian')
+
+    # /w/ (from /hw/) merged with /v/
+    word.sub('w', 'v', description='/w/ merged with /v/')
 
     return word
 

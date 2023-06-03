@@ -272,6 +272,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 def toDanish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Danish') # ~ c. 1000
 
+    # Loss of /h/ before another consonant
+    word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
+
     # Monophthongization: /ɑu̯, øy̯/ -> /øː/
     word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
     word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
@@ -299,19 +302,21 @@ def toDanish(word, pos='', regions=[], **kwargs):
         repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɡ'],
         description='Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j~w, b, d, ɡ/'
     )
+    # /v/ weakens to /ʋ/ in all positions
+    word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
-    # /ɑ/ fronted to /æ/ before /j/ (unsure)
-    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
-
-    # Postvocalic single /v, d, ɡ/ lenited to /w, ð, j~w/
+    # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
     word.multisub(
-        patterns=[rf'([{vowels}][ː̯̃ˀ]?)v(?!v)',
+        patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
                   rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
                   rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɡ(?!ɡ)',
                   rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɡ(?!ɡ)'],
         repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
-        description='Postvocalic /v, d, ɡ/ undergo lenition > /w, ð, j~w/'
+        description='Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/'
     )
+
+    # /ɑ/ fronted to /æ/ before /j/ (unsure)
+    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
 
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')

@@ -116,7 +116,7 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
         patterns=[rf'ɑ(ː)?u̯(?=[{consonants}]*(i(?!̯)|j))',
                   rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
-                  rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
+                  rf'u(?=[{consonants}]*(i(?!̯)|j))'],
         repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
         #id='Norse i-umlaut',
         description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ -> /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'

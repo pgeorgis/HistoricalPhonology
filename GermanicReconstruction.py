@@ -676,10 +676,18 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Voicing distinction lost on stops'
     )
 
-    # Sonorants devoice adjacent to a voiceless (not devoiced) plosive
+    # /tl/ from <ll> is always /tl̥/ [tɬ], including medially
+    word.sub('tl(?!̥)', 'tl̥', description='Sonorants devoice adjacent to a voiceless plosive')
+    # Other sonorants also devoice adjacent to a voiceless (not devoiced) plosive in the same syllable
     word.set_rule(
-        patterns=[r'([mnɲŋlr])(?=([ptk]))', r'([ptk])([nl])(?!̥)'],
-        repls=[r'\1̥', r'\1\2̥'],
+        patterns=[r'([mnɲŋlr])(?=([ptk]))'],
+        repls=[r'\1̥'],
+        description='Sonorants devoice adjacent to a voiceless plosive'
+    )
+    word.set_rule(
+        patterns=[r'([ptk])([mnɲŋlr])(?!̥)'],
+        repls=[r'\1\2̥'],
+        syl_type='ALL',
         description='Sonorants devoice adjacent to a voiceless plosive'
     )
 

@@ -637,8 +637,14 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # OLD ICELANDIC
     word.set_stage('Old Icelandic')
 
+    # /kn/ -> /hn/
+    word.sub('kʰ?n', 'hn', description='/kn/ -> /hn/')
+
     # Sequence of /h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/
     word.sub(r'h([rln])', r'\1̥', description='/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/')
+
+    # /ll/ -> /tɬ/
+    word.sub('ll', 'tɬ')
 
     # /ɔ/ -> /œ/
     word.sub('ɔ', 'œ')
@@ -648,9 +654,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
     # MODERN ICELANDIC
     word.set_stage('Modern Icelandic')
-
-    # /ll/ -> /tɬ/
-    word.sub('ll', 'tɬ')
 
     # Loss of gemination in preaspirated plosives
     word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
@@ -662,11 +665,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Short /i, u, o, ɑ/ -> /ɪ, ʏ, ɔ, a/'
     )
 
-    # /ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/
+    # /ɑː, oː, eː/ diphthongize to /ɑu̯, ɔu̯, jɛː/
     word.multisub(
-        patterns=['ɑː', 'oː'],
-        repls=['ɑu̯', 'ɔu̯'],
-        description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯/'
+        patterns=['ɑː', 'oː', r'(ˈ)?eː'],
+        repls=['ɑu̯', 'ɔu̯', r'j\1ɛː'],
+        description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯, jɛː/'
     )
 
     # Voicing distinction lost on stops
@@ -685,7 +688,7 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Sonorants devoice adjacent to a voiceless plosive'
     )
     word.set_rule(
-        patterns=[r'([ptk])([mnɲŋlr])(?!̥)'],
+        patterns=[r'([ptk]ʰ?)([mnɲŋlr])(?!̥)$'],
         repls=[r'\1\2̥'],
         syl_type='ALL',
         description='Sonorants devoice adjacent to a voiceless plosive'

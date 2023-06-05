@@ -562,7 +562,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯])', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
 
     # Geminate voiceless stops become preaspirated
     word.multisub(
@@ -664,6 +664,9 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         repls=['ɪ', 'ʏ', 'ɔ', 'a'], 
         description='Short /i, u, o, ɑ/ -> /ɪ, ʏ, ɔ, a/'
     )
+
+    # /au̯/ -> /œy̯/
+    word.sub(r'a(ː)?u̯', r'œ\1y̯', description='/au̯/ -> /œy̯/')
 
     # /ɑː, oː, eː/ diphthongize to /ɑu̯, ɔu̯, jɛː/
     word.multisub(

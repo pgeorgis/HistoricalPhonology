@@ -564,6 +564,9 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯])', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
 
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
     # Geminate voiceless stops become preaspirated
     word.multisub(
         patterns=['pp', 'tt', 'kk'],

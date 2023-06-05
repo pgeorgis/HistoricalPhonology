@@ -678,6 +678,14 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯, jɛː/'
     )
 
+    # Vowel changes before dorsal nasals
+    word.multisub(
+        patterns=[r'a(ː)(?=[ŋɲ])', r'e(ː)?(?=[ŋɲ])', r'ɪ(ː)?(?=[ŋɲ])', 
+                  r'o(ː)?(?=[ŋɲ])', r'u(ː)?(?=[ŋɲ])', r'æ(ː)?(?=[ŋɲ])', r'œ(ː)?(?=[ŋɲ])'],
+        repls=[r'ɑ\1u̯', r'e\1i̯', r'i\1', r'o\1u̯', r'u\1', r'a\1i̯', r'œ\1i̯'],
+        description='Vowel changes before dorsal nasals: /a, e, ɪ, o, u, æ, œ/ -> /ɑu̯, ei̯, i, ou̯, u, ai̯, œi̯/'
+    )
+
     # Voicing distinction lost on stops
     word.multisub(
         patterns=['b', 'd', 'ɡ'],

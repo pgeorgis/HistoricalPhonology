@@ -565,7 +565,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯])', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Geminate voiceless stops become preaspirated
     word.multisub(
@@ -661,15 +661,15 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # Loss of gemination in preaspirated plosives
     word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
 
+    # /au̯/ -> /œy̯/
+    word.sub(r'[aɑ](ː)?u̯', r'œ\1y̯', description='/au̯/ -> /œy̯/')
+
     # Short /i, u, o, ɑ/ -> /ɪ, ʏ, ɔ, a/
     word.multisub(
         patterns=['i(?![ː̯])', 'u(?![ː̯])', 'o(?![ː̯])', 'ɑ(?![ː̯])'], 
         repls=['ɪ', 'ʏ', 'ɔ', 'a'], 
         description='Short /i, u, o, ɑ/ -> /ɪ, ʏ, ɔ, a/'
     )
-
-    # /au̯/ -> /œy̯/
-    word.sub(r'a(ː)?u̯', r'œ\1y̯', description='/au̯/ -> /œy̯/')
 
     # /ɑː, oː, eː/ diphthongize to /ɑu̯, ɔu̯, jɛː/
     word.multisub(

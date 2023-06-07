@@ -457,7 +457,10 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         patterns=['θ', 'ð', 'ɣ'],
         repls=['t', 'd', 'ɡ'],
         description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
-    
+
+    # Short /ɔ/ merged with /o/ (unsure, needed for <jord>)
+    word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/')
+
     # Vowels lengthen before /r/ + voiced dental consonant (unsure)
     word.sub_syl('ː?(?=r[dn])', 'ː', syl_type='CLOSED', description='Vowels lengthen before /r/ + voiced dental consonant')
 

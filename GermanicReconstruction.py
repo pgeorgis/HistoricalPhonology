@@ -167,7 +167,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # Nasals lost preceding certain consonants
     # Nasalizes and lengthens vowel (TODO), geminates following consonant
     word.multisub(
-        patterns=[rf'ː?([{nasals}])([k])'],
+        patterns=[rf'ː?([{nasals}])([ks])'],
         #repls=[r'̃ː\2\2'],
         repls=[r'̃\2\2'],
         description='Nasals lost preceding certain consonants: /VNC/ -> /ṼCC/'

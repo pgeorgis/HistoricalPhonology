@@ -603,13 +603,6 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
 def toFaroese(word, pos='', regions=[], **kwargs):
     word.set_stage('Faroese')
 
-    # Short /i, u, ɑ/ -> /ɪ, ʏ, a/
-    word.multisub(
-        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'ɑ(?![ː̯])'], 
-        repls=['ɪ', 'ʊ', 'a'], 
-        description='Short /i, u, ɑ/ -> /ɪ, ʊ, a/'
-    )
-
     # Palatal spirantization: /c, ɟ, sc/ -> /ʧ, ʤ, ʃ/
     word.multisub(
         patterns=['c', 'ɟ', 's[cʧ]'],
@@ -626,6 +619,9 @@ def toFaroese(word, pos='', regions=[], **kwargs):
 
     # /r/ -> /ɹ/
     word.sub('r', 'ɹ', description='/r/ -> /ɹ/')
+
+    # /ɹtn/ cluster simplifies to /tn/
+    word.sub('ɹtn', 'tn', description='/ɹtn/ cluster simplifies to /tn/')
 
     # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
     # /ð/ -> /w/ elsewhere 
@@ -646,6 +642,34 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         patterns=['[ɔo]ː', 'ɑː', 'iː'],
         repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː'],
         description='Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/'
+    )
+
+    # /tl/ from <ll> is always /tl̥/ [tɬ], including medially
+    word.sub('tl(?!̥)', 'tl̥', description='Sonorants devoice adjacent to a voiceless plosive')
+    # Other sonorants also devoice adjacent to a voiceless (not devoiced) plosive in the same syllable
+    word.set_rule(
+        patterns=[r'([mnɲŋlr])(?=([ptk]))'],
+        repls=[r'\1̥'],
+        description='Sonorants devoice adjacent to a voiceless plosive'
+    )
+    word.set_rule(
+        patterns=[r'([ptk]ʰ?)([mnɲŋlr])(?!̥)$'],
+        repls=[r'\1\2̥'],
+        syl_type='ALL',
+        description='Sonorants devoice adjacent to a voiceless plosive'
+    )
+
+    # Short high and mid vowels vowels laxen and/or centralize
+    word.multisub(
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)',
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  rf'ɑ(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'a'],
+        description='Short high and mid vowels laxen and/or centralize'
     )
 
     return word

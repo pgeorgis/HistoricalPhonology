@@ -528,7 +528,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
                   rf'e(?![ː̯]|.̯)',
                   rf'ɑ(?![ː̯]|.̯)',
                   ],
-        repls=['ɪ', 'ʏ', 'ɵ', 'ʊ', 'ɔ', 'ɛ', 'a'],
+        repls=['ɪ', 'ʏ', 'ɵ', 'ɵ', 'ɔ', 'ɛ', 'a'],
         description='Short high and mid vowels laxen and/or centralize'
     )
 

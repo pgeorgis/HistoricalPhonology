@@ -297,7 +297,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
                     'ɣ(?=ˈ?[jiɪeɛyʏæ])',
                     r'([cɟ])j'
                     ],
-            repls=['c', 'ɟɟ', 'ɟ', 'ç', 'ʝ', r'\1'],
+            repls=['c', 'ɟ', 'ç', 'ʝ', r'\1'],
             description='Palatalization of velars before front vowels'
         )
 

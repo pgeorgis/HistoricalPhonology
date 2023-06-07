@@ -458,8 +458,8 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['t', 'd', 'ɡ'],
         description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
     
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=False, description='Short vowels in stressed open syllables become long')
+    # # Short vowels lengthen in open syllables and in closed syllables with a single consonant coda
+    # word.sub_syl(rf'(ˈ[{vowels}])(?=$|{consonants}{2,})', r'\1ː', syl_type='OPEN', g_open=False, use_context=True, description='Short vowels lengthen in open syllables and closed syllables with a single consonant coda')
     
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
@@ -531,6 +531,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['ɪ', 'ʏ', 'ɵ', 'ʊ', 'ɔ', 'ɛ', 'a'],
         description='Short high and mid vowels laxen and/or centralize'
     )
+
+    # Single consonants become geminated in stressed syllables after short vowels
+    word.sub(fr'(ˈ[{vowels}])([{consonants}])(?![{consonants}])', r'\1\2\2', description='Single consonants become geminated in stressed syllables after short vowels')
 
     # /ɛ(ː), øː/ lower to /æ(ː), œː/ before /r/
     word.multisub(

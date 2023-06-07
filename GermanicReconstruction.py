@@ -458,9 +458,9 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['t', 'd', 'ɡ'],
         description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
     
-    # # Short vowels lengthen in open syllables and in closed syllables with a single consonant coda
-    # word.sub_syl(rf'(ˈ[{vowels}])(?=$|{consonants}{2,})', r'\1ː', syl_type='OPEN', g_open=False, use_context=True, description='Short vowels lengthen in open syllables and closed syllables with a single consonant coda')
-    
+    # Vowels lengthen before /r/ + voiced dental consonant (unsure)
+    word.sub_syl('ː?(?=r[dn])', 'ː', syl_type='CLOSED', description='Vowels lengthen before /r/ + voiced dental consonant')
+
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
         patterns=['uː', 'oː', 'ɔː'],
@@ -518,6 +518,18 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
+    # /r/ merges with following alveolar consonant as a retroflex
+    word.multisub(
+        patterns=['rd', 'rt', 'rs', 'rn'],
+        repls=['ɖ', 'ʈ', 'ʂ', 'ɳ'],
+        description='/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ -> /ɖ, ʈ, ʂ, ɳ/'
+    )
+
+    # Swedish complementary quality in stressed syllables
+    # Stressed vowels must either be long and followed by a single consonant, else short and followed by a geminate consonant or cluster
+    # Single consonants become geminated in stressed syllables after short vowels
+    word.sub(fr'(ˈ[{vowels}])([{consonants}])(?![{consonants}])', r'\1\2\2', description='Single consonants become geminated in stressed syllables after short vowels')
+
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(
         patterns=[rf'i(?![ː̯]|.̯)', 
@@ -531,9 +543,6 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['ɪ', 'ʏ', 'ɵ', 'ɵ', 'ɔ', 'ɛ', 'a'],
         description='Short high and mid vowels laxen and/or centralize'
     )
-
-    # Single consonants become geminated in stressed syllables after short vowels
-    word.sub(fr'(ˈ[{vowels}])([{consonants}])(?![{consonants}])', r'\1\2\2', description='Single consonants become geminated in stressed syllables after short vowels')
 
     # /ɛ(ː), øː/ lower to /æ(ː), œː/ before /r/
     word.multisub(

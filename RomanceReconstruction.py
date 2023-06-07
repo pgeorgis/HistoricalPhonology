@@ -1438,7 +1438,7 @@ def Old2ModernOccitan(word, **kwargs):
     #Spirantization: /ʦʲ, ʣʲ, nʣ/ -> /s, z, ʒ/ in syllable onset
     word.multisub(
         patterns=['ʦʲ(?=[ˈaeɛəioɔu])', 'nʣʲ?(?=[ˈaeɛəioɔu])', 'ʣʲ(?=[ˈaeɛəioɔu])'],
-        repls=['s', 'nʒ', 'z', 'ʃ', 'ʒ'],
+        repls=['s', 'nʒ', 'z'], #'ʃ', 'ʒ'],
         description='Spirantization: /ʦʲ, ʣʲ, nʣ/ -> /s, z, ʒ/ in syllable onset'
     )
 
@@ -1587,7 +1587,7 @@ def Oil(word, **kwargs):
             #/b/ -> /β/ intervocalically, except before stressed back vowels
             #'(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
         ],
-        repls=['', 'j', 'ɣ', 'ð', 'β'],
+        repls=['', 'j', 'ɣ', 'ð'], #'β'],
         exception=[r'[rl][jɣðβ][rl]'],
         description='Gallo-Romance second lenition: /b, d, ɡ, ð/ -> /β, ð, ɣ, j~∅/'
     )
@@ -2180,10 +2180,10 @@ def RhaetoRomance(word, **kwargs):
     #/sʲ/ -> /ʃ/
     #word.sub('sʲ', 'ʃ')
 
-    #Fortition: /θ, x/ -> /t, k/
+    #Fortition: /θ, ð, x/ -> /t, d, k/
     word.multisub(
         patterns=['θ', 'x', 'ðˈ', 'β'], 
-        repls=['t', 'k', 'dˈ'], 
+        repls=['t', 'k', 'dˈ', 'b'], # unsure about /β/ -> /b/
         description='Fortition: /θ, ð, x/ -> /t, d, k/'
     )
 

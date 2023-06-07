@@ -262,9 +262,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     word.sub('hʷ', 'hw')
 
     # Assimilation or elision of inflectional /ʀ/
-    if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
-        word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
-        word.sub(rf'(ˈ[{vowels}](?!ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\2', description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
+    #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
+    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}](?!ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\2', description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
 
     if 'East Scandinavia' in regions:
         # /ɑː/ -> /ɔː/

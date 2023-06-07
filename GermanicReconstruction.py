@@ -594,7 +594,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/
     # /nn/ only dissimilates word-finally
     word.multisub(
-        patterns=[r'll', r'nn$' r'rn'], 
+        patterns=[r'll', r'nn$', r'rn'], 
         repls=[r'tl', r'tn', r'rtn'], 
         description='Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/')
 

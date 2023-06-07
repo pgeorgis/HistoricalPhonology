@@ -280,6 +280,8 @@ class Word:
     
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
         #n = self.n_transforms
+        if len(patterns) != len(repls):
+            raise AssertionError(f'Number of patterns must match number of replacements:\nPatterns: {patterns}\nRepls: {repls}')
         for pattern, repl in zip(patterns, repls):
             if n_syl != None:
                 self.sub_nsyl(pattern, repl, n_syl=n_syl, apply_rules=apply_rules, **kwargs)

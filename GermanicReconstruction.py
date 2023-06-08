@@ -410,7 +410,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
         syl_type='ALL',
         # /s/ in coda never triggers stød
         exception=['sˀ'],
-        description='Heavy stressed syllables with voiced coda develop stød'
+        description='Heavy stressed syllables develop stød'
     )
 
     # Loss of any voiced obstruents in post-stød complex coda

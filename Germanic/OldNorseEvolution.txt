@@ -1,4 +1,4 @@
-Old Norse: 42.8% [77/180] (average 3.9 changes)
+Old Norse: 43.9% [79/180] (average 4.0 changes)
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Old Norse: */ˈɑttou̯/ - /ˈɑːtta/ <átta>
@@ -283,20 +283,6 @@ STAGE 1: PROTO-NORSE
 ɸˈɔːr > fˈɔːr	/ɸ, β/ -> /f, v/
 fˈɔːr > fˈoːr	/ɔ/ -> /o/
 fˈoːr		Final form
-
-"bird": /ɸˈuɣlɑz/ <fuglaz>
-	>Old Norse: */fˈoɣlr/ - /fˈoɣl/ <fogl>
-ɸˈuɣlɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: PROTO-NORSE
-ɸˈoɣlɑz > ɸˈoɣlɑʀ	/z/ -> /ʀ/
-ɸˈoɣlɑʀ > fˈoɣlɑʀ	/ɸ, β/ -> /f, v/
-STAGE 3: OLD WEST NORSE
-fˈoɣlɑʀ > fˈoɣlɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
-fˈoɣlɛʀ > fˈoɣlʀ	Most short unstressed vowels are lost
-fˈoɣlʀ > fˈoɣlr	/ʀ/ from Proto-Germanic /z/ merged with /r/
-fˈoɣlr		Final form
 
 "follow": /ɸˈulɣijɑnɑ̃/ <fulgijaną>
 	>Old Norse: */fˈylʝijɑ/ - /fˈylɟa/ <fylgja>
@@ -687,17 +673,6 @@ mˈunðɑʀ > mˈunðɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯
 mˈunðɛʀ > mˈunðʀ	Most short unstressed vowels are lost
 mˈunðʀ > mˈunðr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 mˈunðr		Final form
-
-"fingernail": /nˈɑɣlɑz/ <naglaz>
-	>Old Norse: */nˈɑɣlr/ - /nˈɑɣl/ <nagl>
-nˈɑɣlɑz		Etymon
-STAGE 1: PROTO-NORSE
-nˈɑɣlɑz > nˈɑɣlɑʀ	/z/ -> /ʀ/
-STAGE 2: OLD WEST NORSE
-nˈɑɣlɑʀ > nˈɑɣlɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
-nˈɑɣlɛʀ > nˈɑɣlʀ	Most short unstressed vowels are lost
-nˈɑɣlʀ > nˈɑɣlr	/ʀ/ from Proto-Germanic /z/ merged with /r/
-nˈɑɣlr		Final form
 
 "night": /nˈɑxts/ <nahts>
 	>Old Norse: */nˈɑttr/ - /nˈɑːtt/ <nátt>
@@ -1168,7 +1143,7 @@ STAGE 2: OLD WEST NORSE
 θˈiu̯ðscɛr		Final form
 
 "thorn": /θˈurnɑz/ <þurnaz>
-	>Old Norse: */θˈornr/ - /θˈyrnir/ <þyrnir>
+	>Old Norse: */θˈorn/ - /θˈyrnir/ <þyrnir>
 θˈurnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1177,8 +1152,8 @@ STAGE 2: PROTO-NORSE
 STAGE 3: OLD WEST NORSE
 θˈornɑʀ > θˈornɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
 θˈornɛʀ > θˈornʀ	Most short unstressed vowels are lost
-θˈornʀ > θˈornr	/ʀ/ from Proto-Germanic /z/ merged with /r/
-θˈornr		Final form
+θˈornʀ > θˈorn	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
+θˈorn		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
 	>Old Norse: */θˈuːsnd/ - /θˈuːsund/ <þúsund>
@@ -1460,6 +1435,20 @@ STAGE 2: OLD WEST NORSE
 fˈoːtʀ > fˈoːtr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 fˈoːtr		Final form
 
+"bird": /ɸˈuɣlɑz/ <fuglaz>
+	>Old Norse: /fˈoɣl/ <fogl> (6 changes)
+ɸˈuɣlɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: PROTO-NORSE
+ɸˈoɣlɑz > ɸˈoɣlɑʀ	/z/ -> /ʀ/
+ɸˈoɣlɑʀ > fˈoɣlɑʀ	/ɸ, β/ -> /f, v/
+STAGE 3: OLD WEST NORSE
+fˈoɣlɑʀ > fˈoɣlɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+fˈoɣlɛʀ > fˈoɣlʀ	Most short unstressed vowels are lost
+fˈoɣlʀ > fˈoɣl	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
+fˈoɣl		Final form
+
 "folk": /ɸˈulkɑ̃/ <fulką>
 	>Old Norse: /fˈolk/ <folk> (3 changes)
 ɸˈulkɑ̃		Etymon
@@ -1713,6 +1702,17 @@ mˈoːðir		Final form
 	>Old Norse: /mˈuːs/ <mús> (0 changes)
 mˈuːs		Etymon
 mˈuːs		Final form
+
+"fingernail": /nˈɑɣlɑz/ <naglaz>
+	>Old Norse: /nˈɑɣl/ <nagl> (4 changes)
+nˈɑɣlɑz		Etymon
+STAGE 1: PROTO-NORSE
+nˈɑɣlɑz > nˈɑɣlɑʀ	/z/ -> /ʀ/
+STAGE 2: OLD WEST NORSE
+nˈɑɣlɑʀ > nˈɑɣlɛʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+nˈɑɣlɛʀ > nˈɑɣlʀ	Most short unstressed vowels are lost
+nˈɑɣlʀ > nˈɑɣl	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
+nˈɑɣl		Final form
 
 "north": /nˈurθrɑ̃/ <nurþrą>
 	>Old Norse: /nˈorðr/ <norðr> (3 changes)

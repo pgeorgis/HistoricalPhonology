@@ -176,11 +176,11 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     word.sub('^ɣ', 'ɡ', description='/ɣ/ -> /ɡ/ word-initially')
 
     # Nasals lost preceding certain consonants
-    # Nasalizes and lengthens vowel (before fricatives?), geminates following consonant
+    # Nasalizes and lengthens vowel (before fricatives?), geminates following /k/ (stops?)
     word.multisub(
         patterns=[rf'ː?([{nasals}])([k])', rf'ː?([{nasals}])([s])'],
-        repls=[r'̃\2\2', r'̃ː\2\2'],
-        description='Nasals lost preceding certain consonants: /VNC/ -> /ṼCC/'
+        repls=[r'̃\2\2', r'̃ː\2'],
+        description='Nasals lost preceding certain consonants: /VNC/ -> /ṼCC, ṼːC/'
     )
 
     # /-n/ of verbal infinitives is lost

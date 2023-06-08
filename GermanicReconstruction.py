@@ -391,12 +391,15 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Any vowel with a complex coda: (C)V(V)CC -> (C)V(V)CˀC
     # Short vowel with sonorant coda: (C)VS -> (C)VˀS
     word.multisub(
-        patterns=[rf'(ˈ[{vowels}])ː([{consonants}])',
-                  rf'(ˈ[{vowels}])ː([{vowels}]̯)',
-                  rf'(ˈ[{vowels}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{consonants}])',
-                  #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
-                  ],
+        patterns=[
+            rf'(ˈ[{vowels}])ː?([{consonants}])(?!\2)([{consonants}])',
+            rf'(ˈ[{vowels}])ː([{consonants}])(?!ˀ)',
+            rf'(ˈ[{vowels}])ː([{vowels}]̯)',
+            rf'(ˈ[{vowels}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{consonants}])',
+            #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
+            ],
         repls=[
+            r'\1\2ˀ\3', 
             r'\1ˀ\2', 
             r'\1ˀ', 
             r'\1\2ˀ\3'

@@ -351,7 +351,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub('θ', 't') # c. 1300s
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=False, description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
 
     # Danish lenition/occlusive weakening, c. 1375
     # /p, t, k/ following long stressed vowels become voiced
@@ -587,12 +587,6 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯])', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
-
-    # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
-
     # Geminate voiceless stops become preaspirated
     word.multisub(
         patterns=['pp', 'tt', 'kk'],
@@ -601,6 +595,17 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     )
     # Voiceless stops preaspirated also before /n, l, r/
     word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
+
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː', 
+                 syl_type='OPEN', 
+                 g_open=True, 
+                 use_context=True, 
+                 description='Short vowels in stressed open syllables become long')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
 
     # Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/
     # /nn/ only dissimilates word-finally
@@ -644,10 +649,7 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     )
     # /θ/ merged with /t/
     word.sub('θ', 't', description='/θ/ merged with /t/')
-
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', g_open=True, description='Short vowels in stressed open syllables become long')
-
+    
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
         patterns=['[ɔo]ː', 'ɑː', 'iː'],

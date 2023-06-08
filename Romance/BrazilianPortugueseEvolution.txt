@@ -1,4 +1,4 @@
-BRAZILIAN PORTUGUESE: 70.2% [212/302] (average 5.9 changes)
+BRAZILIAN PORTUGUESE: 69.9% [211/302] (average 5.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>BRAZILIAN PORTUGUESE: */aɦzˈilɐ/ - /aɦʒˈilɐ/ <argila>
@@ -270,6 +270,23 @@ owtˈõnu > ɔtˈõnu	Unstressed /ow/ -> /ɔ/
 STAGE 6: BRAZILIAN PORTUGUESE
 ɔtˈõnu > otˈõnu	Unstressed vowel reduction: /a, ɛ, ɔ/ -> /ɐ, e, o/
 otˈõnu		Final form
+
+"DRINK": /bˈɪbɛrɛ/ <bibere>
+	>BRAZILIAN PORTUGUESE: */bevˈeh/ - /bebˈeh/ <beber>
+bˈɪbɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+bˈebɛrɛ > bˈeβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+bˈeβɛrɛ > bˈeβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: IBERO-ROMANCE
+bˈeβrɛ > bˈevrɛ	Western Romance /β/ -> /v/
+bˈevrɛ > bˈevre	Unstressed /ɛ, ɔ/ -> /e, o/
+bˈevre > bevˈer	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
+STAGE 3: GALICIAN-PORTUGUESE
+bevˈer > bevˈeɾ	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: BRAZILIAN PORTUGUESE
+bevˈeɾ > bevˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
+bevˈeh		Final form
 
 "GOOD (F.PL)": /bˈɔnaːs/ <bonās>
 	>BRAZILIAN PORTUGUESE: */bˈoɐjʃ/ - /bˈoɐʃ/ <boas>
@@ -944,7 +961,7 @@ lejˈɛɾ > lejˈɛh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
 lejˈɛh		Final form
 
 "FREE": /lˈibɛrʊ̃/ <līberum>
-	>BRAZILIAN PORTUGUESE: */lˈibɾu/ - /lˈivɾi/ <livre>
+	>BRAZILIAN PORTUGUESE: */lˈivɾu/ - /lˈivɾi/ <livre>
 lˈibɛrʊ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
@@ -952,13 +969,13 @@ STAGE 2: WESTERN ROMANCE
 lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
 lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALICIAN-PORTUGUESE
-lˈiβro > lˈiβɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 4: OLD PORTUGUESE
-lˈiβɾo > lˈiβɾu	Final unstressed vowel reduction
-STAGE 5: BRAZILIAN PORTUGUESE
-lˈiβɾu > lˈibɾu	Lenition of voiced stops is reversed
-lˈibɾu		Final form
+STAGE 3: IBERO-ROMANCE
+lˈiβro > lˈivro	Western Romance /β/ -> /v/
+STAGE 4: GALICIAN-PORTUGUESE
+lˈivro > lˈivɾo	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 5: OLD PORTUGUESE
+lˈivɾo > lˈivɾu	Final unstressed vowel reduction
+lˈivɾu		Final form
 
 "KILL-2SG": /maktˈaːs/ <mactās>
 	>BRAZILIAN PORTUGUESE: */mɐ̃j̃tˈajʃ/ - /mˈatɐʃ/ <matas>
@@ -1182,7 +1199,7 @@ pˈɐ̃tiʃ > pˈɐ̃ʧiʃ	Palatalization: /t, d/ -> /ʧ, ʤ/ before /i/
 pˈɐ̃ʧiʃ		Final form
 
 "WORD": /parˈabɔɫãː/ <parabolam>
-	>BRAZILIAN PORTUGUESE: */pˈabɾɐ/ - /palˈavɾɐ/ <palavra>
+	>BRAZILIAN PORTUGUESE: */pˈavɾɐ/ - /palˈavɾɐ/ <palavra>
 parˈabɔɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 parˈabɔɫãː > parˈabɔɫã	Loss of vowel length distinctions
@@ -1192,17 +1209,16 @@ STAGE 2: WESTERN ROMANCE
 parˈabɔla > parˈaβɔla	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 parˈaβɔla > parˈaβla	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: IBERO-ROMANCE
-parˈaβla > palˈaβra	/r, l/ are reversed in adjacent syllables
+parˈaβla > parˈavla	Western Romance /β/ -> /v/
+parˈavla > palˈavra	/r, l/ are reversed in adjacent syllables
 STAGE 4: GALICIAN-PORTUGUESE
-palˈaβra > palˈaβɾa	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+palˈavra > palˈavɾa	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 5: OLD PORTUGUESE
-palˈaβɾa > paˈaβɾa	Deletion of intervocalic /l, n/
-paˈaβɾa > paˈaβɾɐ	Final unstressed vowel reduction
+palˈavɾa > paˈavɾa	Deletion of intervocalic /l, n/
+paˈavɾa > paˈavɾɐ	Final unstressed vowel reduction
 STAGE 6: MODERN PORTUGUESE
-paˈaβɾɐ > pˈaβɾɐ	Resolution of identical vowels in hiatus
-STAGE 7: BRAZILIAN PORTUGUESE
-pˈaβɾɐ > pˈabɾɐ	Lenition of voiced stops is reversed
-pˈabɾɐ		Final form
+paˈavɾɐ > pˈavɾɐ	Resolution of identical vowels in hiatus
+pˈavɾɐ		Final form
 
 "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
 	>BRAZILIAN PORTUGUESE: */pedˈuʎu/ - /piˈoʎu/ <piolho>
@@ -1499,7 +1515,7 @@ sˈabeʃ > sˈabejʃ	Insertion of /j/ before word-final sibilants
 sˈabejʃ		Final form
 
 "WRITE": /skrˈiːbɛrɛ/ <scrībere>
-	>BRAZILIAN PORTUGUESE: */eʃkɾibˈeh/ - /eskɾevˈeh/ <escrever>
+	>BRAZILIAN PORTUGUESE: */eʃkɾivˈeh/ - /eskɾevˈeh/ <escrever>
 skrˈiːbɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
@@ -1508,18 +1524,18 @@ skrˈibɛrɛ > skrˈiβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, �
 skrˈiβɛrɛ > skrˈiβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 skrˈiβrɛ > eskrˈiβrɛ	Word-initial vowel epenthesis /sC/ -> /esC/
 STAGE 3: IBERO-ROMANCE
-eskrˈiβrɛ > eskrˈiβre	Unstressed /ɛ, ɔ/ -> /e, o/
-eskrˈiβre > eskriβˈir	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
+eskrˈiβrɛ > eskrˈivrɛ	Western Romance /β/ -> /v/
+eskrˈivrɛ > eskrˈivre	Unstressed /ɛ, ɔ/ -> /e, o/
+eskrˈivre > eskrivˈir	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
 STAGE 4: GALICIAN-PORTUGUESE
-eskriβˈir > eskɾiβˈiɾ	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+eskrivˈir > eskɾivˈiɾ	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
 STAGE 5: OLD PORTUGUESE
-eskɾiβˈiɾ > eskɾiβˈeɾ	Verbal infinitives: /-ir/ -> /-er/
+eskɾivˈiɾ > eskɾivˈeɾ	Verbal infinitives: /-ir/ -> /-er/
 STAGE 6: MODERN PORTUGUESE
-eskɾiβˈeɾ > eʃkɾiβˈeɾ	/s/ -> /ʃ/ before obstruents
+eskɾivˈeɾ > eʃkɾivˈeɾ	/s/ -> /ʃ/ before obstruents
 STAGE 7: BRAZILIAN PORTUGUESE
-eʃkɾiβˈeɾ > eʃkɾibˈeɾ	Lenition of voiced stops is reversed
-eʃkɾibˈeɾ > eʃkɾibˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
-eʃkɾibˈeh		Final form
+eʃkɾivˈeɾ > eʃkɾivˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
+eʃkɾivˈeh		Final form
 
 "SEED": /seːmˈɛntɛ̃ː/ <sementem>
 	>BRAZILIAN PORTUGUESE: */sẽmˈẽʧi/ - /semˈẽʧi/ <semente>
@@ -2323,23 +2339,6 @@ bˈẽŋe > bˈẽŋ	Syncope of word-final /e/ after intervocalic coronals and /
 STAGE 3: OLD PORTUGUESE
 bˈẽŋ > bˈẽj̃	Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels
 bˈẽj̃		Final form
-
-"DRINK": /bˈɪbɛrɛ/ <bibere>
-	>BRAZILIAN PORTUGUESE: /bebˈeh/ <beber> (8 changes)
-bˈɪbɛrɛ		Etymon
-STAGE 1: WESTERN ROMANCE
-bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
-bˈebɛrɛ > bˈeβɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-bˈeβɛrɛ > bˈeβrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 2: IBERO-ROMANCE
-bˈeβrɛ > bˈeβre	Unstressed /ɛ, ɔ/ -> /e, o/
-bˈeβre > beβˈer	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
-STAGE 3: GALICIAN-PORTUGUESE
-beβˈer > beβˈeɾ	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 4: BRAZILIAN PORTUGUESE
-beβˈeɾ > bebˈeɾ	Lenition of voiced stops is reversed
-bebˈeɾ > bebˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ -> /h~ɦ~χ/
-bebˈeh		Final form
 
 "WHITE": /blˈaŋkʊ̃ː/ <blancum>
 	>BRAZILIAN PORTUGUESE: /bɾˈɐ̃ku/ <branco> (9 changes)

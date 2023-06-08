@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate
+from phonTransforms import finalDevoicing, degeminate, vowels, consonants, obstruents
 
 def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word = Word(word, pos=pos)
@@ -298,16 +298,26 @@ def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
-    word.sub_syl('(?<!r)ˈɛ', 'jˈe', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
-    word.sub_syl('(?<![rv])ˈɔ', 'wˈo', syl_type='OPEN', description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables')
+    word.multisub(
+        patterns=['(?<![rj])ˈɛ', '(?<![rvw])ˈɔ'],
+        repls=['jˈe', 'wˈo'],
+        syl_type='OPEN',
+        description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables'
+    )
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ -> /je, wo/ before palatal consonants in closed syllables')
     #(lʲ)
 
-    #Lengthening of vowels in stressed, open syllables
-    word.sub_syl(r'ˈ([aeɛioɔu])', r'ˈ\1ː', syl_type='OPEN', g_open=False, description='Lengthening of vowels in stressed, open syllables')
+    #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
+    word.sub_syl(rf'ˈ([aeɛioɔu])', r'ˈ\1ː', 
+                 exception=[rf'ː([{obstruents}])(?!\1)[{consonants}]'], 
+                 use_context=True,
+                 syl_type='OPEN', 
+                 illegal_onset=[r'[mn][rl]'],
+                 g_open=False, 
+                 description='Lengthening of vowels in stressed, open syllables')
 
     #Word-medial labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=.[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Word-medial labials are palatalized adjacent to pre-vocalic /j/')
@@ -1280,7 +1290,7 @@ def OccitanoRomance(word, **kwargs):
 
     #Word-final /v, f/ -> /w/
     word.sub('[vf]$', 'w', description='Word-final /v/ -> /w/')
-    word.sub_syl(r'([ei])[β]$', r'\1w', syl_type='CLOSED', description='/β/ -> /w/ in syllable coda following /e, i/')
+    word.sub_syl(r'([ei])[β]$', r'\1w', syl_type='CLOSED', illegal_onset=[r'[βðɣ][rɾ]'], description='/β/ -> /w/ in syllable coda following /e, i/')
 
     #/e/-epenthesis after word-final /Cr/
     word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ -> /Crə/')
@@ -1308,7 +1318,7 @@ def OccitanoRomance(word, **kwargs):
     )
 
     #Lenition of /ð/ -> /j/ before /r/ in syllable coda
-    word.sub_syl(r'ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
+    word.sub_syl(r'ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, illegal_onset=['ð[rɾ]'], description='Lenition of /ð/ -> /j/ before /r/ in syllable coda')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
@@ -1606,7 +1616,7 @@ def Oil(word, **kwargs):
     word.sub('ɔ(?=[βv])', 'o', description='/ɔ/ raised to /o/ before /β~v/')
 
     #/β/ -> /w/ in syllable coda
-    word.sub_syl('(?<=[aeɛəioɔu])β(?![jr])', 'w', syl_type='CLOSED', use_context=True, description='/β/ -> /w/ in syllable coda')
+    word.sub_syl('(?<=[aeɛəioɔu])β(?![jr])', 'w', syl_type='CLOSED', illegal_onset=[r'[βðɣ][rl]'], use_context=True, description='/β/ -> /w/ in syllable coda')
 
     #/β/ -> /v/, except after /r, l/ (or all consonants?) -> /b/
     word.multisub(
@@ -1724,8 +1734,8 @@ def Oil(word, **kwargs):
         repls=[r'\1ˈej', r'\1ˈow', r'\1ˈae̯'],
         syl_type='OPEN',
         use_context=True,
-        illegal_coda=['v'], #e.g. œu.vre
-        exception=['jˈej'], #e.g. pied
+        illegal_onset=[r'[bdɡβðɣmn]r'],
+        exception=['jˈej', 'wˈow'], #e.g. pied, œuvre
         description='Diphthongization of /e, o, a/ -> /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide'
     )
 
@@ -1812,7 +1822,8 @@ def Oil(word, **kwargs):
     word.sub('ae̯', 'ɛ', description='/ae̯/ -> /ɛ/')
 
     #Lenition of pre-consonantal /ð, ɣ/ -> /j/
-    word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
+    word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', 
+             exception=['jˈ?[aeɛəioɔuy]j'], description='Lenition of pre-consonantal /ð, ɣ/ -> /j/')
     
     #Loss of dental fricatives /θ, ð/ 
     word.multisub(

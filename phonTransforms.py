@@ -187,7 +187,6 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
             hypPost_score = scoreSyl(hypPost, max_onset=max_onset, max_coda=max_coda, illegal_coda=illegal_coda, illegal_onset=illegal_onset)
             q_scores[q] = (hypPre_score + hypPost_score) - start_score
             q_syls[q] = hypPre, hypPost
-        
         min_q = min(q_scores.values())
         min_q_args = [q for q in q_scores if q_scores[q] == min_q]
         if len(min_q_args) > 1:
@@ -234,10 +233,12 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
     #- having a coda
     #- having illegal segments in onset or coda
 
-    #to add:
+    #to add: TODO
     #- sonority hierarchy violations
 
     penalty = 0
+    #syl, matched_affricates = split_affricates(''.join(syl))
+    #syl = segment_ipa(syl)
 
     if type(syl) == list:
         onset, nucleus, coda = splitSyl(syl)
@@ -252,36 +253,55 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
     if len(onset) < 1:
         penalty += 5
     else:
-        #COMPLEX ONSET PENALTY=3
-        if len(onset) > 1:
-            penalty += 3
+        onset_length = len(onset)
+        #Affricates in onset count as if they were two consonants
+        onset_length += sum([1 for o in onset if o in affricate])
+        #COMPLEX ONSET PENALTY=additional onset length
+        if onset_length > 1:
+            penalty += onset_length-1    
+        
+            #PENALIZE GEMINATES IN ONSET
+            for i in range(1, len(onset)):
+                if onset[i] == onset[i-1]:
+                    penalty += 3
 
-        #ILLEGAL SEGMENTS IN ONSET: 5 each
+        #EXCEEDED MAX ONSET LENGTH PENALTY=5
+        if onset_length > max_onset:
+            penalty += 5
+
+        #ILLEGAL SEGMENTS/SEQUENCES IN ONSET: 5 each
         for Xonset in illegal_onset:
-            if Xonset in onset:
-                penalty += 5
+            if re.search(Xonset, ''.join(onset)):
+                penalty += 5  
         
         #SONORITY HIERARCHY VIOLATION PENALTY=5
         #Sonority should increase from the left edge of the syllable toward the nucleus
-        onset_son = [get_sonority(o) for o in onset]
-        if sorted(onset_son) != onset_son:
-            penalty += 5
+        #Also penalize clusters of equal sonority in onset
+        if onset_length > 1:
+            onset_son = [get_sonority(o) for o in onset]
+            for i in range(1, len(onset_son)):
+                if onset_son[i] <= onset_son[i-1]:
+                    penalty += 5
     
-    #CODA PENALTY=1
-    if len(coda) > 0:
-        penalty += 1
+    #CODA PENALTY=2
+    coda_length = len(coda) 
+    #Affricates in coda count as if they were two consonants
+    #coda_length += sum([2 for c in coda if c in affricate])
+    if coda_length > 0:
+        penalty += 2
 
-        #COMPLEX CODA PENALTY=1
-        if len(coda) > 1:
-            penalty += 1
+        #COMPLEX CODA PENALTY=2 * additional length of coda 
+        # (-1 because having a coda at all is already penalized)
+        if coda_length > 1:
+            penalty += 2*(coda_length-1)
 
         #EXCEEDED MAX CODA LENGTH PENALTY=5
-        if len(coda) > max_coda:
+        if coda_length > max_coda:
             penalty += 5
     
-        #ILLEGAL SEGMENTS IN CODA: 5 each
+        #ILLEGAL SEGMENTS/SEQUENCES IN CODA: 5 each
         for Xcoda in illegal_coda:
-            if Xcoda in coda:
+            if re.search(Xcoda, ''.join(coda)):
                 penalty += 5
         
         #SONORITY HIERARCHY VIOLATION PENALTY=5
@@ -325,7 +345,7 @@ def split_affricates(word):
 
     for ligature, digraph in affricate_map.items():
         if ligature in word:
-            word.replace(ligature, digraph)
+            word = re.sub(ligature, digraph, word)
             matched[ligature] = digraph
 
     return word, matched

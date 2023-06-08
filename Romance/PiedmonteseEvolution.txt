@@ -1,4 +1,4 @@
-PIEDMONTESE: 42.9% [106/247] (average 6.2 changes)
+PIEDMONTESE: 42.5% [105/247] (average 6.3 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>PIEDMONTESE: */kˈɔwp/ - /kˈulp/ <colp>
@@ -1041,7 +1041,7 @@ ljˈejrɛ > ljˈejr	Loss of final unstressed vowels except /a/
 ljˈejr		Final form
 
 "HARE": /ɫˈɛpɔrɛ̃ː/ <leporem>
-	>PIEDMONTESE: */lˈɛbre/ - /lˈɛvr/ <levr>
+	>PIEDMONTESE: */ljˈebre/ - /lˈɛvr/ <levr>
 ɫˈɛpɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛpɔrɛ̃ː > ɫˈɛpɔrɛ̃	Loss of vowel length distinctions
@@ -1051,9 +1051,10 @@ STAGE 2: WESTERN ROMANCE
 lˈɛpɔrɛ > lˈɛbɔrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 lˈɛbɔrɛ > lˈɛbrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
 STAGE 3: GALLO-ROMANCE
-lˈɛbrɛ > lˈɛbr	Loss of final unstressed vowels except /a/
-lˈɛbr > lˈɛbre	Resolve word-final clusters by inserting /e/
-lˈɛbre		Final form
+lˈɛbrɛ > ljˈebrɛ	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+ljˈebrɛ > ljˈebr	Loss of final unstressed vowels except /a/
+ljˈebr > ljˈebre	Resolve word-final clusters by inserting /e/
+ljˈebre		Final form
 
 "FREE": /lˈibɛrʊ̃/ <līberum>
 	>PIEDMONTESE: */lˈiβre/ - /lˈiber/ <lìber>
@@ -1262,7 +1263,7 @@ nˈaːz > nˈaz	Loss of vowel length
 nˈaz		Final form
 
 "FOG": /nˈɛbʊɫãː/ <nebulam>
-	>PIEDMONTESE: */nˈɛbja/ - /nˈebja/ <nebia>
+	>PIEDMONTESE: */njˈebja/ - /nˈebja/ <nebia>
 nˈɛbʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɛbʊɫãː > nˈɛbʊɫã	Loss of vowel length distinctions
@@ -1271,9 +1272,11 @@ nˈɛbʊlã > nˈɛblã	Unstressed /ʊ/ deleted between plosives and intervoca
 nˈɛblã > nˈɛbla	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 nˈɛbla > nˈɛbʎa	Italian region: /bl/ -> /bʎ/
-STAGE 3: GALLO-ITALIC
-nˈɛbʎa > nˈɛbja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/
-nˈɛbja		Final form
+STAGE 3: GALLO-ROMANCE
+nˈɛbʎa > njˈebʎa	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+STAGE 4: GALLO-ITALIC
+njˈebʎa > njˈebja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/
+njˈebja		Final form
 
 "BLACK": /nˈɪɡrʊ̃ː/ <nigrum>
 	>PIEDMONTESE: */nˈeɣr/ - /nˈɛjr/ <neir>
@@ -1413,7 +1416,7 @@ wˈujt > wˈyjt	/u/ fronted to /y/
 wˈyjt		Final form
 
 "WORK": /ˈɔpɛrãː/ <operam>
-	>PIEDMONTESE: */ˈɔbra/ - /ˈøvra/ <euvra>
+	>PIEDMONTESE: */ˈøbra/ - /ˈøvra/ <euvra>
 ˈɔpɛrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔpɛrãː > ˈɔpɛrã	Loss of vowel length distinctions
@@ -1421,7 +1424,11 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: WESTERN ROMANCE
 ˈɔpɛra > ˈɔbɛra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
 ˈɔbɛra > ˈɔbra	Loss of intertonic (unstressed, word medial) vowels except /a/
-ˈɔbra		Final form
+STAGE 3: GALLO-ROMANCE
+ˈɔbra > wˈobra	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+STAGE 4: PIEDMONTESE
+wˈobra > ˈøbra	/wo, wu/ -> /ø/
+ˈøbra		Final form
 
 "WORKER": /ɔpɛrˈaːriʊ̃ː/ <operārium>
 	>PIEDMONTESE: */ubrˈe/ - /uvrjˈe/ <ovrié>
@@ -1585,6 +1592,20 @@ peðˈyːʎ > peðˈyʎ	Loss of vowel length
 STAGE 6: PIEDMONTESE
 peðˈyʎ > peðˈyj	/ʎ/ merged with /j/
 peðˈyj		Final form
+
+"STONE": /pˈɛtrãː/ <petram>
+	>PIEDMONTESE: */pjˈera/ - /pˈɛra/ <pera>
+pˈɛtrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛtrãː > pˈɛtrã	Loss of vowel length distinctions
+pˈɛtrã > pˈɛtra	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈɛtra > pˈɛdra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+pˈɛdra > pjˈedra	Diphthongization: /ɛ, ɔ/ -> /je, wo/ in stressed, open syllables
+STAGE 4: GALLO-ITALIC
+pjˈedra > pjˈera	Loss of postvocalic /d, ð/
+pjˈera		Final form
 
 "PLAGUE": /plˈaːɡãː/ <plāgam>
 	>PIEDMONTESE: */pjˈaɣa/ - /pjˈaɡa/ <piaga>
@@ -3527,18 +3548,6 @@ pˈɛllɛ > pˈɛll	Loss of final unstressed vowels except /a/
 STAGE 3: PIEDMONTESE
 pˈɛll > pˈɛl	Degemination of consonants
 pˈɛl		Final form
-
-"STONE": /pˈɛtrãː/ <petram>
-	>PIEDMONTESE: /pˈɛra/ <pera> (4 changes)
-pˈɛtrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛtrãː > pˈɛtrã	Loss of vowel length distinctions
-pˈɛtrã > pˈɛtra	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈɛtra > pˈɛdra	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ITALIC
-pˈɛdra > pˈɛra	Loss of postvocalic /d, ð/
-pˈɛra		Final form
 
 "FISH": /pˈɪskɛ̃ː/ <piscem>
 	>PIEDMONTESE: /pˈes/ <pess> (8 changes)

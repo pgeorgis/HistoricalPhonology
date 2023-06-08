@@ -173,11 +173,10 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     )
 
     # Nasals lost preceding certain consonants
-    # Nasalizes and lengthens vowel (TODO), geminates following consonant
+    # Nasalizes and lengthens vowel (before fricatives?), geminates following consonant
     word.multisub(
-        patterns=[rf'ː?([{nasals}])([ks])'],
-        #repls=[r'̃ː\2\2'],
-        repls=[r'̃\2\2'],
+        patterns=[rf'ː?([{nasals}])([k])', rf'ː?([{nasals}])([s])'],
+        repls=[r'̃\2\2', r'̃ː\2\2'],
         description='Nasals lost preceding certain consonants: /VNC/ -> /ṼCC/'
     )
 
@@ -274,9 +273,12 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
     word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)([lns])[rʀ]$', r'\1\2', exception=[r'([lns])\1$'], description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
 
+    # Nasal vowels merge with oral vowels
+    word.sub('̃', '', description='Nasal vowels merge with oral vowels')
+
     if 'East Scandinavia' in regions:
         # /ɑː/ -> /ɔː/
-        word.sub('ɑː', 'ɔː')
+        word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ -> /ɔː/')
 
         word.sub(rf'(?<=[{consonants}])ʀ$', '', 'Loss of word-final /ʀ/ following another consonant') # unsure
 
@@ -311,9 +313,6 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
-
-    # Nasal vowels merge with oral vowels
-    word.sub('̃', '', description='Nasal vowels merge with oral vowels')
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')

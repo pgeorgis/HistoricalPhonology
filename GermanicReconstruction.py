@@ -172,6 +172,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         description="Holtzmann's Law: /jj, ww/ -> /ɡɡ(j), ɡɡv/"
     )
 
+    # /ɣ/ -> /ɡ/ word-initially
+    word.sub('^ɣ', 'ɡ', description='/ɣ/ -> /ɡ/ word-initially')
+
     # Nasals lost preceding certain consonants
     # Nasalizes and lengthens vowel (before fricatives?), geminates following consonant
     word.multisub(

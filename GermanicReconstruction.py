@@ -45,8 +45,8 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word = Word(word, pos=pos)
     word.set_stage('Northwest Germanic')
 
-    # /a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    word.sub(rf'u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+    # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+    word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
              exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]+j'],
              description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 

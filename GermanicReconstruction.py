@@ -46,9 +46,17 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
-             exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j'],
-             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
+    # West Germanic version
+    if 'East Scandinavia' not in regions and 'West Scandinavia' not in regions:
+        word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+                exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j'],
+                description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
+    else:
+        # Norse version doesn't seem to occur before /l/ (unsure though)
+        word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+                exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j', 'ol'],
+                description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
+
 
     # Long vowels are shortened in unstressed syllables
     word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')

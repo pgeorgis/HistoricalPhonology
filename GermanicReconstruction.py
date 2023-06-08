@@ -326,6 +326,12 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
 
+    # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+    word.multisub(
+        patterns=['θ', 'ð', 'ɣ'],
+        repls=['t', 'd', 'ɡ'],
+        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
+
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):
@@ -459,12 +465,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
 def toSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525 
-
-    # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-    word.multisub(
-        patterns=['θ', 'ð', 'ɣ'],
-        repls=['t', 'd', 'ɡ'],
-        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
 
     # Short /ɔ/ merged with /o/ (unsure, needed for <jord>)
     word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/')

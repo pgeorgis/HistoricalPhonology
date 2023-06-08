@@ -347,8 +347,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # /jøː/ -> /yː/
     word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ -> /yː/')
 
-    # /ɑ/ fronted to /a/ except before nasals, velars, and /r/
-    word.sub(fr'ɑ(?![{nasals}{velar}r])', 'a', description='/ɑ/ fronted to /a/')
+    # /ɑ/ fronted to /a/ except before velars, and /r, m, ŋ/
+    word.sub(fr'ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
 
     word.sub('θ', 't') # c. 1300s
 

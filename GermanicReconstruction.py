@@ -416,6 +416,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Loss of any voiced obstruents in post-stød complex coda
     word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡ]', r'', syl_type='ALL', description='Loss of voiced obstruents in post-stød complex coda')
 
+    # /ow/ -> /u/ before a consonant
+    word.sub(fr'ow(?=ˀ?[{consonants}])', 'u', description='/ow/ -> /u/ before a consonant')
+
     # Loss of gemination
     word.sub(fr'([{consonants}])(ˀ)?\1', r'\1\2', description='Loss of gemination')
 

@@ -155,6 +155,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     # /iu̯/ -> /yː/ (when? does following /j/ get consumed also?)
     word.sub('iu̯j?', 'yː', description='/iu̯/ -> /yː/')
 
+    # /VwV/ -> /Vː/
+    word.sub(rf'([{vowels}])w\1', r'\1ː', description='/VwV/ -> /Vː/')
+
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
@@ -214,11 +217,11 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     def Norse_R_umlaut():
         # ʀ-umlaut also primarily in OWN
         word.multisub(
-            patterns=[rf'ɑ(ː)?u̯(?=ʀ)',
-                      rf'ɑ(?=ː?ʀ)',
-                      rf'u(?=ː?ʀ)',
+            patterns=[rf'ˈɑ(ː)?u̯(?=ʀ)',
+                      rf'ˈɑ(?=ʀ)',
+                      rf'ˈu(?=ː?ʀ)',
                       ],
-            repls=[r'ø\1y̯', 'ɛ', 'y'],
+            repls=[r'ˈø\1y̯', 'ˈɛ', 'ˈy'],
             #id='Norse ʀ-umlaut',
             description='Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ -> /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/'
         )

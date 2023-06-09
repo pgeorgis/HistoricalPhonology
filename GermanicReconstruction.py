@@ -152,6 +152,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     # /w/ in coda lost and lengthens preceding vowel
     word.sub_syl(rf'(?<=[{vowels}̯])ː?w([^{vowels}ˈ])*$', r'ː\1', syl_type='ALL', description='/w/ in coda lost and lengthens preceding vowel')
 
+    # /iu̯/ -> /yː/ (when? does following /j/ get consumed also?)
+    word.sub('iu̯j?', 'yː', description='/iu̯/ -> /yː/')
+
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):
@@ -611,13 +614,15 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
-
     # Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/
     # /nn/ only dissimilates word-finally
     word.multisub(
         patterns=[r'll', r'nn$', r'rn'], 
         repls=[r'tl', r'tn', r'rtn'], 
         description='Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/')
+    
+    # /y/ merged with /i/
+    word.sub('y', 'i', description='/y/ merged with /i/')
 
     return word 
 

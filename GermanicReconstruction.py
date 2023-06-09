@@ -267,6 +267,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             repls=[r'\1\2', '', 'ʀ'], 
             exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
             description='Most short unstressed vowels are lost')
+    
+    # Subsequent reduction of consonant clusters
+    word.multisub(
+        patterns=[rf'ðl(?!ˈ?[{vowels}])'],
+        repls=['l'],
+        description='Consonant cluster reduction'
+    )
 
     # /w/ -> /v/ (when?)
     word.sub_syl(rf'(?<=^)([{consonants}])*w', r'\1v', syl_type='ALL', g_open=False, description='/w/ -> /v/ in syllable onset')
@@ -604,16 +611,6 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # Voiceless stops preaspirated also before /n, l, r/
     word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
 
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː', 
-                 syl_type='OPEN', 
-                 g_open=True, 
-                 use_context=True, 
-                 description='Short vowels in stressed open syllables become long')
-
-    # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
-
     # Dissimilation: /ll, nn, rn/ -> /dl, dn, rdn/ -> /tl, tn, rtn/
     # /nn/ only dissimilates word-finally
     word.multisub(
@@ -628,6 +625,17 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
 
 def toFaroese(word, pos='', regions=[], **kwargs):
     word.set_stage('Faroese')
+
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː', 
+                 syl_type='OPEN', 
+                 g_open=True, 
+                 use_context=True, 
+                 illegal_onset=['tl'],
+                 description='Short vowels in stressed open syllables become long')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Palatal spirantization: /c, ɟ, sc/ -> /ʧ, ʤ, ʃ/
     word.multisub(
@@ -711,8 +719,19 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # /ll/ -> /tɬ/
     word.sub('ll', 'tɬ')
 
-    # /ɔ/ -> /œ/
-    word.sub('ɔ', 'œ')
+    # Short /ɔ/ -> /œ/
+    word.sub('ɔ(?!ː)', 'œ', description='Short /ɔ/ -> /œ/')
+
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː', 
+                 syl_type='OPEN', 
+                 g_open=True, 
+                 use_context=True, 
+                 illegal_onset=['tl'],
+                 description='Short vowels in stressed open syllables become long')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /hj/ -> /ç/ (when?)
     word.sub('hj', 'ç')

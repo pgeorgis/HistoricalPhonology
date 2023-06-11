@@ -670,6 +670,19 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
 def toFaroese(word, pos='', regions=[], **kwargs):
     word.set_stage('Faroese')
 
+    # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
+    if re.match('NOUN(?!_(FEM|NEU))', word.pos):
+        word.if_inhistory(
+            hist_patterns=['z$'],
+            patterns=[rf'([{consonants}])$'],
+            repls=[r'\1ur'],
+            exception=['urur$'],
+            description='Paradigm leveling: <-ur> suffix generalized to all masculine nouns')
+    elif re.search('MASC', word.pos):
+        word.sub(rf'([{consonants}])$', r'\1ur', 
+                 exception=['urur$'],
+                 description='Paradigm leveling: <-ur> suffix generalized to all masculine nouns')
+
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː', 
                  syl_type='OPEN', 

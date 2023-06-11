@@ -271,21 +271,23 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     #   - where an illegal consonant cluster would be produced: *ðr
     if word.pos != 'VERB':
         vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels, except before inflectional /ʀ/
-        word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}]+)([{vowels_to_drop}])', 
-                      rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
-                      rf'([{vowels}])ʀ'
-                      ], 
-            repls=[r'\1\2', '', 'ʀ'], 
-            exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
-            description='Most short unstressed vowels are lost')
-    
-    # Subsequent reduction of consonant clusters
-    word.multisub(
-        patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr])$'],
-        repls=[r'\1', r'\1\2'],
-        description='Consonant cluster reduction'
-    )
+        for i in range(2):
+            word.multisub(
+                patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}]+)([{vowels_to_drop}])', 
+                        rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
+                        rf'([{vowels}])ʀ'
+                        ], 
+                repls=[r'\1\2', '', 'ʀ'], 
+                exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
+                description='Most short unstressed vowels are lost')
+        
+            # Subsequent reduction of consonant clusters
+            # /ðs/ > /ds/ > /ts/
+            word.multisub(
+                patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr])$', 'ðs'],
+                repls=[r'\1', r'\1\2', 'ʦ'],
+                description='Consonant cluster reduction'
+            )
 
     # /w/ -> /v/ (when?)
     word.sub_syl(rf'(?<=^)([{consonants}])*w', 

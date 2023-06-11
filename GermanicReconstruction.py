@@ -70,7 +70,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
 
     # /x/ -> /h/, then lost everywhere but word-initially
-    word.sub('x', 'h')
+    # Labialized /xʷ/ remains distinct as /xw/
+    word.sub('x(?!ʷ)', 'h', description='/x/ -> /h/')
+    word.sub('xʷ', 'xw')
     word.sub(rf'([^ː̯])h([{obstruents}])', r'\1\2\2', description='Loss of non-initial /h/ with gemination of following obstruent')
     word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
 
@@ -279,10 +281,12 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     )
 
     # /w/ -> /v/ (when?)
-    word.sub_syl(rf'(?<=^)([{consonants}])*w', r'\1v', syl_type='ALL', g_open=False, description='/w/ -> /v/ in syllable onset')
-
-    # /hʷ/ -> /hw/
-    word.sub('hʷ', 'hw')
+    word.sub_syl(rf'(?<=^)([{consonants}])*w', 
+                 r'\1v', 
+                 syl_type='ALL', 
+                 g_open=False, 
+                 exception=['xv'],
+                 description='/w/ -> /v/ in syllable onset')
 
     # Assimilation or elision of inflectional /ʀ/
     #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
@@ -291,6 +295,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # Nasal vowels merge with oral vowels
     word.sub('̃', '', description='Nasal vowels merge with oral vowels')
+
+    # Sequence of /h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/
+    word.set_rule(
+        patterns=[r'h([rln])'], 
+        repls=[r'\1̥'],
+        id='sonorant devoicing', 
+        description='/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/')
 
     if 'East Scandinavia' in regions:
         # /ɑː/ -> /ɔː/
@@ -308,8 +319,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ -> /øː/')
         word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ -> /eː/')
         
-        # Loss of /h/ before another consonant
-        word.sub(rf'^h(?=[{consonants}])', '', description='Loss of /h/ before another consonant')
+        # /xw/ simplified to /w/
+        word.sub('xw', 'w', description='/xw/ simplified to /w/')
+
+        # Voiceless sonorants merged with voiced equivalents
+        word.sub(r'([mnŋɲlr])̥', r'\1', description='Voiceless sonorants merged with voiced equivalents')
+        word.end_rule('sonorant devoicing')
+
 
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
@@ -320,10 +336,11 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
                     '(?<!ɡ)ɡ(?=ˈ?[jiɪeɛyʏæ])',
                     'x(?=ˈ?[jiɪeɛyʏæ])',
+                    'h(?=j)',
                     'ɣ(?=ˈ?[jiɪeɛyʏæ])',
-                    r'([cɟ])j'
+                    r'([cɟçʝ])j'
                     ],
-            repls=['c', 'ɟ', 'ç', 'ʝ', r'\1'],
+            repls=['c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1'],
             description='Palatalization of velars before front vowels'
         )
 
@@ -715,9 +732,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
     # /kn/ -> /hn/
     word.sub('kʰ?n', 'hn', description='/kn/ -> /hn/')
-
-    # Sequence of /h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/
-    word.sub(r'h([rln])', r'\1̥', description='/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ -> /r̥, l̥, n̥/')
 
     # /ll/ -> /tɬ/
     word.sub('ll', 'tɬ')

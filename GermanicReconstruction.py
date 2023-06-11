@@ -167,6 +167,12 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
     # /VwV/ -> /Vː/
     word.sub(rf'([{vowels}])w\1', r'\1ː', description='/VwV/ -> /Vː/')
 
+    # Feminine nouns lose inflectional /-ʀ/, unless immediately preceded by a stressed vowel
+    if word.pos == 'NOUN_FEM':
+        word.sub('ʀ$', '', 
+                 exception=[rf'ˈ([{vowels}]ː?([{vowels}]̯)?)$'],
+                 description='Feminine nouns lose inflectional /-ʀ/')
+
     return word
 
 def toOldNorse(word, pos='', regions=[], **kwargs):

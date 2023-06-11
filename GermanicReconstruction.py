@@ -69,6 +69,13 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
 def toProtoNorse(word, pos='', regions=[], **kwargs):
     word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
 
+    # Vowel changes before /x/
+    word.multisub(
+        patterns=['iː?(?=[hx])', '(u|ɑu̯)(?=[hx])', 'ɑi̯(?=[hx])'],
+        repls=['eː', 'oː', 'ɑː'],
+        description='Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ -> /eː, oː, oː, ɑː/'
+    )
+
     # /x/ -> /h/, then lost everywhere but word-initially
     # Labialized /xʷ/ remains distinct as /xw/
     word.sub('x(?!ʷ)', 'h', description='/x/ -> /h/')

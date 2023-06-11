@@ -508,11 +508,11 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Danish vowel reduction'
     )
     
-    # Schwa assimilation # TODO not everything yet here
+    # Schwa/glide assimilation # TODO not everything yet here
     word.multisub(
-        patterns=['ɑɐ̯?'],
-        repls=['ɑ'],
-        description='/ɐ, ə/ assimilate to preceding vowel'
+        patterns=['ɑɐ̯?', r'(i[ːˀ]*)j$'],
+        repls=['ɑ', r'\1'],
+        description='Glides assimilate to preceding vowel'
     )
 
     return word

@@ -275,8 +275,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     
     # Subsequent reduction of consonant clusters
     word.multisub(
-        patterns=[rf'ðl(?!ˈ?[{vowels}])'],
-        repls=['l'],
+        patterns=[rf'ð([ln])(?!ˈ?[{vowels}])'],
+        repls=[r'\1'],
         description='Consonant cluster reduction'
     )
 
@@ -343,6 +343,15 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             repls=['c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1'],
             description='Palatalization of velars before front vowels'
         )
+
+        # /ð/ must have been devoiced word-finally, unless immediately preceded by a vowel
+        # or else the next word won't produce <gull> 'gold'
+        word.sub(rf'(?<=[{consonants}])ð$', 'θ', exception=['rθ$'], description='/ð/ devoiced word-finally, unless immediately preceded by a vowel')
+
+        # Cluster simplification: /lθ, nθ/ -> /ll, nn/
+        word.sub(r'([ln])θ', r'\1\1', description='Cluster simplification: /lθ, nθ/ -> /ll, nn/')
+        # /lð, nð/ -> /ld, nd/
+        word.sub(r'([ln])ð', r'\1d', description='/lð, nð/ -> /ld, nd/')
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')

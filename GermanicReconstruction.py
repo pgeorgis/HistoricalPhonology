@@ -282,8 +282,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     
     # Subsequent reduction of consonant clusters
     word.multisub(
-        patterns=[rf'ð([ln])(?!ˈ?[{vowels}])'],
-        repls=[r'\1'],
+        patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr])$'],
+        repls=[r'\1', r'\1\2'],
         description='Consonant cluster reduction'
     )
 

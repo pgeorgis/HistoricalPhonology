@@ -1,12 +1,12 @@
 import argparse
 from collections import defaultdict
 from reconstruction import strip_ch
-from phonTransforms import segment_ipa
+from phonTransforms import segment_ipa, normalize_ipa_ch
 import re
 import os
 
 def clean(string):
-    return strip_ch(string, ['\*', '\ufeff'])
+    return strip_ch(normalize_ipa_ch(string), ['\*', '\ufeff'])
 
 def write_data(data_dict, output_file, features=None, sep='\t'):
     if features is None:

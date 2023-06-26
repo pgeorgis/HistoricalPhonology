@@ -1,4 +1,4 @@
-SLOVAK: 78.8% [82/104] (average 7.4 changes)
+SLOVAK: 79.8% [83/104] (average 7.4 changes)
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>SLOVAK: */pʧɫˈa/ - / fʧˈɛɫa/ <včela>
@@ -58,23 +58,6 @@ jˈezʲero > jˈezero	Loss of palatalization elsewhere
 jˈezero > jˈɛzɛro	/e/ -> /ɛ/
 jˈɛzɛro > jˈɛzɛrɔ	/o/ -> /ɔ/
 jˈɛzɛrɔ		Final form
-
-"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
-	>SLOVAK: */jˈazik/ - /jazyk /jˈazik/ <jazyk /jˈazik>
-ẽzɨˀkŭ		Etymon
-STAGE 1: COMMON SLAVIC
-ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
-ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
-STAGE 2: WEST SLAVIC
-jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
-STAGE 3: CZECH-SLOVAK
-jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
-jẽzǐk > jæzǐk	Vowel denasalization: /ẽ/ -> /æ/
-STAGE 4: SLOVAK
-jæzǐk > jæzik	Pitch accents are lost
-jæzik > jˈæzik	Stress fixed on first syllable
-jˈæzik > jˈazik	/æ/ merged with /a/ except after labials
-jˈazik		Final form
 
 "HORSE_1": /kǒɲĭ/ <kòňь>
 	>SLOVAK: */kˈɔɲ/ - /kʊ̯ˈɔɲ/ <kôň>
@@ -524,6 +507,23 @@ STAGE 4: SLOVAK
 dl̩ɦiː > dˈl̩ɦiː	Stress fixed on first syllable
 dˈl̩ɦiː > dˈɫ̩ɦiː	/l/ darkening
 dˈɫ̩ɦiː		Final form
+
+"TONGUE_1": /ẽzɨˀkŭ/ <ęzy̋kъ>
+	>SLOVAK: /jˈazik/ <jazyk> (8 changes)
+ẽzɨˀkŭ		Etymon
+STAGE 1: COMMON SLAVIC
+ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
+ẽzɨ̌kŭ > jẽzɨ̌kŭ	Addition of /j/ before word-initial front vowels
+STAGE 2: WEST SLAVIC
+jẽzɨ̌kŭ > jẽzɨ̌k	Loss of weak yers /ĭ, ŭ/ -> ∅
+STAGE 3: CZECH-SLOVAK
+jẽzɨ̌k > jẽzǐk	/ɨ/ -> /i/
+jẽzǐk > jæzǐk	Vowel denasalization: /ẽ/ -> /æ/
+STAGE 4: SLOVAK
+jæzǐk > jæzik	Pitch accents are lost
+jæzik > jˈæzik	Stress fixed on first syllable
+jˈæzik > jˈazik	/æ/ merged with /a/ except after labials
+jˈazik		Final form
 
 "SMOOTH_1": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
 	>SLOVAK: /ɦɫˈatkiː/ <hladký> (9 changes)

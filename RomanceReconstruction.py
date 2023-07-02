@@ -2556,10 +2556,12 @@ def WRomance2Venetian(word, **kwargs):
     word.sub_syl('(?<=.)n', 'ŋ', syl_type='CLOSED', description='/n/ -> /ŋ/ in syllable coda')
 
     # /l/ between unstressed vowels  -> /e̯, ∅/ 
+    # retranscribed as /ɰ/ following some conventions elsewhere and to avoid getting segmented as diphthong
+    l_reflex = 'ɰ'
     word.multisub(
         patterns=['(?<=[eɛ])l(?=[aeɛioɔu])', '(?<=[aeɛioɔu])l(?=[eɛ])', '(?<=[aeɛioɔu])l(?=[aeɛioɔu])'],
-        repls=['', '', 'e̯'],
-        description='/l/ between unstressed vowels  -> /e̯, ∅/'
+        repls=['', '', l_reflex],
+        description=f'/l/ between unstressed vowels  -> /{l_reflex}, ∅/'
     )
 
     return word 

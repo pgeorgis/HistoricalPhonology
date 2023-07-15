@@ -2359,7 +2359,8 @@ def GalloItalic(word, **kwargs):
     word.sub('ˈaw', 'ˈɔ')
 
     # /u/ fronted to /y/
-    word.sub(r'u', r'y', description='/u/ fronted to /y/')
+    # not if it would produce /jy/
+    word.sub(r'u', r'y', exception=['jy'], description='/u/ fronted to /y/')
 
     # /(w)o/ fronted to /u/ before nasals
     word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
@@ -2487,6 +2488,9 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     # /ʎ/ -> /ʤ/
     word.sub('ʎ', 'ʤ')
+
+    # Intervocalic /j/ strengthened to /ʤ/
+    word.sub(rf'([{vowels}])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
 
     # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
     word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')

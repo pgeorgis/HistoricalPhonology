@@ -2454,8 +2454,9 @@ def GalloItalic2Ligurian(word, **kwargs):
         description='/o/ fronted to /u/ before palatals'
     )
 
-    # /zʲ/ -> /ʒ/
+    # /zʲ, sʲ/ -> /ʒ/
     word.sub('zʲ', 'ʒ')
+    word.sub('sʲ', 'ʃ')
 
     # Spirantization: /ʤ, ʦʲ/ -> /z, s/
     # /ʤ/ ->  /z/ does not occur before /a/ (seems suspicious..?)

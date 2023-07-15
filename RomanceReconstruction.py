@@ -2474,7 +2474,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     )
 
     # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
-    word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
+    #word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
     # /n/ -> /ŋ/ instead in this context
     word.sub(r'(ˈ[aeɛəioɔøuy])n([aeɛəioɔøuy])', r'\1ŋ\2', description='/n/ -> /ŋ/ intervocalically after short stressed vowels')
     # Short stressed vowels lengthen before single consonants 

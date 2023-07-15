@@ -2447,16 +2447,16 @@ def LdPd2Lombard(word, **kwargs):
 def GalloItalic2Ligurian(word, **kwargs):
     word.set_stage('Ligurian')
 
-    # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
-    word.multisub(
-        patterns=[r'(?<!w)ˈo(?=[ʎ])', r'(?<!wˈ)o(?=[ʎ])'],
-        repls=['ˈu', 'u'],
-        description='/o/ fronted to /u/ before palatals'
-    )
-
     # /zʲ, sʲ/ -> /ʒ/
     word.sub('zʲ', 'ʒ')
     word.sub('sʲ', 'ʃ')
+
+    # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
+    word.multisub(
+        patterns=[r'(?<!w)ˈo(?=ː?[ʎʒʃ])', r'(?<!wˈ)o(?=ː?[ʎʒʃ])'],
+        repls=['ˈu', 'u'],
+        description='/o/ fronted to /u/ before palatals'
+    )
 
     # Spirantization: /ʤ, ʦʲ/ -> /z, s/
     # /ʤ/ ->  /z/ does not occur before /a/ (seems suspicious..?)

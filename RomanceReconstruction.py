@@ -326,7 +326,7 @@ def GalloRomance(word, regions=[], **kwargs):
     #Cð -> Cj
     #Double sibilants -> /ʃ/
     word.multisub(
-        patterns=['(?<=[pbtdkɡ])[ðɣ]', 's[sʦ]ʲ?'], #r'([szʦʣ])ʲ?([szʦʣ]ʲ?)'
+        patterns=['(?<=[pbtdkɡ])[ðɣ]', 'sʦʲ?'], #r'([szʦʣ])ʲ?([szʦʣ]ʲ?)' #ss
         repls=['j', 'sʲ'], #r'\1ʲ'
         description='Simplification of consonant clusters'
     )

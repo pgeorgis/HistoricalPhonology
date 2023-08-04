@@ -2002,20 +2002,20 @@ if __name__ == "__main__":
 
 
     if 'test' in args.do:
-        test_data = load_reconstruction_file(args.file, args.ancestor.upper(), sep=args.sep)
+        test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
 
         for lang in langs:
-            #lang = lang.upper()
             try:
                 func = lang_functions[lang].reflex
                 if isinstance(func, tuple):
                     func, kwargs = func
                 else:
                     kwargs = {}
-                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-                if re.search('Norwegian', lang_name):
-                    lang_name = re.sub(r'(\S+) ?Norwegian', r'Norwegian\1', lang_name)
+                if re.search('Norwegian', lang):
+                    lang_name = re.sub(r'(\S+) ?Norwegian', r'Norwegian\1', lang)
+                else:
+                    lang_name = lang
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Germanic/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

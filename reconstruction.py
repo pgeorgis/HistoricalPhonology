@@ -499,7 +499,7 @@ def load_reconstruction_file(input_file, parent, sep='\t'):
         concept_i = header.index('CONCEPT')
     except ValueError:
         raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
-    columns = [l.upper() for l in header.split(sep)]
+    columns = header.split(sep)
     pos = 'POS' in [c.upper().strip() for c in columns]
     if pos:
         pos_i = 0

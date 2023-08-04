@@ -3525,7 +3525,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='')
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Romance/RomanceReconstruction.csv', help='Reconstruction input file')
-    parser.add_argument('-a','--ancestor', default='LATIN', help='Ancestral variety')
+    parser.add_argument('-a','--ancestor', default='Latin', help='Ancestral variety')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
@@ -3534,33 +3534,38 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
 
-    lang_functions = {'LOGUDORESE':Logudorese,
-    'CAMPIDANESE':Campidanese,
-    'ROMANIAN':Romanian,
-    'AROMANIAN':Aromanian,
-    'SICILIAN':Sicilian,
-    'NEAPOLITAN':Neapolitan,
-    'ITALIAN':Italian,
-    'VENETIAN':Venetian,
-    'LIGURIAN':Ligurian,
-    'LOMBARD':Lombard,
-    'PIEDMONTESE':Piedmontese,
-    'FRIULIAN':Friulian,
-    'ROMANSCH':Romansch,
-    'FRANCO-PROVENÇAL':FrancoProvencal,
-    'FRENCH':ModernFrench,
-    'OCCITAN':Occitan,
-    'CATALAN':Catalan,
-    'SPANISH':Spanish,
-    'GALICIAN':Galician,
-    'PORTUGUESE':Portuguese,    
-    'BRAZILIAN PORTUGUESE':BrazilianPortuguese,
-
-    # #Historical varieties
-    'PROTO-ROMANCE':ProtoRomance,
-    'GALICIAN-PORTUGUESE':GalicianPortuguese,
-    'OLD FRENCH':OldFrench,
-    'MIDDLE FRENCH':MiddleFrench,
+    lang_functions = {
+        'Logudorese':Logudorese,
+        'Campidanese':Campidanese,
+        'Romanian':Romanian,
+        'Aromanian':Aromanian,
+        'Dalmatian':Dalmatian,
+        'Sicilian':Sicilian,
+        'Neapolitan':Neapolitan,
+        # 'Corsican':Corsican,
+        'Italian':Italian,
+        'Venetian':Venetian,
+        # 'Bellunese':Bellunese,
+        # 'Emilian':Emilian,
+        'Ligurian':Ligurian,
+        'Lombard':Lombard,
+        'Piedmontese':Piedmontese,
+        'Friulian':Friulian,
+        'Romansch':Romansch,
+        'Franco-Provençal':FrancoProvencal,
+        'French':ModernFrench,
+        'Occitan':Occitan,
+        'Catalan':Catalan,
+        'Spanish':Spanish,
+        'Galician':Galician,
+        'Portuguese':Portuguese,    
+        'Brazilian Portuguese':BrazilianPortuguese,
+        
+        #Historical varieties
+        'Proto-Romance':ProtoRomance,
+        'Galician-Portuguese':GalicianPortuguese,
+        'Old French':OldFrench,
+        'Middle French':MiddleFrench,
     }
 
     # Reconstruct all available languages by default
@@ -3573,7 +3578,7 @@ if __name__ == "__main__":
         for word in args.words:
             for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()].reflex
+                func = lang_functions[lang].reflex
                 if type(func) == tuple:
                     func, kwargs = func
                 else:
@@ -3592,19 +3597,14 @@ if __name__ == "__main__":
     if 'test' in args.do:
         test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
 
-
         for lang in langs:
-            lang = lang.upper()
             try:
                 func = lang_functions[lang].reflex
                 if isinstance(func, tuple):
                     func, kwargs = func
                 else:
                     kwargs = {}
-                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
-                if lang_name == 'Franco-provençal':
-                    lang_name = 'Franco-Provencal'
-                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang_name}Evolution.txt', **kwargs)
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')
 

@@ -1,4 +1,4 @@
-Piedmontese: 40.7% [101/248] (average 6.3 changes)
+Piedmontese: 40.2% [101/251] (average 6.3 changes)
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>Piedmontese: */kˈɔwp/ - /kˈulp/ <colp>
@@ -587,6 +587,16 @@ STAGE 5: GALLO-ITALIC
 STAGE 6: PIEDMONTESE
 ʦʲˈima > sˈima	/ʦʲ/ -> /s/
 sˈima		Final form
+
+"GIVE": /dˈarɛ/ <dare>
+	>Piedmontese: */dˈar/ - /dˈe/ <dé>
+dˈarɛ		Etymon
+STAGE 1: GALLO-ROMANCE
+dˈarɛ > dˈaːrɛ	Lengthening of vowels in stressed, open syllables
+dˈaːrɛ > dˈaːr	Loss of final unstressed vowels except /a/
+STAGE 2: GALLO-ITALIC
+dˈaːr > dˈar	Loss of vowel length
+dˈar		Final form
 
 "TEN": /dˈɛkɛ̃ː/ <decem>
 	>Piedmontese: */djˈes/ - /dˈes/ <des>
@@ -1199,14 +1209,22 @@ STAGE 4: GALLO-ITALIC
 lˈoːb > lˈob	Loss of vowel length
 lˈob		Final form
 
-"KILL-2SG": /maktˈaːs/ <mactās>
-	>Piedmontese: */majtˈas/ - /masˈe/ <massé>
-maktˈaːs		Etymon
+"KILL": /maktˈaːrɛ/ <mactāre>
+	>Piedmontese: */majtˈe/ - /masˈe/ <massé>
+maktˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-maktˈaːs > maktˈas	Loss of vowel length distinctions
+maktˈaːrɛ > maktˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-maktˈas > majtˈas	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-majtˈas		Final form
+maktˈarɛ > majtˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: GALLO-ROMANCE
+majtˈarɛ > majtˈaːrɛ	Lengthening of vowels in stressed, open syllables
+majtˈaːrɛ > majtˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+majtˈaːr > majtˈar	Loss of vowel length
+STAGE 5: PIEDMONTESE
+majtˈar > majtˈer	Stressed /ar/ -> /er/ in polysyllabic words
+majtˈer > majtˈe	Loss of final /r/
+majtˈe		Final form
 
 "MATURE": /maːtˈuːrʊ̃ː/ <mātūrum>
 	>Piedmontese: */madˈy/ - /madˈyr/ <madur>
@@ -2002,6 +2020,17 @@ salˈuː > salˈyː	/u/ fronted to /y/
 salˈyː > salˈy	Loss of vowel length
 salˈy		Final form
 
+"KNOW": /sˈapɛrɛ/ <sapere>
+	>Piedmontese: */sˈabre/ - /savˈɛj/ <savèj>
+sˈapɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabɛrɛ > sˈabrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: GALLO-ROMANCE
+sˈabrɛ > sˈabr	Loss of final unstressed vowels except /a/
+sˈabr > sˈabre	Resolve word-final clusters by inserting /e/
+sˈabre		Final form
+
 "WRITE": /skrˈiːbɛrɛ/ <scrībere>
 	>Piedmontese: */skrˈiβre/ - /skrˈive/ <scrive>
 skrˈiːbɛrɛ		Etymon
@@ -2237,6 +2266,25 @@ STAGE 4: GALLO-ROMANCE
 vijˈaʤʤo > vijˈaʤʤ	Loss of final unstressed vowels except /a/
 vijˈaʤʤ > vijˈaʤʤe	Resolve word-final clusters by inserting /e/
 vijˈaʤʤe		Final form
+
+"SEE": /wɪdˈeːrɛ/ <vidēre>
+	>Piedmontese: */vedˈe/ - /vˈədde/ <vëdde>
+wɪdˈeːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ -> /β/
+βɪdˈeːrɛ > βɪdˈerɛ	Loss of vowel length distinctions
+STAGE 2: CONTINENTAL ROMANCE
+βɪdˈerɛ > vɪdˈerɛ	/β/ -> /v/
+STAGE 3: WESTERN ROMANCE
+vɪdˈerɛ > vedˈerɛ	Western Romance vowel shift: /ɪ, ʊ/ -> /e, o/
+STAGE 4: GALLO-ROMANCE
+vedˈerɛ > vedˈeːrɛ	Lengthening of vowels in stressed, open syllables
+vedˈeːrɛ > vedˈeːr	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-ITALIC
+vedˈeːr > vedˈer	Loss of vowel length
+STAGE 6: PIEDMONTESE
+vedˈer > vedˈe	Loss of final /r/
+vedˈe		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
 	>Piedmontese: */vijˈeŋt/ - /vˈiŋt/ <vint>

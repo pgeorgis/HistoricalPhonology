@@ -1,4 +1,4 @@
-Romansch: 32.4% [72/222] (average 6.5 changes)
+Romansch: 32.6% [73/224] (average 6.5 changes)
 
 "SOUL": /ˈaɫɪmãː/ <*alimam>
 	>Romansch: */ˈawmə/ - /ˈolmə/ <olma>
@@ -1469,18 +1469,21 @@ lˈiʣʲ > ʎˈiʣʲ	/l/ palatalizes to /ʎ/ word-initially before /i/
 ʎˈiʤ > ʎˈiʧ	Final obstruent devoicing
 ʎˈiʧ		Final form
 
-"KILL-2SG": /maktˈaːs/ <mactās>
-	>Romansch: */məʨˈas/ - /mˈaʦʦəs/ <mazzas>
-maktˈaːs		Etymon
+"KILL": /maktˈaːrɛ/ <mactāre>
+	>Romansch: */məʨˈaːr/ - /maʦʦˈaːr/ <mazzar>
+maktˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-maktˈaːs > maktˈas	Loss of vowel length distinctions
+maktˈaːrɛ > maktˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-maktˈas > majtˈas	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: ROMANSCH
-majtˈas > matʲˈas	Palatalization: /jt/ -> /tʲ/
-matʲˈas > maʨˈas	/sʲ, ʦʲ, ʣʲ, tʲ/ -> /ʃ, ʧ, ʤ, ʨ/
-maʨˈas > məʨˈas	Unstressed vowels are reduced to /ə/
-məʨˈas		Final form
+maktˈarɛ > majtˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: GALLO-ROMANCE
+majtˈarɛ > majtˈaːrɛ	Lengthening of vowels in stressed, open syllables
+majtˈaːrɛ > majtˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: ROMANSCH
+majtˈaːr > matʲˈaːr	Palatalization: /jt/ -> /tʲ/
+matʲˈaːr > maʨˈaːr	/sʲ, ʦʲ, ʣʲ, tʲ/ -> /ʃ, ʧ, ʤ, ʨ/
+maʨˈaːr > məʨˈaːr	Unstressed vowels are reduced to /ə/
+məʨˈaːr		Final form
 
 "DOCTOR": /mˈɛdɪkʊ̃ː/ <medicum>
 	>Romansch: */mˈɛʥʥə/ - /mˈɛdi/ <medi>
@@ -2191,6 +2194,21 @@ STAGE 5: GALLO-RHAETIAN
 sˈaŋɡ > sˈaŋk	Final obstruent devoicing
 sˈaŋk		Final form
 
+"KNOW": /sˈapɛrɛ/ <sapere>
+	>Romansch: */sˈavrə/ - /səvˈajr/ <savair>
+sˈapɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabɛrɛ > sˈabrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: GALLO-ROMANCE
+sˈabrɛ > sˈabr	Loss of final unstressed vowels except /a/
+sˈabr > sˈabre	Resolve word-final clusters by inserting /e/
+STAGE 3: GALLO-RHAETIAN
+sˈabre > sˈavre	/b/ -> /v/ postvocalically
+STAGE 4: ROMANSCH
+sˈavre > sˈavrə	Unstressed vowels are reduced to /ə/
+sˈavrə		Final form
+
 "KNOW-2SG": /sˈapɪs/ <sapis>
 	>Romansch: */sˈavs/ - /sˈas/ <sas>
 sˈapɪs		Etymon
@@ -2885,6 +2903,14 @@ kˈɔrpo > kˈɔrp	Loss of final unstressed vowels except /a/
 STAGE 4: RHAETO-ROMANCE
 kˈɔrp > kˈɔːrp	Stressed vowels lengthened before /r/ in closed syllables
 kˈɔːrp		Final form
+
+"GIVE": /dˈarɛ/ <dare>
+	>Romansch: /dˈaːr/ <dar> (2 changes)
+dˈarɛ		Etymon
+STAGE 1: GALLO-ROMANCE
+dˈarɛ > dˈaːrɛ	Lengthening of vowels in stressed, open syllables
+dˈaːrɛ > dˈaːr	Loss of final unstressed vowels except /a/
+dˈaːr		Final form
 
 "TOOTH": /dˈɛntɛ̃ː/ <dentem>
 	>Romansch: /dˈɛnt/ <dent> (3 changes)

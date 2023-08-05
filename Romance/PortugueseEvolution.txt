@@ -1,4 +1,4 @@
-Portuguese: 73.8% [223/302] (average 5.9 changes)
+Portuguese: 73.8% [225/305] (average 5.9 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Portuguese: */ɐɾzˈilɐ/ - /ɐɾʒˈilɐ/ <argila>
@@ -810,20 +810,22 @@ lˈɔɣo > lˈoɣo	/ɔ/ raises to /o/ when preceding word-final /o/ in the next 
 lˈoɣo > lˈoɣu	Final unstressed vowel reduction
 lˈoɣu		Final form
 
-"KILL-2SG": /maktˈaːs/ <mactās>
-	>Portuguese: */mɐ̃j̃tˈaʃ/ - /mˈatɐʃ/ <matas>
-maktˈaːs		Etymon
+"KILL": /maktˈaːrɛ/ <mactāre>
+	>Portuguese: */mɐ̃j̃tˈaɾ/ - /mɐtˈaɾ/ <matar>
+maktˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-maktˈaːs > maktˈas	Loss of vowel length distinctions
+maktˈaːrɛ > maktˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-maktˈas > majtˈas	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: GALICIAN-PORTUGUESE
-majtˈas > mãj̃tˈas	Nasalization of diphthongs in closed syllables preceded by word-initial /m/
-STAGE 4: OLD PORTUGUESE
-mãj̃tˈas > mɐ̃j̃tˈas	/ã/ -> /ɐ̃/
-STAGE 5: MODERN PORTUGUESE
-mɐ̃j̃tˈas > mɐ̃j̃tˈaʃ	/s, z/ -> /ʃ/ word-finally
-mɐ̃j̃tˈaʃ		Final form
+maktˈarɛ > majtˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: IBERO-ROMANCE
+majtˈarɛ > majtˈare	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 4: GALICIAN-PORTUGUESE
+majtˈare > mãj̃tˈare	Nasalization of diphthongs in closed syllables preceded by word-initial /m/
+mãj̃tˈare > mãj̃tˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+mãj̃tˈaɾe > mãj̃tˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+STAGE 5: OLD PORTUGUESE
+mãj̃tˈaɾ > mɐ̃j̃tˈaɾ	/ã/ -> /ɐ̃/
+mɐ̃j̃tˈaɾ		Final form
 
 "I_OBL": /mˈeː/ <mē>
 	>Portuguese: */mˈe/ - /mˈɨ/ <me>
@@ -1171,6 +1173,25 @@ pˈeja > pˈejɐ	Final unstressed vowel reduction
 STAGE 4: EUROPEAN PORTUGUESE
 pˈejɐ > pˈɐjɐ	Diphthong raising: /ej, ẽj̃/ -> /ɐj, ɐ̃j̃/
 pˈɐjɐ		Final form
+
+"PUT": /pˈoːnɛrɛ/ <pōnere>
+	>Portuguese: */pˈõʁɨ/ - /pˈoɾ/ <pôr>
+pˈoːnɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈoːnɛrɛ > pˈonɛrɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+pˈonɛrɛ > pˈonrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: IBERO-ROMANCE
+pˈonrɛ > pˈonre	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 4: GALICIAN-PORTUGUESE
+pˈonre > pˈoŋre	/m, n/ -> /ŋ/ intervocalically and in syllable coda
+pˈoŋre > pˈõŋre	Nasalization of vowels before /ŋ, m/
+pˈõŋre > pˈõŋre	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 5: OLD PORTUGUESE
+pˈõŋre > pˈõre	Deletion of /ŋ/ after nasalized vowels
+pˈõre > pˈõʁe	/r/ -> /ʁ/
+pˈõʁe > pˈõʁɨ	Final unstressed vowel reduction
+pˈõʁɨ		Final form
 
 "PRICE": /prˈɛtiʊ̃ː/ <pretium>
 	>Portuguese: */pɾˈɛsu/ - /pɾˈesu/ <preço>
@@ -2717,6 +2738,16 @@ sˈĩma > sˈĩmɐ	Final unstressed vowel reduction
 STAGE 7: EUROPEAN PORTUGUESE
 sˈĩmɐ > sˈimɐ	Nasal vowels in open syllables denasalize
 sˈimɐ		Final form
+
+"GIVE": /dˈarɛ/ <dare>
+	>Portuguese: /dˈaɾ/ <dar> (3 changes)
+dˈarɛ		Etymon
+STAGE 1: IBERO-ROMANCE
+dˈarɛ > dˈare	Unstressed /ɛ, ɔ/ -> /e, o/
+STAGE 2: GALICIAN-PORTUGUESE
+dˈare > dˈaɾe	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+dˈaɾe > dˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+dˈaɾ		Final form
 
 "TEN": /dˈɛkɛ̃ː/ <decem>
 	>Portuguese: /dˈɛʃ/ <dez> (10 changes)
@@ -4811,6 +4842,22 @@ sˈãŋo > sˈão	Deletion of /ŋ/ after nasalized vowels
 sˈão > sˈãw̃	Resolution of nasal vowels in hiatus
 sˈãw̃ > sˈɐ̃w̃	/ã/ -> /ɐ̃/
 sˈɐ̃w̃		Final form
+
+"KNOW": /sˈapɛrɛ/ <sapere>
+	>Portuguese: /sɐβˈeɾ/ <saber> (7 changes)
+sˈapɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabɛrɛ > sˈabrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: IBERO-ROMANCE
+sˈabrɛ > sˈaβrɛ	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ -> /b, β, ð, ɣ, j~ø/
+sˈaβrɛ > sˈaβre	Unstressed /ɛ, ɔ/ -> /e, o/
+sˈaβre > saβˈer	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
+STAGE 3: GALICIAN-PORTUGUESE
+saβˈer > saβˈeɾ	/r/ -> /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: EUROPEAN PORTUGUESE
+saβˈeɾ > sɐβˈeɾ	Unstressed vowel reduction: /a, e, i, o/ -> /ɐ, ɨ, u/
+sɐβˈeɾ		Final form
 
 "WISE": /sˈapɪdʊ̃ː/ <sapidum>
 	>Portuguese: /sˈaβju/ <sábio> (9 changes)

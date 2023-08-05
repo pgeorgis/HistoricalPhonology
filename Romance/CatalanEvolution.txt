@@ -1,4 +1,4 @@
-Catalan: 69.8% [208/298] (average 7.2 changes)
+Catalan: 69.4% [209/301] (average 7.2 changes)
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Catalan: */ərʒˈiʎə/ - /ərʒˈilə/ <argila>
@@ -889,16 +889,23 @@ lˈiɾe > ʎˈiɾe	Word-initial /l/ -> /ʎ/
 ʎˈiɾe > ʎˈiɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 ʎˈiɾə		Final form
 
-"KILL-2SG": /maktˈaːs/ <mactās>
-	>Catalan: */məjtˈas/ - /mˈatəs/ <mates>
-maktˈaːs		Etymon
+"KILL": /maktˈaːrɛ/ <mactāre>
+	>Catalan: */məjtˈa/ - /mətˈa/ <matar>
+maktˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-maktˈaːs > maktˈas	Loss of vowel length distinctions
+maktˈaːrɛ > maktˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-maktˈas > majtˈas	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 3: CATALAN
-majtˈas > məjtˈas	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
-məjtˈas		Final form
+maktˈarɛ > majtˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: GALLO-ROMANCE
+majtˈarɛ > majtˈaːrɛ	Lengthening of vowels in stressed, open syllables
+majtˈaːrɛ > majtˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+majtˈaːr > majtˈar	Loss of Gallo-Romance vowel length
+majtˈar > majtˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+majtˈar > majtˈa	Deletion of certain word-final consonants
+majtˈa > məjtˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+məjtˈa		Final form
 
 "SEA": /mˈarɛ/ <mare>
 	>Catalan: */mˈa/ - /mˈar/ <mar>
@@ -1205,6 +1212,23 @@ STAGE 5: CATALAN
 plˈuma > plˈumə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 plˈumə		Final form
 
+"PUT": /pˈoːnɛrɛ/ <pōnere>
+	>Catalan: */pˈondɾə/ - /pˈɔndɾə/ <pondre>
+pˈoːnɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈoːnɛrɛ > pˈonɛrɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+pˈonɛrɛ > pˈonrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+pˈonrɛ > pˈonr	Loss of final unstressed vowels except /a/
+pˈonr > pˈonre	Resolve word-final clusters by inserting /e/
+pˈonre > pˈondre	Insertion of homorganic stop between nasal and /r/
+STAGE 4: OCCITANO-ROMANCE
+pˈondre > pˈondɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: CATALAN
+pˈondɾe > pˈondɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+pˈondɾə		Final form
+
 "PUT-2SG": /pˈoːnɪs/ <pōnis>
 	>Catalan: */pˈons/ - /pˈɔns/ <pons>
 pˈoːnɪs		Etymon
@@ -1398,6 +1422,22 @@ sˈɛːʎ > sˈɛʎ	Loss of Gallo-Romance vowel length
 STAGE 6: CATALAN
 sˈɛʎ > sˈeʎ	Chain vowel shift: /ɛ/ -> /e/
 sˈeʎ		Final form
+
+"KNOW": /sˈapɛrɛ/ <sapere>
+	>Catalan: */sˈaβɾə/ - /səβˈɛ/ <saber>
+sˈapɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ -> /b, d, ɡ, β, ð, ɣ/
+sˈabɛrɛ > sˈabrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: GALLO-ROMANCE
+sˈabrɛ > sˈabr	Loss of final unstressed vowels except /a/
+sˈabr > sˈabre	Resolve word-final clusters by inserting /e/
+STAGE 3: OCCITANO-ROMANCE
+sˈabre > sˈabɾe	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+sˈabɾe > sˈaβɾe	Voiced stops merged with voiced fricatives intervocalically
+STAGE 4: CATALAN
+sˈaβɾe > sˈaβɾə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
+sˈaβɾə		Final form
 
 "KNOW-SBJ-1SG": /sˈapiãː/ <sapiam>
 	>Catalan: */sˈapjə/ - /sˈapiɣə/ <sàpiga>
@@ -2766,6 +2806,19 @@ STAGE 6: CATALAN
 ʦˈima > sˈima	/ʦ/ -> /s/ elsewhere
 sˈima > sˈimə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ -> /ə, u/
 sˈimə		Final form
+
+"GIVE": /dˈarɛ/ <dare>
+	>Catalan: /dˈa/ <dar> (6 changes)
+dˈarɛ		Etymon
+STAGE 1: GALLO-ROMANCE
+dˈarɛ > dˈaːrɛ	Lengthening of vowels in stressed, open syllables
+dˈaːrɛ > dˈaːr	Loss of final unstressed vowels except /a/
+STAGE 2: OCCITANO-ROMANCE
+dˈaːr > dˈar	Loss of Gallo-Romance vowel length
+dˈar > dˈar	/r/ -> /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 3: CATALAN
+dˈar > dˈa	Deletion of certain word-final consonants
+dˈa		Final form
 
 "TEN": /dˈɛkɛ̃ː/ <decem>
 	>Catalan: /dˈɛw/ <deu> (13 changes)

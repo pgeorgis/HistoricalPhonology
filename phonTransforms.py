@@ -3,25 +3,29 @@ from collections import defaultdict
 from more_itertools import consecutive_groups
 import random
 
-sys.path.insert(0, '../PhonSim/')
-from phonSim import normalize_ipa_ch, phone_id, is_vowel, is_glide, segment_ipa, get_sonority
-from phonSim import vowels, consonants, phone_classes
-
-# Set all classes within phone_classes as environment variables
-globals().update(phone_classes)
+sys.path.insert(0, '../PhoneticSimilarity/')
+from phonSim import normalize_ipa_ch, _toSegment, _is_vowel, segment_ipa
+from phonSim import (vowels, consonants, 
+    # Phone classes by manner of articulation
+    plosives, implosives, nasals, affricates, fricatives, trills, taps_flaps, liquids, rhotics, approximants, glides, clicks,
+    # Phone classes by place of articulation
+    bilabial, labiodental, dental, alveolar, lateral, postalveolar, alveolopalatal, retroflex, palatal, velar, uvular, pharyngeal, epiglottal, glottal,
+)
 
 # Designate some sound class strings for reference in regexes
 consonants = ''.join(consonants)
 vowels = ''.join(vowels)
-obstruents = ''.join(set(plosive + affricate + fricative))
-sonorants = ''.join(set(nasals + liquids + glides + approximants + list(vowels)))
-for phone_class in phone_classes:
-    phone_classes[phone_class] = ''.join(phone_classes[phone_class])
-globals().update(phone_classes)
+obstruents = ''.join(set(plosives.union(affricates).union(fricatives)))
+sonorants = ''.join(set(nasals.union(liquids).union(glides).union(approximants).union(set(vowels))))
+for phone_class in (
+    plosives, implosives, nasals, affricates, fricatives, trills, taps_flaps, liquids, rhotics, approximants, glides, clicks,
+    bilabial, labiodental, dental, alveolar, lateral, postalveolar, alveolopalatal, retroflex, palatal, velar, uvular, pharyngeal, epiglottal, glottal):
+    phon_class = ''.join(phone_class)
 
 #Functions and classes related to syllable types
 def isSyllabic(segment):
-    if phone_id(segment)['syllabic'] > 0:
+    segment = _toSegment(segment)
+    if segment.features['syllabic'] > 0:
         return True
     else:
         return False
@@ -81,7 +85,8 @@ def sylType(syl, g_open=True):
         
         else:
             if g_open:
-                if is_glide(finalSeg):
+                finalSeg = _toSegment(finalSeg)
+                if finalSeg.phone_class == 'GLIDE':
                     return 'OPEN'
                 else:
                     return 'CLOSED'
@@ -278,7 +283,7 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
         #Sonority should increase from the left edge of the syllable toward the nucleus
         #Also penalize clusters of equal sonority in onset
         if onset_length > 1:
-            onset_son = [get_sonority(o) for o in onset]
+            onset_son = [_toSegment(o).get_sonority() for o in onset]
             for i in range(1, len(onset_son)):
                 if onset_son[i] <= onset_son[i-1]:
                     penalty += 5
@@ -306,7 +311,7 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
         
         #SONORITY HIERARCHY VIOLATION PENALTY=5
         #Sonority should decrease toward the right edge of a syllable
-        coda_son = [get_sonority(c) for c in coda]
+        coda_son = [_toSegment(c).get_sonority() for c in coda]
         if sorted(coda_son, reverse=True) != coda_son:
             penalty += 5
 

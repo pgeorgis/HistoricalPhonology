@@ -5,8 +5,11 @@ from phonTransforms import segment_ipa, normalize_ipa_ch
 import re
 import os
 
-def clean(string):
-    return strip_ch(normalize_ipa_ch(string), ['\*', '\ufeff'])
+def clean(string, normalize_ipa=True):
+    if normalize_ipa:
+        return strip_ch(normalize_ipa_ch(string), ['\*', '\ufeff'])
+    else:
+        return strip_ch(string, ['\*', '\ufeff'])
 
 def write_data(data_dict, output_file, features=None, sep='\t'):
     if features is None:
@@ -31,7 +34,7 @@ if __name__ == "__main__":
     cldf_dict = {}
     with open(args.file, 'r') as f:
         lines = [line.strip() for line in f.readlines()]
-        header = [clean(s) for s in lines[0].split(args.sep)]
+        header = [clean(s, normalize_ipa=False) for s in lines[0].split(args.sep)]
         concept_i = header.index('CONCEPT')
         pos_i = header.index('POS')
         doculects = [header[j] for j in range(len(header)) if j not in (concept_i, pos_i)]

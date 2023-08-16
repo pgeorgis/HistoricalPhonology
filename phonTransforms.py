@@ -80,7 +80,7 @@ def sylType(syl, g_open=True):
 
         finalSeg = syl[-1]
 
-        if is_vowel(finalSeg):
+        if _is_vowel(finalSeg):
             return 'OPEN'
         
         else:
@@ -260,7 +260,7 @@ def scoreSyl(syl, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[]):
     else:
         onset_length = len(onset)
         #Affricates in onset count as if they were two consonants
-        onset_length += sum([1 for o in onset if o in affricate])
+        onset_length += sum([1 for o in onset if o in affricates])
         #COMPLEX ONSET PENALTY=additional onset length
         if onset_length > 1:
             penalty += onset_length-1    

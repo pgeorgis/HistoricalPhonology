@@ -2385,6 +2385,13 @@ def LombardPiedmontese(word, **kwargs):
 
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
+
+    #Monophthongization: /je, wo/ -> /eː, ø/
+    word.multisub(
+        patterns=[r'j(ˈ)?e(?![mnɲŋ])', r'w(ˈ)?o(?![mnɲŋ])'],
+        repls=[r'\1e', r'\1ø'],
+        description='Monophthongization: /je, wo/ -> /e, ø/'
+    )
     
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'ʦʲ'], description='Degemination of consonants')
@@ -2439,8 +2446,14 @@ def LdPd2Lombard(word, **kwargs):
 
     word.sub('ʦʲ', 'ʧ')
 
+    # /ʎ/ -> /ʤ/ (shared with Ligurian)
+    word.sub('ʎ', 'ʤ')
+
     # Loss of final /r/
     word.sub('(?<=[eɛiy])r$', '', description='Loss of final /r/')
+    
+    #Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')
 
     return word 
 
@@ -2499,7 +2512,7 @@ def GalloItalic2Ligurian(word, **kwargs):
         description='Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/'
     )
 
-    # /ʎ/ -> /ʤ/
+    # /ʎ/ -> /ʤ/ (shared with Lombard)
     word.sub('ʎ', 'ʤ')
 
     # Intervocalic /j/ strengthened to /ʤ/

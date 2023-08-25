@@ -2396,6 +2396,9 @@ def LombardPiedmontese(word, **kwargs):
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'ʦʲ'], description='Degemination of consonants')
 
+    # /ʎ/ -> /j/
+    word.sub(r'ʎ', r'j', description='/ʎ/ merged with /j/')
+
     return word
 
 def LdPd2Piedmontese(word, **kwargs):
@@ -2436,9 +2439,6 @@ def LdPd2Piedmontese(word, **kwargs):
     # /ow/ -> /o/ before another consonant in syllable coda
     word.sub_syl(r'ow(?=\S)', 'o', syl_type='CLOSED', description='/ow/ -> /o/ before another consonant in syllable coda')
 
-    # /ʎ/ -> /j/ in syllable coda
-    word.sub(r'ʎ', r'j', description='/ʎ/ merged with /j/')
-
     return word 
 
 def LdPd2Lombard(word, **kwargs):
@@ -2446,8 +2446,11 @@ def LdPd2Lombard(word, **kwargs):
 
     word.sub('ʦʲ', 'ʧ')
 
-    # /ʎ/ -> /ʤ/ (shared with Ligurian)
-    word.sub('ʎ', 'ʤ')
+    # /ʎ/ -> /j/ -> /ʤ/ (shared with Ligurian)
+    word.sub(rf'([eɛoɔøuy]ː?)j(?=$|(ˈ?[{vowels}]))', r'\1ʤ')
+
+    # /ij/ reduces to /i/
+    word.sub('ij', 'i', description='/ij/ reduces to /i/')
 
     # Loss of final /r/
     word.sub('(?<=[eɛiy])r$', '', description='Loss of final /r/')

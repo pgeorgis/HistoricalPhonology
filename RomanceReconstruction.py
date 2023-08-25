@@ -2375,6 +2375,9 @@ def GalloItalic(word, **kwargs):
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
+    # /wo, wu/ -> /ø/
+    word.sub(r"w(ˈ)?[ou]", r"\1ø", description='/wo, wu/ -> /ø/')
+
     return word
 
 def LombardPiedmontese(word, **kwargs):
@@ -2382,14 +2385,11 @@ def LombardPiedmontese(word, **kwargs):
 
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
-
+    
     return word
 
 def LdPd2Piedmontese(word, **kwargs):
     word.set_stage('Piedmontese')
-
-    # /wo, wu/ -> /ø/
-    word.sub(r"w(ˈ)?[ou]", r"\1ø", description='/wo, wu/ -> /ø/')
 
     word.sub('ʦʲ', 's')
 

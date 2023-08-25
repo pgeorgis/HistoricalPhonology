@@ -2515,6 +2515,9 @@ def GalloItalic2Ligurian(word, **kwargs):
         repls=[r'wˈ\1ː', 'ˈɛː'],
         description='Resolution of hiatus'
     )
+    
+    # Degemination
+    word.transform(degeminate, phones=list(consonants), description='Degemination')
 
     # Final unstressed /o/ reduces to /u/
     word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')

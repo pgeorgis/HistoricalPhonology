@@ -2444,6 +2444,11 @@ def LdPd2Lombard(word, **kwargs):
 
     return word 
 
+def GalloItalic2Emilian(word, **kwargs):
+    word.set_stage('Emilian')
+    
+    return word
+
 def GalloItalic2Ligurian(word, **kwargs):
     word.set_stage('Ligurian')
 
@@ -2680,6 +2685,12 @@ def ItaloDalmatian(word, **kwargs):
     )
 
     return word
+
+
+def ItaloDalmatian2Corsican(word, **kwargs):
+    word.set_stage('Corsican')
+    
+    return word 
 
 
 def ItaloDalmatian2Italian(word, **kwargs):
@@ -3381,6 +3392,13 @@ Italian = Lect(
     regions = [Italy]
 )
 
+Corsican = Lect(
+    name = "Corsican",
+    ancestor = ProtoItaloDalmatian,
+    innovations = [ItaloDalmatian2Corsican],
+    regions = [Italy]
+)
+
 ProtoWesternRomance = Lect(
     name = "Proto-Western Romance",
     ancestor = ProtoRomance,
@@ -3441,6 +3459,12 @@ Lombard = Lect(
     name = "Lombard",
     ancestor = ProtoGalloItalic,
     innovations = [LombardPiedmontese, LdPd2Lombard]
+)
+
+Emilian = Lect(
+    name = "Emilian",
+    ancestor = ProtoGalloItalic,
+    innovations = [GalloItalic2Emilian]
 )
 
 Ligurian = Lect(
@@ -3542,11 +3566,11 @@ if __name__ == "__main__":
         'Dalmatian':Dalmatian,
         'Sicilian':Sicilian,
         'Neapolitan':Neapolitan,
-        # 'Corsican':Corsican,
+        'Corsican':Corsican,
         'Italian':Italian,
         'Venetian':Venetian,
-        # 'Bellunese':Bellunese,
-        # 'Emilian':Emilian,
+        #'Bellunese':Bellunese,
+        'Emilian':Emilian,
         'Ligurian':Ligurian,
         'Lombard':Lombard,
         'Piedmontese':Piedmontese,
@@ -3604,7 +3628,8 @@ if __name__ == "__main__":
                     func, kwargs = func
                 else:
                     kwargs = {}
-                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{lang}Evolution.txt', **kwargs)
+                log_name = re.sub('\s', '', lang)
+                test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Romance/{log_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')
 

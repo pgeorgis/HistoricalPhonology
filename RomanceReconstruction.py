@@ -2359,8 +2359,8 @@ def GalloItalic(word, **kwargs):
     word.sub('ˈaw', 'ˈɔ')
 
     # /u/ fronted to /y/
-    # not if it would produce /jy/
-    word.sub(r'u', r'y', exception=['jy'], description='/u/ fronted to /y/')
+    # not before palatals or if it would produce /jy/
+    word.sub(r'u(?![ɲʎj])', r'y', exception=['jy'], description='/u/ fronted to /y/')
 
     # /(w)o/ fronted to /u/ before nasals
     word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')

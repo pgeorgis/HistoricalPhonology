@@ -2478,12 +2478,19 @@ def GalloItalic2Ligurian(word, **kwargs):
         description='Monophthongization: /je, wo/ -> /eː, ø/'
     )
 
-    # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
-    #word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')
     # /n/ -> /ŋ/ instead in this context
     word.sub(r'(ˈ[aeɛəioɔøuy])n([aeɛəioɔøuy])', r'\1ŋ\2', description='/n/ -> /ŋ/ intervocalically after short stressed vowels')
-    # Short stressed vowels lengthen before single consonants 
-    word.sub(r'(ˈ[aeɛəioɔøuy])([zʒr])([aeɛəioɔøuy]|$)', r'\1ː\2\3', description='Short stressed vowels lengthen before single consonants ')
+
+    # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
+    word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
+    
+    # Short stressed vowels lengthen before single consonants (not before nasals or liquids)
+    word.sub(rf'(ˈ[aeɛəioɔøuy])([{consonants}])([aeɛəioɔøuy]|$)', r'\1ː\2\3', 
+             exception=[r'ː[mnɲŋlʎ]'],
+             description='Short stressed vowels lengthen before single consonants ')
+
+    # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
+    # word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')    
 
     # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
     word.multisub(
@@ -2497,9 +2504,6 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     # Intervocalic /j/ strengthened to /ʤ/
     word.sub(rf'([{vowels}])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
-
-    # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
-    word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
 
     # Loss of /l, r/ in syllable coda (not when geminated)
     # Compensatory lengthening of preceding vowel (if not already long)

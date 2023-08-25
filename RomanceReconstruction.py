@@ -2386,15 +2386,15 @@ def LombardPiedmontese(word, **kwargs):
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
     
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'ʦʲ'], description='Degemination of consonants')
+
     return word
 
 def LdPd2Piedmontese(word, **kwargs):
     word.set_stage('Piedmontese')
 
     word.sub('ʦʲ', 's')
-
-    #Degeminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
 
     # /o/ fronted to /u/ before palatals (and nasals?)
     word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')

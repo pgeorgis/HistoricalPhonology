@@ -2510,13 +2510,13 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('ː?[lr](?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel')
 
     # /r/ deletes in word-medial syllable onsets
-    word.sub(r'([aeɛəioɔøuy].*)r(?=ˈ?[aeɛəioɔøuy])', r'\1', description='/r/ deletes in word-medial syllable onsets')
+    word.sub(r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuy]*)r(?=ˈ?[aeɛəioɔøuy])', r'\1ː\2', description='/r/ deletes in word-medial syllable onsets')
     #word.sub_syl('(?<!^)r', '', syl_type='ALL', description='/r/ deletes in word-medial syllable onsets')
 
     #Resolution of hiatus
     word.multisub(
-        patterns=[r'oˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?'],
-        repls=[r'wˈ\1ː', 'ˈɛː'],
+        patterns=[r'oː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
+        repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː'],
         description='Resolution of hiatus'
     )
     

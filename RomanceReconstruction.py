@@ -2558,8 +2558,14 @@ def GalloItalic2Ligurian(word, **kwargs):
     
     #Resolution of hiatus
     word.multisub(
-        patterns=[r'[uoɔ]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?', r'(?<!ˈ)([eɛ])ː?j?(?=ˈ?[aeɛəioɔøuy])'],
-        repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː', r'j'],
+        patterns=[
+            r'[uoɔ]ː?ˈ([aeɛi])ː?', 
+            r'ˈ?aː?ˈ?([eɛ])ː?', 
+            r'aː?(ˈ)?a', 
+            r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?', 
+            r'(?<!ˈ)([eɛ])ː?j?(?=ˈ?[aeɛəioɔøuy])'
+            ],
+        repls=[r'wˈ\1ː', 'ˈɛː', r'\1aː', r'ˈ\1ː', r'j'],
         description='Resolution of hiatus'
     )
     

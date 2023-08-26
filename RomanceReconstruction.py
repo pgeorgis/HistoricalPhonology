@@ -2548,6 +2548,9 @@ def GalloItalic2Ligurian(word, **kwargs):
     # Degemination
     word.transform(degeminate, phones=list(consonants), description='Degemination')
 
+    # Vowels shortened before /ŋ/
+    word.sub('ːŋ', 'ŋ', description='Vowels shortened before /ŋ/')
+
     # Final unstressed /o/ reduces to /u/
     # word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 

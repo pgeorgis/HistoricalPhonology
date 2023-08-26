@@ -2362,15 +2362,16 @@ def GalloItalic(word, **kwargs):
     # not before palatals or if it would produce /jy/
     word.sub(r'u(?![ɲʎj])', r'y', exception=['jy'], description='/u/ fronted to /y/')
 
-    # /(w)o/ fronted to /u/ before nasals
-    word.sub(r'(w(ˈ)?)?o(?=ː?[mnŋ])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
-
     # Unstressed /ɛ, ɔ/ -> /e, o/
     word.multisub(
         patterns=['(?<!ˈ)ɔ', '(?<!ˈ)ɛ'],
         repls=['o', 'e'],
         description='Unstressed /ɛ, ɔ/ -> /e, o/'
     )
+    
+    # /(w)o/ fronted to /u/ when unstressed or before nasals, /r/
+    word.sub(r'(?<!ˈ)w?o', r'u', description='Unstressed /o/ raised to /u/')
+    word.sub(r'(w(ˈ)?)?o(?=ː?[mnɲŋr])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
 
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
@@ -2383,6 +2384,8 @@ def GalloItalic(word, **kwargs):
 def LombardPiedmontese(word, **kwargs):
     word.set_stage('Lombard-Piedmontese')
 
+    # Palatalized labials -> /Bj/
+    word.sub(r'(?<=[mbpv])ʲ', 'j', description='Palatalized labials become /Cj/ sequences')
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 
@@ -2399,18 +2402,18 @@ def LombardPiedmontese(word, **kwargs):
     # /ʎ/ -> /j/
     word.sub(r'ʎ', r'j', description='/ʎ/ merged with /j/')
 
+    # /o/ fronted to /u/ before palatals (and nasals?)
+    word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')
+    
+    word.sub('ʒ', 's')
+    #word.sub('z$', 's', description='Word-final /z/ devoices to /s/')
+
     return word
 
 def LdPd2Piedmontese(word, **kwargs):
     word.set_stage('Piedmontese')
 
     word.sub('ʦʲ', 's')
-
-    # /o/ fronted to /u/ before palatals (and nasals?)
-    word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')
-
-    word.sub('ʒ', 's')
-    #word.sub('z$', 's', description='Word-final /z/ devoices to /s/')
 
     # Unstressed vowel reduction
     word.multisub(
@@ -2452,8 +2455,14 @@ def LdPd2Lombard(word, **kwargs):
     # /ij/ reduces to /i/
     word.sub('ij', 'i', description='/ij/ reduces to /i/')
 
-    # Loss of final /r/
-    word.sub('(?<=[eɛiy])r$', '', description='Loss of final /r/')
+    # Loss of final /r/ (except in monosyllabic words)
+    word.sub_nsyl('r$', '', n_syl=1, op='>', description='Loss of final /r/')
+
+    # Short stressed vowels lengthen before single consonants (not before nasals, liquids, palatals)
+    # /ɔ/ doesn't seem to lengthen: /ˈɔr/ <òr>, /ˈɔka/ <òcca>
+    word.sub(rf'(ˈ[aeɛəioøuy])(?=[{consonants}][aeɛəioɔøuy])', r'\1ː', 
+             exception=[r'ː[mnɲŋlʎrjʧʤ]'],
+             description='Short stressed vowels lengthen before single consonants ')
     
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')
@@ -2531,7 +2540,7 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     #Resolution of hiatus
     word.multisub(
-        patterns=[r'oː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
+        patterns=[r'[uo]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
         repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː'],
         description='Resolution of hiatus'
     )
@@ -2540,7 +2549,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.transform(degeminate, phones=list(consonants), description='Degemination')
 
     # Final unstressed /o/ reduces to /u/
-    word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
+    # word.sub('(?<!ˈ)o$', 'u', description='Final unstressed /o/ reduces to /u/')
 
     return word 
 

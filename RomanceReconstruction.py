@@ -2526,6 +2526,9 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     # /ʎ/ -> /ʤ/ (shared with Lombard)
     word.sub('ʎ', 'ʤ')
+    
+    # /js/ -> /ʃ/
+    word.sub('js', 'ʃ')
 
     # Intervocalic /j/ strengthened to /ʤ/
     word.sub(rf'([{vowels}])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')

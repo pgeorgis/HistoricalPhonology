@@ -2328,6 +2328,7 @@ def Rhaeto2Friulian(word, **kwargs):
 
 def GalloItalic(word, **kwargs):
     word.set_stage('Gallo-Italic')
+    
 
     #/kʎ, pʎ, bʎ, fʎ/ -> /kj, pj, bj, fj/
     word.sub('([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ -> /pj, bj, fj, kj, ɡj/')
@@ -2356,8 +2357,11 @@ def GalloItalic(word, **kwargs):
         description='Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ -> /ʒ, ʧ/'
     )
 
-    # /aw/ -> /ɔ/
-    word.sub('ˈaw', 'ˈɔ')
+    # /aw, aβ/ -> /ɔ/
+    word.sub('ˈa[wβ]', 'ˈɔ', description='/aw, aβ/ -> /ɔ/')
+
+    # /β/ > /v/
+    word.sub('β', 'v')
 
     # /u/ fronted to /y/
     # not before palatals or if it would produce /jy/

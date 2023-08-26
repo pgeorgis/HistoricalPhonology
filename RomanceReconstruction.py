@@ -162,7 +162,8 @@ def WesternRomance(word, regions=[], **kwargs):
     word.set_stage('Western Romance')
 
     #/kw, ɡw/ -> /k, ɡ/
-    word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before front vowels')
+    if 'Liguria' not in regions:
+        word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ -> /k, ɡ/ before front vowels')
 
     #/ɪ, ʊ/ -> /e, o/
     word.multisub(

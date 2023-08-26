@@ -2535,13 +2535,23 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('ː?[lr](?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel')
 
     # /r/ deletes in word-medial syllable onsets
-    word.sub(r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuy]*)r(?=ˈ?[aeɛəioɔøuy])', r'\1ː\2', description='/r/ deletes in word-medial syllable onsets')
+    word.sub(r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuy]*)[r](?=ˈ?[aeɛəioɔøuy])', r'\1ː\2', description='/r/ deletes in word-medial syllable onsets')
     #word.sub_syl('(?<!^)r', '', syl_type='ALL', description='/r/ deletes in word-medial syllable onsets')
-
+    
+    # Intervocalic (non-geminate) /l/ becomes a glide /j~w~ɰ/
+    word.multisub(
+        patterns=[
+            r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuyl]+)l(?=ˈ?[aoɔu])',
+            r'([eɛiøy])ː?l(?=ˈ?[aeɛəioɔøuy])',
+            ],
+        repls=[r'\1ː\2w', r'\1'],
+        description='Intervocalic (non-geminate) /l/ becomes a glide /j~w~ɰ/ or is elided'
+    )
+    
     #Resolution of hiatus
     word.multisub(
-        patterns=[r'[uoɔ]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
-        repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː'],
+        patterns=[r'[uoɔ]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?', r'(?<!ˈ)([eɛ])ː?j?(?=ˈ?[aeɛəioɔøuy])'],
+        repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː', r'j'],
         description='Resolution of hiatus'
     )
     

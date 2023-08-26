@@ -2496,10 +2496,10 @@ def GalloItalic2Ligurian(word, **kwargs):
         description='Spirantization: /ʤ, ʦʲ/ -> /z, s/'
     )
 
-    #Monophthongization: /je, wo/ -> /eː, ø/
+    #Monophthongization: /je, wo, aw/ -> /eː, ø, ɔː/
     word.multisub(
-        patterns=[r'j(ˈ)?e', r'w(ˈ)?o'],
-        repls=[r'\1eː', r'\1ø'],
+        patterns=[r'j(ˈ)?e', r'w(ˈ)?o', r'aw'],
+        repls=[r'\1eː', r'\1ø', r'ɔː'],
         description='Monophthongization: /je, wo/ -> /eː, ø/'
     )
 
@@ -2540,7 +2540,7 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     #Resolution of hiatus
     word.multisub(
-        patterns=[r'[uo]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
+        patterns=[r'[uoɔ]ː?ˈ([aeɛi])ː?', r'ˈ?aː?ˈ?([eɛ])ː?', r'ˈ?([eɛ])ː?ˈ?[ɛe]ː?'],
         repls=[r'wˈ\1ː', 'ˈɛː', r'ˈ\1ː'],
         description='Resolution of hiatus'
     )

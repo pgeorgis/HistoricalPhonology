@@ -8,7 +8,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word.set_stage('Vulgar Latin/Proto-Romance')
 
     # Multiword expressions re-analized as single phonological word 
-    word.sub('‿', '', description='Multiword expressions re-analized as single phonological word ')
+    word.sub('‿', '', description='Multiword expressions re-analized as single phonological word')
     
     #Monophthongization: /ae̯, oe̯/ -> /ɛː, eː/
     word.multisub(
@@ -2481,6 +2481,9 @@ def GalloItalic2Ligurian(word, **kwargs):
     # /zʲ, sʲ/ -> /ʒ/
     word.sub('zʲ', 'ʒ')
     word.sub('sʲ', 'ʃ')
+    
+    # Intervocalic /j/ strengthened to /ʤ/ (seemingly only after front mid vowels)
+    word.sub(rf'([eɛø])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
 
     # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
     word.multisub(
@@ -2530,9 +2533,6 @@ def GalloItalic2Ligurian(word, **kwargs):
     
     # /js/ -> /ʃ/
     word.sub('js', 'ʃ')
-
-    # Intervocalic /j/ strengthened to /ʤ/
-    word.sub(rf'([{vowels}])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
 
     # Loss of /l, r/ in syllable coda (not when geminated)
     # Compensatory lengthening of preceding vowel (if not already long)

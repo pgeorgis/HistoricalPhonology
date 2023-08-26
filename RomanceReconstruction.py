@@ -2569,6 +2569,9 @@ def GalloItalic2Ligurian(word, **kwargs):
         description='Resolution of hiatus'
     )
     
+    # Stressed /a/ raises to /ɛ/ and lengthens before /r/ and velars
+    word.sub('ˈaː?(?=[kɡr]([^ˈaeɛioɔøuy]|$))', 'ˈɛː', description='Stressed /a/ raises to /ɛ/ and lengthens before /r/ and velars in closed syllables')
+
     # Degemination
     word.transform(degeminate, phones=list(consonants), description='Degemination')
 

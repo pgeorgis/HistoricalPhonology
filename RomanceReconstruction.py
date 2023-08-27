@@ -2514,8 +2514,8 @@ def GalloItalic2Ligurian(word, **kwargs):
     # /n/ -> /ŋ/ instead in this context
     word.sub(r'(ˈ[aeɛəioɔøuy])n([aeɛəioɔøuy])', r'\1ŋ\2', description='/n/ -> /ŋ/ intervocalically after short stressed vowels')
 
-    # /n/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
-    word.sub('(?<=[^r])n(?=$|[tdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
+    # /n, m/ -> /ŋ/ in syllable coda, unless geminated, preceded by /r/, or followed by labiodental or stressed vowel
+    word.sub('(?<=[^r])[nm](?=$|[pbtdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ -> /ŋ/ in syllable coda')
     
     # Short stressed vowels lengthen before single consonants (not before nasals or liquids)
     word.sub(rf'(ˈ[aeɛəioɔøuy])([{consonants}])([aeɛəioɔøuy]|$)', r'\1ː\2\3', 
@@ -2527,7 +2527,7 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     # Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/
     word.multisub(
-        patterns=['pj', 'bj', 'fj'],
+        patterns=['p[jʲ]', 'b[jʲ]', 'f[jʲ]'],
         repls=['ʧ', 'ʤ', 'ʃ'],
         description='Palatalization of labials: /pj, bj, fj/ -> /ʧ, ʤ, ʃ/'
     )

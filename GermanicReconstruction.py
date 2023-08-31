@@ -2,7 +2,7 @@ from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict, countMorae
-from phonTransforms import vowels, consonants, obstruents, sonorants, fricatives, nasals, liquids, velar
+from phonTransforms import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 
@@ -1691,6 +1691,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # Loss of final obstruent devoicing
     word.end_rule('final obstruent devoicing')
 
+    # Development of regressive voicing assimilation
+    word.set_rule(func=RegressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
+
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
 
@@ -1719,6 +1722,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
+    # /ə/ dropped between a fricative and stop or nasal
+    word.sub(fr'(?<=[^mnŋ][{plosives.union(fricatives)}])ə(?=[{plosives.union(nasals)}])', '', description='/ə/ dropped between a fricative and stop or nasal')
+    word.sub(fr'(?<=[{obstruents}])([{nasals}])', r'\1̩', description='Final nasal after obstruent becomes syllabic')
     
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')

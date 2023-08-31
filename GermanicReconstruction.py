@@ -1711,6 +1711,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # /aʊ̯/ -> /ɔɪ̯/
     word.sub('aʊ̯', 'ɔɪ̯')
 
+    # Centralizing diphthongs simplified to monophthongs
+    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
+
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
 
@@ -1719,6 +1722,20 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
+    
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?!ː)',
+                rf'u(?!ː)',
+                rf'o(?!ː)',
+                rf'e(?!ː)',
+                ],
+        repls=['ɪ', 'ʊ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
+    
+    # /x/ -> /χ/
+    word.sub('x', 'χ')
 
     return word
 

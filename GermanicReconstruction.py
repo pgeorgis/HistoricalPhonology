@@ -2,7 +2,7 @@ from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
 from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict, countMorae
-from phonTransforms import vowels, consonants, obstruents, sonorants, fricative, nasals, liquids, velar
+from phonTransforms import vowels, consonants, obstruents, sonorants, fricatives, nasals, liquids, velar
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 
@@ -983,7 +983,7 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
     # with nasalization and compensatory lengthening of the preceding vowel
-    word.sub(fr'ː?[{nasals}]([{fricative}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+    word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
     # /xs/ -> /ks/
     word.sub('xs', 'ks')
@@ -1281,7 +1281,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
     # Break up illegal consonant clusters at end of words (which vowel?)
-    word.add_illegal_sequence(fr'([{obstruents}])([{liquids+nasals}])$', 
+    word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$', 
                               r'\1ɑ\2', 
                               description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
                               immediate=True

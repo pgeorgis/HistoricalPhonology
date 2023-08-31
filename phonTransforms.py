@@ -343,7 +343,7 @@ def split_affricates(word):
         'ʥ':'dʑ',
     }
     matched = {}
-    for match in re.findall(rf'([{plosive}][͜͡][{fricative}])', word):
+    for match in re.findall(rf'([{plosives}][͜͡][{fricatives}])', word):
         split_affr = re.sub('[͜͡]', '', match)
         word = re.sub(match, split_affr, word)
         matched[match] = split_affr

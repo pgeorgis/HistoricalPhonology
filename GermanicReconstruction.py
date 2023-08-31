@@ -1723,8 +1723,8 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
     # /ə/ dropped between a fricative and stop or nasal
-    word.sub(fr'(?<=[^mnŋ][{plosives.union(fricatives)}])ə(?=[{plosives.union(nasals)}])', '', description='/ə/ dropped between a fricative and stop or nasal')
-    word.sub(fr'(?<=[{obstruents}])([{nasals}])', r'\1̩', description='Final nasal after obstruent becomes syllabic')
+    word.sub(fr'(?<=[^mnŋ][{plosives.union(fricatives)}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
     
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')

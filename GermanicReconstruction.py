@@ -1619,7 +1619,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     # /ou̯/ -> /au̯/
-    word.sub('ou̯', 'au̯')
+    word.sub('ou̯', 'aʊ̯')
 
     # /uo̯/ -> /uə̯/
     word.multisub(

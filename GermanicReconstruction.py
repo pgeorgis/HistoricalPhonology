@@ -1696,13 +1696,16 @@ def toYiddish(word, pos='', regions=[], **kwargs):
         repls=['ɛ', 'eː', 'ɪ', 'iː'],
         description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
     )
-
-    # Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, ɔɪ̯/
+    
+    # Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, aʊ̯/
     word.multisub(
         patterns=['iː', 'uː'],
-        repls=['aɪ̯', 'ɔɪ̯'],
-        description='Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, ɔɪ̯/'
+        repls=['aɪ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, aʊ̯/'
     )
+
+    # /aʊ̯/ -> /ɔɪ̯/
+    word.sub('aʊ̯', 'ɔɪ̯')
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')

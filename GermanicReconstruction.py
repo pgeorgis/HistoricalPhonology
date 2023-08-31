@@ -1605,6 +1605,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         func=finalDevoicing, 
         phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
         #devoice_dict=defaultdict(lambda x: x+'̥'),
+        id='final obstruent devoicing',
         description='Final obstruent devoicing')
     
     return word
@@ -1687,6 +1688,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 def toYiddish(word, pos='', regions=[], **kwargs):
     word.set_stage('Yiddish')
 
+    # Loss of final obstruent devoicing
+    word.end_rule('final obstruent devoicing')
+
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
 
@@ -1709,6 +1713,12 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
+
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+    
+    # Litvish: Loss of vowel length distinctions
+    word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
 
     return word
 

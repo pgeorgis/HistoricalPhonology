@@ -1656,6 +1656,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Standard German')
 
+
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
@@ -1665,7 +1666,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
         repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
         description='Diphthongization of long high vowels /iː, yː, uː/ -> /aɪ̯, ɔʏ̯, aʊ̯/'
     )
-    word.sub('ei̯', 'ai̯')
+    word.sub('ei̯', 'aɪ̯')
 
     # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/
     word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ -> /iː, yː, uː/')
@@ -1675,6 +1676,13 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     # /ŋɡ/ simplified to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
+
+    # /x/ -> /ç/ following front vowels
+    word.sub(r'([eɛiɪyʏ][̯ː]?)x', r'\1ç', description='/x/ -> /ç/ following front vowels')
+
+    # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
+    if word.pos == 'NOUN_FEM':
+        word.sub_nsyl(fr'(?<=[ç])$', 'ə', n_syl=1, op='=', description='Feminine nouns add /ə/ suffix')
 
     # /ʀ/ -> /ʁ/
     word.sub('ʀ', 'ʁ')

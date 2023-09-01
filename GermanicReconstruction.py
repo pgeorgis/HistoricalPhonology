@@ -1656,7 +1656,6 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Standard German')
 
-
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
@@ -1673,6 +1672,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
+
+    # /ŋɡ/ simplified to /ŋ/
+    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
 
     # /ʀ/ -> /ʁ/
     word.sub('ʀ', 'ʁ')

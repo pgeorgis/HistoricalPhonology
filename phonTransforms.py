@@ -214,9 +214,12 @@ def syllabify(word, max_onset=2, max_coda=2, illegal_coda=[], illegal_onset=[], 
                 if syl1[-1] == plosive_part and syl2[0] == fricative_part:
                     syllables[index2] = syllables[index2][1:]
                     syllables[index1][-1] = affr
-                elif syl2[-2:] == plosive_part+fricative_part:
+                elif syl2[-2:] == [plosive_part]+[fricative_part]:
                     syllables[index2] = syllables[index2][:-2]
                     syllables[index2] = syllables[index2] + [affr]
+                # Combine split affricates in initial syllable
+                elif syl1[:2] == [plosive_part]+[fricative_part]:
+                    syllables[index1] = [affr] + syl1[2:]
     
     #Initialize syllables as Syllable class objects
     syllables = {i:Syllable(syllables[i], g_open=g_open) for i in syllables}

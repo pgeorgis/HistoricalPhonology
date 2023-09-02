@@ -1558,7 +1558,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ -> /b, ɡ/ in all positions')
 
     # High German consonant shift: Phase 3 (~8-9th century)
-    word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
+    # Not in Central Franconian (Luxembourgish, Ripuarian)
+    if 'Central German' not in regions:
+        word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
     # /b, ɡ/ -> /p, k/ occurs only in geminates except in Upper German
     word.multisub(
         patterns=['bb', 'ɡɡ'], 

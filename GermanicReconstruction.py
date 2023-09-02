@@ -1518,7 +1518,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /ɑi̯, ɑu̯/ -> /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
     # /ɑi̯, ɑu̯/ -> /ei̯, ou̯/ elsewhere
     word.multisub(
-        patterns=['ɑi̯(?=[rhw]|$)', 'ɑi̯', 'ɑu̯(?=[rhwθð]|$)', 'ɑu̯'], 
+        patterns=['ɑi̯(?=[rhw]|$)', 'ɑi̯', 'ɑu̯(?=[rhwθðtd]|$)', 'ɑu̯'], 
         repls=['eː', 'ei̯', 'oː', 'ou̯'],
         description='/ɑi̯, ɑu̯/ -> /ei̯~eː, ou̯~oː/')
 
@@ -1713,11 +1713,11 @@ def toYiddish(word, pos='', regions=[], **kwargs):
         description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
     )
     
-    # Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, aʊ̯/
+    # Diphthongization of certain long vowels /iː, uː/ -> /aɪ̯, aʊ̯/
     word.multisub(
-        patterns=['iː', 'uː'],
+        patterns=['iː', '[uo]ː'],
         repls=['aɪ̯', 'aʊ̯'],
-        description='Diphthongization of long high vowels /iː, uː/ -> /aɪ̯, aʊ̯/'
+        description='Diphthongization of certain long vowels /iː, uː~oː/ -> /aɪ̯, aʊ̯/'
     )
 
     # /aʊ̯/ -> /ɔɪ̯/
@@ -1768,11 +1768,11 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
     # /ei̯/ -> /eː/
     word.sub('ei̯', 'eː')
 
-    # Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/
+    # Diphthongization of long vowels /iː~yː, uː, oː/ -> /æːɪ̯, æːʊ̯, əʊ̯/
     word.multisub(
-        patterns=['[iy]ː', 'uː'],
-        repls=['æːɪ̯', 'æːʊ̯'],
-        description='Diphthongization of long high vowels /iː~yː, uː/ -> /æːɪ̯, æːʊ̯/'
+        patterns=['[iy]ː', 'uː', 'oː'],
+        repls=['æːɪ̯', 'æːʊ̯', 'əʊ̯'],
+        description='Diphthongization of high vowels /iː~yː, uː, oː/ -> /æːɪ̯, æːʊ̯, əʊ̯/'
     )
 
     # /aʊ̯, aɪ̯/ -> /æːʊ̯, æːɪ̯/

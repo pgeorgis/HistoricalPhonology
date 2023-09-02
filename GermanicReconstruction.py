@@ -1774,13 +1774,15 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
     # Diphthongization of long vowels /iː~yː, uː, oː/ -> /æːɪ̯, æːʊ̯, əʊ̯/
     word.multisub(
-        patterns=['[iy]ː', 'uː', 'oː'],
-        repls=['æːɪ̯', 'æːʊ̯', 'əʊ̯'],
-        description='Diphthongization of high vowels /iː~yː, uː, oː/ -> /æːɪ̯, æːʊ̯, əʊ̯/'
+        patterns=['[iy]ː', 'uː', 'oː', 'ɛː'],
+        repls=['æːɪ̯', 'æːʊ̯', 'əʊ̯', 'əɪ̯'],
+        description='Diphthongization of long vowels /iː~yː, uː, oː, əɪ̯/ -> /æːɪ̯, æːʊ̯, əʊ̯, əɪ̯/'
     )
 
-    # /aʊ̯, aɪ̯/ -> /æːʊ̯, æːɪ̯/
+    # /aʊ̯, aɪ̯, yə̯/ -> /æːʊ̯, æːɪ̯, əɪ̯/
     word.sub(r'a(?=[ʊɪ]̯)', r'æː', description='/aʊ̯, aɪ̯/ -> /æːʊ̯, æːɪ̯/')
+    # /iə̯, iə̯/ -> /əɪ̯/
+    word.sub('[iy]ə̯', 'əɪ̯', description='/iə̯, iə̯/ -> /əɪ̯/')
 
     # Postvocalic /ʀ/ is lost, lengthens preceding vowel
     word.multisub(

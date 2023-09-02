@@ -1800,6 +1800,9 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
     # Bavarian vowel shift
     word.sub('ei̯', 'oɐ̯')
+    
+    # /l/ -> /j/ in syllable coda
+    word.sub_syl(rf'([{vowels}][ː̯]?)l', r'\1j', syl_type='CLOSED', description='/l/ -> /j/ in syllable coda')
 
     return word
 

@@ -1556,16 +1556,15 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # High German consonant shift: Phase 3 (~8-9th century)
     word.sub('d', 't', description='High German consonant shift: /d/ -> /t/')
     # /b, ɡ/ -> /p, k/ occurs only in geminates except in Upper German
+    word.multisub(
+        patterns=['bb', 'ɡɡ'], 
+        repls=['pp', 'kk'],
+        description='High German consonant shift: /b, ɡ/ -> /p, k/')
     if 'Upper German' in regions:
         word.multisub(
-            patterns=['b', 'ɡ'], 
-            repls=['p', 'k'],
-            description='High German consonant shift: /b, ɡ/ -> /p, k/')
-    else:
-        word.multisub(
-            patterns=['bb', 'ɡɡ'], 
-            repls=['pp', 'kk'],
-            description='High German consonant shift: /b, ɡ/ -> /p, k/')
+            patterns=['b+', 'ɡ+'], 
+            repls=['b̥', 'ɡ̊'],
+            description='Upper High German consonant shift: /b, ɡ/ -> /b̥, ɡ̊/')
 
 
     # /β/ -> /b/ intervocalically and after /l/
@@ -1793,21 +1792,75 @@ def toUpperGerman(word, pos='', regions=[], **kwargs):
     
     word.sub('w', 'ʋ')
     
+    word.sub('ao̯', 'ou̯')
+    
+    word.sub('ʃʃ', 'ʃ')
+    
+    # Loss of voicing distinction on stops
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Loss of voicing distinction on stops'
+    )
+    
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+    
     return word
 
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
+    
 
-    # Bavarian vowel shift
-    word.sub('ei̯', 'oɐ̯')
+    # Bavarian diphthong shifts
+    word.multisub(
+        patterns=['ei̯', 'ao̯', 'uo̯'],
+        repls=['oɐ̯', 'ou̯', 'uɐ̯'],
+        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯/ - /oɐ̯, ou̯, uɐ̯/'
+    )
+
+    # Long high vowels become diphthongs
+    word.multisub(
+        patterns=['iː', 'uː'],
+        repls=['ai̯', 'au̯'],
+        description='Long vowels become diphthongs: /iː, uː/ -> /ai̯, au̯/'
+    )
+    
+    # Boarische Sülmschnitgsez
+    # Stops become lenis following long vowels and diphthongs
+    # Stops become fortis following short vowels
+    word.multisub(
+        patterns=['(?<=[ː̯])p', '(?<=[ː̯])t', '(?<=[ː̯])k'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs'
+    ) 
+    word.multisub(
+        patterns=[rf'(?<=[{vowels}])b̥?', rf'(?<=[{vowels}])d̥?', rf'(?<=[{vowels}])ɡ̊?'],
+        repls=['p', 't', 'k'],
+        description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
+    ) 
+
+    # Postvocalic /r/ is vocalized to /ɐ~a/
+    word.multisub(
+        patterns=['ər', rf'([{vowels}][ː̯]?)r'], 
+        repls=['a', r'\1ɐ'], 
+        description='Postvocalic /ʁ/ is vocalized to /ɐ~a/')
     
     # /l/ -> /j/ in syllable coda
-    word.sub_syl(rf'([{vowels}][ː̯]?)l', r'\1j', syl_type='CLOSED', description='/l/ -> /j/ in syllable coda')
+    word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ -> /j/ in syllable coda')
 
     return word
 
 def toSwissGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Swiss German')
+
+    word.sub('i[ou]̯', 'yː')
+    
+    # /k͡x~x/ > /χ/
+    word.sub('(k͡)?x+', 'χ', description='/k͡x~x/ > /χ/')
+    
+    # /ɛ/ > /æ/
+    word.sub('ɛ', 'æ') 
 
     return word
 

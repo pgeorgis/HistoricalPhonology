@@ -1758,12 +1758,21 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toLuxembourgish(word, pos='', regions=[], **kwargs):
+def toCentralFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Central Franconian')
 
     # /xs/ becomes geminate /ss/
     word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
+    
+    return word
 
+def toRipuarian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Ripuarian')
+
+    return word
+
+
+def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
 
     # Allophonic aspiration of voiceless stops before stressed syllables
@@ -1875,6 +1884,7 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
 
 # Define regions
 UpperGerman = Region(name='Upper German')
+CentralGerman = Region(name='Central German')
 Anglia = Region(name='Anglia')
 NorthSea = Region(name='North Sea')
 EastScandinavia = Region(name='East Scandinavia')
@@ -1982,7 +1992,15 @@ Yiddish = Lect(
 Luxembourgish = Lect(
     name = "Luxembourgish",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toLuxembourgish]
+    innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
+    regions = [CentralGerman]
+)
+
+Ripuarian = Lect(
+    name = "Ripuarian",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
+    regions = [CentralGerman]
 )
 
 OldDutch = Lect(
@@ -2085,11 +2103,12 @@ if __name__ == "__main__":
         'Dutch':Dutch,
         'Afrikaans':Afrikaans,
         'Limburgish':Limburgish,
+        'Ripuarian':Ripuarian,
+        'Luxembourgish':Luxembourgish,
         'German':StandardGerman,
         'Yiddish':Yiddish,
         'Bavarian':Bavarian,
         'Swiss German':SwissGerman,
-        'Luxembourgish':Luxembourgish,
     }
 
     # Reconstruct all available languages by default

@@ -1484,6 +1484,11 @@ def toLimburgish(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
+    # /w/ lost between a consonant and a rounded vowel
+    #word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
+    # /wɔ, wo/ -> /uo̯/
+    word.sub(r'(?<!^)w(ˈ)?[ɔo]ː?', r'\1uo̯', description='/wɔ, wo/ -> /uo̯/')
+
     # High German umlaut: /ɑ, o, u/ -> [ɛ, ø, y] when /i~j/ follow in the next syllable'
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
     # unsure if /ɑ/ -> /ɛ/ or /æ/, TBD # TODO 
@@ -1491,8 +1496,10 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
-                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))'],
-        repls=['ɛ', 'ø', 'y', 'iu̯'],
+                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))',
+                  rf'(uo̯)(?=[{consonants}]*([iu](?!̯)|j))'
+                  ],
+        repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯'],
         id='High German umlaut',
         description='High German umlaut: /ɑ, o, u/ -> /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
     )
@@ -1501,9 +1508,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
-
-    # /w/ lost between a consonant and a rounded vowel
-    word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
@@ -1706,6 +1710,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
 
+    # Centralizing diphthongs simplified to monophthongs
+    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
+
     # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
     word.multisub(
         patterns=['œ', 'øː', 'ʏ', 'yː'],
@@ -1722,9 +1729,6 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /aʊ̯/ -> /ɔɪ̯/
     word.sub('aʊ̯', 'ɔɪ̯')
-
-    # Centralizing diphthongs simplified to monophthongs
-    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
 
     # /ɑ/ -> /a/
     word.sub('ɑ', 'a')
@@ -1789,6 +1793,7 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
 def toUpperGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Upper German')
+
     
     word.sub('w', 'ʋ')
     
@@ -1796,10 +1801,10 @@ def toUpperGerman(word, pos='', regions=[], **kwargs):
     
     word.sub('ʃʃ', 'ʃ')
     
-    # Loss of voicing distinction on stops
+    # Loss of voicing distinction on stops and fricatives
     word.multisub(
-        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'f', 's'],
         description='Loss of voicing distinction on stops'
     )
     
@@ -1811,12 +1816,14 @@ def toUpperGerman(word, pos='', regions=[], **kwargs):
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
     
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     # Bavarian diphthong shifts
     word.multisub(
-        patterns=['ei̯', 'ao̯', 'uo̯'],
-        repls=['oɐ̯', 'ou̯', 'uɐ̯'],
-        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯/ - /oɐ̯, ou̯, uɐ̯/'
+        patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯'],
+        repls=['oɐ̯', 'ou̯', 'uɐ̯', 'iɐ̯'],
+        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/'
     )
 
     # Long high vowels become diphthongs

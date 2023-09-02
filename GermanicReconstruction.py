@@ -1788,17 +1788,23 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toUpperGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Upper German')
+    
+    word.sub('w', 'ʋ')
+    
+    return word
+
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
 
-    word.sub('w', 'v')
+    # Bavarian vowel shift
+    word.sub('ei̯', 'oɐ̯')
 
     return word
 
 def toSwissGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Swiss German')
-
-    word.sub('w', 'v')
 
     return word
 
@@ -1885,14 +1891,14 @@ MiddleHighGerman = Lect(
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
-    innovations = [toSwissGerman],
+    innovations = [toUpperGerman, toSwissGerman],
     regions = [UpperGerman]
 )
 
 Bavarian = Lect(
     name = "Bavarian",
     ancestor = MiddleHighGerman,
-    innovations = [toBavarian],
+    innovations = [toUpperGerman, toBavarian],
     regions = [UpperGerman]
 )
 
@@ -2061,7 +2067,7 @@ if __name__ == "__main__":
                 if re.search('Norwegian', lang):
                     lang_name = re.sub(r'(\S+) ?Norwegian', r'Norwegian\1', lang)
                 else:
-                    lang_name = lang
+                    lang_name = re.sub(' ', '', lang)
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Germanic/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

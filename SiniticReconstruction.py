@@ -14,7 +14,7 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word.multisub(
         patterns=['b', 'd', 'ɡ'],
         repls=['p', 't', 'k'],
-        description='Stops devoice: /b, d, ɡ/ -> /p, t, k/'
+        description='Stops devoice: /b, d, ɡ/ > /p, t, k/'
     )
 
     #Syllable-final stops are unreleased
@@ -104,20 +104,20 @@ def MiddleChinese2Japanese(word, **kwargs):
     # Syllable-final nasals neutralized to /ɴ/
     word.sub_syl('[mnŋɲ]$', 'ɴ', syl_type='CLOSED', description='Syllable-final nasals neutralized to /ɴ/')
 
-    # Syllable-initial /ŋ/ -> /ɡ/
-    word.sub_syl('^ŋ', 'ɡ', syl_type='ALL', description='Syllable-initial /ŋ/ -> /ɡ/')
+    # Syllable-initial /ŋ/ > /ɡ/
+    word.sub_syl('^ŋ', 'ɡ', syl_type='ALL', description='Syllable-initial /ŋ/ > /ɡ/')
 
     return word
 
 def MiddleChinese2Vietnamese(word, **kwargs):
     word.set_stage('Sino-Vietnamese')
 
-    #/p, pʰ, t~d/ -> /ɓ, f, ɗ/
+    #/p, pʰ, t~d/ > /ɓ, f, ɗ/
     #/tʰ/ remains the same
     word.multisub(
         patterns=['pʰ', 'p(?!̚)', '[td](?![ʰ̚])'],
         repls=['f', 'ɓ', 'ɗ'],
-        description='Vietnamese sound changes: /p, pʰ, t~d/ -> /ɓ, f, ɗ/'
+        description='Vietnamese sound changes: /p, pʰ, t~d/ > /ɓ, f, ɗ/'
     )
 
     # Syllable-final nasals neutralized to /ɴ/

@@ -173,7 +173,7 @@ class Word:
                 else:
                     m.append(match)
             matches = ', '.join(set(m))
-            description = f'/{matches}/ -> /{repl}/'
+            description = f'/{matches}/ > /{repl}/'
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules)
     

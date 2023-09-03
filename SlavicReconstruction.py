@@ -101,12 +101,12 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
 
     original = form[:]
 
-    # /CʲC/ -> /CC/
+    # /CʲC/ > /CC/
     form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃ʲ̆])ʲ([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
-    # /CCʲ/ -> /CʲCʲ/
+    # /CCʲ/ > /CʲCʲ/
     form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩ɲʎjʦʣʃʒɕʑʤʧʨʥcɟ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
@@ -120,7 +120,7 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
                 return original
 
     if verbose and form != original:
-        print(f'Applying rule: /{original}/ -> /{form}/')
+        print(f'Applying rule: /{original}/ > /{form}/')
 
     return form 
 
@@ -152,7 +152,7 @@ def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[],
                 return original
 
     if verbose and form != original:
-        print(f'Applying rule: /{original}/ -> /{form}/')
+        print(f'Applying rule: /{original}/ > /{form}/')
     
     return form
 
@@ -220,29 +220,29 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
 
     # TODO: is Ivšić's law needed? could specify Proto-Slavic neoacute forms with original medial circumflex accent and apply Ivšić's law to yield neoacute
 
-    # Monophthongization of diphthongs /aj, (j)aw, ej/ -> /eː, u, i/
-    word.sub('aj', 'eː', 'Monophthongization: /aj/ -> /eː/')
-    word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ -> /u/')
-    word.sub('ej', 'i', 'Monophthongization: /ej/ -> /i/')
+    # Monophthongization of diphthongs /aj, (j)aw, ej/ > /eː, u, i/
+    word.sub('aj', 'eː', 'Monophthongization: /aj/ > /eː/')
+    word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ > /u/')
+    word.sub('ej', 'i', 'Monophthongization: /ej/ > /i/')
 
     # Addition of /j/ before word-initial front vowels
     word.sub('(?<!.)(?=[ieɛa])', 'j', description='Addition of /j/ before word-initial front vowels')
 
-    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
+    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 
-    # Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/
+    # Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/
     if word.accent in ('ACUTE', 'NEOACUTE'):
-        word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ -> /RǎːC/')
+        word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/')
 
     # Illegal sequences
-    word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ -> /ʦ/')
+    word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ > /ʦ/')
     # Disallow palatalized stops before a liquid
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʤʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
-    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ -> /c, ɟ/')
+    word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 
     # Set regressive voicing assimilation constraint
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
@@ -252,12 +252,12 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
         # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')
 
-        # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+        # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
             if 'Lechitic' in regions: # no lengthening
-                word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+                word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
-                word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ -> /RôC/')
+                word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
 
     return word
 
@@ -293,7 +293,7 @@ def toEastSlavic(word, regions=[], **kwargs):
         repls=[r'\2\3ˈo\6'],
         immediate=True,
         priority=1,
-        description='Fleeting vowel epenthesis: /CC#, CCC/ -> /CˈoC#, CˈoCC/'
+        description='Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/'
     )
 
     # Set regressive palatalization assimilation rule
@@ -307,52 +307,52 @@ def toEastSlavic(word, regions=[], **kwargs):
     )
 
     # Pleophony: (R = /r/ or /l/)
-    # CoRC -> CoRoC
-    # CeRC -> CeReC
-    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC -> CoroC')
-    word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC -> CerʲeC')
-    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC -> ColoC')
+    # CoRC > CoRoC
+    # CeRC > CeReC
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC > CoroC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC > CerʲeC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC > ColoC')
 
     # Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
 
     # Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ > ∅')
 
     # Unaccented words without stress get stress accent on penultimate syllable (unsure)
     if not re.search('ˈ', word.form):
         word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
 
-    # Diphthongs with strong yers /ĭj, ŭj/ -> /ij/
-    word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ij/')
+    # Diphthongs with strong yers /ĭj, ŭj/ > /ij/
+    word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/')
 
-    # Strong yers /ĭ, ŭ/ -> /e, o/
+    # Strong yers /ĭ, ŭ/ > /e, o/
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_front='e', strong_back='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e, o/')
+    word.transform(TransformYers, strong_front='e', strong_back='o', type='ALL', description='Strong yers /ĭ, ŭ/ > /e, o/')
 
     # Vowel denasalization
-    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
-    word.sub('õ', 'u', description='Vowel denasalization: /õ/ -> /u/')
+    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ > /æ/')
+    word.sub('õ', 'u', description='Vowel denasalization: /õ/ > /u/')
 
-    # Word-initial /ɛ/ (reflex of CS <ě>) -> /jɛ/
-    word.sub(r'^(ˈ?)ɛ', r'j\1ɛ', description='Word-initial /ɛ/ (reflex of CS <ě>) -> /jɛ/')
+    # Word-initial /ɛ/ (reflex of CS <ě>) > /jɛ/
+    word.sub(r'^(ˈ?)ɛ', r'j\1ɛ', description='Word-initial /ɛ/ (reflex of CS <ě>) > /jɛ/')
 
-    # /ɛ/ (reflex of CS <ě>) -> /a/ after postalveolar sibilants
-    word.sub(r'(?<=[ʃʒ])(ˈ?)ɛ', r'\1a', description='/ɛ/ (reflex of CS <ě>) -> /a/ after postalveolar sibilants')
+    # /ɛ/ (reflex of CS <ě>) > /a/ after postalveolar sibilants
+    word.sub(r'(?<=[ʃʒ])(ˈ?)ɛ', r'\1a', description='/ɛ/ (reflex of CS <ě>) > /a/ after postalveolar sibilants')
 
-    # Non-palatalized /l/ -> /ɫ/
-    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ -> /ɫ/')
+    # Non-palatalized /l/ > /ɫ/
+    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ > /ɫ/')
 
-    # /tl, dl/ -> /l/
-    word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ -> /l/')
+    # /tl, dl/ > /l/
+    word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ > /l/')
 
-    # /kʲ, ɡʲ/ -> /ʦ, ʣ/, then /ʣ/ merges with /z/
+    # /kʲ, ɡʲ/ > /ʦ, ʣ/, then /ʣ/ merges with /z/
     word.sub('kʲ', 'ʦ')
     word.sub('ɡʲ', 'ʣ')
     word.sub('ʣ', 'z')
 
-    # Word-initial /je/ -> /o/
-    word.sub(r'^j(ˈ?)[ɛe]', r'\1o', description='Word-initial /je/ -> /o/')
+    # Word-initial /je/ > /o/
+    word.sub(r'^j(ˈ?)[ɛe]', r'\1o', description='Word-initial /je/ > /o/')
 
     return word
 
@@ -363,14 +363,14 @@ def toRussian(word, **kwargs):
     
     word.set_stage('Russian')
 
-    # /ɛ/ (reflex of CS <ě>) -> /e/
-    word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) -> /e/')
+    # /ɛ/ (reflex of CS <ě>) > /e/
+    word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) > /e/')
 
     # /ʧ/ becomes soft /ʨ/
     word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
 
-    # /s(ʲ)ʨ/ -> /ɕː/
-    word.sub('sʲ?ʨ', 'ɕː', description='/s(ʲ)ʨ/ -> /ɕː/')
+    # /s(ʲ)ʨ/ > /ɕː/
+    word.sub('sʲ?ʨ', 'ɕː', description='/s(ʲ)ʨ/ > /ɕː/')
 
     # /æ/ backed to /a/ if not surrounded by palatals on both sides
     word.set_rule(
@@ -394,19 +394,19 @@ def toRuthenian(word, **kwargs):
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/')
 
-    # /ɡ/ -> /ɣ/, except in cluster /zɡ/
-    word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ -> /ɣ/')
+    # /ɡ/ > /ɣ/, except in cluster /zɡ/
+    word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ > /ɣ/')
 
     # /v/ epenthesis word initially before stressed /o, u/
     word.sub('^(?=ˈ[ou])', 'v', description='/v/ epenthesis word initially before stressed /o, u/')
 
-    # /ɫ/ -> /w/ in syllable coda, but not word finally
-    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/ɫ/ -> /w/ in syllable coda')
+    # /ɫ/ > /w/ in syllable coda, but not word finally
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in syllable coda')
 
-    # /v/ -> /w/ in syllable coda
-    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)vʲ?', r'\1w', syl_type='CLOSED', description='/v/ -> /w/ in syllable coda')
+    # /v/ > /w/ in syllable coda
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)vʲ?', r'\1w', syl_type='CLOSED', description='/v/ > /w/ in syllable coda')
 
-    # /ʨ/ -> /ʧ/
+    # /ʨ/ > /ʧ/
     word.sub('ʨ', 'ʧ')
 
     # Ruthenian: sibilants also become palatalized regressively
@@ -428,28 +428,28 @@ def toNESlavic(word): # RU + BE
         description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
     )
 
-    # /ʦʲ/ -> /ʦ/ (unsure)
+    # /ʦʲ/ > /ʦ/ (unsure)
     word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
 
-    # /i, e/ -> /ɨ, ɛ/ after non-palatal consonants
+    # /i, e/ > /ɨ, ɛ/ after non-palatal consonants
     word.set_rule(
         patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe'],
         repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ'],
-        description='/i, e/ -> /ɨ, ɛ/ after non-palatal consonants'
+        description='/i, e/ > /ɨ, ɛ/ after non-palatal consonants'
     )
 
-    # Stressed /o/ -> /ɵ/ after palatal consonants
+    # Stressed /o/ > /ɵ/ after palatal consonants
     word.set_rule(
         patterns=['(?<=[ɲʎʨʲɕj])ˈo'],
         repls=['ˈɵ'],
-        description='/o/ -> /ɵ/ after palatal consonants'
+        description='/o/ > /ɵ/ after palatal consonants'
     )
 
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
-    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/')
+    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/')
 
-    # Velars  become palatalized before /i~ɨ/, causes /ɨ/ -> /i/
-    word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
+    # Velars  become palatalized before /i~ɨ/, causes /ɨ/ > /i/
+    word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
 
     # Loss of final /i/ on verbal infinitives
     if word.pos == 'VERB':
@@ -466,25 +466,25 @@ def toBelarusian(word, **kwargs):
 
     # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
     # (shared with Russian)
-    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ -> /o/ between soft and hard consonants: /CʲˈeC/ -> /CʲˈoC/')
+    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/')
 
-    # /ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere
+    # /ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere
     word.multisub(
         patterns=['ˈɛ', '(?<!ˈ)ʲɛ'], 
         repls=['ˈe', 'ʲa'], 
-        description='/ɛ/ (reflex of CS <ě>) -> /e/ when stressed, -> /a/ elsewhere'
+        description='/ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere'
     )
 
     # Palatal assibilation
     word.multisub(
         patterns=['tʲ', 'dʲ'],
         repls=['ʦʲ', 'ʣʲ'],
-        description='Palatal assibilation: /tʲ, dʲ/ -> /ʦʲ, ʣʲ/'
+        description='Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
     )
 
-    # /ɣ/ -> /ʁ/
+    # /ɣ/ > /ʁ/
     #word.sub('ɣ(?!ʲ)', 'ʁ')
-    #word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ -> /ɣʲ/')
+    #word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ > /ɣʲ/')
     
     # Palatalization lost on labials word finally
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
@@ -503,14 +503,14 @@ def toBelarusian(word, **kwargs):
         description='Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/'
     )
 
-    # Stressed /a/ -> /æ/ after palatal consonants in stressed or pretonic syllabics
+    # Stressed /a/ > /æ/ after palatal consonants in stressed or pretonic syllabics
     word.set_rule(
         patterns=[r'(?<=[ɲʎʨʲɕj])ˈa', '(?<=[ɲʎʨʲɕj])a(?=.*ˈ)'], 
         repls=['ˈæ', 'æ'], 
-        description='/a/ -> /æ/ after palatal consonants'
+        description='/a/ > /æ/ after palatal consonants'
     )
 
-    # /a/ raises to /ʌ/ in /aCVCˈV/ -> /ʌCVCˈV/ sequences
+    # /a/ raises to /ʌ/ in /aCVCˈV/ > /ʌCVCˈV/ sequences
     word.set_rule(patterns=[r'a(?=(([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)([aæɑɐeɛəiɨɪoɔuʊʉ])([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)*)ˈ)'], repls=[r'ʌ'], description='/a/ raises to /ʌ/ ')
 
     return word
@@ -524,9 +524,9 @@ def toUkrainian(word, **kwargs):
     word.end_rule('regressive palatalization assimilation')
     word.end_rule('Ruthenian regressive palatalization assimilation')
 
-    # Voiced sounds no longer assimilate to voiceless sounds, i.e. C[+voice]C[-voice] -> C[+voice]C[-voice] (stays unchanged)
+    # Voiced sounds no longer assimilate to voiceless sounds, i.e. C[+voice]C[-voice] > C[+voice]C[-voice] (stays unchanged)
     # whereas earlier it would have been C[-voice]C[-voice], as in the rest of Slavic
-    # the opposite still occurs, i.e. C[-voice][+voice] -> C[+voice]C[+voice]
+    # the opposite still occurs, i.e. C[-voice][+voice] > C[+voice]C[+voice]
     word.modify_rule(id='regressive voicing assimilation', add_exceptions=['[ptkʦʧʨfsʃɕx]ʲ?[ptkʦʧʨfsʃɕx]'])
     for voiced, voiceless in devoice_dict.items():
         if re.search(fr'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])', word.form):
@@ -546,19 +546,19 @@ def toUkrainian(word, **kwargs):
     # /ʦʲ/ hardens to /ʦ/ before other consonants (unsure)
     word.sub('ʦʲ(?=[^aeɛioɔuỹˈ])', 'ʦ', description='/ʦʲ/ hardens to /ʦ/ before other consonants')
 
-    # /ɛ/ (reflex of CS <ě>) -> /i/
-    # -> /ji/ word initially
-    # -> /a/ after postalveolar sibilants
-    # /ɛ/ (reflex of CS <ě>) -> /e/
-    word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) -> /i/')
+    # /ɛ/ (reflex of CS <ě>) > /i/
+    # > /ji/ word initially
+    # > /a/ after postalveolar sibilants
+    # /ɛ/ (reflex of CS <ě>) > /e/
+    word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) > /i/')
 
-    # /e, o/ -> /i/ in closed syllables
-    word.sub_syl(r'(ˈ?)[eo]', r'\1i', syl_type='CLOSED', illegal_coda=['b'], description='/e, o/ -> /i/ in closed syllables') 
+    # /e, o/ > /i/ in closed syllables
+    word.sub_syl(r'(ˈ?)[eo]', r'\1i', syl_type='CLOSED', illegal_coda=['b'], description='/e, o/ > /i/ in closed syllables') 
 
-    # /ɨ/ -> /ɪ/ (unsure)
+    # /ɨ/ > /ɪ/ (unsure)
     word.sub('ɨ', 'ɪ')
 
-    # /ɣ/ -> /ɦ/
+    # /ɣ/ > /ɦ/
     word.sub('ɣ', 'ɦ')
 
     # /v, w/ merged as /ʋ~w~ʍ/
@@ -568,9 +568,9 @@ def toUkrainian(word, **kwargs):
         description='/v, w/ merged as /ʋ~w~ʍ/'
     )
 
-    # Palatalized labials /Bʲ/ -> /Bj/
+    # Palatalized labials /Bʲ/ > /Bj/
     # except before /i/
-    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i|$)', 'j', description='Palatalized labials /Bʲ/ -> /Bj/')
+    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i|$)', 'j', description='Palatalized labials /Bʲ/ > /Bj/')
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
 
     # Loss of palatalization before /e/
@@ -579,22 +579,22 @@ def toUkrainian(word, **kwargs):
     # Palatalization lost on /r/ word finally
     word.sub('rʲ$', 'r', description='Palatalization lost on /r/')
 
-    # /o/ -> /ɔ/
+    # /o/ > /ɔ/
     word.sub('o', 'ɔ')
 
-    # Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+    # Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
     word.multisub(
         patterns=['ˈ[aæ]', '(?<!ˈ)[aæ]'],
         repls=['ˈɑ', 'ɐ'],
-        description='Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/'
+        description='Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/'
     )
 
-    # Unstressed /ɪ, u/ -> /e, ʊ/
-    # /ɪ/ -> /e/ only in post-tonic position
+    # Unstressed /ɪ, u/ > /e, ʊ/
+    # /ɪ/ > /e/ only in post-tonic position
     word.multisub(
         patterns=['(ˈ.+)ɪ', '(?<!ˈ)u'],
         repls=[r'\1e', 'ʊ'],
-        description='Unstressed /ɪ, u/ -> /e, ʊ/'
+        description='Unstressed /ɪ, u/ > /e, ʊ/'
     )
 
     return word
@@ -602,11 +602,11 @@ def toUkrainian(word, **kwargs):
 def toSouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
 
-    # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+    # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/')
 
-   # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+   # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
     word.multisub(
         patterns=[
             r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
@@ -620,14 +620,14 @@ def toSouthSlavic(word, **kwargs):
             r'\1\4a\3ː\5',
             r'\1\4a\3ː\5'
             ], 
-        description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
+        description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/'
     )
     
     # Palatal assimilation
-    word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
-    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
+    word.sub('(?<=[ptkbdɡszx])(?=([fv]ʲ))', 'ʲ', description='Palatal assimilation: CCʲ > CʲCʲ')
+    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC > CC')
 
-    # /kʲ, ɡʲ/ -> /ʦ, ʣ/
+    # /kʲ, ɡʲ/ > /ʦ, ʣ/
     word.sub('kʲ', 'ʦ')
     word.sub('ɡʲ', 'ʣ')
 
@@ -635,7 +635,7 @@ def toSouthSlavic(word, **kwargs):
     word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
 
     def SouthSlavicWeakYers(form):
-        # Loss of weak yers /ĭ, ŭ/ -> ∅
+        # Loss of weak yers /ĭ, ŭ/ > ∅
         form = TransformYers(form, type='WEAK')
 
         # Syllabify liquids
@@ -648,25 +648,25 @@ def toSouthSlavic(word, **kwargs):
     
     # Loss of weak yers /ĭ, ŭ/
     # Pitch accent from lost yer moves to next possible syllable nucleus
-    word.transform(SouthSlavicWeakYers, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(SouthSlavicWeakYers, description='Loss of weak yers /ĭ, ŭ/ > ∅')
     
     # Pretonic short /e/ is deleted after palatals
     # Except where this would produce an illegal sequence (stricter than in West Slavic)
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?', '([^aeɛioɔuỹ̀́̂̌ː̆ʲ]ʲ?){3,}'], description='Pretonic /e/ is deleted after palatal consonants')
 
-    # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
-    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/
+    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
 
     # Simplification of consonant clusters
-    # /tl, dl/ -> /l/
-    # /ʒʤ/ -> /ʒd/
+    # /tl, dl/ > /l/
+    # /ʒʤ/ > /ʒd/
     word.multisub(
         patterns=['[td]l', 'ʒʤ'], 
         repls=['l', 'ʒd'], 
         description='Simplification of consonant clusters')
 
-    # /ɨ/ -> /i/
-    word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
 
     return word
 
@@ -676,7 +676,7 @@ def toSoutheastSlavic(word, **kwargs):
     # Pitch accent shifts to second syllable in circumflex/short accented words ending in /e, o/ (neuter words?)
     if word.accent in ('CIRCUMFLEX', 'SHORT') and re.search('[eo]$', word.form): # long falling pitch
         word.sub_nsyl(r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'\1\2̂\4', n_syl=2, op='>=',
-            description='Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ -> /VV̂/')
+            description='Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ > /VV̂/')
 
     # Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
@@ -692,11 +692,11 @@ def toSoutheastSlavic(word, **kwargs):
     word.sub(r'ɛ(.*)ˈ(?!a)', r'ˈɛ\1', description='Stress is attracted to reflex of Proto-Slavic yat <ě>')
 
     # Vowel denasalization
-    word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ -> /e/')
-    word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ -> /ɤ/')
+    word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ > /e/')
+    word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ > /ɤ/')
 
-    # Initial /je/ -> /e/
-    word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ -> /e/')
+    # Initial /je/ > /e/
+    word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ > /e/')
 
     # Final devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
@@ -715,11 +715,11 @@ def toSoutheastSlavic(word, **kwargs):
 def toBulgarian(word, **kwargs):
     word.set_stage('Bulgarian')
 
-    # Strong yers /ĭ, ŭ/ -> /ɤ~e/
+    # Strong yers /ĭ, ŭ/ > /ɤ~e/
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɤ/')
+    word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɤ/')
 
-    # /ʣ/ -> /z/
+    # /ʣ/ > /z/
     word.sub('ʣ', 'z')
 
     # Loss of palatalization
@@ -740,12 +740,12 @@ def toBulgarian(word, **kwargs):
     # /ɲ, ʎ/ merged with /n, l/
     word.multisub(['ɲ', 'ʎ'], ['n', 'l'], description='/ɲ, ʎ/ merged with /n, l/')
 
-    # /c/ -> /ʧ/ -> /ʃt/
-    word.sub('c', 'ʃt', description='/c/ -> /ʧ/ -> /ʃt/')
+    # /c/ > /ʧ/ > /ʃt/
+    word.sub('c', 'ʃt', description='/c/ > /ʧ/ > /ʃt/')
 
-    # /ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable
+    # /ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable
     #word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
-    word.sub(r'ˈɛː?(?=([^aeɛioɔuˈ]ʲ?)+($|[^eɛiʲ]))', r'ˈa', description='/ʲɛ/ -> /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a')
+    word.sub(r'ˈɛː?(?=([^aeɛioɔuˈ]ʲ?)+($|[^eɛiʲ]))', r'ˈa', description='/ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a')
 
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
@@ -757,14 +757,14 @@ def toBulgarian(word, **kwargs):
     word.set_rule(
         patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)[oɔ]'], # '(?<!ˈ)ɛ'
         repls=['ɐ', 'o'], # 'ɤ'
-        description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ -> /ɐ, o/'
+        description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/'
     )
 
-    # Stressed mid vowels vowels -> open
+    # Stressed mid vowels vowels > open
     word.set_rule(
         patterns=['e', 'ˈo'],
         repls=['ɛ', 'ˈɔ'],
-        description='Mid vowels open: /e, o/ -> /ɛ, ɔ/'
+        description='Mid vowels open: /e, o/ > /ɛ, ɔ/'
     )
 
     return word
@@ -775,13 +775,13 @@ def toMacedonian(word, **kwargs):
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[r'([^aeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
-    # Strong yers /ĭ, ŭ/ -> /o/
+    # Strong yers /ĭ, ŭ/ > /o/
     # type='ALL' because weak yers were already lost
-    #word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ -> /o/')
+    #word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ > /o/')
     word.multisub(
         patterns=['rˈ[iu]̆', '[iu]̆(?!r)', '[iu]̆'],
         repls=['r', 'o', ''],
-        description='Strong yers /ĭ, ŭ/ -> /o/ or deleted'
+        description='Strong yers /ĭ, ŭ/ > /o/ or deleted'
     )
 
     # /ɤ/ merged with /a/
@@ -800,8 +800,8 @@ def toMacedonian(word, **kwargs):
         description='Loss of palatalization'
     )
 
-    # /ʧ/ -> /ʦ/ before /r/ (shared with Shtokavian)
-    word.set_rule(patterns=[r'ʧ(ˈ)?r'], repls=[r'ʦ\1r'], immediate=True, description='/ʧ/ -> /ʦ/ before /r/')
+    # /ʧ/ > /ʦ/ before /r/ (shared with Shtokavian)
+    word.set_rule(patterns=[r'ʧ(ˈ)?r'], repls=[r'ʦ\1r'], immediate=True, description='/ʧ/ > /ʦ/ before /r/')
 
     # /x/ lost or merged with /v/ in post-vocalic (back vowels only) position
     word.multisub(
@@ -819,11 +819,11 @@ def toMacedonian(word, **kwargs):
         description='/l/ darkening'
     )
 
-    # Stressed mid vowels vowels -> /ɛ, o/
+    # Stressed mid vowels vowels > /ɛ, o/
     word.set_rule(
         patterns=['e', '[oɔ]'],
         repls=['ɛ', 'o'],
-        description='Mid vowels: /e, o/ -> /ɛ, o/'
+        description='Mid vowels: /e, o/ > /ɛ, o/'
     )
 
     return word
@@ -839,18 +839,18 @@ def toSouthwestSlavic(word, **kwargs):
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
-    # Strong yers /ĭ, ŭ/ -> /ə/
+    # Strong yers /ĭ, ŭ/ > /ə/
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ə/')
+    word.transform(TransformYers, strong_back='ə', strong_front='ə', type='ALL', description='Strong yers /ĭ, ŭ/ > /ə/')
 
     # Loss of palatalization
     word.end_rule('palatalization')
     word.sub('ʲ', '', description='Loss of palatalization')
 
-    # /ʣ/ -> /z/
+    # /ʣ/ > /z/
     word.sub('ʣ', 'z')
 
-    # /v/ -> /ʋ/
+    # /v/ > /ʋ/
     word.sub('v', 'ʋ')
 
     return word
@@ -858,61 +858,61 @@ def toSouthwestSlavic(word, **kwargs):
 def toSlovenian(word, **kwargs):
     word.set_stage('Slovenian')
 
-    # Strong yers /ĭ, ŭ/ -> /e, o/
+    # Strong yers /ĭ, ŭ/ > /e, o/
     # type='ALL' because weak yers were already lost
-    # word.transform(TransformYers, strong_back='e', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ -> /e/')
+    # word.transform(TransformYers, strong_back='e', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ > /e/')
 
-    # /ɛ/ -> /e/
-    word.sub('ɛ', 'e', description='/ɛ/ <ě> -> /e/')
+    # /ɛ/ > /e/
+    word.sub('ɛ', 'e', description='/ɛ/ <ě> > /e/')
 
-    # /c/ -> /ʧ/
+    # /c/ > /ʧ/
     word.sub('c', 'ʧ')
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     
-    # Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
-    word.sub(r'õ([̀́̂̌])?ː?', r'o\1ː', description='Vowel denasalization: /õ/ -> /oː/')
-    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Vowel denasalization: /ẽ/ -> /eː/')
+    # Vowel denasalization: /õ, ẽ/ > /ɔː, ɛː/
+    word.sub(r'õ([̀́̂̌])?ː?', r'o\1ː', description='Vowel denasalization: /õ/ > /oː/')
+    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Vowel denasalization: /ẽ/ > /eː/')
 
     # Pitch accent shifts
     if word.accent in ('SHORT', 'CIRCUMFLEX'): # falling pitch
-        word.sub_nsyl('̂ː?', '́ː', n_syl=1, op='=', description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ -> /V́ː/')
+        word.sub_nsyl('̂ː?', '́ː', n_syl=1, op='=', description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ > /V́ː/')
         word.multisub(
             patterns=[r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'̂ː?'],
             repls=[r'\1\2́ː\4', r'́ː'],
             n_syl=2,
             op='>=',
-            description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ -> /VV́ː/')
+            description='Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ > /VV́ː/')
     
     elif word.accent == 'NEOACUTE': # rising pitch without earlier glottalization
         # Long neoacute
-        word.sub_nsyl('̌ː', '̀ː', n_syl=1, op='=', description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ː/ -> /V̀ː/')
+        word.sub_nsyl('̌ː', '̀ː', n_syl=1, op='=', description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ː/ > /V̀ː/')
         word.multisub(
             patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː', r'̌ː'],
             repls=[r'\1̀ː\3', r'̀ː'],
             n_syl=2,
             op='=',
-            description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ːV, VV̌ː/ -> /V̀ːV/')
+            description='Long neoacute (rising) accent becomes long low pitch accent: /V̌ːV, VV̌ː/ > /V̀ːV/')
 
         # Short neoacute
-        word.sub_nsyl('̌(?!ː)', '́', n_syl=1, op='=', description='Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ -> /V́/')
+        word.sub_nsyl('̌(?!ː)', '́', n_syl=1, op='=', description='Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ > /V́/')
         word.multisub(
             patterns=[r'([aeɛəioɔu])(ː?)(.*)̌(?!ː)', r'̌(?!ː)'],
             repls=[r'\1̀ː\3', r'̀ː'], 
             n_syl=2, 
             op='>=', 
-            description='Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
+            description='Short neoacute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ > /V̀ːV/')
     
     elif word.accent == 'ACUTE': # rising pitch with earlier glottalization
-        word.sub_nsyl('̌ː?', '́', n_syl=1, op='=', description='Old acute (rising) accent becomes short high pitch accent: /V̌/ -> /V́/')
+        word.sub_nsyl('̌ː?', '́', n_syl=1, op='=', description='Old acute (rising) accent becomes short high pitch accent: /V̌/ > /V́/')
         word.multisub(
             patterns=[r'([aeɛəioɔu])(ː?)(.*)̌ː?(?!.*[aeɛəioɔu])', r'([aeɛəioɔu])(ː?)(.*)̌ː?(?=.*[aeɛəioɔu].*$)', r'̌ː?'],
             repls=[r'\1̀ː\3', r'\1\2\3̀ː', r'̀ː'], # doesn't change position in >2 syllabic words
             n_syl=2, 
             op='>=', 
-            description='Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ -> /V̀ːV/')
+            description='Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ > /V̀ːV/')
 
     # Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
     word.multisub(
@@ -920,15 +920,15 @@ def toSlovenian(word, **kwargs):
         repls=[r'ɛ\2', r'ɔ\2'],
         description='Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/'
     )
-    # # Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ -> /ɛ̀ː, ɔ̀ː/
+    # # Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ > /ɛ̀ː, ɔ̀ː/
     # word.count_syllables()
     # # if word.accent not in ('NEOACUTE', 'ACUTE'):
     # if word.accent == 'NEOACUTE' and word.n_syl == 2:
     #     word.multisub(
     #         patterns=['òː'],# 'èː'],
     #         repls=['ɔ̀ː'],# 'ɛ̀ː'],
-    #         #description='Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ -> /ɛ̀ː, ɔ̀ː/'
-    #         description='Long low pitch causes mid vowels to open in disyllabic words: /òː/ -> /ɔ̀ː/'
+    #         #description='Long low pitch causes mid vowels to open in disyllabic words: /èː, òː/ > /ɛ̀ː, ɔ̀ː/'
+    #         description='Long low pitch causes mid vowels to open in disyllabic words: /òː/ > /ɔ̀ː/'
     #         )
     # Unstressed /ɛ, e, ɔ, o/ neutralize to /e, o/ in pretonic syllables
     word.multisub(
@@ -963,11 +963,11 @@ def toSlovenian(word, **kwargs):
 def toKajkavian(word, **kwargs):
     word.set_stage('Kajkavian')
 
-    # Vowel denasalization: /õ, ẽ/ -> /ɔː, ɛː/
-    word.sub(r'o([̀́̂̌])?̃', r'o\1ː', description='Vowel denasalization: /õ/ -> /ɔː/')
-    word.sub(r'e([̀́̂̌])?̃', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ -> /ɛː/')
+    # Vowel denasalization: /õ, ẽ/ > /ɔː, ɛː/
+    word.sub(r'o([̀́̂̌])?̃', r'o\1ː', description='Vowel denasalization: /õ/ > /ɔː/')
+    word.sub(r'e([̀́̂̌])?̃', r'ɛ\1ː', description='Vowel denasalization: /ẽ/ > /ɛː/')
 
-    # /c/ -> /ʧ/
+    # /c/ > /ʧ/
     word.sub('c', 'ʧ')
 
     return word
@@ -983,15 +983,15 @@ def toShtokavian(word, regions=[], **kwargs):
     # Falling tones added to unaccented monosyllabic words
     word.sub_nsyl(r'([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
 
-    # /c/ -> /ʨ/
+    # /c/ > /ʨ/
     word.sub('c', 'ʨ')
 
-    # /ʧ/ -> /ʦ/ before /r/ (shared with Macedonian)
-    word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ -> /ʦ/ before /r/')
+    # /ʧ/ > /ʦ/ before /r/ (shared with Macedonian)
+    word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ > /ʦ/ before /r/')
 
-    # Denasalization: /ẽ, õ/ -> /eː, uː/
-    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ -> /eː/')
-    word.sub(r'õ([̀́̂̌])?ː?', r'u\1ː', description='Denasalization: /õ/ -> /uː/')
+    # Denasalization: /ẽ, õ/ > /eː, uː/
+    word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ > /eː/')
+    word.sub(r'õ([̀́̂̌])?ː?', r'u\1ː', description='Denasalization: /õ/ > /uː/')
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     word.set_rule(
@@ -1006,14 +1006,14 @@ def toShtokavian(word, regions=[], **kwargs):
     # Step 2: All non-initial accents are shifted backwards one syllable; when this results in initial stress, the pitch becomes rising
     word.sub(r'([aeɛiou̩])(.+)̂', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
 
-    # /Vw/ -> /uː/
-    word.set_rule(patterns=[r'[aəiou]([̂̌])ː?w'], repls=[r'u\1ː'], immediate=True, description='/Vw/ -> /uː/')
+    # /Vw/ > /uː/
+    word.set_rule(patterns=[r'[aəiou]([̂̌])ː?w'], repls=[r'u\1ː'], immediate=True, description='/Vw/ > /uː/')
 
     # Final /w/ is fully vocalized to /o/
     word.set_rule(patterns=['w$'], repls=['o'], description='Word-final /w/ vocalized to /o/')
 
-    # /ə/ -> /a, ∅/
-    word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ -> /a/')
+    # /ə/ > /a, ∅/
+    word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ > /a/')
     word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
     # /lj, nj/ sequences will be merged with /ʎ, ɲ/ if not part of a long diphthong
@@ -1037,16 +1037,16 @@ def toCroatian(word, yat_reflex='IJE', **kwargs):
         word.set_stage(f'Standard Croatian')
 
     # Yat <ě> reflex
-    # Ijekavian: /ɛ/ -> /je/
+    # Ijekavian: /ɛ/ > /je/
     if yat_reflex == 'IJE':
-        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ -> /je/')
-        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/')
-    # Ekavian: /ɛ/ -> /e/, Ikavian /ɛ/ -> /i/
+        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ > /je/')
+        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ > /(j)e/')
+    # Ekavian: /ɛ/ > /e/, Ikavian /ɛ/ > /i/
     else:
-        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ -> /{yat_reflex.lower()}/')
+        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
 
-    # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
-    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
+    # /l/ > /w/ in syllable coda, unless preceded by diphthong /je/
+    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ > /w/ in syllable coda')
 
     return word
 
@@ -1062,16 +1062,16 @@ def toSerbian(word, yat_reflex='E', **kwargs):
         word.set_stage(f'Standard Serbian')
 
     # Yat <ě> reflex
-    # Ijekavian: /ɛ/ -> /je/
+    # Ijekavian: /ɛ/ > /je/
     if yat_reflex == 'IJE':
-        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ -> /je/')
-        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ -> /(j)e/')
-    # Ekavian: /ɛ/ -> /e/
+        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ > /je/')
+        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ > /(j)e/')
+    # Ekavian: /ɛ/ > /e/
     else:
-        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ -> /{yat_reflex.lower()}/')
+        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
         
-    # /l/ -> /w/ in syllable coda, unless preceded by diphthong /je/
-    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ -> /w/ in syllable coda')
+    # /l/ > /w/ in syllable coda, unless preceded by diphthong /je/
+    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ > /w/ in syllable coda')
 
 
     return word
@@ -1097,11 +1097,11 @@ def toWestSlavic(word, regions=[], **kwargs):
         description='Fleeting vowel epenthesis to resolve illegal clusters'
     )
 
-    # Liquid metathesis: /oRC/ -> /RoC/ in circumflex/short (falling) syllables
+    # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ -> /RâC/')
+        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/')
 
-    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/
+    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
     # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /a/
     # In Czech, it is additionally lengthened to /aː/ (not in Slovak) (unsure -- source said it is lengthened in both CZ/SK, but doesn't seem to be the case)
     patterns=[
@@ -1111,15 +1111,15 @@ def toWestSlavic(word, regions=[], **kwargs):
     if 'Lechitic' in regions: # PL
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
-        description='Lechitic liquid metathesis in medial syllables: /CVRC/ -> /VRVC/'
+        description='Lechitic liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
     elif 'North Slavic' in regions: # CZ
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
-        description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ -> /VRVːC/'
+        description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/'
     else: # SK
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\5a\3\4\6', r'\1\5a\3\4\6'])
-        description='Liquid metathesis in medial syllables: /CVRC/ -> /VRVC/'
+        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
     word.multisub(patterns=patterns, repls=repls, description=description)
 
     # Set regressive palatalization assimilation rule
@@ -1139,8 +1139,8 @@ def toWestSlavic(word, regions=[], **kwargs):
     # Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʦ', description='Palatal assibilation')
 
-    # /mlʲ/ -> /mj/
-    word.sub('(?<!^)mʲ?lʲ', 'mj', description='/mlʲ/ -> /mj/ word medially')
+    # /mlʲ/ > /mj/
+    word.sub('(?<!^)mʲ?lʲ', 'mj', description='/mlʲ/ > /mj/ word medially')
 
     # Loss of weak yers /ĭ, ŭ/
     # def WestSlavicWeakYers(form):
@@ -1170,11 +1170,11 @@ def toWestSlavic(word, regions=[], **kwargs):
 
     # if word.etymon == 'sôlĭ' and 'Lechitic' in regions:
     #     word.transform(WestSlavicWeakYers)
-    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ -> ∅')
+    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ > ∅')
 
 
-    # Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /iː/
-    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ -> /ɨː/')
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/
+    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
 
     # Loss of final /i/ on verbal infinitives
     if word.pos == 'VERB':
@@ -1188,17 +1188,17 @@ def toCzechSlovak(word, **kwargs):
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
-    # /ɨ/ -> /i/
-    word.sub('ɨ', 'i', description='/ɨ/ -> /i/')
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
 
-    # /ɡ/ -> /ɦ/
-    word.sub('ɡʲ?', 'ɦ', description='/ɡ/ -> /ɦ/')
+    # /ɡ/ > /ɦ/
+    word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')
 
     # Vowel denasalization
-    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ -> /æ/')
-    word.sub('õː?', 'u', description='Vowel denasalization: /õ/ -> /u/')
+    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ > /æ/')
+    word.sub('õː?', 'u', description='Vowel denasalization: /õ/ > /u/')
 
-    # Strong yers /ĭ, ŭ/ -> deleted
+    # Strong yers /ĭ, ŭ/ > deleted
     # type='ALL' because weak yers were already lost
     word.transform(
         TransformYers, 
@@ -1279,7 +1279,7 @@ def toCzech(word, **kwargs):
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     if word.accent == 'ACUTE':
-        word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ -> /Vː/')
+        word.sub('̌ː?(?=.*[aeɛəiɪɨoɔʊ]($|[^ː]))', 'ː', description='Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ > /Vː/')
         # unless another long vowel immediately follows
     elif word.accent == 'CIRCUMFLEX':
         word.sub('ː(?!$)', '', description='Non-final vowels shortened in words with circumflex accent')
@@ -1298,21 +1298,21 @@ def toCzech(word, **kwargs):
     # /oː/ diphthongizes to /ʊ̯o/
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
-    # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
     word.multisub(
         patterns=['tʲ(?=ˈ?[æɛi])', 'dʲ(?=ˈ?[æɛi])', 'nʲ(?=ˈ?[æɛi])'],
         repls=['c', 'ɟ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>'
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>'
     )
 
-    # Labial Cʲ -> Cj
-    word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ -> Cj')
+    # Labial Cʲ > Cj
+    word.sub('(?<=[pbfvm])ʲ(?!$)', 'j', description='Labial Cʲ > Cj')
 
     # Syllabification of /m/
     word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([m])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /m/')
 
-    # /rʲ/ -> /r̝/
-    word.sub('rʲ', 'r̝', description='/rʲ/ -> /r̝/')
+    # /rʲ/ > /r̝/
+    word.sub('rʲ', 'r̝', description='/rʲ/ > /r̝/')
     word.devoice_dict['r̝'] = 'r̝̊' # TODO: set dictionary of consonants to devoice as attibute of word/lect that finalDevoicing function can access  
     word.modify_rule(id='final devoicing', func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ', 'r̝'], devoice_dict=word.devoice_dict)
 
@@ -1324,34 +1324,34 @@ def toCzech(word, **kwargs):
     # /ʎ/ merged with /l/
     word.sub('ʎ', 'l', description='/ʎ/ merged with /l/')
 
-    # /ɛː/ -> /iː, ɛ/
-    word.sub(r'jˈɛː', r'ˈiː', description='Reflex of yat /jɛː/ -> /iː/ in stressed syllables')
-    word.sub_syl(r'([ɲʎcɟ])ˈɛː?', r'\1ˈiː', syl_type='CLOSED', description='Reflex of yat /Jɛ/ -> /iː/ in closed syllables')
-    word.sub(r'jɛː', r'jɛ', description='Reflex of yat /(j)ɛː/ -> /ɛ/ in unstressed syllables')
-    word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ -> /ɛ/')
-    # /ʊ̯o/ -> /uː/
-    word.sub('ʊ̯o', 'uː', description='Monophthongization: /ʊ̯o/ -> /uː/')
+    # /ɛː/ > /iː, ɛ/
+    word.sub(r'jˈɛː', r'ˈiː', description='Reflex of yat /jɛː/ > /iː/ in stressed syllables')
+    word.sub_syl(r'([ɲʎcɟ])ˈɛː?', r'\1ˈiː', syl_type='CLOSED', description='Reflex of yat /Jɛ/ > /iː/ in closed syllables')
+    word.sub(r'jɛː', r'jɛ', description='Reflex of yat /(j)ɛː/ > /ɛ/ in unstressed syllables')
+    word.sub('ɛː', 'ɛ', description='Reflex of yat /ɛː/ > /ɛ/')
+    # /ʊ̯o/ > /uː/
+    word.sub('ʊ̯o', 'uː', description='Monophthongization: /ʊ̯o/ > /uː/')
 
-    # Short /i/ -> /ɪ/
-    word.sub('i(?!ː)', 'ɪ', description='Short /i/ -> /ɪ/')
+    # Short /i/ > /ɪ/
+    word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
 
-    # /mj/ -> /mɲ/
-    word.sub('mj', 'mɲ', description='Nasal assimilation: /mj/ -> /mɲ/')
+    # /mj/ > /mɲ/
+    word.sub('mj', 'mɲ', description='Nasal assimilation: /mj/ > /mɲ/')
 
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.add_illegal_sequence(
         pattern=r'([ʧʦ]|[^aeɛiɨoɔusʲːˈ̩]{2,})(ˈ)?([^aeɛiɨoɔusʲː])(̩)?([mnɲ])',
         repl=r'\1\2ɛ\3\5',
         immediate=False,
-        description='Fleeting vowel epenthesis: CN# -> CɛN#'
+        description='Fleeting vowel epenthesis: CN# > CɛN#'
     )
 
     # Depalatalization of word-final obstruents
-    word.sub('c$', 't', description='Depalatalization of word-final obstruents: /c/ -> /t/')
-    word.sub('ɟ$', 'd', description='Depalatalization of word-final obstruents: /ɟ/ -> /d/')
+    word.sub('c$', 't', description='Depalatalization of word-final obstruents: /c/ > /t/')
+    word.sub('ɟ$', 'd', description='Depalatalization of word-final obstruents: /ɟ/ > /d/')
 
-    # /e, æ/ -> /ɛ/
-    word.sub('e|æ', 'ɛ', description='/e, æ/ -> /ɛ/')
+    # /e, æ/ > /ɛ/
+    word.sub('e|æ', 'ɛ', description='/e, æ/ > /ɛ/')
 
     return word
 
@@ -1363,16 +1363,16 @@ def toSlovak(word, **kwargs):
     word.devoice_dict['ɦ'] = 'x'
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
-    # /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/
+    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
     word.multisub(
         patterns=['tʲ', 'dʲ', 'nʲ'],
         repls=['c', 'ɟ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ -> /c, ɟ, ɲ/'
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/'
     )
 
     # # Pitch accent turns into vowel length contrast
     # if word.accent == 'NEOACUTE':
-    #     word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ -> /Vː/')
+    #     word.sub('̌ː?(?=(.*[aeɛəiɪɨoɔʊ]($|[^ː])))', 'ː', description='Neoacute (rising) pitch accent becomes distinctive vowel length: /V̌(ː)/ > /Vː/')
     #     # unless there is already a long vowel in following syllable, or unless the accented syllable is final
 
     # Loss of pitch accent
@@ -1391,48 +1391,48 @@ def toSlovak(word, **kwargs):
         add_repls=[r's\1e\2', r'\1o\2'],
         immediate=True)
 
-    # /ɛː/ -> /ɪ̯ɛ, ɛ/
+    # /ɛː/ > /ɪ̯ɛ, ɛ/
     word.multisub(
         patterns=[r'(?<=[cɟɲ])ɛ[̀́̂̌]?ː?', r'ˈɛ[̀́̂̌]?ː?', r'ɛ[̀́̂̌]?ː?'],
         repls=[r'ɪ̯ɛ', r'ɪ̯ˈɛ', r'ɛ'],
         n_syl=1, op='>',
-        description='Reflex of yat /jɛ(ː)/ -> /ɛ/~/ɪ̯ɛ/'
+        description='Reflex of yat /jɛ(ː)/ > /ɛ/~/ɪ̯ɛ/'
     )
     
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
-    # /lʲ/ -> /ʎ/ word finally and before /æ/ (why? unsure)
-    word.sub('lʲ(?=$|æ)', 'ʎ', description='/lʲ/ -> /ʎ/ word finally and before /æ/')
+    # /lʲ/ > /ʎ/ word finally and before /æ/ (why? unsure)
+    word.sub('lʲ(?=$|æ)', 'ʎ', description='/lʲ/ > /ʎ/ word finally and before /æ/')
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
-    # /l/ -> /ɫ/
+    # /l/ > /ɫ/
     word.sub('l(?!ˈ?[iɪeɛæ])', 'ɫ', description='/l/ darkening')
 
-    # /v/ -> /ʋ/
-    word.sub('v(?!ˈ?[pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ -> /ʋ/')
+    # /v/ > /ʋ/
+    word.sub('v(?!ˈ?[pbtkcɟdɡfvszʃʒxɦmnɲlɫʎr])', 'ʋ', description='/v/ > /ʋ/')
 
     # Lenition of certain stops/affricates before another stop
-    # /p/ -> /f~v/
-    # /ʧ/ -> /ʃ/
-    # /k/ -> /x/ ?
+    # /p/ > /f~v/
+    # /ʧ/ > /ʃ/
+    # /k/ > /x/ ?
     word.multisub(
         patterns=['p(?=[tkcɟdɡ])', 'b(?=[tkcɟdɡ])', 'ʧ(?=[pbtkcɟdɡ])', '[kɡ](?=[pbtkcɟdɡ])'],
         repls=['f', 'v', 'ʃ', 'x'],
         description='Lenition of certain stops/affricates before another stop'
     )
 
-    # Long stressed /æː/ -> /ɪ̯a/
-    word.sub('ˈæː', 'ɪ̯ˈa', description='Long stressed /æː/ -> /ɪ̯a/')
+    # Long stressed /æː/ > /ɪ̯a/
+    word.sub('ˈæː', 'ɪ̯ˈa', description='Long stressed /æː/ > /ɪ̯a/')
 
     # /æ/ merged with /a/ except after labials
     word.sub(r'(?<![ˈmpbvʋ])(ˈ)?æ', r'\1a', description='/æ/ merged with /a/ except after labials')
 
-    # /e, o/ -> /ɛ, ɔ/
-    word.sub('e', 'ɛ', description='/e/ -> /ɛ/')
-    word.sub('o', 'ɔ', description='/o/ -> /ɔ/')
+    # /e, o/ > /ɛ, ɔ/
+    word.sub('e', 'ɛ', description='/e/ > /ɛ/')
+    word.sub('o', 'ɔ', description='/o/ > /ɔ/')
 
     return word
 
@@ -1444,14 +1444,14 @@ def toPolish(word, **kwargs):
     # Stress fixed on penultimate syllable
     word.transform(shiftStress, n_syl=-2, description='Stress fixed on penultimate syllable')
 
-    # Strong yers /ĭ, ŭ/ -> /e, o/
+    # Strong yers /ĭ, ŭ/ > /e, o/
     # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ -> /ɛ/')
+    word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɛ/')
 
-   # Contraction of diphthong /ɛj/ -> /ɨ/
-    word.sub('ɛj', 'ɨ', description='Contraction of diphthong /ɛj/ -> /ɨ/')
+   # Contraction of diphthong /ɛj/ > /ɨ/
+    word.sub('ɛj', 'ɨ', description='Contraction of diphthong /ɛj/ > /ɨ/')
 
-    # /ʦʲ/ -> /ʦ/ (unsure)
+    # /ʦʲ/ > /ʦ/ (unsure)
     word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
 
     # Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o, ě > a
@@ -1468,19 +1468,19 @@ def toPolish(word, **kwargs):
     word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
 
     # Certain long vowels raise before being shortened
-    # /oː/ -> /uː/
-    # /ãː/ -> /ɔ̃ː/
+    # /oː/ > /uː/
+    # /ãː/ > /ɔ̃ː/
     # Omitted for simplicity since they revert back to how they were before in Standard Polish, add later if necessary
     # /aː/ > /ɑ/ or /ɒ/, originally written á or å, but eventually merged back to short /a/ by the 18th century
     # /ɛː/ > /e/ > /i/ or /ɨ/, written as é in the 19th century, but eventually it merged with short /ɛ/
     word.multisub(
         patterns=['[oɔ]ː', r'ãː(?!.ʲ|ʎɲ)'], 
         repls=['uː', r'ɔ̃ː'], 
-        description='Long vowel raising: /oː, ãː/ -> /uː, ɔ̃ː/')
+        description='Long vowel raising: /oː, ãː/ > /uː, ɔ̃ː/')
 
-    # Short /ã/ -> /ɛ̃/
-    #word.sub(r'(?<![ʲˈ])(ˈ)?ã', r'\1ɔ̃', description='Short /ã/ -> /ɔ̃/')
-    word.sub('ãː?', 'ɛ̃', description='Short /ã/ -> /ɛ̃/')
+    # Short /ã/ > /ɛ̃/
+    #word.sub(r'(?<![ʲˈ])(ˈ)?ã', r'\1ɔ̃', description='Short /ã/ > /ɔ̃/')
+    word.sub('ãː?', 'ɛ̃', description='Short /ã/ > /ɛ̃/')
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
@@ -1492,22 +1492,22 @@ def toPolish(word, **kwargs):
     word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')
     word.sub(r'([ptkfsʃx]ʲ?)v(ʲ?)', r'\1f\2', description='Voicing assimilation')
 
-    # /l/ -> /ɫ/ -> /w/
-    word.sub('l(?!ʲ)', 'ɫ', description='/l/ -> /ɫ/')
-    word.sub('ɫ', 'w', description='/ɫ/ -> /w/')
+    # /l/ > /ɫ/ > /w/
+    word.sub('l(?!ʲ)', 'ɫ', description='/l/ > /ɫ/')
+    word.sub('ɫ', 'w', description='/ɫ/ > /w/')
 
-    # Velar plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/ (shared with RU+BE)
+    # Velar plosives become palatalized before /i~ɨ/, causes /ɨ/ > /i/ (shared with RU+BE)
     # PL only: also labial plosives
-    word.sub(r'([kɡpb])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ -> /i/')
+    word.sub(r'([kɡpb])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velar and labial plosives become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
 
-    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+    # /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
     word.multisub(
         patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
         repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ -> /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
+        description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
     )
 
-    # /lʲ/ -> /l/
+    # /lʲ/ > /l/
     word.sub('lʲ|ʎ', 'l', description='/lʲ, ʎ/ merged with /l/')
 
     # Make fleeting vowel epenthesis stricter
@@ -1517,16 +1517,16 @@ def toPolish(word, **kwargs):
         add_repls=[r's\1e\2'], 
         immediate=True)
 
-    # Labial Cʲ -> Cj
+    # Labial Cʲ > Cj
     word.multisub(
         patterns=['(?<=[pbfvm])ʲ(?!$|ˈ?i)', '(?<=[pbfvm])ʲ'], 
         repls=['j', ''], 
-        description='Labial Cʲ -> Cj~C'
+        description='Labial Cʲ > Cj~C'
     )
 
     # # Palatal assimilation (not labials)
-    # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ -> CʲCʲ')
-    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC -> CC')
+    # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ > CʲCʲ')
+    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC > CC')
 
     # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
     word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')
@@ -1541,21 +1541,21 @@ def toPolish(word, **kwargs):
     )
 
     # # Fleeting vowel epenthesis to break up consonant clusters
-    # word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# -> CeN#')
+    # word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# > CeN#')
 
     # Consonant cluster simplification
-    word.sub('[td]ʦ', 'ʦ', description='Consonant cluster simplification: /tʦ, dʦ/ -> /ʦ/')
+    word.sub('[td]ʦ', 'ʦ', description='Consonant cluster simplification: /tʦ, dʦ/ > /ʦ/')
 
-    # /e, o/ -> /ɛ, ɔ/
-    word.sub('e', 'ɛ', description='/e/ -> /ɛ/')
-    word.sub('o', 'ɔ', description='/o/ -> /ɔ/')
+    # /e, o/ > /ɛ, ɔ/
+    word.sub('e', 'ɛ', description='/e/ > /ɛ/')
+    word.sub('o', 'ɔ', description='/o/ > /ɔ/')
 
-    # Ṽ(C) -> /VNC, Vw̃(C)/
-    word.sub('̃(?=[pbfv])', 'm', description='ṼC -> VNC')
-    word.sub('̃(?=[tdʈʦ])', 'n', description='ṼC -> VNC')
-    word.sub('̃(?=[ʨʥɕʑ])', 'ɲ', description='ṼC -> VNC')
-    word.sub('̃(?=[kɡx])', 'ŋ', description='ṼC -> VNC')
-    word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ -> Vw̃')
+    # Ṽ(C) > /VNC, Vw̃(C)/
+    word.sub('̃(?=[pbfv])', 'm', description='ṼC > VNC')
+    word.sub('̃(?=[tdʈʦ])', 'n', description='ṼC > VNC')
+    word.sub('̃(?=[ʨʥɕʑ])', 'ɲ', description='ṼC > VNC')
+    word.sub('̃(?=[kɡx])', 'ŋ', description='ṼC > VNC')
+    word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ > Vw̃')
 
     return word
 

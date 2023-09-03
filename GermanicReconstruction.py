@@ -327,6 +327,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # Vowels lengthen if followed by only a single consonant
         word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
+        # /i/ lowers to /e/ before /m/ in closed syllables (unsure? needed for <fem>)
+        word.sub_syl(rf'i(?=[m][^m{vowels}])', 'e', syl_type='CLOSED', use_context=True, description='/i/ lowers to /e/ before /m/')
+
         # /eː/ > /ɛː/
         word.sub('eː', 'ɛː')
 
@@ -468,8 +471,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Heavy stressed syllables develop stød'
     )
 
-    # Loss of any voiced obstruents in post-stød complex coda
-    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡ]', r'', syl_type='ALL', description='Loss of voiced obstruents in post-stød complex coda')
+    # Loss of any voiced plosives or fricatives in post-stød complex coda
+    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvsz]', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
 
     # /ow/ > /u/ before a consonant
     word.sub(fr'ow(?=ˀ?[{consonants}])', 'u', description='/ow/ > /u/ before a consonant')
@@ -512,8 +515,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
     
     # Vowel changes (when?)
     word.multisub(
-        patterns=[r'(?<![rʁˈ])(ˈ)?ɛ(ː)?(?!=[rʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
-        repls=[r'\1e\2', 'e', r'œ\1', r'ʌ'],
+        patterns=[r'(?<![rʁˈ])(ˈ)?e(ː)?(?![ˀrʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
+        repls=[r'\1ɛ\2', 'e', r'œ\1', r'ʌ'],
         description='Danish vowel reduction'
     )
     

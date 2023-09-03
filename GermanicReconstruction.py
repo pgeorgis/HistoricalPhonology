@@ -179,6 +179,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     
     word.set_stage('Old Norse') # c. 800 CE
 
+    # Non-initial /wo, wɔ/ > /ø, œ/
+    word.multisub(
+        patterns=[r'(?<=.)w(ˈ)?o', r'(?<=.)w(ˈ)?ɔ'],
+        repls=[r'\1ø', r'\1œ'],
+        syl_type='ALL',
+        description='Non-initial /wo, wɔ/ > /ø, œ/'
+    )
     # /w/ lost before rounded vowels
     word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
     # /w/ lost before another consonant
@@ -819,11 +826,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/'
     )
 
-    # /ɑː, oː, eː/ diphthongize to /ɑu̯, ɔu̯, jɛː/
+    # /ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
     word.multisub(
-        patterns=['ɑː', 'oː', r'(ˈ)?eː'],
-        repls=['ɑu̯', 'ɔu̯', r'j\1ɛː'],
-        description='/ɑː, oː/ diphthongize to /ɑu̯, ɔu̯, jɛː/'
+        patterns=['ɑː', 'oː', r'(ˈ)?eː', 'øː'],
+        repls=['ɑu̯', 'ɔu̯', r'j\1ɛː', 'aːi̯'],
+        description='/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/'
     )
 
     # Vowel changes before dorsal nasals

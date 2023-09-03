@@ -526,7 +526,10 @@ def toDanish(word, pos='', regions=[], **kwargs):
         repls=[r'\1ɛ\2', 'e', r'œ\1', r'ʌ'],
         description='Danish vowel reduction'
     )
-    word.sub(r'ɛ([ːˀ]*)?j', r'ɑ\1j', description='/ɛj/ lowered to /ɑj/')
+    word.multisub(
+        patterns=[r'ɛ([ːˀ]*)?j', r'[øœɔ](ˀ)?([ː]*)?j'], 
+        repls=[r'ɑ\1j', r'ʌ\1j'], 
+        description='Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/')
     
     # Cluster reduction
     word.multisub(

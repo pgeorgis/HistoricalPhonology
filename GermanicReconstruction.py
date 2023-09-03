@@ -274,7 +274,6 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # TODO what does /i/ break to? example?
         Norse_vowel_breaking()
         Norse_U_umlaut()
-        Norse_R_umlaut()
 
     # Both dialects
     # Most short unstressed vowels are lost 
@@ -338,6 +337,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             repls=[''],
             match=False,
             description='Loss of inflectional /ʀ/')
+        Norse_R_umlaut()
 
         # Vowels lengthen if followed by only a single consonant
         word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')

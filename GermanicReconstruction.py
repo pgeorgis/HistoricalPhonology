@@ -516,6 +516,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Danish vowel reduction'
     )
     
+    # Cluster reduction
+    word.sub(fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)', r'\1', description='Cluster reduction')
+    
     # Schwa/glide assimilation # TODO not everything yet here
     word.multisub(
         patterns=['ɑɐ̯?', r'(i[ːˀ]*)j$'],

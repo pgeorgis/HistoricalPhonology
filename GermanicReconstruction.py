@@ -418,9 +418,10 @@ def toDanish(word, pos='', regions=[], **kwargs):
                   rf'([{vowels}]ː([{vowels}]̯)?)p(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)t(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)k(?=$|[{sonorants}l])',
+                  rf'([{vowels}]ː([{vowels}]̯)?)ʦ',
                   ],
-        repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɡ'],
-        description='Danish lenition: /ɣ, p, t, k/ following long stressed vowels > /j~w, b, d, ɡ/'
+        repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɡ', r'\1ʣ'],
+        description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɡ, ʣ, j~w/'
     )
     # /v/ weakens to /ʋ/ in all positions
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
@@ -463,7 +464,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
             ],
         syl_type='ALL',
         # /s/ in coda never triggers stød
-        exception=['sˀ'],
+        exception=['[sʦʣ]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
         description='Heavy stressed syllables develop stød'
     )
 
@@ -496,8 +497,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # Voicing distinction lost on stops
     word.multisub(
-        patterns=['b', 'd', 'ɡ'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
+        patterns=['b', 'd', 'ɡ', 'ʣ'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'ʣ̥'],
         description='Voicing distinction lost on stops'
     )
 
@@ -517,7 +518,12 @@ def toDanish(word, pos='', regions=[], **kwargs):
     )
     
     # Cluster reduction
-    word.sub(fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)', r'\1', description='Cluster reduction')
+    word.multisub(
+        patterns=[fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)',
+                  fr'[ʦʣ]̥?(?=[{consonants}])'], 
+        repls=[r'\1', r's'], 
+        description='Cluster reduction'
+    )
     
     # Schwa/glide assimilation # TODO not everything yet here
     word.multisub(

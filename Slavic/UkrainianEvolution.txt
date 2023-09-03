@@ -1,4 +1,8 @@
-UKRAINIAN: 67.0% [69/103] (average 7.5 changes)
+UKRAINIAN: 66.0% [68/103] (average 7.5 changes)
+
+UKRAINIAN phones: 37 consonants, 15 vowels
+Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ
+Vowels: e, i, ɐ, ɔ, ɛ, ɪ, ʊ, ˈa, ˈe, ˈi, ˈu, ˈɑ, ˈɔ, ˈɛ, ˈɪ
 
 "BEE_1": /bĭʧelǎ/ <bьčelà>
 	>UKRAINIAN: */bjʧɛɫˈɑ/ - /bʤɔɫˈa/ <бджола>
@@ -521,6 +525,19 @@ zʲelʲˈenɨj > zʲelʲˈenɪj	/ɨ/ -> /ɪ/
 zʲelʲˈenɪj > zɛlˈɛnɪj	Loss of palatalization before /e/
 zɛlˈɛnɪj > zɛlˈɛnej	Unstressed /ɪ, u/ -> /e, ʊ/
 zɛlˈɛnej		Final form
+
+"EARTH_1": /zemʎǎ/ <zemľà>
+	>UKRAINIAN: */zʲimlʲˈɑ/ - /zɛmlʲˈɑ/ <земля>
+zemʎǎ		Etymon
+STAGE 1: COMMON SLAVIC
+zemʎǎ > zʲemʎǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+zʲemʎǎ > zʲemlʲǎ	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
+zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
+STAGE 3: UKRAINIAN
+zʲemlʲˈa > zʲimlʲˈa	/e, o/ -> /i/ in closed syllables
+zʲimlʲˈa > zʲimlʲˈɑ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
+zʲimlʲˈɑ		Final form
 
 "WOMAN_1": /ʒenǎ/ <ženà>
 	>UKRAINIAN: */ʒenˈɑ/ - /ʒʲˈinkɐ/ <жінка>
@@ -1475,19 +1492,6 @@ xoɫˈodnɨj > xoɫˈodnɪj	/ɨ/ -> /ɪ/
 xoɫˈodnɪj > xɔɫˈɔdnɪj	/o/ -> /ɔ/
 xɔɫˈɔdnɪj > xɔɫˈɔdnej	Unstressed /ɪ, u/ -> /e, ʊ/
 xɔɫˈɔdnej		Final form
-
-"EARTH_1": /zemʎǎ/ <zemľà>
-	>UKRAINIAN: /zɛmlʲˈɑ/ <земля> (5 changes)
-zemʎǎ		Etymon
-STAGE 1: COMMON SLAVIC
-zemʎǎ > zʲemʎǎ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-zʲemʎǎ > zʲemlʲǎ	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
-zʲemlʲǎ > zʲemlʲˈa	Pitch accent becomes stress accent
-STAGE 3: UKRAINIAN
-zʲemlʲˈa > zɛmlʲˈa	Loss of palatalization before /e/
-zɛmlʲˈa > zɛmlʲˈɑ	Stressed /a/ -> /ɑ/, unstressed /a/ -> /ɐ/
-zɛmlʲˈɑ		Final form
 
 "TOOTH_1": /zõ̂bŭ/ <zǫ̑bъ>
 	>UKRAINIAN: /zˈub/ <зуб> (3 changes)

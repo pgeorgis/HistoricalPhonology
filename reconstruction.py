@@ -1,7 +1,7 @@
 from collections import defaultdict
 import os, re
 from operator import lt, gt, le, ge, eq, ne
-from phonTransforms import Syllable, syllabify, normalize_ipa_ch
+from phonTransforms import Syllable, syllabify, normalize_ipa_ch, segment_ipa, _is_vowel
 
 def strip_ch(string, to_remove):
     """Removes a set of characters from strings"""
@@ -612,6 +612,8 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True,
         incorrect = []
         changes = []
         all_reflexes = []
+        consonants = set()
+        vowels = set()
         for entry in test_data:
             concept, etymonOrth, etymonPhon, pos_tag = entry
             if lang in test_data[entry]:         
@@ -622,6 +624,12 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True,
                 hyp = reflex.form
                 refs = test_data[entry][lang]
                 phonRefs = [pair[-1] for pair in refs]
+                phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
+                for phone in phones:
+                    if _is_vowel(phone):
+                        vowels.add(phone)
+                    else:
+                        consonants.add(phone)
                 if hyp in phonRefs:
                     correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
                     changes.append(reflex.getNchanges())
@@ -637,6 +645,9 @@ def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True,
             avg_changes = 0
         s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
         print(s)
+        s += f'\n\n{lang} phones: {len(consonants)} consonants, {len(vowels)} vowels'
+        s += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
+        s += f'\nVowels: {", ".join(sorted(list(vowels)))}'
         if trace_incorrect:
             for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:
                 hyp = reflex.form

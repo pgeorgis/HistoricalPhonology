@@ -511,8 +511,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
     
     # Vowel changes (when?)
     word.multisub(
-        patterns=[r'(?<![rʁˈ])(ˈ)?ɛ(ː)?(?!=[rʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])'],
-        repls=[r'\1e\2', 'e', r'œ\1'],
+        patterns=[r'(?<![rʁˈ])(ˈ)?ɛ(ː)?(?!=[rʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
+        repls=[r'\1e\2', 'e', r'œ\1', r'ʌ'],
         description='Danish vowel reduction'
     )
     

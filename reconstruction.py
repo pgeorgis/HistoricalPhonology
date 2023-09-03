@@ -297,13 +297,12 @@ class Word:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
-    def if_inhistory(self, hist_patterns, stage=None, func=None, patterns=None, repls=None, description=None, **kwargs):
+    def if_inhistory(self, hist_patterns, stage=None, func=None, patterns=None, repls=None, match=True, description=None, **kwargs):
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
-            try:
-                earlier_forms = set(self.stages[stage])
-            except KeyError:
+            if stage not in self.stages:
                 raise KeyError(f'Error: word has no stage "{stage}"')
+            earlier_forms = set(self.stages[stage])
         else:
             earlier_forms = set(self.forms[:-1])
         
@@ -313,8 +312,8 @@ class Word:
                 if re.search(pattern, form):
                     inhistory = True
                     break
-        
-        if inhistory:
+
+        if (inhistory and match) or (not inhistory and not match):
             if func:
                 self.transform(func, description=description, **kwargs)
             elif patterns:

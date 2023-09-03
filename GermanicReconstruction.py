@@ -329,7 +329,15 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # /ɑː/ > /ɔː/
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
 
-        word.sub(rf'(?<=[{consonants}])ʀ$', '', 'Loss of word-final /ʀ/ following another consonant') # unsure
+        # Loss of inflectional /ʀ/ 
+        # No good way to distinguish inflectional /ʀ/ from former word-medial /z/: use if_inhistory
+        word.if_inhistory(
+            hist_patterns=[r'z.+$'],
+            stage='Proto-Norse',
+            patterns=[r'ʀ$'],
+            repls=[''],
+            match=False,
+            description='Loss of inflectional /ʀ/')
 
         # Vowels lengthen if followed by only a single consonant
         word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')

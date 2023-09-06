@@ -1,15 +1,17 @@
 import argparse
 from collections import defaultdict
-from reconstruction import strip_ch
-from phonTransforms import segment_ipa, normalize_ipa_ch
 import re
-import os
+from reconstruction import strip_ch
+from phonUtils.segment import segment_ipa
+from phonUtils.ipaTools import normalize_ipa_ch
+
 
 def clean(string, normalize_ipa=True):
     if normalize_ipa:
         return strip_ch(normalize_ipa_ch(string), ['\*', '\ufeff'])
     else:
         return strip_ch(string, ['\*', '\ufeff'])
+
 
 def write_data(data_dict, output_file, features=None, sep='\t'):
     if features is None:
@@ -20,6 +22,7 @@ def write_data(data_dict, output_file, features=None, sep='\t'):
         for i in data_dict:
             values = sep.join([str(data_dict[i][feature]) for feature in features])
             f.write(f'{values}\n')
+
 
 if __name__ == "__main__":
 
@@ -78,5 +81,5 @@ if __name__ == "__main__":
                     cldf_dict[n] = cldf_entry
                     n += 1
 
-# Write the output CLDF file
-write_data(cldf_dict, args.outfile, features='ID	Language_ID	Glottocode	ISO 639-3	Parameter_ID	Value	Form	Segments	Source_Form	Cognate_ID	Loan	Comment	Source'.split('\t'))
+    # Write the output CLDF file
+    write_data(cldf_dict, args.outfile, features='ID	Language_ID	Glottocode	ISO 639-3	Parameter_ID	Value	Form	Segments	Source_Form	Cognate_ID	Loan	Comment	Source'.split('\t'))

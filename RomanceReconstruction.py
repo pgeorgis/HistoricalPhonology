@@ -1,7 +1,8 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate, vowels, consonants, obstruents
+from phonUtils.initPhoneData import vowels, consonants, obstruents
+from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word = Word(word, pos=pos)
@@ -3540,14 +3541,12 @@ Friulian = Lect(
     name = "Friulian",
     ancestor = GalloRoman,
     innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Friulian]
-    # TODO: add relevant regions
 )
 
 Romansch = Lect(
     name = "Romansch",
     ancestor = GalloRoman,
     innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Romansch]
-    # TODO: add relevant regions
 )
 
 OldOccitan = Lect(

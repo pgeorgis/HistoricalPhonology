@@ -1,7 +1,9 @@
 from collections import defaultdict
-import os, re
+import re
 from operator import lt, gt, le, ge, eq, ne
-from phonTransforms import Syllable, syllabify, normalize_ipa_ch, segment_ipa, _is_vowel
+from phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.segment import segment_ipa, _is_vowel
+from phonUtils.syllables import syllabify
 
 def strip_ch(string, to_remove):
     """Removes a set of characters from strings"""

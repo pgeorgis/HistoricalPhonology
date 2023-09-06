@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import finalDevoicing, degeminate
+from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def Old2MiddleChinese(word, pos='', **kwargs):
     word = Word(word)

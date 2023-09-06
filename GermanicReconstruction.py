@@ -1,8 +1,14 @@
-from collections import defaultdict
-import argparse, os, re
+import argparse
+import re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, degeminate, syllabify, shiftStress, devoice_dict, countMorae
-from phonTransforms import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
+from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
+from phonUtils.phonTransforms import finalDevoicing, degeminate, devoice_dict 
+
+# Designate some sound class strings for reference in regexes
+consonants = ''.join(consonants)
+vowels = ''.join(vowels)
+sonorants = ''.join(sonorants)
+obstruents = ''.join(obstruents)
 
 def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
 

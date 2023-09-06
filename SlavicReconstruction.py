@@ -1,7 +1,9 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonTransforms import segment_ipa, finalDevoicing, syllabify, shiftStress, devoice_dict, countMorae
+from phonUtils.segment import segment_ipa
+from phonUtils.syllables import syllabify, countMorae
+from phonUtils.phonTransforms import finalDevoicing, shiftStress, devoice_dict
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 

@@ -275,7 +275,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/') 
 
     # Sound changes that occurred everywhere except Italy (Gallo-Italic, Friulian, Venetian)
-    if 'Italy' not in regions:
+    if 'Italy' not in regions and 'Alps' not in regions:
         #Word-initial epenthesis /sC/ > /esC/
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ > /esC/')
 
@@ -3382,6 +3382,7 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
 
 # Define regions
 Italy = Region(name='Italy')
+Alps = Region(name='Alps')
 Liguria = Region(name='Liguria', macroregion=Italy)
 Iberia = Region(name='Iberia')
 
@@ -3540,13 +3541,15 @@ Ligurian = Lect(
 Friulian = Lect(
     name = "Friulian",
     ancestor = GalloRoman,
-    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Friulian]
+    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Friulian],
+    regions = [Alps]
 )
 
 Romansch = Lect(
     name = "Romansch",
     ancestor = GalloRoman,
-    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Romansch]
+    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Romansch],
+    regions = [Alps]
 )
 
 OldOccitan = Lect(

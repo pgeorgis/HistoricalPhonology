@@ -2359,7 +2359,10 @@ def GalloItalic(word, **kwargs):
     )
 
     # /aw, aβ/ > /ɔ/
-    word.sub('ˈa[wβ]', 'ˈɔ', description='/aw, aβ/ > /ɔ/')
+    word.multisub(
+        patterns=['ˈa[wβ]', 'aw'], 
+        repls=['ˈɔ', 'ɔ'], 
+        description='/aw, aβ/ > /ɔ/')
 
     # /β/ > /v/
     word.sub('β', 'v')
@@ -2456,7 +2459,7 @@ def LdPd2Lombard(word, **kwargs):
     word.sub('ʦʲ', 'ʧ')
 
     # /ʎ/ > /j/ > /ʤ/ (shared with Ligurian)
-    word.sub(rf'([eɛoɔøuy]ː?)j(?=$|(ˈ?[{vowels}]))', r'\1ʤ')
+    word.sub(rf'([eɛoɔøuy]ː?)j(?=$|(ˈ?[{vowels}]))', r'\1ʤ', description='/ʎ/ > /j/ > /ʤ/')
 
     # /ij/ reduces to /i/
     word.sub('ij', 'i', description='/ij/ reduces to /i/')

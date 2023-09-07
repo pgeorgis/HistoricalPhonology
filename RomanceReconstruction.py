@@ -2469,6 +2469,17 @@ def LdPd2Lombard(word, **kwargs):
     word.sub(rf'(ˈ[aeɛəioøuy])(?=[{consonants}][aeɛəioɔøuy])', r'\1ː', 
              exception=[r'ː[mnɲŋlʎrjʧʤ]'],
              description='Short stressed vowels lengthen before single consonants ')
+
+    # Western Lombard only: development of nasal vowels in closed syllables with compensatory lengthening
+    word.multisub(
+        patterns=[fr'ˈ([{vowels}])ː?[mnŋ](?=.+)', fr'ˈ([{vowels}])ː?n',
+                  fr'([{vowels}])(ː?)[mnŋ](?=.+)', fr'([{vowels}])(ː?)n',
+                  ],
+        repls=[r'ˈ\1̃ː', r'ˈ\1̃ː', r'\1̃\2', r'\1̃\2'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Western Lombard: development of nasal vowels in closed syllables'
+    )
     
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')

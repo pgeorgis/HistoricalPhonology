@@ -2087,17 +2087,17 @@ OldEnglish = Lect(
     regions=[NorthSea]
 )
 
-Scots = Lect(
-    name = "Scots",
-    ancestor = OldEnglish,
-    innovations = [toScots]
-)
-
 MiddleEnglish = Lect(
     name = "Middle English",
     ancestor = OldEnglish,
     innovations = [toMiddleEnglish],
     regions = [Anglia]
+)
+
+Scots = Lect(
+    name = "Scots",
+    ancestor = MiddleEnglish,
+    innovations = [toScots]
 )
 
 BritishEnglish = Lect(

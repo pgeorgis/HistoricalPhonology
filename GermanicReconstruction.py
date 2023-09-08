@@ -1311,6 +1311,9 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
 
 def toScots(word, pos='', regions=[], **kwargs):
     word.set_stage('Scots')
+    
+    # Short /a/ merged with /ɑ/
+    word.sub(r'a(?!ː)', 'ɑ', description='Short /a/ merged with /ɑ/')
 
     return word
 

@@ -2486,6 +2486,9 @@ def LdPd2Lombard(word, **kwargs):
     
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing')
+    
+    # /v/ > /ʋ/
+    word.sub('v', 'ʋ')
 
     return word 
 

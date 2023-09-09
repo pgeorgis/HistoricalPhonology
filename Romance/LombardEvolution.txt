@@ -1,7 +1,7 @@
-Lombard: 41.2% [96/233] (average 6.4 changes)
+Lombard: 39.9% [93/233] (average 6.3 changes)
 
 Lombard phones: 21 consonants, 33 vowels
-Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ɡ, ɲ, ʃ, ʤ, ʦ, ʧ
+Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ɡ, ɲ, ʃ, ʋ, ʤ, ʦ, ʧ
 Vowels: a, ã, e, ẽ, i, ĩ, o, u, ũ, y, ɛ, ˈa, ˈaː, ˈãː, ˈe, ˈeː, ˈẽː, ˈi, ˈiː, ˈĩː, ˈo, ˈoː, ˈu, ˈuː, ˈũː, ˈy, ˈyː, ˈỹː, ˈø, ˈøː, ˈɔ, ˈɛ, ˈɛ̃ː
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
@@ -15,6 +15,33 @@ kˈɔlpʊ > kˈɔlpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 STAGE 3: GALLO-ROMANCE
 kˈɔlpo > kˈɔlp	Loss of final unstressed vowels except /a/
 kˈɔlp		Final form
+
+"ICE": /ɡɫˈakiʊ̃ː/ <*glacium>
+	>Lombard: */ʤˈas/ - /ʤˈaʦ/ <giaz>
+ɡɫˈakiʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɫˈakiʊ̃ː > ɡlˈakiʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+ɡlˈakiʊ̃ː > ɡlˈakjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+ɡlˈakjʊ̃ː > ɡlˈakjʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+ɡlˈakjʊ > ɡʎˈakjʊ	/kl, ɡl/ > /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+ɡʎˈakjʊ > ɡʎˈakʲjʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 4: WESTERN ROMANCE
+ɡʎˈakʲjʊ > ɡʎˈakʲjo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+ɡʎˈakʲjo > ɡʎˈaʦʲo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 5: GALLO-ROMANCE
+ɡʎˈaʦʲo > ɡʎˈaːʦʲo	Lengthening of vowels in stressed, open syllables
+ɡʎˈaːʦʲo > ɡʎˈaːʣʲo	/ʦ/ > /ʣ/ intervocalically
+ɡʎˈaːʣʲo > ɡʎˈaːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 6: GALLO-ITALIC
+ɡʎˈaːʣʲ > ɡjˈaːʣʲ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
+ɡjˈaːʣʲ > ʤˈaːʣʲ	/k, ɡ/ > /ʧ, ʤ/ before front vowels
+ʤˈaːʣʲ > ʤˈaːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
+ʤˈaːʒ > ʤˈaʒ	Loss of vowel length
+STAGE 7: LOMBARD-PIEDMONTESE
+ʤˈaʒ > ʤˈas	/ʒ/ > /s/
+ʤˈas		Final form
 
 "ISLAND": /ˈisʊla/ <*isula>
 	>Lombard: */ˈizla/ - /ˈisla/ <isla>
@@ -186,7 +213,7 @@ STAGE 5: LOMBARD
 ˈap		Final form
 
 "BEE": /apˈɪkʊɫãː/ <apiculam>
-	>Lombard: */abˈeʤa/ - /ˈava/ <ava>
+	>Lombard: */abˈeʤa/ - /ˈaʋa/ <ava>
 apˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 apˈɪkʊɫãː > apˈɪkʊɫã	Loss of vowel length distinctions
@@ -298,7 +325,7 @@ uʦʲˈɛl > uʧˈɛl	/ʦʲ/ > /ʧ/
 uʧˈɛl		Final form
 
 "DRINK": /bˈɪbɛrɛ/ <bibere>
-	>Lombard: */bˈevre/ - /bˈeːf/ <bev>
+	>Lombard: */bˈeʋre/ - /bˈeːf/ <bev>
 bˈɪbɛrɛ		Etymon
 STAGE 1: WESTERN ROMANCE
 bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -309,7 +336,9 @@ bˈeβrɛ > bˈeβr	Loss of final unstressed vowels except /a/
 bˈeβr > bˈeβre	Resolve word-final clusters by inserting /e/
 STAGE 3: GALLO-ITALIC
 bˈeβre > bˈevre	/β/ > /v/
-bˈevre		Final form
+STAGE 4: LOMBARD
+bˈevre > bˈeʋre	/v/ > /ʋ/
+bˈeʋre		Final form
 
 "GOOD (F.SG)": /bˈɔnãː/ <bonam>
 	>Lombard: */bˈuna/ - /bˈɔna/ <bòna>
@@ -379,7 +408,7 @@ kˈald > kˈalt	Final obstruent devoicing
 kˈalt		Final form
 
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
-	>Lombard: */kabˈel/ - /kavˈɛl/ <cavell>
+	>Lombard: */kabˈel/ - /kaʋˈɛl/ <cavell>
 kapˈɪlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kapˈɪlʲlʲʊ̃ː > kapˈɪllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -394,7 +423,7 @@ kabˈell > kabˈel	Degemination of consonants
 kabˈel		Final form
 
 "GOAT": /kˈaprãː/ <capram>
-	>Lombard: */kˈabra/ - /kˈavra/ <cavra>
+	>Lombard: */kˈabra/ - /kˈaʋra/ <cavra>
 kˈaprãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈaprãː > kˈaprã	Loss of vowel length distinctions
@@ -719,7 +748,7 @@ dˈɔmna > dˈɔ̃ːna	Western Lombard: development of nasal vowels in closed sy
 dˈɔ̃ːna		Final form
 
 "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
-	>Lombard: */dˈolʧ/ - /dˈuls/ <dolz>
+	>Lombard: */dˈolʧ/ - /dˈulʦ/ <dolz>
 dˈʊɫkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈʊɫkɛ̃ː > dˈʊɫkɛ̃	Loss of vowel length distinctions
@@ -973,7 +1002,7 @@ STAGE 8: LOMBARD
 ʤenˈuʧ		Final form
 
 "GUMS": /ɡɪŋɡˈiːwãː/ <gingīvam>
-	>Lombard: */ʤeɲʤˈiːva/ - /ʤãʤˈiva/ <giangiva>
+	>Lombard: */ʤeɲʤˈiːʋa/ - /ʤãʤˈiʋa/ <giangiva>
 ɡɪŋɡˈiːwãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɪŋɡˈiːwãː > ɡɪŋɡˈiːβãː	Pre-vocalic /w/ > /β/
@@ -995,7 +1024,8 @@ STAGE 6: GALLO-ITALIC
 ʤeɲʤˈiːva > ʤeɲʤˈiva	Loss of vowel length
 STAGE 7: LOMBARD
 ʤeɲʤˈiva > ʤeɲʤˈiːva	Short stressed vowels lengthen before single consonants 
-ʤeɲʤˈiːva		Final form
+ʤeɲʤˈiːva > ʤeɲʤˈiːʋa	/v/ > /ʋ/
+ʤeɲʤˈiːʋa		Final form
 
 "DROP": /ɡˈʊttãː/ <guttam>
 	>Lombard: */ɡˈoːta/ - /ɡˈuːta/ <gota>
@@ -1064,7 +1094,7 @@ STAGE 5: GALLO-ITALIC
 ʤˈyʣʣe		Final form
 
 "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Lombard: */ʤˈoẽ/ - /ʤˈuvĩ/ <giovin>
+	>Lombard: */ʤˈoẽ/ - /ʤˈuʋĩ/ <giovin>
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1129,7 +1159,7 @@ ljˈejr > lˈejr	Monophthongization: /je, wo/ > /e, ø/
 lˈejr		Final form
 
 "HARE": /ɫˈɛpɔrɛ̃ː/ <leporem>
-	>Lombard: */lˈebre/ - /lˈever/ <léver>
+	>Lombard: */lˈebre/ - /lˈeʋer/ <léver>
 ɫˈɛpɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛpɔrɛ̃ː > ɫˈɛpɔrɛ̃	Loss of vowel length distinctions
@@ -1202,7 +1232,7 @@ lˈob > lˈop	Final obstruent devoicing
 lˈop		Final form
 
 "KILL": /maktˈaːrɛ/ <mactāre>
-	>Lombard: */majtˈa/ - /masˈa/ <mazà>
+	>Lombard: */majtˈa/ - /maʦˈa/ <mazà>
 maktˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 maktˈaːrɛ > maktˈarɛ	Loss of vowel length distinctions
@@ -1247,7 +1277,7 @@ madˈyr > madˈy	Loss of final /r/
 madˈy		Final form
 
 "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
-	>Lombard: */mˈeʧ/ - /mˈɛs/ <mezz>
+	>Lombard: */mˈeʧ/ - /mˈɛʦ/ <mezz>
 mˈɛdiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ː > mˈɛdjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -1425,7 +1455,7 @@ nˈøv > nˈøf	Final obstruent devoicing
 nˈøf		Final form
 
 "CLOUD": /nˈuːbɪɫãː/ <nūbilam>
-	>Lombard: */nˈyvla/ - /nˈiɡula/ <nigula>
+	>Lombard: */nˈyʋla/ - /nˈiɡula/ <nigula>
 nˈuːbɪɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈuːbɪɫãː > nˈubɪɫã	Loss of vowel length distinctions
@@ -1438,7 +1468,9 @@ nˈuβela > nˈuβla	Loss of intertonic (unstressed, word medial) vowels except 
 STAGE 3: GALLO-ITALIC
 nˈuβla > nˈuvla	/β/ > /v/
 nˈuvla > nˈyvla	/u/ fronted to /y/
-nˈyvla		Final form
+STAGE 4: LOMBARD
+nˈyvla > nˈyʋla	/v/ > /ʋ/
+nˈyʋla		Final form
 
 "EIGHT": /ˈɔktoː/ <octō>
 	>Lombard: */ˈøjt/ - /ˈøʧ/ <öcc>
@@ -1499,8 +1531,30 @@ STAGE 6: LOMBARD-PIEDMONTESE
 pˈaʒ > pˈas	/ʒ/ > /s/
 pˈas		Final form
 
+"PALACE": /paɫˈatiʊ̃ː/ <palātium>
+	>Lombard: */palˈas/ - /palˈaʦ/ <palaz>
+paɫˈatiʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+paɫˈatiʊ̃ː > palˈatiʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+palˈatiʊ̃ː > palˈatjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+palˈatjʊ̃ː > palˈatʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+palˈatʲʊ̃ː > palˈatʲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+palˈatʲʊ > palˈatʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+palˈatʲo > palˈaːtʲo	Lengthening of vowels in stressed, open syllables
+palˈaːtʲo > palˈaːʦʲo	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
+palˈaːʦʲo > palˈaːʣʲo	/ʦ/ > /ʣ/ intervocalically
+palˈaːʣʲo > palˈaːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+palˈaːʣʲ > palˈaːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
+palˈaːʒ > palˈaʒ	Loss of vowel length
+STAGE 5: LOMBARD-PIEDMONTESE
+palˈaʒ > palˈas	/ʒ/ > /s/
+palˈas		Final form
+
 "BELLY": /pˈantɪkɛ̃ː/ <panticem>
-	>Lombard: */pˈãːtes/ - /pˈãːsa/ <panza>
+	>Lombard: */pˈãːtes/ - /pˈãːʦa/ <panza>
 pˈantɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈantɪkɛ̃ː > pˈantɪkɛ̃	Loss of vowel length distinctions
@@ -1647,7 +1701,7 @@ pˈeːl > pˈel	Loss of vowel length
 pˈel		Final form
 
 "WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
-	>Lombard: */pjˈaɲʤre/ - /pjˈãːzer/ <piànz’er>
+	>Lombard: */pjˈaɲʤre/ - /pjˈãːʦer/ <piànz’er>
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -1687,7 +1741,7 @@ pjˈen > pjˈẽː	Western Lombard: development of nasal vowels in closed syllab
 pjˈẽː		Final form
 
 "RAIN": /pɫˈʊwiãː/ <pluviam>
-	>Lombard: */pjˈuʤa/ - /pjˈøva/ <pioeuva>
+	>Lombard: */pjˈuʤa/ - /pjˈøʋa/ <pioeuva>
 pɫˈʊwiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwiãː > pɫˈʊβiãː	Pre-vocalic /w/ > /β/
@@ -1759,6 +1813,28 @@ prˈɛːʒ > prˈɛʒ	Loss of vowel length
 STAGE 5: LOMBARD-PIEDMONTESE
 prˈɛʒ > prˈɛs	/ʒ/ > /s/
 prˈɛs		Final form
+
+"WELL": /pˈʊteʊ̃ː/ <puteum>
+	>Lombard: */pˈus/ - /pˈuʦ/ <poz>
+pˈʊteʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊteʊ̃ː > pˈʊtjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+pˈʊtjʊ̃ː > pˈʊtʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+pˈʊtʲʊ̃ː > pˈʊtʲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+pˈotʲo > pˈoːtʲo	Lengthening of vowels in stressed, open syllables
+pˈoːtʲo > pˈoːʦʲo	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
+pˈoːʦʲo > pˈoːʣʲo	/ʦ/ > /ʣ/ intervocalically
+pˈoːʣʲo > pˈoːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+pˈoːʣʲ > pˈoːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
+pˈoːʒ > pˈoʒ	Loss of vowel length
+STAGE 5: LOMBARD-PIEDMONTESE
+pˈoʒ > pˈuʒ	/o/ fronted to /u/ before palatals
+pˈuʒ > pˈus	/ʒ/ > /s/
+pˈus		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
 	>Lombard: */kwˈatre/ - /kwˈater/ <quàter>
@@ -1944,7 +2020,7 @@ sˈaːl > sˈal	Loss of vowel length
 sˈal		Final form
 
 "KNOW": /sˈapɛrɛ/ <sapere>
-	>Lombard: */sˈabre/ - /savˈɛ/ <savè>
+	>Lombard: */sˈabre/ - /saʋˈɛ/ <savè>
 sˈapɛrɛ		Etymon
 STAGE 1: WESTERN ROMANCE
 sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
@@ -2089,7 +2165,7 @@ tˈyː > tˈy	Loss of vowel length
 tˈy		Final form
 
 "ONE": /ˈuːnʊ̃ː/ <unum>
-	>Lombard: */ˈỹː/ - /vˈỹː/ <vün>
+	>Lombard: */ˈỹː/ - /ʋˈỹː/ <vün>
 ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈuːnʊ̃ː > ˈunʊ̃ː	Loss of vowel length distinctions
@@ -2107,7 +2183,7 @@ STAGE 5: LOMBARD
 ˈỹː		Final form
 
 "COW": /wˈakkãː/ <vaccam>
-	>Lombard: */vˈaːka/ - /vˈaka/ <vaca>
+	>Lombard: */ʋˈaːka/ - /ʋˈaka/ <vaca>
 wˈakkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈakkãː > βˈakkãː	Pre-vocalic /w/ > /β/
@@ -2119,10 +2195,11 @@ STAGE 3: LOMBARD-PIEDMONTESE
 vˈakka > vˈaka	Degemination of consonants
 STAGE 4: LOMBARD
 vˈaka > vˈaːka	Short stressed vowels lengthen before single consonants 
-vˈaːka		Final form
+vˈaːka > ʋˈaːka	/v/ > /ʋ/
+ʋˈaːka		Final form
 
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>Lombard: */venˈi/ - /veɲˈi/ <vegnì>
+	>Lombard: */ʋenˈi/ - /ʋeɲˈi/ <vegnì>
 wɛnˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
@@ -2137,10 +2214,11 @@ vɛnˈiːr > venˈiːr	Unstressed /ɛ, ɔ/ > /e, o/
 venˈiːr > venˈir	Loss of vowel length
 STAGE 5: LOMBARD
 venˈir > venˈi	Loss of final /r/
-venˈi		Final form
+venˈi > ʋenˈi	/v/ > /ʋ/
+ʋenˈi		Final form
 
 "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>Lombard: */vˈɛ̃ːtre/ - /vˈẽːtru/ <ventru>
+	>Lombard: */ʋˈɛ̃ːtre/ - /ʋˈẽːtru/ <ventru>
 wˈɛntrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2153,10 +2231,11 @@ vˈɛntrɛ > vˈɛntr	Loss of final unstressed vowels except /a/
 vˈɛntr > vˈɛntre	Resolve word-final clusters by inserting /e/
 STAGE 4: LOMBARD
 vˈɛntre > vˈɛ̃ːtre	Western Lombard: development of nasal vowels in closed syllables
-vˈɛ̃ːtre		Final form
+vˈɛ̃ːtre > ʋˈɛ̃ːtre	/v/ > /ʋ/
+ʋˈɛ̃ːtre		Final form
 
 "WIND": /wˈɛntʊ̃ː/ <ventum>
-	>Lombard: */vˈɛ̃ːt/ - /vˈẽːt/ <vent>
+	>Lombard: */ʋˈɛ̃ːt/ - /ʋˈẽːt/ <vent>
 wˈɛntʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
@@ -2169,10 +2248,11 @@ STAGE 4: GALLO-ROMANCE
 vˈɛnto > vˈɛnt	Loss of final unstressed vowels except /a/
 STAGE 5: LOMBARD
 vˈɛnt > vˈɛ̃ːt	Western Lombard: development of nasal vowels in closed syllables
-vˈɛ̃ːt		Final form
+vˈɛ̃ːt > ʋˈɛ̃ːt	/v/ > /ʋ/
+ʋˈɛ̃ːt		Final form
 
 "WORM": /wˈɛrmɛ̃ː/ <vermem>
-	>Lombard: */vˈɛrm/ - /vˈɛrmẽ/ <vèrmen>
+	>Lombard: */ʋˈɛrm/ - /ʋˈɛrmẽ/ <vèrmen>
 wˈɛrmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2182,10 +2262,12 @@ STAGE 2: CONTINENTAL ROMANCE
 βˈɛrmɛ > vˈɛrmɛ	/β/ > /v/
 STAGE 3: GALLO-ROMANCE
 vˈɛrmɛ > vˈɛrm	Loss of final unstressed vowels except /a/
-vˈɛrm		Final form
+STAGE 4: LOMBARD
+vˈɛrm > ʋˈɛrm	/v/ > /ʋ/
+ʋˈɛrm		Final form
 
 "JOURNEY": /wiˈaːtɪkʊ̃ː/ <viāticum>
-	>Lombard: */viˈaʤʤe/ - /vjˈaʧ/ <viag>
+	>Lombard: */ʋiˈaʤʤe/ - /ʋjˈaʧ/ <viag>
 wiˈaːtɪkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiˈaːtɪkʊ̃ː > wijˈaːtɪkʊ̃ː	Glide insertion to break up word-medial hiatus
@@ -2204,10 +2286,11 @@ vijˈaʤʤo > vijˈaʤʤ	Loss of final unstressed vowels except /a/
 vijˈaʤʤ > vijˈaʤʤe	Resolve word-final clusters by inserting /e/
 STAGE 5: LOMBARD
 vijˈaʤʤe > viˈaʤʤe	/ij/ reduces to /i/
-viˈaʤʤe		Final form
+viˈaʤʤe > ʋiˈaʤʤe	/v/ > /ʋ/
+ʋiˈaʤʤe		Final form
 
 "SEE": /wɪdˈeːrɛ/ <vidēre>
-	>Lombard: */vedˈe/ - /vedˈɛ/ <vedè>
+	>Lombard: */ʋedˈe/ - /ʋedˈɛ/ <vedè>
 wɪdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
@@ -2223,10 +2306,11 @@ STAGE 5: GALLO-ITALIC
 vedˈeːr > vedˈer	Loss of vowel length
 STAGE 6: LOMBARD
 vedˈer > vedˈe	Loss of final /r/
-vedˈe		Final form
+vedˈe > ʋedˈe	/v/ > /ʋ/
+ʋedˈe		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>Lombard: */viˈẽːt/ - /vˈĩːt/ <vint>
+	>Lombard: */ʋiˈẽːt/ - /ʋˈĩːt/ <vint>
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ > /β/
@@ -2243,10 +2327,11 @@ vijˈenti > vijˈent	Loss of final unstressed vowels except /a/
 STAGE 6: LOMBARD
 vijˈent > viˈent	/ij/ reduces to /i/
 viˈent > viˈẽːt	Western Lombard: development of nasal vowels in closed syllables
-viˈẽːt		Final form
+viˈẽːt > ʋiˈẽːt	/v/ > /ʋ/
+ʋiˈẽːt		Final form
 
 "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
-	>Lombard: */vˈerθ/ - /vˈeːrt/ <verd>
+	>Lombard: */ʋˈerθ/ - /ʋˈeːrt/ <verd>
 wˈɪrɪdɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2262,10 +2347,11 @@ STAGE 4: GALLO-ROMANCE
 vˈerðɛ > vˈerð	Loss of final unstressed vowels except /a/
 STAGE 5: LOMBARD
 vˈerð > vˈerθ	Final obstruent devoicing
-vˈerθ		Final form
+vˈerθ > ʋˈerθ	/v/ > /ʋ/
+ʋˈerθ		Final form
 
 "LIFE": /wˈiːtãː/ <vītam>
-	>Lombard: */vˈia/ - /vˈita/ <vita>
+	>Lombard: */ʋˈia/ - /ʋˈita/ <vita>
 wˈiːtãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiːtãː > βˈiːtãː	Pre-vocalic /w/ > /β/
@@ -2280,7 +2366,9 @@ vˈida > vˈiːda	Lengthening of vowels in stressed, open syllables
 STAGE 5: GALLO-ITALIC
 vˈiːda > vˈiːa	Loss of postvocalic /d, ð/
 vˈiːa > vˈia	Loss of vowel length
-vˈia		Final form
+STAGE 6: LOMBARD
+vˈia > ʋˈia	/v/ > /ʋ/
+ʋˈia		Final form
 
 "BURN": /brʊsiˈaːrɛ/ <*brusiāre>
 	>Lombard: /bryzˈa/ <brüsà> (12 changes)
@@ -2306,35 +2394,8 @@ STAGE 7: LOMBARD
 bryzˈar > bryzˈa	Loss of final /r/
 bryzˈa		Final form
 
-"ICE": /ɡɫˈakiʊ̃ː/ <*glacium>
-	>Lombard: /ʤˈas/ <giaz> (16 changes)
-ɡɫˈakiʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡɫˈakiʊ̃ː > ɡlˈakiʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-ɡlˈakiʊ̃ː > ɡlˈakjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-ɡlˈakjʊ̃ː > ɡlˈakjʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-ɡlˈakjʊ > ɡʎˈakjʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-WESTERN ROMANCE
-ɡʎˈakjʊ > ɡʎˈakʲjʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 4: WESTERN ROMANCE
-ɡʎˈakʲjʊ > ɡʎˈakʲjo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-ɡʎˈakʲjo > ɡʎˈaʦʲo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-STAGE 5: GALLO-ROMANCE
-ɡʎˈaʦʲo > ɡʎˈaːʦʲo	Lengthening of vowels in stressed, open syllables
-ɡʎˈaːʦʲo > ɡʎˈaːʣʲo	/ʦ/ > /ʣ/ intervocalically
-ɡʎˈaːʣʲo > ɡʎˈaːʣʲ	Loss of final unstressed vowels except /a/
-STAGE 6: GALLO-ITALIC
-ɡʎˈaːʣʲ > ɡjˈaːʣʲ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-ɡjˈaːʣʲ > ʤˈaːʣʲ	/k, ɡ/ > /ʧ, ʤ/ before front vowels
-ʤˈaːʣʲ > ʤˈaːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
-ʤˈaːʒ > ʤˈaʒ	Loss of vowel length
-STAGE 7: LOMBARD-PIEDMONTESE
-ʤˈaʒ > ʤˈas	/ʒ/ > /s/
-ʤˈas		Final form
-
 "WINTER": /ĩːvˈɛrnʊ̃ː/ <*invernum>
-	>Lombard: /ĩvˈɛrn/ <invern> (7 changes)
+	>Lombard: /ĩʋˈɛrn/ <invern> (8 changes)
 ĩːvˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ĩːvˈɛrnʊ̃ː > ĩvˈɛrnʊ̃ː	Loss of vowel length distinctions
@@ -2345,7 +2406,8 @@ STAGE 3: GALLO-ROMANCE
 invˈɛrno > invˈɛrn	Loss of final unstressed vowels except /a/
 STAGE 4: LOMBARD
 invˈɛrn > ĩvˈɛrn	Western Lombard: development of nasal vowels in closed syllables
-ĩvˈɛrn		Final form
+ĩvˈɛrn > ĩʋˈɛrn	/v/ > /ʋ/
+ĩʋˈɛrn		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
 	>Lombard: /mˈel/ <mél> (7 changes)
@@ -2583,7 +2645,7 @@ bˈun > bˈũː	Western Lombard: development of nasal vowels in closed syllable
 bˈũː		Final form
 
 "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
-	>Lombard: /kavˈal/ <caval> (8 changes)
+	>Lombard: /kaʋˈal/ <caval> (9 changes)
 kabˈalʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -2597,7 +2659,9 @@ STAGE 4: GALLO-ITALIC
 kaβˈall > kavˈall	/β/ > /v/
 STAGE 5: LOMBARD-PIEDMONTESE
 kavˈall > kavˈal	Degemination of consonants
-kavˈal		Final form
+STAGE 6: LOMBARD
+kavˈal > kaʋˈal	/v/ > /ʋ/
+kaʋˈal		Final form
 
 "CHANGE": /kambiˈaːrɛ/ <cambiāre>
 	>Lombard: /kãbjˈa/ <cambià> (9 changes)
@@ -3137,7 +3201,7 @@ lˈaɡ > lˈak	Final obstruent devoicing
 lˈak		Final form
 
 "CARRY": /ɫɛwˈaːrɛ/ <levāre>
-	>Lombard: /levˈa/ <levà> (9 changes)
+	>Lombard: /leʋˈa/ <levà> (10 changes)
 ɫɛwˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
@@ -3153,7 +3217,8 @@ lɛvˈaːr > levˈaːr	Unstressed /ɛ, ɔ/ > /e, o/
 levˈaːr > levˈar	Loss of vowel length
 STAGE 5: LOMBARD
 levˈar > levˈa	Loss of final /r/
-levˈa		Final form
+levˈa > leʋˈa	/v/ > /ʋ/
+leʋˈa		Final form
 
 "WOOD": /lˈɪɡnãː/ <lignam>
 	>Lombard: /lˈeɲa/ <légna> (7 changes)
@@ -3458,28 +3523,6 @@ STAGE 4: LOMBARD-PIEDMONTESE
 ˈɔss > ˈɔs	Degemination of consonants
 ˈɔs		Final form
 
-"PALACE": /paɫˈatiʊ̃ː/ <palātium>
-	>Lombard: /palˈas/ <palaz> (13 changes)
-paɫˈatiʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-paɫˈatiʊ̃ː > palˈatiʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-palˈatiʊ̃ː > palˈatjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-palˈatjʊ̃ː > palˈatʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-palˈatʲʊ̃ː > palˈatʲʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-palˈatʲʊ > palˈatʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-palˈatʲo > palˈaːtʲo	Lengthening of vowels in stressed, open syllables
-palˈaːtʲo > palˈaːʦʲo	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
-palˈaːʦʲo > palˈaːʣʲo	/ʦ/ > /ʣ/ intervocalically
-palˈaːʣʲo > palˈaːʣʲ	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-ITALIC
-palˈaːʣʲ > palˈaːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
-palˈaːʒ > palˈaʒ	Loss of vowel length
-STAGE 5: LOMBARD-PIEDMONTESE
-palˈaʒ > palˈas	/ʒ/ > /s/
-palˈas		Final form
-
 "BREAD": /pˈaːnɛ̃ː/ <pānem>
 	>Lombard: /pˈãː/ <pan> (6 changes)
 pˈaːnɛ̃ː		Etymon
@@ -3586,28 +3629,6 @@ pˈoŋt > pˈuŋt	/(w)o/ fronted to /u/ before nasals
 STAGE 5: LOMBARD
 pˈuŋt > pˈũːt	Western Lombard: development of nasal vowels in closed syllables
 pˈũːt		Final form
-
-"WELL": /pˈʊteʊ̃ː/ <puteum>
-	>Lombard: /pˈus/ <poz> (13 changes)
-pˈʊteʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊteʊ̃ː > pˈʊtjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-pˈʊtjʊ̃ː > pˈʊtʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-pˈʊtʲʊ̃ː > pˈʊtʲʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-pˈʊtʲʊ > pˈotʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-pˈotʲo > pˈoːtʲo	Lengthening of vowels in stressed, open syllables
-pˈoːtʲo > pˈoːʦʲo	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
-pˈoːʦʲo > pˈoːʣʲo	/ʦ/ > /ʣ/ intervocalically
-pˈoːʣʲo > pˈoːʣʲ	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-ITALIC
-pˈoːʣʲ > pˈoːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
-pˈoːʒ > pˈoʒ	Loss of vowel length
-STAGE 5: LOMBARD-PIEDMONTESE
-pˈoʒ > pˈuʒ	/o/ fronted to /u/ before palatals
-pˈuʒ > pˈus	/ʒ/ > /s/
-pˈus		Final form
 
 "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
 	>Lombard: /ʧˈĩːk/ <cinch> (9 changes)
@@ -3758,7 +3779,7 @@ STAGE 4: GALLO-ITALIC
 ˈurs		Final form
 
 "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
-	>Lombard: /vˈeʧ/ <vecc> (19 changes)
+	>Lombard: /ʋˈeʧ/ <vecc> (20 changes)
 wˈɛtʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
@@ -3785,10 +3806,11 @@ vˈeʎ > vˈej	/ʎ/ merged with /j/
 STAGE 7: LOMBARD
 vˈej > vˈeʤ	/ʎ/ > /j/ > /ʤ/
 vˈeʤ > vˈeʧ	Final obstruent devoicing
-vˈeʧ		Final form
+vˈeʧ > ʋˈeʧ	/v/ > /ʋ/
+ʋˈeʧ		Final form
 
 "ROAD": /wˈiãː/ <viam>
-	>Lombard: /vˈia/ <via> (6 changes)
+	>Lombard: /ʋˈia/ <via> (7 changes)
 wˈiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiãː > βˈiãː	Pre-vocalic /w/ > /β/
@@ -3800,10 +3822,12 @@ STAGE 3: GALLO-ROMANCE
 vˈia > vˈiːa	Lengthening of vowels in stressed, open syllables
 STAGE 4: GALLO-ITALIC
 vˈiːa > vˈia	Loss of vowel length
-vˈia		Final form
+STAGE 5: LOMBARD
+vˈia > ʋˈia	/v/ > /ʋ/
+ʋˈia		Final form
 
 "WINE": /wˈiːnʊ̃ː/ <vīnum>
-	>Lombard: /vˈĩː/ <vin> (10 changes)
+	>Lombard: /ʋˈĩː/ <vin> (11 changes)
 wˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -3820,10 +3844,11 @@ STAGE 5: GALLO-ITALIC
 vˈiːn > vˈin	Loss of vowel length
 STAGE 6: LOMBARD
 vˈin > vˈĩː	Western Lombard: development of nasal vowels in closed syllables
-vˈĩː		Final form
+vˈĩː > ʋˈĩː	/v/ > /ʋ/
+ʋˈĩː		Final form
 
 "CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
-	>Lombard: /vedˈɛl/ <vedèl> (10 changes)
+	>Lombard: /ʋedˈɛl/ <vedèl> (11 changes)
 wɪtˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ > /β/
@@ -3838,10 +3863,12 @@ STAGE 4: GALLO-ROMANCE
 vedˈɛllo > vedˈɛll	Loss of final unstressed vowels except /a/
 STAGE 5: LOMBARD-PIEDMONTESE
 vedˈɛll > vedˈɛl	Degemination of consonants
-vedˈɛl		Final form
+STAGE 6: LOMBARD
+vedˈɛl > ʋedˈɛl	/v/ > /ʋ/
+ʋedˈɛl		Final form
 
 "VOICE": /wˈoːkɛ̃ː/ <vōcem>
-	>Lombard: /vˈus/ <vos> (13 changes)
+	>Lombard: /ʋˈus/ <vos> (14 changes)
 wˈoːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
@@ -3863,4 +3890,6 @@ vˈoːʒ > vˈoʒ	Loss of vowel length
 STAGE 7: LOMBARD-PIEDMONTESE
 vˈoʒ > vˈuʒ	/o/ fronted to /u/ before palatals
 vˈuʒ > vˈus	/ʒ/ > /s/
-vˈus		Final form
+STAGE 8: LOMBARD
+vˈus > ʋˈus	/v/ > /ʋ/
+ʋˈus		Final form

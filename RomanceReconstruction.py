@@ -2517,10 +2517,13 @@ def GalloItalic2Emilian(word, **kwargs):
     # Stressed vowel changes before nasal coda
     # e > æ, i > e, u > o > ʌ
     word.multisub(
-        patterns=[r'ˈe(?=[nɲŋ])', r'ˈi(?=[nɲŋ])', r'ˈu(?=[nɲŋ])', rf'ˈo(?=[nɲŋ]([{vowels}]|$))'],
+        patterns=[r'ˈe(?=ː?[nɲŋ])', r'ˈi(?=ː?[nɲŋ])', r'ˈu(?=ː?[nɲŋ])', rf'ˈo(?=ː?[nɲŋ]([{vowels}]|$))'],
         repls=[r'ˈæ', r'ˈe', r'ˈo', r'ˈʌ'],
         description='Stressed vowel changes before nasal'
     )
+    
+    # Stressed /ˈe/ > /ˈaj/ before /l, r/
+    word.sub('ˈe(?=ː?[rl])', 'ˈaj', description='Stressed /ˈe/ > /ˈaj/ before /l, r/')
     
     return word
 

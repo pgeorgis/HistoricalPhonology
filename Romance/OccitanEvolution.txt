@@ -1,4 +1,4 @@
-Occitan: 64.9% [194/299] (average 6.5 changes)
+Occitan: 65.0% [195/300] (average 6.5 changes)
 
 Occitan phones: 30 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɣ, ɥ, ɲ, ɾ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ, ˈn, β
@@ -3788,6 +3788,27 @@ mˈɛʤ > mˈɛʧ	Final obstruent devoicing
 STAGE 5: OCCITAN
 mˈɛʧ > mjˈɛʧ	Diphthongization of stressed vowels before palatals
 mjˈɛʧ		Final form
+
+"BETTER": /mɛlʲiˈoːrɛ̃ː/ <meliōrem>
+	>Occitan: /meʎˈu/ <melhor> (13 changes)
+mɛlʲiˈoːrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mɛlʲiˈoːrɛ̃ː > mɛlʲiˈorɛ̃	Loss of vowel length distinctions
+mɛlʲiˈorɛ̃ > mɛliˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mɛliˈorɛ̃ > mɛljˈorɛ̃	Diphthongization: /IV, EV/ > /jV/
+mɛljˈorɛ̃ > mɛʎˈorɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mɛʎˈorɛ̃ > mɛʎˈorɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+mɛʎˈorɛ > mɛʎˈoːrɛ	Lengthening of vowels in stressed, open syllables
+mɛʎˈoːrɛ > mɛʎˈoːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+mɛʎˈoːr > mɛʎˈor	Loss of Gallo-Romance vowel length
+mɛʎˈor > mɛʎˈor	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: OCCITAN
+mɛʎˈor > mɛʎˈur	/o/ > /u/ except before nasals
+mɛʎˈur > mɛʎˈu	Deletion of certain word-final consonants
+mɛʎˈu > meʎˈu	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+meʎˈu		Final form
 
 "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
 	>Occitan: /mˈil/ <mil> (4 changes)

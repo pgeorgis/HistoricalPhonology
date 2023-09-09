@@ -2494,6 +2494,10 @@ def LdPd2Lombard(word, **kwargs):
 
 def GalloItalic2Emilian(word, **kwargs):
     word.set_stage('Emilian')
+
+    # /n/ > /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or stressed vowel
+    word.sub_syl(r'([^r])n(?![fvˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ > /ŋ/ in syllable coda')
+
     
     return word
 

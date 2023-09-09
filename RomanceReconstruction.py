@@ -2501,8 +2501,14 @@ def GalloItalic2Emilian(word, **kwargs):
     # /n/ > /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or stressed vowel
     word.sub_syl(r'([^r])n(?![fvˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ > /ŋ/ in syllable coda')
 
+    # /ɔ, ɛ/ lengthen before single /r/
+    word.sub(r'([ɔɛ])(?=r([^r]|$))', r'\1ː', description='/ɔ, ɛ/ lengthen before /r/')
+
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'ʦʲ'], description='Degemination of consonants')
+
+    # /ʎ/ merged with /j/
+    word.sub('ʎ', 'j', description='/ʎ/ merged with /j/')
 
     # Loss of palatalization
     word.sub('ʲ', '', description='Loss of palatalization')
@@ -2525,8 +2531,16 @@ def GalloItalic2Emilian(word, **kwargs):
         description='Stressed vowel changes before nasal'
     )
     
-    # Stressed /ˈe/ > /ˈaj/ before /l, r/
+    # Stressed /ˈe, ˈo/ > /ˈaj, ˈʌu̯/ before /l, r/
     word.sub('ˈe(?=ː?[rl])', 'ˈaj', description='Stressed /ˈe/ > /ˈaj/ before /l, r/')
+    word.sub('ˈo(?=ː?[rl])', 'ˈʌu̯', description='Stressed /ˈo/ > /ˈʌu̯/ before /l, r/')
+    
+    # Stressed short /ˈa/ > /ˈɛ/ post-velar and before /r/, unless followed by nasal
+    word.sub(r'ˈa(?![ːjmnɲŋ])', 'ˈɛ', description='Stressed /ˈa/ > /ˈɛ/')
+    #word.sub(r'(?<=[kɡ])ˈa(?!ː?[mnɲŋ])', 'ˈɛ', description='Stressed /ˈa/ > /ˈɛ/ post-velar')
+    
+    # Resolution of illegal consonant clusters
+    word.sub(r'r([mn])$', r're\1', description='Resolution of illegal consonant clusters')
     
     return word
 

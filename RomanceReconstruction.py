@@ -2341,6 +2341,9 @@ def GalloItalic(word, **kwargs):
         description='/k, ɡ/ > /ʧ, ʤ/ before front vowels'
     )
 
+    # /b/ > /v/ postvocalically
+    word.sub('(?<=[aeɛəioɔujwː])b(?!l)', 'v', description='/b/ > /v/ postvocalically')
+
     # Loss of post-vocalic /d, ð/
     word.sub(r'([aeɛioɔøuy]ː?)[ðd](?!ˈ)', r'\1', description='Loss of postvocalic /d, ð/')
 
@@ -2573,11 +2576,11 @@ def GalloItalic2Ligurian(word, **kwargs):
     # Most single consonants geminated intervocalically following short stressed vowel (not /z, ʒ, r/)
     # word.sub(r'(ˈ[aeɛəioɔøuy])([pbtdkɡʤsʃlʎmɲ])([aeɛəioɔøuy])', r'\1\2\2\3', description='Most single consonants geminated intervocalically following short stressed vowel')    
 
-    # Palatalization of labials: /pj, bj, fj/ > /ʧ, ʤ, ʃ/
+    # Palatalization of labials: /pj, bj~vj, fj/ > /ʧ, ʤ, ʃ/
     word.multisub(
-        patterns=['p[jʲ]', 'b[jʲ]', 'f[jʲ]'],
+        patterns=['p[jʲ]', '[bv][jʲ]', 'f[jʲ]'],
         repls=['ʧ', 'ʤ', 'ʃ'],
-        description='Palatalization of labials: /pj, bj, fj/ > /ʧ, ʤ, ʃ/'
+        description='Palatalization of labials: /pj, bj~vj, fj/ > /ʧ, ʤ, ʃ/'
     )
 
     # /ʎ/ > /ʤ/ (shared with Lombard)
@@ -2661,6 +2664,9 @@ def WRomance2Venetian(word, **kwargs):
 
     # Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 's', 'z', 'm', 'n', 'l', 'r'], description='De-geminate consonants')
+
+    # /b/ > /v/ postvocalically
+    word.sub('(?<=[aeɛəioɔujwː])b(?!l)', 'v', description='/b/ > /v/ postvocalically')
 
     # /ɛ, ɔ/ > /e, o/ in unstressed syllables
     word.multisub(

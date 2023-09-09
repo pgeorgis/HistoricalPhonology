@@ -2498,6 +2498,29 @@ def GalloItalic2Emilian(word, **kwargs):
     # /n/ > /ŋ/ in syllable coda, unless preceded by /r/ or followed by labiodental or stressed vowel
     word.sub_syl(r'([^r])n(?![fvˈ])', r'\1ŋ', syl_type='CLOSED', use_context=True, description='/n/ > /ŋ/ in syllable coda')
 
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'ʦʲ'], description='Degemination of consonants')
+
+    # Loss of palatalization
+    word.sub('ʲ', '', description='Loss of palatalization')
+    
+    # Loss of pretonic /e/ (others?)
+    word.sub('(?!^)e(?=.*ˈ)', '', description='Loss of pretonic /e/')
+    
+    # /ʦ, ʣ/ > /θ, ð/
+    word.multisub(
+        patterns=['ʦ', 'ʣ'],
+        repls=['θ', 'ð'],
+        description='/ʦ, ʣ/ > /θ, ð/'
+    )
+    
+    # Stressed vowel changes before nasal coda
+    # e > æ, i > e, u > o > ʌ
+    word.multisub(
+        patterns=[r'ˈe(?=[nɲŋ])', r'ˈi(?=[nɲŋ])', r'ˈu(?=[nɲŋ])', rf'ˈo(?=[nɲŋ]([{vowels}]|$))'],
+        repls=[r'ˈæ', r'ˈe', r'ˈo', r'ˈʌ'],
+        description='Stressed vowel changes before nasal'
+    )
     
     return word
 

@@ -1314,6 +1314,12 @@ def toScots(word, pos='', regions=[], **kwargs):
     
     # Short /a/ merged with /ɑ/
     word.sub(r'a(?!ː)', 'ɑ', description='Short /a/ merged with /ɑ/')
+    
+    # /l/ > /w/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}].*)l(?=[^ˈ{vowels}])', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
+
+    # /ow/ > /ʌʉ̯/
+    word.sub('ow', 'ʌʉ̯')
 
     return word
 

@@ -1,8 +1,8 @@
-Danish: 41.3% [78/189] (average 8.1 changes)
+Danish: 42.9% [81/189] (average 8.1 changes)
 
-Danish phones: 29 consonants, 46 vowels
+Danish phones: 29 consonants, 43 vowels
 Consonants: b̥, d̥, f, h, j, jˀ, k, kʰ, l, lˀ, m, mˀ, n, nˀ, n̩, p, s, t, v, w, wˀ, ð̞ˠ, ŋ, ŋˀ, ɡ̊, ʁ, ʋ, ʦʰ, ʨ
-Vowels: e, i, ɐ, ɐˀ, ə, ɛ, ɪ, ˈa, ˈaː, ˈe, ˈeˀ, ˈeː, ˈi, ˈiˀ, ˈiː, ˈo, ˈoˀ, ˈoː, ˈu, ˈuˀ, ˈuː, ˈy, ˈyˀ, ˈyː, ˈæ, ˈæˀ, ˈø, ˈøː, ˈœ, ˈœˀ, ˈɑ, ˈɑˀ, ˈɑː, ˈɒ, ˈɒˀ, ˈɒː, ˈɔ, ˈɔˀ, ˈɔː, ˈɛ, ˈɛˀ, ˈɛː, ˈɪ, ˈɪˀ, ˈʌ, ˈʌˀ
+Vowels: e, i, ɐ, ɐˀ, ə, ɛ, ˈa, ˈaː, ˈe, ˈeˀ, ˈeː, ˈi, ˈiˀ, ˈiː, ˈo, ˈoˀ, ˈoː, ˈu, ˈuˀ, ˈuː, ˈy, ˈyˀ, ˈyː, ˈæ, ˈæˀ, ˈø, ˈøː, ˈœ, ˈœˀ, ˈɑ, ˈɑˀ, ˈɑː, ˈɒ, ˈɒˀ, ˈɒː, ˈɔ, ˈɔˀ, ˈɔː, ˈɛ, ˈɛˀ, ˈɛː, ˈʌ, ˈʌˀ
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Danish: */ˈatəu̯/ - /ˈoːtə/ <otte>
@@ -18,6 +18,24 @@ STAGE 3: OLD DANISH
 ˈattou̯ > ˈatou̯	Loss of gemination
 ˈatou̯ > ˈatəu̯	Unstressed vowels reduced to schwa
 ˈatəu̯		Final form
+
+"oak": /ˈɑi̯ks/ <aiks>
+	>Danish: */ˈɑˀj/ - /ˈeˀj/ <eg>
+ˈɑi̯ks		Etymon
+STAGE 1: PROTO-NORSE
+ˈɑi̯ks > ˈɑi̯kʀ	/z/ > /ʀ/
+ˈɑi̯kʀ > ˈɑi̯k	Feminine nouns lose inflectional /-ʀ/
+STAGE 2: OLD NORSE
+ˈɑi̯k > ˈɛi̯k	/ɑi̯/ > /ɛi̯/
+STAGE 3: OLD EAST NORSE
+ˈɛi̯k > ˈeːk	Monophthongization: /ɛi̯/ > /eː/
+STAGE 4: OLD DANISH
+ˈeːk > ˈeːɡ	Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɡ, ʣ, j~w/
+ˈeːɡ > ˈeːj	Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/
+ˈeːj > ˈeˀj	Heavy stressed syllables develop stød
+STAGE 5: MODERN DANISH
+ˈeˀj > ˈɑˀj	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
+ˈɑˀj		Final form
 
 "fire": /ˈɑi̯liðɑz/ <ailidaz>
 	>Danish: */ˈɛlˀ/ - /ˈilˀ/ <ild>
@@ -38,20 +56,6 @@ STAGE 5: OLD DANISH
 STAGE 6: MODERN DANISH
 ˈelˀ > ˈɛlˀ	Danish vowel reduction
 ˈɛlˀ		Final form
-
-"egg": /ˈɑjjɑ̃/ <ajją>
-	>Danish: */ˈɛɡ̊/ - /ˈeˀɡ̊/ <æg>
-ˈɑjjɑ̃		Etymon
-STAGE 1: PROTO-NORSE
-ˈɑjjɑ̃ > ˈɑjj	Loss of /-(j)ɑ̃/ suffix
-ˈɑjj > ˈɛjj	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
-STAGE 2: OLD NORSE
-ˈɛjj > ˈɛɡɡ	Holtzmann's Law: /jj, ww/ > /ɡɡ(j), ɡɡv/
-STAGE 3: OLD DANISH
-ˈɛɡɡ > ˈɛɡ	Loss of gemination
-STAGE 4: MODERN DANISH
-ˈɛɡ > ˈɛɡ̊	Voicing distinction lost on stops
-ˈɛɡ̊		Final form
 
 "all": /ˈɑllɑz/ <allaz>
 	>Danish: */ˈalˀ/ - /ˈal/ <al>
@@ -112,7 +116,7 @@ STAGE 4: OLD DANISH
 ˈøːsə		Final form
 
 "better": /bˈɑtizɔːː/ <batizô>
-	>Danish: */b̥ˈɛˀð̞ˠʁə/ - /b̥ˈɪð̞ˠʁə/ <bedre>
+	>Danish: */b̥ˈeˀð̞ˠʁə/ - /b̥ˈeð̞ˠʁə/ <bedre>
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -134,7 +138,8 @@ bˈɛˀð̞ˠra > bˈɛˀð̞ˠrə	Unstressed vowels reduced to schwa
 STAGE 5: MODERN DANISH
 bˈɛˀð̞ˠrə > b̥ˈɛˀð̞ˠrə	Voicing distinction lost on stops
 b̥ˈɛˀð̞ˠrə > b̥ˈɛˀð̞ˠʁə	skarre-R: /r/ > /ʁ/
-b̥ˈɛˀð̞ˠʁə		Final form
+b̥ˈɛˀð̞ˠʁə > b̥ˈeˀð̞ˠʁə	Danish vowel reduction
+b̥ˈeˀð̞ˠʁə		Final form
 
 "bath": /bˈɑθɑ̃/ <baþą>
 	>Danish: */b̥ˈaˀð̞ˠ/ - /b̥ˈað̞ˠ/ <bad>
@@ -288,7 +293,7 @@ b̥rˈyˀjə > b̥ʁˈyˀjə	skarre-R: /r/ > /ʁ/
 b̥ʁˈyˀjə		Final form
 
 "daughter": /dˈuxtɛːr/ <duhtēr>
-	>Danish: */d̥ˈotʁ/ - /d̥ˈɛtɐ/ <datter>
+	>Danish: */d̥ˈotˀʁ/ - /d̥ˈɛtɐ/ <datter>
 dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -302,10 +307,11 @@ STAGE 4: OLD EAST NORSE
 dˈottir > dˈottr	Most short unstressed vowels are lost
 STAGE 5: OLD DANISH
 dˈottr > dˈotr	Loss of gemination
+dˈotr > dˈotˀr	Heavy stressed syllables develop stød
 STAGE 6: MODERN DANISH
-dˈotr > d̥ˈotr	Voicing distinction lost on stops
-d̥ˈotr > d̥ˈotʁ	skarre-R: /r/ > /ʁ/
-d̥ˈotʁ		Final form
+dˈotˀr > d̥ˈotˀr	Voicing distinction lost on stops
+d̥ˈotˀr > d̥ˈotˀʁ	skarre-R: /r/ > /ʁ/
+d̥ˈotˀʁ		Final form
 
 "dwarf": /dwˈerɣɑz/ <dwergaz>
 	>Danish: */d̥ʋˈɛɐˀ/ - /d̥ʋˈæɐˀw/ <dværg>
@@ -340,7 +346,8 @@ STAGE 2: OLD DANISH
 ˈɛːɡ > ˈɛːj	Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/
 ˈɛːj > ˈɛˀj	Heavy stressed syllables develop stød
 STAGE 3: MODERN DANISH
-ˈɛˀj > ˈɑˀj	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
+ˈɛˀj > ˈeˀj	Danish vowel reduction
+ˈeˀj > ˈɑˀj	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
 ˈɑˀj		Final form
 
 "earth": /ˈerθɔː/ <erþō>
@@ -468,7 +475,7 @@ fjˈɔð̞ˠˀʁ > fjˈʌð̞ˠˀʁ	Danish vowel reduction
 fjˈʌð̞ˠˀʁ		Final form
 
 "finger": /ɸˈiŋɡrɑz/ <fingraz>
-	>Danish: */fˈeŋɡ̊ʁə/ - /fˈɪŋˀɐ/ <finger>
+	>Danish: */fˈeŋɡ̊ʁə/ - /fˈeŋˀɐ/ <finger>
 ɸˈiŋɡrɑz		Etymon
 STAGE 1: PROTO-NORSE
 ɸˈiŋɡrɑz > ɸˈiŋɡrɑʀ	/z/ > /ʀ/
@@ -483,19 +490,6 @@ fˈiŋɡrə > fˈiŋɡ̊rə	Voicing distinction lost on stops
 fˈiŋɡ̊rə > fˈiŋɡ̊ʁə	skarre-R: /r/ > /ʁ/
 fˈiŋɡ̊ʁə > fˈeŋɡ̊ʁə	Danish vowel reduction
 fˈeŋɡ̊ʁə		Final form
-
-"fish": /ɸˈiskɑz/ <fiskaz>
-	>Danish: */fˈesk/ - /fˈɪsk/ <fisk>
-ɸˈiskɑz		Etymon
-STAGE 1: PROTO-NORSE
-ɸˈiskɑz > ɸˈiskɑʀ	/z/ > /ʀ/
-ɸˈiskɑʀ > fˈiskɑʀ	/ɸ, β/ > /f, v/
-STAGE 2: OLD EAST NORSE
-fˈiskɑʀ > fˈiskʀ	Most short unstressed vowels are lost
-fˈiskʀ > fˈisk	Loss of inflectional /ʀ/
-STAGE 3: MODERN DANISH
-fˈisk > fˈesk	Danish vowel reduction
-fˈesk		Final form
 
 "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
 	>Danish: */flˈyːjə/ - /flˈyːʋə/ <flyve>
@@ -556,7 +550,7 @@ fˈylɡəjə > fˈylɡ̊əjə	Voicing distinction lost on stops
 fˈylɡ̊əjə		Final form
 
 "give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Danish: */ɡ̊jˈaːwə/ - /ɡ̊ˈiː/ <give>
+	>Danish: */ɡ̊jˈaːwə/ - /ɡ̊ˈiˀ/ <give>
 ɣˈeβɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɣˈeβɑnɑ̃ > ɣˈevɑnɑ̃	/ɸ, β/ > /f, v/
@@ -599,7 +593,7 @@ STAGE 6: MODERN DANISH
 ɡ̊jˈʌlˀʋ		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Danish: */ɡ̊ʁˈaˀs/ - /ɡ̊ʁˈɛs/ <græs>
+	>Danish: */ɡ̊ʁˈaˀs/ - /ɡ̊ʁˈas/ <græs>
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-(j)ɑ̃/ suffix
@@ -658,7 +652,7 @@ hˈeːləw > hˈɛːləw	Danish vowel reduction
 hˈɛːləw		Final form
 
 "home": /xˈɑi̯mɑz/ <haimaz>
-	>Danish: */hˈeˀm/ - /jˈɪˀm/ <hjem>
+	>Danish: */hˈeˀm/ - /jˈɛˀm/ <hjem>
 xˈɑi̯mɑz		Etymon
 STAGE 1: PROTO-NORSE
 xˈɑi̯mɑz > hˈɑi̯mɑz	/x/ > /h/
@@ -749,7 +743,7 @@ rˈos > ʁˈos	skarre-R: /r/ > /ʁ/
 ʁˈos		Final form
 
 "honey": /xˈunɑŋɡɑ̃/ <hunangą>
-	>Danish: */hˈoːnəŋɡ̊/ - /hˈʌnɪŋ/ <honning>
+	>Danish: */hˈoːnəŋɡ̊/ - /hˈʌneŋ/ <honning>
 xˈunɑŋɡɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑŋɡɑ̃ > xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -824,7 +818,7 @@ vˈyːl > ʋˈyːl	/v/ weakens to /ʋ/
 ʋˈyˀl		Final form
 
 "in": /ˈin/ <in>
-	>Danish: */ˈiˀn/ - /ˈiː/ <i>
+	>Danish: */ˈiˀn/ - /ˈiˀ/ <i>
 ˈin		Etymon
 STAGE 1: OLD EAST NORSE
 ˈin > ˈiːn	Lengthening of stressed short vowels in closed syllables with a single consonant coda
@@ -1189,7 +1183,8 @@ sˈɛːjja > sˈɛˀjja	Heavy stressed syllables develop stød
 sˈɛˀjja > sˈɛˀja	Loss of gemination
 sˈɛˀja > sˈɛˀjə	Unstressed vowels reduced to schwa
 STAGE 5: MODERN DANISH
-sˈɛˀjə > sˈɑˀjə	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
+sˈɛˀjə > sˈeˀjə	Danish vowel reduction
+sˈeˀjə > sˈɑˀjə	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
 sˈɑˀjə		Final form
 
 "salt": /sˈɑltɑ̃/ <saltą>
@@ -1623,23 +1618,6 @@ STAGE 5: MODERN DANISH
 ʋˈɔtˀn > ʋˈʌtˀn	Danish vowel reduction
 ʋˈʌtˀn		Final form
 
-"wind": /wˈindɑz/ <windaz>
-	>Danish: */ʋˈenˀ/ - /ʋˈɪnˀ/ <vind>
-wˈindɑz		Etymon
-STAGE 1: PROTO-NORSE
-wˈindɑz > wˈindɑʀ	/z/ > /ʀ/
-STAGE 2: OLD EAST NORSE
-wˈindɑʀ > wˈindʀ	Most short unstressed vowels are lost
-wˈindʀ > vˈindʀ	/w/ > /v/ in syllable onset
-vˈindʀ > vˈind	Loss of inflectional /ʀ/
-STAGE 3: OLD DANISH
-vˈind > ʋˈind	/v/ weakens to /ʋ/
-ʋˈind > ʋˈinˀd	Heavy stressed syllables develop stød
-ʋˈinˀd > ʋˈinˀ	Loss of voiced plosives or fricatives in post-stød complex coda
-STAGE 4: MODERN DANISH
-ʋˈinˀ > ʋˈenˀ	Danish vowel reduction
-ʋˈenˀ		Final form
-
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
 	>Danish: */ˈyːskəjə/ - /ˈœnskə/ <ønske>
 wˈunskijɑnɑ̃		Etymon
@@ -1876,20 +1854,6 @@ frˈiːjənd > frˈiːjənd̥	Voicing distinction lost on stops
 frˈiːjənd̥ > fʁˈiːjənd̥	skarre-R: /r/ > /ʁ/
 fʁˈiːjənd̥		Final form
 
-"fresh": /ɸrˈiskɑz/ <friskaz>
-	>Danish: */fʁˈesk/ - /fʁˈɛsk/ <frisk>
-ɸrˈiskɑz		Etymon
-STAGE 1: PROTO-NORSE
-ɸrˈiskɑz > ɸrˈiskɑʀ	/z/ > /ʀ/
-ɸrˈiskɑʀ > frˈiskɑʀ	/ɸ, β/ > /f, v/
-STAGE 2: OLD EAST NORSE
-frˈiskɑʀ > frˈiskʀ	Most short unstressed vowels are lost
-frˈiskʀ > frˈisk	Loss of inflectional /ʀ/
-STAGE 3: MODERN DANISH
-frˈisk > fʁˈisk	skarre-R: /r/ > /ʁ/
-fʁˈisk > fʁˈesk	Danish vowel reduction
-fʁˈesk		Final form
-
 "woman": /kʷˈenɔ̃ː/ <kwenǭ>
 	>Danish: */kʰʷjˈaːnə/ - /kʰʋˈenə~kʰˈoːnə/ <kvinde~kone>
 kʷˈenɔ̃ː		Etymon
@@ -1943,22 +1907,6 @@ kʰˈirkə > kʰˈiʁkə	skarre-R: /r/ > /ʁ/
 kʰˈiʁkə > kʰˈiɐkə	Postvocalic /ʁ/ is vocalized to /ɐ/
 kʰˈiɐkə		Final form
 
-"oak": /ˈɑi̯ks/ <aiks>
-	>Danish: /ˈeˀj/ <eg> (7 changes)
-ˈɑi̯ks		Etymon
-STAGE 1: PROTO-NORSE
-ˈɑi̯ks > ˈɑi̯kʀ	/z/ > /ʀ/
-ˈɑi̯kʀ > ˈɑi̯k	Feminine nouns lose inflectional /-ʀ/
-STAGE 2: OLD NORSE
-ˈɑi̯k > ˈɛi̯k	/ɑi̯/ > /ɛi̯/
-STAGE 3: OLD EAST NORSE
-ˈɛi̯k > ˈeːk	Monophthongization: /ɛi̯/ > /eː/
-STAGE 4: OLD DANISH
-ˈeːk > ˈeːɡ	Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɡ, ʣ, j~w/
-ˈeːɡ > ˈeːj	Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/
-ˈeːj > ˈeˀj	Heavy stressed syllables develop stød
-ˈeˀj		Final form
-
 "one": /ˈɑi̯nɑz/ <ainaz>
 	>Danish: /ˈeˀn/ <en> (7 changes)
 ˈɑi̯nɑz		Etymon
@@ -1974,6 +1922,23 @@ STAGE 4: OLD DANISH
 ˈeːnn > ˈeˀnn	Heavy stressed syllables develop stød
 ˈeˀnn > ˈeˀn	Loss of gemination
 ˈeˀn		Final form
+
+"egg": /ˈɑjjɑ̃/ <ajją>
+	>Danish: /ˈeˀɡ̊/ <æg> (8 changes)
+ˈɑjjɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ˈɑjjɑ̃ > ˈɑjj	Loss of /-(j)ɑ̃/ suffix
+ˈɑjj > ˈɛjj	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+ˈɛjj > ˈɛɡɡ	Holtzmann's Law: /jj, ww/ > /ɡɡ(j), ɡɡv/
+STAGE 3: OLD DANISH
+ˈɛɡɡ > ˈɛɡ	Loss of voiced plosive geminates
+ˈɛɡ > ˈɛːɡ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
+ˈɛːɡ > ˈɛˀɡ	Heavy stressed syllables develop stød
+STAGE 4: MODERN DANISH
+ˈɛˀɡ > ˈɛˀɡ̊	Voicing distinction lost on stops
+ˈɛˀɡ̊ > ˈeˀɡ̊	Danish vowel reduction
+ˈeˀɡ̊		Final form
 
 "arm": /ˈɑrmɑz/ <armaz>
 	>Danish: /ˈɑˀm/ <arm> (7 changes)
@@ -2274,6 +2239,19 @@ fˈemˀf > fˈemˀ	Loss of voiced plosives or fricatives in post-stød complex c
 STAGE 4: MODERN DANISH
 fˈemˀ > fˈɛmˀ	Danish vowel reduction
 fˈɛmˀ		Final form
+
+"fish": /ɸˈiskɑz/ <fiskaz>
+	>Danish: /fˈesk/ <fisk> (5 changes)
+ɸˈiskɑz		Etymon
+STAGE 1: PROTO-NORSE
+ɸˈiskɑz > ɸˈiskɑʀ	/z/ > /ʀ/
+ɸˈiskɑʀ > fˈiskɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD EAST NORSE
+fˈiskɑʀ > fˈiskʀ	Most short unstressed vowels are lost
+fˈiskʀ > fˈisk	Loss of inflectional /ʀ/
+STAGE 3: MODERN DANISH
+fˈisk > fˈesk	Danish vowel reduction
+fˈesk		Final form
 
 "foot": /ɸˈɔːts/ <fōts>
 	>Danish: /fˈoˀð̞ˠ/ <fod> (8 changes)
@@ -2587,7 +2565,7 @@ STAGE 2: OLD DANISH
 ˈiˀs		Final form
 
 "knee": /knˈewɑ̃/ <knewą>
-	>Danish: /kʰnˈɛˀ/ <knæ> (6 changes)
+	>Danish: /kʰnˈeˀ/ <knæ> (7 changes)
 knˈewɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 knˈewɑ̃ > knˈew	Loss of /-(j)ɑ̃/ suffix
@@ -2598,7 +2576,9 @@ knˈɛː > kʰnˈɛː	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD DANISH
 kʰnˈɛː > kʰnˈɛːi̯	Word final /ɛː/ diphthongizes to /ɛːi̯/
 kʰnˈɛːi̯ > kʰnˈɛˀ	Heavy stressed syllables develop stød
-kʰnˈɛˀ		Final form
+STAGE 4: MODERN DANISH
+kʰnˈɛˀ > kʰnˈeˀ	Danish vowel reduction
+kʰnˈeˀ		Final form
 
 "can": /kˈunnɑnɑ̃/ <kunnaną>
 	>Danish: /kʰˈunə/ <kunne> (6 changes)
@@ -2964,7 +2944,7 @@ tʰˈiˀð̞ˠ > ʦʰˈiˀð̞ˠ	Aspirated /tʰ/ becomes affricated
 ʦʰˈiˀð̞ˠ		Final form
 
 "tree": /trˈewɑ̃/ <trewą>
-	>Danish: /ʦʰʁˈɛˀ/ <træ> (8 changes)
+	>Danish: /ʦʰʁˈeˀ/ <træ> (9 changes)
 trˈewɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 trˈewɑ̃ > trˈew	Loss of /-(j)ɑ̃/ suffix
@@ -2978,7 +2958,8 @@ tʰrˈɛːi̯ > tʰrˈɛˀ	Heavy stressed syllables develop stød
 STAGE 4: MODERN DANISH
 tʰrˈɛˀ > ʦʰrˈɛˀ	Aspirated /tʰ/ becomes affricated
 ʦʰrˈɛˀ > ʦʰʁˈɛˀ	skarre-R: /r/ > /ʁ/
-ʦʰʁˈɛˀ		Final form
+ʦʰʁˈɛˀ > ʦʰʁˈeˀ	Danish vowel reduction
+ʦʰʁˈeˀ		Final form
 
 "warm": /wˈɑrmɑz/ <warmaz>
 	>Danish: /ʋˈɑˀm/ <varm> (9 changes)
@@ -2999,7 +2980,7 @@ STAGE 4: MODERN DANISH
 ʋˈɑˀm		Final form
 
 "way": /wˈeɣɑz/ <wegaz>
-	>Danish: /ʋˈɑˀj/ <vej> (11 changes)
+	>Danish: /ʋˈɑˀj/ <vej> (12 changes)
 wˈeɣɑz		Etymon
 STAGE 1: PROTO-NORSE
 wˈeɣɑz > wˈeɣɑʀ	/z/ > /ʀ/
@@ -3016,8 +2997,26 @@ vˈɛːɡ > ʋˈɛːɡ	/v/ weakens to /ʋ/
 ʋˈɛːɡ > ʋˈɛːj	Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/
 ʋˈɛːj > ʋˈɛˀj	Heavy stressed syllables develop stød
 STAGE 5: MODERN DANISH
-ʋˈɛˀj > ʋˈɑˀj	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
+ʋˈɛˀj > ʋˈeˀj	Danish vowel reduction
+ʋˈeˀj > ʋˈɑˀj	Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/
 ʋˈɑˀj		Final form
+
+"wind": /wˈindɑz/ <windaz>
+	>Danish: /ʋˈenˀ/ <vind> (8 changes)
+wˈindɑz		Etymon
+STAGE 1: PROTO-NORSE
+wˈindɑz > wˈindɑʀ	/z/ > /ʀ/
+STAGE 2: OLD EAST NORSE
+wˈindɑʀ > wˈindʀ	Most short unstressed vowels are lost
+wˈindʀ > vˈindʀ	/w/ > /v/ in syllable onset
+vˈindʀ > vˈind	Loss of inflectional /ʀ/
+STAGE 3: OLD DANISH
+vˈind > ʋˈind	/v/ weakens to /ʋ/
+ʋˈind > ʋˈinˀd	Heavy stressed syllables develop stød
+ʋˈinˀd > ʋˈinˀ	Loss of voiced plosives or fricatives in post-stød complex coda
+STAGE 4: MODERN DANISH
+ʋˈinˀ > ʋˈenˀ	Danish vowel reduction
+ʋˈenˀ		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
 	>Danish: /ʋˈiːð̞ˠə/ <vide> (10 changes)
@@ -3191,6 +3190,20 @@ lˈɑnd > lˈand	/ɑ/ fronted to /a/
 lˈand > lˈanˀd	Heavy stressed syllables develop stød
 lˈanˀd > lˈanˀ	Loss of voiced plosives or fricatives in post-stød complex coda
 lˈanˀ		Final form
+
+"fresh": /ɸrˈiskɑz/ <friskaz>
+	>Danish: /fʁˈesk/ <frisk> (6 changes)
+ɸrˈiskɑz		Etymon
+STAGE 1: PROTO-NORSE
+ɸrˈiskɑz > ɸrˈiskɑʀ	/z/ > /ʀ/
+ɸrˈiskɑʀ > frˈiskɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD EAST NORSE
+frˈiskɑʀ > frˈiskʀ	Most short unstressed vowels are lost
+frˈiskʀ > frˈisk	Loss of inflectional /ʀ/
+STAGE 3: MODERN DANISH
+frˈisk > fʁˈisk	skarre-R: /r/ > /ʁ/
+fʁˈisk > fʁˈesk	Danish vowel reduction
+fʁˈesk		Final form
 
 "swine": /swˈiːnɑ̃/ <swīną>
 	>Danish: /sʋˈiˀn/ <svin> (4 changes)

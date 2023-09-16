@@ -460,6 +460,12 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/'
     )
 
+    # Loss of voiced geminates
+    word.sub(fr'([bdɡ])(ˀ)?\1', r'\1\2', description='Loss of voiced plosive geminates')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
     # /ɑ/ fronted to /æ/ before /j/ (unsure)
     word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
 
@@ -471,7 +477,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Long vowel or diphthong with any coda: (C)VVC > (C)VVˀC
     # Any vowel with a complex coda: (C)V(V)CC > (C)V(V)CˀC
     # Short vowel with sonorant coda: (C)VS > (C)VˀS
-    word.multisub(
+    word.set_rule(
         patterns=[
             rf'(ˈ[{vowels}])ː?([{consonants}])(?!\2)([{consonants}])',
             rf'(ˈ[{vowels}])ː([{consonants}])(?!ˀ)',
@@ -500,6 +506,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # Loss of gemination
     word.sub(fr'([{consonants}])(ˀ)?\1', r'\1\2', description='Loss of gemination')
+
+    # Lengthening of stressed short vowels in open syllables
+    #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
 
     # Most unstressed vowels reduced to schwa, 11th to 14th centuries,
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
@@ -536,12 +545,12 @@ def toDanish(word, pos='', regions=[], **kwargs):
     
     # Vowel changes (when?)
     word.multisub(
-        patterns=[r'(?<![rʁˈ])(ˈ)?e(ː)?(?![ˀrʁ])', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
-        repls=[r'\1ɛ\2', 'e', r'œ\1', r'ʌ'],
+        patterns=[r'(?<![rʁˈ])(ˈ)?e(ː)?(?![ˀrʁ])', 'ɛˀ(?!ɐ)', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
+        repls=[r'\1ɛ\2', 'eˀ', 'e', r'œ\1', r'ʌ'],
         description='Danish vowel reduction'
     )
     word.multisub(
-        patterns=[r'ɛ([ːˀ]*)?j', r'[øœɔ](ˀ)?([ː]*)?j'], 
+        patterns=[r'[ɛe]([ːˀ]*)?j', r'[øœɔ](ˀ)?([ː]*)?j'], 
         repls=[r'ɑ\1j', r'ʌ\1j'], 
         description='Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/')
     

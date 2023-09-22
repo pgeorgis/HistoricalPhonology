@@ -957,8 +957,8 @@ def toSlovenian(word, **kwargs):
         repls=['n', 'l'],
         description='/nʲ~ɲ, lʲ~ʎ/ merged with /n, l/')
 
-    # /l/ vocalizes to /u̯/ in syllable coda
-    word.sub_syl(r'([aeɛəioɔu].*)l(?=.*$)', r'\1u̯', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
+    # /l/ vocalizes to /w/ in syllable coda
+    word.sub_syl(r'([aeɛəioɔu].*)l(?=.*$)', r'\1w', syl_type='CLOSED', description='/l/ vocalizes to /u̯/ in syllable coda')
 
     return word
 
@@ -1688,7 +1688,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='')
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Slavic/SlavicReconstruction.csv', help='Reconstruction input file')
-    parser.add_argument('-a','--ancestor', default='PROTO-SLAVIC', help='Ancestral variety')
+    parser.add_argument('-a','--ancestor', default='Proto-Slavic', help='Ancestral variety')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
@@ -1697,20 +1697,20 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     lang_functions = {
-        'CZECH':Czech,
-        'SLOVAK':Slovak,
-        'POLISH':Polish,
-        'UKRAINIAN':Ukrainian,
-        'BELARUSIAN':Belarusian,
-        'RUSSIAN':Russian,
-        'BULGARIAN':Bulgarian,
-        'MACEDONIAN':Macedonian,
-        #'SERBIAN':Serbian,
-        'CROATIAN':Croatian,
-        #'ČAKAVIAN (CRES)':CresChakavian,
-        #'ČAKAVIAN (ISTRA)':IstrianChakavian,
-        #'KAJKAVIAN':Kajkavian,
-        'SLOVENIAN':Slovenian,
+        'Czech':Czech,
+        'Slovak':Slovak,
+        'Polish':Polish,
+        'Ukrainian':Ukrainian,
+        'Belarusian':Belarusian,
+        'Russian':Russian,
+        'Bulgarian':Bulgarian,
+        'Macedonian':Macedonian,
+        #'Serbian':Serbian,
+        'Croatian':Croatian,
+        #'Čakavian (Cres)':CresChakavian,
+        #'Čakavian (Istra)':IstrianChakavian,
+        #'Kajkavian':Kajkavian,
+        'Slovenian':Slovenian,
     }
 
     # Reconstruct all available languages by default
@@ -1744,7 +1744,6 @@ if __name__ == "__main__":
 
 
         for lang in langs:
-            lang = lang.upper()
             try:
                 func = lang_functions[lang].reflex
                 if isinstance(func, tuple):

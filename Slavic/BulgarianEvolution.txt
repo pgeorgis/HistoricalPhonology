@@ -1,4 +1,4 @@
-Bulgarian: 79.8% [87/109] (average 6.2 changes)
+Bulgarian: 79.3% [88/111] (average 6.2 changes)
 
 Bulgarian phones: 29 consonants, 11 vowels
 Consonants: b, bʲ, d, dʲ, f, j, k, l, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, t, tʲ, v, vʲ, x, z, ɡ, ɫ, ʃ, ʒ, ʦ, ʧ
@@ -139,6 +139,20 @@ STAGE 4: BULGARIAN
 mʲˈislʲ > mˈisl	Loss of palatalization except before stressed yat <ě> or /j/
 mˈisl > mˈisɫ	/l/ darkening
 mˈisɫ		Final form
+
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Bulgarian: */mɡɫˈa/ - /mɐɡɫˈa/ <мъгла>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭɡlǎ > mʲɡlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲɡlǎ > mʲɡlˈa	Pitch accent becomes stress accent
+STAGE 4: BULGARIAN
+mʲɡlˈa > mɡlˈa	Loss of palatalization except before stressed yat <ě> or /j/
+mɡlˈa > mɡɫˈa	/l/ darkening
+mɡɫˈa		Final form
 
 "FINGERNAIL": /nôɡŭtĭ/ <nȍgъtь>
 	>Bulgarian: */nˈɔɡɐt/ - /nˈɔkɐt/ <нокът>
@@ -1356,6 +1370,22 @@ trʲi > trʲˈi	Unaccented words acquire stress on penultimate syllable
 STAGE 3: BULGARIAN
 trʲˈi > trˈi	Loss of palatalization except before stressed yat <ě> or /j/
 trˈi		Final form
+
+"HARD": /tvĭ̂rdŭ/ <tvь̑rdъ>
+	>Bulgarian: /tvˈɤrt/ <твърд> (7 changes)
+tvĭ̂rdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdŭ > tvʲĭ̂rdŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tvʲĭ̂rdŭ > tʲvʲĭ̂rdŭ	Palatal assimilation: CCʲ > CʲCʲ
+tʲvʲĭ̂rdŭ > tʲvʲĭ̂rd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+tʲvʲĭ̂rd > tʲvʲˈĭrd	Pitch accent becomes stress accent
+tʲvʲˈĭrd > tʲvʲˈĭrt	Final obstruent devoicing
+STAGE 4: BULGARIAN
+tʲvʲˈĭrt > tʲvʲˈɤrt	Strong yers /ĭ, ŭ/ > /ɤ/
+tʲvʲˈɤrt > tvˈɤrt	Loss of palatalization except before stressed yat <ě> or /j/
+tvˈɤrt		Final form
 
 "MOUTH": /uːstǎ/ <ūstà>
 	>Bulgarian: /ustˈa/ <уста> (2 changes)

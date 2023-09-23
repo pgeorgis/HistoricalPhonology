@@ -1,4 +1,4 @@
-Czech: 63.0% [68/108] (average 7.1 changes)
+Czech: 61.8% [68/110] (average 7.1 changes)
 
 Czech phones: 30 consonants, 16 vowels
 Consonants: b, c, d, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, ɟ, ɦ, ɲ, ʃ, ʒ, ʦ, ʧ, ˈl̩, ˈr̩
@@ -274,6 +274,21 @@ mjˈæso > mɲˈæso	Nasal assimilation: /mj/ > /mɲ/
 mɲˈæso > mɲˈɛso	/e, æ/ > /ɛ/
 mɲˈɛso		Final form
 
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Czech: */mɦlˈa/ - /mˈl̩ɦa/ <mlha>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲĭɡlǎ > mʲɡlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+mʲɡlǎ > mɡlǎ	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+mɡlǎ > mɦlǎ	/ɡ/ > /ɦ/
+STAGE 4: CZECH
+mɦlǎ > mɦla	Loss of other pitch accents
+mɦla > mɦlˈa	Stress fixed on first syllable
+mɦlˈa		Final form
+
 "DEAD": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
 	>Czech: */mɲːrtvˈiː/ - /mˈr̩tviː/ <mrtvý>
 mĭ̌ːrtvŭjĭ		Etymon
@@ -486,6 +501,23 @@ sl̩nʲʦʲe > sˈl̩nʲʦʲe	Stress fixed on first syllable
 sˈl̩nʲʦʲe > sˈl̩nʦe	Loss of palatalization elsewhere
 sˈl̩nʦe > sˈl̩nʦɛ	/e, æ/ > /ɛ/
 sˈl̩nʦɛ		Final form
+
+"HARD": /tvĭ̂rdi/ <tvь̑rdi>
+	>Czech: */tvˈr̩ɟɪ/ - /tvˈr̩diː/ <tvrdý>
+tvĭ̂rdi		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdi > tvʲĭ̂rdʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+tvʲĭ̂rdʲi > tvʲrdʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+tvʲrdʲi > tvʲrʲdʲi	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+tvʲrʲdʲi > tvʲr̩dʲi	Syllabification of /r, l/
+tvʲr̩dʲi > tvr̩dʲi	Regressive palatalization assimilation
+STAGE 4: CZECH
+tvr̩dʲi > tvˈr̩dʲi	Stress fixed on first syllable
+tvˈr̩dʲi > tvˈr̩ɟi	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>
+tvˈr̩ɟi > tvˈr̩ɟɪ	Short /i/ > /ɪ/
+tvˈr̩ɟɪ		Final form
 
 "GREAT": /velǐkŭjĭ/ <velìkъjь>
 	>Czech: */vjˈɛlɪkiː/ - /vˈɛlɪkiː/ <veliký>

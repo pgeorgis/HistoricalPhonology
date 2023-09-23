@@ -1,4 +1,4 @@
-Croatian: 72.5% [79/109] (average 5.1 changes)
+Croatian: 71.2% [79/111] (average 5.1 changes)
 
 Croatian phones: 27 consonants, 24 vowels
 Consonants: b, d, j, k, l, m, n, p, r, r̂ː, r̩̂, r̩̂ː, ř, r̩̂, s, t, x, z, ɡ, ɲ, ʃ, ʋ, ʎ, ʒ, ʦ, ʧ, ʨ
@@ -205,6 +205,19 @@ mîːsl > mîːsw	/l/ > /w/ in syllable coda
 mîːsw > mîːso	Word-final /w/ vocalized to /o/
 mîːso		Final form
 
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Croatian: */mɡlâ/ - /mǎɡla/ <màgla>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭɡlǎ > mʲɡlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+mʲɡlǎ > mɡlǎ	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+mɡlǎ > mɡlâ	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+mɡlâ		Final form
+
 "DEAD": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
 	>Croatian: */mâːrtʋ/ - /mřtaʋ/ <mr̀tav>
 mĭ̌ːrtvŭ		Etymon
@@ -356,6 +369,23 @@ trʲi > tri	Loss of palatalization
 STAGE 3: ŠTOKAVIAN
 tri > trî	Falling tones added to unaccented monosyllabic words
 trî		Final form
+
+"HARD": /tvĭ̂rdŭ/ <tvь̑rdъ>
+	>Croatian: */tʋr̩̂d/ - /tʋr̂ːd/ <tvȓd>
+tvĭ̂rdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdŭ > tvʲĭ̂rdŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tvʲĭ̂rdŭ > tʲvʲĭ̂rdŭ	Palatal assimilation: CCʲ > CʲCʲ
+tʲvʲĭ̂rdŭ > tʲvʲĭ̂rd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+tʲvʲĭ̂rd > tʲvʲə̂rd	Strong yers /ĭ, ŭ/ > /ə/
+tʲvʲə̂rd > tvə̂rd	Loss of palatalization
+tvə̂rd > tʋə̂rd	/v/ > /ʋ/
+STAGE 4: ŠTOKAVIAN
+tʋə̂rd > tʋr̂d	Strong yer reflex /ə/ deleted before /r/
+tʋr̂d > tʋr̩̂d	Syllabification of /r, l/
+tʋr̩̂d		Final form
 
 "EAR": /ûːxo/ <ȗxo>
 	>Croatian: */ûːxo/ - /ûxo/ <ȕho>

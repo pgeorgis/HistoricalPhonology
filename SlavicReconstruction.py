@@ -1438,6 +1438,11 @@ def toSlovak(word, **kwargs):
 
     return word
 
+def toSorbian(word, **kwargs):
+    word.set_stage('Sorbian')
+    
+    return word
+
 def toPolish(word, **kwargs):
     word.set_stage('Polish')
 
@@ -1591,6 +1596,18 @@ Slovak = Lect(
     innovations = [toCzechSlovak, toSlovak]
 )
 
+UpperSorbian = Lect(
+    name = "Upper Sorbian",
+    ancestor = ProtoWestSlavic,
+    innovations = [toSorbian]
+)
+
+LowerSorbian = Lect(
+    name = "Lower Sorbian",
+    ancestor = ProtoWestSlavic,
+    innovations = [toSorbian]
+)
+
 Polish = Lect(
     name = "Polish",
     ancestor = ProtoWestSlavic,
@@ -1699,6 +1716,8 @@ if __name__ == "__main__":
     lang_functions = {
         'Czech':Czech,
         'Slovak':Slovak,
+        'Upper Sorbian':UpperSorbian,
+        'Lower Sorbian':LowerSorbian,
         'Polish':Polish,
         'Ukrainian':Ukrainian,
         'Belarusian':Belarusian,

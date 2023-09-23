@@ -1,4 +1,4 @@
-Slovenian: 65.0% [67/103] (average 5.5 changes)
+Slovenian: 63.8% [67/105] (average 5.5 changes)
 
 Slovenian phones: 20 consonants, 27 vowels
 Consonants: b, d, j, k, l, m, n, p, r, s, t, w, x, z, ɡ, ʃ, ʋ, ʒ, ʦ, ʧ
@@ -224,6 +224,19 @@ mîːsl > míːsl	Slovene accentual shift: falling pitch accents (circumflex/s
 míːsl > míːsw	/l/ vocalizes to /u̯/ in syllable coda
 míːsw		Final form
 
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Slovenian: */mɡlá/ - /məɡlá~mə̀ɡla/ <məglȁ~mə̀gla>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭɡlǎ > mʲɡlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+mʲɡlǎ > mɡlǎ	Loss of palatalization
+STAGE 4: SLOVENIAN
+mɡlǎ > mɡlá	Short neoacute (rising) accent becomes short high pitch accent in monosyllabic words: /V̌/ > /V́/
+mɡlá		Final form
+
 "DEAD": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
 	>Slovenian: */mə̀ːrtʋ/ - /mə̀rtəʋ/ <mŕtəv>
 mĭ̌ːrtvŭ		Etymon
@@ -374,6 +387,23 @@ trʲ̩̂je > tr̩̂je	Loss of palatalization
 STAGE 4: SLOVENIAN
 tr̩̂je > tr̩jéː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ > /VV́ː/
 tr̩jéː		Final form
+
+"HARD": /tvĭ̂rdŭ/ <tvь̑rdъ>
+	>Slovenian: */tʋə́ːrt/ - /tə́rt/ <tȓd>
+tvĭ̂rdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdŭ > tvʲĭ̂rdŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tvʲĭ̂rdŭ > tʲvʲĭ̂rdŭ	Palatal assimilation: CCʲ > CʲCʲ
+tʲvʲĭ̂rdŭ > tʲvʲĭ̂rd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+tʲvʲĭ̂rd > tʲvʲə̂rd	Strong yers /ĭ, ŭ/ > /ə/
+tʲvʲə̂rd > tvə̂rd	Loss of palatalization
+tvə̂rd > tʋə̂rd	/v/ > /ʋ/
+STAGE 4: SLOVENIAN
+tʋə̂rd > tʋə́ːrd	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ > /V́ː/
+tʋə́ːrd > tʋə́ːrt	Final obstruent devoicing
+tʋə́ːrt		Final form
 
 "GREAT": /velǐkŭ/ <velìkъ>
 	>Slovenian: */ʋèːlik/ - /ʋɛ̀ːlik/ <vélik>

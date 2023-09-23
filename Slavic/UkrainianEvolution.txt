@@ -1,4 +1,4 @@
-Ukrainian: 64.5% [69/107] (average 8.2 changes)
+Ukrainian: 63.3% [69/109] (average 8.2 changes)
 
 Ukrainian phones: 37 consonants, 15 vowels
 Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ
@@ -226,6 +226,23 @@ STAGE 4: UKRAINIAN
 lʲˈew > lʲˈew	/v, w/ merged as /ʋ~w~ʍ/
 lʲˈew > lˈɛw	Loss of palatalization before /e/
 lˈɛw		Final form
+
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Ukrainian: */mɦɫˈɑ/ - /imɫˈa/ <імла>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲĭɡlǎ > mʲĭɡlˈa	Pitch accent becomes stress accent
+mʲĭɡlˈa > mʲɡlˈa	Loss of weak yers /ĭ, ŭ/ > ∅
+mʲɡlˈa > mɡlˈa	Regressive palatalization assimilation
+mɡlˈa > mɡɫˈa	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+mɡɫˈa > mɣɫˈa	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+mɣɫˈa > mɦɫˈa	/ɣ/ > /ɦ/
+mɦɫˈa > mɦɫˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+mɦɫˈɑ		Final form
 
 "DEAD": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
 	>Ukrainian: */mʲˈirtʋej/ - /mˈɛrtʋej/ <мертвий>
@@ -491,6 +508,23 @@ tʲˈæʒkɨj > tʲˈæʒkɪj	/ɨ/ > /ɪ/
 tʲˈæʒkɪj > tʲˈɑʒkɪj	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 tʲˈɑʒkɪj > tʲˈɑʒkej	Unstressed /ɪ, u/ > /e, ʊ/
 tʲˈɑʒkej		Final form
+
+"HARD": /tvĭ̂rdi/ <tvь̑rdi>
+	>Ukrainian: */tʋʲˈirde/ - /tʋerdˈɪj/ <твердий>
+tvĭ̂rdi		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdi > tvʲĭ̂rdʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tvʲĭ̂rdʲi > tvʲˈĭrdʲi	Pitch accent becomes stress accent
+tvʲˈĭrdʲi > tvʲrdʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+tvʲrdʲi > tvˈordʲi	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+STAGE 3: UKRAINIAN
+tvˈordʲi > tvˈordɪ	/i/ merged with /ɪ/
+tvˈordɪ > tvˈirdɪ	/e, o/ > /i/ in closed syllables
+tvˈirdɪ > tvʲˈirdɪ	Palatalization before /i/
+tvʲˈirdɪ > tʋʲˈirdɪ	/v, w/ merged as /ʋ~w~ʍ/
+tʋʲˈirdɪ > tʋʲˈirde	Unstressed /ɪ, u/ > /e, ʊ/
+tʋʲˈirde		Final form
 
 "GREAT": /velǐkŭjĭ/ <velìkъjь>
 	>Ukrainian: */ʋjelˈɪkej/ - /ʋeɫˈɪkej/ <великий>

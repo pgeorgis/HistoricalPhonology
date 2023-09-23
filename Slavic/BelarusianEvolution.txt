@@ -1,4 +1,4 @@
-Belarusian: 75.5% [80/106] (average 7.6 changes)
+Belarusian: 74.1% [80/108] (average 7.6 changes)
 
 Belarusian phones: 35 consonants, 16 vowels
 Consonants: b, bʲ, d, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, tʲ, v, vʲ, w, x, xʲ, z, zʲ, ɣ, ɣʲ, ɫ, ʂ, ʃ, ʐ, ʣʲ, ʦ, ʦʲ, ʧ
@@ -160,6 +160,20 @@ lʲˈew > lʲˈow	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/
 lʲˈow > lʲˈɵw	/o/ > /ɵ/ after palatal consonants
 lʲˈɵw		Final form
 
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Belarusian: */mɣɫˈa/ - /jimɣɫˈa/ <імгла>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲĭɡlǎ > mʲĭɡlˈa	Pitch accent becomes stress accent
+mʲĭɡlˈa > mʲɡlˈa	Loss of weak yers /ĭ, ŭ/ > ∅
+mʲɡlˈa > mɡlˈa	Regressive palatalization assimilation
+mɡlˈa > mɡɫˈa	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+mɡɫˈa > mɣɫˈa	Lenition: /ɡ/ > /ɣ/
+mɣɫˈa		Final form
+
 "DEAD": /mĭ̌ːrtvŭjĭ/ <mь̃rtvъjь>
 	>Belarusian: */mˈortvɨ/ - /mʲˈɵrtvɨ/ <мёртвы>
 mĭ̌ːrtvŭjĭ		Etymon
@@ -318,6 +332,19 @@ STAGE 3: BELARUSIAN
 tʲˈixɨj > ʦʲˈixɨj	Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
 ʦʲˈixɨj > ʦʲˈixɨ	Loss of /j/ word-finally
 ʦʲˈixɨ		Final form
+
+"HARD": /tvĭ̂rdi/ <tvь̑rdi>
+	>Belarusian: */tvˈorʣʲi/ - /ʦʲvʲˈɵrdɨ/ <цвёрды>
+tvĭ̂rdi		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdi > tvʲĭ̂rdʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+tvʲĭ̂rdʲi > tvʲˈĭrdʲi	Pitch accent becomes stress accent
+tvʲˈĭrdʲi > tvʲrdʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+tvʲrdʲi > tvˈordʲi	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+STAGE 3: BELARUSIAN
+tvˈordʲi > tvˈorʣʲi	Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
+tvˈorʣʲi		Final form
 
 "WIND": /vɛˀtrŭ/ <vě̀trъ>
 	>Belarusian: */vʲˈetˈor/ - /vʲˈeʦʲer/ <вецер>

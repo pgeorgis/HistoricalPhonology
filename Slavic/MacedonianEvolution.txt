@@ -1,4 +1,4 @@
-Macedonian: 79.4% [81/102] (average 6.1 changes)
+Macedonian: 78.8% [82/104] (average 6.1 changes)
 
 Macedonian phones: 25 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, x, z, ɡ, ɫ, ɲ, ʃ, ʒ, ʣ, ʦ, ʧ, ˈr̩
@@ -130,6 +130,20 @@ mʲˈislʲ > mʲˈisl̩	Syllabification of /r, l/
 mʲˈisl̩ > mˈisl̩	Loss of palatalization
 mˈisl̩ > mˈisɫ̩	/l/ darkening
 mˈisɫ̩		Final form
+
+"FOG": /mĭɡlǎ/ <mьglà>
+	>Macedonian: */mɡɫˈa/ - /mˈaɡɫa/ <магла>
+mĭɡlǎ		Etymon
+STAGE 1: COMMON SLAVIC
+mĭɡlǎ > mʲĭɡlǎ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+mʲĭɡlǎ > mʲɡlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+mʲɡlǎ > mʲɡlˈa	Pitch accent becomes stress accent
+STAGE 4: MACEDONIAN
+mʲɡlˈa > mɡlˈa	Loss of palatalization
+mɡlˈa > mɡɫˈa	/l/ darkening
+mɡɫˈa		Final form
 
 "DEAD": /mĭ̌ːrtvŭ/ <mь̃rtvъ>
 	>Macedonian: */mˈr̩taf/ - /mˈr̩tof/ <мртов>
@@ -1242,6 +1256,23 @@ trʲi > trʲˈi	Unaccented words acquire stress on penultimate syllable
 STAGE 3: MACEDONIAN
 trʲˈi > trˈi	Loss of palatalization
 trˈi		Final form
+
+"HARD": /tvĭ̂rdŭ/ <tvь̑rdъ>
+	>Macedonian: /tvˈr̩t/ <тврд> (8 changes)
+tvĭ̂rdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+tvĭ̂rdŭ > tvʲĭ̂rdŭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+tvʲĭ̂rdŭ > tʲvʲĭ̂rdŭ	Palatal assimilation: CCʲ > CʲCʲ
+tʲvʲĭ̂rdŭ > tʲvʲĭ̂rd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+tʲvʲĭ̂rd > tʲvʲˈĭrd	Pitch accent becomes stress accent
+tʲvʲˈĭrd > tʲvʲˈĭrt	Final obstruent devoicing
+STAGE 4: MACEDONIAN
+tʲvʲˈĭrt > tʲvʲˈrt	Strong yers /ĭ, ŭ/ > /o/ or deleted
+tʲvʲˈrt > tʲvʲˈr̩t	Syllabification of /r, l/
+tʲvʲˈr̩t > tvˈr̩t	Loss of palatalization
+tvˈr̩t		Final form
 
 "MOUTH": /uːstǎ/ <ūstà>
 	>Macedonian: /ˈusta/ <уста> (3 changes)

@@ -1511,11 +1511,6 @@ def toLowerSorbian(word, **kwargs):
 def toLechitic(word, **kwargs):
     word.set_stage('Lechitic')
     
-    return word
-
-def toPolish(word, **kwargs):
-    word.set_stage('Polish')
-
     # Loss of pitch accent
     word.sub('[̂̌́]', '', description='Loss of pitch accent')
     # Stress fixed on penultimate syllable
@@ -1524,9 +1519,6 @@ def toPolish(word, **kwargs):
     # Strong yers /ĭ, ŭ/ > /e, o/
     # type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ɛ', strong_front='ɛ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɛ/')
-
-   # Contraction of diphthong /ɛj/ > /ɨ/
-    word.sub('ɛj', 'ɨ', description='Contraction of diphthong /ɛj/ > /ɨ/')
 
     # /ʦʲ/ > /ʦ/ (unsure)
     word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
@@ -1540,6 +1532,11 @@ def toPolish(word, **kwargs):
 
     # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
     word.sub(r'o(̃)?(?=[bdɡvzʒʐɣɦlɫʎr]+$)', r'o\1ː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+
+    return word
+
+def toPolish(word, **kwargs):
+    word.set_stage('Old Polish')
 
     # Nasal vowels /ẽ/ and /õ/ merge as /ã/ (c. 12th century)
     word.sub('[eo]̃', 'ã', description='Nasal vowels /ẽ/ and /õ/ merge as /ã/')
@@ -1568,6 +1565,8 @@ def toPolish(word, **kwargs):
     # Voicing assimilation
     word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')
     word.sub(r'([ptkfsʃx]ʲ?)v(ʲ?)', r'\1f\2', description='Voicing assimilation')
+    
+    word.set_stage('Modern Polish')
 
     # /l/ > /ɫ/ > /w/
     word.sub('l(?!ʲ)', 'ɫ', description='/l/ > /ɫ/')
@@ -1638,6 +1637,9 @@ def toPolish(word, **kwargs):
 
 def toKashubian(word, **kwargs):
     word.set_stage('Kashubian')
+    
+    # /ɨ/ merged with /i/
+    word.sub('ɨ', 'i', description='/ɨ/ merged with /i/')
     
     return word
 

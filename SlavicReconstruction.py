@@ -1456,9 +1456,9 @@ def toSorbian(word, **kwargs):
     
     # Chain shift:
     # Non-palatalized /l/ > /ɫ/ > /w/
-    # Palatalized /lʲ/ > /l/
+    # Palatalized /lʲ, ʎ/ > /l/
     word.sub('l(?!ʲ)', 'w', description='Non-palatalized /l/ > /ɫ/ > /w/')
-    word.sub('lʲ', 'l', description='Palatalized /lʲ/ > /l/')
+    word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
 
     # Loss of palatalization except before /i, e, j/
     word.sub('ʲ(?!ˈ?[ieɛj])', '', description='Loss of palatalization except before front vowels')

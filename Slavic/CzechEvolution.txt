@@ -1,4 +1,4 @@
-Czech: 61.8% [68/110] (average 7.1 changes)
+Czech: 62.2% [69/111] (average 7.1 changes)
 
 Czech phones: 30 consonants, 16 vowels
 Consonants: b, c, d, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, ɟ, ɦ, ɲ, ʃ, ʒ, ʦ, ʧ, ˈl̩, ˈr̩
@@ -736,6 +736,22 @@ STAGE 4: CZECH
 ʧʲɛrniː > ʧʲˈɛrniː	Stress fixed on first syllable
 ʧʲˈɛrniː > ʧˈɛrniː	Loss of palatalization elsewhere
 ʧˈɛrniː		Final form
+
+"TREE": /dêːrvo/ <dȇrvo>
+	>Czech: /dr̝ˈɛvo/ <dřevo> (8 changes)
+dêːrvo		Etymon
+STAGE 1: COMMON SLAVIC
+dêːrvo > dʲêːrvo	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲêːrvo > drêːvo	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+drêːvo > drʲêːvo	Palatalization before front vowels
+STAGE 3: CZECH
+drʲêːvo > drʲêvo	Non-final vowels shortened in words with circumflex accent
+drʲêvo > drʲevo	Loss of other pitch accents
+drʲevo > drʲˈevo	Stress fixed on first syllable
+drʲˈevo > dr̝ˈevo	/rʲ/ > /r̝/
+dr̝ˈevo > dr̝ˈɛvo	/e, æ/ > /ɛ/
+dr̝ˈɛvo		Final form
 
 "TEN": /dêsẽtĭ/ <dȅsętь>
 	>Czech: /dˈɛsɛt/ <deset> (7 changes)

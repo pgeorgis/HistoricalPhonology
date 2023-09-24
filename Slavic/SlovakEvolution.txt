@@ -1,4 +1,4 @@
-Slovak: 76.4% [84/110] (average 7.4 changes)
+Slovak: 76.6% [85/111] (average 7.4 changes)
 
 Slovak phones: 29 consonants, 23 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, x, z, ɟ, ɦ, ɫ, ɲ, ʃ, ʋ, ʎ, ʒ, ʦ, ʧ, ˈr̩, ˈr̩ː, ˈɫ̩
@@ -495,6 +495,23 @@ STAGE 4: SLOVAK
 ʧʲɪ̯ˈɛrniː > ʧʲɪ̯ˈɛrni	Rhythmic rule: shortening of the second of two consecutive long syllables
 ʧʲɪ̯ˈɛrni > ʧɪ̯ˈɛrni	Loss of palatalization elsewhere
 ʧɪ̯ˈɛrni		Final form
+
+"TREE": /dêːrvo/ <dȇrvo>
+	>Slovak: /drˈɛʋɔ/ <drevo> (9 changes)
+dêːrvo		Etymon
+STAGE 1: COMMON SLAVIC
+dêːrvo > dʲêːrvo	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲêːrvo > drêːvo	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+drêːvo > drʲêːvo	Palatalization before front vowels
+STAGE 3: SLOVAK
+drʲêːvo > drʲevo	Pitch accents are lost
+drʲevo > drʲˈevo	Stress fixed on first syllable
+drʲˈevo > drˈevo	Loss of palatalization elsewhere
+drˈevo > drˈeʋo	/v/ > /ʋ/
+drˈeʋo > drˈɛʋo	/e/ > /ɛ/
+drˈɛʋo > drˈɛʋɔ	/o/ > /ɔ/
+drˈɛʋɔ		Final form
 
 "TEN": /dêsẽtĭ/ <dȅsętь>
 	>Slovak: /ɟˈɛsac/ <desať> (10 changes)

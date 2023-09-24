@@ -1817,7 +1817,7 @@ if __name__ == "__main__":
         'Bulgarian':Bulgarian,
         'Macedonian':Macedonian,
         #'Serbian':Serbian,
-        'Croatian':Croatian,
+        'Štokavian':Croatian,
         #'Čakavian (Cres)':CresChakavian,
         #'Čakavian (Istra)':IstrianChakavian,
         #'Kajkavian':Kajkavian,

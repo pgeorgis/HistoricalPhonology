@@ -1289,8 +1289,6 @@ def toCzech(word, **kwargs):
     word.sub('[̂̌́]', '', description='Loss of other pitch accents')
 
     # Stress fixed on first syllable
-    # if word.etymon == 'pĭ̌sŭ':
-    #     breakpoint()
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     # Morphosyntactically determined vowel length (WIP)
@@ -1440,6 +1438,73 @@ def toSlovak(word, **kwargs):
 
 def toSorbian(word, **kwargs):
     word.set_stage('Sorbian')
+
+    # Pitch accent becomes stress accent
+    word.sub(r'(.)([̃̆])?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+
+    # Vowel denasalization
+    word.sub('[eɛ]̃', 'ɛ', description='Vowel denasalization: /ẽ/ > /æ/')
+    word.sub('õː?', 'u', description='Vowel denasalization: /õ/ > /u/')
+    
+    # Short /o/ > /ɔ/
+    word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
+
+    # Final obstruent devoicing
+    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
+    word.devoice_dict['ɦ'] = 'x'
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʣ', 'ʤ', 'ʥ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
+    
+    # Chain shift:
+    # Non-palatalized /l/ > /ɫ/ > /w/
+    # Palatalized /lʲ/ > /l/
+    word.sub('l(?!ʲ)', 'w', description='Non-palatalized /l/ > /ɫ/ > /w/')
+    word.sub('lʲ', 'l', description='Palatalized /lʲ/ > /l/')
+
+    # Loss of palatalization except before /i, e, j/
+    word.sub('ʲ(?!ˈ?[ieɛj])', '', description='Loss of palatalization except before front vowels')
+
+    # /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+    word.multisub(
+        patterns=['tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
+        repls=['ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
+        description='Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/'
+    )
+
+    # Loss of vowel length distinctions
+    word.sub('ː', '', description='Loss of vowel length distinctions')
+    
+    return word
+
+def toUpperSorbian(word, **kwargs):
+    word.set_stage('Upper Sorbian')
+
+    # /ɡ/ > /ɦ/
+    word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')
+
+    # /r/ > /ʀ/
+    word.sub('r', 'ʀ')
+    
+    # /v, vʲ/ > /β, ɥ/
+    word.multisub(
+        patterns=['v', '[vβ]ʲ'],
+        repls=['β', 'ɥ'],
+        description='/v, vʲ/ > /β, ɥ/'
+    )
+    
+    return word
+
+def toLowerSorbian(word, **kwargs):
+    word.set_stage('Lower Sorbian')
+    
+    # Loss of initial /v/ before rounded vowels
+    word.sub(r'^v(?=ˈ?[oɔu])', '', description='Loss of initial /v/ before rounded vowels')
+    
+    # /ʨ, ʥ/ merged with /ɕ, ʑ/
+    word.multisub(
+        patterns=['ʨ', 'ʥ'],
+        repls=['ɕ', 'ʑ'],
+        description='/ʨ, ʥ/ merged with /ɕ, ʑ/'
+    )
     
     return word
 
@@ -1599,13 +1664,15 @@ Slovak = Lect(
 UpperSorbian = Lect(
     name = "Upper Sorbian",
     ancestor = ProtoWestSlavic,
-    innovations = [toSorbian]
+    innovations = [toSorbian, toUpperSorbian],
+    regions = [NorthSlavic]
 )
 
 LowerSorbian = Lect(
     name = "Lower Sorbian",
     ancestor = ProtoWestSlavic,
-    innovations = [toSorbian]
+    innovations = [toSorbian, toLowerSorbian],
+    regions = [NorthSlavic]
 )
 
 Polish = Lect(

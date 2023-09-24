@@ -251,12 +251,12 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
     if 'North Slavic' in regions:
-        # East Slavic + Lechitic (+Czech?, i.e. East Slavic + West Slavic - Slovak)
+        # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')
 
         # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-            if 'Lechitic' in regions: # no lengthening
+            if 'Lechitic-Sorbian' in regions: # no lengthening
                 word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
                 word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
@@ -1110,10 +1110,10 @@ def toWestSlavic(word, regions=[], **kwargs):
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', 
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
     repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
-    if 'Lechitic' in regions: # PL
+    if 'Lechitic-Sorbian' in regions: # PL + Sorbian
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
-        description='Lechitic liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
+        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
     elif 'North Slavic' in regions: # CZ
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
@@ -1634,7 +1634,7 @@ def toPolish(word, **kwargs):
 # Define regions
 NorthSlavic = Region(name = 'North Slavic')
 NortheastSlavic = Region(name = 'Northeast Slavic', macroregion=NorthSlavic)
-Lechitic = Region(name = 'Lechitic', macroregion=NorthSlavic) # TODO: region for now, can be a Lect later
+LechiticSorbian = Region(name = 'Lechitic-Sorbian', macroregion=NorthSlavic) # TODO: region for now, can be a Lect later
 
 # Define lects
 CommonSlavic = Lect(
@@ -1665,21 +1665,21 @@ UpperSorbian = Lect(
     name = "Upper Sorbian",
     ancestor = ProtoWestSlavic,
     innovations = [toSorbian, toUpperSorbian],
-    regions = [NorthSlavic]
+    regions = [LechiticSorbian]
 )
 
 LowerSorbian = Lect(
     name = "Lower Sorbian",
     ancestor = ProtoWestSlavic,
     innovations = [toSorbian, toLowerSorbian],
-    regions = [NorthSlavic]
+    regions = [LechiticSorbian]
 )
 
 Polish = Lect(
     name = "Polish",
     ancestor = ProtoWestSlavic,
     innovations = [toPolish],
-    regions = [Lechitic]
+    regions = [LechiticSorbian]
 )
 
 ProtoEastSlavic = Lect(

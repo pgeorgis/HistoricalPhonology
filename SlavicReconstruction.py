@@ -1508,6 +1508,11 @@ def toLowerSorbian(word, **kwargs):
     
     return word
 
+def toLechitic(word, **kwargs):
+    word.set_stage('Lechitic')
+    
+    return word
+
 def toPolish(word, **kwargs):
     word.set_stage('Polish')
 
@@ -1631,6 +1636,11 @@ def toPolish(word, **kwargs):
 
     return word
 
+def toKashubian(word, **kwargs):
+    word.set_stage('Kashubian')
+    
+    return word
+
 # Define regions
 NorthSlavic = Region(name = 'North Slavic')
 NortheastSlavic = Region(name = 'Northeast Slavic', macroregion=NorthSlavic)
@@ -1675,11 +1685,23 @@ LowerSorbian = Lect(
     regions = [LechiticSorbian]
 )
 
+ProtoLechitic = Lect(
+    name = "Proto-Lechitic",
+    ancestor = ProtoWestSlavic,
+    innovations = [toLechitic],
+    regions = [LechiticSorbian]
+)
+
 Polish = Lect(
     name = "Polish",
-    ancestor = ProtoWestSlavic,
+    ancestor = ProtoLechitic,
     innovations = [toPolish],
-    regions = [LechiticSorbian]
+)
+
+Kashubian = Lect(
+    name = "Kashubian",
+    ancestor = ProtoLechitic,
+    innovations = [toKashubian]
 )
 
 ProtoEastSlavic = Lect(
@@ -1786,6 +1808,7 @@ if __name__ == "__main__":
         'Upper Sorbian':UpperSorbian,
         'Lower Sorbian':LowerSorbian,
         'Polish':Polish,
+        'Kashubian':Kashubian,
         'Ukrainian':Ukrainian,
         'Belarusian':Belarusian,
         'Russian':Russian,

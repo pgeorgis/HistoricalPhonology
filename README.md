@@ -19,9 +19,10 @@ These tools can be used by linguists to:
 - Identify irregular or borrowed forms
 - Identify errors or inconsistencies in IPA transcriptions
 
-Three example datasets with sound changes are included:
+Four example datasets with sound changes are included:
 - Romance, with Latin as the ancestral variety
 - Slavic, with Proto-Slavic as the ancestral variety
+- Germanic, with Proto-Germanic as the ancestral variety
 - Sinosphere (Sinitic + Sino-Korean, Sino-Japanese, and Sino-Vietnamese), with Classical Chinese as the ancestral variety
 
 # Setup 

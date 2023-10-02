@@ -1834,7 +1834,7 @@ if __name__ == "__main__":
         for word in args.words:
             for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()].reflex
+                func = lang_functions[lang].reflex
                 if type(func) == tuple:
                     func, kwargs = func
                 else:

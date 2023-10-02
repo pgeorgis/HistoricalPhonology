@@ -1,8 +1,8 @@
-Czech: 62.2% [69/111] (average 7.1 changes)
+Czech: 62.0% [75/121] (average 7.2 changes)
 
-Czech phones: 30 consonants, 16 vowels
+Czech phones: 30 consonants, 17 vowels
 Consonants: b, c, d, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, ɟ, ɦ, ɲ, ʃ, ʒ, ʦ, ʧ, ˈl̩, ˈr̩
-Vowels: a, iː, o, ɛ, ɪ, ˈa, ˈaː, ˈe, ˈiː, ˈo, ˈou̯, ˈu, ˈuː, ˈɛ, ˈɛː, ˈɪ
+Vowels: a, iː, o, u, ɛ, ɪ, ˈa, ˈaː, ˈe, ˈiː, ˈo, ˈou̯, ˈu, ˈuː, ˈɛ, ˈɛː, ˈɪ
 
 "BERRY": /aˀɡoda/ <a̋goda>
 	>Czech: */jˈaːɦoda/ - /jˈaɦoda/ <jahoda>
@@ -402,6 +402,21 @@ pʲˈɛːsk > pʲˈɛsk	Czech vowel length conditioned by syllable structure and
 pʲˈɛsk > pjˈɛsk	Labial Cʲ > Cj
 pjˈɛsk		Final form
 
+"DRINK": /pǐti/ <pìti>
+	>Czech: */pjˈiːt/ - /pˈiːt/ <pít>
+pǐti		Etymon
+STAGE 1: COMMON SLAVIC
+pǐti > pʲǐtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲǐtʲi > pʲǐtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: CZECH
+pʲǐtʲ > pʲitʲ	Loss of other pitch accents
+pʲitʲ > pʲˈitʲ	Stress fixed on first syllable
+pʲˈitʲ > pʲˈiːtʲ	Czech vowel length conditioned by syllable structure and morphology
+pʲˈiːtʲ > pjˈiːtʲ	Labial Cʲ > Cj
+pjˈiːtʲ > pjˈiːt	Loss of palatalization elsewhere
+pjˈiːt		Final form
+
 "ASH": /pôpelŭ/ <pȍpelъ>
 	>Czech: */pˈopjɛl/ - /pˈopɛl/ <popel>
 pôpelŭ		Etymon
@@ -415,6 +430,21 @@ popʲel > pˈopʲel	Stress fixed on first syllable
 pˈopʲel > pˈopjel	Labial Cʲ > Cj
 pˈopjel > pˈopjɛl	/e, æ/ > /ɛ/
 pˈopjɛl		Final form
+
+"WAY": /põ̌ːtĭ/ <pǫ́tь>
+	>Czech: */pˈuːt/ - /pˈou̯c/ <pouť>
+põ̌ːtĭ		Etymon
+STAGE 1: COMMON SLAVIC
+põ̌ːtĭ > põ̌ːtʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+põ̌ːtʲĭ > põ̌ːtʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+põ̌ːtʲ > pǔːtʲ	Vowel denasalization: /õ/ > /u/
+STAGE 4: CZECH
+pǔːtʲ > puːtʲ	Loss of other pitch accents
+puːtʲ > pˈuːtʲ	Stress fixed on first syllable
+pˈuːtʲ > pˈuːt	Loss of palatalization elsewhere
+pˈuːt		Final form
 
 "DOG": /pĭ̌sŭ/ <pь̀sъ>
 	>Czech: */pjˈɛs/ - /pˈɛs/ <pes>
@@ -538,6 +568,25 @@ vjˈelikiː > vjˈelɪkiː	Short /i/ > /ɪ/
 vjˈelɪkiː > vjˈɛlɪkiː	/e, æ/ > /ɛ/
 vjˈɛlɪkiː		Final form
 
+"DRAG": /velkti/ <velkti>
+	>Czech: */vjlˈɛːʦ/ - /vlˈɛːʦt/ <vléct>
+velkti		Etymon
+STAGE 1: COMMON SLAVIC
+velkti > vʲelktʲi	Palatalization before front vowels
+vʲelktʲi > vʲelci	/kt, ɡd/ > /c, ɟ/
+STAGE 2: WEST SLAVIC
+vʲelci > vleːci	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+vleːci > vlʲeːci	Palatalization before front vowels
+vlʲeːci > vʲlʲeːci	Regressive palatalization assimilation
+vʲlʲeːci > vʲlʲeːʦi	Palatal assibilation
+vʲlʲeːʦi > vʲlʲeːʦ	Loss of final /i/ on verbal infinitives
+STAGE 3: CZECH
+vʲlʲeːʦ > vʲlʲˈeːʦ	Stress fixed on first syllable
+vʲlʲˈeːʦ > vjlʲˈeːʦ	Labial Cʲ > Cj
+vjlʲˈeːʦ > vjlˈeːʦ	Loss of palatalization elsewhere
+vjlˈeːʦ > vjlˈɛːʦ	/e, æ/ > /ɛ/
+vjlˈɛːʦ		Final form
+
 "WIND": /vɛˀtrŭ/ <vě̀trъ>
 	>Czech: */vjˈɛtr̩/ - /vˈiːtr̩/ <vítr>
 vɛˀtrŭ		Etymon
@@ -597,6 +646,24 @@ vˈoda > vˈoːda	Czech vowel length conditioned by syllable structure and morph
 vˈoːda > vˈʊ̯oda	/oː/ diphthongizes to /ʊ̯o/
 vˈʊ̯oda > vˈuːda	Monophthongization: /ʊ̯o/ > /uː/
 vˈuːda		Final form
+
+"TAKE": /vŭzẽti/ <vъzęti>
+	>Czech: */vjzˈɛt/ - /vzˈiːt/ <vzít>
+vŭzẽti		Etymon
+STAGE 1: COMMON SLAVIC
+vŭzẽti > vŭzʲẽtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vŭzʲẽtʲi > vzʲẽtʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+vzʲẽtʲi > vʲzʲẽtʲi	Regressive palatalization assimilation
+vʲzʲẽtʲi > vʲzʲẽtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: CZECH-SLOVAK
+vʲzʲẽtʲ > vʲzʲætʲ	Vowel denasalization: /ẽ/ > /æ/
+STAGE 4: CZECH
+vʲzʲætʲ > vʲzʲˈætʲ	Stress fixed on first syllable
+vʲzʲˈætʲ > vjzʲˈætʲ	Labial Cʲ > Cj
+vjzʲˈætʲ > vjzˈæt	Loss of palatalization elsewhere
+vjzˈæt > vjzˈɛt	/e, æ/ > /ɛ/
+vjzˈɛt		Final form
 
 "BREAD": /xlɛ̌bŭ/ <xlě̀bъ>
 	>Czech: */xlˈɛp/ - /xlˈɛːp/ <chléb>
@@ -702,6 +769,23 @@ STAGE 3: CZECH
 ʧlˈovʲɛːk > ʧlˈovʲɛk	Czech vowel length conditioned by syllable structure and morphology
 ʧlˈovʲɛk > ʧlˈovjɛk	Labial Cʲ > Cj
 ʧlˈovjɛk		Final form
+
+"WHOLE": /ʦɛ̂ːlŭjĭ/ <cělъjь>
+	>Czech: /ʦˈɛliː/ <celý> (8 changes)
+ʦɛ̂ːlŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ʦɛ̂ːlŭjĭ > ʦʲɛ̂ːlŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʦʲɛ̂ːlŭjĭ > ʦʲɛ̂ːlŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+ʦʲɛ̂ːlŭj > ʦʲɛ̂ːlɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 3: CZECH-SLOVAK
+ʦʲɛ̂ːlɨː > ʦʲɛ̂ːliː	/ɨ/ > /i/
+STAGE 4: CZECH
+ʦʲɛ̂ːliː > ʦʲɛ̂liː	Non-final vowels shortened in words with circumflex accent
+ʦʲɛ̂liː > ʦʲɛliː	Loss of other pitch accents
+ʦʲɛliː > ʦʲˈɛliː	Stress fixed on first syllable
+ʦʲˈɛliː > ʦˈɛliː	Loss of palatalization elsewhere
+ʦˈɛliː		Final form
 
 "FOUR": /ʧetɨ̌re/ <četỳre>
 	>Czech: /ʧtˈɪr̝ɪ/ <čtyři> (9 changes)
@@ -880,6 +964,23 @@ STAGE 3: CZECH
 ɦˈodʲina > ɦˈoɟina	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>
 ɦˈoɟina > ɦˈoɟɪna	Short /i/ > /ɪ/
 ɦˈoɟɪna		Final form
+
+"DOVE": /ɡôlõːbĭ/ <gȍlǭbь>
+	>Czech: /ɦˈolup/ <holub> (8 changes)
+ɡôlõːbĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡôlõːbĭ > ɡôlõːbʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ɡôlõːbʲĭ > ɡôlõːbʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+ɡôlõːbʲ > ɦôlõːbʲ	/ɡ/ > /ɦ/
+ɦôlõːbʲ > ɦôlubʲ	Vowel denasalization: /õ/ > /u/
+STAGE 4: CZECH
+ɦôlubʲ > ɦôlupʲ	Final obstruent devoicing
+ɦôlupʲ > ɦolupʲ	Loss of other pitch accents
+ɦolupʲ > ɦˈolupʲ	Stress fixed on first syllable
+ɦˈolupʲ > ɦˈolup	Loss of palatalization elsewhere
+ɦˈolup		Final form
 
 "CITY": /ɡôːrdŭ/ <gôrdъ>
 	>Czech: /ɦrˈaːt/ <hrád> (8 changes)
@@ -1129,6 +1230,19 @@ misl̩ > mˈisl̩	Stress fixed on first syllable
 mˈisl̩ > mˈɪsl̩	Short /i/ > /ɪ/
 mˈɪsl̩		Final form
 
+"BRIDE": /nevɛ̌sta/ <nevě̀sta>
+	>Czech: /nˈɛvjɛsta/ <nevěsta> (6 changes)
+nevɛ̌sta		Etymon
+STAGE 1: COMMON SLAVIC
+nevɛ̌sta > nʲevʲɛ̌sta	Palatalization before front vowels
+STAGE 2: CZECH
+nʲevʲɛ̌sta > nʲevʲɛsta	Loss of other pitch accents
+nʲevʲɛsta > nʲˈevʲɛsta	Stress fixed on first syllable
+nʲˈevʲɛsta > nʲˈevjɛsta	Labial Cʲ > Cj
+nʲˈevjɛsta > nˈevjɛsta	Loss of palatalization elsewhere
+nˈevjɛsta > nˈɛvjɛsta	/e, æ/ > /ɛ/
+nˈɛvjɛsta		Final form
+
 "CLOUD": /ôbolkŭ/ <ȍbolkъ>
 	>Czech: /ˈoblak/ <oblak> (5 changes)
 ôbolkŭ		Etymon
@@ -1172,6 +1286,19 @@ STAGE 2: CZECH
 rǎːdlo > raːdlo	Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ > /Vː/
 raːdlo > rˈaːdlo	Stress fixed on first syllable
 rˈaːdlo		Final form
+
+"NUT": /orɛ̌xŭ/ <orě̀xъ>
+	>Czech: /ˈor̝ɛx/ <ořech> (5 changes)
+orɛ̌xŭ		Etymon
+STAGE 1: COMMON SLAVIC
+orɛ̌xŭ > orʲɛ̌xŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+orʲɛ̌xŭ > orʲɛ̌x	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH
+orʲɛ̌x > orʲɛx	Loss of other pitch accents
+orʲɛx > ˈorʲɛx	Stress fixed on first syllable
+ˈorʲɛx > ˈor̝ɛx	/rʲ/ > /r̝/
+ˈor̝ɛx		Final form
 
 "GROWTH": /ôrstŭ/ <ȍrstъ>
 	>Czech: /rˈuːst/ <růst> (6 changes)
@@ -1375,6 +1502,22 @@ sûːxiː > sûxiː	Non-final vowels shortened in words with circumflex accent
 sûxiː > suxiː	Loss of other pitch accents
 suxiː > sˈuxiː	Stress fixed on first syllable
 sˈuxiː		Final form
+
+"HEALTHY": /sŭdǒrvŭjĭ/ <sъdòrvъjь>
+	>Czech: /zdrˈaviː/ <zdravý> (8 changes)
+sŭdǒrvŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+sŭdǒrvŭjĭ > sŭdrǎːvŭjĭ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+sŭdrǎːvŭjĭ > sdrǎːvŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+sdrǎːvŭj > zdrǎːvŭj	Regressive voicing assimilation
+zdrǎːvŭj > zdrǎːvɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 2: CZECH-SLOVAK
+zdrǎːvɨː > zdrǎːviː	/ɨ/ > /i/
+STAGE 3: CZECH
+zdrǎːviː > zdraːviː	Loss of other pitch accents
+zdraːviː > zdrˈaːviː	Stress fixed on first syllable
+zdrˈaːviː > zdrˈaviː	Czech vowel length conditioned by syllable structure and morphology
+zdrˈaviː		Final form
 
 "DEATH": /sŭmĭrtĭ/ <sъmьrtь>
 	>Czech: /smˈr̩t/ <smrt> (10 changes)
@@ -1597,6 +1740,20 @@ STAGE 1: CZECH
 ʒena > ʒˈena	Stress fixed on first syllable
 ʒˈena > ʒˈɛna	/e, æ/ > /ɛ/
 ʒˈɛna		Final form
+
+"LIVE": /ʒǐti/ <žìti>
+	>Czech: /ʒˈiːt/ <žít> (6 changes)
+ʒǐti		Etymon
+STAGE 1: COMMON SLAVIC
+ʒǐti > ʒǐtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʒǐtʲi > ʒǐtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: CZECH
+ʒǐtʲ > ʒitʲ	Loss of other pitch accents
+ʒitʲ > ʒˈitʲ	Stress fixed on first syllable
+ʒˈitʲ > ʒˈiːtʲ	Czech vowel length conditioned by syllable structure and morphology
+ʒˈiːtʲ > ʒˈiːt	Loss of palatalization elsewhere
+ʒˈiːt		Final form
 
 "TOOTH": /zõ̂bŭ/ <zǫ̑bъ>
 	>Czech: /zˈup/ <zub> (5 changes)

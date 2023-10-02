@@ -1,8 +1,8 @@
-Emilian: 26.3% [68/259] (average 5.7 changes)
+Emilian: 25.9% [70/270] (average 5.7 changes)
 
-Emilian phones: 22 consonants, 20 vowels
+Emilian phones: 22 consonants, 21 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɲ, ʤ, ʧ, θ
-Vowels: a, e, i, o, u, ˈa, ˈaː, ˈe, ˈi, ˈiː, ˈo, ˈu, ˈuː, ˈæ, ˈɔ, ˈɔː, ˈɛ, ˈɛː, ˈʌ, ˈʌu̯
+Vowels: a, e, i, o, u, ə, ˈa, ˈaː, ˈe, ˈi, ˈiː, ˈo, ˈu, ˈuː, ˈæ, ˈɔ, ˈɔː, ˈɛ, ˈɛː, ˈʌ, ˈʌu̯
 
 "BURN": /brʊsiˈaːrɛ/ <*brusiāre>
 	>Emilian: */bryzˈɛr/ - /bruzˈɛr/ <bruṡèr>
@@ -170,6 +170,33 @@ STAGE 5: EMILIAN
 tˈund > tˈuŋd	/n/ > /ŋ/ in syllable coda
 tˈuŋd > tˈoŋd	Stressed vowel changes before nasal
 tˈoŋd		Final form
+
+"NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
+	>Emilian: */vʒˈeŋ/ - /vzˈeŋ/ <vṡén>
+weːkˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
+βeːkˈiːnʊ̃ː > βekˈinʊ̃ː	Loss of vowel length distinctions
+βekˈinʊ̃ː > βekˈinʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βekˈinʊ > vekˈinʊ	/β/ > /v/
+STAGE 3: ITALO-WESTERN ROMANCE
+vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 4: WESTERN ROMANCE
+vekʲˈinʊ > vekʲˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+vekʲˈino > veʦʲˈino	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 5: GALLO-ROMANCE
+veʦʲˈino > veʦʲˈiːno	Lengthening of vowels in stressed, open syllables
+veʦʲˈiːno > veʣʲˈiːno	/ʦ/ > /ʣ/ intervocalically
+veʣʲˈiːno > veʣʲˈiːn	Loss of final unstressed vowels except /a/
+STAGE 6: GALLO-ITALIC
+veʣʲˈiːn > veʒˈiːn	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
+veʒˈiːn > veʒˈin	Loss of vowel length
+STAGE 7: EMILIAN
+veʒˈin > veʒˈiŋ	/n/ > /ŋ/ in syllable coda
+veʒˈiŋ > vʒˈiŋ	Loss of pretonic /e/
+vʒˈiŋ > vʒˈeŋ	Stressed vowel changes before nasal
+vʒˈeŋ		Final form
 
 "SHAME": /wɛrɛkˈʊnniãː/ <*verecunniam>
 	>Emilian: */vrɡˈʌɲa/ - /varɡˈʌɲa/ <vargåggna>
@@ -506,6 +533,24 @@ STAGE 4: EMILIAN
 bˈuna > bˈʌna	Stressed vowel changes before nasal
 bˈʌna		Final form
 
+"OX": /bˈɔwɛ̃ː/ <bovem>
+	>Emilian: */bˈøv/ - /bˈʌ/ <bå>
+bˈɔwɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɔwɛ̃ː > bˈɔβɛ̃ː	Pre-vocalic /w/ > /β/
+bˈɔβɛ̃ː > bˈɔβɛ̃	Loss of vowel length distinctions
+bˈɔβɛ̃ > bˈɔβɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+bˈɔβɛ > bˈɔvɛ	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+bˈɔvɛ > bwˈovɛ	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+bwˈovɛ > bwˈoːvɛ	Lengthening of vowels in stressed, open syllables
+bwˈoːvɛ > bwˈoːv	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+bwˈoːv > bwˈov	Loss of vowel length
+bwˈov > bˈøv	/wo, wu/ > /ø/
+bˈøv		Final form
+
 "MOUTH": /bˈʊkkãː/ <bucca>
 	>Emilian: */bˈoka/ - /bˈɔka/ <bòca>
 bˈʊkkãː		Etymon
@@ -748,6 +793,30 @@ STAGE 5: EMILIAN
 θˈeŋdre > θˈæŋdre	Stressed vowel changes before nasal
 θˈæŋdre		Final form
 
+"CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
+	>Emilian: */θiwtˈɛ/ - /θitˈɛ/ <zitè>
+kiːwɪtˈaːtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kiːwɪtˈaːtɛ̃ː > kiːwtˈaːtɛ̃ː	Intertonic vowel deleted between glide and obstruent
+kiːwtˈaːtɛ̃ː > kiwtˈatɛ̃	Loss of vowel length distinctions
+kiwtˈatɛ̃ > kiwtˈatɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kiwtˈatɛ > kʲiwtˈatɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲiwtˈatɛ > kʲiwtˈadɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+kʲiwtˈadɛ > ʦʲiwtˈadɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲiwtˈadɛ > ʦʲiwtˈaːdɛ	Lengthening of vowels in stressed, open syllables
+ʦʲiwtˈaːdɛ > ʦʲiwtˈaːd	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-ITALIC
+ʦʲiwtˈaːd > ʦʲiwtˈaː	Loss of postvocalic /d, ð/
+ʦʲiwtˈaː > ʦʲiwtˈa	Loss of vowel length
+STAGE 6: EMILIAN
+ʦʲiwtˈa > ʦiwtˈa	Loss of palatalization
+ʦiwtˈa > θiwtˈa	/ʦ, ʣ/ > /θ, ð/
+θiwtˈa > θiwtˈɛ	Stressed /ˈa/ > /ˈɛ/
+θiwtˈɛ		Final form
+
 "TAIL": /kˈoːdãː/ <codam>
 	>Emilian: */kˈoa/ - /kˈɔː/ <cô>
 kˈoːdãː		Etymon
@@ -833,6 +902,18 @@ STAGE 4: EMILIAN
 krˈass > krˈas	Degemination of consonants
 krˈas > krˈɛs	Stressed /ˈa/ > /ˈɛ/
 krˈɛs		Final form
+
+"BELIEVE": /krˈeere/ <crèere>
+	>Emilian: */krˈajr/ - /krˈadər/ <cràdder>
+krˈeere		Etymon
+STAGE 1: ITALO-WESTERN ROMANCE
+krˈeere > krˈere	Loss of intertonic /e/
+STAGE 2: WESTERN ROMANCE
+krˈere > krˈer	Deletion of final unstressed /e/
+STAGE 3: EMILIAN
+krˈer > krˈeːr	Stressed high and mid vowels lengthen before /r/
+krˈeːr > krˈajr	Stressed /ˈe/ > /ˈaj/ before /l, r/
+krˈajr		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>Emilian: */krˈoʒ/ - /krˈʌu̯z/ <cråuṡ>
@@ -1248,6 +1329,19 @@ STAGE 4: GALLO-ROMANCE
 frˈijðo > frˈijð	Loss of final unstressed vowels except /a/
 frˈijð		Final form
 
+"FRUIT": /frˈuːktʊ̃ː/ <frūctum>
+	>Emilian: */frˈujt/ - /frˈuːt/ <frût>
+frˈuːktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+frˈuːktʊ̃ː > frˈuktʊ̃ː	Loss of vowel length distinctions
+frˈuktʊ̃ː > frˈuktʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+frˈuktʊ > frˈukto	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+frˈukto > frˈujto	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 3: GALLO-ROMANCE
+frˈujto > frˈujt	Loss of final unstressed vowels except /a/
+frˈujt		Final form
+
 "SMOKE": /fˈuːmʊ̃ː/ <fūmum>
 	>Emilian: */fˈym/ - /fˈom/ <fómm>
 fˈuːmʊ̃ː		Etymon
@@ -1636,6 +1730,27 @@ STAGE 4: GALLO-ROMANCE
 lˈɛjrɛ > ljˈejrɛ	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
 ljˈejrɛ > ljˈejr	Loss of final unstressed vowels except /a/
 ljˈejr		Final form
+
+"LION": /ɫeˈoːnɛ̃ː/ <leōnem>
+	>Emilian: */jˈʌŋ/ - /leˈʌŋ/ <leån>
+ɫeˈoːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫeˈoːnɛ̃ː > ɫeˈonɛ̃	Loss of vowel length distinctions
+ɫeˈonɛ̃ > leˈonɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+leˈonɛ̃ > ljˈonɛ̃	Diphthongization: /IV, EV/ > /jV/
+ljˈonɛ̃ > ʎˈonɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+ʎˈonɛ̃ > ʎˈonɛ	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+ʎˈonɛ > ʎˈoːnɛ	Lengthening of vowels in stressed, open syllables
+ʎˈoːnɛ > ʎˈoːn	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-ITALIC
+ʎˈoːn > ʎˈuːn	/(w)o/ fronted to /u/ before nasals
+ʎˈuːn > ʎˈun	Loss of vowel length
+STAGE 4: EMILIAN
+ʎˈun > ʎˈuŋ	/n/ > /ŋ/ in syllable coda
+ʎˈuŋ > jˈuŋ	/ʎ/ merged with /j/
+jˈuŋ > jˈʌŋ	Stressed vowel changes before nasal
+jˈʌŋ		Final form
 
 "FREE": /lˈibɛrʊ̃/ <līberum>
 	>Emilian: */lˈivre/ - /lˈeber/ <lébber>
@@ -2969,6 +3084,20 @@ STAGE 4: EMILIAN
 sˈekk > sˈek	Degemination of consonants
 sˈek		Final form
 
+"SWORD": /spˈatʰãː/ <spatham>
+	>Emilian: */spˈɛtʰa/ - /spˈɛda/ <spèda>
+spˈatʰãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+spˈatʰãː > spˈatʰã	Loss of vowel length distinctions
+spˈatʰã > spˈatʰa	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+spˈatʰa > spˈaːtʰa	Lengthening of vowels in stressed, open syllables
+STAGE 3: GALLO-ITALIC
+spˈaːtʰa > spˈatʰa	Loss of vowel length
+STAGE 4: EMILIAN
+spˈatʰa > spˈɛtʰa	Stressed /ˈa/ > /ˈɛ/
+spˈɛtʰa		Final form
+
 "SPINE": /spˈiːnãː/ <spīnam>
 	>Emilian: */spˈena/ - /spˈeŋ/ <spén>
 spˈiːnãː		Etymon
@@ -3013,6 +3142,30 @@ stˈella > stˈeːlla	Stressed high and high-mid vowels lengthen before /l/
 stˈeːlla > stˈeːla	Degemination of consonants
 stˈeːla > stˈajla	Stressed /ˈe/ > /ˈaj/ before /l, r/
 stˈajla		Final form
+
+"ABOVE": /sˈʊpɛr/ <super>
+	>Emilian: */sˈovre/ - /sˈʌu̯vər/ <såuver>
+sˈʊpɛr		Etymon
+STAGE 1: CONTINENTAL ROMANCE
+sˈʊpɛr > sˈʊprɛ	Metathesis of final /Er, Or/ > /rE, rO/
+STAGE 2: WESTERN ROMANCE
+sˈʊprɛ > sˈoprɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+sˈoprɛ > sˈobrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+sˈobrɛ > sˈobr	Loss of final unstressed vowels except /a/
+sˈobr > sˈobre	Resolve word-final clusters by inserting /e/
+STAGE 4: GALLO-ITALIC
+sˈobre > sˈovre	/b/ > /v/ postvocalically
+sˈovre		Final form
+
+"TIME": /tˈɛmpʊs/ <tempus>
+	>Emilian: */tˈɛmps/ - /tˈæŋp/ <tänp>
+tˈɛmpʊs		Etymon
+STAGE 1: WESTERN ROMANCE
+tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 2: GALLO-ROMANCE
+tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
+tˈɛmps		Final form
 
 "THREE": /trˈeːs/ <trēs>
 	>Emilian: */trˈes/ - /trˈiː/ <trî>
@@ -3186,7 +3339,7 @@ vdˈeːr > vdˈajr	Stressed /ˈe/ > /ˈaj/ before /l, r/
 vdˈajr		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>Emilian: */vijˈæŋt/ - /vˈent/ <vént>
+	>Emilian: */vijˈæŋt/ - /vˈeŋt/ <vént>
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ > /β/
@@ -3205,7 +3358,7 @@ vijˈent > vijˈeŋt	/n/ > /ŋ/ in syllable coda
 vijˈeŋt > vijˈæŋt	Stressed vowel changes before nasal
 vijˈæŋt		Final form
 
-"CITY": /wˈiːlʲlʲãː/ <vīllam>
+"TOWN": /wˈiːlʲlʲãː/ <vīllam>
 	>Emilian: */vˈiːla/ - /vˈela/ <vélla>
 wˈiːlʲlʲãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -4136,6 +4289,24 @@ STAGE 5: EMILIAN
 θˈiŋk > θˈeŋk	Stressed vowel changes before nasal
 θˈeŋk		Final form
 
+"ROMAN": /roːmˈaːnʊ̃ː/ <rōmānum>
+	>Emilian: /rumˈaŋ/ <rumàn> (9 changes)
+roːmˈaːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+roːmˈaːnʊ̃ː > romˈanʊ̃ː	Loss of vowel length distinctions
+romˈanʊ̃ː > romˈanʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+romˈanʊ > romˈano	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+romˈano > romˈaːno	Lengthening of vowels in stressed, open syllables
+romˈaːno > romˈaːn	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+romˈaːn > rumˈaːn	Unstressed /o/ raised to /u/
+rumˈaːn > rumˈan	Loss of vowel length
+STAGE 5: EMILIAN
+rumˈan > rumˈaŋ	/n/ > /ŋ/ in syllable coda
+rumˈaŋ		Final form
+
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Emilian: /sˈɛl/ <sèl> (7 changes)
 sˈaɫɛ̃ː		Etymon
@@ -4227,6 +4398,22 @@ STAGE 4: EMILIAN
 sˈol > sˈoːl	Stressed high and high-mid vowels lengthen before /l/
 sˈoːl > sˈʌu̯l	Stressed /ˈo/ > /ˈʌu̯/ before /l, r/
 sˈʌu̯l		Final form
+
+"BULL": /tˈau̯rʊ̃ː/ <taurum>
+	>Emilian: /tˈɔːr/ <tôr> (7 changes)
+tˈau̯rʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈau̯rʊ̃ː > tˈau̯rʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈau̯rʊ > tˈau̯ro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+tˈau̯ro > tˈawro	/au̯/ > /aw/
+STAGE 3: GALLO-ROMANCE
+tˈawro > tˈawr	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+tˈawr > tˈɔr	/aw, aβ/ > /ɔ/
+STAGE 5: EMILIAN
+tˈɔr > tˈɔːr	Stressed high and mid vowels lengthen before /r/
+tˈɔːr		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>Emilian: /tˈɛra/ <tèra> (3 changes)

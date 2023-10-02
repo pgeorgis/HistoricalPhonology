@@ -263,8 +263,10 @@ def WesternRomance(word, regions=[], **kwargs):
         description='Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/'
     )
     word.multisub(
-        patterns=[r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
-        repls=[r'\2\3', r'\2\2'],
+        patterns=[r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([mn])',
+                  r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', 
+                  r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
+        repls=[r'\2\3', r'\2\3', r'\2\2'],
         description='Simplification of consonant clusters: C1C2C3 > C2C3, C1C2 > C2C2'
     )
 

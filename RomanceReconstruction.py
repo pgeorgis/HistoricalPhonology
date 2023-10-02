@@ -1906,8 +1906,8 @@ def Oil2OldFrench(word, **kwargs):
     #Resulting hiatus of double vowels simplified
     word.sub(r'([aeɛioɔuy])ˈ?\1', r'\1', description='Simplification of double vowels in hiatus')
 
-    #Insertion of /v/ to break hiatus when V1 is rounded (before other vowels too?)
-    word.sub(r'([oɔuy])(ˈ?[eɛ])', r'\1v\2', description='Insertion of /v/ to break hiatus when first vowel is rounded')
+    #Insertion of /v/ to break hiatus when V1 is (back) rounded (before other vowels too?)
+    word.sub(r'([oɔu])(ˈ?[eɛ])', r'\1v\2', description='Insertion of /v/ to break hiatus when first vowel is rounded')
 
     #/jɛ/ > /ɛ/ in closed syllables (?)
     word.sub_syl(r'jˈɛ(?!̃)', r'ˈɛ', syl_type='CLOSED', description='/jɛ/ > /ɛ/ in closed syllables')

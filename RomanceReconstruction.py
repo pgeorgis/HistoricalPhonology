@@ -1732,7 +1732,7 @@ def Oil(word, **kwargs):
     word.multisub(
         patterns=[
             r'^([^aeɛəioɔu]*)ˈeː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈoː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'^([^aeɛəioɔu]*)ˈoː?(?=[^mnɲŋʎjʃʒʧʤʣʦwv][aeɛəioɔur]|$)',
             r'^([^aeɛəioɔu]*)ˈaː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
         ],
         repls=[r'\1ˈej', r'\1ˈow', r'\1ˈae̯'],

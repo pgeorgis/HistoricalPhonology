@@ -2284,6 +2284,9 @@ def Rhaeto2Romansch(word, **kwargs):
         repls=['ʃ', 'ʧ', 'ʤ', 'ʨ'],
         description='/sʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʧ, ʤ, ʨ/'
     )
+    
+    # Initial /s/ > /ʃ/ before plosives
+    word.sub('^s(?=[ptk])', 'ʃ', description='Initial /s/ > /ʃ/ before plosives')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'ʥ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')

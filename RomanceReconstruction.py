@@ -11,6 +11,9 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     # Multiword expressions re-analized as single phonological word 
     word.sub('‿', '', description='Multiword expressions re-analized as single phonological word')
     
+    # Aspirated stops (borrowed from Greek) merged with unaspirated equivalents (unsure of timing?)
+    word.sub('ʰ', '', description='Aspirated stops (borrowed from Greek) merged with unaspirated equivalents')
+    
     #Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
     word.multisub(
         patterns = ['ae̯', 'oe̯'],

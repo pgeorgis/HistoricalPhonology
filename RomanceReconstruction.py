@@ -1734,11 +1734,11 @@ def Oil(word, **kwargs):
     #Diphthongization of /e, o, a/ > /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
     word.multisub(
         patterns=[
-            r'^([^aeɛəioɔu]*)ˈeː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈoː?(?=[^mnɲŋʎjʃʒʧʤʣʦwv][aeɛəioɔur]|$)',
-            r'^([^aeɛəioɔu]*)ˈaː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
+            r'ˈeː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)',
+            r'ˈoː?(?=[^mnɲŋʎjʃʒʧʤʣʦwv][aeɛəioɔur]|$)',
+            r'ˈaː?(?=[^mnɲŋʎjʃʒʧʤʣʦw][aeɛəioɔur]|$)'
         ],
-        repls=[r'\1ˈej', r'\1ˈow', r'\1ˈae̯'],
+        repls=[r'ˈej', r'ˈow', r'ˈae̯'],
         syl_type='OPEN',
         use_context=True,
         illegal_onset=[r'[bdɡβðɣmn]r'],

@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
-from phonUtils.initPhoneData import vowels, consonants, obstruents
+from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
@@ -1505,12 +1505,18 @@ def Old2ModernOccitan(word, **kwargs):
         description='Deletion of certain word-final consonants'
     )
 
-    #Degemination of /l, n/
-    word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')
-
     #Depalatalization of /ʎ/ in syllable coda
     word.sub_syl('(?<!^)ʎ', 'l', syl_type='CLOSED', description='Depalatalization of /ʎ/ in syllable coda')
     word.sub_syl('(?<!^)ɲ(?!$)', 'n', syl_type='CLOSED', use_context=True, description='Depalatalization of /ɲ/ in word-medial syllable coda')
+
+    # Stressed /e/ lowers to /ɛ/ before single, non-dorsal sonorants in closed syllables
+    word.sub_syl(rf'ˈe(?=[{sonorants}])', 'ˈɛ', 
+                 syl_type='CLOSED', 
+                 exception=[r'ˈɛ[jʎɲŋ]', r'ˈɛll'], 
+                 description='Stressed /e/ lowers to /ɛ/ before single sonorants')
+
+    #Degemination of /l, n/
+    word.transform(degeminate, phones=['l', 'n'], description='Degemination of /l, n/')
 
     #Unstressed vowel reduction
     word.multisub(

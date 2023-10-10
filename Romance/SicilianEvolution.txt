@@ -1,8 +1,8 @@
 Sicilian: 46.5% [134/288] (average 3.8 changes)
 
-Sicilian phones: 31 consonants, 16 vowels
+Sicilian phones: 31 consonants, 13 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɕ, ɖ, ɟ, ɡ, ɲ, ɽ, ɾ, ʃ, ʈ, ʐ, ʤ, ʦ, ʧ
-Vowels: a, i, o, u, ə, ɪ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ, ˈɪ, ˈʊ
+Vowels: a, i, o, u, ɪ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>Sicilian: */kˈɔlpʊ/ - /kˈoɾpʊ/ <corpu>
@@ -51,13 +51,16 @@ STAGE 5: SICILIAN
 ɡjˈaʧʧʊ > ɟjˈaʧʧʊ	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
 ɟjˈaʧʧʊ		Final form
 
-"WINTER": /ĩːvˈɛrnʊ̃ː/ <*invernum>
-	>Sicilian: */invˈɛrnʊ/ - /mmˈɛɾnʊ~nvˈɛɾnʊ/ <mmernu~nvèrnu>
-ĩːvˈɛrnʊ̃ː		Etymon
+"WINTER": /ĩːwˈɛrnʊ̃ː/ <*invernum>
+	>Sicilian: */ivˈɛrnʊ/ - /mmˈɛɾnʊ~nvˈɛɾnʊ/ <mmernu~nvèrnu>
+ĩːwˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ĩːvˈɛrnʊ̃ː > ĩvˈɛrnʊ̃ː	Loss of vowel length distinctions
-ĩvˈɛrnʊ̃ː > invˈɛrnʊ	Loss of vowel nasalization
-invˈɛrnʊ		Final form
+ĩːwˈɛrnʊ̃ː > ĩːβˈɛrnʊ̃ː	Pre-vocalic /w/ > /β/
+ĩːβˈɛrnʊ̃ː > ĩβˈɛrnʊ̃ː	Loss of vowel length distinctions
+ĩβˈɛrnʊ̃ː > iβˈɛrnʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+iβˈɛrnʊ > ivˈɛrnʊ	/β/ > /v/
+ivˈɛrnʊ		Final form
 
 "ISLAND": /ˈisʊla/ <*isula>
 	>Sicilian: */ˈizula/ - /ˈizʊla/ <ìsula>
@@ -110,7 +113,7 @@ kwˈakkja > kwˈaccja	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, �
 kwˈaccja		Final form
 
 "ALL (SG)": /tˈoːttʊ̃ː/ <*tōttum>
-	>Sicilian: */tˈottʊ/ - /tˈʊttʊ/ <tuttu>
+	>Sicilian: */tˈottʊ/ - /tˈuttʊ/ <tuttu>
 tˈoːttʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈoːttʊ̃ː > tˈottʊ̃ː	Loss of vowel length distinctions
@@ -560,15 +563,18 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔrpʊ̃ː > kˈɔrpʊ	Loss of vowel nasalization
 kˈɔrpʊ		Final form
 
-"BELIEVE": /krˈeere/ <crèere>
-	>Sicilian: */krˈirɪ/ - /kɾˈiɾɪɾɪ/ <cridiri>
-krˈeere		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-krˈeere > krˈere	Loss of intertonic /e/
-STAGE 2: SICILIAN
-krˈere > krˈire	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
-krˈire > krˈirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
-krˈirɪ		Final form
+"BELIEVE": /krˈeːdɛrɛ/ <crēdere>
+	>Sicilian: */krˈeɾirɪ/ - /kɾˈiɾɪɾɪ/ <cridiri>
+krˈeːdɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+krˈedɛrɛ > krˈedere	Unstressed /ɛ, ɔ/ > /e, o/
+krˈedere > krˈeɾere	Rhotacism: single intervocalic /d/ > /ɾ/
+STAGE 3: SICILIAN
+krˈeɾere > krˈeɾire	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
+krˈeɾire > krˈeɾirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+krˈeɾirɪ		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>Sicilian: */krˈuɕɪ/ - /kɾˈuɕɪ/ <cruci>
@@ -589,7 +595,7 @@ krˈuɕe > krˈuɕɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 krˈuɕɪ		Final form
 
 "FINGER": /dˈɪɡɪtʊ̃ː/ <digitum>
-	>Sicilian: */dˈetʊ/ - /jˈiɾitʊ~jˈɪtʊ/ <jìditu~jitu>
+	>Sicilian: */dˈetʊ/ - /jˈiɾitʊ~jˈitʊ/ <jìditu~jitu>
 dˈɪɡɪtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɪɡɪtʊ̃ː > dˈɪɡɪtʊ	Loss of vowel nasalization
@@ -868,7 +874,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈɔssʊ		Final form
 
 "DROP": /ɡˈʊttãː/ <guttam>
-	>Sicilian: */ɡˈutta/ - /ɡˈuʧʧə/ <guccia>
+	>Sicilian: */ɡˈutta/ - /ɡˈuʧʧa/ <guccia>
 ɡˈʊttãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈʊttãː > ɡˈʊttã	Loss of vowel length distinctions
@@ -1045,11 +1051,11 @@ STAGE 4: SICILIAN
 levˈare > levˈarɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 levˈarɪ		Final form
 
-"FREE": /lˈibɛrʊ̃/ <līberum>
+"FREE": /lˈibɛrʊ̃ː/ <līberum>
 	>Sicilian: */lˈibrʊ/ - /lˈibbɪɾʊ/ <lìbbiru>
-lˈibɛrʊ̃		Etymon
+lˈibɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
+lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 lˈibɛrʊ > lˈibrʊ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
 lˈibrʊ		Final form

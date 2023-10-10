@@ -1,7 +1,7 @@
-Brazilian Portuguese: 68.1% [218/320] (average 5.9 changes)
+Brazilian Portuguese: 67.8% [217/320] (average 5.9 changes)
 
-Brazilian Portuguese phones: 26 consonants, 23 vowels
-Consonants: b, d, f, h, j, j̃, k, l, m, n, p, s, t, v, w, w̃, z, ɡ, ɦ, ɾ, ʃ, ʎ, ʒ, ʤ, ʧ, ˈj̃
+Brazilian Portuguese phones: 25 consonants, 23 vowels
+Consonants: b, d, f, h, j, j̃, k, l, m, n, p, s, t, v, w, w̃, z, ɡ, ɦ, ɾ, ʃ, ʎ, ʒ, ʤ, ʧ
 Vowels: a, e, ẽ, i, ĩ, o, õ, u, ũ, ɐ, ɐ̃, ˈa, ˈe, ˈẽ, ˈi, ˈĩ, ˈo, ˈõ, ˈu, ˈũ, ˈɐ̃, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
@@ -27,15 +27,16 @@ STAGE 6: BRAZILIAN PORTUGUESE
 aɾzˈilɐ > aɦzˈilɐ	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
 aɦzˈilɐ		Final form
 
-"BURN": /kajmˈaːre/ <*caimāre>
+"BURN": /kajmˈaːrɛ/ <*caimāre>
 	>Brazilian Portuguese: */kajmˈah/ - /kejmˈah/ <queimar>
-kajmˈaːre		Etymon
+kajmˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kajmˈaːre > kajmˈare	Loss of vowel length distinctions
-STAGE 2: WESTERN ROMANCE
-kajmˈare > kajmˈar	Deletion of final unstressed /e/
+kajmˈaːrɛ > kajmˈarɛ	Loss of vowel length distinctions
+STAGE 2: IBERO-ROMANCE
+kajmˈarɛ > kajmˈare	Unstressed /ɛ, ɔ/ > /e, o/
 STAGE 3: GALICIAN-PORTUGUESE
-kajmˈar > kajmˈaɾ	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+kajmˈare > kajmˈaɾe	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+kajmˈaɾe > kajmˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
 STAGE 4: BRAZILIAN PORTUGUESE
 kajmˈaɾ > kajmˈah	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
 kajmˈah		Final form
@@ -77,18 +78,21 @@ STAGE 3: MODERN PORTUGUESE
 ˈɛu > ˈɛw	Diphthongization: /Vu, Vo/ > /Vw/
 ˈɛw		Final form
 
-"THIN": /fˈiːnũː/ <*fīnum>
+"THIN": /fˈiːnʊ̃ː/ <*fīnum>
 	>Brazilian Portuguese: */fˈĩj̃u/ - /fˈĩnu/ <fino>
-fˈiːnũː		Etymon
+fˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnũː > fˈinũ	Loss of vowel length distinctions
-fˈinũ > fˈinu	Loss of vowel nasalization
-STAGE 2: GALICIAN-PORTUGUESE
-fˈinu > fˈiŋu	/m, n/ > /ŋ/ intervocalically and in syllable coda
-fˈiŋu > fˈĩŋu	Nasalization of vowels before /ŋ, m/
-STAGE 3: OLD PORTUGUESE
-fˈĩŋu > fˈĩu	Deletion of /ŋ/ after nasalized vowels
-fˈĩu > fˈĩj̃u	Resolution of nasal vowels in hiatus
+fˈiːnʊ̃ː > fˈinʊ̃ː	Loss of vowel length distinctions
+fˈinʊ̃ː > fˈinʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈinʊ > fˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALICIAN-PORTUGUESE
+fˈino > fˈiŋo	/m, n/ > /ŋ/ intervocalically and in syllable coda
+fˈiŋo > fˈĩŋo	Nasalization of vowels before /ŋ, m/
+STAGE 4: OLD PORTUGUESE
+fˈĩŋo > fˈĩo	Deletion of /ŋ/ after nasalized vowels
+fˈĩo > fˈĩj̃o	Resolution of nasal vowels in hiatus
+fˈĩj̃o > fˈĩj̃u	Final unstressed vowel reduction
 fˈĩj̃u		Final form
 
 "STRENGTH": /fˈɔrtiãː/ <*fortiam>
@@ -125,6 +129,25 @@ STAGE 3: GALICIAN-PORTUGUESE
 STAGE 4: OLD PORTUGUESE
 ɡɾˈasa > ɡɾˈasɐ	Final unstressed vowel reduction
 ɡɾˈasɐ		Final form
+
+"WINTER": /ĩːwˈɛrnʊ̃ː/ <*invernum>
+	>Brazilian Portuguese: */ivˈɛɦnu/ - /ĩvˈɛɦnu/ <inverno>
+ĩːwˈɛrnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ĩːwˈɛrnʊ̃ː > ĩːβˈɛrnʊ̃ː	Pre-vocalic /w/ > /β/
+ĩːβˈɛrnʊ̃ː > ĩβˈɛrnʊ̃ː	Loss of vowel length distinctions
+ĩβˈɛrnʊ̃ː > iβˈɛrnʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+iβˈɛrnʊ > ivˈɛrnʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ivˈɛrnʊ > ivˈɛrno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 4: GALICIAN-PORTUGUESE
+ivˈɛrno > ivˈɛɾno	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 5: OLD PORTUGUESE
+ivˈɛɾno > ivˈɛɾnu	Final unstressed vowel reduction
+STAGE 6: BRAZILIAN PORTUGUESE
+ivˈɛɾnu > ivˈɛɦnu	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
+ivˈɛɦnu		Final form
 
 "ISLAND": /ˈisʊla/ <*isula>
 	>Brazilian Portuguese: */ˈizlɐ/ - /ˈiʎɐ/ <ilha>
@@ -1093,11 +1116,11 @@ STAGE 4: OLD PORTUGUESE
 ʧˈɐ̃w̃ > ʃˈɐ̃w̃	Spirantization: /ʧ/ > /ʃ/
 ʃˈɐ̃w̃		Final form
 
-"FREE": /lˈibɛrʊ̃/ <līberum>
+"FREE": /lˈibɛrʊ̃ː/ <līberum>
 	>Brazilian Portuguese: */lˈivɾu/ - /lˈivɾi/ <livre>
-lˈibɛrʊ̃		Etymon
+lˈibɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
+lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
@@ -1224,7 +1247,7 @@ nˈɛla > nˈɛlɐ	Final unstressed vowel reduction
 nˈɛlɐ		Final form
 
 "NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
-	>Brazilian Portuguese: */neɡˈũ/ - /nẽˈj̃ũ/ <nenhum>
+	>Brazilian Portuguese: */neɡˈũ/ - /nẽj̃ˈũ/ <nenhum>
 nɛk‿ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɛk‿ˈuːnʊ̃ː > nɛkˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word
@@ -2009,25 +2032,6 @@ STAGE 3: IBERO-ROMANCE
 STAGE 4: OLD PORTUGUESE
 ɡˈato > ɡˈatu	Final unstressed vowel reduction
 ɡˈatu		Final form
-
-"WINTER": /ĩːvˈɛrnʊ̃ː/ <*invernum>
-	>Brazilian Portuguese: /ĩvˈɛɦnu/ <inverno> (12 changes)
-ĩːvˈɛrnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ĩːvˈɛrnʊ̃ː > ĩvˈɛrnʊ̃ː	Loss of vowel length distinctions
-ĩvˈɛrnʊ̃ː > invˈɛrnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-invˈɛrnʊ > invˈɛrno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALICIAN-PORTUGUESE
-invˈɛrno > iŋvˈɛrno	/m, n/ > /ŋ/ intervocalically and in syllable coda
-iŋvˈɛrno > ĩŋvˈɛrno	Nasalization of vowels before /ŋ, m/
-ĩŋvˈɛrno > ĩŋvˈɛɾno	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 4: OLD PORTUGUESE
-ĩŋvˈɛɾno > ĩvˈɛɾno	Deletion of /ŋ/ after nasalized vowels
-ĩvˈɛɾno > ĩvˈɛɾnu	Final unstressed vowel reduction
-STAGE 5: BRAZILIAN PORTUGUESE
-ĩvˈɛɾnu > ĩvˈɛɦnu	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
-ĩvˈɛɦnu		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
 	>Brazilian Portuguese: /mˈɛw/ <mel> (6 changes)
@@ -3036,16 +3040,21 @@ STAGE 5: OLD PORTUGUESE
 kˈoʃa > kˈoʃɐ	Final unstressed vowel reduction
 kˈoʃɐ		Final form
 
-"BELIEVE": /krˈeere/ <crèere>
-	>Brazilian Portuguese: /kɾˈeh/ <crer> (4 changes)
-krˈeere		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-krˈeere > krˈere	Loss of intertonic /e/
+"BELIEVE": /krˈeːdɛrɛ/ <crēdere>
+	>Brazilian Portuguese: /kɾˈeh/ <crer> (8 changes)
+krˈeːdɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-krˈere > krˈer	Deletion of final unstressed /e/
-STAGE 3: GALICIAN-PORTUGUESE
+krˈedɛrɛ > krˈeðɛrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+krˈeðɛrɛ > krˈeðrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: IBERO-ROMANCE
+krˈeðrɛ > krˈeðre	Unstressed /ɛ, ɔ/ > /e, o/
+krˈeðre > kreðˈer	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
+kreðˈer > krˈer	Syncope of /ð/ between identical vowels
+STAGE 4: GALICIAN-PORTUGUESE
 krˈer > kɾˈeɾ	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 4: BRAZILIAN PORTUGUESE
+STAGE 5: BRAZILIAN PORTUGUESE
 kɾˈeɾ > kɾˈeh	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
 kɾˈeh		Final form
 

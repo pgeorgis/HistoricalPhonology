@@ -1,7 +1,7 @@
-Corsican: 11.1% [35/315] (average 3.2 changes)
+Corsican: 10.8% [34/315] (average 3.3 changes)
 
-Corsican phones: 28 consonants, 12 vowels
-Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɱ, ɲ, ʃ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ
+Corsican phones: 27 consonants, 12 vowels
+Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʃ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ
 Vowels: a, e, i, o, u, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
@@ -44,6 +44,14 @@ kˈɔlpʊ		Final form
 ˈɛɔ		Etymon
 ˈɛɔ		Final form
 
+"THIN": /fˈiːnʊ̃ː/ <*fīnum>
+	>Corsican: */fˈinʊ/ - /fˈinu/ <fìnu>
+fˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːnʊ̃ː > fˈinʊ̃ː	Loss of vowel length distinctions
+fˈinʊ̃ː > fˈinʊ	Loss of vowel nasalization
+fˈinʊ		Final form
+
 "CAT": /ɡˈattʊ̃ː/ <*gattum>
 	>Corsican: */ɡˈattʊ/ - /ɡˈattu~ɟˈattu/ <gattu~ghjattu>
 ɡˈattʊ̃ː		Etymon
@@ -67,13 +75,16 @@ STAGE 4: ITALO-DALMATIAN
 ɡʎˈaʧʧʊ > ɡjˈaʧʧʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 ɡjˈaʧʧʊ		Final form
 
-"WINTER": /ĩːvˈɛrnʊ̃ː/ <*invernum>
-	>Corsican: */invˈɛrnʊ/ - /iɱvˈɛrnu/ <invernu>
-ĩːvˈɛrnʊ̃ː		Etymon
+"WINTER": /ĩːwˈɛrnʊ̃ː/ <*invernum>
+	>Corsican: */ivˈɛrnʊ/ - /imvˈɛrnu/ <invernu>
+ĩːwˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ĩːvˈɛrnʊ̃ː > ĩvˈɛrnʊ̃ː	Loss of vowel length distinctions
-ĩvˈɛrnʊ̃ː > invˈɛrnʊ	Loss of vowel nasalization
-invˈɛrnʊ		Final form
+ĩːwˈɛrnʊ̃ː > ĩːβˈɛrnʊ̃ː	Pre-vocalic /w/ > /β/
+ĩːβˈɛrnʊ̃ː > ĩβˈɛrnʊ̃ː	Loss of vowel length distinctions
+ĩβˈɛrnʊ̃ː > iβˈɛrnʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+iβˈɛrnʊ > ivˈɛrnʊ	/β/ > /v/
+ivˈɛrnʊ		Final form
 
 "ISLAND": /ˈisʊla/ <*isula>
 	>Corsican: */ˈizʊla/ - /ˈizula/ <isula>
@@ -748,12 +759,12 @@ STAGE 2: ITALO-DALMATIAN
 kˈɔksa > kˈɔʃʃa	Consonant clusters become geminates
 kˈɔʃʃa		Final form
 
-"BELIEVE": /krˈeere/ <crèere>
-	>Corsican: */krˈere/ - /krˈɛde/ <crede>
-krˈeere		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-krˈeere > krˈere	Loss of intertonic /e/
-krˈere		Final form
+"BELIEVE": /krˈeːdɛrɛ/ <crēdere>
+	>Corsican: */krˈedɛrɛ/ - /krˈɛde/ <crede>
+krˈeːdɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
+krˈedɛrɛ		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
 	>Corsican: */krˈʊʧɛ/ - /krˈɔʧe/ <croce>
@@ -2749,14 +2760,6 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: CONTINENTAL ROMANCE
 βˈos > vˈos	/β/ > /v/
 vˈos		Final form
-
-"THIN": /fˈiːnũː/ <*fīnum>
-	>Corsican: /fˈinu/ <fìnu> (2 changes)
-fˈiːnũː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnũː > fˈinũ	Loss of vowel length distinctions
-fˈinũ > fˈinu	Loss of vowel nasalization
-fˈinu		Final form
 
 "STRENGTH": /fˈɔrtiãː/ <*fortiam>
 	>Corsican: /fˈɔrʦa/ <forza> (5 changes)

@@ -1,8 +1,8 @@
-Piedmontese: 41.6% [111/267] (average 6.4 changes)
+Piedmontese: 41.2% [110/267] (average 6.4 changes)
 
-Piedmontese phones: 20 consonants, 18 vowels
+Piedmontese phones: 20 consonants, 15 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʤ, ʧ
-Vowels: a, e, i, o, u, y, ə, ɛ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈy, ˈø, ˈɔ, ˈə, ˈɛ
+Vowels: a, e, i, u, y, ə, ˈa, ˈe, ˈi, ˈu, ˈy, ˈø, ˈɔ, ˈə, ˈɛ
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>Piedmontese: */kˈɔwp/ - /kˈulp/ <colp>
@@ -18,20 +18,37 @@ STAGE 4: PIEDMONTESE
 kˈɔlp > kˈɔwp	/l/ > /w/ in syllable coda
 kˈɔwp		Final form
 
-"THIN": /fˈiːnũː/ <*fīnum>
+"THIN": /fˈiːnʊ̃ː/ <*fīnum>
 	>Piedmontese: */fˈiŋ/ - /fˈin/ <fin>
-fˈiːnũː		Etymon
+fˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnũː > fˈinũ	Loss of vowel length distinctions
-fˈinũ > fˈinu	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-fˈinu > fˈiːnu	Lengthening of vowels in stressed, open syllables
-fˈiːnu > fˈiːn	Loss of final unstressed vowels except /a/
-STAGE 3: GALLO-ITALIC
+fˈiːnʊ̃ː > fˈinʊ̃ː	Loss of vowel length distinctions
+fˈinʊ̃ː > fˈinʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈinʊ > fˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+fˈino > fˈiːno	Lengthening of vowels in stressed, open syllables
+fˈiːno > fˈiːn	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
 fˈiːn > fˈin	Loss of vowel length
-STAGE 4: PIEDMONTESE
+STAGE 5: PIEDMONTESE
 fˈin > fˈiŋ	/n/ > /ŋ/ in syllable coda
 fˈiŋ		Final form
+
+"WINTER": /ĩːwˈɛrnʊ̃ː/ <*invernum>
+	>Piedmontese: */ivˈɛrn/ - /invˈɛrn/ <invern>
+ĩːwˈɛrnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ĩːwˈɛrnʊ̃ː > ĩːβˈɛrnʊ̃ː	Pre-vocalic /w/ > /β/
+ĩːβˈɛrnʊ̃ː > ĩβˈɛrnʊ̃ː	Loss of vowel length distinctions
+ĩβˈɛrnʊ̃ː > iβˈɛrnʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+iβˈɛrnʊ > ivˈɛrnʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ivˈɛrnʊ > ivˈɛrno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 4: GALLO-ROMANCE
+ivˈɛrno > ivˈɛrn	Loss of final unstressed vowels except /a/
+ivˈɛrn		Final form
 
 "ISLAND": /ˈisʊla/ <*isula>
 	>Piedmontese: */ˈizla/ - /ˈisla/ <isla>
@@ -685,16 +702,20 @@ STAGE 4: LOMBARD-PIEDMONTESE
 krˈass > krˈas	Degemination of consonants
 krˈas		Final form
 
-"BELIEVE": /krˈeere/ <crèere>
-	>Piedmontese: */krˈe/ - /kərdˈe/ <chërde>
-krˈeere		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
-krˈeere > krˈere	Loss of intertonic /e/
+"BELIEVE": /krˈeːdɛrɛ/ <crēdere>
+	>Piedmontese: */krˈere/ - /kərdˈe/ <chërde>
+krˈeːdɛrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-krˈere > krˈer	Deletion of final unstressed /e/
-STAGE 3: PIEDMONTESE
-krˈer > krˈe	Loss of final /r/
-krˈe		Final form
+krˈedɛrɛ > krˈeðɛrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+krˈeðɛrɛ > krˈeðrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+krˈeðrɛ > krˈeðr	Loss of final unstressed vowels except /a/
+krˈeðr > krˈeðre	Resolve word-final clusters by inserting /e/
+STAGE 4: GALLO-ITALIC
+krˈeðre > krˈere	Loss of postvocalic /d, ð/
+krˈere		Final form
 
 "SHORT": /kˈʊrtʊ̃ː/ <curtum>
 	>Piedmontese: */kˈurt/ - /kˈyrt/ <curt>
@@ -870,7 +891,7 @@ fˈaːr > fˈar	Loss of vowel length
 fˈar		Final form
 
 "WOMAN": /fˈeːmɪnãː/ <fēminam>
-	>Piedmontese: */fˈemna/ - /fˈomna/ <fomna>
+	>Piedmontese: */fˈemna/ - /fˈɔmna/ <fomna>
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈeːmɪnãː > fˈemɪnã	Loss of vowel length distinctions
@@ -1132,7 +1153,7 @@ STAGE 5: GALLO-ITALIC
 ʤˈyʣʣe		Final form
 
 "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Piedmontese: */ʤˈoeŋ/ - /ʤˈuvo/ <giovo>
+	>Piedmontese: */ʤˈoeŋ/ - /ʤˈuvu/ <giovo>
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1256,11 +1277,11 @@ STAGE 5: LOMBARD-PIEDMONTESE
 ljˈevre > lˈevre	Monophthongization: /je, wo/ > /e, ø/
 lˈevre		Final form
 
-"FREE": /lˈibɛrʊ̃/ <līberum>
+"FREE": /lˈibɛrʊ̃ː/ <līberum>
 	>Piedmontese: */lˈivre/ - /lˈiber/ <lìber>
-lˈibɛrʊ̃		Etymon
+lˈibɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈibɛrʊ̃ > lˈibɛrʊ	Loss of vowel nasalization
+lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
@@ -1604,7 +1625,7 @@ nˈuːm > nˈum	Loss of vowel length
 nˈum		Final form
 
 "NOT": /noːn/ <nōn>
-	>Piedmontese: */nuŋ/ - /nɛŋ/ <nen>
+	>Piedmontese: */nuŋ/ - /nˈɛŋ/ <nen>
 noːn		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 noːn > non	Loss of vowel length distinctions
@@ -2591,18 +2612,6 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: LOMBARD-PIEDMONTESE
 ɡˈatt > ɡˈat	Degemination of consonants
 ɡˈat		Final form
-
-"WINTER": /ĩːvˈɛrnʊ̃ː/ <*invernum>
-	>Piedmontese: /invˈɛrn/ <invern> (6 changes)
-ĩːvˈɛrnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ĩːvˈɛrnʊ̃ː > ĩvˈɛrnʊ̃ː	Loss of vowel length distinctions
-ĩvˈɛrnʊ̃ː > invˈɛrnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-invˈɛrnʊ > invˈɛrno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-invˈɛrno > invˈɛrn	Loss of final unstressed vowels except /a/
-invˈɛrn		Final form
 
 "BE BORN": /nˈaskɛrɛ/ <*nascere>
 	>Piedmontese: /nˈase/ <nasse> (7 changes)
@@ -3618,17 +3627,21 @@ lˈuːm > lˈyːm	/u/ fronted to /y/
 lˈyːm > lˈym	Loss of vowel length
 lˈym		Final form
 
-"EAT": /manduːkˈaːre/ <mandūcāre>
-	>Piedmontese: /maŋʤˈe/ <mangé> (8 changes)
-manduːkˈaːre		Etymon
+"EAT": /manduːkˈaːrɛ/ <mandūcāre>
+	>Piedmontese: /maŋʤˈe/ <mangé> (10 changes)
+manduːkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-manduːkˈaːre > mandukˈare	Loss of vowel length distinctions
+manduːkˈaːrɛ > mandukˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
-mandukˈare > manduɡˈare	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-manduɡˈare > mandɡˈare	Loss of intertonic (unstressed, word medial) vowels except /a/
-mandɡˈare > manʤˈare	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
-manʤˈare > manʤˈar	Deletion of final unstressed /e/
-STAGE 3: PIEDMONTESE
+mandukˈarɛ > manduɡˈarɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+manduɡˈarɛ > mandɡˈarɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+mandɡˈarɛ > manʤˈarɛ	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
+STAGE 3: GALLO-ROMANCE
+manʤˈarɛ > manʤˈaːrɛ	Lengthening of vowels in stressed, open syllables
+manʤˈaːrɛ > manʤˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+manʤˈaːr > manʤˈar	Loss of vowel length
+STAGE 5: PIEDMONTESE
 manʤˈar > manʤˈer	Stressed /ar/ > /er/ in polysyllabic words
 manʤˈer > manʤˈe	Loss of final /r/
 manʤˈe > maŋʤˈe	/n/ > /ŋ/ in syllable coda

@@ -24,26 +24,41 @@ def Old2MiddleChinese(word, pos='', **kwargs):
 
     # Tonogenesis
     # Syllables ending in /ʔ/ acquire rising tone, loss of glottalized consonant
-    word.sub_syl('.ʔ$', '³⁵', syl_type='CLOSED', description='Syllables ending in /ʔ/ acquire rising tone')
+    word.sub_syl('ʔ$', '³⁵', syl_type='CLOSED', description='Syllables ending in /ʔ/ acquire rising tone')
 
     return word
 
-def MiddleChinese2Mandarin(word, **kwargs):
+def MC2Mandarin(word, **kwargs):
     word.set_stage('Mandarin')
 
     return word
 
-def MiddleChinese2Cantonese(word, **kwargs):
-    word.set_stage('Cantonese')
+def MC2Jin(word, **kwargs):
+    word.set_stage('Jin')
 
     return word
 
-def MiddleChinese2Hakka(word, **kwargs):
+def MC2Xiang(word, **kwargs):
+    word.set_stage('Xiang')
+
+    return word
+
+def MC2Gan(word, **kwargs):
+    word.set_stage('Gan')
+
+    return word
+
+def MC2Yue(word, **kwargs):
+    word.set_stage('Yue')
+
+    return word
+
+def MC2Hakka(word, **kwargs):
     word.set_stage('Hakka')
 
     return word
 
-def MiddleChinese2Wu(word, **kwargs):
+def MC2Wu(word, **kwargs):
     word.set_stage('Wu')
 
     return word
@@ -56,6 +71,11 @@ def Wu2Shanghainese(word, **kwargs):
 def OldChinese2Min(word, **kwargs):
     word = Word(word)
     word.set_stage('Min')
+
+    return word
+
+def Min2MinBei(word, **kwargs):
+    word.set_stage('Min Bei')
 
     return word
 
@@ -84,7 +104,7 @@ def MinNan2Teochew(word, **kwargs):
 
     return word
 
-def MiddleChinese2Korean(word, **kwargs):
+def MC2Korean(word, **kwargs):
     word.set_stage('Sino-Korean')
 
     # Loss of tones
@@ -95,7 +115,7 @@ def MiddleChinese2Korean(word, **kwargs):
 
     return word
 
-def MiddleChinese2Japanese(word, **kwargs):
+def MC2Japanese(word, **kwargs):
     word.set_stage('Sino-Japanese')
 
     # Loss of tones
@@ -109,7 +129,7 @@ def MiddleChinese2Japanese(word, **kwargs):
 
     return word
 
-def MiddleChinese2Vietnamese(word, **kwargs):
+def MC2Vietnamese(word, **kwargs):
     word.set_stage('Sino-Vietnamese')
 
     #/p, pʰ, t~d/ > /ɓ, f, ɗ/
@@ -137,19 +157,31 @@ MiddleChinese = Lect(
 Mandarin = Lect(
     name = "Mandarin",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Mandarin]
+    innovations = [MC2Mandarin]
 )
 
-Cantonese = Lect(
-    name = "Cantonese",
+Sichuanese = Lect(
+    name = "Sichuanese Mandarin",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Cantonese]
+    innovations = [MC2Mandarin]
+)
+
+Jin = Lect(
+    name = "Jin",
+    ancestor = MiddleChinese,
+    innovations = [MC2Jin]
+)
+
+NewXiang = Lect(
+    name = "New Xiang",
+    ancestor = MiddleChinese,
+    innovations = [MC2Xiang]
 )
 
 Wu = Lect(
     name = "Wu",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Wu]
+    innovations = [MC2Wu]
 )
 
 Shanghainese = Lect(
@@ -161,7 +193,31 @@ Shanghainese = Lect(
 Meixian = Lect(
     name = "Meixian Hakka",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Hakka]
+    innovations = [MC2Hakka]
+)
+
+Sixian = Lect(
+    name = "Sixian Hakka",
+    ancestor = MiddleChinese,
+    innovations = [MC2Hakka]
+)
+
+Gan = Lect(
+    name = "Gan",
+    ancestor = MiddleChinese,
+    innovations = [MC2Gan]
+)
+
+Cantonese = Lect(
+    name = "Cantonese",
+    ancestor = MiddleChinese,
+    innovations = [MC2Yue]
+)
+
+Hoisanese = Lect(
+    name = "Hoisanese",
+    ancestor = MiddleChinese,
+    innovations = [MC2Yue]
 )
 
 Min = Lect(
@@ -175,34 +231,40 @@ Teochew = Lect(
     innovations = [Min2MinNan, MinNan2Teochew]
 )
 
-Taiwanese = Lect(
-    name = "Taiwanese",
+Hokkien = Lect(
+    name = "Taiwanese Hokkien",
     ancestor = Min,
     innovations = [Min2MinNan, MinNan2Taiwanese]
 )
 
 Fuzhounese = Lect(
-    name = "Taiwanese",
+    name = "Fuzhounese Min Dong",
     ancestor = Min,
     innovations = [Min2MinDong, MinDong2Fuzhounese]
+)
+
+MinBei = Lect(
+    name = "Min Bei",
+    ancestor = Min,
+    innovations = [Min2MinBei]
 )
 
 SinoKorean = Lect(
     name = "Sino-Korean",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Korean]
+    innovations = [MC2Korean]
 )
 
 SinoJapanese = Lect(
     name = "Sino-Japanese",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Japanese]
+    innovations = [MC2Japanese]
 )
 
 SinoVietnamese = Lect(
     name = "Sino-Vietnamese",
     ancestor = MiddleChinese,
-    innovations = [MiddleChinese2Vietnamese]
+    innovations = [MC2Vietnamese]
 )
 
 if __name__ == "__main__":
@@ -210,7 +272,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description='')
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default='Sinitic/SiniticReconstruction.csv', help='Reconstruction input file')
-    parser.add_argument('-a','--ancestor', default='OLD CHINESE', help='Ancestral variety')
+    parser.add_argument('-a','--ancestor', default='Old Chinese', help='Ancestral variety')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
@@ -219,17 +281,24 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     lang_functions = {
-        'MIDDLE CHINESE':MiddleChinese,
-        'MANDARIN':Mandarin,
-        'SHANGHAINESE':Shanghainese, #Wu
-        'CANTONESE':Cantonese,
-        'MEIXIAN':Meixian, #Meixian Hakka (literary)
-        'FUZHOUNESE':Fuzhounese, #Fuzhounese Min Dong (literary)
-        'TEOCHEW':Teochew, #Min Nan, southern mainland China 
-        'TAIWANESE':Taiwanese, #Taiwanese Hokkien (literary), Min Nan 
-        'VIETNAMESE':SinoVietnamese,
-        'KOREAN':SinoKorean,
-        'JAPANESE':SinoJapanese 
+        'Middle Chinese':MiddleChinese,
+        'Mandarin (Beijing)':Mandarin,
+        'Sichuanese (Chengdu)':Sichuanese,
+        'Jin (Taiyuan)':Jin,
+        'Xiang (Changsha)':NewXiang,
+        'Wu (Shanghai)':Shanghainese,
+        'Gan (Nanchang)':Gan,
+        'Cantonese (Hong Kong)':Cantonese,
+        'Hoisanese (Taishan)':Hoisanese,
+        'Sixian Hakka (Miaoli)':Sixian,
+        'Meixian Hakka (Guangdong)':Meixian,
+        'Min Bei (Jian’ou)':MinBei,
+        'Min Dong (Fuzhou)':Fuzhounese, #Fuzhounese Min Dong
+        'Min Nan (Teochew)':Teochew,
+        'Min Nan (Taipei)':Hokkien, #Taiwanese Hokkien 
+        'Sino-Vietnamese':SinoVietnamese,
+        'Sino-Korean':SinoKorean,
+        'Sino-Japanese':SinoJapanese 
     }
 
     # Reconstruct all available languages by default
@@ -242,7 +311,7 @@ if __name__ == "__main__":
         for word in args.words:
             for lang in langs:
                 s = ''
-                func = lang_functions[lang.upper()].reflex
+                func = lang_functions[lang].reflex
                 if type(func) == tuple:
                     func, kwargs = func
                 else:
@@ -263,14 +332,15 @@ if __name__ == "__main__":
 
 
         for lang in langs:
-            lang = lang.upper()
             try:
                 func = lang_functions[lang].reflex
                 if isinstance(func, tuple):
                     func, kwargs = func
                 else:
                     kwargs = {}
-                lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                #lang_name = ''.join([w[0].upper() + w[1:].lower() for w in lang.split()])
+                lang_name = re.sub(r' ', '', lang)
+                lang_name = re.sub(r'\(.+', '', lang_name)
                 test_forms([lang], func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=args.warn_unused, log=f'Sinitic/{lang_name}Evolution.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {args.file}')

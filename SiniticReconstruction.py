@@ -1,30 +1,101 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from phonUtils.initPhoneData import vowels
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def Old2MiddleChinese(word, pos='', **kwargs):
     word = Word(word)
     word.set_stage('Middle Chinese')
 
-    #/Cr/ initial sequence becomes velarized /Cˠ/
-    word.sub_syl(r'^(.)r', r'\1ˠ', syl_type='ALL', description='/Cr/ initial sequence becomes velarized /Cˠ/')
+    # /Cr/ initial sequence becomes velarized /Cˠ/
+    word.sub_syl(r'^(.+)r(?=.+)', r'\1ˠ', syl_type='ALL', description='/Cr/ initial sequence becomes velarized /Cˠ/')
 
-    #Stops devoice
+    # /sˠ/ > /ʃˠ/
+    word.sub('sˠ', 'ʃˠ')
+
+    # /rl/ sequence > /ɖˠ/
+    word.sub('rl', 'ɖˠ', description='/rl/ sequence > /ɖˠ/')
+
+    # Uvular and velar stops undergo lenition and/or glottalization
+    # /q/ > /ʔ~h/
     word.multisub(
-        patterns=['b', 'd', 'ɡ'],
-        repls=['p', 't', 'k'],
-        description='Stops devoice: /b, d, ɡ/ > /p, t, k/'
+        patterns=['qʰ', 'q'],
+        repls=['h', 'ʔ'],
+        description='/q/ > /ʔ~h/'
     )
+    # /ɢ, ɢʷ/ > /ɦ/
+    word.sub(r'ɢʷ?', 'ɦ', description='/ɢ, ɢʷ/ > /ɦ/')
+    # Initial /ɡ/ > /ɦ/
+    word.sub('^ɡ(?!l)', 'ɦ', description='Initial /ɡ/ > /ɦ/')
+    
+    word.sub(r'ʷ(ˠ)?', r'\1w', description='Labialization becomes labial glide')
+    
+    # /r/ > /l/
+    word.sub('r', 'l')
+    
+    # /l̥/ > /t/
+    word.sub('l̥', 't') 
+    
+    # Palatalization
+    # /n~ŋ, d/ > /ȵ, ʥ/ before /i/
+    word.sub(r'[nŋ](?=[ij])', 'ȵ', description='/n, ŋ/ > /ȵ/ before /i/')
+    word.sub(r'd(?=[ij])', 'ʥ', description='/d/ > /ʥ/ before /i/')
+    
+    # /sʰ/ > /ʦʰ/
+    word.sub('sʰ', 'ʦʰ')
 
-    #Syllable-final stops are unreleased
+    # Syllable-final stops are devoiced and unreleased
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Final obstruent devoicing')
     word.sub_syl(r'([ptk])$', r'\1̚', syl_type='CLOSED', description='Syllable-final stops are unreleased')
 
-    word.sub('ɯː', 'ə')
+    # Short vowels break
+    word.sub(rf'[ɯu](?![ː{vowels}])', 'ɨu', description='Short /ɯ, u/ > /ɨu~ɨʌ/')
+    word.sub(r'o(?!ː)', 'ɨo')
+    word.multisub(
+        patterns=[r'a(?!ː)', 'ʉɐ$'], 
+        repls=['ʉɐ', 'ɨʌ'], 
+        description='Short /a/ > /ʉɐ~ɨʌ/')
+    word.sub(r'(?<=[ij])i', 'ɪ', description='/ii~ji/ > /iɪ~jɪ/')
 
+    # Long vowels shorten and shift
+    word.sub('ɯːl', 'ʌi')
+    word.sub('ɯː', 'ə')
+    word.sub('(?<=[kɡŋˠ])aː(?=[kɡŋ])', 'æ', description='/aː/ > /æ/ between velar(ized) consonants')
+    word.sub('aː$', 'a')
+    word.sub('aː', 'ɑ')
+    word.sub('uː(?=[ʔs]?$)', 'ɑu')
+    word.sub('uː(?=[kɡŋ])', 'ʌ')
+    word.sub('oː(?=[ʔs]?$)', 'əu')
+    word.sub('oː(?=ŋ)', 'u')
+    word.sub('oː', 'uɑ')
+    word.sub(r'[ie]ː(?=[ʔs]?$)', 'ei')
+    word.sub(r'eː(?=n)', 'e')
+    
+    # /e/ > /ɛ/ after velarized consonants
+    word.sub('(?<=ˠ)e', 'ɛ', description='/e/ > /ɛ/ after velarized consonants')
+    
+    # Loss of /l/ in syllable coda
+    word.sub(rf'([{vowels}].*)l', r'\1', description='Loss of /l/ in syllable coda')
+    
+    # Cluster reduction
+    word.multisub(
+        patterns=[r'ds$', r'h[mn]l?', 'sɡ', rf'^([^{vowels}]+)lɨ?', ],
+        repls=['is', 'h', 'ʣ', r'\1ɨ'],
+        description='Cluster reduction'
+    )
+    
+    # /ə/ raises to /ʌ/ before /i/ (= glide /j/) and /m/ (why /m/?)
+    word.sub('ə(?=[ij])', 'ʌ', description='/ə/ raises to /ʌ/ before /i~j/')
+    word.sub('ə(?=[m])', 'ʌ', description='/ə/ raises to /ʌ/ before /m/')
+    
     # Tonogenesis
-    # Syllables ending in /ʔ/ acquire rising tone, loss of glottalized consonant
-    word.sub_syl('ʔ$', '³⁵', syl_type='CLOSED', description='Syllables ending in /ʔ/ acquire rising tone')
+    # Non-checked syllables acquire level tone
+    word.sub(r'(?<=[^ptk̚ʔs])$', '˦', description='Non-checked syllables acquire level tone')
+    # Final /ʔ/ > rising tone, loss of glottalized consonant
+    word.sub('ʔ$', '˧˥', description='Syllables ending in /ʔ/ acquire rising tone')
+    # Final /s/ > falling tone (via what? /h/?)
+    word.sub('s$', '˥˩', description='Syllables ending in /s/ acquire departing (falling) tone')
 
     return word
 
@@ -108,7 +179,7 @@ def MC2Korean(word, **kwargs):
     word.set_stage('Sino-Korean')
 
     # Loss of tones
-    word.sub('[¹²³⁴⁵]', '', description='Loss of tones')
+    word.sub('[¹²³⁴⁵˩˨˧˦˥]', '', description='Loss of tones')
 
     # Syllable-initial /ŋ/ deleted
     word.sub_syl('^ŋ', '', syl_type='ALL', description='Syllable-initial /ŋ/ deleted')
@@ -119,7 +190,7 @@ def MC2Japanese(word, **kwargs):
     word.set_stage('Sino-Japanese')
 
     # Loss of tones
-    word.sub('[¹²³⁴⁵]', '', description='Loss of tones')
+    word.sub('[¹²³⁴⁵˩˨˧˦˥]', '', description='Loss of tones')
 
     # Syllable-final nasals neutralized to /ɴ/
     word.sub_syl('[mnŋɲ]$', 'ɴ', syl_type='CLOSED', description='Syllable-final nasals neutralized to /ɴ/')

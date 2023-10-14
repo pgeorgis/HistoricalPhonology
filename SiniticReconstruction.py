@@ -34,35 +34,51 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     # /r/ > /l/
     word.sub('r', 'l')
     
-    # /l̥/ > /t/
-    word.sub('l̥', 't') 
-    
     # Palatalization
-    # /n~ŋ, d/ > /ȵ, ʥ/ before /i/
+    # /n~ŋ, d, k~t/ > /ȵ, ʥ, ʨ/ before /i/
     word.sub(r'[nŋ](?=[ij])', 'ȵ', description='/n, ŋ/ > /ȵ/ before /i/')
     word.sub(r'd(?=[ij])', 'ʥ', description='/d/ > /ʥ/ before /i/')
+    word.sub(r'[kt](ʰ)?(?=[ij])', r'ʨ\1', description='/k, t/ > /ʨ/ before /i/')
+
+    # /lʼ, l̥/ > /d, t/
+    word.sub('lʼ', 'd') 
+    word.sub('l̥', 't') 
+    
+    # /ʔd/ > /t/
+    word.sub('ʔd', 't')
     
     # /sʰ/ > /ʦʰ/
     word.sub('sʰ', 'ʦʰ')
+    # /ʔs/ > /ʦ/
+    word.sub('ʔs', 'ʦ')
 
     # Syllable-final stops are devoiced and unreleased
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Final obstruent devoicing')
-    word.sub_syl(r'([ptk])$', r'\1̚', syl_type='CLOSED', description='Syllable-final stops are unreleased')
+    #word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ'], description='Final obstruent devoicing')
+    word.set_rule(
+        patterns=[r'b(?=$|[˩˨˧˦˥])', r'd(?=$|[˩˨˧˦˥])', r'ɡ(?=$|[˩˨˧˦˥])'], 
+        repls=['p', 't', 'k'], 
+        description='Final obstruent devoicing')
+    word.set_rule(
+        patterns=[r'([ptk])(?=$|[˩˨˧˦˥])'],
+        repls=[r'\1̚'], 
+        syl_type='CLOSED', 
+        description='Stops in syllable coda are unreleased')
 
     # Short vowels break
     word.sub(rf'[ɯu](?![ː{vowels}])', 'ɨu', description='Short /ɯ, u/ > /ɨu~ɨʌ/')
     word.sub(r'o(?!ː)', 'ɨo')
     word.multisub(
-        patterns=[r'a(?!ː)', 'ʉɐ$'], 
-        repls=['ʉɐ', 'ɨʌ'], 
-        description='Short /a/ > /ʉɐ~ɨʌ/')
+        patterns=['a(?=ʔ)', r'a(?!ː)', r'ʉɐ$', r'(?<=[lntdʈɖʨʥ])ʉɐ(?=ŋ)'], 
+        repls=['ɨo', 'ʉɐ', 'ɨʌ', 'ɨɐ'], 
+        description='Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/')
     word.sub(r'(?<=[ij])i', 'ɪ', description='/ii~ji/ > /iɪ~jɪ/')
+    word.sub(r'(?<![ij])[ei](?![ːeɪ])', 'iɪ', description='/e, i/ > /iɪ/')
 
     # Long vowels shorten and shift
     word.sub('ɯːl', 'ʌi')
     word.sub('ɯː', 'ə')
     word.sub('(?<=[kɡŋˠ])aː(?=[kɡŋ])', 'æ', description='/aː/ > /æ/ between velar(ized) consonants')
-    word.sub('aː$', 'a')
+    word.sub('aː(?=ʔ?$)', 'a')
     word.sub('aː', 'ɑ')
     word.sub('uː(?=[ʔs]?$)', 'ɑu')
     word.sub('uː(?=[kɡŋ])', 'ʌ')
@@ -72,6 +88,13 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word.sub(r'[ie]ː(?=[ʔs]?$)', 'ei')
     word.sub(r'eː(?=n)', 'e')
     
+    # /t, d/ > /ʈ, ɖ/ before /ɨ/
+    word.multisub(
+        patterns=['t(?=ɨ)', 'd(?=ɨ)'],
+        repls=['ʈ', 'ɖ'],
+        description='/t, d/ > /ʈ, ɖ/ before /ɨ/'
+    )
+    
     # /e/ > /ɛ/ after velarized consonants
     word.sub('(?<=ˠ)e', 'ɛ', description='/e/ > /ɛ/ after velarized consonants')
     
@@ -80,8 +103,8 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     
     # Cluster reduction
     word.multisub(
-        patterns=[r'ds$', r'h[mn]l?', 'sɡ', rf'^([^{vowels}]+)lɨ?', ],
-        repls=['is', 'h', 'ʣ', r'\1ɨ'],
+        patterns=[r'ds$', r'h[mn]l?', 'sɡ', rf'^([^{vowels}]+)lɨ?', rf'^([^{vowels}]+)ʔ'],
+        repls=['is', 'h', 'ʣ', r'\1ɨ', r'\1'],
         description='Cluster reduction'
     )
     

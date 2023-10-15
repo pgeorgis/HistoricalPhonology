@@ -53,7 +53,7 @@ def Old2MiddleChinese(word, pos='', **kwargs):
         description='Short /ɯ, u/ > /ɨu~iɪ/')
     word.sub(r'o(?!ː)', 'ɨo')
     word.multisub(
-        patterns=[r'(?<![ij])a(?=ʔ)', r'(?<![ij])a(?!ː)', r'ʉɐ$', r'(?<=[lntdʈɖʨʥ])ʉɐ(?=ŋ)'], 
+        patterns=[r'(?<![ij])a(?=ʔ)', r'(?<![ij])a(?!ː)', r'ʉɐ(?=[sʔ]?$)', r'(?<=[lntdʈɖʨʥ])ʉɐ(?=ŋ)'], 
         repls=['ɨo', 'ʉɐ', 'ɨʌ', 'ɨɐ'], 
         description='Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/')
     word.sub(r'(?<=[ij])i', 'ɪ', description='/ii~ji/ > /iɪ~jɪ/')
@@ -61,18 +61,19 @@ def Old2MiddleChinese(word, pos='', **kwargs):
 
     # Long vowels shorten and shift
     word.sub('ɯːl', 'ʌi')
-    word.sub('ɯː', 'ə')
     word.sub('(?<=[kɡŋˠ])aː(?=[kɡŋ])', 'æ', description='/aː/ > /æ/ between velar(ized) consonants')
     word.sub('aː(?=ʔ?$)', 'a')
     word.sub('aː', 'ɑ')
     word.sub('uː(?=[ʔs]?$)', 'ɑu')
     word.sub('uː(?=[kɡŋ])', 'ʌ')
+    word.sub('ɯː', 'ə')
+    word.sub('[ɯu]ː(?=m)', 'ʌ', description='/ɯː, uː/ > /ʌ/ before /m/')
     word.sub('oː(?=[ʔs]?$)', 'əu')
     word.sub('oː(?=ŋ)', 'u')
     word.sub('oː', 'uɑ')
     word.sub(r'[ie]ː(?=[ʔs]?$)', 'ei')
     word.sub(r'[ie]ː(?=n)', 'e')
-    word.sub(r'i?eː(?=[nŋ])', 'e')
+    word.sub(r'i?eː', 'e')
 
     # Cluster reduction
     word.multisub(

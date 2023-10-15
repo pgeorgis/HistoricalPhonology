@@ -1,7 +1,7 @@
-Middle Chinese: 59.1% [91/154] (average 3.8 changes)
+Middle Chinese: 57.1% [92/161] (average 3.8 changes)
 
-Middle Chinese phones: 53 consonants, 14 vowels
-Consonants: b, bˠ, d, h, hˠ, k, kʰ, kʰˠ, kˠ, k̚, l, lˠ, m, mˠ, n, p, pʰ, pʰˠ, pˠ, p̚, s, sˠ, t, tʰ, t̚, w, ŋ, ŋˠ, ȵ, ɕ, ɕˠ, ɖ, ɖˠ, ɡ, ɡˠ, ɦ, ɦˠ, ɳ, ʃ, ʃˠ, ʈ, ʑ, ʔ, ʔˠ, ʣ, ʥ, ʦ, ʦʰ, ʨ, ʨʰ, ˥˩, ˦, ˧˥
+Middle Chinese phones: 54 consonants, 14 vowels
+Consonants: b, bˠ, d, h, hˠ, k, kʰ, kʰˠ, kˠ, k̚, l, lˠ, m, mˠ, n, p, pʰ, pʰˠ, pˠ, p̚, s, sˠ, t, tʰ, t̚, w, ŋ, ŋˠ, ȵ, ɕ, ɕˠ, ɖ, ɖˠ, ɡ, ɡˠ, ɦ, ɦˠ, ɳ, ʃ, ʃˠ, ʈ, ʑ, ʔ, ʔˠ, ʣ, ʤ, ʥ, ʦ, ʦʰ, ʨ, ʨʰ, ˥˩, ˦, ˧˥
 Vowels: a, e, i, o, u, æ, ɐ, ɑ, ə, ɛ, ɨ, ɪ, ʉ, ʌ
 
 "ORIGIN": /pɯːnʔ/ <本>
@@ -414,6 +414,44 @@ tʰɑl > tʰɑ	Loss of /l/ in syllable coda
 tʰɑ > tʰɑ˦	Non-checked syllables acquire level tone
 tʰɑ˦		Final form
 
+"STONE": /djaɡ/ <石>
+	>Middle Chinese: */ʥjak̚/ - /ʥiek̚/ <石>
+djaɡ		Etymon
+STAGE 1: MIDDLE CHINESE
+djaɡ > djak	Final obstruent devoicing
+djak > djak̚	Stops in syllable coda are unreleased
+djak̚ > ʥjak̚	/d/ > /ʥ/ before /i/
+ʥjak̚		Final form
+
+"DEED": /zrɯs/ <事>
+	>Middle Chinese: */zˠɨu˥˩/ - /ʤɨ˥˩/ <事>
+zrɯs		Etymon
+STAGE 1: MIDDLE CHINESE
+zrɯs > zˠɯs	/Cr/ initial sequence becomes velarized /Cˠ/
+zˠɯs > zˠɨus	Short /ɯ, u/ > /ɨu~iɪ/
+zˠɨus > zˠɨu˥˩	Syllables ending in /s/ acquire departing (falling) tone
+zˠɨu˥˩		Final form
+
+"CORPSE": /hli/ <屍>
+	>Middle Chinese: */ɕi˦/ - /ɕiɪ˦/ <屍>
+hli		Etymon
+STAGE 1: MIDDLE CHINESE
+hli > hliɪ	/e, i/ > /iɪ/
+hliɪ > hi	Cluster reduction
+hi > ɕi	/h/ > /ɕ/ before /i/
+ɕi > ɕi˦	Non-checked syllables acquire level tone
+ɕi˦		Final form
+
+"POEM": /hljɯ/ <詩>
+	>Middle Chinese: */ɕijɨu˦/ - /ɕɨ˦/ <詩>
+hljɯ		Etymon
+STAGE 1: MIDDLE CHINESE
+hljɯ > hljɨu	Short /ɯ, u/ > /ɨu~iɪ/
+hljɨu > hijɨu	Cluster reduction
+hijɨu > ɕijɨu	/h/ > /ɕ/ before /i/
+ɕijɨu > ɕijɨu˦	Non-checked syllables acquire level tone
+ɕijɨu˦		Final form
+
 "HAND": /hniɯuʔ/ <手>
 	>Middle Chinese: */ɕiɪɯu˧˥/ - /ɕɨu˧˥/ <手>
 hniɯuʔ		Etymon
@@ -445,6 +483,15 @@ hliɪʔ > hiʔ	Cluster reduction
 hiʔ > ɕiʔ	/h/ > /ɕ/ before /i/
 ɕiʔ > ɕi˧˥	Syllables ending in /ʔ/ acquire rising tone
 ɕi˧˥		Final form
+
+"HOT WATER": /l̥ʰaːŋ/ <湯>
+	>Middle Chinese: */tʰɑŋ˦/ - /tʰɑŋ/ <湯>
+l̥ʰaːŋ		Etymon
+STAGE 1: MIDDLE CHINESE
+l̥ʰaːŋ > l̥ʰɑŋ	/aː/ > /ɑ/
+l̥ʰɑŋ > tʰɑŋ	/l̥/ > /t/
+tʰɑŋ > tʰɑŋ˦	Non-checked syllables acquire level tone
+tʰɑŋ˦		Final form
 
 "EVENING": /monʔ/ <晚>
 	>Middle Chinese: */mɨon˧˥/ - /mʉɐn˧˥/ <晚>
@@ -502,6 +549,14 @@ STAGE 1: MIDDLE CHINESE
 siŋ > siɪŋ	/e, i/ > /iɪ/
 siɪŋ > siɪŋ˦	Non-checked syllables acquire level tone
 siɪŋ˦		Final form
+
+"PROMISE": /hŋaʔ/ <許>
+	>Middle Chinese: */hŋɨo˧˥/ - /hɨʌ˧˥/ <許>
+hŋaʔ		Etymon
+STAGE 1: MIDDLE CHINESE
+hŋaʔ > hŋɨoʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
+hŋɨoʔ > hŋɨo˧˥	Syllables ending in /ʔ/ acquire rising tone
+hŋɨo˧˥		Final form
 
 "SNOW": /sqʰʷed/ <雪>
 	>Middle Chinese: */shwiɪt̚/ - /siuɛt̚/ <雪>
@@ -1269,6 +1324,14 @@ STAGE 1: MIDDLE CHINESE
 ɦaŋ > ɦʉɐŋ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 ɦʉɐŋ > ɦʉɐŋ˦	Non-checked syllables acquire level tone
 ɦʉɐŋ˦		Final form
+
+"ASK": /mɯns/ <問>
+	>Middle Chinese: /mɨun˥˩/ <問> (2 changes)
+mɯns		Etymon
+STAGE 1: MIDDLE CHINESE
+mɯns > mɨuns	Short /ɯ, u/ > /ɨu~iɪ/
+mɨuns > mɨun˥˩	Syllables ending in /s/ acquire departing (falling) tone
+mɨun˥˩		Final form
 
 "SCRIPT": /mɯn/ <文>
 	>Middle Chinese: /mɨun˦/ <文> (2 changes)

@@ -1,4 +1,4 @@
-Sino-Japanese: 0.6% [1/154] (average 6.0 changes)
+Sino-Japanese: 1.2% [2/161] (average 6.0 changes)
 
 Sino-Japanese phones: 25 consonants, 13 vowels
 Consonants: b, bʲ, d, h, j, k, kʲ, m, mʲ, n, s, t, ç, ɕ, ɡ, ɡʲ, ɲ, ɴ, ɸ, ɾ, ɾʲ, ʣ, ʥ, ʦ, ʨ
@@ -706,7 +706,7 @@ kweːt̚ > kwet̚	/eː/ > /e/
 kwet̚		Final form
 
 "OPEN": /kʰɯːl/ <開>
-	>Sino-Japanese: */kʰʌi/ - /kai/ <かい>
+	>Sino-Japanese: */kʰʌi/ - /ɡ/ <g>
 kʰɯːl		Etymon
 STAGE 1: MIDDLE CHINESE
 kʰɯːl > kʰʌi	/ɯːl/ > /ʌi/
@@ -1262,6 +1262,38 @@ STAGE 2: SINO-JAPANESE
 tʰɑ˦ > tʰɑ	Loss of tones
 tʰɑ		Final form
 
+"STONE": /djaɡ/ <石>
+	>Sino-Japanese: */ʥjak̚/ - /sekʲi/ <せき>
+djaɡ		Etymon
+STAGE 1: MIDDLE CHINESE
+djaɡ > djak	Final obstruent devoicing
+djak > djak̚	Stops in syllable coda are unreleased
+djak̚ > ʥjak̚	/d/ > /ʥ/ before /i/
+ʥjak̚		Final form
+
+"DEED": /zrɯs/ <事>
+	>Sino-Japanese: */zˠɨu/ - /ʥi/ <じ>
+zrɯs		Etymon
+STAGE 1: MIDDLE CHINESE
+zrɯs > zˠɯs	/Cr/ initial sequence becomes velarized /Cˠ/
+zˠɯs > zˠɨus	Short /ɯ, u/ > /ɨu~iɪ/
+zˠɨus > zˠɨu˥˩	Syllables ending in /s/ acquire departing (falling) tone
+STAGE 2: SINO-JAPANESE
+zˠɨu˥˩ > zˠɨu	Loss of tones
+zˠɨu		Final form
+
+"POEM": /hljɯ/ <詩>
+	>Sino-Japanese: */ɕijɨu/ - /ɕi/ <し>
+hljɯ		Etymon
+STAGE 1: MIDDLE CHINESE
+hljɯ > hljɨu	Short /ɯ, u/ > /ɨu~iɪ/
+hljɨu > hijɨu	Cluster reduction
+hijɨu > ɕijɨu	/h/ > /ɕ/ before /i/
+ɕijɨu > ɕijɨu˦	Non-checked syllables acquire level tone
+STAGE 2: SINO-JAPANESE
+ɕijɨu˦ > ɕijɨu	Loss of tones
+ɕijɨu		Final form
+
 "HAND": /hniɯuʔ/ <手>
 	>Sino-Japanese: */ɕiɪɯu/ - /ɕɯ/ <しゅ>
 hniɯuʔ		Etymon
@@ -1299,6 +1331,18 @@ STAGE 2: SINO-JAPANESE
 dɑŋ˦ > dɑŋ	Loss of tones
 dɑŋ > dɑɴ	Syllable-final nasals neutralized to /ɴ/
 dɑɴ		Final form
+
+"HOT WATER": /l̥ʰaːŋ/ <湯>
+	>Sino-Japanese: */tʰɑɴ/ - /toː/ <とう>
+l̥ʰaːŋ		Etymon
+STAGE 1: MIDDLE CHINESE
+l̥ʰaːŋ > l̥ʰɑŋ	/aː/ > /ɑ/
+l̥ʰɑŋ > tʰɑŋ	/l̥/ > /t/
+tʰɑŋ > tʰɑŋ˦	Non-checked syllables acquire level tone
+STAGE 2: SINO-JAPANESE
+tʰɑŋ˦ > tʰɑŋ	Loss of tones
+tʰɑŋ > tʰɑɴ	Syllable-final nasals neutralized to /ɴ/
+tʰɑɴ		Final form
 
 "BODY": /r̥ʰiːʔ/ <體>
 	>Sino-Japanese: */tʰei/ - /tai/ <たい>
@@ -1381,6 +1425,17 @@ STAGE 2: SINO-JAPANESE
 ɦʉɐŋ˦ > ɦʉɐŋ	Loss of tones
 ɦʉɐŋ > ɦʉɐɴ	Syllable-final nasals neutralized to /ɴ/
 ɦʉɐɴ		Final form
+
+"ASK": /mɯns/ <問>
+	>Sino-Japanese: */mɨuɴ/ - /mõɴ~bɯ̃ɴ/ <もん~ぶん>
+mɯns		Etymon
+STAGE 1: MIDDLE CHINESE
+mɯns > mɨuns	Short /ɯ, u/ > /ɨu~iɪ/
+mɨuns > mɨun˥˩	Syllables ending in /s/ acquire departing (falling) tone
+STAGE 2: SINO-JAPANESE
+mɨun˥˩ > mɨun	Loss of tones
+mɨun > mɨuɴ	Syllable-final nasals neutralized to /ɴ/
+mɨuɴ		Final form
 
 "SCRIPT": /mɯn/ <文>
 	>Sino-Japanese: */mɨuɴ/ - /mõɴ~bɯ̃ɴ/ <もん~ぶん>
@@ -1476,6 +1531,16 @@ STAGE 2: SINO-JAPANESE
 siɪŋ˦ > siɪŋ	Loss of tones
 siɪŋ > siɪɴ	Syllable-final nasals neutralized to /ɴ/
 siɪɴ		Final form
+
+"PROMISE": /hŋaʔ/ <許>
+	>Sino-Japanese: */hŋɨo/ - /kʲo/ <きょ>
+hŋaʔ		Etymon
+STAGE 1: MIDDLE CHINESE
+hŋaʔ > hŋɨoʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
+hŋɨoʔ > hŋɨo˧˥	Syllables ending in /ʔ/ acquire rising tone
+STAGE 2: SINO-JAPANESE
+hŋɨo˧˥ > hŋɨo	Loss of tones
+hŋɨo		Final form
 
 "SNOW": /sqʰʷed/ <雪>
 	>Sino-Japanese: */shwiɪt̚/ - /seʦɯ/ <せつ>
@@ -1729,6 +1794,18 @@ STAGE 1: MIDDLE CHINESE
 STAGE 2: SINO-JAPANESE
 ʦɑk̚˥˩ > ʦɑk̚	Loss of tones
 ʦɑk̚		Final form
+
+"CORPSE": /hli/ <屍>
+	>Sino-Japanese: /ɕi/ <し> (5 changes)
+hli		Etymon
+STAGE 1: MIDDLE CHINESE
+hli > hliɪ	/e, i/ > /iɪ/
+hliɪ > hi	Cluster reduction
+hi > ɕi	/h/ > /ɕ/ before /i/
+ɕi > ɕi˦	Non-checked syllables acquire level tone
+STAGE 2: SINO-JAPANESE
+ɕi˦ > ɕi	Loss of tones
+ɕi		Final form
 
 "DIE": /hliiʔ/ <死>
 	>Sino-Japanese: /ɕi/ <し> (5 changes)

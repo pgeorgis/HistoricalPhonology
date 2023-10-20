@@ -1945,8 +1945,8 @@ def Oil2OldFrench(word, **kwargs):
     word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
     word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
-    #Unstressed /e/ > /ə/ (except before a palatal?)
-    word.sub('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ])', 'ə', description='Unstressed /e/ > /ə/')
+    #Unstressed /e/ > /ə/ (except before a palatal or /r/?)
+    word.sub_syl('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ]|(r[^ˈaɑeɛəioɔuy]))', 'ə', syl_type='ALL', use_context=True, description='Unstressed /e/ > /ə/')
 
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')

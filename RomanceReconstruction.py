@@ -2140,7 +2140,9 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     #word.sub('aʁ', 'ɛʁ', description='/a/ > /ɛ/ before /ʁ/')
 
     #/(j)ʎ/ > /j/
-    word.sub('j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
+    word.sub('(?<!^)j?ʎ', 'j', description='Merger of /ʎ/ with /j/')
+    # /ʎ/ > /lj/
+    word.sub('ʎ', 'lj')
     
     #Elision of final /ə/ except where a 3-consonant cluster at the end of the word would be produced
     word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒljwmnɲŋ])ə$', '', exception=['^[^aeɛioɔuy]$'], description='Elision of final /ə/ except after illicit consonant clusters')

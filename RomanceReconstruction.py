@@ -1552,8 +1552,8 @@ def GalloRhaetian(word, **kwargs):
     #     description='Gallo-Romance second lenition: /b/ > /β/'
     # )
 
-    #Final obstruent devoicing (not affricates)
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
+    # Voiced stops devoice word-finally
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Voiced stops devoice word-finally')
 
     #Final /k/ > /c/
     word.sub('(?<![nŋk])k$', 'c', description='Final /k/ > /c/')
@@ -1715,6 +1715,18 @@ def Oil(word, **kwargs):
         description="Bartsch's law: /Cʲaː/ > /Cʲjæː/ > /Cʲjɛː/"
     )
 
+    #Lenition of velar fricative /ɣ/ > /j/ intervocalically after non-back vowels
+    word.multisub(
+        patterns=[r'([aeɛəiy]ː?)ɣ(?=[rwl][ˈaeɛəiy])', r'([aeɛəiy]ː?)ɣ(?=ˈ?[aeɛəiy])'],
+        repls=[r'\1j', r'\1j'],
+        description='Lenition of velar fricative /ɣ/ > /j/ or even elision intervocalically after non-back vowels'
+    )
+    #/v/ also weakens to /j/ before another obstruent (unsure)
+    word.sub('v(?=[pbtdkɡfvszʃʒh])', 'j', description='/v/ weakens to /j/ before another obstruent')
+
+    # /aː/ > /ɛː/ (not before nasals or palatals)
+    word.sub('aː(?![mnɲʎj]|.ʲ)', 'ɛː')
+
     #Other patalized consonants lose palatalization
     word.sub('ʲ', '', description='Loss of remaining palatalization')
 
@@ -1729,13 +1741,6 @@ def Oil(word, **kwargs):
 
     #Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
     word.sub(r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])', r'\1\3', exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}'], description='Second intertonic vowel loss')
-
-    #Lenition of velar fricative /ɣ/ > /j/ intervocalically after non-back vowels
-    word.multisub(
-        patterns=[r'(?<=[aeɛəiy])ɣ(?=[rwl][ˈaeɛəiy])', r'(?<=[aeɛəiy])ɣ(?=ˈ?[aeɛəiy])'],
-        repls=['j', 'j'],
-        description='Lenition of velar fricative /ɣ/ > /j/ intervocalically after non-back vowels'
-    )
 
     #Diphthongization of /e, o, a/ > /ej, ow, ae̯/ in stressed, open syllables, not followed by a palatal sound or glide
     word.multisub(
@@ -1758,6 +1763,13 @@ def Oil(word, **kwargs):
         patterns=[r'(?<!j)ˈe([^mnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$', r'(?<!w)ˈo([^smnɲŋʎjʃʒʧʤʣʦwˈaeɛəioɔuy])$'],
         repls=[r'ˈej\1', r'ˈow\1'],
         description='Diphthongization of /e, o/ > /ej, ow/ in words ending in a single consonant'
+    )
+
+    #/a/ > /ɑ/ before /s/ in tonic and pretonic syllables
+    word.multisub(
+        patterns=['ˈas', 'as(?=.*ˈ)'],
+        repls=['ˈɑs', 'ɑs'],
+        description='/a/ > /ɑ/ before /s/'
     )
 
     #Final obstruent devoicing
@@ -1823,13 +1835,6 @@ def Oil(word, **kwargs):
 
     #De-geminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
-
-    #/a/ > /ɑ/ before /s/ in tonic and pretonic syllables
-    word.multisub(
-        patterns=['ˈas', 'as(?=.*ˈ)'],
-        repls=['ˈɑs', 'ɑs'],
-        description='/a/ > /ɑ/ before /s/'
-    )
 
     #/ae̯/ > /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ > /ɛ/')
@@ -2025,9 +2030,6 @@ def Oil2OldFrench(word, **kwargs):
     word.sub_syl(r'([ɔoiuy])l', r'\1w', syl_type='CLOSED', description='/l/ > /ɫ/ > /w/ in syllable coda')
     word.sub(r'(?<=[iuy])w', r'', description='/w/ deleted after high vowels')
 
-    #/v/ weakens to /j/ before another obstruent (unsure)
-    word.sub('v(?=[pbtdkɡfvszʃʒh])', 'j', description='/v/ weakens to /j/ before another obstruent')
-
     #/ɔw/ > /u/
     word.sub('ɔw', 'u', description='/ɔw/ > /u/')
 
@@ -2043,6 +2045,9 @@ def Oil2OldFrench(word, **kwargs):
         description='Resolution of hiatus and double vowels'
     )
     #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 > V2ː') #V1V2 > V2ː
+
+    # Cluster simplification
+    word.sub(fr'jr(?=[{consonants}])', 'r', 'Cluster simplification')
 
     #/aj/ > /a/ ~ /ɛ/
     word.sub(r'aj(?=ɲ)', r'a', description='/aj/ > /a/') #montagne
@@ -2190,6 +2195,9 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 
 def RhaetoRomance(word, **kwargs):
     word.set_stage('Rhaeto-Romance')
+
+    # Voiced stops devoice word-finally
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ɣ', 'ʤ'], description='Voiced obstruents devoice word-finally')
 
     #/β/ > /v/
     word.sub('β', 'v')

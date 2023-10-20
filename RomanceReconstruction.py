@@ -409,8 +409,14 @@ def GalloRomance(word, regions=[], **kwargs):
         description='Loss of intervocalic /v/ adjacent to rounded vowel'
     )
 
+    # /o, ɔ/ raise to /u, o/ before palatals
+    word.multisub(
+        patterns=['o(?=[jɲʎʣʦʃʒ])', 'ɔ(?=[jɲʎʣʦʃʒ])'],
+        repls=['u', 'o'],
+        description='/o, ɔ/ raise to /u, o/ before palatals'
+    )
     #/oj/ > /uj/ (unsure, but necessary for ploja > FR pluie / CA pluja, wˈojto > CA vuit)
-    word.sub('oj', 'uj', description='/oj/ > /uj/')
+    #word.sub('oj', 'uj', description='/oj/ > /uj/')
 
     #Insertion of homorganic stop between nasal and /r/
     word.multisub(

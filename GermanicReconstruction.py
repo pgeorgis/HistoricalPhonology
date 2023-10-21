@@ -1560,6 +1560,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     )
     # /eu̯/ > /io̯/ when not umlauted
     word.sub('eu̯', 'io̯', description='/eu̯/ > /io̯/ when not umlauted')
+    
+    # Loss of /-i/ suffix following cementing of umlaut
+    word.sub('i$', '', description='Loss of /-i/ suffix')
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')

@@ -261,20 +261,21 @@ def WesternRomance(word, regions=[], **kwargs):
 
     #Additional consonant cluster simplification
     word.multisub(
-        patterns=['n[ðd][ʦʣ]ʲ?', '[ðd][ʦʣ]ʲ?', 'n[ðd]ɡʲ?', '[ðd]ɡʲ?'],
-        repls=['nʣ', 'ʣʣ', 'nʤ', 'ʤʤ'],
-        description='Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/'
+        patterns=['n[ðd][ʦʣ]ʲ?', r'[ðd][ʦʣ](ʲ)?', 'n[ðd]ɡʲ?', '[ðd]ɡʲ?'],
+        repls=['nʣ', r'dz\1', 'nʤ', 'ʤʤ'],
+        description='Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/'
     )
     word.multisub(
         patterns=[r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([mn])',
                   r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', 
                   r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
         repls=[r'\2\3', r'\2\3', r'\2\2'],
-        description='Simplification of consonant clusters: C1C2C3 > C2C3, C1C2 > C2C2'
+        description='Simplification of consonant clusters: C1C2C3 > C2C3, C1C2 > C2C2',
+        exception=['zʲ?zʲ?'],
     )
 
     #Final unstressed /e/ > ∅
-    word.sub('(?<!ˈ)e$', '', exception=['ʣʣ$'], description='Deletion of final unstressed /e/')
+    word.sub('(?<!ˈ)e$', '', exception=['(ʣ+|dz)ʲ?$'], description='Deletion of final unstressed /e/')
 
     # Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/') 
@@ -309,6 +310,7 @@ def GalloRomance(word, regions=[], **kwargs):
         patterns=['(?<![rj])ˈɛ', '(?<![rvw])ˈɔ'],
         repls=['jˈe', 'wˈo'],
         syl_type='OPEN',
+        illegal_onset=['dz'],
         description='Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables'
     )
 
@@ -384,6 +386,7 @@ def GalloRomance(word, regions=[], **kwargs):
         #Add schwa after two word-final consonants
         form = re.sub('(?<=[ptkbdɡʦʣʧʤfθsʃβvðzʒ][ptkbdɡʦʣfθsʃβvðzʒrjl])$', 'e', form)
         form = re.sub('(?<=[^ʦʣszr]ʲ)$', 'e', form)
+        form = re.sub('(?<=dzʲ)$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
         form = re.sub('(?<=[mɲŋ]n)$', 'e', form)
@@ -411,7 +414,7 @@ def GalloRomance(word, regions=[], **kwargs):
 
     # /o, ɔ/ raise to /u, o/ before palatals
     word.multisub(
-        patterns=['o(?=[jɲʎʣʦʃʒ])', 'ɔ(?=[jɲʎʣʦʃʒ])'],
+        patterns=['o(?=[jɲʎʣʦʃʒ]|[td][sz]ʲ)', 'ɔ(?=[jɲʎʣʦʃʒ]|[td][sz]ʲ)'],
         repls=['u', 'o'],
         description='/o, ɔ/ raise to /u, o/ before palatals'
     )
@@ -486,9 +489,6 @@ def IberianRomance(word, **kwargs):
         description='Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
     )
 
-    #Loss of palatalization: /ʦʲ, ʣʲ/ > /ʦ, ʣ/
-    word.sub(r'([ʦʣ])ʲ', r'\1', description='Loss of palatalization on affricates: /ʦʲ, ʣʲ/ > /ʦ, ʣ/')
-
     #/l/ > /j~w/ in clusters (before other consonants besides /t/?)
     word.multisub(
         patterns=[r'l(?=[ptk][^r])', 'l(?=[ptk])'],
@@ -544,8 +544,8 @@ def IberianRomance(word, **kwargs):
 
     #Simplification of consonant clusters
     word.multisub(
-        patterns=[r'([ptkbdɡ])(?!\1)([ptkbdɡ])', '[pbtd]ʦ', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
-        repls=[r'\2', 'ʦ', 'ŋ', 's'],
+        patterns=[r'([ptkbdɡ])(?!\1)([ptkbdɡ])', '[pbtd]ʦ', 'dz', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
+        repls=[r'\2', 'ʦ', 'ʣ', 'ŋ', 's'],
         description='Simplification of consonant clusters'
     )
 
@@ -553,7 +553,7 @@ def IberianRomance(word, **kwargs):
     #word.sub('(?=[^ɔɛ])ss', 'ʃ', description='/ss/ > /ʃ/ except adjacent to a low-mid vowel')
 
     #Degeminate consonants except /n, l, s/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʦʲ', 'ʣ', 'ʣʲ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
 
     #Lenition of intervocalic /f/ > /v/ (actually /ɸ/ > /β/)
     word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'v', description='Lenition of intervocalic /f/ > /v/')
@@ -570,6 +570,10 @@ def IberianRomance(word, **kwargs):
     #/r, l/ are reversed in adjacent syllables
     word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔul]?)l(?!l)', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
 
+    #Loss of palatalization: /ʦʲ > ʦ/ occurs earlier than /ʣʲ/ > /ʣ/
+    #word.sub(r'([ʦʣ])ʲ', r'\1', description='Loss of palatalization on affricates: /ʦʲ, ʣʲ/ > /ʦ, ʣ/')
+    word.sub(r'ʦʲ', r'ʦ', description='/ʦʲ/ > /ʦ/')
+
     #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ > /e, e, o, i, u/
     #Mid-low vowels also raise before palatalized /Cʲ/
     word.multisub(
@@ -584,6 +588,9 @@ def IberianRomance(word, **kwargs):
             'ˈe', 'ˈe', 'ˈu', 'ˈo'],
         description='Stressed vowels raise before palatals: /a, ε, ɔ, o/ > /e, e, o, u/'
     )
+
+    #Loss of palatalization: /ʦʲ > ʦ/ occurs earlier than /ʣʲ/ > /ʣ/
+    word.sub(r'ʣʲ', r'ʣ', description='/ʣʲ/ > /ʣ/')
 
     # Unstressed initial /e/ raises to /i/ before velars (unsure)
     # needed for <egual> > <igual>, not sure if valid elsewhere
@@ -1261,8 +1268,7 @@ def OccitanoRomance(word, **kwargs):
     )
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
-
+    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
     #/jˈe/ > /jˈɛ/
     word.sub('jˈe', 'jˈɛ', description='/jˈe/ > /jˈɛ/')
@@ -1274,7 +1280,7 @@ def OccitanoRomance(word, **kwargs):
     word.sub(r't([mnʎ])', r'\1\1', description='Emergence of new geminate consonants from <tm>, <tn>, <tll>')
 
     #/sʲ, zʲ/ > /js, jz/
-    word.sub(r'([sz])ʲ', r'j\1', description='/sʲ, zʲ/ > /js, jz/')
+    word.sub(r'(?<![ptkbdɡβðɣ])([sz])ʲ', r'j\1', description='/sʲ, zʲ/ > /js, jz/')
 
     #Merger of /ð/ with /ʣ/
     word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ/')
@@ -1288,11 +1294,11 @@ def OccitanoRomance(word, **kwargs):
 
     #/zʲ/ > /rʲ/ > /jr/
     #word.sub('zʲ', 'jr', description='/zʲ/ > /rʲ/ > /jr/')
-    word.sub('jz', 'jr', description='/jz/ > /jr/')
+    word.sub('(?<![ptkbdɡβðɣ])jz(?!$)', 'jr', description='/jz/ > /jr/')
 
     #Loss of palatalization elsewhere
     word.multisub(
-        patterns=[r'^(.{1})ʲ', 'ʲ$', '(?<![ʦʣ])ʲ'], 
+        patterns=[r'^(.{1})ʲ', 'ʲ$', '(?<![ʦʣsz])ʲ'], 
         repls=[r'\1', '', 'j'], 
         description='Loss of remaining palatalization'
     )
@@ -1348,12 +1354,12 @@ def OccitanoRomance2Catalan(word, **kwargs):
     #Metathesis of /r/: /C(r)VCrV/ > /CrVCV/ (copied from Sardinian, plus schwa)
     word.sub(r'([ptkf])(r)?(ˈ)?([aeɛəioɔu])r([ptkβfvszʃʒɣ])(ˈ?)([aeɛəioɔu])', r'\1ɾ\3\4\5\6\7', description='Metathesis of /r/: /C(ɾ)VrCV/ > /CɾVCV/')
 
-    #/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
-    word.sub(r'([ʦʣ])ʲ', r'\1', description='/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/')
+    # Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
+    word.sub(r'([ʦʣsz])ʲ', r'\1', description='Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/')
 
     #Vowel raising adjacent to palatal sibilants
     word.multisub(
-        patterns=['ˈo(?=[ʦʣʃ])', 'ˈe(?=[ʦʣʃ])', '(?<=[ʦʣʃ])[oɔ]', '(?<=[ʦʣʃ])[eɛ]'], #not ɲʎ
+        patterns=['ˈo(?=[ʦʣʃ])', 'ˈe(?=[ʦʣʃ])', '(?<=[ʦʣʃ])[oɔ](?!$)', '(?<=[ʦʣʃ])[eɛ](?!$)'], #not ɲʎ
         repls=['ˈu', 'ˈi', 'u', 'i'],
         description='Vowel raising adjacent to palatal sibilants')
 
@@ -1415,10 +1421,13 @@ def OccitanoRomance2Catalan(word, **kwargs):
     #/ʦ, ʣ/ > /w/ in syllable coda, post-vocalically
     word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ](?=$|[^ʦʣ])', 'w', syl_type='CLOSED', use_context=True, description='/ʣ, ʦ/ > /w/ in post-vocalic syllable coda')
     word.sub('ʦ', 's', description='/ʦ/ > /s/ elsewhere')
-    #/ʣ/ deletes intervocalically
+    #Single /ʣ/ deletes intervocalically
     word.sub('ʣ(?=ˈ)', 'w', description='/ʣ/ > /w/ in stressed syllables')
     word.sub('(?<=[aeɛəioɔu])ʣ(?=ˈ?[aeɛəioɔu])', '', description='/ʣ/ deletes intervocalically')
     word.sub('(?<=[aeɛəioɔu])w(?=ˈ?[aeɛəioɔu])', '', description='/w/ deletes intervocalically')
+    
+    #De-geminate /ʣ/
+    word.transform(degeminate, phones=['ʣ'], description='De-geminate /ʣ/')
 
     #Resolution of hiatus
     word.multisub(
@@ -1465,8 +1474,8 @@ def Old2ModernOccitan(word, **kwargs):
         description='Spirantization: /ʦʲ, ʣʲ, nʣ/ > /s, z, ʒ/ in syllable onset'
     )
 
-    #/ʣʲ/ merged with /z/
-    #word.sub('ʣʲ', 'z', description='/ʣʲ/ merged with /z/')
+    #/zʲ/ merged with /z/
+    word.sub('zʲ', 'z', description='/zʲ/ merged with /z/')
     
     #/ʣ/ merged with /ʦ/, then with /s/ in syllable onset, then \
     word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
@@ -2068,7 +2077,7 @@ def Oil2OldFrench(word, **kwargs):
 
     #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        patterns=['ʦ', 'ʣ|dz', 'ʧ', 'ʤ'],
         repls=['s̪', 'z̪', 'ʃ', 'ʒ'],
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/'
     )

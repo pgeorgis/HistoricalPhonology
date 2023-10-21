@@ -1,7 +1,7 @@
-Catalan: 69.1% [219/317] (average 7.3 changes)
+Catalan: 69.4% [220/317] (average 7.3 changes)
 
-Catalan phones: 27 consonants, 10 vowels
-Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʣ, ʤ, ʧ, β
+Catalan phones: 26 consonants, 10 vowels
+Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʧ, β
 Vowels: i, u, ə, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
@@ -481,28 +481,6 @@ STAGE 3: CATALAN
 dˈɔmna > dˈɔmnə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
 dˈɔmnə		Final form
 
-"TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
-	>Catalan: */dˈuʣʣi/ - /dˈoʣə/ <dotze>
-duˈɔdɛkɪ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-duˈɔdɛkɪ̃ > dˈɔdɛkɪ̃	/uɔ/ > /ɔ/
-dˈɔdɛkɪ̃ > dˈɔdɛkɪ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-dˈɔdɛkɪ > dˈɔdɛkʲɪ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-dˈɔdɛkʲɪ > dˈɔdɛkʲe	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-dˈɔdɛkʲe > dˈɔðɛkʲe	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-dˈɔðɛkʲe > dˈɔðɛʦʲe	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-dˈɔðɛʦʲe > dˈɔðʦʲe	Loss of intertonic (unstressed, word medial) vowels except /a/
-dˈɔðʦʲe > dˈɔʣʣe	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
-STAGE 4: GALLO-ROMANCE
-dˈɔʣʣe > dˈɔʣʣ	Loss of final unstressed vowels except /a/
-dˈɔʣʣ > dˈɔʣʣe	Resolve word-final clusters by inserting /e/
-dˈɔʣʣe > dˈoʣʣe	/o, ɔ/ raise to /u, o/ before palatals
-STAGE 5: CATALAN
-dˈoʣʣe > dˈuʣʣi	Vowel raising adjacent to palatal sibilants
-dˈuʣʣi		Final form
-
 "TWO (M)": /dˈuoːs/ <duōs>
 	>Catalan: */dˈus/ - /dˈos/ <dos>
 dˈuoːs		Etymon
@@ -799,7 +777,7 @@ STAGE 6: OCCITANO-ROMANCE
 ɡʎaʣʲˈar > ɡlaʣʲˈar	/ʎ/ > /l/ after /p, k, ɡ, f/
 ɡlaʣʲˈar > ɡlaʣʲˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 7: CATALAN
-ɡlaʣʲˈar > ɡlaʣˈar	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+ɡlaʣʲˈar > ɡlaʣˈar	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 ɡlaʣˈar > ɡlaʣˈa	Deletion of certain word-final consonants
 ɡlaʣˈa > ɡlawˈa	/ʣ/ > /w/ in stressed syllables
 ɡlawˈa > ɡlaˈa	/w/ deletes intervocalically
@@ -837,7 +815,7 @@ STAGE 4: CATALAN
 ˈɔmnə		Final form
 
 "JUDGE": /jˈuːdɪkɛ̃ː/ <iūdicem>
-	>Catalan: */ʒˈuʣʣi/ - /ʒˈuʤə/ <jutge>
+	>Catalan: */ʒˈudzə/ - /ʒˈuʤə/ <jutge>
 jˈuːdɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːdɪkɛ̃ː > jˈudɪkɛ̃	Loss of vowel length distinctions
@@ -849,16 +827,17 @@ jˈudɪkʲɛ > jˈudekʲɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 jˈudekʲɛ > jˈuðekʲɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
 jˈuðekʲɛ > jˈuðeʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
 jˈuðeʦʲɛ > jˈuðʦʲɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-jˈuðʦʲɛ > jˈuʣʣɛ	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
+jˈuðʦʲɛ > jˈudzʲɛ	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/
 STAGE 4: GALLO-ROMANCE
-jˈuʣʣɛ > jˈuʣʣ	Loss of final unstressed vowels except /a/
-jˈuʣʣ > jˈuʣʣe	Resolve word-final clusters by inserting /e/
-jˈuʣʣe > ʤˈuʣʣe	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+jˈudzʲɛ > jˈudzʲ	Loss of final unstressed vowels except /a/
+jˈudzʲ > jˈudzʲe	Resolve word-final clusters by inserting /e/
+jˈudzʲe > ʤˈudzʲe	Palatal fortition: /j/ > /ʝ/ > /ʤ/
 STAGE 5: OCCITANO-ROMANCE
-ʤˈuʣʣe > ʒˈuʣʣe	Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset
+ʤˈudzʲe > ʒˈudzʲe	Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset
 STAGE 6: CATALAN
-ʒˈuʣʣe > ʒˈuʣʣi	Vowel raising adjacent to palatal sibilants
-ʒˈuʣʣi		Final form
+ʒˈudzʲe > ʒˈudze	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
+ʒˈudze > ʒˈudzə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
+ʒˈudzə		Final form
 
 "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
 	>Catalan: */ʒˈoə/ - /ʒˈoβə/ <jove>
@@ -1696,7 +1675,7 @@ STAGE 3: WESTERN ROMANCE
 vijˈatɪkʊ > vijˈateko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 vijˈateko > vijˈadeɡo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
 vijˈadeɡo > vijˈadɡo	Loss of intertonic (unstressed, word medial) vowels except /a/
-vijˈadɡo > vijˈaʤʤo	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
+vijˈadɡo > vijˈaʤʤo	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/
 STAGE 4: GALLO-ROMANCE
 vijˈaʤʤo > vijˈaʤʤ	Loss of final unstressed vowels except /a/
 vijˈaʤʤ > vijˈaʤʤe	Resolve word-final clusters by inserting /e/
@@ -1865,7 +1844,7 @@ fˈɔrtʲa > fˈɔrʦʲa	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
 STAGE 3: OCCITANO-ROMANCE
 fˈɔrʦʲa > fˈɔrʦʲa	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 4: CATALAN
-fˈɔrʦʲa > fˈɔrʦa	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+fˈɔrʦʲa > fˈɔrʦa	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 fˈɔrʦa > fˈɔrsa	/ʦ/ > /s/ elsewhere
 fˈɔrsa > fˈɔrsə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
 fˈɔrsə		Final form
@@ -1993,7 +1972,7 @@ veʣʲˈiːno > veʣʲˈiːn	Loss of final unstressed vowels except /a/
 STAGE 6: OCCITANO-ROMANCE
 veʣʲˈiːn > veʣʲˈin	Loss of Gallo-Romance vowel length
 STAGE 7: CATALAN
-veʣʲˈin > veʣˈin	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+veʣʲˈin > veʣˈin	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 veʣˈin > beʣˈin	Betacism: merger of /v/ with /b~β/
 beʣˈin > beʣˈi	Deletion of certain word-final consonants
 beʣˈi > bewˈi	/ʣ/ > /w/ in stressed syllables
@@ -2343,7 +2322,7 @@ awkʲˈɛllo > awʦʲˈɛllo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /
 STAGE 4: GALLO-ROMANCE
 awʦʲˈɛllo > awʦʲˈɛll	Loss of final unstressed vowels except /a/
 STAGE 5: CATALAN
-awʦʲˈɛll > awʦˈɛll	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+awʦʲˈɛll > awʦˈɛll	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 awʦˈɛll > awʦˈɛʎ	Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
 awʦˈɛʎ > ɔʦˈɛʎ	/aw/ > /ɔ/
 ɔʦˈɛʎ > ɔsˈɛʎ	/ʦ/ > /s/ elsewhere
@@ -2709,7 +2688,7 @@ kaʦʲʦʲˈaːr > kaʦʲʦʲˈar	Loss of Gallo-Romance vowel length
 kaʦʲʦʲˈar > kaʦʲˈar	De-geminate consonants
 kaʦʲˈar > kaʦʲˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 5: CATALAN
-kaʦʲˈar > kaʦˈar	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+kaʦʲˈar > kaʦˈar	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 kaʦˈar > kaʦˈa	Deletion of certain word-final consonants
 kaʦˈa > kasˈa	/ʦ/ > /s/ elsewhere
 kasˈa > kəsˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
@@ -3229,6 +3208,29 @@ dˈolʦʲ > dˈolʦ	Loss of remaining palatalization
 STAGE 6: CATALAN
 dˈolʦ > dˈols	/ʦ/ > /s/ elsewhere
 dˈols		Final form
+
+"TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
+	>Catalan: /dˈodzə/ <dotze> (13 changes)
+duˈɔdɛkɪ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+duˈɔdɛkɪ̃ > dˈɔdɛkɪ̃	/uɔ/ > /ɔ/
+dˈɔdɛkɪ̃ > dˈɔdɛkɪ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+dˈɔdɛkɪ > dˈɔdɛkʲɪ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+dˈɔdɛkʲɪ > dˈɔdɛkʲe	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+dˈɔdɛkʲe > dˈɔðɛkʲe	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+dˈɔðɛkʲe > dˈɔðɛʦʲe	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+dˈɔðɛʦʲe > dˈɔðʦʲe	Loss of intertonic (unstressed, word medial) vowels except /a/
+dˈɔðʦʲe > dˈɔdzʲe	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/
+STAGE 4: GALLO-ROMANCE
+dˈɔdzʲe > dˈɔdzʲ	Loss of final unstressed vowels except /a/
+dˈɔdzʲ > dˈɔdzʲe	Resolve word-final clusters by inserting /e/
+dˈɔdzʲe > dˈodzʲe	/o, ɔ/ raise to /u, o/ before palatals
+STAGE 5: CATALAN
+dˈodzʲe > dˈodze	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
+dˈodze > dˈodzə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
+dˈodzə		Final form
 
 "FALSE": /fˈaɫsʊ̃ː/ <falsum>
 	>Catalan: /fˈals/ <falso> (5 changes)
@@ -4001,7 +4003,7 @@ manduːkˈaːrɛ > mandukˈarɛ	Loss of vowel length distinctions
 STAGE 2: WESTERN ROMANCE
 mandukˈarɛ > manduɡˈarɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
 manduɡˈarɛ > mandɡˈarɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
-mandɡˈarɛ > manʤˈarɛ	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
+mandɡˈarɛ > manʤˈarɛ	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/
 STAGE 3: GALLO-ROMANCE
 manʤˈarɛ > manʤˈaːrɛ	Lengthening of vowels in stressed, open syllables
 manʤˈaːrɛ > manʤˈaːr	Loss of final unstressed vowels except /a/
@@ -4081,7 +4083,7 @@ STAGE 2: WESTERN ROMANCE
 mˈɛdɪkʊ > mˈɛdeko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 mˈɛdeko > mˈɛðeɡo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
 mˈɛðeɡo > mˈɛðɡo	Loss of intertonic (unstressed, word medial) vowels except /a/
-mˈɛðɡo > mˈɛʤʤo	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦʲ/ > /ʣ/
+mˈɛðɡo > mˈɛʤʤo	Simplification of consonant clusters: /ðɡ/ > /jɡ/ > /ɡʲ/ > /ʤ/, /ðʦ~ðʣ/ > /dz/
 STAGE 3: GALLO-ROMANCE
 mˈɛʤʤo > mˈɛʤʤ	Loss of final unstressed vowels except /a/
 mˈɛʤʤ > mˈɛʤʤe	Resolve word-final clusters by inserting /e/
@@ -5014,7 +5016,7 @@ STAGE 5: OCCITANO-ROMANCE
 raʣʲˈiːm > raʣʲˈim	Loss of Gallo-Romance vowel length
 raʣʲˈim > raʣʲˈim	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 6: CATALAN
-raʣʲˈim > raʣˈim	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+raʣʲˈim > raʣˈim	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 raʣˈim > rawˈim	/ʣ/ > /w/ in stressed syllables
 rawˈim > raˈim	/w/ deletes intervocalically
 raˈim > rəˈim	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
@@ -5037,7 +5039,7 @@ STAGE 3: OCCITANO-ROMANCE
 raʣʲˈoːn > raʣʲˈon	Loss of Gallo-Romance vowel length
 raʣʲˈon > raʣʲˈon	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 4: CATALAN
-raʣʲˈon > raʣˈon	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+raʣʲˈon > raʣˈon	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 raʣˈon > raʣˈo	Deletion of certain word-final consonants
 raʣˈo > rawˈo	/ʣ/ > /w/ in stressed syllables
 rawˈo > raˈo	/w/ deletes intervocalically
@@ -5245,7 +5247,7 @@ eskˈɔrtʲa > eskˈɔrʦʲa	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣ
 STAGE 4: OCCITANO-ROMANCE
 eskˈɔrʦʲa > eskˈɔrʦʲa	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 STAGE 5: CATALAN
-eskˈɔrʦʲa > eskˈɔrʦa	/ʦʲ, ʣʲ/ merged with /ʦ, ʣ/
+eskˈɔrʦʲa > eskˈɔrʦa	Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
 eskˈɔrʦa > eskˈɔrsa	/ʦ/ > /s/ elsewhere
 eskˈɔrsa > əskˈɔrsə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
 əskˈɔrsə		Final form

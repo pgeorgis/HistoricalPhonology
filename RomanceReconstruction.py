@@ -1500,10 +1500,8 @@ def Old2ModernOccitan(word, **kwargs):
     #Fronting: /wˈu, u/ > /ɥɛ, y/
     word.multisub([r'w(ˈ)?u', 'u'], [r'ɥ\1ɛ', 'y'], description='Fronting: /wˈu, u/ > /ɥɛ, y/')
     
-    #/o/ > /u/ before /r/ and palatals
-    #word.sub(r'o(?=[rjʎʦʣʧʤʃʒ])', 'u', description='/o/ > /u/ before /r/ and palatals')
-    #/o/ > /u/ except before nasals
-    word.sub('o(?![mnɲŋ])', 'u', description='/o/ > /u/ except before nasals')
+    #/o/ > /u/
+    word.sub('o', 'u', description='/o/ > /u/')
 
     #Diphthongization of stressed vowels before certain palatals (not /ɲ/)
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)

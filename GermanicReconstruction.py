@@ -1651,6 +1651,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /au̯/ > /ou̯/
     word.sub('ɑu̯', 'ou̯')
 
+    # /iu̯/ > /yː/
+    word.sub('iu̯', 'yː')
+
     # Unstressed vowels reduce to /ə/
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', r'ə', description='Unstressed vowels reduce to schwa')
 
@@ -1726,7 +1729,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
     word.multisub(
-        patterns=['iː', 'yː', 'uː'],
+        patterns=['iː', 'yːj?', 'uː'],
         repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
         description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
     )

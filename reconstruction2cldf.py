@@ -71,8 +71,8 @@ if __name__ == "__main__":
                     cldf_entry['ID'] = lect
                     cldf_entry['Language_ID'] = lect
                     cldf_entry['Parameter_ID'] = '_'.join([concept, pos])
-                    cldf_entry['Value'] = clean(orth)
-                    cldf_entry['Form'] = clean(form)
+                    cldf_entry['Value'] = clean(orth, normalize_ipa=False)
+                    cldf_entry['Form'] = clean(form, normalize_ipa=True)
                     cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form'], combine_diphthongs=args.combine_diphthongs))
                     cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts['_'.join([concept, pos])])])
                     if irregular:

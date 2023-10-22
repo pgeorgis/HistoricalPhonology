@@ -1,7 +1,7 @@
-Bavarian: 21.5% [26/121] (average 6.2 changes)
+Bavarian: 21.3% [26/122] (average 6.2 changes)
 
-Bavarian phones: 26 consonants, 28 vowels
-Consonants: b, b̥, b̥͡v, d, d̥, f, h, j, k, kʰ, l, m, n, n̩, p, r, s, t, x, ç, ŋ, ɡ̊, ɣ̊, ʃ, ʋ, ʦ
+Bavarian phones: 27 consonants, 28 vowels
+Consonants: b, b̥, b̥͡v, d, d̥, f, h, j, k, kʰ, l, m, n, n̩, p, p͡f, r, s, t, x, ç, ŋ, ɡ̊, ɣ̊, ʃ, ʋ, ʦ
 Vowels: a, i, ɐ, ə, ˈa, ˈai̯, ˈau̯, ˈaː, ˈe, ˈeɐ̯, ˈeː, ˈi, ˈiɐ̯, ˈiː, ˈo, ˈou̯, ˈoɐ̯, ˈoː, ˈu, ˈuɐ̯, ˈɑː, ˈɒ, ˈɒː, ˈɔ, ˈɔːu̯, ˈɛ, ˈɛː, ˈʏ
 
 "cheese": /kˈɑːsiː/ <*kāsī>
@@ -265,7 +265,7 @@ b̥rˈoːt > b̥rˈoːd̥	Boarische Sülmschnitgsez: Stops become lenis followin
 b̥rˈoːd̥		Final form
 
 "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Bavarian: */b̥rˈyk/ - /b̥rˈuk/ <Brugg>
+	>Bavarian: */b̥rˈyk/ - /b̥rˈuɡ̊/ <Brugg>
 brˈuɣjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
@@ -759,6 +759,22 @@ knˈew > k͡xnˈew	Upper High consonant shift: /k/ > /k͡x/ when word-initial, g
 STAGE 3: UPPER GERMAN
 k͡xnˈew > k͡xnˈeʋ	/w/ > /ʋ/
 k͡xnˈeʋ		Final form
+
+"head": /kˈuppaz/ <kuppaz>
+	>Bavarian: */k͡xˈop͡f/ - /kʰˈɔp͡f/ <Kopf>
+kˈuppaz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈuppaz > kˈoppaz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+kˈoppaz > kˈoppa	Loss of word final /-z/ suffix
+STAGE 3: OLD HIGH GERMAN
+kˈoppa > kˈop͡fa	High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+kˈop͡fa > k͡xˈop͡fa	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
+STAGE 4: MIDDLE HIGH GERMAN
+k͡xˈop͡fa > k͡xˈop͡fə	Unstressed vowels reduce to schwa
+STAGE 5: UPPER GERMAN
+k͡xˈop͡fə > k͡xˈop͡f	Loss of final schwa
+k͡xˈop͡f		Final form
 
 "cow": /kˈuːz/ <kūz>
 	>Bavarian: */k͡xˈau̯/ - /kʰˈuɐ̯/ <Kuah>

@@ -1,4 +1,4 @@
-German: 49.8% [102/205] (average 6.6 changes)
+German: 49.8% [102/205] (average 6.7 changes)
 
 German phones: 25 consonants, 20 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʁ, ʃ, ʦ
@@ -28,7 +28,7 @@ kˈirik > kˈirix	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x
 STAGE 4: MIDDLE HIGH GERMAN
 kˈirix > kˈirəx	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-kˈirəx > kˈiːrəx	Lengthening of stressed short vowels in open syllables
+kˈirəx > kˈiːrəx	Vowels lengthen if followed by only a single consonant
 kˈiːrəx > kˈiːʀəx	/r/ > /ʀ/
 STAGE 6: STANDARD GERMAN
 kˈiːʀəx > kʰˈiːʀəx	Allophonic aspiration of voiceless stops before stressed syllables
@@ -76,17 +76,15 @@ STAGE 5: STANDARD GERMAN
 ˈandɐ		Final form
 
 "apple": /ˈɑpluz/ <apluz>
-	>German: */ˈaːplə/ - /ˈap͡fəl/ <Apfel>
+	>German: */ˈaplə/ - /ˈap͡fəl/ <Apfel>
 ˈɑpluz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑpluz > ˈɑplu	Loss of word final /-z/ suffix
 STAGE 2: MIDDLE HIGH GERMAN
 ˈɑplu > ˈɑplə	Unstressed vowels reduce to schwa
-STAGE 3: EARLY NEW HIGH GERMAN
-ˈɑplə > ˈɑːplə	Lengthening of stressed short vowels in open syllables
-STAGE 4: STANDARD GERMAN
-ˈɑːplə > ˈaːplə	/ɑ/ > /a/
-ˈaːplə		Final form
+STAGE 3: STANDARD GERMAN
+ˈɑplə > ˈaplə	/ɑ/ > /a/
+ˈaplə		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
 	>German: */ˈaʊ̯zə/ - /ˈoːɐ/ <Ohr>
@@ -123,19 +121,6 @@ bˈɛsəʀə > bˈɛsəʁə	/ʀ/ > /ʁ/
 bˈɛsəʁə > bˈɛsɐə	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 bˈɛsɐə		Final form
 
-"bath": /bˈɑθɑ̃/ <baþą>
-	>German: */bˈat/ - /bˈaːt/ <Bad>
-bˈɑθɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-bˈɑθɑ̃ > bˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-bˈɑθ > bˈɑd	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-bˈɑd > bˈɑt	Final obstruent devoicing
-STAGE 4: STANDARD GERMAN
-bˈɑt > bˈat	/ɑ/ > /a/
-bˈat		Final form
-
 "bear": /bˈerɔːː/ <berô>
 	>German: */bˈeːɐə/ - /bˈɛːɐ/ <Bär>
 bˈerɔːː		Etymon
@@ -144,12 +129,26 @@ bˈerɔːː > bˈerɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE HIGH GERMAN
 bˈerɔː > bˈerə	Unstressed vowels reduce to schwa
 STAGE 3: EARLY NEW HIGH GERMAN
-bˈerə > bˈeːrə	Lengthening of stressed short vowels in open syllables
+bˈerə > bˈeːrə	Vowels lengthen if followed by only a single consonant
 bˈeːrə > bˈeːʀə	/r/ > /ʀ/
 STAGE 4: STANDARD GERMAN
 bˈeːʀə > bˈeːʁə	/ʀ/ > /ʁ/
 bˈeːʁə > bˈeːɐə	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 bˈeːɐə		Final form
+
+"leaf": /blˈɑðɑ̃/ <bladą>
+	>German: */blˈaːt/ - /blˈat/ <Blatt>
+blˈɑðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+blˈɑð > blˈɑd	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+blˈɑd > blˈɑt	High German consonant shift: /d/ > /t/
+STAGE 3: EARLY NEW HIGH GERMAN
+blˈɑt > blˈɑːt	Vowels lengthen if followed by only a single consonant
+STAGE 4: STANDARD GERMAN
+blˈɑːt > blˈaːt	/ɑ/ > /a/
+blˈaːt		Final form
 
 "breast": /brˈeu̯stɑ̃/ <breustą>
 	>German: */bʁˈiːʃt/ - /bʁˈʊst/ <Brust>
@@ -166,22 +165,6 @@ STAGE 4: STANDARD GERMAN
 bʀˈiə̯ʃt > bʀˈiːʃt	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
 bʀˈiːʃt > bʁˈiːʃt	/ʀ/ > /ʁ/
 bʁˈiːʃt		Final form
-
-"day": /dˈɑɣɑz/ <dagaz>
-	>German: */tʰˈak/ - /tʰˈaːk/ <Tag>
-dˈɑɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-z/ suffix
-dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-dˈɑɣ > dˈɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
-dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ > /t/
-STAGE 3: MIDDLE HIGH GERMAN
-tˈɑɡ > tˈɑk	Final obstruent devoicing
-STAGE 4: STANDARD GERMAN
-tˈɑk > tʰˈɑk	Allophonic aspiration of voiceless stops before stressed syllables
-tʰˈɑk > tʰˈak	/ɑ/ > /a/
-tʰˈak		Final form
 
 "death": /dˈɑu̯θuz/ <dauþuz>
 	>German: */tʰˈoːdə/ - /tʰˈoːt/ <Tod>
@@ -255,15 +238,15 @@ tʰvˈɛʁk > tʰvˈɛɐk	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 tʰvˈɛɐk		Final form
 
 "I": /ˈek/ <ek>
-	>German: */ˈɛç/ - /ˈɪç/ <ich>
+	>German: */ˈeːç/ - /ˈɪç/ <ich>
 ˈek		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈek > ˈex	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 2: EARLY NEW HIGH GERMAN
-ˈex > ˈɛx	Short high and mid vowels laxen and/or lower
+ˈex > ˈeːx	Vowels lengthen if followed by only a single consonant
 STAGE 3: STANDARD GERMAN
-ˈɛx > ˈɛç	/x/ > /ç/ following front vowels
-ˈɛç		Final form
+ˈeːx > ˈeːç	/x/ > /ç/ following front vowels
+ˈeːç		Final form
 
 "fast": /ɸˈɑstuz/ <fastuz>
 	>German: */fˈɛʃtə/ - /fˈast~fˈɛst/ <fast~fest>
@@ -290,7 +273,7 @@ STAGE 2: WEST GERMANIC
 STAGE 3: OLD HIGH GERMAN
 fˈewwɔr > fˈewuo̯r	/wɔ, wo/ > /uo̯/
 STAGE 4: EARLY NEW HIGH GERMAN
-fˈewuo̯r > fˈeːwuo̯r	Lengthening of stressed short vowels in open syllables
+fˈewuo̯r > fˈeːwuo̯r	Vowels lengthen if followed by only a single consonant
 fˈeːwuo̯r > fˈeːwuə̯r	/uo̯, io̯/ reduced to /uə̯, iə̯/
 fˈeːwuə̯r > fˈeːwuə̯ʀ	/r/ > /ʀ/
 fˈeːwuə̯ʀ > fˈeːvuə̯ʀ	/w/ > /v/
@@ -301,7 +284,7 @@ fˈeːvuːʁ > fˈeːvuːɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 fˈeːvuːɐ		Final form
 
 "feather": /ɸˈeθrɔː/ <feþrō>
-	>German: */fˈeːdʁə/ - /fˈeːdɐ/ <Feder>
+	>German: */fˈɛdʁə/ - /fˈeːdɐ/ <Feder>
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
@@ -313,11 +296,11 @@ fˈeθrɑ > fˈedrɑ	/θ/ > /d/
 STAGE 4: MIDDLE HIGH GERMAN
 fˈedrɑ > fˈedrə	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-fˈedrə > fˈeːdrə	Lengthening of stressed short vowels in open syllables
-fˈeːdrə > fˈeːdʀə	/r/ > /ʀ/
+fˈedrə > fˈedʀə	/r/ > /ʀ/
+fˈedʀə > fˈɛdʀə	Short high and mid vowels laxen and/or lower
 STAGE 6: STANDARD GERMAN
-fˈeːdʀə > fˈeːdʁə	/ʀ/ > /ʁ/
-fˈeːdʁə		Final form
+fˈɛdʀə > fˈɛdʁə	/ʀ/ > /ʁ/
+fˈɛdʁə		Final form
 
 "five": /ɸˈimɸ/ <fimf>
 	>German: */fˈɪmf/ - /fˈʏnf/ <fünf>
@@ -353,7 +336,7 @@ fˈɔlijɑn > fˈølijɑn	High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ 
 STAGE 3: MIDDLE HIGH GERMAN
 fˈølijɑn > fˈøləjən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-fˈøləjən > fˈøːləjən	Lengthening of stressed short vowels in open syllables
+fˈøləjən > fˈøːləjən	Vowels lengthen if followed by only a single consonant
 fˈøːləjən		Final form
 
 "fire": /ɸˈɔːr/ <fōr>
@@ -395,18 +378,19 @@ fʀˈɛvə > fʁˈɛvə	/ʀ/ > /ʁ/
 fʁˈɛvə		Final form
 
 "free": /ɸrˈijɑz/ <frijaz>
-	>German: */fʁˈɪj/ - /fʁˈaɪ̯/ <frei>
+	>German: */fʁˈaɪ̯j/ - /fʁˈaɪ̯/ <frei>
 ɸrˈijɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
 ɸrˈijɑ > ɸrˈij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸrˈij > frˈij	/ɸ/ > /f/
 STAGE 2: EARLY NEW HIGH GERMAN
-frˈij > fʀˈij	/r/ > /ʀ/
-fʀˈij > fʀˈɪj	Short high and mid vowels laxen and/or lower
+frˈij > frˈiːj	Vowels lengthen if followed by only a single consonant
+frˈiːj > fʀˈiːj	/r/ > /ʀ/
 STAGE 3: STANDARD GERMAN
-fʀˈɪj > fʁˈɪj	/ʀ/ > /ʁ/
-fʁˈɪj		Final form
+fʀˈiːj > fʀˈaɪ̯j	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+fʀˈaɪ̯j > fʁˈaɪ̯j	/ʀ/ > /ʁ/
+fʁˈaɪ̯j		Final form
 
 "friend": /ɸrˈijɔːndz/ <frijōndz>
 	>German: */fʁˈaɪ̯jənt/ - /fʁˈɔʏ̯nt/ <Freund>
@@ -421,7 +405,7 @@ frˈijɔnd > frˈijɔnt	High German consonant shift: /d/ > /t/
 STAGE 4: MIDDLE HIGH GERMAN
 frˈijɔnt > frˈijənt	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-frˈijənt > frˈiːjənt	Lengthening of stressed short vowels in open syllables
+frˈijənt > frˈiːjənt	Vowels lengthen if followed by only a single consonant
 frˈiːjənt > fʀˈiːjənt	/r/ > /ʀ/
 STAGE 6: STANDARD GERMAN
 fʀˈiːjənt > fʀˈaɪ̯jənt	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
@@ -496,20 +480,6 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ɡˈelf > ɡˈɛlf	Short high and mid vowels laxen and/or lower
 ɡˈɛlf		Final form
 
-"grass": /ɣrˈɑsɑ̃/ <grasą>
-	>German: */ɡʁˈas/ - /ɡʁˈaːs/ <Gras>
-ɣrˈɑsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ɣrˈɑs > ɡrˈɑs	/β, ɣ/ > /b, ɡ/ in all positions
-STAGE 3: EARLY NEW HIGH GERMAN
-ɡrˈɑs > ɡʀˈɑs	/r/ > /ʀ/
-STAGE 4: STANDARD GERMAN
-ɡʀˈɑs > ɡʀˈas	/ɑ/ > /a/
-ɡʀˈas > ɡʁˈas	/ʀ/ > /ʁ/
-ɡʁˈas		Final form
-
 "green": /ɣrˈɔːniz/ <grōniz>
 	>German: */ɡʁˈøːn/ - /ɡʁˈyːn/ <grün>
 ɣrˈɔːniz		Etymon
@@ -524,6 +494,21 @@ STAGE 3: EARLY NEW HIGH GERMAN
 STAGE 4: STANDARD GERMAN
 ɡʀˈøːn > ɡʁˈøːn	/ʀ/ > /ʁ/
 ɡʁˈøːn		Final form
+
+"god": /ɣˈuðɑ̃/ <gudą>
+	>German: */ɡˈoːt/ - /ɡˈɔt/ <Gott>
+ɣˈuðɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɣˈoðɑ̃ > ɣˈoð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣˈoð > ɣˈod	/ð/ > /d/
+STAGE 3: OLD HIGH GERMAN
+ɣˈod > ɡˈod	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈod > ɡˈot	High German consonant shift: /d/ > /t/
+STAGE 4: EARLY NEW HIGH GERMAN
+ɡˈot > ɡˈoːt	Vowels lengthen if followed by only a single consonant
+ɡˈoːt		Final form
 
 "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
 	>German: */hˈaɪ̯lək/ - /hˈaɪ̯lɪç/ <heilig>
@@ -670,7 +655,7 @@ STAGE 4: MIDDLE HIGH GERMAN
 hˈonɑɡ > hˈonəɡ	Unstressed vowels reduce to schwa
 hˈonəɡ > hˈonək	Final obstruent devoicing
 STAGE 5: EARLY NEW HIGH GERMAN
-hˈonək > hˈoːnək	Lengthening of stressed short vowels in open syllables
+hˈonək > hˈoːnək	Vowels lengthen if followed by only a single consonant
 hˈoːnək		Final form
 
 "hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
@@ -708,6 +693,32 @@ hˈʊŋɡʀə > hˈʊŋʀə	/ŋɡ/ simplified to /ŋ/
 hˈʊŋʀə > hˈʊŋʁə	/ʀ/ > /ʁ/
 hˈʊŋʁə		Final form
 
+"what": /xʷˈɑt/ <hwat>
+	>German: */vˈaːs/ - /vˈas/ <was>
+xʷˈɑt		Etymon
+STAGE 1: WEST GERMANIC
+xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD HIGH GERMAN
+hwˈɑt > hwˈɑs̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+hwˈɑs̻ > wˈɑs̻	Initial /w, h/ are dropped before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+wˈɑs̻ > wˈɑs	/s̻/ merged with /s/
+STAGE 4: EARLY NEW HIGH GERMAN
+wˈɑs > wˈɑːs	Vowels lengthen if followed by only a single consonant
+wˈɑːs > vˈɑːs	/w/ > /v/
+STAGE 5: STANDARD GERMAN
+vˈɑːs > vˈaːs	/ɑ/ > /a/
+vˈaːs		Final form
+
+"in": /ˈin/ <in>
+	>German: */ˈaɪ̯n/ - /ˈɪn/ <in>
+ˈin		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+ˈin > ˈiːn	Vowels lengthen if followed by only a single consonant
+STAGE 2: STANDARD GERMAN
+ˈiːn > ˈaɪ̯n	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+ˈaɪ̯n		Final form
+
 "young": /jˈuŋɡɑz/ <jungaz>
 	>German: */jˈʊŋk/ - /jˈʊŋ/ <jung>
 jˈuŋɡɑz		Etymon
@@ -721,17 +732,17 @@ jˈuŋk > jˈʊŋk	Short high and mid vowels laxen and/or lower
 jˈʊŋk		Final form
 
 "knee": /knˈewɑ̃/ <knewą>
-	>German: */kʰnˈɛf/ - /kʰnˈiː/ <Knie>
+	>German: */kʰnˈeːf/ - /kʰnˈiː/ <Knie>
 knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: EARLY NEW HIGH GERMAN
-knˈew > knˈev	/w/ > /v/
-knˈev > knˈef	Final obstruent devoicing
-knˈef > knˈɛf	Short high and mid vowels laxen and/or lower
+knˈew > knˈeːw	Vowels lengthen if followed by only a single consonant
+knˈeːw > knˈeːv	/w/ > /v/
+knˈeːv > knˈeːf	Final obstruent devoicing
 STAGE 3: STANDARD GERMAN
-knˈɛf > kʰnˈɛf	Allophonic aspiration of voiceless stops before stressed syllables
-kʰnˈɛf		Final form
+knˈeːf > kʰnˈeːf	Allophonic aspiration of voiceless stops before stressed syllables
+kʰnˈeːf		Final form
 
 "can": /kˈunnɑnɑ̃/ <kunnaną>
 	>German: */kʰˈʊnən/ - /kʰˈœnən/ <können>
@@ -813,7 +824,7 @@ lˈiːxt > lˈiːçt	/x/ > /ç/ following front vowels
 lˈiːçt		Final form
 
 "liver": /lˈiβrɔː/ <librō>
-	>German: */lˈaɪ̯bʁə/ - /lˈeːbɐ/ <Leber>
+	>German: */lˈɪbʁə/ - /lˈeːbɐ/ <Leber>
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
@@ -823,12 +834,11 @@ lˈiβrɑ > lˈibrɑ	/β, ɣ/ > /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
 lˈibrɑ > lˈibrə	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-lˈibrə > lˈiːbrə	Lengthening of stressed short vowels in open syllables
-lˈiːbrə > lˈiːbʀə	/r/ > /ʀ/
+lˈibrə > lˈibʀə	/r/ > /ʀ/
+lˈibʀə > lˈɪbʀə	Short high and mid vowels laxen and/or lower
 STAGE 5: STANDARD GERMAN
-lˈiːbʀə > lˈaɪ̯bʀə	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
-lˈaɪ̯bʀə > lˈaɪ̯bʁə	/ʀ/ > /ʁ/
-lˈaɪ̯bʁə		Final form
+lˈɪbʀə > lˈɪbʁə	/ʀ/ > /ʁ/
+lˈɪbʁə		Final form
 
 "light": /lˈĩːxtɑz/ <linhtaz>
 	>German: */lˈɪ̃ːxt/ - /lˈaɪ̯çt/ <leicht>
@@ -856,17 +866,18 @@ mˈɛnnəʃʃ > mˈɛnəʃ	Loss of gemination
 mˈɛnəʃ		Final form
 
 "sea": /mˈɑri/ <mari>
-	>German: */mˈɛɐ/ - /mˈeːɐ/ <Meer>
+	>German: */mˈɛːɐ/ - /mˈeːɐ/ <Meer>
 mˈɑri		Etymon
 STAGE 1: OLD HIGH GERMAN
 mˈɑri > mˈɛri	High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable
 mˈɛri > mˈɛr	Loss of /-i/ suffix
 STAGE 2: EARLY NEW HIGH GERMAN
-mˈɛr > mˈɛʀ	/r/ > /ʀ/
+mˈɛr > mˈɛːr	Vowels lengthen if followed by only a single consonant
+mˈɛːr > mˈɛːʀ	/r/ > /ʀ/
 STAGE 3: STANDARD GERMAN
-mˈɛʀ > mˈɛʁ	/ʀ/ > /ʁ/
-mˈɛʁ > mˈɛɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
-mˈɛɐ		Final form
+mˈɛːʀ > mˈɛːʁ	/ʀ/ > /ʁ/
+mˈɛːʁ > mˈɛːɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
+mˈɛːɐ		Final form
 
 "milk": /mˈeluks/ <meluks>
 	>German: */mˈeːləx/ - /mˈɪlç/ <Milch>
@@ -878,7 +889,7 @@ mˈeluk > mˈelux	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x
 STAGE 3: MIDDLE HIGH GERMAN
 mˈelux > mˈeləx	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-mˈeləx > mˈeːləx	Lengthening of stressed short vowels in open syllables
+mˈeləx > mˈeːləx	Vowels lengthen if followed by only a single consonant
 mˈeːləx		Final form
 
 "moon": /mˈɛːnɔːː/ <mēnô>
@@ -927,7 +938,7 @@ nˈɑɡl > nˈaɡl	/ɑ/ > /a/
 nˈaɡl		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>German: */nˈaːkʷət/ - /nˈakt/ <nackt>
+	>German: */nˈakʷət/ - /nˈakt/ <nackt>
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -937,11 +948,9 @@ STAGE 2: OLD HIGH GERMAN
 nˈɑkʷɑd > nˈɑkʷɑt	High German consonant shift: /d/ > /t/
 STAGE 3: MIDDLE HIGH GERMAN
 nˈɑkʷɑt > nˈɑkʷət	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-nˈɑkʷət > nˈɑːkʷət	Lengthening of stressed short vowels in open syllables
-STAGE 5: STANDARD GERMAN
-nˈɑːkʷət > nˈaːkʷət	/ɑ/ > /a/
-nˈaːkʷət		Final form
+STAGE 4: STANDARD GERMAN
+nˈɑkʷət > nˈakʷət	/ɑ/ > /a/
+nˈakʷət		Final form
 
 "nine": /nˈewun/ <newun>
 	>German: */nˈeːvən/ - /nˈɔʏ̯n/ <neun>
@@ -949,7 +958,7 @@ nˈewun		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 nˈewun > nˈewən	Unstressed vowels reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-nˈewən > nˈeːwən	Lengthening of stressed short vowels in open syllables
+nˈewən > nˈeːwən	Vowels lengthen if followed by only a single consonant
 nˈeːwən > nˈeːvən	/w/ > /v/
 nˈeːvən		Final form
 
@@ -1086,7 +1095,7 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈebun > sˈebən	Unstressed vowels reduce to schwa
 sˈebən > zˈebən	Initial and intervocalic /s/ > /z/
 STAGE 3: EARLY NEW HIGH GERMAN
-zˈebən > zˈeːbən	Lengthening of stressed short vowels in open syllables
+zˈebən > zˈeːbən	Vowels lengthen if followed by only a single consonant
 zˈeːbən		Final form
 
 "six": /sˈexs/ <sehs>
@@ -1101,7 +1110,7 @@ zˈɛxs > zˈɛçs	/x/ > /ç/ following front vowels
 zˈɛçs		Final form
 
 "see": /sˈexʷɑnɑ̃/ <sehwaną>
-	>German: */zˈeːhvən/ - /zˈeːən/ <sehen>
+	>German: */zˈɛhvən/ - /zˈeːən/ <sehen>
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1110,9 +1119,9 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈehwɑn > sˈehwən	Unstressed vowels reduce to schwa
 sˈehwən > zˈehwən	Initial and intervocalic /s/ > /z/
 STAGE 3: EARLY NEW HIGH GERMAN
-zˈehwən > zˈeːhwən	Lengthening of stressed short vowels in open syllables
-zˈeːhwən > zˈeːhvən	/w/ > /v/
-zˈeːhvən		Final form
+zˈehwən > zˈehvən	/w/ > /v/
+zˈehvən > zˈɛhvən	Short high and mid vowels laxen and/or lower
+zˈɛhvən		Final form
 
 "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
 	>German: */zˈɪŋʷən/ - /zˈɪŋən/ <singen>
@@ -1147,7 +1156,7 @@ STAGE 4: STANDARD GERMAN
 ʃˈaɐp͡f		Final form
 
 "shit": /skˈitiz/ <skitiz>
-	>German: */ʃˈɪs/ - /ʃˈaɪ̯sə/ <Scheiße>
+	>German: */ʃˈaɪ̯s/ - /ʃˈaɪ̯sə/ <Scheiße>
 skˈitiz		Etymon
 STAGE 1: WEST GERMANIC
 skˈitiz > skˈiti	Loss of word final /-z/ suffix
@@ -1158,9 +1167,11 @@ skˈis̻ > ʃʃˈis̻	/sk/ > /ʃʃ/
 STAGE 3: MIDDLE HIGH GERMAN
 ʃʃˈis̻ > ʃʃˈis	/s̻/ merged with /s/
 STAGE 4: EARLY NEW HIGH GERMAN
-ʃʃˈis > ʃˈis	Loss of gemination
-ʃˈis > ʃˈɪs	Short high and mid vowels laxen and/or lower
-ʃˈɪs		Final form
+ʃʃˈis > ʃʃˈiːs	Vowels lengthen if followed by only a single consonant
+ʃʃˈiːs > ʃˈiːs	Loss of gemination
+STAGE 5: STANDARD GERMAN
+ʃˈiːs > ʃˈaɪ̯s	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+ʃˈaɪ̯s		Final form
 
 "slay": /slˈɑxɑnɑ̃/ <slahaną>
 	>German: */ʃlˈaːhən/ - /ʃlˈaːɡən/ <schlagen>
@@ -1173,7 +1184,7 @@ slˈɑhɑn > ʃlˈɑhɑn	/s/ > /ʃ/ before another consonant
 STAGE 3: MIDDLE HIGH GERMAN
 ʃlˈɑhɑn > ʃlˈɑhən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-ʃlˈɑhən > ʃlˈɑːhən	Lengthening of stressed short vowels in open syllables
+ʃlˈɑhən > ʃlˈɑːhən	Vowels lengthen if followed by only a single consonant
 STAGE 5: STANDARD GERMAN
 ʃlˈɑːhən > ʃlˈaːhən	/ɑ/ > /a/
 ʃlˈaːhən		Final form
@@ -1238,7 +1249,7 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈunu > sˈunə	Unstressed vowels reduce to schwa
 sˈunə > zˈunə	Initial and intervocalic /s/ > /z/
 STAGE 3: EARLY NEW HIGH GERMAN
-zˈunə > zˈuːnə	Lengthening of stressed short vowels in open syllables
+zˈunə > zˈuːnə	Vowels lengthen if followed by only a single consonant
 STAGE 4: STANDARD GERMAN
 zˈuːnə > zˈaʊ̯nə	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 zˈaʊ̯nə		Final form
@@ -1282,7 +1293,7 @@ zˈyə̯sə > zˈyːsə	Monophthongization of the high centering diphthongs /iə
 zˈyːsə		Final form
 
 "tear": /tˈɑxrɑ̃/ <tahrą>
-	>German: */ʦˈaɐ/ - /ʦˈɛːʁə/ <Zähre>
+	>German: */ʦˈaːɐ/ - /ʦˈɛːʁə/ <Zähre>
 tˈɑxrɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑxrɑ̃ > tˈɑxr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1292,12 +1303,13 @@ tˈɑr̥ > tˈɑr	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equival
 STAGE 2: OLD HIGH GERMAN
 tˈɑr > ʦˈɑr	High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 3: EARLY NEW HIGH GERMAN
-ʦˈɑr > ʦˈɑʀ	/r/ > /ʀ/
+ʦˈɑr > ʦˈɑːr	Vowels lengthen if followed by only a single consonant
+ʦˈɑːr > ʦˈɑːʀ	/r/ > /ʀ/
 STAGE 4: STANDARD GERMAN
-ʦˈɑʀ > ʦˈaʀ	/ɑ/ > /a/
-ʦˈaʀ > ʦˈaʁ	/ʀ/ > /ʁ/
-ʦˈaʁ > ʦˈaɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
-ʦˈaɐ		Final form
+ʦˈɑːʀ > ʦˈaːʀ	/ɑ/ > /a/
+ʦˈaːʀ > ʦˈaːʁ	/ʀ/ > /ʁ/
+ʦˈaːʁ > ʦˈaːɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
+ʦˈaːɐ		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
 	>German: */ʦˈant/ - /ʦˈaːn/ <Zahn>
@@ -1323,7 +1335,7 @@ tˈehun > ʦˈehun	High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-in
 STAGE 3: MIDDLE HIGH GERMAN
 ʦˈehun > ʦˈehən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-ʦˈehən > ʦˈeːhən	Lengthening of stressed short vowels in open syllables
+ʦˈehən > ʦˈeːhən	Vowels lengthen if followed by only a single consonant
 ʦˈeːhən		Final form
 
 "tear": /trˈɑxnuz/ <trahnuz>
@@ -1339,7 +1351,7 @@ trˈɑnu > ʦrˈɑnu	High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-
 STAGE 3: MIDDLE HIGH GERMAN
 ʦrˈɑnu > ʦrˈɑnə	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-ʦrˈɑnə > ʦrˈɑːnə	Lengthening of stressed short vowels in open syllables
+ʦrˈɑnə > ʦrˈɑːnə	Vowels lengthen if followed by only a single consonant
 ʦrˈɑːnə > ʦʀˈɑːnə	/r/ > /ʀ/
 STAGE 5: STANDARD GERMAN
 ʦʀˈɑːnə > ʦʀˈaːnə	/ɑ/ > /a/
@@ -1371,7 +1383,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʦwɛːs̻s̻ˈiɡiw > ʦwəs̻s̻ˈiɡəw	Unstressed vowels reduce to schwa
 ʦwəs̻s̻ˈiɡəw > ʦwəssˈiɡəw	/s̻/ merged with /s/
 STAGE 4: EARLY NEW HIGH GERMAN
-ʦwəssˈiɡəw > ʦwəssˈiːɡəw	Lengthening of stressed short vowels in open syllables
+ʦwəssˈiɡəw > ʦwəssˈiːɡəw	Vowels lengthen if followed by only a single consonant
 ʦwəssˈiːɡəw > ʦwəsˈiːɡəw	Loss of gemination
 ʦwəsˈiːɡəw > ʦvəsˈiːɡəv	/w/ > /v/
 ʦvəsˈiːɡəv > ʦvəsˈiːɡəf	Final obstruent devoicing
@@ -1389,7 +1401,7 @@ STAGE 1: OLD HIGH GERMAN
 STAGE 2: MIDDLE HIGH GERMAN
 ˈybir > ˈybər	Unstressed vowels reduce to schwa
 STAGE 3: EARLY NEW HIGH GERMAN
-ˈybər > ˈyːbər	Lengthening of stressed short vowels in open syllables
+ˈybər > ˈyːbər	Vowels lengthen if followed by only a single consonant
 ˈyːbər > ˈyːbəʀ	/r/ > /ʀ/
 STAGE 4: STANDARD GERMAN
 ˈyːbəʀ > ˈɔʏ̯bəʀ	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
@@ -1398,7 +1410,7 @@ STAGE 4: STANDARD GERMAN
 ˈɔʏ̯bɐ		Final form
 
 "oven": /ˈuxnɑz/ <uhnaz>
-	>German: */ˈɔn/ - /ˈoːfən/ <Ofen>
+	>German: */ˈoːn/ - /ˈoːfən/ <Ofen>
 ˈuxnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuxnɑz > ˈoxnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1409,8 +1421,8 @@ STAGE 2: WEST GERMANIC
 ˈohn > ˈon̥	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
 ˈon̥ > ˈon	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
 STAGE 3: EARLY NEW HIGH GERMAN
-ˈon > ˈɔn	Short high and mid vowels laxen and/or lower
-ˈɔn		Final form
+ˈon > ˈoːn	Vowels lengthen if followed by only a single consonant
+ˈoːn		Final form
 
 "weather": /wˈeðrɑ̃/ <wedrą>
 	>German: */vˈɛtʁ/ - /vˈɛtɐ/ <Wetter>
@@ -1427,21 +1439,6 @@ vˈetʀ > vˈɛtʀ	Short high and mid vowels laxen and/or lower
 STAGE 4: STANDARD GERMAN
 vˈɛtʀ > vˈɛtʁ	/ʀ/ > /ʁ/
 vˈɛtʁ		Final form
-
-"way": /wˈeɣɑz/ <wegaz>
-	>German: */vˈɛk/ - /vˈeːk/ <Weg>
-wˈeɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-wˈeɣɑz > wˈeɣɑ	Loss of word final /-z/ suffix
-wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-wˈeɣ > wˈeɡ	/β, ɣ/ > /b, ɡ/ in all positions
-STAGE 3: MIDDLE HIGH GERMAN
-wˈeɡ > wˈek	Final obstruent devoicing
-STAGE 4: EARLY NEW HIGH GERMAN
-wˈek > vˈek	/w/ > /v/
-vˈek > vˈɛk	Short high and mid vowels laxen and/or lower
-vˈɛk		Final form
 
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
 	>German: */vˈʏnʃəjən/ - /vˈʏnʃən/ <wünschen>
@@ -1736,6 +1733,21 @@ STAGE 3: EARLY NEW HIGH GERMAN
 bˈou̯m > bˈaʊ̯m	/ou̯/ > /aʊ̯/
 bˈaʊ̯m		Final form
 
+"bath": /bˈɑθɑ̃/ <baþą>
+	>German: /bˈaːt/ <Bad> (5 changes)
+bˈɑθɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑθɑ̃ > bˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+bˈɑθ > bˈɑd	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+bˈɑd > bˈɑt	Final obstruent devoicing
+STAGE 4: EARLY NEW HIGH GERMAN
+bˈɑt > bˈɑːt	Vowels lengthen if followed by only a single consonant
+STAGE 5: STANDARD GERMAN
+bˈɑːt > bˈaːt	/ɑ/ > /a/
+bˈaːt		Final form
+
 "mountain": /bˈerɣɑz/ <bergaz>
 	>German: /bˈɛɐk/ <Berg> (8 changes)
 bˈerɣɑz		Etymon
@@ -1786,18 +1798,6 @@ bˈiːssən > bˈiːsən	Loss of gemination
 STAGE 5: STANDARD GERMAN
 bˈiːsən > bˈaɪ̯sən	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 bˈaɪ̯sən		Final form
-
-"leaf": /blˈɑðɑ̃/ <bladą>
-	>German: /blˈat/ <Blatt> (4 changes)
-blˈɑðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-blˈɑð > blˈɑd	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-blˈɑd > blˈɑt	High German consonant shift: /d/ > /t/
-STAGE 3: STANDARD GERMAN
-blˈɑt > blˈat	/ɑ/ > /a/
-blˈat		Final form
 
 "flower": /blˈɔːmɔːː/ <blōmô>
 	>German: /blˈuːmə/ <Blume> (5 changes)
@@ -1900,6 +1900,24 @@ bʀˈykə > bʀˈʏkə	Short high and mid vowels laxen and/or lower
 STAGE 6: STANDARD GERMAN
 bʀˈʏkə > bʁˈʏkə	/ʀ/ > /ʁ/
 bʁˈʏkə		Final form
+
+"day": /dˈɑɣɑz/ <dagaz>
+	>German: /tʰˈaːk/ <Tag> (8 changes)
+dˈɑɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-z/ suffix
+dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈɑɣ > dˈɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
+dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ > /t/
+STAGE 3: MIDDLE HIGH GERMAN
+tˈɑɡ > tˈɑk	Final obstruent devoicing
+STAGE 4: EARLY NEW HIGH GERMAN
+tˈɑk > tˈɑːk	Vowels lengthen if followed by only a single consonant
+STAGE 5: STANDARD GERMAN
+tˈɑːk > tʰˈɑːk	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈɑːk > tʰˈaːk	/ɑ/ > /a/
+tʰˈaːk		Final form
 
 "deep": /dˈeu̯pɑz/ <deupaz>
 	>German: /tʰˈiːf/ <tief> (8 changes)
@@ -2031,7 +2049,7 @@ fˈɑdɛr > fˈɑtɛr	High German consonant shift: /d/ > /t/
 STAGE 4: MIDDLE HIGH GERMAN
 fˈɑtɛr > fˈɑtər	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-fˈɑtər > fˈɑːtər	Lengthening of stressed short vowels in open syllables
+fˈɑtər > fˈɑːtər	Vowels lengthen if followed by only a single consonant
 fˈɑːtər > fˈɑːtəʀ	/r/ > /ʀ/
 STAGE 6: STANDARD GERMAN
 fˈɑːtəʀ > fˈaːtəʀ	/ɑ/ > /a/
@@ -2198,7 +2216,7 @@ STAGE 2: OLD HIGH GERMAN
 STAGE 3: MIDDLE HIGH GERMAN
 ɡˈebɑn > ɡˈebən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-ɡˈebən > ɡˈeːbən	Lengthening of stressed short vowels in open syllables
+ɡˈebən > ɡˈeːbən	Vowels lengthen if followed by only a single consonant
 ɡˈeːbən		Final form
 
 "good": /ɣˈɔːðɑz/ <gōdaz>
@@ -2218,6 +2236,21 @@ STAGE 4: STANDARD GERMAN
 ɡˈuə̯t > ɡˈuːt	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
 ɡˈuːt		Final form
 
+"grass": /ɣrˈɑsɑ̃/ <grasą>
+	>German: /ɡʁˈaːs/ <Gras> (6 changes)
+ɣrˈɑsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ɣrˈɑs > ɡrˈɑs	/β, ɣ/ > /b, ɡ/ in all positions
+STAGE 3: EARLY NEW HIGH GERMAN
+ɡrˈɑs > ɡrˈɑːs	Vowels lengthen if followed by only a single consonant
+ɡrˈɑːs > ɡʀˈɑːs	/r/ > /ʀ/
+STAGE 4: STANDARD GERMAN
+ɡʀˈɑːs > ɡʀˈaːs	/ɑ/ > /a/
+ɡʀˈaːs > ɡʁˈaːs	/ʀ/ > /ʁ/
+ɡʁˈaːs		Final form
+
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>German: /ɡʁˈoːs/ <groß> (8 changes)
 ɣrˈɑu̯tɑz		Etymon
@@ -2235,21 +2268,6 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 5: STANDARD GERMAN
 ɡʀˈoːs > ɡʁˈoːs	/ʀ/ > /ʁ/
 ɡʁˈoːs		Final form
-
-"god": /ɣˈuðɑ̃/ <gudą>
-	>German: /ɡˈɔt/ <Gott> (6 changes)
-ɣˈuðɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-ɣˈoðɑ̃ > ɣˈoð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɣˈoð > ɣˈod	/ð/ > /d/
-STAGE 3: OLD HIGH GERMAN
-ɣˈod > ɡˈod	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈod > ɡˈot	High German consonant shift: /d/ > /t/
-STAGE 4: EARLY NEW HIGH GERMAN
-ɡˈot > ɡˈɔt	Short high and mid vowels laxen and/or lower
-ɡˈɔt		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
 	>German: /ɡˈɔlt/ <Gold> (6 changes)
@@ -2385,22 +2403,6 @@ STAGE 2: STANDARD GERMAN
 hˈuːs > hˈaʊ̯s	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 hˈaʊ̯s		Final form
 
-"what": /xʷˈɑt/ <hwat>
-	>German: /vˈas/ <was> (6 changes)
-xʷˈɑt		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-hwˈɑt > hwˈɑs̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-hwˈɑs̻ > wˈɑs̻	Initial /w, h/ are dropped before another consonant
-STAGE 3: MIDDLE HIGH GERMAN
-wˈɑs̻ > wˈɑs	/s̻/ merged with /s/
-STAGE 4: EARLY NEW HIGH GERMAN
-wˈɑs > vˈɑs	/w/ > /v/
-STAGE 5: STANDARD GERMAN
-vˈɑs > vˈas	/ɑ/ > /a/
-vˈas		Final form
-
 "white": /xʷˈiːtɑz/ <hwītaz>
 	>German: /vˈaɪ̯s/ <weiß> (8 changes)
 xʷˈiːtɑz		Etymon
@@ -2418,13 +2420,6 @@ wˈiːs > vˈiːs	/w/ > /v/
 STAGE 5: STANDARD GERMAN
 vˈiːs > vˈaɪ̯s	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 vˈaɪ̯s		Final form
-
-"in": /ˈin/ <in>
-	>German: /ˈɪn/ <in> (1 changes)
-ˈin		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ˈin > ˈɪn	Short high and mid vowels laxen and/or lower
-ˈɪn		Final form
 
 "ice": /ˈiːsɑ̃/ <īsą>
 	>German: /ˈaɪ̯s/ <Eis> (2 changes)
@@ -2597,7 +2592,7 @@ nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE HIGH GERMAN
 nˈɑmɔː > nˈɑmə	Unstressed vowels reduce to schwa
 STAGE 3: EARLY NEW HIGH GERMAN
-nˈɑmə > nˈɑːmə	Lengthening of stressed short vowels in open syllables
+nˈɑmə > nˈɑːmə	Vowels lengthen if followed by only a single consonant
 STAGE 4: STANDARD GERMAN
 nˈɑːmə > nˈaːmə	/ɑ/ > /a/
 nˈaːmə		Final form
@@ -2613,7 +2608,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 nˈɑsɑ > nˈɑsə	Unstressed vowels reduce to schwa
 nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
 STAGE 4: EARLY NEW HIGH GERMAN
-nˈɑzə > nˈɑːzə	Lengthening of stressed short vowels in open syllables
+nˈɑzə > nˈɑːzə	Vowels lengthen if followed by only a single consonant
 STAGE 5: STANDARD GERMAN
 nˈɑːzə > nˈaːzə	/ɑ/ > /a/
 nˈaːzə		Final form
@@ -2911,6 +2906,21 @@ vˈɑsəʀ > vˈasəʀ	/ɑ/ > /a/
 vˈasəʀ > vˈasəʁ	/ʀ/ > /ʁ/
 vˈasəʁ > vˈasɐ	Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/
 vˈasɐ		Final form
+
+"way": /wˈeɣɑz/ <wegaz>
+	>German: /vˈeːk/ <Weg> (6 changes)
+wˈeɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+wˈeɣɑz > wˈeɣɑ	Loss of word final /-z/ suffix
+wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+wˈeɣ > wˈeɡ	/β, ɣ/ > /b, ɡ/ in all positions
+STAGE 3: MIDDLE HIGH GERMAN
+wˈeɡ > wˈek	Final obstruent devoicing
+STAGE 4: EARLY NEW HIGH GERMAN
+wˈek > wˈeːk	Vowels lengthen if followed by only a single consonant
+wˈeːk > vˈeːk	/w/ > /v/
+vˈeːk		Final form
 
 "wife": /wˈiːβɑ̃/ <wībą>
 	>German: /vˈaɪ̯p/ <Weib> (5 changes)

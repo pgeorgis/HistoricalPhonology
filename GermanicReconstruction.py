@@ -1679,12 +1679,19 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Early New High German')
 
-    # Lengthening of stressed short vowels in open syllables
-    word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 
-                 syl_type='OPEN', 
-                 split_affricate=True, 
-                 exception=[r'ː(ʦ|.͡)'],
-                 description='Lengthening of stressed short vowels in open syllables')
+    # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
+    # affricates count like two consonants
+    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', 
+             r'\1ː\2', 
+             exception=[r'ː(ʦ|.͡)'],
+             description='Vowels lengthen if followed by only a single consonant')
+
+    # # Lengthening of stressed short vowels in open syllables
+    # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 
+    #              syl_type='OPEN', 
+    #              split_affricate=True, 
+    #              exception=[r'ː(ʦ|.͡)'],
+    #              description='Lengthening of stressed short vowels in open syllables')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')

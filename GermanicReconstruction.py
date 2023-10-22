@@ -945,6 +945,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
     word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
 
+    # /ij/ > /iː/
+    word.sub('ij', 'iː')
+
     return word
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):

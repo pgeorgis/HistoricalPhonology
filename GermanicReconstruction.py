@@ -920,7 +920,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /x/ > /h/ except before obstruents
     word.multisub(
-        patterns=['xʷ', f'x(?![{obstruents}]|$)'], 
+        patterns=['^xʷ', f'xʷ?(?![{obstruents}]|$)'], 
         repls=['hw', 'h'],
         description='/x/ > /h/ except before obstruents or word-finally')
 
@@ -1658,6 +1658,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
+    
+    # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
+    word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
 
     # /au̯/ > /ou̯/
     word.sub('ɑu̯', 'ou̯')

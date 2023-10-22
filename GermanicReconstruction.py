@@ -1775,7 +1775,10 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
 
     # /x/ > /ç/ following front vowels
-    word.sub(r'([eɛiɪyʏ][̯ː]?)x', r'\1ç', description='/x/ > /ç/ following front vowels')
+    word.sub(r'([eɛiɪyʏ][̯ː]?)x(?![sʃ])', r'\1ç', description='/x/ > /ç/ following front vowels')
+    
+    # /xs/ > /ks/
+    word.sub('xs', 'ks')
 
     # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
     if word.pos == 'NOUN_FEM':

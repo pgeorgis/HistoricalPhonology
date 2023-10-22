@@ -1,4 +1,4 @@
-Yiddish: 40.0% [72/180] (average 7.3 changes)
+Yiddish: 41.1% [74/180] (average 7.4 changes)
 
 Yiddish phones: 26 consonants, 13 vowels
 Consonants: b, d, f, h, j, k, l, l̩, m, n, n̩, p, s, t, v, z, ŋ, ŋ̍, ɡ, ʀ, ʁ, ʃ, ʎ, ʦ, ʧ, χ
@@ -292,20 +292,6 @@ STAGE 1: WEST GERMANIC
 STAGE 2: EARLY NEW HIGH GERMAN
 fˈimf > fˈɪmf	Short high and mid vowels laxen and/or lower
 fˈɪmf		Final form
-
-"finger": /ɸˈiŋɡrɑz/ <fingraz>
-	>Yiddish: */fˈɪŋɡʀ̩/ - /fˈɪŋɡəʀ/ <פֿינגער>
-ɸˈiŋɡrɑz		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of word final /-z/ suffix
-ɸˈiŋɡrɑ > ɸˈiŋɡr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈiŋɡr > fˈiŋɡr	/ɸ/ > /f/
-STAGE 2: EARLY NEW HIGH GERMAN
-fˈiŋɡr > fˈiŋɡʀ	/r/ > /ʀ/
-fˈiŋɡʀ > fˈɪŋɡʀ	Short high and mid vowels laxen and/or lower
-STAGE 3: YIDDISH
-fˈɪŋɡʀ > fˈɪŋɡʀ̩	Final sonorant after obstruent becomes syllabic
-fˈɪŋɡʀ̩		Final form
 
 "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
 	>Yiddish: */flˈɪɡn̩/ - /flˈɪən/ <פֿליִען>
@@ -1486,22 +1472,6 @@ STAGE 3: YIDDISH
 vˈɑʀm > vˈaʀm	/ɑ/ > /a/
 vˈaʀm		Final form
 
-"weather": /wˈeðrɑ̃/ <wedrą>
-	>Yiddish: */vˈɛtʀ̩/ - /vˈɛtəʀ/ <וועטער>
-wˈeðrɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-wˈeðrɑ̃ > wˈeðr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-wˈeðr > wˈedr	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-wˈedr > wˈetr	High German consonant shift: /d/ > /t/
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈetr > wˈetʀ	/r/ > /ʀ/
-wˈetʀ > vˈetʀ	/w/ > /v/
-vˈetʀ > vˈɛtʀ	Short high and mid vowels laxen and/or lower
-STAGE 4: YIDDISH
-vˈɛtʀ > vˈɛtʀ̩	Final sonorant after obstruent becomes syllabic
-vˈɛtʀ̩		Final form
-
 "way": /wˈeɣɑz/ <wegaz>
 	>Yiddish: */vˈɛk/ - /vˈɛɡ/ <vˈɛɡ>
 wˈeɣɑz		Etymon
@@ -1620,17 +1590,23 @@ dˈaʊ̯ > dˈɔɪ̯	/aʊ̯/ > /ɔɪ̯/
 dˈɔɪ̯		Final form
 
 "thunder": /θˈunrɑz/ <þunraz>
-	>Yiddish: */dˈʊnʀ/ - /dˈʊnəʀ/ <דונער>
+	>Yiddish: */dˈɔɪ̯nəʀ/ - /dˈʊnəʀ/ <דונער>
 θˈunrɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunrɑ	Loss of word final /-z/ suffix
 θˈunrɑ > θˈunr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-θˈunr > dˈunr	/θ/ > /d/
-STAGE 3: EARLY NEW HIGH GERMAN
-dˈunr > dˈunʀ	/r/ > /ʀ/
-dˈunʀ > dˈʊnʀ	Short high and mid vowels laxen and/or lower
-dˈʊnʀ		Final form
+θˈunr > θˈunar	/a/ inserted to break up illegal clusters
+θˈunar > dˈunar	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+dˈunar > dˈunər	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+dˈunər > dˈuːnər	Vowels lengthen if followed by only a single consonant
+dˈuːnər > dˈuːnəʀ	/r/ > /ʀ/
+STAGE 5: YIDDISH
+dˈuːnəʀ > dˈaʊ̯nəʀ	Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/
+dˈaʊ̯nəʀ > dˈɔɪ̯nəʀ	/aʊ̯/ > /ɔɪ̯/
+dˈɔɪ̯nəʀ		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
 	>Yiddish: */dˈɔɪ̯znt/ - /tˈɔɪ̯zn̩d/ <tˈɔɪ̯zn̩d>
@@ -2044,6 +2020,22 @@ STAGE 5: YIDDISH
 ˈɛsən > ˈɛsn	/ə/ dropped between a fricative and stop or nasal
 ˈɛsn > ˈɛsn̩	Final sonorant after obstruent becomes syllabic
 ˈɛsn̩		Final form
+
+"finger": /ɸˈiŋɡrɑz/ <fingraz>
+	>Yiddish: /fˈɪŋɡəʀ/ <פֿינגער> (7 changes)
+ɸˈiŋɡrɑz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of word final /-z/ suffix
+ɸˈiŋɡrɑ > ɸˈiŋɡr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈiŋɡr > fˈiŋɡr	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈiŋɡr > fˈiŋɡar	/a/ inserted to break up illegal clusters
+STAGE 3: MIDDLE HIGH GERMAN
+fˈiŋɡar > fˈiŋɡər	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+fˈiŋɡər > fˈiŋɡəʀ	/r/ > /ʀ/
+fˈiŋɡəʀ > fˈɪŋɡəʀ	Short high and mid vowels laxen and/or lower
+fˈɪŋɡəʀ		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
 	>Yiddish: /fˈɪʃ/ <פֿיש> (6 changes)
@@ -2649,6 +2641,26 @@ wˈɑsəʀ > vˈɑsəʀ	/w/ > /v/
 STAGE 5: YIDDISH
 vˈɑsəʀ > vˈasəʀ	/ɑ/ > /a/
 vˈasəʀ		Final form
+
+"weather": /wˈeðrɑ̃/ <wedrą>
+	>Yiddish: /vˈɛtəʀ/ <וועטער> (10 changes)
+wˈeðrɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+wˈeðrɑ̃ > wˈeðr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+wˈeðr > wˈedr	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+wˈedr > wˈedar	/a/ inserted to break up illegal clusters
+wˈedar > wˈetar	High German consonant shift: /d/ > /t/
+STAGE 3: MIDDLE HIGH GERMAN
+wˈetar > wˈetər	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+wˈetər > wˈeːtər	Vowels lengthen if followed by only a single consonant
+wˈeːtər > wˈeːtəʀ	/r/ > /ʀ/
+wˈeːtəʀ > vˈeːtəʀ	/w/ > /v/
+STAGE 5: YIDDISH
+vˈeːtəʀ > vˈetəʀ	Standard Yiddish and Litvish: Loss of vowel length distinctions
+vˈetəʀ > vˈɛtəʀ	Short high and mid vowels laxen and/or lower
+vˈɛtəʀ		Final form
 
 "wind": /wˈindɑz/ <windaz>
 	>Yiddish: /vˈɪnt/ <vˈɪnt> (5 changes)

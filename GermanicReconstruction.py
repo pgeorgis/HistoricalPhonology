@@ -1539,6 +1539,9 @@ def toLimburgish(word, pos='', regions=[], **kwargs):
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
 
+    # /a/ inserted to break up illegal clusters
+    word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
+
     # /w/ lost between a consonant and a rounded vowel
     #word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
     # /wɔ, wo/ > /uo̯/

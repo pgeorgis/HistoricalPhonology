@@ -1338,10 +1338,10 @@ def toScots(word, pos='', regions=[], **kwargs):
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
-    # Break up illegal consonant clusters at end of words (which vowel?)
+    # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$', 
-                              r'\1ɑ\2', 
-                              description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
+                              r'\1ə\2', 
+                              description='Insert /ə/ to break up illegal consonant clusters at end of words',
                               immediate=True
                               )
 

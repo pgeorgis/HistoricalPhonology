@@ -1737,6 +1737,10 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
         id='Germanic short vowel laxening',
         description='Short high and mid vowels laxen and/or lower'
     )
+    
+    # Loss of /-ə/ suffix on adjectives
+    if word.pos == 'ADJ':
+        word.sub('ə$', '', description='Loss of /-ə/ suffix on adjectives')
 
     return word
 

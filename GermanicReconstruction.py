@@ -1719,6 +1719,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('r', 'ʀ')
     word.sub('w', 'v')
 
+    # /t/ > /ʦ/ before /v/ (unsure)
+    word.sub('tʰ?v', 'ʦv', description='/t/ > /ʦ/ before /v/')
+
     # Unstressed /e/ reduces to /ə/
     word.sub('(?<!ˈ)e', 'ə', description='Unstressed /e/ reduces to /ə/')
 
@@ -1740,7 +1743,6 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
 def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     word.set_stage('Standard German')
-
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')

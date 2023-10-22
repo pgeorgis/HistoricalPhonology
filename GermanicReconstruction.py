@@ -1544,6 +1544,8 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /a/ inserted to break up illegal clusters
     word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
+    # Metathesis 
+    word.sub(r'([lr])([u])$', r'\2\1', description='Metathesis')
 
     # /w/ lost between a consonant and a rounded vowel
     #word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')

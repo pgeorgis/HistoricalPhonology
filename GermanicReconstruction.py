@@ -941,6 +941,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # West Germanic gemination: consonants (but not /r/) after a short vowel and before /j/ are geminated
     word.sub(rf'(?<={[vowels]})([^{vowels}jrː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+    
+    # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
+    word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
 
     return word
 

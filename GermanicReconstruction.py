@@ -1576,7 +1576,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         description='High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
     )
     # /eu̯/ > /io̯/ when not umlauted
-    word.sub('eu̯', 'io̯', description='/eu̯/ > /io̯/ when not umlauted')
+    word.sub('e(u̯|w)', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
     
     # Loss of /-i/ suffix following cementing of umlaut
     word.sub(rf'([{vowels}].*)iː?$', r'\1', description='Loss of /-i/ suffix')

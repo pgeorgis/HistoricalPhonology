@@ -919,7 +919,11 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # Adjectival /u/ suffix > /iː/
     if word.pos == 'ADJ':
-        word.sub('u$', 'iː', description='Adjectival /u/ suffix > /iː/')
+        word.multisub(
+            patterns=['(?<=[kɡ])u$', 'u$'],
+            repls=['ʷiː', 'iː'],
+            description='Adjectival /u/ suffix > /iː/'
+        )
 
     # /zw, ðw/ > /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ > /ww/')
@@ -1550,9 +1554,6 @@ def toLimburgish(word, pos='', regions=[], **kwargs):
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
-    
-    # /ɡʷ/ > /ɡ/
-    word.sub('ɡʷ', 'ɡ')
 
     # /a/ inserted to break up illegal clusters
     word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
@@ -1626,6 +1627,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         repls=[r'\1ff', r'\1f', r'\1s̻s̻', r'\1s̻', r'\1xx', r'\1x'],
         description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
     )
+
+    # /kʷ, ɡʷ/ merged with /k, ɡ/
+    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
 
     # High German consonant shift: Phase 2 (by 8th century)
     word.multisub(

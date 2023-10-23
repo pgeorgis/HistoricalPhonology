@@ -1707,11 +1707,6 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Initial and intervocalic /s/ > /z/
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
-    # /ə/ elided between licit consonants
-    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}])', 
-             r'\1\2', 
-             exception=[r'n[kɡ]'],
-             description='Schwa elided between licit consonants')
 
     # Final devoicing
     word.set_rule(
@@ -1730,6 +1725,16 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         id='regressive voicing assimilation',
         description='Regressive voicing assimilation'
     )
+    
+    word.set_stage('Early New High German')
+    # /ə/ elided between licit consonants
+    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])', 
+             r'\1\2', 
+             exception=[r'n[kɡ]'],
+             description='Schwa elided between licit consonants')
+    
+    # Syllabification of nasals and /l/
+    word.sub(rf'([^{vowels}ː̯mnŋlʀr][̯ː]*)([lmnŋ])(?=[^ˈ{vowels}]|$)', r'\1\2̩', description='Syllabification of nasals and /l/')
     
     return word
 

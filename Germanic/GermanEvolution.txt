@@ -1,4 +1,4 @@
-German: 63.2% [129/204] (average 6.9 changes)
+German: 63.7% [130/204] (average 7.0 changes)
 
 German phones: 25 consonants, 20 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʁ, ʃ, ʦ
@@ -334,23 +334,6 @@ STAGE 4: STANDARD GERMAN
 hˈei̯lək > hˈaɪ̯lək	/ei̯/ > /aɪ̯/
 hˈaɪ̯lək		Final form
 
-"head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>German: */hˈaʊ̯bət/ - /hˈaʊ̯pt/ <Haupt>
-xˈɑu̯βuðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑu̯βuð > hˈɑu̯βuð	/x/ > /h/ except before obstruents or word-finally
-hˈɑu̯βuð > hˈɑu̯βud	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-hˈɑu̯βud > hˈou̯βud	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-hˈou̯βud > hˈou̯bud	/β, ɣ/ > /b, ɡ/ in all positions
-hˈou̯bud > hˈou̯but	High German consonant shift: /d/ > /t/
-STAGE 3: MIDDLE HIGH GERMAN
-hˈou̯but > hˈou̯bət	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-hˈou̯bət > hˈaʊ̯bət	/ou̯/ > /aʊ̯/
-hˈaʊ̯bət		Final form
-
 "high": /xˈɑu̯xɑz/ <hauhaz>
 	>German: */hˈaʊ̯x/ - /hˈoːx/ <hoch>
 xˈɑu̯xɑz		Etymon
@@ -434,7 +417,7 @@ hˈyːt > hˈɔʏ̯t	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ
 hˈɔʏ̯t		Final form
 
 "honey": /xˈunɑɣɑ̃/ <hunagą>
-	>German: */hˈoːnək/ - /hˈoːnɪç/ <Honig>
+	>German: */hˈɔnk/ - /hˈoːnɪç/ <Honig>
 xˈunɑɣɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑɣɑ̃ > xˈonɑɣɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -445,10 +428,11 @@ STAGE 3: OLD HIGH GERMAN
 hˈonɑɣ > hˈonɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
 STAGE 4: MIDDLE HIGH GERMAN
 hˈonɑɡ > hˈonəɡ	Unstressed vowels reduce to schwa
-hˈonəɡ > hˈonək	Final obstruent devoicing
+hˈonəɡ > hˈonɡ	Schwa elided between nasals/plosives and fricatives
+hˈonɡ > hˈonk	Final obstruent devoicing
 STAGE 5: EARLY NEW HIGH GERMAN
-hˈonək > hˈoːnək	Vowels lengthen if followed by only a single consonant
-hˈoːnək		Final form
+hˈonk > hˈɔnk	Short high and mid vowels laxen and/or lower
+hˈɔnk		Final form
 
 "what": /xʷˈɑt/ <hwat>
 	>German: */vˈaːs/ - /vˈas/ <was>
@@ -2096,6 +2080,25 @@ hˈɑnd > hˈɑnt	High German consonant shift: /d/ > /t/
 STAGE 3: STANDARD GERMAN
 hˈɑnt > hˈant	/ɑ/ > /a/
 hˈant		Final form
+
+"head": /xˈɑu̯βuðɑ̃/ <haubudą>
+	>German: /hˈaʊ̯pt/ <Haupt> (10 changes)
+xˈɑu̯βuðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑu̯βuð > hˈɑu̯βuð	/x/ > /h/ except before obstruents or word-finally
+hˈɑu̯βuð > hˈɑu̯βud	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+hˈɑu̯βud > hˈou̯βud	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+hˈou̯βud > hˈou̯bud	/β, ɣ/ > /b, ɡ/ in all positions
+hˈou̯bud > hˈou̯but	High German consonant shift: /d/ > /t/
+STAGE 3: MIDDLE HIGH GERMAN
+hˈou̯but > hˈou̯bət	Unstressed vowels reduce to schwa
+hˈou̯bət > hˈou̯bt	Schwa elided between nasals/plosives and fricatives
+hˈou̯bt > hˈou̯pt	Regressive voicing assimilation
+STAGE 4: EARLY NEW HIGH GERMAN
+hˈou̯pt > hˈaʊ̯pt	/ou̯/ > /aʊ̯/
+hˈaʊ̯pt		Final form
 
 "here": /xˈeːr/ <hē₂r>
 	>German: /hˈiːɐ/ <hier> (7 changes)

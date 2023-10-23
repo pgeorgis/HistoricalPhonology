@@ -10,8 +10,12 @@ vowels = ''.join(vowels)
 sonorants = ''.join(sonorants)
 obstruents = ''.join(obstruents)
 
-def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
-
+def RegressiveVoicingAssimilation(form, 
+                                  devoice_dict=devoice_dict, 
+                                  to_voiceless=True,
+                                  to_voiced=True,
+                                  exception=[], 
+                                  verbose=False):
     original = form[:]
     voicing_dict = {devoice_dict[p]:p for p in devoice_dict}
     all_voiced = devoice_dict.keys()
@@ -20,12 +24,14 @@ def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[],
     voiceless_str = ''.join(all_voiceless)
 
     # Voiced C1, voiceless C2
-    for voiced, voiceless in devoice_dict.items():
-        form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
+    if to_voiceless:
+        for voiced, voiceless in devoice_dict.items():
+            form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
 
     # Voiceless C1, voiced C2
-    for voiceless, voiced in voicing_dict.items():
-        form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
+    if to_voiced:
+        for voiceless, voiced in voicing_dict.items():
+            form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
 
     # Cancel the assimilationn if it results in an illegal sequence
     for exc in exception:
@@ -1692,7 +1698,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
     # /ə/ elided between nasals/plosives and fricatives
-    word.sub(rf'([{vowels}]ː?[ptkbdɡmnŋ]+)ə([{fricatives}])', r'\1\2', description='Schwa elided between nasals/plosives and fricatives')
+    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋ]+)ə([{plosives}{fricatives}])', r'\1\2', description='Schwa elided between nasals/plosives and fricatives')
 
     # Final devoicing
     word.set_rule(
@@ -1701,6 +1707,16 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         #devoice_dict=defaultdict(lambda x: x+'̥'),
         id='final obstruent devoicing',
         description='Final obstruent devoicing')
+    
+    devoice_map = devoice_dict.copy()
+    del devoice_map['ʁ']
+    word.set_rule(
+        func=RegressiveVoicingAssimilation,
+        devoice_dict=devoice_map,
+        to_voiced=False,
+        id='regressive voicing assimilation',
+        description='Regressive voicing assimilation'
+    )
     
     return word
 

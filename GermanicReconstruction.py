@@ -1580,6 +1580,8 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     
     # Loss of /-i/ suffix following cementing of umlaut
     word.sub(rf'([{vowels}].*)iː?$', r'\1', description='Loss of /-i/ suffix')
+    # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
+    word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')

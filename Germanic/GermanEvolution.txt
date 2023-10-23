@@ -1,4 +1,4 @@
-German: 60.3% [123/204] (average 6.9 changes)
+German: 61.3% [125/204] (average 6.9 changes)
 
 German phones: 25 consonants, 20 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʁ, ʃ, ʦ
@@ -132,21 +132,6 @@ STAGE 4: STANDARD GERMAN
 bʀˈiə̯st > bʀˈiːst	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
 bʀˈiːst > bʁˈiːst	/ʀ/ > /ʁ/
 bʁˈiːst		Final form
-
-"death": /dˈɑu̯θuz/ <dauþuz>
-	>German: */tʰˈoːdə/ - /tʰˈoːt/ <Tod>
-dˈɑu̯θuz		Etymon
-STAGE 1: WEST GERMANIC
-dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-z/ suffix
-STAGE 2: OLD HIGH GERMAN
-dˈɑu̯θu > dˈoːθu	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-dˈoːθu > tˈoːθu	High German consonant shift: /d/ > /t/
-tˈoːθu > tˈoːdu	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-tˈoːdu > tˈoːdə	Unstressed vowels reduce to schwa
-STAGE 4: STANDARD GERMAN
-tˈoːdə > tʰˈoːdə	Allophonic aspiration of voiceless stops before stressed syllables
-tʰˈoːdə		Final form
 
 "dry": /drˈuknɑz/ <druknaz>
 	>German: */tʰʁˈɔkn/ - /tʰʁˈɔkən/ <trocken>
@@ -345,20 +330,6 @@ hˈei̯ləɡ > hˈei̯lək	Final obstruent devoicing
 STAGE 4: STANDARD GERMAN
 hˈei̯lək > hˈaɪ̯lək	/ei̯/ > /aɪ̯/
 hˈaɪ̯lək		Final form
-
-"hand": /xˈɑnduz/ <handuz>
-	>German: */hˈantə/ - /hˈant/ <Hand>
-xˈɑnduz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑnduz > xˈɑndu	Loss of word final /-z/ suffix
-xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-hˈɑndu > hˈɑntu	High German consonant shift: /d/ > /t/
-STAGE 3: MIDDLE HIGH GERMAN
-hˈɑntu > hˈɑntə	Unstressed vowels reduce to schwa
-STAGE 4: STANDARD GERMAN
-hˈɑntə > hˈantə	/ɑ/ > /a/
-hˈantə		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
 	>German: */hˈaʊ̯bət/ - /hˈaʊ̯pt/ <Haupt>
@@ -1605,6 +1576,22 @@ tˈɑːk > tʰˈɑːk	Allophonic aspiration of voiceless stops before stressed s
 tʰˈɑːk > tʰˈaːk	/ɑ/ > /a/
 tʰˈaːk		Final form
 
+"death": /dˈɑu̯θuz/ <dauþuz>
+	>German: /tʰˈoːt/ <Tod> (7 changes)
+dˈɑu̯θuz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-z/ suffix
+STAGE 2: OLD HIGH GERMAN
+dˈɑu̯θu > dˈɑu̯θ	Loss of /-u/ suffix
+dˈɑu̯θ > dˈoːθ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+dˈoːθ > tˈoːθ	High German consonant shift: /d/ > /t/
+tˈoːθ > tˈoːd	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+tˈoːd > tˈoːt	Final obstruent devoicing
+STAGE 4: STANDARD GERMAN
+tˈoːt > tʰˈoːt	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈoːt		Final form
+
 "deep": /dˈeu̯pɑz/ <deupaz>
 	>German: /tʰˈiːf/ <tief> (8 changes)
 dˈeu̯pɑz		Etymon
@@ -2155,6 +2142,19 @@ hˈei̯s̻ > hˈei̯s	/s̻/ merged with /s/
 STAGE 4: STANDARD GERMAN
 hˈei̯s > hˈaɪ̯s	/ei̯/ > /aɪ̯/
 hˈaɪ̯s		Final form
+
+"hand": /xˈɑnduz/ <handuz>
+	>German: /hˈant/ <Hand> (5 changes)
+xˈɑnduz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑnduz > xˈɑndu	Loss of word final /-z/ suffix
+xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD HIGH GERMAN
+hˈɑndu > hˈɑnd	Loss of /-u/ suffix
+hˈɑnd > hˈɑnt	High German consonant shift: /d/ > /t/
+STAGE 3: STANDARD GERMAN
+hˈɑnt > hˈant	/ɑ/ > /a/
+hˈant		Final form
 
 "here": /xˈeːr/ <hē₂r>
 	>German: /hˈiːɐ/ <hier> (7 changes)

@@ -1690,6 +1690,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # Unstressed vowels reduce to /ə/
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', r'ə', description='Unstressed vowels reduce to schwa')
+    
+    # /ə/ > /i/ adjacent to velars (unsure)
+    word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
@@ -1698,7 +1701,10 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
     # /ə/ elided between nasals/plosives and fricatives
-    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋ]+)ə([{plosives}{fricatives}])', r'\1\2', description='Schwa elided between nasals/plosives and fricatives')
+    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋ]+)ə([{plosives}{fricatives}])', 
+             r'\1\2', 
+             exception=[r'n[kɡ]'],
+             description='Schwa elided between nasals/plosives and fricatives')
 
     # Final devoicing
     word.set_rule(
@@ -1754,6 +1760,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # same with /w/ > /v/, though Swiss German also has this
     word.sub('r', 'ʀ')
     word.sub('w', 'v')
+    
+    # Word-final /ɪɡ/ [ɪk] > /ɪç/
+    word.sub(r'(?<=[iɪ])[ɡk]$', 'ç', description='Word-final /iɡ/ [ik] > /iç/')
 
     # /t/ > /ʦ/ before /v/ (unsure)
     word.sub('tʰ?v', 'ʦv', description='/t/ > /ʦ/ before /v/')

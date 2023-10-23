@@ -1563,9 +1563,12 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     #word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
     # /wɔ, wo/ > /uo̯/
     word.sub(r'(?<!^)w(ˈ)?[ɔo]ː?', r'\1uo̯', description='/wɔ, wo/ > /uo̯/')
-    
+        
     # Stressed /ɔː/ > /uo̯/
     word.sub('ˈɔː', 'ˈuo̯', description='Stressed /ɔː/ > /uo̯/')
+    
+    # Stressed /uː/ > /uo̯/ after velars (unsure, e.g. DE Kuh vs. Sau)
+    word.sub('(?<=[kɡ])ˈuː', 'ˈuo̯', description='Stressed /uː/ > /uo̯/ after velars')
 
     # High German umlaut: /ɑ, o, u/ > [ɛ, ø, y] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 

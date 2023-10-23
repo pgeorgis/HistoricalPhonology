@@ -1691,6 +1691,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Initial and intervocalic /s/ > /z/
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
+    # /ə/ elided between nasals/plosives and fricatives
+    word.sub(rf'([{vowels}]ː?[ptkbdɡmnŋ]+)ə([{fricatives}])', r'\1\2', description='Schwa elided between nasals/plosives and fricatives')
+
     # Final devoicing
     word.set_rule(
         func=finalDevoicing, 

@@ -956,7 +956,11 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
 
     # /ij/ > /iː/
-    word.sub('ij', 'iː')
+    word.multisub(
+        patterns=[rf'(?<!ˈ)ij(?=ˈ?[{vowels}])', 'ij'], 
+        repls=['j', 'iː'],
+        description='/ij/ > /iː~j/'
+    )
 
     return word
 

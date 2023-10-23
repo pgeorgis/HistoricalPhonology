@@ -1703,11 +1703,11 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Initial and intervocalic /s/ > /z/
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
-    # /ə/ elided between nasals/plosives and fricatives
-    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋ]+)ə([{plosives}{fricatives}])', 
+    # /ə/ elided between licit consonants
+    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}])', 
              r'\1\2', 
              exception=[r'n[kɡ]'],
-             description='Schwa elided between nasals/plosives and fricatives')
+             description='Schwa elided between licit consonants')
 
     # Final devoicing
     word.set_rule(
@@ -1816,11 +1816,11 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     # /ŋɡ/ simplified to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
 
-    # /x/ > /ç/ following front vowels
-    word.sub(r'([eɛiɪyʏ][̯ː]?)x(?![sʃ])', r'\1ç', description='/x/ > /ç/ following front vowels')
-    
     # /xs/ > /ks/
     word.sub('xs', 'ks')
+    
+    # /x/ > /ç/ except adjacent to back vowels
+    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ç', exception=[r'[aɑoɔuʊ][ː̯]*ç'], description='/x/ > /ç/ except adjacent to back vowels')
 
     # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
     if word.pos == 'NOUN_FEM':

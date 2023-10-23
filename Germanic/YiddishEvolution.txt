@@ -1,4 +1,4 @@
-Yiddish: 46.7% [84/180] (average 7.4 changes)
+Yiddish: 47.2% [85/180] (average 7.4 changes)
 
 Yiddish phones: 26 consonants, 12 vowels
 Consonants: b, d, f, h, j, k, l, l̩, m, n, n̩, p, s, t, v, z, ŋ, ŋ̩, ɡ, ʀ, ʁ, ʃ, ʎ, ʦ, ʧ, χ
@@ -15,25 +15,6 @@ kˈɛːsi > kˈɛːs	Loss of /-i/ suffix
 STAGE 3: YIDDISH
 kˈɛːs > kˈɛs	Standard Yiddish and Litvish: Loss of vowel length distinctions
 kˈɛs		Final form
-
-"church": /kˈirikɑː/ <*kirikā>
-	>Yiddish: */kˈaɪ̯ʀəχ/ - /kˈɪʀχ/ <קירך>
-kˈirikɑː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-kˈirikɑ > kˈirik	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD HIGH GERMAN
-kˈirik > kˈirix	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 4: MIDDLE HIGH GERMAN
-kˈirix > kˈirəx	Unstressed vowels reduce to schwa
-STAGE 5: EARLY NEW HIGH GERMAN
-kˈirəx > kˈiːrəx	Vowels lengthen if followed by only a single consonant
-kˈiːrəx > kˈiːʀəx	/r/ > /ʀ/
-STAGE 6: YIDDISH
-kˈiːʀəx > kˈaɪ̯ʀəx	Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/
-kˈaɪ̯ʀəx > kˈaɪ̯ʀəχ	/x/ > /χ/
-kˈaɪ̯ʀəχ		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Yiddish: */ˈaχtɔʊ̯/ - /ˈaχt/ <אַכט>
@@ -845,13 +826,13 @@ mˈɑnnisk > mˈɛnnisk	High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or
 mˈɛnnisk > mˈɛnniʃʃ	/sk/ > /ʃʃ/
 STAGE 3: MIDDLE HIGH GERMAN
 mˈɛnniʃʃ > mˈɛnnəʃʃ	Unstressed vowels reduce to schwa
-mˈɛnnəʃʃ > mˈɛnnʃʃ	Schwa elided between nasals/plosives and fricatives
+mˈɛnnəʃʃ > mˈɛnnʃʃ	Schwa elided between licit consonants
 STAGE 4: EARLY NEW HIGH GERMAN
 mˈɛnnʃʃ > mˈɛnʃ	Loss of gemination
 mˈɛnʃ		Final form
 
 "milk": /mˈeluks/ <meluks>
-	>Yiddish: */mˈɛləχ/ - /mˈɪlχ/ <מילך>
+	>Yiddish: */mˈɛlχ/ - /mˈɪlχ/ <מילך>
 mˈeluks		Etymon
 STAGE 1: WEST GERMANIC
 mˈeluks > mˈeluk	Loss of word final /-z/ suffix
@@ -859,13 +840,12 @@ STAGE 2: OLD HIGH GERMAN
 mˈeluk > mˈelux	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
 mˈelux > mˈeləx	Unstressed vowels reduce to schwa
+mˈeləx > mˈelx	Schwa elided between licit consonants
 STAGE 4: EARLY NEW HIGH GERMAN
-mˈeləx > mˈeːləx	Vowels lengthen if followed by only a single consonant
+mˈelx > mˈɛlx	Short high and mid vowels laxen and/or lower
 STAGE 5: YIDDISH
-mˈeːləx > mˈeləx	Standard Yiddish and Litvish: Loss of vowel length distinctions
-mˈeləx > mˈɛləx	Short high and mid vowels laxen and/or lower
-mˈɛləx > mˈɛləχ	/x/ > /χ/
-mˈɛləχ		Final form
+mˈɛlx > mˈɛlχ	/x/ > /χ/
+mˈɛlχ		Final form
 
 "mouse": /mˈuːs/ <mūs>
 	>Yiddish: */mˈɔɪ̯s/ - /mˈɔɪ̯z/ <מויז>
@@ -1475,6 +1455,25 @@ dˈuːzənt > dˈaʊ̯zənt	Diphthongization of certain long vowels /iː, uː~o�
 dˈaʊ̯zənt > dˈɔɪ̯zənt	/aʊ̯/ > /ɔɪ̯/
 dˈɔɪ̯zənt > dˈɔɪ̯znt	/ə/ dropped between a fricative and stop or nasal
 dˈɔɪ̯znt		Final form
+
+"church": /kˈirikɑː/ <*kirikā>
+	>Yiddish: /kˈɪʀχ/ <קירך> (8 changes)
+kˈirikɑː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+kˈirikɑ > kˈirik	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+kˈirik > kˈirix	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+kˈirix > kˈirəx	Unstressed vowels reduce to schwa
+kˈirəx > kˈirx	Schwa elided between licit consonants
+STAGE 5: EARLY NEW HIGH GERMAN
+kˈirx > kˈiʀx	/r/ > /ʀ/
+kˈiʀx > kˈɪʀx	Short high and mid vowels laxen and/or lower
+STAGE 6: YIDDISH
+kˈɪʀx > kˈɪʀχ	/x/ > /χ/
+kˈɪʀχ		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
 	>Yiddish: /ʃpʀˈaχ/ <שפּראַך> (9 changes)
@@ -2177,7 +2176,7 @@ hˈou̯βud > hˈou̯bud	/β, ɣ/ > /b, ɡ/ in all positions
 hˈou̯bud > hˈou̯but	High German consonant shift: /d/ > /t/
 STAGE 3: MIDDLE HIGH GERMAN
 hˈou̯but > hˈou̯bət	Unstressed vowels reduce to schwa
-hˈou̯bət > hˈou̯bt	Schwa elided between nasals/plosives and fricatives
+hˈou̯bət > hˈou̯bt	Schwa elided between licit consonants
 hˈou̯bt > hˈou̯pt	Regressive voicing assimilation
 STAGE 4: EARLY NEW HIGH GERMAN
 hˈou̯pt > hˈaʊ̯pt	/ou̯/ > /aʊ̯/
@@ -2759,7 +2758,7 @@ STAGE 2: OLD HIGH GERMAN
 STAGE 3: MIDDLE HIGH GERMAN
 dˈiu̯tiʃʃ > dˈyːtiʃʃ	/iu̯/ > /yː/
 dˈyːtiʃʃ > dˈyːtəʃʃ	Unstressed vowels reduce to schwa
-dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between nasals/plosives and fricatives
+dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between licit consonants
 STAGE 4: EARLY NEW HIGH GERMAN
 dˈyːtʃʃ > dˈyːtʃ	Loss of gemination
 STAGE 5: YIDDISH

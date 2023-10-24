@@ -1563,17 +1563,14 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
     # Metathesis 
     word.sub(r'(?<![lr])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
-
-    # /w/ lost between a consonant and a rounded vowel
-    #word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
-    # /wɔ, wo/ > /uo̯/
-    word.sub(r'(?<!^)w(ˈ)?[ɔo]ː?', r'\1uo̯', description='/wɔ, wo/ > /uo̯/')
-        
     # Stressed /ɔː/ > /uo̯/
     word.sub('ˈɔː', 'ˈuo̯', description='Stressed /ɔː/ > /uo̯/')
     
     # Stressed /uː/ > /uo̯/ after velars (unsure, e.g. DE Kuh vs. Sau)
     word.sub('(?<=[kɡ])ˈuː', 'ˈuo̯', description='Stressed /uː/ > /uo̯/ after velars')
+
+    # /w/ lost between a consonant and a rounded vowel
+    word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')    
 
     # High German umlaut: /ɑ, o, u/ > [ɛ, ø, y] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
@@ -1582,16 +1579,15 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
-                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!̯)|j))',
-                  rf'(uo̯)(?=[{consonants}]*([iu](?!̯)|j))'
+                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
+                  rf'(uo̯)(?=[{consonants}]*([iu](?!.?̯)|j))'
                   ],
         repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯'],
         id='High German umlaut',
         description='High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
     )
     # /eu̯/ > /io̯/ when not umlauted
-    word.sub('e(u̯|w)', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
-    
+    word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
     # Loss of /-i/ suffix following cementing of umlaut
     word.sub(rf'([{vowels}].*)iː?$', r'\1', description='Loss of /-i/ suffix')
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)

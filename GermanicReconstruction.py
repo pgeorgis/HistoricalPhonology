@@ -1563,6 +1563,10 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
     # Metathesis 
     word.sub(r'(?<![lr])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
+    
+    # /ɔ/ lengthens in open syllables (unsure, needed for DE fühlen; other vowels?)
+    word.sub_syl('ɔ(?!ː)', 'ɔː', syl_type='OPEN', description='/ɔ/ lengthens in open syllables')
+    
     # Stressed /ɔː/ > /uo̯/
     word.sub('ˈɔː', 'ˈuo̯', description='Stressed /ɔː/ > /uo̯/')
     
@@ -1595,6 +1599,10 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+
+    # Verbal /-jɑn/ suffix (infinitive, plural conjugations) reduces to /-ɑn/
+    if word.pos in 'VERB':
+        word.sub('jɑn$', 'ɑn', description='Verbal /-jɑn/ suffix reduces to /-ɑn/')
 
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')

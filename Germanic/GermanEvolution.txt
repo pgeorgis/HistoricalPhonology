@@ -1,4 +1,4 @@
-German: 71.1% [145/204] (average 7.0 changes)
+German: 71.6% [146/204] (average 7.0 changes)
 
 German phones: 26 consonants, 20 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʁ, ʃ, ʦ
@@ -17,13 +17,17 @@ kˈɛːs > kʰˈɛːs	Allophonic aspiration of voiceless stops before stressed s
 kʰˈɛːs		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
-	>German: */ˈaxtɔu̯/ - /ˈaxt/ <acht>
+	>German: */ˈaxtəːu̯/ - /ˈaxt/ <acht>
 ˈɑxtɔːu̯		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
-STAGE 2: STANDARD GERMAN
-ˈɑxtɔu̯ > ˈaxtɔu̯	/ɑ/ > /a/
-ˈaxtɔu̯		Final form
+STAGE 2: OLD HIGH GERMAN
+ˈɑxtɔu̯ > ˈɑxtɔːu̯	/ɔ/ lengthens in open syllables
+STAGE 3: MIDDLE HIGH GERMAN
+ˈɑxtɔːu̯ > ˈɑxtəːu̯	Unstressed vowels reduce to schwa
+STAGE 4: STANDARD GERMAN
+ˈɑxtəːu̯ > ˈaxtəːu̯	/ɑ/ > /a/
+ˈaxtəːu̯		Final form
 
 "egg": /ˈɑjjɑ̃/ <ajją>
 	>German: */ˈɛj/ - /ˈaɪ̯/ <Ei>
@@ -151,18 +155,6 @@ STAGE 1: WEST GERMANIC
 STAGE 2: EARLY NEW HIGH GERMAN
 fˈimf > fˈɪmf	Short high and mid vowels laxen and/or lower
 fˈɪmf		Final form
-
-"feel": /fˈɔlijɑnɑ̃/ <fōlijaną>
-	>German: */fˈøljən/ - /fˈyːlən/ <fühlen>
-fˈɔlijɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-fˈɔlijɑnɑ̃ > fˈɔlijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-fˈɔlijɑn > fˈɔljɑn	/ij/ > /iː~j/
-STAGE 2: OLD HIGH GERMAN
-fˈɔljɑn > fˈøljɑn	High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable
-STAGE 3: MIDDLE HIGH GERMAN
-fˈøljɑn > fˈøljən	Unstressed vowels reduce to schwa
-fˈøljən		Final form
 
 "fire": /ɸˈɔːr/ <fōr>
 	>German: */fˈuːɐ/ - /fˈɔʏ̯ɐ/ <Feuer>
@@ -1445,10 +1437,10 @@ STAGE 3: STANDARD GERMAN
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈerθɔ > ˈerθɑ	Final short /ɔ/ becomes /ɑ/
-ˈerθɑ > ˈerdɑ	/θ/ > /d/
+ˈerθɔ > ˈerθɔː	/ɔ/ lengthens in open syllables
+ˈerθɔː > ˈerdɔː	/θ/ > /d/
 STAGE 3: MIDDLE HIGH GERMAN
-ˈerdɑ > ˈerdə	Unstressed vowels reduce to schwa
+ˈerdɔː > ˈerdə	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 ˈerdə > ˈeʀdə	/r/ > /ʀ/
 ˈeʀdə > ˈɛʀdə	Short high and mid vowels laxen and/or lower
@@ -1627,6 +1619,23 @@ flˈio̯ɡə > flˈiə̯ɡə	/uo̯, io̯/ reduced to /uə̯, iə̯/
 STAGE 6: STANDARD GERMAN
 flˈiə̯ɡə > flˈiːɡə	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
 flˈiːɡə		Final form
+
+"feel": /fˈɔlijɑnɑ̃/ <fōlijaną>
+	>German: /fˈyːlən/ <fühlen> (8 changes)
+fˈɔlijɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+fˈɔlijɑnɑ̃ > fˈɔlijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+fˈɔlijɑn > fˈɔljɑn	/ij/ > /iː~j/
+STAGE 2: OLD HIGH GERMAN
+fˈɔljɑn > fˈɔːljɑn	/ɔ/ lengthens in open syllables
+fˈɔːljɑn > fˈuo̯ljɑn	Stressed /ɔː/ > /uo̯/
+fˈuo̯ljɑn > fˈyə̯ljɑn	High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable
+fˈyə̯ljɑn > fˈyə̯lɑn	Verbal /-jɑn/ suffix reduces to /-ɑn/
+STAGE 3: MIDDLE HIGH GERMAN
+fˈyə̯lɑn > fˈyə̯lən	Unstressed vowels reduce to schwa
+STAGE 4: STANDARD GERMAN
+fˈyə̯lən > fˈyːlən	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
+fˈyːlən		Final form
 
 "foot": /ɸˈɔːts/ <fōts>
 	>German: /fˈuːs/ <Fuß> (7 changes)
@@ -2435,9 +2444,9 @@ nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-nˈɑsɔ > nˈɑsɑ	Final short /ɔ/ becomes /ɑ/
+nˈɑsɔ > nˈɑsɔː	/ɔ/ lengthens in open syllables
 STAGE 3: MIDDLE HIGH GERMAN
-nˈɑsɑ > nˈɑsə	Unstressed vowels reduce to schwa
+nˈɑsɔː > nˈɑsə	Unstressed vowels reduce to schwa
 nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
 STAGE 4: EARLY NEW HIGH GERMAN
 nˈɑzə > nˈɑːzə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
@@ -2970,9 +2979,9 @@ STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-wˈollɔ > wˈollɑ	Final short /ɔ/ becomes /ɑ/
+wˈollɔ > wˈollɔː	/ɔ/ lengthens in open syllables
 STAGE 3: MIDDLE HIGH GERMAN
-wˈollɑ > wˈollə	Unstressed vowels reduce to schwa
+wˈollɔː > wˈollə	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 wˈollə > wˈolə	Loss of gemination
 wˈolə > vˈolə	/w/ > /v/

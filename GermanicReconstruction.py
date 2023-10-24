@@ -1613,7 +1613,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /ɑi̯, ɑu̯/ > /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
     # /ɑi̯, ɑu̯/ > /ei̯, ou̯/ elsewhere
     word.multisub(
-        patterns=['ɑi̯w?(?=[rhw]|$)', 'ɑi̯', 'ɑu̯(?=[rhwθðtd]|$)', 'ɑu̯'], 
+        patterns=['ɑi̯w?(?=[rhxw]|$)', 'ɑi̯', 'ɑu̯(?=[rhxwθðtd]|$)', 'ɑu̯'], 
         repls=['eː', 'ei̯', 'oː', 'ou̯'],
         description='/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/')
 

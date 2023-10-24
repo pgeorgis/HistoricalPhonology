@@ -1745,10 +1745,12 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
 
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
-    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', 
-             r'\1ː\2', 
+    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
+             r'\1ː', 
              exception=[r'ː([ʦŋ]|.͡)'],
-             description='Vowels lengthen if followed by only a single consonant')
+             syl_type='ALL',
+             use_context=True,
+             description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
 
     # # Lengthening of stressed short vowels in open syllables
     # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 

@@ -1707,6 +1707,8 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Initial and intervocalic /s/ > /z/
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
 
+    # /ŋɡ/ > /ŋ/ within syllables
+    word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
 
     # Final devoicing
     word.set_rule(
@@ -1745,7 +1747,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # affricates count like two consonants
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', 
              r'\1ː\2', 
-             exception=[r'ː(ʦ|.͡)'],
+             exception=[r'ː([ʦŋ]|.͡)'],
              description='Vowels lengthen if followed by only a single consonant')
 
     # # Lengthening of stressed short vowels in open syllables

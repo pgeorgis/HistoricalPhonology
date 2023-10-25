@@ -1396,11 +1396,11 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/'
     )
 
-    # Diphthong shifts: /ɑi̯, ɑu̯/ > /ei̯, ou̯/
+    # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
     word.multisub(
-        patterns=['ɑi̯', 'ɑu̯'],
-        repls=['ei̯', 'ou̯'],
-        description='Diphthong shifts: /ɑi̯, ɑu̯/ > /ei̯, ou̯/'
+        patterns=['ɑi̯', 'ɑu̯', 'eu̯'],
+        repls=['ei̯', 'ou̯', 'io̯'],
+        description='Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/'
     )
 
     # Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
@@ -1471,6 +1471,9 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'], 
         repls=[r'ə', 'ə'], 
         description='Unstressed vowels reduce to /ə/')
+    
+    # /io̯/ > /ie̯/
+    word.sub('io̯', 'ie̯')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
@@ -1504,6 +1507,10 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋ[ɡk]', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+    
+    word.set_stage('Early Modern Dutch')
+
+    word.sub('ie̯', 'iː')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')

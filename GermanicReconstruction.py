@@ -1708,7 +1708,10 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('iː?u̯', 'yː', description='/iu̯/ > /yː/')
 
     # Unstressed vowels reduce to /ə/
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', r'ə', description='Unstressed vowels reduce to schwa')
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
+        repls=[r'ə', 'ə'], 
+        description='Unstressed vowels reduce to schwa')
     
     # /ə/ > /i/ adjacent to velars (unsure)
     word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')

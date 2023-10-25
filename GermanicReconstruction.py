@@ -1467,7 +1467,10 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Unstressed vowels reduce to /ə/
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə', description='Unstressed vowels reduce to /ə/')
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'], 
+        repls=[r'ə', 'ə'], 
+        description='Unstressed vowels reduce to /ə/')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
@@ -1502,16 +1505,16 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋ[ɡk]', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
-    return word
-
-def toModernDutch(word, pos='', regions=[], **kwargs):
-    word.set_stage('Dutch')
-
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     # /sk/ > /sx/
     word.sub('sk', 'sx')
+    
+    return word
+
+def toModernDutch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Dutch')
     
     # Word-final /sx/ simplified to /s/
     word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
@@ -1545,9 +1548,45 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 
 def toAfrikaans(word, pos='', regions=[], **kwargs):
     word.set_stage('Afrikaans')
+    
+    # Word-final /sx/ simplified to /s/
+    word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
 
-    # /ɣ, x/ merged to /χ/
-    word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')
+    # /v, z, ɣ/ merge with /f, s, χ/
+    word.multisub(
+        patterns=['[ɣx]', '[fv]', '[sz]'], 
+        repls=['χ', 'f', 's'], 
+        description='/v, z, ɣ/ merge with /f, s, χ/')
+    
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
+
+    # Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+    word.multisub(
+        patterns=['oː', 'eː', r'(ə(̯)?)+'],
+        repls=['ʊə̯', 'ɪə̯', r'ə\2'],
+        description='Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/'
+    )
+    
+    # Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+    word.multisub(
+        patterns=['ou̯', 'œy̯', 'ɛi̯'],
+        repls=['œu̯', 'œɪ̯', 'əɪ̯'],
+        description='Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/'
+    )
+    
+    # Short /ɑ/ > /a/
+    word.sub('ɑ(?!ː)', 'a', description='Short /ɑ/ > /a/')
+    
+    # Short vowels lower/laxen
+    word.multisub(
+        patterns=[rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',],
+        repls=['ɔ', 'ɛ'],
+        description='Short mid vowels laxen and lower'
+    )
+    # /ɪ/ lowered further to /ə/
+    word.sub('ɪ(?!.?̯)', 'ə', description='/ɪ/ lowered further to /ə/')
 
     return word
 

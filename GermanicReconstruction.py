@@ -1558,8 +1558,9 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
         repls=['χ', 'f', 's'], 
         description='/v, z, ɣ/ merge with /f, s, χ/')
     
-    # /ʋ/ > /v/
-    word.sub('ʋ', 'v')
+    # /ʋ/ > /v, w/
+    word.sub('(?<!s)ʋ', 'v', description='/ʋ/ > /v/')
+    word.sub('(?<=s)ʋ', 'w', description='/ʋ/ > /w/')
 
     # Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
     word.multisub(
@@ -1585,8 +1586,14 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
         repls=['ɔ', 'ɛ'],
         description='Short mid vowels laxen and lower'
     )
+    # Then long high vowels shorten
+    word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ > /i, u/')
     # /ɪ/ lowered further to /ə/
     word.sub('ɪ(?!.?̯)', 'ə', description='/ɪ/ lowered further to /ə/')
+    
+    # Loss of /-ən/ suffix on verbs
+    if word.pos == 'VERB':
+        word.sub('ən$', '', description='Loss of /-ən/ suffix on verbs')
 
     return word
 

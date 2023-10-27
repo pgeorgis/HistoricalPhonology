@@ -971,8 +971,9 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
     # Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
     word.set_rule(
         patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
-        repls=['æ', 'ø', 'y'],
+        repls=['e', 'ø', 'y'],
         id='Germanic umlaut',
+        immediate=True,
         description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
     )
 
@@ -1097,6 +1098,12 @@ def toFrisian(word, pos='', regions=[], **kwargs):
 
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
+    
+    word.modify_rule(
+        id='Germanic umlaut',
+        add_patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        add_repls=['æ'],
+    )
 
     # Old English i-mutation (continuation of Germanic umlaut):
     # /æɑ̯, eo̯/ > /iy̯/ (later > /yː/)
@@ -1133,9 +1140,12 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         description='Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels'
     )
 
-    # /ʝʝ/ > /ʤ/
+    # /ʝʝ/ > /ʤʤ/
     if 'Anglia' not in regions:
-        word.sub('ʝʝ', 'ʤ')
+        word.multisub(
+            patterns=['ʝʝ', 'ʤʤ$'], 
+            repls=['ʤʤ', 'ʤ'],
+            description=' /ʝʝ/ > /ʤ(ʤ)/')
     else:
         word.sub('ʝʝ$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
 
@@ -1191,7 +1201,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
     word.multisub(
-        patterns=[r'(?<!ˈ)[æei](?!̯)',
+        patterns=[r'(?<!ˈ)[æeɛi](?!̯)',
                   r'(?<!ˈ)[ɑo](?!̯)'
                   ],
         repls=[r'e', r'ɑ'],

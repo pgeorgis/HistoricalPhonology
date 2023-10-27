@@ -1209,6 +1209,14 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         repls=[r'e', r'ɑ'],
         description='Unstressed vowel reduction'
     )
+    
+    # /l/ darkens in syllable coda
+    word.multisub(
+        patterns=[rf'([{vowels}].*)l'], 
+        repls=[r'\1ɫ'], 
+        syl_type='CLOSED',
+        description='/l/ darkens in syllable coda',
+        )
 
     return word
 
@@ -1371,8 +1379,8 @@ def toScots(word, pos='', regions=[], **kwargs):
     # Short /a/ merged with /ɑ/
     word.sub(r'a(?!ː)', 'ɑ', description='Short /a/ merged with /ɑ/')
     
-    # /l/ > /w/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}].*)l(?=[^ˈ{vowels}])', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
+    # /l~ɫ/ > /w/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}].*)[lɫ](?=[^ˈ{vowels}])', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
 
     # /ow/ > /ʌʉ̯/
     word.sub('ow', 'ʌʉ̯')

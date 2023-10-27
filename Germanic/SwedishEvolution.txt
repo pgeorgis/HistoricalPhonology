@@ -1,7 +1,7 @@
-Swedish: 45.1% [87/193] (average 5.8 changes)
+Swedish: 44.4% [87/196] (average 5.8 changes)
 
-Swedish phones: 23 consonants, 26 vowels
-Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, r, s, t, tʰ, v, ŋ, ɕ, ɖ, ɡ, ɧ, ɳ, ʈ
+Swedish phones: 24 consonants, 26 vowels
+Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, r, s, t, tʰ, v, ŋ, ɕ, ɖ, ɡ, ɧ, ɳ, ʈ
 Vowels: a, e, ɛ, ɪ, ɵ, ʊ, ˈa, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈæ, ˈæː, ˈøː, ˈœ, ˈœː, ˈɑː, ˈɔ, ˈɛ, ˈɛː, ˈɪ, ˈɵ, ˈʉː, ˈʊ, ˈʏ
 
 "church": /kˈirikɑː/ <*kirikā>
@@ -19,6 +19,19 @@ STAGE 4: MODERN SWEDISH
 ʧˈirkɑ > ɕˈirkɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
 ɕˈirkɑ > ɕˈɪrka	Short high and mid vowels laxen and/or centralize
 ɕˈɪrka		Final form
+
+"plight": /plˈixti/ <*plihti>
+	>Swedish: */pʰlˈɛːt/ - /pʰlˈɪkt/ <plikt>
+plˈixti		Etymon
+STAGE 1: PROTO-NORSE
+plˈixti > plˈeːxti	Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/
+plˈeːxti > plˈeːhti	/x/ > /h/
+plˈeːhti > plˈeːti	Loss of non-initial /h/
+STAGE 2: OLD EAST NORSE
+plˈeːti > plˈeːt	Most short unstressed vowels are lost
+plˈeːt > plˈɛːt	/eː/ > /ɛː/
+plˈɛːt > pʰlˈɛːt	Aspiration of voiceless stops before stressed syllables
+pʰlˈɛːt		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Swedish: */ˈattou̯/ - /ˈɔtta/ <åtta>
@@ -1282,6 +1295,21 @@ STAGE 4: MODERN SWEDISH
 svˈɛːvɑ > svˈɛːva	Short high and mid vowels laxen and/or centralize
 svˈɛːva		Final form
 
+"sword": /swˈerðɑ̃/ <swerdą>
+	>Swedish: */svˈeːɖ/ - /svˈæːɖ/ <svärd>
+swˈerðɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈerðɑ̃ > swˈerð	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD EAST NORSE
+swˈerð > svˈerð	/w/ > /v/ in syllable onset
+STAGE 3: CONTINENTAL SCANDINAVIAN
+svˈerð > svˈerd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+STAGE 4: OLD SWEDISH
+svˈerd > svˈeːrd	Vowels lengthen before /r/ + voiced dental consonant
+STAGE 5: MODERN SWEDISH
+svˈeːrd > svˈeːɖ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
+svˈeːɖ		Final form
+
 "sister": /swˈestɛːr/ <swestēr>
 	>Swedish: */svˈɛstr/ - /sˈʏstɛr/ <syster>
 swˈestɛːr		Etymon
@@ -1459,6 +1487,20 @@ vˈeðr > vˈedr	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
 STAGE 4: MODERN SWEDISH
 vˈedr > vˈɛdr	Short high and mid vowels laxen and/or centralize
 vˈɛdr		Final form
+
+"weapon": /wˈɛːpnɑ̃/ <wēpną>
+	>Swedish: */vˈoːpn/ - /vˈɑːpɛn/ <vapen>
+wˈɛːpnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: PROTO-NORSE
+wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-(j)ɑ̃/ suffix
+STAGE 3: OLD EAST NORSE
+wˈɑːpn > vˈɑːpn	/w/ > /v/ in syllable onset
+vˈɑːpn > vˈɔːpn	/ɑː/ > /ɔː/
+STAGE 4: OLD SWEDISH
+vˈɔːpn > vˈoːpn	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+vˈoːpn		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
 	>Swedish: */vˈiːta/ - /vˈeːta/ <veta>

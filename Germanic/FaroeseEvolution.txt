@@ -1,7 +1,7 @@
-Faroese: 22.4% [43/192] (average 7.4 changes)
+Faroese: 22.2% [43/194] (average 7.4 changes)
 
-Faroese phones: 31 consonants, 31 vowels
-Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, p, r, s, t, tʰ, v, w, ŋ, ɡ̊, ɲ, ɹ, ʃ, ʈ, ʎ, ʤ̊, ʧ, ʧʰ, ʰk, ʰt
+Faroese phones: 33 consonants, 31 vowels
+Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, n̩, p, r, s, t, tʰ, v, w, ŋ, ɡ̊, ɲ, ɹ, ʃ, ʈ, ʎ, ʤ̊, ʧ, ʧʰ, ʰk, ʰp, ʰt
 Vowels: a, ə, ɛ, ɪ, ʊ, ʊ̯ˈiː, ˈa, ˈai̯, ˈaːi̯, ˈeə̯ʰ, ˈeː, ˈeːʰ, ˈiː, ˈoː, ˈuː, ˈøː, ˈøːʰ, ˈœ, ˈɔ, ˈɔːi̯, ˈɔːu̯, ˈɔ̯aː, ˈɛ, ˈɛːa̯, ˈɛːa̯ʰ, ˈɛːi̯, ˈɪ, ˈʉːu̯, ˈʊ, ˈʊ̯iː, ˈʏ
 
 "church": /kˈirikɑː/ <*kirikā>
@@ -1882,6 +1882,18 @@ svˈevɑ > svˈeːvɑ	Short vowels in stressed open syllables become long
 svˈeːvɑ > svˈeːva	Short high and mid vowels laxen and/or centralize
 svˈeːva		Final form
 
+"sword": /swˈerðɑ̃/ <swerdą>
+	>Faroese: */svˈeːɹ/ - /svˈøːɹ/ <svørð>
+swˈerðɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈerðɑ̃ > swˈerð	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD WEST NORSE
+swˈerð > svˈerð	/w/ > /v/ in syllable onset
+STAGE 3: FAROESE
+svˈerð > svˈeɹð	/r/ > /ɹ/
+svˈeɹð > svˈeːɹ	/ð/ > /w/ or deleted
+svˈeːɹ		Final form
+
 "sister": /swˈestɛːr/ <swestēr>
 	>Faroese: */svˈɛstʊɹ/ - /sˈɪstɪɹ/ <systir>
 swˈestɛːr		Etymon
@@ -2112,6 +2124,22 @@ vˈeɣur > vˈeːɣur	Short vowels in stressed open syllables become long
 vˈeːɣur > vˈeːɣuɹ	/r/ > /ɹ/
 vˈeːɣuɹ > vˈeːɣʊɹ	Short high and mid vowels laxen and/or centralize
 vˈeːɣʊɹ		Final form
+
+"weapon": /wˈɛːpnɑ̃/ <wēpną>
+	>Faroese: */vˈɛːa̯ʰpn̥/ - /vˈɔʰpn̩/ <vopn>
+wˈɛːpnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: PROTO-NORSE
+wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-(j)ɑ̃/ suffix
+STAGE 3: OLD WEST NORSE
+wˈɑːpn > vˈɑːpn	/w/ > /v/ in syllable onset
+STAGE 4: INSULAR WEST NORSE
+vˈɑːpn > vˈɑːʰpn	Voiceless stops preaspirated before /n, l, r/
+STAGE 5: FAROESE
+vˈɑːʰpn > vˈɛːa̯ʰpn	Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/
+vˈɛːa̯ʰpn > vˈɛːa̯ʰpn̥	Sonorants devoice adjacent to a voiceless plosive
+vˈɛːa̯ʰpn̥		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
 	>Faroese: */vˈʊ̯iːta/ - /vˈiːta/ <vita>

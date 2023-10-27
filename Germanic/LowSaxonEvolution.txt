@@ -1,7 +1,7 @@
-Low Saxon: 11.0% [22/200] (average 3.9 changes)
+Low Saxon: 10.8% [22/203] (average 3.9 changes)
 
-Low Saxon phones: 22 consonants, 26 vowels
-Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, r, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʃ
+Low Saxon phones: 23 consonants, 26 vowels
+Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, r, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ʃ
 Vowels: ɐ, ə, ɪ, ˈa, ˈaɪ̯, ˈaː, ˈeɪ̯, ˈeː, ˈi, ˈiː, ˈoʊ̯, ˈoː, ˈuː, ˈyː, ˈøʏ̯, ˈøː, ˈœ, ˈɒː, ˈɔ, ˈɔʊ̯, ˈɛ, ˈɛɪ̯, ˈɛː, ˈɪ, ˈʊ, ˈʏ
 
 "cheese": /kˈɑːsiː/ <*kāsī>
@@ -28,6 +28,14 @@ kˈirik > kʰˈirik	Allophonic aspiration of voiceless stops before stressed syl
 kʰˈirik > kʰˈɪrɪk	Short high and mid vowels laxen and/or lower
 kʰˈɪrɪk > kʰˈɪɐ̯ɪk	Postvocalic /r/ is vocalized to /ɐ~ɐ̯/
 kʰˈɪɐ̯ɪk		Final form
+
+"plight": /plˈixti/ <*plihti>
+	>Low Saxon: */pʰlˈɪxtɪ/ - /pʰlˈɪçt/ <Plicht>
+plˈixti		Etymon
+STAGE 1: MODERN LOW GERMAN
+plˈixti > pʰlˈixti	Allophonic aspiration of voiceless stops before stressed syllables
+pʰlˈixti > pʰlˈɪxtɪ	Short high and mid vowels laxen and/or lower
+pʰlˈɪxtɪ		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
 	>Low Saxon: */sprˈɑːkʊ/ - /sprˈɒːk/ <Spraak>
@@ -1559,6 +1567,22 @@ STAGE 3: MODERN LOW GERMAN
 svˈɑrt > svˈɑɐ̯t	Postvocalic /r/ is vocalized to /ɐ~ɐ̯/
 svˈɑɐ̯t		Final form
 
+"sword": /swˈerðɑ̃/ <swerdą>
+	>Low Saxon: */svˈeɪ̯ɐ̯t/ - /svˈɛːɐt/ <Sweert>
+swˈerðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+swˈerðɑ̃ > swˈerð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+swˈerð > swˈerd	/ð/ > /d/
+STAGE 2: OLD SAXON
+swˈerd > swˈert	Final obstruent devoicing (fricatives first, later stops)
+STAGE 3: MIDDLE LOW GERMAN
+swˈert > svˈert	/w/ > /v/
+STAGE 4: MODERN LOW GERMAN
+svˈert > svˈeːrt	Lengthening of vowels before /r/ + dental consonant
+svˈeːrt > svˈeɪ̯rt	/eː, oː, øː/ > /eɪ̯, ɔʊ̯, øʏ̯/
+svˈeɪ̯rt > svˈeɪ̯ɐ̯t	Postvocalic /r/ is vocalized to /ɐ~ɐ̯/
+svˈeɪ̯ɐ̯t		Final form
+
 "sister": /swˈestɛːr/ <swestēr>
 	>Low Saxon: */svˈɛstɛɐ̯/ - /sˈʏstɐ/ <Süster>
 swˈestɛːr		Etymon
@@ -1758,6 +1782,17 @@ wˈex > vˈex	/w/ > /v/
 STAGE 4: MODERN LOW GERMAN
 vˈex > vˈɛx	Short high and mid vowels laxen and/or lower
 vˈɛx		Final form
+
+"weapon": /wˈɛːpnɑ̃/ <wēpną>
+	>Low Saxon: */vˈɑːpn/ - /vˈɒːpən/ <Wapen>
+wˈɛːpnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: WEST GERMANIC
+wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: MIDDLE LOW GERMAN
+wˈɑːpn > vˈɑːpn	/w/ > /v/
+vˈɑːpn		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
 	>Low Saxon: */vˈɪtɑn/ - /vˈeːtən/ <weten>

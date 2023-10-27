@@ -1,7 +1,7 @@
-Nynorsk Norwegian: 6.9% [13/189] (average 3.0 changes)
+Nynorsk Norwegian: 6.8% [13/192] (average 3.0 changes)
 
-Nynorsk Norwegian phones: 23 consonants, 30 vowels
-Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, s, t, tʰ, v, ç, ŋ, ɡ, ɲ, ɾ, ʃ, ʋ, ʰt
+Nynorsk Norwegian phones: 24 consonants, 30 vowels
+Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, s, t, tʰ, v, ç, ŋ, ɡ, ɲ, ɾ, ʃ, ʋ, ʰt
 Vowels: a, e, ɑ, ə, ɛ, ɪ, ʉ, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈæ, ˈæɪ̯, ˈæɪ̯̯, ˈæʉ̯, ˈæːɪ̯̯, ˈøː, ˈœ, ˈœʏ̯, ˈɑ, ˈɑː, ˈɔ, ˈɛ, ˈɛː, ˈɪ, ˈʉ, ˈʉː, ˈʊ, ˈʏ
 
 "church": /kˈirikɑː/ <*kirikā>
@@ -16,6 +16,18 @@ cˈirkɑ > cʰˈirkɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 3: NORWEGIAN
 cʰˈirkɑ > cʰˈiɾkɑ	/r/ > /ɾ/
 cʰˈiɾkɑ		Final form
+
+"plight": /plˈixti/ <*plihti>
+	>Nynorsk Norwegian: */pʰlˈeːt/ - /pʰlˈɪkt/ <plikt>
+plˈixti		Etymon
+STAGE 1: PROTO-NORSE
+plˈixti > plˈeːxti	Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/
+plˈeːxti > plˈeːhti	/x/ > /h/
+plˈeːhti > plˈeːti	Loss of non-initial /h/
+STAGE 2: OLD WEST NORSE
+plˈeːti > plˈeːt	Most short unstressed vowels are lost
+plˈeːt > pʰlˈeːt	Aspiration of voiceless stops before stressed syllables
+pʰlˈeːt		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Nynorsk Norwegian: */ˈɑttou̯/ - /ˈɔʰttə/ <åtte>
@@ -1782,6 +1794,20 @@ STAGE 4: NORWEGIAN
 svˈevɑ > sʋˈeʋɑ	/v/ > /ʋ/
 sʋˈeʋɑ		Final form
 
+"sword": /swˈerðɑ̃/ <swerdą>
+	>Nynorsk Norwegian: */sʋˈeɾd/ - /sʋˈɛːɾ/ <sverd>
+swˈerðɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈerðɑ̃ > swˈerð	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD WEST NORSE
+swˈerð > svˈerð	/w/ > /v/ in syllable onset
+STAGE 3: CONTINENTAL SCANDINAVIAN
+svˈerð > svˈerd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+STAGE 4: NORWEGIAN
+svˈerd > svˈeɾd	/r/ > /ɾ/
+svˈeɾd > sʋˈeɾd	/v/ > /ʋ/
+sʋˈeɾd		Final form
+
 "sister": /swˈestɛːr/ <swestēr>
 	>Nynorsk Norwegian: */sʋˈestɾ/ - /sˈʏstɛɾ/ <syster>
 swˈestɛːr		Etymon
@@ -2023,6 +2049,19 @@ STAGE 4: NORWEGIAN
 vˈeɡr > vˈeɡɾ	/r/ > /ɾ/
 vˈeɡɾ > ʋˈeɡɾ	/v/ > /ʋ/
 ʋˈeɡɾ		Final form
+
+"weapon": /wˈɛːpnɑ̃/ <wēpną>
+	>Nynorsk Norwegian: */ʋˈɑːpn/ - /ʋˈoːpən/ <våpen>
+wˈɛːpnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: PROTO-NORSE
+wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-(j)ɑ̃/ suffix
+STAGE 3: OLD WEST NORSE
+wˈɑːpn > vˈɑːpn	/w/ > /v/ in syllable onset
+STAGE 4: NORWEGIAN
+vˈɑːpn > ʋˈɑːpn	/v/ > /ʋ/
+ʋˈɑːpn		Final form
 
 "wind": /wˈindɑz/ <windaz>
 	>Nynorsk Norwegian: */ʋˈindɾ/ - /ʋˈɪnn/ <vind>

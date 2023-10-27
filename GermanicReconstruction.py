@@ -1165,6 +1165,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /sk, sʧ(i)/ > /ʃ/
     word.sub(rf's[kʧ](i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk, sʧ(i)/ > /ʃ/')
 
+    # /lθ/ > /ld/
+    word.sub('lθ', 'ld')
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(

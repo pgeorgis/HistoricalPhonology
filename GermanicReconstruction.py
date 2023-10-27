@@ -1263,6 +1263,9 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')
+    
+    # Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening
+    word.sub(r'(?<!r)ː?[xç]', 'ː', description='Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening')
 
     # Great Vowel Shift, stage 1: c.1400-1500
     word.multisub(

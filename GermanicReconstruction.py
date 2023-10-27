@@ -1169,6 +1169,13 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /ʝ/ > /j/
     word.sub('ʝ', 'j')
 
+    # Stressed diphthongs lengthen if followed by only a single consonant
+    word.sub_syl(rf'(ˈ[{vowels}])(?!̯)(?=([{vowels}]̯)([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
+             r'\1ː', 
+             syl_type='ALL',
+             use_context=True,
+             description='Stressed diphthongs lengthen in open syllables or when followed by a single consonant')
+
     # Late Old English
     word.set_stage('Late Old English')
 
@@ -1195,6 +1202,14 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
+
+    # # Homorganic lengthening:
+    # # Vowels lengthened before /ld/, /mb/, /nd/, /rd/, probably also /ŋɡ/, /rl/, /rn/, when not followed by a third consonant or two consonants and two syllables
+    # word.multisub(
+    #     patterns=[rf'([{vowels}])(?=[lnr]d|mb)'],
+    #     repls=[r'\1ː'],
+    #     description='Homorganic lengthening: Vowels lengthened before /ld/, /mb/, /nd/, /rd/'
+    # )
 
     # Lengthening of stressed short vowels in open syllables
     word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
@@ -1235,7 +1250,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
         repls=['iɪ̯', 'iː', 'eː', 'æː', 'æːi̯', 'ʊu̯', 'uː', 'ou̯', 'ɔːʊ̯', 'i̯uː', 'eːu̯'],
         description='Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/'
     )
-
+    
     return word
 
 def toModernEnglish(word, pos='', regions=[], **kwargs):

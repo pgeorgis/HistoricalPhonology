@@ -1806,6 +1806,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # /ə/ > /i/ adjacent to velars (unsure)
     word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')
+    
+    # /i/ rounds to /y/ when surrounded by labials within a syllable
+    word.sub_syl(r'(?<=[mpbfv])(ˈ)?i(?=[mpbfv])', r'\1y', syl_type='ALL', description='/i/ rounds to /y/ when surrounded by labials')
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
@@ -1815,6 +1818,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # /ŋɡ/ > /ŋ/ within syllables
     word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
+    
+    # /m/ > /n/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
 
     # Final devoicing
     word.set_rule(

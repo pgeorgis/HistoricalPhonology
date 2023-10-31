@@ -1,4 +1,4 @@
-Luxembourgish: 16.5% [32/194] (average 5.7 changes)
+Luxembourgish: 17.0% [33/194] (average 5.7 changes)
 
 Luxembourgish phones: 25 consonants, 28 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, s, t, tʰ, v, w, z, ŋ, ɕ, ɡ, ʀ, ʃ, ʑ, ʦ, χ
@@ -567,13 +567,16 @@ fˈeːdəʀ > fˈeːdəː	Postvocalic /ʀ/ is lost, lengthens preceding vowel
 fˈeːdəː		Final form
 
 "five": /ɸˈimɸ/ <fimf>
-	>Luxembourgish: */fˈɪmf/ - /fˈənəf/ <fënnef>
+	>Luxembourgish: */fˈʏnf/ - /fˈənəf/ <fënnef>
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
-STAGE 2: EARLY NEW HIGH GERMAN
-fˈimf > fˈɪmf	Short high and mid vowels laxen and/or lower
-fˈɪmf		Final form
+STAGE 2: MIDDLE HIGH GERMAN
+fˈimf > fˈymf	/i/ rounds to /y/ when surrounded by labials
+fˈymf > fˈynf	/m/ > /n/ in syllable coda before another consonant
+STAGE 3: EARLY NEW HIGH GERMAN
+fˈynf > fˈʏnf	Short high and mid vowels laxen and/or lower
+fˈʏnf		Final form
 
 "finger": /ɸˈiŋɡrɑz/ <fingraz>
 	>Luxembourgish: */fˈɪŋɡəː/ - /fˈɑŋɐ/ <Fanger>
@@ -1304,14 +1307,15 @@ kˈuə̯ > kʰˈuə̯	Allophonic aspiration of voiceless stops before stressed s
 kʰˈuə̯		Final form
 
 "lamb": /lˈɑmbɑz/ <lambaz>
-	>Luxembourgish: */lˈɑmp/ - /lˈɑm/ <Lamm>
+	>Luxembourgish: */lˈɑnp/ - /lˈɑm/ <Lamm>
 lˈɑmbɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑmbɑz > lˈɑmbɑ	Loss of word final /-z/ suffix
 lˈɑmbɑ > lˈɑmb	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE HIGH GERMAN
-lˈɑmb > lˈɑmp	Final obstruent devoicing
-lˈɑmp		Final form
+lˈɑmb > lˈɑnb	/m/ > /n/ in syllable coda before another consonant
+lˈɑnb > lˈɑnp	Final obstruent devoicing
+lˈɑnp		Final form
 
 "long": /lˈɑŋɡɑz/ <langaz>
 	>Luxembourgish: */lˈɑŋ/ - /lˈaːŋ/ <laang>
@@ -1637,17 +1641,6 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈeːɑul > sˈeːəl	Unstressed vowels reduce to schwa
 sˈeːəl > zˈeːəl	Initial and intervocalic /s/ > /z/
 zˈeːəl		Final form
-
-"sand": /sˈɑmdɑz/ <samdaz>
-	>Luxembourgish: */zˈɑmt/ - /zˈɑnt/ <Sand>
-sˈɑmdɑz		Etymon
-STAGE 1: WEST GERMANIC
-sˈɑmdɑz > sˈɑmdɑ	Loss of word final /-z/ suffix
-sˈɑmdɑ > sˈɑmd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE HIGH GERMAN
-sˈɑmd > zˈɑmd	Initial and intervocalic /s/ > /z/
-zˈɑmd > zˈɑmt	Final obstruent devoicing
-zˈɑmt		Final form
 
 "seven": /sˈeβun/ <sebun>
 	>Luxembourgish: */zˈeːbən/ - /zˈiːvən/ <siwen>
@@ -2661,6 +2654,18 @@ sˈɑlt > sˈɑlʦ	High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-in
 STAGE 3: MIDDLE HIGH GERMAN
 sˈɑlʦ > zˈɑlʦ	Initial and intervocalic /s/ > /z/
 zˈɑlʦ		Final form
+
+"sand": /sˈɑmdɑz/ <samdaz>
+	>Luxembourgish: /zˈɑnt/ <Sand> (5 changes)
+sˈɑmdɑz		Etymon
+STAGE 1: WEST GERMANIC
+sˈɑmdɑz > sˈɑmdɑ	Loss of word final /-z/ suffix
+sˈɑmdɑ > sˈɑmd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE HIGH GERMAN
+sˈɑmd > zˈɑmd	Initial and intervocalic /s/ > /z/
+zˈɑmd > zˈɑnd	/m/ > /n/ in syllable coda before another consonant
+zˈɑnd > zˈɑnt	Final obstruent devoicing
+zˈɑnt		Final form
 
 "shit": /skˈitɑz/ <skitaz>
 	>Luxembourgish: /ʃˈæːɪ̯s/ <Schäiss> (8 changes)

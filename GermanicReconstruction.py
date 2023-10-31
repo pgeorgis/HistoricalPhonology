@@ -1044,7 +1044,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # Postvocalic /r/ is vocalized to /ɐ̯/
     word.multisub(
         patterns=['ər', rf'([{vowels}][ː̯]?)r'], 
-        repls=['ɐ', r'\1ɐ̯'], 
+        repls=['ɐ', r'\1ɐ'], 
         description='Postvocalic /r/ is vocalized to /ɐ~ɐ̯/')
 
     return word

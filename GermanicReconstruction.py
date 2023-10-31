@@ -46,10 +46,10 @@ def RegressiveVoicingAssimilation(form,
 
 def GermanicAspiration(word):
     # Aspirate initial voiceless plosives
-    word = re.sub(r'^([ptck])(?!ʰ)', r'\1ʰ', word)
+    word = re.sub(r'^([ptck])(?![ʰ͡])', r'\1ʰ', word)
 
     # Aspirate voiceless plosives before a stressed syllable
-    word = re.sub(rf'(?<![szʃ])([ptck])(?=[^{vowels}{nasals}{obstruents}ˈʰ]*ˈ)', r'\1ʰ', word)
+    word = re.sub(rf'(?<![szʃ])([ptck])(?=[^{vowels}{nasals}{obstruents}ˈʰ͡]*ˈ)', r'\1ʰ', word)
 
     return word
 

@@ -1653,6 +1653,9 @@ def toLimburgish(word, pos='', regions=[], **kwargs):
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
+    
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
 
     # /a/ inserted to break up illegal clusters
     word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')

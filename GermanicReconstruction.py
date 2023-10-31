@@ -910,8 +910,12 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         description='Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/'
     )
 
-    # Loss of word-final /z/ suffix
-    word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
+    # Loss of word-final /-(i)z/ suffix
+    # Adjectives lose only /-z/, others (= nouns) lose /-iz/
+    if word.pos == 'ADJ':
+        word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
+    else:
+        word.sub(fr'i?(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-(i)z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # (unsure) /ɔ̃/ suffix > /ɑ/

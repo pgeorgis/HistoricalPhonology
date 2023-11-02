@@ -263,8 +263,10 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # Vowel breaking: front vowel split into a semivowel-vowel sequence before a back vowel in the following syllable; blocked by preceding /w, l, ʀ/
     def Norse_vowel_breaking():
         word.multisub(
-            patterns=[rf'(?<![wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*[ɑoɔu](?!̯))', r'(ˈ)?eu̯'],
-            repls=[r'j\1ɑ',  r'j\1ɒu̯'],
+            patterns=[rf'(?<![wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*r[{consonants}]*[ɑoɔu](?!̯))', 
+                      rf'([^wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*[ɑoɔu](?!̯))',
+                      r'(ˈ)?eu̯'],
+            repls=[r'j\1ɑ', r'\1j\2ɑ',  r'j\1ɒu̯'],
             description='Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable'
         )
 

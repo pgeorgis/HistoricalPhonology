@@ -1794,9 +1794,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
-    
-    # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
-    word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
 
     # /au̯/ > /ou̯/
     word.sub('ɑu̯', 'ou̯')
@@ -1858,6 +1855,19 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # Syllabification of nasals and /l/
     word.sub(rf'([^{vowels}ː̯mnŋlʀr][̯ː]*)([lmnŋ])(?=[^ˈ{vowels}]|$)', r'\1\2̩', description='Syllabification of nasals and /l/')
+    
+    # Exception: DE schlagen
+    # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
+    if 'Central German' not in regions:
+        word.add_irregularity(
+            etymons=['slˈɑxɑnɑ̃'],
+            patterns=['h'],
+            repls=['ɡ'],
+            description='/ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms'
+        )
+    
+    # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
+    word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
     
     return word
 

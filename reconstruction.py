@@ -98,7 +98,7 @@ class Lect:
     def reflex(self, form, **kwargs):
         return self.recipe(form, **kwargs)
 
-class Word:
+class Word: # TODO rename to reflex?
     def __init__(self, form, pos=''):
         self.form = form
         self.forms = [form]
@@ -443,6 +443,17 @@ class Word:
             form = self.forms[-1]
             new_form = pattern.sub(repl, form)
             self.add_form(new_form, description=description, resolve_illegal_seqs=False, apply_rules=False)
+    
+    def add_irregularity(self, etymons, patterns, repls, description=None, **kwargs):
+        """Add an irregular sound change that applies to only specific words"""
+        if self.etymon in etymons:
+            if description:
+                description = f'Irregularity (/{self.etymon}/): ' + description
+            else:
+                pattern_str = ','.join(patterns)
+                repl_str = ','.join(repls)
+                description = f'Irregularity (/{self.etymon}/): /{pattern_str}/ > /{repl_str}/'
+            self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
 
     def trace_changes(self):
         if len(self.forms) < 2:

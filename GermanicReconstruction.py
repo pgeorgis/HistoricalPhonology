@@ -1,6 +1,7 @@
 import argparse
 import re
-from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region
+from test_reconstruction import load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict 
 

@@ -1,6 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region
+from test_reconstruction import load_reconstruction_file, test_forms
 from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify, countMorae
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, shiftStress, devoice_dict

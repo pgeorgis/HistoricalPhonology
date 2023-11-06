@@ -1,10 +1,7 @@
 from collections import defaultdict
 import re
 from operator import lt, gt, le, ge, eq, ne
-from phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.segment import segment_ipa, _is_vowel
 from phonUtils.syllables import syllabify
-from utils import strip_ch
 
 class Region:
     def __init__(self, name, macroregion=None):
@@ -495,55 +492,6 @@ class Reflex:
                 unused.append(description)
         return set(unused)
 
-def load_reconstruction_file(input_file, parent, sep='\t'):
-    contents = []
-    with open(input_file, 'r') as f:
-        lines = f.readlines()
-        contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
-
-    header = contents[0]
-    try:
-        concept_i = header.index('CONCEPT')
-    except ValueError:
-        raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
-    columns = header.split(sep)
-    pos = 'POS' in [c.upper().strip() for c in columns]
-    if pos:
-        pos_i = 0
-        for c in columns:
-            if re.match('\s*[Pp][Oo][Ss]\s*', c):
-                pos_i += columns.index(c)
-                break
-    try:
-        parent_i = columns.index(parent)
-    except ValueError:
-        raise ValueError(f'Error: parent "{parent}" not found in {input_file}')
-
-    languages = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [parent_i, concept_i, pos_i]]
-    
-    test_data = defaultdict(lambda:defaultdict(lambda:[]))
-    for line in contents[1:]:
-        line = line.split(sep)
-        concept = line[concept_i]
-        if pos:
-            pos_tag = line[pos_i].strip()
-        else:
-            pos_tag = ''
-            pos_i = None
-        reflexes = [line[i] for i in range(len(line)) if i not in [parent_i, concept_i, pos_i]]
-        try:
-            etymonOrth, etymonPhon = line[parent_i].split(' / ')
-        except ValueError:
-            etymonOrth, etymonPhon = None, line[parent_i]
-        if etymonPhon != '':
-            for lang, reflex in zip(languages, reflexes):
-                if reflex != '':
-                    if reflex[0] != '*':
-                        phonForms = reflex.split(' / ')[-1].split('~')
-                        phonForms = map(normalize_ipa_ch, phonForms)
-                        orthForms = reflex.split(' / ')[0].split('~')
-                        test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
-    return test_data
 
 class LangStage:
     def __init__(self, name, transform, prevStage=None):
@@ -607,101 +555,3 @@ class LangStage:
         else:
             form = Reflex(inputForm)
         return self.transform(form, **kwargs)
-
-
-def test_forms(langs, func, test_data, trace_incorrect=True, trace_correct=True, warn_unused=False, log=None, verbose=False, **kwargs):
-    ref_langs = set(l for entry in test_data for l in test_data[entry])
-    for lang in langs:
-        if lang not in ref_langs:
-            print(f'No references found for {lang}! Skipping.')
-            continue
-        correct = []
-        incorrect = []
-        changes = []
-        all_reflexes = []
-        consonants = set()
-        vowels = set()
-        for entry in test_data:
-            concept, etymonOrth, etymonPhon, pos_tag = entry
-            if lang in test_data[entry]:         
-                if pos_tag != '':
-                    reflex = func(etymonPhon, pos=pos_tag, **kwargs)
-                else:
-                    reflex = func(etymonPhon, **kwargs)
-                hyp = reflex.form
-                refs = test_data[entry][lang]
-                phonRefs = [pair[-1] for pair in refs]
-                phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
-                for phone in phones:
-                    if _is_vowel(phone):
-                        vowels.add(phone)
-                    else:
-                        consonants.add(phone)
-                if hyp in phonRefs:
-                    correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
-                    changes.append(reflex.getNchanges())
-                else:
-                    incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs))
-                all_reflexes.append(reflex)
-        n_correct = len(correct)
-        total = n_correct + len(incorrect)
-        accuracy = (n_correct / total)*100
-        try:
-            avg_changes = sum(changes) / len(changes)
-        except  ZeroDivisionError:
-            avg_changes = 0
-        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
-        print(s)
-        s += f'\n\n{lang} phones: {len(consonants)} consonants, {len(vowels)} vowels'
-        s += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
-        s += f'\nVowels: {", ".join(sorted(list(vowels)))}'
-        if trace_incorrect:
-            for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:
-                hyp = reflex.form
-                orthRefs = [pair[0] for pair in refs]
-                phonRefs = [pair[-1] for pair in refs]
-                l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>' 
-                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}>'
-                if verbose:
-                    print(l1)
-                    print(l2)
-                changes = reflex.trace_changes()
-                if verbose:
-                    print(f'{changes}\n')
-                s += '\n\n' + l1 + '\n' + l2 + '\n' + changes
-
-        if trace_correct:
-            for concept, etymonOrth, etymonPhon, reflex, refs in correct:
-                hyp = reflex.form
-                orthRefs = [pair[0] for pair in refs]
-                phonRefs = [pair[-1] for pair in refs]
-                ref_i = phonRefs.index(hyp)
-                orthRef = orthRefs[ref_i]
-                l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>'
-                l2 = f'\t>{lang}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
-                if verbose:
-                    print(l1)
-                    print(l2)
-                s += '\n\n' + l1 + '\n' + l2
-                if trace_correct:
-                    changes = reflex.trace_changes()
-                    s += '\n' + changes
-                if verbose:
-                    print('\n')
-        
-        #Print warning about rules/transformations that are unused and do not affect the development of any reflex
-        if warn_unused:
-            used_count = defaultdict(lambda:0)
-            for reflex in all_reflexes:
-                used_i = reflex.used_transforms()
-                for rule in used_i:
-                    used_count[rule] += 1
-            for i in reflex.transforms:
-                rule = reflex.transforms[i][0]
-                if used_count[rule] == 0:
-                    print(f'Warning: transform "{rule}" is not used by any word form.')
-                    
-
-        if log != None:
-            with open(log, 'w') as f:
-                f.write(s)

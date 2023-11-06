@@ -1,6 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region
+from test_reconstruction import load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 

@@ -98,7 +98,7 @@ class Lect:
     def reflex(self, form, **kwargs):
         return self.recipe(form, **kwargs)
 
-class Word: # TODO rename to reflex?
+class Reflex:
     def __init__(self, form, pos=''):
         self.form = form
         self.forms = [form]
@@ -587,7 +587,7 @@ class LangStage:
 
 
     def deriveInput(self, inputForm, start=None):
-        """Initializes Word object and applies preceding stages to a input form from earlier stages 
+        """Initializes Reflex object and applies preceding stages to a input form from earlier stages 
         in order to sync input to proper starting form for current stage"""
 
         if start not in self.startSeqs:
@@ -598,7 +598,7 @@ class LangStage:
         toApply = self.startSeqs[start]
         form = inputForm
         if type(form) == str:
-            form = Word(form)
+            form = Reflex(form)
         for transform in toApply:
             form = transform(form)
 
@@ -610,7 +610,7 @@ class LangStage:
                 start = self.prevStage.name
             form = self.deriveInput(inputForm, start)
         else:
-            form = Word(inputForm)
+            form = Reflex(inputForm)
         return self.transform(form, **kwargs)
 
 

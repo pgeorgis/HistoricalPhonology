@@ -1,6 +1,6 @@
 import argparse
 import re
-from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
 from phonUtils.phonTransforms import finalDevoicing, degeminate, devoice_dict 
 
@@ -54,7 +54,7 @@ def GermanicAspiration(word):
     return word
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
-    word = Word(word, pos=pos)
+    word = Reflex(word, pos=pos)
     word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable

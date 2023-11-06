@@ -1,6 +1,6 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify, countMorae
 from phonUtils.phonTransforms import finalDevoicing, shiftStress, devoice_dict
@@ -208,7 +208,7 @@ def AccentualParadigm(form):
     else:
         return 'UNKNOWN'
 
-class SlavicWord(Word):
+class SlavicWord(Reflex):
     def __init__(self, word, pos):
         super().__init__(word, pos)
         self.accent = AccentualParadigm(word)

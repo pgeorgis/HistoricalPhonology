@@ -1,11 +1,11 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def Old2MiddleChinese(word, pos='', **kwargs):
-    word = Word(word)
+    word = Reflex(word)
     word.set_stage('Middle Chinese')
 
     # /Cr/ initial sequence becomes velarized /Cˠ/
@@ -170,7 +170,7 @@ def Wu2Shanghainese(word, **kwargs):
     return word
 
 def OldChinese2Min(word, **kwargs):
-    word = Word(word)
+    word = Reflex(word)
     word.set_stage('Min')
 
     return word

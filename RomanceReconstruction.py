@@ -1,11 +1,11 @@
 from collections import defaultdict
 import argparse, os, re
-from reconstruction import Word, Lect, Region, load_reconstruction_file, test_forms
+from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 
 def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
-    word = Word(word, pos=pos)
+    word = Reflex(word, pos=pos)
     word.set_stage('Vulgar Latin/Proto-Romance')
 
     # Multiword expressions re-analized as single phonological word 

@@ -4,57 +4,63 @@ from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa, _is_vowel
 from utils import strip_ch
 
-def load_reconstruction_file(input_file, 
-                             parent, 
-                             sep='\t'):
-    contents = []
-    with open(input_file, 'r') as f:
-        lines = f.readlines()
-        contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in lines])
+class ReconstructionFile:
+    def __init__(self, infile, ancestor, sep='\t'):
+        self.file = infile
+        self.ancestor = ancestor
+        self.content = self.load(self.file, self.ancestor, sep=sep)
 
-    header = contents[0]
-    try:
-        concept_i = header.index('CONCEPT')
-    except ValueError:
-        raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
-    columns = header.split(sep)
-    pos = 'POS' in [c.upper().strip() for c in columns]
-    if pos:
-        pos_i = 0
-        for c in columns:
-            if re.match('\s*[Pp][Oo][Ss]\s*', c):
-                pos_i += columns.index(c)
-                break
-    try:
-        parent_i = columns.index(parent)
-    except ValueError:
-        raise ValueError(f'Error: parent "{parent}" not found in {input_file}')
+    def load(self, input_file, ancestor, sep='\t'):
+        # Load into list of lines
+        contents = []
+        with open(input_file, 'r') as f:
+            contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in f.readlines()])
 
-    languages = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [parent_i, concept_i, pos_i]]
-    
-    test_data = defaultdict(lambda:defaultdict(lambda:[]))
-    for line in contents[1:]:
-        line = line.split(sep)
-        concept = line[concept_i]
-        if pos:
-            pos_tag = line[pos_i].strip()
-        else:
-            pos_tag = ''
-            pos_i = None
-        reflexes = [line[i] for i in range(len(line)) if i not in [parent_i, concept_i, pos_i]]
+        # Designate header and identify indices of concept, part of speech, and ancestral variety columns
+        header = contents[0]
         try:
-            etymonOrth, etymonPhon = line[parent_i].split(' / ')
+            concept_i = header.index('CONCEPT')
         except ValueError:
-            etymonOrth, etymonPhon = None, line[parent_i]
-        if etymonPhon != '':
-            for lang, reflex in zip(languages, reflexes):
-                if reflex != '':
-                    if reflex[0] != '*':
-                        phonForms = reflex.split(' / ')[-1].split('~')
-                        phonForms = map(normalize_ipa_ch, phonForms)
-                        orthForms = reflex.split(' / ')[0].split('~')
-                        test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
-    return test_data
+            raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
+        columns = header.split(sep)
+        pos = 'POS' in [c.upper().strip() for c in columns]
+        if pos:
+            pos_i = 0
+            pos_regex = re.compile(r'^\s*P(art)? *Of? *S(peech)?\s*$', re.IGNORECASE)
+            for c in columns:
+                if pos_regex.match(c):
+                    pos_i += columns.index(c)
+                    break
+        try:
+            ancestor_i = columns.index(ancestor)
+        except ValueError:
+            raise ValueError(f'Error: ancestor "{ancestor}" not found in {input_file}')
+
+        languages = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [ancestor_i, concept_i, pos_i]]
+        
+        test_data = defaultdict(lambda:defaultdict(lambda:[]))
+        for line in contents[1:]:
+            line = line.split(sep)
+            concept = line[concept_i]
+            if pos:
+                pos_tag = line[pos_i].strip()
+            else:
+                pos_tag = ''
+                pos_i = None
+            reflexes = [line[i] for i in range(len(line)) if i not in [ancestor_i, concept_i, pos_i]]
+            try:
+                etymonOrth, etymonPhon = line[ancestor_i].split(' / ')
+            except ValueError:
+                etymonOrth, etymonPhon = None, line[ancestor_i]
+            if etymonPhon != '':
+                for lang, reflex in zip(languages, reflexes):
+                    if reflex != '':
+                        if reflex[0] != '*':
+                            phonForms = reflex.split(' / ')[-1].split('~')
+                            phonForms = map(normalize_ipa_ch, phonForms)
+                            orthForms = reflex.split(' / ')[0].split('~')
+                            test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
+        return test_data
 
 
 def test_forms(langs, 

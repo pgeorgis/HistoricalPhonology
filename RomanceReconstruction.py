@@ -1,7 +1,7 @@
 from collections import defaultdict
 import argparse, os, re
 from reconstruction import Reflex, Lect, Region
-from test_reconstruction import load_reconstruction_file, test_forms
+from test_reconstruction import ReconstructionFile, test_forms
 from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 
@@ -3789,7 +3789,8 @@ if __name__ == "__main__":
 
 
     if 'test' in args.do:
-        test_data = load_reconstruction_file(args.file, args.ancestor, sep=args.sep)
+        reconstruction_file = ReconstructionFile(args.file, args.ancestor, sep=args.sep)
+        test_data = reconstruction_file.content
 
         for lang in langs:
             try:

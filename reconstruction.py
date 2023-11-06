@@ -4,12 +4,7 @@ from operator import lt, gt, le, ge, eq, ne
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa, _is_vowel
 from phonUtils.syllables import syllabify
-
-def strip_ch(string, to_remove):
-    """Removes a set of characters from strings"""
-    to_remove_regex = '|'.join(to_remove)
-    string = re.sub(to_remove_regex, '', string)
-    return string
+from utils import strip_ch
 
 class Region:
     def __init__(self, name, macroregion=None):

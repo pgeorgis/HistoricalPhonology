@@ -3,7 +3,13 @@ import argparse, os, re
 from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify, countMorae
-from phonUtils.phonTransforms import finalDevoicing, shiftStress, devoice_dict
+from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, shiftStress, devoice_dict
+
+# Regressive voicing assimilation
+# Modify standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
+devoice_dict['ɦ'] = 'x'
+def SlavicRegressiveVoicingAssimilation(form, **kwargs):
+    return regressiveVoicingAssimilation(form, devoice_dict=devoice_dict, **kwargs)
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -126,38 +132,6 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
 
     return form 
 
-
-# Change standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
-devoice_dict['ɦ'] = 'x'
-
-def RegressiveVoicingAssimilation(form, devoice_dict=devoice_dict, exception=[], verbose=False):
-
-    original = form[:]
-    voicing_dict = {devoice_dict[p]:p for p in devoice_dict}
-    all_voiced = devoice_dict.keys()
-    voiced_str = ''.join(all_voiced)
-    all_voiceless = devoice_dict.values()
-    voiceless_str = ''.join(all_voiceless)
-
-    # Voiced C1, voiceless C2
-    for voiced, voiceless in devoice_dict.items():
-        form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
-
-    # Voiceless C1, voiced C2
-    for voiceless, voiced in voicing_dict.items():
-        form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
-
-    # Cancel the assimilationn if it results in an illegal sequence
-    for exc in exception:
-        if re.search(exc, form):
-            if not re.search(exc, original):
-                return original
-
-    if verbose and form != original:
-        print(f'Applying rule: /{original}/ > /{form}/')
-    
-    return form
-
 def SlovakRhythmicRule(form):
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     syllables = {}
@@ -248,7 +222,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
 
     # Set regressive voicing assimilation constraint
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
-    word.set_rule(func=RegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
+    word.set_rule(func=SlavicRegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
     if 'North Slavic' in regions:
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)

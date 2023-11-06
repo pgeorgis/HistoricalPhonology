@@ -2,47 +2,13 @@ import argparse
 import re
 from reconstruction import Reflex, Lect, Region, load_reconstruction_file, test_forms
 from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, plosives, fricatives, nasals, liquids, velar
-from phonUtils.phonTransforms import finalDevoicing, degeminate, devoice_dict 
+from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict 
 
 # Designate some sound class strings for reference in regexes
 consonants = ''.join(consonants)
 vowels = ''.join(vowels)
 sonorants = ''.join(sonorants)
 obstruents = ''.join(obstruents)
-
-def RegressiveVoicingAssimilation(form, 
-                                  devoice_dict=devoice_dict, 
-                                  to_voiceless=True,
-                                  to_voiced=True,
-                                  exception=[], 
-                                  verbose=False):
-    original = form[:]
-    voicing_dict = {devoice_dict[p]:p for p in devoice_dict}
-    all_voiced = devoice_dict.keys()
-    voiced_str = ''.join(all_voiced)
-    all_voiceless = devoice_dict.values()
-    voiceless_str = ''.join(all_voiceless)
-
-    # Voiced C1, voiceless C2
-    if to_voiceless:
-        for voiced, voiceless in devoice_dict.items():
-            form = re.sub(rf'{voiced}(?=ʲ?[{voiceless_str}])', voiceless, form)
-
-    # Voiceless C1, voiced C2
-    if to_voiced:
-        for voiceless, voiced in voicing_dict.items():
-            form = re.sub(rf'{voiceless}(?=ʲ?[{voiced_str}])', voiced, form)
-
-    # Cancel the assimilationn if it results in an illegal sequence
-    for exc in exception:
-        if re.search(exc, form):
-            if not re.search(exc, original):
-                return original
-
-    if verbose and form != original:
-        print(f'Applying rule: /{original}/ > /{form}/')
-    
-    return form
 
 def GermanicAspiration(word):
     # Aspirate initial voiceless plosives
@@ -1839,7 +1805,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     devoice_map = devoice_dict.copy()
     del devoice_map['ʁ']
     word.set_rule(
-        func=RegressiveVoicingAssimilation,
+        func=regressiveVoicingAssimilation,
         devoice_dict=devoice_map,
         to_voiced=False,
         id='regressive voicing assimilation',
@@ -1988,7 +1954,7 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     word.end_rule('final obstruent devoicing')
 
     # Development of regressive voicing assimilation
-    word.set_rule(func=RegressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
+    word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
 
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')

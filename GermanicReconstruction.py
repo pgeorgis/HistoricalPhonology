@@ -1615,6 +1615,11 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default empty function/class to do this
+    word.set_stage('West Flemish')
+
+    return word
+
 def toLimburgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Limburgish')
 
@@ -2271,6 +2276,12 @@ Afrikaans = Lect(
     innovations = [toAfrikaans]
 )
 
+WestFlemish = Lect(
+    name = "WestFlemish",
+    ancestor = OldDutch,
+    innovations = [toWestFlemish]
+)
+
 Limburgish = Lect(
     name = "Limburgish",
     ancestor = ProtoWestGermanic,
@@ -2352,6 +2363,7 @@ if __name__ == "__main__":
         'Low Saxon':LowSaxon,
         'Dutch':Dutch,
         'Afrikaans':Afrikaans,
+        'West Flemish':WestFlemish,
         'Limburgish':Limburgish,
         'Ripuarian':Ripuarian,
         'Luxembourgish':Luxembourgish,

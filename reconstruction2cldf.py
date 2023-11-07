@@ -1,7 +1,7 @@
 import argparse
 from collections import defaultdict
 import re
-from reconstruction import strip_ch
+from utils import strip_ch
 from phonUtils.segment import segment_ipa
 from phonUtils.ipaTools import normalize_ipa_ch
 

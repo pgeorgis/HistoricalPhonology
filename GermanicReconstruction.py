@@ -268,7 +268,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             word.multisub(
                 patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}]+)([{vowels_to_drop}])', 
                         rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
-                        rf'([{vowels}])ʀ'
+                        rf'(?<!ˈ)([{vowels}])ʀ'
                         ], 
                 repls=[r'\1\2', '', 'ʀ'], 
                 exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
@@ -884,7 +884,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     if word.pos == 'ADJ':
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
     else:
-        word.sub(fr'i?(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-(i)z/ suffix')
+        word.sub(fr'([{vowels}|̩].*)i?(z|(?<=[ptkfɸθ])s)$', r'\1', description='Loss of word final /-(i)z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # (unsure) /ɔ̃/ suffix > /ɑ/

@@ -2,11 +2,11 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-#from HistoricalPhonology.reconstruction import Reflex
 from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
 from histphon.reconstruction import Lect, Region
-from Germanic.transforms.CommonGermanic import vowels, consonants, obstruents, GermanicAspiration
+from histphon.constants import vowels, consonants, obstruents
+from Germanic.transforms.CommonGermanic import GermanicAspiration
 from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toHighGerman(word, pos='', regions=[], **kwargs):

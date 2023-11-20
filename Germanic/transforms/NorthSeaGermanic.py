@@ -2,11 +2,11 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-#from HistoricalPhonology.reconstruction import Reflex
 from phonUtils.initPhoneData import fricatives, nasals
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Region
-from Germanic.transforms.CommonGermanic import vowels, consonants, GermanicAspiration
+from histphon.constants import vowels, consonants
+from Germanic.transforms.CommonGermanic import GermanicAspiration
 from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):

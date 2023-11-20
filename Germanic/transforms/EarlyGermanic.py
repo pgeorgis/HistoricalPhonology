@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex, Lect
-from Germanic.transforms.CommonGermanic import vowels, consonants, obstruents 
+from histphon.constants import vowels, consonants, obstruents 
 from phonUtils.initPhoneData import nasals
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):

@@ -3,13 +3,8 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, nasals
-
-# Designate some sound class strings for reference in regexes
-consonants = ''.join(consonants)
-vowels = ''.join(vowels)
-sonorants = ''.join(sonorants)
-obstruents = ''.join(obstruents)
+from histphon.constants import vowels, obstruents
+from phonUtils.initPhoneData import nasals
 
 def GermanicAspiration(word):
     # Aspirate initial voiceless plosives

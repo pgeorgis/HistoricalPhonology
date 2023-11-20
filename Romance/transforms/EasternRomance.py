@@ -1,0 +1,235 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+from phonUtils.phonTransforms import degeminate
+from histphon.reconstruction import Lect
+from Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRomance
+
+def EasternRomance(word, **kwargs):    
+    word.set_stage('Eastern Romance')
+
+    #Initial /j/ > /ʤ/
+    word.sub('^j', 'ʤ', description='Initial /j/ > /ʤ/')
+
+    #Raising of pretonic mid vowels before nasals
+    word.multisub(
+        patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊeɔ](?=[nɲŋ])'],
+        repls=['i', 'u'],
+        description='Raising of mid vowels before nasals'
+    )
+
+    #Diphthongization of stressed /ɛ/ > /je/
+    word.sub('ˈɛ', 'jˈe', description='Diphthongization of stressed /ɛ/ > /je/')
+
+    #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
+    word.multisub(
+        patterns=['ɪ', 'ɛ', 'ɔ', 'ʊ'],
+        repls=['e', 'e', 'o', 'u'],
+        description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/'
+    )
+
+    #Labialization lost before front vowels
+    word.sub('ʷ(?=ˈ?[ieɛ])', '', description='Labialization lost before front vowels')
+    
+    #/kʷ, ɡʷ/ > /p, b/
+    word.multisub(
+        patterns=['kʷ', 'ɡʷ'], 
+        repls=['p', 'b'], 
+        description='Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/'
+    )
+
+    #/kt, ɡn, ŋn, ks, sk/ > /pt, mn, mn, ps, ʃt/
+    word.multisub(
+        patterns=['kt', '[ɡŋ]n', 'ks', 'sk'],
+        repls=['pt', 'mn', 'ps', 'ʃt'],
+        description='/kt, ɡn, ŋn, ks, sk/ > /pt, mn, mn, ps, ʃt/'
+    )
+
+    #Velar palatalization
+    word.multisub(
+        patterns=['kj?(?=ˈ?[eɛiy])', 'ɡj?(?=ˈ?[eɛiy])'],
+        repls=['ʧ', 'ʤ'],
+        description='Velar palatalization before front vowels: /k, ɡ/ > /ʧ, ʤ/'
+    )
+
+    #Coronal palatalization
+    word.multisub(
+        patterns=[r't[jʲ]', r't(ˈ)?i', r'd[jʲ]', r'd(ˈ)?i', r's[jʲ]', r's(ˈ)?i'],
+        repls=['ʦ', r'ʦ\1i', r'ʣ', r'ʣ\1i', r'ʃ', r'ʃ\1i'],
+        description='Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ, ʃ/'
+    )
+
+    #Nasal place assimilation
+    word.multisub(
+        patterns=['[mnɲŋ](?=[pbvfm])', '[mnɲŋ](?=[tdʦʣʧʤszʃʒlr])', '[mnɲŋ](?=[kɡxŋ])'],
+        repls=['m', 'n', 'ŋ'],
+        description='Nasal place assimilation'
+    )
+
+    #/y/ from Greek loanwords > /u/
+    word.sub('y', 'u', description='/y/ from Greek loanwords > /u/')
+
+    #/a/ > /ɨ/ (except stressed word initially? unsure)
+    word.sub('(?<!^ˈ)a(?=[mnɲŋ])', 'ɨ', description='/a/ > /ɨ/ before nasals')
+
+    #Unstressed /a/ > /ə/
+    word.sub('(?<!ˈ)a', 'ə', description='Unstressed /a/ > /ə/')
+
+    #Final /o/ > /u/
+    word.sub('o$', 'u', description='Final /o/ > /u/')
+
+    #/r/ lost between identical vowels
+    word.sub(r'([aeiou])r\1', r'\1', description='/r/ lost between identical vowels')
+
+    #/je/ > /e/ after certain consonants
+    word.sub('(?<=[r])jˈe', 'ˈe', description='/rj/ > /r/')
+
+    #Labials palatalize /p, b, f, v/ > /pʲ, bʲ, fʲ, vʲ/
+    word.multisub(
+        patterns=[r'^([pbfv])j', r'^([pbfv])(?=ˈ?i)'],
+        repls=[r'\1ʲ', r'\1ʲ'],
+        description='Labials /p, b, f, v/ > /pʲ, bʲ, fʲ, vʲ/ word-initially before /i, j/'
+    )
+
+    #Stressed mid vowels diphthongize: /e, o/ > /e̯a, o̯a/ when not followed by a high vowel in the next syllable
+    word.multisub(
+        patterns=['(?<!j)ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
+        repls=['e̯ˈa', 'o̯ˈa'],
+        description='Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
+    )
+
+    #Intervocalic /l/ > /r/
+    word.sub('(?<=[aeɛəiɨou])l(?=ˈ*[aeɛəiɨoɔu])', 'r', description='Intervocalic /l/ > /r/')
+
+    #/pʎ, fʎ/ > /pl, fl/
+    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ > /pl, fl/') 
+
+    #Degeminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
+
+    #Intervocalic /b/ > /β/ > /∅/
+    word.sub(r'([aeɛəiɨouyjw])b(ˈ?[aeɛəiɨouyjw])', r'\1\2', description='Intervocalic /b/ > /β/ > /∅/')
+
+    #/v/ > /w/ after vowels
+    word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ > /w/ after vowels')
+
+    #Resolution of hiatus
+    word.sub(r'ə(ˈ)?([aeɛo])', r'\1\2', description='Resolution of hiatus')
+
+    #/er/ > /ar/ in closed syllables
+    word.sub_syl('er', 'ar', syl_type='CLOSED', description='/er/ > /ar/ in closed syllables')
+
+    return word
+
+def ERomance2Aromanian(word, **kwargs):
+    word.set_stage('Aromanian')
+
+    #/mn, mj/ > /ɲ/
+    word.sub('m[nj]', 'ɲ', description='/mn, mj/ > /ɲ/')
+
+    #Palatalized labials /pʲ, bʲ, fʲ/ > /c, ɟ, ç/
+    word.multisub(
+        patterns=['pʲ', 'bʲ', 'fʲ'],
+        repls=['c', 'ɟ', 'ç'],
+        description='Palatalized labials /pʲ, bʲ, fʲ/ > /c, ɟ, ç/'
+    )
+
+    #/vʲ/ > /v/
+    word.sub('vʲ', 'v', description='/vʲ/ > /v/')
+
+    word.multisub(
+        patterns=['c', 'ɟ'],
+        repls=['k', 'ɡ'],
+        description='/c, ɟ/ > /k, ɡ/'
+    )
+
+    #/ʧ/ > /ʦ/ before front vowels /i, e/
+    word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ > /ʦ/ before front vowels /i, e/')
+    
+    #/a, ə/ > /i/ after /ʎ/
+    word.sub('(?<=ʎ)[aə]', 'i', description='/a, ə/ > /i/ after /ʎ/')
+
+    #Word-initial /ɨ/ deletes
+    word.sub('^ɨ', '', description='Word-initial /ɨ/ deletes')
+
+    #Word-final /e/ > /i/
+    word.sub('e$', 'i', description='Word-final /e/ > /i/')
+
+    #/awi/ > /aj/
+    word.sub('awi', 'aj')
+
+    #Syncope of final /u/, except where this would cause a final consonant cluster
+    word.sub('u$', '', exception=['[^ˈaeəiɨou̯]{2,}$', '[ʦʣ]$'], description='Syncope of final /u/, except where this would cause a final consonant cluster')
+
+    return word
+
+def ERomance2Romanian(word, **kwargs):
+    word.set_stage('Romanian')
+
+    #Vowel backing: when preceded by a labial consonant and followed by a back vowel in the next syllable
+    #/e/ > /ə/ and /e̯a/ > /e/
+    word.multisub(
+        patterns=[r'(?<=[pbfvm])(ˈ)?e(?=[^aeiɨou̯]+[aou])', r'(?<=[pbfvm])e̯ˈa(?=[^aeiɨou]+[aou])'],
+        repls=[r'\1ə', 'e'],
+        description='/e/ > /ə/ and /e̯a/ > /e/ when preceded by a labial and followed by a back vowel in the next syllable'
+    )
+
+    #Loss of palatalization:
+    #/Cʲ/ > /Cj, C/
+    word.multisub(
+        patterns=['ʲe̯', 'ʲ(?=ˈ?i)', '(?<=v)ʲ', 'ʲ'],
+        repls=['j', '', '', 'j'],
+        description='Loss of palatalization: /Cʲ/ > /Cj, C/'
+    )
+
+    #/ʎ/ > /j/, except after /p, f/
+    word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ > /j/')
+
+    #/jə/ > /je/
+    word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ > /je/')
+
+    #/ʣ, ʤ/ > /z, ʒ/
+    word.multisub(
+        patterns=['ʣ', '(?<!n)ʤ'],
+        repls=['z', 'ʒ'], 
+        description='Spirantization: /ʣ, ʤ/ > /z, ʒ/'
+    )
+
+    #/Vu/ > /Vw/
+    word.sub('(?<=[aeiɨou])u(?!̯)', 'w', description='Diphthongization: /Vu/ > /Vw/')
+
+    #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
+    word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou]r$'], description='Loss of final /u/')
+
+    #Final /j/ palatalizes preceding consonant
+    word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
+
+    #Nasal cluster simplification: /mnj/ > /mj/
+    word.sub('mnj', 'mj', description='Nasal cluster simplification')
+
+    #Word-initial, unstressed /ɨ/ > /i/
+    word.sub('^ɨ', 'i', description='Word-initial, unstressed /ɨ/ > /i/')
+
+    #/ɨ/ > /ɨj/ before /n/ and a front vowel
+    word.sub('ɨ(?=nˈ?[ie])', 'ɨj', description='/ɨ/ > /ɨj/ before /n/ and a front vowel')
+
+    return word
+
+ProtoEasternRomance = Lect(
+    name = "Proto-Eastern Romance",
+    ancestor = ProtoRomance,
+    innovations = [ContinentalRomance, EasternRomance] # TODO: maybe change Continental into a region
+)
+
+Romanian = Lect(
+    name = "Romanian",
+    ancestor = ProtoEasternRomance,
+    innovations = [ERomance2Romanian]
+)
+
+Aromanian = Lect(
+    name = "Aromanian",
+    ancestor = ProtoEasternRomance,
+    innovations = [ERomance2Aromanian]
+)

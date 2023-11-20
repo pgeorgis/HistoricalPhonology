@@ -67,6 +67,19 @@ class ReconstructionFile:
                             orthForms = reflex.split(' / ')[0].split('~')
                             test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
         return test_data
+    
+    def test(self, langs, lang_functions, **kwargs):
+        for lang in langs:
+            try:
+                func = lang_functions[lang].reflex
+                if isinstance(func, tuple):
+                    func, kwargs = func
+                else:
+                    kwargs = {}
+                lang_name = re.sub(' ', '', lang)
+                test_forms([lang], func, test_data=self.content, log=f'test/{lang_name}Evolution.txt', **kwargs)
+            except KeyError:
+                raise KeyError(f'Variety "{lang}" not found in {self.file}')
 
 
 def test_forms(langs, 
@@ -171,6 +184,8 @@ def test_forms(langs,
                     
 
         if log != None:
+            if not os.path.exists(os.path.dirname(log)):
+                os.makedirs(os.path.dirname(log))
             with open(log, 'w') as f:
                 f.write(s)
 
@@ -212,3 +227,24 @@ def derive_forms(args, lang_functions):
             print(s)
         print('\n')
     exit()
+
+def run_test(args, lang_functions):
+    if args.words is not None:
+        derive_forms(args, lang_functions)
+
+    if 'test' in args.do:
+        langs = get_langs(args, lang_functions)
+        reconstruction_file = ReconstructionFile(args.file, args.ancestor, sep=args.sep)
+        reconstruction_file.test(langs, 
+                                 lang_functions, 
+                                 trace_incorrect=True, 
+                                 trace_correct=True, 
+                                 warn_unused=args.warn_unused,
+                                 )
+    
+    else:
+        raise NotImplementedError
+
+def test_reconstruction(default_file, default_ancestor, lang_functions):
+    args = parse_args(default_file, default_ancestor)
+    run_test(args, lang_functions)

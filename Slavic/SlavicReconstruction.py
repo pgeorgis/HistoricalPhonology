@@ -1,10 +1,3 @@
-# from collections import defaultdict
-# import argparse, os, re
-# from reconstruction import Reflex, Lect, Region
-# from test_reconstruction import ReconstructionFile, test_forms
-# from phonUtils.segment import segment_ipa
-# from phonUtils.syllables import syllabify, countMorae
-# from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, shiftStress, devoice_dict
 import os
 import sys
 from pathlib import Path

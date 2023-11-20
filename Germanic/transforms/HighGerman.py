@@ -1,0 +1,579 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+#from HistoricalPhonology.reconstruction import Reflex
+from HistoricalPhonology.phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
+from HistoricalPhonology.phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
+from HistoricalPhonology.reconstruction import Lect, Region
+from HistoricalPhonology.Germanic.transforms.CommonGermanic import vowels, consonants, obstruents, GermanicAspiration
+from HistoricalPhonology.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+
+def toHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old High German')
+    
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
+
+    # /a/ inserted to break up illegal clusters
+    word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
+    # Metathesis 
+    word.sub(r'(?<![lr])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
+    
+    # /ɔ/ lengthens in open syllables (unsure, needed for DE fühlen; other vowels?)
+    word.sub_syl('ɔ(?!ː)', 'ɔː', syl_type='OPEN', description='/ɔ/ lengthens in open syllables')
+    
+    # Stressed /ɔː/ > /uo̯/
+    word.sub('ˈɔː', 'ˈuo̯', description='Stressed /ɔː/ > /uo̯/')
+    
+    # Stressed /uː/ > /uo̯/ after velars (unsure, e.g. DE Kuh vs. Sau)
+    word.sub('(?<=[kɡ])ˈuː', 'ˈuo̯', description='Stressed /uː/ > /uo̯/ after velars')
+
+    # /w/ lost between a consonant and a rounded vowel
+    word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')    
+
+    # High German umlaut: /ɑ, o, u/ > [ɛ, ø, y] when /i~j/ follow in the next syllable
+    # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
+    # unsure if /ɑ/ > /ɛ/ or /æ/, TBD # TODO 
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+                  rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
+                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
+                  rf'(uo̯)(?=[{consonants}]*([iu](?!.?̯)|j))'
+                  ],
+        repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯'],
+        id='High German umlaut',
+        description='High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
+    )
+    # /eu̯/ > /io̯/ when not umlauted
+    word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
+    # Loss of /-i/ suffix following cementing of umlaut
+    word.sub(rf'([{vowels}].*)iː?$', r'\1', description='Loss of /-i/ suffix')
+    # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
+    word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
+
+    # /j/ is lost following two consonants
+    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+
+    # Verbal /-jɑn/ suffix (infinitive, plural conjugations) reduces to /-ɑn/
+    if word.pos in 'VERB':
+        word.sub('jɑn$', 'ɑn', description='Verbal /-jɑn/ suffix reduces to /-ɑn/')
+
+    # Final short /ɔ/ becomes /ɑ/
+    word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
+
+    # Long mid vowels diphthongize: /eː, oː~ɔː/ > /ie̯, uo̯/
+    word.multisub(
+        patterns=['ˈeː', 'ˈ[oɔ]ː'],
+        repls=['ˈie̯', 'ˈuo̯'],
+        description='Stressed long mid vowels diphthongize: /eː, oː~ɔː/ > /ie̯, uo̯/',
+    )
+
+    # /ɑi̯, ɑu̯/ > /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
+    # /ɑi̯, ɑu̯/ > /ei̯, ou̯/ elsewhere
+    word.multisub(
+        patterns=['ɑi̯w', 'ɑi̯(?=[rhx])', 'ɑi̯', 'ɑu̯(?=[rhxwθðtd]|$)', 'ɑu̯'], 
+        repls=['eː', 'eː', 'ei̯', 'oː', 'ou̯'],
+        description='/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/')
+
+    # High German consonant shift: Phase 1
+    # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives 
+    # except in word-final position where they were shortened and merged with the existing single consonants
+    word.multisub(
+        patterns=[
+        rf'([{vowels}]̯?ː?)p(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)p(?=$)',
+        rf'([{vowels}]̯?ː?)t(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)t(?=$)',
+        rf'([{vowels}]̯?ː?)k(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)k(?=$)'],
+        repls=[r'\1ff', r'\1f', r'\1s̻s̻', r'\1s̻', r'\1xx', r'\1x'],
+        description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
+    )
+
+    # /kʷ, ɡʷ/ merged with /k, ɡ/
+    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
+
+    # High German consonant shift: Phase 2 (by 8th century)
+    word.multisub(
+        patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
+        repls=['p͡f', 'p͡f', 'p͡f', 'ʦ', 'ʦ', 'ʦ'],
+        description='High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
+    )
+    if 'Upper German' in regions:
+        word.multisub(
+            patterns=['kk', '^k', '(?<=[lrmnŋ])k'],
+            repls=['k͡x', 'k͡x', 'k͡x'],
+            description='Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant'
+        )
+
+    # /β, ɣ/ > /b, ɡ/ in all positions
+    word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
+
+    # High German consonant shift: Phase 3 (~8-9th century)
+    # Not in Central Franconian (Luxembourgish, Ripuarian)
+    if 'Central German' not in regions:
+        word.sub('d', 't', description='High German consonant shift: /d/ > /t/')
+    # /b, ɡ/ > /p, k/ occurs only in geminates except in Upper German
+    word.multisub(
+        patterns=['bb', 'ɡɡ'], 
+        repls=['pp', 'kk'],
+        description='High German consonant shift: /b, ɡ/ > /p, k/')
+    if 'Upper German' in regions:
+        word.multisub(
+            patterns=['b+', 'ɡ+'], 
+            repls=['b̥', 'ɡ̊'],
+            description='Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/')
+
+
+    # /β/ > /b/ intervocalically and after /l/
+    word.sub(f'([{vowels}l]ː̯?)β', r'\1b', description='/β/ > /b/ intervocalically and after /l/')
+
+    # /sk/ > /ʃʃ/ in all positions
+    word.multisub(
+        patterns=['ski?j?', '^ʃʃ'], 
+        repls=['ʃʃ', 'ʃ'],
+        description='/sk/ > /ʃʃ/'
+    )
+
+    # /s/ > /ʃ/ before another consonant (not before another /s/)
+    word.sub_syl(rf'^s(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
+
+    # /θ/ > /d/
+    word.sub('θ', 'd')
+
+    # Initial /w, h/ are dropped before another consonant
+    word.sub(rf'^[wh](?=[{consonants}])', '', description='Initial /w, h/ are dropped before another consonant')
+
+    return word
+
+def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Middle High German')
+
+    # /au̯/ > /ou̯/
+    word.sub('ɑu̯', 'ou̯')
+
+    # /iɔ/ > /iu̯/
+    word.sub(r'i(ː)?ɔ', r'i\1u̯', description='/iɔ/ > /iu̯/')
+    
+    # /iu̯/ > /yː/
+    word.sub('iː?u̯u?', 'yː', description='/iu̯/ > /yː/')
+
+    # Unstressed vowels reduce to /ə/
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
+        repls=[r'ə', 'ə'], 
+        description='Unstressed vowels reduce to schwa')
+    
+    # /ə/ > /i/ adjacent to velars (unsure)
+    word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')
+    
+    # /i/ rounds to /y/ when surrounded by labials within a syllable
+    word.sub_syl(r'(?<=[mpbfv])(ˈ)?i(?=[mpbfv])', r'\1y', syl_type='ALL', description='/i/ rounds to /y/ when surrounded by labials')
+
+    # /s̻/ merged with /s/
+    word.sub('s̻', 's', description='/s̻/ merged with /s/')
+
+    # Initial and intervocalic /s/ > /z/
+    word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
+
+    # /ŋɡ/ > /ŋ/ within syllables
+    word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
+    
+    # /m/ > /n/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
+
+    # Final devoicing
+    word.set_rule(
+        func=finalDevoicing, 
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+        #devoice_dict=defaultdict(lambda x: x+'̥'),
+        id='final obstruent devoicing',
+        description='Final obstruent devoicing')
+    
+    devoice_map = devoice_dict.copy()
+    del devoice_map['ʁ']
+    word.set_rule(
+        func=regressiveVoicingAssimilation,
+        devoice_dict=devoice_map,
+        to_voiced=False,
+        id='regressive voicing assimilation',
+        description='Regressive voicing assimilation'
+    )
+    
+    word.set_stage('Early New High German')
+    # /ə/ elided between licit consonants
+    word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])', 
+             r'\1\2', 
+             exception=[r'n[kɡ]'],
+             description='Schwa elided between licit consonants')
+    
+    # Syllabification of nasals and /l/
+    word.sub(rf'([^{vowels}ː̯mnŋlʀr][̯ː]*)([lmnŋ])(?=[^ˈ{vowels}]|$)', r'\1\2̩', description='Syllabification of nasals and /l/')
+    
+    # Exception: DE schlagen
+    # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
+    if 'Central German' not in regions:
+        word.add_irregularity(
+            etymons=['slˈɑxɑnɑ̃'],
+            patterns=['h'],
+            repls=['ɡ'],
+            description='/ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms'
+        )
+    
+    # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
+    word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
+    
+    return word
+
+def toNewHighGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Early New High German')
+
+    # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
+    # affricates count like two consonants
+    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
+             r'\1ː', 
+             exception=[r'ː([ʦŋ]|.͡)'],
+             syl_type='ALL',
+             use_context=True,
+             description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
+
+    # # Lengthening of stressed short vowels in open syllables
+    # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 
+    #              syl_type='OPEN', 
+    #              split_affricate=True, 
+    #              exception=[r'ː(ʦ|.͡)'],
+    #              description='Lengthening of stressed short vowels in open syllables')
+
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+
+    # /ou̯/ > /au̯/
+    word.sub('ou̯', 'aʊ̯')
+
+    # /uo̯/ > /uə̯/
+    word.multisub(
+        patterns=['uo̯', 'io̯'],
+        repls=['uə̯', 'iə̯'],
+        description='/uo̯, io̯/ reduced to /uə̯, iə̯/'
+    )
+
+    # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
+    # same with /w/ > /v/, though Swiss German also has this
+    word.sub('r', 'ʀ')
+    word.sub('w', 'v')
+    
+    # Word-final /ɪɡ/ [ɪk] > /ɪç/
+    word.sub(r'(?<=[iɪ])[ɡk]$', 'ç', description='Word-final /iɡ/ [ik] > /iç/')
+
+    # /t/ > /ʦ/ before /v/ (unsure)
+    word.sub('tʰ?v', 'ʦv', description='/t/ > /ʦ/ before /v/')
+
+    # Unstressed /e/ reduces to /ə/
+    word.sub('(?<!ˈ)e', 'ə', description='Unstressed /e/ reduces to /ə/')
+
+    # Short vowels lower/laxen
+    word.set_rule(
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)', 
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        id='Germanic short vowel laxening',
+        description='Short high and mid vowels laxen and/or lower'
+    )
+    
+    # Loss of /-ə/ suffix on adjectives
+    if word.pos == 'ADJ':
+        word.sub('ə$', '', description='Loss of /-ə/ suffix on adjectives')
+
+    return word
+
+def toStandardGerman(word, pos='', regions=[], **kwargs):
+
+    word.set_stage('Standard German')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː', 'yːj?', 'uː'],
+        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
+    )
+    word.sub('ei̯', 'aɪ̯')
+
+    # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
+    word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+
+    # /ŋɡ/ simplified to /ŋ/
+    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
+
+    # /xs/ > /ks/
+    word.sub('xs', 'ks')
+    
+    # /x/ > /ç/ except adjacent to back vowels
+    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ç', exception=[r'[aɑoɔuʊ][ː̯]*ç'], description='/x/ > /ç/ except adjacent to back vowels')
+
+    # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
+    if word.pos == 'NOUN_FEM':
+        word.sub_nsyl(fr'(?<=[ç])$', 'ə', n_syl=1, op='=', description='Feminine nouns add /ə/ suffix')
+
+    # /ʀ/ > /ʁ/
+    word.sub('ʀ', 'ʁ')
+
+    # Postvocalic /ʁ/ is vocalized to /ɐ̯/
+    word.multisub(
+        patterns=['əʁ', rf'([{vowels}][ː̯]?)ʁ'], 
+        repls=['ɐ', r'\1ɐ'], #r'\1ɐ̯'], 
+        description='Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/')
+
+    return word
+
+def toYiddish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Yiddish')
+
+    # Loss of final obstruent devoicing
+    word.end_rule('final obstruent devoicing')
+
+    # Development of regressive voicing assimilation
+    word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
+
+    # /p͡f/ simplified to /f/
+    word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
+
+    # Centralizing diphthongs simplified to monophthongs
+    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
+
+    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
+    word.multisub(
+        patterns=['œ', 'øː', 'ʏ', 'yː'],
+        repls=['ɛ', 'eː', 'ɪ', 'iː'],
+        description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
+    )
+    
+    # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː', '[uo]ː'],
+        repls=['aɪ̯', 'aʊ̯'],
+        description='Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/'
+    )
+
+    # /aʊ̯/ > /ɔɪ̯/
+    word.sub('aʊ̯', 'ɔɪ̯')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+    # /ə/ dropped between a fricative and stop or nasal
+    word.sub(fr'(?<=[^mnŋ][{plosives.union(fricatives)}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+    
+    # Litvish: Loss of vowel length distinctions
+    word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
+    
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?!ː)',
+                rf'u(?!ː)',
+                rf'o(?!ː)',
+                rf'e(?!ː)',
+                ],
+        repls=['ɪ', 'ʊ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
+    
+    # /x/ > /χ/
+    word.sub('x', 'χ')
+
+    return word
+
+def toCentralFranconian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Central Franconian')
+
+    # /xs/ becomes geminate /ss/
+    word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
+    
+    return word
+
+def toRipuarian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Ripuarian')
+
+    return word
+
+
+def toLuxembourgish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Luxembourgish')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # /ei̯/ > /eː/
+    word.sub('ei̯', 'eː')
+
+    # Diphthongization of long vowels /iː~yː, uː, oː/ > /æːɪ̯, æːʊ̯, əʊ̯/
+    word.multisub(
+        patterns=['[iy]ː', 'uː', 'oː', 'ɛː'],
+        repls=['æːɪ̯', 'æːʊ̯', 'əʊ̯', 'əɪ̯'],
+        description='Diphthongization of long vowels /iː~yː, uː, oː, əɪ̯/ > /æːɪ̯, æːʊ̯, əʊ̯, əɪ̯/'
+    )
+
+    # /aʊ̯, aɪ̯, yə̯/ > /æːʊ̯, æːɪ̯, əɪ̯/
+    word.sub(r'a(?=[ʊɪ]̯)', r'æː', description='/aʊ̯, aɪ̯/ > /æːʊ̯, æːɪ̯/')
+    # /iə̯, iə̯/ > /əɪ̯/
+    word.sub('[iy]ə̯', 'əɪ̯', description='/iə̯, iə̯/ > /əɪ̯/')
+
+    # Postvocalic /ʀ/ is lost, lengthens preceding vowel
+    word.multisub(
+        patterns=[rf'([{vowels}])ː?ʀ', rf'([{vowels}]̯)ʀ'],
+        repls=[r'\1ː', r'\1'],
+        description='Postvocalic /ʀ/ is lost, lengthens preceding vowel')
+
+
+    return word
+
+def toUpperGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Upper German')
+
+    
+    word.sub('w', 'ʋ')
+    
+    word.sub('ao̯', 'ou̯')
+    
+    word.sub('ʃʃ', 'ʃ')
+    
+    # Loss of voicing distinction on stops and fricatives
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'f', 's'],
+        description='Loss of voicing distinction on stops'
+    )
+    
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+    
+    return word
+
+def toBavarian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Bavarian')
+    
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+
+    # Bavarian diphthong shifts
+    word.multisub(
+        patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯'],
+        repls=['oɐ̯', 'ou̯', 'uɐ̯', 'iɐ̯'],
+        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/'
+    )
+
+    # Long high vowels become diphthongs
+    word.multisub(
+        patterns=['iː', 'uː'],
+        repls=['ai̯', 'au̯'],
+        description='Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/'
+    )
+    
+    # Boarische Sülmschnitgsez
+    # Stops become lenis following long vowels and diphthongs
+    # Stops become fortis following short vowels
+    word.multisub(
+        patterns=['(?<=[ː̯])p', '(?<=[ː̯])t', '(?<=[ː̯])k'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs'
+    ) 
+    word.multisub(
+        patterns=[rf'(?<=[{vowels}])b̥?', rf'(?<=[{vowels}])d̥?', rf'(?<=[{vowels}])ɡ̊?'],
+        repls=['p', 't', 'k'],
+        description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
+    ) 
+
+    # Postvocalic /r/ is vocalized to /ɐ~a/
+    word.multisub(
+        patterns=['ər', rf'([{vowels}][ː̯]?)r'], 
+        repls=['a', r'\1ɐ'], 
+        description='Postvocalic /ʁ/ is vocalized to /ɐ~a/')
+    
+    # /l/ > /j/ in syllable coda
+    word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')
+
+    return word
+
+def toSwissGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Swiss German')
+
+    word.sub('i[ou]̯', 'yː')
+    
+    # /k͡x~x/ > /χ/
+    word.sub('(k͡)?x+', 'χ', description='/k͡x~x/ > /χ/')
+    
+    # /ɛ/ > /æ/
+    word.sub('ɛ', 'æ') 
+
+    return word
+
+# Define regions
+UpperGerman = Region(name='Upper German')
+CentralGerman = Region(name='Central German')
+
+# Define lects
+OldHighGerman = Lect(
+    name = "Old High German",
+    ancestor = ProtoWestGermanic,
+    innovations = [toHighGerman],
+)
+
+MiddleHighGerman = Lect(
+    name = "Middle High German",
+    ancestor = OldHighGerman,
+    innovations = [toMiddleHighGerman]
+)
+
+SwissGerman = Lect(
+    name = "Swiss German",
+    ancestor = MiddleHighGerman,
+    innovations = [toUpperGerman, toSwissGerman],
+    regions = [UpperGerman]
+)
+
+Bavarian = Lect(
+    name = "Bavarian",
+    ancestor = MiddleHighGerman,
+    innovations = [toUpperGerman, toBavarian],
+    regions = [UpperGerman]
+)
+
+StandardGerman = Lect(
+    name = "Standard German",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toStandardGerman]
+)
+
+Yiddish = Lect(
+    name = "Yiddish",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toYiddish]
+)
+
+Luxembourgish = Lect(
+    name = "Luxembourgish",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
+    regions = [CentralGerman]
+)
+
+Ripuarian = Lect(
+    name = "Ripuarian",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
+    regions = [CentralGerman]
+)

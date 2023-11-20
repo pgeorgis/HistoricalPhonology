@@ -6,7 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.p
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents, sonorants
-from Romance.transforms.ItaloWesternRomance import ProtoWesternRomance, Italy
+from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance, Italy
 
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')

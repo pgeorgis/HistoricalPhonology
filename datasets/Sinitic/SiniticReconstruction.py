@@ -1,7 +1,7 @@
 import os
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.EarlySinitic import MiddleChinese
 from transforms.Min import Fuzhounese, MinBei, Hokkien, Teochew

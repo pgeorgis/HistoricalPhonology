@@ -6,8 +6,8 @@ from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents
-from Germanic.transforms.CommonGermanic import GermanicAspiration
-from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')

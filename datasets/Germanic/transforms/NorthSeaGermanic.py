@@ -6,8 +6,8 @@ from phonUtils.initPhoneData import fricatives, nasals
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants
-from Germanic.transforms.CommonGermanic import GermanicAspiration
-from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):
     word.set_stage('North Sea Germanic')

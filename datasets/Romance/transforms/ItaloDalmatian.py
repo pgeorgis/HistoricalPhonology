@@ -4,8 +4,8 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from histphon.reconstruction import Lect
-from Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
+from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
+from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
 
 def ItaloDalmatian(word, **kwargs):
     

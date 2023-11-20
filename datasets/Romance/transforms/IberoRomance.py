@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
 from histphon.reconstruction import Lect, Region
-from Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
+from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 
 def IberianRomance(word, **kwargs):
     

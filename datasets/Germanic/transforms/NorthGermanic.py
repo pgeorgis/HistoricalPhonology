@@ -7,8 +7,8 @@ from phonUtils.initPhoneData import plosives, fricatives, nasals, velar
 from phonUtils.phonTransforms import finalDevoicing
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents, sonorants
-from Germanic.transforms.CommonGermanic import GermanicAspiration
-from Germanic.transforms.EarlyGermanic import toNorthwestGermanic
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
 
 def toProtoNorse(word, pos='', regions=[], **kwargs):
     # TODO ifinstance str, convert to word obj make automatic in all transform functions

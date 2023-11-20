@@ -6,7 +6,7 @@ from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
-from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')

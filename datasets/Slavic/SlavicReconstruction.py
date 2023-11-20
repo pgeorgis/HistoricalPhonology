@@ -1,11 +1,11 @@
 import os
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from Slavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
-from Slavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
-from Slavic.transforms.SouthSlavic import Slovenian, Croatian, Macedonian, Bulgarian
+from datasets.Slavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
+from datasets.Slavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
+from datasets.Slavic.transforms.SouthSlavic import Slovenian, Croatian, Macedonian, Bulgarian
 
 lang_functions = {
     'Czech':Czech,

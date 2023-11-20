@@ -3,11 +3,11 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 #from HistoricalPhonology.reconstruction import Reflex
-from HistoricalPhonology.phonUtils.initPhoneData import fricatives, nasals
-from HistoricalPhonology.phonUtils.phonTransforms import finalDevoicing, degeminate
-from HistoricalPhonology.reconstruction import Lect, Region
-from HistoricalPhonology.Germanic.transforms.CommonGermanic import vowels, consonants, GermanicAspiration
-from HistoricalPhonology.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from phonUtils.initPhoneData import fricatives, nasals
+from phonUtils.phonTransforms import finalDevoicing, degeminate
+from histphon.reconstruction import Lect, Region
+from Germanic.transforms.CommonGermanic import vowels, consonants, GermanicAspiration
+from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toIngvaeonic(word, pos='', regions=[], **kwargs):
     word.set_stage('North Sea Germanic')

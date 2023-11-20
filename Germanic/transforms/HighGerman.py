@@ -1,13 +1,13 @@
 import os
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 #from HistoricalPhonology.reconstruction import Reflex
-from HistoricalPhonology.phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
-from HistoricalPhonology.phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
-from HistoricalPhonology.reconstruction import Lect, Region
-from HistoricalPhonology.Germanic.transforms.CommonGermanic import vowels, consonants, obstruents, GermanicAspiration
-from HistoricalPhonology.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
+from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
+from histphon.reconstruction import Lect, Region
+from Germanic.transforms.CommonGermanic import vowels, consonants, obstruents, GermanicAspiration
+from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')

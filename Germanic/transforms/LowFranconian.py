@@ -1,13 +1,13 @@
 import os
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 #from HistoricalPhonology.reconstruction import Reflex
-from HistoricalPhonology.phonUtils.initPhoneData import nasals, liquids
-from HistoricalPhonology.phonUtils.phonTransforms import finalDevoicing, degeminate
-from HistoricalPhonology.reconstruction import Lect
-from HistoricalPhonology.Germanic.transforms.CommonGermanic import vowels, consonants, obstruents
-from HistoricalPhonology.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from phonUtils.initPhoneData import nasals, liquids
+from phonUtils.phonTransforms import finalDevoicing, degeminate
+from histphon.reconstruction import Lect
+from Germanic.transforms.CommonGermanic import vowels, consonants, obstruents
+from Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')

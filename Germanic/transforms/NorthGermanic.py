@@ -2,13 +2,13 @@ import os
 import re
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 #from HistoricalPhonology.reconstruction import Reflex
-from HistoricalPhonology.phonUtils.initPhoneData import plosives, fricatives, nasals, velar
-from HistoricalPhonology.phonUtils.phonTransforms import finalDevoicing
-from HistoricalPhonology.reconstruction import Lect, Region
-from HistoricalPhonology.Germanic.transforms.CommonGermanic import vowels, consonants, obstruents , sonorants, GermanicAspiration
-from HistoricalPhonology.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
+from phonUtils.initPhoneData import plosives, fricatives, nasals, velar
+from phonUtils.phonTransforms import finalDevoicing
+from histphon.reconstruction import Lect, Region
+from Germanic.transforms.CommonGermanic import vowels, consonants, obstruents , sonorants, GermanicAspiration
+from Germanic.transforms.EarlyGermanic import toNorthwestGermanic
 
 def toProtoNorse(word, pos='', regions=[], **kwargs):
     # TODO ifinstance str, convert to word obj make automatic in all transform functions

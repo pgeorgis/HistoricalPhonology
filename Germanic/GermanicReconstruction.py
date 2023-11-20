@@ -3,8 +3,8 @@ import os
 import re
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
-from HistoricalPhonology.test_reconstruction import ReconstructionFile, test_forms
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
+from histphon.test_reconstruction import ReconstructionFile, test_forms
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
 from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, LowSaxon 
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 

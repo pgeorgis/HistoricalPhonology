@@ -2,8 +2,8 @@ import os
 import re
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from HistoricalPhonology.phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, nasals
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, nasals
 
 # Designate some sound class strings for reference in regexes
 consonants = ''.join(consonants)

@@ -1,3 +1,4 @@
+import argparse
 from collections import defaultdict
 import re
 import os
@@ -172,3 +173,16 @@ def test_forms(langs,
         if log != None:
             with open(log, 'w') as f:
                 f.write(s)
+
+def parse_args(default_file, default_ancestor):
+    parser = argparse.ArgumentParser()
+    parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-f','--file', default=default_file, help='Reconstruction input file')
+    parser.add_argument('-a','--ancestor', default=default_ancestor, help='Ancestral variety')
+    parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.set_defaults(warn_unused=False)
+    args = parser.parse_args()
+    return args

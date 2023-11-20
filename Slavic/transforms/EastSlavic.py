@@ -1,0 +1,382 @@
+import os
+import re
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from phonUtils.phonTransforms import devoice_dict, finalDevoicing, shiftStress
+from histphon.reconstruction import Lect, Region
+from transforms.CommonSlavic import CommonSlavic, NorthSlavic, TransformYers, RegressivePalatalizationAssimilation
+
+def toEastSlavic(word, regions=[], **kwargs):
+    word.set_stage('East Slavic')
+
+    # /ɲ, ʎ/ merged with /nʲ, lʲ/
+    word.multisub(
+        patterns=['ɲ', 'ʎ'],
+        repls=['nʲ', 'lʲ'],
+        description='Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/'
+    )
+
+    # Pitch accent becomes stress accent
+    word.sub(r'(.)([̃̆])?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+
+    # Loss of vowel length, becomes stress in unaccented words (unsure)
+    if word.accent == 'UNACCENTED':
+        word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː(?!.*ˈ)', r'ˈ\1ː', description='Long vowels acquire stress in unaccented words')
+
+    word.sub('ː', '', description='Loss of vowel length')
+
+    # Simplification of some word-final clusters
+    word.set_rule(
+        patterns=[r'[pbtdkɡ]ʲ?(mʲ?)$'], 
+        repls=[r'\1'], 
+        priority=0, 
+        description='Simplification of some word-final clusters')
+
+    # Fleeting vowel epenthesis to resolve illegal sequences 
+    word.set_rule(
+        patterns=[r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'],
+        repls=[r'\2\3ˈo\6'],
+        immediate=True,
+        priority=1,
+        description='Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/'
+    )
+
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation, 
+        immediate=False, 
+        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
+        priority=2,
+        id='regressive palatalization assimilation',
+        description='Regressive palatalization assimilation'
+    )
+
+    # Pleophony: (R = /r/ or /l/)
+    # CoRC > CoRoC
+    # CeRC > CeReC
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC > CoroC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC > CerʲeC')
+    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC > ColoC')
+
+    # Palatal assibilation
+    word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
+
+    # Loss of weak yers /ĭ, ŭ/
+    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ > ∅')
+
+    # Unaccented words without stress get stress accent on penultimate syllable (unsure)
+    if not re.search('ˈ', word.form):
+        word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
+
+    # Diphthongs with strong yers /ĭj, ŭj/ > /ij/
+    word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/')
+
+    # Strong yers /ĭ, ŭ/ > /e, o/
+    # type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_front='e', strong_back='o', type='ALL', description='Strong yers /ĭ, ŭ/ > /e, o/')
+
+    # Vowel denasalization
+    word.sub('[eɛ]̃', 'æ', description='Vowel denasalization: /ẽ/ > /æ/')
+    word.sub('õ', 'u', description='Vowel denasalization: /õ/ > /u/')
+
+    # Word-initial /ɛ/ (reflex of CS <ě>) > /jɛ/
+    word.sub(r'^(ˈ?)ɛ', r'j\1ɛ', description='Word-initial /ɛ/ (reflex of CS <ě>) > /jɛ/')
+
+    # /ɛ/ (reflex of CS <ě>) > /a/ after postalveolar sibilants
+    word.sub(r'(?<=[ʃʒ])(ˈ?)ɛ', r'\1a', description='/ɛ/ (reflex of CS <ě>) > /a/ after postalveolar sibilants')
+
+    # Non-palatalized /l/ > /ɫ/
+    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ > /ɫ/')
+
+    # /tl, dl/ > /l/
+    word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ > /l/')
+
+    # /kʲ, ɡʲ/ > /ʦ, ʣ/, then /ʣ/ merges with /z/
+    word.sub('kʲ', 'ʦ')
+    word.sub('ɡʲ', 'ʣ')
+    word.sub('ʣ', 'z')
+
+    # Word-initial /je/ > /o/
+    word.sub(r'^j(ˈ?)[ɛe]', r'\1o', description='Word-initial /je/ > /o/')
+
+    return word
+
+def toRussian(word, **kwargs):
+
+    # Northeast Slavic sound changes, shared with Belarusian
+    word = toNESlavic(word)
+    
+    word.set_stage('Russian')
+
+    # /ɛ/ (reflex of CS <ě>) > /e/
+    word.sub('ɛ', 'e', description='/ɛ/ (reflex of CS <ě>) > /e/')
+
+    # /ʧ/ becomes soft /ʨ/
+    word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
+
+    # /s(ʲ)ʨ/ > /ɕː/
+    word.sub('sʲ?ʨ', 'ɕː', description='/s(ʲ)ʨ/ > /ɕː/')
+
+    # /æ/ backed to /a/ if not surrounded by palatals on both sides
+    word.set_rule(
+        patterns=[r'([^ʲjɕʨˈ(ɕː)])ˈæ', r'ˈæ(?![jɕʨ]|.ʲ)'],
+        repls=[r'\1ˈa', 'ˈa'],
+        description='/æ/ backed to /a/ if not surrounded by palatals on both sides'
+    )
+
+    # Unstressed vowel reduction
+    word.multisub(
+        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e(?!$)', '(?<![ˈjʲ])[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        repls=['ɪ', 'ɪ', 'ə', 'ʊ', 'ɐ'],
+        description='Unstressed vowel reduction'
+    )
+
+    return word
+
+def toRuthenian(word, **kwargs):
+    word.set_stage('Ruthenian')
+
+    # Final /e/ raises if preceding syllable has /i/ or /ɨ/
+    word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable has /i/ or /ɨ/')
+
+    # /ɡ/ > /ɣ/, except in cluster /zɡ/
+    word.sub('(?<!z)ɡ', 'ɣ', description='Lenition: /ɡ/ > /ɣ/')
+
+    # /v/ epenthesis word initially before stressed /o, u/
+    word.sub('^(?=ˈ[ou])', 'v', description='/v/ epenthesis word initially before stressed /o, u/')
+
+    # /ɫ/ > /w/ in syllable coda, but not word finally
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)ɫ(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in syllable coda')
+
+    # /v/ > /w/ in syllable coda
+    word.sub_syl(r'([aɐeɛəiɪoɔuʊ].*)vʲ?', r'\1w', syl_type='CLOSED', description='/v/ > /w/ in syllable coda')
+
+    # /ʨ/ > /ʧ/
+    word.sub('ʨ', 'ʧ')
+
+    # Ruthenian: sibilants also become palatalized regressively
+    # TODO : would be better to directly modify existing regressive palatalization assimilation rule
+    word.set_rule(patterns=[r'([ʦʣszʃʒ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Sibilants also become palatalized regressively')
+
+    return word
+
+def toNESlavic(word): # RU + BE
+    word.set_stage('Northeast Slavic')
+
+    # Final obstruent devoicing
+    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
+    
+    # /ʃ, ʒ/ harden to /ʂ, ʐ/
+    word.multisub(
+        patterns=['ʃʲ?', 'ʒʲ?'],
+        repls=['ʂ', 'ʐ'],
+        description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
+    )
+
+    # /ʦʲ/ > /ʦ/ (unsure)
+    word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
+
+    # /i, e/ > /ɨ, ɛ/ after non-palatal consonants
+    word.set_rule(
+        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe'],
+        repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ'],
+        description='/i, e/ > /ɨ, ɛ/ after non-palatal consonants'
+    )
+
+    # Stressed /o/ > /ɵ/ after palatal consonants
+    word.set_rule(
+        patterns=['(?<=[ɲʎʨʲɕj])ˈo'],
+        repls=['ˈɵ'],
+        description='/o/ > /ɵ/ after palatal consonants'
+    )
+
+    # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
+    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/')
+
+    # Velars  become palatalized before /i~ɨ/, causes /ɨ/ > /i/
+    word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
+
+    # Loss of final /i/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub(r'([tʧ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
+
+    return word
+
+def toBelarusian(word, **kwargs):
+
+    # Northeast Slavic sound changes, shared with Russian
+    word = toNESlavic(word)
+
+    word.set_stage('Belarusian')
+
+    # Stressed /e/ after palatals/soft consonants (<ш>, <ж> were still soft when this occurred) and before a hard consonant changes to /o/
+    # (shared with Russian)
+    word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/')
+
+    # /ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere
+    word.multisub(
+        patterns=['ˈɛ', '(?<!ˈ)ʲɛ'], 
+        repls=['ˈe', 'ʲa'], 
+        description='/ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere'
+    )
+
+    # Palatal assibilation
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
+    )
+
+    # /ɣ/ > /ʁ/
+    #word.sub('ɣ(?!ʲ)', 'ʁ')
+    #word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ > /ɣʲ/')
+    
+    # Palatalization lost on labials word finally
+    word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
+    # Palatalization lost on /r/
+    word.modify_rule(id='palatalization', add_exceptions=['rʲ'])
+    word.sub('rʲ', 'r', description='Palatalization lost on /r/')
+
+    # Loss of /j/ word-finally (only after /i~ɨ/?)
+    word.sub(r'([ɨi])j$', r'\1', description='Loss of /j/ word-finally')
+
+    # Central and low-central vowels /ə, ɐ/ vowels merged with /a/
+    # after palatalized consonants, this only happens pre-tonically
+    word.set_rule(
+        patterns=['(?<![ʲˈ])[oɔeɛ]', 'ʲ[oɔeɛ](?=.*ˈ)'],
+        repls=['a', 'ʲa'],
+        description='Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/'
+    )
+
+    # Stressed /a/ > /æ/ after palatal consonants in stressed or pretonic syllabics
+    word.set_rule(
+        patterns=[r'(?<=[ɲʎʨʲɕj])ˈa', '(?<=[ɲʎʨʲɕj])a(?=.*ˈ)'], 
+        repls=['ˈæ', 'æ'], 
+        description='/a/ > /æ/ after palatal consonants'
+    )
+
+    # /a/ raises to /ʌ/ in /aCVCˈV/ > /ʌCVCˈV/ sequences
+    word.set_rule(patterns=[r'a(?=(([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)([aæɑɐeɛəiɨɪoɔuʊʉ])([^ˈaæɑɐeɛəiɨɪoɔuʊʉ]*)*)ˈ)'], repls=[r'ʌ'], description='/a/ raises to /ʌ/ ')
+
+    return word
+
+def toUkrainian(word, **kwargs):
+    word.set_stage('Ukrainian')
+    
+    # End of automatic palatalization before front vowels except /i/
+    word.end_rule('palatalization')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
+    word.end_rule('regressive palatalization assimilation')
+    word.end_rule('Ruthenian regressive palatalization assimilation')
+
+    # Voiced sounds no longer assimilate to voiceless sounds, i.e. C[+voice]C[-voice] > C[+voice]C[-voice] (stays unchanged)
+    # whereas earlier it would have been C[-voice]C[-voice], as in the rest of Slavic
+    # the opposite still occurs, i.e. C[-voice][+voice] > C[+voice]C[+voice]
+    word.modify_rule(id='regressive voicing assimilation', add_exceptions=['[ptkʦʧʨfsʃɕx]ʲ?[ptkʦʧʨfsʃɕx]'])
+    for voiced, voiceless in devoice_dict.items():
+        if re.search(fr'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])', word.form):
+            word.if_inhistory(
+                hist_patterns=[rf'{voiced}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
+                patterns=[rf'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
+                repls=[f'{voiced}'],
+                description='Underlyingly voiced obstruents no longer regressively assimilate in voice'
+                )
+    
+    # /i/ merged with /ɪ/, causing preceding palatalization to be lost
+    word.sub(r'ʲ(ˈ)?i', r'\1ɪ', description='/i/ merged with /ɪ/')
+
+    # Undo some palatalization assimilation
+    word.sub(r'sʲ([tn])ʲ', r's\1ʲ', description='Reversal of palatalization assimilation')
+
+    # /ʦʲ/ hardens to /ʦ/ before other consonants (unsure)
+    word.sub('ʦʲ(?=[^aeɛioɔuỹˈ])', 'ʦ', description='/ʦʲ/ hardens to /ʦ/ before other consonants')
+
+    # /ɛ/ (reflex of CS <ě>) > /i/
+    # > /ji/ word initially
+    # > /a/ after postalveolar sibilants
+    # /ɛ/ (reflex of CS <ě>) > /e/
+    word.sub('ɛ', 'i', description='/ɛ/ (reflex of CS <ě>) > /i/')
+
+    # /e, o/ > /i/ in closed syllables
+    word.sub_syl(r'(ˈ?)[eo]', r'\1i', syl_type='CLOSED', illegal_coda=['b'], description='/e, o/ > /i/ in closed syllables') 
+
+    # /ɨ/ > /ɪ/ (unsure)
+    word.sub('ɨ', 'ɪ')
+
+    # /ɣ/ > /ɦ/
+    word.sub('ɣ', 'ɦ')
+
+    # /v, w/ merged as /ʋ~w~ʍ/
+    word.multisub(
+        patterns=['v(?=ˈ?[ɔou])', 'v', 'w(?!ˈ?[ɔou])', 'ʋ(?=[ptksʃx])', 'ʋ$'],
+        repls=['w', 'ʋ', 'ʋ', 'ʍ', 'w'],
+        description='/v, w/ merged as /ʋ~w~ʍ/'
+    )
+
+    # Palatalized labials /Bʲ/ > /Bj/
+    # except before /i/
+    word.sub(r'(?<=[pbʋm])ʲ(?!ˈ?i|$)', 'j', description='Palatalized labials /Bʲ/ > /Bj/')
+    word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
+
+    # Loss of palatalization before /e/
+    word.sub(r'ʲ(ˈ)?[eɛ]', r'\1ɛ', description='Loss of palatalization before /e/')
+
+    # Palatalization lost on /r/ word finally
+    word.sub('rʲ$', 'r', description='Palatalization lost on /r/')
+
+    # /o/ > /ɔ/
+    word.sub('o', 'ɔ')
+
+    # Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+    word.multisub(
+        patterns=['ˈ[aæ]', '(?<!ˈ)[aæ]'],
+        repls=['ˈɑ', 'ɐ'],
+        description='Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/'
+    )
+
+    # Unstressed /ɪ, u/ > /e, ʊ/
+    # /ɪ/ > /e/ only in post-tonic position
+    word.multisub(
+        patterns=['(ˈ.+)ɪ', '(?<!ˈ)u'],
+        repls=[r'\1e', 'ʊ'],
+        description='Unstressed /ɪ, u/ > /e, ʊ/'
+    )
+
+    return word
+
+NortheastSlavic = Region(name = 'Northeast Slavic', macroregion=NorthSlavic)
+
+ProtoEastSlavic = Lect(
+    name = "Proto-East Slavic",
+    ancestor = CommonSlavic,
+    innovations = [toEastSlavic],
+    regions = [NorthSlavic]
+)
+
+Russian = Lect(
+    name = "Russian",
+    ancestor = ProtoEastSlavic,
+    innovations = [toRussian],
+    regions = [NortheastSlavic]
+)
+
+Ruthenian = Lect(
+    name = "Ruthenian",
+    ancestor = ProtoEastSlavic,
+    innovations = [toRuthenian],
+)
+
+Belarusian = Lect(
+    name = "Belarusian",
+    ancestor = Ruthenian,
+    innovations = [toBelarusian],
+    regions = [NortheastSlavic]
+)
+
+Ukrainian = Lect(
+    name = "Ukrainian",
+    ancestor = Ruthenian,
+    innovations = [toUkrainian],
+    regions = [NorthSlavic]
+)

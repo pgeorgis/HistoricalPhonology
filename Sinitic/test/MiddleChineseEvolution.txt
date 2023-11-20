@@ -1,7 +1,7 @@
-Middle Chinese: 57.1% [92/161] (average 3.8 changes)
+Middle Chinese: 56.5% [96/170] (average 3.7 changes)
 
-Middle Chinese phones: 54 consonants, 14 vowels
-Consonants: b, bˠ, d, h, hˠ, k, kʰ, kʰˠ, kˠ, k̚, l, lˠ, m, mˠ, n, p, pʰ, pʰˠ, pˠ, p̚, s, sˠ, t, tʰ, t̚, w, ŋ, ŋˠ, ȵ, ɕ, ɕˠ, ɖ, ɖˠ, ɡ, ɡˠ, ɦ, ɦˠ, ɳ, ʃ, ʃˠ, ʈ, ʑ, ʔ, ʔˠ, ʣ, ʤ, ʥ, ʦ, ʦʰ, ʨ, ʨʰ, ˥˩, ˦, ˧˥
+Middle Chinese phones: 55 consonants, 14 vowels
+Consonants: b, bˠ, d, h, hˠ, k, kʰ, kʰˠ, kˠ, k̚, l, lˠ, m, mˠ, n, p, pʰ, pʰˠ, pˠ, p̚, s, sˠ, t, tʰ, t̚, w, ŋ, ŋˠ, ȵ, ɕ, ɕˠ, ɖ, ɖˠ, ɡ, ɡˠ, ɦ, ɦˠ, ɳ, ʃ, ʃˠ, ʈ, ʈˠ, ʑ, ʔ, ʔˠ, ʣ, ʤ, ʥ, ʦ, ʦʰ, ʨ, ʨʰ, ˥˩, ˦, ˧˥
 Vowels: a, e, i, o, u, æ, ɐ, ɑ, ə, ɛ, ɨ, ɪ, ʉ, ʌ
 
 "ORIGIN": /pɯːnʔ/ <本>
@@ -78,6 +78,15 @@ sʰɑɡs > ʦʰɑɡs	/sʰ/ > /ʦʰ/
 ʦʰɑɡ˥˩ > ʦʰɑk˥˩	Final obstruent devoicing
 ʦʰɑk˥˩ > ʦʰɑk̚˥˩	Stops in syllable coda are unreleased
 ʦʰɑk̚˥˩		Final form
+
+"AND": /njɯ/ <而>
+	>Middle Chinese: */ȵjɨu˦/ - /ȵɨ/ <而>
+njɯ		Etymon
+STAGE 1: MIDDLE CHINESE
+njɯ > njɨu	Short /ɯ, u/ > /ɨu~iɪ/
+njɨu > ȵjɨu	/n, ŋ/ > /ȵ/ before /i/
+ȵjɨu > ȵjɨu˦	Non-checked syllables acquire level tone
+ȵjɨu˦		Final form
 
 "LAW": /pqab/ <法>
 	>Middle Chinese: */pʉɐp̚/ - /pɨɐp̚/ <法>
@@ -174,6 +183,14 @@ STAGE 1: MIDDLE CHINESE
 ɦos > ɦɨos	/o/ > /ɨo/
 ɦɨos > ɦɨo˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ɦɨo˥˩		Final form
+
+"BITTER": /kʰaːʔ/ <苦>
+	>Middle Chinese: */kʰa˧˥/ - /kʰuo˧˥/ <苦>
+kʰaːʔ		Etymon
+STAGE 1: MIDDLE CHINESE
+kʰaːʔ > kʰaʔ	/aː/ > /a/
+kʰaʔ > kʰa˧˥	Syllables ending in /ʔ/ acquire rising tone
+kʰa˧˥		Final form
 
 "FAST": /kʰʷraːds/ <快>
 	>Middle Chinese: */kʰˠwɑi˥˩/ - /kʰˠuai˥˩/ <快>
@@ -493,6 +510,16 @@ l̥ʰɑŋ > tʰɑŋ	/l̥/ > /t/
 tʰɑŋ > tʰɑŋ˦	Non-checked syllables acquire level tone
 tʰɑŋ˦		Final form
 
+"OUT": /ŋʷaːds/ <外>
+	>Middle Chinese: */ŋwɑi˥˩/ - /ŋuɑi˥˩/ <外>
+ŋʷaːds		Etymon
+STAGE 1: MIDDLE CHINESE
+ŋʷaːds > ŋwaːds	Labialization becomes labial glide
+ŋwaːds > ŋwɑds	/aː/ > /ɑ/
+ŋwɑds > ŋwɑis	Cluster reduction
+ŋwɑis > ŋwɑi˥˩	Syllables ending in /s/ acquire departing (falling) tone
+ŋwɑi˥˩		Final form
+
 "EVENING": /monʔ/ <晚>
 	>Middle Chinese: */mɨon˧˥/ - /mʉɐn˧˥/ <晚>
 monʔ		Etymon
@@ -626,6 +653,16 @@ tiɪu > ʨiɪu	/k, t/ > /ʨ/ before /i/
 ʨiɪu > ʨiɪu˦	Non-checked syllables acquire level tone
 ʨiɪu˦		Final form
 
+"TABLE": /rteːwɢ/ <桌>
+	>Middle Chinese: */ltewɦ˦/ - /ʈˠʌk̚/ <桌>
+rteːwɢ		Etymon
+STAGE 1: MIDDLE CHINESE
+rteːwɢ > rteːwɦ	/ɢ, ɢʷ/ > /ɦ/
+rteːwɦ > lteːwɦ	/r/ > /l/
+lteːwɦ > ltewɦ	/eː/ > /e/
+ltewɦ > ltewɦ˦	Non-checked syllables acquire level tone
+ltewɦ˦		Final form
+
 "CHILD": /ʔslɯʔ/ <子>
 	>Middle Chinese: */ʦɨu˧˥/ - /ʦɨ˧˥/ <子>
 ʔslɯʔ		Etymon
@@ -635,6 +672,15 @@ STAGE 1: MIDDLE CHINESE
 ʔsɨuʔ > ʦɨuʔ	/ʔs/ > /ʦ/
 ʦɨuʔ > ʦɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
 ʦɨu˧˥		Final form
+
+"CHARACTER": /zlɯs/ <字>
+	>Middle Chinese: */zɨu˥˩/ - /ʣɨ˥˩/ <字>
+zlɯs		Etymon
+STAGE 1: MIDDLE CHINESE
+zlɯs > zlɨus	Short /ɯ, u/ > /ɨu~iɪ/
+zlɨus > zɨus	Cluster reduction
+zɨus > zɨu˥˩	Syllables ending in /s/ acquire departing (falling) tone
+zɨu˥˩		Final form
 
 "MAKE": /ʔsaːɡs/ <作>
 	>Middle Chinese: */ʦɑk̚˥˩/ - /ʦuo˥˩~ʦɑk̚/ <作~作>
@@ -657,6 +703,26 @@ qɯːds > ʔɯːds	/q/ > /ʔ~h/
 ʔəis > ʔʌis	/ə/ raises to /ʌ/ before /i~j/
 ʔʌis > ʔʌi˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ʔʌi˥˩		Final form
+
+"PEACE": /qaːn/ <安>
+	>Middle Chinese: /ʔɑn˦/ <安> (3 changes)
+qaːn		Etymon
+STAGE 1: MIDDLE CHINESE
+qaːn > ʔaːn	/q/ > /ʔ~h/
+ʔaːn > ʔɑn	/aː/ > /ɑ/
+ʔɑn > ʔɑn˦	Non-checked syllables acquire level tone
+ʔɑn˦		Final form
+
+"EIGHT": /preːd/ <八>
+	>Middle Chinese: /pˠɛt̚/ <八> (5 changes)
+preːd		Etymon
+STAGE 1: MIDDLE CHINESE
+preːd > pˠeːd	/Cr/ initial sequence becomes velarized /Cˠ/
+pˠeːd > pˠeːt	Final obstruent devoicing
+pˠeːt > pˠeːt̚	Stops in syllable coda are unreleased
+pˠeːt̚ > pˠet̚	/eː/ > /e/
+pˠet̚ > pˠɛt̚	/e/ > /ɛ/ after velarized consonants
+pˠɛt̚		Final form
 
 "HUNDRED": /praːɡ/ <百>
 	>Middle Chinese: /pˠæk̚/ <百> (4 changes)
@@ -1038,6 +1104,14 @@ kˠɯm > kˠiɪm	Short /ɯ, u/ > /ɨu~iɪ/
 kˠiɪm > kˠiɪm˦	Non-checked syllables acquire level tone
 kˠiɪm˦		Final form
 
+"NINE": /kuʔ/ <九>
+	>Middle Chinese: /kɨu˧˥/ <九> (2 changes)
+kuʔ		Etymon
+STAGE 1: MIDDLE CHINESE
+kuʔ > kɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
+kɨuʔ > kɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
+kɨu˧˥		Final form
+
 "DECIDE": /kʷeːd/ <決>
 	>Middle Chinese: /kwet̚/ <決> (4 changes)
 kʷeːd		Etymon
@@ -1063,6 +1137,16 @@ STAGE 1: MIDDLE CHINESE
 kʰaːns > kʰɑns	/aː/ > /ɑ/
 kʰɑns > kʰɑn˥˩	Syllables ending in /s/ acquire departing (falling) tone
 kʰɑn˥˩		Final form
+
+"GUEST": /kʰraːɡ/ <客>
+	>Middle Chinese: /kʰˠæk̚/ <客> (4 changes)
+kʰraːɡ		Etymon
+STAGE 1: MIDDLE CHINESE
+kʰraːɡ > kʰˠaːɡ	/Cr/ initial sequence becomes velarized /Cˠ/
+kʰˠaːɡ > kʰˠaːk	Final obstruent devoicing
+kʰˠaːk > kʰˠaːk̚	Stops in syllable coda are unreleased
+kʰˠaːk̚ > kʰˠæk̚	/aː/ > /æ/ between velar(ized) consonants
+kʰˠæk̚		Final form
 
 "MOUTH": /kʰoːʔ/ <口>
 	>Middle Chinese: /kʰəu˧˥/ <口> (2 changes)
@@ -1325,14 +1409,6 @@ STAGE 1: MIDDLE CHINESE
 ɦʉɐŋ > ɦʉɐŋ˦	Non-checked syllables acquire level tone
 ɦʉɐŋ˦		Final form
 
-"ASK": /mɯns/ <問>
-	>Middle Chinese: /mɨun˥˩/ <問> (2 changes)
-mɯns		Etymon
-STAGE 1: MIDDLE CHINESE
-mɯns > mɨuns	Short /ɯ, u/ > /ɨu~iɪ/
-mɨuns > mɨun˥˩	Syllables ending in /s/ acquire departing (falling) tone
-mɨun˥˩		Final form
-
 "SCRIPT": /mɯn/ <文>
 	>Middle Chinese: /mɨun˦/ <文> (2 changes)
 mɯn		Etymon
@@ -1340,6 +1416,14 @@ STAGE 1: MIDDLE CHINESE
 mɯn > mɨun	Short /ɯ, u/ > /ɨu~iɪ/
 mɨun > mɨun˦	Non-checked syllables acquire level tone
 mɨun˦		Final form
+
+"ASK": /mɯns/ <問>
+	>Middle Chinese: /mɨun˥˩/ <問> (2 changes)
+mɯns		Etymon
+STAGE 1: MIDDLE CHINESE
+mɯns > mɨuns	Short /ɯ, u/ > /ɨu~iɪ/
+mɨuns > mɨun˥˩	Syllables ending in /s/ acquire departing (falling) tone
+mɨun˥˩		Final form
 
 "I": /ŋaːlʔ/ <我>
 	>Middle Chinese: /ŋɑ˧˥/ <我> (3 changes)

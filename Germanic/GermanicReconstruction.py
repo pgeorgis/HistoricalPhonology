@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
-from histphon.test_reconstruction import ReconstructionFile, test_forms, parse_args
+from histphon.test_reconstruction import ReconstructionFile, test_forms, parse_args, get_langs, derive_forms
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
 from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, LowSaxon 
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
@@ -38,33 +38,11 @@ if __name__ == "__main__":
         'Swiss German':SwissGerman,
     }
 
-    # Reconstruct all available languages by default
-    if args.langs is None:
-        langs = list(lang_functions.keys())
-    else:
-        langs = args.langs
-
     if args.words is not None:
-        for word in args.words:
-            for lang in langs:
-                s = ''
-                func = lang_functions[lang].reflex
-                if type(func) == tuple:
-                    func, kwargs = func
-                else:
-                    kwargs = {}
-                reflex = func(word, **kwargs)
-                l1 = f'{args.ancestor} /{word}/' 
-                l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
-                s += '\n\n' + l1 + '\n' + l2
-                changes = reflex.trace_changes()
-                s += '\n' + changes
-                print(s)
-            print('\n')
-        exit()
-
+        derive_forms(args, lang_functions)
 
     if 'test' in args.do:
+        langs = get_langs(args, lang_functions)
         reconstruction_file = ReconstructionFile(args.file, args.ancestor, sep=args.sep)
         test_data = reconstruction_file.content
 

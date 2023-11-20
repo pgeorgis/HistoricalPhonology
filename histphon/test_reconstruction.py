@@ -186,3 +186,29 @@ def parse_args(default_file, default_ancestor):
     parser.set_defaults(warn_unused=False)
     args = parser.parse_args()
     return args
+
+def get_langs(args, lang_functions):
+    if args.langs is None:
+        return list(lang_functions.keys())
+    else:
+        return args.langs
+
+def derive_forms(args, lang_functions):
+    langs = get_langs(args, lang_functions)
+    for word in args.words:
+        for lang in langs:
+            s = ''
+            func = lang_functions[lang].reflex
+            if type(func) == tuple:
+                func, kwargs = func
+            else:
+                kwargs = {}
+            reflex = func(word, **kwargs)
+            l1 = f'{args.ancestor} /{word}/' 
+            l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
+            s += '\n\n' + l1 + '\n' + l2
+            changes = reflex.trace_changes()
+            s += '\n' + changes
+            print(s)
+        print('\n')
+    exit()

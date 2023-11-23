@@ -1,8 +1,8 @@
-Old English: 43.1% [100/232] (average 4.3 changes)
+Old English: 43.0% [101/235] (average 4.3 changes)
 
-Old English phones: 32 consonants, 28 vowels
-Consonants: b, d, f, h, j, k, l, l̥, m, n, nː, n̩, p, r, r̥, s, t, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʍ, ʤ, ʧ, θ
-Vowels: a, e, eo̯, i, iː, o, u, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː
+Old English phones: 31 consonants, 29 vowels
+Consonants: b, d, f, h, j, k, l, l̥, m, n, n̩, p, r, r̥, s, t, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʍ, ʤ, ʧ, θ
+Vowels: a, e, eo̯, i, iː, o, u, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː, ˈɛ
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
 	>Old English: */dˈæːɑ̯deleʧ/ - /dˈæːɑ̯dliːʧ/ <dēadlīċ>
@@ -309,6 +309,16 @@ drˈiy̯ji > drˈiːy̯ji	Stressed diphthongs lengthen in open syllables or when
 STAGE 3: LATE OLD ENGLISH
 drˈiːy̯ji > drˈiːy̯je	Unstressed vowel reduction
 drˈiːy̯je		Final form
+
+"dream": /drˈɑu̯mijɑnɑ̃/ <draumijaną>
+	>Old English: */drˈæɑ̯mjɑn/ - /drˈiːy̯mɑn/ <drīeman>
+drˈɑu̯mijɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+drˈɑu̯mijɑnɑ̃ > drˈɑu̯mijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+drˈɑu̯mijɑn > drˈɑu̯mjɑn	/ij/ > /iː~j/
+STAGE 2: OLD ENGLISH
+drˈɑu̯mjɑn > drˈæɑ̯mjɑn	Diphthong height harmonization
+drˈæɑ̯mjɑn		Final form
 
 "daughter": /dˈuxtɛːr/ <duhtēr>
 	>Old English: */dˈoxter/ - /dˈoxtor/ <dohtor>
@@ -944,10 +954,16 @@ STAGE 4: LATE OLD ENGLISH
 mˈeçti > mˈeçte	Unstressed vowel reduction
 mˈeçte		Final form
 
-"man": /mˈɑnn/ <mann->
-	>Old English: */mˈɑnn/ - /mˈɑnː/ <mann>
-mˈɑnn		Etymon
-mˈɑnn		Final form
+"men": /mˈɑnniz/ <manniz>
+	>Old English: */mˈinne/ - /mˈɛnn/ <menn>
+mˈɑnniz		Etymon
+STAGE 1: WEST GERMANIC
+mˈɑnniz > mˈɑnni	Loss of word final /-(i)z/ suffix
+STAGE 2: NORTH SEA GERMANIC
+mˈɑnni > mˈinni	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 3: LATE OLD ENGLISH
+mˈinni > mˈinne	Unstressed vowel reduction
+mˈinne		Final form
 
 "sea": /mˈɑri/ <mari>
 	>Old English: */mˈeːo̯re/ - /mˈere/ <mere>
@@ -1002,6 +1018,19 @@ mˈɔːðɛr > mˈɔːdɛr	/ð/ > /d/
 STAGE 3: LATE OLD ENGLISH
 mˈɔːdɛr > mˈɔːder	Unstressed vowel reduction
 mˈɔːder		Final form
+
+"mice": /mˈuːsiz/ <mūsiz>
+	>Old English: */mˈyːze/ - /mˈyːs/ <mȳs>
+mˈuːsiz		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
+STAGE 2: NORTH SEA GERMANIC
+mˈuːsi > mˈyːsi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 3: OLD ENGLISH
+mˈyːsi > mˈyːzi	Intervocalic /s/ > /z/
+STAGE 4: LATE OLD ENGLISH
+mˈyːzi > mˈyːze	Unstressed vowel reduction
+mˈyːze		Final form
 
 "night": /nˈɑxts/ <nahts>
 	>Old English: */nˈæçt/ - /nˈiçt/ <niht>
@@ -2166,6 +2195,11 @@ lˈæːɑ̯f		Final form
 	>Old English: /lˈuːs/ <lūs> (0 changes)
 lˈuːs		Etymon
 lˈuːs		Final form
+
+"man": /mˈɑnn/ <mann->
+	>Old English: /mˈɑnn/ <mann> (0 changes)
+mˈɑnn		Etymon
+mˈɑnn		Final form
 
 "mouth": /mˈunθɑz/ <munþaz>
 	>Old English: /mˈuːθ/ <mūþ> (4 changes)

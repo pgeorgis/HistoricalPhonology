@@ -1,7 +1,11 @@
 import argparse
 from collections import defaultdict
+import os
+from pathlib import Path
 import re
+import sys
 from utils import strip_ch
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from phonUtils.segment import segment_ipa
 from phonUtils.ipaTools import normalize_ipa_ch
 

@@ -8,7 +8,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa, _is_vowel
-from HistoricalPhonology.utils import strip_ch
+from histphon.utils import strip_ch
 
 class ReconstructionFile:
     def __init__(self, infile, ancestor, sep='\t'):

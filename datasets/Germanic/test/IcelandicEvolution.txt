@@ -1,8 +1,8 @@
-Icelandic: 27.2% [62/228] (average 6.5 changes)
+Icelandic: 26.2% [67/256] (average 6.5 changes)
 
-Icelandic phones: 34 consonants, 37 vowels
-Consonants: b̥, c, cʰ, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, n̩, p, r, r̥, s, t, tʰ, v, x, ç, ð, ŋ, ɟ̊, ɡ̊, ɣ, ɲ, ʰk, ʰp, ʰt, θ
-Vowels: a, i, u, ɑu̯, ɛ, ɛː, ɪ, ʏ, ˈa, ˈai̯, ˈaː, ˈaːi̯, ˈaːu̯, ˈeːi̯, ˈi, ˈiː, ˈou̯, ˈoːu̯, ˈu, ˈuː, ˈœ, ˈœy̯, ˈœː, ˈœːy̯, ˈɑu̯, ˈɑːu̯, ˈɔ, ˈɔu̯, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː, ˈɛːi̯, ˈɪ, ˈɪː, ˈʏ, ˈʏː
+Icelandic phones: 35 consonants, 39 vowels
+Consonants: b̥, c, cʰ, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, n̩, p, r, r̥, s, t, tʰ, v, x, ç, ð, ŋ, ɟ̊, ɡ̊, ɣ, ɲ, ʰc, ʰk, ʰp, ʰt, θ
+Vowels: a, aːu̯, i, u, ɑu̯, ɛ, ɛː, ɪ, ʏ, ˈa, ˈai̯, ˈau̯, ˈaː, ˈaːi̯, ˈaːu̯, ˈeːi̯, ˈi, ˈiː, ˈou̯, ˈoːu̯, ˈu, ˈuː, ˈœ, ˈœy̯, ˈœː, ˈœːy̯, ˈɑu̯, ˈɑːu̯, ˈɔ, ˈɔu̯, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː, ˈɛːi̯, ˈɪ, ˈɪː, ˈʏ, ˈʏː
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
 	>Icelandic: */d̥ˈøi̯l̥kʏr̥/ - /d̥ˈœy̯ðlɛːɣʏr̥/ <dauðlegur>
@@ -355,6 +355,21 @@ STAGE 2: MODERN ICELANDIC
 blˈoːð > blˈɔu̯ð	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 blˈɔu̯ð > b̥lˈɔu̯ð	Voicing distinction lost on stops
 b̥lˈɔu̯ð		Final form
+
+"bleed": /blˈɔːθijɑnɑ̃/ <blōþijaną>
+	>Icelandic: */b̥lˈaːi̯ðɪja/ - /b̥lˈaːi̯ða/ <blæða>
+blˈɔːθijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+blˈɔːθijɑnɑ̃ > blˈɔːðijɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
+blˈɔːðijɑnɑ̃ > blˈɔːðijɑn	Loss of /-(j)ɑ̃/ suffix
+blˈɔːðijɑn > blˈøːðijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+blˈøːðijɑn > blˈøːðijɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: MODERN ICELANDIC
+blˈøːðijɑ > blˈøːðɪja	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+blˈøːðɪja > blˈaːi̯ðɪja	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+blˈaːi̯ðɪja > b̥lˈaːi̯ðɪja	Voicing distinction lost on stops
+b̥lˈaːi̯ðɪja		Final form
 
 "book": /bˈɔːks/ <bōks>
 	>Icelandic: */b̥ˈɔu̯k/ - /b̥ˈoːu̯k/ <bók>
@@ -868,6 +883,22 @@ fˈulk > fˈʏlk	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 fˈʏlk > fˈʏl̥k	Sonorants devoice adjacent to a voiceless plosive
 fˈʏl̥k		Final form
 
+"for": /ɸˈuri/ <furi>
+	>Icelandic: */fˈiːr̥/ - /fˈɪːrɪr̥/ <fyrir>
+ɸˈuri		Etymon
+STAGE 1: PROTO-NORSE
+ɸˈuri > fˈuri	/ɸ, β/ > /f, v/
+fˈuri > fˈyri	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+fˈyri > fˈyr	Most short unstressed vowels are lost
+STAGE 3: INSULAR WEST NORSE
+fˈyr > fˈir	/y/ merged with /i/
+STAGE 4: OLD ICELANDIC
+fˈir > fˈiːr	Lengthening of stressed short vowels in closed syllables with a single consonant coda
+STAGE 5: MODERN ICELANDIC
+fˈiːr > fˈiːr̥	/r/ is devoiced word-finally
+fˈiːr̥		Final form
+
 "goat": /ɣˈɑi̯ts/ <gaits>
 	>Icelandic: */ɟˈɛːi̯tʏr̥/ - /ɟ̊ˈeːi̯t/ <geit>
 ɣˈɑi̯ts		Etymon
@@ -888,6 +919,19 @@ STAGE 6: MODERN ICELANDIC
 ɟˈɛːi̯tʏr > ɟˈɛːi̯tʏr̥	/r/ is devoiced word-finally
 ɟˈɛːi̯tʏr̥		Final form
 
+"go": /ɣˈɑŋɡɑnɑ̃/ <ganganą>
+	>Icelandic: */ɡ̊ˈaŋɡ̊a/ - /ɡ̊ˈau̯ŋɡ̊a/ <ganga>
+ɣˈɑŋɡɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑŋɡɑnɑ̃ > ɣˈɑŋɡɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+ɣˈɑŋɡɑn > ɡˈɑŋɡɑn	/ɣ/ > /ɡ/ word-initially
+ɡˈɑŋɡɑn > ɡˈɑŋɡɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: MODERN ICELANDIC
+ɡˈɑŋɡɑ > ɡˈaŋɡa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ɡˈaŋɡa > ɡ̊ˈaŋɡ̊a	Voicing distinction lost on stops
+ɡ̊ˈaŋɡ̊a		Final form
+
 "goose": /ɣˈɑns/ <gans>
 	>Icelandic: */ɡ̊ˈɑu̯s/ - /ɟ̊ˈaːi̯s/ <gæs>
 ɣˈɑns		Etymon
@@ -900,6 +944,21 @@ STAGE 3: MODERN ICELANDIC
 ɡˈɑːs > ɡˈɑu̯s	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 ɡˈɑu̯s > ɡ̊ˈɑu̯s	Voicing distinction lost on stops
 ɡ̊ˈɑu̯s		Final form
+
+"yarn": /ɣˈɑrnɑ̃/ <garną>
+	>Icelandic: */ɡ̊ˈar̥tn̥/ - /ɡ̊ˈartn̥/ <garn>
+ɣˈɑrnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+ɣˈɑrn > ɡˈɑrn	/ɣ/ > /ɡ/ word-initially
+STAGE 3: INSULAR WEST NORSE
+ɡˈɑrn > ɡˈɑrtn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+STAGE 4: MODERN ICELANDIC
+ɡˈɑrtn > ɡˈartn	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ɡˈartn > ɡ̊ˈartn	Voicing distinction lost on stops
+ɡ̊ˈartn > ɡ̊ˈar̥tn̥	Sonorants devoice adjacent to a voiceless plosive
+ɡ̊ˈar̥tn̥		Final form
 
 "guest": /ɣˈɑstiz/ <gastiz>
 	>Icelandic: */ɟˈɛstʏr̥/ - /ɟ̊ˈɛstʏr̥/ <gestur>
@@ -1067,6 +1126,23 @@ hˈɛːi̯lɑɣur > hˈɛːi̯laɣʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 hˈɛːi̯laɣʏr > hˈɛːi̯laɣʏr̥	/r/ is devoiced word-finally
 hˈɛːi̯laɣʏr̥		Final form
 
+"half": /xˈɑlβɑz/ <halbaz>
+	>Icelandic: */hˈalvʏr̥/ - /hˈau̯lvʏr̥/ <hálfur>
+xˈɑlβɑz		Etymon
+STAGE 1: PROTO-NORSE
+xˈɑlβɑz > hˈɑlβɑz	/x/ > /h/
+hˈɑlβɑz > hˈɑlβɑʀ	/z/ > /ʀ/
+hˈɑlβɑʀ > hˈɑlvɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+hˈɑlvɑʀ > hˈɑlvʀ	Most short unstressed vowels are lost
+hˈɑlvʀ > hˈɑlvr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+hˈɑlvr > hˈɑlvur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: MODERN ICELANDIC
+hˈɑlvur > hˈalvʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+hˈalvʏr > hˈalvʏr̥	/r/ is devoiced word-finally
+hˈalvʏr̥		Final form
+
 "hare": /xˈɑsɔːː/ <hasô>
 	>Icelandic: */hˈɑu̯sa/ - /çˈɛːrɪ/ <héri>
 xˈɑsɔːː		Etymon
@@ -1081,6 +1157,23 @@ STAGE 4: MODERN ICELANDIC
 hˈɑːsɑ > hˈɑːsa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 hˈɑːsa > hˈɑu̯sa	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 hˈɑu̯sa		Final form
+
+"hate": /xˈɑtɑːnɑ̃/ <hatāną>
+	>Icelandic: */hˈɑu̯ta/ - /hˈaːta/ <hata>
+xˈɑtɑːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈɑtɑːnɑ̃ > xˈɑtɑnɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+xˈɑtɑnɑ̃ > hˈɑtɑnɑ̃	/x/ > /h/
+hˈɑtɑnɑ̃ > hˈɑtɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 3: OLD NORSE
+hˈɑtɑn > hˈɑtɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 4: OLD ICELANDIC
+hˈɑtɑ > hˈɑːtɑ	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+hˈɑːtɑ > hˈɑːta	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+hˈɑːta > hˈɑu̯ta	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+hˈɑu̯ta		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
 	>Icelandic: */hˈɒu̯vθ/ - /hˈœːvʏð/ <höfuð>
@@ -1142,6 +1235,22 @@ hˈeːr > hjˈɛːr	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː,
 hjˈɛːr > hjˈɛːr̥	/r/ is devoiced word-finally
 hjˈɛːr̥		Final form
 
+"help": /xˈelpɑnɑ̃/ <helpaną>
+	>Icelandic: */çˈal̥pa/ - /çˈau̯l̥pa/ <hjálpa>
+xˈelpɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+xˈelpɑnɑ̃ > hˈelpɑnɑ̃	/x/ > /h/
+hˈelpɑnɑ̃ > hˈelpɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+hˈelpɑn > hˈelpɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+hˈelpɑ > hjˈɑlpɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+hjˈɑlpɑ > çˈɑlpɑ	Palatalization of velars before front vowels
+STAGE 4: MODERN ICELANDIC
+çˈɑlpɑ > çˈalpa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+çˈalpa > çˈal̥pa	Sonorants devoice adjacent to a voiceless plosive
+çˈal̥pa		Final form
+
 "hair": /xˈɛːrɑ̃/ <hērą>
 	>Icelandic: */hˈɑu̯r̥/ - /hˈɑːu̯r̥/ <hár>
 xˈɛːrɑ̃		Etymon
@@ -1188,6 +1297,28 @@ STAGE 4: MODERN ICELANDIC
 hˈøːnjɑ > hˈøːnja	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 hˈøːnja > hˈaːi̯nja	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 hˈaːi̯nja		Final form
+
+"ridge": /xrˈuɣjɑz/ <hrugjaz>
+	>Icelandic: */r̥ˈiːɣʏr̥/ - /r̥ˈɪɡ̊ɡ̊ʏr̥/ <hryggur>
+xrˈuɣjɑz		Etymon
+STAGE 1: PROTO-NORSE
+xrˈuɣjɑz > hrˈuɣjɑz	/x/ > /h/
+hrˈuɣjɑz > hrˈuɣjɑʀ	/z/ > /ʀ/
+hrˈuɣjɑʀ > hrˈyɣjɑʀ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+hrˈyɣjɑʀ > hrˈyɣjʀ	Most short unstressed vowels are lost
+hrˈyɣjʀ > hrˈyɣʀ	Consonant cluster reduction
+hrˈyɣʀ > r̥ˈyɣʀ	/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ > /r̥, l̥, n̥/
+r̥ˈyɣʀ > r̥ˈyɣr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+r̥ˈyɣr > r̥ˈyɣur	/u/ is inserted between a consonant and word-final /r/
+r̥ˈyɣur > r̥ˈiɣur	/y/ merged with /i/
+STAGE 4: OLD ICELANDIC
+r̥ˈiɣur > r̥ˈiːɣur	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+r̥ˈiːɣur > r̥ˈiːɣʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+r̥ˈiːɣʏr > r̥ˈiːɣʏr̥	/r/ is devoiced word-finally
+r̥ˈiːɣʏr̥		Final form
 
 "skin": /xˈuːðiz/ <hūdiz>
 	>Icelandic: */hˈuːðʏr̥/ - /hˈuːð/ <húð>
@@ -1367,6 +1498,22 @@ STAGE 5: MODERN ICELANDIC
 ˈʏŋɡ̊ʏr > ˈʏŋɡ̊ʏr̥	/r/ is devoiced word-finally
 ˈʏŋɡ̊ʏr̥		Final form
 
+"ye": /jˈuːz/ <jūz>
+	>Icelandic: */ˈiːr̥/ - /θˈɛːr̥/ <þér>
+jˈuːz		Etymon
+STAGE 1: PROTO-NORSE
+jˈuːz > jˈuːʀ	/z/ > /ʀ/
+STAGE 2: OLD NORSE
+jˈuːʀ > ˈuːʀ	Word-initial /j/ lost
+STAGE 3: OLD WEST NORSE
+ˈuːʀ > ˈyːʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ > /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+ˈyːʀ > ˈyːr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 4: INSULAR WEST NORSE
+ˈyːr > ˈiːr	/y/ merged with /i/
+STAGE 5: MODERN ICELANDIC
+ˈiːr > ˈiːr̥	/r/ is devoiced word-finally
+ˈiːr̥		Final form
+
 "calf": /kˈɑlβɑz/ <kalbaz>
 	>Icelandic: */kʰˈalvʏr̥/ - /kʰˈɑu̯lvʏr̥/ <kálfur>
 kˈɑlβɑz		Etymon
@@ -1458,6 +1605,23 @@ kʰˈortn > kʰˈɔrtn	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 kʰˈɔrtn > kʰˈɔr̥tn̥	Sonorants devoice adjacent to a voiceless plosive
 kʰˈɔr̥tn̥		Final form
 
+"come": /kʷˈemɑnɑ̃/ <kwemaną>
+	>Icelandic: */kʰʷjˈɑu̯ma/ - /kʰˈɔːma/ <koma>
+kʷˈemɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+kʷˈemɑn > kʷˈemɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+kʷˈemɑ > kʷjˈɑmɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+kʷjˈɑmɑ > kʰʷjˈɑmɑ	Aspiration of voiceless stops before stressed syllables
+STAGE 4: OLD ICELANDIC
+kʰʷjˈɑmɑ > kʰʷjˈɑːmɑ	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+kʰʷjˈɑːmɑ > kʰʷjˈɑːma	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+kʰʷjˈɑːma > kʰʷjˈɑu̯ma	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+kʰʷjˈɑu̯ma		Final form
+
 "woman": /kʷˈenɔ̃ː/ <kwenǭ>
 	>Icelandic: */kʰʷjˈɑu̯na/ - /kʰˈɔna/ <kona>
 kʷˈenɔ̃ː		Etymon
@@ -1518,6 +1682,25 @@ lˈɑu̯v > lˈɑːu̯v	Lengthening of stressed short vowels in closed syllables
 STAGE 3: MODERN ICELANDIC
 lˈɑːu̯v > lˈœːy̯v	/au̯/ > /œy̯/
 lˈœːy̯v		Final form
+
+"beloved": /lˈeu̯βɑz/ <leubaz>
+	>Icelandic: */ljˈɒːu̯vʏr̥/ - /ljˈuːvʏr̥/ <ljúfur>
+lˈeu̯βɑz		Etymon
+STAGE 1: PROTO-NORSE
+lˈeu̯βɑz > lˈeu̯βɑʀ	/z/ > /ʀ/
+lˈeu̯βɑʀ > lˈeu̯vɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+lˈeu̯vɑʀ > ljˈɒu̯vɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+ljˈɒu̯vɑʀ > ljˈɒu̯vʀ	Most short unstressed vowels are lost
+ljˈɒu̯vʀ > ljˈɒu̯vr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+ljˈɒu̯vr > ljˈɒu̯vur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: OLD ICELANDIC
+ljˈɒu̯vur > ljˈɒːu̯vur	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+ljˈɒːu̯vur > ljˈɒːu̯vʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ljˈɒːu̯vʏr > ljˈɒːu̯vʏr̥	/r/ is devoiced word-finally
+ljˈɒːu̯vʏr̥		Final form
 
 "light": /lˈeu̯xsɑ̃/ <leuhsą>
 	>Icelandic: */ljˈɒːu̯s/ - /ljˈoːu̯s/ <ljós>
@@ -1674,6 +1857,29 @@ STAGE 3: MODERN ICELANDIC
 mˈɑːnɑ > mˈɑːna	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 mˈɑːna > mˈɑu̯na	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 mˈɑu̯na		Final form
+
+"month": /mˈɛːnɔːθs/ <mēnōþs>
+	>Icelandic: */mˈɑu̯nd̥ʏr̥/ - /mˈaːu̯nʏðʏr̥/ <mánuður>
+mˈɛːnɔːθs		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
+mˈɛːnɔθs > mˈɑːnɔθs	/ɛː/ > /ɑː/
+STAGE 2: PROTO-NORSE
+mˈɑːnɔθs > mˈɑːnɔθʀ	/z/ > /ʀ/
+mˈɑːnɔθʀ > mˈɑːnɔðʀ	Post-sonorant /f, θ/ voiced to /v, ð/
+mˈɑːnɔðʀ > mˈɑːnoðʀ	/ɔ/ > /o/
+STAGE 3: OLD WEST NORSE
+mˈɑːnoðʀ > mˈɑːnðʀ	Most short unstressed vowels are lost
+mˈɑːnðʀ > mˈɑːnðr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+mˈɑːnðr > mˈɑːndr	/lð, nð/ > /ld, nd/
+STAGE 4: INSULAR WEST NORSE
+mˈɑːndr > mˈɑːndur	/u/ is inserted between a consonant and word-final /r/
+STAGE 5: MODERN ICELANDIC
+mˈɑːndur > mˈɑːndʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+mˈɑːndʏr > mˈɑu̯ndʏr	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+mˈɑu̯ndʏr > mˈɑu̯nd̥ʏr	Voicing distinction lost on stops
+mˈɑu̯nd̥ʏr > mˈɑu̯nd̥ʏr̥	/r/ is devoiced word-finally
+mˈɑu̯nd̥ʏr̥		Final form
 
 "me": /mˈiz/ <miz>
 	>Icelandic: */mˈiːr̥/ - /mˈɪːx/ <mig>
@@ -1981,6 +2187,41 @@ STAGE 5: MODERN ICELANDIC
 sjˈœːxwɑ > sjˈœːxwa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 sjˈœːxwa		Final form
 
+"self": /sˈelβɑz/ <selbaz>
+	>Icelandic: */sjˈalvʏr̥/ - /sjˈau̯lvʏr̥/ <sjálfur>
+sˈelβɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈelβɑz > sˈelβɑʀ	/z/ > /ʀ/
+sˈelβɑʀ > sˈelvɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+sˈelvɑʀ > sjˈɑlvɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+sjˈɑlvɑʀ > sjˈɑlvʀ	Most short unstressed vowels are lost
+sjˈɑlvʀ > sjˈɑlvr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+sjˈɑlvr > sjˈɑlvur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: MODERN ICELANDIC
+sjˈɑlvur > sjˈalvʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+sjˈalvʏr > sjˈalvʏr̥	/r/ is devoiced word-finally
+sjˈalvʏr̥		Final form
+
+"sick": /sˈeu̯kɑz/ <seukaz>
+	>Icelandic: */sjˈɒːu̯kʏr̥/ - /sjˈuːkʏr̥/ <sjúkur>
+sˈeu̯kɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈeu̯kɑz > sˈeu̯kɑʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+sˈeu̯kɑʀ > sjˈɒu̯kɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+sjˈɒu̯kɑʀ > sjˈɒu̯kʀ	Most short unstressed vowels are lost
+sjˈɒu̯kʀ > sjˈɒu̯kr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+sjˈɒu̯kr > sjˈɒu̯kur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: OLD ICELANDIC
+sjˈɒu̯kur > sjˈɒːu̯kur	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+sjˈɒːu̯kur > sjˈɒːu̯kʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+sjˈɒːu̯kʏr > sjˈɒːu̯kʏr̥	/r/ is devoiced word-finally
+sjˈɒːu̯kʏr̥		Final form
+
 "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
 	>Icelandic: */sˈiŋɡ̊ʷa/ - /sˈiɲɟ̊a/ <syngja>
 sˈiŋɡʷɑnɑ̃		Etymon
@@ -2006,6 +2247,22 @@ sˈitjɑ > sˈiːtjɑ	Short vowels in stressed open syllables become long
 STAGE 4: MODERN ICELANDIC
 sˈiːtjɑ > sˈiːtja	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 sˈiːtja		Final form
+
+"shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
+	>Icelandic: */scˈɒːu̯ta/ - /scˈoːu̯ta/ <skjóta>
+skˈeu̯tɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+skˈeu̯tɑn > skˈeu̯tɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+skˈeu̯tɑ > skjˈɒu̯tɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+skjˈɒu̯tɑ > scˈɒu̯tɑ	Palatalization of velars before front vowels
+STAGE 4: OLD ICELANDIC
+scˈɒu̯tɑ > scˈɒːu̯tɑ	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+scˈɒːu̯tɑ > scˈɒːu̯ta	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+scˈɒːu̯ta		Final form
 
 "ship": /skˈipɑ̃/ <skipą>
 	>Icelandic: */scˈiːp/ - /scˈɪːp/ <skip>
@@ -2065,6 +2322,21 @@ snˈɛːi̯wur > snˈɛːi̯wʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 snˈɛːi̯wʏr > snˈɛːi̯wʏr̥	/r/ is devoiced word-finally
 snˈɛːi̯wʏr̥		Final form
 
+"seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
+	>Icelandic: */sˈaːi̯cɪja/ - /sˈaːi̯ca/ <sækja>
+sˈɔːkijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-(j)ɑ̃/ suffix
+sˈɔːkijɑn > sˈøːkijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+sˈøːkijɑn > sˈøːkijɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+sˈøːkijɑ > sˈøːcijɑ	Palatalization of velars before front vowels
+STAGE 4: MODERN ICELANDIC
+sˈøːcijɑ > sˈøːcɪja	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+sˈøːcɪja > sˈaːi̯cɪja	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+sˈaːi̯cɪja		Final form
+
 "star": /stˈernɔ̃ː/ <sternǭ>
 	>Icelandic: */stjˈar̥tna/ - /stjˈartna/ <stjarna>
 stˈernɔ̃ː		Etymon
@@ -2098,6 +2370,17 @@ stˈoːrʏr > stˈɔu̯rʏr	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯
 stˈɔu̯rʏr > stˈɔu̯rʏr̥	/r/ is devoiced word-finally
 stˈɔu̯rʏr̥		Final form
 
+"suck": /sˈuːɣɑnɑ̃/ <sūganą>
+	>Icelandic: */sˈuːɣa/ - /sjˈuːa/ <sjúga>
+sˈuːɣɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+sˈuːɣɑn > sˈuːɣɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: MODERN ICELANDIC
+sˈuːɣɑ > sˈuːɣa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+sˈuːɣa		Final form
+
 "son": /sˈunuz/ <sunuz>
 	>Icelandic: */sˈuːn/ - /sˈɔːnʏr̥/ <sonur>
 sˈunuz		Etymon
@@ -2109,6 +2392,21 @@ sˈunʀ > sˈun	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when shor
 STAGE 3: OLD ICELANDIC
 sˈun > sˈuːn	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 sˈuːn		Final form
+
+"sour": /sˈuːrɑz/ <sūraz>
+	>Icelandic: */sˈuːrʏr̥/ - /sˈuːr̥/ <súr>
+sˈuːrɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈuːrɑz > sˈuːrɑʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+sˈuːrɑʀ > sˈuːrʀ	Most short unstressed vowels are lost
+sˈuːrʀ > sˈuːrr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+STAGE 3: INSULAR WEST NORSE
+sˈuːrr > sˈuːrur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: MODERN ICELANDIC
+sˈuːrur > sˈuːrʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+sˈuːrʏr > sˈuːrʏr̥	/r/ is devoiced word-finally
+sˈuːrʏr̥		Final form
 
 "sleep": /swˈeɸɑnɑ̃/ <swefaną>
 	>Icelandic: */svjˈɛːva/ - /sˈɔːva/ <sofa>
@@ -2169,6 +2467,22 @@ STAGE 4: MODERN ICELANDIC
 tʰˈɑːr > tʰˈɑu̯r	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 tʰˈɑu̯r > tʰˈɑu̯r̥	/r/ is devoiced word-finally
 tʰˈɑu̯r̥		Final form
+
+"toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
+	>Icelandic: */tʰˈɔːxwa/ - /tʰˈaːu̯/ <tá>
+tˈɑi̯xʷɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈɑi̯xʷɔ̃ː > tˈɑi̯xʷɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+tˈɑi̯xʷɔ̃ > tˈɑːxʷɔ̃	Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/
+tˈɑːxʷɔ̃ > tˈɑːxwɔ̃	/xʷ/ > /xw/
+tˈɑːxwɔ̃ > tˈɑːxwɑ	/-ɔ̃/ suffix becomes /-ɑ/
+STAGE 3: OLD WEST NORSE
+tˈɑːxwɑ > tˈɔːxwɑ	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+tˈɔːxwɑ > tʰˈɔːxwɑ	Aspiration of voiceless stops before stressed syllables
+STAGE 4: MODERN ICELANDIC
+tʰˈɔːxwɑ > tʰˈɔːxwa	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+tʰˈɔːxwa		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
 	>Icelandic: */tʰˈand̥ʏr̥/ - /tʰˈœnn/ <tönn>
@@ -2313,6 +2627,19 @@ STAGE 4: MODERN ICELANDIC
 ˈovn > ˈɔvn	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 ˈɔvn		Final form
 
+"under": /ˈunder/ <under>
+	>Icelandic: */ˈʏnd̥ʏr̥/ - /ˈʏnd̥ɪr̥/ <undir>
+ˈunder		Etymon
+STAGE 1: OLD WEST NORSE
+ˈunder > ˈundr	Most short unstressed vowels are lost
+STAGE 2: INSULAR WEST NORSE
+ˈundr > ˈundur	/u/ is inserted between a consonant and word-final /r/
+STAGE 3: MODERN ICELANDIC
+ˈundur > ˈʏndʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ˈʏndʏr > ˈʏnd̥ʏr	Voicing distinction lost on stops
+ˈʏnd̥ʏr > ˈʏnd̥ʏr̥	/r/ is devoiced word-finally
+ˈʏnd̥ʏr̥		Final form
+
 "us": /ˈuns/ <uns>
 	>Icelandic: */ˈuːs/ - /ˈɔss/ <oss>
 ˈuns		Etymon
@@ -2408,6 +2735,21 @@ STAGE 5: MODERN ICELANDIC
 vˈɑːʰpn > vˈɑu̯ʰpn	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 vˈɑu̯ʰpn > vˈɑu̯ʰpn̥	Sonorants devoice adjacent to a voiceless plosive
 vˈɑu̯ʰpn̥		Final form
+
+"week": /wˈikɔ̃ː/ <wikǭ>
+	>Icelandic: */vˈiːka/ - /vˈɪːka/ <vika>
+wˈikɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈikɔ̃ː > wˈikɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+wˈikɔ̃ > wˈikɑ	/-ɔ̃/ suffix becomes /-ɑ/
+STAGE 3: OLD WEST NORSE
+wˈikɑ > vˈikɑ	/w/ > /v/ in syllable onset
+STAGE 4: OLD ICELANDIC
+vˈikɑ > vˈiːkɑ	Short vowels in stressed open syllables become long
+STAGE 5: MODERN ICELANDIC
+vˈiːkɑ > vˈiːka	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+vˈiːka		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
 	>Icelandic: */vˈiːta/ - /vˈɪːta/ <vita>
@@ -2563,6 +2905,36 @@ STAGE 4: MODERN ICELANDIC
 θˈiːʦkur > θˈiːʦkʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 θˈiːʦkʏr > θˈiːʦkʏr̥	/r/ is devoiced word-finally
 θˈiːʦkʏr̥		Final form
+
+"thirteen": /θrˈitexun/ <þritehun>
+	>Icelandic: */θrˈɪtjn/ - /θrˈɛʰtaːu̯n/ <þrettán>
+θrˈitexun		Etymon
+STAGE 1: PROTO-NORSE
+θrˈitexun > θrˈitehun	/x/ > /h/
+θrˈitehun > θrˈiteun	Loss of non-initial /h/
+STAGE 2: OLD WEST NORSE
+θrˈiteun > θrˈitjɑun	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+θrˈitjɑun > θrˈitjɔun	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+θrˈitjɔun > θrˈitjn	Most short unstressed vowels are lost
+STAGE 3: MODERN ICELANDIC
+θrˈitjn > θrˈɪtjn	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+θrˈɪtjn		Final form
+
+"press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
+	>Icelandic: */θrˈɪkcɪja/ - /θrˈɪʰca/ <þrykkja>
+θrˈukkijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-(j)ɑ̃/ suffix
+θrˈukkijɑn > θrˈykkijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+θrˈykkijɑn > θrˈykkijɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+θrˈykkijɑ > θrˈykcijɑ	Palatalization of velars before front vowels
+STAGE 4: INSULAR WEST NORSE
+θrˈykcijɑ > θrˈikcijɑ	/y/ merged with /i/
+STAGE 5: MODERN ICELANDIC
+θrˈikcijɑ > θrˈɪkcɪja	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+θrˈɪkcɪja		Final form
 
 "thorn": /θˈurnɑz/ <þurnaz>
 	>Icelandic: */θˈɔr̥tn̥/ - /θˈɪrtnɪr̥/ <þyrnir>
@@ -2732,6 +3104,18 @@ STAGE 4: MODERN ICELANDIC
 bˈɛːi̯n > b̥ˈɛːi̯n	Voicing distinction lost on stops
 b̥ˈɛːi̯n		Final form
 
+"bind": /bˈindɑnɑ̃/ <bindaną>
+	>Icelandic: /b̥ˈɪnd̥a/ <binda> (6 changes)
+bˈindɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+bˈindɑnɑ̃ > bˈindɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+bˈindɑn > bˈindɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: MODERN ICELANDIC
+bˈindɑ > bˈɪnda	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+bˈɪnda > b̥ˈɪnd̥a	Voicing distinction lost on stops
+b̥ˈɪnd̥a		Final form
+
 "bite": /bˈiːtɑnɑ̃/ <bītaną>
 	>Icelandic: /b̥ˈiːta/ <bíta> (4 changes)
 bˈiːtɑnɑ̃		Etymon
@@ -2787,6 +3171,19 @@ STAGE 3: MODERN ICELANDIC
 drˈiːvɑ > drˈiːva	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 drˈiːva > d̥rˈiːva	Voicing distinction lost on stops
 d̥rˈiːva		Final form
+
+"dove": /dˈuːβɔ̃ː/ <dūbǭ>
+	>Icelandic: /d̥ˈuːva/ <dúfa> (5 changes)
+dˈuːβɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+dˈuːβɔ̃ > dˈuːvɔ̃	/ɸ, β/ > /f, v/
+dˈuːvɔ̃ > dˈuːvɑ	/-ɔ̃/ suffix becomes /-ɑ/
+STAGE 3: MODERN ICELANDIC
+dˈuːvɑ > dˈuːva	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+dˈuːva > d̥ˈuːva	Voicing distinction lost on stops
+d̥ˈuːva		Final form
 
 "earth": /ˈerθɔː/ <erþō>
 	>Icelandic: /jˈœrð/ <jörð> (7 changes)
@@ -3234,6 +3631,27 @@ skˈarpʏr > skˈar̥pʏr	Sonorants devoice adjacent to a voiceless plosive
 skˈar̥pʏr > skˈar̥pʏr̥	/r/ is devoiced word-finally
 skˈar̥pʏr̥		Final form
 
+"shield": /skˈelduz/ <skelduz>
+	>Icelandic: /scˈœld̥ʏr̥/ <skjöldur> (12 changes)
+skˈelduz		Etymon
+STAGE 1: PROTO-NORSE
+skˈelduz > skˈelduʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+skˈelduʀ > skjˈɑlduʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+skjˈɑlduʀ > skjˈɔlduʀ	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+skjˈɔlduʀ > skjˈɔldʀ	Most short unstressed vowels are lost
+skjˈɔldʀ > skjˈɔldr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+skjˈɔldr > scˈɔldr	Palatalization of velars before front vowels
+STAGE 3: INSULAR WEST NORSE
+scˈɔldr > scˈɔldur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: OLD ICELANDIC
+scˈɔldur > scˈœldur	Short /ɔ/ > /œ/
+STAGE 5: MODERN ICELANDIC
+scˈœldur > scˈœldʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+scˈœldʏr > scˈœld̥ʏr	Voicing distinction lost on stops
+scˈœld̥ʏr > scˈœld̥ʏr̥	/r/ is devoiced word-finally
+scˈœld̥ʏr̥		Final form
+
 "shit": /skˈitɑz/ <skitaz>
 	>Icelandic: /scˈiːtʏr̥/ <skítur> (8 changes)
 skˈitɑz		Etymon
@@ -3372,6 +3790,16 @@ STAGE 3: MODERN ICELANDIC
 tʰrˈeː > tʰrjˈɛː	/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
 tʰrjˈɛː		Final form
 
+"up": /ˈupp/ <upp>
+	>Icelandic: /ˈʏʰp/ <upp> (3 changes)
+ˈupp		Etymon
+STAGE 1: INSULAR WEST NORSE
+ˈupp > ˈuʰpp	Geminate voiceless stops develop preaspiration
+STAGE 2: MODERN ICELANDIC
+ˈuʰpp > ˈuʰp	Loss of gemination in preaspirated plosives
+ˈuʰp > ˈʏʰp	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ˈʏʰp		Final form
+
 "out": /ˈuːt/ <ūt>
 	>Icelandic: /ˈuːt/ <út> (0 changes)
 ˈuːt		Etymon
@@ -3427,6 +3855,21 @@ STAGE 6: MODERN ICELANDIC
 ˈutl > ˈʏtl	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
 ˈʏtl > ˈʏtl̥	Sonorants devoice adjacent to a voiceless plosive
 ˈʏtl̥		Final form
+
+"wonder": /wˈundrɑ̃/ <wundrą>
+	>Icelandic: /ˈʏnd̥ʏr̥/ <undur> (6 changes)
+wˈundrɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+wˈundrɑ̃ > wˈundr	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+wˈundr > ˈundr	/w/ lost before rounded vowels
+STAGE 3: INSULAR WEST NORSE
+ˈundr > ˈundur	/u/ is inserted between a consonant and word-final /r/
+STAGE 4: MODERN ICELANDIC
+ˈundur > ˈʏndʏr	Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
+ˈʏndʏr > ˈʏnd̥ʏr	Voicing distinction lost on stops
+ˈʏnd̥ʏr > ˈʏnd̥ʏr̥	/r/ is devoiced word-finally
+ˈʏnd̥ʏr̥		Final form
 
 "word": /wˈurðɑ̃/ <wurdą>
 	>Icelandic: /ˈɔrð/ <orð> (4 changes)

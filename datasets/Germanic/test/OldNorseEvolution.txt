@@ -1,8 +1,8 @@
-Old Norse: 49.8% [113/227] (average 3.8 changes)
+Old Norse: 49.0% [124/253] (average 3.8 changes)
 
-Old Norse phones: 33 consonants, 26 vowels
+Old Norse phones: 33 consonants, 27 vowels
 Consonants: b, c, cʰ, d, f, h, j, k, kʰ, l, l̥, m, n, n̩, p, r, r̥, s, t, tʰ, v, w, x, ç, ð, ŋ, ɟ, ɡ, ɣ, ɾ, ʝ, ʦ, θ
-Vowels: a, i, u, ɑ, ˈa, ˈe, ˈeː, ˈi, ˈiː, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈøy̯, ˈøː, ˈɑ, ˈɑu̯, ˈɑː, ˈɒu̯, ˈɔ, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː
+Vowels: a, i, u, ɑ, ɑː, ˈa, ˈe, ˈeː, ˈi, ˈiː, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈøy̯, ˈøː, ˈɑ, ˈɑu̯, ˈɑː, ˈɒu̯, ˈɔ, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
 	>Old Norse: */dˈøy̯lkr/ - /dˈɒu̯ðliɡr/ <dauðligr>
@@ -200,6 +200,17 @@ STAGE 2: PROTO-NORSE
 blˈɔːmɔː > blˈɔːmɑ	Final long /ɔː/ becomes /ɑ/
 blˈɔːmɑ > blˈoːmɑ	/ɔ/ > /o/
 blˈoːmɑ		Final form
+
+"bleed": /blˈɔːθijɑnɑ̃/ <blōþijaną>
+	>Old Norse: */blˈøːðijɑ/ - /blˈøːðɑ/ <blǿða>
+blˈɔːθijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+blˈɔːθijɑnɑ̃ > blˈɔːðijɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
+blˈɔːðijɑnɑ̃ > blˈɔːðijɑn	Loss of /-(j)ɑ̃/ suffix
+blˈɔːðijɑn > blˈøːðijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+blˈøːðijɑn > blˈøːðijɑ	Verb infinitive suffixes simplify to /-ɑ/
+blˈøːðijɑ		Final form
 
 "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
 	>Old Norse: */brˈyʝɑ/ - /brˈyɟɟɑ/ <bryggja>
@@ -426,6 +437,16 @@ STAGE 1: PROTO-NORSE
 fˈulkɑ̃ > fˈulk	Loss of /-(j)ɑ̃/ suffix
 fˈulk		Final form
 
+"for": /ɸˈuri/ <furi>
+	>Old Norse: */fˈyr/ - /fˈyrir/ <fyrir>
+ɸˈuri		Etymon
+STAGE 1: PROTO-NORSE
+ɸˈuri > fˈuri	/ɸ, β/ > /f, v/
+fˈuri > fˈyri	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+fˈyri > fˈyr	Most short unstressed vowels are lost
+fˈyr		Final form
+
 "goat": /ɣˈɑi̯ts/ <gaits>
 	>Old Norse: */ɟˈɛi̯tr/ - /ɟˈɛi̯t/ <geit>
 ɣˈɑi̯ts		Etymon
@@ -490,6 +511,18 @@ hˈɑvjɑn > hˈɛvjɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, �
 STAGE 2: OLD NORSE
 hˈɛvjɑn > hˈɛvjɑ	Verb infinitive suffixes simplify to /-ɑ/
 hˈɛvjɑ		Final form
+
+"half": /xˈɑlβɑz/ <halbaz>
+	>Old Norse: */hˈɑlvr/ - /hˈɑlfr/ <halfr>
+xˈɑlβɑz		Etymon
+STAGE 1: PROTO-NORSE
+xˈɑlβɑz > hˈɑlβɑz	/x/ > /h/
+hˈɑlβɑz > hˈɑlβɑʀ	/z/ > /ʀ/
+hˈɑlβɑʀ > hˈɑlvɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+hˈɑlvɑʀ > hˈɑlvʀ	Most short unstressed vowels are lost
+hˈɑlvʀ > hˈɑlvr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+hˈɑlvr		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
 	>Old Norse: */hˈɑsɑ/ - /hˈeri/ <heri>
@@ -567,6 +600,20 @@ hˈɔːnijɑ > hˈøːnijɑ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, 
 STAGE 3: OLD WEST NORSE
 hˈøːnijɑ > hˈøːnjɑ	Most short unstressed vowels are lost
 hˈøːnjɑ		Final form
+
+"ridge": /xrˈuɣjɑz/ <hrugjaz>
+	>Old Norse: */r̥ˈyɣr/ - /r̥ˈyɡɡr/ <hryggr>
+xrˈuɣjɑz		Etymon
+STAGE 1: PROTO-NORSE
+xrˈuɣjɑz > hrˈuɣjɑz	/x/ > /h/
+hrˈuɣjɑz > hrˈuɣjɑʀ	/z/ > /ʀ/
+hrˈuɣjɑʀ > hrˈyɣjɑʀ	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD WEST NORSE
+hrˈyɣjɑʀ > hrˈyɣjʀ	Most short unstressed vowels are lost
+hrˈyɣjʀ > hrˈyɣʀ	Consonant cluster reduction
+hrˈyɣʀ > r̥ˈyɣʀ	/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ > /r̥, l̥, n̥/
+r̥ˈyɣʀ > r̥ˈyɣr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+r̥ˈyɣr		Final form
 
 "skin": /xˈuːðiz/ <hūdiz>
 	>Old Norse: */hˈuːðr/ - /hˈuːð/ <húð>
@@ -653,6 +700,18 @@ STAGE 1: PROTO-NORSE
 ˈiːsɑ̃ > ˈiːs	Loss of /-(j)ɑ̃/ suffix
 ˈiːs		Final form
 
+"ye": /jˈuːz/ <jūz>
+	>Old Norse: */ˈyːr/ - /ˈeːr/ <ér>
+jˈuːz		Etymon
+STAGE 1: PROTO-NORSE
+jˈuːz > jˈuːʀ	/z/ > /ʀ/
+STAGE 2: OLD NORSE
+jˈuːʀ > ˈuːʀ	Word-initial /j/ lost
+STAGE 3: OLD WEST NORSE
+ˈuːʀ > ˈyːʀ	Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ > /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/
+ˈyːʀ > ˈyːr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+ˈyːr		Final form
+
 "meat": /kˈetwɑ̃/ <ketwą>
 	>Old Norse: */cʰˈetw/ - /cʰjˈɔt/ <kjǫt>
 kˈetwɑ̃		Etymon
@@ -719,6 +778,18 @@ lˈɑndɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 lˈɑndɑ̃ > lˈɑnd	Loss of /-(j)ɑ̃/ suffix
 lˈɑnd		Final form
+
+"beloved": /lˈeu̯βɑz/ <leubaz>
+	>Old Norse: */ljˈɒu̯vr/ - /ljˈuːfr/ <ljúfr>
+lˈeu̯βɑz		Etymon
+STAGE 1: PROTO-NORSE
+lˈeu̯βɑz > lˈeu̯βɑʀ	/z/ > /ʀ/
+lˈeu̯βɑʀ > lˈeu̯vɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+lˈeu̯vɑʀ > ljˈɒu̯vɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+ljˈɒu̯vɑʀ > ljˈɒu̯vʀ	Most short unstressed vowels are lost
+ljˈɒu̯vʀ > ljˈɒu̯vr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+ljˈɒu̯vr		Final form
 
 "light": /lˈeu̯xsɑ̃/ <leuhsą>
 	>Old Norse: */ljˈɒu̯s/ - /ljˈoːs/ <ljós>
@@ -804,6 +875,22 @@ mˈɛːnɔː > mˈɑːnɔː	/ɛː/ > /ɑː/
 STAGE 2: PROTO-NORSE
 mˈɑːnɔː > mˈɑːnɑ	Final long /ɔː/ becomes /ɑ/
 mˈɑːnɑ		Final form
+
+"month": /mˈɛːnɔːθs/ <mēnōþs>
+	>Old Norse: */mˈɑːndr/ - /mˈɑːnɑðr/ <mánaðr>
+mˈɛːnɔːθs		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
+mˈɛːnɔθs > mˈɑːnɔθs	/ɛː/ > /ɑː/
+STAGE 2: PROTO-NORSE
+mˈɑːnɔθs > mˈɑːnɔθʀ	/z/ > /ʀ/
+mˈɑːnɔθʀ > mˈɑːnɔðʀ	Post-sonorant /f, θ/ voiced to /v, ð/
+mˈɑːnɔðʀ > mˈɑːnoðʀ	/ɔ/ > /o/
+STAGE 3: OLD WEST NORSE
+mˈɑːnoðʀ > mˈɑːnðʀ	Most short unstressed vowels are lost
+mˈɑːnðʀ > mˈɑːnðr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+mˈɑːnðr > mˈɑːndr	/lð, nð/ > /ld, nd/
+mˈɑːndr		Final form
 
 "me": /mˈiz/ <miz>
 	>Old Norse: */mˈir/ - /mˈik/ <mik>
@@ -982,6 +1069,17 @@ sˈexwɑ > sjˈɑxwɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowe
 sjˈɑxwɑ > sjˈɔxwɑ	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
 sjˈɔxwɑ		Final form
 
+"sick": /sˈeu̯kɑz/ <seukaz>
+	>Old Norse: */sjˈɒu̯kr/ - /sjˈuːkr/ <sjúkr>
+sˈeu̯kɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈeu̯kɑz > sˈeu̯kɑʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+sˈeu̯kɑʀ > sjˈɒu̯kɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+sjˈɒu̯kɑʀ > sjˈɒu̯kʀ	Most short unstressed vowels are lost
+sjˈɒu̯kʀ > sjˈɒu̯kr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+sjˈɒu̯kr		Final form
+
 "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
 	>Old Norse: */sˈiŋɡʷɑ/ - /sˈyŋɟɑ/ <syngja>
 sˈiŋɡʷɑnɑ̃		Etymon
@@ -990,6 +1088,18 @@ sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD NORSE
 sˈiŋɡʷɑn > sˈiŋɡʷɑ	Verb infinitive suffixes simplify to /-ɑ/
 sˈiŋɡʷɑ		Final form
+
+"shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
+	>Old Norse: */scˈɒu̯tɑ/ - /scˈoːtɑ/ <skjóta>
+skˈeu̯tɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+skˈeu̯tɑn > skˈeu̯tɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+skˈeu̯tɑ > skjˈɒu̯tɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+skjˈɒu̯tɑ > scˈɒu̯tɑ	Palatalization of velars before front vowels
+scˈɒu̯tɑ		Final form
 
 "shit": /skˈitɑz/ <skitaz>
 	>Old Norse: */scˈitr/ - /scˈiːtr/ <skítr>
@@ -1024,6 +1134,27 @@ STAGE 3: OLD WEST NORSE
 snˈɛi̯wɑʀ > snˈɛi̯wʀ	Most short unstressed vowels are lost
 snˈɛi̯wʀ > snˈɛi̯wr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 snˈɛi̯wr		Final form
+
+"seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
+	>Old Norse: */sˈøːcijɑ/ - /sˈøːcɑ/ <sǿkja>
+sˈɔːkijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-(j)ɑ̃/ suffix
+sˈɔːkijɑn > sˈøːkijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+sˈøːkijɑn > sˈøːkijɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+sˈøːkijɑ > sˈøːcijɑ	Palatalization of velars before front vowels
+sˈøːcijɑ		Final form
+
+"suck": /sˈuːɣɑnɑ̃/ <sūganą>
+	>Old Norse: */sˈuːɣɑ/ - /sˈuːɡɑ/ <súga>
+sˈuːɣɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+sˈuːɣɑn > sˈuːɣɑ	Verb infinitive suffixes simplify to /-ɑ/
+sˈuːɣɑ		Final form
 
 "son": /sˈunuz/ <sunuz>
 	>Old Norse: */sˈun/ - /sˈonr/ <sonr>
@@ -1070,6 +1201,20 @@ tˈɑrɑ̃ > tˈɑr	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD WEST NORSE
 tˈɑr > tʰˈɑr	Aspiration of voiceless stops before stressed syllables
 tʰˈɑr		Final form
+
+"toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
+	>Old Norse: */tʰˈɔːxwɑ/ - /tʰˈɑː/ <tá>
+tˈɑi̯xʷɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈɑi̯xʷɔ̃ː > tˈɑi̯xʷɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+tˈɑi̯xʷɔ̃ > tˈɑːxʷɔ̃	Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/
+tˈɑːxʷɔ̃ > tˈɑːxwɔ̃	/xʷ/ > /xw/
+tˈɑːxwɔ̃ > tˈɑːxwɑ	/-ɔ̃/ suffix becomes /-ɑ/
+STAGE 3: OLD WEST NORSE
+tˈɑːxwɑ > tˈɔːxwɑ	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+tˈɔːxwɑ > tʰˈɔːxwɑ	Aspiration of voiceless stops before stressed syllables
+tʰˈɔːxwɑ		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
 	>Old Norse: */tʰˈɑndr/ - /tʰˈɔnn/ <tǫnn>
@@ -1154,6 +1299,13 @@ STAGE 1: PROTO-NORSE
 STAGE 2: OLD WEST NORSE
 ˈyviri > ˈyvr	Most short unstressed vowels are lost
 ˈyvr		Final form
+
+"under": /ˈunder/ <under>
+	>Old Norse: */ˈundr/ - /ˈundir/ <undir>
+ˈunder		Etymon
+STAGE 1: OLD WEST NORSE
+ˈunder > ˈundr	Most short unstressed vowels are lost
+ˈundr		Final form
 
 "us": /ˈuns/ <uns>
 	>Old Norse: */ˈuːs/ - /ˈoss/ <oss>
@@ -1262,6 +1414,30 @@ STAGE 2: OLD WEST NORSE
 θjˈɒu̯vɑʀ > θjˈɒu̯vʀ	Most short unstressed vowels are lost
 θjˈɒu̯vʀ > θjˈɒu̯vr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 θjˈɒu̯vr		Final form
+
+"thirteen": /θrˈitexun/ <þritehun>
+	>Old Norse: */θrˈitjn/ - /θrˈettɑːn/ <þrettán>
+θrˈitexun		Etymon
+STAGE 1: PROTO-NORSE
+θrˈitexun > θrˈitehun	/x/ > /h/
+θrˈitehun > θrˈiteun	Loss of non-initial /h/
+STAGE 2: OLD WEST NORSE
+θrˈiteun > θrˈitjɑun	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+θrˈitjɑun > θrˈitjɔun	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+θrˈitjɔun > θrˈitjn	Most short unstressed vowels are lost
+θrˈitjn		Final form
+
+"press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
+	>Old Norse: */θrˈykcijɑ/ - /θrˈycca/ <þrykkja>
+θrˈukkijɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-(j)ɑ̃/ suffix
+θrˈukkijɑn > θrˈykkijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable
+STAGE 2: OLD NORSE
+θrˈykkijɑn > θrˈykkijɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+θrˈykkijɑ > θrˈykcijɑ	Palatalization of velars before front vowels
+θrˈykcijɑ		Final form
 
 "thorn": /θˈurnɑz/ <þurnaz>
 	>Old Norse: */θˈorn/ - /θˈyrnir/ <þyrnir>
@@ -1411,6 +1587,15 @@ STAGE 2: OLD NORSE
 bˈiðjɑn > bˈiðjɑ	Verb infinitive suffixes simplify to /-ɑ/
 bˈiðjɑ		Final form
 
+"bind": /bˈindɑnɑ̃/ <bindaną>
+	>Old Norse: /bˈindɑ/ <binda> (2 changes)
+bˈindɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+bˈindɑnɑ̃ > bˈindɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+bˈindɑn > bˈindɑ	Verb infinitive suffixes simplify to /-ɑ/
+bˈindɑ		Final form
+
 "bite": /bˈiːtɑnɑ̃/ <bītaną>
 	>Old Norse: /bˈiːtɑ/ <bíta> (2 changes)
 bˈiːtɑnɑ̃		Etymon
@@ -1516,6 +1701,16 @@ STAGE 2: OLD WEST NORSE
 drˈɑu̯mɑʀ > drˈɑu̯mʀ	Most short unstressed vowels are lost
 drˈɑu̯mʀ > drˈɑu̯mr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 drˈɑu̯mr		Final form
+
+"dove": /dˈuːβɔ̃ː/ <dūbǭ>
+	>Old Norse: /dˈuːvɑ/ <dúfa> (3 changes)
+dˈuːβɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+dˈuːβɔ̃ > dˈuːvɔ̃	/ɸ, β/ > /f, v/
+dˈuːvɔ̃ > dˈuːvɑ	/-ɔ̃/ suffix becomes /-ɑ/
+dˈuːvɑ		Final form
 
 "dwarf": /dwˈerɣɑz/ <dwergaz>
 	>Old Norse: /dvˈerɣr/ <dvergr> (4 changes)
@@ -1663,6 +1858,16 @@ fˈullɑʀ > fˈullʀ	Most short unstressed vowels are lost
 fˈullʀ > fˈullr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 fˈullr		Final form
 
+"go": /ɣˈɑŋɡɑnɑ̃/ <ganganą>
+	>Old Norse: /ɡˈɑŋɡɑ/ <ganga> (3 changes)
+ɣˈɑŋɡɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑŋɡɑnɑ̃ > ɣˈɑŋɡɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+ɣˈɑŋɡɑn > ɡˈɑŋɡɑn	/ɣ/ > /ɡ/ word-initially
+ɡˈɑŋɡɑn > ɡˈɑŋɡɑ	Verb infinitive suffixes simplify to /-ɑ/
+ɡˈɑŋɡɑ		Final form
+
 "goose": /ɣˈɑns/ <gans>
 	>Old Norse: /ɡˈɑːs/ <gás> (3 changes)
 ɣˈɑns		Etymon
@@ -1672,6 +1877,15 @@ STAGE 1: OLD NORSE
 STAGE 2: OLD WEST NORSE
 ɡˈɑ̃ːs > ɡˈɑːs	Nasal vowels merge with oral vowels
 ɡˈɑːs		Final form
+
+"yarn": /ɣˈɑrnɑ̃/ <garną>
+	>Old Norse: /ɡˈɑrn/ <garn> (2 changes)
+ɣˈɑrnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+ɣˈɑrn > ɡˈɑrn	/ɣ/ > /ɡ/ word-initially
+ɡˈɑrn		Final form
 
 "guest": /ɣˈɑstiz/ <gastiz>
 	>Old Norse: /ɟˈɛstr/ <gestr> (6 changes)
@@ -1792,6 +2006,19 @@ xˈeːr		Etymon
 STAGE 1: PROTO-NORSE
 xˈeːr > hˈeːr	/x/ > /h/
 hˈeːr		Final form
+
+"help": /xˈelpɑnɑ̃/ <helpaną>
+	>Old Norse: /çˈɑlpɑ/ <hjalpa> (6 changes)
+xˈelpɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+xˈelpɑnɑ̃ > hˈelpɑnɑ̃	/x/ > /h/
+hˈelpɑnɑ̃ > hˈelpɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+hˈelpɑn > hˈelpɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD WEST NORSE
+hˈelpɑ > hjˈɑlpɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+hjˈɑlpɑ > çˈɑlpɑ	Palatalization of velars before front vowels
+çˈɑlpɑ		Final form
 
 "hair": /xˈɛːrɑ̃/ <hērą>
 	>Old Norse: /hˈɑːr/ <hár> (3 changes)
@@ -2117,6 +2344,18 @@ STAGE 1: PROTO-NORSE
 sˈɑltɑ̃ > sˈɑlt	Loss of /-(j)ɑ̃/ suffix
 sˈɑlt		Final form
 
+"self": /sˈelβɑz/ <selbaz>
+	>Old Norse: /sjˈɑlvr/ <sjalfr> (5 changes)
+sˈelβɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈelβɑz > sˈelβɑʀ	/z/ > /ʀ/
+sˈelβɑʀ > sˈelvɑʀ	/ɸ, β/ > /f, v/
+STAGE 2: OLD WEST NORSE
+sˈelvɑʀ > sjˈɑlvɑʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+sjˈɑlvɑʀ > sjˈɑlvʀ	Most short unstressed vowels are lost
+sjˈɑlvʀ > sjˈɑlvr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+sjˈɑlvr		Final form
+
 "side": /sˈiːðɔ̃ː/ <sīdǭ>
 	>Old Norse: /sˈiːðɑ/ <síða> (2 changes)
 sˈiːðɔ̃ː		Etymon
@@ -2144,6 +2383,19 @@ STAGE 2: OLD WEST NORSE
 skˈɑrpɑʀ > skˈɑrpʀ	Most short unstressed vowels are lost
 skˈɑrpʀ > skˈɑrpr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 skˈɑrpr		Final form
+
+"shield": /skˈelduz/ <skelduz>
+	>Old Norse: /scˈɔldr/ <skjǫldr> (7 changes)
+skˈelduz		Etymon
+STAGE 1: PROTO-NORSE
+skˈelduz > skˈelduʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+skˈelduʀ > skjˈɑlduʀ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
+skjˈɑlduʀ > skjˈɔlduʀ	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
+skjˈɔlduʀ > skjˈɔldʀ	Most short unstressed vowels are lost
+skjˈɔldʀ > skjˈɔldr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+skjˈɔldr > scˈɔldr	Palatalization of velars before front vowels
+scˈɔldr		Final form
 
 "ship": /skˈipɑ̃/ <skipą>
 	>Old Norse: /scˈip/ <skip> (2 changes)
@@ -2210,6 +2462,16 @@ STAGE 3: OLD WEST NORSE
 stˈormɑʀ > stˈormʀ	Most short unstressed vowels are lost
 stˈormʀ > stˈormr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 stˈormr		Final form
+
+"sour": /sˈuːrɑz/ <sūraz>
+	>Old Norse: /sˈuːrr/ <súrr> (3 changes)
+sˈuːrɑz		Etymon
+STAGE 1: PROTO-NORSE
+sˈuːrɑz > sˈuːrɑʀ	/z/ > /ʀ/
+STAGE 2: OLD WEST NORSE
+sˈuːrɑʀ > sˈuːrʀ	Most short unstressed vowels are lost
+sˈuːrʀ > sˈuːrr	/ʀ/ from Proto-Germanic /z/ merged with /r/
+sˈuːrr		Final form
 
 "sow": /sˈuːz/ <sūz>
 	>Old Norse: /sˈyːr/ <sýr> (3 changes)
@@ -2309,6 +2571,11 @@ STAGE 3: OLD WEST NORSE
 ˈovnʀ > ˈovn	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
 ˈovn		Final form
 
+"up": /ˈupp/ <upp>
+	>Old Norse: /ˈupp/ <upp> (0 changes)
+ˈupp		Etymon
+ˈupp		Final form
+
 "out": /ˈuːt/ <ūt>
 	>Old Norse: /ˈuːt/ <út> (0 changes)
 ˈuːt		Etymon
@@ -2344,6 +2611,17 @@ wˈeɣɑʀ > wˈeɣʀ	Most short unstressed vowels are lost
 wˈeɣʀ > vˈeɣʀ	/w/ > /v/ in syllable onset
 vˈeɣʀ > vˈeɣr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 vˈeɣr		Final form
+
+"week": /wˈikɔ̃ː/ <wikǭ>
+	>Old Norse: /vˈikɑ/ <vika> (3 changes)
+wˈikɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈikɔ̃ː > wˈikɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+wˈikɔ̃ > wˈikɑ	/-ɔ̃/ suffix becomes /-ɑ/
+STAGE 3: OLD WEST NORSE
+wˈikɑ > vˈikɑ	/w/ > /v/ in syllable onset
+vˈikɑ		Final form
 
 "wind": /wˈindɑz/ <windaz>
 	>Old Norse: /vˈindr/ <vindr> (4 changes)
@@ -2404,6 +2682,15 @@ wˈullu > ˈullu	/w/ lost before rounded vowels
 STAGE 4: OLD WEST NORSE
 ˈullu > ˈull	Most short unstressed vowels are lost
 ˈull		Final form
+
+"wonder": /wˈundrɑ̃/ <wundrą>
+	>Old Norse: /ˈundr/ <undr> (2 changes)
+wˈundrɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+wˈundrɑ̃ > wˈundr	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+wˈundr > ˈundr	/w/ lost before rounded vowels
+ˈundr		Final form
 
 "word": /wˈurðɑ̃/ <wurdą>
 	>Old Norse: /ˈorð/ <orð> (3 changes)

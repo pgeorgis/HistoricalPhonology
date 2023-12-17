@@ -2,7 +2,7 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.initPhoneData import fricatives, nasals, sonorants, liquids
+from phonUtils.initPhoneData import fricatives, nasals, obstruents, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants
@@ -44,6 +44,9 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         repls=['eː', 'oː', 'yː', 'eː', 'øː'],
         description='/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/'
     )
+    
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː')
 
     # /θ/ > /d/
     word.sub('θ', 'd')
@@ -53,15 +56,19 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # Final obstruent devoicing (fricatives first, later stops)
     #word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'], description='Final obstruent devoicing (fricatives first, later stops)')
-    word.set_rule(finalDevoicing, phones=['v', 'z', 'ɣ'], description='Final fricatives devoice')
+    word.set_rule(finalDevoicing, 
+                  phones=['v', 'z', 'ɣ', 'ɡ'],
+                  id='final devoicing',
+                  description='Final obstruent devoicing (fricatives first, later stops)')
 
+    # MIDDLE LOW GERMAN
     word.set_stage('Middle Low German')
+    
+    # /w/ lost between a consonant and a rounded vowel
+    word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
     
     # Voiceless sonorants merge with voiced equivalents
     word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
-
-    # /w/ > /v/
-    word.sub('w', 'v')
 
     # /sk, sʧ(i)/ > /ʃ/
     if 'Westphalia' in regions:
@@ -70,8 +77,10 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
     else:
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
+
+        # /w/ > /v/
+        word.sub('w', 'v')
         
-    
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'], 
@@ -87,16 +96,41 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # Intervocalic /nd/ > /nn/
     word.sub(fr'nd(?=[{vowels}])', 'nn')
 
+    # Double /ɣɣ/ undergoes fortition to /ɡɡ/
+    word.sub('ɣɣ', 'ɡɡ', description='Fortition: /ɣɣ/ > /ɡɡ/')
+
+    # /ɣ/ palatalizes to /ç/ following front vowels
+    word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
+
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
+    # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
+    word.sub(fr'([{vowels}])ː?hə?', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
+    
+
+    # Schwa deletes between two consonants
+    word.sub(fr'([{consonants}])ə(?=[{consonants}])', r'\1', 
+             exception=[rf'[{consonants}]r$'],
+             description='Schwa deletes between two consonants')
+    # Contrarily, schwa inserted between a consonant and word-final /r/
+    word.set_rule(patterns=[fr'([{consonants}])r$'], repls=[r'\1ər'], description='Schwa inserted between a consonant and word-final /r/')
+    # Sonorant consonant then becomes syllabic
+    sonorant_consonants = nasals.union(liquids)
+    word.set_rule(
+        patterns=[fr'(?<=[{obstruents}])([{sonorant_consonants}])$'], 
+        repls=[r'\1̩'], 
+        description='Final sonorant after an obstruent becomes syllabic'
+        )
+
+    # MODERN LOW GERMAN
     word.set_stage('Modern Low German')
 
     # Lengthening of vowels before /r/ + dental consonant (shared with Dutch)
     word.sub(rf'([{vowels}])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # /ŋɡ/ > /ŋ/ (when?)
-    word.sub('ŋɡ', 'ŋ')
+    word.sub(fr'ŋ[ɡk](?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
     if 'Westphalia' not in regions and 'Eastphalia' not in regions:
@@ -116,10 +150,11 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     
     # Northern Low Saxon: voiceless consonants following stressed vowels become voiced (as in Danish) 
     if 'Schleswig' in regions:
-            word.multisub(
+        word.end_rule(id='final devoicing')
+        word.multisub(
                 patterns=[
                         rf'([{vowels}]ː?([{vowels}]̯)?)p',
-                        rf'([{vowels}]ː?([{vowels}]̯)?)t',
+                        rf'([{vowels}]ː?([{vowels}]̯)?x?)t',
                         rf'([{vowels}]ː?([{vowels}]̯)?)k',
                         ],
                 repls=[r'\1b', r'\1d', r'\1ɡ'],
@@ -135,8 +170,9 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         word.sub('ɑː', 'ɔː')
     
     # Diphthongization of long mid vowels
-    # /øː/ > /ɔʏ̯/
-    word.sub('øː', 'ɔʏ̯')
+    else:
+        # /øː/ > /ɔʏ̯/
+        word.sub('øː', 'ɔʏ̯')
         
     # Eastphalian
     if 'Eastphalia' in regions:
@@ -165,6 +201,10 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         # /s/ > /ʃ/ in syllable onset when followed by another consonant
         word.sub_syl(f'^s(?={[consonants]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
 
+    # East Low German: /aɪ̯/ > /ae̯/
+    if 'NortheastGermany' in regions:
+        word.sub('aɪ̯', 'ae̯')
+
     # Short vowels lower/laxen
     word.set_rule(
         patterns=[rf'i(?![ː̯]|.̯)', 
@@ -189,12 +229,6 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         repls=[target, rf'\1{target}'], 
         description=f'Postvocalic /r/ is vocalized to /{target}/')
     
-    # Schwa deletes between a consonant and a sonorant consonant
-    sonorant_consonants = nasals.union(liquids)
-    word.sub(fr'([{consonants}])ə(?=[{sonorant_consonants}])', r'\1', description='Schwa deletes between a consonant and a sonorant')
-    # Sonorant consonant then becomes syllabic
-    word.sub(fr'(?<=[{consonants}])([{sonorant_consonants}])$', r'\1̩', description='Final sonorant after another consonant becomes syllabic')
-
     return word
 
 def toAngloFrisian(word, pos='', regions=[], **kwargs):

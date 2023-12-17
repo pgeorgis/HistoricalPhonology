@@ -35,6 +35,9 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
 def toLowGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Saxon')
 
+    # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
+    word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
+
     # Diphthongs monophthongize /ɑi̯, ɑu̯, iu̯, eu̯/ > /eː, oː, yː, eː/
     word.multisub(
         patterns=['ɑi̯', 'ɑu̯', 'iu̯', 'eu̯', 'øy̯'],
@@ -50,15 +53,24 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # Final obstruent devoicing (fricatives first, later stops)
     #word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'], description='Final obstruent devoicing (fricatives first, later stops)')
-    word.transform(finalDevoicing, phones=['v', 'z', 'ɣ'], description='Final fricatives devoice')
+    word.set_rule(finalDevoicing, phones=['v', 'z', 'ɣ'], description='Final fricatives devoice')
 
     word.set_stage('Middle Low German')
+    
+    # Voiceless sonorants merge with voiced equivalents
+    word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
 
     # /w/ > /v/
     word.sub('w', 'v')
 
     # /sk, sʧ(i)/ > /ʃ/
-    word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
+    if 'Westphalia' in regions:
+        # Westphalia: syllable onset > /ʃ/, /ʃk/ elsewhere
+        word.sub_syl(rf'^sk', 'ʃ', syl_type='ALL', description='/sk/ > /ʃ/ in syllable onset')
+        word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
+    else:
+        word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
+        
     
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(
@@ -69,21 +81,38 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # Intervocalic /s/ > /z/
     word.sub(rf'([{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Intervocalic /s/ > /z/')
 
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+
+    # Intervocalic /nd/ > /nn/
+    word.sub(fr'nd(?=[{vowels}])', 'nn')
+
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     word.set_stage('Modern Low German')
 
-    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Dutch)
-    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+    # Lengthening of vowels before /r/ + dental consonant (shared with Dutch)
+    word.sub(rf'([{vowels}])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
-    # Allophonic aspiration of voiceless stops before stressed syllables
-    # No aspiration in Westphalian or Eastphalian
+    # /ŋɡ/ > /ŋ/ (when?)
+    word.sub('ŋɡ', 'ŋ')
+
+    # Northern Low Saxon and East Low German
     if 'Westphalia' not in regions and 'Eastphalia' not in regions:
+        # Allophonic aspiration of voiceless stops before stressed syllables
+        # No aspiration in Westphalian or Eastphalian
         word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
         
         # /s/ > /z/ in syllable onset unless followed by another consonant
         word.sub_syl(f'^s(?!{[consonants]})', 'z', syl_type='ALL', description='/s/ > /z/ in syllable onset')
+        
+        # /ɣ/ > /ɡ/ in syllable onset
+        word.sub_syl('^ɣ', 'ɡ', syl_type='ALL', description='/ɣ/ > /ɡ/ in syllable onset')
+        
+    if 'Eastphalia' not in regions:
+        # Final /ə/ is dropped
+        word.sub('ə$', '', description='Final /ə/ is dropped')
     
     # Northern Low Saxon: voiceless consonants following stressed vowels become voiced (as in Danish) 
     if 'Schleswig' in regions:
@@ -143,10 +172,11 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
                   rf'u(?![ː̯]|.̯)',
                   rf'o(?![ː̯]|.̯)',
                   rf'e(?![ː̯]|.̯)',
+                  rf'ɑ(?![ː̯]|.̯)',
                   ],
-        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'a'],
         id='Germanic short vowel laxening',
-        description='Short high and mid vowels laxen and/or lower'
+        description='Short vowels laxen and/or lower'
     )
 
     # Postvocalic /r/ is vocalized to /ɐ̯/ (/æ/ in East Low German)

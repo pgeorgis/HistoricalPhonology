@@ -13,10 +13,15 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
     word.set_stage('North Sea Germanic')
 
     # TODO this is copied from where it originally was within West Germanic stage, need to adapt to specific Ingvaeonic or Anglo-Frisian + Low German umlaut
-    # Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
+    # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
     word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', rf'u(?=ː?[{consonants}]*(i(?!̯)|j))'],
-        repls=['e', 'ø', 'y'],
+        patterns=[
+            rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+            rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
+            rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
+            rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
+            ],
+        repls=['e', 'ø', 'y', 'øy̯'],
         id='Germanic umlaut',
         immediate=True,
         description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
@@ -32,9 +37,9 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # Diphthongs monophthongize /ɑi̯, ɑu̯, iu̯, eu̯/ > /eː, oː, yː, eː/
     word.multisub(
-        patterns=['ɑi̯', 'ɑu̯', 'iu̯', 'eu̯'],
-        repls=['eː', 'oː', 'yː', 'eː'],
-        description='/ɑi̯, ɑu̯, iu̯/ > /eː, oː, yː/'
+        patterns=['ɑi̯', 'ɑu̯', 'iu̯', 'eu̯', 'øy̯'],
+        repls=['eː', 'oː', 'yː', 'eː', 'øː'],
+        description='/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/'
     )
 
     # /θ/ > /d/

@@ -440,10 +440,31 @@ Anglia = Region(name='Anglia')
 NorthSea = Region(name='North Sea')
 
 # Define lects
-LowSaxon = Lect(
-    name = "Low German",
+NorthernLowSaxon = Lect(
+    name = "Northern Low Saxon",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toLowGerman],
+    regions=[NorthSea]
+)
+
+Westphalian = Lect(
+    name="Westphalian",
+    ancestor=ProtoWestGermanic,
+    innovations=[toIngvaeonic, toLowGerman],
+    regions=[NorthSea]
+)
+
+Eastphalian = Lect(
+    name="Eastphalian",
+    ancestor=ProtoWestGermanic,
+    innovations=[toIngvaeonic, toLowGerman],
+    regions=[NorthSea]
+)
+
+EastLowGerman = Lect(
+    name="East Low German",
+    ancestor=ProtoWestGermanic,
+    innovations=[toIngvaeonic, toLowGerman],
     regions=[NorthSea]
 )
 

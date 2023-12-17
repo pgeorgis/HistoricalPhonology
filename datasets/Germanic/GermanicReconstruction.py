@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
-from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, LowSaxon 
+from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman 
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
 from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Luxembourgish, Ripuarian 
 
@@ -22,7 +22,10 @@ lang_functions = {
     'American English':AmericanEnglish,
     'Scots':Scots,
     'West Frisian':WestFrisian,
-    'Low Saxon':LowSaxon,
+    'Westphalian':Westphalian, # Münsterländisch
+    'Eastphalian':Eastphalian, # Raum Hannover
+    'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)
+    'East Low German':EastLowGerman, # Mecklenburgisch-Vorpommersch
     'Dutch':Dutch,
     'Afrikaans':Afrikaans,
     'West Flemish':WestFlemish,

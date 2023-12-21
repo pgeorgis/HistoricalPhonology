@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
+from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
 from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman 
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
@@ -10,6 +11,7 @@ from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 lang_functions = {
+    'Gothic':Gothic,
     'Old Norse':OldWestNorse,
     'Icelandic':Icelandic,
     'Faroese':Faroese,

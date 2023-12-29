@@ -260,15 +260,15 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     )
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
-    # same with /w/ > /v/, though Swiss German also has this
     word.sub('r', 'ʀ')
-    word.sub('w', 'v')
+    # /w/ > /ʋ/
+    word.sub('w', 'ʋ')
     
     # Word-final /ɪɡ/ [ɪk] > /ɪç/
     word.sub(r'(?<=[iɪ])[ɡk]$', 'ç', description='Word-final /iɡ/ [ik] > /iç/')
 
-    # /t/ > /ʦ/ before /v/ (unsure)
-    word.sub('tʰ?v', 'ʦv', description='/t/ > /ʦ/ before /v/')
+    # /t/ > /ʦ/ before /v~ʋ/ (unsure)
+    word.sub('tʰ?(?=[vʋ])', 'ʦ', description='/t/ > /ʦ/ before /ʋ/')
 
     # Unstressed /e/ reduces to /ə/
     word.sub('(?<!ˈ)e', 'ə', description='Unstressed /e/ reduces to /ə/')
@@ -315,6 +315,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     # /ŋɡ/ simplified to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
+    
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
@@ -339,6 +342,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
 def toYiddish(word, pos='', regions=[], **kwargs):
     word.set_stage('Yiddish')
+
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
 
     # Loss of final obstruent devoicing
     word.end_rule('final obstruent devoicing')
@@ -397,6 +403,14 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toCentralGerman(word, pos='', region=[], **kwargs):
+    word.set_stage('Central German')
+    
+    # /ei̯/ > /eː/
+    word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
+    
+    return word
+
 def toCentralFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Central Franconian')
 
@@ -414,11 +428,11 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
 def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
 
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
+
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
-
-    # /ei̯/ > /eː/
-    word.sub('ei̯', 'eː')
 
     # Diphthongization of long vowels /iː~yː, uː, oː/ > /æːɪ̯, æːʊ̯, əʊ̯/
     word.multisub(
@@ -443,6 +457,13 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
 def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Rhine Franconian')
+    
+    # Verbal infinitive /-ən/ suffix reduces to /-ə/
+    if word.pos == 'VERB':
+        word.sub('ən$', 'ə', description='Verbal infinitive /-ən/ suffix reduces to /-ə/')
+    
+    # Unstressed /əʀ/ > /ɑ/
+    word.sub('(?<!ˈ)əʀ', 'ɑ', description='Unstressed /əʀ/ > /ɑ/')
     
     return word
 
@@ -577,20 +598,20 @@ Yiddish = Lect(
 Luxembourgish = Lect(
     name = "Luxembourgish",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
+    innovations = [toNewHighGerman, toCentralGerman, toCentralFranconian, toLuxembourgish],
     regions = [CentralGerman]
 )
 
 Ripuarian = Lect(
     name = "Ripuarian",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
+    innovations = [toNewHighGerman, toCentralGerman, toCentralFranconian, toRipuarian],
     regions = [CentralGerman]
 )
 
 PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
+    innovations = [toNewHighGerman, toCentralGerman, toRhineFranconian, toPennsylvaniaGerman],
     regions = [CentralGerman]
 )

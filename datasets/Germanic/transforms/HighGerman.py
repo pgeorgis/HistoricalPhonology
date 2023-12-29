@@ -441,6 +441,16 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toRhineFranconian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Rhine Franconian')
+    
+    return word
+
+def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage('Pennsylvania German')
+    
+    return word
+
 def toUpperGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Upper German')
 
@@ -575,5 +585,12 @@ Ripuarian = Lect(
     name = "Ripuarian",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
+    regions = [CentralGerman]
+)
+
+PennsylvaniaGerman = Lect(
+    name = "Pennsylvania German",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
     regions = [CentralGerman]
 )

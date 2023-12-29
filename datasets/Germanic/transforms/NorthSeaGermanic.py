@@ -75,11 +75,15 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         # Westphalia: syllable onset > /ʃ/, /ʃk/ elsewhere
         word.sub_syl(rf'^sk', 'ʃ', syl_type='ALL', description='/sk/ > /ʃ/ in syllable onset')
         word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
+        
+        # Westphalia: /w/ > /v/ except as non-initial component of clusters, where it becomes /ʋ/
+        word.sub_syl(rf'(?<=[{consonants}])w', 'ʋ', syl_type='ALL', description='Westphalia: /w/ > /ʋ/ within clusters')
+        
     else:
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
 
-        # /w/ > /v/
-        word.sub('w', 'v')
+    # /w/ > /v/
+    word.sub('w', 'v')
         
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(

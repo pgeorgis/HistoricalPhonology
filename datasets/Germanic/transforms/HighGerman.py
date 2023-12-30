@@ -1,4 +1,5 @@
 import os
+import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
@@ -8,6 +9,11 @@ from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+
+def GermanRVocalization(word, target='ɐ'):
+    word = re.sub(fr'ə[rʁʀɾ](?!ˈ?[{vowels}])', target, word)
+    word = re.sub(rf'([{vowels}][ː̯]?)[rʁʀɾ](?!ˈ?[{vowels}])', rf'\1{target}', word)
+    return word
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Old High German')
@@ -32,7 +38,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')    
 
-    # High German umlaut: /ɑ, o, u/ > [ɛ, ø, y] when /i~j/ follow in the next syllable
+    # High German umlaut: /ɑ, o, u, ɑu̯/ > [ɛ, ø, y, øy̯] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
     # unsure if /ɑ/ > /ɛ/ or /æ/, TBD # TODO 
     word.set_rule(
@@ -40,11 +46,12 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
                   rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))', 
                   rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
                   rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
-                  rf'(uo̯)(?=[{consonants}]*([iu](?!.?̯)|j))'
+                  rf'(uo̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
+                  rf'(ɑu̯)(?=ː?[{consonants}]*(i(?!̯)|j))',
                   ],
-        repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯'],
+        repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯', 'øy̯'],
         id='High German umlaut',
-        description='High German umlaut: /ɑ, o, u/ > /ɛ, ø, y/ when /i/ or /j/ follow in the next syllable'
+        description='High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable'
     )
     # /eu̯/ > /io̯/ when not umlauted
     word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
@@ -164,6 +171,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # /iu̯/ > /yː/
     word.sub('iː?u̯u?', 'yː', description='/iu̯/ > /yː/')
+    
+    # /øy̯/ > /øː/
+    word.sub('øy̯', 'øː', description='/øy̯/ > /øː/')
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
@@ -341,12 +351,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     # /ʀ/ > /ʁ/
     word.sub('ʀ', 'ʁ')
 
-    # Postvocalic /ʁ/ is vocalized to /ɐ̯/
-    word.multisub(
-        patterns=['əʁ', rf'([{vowels}][ː̯]?)ʁ'], 
-        repls=['ɐ', r'\1ɐ'], #r'\1ɐ̯'], 
-        description='Postvocalic /ʁ/ is vocalized to /ɐ~ɐ̯/')
-
+    # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+    
     return word
 
 def toYiddish(word, pos='', regions=[], **kwargs):
@@ -541,11 +548,8 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
     ) 
 
-    # Postvocalic /r/ is vocalized to /ɐ~a/
-    word.multisub(
-        patterns=['ər', rf'([{vowels}][ː̯]?)r'], 
-        repls=['a', r'\1ɐ'], 
-        description='Postvocalic /ʁ/ is vocalized to /ɐ~a/')
+    # Postvocalic (but not intervocalic) /r/ is vocalized to /a/
+    word.transform(GermanRVocalization, target='a', description=f'Postvocalic /r/ is vocalized to /a/')
     
     # /l/ > /j/ in syllable coda
     word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')

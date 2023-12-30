@@ -277,6 +277,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     if 'Central German' in regions:    
         # /ei̯/ > /eː/
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
+        
+        # /aʊ̯/ > /aː/
+        word.sub('aʊ̯', 'aː')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
     word.sub('r', 'ʀ')
@@ -421,7 +424,10 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
 def toCentralFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Central Franconian')
-
+    
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+    
     # /xs/ becomes geminate /ss/
     word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
     
@@ -429,6 +435,42 @@ def toCentralFranconian(word, pos='', regions=[], **kwargs):
 
 def toRipuarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Ripuarian')
+
+    # Loss of /-n/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+    
+    # /oː, øː/ > /uː, yː/
+    word.multisub(patterns=['oː', 'øː'], repls=['uː', 'yː'], description='/oː, øː/ > /uː, yː/')
+    
+    # /aː/ > /oː/
+    word.sub('aː', 'oː')
+    
+    # /ɡ~ɣ/ > /j/
+    word.sub('(?<![nŋ])[ɡɣ]', 'j', description='/ɡ~ɣ/ > /j/')
+    
+    # /ʏ/ > /œ/
+    word.sub('ʏ', 'œ')
+    
+    # /iə̯/ > /eː/
+    word.sub('iə̯', 'eː', description='/iə̯/ > /eː/')
+    
+    # /x/ > /ɕ/ except adjacent to back vowels
+    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ɕ', exception=[r'[aɑoɔuʊ][ː̯]*ɕ'], description='/x/ > /ɕ/ except adjacent to back vowels')
+    
+    # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
+    word.multisub(
+        patterns=['nt$', 'nd$'],
+        repls=['ŋk', 'ŋɡ'],
+        syl_type='CLOSED',
+        description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/'
+    )
+    
+    # R-vocalization
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
     return word
 
@@ -469,18 +511,27 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Rhine Franconian')
     
-    # /y/ merged with /i/
-    word.sub('y', 'i', description='/y/ merged with /i/')
+    # /y, ø/ unrounded and merged with /i, e/
+    word.multisub(
+        patterns=['y', 'ø'], 
+        repls=['i', 'e'], 
+        description='/y, ø/ unrounded and merged with /i, e/'
+    )
+    
+    # /iː/ > /aɪ̯/
+    word.sub('iː', 'aɪ̯')
+    
+    # /aː/ > /ɔː/
+    word.sub('aː', 'ɔː')
     
     # /iə̯/ > /iː/
     word.sub('iə̯', 'iː')
     
+    # Loss of word-final /n/ after vowels
+    word.sub(rf'([{vowels}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
+    
     # /z/ > /s/
     word.sub('z', 's')
-    
-    # Verbal infinitive /-ən/ suffix reduces to /-ə/
-    if word.pos == 'VERB':
-        word.sub('ən$', 'ə', description='Verbal infinitive /-ən/ suffix reduces to /-ə/')
     
     # Unstressed /əʀ/ > /ɑ/
     word.sub('(?<!ˈ)əʀ', 'ɑ', description='Unstressed /əʀ/ > /ɑ/')
@@ -489,6 +540,8 @@ def toRhineFranconian(word, pos='', regions=[], **kwargs):
 
 def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Pennsylvania German')
+    
+    word.sub('ʀ', 'ɾ')
     
     return word
 

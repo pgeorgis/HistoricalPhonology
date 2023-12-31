@@ -486,8 +486,12 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
 def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
 
-    # /ʋ/ > /v/
-    word.sub('ʋ', 'v')
+    # /ʋ/ > /v/~/w/
+    word.multisub(
+        patterns=[fr'(?<=[{consonants}])ʋ', 'ʋ'],
+        repls=[r'w', 'v'],
+        description='/ʋ/ > /v/~/w/'
+    )
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
@@ -495,11 +499,12 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
     # /y/ merged with /i/
     word.sub('y', 'i', description='/y/ merged with /i/')
 
-    # Diphthongization of long vowels /iː~yː, uː, oː/ > /æːɪ̯, æːʊ̯, əʊ̯/
+    # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
+    # Unsure, but /uː/ > /æːʊ̯/ seems to occur only before /s/ or word boundary
     word.multisub(
-        patterns=['iː', 'uː', 'oː', 'ɛː'],
-        repls=['æːɪ̯', 'æːʊ̯', 'əʊ̯', 'əɪ̯'],
-        description='Diphthongization of long vowels /iː, uː, oː, əɪ̯/ > /æːɪ̯, æːʊ̯, əʊ̯, əɪ̯/'
+        patterns=['iː', 'uː(?=s|$)', 'uː', 'oː', 'ɛː'],
+        repls=['æːɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯'],
+        description='Diphthongization of long vowels /iː, uː, oː, ɛː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯, ɜɪ̯/'
     )
 
     # /aʊ̯, aɪ̯, yə̯/ > /æːʊ̯, æːɪ̯, əɪ̯/

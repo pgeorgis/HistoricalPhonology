@@ -407,8 +407,11 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /aʊ̯/ > /ɔɪ̯/
     word.sub('aʊ̯', 'ɔɪ̯')
+    
+    # Long /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː')
 
-    # /ɑ/ > /a/
+    # Short /ɑ/ > /a/
     word.sub('ɑ', 'a')
 
     # Final /ə/ is dropped

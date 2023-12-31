@@ -96,7 +96,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         repls=['j', 'iː'],
         description='/ij/ > /iː~j/'
     )
-
+    
+    # Intertonic short non-high vowels lost
+    word.sub(rf'([{vowels}].*[^ˈ])([aɑæɐəɛeoɔœø])([^̯ː].*[{vowels}])', r'\1\3', description='Intertonic short non-high vowels lost')
+    
     return word
 
 ProtoWestGermanic = Lect(

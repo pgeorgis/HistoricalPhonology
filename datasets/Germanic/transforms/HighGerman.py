@@ -187,6 +187,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.multisub(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
         repls=[r'ə', 'ə'], 
+        exception=['ləx$'], # -lich/-lig suffix does not reduce (better explanation?)
         description='Unstressed vowels reduce to schwa')
     
     # /ə/ > /i/ adjacent to velars (unsure)

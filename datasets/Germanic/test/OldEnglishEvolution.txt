@@ -1,11 +1,11 @@
-Old English: 40.7% [118/290] (average 4.3 changes)
+Old English: 41.0% [119/290] (average 4.3 changes)
 
 Old English phones: 33 consonants, 30 vowels
 Consonants: b, d, f, h, j, k, l, l̥, m, n, n̥, n̩, p, r, r̥, s, t, tʰ, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʍ, ʤ, ʧ, θ
 Vowels: a, e, eo̯, i, iː, iːy̯, o, u, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː, ˈɛ
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
-	>Old English: */dˈæːɑ̯deleʧ/ - /dˈæːɑ̯dliːʧ/ <dēadlīċ>
+	>Old English: */dˈey̯dleʧ/ - /dˈæːɑ̯dliːʧ/ <dēadlīċ>
 dˈɑu̯ðɑliːkɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈɑu̯ðɑliːkɑz > dˈɑu̯ðɑlikɑz	Long vowels are shortened in unstressed syllables
@@ -13,15 +13,15 @@ STAGE 2: WEST GERMANIC
 dˈɑu̯ðɑlikɑz > dˈɑu̯ðɑlikɑ	Loss of word final /-z/ suffix
 dˈɑu̯ðɑlikɑ > dˈɑu̯ðɑlik	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 dˈɑu̯ðɑlik > dˈɑu̯dɑlik	/ð/ > /d/
+dˈɑu̯dɑlik > dˈɑu̯dlik	Intertonic short non-high vowels lost
 STAGE 3: NORTH SEA GERMANIC
-dˈɑu̯dɑlik > dˈɑu̯delik	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+dˈɑu̯dlik > dˈøy̯dlik	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 4: OLD ENGLISH
-dˈɑu̯delik > dˈɑu̯deliʧ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-dˈɑu̯deliʧ > dˈæɑ̯deliʧ	Diphthong height harmonization
-dˈæɑ̯deliʧ > dˈæːɑ̯deliʧ	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+dˈøy̯dlik > dˈøy̯dliʧ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
 STAGE 5: LATE OLD ENGLISH
-dˈæːɑ̯deliʧ > dˈæːɑ̯deleʧ	Unstressed vowel reduction
-dˈæːɑ̯deleʧ		Final form
+dˈøy̯dliʧ > dˈey̯dliʧ	Stressed /ø(ː)/ > /e(ː)/
+dˈey̯dliʧ > dˈey̯dleʧ	Unstressed vowel reduction
+dˈey̯dleʧ		Final form
 
 "cheese": /kˈɑːsiː/ <*kāsī>
 	>Old English: */ʧˈeːze/ - /ʧˈiːy̯ze/ <ċīese>
@@ -104,17 +104,17 @@ STAGE 2: OLD ENGLISH
 ˈɑːʧ		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Old English: */ˈɑːnelef/ - /ˈendleo̯vɑn/ <endleofan>
+	>Old English: */ˈæːnlef/ - /ˈendleo̯vɑn/ <endleofan>
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
-STAGE 2: NORTH SEA GERMANIC
-ˈɑi̯nɑlif > ˈɑi̯nelif	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: OLD ENGLISH
-ˈɑi̯nelif > ˈɑːnelif	Diphthong height harmonization
-STAGE 4: LATE OLD ENGLISH
-ˈɑːnelif > ˈɑːnelef	Unstressed vowel reduction
-ˈɑːnelef		Final form
+ˈɑi̯nɑlif > ˈɑi̯nlif	Intertonic short non-high vowels lost
+STAGE 2: OLD ENGLISH
+ˈɑi̯nlif > ˈɑːnlif	Diphthong height harmonization
+ˈɑːnlif > ˈæːnlif	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 3: LATE OLD ENGLISH
+ˈæːnlif > ˈæːnlef	Unstressed vowel reduction
+ˈæːnlef		Final form
 
 "egg": /ˈɑjjɑ̃/ <ajją>
 	>Old English: */ˈejj/ - /ˈæːj/ <ǣġ>
@@ -953,19 +953,6 @@ STAGE 5: LATE OLD ENGLISH
 hˈonæj > hˈonej	Unstressed vowel reduction
 hˈonej		Final form
 
-"hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Old English: */hˈundɑred/ - /hˈundred/ <hundred>
-xˈundɑrɑðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈundɑrɑð > hˈundɑrɑð	/x/ > /h/ except before obstruents or word-finally
-hˈundɑrɑð > hˈundɑrɑd	/ð/ > /d/
-STAGE 2: ANGLO-FRISIAN
-hˈundɑrɑd > hˈundɑræd	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-STAGE 3: LATE OLD ENGLISH
-hˈundɑræd > hˈundɑred	Unstressed vowel reduction
-hˈundɑred		Final form
-
 "hunger": /xˈuŋɡruz/ <hungruz>
 	>Old English: */hˈuŋɡru/ - /hˈuŋɡor/ <hungor>
 xˈuŋɡruz		Etymon
@@ -1400,11 +1387,13 @@ rˈiːʧiː > rˈiːʧeː	Unstressed vowel reduction
 rˈiːʧeː		Final form
 
 "soul": /sˈɑi̯wɑlu/ <saiwalu>
-	>Old English: */sˈɑːwɑlu/ - /sˈɑːwol/ <sāwol>
+	>Old English: */sˈɑːwlu/ - /sˈɑːwol/ <sāwol>
 sˈɑi̯wɑlu		Etymon
-STAGE 1: OLD ENGLISH
-sˈɑi̯wɑlu > sˈɑːwɑlu	Diphthong height harmonization
-sˈɑːwɑlu		Final form
+STAGE 1: WEST GERMANIC
+sˈɑi̯wɑlu > sˈɑi̯wlu	Intertonic short non-high vowels lost
+STAGE 2: OLD ENGLISH
+sˈɑi̯wlu > sˈɑːwlu	Diphthong height harmonization
+sˈɑːwlu		Final form
 
 "sea": /sˈɑi̯wiz/ <saiwiz>
 	>Old English: */sˈæːwe/ - /sˈæː/ <sǣ>
@@ -1748,19 +1737,20 @@ STAGE 2: WEST GERMANIC
 ˈofn		Final form
 
 "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
-	>Old English: */ˈowwɑɫ/ - /ˈuːle/ <ūle>
+	>Old English: */ˈowwɫ/ - /ˈuːle/ <ūle>
 ˈuwwɑlɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuwwɑlɔ̃ː > ˈowwɑlɔ̃ː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 ˈowwɑlɔ̃ː > ˈowwɑlɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 ˈowwɑlɔ̃ > ˈowwɑlɑ	/ɔ̃, ɔ/ suffix > /ɑ/
+ˈowwɑlɑ > ˈowwlɑ	Intertonic short non-high vowels lost
 STAGE 3: ANGLO-FRISIAN
-ˈowwɑlɑ > ˈowwɑlæ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-ˈowwɑlæ > ˈowwɑl	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
+ˈowwlɑ > ˈowwlæ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+ˈowwlæ > ˈowwl	Loss of word-final /æ/, /ɑ/ and /ɑ̃/
 STAGE 4: LATE OLD ENGLISH
-ˈowwɑl > ˈowwɑɫ	/l/ darkens in syllable coda
-ˈowwɑɫ		Final form
+ˈowwl > ˈowwɫ	/l/ darkens in syllable coda
+ˈowwɫ		Final form
 
 "weak": /wˈɑi̯kʷɑz/ <waikwaz>
 	>Old English: */wˈɑːʧʷ/ - /wˈɑːk/ <wāc>
@@ -1939,11 +1929,12 @@ STAGE 3: LATE OLD ENGLISH
 θˈiːu̯deʃ		Final form
 
 "thirteen": /θrˈitexun/ <þritehun>
-	>Old English: */θrˈitehun/ - /θrˈeːo̯tiːy̯ne/ <þreotiene>
+	>Old English: */θrˈithun/ - /θrˈeːo̯tiːy̯ne/ <þreotiene>
 θrˈitexun		Etymon
 STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
-θrˈitehun		Final form
+θrˈitehun > θrˈithun	Intertonic short non-high vowels lost
+θrˈithun		Final form
 
 "press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
 	>Old English: */θrˈyʧɑn/ - /θrˈyʧʧɑn/ <þryċċan>
@@ -2555,6 +2546,20 @@ STAGE 3: OLD ENGLISH
 r̥ˈyɣɣ > r̥ˈyʝʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
 r̥ˈyʝʝ > r̥ˈyʤ	 /ʝʝ/ > /ʤ(ʤ)/
 r̥ˈyʤ		Final form
+
+"hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
+	>Old English: /hˈundred/ <hundred> (6 changes)
+xˈundɑrɑðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈundɑrɑð > hˈundɑrɑð	/x/ > /h/ except before obstruents or word-finally
+hˈundɑrɑð > hˈundɑrɑd	/ð/ > /d/
+hˈundɑrɑd > hˈundrɑd	Intertonic short non-high vowels lost
+STAGE 2: ANGLO-FRISIAN
+hˈundrɑd > hˈundræd	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+STAGE 3: LATE OLD ENGLISH
+hˈundræd > hˈundred	Unstressed vowel reduction
+hˈundred		Final form
 
 "dog": /xˈundɑz/ <hundaz>
 	>Old English: /hˈund/ <hund> (3 changes)

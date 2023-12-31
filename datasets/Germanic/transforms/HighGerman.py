@@ -371,6 +371,13 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
     
+    # /ə/ dropped between a fricative and stop or nasal
+    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
+             exception=['ʁn'],
+             description='/ə/ dropped between a fricative and stop or nasal')
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+    
     return word
 
 def toYiddish(word, pos='', regions=[], **kwargs):

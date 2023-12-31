@@ -84,6 +84,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         repls=['eː', 'eː', 'ei̯', 'oː', 'ou̯'],
         description='/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/')
 
+    # /kʷ, ɡʷ/ merged with /k, ɡ/
+    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
+    
     # High German consonant shift: Phase 1
     # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives 
     # except in word-final position where they were shortened and merged with the existing single consonants
@@ -98,9 +101,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         repls=[r'\1ff', r'\1f', r'\1s̻s̻', r'\1s̻', r'\1xx', r'\1x'],
         description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
     )
-
-    # /kʷ, ɡʷ/ merged with /k, ɡ/
-    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
 
     # High German consonant shift: Phase 2 (by 8th century)
     # /p/ > /pf/ does not occur in Central German
@@ -439,6 +439,9 @@ def toCentralFranconian(word, pos='', regions=[], **kwargs):
     # /xs/ becomes geminate /ss/
     word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
     
+    # /x/ > /ɕ/ except adjacent to back vowels
+    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ɕ', exception=[r'[aɑoɔuʊ][ː̯]*ɕ'], description='/x/ > /ɕ/ except adjacent to back vowels')
+    
     return word
 
 def toRipuarian(word, pos='', regions=[], **kwargs):
@@ -465,9 +468,6 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     
     # /iə̯/ > /eː/
     word.sub('iə̯', 'eː', description='/iə̯/ > /eː/')
-    
-    # /x/ > /ɕ/ except adjacent to back vowels
-    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ɕ', exception=[r'[aɑoɔuʊ][ː̯]*ɕ'], description='/x/ > /ɕ/ except adjacent to back vowels')
     
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     word.multisub(

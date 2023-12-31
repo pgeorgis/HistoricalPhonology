@@ -1,4 +1,4 @@
-Yiddish: 45.5% [112/246] (average 7.8 changes)
+Yiddish: 45.9% [113/246] (average 7.8 changes)
 
 Yiddish phones: 24 consonants, 12 vowels
 Consonants: b, d, f, h, j, k, l, l̩, m, n, n̩, p, s, t, v, z, ŋ, ŋ̩, ɡ, ʀ, ʃ, ʦ, ʧ, χ
@@ -1220,7 +1220,7 @@ nˈaːɡl̩ > nˈaɡl̩	Standard Yiddish and Litvish: Loss of vowel length disti
 nˈaɡl̩		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Yiddish: */nˈakt/ - /nˈakɛt/ <נאַקעט>
+	>Yiddish: */nˈaχt/ - /nˈakɛt/ <נאַקעט>
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1228,14 +1228,17 @@ nˈɑkʷɑðɑ > nˈɑkʷɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈɑkʷɑð > nˈɑkʷɑd	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 nˈɑkʷɑd > nˈɑkɑd	/kʷ, ɡʷ/ merged with /k, ɡ/
-nˈɑkɑd > nˈɑkɑt	High German consonant shift: /d/ > /t/
+nˈɑkɑd > nˈɑxxɑd	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+nˈɑxxɑd > nˈɑxxɑt	High German consonant shift: /d/ > /t/
 STAGE 3: MIDDLE HIGH GERMAN
-nˈɑkɑt > nˈɑkət	Unstressed vowels reduce to schwa
+nˈɑxxɑt > nˈɑxxət	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
-nˈɑkət > nˈɑkt	Schwa elided between licit consonants
+nˈɑxxət > nˈɑxət	Loss of gemination
 STAGE 5: YIDDISH
-nˈɑkt > nˈakt	/ɑ/ > /a/
-nˈakt		Final form
+nˈɑxət > nˈaxət	/ɑ/ > /a/
+nˈaxət > nˈaxt	/ə/ dropped between a fricative and stop or nasal
+nˈaxt > nˈaχt	/x/ > /χ/
+nˈaχt		Final form
 
 "name": /nˈɑmɔːː/ <namô>
 	>Yiddish: */nˈam/ - /nˈɔmɛn/ <נאָמען>
@@ -1843,22 +1846,6 @@ STAGE 3: YIDDISH
 ˈʊp͡f > ˈʊf	/p͡f/ simplified to /f/
 ˈʊf		Final form
 
-"weak": /wˈɑi̯kʷɑz/ <waikwaz>
-	>Yiddish: */vˈɛɪ̯k/ - /vˈɛɪ̯χ/ <ווייך>
-wˈɑi̯kʷɑz		Etymon
-STAGE 1: WEST GERMANIC
-wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
-wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-wˈɑi̯kʷ > wˈei̯kʷ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-wˈei̯kʷ > wˈei̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈei̯k > ʋˈei̯k	/w/ > /ʋ/
-STAGE 4: YIDDISH
-ʋˈei̯k > vˈei̯k	/ʋ/ > /v/
-vˈei̯k > vˈɛɪ̯k	Short vowels laxen
-vˈɛɪ̯k		Final form
-
 "warm": /wˈɑrmɑz/ <warmaz>
 	>Yiddish: */vˈaʀm/ - /vˈaʀɛm/ <וואַרעם>
 wˈɑrmɑz		Etymon
@@ -2052,7 +2039,7 @@ vˈʏʀm > vˈɪʀm	Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /�
 vˈɪʀm		Final form
 
 "thick": /θˈekuz/ <þekuz>
-	>Yiddish: */dˈɛk/ - /dˈɪk/ <דיק>
+	>Yiddish: */dˈɛχ/ - /dˈɪk/ <דיק>
 θˈekuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
@@ -2060,13 +2047,15 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 θˈekʷiː > θˈekʷ	Loss of /-i/ suffix
 θˈekʷ > θˈek	/kʷ, ɡʷ/ merged with /k, ɡ/
-θˈek > dˈek	/θ/ > /d/
+θˈek > θˈex	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+θˈex > dˈex	/θ/ > /d/
 STAGE 3: EARLY NEW HIGH GERMAN
-dˈek > dˈeːk	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+dˈex > dˈeːx	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: YIDDISH
-dˈeːk > dˈek	Standard Yiddish and Litvish: Loss of vowel length distinctions
-dˈek > dˈɛk	Short high and mid vowels laxen and/or lower
-dˈɛk		Final form
+dˈeːx > dˈex	Standard Yiddish and Litvish: Loss of vowel length distinctions
+dˈex > dˈɛx	Short high and mid vowels laxen and/or lower
+dˈɛx > dˈɛχ	/x/ > /χ/
+dˈɛχ		Final form
 
 "thirteen": /θrˈitexun/ <þritehun>
 	>Yiddish: */dʀˈɪsəən/ - /dʀˈaɪ̯ʦn̩/ <דרײַצן>
@@ -3742,6 +3731,24 @@ STAGE 3: YIDDISH
 ˈuːs > ˈaʊ̯s	Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/
 ˈaʊ̯s > ˈɔɪ̯s	/aʊ̯/ > /ɔɪ̯/
 ˈɔɪ̯s		Final form
+
+"weak": /wˈɑi̯kʷɑz/ <waikwaz>
+	>Yiddish: /vˈɛɪ̯χ/ <ווייך> (10 changes)
+wˈɑi̯kʷɑz		Etymon
+STAGE 1: WEST GERMANIC
+wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
+wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+wˈɑi̯kʷ > wˈei̯kʷ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+wˈei̯kʷ > wˈei̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
+wˈei̯k > wˈei̯x	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: EARLY NEW HIGH GERMAN
+wˈei̯x > ʋˈei̯x	/w/ > /ʋ/
+STAGE 4: YIDDISH
+ʋˈei̯x > vˈei̯x	/ʋ/ > /v/
+vˈei̯x > vˈɛɪ̯x	Short vowels laxen
+vˈɛɪ̯x > vˈɛɪ̯χ	/x/ > /χ/
+vˈɛɪ̯χ		Final form
 
 "water": /wˈɑtɔːr/ <watōr>
 	>Yiddish: /vˈasəʀ/ <וואַסער> (9 changes)

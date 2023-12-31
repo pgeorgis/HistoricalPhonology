@@ -1,4 +1,4 @@
-Bavarian: 16.3% [39/239] (average 5.9 changes)
+Bavarian: 16.7% [40/239] (average 6.0 changes)
 
 Bavarian phones: 25 consonants, 30 vowels
 Consonants: b̥, d, d̥, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, r, s, t, x, ç, ŋ, ɡ̊, ʃ, ʋ, ʦ
@@ -1777,7 +1777,7 @@ nˈɑxts > nˈɑxt	Loss of word final /-(i)z/ suffix
 nˈɑxt		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Bavarian: */nˈɑkt/ - /nˈakad̥/ <nackad>
+	>Bavarian: */nˈɑxət/ - /nˈakad̥/ <nackad>
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1785,12 +1785,13 @@ nˈɑkʷɑðɑ > nˈɑkʷɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈɑkʷɑð > nˈɑkʷɑd	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 nˈɑkʷɑd > nˈɑkɑd	/kʷ, ɡʷ/ merged with /k, ɡ/
-nˈɑkɑd > nˈɑkɑt	High German consonant shift: /d/ > /t/
+nˈɑkɑd > nˈɑxxɑd	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+nˈɑxxɑd > nˈɑxxɑt	High German consonant shift: /d/ > /t/
 STAGE 3: MIDDLE HIGH GERMAN
-nˈɑkɑt > nˈɑkət	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-nˈɑkət > nˈɑkt	Schwa elided between licit consonants
-nˈɑkt		Final form
+nˈɑxxɑt > nˈɑxxət	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+nˈɑxxət > nˈɑxət	Loss of gemination
+nˈɑxət		Final form
 
 "name": /nˈɑmɔːː/ <namô>
 	>Bavarian: */nˈɑm/ - /nˈaːma/ <Nama>
@@ -2506,22 +2507,6 @@ STAGE 3: EARLY NEW HIGH GERMAN
 STAGE 1: OLD HIGH GERMAN
 ˈupp > ˈup͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ˈup͡f		Final form
-
-"weak": /wˈɑi̯kʷɑz/ <waikwaz>
-	>Bavarian: */ʋˈoɐ̯ɡ̊/ - /ʋˈoɐ̯x/ <woach>
-wˈɑi̯kʷɑz		Etymon
-STAGE 1: WEST GERMANIC
-wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
-wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-wˈɑi̯kʷ > wˈei̯kʷ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-wˈei̯kʷ > wˈei̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
-STAGE 3: UPPER GERMAN
-wˈei̯k > ʋˈei̯k	/w/ > /ʋ/
-STAGE 4: BAVARIAN
-ʋˈei̯k > ʋˈoɐ̯k	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-ʋˈoɐ̯k > ʋˈoɐ̯ɡ̊	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-ʋˈoɐ̯ɡ̊		Final form
 
 "warm": /wˈɑrmɑz/ <warmaz>
 	>Bavarian: */ʋˈɑam/ - /ʋˈɒɐm/ <wårm>
@@ -3342,6 +3327,22 @@ STAGE 2: MIDDLE HIGH GERMAN
 STAGE 3: BAVARIAN
 ˈuːs > ˈau̯s	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 ˈau̯s		Final form
+
+"weak": /wˈɑi̯kʷɑz/ <waikwaz>
+	>Bavarian: /ʋˈoɐ̯x/ <woach> (7 changes)
+wˈɑi̯kʷɑz		Etymon
+STAGE 1: WEST GERMANIC
+wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
+wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+wˈɑi̯kʷ > wˈei̯kʷ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+wˈei̯kʷ > wˈei̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
+wˈei̯k > wˈei̯x	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: UPPER GERMAN
+wˈei̯x > ʋˈei̯x	/w/ > /ʋ/
+STAGE 4: BAVARIAN
+ʋˈei̯x > ʋˈoɐ̯x	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʋˈoɐ̯x		Final form
 
 "weather": /wˈeðrɑ̃/ <wedrą>
 	>Bavarian: /ʋˈeta/ <Wetta> (7 changes)

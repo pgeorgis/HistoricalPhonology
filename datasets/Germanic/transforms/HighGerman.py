@@ -651,6 +651,21 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toAlemannic(word, pos='', regions=[], **kwargs):
+    word.set_stage('Alemannic')
+    
+    return word
+
+def toSwabian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Swabian')
+    
+    return word
+
+def toAlsatian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Alsatian')
+    
+    return word
+    
 def toSwissGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Swiss German')
 
@@ -684,7 +699,21 @@ MiddleHighGerman = Lect(
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
-    innovations = [toUpperGerman, toSwissGerman],
+    innovations = [toUpperGerman, toAlemannic, toSwissGerman],
+    regions = [UpperGerman]
+)
+
+Alsatian = Lect(
+    name = "Alsatian",
+    ancestor = MiddleHighGerman,
+    innovations = [toUpperGerman, toAlemannic, toAlsatian],
+    regions = [UpperGerman]
+)
+
+Swabian = Lect(
+    name = "Swabian",
+    ancestor = MiddleHighGerman,
+    innovations = [toUpperGerman, toAlemannic, toSwabian],
     regions = [UpperGerman]
 )
 

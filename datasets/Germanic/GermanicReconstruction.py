@@ -7,7 +7,7 @@ from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
 from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman 
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
-from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Luxembourgish, Ripuarian, PennsylvaniaGerman
+from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Swabian, Alsatian, Luxembourgish, Ripuarian, PennsylvaniaGerman
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 lang_functions = {
@@ -38,6 +38,8 @@ lang_functions = {
     'German':StandardGerman,
     'Yiddish':Yiddish,
     'Bavarian':Bavarian,
+    'Swabian':Swabian,
+    'Alsatian':Alsatian,
     'Swiss German':SwissGerman,
 }
 

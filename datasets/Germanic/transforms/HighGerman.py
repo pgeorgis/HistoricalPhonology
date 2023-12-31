@@ -226,6 +226,11 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         description='Regressive voicing assimilation'
     )
     
+    # /nt/ revoices to /nd/
+    word.sub(fr'([{vowels}][ː̯]*)nt', r'\1nd', 
+             exception=['^ˈ?und[eə]r$'], # not <unter> 'UNDER'
+             description='/nt/ revoices to /nd/')
+    
     word.set_stage('Early New High German')
     # /ə/ elided between licit consonants
     word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])', 

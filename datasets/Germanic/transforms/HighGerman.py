@@ -371,11 +371,11 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
     
-    # /ə/ dropped between a fricative and stop or nasal
+    # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
     word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
              exception=['ʁn'],
-             description='/ə/ dropped between a fricative and stop or nasal')
+             description='/ə/ dropped between an oral obstruent and a nasal')
     word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
     
     return word
@@ -628,7 +628,17 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         patterns=[rf'(?<=[{vowels}])b̥?', rf'(?<=[{vowels}])d̥?', rf'(?<=[{vowels}])ɡ̊?'],
         repls=['p', 't', 'k'],
         description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
-    ) 
+    )
+    
+    
+    # /ə/ dropped between an oral obstruent and a nasal
+    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
+             description='/ə/ dropped between an oral obstruent and a nasal')
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+    
+    # Loss of word-final /n/ after vowels
+    word.sub(rf'([{vowels}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
 
     # Postvocalic (but not intervocalic) /r/ is vocalized to /a/
     word.transform(GermanRVocalization, target='a', description=f'Postvocalic /r/ is vocalized to /a/')

@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.constants import vowels, obstruents
+from histphon.constants import vowels, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
 
 def GermanicAspiration(word):

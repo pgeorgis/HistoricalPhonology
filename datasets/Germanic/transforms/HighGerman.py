@@ -6,7 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation, degeminate, devoice_dict
 from histphon.reconstruction import Lect, Region
-from histphon.constants import vowels, consonants, obstruents
+from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
@@ -283,7 +283,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # /ou̯/ > /au̯/
     word.sub('ou̯', 'aʊ̯')
 
-    # /uo̯/ > /uə̯/
+    # /uo̯, io̯/ > /uə̯, iə̯/
     word.multisub(
         patterns=['uo̯', 'io̯'],
         repls=['uə̯', 'iə̯'],
@@ -654,11 +654,51 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 def toAlemannic(word, pos='', regions=[], **kwargs):
     word.set_stage('Alemannic')
     
+    # /uo̯/ > /uə̯/
+    word.multisub(
+        patterns=['uo̯'],
+        repls=['uə̯'],
+        description='/uo̯/ reduced to /uə̯/'
+    )
+    
     return word
 
 def toSwabian(word, pos='', regions=[], **kwargs):
     word.set_stage('Swabian')
     
+    # /io̯/ > /iə̯/
+    word.multisub(
+        patterns=['io̯'],
+        repls=['iə̯'],
+        description='/io̯/ reduced to /iə̯/'
+    )
+    
+    # /ei̯/ > /ɔe̯/ # TODO skip /ei̯/ ? makes more sense that it went directly from /ɑi̯/ to /ɔe̯/
+    word.sub('ei̯', 'ɔe̯')
+    
+    # /øː/ > /ae̯/
+    word.sub('øː', 'ae̯')
+    
+    # Voicing distinction lost on stops; all become voiced/lenis
+    word.multisub(
+        patterns=['p|b̥', 't|d̥', 'k|ɡ̊'],
+        repls=['b', 'd', 'ɡ'],
+        description='Voicing distinction lost on stops'
+    )
+    
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    
+    # /-ən/ suffix > /-a/
+    word.sub('ən$', 'a', description='/-ən/ suffix > /-a/')
+    
+    # /r/ > /ʁ/
+    word.sub('r', 'ʁ')
+    # /əʁ/ > /ʌ/
+    word.sub('ə[ʀr]', 'ʌ', description='/əʁ/ > /ʌ/')
+    # Post-vocalic /ʁ/ > /ʕ/
+    word.transform(GermanRVocalization, target='ʕ', description='Post-vocalic /ʁ/ > /ʕ/')
+
     return word
 
 def toAlsatian(word, pos='', regions=[], **kwargs):

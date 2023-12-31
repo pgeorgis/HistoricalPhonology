@@ -108,12 +108,14 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         word.multisub(
             patterns=['tt', '^t', '(?<=[lrmnŋ])t'],
             repls=['ʦ', 'ʦ', 'ʦ'],
+            exception=['ʦr'],
             description='Central High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
         )
     else:
         word.multisub(
             patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
             repls=['p͡f', 'p͡f', 'p͡f', 'ʦ', 'ʦ', 'ʦ'],
+            exception=['(ʦ|p͡f)r'],
             description='(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
         )
     if 'Upper German' in regions:
@@ -629,7 +631,6 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         repls=['p', 't', 'k'],
         description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
     )
-    
     
     # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))

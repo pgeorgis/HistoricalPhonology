@@ -104,7 +104,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # High German consonant shift: Phase 2 (by 8th century)
     # /p/ > /pf/ does not occur in Central German
-    if 'Central German' in regions:
+    if 'Central Germany' in regions:
         word.multisub(
             patterns=['tt', '^t', '(?<=[lrmnŋ])t'],
             repls=['ʦ', 'ʦ', 'ʦ'],
@@ -118,7 +118,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             exception=['(ʦ|p͡f)r'],
             description='(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
         )
-    if 'Upper German' in regions:
+    if 'Switzerland' in regions:
         word.multisub(
             patterns=['kk', '^k', '(?<=[lrmnŋ])k'],
             repls=['k͡x', 'k͡x', 'k͡x'],
@@ -127,7 +127,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /β, ɣ/ > /b, ɡ/ in all positions
     # Central German: /ɣ/ > /ɡ/ in all positions 
-    if 'Central German' in regions:
+    if 'Central Germany' in regions:
         word.sub('ɣ', 'ɡ', description='/ɣ/ > /ɡ/ in all positions')
         word.sub('β', 'v')
     else:
@@ -135,14 +135,14 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # High German consonant shift: Phase 3 (~8-9th century)
     # Not in Central Franconian (Luxembourgish, Ripuarian)
-    if 'Central German' not in regions:
+    if 'Central Germany' not in regions:
         word.sub('d', 't', description='High German consonant shift: /d/ > /t/')
     # /b, ɡ/ > /p, k/ occurs only in geminates except in Upper German
     word.multisub(
         patterns=['bb', 'ɡɡ'], 
         repls=['pp', 'kk'],
         description='High German consonant shift: /b, ɡ/ > /p, k/')
-    if 'Upper German' in regions:
+    if 'Upper Germany' in regions:
         word.multisub(
             patterns=['b+', 'ɡ+'], 
             repls=['b̥', 'ɡ̊'],
@@ -245,7 +245,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # Exception: DE schlagen
     # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
-    if 'Central German' not in regions:
+    if 'Central Germany' not in regions:
         word.add_irregularity(
             etymons=['slˈɑxɑnɑ̃'],
             patterns=['h'],
@@ -255,6 +255,29 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
     word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
+    
+    # Upper German
+    if 'Upper Germany' in regions:
+        word.set_stage('Upper German')
+        
+        word.sub('w', 'ʋ')
+    
+        word.sub('ao̯', 'ou̯')
+
+        # /ɑ/ > /ɒ/
+        word.sub('ɑ', 'ɒ')
+        
+        word.sub('ʃʃ', 'ʃ')
+        
+        # Loss of voicing distinction on stops and fricatives
+        word.multisub(
+            patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z'],
+            repls=['b̥', 'd̥', 'ɡ̊', 'f', 's'],
+            description='Loss of voicing distinction on stops'
+        )
+        
+        # Loss of final schwa
+        word.sub('ə$', '', description='Loss of final schwa')
     
     return word
 
@@ -290,7 +313,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
         description='/uo̯, io̯/ reduced to /uə̯, iə̯/'
     )
     
-    if 'Central German' in regions:    
+    if 'Central Germany' in regions:    
         # /ei̯/ > /eː/
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
         
@@ -576,30 +599,6 @@ def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
     
     return word
 
-def toUpperGerman(word, pos='', regions=[], **kwargs):
-    word.set_stage('Upper German')
-    
-    word.sub('w', 'ʋ')
-    
-    word.sub('ao̯', 'ou̯')
-
-    # /ɑ/ > /ɒ/
-    word.sub('ɑ', 'ɒ')
-    
-    word.sub('ʃʃ', 'ʃ')
-    
-    # Loss of voicing distinction on stops and fricatives
-    word.multisub(
-        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z'],
-        repls=['b̥', 'd̥', 'ɡ̊', 'f', 's'],
-        description='Loss of voicing distinction on stops'
-    )
-    
-    # Loss of final schwa
-    word.sub('ə$', '', description='Loss of final schwa')
-    
-    return word
-
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
     
@@ -720,8 +719,9 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
     return word
 
 # Define regions
-UpperGerman = Region(name='Upper German')
-CentralGerman = Region(name='Central German')
+UpperGermany = Region(name='Upper Germany')
+CentralGermany = Region(name='Central Germany')
+Switzerland = Region(name='Switzerland', macroregion=UpperGermany)
 
 # Define lects
 OldHighGerman = Lect(
@@ -739,29 +739,29 @@ MiddleHighGerman = Lect(
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = MiddleHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toSwissGerman],
-    regions = [UpperGerman]
+    innovations = [toAlemannic, toSwissGerman],
+    regions = [Switzerland]
 )
 
 Alsatian = Lect(
     name = "Alsatian",
     ancestor = MiddleHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toAlsatian],
-    regions = [UpperGerman]
+    innovations = [toAlemannic, toAlsatian],
+    regions = [UpperGermany]
 )
 
 Swabian = Lect(
     name = "Swabian",
     ancestor = MiddleHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toSwabian],
-    regions = [UpperGerman]
+    innovations = [toAlemannic, toSwabian],
+    regions = [UpperGermany]
 )
 
 Bavarian = Lect(
     name = "Bavarian",
     ancestor = MiddleHighGerman,
-    innovations = [toUpperGerman, toBavarian],
-    regions = [UpperGerman]
+    innovations = [toBavarian],
+    regions = [UpperGermany]
 )
 
 StandardGerman = Lect(
@@ -780,19 +780,19 @@ Luxembourgish = Lect(
     name = "Luxembourgish",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
-    regions = [CentralGerman]
+    regions = [CentralGermany]
 )
 
 Ripuarian = Lect(
     name = "Ripuarian",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
-    regions = [CentralGerman]
+    regions = [CentralGermany]
 )
 
 PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
-    regions = [CentralGerman]
+    regions = [CentralGermany]
 )

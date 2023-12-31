@@ -103,11 +103,19 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
 
     # High German consonant shift: Phase 2 (by 8th century)
-    word.multisub(
-        patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
-        repls=['p͡f', 'p͡f', 'p͡f', 'ʦ', 'ʦ', 'ʦ'],
-        description='High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
-    )
+    # /p/ > /pf/ does not occur in Central German
+    if 'Central German' in regions:
+        word.multisub(
+            patterns=['tt', '^t', '(?<=[lrmnŋ])t'],
+            repls=['ʦ', 'ʦ', 'ʦ'],
+            description='Central High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
+        )
+    else:
+        word.multisub(
+            patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
+            repls=['p͡f', 'p͡f', 'p͡f', 'ʦ', 'ʦ', 'ʦ'],
+            description='(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
+        )
     if 'Upper German' in regions:
         word.multisub(
             patterns=['kk', '^k', '(?<=[lrmnŋ])k'],

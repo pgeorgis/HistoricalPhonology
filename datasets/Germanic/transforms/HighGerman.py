@@ -578,11 +578,13 @@ def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
 
 def toUpperGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Upper German')
-
     
     word.sub('w', 'ʋ')
     
     word.sub('ao̯', 'ou̯')
+
+    # /ɑ/ > /ɒ/
+    word.sub('ɑ', 'ɒ')
     
     word.sub('ʃʃ', 'ʃ')
     

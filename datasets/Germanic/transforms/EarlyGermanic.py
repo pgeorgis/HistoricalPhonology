@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex, Lect
-from histphon.constants import vowels, consonants, obstruents 
+from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
@@ -40,6 +40,11 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         repls=['ɛː', 'ɔː'],
         description='Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/'
     )
+    
+    # Relic of Verner's Law:
+    # /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
+    # Note: unsure if the requirement of a preceding long vowel is valid, but is needed to distinguish <BLOOD> from <BATH> 
+    word.sub('(?<=ː)θ(?=(i?jɑn)?[ɑɔ][̃ː]*$)', 'ð', description="Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix")
 
     # Loss of word-final /-(i)z/ suffix
     # Adjectives lose only /-z/, others (= nouns) lose /-iz/

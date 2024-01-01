@@ -1,3 +1,4 @@
+from collections import defaultdict
 import os
 import sys
 from pathlib import Path
@@ -95,17 +96,19 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.sub_syl(rf'([{vowels}].*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ vocalizes to /u̯/ in syllable coda')
 
     # Final obstruent devoicing
+    devoice_map = defaultdict(lambda x: x+'̥')
+    devoice_map['ɡ'] = 'ɡ̊'
     word.set_rule(
         func=finalDevoicing, 
         phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
-        #devoice_dict=defaultdict(lambda x: x+'̥'),
+        devoice_dict=devoice_map,
         description='Final obstruent devoicing')
 
     # MIDDLE DUTCH (c. 1150-1500 CE)
     word.set_stage('Middle Dutch')
 
     # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
-    word.sub('(?<!ː)[vw]', 'ʋ', description='/w, v/ merged to /ʋ/')
+    word.sub('(?<!ː)[vw](?!̥)', 'ʋ', description='/w, v/ merged to /ʋ/')
 
     # Voiceless fricatives become voiced syllable-initially
     word.multisub(
@@ -162,7 +165,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.sub('ə$', '', description='Final /ə/ is dropped')
 
     # /ŋɡ/ simplifies to /ŋ/
-    word.sub('ŋ[ɡk]', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+    word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
     
     word.set_stage('Early Modern Dutch')
 
@@ -205,7 +208,7 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
     word.sub('ɑː', 'aː', description='Long /ɑː/ is fronted to /aː/')
 
     # /ɣ, x/ merged to /χ/
-    word.sub('[ɣx]', 'χ', description='/ɣ, x/ merged to /χ/')
+    word.sub('[ɣx][̥̊]?', 'χ', description='/ɣ, x/ merged to /χ/')
 
     return word
 
@@ -217,7 +220,7 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 
     # /v, z, ɣ/ merge with /f, s, χ/
     word.multisub(
-        patterns=['[ɣx]', '[fv]', '[sz]'], 
+        patterns=['[ɣx][̥̊]?', '[fv][̥̊]?', '[sz][̥̊]?'], 
         repls=['χ', 'f', 's'], 
         description='/v, z, ɣ/ merge with /f, s, χ/')
     

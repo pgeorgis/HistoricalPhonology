@@ -1,3 +1,4 @@
+from collections import defaultdict
 import os
 import re
 import sys
@@ -211,16 +212,16 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
 
     # Final devoicing (not in Upper German)
+    devoice_map = defaultdict(lambda x: x+'̥')
+    devoice_map['ɡ'] = 'ɡ̊'
     if 'Upper Germany' not in regions:
         word.set_rule(
             func=finalDevoicing, 
             phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
-            #devoice_dict=defaultdict(lambda x: x+'̥'),
+            devoice_dict=devoice_map,
             id='final obstruent devoicing',
-            description='Final obstruent devoicing')
+            description='Allophonic final obstruent devoicing')
     
-    devoice_map = devoice_dict.copy()
-    del devoice_map['ʁ']
     word.set_rule(
         func=regressiveVoicingAssimilation,
         devoice_dict=devoice_map,
@@ -259,7 +260,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
-    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
+    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))', 
              r'\1ː', 
              exception=[r'ː([ʦŋ]|.͡)'],
              syl_type='ALL',
@@ -376,7 +377,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     word.sub('ɑ', 'a')
 
     # /ŋɡ/ simplified to /ŋ/
-    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
+    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
     
     # /ʋ/ > /v/
     word.sub('ʋ', 'v')
@@ -386,6 +387,9 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     
     # /x/ > /ç/ except adjacent to back vowels
     word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ç', exception=[r'[aɑoɔuʊ][ː̯]*ç'], description='/x/ > /ç/ except adjacent to back vowels')
+
+    # Central and northern dialects: /ɡ̊/ merged with /ç/
+    word.sub('(?<=[iɪyʏeɛøœ])ɡ̊$', 'ç', description='Non-southern German: /ɡ̊/ merged with /ç/')
 
     # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
     if word.pos == 'NOUN_FEM':
@@ -513,8 +517,8 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     word.multisub(
-        patterns=['nt$', 'nd$'],
-        repls=['ŋk', 'ŋɡ'],
+        patterns=['nt$', 'nd̥$'],
+        repls=['ŋk', 'ŋɡ̊'],
         syl_type='CLOSED',
         description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/'
     )

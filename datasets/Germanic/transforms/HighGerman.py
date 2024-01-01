@@ -210,13 +210,14 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /m/ > /n/ in syllable coda before another consonant
     word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
 
-    # Final devoicing
-    word.set_rule(
-        func=finalDevoicing, 
-        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
-        #devoice_dict=defaultdict(lambda x: x+'̥'),
-        id='final obstruent devoicing',
-        description='Final obstruent devoicing')
+    # Final devoicing (not in Upper German)
+    if 'Upper Germany' not in regions:
+        word.set_rule(
+            func=finalDevoicing, 
+            phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+            #devoice_dict=defaultdict(lambda x: x+'̥'),
+            id='final obstruent devoicing',
+            description='Final obstruent devoicing')
     
     devoice_map = devoice_dict.copy()
     del devoice_map['ʁ']

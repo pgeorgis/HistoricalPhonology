@@ -713,6 +713,9 @@ def toAlsatian(word, pos='', regions=[], **kwargs):
     # /ɒː/ > /oː/
     word.sub('ɒː', 'oː')
     
+    # /uː/ > /yː/
+    word.sub('uː', 'yː')
+    
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
     

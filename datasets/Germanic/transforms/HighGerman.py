@@ -98,7 +98,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         rf'([{vowels}]̯?ː?)t(?=$)',
         rf'([{vowels}]̯?ː?)k(?=ˈ?[{vowels}])',
         rf'([{vowels}]̯?ː?)k(?=$)'],
-        repls=[r'\1ff', r'\1f', r'\1s̻s̻', r'\1s̻', r'\1xx', r'\1x'],
+        repls=[r'\1ff', r'\1ff', r'\1s̻s̻', r'\1s̻s̻', r'\1xx', r'\1xx'],
         description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
     )
 
@@ -160,7 +160,10 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     )
 
     # /s/ > /ʃ/ before another consonant (not before another /s/)
-    word.sub_syl(rf'^s(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
+    if 'Central Germany' in regions or 'Upper Germany' in regions:
+        word.sub_syl(rf's(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant')
+    else: # Standard German: only in syllable onset
+        word.sub_syl(rf'^s(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
 
     # /θ/ > /d/
     word.sub('θ', 'd')
@@ -172,9 +175,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle High German')
-
-    # /au̯/ > /ou̯/
-    word.sub('ɑu̯', 'ou̯')
 
     # /iɔ/ > /iu̯/
     word.sub(r'i(ː)?ɔ', r'i\1u̯', description='/iɔ/ > /iu̯/')
@@ -256,6 +256,15 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
     word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
     
+    # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
+    # affricates count like two consonants
+    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
+             r'\1ː', 
+             exception=[r'ː([ʦŋ]|.͡)'],
+             syl_type='ALL',
+             use_context=True,
+             description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
+    
     # Upper German
     if 'Upper Germany' in regions:
         word.set_stage('Upper German')
@@ -278,20 +287,11 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         
         # Loss of final schwa
         word.sub('ə$', '', description='Loss of final schwa')
-    
     return word
 
 def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Early New High German')
 
-    # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
-    # affricates count like two consonants
-    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}])?([{consonants}]̩)?($|[{vowels}]))', 
-             r'\1ː', 
-             exception=[r'ː([ʦŋ]|.͡)'],
-             syl_type='ALL',
-             use_context=True,
-             description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
 
     # # Lengthening of stressed short vowels in open syllables
     # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 
@@ -660,6 +660,9 @@ def toAlemannic(word, pos='', regions=[], **kwargs):
         description='/uo̯/ reduced to /uə̯/'
     )
     
+    # /ou̯/ > /au̯/
+    word.sub('ou̯', 'au̯')
+    
     return word
 
 def toSwabian(word, pos='', regions=[], **kwargs):
@@ -702,19 +705,46 @@ def toSwabian(word, pos='', regions=[], **kwargs):
 
 def toAlsatian(word, pos='', regions=[], **kwargs):
     word.set_stage('Alsatian')
+
+    # Loss of /-n/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
+    
+    # /ɒː/ > /oː/
+    word.sub('ɒː', 'oː')
+    
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    
+    # /r/ > /ʁ/
+    word.sub('r', 'ʁ')
     
     return word
     
 def toSwissGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Swiss German')
 
+    # /io̯, iu̯/ > /yː/
     word.sub('i[ou]̯', 'yː')
+    
+    # Short /e, i/ round to /ø, y/ adjacent to /ʋ/
+    word.multisub(
+        patterns=[r'(ʋˈ?)e(?!ː|r)', r'(ʋˈ?)i(?!ː|r)'],
+        repls=[r'\1ø', r'\1y'],
+        description='Short /e, i/ round to /ø, y/ adjacent to /ʋ/'
+    )
     
     # /k͡x~x/ > /χ/
     word.sub('(k͡)?x+', 'χ', description='/k͡x~x/ > /χ/')
     
     # /ɛ/ > /æ/
-    word.sub('ɛ', 'æ') 
+    word.sub('ɛ', 'æ')
+    # /ei̯/ > /æi̯/
+    word.sub('ei̯', 'æi̯')
+    
+    # Loss of /-n/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
 
     return word
 

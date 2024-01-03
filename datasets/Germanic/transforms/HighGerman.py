@@ -403,9 +403,13 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
     
     # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
-    word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
-             exception=['ʁn'],
-             description='/ə/ dropped between an oral obstruent and a nasal')
+    word.multisub(
+        patterns=[fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])',
+                  fr'(?<=[l])ə([{nasals}])',
+                  ],
+        repls=['', r'\1̩'],
+        exception=['ʁn'],
+        description='/ə/ dropped between an oral obstruent and a nasal')
     word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
     
     return word

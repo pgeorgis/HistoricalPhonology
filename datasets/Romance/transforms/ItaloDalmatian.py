@@ -3,6 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+from phonUtils.phonTransforms import unstressedVowelReduction
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
@@ -130,11 +131,7 @@ def ItaloDalmatian2Corsican(word, **kwargs):
     )
 
     #Unstressed /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
-        repls=['e', 'o'],
-        description='Unstressed /ɛ, ɔ/ > /e, o/'
-    )
+    word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
     
     return word 
 
@@ -224,12 +221,8 @@ def ItaloDalmatian2Italian(word, **kwargs):
     )
 
     #Unstressed /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
-        repls=['e', 'o'],
-        description='Unstressed /ɛ, ɔ/ > /e, o/'
-    )
-
+    word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
+    
     #Vowel raising before palatals: /o/ > /u/
     word.multisub(
         patterns=['o(?=[jʎɲ])'],

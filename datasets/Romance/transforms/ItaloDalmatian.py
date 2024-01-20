@@ -121,6 +121,21 @@ def ItaloDalmatian(word, **kwargs):
 def ItaloDalmatian2Corsican(word, **kwargs):
     word.set_stage('Corsican')
     
+    #/ɪ, ʊ/ > /i, u/
+    # except before /r/, /ɪ/ > /e/
+    word.multisub(
+        patterns=['ɪ(?=r)', 'ɪ', 'ʊ'],
+        repls=['e', 'i', 'u'],
+        description='Vowel shift: /ɪ, ʊ/ > /i~e, u/'
+    )
+
+    #Unstressed /ɛ, ɔ/ > /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ > /e, o/'
+    )
+    
     return word 
 
 

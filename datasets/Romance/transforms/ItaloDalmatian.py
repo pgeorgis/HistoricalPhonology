@@ -4,12 +4,11 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import unstressedVowelReduction, degeminate
-from histphon.reconstruction import Lect
-from histphon.constants import consonants 
+from histphon.reconstruction import Lect, Region
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
 
-def ItaloDalmatian(word, **kwargs):
+def ItaloDalmatian(word, regions=[], **kwargs):
     
     word.set_stage('Italo-Dalmatian')
 
@@ -37,11 +36,17 @@ def ItaloDalmatian(word, **kwargs):
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
-    #Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ > /ʦ, ʣ, ʧ, ʤ/
+    # Italian peninsula and Sicily: Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ > /ʦ, ʣ, ʧ, ʤ/
+    # Corsica: /ɡʲ, dʲ/ > /ɟ/ instead
+    if 'Corsica' in regions:
+        word.sub('[ɡd]ʲ', 'ɟ', description='Corsica: /ɡʲ, dʲ/ > /ɟ/')
+        nxt_descr = 'Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/'
+    else:
+        nxt_descr = 'Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/'
     word.multisub(
         patterns=['skʲ', 'kʲ', 'ɡʲ', '^tʲ', 'tʲ', '^dʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
         repls=['ʃ', 'ʧ', 'ʤ', 'ʧ', 'ʦ', 'ʤ', 'ʣ', r'\1\1'],
-        description='Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/'
+        description=nxt_descr
     )
 
     #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
@@ -120,7 +125,7 @@ def ItaloDalmatian(word, **kwargs):
     return word
 
 
-def ItaloDalmatian2Corsican(word, **kwargs):
+def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
     word.set_stage('Corsican')
     
     #/ɪ, ʊ/ > /i, u/
@@ -140,8 +145,8 @@ def ItaloDalmatian2Corsican(word, **kwargs):
     return word 
 
 
-def ItaloDalmatian2Italian(word, **kwargs):
-    word.set_stage('Italian')
+def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
+    word.set_stage('Standard Italian')
 
     #/ɪ, ʊ/ > /e, o/ in unstressed syllables
     #/ɪ/ > /i/ in posttonic, non-final syllables
@@ -236,7 +241,7 @@ def ItaloDalmatian2Italian(word, **kwargs):
 
     return word
 
-def SouthernItalian(word, **kwargs):
+def SouthernItalian(word, regions=[], **kwargs):
     word.set_stage('Southern Italian')
 
     #/au̯/ > /aw/
@@ -267,7 +272,7 @@ def SouthernItalian(word, **kwargs):
 
     return word
 
-def SouthItalian2Neapolitan(word, **kwargs):
+def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     word.set_stage('Neapolitan')
 
     #/ɪ, ʊ/ > /e, o/ in unstressed syllables
@@ -325,7 +330,7 @@ def SouthItalian2Neapolitan(word, **kwargs):
 
     return word
 
-def SouthItalian2Sicilian(word, **kwargs):
+def SouthItalian2Sicilian(word, regions=[], **kwargs):
     
     word.set_stage('Sicilian')
 
@@ -429,13 +434,14 @@ Neapolitan = Lect(
 Italian = Lect(
     name = "Italian",
     ancestor = ProtoItaloDalmatian,
-    innovations = [ItaloDalmatian2Italian],
+    innovations = [ItaloDalmatian2StandardItalian],
     regions = [Italy]
 )
 
+Corsica = Region('Corsica', macroregion=Italy)
 Corsican = Lect(
     name = "Corsican",
     ancestor = ProtoItaloDalmatian,
     innovations = [ItaloDalmatian2Corsican],
-    regions = [Italy]
+    regions = [Corsica]
 )

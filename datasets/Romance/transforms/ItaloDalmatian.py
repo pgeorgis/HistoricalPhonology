@@ -3,8 +3,9 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import unstressedVowelReduction
+from phonUtils.phonTransforms import unstressedVowelReduction, degeminate
 from histphon.reconstruction import Lect
+from histphon.constants import consonants 
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
 
@@ -130,8 +131,11 @@ def ItaloDalmatian2Corsican(word, **kwargs):
         description='Vowel shift: /ɪ, ʊ/ > /i~e, u/'
     )
 
-    #Unstressed /ɛ, ɔ/ > /e, o/
+    # Unstressed /ɛ, ɔ/ > /e, o/
     word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
+    
+    # Degemination of palatal consonants except /ʦ/
+    word.transform(degeminate, phones=['ʎ', 'ɲ', 'ʃ', 'ʣ'], description='Palatal consonants de-geminate')
     
     return word 
 

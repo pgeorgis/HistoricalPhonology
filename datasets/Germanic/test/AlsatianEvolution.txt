@@ -1,4 +1,4 @@
-Alsatian: 26.4% [58/220] (average 6.3 changes)
+Alsatian: 26.4% [58/220] (average 6.4 changes)
 
 Alsatian phones: 24 consonants, 27 vowels
 Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, v, w, x, ŋ, ɡ̊, ʁ, ʃ, ʋ, ʦ
@@ -773,11 +773,13 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 fˈɔːti > fˈuo̯ti	Stressed /ɔː/ > /uo̯/
 fˈuo̯ti > fˈyə̯ti	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-fˈyə̯ti > fˈyə̯t	Loss of /-u, -i/ suffixes
-fˈyə̯t > fˈyə̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+fˈyə̯ti > fˈyə̯s̻s̻i	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
-fˈyə̯s̻s̻ > fˈyə̯ss	/s̻/ merged with /s/
-STAGE 4: ALSATIAN
+fˈyə̯s̻s̻i > fˈyə̯s̻s̻ə	Unstressed vowels reduce to schwa
+fˈyə̯s̻s̻ə > fˈyə̯ssə	/s̻/ merged with /s/
+STAGE 4: UPPER GERMAN
+fˈyə̯ssə > fˈyə̯ss	Loss of final schwa
+STAGE 5: ALSATIAN
 fˈyə̯ss > fˈyə̯s	Loss of gemination
 fˈyə̯s		Final form
 
@@ -2045,13 +2047,14 @@ STAGE 2: OLD HIGH GERMAN
 swˈɔːtiː > swˈuo̯tiː	Stressed /ɔː/ > /uo̯/
 swˈuo̯tiː > sˈuo̯tiː	/w/ lost before rounded vowels
 sˈuo̯tiː > sˈyə̯tiː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-sˈyə̯tiː > sˈyə̯t	Loss of /-u, -i/ suffixes
-sˈyə̯t > sˈyə̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈyə̯tiː > sˈyə̯s̻s̻iː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
-sˈyə̯s̻s̻ > sˈyə̯ss	/s̻/ merged with /s/
-sˈyə̯ss > zˈyə̯ss	Initial and intervocalic /s/ > /z/
+sˈyə̯s̻s̻iː > sˈyə̯s̻s̻ə	Unstressed vowels reduce to schwa
+sˈyə̯s̻s̻ə > sˈyə̯ssə	/s̻/ merged with /s/
+sˈyə̯ssə > zˈyə̯ssə	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
-zˈyə̯ss > sˈyə̯ss	Loss of voicing distinction on stops
+zˈyə̯ssə > sˈyə̯ssə	Loss of voicing distinction on stops
+sˈyə̯ssə > sˈyə̯ss	Loss of final schwa
 STAGE 5: ALSATIAN
 sˈyə̯ss > sˈyə̯s	Loss of gemination
 sˈyə̯s		Final form
@@ -2476,12 +2479,11 @@ d̥ˈyːnəʁ		Final form
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-θˈuːsundi > θˈuːsyndi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-θˈuːsyndi > θˈuːsynd	Loss of /-u, -i/ suffixes
-θˈuːsynd > θˈuːsynt	High German consonant shift: /d/ > /t/
-θˈuːsynt > dˈuːsynt	/θ/ > /d/
+θˈuːsundi > θˈuːsund	Loss of /-u, -i/ suffixes
+θˈuːsund > θˈuːsunt	High German consonant shift: /d/ > /t/
+θˈuːsunt > dˈuːsunt	/θ/ > /d/
 STAGE 3: MIDDLE HIGH GERMAN
-dˈuːsynt > dˈuːsənt	Unstressed vowels reduce to schwa
+dˈuːsunt > dˈuːsənt	Unstressed vowels reduce to schwa
 dˈuːsənt > dˈuːzənt	Initial and intervocalic /s/ > /z/
 dˈuːzənt > dˈuːzənd	/nt/ revoices to /nd/
 STAGE 4: UPPER GERMAN
@@ -2821,9 +2823,10 @@ xˈuːðiz > xˈuːði	Loss of word final /-(i)z/ suffix
 xˈuːði > hˈuːði	/x/ > /h/ except before obstruents or word-finally
 hˈuːði > hˈuːdi	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
-hˈuːdi > hˈyːdi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-hˈyːdi > hˈyːd	Loss of /-u, -i/ suffixes
-hˈyːd > hˈyːt	High German consonant shift: /d/ > /t/
+hˈuːdi > hˈuːd	Loss of /-u, -i/ suffixes
+hˈuːd > hˈuːt	High German consonant shift: /d/ > /t/
+STAGE 3: ALSATIAN
+hˈuːt > hˈyːt	/uː/ > /yː/
 hˈyːt		Final form
 
 "dog": /xˈundɑz/ <hundaz>
@@ -3191,18 +3194,20 @@ STAGE 5: ALSATIAN
 ʋˈɒsəʁ		Final form
 
 "wild": /wˈilθijɑz/ <wilþijaz>
-	>Alsatian: /ʋˈild̥/ <wild> (7 changes)
+	>Alsatian: /ʋˈild̥/ <wild> (8 changes)
 wˈilθijɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈilθijɑz > wˈilθijɑ	Loss of word final /-z/ suffix
 wˈilθijɑ > wˈilθij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈilθij > wˈilθiː	/ij/ > /iː~j/
 STAGE 2: OLD HIGH GERMAN
-wˈilθiː > wˈilθ	Loss of /-u, -i/ suffixes
-wˈilθ > wˈild	/θ/ > /d/
-STAGE 3: UPPER GERMAN
-wˈild > ʋˈild	/w/ > /ʋ/
-ʋˈild > ʋˈild̥	Loss of voicing distinction on stops
+wˈilθiː > wˈildiː	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+wˈildiː > wˈildə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+wˈildə > ʋˈildə	/w/ > /ʋ/
+ʋˈildə > ʋˈild̥ə	Loss of voicing distinction on stops
+ʋˈild̥ə > ʋˈild̥	Loss of final schwa
 ʋˈild̥		Final form
 
 "wind": /wˈindɑz/ <windaz>

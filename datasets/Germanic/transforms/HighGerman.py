@@ -39,6 +39,11 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')    
 
+    # Loss of /-i, -u/ suffix (seemingly only after coronals/dentals?)
+    # not when plural suffix
+    if not re.search('PL', word.pos):
+        word.sub(rf'([{vowels}].*[tdθð])[ui]$', r'\1', description='Loss of /-u, -i/ suffixes')
+        
     # High German umlaut: /ɑ, o, u, ɑu̯/ > [ɛ, ø, y, øy̯] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
     # unsure if /ɑ/ > /ɛ/ or /æ/, TBD # TODO 
@@ -56,10 +61,6 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     )
     # /eu̯/ > /io̯/ when not umlauted
     word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/ when not umlauted')
-    # Loss of /-i/ suffix following cementing of umlaut
-    #word.sub(rf'([{vowels}].*)iː?$', r'\1', description='Loss of /-i/ suffix')
-    # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
-    word.sub(rf'([{vowels}].*[tdθð])[ui]ː?$', r'\1', description='Loss of /-u, -i/ suffixes')
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')

@@ -132,8 +132,26 @@ def Early2LateMiddleChinese(word, pos='', **kwargs):
     # /ɲ~ȵ/ > /ɻ/
     word.sub('[ɲȵ]', 'ɻ', description='/ɲ~ȵ/ > /ɻ/')
     
-    # Voiced stops become voiced aspirated
-    word.sub(r'([bdɡ])', r'\1ʰ', description='Voiced stops become voiced aspirated')
+    # EMC palatals become retroflex
+    word.multisub(
+        patterns=['ʧ', 'ʤ'],
+        repls=['ʈ͡ʂ', 'ɖ͡ʐ'],
+        description='EMC palatals become retroflex'
+    ) 
+    
+    # Voiced stops and affricates become voiced aspirated
+    word.sub(r'([bdɡʣ]|ɖ͡ʐ)', r'\1ʰ', description='Voiced stops and affricates become voiced aspirated')
+
+    # /ɨ/ > /j/ (unsure)
+    word.sub('ɨ', 'j')
+    
+    # Loss of velarization (unsure)
+    word.sub('ˠ', '', description='Loss of velarization')
+    
+    # /pj/ + back vowel > /f~v/
+    word.sub('pj(?=[aɑɐʌou])', 'f', description='/pj/ + back vowel > /f~v/')
+    # /mj/ + back vowel > /ɱ/
+    word.sub('mj(?=[aɑɐʌou])', 'ɱ', description='/mj/ + back vowel > /ɱ/')
     
     return word
 

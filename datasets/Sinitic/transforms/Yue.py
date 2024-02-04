@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
-from transforms.EarlySinitic import MiddleChinese
+from transforms.EarlySinitic import LateMiddleChinese
 
 def MC2Yue(word, **kwargs):
     word.set_stage('Yue')
@@ -12,12 +12,12 @@ def MC2Yue(word, **kwargs):
 
 Cantonese = Lect(
     name = "Cantonese",
-    ancestor = MiddleChinese,
+    ancestor = LateMiddleChinese,
     innovations = [MC2Yue]
 )
 
 Hoisanese = Lect(
     name = "Hoisanese",
-    ancestor = MiddleChinese,
+    ancestor = LateMiddleChinese,
     innovations = [MC2Yue]
 )

@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
-from transforms.EarlySinitic import MiddleChinese
+from transforms.EarlySinitic import LateMiddleChinese
 
 def MC2Gan(word, **kwargs):
     word.set_stage('Gan')
@@ -12,6 +12,6 @@ def MC2Gan(word, **kwargs):
 
 Gan = Lect(
     name = "Gan",
-    ancestor = MiddleChinese,
+    ancestor = LateMiddleChinese,
     innovations = [MC2Gan]
 )

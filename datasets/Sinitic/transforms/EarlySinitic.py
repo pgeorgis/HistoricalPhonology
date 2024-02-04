@@ -1,5 +1,5 @@
 from histphon.reconstruction import Lect, Reflex
-from histphon.constants import vowels
+from histphon.constants import vowels, tonemes
 
 def Old2MiddleChinese(word, pos='', **kwargs):
     word = Reflex(word)
@@ -126,8 +126,25 @@ def Old2MiddleChinese(word, pos='', **kwargs):
 
     return word
 
+def Early2LateMiddleChinese(word, pos='', **kwargs):
+    word.set_stage('Late Middle Chinese')
+    
+    # /ɲ~ȵ/ > /ɻ/
+    word.sub('[ɲȵ]', 'ɻ', description='/ɲ~ȵ/ > /ɻ/')
+    
+    # Voiced stops become voiced aspirated
+    word.sub(r'([bdɡ])', r'\1ʰ', description='Voiced stops become voiced aspirated')
+    
+    return word
+
 # Define lects
 MiddleChinese = Lect(
     name = "Middle Chinese",
     innovations = [Old2MiddleChinese]
+)
+
+LateMiddleChinese = Lect(
+    name = "Late Middle Chinese",
+    ancestor=MiddleChinese,
+    innovations = [Early2LateMiddleChinese],
 )

@@ -2,7 +2,7 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from transforms.EarlySinitic import MiddleChinese
+from transforms.EarlySinitic import LateMiddleChinese
 from histphon.reconstruction import Lect
 
 def MC2Wu(word, **kwargs):
@@ -17,7 +17,7 @@ def Wu2Shanghainese(word, **kwargs):
 
 Wu = Lect(
     name = "Wu",
-    ancestor = MiddleChinese,
+    ancestor = LateMiddleChinese,
     innovations = [MC2Wu]
 )
 

@@ -294,7 +294,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
 def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Early New High German')
-
+    
+    # /mb/ simplifies to /mm/
+    word.sub('mb', 'mm', description='/mb/ simplifies to /mm/')
 
     # # Lengthening of stressed short vowels in open syllables
     # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', 
@@ -662,6 +664,9 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
 def toAlemannic(word, pos='', regions=[], **kwargs):
     word.set_stage('Alemannic')
+    
+    # /mb/ simplifies to /mm/
+    word.sub(r'mb[̥̊]?', 'mm', description='/mb/ simplifies to /mm/')
     
     # /uo̯/ > /uə̯/
     word.multisub(

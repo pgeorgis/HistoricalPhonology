@@ -237,6 +237,13 @@ def toBelarusian(word, **kwargs):
     # Palatalization lost on /r/
     word.modify_rule(id='palatalization', add_exceptions=['rʲ'])
     word.sub('rʲ', 'r', description='Palatalization lost on /r/')
+    
+    # <ч, ш, ж> harden
+    word.multisub(
+        patterns=[r'([ʧʃʒ])ʲ?', r'([ʧʃʒ]ˈ?)ɵ'],
+        repls=[r'\1', r'\1o'],
+        description='Palatal sibilants <ч, ш, ж> harden'
+        )
 
     # Loss of /j/ word-finally (only after /i~ɨ/?)
     word.sub(r'([ɨi])j$', r'\1', description='Loss of /j/ word-finally')

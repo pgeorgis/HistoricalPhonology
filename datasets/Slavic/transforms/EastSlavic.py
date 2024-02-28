@@ -36,7 +36,7 @@ def toEastSlavic(word, regions=[], **kwargs):
     # Fleeting vowel epenthesis to resolve illegal sequences 
     word.set_rule(
         patterns=[r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'],
-        repls=[r'\2\3ˈo\6'],
+        repls=[r'\2\3\4ˈo\6'],
         immediate=True,
         priority=1,
         description='Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/'

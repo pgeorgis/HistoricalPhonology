@@ -242,6 +242,14 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub(fr'([{vowels}][ː̯]*)nt', r'\1nd', 
              exception=['^ˈ?und[eə]r$'], # not <unter> 'UNDER'
              description='/nt/ revoices to /nd/')
+    # Sporadic revoicing of /lt/ > /ld/
+    word.add_irregularity(
+            etymons=['skˈelduz'],
+            patterns=['lt'],
+            repls=['ld'],
+            description='Sporadic revoicing of /lt/ > /ld/'
+        )
+    
     
     word.set_stage('Early New High German')
     # /ə/ elided between licit consonants

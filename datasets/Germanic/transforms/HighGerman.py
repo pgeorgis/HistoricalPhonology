@@ -177,6 +177,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # Initial /w, h/ are dropped before another consonant
     word.sub(rf'^[wh](?=[{consonants}])', '', description='Initial /w, h/ are dropped before another consonant')
 
+    # /e/ > /ɪ/ before /l/ (not when labials follow) (unsure when?)
+    word.sub('e(?=l[^pbfvʋmw])', 'ɪ', description='/e/ > /ɪ/ before /l/')
+
     return word
 
 def toMiddleHighGerman(word, pos='', regions=[], **kwargs):

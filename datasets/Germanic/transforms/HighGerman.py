@@ -440,6 +440,7 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # Loss of final obstruent devoicing
     word.end_rule('final obstruent devoicing')
+    word.sub('[̥̊]', '', description='Loss of final obstruent devoicing')
 
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')

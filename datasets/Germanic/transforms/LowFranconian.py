@@ -25,6 +25,15 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
              exception=[f'[{consonants}]{3,}'],
              description='Elision of intertonic unstressed vowels')
 
+    # Old Dutch umlaut: /ɑ/ > [ɛ] when /j/ follows in the next syllable
+    word.set_rule(
+        patterns=[rf'ɑ(?=ː?[{consonants}]*j)',
+                  ],
+        repls=['ɛ'],
+        id='Old Dutch umlaut',
+        description='Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable'
+    )
+
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 

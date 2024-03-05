@@ -204,9 +204,6 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /ə/ > /i/ adjacent to velars (unsure)
     word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')
     
-    # /i/ rounds to /y/ when surrounded by labials within a syllable
-    word.sub_syl(r'(?<=[mpbfv])(ˈ)?i(?=[mpbfv])', r'\1y', syl_type='ALL', description='/i/ rounds to /y/ when surrounded by labials')
-
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
 
@@ -216,9 +213,6 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /ŋɡ/ > /ŋ/ within syllables
     word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
     
-    # /m/ > /n/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
-
     # Final devoicing (not in Upper German)
     devoice_map = defaultdict(lambda x: x+'̥')
     devoice_map['ɡ'] = 'ɡ̊'
@@ -239,7 +233,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     )
     
     # /nt/ revoices to /nd/
-    word.sub(fr'([{vowels}][ː̯]*)nt', r'\1nd', 
+    word.sub(fr'([{vowels}][ː̯]*)([nm])t', r'\1\2d', 
              exception=['^ˈ?und[eə]r$'], # not <unter> 'UNDER'
              description='/nt/ revoices to /nd/')
     # Sporadic revoicing of /lt/ > /ld/
@@ -260,6 +254,22 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     
     # Syllabification of nasals and /l/
     word.sub(rf'([^{vowels}ː̯mnŋlʀr][̯ː]*)([lmnŋ])(?=[^ˈ{vowels}]|$)', r'\1\2̩', description='Syllabification of nasals and /l/')
+    
+    # /i, e, ɛ/ round to /y, ø, œ/ when surrounded by labials within a syllable
+    # (not /m/ seemingly, so far)
+    if 'Central Germany' not in regions:
+        word.multisub(
+            patterns=[
+                r'(?<=[pbfvw])(ˈ)?i(?=[lnm]?[pbfvw])',
+                r'(?<=[pbfvw])(ˈ)?[eɛ](?=[lnm]?[pbfvw])'
+                ],
+            repls=[r'\1y', r'\1ø'],
+            syl_type='ALL',
+            description='/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable'
+        )
+
+    # /m/ > /n/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}ˌ].*)m(?!$)', r'\1n', syl_type='CLOSED', description='/m/ > /n/ in syllable coda before another consonant')
     
     # Exception: DE schlagen
     # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
@@ -361,8 +371,9 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
                   rf'u(?![ː̯]|.̯)',
                   rf'o(?![ː̯]|.̯)',
                   rf'e(?![ː̯]|.̯)',
+                  rf'ø(?![ː̯]|.̯)',
                   ],
-        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'œ'],
         id='Germanic short vowel laxening',
         description='Short high and mid vowels laxen and/or lower'
     )
@@ -633,6 +644,7 @@ def toBavarian(word, pos='', regions=[], **kwargs):
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
+
     # Bavarian diphthong shifts
     word.multisub(
         patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯'],
@@ -640,6 +652,21 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/'
     )
 
+    # /yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+    word.multisub(
+        patterns=['yː', 'øː', 'ø'], 
+        repls=['iː', 'eː', 'ɛ'], 
+        description='/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/'
+    )
+    
+    # Short /y/ laxens to /ʏ/ or backs to /u/ before velars
+    word.multisub(
+        patterns=['y(?=[kɡxŋ])', 'y'],
+        repls=['u', 'ʏ'],
+        description='Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere'
+    )
+    word.sub('y', 'ʏ', description='Short /y/ laxens to /ʏ/')
+    
     # Long high vowels become diphthongs
     word.multisub(
         patterns=['iː', 'uː'],
@@ -709,8 +736,16 @@ def toSwabian(word, pos='', regions=[], **kwargs):
     # /ei̯/ > /ɔe̯/ # TODO skip /ei̯/ ? makes more sense that it went directly from /ɑi̯/ to /ɔe̯/
     word.sub('ei̯', 'ɔe̯')
     
-    # /øː/ > /ae̯/
-    word.sub('øː', 'ae̯')
+
+    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/ (shared with Yiddish)
+    word.multisub(
+        patterns=['œ', 'øː', 'ʏ', 'yː'],
+        repls=['ɛ', 'eː', 'ɪ', 'iː'],
+        description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
+    )
+    
+    # /iː, eː/ > /ae̯/
+    word.sub(rf'[ie]ː(?![{vowels}])', 'ae̯', description='/iː, eː/ > /ae̯/')
     
     # Voicing distinction lost on stops; all become voiced/lenis
     word.multisub(

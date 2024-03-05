@@ -1,4 +1,4 @@
-Swiss German: 42.4% [114/269] (average 6.3 changes)
+Swiss German: 42.8% [115/269] (average 6.3 changes)
 
 Swiss German phones: 21 consonants, 26 vowels
 Consonants: b̥, d̥, f, h, j, k, l, m, n, p, p͡f, r, s, t, w, ŋ, ɡ̊, ʃ, ʋ, ʦ, χ
@@ -534,8 +534,8 @@ fˈeːd̥ər		Final form
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
-STAGE 2: MIDDLE HIGH GERMAN
-fˈimf > fˈymf	/i/ rounds to /y/ when surrounded by labials
+STAGE 2: EARLY NEW HIGH GERMAN
+fˈimf > fˈymf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
 fˈymf > fˈynf	/m/ > /n/ in syllable coda before another consonant
 fˈynf		Final form
 
@@ -1547,9 +1547,10 @@ STAGE 2: OLD HIGH GERMAN
 sˈɑmd > sˈɑmt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: MIDDLE HIGH GERMAN
 sˈɑmt > zˈɑmt	Initial and intervocalic /s/ > /z/
-zˈɑmt > zˈɑnt	/m/ > /n/ in syllable coda before another consonant
-zˈɑnt > zˈɑnd	/nt/ revoices to /nd/
-STAGE 4: UPPER GERMAN
+zˈɑmt > zˈɑmd	/nt/ revoices to /nd/
+STAGE 4: EARLY NEW HIGH GERMAN
+zˈɑmd > zˈɑnd	/m/ > /n/ in syllable coda before another consonant
+STAGE 5: UPPER GERMAN
 zˈɑnd > zˈɒnd	/ɑ/ > /ɒ/
 zˈɒnd > sˈɒnd̥	Loss of voicing distinction on stops
 sˈɒnd̥		Final form
@@ -1946,24 +1947,6 @@ STAGE 5: UPPER GERMAN
 ʦwəssˈiːɡ̊əwə > ʦʋəssˈiːɡ̊əʋə	/w/ > /ʋ/
 ʦʋəssˈiːɡ̊əʋə > ʦʋəssˈiːɡ̊əʋ	Loss of final schwa
 ʦʋəssˈiːɡ̊əʋ		Final form
-
-"twelve": /twˈɑliɸ/ <twalif>
-	>Swiss German: */ʦʋˈælf/ - /ʦʋˈølf/ <zwölf>
-twˈɑliɸ		Etymon
-STAGE 1: WEST GERMANIC
-twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: MIDDLE HIGH GERMAN
-ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
-STAGE 5: UPPER GERMAN
-ʦwˈɛlf > ʦʋˈɛlf	/w/ > /ʋ/
-STAGE 6: SWISS GERMAN
-ʦʋˈɛlf > ʦʋˈælf	/ɛ/ > /æ/
-ʦʋˈælf		Final form
 
 "oven": /ˈuɸnɑz/ <ufnaz>
 	>Swiss German: */ˈoːfn̩/ - /ˈoːfə/ <Ofe>
@@ -3784,6 +3767,23 @@ STAGE 2: UPPER GERMAN
 STAGE 3: SWISS GERMAN
 ʦʋˈei̯ > ʦʋˈøi̯	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
 ʦʋˈøi̯		Final form
+
+"twelve": /twˈɑliɸ/ <twalif>
+	>Swiss German: /ʦʋˈølf/ <zwölf> (7 changes)
+twˈɑliɸ		Etymon
+STAGE 1: WEST GERMANIC
+twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
+ʦwˈɛlf > ʦwˈølf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
+STAGE 5: UPPER GERMAN
+ʦwˈølf > ʦʋˈølf	/w/ > /ʋ/
+ʦʋˈølf		Final form
 
 "over": /ˈuβiri/ <ubiri>
 	>Swiss German: /ˈyːb̥ər/ <über> (6 changes)

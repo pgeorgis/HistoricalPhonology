@@ -1,4 +1,4 @@
-German: 69.4% [202/291] (average 7.7 changes)
+German: 69.8% [203/291] (average 7.7 changes)
 
 German phones: 29 consonants, 23 vowels
 Consonants: b, b̥, d, d̥, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ɡ̊, ʁ, ʃ, ʦ
@@ -631,9 +631,10 @@ STAGE 1: WEST GERMANIC
 lˈɑmbɑz > lˈɑmbɑ	Loss of word final /-(i)z/ suffix
 lˈɑmbɑ > lˈɑmb	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE HIGH GERMAN
-lˈɑmb > lˈɑnb	/m/ > /n/ in syllable coda before another consonant
-lˈɑnb > lˈɑnb̥	Allophonic final obstruent devoicing
-STAGE 3: STANDARD GERMAN
+lˈɑmb > lˈɑmb̥	Allophonic final obstruent devoicing
+STAGE 3: EARLY NEW HIGH GERMAN
+lˈɑmb̥ > lˈɑnb̥	/m/ > /n/ in syllable coda before another consonant
+STAGE 4: STANDARD GERMAN
 lˈɑnb̥ > lˈanb̥	/ɑ/ > /a/
 lˈanb̥		Final form
 
@@ -1228,24 +1229,6 @@ STAGE 6: STANDARD GERMAN
 ʦʋəsˈiːɡəʋə > ʦʋəsˈaɪ̯ɡəʋə	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 ʦʋəsˈaɪ̯ɡəʋə > ʦvəsˈaɪ̯ɡəvə	/ʋ/ > /v/
 ʦvəsˈaɪ̯ɡəvə		Final form
-
-"twelve": /twˈɑliɸ/ <twalif>
-	>German: */ʦvˈɛlf/ - /ʦvˈœlf/ <zwölf>
-twˈɑliɸ		Etymon
-STAGE 1: WEST GERMANIC
-twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: MIDDLE HIGH GERMAN
-ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
-STAGE 5: EARLY NEW HIGH GERMAN
-ʦwˈɛlf > ʦʋˈɛlf	/w/ > /ʋ/
-STAGE 6: STANDARD GERMAN
-ʦʋˈɛlf > ʦvˈɛlf	/ʋ/ > /v/
-ʦvˈɛlf		Final form
 
 "over": /ˈuβiri/ <ubiri>
 	>German: */ˈɔʏ̯bəʁə/ - /ˈyːbɐ/ <über>
@@ -2344,8 +2327,8 @@ fˈeːdɐ		Final form
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
-STAGE 2: MIDDLE HIGH GERMAN
-fˈimf > fˈymf	/i/ rounds to /y/ when surrounded by labials
+STAGE 2: EARLY NEW HIGH GERMAN
+fˈimf > fˈymf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
 fˈymf > fˈynf	/m/ > /n/ in syllable coda before another consonant
 STAGE 3: EARLY NEW HIGH GERMAN
 fˈynf > fˈʏnf	Short high and mid vowels laxen and/or lower
@@ -3794,10 +3777,11 @@ STAGE 2: OLD HIGH GERMAN
 sˈɑmd > sˈɑmt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: MIDDLE HIGH GERMAN
 sˈɑmt > zˈɑmt	Initial and intervocalic /s/ > /z/
-zˈɑmt > zˈɑnt	/m/ > /n/ in syllable coda before another consonant
-zˈɑnt > zˈɑnd	/nt/ revoices to /nd/
-zˈɑnd > zˈɑnd̥	Allophonic final obstruent devoicing
-STAGE 4: STANDARD GERMAN
+zˈɑmt > zˈɑmd	/nt/ revoices to /nd/
+zˈɑmd > zˈɑmd̥	Allophonic final obstruent devoicing
+STAGE 4: EARLY NEW HIGH GERMAN
+zˈɑmd̥ > zˈɑnd̥	/m/ > /n/ in syllable coda before another consonant
+STAGE 5: STANDARD GERMAN
 zˈɑnd̥ > zˈand̥	/ɑ/ > /a/
 zˈand̥		Final form
 
@@ -4284,6 +4268,26 @@ STAGE 3: STANDARD GERMAN
 ʦʋˈei̯ > ʦʋˈaɪ̯	/ei̯/ > /aɪ̯/
 ʦʋˈaɪ̯ > ʦvˈaɪ̯	/ʋ/ > /v/
 ʦvˈaɪ̯		Final form
+
+"twelve": /twˈɑliɸ/ <twalif>
+	>German: /ʦvˈœlf/ <zwölf> (9 changes)
+twˈɑliɸ		Etymon
+STAGE 1: WEST GERMANIC
+twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
+ʦwˈɛlf > ʦwˈølf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
+STAGE 5: EARLY NEW HIGH GERMAN
+ʦwˈølf > ʦʋˈølf	/w/ > /ʋ/
+ʦʋˈølf > ʦʋˈœlf	Short high and mid vowels laxen and/or lower
+STAGE 6: STANDARD GERMAN
+ʦʋˈœlf > ʦvˈœlf	/ʋ/ > /v/
+ʦvˈœlf		Final form
 
 "oven": /ˈuɸnɑz/ <ufnaz>
 	>German: /ˈoːfn̩/ <Ofen> (6 changes)

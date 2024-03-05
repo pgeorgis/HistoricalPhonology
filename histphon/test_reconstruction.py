@@ -5,10 +5,14 @@ import os
 import re
 import sys
 from pathlib import Path
+import editdistance
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa, _is_vowel
 from histphon.utils import strip_ch
+
+def length_norm_LD(s1, s2):
+    return editdistance.eval(s1, s2) / max([len(s1), len(s2)])
 
 class ReconstructionFile:
     def __init__(self, infile, ancestor, sep='\t'):
@@ -90,6 +94,7 @@ def test_forms(langs,
                warn_unused=False, 
                log=None, 
                verbose=False, 
+               dist_func=length_norm_LD,
                **kwargs):
     ref_langs = set(l for entry in test_data for l in test_data[entry])
     for lang in langs:
@@ -99,6 +104,7 @@ def test_forms(langs,
         correct = []
         incorrect = []
         changes = []
+        sims = []
         all_reflexes = []
         consonants = set()
         vowels = set()
@@ -122,27 +128,31 @@ def test_forms(langs,
                     correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
                     changes.append(reflex.getNchanges())
                 else:
-                    incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs))
+                    dist = min([dist_func(etymonPhon, ref) for ref in phonRefs])
+                    incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs, dist))
+                    sims.append(1-dist)
                 all_reflexes.append(reflex)
         n_correct = len(correct)
         total = n_correct + len(incorrect)
         accuracy = (n_correct / total)*100
+        avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims))
+        avg_sim_percent = round(100 * (1-avg_sim), 2)
         try:
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
-        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}] (average {round(avg_changes, 1)} changes)'
+        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}, AVG SIMILARITY: {avg_sim_percent}%] (average {round(avg_changes, 1)} changes)'
         print(s)
         s += f'\n\n{lang} phones: {len(consonants)} consonants, {len(vowels)} vowels'
         s += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
         s += f'\nVowels: {", ".join(sorted(list(vowels)))}'
         if trace_incorrect:
-            for concept, etymonOrth, etymonPhon, reflex, refs in incorrect:
+            for concept, etymonOrth, etymonPhon, reflex, refs, dist in incorrect:
                 hyp = reflex.form
                 orthRefs = [pair[0] for pair in refs]
                 phonRefs = [pair[-1] for pair in refs]
                 l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>' 
-                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}>'
+                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}> (DIST: {round(dist, 2)})'
                 if verbose:
                     print(l1)
                     print(l2)

@@ -143,16 +143,17 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             repls=[r'\1tt', 't'],
             description='High German consonant shift: /d/ > /t(t)/'
         )
-    # /b, ɡ/ > /p, k/ occurs only in geminates except in Upper German
-    word.multisub(
-        patterns=['bb', 'ɡɡ'], 
-        repls=['pp', 'kk'],
-        description='High German consonant shift: /b, ɡ/ > /p, k/')
+    # /b, ɡ/ > /p~b̥, k~ɡ̊/ occurs only in geminates except in Upper German
     if 'Upper Germany' in regions:
         word.multisub(
-            patterns=['b+', 'ɡ+'], 
+            patterns=['b', 'ɡ'], 
             repls=['b̥', 'ɡ̊'],
             description='Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/')
+    else:
+        word.multisub(
+            patterns=['bb', 'ɡɡ'], 
+            repls=['pp', 'kk'],
+            description='High German consonant shift: /b, ɡ/ > /p, k/')
 
 
     # /β/ > /b/ intervocalically and after /l/
@@ -640,10 +641,6 @@ def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
 
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
-    
-    # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
-
 
     # Bavarian diphthong shifts
     word.multisub(
@@ -683,10 +680,13 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         description='Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs'
     ) 
     word.multisub(
-        patterns=[rf'(?<=[{vowels}])b̥?', rf'(?<=[{vowels}])d̥?', rf'(?<=[{vowels}])ɡ̊?'],
+        patterns=[rf'(?<=[{vowels}])b̥?(?![̥̊]?b)', rf'(?<=[{vowels}])d̥?(?![̥̊]?d)', rf'(?<=[{vowels}])ɡ̊?(?![̥̊]?ɡ)'],
         repls=['p', 't', 'k'],
         description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
     )
+
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants)+['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
     
     # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))

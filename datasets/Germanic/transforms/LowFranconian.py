@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
@@ -141,7 +141,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         description='Unstressed vowels reduce to /ə/')
     
     # /io̯/ > /ie̯/
-    word.sub('io̯', 'ie̯')
+    word.sub('io̯', 'iə̯')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
@@ -178,7 +178,8 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     
     word.set_stage('Early Modern Dutch')
 
-    word.sub('ie̯', 'iː')
+    if 'Flanders' not in regions:
+        word.sub('iə̯', 'iː')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
@@ -275,6 +276,28 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default empty function/class to do this
     word.set_stage('West Flemish')
 
+    word.sub('s(?=[kxh])', 'ʃ', description='/sx/ > /ʃx/')
+    word.sub('ɦ', '')
+    word.sub('ɣ', 'ɦ')
+    word.sub('x', 'h')
+    
+    word.sub('r', 'ɾ')
+    
+    word.sub('ou̯', 'u')
+    word.sub('ɑː', 'ɒː')
+    
+    # /ɫ/ > /w/ in coda before another consonant
+    word.sub_syl(f'(?<!^)ɫ(?=[{consonants}])', 'w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in coda before another consonant')
+    word.sub('ɑ(?=w)', 'ɔ', description='/ɑ/ > /ɔ/ before /w/')
+
+    # Short vowels lower/laxen
+    word.multisub(
+        patterns=[rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',],
+        repls=['ɔ', 'æ'],
+        description='Short mid vowels laxen and lower'
+    )
+
     return word
 
 def toLimburgish(word, pos='', regions=[], **kwargs):
@@ -300,10 +323,12 @@ Afrikaans = Lect(
     innovations = [toAfrikaans]
 )
 
+Flanders = Region(name='Flanders')
 WestFlemish = Lect(
     name = "WestFlemish",
     ancestor = OldDutch,
-    innovations = [toWestFlemish]
+    innovations = [toWestFlemish],
+    regions = [Flanders]
 )
 
 Limburgish = Lect(

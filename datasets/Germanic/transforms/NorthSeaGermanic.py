@@ -30,6 +30,13 @@ def toIngvaeonic(word, pos='', regions=[], **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
+    # /o/ > /u/ adjacent to /w/
+    word.multisub(
+        patterns=[r'w(ˈ?)o(?!r)', 'ow'],
+        repls=[r'w\1u', 'uw'],
+        description='/o/ > /u/ adjacent to /w/'
+    )
+
     return word
 
 def toLowGerman(word, pos='', regions=[], **kwargs):
@@ -367,6 +374,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # Intervocalic /s/ > /z/
     word.sub(rf'([{vowels}][̯̃ː]*)s(?=ˈ?[{vowels}])', r'\1z', description='Intervocalic /s/ > /z/')
+
+    # Intervocalic /θ/ > /ð/
+    word.sub(rf'([{vowels}][̯̃ː]*)θ(?=ˈ?[{vowels}])', r'\1ð', description='Intervocalic /θ/ > /ð/')
 
     # /ʝ/ > /j/
     word.sub('ʝ', 'j')

@@ -320,6 +320,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
     # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː')
 
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
     word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ', 
@@ -417,6 +419,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         syl_type='CLOSED',
         description='/l/ darkens in syllable coda',
         )
+    
+    # /hw/ > /ʍ/
+    word.sub('hw', 'ʍ')
 
     return word
 
@@ -580,13 +585,34 @@ def toScots(word, pos='', regions=[], **kwargs):
     word.set_stage('Scots')
     
     # Short /a/ merged with /ɑ/
-    word.sub(r'a(?!ː)', 'ɑ', description='Short /a/ merged with /ɑ/')
+    word.sub(r'[aɑ](?!ː)', 'a', description='Short /a/ merged with /ɑ/')
     
     # /l~ɫ/ > /w/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}].*)[lɫ](?=[^ˈ{vowels}])', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
+    word.sub_syl(rf'([{vowels}][^wl]*)[lɫ]+(?=[^ˈ{vowels}]|$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
 
     # /ow/ > /ʌʉ̯/
     word.sub('ow', 'ʌʉ̯')
+    
+    # /aw, ɔw/ > /ɑː/
+    word.sub('[ɑaɔ]ː?w', 'ɑː', description='/aw, ɔw/ > /ɑː/')
+    
+    # Short vowels lower/laxen
+    word.multisub(
+        patterns=[rf'i(?!ː)',
+                  rf'e(?!ː)',
+                  ],
+        repls=['ɪ', 'ɛ'],
+        description='Short high and mid vowels laxen and/or lower'
+    )
+    
+    # /ɪɪ̯/ > /əi̯/
+    word.sub('ɪɪ̯', 'əi̯')
+    
+    # /uː/ > /ø/
+    word.sub('uː', 'ø')
+    
+    # /ŋɡ/ > /ŋ/
+    word.sub('ŋɡ$', 'ŋ', description='/ŋɡ/ > /ŋ/')
 
     return word
 

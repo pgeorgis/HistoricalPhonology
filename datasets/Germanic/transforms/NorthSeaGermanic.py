@@ -398,6 +398,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # /ɣ/ > /x/ word finally
     word.sub('ɣ$', 'x', description='/ɣ/ > /x/ word finally')
+    # /ɣ/ lost in syllable coda before another consonant, with compensatory lengthening
+    word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
 
     # /ɣ/ > /ɡ/ in all positions, ~10th century
     word.sub('ɣ', 'ɡ')
@@ -470,7 +472,12 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ə$', '', description='Loss of word-final schwa')
     
     # Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening
-    word.sub(r'(?<!r)ː?[xç]', 'ː', description='Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening')
+    # Not in Scots
+    if 'Scotland' not in regions:
+        word.sub(r'(?<!r)ː?[xç]', 'ː', description='Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening')
+    else: # Scots / Scotland
+        # /ç/ only lost word-finally
+        word.sub('ç$', '', description='/ç/ lost word-finally')
 
     # Great Vowel Shift, stage 1: c.1400-1500
     word.multisub(
@@ -584,17 +591,27 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
 def toScots(word, pos='', regions=[], **kwargs):
     word.set_stage('Scots')
     
+    # /x/ palatalizes to /ç/ adjacent to front vowels and /j/
+    word.set_rule(
+        patterns=[r'([æeɛiɪyʏj]̯?ː?)x', r'x(?=ˈ?[æeɛiɪyʏj])'],
+        repls=[r'\1ç', r'ç'],
+        description='/x/ palatalizes to /ç/ adjacent to front vowels and /j/'
+    )
+    
     # Short /a/ merged with /ɑ/
     word.sub(r'[aɑ](?!ː)', 'a', description='Short /a/ merged with /ɑ/')
     
     # /l~ɫ/ > /w/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}][^wl]*)[lɫ]+(?=[^ˈ{vowels}]|$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /w/ in syllable coda')
+    word.sub_syl(rf'([{vowels}][^wlɡ]*)[lɫ]+(?=[^ˈ{vowels}]|$)', 
+                 r'\1w', 
+                 syl_type='CLOSED', 
+                 use_context=True, 
+                 exception=[r'uːw'],
+                 description='/l/ > /w/ in syllable coda')
 
     # /ow/ > /ʌʉ̯/
     word.sub('ow', 'ʌʉ̯')
     
-    # /aw, ɔw/ > /ɑː/
-    word.sub('[ɑaɔ]ː?w', 'ɑː', description='/aw, ɔw/ > /ɑː/')
     
     # Short vowels lower/laxen
     word.multisub(
@@ -609,8 +626,13 @@ def toScots(word, pos='', regions=[], **kwargs):
     word.sub('ɪɪ̯', 'əi̯')
     
     # /uː/ > /ø/
-    word.sub('uː', 'ø')
+    word.sub(r'uː(?![lɫw])', 'ø', description='/uː/ > /ø/')
+    # Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+    word.sub(r'ː(?![rvðzʒ]|$)', '', description='Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final')
     
+    # /aw, ɔw/ > /ɑː/
+    word.sub('[ɑaɔ]ː?w', 'ɑː', description='/aw, ɔw/ > /ɑː/')
+
     # /ŋɡ/ > /ŋ/
     word.sub('ŋɡ$', 'ŋ', description='/ŋɡ/ > /ŋ/')
 
@@ -618,6 +640,7 @@ def toScots(word, pos='', regions=[], **kwargs):
 
 # Define regions
 Anglia = Region(name='Anglia')
+Scotland = Region(name='Scotland')
 NorthSea = Region(name='North Sea')
 Westphalia = Region(name='Westphalia', macroregion=NorthSea)
 Eastphalia = Region(name='Eastphalia', macroregion=NorthSea)
@@ -677,7 +700,8 @@ MiddleEnglish = Lect(
 Scots = Lect(
     name = "Scots",
     ancestor = MiddleEnglish,
-    innovations = [toScots]
+    innovations = [toScots],
+    regions = [Scotland]
 )
 
 BritishEnglish = Lect(

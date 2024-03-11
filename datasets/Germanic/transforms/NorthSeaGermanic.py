@@ -533,6 +533,9 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
         repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
         description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
     )
+    
+    # /ɑu̯/ > /aʊ̯/
+    word.sub('ɑu̯', 'aʊ̯')
 
     # /r/ becomes alveolar approximant /ɹ/
     word.sub('r', 'ɹ')
@@ -560,8 +563,8 @@ def toBritishEnglish(word, pos='', regions=[], **kwargs):
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[r'əɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
-        repls=[r'ɹ', r'\1ː', r''],
+        patterns=[r'əɹ', 'ʌɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
+        repls=[r'ɹ', 'ɜː', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening')
 
     return word

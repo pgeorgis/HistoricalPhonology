@@ -139,7 +139,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # Not in Central Franconian (Luxembourgish, Ripuarian)
     if 'Central Germany' not in regions:
         word.multisub(
-            patterns=[fr'([{vowels}])d+', 'd'],
+            patterns=[fr'([{vowels}])d+(?!d?l)', 'd(?!l)'], # blocked if followed by /l/
             repls=[r'\1tt', 't'],
             description='High German consonant shift: /d/ > /t(t)/'
         )
@@ -201,7 +201,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.multisub(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
         repls=[r'ə', 'ə'], 
-        exception=['ləx$'], # -lich/-lig suffix does not reduce (better explanation?)
+        exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
         description='Unstressed vowels reduce to schwa')
     
     # Word-final /ə/ drops after /r/
@@ -255,7 +255,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # /ə/ elided between licit consonants
     word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])', 
              r'\1\2', 
-             exception=[r'n[kɡ]'],
+             exception=[r'n[kɡ]',
+                        rf'[ptkbdɡ][lr][{plosives}{fricatives}l]'
+                        ],
              description='Schwa elided between licit consonants')
     
     # Syllabification of nasals and /l/

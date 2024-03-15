@@ -735,6 +735,9 @@ def toAlemannic(word, pos='', regions=[], **kwargs):
 def toSwabian(word, pos='', regions=[], **kwargs):
     word.set_stage('Swabian')
     
+    # /ɒ/ > /a/ # TODO would be better if it had never become /ɒ/ in Swabian in the first place
+    word.sub('ɒ', 'a')
+    
     # /io̯/ > /iə̯/
     word.multisub(
         patterns=['io̯'],
@@ -772,7 +775,7 @@ def toSwabian(word, pos='', regions=[], **kwargs):
     # /r/ > /ʁ/
     word.sub('r', 'ʁ')
     # /əʁ/ > /ʌ/
-    word.sub('ə[ʀr]', 'ʌ', description='/əʁ/ > /ʌ/')
+    word.sub('ə[ʀrʁ]', 'ʌ', description='/əʁ/ > /ʌ/')
     # Post-vocalic /ʁ/ > /ʕ/
     word.transform(GermanRVocalization, target='ʕ', description='Post-vocalic /ʁ/ > /ʕ/')
 

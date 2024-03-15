@@ -82,7 +82,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /ɑi̯, ɑu̯/ > /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
     # /ɑi̯, ɑu̯/ > /ei̯, ou̯/ elsewhere
     word.multisub(
-        patterns=['ɑi̯w', 'ɑi̯(?=[rhx])', 'ɑi̯', 'ɑu̯(?=[rhxwθðtd]|$)', 'ɑu̯'], 
+        patterns=['ɑi̯w', 'ɑi̯(?=[rhx])', 'ɑi̯', 'ɑu̯(?=[rhxwθðtd]|$)', 'ɑ(u̯|w)'], 
         repls=['eː', 'eː', 'ei̯', 'oː', 'ou̯'],
         description='/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/')
 

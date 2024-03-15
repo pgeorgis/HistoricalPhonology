@@ -40,9 +40,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /β/ > /v/
     word.sub('β', 'v')
 
-    # Intervocalic /w/ becomes /ɣ/ (unsure, needed for <negen>)
-    word.sub(rf'([{vowels}][ː̯̃]?)w(?=ˈ?[{vowels}])', r'\1ɣ', description='Intervocalic /w/ becomes /ɣ/')
-
     # /-jɑn/ suffix becomes /-jen/
     word.sub('jɑn$', 'jen', description='/-jɑn/ suffix becomes /-jen/')
 
@@ -98,12 +95,18 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # Unstressed short /i/ merged with /e/
     word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
 
-    # /ɑ/ merged with /o/ before /ɫ/
-    word.sub('ɑɫ', 'oɫ', description='/ɑ/ merged with /o/ before /ɫ/')
+    # /ɑ/ merged with /o/ before /ɫ, w/
+    word.sub(r'ɑ(ɫ|w)', r'o\1', description='/ɑ/ merged with /o/ before /ɫ, w/')
 
-    # /ɫ/ vocalizes to /u̯/ in syllable coda
-    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ vocalizes to /u̯/ in syllable coda')
+    # /ɫ/ vocalizes to /w/ in syllable coda
+    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ vocalizes to /w/ in syllable coda')
 
+    # /ow, oʋ/ > /ou̯/
+    word.sub('o[wʋ]+', 'ou̯', description='/ow/ > /ou̯/')
+
+    # Intervocalic /w/ becomes /ɣ/ (unsure, needed for <negen>)
+    word.sub(rf'([{vowels}][ː̯̃]?)w(?=ˈ?[{vowels}])', r'\1ɣ', description='Intervocalic /w/ becomes /ɣ/')
+    
     # Final obstruent devoicing
     devoice_map = defaultdict(lambda x: x+'̥')
     devoice_map['ɡ'] = 'ɡ̊'

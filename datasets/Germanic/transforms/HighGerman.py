@@ -180,6 +180,8 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # /e/ > /ɪ/ before /l/ (not when labials follow) (unsure when?)
     word.sub('e(?=l[^pbfvʋmw])', 'ɪ', description='/e/ > /ɪ/ before /l/')
+    # /e/ > /ɪ/ before /ç/ (unless a coronal or labial follows) (unsure when?)
+    word.sub('e(?=[çx][^pbfvʋmwtdszʦ])', 'ɪ', description='/e/ > /ɪ/ before /ç/')
 
     return word
 

@@ -1,4 +1,4 @@
-German: 69.9% [204/292] (average 7.7 changes)
+German: 70.2% [205/292] (average 7.7 changes)
 
 German phones: 29 consonants, 23 vowels
 Consonants: b, b̥, d, d̥, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, s, t, tʰ, v, x, z, ç, ŋ, ɡ, ɡ̊, ʁ, ʃ, ʦ
@@ -222,7 +222,7 @@ tʰʀˈøːmən > tʰʁˈøːmən	/ʀ/ > /ʁ/
 tʰʁˈøːmən		Final form
 
 "dry": /drˈuknɑz/ <druknaz>
-	>German: */tʰʁˈoːkn̩/ - /tʰʁˈɔkn̩/ <trocken>
+	>German: */tʰʁˈɔxn̩/ - /tʰʁˈɔkn̩/ <trocken>
 drˈuknɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 drˈuknɑz > drˈoknɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -230,16 +230,21 @@ STAGE 2: WEST GERMANIC
 drˈoknɑz > drˈoknɑ	Loss of word final /-z/ suffix
 drˈoknɑ > drˈokn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD HIGH GERMAN
-drˈokn > trˈokn	High German consonant shift: /d/ > /t(t)/
-STAGE 4: EARLY NEW HIGH GERMAN
-trˈokn > trˈokn̩	Syllabification of nasals and /l/
-trˈokn̩ > trˈoːkn̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+drˈokn > drˈokan	/a/ inserted to break up illegal clusters
+drˈokan > drˈoxxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+drˈoxxan > trˈoxxan	High German consonant shift: /d/ > /t(t)/
+STAGE 4: MIDDLE HIGH GERMAN
+trˈoxxan > trˈoxxən	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-trˈoːkn̩ > tʀˈoːkn̩	/r/ > /ʀ/
+trˈoxxən > trˈoxən	Loss of gemination
+trˈoxən > tʀˈoxən	/r/ > /ʀ/
+tʀˈoxən > tʀˈɔxən	Short high and mid vowels laxen and/or lower
 STAGE 6: STANDARD GERMAN
-tʀˈoːkn̩ > tʰʀˈoːkn̩	Allophonic aspiration of voiceless stops before stressed syllables
-tʰʀˈoːkn̩ > tʰʁˈoːkn̩	/ʀ/ > /ʁ/
-tʰʁˈoːkn̩		Final form
+tʀˈɔxən > tʰʀˈɔxən	Allophonic aspiration of voiceless stops before stressed syllables
+tʰʀˈɔxən > tʰʁˈɔxən	/ʀ/ > /ʁ/
+tʰʁˈɔxən > tʰʁˈɔxn	/ə/ dropped between an oral obstruent and a nasal
+tʰʁˈɔxn > tʰʁˈɔxn̩	Final sonorant after obstruent becomes syllabic
+tʰʁˈɔxn̩		Final form
 
 "I": /ˈek/ <ek>
 	>German: */ˈɛç/ - /ˈɪç/ <ich>
@@ -1143,20 +1148,6 @@ STAGE 5: EARLY NEW HIGH GERMAN
 ʦˈeːhə > ʦˈeːə	Postvocalic /h/ > ∅ with compensatory lengthening
 ʦˈeːə		Final form
 
-"token": /tˈɑi̯knɑ̃/ <taikną>
-	>German: */ʦˈaɪ̯kn̩/ - /ʦˈaɪ̯çn̩/ <Zeichen>
-tˈɑi̯knɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-tˈɑi̯kn > tˈei̯kn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈei̯kn > ʦˈei̯kn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: EARLY NEW HIGH GERMAN
-ʦˈei̯kn > ʦˈei̯kn̩	Syllabification of nasals and /l/
-STAGE 4: STANDARD GERMAN
-ʦˈei̯kn̩ > ʦˈaɪ̯kn̩	/ei̯/ > /aɪ̯/
-ʦˈaɪ̯kn̩		Final form
-
 "tooth": /tˈɑnθs/ <tanþs>
 	>German: */ʦˈand̥/ - /ʦˈaːn/ <Zahn>
 tˈɑnθs		Etymon
@@ -1273,20 +1264,26 @@ STAGE 5: STANDARD GERMAN
 ˈɔvlə		Final form
 
 "weapon": /wˈɛːpnɑ̃/ <wēpną>
-	>German: */vˈaːpn̩/ - /vˈafə/ <Waffe>
+	>German: */vˈaːfn̩/ - /vˈafə/ <Waffe>
 wˈɛːpnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈɑːpn > wˈɑːpn̩	Syllabification of nasals and /l/
-STAGE 4: EARLY NEW HIGH GERMAN
-wˈɑːpn̩ > ʋˈɑːpn̩	/w/ > /ʋ/
-STAGE 5: STANDARD GERMAN
-ʋˈɑːpn̩ > ʋˈaːpn̩	/ɑ/ > /a/
-ʋˈaːpn̩ > vˈaːpn̩	/ʋ/ > /v/
-vˈaːpn̩		Final form
+STAGE 3: OLD HIGH GERMAN
+wˈɑːpn > wˈɑːpan	/a/ inserted to break up illegal clusters
+wˈɑːpan > wˈɑːffan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+wˈɑːffan > wˈɑːffən	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+wˈɑːffən > wˈɑːfən	Loss of gemination
+wˈɑːfən > ʋˈɑːfən	/w/ > /ʋ/
+STAGE 6: STANDARD GERMAN
+ʋˈɑːfən > ʋˈaːfən	/ɑ/ > /a/
+ʋˈaːfən > vˈaːfən	/ʋ/ > /v/
+vˈaːfən > vˈaːfn	/ə/ dropped between an oral obstruent and a nasal
+vˈaːfn > vˈaːfn̩	Final sonorant after obstruent becomes syllabic
+vˈaːfn̩		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
 	>German: */vˈɪçə/ - /vˈɔxə/ <Woche>
@@ -4233,6 +4230,27 @@ zˈyə̯sə > zˈyə̯s	Loss of /-ə/ suffix on adjectives
 STAGE 5: STANDARD GERMAN
 zˈyə̯s > zˈyːs	Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
 zˈyːs		Final form
+
+"token": /tˈɑi̯knɑ̃/ <taikną>
+	>German: /ʦˈaɪ̯çn̩/ <Zeichen> (11 changes)
+tˈɑi̯knɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
+tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈei̯xxan > ʦˈei̯xxan	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦˈei̯xxən > ʦˈei̯xən	Loss of gemination
+STAGE 5: STANDARD GERMAN
+ʦˈei̯xən > ʦˈaɪ̯xən	/ei̯/ > /aɪ̯/
+ʦˈaɪ̯xən > ʦˈaɪ̯çən	/x/ > /ç/ except adjacent to back vowels
+ʦˈaɪ̯çən > ʦˈaɪ̯çn	/ə/ dropped between an oral obstruent and a nasal
+ʦˈaɪ̯çn > ʦˈaɪ̯çn̩	Final sonorant after obstruent becomes syllabic
+ʦˈaɪ̯çn̩		Final form
 
 "time": /tˈiːðiz/ <tīdiz>
 	>German: /ʦˈaɪ̯t/ <Zeit> (6 changes)

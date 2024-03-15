@@ -1,4 +1,4 @@
-Yiddish: 56.3% [139/247] (average 8.0 changes)
+Yiddish: 57.1% [141/247] (average 8.0 changes)
 
 Yiddish phones: 24 consonants, 12 vowels
 Consonants: b, d, f, h, j, k, l, l̩, m, n, n̩, p, s, t, v, z, ŋ, ŋ̩, ɡ, ʀ, ʃ, ʦ, ʧ, χ
@@ -256,7 +256,7 @@ tʀˈemən > tʀˈɛmən	Short high and mid vowels laxen and/or lower
 tʀˈɛmən		Final form
 
 "dry": /drˈuknɑz/ <druknaz>
-	>Yiddish: */tʀˈɔɪ̯kn̩/ - /tʀˈʊkn̩/ <טרוקן>
+	>Yiddish: */tʀˈɔχn̩/ - /tʀˈʊkn̩/ <טרוקן>
 drˈuknɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 drˈuknɑz > drˈoknɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -264,16 +264,20 @@ STAGE 2: WEST GERMANIC
 drˈoknɑz > drˈoknɑ	Loss of word final /-z/ suffix
 drˈoknɑ > drˈokn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD HIGH GERMAN
-drˈokn > trˈokn	High German consonant shift: /d/ > /t(t)/
-STAGE 4: EARLY NEW HIGH GERMAN
-trˈokn > trˈokn̩	Syllabification of nasals and /l/
-trˈokn̩ > trˈoːkn̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+drˈokn > drˈokan	/a/ inserted to break up illegal clusters
+drˈokan > drˈoxxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+drˈoxxan > trˈoxxan	High German consonant shift: /d/ > /t(t)/
+STAGE 4: MIDDLE HIGH GERMAN
+trˈoxxan > trˈoxxən	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
-trˈoːkn̩ > tʀˈoːkn̩	/r/ > /ʀ/
+trˈoxxən > trˈoxən	Loss of gemination
+trˈoxən > tʀˈoxən	/r/ > /ʀ/
+tʀˈoxən > tʀˈɔxən	Short high and mid vowels laxen and/or lower
 STAGE 6: YIDDISH
-tʀˈoːkn̩ > tʀˈaʊ̯kn̩	Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/
-tʀˈaʊ̯kn̩ > tʀˈɔɪ̯kn̩	/aʊ̯/ > /ɔɪ̯/
-tʀˈɔɪ̯kn̩		Final form
+tʀˈɔxən > tʀˈɔxn	/ə/ dropped between a fricative and stop or nasal
+tʀˈɔxn > tʀˈɔxn̩	Final sonorant after obstruent becomes syllabic
+tʀˈɔxn̩ > tʀˈɔχn̩	/x/ > /χ/
+tʀˈɔχn̩		Final form
 
 "I": /ˈek/ <ek>
 	>Yiddish: */ˈɛχ/ - /ˈɪχ/ <איך>
@@ -1426,20 +1430,6 @@ STAGE 5: YIDDISH
 ʦˈɔːʀ > ʦˈɔʀ	Standard Yiddish and Litvish: Loss of vowel length distinctions
 ʦˈɔʀ		Final form
 
-"token": /tˈɑi̯knɑ̃/ <taikną>
-	>Yiddish: */ʦˈɛɪ̯kn̩/ - /ʦˈɛɪ̯χn̩/ <צייכן>
-tˈɑi̯knɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-tˈɑi̯kn > tˈei̯kn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈei̯kn > ʦˈei̯kn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: EARLY NEW HIGH GERMAN
-ʦˈei̯kn > ʦˈei̯kn̩	Syllabification of nasals and /l/
-STAGE 4: YIDDISH
-ʦˈei̯kn̩ > ʦˈɛɪ̯kn̩	Short vowels laxen
-ʦˈɛɪ̯kn̩		Final form
-
 "tooth": /tˈɑnθs/ <tanþs>
 	>Yiddish: */ʦˈand/ - /ʦˈɔn/ <צאָן>
 tˈɑnθs		Etymon
@@ -1561,23 +1551,6 @@ STAGE 3: YIDDISH
 ʋˈɑʀm > vˈɑʀm	/ʋ/ > /v/
 vˈɑʀm > vˈaʀm	/ɑ/ > /a/
 vˈaʀm		Final form
-
-"weapon": /wˈɛːpnɑ̃/ <wēpną>
-	>Yiddish: */vˈɔpn̩/ - /vˈɔfn̩/ <וואָפֿן>
-wˈɛːpnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
-STAGE 2: WEST GERMANIC
-wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈɑːpn > wˈɑːpn̩	Syllabification of nasals and /l/
-STAGE 4: EARLY NEW HIGH GERMAN
-wˈɑːpn̩ > ʋˈɑːpn̩	/w/ > /ʋ/
-STAGE 5: YIDDISH
-ʋˈɑːpn̩ > vˈɑːpn̩	/ʋ/ > /v/
-vˈɑːpn̩ > vˈɔːpn̩	/ɑː/ > /ɔː/
-vˈɔːpn̩ > vˈɔpn̩	Standard Yiddish and Litvish: Loss of vowel length distinctions
-vˈɔpn̩		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
 	>Yiddish: */vˈɪχ/ - /vˈɔχ/ <וואָך>
@@ -3688,6 +3661,27 @@ zˈys > zˈʏs	Short high and mid vowels laxen and/or lower
 zˈʏs > zˈɪs	Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/
 zˈɪs		Final form
 
+"token": /tˈɑi̯knɑ̃/ <taikną>
+	>Yiddish: /ʦˈɛɪ̯χn̩/ <צייכן> (12 changes)
+tˈɑi̯knɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
+tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈei̯xxan > ʦˈei̯xxan	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦˈei̯xxən > ʦˈei̯xən	Loss of gemination
+STAGE 5: YIDDISH
+ʦˈei̯xən > ʦˈei̯xn	/ə/ dropped between a fricative and stop or nasal
+ʦˈei̯xn > ʦˈei̯xn̩	Final sonorant after obstruent becomes syllabic
+ʦˈei̯xn̩ > ʦˈɛɪ̯xn̩	Short vowels laxen
+ʦˈɛɪ̯xn̩ > ʦˈɛɪ̯χn̩	/x/ > /χ/
+ʦˈɛɪ̯χn̩		Final form
+
 "time": /tˈiːðiz/ <tīdiz>
 	>Yiddish: /ʦˈaɪ̯t/ <צײַט> (6 changes)
 tˈiːðiz		Etymon
@@ -3857,6 +3851,29 @@ vˈeːɡ̊ > vˈeːɡ	Loss of final obstruent devoicing
 vˈeːɡ > vˈeɡ	Standard Yiddish and Litvish: Loss of vowel length distinctions
 vˈeɡ > vˈɛɡ	Short high and mid vowels laxen and/or lower
 vˈɛɡ		Final form
+
+"weapon": /wˈɛːpnɑ̃/ <wēpną>
+	>Yiddish: /vˈɔfn̩/ <וואָפֿן> (12 changes)
+wˈɛːpnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: WEST GERMANIC
+wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+wˈɑːpn > wˈɑːpan	/a/ inserted to break up illegal clusters
+wˈɑːpan > wˈɑːffan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+wˈɑːffan > wˈɑːffən	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+wˈɑːffən > wˈɑːfən	Loss of gemination
+wˈɑːfən > ʋˈɑːfən	/w/ > /ʋ/
+STAGE 6: YIDDISH
+ʋˈɑːfən > vˈɑːfən	/ʋ/ > /v/
+vˈɑːfən > vˈɔːfən	/ɑː/ > /ɔː/
+vˈɔːfən > vˈɔːfn	/ə/ dropped between a fricative and stop or nasal
+vˈɔːfn > vˈɔːfn̩	Final sonorant after obstruent becomes syllabic
+vˈɔːfn̩ > vˈɔfn̩	Standard Yiddish and Litvish: Loss of vowel length distinctions
+vˈɔfn̩		Final form
 
 "wife": /wˈiːβɑ̃/ <wībą>
 	>Yiddish: /vˈaɪ̯b/ <ווײַב> (7 changes)

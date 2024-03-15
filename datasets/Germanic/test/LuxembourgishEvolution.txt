@@ -1,4 +1,4 @@
-Luxembourgish: 19.5% [53/272] (average 6.7 changes)
+Luxembourgish: 19.9% [54/272] (average 6.7 changes)
 
 Luxembourgish phones: 29 consonants, 27 vowels
 Consonants: b, d, d̥, f, h, j, k, kʰ, l, m, n, p, pʰ, s, t, tʰ, v, v̥, w, z, ŋ, ɕ, ɡ, ɡ̊, ʀ, ʃ, ʑ, ʦ, χ
@@ -2760,20 +2760,6 @@ STAGE 6: CENTRAL FRANCONIAN
 ʦˈeːə > ʦˈeː	Loss of final schwa
 ʦˈeː		Final form
 
-"token": /tˈɑi̯knɑ̃/ <taikną>
-	>Luxembourgish: */ʦˈeːkn̩/ - /ʦˈeːɕən/ <Zeechen>
-tˈɑi̯knɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-tˈɑi̯kn > tˈei̯kn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈei̯kn > ʦˈei̯kn	Central High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: EARLY NEW HIGH GERMAN
-ʦˈei̯kn > ʦˈei̯kn̩	Syllabification of nasals and /l/
-STAGE 4: EARLY NEW HIGH GERMAN
-ʦˈei̯kn̩ > ʦˈeːkn̩	/ei̯/ > /eː/
-ʦˈeːkn̩		Final form
-
 "ten": /tˈexun/ <tehun>
 	>Luxembourgish: */ʦˈeːən/ - /ʦˈeŋ/ <zéng>
 tˈexun		Etymon
@@ -3040,19 +3026,23 @@ STAGE 6: LUXEMBOURGISH
 vˈeːɡ̊		Final form
 
 "weapon": /wˈɛːpnɑ̃/ <wēpną>
-	>Luxembourgish: */vˈɑːpn̩/ - /vˈɑf/ <Waff>
+	>Luxembourgish: */vˈɑːfən/ - /vˈɑf/ <Waff>
 wˈɛːpnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈɑːpn > wˈɑːpn̩	Syllabification of nasals and /l/
-STAGE 4: EARLY NEW HIGH GERMAN
-wˈɑːpn̩ > ʋˈɑːpn̩	/w/ > /ʋ/
-STAGE 5: LUXEMBOURGISH
-ʋˈɑːpn̩ > vˈɑːpn̩	/ʋ/ > /v/~/w/
-vˈɑːpn̩		Final form
+STAGE 3: OLD HIGH GERMAN
+wˈɑːpn > wˈɑːpan	/a/ inserted to break up illegal clusters
+wˈɑːpan > wˈɑːffan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+wˈɑːffan > wˈɑːffən	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+wˈɑːffən > wˈɑːfən	Loss of gemination
+wˈɑːfən > ʋˈɑːfən	/w/ > /ʋ/
+STAGE 6: LUXEMBOURGISH
+ʋˈɑːfən > vˈɑːfən	/ʋ/ > /v/~/w/
+vˈɑːfən		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
 	>Luxembourgish: */vˈɪɕ/ - /vˈoχ/ <Woch>
@@ -4085,6 +4075,25 @@ STAGE 5: LUXEMBOURGISH
 zˈyə̯s > zˈiə̯s	/y/ merged with /i/
 zˈiə̯s > zˈɜɪ̯s	/iə̯/ > /ɜɪ̯/
 zˈɜɪ̯s		Final form
+
+"token": /tˈɑi̯knɑ̃/ <taikną>
+	>Luxembourgish: /ʦˈeːɕən/ <Zeechen> (9 changes)
+tˈɑi̯knɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
+tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈei̯xxan > ʦˈei̯xxan	Central High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦˈei̯xxən > ʦˈei̯xən	Loss of gemination
+ʦˈei̯xən > ʦˈeːxən	/ei̯/ > /eː/
+STAGE 5: CENTRAL FRANCONIAN
+ʦˈeːxən > ʦˈeːɕən	/x/ > /ɕ/ except adjacent to back vowels
+ʦˈeːɕən		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
 	>Luxembourgish: /ʦˈɑnd̥/ <Zand> (4 changes)

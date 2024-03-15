@@ -23,7 +23,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('̃', '', description='Loss of nasal vowels')
 
     # /a/ inserted to break up illegal clusters
-    word.sub(r'([pbtdkɡmnŋ])([r])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
+    word.sub(r'([pbtdkɡmnŋ])(?!\1)([rlnm])$', r'\1a\2', description='/a/ inserted to break up illegal clusters')
     # Metathesis 
     word.sub(r'(?<![lr])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
     

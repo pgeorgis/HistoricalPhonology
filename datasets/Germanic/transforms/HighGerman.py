@@ -198,11 +198,17 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('øy̯', 'øː', description='/øy̯/ > /øː/')
 
     # Unstressed vowels reduce to /ə/
-    word.multisub(
-        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
-        repls=[r'ə', 'ə'], 
-        exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
-        description='Unstressed vowels reduce to schwa')
+    if 'Central Germany' not in regions:
+        word.multisub(
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
+            repls=[r'ə', 'ə'], 
+            exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
+            description='Unstressed vowels reduce to schwa')
+    else:
+        word.multisub(
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'], 
+            repls=[r'ə', 'ə'], 
+            description='Unstressed vowels reduce to schwa')
     
     # Word-final /ə/ drops after /r/
     word.sub('rə$', 'r', description='Word-final /ə/ drops after /r/')
@@ -594,9 +600,9 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
     # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
     # Unsure, but /uː/ > /æːʊ̯/ seems to occur only before /s/ or word boundary
     word.multisub(
-        patterns=['iː', 'uː(?=s|$)', 'uː', 'oː', 'ɛː'],
+        patterns=['iː', 'uː(?=s|$)', 'uː', 'oː', '[ɛø]ː'],
         repls=['æːɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯'],
-        description='Diphthongization of long vowels /iː, uː, oː, ɛː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯, ɜɪ̯/'
+        description='Diphthongization of long vowels /iː, uː, oː, ɛː~øː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯, ɜɪ̯/'
     )
 
     # /aʊ̯, aɪ̯, yə̯/ > /æːʊ̯, æːɪ̯, əɪ̯/

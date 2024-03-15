@@ -204,6 +204,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
         exception=['ləx$'], # -lich/-lig suffix does not reduce (better explanation?)
         description='Unstressed vowels reduce to schwa')
     
+    # Word-final /ə/ drops after /r/
+    word.sub('rə$', 'r', description='Word-final /ə/ drops after /r/')
+    
     # /ə/ > /i/ adjacent to velars (unsure)
     word.sub(r'ə(?=[kɡŋ]̊?$)', 'i', description='/ə/ > /i/ adjacent to velars')
     
@@ -287,6 +290,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
     word.sub(fr'([{vowels}])ː?h', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
     
+    # /e/ lowers to /ɛ/ before /r/ in closed syllables
+    word.sub_syl(r'e(ː?)r', r'ɛ\1r', syl_type='CLOSED', description='/e/ lowers to /ɛ/ before /r/ in closed syllables')
+    
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
     word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))', 
@@ -295,6 +301,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
              syl_type='ALL',
              use_context=True,
              description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
+    
     
     # Upper German
     if 'Upper Germany' in regions:

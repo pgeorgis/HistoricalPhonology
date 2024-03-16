@@ -512,7 +512,10 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
     # /ə/ dropped between a fricative and stop or nasal
-    word.sub(fr'(?<=[^mnŋ][{plosives.union(fricatives)}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
+    #word.sub(fr'(?<=[^mnŋ][{obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
+    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    word.sub(fr'([^{nasals}][{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', r'\1',
+             description='/ə/ dropped between an oral obstruent and a nasal')
     word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
     
     # Litvish: Loss of vowel length distinctions

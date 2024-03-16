@@ -714,6 +714,7 @@ def toBavarian(word, pos='', regions=[], **kwargs):
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants)+['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
     
+    
     # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
     word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
@@ -728,6 +729,9 @@ def toBavarian(word, pos='', regions=[], **kwargs):
     
     # /l/ > /j/ in syllable coda
     word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')
+
+    # /ɒj/ > /oj/
+    word.sub('ɒj', 'oj')
 
     return word
 

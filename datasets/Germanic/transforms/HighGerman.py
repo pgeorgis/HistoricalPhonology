@@ -135,14 +135,11 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     else:
         word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
-    # Exception: /liggen/ > /ligen/ by analogy with 3rd person singular form
+    # /gg/ > /g/ in verbal infinitives by analogy with third person singular form
+    # /liggen/ > /ligen/
     if 'Switzerland' not in regions:
-        word.add_irregularity(
-            etymons=['lˈiɣjɑnɑ̃'],
-            patterns=['iɡɡ'],
-            repls=['iɡ'],
-            description='/liggan/ > /ligan/ by analogy with 3rd person singular form'
-        )
+        if word.pos == 'VERB':
+            word.sub('ɡɡ(?=.n$)', 'ɡ', description='/gg/ > /g/ in verbal infinitives by analogy with third person singular form')
 
     # High German consonant shift: Phase 3 (~8-9th century)
     # Not in Central Franconian (Luxembourgish, Ripuarian)

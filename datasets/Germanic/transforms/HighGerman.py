@@ -135,6 +135,15 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     else:
         word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
+    # Exception: /liggen/ > /ligen/ by analogy with 3rd person singular form
+    if 'Switzerland' not in regions:
+        word.add_irregularity(
+            etymons=['lˈiɣjɑnɑ̃'],
+            patterns=['iɡɡ'],
+            repls=['iɡ'],
+            description='/liggan/ > /ligan/ by analogy with 3rd person singular form'
+        )
+
     # High German consonant shift: Phase 3 (~8-9th century)
     # Not in Central Franconian (Luxembourgish, Ripuarian)
     if 'Central Germany' not in regions:
@@ -411,7 +420,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
 
     # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
     word.multisub(
-        patterns=['iː', 'yːj?', 'uː'],
+        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
         repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
         description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
     )
@@ -489,7 +498,7 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     
     # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
     word.multisub(
-        patterns=['iː', '[uo]ː'],
+        patterns=['iː(?![ɡ])', '[uo]ː'],
         repls=['aɪ̯', 'aʊ̯'],
         description='Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/'
     )
@@ -683,7 +692,7 @@ def toBavarian(word, pos='', regions=[], **kwargs):
     
     # Long high vowels become diphthongs
     word.multisub(
-        patterns=['iː', 'uː'],
+        patterns=['iː(?![ɡ])', 'uː'],
         repls=['ai̯', 'au̯'],
         description='Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/'
     )
@@ -765,7 +774,7 @@ def toSwabian(word, pos='', regions=[], **kwargs):
     )
     
     # /iː, eː/ > /ae̯/
-    word.sub(rf'[ie]ː(?![{vowels}])', 'ae̯', description='/iː, eː/ > /ae̯/')
+    word.sub(rf'[ie]ː(?![{vowels}]|[ɡ])', 'ae̯', description='/iː, eː/ > /ae̯/')
     
     # Voicing distinction lost on stops; all become voiced/lenis
     word.multisub(

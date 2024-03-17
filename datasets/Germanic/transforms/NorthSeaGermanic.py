@@ -268,7 +268,13 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
     
     # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
     # This must follow Anglo-Frisian brightening because these vowels condition it in some words
-    word.sub('(æ|ɑ̃?)$', '', description='Loss of word-final /æ/, /ɑ/ and /ɑ̃/')
+    word.sub('(æ|ɑ̃?)$', '', 
+             #exception=[rf'[{consonants}wj]{3,}$'], # blocked where it would produce an illegal final consonant cluster
+             exception=[rf'wl$'], # blocked where it would produce an illegal final consonant cluster
+             description='Loss of word-final /æ/, /ɑ/ and /ɑ̃/')
+    
+    # /uw/ > /uː/
+    word.sub_syl('uw+', 'uː', syl_type='ALL', description='/uw/ > /uː/')
 
     return word
 

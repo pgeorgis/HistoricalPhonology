@@ -588,6 +588,9 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
 
     word.sub('ʌɪ̯', 'aɪ̯')
+    
+    # /t/ glottalization in syllable coda
+    word.sub_syl(f'(?<![{obstruents}])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
 
     return word
 

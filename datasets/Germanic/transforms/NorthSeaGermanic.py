@@ -595,6 +595,9 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
 
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
+    
+    # /l/ darkens to /ɫ/ in all positions
+    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ in all positions')
 
     # Cot-caught merger: /ɔ/ merged with /ɑ/ (except before /ɹ/)
     word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')

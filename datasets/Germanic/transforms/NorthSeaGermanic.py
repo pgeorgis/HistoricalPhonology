@@ -396,6 +396,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
              use_context=True,
              description='Stressed diphthongs lengthen in open syllables or when followed by a single consonant')
 
+    # /h/ lost in syllable coda
+    word.sub_syl('h$', '', syl_type='CLOSED', description='/h/ lost in syllable coda')
+
     # Late Old English
     word.set_stage('Late Old English')
 

@@ -26,8 +26,12 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     # Long vowels are shortened in unstressed syllables
     word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
+    # /ɔːu̯/ > /ɔː/
+    word.sub('ɔː?u̯', 'ɔː', description='/ɔ(ː)u̯/ > /ɔː/')
+    
     # /ɛː/ > /aː/
     word.sub('ɛː', 'ɑː')
+    
 
     return word
 

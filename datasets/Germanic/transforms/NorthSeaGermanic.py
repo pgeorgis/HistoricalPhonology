@@ -537,6 +537,9 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
         description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
     )
     
+    # /ɛj/ > /eɪ̯/
+    word.sub('ɛj', 'eɪ̯')
+    
     # /ɑu̯/ > /aʊ̯/
     word.sub('ɑu̯', 'aʊ̯')
 

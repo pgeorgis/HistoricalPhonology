@@ -403,12 +403,12 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/')
 
     # /ɣ/ > /x/ word finally
-    word.sub('ɣ$', 'x', description='/ɣ/ > /x/ word finally')
+    word.sub('ɣ$', 'ɣ̥', description='/ɣ/ devoiced word finally')
     # /ɣ/ lost in syllable coda before another consonant, with compensatory lengthening
     word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
 
     # /ɣ/ > /ɡ/ in all positions, ~10th century
-    word.sub('ɣ', 'ɡ')
+    word.sub('ɣ(?!̥)', 'ɡ', description='/ɣ/ > /ɡ/ in all positions')
 
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
@@ -480,10 +480,10 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')
     
-    # Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening
+    # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
     if 'Scotland' not in regions:
-        word.sub(r'(?<!r)ː?[xç]', 'ː', description='Loss of velar fricative /x~ç/ > ∅ with compensatory lengthening')
+        word.sub(r'(?<!r)ː?[xçɣ]̥?', 'ː', description='Loss of velar fricative /ɣ~x~ç/ > ∅ with compensatory lengthening')
     else: # Scots / Scotland
         # /ç/ only lost word-finally
         word.sub('ç$', '', description='/ç/ lost word-finally')

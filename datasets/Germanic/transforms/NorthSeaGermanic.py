@@ -340,7 +340,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
             r'([æeɛiɪyʏj]ː?)ɣɣ', r'ɣɣ(?=ˈ?[æeɛiɪyʏj])', 
             r'([æeɛiɪyʏj]ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪyʏj])', 
             r'([æeɛiɪyʏj]ː?)x', r'x(?=ˈ?[æeɛiɪyʏj])', 
-            r'([æeɛiɪyʏj]ː?)k+', r'k+(?=ˈ?[æeɛiɪyʏj])'],
+            rf'([æeɛiɪyʏj]ː?)k+(?![{obstruents}])', r'k+(?=ˈ?[æeɛiɪyʏj])'],
         repls=[r'\1ʝʝ', r'ʝʝ', r'\1ʝ', r'ʝ', r'\1ç', r'ç', r'\1ʧ', r'ʧ'],
         description='Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels'
     )

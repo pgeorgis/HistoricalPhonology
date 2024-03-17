@@ -429,6 +429,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
+    
+    # /l̥, r̥/ merged with voiced equivalents /l, r/
+    word.sub(r'([lr])̥', r'\1', description='/l̥, r̥/ merged with voiced equivalents /l, r/')
 
     # # Homorganic lengthening:
     # # Vowels lengthened before /ld/, /mb/, /nd/, /rd/, probably also /ŋɡ/, /rl/, /rn/, when not followed by a third consonant or two consonants and two syllables

@@ -284,8 +284,11 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
     
+    # Loss of voiceless sonorants
+    word.sub('(?<=[lr])̥', '', description='Loss of voiceless sonorants')
+    
     # /æː/ > /ɛː/
-    word.sub('æː', 'ɛː')
+    word.sub('æː', 'eː')
     
     # /ɑu̯/ > /ɑː/
     word.sub('ɑu̯', 'ɑː')
@@ -332,7 +335,7 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     if 'West Friesland' in regions:
         word.sub('w', 'ʋ')
         word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
-        word.sub('ɛː', 'iə̯')
+        word.sub('eː', 'iə̯')
         word.sub('ɑː', 'ɪə̯')
         word.sub('oː', 'uə̯')
     # East + North Frisian
@@ -350,7 +353,8 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     if 'North Friesland' in regions:
         word.sub('sʧ', 'ʃ')
         word.sub('ʧ', 's')
-        word.sub('(?<!r)ˈ[ɛe]ː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
+        word.sub('(?<!r)ˈeː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
+        word.sub('ˈeː', 'ˈɛː', description='/eː/ > /ɛː/ adjacent to /r/')
         word.sub('oː', 'uː')
         word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
         word.sub('w', 'v')

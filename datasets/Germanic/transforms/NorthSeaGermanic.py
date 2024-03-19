@@ -280,22 +280,41 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
 def toFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Frisian')
+    
+    # /β/ merged with /v/ intervocalically, /f/ elsewhere
+    word.multisub(
+        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}])', r'^[fβv]', rf'[fβv](?=$|[{consonants}])'],
+        repls=[r'\1v', 'f', 'f'],
+        description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
+    )
 
     # /k, ɣ/ palatalize to /ʧ, ʝ/ adjacent to front vowels and /j/
-    word.multisub(
+    word.set_rule(
         patterns=[r'ɣ+(?=ˈ?[æeɛiɪyʏj])', 
                   r'k+(?=ˈ?[æeɛiɪyj])',
+                  r'([æeɛiɪyʏj]̯?ː?)ɣ+(?=$)', 
                   r'([æeɛiɪyʏj]̯?ː?)ɣ+', 
                   r'ɣ+(?=ˈ?[æeɛiɪyʏj])'
                   ],
-        repls=['ʝ', 'ʧ', r'\1ʝ', r'ʝ'],
+        repls=['ʝ', 'ʧ', r'\1j', r'\1ʝ', r'ʝ'],
         description='/ɣ/ palatalizes to /ʝ/ adjacent to front vowels'
     )
 
-    # /θ/ > /d/
-    word.sub('θ', 'd')
+    # /θ/ > /t/
+    word.sub('θ', 't')
 
-    word.set_stage('West Frisian')
+    word.set_stage('Modern Frisian')
+    # WEST FRISIAN
+    if 'West Friesland' in regions:
+        pass
+    
+    # SATERLAND FRISIAN
+    if 'East Friesland' in regions:
+        word.sub('eu̯', 'iː')
+    
+    # NORTH FRISIAN
+    if 'North Friesland' in regions:
+        word.sub('eu̯', 'iː')
 
     return word
 
@@ -670,6 +689,9 @@ Westphalia = Region(name='Westphalia', macroregion=NorthSea)
 Eastphalia = Region(name='Eastphalia', macroregion=NorthSea)
 Schleswig = Region(name='Schleswig', macroregion=NorthSea)
 NortheastGermany = Region(name='NortheastGermany', macroregion=NorthSea)
+NorthFriesland = Region(name='North Friesland', macroregion=NorthSea)
+EastFriesland = Region(name='East Friesland', macroregion=NorthSea)
+WestFriesland = Region(name='West Friesland', macroregion=NorthSea)
 
 # Define lects
 NorthernLowSaxon = Lect(
@@ -704,21 +726,21 @@ WestFrisian = Lect(
     name = "West Frisian",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
-    regions=[NorthSea]
+    regions=[WestFriesland]
 )
 
 SaterlandFrisian = Lect(
     name = "Saterland Frisian",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
-    regions=[NorthSea]
+    regions=[EastFriesland]
 )
 
 NorthFrisian = Lect(
     name = "North Frisian",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
-    regions=[NorthSea]
+    regions=[NorthFriesland]
 )
 
 OldEnglish = Lect(

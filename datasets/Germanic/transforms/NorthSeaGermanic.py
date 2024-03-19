@@ -707,6 +707,20 @@ WestFrisian = Lect(
     regions=[NorthSea]
 )
 
+SaterlandFrisian = Lect(
+    name = "Saterland Frisian",
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
+    regions=[NorthSea]
+)
+
+NorthFrisian = Lect(
+    name = "North Frisian",
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
+    regions=[NorthSea]
+)
+
 OldEnglish = Lect(
     name = "Old English",
     ancestor = ProtoWestGermanic,

@@ -281,6 +281,17 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 def toFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Frisian')
     
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
+    
+    # /æː/ > /ɛː/
+    word.sub('æː', 'ɛː')
+    
+    # /ɑu̯/ > /ɑː/
+    word.sub('ɑu̯', 'ɑː')
+    # /ɑi̯/ > /eː/
+    word.sub('ɑi̯', 'eː', description='/ɑi̯/ > /eː/')
+    
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
         patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}])', r'^[fβv]', rf'[fβv](?=$|[{consonants}])'],
@@ -299,22 +310,50 @@ def toFrisian(word, pos='', regions=[], **kwargs):
         repls=['ʝ', 'ʧ', r'\1j', r'\1ʝ', r'ʝ'],
         description='/ɣ/ palatalizes to /ʝ/ adjacent to front vowels'
     )
+    
+    # Loss of /-i/ suffix
+    word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
 
     # /θ/ > /t/
     word.sub('θ', 't')
 
+    word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+    
+    word.set_stage('Middle Frisian')
+    # Most unstressed vowels reduced to schwa
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+
+    # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
+    if word.pos in 'VERB':
+        word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
+    
     word.set_stage('Modern Frisian')
     # WEST FRISIAN
     if 'West Friesland' in regions:
-        pass
+        word.sub('w', 'ʋ')
+        word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
+        word.sub('ɛː', 'iə̯')
+        word.sub('ɑː', 'ɪə̯')
+        word.sub('oː', 'uə̯')
+    # East + North Frisian
+    else:
+        word.sub('ɑː', 'oː')
+        word.sub('eu̯', 'iː')
     
     # SATERLAND FRISIAN
     if 'East Friesland' in regions:
-        word.sub('eu̯', 'iː')
+        word.sub('ɔː', 'oːu̯')
+        word.sub('ʧ', 's')
+        word.sub('w', 'v')
     
     # NORTH FRISIAN
     if 'North Friesland' in regions:
-        word.sub('eu̯', 'iː')
+        word.sub('sʧ', 'ʃ')
+        word.sub('ʧ', 's')
+        word.sub('(?<!r)ˈ[ɛe]ː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
+        word.sub('oː', 'uː')
+        word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
+        word.sub('w', 'v')
 
     return word
 

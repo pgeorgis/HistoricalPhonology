@@ -355,6 +355,7 @@ def toFrisian(word, pos='', regions=[], **kwargs):
         word.sub('ʧ', 's')
         word.sub('(?<!r)ˈeː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
         word.sub('ˈeː', 'ˈɛː', description='/eː/ > /ɛː/ adjacent to /r/')
+        word.sub('uː', 'yː')
         word.sub('oː', 'uː')
         word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
         word.sub('w', 'v')

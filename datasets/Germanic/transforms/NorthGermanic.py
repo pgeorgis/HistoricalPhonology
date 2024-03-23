@@ -161,7 +161,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
-        word.sub('[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
+        word.sub('(ij)?[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
 
     # /ɑi̯/ > /ɛi̯/
     word.sub('ɑi̯', 'ɛi̯')

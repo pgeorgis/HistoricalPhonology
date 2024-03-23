@@ -117,6 +117,9 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
         word.sub('ʀ$', '', 
                  exception=[rf'ˈ([{vowels}]ː?([{vowels}]̯)?)$'],
                  description='Feminine nouns lose inflectional /-ʀ/')
+        
+    # Loss of labialized series of consonants
+    word.sub('ʷ', '', description='Loss of labialized series of consonants')
 
     return word
 
@@ -438,7 +441,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
             ],
         syl_type='ALL',
         # /s/ in coda never triggers stød
-        exception=['[sʦʣ]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
+        exception=['[sʦʣtd]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
         description='Heavy stressed syllables develop stød'
     )
 

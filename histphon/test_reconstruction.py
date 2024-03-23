@@ -77,7 +77,7 @@ class ReconstructionFile:
                 else:
                     kwargs = {}
                 lang_name = re.sub(' ', '', lang)
-                test_forms([lang], func, test_data=self.content, log=f'test/{lang_name}Evolution.txt', **kwargs)
+                test_forms([lang], func, test_data=self.content, log=f'test/{lang_name}.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {self.file}')
 

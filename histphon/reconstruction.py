@@ -341,7 +341,8 @@ class Reflex:
 
     def modify_rule(
         self, 
-        id, new_id=None,
+        id, 
+        new_id=None,
         priority=None, 
         func=None, 
         add_patterns=None, add_repls=None, rm_patterns=None, 

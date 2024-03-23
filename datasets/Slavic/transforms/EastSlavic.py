@@ -46,7 +46,7 @@ def toEastSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation, 
         immediate=False, 
-        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]'], 
+        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]', r'([pbtdkɡ])ʲ([rl])'], 
         priority=2,
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
@@ -167,13 +167,14 @@ def toNESlavic(word): # RU + BE
     # Final obstruent devoicing
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
     
+    # disable automatic palatalization of /ʦ, ʃ, ʒ/
+    word.modify_rule(id='palatalization', add_exceptions=['[ʦʃʒʂʐ]ʲ'])
     # /ʃ, ʒ/ harden to /ʂ, ʐ/
     word.multisub(
         patterns=['ʃʲ?', 'ʒʲ?'],
         repls=['ʂ', 'ʐ'],
         description='/ʃ, ʒ/ harden to /ʂ, ʐ/'
     )
-
     # /ʦʲ/ > /ʦ/ (unsure)
     word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/')
 

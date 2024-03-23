@@ -332,6 +332,9 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub(r'([ln])θ', r'\1\1', description='Cluster simplification: /lθ, nθ/ > /ll, nn/')
         # /lð, nð/ > /ld, nd/
         word.sub(r'([ln])ð', r'\1d', description='/lð, nð/ > /ld, nd/')
+        
+        # /ɒu̯/ > /oː/
+        word.sub('ɒu̯', 'oː')
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
@@ -793,11 +796,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/'
     )
 
-    # /ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/
+    # /ɑː, oː, eː, øː/ diphthongize to /ɑu̯, oːu̯, jɛː, aːi̯/
     word.multisub(
         patterns=['ɑː', 'oː', r'(ˈ)?eː', 'øː'],
-        repls=['ɑu̯', 'ɔu̯', r'j\1ɛː', 'aːi̯'],
-        description='/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, ɔu̯, jɛː, aːi̯/'
+        repls=['ɑu̯', 'oːu̯', r'j\1ɛː', 'aːi̯'],
+        description='/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, oːu̯, jɛː, aːi̯/'
     )
 
     # Vowel changes before dorsal nasals

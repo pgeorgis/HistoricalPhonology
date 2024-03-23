@@ -512,6 +512,10 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     #     repls=[r'\1ː'],
     #     description='Homorganic lengthening: Vowels lengthened before /ld/, /mb/, /nd/, /rd/'
     # )
+    
+    # /θ/ > /ð/ in pronouns only
+    if 'PRON' in word.pos:
+        word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
 
     # Lengthening of stressed short vowels in open syllables
     word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')

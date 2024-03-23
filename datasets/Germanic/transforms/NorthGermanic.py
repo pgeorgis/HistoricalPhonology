@@ -352,6 +352,10 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
+    
+    # /θ/ > /ð/ in pronouns only
+    if 'PRON' in word.pos:
+        word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
 
     # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
     word.multisub(

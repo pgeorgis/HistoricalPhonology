@@ -421,7 +421,7 @@ def toStandardGerman(word, pos='', regions=[], **kwargs):
         repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
         description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
     )
-    word.sub('ei̯', 'aɪ̯')
+    word.sub('[eɛ](i̯|j)', 'aɪ̯', description='/ei̯, ɛi̯/ > /aɪ̯/')
 
     # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
     word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/')

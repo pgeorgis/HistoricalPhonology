@@ -11,6 +11,15 @@ from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance,
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
 
+    #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
+    word.sub_syl(rf'ˈ([aeɛioɔu])', r'ˈ\1ː', 
+                 exception=[rf'ː([{obstruents}])(?!\1)[{consonants}]'], 
+                 use_context=True,
+                 syl_type='OPEN', 
+                 illegal_onset=[r'[mn][rl]'],
+                 g_open=False, 
+                 description='Lengthening of vowels in stressed, open syllables')
+
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     word.multisub(
         patterns=['(?<![rj])ˈɛ', '(?<![rvw])ˈɔ'],
@@ -25,14 +34,6 @@ def GalloRomance(word, regions=[], **kwargs):
     word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
     #(lʲ)
 
-    #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
-    word.sub_syl(rf'ˈ([aeɛioɔu])', r'ˈ\1ː', 
-                 exception=[rf'ː([{obstruents}])(?!\1)[{consonants}]'], 
-                 use_context=True,
-                 syl_type='OPEN', 
-                 illegal_onset=[r'[mn][rl]'],
-                 g_open=False, 
-                 description='Lengthening of vowels in stressed, open syllables')
 
     #Word-medial labials are palatalized adjacent to pre-vocalic /j/
     word.sub('(?<=.[mpb])j(?=ˈ?[aeɛəioɔu])', 'ʲ', description='Word-medial labials are palatalized adjacent to pre-vocalic /j/')

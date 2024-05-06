@@ -905,16 +905,6 @@ def Oil2OldFrench(word, **kwargs):
     #/o/ > /u/ (not when in a diphthong)
     word.sub('o(?=$|[^jw])', 'u', description='/o/ > /u/')
 
-    #/ew, we/ > /œ/ (blocked if vowel is nasal or if part of triphthong /wew/)
-    word.multisub(
-        patterns=[r'(?<!w)ˈew', r'w(ˈ)?e(?![̃w])'],
-        repls=[r'ˈœ', r'\1œ'],
-        description='/ew, we/ > /œ/'
-    )
-
-    #/kw, ɡw/ > /k, ɡ/
-    word.sub('(?<=[kɡ])w', '', description='/kw, ɡw/ > /k, ɡ/')
-
     #Rising diphthongs emerge
     word.set_rule(
         patterns=['yj', 'uj', 'ỹj', 'ũj'],
@@ -924,10 +914,21 @@ def Oil2OldFrench(word, **kwargs):
 
     #Word-final /el/ > /ɛw/ (but not /jel/)
     word.multisub(
-        patterns=[r'([^j])ˈel$', r'(?<=[^ˈj])el$'],
+        patterns=[r'([^j])ˈel', r'(?<=[^ˈj])el'],
         repls=[r'\1ɛw', 'ɛw'],
-        description='Word-final /el/ > /ɛw/'
+        syl_type='CLOSED',
+        description='Syllable-final /el/ > /ɛw/',
     )
+
+    #/ew, we/ > /œ/ (blocked if vowel is nasal or if part of triphthong /wew/)
+    word.multisub(
+        patterns=[r'(?<!w)ˈew', r'w(ˈ)?e(?![̃w])'],
+        repls=[r'ˈœ', r'\1œ'],
+        description='/ew, we/ > /œ/'
+    )
+
+    #/kw, ɡw/ > /k, ɡ/
+    word.sub('(?<=[kɡ])w', '', description='/kw, ɡw/ > /k, ɡ/')
 
     #Final /r/ deleted after /e, ɛ/ in polysyllabic words
     word.sub_nsyl('(?<=[eɛ])r$', '', n_syl=1, op='>', description='Final /r/ deleted after /e/ in polysyllabic words')

@@ -191,7 +191,7 @@ def ERomance2Romanian(word, **kwargs):
 
     #/ʣ, ʤ/ > /z, ʒ/
     word.multisub(
-        patterns=['ʣ', '(?<!n)ʤ'],
+        patterns=['ʣ', '(?<!n)ʤ(?!ˈ?i)'],
         repls=['z', 'ʒ'], 
         description='Spirantization: /ʣ, ʤ/ > /z, ʒ/'
     )

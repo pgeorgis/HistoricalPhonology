@@ -119,6 +119,9 @@ def EasternRomance(word, **kwargs):
 
     #/er/ > /ar/ in closed syllables
     word.sub_syl('er', 'ar', syl_type='CLOSED', description='/er/ > /ar/ in closed syllables')
+    
+    # /kj/ > /ʦ/ (what were intermediate steps?)
+    word.sub('kj', 'ʦ')
 
     return word
 

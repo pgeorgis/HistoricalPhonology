@@ -217,8 +217,8 @@ def ERomance2Romanian(word, **kwargs):
     #Nasal cluster simplification: /mnj/ > /mj/
     word.sub('mnj', 'mj', description='Nasal cluster simplification')
 
-    #Word-initial, unstressed /ɨ/ > /i/
-    word.sub('^ɨ', 'i', description='Word-initial, unstressed /ɨ/ > /i/')
+    #Word-initial, unstressed /i/ > /ɨ/
+    word.sub('^i', 'ɨ', description='Word-initial, unstressed /i/ > /ɨ/')
 
     #/ɨ/ > /ɨj/ before /n/ and a front vowel
     word.sub('ɨ(?=nˈ?[ie])', 'ɨj', description='/ɨ/ > /ɨj/ before /n/ and a front vowel')

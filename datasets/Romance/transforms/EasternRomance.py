@@ -56,8 +56,8 @@ def EasternRomance(word, **kwargs):
 
     #Raising of pretonic mid vowels before nasals
     word.multisub(
-        patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊɔo](?=[nɲŋ])'],
-        repls=['i', 'u'],
+        patterns=['ˈ[ɪeɛ](?=[nɲŋ])', '[ʊɔo](?=[nɲŋ])'],
+        repls=['ˈi', 'u'],
         description='Raising of mid vowels before nasals'
     )
 

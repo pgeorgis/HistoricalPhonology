@@ -18,8 +18,8 @@ def EasternRomance(word, **kwargs):
 
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
-        patterns=['ɪ(?!.[jiɪ])', 'ɪ', 'ɛ', 'ɔ', 'ʊ'],
-        repls=['e', 'i', 'e', 'o', 'u'],
+        patterns=['ˈɪ(?!.[jiɪ])', 'ɪ', 'ɛ', 'ɔ', 'ʊ'],
+        repls=['ˈe', 'i', 'e', 'o', 'u'],
         description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/'
     )
 

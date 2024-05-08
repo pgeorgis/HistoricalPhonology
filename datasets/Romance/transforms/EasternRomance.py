@@ -24,9 +24,9 @@ def EasternRomance(word, **kwargs):
 
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
-        patterns=['ɪ', 'ɛ', 'ɔ', 'ʊ'],
-        repls=['e', 'e', 'o', 'u'],
-        description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/'
+        patterns=['ɪ(?!.[jiɪ])', 'ɪ', 'ɛ', 'ɔ', 'ʊ'],
+        repls=['e', 'i', 'e', 'o', 'u'],
+        description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/'
     )
 
     #Labialization lost before front vowels

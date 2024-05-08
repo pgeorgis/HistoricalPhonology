@@ -79,7 +79,7 @@ def EasternRomance(word, **kwargs):
     word.sub('(?<!^ˈ)a(?=[mnɲŋ])', 'ɨ', description='/a/ > /ɨ/ before nasals')
 
     #Unstressed /a/ > /ə/
-    word.sub('(?<!ˈ)a', 'ə', description='Unstressed /a/ > /ə/')
+    word.sub('([^ˈ])a', r'\1ə', description='Unstressed non-initial /a/ > /ə/')
 
     #Final /o/ > /u/
     word.sub('o$', 'u', description='Final /o/ > /u/')

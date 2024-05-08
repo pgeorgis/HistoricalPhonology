@@ -81,7 +81,7 @@ def EasternRomance(word, **kwargs):
     word.sub('o$', 'u', description='Final /o/ > /u/')
 
     #/r/ lost between identical vowels
-    word.sub(r'([aeiou])r\1', r'\1', description='/r/ lost between identical vowels')
+    word.sub(r'([aeiou])r\1(?!$)', r'\1', description='/r/ lost between identical vowels')
 
     #/je/ > /e/ after certain consonants
     word.sub('(?<=[r])jˈe', 'ˈe', description='/rj/ > /r/')

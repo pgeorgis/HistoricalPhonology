@@ -12,15 +12,9 @@ def EasternRomance(word, **kwargs):
     #Initial /j/ > /ʤ/
     word.sub('^j', 'ʤ', description='Initial /j/ > /ʤ/')
 
-    #Raising of pretonic mid vowels before nasals
-    word.multisub(
-        patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊeɔ](?=[nɲŋ])'],
-        repls=['i', 'u'],
-        description='Raising of mid vowels before nasals'
-    )
 
     #Diphthongization of stressed /ɛ/ > /je/
-    word.sub('ˈɛ', 'jˈe', description='Diphthongization of stressed /ɛ/ > /je/')
+    word.sub('ˈɛ(?![nm])', 'jˈe', description='Diphthongization of stressed /ɛ/ > /je/')
 
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
@@ -58,6 +52,13 @@ def EasternRomance(word, **kwargs):
         patterns=[r't[jʲ]', r't(ˈ)?i', r'd[jʲ]', r'd(ˈ)?i', r's[jʲ]', r's(ˈ)?i'],
         repls=['ʦ', r'ʦ\1i', r'ʣ', r'ʣ\1i', r'ʃ', r'ʃ\1i'],
         description='Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ, ʃ/'
+    )
+
+    #Raising of pretonic mid vowels before nasals
+    word.multisub(
+        patterns=['[ɪeɛ](?=[nɲŋ])', '[ʊɔo](?=[nɲŋ])'],
+        repls=['i', 'u'],
+        description='Raising of mid vowels before nasals'
     )
 
     #Nasal place assimilation

@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
+from histphon.constants import vowels
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRomance
 
@@ -18,8 +19,11 @@ def EasternRomance(word, **kwargs):
 
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
-        patterns=['ˈɪ(?!.[jiɪ])', 'ɪ', 'ɛ', 'ɔ', 'ʊ'],
-        repls=['ˈe', 'i', 'e', 'o', 'u'],
+        patterns=[
+            'ˈɪ(?!.[jiɪ])', r'(ˈ.*)ɪ', rf'ɪ(?=ŋ|[^{vowels}]*j)', 
+            'ɪ', 'ɛ', 'ɔ', 'ʊ'],
+        repls=['ˈe', r'\1i', 'i', 
+               'e', 'e', 'o', 'u'],
         description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/'
     )
 

@@ -138,7 +138,8 @@ def ERomance2Aromanian(word, **kwargs):
         description='Palatalized labials /pʲ, bʲ, fʲ/ > /c, ɟ, ç/'
     )
 
-    #/vʲ/ > /v/
+    #/vʲ/ > /j~v/
+    word.sub('vʲ(?=ˈ?i)', 'j', description='/vʲ/ > /j/')
     word.sub('vʲ', 'v', description='/vʲ/ > /v/')
 
     word.multisub(

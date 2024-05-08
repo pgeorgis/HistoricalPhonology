@@ -209,7 +209,7 @@ def ERomance2Romanian(word, **kwargs):
     word.sub('(?<=[aeiɨou])u(?!̯)', 'w', description='Diphthongization: /Vu/ > /Vw/')
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
-    word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou]r$'], description='Loss of final /u/')
+    word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou̯]r$'], description='Loss of final /u/')
 
     #Final /j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')

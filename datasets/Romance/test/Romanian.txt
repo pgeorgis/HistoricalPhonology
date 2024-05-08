@@ -1,8 +1,8 @@
-Romanian: 48.4% [123/254] (average 3.9 changes)
+Romanian: 48.8% [124/254] (average 3.9 changes)
 
-Romanian phones: 26 consonants, 16 vowels
+Romanian phones: 26 consonants, 17 vowels
 Consonants: b, d, f, j, k, kʲ, l, m, n, nʲ, p, r, s, t, v, w, z, ŋ, ɡ, ʃ, ʒ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
-Vowels: a, e, e̯ˈa, i, o, o̯ˈa, u, ə, ɨ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈə, ˈɨ
+Vowels: a, e, e̯ˈa, i, o, o̯ˈa, u, ə, ɨ, ˈa, ˈau̯, ˈe, ˈi, ˈo, ˈu, ˈə, ˈɨ
 
 "BEE": /aɫwˈiːnãː/ <*alvīnam>
 	>Romanian: */əlvˈinə/ - /albˈinə/ <albină>
@@ -245,15 +245,6 @@ STAGE 4: ROMANIAN
 əu̯re̯ˈakʎə > əu̯re̯ˈakjə	/ʎ/ > /j/
 əu̯re̯ˈakjə > əu̯re̯ˈakje	/jə/ > /je/
 əu̯re̯ˈakje		Final form
-
-"GOLD": /ˈau̯rʊ̃ː/ <aurum>
-	>Romanian: */ˈau̯ru/ - /ˈaur/ <aur>
-ˈau̯rʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈau̯rʊ̃ː > ˈau̯rʊ	Loss of vowel nasalization
-STAGE 2: EASTERN ROMANCE
-ˈau̯rʊ > ˈau̯ru	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
-ˈau̯ru		Final form
 
 "LISTEN": /au̯skʊɫtˈaːrɛ/ <auscultāre>
 	>Romanian: */əu̯ʃtultˈare/ - /askultˈare/ <ascultare>
@@ -1506,13 +1497,15 @@ sˈʊprɛ > sˈupre	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, 
 sˈupre		Final form
 
 "BULL": /tˈau̯rʊ̃ː/ <taurum>
-	>Romanian: */tˈau̯ru/ - /tˈaur/ <taur>
+	>Romanian: */tˈau̯r/ - /tˈaur/ <taur>
 tˈau̯rʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈau̯rʊ̃ː > tˈau̯rʊ	Loss of vowel nasalization
 STAGE 2: EASTERN ROMANCE
 tˈau̯rʊ > tˈau̯ru	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
-tˈau̯ru		Final form
+STAGE 3: ROMANIAN
+tˈau̯ru > tˈau̯r	Loss of final /u/
+tˈau̯r		Final form
 
 "TIME": /tˈɛmpʊs/ <tempus>
 	>Romanian: */tˈempus/ - /tˈimp/ <timp>
@@ -1835,6 +1828,17 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: EASTERN ROMANCE
 ˈarbɔrɛ > ˈarbore	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
 ˈarbore		Final form
+
+"GOLD": /ˈau̯rʊ̃ː/ <aurum>
+	>Romanian: /ˈau̯r/ <aur> (4 changes)
+ˈau̯rʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈau̯rʊ̃ː > ˈau̯rʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+ˈau̯rʊ > ˈau̯ru	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+STAGE 3: ROMANIAN
+ˈau̯ru > ˈau̯r	Loss of final /u/
+ˈau̯r		Final form
 
 "MAN": /barbˈaːtʊ̃ː/ <barbātum>
 	>Romanian: /bərbˈat/ <bărbat> (6 changes)

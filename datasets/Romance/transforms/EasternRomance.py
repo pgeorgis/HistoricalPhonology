@@ -211,8 +211,8 @@ def ERomance2Romanian(word, **kwargs):
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
     word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou̯]r$'], description='Loss of final /u/')
 
-    #Final /j/ palatalizes preceding consonant
-    word.sub('(?<![aeiɨou])j$', 'ʲ', description='Final /j/ palatalizes preceding consonant')
+    #Final /i, j/ palatalizes preceding consonant
+    word.sub('(?<![aeiɨou])[ij]$', 'ʲ', description='Final /i, j/ palatalizes preceding consonant')
 
     #Nasal cluster simplification: /mnj/ > /mj/
     word.sub('mnj', 'mj', description='Nasal cluster simplification')

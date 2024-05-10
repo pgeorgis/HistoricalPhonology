@@ -144,8 +144,8 @@ def EasternRomance(word, **kwargs):
 def ERomance2Aromanian(word, **kwargs):
     word.set_stage('Aromanian')
 
-    #/mn, mj/ > /ɲ/
-    word.sub('m[nj]', 'ɲ', description='/mn, mj/ > /ɲ/')
+    #/mn, mj/ > /ɲ/ (within a syllable)
+    word.sub_syl('m[nj]', 'ɲ', syl_type='ALL', description='/mn, mj/ > /ɲ/')
 
     #Palatalized labials /pʲ, bʲ, fʲ/ > /c, ɟ, ç/
     word.multisub(

@@ -20,9 +20,11 @@ def EasternRomance(word, **kwargs):
     # Word-final unstressed vowel lost after /w/ (?)
     word.sub(f'w[{vowels}]$', 'w', description='Word-final unstressed vowel lost after /w/')
 
+    # /ʊw/ > /o/ (unsure, needed for <ploaie>)
+    word.sub('ʊw', 'o')
+
     #Initial /j/ > /ʤ/
     word.sub('^j', 'ʤ', description='Initial /j/ > /ʤ/')
-
 
     #Diphthongization of stressed /ɛ/ > /je/
     word.sub('ˈɛ(?![nm])', 'jˈe', description='Diphthongization of stressed /ɛ/ > /je/')

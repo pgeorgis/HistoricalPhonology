@@ -10,6 +10,16 @@ from datasets.Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRo
 def EasternRomance(word, **kwargs):    
     word.set_stage('Eastern Romance')
 
+    #/β/ > /w/ post-vocalically, > /v/ elsewhere
+    word.multisub(
+        patterns=[f'(?<=[{vowels}ː̯])β', 'β'],
+        repls=['w', 'v'],
+        description='/β/ > /w/ post-vocalically, > /v/ elsewhere'
+    )
+    
+    # Word-final unstressed vowel lost after /w/ (?)
+    word.sub(f'w[{vowels}]$', 'w', description='Word-final unstressed vowel lost after /w/')
+
     #Initial /j/ > /ʤ/
     word.sub('^j', 'ʤ', description='Initial /j/ > /ʤ/')
 
@@ -126,9 +136,6 @@ def EasternRomance(word, **kwargs):
 
     #Intervocalic /b/ > /β/ > /∅/
     word.sub(r'([aeɛəiɨouyjw])b(ˈ?[aeɛəiɨouyjw])', r'\1\2', description='Intervocalic /b/ > /β/ > /∅/')
-
-    #/v/ > /w/ after vowels
-    word.sub('(?<=[aeəiɨou])v', 'w', description='/v/ > /w/ after vowels')
 
     #Resolution of hiatus
     word.sub(r'ə(ˈ)?([aeɛo])', r'\1\2', description='Resolution of hiatus')

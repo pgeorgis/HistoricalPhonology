@@ -103,9 +103,6 @@ def ContinentalRomance(word, **kwargs):
         description='/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/'
     )
 
-    #/β/ > /v/
-    word.sub('β', 'v', description='/β/ > /v/')
-
     #Final /-er/ > /-re/, /-or/ > /-ro/
     word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ > /rE, rO/')
 

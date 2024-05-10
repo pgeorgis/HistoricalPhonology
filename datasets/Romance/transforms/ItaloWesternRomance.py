@@ -11,6 +11,9 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     
     word.set_stage('Italo-Western Romance')
 
+    #/β/ > /v/
+    word.sub('β', 'v', description='/β/ > /v/')
+
     #/y/ > /i/
     word.sub('y', 'i', description='/y/ from Greek loanwords > /i/')
 

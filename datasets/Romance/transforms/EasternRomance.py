@@ -53,9 +53,17 @@ def EasternRomance(word, **kwargs):
 
     #Coronal palatalization
     word.multisub(
-        patterns=[r't[jʲ]', r't(ˈ)?i', r'd[jʲ]', r'd(ˈ)?i', r's[jʲ]', r's(ˈ)?i'],
-        repls=['ʦ', r'ʦ\1i', r'ʣ', r'ʣ\1i', r'ʃ', r'ʃ\1i'],
-        description='Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ, ʃ/'
+        patterns=[
+            r't[jʲ]', r't(ˈ)?i', 
+            r'd[jʲ]', r'd(ˈ)?i', 
+            r's[jʲ]', r's(ˈ)?i',
+            ],
+        repls=[
+            r'ʦ', r'ʦ\1i', 
+            r'ʤ', r'ʣ\1i', 
+            r'ʃ', r'ʃ\1i'
+            ],
+        description='Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ~ʤ, ʃ/'
     )
 
     #Raising of pretonic mid vowels before nasals

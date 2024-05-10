@@ -178,6 +178,9 @@ def ERomance2Aromanian(word, **kwargs):
 
     #/awi/ > /aj/
     word.sub('awi', 'aj')
+    
+    # /u̯/ > /v/
+    word.sub('u̯', 'v')
 
     #Syncope of final /u/, except where this would cause a final consonant cluster
     word.sub('u$', '', exception=['[^ˈaeəiɨou̯]{2,}$', '[ʦʣ]$'], description='Syncope of final /u/, except where this would cause a final consonant cluster')

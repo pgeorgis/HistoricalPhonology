@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.constants import vowels
+from histphon.constants import vowels, consonants
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRomance
 
@@ -82,6 +82,9 @@ def EasternRomance(word, **kwargs):
         repls=['ˈi', 'u'],
         description='Raising of mid vowels before nasals'
     )
+    #/a/ > /ɨ/ before single nasals
+    word.sub('a(?=[mnɲŋ]([^mnɲŋ]|$))', 'ɨ', description='/a/ > /ɨ/ before single nasals')
+
 
     #Nasal place assimilation
     word.multisub(
@@ -92,9 +95,6 @@ def EasternRomance(word, **kwargs):
 
     #/y/ from Greek loanwords > /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords > /u/')
-
-    #/a/ > /ɨ/ before single nasals
-    word.sub('a(?=[mnɲŋ]([^mnɲŋ]|$))', 'ɨ', description='/a/ > /ɨ/ before single nasals')
 
     #Unstressed /a/ > /ə/
     word.sub('([^ˈ])a', r'\1ə', description='Unstressed non-initial /a/ > /ə/')
@@ -231,6 +231,9 @@ def ERomance2Romanian(word, **kwargs):
 
     #Loss of final /u/, except where this causes a cluster of 3 or more consonants, or certain clusters of 2 consonants
     word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou̯]r$'], description='Loss of final /u/')
+
+    #/i/ > /ɨ/ before nasals in complex coda
+    word.sub(rf'i([mnɲŋ][{consonants}])(?=$|[{consonants}])', r'ɨ\1', description='/i/ > /ɨ/ before nasals in complex coda')
 
     #Final /i, j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])[ij]$', 'ʲ', description='Final /i, j/ palatalizes preceding consonant')

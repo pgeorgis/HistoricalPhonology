@@ -104,6 +104,9 @@ def EasternRomance(word, **kwargs):
         repls=[r'\1ʲ', r'\1ʲ'],
         description='Labials /p, b, f, v/ > /pʲ, bʲ, fʲ, vʲ/ word-initially before /i, j/'
     )
+    
+    # /o/ raises to /u/ before nasals + non-high vowel
+    word.sub(r'o(?=[mnŋ]ˈ?[^iɨu])', 'u', description='/o/ raises to /u/ before nasal + non-high vowel')
 
     #Stressed mid vowels diphthongize: /e, o/ > /e̯a, o̯a/ when not followed by a high vowel in the next syllable
     word.multisub(

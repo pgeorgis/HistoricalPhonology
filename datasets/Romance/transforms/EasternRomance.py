@@ -83,8 +83,8 @@ def EasternRomance(word, **kwargs):
     #/y/ from Greek loanwords > /u/
     word.sub('y', 'u', description='/y/ from Greek loanwords > /u/')
 
-    #/a/ > /ɨ/ (except stressed word initially? unsure)
-    word.sub('(?<!^ˈ)a(?=[mnɲŋ])', 'ɨ', description='/a/ > /ɨ/ before nasals')
+    #/a/ > /ɨ/ before single nasals
+    word.sub('a(?=[mnɲŋ]([^mnɲŋ]|$))', 'ɨ', description='/a/ > /ɨ/ before single nasals')
 
     #Unstressed /a/ > /ə/
     word.sub('([^ˈ])a', r'\1ə', description='Unstressed non-initial /a/ > /ə/')

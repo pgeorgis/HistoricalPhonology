@@ -67,12 +67,12 @@ def EasternRomance(word, **kwargs):
     word.multisub(
         patterns=[
             r't[jʲ]', r't(ˈ)?i', 
-            r'd[jʲ]', r'd(ˈ)?i', 
+            r'd[jʲ](?=ˈ?[uoa])', r'd[jʲ]?(ˈ?i)', r'd[jʲ](ˈ?e)', 
             r's[jʲ]', r's(ˈ)?i',
             ],
         repls=[
             r'ʦ', r'ʦ\1i', 
-            r'ʤ', r'ʣ\1i', 
+            r'ʤ', r'ʣ\1', r'ʣ\1',
             r'ʃ', r'ʃ\1i'
             ],
         description='Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ~ʤ, ʃ/'
@@ -124,6 +124,7 @@ def EasternRomance(word, **kwargs):
     word.multisub(
         patterns=['(?<!j)ˈe(?=[^aeiɨou]+[aeoə])', 'ˈo(?=[^aeiɨou]+[aeoə])'],
         repls=['e̯ˈa', 'o̯ˈa'],
+        exception=['[ʧʤʦʣ](e̯ˈa|o̯ˈa)[ʧʤʦʣ]'],
         description='Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable'
     )
 

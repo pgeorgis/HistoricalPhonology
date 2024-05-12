@@ -1262,6 +1262,11 @@ def Rhaeto2Romansch(word, **kwargs):
 
     return word
 
+def Rhaeto2Ladin(word, **kwargs):
+    word.set_stage('Ladin')
+    
+    return word
+
 def Rhaeto2Friulian(word, **kwargs):
     word.set_stage('Friulian')
 
@@ -1693,6 +1698,13 @@ Friulian = Lect(
     name = "Friulian",
     ancestor = GalloRoman,
     innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Friulian],
+    regions = [Alps]
+)
+
+Ladin = Lect(
+    name = "Ladin",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, RhaetoRomance, Rhaeto2Ladin],
     regions = [Alps]
 )
 

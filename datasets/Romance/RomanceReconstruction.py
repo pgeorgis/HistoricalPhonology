@@ -6,7 +6,7 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance import Spanish, Galician, Portuguese, BrazilianPortuguese 
 from transforms.GalloRomance import (ModernFrench, FrancoProvencal, # OldFrench, MiddleFrench,
                                      Occitan, Catalan, 
-                                     Romansch, Friulian, #Ladin, 
+                                     Romansch, Ladin, Friulian, 
                                      Lombard, Piedmontese, Ligurian, Emilian)
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian
@@ -31,6 +31,7 @@ lang_functions = {
         'Lombard':Lombard,
         'Piedmontese':Piedmontese,
         'Friulian':Friulian,
+        'Ladin':Ladin,
         'Romansch':Romansch,
         'Franco-Provençal':FrancoProvencal,
         'French':ModernFrench,

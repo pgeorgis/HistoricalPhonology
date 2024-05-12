@@ -146,6 +146,10 @@ def GalloRomance(word, regions=[], **kwargs):
     #word.sub(r'([^ln]ʲ?)\1$', r'\1', description='De-geminate consonants word-finally')
     #word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
     
+    # /ɔ/ raises to /o/ when /i/ follows in next syllable (not <dormir> -- presumably max 1 consonant)
+    if 'Occitania' not in regions:
+        word.sub(fr'ɔ(?=[{consonants}]ˈ?i)', 'o', description='/ɔ/ raises to /o/ when /i/ follows in next syllable')
+    
     return word
 
 def OccitanoRomance(word, **kwargs):
@@ -1618,6 +1622,7 @@ def GalloItalic2Ligurian(word, **kwargs):
 
 Liguria = Region(name='Liguria', macroregion=Italy)
 Alps = Region(name='Alps')
+Occitania = Region(name='Occitania')
 
 GalloRoman = Lect(
     name = "Gallo-Roman",
@@ -1698,7 +1703,8 @@ Romansch = Lect(
 OldOccitan = Lect(
     name = "Old Occitan",
     ancestor = GalloRoman,
-    innovations = [OccitanoRomance]
+    innovations = [OccitanoRomance],
+    regions = [Occitania]
 )
 
 Occitan = Lect(

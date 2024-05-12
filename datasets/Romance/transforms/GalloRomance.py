@@ -1265,6 +1265,20 @@ def Rhaeto2Romansch(word, **kwargs):
 def Rhaeto2Ladin(word, **kwargs):
     word.set_stage('Ladin')
     
+    word.set_rule(patterns=['ŋ(?=[tdsz])'], repls=['n'], description='Nasal place assimilation')
+    
+    # /l/ > /w/ in syllable coda before another consonant
+    word.sub_syl(rf'([{vowels}].*)l(?=[{consonants}])', r'\1w', 
+                 syl_type='CLOSED', 
+                 use_context=True,
+                 description='/l/ > /w/ in syllable coda')
+    
+    # /ʎ/ > /l/ after labials
+    word.sub('(?<=[pbfv])ʎ', 'l', description='/ʎ/ > /l/ after labials')
+    
+    # /ʎ/ > /dl/
+    word.sub('([^kɡ])[kɡ]?ʎ', r'\1dl', description='/(C)ʎ/ > /dl/')
+    
     return word
 
 def Rhaeto2Friulian(word, **kwargs):

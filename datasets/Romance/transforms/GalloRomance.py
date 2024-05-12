@@ -1176,6 +1176,9 @@ def RhaetoRomance(word, **kwargs):
     #word.sub('ː(?!r)', '', description='Loss of Gallo-Roman vowel length, except preceding /r/')
     word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
 
+    # Unstressed /o/ > /u/ before /r/
+    word.sub(r'(?<!ˈ)[oɔ](ː)?r', r'u\1r', description='Unstressed /o/ > /u/ before /r/')
+
     #Stressed vowels lengthened before /r/ in closed syllables
     word.sub_syl('(?<=ˈ[aeɛioɔu])(?=r)', 'ː', syl_type='CLOSED', description='Stressed vowels lengthened before /r/ in closed syllables')
 

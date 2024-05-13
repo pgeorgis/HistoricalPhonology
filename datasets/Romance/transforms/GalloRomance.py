@@ -1265,6 +1265,43 @@ def Rhaeto2Romansch(word, **kwargs):
 def Rhaeto2Ladin(word, **kwargs):
     word.set_stage('Ladin')
     
+    # Loss of Gallo-Romance vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+    
+    # /wo/ > /wɛ/
+    word.sub(r'w(ˈ)?[ou]j?', r'w\1ɛ', description='/wo, wu/ > /wɛ/')
+    
+    # /kw, ɡw/ > /k, ɡ/
+    word.sub('(?<=[kɡ])w(?!ˈ?ɛ)', '', description='/kw, ɡw/ > /k, ɡ/')
+    
+    # Stressed /o/ > /ow/ before /r/
+    word.sub('ˈor', 'ˈowr', description='Stressed /o/ > /ow/ before /r/')
+    
+    # Stressed /a/ > /ɛ/ before velars/palatals in closed syllable
+    word.sub_syl('ˈa(?=[kɡcr])', 'ˈɛ', syl_type='CLOSED', description='Stressed /a/ > /ɛ/ before velar/palatal in closed syllable')
+    # Stressed /a/ > /ɛ/ before /r/
+    word.sub('ˈa(?=r)', 'ˈɛ', description='Stressed /a/ > /ɛ/ before /r/')
+    
+    # Stressed /e/ > /ej/ before nasal
+    # word.sub('ˈe(?=n)', 'ˈej', description='Stressed /e/ > /ej/ before nasals')
+    
+    # Final /c/ > /k/
+    word.sub('c$', 'k', description='Final /c/ > /k/')
+    # /c/ > /ʨ/ elsewhere
+    word.sub('(c|ʦʲ)', 'ʨ', description='/c, ʦʲ/ > /ʨ/')
+    # /sʲ/ > /ʃ/
+    word.sub('sʲ', 'ʃ')
+    # /sʨ/ > /ʃʨ/
+    word.sub('sʨ', 'ʃʨ')
+    # /s/ > /ʃ/ before /p, t/ word-initially
+    word.sub('^s(?=[pt])', 'ʃ', description='/s/ > /ʃ/ before /p, t/ word-initially')
+    
+    # /ʤ/ > /ʒ/
+    word.sub('ʤ', 'ʒ')
+    
+    # Postvocalic /d/ > /∅/ in syllable coda
+    word.sub(rf'(?<=[{vowels}])d(?!ˈ)', '', description='Postvocalic /d/ > /∅/ in syllable coda')
+    
     word.set_rule(patterns=['ŋ(?=[tdsz])'], repls=['n'], description='Nasal place assimilation')
     
     # /l/ > /w/ in syllable coda before another consonant
@@ -1273,11 +1310,18 @@ def Rhaeto2Ladin(word, **kwargs):
                  use_context=True,
                  description='/l/ > /w/ in syllable coda')
     
-    # /ʎ/ > /l/ after labials
-    word.sub('(?<=[pbfv])ʎ', 'l', description='/ʎ/ > /l/ after labials')
+    # Unstressed /ow/ > /u/
+    word.sub('(?<!ˈ)ow', 'u', description='Unstressed /ow/ > /u/')
     
-    # /ʎ/ > /dl/
-    word.sub('([^kɡ])[kɡ]?ʎ', r'\1dl', description='/(C)ʎ/ > /dl/')
+    word.multisub(
+        patterns=[
+            '(?<=[pbfv])ʎ',
+            'iʎ',
+            '([^kɡ])[kɡ]?ʎ'
+            ],
+        repls=['l', 'i', r'\1dl'],
+        description='/(C)ʎ/ > /l~dl~∅/'
+    )
     
     return word
 

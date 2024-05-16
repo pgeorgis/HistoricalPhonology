@@ -43,7 +43,10 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # not when plural suffix
     if not re.search('PL', word.pos):
         word.sub(rf'([{vowels}].*[tdθð])[ui]$', r'\1', description='Loss of /-u, -i/ suffixes')
-        
+
+    # /hh(j)/ > /x/
+    word.sub('hhj?', 'xx', description='/hh(j)/ > /xx/')
+
     # High German umlaut: /ɑ, o, u, ɑu̯/ > [ɛ, ø, y, øy̯] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut 
     # unsure if /ɑ/ > /ɛ/ or /æ/, TBD # TODO 

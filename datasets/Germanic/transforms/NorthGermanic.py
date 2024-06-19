@@ -317,13 +317,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # Palatalization of velars before front vowels in Old West Norse
         word.multisub(
             patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
+                      r'([jiɪeɛyʏæ]ː?)([rl]̥?)?k(?!r?$)',
                     '(?<!ɡ)ɡ(?=ˈ?[jiɪeɛyʏæ])',
                     'x(?=ˈ?[jiɪeɛyʏæ])',
                     'h(?=j)',
                     'ɣ(?=ˈ?[jiɪeɛyʏæ])',
                     r'([cɟçʝ])j'
                     ],
-            repls=['c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1'],
+            repls=['c', r'\1\2c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1'],
             description='Palatalization of velars before front vowels'
         )
 
@@ -646,7 +647,7 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     
     # /sc, c/ > /ʃ, ɕ/
     word.sub('sc', 'ʃ')
-    word.sub('cʰ?(?=ˈ?[iyɪʏøœeɛæ])', 'ɕ', description='/c > ɕ/')
+    word.sub('cʰ?', 'ɕ', description='/c > ɕ/')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
@@ -857,9 +858,14 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Sonorants devoice adjacent to a voiceless plosive'
     )
     word.set_rule(
-        patterns=[r'([ptk]ʰ?)([mnɲŋlr])(?!̥)$'],
+        patterns=[r'([ptkc]ʰ?)([mnɲŋlr])(?!̥)$'],
         repls=[r'\1\2̥'],
         syl_type='ALL',
+        description='Sonorants devoice adjacent to a voiceless plosive'
+    )
+    word.set_rule(
+        patterns=[r'([mnɲŋlr])([ptkc]ʰ?)'],
+        repls=[r'\1̥\2'],
         description='Sonorants devoice adjacent to a voiceless plosive'
     )
 

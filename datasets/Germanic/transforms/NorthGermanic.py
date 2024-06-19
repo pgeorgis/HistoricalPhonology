@@ -635,6 +635,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
         repls=[''],
         match=False,
         description='Loss of inflectional /r/')
+
+    # Unstressed vowels reduce to /ə/
+    # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')
     
 
     # TODO In Norwegian a kind of vocalic harmony developed, in which a syllable after a stressed syllable with a high vowel ([i], [u]) exhibited only a high vowel (systir 'sister', cf. Icelandic systir), while a syllable after a stressed syllable with a mid vowel ([e], [o]) showed only a mid vowel (broþer "brother", cf. Icelandic bróðir). Such innovation was only accepted in eastern Norwegian and in Swedish (Mod. Norwegian, Swedish bro[de]r), while in Icelandic there is no trace of it.
@@ -649,15 +652,36 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     word.sub('sc', 'ʃ')
     word.sub('cʰ?', 'ɕ', description='/c > ɕ/')
 
+    # Clusters /ld, rd, nd/ simplify in syllable coda
+    word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
+
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ɛi̯/ > /æɪ̯/
     word.sub('ɛi̯', 'æɪ̯')
+    
+    # /u/ > /ʉ/
+    word.sub('u', 'ʉ', description='/u/ > /ʉ/')
+ 
+    # /o/ > /u/
+    word.sub('o', 'u')
 
     # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
     word.sub('r', 'ɾ')
     word.sub('v', 'ʋ')
+
+    # Short high and mid vowels vowels laxen and/or centralize
+    word.multisub(
+        patterns=[rf'i(?![ː̯]|.̯)', 
+                  rf'y(?![ː̯]|.̯)',
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ'],
+        description='Short high and mid vowels laxen and/or centralize'
+    )
 
     return word
 

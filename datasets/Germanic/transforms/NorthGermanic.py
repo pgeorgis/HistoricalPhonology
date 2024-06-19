@@ -623,13 +623,26 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     return word
 
 def toNorwegian(word, pos='', regions=[], **kwargs):
-    word.set_stage('Norwegian')
+    word.set_stage('Old Norwegian')
+
+    # Loss of inflectional /ʀ/ 
+    # No good way to distinguish inflectional /ʀ/ from former word-medial /z/: use if_inhistory
+    word.if_inhistory(
+        hist_patterns=[r'z.+$'],
+        stage='Proto-Norse',
+        patterns=[r'r$'],
+        repls=[''],
+        match=False,
+        description='Loss of inflectional /r/')
+    
 
     # TODO In Norwegian a kind of vocalic harmony developed, in which a syllable after a stressed syllable with a high vowel ([i], [u]) exhibited only a high vowel (systir 'sister', cf. Icelandic systir), while a syllable after a stressed syllable with a mid vowel ([e], [o]) showed only a mid vowel (broþer "brother", cf. Icelandic bróðir). Such innovation was only accepted in eastern Norwegian and in Swedish (Mod. Norwegian, Swedish bro[de]r), while in Icelandic there is no trace of it.
 
     # Monophthongization: /ɑu̯, øy̯/ > /øː/ (but seemingly not before velars or nasals: <eik>, <stein>, <røyk>)
     # word.sub(rf'(ɑː?u̯|øː?y̯)(?![{velar+nasals}])', 'øː', description='Monophthongization: /ɑu̯, øy̯/ > /øː/')
     # word.sub('ɛi̯(?![{velar+nasals}])', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
+
+    word.set_stage('Modern Norwegian')
 
     # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
     word.sub('r', 'ɾ')

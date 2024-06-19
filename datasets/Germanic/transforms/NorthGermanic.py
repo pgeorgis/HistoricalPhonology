@@ -643,6 +643,16 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # word.sub('ɛi̯(?![{velar+nasals}])', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
 
     word.set_stage('Modern Norwegian')
+    
+    # /sc, c/ > /ʃ, ɕ/
+    word.sub('sc', 'ʃ')
+    word.sub('cʰ?(?=ˈ?[iyɪʏøœeɛæ])', 'ɕ', description='/c > ɕ/')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    # /ɛi̯/ > /æɪ̯/
+    word.sub('ɛi̯', 'æɪ̯')
 
     # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
     word.sub('r', 'ɾ')

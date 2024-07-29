@@ -207,7 +207,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         )
 
     # Old West Norse
-    if 'West Scandinavia' in regions:
+    if 'West Scandinavia' in regions and "East Scandinavia" not in regions:
         word.set_stage('Old West Norse')
         Norse_U_umlaut()
         # Vowel breaking
@@ -367,7 +367,8 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old Danish') # ~ c. 1000
+    old_danish = "Old Danish"
+    word.set_stage(old_danish) # ~ c. 1000
 
 
     # Word final /eː/ diphthongizes to /eːi̯/ (unsure, but allows for stød in <træ>, <knæ>)
@@ -403,23 +404,63 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
     # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
-    word.multisub(
-        patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
-                  rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
-                  rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɡ(?!ɡ)',
-                  rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɡ(?!ɡ)'],
-        repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
-        description='Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/'
-    )
+    if "West Scandinavia" not in regions:
+        word.multisub(
+            patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
+                    rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
+                    rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɡ(?!ɡ)',
+                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɡ(?!ɡ)'],
+            repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
+            description='Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/'
+        )
 
-    # Loss of voiced geminates
-    word.sub(fr'([bdɡ])(ˀ)?\1', r'\1\2', description='Loss of voiced plosive geminates')
+        # Loss of voiced geminates
+        word.sub(fr'([bdɡ])(ˀ)?\1', r'\1\2', description='Loss of voiced plosive geminates')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ɑ/ fronted to /æ/ before /j/ (unsure)
     word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
+
+    # Dano-Norwegian 
+    if "West Scandinavia" in regions:
+        word.set_stage("Dano-Norwegian")
+        
+        # Norwegian pronunciation reinstated
+        # /a/ > /ɑ/
+        word.sub('a', 'ɑ')
+        
+        # Danish lenition undone
+        # TODO should add word.undo() for reversing a sound change
+        word.if_inhistory(
+            stage=old_danish,
+            hist_patterns=[rf"ˈ[{vowels}]+ː[ptkʦɣ]"],
+            patterns=[
+                rf"(ˈ[{vowels}]+ː)b",
+                rf"(ˈ[{vowels}]+ː)d",
+                rf"(ˈ[{vowels}]+ː)ɡ",
+                rf"(ˈ[{vowels}]+ː)ʣ",
+                rf"(ˈ[{vowels}]+ː)[jw]",
+            ],
+            repls=[
+                r"\1p",
+                r"\1t",
+                r"\1k",
+                r"\1ʦ",
+                r"\1ɣ",
+            ],
+            description="Reversal of Danish lenition to reinstate Norwegian pronunciation"
+        )
+        
+        # # Danish stød lost or reinstated vowel length
+        # word.multisub(
+        #     patterns=[fr'(?<=[{vowels}])ˀ', 'ˀ'],
+        #     repls=['ː', ''],
+        #     description="Danish stød lost or reinstated vowel length"
+        # )
+        
+        return word
 
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
@@ -651,6 +692,13 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # /sc, c/ > /ʃ, ɕ/
     word.sub('sc', 'ʃ')
     word.sub('cʰ?', 'ɕ', description='/c > ɕ/')
+    # /tj, kj/ > /ç~ɕ/
+    word.sub('[tk]ʰ?j', 'ɕ', description='/tj, kj/ > /ç~ɕ/')
+    # /sɕ, ʃ/ > /ʂ/
+    word.sub('sɕ|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
+
+    # Clusters /ld, rd, nd/ simplify in syllable coda
+    word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
     word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
@@ -901,7 +949,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 # Define regions
 UpperGerman = Region(name='Upper German')
 CentralGerman = Region(name='Central German')
-Anglia = Region(name='Anglia')
 NorthSea = Region(name='North Sea')
 EastScandinavia = Region(name='East Scandinavia')
 WestScandinavia = Region(name='West Scandinavia')
@@ -940,8 +987,9 @@ Danish = Lect(
 
 Bokmal = Lect(
     name = "Bokmål",
-    ancestor = OldEastNorse,
-    innovations = [toContinentalScandinavian, toNorwegian]
+    ancestor = Danish,
+    innovations = [toNorwegian],
+    regions = [WestScandinavia]
 )
 
 Nynorsk = Lect(

@@ -680,6 +680,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # Unstressed vowels reduce to /ə/
     # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')
     
+    # /lj/ > /ʎ/ > /j/
+    word.sub(f'(^|[{vowels}][ː̯]?)lj', r'\1ʎ', description='/lj/ > /ʎ/')
+    word.sub('ʎ', 'j')
 
     # TODO In Norwegian a kind of vocalic harmony developed, in which a syllable after a stressed syllable with a high vowel ([i], [u]) exhibited only a high vowel (systir 'sister', cf. Icelandic systir), while a syllable after a stressed syllable with a mid vowel ([e], [o]) showed only a mid vowel (broþer "brother", cf. Icelandic bróðir). Such innovation was only accepted in eastern Norwegian and in Swedish (Mod. Norwegian, Swedish bro[de]r), while in Icelandic there is no trace of it.
 

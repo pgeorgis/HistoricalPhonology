@@ -703,11 +703,11 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     
     # /sc, c/ > /ʃ, ɕ/
     word.sub('sc', 'ʃ')
-    word.sub('cʰ?', 'ɕ', description='/c > ɕ/')
+    word.sub('cʰ?', 'ç', description='/c > ç/')
     # /tj, kj/ > /ç~ɕ/
-    word.sub('[tk]ʰ?j', 'ɕ', description='/tj, kj/ > /ç~ɕ/')
+    word.sub('[tk]ʰ?j', 'ç', description='/tj, kj/ > /ç~ɕ/')
     # /sɕ, ʃ/ > /ʂ/
-    word.sub('sɕ|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
+    word.sub('s[ɕç]|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
 
     # /ə/ inserted between voiceless obstruent and final sonorant
     word.sub(fr'(?<=[ptkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')

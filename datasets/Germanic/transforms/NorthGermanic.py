@@ -713,6 +713,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
+    # Loss of word-final /d/ # TODO actually loss of dental fricative in this position, need to fix Continental Scandinavian
+    word.sub('d$', '', description='Loss of word-final /d/')
+
     # /ɛi̯/ > /æɪ̯/
     word.sub('ɛi̯', 'æɪ̯')
     

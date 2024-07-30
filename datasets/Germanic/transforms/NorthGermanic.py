@@ -162,6 +162,10 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
         word.sub('(ij)?[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
+    # /n/ also lost in syllable coda and lengthens preceding vowel
+    #word.sub_syl(rf'(?<=[{vowels}])n$', 'ː', syl_type='CLOSED', description='/n/ lost in syllable coda and lengthens preceding vowel')
+    # /n/ lost word-finally and lengthens preceding vowel
+    word.sub(rf'(?<=[{vowels}])n$', 'ː', description='/n/ lost word-finally and lengthens preceding vowel')
 
     # /ɑi̯/ > /ɛi̯/
     word.sub('ɑi̯', 'ɛi̯')

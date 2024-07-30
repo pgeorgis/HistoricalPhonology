@@ -205,10 +205,11 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.multisub(
             patterns=[rf'(?<![wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*r[{consonants}]*[ɑoɔu](?!̯))', 
                       rf'([^wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*[ɑoɔu](?!̯))',
-                      r'(ˈ)?eu̯'],
-            repls=[r'j\1ɑ', r'\1j\2ɑ',  r'j\1ɒu̯'],
+                      ],
+            repls=[r'j\1ɑ', r'\1j\2ɑ'],
             description='Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable'
         )
+        word.sub(r'(ˈ)?eu̯', r'j\1ɒu̯', description='Vowel breaking: /eu̯/ > /jɒu̯/')
 
     # Old West Norse
     if 'West Scandinavia' in regions and "East Scandinavia" not in regions:

@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import plosives, fricatives, nasals, velar
+from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals, velar
 from phonUtils.phonTransforms import finalDevoicing
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents, sonorants
@@ -699,6 +699,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     word.sub('[tk]ʰ?j', 'ɕ', description='/tj, kj/ > /ç~ɕ/')
     # /sɕ, ʃ/ > /ʂ/
     word.sub('sɕ|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
+
+    # /ə/ inserted between voiceless obstruent and final sonorant
+    word.sub(fr'(?<=[ptkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
     word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')

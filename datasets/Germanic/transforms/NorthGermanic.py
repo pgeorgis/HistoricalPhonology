@@ -677,6 +677,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
         repls=[''],
         match=False,
         description='Loss of inflectional /r/')
+    
+    # /x/ > /k/
+    word.sub('x', 'k')
 
     # Unstressed vowels reduce to /ə/
     # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')

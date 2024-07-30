@@ -715,6 +715,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # /ɛi̯/ > /æɪ̯/
     word.sub('ɛi̯', 'æɪ̯')
     
+    # /ɑu̯/ > /æʉ̯/
+    word.sub('ɑu̯', 'æʉ̯')
+    
     # /u/ > /ʉ/
     word.sub('u', 'ʉ', description='/u/ > /ʉ/')
  

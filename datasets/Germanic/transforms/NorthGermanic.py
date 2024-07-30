@@ -387,6 +387,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
 
+    # Most unstressed vowels reduced to schwa, 11th to 14th centuries,
+    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+
     # Danish lenition/occlusive weakening, c. 1375
     # /p, t, k/ following long stressed vowels become voiced
     # /ɣ/ becomes a glide, either /j/ or /w/ depending on preceding vowel
@@ -503,9 +506,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # Lengthening of stressed short vowels in open syllables
     #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
-
-    # Most unstressed vowels reduced to schwa, 11th to 14th centuries,
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
 
     word.set_stage('Modern Danish')
 

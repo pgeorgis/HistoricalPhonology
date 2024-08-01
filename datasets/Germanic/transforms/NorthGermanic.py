@@ -167,6 +167,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /n/ lost word-finally and lengthens preceding vowel
     word.sub(rf'(?<=[{vowels}])n$', 'ː', description='/n/ lost word-finally and lengthens preceding vowel')
 
+    # Irregularity: <bátr> loaned from Old English <bāt>
+    word.add_irregularity(
+        etymons=["bˈɑi̯tɑz"],
+        patterns=["ɑi̯"],
+        repls=["ɑː"],
+        description="Loaned from Old English <bāt>"
+    )
+
     # /ɑi̯/ > /ɛi̯/
     word.sub('ɑi̯', 'ɛi̯')
 

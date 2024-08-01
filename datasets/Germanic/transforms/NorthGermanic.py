@@ -473,6 +473,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
                 r"\1ʦ",
                 r"\1ɣ",
             ],
+            exception=['kn$'],
             description="Reversal of Danish lenition to reinstate Norwegian pronunciation"
         )
         
@@ -752,15 +753,17 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
             description='/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/'
         )
     
+        # /ɡ/ > /j/ following /i, e, ɛ/
+        word.sub(r'([ieɛ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following /i, e, ɛ/')
+
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
-
 
     # Loss of word-final /d/ # TODO actually loss of dental fricative in this position, need to fix Continental Scandinavian
     word.sub('d$', '', description='Loss of word-final /d/')
 
     # /ɛi̯/ > /æɪ̯/
-    word.sub('ɛi̯', 'æɪ̯')
+    word.sub('[ɛe]ː?(i̯|j)', 'æɪ̯', description='/ɛi̯~ei̯/ > /æɪ̯/')
     
     # /ɑu̯/ > /æʉ̯/
     word.sub('ɑu̯', 'æʉ̯')

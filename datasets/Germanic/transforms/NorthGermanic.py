@@ -290,15 +290,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     if 'East Scandinavia' in regions:
         # /ɑː/ > /ɔː/
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
-
-        # Loss of inflectional /ʀ/ 
-        # No good way to distinguish inflectional /ʀ/ from former word-medial /z/: use if_inhistory
+        
+        # Loss of inflectional /ʀ/
         word.if_inhistory(
-            hist_patterns=[r'z.+$'],
+            hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
             stage='Proto-Norse',
             patterns=[r'ʀ$'],
             repls=[''],
-            match=False,
+            match=True,
             description='Loss of inflectional /ʀ/')
         Norse_R_umlaut()
 
@@ -681,14 +680,13 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 def toNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Norwegian')
 
-    # Loss of inflectional /ʀ/ 
-    # No good way to distinguish inflectional /ʀ/ from former word-medial /z/: use if_inhistory
+    # Loss of inflectional /ʀ/
     word.if_inhistory(
-        hist_patterns=[r'z.+$'],
+        hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
         stage='Proto-Norse',
         patterns=[r'r$'],
         repls=[''],
-        match=False,
+        match=True,
         description='Loss of inflectional /r/')
     
     # /x/ > /k/
@@ -721,11 +719,12 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     word.sub(fr'(?<=[ptkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
-    word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
+    word.sub_syl(r'([lnr])d$', r'\1\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
 
-    # Clusters /ld, rd, nd/ simplify in syllable coda
-    word.sub_syl(r'([lnr])d$', r'\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
-
+    # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
+    word.sub('r+', 'ɾ')
+    word.sub('v', 'ʋ')
+    
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
@@ -743,10 +742,6 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
  
     # /o/ > /u/
     word.sub('o', 'u')
-
-    # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
-    word.sub('r', 'ɾ')
-    word.sub('v', 'ʋ')
 
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(

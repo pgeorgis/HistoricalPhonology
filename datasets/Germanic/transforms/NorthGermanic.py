@@ -719,7 +719,12 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     word.sub(fr'(?<=[ptkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
-    word.sub_syl(r'([lnr])d$', r'\1\1', syl_type='CLOSED', description='Clusters /ld, rd, nd/ simplify in syllable coda')
+    word.multisub(
+        patterns=[r'([lnr])d$', r'(ŋ)ɡ$', r'(m)b$'],
+        repls=[r'\1\1', r'\1\1', r'\1\1'],
+        syl_type='CLOSED',
+        description='Clusters simplify in syllable coda'
+    )
 
     # /r, v/ soften to /ɾ, ʋ/ (unsure when or if correlated)
     word.sub('r+', 'ɾ')

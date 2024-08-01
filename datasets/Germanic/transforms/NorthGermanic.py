@@ -643,7 +643,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
-    # /r/ merges with following alveolar consonant as a retroflex
+    # /r/ merges with following alveolar consonant as a retroflex (shared with Norwegian)
     word.multisub(
         patterns=['rd', 'rt', 'rs', 'rn'],
         repls=['ɖ', 'ʈ', 'ʂ', 'ɳ'],
@@ -730,8 +730,17 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     word.sub('r+', 'ɾ')
     word.sub('v', 'ʋ')
     
+    if "East Scandinavia" in regions:  # Bokmål / East Norwegian
+        # /r/ merges with following alveolar consonant as a retroflex (shared with Swedish)
+        word.multisub(
+            patterns=['[rɾ]d', '[rɾ]t', '[rɾ]s', '[rɾ]n'],
+            repls=['ɖ', 'ʈ', 'ʂ', 'ɳ'],
+            description='/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/'
+        )
+    
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
 
     # Loss of word-final /d/ # TODO actually loss of dental fricative in this position, need to fix Continental Scandinavian
     word.sub('d$', '', description='Loss of word-final /d/')

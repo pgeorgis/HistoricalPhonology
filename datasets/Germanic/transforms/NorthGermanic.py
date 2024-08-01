@@ -325,7 +325,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
-    if 'West Scandinavia' in regions:
+    if 'West Scandinavia' in regions and 'East Scandinavia' not in regions:
         # Palatalization of velars before front vowels in Old West Norse
         word.multisub(
             patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
@@ -352,6 +352,13 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         
         # /ɒu̯/ > /oː/
         word.sub('ɒu̯', 'oː')
+        
+        # Geminate voiceless stops become preaspirated
+        word.multisub(
+            patterns=['pp', 'tt', 'kk'],
+            repls=['ʰpp', 'ʰtt', 'ʰkk'],
+            description='Geminate voiceless stops develop preaspiration'
+        )
 
     # End umlaut rules
     word.end_rule('Norse u-umlaut')
@@ -467,6 +474,13 @@ def toDanish(word, pos='', regions=[], **kwargs):
                 r"\1ɣ",
             ],
             description="Reversal of Danish lenition to reinstate Norwegian pronunciation"
+        )
+        
+        # /kj/ > /c/
+        word.multisub(
+            patterns=['kʰ?j', 'k(?=ʰ?ˈ?[iɪeɛyʏøœ])'], 
+            repls=['c', 'c'],
+            description='/k/ palatalizes before front vowels and /j/'
         )
         
         # # Danish stød lost or reinstated vowel length
@@ -777,12 +791,6 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
 
-    # Geminate voiceless stops become preaspirated
-    word.multisub(
-        patterns=['pp', 'tt', 'kk'],
-        repls=['ʰpp', 'ʰtt', 'ʰkk'],
-        description='Geminate voiceless stops develop preaspiration'
-    )
     # Voiceless stops preaspirated also before /n, l, r/
     word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
 

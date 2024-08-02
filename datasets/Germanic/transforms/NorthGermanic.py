@@ -378,18 +378,11 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     if 'PRON' in word.pos:
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
 
-    # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-    word.multisub(
-        patterns=['θ', 'ð', 'ɣ'],
-        repls=['t', 'd', 'ɡ'],
-        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
-
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):
     old_danish = "Old Danish"
     word.set_stage(old_danish) # ~ c. 1000
-
 
     # Word final /eː/ diphthongizes to /eːi̯/ (unsure, but allows for stød in <træ>, <knæ>)
     # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
@@ -420,21 +413,21 @@ def toDanish(word, pos='', regions=[], **kwargs):
                   rf'([{vowels}]ː([{vowels}]̯)?)k(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)ʦ',
                   ],
-        repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɡ', r'\1ʣ'],
-        description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɡ, ʣ, j~w/'
+        repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɣ', r'\1ʣ'],
+        description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, j~w/'
     )
     # /v/ weakens to /ʋ/ in all positions
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
-    # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
     if "West Scandinavia" not in regions:
+        # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
         word.multisub(
             patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
                     rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
-                    rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɡ(?!ɡ)',
-                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɡ(?!ɡ)'],
+                    rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɣ(?!ɣ)',
+                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɣ(?!ɣ)'],
             repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
-            description='Postvocalic /ʋ, d, ɡ/ undergo lenition > /w, ð, j~w/'
+            description='Postvocalic /ʋ, d, ɣ/ undergo lenition > /w, ð, j~w/'
         )
 
         # Loss of voiced geminates
@@ -442,9 +435,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
-
-    # /ɑ/ fronted to /æ/ before /j/ (unsure)
-    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
 
     # Dano-Norwegian 
     if "West Scandinavia" in regions:
@@ -462,7 +452,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
             patterns=[
                 rf"(ˈ[{vowels}]+ː)b",
                 rf"(ˈ[{vowels}]+ː)d",
-                rf"(ˈ[{vowels}]+ː)ɡ",
+                rf"(ˈ[{vowels}]+ː)[ɡɣ]",
                 rf"(ˈ[{vowels}]+ː)ʣ",
                 rf"(ˈ[{vowels}]+ː)[jw]",
             ],
@@ -471,7 +461,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
                 r"\1t",
                 r"\1k",
                 r"\1ʦ",
-                r"\1ɣ",
+                r"\1ɡ",
             ],
             exception=['kn$'],
             description="Reversal of Danish lenition to reinstate Norwegian pronunciation"
@@ -492,6 +482,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
         # )
         
         return word
+
+    # /ɑ/ fronted to /æ/ before /j/ (unsure)
+    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/')
 
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
@@ -523,7 +516,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     )
 
     # Loss of any voiced plosives or fricatives in post-stød complex coda
-    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvsz]', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
+    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
 
     # /ow/ > /u/ before a consonant
     word.sub(fr'ow(?=ˀ?[{consonants}])', 'u', description='/ow/ > /u/ before a consonant')
@@ -599,7 +592,13 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/')
 
     # Vowels lengthen before /r/ + voiced dental consonant (unsure)
-    word.sub_syl('ː?(?=r[dn])', 'ː', syl_type='CLOSED', description='Vowels lengthen before /r/ + voiced dental consonant')
+    word.sub_syl('ː?(?=r[θðdn])', 'ː', syl_type='CLOSED', description='Vowels lengthen before /r/ + voiced dental consonant')
+
+    # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+    word.multisub(
+        patterns=['θ', 'ð', 'ɣ'],
+        repls=['t', 'd', 'ɡ'],
+        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
 
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
@@ -704,8 +703,14 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
         match=True,
         description='Loss of inflectional /r/')
     
-    # /x/ > /k/
-    word.sub('x', 'k')
+    # Loss of postvocalic word-final dental fricatives
+    word.sub('(?<![nlr])[θð]$', '', description='Loss of postvocalic word-final dental fricatives')
+    # Elsewhere dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/
+    word.multisub(
+        patterns=['θ', 'ð', 'x', 'ɣ'], 
+        repls=['t', 'd', 'k', 'ɡ'],
+        description='Dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/'
+    )
 
     # Unstressed vowels reduce to /ə/
     # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')
@@ -755,12 +760,11 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     
         # /ɡ/ > /j/ following /i, e, ɛ/
         word.sub(r'([ieɛøœ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following front vowels')
-
-    # Vowels lengthen if followed by only a single consonant
+    
+    # Stressed vowels lengthen in open syllables
+    word.sub_syl(fr'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', description='Vowels lengthen in open syllables')
+    # Stressed vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
-
-    # Loss of word-final /d/ # TODO actually loss of dental fricative in this position, need to fix Continental Scandinavian
-    word.sub('d$', '', description='Loss of word-final /d/')
 
     # /ɛi̯/ > /æɪ̯/
     word.sub('[ɛe]ː?(i̯|j)', 'æɪ̯', description='/ɛi̯~ei̯/ > /æɪ̯/')

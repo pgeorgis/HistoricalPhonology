@@ -754,7 +754,7 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
         )
     
         # /ɡ/ > /j/ following /i, e, ɛ/
-        word.sub(r'([ieɛ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following /i, e, ɛ/')
+        word.sub(r'([ieɛøœ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following front vowels')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')

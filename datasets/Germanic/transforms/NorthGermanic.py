@@ -701,7 +701,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     return word
 
 
-def toNorwegian(word, pos='', regions=[], **kwargs):
+def toOldNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Norwegian')
 
     # Loss of inflectional /ʀ/
@@ -712,6 +712,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
         repls=[''],
         match=True,
         description='Loss of inflectional /r/')
+    
+    # /ɑː/ > /ɔː/ (c. 1200)
+    word.sub('ɑː', 'ɔː')
     
     # Loss of postvocalic word-final dental fricatives
     word.sub('(?<![nlr])[θð]$', '', description='Loss of postvocalic word-final dental fricatives')
@@ -734,7 +737,9 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
     # Monophthongization: /ɑu̯, øy̯/ > /øː/ (but seemingly not before velars or nasals: <eik>, <stein>, <røyk>)
     # word.sub(rf'(ɑː?u̯|øː?y̯)(?![{velar+nasals}])', 'øː', description='Monophthongization: /ɑu̯, øy̯/ > /øː/')
     # word.sub('ɛi̯(?![{velar+nasals}])', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
+    return word
 
+def toModernNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Modern Norwegian')
     
     # /sc, c/ > /ʃ, ɕ/
@@ -787,6 +792,8 @@ def toNorwegian(word, pos='', regions=[], **kwargs):
  
     # /o/ > /u/
     word.sub('o', 'u')
+     # /ɔ/ merged with /o/
+    word.sub('ɔ', 'o', description='/ɔ/ merged with /o/')
 
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(
@@ -1051,14 +1058,14 @@ Danish = Lect(
 Bokmal = Lect(
     name = "Bokmål",
     ancestor = Danish,
-    innovations = [toNorwegian],
+    innovations = [toModernNorwegian],
     regions = [WestScandinavia]
 )
 
 Nynorsk = Lect(
     name = "Nynorsk",
     ancestor = OldWestNorse,
-    innovations = [toContinentalScandinavian, toNorwegian]
+    innovations = [toContinentalScandinavian, toOldNorwegian, toModernNorwegian]
 )
 
 Faroese = Lect(

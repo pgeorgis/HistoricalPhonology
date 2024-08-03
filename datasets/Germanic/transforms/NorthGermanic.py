@@ -520,12 +520,15 @@ def toDanish(word, pos='', regions=[], **kwargs):
             ],
         syl_type='ALL',
         # /s/ in coda never triggers stød
-        exception=['[sʦʣtd]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
+        exception=['[sʦʣpbtdkɡ]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
         description='Heavy stressed syllables develop stød'
     )
 
     # Loss of any voiced plosives or fricatives in post-stød complex coda
     word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
+
+    # /ə/ inserted between obstruent and final sonorant
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # /ow/ > /u/ before a consonant
     word.sub(fr'ow(?=ˀ?[{consonants}])', 'u', description='/ow/ > /u/ before a consonant')

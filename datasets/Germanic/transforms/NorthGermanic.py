@@ -550,6 +550,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
         repls=[r'\1ɛ'],
         description='/r/ affects surrounding vowels'
     )
+    
+    # /l/ affects surrounding vowels (unsure? or when?)
+    word.sub('al', 'ɛl', description='/a/ > /ɛ/ before /l/')
 
     # Aspirated /tʰ/ becomes affricated
     word.sub('tʰ', 'ʦʰ', description='Aspirated /tʰ/ becomes affricated')

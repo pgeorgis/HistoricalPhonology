@@ -467,6 +467,15 @@ def toDanish(word, pos='', regions=[], **kwargs):
             description="Reversal of Danish lenition to reinstate Norwegian pronunciation"
         )
         
+        # Loss of postvocalic word-final dental fricatives
+        word.sub('(?<![nlr])[θð]$', '', description='Loss of postvocalic word-final dental fricatives')
+        # Elsewhere dental and velar fricatives become stops /ð, ɣ/ > /d, ɡ/
+        word.multisub(
+            patterns=['ð', 'ɣ'], 
+            repls=['d', 'ɡ'],
+            description='Dental and velar fricatives become stops /ð, ɣ/ > /d, ɡ/'
+        )
+        
         # /kj/ > /c/
         word.multisub(
             patterns=['kʰ?j', 'k(?=ʰ?ˈ?[iɪeɛyʏøœ])'], 
@@ -691,12 +700,13 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 
     return word
 
+
 def toNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Norwegian')
 
     # Loss of inflectional /ʀ/
     word.if_inhistory(
-        hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
+        hist_patterns=[rf'([^rj{vowels}](i?j)?[{vowels}]?)(z|(?<=[pfθtθkx])s)$'],
         stage='Proto-Norse',
         patterns=[r'r$'],
         repls=[''],

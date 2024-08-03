@@ -291,7 +291,16 @@ class Reflex:
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
     
-    def if_inhistory(self, hist_patterns, stage=None, func=None, patterns=None, repls=None, match=True, description=None, **kwargs):
+    def if_inhistory(self,
+                     hist_patterns,
+                     stage=None,
+                     func=None,
+                     patterns=None,
+                     repls=None,
+                     match=True,
+                     description=None,
+                     **kwargs
+                     ):
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
             if stage not in self.stages:

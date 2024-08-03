@@ -406,14 +406,15 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # /p, t, k/ following long stressed vowels become voiced
     # /ɣ/ becomes a glide, either /j/ or /w/ depending on preceding vowel
     word.multisub(
-        patterns=[rf'([aeiøœɪyʏɛæ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
-                  rf'([ɑɒɐɔouʌʊ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
+        patterns=[rf'([aeiøœɪʏɛæ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
+                  rf'([ɑɒɐɔouʌʊy]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)p(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)t(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)k(?=$|[{sonorants}l])',
                   rf'([{vowels}]ː([{vowels}]̯)?)ʦ',
                   ],
         repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɣ', r'\1ʣ'],
+        exception=['wj'],
         description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, j~w/'
     )
     # /v/ weakens to /ʋ/ in all positions

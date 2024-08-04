@@ -771,8 +771,8 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
     word.multisub(
-        patterns=[r'([lnr])d$', r'(ŋ)ɡ$', r'(m)b$'],
-        repls=[r'\1\1', r'\1\1', r'\1\1'],
+        patterns=[r'([lnr])d$', r'(ŋ)ɡ$', r'(m)b$', 'rj$'],
+        repls=[r'\1\1', r'\1\1', r'\1\1', 'r'],
         syl_type='CLOSED',
         description='Clusters simplify in syllable coda'
     )
@@ -799,6 +799,8 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
 
     # /ɛi̯/ > /æɪ̯/
     word.sub('[ɛe]ː?(i̯|j)', 'æɪ̯', description='/ɛi̯~ei̯/ > /æɪ̯/')
+    # /ɛː/ > /æː/
+    word.sub('ɛː', 'æː')
     
     # /ɑu̯/ > /æʉ̯/
     word.sub('ɑu̯', 'æʉ̯')

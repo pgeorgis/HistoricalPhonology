@@ -764,8 +764,8 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
     # /sɕ, ʃ/ > /ʂ/
     word.sub('s[ɕç]|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
 
-    # /ə/ inserted between voiceless obstruent and final sonorant
-    word.sub(fr'(?<=[ptkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
+    # /ə/ inserted between obstruent and final sonorant
+    word.sub(fr'(?<=[ptdkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
     word.multisub(

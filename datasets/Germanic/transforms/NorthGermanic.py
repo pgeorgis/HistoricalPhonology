@@ -811,6 +811,9 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
      # /ɔ/ merged with /o/
     word.sub('ɔ', 'o', description='/ɔ/ merged with /o/')
 
+    # /ju/ > /y/
+    word.sub(r'(?<!^)j(ˈ)?u', r'\1y', description='/ju/ > /y/')
+
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(
         patterns=[rf'i(?![ː̯]|.̯)', 

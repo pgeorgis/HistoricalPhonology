@@ -719,6 +719,10 @@ def toOldNorwegian(word, pos='', regions=[], **kwargs):
         repls=[''],
         match=True,
         description='Loss of inflectional /r/')
+
+    # Voiceless sonorants merged with voiced equivalents
+    word.sub(r'([mnŋɲlr])̥', r'\1', description='Voiceless sonorants merged with voiced equivalents')
+    word.end_rule('sonorant devoicing')
     
     # /ɑː/ > /ɔː/ (c. 1200)
     word.sub('ɑː', 'ɔː')

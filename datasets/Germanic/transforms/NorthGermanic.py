@@ -253,7 +253,10 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
                         rf'(?<!ˈ)([{vowels}])ʀ'
                         ], 
                 repls=[r'\1\2', '', 'ʀ'], 
-                exception=[r'ðr', r'[pb]l$', rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
+                exception=[r'ðr', 
+                           r'[pb]l$',
+                           r'[v][ðθ]',
+                           rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
                 description='Most short unstressed vowels are lost')
         
             # Subsequent reduction of consonant clusters

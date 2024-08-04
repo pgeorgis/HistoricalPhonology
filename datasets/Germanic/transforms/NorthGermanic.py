@@ -150,6 +150,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # /ɣ/ > /ɡ/ word-initially
     word.sub('^ɣ', 'ɡ', description='/ɣ/ > /ɡ/ word-initially')
+    # /ɣj/ > /ɡɡ/
+    word.sub('ɣj', 'ɡɡ')
 
     # Nasals lost preceding certain consonants
     # Nasalizes and lengthens vowel (before fricatives?), geminates following /k/ (stops?)

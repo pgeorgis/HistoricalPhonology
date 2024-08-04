@@ -793,6 +793,8 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
     
     # /ɑu̯/ > /æʉ̯/
     word.sub('ɑu̯', 'æʉ̯')
+    # /øy̯/ > /œʏ̯/
+    word.sub('øy̯', 'œʏ̯')
     
     # /u/ > /ʉ/
     word.sub('u', 'ʉ', description='/u/ > /ʉ/')

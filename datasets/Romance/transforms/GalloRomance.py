@@ -513,8 +513,8 @@ def GalloRhaetian(word, **kwargs):
 
     return word
 
-def Oil(word, **kwargs):
-    word.set_stage('Oïl')
+def OilArpitan(word, **kwargs):
+    word.set_stage('Oïl-Arpitan')
 
     #Certain personal pronouns lose stress/become unstressed 
     if word.pos == 'PRON':
@@ -670,8 +670,6 @@ def Oil(word, **kwargs):
     #/v/ also weakens to /j/ before another obstruent (unsure)
     word.sub('v(?=[pbtdkɡfvszʃʒh])', 'j', description='/v/ weakens to /j/ before another obstruent')
 
-    # /aː/ > /ɛː/ (not before nasals or palatals)
-    word.sub('aː(?![mnɲʎj]|.ʲ)', 'ɛː')
 
     #Other patalized consonants lose palatalization
     word.sub('ʲ', '', description='Loss of remaining palatalization')
@@ -741,12 +739,6 @@ def Oil(word, **kwargs):
         description='/ɲ, ʎ/ depalatalize to /(j)n, l/ in syllable coda'
     )
 
-    #/u/ > /y/ (except before a nasal + consonant)
-    word.sub('u(?!j?[mnɲŋ][^ˈaeɛəioɔuymnɲŋ])', 'y', description='/u/ > /y/')
-
-    #/ɡ/ > /ɣ/ between high(-mid) front vowels
-    word.sub('(?<=[iyeɛ])ɡ(?=ˈ?[iyeɛ])', 'ɣ', description='/ɡ/ > /ɣ/ between high(-mid) front vowels')
-
     #/u/ > /uj/ before /NC/ (needed for <point> but unsure still)
     word.sub('u(?=[mnɲŋ][^ˈaeɛəioɔuy]($|[ˈaeɛəioɔuy]))', 'uj', description='/u/ > /uj/ before /NC/')
 
@@ -785,6 +777,106 @@ def Oil(word, **kwargs):
     #/ae̯/ > /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ > /ɛ/')
 
+    return word
+
+def Oil2FrancoProvencal(word, **kwargs):
+    word.set_stage('Franco-Provençal')
+    
+    # Hiatus resolution
+    word.set_rule(
+        patterns=[
+            r'([eɛ])(ˈ[eɛ])',
+            ],
+        repls=[r'\2'],
+        description='Hiatus resolution'
+    )
+
+    # Loss of dental fricatives  /θ, ð/ in intervocalic and final position
+    word.multisub(
+        patterns=[rf'(?<=[{vowels}jw])[θð]'], 
+        repls=[''],
+        description='Loss of postvocalic dental fricatives /θ, ð/'
+    )
+    
+    # Cluster reduction
+    word.multisub(
+        patterns=['[ðθ]?r[ðθ]?'],
+        repls=['r'],
+        description='Cluster reduction'
+    )
+
+    #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+    word.multisub(
+        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        repls=['s', 'z', 'ʃ', 'ʒ'],
+        description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s, z, ʃ, ʒ/'
+    ) #dental?
+    
+    # /a/ > /i/ adjacent to palatal
+    word.multisub(
+        patterns=['([ʃʒ])a', 
+                  #'a(?=[ʃʒ])'
+                  ],
+        repls=[r'\1i', 
+               #'i'
+               ],
+        description='/a/ raises to /i/ adjacent to palatal'
+    )
+
+    #Denasalization of nasal vowels in open syllables
+    word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
+
+    #Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
+    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
+
+    # /ã/ > /ɑ̃/
+    word.sub('ã', 'ɑ̃')
+
+    #/ũ/ > /õ/ > /ɔ̃/
+    word.sub('ũ', 'ɔ̃', description='/ũ/ > /õ/ > /ɔ̃/')
+    
+    # /ej/ > /eː/
+    word.sub('ej', 'eː', description='/ej/ monophthongizes to /eː/')
+    
+    # Stressed /al/ > /oː/ before another consonant
+    word.sub(fr'ˈal(?=[{consonants}])', 'ˈoː', description='Stressed /al/ > /oː/ before another consonant')
+
+    # /ɔ/ > /ø/ before /r/
+    word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ > /ø/ before /r/')
+    # /e/ > /ɛ/ before /r/
+    word.sub('ˈe(?=ː?r)', 'ˈɛ', description='/e/ > /ɛ/ before /r/')
+    
+    # Intervocalic /r/ > /ð/
+    word.sub(rf'([{vowels}]ː?)[rʁ]+(?=ˈ?[{vowels}])', r'\1ʒ', description='Intervocalic /r/ assibilates to /ʒ/')
+
+    # /ʒ/ > /ð/
+    word.sub('ʒ', 'ð')
+
+    #/r/ > /ʁ/
+    word.sub('r+', 'ʁ', description='/r/ > /ʁ/')
+
+    # Loss of many final consonants
+    word.sub('[tp]?s?$', '', description='Loss of many final consonants')
+
+    return word
+
+def Oil2OldFrench(word, **kwargs):
+
+    #EARLY OLD FRENCH
+    #word.set_stage('Early Old French')
+
+    #OLD FRENCH, c. 1100
+    word.set_stage('Old French')
+
+    #/u/ > /y/ (except before a nasal + consonant)
+    word.sub('u(?!̃?j?[mnɲŋ][^ˈaeɛəioɔuymnɲŋ])', 'y', description='/u/ > /y/')
+
+    #/ɡ/ > /ɣ/ between high(-mid) front vowels
+    word.sub('(?<=[iyeɛ])ɡ(?=ˈ?[iyeɛ])', 'ɣ', description='/ɡ/ > /ɣ/ between high(-mid) front vowels')
+
+    # /aː/ > /ɛː/ (not before nasals or palatals)
+    word.sub('aː(?![mnɲʎj]|.ʲ)', 'ɛː')
+
     #Lenition of pre-consonantal /ð, ɣ/ > /j/
     word.sub(r'(?<=[aeɛəioɔuy])[ðɣ](?=[^ˈaeɛəioɔuy]([aeɛəioɔuy]|$))', 'j', 
              exception=['jˈ?[aeɛəioɔuy]j'], description='Lenition of pre-consonantal /ð, ɣ/ > /j/')
@@ -799,46 +891,6 @@ def Oil(word, **kwargs):
         repls=['ə', 'ej', r'\1', ''],
         description='Loss of dental fricatives /θ, ð/ and vowel shifts around deletion'
     )
-
-    return word
-
-def Oil2FrancoProvencal(word, **kwargs):
-    word.set_stage('Franco-Provençal')
-
-    #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
-        repls=['s', 'z', 'ʃ', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s, z, ʃ, ʒ/'
-    ) #dental?
-
-    #Denasalization of nasal vowels in open syllables
-    word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
-
-    #Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
-
-    # /ã/ > /ɑ̃/
-    word.sub('ã', 'ɑ̃')
-
-    # /ɔ/ > /ø/ before /r/
-    word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ > /ø/ before /r/')
-
-    #/r/ > /ʁ/
-    word.sub('r+', 'ʁ', description='/r/ > /ʁ/')
-
-    # loss of final /t/ (which others?)
-    word.sub('t$', '', description='Loss of final /t/')
-
-    return word
-
-def Oil2OldFrench(word, **kwargs):
-
-    #EARLY OLD FRENCH
-    #word.set_stage('Early Old French')
-
-    #OLD FRENCH, c. 1100
-    word.set_stage('Old French')
 
     #Post-tonic /a/ > /ə/ (not nasal /ã/ nor before approximants #diphthong /aw/)
     word.sub(r'(ˈ.+)a(?![̃wjrlʎ])', r'\1ə', description='Unstressed /a/ > /ə/')
@@ -1699,7 +1751,7 @@ GalloRoman = Lect(
 OldFrench = Lect(
     name = "Old French",
     ancestor = GalloRoman,
-    innovations = [GalloRhaetian, Oil, Oil2OldFrench] # TODO: rethink status of Oil
+    innovations = [GalloRhaetian, OilArpitan, Oil2OldFrench] # TODO: rethink status of Oil
 )
 
 MiddleFrench = Lect(
@@ -1717,7 +1769,7 @@ ModernFrench = Lect(
 FrancoProvencal = Lect(
     name = "Franco-Provençal",
     ancestor = GalloRoman,
-    innovations = [GalloRhaetian, Oil, Oil2FrancoProvencal] # TODO: rethink status of Oil
+    innovations = [GalloRhaetian, OilArpitan, Oil2FrancoProvencal] # TODO: rethink status of Oil
 )
 
 ProtoGalloItalic = Lect(

@@ -776,6 +776,11 @@ def OilArpitan(word, **kwargs):
 
     #/ae̯/ > /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ > /ɛ/')
+    
+    #Loss of /s, z/ before another consonant (passing first through /h/), lengthens preceding vowel
+    #/s, z/ > /h/ > /ː/
+    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
+    word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
     return word
 
@@ -791,11 +796,11 @@ def Oil2FrancoProvencal(word, **kwargs):
         description='Hiatus resolution'
     )
 
-    # Loss of dental fricatives  /θ, ð/ in intervocalic and final position
+    # Loss of dental fricatives  /θ, ð/ in intervocalic and final position with compensatory lengthening
     word.multisub(
-        patterns=[rf'(?<=[{vowels}jw])[θð]'], 
-        repls=[''],
-        description='Loss of postvocalic dental fricatives /θ, ð/'
+        patterns=[rf'([{vowels}])[θð]', rf'([jw])[θð]'], 
+        repls=[r'\1ː', r'\1'],
+        description='Loss of postvocalic dental fricatives /θ, ð/ with compensatory lengthening'
     )
     
     # Cluster reduction
@@ -837,15 +842,26 @@ def Oil2FrancoProvencal(word, **kwargs):
     
     # /ej/ > /eː/
     word.sub('ej', 'eː', description='/ej/ monophthongizes to /eː/')
+
+    # Reversal of /e/ and /ɛ/ (similar to Catalan)
+    word.multisub(
+        patterns=[r'(.+)ˈe(?!j)',
+                  'ɛ(?![wŋ])',
+                  'ˈə'
+                  ],
+        repls=[r'\1ˈə', 'e', 'ˈɛ'],
+        description='Reversal of /e/ and /ɛ/'
+    )
+    
+    # Long vowels /eː, iː, uː/ shortened
+    word.sub(r'([eiu])ː', r'\1', description='Long vowels /eː, iː, uː/ shortened')
     
     # Stressed /al/ > /oː/ before another consonant
     word.sub(fr'ˈal(?=[{consonants}])', 'ˈoː', description='Stressed /al/ > /oː/ before another consonant')
 
     # /ɔ/ > /ø/ before /r/
     word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ > /ø/ before /r/')
-    # /e/ > /ɛ/ before /r/
-    word.sub('ˈe(?=ː?r)', 'ˈɛ', description='/e/ > /ɛ/ before /r/')
-    
+
     # Intervocalic /r/ > /ð/
     word.sub(rf'([{vowels}]ː?)[rʁ]+(?=ˈ?[{vowels}])', r'\1ʒ', description='Intervocalic /r/ assibilates to /ʒ/')
 
@@ -942,11 +958,6 @@ def Oil2OldFrench(word, **kwargs):
 
     #/ɛ/ > /e/ in the final syllable of a word and preceding one of the consonants /p, t, ʦ, ʣ, s, z, r/ that will later be deleted word-finally
     word.sub('ɛ(?=[ptszʦʣr]$)', 'e', description='/ɛ/ > /e/ in final syllables preceding certain consonants')
-
-    #Loss of /s, z/ before another consonant (passing first through /h/), lengthens preceding vowel
-    #/s, z/ > /h/ > /ː/
-    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
-    word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
     #Unstressed /e/ > /ə/ (except before a palatal or /r/?)
     word.sub_syl('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ]|(r[^ˈaɑeɛəioɔuy]))', 'ə', syl_type='ALL', use_context=True, description='Unstressed /e/ > /ə/')

@@ -7,7 +7,7 @@ from histphon.constants import vowels, consonants
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRomance
 
-def EasternRomance(word, **kwargs):    
+def EasternRomance(word, **kwargs):
     word.set_stage('Eastern Romance')
 
     #/β/ > /w/ post-vocalically, > /v/ elsewhere
@@ -16,12 +16,12 @@ def EasternRomance(word, **kwargs):
         repls=['w', 'v'],
         description='/β/ > /w/ post-vocalically, > /v/ elsewhere'
     )
-    
+
     # Word-final unstressed vowel lost after /w/ (?)
     word.sub(f'w[{vowels}]$', 'w', description='Word-final unstressed vowel lost after /w/')
 
-    # /ʊw/ > /o/ (unsure, needed for <ploaie>)
-    word.sub('ʊw', 'o')
+    # /ʊw/ > /o/ (needed for <ploaie>)
+    word.sub('ʊw', 'o', uncertain=True)
 
     #Initial /j/ > /ʤ/
     word.sub('^j', 'ʤ', description='Initial /j/ > /ʤ/')
@@ -32,20 +32,20 @@ def EasternRomance(word, **kwargs):
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
         patterns=[
-            'ˈɪ(?!.[jiɪ])', r'(ˈ.*)ɪ', rf'ɪ(?=ŋ|[^{vowels}]*j)', 
+            'ˈɪ(?!.[jiɪ])', r'(ˈ.*)ɪ', rf'ɪ(?=ŋ|[^{vowels}]*j)',
             'ɪ', 'ɛ', 'ɔ', 'ʊ'],
-        repls=['ˈe', r'\1i', 'i', 
+        repls=['ˈe', r'\1i', 'i',
                'e', 'e', 'o', 'u'],
         description='Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/'
     )
 
     #Labialization lost before front vowels
     word.sub('ʷ(?=ˈ?[ieɛ])', '', description='Labialization lost before front vowels')
-    
+
     #/kʷ, ɡʷ/ > /p, b/
     word.multisub(
-        patterns=['kʷ', 'ɡʷ'], 
-        repls=['p', 'b'], 
+        patterns=['kʷ', 'ɡʷ'],
+        repls=['p', 'b'],
         description='Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/'
     )
 
@@ -66,12 +66,12 @@ def EasternRomance(word, **kwargs):
     #Coronal palatalization
     word.multisub(
         patterns=[
-            r't[jʲ]', r't(ˈ)?i', 
-            r'd[jʲ](?=ˈ?[uoa])', r'd[jʲ]?(ˈ?i)', r'd[jʲ](ˈ?e)', 
+            r't[jʲ]', r't(ˈ)?i',
+            r'd[jʲ](?=ˈ?[uoa])', r'd[jʲ]?(ˈ?i)', r'd[jʲ](ˈ?e)',
             r's[jʲ]', r's(ˈ)?i',
             ],
         repls=[
-            r'ʦ', r'ʦ\1i', 
+            r'ʦ', r'ʦ\1i',
             r'ʤ', r'ʣ\1', r'ʣ\1',
             r'ʃ', r'ʃ\1i'
             ],
@@ -116,7 +116,7 @@ def EasternRomance(word, **kwargs):
         repls=[r'\1ʲ', r'\1ʲ'],
         description='Labials /p, b, f, v/ > /pʲ, bʲ, fʲ, vʲ/ word-initially before /i, j/'
     )
-    
+
     # /o/ raises to /u/ before nasals + non-high vowel
     word.sub(r'o(?=[mnŋ]ˈ?[^iɨu])', 'u', description='/o/ raises to /u/ before nasal + non-high vowel')
 
@@ -132,7 +132,7 @@ def EasternRomance(word, **kwargs):
     word.sub('(?<=[aeɛəiɨou])l(?=ˈ*[aeɛəiɨoɔu])', 'r', description='Intervocalic /l/ > /r/')
 
     #/pʎ, fʎ/ > /pl, fl/
-    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ > /pl, fl/') 
+    word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ > /pl, fl/')
 
     #Degeminate consonants
     word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
@@ -145,7 +145,7 @@ def EasternRomance(word, **kwargs):
 
     #/er/ > /ar/ in closed syllables
     word.sub_syl('er', 'ar', syl_type='CLOSED', description='/er/ > /ar/ in closed syllables')
-    
+
     # /kj/ > /ʦ/ (what were intermediate steps?)
     word.sub('kj', 'ʦ')
 
@@ -176,7 +176,7 @@ def ERomance2Aromanian(word, **kwargs):
 
     #/ʧ/ > /ʦ/ before front vowels /i, e/
     word.sub('ʧ(?=ˈ?[ie])', 'ʦ', description='/ʧ/ > /ʦ/ before front vowels /i, e/')
-    
+
     #/a, ə/ > /i/ after /ʎ/
     word.sub('(?<=ʎ)[aə]', 'i', description='/a, ə/ > /i/ after /ʎ/')
 
@@ -188,7 +188,7 @@ def ERomance2Aromanian(word, **kwargs):
 
     #/awi/ > /aj/
     word.sub('awi', 'aj')
-    
+
     # /u̯/ > /v/
     word.sub('u̯', 'v')
 
@@ -225,7 +225,7 @@ def ERomance2Romanian(word, **kwargs):
     #/ʣ, ʤ/ > /z, ʒ/
     word.multisub(
         patterns=['ʣ', '(?<!n)ʤ(?!ˈ?i)'],
-        repls=['z', 'ʒ'], 
+        repls=['z', 'ʒ'],
         description='Spirantization: /ʣ, ʤ/ > /z, ʒ/'
     )
 

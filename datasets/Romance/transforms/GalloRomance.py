@@ -840,8 +840,8 @@ def Oil2FrancoProvencal(word, **kwargs):
     #/ũ/ > /õ/ > /ɔ̃/
     word.sub('ũ', 'ɔ̃', description='/ũ/ > /õ/ > /ɔ̃/')
     
-    # /ej/ > /eː/
-    word.sub('ej', 'eː', description='/ej/ monophthongizes to /eː/')
+    # /ej, ij/ > /eː/
+    word.sub(r'[ei]j', 'eː', description='/ej, ij/ > /eː/')
 
     # Reversal of /e/ and /ɛ/ (similar to Catalan)
     word.multisub(

@@ -797,6 +797,9 @@ def Oil2FrancoProvencal(word, **kwargs):
         description='Hiatus resolution'
     )
 
+    # Postvocalic final /r/ deleted
+    word.sub(rf'([{vowels}]ː?)r$', r'\1', description='Postvocalic final /r/ deleted')
+
     # Loss of dental fricatives  /θ, ð/ in intervocalic and final position with compensatory lengthening
     word.multisub(
         patterns=[rf'([{vowels}])[θð]', rf'([jw])[θð]'],

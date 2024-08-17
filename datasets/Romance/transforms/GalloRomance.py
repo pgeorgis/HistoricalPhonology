@@ -818,16 +818,8 @@ def Oil2FrancoProvencal(word, **kwargs):
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s, z, ʃ, ʒ/'
     ) #dental?
 
-    # /a/ > /i/ adjacent to palatal
-    word.multisub(
-        patterns=['([ʃʒ])a',
-                  #'a(?=[ʃʒ])'
-                  ],
-        repls=[r'\1i',
-               #'i'
-               ],
-        description='/a/ raises to /i/ adjacent to palatal'
-    )
+    # Unstressed final /a/ raises to /i/ adjacent to palatal
+    word.sub('([ʃʒ])a$', r'\1i', description='Unstressed final /a/ raises to /i/ adjacent to palatal')
 
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')

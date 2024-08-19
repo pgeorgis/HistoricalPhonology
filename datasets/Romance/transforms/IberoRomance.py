@@ -801,6 +801,12 @@ Spanish = Lect(
     innovations = [Iberian2Spanish]
 )
 
+Asturian = Lect(
+    name = "Asturian",
+    ancestor = ProtoIberianRomance,
+    innovations = []
+)
+
 GalicianPortuguese = Lect(
     name = "Galician-Portuguese",
     ancestor = ProtoIberianRomance,

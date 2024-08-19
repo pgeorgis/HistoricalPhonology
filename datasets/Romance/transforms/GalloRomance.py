@@ -1773,6 +1773,12 @@ ModernFrench = Lect(
     innovations = [Middle2ModernFrench]
 )
 
+Quebecois = Lect(
+    name = "Québécois French",
+    ancestor = MiddleFrench,
+    innovations = [Middle2ModernFrench]
+)
+
 FrancoProvencal = Lect(
     name = "Franco-Provençal",
     ancestor = GalloRoman,
@@ -1792,8 +1798,14 @@ Piedmontese = Lect(
     innovations = [LombardPiedmontese, LdPd2Piedmontese]
 )
 
-Lombard = Lect(
-    name = "Lombard",
+WestLombard = Lect(
+    name = "Western Lombard",
+    ancestor = ProtoGalloItalic,
+    innovations = [LombardPiedmontese, LdPd2Lombard]
+)
+
+EastLombard = Lect(
+    name = "Eastern Lombard",
     ancestor = ProtoGalloItalic,
     innovations = [LombardPiedmontese, LdPd2Lombard]
 )
@@ -1847,6 +1859,12 @@ Occitan = Lect(
 
 Catalan = Lect(
     name = "Catalan",
+    ancestor = OldOccitan,
+    innovations = [OccitanoRomance2Catalan]
+)
+
+Valencian = Lect(
+    name = "Valencian",
     ancestor = OldOccitan,
     innovations = [OccitanoRomance2Catalan]
 )

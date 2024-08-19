@@ -3,13 +3,13 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.IberoRomance import Spanish, Galician, Portuguese, BrazilianPortuguese 
-from transforms.GalloRomance import (ModernFrench, FrancoProvencal, # OldFrench, MiddleFrench,
-                                     Occitan, Catalan, 
+from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese 
+from transforms.GalloRomance import (ModernFrench, Quebecois, FrancoProvencal, # OldFrench, MiddleFrench,
+                                     Occitan, Catalan, Valencian,
                                      Romansch, Ladin, Friulian, 
-                                     Lombard, Piedmontese, Ligurian, Emilian)
+                                     EastLombard, WestLombard, Piedmontese, Ligurian, Emilian)
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
-from transforms.ItaloWesternRomance import Venetian
+from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, Aromanian
 from transforms.Sardinian import Logudorese, Campidanese 
 
@@ -25,19 +25,23 @@ lang_functions = {
         'Corsican':Corsican,
         'Italian':Italian,
         'Venetian':Venetian,
-        #'Bellunese':Bellunese,
+        'Bellunese':Bellunese,
         'Emilian':Emilian,
         'Ligurian':Ligurian,
-        'Lombard':Lombard,
+        'Western Lombard':WestLombard,
+        'Eastern Lombard':EastLombard,
         'Piedmontese':Piedmontese,
         'Friulian':Friulian,
         'Ladin':Ladin,
         'Romansch':Romansch,
         'Franco-Provençal':FrancoProvencal,
+        'Québécois French':Quebecois,
         'French':ModernFrench,
         'Occitan':Occitan,
         'Catalan':Catalan,
+        'Valencian':Valencian,
         'Spanish':Spanish,
+        'Asturian':Asturian,
         'Galician':Galician,
         'Portuguese':Portuguese,    
         'Brazilian Portuguese':BrazilianPortuguese,

@@ -274,3 +274,10 @@ Venetian = Lect(
     innovations = [WRomance2Venetian],
     regions = [Italy]
 )
+
+Bellunese = Lect(
+    name = "Bellunese",
+    ancestor = ProtoWesternRomance,
+    innovations = [WRomance2Venetian],
+    regions = [Italy]
+)

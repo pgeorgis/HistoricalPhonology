@@ -1,4 +1,4 @@
-Romansch: 42.9% [118/275] (average 6.4 changes)
+Romansch: 42.6% [118/277] (average 6.4 changes)
 
 Romansch phones: 25 consonants, 22 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʎ, ʒ, ʥ, ʦ, ʧ, ʨ
@@ -739,6 +739,23 @@ kˈoːða > kˈoða	Loss of Gallo-Roman vowel length in polysyllabic words, exce
 STAGE 5: ROMANSCH
 kˈoða > kˈoðə	Unstressed vowels are reduced to /ə/
 kˈoðə		Final form
+
+"NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
+	>Romansch: */kˈul/ - /kuljˈeʦ/ <*culiez>
+kˈɔlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈɔllʊ > kˈɔllo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+kˈɔllo > kˈɔll	Loss of final unstressed vowels except /a/
+STAGE 4: RHAETO-ROMANCE
+kˈɔll > kˈɔl	De-geminate consonants
+STAGE 5: ROMANSCH
+kˈɔl > kˈol	/ɔ/ raises to /o/ before sonorants
+kˈol > kˈul	/o/ > /u/ before liquids and nasals
+kˈul		Final form
 
 "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
 	>Romansch: */kulˈoːr/ - /kolˈuːr/ <colur>
@@ -2272,6 +2289,30 @@ sˈabl > sˈable	Resolve word-final clusters by inserting /e/
 STAGE 4: ROMANSCH
 sˈable > sˈablə	Unstressed vowels are reduced to /ə/
 sˈablə		Final form
+
+"CENTURY": /sˈae̯kʊɫʊ̃ː/ <saeculum>
+	>Romansch: */sˈɛʎ/ - /sˈɛkul/ <*secul>
+sˈae̯kʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈae̯kʊɫʊ̃ː > sˈɛːkʊɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+sˈɛːkʊɫʊ̃ː > sˈɛkʊɫʊ̃ː	Loss of vowel length distinctions
+sˈɛkʊɫʊ̃ː > sˈɛkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+sˈɛkʊlʊ̃ː > sˈɛklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+sˈɛklʊ̃ː > sˈɛklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+sˈɛklʊ > sˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
+STAGE 3: WESTERN ROMANCE
+sˈɛkʎʊ > sˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+sˈɛkʎo > sˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+sˈɛjʎo > sˈɛʎo	Palatalization: /jl, jn/ > /ʎ, ɲ/
+STAGE 4: GALLO-ROMANCE
+sˈɛʎo > sˈɛːʎo	Lengthening of vowels in stressed, open syllables
+sˈɛːʎo > sjˈeːʎo	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+sjˈeːʎo > sjˈeːʎ	Loss of final unstressed vowels except /a/
+STAGE 5: ROMANSCH
+sjˈeːʎ > sˈɛːʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ~o/
+sˈɛːʎ > sˈɛʎ	Stressed vowels in closed syllables are shortened
+sˈɛʎ		Final form
 
 "SAUCE": /sˈaɫsãː/ <salsam>
 	>Romansch: */sˈawsə/ - /sˈɔsə/ <sosa>

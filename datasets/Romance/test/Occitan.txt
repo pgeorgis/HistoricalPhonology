@@ -1,4 +1,4 @@
-Occitan: 66.7% [210/315] (average 6.6 changes)
+Occitan: 66.2% [210/317] (average 6.6 changes)
 
 Occitan phones: 28 consonants, 13 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɣ, ɥ, ɲ, ɾ, ʎ, ʒ, ʤ, ʦ, ʧ, β
@@ -1157,6 +1157,28 @@ nˈɛβla > nˈɛwla	/β/ > /w/ before /l/
 nˈɛwla > nˈɛwlɔ	Word-final unstressed /a/ > /ɔ/
 nˈɛwlɔ		Final form
 
+"NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
+	>Occitan: */neɣˈy/ - /diɡˈu/ <*digun>
+nɛk‿ˈuːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nɛk‿ˈuːnʊ̃ː > nɛkˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word
+nɛkˈuːnʊ̃ː > nɛkˈunʊ̃ː	Loss of vowel length distinctions
+nɛkˈunʊ̃ː > nɛkˈunʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+nɛkˈunʊ > nɛkˈuno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+nɛkˈuno > nɛɡˈuno	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+nɛɡˈuno > nɛɡˈuːno	Lengthening of vowels in stressed, open syllables
+nɛɡˈuːno > nɛɡˈuːn	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+nɛɡˈuːn > nɛɡˈun	Loss of Gallo-Romance vowel length
+nɛɡˈun > nɛɣˈun	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: OCCITAN
+nɛɣˈun > nɛɣˈyn	Fronting: /wˈu, u/ > /ɥɛ, y/
+nɛɣˈyn > nɛɣˈy	Deletion of certain word-final consonants
+nɛɣˈy > neɣˈy	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+neɣˈy		Final form
+
 "NOT": /noːn/ <nōn>
 	>Occitan: */nu/ - /nun/ <non>
 noːn		Etymon
@@ -1725,6 +1747,29 @@ sˈol > sˈow	/l/ > /w/ in syllable coda after back vowels
 sˈow > sˈo	/ow/ > /o/
 sˈo > sˈu	/o/ > /u/
 sˈu		Final form
+
+"STUDY": /stˈʊdiʊ̃ː/ <studium>
+	>Occitan: */estˈyʧ/ - /estˈuði/ <*estudi>
+stˈʊdiʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+stˈʊdiʊ̃ː > stˈʊdjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+stˈʊdjʊ̃ː > stˈʊdʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+stˈʊdʲʊ̃ː > stˈʊdʲʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+stˈʊdʲʊ > stˈodʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+stˈodʲo > stˈojo	Palatalization: /dj~dʲ/ > /ʝ~j/
+stˈojo > estˈojo	Word-initial vowel epenthesis /sC/ > /esC/
+STAGE 3: GALLO-ROMANCE
+estˈojo > estˈoːjo	Lengthening of vowels in stressed, open syllables
+estˈoːjo > estˈoːj	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+estˈoːj > estˈoj	Loss of Gallo-Romance vowel length
+estˈoj > estˈoʤ	Fortition: /ʝ~j, x, θ/ > /ʤ, k, t/
+estˈoʤ > estˈuʤ	Stressed /ɔ~o/ raise to /u/ before palatals
+estˈuʤ > estˈuʧ	Final obstruent devoicing
+STAGE 5: OCCITAN
+estˈuʧ > estˈyʧ	Fronting: /wˈu, u/ > /ɥɛ, y/
+estˈyʧ		Final form
 
 "ABOVE": /sˈʊpɛr/ <super>
 	>Occitan: */sˈuβɾe/ - /sˈyβɾe/ <subre>

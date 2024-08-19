@@ -14,9 +14,10 @@ IRREGULAR_CH = "**"
 LOANWORD_CH = "*>"
 
 class ReconstructionFile:
-    def __init__(self, infile, ancestor, sep='\t'):
+    def __init__(self, infile, ancestor, sep='\t', exclude_irregular=True):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestor = ancestor
+        self.exclude_irregular = exclude_irregular
         self.content = self.load(self.file, self.ancestor, sep=sep)
 
     def load(self, input_file, ancestor, sep='\t'):
@@ -64,7 +65,7 @@ class ReconstructionFile:
             if etymonPhon != '':
                 for lang, reflex in zip(languages, reflexes):
                     if reflex != '':
-                        if not reflex.startswith(IRREGULAR_CH):
+                        if not self.exclude_irregular and not reflex.startswith(IRREGULAR_CH) and not reflex.startswith(LOANWORD_CH):
                             phonForms = reflex.split(' / ')[-1].split('~')
                             phonForms = map(normalize_ipa_ch, phonForms)
                             orthForms = reflex.split(' / ')[0].split('~')
@@ -200,8 +201,9 @@ def parse_args(default_file, default_ancestor):
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--exclude_irregular', action='store_true', dest='warn_unused', help='Exclude irregular forms from tests')
     parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
-    parser.set_defaults(warn_unused=False)
+    parser.set_defaults(warn_unused=False, exclude_irregular=False)
     args = parser.parse_args()
     return args
 
@@ -237,7 +239,12 @@ def run_test(args, lang_functions):
 
     if 'test' in args.do:
         langs = get_langs(args, lang_functions)
-        reconstruction_file = ReconstructionFile(args.file, args.ancestor, sep=args.sep)
+        reconstruction_file = ReconstructionFile(
+            args.file,
+            args.ancestor,
+            sep=args.sep,
+            exclude_irregular=args.exclude_irregular
+        )
         reconstruction_file.test(langs, 
                                  lang_functions, 
                                  trace_incorrect=True, 

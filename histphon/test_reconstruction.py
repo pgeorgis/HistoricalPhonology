@@ -1,14 +1,17 @@
 import argparse
-from collections import defaultdict
-import re
 import os
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
-from phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.segment import segment_ipa, _is_vowel
 from histphon.utils import strip_ch
+from phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.segment import _is_vowel, segment_ipa
+
+IRREGULAR_CH = "**"
+LOANWORD_CH = "*>"
 
 class ReconstructionFile:
     def __init__(self, infile, ancestor, sep='\t'):
@@ -61,7 +64,7 @@ class ReconstructionFile:
             if etymonPhon != '':
                 for lang, reflex in zip(languages, reflexes):
                     if reflex != '':
-                        if reflex[0] != '*':
+                        if not reflex.startswith(IRREGULAR_CH):
                             phonForms = reflex.split(' / ')[-1].split('~')
                             phonForms = map(normalize_ipa_ch, phonForms)
                             orthForms = reflex.split(' / ')[0].split('~')

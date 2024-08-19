@@ -1,13 +1,16 @@
 import argparse
-from collections import defaultdict
 import os
-from pathlib import Path
 import re
 import sys
+from collections import defaultdict
+from pathlib import Path
+
 from utils import strip_ch
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
-from phonUtils.segment import segment_ipa
 from phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.segment import segment_ipa
+from test_reconstruction import IRREGULAR_CH, LOANWORD_CH
 
 
 def clean(string, normalize_ipa=True):
@@ -67,10 +70,14 @@ if __name__ == "__main__":
                 form_vars = form.split('~')
                 orth_vars = orth.split('~')
                 for form, orth in zip(form_vars, orth_vars):
-                    if re.match('\*', orth):
+                    if orth.startswith(IRREGULAR_CH):
                         irregular = True
                     else:
                         irregular = False
+                    if orth.startswith(LOANWORD_CH):
+                        loan = True
+                    else:
+                        loan = False
                     cldf_entry = defaultdict(lambda:'')
                     cldf_entry['ID'] = lect
                     cldf_entry['Language_ID'] = lect
@@ -79,9 +86,10 @@ if __name__ == "__main__":
                     cldf_entry['Form'] = clean(form, normalize_ipa=True)
                     cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form'], combine_diphthongs=args.combine_diphthongs))
                     cldf_entry['Cognate_ID'] = '_'.join([concept, pos, str(concept_counts['_'.join([concept, pos])])])
-                    if irregular:
+                    if loan:
                         cldf_entry['Loan'] = 'TRUE'
-                        cldf_entry['Comment'] = 'IRREGULAR OR LOAN'
+                    if irregular:
+                        cldf_entry['Comment'] = 'IRREGULAR'
                     cldf_dict[n] = cldf_entry
                     n += 1
 

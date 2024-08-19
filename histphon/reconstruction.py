@@ -1,7 +1,9 @@
-from collections import defaultdict
 import re
-from operator import lt, gt, le, ge, eq, ne
+from collections import defaultdict
+from operator import eq, ge, gt, le, lt, ne
+
 from phonUtils.syllables import syllabify
+
 
 class Region:
     def __init__(self, name, macroregion=None):

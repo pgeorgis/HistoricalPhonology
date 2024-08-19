@@ -485,7 +485,7 @@ def GalloRhaetian(word, **kwargs):
 
     # #/b/ > /β/ postvocalically, except before stressed back vowels
     #word.sub('(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])', 'β', description='/b/ > /β/ intervocalically')
-    word.sub('(?<=[aeɛəioɔujwː])b(?!l)', 'v', description='/b/ > /v/ postvocalically')
+    word.sub('(?<=[aeɛəioɔujwː])b(?![lbp])', 'v', description='/b/ > /v/ postvocalically')
 
     # #Second lenition: intervocalic /b/ > /β/
     # word.multisub(
@@ -499,7 +499,11 @@ def GalloRhaetian(word, **kwargs):
     # )
 
     # Voiced stops devoice word-finally
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Voiced stops devoice word-finally')
+    word.multisub(
+        patterns=['b+$', 'd+$', 'ɡ+$', 'v+$', 'ð+$', 'z+$', 'ɣ+$', 'ʤ+$'],
+        repls=['p', 't', 'k', 'f', 'θ', 's', 'x', 'ʧ'],
+        description='Final obstruent devoicing'
+    )
 
     #Final /k/ > /c/
     word.sub('(?<![nŋk])k$', 'c', description='Final /k/ > /c/')
@@ -1202,9 +1206,6 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 def RhaetoRomance(word, **kwargs):
     word.set_stage('Rhaeto-Romance')
 
-    # Voiced stops devoice word-finally
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'ð', 'z', 'ɣ', 'ʤ'], description='Voiced obstruents devoice word-finally')
-
     #/β/ > /v/
     word.sub('β', 'v')
 
@@ -1216,6 +1217,9 @@ def RhaetoRomance(word, **kwargs):
         repls=[r'\1ʝ', 'ʧ', 'ʤ'],
         description='Palatal fortition: /ç, ʝ, j/ > /ʧ, ʤ, ʝ/'
     )
+
+    # /ɣ/ > /j/
+    word.sub('ɣ', 'j')
 
     #/sʲ/ > /ʃ/
     #word.sub('sʲ', 'ʃ')
@@ -1246,11 +1250,16 @@ def RhaetoRomance(word, **kwargs):
 def Rhaeto2Romansch(word, **kwargs):
     word.set_stage('Romansch')
 
+    # Postvocalic /ð/ > /j/
+    word.sub(fr'([{vowels}ː?])ð(?=[^ˈ{vowels}])', r'\1j', description='Postvocalic /ð/ > /j/')
+
+    # /ɔ/ raises to /o/ before sonorants
+    word.sub('ˈɔ(?=[mnjrl])', 'ˈo', description='/ɔ/ raises to /o/ before sonorants')
     #Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
     word.multisub(
-        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
-        repls=['ˈɛ', 'ˈɔ'],
-        description='Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/'
+        patterns=['(?<!^)jˈe(?!j)', 'wˈo(?=[mnjrl])', 'wˈ[ou]'],
+        repls=['ˈɛ', 'ˈo', 'ˈɔ'],
+        description='Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ~o/'
     )
 
     #/v/ > /w/ in syllable coda
@@ -1267,15 +1276,33 @@ def Rhaeto2Romansch(word, **kwargs):
         repls=['k', 'ɡ'],
         description='/c, ɟ/ > /k, ɡ/ after /w/'
     )
+    # /bʲ/ > /ʤ/
+    word.sub('bʲ', 'ʤ')
 
     #/ʤ/ > /ʥ/
     word.sub('ʤ', 'ʥ')
 
     #/jt/ > /tʲ/
     word.sub('jt', 'tʲ', description='Palatalization: /jt/ > /tʲ/')
+    
+    # /eː/ > /ej/ in syllable coda before /r, l/
+    word.sub_syl('eː(?=[rl]$)', 'ej', syl_type='CLOSED', description='/eː/ > /ej/ in syllable coda before /r, l/')
+    # /ej/ > /aj/
+    word.sub('ej', 'aj')
 
     #Shortening of vowels which has been lengthened in stressed open syllables
-    word.sub('ː(?!r)', '', description='Loss of Gallo-Romance vowel length except before /r/')
+    #word.sub('ː(?!r)', '', description='Loss of Gallo-Romance vowel length except before /r/')
+    # Stressed vowels in open syllables are long, unless followed by a voiceless consonant
+    # Stressed vowels in closed syllables are short, unless followed by /r/
+    word.sub_syl( rf'(ˈ[{vowels}])ː(?!r)', r'\1',
+        syl_type='CLOSED',
+        description='Stressed vowels in closed syllables are shortened'
+    )
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ptkʧʨfθsʃxh])$', r'\1ː',
+        syl_type='OPEN',
+        use_context=True,
+        description='Stressed vowels in open syllables are lengthened'
+    )
 
     #/a/ > /aw/ before nasals
     word.multisub(
@@ -1284,8 +1311,10 @@ def Rhaeto2Romansch(word, **kwargs):
         description='Diphthongization of stressed vowels before nasals: /a, e/ > /aw, aj/'
     )
 
-    #/l/ > /ɫ/ > /w/ in syllable coda'
-    word.sub_syl(r'([aeɛioɔuy]+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /ɫ/ > /w/ in syllable coda')
+    #/l/ > /ɫ/ > /w/ in syllable coda after /a/
+    word.sub_syl(r'(a+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /ɫ/ > /w/ in syllable coda after /a/')
+    # After /ɛ/, /l/ deletes in polysyllabic words
+    word.sub(rf'([{vowels}].*)ɛl', r'\1ɛ', description='/l/ deletes in syllable coda after /ɛ/')
 
     #/ʎ/ > /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ > /l/ after /p, k, ɡ, f/')
@@ -1297,18 +1326,29 @@ def Rhaeto2Romansch(word, **kwargs):
     word.sub('u', 'y', description='/u/ > /y/')
     word.sub('y', 'i', description='/y/ > /i/')
 
-    #/o/ > /u/ before palatals /ɲ, ʎ/
-    word.sub('o(?=[ʎɲ])', 'u', description='/o/ > /u/ before palatals /ɲ, ʎ/')
+    #/o/ > /u/ before liquids and nasals
+    word.sub('o(?=[rlʎmnɲŋ])', 'u', description='/o/ > /u/ before liquids and nasals')
+    
+    # Stressed /a/ > /ɔ/ before nasals (except ɲ)
+    word.sub('ˈa(?=[mnŋ])', 'ˈɔ', description='Stressed /a/ > /ɔ/ before nasals')
 
     #/l/ palatalizes to /ʎ/ word-initially before /i/
     word.sub('^l(?=ˈ?i)', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially before /i/')
 
+    # /k/ > /ʨ/ before front vowels
+    word.multisub(
+        patterns=['k(?=ˈ?[iyeɛj])', 'ɡ(?=ˈ?[iyeɛj])'],
+        repls=['ʨ', 'ʥ'],
+        description='Velar palatalization before front vowels /k, ɡ/ > /ʨ, ʥ/'
+    )
     #/sʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʧ, ʤ, ʨ/
     word.multisub(
         patterns=['sʲ', 'ʦʲ', 'ʣʲ', 'tʲ'],
         repls=['ʃ', 'ʧ', 'ʤ', 'ʨ'],
         description='/sʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʧ, ʤ, ʨ/'
     )
+    # /ŋt/ > /nʨ/
+    word.sub('ŋt', 'nʨ')
 
     # Initial /s/ > /ʃ/ before plosives
     word.sub('^s(?=[ptk])', 'ʃ', description='Initial /s/ > /ʃ/ before plosives')
@@ -1316,8 +1356,23 @@ def Rhaeto2Romansch(word, **kwargs):
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'ʥ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
 
-    #Unstressed vowels are reduced to /ə/
-    word.sub('(?<!ˈ)[aeɛioɔu]', 'ə', description='Unstressed vowels are reduced to /ə/')
+    # Posttonic unstressed vowels are reduced to /ə/
+    # Pretonic /a/ also reduced to schwa
+    word.multisub(
+        patterns=[r'(ˈ.+)[aeɛioɔu]', r'a(?=.*ˈ)'],
+        repls=[r'\1ə', 'ə'],
+        description='Unstressed vowels are reduced to /ə/'
+    )
+    # /əw/ (or unstressed /aw/) simplified to /u/
+    word.sub('əw', 'u')
+    
+    # Verbs ending in unstressed vowel/schwa lose this ending
+    if word.pos == 'VERB':
+        word.multisub(
+            patterns=['(?<![tdpbv])rə$', 'rə$'],
+            repls=['r', 'ər'],
+            description='Verbs ending in schwa lose this ending or undergo metathesis'
+        )
 
     return word
 

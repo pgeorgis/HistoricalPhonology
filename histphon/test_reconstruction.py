@@ -131,7 +131,7 @@ def test_forms(langs,
                     correct.append((concept, etymonOrth, etymonPhon, reflex, refs))
                     changes.append(reflex.getNchanges())
                 else:
-                    dist = min([dist_func(etymonPhon, ref) for ref in phonRefs])
+                    dist = min([dist_func(hyp, ref) for ref in phonRefs])
                     incorrect.append((concept, etymonOrth, etymonPhon, reflex, refs, dist))
                     sims.append(1-dist)
                 all_reflexes.append(reflex)
@@ -139,13 +139,16 @@ def test_forms(langs,
         total = n_correct + len(incorrect)
         accuracy = (n_correct / total)*100
         avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims))
-        avg_sim_percent = round(100 * (1-avg_sim), 2)
+        avg_sim_percent = round(100 * avg_sim, 2)
         try:
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
-        s = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}, AVG SIMILARITY: {avg_sim_percent}%] (average {round(avg_changes, 1)} changes)'
-        print(s)
+        summary = f'{lang}: {round(accuracy, 1)}% [{n_correct}/{total}]'
+        print(f'{summary} | {avg_sim_percent}%')
+        avg_changes = f'Average {round(avg_changes, 1)} innovations'
+        avg_sim = f'Average similarity of predicted forms to etyma: {avg_sim_percent}%'
+        s = '\n'.join([summary, avg_changes, avg_sim])
         s += f'\n\n{lang} phones: {len(consonants)} consonants, {len(vowels)} vowels'
         s += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
         s += f'\nVowels: {", ".join(sorted(list(vowels)))}'
@@ -155,7 +158,7 @@ def test_forms(langs,
                 orthRefs = [pair[0] for pair in refs]
                 phonRefs = [pair[-1] for pair in refs]
                 l1 = f'"{concept}": /{etymonPhon}/ <{etymonOrth}>' 
-                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}> (DIST: {round(dist, 2)})'
+                l2 = f'\t>{lang}: */{hyp}/ - /{"~".join(phonRefs)}/ <{"~".join(orthRefs)}> [-{round(dist, 2)}]'
                 if verbose:
                     print(l1)
                     print(l2)

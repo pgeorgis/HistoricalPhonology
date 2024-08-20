@@ -1,7 +1,9 @@
-from collections import defaultdict
 import re
-from operator import lt, gt, le, ge, eq, ne
+from collections import defaultdict
+from operator import eq, ge, gt, le, lt, ne
+
 from phonUtils.syllables import syllabify
+
 
 class Region:
     def __init__(self, name, macroregion=None):
@@ -9,7 +11,7 @@ class Region:
         self.regions = []
         self.macroregion = macroregion
         self.compile_regions()
-    
+
     def compile_regions(self):
         if self.macroregion is not None:
             self.regions.extend(self.macroregion.regions)
@@ -25,7 +27,7 @@ class Lect:
         ):
         self.name = name
 
-        # Specify another lect as an ancestor and it will inherit all sound changes 
+        # Specify another lect as an ancestor and it will inherit all sound changes
         # that occurred until and inclusive of that ancestor
         self.ancestor = ancestor
         self.stages = []
@@ -36,7 +38,7 @@ class Lect:
         self.regions = regions
         self.compile_regions()
 
-        # Innovations: list of additional sound change transformations (functions) to apply, 
+        # Innovations: list of additional sound change transformations (functions) to apply,
         # specific to this lect, after inheriting ancestors' sound changes
         self.innovations = innovations
 
@@ -53,7 +55,7 @@ class Lect:
         if self.ancestor:
             self.stages.extend(self.ancestor.stages)
         self.stages.append(self)
-    
+
     def compile_regions(self):
         all_regions = []
         if self.ancestor is not None:
@@ -64,7 +66,7 @@ class Lect:
             else:
                 all_regions.extend(region.regions)
         self.regions = set(all_regions)
-    
+
     def compile_recipe(self):
         # Inherit all sound changes from ancestors with any regional variations
         components = []
@@ -106,8 +108,10 @@ class Reflex:
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
-        
-    def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True):
+
+    def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
+        if uncertain:
+            description += " [UNCERTAIN]"
         self.n_transforms += 1
         self.transforms[self.n_transforms] = description, self.form, new_form
         if new_form != self.form:
@@ -121,7 +125,7 @@ class Reflex:
             self.resolve_illegal_sequences()
         if apply_rules:
             self.apply_rules()
-    
+
     def getNchanges(self):
         n_changes = 1
         for i in range(len(self.transforms), 1, -1):
@@ -129,23 +133,23 @@ class Reflex:
                 if self.transforms[i][2] != self.transforms[i][1]:
                     n_changes += 1
         return n_changes
-    
+
     def set_stage(self, stage):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
-    
+
     def count_syllables(self, **kwargs):
         self.syllables = syllabify(self.form, **kwargs)
         self.n_syl = len(self.syllables)
 
-    def transform(self, func, description='', apply_rules=True, **kwargs):
+    def transform(self, func, description='', apply_rules=True, uncertain=False, **kwargs):
         form = self.form
         new_form = func(form, **kwargs)
-        self.add_form(new_form, description, apply_rules=apply_rules)
+        self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
-    def sub(self, pattern, repl, description='', exception=None, resolve_illegal_seqs=True, apply_rules=True):
+    def sub(self, pattern, repl, description='', exception=None, resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         form = self.forms[-1]
-        matches = re.findall(pattern, form) 
+        matches = re.findall(pattern, form)
         new_form = re.sub(pattern, repl, form)
         if new_form != form:
             self.subs[len(self.forms)] = matches, repl
@@ -155,7 +159,7 @@ class Reflex:
             for exc in exception:
                 if not re.search(exc, form):
                     if re.search(exc, new_form):
-                        return 
+                        return
 
         #Auto-generate a description if none is provided based on what matched
         if description == '':
@@ -169,9 +173,9 @@ class Reflex:
             matches = ', '.join(set(m))
             description = f'/{matches}/ > /{repl}/'
 
-        self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules)
-    
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, description='', exception=None, apply_rules=True, **kwargs):
+        self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
+
+    def sub_syl(self, pattern, repl, syl_type, use_context=False, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -179,7 +183,7 @@ class Reflex:
             assert syl_type in {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED', 'ALL'}
         except AssertionError:
             raise ValueError('Error: syllable type arg must be one of {"OPEN", "CLOSED", "STRESSED", "UNSTRESSED", "ALL"}')
-        
+
         syllables = syllabify(self.forms[-1], **kwargs)
         new_form = ''
         for syl in syllables:
@@ -192,7 +196,7 @@ class Reflex:
 
                     # Find following syllables
                     nxt_syl = [syl_j for syl_j in syllables if syl_j > syl]
-                    
+
                     # Retrieve onset and nucleus of next syllable
                     if len(nxt_syl) > 0:
                         nxt_onset = ''.join(syllables[nxt_syl[0]].onset)
@@ -200,7 +204,7 @@ class Reflex:
                     else:
                         nxt_onset = ''
                         nxt_nucleus = ''
-                    
+
                     # Find preceding syllables
                     prev_syl = [syl_j for syl_j in syllables if syl_j < syl]
 
@@ -209,7 +213,7 @@ class Reflex:
                         prev_coda = ''.join(syllables[prev_syl[-1]].coda)
                     else:
                         prev_coda = ''
-                    
+
                     # Define the current syllable, target of transformation
                     nucleus = ''.join(syllables[syl].syl)
 
@@ -222,7 +226,7 @@ class Reflex:
                         syl_i = (coda_i[-1]+1, coda_i[-1]+len(nucleus))
                     else:
                         syl_i = 0, len(nucleus)-1
-                    
+
                     # Perform the substitution only if the match to be substituted does not extend beyond the indices of the syllable
                     if re.search(pattern, tr):
                         match_i = re.search(pattern, tr).span()
@@ -230,7 +234,7 @@ class Reflex:
                             pass
                         else:
                             tr = re.sub(pattern, repl, tr)
-                    
+
                     # Remove the context
                     if prev_coda != '':
                         tr = re.sub(f'^{prev_coda}', '', tr)
@@ -242,16 +246,16 @@ class Reflex:
                     new_form += re.sub(pattern, repl, ''.join(syllables[syl].syl))
             else:
                 new_form += ''.join(syllables[syl].syl)
-        
+
         #Cancel the substitution if it matches one of the exceptions
         if exception:
             for exc in exception:
                 if re.search(exc, new_form):
-                    return 
+                    return
 
-        self.add_form(new_form, description, apply_rules=apply_rules)
-    
-    def sub_nsyl(self, pattern, repl, n_syl, op, description='', exception=None, apply_rules=True, **kwargs):
+        self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
+
+    def sub_nsyl(self, pattern, repl, n_syl, op, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
         """Performs substitution only in words with specified length in syllables"""
         try:
             op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
@@ -268,10 +272,10 @@ class Reflex:
             if exception:
                 for exc in exception:
                     if re.search(exc, new_form):
-                        return 
+                        return
 
-            self.add_form(new_form, description, apply_rules=apply_rules)
-    
+            self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
+
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
         #n = self.n_transforms
         if len(patterns) != len(repls):
@@ -290,8 +294,17 @@ class Reflex:
         # for i in range(n, total):
         #     self.transforms[n-1] = self.transforms[n]
         #     self.n_transforms -= 1
-    
-    def if_inhistory(self, hist_patterns, stage=None, func=None, patterns=None, repls=None, match=True, description=None, **kwargs):
+
+    def if_inhistory(self,
+                     hist_patterns,
+                     stage=None,
+                     func=None,
+                     patterns=None,
+                     repls=None,
+                     match=True,
+                     description=None,
+                     **kwargs
+                     ):
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
             if stage not in self.stages:
@@ -299,7 +312,7 @@ class Reflex:
             earlier_forms = set(self.stages[stage])
         else:
             earlier_forms = set(self.forms[:-1])
-        
+
         inhistory = False
         for pattern in hist_patterns:
             for form in earlier_forms:
@@ -313,8 +326,8 @@ class Reflex:
             elif patterns:
                 assert repls
                 self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
-        
-    
+
+
     def set_rule(self, func=None, patterns=None, repls=None, description=None, immediate=True, id=None, priority=None, **kwargs):
         self.rule_counter += 1
         if id is None:
@@ -332,7 +345,7 @@ class Reflex:
                 assert repls
                 pattern_repl = {pattern:repl for pattern, repl in zip(patterns, repls)}
                 if immediate:
-                        self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)    
+                        self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
                 self.rules[id] = ('PATTERN', priority, pattern_repl, description, kwargs)
             except AssertionError:
                 raise AssertionError(f'Error in rule "{description}": must provide a replacement pattern!')
@@ -340,12 +353,13 @@ class Reflex:
             raise ValueError('Error in rule "{description}": must provide either a transformation or a pattern with replacements!')
 
     def modify_rule(
-        self, 
-        id, new_id=None,
-        priority=None, 
-        func=None, 
-        add_patterns=None, add_repls=None, rm_patterns=None, 
-        add_exceptions=None, rm_exceptions=None, 
+        self,
+        id,
+        new_id=None,
+        priority=None,
+        func=None,
+        add_patterns=None, add_repls=None, rm_patterns=None,
+        add_exceptions=None, rm_exceptions=None,
         description=None,
         immediate=True,
         **kwargs):
@@ -385,11 +399,11 @@ class Reflex:
                     self.rules[id][-1][arg] = val
         else:
             raise KeyError(f'Error: no rule with ID "{id}" found!')
-        
+
         if new_id:
             self.rules[new_id] = self.rules[id]
             del self.rules[id]
-        
+
         if immediate:
             self.apply_rules()
 
@@ -422,7 +436,7 @@ class Reflex:
         if immediate:
             # self.multisub(patterns=patterns, repls=repls, description=description)
             self.sub(pattern, repl, description=description)
-        
+
         # Compile patterns and replacements
         #for pattern, repl in zip(patterns, repls):
         pattern = re.compile(pattern)
@@ -435,7 +449,7 @@ class Reflex:
             form = self.forms[-1]
             new_form = pattern.sub(repl, form)
             self.add_form(new_form, description=description, resolve_illegal_seqs=False, apply_rules=False)
-    
+
     def add_irregularity(self, etymons, patterns, repls, description=None, **kwargs):
         """Add an irregular sound change that applies to only specific words"""
         if self.etymon in etymons:
@@ -450,7 +464,7 @@ class Reflex:
     def trace_changes(self):
         if len(self.forms) < 2:
             return f'No changes to {self.etymon}'
-        
+
         changes = [f'{self.etymon}\t\tEtymon']
         stage_counter = 1
         n_changes = 0
@@ -472,7 +486,7 @@ class Reflex:
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
         return changes
-    
+
     def used_transforms(self):
         """Returns a list of sound change/transformation descriptions that affect the outcome of the word form"""
         used = []
@@ -481,7 +495,7 @@ class Reflex:
             if old != new:
                 used.append((description))
         return set(used)
-    
+
     def unused_transforms(self):
         """Returns a list of sound change/transformation descriptions that do not affect the outcome of the word form"""
         used = self.used_transforms()

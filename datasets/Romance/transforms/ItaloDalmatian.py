@@ -9,7 +9,6 @@ from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRo
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
 
 def ItaloDalmatian(word, regions=[], **kwargs):
-    
     word.set_stage('Italo-Dalmatian')
 
     # /ŋ/ assimilates in place to adjacent consonants
@@ -29,7 +28,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         repls=['ː', 'iː', 'uː', 'eː', 'oː'],
         description='/ŋk, ŋɡ/ lengthens preceding vowel'
     )
-    
+
     #Initial /ɪ/ deletes before /sC/ sequence
     word.sub('^ɪs(?=[^ˈaeɛiɪoɔuʊ])', 's', description='Initial /ɪ/ deletes before /sC/ sequence')
 
@@ -113,7 +112,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
     word.multisub(
         patterns=[
-            '(?<=[aeɛiɪoɔuʊ])ʎ(?=ˈ?[aeɛiɪoɔuʊ])', 
+            '(?<=[aeɛiɪoɔuʊ])ʎ(?=ˈ?[aeɛiɪoɔuʊ])',
             '(?<=[aeɛiɪoɔuʊ])ɲ(?=ˈ?[aeɛiɪoɔuʊ])',
             '(?<=[aeɛiɪoɔuʊ])ʃ(?=ˈ?[aeɛiɪoɔuʊ])',
             '(?<=[aeɛiɪoɔuʊ])ʦ(?=ˈ?[aeɛiɪoɔuʊ])',
@@ -127,7 +126,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
 
 def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
     word.set_stage('Corsican')
-    
+
     #/ɪ, ʊ/ > /i, u/
     # except before /r/, /ɪ/ > /e/
     word.multisub(
@@ -138,11 +137,11 @@ def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
 
     # Unstressed /ɛ, ɔ/ > /e, o/
     word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
-    
+
     # Degemination of palatal consonants except /ʦ/
     word.transform(degeminate, phones=['ʎ', 'ɲ', 'ʃ', 'ʣ'], description='Palatal consonants de-geminate')
-    
-    return word 
+
+    return word
 
 
 def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
@@ -156,7 +155,7 @@ def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
         description='Vowel shift: /ɪ, ʊ/ > /e~i, o/'
     )
 
-    #Italian Lenition 
+    #Italian Lenition
     def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):
         original = form[:]
         #Iterate through word and count syllables and record indices of vowels and stress
@@ -178,12 +177,12 @@ def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
             stressed_i = vowel_i
             print(f'Warning: form /{form}/ has no marked stress: defaulting to first vowel: /{original[:vowel_i]}ˈ{original[vowel_i:]}/')
 
-        for target, reflex in lenition_dict.items(): 
+        for target, reflex in lenition_dict.items():
             # Lenition:
             # - between stressed and unstressed /a/: /p, t, k, b/ > /b, d, ɡ, v/
             form = re.sub(f'(?<!ˈ)a{target}(?=ˈa)', f'a{reflex}', form)
             form = re.sub(f'(?<=ˈ)a{target}(?=a)', f'a{reflex}', form)
-            
+
         #- after unstressed /a/, before stressed /o/
         #    /k/
         form = re.sub('(?<!ˈ)akˈo', 'aɡˈo', form)
@@ -200,7 +199,7 @@ def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
         form = re.sub(r'ˈ([iue])ka', r'ˈ\1ɡa', form)
 
         #- after stressed vowel (/e/, others?), followed by /r/: /ɡ/ > /j/
-        form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form) 
+        form = re.sub('(?<=ˈ[aeɛioɔu])ɡ(?=r)', 'j', form)
 
         #Paroxytone rules only
         if len(vowels_i) >= 2:
@@ -231,7 +230,7 @@ def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
 
     #Unstressed /ɛ, ɔ/ > /e, o/
     word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
-    
+
     #Vowel raising before palatals: /o/ > /u/
     word.multisub(
         patterns=['o(?=[jʎɲ])'],
@@ -260,7 +259,7 @@ def SouthernItalian(word, regions=[], **kwargs):
     #Labial palatalization: /pj, bj, ʤ, mbj/ > /kj, j, j, nʤ/
     word.multisub(
         patterns=['pj', 'mbj', 'bj'],
-        repls=['kj', 'nʤ', 'j'], 
+        repls=['kj', 'nʤ', 'j'],
         description='Labial palatalization: /pj, bj, mbj/ > /kj, j, nʤ/'
     )
 
@@ -302,7 +301,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     #Posttonic vowels are reduced to /ə/
     # while re.search('(ˈ.+)[aeɛioɔu](?![wj])', word.form):
     #     word.sub('(ˈ.+)[aeɛioɔu](?![wj])', r'\1ə', description='Posttonic vowels are reduced to /ə/')
-    #Vowel reduction: 
+    #Vowel reduction:
     # 7 stressed vowels /a, e, ɛ, i, o, ɔ, u/
     # 4 unstressed non-final vowels /a, i, u, ə/
     # 3 unstressed final vowels /i, u, ə/
@@ -316,7 +315,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     #/kw, ɡw/ > /k, ɡ/ before /ə/ (<cinche>, <sanghe>)
     #word.sub(r'([kɡ])w(?=ˈ?[ə])', r'\1', description='/kw, ɡw/ > /k, ɡ/ before /ə/')
     word.multisub(
-        patterns=['(?<!k)kw', r'(?<!a)(ŋ)?ɡw'], 
+        patterns=['(?<!k)kw', r'(?<!a)(ŋ)?ɡw'],
         repls=['k', r'\1ɡ'],
         description='/kw, ɡw/ > /k, ɡ/'
     )
@@ -331,7 +330,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     return word
 
 def SouthItalian2Sicilian(word, regions=[], **kwargs):
-    
+
     word.set_stage('Sicilian')
 
     # /ɪ, ʊ/ > /i, u/
@@ -422,7 +421,7 @@ Sicilian = Lect(
     ancestor = ProtoItaloDalmatian,
     innovations = [SouthernItalian, SouthItalian2Sicilian], # TODO: could set Southern Italian as a region
     regions = [Italy]
-)    
+)
 
 Neapolitan = Lect(
     name = "Neapolitan",

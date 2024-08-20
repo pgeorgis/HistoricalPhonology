@@ -5,7 +5,9 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.a
 from histphon.test_reconstruction import test_reconstruction
 from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
-from transforms.NorthSeaGermanic import OldEnglish, BritishEnglish, AmericanEnglish, Scots, WestFrisian, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman 
+from transforms.NorthSeaGermanic import (OldEnglish, BritishEnglish, AmericanEnglish, Scots, 
+                                         WestFrisian, NorthFrisian, SaterlandFrisian,
+                                         NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
 from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Swabian, Alsatian, Luxembourgish, Ripuarian, PennsylvaniaGerman
 
@@ -24,6 +26,8 @@ lang_functions = {
     'American English':AmericanEnglish,
     'Scots':Scots,
     'West Frisian':WestFrisian,
+    'Saterland Frisian':SaterlandFrisian,
+    'North Frisian':NorthFrisian,
     'Westphalian':Westphalian, # Münsterländisch
     'Eastphalian':Eastphalian, # Raum Hannover
     'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)

@@ -8,16 +8,19 @@ from histphon.reconstruction import Lect, Region
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 
 def ItaloWesternRomance(word, regions=[], **kwargs):
-    
+
     word.set_stage('Italo-Western Romance')
+
+    #/β/ > /v/
+    word.sub('β', 'v', description='/β/ > /v/')
 
     #/y/ > /i/
     word.sub('y', 'i', description='/y/ from Greek loanwords > /i/')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ > /kʲ, ɡʲ, ʃ/
     word.multisub(
-        patterns=['k(?=ˈ?[eɛiɪj])', 'ɡ(?=ˈ?[eɛiɪj])'], #'sk(?=ˈ*[eɛiɪ])', 
-        repls=['kʲ', 'ɡʲ'], #'ʃ', 
+        patterns=['k(?=ˈ?[eɛiɪj])', 'ɡ(?=ˈ?[eɛiɪj])'], #'sk(?=ˈ*[eɛiɪ])',
+        repls=['kʲ', 'ɡʲ'], #'ʃ',
         description='Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/'
     )
 
@@ -37,8 +40,8 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     #/kʷ, ɡʷ/ > /k, ɡ/ word initially before front vowels
     word.sub(r'(?<=^)([kɡ])ʷ(?!ˈ?[aoɔuʊ])', r'\1', description='/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels')
     word.multisub(
-        patterns=[r'([kɡ])ʷ', r'([kɡ])ʷ(?=ˈ?[aoɔuʊ])'], 
-        repls=[r'\1w', r'\1w'], 
+        patterns=[r'([kɡ])ʷ', r'([kɡ])ʷ(?=ˈ?[aoɔuʊ])'],
+        repls=[r'\1w', r'\1w'],
         description='/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels'
     )
 
@@ -53,12 +56,12 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
 
     #/u/ > /o/ before /v/
     word.sub('uv', 'ov', description='/u/ > /o/ before /v/')
-    
+
 
     return word
 
 def WesternRomance(word, regions=[], **kwargs):
-    
+
     word.set_stage('Western Romance')
 
     #/kw, ɡw/ > /k, ɡ/
@@ -74,12 +77,12 @@ def WesternRomance(word, regions=[], **kwargs):
 
     #/ŋ, l, s/ palatalized when preceding palatalized velar
     word.multisub(
-        patterns=['ŋ(?=[kɡ]ʲ)', 
-        #l(?=[kɡ]ʲ)', 
+        patterns=['ŋ(?=[kɡ]ʲ)',
+        #l(?=[kɡ]ʲ)',
         #'s(?=[kɡ]ʲ)'
         ],
-        repls=['ɲ', 
-        #'ʎ', 
+        repls=['ɲ',
+        #'ʎ',
         #'sʲ'
         ],
         description='/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar'
@@ -108,7 +111,7 @@ def WesternRomance(word, regions=[], **kwargs):
     #Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ > /ʦ, ʣ, ʦ, ʣ/
     word.multisub(
         patterns=['ɲkʲj?', 'ɲɡʲj?', 'kʲj?', 'ɡʲj?'],
-        repls=['ɲʧ', 'ɲʤ', 'ʦʲ', 'ʣʲ'], 
+        repls=['ɲʧ', 'ɲʤ', 'ʦʲ', 'ʣʲ'],
         description='Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/'
     )
 
@@ -163,7 +166,7 @@ def WesternRomance(word, regions=[], **kwargs):
     )
     word.multisub(
         patterns=[r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([mn])',
-                  r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])', 
+                  r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)([pbtdʦʣszkɡ])',
                   r'([pbtdkɡ])([pbtdʦʣszkɡ]ʲ?)'],
         repls=[r'\2\3', r'\2\3', r'\2\2'],
         description='Simplification of consonant clusters: C1C2C3 > C2C3, C1C2 > C2C2',
@@ -174,7 +177,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('(?<!ˈ)e$', '', exception=['(ʣ+|dz)ʲ?$'], description='Deletion of final unstressed /e/')
 
     # Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/
-    word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/') 
+    word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/')
 
     # Sound changes that occurred everywhere except Italy (Gallo-Italic, Friulian, Venetian)
     if 'Italy' not in regions and 'Alps' not in regions:
@@ -182,11 +185,11 @@ def WesternRomance(word, regions=[], **kwargs):
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ > /esC/')
 
         #Subsequent influence of this epenthetic /e-/ prefix on words beginning with /asC/ and /osC/
-        #word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/') 
+        #word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Influence of epenthetic /e-/ prefix on words beginning with /asC/ and /osC/')
 
         # /o/ > /u/ before /ŋ/
         word.sub_syl('o(?=ŋ)', 'u', syl_type='CLOSED', description='/o/ > /u/ before /ŋ/')
-        
+
         # Then /ŋ/ can assimilate in place to adjacent consonants
         word.multisub(
             patterns=['ŋ(?=[ʦʣʧʤʃʒʎɲ]|.ʲ)', 'ŋ(?=[tdszrln])', 'ŋ(?=[pbfvm])'],
@@ -244,7 +247,7 @@ def WRomance2Venetian(word, **kwargs):
     # /n/ > /ŋ/ in syllable coda
     word.sub_syl('(?<=.)n', 'ŋ', syl_type='CLOSED', description='/n/ > /ŋ/ in syllable coda')
 
-    # /l/ between unstressed vowels > /e̯, ∅/ 
+    # /l/ between unstressed vowels > /e̯, ∅/
     # retranscribed as /ɰ/ following some conventions elsewhere and to avoid getting segmented as diphthong
     l_reflex = 'ɰ'
     word.multisub(
@@ -253,7 +256,7 @@ def WRomance2Venetian(word, **kwargs):
         description=f'/l/ between unstressed vowels > /{l_reflex}, ∅/'
     )
 
-    return word 
+    return word
 
 # Define regions
 Italy = Region(name='Italy')
@@ -267,6 +270,13 @@ ProtoWesternRomance = Lect(
 
 Venetian = Lect(
     name = "Venetian",
+    ancestor = ProtoWesternRomance,
+    innovations = [WRomance2Venetian],
+    regions = [Italy]
+)
+
+Bellunese = Lect(
+    name = "Bellunese",
     ancestor = ProtoWesternRomance,
     innovations = [WRomance2Venetian],
     regions = [Italy]

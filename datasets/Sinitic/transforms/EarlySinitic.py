@@ -25,33 +25,33 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word.sub(r'ɢʷ?', 'ɦ', description='/ɢ, ɢʷ/ > /ɦ/')
     # Initial /ɡ/ > /ɦ/
     word.sub('^ɡ(?!l)', 'ɦ', description='Initial /ɡ/ > /ɦ/')
-    
+
     word.sub(r'ʷ(ˠ)?', r'\1w', description='Labialization becomes labial glide')
-    
+
     # /r/ > /l/
     word.sub('r', 'l')
 
     # Syllable-final stops are devoiced and unreleased
     #word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ'], description='Final obstruent devoicing')
     word.set_rule(
-        patterns=[r'b(?=$|[˩˨˧˦˥])', r'd(?=$|[˩˨˧˦˥])', r'ɡ(?=$|[˩˨˧˦˥])'], 
-        repls=['p', 't', 'k'], 
+        patterns=[r'b(?=$|[˩˨˧˦˥])', r'd(?=$|[˩˨˧˦˥])', r'ɡ(?=$|[˩˨˧˦˥])'],
+        repls=['p', 't', 'k'],
         description='Final obstruent devoicing')
     word.set_rule(
         patterns=[r'([ptk])(?=$|[˩˨˧˦˥])'],
-        repls=[r'\1̚'], 
-        syl_type='CLOSED', 
+        repls=[r'\1̚'],
+        syl_type='CLOSED',
         description='Stops in syllable coda are unreleased')
 
     # Short vowels break
     word.multisub(
-        patterns=[rf'(?<![ː{vowels}])[ɯu](?![ː{vowels}m])', rf'(?<![ː{vowels}])[ɯu](?=m)'], 
-        repls=['ɨu', 'iɪ'], 
+        patterns=[rf'(?<![ː{vowels}])[ɯu](?![ː{vowels}m])', rf'(?<![ː{vowels}])[ɯu](?=m)'],
+        repls=['ɨu', 'iɪ'],
         description='Short /ɯ, u/ > /ɨu~iɪ/')
     word.sub(r'o(?!ː)', 'ɨo')
     word.multisub(
-        patterns=[r'(?<![ij])a(?=ʔ)', r'(?<![ij])a(?!ː)', r'ʉɐ(?=[sʔ]?$)', r'(?<=[lntdʈɖʨʥ])ʉɐ(?=ŋ)'], 
-        repls=['ɨo', 'ʉɐ', 'ɨʌ', 'ɨɐ'], 
+        patterns=[r'(?<![ij])a(?=ʔ)', r'(?<![ij])a(?!ː)', r'ʉɐ(?=[sʔ]?$)', r'(?<=[lntdʈɖʨʥ])ʉɐ(?=ŋ)'],
+        repls=['ɨo', 'ʉɐ', 'ɨʌ', 'ɨɐ'],
         description='Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/')
     word.sub(r'(?<=[ij])i', 'ɪ', description='/ii~ji/ > /iɪ~jɪ/')
     word.sub(r'(?<![ij])[ei](?![ːeɪ])', 'iɪ', description='/e, i/ > /iɪ/')
@@ -87,35 +87,35 @@ def Old2MiddleChinese(word, pos='', **kwargs):
     word.sub(r'h(?=[ij])', r'ɕ', description='/h/ > /ɕ/ before /i/')
 
     # /lʼ, l̥/ > /d, t/
-    word.sub('lʼ', 'd') 
-    word.sub('l̥', 't') 
-    
+    word.sub('lʼ', 'd')
+    word.sub('l̥', 't')
+
     # /ʔd, hd/ > /t, tʰ/
     word.sub('ʔd', 't')
     word.sub('hd', 'tʰ')
-    
+
     # /sʰ/ > /ʦʰ/
     word.sub('sʰ', 'ʦʰ')
     # /ʔs/ > /ʦ/
     word.sub('ʔs', 'ʦ')
-    
+
     # /t, d/ > /ʈ, ɖ/ before /ɨ/
     word.multisub(
         patterns=['t(?=ɨ)', 'd(?=ɨ)'],
         repls=['ʈ', 'ɖ'],
         description='/t, d/ > /ʈ, ɖ/ before /ɨ/'
     )
-    
+
     # /e/ > /ɛ/ after velarized consonants
     word.sub('(?<=ˠ)e', 'ɛ', description='/e/ > /ɛ/ after velarized consonants')
-    
+
     # Loss of /l/ in syllable coda
     word.sub(rf'([{vowels}].*)l', r'\1', description='Loss of /l/ in syllable coda')
-    
+
     # /ə/ raises to /ʌ/ before /i/ (= glide /j/) and /m/ (why /m/?)
     word.sub('ə(?=[ij])', 'ʌ', description='/ə/ raises to /ʌ/ before /i~j/')
     word.sub('ə(?=[m])', 'ʌ', description='/ə/ raises to /ʌ/ before /m/')
-    
+
     # Tonogenesis
     # Non-checked syllables acquire level tone
     word.sub(r'(?<=[^ptk̚ʔs])$', '˦', description='Non-checked syllables acquire level tone')
@@ -128,31 +128,31 @@ def Old2MiddleChinese(word, pos='', **kwargs):
 
 def Early2LateMiddleChinese(word, pos='', **kwargs):
     word.set_stage('Late Middle Chinese')
-    
+
     # /ɲ~ȵ/ > /ɻ/
     word.sub('[ɲȵ]', 'ɻ', description='/ɲ~ȵ/ > /ɻ/')
-    
+
     # EMC palatals become retroflex
     word.multisub(
         patterns=['ʧ', 'ʤ'],
         repls=['ʈ͡ʂ', 'ɖ͡ʐ'],
         description='EMC palatals become retroflex'
-    ) 
-    
+    )
+
     # Voiced stops and affricates become voiced aspirated
     word.sub(r'([bdɡʣ]|ɖ͡ʐ)', r'\1ʰ', description='Voiced stops and affricates become voiced aspirated')
 
-    # /ɨ/ > /j/ (unsure)
-    word.sub('ɨ', 'j')
-    
-    # Loss of velarization (unsure)
-    word.sub('ˠ', '', description='Loss of velarization')
-    
+    # /ɨ/ > /j/
+    word.sub('ɨ', 'j', uncertain=True)
+
+    # Loss of velarization
+    word.sub('ˠ', '', description='Loss of velarization', uncertain=True)
+
     # /pj/ + back vowel > /f~v/
     word.sub('pj(?=[aɑɐʌou])', 'f', description='/pj/ + back vowel > /f~v/')
     # /mj/ + back vowel > /ɱ/
     word.sub('mj(?=[aɑɐʌou])', 'ɱ', description='/mj/ + back vowel > /ɱ/')
-    
+
     return word
 
 # Define lects

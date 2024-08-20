@@ -1,23 +1,26 @@
 import argparse
-from collections import defaultdict
-import re
 import os
 import re
 import sys
+from collections import defaultdict
 from pathlib import Path
 import editdistance
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
-from phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.segment import segment_ipa, _is_vowel
 from histphon.utils import strip_ch
+from phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.segment import _is_vowel, segment_ipa
+
+IRREGULAR_CH = "**"
+LOANWORD_CH = "*>"
 
 def length_norm_LD(s1, s2):
     return editdistance.eval(s1, s2) / max([len(s1), len(s2)])
 
 class ReconstructionFile:
-    def __init__(self, infile, ancestor, sep='\t'):
+    def __init__(self, infile, ancestor, sep='\t', exclude_irregular=True):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestor = ancestor
+        self.exclude_irregular = exclude_irregular
         self.content = self.load(self.file, self.ancestor, sep=sep)
 
     def load(self, input_file, ancestor, sep='\t'):
@@ -65,7 +68,7 @@ class ReconstructionFile:
             if etymonPhon != '':
                 for lang, reflex in zip(languages, reflexes):
                     if reflex != '':
-                        if reflex[0] != '*':
+                        if not self.exclude_irregular and not reflex.startswith(IRREGULAR_CH) and not reflex.startswith(LOANWORD_CH):
                             phonForms = reflex.split(' / ')[-1].split('~')
                             phonForms = map(normalize_ipa_ch, phonForms)
                             orthForms = reflex.split(' / ')[0].split('~')
@@ -81,7 +84,7 @@ class ReconstructionFile:
                 else:
                     kwargs = {}
                 lang_name = re.sub(' ', '', lang)
-                test_forms([lang], func, test_data=self.content, log=f'test/{lang_name}Evolution.txt', **kwargs)
+                test_forms([lang], func, test_data=self.content, log=f'test/{lang_name}.txt', **kwargs)
             except KeyError:
                 raise KeyError(f'Variety "{lang}" not found in {self.file}')
 
@@ -207,8 +210,9 @@ def parse_args(default_file, default_ancestor):
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
+    parser.add_argument('--exclude_irregular', action='store_true', dest='warn_unused', help='Exclude irregular forms from tests')
     parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
-    parser.set_defaults(warn_unused=False)
+    parser.set_defaults(warn_unused=False, exclude_irregular=False)
     args = parser.parse_args()
     return args
 
@@ -244,7 +248,12 @@ def run_test(args, lang_functions):
 
     if 'test' in args.do:
         langs = get_langs(args, lang_functions)
-        reconstruction_file = ReconstructionFile(args.file, args.ancestor, sep=args.sep)
+        reconstruction_file = ReconstructionFile(
+            args.file,
+            args.ancestor,
+            sep=args.sep,
+            exclude_irregular=args.exclude_irregular
+        )
         reconstruction_file.test(langs, 
                                  lang_functions, 
                                  trace_incorrect=True, 

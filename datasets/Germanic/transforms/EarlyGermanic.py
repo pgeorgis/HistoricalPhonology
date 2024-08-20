@@ -26,8 +26,12 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     # Long vowels are shortened in unstressed syllables
     word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
+    # /ɔːu̯/ > /ɔː/
+    word.sub('ɔː?u̯', 'ɔː', description='/ɔ(ː)u̯/ > /ɔː/')
+    
     # /ɛː/ > /aː/
     word.sub('ɛː', 'ɑː')
+    
 
     return word
 
@@ -54,8 +58,8 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         word.sub(fr'([{vowels}|̩].*)i?(z|(?<=[ptkfɸθ])s)$', r'\1', description='Loss of word final /-(i)z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
-    # (unsure) /ɔ̃/ suffix > /ɑ/
-    word.sub('ɔ̃$', 'ɑ', description='/ɔ̃, ɔ/ suffix > /ɑ/')
+    # /ɔ̃/ suffix > /ɑ/
+    word.sub(f'((?<=w)j)?ɔ̃$', 'ɑ', description='/(j)ɔ̃, ɔ/ suffix > /ɑ/', uncertain=True)
 
     # Adjectival /u/ suffix > /iː/
     if word.pos == 'ADJ':

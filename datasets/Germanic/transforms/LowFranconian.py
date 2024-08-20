@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
@@ -13,8 +13,8 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
     # Break up illegal consonant clusters at end of words
-    word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$', 
-                              r'\1ə\2', 
+    word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
+                              r'\1ə\2',
                               description='Insert /ə/ to break up illegal consonant clusters at end of words',
                               immediate=True
                               )
@@ -39,9 +39,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # /β/ > /v/
     word.sub('β', 'v')
-
-    # Intervocalic /w/ becomes /ɣ/ (unsure, needed for <negen>)
-    word.sub(rf'([{vowels}][ː̯̃]?)w(?=ˈ?[{vowels}])', r'\1ɣ', description='Intervocalic /w/ becomes /ɣ/')
 
     # /-jɑn/ suffix becomes /-jen/
     word.sub('jɑn$', 'jen', description='/-jɑn/ suffix becomes /-jen/')
@@ -98,18 +95,24 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # Unstressed short /i/ merged with /e/
     word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
 
-    # /ɑ/ merged with /o/ before /ɫ/
-    word.sub('ɑɫ', 'oɫ', description='/ɑ/ merged with /o/ before /ɫ/')
+    # /ɑ/ merged with /o/ before /ɫ, w/
+    word.sub(r'ɑ(ɫ|w)', r'o\1', description='/ɑ/ merged with /o/ before /ɫ, w/')
 
-    # /ɫ/ vocalizes to /u̯/ in syllable coda
-    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1u̯', syl_type='CLOSED', description='/ɫ/ vocalizes to /u̯/ in syllable coda')
+    # /ɫ/ vocalizes to /w/ in syllable coda
+    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ vocalizes to /w/ in syllable coda')
+
+    # /ow, oʋ/ > /ou̯/
+    word.sub('o[wʋ]+', 'ou̯', description='/ow/ > /ou̯/')
+
+    # Intervocalic /w/ becomes /ɣ/ (needed for <negen>)
+    word.sub(rf'([{vowels}][ː̯̃]?)w(?=ˈ?[{vowels}])', r'\1ɣ', description='Intervocalic /w/ becomes /ɣ/', uncertain=True)
 
     # Final obstruent devoicing
     devoice_map = defaultdict(lambda x: x+'̥')
     devoice_map['ɡ'] = 'ɡ̊'
     word.set_rule(
-        func=finalDevoicing, 
-        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'], 
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'],
         devoice_dict=devoice_map,
         description='Final obstruent devoicing')
 
@@ -136,12 +139,12 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
-        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'], 
-        repls=[r'ə', 'ə'], 
+        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
+        repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
-    
+
     # /io̯/ > /ie̯/
-    word.sub('io̯', 'ie̯')
+    word.sub('io̯', 'iə̯')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
@@ -175,22 +178,23 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
 
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
-    
+
     word.set_stage('Early Modern Dutch')
 
-    word.sub('ie̯', 'iː')
+    if 'Flanders' not in regions:
+        word.sub('iə̯', 'iː')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     # /sk/ > /sx/
     word.sub('sk', 'sx')
-    
+
     return word
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Dutch')
-    
+
     # Word-final /sx/ simplified to /s/
     word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
 
@@ -202,8 +206,8 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 
     # Short vowels lower/laxen
     word.multisub(
-        patterns=[rf'i(?![ː̯]|.̯)', 
-                  rf'y(?![ː̯]|.̯)', 
+        patterns=[rf'i(?![ː̯]|.̯)',
+                  rf'y(?![ː̯]|.̯)',
                   rf'u(?![ː̯]|.̯)',
                   rf'o(?![ː̯]|.̯)',
                   rf'e(?![ː̯]|.̯)',
@@ -223,16 +227,16 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 
 def toAfrikaans(word, pos='', regions=[], **kwargs):
     word.set_stage('Afrikaans')
-    
+
     # Word-final /sx/ simplified to /s/
     word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
 
     # /v, z, ɣ/ merge with /f, s, χ/
     word.multisub(
-        patterns=['[ɣx][̥̊]?', '[fv][̥̊]?', '[sz][̥̊]?'], 
-        repls=['χ', 'f', 's'], 
+        patterns=['[ɣx][̥̊]?', '[fv][̥̊]?', '[sz][̥̊]?'],
+        repls=['χ', 'f', 's'],
         description='/v, z, ɣ/ merge with /f, s, χ/')
-    
+
     # /ʋ/ > /v, w/
     word.sub('(?<!s)ʋ', 'v', description='/ʋ/ > /v/')
     word.sub('(?<=s)ʋ', 'w', description='/ʋ/ > /w/')
@@ -243,17 +247,17 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
         repls=['ʊə̯', 'ɪə̯', r'ə\2'],
         description='Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/'
     )
-    
+
     # Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
     word.multisub(
         patterns=['ou̯', 'œy̯', 'ɛi̯'],
         repls=['œu̯', 'œɪ̯', 'əɪ̯'],
         description='Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/'
     )
-    
+
     # Short /ɑ/ > /a/
     word.sub('ɑ(?!ː)', 'a', description='Short /ɑ/ > /a/')
-    
+
     # Short vowels lower/laxen
     word.multisub(
         patterns=[rf'o(?![ː̯]|.̯)',
@@ -265,7 +269,7 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
     word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ > /i, u/')
     # /ɪ/ lowered further to /ə/
     word.sub('ɪ(?!.?̯)', 'ə', description='/ɪ/ lowered further to /ə/')
-    
+
     # Loss of /-ən/ suffix on verbs
     if word.pos == 'VERB':
         word.sub('ən$', '', description='Loss of /-ən/ suffix on verbs')
@@ -274,6 +278,28 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
 
 def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default empty function/class to do this
     word.set_stage('West Flemish')
+
+    word.sub('s(?=[kxh])', 'ʃ', description='/sx/ > /ʃx/')
+    word.sub('ɦ', '')
+    word.sub('ɣ', 'ɦ')
+    word.sub('x', 'h')
+
+    word.sub('r', 'ɾ')
+
+    word.sub('ou̯', 'u')
+    word.sub('ɑː', 'ɒː')
+
+    # /ɫ/ > /w/ in coda before another consonant
+    word.sub_syl(f'(?<!^)ɫ(?=[{consonants}])', 'w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in coda before another consonant')
+    word.sub('ɑ(?=w)', 'ɔ', description='/ɑ/ > /ɔ/ before /w/')
+
+    # Short vowels lower/laxen
+    word.multisub(
+        patterns=[rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',],
+        repls=['ɔ', 'æ'],
+        description='Short mid vowels laxen and lower'
+    )
 
     return word
 
@@ -300,10 +326,12 @@ Afrikaans = Lect(
     innovations = [toAfrikaans]
 )
 
+Flanders = Region(name='Flanders')
 WestFlemish = Lect(
     name = "WestFlemish",
     ancestor = OldDutch,
-    innovations = [toWestFlemish]
+    innovations = [toWestFlemish],
+    regions = [Flanders]
 )
 
 Limburgish = Lect(

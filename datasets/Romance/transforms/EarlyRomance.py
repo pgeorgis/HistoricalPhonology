@@ -9,12 +9,12 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
     word = Reflex(word, pos=pos)
     word.set_stage('Vulgar Latin/Proto-Romance')
 
-    # Multiword expressions re-analized as single phonological word 
+    # Multiword expressions re-analized as single phonological word
     word.sub('‿', '', description='Multiword expressions re-analized as single phonological word')
-    
+
     # Aspirated stops (borrowed from Greek) merged with unaspirated equivalents (unsure of timing?)
     word.sub('ʰ', '', description='Aspirated stops (borrowed from Greek) merged with unaspirated equivalents')
-    
+
     #Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
     word.multisub(
         patterns = ['ae̯', 'oe̯'],
@@ -32,8 +32,8 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
 
     #Glide insertion to break up hiatus
     word.multisub(
-        patterns=[r'(?<=[aeɛiɪoɔuʊw])(ˈ)?iː?(?=[ˈaeɛiɪoɔuʊ][^̃ː$])', r'(?<=[aeɛiɪoɔuʊw])(ˈ)?uː?(?=[ˈaeɛiɪoɔuʊ][^$])'], 
-        repls=[r'\1ij', r'\1uw'], 
+        patterns=[r'(?<=[aeɛiɪoɔuʊw])(ˈ)?iː?(?=[ˈaeɛiɪoɔuʊ][^̃ː$])', r'(?<=[aeɛiɪoɔuʊw])(ˈ)?uː?(?=[ˈaeɛiɪoɔuʊ][^$])'],
+        repls=[r'\1ij', r'\1uw'],
         description='Glide insertion to break up word-medial hiatus'
     )
 
@@ -64,7 +64,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
 
     #/ʊ/ deleted between /k, ɡ, t/ (also /p, f/?) and /l, r/
     word.sub('(?<=[pbtdkɡ])ʊ(?=[lr]ˈ?[aeɛiɪoɔuʊ])', '', description='Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/')
- 
+
     #/tl/ > /kl/
     word.sub('tl', 'kl', description='/tl/ > /kl/')
 
@@ -87,7 +87,7 @@ def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
         repls=['n', '', ''],
         description='Loss of vowel nasalization'
     )
-    
+
     return word
 
 def ContinentalRomance(word, **kwargs):
@@ -98,18 +98,15 @@ def ContinentalRomance(word, **kwargs):
 
     #/o, u/ lower to /ɔ/ before /β/
     word.multisub(
-        patterns=['[o](?=β)', '[eɪ](?=β)'], 
-        repls=['ɔ', 'ɛ'], 
+        patterns=['[o](?=β)', '[eɪ](?=β)'],
+        repls=['ɔ', 'ɛ'],
         description='/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/'
     )
-
-    #/β/ > /v/
-    word.sub('β', 'v', description='/β/ > /v/')
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
     word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ > /rE, rO/')
 
-    return word 
+    return word
 
 # Define lects
 ProtoRomance = Lect(

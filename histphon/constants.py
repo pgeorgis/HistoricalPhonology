@@ -1,8 +1,10 @@
 import os
-from pathlib import Path
 import sys
+from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent)
-from phonUtils.initPhoneData import vowels, consonants, obstruents, sonorants, tonemes
+from phonUtils.initPhoneData import (consonants, obstruents, sonorants,
+                                     tonemes, vowels)
 
 # Designate some sound class strings for reference in regexes
 consonants = ''.join(consonants)

@@ -46,8 +46,8 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     #Logudorese: /kʷ, ɡʷ/ > /b/
     if dialect != 'CAMPIDANESE':
         word.multisub(
-            patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'], 
-            repls=['bb', 'b', 'mb'], 
+            patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'],
+            repls=['bb', 'b', 'mb'],
             description='Logudorese: Labialized /kʷ, ɡʷ/ > /b(b)/'
         )
     else: #Campidanese: /kʷ, ɡʷ/ > /kw, ɡw/
@@ -80,9 +80,9 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     if dialect != 'NUORESE':
         word.multisub(
             patterns=[
-                '(?<=[aeiou])p(?=[ˈaeiouj])', 
-                '(?<=[aeiou])t(?=[ˈaeiouj])', 
-                '(?<=[aeiou])k(?=[ˈaeiouj])'], 
+                '(?<=[aeiou])p(?=[ˈaeiouj])',
+                '(?<=[aeiou])t(?=[ˈaeiouj])',
+                '(?<=[aeiou])k(?=[ˈaeiouj])'],
             repls=['b', 'd', 'ɡ'],
             description='Intervocalic lenition of voiceless stops /p, t, k/ > /b, d, ɡ/'
         )
@@ -96,9 +96,9 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
 
     word.multisub(
         patterns=[
-            '(?<=[aeiou])b(?=[ˈaeiouj])', 
-            '(?<=[aeiou])d(?=[ˈaeiouj])', 
-            '(?<=[aeiou])ɡ(?=[ˈaeiouj])'], 
+            '(?<=[aeiou])b(?=[ˈaeiouj])',
+            '(?<=[aeiou])d(?=[ˈaeiouj])',
+            '(?<=[aeiou])ɡ(?=[ˈaeiouj])'],
         repls=['β', 'ð', 'ɣ'],
         description='Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/'
     )
@@ -109,8 +109,8 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     #Campidanese: Final unstressed /e, o/ reduce to /i, u/
     if dialect == 'CAMPIDANESE':
         word.multisub(
-            patterns=[r'(?<!ˈ)e$', r'(?<!ˈ)o$'], 
-            repls=['i', 'u'], 
+            patterns=[r'(?<!ˈ)e$', r'(?<!ˈ)o$'],
+            repls=['i', 'u'],
             description='Campidanese: Final unstressed /e, o/ reduce to /i, u/'
         )
 
@@ -157,11 +157,11 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
 Logudorese = Lect(
     name = "Logudorese",
     ancestor = ProtoRomance,
-    innovations = [(Sardinian, {'dialect':'LOGUDORESE'})], # TODO: change Logudorese/Campidanese distinction into a region 
+    innovations = [(Sardinian, {'dialect':'LOGUDORESE'})], # TODO: change Logudorese/Campidanese distinction into a region
 )
 
 Campidanese = Lect(
     name = "Campidanese",
     ancestor = ProtoRomance,
-    innovations = [(Sardinian, {'dialect':'CAMPIDANESE'})], # TODO: change Logudorese/Campidanese distinction into a region 
+    innovations = [(Sardinian, {'dialect':'CAMPIDANESE'})], # TODO: change Logudorese/Campidanese distinction into a region
 )

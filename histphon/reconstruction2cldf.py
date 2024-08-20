@@ -10,7 +10,9 @@ from utils import strip_ch
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa
-from test_reconstruction import IRREGULAR_CH, LOANWORD_CH
+
+IRREGULAR_CH = "**"
+LOANWORD_CH = "*>"
 
 
 def clean(string, normalize_ipa=True):
@@ -72,9 +74,11 @@ if __name__ == "__main__":
                 for form, orth in zip(form_vars, orth_vars):
                     if orth.startswith(IRREGULAR_CH):
                         irregular = True
+                        orth = orth.replace(IRREGULAR_CH, "")
                     else:
                         irregular = False
                     if orth.startswith(LOANWORD_CH):
+                        orth = orth.replace(LOANWORD_CH, "")
                         loan = True
                     else:
                         loan = False

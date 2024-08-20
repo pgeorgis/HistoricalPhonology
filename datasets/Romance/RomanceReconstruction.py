@@ -6,8 +6,8 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese 
 from transforms.GalloRomance import (ModernFrench, Quebecois, FrancoProvencal, # OldFrench, MiddleFrench,
                                      Occitan, Catalan, Valencian,
-                                     Romansch, Ladin, Friulian, 
-                                     EastLombard, WestLombard, Piedmontese, Ligurian, Emilian)
+                                     Romansch, Ladin, Friulian)
+from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, Aromanian

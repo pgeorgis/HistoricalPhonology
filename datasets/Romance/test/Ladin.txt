@@ -1,6 +1,6 @@
 Ladin: 37.4% [105/281]
 Average 5.7 innovations
-Average similarity of predicted forms to etyma: 76.23%
+Average similarity of predicted forms to etyma: 76.16%
 
 Ladin phones: 25 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʒ, ʤ, ʥ, ʦ, ʧ, ʨ
@@ -230,19 +230,6 @@ tˈotto > tˈott	Loss of final unstressed vowels except /a/
 STAGE 4: RHAETO-ROMANCE
 tˈott > tˈot	De-geminate consonants
 tˈot		Final form
-
-"ROUND": /tˈʊndʊ̃ː/ <*tundum>
-	>Ladin: */tˈont/ - /tˈoron/ <toron> [-0.5]
-tˈʊndʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-tˈʊndʊ̃ː > tˈʊndʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-tˈʊndʊ > tˈondo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-tˈondo > tˈond	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-tˈond > tˈont	Final obstruent devoicing
-tˈont		Final form
 
 "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
 	>Ladin: */veʣʲˈin/ - /veʒˈin/ <vejin> [-0.29]
@@ -2461,6 +2448,20 @@ reʤˈiːna > reʤˈina	Loss of Gallo-Roman vowel length in polysyllabic words, 
 STAGE 5: LADIN
 reʤˈina > reʒˈina	/ʤ/ > /ʒ/
 reʒˈina		Final form
+
+"ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
+	>Ladin: */rɔdˈont/ - /tˈoron/ <toron> [-0.71]
+rɔtˈʊndʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rɔtˈʊndʊ̃ː > rɔtˈʊndʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rɔtˈʊndʊ > rɔtˈondo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+rɔtˈondo > rɔdˈondo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rɔdˈondo > rɔdˈond	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-RHAETIAN
+rɔdˈond > rɔdˈont	Final obstruent devoicing
+rɔdˈont		Final form
 
 "SAND": /sˈabʊɫʊ̃ː/ <sabulum>
 	>Ladin: */sˈable/ - /sawlˈon/ <saulon> [-0.71]

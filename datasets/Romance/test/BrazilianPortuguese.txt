@@ -1,6 +1,6 @@
-Brazilian Portuguese: 65.9% [218/331]
+Brazilian Portuguese: 66.2% [219/331]
 Average 5.9 innovations
-Average similarity of predicted forms to etyma: 90.25%
+Average similarity of predicted forms to etyma: 90.32%
 
 Brazilian Portuguese phones: 25 consonants, 23 vowels
 Consonants: b, d, f, h, j, j̃, k, l, m, n, p, s, t, v, w, w̃, z, ɡ, ɦ, ɾ, ʃ, ʎ, ʒ, ʤ, ʧ
@@ -542,19 +542,21 @@ STAGE 6: BRAZILIAN PORTUGUESE
 ʃɐ̃mˈaɾ > ʃɐ̃mˈah	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
 ʃɐ̃mˈah		Final form
 
-"TAIL": /kˈoːdãː/ <codam>
-	>Brazilian Portuguese: */kˈoɐ/ - /kˈɔlɐ/ <*cola> [-0.4]
-kˈoːdãː		Etymon
+"TAIL": /kˈoːdʊɫãː/ <cōdulam>
+	>Brazilian Portuguese: */kˈodlɐ/ - /kˈɔlɐ/ <cola> [-0.33]
+kˈoːdʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈoːdãː > kˈodã	Loss of vowel length distinctions
-kˈodã > kˈoda	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-kˈoda > kˈoða	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 3: IBERO-ROMANCE
-kˈoða > kˈoa	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
-STAGE 4: OLD PORTUGUESE
-kˈoa > kˈoɐ	Final unstressed vowel reduction
-kˈoɐ		Final form
+kˈoːdʊɫãː > kˈodʊɫã	Loss of vowel length distinctions
+kˈodʊɫã > kˈodʊlã	Neutralization of /ɫ, lʲ/ > /l/
+kˈodʊlã > kˈodlã	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+kˈodlã > kˈodla	Loss of vowel nasalization
+STAGE 2: IBERO-ROMANCE
+kˈodla > kˈoðla	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
+STAGE 3: OLD PORTUGUESE
+kˈoðla > kˈoðlɐ	Final unstressed vowel reduction
+STAGE 4: BRAZILIAN PORTUGUESE
+kˈoðlɐ > kˈodlɐ	Lenition of voiced stops is reversed
+kˈodlɐ		Final form
 
 "BE ACQUAINTED WITH": /kɔɡnˈoːskɛrɛ/ <cognōscere>
 	>Brazilian Portuguese: */kojnoʃˈeh/ - /kõj̃esˈeh/ <conhecer> [-0.4]
@@ -1190,23 +1192,6 @@ STAGE 4: OLD PORTUGUESE
 ʧˈãw̃ > ʧˈɐ̃w̃	/ã/ > /ɐ̃/
 ʧˈɐ̃w̃ > ʃˈɐ̃w̃	Spirantization: /ʧ/ > /ʃ/
 ʃˈɐ̃w̃		Final form
-
-"FREE": /lˈibɛrʊ̃ː/ <līberum>
-	>Brazilian Portuguese: */lˈivɾu/ - /lˈivɾi/ <livre> [-0.17]
-lˈibɛrʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: IBERO-ROMANCE
-lˈiβro > lˈivro	Western Romance /β/ > /v/
-STAGE 4: GALICIAN-PORTUGUESE
-lˈivro > lˈivɾo	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
-STAGE 5: OLD PORTUGUESE
-lˈivɾo > lˈivɾu	Final unstressed vowel reduction
-lˈivɾu		Final form
 
 "KILL": /maktˈaːrɛ/ <mactāre>
 	>Brazilian Portuguese: */mɐ̃j̃tˈah/ - /mɐtˈah/ <matar> [-0.33]
@@ -4198,6 +4183,26 @@ levˈaɾe > levˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /
 STAGE 5: BRAZILIAN PORTUGUESE
 levˈaɾ > levˈah	Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/
 levˈah		Final form
+
+"FREE": /lˈiːbɛr/ <līber>
+	>Brazilian Portuguese: /lˈivɾi/ <livre> (8 changes)
+lˈiːbɛr		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈiːbɛr > lˈibɛr	Loss of vowel length distinctions
+STAGE 2: CONTINENTAL ROMANCE
+lˈibɛr > lˈibrɛ	Metathesis of final /Er, Or/ > /rE, rO/
+STAGE 3: WESTERN ROMANCE
+lˈibrɛ > lˈiβrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 4: IBERO-ROMANCE
+lˈiβrɛ > lˈivrɛ	Western Romance /β/ > /v/
+lˈivrɛ > lˈivre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: GALICIAN-PORTUGUESE
+lˈivre > lˈivɾe	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 6: OLD PORTUGUESE
+lˈivɾe > lˈivɾɨ	Final unstressed vowel reduction
+STAGE 7: BRAZILIAN PORTUGUESE
+lˈivɾɨ > lˈivɾi	/ɨ/ > /i/
+lˈivɾi		Final form
 
 "WOOD": /lˈɪɡnãː/ <lignam>
 	>Brazilian Portuguese: /lˈẽj̃ɐ/ <lenha> (8 changes)

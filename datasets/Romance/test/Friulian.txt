@@ -1,6 +1,6 @@
-Friulian: 25.6% [68/266]
+Friulian: 25.5% [68/267]
 Average 5.3 innovations
-Average similarity of predicted forms to etyma: 73.06%
+Average similarity of predicted forms to etyma: 73.0%
 
 Friulian phones: 22 consonants, 20 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʤ, ʧ
@@ -782,7 +782,7 @@ STAGE 5: GALLO-RHAETIAN
 kʎˈaːv > kʎˈaːf	Final obstruent devoicing
 kʎˈaːf		Final form
 
-"TAIL": /kˈoːdãː/ <codam>
+"TAIL": /kˈoːdãː/ <cōdam>
 	>Friulian: */kˈoðe/ - /kˈode/ <code> [-0.2]
 kˈoːdãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1564,10 +1564,11 @@ STAGE 4: FRIULIAN
 lɛvˈaːr > lɛvˈaː	Loss of final /r/ in verb infinitives
 lɛvˈaː		Final form
 
-"FREE": /lˈibɛrʊ̃ː/ <līberum>
+"FREE": /lˈiːbɛrʊ̃ː/ <līberum>
 	>Friulian: */lˈivre/ - /lˈibar/ <libar> [-0.5]
-lˈibɛrʊ̃ː		Etymon
+lˈiːbɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈiːbɛrʊ̃ː > lˈibɛrʊ̃ː	Loss of vowel length distinctions
 lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -3089,6 +3090,24 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈos > vˈos	/β/ > /v/
 vˈos		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Friulian: */ɛjsvɔlˈaː/ - /zvolˈaː/ <svolâ> [-0.44]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: FRIULIAN
+ɛjsvɔlˈaːr > ɛjsvɔlˈaː	Loss of final /r/ in verb infinitives
+ɛjsvɔlˈaː		Final form
 
 "CAT": /ɡˈattʊ̃ː/ <*gattum>
 	>Friulian: /ɟˈat/ <gjat> (6 changes)

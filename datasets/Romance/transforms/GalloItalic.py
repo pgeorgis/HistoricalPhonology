@@ -98,8 +98,7 @@ def LombardPiedmontese(word, **kwargs):
     # /o/ fronted to /u/ before palatals (and nasals?)
     word.sub(r'o(?=[jʎɲʒʃʤʧ])', r'u', description='/o/ fronted to /u/ before palatals')
 
-    word.sub('ʒ', 's')
-    #word.sub('z$', 's', description='Word-final /z/ devoices to /s/')
+    word.sub('ʒ', 'z')
 
     return word
 

@@ -1329,8 +1329,8 @@ def Rhaeto2Romansch(word, **kwargs):
     #/o/ > /u/ before liquids and nasals
     word.sub('o(?=[rlʎmnɲŋ])', 'u', description='/o/ > /u/ before liquids and nasals')
     
-    # Stressed /a/ > /ɔ/ before nasals (except ɲ)
-    word.sub('ˈa(?=[mnŋ])', 'ˈɔ', description='Stressed /a/ > /ɔ/ before nasals')
+    # Stressed /a/ > /ɔ/ before nasals
+    word.sub('ˈa(?=[mnɲŋ])', 'ˈɔ', description='Stressed /a/ > /ɔ/ before nasals')
 
     #/l/ palatalizes to /ʎ/ word-initially before /i/
     word.sub('^l(?=ˈ?i)', 'ʎ', description='/l/ palatalizes to /ʎ/ word-initially before /i/')

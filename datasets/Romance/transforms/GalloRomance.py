@@ -1237,7 +1237,7 @@ def RhaetoRomance(word, **kwargs):
 
     #Loss of Gallo-Roman vowel length
     #word.sub('ː(?!r)', '', description='Loss of Gallo-Roman vowel length, except preceding /r/')
-    word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
+    #word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
 
     # Unstressed /o/ > /u/ before /r/
     word.sub(r'(?<!ˈ)[oɔ](ː)?r', r'u\1r', description='Unstressed /o/ > /u/ before /r/')
@@ -1253,14 +1253,14 @@ def Rhaeto2Romansch(word, **kwargs):
     # Postvocalic /ð/ > /j/
     word.sub(fr'([{vowels}ː?])ð(?=[^ˈ{vowels}])', r'\1j', description='Postvocalic /ð/ > /j/')
 
-    # /ɔ/ raises to /o/ before sonorants
-    word.sub('ˈɔ(?=[mnjrl])', 'ˈo', description='/ɔ/ raises to /o/ before sonorants')
     #Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
     word.multisub(
         patterns=['(?<!^)jˈe(?!j)', 'wˈo(?=[mnjrl])', 'wˈ[ou]'],
         repls=['ˈɛ', 'ˈo', 'ˈɔ'],
         description='Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ~o/'
     )
+    # /ɔ/ raises to /o/ before /m, n, j, l/
+    word.sub(r'ˈɔ(ː)?(?=[mnjl])', r'ˈo\1', description='/ɔ/ raises to /o/ before /m, n, j, l/')
 
     #/v/ > /w/ in syllable coda
     word.sub_syl('v$', 'w', syl_type='CLOSED', description='/v/ > /w/ in syllable coda')
@@ -1284,32 +1284,39 @@ def Rhaeto2Romansch(word, **kwargs):
 
     #/jt/ > /tʲ/
     word.sub('jt', 'tʲ', description='Palatalization: /jt/ > /tʲ/')
-    
-    # /eː/ > /ej/ in syllable coda before /r, l/
-    word.sub_syl('eː(?=[rl]$)', 'ej', syl_type='CLOSED', description='/eː/ > /ej/ in syllable coda before /r, l/')
+
+    # /eː/ > /ej/ before /r, l, n/ (if not followed by another consonant)
+    word.set_rule(
+        patterns=[f'eː(?=[rln]([{vowels}]|$))'], 
+        repls=['ej'],
+        description='/eː/ > /ej/ before /r, l, n/')
     # /ej/ > /aj/
-    word.sub('ej', 'aj')
+    word.set_rule(
+        patterns=['ej'], 
+        repls=['aj'],
+        description='/ej/ > /aj/'
+    )
 
     #Shortening of vowels which has been lengthened in stressed open syllables
     #word.sub('ː(?!r)', '', description='Loss of Gallo-Romance vowel length except before /r/')
     # Stressed vowels in open syllables are long, unless followed by a voiceless consonant
     # Stressed vowels in closed syllables are short, unless followed by /r/
-    word.sub_syl( rf'(ˈ[{vowels}])ː(?!r)', r'\1',
+    word.set_rule(
+        patterns=[rf'(ˈ[{vowels}])ː(?!r)'],
+        repls=[r'\1'],
         syl_type='CLOSED',
         description='Stressed vowels in closed syllables are shortened'
     )
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ptkʧʨfθsʃxh])$', r'\1ː',
+    word.set_rule(
+        patterns=[rf'(ˈ[{vowels}])(?![ː̯ptkʧʨfθsʃxhwj])'],
+        repls=[r'\1ː'],
         syl_type='OPEN',
         use_context=True,
         description='Stressed vowels in open syllables are lengthened'
     )
 
-    #/a/ > /aw/ before nasals
-    word.multisub(
-        patterns=['ˈa(?=n)', 'ˈe(?=n)'],
-        repls=['ˈaw', 'ˈaj'],
-        description='Diphthongization of stressed vowels before nasals: /a, e/ > /aw, aj/'
-    )
+    #/a, aː/ > /aw/ before nasals
+    word.sub('ˈaː?(?=n)', 'ˈaw', description='/a/ > /aw/ before /n/')
 
     #/l/ > /ɫ/ > /w/ in syllable coda after /a/
     word.sub_syl(r'(a+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /ɫ/ > /w/ in syllable coda after /a/')
@@ -1327,8 +1334,8 @@ def Rhaeto2Romansch(word, **kwargs):
     word.sub('y', 'i', description='/y/ > /i/')
 
     #/o/ > /u/ before liquids and nasals
-    word.sub('o(?=[rlʎmnɲŋ])', 'u', description='/o/ > /u/ before liquids and nasals')
-    
+    word.sub(r'o(ː)?(?=[rlʎmnɲŋ])', r'u\1', description='/o/ > /u/ before liquids and nasals')
+
     # Stressed /a/ > /ɔ/ before nasals
     word.sub('ˈa(?=[mnɲŋ])', 'ˈɔ', description='Stressed /a/ > /ɔ/ before nasals')
 
@@ -1341,11 +1348,11 @@ def Rhaeto2Romansch(word, **kwargs):
         repls=['ʨ', 'ʥ'],
         description='Velar palatalization before front vowels /k, ɡ/ > /ʨ, ʥ/'
     )
-    #/sʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʧ, ʤ, ʨ/
+    #/sʲ, zʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʒ, ʧ, ʤ, ʨ/
     word.multisub(
-        patterns=['sʲ', 'ʦʲ', 'ʣʲ', 'tʲ'],
-        repls=['ʃ', 'ʧ', 'ʤ', 'ʨ'],
-        description='/sʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʧ, ʤ, ʨ/'
+        patterns=['sʲ', 'zʲ', 'ʦʲ', 'ʣʲ', 'tʲ'],
+        repls=['ʃ', 'ʒ', 'ʧ', 'ʤ', 'ʨ'],
+        description='/sʲ, zʲ, ʦʲ, ʣʲ, tʲ/ > /ʃ, ʒ, ʧ, ʤ, ʨ/'
     )
     # /ŋt/ > /nʨ/
     word.sub('ŋt', 'nʨ')
@@ -1355,6 +1362,9 @@ def Rhaeto2Romansch(word, **kwargs):
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'ʥ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+
+    # /ʒ/ merged with /ʃ/
+    word.sub('ʒ', 'ʃ', description='/ʒ/ merged with /ʃ/')
 
     # Posttonic unstressed vowels are reduced to /ə/
     # Pretonic /a/ also reduced to schwa
@@ -1441,6 +1451,9 @@ def Rhaeto2Ladin(word, **kwargs):
 
 def Rhaeto2Friulian(word, **kwargs):
     word.set_stage('Friulian')
+
+    #Loss of Gallo-Roman vowel length
+    word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
 
     #/n/ palatalizes to /ɲ/ word-initially
     word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')

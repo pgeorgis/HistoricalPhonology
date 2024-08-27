@@ -1452,31 +1452,61 @@ def Rhaeto2Ladin(word, **kwargs):
 def Rhaeto2Friulian(word, **kwargs):
     word.set_stage('Friulian')
 
-    #Loss of Gallo-Roman vowel length
-    word.sub_nsyl('ː(?!r)', '', n_syl=1, op='>', description='Loss of Gallo-Roman vowel length in polysyllabic words, except before /r/')
+    # Loss of Gallo-Roman vowel length in open syllables
+    word.sub_syl('ː', '', syl_type='OPEN', description='Loss of Gallo-Roman vowel length in open syllables')
 
-    #/n/ palatalizes to /ɲ/ word-initially
-    word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')
+    # /ð/ > /d/
+    word.sub('ð', 'd')
 
-    #Loss of palatalization word finally (what happens to /sʲ/ and /ʦʲ/ non-finally?)
+    # /n/ palatalizes to /ɲ/ word-initially
+    # word.sub('^n', 'ɲ', description='/n/ palatalizes to /ɲ/ word-initially')
+    # word.sub('^nw', 'ɲ')
+    
+    # /n/ > /ŋ/ word-finally
+    word.sub('n$', 'ŋ', description='/n/ > /ŋ/ word-finally')
+    # Loss of vowel length before /ŋ/
+    word.sub('ːŋ', 'ŋ', description='Loss of vowel length before /ŋ/', uncertain=False)
+
+    #/ʦʲ/ > /ʧ/
+    word.sub('ʦʲ?', 'ʧ', description='/ʦ, ʦʲ/ > /ʧ/')
+
+    #Loss of palatalization
     word.multisub(
-        patterns=['c$', 'sʲ$', 'ʦʲ$'],
-        repls=['k', 's', 'ʦ'],
-        description='Loss of palatalization word finally'
+        patterns=['c$', 'sʲ'],
+        repls=['k', 's'],
+        description='Loss of palatalization'
     )
 
     #Stressed /ˈaw/ > /oː/
     word.sub_syl('ˈaw', 'ˈoː', syl_type='CLOSED', g_open=True, description='Stressed /ˈaw/ > /oː/')
     word.sub_syl('ˈaw', 'ˈo', syl_type='OPEN', g_open=True, description='Stressed /ˈaw/ > /oː/')
 
-    #/ʦʲ/ > /ʧ/
-    word.sub('ʦʲ?', 'ʧ', description='/ʦ, ʦʲ/ > /ʧ/')
-
     #Diphthongs shift to monophthongs: short before nasals, long elsewhere
     word.multisub(
-        patterns=[r'j(ˈ)?eː(?![mnɲŋ])', r'w(ˈ)?oː(?![mnɲŋ])', r'j(ˈ)?eː(?=[mnɲŋ])', r'w(ˈ)?oː(?=[mnɲŋ])'],
+        patterns=[r'j(ˈ)?eː?(?![mnɲŋ])', r'w(ˈ)?oː?(?![mnɲŋ])', r'j(ˈ)?eː?(?=[mnɲŋ])', r'w(ˈ)?oː?(?=[mnɲŋ])'],
         repls=[r'\1iː', r'\1uː', r'\1ɛ', r'\1o'],
         description='Diphthongs shift to monophthongs: short before nasals, long elsewhere'
+    )
+    
+    # /ɔː/ > /wa/
+    word.sub(r'(ˈ)?ɔː', r'w\1a', description='/ɔː/ > /wa/')
+    # /ˈɛ/ > /jˈɛ/
+    word.sub('(?<![ʧɲ])ˈɛ(?!ŋ)', 'jˈɛ', description='/ɛ/ > /jɛ/')
+    
+    # /Cʎ/ > /Cl/
+    word.sub(r'([ptkf])ʎ', r'\1l', description='/Cʎ/ > /Cl/')
+    
+    # /ʎ/ > /j/, except word-final where it becomes /li/
+    word.sub('ʎ$', 'li', description='Word-final /ʎ/ > /li/')
+    word.sub('ʎ', 'j')
+    # Word-final /jr/ > /ri/
+    word.sub('jr$', 'ri', description='Word-final /jr/ > /ri/')
+
+    # Unstressed /ɛ, ɔ/ merge with /e, o/
+    word.multisub(
+        patterns=['(?<!ˈ)ɛ', '(?<!ˈ)ɔ'],
+        repls=['e', 'o'],
+        description='Unstressed /ɛ, ɔ/ merge with /e, o/'
     )
 
     #Final obstruent devoicing
@@ -1484,6 +1514,9 @@ def Rhaeto2Friulian(word, **kwargs):
 
     #Final /a/ > /e/
     word.sub('a$', 'e', description='Final /a/ > /e/')
+
+    # /j/ lost between front vowels
+    word.sub(r'([ieɛ])j([ieɛ])', r'\1\2', description='/j/ lost between front vowels')
 
     #Loss of final /r/ in verb infinitives
     if word.pos == 'VERB':

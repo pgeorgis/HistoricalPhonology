@@ -1467,19 +1467,21 @@ def Rhaeto2Friulian(word, **kwargs):
     # Loss of vowel length before /ŋ/
     word.sub('ːŋ', 'ŋ', description='Loss of vowel length before /ŋ/', uncertain=False)
 
+    # /o/ raises to /u/ before palatals (not /ɲ/?)
+    word.sub('o(?=[jʧ]|.ʲ)', 'u', description='/o/ raises to /u/ before palatals')
+
     #/ʦʲ/ > /ʧ/
     word.sub('ʦʲ?', 'ʧ', description='/ʦ, ʦʲ/ > /ʧ/')
 
     #Loss of palatalization
     word.multisub(
-        patterns=['c$', 'sʲ'],
-        repls=['k', 's'],
+        patterns=['c$', 'sʲ', 'zʲ', 'ʣʲ'],
+        repls=['k', 's', 'z', 'ʣ'],
         description='Loss of palatalization'
     )
-
-    #Stressed /ˈaw/ > /oː/
-    word.sub_syl('ˈaw', 'ˈoː', syl_type='CLOSED', g_open=True, description='Stressed /ˈaw/ > /oː/')
-    word.sub_syl('ˈaw', 'ˈo', syl_type='OPEN', g_open=True, description='Stressed /ˈaw/ > /oː/')
+    
+    # /ʣ/ > /z/
+    word.sub('ʣ', 'z')
 
     #Diphthongs shift to monophthongs: short before nasals, long elsewhere
     word.multisub(
@@ -1488,11 +1490,24 @@ def Rhaeto2Friulian(word, **kwargs):
         description='Diphthongs shift to monophthongs: short before nasals, long elsewhere'
     )
     
-    # /ɔː/ > /wa/
-    word.sub(r'(ˈ)?ɔː', r'w\1a', description='/ɔː/ > /wa/')
+    # Stressed /ɔ/ raises to /o/ before nasal in syllable coda
+    word.sub_syl('ˈɔ(?=[ŋ])', 'ˈo', syl_type='CLOSED', description='Stressed /ɔ/ raises to /o/ before nasal in syllable coda')
+    # Stressed initial /ɔ/ acquires epenthetic /v/
+    word.sub('^ˈɔ', 'vˈɔ', description='Initial /ɔ/ acquires epenthetic /v/')
+    # /ɔ, ɔː/ > /wɛ, wa/
+    word.multisub(
+        patterns=[r'(ˈ)?ɔː', r'ˈɔ'],
+        repls=[r'w\1a', r'wˈɛ'],
+        description='/ɔ, ɔː/ > /wɛ, wa/'
+    )
     # /ˈɛ/ > /jˈɛ/
-    word.sub('(?<![ʧɲ])ˈɛ(?!ŋ)', 'jˈɛ', description='/ɛ/ > /jɛ/')
-    
+    word.sub('(?<![ʧɲw])ˈɛ(?!ŋ)', 'jˈɛ', description='/ɛ/ > /jɛ/')
+    # /wɛ/ > /wi/ before nasals
+    word.sub('wˈɛ(?=[mnŋ])', 'wˈi', description='/wɛ/ > /wi/ before nasals')
+
+    #Stressed /aw/ > /ɔ/ except before /r/
+    word.sub_syl('ˈaw(?!r)', 'ˈɔ', syl_type='ALL', description='Stressed /aw/ > /ɔ/')
+
     # /Cʎ/ > /Cl/
     word.sub(r'([ptkf])ʎ', r'\1l', description='/Cʎ/ > /Cl/')
     

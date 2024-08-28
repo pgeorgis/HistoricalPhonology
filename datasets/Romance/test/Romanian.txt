@@ -1,6 +1,6 @@
 Romanian: 50.9% [143/281]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 83.37%
+Average similarity of predicted forms to etyma: 83.45%
 
 Romanian phones: 26 consonants, 17 vowels
 Consonants: b, d, f, j, k, kʲ, l, m, n, nʲ, p, r, s, t, v, w, z, ŋ, ɡ, ʃ, ʒ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
@@ -493,6 +493,20 @@ dˈuoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈuoːs > dˈuos	Loss of vowel length distinctions
 dˈuos		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Romanian: */epsvorˈare/ - /zburˈare/ <zburare> [-0.5]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: EASTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /w/ post-vocalically, > /v/ elsewhere
+ɛksvɔlˈarɛ > eksvolˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+eksvolˈare > epsvolˈare	/kt, ɡn, ŋn, ks, sk/ > /pt, mn, mn, ps, ʃt/
+epsvolˈare > epsvorˈare	Intervocalic /l/ > /r/
+epsvorˈare		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
 	>Romanian: */fˈaʦ/ - /fˈak/ <fac> [-0.25]
@@ -1599,12 +1613,16 @@ STAGE 2: EASTERN ROMANCE
 sˈʊprɛ > sˈupre	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
 sˈupre		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Romanian: */tˈempus/ - /tˈimp/ <timp> [-0.43]
-tˈɛmpʊs		Etymon
-STAGE 1: EASTERN ROMANCE
-tˈɛmpʊs > tˈempus	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
-tˈempus		Final form
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Romanian: */tˈemp/ - /tˈimp/ <timp> [-0.2]
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+tˈɛmpʊ > tˈempu	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+STAGE 3: ROMANIAN
+tˈempu > tˈemp	Loss of final /u/
+tˈemp		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>Romanian: */ʦe̯ˈarə/ - /ʦˈarə/ <țară> [-0.29]
@@ -1773,20 +1791,6 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: EASTERN ROMANCE
 βˈos > vˈos	/β/ > /w/ post-vocalically, > /v/ elsewhere
 vˈos		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Romanian: */epsvorˈare/ - /zburˈare/ <zburare> [-0.5]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: EASTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /w/ post-vocalically, > /v/ elsewhere
-ɛksvɔlˈarɛ > eksvolˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
-eksvolˈare > epsvolˈare	/kt, ɡn, ŋn, ks, sk/ > /pt, mn, mn, ps, ʃt/
-epsvolˈare > epsvorˈare	Intervocalic /l/ > /r/
-epsvorˈare		Final form
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Romanian: /arʤˈilə/ <*argilă> (6 changes)

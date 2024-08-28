@@ -1,6 +1,6 @@
 Eastern Lombard: 25.2% [77/306]
 Average 6.0 innovations
-Average similarity of predicted forms to etyma: 71.52%
+Average similarity of predicted forms to etyma: 71.54%
 
 Eastern Lombard phones: 20 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ŋ, ɡ, ɲ, ʋ, ʤ, ʧ
@@ -1259,6 +1259,29 @@ dˈyzʲe > dˈyze	Loss of remaining palatalization
 STAGE 7: LOMBARD
 dˈyze > dˈyːze	Short stressed vowels lengthen before single consonants 
 dˈyːze		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Eastern Lombard: */ejsʋulˈa/ - /zɡulˈa/ <sgulà> [-0.5]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-ITALIC
+ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ > /e, o/
+ejsvolˈaːr > ejsvulˈaːr	Unstressed /o/ raised to /u/
+ejsvulˈaːr > ejsvulˈar	Loss of vowel length
+STAGE 6: LOMBARD
+ejsvulˈar > ejsvulˈa	Loss of final /r/
+ejsvulˈa > ejsʋulˈa	/v/ > /ʋ/
+ejsʋulˈa		Final form
 
 "DO": /fˈarɛ/ <fare>
 	>Eastern Lombard: */fˈar/ - /fˈa/ <fà> [-0.25]
@@ -3545,16 +3568,18 @@ STAGE 5: LOMBARD
 sˈovre > sˈoʋre	/v/ > /ʋ/
 sˈoʋre		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Eastern Lombard: */tˈɛ̃ːps/ - /tˈep/ <tép> [-0.57]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 2: GALLO-ROMANCE
-tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
-STAGE 3: LOMBARD
-tˈɛmps > tˈɛ̃ːps	Western Lombard: development of nasal vowels in closed syllables
-tˈɛ̃ːps		Final form
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Eastern Lombard: */tˈɛ̃ːp/ - /tˈep/ <tép> [-0.5]
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈɛmpo > tˈɛmp	Loss of final unstressed vowels except /a/
+STAGE 4: LOMBARD
+tˈɛmp > tˈɛ̃ːp	Western Lombard: development of nasal vowels in closed syllables
+tˈɛ̃ːp		Final form
 
 "THREE": /trˈeːs/ <trēs>
 	>Eastern Lombard: */trˈes/ - /trˈɛ/ <trè> [-0.4]
@@ -3973,29 +3998,6 @@ STAGE 2: ITALO-WESTERN ROMANCE
 STAGE 3: LOMBARD
 vˈos > ʋˈos	/v/ > /ʋ/
 ʋˈos		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Eastern Lombard: */ejsʋulˈa/ - /zɡulˈa/ <sgulà> [-0.5]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: GALLO-ROMANCE
-ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
-STAGE 5: GALLO-ITALIC
-ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ > /e, o/
-ejsvolˈaːr > ejsvulˈaːr	Unstressed /o/ raised to /u/
-ejsvulˈaːr > ejsvulˈar	Loss of vowel length
-STAGE 6: LOMBARD
-ejsvulˈar > ejsvulˈa	Loss of final /r/
-ejsvulˈa > ejsʋulˈa	/v/ > /ʋ/
-ejsʋulˈa		Final form
 
 "BURN": /brʊsiˈaːrɛ/ <*brusiāre>
 	>Eastern Lombard: /bryzˈa/ <brüsà> (12 changes)

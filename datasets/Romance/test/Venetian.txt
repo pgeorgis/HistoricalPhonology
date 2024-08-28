@@ -1,6 +1,6 @@
 Venetian: 32.8% [101/308]
 Average 4.0 innovations
-Average similarity of predicted forms to etyma: 79.87%
+Average similarity of predicted forms to etyma: 79.9%
 
 Venetian phones: 21 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɰ, ɲ, ʤ, ʧ
@@ -927,6 +927,22 @@ dˈuoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈuoːs > dˈuos	Loss of vowel length distinctions
 dˈuos		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Venetian: */ejsvolˈar/ - /zvoɰˈar~zɡwoɰˈar/ <svołàr~sguoƚàr> [-0.44]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: VENETIAN
+ɛjsvɔlˈarɛ > ejsvolˈare	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+ejsvolˈare > ejsvolˈar	Loss of word-final unstressed /e/ after /r, l/
+ejsvolˈar		Final form
 
 "HUNGER": /fˈamɛ̃ː/ <famem>
 	>Venetian: */fˈame/ - /fˈaŋ/ <fan> [-0.4]
@@ -2426,12 +2442,14 @@ sˈovrɛ > sˈovre	/ɛ, ɔ/ > /e, o/ in unstressed syllables
 sˈovre > sˈovr	Loss of word-final unstressed /e/ after /r, l/
 sˈovr		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Venetian: */tˈɛmpos/ - /tˈeŋpo/ <ténpo> [-0.43]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-tˈɛmpos		Final form
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Venetian: */tˈɛmpo/ - /tˈeŋpo/ <ténpo> [-0.33]
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+tˈɛmpo		Final form
 
 "THREE": /trˈeːs/ <trēs>
 	>Venetian: */trˈes/ - /trˈɛ/ <trè> [-0.4]
@@ -2643,22 +2661,6 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈos > vˈos	/β/ > /v/
 vˈos		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Venetian: */ejsvolˈar/ - /zvoɰˈar~zɡwoɰˈar/ <svołàr~sguoƚàr> [-0.44]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: VENETIAN
-ɛjsvɔlˈarɛ > ejsvolˈare	/ɛ, ɔ/ > /e, o/ in unstressed syllables
-ejsvolˈare > ejsvolˈar	Loss of word-final unstressed /e/ after /r, l/
-ejsvolˈar		Final form
 
 "STRENGTH": /fˈɔrtiãː/ <*fortiam>
 	>Venetian: /fˈɔrsa/ <fòrsa> (6 changes)

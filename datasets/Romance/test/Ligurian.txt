@@ -1,6 +1,6 @@
 Ligurian: 39.2% [123/314]
 Average 6.9 innovations
-Average similarity of predicted forms to etyma: 80.99%
+Average similarity of predicted forms to etyma: 81.03%
 
 Ligurian phones: 23 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɥ, ɲ, ʃ, ʒ, ʤ, ʧ
@@ -1059,6 +1059,30 @@ dˈuːos > dˈyːos	/u/ fronted to /y/
 dˈyːos > dˈyːus	Unstressed /o/ raised to /u/
 dˈyːus > dˈyus	Loss of vowel length
 dˈyus		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Ligurian: */eʃvulˈaː/ - /ʒwˈaː/ <xoâ> [-0.62]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Ligurian: final vowels lost after /n, l, r/
+STAGE 5: GALLO-ITALIC
+ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ > /e, o/
+ejsvolˈaːr > ejsvulˈaːr	Unstressed /o/ raised to /u/
+ejsvulˈaːr > ejsvulˈar	Loss of vowel length
+STAGE 6: LIGURIAN
+ejsvulˈar > ejsvulˈaːr	Short stressed vowels lengthen before single consonants 
+ejsvulˈaːr > eʃvulˈaːr	/js/ > /ʃ/
+eʃvulˈaːr > eʃvulˈaː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+eʃvulˈaː		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
 	>Ligurian: */fˈaːʒu/ - /fˈasu/ <fasso> [-0.33]
@@ -2920,16 +2944,18 @@ STAGE 5: LIGURIAN
 sˈovre > sˈoːve	/r/ deletes in word-medial syllable onsets
 sˈoːve		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Ligurian: */tˈɛŋpus/ - /tˈeŋpu/ <tempo> [-0.29]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 2: GALLO-ITALIC
-tˈɛmpos > tˈɛmpus	Unstressed /o/ raised to /u/
-STAGE 3: LIGURIAN
-tˈɛmpus > tˈɛŋpus	/n/ > /ŋ/ in syllable coda
-tˈɛŋpus		Final form
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Ligurian: */tˈɛŋpu/ - /tˈeŋpu/ <tempo> [-0.17]
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ITALIC
+tˈɛmpo > tˈɛmpu	Unstressed /o/ raised to /u/
+STAGE 4: LIGURIAN
+tˈɛmpu > tˈɛŋpu	/n/ > /ŋ/ in syllable coda
+tˈɛŋpu		Final form
 
 "SKULL": /tˈɛstãː/ <testam>
 	>Ligurian: */tˈɛsta/ - /tˈesta/ <tésta> [-0.17]
@@ -3196,30 +3222,6 @@ STAGE 2: ITALO-WESTERN ROMANCE
 STAGE 3: LIGURIAN
 vˈos > vˈoːs	Short stressed vowels lengthen before single consonants 
 vˈoːs		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Ligurian: */eʃvulˈaː/ - /ʒwˈaː/ <xoâ> [-0.62]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: GALLO-ROMANCE
-ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Ligurian: final vowels lost after /n, l, r/
-STAGE 5: GALLO-ITALIC
-ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ > /e, o/
-ejsvolˈaːr > ejsvulˈaːr	Unstressed /o/ raised to /u/
-ejsvulˈaːr > ejsvulˈar	Loss of vowel length
-STAGE 6: LIGURIAN
-ejsvulˈar > ejsvulˈaːr	Short stressed vowels lengthen before single consonants 
-ejsvulˈaːr > eʃvulˈaːr	/js/ > /ʃ/
-eʃvulˈaːr > eʃvulˈaː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
-eʃvulˈaː		Final form
 
 "BURN": /brʊsiˈaːrɛ/ <*brusiāre>
 	>Ligurian: /bryʒˈaː/ <bruxâ> (13 changes)

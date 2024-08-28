@@ -1,6 +1,6 @@
-Ladin: 37.7% [106/281]
+Ladin: 38.1% [107/281]
 Average 5.6 innovations
-Average similarity of predicted forms to etyma: 76.23%
+Average similarity of predicted forms to etyma: 76.29%
 
 Ladin phones: 25 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʒ, ʤ, ʥ, ʦ, ʧ, ʨ
@@ -1105,6 +1105,25 @@ dˈuːos > dˈuːs	Loss of final unstressed vowels except /a/
 STAGE 3: LADIN
 dˈuːs > dˈus	Loss of vowel length
 dˈus		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Ladin: */ɛjsvɔlˈɛr/ - /ʒɡolˈe/ <sgolé> [-0.78]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: LADIN
+ɛjsvɔlˈaːr > ɛjsvɔlˈar	Loss of vowel length
+ɛjsvɔlˈar > ɛjsvɔlˈɛr	Stressed /a/ > /ɛ/ before velar/palatal in closed syllable
+ɛjsvɔlˈɛr		Final form
 
 "FALSE": /fˈaɫsʊ̃ː/ <falsum>
 	>Ladin: */fˈaws/ - /fˈawʦ/ <fauz> [-0.2]
@@ -2661,15 +2680,6 @@ STAGE 4: GALLO-RHAETIAN
 sˈobre > sˈovre	/b/ > /v/ postvocalically
 sˈovre		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Ladin: */tˈɛmps/ - /tˈɛmp/ <temp> [-0.17]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 2: GALLO-ROMANCE
-tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
-tˈɛmps		Final form
-
 "THREE": /trˈeːs/ <trēs>
 	>Ladin: */trˈes/ - /trˈej/ <trei> [-0.2]
 trˈeːs		Etymon
@@ -2857,25 +2867,6 @@ vˈoːʣʲɛ > vˈoːʣʲ	Loss of final unstressed vowels except /a/
 STAGE 5: LADIN
 vˈoːʣʲ > vˈoʣʲ	Loss of vowel length
 vˈoʣʲ		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Ladin: */ɛjsvɔlˈɛr/ - /ʒɡolˈe/ <sgolé> [-0.78]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: GALLO-ROMANCE
-ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
-STAGE 5: LADIN
-ɛjsvɔlˈaːr > ɛjsvɔlˈar	Loss of vowel length
-ɛjsvɔlˈar > ɛjsvɔlˈɛr	Stressed /a/ > /ɛ/ before velar/palatal in closed syllable
-ɛjsvɔlˈɛr		Final form
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Ladin: /arʒˈila/ <arjila> (9 changes)
@@ -4313,6 +4304,17 @@ tˈau̯ro > tˈawro	/au̯/ > /aw/
 STAGE 3: GALLO-ROMANCE
 tˈawro > tˈawr	Loss of final unstressed vowels except /a/
 tˈawr		Final form
+
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Ladin: /tˈɛmp/ <temp> (4 changes)
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈɛmpo > tˈɛmp	Loss of final unstressed vowels except /a/
+tˈɛmp		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>Ladin: /tˈɛra/ <tera> (3 changes)

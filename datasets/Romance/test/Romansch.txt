@@ -1,6 +1,6 @@
-Romansch: 46.6% [129/277]
+Romansch: 46.9% [130/277]
 Average 6.6 innovations
-Average similarity of predicted forms to etyma: 80.31%
+Average similarity of predicted forms to etyma: 80.42%
 
 Romansch phones: 25 consonants, 21 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʎ, ʒ, ʥ, ʦ, ʧ, ʨ
@@ -334,7 +334,7 @@ STAGE 5: ROMANSCH
 ˈawn		Final form
 
 "BEE": /apˈɪkʊɫãː/ <apiculam>
-	>Romansch: */əvˈeːʎə/ - /avjˈewl/ <avieul> [-0.71]
+	>Romansch: */əvˈeːʎə/ - /əvjˈewl/ <avieul> [-0.57]
 apˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 apˈɪkʊɫãː > apˈɪkʊɫã	Loss of vowel length distinctions
@@ -906,6 +906,22 @@ dˈuːs > dˈus	Stressed vowels in closed syllables are shortened
 dˈus > dˈys	/u/ > /y/
 dˈys > dˈis	/y/ > /i/
 dˈis		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Romansch: */ɛjsvɔlˈaːr/ - /ʒɡulˈaːr/ <sgular> [-0.5]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
+ɛjsvɔlˈaːr		Final form
 
 "WOMAN": /fˈeːmɪnãː/ <fēminam>
 	>Romansch: */fˈeːmə/ - /fˈemnə/ <femna> [-0.33]
@@ -2374,15 +2390,6 @@ sˈovre > sˈoːvre	Stressed vowels in open syllables are lengthened
 sˈoːvre > sˈoːvrə	Unstressed vowels are reduced to /ə/
 sˈoːvrə		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Romansch: */tˈɛmps/ - /tˈɛmp/ <temp> [-0.17]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 2: GALLO-ROMANCE
-tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
-tˈɛmps		Final form
-
 "THREE": /trˈeːs/ <trēs>
 	>Romansch: */trˈes/ - /trˈajs/ <trais> [-0.33]
 trˈeːs		Etymon
@@ -2566,22 +2573,6 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈos > vˈos	/β/ > /v/
 vˈos		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Romansch: */ɛjsvɔlˈaːr/ - /ʒɡulˈaːr/ <sgular> [-0.5]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: GALLO-ROMANCE
-ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
-ɛjsvɔlˈaːr		Final form
 
 "FATHER": /bˈabbʊ̃ː/ <*babbum>
 	>Romansch: /bˈap/ <bab> (5 changes)
@@ -4462,6 +4453,17 @@ tˈau̯ro > tˈawro	/au̯/ > /aw/
 STAGE 3: GALLO-ROMANCE
 tˈawro > tˈawr	Loss of final unstressed vowels except /a/
 tˈawr		Final form
+
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Romansch: /tˈɛmp/ <temp> (4 changes)
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈɛmpo > tˈɛmp	Loss of final unstressed vowels except /a/
+tˈɛmp		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>Romansch: /tˈɛːrə/ <terra> (5 changes)

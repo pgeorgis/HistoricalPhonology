@@ -1,6 +1,6 @@
 Friulian: 42.1% [133/316]
 Average 5.8 innovations
-Average similarity of predicted forms to etyma: 79.39%
+Average similarity of predicted forms to etyma: 79.42%
 
 Friulian phones: 22 consonants, 18 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʤ, ʧ
@@ -928,6 +928,25 @@ STAGE 2: GALLO-ROMANCE
 dˈuos > dˈuːos	Lengthening of vowels in stressed, open syllables
 dˈuːos > dˈuːs	Loss of final unstressed vowels except /a/
 dˈuːs		Final form
+
+"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
+	>Friulian: */ejsvolˈaː/ - /zvolˈaː/ <svolâ> [-0.33]
+ɛkswɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
+ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+STAGE 4: GALLO-ROMANCE
+ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: FRIULIAN
+ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ merge with /e, o/
+ejsvolˈaːr > ejsvolˈaː	Loss of final /r/ in verb infinitives
+ejsvolˈaː		Final form
 
 "HUNGER": /fˈamɛ̃ː/ <famem>
 	>Friulian: */fˈaːm/ - /fˈam/ <fam> [-0.2]
@@ -2693,16 +2712,18 @@ STAGE 4: GALLO-RHAETIAN
 sˈobre > sˈovre	/b/ > /v/ postvocalically
 sˈovre		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Friulian: */tjˈɛmps/ - /tˈimp/ <timp> [-0.43]
-tˈɛmpʊs		Etymon
-STAGE 1: WESTERN ROMANCE
-tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 2: GALLO-ROMANCE
-tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
-STAGE 3: FRIULIAN
-tˈɛmps > tjˈɛmps	/ɛ/ > /jɛ/
-tjˈɛmps		Final form
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Friulian: */tjˈɛmp/ - /tˈimp/ <timp> [-0.33]
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈɛmpʊ > tˈɛmpo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tˈɛmpo > tˈɛmp	Loss of final unstressed vowels except /a/
+STAGE 4: FRIULIAN
+tˈɛmp > tjˈɛmp	/ɛ/ > /jɛ/
+tjˈɛmp		Final form
 
 "SKULL": /tˈɛstãː/ <testam>
 	>Friulian: */tjˈɛste/ - /tˈɛste/ <teste> [-0.14]
@@ -3030,25 +3051,6 @@ wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈos > vˈos	/β/ > /v/
 vˈos		Final form
-
-"FLY": /ɛkswɔɫˈaːrɛ/ <exvolāre>
-	>Friulian: */ejsvolˈaː/ - /zvolˈaː/ <svolâ> [-0.33]
-ɛkswɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɛkswɔɫˈaːrɛ > ɛksβɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-ɛksβɔɫˈaːrɛ > ɛksβɔɫˈarɛ	Loss of vowel length distinctions
-ɛksβɔɫˈarɛ > ɛksβɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛksβɔlˈarɛ > ɛksvɔlˈarɛ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-ɛksvɔlˈarɛ > ɛjsvɔlˈarɛ	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-STAGE 4: GALLO-ROMANCE
-ɛjsvɔlˈarɛ > ɛjsvɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
-STAGE 5: FRIULIAN
-ɛjsvɔlˈaːr > ejsvolˈaːr	Unstressed /ɛ, ɔ/ merge with /e, o/
-ejsvolˈaːr > ejsvolˈaː	Loss of final /r/ in verb infinitives
-ejsvolˈaː		Final form
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Friulian: /arʤˈile/ <arzile> (9 changes)

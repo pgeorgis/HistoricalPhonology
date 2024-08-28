@@ -1,6 +1,6 @@
-Corsican: 40.9% [132/323]
+Corsican: 41.2% [133/323]
 Average 3.2 innovations
-Average similarity of predicted forms to etyma: 81.81%
+Average similarity of predicted forms to etyma: 81.86%
 
 Corsican phones: 27 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʃ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ
@@ -2065,13 +2065,6 @@ STAGE 2: CORSICAN
 tˈau̯rʊ > tˈau̯ru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 tˈau̯ru		Final form
 
-"TIME": /tˈɛmpʊs/ <tempus>
-	>Corsican: */tˈɛmpus/ - /tˈɛmpu/ <tempu> [-0.14]
-tˈɛmpʊs		Etymon
-STAGE 1: CORSICAN
-tˈɛmpʊs > tˈɛmpus	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-tˈɛmpus		Final form
-
 "SKULL": /tˈɛstãː/ <testam>
 	>Corsican: */tˈɛsta/ - /tˈesta/ <testa> [-0.17]
 tˈɛstãː		Etymon
@@ -3574,6 +3567,15 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 spˈiːnãː > spˈinã	Loss of vowel length distinctions
 spˈinã > spˈina	Loss of vowel nasalization
 spˈina		Final form
+
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Corsican: /tˈɛmpu/ <tempu> (3 changes)
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+tˈɛmpʊ > tˈɛmpu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+tˈɛmpu		Final form
 
 "EARTH": /tˈɛrrãː/ <terram>
 	>Corsican: /tˈɛrra/ <terra> (2 changes)

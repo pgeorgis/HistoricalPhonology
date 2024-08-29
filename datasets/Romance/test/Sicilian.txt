@@ -1,6 +1,6 @@
-Sicilian: 46.8% [137/293]
+Sicilian: 47.4% [136/287]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 83.63%
+Average similarity of predicted forms to etyma: 83.99%
 
 Sicilian phones: 31 consonants, 13 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɕ, ɖ, ɟ, ɡ, ɲ, ɽ, ɾ, ʃ, ʈ, ʐ, ʤ, ʦ, ʧ
@@ -263,18 +263,6 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: SICILIAN
 ˈanɪma > ˈanima	/ɪ, ʊ/ > /i, u/
 ˈanima		Final form
-
-"BEE": /ˈapɛ̃ː/ <apem>
-	>Sicilian: */ˈapɪ/ - /lˈapa/ <*lapa> [-0.4]
-ˈapɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈapɛ̃ː > ˈapɛ̃	Loss of vowel length distinctions
-ˈapɛ̃ > ˈapɛ	Loss of vowel nasalization
-STAGE 2: SOUTHERN ITALIAN
-ˈapɛ > ˈape	Unstressed /ɛ, ɔ/ > /e, o/
-STAGE 3: SICILIAN
-ˈape > ˈapɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
-ˈapɪ		Final form
 
 "SPIDER": /arˈaːneʊ̃ː/ <arāneum>
 	>Sicilian: */arˈaɲɲʊ/ - /rˈaɲɲʊ/ <ragnu> [-0.14]
@@ -804,16 +792,6 @@ STAGE 4: SOUTHERN ITALIAN
 frˈedʊ > frˈeɾʊ	Rhotacism: single intervocalic /d/ > /ɾ/
 frˈeɾʊ		Final form
 
-"YELLOW": /ɡˈaɫbɪnʊ̃ː/ <galbinum>
-	>Sicilian: */ɡˈalbinʊ/ - /ʤˈallʊ/ <*giallu> [-0.5]
-ɡˈaɫbɪnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡˈaɫbɪnʊ̃ː > ɡˈalbɪnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-ɡˈalbɪnʊ̃ː > ɡˈalbɪnʊ	Loss of vowel nasalization
-STAGE 2: SICILIAN
-ɡˈalbɪnʊ > ɡˈalbinʊ	/ɪ, ʊ/ > /i, u/
-ɡˈalbinʊ		Final form
-
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Sicilian: */jˈɛnirʊ/ - /jˈɛnnɪɾʊ/ <jènniru> [-0.38]
 ɡˈɛnɛrʊ̃ː		Etymon
@@ -892,15 +870,19 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈɔssʊ̃ː > ɡrˈɔssʊ	Loss of vowel nasalization
 ɡrˈɔssʊ		Final form
 
-"DROP": /ɡˈʊttãː/ <guttam>
-	>Sicilian: */ɡˈutta/ - /ɡˈuʧʧa/ <guccia> [-0.33]
-ɡˈʊttãː		Etymon
+"DROP": /ɡˈʊttiãː/ <guttiam>
+	>Sicilian: */ɡˈutʦa/ - /ɡˈuʧʧa/ <guccia> [-0.33]
+ɡˈʊttiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡˈʊttãː > ɡˈʊttã	Loss of vowel length distinctions
-ɡˈʊttã > ɡˈʊtta	Loss of vowel nasalization
-STAGE 2: SICILIAN
-ɡˈʊtta > ɡˈutta	/ɪ, ʊ/ > /i, u/
-ɡˈutta		Final form
+ɡˈʊttiãː > ɡˈʊttiã	Loss of vowel length distinctions
+ɡˈʊttiã > ɡˈʊttjã	Diphthongization: /IV, EV/ > /jV/
+ɡˈʊttjã > ɡˈʊttʲã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+ɡˈʊttʲã > ɡˈʊttʲa	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+ɡˈʊttʲa > ɡˈʊtʦa	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 3: SICILIAN
+ɡˈʊtʦa > ɡˈutʦa	/ɪ, ʊ/ > /i, u/
+ɡˈutʦa		Final form
 
 "GRASS": /hˈɛrbãː/ <herbam>
 	>Sicilian: */ˈɛrba/ - /ˈɛɾva/ <erva> [-0.4]
@@ -1092,17 +1074,6 @@ STAGE 3: SICILIAN
 lˈɪttera > lˈittera	/ɪ, ʊ/ > /i, u/
 lˈittera > lˈittira	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
 lˈittira		Final form
-
-"EAT": /manduːkˈaːrɛ/ <mandūcāre>
-	>Sicilian: */mandukˈarɪ/ - /manʧˈaɾɪ/ <*manciàri> [-0.4]
-manduːkˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-manduːkˈaːrɛ > mandukˈarɛ	Loss of vowel length distinctions
-STAGE 2: SOUTHERN ITALIAN
-mandukˈarɛ > mandukˈare	Unstressed /ɛ, ɔ/ > /e, o/
-STAGE 3: SICILIAN
-mandukˈare > mandukˈarɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
-mandukˈarɪ		Final form
 
 "SEA": /mˈarɛ/ <mare>
 	>Sicilian: */mˈarɪ/ - /mˈaɾɪ/ <mari> [-0.2]
@@ -1799,24 +1770,6 @@ STAGE 2: SICILIAN
 romˈanʊ > ʐomˈanʊ	Geminate and word-initial /r/ > /ʐ/
 ʐomˈanʊ		Final form
 
-"CENTURY": /sˈae̯kʊɫʊ̃ː/ <saeculum>
-	>Sicilian: */sˈɛccjʊ/ - /sˈɛkʊlʊ/ <*sèculu> [-0.43]
-sˈae̯kʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈae̯kʊɫʊ̃ː > sˈɛːkʊɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-sˈɛːkʊɫʊ̃ː > sˈɛkʊɫʊ̃ː	Loss of vowel length distinctions
-sˈɛkʊɫʊ̃ː > sˈɛkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-sˈɛkʊlʊ̃ː > sˈɛklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-sˈɛklʊ̃ː > sˈɛklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-sˈɛklʊ > sˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-DALMATIAN
-sˈɛkʎʊ > sˈɛkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-sˈɛkjʊ > sˈɛkkjʊ	Invervocalic plosives geminated before glides
-STAGE 4: SICILIAN
-sˈɛkkjʊ > sˈɛccjʊ	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
-sˈɛccjʊ		Final form
-
 "SAUCE": /sˈaɫsãː/ <salsam>
 	>Sicilian: */sˈalsa/ - /sˈawsa~sˈarsa/ <sausa~sarsa> [-0.17]
 sˈaɫsãː		Etymon
@@ -1888,20 +1841,6 @@ STAGE 3: SICILIAN
 seɾˈere > seɾˈire	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
 seɾˈire > seɾˈirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 seɾˈirɪ		Final form
-
-"WEEK": /sɛptɪmˈaːnãː/ <septimānam>
-	>Sicilian: */settimˈana/ - /simˈana/ <*simana> [-0.3]
-sɛptɪmˈaːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
-sɛptɪmˈanã > sɛptɪmˈana	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-sɛptɪmˈana > sɛttɪmˈana	Consonant clusters become geminates
-STAGE 3: SOUTHERN ITALIAN
-sɛttɪmˈana > settɪmˈana	Unstressed /ɛ, ɔ/ > /e, o/
-STAGE 4: SICILIAN
-settɪmˈana > settimˈana	/ɪ, ʊ/ > /i, u/
-settimˈana		Final form
 
 "EVENING": /sˈeːrãː/ <sēram>
 	>Sicilian: */sˈira/ - /sˈiɾa/ <sira> [-0.2]
@@ -2077,6 +2016,15 @@ vˈos		Final form
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈattʊ̃ː > ɡˈattʊ	Loss of vowel nasalization
 ɡˈattʊ		Final form
+
+"WOLF": /ɫˈuːpʊ̃ː/ <*lūpum>
+	>Sicilian: /lˈupʊ/ <lupu> (4 changes)
+ɫˈuːpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːpʊ̃ː > ɫˈupʊ̃ː	Loss of vowel length distinctions
+ɫˈupʊ̃ː > lˈupʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+lˈupʊ̃ː > lˈupʊ	Loss of vowel nasalization
+lˈupʊ		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
 	>Sicilian: /mˈɛlɪ/ <meli> (4 changes)
@@ -2500,24 +2448,6 @@ fˈaːtãː > fˈatã	Loss of vowel length distinctions
 fˈatã > fˈata	Loss of vowel nasalization
 fˈata		Final form
 
-"HAPPY": /feːlˈiːkɛ̃ː/ <fēlīcem>
-	>Sicilian: /filˈiɕɪ/ <filici> (8 changes)
-feːlˈiːkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-feːlˈiːkɛ̃ː > felˈikɛ̃	Loss of vowel length distinctions
-felˈikɛ̃ > felˈikɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-felˈikɛ > felˈikʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-felˈikʲɛ > felˈiʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-STAGE 4: SOUTHERN ITALIAN
-felˈiʧɛ > felˈiʧe	Unstressed /ɛ, ɔ/ > /e, o/
-STAGE 5: SICILIAN
-felˈiʧe > felˈiɕe	Spirantization: /ʧ/ > /ɕ/
-felˈiɕe > filˈiɕe	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
-filˈiɕe > filˈiɕɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
-filˈiɕɪ		Final form
-
 "IRON": /fˈɛrrʊ̃ː/ <ferrum>
 	>Sicilian: /fˈɛʐʐʊ/ <ferro> (3 changes)
 fˈɛrrʊ̃ː		Etymon
@@ -2873,16 +2803,6 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈunã > lˈunã	Neutralization of /ɫ, lʲ/ > /l/
 lˈunã > lˈuna	Loss of vowel nasalization
 lˈuna		Final form
-
-"WOLF": /ɫˈʊpʊ̃ː/ <lupum>
-	>Sicilian: /lˈupʊ/ <lupu> (4 changes)
-ɫˈʊpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈʊpʊ̃ː > lˈʊpʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-lˈʊpʊ̃ː > lˈʊpʊ	Loss of vowel nasalization
-STAGE 2: SICILIAN
-lˈʊpʊ > lˈupʊ	/ɪ, ʊ/ > /i, u/
-lˈupʊ		Final form
 
 "HAND": /mˈanʊ̃ː/ <manum>
 	>Sicilian: /mˈanʊ/ <manu> (2 changes)

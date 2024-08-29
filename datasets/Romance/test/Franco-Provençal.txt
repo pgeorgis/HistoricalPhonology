@@ -1,10 +1,10 @@
-Franco-Provençal: 19.7% [57/289]
-Average 8.1 innovations
-Average similarity of predicted forms to etyma: 67.68%
+Franco-Provençal: 20.2% [58/287]
+Average 8.0 innovations
+Average similarity of predicted forms to etyma: 67.97%
 
-Franco-Provençal phones: 22 consonants, 31 vowels
+Franco-Provençal phones: 22 consonants, 30 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ð, ɡ, ɲ, ʁ, ʃ, ʎ, ʒ, ʦ
-Vowels: a, e, i, ĩ, o, oː, u, ɑː, ɔ, ɔ̃, ə, ɛ, ɛː, ɛ̃, ˈa, ˈaː, ˈe, ˈi, ˈĩ, ˈo, ˈoː, ˈu, ˈy, ˈø, ˈɑː, ˈɑ̃, ˈɔ, ˈɔ̃, ˈɛ, ˈɛː, ˈɛ̃
+Vowels: a, e, i, ĩ, o, u, ɑː, ɔ, ɔ̃, ə, ɛ, ɛː, ɛ̃, ˈa, ˈaː, ˈe, ˈi, ˈĩ, ˈo, ˈoː, ˈu, ˈy, ˈø, ˈɑː, ˈɑ̃, ˈɔ, ˈɔ̃, ˈɛ, ˈɛː, ˈɛ̃
 
 "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>Franco-Provençal: */kˈɔl/ - /kˈoː/ <côp> [-0.5]
@@ -138,6 +138,26 @@ solˈeːʎ > solˈeʎ	Loss of Gallo-Romance vowel length
 STAGE 6: FRANCO-PROVENÇAL
 solˈeʎ > solˈɛʎ	Reversal of /e/ and /ɛ/
 solˈɛʎ		Final form
+
+"BULL": /tˈau̯rˈɛlʲlʲʊ̃ː/ <*taurellum>
+	>Franco-Provençal: */tˈøʁˈl/ - /toʁˈel/ <torél> [-0.5]
+tˈau̯rˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈau̯rˈɛlʲlʲʊ̃ː > tˈau̯rˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+tˈau̯rˈɛllʊ̃ː > tˈau̯rˈɛllʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈau̯rˈɛllʊ > tˈau̯rˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+tˈau̯rˈɛllo > tˈawrˈɛllo	/au̯/ > /aw/
+tˈawrˈɛllo > tˈawrˈllo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+tˈawrˈllo > tˈawrˈll	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL-ARPITAN
+tˈawrˈll > tˈɔrˈll	/aw/ > /ɔ/
+tˈɔrˈll > tˈɔrˈl	De-geminate consonants
+STAGE 5: FRANCO-PROVENÇAL
+tˈɔrˈl > tˈørˈl	/ɔ/ > /ø/ before /r/
+tˈørˈl > tˈøʁˈl	/r/ > /ʁ/
+tˈøʁˈl		Final form
 
 "ALL (PL)": /tˈoːttoːs/ <*tōttōs>
 	>Franco-Provençal: */tˈo/ - /tˈoːs/ <tôs> [-0.4]
@@ -509,27 +529,6 @@ STAGE 6: FRANCO-PROVENÇAL
 eːkoltˈar > eːkoltˈa	Postvocalic final /r/ deleted
 eːkoltˈa > ekoltˈa	Long vowels /eː, iː, uː/ shortened
 ekoltˈa		Final form
-
-"AUTUMN": /au̯tˈʊmnʊ̃ː/ <autumnum>
-	>Franco-Provençal: */ɔtˈome/ - /oːtˈɔn/ <ôton> [-0.83]
-au̯tˈʊmnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-au̯tˈʊmnʊ̃ː > au̯tˈʊmnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-au̯tˈʊmnʊ > au̯tˈomno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-au̯tˈomno > awtˈomno	/au̯/ > /aw/
-STAGE 3: GALLO-ROMANCE
-awtˈomno > awtˈomn	Loss of final unstressed vowels except /a/
-awtˈomn > awtˈomne	Resolve word-final clusters by inserting /e/
-STAGE 4: GALLO-RHAETIAN
-awtˈomne > awtˈomme	Nasal assimilation: /mn/ > /mm/
-STAGE 5: OÏL-ARPITAN
-awtˈomme > ɔtˈomme	/aw/ > /ɔ/
-ɔtˈomme > ɔtˈõmme	Vowel nasalization
-ɔtˈõmme > ɔtˈõme	De-geminate consonants
-STAGE 6: FRANCO-PROVENÇAL
-ɔtˈõme > ɔtˈome	Denasalization of nasal vowels in open syllables
-ɔtˈome		Final form
 
 "GOOSE": /ˈawɪkãː/ <avicam>
 	>Franco-Provençal: */ˈɔja/ - /wˈejə/ <ueye> [-0.6]
@@ -1210,18 +1209,6 @@ kwˈoːr > kwˈor	Loss of Gallo-Romance vowel length
 STAGE 4: FRANCO-PROVENÇAL
 kwˈor > kwˈo	Postvocalic final /r/ deleted
 kwˈo		Final form
-
-"HORN": /kˈɔrnuː/ <cornū>
-	>Franco-Provençal: */kˈøʁn/ - /kˈøʁna/ <cörna> [-0.17]
-kˈɔrnuː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔrnuː > kˈɔrnu	Loss of vowel length distinctions
-STAGE 2: GALLO-ROMANCE
-kˈɔrnu > kˈɔrn	Loss of final unstressed vowels except /a/
-STAGE 3: FRANCO-PROVENÇAL
-kˈɔrn > kˈørn	/ɔ/ > /ø/ before /r/
-kˈørn > kˈøʁn	/r/ > /ʁ/
-kˈøʁn		Final form
 
 "BODY": /kˈɔrpʊs/ <corpus>
 	>Franco-Provençal: */kˈøʁ/ - /kˈoːʁ/ <côrps> [-0.4]
@@ -3821,31 +3808,6 @@ rˈoʒe > rˈoðe	/ʒ/ > /ð/
 rˈoðe > ʁˈoðe	/r/ > /ʁ/
 ʁˈoðe		Final form
 
-"CENTURY": /sˈae̯kʊɫʊ̃ː/ <saeculum>
-	>Franco-Provençal: */sjˈɛʎ/ - /sjˈɛkʎo/ <*siècllo> [-0.29]
-sˈae̯kʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈae̯kʊɫʊ̃ː > sˈɛːkʊɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-sˈɛːkʊɫʊ̃ː > sˈɛkʊɫʊ̃ː	Loss of vowel length distinctions
-sˈɛkʊɫʊ̃ː > sˈɛkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-sˈɛkʊlʊ̃ː > sˈɛklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-sˈɛklʊ̃ː > sˈɛklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-sˈɛklʊ > sˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: WESTERN ROMANCE
-sˈɛkʎʊ > sˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-sˈɛkʎo > sˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-sˈɛjʎo > sˈɛʎo	Palatalization: /jl, jn/ > /ʎ, ɲ/
-STAGE 4: GALLO-ROMANCE
-sˈɛʎo > sˈɛːʎo	Lengthening of vowels in stressed, open syllables
-sˈɛːʎo > sjˈeːʎo	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
-sjˈeːʎo > sjˈeːʎ	Loss of final unstressed vowels except /a/
-STAGE 5: OÏL-ARPITAN
-sjˈeːʎ > sjˈeʎ	Loss of Gallo-Romance vowel length
-STAGE 6: FRANCO-PROVENÇAL
-sjˈeʎ > sjˈɛʎ	Reversal of /e/ and /ɛ/
-sjˈɛʎ		Final form
-
 "HEALTHY (F)": /sˈaːnãː/ <sānam>
 	>Franco-Provençal: */sˈajna/ - /sˈana/ <sana> [-0.17]
 sˈaːnãː		Etymon
@@ -4187,22 +4149,6 @@ STAGE 5: FRANCO-PROVENÇAL
 sˈovre > sˈovʁe	/r/ > /ʁ/
 sˈovʁe		Final form
 
-"BULL": /tˈau̯rʊ̃ː/ <taurum>
-	>Franco-Provençal: */tˈɔ/ - /toʁˈel/ <*torél> [-0.67]
-tˈau̯rʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-tˈau̯rʊ̃ː > tˈau̯rʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-tˈau̯rʊ > tˈau̯ro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-tˈau̯ro > tˈawro	/au̯/ > /aw/
-STAGE 3: GALLO-ROMANCE
-tˈawro > tˈawr	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL-ARPITAN
-tˈawr > tˈɔr	/aw/ > /ɔ/
-STAGE 5: FRANCO-PROVENÇAL
-tˈɔr > tˈɔ	Postvocalic final /r/ deleted
-tˈɔ		Final form
-
 "TIME": /tˈɛmpʊs/ <tempus>
 	>Franco-Provençal: */tˈɑ̃/ - /tˈɛ̃/ <temps> [-0.25]
 tˈɛmpʊs		Etymon
@@ -4543,6 +4489,14 @@ vˈos > vos	Certain personal pronouns lose stress
 STAGE 4: FRANCO-PROVENÇAL
 vos > vo	Loss of many final consonants
 vo		Final form
+
+"HORN": /kˈɔrna/ <*corna>
+	>Franco-Provençal: /kˈøʁna/ <cörna> (2 changes)
+kˈɔrna		Etymon
+STAGE 1: FRANCO-PROVENÇAL
+kˈɔrna > kˈørna	/ɔ/ > /ø/ before /r/
+kˈørna > kˈøʁna	/r/ > /ʁ/
+kˈøʁna		Final form
 
 "THIN": /fˈiːnʊ̃ː/ <*fīnum>
 	>Franco-Provençal: /fˈĩ/ <fin> (9 changes)

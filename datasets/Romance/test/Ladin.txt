@@ -1,6 +1,6 @@
-Ladin: 38.1% [107/281]
+Ladin: 38.4% [107/279]
 Average 5.6 innovations
-Average similarity of predicted forms to etyma: 76.48%
+Average similarity of predicted forms to etyma: 76.56%
 
 Ladin phones: 25 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʒ, ʤ, ʥ, ʦ, ʧ, ʨ
@@ -139,6 +139,26 @@ STAGE 2: WESTERN ROMANCE
 ˈizʊla > ˈizola	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 ˈizola > ˈizla	Loss of intertonic (unstressed, word medial) vowels except /a/
 ˈizla		Final form
+
+"WOLF": /ɫˈuːpʊ̃ː/ <*lūpum>
+	>Ladin: */lˈuf/ - /lˈowf/ <louf> [-0.4]
+ɫˈuːpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːpʊ̃ː > ɫˈupʊ̃ː	Loss of vowel length distinctions
+ɫˈupʊ̃ː > lˈupʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+lˈupʊ̃ː > lˈupʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈupʊ > lˈupo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+lˈupo > lˈubo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+lˈubo > lˈuːbo	Lengthening of vowels in stressed, open syllables
+lˈuːbo > lˈuːb	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-RHAETIAN
+lˈuːb > lˈuːv	/b/ > /v/ postvocalically
+lˈuːv > lˈuːf	Final obstruent devoicing
+STAGE 5: LADIN
+lˈuːf > lˈuf	Loss of vowel length
+lˈuf		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
 	>Ladin: */mjˈel/ - /mjˈɛl/ <miel> [-0.2]
@@ -1645,25 +1665,6 @@ STAGE 4: GALLO-RHAETIAN
 lˈɔŋɡ > lˈɔŋk	Final obstruent devoicing
 lˈɔŋk		Final form
 
-"WOLF": /ɫˈʊpʊ̃ː/ <lupum>
-	>Ladin: */lˈof/ - /lˈowf/ <louf> [-0.2]
-ɫˈʊpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈʊpʊ̃ː > lˈʊpʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-lˈʊpʊ̃ː > lˈʊpʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈʊpʊ > lˈopo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-lˈopo > lˈobo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-lˈobo > lˈoːbo	Lengthening of vowels in stressed, open syllables
-lˈoːbo > lˈoːb	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-lˈoːb > lˈoːv	/b/ > /v/ postvocalically
-lˈoːv > lˈoːf	Final obstruent devoicing
-STAGE 5: LADIN
-lˈoːf > lˈof	Loss of vowel length
-lˈof		Final form
-
 "EAT": /manduːkˈaːrɛ/ <mandūcāre>
 	>Ladin: */manʒˈɛr/ - /manʥˈe/ <mangé> [-0.43]
 manduːkˈaːrɛ		Etymon
@@ -1980,23 +1981,6 @@ wˈojt > wˈujt	/o, ɔ/ raise to /u, o/ before palatals
 STAGE 4: LADIN
 wˈujt > wˈɛt	/wo, wu/ > /wɛ/
 wˈɛt		Final form
-
-"WORK": /ˈɔpɛrãː/ <operam>
-	>Ladin: */wˈɛvra/ - /ˈɔpra/ <opra> [-0.5]
-ˈɔpɛrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɔpɛrãː > ˈɔpɛrã	Loss of vowel length distinctions
-ˈɔpɛrã > ˈɔpɛra	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ˈɔpɛra > ˈɔbɛra	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-ˈɔbɛra > ˈɔbra	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-ˈɔbra > wˈobra	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
-STAGE 4: GALLO-RHAETIAN
-wˈobra > wˈovra	/b/ > /v/ postvocalically
-STAGE 5: LADIN
-wˈovra > wˈɛvra	/wo, wu/ > /wɛ/
-wˈɛvra		Final form
 
 "PEACE": /pˈaːkɛ̃ː/ <pācem>
 	>Ladin: */pˈaʣʲ/ - /pˈɛʃ/ <pesc> [-0.6]
@@ -2703,22 +2687,6 @@ tˈu > tˈuː	Lengthening of vowels in stressed, open syllables
 STAGE 3: LADIN
 tˈuː > tˈu	Loss of vowel length
 tˈu		Final form
-
-"BEAR": /ˈʊrsʊ̃ː/ <ursum>
-	>Ladin: */ˈowrs/ - /lˈors/ <*lors> [-0.4]
-ˈʊrsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ˈʊrsʊ > ˈorso	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-ˈorso > ˈors	Loss of final unstressed vowels except /a/
-STAGE 4: RHAETO-ROMANCE
-ˈors > ˈoːrs	Stressed vowels lengthened before /r/ in closed syllables
-STAGE 5: LADIN
-ˈoːrs > ˈors	Loss of vowel length
-ˈors > ˈowrs	Stressed /o/ > /ow/ before /r/
-ˈowrs		Final form
 
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
 	>Ladin: */vɛnˈir/ - /ɲˈi/ <gnì> [-0.67]

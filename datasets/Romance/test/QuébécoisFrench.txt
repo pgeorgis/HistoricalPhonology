@@ -1,6 +1,6 @@
-Québécois French: 24.9% [82/329]
+Québécois French: 25.9% [82/317]
 Average 10.7 innovations
-Average similarity of predicted forms to etyma: 65.41%
+Average similarity of predicted forms to etyma: 66.28%
 
 Québécois French phones: 22 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ɡ, ɥ, ɲ, ʁ, ʃ, ʒ, ʣ, ʦ
@@ -30,6 +30,18 @@ STAGE 8: MODERN FRENCH
 arʒilə > aʁʒilə	/r/ > /ʁ/
 aʁʒilə > aʁʒil	Elision of final /ə/ except after illicit consonant clusters
 aʁʒil		Final form
+
+"HORN": /kˈɔrna/ <*corna>
+	>Québécois French: */kɔʁn/ - /kɑɔ̯ʁn/ <corne> [-0.33]
+kˈɔrna		Etymon
+STAGE 1: OLD FRENCH
+kˈɔrna > kˈɔrnə	Unstressed /a/ > /ə/
+STAGE 2: MIDDLE FRENCH
+kˈɔrnə > kɔrnə	Loss of distinctive stress
+STAGE 3: MODERN FRENCH
+kɔrnə > kɔʁnə	/r/ > /ʁ/
+kɔʁnə > kɔʁn	Elision of final /ə/ except after illicit consonant clusters
+kɔʁn		Final form
 
 "I": /ˈɛɔ/ <*eo>
 	>Québécois French: */ʒə/ - /ʒœ/ <je> [-0.5]
@@ -264,6 +276,27 @@ eːtwalə > eːtwal	Elision of final /ə/ except after illicit consonant cluster
 eːtwal > etwal	Loss of long vowels except /ɛː/
 etwal		Final form
 
+"BULL": /tˈau̯rˈɛlʲlʲʊ̃ː/ <*taurellum>
+	>Québécois French: */tɔʁl/ - /toʊ̯ʁoʊ̯/ <taureau> [-0.75]
+tˈau̯rˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈau̯rˈɛlʲlʲʊ̃ː > tˈau̯rˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+tˈau̯rˈɛllʊ̃ː > tˈau̯rˈɛllʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+tˈau̯rˈɛllʊ > tˈau̯rˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+tˈau̯rˈɛllo > tˈawrˈɛllo	/au̯/ > /aw/
+tˈawrˈɛllo > tˈawrˈllo	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+tˈawrˈllo > tˈawrˈll	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL-ARPITAN
+tˈawrˈll > tˈɔrˈll	/aw/ > /ɔ/
+tˈɔrˈll > tˈɔrˈl	De-geminate consonants
+STAGE 5: MIDDLE FRENCH
+tˈɔrˈl > tɔrl	Loss of distinctive stress
+STAGE 6: MODERN FRENCH
+tɔrl > tɔʁl	/r/ > /ʁ/
+tɔʁl		Final form
+
 "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
 	>Québécois French: */vwazɛ̃/ - /vwɛzẽɪ̯̃/ <voisin> [-0.56]
 weːkˈiːnʊ̃ː		Etymon
@@ -333,29 +366,6 @@ STAGE 9: MODERN FRENCH
 vɛrɡɔɲə > vɛʁɡɔɲə	/r/ > /ʁ/
 vɛʁɡɔɲə > vɛʁɡɔɲ	Elision of final /ə/ except after illicit consonant clusters
 vɛʁɡɔɲ		Final form
-
-"FLIGHT": /wˈɔɫʊ̃ː/ <*volum>
-	>Québécois French: */vu/ - /vɔl/ <*vol> [-0.67]
-wˈɔɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɔɫʊ̃ː > βˈɔɫʊ̃ː	Pre-vocalic /w/ > /β/
-βˈɔɫʊ̃ː > βˈɔlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βˈɔlʊ̃ː > βˈɔlʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɔlʊ > vˈɔlʊ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-vˈɔlʊ > vˈɔlo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 4: GALLO-ROMANCE
-vˈɔlo > vˈɔːlo	Lengthening of vowels in stressed, open syllables
-vˈɔːlo > vˈɔːl	Loss of final unstressed vowels except /a/
-STAGE 5: OÏL-ARPITAN
-vˈɔːl > vˈɔl	Loss of Gallo-Romance vowel length
-STAGE 6: LATE OLD FRENCH
-vˈɔl > vˈɔw	/l/ > /ɫ/ > /w/ in syllable coda
-vˈɔw > vˈu	/ɔw/ > /u/
-STAGE 7: MIDDLE FRENCH
-vˈu > vu	Loss of distinctive stress
-vu		Final form
 
 "NEEDLE": /akˈuːkʊɫãː/ <acūculam>
 	>Québécois French: */aɡɥi/ - /æɛ̯ɡɥɪj/ <aiguille> [-0.71]
@@ -765,35 +775,6 @@ STAGE 5: MIDDLE FRENCH
 STAGE 6: MODERN FRENCH
 ɔr > ɔʁ	/r/ > /ʁ/
 ɔʁ		Final form
-
-"AUTUMN": /au̯tˈʊmnʊ̃ː/ <autumnum>
-	>Québécois French: */ɔtɔm/ - /oʊ̯tɔn/ <*automne> [-0.67]
-au̯tˈʊmnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-au̯tˈʊmnʊ̃ː > au̯tˈʊmnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-au̯tˈʊmnʊ > au̯tˈomno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-au̯tˈomno > awtˈomno	/au̯/ > /aw/
-STAGE 3: GALLO-ROMANCE
-awtˈomno > awtˈomn	Loss of final unstressed vowels except /a/
-awtˈomn > awtˈomne	Resolve word-final clusters by inserting /e/
-STAGE 4: GALLO-RHAETIAN
-awtˈomne > awtˈomme	Nasal assimilation: /mn/ > /mm/
-STAGE 5: OÏL-ARPITAN
-awtˈomme > ɔtˈomme	/aw/ > /ɔ/
-ɔtˈomme > ɔtˈõmme	Vowel nasalization
-ɔtˈõmme > ɔtˈõme	De-geminate consonants
-STAGE 6: OLD FRENCH
-ɔtˈõme > ɔtˈõmə	Unstressed /e/ > /ə/
-STAGE 7: LATE OLD FRENCH
-ɔtˈõmə > ɔtˈũmə	/o/ > /u/
-STAGE 8: MIDDLE FRENCH
-ɔtˈũmə > ɔtˈɔ̃mə	/ũ/ > /õ/ > /ɔ̃/
-ɔtˈɔ̃mə > ɔtˈɔmə	Denasalization of nasal vowels in open syllables
-ɔtˈɔmə > ɔtɔmə	Loss of distinctive stress
-STAGE 9: MODERN FRENCH
-ɔtɔmə > ɔtɔm	Elision of final /ə/ except after illicit consonant clusters
-ɔtɔm		Final form
 
 "GOOSE": /ˈawɪkãː/ <avicam>
 	>Québécois French: */wa/ - /wɛ/ <oie> [-0.5]
@@ -1503,30 +1484,6 @@ STAGE 10: EARLY MODERN FRENCH
 swɛte > swate	/wɛ/ > /wa/
 swate		Final form
 
-"KEY": /klˈaːwɛ̃ː/ <clāvem>
-	>Québécois French: */klaf/ - /kle/ <*clé> [-0.5]
-klˈaːwɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
-klˈaːβɛ̃ː > klˈaβɛ̃	Loss of vowel length distinctions
-klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-WESTERN ROMANCE
-kʎˈaβɛ > kʎˈavɛ	/β/ > /v/
-STAGE 4: GALLO-ROMANCE
-kʎˈavɛ > kʎˈaːvɛ	Lengthening of vowels in stressed, open syllables
-kʎˈaːvɛ > kʎˈaːv	Loss of final unstressed vowels except /a/
-STAGE 5: GALLO-RHAETIAN
-kʎˈaːv > kʎˈaːf	Final obstruent devoicing
-STAGE 6: OÏL-ARPITAN
-kʎˈaːf > kʎˈaf	Loss of Gallo-Romance vowel length
-STAGE 7: OLD FRENCH
-kʎˈaf > klˈaf	/ʎ/ > /l/ after /p, k, ɡ, f/
-STAGE 8: MIDDLE FRENCH
-klˈaf > klaf	Loss of distinctive stress
-klaf		Final form
-
 "TAIL": /kˈoːdãː/ <cōdam>
 	>Québécois French: */ku/ - /køʏ̯/ <queue> [-0.75]
 kˈoːdãː		Etymon
@@ -1624,21 +1581,6 @@ kˈœr > kœr	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 kœr > kœʁ	/r/ > /ʁ/
 kœʁ		Final form
-
-"HORN": /kˈɔrnuː/ <cornū>
-	>Québécois French: */kɔʁ/ - /kɑɔ̯ʁn/ <corne> [-0.5]
-kˈɔrnuː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔrnuː > kˈɔrnu	Loss of vowel length distinctions
-STAGE 2: GALLO-ROMANCE
-kˈɔrnu > kˈɔrn	Loss of final unstressed vowels except /a/
-STAGE 3: LATE OLD FRENCH
-kˈɔrn > kˈɔr	Word final /rm, rn/ > /r/
-STAGE 4: MIDDLE FRENCH
-kˈɔr > kɔr	Loss of distinctive stress
-STAGE 5: MODERN FRENCH
-kɔr > kɔʁ	/r/ > /ʁ/
-kɔʁ		Final form
 
 "BODY": /kˈɔrpʊs/ <corpus>
 	>Québécois French: */kɔʁ/ - /kɑɔ̯ʁ/ <corps> [-0.4]
@@ -2571,33 +2513,6 @@ STAGE 8: MODERN METROPOLITAN FRENCH
 ʒã > ʒɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
 ʒɑ̃		Final form
 
-"NICE": /ɡɛntˈiːlɛ̃ː/ <gentīlem>
-	>Québécois French: */ʒə̃ti/ - /ʒãʦi/ <*gentil> [-0.4]
-ɡɛntˈiːlɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡɛntˈiːlɛ̃ː > ɡɛntˈilɛ̃	Loss of vowel length distinctions
-ɡɛntˈilɛ̃ > ɡɛntˈilɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-ɡɛntˈilɛ > ɡʲɛntˈilɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-ɡʲɛntˈilɛ > jɛntˈilɛ	Palatalization: /gj~ɡʲ/ > /j/
-STAGE 3: GALLO-ROMANCE
-jɛntˈilɛ > jɛntˈiːlɛ	Lengthening of vowels in stressed, open syllables
-jɛntˈiːlɛ > jɛntˈiːl	Loss of final unstressed vowels except /a/
-jɛntˈiːl > ʤɛntˈiːl	Palatal fortition: /j/ > /ʝ/ > /ʤ/
-STAGE 4: OÏL-ARPITAN
-ʤɛntˈiːl > ʤɛntˈil	Loss of Gallo-Romance vowel length
-ʤɛntˈil > ʤɛ̃ntˈil	Vowel nasalization
-STAGE 5: OLD FRENCH
-ʤɛ̃ntˈil > ʤə̃ntˈil	Unstressed /e/ > /ə/
-STAGE 6: LATE OLD FRENCH
-ʤə̃ntˈil > ʤə̃ntˈiw	/l/ > /ɫ/ > /w/ in syllable coda
-ʤə̃ntˈiw > ʤə̃ntˈi	/w/ deleted after high vowels
-ʤə̃ntˈi > ʒə̃ntˈi	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
-STAGE 7: MIDDLE FRENCH
-ʒə̃ntˈi > ʒə̃nti	Loss of distinctive stress
-ʒə̃nti > ʒə̃ti	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-ʒə̃ti		Final form
-
 "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
 	>Québécois French: */ʒənu/ - /ʒœnu/ <genou> [-0.25]
 ɡɛnˈʊkʊɫʊ̃ː		Etymon
@@ -2813,34 +2728,6 @@ STAGE 7: MODERN FRENCH
 ivɛr > ivɛʁ	/r/ > /ʁ/
 ivɛʁ		Final form
 
-"SPAIN": /hɪspˈaːniãː/ <Hispāniam>
-	>Québécois French: */epaɲ/ - /ɛspaɲ/ <*Espagne> [-0.4]
-hɪspˈaːniãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-hɪspˈaːniãː > hɪspˈaniã	Loss of vowel length distinctions
-hɪspˈaniã > ɪspˈaniã	/h/ > ø
-ɪspˈaniã > ɪspˈanjã	Diphthongization: /IV, EV/ > /jV/
-ɪspˈanjã > ɪspˈaɲã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-ɪspˈaɲã > ɪspˈaɲa	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ɪspˈaɲa > espˈaɲa	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ROMANCE
-espˈaɲa > espˈaːɲa	Lengthening of vowels in stressed, open syllables
-STAGE 4: OÏL-ARPITAN
-espˈaːɲa > espˈaɲa	Loss of Gallo-Romance vowel length
-espˈaɲa > espˈãɲa	Vowel nasalization
-espˈãɲa > ehpˈãɲa	Pre-consonantal /s, z/ debuccalize to /h/
-ehpˈãɲa > eːpˈãɲa	Loss of pre-consonantal /h/, lengthens preceding vowel
-STAGE 5: OLD FRENCH
-eːpˈãɲa > eːpˈãɲə	Unstressed /a/ > /ə/
-STAGE 6: MIDDLE FRENCH
-eːpˈãɲə > eːpˈaɲə	Denasalization of nasal vowels in open syllables
-eːpˈaɲə > eːpaɲə	Loss of distinctive stress
-STAGE 7: MODERN FRENCH
-eːpaɲə > eːpaɲ	Elision of final /ə/ except after illicit consonant clusters
-eːpaɲ > epaɲ	Loss of long vowels except /ɛː/
-epaɲ		Final form
-
 "HE": /ˈɪlʲlʲɛ/ <ille>
 	>Québécois French: */o/ - /ɪl/ <il> [-1.0]
 ˈɪlʲlʲɛ		Etymon
@@ -3031,30 +2918,6 @@ lˈɛt > lɛt	Loss of distinctive stress
 STAGE 7: EARLY MODERN FRENCH
 lɛt > lɛ	Deletion of most final consonants
 lɛ		Final form
-
-"LAKE": /lˈakʊ̃ː/ <lacum>
-	>Québécois French: */le/ - /lak/ <*lac> [-0.67]
-lˈakʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈakʊ̃ː > lˈakʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈakʊ > lˈako	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-lˈako > lˈaɡo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-lˈaɡo > lˈaːɡo	Lengthening of vowels in stressed, open syllables
-lˈaːɡo > lˈaːɡ	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-lˈaːɡ > lˈaːk	Final obstruent devoicing
-lˈaːk > lˈaːc	Final /k/ > /c/
-STAGE 5: OÏL-ARPITAN
-lˈaːc > lˈaːx	Lenition of final postvocalic coronal stops: /t, c/ > /θ, x, ç/
-lˈaːx > lˈax	Loss of Gallo-Romance vowel length
-STAGE 6: OLD FRENCH
-lˈax > lˈa	Loss of velar fricatives /ɣ, x, ç/
-lˈa > lˈe	Stressed /a/ > /e/ in open syllables not followed by a palatal
-STAGE 7: MIDDLE FRENCH
-lˈe > le	Loss of distinctive stress
-le		Final form
 
 "WOOL": /ɫˈaːnãː/ <lānam>
 	>Québécois French: */lɛn/ - /læɛ̯n/ <laine> [-0.4]
@@ -3250,7 +3113,7 @@ lɔ̃ŋ > lɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 lɔ̃		Final form
 
 "FIGHT": /ɫˈuːktãː/ <lūctam>
-	>Québécois French: */lɥit/ - /lʏt/ <*lutte> [-0.5]
+	>Québécois French: */lɥit/ - /lʏt/ <lutte> [-0.5]
 ɫˈuːktãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːktãː > ɫˈuktã	Loss of vowel length distinctions
@@ -3293,32 +3156,6 @@ lˈynə > lynə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 lynə > lyn	Elision of final /ə/ except after illicit consonant clusters
 lyn		Final form
-
-"WOLF": /ɫˈʊpʊ̃ː/ <lupum>
-	>Québécois French: */lœf/ - /lu/ <*loup> [-0.67]
-ɫˈʊpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈʊpʊ̃ː > lˈʊpʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-lˈʊpʊ̃ː > lˈʊpʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈʊpʊ > lˈopo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-lˈopo > lˈobo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-lˈobo > lˈoːbo	Lengthening of vowels in stressed, open syllables
-lˈoːbo > lˈoːb	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-lˈoːb > lˈoːv	/b/ > /v/ postvocalically
-lˈoːv > lˈoːf	Final obstruent devoicing
-STAGE 5: OÏL-ARPITAN
-lˈoːf > lˈof	Loss of Gallo-Romance vowel length
-lˈof > lˈowf	Diphthongization of /e, o/ > /ej, ow/ in words ending in a single consonant
-STAGE 6: OLD FRENCH
-lˈowf > lˈewf	Diphthong shifts: /ej, ow, wo/ > /oj, ew, we/
-STAGE 7: LATE OLD FRENCH
-lˈewf > lˈœf	/ew, we/ > /œ/
-STAGE 8: MIDDLE FRENCH
-lˈœf > lœf	Loss of distinctive stress
-lœf		Final form
 
 "KILL": /maktˈaːrɛ/ <mactāre>
 	>Québécois French: */mɛte/ - /mate/ <mater> [-0.25]
@@ -3864,34 +3701,8 @@ nwɛs > nwas	/wɛ/ > /wa/
 nwas > nwa	Deletion of most final consonants
 nwa		Final form
 
-"DARK": /opskˈuːrʊ̃ː/ <obscūrum>
-	>Québécois French: */ekyʁ/ - /ɔpskyʁ/ <*obscur> [-0.5]
-opskˈuːrʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-opskˈuːrʊ̃ː > opskˈurʊ̃ː	Loss of vowel length distinctions
-opskˈurʊ̃ː > opskˈurʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-opskˈurʊ > opskˈuro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-opskˈuro > oskˈuro	Simplification of consonant clusters: C1C2C3 > C2C3, C1C2 > C2C2
-oskˈuro > eskˈuro	Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/
-STAGE 3: GALLO-ROMANCE
-eskˈuro > eskˈuːro	Lengthening of vowels in stressed, open syllables
-eskˈuːro > eskˈuːr	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL-ARPITAN
-eskˈuːr > eskˈur	Loss of Gallo-Romance vowel length
-eskˈur > ehkˈur	Pre-consonantal /s, z/ debuccalize to /h/
-ehkˈur > eːkˈur	Loss of pre-consonantal /h/, lengthens preceding vowel
-STAGE 5: OLD FRENCH
-eːkˈur > eːkˈyr	/u/ > /y/
-STAGE 6: MIDDLE FRENCH
-eːkˈyr > eːkyr	Loss of distinctive stress
-STAGE 7: MODERN FRENCH
-eːkyr > eːkyʁ	/r/ > /ʁ/
-eːkyʁ > ekyʁ	Loss of long vowels except /ɛː/
-ekyʁ		Final form
-
 "KILL": /ɔkkˈiːdɛrɛ/ <occīdere>
-	>Québécois French: */wasiʁ/ - /ɔksiʁ/ <*occire> [-0.4]
+	>Québécois French: */wasiʁ/ - /ɔksiʁ/ <occire> [-0.4]
 ɔkkˈiːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔkkˈiːdɛrɛ > ɔkkˈidɛrɛ	Loss of vowel length distinctions
@@ -5006,35 +4817,6 @@ STAGE 9: MODERN FRENCH
 rɔdɔ̃ > ʁɔdɔ̃	/r/ > /ʁ/
 ʁɔdɔ̃		Final form
 
-"CENTURY": /sˈae̯kʊɫʊ̃ː/ <saeculum>
-	>Québécois French: */sjɛj/ - /sjɛkl/ <*siècle> [-0.4]
-sˈae̯kʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈae̯kʊɫʊ̃ː > sˈɛːkʊɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-sˈɛːkʊɫʊ̃ː > sˈɛkʊɫʊ̃ː	Loss of vowel length distinctions
-sˈɛkʊɫʊ̃ː > sˈɛkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-sˈɛkʊlʊ̃ː > sˈɛklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-sˈɛklʊ̃ː > sˈɛklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-sˈɛklʊ > sˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: WESTERN ROMANCE
-sˈɛkʎʊ > sˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-sˈɛkʎo > sˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-sˈɛjʎo > sˈɛʎo	Palatalization: /jl, jn/ > /ʎ, ɲ/
-STAGE 4: GALLO-ROMANCE
-sˈɛʎo > sˈɛːʎo	Lengthening of vowels in stressed, open syllables
-sˈɛːʎo > sjˈeːʎo	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
-sjˈeːʎo > sjˈeːʎ	Loss of final unstressed vowels except /a/
-STAGE 5: OÏL-ARPITAN
-sjˈeːʎ > sjˈeʎ	Loss of Gallo-Romance vowel length
-STAGE 6: LATE OLD FRENCH
-sjˈeʎ > sjˈɛʎ	/e/ > /ɛ/ in certain closed syllables
-STAGE 7: MIDDLE FRENCH
-sjˈɛʎ > sjɛʎ	Loss of distinctive stress
-STAGE 8: MODERN FRENCH
-sjɛʎ > sjɛj	Merger of /ʎ/ with /j/
-sjɛj		Final form
-
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Québécois French: */sal/ - /sɛl/ <sel> [-0.33]
 sˈaɫɛ̃ː		Etymon
@@ -5414,62 +5196,6 @@ eːpinə > eːpin	Elision of final /ə/ except after illicit consonant clusters
 eːpin > epin	Loss of long vowels except /ɛː/
 epin		Final form
 
-"STATE": /stˈatʊ̃ː/ <statum>
-	>Québécois French: */ete/ - /etɑ/ <*état> [-0.33]
-stˈatʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-stˈatʊ̃ː > stˈatʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-stˈatʊ > stˈato	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-stˈato > stˈado	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-stˈado > estˈado	Word-initial vowel epenthesis /sC/ > /esC/
-STAGE 3: GALLO-ROMANCE
-estˈado > estˈaːdo	Lengthening of vowels in stressed, open syllables
-estˈaːdo > estˈaːd	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-estˈaːd > estˈaːt	Final obstruent devoicing
-STAGE 5: OÏL-ARPITAN
-estˈaːt > estˈaːθ	Lenition of final postvocalic coronal stops: /t, c/ > /θ, x, ç/
-estˈaːθ > estˈaθ	Loss of Gallo-Romance vowel length
-estˈaθ > ehtˈaθ	Pre-consonantal /s, z/ debuccalize to /h/
-ehtˈaθ > eːtˈaθ	Loss of pre-consonantal /h/, lengthens preceding vowel
-STAGE 6: OLD FRENCH
-eːtˈaθ > eːtˈa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
-eːtˈa > eːtˈe	Stressed /a/ > /e/ in open syllables not followed by a palatal
-STAGE 7: MIDDLE FRENCH
-eːtˈe > eːte	Loss of distinctive stress
-STAGE 8: MODERN FRENCH
-eːte > ete	Loss of long vowels except /ɛː/
-ete		Final form
-
-"STUDY": /stˈʊdiʊ̃ː/ <studium>
-	>Québécois French: */etwa/ - /eʦʏd/ <*étude> [-0.75]
-stˈʊdiʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-stˈʊdiʊ̃ː > stˈʊdjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-stˈʊdjʊ̃ː > stˈʊdʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-stˈʊdʲʊ̃ː > stˈʊdʲʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-stˈʊdʲʊ > stˈodʲo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-stˈodʲo > stˈojo	Palatalization: /dj~dʲ/ > /ʝ~j/
-stˈojo > estˈojo	Word-initial vowel epenthesis /sC/ > /esC/
-STAGE 3: GALLO-ROMANCE
-estˈojo > estˈoːjo	Lengthening of vowels in stressed, open syllables
-estˈoːjo > estˈoːj	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL-ARPITAN
-estˈoːj > estˈoj	Loss of Gallo-Romance vowel length
-estˈoj > ehtˈoj	Pre-consonantal /s, z/ debuccalize to /h/
-ehtˈoj > eːtˈoj	Loss of pre-consonantal /h/, lengthens preceding vowel
-STAGE 5: LATE OLD FRENCH
-eːtˈoj > eːtwˈɛ	/oj, ɔj/ > /wɛ/
-STAGE 6: MIDDLE FRENCH
-eːtwˈɛ > eːtwɛ	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-eːtwɛ > eːtwa	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-eːtwa > etwa	Loss of long vowels except /ɛː/
-etwa		Final form
-
 "ABOVE": /sˈʊpɛr/ <super>
 	>Québécois French: */suvʁ/ - /syʁ/ <sur> [-0.5]
 sˈʊpɛr		Etymon
@@ -5493,24 +5219,6 @@ STAGE 8: MODERN FRENCH
 suvrə > suvʁə	/r/ > /ʁ/
 suvʁə > suvʁ	Elision of final /ə/ except after illicit consonant clusters
 suvʁ		Final form
-
-"BULL": /tˈau̯rʊ̃ː/ <taurum>
-	>Québécois French: */tɔʁ/ - /toʊ̯ʁoʊ̯/ <*taureau> [-0.75]
-tˈau̯rʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-tˈau̯rʊ̃ː > tˈau̯rʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-tˈau̯rʊ > tˈau̯ro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-tˈau̯ro > tˈawro	/au̯/ > /aw/
-STAGE 3: GALLO-ROMANCE
-tˈawro > tˈawr	Loss of final unstressed vowels except /a/
-STAGE 4: OÏL-ARPITAN
-tˈawr > tˈɔr	/aw/ > /ɔ/
-STAGE 5: MIDDLE FRENCH
-tˈɔr > tɔr	Loss of distinctive stress
-STAGE 6: MODERN FRENCH
-tɔr > tɔʁ	/r/ > /ʁ/
-tɔʁ		Final form
 
 "TIME": /tˈɛmpʊs/ <tempus>
 	>Québécois French: */tɑ̃/ - /tã/ <temps> [-0.33]
@@ -5624,37 +5332,6 @@ tˈyər > tyər	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 tyər > tyəʁ	/r/ > /ʁ/
 tyəʁ		Final form
-
-"NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
-	>Québécois French: */ɔ̃bli/ - /nɒ̃ʊ̯̃bʁɪl/ <*nombril> [-0.8]
-ʊmbɪlʲˈiːkʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ʊmbɪlʲˈiːkʊ̃ː > ʊmbɪlʲˈikʊ̃ː	Loss of vowel length distinctions
-ʊmbɪlʲˈikʊ̃ː > ʊmbɪlˈikʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-ʊmbɪlˈikʊ̃ː > ʊmbɪlˈikʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ʊmbɪlˈikʊ > ombelˈiko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-ombelˈiko > ombelˈiɡo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-ombelˈiɡo > omblˈiɡo	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: GALLO-ROMANCE
-omblˈiɡo > omblˈiːɡo	Lengthening of vowels in stressed, open syllables
-omblˈiːɡo > omblˈiːɡ	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-RHAETIAN
-omblˈiːɡ > omblˈiːk	Final obstruent devoicing
-omblˈiːk > omblˈiːc	Final /k/ > /c/
-STAGE 5: OÏL-ARPITAN
-omblˈiːc > omblˈiːç	Lenition of final postvocalic coronal stops: /t, c/ > /θ, x, ç/
-omblˈiːç > omblˈiç	Loss of Gallo-Romance vowel length
-omblˈiç > õmblˈiç	Vowel nasalization
-STAGE 6: OLD FRENCH
-õmblˈiç > õmblˈi	Loss of velar fricatives /ɣ, x, ç/
-STAGE 7: LATE OLD FRENCH
-õmblˈi > ũmblˈi	/o/ > /u/
-STAGE 8: MIDDLE FRENCH
-ũmblˈi > ɔ̃mblˈi	/ũ/ > /õ/ > /ɔ̃/
-ɔ̃mblˈi > ɔ̃mbli	Loss of distinctive stress
-ɔ̃mbli > ɔ̃bli	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-ɔ̃bli		Final form
 
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
 	>Québécois French: */ɔ̃ɡl/ - /ɒ̃ʊ̯̃ɡl/ <ongle> [-0.57]

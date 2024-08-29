@@ -1,6 +1,6 @@
-Western Lombard: 39.2% [96/245]
+Western Lombard: 39.8% [97/244]
 Average 6.4 innovations
-Average similarity of predicted forms to etyma: 80.56%
+Average similarity of predicted forms to etyma: 80.79%
 
 Western Lombard phones: 21 consonants, 32 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ɡ, ɲ, ʃ, ʋ, ʤ, ʦ, ʧ
@@ -1078,22 +1078,6 @@ STAGE 3: GALLO-ROMANCE
 frˈujto > frˈujt	Loss of final unstressed vowels except /a/
 frˈujt		Final form
 
-"YELLOW": /ɡˈaɫbɪnʊ̃ː/ <galbinum>
-	>Western Lombard: */ɡˈaln/ - /ʤˈaːlt/ <giald> [-0.5]
-ɡˈaɫbɪnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡˈaɫbɪnʊ̃ː > ɡˈalbɪnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-ɡˈalbɪnʊ̃ː > ɡˈalbɪnʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-ɡˈalbɪnʊ > ɡˈalbeno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-ɡˈalbeno > ɡˈalbno	Loss of intertonic (unstressed, word medial) vowels except /a/
-ɡˈalbno > ɡˈalnno	Nasal assimilation: /gn, nn, mb, bn/ > /ɲɲ, mm, nn/
-STAGE 3: GALLO-ROMANCE
-ɡˈalnno > ɡˈalnn	Loss of final unstressed vowels except /a/
-STAGE 4: LOMBARD-PIEDMONTESE
-ɡˈalnn > ɡˈaln	Degemination of consonants
-ɡˈaln		Final form
-
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Western Lombard: */ʤˈɛ̃ːdre/ - /ʤˈɛner/ <gèner> [-0.5]
 ɡˈɛnɛrʊ̃ː		Etymon
@@ -1386,25 +1370,6 @@ lˈyʒ > lˈyz	/ʒ/ > /z/
 STAGE 7: LOMBARD
 lˈyz > lˈys	Final obstruent devoicing
 lˈys		Final form
-
-"WOLF": /ɫˈʊpʊ̃ː/ <lupum>
-	>Western Lombard: */lˈof/ - /lˈyf/ <luf> [-0.25]
-ɫˈʊpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈʊpʊ̃ː > lˈʊpʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-lˈʊpʊ̃ː > lˈʊpʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-lˈʊpʊ > lˈopo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-lˈopo > lˈobo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 3: GALLO-ROMANCE
-lˈobo > lˈoːbo	Lengthening of vowels in stressed, open syllables
-lˈoːbo > lˈoːb	Loss of final unstressed vowels except /a/
-STAGE 4: GALLO-ITALIC
-lˈoːb > lˈoːv	/b/ > /v/ postvocalically
-lˈoːv > lˈov	Loss of vowel length
-STAGE 5: LOMBARD
-lˈov > lˈof	Final obstruent devoicing
-lˈof		Final form
 
 "KILL": /maktˈaːrɛ/ <mactāre>
 	>Western Lombard: */majtˈa/ - /maʦˈa/ <mazà> [-0.33]
@@ -2619,6 +2584,27 @@ bryzʲˈar > bryzˈar	Loss of remaining palatalization
 STAGE 7: LOMBARD
 bryzˈar > bryzˈa	Loss of final /r/
 bryzˈa		Final form
+
+"WOLF": /ɫˈuːpʊ̃ː/ <*lūpum>
+	>Western Lombard: /lˈyf/ <luf> (12 changes)
+ɫˈuːpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːpʊ̃ː > ɫˈupʊ̃ː	Loss of vowel length distinctions
+ɫˈupʊ̃ː > lˈupʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+lˈupʊ̃ː > lˈupʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈupʊ > lˈupo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+lˈupo > lˈubo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+lˈubo > lˈuːbo	Lengthening of vowels in stressed, open syllables
+lˈuːbo > lˈuːb	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+lˈuːb > lˈuːv	/b/ > /v/ postvocalically
+lˈuːv > lˈyːv	/u/ fronted to /y/
+lˈyːv > lˈyv	Loss of vowel length
+STAGE 5: LOMBARD
+lˈyv > lˈyf	Final obstruent devoicing
+lˈyf		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
 	>Western Lombard: /mˈel/ <mél> (7 changes)

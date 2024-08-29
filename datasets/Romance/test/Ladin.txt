@@ -1,10 +1,35 @@
 Ladin: 38.1% [107/281]
 Average 5.6 innovations
-Average similarity of predicted forms to etyma: 76.29%
+Average similarity of predicted forms to etyma: 76.48%
 
 Ladin phones: 25 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʒ, ʤ, ʥ, ʦ, ʧ, ʨ
 Vowels: a, e, i, o, u, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
+
+"EQUAL": /ae̯kʷalʲˈiːwʊ̃/ <*aequalīvum>
+	>Ladin: */ɛɡalˈif/ - /valˈif/ <valif> [-0.29]
+ae̯kʷalʲˈiːwʊ̃		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ae̯kʷalʲˈiːwʊ̃ > ɛːkʷalʲˈiːwʊ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+ɛːkʷalʲˈiːwʊ̃ > ɛːkʷalʲˈiːβʊ̃	Pre-vocalic /w/ > /β/
+ɛːkʷalʲˈiːβʊ̃ > ɛkʷalʲˈiβʊ̃	Loss of vowel length distinctions
+ɛkʷalʲˈiβʊ̃ > ɛkʷalˈiβʊ̃	Neutralization of /ɫ, lʲ/ > /l/
+ɛkʷalˈiβʊ̃ > ɛkʷalˈiβʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɛkʷalˈiβʊ > ɛkʷalˈivʊ	/β/ > /v/
+ɛkʷalˈivʊ > ɛkwalˈivʊ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
+STAGE 3: WESTERN ROMANCE
+ɛkwalˈivʊ > ɛkwalˈivo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+ɛkwalˈivo > ɛɡwalˈivo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+ɛɡwalˈivo > ɛɡwalˈiːvo	Lengthening of vowels in stressed, open syllables
+ɛɡwalˈiːvo > ɛɡwalˈiːv	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-RHAETIAN
+ɛɡwalˈiːv > ɛɡwalˈiːf	Final obstruent devoicing
+STAGE 6: LADIN
+ɛɡwalˈiːf > ɛɡwalˈif	Loss of vowel length
+ɛɡwalˈif > ɛɡalˈif	/kw, ɡw/ > /k, ɡ/
+ɛɡalˈif		Final form
 
 "BURN": /brʊsiˈaːrɛ/ <*brusiāre>
 	>Ladin: */brozʲˈɛr/ - /bruʒˈe/ <brujé> [-0.62]
@@ -269,25 +294,6 @@ aʤudˈaːr > aʤudˈar	Loss of vowel length
 aʤudˈar > aʤudˈɛr	Stressed /a/ > /ɛ/ before velar/palatal in closed syllable
 aʤudˈɛr > aʒudˈɛr	/ʤ/ > /ʒ/
 aʒudˈɛr		Final form
-
-"EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
-	>Ladin: */ɛɡˈal/ - /valˈif/ <valif> [-0.83]
-ae̯kʷˈaːlɛ̃		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-ɛːkʷˈaːlɛ̃ > ɛkʷˈalɛ̃	Loss of vowel length distinctions
-ɛkʷˈalɛ̃ > ɛkʷˈalɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
-STAGE 3: WESTERN ROMANCE
-ɛkwˈalɛ > ɛɡwˈalɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 4: GALLO-ROMANCE
-ɛɡwˈalɛ > ɛɡwˈaːlɛ	Lengthening of vowels in stressed, open syllables
-ɛɡwˈaːlɛ > ɛɡwˈaːl	Loss of final unstressed vowels except /a/
-STAGE 5: LADIN
-ɛɡwˈaːl > ɛɡwˈal	Loss of vowel length
-ɛɡwˈal > ɛɡˈal	/kw, ɡw/ > /k, ɡ/
-ɛɡˈal		Final form
 
 "SUMMER": /ae̯stˈaːtɛ̃ː/ <aestātem>
 	>Ladin: */ɛstˈat/ - /istˈe/ <isté> [-0.5]

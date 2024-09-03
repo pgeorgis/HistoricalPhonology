@@ -1613,6 +1613,12 @@ Occitan = Lect(
     innovations = [Old2ModernOccitan]
 )
 
+Gascon = Lect(
+    name = "Gascon",
+    ancestor = OldOccitan,
+    innovations = [Old2ModernOccitan]
+)
+
 Catalan = Lect(
     name = "Catalan",
     ancestor = OldOccitan,

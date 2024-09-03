@@ -5,12 +5,12 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.a
 from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese 
 from transforms.GalloRomance import (ModernFrench, Quebecois, FrancoProvencal, # OldFrench, MiddleFrench,
-                                     Occitan, Catalan, Valencian,
+                                     Occitan, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
 from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
-from transforms.EasternRomance import Romanian, Aromanian
+from transforms.EasternRomance import Romanian, MeglenoRomanian, Aromanian
 from transforms.Sardinian import Logudorese, Campidanese 
 
 # Mapping of language names/labels from data file to corresponding Lect objects
@@ -18,6 +18,7 @@ lang_functions = {
         'Logudorese':Logudorese,
         'Campidanese':Campidanese,
         'Romanian':Romanian,
+        'Megleno-Romanian':MeglenoRomanian,
         'Aromanian':Aromanian,
         'Dalmatian':Dalmatian,
         'Sicilian':Sicilian,
@@ -38,6 +39,7 @@ lang_functions = {
         'Québécois French':Quebecois,
         'French':ModernFrench,
         'Occitan':Occitan,
+        'Gascon':Gascon,
         'Catalan':Catalan,
         'Valencian':Valencian,
         'Spanish':Spanish,

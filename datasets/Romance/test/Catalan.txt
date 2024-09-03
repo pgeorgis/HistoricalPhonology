@@ -1,10 +1,10 @@
-Catalan: 69.2% [220/318]
+Catalan: 69.1% [221/320]
 Average 7.3 innovations
 Average similarity of predicted forms to etyma: 90.28%
 
-Catalan phones: 26 consonants, 10 vowels
+Catalan phones: 26 consonants, 11 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʧ, β
-Vowels: i, u, ə, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
+Vowels: a, i, u, ə, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
 	>Catalan: */ərʒˈiʎə/ - /ərʒˈilə/ <argila> [-0.14]
@@ -326,6 +326,21 @@ kˈar > kˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, 
 STAGE 5: CATALAN
 kˈar > kˈa	Deletion of certain word-final consonants
 kˈa		Final form
+
+"THING": /kˈau̯sãː/ <causam>
+	>Catalan: */kˈɔzə/ - /kˈɔza/ <cosa> [-0.2]
+kˈau̯sãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈau̯sãː > kˈau̯sã	Loss of vowel length distinctions
+kˈau̯sã > kˈau̯sa	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈau̯sa > kˈau̯za	/s, sʲ/ > /z, zʲ/ intervocalically
+STAGE 3: WESTERN ROMANCE
+kˈau̯za > kˈawza	/au̯/ > /aw/
+STAGE 4: CATALAN
+kˈawza > kˈɔza	/aw/ > /ɔ/
+kˈɔza > kˈɔzə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
+kˈɔzə		Final form
 
 "WAX": /kˈeːrãː/ <cēram>
 	>Catalan: */sˈɛɾə/ - /sˈeɾə/ <cera> [-0.2]
@@ -2702,6 +2717,22 @@ kaʦˈar > kaʦˈa	Deletion of certain word-final consonants
 kaʦˈa > kasˈa	/ʦ/ > /s/ elsewhere
 kasˈa > kəsˈa	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
 kəsˈa		Final form
+
+"HEAD": /kˈapʊ̃ː/ <capum>
+	>Catalan: /kˈap/ <cap> (8 changes)
+kˈapʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈapʊ̃ː > kˈapʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈapʊ > kˈapo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kˈapo > kˈabo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+kˈabo > kˈaːbo	Lengthening of vowels in stressed, open syllables
+kˈaːbo > kˈaːb	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+kˈaːb > kˈab	Loss of Gallo-Romance vowel length
+kˈab > kˈap	Final obstruent devoicing
+kˈap		Final form
 
 "MEAT": /kˈarnɛ̃ː/ <carnem>
 	>Catalan: /kˈarn/ <carn> (5 changes)

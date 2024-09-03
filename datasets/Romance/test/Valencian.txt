@@ -1,6 +1,6 @@
-Valencian: 16.7% [53/318]
-Average 6.2 innovations
-Average similarity of predicted forms to etyma: 71.81%
+Valencian: 16.9% [54/320]
+Average 6.1 innovations
+Average similarity of predicted forms to etyma: 71.86%
 
 Valencian phones: 27 consonants, 14 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɣ, ɫ, ɲ, ɾ, ʃ, ʎ, ʤ, ʧ, β
@@ -1083,6 +1083,21 @@ kaðˈena > kaðˈəna	Chain vowel shift: /e/ > /ə/
 kaðˈəna > kaðˈɛna	Chain vowel shift: stressed /ə/ > /ɛ/
 kaðˈɛna > kəðˈɛnə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
 kəðˈɛnə		Final form
+
+"THING": /kˈau̯sãː/ <causam>
+	>Valencian: */kˈɔzə/ - /kˈɒzɞ/ <cosa> [-0.4]
+kˈau̯sãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈau̯sãː > kˈau̯sã	Loss of vowel length distinctions
+kˈau̯sã > kˈau̯sa	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈau̯sa > kˈau̯za	/s, sʲ/ > /z, zʲ/ intervocalically
+STAGE 3: WESTERN ROMANCE
+kˈau̯za > kˈawza	/au̯/ > /aw/
+STAGE 4: CATALAN
+kˈawza > kˈɔza	/aw/ > /ɔ/
+kˈɔza > kˈɔzə	Unstressed vowel reduction: /a, e, ɛ, o, ɔ/ > /ə, u/
+kˈɔzə		Final form
 
 "HUNDRED": /kˈɛntʊ̃ː/ <centum>
 	>Valencian: */sˈen/ - /sˈent/ <cent> [-0.2]
@@ -5099,6 +5114,22 @@ kˈaːn > kˈan	Loss of Gallo-Romance vowel length
 STAGE 4: CATALAN
 kˈan > kˈa	Deletion of certain word-final consonants
 kˈa		Final form
+
+"HEAD": /kˈapʊ̃ː/ <capum>
+	>Valencian: /kˈap/ <cap> (8 changes)
+kˈapʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈapʊ̃ː > kˈapʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+kˈapʊ > kˈapo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kˈapo > kˈabo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+kˈabo > kˈaːbo	Lengthening of vowels in stressed, open syllables
+kˈaːbo > kˈaːb	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+kˈaːb > kˈab	Loss of Gallo-Romance vowel length
+kˈab > kˈap	Final obstruent devoicing
+kˈap		Final form
 
 "MEAT": /kˈarnɛ̃ː/ <carnem>
 	>Valencian: /kˈarn/ <carn> (5 changes)

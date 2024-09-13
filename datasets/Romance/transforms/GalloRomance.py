@@ -962,6 +962,9 @@ def Oil2OldFrench(word, **kwargs):
     #Unstressed /e/ > /ə/ (except before a palatal or /r/?)
     word.sub_syl('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ]|(r[^ˈaɑeɛəioɔuy]))', 'ə', syl_type='ALL', use_context=True, description='Unstressed /e/ > /ə/')
 
+    return word
+
+def Old2LateOldFrench(word, **kwargs):
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')
 
@@ -1558,7 +1561,7 @@ OldFrench = Lect(
 MiddleFrench = Lect(
     name = "Middle French",
     ancestor = OldFrench,
-    innovations = [Old2MiddleFrench]
+    innovations = [Old2LateOldFrench, Old2MiddleFrench]
 )
 
 ModernFrench = Lect(

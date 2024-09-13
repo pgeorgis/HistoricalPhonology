@@ -1,6 +1,6 @@
-Aromanian: 44.0% [103/234]
+Aromanian: 43.8% [103/235]
 Average 4.0 innovations
-Average similarity of predicted forms to etyma: 81.09%
+Average similarity of predicted forms to etyma: 81.06%
 
 Aromanian phones: 25 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɡ, ɲ, ʃ, ʎ, ʣ, ʤ, ʦ, ʧ
@@ -660,6 +660,20 @@ frˈondʲa > frˈonʤa	Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ
 frˈonʤa > frˈunʤa	Raising of mid vowels before nasals
 frˈunʤa > frˈunʤə	Unstressed non-initial /a/ > /ə/
 frˈunʤə		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Aromanian: */ʤˈer/ - /ʣˈer/ <dzer> [-0.25]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: EASTERN ROMANCE
+ɡˈɛlu > ɡjˈelu	Diphthongization of stressed /ɛ/ > /je/
+ɡjˈelu > ʤˈelu	Velar palatalization before front vowels: /k, ɡ/ > /ʧ, ʤ/
+ʤˈelu > ʤˈeru	Intervocalic /l/ > /r/
+STAGE 3: AROMANIAN
+ʤˈeru > ʤˈer	Syncope of final /u/, except where this would cause a final consonant cluster
+ʤˈer		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Aromanian: */ʤˈiner/ - /ʣˈiniri/ <dziniri> [-0.43]

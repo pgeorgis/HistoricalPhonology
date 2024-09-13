@@ -1,6 +1,6 @@
-Gascon: 38.1% [118/310]
-Average 6.4 innovations
-Average similarity of predicted forms to etyma: 78.29%
+Gascon: 38.2% [120/314]
+Average 6.5 innovations
+Average similarity of predicted forms to etyma: 78.42%
 
 Gascon phones: 26 consonants, 14 vowels
 Consonants: b, d, h, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʦ, β
@@ -895,6 +895,23 @@ STAGE 5: OCCITAN
 kɾˈeʣɾe > kɾˈeʦɾe	/ʣ/ merged with /ʦ/
 kɾˈeʦɾe		Final form
 
+"YELLOW": /krˈɔkʊ̃ː/ <crocum>
+	>Gascon: */kɾˈɔk/ - /ɡɾˈɔk/ <groc> [-0.2]
+krˈɔkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈɔkʊ̃ː > krˈɔkʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+krˈɔkʊ > krˈɔko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+krˈɔko > krˈɔɡo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+krˈɔɡo > krˈɔːɡo	Lengthening of vowels in stressed, open syllables
+krˈɔːɡo > krˈɔːɡ	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+krˈɔːɡ > krˈɔɡ	Loss of Gallo-Romance vowel length
+krˈɔɡ > kɾˈɔɡ	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+kɾˈɔɡ > kɾˈɔk	Final obstruent devoicing
+kɾˈɔk		Final form
+
 "SHORT": /kˈʊrtʊ̃ː/ <curtum>
 	>Gascon: */kˈurt/ - /kˈuɾt/ <cort> [-0.2]
 kˈʊrtʊ̃ː		Etymon
@@ -1386,6 +1403,24 @@ STAGE 2: WESTERN ROMANCE
 STAGE 3: OCCITAN
 ɡˈawja > ɡˈawjɔ	Word-final unstressed /a/ > /ɔ/
 ɡˈawjɔ		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Gascon: */ʒˈɛl/ - /ʒˈɛw/ <gèu> [-0.25]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: GALLO-ROMANCE
+jˈɛlu > jˈɛːlu	Lengthening of vowels in stressed, open syllables
+jˈɛːlu > jˈɛːl	Loss of final unstressed vowels except /a/
+jˈɛːl > ʤˈɛːl	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: OCCITANO-ROMANCE
+ʤˈɛːl > ʤˈɛl	Loss of Gallo-Romance vowel length
+ʤˈɛl > ʒˈɛl	Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset
+ʒˈɛl		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Gascon: */ʒˈɛndɾe/ - /ʒˈendɾe/ <gendre> [-0.14]
@@ -3974,6 +4009,28 @@ STAGE 6: OCCITAN
 sˈeɾa > sˈeɾɔ	Word-final unstressed /a/ > /ɔ/
 sˈeɾɔ		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Gascon: /serkˈa/ <cercar> (12 changes)
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲɪrkˈarɛ > kʲerkˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kʲerkˈarɛ > ʦʲerkˈarɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲerkˈarɛ > ʦʲerkˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ʦʲerkˈaːrɛ > ʦʲerkˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+ʦʲerkˈaːr > ʦʲerkˈar	Loss of Gallo-Romance vowel length
+ʦʲerkˈar > ʦerkˈar	Loss of remaining palatalization
+ʦerkˈar > ʦerkˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 6: OCCITAN
+ʦerkˈar > serkˈar	/ʦ/ > /s/ in syllable onset
+serkˈar > serkˈa	Deletion of certain word-final consonants
+serkˈa		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Gascon: /siwtˈat/ <ciutat> (12 changes)
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -4015,6 +4072,26 @@ klamˈar > klamˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or afte
 STAGE 5: OCCITAN
 klamˈar > klamˈa	Deletion of certain word-final consonants
 klamˈa		Final form
+
+"KEY": /klˈaːwɛ̃ː/ <clāvem>
+	>Gascon: /klˈaw/ <clau> (10 changes)
+klˈaːwɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
+klˈaːβɛ̃ː > klˈaβɛ̃	Loss of vowel length distinctions
+klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ > /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+kʎˈaβɛ > kʎˈavɛ	/β/ > /v/
+STAGE 4: GALLO-ROMANCE
+kʎˈavɛ > kʎˈaːvɛ	Lengthening of vowels in stressed, open syllables
+kʎˈaːvɛ > kʎˈaːv	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+kʎˈaːv > kʎˈav	Loss of Gallo-Romance vowel length
+kʎˈav > klˈav	/ʎ/ > /l/ after /p, k, ɡ, f/
+klˈav > klˈaw	Word-final /v/ > /w/
+klˈaw		Final form
 
 "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
 	>Gascon: /kulˈu/ <color> (10 changes)

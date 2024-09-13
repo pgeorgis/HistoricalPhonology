@@ -1,6 +1,6 @@
-Franco-Provençal: 20.2% [58/287]
+Franco-Provençal: 20.1% [58/288]
 Average 8.0 innovations
-Average similarity of predicted forms to etyma: 67.97%
+Average similarity of predicted forms to etyma: 67.98%
 
 Franco-Provençal phones: 22 consonants, 30 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ð, ɡ, ɲ, ʁ, ʃ, ʎ, ʒ, ʦ
@@ -1079,6 +1079,33 @@ sˈãdre > sˈɑ̃dre	/ã/ > /ɑ̃/
 sˈɑ̃dre > sˈɑ̃dʁe	/r/ > /ʁ/
 sˈɑ̃dʁe		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Franco-Provençal: */seʁʃjˈe/ - /ʃɛʁʃjˈe/ <çhèrçhiér> [-0.29]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲɪrkˈarɛ > kʲerkˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kʲerkˈarɛ > ʦʲerkˈarɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲerkˈarɛ > ʦʲerkˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ʦʲerkˈaːrɛ > ʦʲerkˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-RHAETIAN
+ʦʲerkˈaːr > ʦʲercˈaːr	Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa, ja/
+STAGE 6: OÏL-ARPITAN
+ʦʲercˈaːr > ʦʲerʧˈaːr	Palatal spirantization: /c, ɟ/ > /ʧ, ʤ/
+ʦʲerʧˈaːr > ʦʲerʧjˈɛːr	Bartsch's law: /Cʲaː/ > /Cʲjæː/ > /Cʲjɛː/
+ʦʲerʧjˈɛːr > ʦerʧjˈɛːr	Loss of remaining palatalization
+ʦerʧjˈɛːr > ʦerʧjˈɛr	Loss of Gallo-Romance vowel length
+STAGE 7: FRANCO-PROVENÇAL
+ʦerʧjˈɛr > ʦerʧjˈɛ	Postvocalic final /r/ deleted
+ʦerʧjˈɛ > serʃjˈɛ	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s, z, ʃ, ʒ/
+serʃjˈɛ > serʃjˈe	Reversal of /e/ and /ɛ/
+serʃjˈe > seʁʃjˈe	/r/ > /ʁ/
+seʁʃjˈe		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Franco-Provençal: */setˈaː/ - /sitˈaː/ <citât> [-0.17]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -1460,6 +1487,19 @@ draɡˈõn > draɡˈõ	Loss of nasal consonants after nasalized vowels: /ṼN/
 draɡˈõ > dʁaɡˈõ	/r/ > /ʁ/
 dʁaɡˈõ		Final form
 
+"TWO (F)": /dˈuaːs/ <duās>
+	>Franco-Provençal: */dˈua/ - /dˈuʃ/ <doux> [-0.25]
+dˈuaːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈuaːs > dˈuas	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dˈuas > dˈuːas	Lengthening of vowels in stressed, open syllables
+STAGE 3: OÏL-ARPITAN
+dˈuːas > dˈuas	Loss of Gallo-Romance vowel length
+STAGE 4: FRANCO-PROVENÇAL
+dˈuas > dˈua	Loss of many final consonants
+dˈua		Final form
+
 "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
 	>Franco-Provençal: */dˈol/ - /dˈows/ <dóuz> [-0.4]
 dˈʊɫkɛ̃ː		Etymon
@@ -1502,20 +1542,6 @@ dˈɔdzʲe > dˈodzʲe	/o, ɔ/ raise to /u, o/ before palatals
 STAGE 5: OÏL-ARPITAN
 dˈodzʲe > dˈodze	Loss of remaining palatalization
 dˈodze		Final form
-
-"TWO (M)": /dˈuoːs/ <duōs>
-	>Franco-Provençal: */dˈu/ - /dˈuʃ/ <doux> [-0.25]
-dˈuoːs		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈuoːs > dˈuos	Loss of vowel length distinctions
-STAGE 2: GALLO-ROMANCE
-dˈuos > dˈuːos	Lengthening of vowels in stressed, open syllables
-dˈuːos > dˈuːs	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL-ARPITAN
-dˈuːs > dˈus	Loss of Gallo-Romance vowel length
-STAGE 4: FRANCO-PROVENÇAL
-dˈus > dˈu	Loss of many final consonants
-dˈu		Final form
 
 "DO-1SG": /fˈakioː/ <faciō>
 	>Franco-Provençal: */fˈaj/ - /fˈajzo/ <faiso> [-0.33]

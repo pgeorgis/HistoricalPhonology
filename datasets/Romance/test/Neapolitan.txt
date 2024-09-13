@@ -1,6 +1,6 @@
-Neapolitan: 31.9% [87/273]
+Neapolitan: 31.6% [87/275]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 79.53%
+Average similarity of predicted forms to etyma: 79.28%
 
 Neapolitan phones: 24 consonants, 13 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ɾ, ʃ, ʎ, ʤ, ʦ, ʧ
@@ -698,6 +698,24 @@ STAGE 5: NEAPOLITAN
 ʧˈeneɾe > ʧˈenəɾə	Unstressed vowel reduction
 ʧˈenəɾə		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Neapolitan: */ʧərkˈa/ - /ʃeɾkˈa/ <cercà> [-0.5]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+kʲɪrkˈarɛ > ʧɪrkˈarɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 4: SOUTHERN ITALIAN
+ʧɪrkˈarɛ > ʧɪrkˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: NEAPOLITAN
+ʧɪrkˈare > ʧerkˈare	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
+ʧerkˈare > ʧerkˈaɾe	/r/ > /ɾ/ intervocalically
+ʧerkˈaɾe > ʧərkˈaɾə	Unstressed vowel reduction
+ʧərkˈaɾə > ʧərkˈa	Final /ˈVɾə/ > /ˈV/ in verbs
+ʧərkˈa		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Neapolitan: */ʧiwtˈatə/ - /ʃitˈa/ <cità> [-0.5]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -1159,6 +1177,19 @@ STAGE 5: NEAPOLITAN
 ʤelˈaɾe > ʤəlˈaɾə	Unstressed vowel reduction
 ʤəlˈaɾə > ʤəlˈa	Final /ˈVɾə/ > /ˈV/ in verbs
 ʤəlˈa		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Neapolitan: */ʤˈɛlu/ - /jˈelə/ <jélo> [-0.6]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: ITALO-DALMATIAN
+jˈɛlu > ʤˈɛlu	Word-initial /j/ > /ʤ/
+ʤˈɛlu		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Neapolitan: */ʤˈɛnəɾə/ - /jˈenəɾə/ <jénero> [-0.29]

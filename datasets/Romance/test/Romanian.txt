@@ -1,6 +1,6 @@
-Romanian: 54.4% [142/261]
+Romanian: 54.0% [142/263]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 85.02%
+Average similarity of predicted forms to etyma: 84.99%
 
 Romanian phones: 26 consonants, 17 vowels
 Consonants: b, d, f, j, k, kʲ, l, m, n, nʲ, p, r, s, t, v, w, z, ŋ, ɡ, ʃ, ʒ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
@@ -250,6 +250,17 @@ kerjˈesja > ʧerjˈesja	Velar palatalization before front vowels: /k, ɡ/ > /ʧ
 ʧerjˈeʃə > ʧerˈeʃə	/rj/ > /r/
 ʧerˈeʃə > ʧere̯ˈaʃə	Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable
 ʧere̯ˈaʃə		Final form
+
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Romanian: */ʧarkˈare/ - /ʧerkˈare/ <cercare> [-0.12]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+kɪrkˈarɛ > kerkˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+kerkˈare > ʧerkˈare	Velar palatalization before front vowels: /k, ɡ/ > /ʧ, ʤ/
+ʧerkˈare > ʧarkˈare	/er/ > /ar/ in closed syllables
+ʧarkˈare		Final form
 
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Romanian: */ʧiwtˈate/ - /ʧetˈate/ <cetate> [-0.25]
@@ -546,6 +557,21 @@ STAGE 2: EASTERN ROMANCE
 STAGE 3: ROMANIAN
 ɡˈalbinu > ɡˈalbin	Loss of final /u/
 ɡˈalbin		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Romanian: */ʒˈer/ - /ʤˈer/ <ger> [-0.25]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: EASTERN ROMANCE
+ɡˈɛlu > ɡjˈelu	Diphthongization of stressed /ɛ/ > /je/
+ɡjˈelu > ʤˈelu	Velar palatalization before front vowels: /k, ɡ/ > /ʧ, ʤ/
+ʤˈelu > ʤˈeru	Intervocalic /l/ > /r/
+STAGE 3: ROMANIAN
+ʤˈeru > ʒˈeru	Spirantization: /ʣ, ʤ/ > /z, ʒ/
+ʒˈeru > ʒˈer	Loss of final /u/
+ʒˈer		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Romanian: */ʤˈiner/ - /ʤˈinere/ <ginere> [-0.14]

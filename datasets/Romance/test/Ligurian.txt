@@ -1,6 +1,6 @@
-Ligurian: 39.7% [123/310]
+Ligurian: 39.4% [123/312]
 Average 6.9 innovations
-Average similarity of predicted forms to etyma: 81.17%
+Average similarity of predicted forms to etyma: 81.12%
 
 Ligurian phones: 23 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɥ, ɲ, ʃ, ʒ, ʤ, ʧ
@@ -725,6 +725,27 @@ sˈeŋdre > sˈeːŋde	/r/ deletes in word-medial syllable onsets
 sˈeːŋde > sˈeŋde	Vowels shortened before /ŋ/
 sˈeŋde		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Ligurian: */seːkˈaː/ - /serkˈaː/ <çercâ> [-0.14]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲɪrkˈarɛ > kʲerkˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kʲerkˈarɛ > ʦʲerkˈarɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲerkˈarɛ > ʦʲerkˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ʦʲerkˈaːrɛ > ʦʲerkˈaːr	Ligurian: final vowels lost after /n, l, r/
+STAGE 5: GALLO-ITALIC
+ʦʲerkˈaːr > ʦʲerkˈar	Loss of vowel length
+STAGE 6: LIGURIAN
+ʦʲerkˈar > serkˈar	Spirantization: /ʤ, ʦʲ/ > /z, s/
+serkˈar > serkˈaːr	Short stressed vowels lengthen before single consonants 
+serkˈaːr > seːkˈaː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+seːkˈaː		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Ligurian: */siwtˈɛː/ - /sitˈɛː/ <çittæ> [-0.14]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -1224,6 +1245,26 @@ fˈuːmo > fˈyːmo	/u/ fronted to /y/
 fˈyːmo > fˈyːmu	Unstressed /o/ raised to /u/
 fˈyːmu > fˈymu	Loss of vowel length
 fˈymu		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Ligurian: */zˈɛː/ - /zˈeːu/ <zeo> [-0.4]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: GALLO-ROMANCE
+jˈɛlu > jˈɛːlu	Lengthening of vowels in stressed, open syllables
+jˈɛːlu > jˈɛːl	Ligurian: final vowels lost after /n, l, r/
+jˈɛːl > ʤˈɛːl	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: GALLO-ITALIC
+ʤˈɛːl > ʤˈɛl	Loss of vowel length
+STAGE 5: LIGURIAN
+ʤˈɛl > zˈɛl	Spirantization: /ʤ, ʦʲ/ > /z, s/
+zˈɛl > zˈɛː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+zˈɛː		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Ligurian: */zˈɛŋdu/ - /zˈenju/ <zéneo> [-0.5]

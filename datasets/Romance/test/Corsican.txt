@@ -1,6 +1,6 @@
-Corsican: 42.2% [133/315]
+Corsican: 42.0% [133/317]
 Average 3.2 innovations
-Average similarity of predicted forms to etyma: 82.64%
+Average similarity of predicted forms to etyma: 82.5%
 
 Corsican phones: 27 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʃ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ
@@ -484,6 +484,20 @@ STAGE 4: CORSICAN
 ʧˈinɛrɛ > ʧˈinere	Unstressed /ɛ, ɔ/ > /e, o/
 ʧˈinere		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Corsican: */ʧerkˈare/ - /ʧirkˈa/ <circà> [-0.38]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+kʲɪrkˈarɛ > ʧɪrkˈarɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+ʧɪrkˈarɛ > ʧerkˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+ʧerkˈarɛ > ʧerkˈare	Unstressed /ɛ, ɔ/ > /e, o/
+ʧerkˈare		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Corsican: */ʧiwtˈate/ - /ʧitˈa/ <cità> [-0.38]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -852,6 +866,19 @@ jɛlˈarɛ > ʤɛlˈarɛ	Word-initial /j/ > /ʤ/
 STAGE 4: CORSICAN
 ʤɛlˈarɛ > ʤelˈare	Unstressed /ɛ, ɔ/ > /e, o/
 ʤelˈare		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Corsican: */ʤˈɛlu/ - /ɟˈelu/ <ghjelu> [-0.4]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: ITALO-DALMATIAN
+jˈɛlu > ʤˈɛlu	Word-initial /j/ > /ʤ/
+ʤˈɛlu		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Corsican: */ʤˈɛneru/ - /ɟˈenaru/ <ghjenaru> [-0.43]

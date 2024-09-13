@@ -1,6 +1,6 @@
-Eastern Lombard: 25.5% [77/302]
+Eastern Lombard: 25.5% [78/306]
 Average 6.0 innovations
-Average similarity of predicted forms to etyma: 71.86%
+Average similarity of predicted forms to etyma: 71.79%
 
 Eastern Lombard phones: 20 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ŋ, ɡ, ɲ, ʋ, ʤ, ʧ
@@ -904,6 +904,26 @@ STAGE 5: LOMBARD
 ʧˈendre > ʧˈẽːdre	Western Lombard: development of nasal vowels in closed syllables
 ʧˈẽːdre		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Eastern Lombard: */ʧerkˈa/ - /sirkˈa/ <sircà> [-0.33]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+kʲɪrkˈarɛ > kʲerkˈarɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+kʲerkˈarɛ > ʦʲerkˈarɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+ʦʲerkˈarɛ > ʦʲerkˈaːrɛ	Lengthening of vowels in stressed, open syllables
+ʦʲerkˈaːrɛ > ʦʲerkˈaːr	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-ITALIC
+ʦʲerkˈaːr > ʦʲerkˈar	Loss of vowel length
+STAGE 6: LOMBARD
+ʦʲerkˈar > ʧerkˈar	/ʦʲ/ > /ʧ/
+ʧerkˈar > ʧerkˈa	Loss of final /r/
+ʧerkˈa		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Eastern Lombard: */ʧiwtˈa/ - /sitˈa/ <sità> [-0.33]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -1308,6 +1328,29 @@ ejsvulˈar > ejsvulˈa	Loss of final /r/
 ejsvulˈa > ejsʋulˈa	/v/ > /ʋ/
 ejsʋulˈa		Final form
 
+"DO-1SG": /fˈakioː/ <faciō>
+	>Eastern Lombard: */fˈas/ - /fˈe/ <fe> [-0.5]
+fˈakioː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈakioː > fˈakio	Loss of vowel length distinctions
+fˈakio > fˈakjo	Diphthongization: /IV, EV/ > /jV/
+STAGE 2: ITALO-WESTERN ROMANCE
+fˈakjo > fˈakʲjo	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+fˈakʲjo > fˈaʦʲo	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+fˈaʦʲo > fˈaːʦʲo	Lengthening of vowels in stressed, open syllables
+fˈaːʦʲo > fˈaːʣʲo	/ʦ/ > /ʣ/ intervocalically
+fˈaːʣʲo > fˈaːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 5: GALLO-ITALIC
+fˈaːʣʲ > fˈaːʒ	Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/
+fˈaːʒ > fˈaʒ	Loss of vowel length
+STAGE 6: LOMBARD-PIEDMONTESE
+fˈaʒ > fˈaz	/ʒ/ > /z/
+STAGE 7: LOMBARD
+fˈaz > fˈas	Final obstruent devoicing
+fˈas		Final form
+
 "DO": /fˈarɛ/ <fare>
 	>Eastern Lombard: */fˈar/ - /fˈa/ <fà> [-0.25]
 fˈarɛ		Etymon
@@ -1539,6 +1582,23 @@ STAGE 4: GALLO-ITALIC
 STAGE 5: LOMBARD
 ʤelˈar > ʤelˈa	Loss of final /r/
 ʤelˈa		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Eastern Lombard: */ʤˈɛl/ - /zˈel/ <zél> [-0.5]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: GALLO-ROMANCE
+jˈɛlu > jˈɛːlu	Lengthening of vowels in stressed, open syllables
+jˈɛːlu > jˈɛːl	Loss of final unstressed vowels except /a/
+jˈɛːl > ʤˈɛːl	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: GALLO-ITALIC
+ʤˈɛːl > ʤˈɛl	Loss of vowel length
+ʤˈɛl		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Eastern Lombard: */ʤˈɛ̃ːdre/ - /zˈɛnder~zˈɛner/ <zènder~zèner> [-0.62]
@@ -1927,7 +1987,7 @@ lˈeʤ > lˈeʧ	Final obstruent devoicing
 lˈeʧ		Final form
 
 "READ": /ɫˈɛɡɛrɛ/ <legere>
-	>Eastern Lombard: */lˈejr/ - /lˈɛs~lezˈi/ <lès~lesì> [-0.6]
+	>Eastern Lombard: */lˈejr/ - /lˈɛs/ <lès> [-0.6]
 ɫˈɛɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛɡɛrɛ > lˈɛɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -2240,7 +2300,7 @@ mˈeʤ > mˈeʧ	Final obstruent devoicing
 mˈeʧ		Final form
 
 "BETTER": /mɛlʲiˈoːrɛ̃ː/ <meliōrem>
-	>Eastern Lombard: */meʤˈu/ - /miˈur/ <mïùr> [-0.6]
+	>Eastern Lombard: */meʤˈu/ - /mjˈur/ <mïùr> [-0.6]
 mɛlʲiˈoːrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɛlʲiˈoːrɛ̃ː > mɛlʲiˈorɛ̃	Loss of vowel length distinctions
@@ -5052,6 +5112,18 @@ sˈaɫsãː > sˈaɫsã	Loss of vowel length distinctions
 sˈaɫsã > sˈalsã	Neutralization of /ɫ, lʲ/ > /l/
 sˈalsã > sˈalsa	Loss of vowel nasalization
 sˈalsa		Final form
+
+"HEALTHY (F)": /sˈaːnãː/ <sānam>
+	>Eastern Lombard: /sˈana/ <sana> (4 changes)
+sˈaːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaːnãː > sˈanã	Loss of vowel length distinctions
+sˈanã > sˈana	Loss of vowel nasalization
+STAGE 2: GALLO-ROMANCE
+sˈana > sˈaːna	Lengthening of vowels in stressed, open syllables
+STAGE 3: GALLO-ITALIC
+sˈaːna > sˈana	Loss of vowel length
+sˈana		Final form
 
 "SEVEN": /sˈɛptɛ̃/ <septem>
 	>Eastern Lombard: /sˈɛt/ <sèt> (4 changes)

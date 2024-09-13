@@ -1,4 +1,4 @@
-Sicilian: 47.4% [136/287]
+Sicilian: 47.1% [136/289]
 Average 3.8 innovations
 Average similarity of predicted forms to etyma: 83.99%
 
@@ -495,6 +495,23 @@ STAGE 5: SICILIAN
 ɕˈinire > ɕˈinirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 ɕˈinirɪ		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Sicilian: */ɕirkˈarɪ/ - /ɕirkˈaɾɪ/ <cercare> [-0.12]
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+kɪrkˈarɛ > kʲɪrkˈarɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+kʲɪrkˈarɛ > ʧɪrkˈarɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 4: SOUTHERN ITALIAN
+ʧɪrkˈarɛ > ʧɪrkˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SICILIAN
+ʧɪrkˈare > ʧirkˈare	/ɪ, ʊ/ > /i, u/
+ʧirkˈare > ɕirkˈare	Spirantization: /ʧ/ > /ɕ/
+ɕirkˈare > ɕirkˈarɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+ɕirkˈarɪ		Final form
+
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
 	>Sicilian: */ɕiwtˈatɪ/ - /ɕitˈa/ <cità> [-0.38]
 kiːwɪtˈaːtɛ̃ː		Etymon
@@ -791,6 +808,22 @@ frˈijɪdʊ > frˈedʊ	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
 STAGE 4: SOUTHERN ITALIAN
 frˈedʊ > frˈeɾʊ	Rhotacism: single intervocalic /d/ > /ɾ/
 frˈeɾʊ		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Sicilian: */jˈɛlʊ/ - /jˈelʊ/ <jelu> [-0.2]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡˈɛlu > ɡʲˈɛlu	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲˈɛlu > jˈɛlu	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: ITALO-DALMATIAN
+jˈɛlu > ʤˈɛlu	Word-initial /j/ > /ʤ/
+STAGE 4: SICILIAN
+ʤˈɛlu > jˈɛlu	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
+jˈɛlu > jˈɛlʊ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+jˈɛlʊ		Final form
 
 "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
 	>Sicilian: */jˈɛnirʊ/ - /jˈɛnnɪɾʊ/ <jènniru> [-0.38]

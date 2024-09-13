@@ -1,6 +1,6 @@
-Logudorese: 68.2% [176/258]
-Average 3.5 innovations
-Average similarity of predicted forms to etyma: 90.53%
+Logudorese: 66.7% [178/267]
+Average 3.4 innovations
+Average similarity of predicted forms to etyma: 90.16%
 
 Logudorese phones: 25 consonants, 14 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɖ, ɡ, ɣ, ɲ, ʃ, ʣ, ʦ, β
@@ -144,6 +144,19 @@ bˈoβe > bˈobe	Betacism: /β~v/ merged with /b/
 bˈobe > bˈoβe	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
 bˈoβe		Final form
 
+"HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
+	>Logudorese: */kaβˈaɖɖu/ - /kˈaɖɖu/ <cadhu> [-0.25]
+kabˈalʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kabˈallʊ̃ː > kabˈallʊ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+kabˈallʊ > kabˈallu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+kabˈallu > kaβˈallu	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
+kaβˈallu > kaβˈaɭɭu	/ll/ > /ɭɭ/
+kaβˈaɭɭu > kaβˈaɖɖu	/ɭɭ/ > /ɖɖ/
+kaβˈaɖɖu		Final form
+
 "HUNT": /kaptiˈaːrɛ/ <captiāre>
 	>Logudorese: */kapʦˈare/ - /kassˈare/ <cassare> [-0.25]
 kaptiˈaːrɛ		Etymon
@@ -222,6 +235,17 @@ STAGE 2: SARDINIAN
 krˈedɛrɛ > krˈedere	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 krˈedere > krˈeðere	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
 krˈeðere		Final form
+
+"YELLOW": /krˈɔkʊ̃ː/ <crocum>
+	>Logudorese: */krˈoɣu/ - /ɡrˈoɣu/ <grogu> [-0.17]
+krˈɔkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈɔkʊ̃ː > krˈɔkʊ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+krˈɔkʊ > krˈoku	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+krˈoku > krˈoɡu	Intervocalic lenition of voiceless stops /p, t, k/ > /b, d, ɡ/
+krˈoɡu > krˈoɣu	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
+krˈoɣu		Final form
 
 "SHORT": /kˈʊrtʊ̃ː/ <curtum>
 	>Logudorese: */kˈurtu/ - /kˈurʦu/ <curtzu> [-0.17]
@@ -313,6 +337,28 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: SARDINIAN
 ɡɛlˈarɛ > ɡelˈare	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 ɡelˈare		Final form
+
+"ICE": /ɡˈɛɫuː/ <gelū>
+	>Logudorese: */ɡˈelu/ - /bˈelu/ <belu> [-0.2]
+ɡˈɛɫuː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
+ɡˈɛɫu > ɡˈɛlu	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: SARDINIAN
+ɡˈɛlu > ɡˈelu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+ɡˈelu		Final form
+
+"KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
+	>Logudorese: */ɡenˈukru/ - /benˈukru/ <benucru> [-0.12]
+ɡɛnˈʊkʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+ɡɛnˈʊkʊlʊ̃ː > ɡɛnˈʊklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+ɡɛnˈʊklʊ̃ː > ɡɛnˈʊklʊ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+ɡɛnˈʊklʊ > ɡenˈuklu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+ɡenˈuklu > ɡenˈukru	Cʎ > Cj
+ɡenˈukru		Final form
 
 "BIG": /ɡrˈandɛ̃ː/ <grandem>
 	>Logudorese: */ɡrˈande/ - /ɡrˈanɖe/ <grandhe> [-0.14]
@@ -428,7 +474,7 @@ lˈebore > lˈeβore	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð,
 lˈeβore		Final form
 
 "CARRY": /ɫɛwˈaːrɛ/ <levāre>
-	>Logudorese: */leβˈare/ - /leˈare/ <leare> [-0.14]
+	>Logudorese: */leβˈare/ - /leˈae/ <leàe> [-0.29]
 ɫɛwˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
@@ -540,6 +586,16 @@ STAGE 2: SARDINIAN
 nˈɛbla > nˈebla	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 nˈebla		Final form
 
+"SNOW (VERB)": /nɪwɪkˈaːrɛ/ <nivicāre>
+	>Logudorese: */niwkˈare/ - /niˈae/ <niàe> [-0.38]
+nɪwɪkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nɪwɪkˈaːrɛ > nɪwkˈaːrɛ	Intertonic vowel deleted between glide and obstruent
+nɪwkˈaːrɛ > nɪwkˈarɛ	Loss of vowel length distinctions
+STAGE 2: SARDINIAN
+nɪwkˈarɛ > niwkˈare	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+niwkˈare		Final form
+
 "NAME": /nˈoːmɛ̃ː/ <nōmen>
 	>Logudorese: */nˈome/ - /nˈomene/ <nomene> [-0.29]
 nˈoːmɛ̃ː		Etymon
@@ -643,6 +699,17 @@ prˈeta > prˈeda	Intervocalic lenition of voiceless stops /p, t, k/ > /b, d, ɡ
 prˈeda > prˈeða	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
 prˈeða		Final form
 
+"PLAGUE": /plˈaːɡãː/ <plāgam>
+	>Logudorese: */prˈaɣa/ - /prˈae/ <prae> [-0.33]
+plˈaːɡãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+plˈaːɡãː > plˈaɡã	Loss of vowel length distinctions
+plˈaɡã > plˈaɡa	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+plˈaɡa > prˈaɡa	Cʎ > Cj
+prˈaɡa > prˈaɣa	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
+prˈaɣa		Final form
+
 "PUT": /pˈoːnɛrɛ/ <pōnere>
 	>Logudorese: */pˈonere/ - /pˈonnere/ <pònnere> [-0.12]
 pˈoːnɛrɛ		Etymon
@@ -663,6 +730,19 @@ potˈere > pˈoterĕ	Final vowel shortens or is deleted in /V_i r V_i/ sequence
 pˈoterĕ > pˈoderĕ	Intervocalic lenition of voiceless stops /p, t, k/ > /b, d, ɡ/
 pˈoderĕ > pˈoðerĕ	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
 pˈoðerĕ		Final form
+
+"BIRD": /pʊlʲlʲˈoːnɛ̃ː/ <pulliōnem>
+	>Logudorese: */puɖɖˈone/ - /puʣˈone/ <puzone> [-0.25]
+pʊlʲlʲˈoːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pʊlʲlʲˈoːnɛ̃ː > pʊlʲlʲˈonɛ̃	Loss of vowel length distinctions
+pʊlʲlʲˈonɛ̃ > pʊllˈonɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+pʊllˈonɛ̃ > pʊllˈonɛ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+pʊllˈonɛ > pullˈone	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+pullˈone > puɭɭˈone	/ll/ > /ɭɭ/
+puɭɭˈone > puɖɖˈone	/ɭɭ/ > /ɖɖ/
+puɖɖˈone		Final form
 
 "WHO": /kʷˈiː/ <quī>
 	>Logudorese: */bˈi/ - /kˈie/ <chíe> [-0.5]
@@ -1087,6 +1167,16 @@ STAGE 2: SARDINIAN
 ˈaŋɡɛlʊ > ˈaŋɡelu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 ˈaŋɡelu		Final form
 
+"SOUL": /ˈanɪmãː/ <animam>
+	>Logudorese: /ˈanima/ <ànima> (3 changes)
+ˈanɪmãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈanɪmãː > ˈanɪmã	Loss of vowel length distinctions
+ˈanɪmã > ˈanɪma	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+ˈanɪma > ˈanima	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+ˈanima		Final form
+
 "YEAR": /ˈannʊ̃ː/ <annum>
 	>Logudorese: /ˈannu/ <annu> (3 changes)
 ˈannʊ̃ː		Etymon
@@ -1220,19 +1310,6 @@ bˈʊkka > bˈukka	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 bˈukka > bˈuka	De-gemination of voiceless consonants
 bˈuka		Final form
 
-"HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
-	>Logudorese: /kaβˈaɖɖu/ <cabaddu> (7 changes)
-kabˈalʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kabˈallʊ̃ː > kabˈallʊ	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-kabˈallʊ > kabˈallu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
-kabˈallu > kaβˈallu	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
-kaβˈallu > kaβˈaɭɭu	/ll/ > /ɭɭ/
-kaβˈaɭɭu > kaβˈaɖɖu	/ɭɭ/ > /ɖɖ/
-kaβˈaɖɖu		Final form
-
 "SKY": /kˈae̯ɫʊ̃ː/ <caelum>
 	>Logudorese: /kˈelu/ <chelu> (7 changes)
 kˈae̯ɫʊ̃ː		Etymon
@@ -1359,6 +1436,15 @@ STAGE 2: SARDINIAN
 kɛrˈɛsja > kerˈesja	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 kerˈesja		Final form
 
+"SEARCH": /kɪrkˈaːrɛ/ <circāre>
+	>Logudorese: /kirkˈare/ <chircare> (3 changes)
+kɪrkˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
+STAGE 2: SARDINIAN
+kɪrkˈarɛ > kirkˈare	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+kirkˈare		Final form
+
 "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
 	>Logudorese: /kramˈare/ <cramare> (4 changes)
 kɫaːmˈaːrɛ		Etymon
@@ -1392,6 +1478,15 @@ kolˈorɛ̃ > kolˈorɛ	Loss of vowel nasalization
 STAGE 2: SARDINIAN
 kolˈorɛ > kolˈore	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 kolˈore		Final form
+
+"HEAD": /kˈɔŋkʰa/ <concha>
+	>Logudorese: /kˈoŋka/ <conca> (2 changes)
+kˈɔŋkʰa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔŋkʰa > kˈɔŋka	Aspirated stops (borrowed from Greek) merged with unaspirated equivalents
+STAGE 2: SARDINIAN
+kˈɔŋka > kˈoŋka	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+kˈoŋka		Final form
 
 "HORN": /kˈɔrnuː/ <cornū>
 	>Logudorese: /kˈorru/ <corru> (3 changes)
@@ -1502,6 +1597,15 @@ dˈiɡitu > dˈiɡidu	Intervocalic lenition of voiceless stops /p, t, k/ > /b, d
 dˈiɡidu > dˈiɣiðu	Intervocalic lenition of voiced stops /b, d, ɡ/ > /β, ð, ɣ/
 dˈiɣiðu > dˈiðu	/iɣi/ > /iji/ > /i/
 dˈiðu		Final form
+
+"HOUSE": /dˈɔmʊ̃ː/ <domum>
+	>Logudorese: /dˈomu/ <domu> (4 changes)
+dˈɔmʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɔmʊ̃ː > dˈɔmʊ	Loss of vowel nasalization
+STAGE 2: SARDINIAN
+dˈɔmʊ > dˈomu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
+dˈomu		Final form
 
 "SLEEP": /dɔrmˈiːrɛ/ <dormīre>
 	>Logudorese: /dormˈire/ <dormire> (3 changes)
@@ -1795,18 +1899,6 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: SARDINIAN
 ɡˈɛnɛrʊ > ɡˈeneru	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
 ɡˈeneru		Final form
-
-"KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
-	>Logudorese: /ɡenˈukru/ <ghenucru> (7 changes)
-ɡɛnˈʊkʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-ɡɛnˈʊkʊlʊ̃ː > ɡɛnˈʊklʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-ɡɛnˈʊklʊ̃ː > ɡɛnˈʊklʊ	Loss of vowel nasalization
-STAGE 2: SARDINIAN
-ɡɛnˈʊklʊ > ɡenˈuklu	Sardinian vowel shift: /ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
-ɡenˈuklu > ɡenˈukru	Cʎ > Cj
-ɡenˈukru		Final form
 
 "GUMS": /ɡɪŋɡˈiːwãː/ <gingīvam>
 	>Logudorese: /ɡiŋɡˈia/ <ghinghia> (7 changes)

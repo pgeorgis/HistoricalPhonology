@@ -415,42 +415,66 @@ def toDalmatian(word, regions=[], **kwargs):
     # /ɪ, ʊ/ merge with /ɛ, ʊ/
     word.sub("ɪ", "ɛ", description="/ɪ/ merges with /ɛ/", uncertain=True)
     word.sub("ʊ", "o", description="/ʊ/ merges with /o/", uncertain=True)
+    
+    # /au̯/ reanalized as /aw/
+    word.sub('au̯', 'aw')
 
     # /ʎ/ merged with /l/ except intervocalically
     word.sub("ʎ", "l", exception=[rf"[{vowels}]lˈ?[{vowels}]"], description="/ʎ/ merged with /l/ except intervocalically")
     
-    # Stressed /ɛ/ diphthongizes to /je/
-    word.sub("ˈɛ", "jˈe", description="Stressed /ɛ/ diphthongizes to /je/")
-    # Stressed /ɔ/ diphthongizes to /wa/
-    word.sub("ˈɔ", "wˈe", description="Stressed /ɔ/ diphthongizes to /we/")
-    
-    # Stressed /u/ > /oj/
-    word.sub("ˈu(?=[mnɲŋ])", "ˈoj", description="Stressed /u/ > /oj/ before nasals")
-    # Stressed /a/ > /u/ before nasals and /r/
-    word.sub("ˈa(?=[mnɲŋr])", "ˈu", description="Stressed /a/ > /u/ before nasals and /r/")
-    # Stressed /a/ > /wa/ before /l/
-    word.sub("ˈa(?=l)", "wˈa", description="Stressed /a/ > /wa/ before /l/")
-    
-    # Stressed /e/ > /a/
-    word.sub("ˈe", "ˈa", description="Stressed /e/ > /a/")
-
-    # Stressed /o/ diphthongizes to /aw/
-    word.sub("ˈo(?!j)", "ˈaw", description="Stressed /o/ diphthongizes to /aw/")
-    
-    # Stressed /i/ diphthongizes to /aj/
-    word.sub("ˈi", "ˈaj", description="Stressed /i/ diphthongizes to /aj/")
+    # Stressed /ɛ/ diphthongizes to /je/ except after liquids
+    word.sub("(?<![rl])ˈɛ", "jˈe", description="Stressed /ɛ/ diphthongizes to /je/")
+    # Stressed /ɔ/ diphthongizes to /wa/ except before nasals
+    word.sub("ˈɔ(?![mnɲŋ])", "wˈe", description="Stressed /ɔ/ diphthongizes to /we/")
     
     # Unstressed /ɛ, ɔ/ > /e, o/
     word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
     
+    # Loss of final /e/ 
+    word.sub("(?<!ˈ)e$", "", description="Loss of final /e/")
+    
+    # Stressed /u/ > /oj/
+    word.sub("ˈu(?=[mnɲŋ])", "ˈoj", description="Stressed /u/ > /oj/ before nasals")
+    # Stressed /a, ɔ/ > /u/ before nasals and /r/
+    word.sub("ˈ[aɔ](?=[mnɲŋr])", "ˈu", description="Stressed /a, ɔ/ > /u/ before nasals and /r/")
+    # Stressed /a/ > /wa/ before /l/ except following labials
+    word.sub("(?<![bfvw])ˈa(?=l)", "wˈa", description="Stressed /a/ > /wa/ before /l/")
+    # Stressed /e/ > /ej/ before /n/ in open syllables
+    word.sub_syl("ˈe(?=[mnɲŋr].)", "ˈej", 
+                 syl_type="OPEN", use_context=True, 
+                 description="Stressed /a/ > /u/ before nasals and /r/")
+    
+    # Stressed /e, ɛ/ > /a/
+    word.sub("ˈ[eɛ]", "ˈa", description="Stressed /e, ɛ/ > /a/")
+    
+    # /j/ epenthesis before stressed initial vowels
+    word.sub(rf'^(?=ˈ[{vowels}])', 'j', description='/j/ epenthesis before stressed initial vowels')
+
+    # Stressed /o/ diphthongizes to /aw/
+    word.sub("ˈo(?!j)", "ˈaw", description="Stressed /o/ diphthongizes to /aw/")
+
+    # Unstressed /aw/ > /o/ or /u/
+    word.sub('(?<!ˈ)aw', 'o', description='Unstressed /aw/ > /u/', uncertain=True)
+    
+    # Stressed /i/ diphthongizes to /aj/
+    word.sub("ˈi", "ˈaj", description="Stressed /i/ diphthongizes to /aj/")
+    
     # /ʃ/ merges with /s/
     word.sub("ʃ", "s", description="/ʃ/ merges with /s/")
+    
+    # Degemination of consonants
+    word.transform(degeminate, phones=list(consonants), description='Degemination of consonants')
 
-    # Loss of final /o, e/
-    word.sub("(?<!ˈ)[eo]$", "", description="Loss of final /o, e/")
+    # Loss of final /o/ except where it causes illegal final clusters
+    word.sub("(?<!ˈ)o$", "",
+             exception=[rf"[{consonants}][{consonants}][{consonants}]$",
+                        rf"[^{vowels}mnŋlrjw][{consonants}]$"
+                        ],
+             description="Loss of final /o/")
 
-    # Degemination of final consonants
-    word.sub(rf"([{consonants}])\1$", r"\1", description="Degemination of final consonants")
+    
+    # /n/ > /ŋ/ word finally
+    word.sub('n$', 'ŋ', description='/n/ > /ŋ/ word finally')
     
     return word
 

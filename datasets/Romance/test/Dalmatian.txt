@@ -1,13 +1,13 @@
-Dalmatian: 1.5% [3/200]
-Average 2.7 innovations
-Average similarity of predicted forms to etyma: 51.0%
+Dalmatian: 24.5% [49/200]
+Average 5.7 innovations
+Average similarity of predicted forms to etyma: 70.4%
 
 Dalmatian phones: 23 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ʎ, ʣ, ʤ, ʦ, ʧ
 Vowels: a, e, i, o, u, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 "ASH": /kɪnˈɪsia/ <*cinisia>
-	>Dalmatian: */ʧɪnˈɪzja/ - /kanˈajsa/ <canaisa> [-0.62]
+	>Dalmatian: */ʧenjˈazʲa/ - /kanˈajsa/ <canaisa> [-0.56]
 kɪnˈɪsia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɪnˈɪsia > kɪnˈɪsja	Diphthongization: /IV, EV/ > /jV/
@@ -17,16 +17,25 @@ kʲɪnˈɪsja > kʲɪnˈɪsʲa	Palatalization before /j/: /s, z/ > /sʲ, zʲ/
 kʲɪnˈɪsʲa > kʲɪnˈɪzʲa	/s, sʲ/ > /z, zʲ/ intervocalically
 STAGE 3: ITALO-DALMATIAN
 kʲɪnˈɪzʲa > ʧɪnˈɪzʲa	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧɪnˈɪzʲa > ʧɪnˈɪzja	Depalatalization: /Cʲ/ > /Cj, C/
-ʧɪnˈɪzja		Final form
+STAGE 4: DALMATIAN
+ʧɪnˈɪzʲa > ʧɛnˈɛzʲa	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ʧɛnˈɛzʲa > ʧɛnjˈezʲa	Stressed /ɛ/ diphthongizes to /je/
+ʧɛnjˈezʲa > ʧɛnjˈazʲa	Stressed /e/ > /a/
+ʧɛnjˈazʲa > ʧenjˈazʲa	Unstressed /ɛ, ɔ/ > /e, o/
+ʧenjˈazʲa		Final form
 
 "I": /ˈɛɔ/ <*eo>
-	>Dalmatian: */ˈɛɔ/ - /jˈu/ <ju> [-1.0]
+	>Dalmatian: */jˈa/ - /jˈu/ <ju> [-0.33]
 ˈɛɔ		Etymon
-ˈɛɔ		Final form
+STAGE 1: DALMATIAN
+ˈɛɔ > jˈeɔ	Stressed /ɛ/ diphthongizes to /je/
+jˈeɔ > jˈaɔ	Stressed /e/ > /a/
+jˈaɔ > jˈao	Unstressed /ɛ, ɔ/ > /e, o/
+jˈao > jˈa	Loss of final /o, e/
+jˈa		Final form
 
 "WINTER": /ĩːwˈɛrnʊ̃ː/ <*invernum>
-	>Dalmatian: */ivˈɛrnʊ/ - /invjˈarna/ <inviarna> [-0.44]
+	>Dalmatian: */ivjˈarn/ - /invjˈarna/ <inviarna> [-0.22]
 ĩːwˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ĩːwˈɛrnʊ̃ː > ĩːβˈɛrnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -34,51 +43,63 @@ ĩːβˈɛrnʊ̃ː > ĩβˈɛrnʊ̃ː	Loss of vowel length distinctions
 ĩβˈɛrnʊ̃ː > iβˈɛrnʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 iβˈɛrnʊ > ivˈɛrnʊ	/β/ > /v/
-ivˈɛrnʊ		Final form
+STAGE 3: DALMATIAN
+ivˈɛrnʊ > ivˈɛrno	/ʊ/ merges with /o/ [UNCERTAIN]
+ivˈɛrno > ivjˈerno	Stressed /ɛ/ diphthongizes to /je/
+ivjˈerno > ivjˈarno	Stressed /e/ > /a/
+ivjˈarno > ivjˈarn	Loss of final /o, e/
+ivjˈarn		Final form
 
 "HONEY": /mˈɛlɛ̃ː/ <*melem>
-	>Dalmatian: */mˈɛlɛ/ - /mˈil/ <mil> [-0.4]
+	>Dalmatian: */mjˈal/ - /mˈil/ <mil> [-0.4]
 mˈɛlɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛlɛ̃ː > mˈɛlɛ̃	Loss of vowel length distinctions
 mˈɛlɛ̃ > mˈɛlɛ	Loss of vowel nasalization
-mˈɛlɛ		Final form
-
-"SNOW": /nˈɛwɛ̃ː/ <*nevem>
-	>Dalmatian: */nˈɛvɛ/ - /njˈav/ <niav> [-0.6]
-nˈɛwɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈɛwɛ̃ː > nˈɛβɛ̃ː	Pre-vocalic /w/ > /β/
-nˈɛβɛ̃ː > nˈɛβɛ̃	Loss of vowel length distinctions
-nˈɛβɛ̃ > nˈɛβɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-nˈɛβɛ > nˈɛvɛ	/β/ > /v/
-nˈɛvɛ		Final form
+STAGE 2: DALMATIAN
+mˈɛlɛ > mjˈelɛ	Stressed /ɛ/ diphthongizes to /je/
+mjˈelɛ > mjˈalɛ	Stressed /e/ > /a/
+mjˈalɛ > mjˈale	Unstressed /ɛ, ɔ/ > /e, o/
+mjˈale > mjˈal	Loss of final /o, e/
+mjˈal		Final form
 
 "SWIM": /nɔtˈaːrɛ/ <*notāre>
-	>Dalmatian: */nɔtˈarɛ/ - /notwˈɔr/ <notuor> [-0.57]
+	>Dalmatian: */notˈur/ - /notwˈɔr/ <notuor> [-0.29]
 nɔtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɔtˈaːrɛ > nɔtˈarɛ	Loss of vowel length distinctions
-nɔtˈarɛ		Final form
+STAGE 2: DALMATIAN
+nɔtˈarɛ > nɔtˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+nɔtˈurɛ > notˈure	Unstressed /ɛ, ɔ/ > /e, o/
+notˈure > notˈur	Loss of final /o, e/
+notˈur		Final form
 
 "SIT": /sɛdɛntˈaːrɛ/ <*sedentāre>
-	>Dalmatian: */sɛdɛntˈarɛ/ - /sentwˈɔr/ <sentuor> [-0.6]
+	>Dalmatian: */sedentˈur/ - /sentwˈɔr/ <sentuor> [-0.44]
 sɛdɛntˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛdɛntˈaːrɛ > sɛdɛntˈarɛ	Loss of vowel length distinctions
-sɛdɛntˈarɛ		Final form
+STAGE 2: DALMATIAN
+sɛdɛntˈarɛ > sɛdɛntˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+sɛdɛntˈurɛ > sedentˈure	Unstressed /ɛ, ɔ/ > /e, o/
+sedentˈure > sedentˈur	Loss of final /o, e/
+sedentˈur		Final form
 
 "ALL (SG)": /tˈoːttʊ̃ː/ <*tōttum>
-	>Dalmatian: */tˈottʊ/ - /tˈot/ <tot> [-0.33]
+	>Dalmatian: */tˈawt/ - /tˈot/ <tot> [-0.4]
 tˈoːttʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈoːttʊ̃ː > tˈottʊ̃ː	Loss of vowel length distinctions
 tˈottʊ̃ː > tˈottʊ	Loss of vowel nasalization
-tˈottʊ		Final form
+STAGE 2: DALMATIAN
+tˈottʊ > tˈotto	/ʊ/ merges with /o/ [UNCERTAIN]
+tˈotto > tˈawtto	Stressed /o/ diphthongizes to /aw/
+tˈawtto > tˈawtt	Loss of final /o, e/
+tˈawtt > tˈawt	Degemination of final consonants
+tˈawt		Final form
 
 "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
-	>Dalmatian: */veʧˈinʊ/ - /viʧˈajn/ <vičain> [-0.57]
+	>Dalmatian: */veʧˈajn/ - /viʧˈajn/ <vičain> [-0.14]
 weːkˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -89,25 +110,36 @@ STAGE 2: ITALO-WESTERN ROMANCE
 vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 vekʲˈinʊ > veʧˈinʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-veʧˈinʊ		Final form
+STAGE 4: DALMATIAN
+veʧˈinʊ > veʧˈino	/ʊ/ merges with /o/ [UNCERTAIN]
+veʧˈino > veʧˈajno	Stressed /i/ diphthongizes to /aj/
+veʧˈajno > veʧˈajn	Loss of final /o, e/
+veʧˈajn		Final form
 
 "NEEDLE": /ˈakʊ̃ː/ <acum>
-	>Dalmatian: */ˈakʊ/ - /jwˈak/ <juac> [-0.6]
+	>Dalmatian: */ˈak/ - /jwˈak/ <juac> [-0.4]
 ˈakʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈakʊ̃ː > ˈakʊ	Loss of vowel nasalization
-ˈakʊ		Final form
+STAGE 2: DALMATIAN
+ˈakʊ > ˈako	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈako > ˈak	Loss of final /o, e/
+ˈak		Final form
 
 "WHITE": /ˈaɫbʊ̃ː/ <album>
-	>Dalmatian: */ˈalbʊ/ - /jwˈalb/ <jualb> [-0.5]
+	>Dalmatian: */wˈalb/ - /jwˈalb/ <jualb> [-0.17]
 ˈaɫbʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaɫbʊ̃ː > ˈalbʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 ˈalbʊ̃ː > ˈalbʊ	Loss of vowel nasalization
-ˈalbʊ		Final form
+STAGE 2: DALMATIAN
+ˈalbʊ > ˈalbo	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈalbo > wˈalbo	Stressed /a/ > /wa/ before /l/
+wˈalbo > wˈalb	Loss of final /o, e/
+wˈalb		Final form
 
 "GARLIC": /ˈaːlʲiʊ̃ː/ <ālium>
-	>Dalmatian: */ˈaʎʎʊ/ - /ˈajl/ <ail> [-0.6]
+	>Dalmatian: */ˈaʎ/ - /ˈajl/ <ail> [-0.5]
 ˈaːlʲiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaːlʲiʊ̃ː > ˈalʲiʊ̃ː	Loss of vowel length distinctions
@@ -115,64 +147,70 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaliʊ̃ː > ˈaljʊ̃ː	Diphthongization: /IV, EV/ > /jV/
 ˈaljʊ̃ː > ˈaʎʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
 ˈaʎʊ̃ː > ˈaʎʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-ˈaʎʊ > ˈaʎʎʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-ˈaʎʎʊ		Final form
-
-"RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
-	>Dalmatian: */anˈɛllʊ/ - /anjˈal/ <anial> [-0.57]
-aːnˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
-anˈɛlʲlʲʊ̃ː > anˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-anˈɛllʊ̃ː > anˈɛllʊ	Loss of vowel nasalization
-anˈɛllʊ		Final form
+STAGE 2: DALMATIAN
+ˈaʎʊ > ˈaʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈaʎo > ˈaʎ	Loss of final /o, e/
+ˈaʎ		Final form
 
 "SOUL": /ˈanɪmãː/ <animam>
-	>Dalmatian: */ˈanɪma/ - /jˈamna/ <jamna> [-0.67]
+	>Dalmatian: */ˈunema/ - /jˈamna/ <jamna> [-0.83]
 ˈanɪmãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈanɪmãː > ˈanɪmã	Loss of vowel length distinctions
 ˈanɪmã > ˈanɪma	Loss of vowel nasalization
-ˈanɪma		Final form
+STAGE 2: DALMATIAN
+ˈanɪma > ˈanɛma	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ˈanɛma > ˈunɛma	Stressed /a/ > /u/ before nasals and /r/
+ˈunɛma > ˈunema	Unstressed /ɛ, ɔ/ > /e, o/
+ˈunema		Final form
 
 "YEAR": /ˈannʊ̃ː/ <annum>
-	>Dalmatian: */ˈannʊ/ - /jˈaŋ/ <jan> [-0.8]
+	>Dalmatian: */ˈun/ - /jˈaŋ/ <jan> [-0.75]
 ˈannʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈannʊ̃ː > ˈannʊ	Loss of vowel nasalization
-ˈannʊ		Final form
+STAGE 2: DALMATIAN
+ˈannʊ > ˈanno	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈanno > ˈunno	Stressed /a/ > /u/ before nasals and /r/
+ˈunno > ˈunn	Loss of final /o, e/
+ˈunn > ˈun	Degemination of final consonants
+ˈun		Final form
 
 "BEE": /ˈapɛ̃ː/ <apem>
-	>Dalmatian: */ˈapɛ/ - /jwˈɔpa/ <juopa> [-0.67]
+	>Dalmatian: */ˈap/ - /jwˈɔpa/ <juopa> [-0.67]
 ˈapɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈapɛ̃ː > ˈapɛ̃	Loss of vowel length distinctions
 ˈapɛ̃ > ˈapɛ	Loss of vowel nasalization
-ˈapɛ		Final form
+STAGE 2: DALMATIAN
+ˈapɛ > ˈape	Unstressed /ɛ, ɔ/ > /e, o/
+ˈape > ˈap	Loss of final /o, e/
+ˈap		Final form
 
 "WATER": /ˈakʷãː/ <aquam>
-	>Dalmatian: */ˈakkwa/ - /jˈakwa/ <jacqua> [-0.33]
+	>Dalmatian: */ˈakwa/ - /jˈakwa/ <jacqua> [-0.17]
 ˈakʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈakʷãː > ˈakʷã	Loss of vowel length distinctions
 ˈakʷã > ˈakʷa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 ˈakʷa > ˈakwa	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
-STAGE 3: ITALO-DALMATIAN
-ˈakwa > ˈakkwa	Invervocalic plosives geminated before glides
-ˈakkwa		Final form
+ˈakwa		Final form
 
 "TREE": /ˈarbɔrɛ̃ː/ <arborem>
-	>Dalmatian: */ˈarbɔrɛ/ - /jwˈarbol/ <juarbol> [-0.62]
+	>Dalmatian: */ˈurbor/ - /jwˈarbol/ <juarbol> [-0.5]
 ˈarbɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈarbɔrɛ̃ː > ˈarbɔrɛ̃	Loss of vowel length distinctions
 ˈarbɔrɛ̃ > ˈarbɔrɛ	Loss of vowel nasalization
-ˈarbɔrɛ		Final form
+STAGE 2: DALMATIAN
+ˈarbɔrɛ > ˈurbɔrɛ	Stressed /a/ > /u/ before nasals and /r/
+ˈurbɔrɛ > ˈurbore	Unstressed /ɛ, ɔ/ > /e, o/
+ˈurbore > ˈurbor	Loss of final /o, e/
+ˈurbor		Final form
 
 "EAR": /au̯rˈɪkʊɫãː/ <auriculam>
-	>Dalmatian: */au̯rˈɪkkja/ - /orˈakla/ <oracla> [-0.6]
+	>Dalmatian: */au̯rjˈakla/ - /orˈakla/ <oracla> [-0.4]
 au̯rˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫãː > au̯rˈɪkʊɫã	Loss of vowel length distinctions
@@ -181,17 +219,22 @@ au̯rˈɪkʊlã > au̯rˈɪklã	Unstressed /ʊ/ deleted between plosives and i
 au̯rˈɪklã > au̯rˈɪkla	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 au̯rˈɪkla > au̯rˈɪkʎa	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-DALMATIAN
-au̯rˈɪkʎa > au̯rˈɪkja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-au̯rˈɪkja > au̯rˈɪkkja	Invervocalic plosives geminated before glides
-au̯rˈɪkkja		Final form
+STAGE 3: DALMATIAN
+au̯rˈɪkʎa > au̯rˈɛkʎa	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+au̯rˈɛkʎa > au̯rˈɛkla	/ʎ/ merged with /l/ except intervocalically
+au̯rˈɛkla > au̯rjˈekla	Stressed /ɛ/ diphthongizes to /je/
+au̯rjˈekla > au̯rjˈakla	Stressed /e/ > /a/
+au̯rjˈakla		Final form
 
 "GOLD": /ˈau̯rʊ̃ː/ <aurum>
-	>Dalmatian: */ˈau̯rʊ/ - /jˈawr/ <jaur> [-0.67]
+	>Dalmatian: */ˈau̯r/ - /jˈawr/ <jaur> [-0.6]
 ˈau̯rʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈau̯rʊ̃ː > ˈau̯rʊ	Loss of vowel nasalization
-ˈau̯rʊ		Final form
+STAGE 2: DALMATIAN
+ˈau̯rʊ > ˈau̯ro	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈau̯ro > ˈau̯r	Loss of final /o, e/
+ˈau̯r		Final form
 
 "GOOSE": /ˈawɪkãː/ <avicam>
 	>Dalmatian: */ˈawka/ - /jˈawka/ <jauca> [-0.17]
@@ -203,7 +246,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈawka		Final form
 
 "BIRD": /awɪkˈɛlʲlʲʊ̃ː/ <avicellum>
-	>Dalmatian: */awʧˈɛllʊ/ - /uʧˈul~oʧˈɛl/ <uciul~ociel> [-0.5]
+	>Dalmatian: */awʧjˈal/ - /uʧˈul~oʧˈɛl/ <uciul~ociel> [-0.57]
 awɪkˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 awɪkˈɛlʲlʲʊ̃ː > awkˈɛlʲlʲʊ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -213,63 +256,87 @@ STAGE 2: ITALO-WESTERN ROMANCE
 awkˈɛllʊ > awkʲˈɛllʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 awkʲˈɛllʊ > awʧˈɛllʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-awʧˈɛllʊ		Final form
-
-"BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
-	>Dalmatian: */bˈɛllʊ/ - /bjˈal/ <bial> [-0.67]
-bˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈɛlʲlʲʊ̃ː > bˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-bˈɛllʊ̃ː > bˈɛllʊ	Loss of vowel nasalization
-bˈɛllʊ		Final form
+STAGE 4: DALMATIAN
+awʧˈɛllʊ > awʧˈɛllo	/ʊ/ merges with /o/ [UNCERTAIN]
+awʧˈɛllo > awʧjˈello	Stressed /ɛ/ diphthongizes to /je/
+awʧjˈello > awʧjˈallo	Stressed /e/ > /a/
+awʧjˈallo > awʧjˈall	Loss of final /o, e/
+awʧjˈall > awʧjˈal	Degemination of final consonants
+awʧjˈal		Final form
 
 "DRINK": /bˈɪbɛrɛ/ <bibere>
-	>Dalmatian: */bˈɪbɛrɛ/ - /bˈar/ <bar> [-0.57]
+	>Dalmatian: */bjˈaber/ - /bˈar/ <bar> [-0.43]
 bˈɪbɛrɛ		Etymon
-bˈɪbɛrɛ		Final form
+STAGE 1: DALMATIAN
+bˈɪbɛrɛ > bˈɛbɛrɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+bˈɛbɛrɛ > bjˈebɛrɛ	Stressed /ɛ/ diphthongizes to /je/
+bjˈebɛrɛ > bjˈabɛrɛ	Stressed /e/ > /a/
+bjˈabɛrɛ > bjˈabere	Unstressed /ɛ, ɔ/ > /e, o/
+bjˈabere > bjˈaber	Loss of final /o, e/
+bjˈaber		Final form
 
 "WHITE": /blˈaŋkʊ̃ː/ <blancum>
-	>Dalmatian: */blˈaŋkʊ/ - /blˈaŋk/ <blanc> [-0.14]
+	>Dalmatian: */blˈuŋk/ - /blˈaŋk/ <blanc> [-0.17]
 blˈaŋkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 blˈaŋkʊ > blˈaːŋkʊ	/ŋk, ŋɡ/ lengthens preceding vowel
 blˈaːŋkʊ > blˈaŋkʊ	Loss of vowel length
-blˈaŋkʊ		Final form
+STAGE 3: DALMATIAN
+blˈaŋkʊ > blˈaŋko	/ʊ/ merges with /o/ [UNCERTAIN]
+blˈaŋko > blˈuŋko	Stressed /a/ > /u/ before nasals and /r/
+blˈuŋko > blˈuŋk	Loss of final /o, e/
+blˈuŋk		Final form
 
 "GOOD (F.PL)": /bˈɔnae̯/ <bonae>
-	>Dalmatian: */bˈɔnɛ/ - /bˈune/ <bune> [-0.4]
+	>Dalmatian: */bwˈan/ - /bˈune/ <bune> [-0.6]
 bˈɔnae̯		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnae̯ > bˈɔnɛː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
 bˈɔnɛː > bˈɔnɛ	Loss of vowel length distinctions
-bˈɔnɛ		Final form
+STAGE 2: DALMATIAN
+bˈɔnɛ > bwˈenɛ	Stressed /ɔ/ diphthongizes to /we/
+bwˈenɛ > bwˈanɛ	Stressed /e/ > /a/
+bwˈanɛ > bwˈane	Unstressed /ɛ, ɔ/ > /e, o/
+bwˈane > bwˈan	Loss of final /o, e/
+bwˈan		Final form
 
 "GOOD (F.SG)": /bˈɔnãː/ <bonam>
-	>Dalmatian: */bˈɔna/ - /bˈuna/ <buna> [-0.2]
+	>Dalmatian: */bwˈana/ - /bˈuna/ <buna> [-0.33]
 bˈɔnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnãː > bˈɔnã	Loss of vowel length distinctions
 bˈɔnã > bˈɔna	Loss of vowel nasalization
-bˈɔna		Final form
+STAGE 2: DALMATIAN
+bˈɔna > bwˈena	Stressed /ɔ/ diphthongizes to /we/
+bwˈena > bwˈana	Stressed /e/ > /a/
+bwˈana		Final form
 
 "GOOD (M.PL)": /bˈɔniː/ <bonī>
-	>Dalmatian: */bˈɔni/ - /bˈuni/ <buni> [-0.2]
+	>Dalmatian: */bwˈani/ - /bˈuni/ <buni> [-0.33]
 bˈɔniː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔniː > bˈɔni	Loss of vowel length distinctions
-bˈɔni		Final form
+STAGE 2: DALMATIAN
+bˈɔni > bwˈeni	Stressed /ɔ/ diphthongizes to /we/
+bwˈeni > bwˈani	Stressed /e/ > /a/
+bwˈani		Final form
 
 "GOOD (M.SG)": /bˈɔnʊ̃ː/ <bonum>
-	>Dalmatian: */bˈɔnʊ/ - /bˈuŋ/ <bun> [-0.6]
+	>Dalmatian: */bwˈan/ - /bˈuŋ/ <bun> [-0.6]
 bˈɔnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnʊ̃ː > bˈɔnʊ	Loss of vowel nasalization
-bˈɔnʊ		Final form
+STAGE 2: DALMATIAN
+bˈɔnʊ > bˈɔno	/ʊ/ merges with /o/ [UNCERTAIN]
+bˈɔno > bwˈeno	Stressed /ɔ/ diphthongizes to /we/
+bwˈeno > bwˈano	Stressed /e/ > /a/
+bwˈano > bwˈan	Loss of final /o, e/
+bwˈan		Final form
 
 "OX": /bˈɔwɛ̃ː/ <bovem>
-	>Dalmatian: */bˈɔvɛ/ - /bˈu/ <bu> [-0.6]
+	>Dalmatian: */bwˈav/ - /bˈu/ <bu> [-0.6]
 bˈɔwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔwɛ̃ː > bˈɔβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -277,26 +344,39 @@ bˈɔβɛ̃ː > bˈɔβɛ̃	Loss of vowel length distinctions
 bˈɔβɛ̃ > bˈɔβɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 bˈɔβɛ > bˈɔvɛ	/β/ > /v/
-bˈɔvɛ		Final form
+STAGE 3: DALMATIAN
+bˈɔvɛ > bwˈevɛ	Stressed /ɔ/ diphthongizes to /we/
+bwˈevɛ > bwˈavɛ	Stressed /e/ > /a/
+bwˈavɛ > bwˈave	Unstressed /ɛ, ɔ/ > /e, o/
+bwˈave > bwˈav	Loss of final /o, e/
+bwˈav		Final form
 
 "MOUTH": /bˈʊkkãː/ <bucca>
-	>Dalmatian: */bˈʊkka/ - /bwˈak/ <buac> [-0.67]
+	>Dalmatian: */bˈawkka/ - /bwˈak/ <buac> [-0.57]
 bˈʊkkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈʊkkãː > bˈʊkkã	Loss of vowel length distinctions
 bˈʊkkã > bˈʊkka	Loss of vowel nasalization
-bˈʊkka		Final form
+STAGE 2: DALMATIAN
+bˈʊkka > bˈokka	/ʊ/ merges with /o/ [UNCERTAIN]
+bˈokka > bˈawkka	Stressed /o/ diphthongizes to /aw/
+bˈawkka		Final form
 
 "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
-	>Dalmatian: */kabˈallʊ/ - /kavˈal/ <caval> [-0.38]
+	>Dalmatian: */kabwˈal/ - /kavˈal/ <caval> [-0.29]
 kabˈalʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 kabˈallʊ̃ː > kabˈallʊ	Loss of vowel nasalization
-kabˈallʊ		Final form
+STAGE 2: DALMATIAN
+kabˈallʊ > kabˈallo	/ʊ/ merges with /o/ [UNCERTAIN]
+kabˈallo > kabwˈallo	Stressed /a/ > /wa/ before /l/
+kabwˈallo > kabwˈall	Loss of final /o, e/
+kabwˈall > kabwˈal	Degemination of final consonants
+kabwˈal		Final form
 
 "SKY": /kˈae̯ɫʊ̃ː/ <caelum>
-	>Dalmatian: */ʧˈɛlʊ/ - /ʧˈil/ <cil> [-0.4]
+	>Dalmatian: */ʧjˈal/ - /ʧˈil/ <cil> [-0.4]
 kˈae̯ɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈae̯ɫʊ̃ː > kˈɛːɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
@@ -307,46 +387,58 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈɛlʊ > kʲˈɛlʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲˈɛlʊ > ʧˈɛlʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈɛlʊ		Final form
+STAGE 4: DALMATIAN
+ʧˈɛlʊ > ʧˈɛlo	/ʊ/ merges with /o/ [UNCERTAIN]
+ʧˈɛlo > ʧjˈelo	Stressed /ɛ/ diphthongizes to /je/
+ʧjˈelo > ʧjˈalo	Stressed /e/ > /a/
+ʧjˈalo > ʧjˈal	Loss of final /o, e/
+ʧjˈal		Final form
 
 "HOT": /kˈaɫdʊ̃ː/ <caldum>
-	>Dalmatian: */kˈaldʊ/ - /kwˈɔlt/ <cuold> [-0.67]
+	>Dalmatian: */kwˈald/ - /kwˈɔlt/ <cuold> [-0.33]
 kˈaɫdʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈaɫdʊ̃ː > kˈaldʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 kˈaldʊ̃ː > kˈaldʊ	Loss of vowel nasalization
-kˈaldʊ		Final form
+STAGE 2: DALMATIAN
+kˈaldʊ > kˈaldo	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈaldo > kwˈaldo	Stressed /a/ > /wa/ before /l/
+kwˈaldo > kwˈald	Loss of final /o, e/
+kwˈald		Final form
 
 "DOG": /kˈanɛ̃ː/ <canem>
-	>Dalmatian: */kˈanɛ/ - /kˈuŋ~kwˈɔŋ/ <cun~cuon> [-0.6]
+	>Dalmatian: */kˈun/ - /kˈuŋ~kwˈɔŋ/ <cun~cuon> [-0.25]
 kˈanɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈanɛ̃ː > kˈanɛ̃	Loss of vowel length distinctions
 kˈanɛ̃ > kˈanɛ	Loss of vowel nasalization
-kˈanɛ		Final form
+STAGE 2: DALMATIAN
+kˈanɛ > kˈunɛ	Stressed /a/ > /u/ before nasals and /r/
+kˈunɛ > kˈune	Unstressed /ɛ, ɔ/ > /e, o/
+kˈune > kˈun	Loss of final /o, e/
+kˈun		Final form
 
 "HEAD": /kˈapʊ̃ː/ <capum>
-	>Dalmatian: */kˈapʊ/ - /kˈup/ <cup> [-0.4]
+	>Dalmatian: */kˈap/ - /kˈup/ <cup> [-0.25]
 kˈapʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈapʊ̃ː > kˈapʊ	Loss of vowel nasalization
-kˈapʊ		Final form
+STAGE 2: DALMATIAN
+kˈapʊ > kˈapo	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈapo > kˈap	Loss of final /o, e/
+kˈap		Final form
 
 "MEAT": /kˈarnɛ̃ː/ <carnem>
-	>Dalmatian: */kˈarnɛ/ - /kwˈarne/ <cuarne> [-0.29]
+	>Dalmatian: */kˈurn/ - /kwˈarne/ <cuarne> [-0.43]
 kˈarnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈarnɛ̃ː > kˈarnɛ̃	Loss of vowel length distinctions
 kˈarnɛ̃ > kˈarnɛ	Loss of vowel nasalization
-kˈarnɛ		Final form
-
-"DEAR": /kˈaːrʊ̃ː/ <cārum>
-	>Dalmatian: */kˈarʊ/ - /kˈur/ <cur> [-0.4]
-kˈaːrʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈaːrʊ̃ː > kˈarʊ̃ː	Loss of vowel length distinctions
-kˈarʊ̃ː > kˈarʊ	Loss of vowel nasalization
-kˈarʊ		Final form
+STAGE 2: DALMATIAN
+kˈarnɛ > kˈurnɛ	Stressed /a/ > /u/ before nasals and /r/
+kˈurnɛ > kˈurne	Unstressed /ɛ, ɔ/ > /e, o/
+kˈurne > kˈurn	Loss of final /o, e/
+kˈurn		Final form
 
 "HOUSE": /kˈasãː/ <casam>
 	>Dalmatian: */kˈaza/ - /kwˈɔsa/ <cuosa> [-0.5]
@@ -358,21 +450,15 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈasa > kˈaza	/s, sʲ/ > /z, zʲ/ intervocalically
 kˈaza		Final form
 
-"CASTLE": /kastˈɛlʲlʲʊ̃ː/ <castellum>
-	>Dalmatian: */kastˈɛllʊ/ - /kastjˈal/ <castial> [-0.44]
-kastˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kastˈɛlʲlʲʊ̃ː > kastˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kastˈɛllʊ̃ː > kastˈɛllʊ	Loss of vowel nasalization
-kastˈɛllʊ		Final form
-
 "CHAIN": /katˈeːnãː/ <catēnam>
-	>Dalmatian: */katˈena/ - /katˈajna/ <cataina> [-0.25]
+	>Dalmatian: */katˈana/ - /katˈajna/ <cataina> [-0.12]
 katˈeːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 katˈeːnãː > katˈenã	Loss of vowel length distinctions
 katˈenã > katˈena	Loss of vowel nasalization
-katˈena		Final form
+STAGE 2: DALMATIAN
+katˈena > katˈana	Stressed /e/ > /a/
+katˈana		Final form
 
 "THING": /kˈau̯sãː/ <causam>
 	>Dalmatian: */kˈau̯za/ - /kˈos/ <kos> [-0.71]
@@ -385,7 +471,7 @@ kˈau̯sa > kˈau̯za	/s, sʲ/ > /z, zʲ/ intervocalically
 kˈau̯za		Final form
 
 "HUNDRED": /kˈɛntʊ̃ː/ <centum>
-	>Dalmatian: */ʧˈɛntʊ/ - /ʧˈant/ <*ciant> [-0.33]
+	>Dalmatian: */ʧjˈant/ - /ʧˈant/ <*ciant> [-0.17]
 kˈɛntʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɛntʊ̃ː > kˈɛntʊ	Loss of vowel nasalization
@@ -393,10 +479,15 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈɛntʊ > kʲˈɛntʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲˈɛntʊ > ʧˈɛntʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈɛntʊ		Final form
+STAGE 4: DALMATIAN
+ʧˈɛntʊ > ʧˈɛnto	/ʊ/ merges with /o/ [UNCERTAIN]
+ʧˈɛnto > ʧjˈento	Stressed /ɛ/ diphthongizes to /je/
+ʧjˈento > ʧjˈanto	Stressed /e/ > /a/
+ʧjˈanto > ʧjˈant	Loss of final /o, e/
+ʧjˈant		Final form
 
 "WAX": /kˈeːrãː/ <cēram>
-	>Dalmatian: */ʧˈera/ - /kˈajra/ <caira> [-0.5]
+	>Dalmatian: */ʧˈara/ - /kˈajra/ <caira> [-0.33]
 kˈeːrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈeːrãː > kˈerã	Loss of vowel length distinctions
@@ -405,10 +496,12 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈera > kʲˈera	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲˈera > ʧˈera	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈera		Final form
+STAGE 4: DALMATIAN
+ʧˈera > ʧˈara	Stressed /e/ > /a/
+ʧˈara		Final form
 
 "CHERRY": /kɛrˈɛsiãː/ <ceresiam>
-	>Dalmatian: */ʧɛrˈɛzja/ - /krˈis/ <cris> [-0.75]
+	>Dalmatian: */ʧerjˈazʲa/ - /krˈis/ <cris> [-0.78]
 kɛrˈɛsiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɛrˈɛsiãː > kɛrˈɛsiã	Loss of vowel length distinctions
@@ -420,11 +513,14 @@ kʲɛrˈɛsja > kʲɛrˈɛsʲa	Palatalization before /j/: /s, z/ > /sʲ, zʲ/
 kʲɛrˈɛsʲa > kʲɛrˈɛzʲa	/s, sʲ/ > /z, zʲ/ intervocalically
 STAGE 3: ITALO-DALMATIAN
 kʲɛrˈɛzʲa > ʧɛrˈɛzʲa	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧɛrˈɛzʲa > ʧɛrˈɛzja	Depalatalization: /Cʲ/ > /Cj, C/
-ʧɛrˈɛzja		Final form
+STAGE 4: DALMATIAN
+ʧɛrˈɛzʲa > ʧɛrjˈezʲa	Stressed /ɛ/ diphthongizes to /je/
+ʧɛrjˈezʲa > ʧɛrjˈazʲa	Stressed /e/ > /a/
+ʧɛrjˈazʲa > ʧerjˈazʲa	Unstressed /ɛ, ɔ/ > /e, o/
+ʧerjˈazʲa		Final form
 
 "ASH": /kˈɪnɛrɛ̃ː/ <cinerem>
-	>Dalmatian: */ʧˈɪnɛrɛ/ - /sˈenje/ <çenie> [-0.71]
+	>Dalmatian: */ʧjˈaner/ - /sˈenje/ <çenie> [-0.71]
 kˈɪnɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɪnɛrɛ̃ː > kˈɪnɛrɛ̃	Loss of vowel length distinctions
@@ -433,10 +529,16 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈɪnɛrɛ > kʲˈɪnɛrɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲˈɪnɛrɛ > ʧˈɪnɛrɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈɪnɛrɛ		Final form
+STAGE 4: DALMATIAN
+ʧˈɪnɛrɛ > ʧˈɛnɛrɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ʧˈɛnɛrɛ > ʧjˈenɛrɛ	Stressed /ɛ/ diphthongizes to /je/
+ʧjˈenɛrɛ > ʧjˈanɛrɛ	Stressed /e/ > /a/
+ʧjˈanɛrɛ > ʧjˈanere	Unstressed /ɛ, ɔ/ > /e, o/
+ʧjˈanere > ʧjˈaner	Loss of final /o, e/
+ʧjˈaner		Final form
 
 "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
-	>Dalmatian: */ʧiwtˈatɛ/ - /ʧitwˈot/ <cituot> [-0.5]
+	>Dalmatian: */ʧiwtˈat/ - /ʧitwˈot/ <cituot> [-0.43]
 kiːwɪtˈaːtɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kiːwɪtˈaːtɛ̃ː > kiːwtˈaːtɛ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -446,10 +548,13 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kiwtˈatɛ > kʲiwtˈatɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲiwtˈatɛ > ʧiwtˈatɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧiwtˈatɛ		Final form
+STAGE 4: DALMATIAN
+ʧiwtˈatɛ > ʧiwtˈate	Unstressed /ɛ, ɔ/ > /e, o/
+ʧiwtˈate > ʧiwtˈat	Loss of final /o, e/
+ʧiwtˈat		Final form
 
 "KEY": /klˈaːwɛ̃ː/ <clāvem>
-	>Dalmatian: */kjˈavɛ/ - /klˈuf/ <cluf> [-0.67]
+	>Dalmatian: */klˈav/ - /klˈuf/ <cluf> [-0.4]
 klˈaːwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -459,77 +564,64 @@ STAGE 2: CONTINENTAL ROMANCE
 klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ > /kʎ, ɡʎ/
 STAGE 3: ITALO-WESTERN ROMANCE
 kʎˈaβɛ > kʎˈavɛ	/β/ > /v/
-STAGE 4: ITALO-DALMATIAN
-kʎˈavɛ > kjˈavɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-kjˈavɛ		Final form
-
-"TAIL": /kˈoːdãː/ <cōdam>
-	>Dalmatian: */kˈoda/ - /kˈud~kwˈɔd~kˈawda/ <cud~cuod~cauda> [-0.33]
-kˈoːdãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈoːdãː > kˈodã	Loss of vowel length distinctions
-kˈodã > kˈoda	Loss of vowel nasalization
-kˈoda		Final form
-
-"NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
-	>Dalmatian: */kˈɔllʊ/ - /kwˈal/ <cual> [-0.67]
-kˈɔlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
-kˈɔllʊ		Final form
+STAGE 4: DALMATIAN
+kʎˈavɛ > klˈavɛ	/ʎ/ merged with /l/ except intervocalically
+klˈavɛ > klˈave	Unstressed /ɛ, ɔ/ > /e, o/
+klˈave > klˈav	Loss of final /o, e/
+klˈav		Final form
 
 "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
-	>Dalmatian: */kolˈorɛ/ - /colˈawr/ <colaur> [-0.57]
+	>Dalmatian: */kolˈawr/ - /colˈawr/ <colaur> [-0.14]
 koɫˈoːrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 koɫˈoːrɛ̃ː > koɫˈorɛ̃	Loss of vowel length distinctions
 koɫˈorɛ̃ > kolˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 kolˈorɛ̃ > kolˈorɛ	Loss of vowel nasalization
-kolˈorɛ		Final form
+STAGE 2: DALMATIAN
+kolˈorɛ > kolˈawrɛ	Stressed /o/ diphthongizes to /aw/
+kolˈawrɛ > kolˈawre	Unstressed /ɛ, ɔ/ > /e, o/
+kolˈawre > kolˈawr	Loss of final /o, e/
+kolˈawr		Final form
 
 "HEART": /kˈɔrɛ̃ː/ <corem>
-	>Dalmatian: */kˈɔrɛ/ - /kˈur~kwˈɔr/ <cur~cuor> [-0.4]
+	>Dalmatian: */kwˈar/ - /kˈur~kwˈɔr/ <cur~cuor> [-0.2]
 kˈɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔrɛ̃ː > kˈɔrɛ̃	Loss of vowel length distinctions
 kˈɔrɛ̃ > kˈɔrɛ	Loss of vowel nasalization
-kˈɔrɛ		Final form
+STAGE 2: DALMATIAN
+kˈɔrɛ > kwˈerɛ	Stressed /ɔ/ diphthongizes to /we/
+kwˈerɛ > kwˈarɛ	Stressed /e/ > /a/
+kwˈarɛ > kwˈare	Unstressed /ɛ, ɔ/ > /e, o/
+kwˈare > kwˈar	Loss of final /o, e/
+kwˈar		Final form
 
 "HORN": /kˈɔrnuː/ <cornū>
-	>Dalmatian: */kˈɔrnu/ - /kwˈarŋ/ <cuarn> [-0.67]
+	>Dalmatian: */kwˈarnu/ - /kwˈarŋ/ <cuarn> [-0.29]
 kˈɔrnuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔrnuː > kˈɔrnu	Loss of vowel length distinctions
-kˈɔrnu		Final form
-
-"BODY": /kˈɔrpʊ̃ː/ <corpum>
-	>Dalmatian: */kˈɔrpʊ/ - /kwˈarp/ <cuarp> [-0.5]
-kˈɔrpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔrpʊ̃ː > kˈɔrpʊ	Loss of vowel nasalization
-kˈɔrpʊ		Final form
-
-"COAST": /kˈɔstãː/ <costam>
-	>Dalmatian: */kˈɔsta/ - /kwˈasta/ <cuasta> [-0.29]
-kˈɔstãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔstãː > kˈɔstã	Loss of vowel length distinctions
-kˈɔstã > kˈɔsta	Loss of vowel nasalization
-kˈɔsta		Final form
+STAGE 2: DALMATIAN
+kˈɔrnu > kwˈernu	Stressed /ɔ/ diphthongizes to /we/
+kwˈernu > kwˈarnu	Stressed /e/ > /a/
+kwˈarnu		Final form
 
 "THIGH": /kˈɔksãː/ <coxam>
-	>Dalmatian: */kˈɔʃʃa/ - /kˈopsa/ <copsa> [-0.5]
+	>Dalmatian: */kwˈassa/ - /kˈopsa/ <copsa> [-0.43]
 kˈɔksãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔksãː > kˈɔksã	Loss of vowel length distinctions
 kˈɔksã > kˈɔksa	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 kˈɔksa > kˈɔʃʃa	Consonant clusters become geminates
-kˈɔʃʃa		Final form
+STAGE 3: DALMATIAN
+kˈɔʃʃa > kwˈeʃʃa	Stressed /ɔ/ diphthongizes to /we/
+kwˈeʃʃa > kwˈaʃʃa	Stressed /e/ > /a/
+kwˈaʃʃa > kwˈassa	/ʃ/ merges with /s/
+kwˈassa		Final form
 
 "CROSS": /krˈʊkɛ̃ː/ <crucem>
-	>Dalmatian: */krˈʊʧɛ/ - /krˈawk/ <crauc> [-0.5]
+	>Dalmatian: */krˈawʧ/ - /krˈawk/ <crauc> [-0.17]
 krˈʊkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 krˈʊkɛ̃ː > krˈʊkɛ̃	Loss of vowel length distinctions
@@ -538,26 +630,38 @@ STAGE 2: ITALO-WESTERN ROMANCE
 krˈʊkɛ > krˈʊkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 krˈʊkʲɛ > krˈʊʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-krˈʊʧɛ		Final form
+STAGE 4: DALMATIAN
+krˈʊʧɛ > krˈoʧɛ	/ʊ/ merges with /o/ [UNCERTAIN]
+krˈoʧɛ > krˈawʧɛ	Stressed /o/ diphthongizes to /aw/
+krˈawʧɛ > krˈawʧe	Unstressed /ɛ, ɔ/ > /e, o/
+krˈawʧe > krˈawʧ	Loss of final /o, e/
+krˈawʧ		Final form
 
 "BUTTOCKS": /kˈuːɫʊ̃ː/ <cūlum>
-	>Dalmatian: */kˈulʊ/ - /ʧˈol/ <čol> [-0.6]
+	>Dalmatian: */kˈul/ - /ʧˈol/ <čol> [-0.5]
 kˈuːɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈuːɫʊ̃ː > kˈuɫʊ̃ː	Loss of vowel length distinctions
 kˈuɫʊ̃ː > kˈulʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 kˈulʊ̃ː > kˈulʊ	Loss of vowel nasalization
-kˈulʊ		Final form
+STAGE 2: DALMATIAN
+kˈulʊ > kˈulo	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈulo > kˈul	Loss of final /o, e/
+kˈul		Final form
 
 "SHORT": /kˈʊrtʊ̃ː/ <curtum>
-	>Dalmatian: */kˈʊrtʊ/ - /kwˈart/ <cuart> [-0.5]
+	>Dalmatian: */kˈawrt/ - /kwˈart/ <cuart> [-0.33]
 kˈʊrtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈʊrtʊ̃ː > kˈʊrtʊ	Loss of vowel nasalization
-kˈʊrtʊ		Final form
+STAGE 2: DALMATIAN
+kˈʊrtʊ > kˈorto	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈorto > kˈawrto	Stressed /o/ diphthongizes to /aw/
+kˈawrto > kˈawrt	Loss of final /o, e/
+kˈawrt		Final form
 
 "SUMMIT": /kˈyːmãː/ <cȳmam>
-	>Dalmatian: */ʧˈima/ - /ʧˈama/ <čama> [-0.2]
+	>Dalmatian: */ʧˈajma/ - /ʧˈama/ <čama> [-0.17]
 kˈyːmãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈyːmãː > kˈymã	Loss of vowel length distinctions
@@ -567,15 +671,12 @@ kˈyma > kˈima	/y/ from Greek loanwords > /i/
 kˈima > kʲˈima	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 kʲˈima > ʧˈima	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈima		Final form
-
-"GIVE": /dˈarɛ/ <dare>
-	>Dalmatian: */dˈarɛ/ - /dˈur/ <dur> [-0.4]
-dˈarɛ		Etymon
-dˈarɛ		Final form
+STAGE 4: DALMATIAN
+ʧˈima > ʧˈajma	Stressed /i/ diphthongizes to /aj/
+ʧˈajma		Final form
 
 "TEN": /dˈɛkɛ̃ː/ <decem>
-	>Dalmatian: */dˈɛʧɛ/ - /dˈik/ <dic> [-0.6]
+	>Dalmatian: */djˈaʧ/ - /dˈik/ <dic> [-0.6]
 dˈɛkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɛkɛ̃ː > dˈɛkɛ̃	Loss of vowel length distinctions
@@ -584,23 +685,23 @@ STAGE 2: ITALO-WESTERN ROMANCE
 dˈɛkɛ > dˈɛkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 dˈɛkʲɛ > dˈɛʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-dˈɛʧɛ		Final form
-
-"TOOTH": /dˈɛntɛ̃ː/ <dentem>
-	>Dalmatian: */dˈɛntɛ/ - /djˈant/ <diant> [-0.5]
-dˈɛntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
-dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
-dˈɛntɛ		Final form
+STAGE 4: DALMATIAN
+dˈɛʧɛ > djˈeʧɛ	Stressed /ɛ/ diphthongizes to /je/
+djˈeʧɛ > djˈaʧɛ	Stressed /e/ > /a/
+djˈaʧɛ > djˈaʧe	Unstressed /ɛ, ɔ/ > /e, o/
+djˈaʧe > djˈaʧ	Loss of final /o, e/
+djˈaʧ		Final form
 
 "GOD": /dˈeʊs/ <deus>
-	>Dalmatian: */dˈeʊs/ - /dˈi/ <di> [-0.6]
+	>Dalmatian: */dˈaos/ - /dˈi/ <di> [-0.6]
 dˈeʊs		Etymon
-dˈeʊs		Final form
+STAGE 1: DALMATIAN
+dˈeʊs > dˈeos	/ʊ/ merges with /o/ [UNCERTAIN]
+dˈeos > dˈaos	Stressed /e/ > /a/
+dˈaos		Final form
 
 "SAY-INF": /dˈiːkɛrɛ/ <dīcere>
-	>Dalmatian: */dˈiʧɛrɛ/ - /dˈikro/ <dicro> [-0.43]
+	>Dalmatian: */dˈajʧer/ - /dˈikro/ <dicro> [-0.71]
 dˈiːkɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiːkɛrɛ > dˈikɛrɛ	Loss of vowel length distinctions
@@ -608,18 +709,24 @@ STAGE 2: ITALO-WESTERN ROMANCE
 dˈikɛrɛ > dˈikʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 dˈikʲɛrɛ > dˈiʧɛrɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-dˈiʧɛrɛ		Final form
+STAGE 4: DALMATIAN
+dˈiʧɛrɛ > dˈajʧɛrɛ	Stressed /i/ diphthongizes to /aj/
+dˈajʧɛrɛ > dˈajʧere	Unstressed /ɛ, ɔ/ > /e, o/
+dˈajʧere > dˈajʧer	Loss of final /o, e/
+dˈajʧer		Final form
 
-"DAY": /dˈiɛ̃ː/ <diem>
-	>Dalmatian: */dˈiɛ/ - /dˈaj/ <dai> [-0.5]
-dˈiɛ̃ː		Etymon
+"SAY-1SG": /dˈiːkoː/ <dīcō>
+	>Dalmatian: */dˈajk/ - /dˈiko/ <dico> [-0.6]
+dˈiːkoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈiɛ̃ː > dˈiɛ̃	Loss of vowel length distinctions
-dˈiɛ̃ > dˈiɛ	Loss of vowel nasalization
-dˈiɛ		Final form
+dˈiːkoː > dˈiko	Loss of vowel length distinctions
+STAGE 2: DALMATIAN
+dˈiko > dˈajko	Stressed /i/ diphthongizes to /aj/
+dˈajko > dˈajk	Loss of final /o, e/
+dˈajk		Final form
 
 "FINGER": /dˈɪɡɪtʊ̃ː/ <digitum>
-	>Dalmatian: */dˈetʊ/ - /dˈetko/ <detco> [-0.33]
+	>Dalmatian: */dˈat/ - /dˈetko/ <detco> [-0.5]
 dˈɪɡɪtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɪɡɪtʊ̃ː > dˈɪɡɪtʊ	Loss of vowel nasalization
@@ -628,33 +735,49 @@ dˈɪɡɪtʊ > dˈɪɡʲɪtʊ	Velar palatalization before front vowels: /k, ɡ/ 
 dˈɪɡʲɪtʊ > dˈɪjɪtʊ	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
 dˈɪjɪtʊ > dˈetʊ	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
-dˈetʊ		Final form
+STAGE 4: DALMATIAN
+dˈetʊ > dˈeto	/ʊ/ merges with /o/ [UNCERTAIN]
+dˈeto > dˈato	Stressed /e/ > /a/
+dˈato > dˈat	Loss of final /o, e/
+dˈat		Final form
 
 "LADY": /dˈɔmɪnãː/ <dominam>
-	>Dalmatian: */dˈɔmɪna/ - /dˈɔna/ <dona> [-0.29]
+	>Dalmatian: */dwˈamena/ - /dˈɔna/ <dona> [-0.5]
 dˈɔmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɔmɪnãː > dˈɔmɪnã	Loss of vowel length distinctions
 dˈɔmɪnã > dˈɔmɪna	Loss of vowel nasalization
-dˈɔmɪna		Final form
+STAGE 2: DALMATIAN
+dˈɔmɪna > dˈɔmɛna	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+dˈɔmɛna > dwˈemɛna	Stressed /ɔ/ diphthongizes to /we/
+dwˈemɛna > dwˈamɛna	Stressed /e/ > /a/
+dwˈamɛna > dwˈamena	Unstressed /ɛ, ɔ/ > /e, o/
+dwˈamena		Final form
 
 "SLEEP": /dɔrmˈiːrɛ/ <dormīre>
-	>Dalmatian: */dɔrmˈirɛ/ - /dormˈar/ <dormár> [-0.38]
+	>Dalmatian: */dormˈajr/ - /dormˈar/ <dormár> [-0.12]
 dɔrmˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dɔrmˈiːrɛ > dɔrmˈirɛ	Loss of vowel length distinctions
-dɔrmˈirɛ		Final form
+STAGE 2: DALMATIAN
+dɔrmˈirɛ > dɔrmˈajrɛ	Stressed /i/ diphthongizes to /aj/
+dɔrmˈajrɛ > dormˈajre	Unstressed /ɛ, ɔ/ > /e, o/
+dormˈajre > dormˈajr	Loss of final /o, e/
+dormˈajr		Final form
 
 "TWO (F)": /dˈuae̯/ <duae>
-	>Dalmatian: */dˈuɛ/ - /dˈoje/ <doje> [-0.6]
+	>Dalmatian: */dˈu/ - /dˈoje/ <doje> [-0.6]
 dˈuae̯		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈuae̯ > dˈuɛː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
 dˈuɛː > dˈuɛ	Loss of vowel length distinctions
-dˈuɛ		Final form
+STAGE 2: DALMATIAN
+dˈuɛ > dˈue	Unstressed /ɛ, ɔ/ > /e, o/
+dˈue > dˈu	Loss of final /o, e/
+dˈu		Final form
 
 "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
-	>Dalmatian: */dˈʊlʧɛ/ - /dˈolk/ <dolc> [-0.5]
+	>Dalmatian: */dˈawlʧ/ - /dˈolk/ <dolc> [-0.5]
 dˈʊɫkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈʊɫkɛ̃ː > dˈʊɫkɛ̃	Loss of vowel length distinctions
@@ -664,10 +787,15 @@ STAGE 2: ITALO-WESTERN ROMANCE
 dˈʊlkɛ > dˈʊlkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 dˈʊlkʲɛ > dˈʊlʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-dˈʊlʧɛ		Final form
+STAGE 4: DALMATIAN
+dˈʊlʧɛ > dˈolʧɛ	/ʊ/ merges with /o/ [UNCERTAIN]
+dˈolʧɛ > dˈawlʧɛ	Stressed /o/ diphthongizes to /aw/
+dˈawlʧɛ > dˈawlʧe	Unstressed /ɛ, ɔ/ > /e, o/
+dˈawlʧe > dˈawlʧ	Loss of final /o, e/
+dˈawlʧ		Final form
 
 "TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
-	>Dalmatian: */dˈɔdɛʧɪ/ - /dˈotko/ <dotco> [-0.71]
+	>Dalmatian: */dwˈadeʧ/ - /dˈotko/ <dotco> [-0.71]
 duˈɔdɛkɪ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 duˈɔdɛkɪ̃ > dˈɔdɛkɪ̃	/uɔ/ > /ɔ/
@@ -676,7 +804,13 @@ STAGE 2: ITALO-WESTERN ROMANCE
 dˈɔdɛkɪ > dˈɔdɛkʲɪ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 dˈɔdɛkʲɪ > dˈɔdɛʧɪ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-dˈɔdɛʧɪ		Final form
+STAGE 4: DALMATIAN
+dˈɔdɛʧɪ > dˈɔdɛʧɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+dˈɔdɛʧɛ > dwˈedɛʧɛ	Stressed /ɔ/ diphthongizes to /we/
+dwˈedɛʧɛ > dwˈadɛʧɛ	Stressed /e/ > /a/
+dwˈadɛʧɛ > dwˈadeʧe	Unstressed /ɛ, ɔ/ > /e, o/
+dwˈadeʧe > dwˈadeʧ	Loss of final /o, e/
+dwˈadeʧ		Final form
 
 "TWO (M)": /dˈuoːs/ <duōs>
 	>Dalmatian: */dˈuos/ - /dˈoj/ <doi> [-0.4]
@@ -686,63 +820,44 @@ dˈuoːs > dˈuos	Loss of vowel length distinctions
 dˈuos		Final form
 
 "SPEAK": /faːbʊɫˈaːrɛ/ <fābulāre>
-	>Dalmatian: */fablˈarɛ/ - /fˈavlur/ <favlur> [-0.62]
+	>Dalmatian: */fablˈur/ - /fˈavlur/ <favlur> [-0.43]
 faːbʊɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 faːbʊɫˈaːrɛ > fabʊɫˈarɛ	Loss of vowel length distinctions
 fabʊɫˈarɛ > fabʊlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
 fabʊlˈarɛ > fablˈarɛ	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-fablˈarɛ		Final form
-
-"HUNGER": /fˈamɛ̃ː/ <famem>
-	>Dalmatian: */fˈamɛ/ - /fˈum/ <fum> [-0.4]
-fˈamɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
-fˈamɛ̃ > fˈamɛ	Loss of vowel nasalization
-fˈamɛ		Final form
-
-"FLOUR": /farˈiːnãː/ <farīnam>
-	>Dalmatian: */farˈina/ - /farˈajna/ <faraina> [-0.25]
-farˈiːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-farˈiːnãː > farˈinã	Loss of vowel length distinctions
-farˈinã > farˈina	Loss of vowel nasalization
-farˈina		Final form
+STAGE 2: DALMATIAN
+fablˈarɛ > fablˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+fablˈurɛ > fablˈure	Unstressed /ɛ, ɔ/ > /e, o/
+fablˈure > fablˈur	Loss of final /o, e/
+fablˈur		Final form
 
 "WOMAN": /fˈeːmɪnãː/ <fēminam>
-	>Dalmatian: */fˈemɪna/ - /fˈemja/ <femia> [-0.29]
+	>Dalmatian: */fˈamena/ - /fˈemja/ <femia> [-0.43]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈeːmɪnãː > fˈemɪnã	Loss of vowel length distinctions
 fˈemɪnã > fˈemɪna	Loss of vowel nasalization
-fˈemɪna		Final form
-
-"IRON": /fˈɛrrʊ̃ː/ <ferrum>
-	>Dalmatian: */fˈɛrrʊ/ - /fjˈar/ <fiar> [-0.67]
-fˈɛrrʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɛrrʊ̃ː > fˈɛrrʊ	Loss of vowel nasalization
-fˈɛrrʊ		Final form
-
-"PARTY": /fˈɛstãː/ <festam>
-	>Dalmatian: */fˈɛsta/ - /fjˈasta/ <fiasta> [-0.29]
-fˈɛstãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɛstãː > fˈɛstã	Loss of vowel length distinctions
-fˈɛstã > fˈɛsta	Loss of vowel nasalization
-fˈɛsta		Final form
+STAGE 2: DALMATIAN
+fˈemɪna > fˈemɛna	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+fˈemɛna > fˈamɛna	Stressed /e/ > /a/
+fˈamɛna > fˈamena	Unstressed /ɛ, ɔ/ > /e, o/
+fˈamena		Final form
 
 "LIVER": /fˈiːkaːtʊ̃ː/ <fīcātum>
-	>Dalmatian: */fˈikatʊ/ - /fˈekwat/ <fecuat> [-0.43]
+	>Dalmatian: */fˈajkat/ - /fˈekwat/ <fecuat> [-0.43]
 fˈiːkaːtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːkaːtʊ̃ː > fˈikatʊ̃ː	Loss of vowel length distinctions
 fˈikatʊ̃ː > fˈikatʊ	Loss of vowel nasalization
-fˈikatʊ		Final form
+STAGE 2: DALMATIAN
+fˈikatʊ > fˈikato	/ʊ/ merges with /o/ [UNCERTAIN]
+fˈikato > fˈajkato	Stressed /i/ diphthongizes to /aj/
+fˈajkato > fˈajkat	Loss of final /o, e/
+fˈajkat		Final form
 
 "DAUGHTER": /fˈiːlʲiãː/ <fīliam>
-	>Dalmatian: */fˈiʎʎa/ - /fˈeʎa/ <felja> [-0.33]
+	>Dalmatian: */fˈajʎa/ - /fˈeʎa/ <felja> [-0.33]
 fˈiːlʲiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːlʲiãː > fˈilʲiã	Loss of vowel length distinctions
@@ -750,12 +865,12 @@ fˈilʲiã > fˈiliã	Neutralization of /ɫ, lʲ/ > /l/
 fˈiliã > fˈiljã	Diphthongization: /IV, EV/ > /jV/
 fˈiljã > fˈiʎã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
 fˈiʎã > fˈiʎa	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-fˈiʎa > fˈiʎʎa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-fˈiʎʎa		Final form
+STAGE 2: DALMATIAN
+fˈiʎa > fˈajʎa	Stressed /i/ diphthongizes to /aj/
+fˈajʎa		Final form
 
 "SON": /fˈiːlʲiʊ̃ː/ <filium>
-	>Dalmatian: */fˈiʎʎʊ/ - /fˈeʎ/ <felj> [-0.5]
+	>Dalmatian: */fˈajʎ/ - /fˈeʎ/ <felj> [-0.4]
 fˈiːlʲiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːlʲiʊ̃ː > fˈilʲiʊ̃ː	Loss of vowel length distinctions
@@ -763,74 +878,26 @@ fˈilʲiʊ̃ː > fˈiliʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 fˈiliʊ̃ː > fˈiljʊ̃ː	Diphthongization: /IV, EV/ > /jV/
 fˈiljʊ̃ː > fˈiʎʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
 fˈiʎʊ̃ː > fˈiʎʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-fˈiʎʊ > fˈiʎʎʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-fˈiʎʎʊ		Final form
-
-"END": /fˈiːnɛ̃ː/ <fīnem>
-	>Dalmatian: */fˈinɛ/ - /fˈajn/ <fain> [-0.6]
-fˈiːnɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
-fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
-fˈinɛ		Final form
-
-"FLOWER": /fɫˈoːrɛ̃ː/ <flōrem>
-	>Dalmatian: */fjˈorɛ/ - /fjˈawr/ <fiaur> [-0.5]
-fɫˈoːrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fɫˈoːrɛ̃ː > fɫˈorɛ̃	Loss of vowel length distinctions
-fɫˈorɛ̃ > flˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-flˈorɛ̃ > flˈorɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-flˈorɛ > fʎˈorɛ	/pl, fl/ > /pʎ, fʎ/
-STAGE 3: ITALO-DALMATIAN
-fʎˈorɛ > fjˈorɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-fjˈorɛ		Final form
-
-"RIVER": /fɫˈuːmɛ̃ː/ <flūmen>
-	>Dalmatian: */fjˈumɛ/ - /flˈojm/ <floim> [-0.67]
-fɫˈuːmɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fɫˈuːmɛ̃ː > fɫˈumɛ̃	Loss of vowel length distinctions
-fɫˈumɛ̃ > flˈumɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-flˈumɛ̃ > flˈumɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-flˈumɛ > fʎˈumɛ	/pl, fl/ > /pʎ, fʎ/
-STAGE 3: ITALO-DALMATIAN
-fʎˈumɛ > fjˈumɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-fjˈumɛ		Final form
+STAGE 2: DALMATIAN
+fˈiʎʊ > fˈiʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+fˈiʎo > fˈajʎo	Stressed /i/ diphthongizes to /aj/
+fˈajʎo > fˈajʎ	Loss of final /o, e/
+fˈajʎ		Final form
 
 "FIRE": /fˈɔkʊ̃ː/ <focum>
-	>Dalmatian: */fˈɔkʊ/ - /fˈuk/ <fuc> [-0.4]
+	>Dalmatian: */fwˈak/ - /fˈuk/ <fuc> [-0.4]
 fˈɔkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔkʊ̃ː > fˈɔkʊ	Loss of vowel nasalization
-fˈɔkʊ		Final form
-
-"LEAF": /fˈɔlʲiãː/ <foliam>
-	>Dalmatian: */fˈɔʎʎa/ - /fwˈaʎa/ <fualja> [-0.5]
-fˈɔlʲiãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔlʲiãː > fˈɔlʲiã	Loss of vowel length distinctions
-fˈɔlʲiã > fˈɔliã	Neutralization of /ɫ, lʲ/ > /l/
-fˈɔliã > fˈɔljã	Diphthongization: /IV, EV/ > /jV/
-fˈɔljã > fˈɔʎã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-fˈɔʎã > fˈɔʎa	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-fˈɔʎa > fˈɔʎʎa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-fˈɔʎʎa		Final form
-
-"STRONG": /fˈɔrtɛ̃ː/ <fortem>
-	>Dalmatian: */fˈɔrtɛ/ - /fwˈart/ <fuart> [-0.5]
-fˈɔrtɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔrtɛ̃ː > fˈɔrtɛ̃	Loss of vowel length distinctions
-fˈɔrtɛ̃ > fˈɔrtɛ	Loss of vowel nasalization
-fˈɔrtɛ		Final form
+STAGE 2: DALMATIAN
+fˈɔkʊ > fˈɔko	/ʊ/ merges with /o/ [UNCERTAIN]
+fˈɔko > fwˈeko	Stressed /ɔ/ diphthongizes to /we/
+fwˈeko > fwˈako	Stressed /e/ > /a/
+fwˈako > fwˈak	Loss of final /o, e/
+fwˈak		Final form
 
 "PEOPLE": /ɡˈɛntɛ̃ː/ <gentem>
-	>Dalmatian: */ʤˈɛntɛ/ - /ʣjˈant/ <ziant> [-0.67]
+	>Dalmatian: */jjˈant/ - /ʣjˈant/ <ziant> [-0.17]
 ɡˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛntɛ̃ː > ɡˈɛntɛ̃	Loss of vowel length distinctions
@@ -838,12 +905,15 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: ITALO-WESTERN ROMANCE
 ɡˈɛntɛ > ɡʲˈɛntɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 ɡʲˈɛntɛ > jˈɛntɛ	Palatalization: /gj~ɡʲ/ > /j/
-STAGE 3: ITALO-DALMATIAN
-jˈɛntɛ > ʤˈɛntɛ	Word-initial /j/ > /ʤ/
-ʤˈɛntɛ		Final form
+STAGE 3: DALMATIAN
+jˈɛntɛ > jjˈentɛ	Stressed /ɛ/ diphthongizes to /je/
+jjˈentɛ > jjˈantɛ	Stressed /e/ > /a/
+jjˈantɛ > jjˈante	Unstressed /ɛ, ɔ/ > /e, o/
+jjˈante > jjˈant	Loss of final /o, e/
+jjˈant		Final form
 
 "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
-	>Dalmatian: */ʤɛnˈʊkkjʊ/ - /ʤinwˈak~ʤinˈawk/ <ginuak~ginauk> [-0.56]
+	>Dalmatian: */jenˈawkl/ - /ʤinwˈak~ʤinˈawk/ <ginuak~ginauk> [-0.38]
 ɡɛnˈʊkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -854,14 +924,16 @@ STAGE 2: CONTINENTAL ROMANCE
 STAGE 3: ITALO-WESTERN ROMANCE
 ɡɛnˈʊkʎʊ > ɡʲɛnˈʊkʎʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 ɡʲɛnˈʊkʎʊ > jɛnˈʊkʎʊ	Palatalization: /gj~ɡʲ/ > /j/
-STAGE 4: ITALO-DALMATIAN
-jɛnˈʊkʎʊ > jɛnˈʊkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-jɛnˈʊkjʊ > jɛnˈʊkkjʊ	Invervocalic plosives geminated before glides
-jɛnˈʊkkjʊ > ʤɛnˈʊkkjʊ	Word-initial /j/ > /ʤ/
-ʤɛnˈʊkkjʊ		Final form
+STAGE 4: DALMATIAN
+jɛnˈʊkʎʊ > jɛnˈokʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+jɛnˈokʎo > jɛnˈoklo	/ʎ/ merged with /l/ except intervocalically
+jɛnˈoklo > jɛnˈawklo	Stressed /o/ diphthongizes to /aw/
+jɛnˈawklo > jenˈawklo	Unstressed /ɛ, ɔ/ > /e, o/
+jenˈawklo > jenˈawkl	Loss of final /o, e/
+jenˈawkl		Final form
 
 "ICE": /ɡɫˈakiãː/ <glaciam>
-	>Dalmatian: */ɡjˈaʧʧa/ - /ɡlˈaʦ/ <glaz> [-0.57]
+	>Dalmatian: */ɡlˈaʧʧa/ - /ɡlˈaʦ/ <glaz> [-0.43]
 ɡɫˈakiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɫˈakiãː > ɡɫˈakiã	Loss of vowel length distinctions
@@ -874,53 +946,40 @@ STAGE 3: ITALO-WESTERN ROMANCE
 ɡʎˈakja > ɡʎˈakʲja	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 4: ITALO-DALMATIAN
 ɡʎˈakʲja > ɡʎˈaʧʧa	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ɡʎˈaʧʧa > ɡjˈaʧʧa	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-ɡjˈaʧʧa		Final form
-
-"BIG": /ɡrˈandɛ̃ː/ <grandem>
-	>Dalmatian: */ɡrˈandɛ/ - /ɡrˈund/ <grund> [-0.29]
-ɡrˈandɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
-ɡrˈandɛ̃ > ɡrˈandɛ	Loss of vowel nasalization
-ɡrˈandɛ		Final form
-
-"GRASS": /hˈɛrbãː/ <herbam>
-	>Dalmatian: */ˈɛrba/ - /jˈarba/ <jarba> [-0.33]
-hˈɛrbãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-hˈɛrbãː > hˈɛrbã	Loss of vowel length distinctions
-hˈɛrbã > ˈɛrbã	/h/ > ø
-ˈɛrbã > ˈɛrba	Loss of vowel nasalization
-ˈɛrba		Final form
+STAGE 5: DALMATIAN
+ɡʎˈaʧʧa > ɡlˈaʧʧa	/ʎ/ merged with /l/ except intervocalically
+ɡlˈaʧʧa		Final form
 
 "MAN": /hˈɔmɪnɛ̃ː/ <hominem>
-	>Dalmatian: */ˈɔmɪnɛ/ - /jˈomno/ <jomno> [-0.67]
+	>Dalmatian: */wˈamen/ - /jˈomno/ <jomno> [-0.67]
 hˈɔmɪnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hˈɔmɪnɛ̃ː > hˈɔmɪnɛ̃	Loss of vowel length distinctions
 hˈɔmɪnɛ̃ > ˈɔmɪnɛ̃	/h/ > ø
 ˈɔmɪnɛ̃ > ˈɔmɪnɛ	Loss of vowel nasalization
-ˈɔmɪnɛ		Final form
+STAGE 2: DALMATIAN
+ˈɔmɪnɛ > ˈɔmɛnɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ˈɔmɛnɛ > wˈemɛnɛ	Stressed /ɔ/ diphthongizes to /we/
+wˈemɛnɛ > wˈamɛnɛ	Stressed /e/ > /a/
+wˈamɛnɛ > wˈamene	Unstressed /ɛ, ɔ/ > /e, o/
+wˈamene > wˈamen	Loss of final /o, e/
+wˈamen		Final form
 
 "SHE": /ˈɪlʲlʲãː/ <illam>
-	>Dalmatian: */ˈɪlla/ - /jˈala/ <jala> [-0.6]
+	>Dalmatian: */jˈalla/ - /jˈala/ <jala> [-0.17]
 ˈɪlʲlʲãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɪlʲlʲãː > ˈɪlʲlʲã	Loss of vowel length distinctions
 ˈɪlʲlʲã > ˈɪllã	Neutralization of /ɫ, lʲ/ > /l/
 ˈɪllã > ˈɪlla	Loss of vowel nasalization
-ˈɪlla		Final form
-
-"HE": /ˈɪlʲlʲɛ/ <ille>
-	>Dalmatian: */ˈɪllɛ/ - /jˈal/ <jal> [-0.8]
-ˈɪlʲlʲɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɪlʲlʲɛ > ˈɪllɛ	Neutralization of /ɫ, lʲ/ > /l/
-ˈɪllɛ		Final form
+STAGE 2: DALMATIAN
+ˈɪlla > ˈɛlla	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ˈɛlla > jˈella	Stressed /ɛ/ diphthongizes to /je/
+jˈella > jˈalla	Stressed /e/ > /a/
+jˈalla		Final form
 
 "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Dalmatian: */ʤˈovɛnɛ/ - /jˈawn/ <jaun> [-0.71]
+	>Dalmatian: */jˈawven/ - /jˈawn/ <jaun> [-0.29]
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -929,57 +988,55 @@ jˈuβɛnɛ̃ > jˈuβɛnɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 jˈuβɛnɛ > jˈuvɛnɛ	/β/ > /v/
 jˈuvɛnɛ > jˈovɛnɛ	/u/ > /o/ before /v/
-STAGE 3: ITALO-DALMATIAN
-jˈovɛnɛ > ʤˈovɛnɛ	Word-initial /j/ > /ʤ/
-ʤˈovɛnɛ		Final form
-
-"LAKE": /lˈakʊ̃ː/ <lacum>
-	>Dalmatian: */lˈakʊ/ - /lˈak/ <lac> [-0.2]
-lˈakʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈakʊ̃ː > lˈakʊ	Loss of vowel nasalization
-lˈakʊ		Final form
+STAGE 3: DALMATIAN
+jˈovɛnɛ > jˈawvɛnɛ	Stressed /o/ diphthongizes to /aw/
+jˈawvɛnɛ > jˈawvene	Unstressed /ɛ, ɔ/ > /e, o/
+jˈawvene > jˈawven	Loss of final /o, e/
+jˈawven		Final form
 
 "WOOL": /ɫˈaːnãː/ <lānam>
-	>Dalmatian: */lˈana/ - /lwˈɔna/ <luona> [-0.33]
+	>Dalmatian: */lˈuna/ - /lwˈɔna/ <luona> [-0.33]
 ɫˈaːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈaːnãː > ɫˈanã	Loss of vowel length distinctions
 ɫˈanã > lˈanã	Neutralization of /ɫ, lʲ/ > /l/
 lˈanã > lˈana	Loss of vowel nasalization
-lˈana		Final form
+STAGE 2: DALMATIAN
+lˈana > lˈuna	Stressed /a/ > /u/ before nasals and /r/
+lˈuna		Final form
 
 "HARE": /ɫˈɛpɔrɛ̃ː/ <leporem>
-	>Dalmatian: */lˈɛpɔrɛ/ - /lˈipro/ <lipro> [-0.43]
+	>Dalmatian: */ljˈapor/ - /lˈipro/ <lipro> [-0.57]
 ɫˈɛpɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛpɔrɛ̃ː > ɫˈɛpɔrɛ̃	Loss of vowel length distinctions
 ɫˈɛpɔrɛ̃ > lˈɛpɔrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈɛpɔrɛ̃ > lˈɛpɔrɛ	Loss of vowel nasalization
-lˈɛpɔrɛ		Final form
-
-"CARRY": /ɫɛwˈaːrɛ/ <levāre>
-	>Dalmatian: */lɛvˈarɛ/ - /levˈur/ <levur> [-0.43]
-ɫɛwˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
-ɫɛβˈaːrɛ > ɫɛβˈarɛ	Loss of vowel length distinctions
-ɫɛβˈarɛ > lɛβˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-lɛβˈarɛ > lɛvˈarɛ	/β/ > /v/
-lɛvˈarɛ		Final form
+STAGE 2: DALMATIAN
+lˈɛpɔrɛ > ljˈepɔrɛ	Stressed /ɛ/ diphthongizes to /je/
+ljˈepɔrɛ > ljˈapɔrɛ	Stressed /e/ > /a/
+ljˈapɔrɛ > ljˈapore	Unstressed /ɛ, ɔ/ > /e, o/
+ljˈapore > ljˈapor	Loss of final /o, e/
+ljˈapor		Final form
 
 "WOOD": /lˈɪɡnʊ̃ː/ <lignum>
-	>Dalmatian: */lˈɪɲɲʊ/ - /lˈaŋk/ <lanc> [-0.67]
+	>Dalmatian: */ljˈaɲ/ - /lˈaŋk/ <lanc> [-0.6]
 lˈɪɡnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈɪɡnʊ̃ː > lˈɪɡnʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 lˈɪɡnʊ > lˈɪɲɲʊ	Consonant clusters become geminates
-lˈɪɲɲʊ		Final form
+STAGE 3: DALMATIAN
+lˈɪɲɲʊ > lˈɛɲɲʊ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+lˈɛɲɲʊ > lˈɛɲɲo	/ʊ/ merges with /o/ [UNCERTAIN]
+lˈɛɲɲo > ljˈeɲɲo	Stressed /ɛ/ diphthongizes to /je/
+ljˈeɲɲo > ljˈaɲɲo	Stressed /e/ > /a/
+ljˈaɲɲo > ljˈaɲɲ	Loss of final /o, e/
+ljˈaɲɲ > ljˈaɲ	Degemination of final consonants
+ljˈaɲ		Final form
 
 "TONGUE": /lˈɪŋɡʷãː/ <linguam>
-	>Dalmatian: */lˈiŋɡwa/ - /lˈaŋɡa/ <langa> [-0.29]
+	>Dalmatian: */lˈajŋɡwa/ - /lˈaŋɡa/ <langa> [-0.25]
 lˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈɪŋɡʷãː > lˈɪŋɡʷã	Loss of vowel length distinctions
@@ -989,18 +1046,25 @@ lˈɪŋɡʷa > lˈɪŋɡwa	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word m
 STAGE 3: ITALO-DALMATIAN
 lˈɪŋɡwa > lˈiːŋɡwa	/ŋk, ŋɡ/ lengthens preceding vowel
 lˈiːŋɡwa > lˈiŋɡwa	Loss of vowel length
-lˈiŋɡwa		Final form
+STAGE 4: DALMATIAN
+lˈiŋɡwa > lˈajŋɡwa	Stressed /i/ diphthongizes to /aj/
+lˈajŋɡwa		Final form
 
 "PLACE": /ɫˈɔkʊ̃ː/ <locum>
-	>Dalmatian: */lˈɔkʊ/ - /lˈuk/ <luc> [-0.4]
+	>Dalmatian: */lwˈak/ - /lˈuk/ <luc> [-0.4]
 ɫˈɔkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɔkʊ̃ː > lˈɔkʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈɔkʊ̃ː > lˈɔkʊ	Loss of vowel nasalization
-lˈɔkʊ		Final form
+STAGE 2: DALMATIAN
+lˈɔkʊ > lˈɔko	/ʊ/ merges with /o/ [UNCERTAIN]
+lˈɔko > lwˈeko	Stressed /ɔ/ diphthongizes to /we/
+lwˈeko > lwˈako	Stressed /e/ > /a/
+lwˈako > lwˈak	Loss of final /o, e/
+lwˈak		Final form
 
 "LONG": /ɫˈɔŋɡʊ̃ː/ <longum>
-	>Dalmatian: */lˈoŋɡʊ/ - /lwˈaŋɡ/ <luang> [-0.5]
+	>Dalmatian: */lˈawŋɡ/ - /lwˈaŋɡ/ <luang> [-0.33]
 ɫˈɔŋɡʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɔŋɡʊ̃ː > lˈɔŋɡʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1008,10 +1072,14 @@ lˈɔŋɡʊ̃ː > lˈɔŋɡʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 lˈɔŋɡʊ > lˈoːŋɡʊ	/ŋk, ŋɡ/ lengthens preceding vowel
 lˈoːŋɡʊ > lˈoŋɡʊ	Loss of vowel length
-lˈoŋɡʊ		Final form
+STAGE 3: DALMATIAN
+lˈoŋɡʊ > lˈoŋɡo	/ʊ/ merges with /o/ [UNCERTAIN]
+lˈoŋɡo > lˈawŋɡo	Stressed /o/ diphthongizes to /aw/
+lˈawŋɡo > lˈawŋɡ	Loss of final /o, e/
+lˈawŋɡ		Final form
 
 "LIGHT": /lˈuːkɛ̃ː/ <lūcem>
-	>Dalmatian: */lˈuʧɛ/ - /lˈojk/ <loic> [-0.6]
+	>Dalmatian: */lˈuʧ/ - /lˈojk/ <loic> [-0.6]
 lˈuːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈuːkɛ̃ː > lˈukɛ̃	Loss of vowel length distinctions
@@ -1020,48 +1088,49 @@ STAGE 2: ITALO-WESTERN ROMANCE
 lˈukɛ > lˈukʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 lˈukʲɛ > lˈuʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-lˈuʧɛ		Final form
-
-"MOON": /ɫˈuːnãː/ <lunam>
-	>Dalmatian: */lˈuna/ - /lˈojna/ <loina> [-0.33]
-ɫˈuːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈuːnãː > ɫˈunã	Loss of vowel length distinctions
-ɫˈunã > lˈunã	Neutralization of /ɫ, lʲ/ > /l/
-lˈunã > lˈuna	Loss of vowel nasalization
-lˈuna		Final form
+STAGE 4: DALMATIAN
+lˈuʧɛ > lˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
+lˈuʧe > lˈuʧ	Loss of final /o, e/
+lˈuʧ		Final form
 
 "HAND": /mˈanʊ̃ː/ <manum>
-	>Dalmatian: */mˈanʊ/ - /mˈuŋ~mwˈɔŋ/ <mun~muon> [-0.6]
+	>Dalmatian: */mˈun/ - /mˈuŋ~mwˈɔŋ/ <mun~muon> [-0.25]
 mˈanʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈanʊ̃ː > mˈanʊ	Loss of vowel nasalization
-mˈanʊ		Final form
-
-"SEA": /mˈarɛ/ <mare>
-	>Dalmatian: */mˈarɛ/ - /mˈur/ <mur> [-0.4]
-mˈarɛ		Etymon
-mˈarɛ		Final form
+STAGE 2: DALMATIAN
+mˈanʊ > mˈano	/ʊ/ merges with /o/ [UNCERTAIN]
+mˈano > mˈuno	Stressed /a/ > /u/ before nasals and /r/
+mˈuno > mˈun	Loss of final /o, e/
+mˈun		Final form
 
 "MATURE": /maːtˈuːrʊ̃ː/ <mātūrum>
-	>Dalmatian: */matˈurʊ/ - /matˈojr/ <matoir> [-0.43]
+	>Dalmatian: */matˈur/ - /matˈojr/ <matoir> [-0.29]
 maːtˈuːrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 maːtˈuːrʊ̃ː > matˈurʊ̃ː	Loss of vowel length distinctions
 matˈurʊ̃ː > matˈurʊ	Loss of vowel nasalization
-matˈurʊ		Final form
+STAGE 2: DALMATIAN
+matˈurʊ > matˈuro	/ʊ/ merges with /o/ [UNCERTAIN]
+matˈuro > matˈur	Loss of final /o, e/
+matˈur		Final form
 
 "DOCTOR": /mˈɛdɪkʊ̃ː/ <medicum>
-	>Dalmatian: */mˈɛdkʊ/ - /mˈedko/ <medco> [-0.33]
+	>Dalmatian: */mjˈadk/ - /mˈedko/ <medco> [-0.5]
 mˈɛdɪkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdɪkʊ̃ː > mˈɛdɪkʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 mˈɛdɪkʊ > mˈɛdkʊ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
-mˈɛdkʊ		Final form
+STAGE 3: DALMATIAN
+mˈɛdkʊ > mˈɛdko	/ʊ/ merges with /o/ [UNCERTAIN]
+mˈɛdko > mjˈedko	Stressed /ɛ/ diphthongizes to /je/
+mjˈedko > mjˈadko	Stressed /e/ > /a/
+mjˈadko > mjˈadk	Loss of final /o, e/
+mjˈadk		Final form
 
 "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
-	>Dalmatian: */mˈɛʣʣʊ/ - /mˈezu/ <*mesu> [-0.67]
+	>Dalmatian: */mjˈaʣ/ - /mˈezu/ <*mesu> [-0.8]
 mˈɛdiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ː > mˈɛdjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -1069,67 +1138,87 @@ mˈɛdjʊ̃ː > mˈɛdʲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /t
 mˈɛdʲʊ̃ː > mˈɛdʲʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 mˈɛdʲʊ > mˈɛʣʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-mˈɛʣʊ > mˈɛʣʣʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-mˈɛʣʣʊ		Final form
+STAGE 3: DALMATIAN
+mˈɛʣʊ > mˈɛʣo	/ʊ/ merges with /o/ [UNCERTAIN]
+mˈɛʣo > mjˈeʣo	Stressed /ɛ/ diphthongizes to /je/
+mjˈeʣo > mjˈaʣo	Stressed /e/ > /a/
+mjˈaʣo > mjˈaʣ	Loss of final /o, e/
+mjˈaʣ		Final form
 
 "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
-	>Dalmatian: */mˈillɛ/ - /mˈel/ <mel> [-0.5]
+	>Dalmatian: */mˈajl/ - /mˈel/ <mel> [-0.4]
 mˈiːlʲlʲɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈiːlʲlʲɛ > mˈilʲlʲɛ	Loss of vowel length distinctions
 mˈilʲlʲɛ > mˈillɛ	Neutralization of /ɫ, lʲ/ > /l/
-mˈillɛ		Final form
+STAGE 2: DALMATIAN
+mˈillɛ > mˈajllɛ	Stressed /i/ diphthongizes to /aj/
+mˈajllɛ > mˈajlle	Unstressed /ɛ, ɔ/ > /e, o/
+mˈajlle > mˈajll	Loss of final /o, e/
+mˈajll > mˈajl	Degemination of final consonants
+mˈajl		Final form
 
 "DIE": /mɔrˈiːrɛ/ <morīre>
-	>Dalmatian: */mɔrˈirɛ/ - /morˈar/ <morar> [-0.43]
+	>Dalmatian: */morˈajr/ - /morˈar/ <morar> [-0.14]
 mɔrˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔrˈiːrɛ > mɔrˈirɛ	Loss of vowel length distinctions
-mɔrˈirɛ		Final form
+STAGE 2: DALMATIAN
+mɔrˈirɛ > mɔrˈajrɛ	Stressed /i/ diphthongizes to /aj/
+mɔrˈajrɛ > morˈajre	Unstressed /ɛ, ɔ/ > /e, o/
+morˈajre > morˈajr	Loss of final /o, e/
+morˈajr		Final form
 
 "BITE": /mɔrsɪkˈaːrɛ/ <morsicāre>
-	>Dalmatian: */mɔrsɪkˈarɛ/ - /morskwˈɔr/ <morscuor> [-0.5]
+	>Dalmatian: */morsekˈur/ - /morskwˈɔr/ <morscuor> [-0.33]
 mɔrsɪkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔrsɪkˈaːrɛ > mɔrsɪkˈarɛ	Loss of vowel length distinctions
-mɔrsɪkˈarɛ		Final form
-
-"DEATH": /mˈɔrtɛ̃ː/ <mortem>
-	>Dalmatian: */mˈɔrtɛ/ - /mwˈart/ <muart> [-0.5]
-mˈɔrtɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈɔrtɛ̃ː > mˈɔrtɛ̃	Loss of vowel length distinctions
-mˈɔrtɛ̃ > mˈɔrtɛ	Loss of vowel nasalization
-mˈɔrtɛ		Final form
+STAGE 2: DALMATIAN
+mɔrsɪkˈarɛ > mɔrsɛkˈarɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+mɔrsɛkˈarɛ > mɔrsɛkˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+mɔrsɛkˈurɛ > morsekˈure	Unstressed /ɛ, ɔ/ > /e, o/
+morsekˈure > morsekˈur	Loss of final /o, e/
+morsekˈur		Final form
 
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
-	>Dalmatian: */mˈʊltʊ/ - /mwˈalt/ <mualt> [-0.5]
+	>Dalmatian: */mˈawlt/ - /mwˈalt/ <mualt> [-0.33]
 mˈʊɫtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈʊɫtʊ̃ː > mˈʊltʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 mˈʊltʊ̃ː > mˈʊltʊ	Loss of vowel nasalization
-mˈʊltʊ		Final form
+STAGE 2: DALMATIAN
+mˈʊltʊ > mˈolto	/ʊ/ merges with /o/ [UNCERTAIN]
+mˈolto > mˈawlto	Stressed /o/ diphthongizes to /aw/
+mˈawlto > mˈawlt	Loss of final /o, e/
+mˈawlt		Final form
 
 "FLY": /mˈʊskãː/ <muscam>
-	>Dalmatian: */mˈʊska/ - /mwˈaska/ <muasca> [-0.29]
+	>Dalmatian: */mˈawska/ - /mwˈaska/ <muasca> [-0.29]
 mˈʊskãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈʊskãː > mˈʊskã	Loss of vowel length distinctions
 mˈʊskã > mˈʊska	Loss of vowel nasalization
-mˈʊska		Final form
+STAGE 2: DALMATIAN
+mˈʊska > mˈoska	/ʊ/ merges with /o/ [UNCERTAIN]
+mˈoska > mˈawska	Stressed /o/ diphthongizes to /aw/
+mˈawska		Final form
 
 "NOSE": /nˈaːsʊ̃ː/ <nāsum>
-	>Dalmatian: */nˈazʊ/ - /nwˈɔs/ <nuos> [-0.8]
+	>Dalmatian: */nˈaz/ - /nwˈɔs/ <nuos> [-0.6]
 nˈaːsʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈaːsʊ̃ː > nˈasʊ̃ː	Loss of vowel length distinctions
 nˈasʊ̃ː > nˈasʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 nˈasʊ > nˈazʊ	/s, sʲ/ > /z, zʲ/ intervocalically
-nˈazʊ		Final form
+STAGE 3: DALMATIAN
+nˈazʊ > nˈazo	/ʊ/ merges with /o/ [UNCERTAIN]
+nˈazo > nˈaz	Loss of final /o, e/
+nˈaz		Final form
 
 "NONE": /neː‿ipse‿ˈuːnʊ̃ː/ <nē ipse ūnum>
-	>Dalmatian: */ɲipsjˈunʊ/ - /nizˈuŋ/ <nisun> [-0.67]
+	>Dalmatian: */ɲipsʲˈojn/ - /nizˈuŋ/ <nisun> [-0.78]
 neː‿ipse‿ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 neː‿ipse‿ˈuːnʊ̃ː > neːipseˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word
@@ -1139,28 +1228,41 @@ njipsjˈunʊ̃ː > ɲipsjˈunʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/
 ɲipsjˈunʊ̃ː > ɲipsjˈunʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 ɲipsjˈunʊ > ɲipsʲˈunʊ	Palatalization before /j/: /s, z/ > /sʲ, zʲ/
-STAGE 3: ITALO-DALMATIAN
-ɲipsʲˈunʊ > ɲipsjˈunʊ	Depalatalization: /Cʲ/ > /Cj, C/
-ɲipsjˈunʊ		Final form
+STAGE 3: DALMATIAN
+ɲipsʲˈunʊ > ɲipsʲˈuno	/ʊ/ merges with /o/ [UNCERTAIN]
+ɲipsʲˈuno > ɲipsʲˈojno	Stressed /u/ > /oj/ before nasals
+ɲipsʲˈojno > ɲipsʲˈojn	Loss of final /o, e/
+ɲipsʲˈojn		Final form
 
 "NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
-	>Dalmatian: */nɛkˈunʊ/ - /nenʧˈojn/ <nenčoin> [-0.75]
+	>Dalmatian: */nekˈojn/ - /nenʧˈojn/ <nenčoin> [-0.25]
 nɛk‿ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɛk‿ˈuːnʊ̃ː > nɛkˈuːnʊ̃ː	Multiword expressions re-analized as single phonological word
 nɛkˈuːnʊ̃ː > nɛkˈunʊ̃ː	Loss of vowel length distinctions
 nɛkˈunʊ̃ː > nɛkˈunʊ	Loss of vowel nasalization
-nɛkˈunʊ		Final form
+STAGE 2: DALMATIAN
+nɛkˈunʊ > nɛkˈuno	/ʊ/ merges with /o/ [UNCERTAIN]
+nɛkˈuno > nɛkˈojno	Stressed /u/ > /oj/ before nasals
+nɛkˈojno > nekˈojno	Unstressed /ɛ, ɔ/ > /e, o/
+nekˈojno > nekˈojn	Loss of final /o, e/
+nekˈojn		Final form
 
 "BLACK": /nˈɪɡrʊ̃ː/ <nigrum>
-	>Dalmatian: */nˈɪɡrʊ/ - /njˈar/ <*niar> [-0.67]
+	>Dalmatian: */njˈaɡr/ - /njˈar/ <*niar> [-0.17]
 nˈɪɡrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɪɡrʊ̃ː > nˈɪɡrʊ	Loss of vowel nasalization
-nˈɪɡrʊ		Final form
+STAGE 2: DALMATIAN
+nˈɪɡrʊ > nˈɛɡrʊ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+nˈɛɡrʊ > nˈɛɡro	/ʊ/ merges with /o/ [UNCERTAIN]
+nˈɛɡro > njˈeɡro	Stressed /ɛ/ diphthongizes to /je/
+njˈeɡro > njˈaɡro	Stressed /e/ > /a/
+njˈaɡro > njˈaɡr	Loss of final /o, e/
+njˈaɡr		Final form
 
 "SNOW": /nˈɪwɛ̃ː/ <nivem>
-	>Dalmatian: */nˈɛvɛ/ - /nˈaj/ <naj> [-0.6]
+	>Dalmatian: */njˈav/ - /nˈaj/ <naj> [-0.4]
 nˈɪwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɪwɛ̃ː > nˈɪβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1170,25 +1272,28 @@ STAGE 2: CONTINENTAL ROMANCE
 nˈɪβɛ > nˈɛβɛ	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
 STAGE 3: ITALO-WESTERN ROMANCE
 nˈɛβɛ > nˈɛvɛ	/β/ > /v/
-nˈɛvɛ		Final form
+STAGE 4: DALMATIAN
+nˈɛvɛ > njˈevɛ	Stressed /ɛ/ diphthongizes to /je/
+njˈevɛ > njˈavɛ	Stressed /e/ > /a/
+njˈavɛ > njˈave	Unstressed /ɛ, ɔ/ > /e, o/
+njˈave > njˈav	Loss of final /o, e/
+njˈav		Final form
 
 "NIGHT": /nˈɔktɛ̃ː/ <noctem>
-	>Dalmatian: */nˈɔttɛ/ - /nwˈɔt/ <nuot> [-0.5]
+	>Dalmatian: */nwˈat/ - /nwˈɔt/ <nuot> [-0.2]
 nˈɔktɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɔktɛ̃ː > nˈɔktɛ̃	Loss of vowel length distinctions
 nˈɔktɛ̃ > nˈɔktɛ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 nˈɔktɛ > nˈɔttɛ	Consonant clusters become geminates
-nˈɔttɛ		Final form
-
-"NAME": /nˈoːmɛ̃ː/ <nōmen>
-	>Dalmatian: */nˈomɛ/ - /nˈawŋ~nˈawm/ <naun~naum> [-0.6]
-nˈoːmɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
-nˈomɛ̃ > nˈomɛ	Loss of vowel nasalization
-nˈomɛ		Final form
+STAGE 3: DALMATIAN
+nˈɔttɛ > nwˈettɛ	Stressed /ɔ/ diphthongizes to /we/
+nwˈettɛ > nwˈattɛ	Stressed /e/ > /a/
+nwˈattɛ > nwˈatte	Unstressed /ɛ, ɔ/ > /e, o/
+nwˈatte > nwˈatt	Loss of final /o, e/
+nwˈatt > nwˈat	Degemination of final consonants
+nwˈat		Final form
 
 "NOT": /noːn/ <nōn>
 	>Dalmatian: */non/ - /no~noŋ/ <no~non> [-0.33]
@@ -1198,21 +1303,28 @@ noːn > non	Loss of vowel length distinctions
 non		Final form
 
 "WE": /nˈoːs/ <nōs>
-	>Dalmatian: */nˈos/ - /nˈoj/ <noj> [-0.25]
+	>Dalmatian: */nˈaws/ - /nˈoj/ <noj> [-0.6]
 nˈoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːs > nˈos	Loss of vowel length distinctions
-nˈos		Final form
+STAGE 2: DALMATIAN
+nˈos > nˈaws	Stressed /o/ diphthongizes to /aw/
+nˈaws		Final form
 
 "OUR": /nˈɔstrʊ̃ː/ <nostrum>
-	>Dalmatian: */nˈɔstrʊ/ - /nwˈester/ <nuester> [-0.5]
+	>Dalmatian: */nwˈastr/ - /nwˈester/ <nuester> [-0.25]
 nˈɔstrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɔstrʊ̃ː > nˈɔstrʊ	Loss of vowel nasalization
-nˈɔstrʊ		Final form
+STAGE 2: DALMATIAN
+nˈɔstrʊ > nˈɔstro	/ʊ/ merges with /o/ [UNCERTAIN]
+nˈɔstro > nwˈestro	Stressed /ɔ/ diphthongizes to /we/
+nwˈestro > nwˈastro	Stressed /e/ > /a/
+nwˈastro > nwˈastr	Loss of final /o, e/
+nwˈastr		Final form
 
 "NINE": /nˈowɛ̃/ <novem>
-	>Dalmatian: */nˈɔvɛ/ - /nˈu/ <nu> [-0.6]
+	>Dalmatian: */nwˈav/ - /nˈu/ <nu> [-0.6]
 nˈowɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈowɛ̃ > nˈoβɛ̃	Pre-vocalic /w/ > /β/
@@ -1221,20 +1333,30 @@ STAGE 2: CONTINENTAL ROMANCE
 nˈoβɛ > nˈɔβɛ	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
 STAGE 3: ITALO-WESTERN ROMANCE
 nˈɔβɛ > nˈɔvɛ	/β/ > /v/
-nˈɔvɛ		Final form
+STAGE 4: DALMATIAN
+nˈɔvɛ > nwˈevɛ	Stressed /ɔ/ diphthongizes to /we/
+nwˈevɛ > nwˈavɛ	Stressed /e/ > /a/
+nwˈavɛ > nwˈave	Unstressed /ɛ, ɔ/ > /e, o/
+nwˈave > nwˈav	Loss of final /o, e/
+nwˈav		Final form
 
 "NEW": /nˈɔwʊ̃ː/ <novum>
-	>Dalmatian: */nˈɔvʊ/ - /nˈuf/ <nuf> [-0.6]
+	>Dalmatian: */nwˈav/ - /nˈuf/ <nuf> [-0.6]
 nˈɔwʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɔwʊ̃ː > nˈɔβʊ̃ː	Pre-vocalic /w/ > /β/
 nˈɔβʊ̃ː > nˈɔβʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 nˈɔβʊ > nˈɔvʊ	/β/ > /v/
-nˈɔvʊ		Final form
+STAGE 3: DALMATIAN
+nˈɔvʊ > nˈɔvo	/ʊ/ merges with /o/ [UNCERTAIN]
+nˈɔvo > nwˈevo	Stressed /ɔ/ diphthongizes to /we/
+nwˈevo > nwˈavo	Stressed /e/ > /a/
+nwˈavo > nwˈav	Loss of final /o, e/
+nwˈav		Final form
 
 "NUT": /nˈʊkɛ̃ː/ <nucem>
-	>Dalmatian: */nˈʊʧɛ/ - /nˈawk/ <nauc> [-0.6]
+	>Dalmatian: */nˈawʧ/ - /nˈawk/ <nauc> [-0.2]
 nˈʊkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈʊkɛ̃ː > nˈʊkɛ̃	Loss of vowel length distinctions
@@ -1243,19 +1365,29 @@ STAGE 2: ITALO-WESTERN ROMANCE
 nˈʊkɛ > nˈʊkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 nˈʊkʲɛ > nˈʊʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-nˈʊʧɛ		Final form
+STAGE 4: DALMATIAN
+nˈʊʧɛ > nˈoʧɛ	/ʊ/ merges with /o/ [UNCERTAIN]
+nˈoʧɛ > nˈawʧɛ	Stressed /o/ diphthongizes to /aw/
+nˈawʧɛ > nˈawʧe	Unstressed /ɛ, ɔ/ > /e, o/
+nˈawʧe > nˈawʧ	Loss of final /o, e/
+nˈawʧ		Final form
 
 "EIGHT": /ˈɔktoː/ <octō>
-	>Dalmatian: */ˈɔtto/ - /wˈapto/ <uapto> [-0.5]
+	>Dalmatian: */wˈat/ - /wˈapto/ <uapto> [-0.33]
 ˈɔktoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔktoː > ˈɔkto	Loss of vowel length distinctions
 STAGE 2: ITALO-DALMATIAN
 ˈɔkto > ˈɔtto	Consonant clusters become geminates
-ˈɔtto		Final form
+STAGE 3: DALMATIAN
+ˈɔtto > wˈetto	Stressed /ɔ/ diphthongizes to /we/
+wˈetto > wˈatto	Stressed /e/ > /a/
+wˈatto > wˈatt	Loss of final /o, e/
+wˈatt > wˈat	Degemination of final consonants
+wˈat		Final form
 
 "EYES": /ˈɔkʊɫoːs/ <oculōs>
-	>Dalmatian: */ˈɔkkjos/ - /wˈakli~vˈakli/ <uacli~vacli> [-0.86]
+	>Dalmatian: */wˈaklos/ - /wˈakli~vˈakli/ <uacli~vacli> [-0.29]
 ˈɔkʊɫoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊɫoːs > ˈɔkʊɫos	Loss of vowel length distinctions
@@ -1263,13 +1395,14 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊlos > ˈɔklos	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
 STAGE 2: CONTINENTAL ROMANCE
 ˈɔklos > ˈɔkʎos	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-DALMATIAN
-ˈɔkʎos > ˈɔkjos	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-ˈɔkjos > ˈɔkkjos	Invervocalic plosives geminated before glides
-ˈɔkkjos		Final form
+STAGE 3: DALMATIAN
+ˈɔkʎos > ˈɔklos	/ʎ/ merged with /l/ except intervocalically
+ˈɔklos > wˈeklos	Stressed /ɔ/ diphthongizes to /we/
+wˈeklos > wˈaklos	Stressed /e/ > /a/
+wˈaklos		Final form
 
 "EYE": /ˈɔkʊɫʊ̃ː/ <oculum>
-	>Dalmatian: */ˈɔkkjʊ/ - /wˈaklo~vˈaklo/ <uaclo~vaclo> [-0.83]
+	>Dalmatian: */wˈakl/ - /wˈaklo~vˈaklo/ <uaclo~vaclo> [-0.17]
 ˈɔkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊɫʊ̃ː > ˈɔkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1277,20 +1410,29 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔklʊ̃ː > ˈɔklʊ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 ˈɔklʊ > ˈɔkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-DALMATIAN
-ˈɔkʎʊ > ˈɔkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-ˈɔkjʊ > ˈɔkkjʊ	Invervocalic plosives geminated before glides
-ˈɔkkjʊ		Final form
+STAGE 3: DALMATIAN
+ˈɔkʎʊ > ˈɔkʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈɔkʎo > ˈɔklo	/ʎ/ merged with /l/ except intervocalically
+ˈɔklo > wˈeklo	Stressed /ɔ/ diphthongizes to /we/
+wˈeklo > wˈaklo	Stressed /e/ > /a/
+wˈaklo > wˈakl	Loss of final /o, e/
+wˈakl		Final form
 
 "BONE": /ˈɔssʊ̃ː/ <ossum>
-	>Dalmatian: */ˈɔssʊ/ - /vwˈas/ <vuas> [-1.0]
+	>Dalmatian: */wˈas/ - /vwˈas/ <vuas> [-0.2]
 ˈɔssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔssʊ̃ː > ˈɔssʊ	Loss of vowel nasalization
-ˈɔssʊ		Final form
+STAGE 2: DALMATIAN
+ˈɔssʊ > ˈɔsso	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈɔsso > wˈesso	Stressed /ɔ/ diphthongizes to /we/
+wˈesso > wˈasso	Stressed /e/ > /a/
+wˈasso > wˈass	Loss of final /o, e/
+wˈass > wˈas	Degemination of final consonants
+wˈas		Final form
 
 "EGG": /ˈoːwʊ̃ː/ <ōvum>
-	>Dalmatian: */ˈɔvʊ/ - /jˈuf/ <juf> [-1.0]
+	>Dalmatian: */wˈav/ - /jˈuf/ <juf> [-0.75]
 ˈoːwʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈoːwʊ̃ː > ˈoːβʊ̃ː	Pre-vocalic /w/ > /β/
@@ -1300,61 +1442,62 @@ STAGE 2: CONTINENTAL ROMANCE
 ˈoβʊ > ˈɔβʊ	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
 STAGE 3: ITALO-WESTERN ROMANCE
 ˈɔβʊ > ˈɔvʊ	/β/ > /v/
-ˈɔvʊ		Final form
-
-"BREAD": /pˈaːnɛ̃ː/ <pānem>
-	>Dalmatian: */pˈanɛ/ - /pˈun/ <pun> [-0.4]
-pˈaːnɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
-pˈanɛ̃ > pˈanɛ	Loss of vowel nasalization
-pˈanɛ		Final form
+STAGE 4: DALMATIAN
+ˈɔvʊ > ˈɔvo	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈɔvo > wˈevo	Stressed /ɔ/ diphthongizes to /we/
+wˈevo > wˈavo	Stressed /e/ > /a/
+wˈavo > wˈav	Loss of final /o, e/
+wˈav		Final form
 
 "WORD": /parˈabɔɫãː/ <parabolam>
-	>Dalmatian: */parˈabɔla/ - /parˈawla/ <paraula> [-0.22]
+	>Dalmatian: */parˈabola/ - /parˈawla/ <paraula> [-0.22]
 parˈabɔɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 parˈabɔɫãː > parˈabɔɫã	Loss of vowel length distinctions
 parˈabɔɫã > parˈabɔlã	Neutralization of /ɫ, lʲ/ > /l/
 parˈabɔlã > parˈabɔla	Loss of vowel nasalization
-parˈabɔla		Final form
+STAGE 2: DALMATIAN
+parˈabɔla > parˈabola	Unstressed /ɛ, ɔ/ > /e, o/
+parˈabola		Final form
 
 "LITTLE": /pˈau̯kʊ̃ː/ <paucum>
-	>Dalmatian: */pˈau̯kʊ/ - /pˈawk/ <pauc> [-0.43]
+	>Dalmatian: */pˈau̯k/ - /pˈawk/ <pauc> [-0.33]
 pˈau̯kʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯kʊ̃ː > pˈau̯kʊ	Loss of vowel nasalization
-pˈau̯kʊ		Final form
+STAGE 2: DALMATIAN
+pˈau̯kʊ > pˈau̯ko	/ʊ/ merges with /o/ [UNCERTAIN]
+pˈau̯ko > pˈau̯k	Loss of final /o, e/
+pˈau̯k		Final form
 
 "POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
-	>Dalmatian: */pˈau̯prɛ/ - /pˈawper/ <*pauper> [-0.5]
+	>Dalmatian: */pˈau̯pr/ - /pˈawper/ <*pauper> [-0.43]
 pˈau̯pɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
 pˈau̯pɛrɛ̃ > pˈau̯pɛrɛ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 pˈau̯pɛrɛ > pˈau̯prɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
-pˈau̯prɛ		Final form
-
-"BREAST": /pˈɛktʊ̃ː/ <pectum>
-	>Dalmatian: */pˈɛttʊ/ - /pjˈat/ <pjat> [-0.67]
-pˈɛktʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛktʊ̃ː > pˈɛktʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-pˈɛktʊ > pˈɛttʊ	Consonant clusters become geminates
-pˈɛttʊ		Final form
+STAGE 3: DALMATIAN
+pˈau̯prɛ > pˈau̯pre	Unstressed /ɛ, ɔ/ > /e, o/
+pˈau̯pre > pˈau̯pr	Loss of final /o, e/
+pˈau̯pr		Final form
 
 "FOOT": /pˈɛdɛ̃ː/ <pedem>
-	>Dalmatian: */pˈɛdɛ/ - /pˈi/ <pi> [-0.6]
+	>Dalmatian: */pjˈad/ - /pˈi/ <pi> [-0.6]
 pˈɛdɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛdɛ̃ː > pˈɛdɛ̃	Loss of vowel length distinctions
 pˈɛdɛ̃ > pˈɛdɛ	Loss of vowel nasalization
-pˈɛdɛ		Final form
+STAGE 2: DALMATIAN
+pˈɛdɛ > pjˈedɛ	Stressed /ɛ/ diphthongizes to /je/
+pjˈedɛ > pjˈadɛ	Stressed /e/ > /a/
+pjˈadɛ > pjˈade	Unstressed /ɛ, ɔ/ > /e, o/
+pjˈade > pjˈad	Loss of final /o, e/
+pjˈad		Final form
 
 "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
-	>Dalmatian: */pedˈukkjʊ/ - /pedˈoklo/ <pedóclo> [-0.44]
+	>Dalmatian: */pedˈukl/ - /pedˈoklo/ <pedóclo> [-0.25]
 peːdˈukʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 peːdˈukʊɫʊ̃ː > pedˈukʊɫʊ̃ː	Loss of vowel length distinctions
@@ -1363,59 +1506,68 @@ pedˈukʊlʊ̃ː > pedˈuklʊ̃ː	Unstressed /ʊ/ deleted between plosives and i
 pedˈuklʊ̃ː > pedˈuklʊ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 pedˈuklʊ > pedˈukʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-DALMATIAN
-pedˈukʎʊ > pedˈukjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-pedˈukjʊ > pedˈukkjʊ	Invervocalic plosives geminated before glides
-pedˈukkjʊ		Final form
-
-"SKIN": /pˈɛlʲlʲɛ̃ː/ <pellem>
-	>Dalmatian: */pˈɛllɛ/ - /pjˈal/ <pial> [-0.67]
-pˈɛlʲlʲɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛlʲlʲɛ̃ː > pˈɛlʲlʲɛ̃	Loss of vowel length distinctions
-pˈɛlʲlʲɛ̃ > pˈɛllɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-pˈɛllɛ̃ > pˈɛllɛ	Loss of vowel nasalization
-pˈɛllɛ		Final form
+STAGE 3: DALMATIAN
+pedˈukʎʊ > pedˈukʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+pedˈukʎo > pedˈuklo	/ʎ/ merged with /l/ except intervocalically
+pedˈuklo > pedˈukl	Loss of final /o, e/
+pedˈukl		Final form
 
 "FEATHER": /pˈɛnnãː/ <pennam>
-	>Dalmatian: */pˈɛnna/ - /pˈajna/ <paina> [-0.33]
+	>Dalmatian: */pjˈanna/ - /pˈajna/ <paina> [-0.29]
 pˈɛnnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛnnãː > pˈɛnnã	Loss of vowel length distinctions
 pˈɛnnã > pˈɛnna	Loss of vowel nasalization
-pˈɛnna		Final form
+STAGE 2: DALMATIAN
+pˈɛnna > pjˈenna	Stressed /ɛ/ diphthongizes to /je/
+pjˈenna > pjˈanna	Stressed /e/ > /a/
+pjˈanna		Final form
 
 "STONE": /pˈɛtrãː/ <petram>
-	>Dalmatian: */pˈɛtra/ - /pˈitra/ <pitra> [-0.17]
+	>Dalmatian: */pjˈatra/ - /pˈitra/ <pitra> [-0.29]
 pˈɛtrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛtrãː > pˈɛtrã	Loss of vowel length distinctions
 pˈɛtrã > pˈɛtra	Loss of vowel nasalization
-pˈɛtra		Final form
+STAGE 2: DALMATIAN
+pˈɛtra > pjˈetra	Stressed /ɛ/ diphthongizes to /je/
+pjˈetra > pjˈatra	Stressed /e/ > /a/
+pjˈatra		Final form
 
 "HAIR": /pˈɪɫʊ̃ː/ <pilum>
-	>Dalmatian: */pˈɪlʊ/ - /pˈajl/ <pail> [-0.6]
+	>Dalmatian: */pjˈal/ - /pˈajl/ <pail> [-0.4]
 pˈɪɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɪɫʊ̃ː > pˈɪlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 pˈɪlʊ̃ː > pˈɪlʊ	Loss of vowel nasalization
-pˈɪlʊ		Final form
+STAGE 2: DALMATIAN
+pˈɪlʊ > pˈɛlʊ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+pˈɛlʊ > pˈɛlo	/ʊ/ merges with /o/ [UNCERTAIN]
+pˈɛlo > pjˈelo	Stressed /ɛ/ diphthongizes to /je/
+pjˈelo > pjˈalo	Stressed /e/ > /a/
+pjˈalo > pjˈal	Loss of final /o, e/
+pjˈal		Final form
 
-"FISH": /pˈɪskɛ̃ː/ <piscem>
-	>Dalmatian: */pˈɪʃʃɛ/ - /pjˈas/ <pias> [-0.83]
-pˈɪskɛ̃ː		Etymon
+"WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
+	>Dalmatian: */plˈuɲʤer/ - /plˈuŋɡur~plˈuŋɡro/ <plungur~plungro> [-0.38]
+pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɪskɛ̃ː > pˈɪskɛ̃	Loss of vowel length distinctions
-pˈɪskɛ̃ > pˈɪskɛ	Loss of vowel nasalization
+pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
 STAGE 2: ITALO-WESTERN ROMANCE
-pˈɪskɛ > pˈɪskʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+plˈaŋɡɛrɛ > plˈaŋɡʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+plˈaŋɡʲɛrɛ > pʎˈaŋɡʲɛrɛ	/pl, fl/ > /pʎ, fʎ/
 STAGE 3: ITALO-DALMATIAN
-pˈɪskʲɛ > pˈɪʃɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-pˈɪʃɛ > pˈɪʃʃɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-pˈɪʃʃɛ		Final form
+pʎˈaŋɡʲɛrɛ > pʎˈaɲɡʲɛrɛ	/ŋ/ assimilates in place to adjacent consonants
+pʎˈaɲɡʲɛrɛ > pʎˈaɲʤɛrɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 4: DALMATIAN
+pʎˈaɲʤɛrɛ > plˈaɲʤɛrɛ	/ʎ/ merged with /l/ except intervocalically
+plˈaɲʤɛrɛ > plˈuɲʤɛrɛ	Stressed /a/ > /u/ before nasals and /r/
+plˈuɲʤɛrɛ > plˈuɲʤere	Unstressed /ɛ, ɔ/ > /e, o/
+plˈuɲʤere > plˈuɲʤer	Loss of final /o, e/
+plˈuɲʤer		Final form
 
 "FULL": /pɫˈeːnʊ̃ː/ <plēnum>
-	>Dalmatian: */pjˈenʊ/ - /plˈajn/ <plain> [-0.67]
+	>Dalmatian: */plˈan/ - /plˈajn/ <plain> [-0.17]
 pɫˈeːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈeːnʊ̃ː > pɫˈenʊ̃ː	Loss of vowel length distinctions
@@ -1423,12 +1575,15 @@ pɫˈenʊ̃ː > plˈenʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 plˈenʊ̃ː > plˈenʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 plˈenʊ > pʎˈenʊ	/pl, fl/ > /pʎ, fʎ/
-STAGE 3: ITALO-DALMATIAN
-pʎˈenʊ > pjˈenʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-pjˈenʊ		Final form
+STAGE 3: DALMATIAN
+pʎˈenʊ > pʎˈeno	/ʊ/ merges with /o/ [UNCERTAIN]
+pʎˈeno > plˈeno	/ʎ/ merged with /l/ except intervocalically
+plˈeno > plˈano	Stressed /e/ > /a/
+plˈano > plˈan	Loss of final /o, e/
+plˈan		Final form
 
 "RAIN": /pɫˈʊwiãː/ <pluviam>
-	>Dalmatian: */pjˈʊvja/ - /plwˈaja~pluv/ <pluaja~pluv> [-0.57]
+	>Dalmatian: */plˈawvja/ - /plwˈaja~pluv/ <pluaja~pluv> [-0.38]
 pɫˈʊwiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈʊwiãː > pɫˈʊβiãː	Pre-vocalic /w/ > /β/
@@ -1439,26 +1594,14 @@ plˈʊβjã > plˈʊβja	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 plˈʊβja > plˈʊvja	/β/ > /v/
 plˈʊvja > pʎˈʊvja	/pl, fl/ > /pʎ, fʎ/
-STAGE 3: ITALO-DALMATIAN
-pʎˈʊvja > pjˈʊvja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-pjˈʊvja		Final form
-
-"PIG": /pˈɔrkʊ̃ː/ <porcum>
-	>Dalmatian: */pˈɔrkʊ/ - /pwˈark/ <puarc> [-0.5]
-pˈɔrkʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɔrkʊ̃ː > pˈɔrkʊ	Loss of vowel nasalization
-pˈɔrkʊ		Final form
-
-"CAN": /poːtˈeːrɛ/ <pōtēre>
-	>Dalmatian: */potˈerɛ/ - /potˈar/ <potar> [-0.29]
-poːtˈeːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-poːtˈeːrɛ > potˈerɛ	Loss of vowel length distinctions
-potˈerɛ		Final form
+STAGE 3: DALMATIAN
+pʎˈʊvja > pʎˈovja	/ʊ/ merges with /o/ [UNCERTAIN]
+pʎˈovja > plˈovja	/ʎ/ merged with /l/ except intervocalically
+plˈovja > plˈawvja	Stressed /o/ diphthongizes to /aw/
+plˈawvja		Final form
 
 "FOUR": /kʷˈattuɔr/ <quattuor>
-	>Dalmatian: */kwˈattrɔ/ - /kwˈatro/ <quatro> [-0.25]
+	>Dalmatian: */kwˈattr/ - /kwˈatro/ <quatro> [-0.29]
 kʷˈattuɔr		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈattuɔr > kʷˈattɔr	/uɔ/ > /ɔ/
@@ -1466,27 +1609,37 @@ STAGE 2: CONTINENTAL ROMANCE
 kʷˈattɔr > kʷˈattrɔ	Metathesis of final /Er, Or/ > /rE, rO/
 STAGE 3: ITALO-WESTERN ROMANCE
 kʷˈattrɔ > kwˈattrɔ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
-kwˈattrɔ		Final form
+STAGE 4: DALMATIAN
+kwˈattrɔ > kwˈattro	Unstressed /ɛ, ɔ/ > /e, o/
+kwˈattro > kwˈattr	Loss of final /o, e/
+kwˈattr		Final form
 
 "WHO": /kʷˈɛ̃ː/ <quem>
-	>Dalmatian: */kˈɛ/ - /ʧˈi/ <ci> [-0.67]
+	>Dalmatian: */kjˈa/ - /ʧˈi/ <ci> [-0.75]
 kʷˈɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈɛ̃ː > kʷˈɛ̃	Loss of vowel length distinctions
 kʷˈɛ̃ > kʷˈɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 kʷˈɛ > kˈɛ	/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels
-kˈɛ		Final form
+STAGE 3: DALMATIAN
+kˈɛ > kjˈe	Stressed /ɛ/ diphthongizes to /je/
+kjˈe > kjˈa	Stressed /e/ > /a/
+kjˈa		Final form
 
 "WHAT": /kʷˈɪd/ <quid>
-	>Dalmatian: */kˈɪd/ - /kˈo/ <ko> [-0.5]
+	>Dalmatian: */kjˈad/ - /kˈo/ <ko> [-0.6]
 kʷˈɪd		Etymon
 STAGE 1: ITALO-WESTERN ROMANCE
 kʷˈɪd > kˈɪd	/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels
-kˈɪd		Final form
+STAGE 2: DALMATIAN
+kˈɪd > kˈɛd	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+kˈɛd > kjˈed	Stressed /ɛ/ diphthongizes to /je/
+kjˈed > kjˈad	Stressed /e/ > /a/
+kjˈad		Final form
 
 "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
-	>Dalmatian: */ʧˈiŋkwɛ/ - /ʧˈeŋk/ <cenc> [-0.43]
+	>Dalmatian: */ʧˈajŋkw/ - /ʧˈeŋk/ <cenc> [-0.43]
 kʷˈiːŋkʷɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈiːŋkʷɛ > kʷˈiŋkʷɛ	Loss of vowel length distinctions
@@ -1498,10 +1651,14 @@ STAGE 3: ITALO-DALMATIAN
 kʲˈiŋkwɛ > kʲˈiːŋkwɛ	/ŋk, ŋɡ/ lengthens preceding vowel
 kʲˈiːŋkwɛ > kʲˈiŋkwɛ	Loss of vowel length
 kʲˈiŋkwɛ > ʧˈiŋkwɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-ʧˈiŋkwɛ		Final form
+STAGE 4: DALMATIAN
+ʧˈiŋkwɛ > ʧˈajŋkwɛ	Stressed /i/ diphthongizes to /aj/
+ʧˈajŋkwɛ > ʧˈajŋkwe	Unstressed /ɛ, ɔ/ > /e, o/
+ʧˈajŋkwe > ʧˈajŋkw	Loss of final /o, e/
+ʧˈajŋkw		Final form
 
 "ROOT": /raːdiːkˈiːnãː/ <rādīcīnam>
-	>Dalmatian: */radiʧˈina/ - /radˈajka/ <radaika> [-0.56]
+	>Dalmatian: */radiʧˈajna/ - /radˈajka/ <radaika> [-0.3]
 raːdiːkˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 raːdiːkˈiːnãː > radikˈinã	Loss of vowel length distinctions
@@ -1510,10 +1667,12 @@ STAGE 2: ITALO-WESTERN ROMANCE
 radikˈina > radikʲˈina	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 radikʲˈina > radiʧˈina	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-radiʧˈina		Final form
+STAGE 4: DALMATIAN
+radiʧˈina > radiʧˈajna	Stressed /i/ diphthongizes to /aj/
+radiʧˈajna		Final form
 
 "REASON": /ratiˈoːnɛ̃ː/ <ratiōnem>
-	>Dalmatian: */raʦʦˈonɛ/ - /razˈawn/ <rasaun> [-0.62]
+	>Dalmatian: */raʦˈawn/ - /razˈawn/ <rasaun> [-0.14]
 ratiˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ratiˈoːnɛ̃ː > ratiˈonɛ̃	Loss of vowel length distinctions
@@ -1522,49 +1681,38 @@ ratjˈonɛ̃ > ratʲˈonɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ
 ratʲˈonɛ̃ > ratʲˈonɛ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 ratʲˈonɛ > raʦˈonɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-raʦˈonɛ > raʦʦˈonɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-raʦʦˈonɛ		Final form
-
-"KING": /rˈeːɡɛ̃ː/ <rēgem>
-	>Dalmatian: */rˈe/ - /rˈa/ <ra> [-0.33]
-rˈeːɡɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-rˈeːɡɛ̃ː > rˈeɡɛ̃	Loss of vowel length distinctions
-rˈeɡɛ̃ > rˈeɡɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-rˈeɡɛ > rˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-rˈeɡʲɛ > rˈejɛ	Palatalization: /gj~ɡʲ/ > /j/
-STAGE 3: ITALO-DALMATIAN
-rˈejɛ > rˈe	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
-rˈe		Final form
+STAGE 3: DALMATIAN
+raʦˈonɛ > raʦˈawnɛ	Stressed /o/ diphthongizes to /aw/
+raʦˈawnɛ > raʦˈawne	Unstressed /ɛ, ɔ/ > /e, o/
+raʦˈawne > raʦˈawn	Loss of final /o, e/
+raʦˈawn		Final form
 
 "RED": /rˈʊssʊ̃ː/ <russum>
-	>Dalmatian: */rˈʊssʊ/ - /rˈos/ <ros> [-0.5]
+	>Dalmatian: */rˈaws/ - /rˈos/ <ros> [-0.4]
 rˈʊssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈʊssʊ̃ː > rˈʊssʊ	Loss of vowel nasalization
-rˈʊssʊ		Final form
+STAGE 2: DALMATIAN
+rˈʊssʊ > rˈosso	/ʊ/ merges with /o/ [UNCERTAIN]
+rˈosso > rˈawsso	Stressed /o/ diphthongizes to /aw/
+rˈawsso > rˈawss	Loss of final /o, e/
+rˈawss > rˈaws	Degemination of final consonants
+rˈaws		Final form
 
 "SAND": /sˈabʊɫʊ̃ː/ <sabulum>
-	>Dalmatian: */sˈablʊ/ - /salbwˈoŋ/ <salbuon> [-0.75]
+	>Dalmatian: */sˈabl/ - /salbwˈoŋ/ <salbuon> [-0.75]
 sˈabʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈabʊɫʊ̃ː > sˈabʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 sˈabʊlʊ̃ː > sˈablʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
 sˈablʊ̃ː > sˈablʊ	Loss of vowel nasalization
-sˈablʊ		Final form
-
-"SALT": /sˈaɫɛ̃ː/ <salem>
-	>Dalmatian: */sˈalɛ/ - /swˈal/ <sual> [-0.4]
-sˈaɫɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaɫɛ̃ː > sˈaɫɛ̃	Loss of vowel length distinctions
-sˈaɫɛ̃ > sˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-sˈalɛ̃ > sˈalɛ	Loss of vowel nasalization
-sˈalɛ		Final form
+STAGE 2: DALMATIAN
+sˈablʊ > sˈablo	/ʊ/ merges with /o/ [UNCERTAIN]
+sˈablo > sˈabl	Loss of final /o, e/
+sˈabl		Final form
 
 "SACRED": /sˈaːŋktʊ̃ː/ <sānctum>
-	>Dalmatian: */sˈantʊ/ - /swˈant/ <suant> [-0.33]
+	>Dalmatian: */sˈunt/ - /swˈant/ <suant> [-0.33]
 sˈaːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːŋktʊ̃ː > sˈaŋktʊ̃ː	Loss of vowel length distinctions
@@ -1572,10 +1720,14 @@ sˈaŋktʊ̃ː > sˈaŋtʊ̃ː	Consonant cluster reduction
 sˈaŋtʊ̃ː > sˈaŋtʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 sˈaŋtʊ > sˈantʊ	/ŋ/ assimilates in place to adjacent consonants
-sˈantʊ		Final form
+STAGE 3: DALMATIAN
+sˈantʊ > sˈanto	/ʊ/ merges with /o/ [UNCERTAIN]
+sˈanto > sˈunto	Stressed /a/ > /u/ before nasals and /r/
+sˈunto > sˈunt	Loss of final /o, e/
+sˈunt		Final form
 
 "BLOOD": /sˈaŋɡʷɛ̃ː/ <sanguem>
-	>Dalmatian: */sˈaŋɡwɛ/ - /swˈaŋɡ/ <suang> [-0.43]
+	>Dalmatian: */sˈuŋɡw/ - /swˈaŋɡ/ <suang> [-0.5]
 sˈaŋɡʷɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaŋɡʷɛ̃ː > sˈaŋɡʷɛ̃	Loss of vowel length distinctions
@@ -1585,102 +1737,131 @@ sˈaŋɡʷɛ > sˈaŋɡwɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word m
 STAGE 3: ITALO-DALMATIAN
 sˈaŋɡwɛ > sˈaːŋɡwɛ	/ŋk, ŋɡ/ lengthens preceding vowel
 sˈaːŋɡwɛ > sˈaŋɡwɛ	Loss of vowel length
-sˈaŋɡwɛ		Final form
+STAGE 4: DALMATIAN
+sˈaŋɡwɛ > sˈuŋɡwɛ	Stressed /a/ > /u/ before nasals and /r/
+sˈuŋɡwɛ > sˈuŋɡwe	Unstressed /ɛ, ɔ/ > /e, o/
+sˈuŋɡwe > sˈuŋɡw	Loss of final /o, e/
+sˈuŋɡw		Final form
 
 "KNOW": /sˈapɛrɛ/ <sapere>
-	>Dalmatian: */sˈapɛrɛ/ - /sˈapar/ <sapar> [-0.29]
+	>Dalmatian: */sˈaper/ - /sˈapar/ <sapar> [-0.17]
 sˈapɛrɛ		Etymon
-sˈapɛrɛ		Final form
+STAGE 1: DALMATIAN
+sˈapɛrɛ > sˈapere	Unstressed /ɛ, ɔ/ > /e, o/
+sˈapere > sˈaper	Loss of final /o, e/
+sˈaper		Final form
 
 "KNOW-SBJ-1SG": /sˈapiãː/ <sapiam>
-	>Dalmatian: */sˈappja/ - /sˈapaja/ <sapaja> [-0.14]
+	>Dalmatian: */sˈapja/ - /sˈapaja/ <sapaja> [-0.14]
 sˈapiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈapiãː > sˈapiã	Loss of vowel length distinctions
 sˈapiã > sˈapjã	Diphthongization: /IV, EV/ > /jV/
 sˈapjã > sˈapja	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-sˈapja > sˈappja	Invervocalic plosives geminated before glides
-sˈappja		Final form
+sˈapja		Final form
 
 "KNOWN": /sapˈuːtʊ̃ː/ <sapūtum>
-	>Dalmatian: */sapˈutʊ/ - /sapˈajt/ <sapait> [-0.43]
+	>Dalmatian: */sapˈut/ - /sapˈajt/ <sapait> [-0.29]
 sapˈuːtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sapˈuːtʊ̃ː > sapˈutʊ̃ː	Loss of vowel length distinctions
 sapˈutʊ̃ː > sapˈutʊ	Loss of vowel nasalization
-sapˈutʊ		Final form
+STAGE 2: DALMATIAN
+sapˈutʊ > sapˈuto	/ʊ/ merges with /o/ [UNCERTAIN]
+sapˈuto > sapˈut	Loss of final /o, e/
+sapˈut		Final form
 
 "WRITE": /skrˈiːbɛrɛ/ <scrībere>
-	>Dalmatian: */skrˈibɛrɛ/ - /skrˈivru/ <scrivru> [-0.33]
+	>Dalmatian: */skrˈajber/ - /skrˈivru/ <scrivru> [-0.56]
 skrˈiːbɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
-skrˈibɛrɛ		Final form
+STAGE 2: DALMATIAN
+skrˈibɛrɛ > skrˈajbɛrɛ	Stressed /i/ diphthongizes to /aj/
+skrˈajbɛrɛ > skrˈajbere	Unstressed /ɛ, ɔ/ > /e, o/
+skrˈajbere > skrˈajber	Loss of final /o, e/
+skrˈajber		Final form
 
 "SIT": /sɛdˈeːrɛ/ <sedēre>
-	>Dalmatian: */sɛdˈerɛ/ - /sedwˈɔr/ <seduor> [-0.57]
+	>Dalmatian: */sedˈar/ - /sedwˈɔr/ <seduor> [-0.29]
 sɛdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛdˈeːrɛ > sɛdˈerɛ	Loss of vowel length distinctions
-sɛdˈerɛ		Final form
+STAGE 2: DALMATIAN
+sɛdˈerɛ > sɛdˈarɛ	Stressed /e/ > /a/
+sɛdˈarɛ > sedˈare	Unstressed /ɛ, ɔ/ > /e, o/
+sedˈare > sedˈar	Loss of final /o, e/
+sedˈar		Final form
 
 "SEED": /seːmˈɛntɛ̃ː/ <sementem>
-	>Dalmatian: */semˈɛntɛ/ - /semjˈanʦ/ <semianz> [-0.5]
+	>Dalmatian: */semjˈant/ - /semjˈanʦ/ <semianz> [-0.12]
 seːmˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 seːmˈɛntɛ̃ː > semˈɛntɛ̃	Loss of vowel length distinctions
 semˈɛntɛ̃ > semˈɛntɛ	Loss of vowel nasalization
-semˈɛntɛ		Final form
+STAGE 2: DALMATIAN
+semˈɛntɛ > semjˈentɛ	Stressed /ɛ/ diphthongizes to /je/
+semjˈentɛ > semjˈantɛ	Stressed /e/ > /a/
+semjˈantɛ > semjˈante	Unstressed /ɛ, ɔ/ > /e, o/
+semjˈante > semjˈant	Loss of final /o, e/
+semjˈant		Final form
 
 "SEVEN": /sˈɛptɛ̃/ <septem>
-	>Dalmatian: */sˈɛttɛ/ - /sˈapto/ <sapto> [-0.5]
+	>Dalmatian: */sjˈat/ - /sˈapto/ <sapto> [-0.5]
 sˈɛptɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈɛptɛ̃ > sˈɛptɛ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 sˈɛptɛ > sˈɛttɛ	Consonant clusters become geminates
-sˈɛttɛ		Final form
+STAGE 3: DALMATIAN
+sˈɛttɛ > sjˈettɛ	Stressed /ɛ/ diphthongizes to /je/
+sjˈettɛ > sjˈattɛ	Stressed /e/ > /a/
+sjˈattɛ > sjˈatte	Unstressed /ɛ, ɔ/ > /e, o/
+sjˈatte > sjˈatt	Loss of final /o, e/
+sjˈatt > sjˈat	Degemination of final consonants
+sjˈat		Final form
 
 "WEEK": /sɛptɪmˈaːnãː/ <septimānam>
-	>Dalmatian: */sɛttɪmˈana/ - /setemˈuna/ <setemúna> [-0.4]
+	>Dalmatian: */settemˈuna/ - /setemˈuna/ <setemúna> [-0.1]
 sɛptɪmˈaːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
 sɛptɪmˈanã > sɛptɪmˈana	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 sɛptɪmˈana > sɛttɪmˈana	Consonant clusters become geminates
-sɛttɪmˈana		Final form
+STAGE 3: DALMATIAN
+sɛttɪmˈana > sɛttɛmˈana	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+sɛttɛmˈana > sɛttɛmˈuna	Stressed /a/ > /u/ before nasals and /r/
+sɛttɛmˈuna > settemˈuna	Unstressed /ɛ, ɔ/ > /e, o/
+settemˈuna		Final form
 
 "EVENING": /sˈeːrãː/ <sēram>
-	>Dalmatian: */sˈera/ - /sˈajra/ <saira> [-0.33]
+	>Dalmatian: */sˈara/ - /sˈajra/ <saira> [-0.17]
 sˈeːrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈeːrãː > sˈerã	Loss of vowel length distinctions
 sˈerã > sˈera	Loss of vowel nasalization
-sˈera		Final form
+STAGE 2: DALMATIAN
+sˈera > sˈara	Stressed /e/ > /a/
+sˈara		Final form
 
 "SILK": /sˈeːtãː/ <sētam>
-	>Dalmatian: */sˈeta/ - /sˈajta/ <saita> [-0.33]
+	>Dalmatian: */sˈata/ - /sˈajta/ <saita> [-0.17]
 sˈeːtãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈeːtãː > sˈetã	Loss of vowel length distinctions
 sˈetã > sˈeta	Loss of vowel nasalization
-sˈeta		Final form
+STAGE 2: DALMATIAN
+sˈeta > sˈata	Stressed /e/ > /a/
+sˈata		Final form
 
 "SIX": /sˈɛks/ <sex>
-	>Dalmatian: */sˈɛks/ - /sˈi/ <si> [-0.6]
+	>Dalmatian: */sjˈaks/ - /sˈi/ <si> [-0.67]
 sˈɛks		Etymon
-sˈɛks		Final form
-
-"SUN": /sˈoːɫɛ̃ː/ <sōlem>
-	>Dalmatian: */sˈolɛ/ - /sˈawl/ <saul> [-0.6]
-sˈoːɫɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈoːɫɛ̃ː > sˈoɫɛ̃	Loss of vowel length distinctions
-sˈoɫɛ̃ > sˈolɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-sˈolɛ̃ > sˈolɛ	Loss of vowel nasalization
-sˈolɛ		Final form
+STAGE 1: DALMATIAN
+sˈɛks > sjˈeks	Stressed /ɛ/ diphthongizes to /je/
+sjˈeks > sjˈaks	Stressed /e/ > /a/
+sjˈaks		Final form
 
 "SWORD": /spˈatʰãː/ <spatham>
 	>Dalmatian: */spˈata/ - /spˈuta/ <sputa> [-0.17]
@@ -1691,54 +1872,37 @@ spˈatãː > spˈatã	Loss of vowel length distinctions
 spˈatã > spˈata	Loss of vowel nasalization
 spˈata		Final form
 
-"EAR OF GRAIN": /spˈiːkãː/ <spīcam>
-	>Dalmatian: */spˈika/ - /spˈajka/ <spaica> [-0.29]
-spˈiːkãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-spˈiːkãː > spˈikã	Loss of vowel length distinctions
-spˈikã > spˈika	Loss of vowel nasalization
-spˈika		Final form
-
-"STAR": /stˈeːlʲlʲãː/ <stēllam>
-	>Dalmatian: */stˈella/ - /stˈalla/ <stalla> [-0.14]
-stˈeːlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-stˈeːlʲlʲãː > stˈelʲlʲã	Loss of vowel length distinctions
-stˈelʲlʲã > stˈellã	Neutralization of /ɫ, lʲ/ > /l/
-stˈellã > stˈella	Loss of vowel nasalization
-stˈella		Final form
-
-"TIME": /tˈɛmpʊ̃ː/ <tempum>
-	>Dalmatian: */tˈɛmpʊ/ - /tjˈamp/ <tiamp> [-0.5]
-tˈɛmpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
-tˈɛmpʊ		Final form
-
 "EARTH": /tˈɛrrãː/ <terram>
-	>Dalmatian: */tˈɛrra/ - /tjˈara/ <tiara> [-0.5]
+	>Dalmatian: */tjˈarra/ - /tjˈara/ <tiara> [-0.14]
 tˈɛrrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈɛrrãː > tˈɛrrã	Loss of vowel length distinctions
 tˈɛrrã > tˈɛrra	Loss of vowel nasalization
-tˈɛrra		Final form
+STAGE 2: DALMATIAN
+tˈɛrra > tjˈerra	Stressed /ɛ/ diphthongizes to /je/
+tjˈerra > tjˈarra	Stressed /e/ > /a/
+tjˈarra		Final form
 
 "ALL (PL)": /tˈoːtiː/ <tōtī>
-	>Dalmatian: */tˈoti/ - /tˈoʧ/ <toč> [-0.4]
+	>Dalmatian: */tˈawti/ - /tˈoʧ/ <toč> [-0.67]
 tˈoːtiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈoːtiː > tˈoti	Loss of vowel length distinctions
-tˈoti		Final form
+STAGE 2: DALMATIAN
+tˈoti > tˈawti	Stressed /o/ diphthongizes to /aw/
+tˈawti		Final form
 
 "THREE": /trˈeːs/ <trēs>
-	>Dalmatian: */trˈes/ - /trˈa/ <tra> [-0.4]
+	>Dalmatian: */trˈas/ - /trˈa/ <tra> [-0.2]
 trˈeːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
-trˈes		Final form
+STAGE 2: DALMATIAN
+trˈes > trˈas	Stressed /e/ > /a/
+trˈas		Final form
 
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
-	>Dalmatian: */ˈuŋɡja/ - /jˈoŋɡla/ <jongla> [-0.43]
+	>Dalmatian: */ˈojŋɡla/ - /jˈoŋɡla/ <jongla> [-0.29]
 ˈʊŋɡʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈʊŋɡʊɫãː > ˈʊŋɡʊɫã	Loss of vowel length distinctions
@@ -1750,29 +1914,39 @@ STAGE 2: CONTINENTAL ROMANCE
 STAGE 3: ITALO-DALMATIAN
 ˈʊŋɡʎa > ˈuːŋɡʎa	/ŋk, ŋɡ/ lengthens preceding vowel
 ˈuːŋɡʎa > ˈuŋɡʎa	Loss of vowel length
-ˈuŋɡʎa > ˈuŋɡja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-ˈuŋɡja		Final form
+STAGE 4: DALMATIAN
+ˈuŋɡʎa > ˈuŋɡla	/ʎ/ merged with /l/ except intervocalically
+ˈuŋɡla > ˈojŋɡla	Stressed /u/ > /oj/ before nasals
+ˈojŋɡla		Final form
 
 "ONE": /ˈuːnʊ̃ː/ <unum>
-	>Dalmatian: */ˈunʊ/ - /jˈojn/ <join> [-0.8]
+	>Dalmatian: */ˈojn/ - /jˈojn/ <join> [-0.2]
 ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈuːnʊ̃ː > ˈunʊ̃ː	Loss of vowel length distinctions
 ˈunʊ̃ː > ˈunʊ	Loss of vowel nasalization
-ˈunʊ		Final form
+STAGE 2: DALMATIAN
+ˈunʊ > ˈuno	/ʊ/ merges with /o/ [UNCERTAIN]
+ˈuno > ˈojno	Stressed /u/ > /oj/ before nasals
+ˈojno > ˈojn	Loss of final /o, e/
+ˈojn		Final form
 
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>Dalmatian: */vɛnˈirɛ/ - /venˈer/ <vener> [-0.43]
+	>Dalmatian: */venˈajr/ - /venˈer/ <vener> [-0.29]
 wɛnˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
 βɛnˈiːrɛ > βɛnˈirɛ	Loss of vowel length distinctions
 STAGE 2: ITALO-WESTERN ROMANCE
 βɛnˈirɛ > vɛnˈirɛ	/β/ > /v/
-vɛnˈirɛ		Final form
+STAGE 3: DALMATIAN
+vɛnˈirɛ > vɛnˈajrɛ	Stressed /i/ diphthongizes to /aj/
+vɛnˈajrɛ > venˈajre	Unstressed /ɛ, ɔ/ > /e, o/
+venˈajre > venˈajr	Loss of final /o, e/
+venˈajr		Final form
 
 "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>Dalmatian: */vˈɛntrɛ/ - /vjˈantro/ <viantro> [-0.38]
+	>Dalmatian: */vjˈantr/ - /vjˈantro/ <viantro> [-0.12]
 wˈɛntrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1780,31 +1954,15 @@ wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
 βˈɛntrɛ̃ > βˈɛntrɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈɛntrɛ > vˈɛntrɛ	/β/ > /v/
-vˈɛntrɛ		Final form
-
-"WIND": /wˈɛntʊ̃ː/ <ventum>
-	>Dalmatian: */vˈɛntʊ/ - /vjˈant/ <viant> [-0.5]
-wˈɛntʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
-βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɛntʊ > vˈɛntʊ	/β/ > /v/
-vˈɛntʊ		Final form
-
-"WORM": /wˈɛrmɛ̃ː/ <vermem>
-	>Dalmatian: */vˈɛrmɛ/ - /vjˈarm/ <viarm> [-0.5]
-wˈɛrmɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
-βˈɛrmɛ̃ː > βˈɛrmɛ̃	Loss of vowel length distinctions
-βˈɛrmɛ̃ > βˈɛrmɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɛrmɛ > vˈɛrmɛ	/β/ > /v/
-vˈɛrmɛ		Final form
+STAGE 3: DALMATIAN
+vˈɛntrɛ > vjˈentrɛ	Stressed /ɛ/ diphthongizes to /je/
+vjˈentrɛ > vjˈantrɛ	Stressed /e/ > /a/
+vjˈantrɛ > vjˈantre	Unstressed /ɛ, ɔ/ > /e, o/
+vjˈantre > vjˈantr	Loss of final /o, e/
+vjˈantr		Final form
 
 "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
-	>Dalmatian: */vˈɛkkjʊ/ - /vjˈɛklo/ <vieclo> [-0.57]
+	>Dalmatian: */vjˈakl/ - /vjˈɛklo/ <vieclo> [-0.29]
 wˈɛtʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
@@ -1816,23 +1974,16 @@ STAGE 2: CONTINENTAL ROMANCE
 βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
 STAGE 3: ITALO-WESTERN ROMANCE
 βˈɛkʎʊ > vˈɛkʎʊ	/β/ > /v/
-STAGE 4: ITALO-DALMATIAN
-vˈɛkʎʊ > vˈɛkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-vˈɛkjʊ > vˈɛkkjʊ	Invervocalic plosives geminated before glides
-vˈɛkkjʊ		Final form
-
-"SEE": /wɪdˈeːrɛ/ <vidēre>
-	>Dalmatian: */vɪdˈerɛ/ - /vedˈar/ <vedar> [-0.43]
-wɪdˈeːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
-βɪdˈeːrɛ > βɪdˈerɛ	Loss of vowel length distinctions
-STAGE 2: ITALO-WESTERN ROMANCE
-βɪdˈerɛ > vɪdˈerɛ	/β/ > /v/
-vɪdˈerɛ		Final form
+STAGE 4: DALMATIAN
+vˈɛkʎʊ > vˈɛkʎo	/ʊ/ merges with /o/ [UNCERTAIN]
+vˈɛkʎo > vˈɛklo	/ʎ/ merged with /l/ except intervocalically
+vˈɛklo > vjˈeklo	Stressed /ɛ/ diphthongizes to /je/
+vjˈeklo > vjˈaklo	Stressed /e/ > /a/
+vjˈaklo > vjˈakl	Loss of final /o, e/
+vjˈakl		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>Dalmatian: */vˈenti/ - /vˈenʧ/ <venč> [-0.33]
+	>Dalmatian: */vˈanti/ - /vˈenʧ/ <venč> [-0.5]
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ > /β/
@@ -1843,45 +1994,12 @@ viɡˈɪnti > viɡʲˈɪnti	Velar palatalization before front vowels: /k, ɡ/ > 
 viɡʲˈɪnti > vijˈɪnti	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
 vijˈɪnti > vˈenti	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
-vˈenti		Final form
-
-"WINE": /wˈiːnʊ̃ː/ <vīnum>
-	>Dalmatian: */vˈinʊ/ - /vˈajn/ <vain> [-0.6]
-wˈiːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
-βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
-βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈinʊ > vˈinʊ	/β/ > /v/
-vˈinʊ		Final form
-
-"GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
-	>Dalmatian: */vˈɪrdɛ/ - /vjˈard/ <viard> [-0.5]
-wˈɪrɪdɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
-βˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃	Loss of vowel length distinctions
-βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ > /v/
-STAGE 3: ITALO-DALMATIAN
-vˈɪrɪdɛ > vˈɪrdɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
-vˈɪrdɛ		Final form
-
-"LIFE": /wˈiːtãː/ <vītam>
-	>Dalmatian: */vˈita/ - /vˈajta/ <vaita> [-0.33]
-wˈiːtãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːtãː > βˈiːtãː	Pre-vocalic /w/ > /β/
-βˈiːtãː > βˈitã	Loss of vowel length distinctions
-βˈitã > βˈita	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈita > vˈita	/β/ > /v/
-vˈita		Final form
+STAGE 4: DALMATIAN
+vˈenti > vˈanti	Stressed /e/ > /a/
+vˈanti		Final form
 
 "VOICE": /wˈoːkɛ̃ː/ <vōcem>
-	>Dalmatian: */vˈoʧɛ/ - /bˈawd/ <baud> [-0.8]
+	>Dalmatian: */vˈawʧ/ - /bˈawd/ <baud> [-0.4]
 wˈoːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1892,24 +2010,542 @@ STAGE 2: ITALO-WESTERN ROMANCE
 vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 vˈokʲɛ > vˈoʧɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-vˈoʧɛ		Final form
+STAGE 4: DALMATIAN
+vˈoʧɛ > vˈawʧɛ	Stressed /o/ diphthongizes to /aw/
+vˈawʧɛ > vˈawʧe	Unstressed /ɛ, ɔ/ > /e, o/
+vˈawʧe > vˈawʧ	Loss of final /o, e/
+vˈawʧ		Final form
 
 "YOU (PL)": /wˈoːs/ <vōs>
-	>Dalmatian: */vˈos/ - /vˈu~vˈoj/ <vu~voi> [-0.25]
+	>Dalmatian: */vˈaws/ - /vˈu~vˈoj/ <vu~voi> [-0.6]
 wˈoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
 βˈoːs > βˈos	Loss of vowel length distinctions
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈos > vˈos	/β/ > /v/
-vˈos		Final form
+STAGE 3: DALMATIAN
+vˈos > vˈaws	Stressed /o/ diphthongizes to /aw/
+vˈaws		Final form
 
-"SAY-1SG": /dˈiːkoː/ <dīcō>
-	>Dalmatian: /dˈiko/ <dico> (1 changes)
-dˈiːkoː		Etymon
+"SNOW": /nˈɛwɛ̃ː/ <*nevem>
+	>Dalmatian: /njˈav/ <niav> (8 changes)
+nˈɛwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈiːkoː > dˈiko	Loss of vowel length distinctions
-dˈiko		Final form
+nˈɛwɛ̃ː > nˈɛβɛ̃ː	Pre-vocalic /w/ > /β/
+nˈɛβɛ̃ː > nˈɛβɛ̃	Loss of vowel length distinctions
+nˈɛβɛ̃ > nˈɛβɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+nˈɛβɛ > nˈɛvɛ	/β/ > /v/
+STAGE 3: DALMATIAN
+nˈɛvɛ > njˈevɛ	Stressed /ɛ/ diphthongizes to /je/
+njˈevɛ > njˈavɛ	Stressed /e/ > /a/
+njˈavɛ > njˈave	Unstressed /ɛ, ɔ/ > /e, o/
+njˈave > njˈav	Loss of final /o, e/
+njˈav		Final form
+
+"RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
+	>Dalmatian: /anjˈal/ <anial> (9 changes)
+aːnˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
+anˈɛlʲlʲʊ̃ː > anˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+anˈɛllʊ̃ː > anˈɛllʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+anˈɛllʊ > anˈɛllo	/ʊ/ merges with /o/ [UNCERTAIN]
+anˈɛllo > anjˈello	Stressed /ɛ/ diphthongizes to /je/
+anjˈello > anjˈallo	Stressed /e/ > /a/
+anjˈallo > anjˈall	Loss of final /o, e/
+anjˈall > anjˈal	Degemination of final consonants
+anjˈal		Final form
+
+"BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
+	>Dalmatian: /bjˈal/ <bial> (8 changes)
+bˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɛlʲlʲʊ̃ː > bˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+bˈɛllʊ̃ː > bˈɛllʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+bˈɛllʊ > bˈɛllo	/ʊ/ merges with /o/ [UNCERTAIN]
+bˈɛllo > bjˈello	Stressed /ɛ/ diphthongizes to /je/
+bjˈello > bjˈallo	Stressed /e/ > /a/
+bjˈallo > bjˈall	Loss of final /o, e/
+bjˈall > bjˈal	Degemination of final consonants
+bjˈal		Final form
+
+"DEAR": /kˈaːrʊ̃ː/ <cārum>
+	>Dalmatian: /kˈur/ <cur> (6 changes)
+kˈaːrʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈaːrʊ̃ː > kˈarʊ̃ː	Loss of vowel length distinctions
+kˈarʊ̃ː > kˈarʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kˈarʊ > kˈaro	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈaro > kˈuro	Stressed /a/ > /u/ before nasals and /r/
+kˈuro > kˈur	Loss of final /o, e/
+kˈur		Final form
+
+"CASTLE": /kastˈɛlʲlʲʊ̃ː/ <castellum>
+	>Dalmatian: /kastjˈal/ <castial> (8 changes)
+kastˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kastˈɛlʲlʲʊ̃ː > kastˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kastˈɛllʊ̃ː > kastˈɛllʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kastˈɛllʊ > kastˈɛllo	/ʊ/ merges with /o/ [UNCERTAIN]
+kastˈɛllo > kastjˈello	Stressed /ɛ/ diphthongizes to /je/
+kastjˈello > kastjˈallo	Stressed /e/ > /a/
+kastjˈallo > kastjˈall	Loss of final /o, e/
+kastjˈall > kastjˈal	Degemination of final consonants
+kastjˈal		Final form
+
+"TAIL": /kˈoːdãː/ <cōdam>
+	>Dalmatian: /kˈawda/ <cauda> (3 changes)
+kˈoːdãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈoːdãː > kˈodã	Loss of vowel length distinctions
+kˈodã > kˈoda	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kˈoda > kˈawda	Stressed /o/ diphthongizes to /aw/
+kˈawda		Final form
+
+"NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
+	>Dalmatian: /kwˈal/ <cual> (8 changes)
+kˈɔlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kˈɔllʊ > kˈɔllo	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈɔllo > kwˈello	Stressed /ɔ/ diphthongizes to /we/
+kwˈello > kwˈallo	Stressed /e/ > /a/
+kwˈallo > kwˈall	Loss of final /o, e/
+kwˈall > kwˈal	Degemination of final consonants
+kwˈal		Final form
+
+"BODY": /kˈɔrpʊ̃ː/ <corpum>
+	>Dalmatian: /kwˈarp/ <cuarp> (6 changes)
+kˈɔrpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔrpʊ̃ː > kˈɔrpʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kˈɔrpʊ > kˈɔrpo	/ʊ/ merges with /o/ [UNCERTAIN]
+kˈɔrpo > kwˈerpo	Stressed /ɔ/ diphthongizes to /we/
+kwˈerpo > kwˈarpo	Stressed /e/ > /a/
+kwˈarpo > kwˈarp	Loss of final /o, e/
+kwˈarp		Final form
+
+"COAST": /kˈɔstãː/ <costam>
+	>Dalmatian: /kwˈasta/ <cuasta> (4 changes)
+kˈɔstãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔstãː > kˈɔstã	Loss of vowel length distinctions
+kˈɔstã > kˈɔsta	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+kˈɔsta > kwˈesta	Stressed /ɔ/ diphthongizes to /we/
+kwˈesta > kwˈasta	Stressed /e/ > /a/
+kwˈasta		Final form
+
+"GIVE": /dˈarɛ/ <dare>
+	>Dalmatian: /dˈur/ <dur> (3 changes)
+dˈarɛ		Etymon
+STAGE 1: DALMATIAN
+dˈarɛ > dˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+dˈurɛ > dˈure	Unstressed /ɛ, ɔ/ > /e, o/
+dˈure > dˈur	Loss of final /o, e/
+dˈur		Final form
+
+"TOOTH": /dˈɛntɛ̃ː/ <dentem>
+	>Dalmatian: /djˈant/ <diant> (6 changes)
+dˈɛntɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
+dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+dˈɛntɛ > djˈentɛ	Stressed /ɛ/ diphthongizes to /je/
+djˈentɛ > djˈantɛ	Stressed /e/ > /a/
+djˈantɛ > djˈante	Unstressed /ɛ, ɔ/ > /e, o/
+djˈante > djˈant	Loss of final /o, e/
+djˈant		Final form
+
+"DAY": /dˈiɛ̃ː/ <diem>
+	>Dalmatian: /dˈaj/ <dai> (5 changes)
+dˈiɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈiɛ̃ː > dˈiɛ̃	Loss of vowel length distinctions
+dˈiɛ̃ > dˈiɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+dˈiɛ > dˈajɛ	Stressed /i/ diphthongizes to /aj/
+dˈajɛ > dˈaje	Unstressed /ɛ, ɔ/ > /e, o/
+dˈaje > dˈaj	Loss of final /o, e/
+dˈaj		Final form
+
+"HUNGER": /fˈamɛ̃ː/ <famem>
+	>Dalmatian: /fˈum/ <fum> (5 changes)
+fˈamɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
+fˈamɛ̃ > fˈamɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈamɛ > fˈumɛ	Stressed /a/ > /u/ before nasals and /r/
+fˈumɛ > fˈume	Unstressed /ɛ, ɔ/ > /e, o/
+fˈume > fˈum	Loss of final /o, e/
+fˈum		Final form
+
+"FLOUR": /farˈiːnãː/ <farīnam>
+	>Dalmatian: /farˈajna/ <faraina> (3 changes)
+farˈiːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+farˈiːnãː > farˈinã	Loss of vowel length distinctions
+farˈinã > farˈina	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+farˈina > farˈajna	Stressed /i/ diphthongizes to /aj/
+farˈajna		Final form
+
+"IRON": /fˈɛrrʊ̃ː/ <ferrum>
+	>Dalmatian: /fjˈar/ <fiar> (7 changes)
+fˈɛrrʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɛrrʊ̃ː > fˈɛrrʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈɛrrʊ > fˈɛrro	/ʊ/ merges with /o/ [UNCERTAIN]
+fˈɛrro > fjˈerro	Stressed /ɛ/ diphthongizes to /je/
+fjˈerro > fjˈarro	Stressed /e/ > /a/
+fjˈarro > fjˈarr	Loss of final /o, e/
+fjˈarr > fjˈar	Degemination of final consonants
+fjˈar		Final form
+
+"PARTY": /fˈɛstãː/ <festam>
+	>Dalmatian: /fjˈasta/ <fiasta> (4 changes)
+fˈɛstãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɛstãː > fˈɛstã	Loss of vowel length distinctions
+fˈɛstã > fˈɛsta	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈɛsta > fjˈesta	Stressed /ɛ/ diphthongizes to /je/
+fjˈesta > fjˈasta	Stressed /e/ > /a/
+fjˈasta		Final form
+
+"END": /fˈiːnɛ̃ː/ <fīnem>
+	>Dalmatian: /fˈajn/ <fain> (5 changes)
+fˈiːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
+fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈinɛ > fˈajnɛ	Stressed /i/ diphthongizes to /aj/
+fˈajnɛ > fˈajne	Unstressed /ɛ, ɔ/ > /e, o/
+fˈajne > fˈajn	Loss of final /o, e/
+fˈajn		Final form
+
+"RIVER": /fɫˈuːmɛ̃ː/ <flūmen>
+	>Dalmatian: /flˈojm/ <floim> (8 changes)
+fɫˈuːmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fɫˈuːmɛ̃ː > fɫˈumɛ̃	Loss of vowel length distinctions
+fɫˈumɛ̃ > flˈumɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+flˈumɛ̃ > flˈumɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+flˈumɛ > fʎˈumɛ	/pl, fl/ > /pʎ, fʎ/
+STAGE 3: DALMATIAN
+fʎˈumɛ > flˈumɛ	/ʎ/ merged with /l/ except intervocalically
+flˈumɛ > flˈojmɛ	Stressed /u/ > /oj/ before nasals
+flˈojmɛ > flˈojme	Unstressed /ɛ, ɔ/ > /e, o/
+flˈojme > flˈojm	Loss of final /o, e/
+flˈojm		Final form
+
+"LEAF": /fˈɔlʲiãː/ <foliam>
+	>Dalmatian: /fwˈaʎa/ <fualja> (7 changes)
+fˈɔlʲiãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔlʲiãː > fˈɔlʲiã	Loss of vowel length distinctions
+fˈɔlʲiã > fˈɔliã	Neutralization of /ɫ, lʲ/ > /l/
+fˈɔliã > fˈɔljã	Diphthongization: /IV, EV/ > /jV/
+fˈɔljã > fˈɔʎã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+fˈɔʎã > fˈɔʎa	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈɔʎa > fwˈeʎa	Stressed /ɔ/ diphthongizes to /we/
+fwˈeʎa > fwˈaʎa	Stressed /e/ > /a/
+fwˈaʎa		Final form
+
+"STRONG": /fˈɔrtɛ̃ː/ <fortem>
+	>Dalmatian: /fwˈart/ <fuart> (6 changes)
+fˈɔrtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔrtɛ̃ː > fˈɔrtɛ̃	Loss of vowel length distinctions
+fˈɔrtɛ̃ > fˈɔrtɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+fˈɔrtɛ > fwˈertɛ	Stressed /ɔ/ diphthongizes to /we/
+fwˈertɛ > fwˈartɛ	Stressed /e/ > /a/
+fwˈartɛ > fwˈarte	Unstressed /ɛ, ɔ/ > /e, o/
+fwˈarte > fwˈart	Loss of final /o, e/
+fwˈart		Final form
+
+"BIG": /ɡrˈandɛ̃ː/ <grandem>
+	>Dalmatian: /ɡrˈund/ <grund> (5 changes)
+ɡrˈandɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
+ɡrˈandɛ̃ > ɡrˈandɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+ɡrˈandɛ > ɡrˈundɛ	Stressed /a/ > /u/ before nasals and /r/
+ɡrˈundɛ > ɡrˈunde	Unstressed /ɛ, ɔ/ > /e, o/
+ɡrˈunde > ɡrˈund	Loss of final /o, e/
+ɡrˈund		Final form
+
+"GRASS": /hˈɛrbãː/ <herbam>
+	>Dalmatian: /jˈarba/ <jarba> (5 changes)
+hˈɛrbãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+hˈɛrbãː > hˈɛrbã	Loss of vowel length distinctions
+hˈɛrbã > ˈɛrbã	/h/ > ø
+ˈɛrbã > ˈɛrba	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+ˈɛrba > jˈerba	Stressed /ɛ/ diphthongizes to /je/
+jˈerba > jˈarba	Stressed /e/ > /a/
+jˈarba		Final form
+
+"HE": /ˈɪlʲlʲɛ/ <ille>
+	>Dalmatian: /jˈal/ <jal> (7 changes)
+ˈɪlʲlʲɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɪlʲlʲɛ > ˈɪllɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: DALMATIAN
+ˈɪllɛ > ˈɛllɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+ˈɛllɛ > jˈellɛ	Stressed /ɛ/ diphthongizes to /je/
+jˈellɛ > jˈallɛ	Stressed /e/ > /a/
+jˈallɛ > jˈalle	Unstressed /ɛ, ɔ/ > /e, o/
+jˈalle > jˈall	Loss of final /o, e/
+jˈall > jˈal	Degemination of final consonants
+jˈal		Final form
+
+"LAKE": /lˈakʊ̃ː/ <lacum>
+	>Dalmatian: /lˈak/ <lac> (4 changes)
+lˈakʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lˈakʊ̃ː > lˈakʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+lˈakʊ > lˈako	/ʊ/ merges with /o/ [UNCERTAIN]
+lˈako > lˈak	Loss of final /o, e/
+lˈak		Final form
+
+"CARRY": /ɫɛwˈaːrɛ/ <levāre>
+	>Dalmatian: /levˈur/ <levur> (7 changes)
+ɫɛwˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
+ɫɛβˈaːrɛ > ɫɛβˈarɛ	Loss of vowel length distinctions
+ɫɛβˈarɛ > lɛβˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+lɛβˈarɛ > lɛvˈarɛ	/β/ > /v/
+STAGE 3: DALMATIAN
+lɛvˈarɛ > lɛvˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+lɛvˈurɛ > levˈure	Unstressed /ɛ, ɔ/ > /e, o/
+levˈure > levˈur	Loss of final /o, e/
+levˈur		Final form
+
+"MOON": /ɫˈuːnãː/ <lunam>
+	>Dalmatian: /lˈojna/ <loina> (4 changes)
+ɫˈuːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːnãː > ɫˈunã	Loss of vowel length distinctions
+ɫˈunã > lˈunã	Neutralization of /ɫ, lʲ/ > /l/
+lˈunã > lˈuna	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+lˈuna > lˈojna	Stressed /u/ > /oj/ before nasals
+lˈojna		Final form
+
+"SEA": /mˈarɛ/ <mare>
+	>Dalmatian: /mˈur/ <mur> (3 changes)
+mˈarɛ		Etymon
+STAGE 1: DALMATIAN
+mˈarɛ > mˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+mˈurɛ > mˈure	Unstressed /ɛ, ɔ/ > /e, o/
+mˈure > mˈur	Loss of final /o, e/
+mˈur		Final form
+
+"DEATH": /mˈɔrtɛ̃ː/ <mortem>
+	>Dalmatian: /mwˈart/ <muart> (6 changes)
+mˈɔrtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɔrtɛ̃ː > mˈɔrtɛ̃	Loss of vowel length distinctions
+mˈɔrtɛ̃ > mˈɔrtɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+mˈɔrtɛ > mwˈertɛ	Stressed /ɔ/ diphthongizes to /we/
+mwˈertɛ > mwˈartɛ	Stressed /e/ > /a/
+mwˈartɛ > mwˈarte	Unstressed /ɛ, ɔ/ > /e, o/
+mwˈarte > mwˈart	Loss of final /o, e/
+mwˈart		Final form
+
+"NAME": /nˈoːmɛ̃ː/ <nōmen>
+	>Dalmatian: /nˈawm/ <naum> (5 changes)
+nˈoːmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
+nˈomɛ̃ > nˈomɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+nˈomɛ > nˈawmɛ	Stressed /o/ diphthongizes to /aw/
+nˈawmɛ > nˈawme	Unstressed /ɛ, ɔ/ > /e, o/
+nˈawme > nˈawm	Loss of final /o, e/
+nˈawm		Final form
+
+"BREAD": /pˈaːnɛ̃ː/ <pānem>
+	>Dalmatian: /pˈun/ <pun> (5 changes)
+pˈaːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
+pˈanɛ̃ > pˈanɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+pˈanɛ > pˈunɛ	Stressed /a/ > /u/ before nasals and /r/
+pˈunɛ > pˈune	Unstressed /ɛ, ɔ/ > /e, o/
+pˈune > pˈun	Loss of final /o, e/
+pˈun		Final form
+
+"BREAST": /pˈɛktʊ̃ː/ <pectum>
+	>Dalmatian: /pjˈat/ <pjat> (8 changes)
+pˈɛktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛktʊ̃ː > pˈɛktʊ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+pˈɛktʊ > pˈɛttʊ	Consonant clusters become geminates
+STAGE 3: DALMATIAN
+pˈɛttʊ > pˈɛtto	/ʊ/ merges with /o/ [UNCERTAIN]
+pˈɛtto > pjˈetto	Stressed /ɛ/ diphthongizes to /je/
+pjˈetto > pjˈatto	Stressed /e/ > /a/
+pjˈatto > pjˈatt	Loss of final /o, e/
+pjˈatt > pjˈat	Degemination of final consonants
+pjˈat		Final form
+
+"SKIN": /pˈɛlʲlʲɛ̃ː/ <pellem>
+	>Dalmatian: /pjˈal/ <pial> (8 changes)
+pˈɛlʲlʲɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛlʲlʲɛ̃ː > pˈɛlʲlʲɛ̃	Loss of vowel length distinctions
+pˈɛlʲlʲɛ̃ > pˈɛllɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+pˈɛllɛ̃ > pˈɛllɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+pˈɛllɛ > pjˈellɛ	Stressed /ɛ/ diphthongizes to /je/
+pjˈellɛ > pjˈallɛ	Stressed /e/ > /a/
+pjˈallɛ > pjˈalle	Unstressed /ɛ, ɔ/ > /e, o/
+pjˈalle > pjˈall	Loss of final /o, e/
+pjˈall > pjˈal	Degemination of final consonants
+pjˈal		Final form
+
+"FISH": /pˈɪskɛ̃ː/ <piscem>
+	>Dalmatian: /pjˈas/ <pias> (10 changes)
+pˈɪskɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɪskɛ̃ː > pˈɪskɛ̃	Loss of vowel length distinctions
+pˈɪskɛ̃ > pˈɪskɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+pˈɪskɛ > pˈɪskʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+pˈɪskʲɛ > pˈɪʃɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
+STAGE 4: DALMATIAN
+pˈɪʃɛ > pˈɛʃɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+pˈɛʃɛ > pjˈeʃɛ	Stressed /ɛ/ diphthongizes to /je/
+pjˈeʃɛ > pjˈaʃɛ	Stressed /e/ > /a/
+pjˈaʃɛ > pjˈaʃe	Unstressed /ɛ, ɔ/ > /e, o/
+pjˈaʃe > pjˈase	/ʃ/ merges with /s/
+pjˈase > pjˈas	Loss of final /o, e/
+pjˈas		Final form
+
+"PIG": /pˈɔrkʊ̃ː/ <porcum>
+	>Dalmatian: /pwˈark/ <puarc> (6 changes)
+pˈɔrkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɔrkʊ̃ː > pˈɔrkʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+pˈɔrkʊ > pˈɔrko	/ʊ/ merges with /o/ [UNCERTAIN]
+pˈɔrko > pwˈerko	Stressed /ɔ/ diphthongizes to /we/
+pwˈerko > pwˈarko	Stressed /e/ > /a/
+pwˈarko > pwˈark	Loss of final /o, e/
+pwˈark		Final form
+
+"CAN": /poːtˈeːrɛ/ <pōtēre>
+	>Dalmatian: /potˈar/ <potar> (4 changes)
+poːtˈeːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+poːtˈeːrɛ > potˈerɛ	Loss of vowel length distinctions
+STAGE 2: DALMATIAN
+potˈerɛ > potˈarɛ	Stressed /e/ > /a/
+potˈarɛ > potˈare	Unstressed /ɛ, ɔ/ > /e, o/
+potˈare > potˈar	Loss of final /o, e/
+potˈar		Final form
+
+"KING": /rˈeːɡɛ̃ː/ <rēgem>
+	>Dalmatian: /rˈa/ <ra> (6 changes)
+rˈeːɡɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈeːɡɛ̃ː > rˈeɡɛ̃	Loss of vowel length distinctions
+rˈeɡɛ̃ > rˈeɡɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+rˈeɡɛ > rˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+rˈeɡʲɛ > rˈejɛ	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: ITALO-DALMATIAN
+rˈejɛ > rˈe	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
+STAGE 4: DALMATIAN
+rˈe > rˈa	Stressed /e/ > /a/
+rˈa		Final form
+
+"SALT": /sˈaɫɛ̃ː/ <salem>
+	>Dalmatian: /swˈal/ <sual> (6 changes)
+sˈaɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaɫɛ̃ː > sˈaɫɛ̃	Loss of vowel length distinctions
+sˈaɫɛ̃ > sˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+sˈalɛ̃ > sˈalɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+sˈalɛ > swˈalɛ	Stressed /a/ > /wa/ before /l/
+swˈalɛ > swˈale	Unstressed /ɛ, ɔ/ > /e, o/
+swˈale > swˈal	Loss of final /o, e/
+swˈal		Final form
+
+"SUN": /sˈoːɫɛ̃ː/ <sōlem>
+	>Dalmatian: /sˈawl/ <saul> (6 changes)
+sˈoːɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈoːɫɛ̃ː > sˈoɫɛ̃	Loss of vowel length distinctions
+sˈoɫɛ̃ > sˈolɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+sˈolɛ̃ > sˈolɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+sˈolɛ > sˈawlɛ	Stressed /o/ diphthongizes to /aw/
+sˈawlɛ > sˈawle	Unstressed /ɛ, ɔ/ > /e, o/
+sˈawle > sˈawl	Loss of final /o, e/
+sˈawl		Final form
+
+"EAR OF GRAIN": /spˈiːkãː/ <spīcam>
+	>Dalmatian: /spˈajka/ <spaica> (3 changes)
+spˈiːkãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+spˈiːkãː > spˈikã	Loss of vowel length distinctions
+spˈikã > spˈika	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+spˈika > spˈajka	Stressed /i/ diphthongizes to /aj/
+spˈajka		Final form
+
+"STAR": /stˈeːlʲlʲãː/ <stēllam>
+	>Dalmatian: /stˈalla/ <stalla> (4 changes)
+stˈeːlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+stˈeːlʲlʲãː > stˈelʲlʲã	Loss of vowel length distinctions
+stˈelʲlʲã > stˈellã	Neutralization of /ɫ, lʲ/ > /l/
+stˈellã > stˈella	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+stˈella > stˈalla	Stressed /e/ > /a/
+stˈalla		Final form
+
+"TIME": /tˈɛmpʊ̃ː/ <tempum>
+	>Dalmatian: /tjˈamp/ <tiamp> (6 changes)
+tˈɛmpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tˈɛmpʊ̃ː > tˈɛmpʊ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+tˈɛmpʊ > tˈɛmpo	/ʊ/ merges with /o/ [UNCERTAIN]
+tˈɛmpo > tjˈempo	Stressed /ɛ/ diphthongizes to /je/
+tjˈempo > tjˈampo	Stressed /e/ > /a/
+tjˈampo > tjˈamp	Loss of final /o, e/
+tjˈamp		Final form
 
 "THOU": /tˈuː/ <tū>
 	>Dalmatian: /tˈu/ <tu> (1 changes)
@@ -1928,3 +2564,96 @@ wˈakkãː > βˈakkãː	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈakka > vˈakka	/β/ > /v/
 vˈakka		Final form
+
+"WIND": /wˈɛntʊ̃ː/ <ventum>
+	>Dalmatian: /vjˈant/ <viant> (8 changes)
+wˈɛntʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
+βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɛntʊ > vˈɛntʊ	/β/ > /v/
+STAGE 3: DALMATIAN
+vˈɛntʊ > vˈɛnto	/ʊ/ merges with /o/ [UNCERTAIN]
+vˈɛnto > vjˈento	Stressed /ɛ/ diphthongizes to /je/
+vjˈento > vjˈanto	Stressed /e/ > /a/
+vjˈanto > vjˈant	Loss of final /o, e/
+vjˈant		Final form
+
+"WORM": /wˈɛrmɛ̃ː/ <vermem>
+	>Dalmatian: /vjˈarm/ <viarm> (8 changes)
+wˈɛrmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
+βˈɛrmɛ̃ː > βˈɛrmɛ̃	Loss of vowel length distinctions
+βˈɛrmɛ̃ > βˈɛrmɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɛrmɛ > vˈɛrmɛ	/β/ > /v/
+STAGE 3: DALMATIAN
+vˈɛrmɛ > vjˈermɛ	Stressed /ɛ/ diphthongizes to /je/
+vjˈermɛ > vjˈarmɛ	Stressed /e/ > /a/
+vjˈarmɛ > vjˈarme	Unstressed /ɛ, ɔ/ > /e, o/
+vjˈarme > vjˈarm	Loss of final /o, e/
+vjˈarm		Final form
+
+"SEE": /wɪdˈeːrɛ/ <vidēre>
+	>Dalmatian: /vedˈar/ <vedar> (7 changes)
+wɪdˈeːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
+βɪdˈeːrɛ > βɪdˈerɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+βɪdˈerɛ > vɪdˈerɛ	/β/ > /v/
+STAGE 3: DALMATIAN
+vɪdˈerɛ > vɛdˈerɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+vɛdˈerɛ > vɛdˈarɛ	Stressed /e/ > /a/
+vɛdˈarɛ > vedˈare	Unstressed /ɛ, ɔ/ > /e, o/
+vedˈare > vedˈar	Loss of final /o, e/
+vedˈar		Final form
+
+"WINE": /wˈiːnʊ̃ː/ <vīnum>
+	>Dalmatian: /vˈajn/ <vain> (8 changes)
+wˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
+βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
+βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈinʊ > vˈinʊ	/β/ > /v/
+STAGE 3: DALMATIAN
+vˈinʊ > vˈino	/ʊ/ merges with /o/ [UNCERTAIN]
+vˈino > vˈajno	Stressed /i/ diphthongizes to /aj/
+vˈajno > vˈajn	Loss of final /o, e/
+vˈajn		Final form
+
+"GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
+	>Dalmatian: /vjˈard/ <viard> (10 changes)
+wˈɪrɪdɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
+βˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃	Loss of vowel length distinctions
+βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ > /v/
+STAGE 3: ITALO-DALMATIAN
+vˈɪrɪdɛ > vˈɪrdɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
+STAGE 4: DALMATIAN
+vˈɪrdɛ > vˈɛrdɛ	/ɪ/ merges with /ɛ/ [UNCERTAIN]
+vˈɛrdɛ > vjˈerdɛ	Stressed /ɛ/ diphthongizes to /je/
+vjˈerdɛ > vjˈardɛ	Stressed /e/ > /a/
+vjˈardɛ > vjˈarde	Unstressed /ɛ, ɔ/ > /e, o/
+vjˈarde > vjˈard	Loss of final /o, e/
+vjˈard		Final form
+
+"LIFE": /wˈiːtãː/ <vītam>
+	>Dalmatian: /vˈajta/ <vaita> (5 changes)
+wˈiːtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːtãː > βˈiːtãː	Pre-vocalic /w/ > /β/
+βˈiːtãː > βˈitã	Loss of vowel length distinctions
+βˈitã > βˈita	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈita > vˈita	/β/ > /v/
+STAGE 3: DALMATIAN
+vˈita > vˈajta	Stressed /i/ diphthongizes to /aj/
+vˈajta		Final form

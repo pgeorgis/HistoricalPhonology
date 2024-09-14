@@ -5,6 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import unstressedVowelReduction, degeminate
 from histphon.reconstruction import Lect, Region
+from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
 
@@ -70,6 +71,20 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #/j/ > /ʤ/ before stressed vowels
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ > /ʤ/ before stressed /i/')
 
+    #/eji, ej/ > /i, e/
+    word.multisub(
+        patterns=['ej[iɪ]', r'[iɪeɛ]j(ˈ?)[iɪeɛ]'],
+         #'ej', 'ije', 'ijˈe', 'iji'],
+        repls=['i', r'\1e'],
+        #'e', 'ˈe', 'e'],
+        description='Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/'
+    )
+
+    # Divergence of Italo-Romance from Dalmatian (?)
+    if "Italy" not in regions:
+        return word
+    word.set_stage("Italo-Romance")
+    
     #/kʎ, pʎ, bʎ, fʎ/ > /(k)kj, (p)pj, (b)bj, (f)fj/ (geminated when not word initial)
     word.sub(r'([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/')
 
@@ -84,15 +99,6 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #     repls=['ʤ'],
     #     description='Word medial palatalized labials become affricates: /vʲ/ > /ʤ/'
     # )
-
-    #/eji, ej/ > /i, e/
-    word.multisub(
-        patterns=['ej[iɪ]', r'[iɪeɛ]j(ˈ?)[iɪeɛ]'],
-         #'ej', 'ije', 'ijˈe', 'iji'],
-        repls=['i', r'\1e'],
-        #'e', 'ˈe', 'e'],
-        description='Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/'
-    )
 
     #Word-initial /j/ > /ʤ, ʣ/
     word.sub('^j', 'ʤ', description='Word-initial /j/ > /ʤ/')
@@ -403,6 +409,51 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
 
     return word
 
+def toDalmatian(word, regions=[], **kwargs):
+    word.set_stage("Dalmatian")
+    
+    # /ɪ, ʊ/ merge with /ɛ, ʊ/
+    word.sub("ɪ", "ɛ", description="/ɪ/ merges with /ɛ/", uncertain=True)
+    word.sub("ʊ", "o", description="/ʊ/ merges with /o/", uncertain=True)
+
+    # /ʎ/ merged with /l/ except intervocalically
+    word.sub("ʎ", "l", exception=[rf"[{vowels}]lˈ?[{vowels}]"], description="/ʎ/ merged with /l/ except intervocalically")
+    
+    # Stressed /ɛ/ diphthongizes to /je/
+    word.sub("ˈɛ", "jˈe", description="Stressed /ɛ/ diphthongizes to /je/")
+    # Stressed /ɔ/ diphthongizes to /wa/
+    word.sub("ˈɔ", "wˈe", description="Stressed /ɔ/ diphthongizes to /we/")
+    
+    # Stressed /u/ > /oj/
+    word.sub("ˈu(?=[mnɲŋ])", "ˈoj", description="Stressed /u/ > /oj/ before nasals")
+    # Stressed /a/ > /u/ before nasals and /r/
+    word.sub("ˈa(?=[mnɲŋr])", "ˈu", description="Stressed /a/ > /u/ before nasals and /r/")
+    # Stressed /a/ > /wa/ before /l/
+    word.sub("ˈa(?=l)", "wˈa", description="Stressed /a/ > /wa/ before /l/")
+    
+    # Stressed /e/ > /a/
+    word.sub("ˈe", "ˈa", description="Stressed /e/ > /a/")
+
+    # Stressed /o/ diphthongizes to /aw/
+    word.sub("ˈo(?!j)", "ˈaw", description="Stressed /o/ diphthongizes to /aw/")
+    
+    # Stressed /i/ diphthongizes to /aj/
+    word.sub("ˈi", "ˈaj", description="Stressed /i/ diphthongizes to /aj/")
+    
+    # Unstressed /ɛ, ɔ/ > /e, o/
+    word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
+    
+    # /ʃ/ merges with /s/
+    word.sub("ʃ", "s", description="/ʃ/ merges with /s/")
+
+    # Loss of final /o, e/
+    word.sub("(?<!ˈ)[eo]$", "", description="Loss of final /o, e/")
+
+    # Degemination of final consonants
+    word.sub(rf"([{consonants}])\1$", r"\1", description="Degemination of final consonants")
+    
+    return word
+
 ProtoItaloDalmatian = Lect(
     name = "Proto-Italo-Dalmatian",
     ancestor = ProtoRomance,
@@ -412,7 +463,7 @@ ProtoItaloDalmatian = Lect(
 Dalmatian = Lect(
     name = "Dalmatian",
     ancestor = ProtoItaloDalmatian,
-    innovations = []
+    innovations = [toDalmatian]
     # not part of Italy region
 )
 

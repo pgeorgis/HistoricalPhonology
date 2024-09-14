@@ -1,6 +1,6 @@
-Friulian: 42.7% [134/314]
+Friulian: 42.8% [136/318]
 Average 5.8 innovations
-Average similarity of predicted forms to etyma: 79.65%
+Average similarity of predicted forms to etyma: 79.7%
 
 Friulian phones: 22 consonants, 18 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʤ, ʧ
@@ -156,6 +156,23 @@ solˈeːʎo > solˈeːʎ	Loss of final unstressed vowels except /a/
 STAGE 5: FRIULIAN
 solˈeːʎ > solˈeːli	Word-final /ʎ/ > /li/
 solˈeːli		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Friulian: */sofrˈiː/ - /sufrˈiː/ <sufrî> [-0.14]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+soffrˈirɛ > soffrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+soffrˈiːrɛ > soffrˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: RHAETO-ROMANCE
+soffrˈiːr > sofrˈiːr	De-geminate consonants
+STAGE 5: FRIULIAN
+sofrˈiːr > sofrˈiː	Loss of final /r/ in verb infinitives
+sofrˈiː		Final form
 
 "ALL (PL)": /tˈoːttoːs/ <*tōttōs>
 	>Friulian: */tˈots/ - /dˈuts/ <duts> [-0.4]
@@ -943,7 +960,7 @@ fˈamɛ > fˈaːmɛ	Lengthening of vowels in stressed, open syllables
 fˈaːmɛ > fˈaːm	Loss of final unstressed vowels except /a/
 fˈaːm		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Friulian: */fˈeme/ - /fˈemine/ <femine> [-0.29]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2682,6 +2699,22 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
 trˈes		Final form
 
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Friulian: */tosˈiː/ - /tˈosi/ <tossi> [-0.5]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: RHAETO-ROMANCE
+tossˈiːr > tosˈiːr	De-geminate consonants
+STAGE 5: FRIULIAN
+tosˈiːr > tosˈiː	Loss of final /r/ in verb infinitives
+tosˈiː		Final form
+
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Friulian: */omblˈiːk/ - /umbriʧˈoŋ/ <umbriçon> [-0.78]
 ʊmbɪlʲˈiːkʊ̃ː		Etymon
@@ -3369,6 +3402,20 @@ STAGE 4: FRIULIAN
 cˈaːn > cˈaːŋ	/n/ > /ŋ/ word-finally
 cˈaːŋ > cˈaŋ	Loss of vowel length before /ŋ/
 cˈaŋ		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Friulian: /cantˈaː/ <cjantâ> (5 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-RHAETIAN
+kantˈaːr > cantˈaːr	Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa, ja/
+STAGE 4: FRIULIAN
+cantˈaːr > cantˈaː	Loss of final /r/ in verb infinitives
+cantˈaː		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Friulian: /cˈant/ <cjant> (5 changes)
@@ -4716,6 +4763,22 @@ STAGE 4: FRIULIAN
 romˈaːn > romˈaːŋ	/n/ > /ŋ/ word-finally
 romˈaːŋ > romˈaŋ	Loss of vowel length before /ŋ/
 romˈaŋ		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Friulian: /rwˈɛde/ <ruede> (7 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: FRIULIAN
+rˈɔːda > rˈɔda	Loss of Gallo-Roman vowel length in open syllables
+rˈɔda > rwˈɛda	/ɔ, ɔː/ > /wɛ, wa/
+rwˈɛda > rwˈɛde	Final /a/ > /e/
+rwˈɛde		Final form
 
 "RED": /rˈʊssʊ̃ː/ <russum>
 	>Friulian: /rˈos/ <ros> (5 changes)

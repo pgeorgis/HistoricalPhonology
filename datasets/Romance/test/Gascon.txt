@@ -1,9 +1,9 @@
-Gascon: 38.2% [120/314]
+Gascon: 37.9% [121/319]
 Average 6.5 innovations
-Average similarity of predicted forms to etyma: 78.42%
+Average similarity of predicted forms to etyma: 78.4%
 
-Gascon phones: 26 consonants, 14 vowels
-Consonants: b, d, h, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʦ, β
+Gascon phones: 27 consonants, 14 vowels
+Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʦ, β
 Vowels: a, e, i, u, y, ɔ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈy, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
@@ -184,6 +184,25 @@ solˈeʎ > sulˈeʎ	/o/ > /u/
 sulˈeʎ > sulˈel	Depalatalization of /ʎ/ in syllable coda
 sulˈel > sulˈɛl	Stressed /e/ lowers to /ɛ/ before single sonorants
 sulˈɛl		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Gascon: */suffɾˈi/ - /sufɾˈi/ <sofrir> [-0.14]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+soffrˈirɛ > soffrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+soffrˈiːrɛ > soffrˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+soffrˈiːr > soffrˈir	Loss of Gallo-Romance vowel length
+soffrˈir > soffɾˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+soffɾˈir > suffɾˈir	/o/ > /u/
+suffɾˈir > suffɾˈi	Deletion of certain word-final consonants
+suffɾˈi		Final form
 
 "BEAR": /ˈʊssʊ̃ː/ <*ussum>
 	>Gascon: */ˈuss/ - /ˈus/ <os> [-0.25]
@@ -1118,7 +1137,7 @@ STAGE 5: OCCITAN
 fˈaða > fˈaðɔ	Word-final unstressed /a/ > /ɔ/
 fˈaðɔ		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Gascon: */fˈɛmnɔ/ - /hˈennɔ/ <hemna> [-0.5]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2057,6 +2076,33 @@ mɔrseɣˈar > mɔrseɣˈa	Deletion of certain word-final consonants
 mɔrseɣˈa > murseɣˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
 murseɣˈa		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Gascon: */mylʒˈe/ - /muʎˈɛ/ <molhèr> [-0.67]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+moʎˈɛrɛ > moʎˈɛːrɛ	Lengthening of vowels in stressed, open syllables
+moʎˈɛːrɛ > moʎjˈeːrɛ	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+moʎjˈeːrɛ > moʎjˈeːr	Loss of final unstressed vowels except /a/
+moʎjˈeːr > muʎjˈeːr	/o, ɔ/ raise to /u, o/ before palatals
+muʎjˈeːr > muʎʤˈeːr	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: OCCITANO-ROMANCE
+muʎʤˈeːr > muʎʤˈer	Loss of Gallo-Romance vowel length
+muʎʤˈer > muʎʒˈer	Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset
+muʎʒˈer > muʎʒˈer	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+muʎʒˈer > myʎʒˈer	Fronting: /wˈu, u/ > /ɥɛ, y/
+myʎʒˈer > myʎʒˈe	Deletion of certain word-final consonants
+myʎʒˈe > mylʒˈe	Depalatalization of /ʎ/ in syllable coda
+mylʒˈe		Final form
+
 "NIGHT": /nˈɔktɛ̃ː/ <noctem>
 	>Gascon: */nɥˈɛʧ/ - /nwˈejt/ <nueit> [-0.67]
 nˈɔktɛ̃ː		Etymon
@@ -2901,6 +2947,24 @@ romˈan > rumˈan	/o/ > /u/
 rumˈan > rumˈa	Deletion of certain word-final consonants
 rumˈa		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Gascon: */rˈɔðɔ/ - /arˈɔðɔ/ <arròda> [-0.17]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+rˈɔːda > rˈɔda	Loss of Gallo-Romance vowel length
+rˈɔda > rˈɔda	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+rˈɔda > rˈɔða	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: OCCITAN
+rˈɔða > rˈɔðɔ	Word-final unstressed /a/ > /ɔ/
+rˈɔðɔ		Final form
+
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
 	>Gascon: */ruðˈun/ - /arˈɔw/ <arròu> [-0.83]
 rɔtˈʊndʊ̃ː		Etymon
@@ -3121,6 +3185,24 @@ tˈɛrra > tˈɛra	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after
 STAGE 3: OCCITAN
 tˈɛra > tˈɛrɔ	Word-final unstressed /a/ > /ɔ/
 tˈɛrɔ		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Gascon: */tussˈi/ - /tusˈi/ <tossir> [-0.17]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+tossˈiːr > tossˈir	Loss of Gallo-Romance vowel length
+tossˈir > tossˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+tossˈir > tussˈir	/o/ > /u/
+tussˈir > tussˈi	Deletion of certain word-final consonants
+tussˈi		Final form
 
 "KILL": /tˈuːtaːriː/ <tūtārī>
 	>Gascon: */tˈyðɔ/ - /twˈa/ <tuar> [-0.8]
@@ -3892,6 +3974,21 @@ kˈambra > kˈambɾa	/r/ > /ɾ/ when not geminate, word-initial, in coda, or aft
 STAGE 5: OCCITAN
 kˈambɾa > kˈambɾɔ	Word-final unstressed /a/ > /ɔ/
 kˈambɾɔ		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Gascon: /kantˈa/ <cantar> (7 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+kantˈaːr > kantˈar	Loss of Gallo-Romance vowel length
+kantˈar > kantˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: OCCITAN
+kantˈar > kantˈa	Deletion of certain word-final consonants
+kantˈa		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Gascon: /kˈan/ <cant> (5 changes)

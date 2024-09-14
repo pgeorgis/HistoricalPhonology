@@ -1,6 +1,6 @@
-Romanian: 54.0% [142/263]
+Romanian: 54.1% [145/268]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 84.99%
+Average similarity of predicted forms to etyma: 85.18%
 
 Romanian phones: 26 consonants, 17 vowels
 Consonants: b, d, f, j, k, kʲ, l, m, n, nʲ, p, r, s, t, v, w, z, ŋ, ɡ, ʃ, ʒ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
@@ -874,6 +874,22 @@ STAGE 2: EASTERN ROMANCE
 mɔrsɪkˈarɛ > morsekˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
 morsekˈare		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Romanian: */mujjˈere/ - /mujˈere/ <muiere> [-0.12]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+mʊʎˈɛrɛ > mʊʎjˈerɛ	Diphthongization of stressed /ɛ/ > /je/
+mʊʎjˈerɛ > muʎjˈere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+STAGE 3: ROMANIAN
+muʎjˈere > mujjˈere	/ʎ/ > /j/
+mujjˈere		Final form
+
 "FLY": /mˈʊskãː/ <muscam>
 	>Romanian: */mˈuʃtə/ - /mˈuskə/ <muscă> [-0.33]
 mˈʊskãː		Etymon
@@ -1442,6 +1458,16 @@ STAGE 2: ROMANIAN
 tˈu > tˈ	Loss of final /u/
 tˈ		Final form
 
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Romanian: */tusʃˈire/ - /tuʃˈire/ <tușire> [-0.12]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+tʊssˈirɛ > tussˈire	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+tussˈire > tusʃˈire	Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ~ʤ, ʃ/
+tusʃˈire		Final form
+
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Romanian: */umberˈik/ - /burˈik/ <buric> [-0.38]
 ʊmbɪlʲˈiːkʊ̃ː		Etymon
@@ -1628,6 +1654,16 @@ STAGE 1: EASTERN ROMANCE
 nˈaskɛrɛ > nˈaskere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
 nˈaskere > nˈaʃtere	/kt, ɡn, ŋn, ks, sk/ > /pt, mn, mn, ps, ʃt/
 nˈaʃtere		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Romanian: /suferˈire/ <suferire> (4 changes)
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+sʊffɛrˈirɛ > sufferˈire	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+sufferˈire > suferˈire	Degemination of consonants
+suferˈire		Final form
 
 "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
 	>Romanian: /veʧˈin/ <vecin> (8 changes)
@@ -1923,6 +1959,16 @@ kˈane > kˈɨne	/a/ > /ɨ/ before single nasals
 STAGE 3: ROMANIAN
 kˈɨne > kˈɨjne	/ɨ/ > /ɨj/ before /n/ and a front vowel
 kˈɨjne		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Romanian: /kɨntˈare/ <cântare> (3 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+kantˈarɛ > kantˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+kantˈare > kɨntˈare	/a/ > /ɨ/ before single nasals
+kɨntˈare		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Romanian: /kˈɨnt/ <cânt> (5 changes)
@@ -2993,6 +3039,18 @@ romˈɨnu > rumˈɨnu	/o/ raises to /u/ before nasal + non-high vowel
 STAGE 3: ROMANIAN
 rumˈɨnu > rumˈɨn	Loss of final /u/
 rumˈɨn		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Romanian: /ro̯ˈatə/ <roată> (5 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+rˈɔta > rˈota	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+rˈota > rˈotə	Unstressed non-initial /a/ > /ə/
+rˈotə > ro̯ˈatə	Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable
+ro̯ˈatə		Final form
 
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Romanian: /sˈare/ <sare> (5 changes)

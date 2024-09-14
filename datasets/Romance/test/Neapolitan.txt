@@ -1,6 +1,6 @@
-Neapolitan: 31.6% [87/275]
+Neapolitan: 31.2% [87/279]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 79.28%
+Average similarity of predicted forms to etyma: 79.19%
 
 Neapolitan phones: 24 consonants, 13 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ɾ, ʃ, ʎ, ʤ, ʦ, ʧ
@@ -121,6 +121,20 @@ STAGE 5: NEAPOLITAN
 nˈaʃʃere > nˈaʃʃeɾe	/r/ > /ɾ/ intervocalically
 nˈaʃʃeɾe > nˈaʃʃəɾə	Unstressed vowel reduction
 nˈaʃʃəɾə		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Neapolitan: */səffəɾˈi/ - /suffrˈiɾə/ <suffriri> [-0.56]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+sʊffɛrˈirɛ > sʊfferˈire	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: NEAPOLITAN
+sʊfferˈire > sofferˈire	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
+sofferˈire > soffeɾˈiɾe	/r/ > /ɾ/ intervocalically
+soffeɾˈiɾe > səffəɾˈiɾə	Unstressed vowel reduction
+səffəɾˈiɾə > səffəɾˈi	Final /ˈVɾə/ > /ˈV/ in verbs
+səffəɾˈi		Final form
 
 "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Neapolitan: */tˈotti/ - /tˈutti/ <tutti> [-0.17]
@@ -534,6 +548,19 @@ STAGE 2: NEAPOLITAN
 kˈaldʊ > kˈaldo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 kˈaldo > kˈaldə	Unstressed vowel reduction
 kˈaldə		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Neapolitan: */kantˈa/ - /kantˈaɾə/ <cantare> [-0.25]
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: NEAPOLITAN
+kantˈare > kantˈaɾe	/r/ > /ɾ/ intervocalically
+kantˈaɾe > kantˈaɾə	Unstressed vowel reduction
+kantˈaɾə > kantˈa	Final /ˈVɾə/ > /ˈV/ in verbs
+kantˈa		Final form
 
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
 	>Neapolitan: */kapˈellə/ - /kəpˈillə/ <capillo> [-0.25]
@@ -1051,7 +1078,7 @@ farˈina > faɾˈina	/r/ > /ɾ/ intervocalically
 faɾˈina > faɾˈinə	Unstressed vowel reduction
 faɾˈinə		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Neapolitan: */fˈemminə/ - /fˈemmənə/ <femmena> [-0.12]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1675,6 +1702,25 @@ STAGE 3: NEAPOLITAN
 mˈɔrte > mˈɔrtə	Unstressed vowel reduction
 mˈɔrtə		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Neapolitan: */məʎʎˈɛɾə/ - /muʎʎˈɛɾə/ <mugliera> [-0.12]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: SOUTHERN ITALIAN
+mʊʎʎˈɛrɛ > mʊʎʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: NEAPOLITAN
+mʊʎʎˈɛre > moʎʎˈɛre	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
+moʎʎˈɛre > moʎʎˈɛɾe	/r/ > /ɾ/ intervocalically
+moʎʎˈɛɾe > məʎʎˈɛɾə	Unstressed vowel reduction
+məʎʎˈɛɾə		Final form
+
 "FLY": /mˈʊskãː/ <muscam>
 	>Neapolitan: */mˈoskə/ - /mˈuskə/ <musca> [-0.17]
 mˈʊskãː		Etymon
@@ -2274,6 +2320,17 @@ romˈanʊ > romˈano	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 romˈano > rommˈano	/m/ always geminated intervocalically
 rommˈano > rəmmˈanə	Unstressed vowel reduction
 rəmmˈanə		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Neapolitan: */rwˈɔtə/ - /rˈɔtə/ <ròta> [-0.17]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: NEAPOLITAN
+rˈɔta > rwˈɔta	Stressed /ɔ/ > /wɔ/ in open syllables
+rwˈɔta > rwˈɔtə	Unstressed vowel reduction
+rwˈɔtə		Final form
 
 "RED": /rˈʊssʊ̃ː/ <russum>
 	>Neapolitan: */rˈossə/ - /rˈussə/ <russo> [-0.17]

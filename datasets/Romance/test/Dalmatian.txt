@@ -1,6 +1,6 @@
-Dalmatian: 24.5% [49/200]
+Dalmatian: 24.8% [50/202]
 Average 5.7 innovations
-Average similarity of predicted forms to etyma: 70.4%
+Average similarity of predicted forms to etyma: 70.55%
 
 Dalmatian phones: 23 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ʎ, ʣ, ʤ, ʦ, ʧ
@@ -832,7 +832,7 @@ fablˈurɛ > fablˈure	Unstressed /ɛ, ɔ/ > /e, o/
 fablˈure > fablˈur	Loss of final /o, e/
 fablˈur		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Dalmatian: */fˈamena/ - /fˈemja/ <femia> [-0.43]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1180,6 +1180,23 @@ mɔrsɛkˈarɛ > mɔrsɛkˈurɛ	Stressed /a/ > /u/ before nasals and /r/
 mɔrsɛkˈurɛ > morsekˈure	Unstressed /ɛ, ɔ/ > /e, o/
 morsekˈure > morsekˈur	Loss of final /o, e/
 morsekˈur		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Dalmatian: */moʎjˈar/ - /moʎˈer/ <molier> [-0.29]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: DALMATIAN
+mʊʎˈɛrɛ > moʎˈɛrɛ	/ʊ/ merges with /o/ [UNCERTAIN]
+moʎˈɛrɛ > moʎjˈerɛ	Stressed /ɛ/ diphthongizes to /je/
+moʎjˈerɛ > moʎjˈarɛ	Stressed /e/ > /a/
+moʎjˈarɛ > moʎjˈare	Unstressed /ɛ, ɔ/ > /e, o/
+moʎjˈare > moʎjˈar	Loss of final /o, e/
+moʎjˈar		Final form
 
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>Dalmatian: */mˈawlt/ - /mwˈalt/ <mualt> [-0.33]
@@ -2072,6 +2089,17 @@ bjˈello > bjˈallo	Stressed /e/ > /a/
 bjˈallo > bjˈall	Loss of final /o, e/
 bjˈall > bjˈal	Degemination of final consonants
 bjˈal		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Dalmatian: /kantˈur/ <cantur> (4 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: DALMATIAN
+kantˈarɛ > kantˈurɛ	Stressed /a/ > /u/ before nasals and /r/
+kantˈurɛ > kantˈure	Unstressed /ɛ, ɔ/ > /e, o/
+kantˈure > kantˈur	Loss of final /o, e/
+kantˈur		Final form
 
 "DEAR": /kˈaːrʊ̃ː/ <cārum>
 	>Dalmatian: /kˈur/ <cur> (6 changes)

@@ -1,6 +1,6 @@
-Ligurian: 39.4% [123/312]
+Ligurian: 39.1% [124/317]
 Average 6.9 innovations
-Average similarity of predicted forms to etyma: 81.12%
+Average similarity of predicted forms to etyma: 81.1%
 
 Ligurian phones: 23 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɥ, ɲ, ʃ, ʒ, ʤ, ʧ
@@ -198,6 +198,27 @@ kwˈaːʎa > kwˈaʎa	Loss of vowel length
 STAGE 7: LIGURIAN
 kwˈaʎa > kwˈaʤa	/ʎ/ > /ʤ/
 kwˈaʤa		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Ligurian: */suːfˈiː/ - /sufrˈiː/ <soffrî> [-0.29]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+soffrˈirɛ > soffrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+soffrˈiːrɛ > soffrˈiːr	Ligurian: final vowels lost after /n, l, r/
+STAGE 4: GALLO-ITALIC
+soffrˈiːr > suffrˈiːr	Unstressed /o/ raised to /u/
+suffrˈiːr > suffrˈir	Loss of vowel length
+STAGE 5: LIGURIAN
+suffrˈir > suffrˈiːr	Short stressed vowels lengthen before single consonants 
+suffrˈiːr > suffrˈiː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+suffrˈiː > suːffˈiː	/r/ deletes in word-medial syllable onsets
+suːffˈiː > suːfˈiː	Degemination
+suːfˈiː		Final form
 
 "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Ligurian: */tˈoti/ - /tˈyti/ <tutti> [-0.2]
@@ -1158,7 +1179,7 @@ STAGE 5: LIGURIAN
 fˈaa > fˈaː	Resolution of hiatus
 fˈaː		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Ligurian: */fˈemna/ - /fˈemina/ <fémmina> [-0.14]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1792,6 +1813,32 @@ mˈɔrtɛ > mˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
 STAGE 3: LIGURIAN
 mˈɔrte > mˈɔːte	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
 mˈɔːte		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Ligurian: */muʤzˈeː/ - /muʤˈeː/ <moggê> [-0.14]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+moʎˈɛrɛ > moʎˈɛːrɛ	Lengthening of vowels in stressed, open syllables
+moʎˈɛːrɛ > moʎjˈeːrɛ	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+moʎjˈeːrɛ > moʎjˈeːr	Ligurian: final vowels lost after /n, l, r/
+moʎjˈeːr > muʎjˈeːr	/o, ɔ/ raise to /u, o/ before palatals
+muʎjˈeːr > muʎʤˈeːr	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: GALLO-ITALIC
+muʎʤˈeːr > muʎʤˈer	Loss of vowel length
+STAGE 5: LIGURIAN
+muʎʤˈer > muʎzˈer	Spirantization: /ʤ, ʦʲ/ > /z, s/
+muʎzˈer > muʎzˈeːr	Short stressed vowels lengthen before single consonants 
+muʎzˈeːr > muʤzˈeːr	/ʎ/ > /ʤ/
+muʤzˈeːr > muʤzˈeː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+muʤzˈeː		Final form
 
 "FLY": /mˈʊskãː/ <muscam>
 	>Ligurian: */mˈoska/ - /mˈuska/ <mósca> [-0.17]
@@ -2684,6 +2731,21 @@ reʤˈina > rezˈina	Spirantization: /ʤ, ʦʲ/ > /z, s/
 rezˈina > rezˈiŋa	/n/ > /ŋ/ intervocalically after short stressed vowels
 rezˈiŋa		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Ligurian: */rˈɔa/ - /rˈøːa/ <reua> [-0.4]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: GALLO-ITALIC
+rˈɔːda > rˈɔːa	Loss of postvocalic /d, ð/
+rˈɔːa > rˈɔa	Loss of vowel length
+rˈɔa		Final form
+
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
 	>Ligurian: */rudˈuŋdu/ - /rjˈuŋdu/ <riondo> [-0.25]
 rɔtˈʊndʊ̃ː		Etymon
@@ -2970,6 +3032,25 @@ STAGE 3: GALLO-ITALIC
 tˈuː > tˈyː	/u/ fronted to /y/
 tˈyː > tˈy	Loss of vowel length
 tˈy		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Ligurian: */tusˈiː/ - /tuʃˈiː/ <toscî> [-0.17]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Ligurian: final vowels lost after /n, l, r/
+STAGE 4: GALLO-ITALIC
+tossˈiːr > tussˈiːr	Unstressed /o/ raised to /u/
+tussˈiːr > tussˈir	Loss of vowel length
+STAGE 5: LIGURIAN
+tussˈir > tussˈiːr	Short stressed vowels lengthen before single consonants 
+tussˈiːr > tussˈiː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+tussˈiː > tusˈiː	Degemination
+tusˈiː		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Ligurian: */uŋblˈiːɡu/ - /uŋbrisˈalu/ <ombrisallo> [-0.6]
@@ -3603,6 +3684,22 @@ kˈaːn > kˈan	Loss of vowel length
 STAGE 4: LIGURIAN
 kˈan > kˈaŋ	/n/ > /ŋ/ in syllable coda
 kˈaŋ		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Ligurian: /kaŋtˈaː/ <cantâ> (7 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Ligurian: final vowels lost after /n, l, r/
+STAGE 3: GALLO-ITALIC
+kantˈaːr > kantˈar	Loss of vowel length
+STAGE 4: LIGURIAN
+kantˈar > kaŋtˈar	/n/ > /ŋ/ in syllable coda
+kaŋtˈar > kaŋtˈaːr	Short stressed vowels lengthen before single consonants 
+kaŋtˈaːr > kaŋtˈaː	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+kaŋtˈaː		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Ligurian: /kˈaŋtu/ <canto> (5 changes)

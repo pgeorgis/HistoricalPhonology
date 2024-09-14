@@ -1,6 +1,6 @@
-Corsican: 42.0% [133/317]
+Corsican: 42.1% [135/321]
 Average 3.2 innovations
-Average similarity of predicted forms to etyma: 82.5%
+Average similarity of predicted forms to etyma: 82.31%
 
 Corsican phones: 27 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɟ, ɡ, ɲ, ʃ, ʎ, ʒ, ʣ, ʤ, ʦ, ʧ
@@ -107,6 +107,16 @@ nɔtˈaːrɛ > nɔtˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 nɔtˈarɛ > notˈare	Unstressed /ɛ, ɔ/ > /e, o/
 notˈare		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Corsican: */sufferˈire/ - /sˈoffre/ <soffre> [-0.6]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: CORSICAN
+sʊffɛrˈirɛ > suffɛrˈirɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+suffɛrˈirɛ > sufferˈire	Unstressed /ɛ, ɔ/ > /e, o/
+sufferˈire		Final form
 
 "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Corsican: */tˈotti/ - /tˈutti/ <tutti> [-0.17]
@@ -788,7 +798,7 @@ STAGE 1: CORSICAN
 fˈarɛ > fˈare	Unstressed /ɛ, ɔ/ > /e, o/
 fˈare		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Corsican: */fˈemina/ - /fˈɛmina/ <femina> [-0.14]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1305,6 +1315,23 @@ STAGE 2: CORSICAN
 mɔrsɪkˈarɛ > mɔrsikˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 mɔrsikˈarɛ > morsikˈare	Unstressed /ɛ, ɔ/ > /e, o/
 morsikˈare		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Corsican: */muʎˈɛre/ - /mˈɔʎa/ <moglia> [-0.71]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: CORSICAN
+mʊʎʎˈɛrɛ > muʎʎˈɛrɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+muʎʎˈɛrɛ > muʎʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+muʎʎˈɛre > muʎˈɛre	Palatal consonants de-geminate
+muʎˈɛre		Final form
 
 "FLY": /mˈʊskãː/ <muscam>
 	>Corsican: */mˈuska/ - /mˈɔska/ <mosca> [-0.17]
@@ -2521,6 +2548,15 @@ STAGE 2: CORSICAN
 kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
 kˈane		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Corsican: /kantˈare/ <cantare> (2 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: CORSICAN
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+kantˈare		Final form
+
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Corsican: /kˈantu/ <cantu> (3 changes)
 kˈantʊ̃ː		Etymon
@@ -3343,6 +3379,14 @@ reɡʲˈina > rejˈina	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
 rejˈina > reʤˈina	Fortition: /j/ > /ʤ/ before stressed /i/
 reʤˈina		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Corsican: /rˈɔta/ <rota> (2 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+rˈɔta		Final form
 
 "SAND": /sˈabʊɫa/ <sabula>
 	>Corsican: /sˈabbja/ <sabbia> (5 changes)

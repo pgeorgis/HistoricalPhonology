@@ -1,6 +1,6 @@
-Bellunese: 19.7% [46/234]
+Bellunese: 20.7% [49/237]
 Average 4.0 innovations
-Average similarity of predicted forms to etyma: 74.08%
+Average similarity of predicted forms to etyma: 74.41%
 
 Bellunese phones: 22 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɲ, ʤ, ʧ, θ
@@ -1038,7 +1038,7 @@ STAGE 4: VENETIAN
 ejsvolˈare > ejsvolˈar	Loss of word-final unstressed /e/ after /r, l/
 ejsvolˈar		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Bellunese: */fˈemna/ - /fˈemena/ <fémena> [-0.14]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2535,6 +2535,17 @@ STAGE 3: VENETIAN
 bˈokka > bˈoka	De-geminate consonants
 bˈoka		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Bellunese: /kaŋtˈar/ <cantar> (4 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: VENETIAN
+kantˈarɛ > kantˈare	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+kantˈare > kantˈar	Loss of word-final unstressed /e/ after /r, l/
+kantˈar > kaŋtˈar	/n/ > /ŋ/ in syllable coda
+kaŋtˈar		Final form
+
 "GOAT": /kˈaprãː/ <capram>
 	>Bellunese: /kˈavra/ <cavra> (4 changes)
 kˈaprãː		Etymon
@@ -2878,6 +2889,16 @@ kwˈattrɔ > kwˈatrɔ	De-geminate consonants
 kwˈatrɔ > kwˈatro	/ɛ, ɔ/ > /e, o/ in unstressed syllables
 kwˈatro		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Bellunese: /rˈɔda/ <ròda> (3 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+rˈɔda		Final form
+
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Bellunese: /sˈal/ <sal> (5 changes)
 sˈaɫɛ̃ː		Etymon
@@ -2949,6 +2970,19 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈɛstãː > tˈɛstã	Loss of vowel length distinctions
 tˈɛstã > tˈɛsta	Loss of vowel nasalization
 tˈɛsta		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Bellunese: /tosˈir/ <tosìr> (5 changes)
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: VENETIAN
+tossˈirɛ > tosˈirɛ	De-geminate consonants
+tosˈirɛ > tosˈire	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+tosˈire > tosˈir	Loss of word-final unstressed /e/ after /r, l/
+tosˈir		Final form
 
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
 	>Bellunese: /ˈoŋʤa/ <óngia> (8 changes)

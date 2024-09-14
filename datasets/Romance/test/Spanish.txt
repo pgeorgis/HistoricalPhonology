@@ -1,6 +1,6 @@
-Spanish: 85.2% [264/310]
+Spanish: 84.4% [266/315]
 Average 5.2 innovations
-Average similarity of predicted forms to etyma: 95.42%
+Average similarity of predicted forms to etyma: 95.26%
 
 Spanish phones: 25 consonants, 10 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, x, ð, ŋ, ɟ͡ʝ, ɡ, ɣ, ɲ, ɾ, ʝ, ʧ, β, θ
@@ -58,6 +58,24 @@ pˈassaro > pˈasaro	Degemination of consonants except /n, l/
 STAGE 4: MODERN SPANISH
 pˈasaro > pˈasaɾo	/rr, r/ > /r, ɾ/
 pˈasaɾo		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Spanish: */soɾˈiɾ/ - /sufɾˈiɾ/ <sufrir> [-0.29]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: IBERO-ROMANCE
+soffrˈirɛ > soffrˈire	Unstressed /ɛ, ɔ/ > /e, o/
+soffrˈire > sofrˈire	Degemination of consonants except /n, l/
+STAGE 4: OLD SPANISH
+sofrˈire > sofrˈir	Syncope of word-final /e/ after intervocalic coronals
+STAGE 5: MODERN SPANISH
+sofrˈir > sorˈir	/f/ deleted word-medially
+sorˈir > soɾˈiɾ	/rr, r/ > /r, ɾ/
+soɾˈiɾ		Final form
 
 "SOUL": /ˈanɪmãː/ <animam>
 	>Spanish: */ˈama/ - /ˈalma/ <alma> [-0.2]
@@ -481,6 +499,30 @@ meʃˈor > mesˈor	/ʃ/ > /s/ elsewhere
 mesˈor > mesˈoɾ	/rr, r/ > /r, ɾ/
 mesˈoɾ		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Spanish: */moxjˈeɾ/ - /muxˈeɾ/ <mujer> [-0.29]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+moʎˈɛrɛ > moʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: OLD SPANISH
+moʎˈɛre > moɮˈɛre	Post-vocalic /ʎ/ fricativizes to /ɮ/
+moɮˈɛre > moʒˈɛre	Assibilation: /ɮ/ > /ʒ/
+moʒˈɛre > moʒjˈere	Stressed /ɛ, ɔ/ > /je, we/
+moʒjˈere > moʒjˈer	Syncope of word-final /e/ after intervocalic coronals
+STAGE 5: MODERN SPANISH
+moʒjˈer > moʃjˈer	Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
+moʃjˈer > moxjˈer	/ʃ/ > /x/
+moxjˈer > moxjˈeɾ	/rr, r/ > /r, ɾ/
+moxjˈeɾ		Final form
+
 "NONE": /nɛk‿ˈuːnʊ̃ː/ <nec ūnum>
 	>Spanish: */neɣˈuno/ - /niŋɡˈuno/ <ninguno> [-0.38]
 nɛk‿ˈuːnʊ̃ː		Etymon
@@ -698,6 +740,22 @@ estˈella > estˈeʎa	Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
 STAGE 4: MODERN SPANISH
 estˈeʎa > estˈeʝa	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 estˈeʝa		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Spanish: */tosˈiɾ/ - /tosˈeɾ/ <toser> [-0.17]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+tossˈirɛ > tossˈire	Unstressed /ɛ, ɔ/ > /e, o/
+tossˈire > tosˈire	Degemination of consonants except /n, l/
+STAGE 4: OLD SPANISH
+tosˈire > tosˈir	Syncope of word-final /e/ after intervocalic coronals
+STAGE 5: MODERN SPANISH
+tosˈir > tosˈiɾ	/rr, r/ > /r, ɾ/
+tosˈiɾ		Final form
 
 "COME-1SG": /wˈɛnioː/ <veniō>
 	>Spanish: */bjˈeɲo/ - /bˈeŋɡo/ <vengo> [-0.5]
@@ -1609,6 +1667,19 @@ STAGE 3: OLD SPANISH
 kˈane > kˈan	Syncope of word-final /e/ after intervocalic coronals
 kˈan		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Spanish: /kantˈaɾ/ <cantar> (4 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: IBERO-ROMANCE
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: OLD SPANISH
+kantˈare > kantˈar	Syncope of word-final /e/ after intervocalic coronals
+STAGE 4: MODERN SPANISH
+kantˈar > kantˈaɾ	/rr, r/ > /r, ɾ/
+kantˈaɾ		Final form
+
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Spanish: /kˈanto/ <canto> (3 changes)
 kˈantʊ̃ː		Etymon
@@ -2298,7 +2369,7 @@ STAGE 5: MODERN SPANISH
 hˈaða > ˈaða	/h/ > ∅
 ˈaða		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Spanish: /ˈembɾa/ <hembra> (8 changes)
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -4119,6 +4190,20 @@ romˈanʊ̃ː > romˈanʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 romˈanʊ > romˈano	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 romˈano		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Spanish: /rwˈeða/ <rueda> (5 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: IBERO-ROMANCE
+rˈɔda > rˈɔða	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
+STAGE 4: OLD SPANISH
+rˈɔða > rwˈeða	Stressed /ɛ, ɔ/ > /je, we/
+rwˈeða		Final form
 
 "KNEE": /rɔtˈɛlʲlʲãː/ <rotellam>
 	>Spanish: /roðˈiʝa/ <rodilla> (10 changes)

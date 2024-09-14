@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from histphon.reconstruction import Lect
+from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 
 def Sardinian(word, dialect='LOGUDORESE', **kwargs):
@@ -53,18 +54,22 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     else: #Campidanese: /kʷ, ɡʷ/ > /kw, ɡw/
         word.sub(r'([kɡ])ʷ', r'\1w', description='Campidanese: /kʷ, ɡʷ/ > /kw, ɡw/')
 
-    #/kj, ɡj, dʲ/ > / /ʦ, ʣ, z/
+    # Initial /ɡV/ > /b/
+    word.sub(fr"^ɡ(?![{consonants}])", "b", description="Initial /ɡ/ > /b/")
+
+    #/kj, ɡj, dʲ/ > / /ʦ, ʣ/
     word.multisub(
-        patterns=['kj', 'ɡj', 'dʲ'],
-        repls=['ʦ', 'ʣ', 'z'],
-        description='Palatal assibilation: /kj, ɡj, dʲ/ > / /ʦ, ʣ, z/'
+        patterns=['kj', 'ɡj'],
+        repls=['ʦ', 'ʣ'],
+        description='Palatal assibilation: /kj, ɡj/ > / /ʦ, ʣ/'
     )
 
     #/ss/ > /ʃʃ/
     word.sub('ss', 'ʃʃ')
 
     #Metathesis of /r/: /C(r)VCrV/ > /CrVCV/
-    word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ > /CrVCV/')
+    if dialect == "CAMPIDANESE":
+        word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ > /CrVCV/')
 
     #Cl > Cr
     #Cʎ > Cj
@@ -139,9 +144,13 @@ def Sardinian(word, dialect='LOGUDORESE', **kwargs):
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
 
-    #/ʎ, tʲ/ > /ʣ, ʦ/
-    word.sub('ʎ', 'ʣ')
+    #/ʎ, dʲ, tʲ/ > /ʣ, ʣ, ʦ/
+    if dialect != "CAMPIDANESE":
+        word.sub('ʎ', 'ʣ')
+    else:
+        word.sub('ʎ', 'll')
     word.sub('tʲ', 'ʦ')
+    word.sub('dʲ', 'ʣ')
 
     #Epenthesis of extra short vowel after word-final consonant
     word.sub(r'([aeiou])([^aeioŭ])$', r'\1\2\1̆', description='Epenthesis of extra short vowel after word-final consonant')

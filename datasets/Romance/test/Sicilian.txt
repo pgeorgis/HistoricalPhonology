@@ -1,6 +1,6 @@
-Sicilian: 47.1% [136/289]
-Average 3.8 innovations
-Average similarity of predicted forms to etyma: 83.99%
+Sicilian: 47.3% [139/294]
+Average 3.7 innovations
+Average similarity of predicted forms to etyma: 84.17%
 
 Sicilian phones: 31 consonants, 13 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɕ, ɖ, ɟ, ɡ, ɲ, ɽ, ɾ, ʃ, ʈ, ʐ, ʤ, ʦ, ʧ
@@ -115,6 +115,19 @@ kwˈakja > kwˈakkja	Invervocalic plosives geminated before glides
 STAGE 5: SICILIAN
 kwˈakkja > kwˈaccja	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
 kwˈaccja		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Sicilian: */suffirˈirɪ/ - /suffrˈirɪ/ <suffriri> [-0.1]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+sʊffɛrˈirɛ > sʊfferˈire	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SICILIAN
+sʊfferˈire > sufferˈire	/ɪ, ʊ/ > /i, u/
+sufferˈire > suffirˈire	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
+suffirˈire > suffirˈirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+suffirˈirɪ		Final form
 
 "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Sicilian: */tˈottɪ/ - /tˈuttɪ/ <tutti> [-0.17]
@@ -721,7 +734,7 @@ farˈiːnãː > farˈinã	Loss of vowel length distinctions
 farˈinã > farˈina	Loss of vowel nasalization
 farˈina		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Sicilian: */fˈemina/ - /fˈimmɪna/ <fìmmina> [-0.38]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1232,6 +1245,24 @@ mˈɔrtɛ > mˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
 STAGE 3: SICILIAN
 mˈɔrte > mˈɔrtɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 mˈɔrtɪ		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Sicilian: */muʎʎˈɛrɪ/ - /muɟɟˈɛrɪ/ <mugghieri> [-0.25]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: SOUTHERN ITALIAN
+mʊʎʎˈɛrɛ > mʊʎʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SICILIAN
+mʊʎʎˈɛre > muʎʎˈɛre	/ɪ, ʊ/ > /i, u/
+muʎʎˈɛre > muʎʎˈɛrɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+muʎʎˈɛrɪ		Final form
 
 "FLY": /mˈʊskãː/ <muscam>
 	>Sicilian: */mˈuʃka/ - /mˈuska/ <musca> [-0.17]
@@ -1776,7 +1807,7 @@ rˈe > ʐˈe	Geminate and word-initial /r/ > /ʐ/
 ʐˈɪ		Final form
 
 "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
-	>Sicilian: */ʐejˈina/ - /riʤʤˈina/ <riggina> [-0.5]
+	>Sicilian: */ʐejˈina/ - /ʐiʤʤˈina/ <riggina> [-0.38]
 reːɡˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
@@ -1792,7 +1823,7 @@ rejˈina > ʐejˈina	Geminate and word-initial /r/ > /ʐ/
 ʐejˈina		Final form
 
 "RIVER": /rˈiːwʊ̃ː/ <rīvum>
-	>Sicilian: */ʐˈivʊ/ - /rˈiʊ/ <rìu> [-0.4]
+	>Sicilian: */ʐˈivʊ/ - /ʐˈiʊ/ <rìu> [-0.2]
 rˈiːwʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈiːwʊ̃ː > rˈiːβʊ̃ː	Pre-vocalic /w/ > /β/
@@ -1803,16 +1834,6 @@ rˈiβʊ > rˈivʊ	/β/ > /v/
 STAGE 3: SICILIAN
 rˈivʊ > ʐˈivʊ	Geminate and word-initial /r/ > /ʐ/
 ʐˈivʊ		Final form
-
-"ROMAN": /roːmˈaːnʊ̃ː/ <rōmānum>
-	>Sicilian: */ʐomˈanʊ/ - /romˈanʊ/ <romanu> [-0.14]
-roːmˈaːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-roːmˈaːnʊ̃ː > romˈanʊ̃ː	Loss of vowel length distinctions
-romˈanʊ̃ː > romˈanʊ	Loss of vowel nasalization
-STAGE 2: SICILIAN
-romˈanʊ > ʐomˈanʊ	Geminate and word-initial /r/ > /ʐ/
-ʐomˈanʊ		Final form
 
 "SAUCE": /sˈaɫsãː/ <salsam>
 	>Sicilian: */sˈalsa/ - /sˈawsa~sˈarsa/ <sausa~sarsa> [-0.17]
@@ -1938,6 +1959,18 @@ tˈuː > tˈu	Loss of vowel length distinctions
 STAGE 2: SICILIAN
 tˈu > tˈʊ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 tˈʊ		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Sicilian: */tussˈirɪ/ - /tˈussiɾɪ/ <tùssiri> [-0.38]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+tʊssˈirɛ > tʊssˈire	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SICILIAN
+tʊssˈire > tussˈire	/ɪ, ʊ/ > /i, u/
+tussˈire > tussˈirɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+tussˈirɪ		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Sicilian: */umbilˈikʊ/ - /viɖɖˈikʊ/ <viḍḍicu> [-0.56]
@@ -2338,6 +2371,17 @@ kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
 STAGE 3: SICILIAN
 kˈane > kˈanɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 kˈanɪ		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Sicilian: /kantˈarɪ/ <cantari> (3 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SICILIAN
+kantˈare > kantˈarɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+kantˈarɪ		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Sicilian: /kˈantʊ/ <cantu> (2 changes)
@@ -3274,6 +3318,26 @@ STAGE 5: SICILIAN
 kwˈattro > kwˈaʈʈɽo	/(t)tr, (d)dr, str, sdr/ > /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/
 kwˈaʈʈɽo > kwˈaʈʈɽʊ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
 kwˈaʈʈɽʊ		Final form
+
+"ROMAN": /roːmˈaːnʊ̃ː/ <rōmānum>
+	>Sicilian: /ʐomˈanʊ/ <romanu> (4 changes)
+roːmˈaːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+roːmˈaːnʊ̃ː > romˈanʊ̃ː	Loss of vowel length distinctions
+romˈanʊ̃ː > romˈanʊ	Loss of vowel nasalization
+STAGE 2: SICILIAN
+romˈanʊ > ʐomˈanʊ	Geminate and word-initial /r/ > /ʐ/
+ʐomˈanʊ		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Sicilian: /ʐˈɔta/ <rota> (3 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: SICILIAN
+rˈɔta > ʐˈɔta	Geminate and word-initial /r/ > /ʐ/
+ʐˈɔta		Final form
 
 "RED": /rˈʊssʊ̃ː/ <russum>
 	>Sicilian: /ʐˈussʊ/ <russu> (4 changes)

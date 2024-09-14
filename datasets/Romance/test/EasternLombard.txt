@@ -1,6 +1,6 @@
-Eastern Lombard: 25.5% [78/306]
+Eastern Lombard: 25.2% [78/309]
 Average 6.0 innovations
-Average similarity of predicted forms to etyma: 71.79%
+Average similarity of predicted forms to etyma: 71.81%
 
 Eastern Lombard phones: 20 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, z, ŋ, ɡ, ɲ, ʋ, ʤ, ʧ
@@ -724,6 +724,21 @@ STAGE 4: LOMBARD
 kˈan > kˈãː	Western Lombard: development of nasal vowels in closed syllables
 kˈãː		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Eastern Lombard: */kãtˈa/ - /kantˈa/ <cantà> [-0.17]
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-ITALIC
+kantˈaːr > kantˈar	Loss of vowel length
+STAGE 4: LOMBARD
+kantˈar > kantˈa	Loss of final /r/
+kantˈa > kãtˈa	Western Lombard: development of nasal vowels in closed syllables
+kãtˈa		Final form
+
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
 	>Eastern Lombard: */kaʋˈel/ - /kaˈɛj~keˈɛj/ <caèi~cheèi> [-0.5]
 kapˈɪlʲlʲʊ̃ː		Etymon
@@ -1361,7 +1376,7 @@ STAGE 2: GALLO-ITALIC
 fˈaːr > fˈar	Loss of vowel length
 fˈar		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Eastern Lombard: */fˈẽːna/ - /fˈɛmna/ <fèmna> [-0.43]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -3216,6 +3231,21 @@ STAGE 5: LOMBARD
 rumˈan > rumˈãː	Western Lombard: development of nasal vowels in closed syllables
 rumˈãː		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Eastern Lombard: */rˈɔa/ - /rˈøda/ <röda> [-0.4]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: GALLO-ITALIC
+rˈɔːda > rˈɔːa	Loss of postvocalic /d, ð/
+rˈɔːa > rˈɔa	Loss of vowel length
+rˈɔa		Final form
+
 "SAND": /sˈabʊɫa/ <sabula>
 	>Eastern Lombard: */sˈaʋja/ - /sˈabja/ <sàbia> [-0.17]
 sˈabʊɫa		Etymon
@@ -3581,6 +3611,25 @@ STAGE 3: GALLO-ITALIC
 tˈuː > tˈyː	/u/ fronted to /y/
 tˈyː > tˈy	Loss of vowel length
 tˈy		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Eastern Lombard: */tusˈi/ - /tosˈi/ <tossir> [-0.2]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-ITALIC
+tossˈiːr > tussˈiːr	Unstressed /o/ raised to /u/
+tussˈiːr > tussˈir	Loss of vowel length
+STAGE 5: LOMBARD-PIEDMONTESE
+tussˈir > tusˈir	Degemination of consonants
+STAGE 6: LOMBARD
+tusˈir > tusˈi	Loss of final /r/
+tusˈi		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Eastern Lombard: */ũblˈik/ - /bˈiɡol/ <bìgol> [-0.86]

@@ -1,6 +1,6 @@
-Venetian: 33.2% [102/307]
+Venetian: 33.8% [105/311]
 Average 4.0 innovations
-Average similarity of predicted forms to etyma: 80.14%
+Average similarity of predicted forms to etyma: 80.29%
 
 Venetian phones: 21 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɰ, ɲ, ʤ, ʧ
@@ -957,7 +957,7 @@ STAGE 2: VENETIAN
 fˈamɛ > fˈame	/ɛ, ɔ/ > /e, o/ in unstressed syllables
 fˈame		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Venetian: */fˈemna/ - /fˈemena/ <fémena> [-0.14]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1659,6 +1659,22 @@ STAGE 3: VENETIAN
 mˈɔrdrɛ > mˈɔrdre	/ɛ, ɔ/ > /e, o/ in unstressed syllables
 mˈɔrdre > mˈɔrdr	Loss of word-final unstressed /e/ after /r, l/
 mˈɔrdr		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Venetian: */moʎˈɛr/ - /muʤˈɛr/ <mugèr> [-0.33]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: VENETIAN
+moʎˈɛrɛ > moʎˈɛre	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+moʎˈɛre > moʎˈɛr	Loss of word-final unstressed /e/ after /r, l/
+moʎˈɛr		Final form
 
 "NONE": /neː‿ipse‿ˈuːnʊ̃ː/ <nē ipse ūnum>
 	>Venetian: */ɲisˈuno/ - /nisˈun/ <nisùn> [-0.29]
@@ -2874,6 +2890,17 @@ STAGE 2: WESTERN ROMANCE
 kˈaldʊ > kˈaldo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 kˈaldo		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Venetian: /kaŋtˈar/ <cantar> (4 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: VENETIAN
+kantˈarɛ > kantˈare	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+kantˈare > kantˈar	Loss of word-final unstressed /e/ after /r, l/
+kantˈar > kaŋtˈar	/n/ > /ŋ/ in syllable coda
+kaŋtˈar		Final form
+
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
 	>Venetian: /kavˈeo/ <cavéło> (9 changes)
 kapˈɪlʲlʲʊ̃ː		Etymon
@@ -3573,6 +3600,16 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kʷˈi > kˈi	/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels
 kˈi		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Venetian: /rˈɔda/ <ròda> (3 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+rˈɔda		Final form
+
 "RED": /rˈʊssʊ̃ː/ <russum>
 	>Venetian: /rˈoso/ <róso> (4 changes)
 rˈʊssʊ̃ː		Etymon
@@ -3766,6 +3803,19 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈɛstãː > tˈɛstã	Loss of vowel length distinctions
 tˈɛstã > tˈɛsta	Loss of vowel nasalization
 tˈɛsta		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Venetian: /tosˈir/ <tosìr> (5 changes)
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: VENETIAN
+tossˈirɛ > tosˈirɛ	De-geminate consonants
+tosˈirɛ > tosˈire	/ɛ, ɔ/ > /e, o/ in unstressed syllables
+tosˈire > tosˈir	Loss of word-final unstressed /e/ after /r, l/
+tosˈir		Final form
 
 "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
 	>Venetian: /ˈoŋʤa/ <óngia> (8 changes)

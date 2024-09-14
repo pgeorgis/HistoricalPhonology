@@ -1,6 +1,6 @@
-Aromanian: 43.8% [103/235]
+Aromanian: 43.5% [104/239]
 Average 4.0 innovations
-Average similarity of predicted forms to etyma: 81.06%
+Average similarity of predicted forms to etyma: 81.17%
 
 Aromanian phones: 25 consonants, 16 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɡ, ɲ, ʃ, ʎ, ʣ, ʤ, ʦ, ʧ
@@ -596,7 +596,7 @@ STAGE 3: AROMANIAN
 fˈɨme > fˈɨmi	Word-final /e/ > /i/
 fˈɨmi		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Aromanian: */fˈeminə/ - /fe̯ˈaminə/ <feaminã> [-0.33]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -951,6 +951,22 @@ mɔrsɪkˈarɛ > morsekˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~
 STAGE 3: AROMANIAN
 morsekˈare > morsekˈari	Word-final /e/ > /i/
 morsekˈari		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Aromanian: */muʎjˈeri/ - /muʎˈari/ <muljari> [-0.25]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+mʊʎˈɛrɛ > mʊʎjˈerɛ	Diphthongization of stressed /ɛ/ > /je/
+mʊʎjˈerɛ > muʎjˈere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+STAGE 3: AROMANIAN
+muʎjˈere > muʎjˈeri	Word-final /e/ > /i/
+muʎjˈeri		Final form
 
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>Aromanian: */mˈultu/ - /mˈulʦə/ <multsã> [-0.33]
@@ -1354,6 +1370,18 @@ STAGE 3: AROMANIAN
 rumˈɨnu > rumˈɨn	Syncope of final /u/, except where this would cause a final consonant cluster
 rumˈɨn		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Aromanian: */ro̯ˈatə/ - /aro̯ˈatə/ <aroatã> [-0.12]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+rˈɔta > rˈota	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+rˈota > rˈotə	Unstressed non-initial /a/ > /ə/
+rˈotə > ro̯ˈatə	Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable
+ro̯ˈatə		Final form
+
 "RED": /rˈʊssʊ̃ː/ <russum>
 	>Aromanian: */rˈus/ - /arˈoʃ/ <arosh> [-0.6]
 rˈʊssʊ̃ː		Etymon
@@ -1578,6 +1606,18 @@ tˈuː > tˈu	Loss of vowel length distinctions
 STAGE 2: AROMANIAN
 tˈu > tˈ	Syncope of final /u/, except where this would cause a final consonant cluster
 tˈ		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Aromanian: */tusʃˈiri/ - /tuʃˈiri/ <tushiri> [-0.12]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+tʊssˈirɛ > tussˈire	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+tussˈire > tusʃˈire	Coronal palatalization before /i, j/: /t, d, s/ > /ʦ, ʣ~ʤ, ʃ/
+STAGE 3: AROMANIAN
+tusʃˈire > tusʃˈiri	Word-final /e/ > /i/
+tusʃˈiri		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Aromanian: */umberˈik/ - /burˈik/ <buric> [-0.38]
@@ -2011,6 +2051,18 @@ kˈane > kˈɨne	/a/ > /ɨ/ before single nasals
 STAGE 3: AROMANIAN
 kˈɨne > kˈɨni	Word-final /e/ > /i/
 kˈɨni		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Aromanian: /kɨntˈari/ <cãntu> (4 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: EASTERN ROMANCE
+kantˈarɛ > kantˈare	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+kantˈare > kɨntˈare	/a/ > /ɨ/ before single nasals
+STAGE 3: AROMANIAN
+kɨntˈare > kɨntˈari	Word-final /e/ > /i/
+kɨntˈari		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Aromanian: /kˈɨntu/ <cãntu> (4 changes)

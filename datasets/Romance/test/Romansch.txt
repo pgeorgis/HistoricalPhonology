@@ -1,6 +1,6 @@
-Romansch: 47.8% [132/276]
-Average 6.6 innovations
-Average similarity of predicted forms to etyma: 80.89%
+Romansch: 48.0% [134/279]
+Average 6.5 innovations
+Average similarity of predicted forms to etyma: 80.99%
 
 Romansch phones: 25 consonants, 21 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʎ, ʒ, ʥ, ʦ, ʧ, ʨ
@@ -895,7 +895,7 @@ STAGE 4: GALLO-ROMANCE
 ɛjsvɔlˈaːrɛ > ɛjsvɔlˈaːr	Loss of final unstressed vowels except /a/
 ɛjsvɔlˈaːr		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Romansch: */fˈeːmə/ - /fˈemnə/ <femna> [-0.33]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2345,6 +2345,20 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
 trˈes		Final form
 
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Romansch: */tosˈiːr/ - /tusˈeːr/ <tusser> [-0.29]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: RHAETO-ROMANCE
+tossˈiːr > tosˈiːr	De-geminate consonants
+tosˈiːr		Final form
+
 "COME-INF": /wɛnˈiːrɛ/ <venīre>
 	>Romansch: */vɛnˈiːr/ - /vəɲˈiːr/ <vegnir> [-0.29]
 wɛnˈiːrɛ		Etymon
@@ -3031,6 +3045,21 @@ cˈaːn > ʨˈaːn	/c, ɟ/ > /ʨ, ʥ/ except after /w/
 ʨˈaːn > ʨˈan	Stressed vowels in closed syllables are shortened
 ʨˈan > ʨˈawn	/a/ > /aw/ before /n/
 ʨˈawn		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Romansch: /ʨəntˈaːr/ <chantar> (6 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-RHAETIAN
+kantˈaːr > cantˈaːr	Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa, ja/
+STAGE 4: ROMANSCH
+cantˈaːr > ʨantˈaːr	/c, ɟ/ > /ʨ, ʥ/ except after /w/
+ʨantˈaːr > ʨəntˈaːr	Unstressed vowels are reduced to /ə/
+ʨəntˈaːr		Final form
 
 "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
 	>Romansch: /ʨəvˈel/ <chavel> (12 changes)
@@ -4255,6 +4284,20 @@ STAGE 5: ROMANSCH
 reʤˈiːna > reʥˈiːna	/ʤ/ > /ʥ/
 reʥˈiːna > reʥˈiːnə	Unstressed vowels are reduced to /ə/
 reʥˈiːnə		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Romansch: /rˈɔːdə/ <roda> (5 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: ROMANSCH
+rˈɔːda > rˈɔːdə	Unstressed vowels are reduced to /ə/
+rˈɔːdə		Final form
 
 "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Romansch: /sˈal/ <sal> (6 changes)

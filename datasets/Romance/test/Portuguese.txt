@@ -1,6 +1,6 @@
-Portuguese: 72.4% [236/326]
+Portuguese: 72.2% [239/331]
 Average 5.9 innovations
-Average similarity of predicted forms to etyma: 91.95%
+Average similarity of predicted forms to etyma: 91.9%
 
 Portuguese phones: 27 consonants, 25 vowels
 Consonants: b, d, f, j, j̃, k, l, m, n, p, s, t, v, w, w̃, z, ð, ɡ, ɣ, ɫ, ɲ, ɾ, ʁ, ʃ, ʎ, ʒ, β
@@ -173,6 +173,24 @@ naʃˈeɾe > naʃˈeɾ	Syncope of word-final /e/ after intervocalic coronals and
 STAGE 5: EUROPEAN PORTUGUESE
 naʃˈeɾ > nɐʃˈeɾ	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
 nɐʃˈeɾ		Final form
+
+"SUFFER": /sʊffˈɛrɛrɛ/ <*sufferere>
+	>Portuguese: */suvɨɾˈɛɾ/ - /sufɾˈeɾ/ <sofrer> [-0.38]
+sʊffˈɛrɛrɛ		Etymon
+STAGE 1: WESTERN ROMANCE
+sʊffˈɛrɛrɛ > soffˈɛrɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffˈɛrɛrɛ > soffˈɛrrɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 2: IBERO-ROMANCE
+soffˈɛrrɛ > soffˈɛrre	Unstressed /ɛ, ɔ/ > /e, o/
+soffˈɛrre > soffɛrˈɛr	Metathesis of /-re/ to /-Vr/ in verbal infinitives, with shift in stress
+soffɛrˈɛr > sofɛrˈɛr	Degemination of consonants except /n, l/
+sofɛrˈɛr > sovɛrˈɛr	Lenition of intervocalic /f/ > /v/
+STAGE 3: GALICIAN-PORTUGUESE
+sovɛrˈɛr > soverˈɛr	Unstressed /ɛ, ɔ/ > /e, o/
+soverˈɛr > soveɾˈɛɾ	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 4: EUROPEAN PORTUGUESE
+soveɾˈɛɾ > suvɨɾˈɛɾ	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
+suvɨɾˈɛɾ		Final form
 
 "BEAR": /ˈʊssʊ̃ː/ <*ussum>
 	>Portuguese: */ˈosu/ - /ˈusu/ <usso> [-0.25]
@@ -638,7 +656,7 @@ STAGE 5: EUROPEAN PORTUGUESE
 fˈɐ̃mɨ > fˈɐmɨ	Nasal vowels in open syllables denasalize
 fˈɐmɨ		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Portuguese: */fˈenɐ/ - /fˈemjɐ/ <fêmea> [-0.33]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1634,6 +1652,25 @@ eʃtˈelɐ > ɨʃtˈelɐ	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
 ɨʃtˈelɐ > iʃtˈelɐ	Initial /ɨ/ is fronted to /i/
 iʃtˈelɐ		Final form
 
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Portuguese: */tusˈeɾ/ - /tusˈiɾ/ <tossir> [-0.17]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+tossˈirɛ > tossˈire	Unstressed /ɛ, ɔ/ > /e, o/
+tossˈire > tosˈire	Degemination of consonants except /n, l/
+STAGE 4: GALICIAN-PORTUGUESE
+tosˈire > tosˈiɾe	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+tosˈiɾe > tosˈiɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+STAGE 5: OLD PORTUGUESE
+tosˈiɾ > tosˈeɾ	Verbal infinitives: /-ir/ > /-er/
+STAGE 6: EUROPEAN PORTUGUESE
+tosˈeɾ > tusˈeɾ	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
+tusˈeɾ		Final form
+
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Portuguese: */õbɾˈiɣu/ - /ũbˈiɣu/ <umbigo> [-0.25]
 ʊmbɪlʲˈiːkʊ̃ː		Etymon
@@ -2557,6 +2594,23 @@ STAGE 4: OLD PORTUGUESE
 kˈãŋ > kˈãw̃	Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels
 kˈãw̃ > kˈɐ̃w̃	/ã/ > /ɐ̃/
 kˈɐ̃w̃		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Portuguese: /kɐ̃tˈaɾ/ <cantar> (8 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: IBERO-ROMANCE
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: GALICIAN-PORTUGUESE
+kantˈare > kaŋtˈare	/m, n/ > /ŋ/ intervocalically and in syllable coda
+kaŋtˈare > kãŋtˈare	Nasalization of vowels before /ŋ, m/
+kãŋtˈare > kãŋtˈaɾe	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+kãŋtˈaɾe > kãŋtˈaɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+STAGE 4: OLD PORTUGUESE
+kãŋtˈaɾ > kãtˈaɾ	Deletion of /ŋ/ after nasalized vowels
+kãtˈaɾ > kɐ̃tˈaɾ	/ã/ > /ɐ̃/
+kɐ̃tˈaɾ		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Portuguese: /kˈɐ̃tu/ <canto> (8 changes)
@@ -4235,6 +4289,26 @@ STAGE 4: OLD PORTUGUESE
 mˈɔɾte > mˈɔɾtɨ	Final unstressed vowel reduction
 mˈɔɾtɨ		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Portuguese: /muʎˈɛɾ/ <mulher> (10 changes)
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+moʎˈɛrɛ > moʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: GALICIAN-PORTUGUESE
+moʎˈɛre > moʎˈɛɾe	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+moʎˈɛɾe > moʎˈɛɾ	Syncope of word-final /e/ after intervocalic coronals and /ŋ/
+STAGE 5: EUROPEAN PORTUGUESE
+moʎˈɛɾ > muʎˈɛɾ	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
+muʎˈɛɾ		Final form
+
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>Portuguese: /mˈũj̃tu/ <muito> (8 changes)
 mˈʊɫtʊ̃ː		Etymon
@@ -5085,6 +5159,23 @@ STAGE 5: EUROPEAN PORTUGUESE
 ʁõmˈɐ̃w̃ > ʁomˈɐ̃w̃	Nasal vowels in open syllables denasalize
 ʁomˈɐ̃w̃ > ʁumˈɐ̃w̃	Unstressed vowel reduction: /a, e, i, o/ > /ɐ, ɨ, u/
 ʁumˈɐ̃w̃		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Portuguese: /ʁˈɔðɐ/ <roda> (8 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: IBERO-ROMANCE
+rˈɔda > rˈɔða	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
+STAGE 4: GALICIAN-PORTUGUESE
+rˈɔða > rˈɔða	/r/ > /ɾ/ when not geminate, word-initial or post-nasal
+STAGE 5: OLD PORTUGUESE
+rˈɔða > ʁˈɔða	/r/ > /ʁ/
+ʁˈɔða > ʁˈɔðɐ	Final unstressed vowel reduction
+ʁˈɔðɐ		Final form
 
 "ROCK": /sˈaksʊ̃ː/ <saksum>
 	>Portuguese: /sˈɐjʃu/ <seixo> (9 changes)

@@ -1,6 +1,6 @@
-Asturian: 9.1% [26/285]
+Asturian: 9.0% [26/290]
 Average 3.2 innovations
-Average similarity of predicted forms to etyma: 63.23%
+Average similarity of predicted forms to etyma: 63.1%
 
 Asturian phones: 26 consonants, 10 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, ð, ŋ, ɟ͡ʝ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʝ, ʧ, β, θ
@@ -200,6 +200,19 @@ sɛðɛntˈarɛ > sɛɛntˈarɛ	Iberian second lenition: intervocalic /p, b, d, 
 sɛɛntˈarɛ > sɛntˈarɛ	Resolution of identical vowels in hiatus
 sɛntˈarɛ > sentˈare	Unstressed /ɛ, ɔ/ > /e, o/
 sentˈare		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Asturian: */sofrˈire/ - /sufɾˈiɾ/ <sufrir> [-0.5]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: IBERO-ROMANCE
+soffrˈirɛ > soffrˈire	Unstressed /ɛ, ɔ/ > /e, o/
+soffrˈire > sofrˈire	Degemination of consonants except /n, l/
+sofrˈire		Final form
 
 "BEAR": /ˈʊssʊ̃ː/ <*ussum>
 	>Asturian: */ˈoso/ - /ˈosu/ <osu> [-0.25]
@@ -675,6 +688,15 @@ kˈanɛ̃ > kˈanɛ	Loss of vowel nasalization
 STAGE 2: IBERO-ROMANCE
 kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
 kˈane		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Asturian: */kantˈare/ - /kantˈaɾ/ <cantar> [-0.25]
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: IBERO-ROMANCE
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+kantˈare		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Asturian: */kˈanto/ - /kˈantu/ <cantu> [-0.17]
@@ -1230,7 +1252,7 @@ farˈiːnãː > farˈinã	Loss of vowel length distinctions
 farˈinã > farˈina	Loss of vowel nasalization
 farˈina		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Asturian: */fˈemna/ - /fˈema/ <fema> [-0.17]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2025,6 +2047,21 @@ STAGE 2: IBERO-ROMANCE
 mˈɔrtɛ > mˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
 mˈɔrte		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Asturian: */moʎˈɛre/ - /muʝˈeɾ/ <muyer> [-0.71]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+moʎˈɛrɛ > moʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+moʎˈɛre		Final form
+
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>Asturian: */mˈujto/ - /mˈunʧu/ <munchu> [-0.5]
 mˈʊɫtʊ̃ː		Etymon
@@ -2756,6 +2793,18 @@ STAGE 3: WESTERN ROMANCE
 rˈivʊ > rˈivo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 rˈivo		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Asturian: */rˈɔða/ - /rwˈeða/ <rueda> [-0.33]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: IBERO-ROMANCE
+rˈɔda > rˈɔða	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
+rˈɔða		Final form
+
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
 	>Asturian: */roðˈondo/ - /reðˈondu/ <redondu> [-0.25]
 rɔtˈʊndʊ̃ː		Etymon
@@ -3030,6 +3079,18 @@ trˈeːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
 trˈes		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Asturian: */tosˈire/ - /tusˈiɾ/ <tusir> [-0.43]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: IBERO-ROMANCE
+tossˈirɛ > tossˈire	Unstressed /ɛ, ɔ/ > /e, o/
+tossˈire > tosˈire	Degemination of consonants except /n, l/
+tosˈire		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Asturian: */omblˈiɣo/ - /embelˈiɣɾu/ <embeligru> [-0.4]

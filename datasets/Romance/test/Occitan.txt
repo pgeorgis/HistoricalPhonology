@@ -1,6 +1,6 @@
-Occitan: 63.6% [210/330]
-Average 6.7 innovations
-Average similarity of predicted forms to etyma: 88.87%
+Occitan: 63.3% [212/335]
+Average 6.6 innovations
+Average similarity of predicted forms to etyma: 88.75%
 
 Occitan phones: 27 consonants, 13 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ð, ŋ, ɡ, ɣ, ɥ, ɲ, ɾ, ʎ, ʤ, ʦ, ʧ, β
@@ -116,6 +116,25 @@ STAGE 2: WESTERN ROMANCE
 STAGE 3: OCCITAN
 ˈizla > ˈizlɔ	Word-final unstressed /a/ > /ɔ/
 ˈizlɔ		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Occitan: */suffɾˈi/ - /sufɾˈi/ <sofrir> [-0.14]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+soffrˈirɛ > soffrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+soffrˈiːrɛ > soffrˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+soffrˈiːr > soffrˈir	Loss of Gallo-Romance vowel length
+soffrˈir > soffɾˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+soffɾˈir > suffɾˈir	/o/ > /u/
+suffɾˈir > suffɾˈi	Deletion of certain word-final consonants
+suffɾˈi		Final form
 
 "SHAME": /wɛrɛkˈʊnniãː/ <*verecunniam>
 	>Occitan: */verɣˈyɲɔ/ - /verɣˈuɲɔ/ <vergonha> [-0.12]
@@ -782,7 +801,7 @@ STAGE 3: OCCITAN
 fˈar > fˈa	Deletion of certain word-final consonants
 fˈa		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Occitan: */fˈɛmnɔ/ - /fˈennɔ/ <femna> [-0.33]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -1427,6 +1446,33 @@ mɔrseɣˈar > mɔrseɣˈa	Deletion of certain word-final consonants
 mɔrseɣˈa > murseɣˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
 murseɣˈa		Final form
 
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Occitan: */mylʒˈe/ - /muʎˈɛ/ <molhèr> [-0.67]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+mʊʎˈɛrɛ > moʎˈɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+moʎˈɛrɛ > moʎˈɛːrɛ	Lengthening of vowels in stressed, open syllables
+moʎˈɛːrɛ > moʎjˈeːrɛ	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+moʎjˈeːrɛ > moʎjˈeːr	Loss of final unstressed vowels except /a/
+moʎjˈeːr > muʎjˈeːr	/o, ɔ/ raise to /u, o/ before palatals
+muʎjˈeːr > muʎʤˈeːr	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: OCCITANO-ROMANCE
+muʎʤˈeːr > muʎʤˈer	Loss of Gallo-Romance vowel length
+muʎʤˈer > muʎʒˈer	Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset
+muʎʒˈer > muʎʒˈer	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+muʎʒˈer > myʎʒˈer	Fronting: /wˈu, u/ > /ɥɛ, y/
+myʎʒˈer > myʎʒˈe	Deletion of certain word-final consonants
+myʎʒˈe > mylʒˈe	Depalatalization of /ʎ/ in syllable coda
+mylʒˈe		Final form
+
 "FOG": /nˈɛbʊɫãː/ <nebulam>
 	>Occitan: */nˈɛwlɔ/ - /nˈɛβlɔ/ <nèbla> [-0.17]
 nˈɛbʊɫãː		Etymon
@@ -2039,6 +2085,24 @@ tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 STAGE 2: GALLO-ROMANCE
 tˈɛmpos > tˈɛmps	Loss of final unstressed vowels except /a/
 tˈɛmps		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Occitan: */tussˈi/ - /tusˈi/ <tossir> [-0.17]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+tossˈiːr > tossˈir	Loss of Gallo-Romance vowel length
+tossˈir > tossˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+tossˈir > tussˈir	/o/ > /u/
+tussˈir > tussˈi	Deletion of certain word-final consonants
+tussˈi		Final form
 
 "KILL": /tˈuːtaːriː/ <tūtārī>
 	>Occitan: */tˈyðɔ/ - /tɥˈa/ <tuar> [-0.8]
@@ -2862,6 +2926,21 @@ kˈaːn > kˈan	Loss of Gallo-Romance vowel length
 STAGE 4: OCCITAN
 kˈan > kˈa	Deletion of certain word-final consonants
 kˈa		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Occitan: /kantˈa/ <cantar> (7 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: OCCITANO-ROMANCE
+kantˈaːr > kantˈar	Loss of Gallo-Romance vowel length
+kantˈar > kantˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 4: OCCITAN
+kantˈar > kantˈa	Deletion of certain word-final consonants
+kantˈa		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Occitan: /kˈan/ <cant> (5 changes)
@@ -5144,6 +5223,24 @@ STAGE 5: OCCITAN
 romˈan > rumˈan	/o/ > /u/
 rumˈan > rumˈa	Deletion of certain word-final consonants
 rumˈa		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Occitan: /rˈɔðɔ/ <ròda> (9 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+rˈɔːda > rˈɔda	Loss of Gallo-Romance vowel length
+rˈɔda > rˈɔda	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+rˈɔda > rˈɔða	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: OCCITAN
+rˈɔða > rˈɔðɔ	Word-final unstressed /a/ > /ɔ/
+rˈɔðɔ		Final form
 
 "RED": /rˈʊbeʊ̃ː/ <rubeum>
 	>Occitan: /rˈuʤe/ <roge> (11 changes)

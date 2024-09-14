@@ -1,6 +1,6 @@
-Megleno-Romanian: 15.3% [22/144]
+Megleno-Romanian: 15.8% [23/146]
 Average 4.1 innovations
-Average similarity of predicted forms to etyma: 71.26%
+Average similarity of predicted forms to etyma: 71.4%
 
 Megleno-Romanian phones: 25 consonants, 14 vowels
 Consonants: b, d, f, j, k, kʲ, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʎ, ʒ, ʤ, ʦ, ʧ
@@ -800,6 +800,20 @@ STAGE 2: EASTERN ROMANCE
 mˈɔrtɛ > mˈorte	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
 mˈorte > mo̯ˈarte	Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable
 mo̯ˈarte		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Megleno-Romanian: */muʎjˈere/ - /muʎˈari/ <muľari> [-0.38]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+mʊʎˈɛrɛ > mʊʎjˈerɛ	Diphthongization of stressed /ɛ/ > /je/
+mʊʎjˈerɛ > muʎjˈere	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+muʎjˈere		Final form
 
 "MANY": /mˈʊɫtʊ̃ː/ <multum>
 	>Megleno-Romanian: */mˈultu/ - /mˈult/ <mult> [-0.17]
@@ -1611,6 +1625,18 @@ kʷˈattro > pˈattro	Labialized velars /kʷ, ɡʷ/ become labial stops /p, b/
 pˈattro > pˈattru	Final /o/ > /u/
 pˈattru > pˈatru	Degemination of consonants
 pˈatru		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Megleno-Romanian: /ro̯ˈatə/ <roată> (5 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: EASTERN ROMANCE
+rˈɔta > rˈota	Eastern Romance vowel shift: /ɪ, ɛ, ɔ, ʊ/ > /e~i, e, o, u/
+rˈota > rˈotə	Unstressed non-initial /a/ > /ə/
+rˈotə > ro̯ˈatə	Stressed mid vowels diphthongize /e, o/ > /e̯a, o̯a/ when followed by a non-high vowel in next syllable
+ro̯ˈatə		Final form
 
 "EVENING": /sˈeːrãː/ <sēram>
 	>Megleno-Romanian: /se̯ˈarə/ <seară> (4 changes)

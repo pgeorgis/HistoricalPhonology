@@ -1,6 +1,6 @@
-Québécois French: 25.3% [81/320]
-Average 10.7 innovations
-Average similarity of predicted forms to etyma: 65.87%
+Québécois French: 25.3% [82/324]
+Average 10.6 innovations
+Average similarity of predicted forms to etyma: 65.95%
 
 Québécois French phones: 22 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ɡ, ɥ, ɲ, ʁ, ʃ, ʒ, ʣ, ʦ
@@ -1129,6 +1129,32 @@ STAGE 6: MIDDLE FRENCH
 ʃjˈɛ̃n > ʃjɛ̃n	Loss of distinctive stress
 ʃjɛ̃n > ʃjɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 ʃjɛ̃		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Québécois French: */ʃɑ̃te/ - /ʃãte/ <chanter> [-0.2]
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-RHAETIAN
+kantˈaːr > cantˈaːr	Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa, ja/
+STAGE 4: OÏL-ARPITAN
+cantˈaːr > ʧantˈaːr	Palatal spirantization: /c, ɟ/ > /ʧ, ʤ/
+ʧantˈaːr > ʧantˈar	Loss of Gallo-Romance vowel length
+ʧantˈar > ʧãntˈar	Vowel nasalization
+STAGE 5: OLD FRENCH
+ʧãntˈar > ʧãntˈer	/ar/ > /er/ in polysyllabic words
+STAGE 6: LATE OLD FRENCH
+ʧãntˈer > ʧãntˈe	Final /r/ deleted after /e/ in polysyllabic words
+ʧãntˈe > ʃãntˈe	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+STAGE 7: MIDDLE FRENCH
+ʃãntˈe > ʃãnte	Loss of distinctive stress
+ʃãnte > ʃãte	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
+STAGE 8: MODERN METROPOLITAN FRENCH
+ʃãte > ʃɑ̃te	Metropolitan backing: /ã/ > /ɑ̃/
+ʃɑ̃te		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Québécois French: */ʃɑ̃/ - /ʃã/ <chant> [-0.33]
@@ -4843,6 +4869,31 @@ STAGE 7: MODERN FRENCH
 rɔmɛ̃ > ʁɔmɛ̃	/r/ > /ʁ/
 ʁɔmɛ̃		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Québécois French: */ʁo/ - /ʁu/ <roue> [-0.5]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: OÏL-ARPITAN
+rˈɔːda > rˈɔːða	Gallo-Romance second lenition: /b, d, ɡ, ð/ > /β, ð, ɣ, j~∅/
+rˈɔːða > rˈɔða	Loss of Gallo-Romance vowel length
+rˈɔða > rˈɔːða	/ɔ/ lengthened before voiced fricatives
+STAGE 5: OLD FRENCH
+rˈɔːða > rˈɔːa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+rˈɔːa > rˈɔːə	Unstressed /a/ > /ə/
+STAGE 6: MIDDLE FRENCH
+rˈɔːə > rˈoə	/ɔː/ > /o/
+rˈoə > roə	Loss of distinctive stress
+STAGE 7: MODERN FRENCH
+roə > ʁoə	/r/ > /ʁ/
+ʁoə > ʁo	Elision of final /ə/ except after illicit consonant clusters
+ʁo		Final form
+
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
 	>Québécois French: */ʁɔdɔ̃/ - /ʁɒ̃ʊ̯̃/ <rond> [-0.67]
 rɔtˈʊndʊ̃ː		Etymon
@@ -5413,6 +5464,27 @@ tˈu > tˈy	/u/ > /y/
 STAGE 5: MIDDLE FRENCH
 tˈy > ty	Loss of distinctive stress
 ty		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Québécois French: */tusiʁ/ - /tuse/ <tousser> [-0.4]
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+tʊssˈirɛ > tossˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ROMANCE
+tossˈirɛ > tossˈiːrɛ	Lengthening of vowels in stressed, open syllables
+tossˈiːrɛ > tossˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL-ARPITAN
+tossˈiːr > tossˈir	Loss of Gallo-Romance vowel length
+tossˈir > tosˈir	De-geminate consonants
+STAGE 5: LATE OLD FRENCH
+tosˈir > tusˈir	/o/ > /u/
+STAGE 6: MIDDLE FRENCH
+tusˈir > tusir	Loss of distinctive stress
+STAGE 7: MODERN FRENCH
+tusir > tusiʁ	/r/ > /ʁ/
+tusiʁ		Final form
 
 "KILL": /tˈuːtaːriː/ <tūtārī>
 	>Québécois French: */tyəʁ/ - /ʦɥe/ <tuer> [-1.0]
@@ -6009,6 +6081,28 @@ mjˈel > mjˈɛl	/e/ > /ɛ/ in certain closed syllables
 STAGE 5: MIDDLE FRENCH
 mjˈɛl > mjɛl	Loss of distinctive stress
 mjɛl		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Québécois French: /sufʁiʁ/ <souffrir> (10 changes)
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: WESTERN ROMANCE
+sʊffɛrˈirɛ > soffɛrˈirɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+soffɛrˈirɛ > soffrˈirɛ	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+soffrˈirɛ > soffrˈiːrɛ	Lengthening of vowels in stressed, open syllables
+soffrˈiːrɛ > soffrˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OÏL-ARPITAN
+soffrˈiːr > soffrˈir	Loss of Gallo-Romance vowel length
+soffrˈir > sofrˈir	De-geminate consonants
+STAGE 5: LATE OLD FRENCH
+sofrˈir > sufrˈir	/o/ > /u/
+STAGE 6: MIDDLE FRENCH
+sufrˈir > sufrir	Loss of distinctive stress
+STAGE 7: MODERN FRENCH
+sufrir > sufʁiʁ	/r/ > /ʁ/
+sufʁiʁ		Final form
 
 "ALL (PL)": /tˈoːttoːs/ <*tōttōs>
 	>Québécois French: /tu/ <tous> (6 changes)
@@ -6649,7 +6743,7 @@ STAGE 7: MODERN FRENCH
 feə > fe	Elision of final /ə/ except after illicit consonant clusters
 fe		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Québécois French: /fam/ <femme> (12 changes)
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE

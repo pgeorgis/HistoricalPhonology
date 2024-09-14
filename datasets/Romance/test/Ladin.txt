@@ -1,4 +1,4 @@
-Ladin: 38.4% [107/279]
+Ladin: 38.1% [107/281]
 Average 5.6 innovations
 Average similarity of predicted forms to etyma: 76.56%
 
@@ -706,6 +706,22 @@ STAGE 5: LADIN
 cˈambra > ʨˈambra	/c, ʦʲ/ > /ʨ/
 ʨˈambra		Final form
 
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Ladin: */ʨantˈɛr/ - /ʨantˈe/ <cianté> [-0.29]
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+kantˈarɛ > kantˈaːrɛ	Lengthening of vowels in stressed, open syllables
+kantˈaːrɛ > kantˈaːr	Loss of final unstressed vowels except /a/
+STAGE 3: GALLO-RHAETIAN
+kantˈaːr > cantˈaːr	Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa, ja/
+STAGE 4: LADIN
+cantˈaːr > cantˈar	Loss of vowel length
+cantˈar > cantˈɛr	Stressed /a/ > /ɛ/ before velar/palatal in closed syllable
+cantˈɛr > ʨantˈɛr	/c, ʦʲ/ > /ʨ/
+ʨantˈɛr		Final form
+
 "GOAT": /kˈaprãː/ <capram>
 	>Ladin: */ʨˈavra/ - /ʨˈowra/ <cioura> [-0.33]
 kˈaprãː		Etymon
@@ -1191,7 +1207,7 @@ fˈaːda > fˈada	Loss of vowel length
 fˈada > fˈaa	Postvocalic /d/ > /∅/ in syllable coda
 fˈaa		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Ladin: */fˈema/ - /fˈemena/ <femena> [-0.29]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -2428,6 +2444,21 @@ STAGE 5: LADIN
 reʤˈiːna > reʤˈina	Loss of vowel length
 reʤˈina > reʒˈina	/ʤ/ > /ʒ/
 reʒˈina		Final form
+
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Ladin: */rˈɔa/ - /rˈɔda/ <roda> [-0.2]
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+rˈɔta > rˈɔda	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 3: GALLO-ROMANCE
+rˈɔda > rˈɔːda	Lengthening of vowels in stressed, open syllables
+STAGE 4: LADIN
+rˈɔːda > rˈɔda	Loss of vowel length
+rˈɔda > rˈɔa	Postvocalic /d/ > /∅/ in syllable coda
+rˈɔa		Final form
 
 "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
 	>Ladin: */rɔdˈont/ - /tˈoron/ <toron> [-0.71]

@@ -1,6 +1,6 @@
-Italian: 69.3% [239/345]
+Italian: 69.1% [242/350]
 Average 3.3 innovations
-Average similarity of predicted forms to etyma: 91.97%
+Average similarity of predicted forms to etyma: 91.86%
 
 Italian phones: 24 consonants, 12 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʃ, ʎ, ʣ, ʤ, ʦ, ʧ
@@ -98,6 +98,16 @@ STAGE 4: ITALO-ROMANCE
 kwˈakʎa > kwˈakja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 kwˈakja > kwˈakkja	Invervocalic plosives geminated before glides
 kwˈakkja		Final form
+
+"SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
+	>Italian: */sofferˈire/ - /soffrˈire/ <soffrire> [-0.1]
+sʊffɛrˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
+STAGE 2: STANDARD ITALIAN
+sʊffɛrˈirɛ > soffɛrˈirɛ	Vowel shift: /ɪ, ʊ/ > /e~i, o/
+soffɛrˈirɛ > sofferˈire	Unstressed /ɛ, ɔ/ > /e, o/
+sofferˈire		Final form
 
 "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Italian: */tˈotti/ - /tˈutti/ <tutti> [-0.17]
@@ -490,7 +500,7 @@ STAGE 2: STANDARD ITALIAN
 fˈata > fˈada	Italian sporadic VC(r)V lenition
 fˈada		Final form
 
-"WOMAN": /fˈeːmɪnãː/ <fēminam>
+"WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Italian: */fˈemina/ - /fˈemmina/ <femmina> [-0.12]
 fˈeːmɪnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
@@ -816,6 +826,24 @@ STAGE 2: STANDARD ITALIAN
 mɔrsɪkˈarɛ > mɔrsekˈarɛ	Vowel shift: /ɪ, ʊ/ > /e~i, o/
 mɔrsekˈarɛ > morsekˈare	Unstressed /ɛ, ɔ/ > /e, o/
 morsekˈare		Final form
+
+"WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Italian: */muʎʎjˈɛre/ - /mˈoʎʎe/ <moglie> [-0.67]
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: STANDARD ITALIAN
+mʊʎʎˈɛrɛ > moʎʎˈɛrɛ	Vowel shift: /ɪ, ʊ/ > /e~i, o/
+moʎʎˈɛrɛ > moʎʎjˈɛrɛ	Stressed /ɔ, ɛ/ > /wɔ, jɛ/ in open syllables
+moʎʎjˈɛrɛ > moʎʎjˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+moʎʎjˈɛre > muʎʎjˈɛre	Vowel raising before palatals: /o/ > /u/
+muʎʎjˈɛre		Final form
 
 "NONE": /neː‿ipse‿ˈuːnʊ̃ː/ <nē ipse ūnum>
 	>Italian: */ɲipsjˈuno/ - /nessˈuno/ <nessuno> [-0.44]
@@ -1786,6 +1814,15 @@ kˈanɛ̃ > kˈanɛ	Loss of vowel nasalization
 STAGE 2: STANDARD ITALIAN
 kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
 kˈane		Final form
+
+"SING": /kantˈaːrɛ/ <cantāre>
+	>Italian: /kantˈare/ <cantare> (2 changes)
+kantˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
+STAGE 2: STANDARD ITALIAN
+kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
+kantˈare		Final form
 
 "SONG": /kˈantʊ̃ː/ <cantum>
 	>Italian: /kˈanto/ <canto> (3 changes)
@@ -3447,6 +3484,16 @@ STAGE 2: STANDARD ITALIAN
 romˈanʊ > romˈano	Vowel shift: /ɪ, ʊ/ > /e~i, o/
 romˈano		Final form
 
+"WHEEL": /rˈɔtãː/ <rotam>
+	>Italian: /rwˈɔta/ <ruota> (3 changes)
+rˈɔtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
+rˈɔtã > rˈɔta	Loss of vowel nasalization
+STAGE 2: STANDARD ITALIAN
+rˈɔta > rwˈɔta	Stressed /ɔ, ɛ/ > /wɔ, jɛ/ in open syllables
+rwˈɔta		Final form
+
 "RED": /rˈʊbeʊ̃ː/ <rubeum>
 	>Italian: /rˈobbjo/ <robbio> (5 changes)
 rˈʊbeʊ̃ː		Etymon
@@ -3778,6 +3825,16 @@ tˈuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈuː > tˈu	Loss of vowel length distinctions
 tˈu		Final form
+
+"COUGH": /tʊssˈiːrɛ/ <tussīre>
+	>Italian: /tossˈire/ <tossire> (3 changes)
+tʊssˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
+STAGE 2: STANDARD ITALIAN
+tʊssˈirɛ > tossˈirɛ	Vowel shift: /ɪ, ʊ/ > /e~i, o/
+tossˈirɛ > tossˈire	Unstressed /ɛ, ɔ/ > /e, o/
+tossˈire		Final form
 
 "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Italian: /ombelˈiko/ <ombelico> (6 changes)

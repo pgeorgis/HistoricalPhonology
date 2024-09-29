@@ -1,9 +1,9 @@
-Occitan: 56.7% [190/335]
-Average 6.8 innovations
-Average similarity of predicted forms to etyma: 86.91%
+Occitan: 51.9% [174/335]
+Average 6.6 innovations
+Average similarity of predicted forms to etyma: 85.47%
 
-Occitan phones: 27 consonants, 13 vowels
-Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ð, ŋ, ɡ, ɣ, ɥ, ɲ, ɾ, ʀ, ʎ, ʤ, ʦ, ʧ, β
+Occitan phones: 26 consonants, 13 vowels
+Consonants: b, d, f, j, k, l, m, n, p, s, t, w, z, ð, ŋ, ɡ, ɣ, ɥ, ɲ, ɾ, ʀ, ʎ, ʤ, ʦ, ʧ, β
 Vowels: a, e, i, u, y, ɔ, ˈa, ˈe, ˈi, ˈu, ˈy, ˈɔ, ˈɛ
 
 "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
@@ -153,8 +153,32 @@ soffɾˈir > suffɾˈir	/o/ > /u/
 suffɾˈir > suffɾˈi	Deletion of certain word-final consonants
 suffɾˈi		Final form
 
+"NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
+	>Occitan: */vezˈi/ - /bezˈi/ <vesin> [-0.2]
+weːkˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
+βeːkˈiːnʊ̃ː > βekˈinʊ̃ː	Loss of vowel length distinctions
+βekˈinʊ̃ː > βekˈinʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βekˈinʊ > vekˈinʊ	/β/ > /v/
+vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+vekʲˈinʊ > vekʲˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+vekʲˈino > veʦʲˈino	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+veʦʲˈino > veʦʲˈiːno	Lengthening of vowels in stressed, open syllables
+veʦʲˈiːno > veʣʲˈiːno	/ʦ/ > /ʣ/ intervocalically
+veʣʲˈiːno > veʣʲˈiːn	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+veʣʲˈiːn > veʣʲˈin	Loss of Gallo-Romance vowel length
+STAGE 6: OCCITAN
+veʣʲˈin > vezˈin	Spirantization: /ʦʲ, ʣʲ, nʣ/ > /s, z, ʒ/ in syllable onset
+vezˈin > vezˈi	Deletion of certain word-final consonants
+vezˈi		Final form
+
 "SHAME": /wɛrɛkˈʊnniãː/ <*verecunniam>
-	>Occitan: */verɣˈyɲɔ/ - /veʀɣˈuɲɔ/ <vergonha> [-0.25]
+	>Occitan: */verɣˈyɲɔ/ - /beʀɣˈuɲɔ/ <vergonha> [-0.38]
 wɛrɛkˈʊnniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛrɛkˈʊnniãː > βɛrɛkˈʊnniãː	Pre-vocalic /w/ > /β/
@@ -182,7 +206,7 @@ verɣˈyɲa > verɣˈyɲɔ	Word-final unstressed /a/ > /ɔ/
 verɣˈyɲɔ		Final form
 
 "FLIGHT": /wˈɔɫʊ̃ː/ <*volum>
-	>Occitan: */vˈɔw/ - /vˈɔl/ <vòl> [-0.25]
+	>Occitan: */vˈɔw/ - /bˈɔl/ <vòl> [-0.5]
 wˈɔɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɔɫʊ̃ː > βˈɔɫʊ̃ː	Pre-vocalic /w/ > /β/
@@ -1367,7 +1391,7 @@ STAGE 5: OCCITAN
 ʒˈyɲ		Final form
 
 "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Occitan: */ʒˈue/ - /ʤˈuve/ <jove> [-0.4]
+	>Occitan: */ʒˈue/ - /ʤˈuβe/ <jove> [-0.4]
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1445,6 +1469,26 @@ STAGE 4: OCCITAN
 ʎˈon > ʎˈun	/o/ > /u/
 ʎˈun > ʎˈu	Deletion of certain word-final consonants
 ʎˈu		Final form
+
+"CARRY": /ɫɛwˈaːrɛ/ <levāre>
+	>Occitan: */levˈa/ - /leβˈa/ <levar> [-0.2]
+ɫɛwˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
+ɫɛβˈaːrɛ > ɫɛβˈarɛ	Loss of vowel length distinctions
+ɫɛβˈarɛ > lɛβˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+lɛβˈarɛ > lɛvˈarɛ	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+lɛvˈarɛ > lɛvˈaːrɛ	Lengthening of vowels in stressed, open syllables
+lɛvˈaːrɛ > lɛvˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+lɛvˈaːr > lɛvˈar	Loss of Gallo-Romance vowel length
+lɛvˈar > lɛvˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+lɛvˈar > lɛvˈa	Deletion of certain word-final consonants
+lɛvˈa > levˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+levˈa		Final form
 
 "PLACE": /ɫˈɔkʊ̃ː/ <locum>
 	>Occitan: */lˈɔk/ - /lɥˈɔk/ <luòc> [-0.2]
@@ -1739,6 +1783,33 @@ STAGE 2: WESTERN ROMANCE
 STAGE 3: GALLO-ROMANCE
 ˈɔsso > ˈɔss	Loss of final unstressed vowels except /a/
 ˈɔss		Final form
+
+"SHEEP": /owˈɪkʊɫãː/ <oviculam>
+	>Occitan: */uvˈeʎɔ/ - /uβˈeʎɔ/ <ovelha> [-0.17]
+owˈɪkʊɫãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+owˈɪkʊɫãː > oβˈɪkʊɫãː	Pre-vocalic /w/ > /β/
+oβˈɪkʊɫãː > oβˈɪkʊɫã	Loss of vowel length distinctions
+oβˈɪkʊɫã > oβˈɪkʊlã	Neutralization of /ɫ, lʲ/ > /l/
+oβˈɪkʊlã > oβˈɪklã	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+oβˈɪklã > oβˈɪkla	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+oβˈɪkla > oβˈɪkʎa	/kl, ɡl/ > /kʎ, ɡʎ/
+oβˈɪkʎa > ɔβˈɪkʎa	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
+STAGE 3: ITALO-WESTERN ROMANCE
+ɔβˈɪkʎa > ɔvˈɪkʎa	/β/ > /v/
+STAGE 4: WESTERN ROMANCE
+ɔvˈɪkʎa > ɔvˈekʎa	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+ɔvˈekʎa > ɔvˈejʎa	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+ɔvˈejʎa > ɔvˈeʎa	Palatalization: /jl, jn/ > /ʎ, ɲ/
+STAGE 5: GALLO-ROMANCE
+ɔvˈeʎa > ɔvˈeːʎa	Lengthening of vowels in stressed, open syllables
+STAGE 6: OCCITANO-ROMANCE
+ɔvˈeːʎa > ɔvˈeʎa	Loss of Gallo-Romance vowel length
+STAGE 7: OCCITAN
+ɔvˈeʎa > uvˈeʎa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+uvˈeʎa > uvˈeʎɔ	Word-final unstressed /a/ > /ɔ/
+uvˈeʎɔ		Final form
 
 "EGG": /ˈoːwʊ̃ː/ <ōvum>
 	>Occitan: */ˈɔw/ - /ɥˈɔw/ <uòu> [-0.25]
@@ -2501,8 +2572,23 @@ STAGE 5: OCCITAN
 ˈors > ˈurs	/o/ > /u/
 ˈurs		Final form
 
+"COW": /wˈakkãː/ <vaccam>
+	>Occitan: */vˈakɔ/ - /bˈakɔ/ <vaca> [-0.2]
+wˈakkãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈakkãː > βˈakkãː	Pre-vocalic /w/ > /β/
+βˈakkãː > βˈakkã	Loss of vowel length distinctions
+βˈakkã > βˈakka	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈakka > vˈakka	/β/ > /v/
+STAGE 3: OCCITANO-ROMANCE
+vˈakka > vˈaka	De-geminate consonants
+STAGE 4: OCCITAN
+vˈaka > vˈakɔ	Word-final unstressed /a/ > /ɔ/
+vˈakɔ		Final form
+
 "COME-1SG": /wˈɛnioː/ <veniō>
-	>Occitan: */vˈɛɲ/ - /vˈɛni/ <veni> [-0.4]
+	>Occitan: */vˈɛɲ/ - /bˈɛni/ <veni> [-0.6]
 wˈɛnioː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛnioː > βˈɛnioː	Pre-vocalic /w/ > /β/
@@ -2520,8 +2606,59 @@ vjˈeːɲ > vˈɛːɲ	Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ
 vˈɛːɲ > vˈɛɲ	Loss of Gallo-Romance vowel length
 vˈɛɲ		Final form
 
+"COME-INF": /wɛnˈiːrɛ/ <venīre>
+	>Occitan: */venˈi/ - /benˈi/ <venir> [-0.2]
+wɛnˈiːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
+βɛnˈiːrɛ > βɛnˈirɛ	Loss of vowel length distinctions
+STAGE 2: ITALO-WESTERN ROMANCE
+βɛnˈirɛ > vɛnˈirɛ	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+vɛnˈirɛ > vɛnˈiːrɛ	Lengthening of vowels in stressed, open syllables
+vɛnˈiːrɛ > vɛnˈiːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vɛnˈiːr > vɛnˈir	Loss of Gallo-Romance vowel length
+vɛnˈir > vɛnˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+vɛnˈir > vɛnˈi	Deletion of certain word-final consonants
+vɛnˈi > venˈi	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+venˈi		Final form
+
+"BELLY": /wˈɛntrɛ̃ː/ <ventrem>
+	>Occitan: */vˈɛntɾe/ - /bˈɛntɾe/ <ventre> [-0.14]
+wˈɛntrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
+βˈɛntrɛ̃ː > βˈɛntrɛ̃	Loss of vowel length distinctions
+βˈɛntrɛ̃ > βˈɛntrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɛntrɛ > vˈɛntrɛ	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+vˈɛntrɛ > vˈɛntr	Loss of final unstressed vowels except /a/
+vˈɛntr > vˈɛntre	Resolve word-final clusters by inserting /e/
+STAGE 4: OCCITANO-ROMANCE
+vˈɛntre > vˈɛntɾe	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+vˈɛntɾe		Final form
+
+"WIND": /wˈɛntʊ̃ː/ <ventum>
+	>Occitan: */vˈɛn/ - /bˈɛn/ <vent> [-0.25]
+wˈɛntʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
+βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɛntʊ > vˈɛntʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+vˈɛntʊ > vˈɛnto	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 4: GALLO-ROMANCE
+vˈɛnto > vˈɛnt	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITAN
+vˈɛnt > vˈɛn	Deletion of certain word-final consonants
+vˈɛn		Final form
+
 "WORM": /wˈɛrmɛ̃ː/ <vermem>
-	>Occitan: */vˈɛrm/ - /vˈɛʀm/ <vèrm> [-0.2]
+	>Occitan: */vˈɛrm/ - /bˈɛʀm/ <vèrm> [-0.4]
 wˈɛrmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2535,8 +2672,54 @@ STAGE 4: OCCITANO-ROMANCE
 vˈɛrm > vˈɛrm	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
 vˈɛrm		Final form
 
+"OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
+	>Occitan: */vjˈɛl/ - /bjˈɛl/ <vièlh> [-0.2]
+wˈɛtʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
+βˈɛtʊɫʊ̃ː > βˈɛtʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+βˈɛtʊlʊ̃ː > βˈɛtlʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+βˈɛtlʊ̃ː > βˈɛklʊ̃ː	/tl/ > /kl/
+βˈɛklʊ̃ː > βˈɛklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+βˈɛkʎʊ > vˈɛkʎʊ	/β/ > /v/
+STAGE 4: WESTERN ROMANCE
+vˈɛkʎʊ > vˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+vˈɛkʎo > vˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
+vˈɛjʎo > vˈɛʎo	Palatalization: /jl, jn/ > /ʎ, ɲ/
+STAGE 5: GALLO-ROMANCE
+vˈɛʎo > vˈɛːʎo	Lengthening of vowels in stressed, open syllables
+vˈɛːʎo > vjˈeːʎo	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
+vjˈeːʎo > vjˈeːʎ	Loss of final unstressed vowels except /a/
+STAGE 6: OCCITANO-ROMANCE
+vjˈeːʎ > vˈɛːʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
+vˈɛːʎ > vˈɛʎ	Loss of Gallo-Romance vowel length
+STAGE 7: OCCITAN
+vˈɛʎ > vjˈɛʎ	Diphthongization of stressed vowels before palatals
+vjˈɛʎ > vjˈɛl	Depalatalization of /ʎ/ in syllable coda
+vjˈɛl		Final form
+
+"ROAD": /wˈiãː/ <viam>
+	>Occitan: */vˈiɔ/ - /bˈiɔ/ <via> [-0.25]
+wˈiãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiãː > βˈiãː	Pre-vocalic /w/ > /β/
+βˈiãː > βˈiã	Loss of vowel length distinctions
+βˈiã > βˈia	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈia > vˈia	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+vˈia > vˈiːa	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+vˈiːa > vˈia	Loss of Gallo-Romance vowel length
+STAGE 5: OCCITAN
+vˈia > vˈiɔ	Word-final unstressed /a/ > /ɔ/
+vˈiɔ		Final form
+
 "JOURNEY": /wiˈaːtɪkʊ̃ː/ <viāticum>
-	>Occitan: */viʒˈaʤe/ - /viˈaʤe/ <viatge> [-0.14]
+	>Occitan: */viʒˈaʤe/ - /biˈaʤe/ <viatge> [-0.29]
 wiˈaːtɪkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiˈaːtɪkʊ̃ː > wijˈaːtɪkʊ̃ː	Glide insertion to break up word-medial hiatus
@@ -2560,7 +2743,7 @@ viʒˈaʤʤe > viʒˈaʤe	De-geminate consonants
 viʒˈaʤe		Final form
 
 "SEE": /wɪdˈeːrɛ/ <vidēre>
-	>Occitan: */veðˈe/ - /vˈejɾe/ <veire> [-0.5]
+	>Occitan: */veðˈe/ - /bˈejɾe/ <veire> [-0.67]
 wɪdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
@@ -2581,7 +2764,7 @@ veðˈer > veðˈe	Deletion of certain word-final consonants
 veðˈe		Final form
 
 "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>Occitan: */viʒˈɛn/ - /vˈin/ <vint> [-0.5]
+	>Occitan: */viʒˈɛn/ - /bˈin/ <vint> [-0.67]
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ > /β/
@@ -2602,8 +2785,65 @@ viʒˈent > viʒˈen	Deletion of certain word-final consonants
 viʒˈen > viʒˈɛn	Stressed /e/ lowers to /ɛ/ before single sonorants
 viʒˈɛn		Final form
 
+"TOWN": /wˈiːlʲlʲãː/ <vīllam>
+	>Occitan: */vˈilɔ/ - /bˈilɔ/ <vila> [-0.2]
+wˈiːlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːlʲlʲãː > βˈiːlʲlʲãː	Pre-vocalic /w/ > /β/
+βˈiːlʲlʲãː > βˈilʲlʲã	Loss of vowel length distinctions
+βˈilʲlʲã > βˈillã	Neutralization of /ɫ, lʲ/ > /l/
+βˈillã > βˈilla	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈilla > vˈilla	/β/ > /v/
+STAGE 3: OCCITAN
+vˈilla > vˈila	Degemination of /l, n/
+vˈila > vˈilɔ	Word-final unstressed /a/ > /ɔ/
+vˈilɔ		Final form
+
+"VILLAIN": /wiːlʲlʲˈaːnʊ̃ː/ <vīllānum>
+	>Occitan: */vilˈa/ - /bilˈa/ <vilan> [-0.2]
+wiːlʲlʲˈaːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wiːlʲlʲˈaːnʊ̃ː > βiːlʲlʲˈaːnʊ̃ː	Pre-vocalic /w/ > /β/
+βiːlʲlʲˈaːnʊ̃ː > βilʲlʲˈanʊ̃ː	Loss of vowel length distinctions
+βilʲlʲˈanʊ̃ː > βillˈanʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+βillˈanʊ̃ː > βillˈanʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βillˈanʊ > villˈanʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+villˈanʊ > villˈano	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 4: GALLO-ROMANCE
+villˈano > villˈaːno	Lengthening of vowels in stressed, open syllables
+villˈaːno > villˈaːn	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+villˈaːn > villˈan	Loss of Gallo-Romance vowel length
+STAGE 6: OCCITAN
+villˈan > villˈa	Deletion of certain word-final consonants
+villˈa > vilˈa	Degemination of /l, n/
+vilˈa		Final form
+
+"WINE": /wˈiːnʊ̃ː/ <vīnum>
+	>Occitan: */vˈi/ - /bˈi/ <vin> [-0.33]
+wˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
+βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
+βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈinʊ > vˈinʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+vˈinʊ > vˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 4: GALLO-ROMANCE
+vˈino > vˈiːno	Lengthening of vowels in stressed, open syllables
+vˈiːno > vˈiːn	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+vˈiːn > vˈin	Loss of Gallo-Romance vowel length
+STAGE 6: OCCITAN
+vˈin > vˈi	Deletion of certain word-final consonants
+vˈi		Final form
+
 "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
-	>Occitan: */vˈɛrʦ/ - /vˈeʀt/ <verd> [-0.6]
+	>Occitan: */vˈɛrʦ/ - /bˈeʀt/ <verd> [-0.8]
 wˈɪrɪdɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2624,6 +2864,90 @@ vˈerʣ > vˈerʦ	Final obstruent devoicing
 STAGE 6: OCCITAN
 vˈerʦ > vˈɛrʦ	Stressed /e/ lowers to /ɛ/ before single sonorants
 vˈɛrʦ		Final form
+
+"LIFE": /wˈiːtãː/ <vītam>
+	>Occitan: */vˈiðɔ/ - /bˈiðɔ/ <vida> [-0.2]
+wˈiːtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːtãː > βˈiːtãː	Pre-vocalic /w/ > /β/
+βˈiːtãː > βˈitã	Loss of vowel length distinctions
+βˈitã > βˈita	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈita > vˈita	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+vˈita > vˈida	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+vˈida > vˈiːda	Lengthening of vowels in stressed, open syllables
+STAGE 5: OCCITANO-ROMANCE
+vˈiːda > vˈida	Loss of Gallo-Romance vowel length
+vˈida > vˈiða	Voiced stops merged with voiced fricatives intervocalically
+STAGE 6: OCCITAN
+vˈiða > vˈiðɔ	Word-final unstressed /a/ > /ɔ/
+vˈiðɔ		Final form
+
+"CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
+	>Occitan: */veðˈɛl/ - /beðˈɛl/ <vedèl> [-0.17]
+wɪtˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ > /β/
+βɪtˈɛlʲlʲʊ̃ː > βɪtˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+βɪtˈɛllʊ̃ː > βɪtˈɛllʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βɪtˈɛllʊ > vɪtˈɛllʊ	/β/ > /v/
+STAGE 3: WESTERN ROMANCE
+vɪtˈɛllʊ > vetˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+vetˈɛllo > vedˈɛllo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+STAGE 4: GALLO-ROMANCE
+vedˈɛllo > vedˈɛll	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+vedˈɛll > veðˈɛll	Voiced stops merged with voiced fricatives intervocalically
+STAGE 6: OCCITAN
+veðˈɛll > veðˈɛl	Degemination of /l, n/
+veðˈɛl		Final form
+
+"VOICE": /wˈoːkɛ̃ː/ <vōcem>
+	>Occitan: */vˈuʦ/ - /bˈuʦ/ <votz> [-0.25]
+wˈoːkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
+βˈoːkɛ̃ː > βˈokɛ̃	Loss of vowel length distinctions
+βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈokɛ > vˈokɛ	/β/ > /v/
+vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+vˈokʲɛ > vˈoʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+vˈoʦʲɛ > vˈoːʦʲɛ	Lengthening of vowels in stressed, open syllables
+vˈoːʦʲɛ > vˈoːʣʲɛ	/ʦ/ > /ʣ/ intervocalically
+vˈoːʣʲɛ > vˈoːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 5: OCCITANO-ROMANCE
+vˈoːʣʲ > vˈoʣʲ	Loss of Gallo-Romance vowel length
+vˈoʣʲ > vˈoʣ	Loss of remaining palatalization
+vˈoʣ > vˈoʦ	Final obstruent devoicing
+STAGE 6: OCCITAN
+vˈoʦ > vˈuʦ	/o/ > /u/
+vˈuʦ		Final form
+
+"FLY": /wɔɫˈaːrɛ/ <volāre>
+	>Occitan: */vulˈa/ - /bulˈa/ <volar> [-0.2]
+wɔɫˈaːrɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wɔɫˈaːrɛ > βɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
+βɔɫˈaːrɛ > βɔɫˈarɛ	Loss of vowel length distinctions
+βɔɫˈarɛ > βɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
+βɔlˈarɛ > vɔlˈarɛ	/β/ > /v/
+STAGE 3: GALLO-ROMANCE
+vɔlˈarɛ > vɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
+vɔlˈaːrɛ > vɔlˈaːr	Loss of final unstressed vowels except /a/
+STAGE 4: OCCITANO-ROMANCE
+vɔlˈaːr > vɔlˈar	Loss of Gallo-Romance vowel length
+vɔlˈar > vɔlˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
+STAGE 5: OCCITAN
+vɔlˈar > vɔlˈa	Deletion of certain word-final consonants
+vɔlˈa > vulˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
+vulˈa		Final form
 
 "DAY": /dˈia/ <*dia>
 	>Occitan: /dˈiɔ/ <dia> (3 changes)
@@ -2776,30 +3100,6 @@ tˈott > tˈot	De-geminate consonants
 STAGE 5: OCCITAN
 tˈot > tˈut	/o/ > /u/
 tˈut		Final form
-
-"NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
-	>Occitan: /vezˈi/ <vesin> (14 changes)
-weːkˈiːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
-βeːkˈiːnʊ̃ː > βekˈinʊ̃ː	Loss of vowel length distinctions
-βekˈinʊ̃ː > βekˈinʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βekˈinʊ > vekˈinʊ	/β/ > /v/
-vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-vekʲˈinʊ > vekʲˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-vekʲˈino > veʦʲˈino	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-STAGE 4: GALLO-ROMANCE
-veʦʲˈino > veʦʲˈiːno	Lengthening of vowels in stressed, open syllables
-veʦʲˈiːno > veʣʲˈiːno	/ʦ/ > /ʣ/ intervocalically
-veʣʲˈiːno > veʣʲˈiːn	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-veʣʲˈiːn > veʣʲˈin	Loss of Gallo-Romance vowel length
-STAGE 6: OCCITAN
-veʣʲˈin > vezˈin	Spirantization: /ʦʲ, ʣʲ, nʣ/ > /s, z, ʒ/ in syllable onset
-vezˈin > vezˈi	Deletion of certain word-final consonants
-vezˈi		Final form
 
 "NEEDLE": /akˈuːkʊɫãː/ <acūculam>
 	>Occitan: /aɣˈyʎɔ/ <agulha> (13 changes)
@@ -4161,26 +4461,6 @@ lˈɛbre > lˈɛbɾe	/r/ > /ɾ/ when not geminate, word-initial, in coda, or aft
 lˈɛbɾe > lˈɛβɾe	Voiced stops merged with voiced fricatives intervocalically
 lˈɛβɾe		Final form
 
-"CARRY": /ɫɛwˈaːrɛ/ <levāre>
-	>Occitan: /levˈa/ <levar> (11 changes)
-ɫɛwˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
-ɫɛβˈaːrɛ > ɫɛβˈarɛ	Loss of vowel length distinctions
-ɫɛβˈarɛ > lɛβˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-lɛβˈarɛ > lɛvˈarɛ	/β/ > /v/
-STAGE 3: GALLO-ROMANCE
-lɛvˈarɛ > lɛvˈaːrɛ	Lengthening of vowels in stressed, open syllables
-lɛvˈaːrɛ > lɛvˈaːr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-lɛvˈaːr > lɛvˈar	Loss of Gallo-Romance vowel length
-lɛvˈar > lɛvˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: OCCITAN
-lɛvˈar > lɛvˈa	Deletion of certain word-final consonants
-lɛvˈa > levˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
-levˈa		Final form
-
 "FREE": /lˈiːbɛrʊ̃ː/ <līberum>
 	>Occitan: /lˈiwɾe/ <liure> (10 changes)
 lˈiːbɛrʊ̃ː		Etymon
@@ -4845,33 +5125,6 @@ wˈobra > ˈɔbra	Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ
 STAGE 5: OCCITAN
 ˈɔβɾa > ˈɔβɾɔ	Word-final unstressed /a/ > /ɔ/
 ˈɔβɾɔ		Final form
-
-"SHEEP": /owˈɪkʊɫãː/ <oviculam>
-	>Occitan: /uvˈeʎɔ/ <ovelha> (15 changes)
-owˈɪkʊɫãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-owˈɪkʊɫãː > oβˈɪkʊɫãː	Pre-vocalic /w/ > /β/
-oβˈɪkʊɫãː > oβˈɪkʊɫã	Loss of vowel length distinctions
-oβˈɪkʊɫã > oβˈɪkʊlã	Neutralization of /ɫ, lʲ/ > /l/
-oβˈɪkʊlã > oβˈɪklã	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-oβˈɪklã > oβˈɪkla	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-oβˈɪkla > oβˈɪkʎa	/kl, ɡl/ > /kʎ, ɡʎ/
-oβˈɪkʎa > ɔβˈɪkʎa	/e, ɪ, o/ lower to /ɛ, ɔ/ before /β/
-STAGE 3: ITALO-WESTERN ROMANCE
-ɔβˈɪkʎa > ɔvˈɪkʎa	/β/ > /v/
-STAGE 4: WESTERN ROMANCE
-ɔvˈɪkʎa > ɔvˈekʎa	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-ɔvˈekʎa > ɔvˈejʎa	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-ɔvˈejʎa > ɔvˈeʎa	Palatalization: /jl, jn/ > /ʎ, ɲ/
-STAGE 5: GALLO-ROMANCE
-ɔvˈeʎa > ɔvˈeːʎa	Lengthening of vowels in stressed, open syllables
-STAGE 6: OCCITANO-ROMANCE
-ɔvˈeːʎa > ɔvˈeʎa	Loss of Gallo-Romance vowel length
-STAGE 7: OCCITAN
-ɔvˈeʎa > uvˈeʎa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
-uvˈeʎa > uvˈeʎɔ	Word-final unstressed /a/ > /ɔ/
-uvˈeʎɔ		Final form
 
 "PEACE": /pˈaːkɛ̃ː/ <pācem>
 	>Occitan: /pˈaʦ/ <patz> (10 changes)
@@ -5674,256 +5927,3 @@ STAGE 5: OCCITAN
 ˈuŋɡla > ˈyŋɡla	Fronting: /wˈu, u/ > /ɥɛ, y/
 ˈyŋɡla > ˈyŋɡlɔ	Word-final unstressed /a/ > /ɔ/
 ˈyŋɡlɔ		Final form
-
-"COW": /wˈakkãː/ <vaccam>
-	>Occitan: /vˈakɔ/ <vaca> (6 changes)
-wˈakkãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈakkãː > βˈakkãː	Pre-vocalic /w/ > /β/
-βˈakkãː > βˈakkã	Loss of vowel length distinctions
-βˈakkã > βˈakka	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈakka > vˈakka	/β/ > /v/
-STAGE 3: OCCITANO-ROMANCE
-vˈakka > vˈaka	De-geminate consonants
-STAGE 4: OCCITAN
-vˈaka > vˈakɔ	Word-final unstressed /a/ > /ɔ/
-vˈakɔ		Final form
-
-"COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>Occitan: /venˈi/ <venir> (10 changes)
-wɛnˈiːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
-βɛnˈiːrɛ > βɛnˈirɛ	Loss of vowel length distinctions
-STAGE 2: ITALO-WESTERN ROMANCE
-βɛnˈirɛ > vɛnˈirɛ	/β/ > /v/
-STAGE 3: GALLO-ROMANCE
-vɛnˈirɛ > vɛnˈiːrɛ	Lengthening of vowels in stressed, open syllables
-vɛnˈiːrɛ > vɛnˈiːr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-vɛnˈiːr > vɛnˈir	Loss of Gallo-Romance vowel length
-vɛnˈir > vɛnˈir	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: OCCITAN
-vɛnˈir > vɛnˈi	Deletion of certain word-final consonants
-vɛnˈi > venˈi	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
-venˈi		Final form
-
-"BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>Occitan: /vˈɛntɾe/ <ventre> (7 changes)
-wˈɛntrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
-βˈɛntrɛ̃ː > βˈɛntrɛ̃	Loss of vowel length distinctions
-βˈɛntrɛ̃ > βˈɛntrɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɛntrɛ > vˈɛntrɛ	/β/ > /v/
-STAGE 3: GALLO-ROMANCE
-vˈɛntrɛ > vˈɛntr	Loss of final unstressed vowels except /a/
-vˈɛntr > vˈɛntre	Resolve word-final clusters by inserting /e/
-STAGE 4: OCCITANO-ROMANCE
-vˈɛntre > vˈɛntɾe	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-vˈɛntɾe		Final form
-
-"WIND": /wˈɛntʊ̃ː/ <ventum>
-	>Occitan: /vˈɛn/ <vent> (7 changes)
-wˈɛntʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
-βˈɛntʊ̃ː > βˈɛntʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɛntʊ > vˈɛntʊ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-vˈɛntʊ > vˈɛnto	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 4: GALLO-ROMANCE
-vˈɛnto > vˈɛnt	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITAN
-vˈɛnt > vˈɛn	Deletion of certain word-final consonants
-vˈɛn		Final form
-
-"OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
-	>Occitan: /vjˈɛl/ <vièlh> (18 changes)
-wˈɛtʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
-βˈɛtʊɫʊ̃ː > βˈɛtʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βˈɛtʊlʊ̃ː > βˈɛtlʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-βˈɛtlʊ̃ː > βˈɛklʊ̃ː	/tl/ > /kl/
-βˈɛklʊ̃ː > βˈɛklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-WESTERN ROMANCE
-βˈɛkʎʊ > vˈɛkʎʊ	/β/ > /v/
-STAGE 4: WESTERN ROMANCE
-vˈɛkʎʊ > vˈɛkʎo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-vˈɛkʎo > vˈɛjʎo	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants
-vˈɛjʎo > vˈɛʎo	Palatalization: /jl, jn/ > /ʎ, ɲ/
-STAGE 5: GALLO-ROMANCE
-vˈɛʎo > vˈɛːʎo	Lengthening of vowels in stressed, open syllables
-vˈɛːʎo > vjˈeːʎo	Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables
-vjˈeːʎo > vjˈeːʎ	Loss of final unstressed vowels except /a/
-STAGE 6: OCCITANO-ROMANCE
-vjˈeːʎ > vˈɛːʎ	Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
-vˈɛːʎ > vˈɛʎ	Loss of Gallo-Romance vowel length
-STAGE 7: OCCITAN
-vˈɛʎ > vjˈɛʎ	Diphthongization of stressed vowels before palatals
-vjˈɛʎ > vjˈɛl	Depalatalization of /ʎ/ in syllable coda
-vjˈɛl		Final form
-
-"ROAD": /wˈiãː/ <viam>
-	>Occitan: /vˈiɔ/ <via> (7 changes)
-wˈiãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiãː > βˈiãː	Pre-vocalic /w/ > /β/
-βˈiãː > βˈiã	Loss of vowel length distinctions
-βˈiã > βˈia	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈia > vˈia	/β/ > /v/
-STAGE 3: GALLO-ROMANCE
-vˈia > vˈiːa	Lengthening of vowels in stressed, open syllables
-STAGE 4: OCCITANO-ROMANCE
-vˈiːa > vˈia	Loss of Gallo-Romance vowel length
-STAGE 5: OCCITAN
-vˈia > vˈiɔ	Word-final unstressed /a/ > /ɔ/
-vˈiɔ		Final form
-
-"TOWN": /wˈiːlʲlʲãː/ <vīllam>
-	>Occitan: /vˈilɔ/ <vila> (7 changes)
-wˈiːlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːlʲlʲãː > βˈiːlʲlʲãː	Pre-vocalic /w/ > /β/
-βˈiːlʲlʲãː > βˈilʲlʲã	Loss of vowel length distinctions
-βˈilʲlʲã > βˈillã	Neutralization of /ɫ, lʲ/ > /l/
-βˈillã > βˈilla	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈilla > vˈilla	/β/ > /v/
-STAGE 3: OCCITAN
-vˈilla > vˈila	Degemination of /l, n/
-vˈila > vˈilɔ	Word-final unstressed /a/ > /ɔ/
-vˈilɔ		Final form
-
-"VILLAIN": /wiːlʲlʲˈaːnʊ̃ː/ <vīllānum>
-	>Occitan: /vilˈa/ <vilan> (12 changes)
-wiːlʲlʲˈaːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wiːlʲlʲˈaːnʊ̃ː > βiːlʲlʲˈaːnʊ̃ː	Pre-vocalic /w/ > /β/
-βiːlʲlʲˈaːnʊ̃ː > βilʲlʲˈanʊ̃ː	Loss of vowel length distinctions
-βilʲlʲˈanʊ̃ː > βillˈanʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βillˈanʊ̃ː > βillˈanʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βillˈanʊ > villˈanʊ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-villˈanʊ > villˈano	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 4: GALLO-ROMANCE
-villˈano > villˈaːno	Lengthening of vowels in stressed, open syllables
-villˈaːno > villˈaːn	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-villˈaːn > villˈan	Loss of Gallo-Romance vowel length
-STAGE 6: OCCITAN
-villˈan > villˈa	Deletion of certain word-final consonants
-villˈa > vilˈa	Degemination of /l, n/
-vilˈa		Final form
-
-"WINE": /wˈiːnʊ̃ː/ <vīnum>
-	>Occitan: /vˈi/ <vin> (10 changes)
-wˈiːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
-βˈiːnʊ̃ː > βˈinʊ̃ː	Loss of vowel length distinctions
-βˈinʊ̃ː > βˈinʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈinʊ > vˈinʊ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-vˈinʊ > vˈino	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 4: GALLO-ROMANCE
-vˈino > vˈiːno	Lengthening of vowels in stressed, open syllables
-vˈiːno > vˈiːn	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-vˈiːn > vˈin	Loss of Gallo-Romance vowel length
-STAGE 6: OCCITAN
-vˈin > vˈi	Deletion of certain word-final consonants
-vˈi		Final form
-
-"LIFE": /wˈiːtãː/ <vītam>
-	>Occitan: /vˈiðɔ/ <vida> (9 changes)
-wˈiːtãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːtãː > βˈiːtãː	Pre-vocalic /w/ > /β/
-βˈiːtãː > βˈitã	Loss of vowel length distinctions
-βˈitã > βˈita	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈita > vˈita	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-vˈita > vˈida	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 4: GALLO-ROMANCE
-vˈida > vˈiːda	Lengthening of vowels in stressed, open syllables
-STAGE 5: OCCITANO-ROMANCE
-vˈiːda > vˈida	Loss of Gallo-Romance vowel length
-vˈida > vˈiða	Voiced stops merged with voiced fricatives intervocalically
-STAGE 6: OCCITAN
-vˈiða > vˈiðɔ	Word-final unstressed /a/ > /ɔ/
-vˈiðɔ		Final form
-
-"CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
-	>Occitan: /veðˈɛl/ <vedèl> (11 changes)
-wɪtˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ > /β/
-βɪtˈɛlʲlʲʊ̃ː > βɪtˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βɪtˈɛllʊ̃ː > βɪtˈɛllʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βɪtˈɛllʊ > vɪtˈɛllʊ	/β/ > /v/
-STAGE 3: WESTERN ROMANCE
-vɪtˈɛllʊ > vetˈɛllo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-vetˈɛllo > vedˈɛllo	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
-STAGE 4: GALLO-ROMANCE
-vedˈɛllo > vedˈɛll	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-vedˈɛll > veðˈɛll	Voiced stops merged with voiced fricatives intervocalically
-STAGE 6: OCCITAN
-veðˈɛll > veðˈɛl	Degemination of /l, n/
-veðˈɛl		Final form
-
-"VOICE": /wˈoːkɛ̃ː/ <vōcem>
-	>Occitan: /vˈuʦ/ <votz> (13 changes)
-wˈoːkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
-βˈoːkɛ̃ː > βˈokɛ̃	Loss of vowel length distinctions
-βˈokɛ̃ > βˈokɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈokɛ > vˈokɛ	/β/ > /v/
-vˈokɛ > vˈokʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: WESTERN ROMANCE
-vˈokʲɛ > vˈoʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
-STAGE 4: GALLO-ROMANCE
-vˈoʦʲɛ > vˈoːʦʲɛ	Lengthening of vowels in stressed, open syllables
-vˈoːʦʲɛ > vˈoːʣʲɛ	/ʦ/ > /ʣ/ intervocalically
-vˈoːʣʲɛ > vˈoːʣʲ	Loss of final unstressed vowels except /a/
-STAGE 5: OCCITANO-ROMANCE
-vˈoːʣʲ > vˈoʣʲ	Loss of Gallo-Romance vowel length
-vˈoʣʲ > vˈoʣ	Loss of remaining palatalization
-vˈoʣ > vˈoʦ	Final obstruent devoicing
-STAGE 6: OCCITAN
-vˈoʦ > vˈuʦ	/o/ > /u/
-vˈuʦ		Final form
-
-"FLY": /wɔɫˈaːrɛ/ <volāre>
-	>Occitan: /vulˈa/ <volar> (11 changes)
-wɔɫˈaːrɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wɔɫˈaːrɛ > βɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
-βɔɫˈaːrɛ > βɔɫˈarɛ	Loss of vowel length distinctions
-βɔɫˈarɛ > βɔlˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: ITALO-WESTERN ROMANCE
-βɔlˈarɛ > vɔlˈarɛ	/β/ > /v/
-STAGE 3: GALLO-ROMANCE
-vɔlˈarɛ > vɔlˈaːrɛ	Lengthening of vowels in stressed, open syllables
-vɔlˈaːrɛ > vɔlˈaːr	Loss of final unstressed vowels except /a/
-STAGE 4: OCCITANO-ROMANCE
-vɔlˈaːr > vɔlˈar	Loss of Gallo-Romance vowel length
-vɔlˈar > vɔlˈar	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/
-STAGE 5: OCCITAN
-vɔlˈar > vɔlˈa	Deletion of certain word-final consonants
-vɔlˈa > vulˈa	Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/
-vulˈa		Final form

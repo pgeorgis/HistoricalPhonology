@@ -1,6 +1,6 @@
-Ligurian: 39.1% [124/317]
+Ligurian: 39.4% [125/317]
 Average 6.9 innovations
-Average similarity of predicted forms to etyma: 81.1%
+Average similarity of predicted forms to etyma: 81.2%
 
 Ligurian phones: 23 consonants, 23 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɥ, ɲ, ʃ, ʒ, ʤ, ʧ
@@ -1133,20 +1133,6 @@ STAGE 6: LIGURIAN
 fˈaʒu > fˈaːʒu	Short stressed vowels lengthen before single consonants 
 fˈaːʒu		Final form
 
-"FALSE": /fˈaɫsʊ̃ː/ <falsum>
-	>Ligurian: */fˈaːsu/ - /fˈaːso/ <fâso> [-0.17]
-fˈaɫsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈaɫsʊ̃ː > fˈalsʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-fˈalsʊ̃ː > fˈalsʊ	Loss of vowel nasalization
-STAGE 2: WESTERN ROMANCE
-fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
-STAGE 3: GALLO-ITALIC
-fˈalso > fˈalsu	Unstressed /o/ raised to /u/
-STAGE 4: LIGURIAN
-fˈalsu > fˈaːsu	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
-fˈaːsu		Final form
-
 "FLOUR": /farˈiːnãː/ <farīnam>
 	>Ligurian: */faːˈiŋa/ - /fˈɛŋa/ <fæña> [-0.43]
 farˈiːnãː		Etymon
@@ -1506,7 +1492,7 @@ lˈajtɛ > lˈajte	Unstressed /ɛ, ɔ/ > /e, o/
 lˈajte		Final form
 
 "BED": /ɫˈɛktʊ̃ː/ <lectum>
-	>Ligurian: */lˈeːjtu/ - /lˈeto/ <letto> [-0.43]
+	>Ligurian: */lˈeːjtu/ - /lˈetu/ <letto> [-0.29]
 ɫˈɛktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛktʊ̃ː > lˈɛktʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -4048,6 +4034,20 @@ draɡˈuːn > draɡˈun	Loss of vowel length
 STAGE 5: LIGURIAN
 draɡˈun > draɡˈuŋ	/n/ > /ŋ/ in syllable coda
 draɡˈuŋ		Final form
+
+"FALSE": /fˈaɫsʊ̃ː/ <falsum>
+	>Ligurian: /fˈaːsu/ <fâso> (6 changes)
+fˈaɫsʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈaɫsʊ̃ː > fˈalsʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+fˈalsʊ̃ː > fˈalsʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+fˈalsʊ > fˈalso	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+STAGE 3: GALLO-ITALIC
+fˈalso > fˈalsu	Unstressed /o/ raised to /u/
+STAGE 4: LIGURIAN
+fˈalsu > fˈaːsu	Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel
+fˈaːsu		Final form
 
 "HUNGER": /fˈamɛ̃ː/ <famem>
 	>Ligurian: /fˈame/ <fàmme> (5 changes)

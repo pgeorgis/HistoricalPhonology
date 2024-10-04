@@ -1610,8 +1610,20 @@ OldOccitan = Lect(
     regions = [Occitania]
 )
 
-Languedocien = Lect(
-    name = "Languedocien",
+Lengadocian = Lect(
+    name = "Lengadocian",
+    ancestor = OldOccitan,
+    innovations = [Old2ModernOccitan]
+)
+
+Provencal = Lect(
+    name = "Provençal",
+    ancestor = OldOccitan,
+    innovations = [Old2ModernOccitan]
+)
+
+Auvergnat = Lect(
+    name = "Auvergnat",
     ancestor = OldOccitan,
     innovations = [Old2ModernOccitan]
 )

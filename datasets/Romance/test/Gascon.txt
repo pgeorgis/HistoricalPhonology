@@ -1,6 +1,6 @@
-Gascon: 37.9% [121/319]
+Gascon: 37.8% [121/320]
 Average 6.5 innovations
-Average similarity of predicted forms to etyma: 78.4%
+Average similarity of predicted forms to etyma: 78.46%
 
 Gascon phones: 27 consonants, 14 vowels
 Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɣ, ɲ, ɾ, ʃ, ʎ, ʒ, ʤ, ʦ, β
@@ -290,7 +290,7 @@ vˈɔl > vˈɔw	/l/ > /w/ in syllable coda after back vowels
 vˈɔw		Final form
 
 "EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
-	>Gascon: */eɣwˈaw/ - /eɡˈaw/ <egau> [-0.33]
+	>Gascon: */eɣwˈaw/ - /eɣˈaw/ <egau> [-0.17]
 ae̯kʷˈaːlɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
@@ -1056,6 +1056,19 @@ STAGE 5: OCCITAN
 dɾaɣˈon > dɾaɣˈun	/o/ > /u/
 dɾaɣˈun > dɾaɣˈu	Deletion of certain word-final consonants
 dɾaɣˈu		Final form
+
+"TWO (F)": /dˈuaːs/ <duās>
+	>Gascon: */dˈyas/ - /dˈyɔs/ <duas> [-0.2]
+dˈuaːs		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈuaːs > dˈuas	Loss of vowel length distinctions
+STAGE 2: GALLO-ROMANCE
+dˈuas > dˈuːas	Lengthening of vowels in stressed, open syllables
+STAGE 3: OCCITANO-ROMANCE
+dˈuːas > dˈuas	Loss of Gallo-Romance vowel length
+STAGE 4: OCCITAN
+dˈuas > dˈyas	Fronting: /wˈu, u/ > /ɥɛ, y/
+dˈyas		Final form
 
 "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
 	>Gascon: */dˈuʦ/ - /dˈus/ <doç> [-0.25]
@@ -4405,19 +4418,6 @@ drˈaɡ > dɾˈaɡ	/r/ > /ɾ/ when not geminate, word-initial, in coda, or after
 dɾˈaɡ > dɾˈak	Final obstruent devoicing
 dɾˈak		Final form
 
-"TWO (F)": /dˈuaːs/ <duās>
-	>Gascon: /dˈyas/ <duas> (4 changes)
-dˈuaːs		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈuaːs > dˈuas	Loss of vowel length distinctions
-STAGE 2: GALLO-ROMANCE
-dˈuas > dˈuːas	Lengthening of vowels in stressed, open syllables
-STAGE 3: OCCITANO-ROMANCE
-dˈuːas > dˈuas	Loss of Gallo-Romance vowel length
-STAGE 4: OCCITAN
-dˈuas > dˈyas	Fronting: /wˈu, u/ > /ɥɛ, y/
-dˈyas		Final form
-
 "TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
 	>Gascon: /dˈudze/ <dotze> (13 changes)
 duˈɔdɛkɪ̃		Etymon
@@ -5552,6 +5552,24 @@ espˈada > espˈaða	Voiced stops merged with voiced fricatives intervocalically
 STAGE 5: OCCITAN
 espˈaða > espˈaðɔ	Word-final unstressed /a/ > /ɔ/
 espˈaðɔ		Final form
+
+"EAR OF GRAIN": /spˈiːkãː/ <spīcam>
+	>Gascon: /espˈiɣɔ/ <espiga> (8 changes)
+spˈiːkãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+spˈiːkãː > spˈikã	Loss of vowel length distinctions
+spˈikã > spˈika	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+spˈika > spˈiɡa	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+spˈiɡa > espˈiɡa	Word-initial vowel epenthesis /sC/ > /esC/
+STAGE 3: GALLO-ROMANCE
+espˈiɡa > espˈiːɡa	Lengthening of vowels in stressed, open syllables
+STAGE 4: OCCITANO-ROMANCE
+espˈiːɡa > espˈiɡa	Loss of Gallo-Romance vowel length
+espˈiɡa > espˈiɣa	Voiced stops merged with voiced fricatives intervocalically
+STAGE 5: OCCITAN
+espˈiɣa > espˈiɣɔ	Word-final unstressed /a/ > /ɔ/
+espˈiɣɔ		Final form
 
 "EAR OF GRAIN": /spˈiːkʊ̃ː/ <spīcum>
 	>Gascon: /espˈik/ <espic> (10 changes)

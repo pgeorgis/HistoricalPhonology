@@ -5,7 +5,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.a
 from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese 
 from transforms.GalloRomance import (OldFrench, ModernFrench, Quebecois, FrancoProvencal, # MiddleFrench,
-                                     Languedocien, Gascon, Catalan, Valencian,
+                                     Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
 from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
@@ -38,7 +38,9 @@ lang_functions = {
         'Franco-Provençal':FrancoProvencal,
         'Québécois French':Quebecois,
         'French':ModernFrench,
-        'Languedocien':Languedocien,
+        'Auvergnat':Auvergnat,
+        'Provençal':Provencal,
+        'Lengadocian':Lengadocian,
         'Gascon':Gascon,
         'Catalan':Catalan,
         'Valencian':Valencian,

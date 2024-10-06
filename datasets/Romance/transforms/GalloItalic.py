@@ -362,6 +362,12 @@ Emilian = Lect(
     innovations = [GalloItalic2Emilian]
 )
 
+Romagnol = Lect(
+    name = "Romagnol",
+    ancestor = ProtoGalloItalic,
+    innovations = [GalloItalic2Emilian]
+)
+
 Ligurian = Lect(
     name = "Ligurian",
     ancestor = ProtoGalloItalic,

@@ -7,7 +7,7 @@ from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, Bra
 from transforms.GalloRomance import (OldFrench, ModernFrench, Quebecois, FrancoProvencal, # MiddleFrench,
                                      Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
-from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian
+from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, MeglenoRomanian, Aromanian
@@ -28,6 +28,7 @@ lang_functions = {
         'Venetian':Venetian,
         'Bellunese':Bellunese,
         'Emilian':Emilian,
+        'Romagnol':Romagnol,
         'Ligurian':Ligurian,
         'Western Lombard':WestLombard,
         'Eastern Lombard':EastLombard,

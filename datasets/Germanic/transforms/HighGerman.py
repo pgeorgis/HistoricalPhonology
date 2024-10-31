@@ -668,6 +668,11 @@ def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toHessian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Hessian')
+
+    return word
+
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
 
@@ -929,5 +934,12 @@ PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
+    regions = [CentralGermany]
+)
+
+Hessian = Lect(
+    name = "Hessian",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toHessian],
     regions = [CentralGermany]
 )

@@ -9,7 +9,7 @@ from transforms.NorthSeaGermanic import (OldEnglish, BritishEnglish, AmericanEng
                                          WestFrisian, NorthFrisian, SaterlandFrisian,
                                          NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
-from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Swabian, Alsatian, Luxembourgish, Ripuarian, PennsylvaniaGerman
+from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Swabian, Alsatian, Luxembourgish, Ripuarian, Hessian, PennsylvaniaGerman
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 lang_functions = {
@@ -39,6 +39,7 @@ lang_functions = {
     'Ripuarian':Ripuarian,
     'Luxembourgish':Luxembourgish,
     'Pennsylvania German':PennsylvaniaGerman,
+    'Hessian':Hessian,
     'German':StandardGerman,
     'Yiddish':Yiddish,
     'Bavarian':Bavarian,

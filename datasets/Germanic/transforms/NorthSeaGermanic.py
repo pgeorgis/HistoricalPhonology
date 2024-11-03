@@ -353,7 +353,8 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     if 'North Friesland' in regions:
         word.sub('sʧ', 'ʃ')
         word.sub('ʧ', 's')
-        word.sub('(?<!r)ˈeː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
+        word.sub('(?<!r)ˈeː(?!r)', 'ˈiː', description='/ɛː, eː/ > /iː/')
+        #word.sub('(?<!r)ˈeː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
         word.sub('ˈeː', 'ˈɛː', description='/eː/ > /ɛː/ adjacent to /r/')
         word.sub('uː', 'yː')
         word.sub('oː', 'uː')

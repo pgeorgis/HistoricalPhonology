@@ -27,7 +27,7 @@ lang_functions = {
     'Scots':Scots,
     'West Frisian':WestFrisian,
     'Saterland Frisian':SaterlandFrisian,
-    'North Frisian':NorthFrisian,
+    'Mainland North Frisian':NorthFrisian,
     'Westphalian':Westphalian, # Münsterländisch
     'Eastphalian':Eastphalian, # Raum Hannover
     'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)

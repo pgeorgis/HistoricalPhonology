@@ -1,9 +1,9 @@
-Limburgish: 1.4% [4/288]
-Average 1.2 innovations
-Average similarity of predicted forms to etyma: 42.02%
+Limburgish: 0.3% [1/288]
+Average 1.0 innovations
+Average similarity of predicted forms to etyma: 40.98%
 
-Limburgish phones: 25 consonants, 32 vowels
-Consonants: b, d, d̥, f, j, k, l, m, n, p, s, t, v, v̥, w, x, z, ŋ, ɡ, ɡ̊, ɣ, ɦ, ʀ, ʃ, β
+Limburgish phones: 24 consonants, 32 vowels
+Consonants: b, d, d̥, j, k, l, m, n, p, s, t, v, v̥, w, x, z, z̥, ŋ, ɡ, ɣ, ɦ, ʀ, ʃ, β
 Vowels: i, ə, ɪ, ˈaː, ˈeː, ˈi, ˈiː, ˈoː, ˈu, ˈuː, ˈyː, ˈæ, ˈæː, ˈøː, ˈœ, ˈœi̯, ˈœː, ˈɑ, ˈɑː, ˈɒː, ˈɔ, ˈɔu̯, ˈɔː, ˈɛ, ˈɛː, ˈɛːi̯, ˈɪ, ˈɪː, ˈʊ, ˈʊː, ˈʏ, ˈʏː
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
@@ -19,7 +19,7 @@ dˈɑu̯dɑlik > dˈɑu̯dlik	Intertonic short non-high vowels lost
 dˈɑu̯dlik		Final form
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Limburgish: */kˈɑːsi/ - /kˈis/ <kies> [-0.5]
+	>Limburgish: */kˈɑːsi/ - /kˈiz̥/ <kies> [-0.67]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
@@ -69,7 +69,7 @@ STAGE 1: WEST GERMANIC
 ˈɑi̯k		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Limburgish: */ˈɑi̯nlif/ - /ˈɛləf/ <èlf> [-0.62]
+	>Limburgish: */ˈɑi̯nlif/ - /ˈɛləv̥/ <èlf> [-0.88]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
@@ -531,7 +531,7 @@ STAGE 2: WEST GERMANIC
 fˈeθrɔ		Final form
 
 "five": /ɸˈimɸ/ <fimf>
-	>Limburgish: */fˈimf/ - /vˈiːf/ <vief> [-0.4]
+	>Limburgish: */fˈimf/ - /vˈiːv̥/ <vief> [-0.67]
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
@@ -752,7 +752,7 @@ STAGE 1: WEST GERMANIC
 ɣˈɑːn		Final form
 
 "goose": /ɣˈɑns/ <gans>
-	>Limburgish: */ɣˈɑns/ - /ɣˈaːjs/ <gaajs> [-0.5]
+	>Limburgish: */ɣˈɑns/ - /ɣˈaːjz̥/ <gaajs> [-0.71]
 ɣˈɑns		Etymon
 ɣˈɑns		Final form
 
@@ -899,7 +899,7 @@ hˈɑnjɔ > hˈɑnnjɔ	West Germanic gemination before /j/
 hˈɑnnjɔ		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
-	>Limburgish: */hˈɑsɔː/ - /ɦˈɒːs/ <haos> [-0.83]
+	>Limburgish: */hˈɑsɔː/ - /ɦˈɒːz̥/ <haos> [-0.83]
 xˈɑsɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
@@ -1090,7 +1090,7 @@ xˈorn > hˈorn	/x/ > /h/ except before obstruents or word-finally
 hˈorn		Final form
 
 "house": /xˈuːsɑ̃/ <hūsą>
-	>Limburgish: */hˈuːs/ - /ɦˈuːs/ <hoes> [-0.2]
+	>Limburgish: */hˈuːs/ - /ɦˈuːz̥/ <hoes> [-0.5]
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1137,6 +1137,13 @@ hwˈiːt		Final form
 ˈin		Etymon
 ˈin		Final form
 
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Limburgish: */ˈiːs/ - /ˈiːz̥/ <ies> [-0.4]
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs		Final form
+
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Limburgish: */jˈɑːr/ - /jˈɒːʀ/ <jaor> [-0.4]
 jˈɛːrɑ̃		Etymon
@@ -1147,7 +1154,7 @@ jˈɑːrɑ̃ > jˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 jˈɑːr		Final form
 
 "young": /jˈuŋɡɑz/ <jungaz>
-	>Limburgish: */jˈuŋɡ/ - /jˈʊːŋɡ̊/ <joonk> [-0.43]
+	>Limburgish: */jˈuŋɡ/ - /jˈʊːŋk/ <joonk> [-0.5]
 jˈuŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuŋɡɑz > jˈuŋɡɑ	Loss of word final /-(i)z/ suffix
@@ -1287,7 +1294,7 @@ lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 lˈɑnd		Final form
 
 "long": /lˈɑŋɡɑz/ <langaz>
-	>Limburgish: */lˈɑŋɡ/ - /lˈaːŋɡ̊/ <laank> [-0.43]
+	>Limburgish: */lˈɑŋɡ/ - /lˈaːŋk/ <laank> [-0.5]
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
@@ -1338,6 +1345,11 @@ STAGE 1: WEST GERMANIC
 lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
 lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 lˈĩːxt		Final form
+
+"louse": /lˈuːs/ <lūs>
+	>Limburgish: */lˈuːs/ - /lˈuːz̥/ <loes> [-0.33]
+lˈuːs		Etymon
+lˈuːs		Final form
 
 "might": /mˈɑxtiz/ <mahtiz>
 	>Limburgish: */mˈɑxti/ - /mˈɑx/ <mach> [-0.33]
@@ -1434,8 +1446,13 @@ mˈunθɑz > mˈunθɑ	Loss of word final /-(i)z/ suffix
 mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈunθ		Final form
 
+"mouse": /mˈuːs/ <mūs>
+	>Limburgish: */mˈuːs/ - /mˈuːz̥/ <moes> [-0.33]
+mˈuːs		Etymon
+mˈuːs		Final form
+
 "mice": /mˈuːsiz/ <mūsiz>
-	>Limburgish: */mˈuːsi/ - /mˈœi̯s/ <muis> [-0.67]
+	>Limburgish: */mˈuːsi/ - /mˈœi̯z̥/ <muis> [-0.71]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
@@ -1473,7 +1490,7 @@ nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
 nˈɑmɔː		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Limburgish: */nˈɑsɔ/ - /nˈɒːs/ <naos> [-0.6]
+	>Limburgish: */nˈɑsɔ/ - /nˈɒːz̥/ <naos> [-0.67]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -1953,7 +1970,7 @@ twɛːtˈiɣiwiz > twɛːtˈiɣiwi	Loss of word final /-(i)z/ suffix
 twɛːtˈiɣiwi		Final form
 
 "twelve": /twˈɑliɸ/ <twalif>
-	>Limburgish: */twˈɑlif/ - /tβˈæləf/ <twelf> [-0.43]
+	>Limburgish: */twˈɑlif/ - /tβˈæləv̥/ <twelf> [-0.62]
 twˈɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
@@ -2113,7 +2130,7 @@ wˈiːz > wˈiː	Loss of word final /-(i)z/ suffix
 wˈiː		Final form
 
 "wolf": /wˈulɸɑz/ <wulfaz>
-	>Limburgish: */wˈolf/ - /βˈɔːləf/ <wolf> [-0.57]
+	>Limburgish: */wˈolf/ - /βˈɔːləv̥/ <wolf> [-0.75]
 wˈulɸɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈulɸɑz > wˈolɸɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2189,7 +2206,7 @@ STAGE 1: WEST GERMANIC
 θˈeu̯β		Final form
 
 "thing": /θˈiŋɡɑ̃/ <þingą>
-	>Limburgish: */θˈiŋɡ/ - /dˈɪːŋɡ̊/ <dink> [-0.57]
+	>Limburgish: */θˈiŋɡ/ - /dˈɪːŋk/ <dink> [-0.67]
 θˈiŋɡɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2285,23 +2302,6 @@ STAGE 1: WEST GERMANIC
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
 θˈuːsundi		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Limburgish: /ˈiːs/ <ies> (1 changes)
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
-
-"louse": /lˈuːs/ <lūs>
-	>Limburgish: /lˈuːs/ <loes> (0 changes)
-lˈuːs		Etymon
-lˈuːs		Final form
-
-"mouse": /mˈuːs/ <mūs>
-	>Limburgish: /mˈuːs/ <moes> (0 changes)
-mˈuːs		Etymon
-mˈuːs		Final form
 
 "out": /ˈuːt/ <ūt>
 	>Limburgish: /ˈuːt/ <oet> (0 changes)

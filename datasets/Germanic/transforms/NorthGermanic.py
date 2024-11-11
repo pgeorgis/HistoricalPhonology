@@ -854,8 +854,11 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     # /nn/ only dissimilates word-finally
     word.multisub(
         patterns=[r'll', r'nn$', r'rn'],
-        repls=[r'tl', r'tn', r'rtn'],
-        description='Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/')
+        repls=[r't͡l̥', r't͡n̥', r'rt͡n̥'],
+        description='Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/')
+
+    # Loss of gemination in preaspirated plosives
+    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
 
     # /y/ merged with /i/
     word.sub('y', 'i', description='/y/ merged with /i/')
@@ -883,7 +886,7 @@ def toFaroese(word, pos='', regions=[], **kwargs):
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
-                 illegal_onset=['tl'],
+                 illegal_onset=['t͡l', 't͡l̥'],
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
@@ -906,8 +909,8 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     # /r/ > /ɹ/
     word.sub('r', 'ɹ', description='/r/ > /ɹ/')
 
-    # /ɹtn/ cluster simplifies to /tn/
-    word.sub('ɹtn', 'tn', description='/ɹtn/ cluster simplifies to /tn/')
+    # /ɹt͡n/ cluster simplifies to /t͡n/
+    word.sub('ɹt͡n', 't͡n', description='/ɹt͡n/ cluster simplifies to /t͡n/')
 
     # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
     # /ð/ > /w/ elsewhere
@@ -927,8 +930,8 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         description='Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/'
     )
 
-    # /tl/ from <ll> is always /tl̥/ [tɬ], including medially
-    word.sub('tl(?!̥)', 'tl̥', description='Sonorants devoice adjacent to a voiceless plosive')
+    # /t͡l/ from <ll> is always /t͡l̥/ [tɬ], including medially
+    word.sub('t͡l(?!̥)', 't͡l̥', description='Sonorants devoice adjacent to a voiceless plosive')
     # Other sonorants also devoice adjacent to a voiceless (not devoiced) plosive in the same syllable
     word.set_rule(
         patterns=[r'([mnɲŋlr])(?=([ptk]))'],
@@ -965,8 +968,8 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
     # /kn/ > /hn/
     word.sub('kʰ?n', 'hn', description='/kn/ > /hn/')
 
-    # /ll/ > /tɬ/
-    word.sub('ll', 'tɬ')
+    # /ll/ > /t͡l̥/
+    word.sub('ll', 't͡l̥')
 
     # Short /ɔ/ > /œ/
     word.sub('ɔ(?!ː)', 'œ', description='Short /ɔ/ > /œ/')
@@ -976,7 +979,7 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
-                 illegal_onset=['tl'],
+                 illegal_onset=['t͡l', 't͡l̥'],
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
@@ -987,9 +990,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
     # MODERN ICELANDIC
     word.set_stage('Modern Icelandic')
-
-    # Loss of gemination in preaspirated plosives
-    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
 
     # /au̯/ > /œy̯/
     word.sub(r'[aɑ](ː)?u̯', r'œ\1y̯', description='/au̯/ > /œy̯/')

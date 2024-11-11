@@ -122,20 +122,27 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
     word.sub('(?<!ː)[vw](?!̥)', 'ʋ', description='/w, v/ merged to /ʋ/')
 
-    # Voiceless fricatives become voiced syllable-initially
+    # Dental fricatives /θ, ð/ merged with /d/, geminate /θθ/ becomes /ss/
+    word.sub('θθ', 'ss')
+    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
+
+    # Voiced and voiceless fricatives are merged:
+    # Voicing assimilates to following phone
+    # Voiceless word finally and before voiceless obstruents (+nasals), else voiced
     word.multisub(
-        patterns=['^f', '^θ', '^s(?![tpkxχlɫnm])', '^x', '^h'],
+        patterns=[
+            '(?<!f)f(?![tpksfθxχnm])',
+            '(?<!θ)θ(?![tpksfθxχlɫnm])',
+            '(?<!s)s(?![tpksfθxχlɫnm])',
+            '^x',
+            '^h'
+        ],
         repls=['v', 'ð', 'z', 'ɣ', 'ɦ'],
-        syl_type='ALL',
         description='Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/'
     )
 
     # /ɛ/ > /ɛi̯/ before /n/ plus another consonant, e.g. <einde>
     word.sub(fr'ɛ(?=n[{consonants}])', 'ɛi̯', description='/ɛ/ > /ɛi̯/ before /n/ plus another consonant')
-
-    # Dental fricatives /θ, ð/ merged with /d/, geminate /θθ/ becomes /ss/
-    word.sub('θθ', 'ss')
-    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
@@ -234,12 +241,12 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
     # /v, z, ɣ/ merge with /f, s, χ/
     word.multisub(
         patterns=['[ɣx][̥̊]?', '[fv][̥̊]?', '[sz][̥̊]?'],
-        repls=['χ', 'f', 's'],
-        description='/v, z, ɣ/ merge with /f, s, χ/')
+        repls=['χ', 'v̥', 's'],
+        description='/v, z, ɣ/ are devoiced to /v̥, s, χ/')
 
     # /ʋ/ > /v, w/
-    word.sub('(?<!s)ʋ', 'v', description='/ʋ/ > /v/')
-    word.sub('(?<=s)ʋ', 'w', description='/ʋ/ > /w/')
+    #word.sub(r'([bptdksz[̥̊]?)ʋ', r'\1w', description='/ʋ/ > /w/ after obstruents')
+    word.sub('ʋ', 'v', description='/ʋ/ > /v/')
 
     # Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
     word.multisub(
@@ -274,6 +281,10 @@ def toAfrikaans(word, pos='', regions=[], **kwargs):
     if word.pos == 'VERB':
         word.sub('ən$', '', description='Loss of /-ən/ suffix on verbs')
 
+    return word
+
+def toZeelandic(word, pos='', regions=[], **kwargs):
+    word.set_stage('Zeelandic')
     return word
 
 def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default empty function/class to do this
@@ -332,6 +343,13 @@ WestFlemish = Lect(
     ancestor = OldDutch,
     innovations = [toWestFlemish],
     regions = [Flanders]
+)
+
+Zeelandic = Lect(
+    name = "Zeelandic",
+    ancestor = OldDutch,
+    innovations = [toZeelandic],
+    regions = []
 )
 
 Limburgish = Lect(

@@ -6,15 +6,15 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish
 from transforms.NorthSeaGermanic import (OldEnglish, BritishEnglish, AmericanEnglish, Scots, 
-                                         WestFrisian, NorthFrisian, SaterlandFrisian,
-                                         NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
-from transforms.LowFranconian import Dutch, Afrikaans, WestFlemish, Limburgish 
-from transforms.HighGerman import StandardGerman, Yiddish, Bavarian, SwissGerman, Swabian, Alsatian, Luxembourgish, Ripuarian, Hessian, PennsylvaniaGerman
+                                         WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
+                                         EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
+from transforms.LowFranconian import Dutch, Afrikaans, Zeelandic, WestFlemish, Limburgish 
+from transforms.HighGerman import SwissGerman, Alsatian, Swabian, Bavarian, StandardGerman, Yiddish, Wymysorys, Hessian, PennsylvaniaGerman, Luxembourgish, Ripuarian
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 lang_functions = {
     'Gothic':Gothic,
-    'Old Norse':OldWestNorse,
+    'Old West Norse':OldWestNorse,
     'Icelandic':Icelandic,
     'Faroese':Faroese,
     'Nynorsk Norwegian':Nynorsk,
@@ -27,21 +27,25 @@ lang_functions = {
     'Scots':Scots,
     'West Frisian':WestFrisian,
     'Saterland Frisian':SaterlandFrisian,
-    'Mainland North Frisian':NorthFrisian,
+    'Insular North Frisian':InsularNorthFrisian,  # Söl'ring
+    'Mainland North Frisian':MainlandNorthFrisian,  # Mooring 
+    'East Frisian Low Saxon':EastFrisianLowSaxon,
     'Westphalian':Westphalian, # Münsterländisch
     'Eastphalian':Eastphalian, # Raum Hannover
     'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)
     'East Low German':EastLowGerman, # Mecklenburgisch-Vorpommersch
     'Dutch':Dutch,
     'Afrikaans':Afrikaans,
+    'Zeelandic':Zeelandic,
     'West Flemish':WestFlemish,
     'Limburgish':Limburgish,
     'Ripuarian':Ripuarian,
     'Luxembourgish':Luxembourgish,
     'Pennsylvania German':PennsylvaniaGerman,
     'Hessian':Hessian,
-    'German':StandardGerman,
+    'Wymysorys':Wymysorys,
     'Yiddish':Yiddish,
+    'Standard German':StandardGerman,
     'Bavarian':Bavarian,
     'Swabian':Swabian,
     'Alsatian':Alsatian,

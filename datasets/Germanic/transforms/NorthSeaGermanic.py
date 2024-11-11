@@ -667,8 +667,8 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
 
-    # /l/ darkens to /ɫ/ in all positions
-    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ in all positions')
+    # /l/ darkens to /ɫ/ except word-initially and in pre-tonic position
+    word.sub('(?<!^)l(?!ˈ)', 'ɫ', description='/l/ darkens to /ɫ/ except word-initially and in pre-tonic position')
 
     # Cot-caught merger: /ɔ/ merged with /ɑ/ (except before /ɹ/)
     word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
@@ -771,6 +771,13 @@ EastLowGerman = Lect(
     regions=[NortheastGermany]
 )
 
+EastFrisianLowSaxon = Lect(
+    name="East Frisian Low Saxon",
+    ancestor=ProtoWestGermanic,
+    innovations=[toIngvaeonic, toLowGerman],
+    regions=[EastFriesland]
+)
+
 WestFrisian = Lect(
     name = "West Frisian",
     ancestor = ProtoWestGermanic,
@@ -785,8 +792,15 @@ SaterlandFrisian = Lect(
     regions=[EastFriesland]
 )
 
-NorthFrisian = Lect(
-    name = "North Frisian",
+InsularNorthFrisian = Lect(
+    name = "Insular North Frisian",
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
+    regions=[NorthFriesland]
+)
+
+MainlandNorthFrisian = Lect(
+    name = "Mainland North Frisian",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toAngloFrisian, toFrisian],
     regions=[NorthFriesland]

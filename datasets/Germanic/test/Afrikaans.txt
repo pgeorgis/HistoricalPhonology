@@ -1,10 +1,10 @@
-Afrikaans: 47.8% [131/274]
-Average 7.4 innovations
-Average similarity of predicted forms to etyma: 82.85%
+Afrikaans: 50.2% [138/275]
+Average 7.6 innovations
+Average similarity of predicted forms to etyma: 83.91%
 
-Afrikaans phones: 20 consonants, 23 vowels
-Consonants: b, d, d̥, f, j, k, m, n, p, r, s, t, v, v̥, w, ŋ, ɡ̊, ɦ, ɫ, χ
-Vowels: i, ə, ˈa, ˈi, ˈoːɪ̯, ˈu, ˈyː, ˈæ, ˈæː, ˈœ, ˈœu̯, ˈœɪ̯, ˈɑː, ˈɔ, ˈɔː, ˈə, ˈəɪ̯, ˈɛ, ˈɛː, ˈɪ, ˈɪø̯, ˈɪə̯, ˈʊə̯
+Afrikaans phones: 18 consonants, 22 vowels
+Consonants: b, d, d̥, j, k, m, n, p, r, s, t, v, v̥, w, ŋ, ɦ, ɫ, χ
+Vowels: i, ə, ˈa, ˈi, ˈoː, ˈu, ˈyː, ˈæ, ˈæː, ˈœ, ˈœu̯, ˈœɪ̯, ˈɑː, ˈɔ, ˈɔː, ˈə, ˈəɪ̯, ˈɛ, ˈɛː, ˈɪø̯, ˈɪə̯, ˈʊə̯
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
 	>Afrikaans: */dˈʊə̯dɫək/ - /dˈʊə̯dəɫək/ <dodelik> [-0.1]
@@ -56,7 +56,7 @@ plˈixtə > pɫˈixtə	/l/ darkens to /ɫ/ everywhere
 pɫˈixtə > pɫˈɪxtə	Short /i, y/ lowered to /ɪ, ʏ/
 pɫˈɪxtə > pɫˈɪxt	Final /ə/ is dropped
 STAGE 3: AFRIKAANS
-pɫˈɪxt > pɫˈɪχt	/v, z, ɣ/ merge with /f, s, χ/
+pɫˈɪxt > pɫˈɪχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 pɫˈɪχt > pɫˈəχt	/ɪ/ lowered further to /ə/
 pɫˈəχt		Final form
 
@@ -77,11 +77,11 @@ STAGE 4: MIDDLE DUTCH
 STAGE 5: EARLY MODERN DUTCH
 ˈɛɣɣ̥ > ˈɛɣ̥	Loss of gemination
 STAGE 6: AFRIKAANS
-ˈɛɣ̥ > ˈɛχ	/v, z, ɣ/ merge with /f, s, χ/
+ˈɛɣ̥ > ˈɛχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈɛχ		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Afrikaans: */ˈɪə̯nɫəf/ - /ˈæɫf/ <elf> [-0.62]
+	>Afrikaans: */ˈɪə̯nɫəv̥/ - /ˈæɫv̥/ <elf> [-0.56]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
@@ -91,11 +91,13 @@ STAGE 2: OLD DUTCH
 ˈei̯nlif > ˈeːnlif	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 ˈeːnlif > ˈeːnlef	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-ˈeːnlef > ˈeːnləf	Unstressed vowels reduce to /ə/
-ˈeːnləf > ˈeːnɫəf	/l/ darkens to /ɫ/ everywhere
+ˈeːnlef > ˈeːnlev	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ˈeːnlev > ˈeːnlev̥	Final obstruent devoicing
+ˈeːnlev̥ > ˈeːnləv̥	Unstressed vowels reduce to /ə/
+ˈeːnləv̥ > ˈeːnɫəv̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-ˈeːnɫəf > ˈɪə̯nɫəf	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-ˈɪə̯nɫəf		Final form
+ˈeːnɫəv̥ > ˈɪə̯nɫəv̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+ˈɪə̯nɫəv̥		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
 	>Afrikaans: */ˈʊə̯s/ - /ˈʊə̯r/ <oor> [-0.2]
@@ -111,7 +113,7 @@ STAGE 3: MIDDLE DUTCH
 ˈoːzə > ˈoːz	Final /ə/ is dropped
 ˈoːz > ˈoːz̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-ˈoːz̥ > ˈoːs	/v, z, ɣ/ merge with /f, s, χ/
+ˈoːz̥ > ˈoːs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈoːs > ˈʊə̯s	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 ˈʊə̯s		Final form
 
@@ -166,7 +168,7 @@ bˈerɣɑ > bˈerɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 bˈerɣ > bˈerɣ̥	Final obstruent devoicing
 STAGE 3: AFRIKAANS
-bˈerɣ̥ > bˈerχ	/v, z, ɣ/ merge with /f, s, χ/
+bˈerɣ̥ > bˈerχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 bˈerχ > bˈɛrχ	Short mid vowels laxen and lower
 bˈɛrχ		Final form
 
@@ -246,8 +248,7 @@ STAGE 2: OLD DUTCH
 brˈɔːθɛr > brˈuo̯θɛr	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 brˈuo̯θɛr > brˈuːθɛr	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: MIDDLE DUTCH
-brˈuːθɛr > brˈuːðɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-brˈuːðɛr > brˈuːdɛr	Dental fricatives /θ, ð/ merged with /d/
+brˈuːθɛr > brˈuːdɛr	Dental fricatives /θ, ð/ merged with /d/
 brˈuːdɛr > brˈuːdər	Unstressed vowels reduce to /ə/
 STAGE 4: AFRIKAANS
 brˈuːdər > brˈudər	Long high vowels shorten: /iː, uː/ > /i, u/
@@ -271,7 +272,7 @@ brˈoɣɣ > brˈoɣɣ̥	Final obstruent devoicing
 STAGE 5: EARLY MODERN DUTCH
 brˈoɣɣ̥ > brˈoɣ̥	Loss of gemination
 STAGE 6: AFRIKAANS
-brˈoɣ̥ > brˈoχ	/v, z, ɣ/ merge with /f, s, χ/
+brˈoɣ̥ > brˈoχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 brˈoχ > brˈɔχ	Short mid vowels laxen and lower
 brˈɔχ		Final form
 
@@ -297,7 +298,7 @@ dˈɑi̯ɣ > dˈei̯ɣ	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io�
 dˈei̯ɣ > dˈɛi̯ɣ	/ei̯/ > /ɛi̯/ elsewhere
 dˈɛi̯ɣ > dˈɛi̯ɣ̥	Final obstruent devoicing
 STAGE 3: AFRIKAANS
-dˈɛi̯ɣ̥ > dˈɛi̯χ	/v, z, ɣ/ merge with /f, s, χ/
+dˈɛi̯ɣ̥ > dˈɛi̯χ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 dˈɛi̯χ > dˈəɪ̯χ	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 dˈəɪ̯χ		Final form
 
@@ -335,24 +336,6 @@ drˈoːmjən > drˈʊə̯mjən	Long mid vowels diphthongize: /oː, eː/ > /ʊə�
 drˈʊə̯mjən > drˈʊə̯mj	Loss of /-ən/ suffix on verbs
 drˈʊə̯mj		Final form
 
-"drive": /drˈiːβɑnɑ̃/ <drībaną>
-	>Afrikaans: */drˈəɪ̯v̥/ - /drˈəɪ̯f/ <dryf> [-0.25]
-drˈiːβɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-drˈiːβɑnɑ̃ > drˈiːβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-drˈiːβɑn > drˈiːvɑn	/β/ > /v/
-drˈiːvɑn > drˈɛi̯vɑn	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 3: MIDDLE DUTCH
-drˈɛi̯vɑn > drˈɛi̯ʋɑn	/w, v/ merged to /ʋ/
-drˈɛi̯ʋɑn > drˈɛi̯ʋən	Unstressed vowels reduce to /ə/
-STAGE 4: AFRIKAANS
-drˈɛi̯ʋən > drˈɛi̯vən	/ʋ/ > /v/
-drˈɛi̯vən > drˈəɪ̯vən	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-drˈəɪ̯vən > drˈəɪ̯v	Loss of /-ən/ suffix on verbs
-drˈəɪ̯v > drˈəɪ̯v̥	Final obstruent devoicing
-drˈəɪ̯v̥		Final form
-
 "drink": /drˈiŋkɑnɑ̃/ <drinkaną>
 	>Afrikaans: */drˈəŋ/ - /drˈəŋk/ <drink> [-0.17]
 drˈiŋkɑnɑ̃		Etymon
@@ -378,7 +361,7 @@ dwˈerɣ > dwˈerɣ̥	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
 dwˈerɣ̥ > dʋˈerɣ̥	/w, v/ merged to /ʋ/
 STAGE 4: AFRIKAANS
-dʋˈerɣ̥ > dʋˈerχ	/v, z, ɣ/ merge with /f, s, χ/
+dʋˈerɣ̥ > dʋˈerχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 dʋˈerχ > dvˈerχ	/ʋ/ > /v/
 dvˈerχ > dvˈɛrχ	Short mid vowels laxen and lower
 dvˈɛrχ		Final form
@@ -396,8 +379,7 @@ STAGE 1: AFRIKAANS
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE DUTCH
-ˈerθɔ > ˈerðɔ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ˈerðɔ > ˈerdɔ	Dental fricatives /θ, ð/ merged with /d/
+ˈerθɔ > ˈerdɔ	Dental fricatives /θ, ð/ merged with /d/
 ˈerdɔ > ˈerdə	Unstressed vowels reduce to /ə/
 ˈerdə > ˈeːrdə	Lengthening of vowels before /r/ + dental consonant
 ˈeːrdə > ˈeːrd	Final /ə/ is dropped
@@ -407,7 +389,7 @@ STAGE 3: AFRIKAANS
 ˈɪə̯rd̥		Final form
 
 "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Afrikaans: */fˈɪə̯χər/ - /fˈir/ <vier> [-0.62]
+	>Afrikaans: */v̥ˈɪə̯χər/ - /v̥ˈir/ <vier> [-0.56]
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -422,44 +404,45 @@ fˈeɣɔr > vˈeɣɔr	Voiceless fricatives become voiced syllable-initially: /f,
 vˈeɣɔr > vˈeɣər	Unstressed vowels reduce to /ə/
 vˈeɣər > vˈeːɣər	Short vowels in stressed open syllables become long
 STAGE 5: AFRIKAANS
-vˈeːɣər > fˈeːχər	/v, z, ɣ/ merge with /f, s, χ/
-fˈeːχər > fˈɪə̯χər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-fˈɪə̯χər		Final form
+vˈeːɣər > v̥ˈeːχər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈeːχər > v̥ˈɪə̯χər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+v̥ˈɪə̯χər		Final form
 
 "feather": /ɸˈeθrɔː/ <feþrō>
-	>Afrikaans: */fˈɪə̯dər/ - /fˈɪə̯r/ <veer> [-0.25]
+	>Afrikaans: */v̥ˈɪə̯dər/ - /v̥ˈɪə̯r/ <veer> [-0.22]
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 ɸˈeθrɔ > fˈeθrɔ	/ɸ/ > /f/
 STAGE 3: MIDDLE DUTCH
-fˈeθrɔ > vˈeðrɔ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-vˈeðrɔ > vˈedrɔ	Dental fricatives /θ, ð/ merged with /d/
+fˈeθrɔ > fˈedrɔ	Dental fricatives /θ, ð/ merged with /d/
+fˈedrɔ > vˈedrɔ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈedrɔ > vˈedrə	Unstressed vowels reduce to /ə/
 vˈedrə > vˈeːdrə	Short vowels in stressed open syllables become long
 vˈeːdrə > vˈeːdr	Final /ə/ is dropped
 vˈeːdr > vˈeːdər	Insert /ə/ to break up illegal consonant clusters at end of words
 STAGE 4: AFRIKAANS
-vˈeːdər > fˈeːdər	/v, z, ɣ/ merge with /f, s, χ/
-fˈeːdər > fˈɪə̯dər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-fˈɪə̯dər		Final form
+vˈeːdər > v̥ˈeːdər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈeːdər > v̥ˈɪə̯dər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+v̥ˈɪə̯dər		Final form
 
 "five": /ɸˈimɸ/ <fimf>
-	>Afrikaans: */fˈəmf/ - /fˈəɪ̯f/ <vyf> [-0.33]
+	>Afrikaans: */v̥ˈəmv̥/ - /v̥ˈəɪ̯v̥/ <vyf> [-0.25]
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
 STAGE 2: MIDDLE DUTCH
-fˈimf > vˈimf	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-vˈimf > vˈɪmf	Short /i, y/ lowered to /ɪ, ʏ/
+fˈimf > vˈimv	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vˈimv > vˈimv̥	Final obstruent devoicing
+vˈimv̥ > vˈɪmv̥	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: AFRIKAANS
-vˈɪmf > fˈɪmf	/v, z, ɣ/ merge with /f, s, χ/
-fˈɪmf > fˈəmf	/ɪ/ lowered further to /ə/
-fˈəmf		Final form
+vˈɪmv̥ > v̥ˈɪmv̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈɪmv̥ > v̥ˈəmv̥	/ɪ/ lowered further to /ə/
+v̥ˈəmv̥		Final form
 
 "flesh": /ɸlˈɑi̯ski/ <flaiski>
-	>Afrikaans: */fɫˈɪə̯s/ - /fɫˈəɪ̯s/ <vleis> [-0.29]
+	>Afrikaans: */v̥ɫˈɪə̯s/ - /v̥ɫˈəɪ̯s/ <vleis> [-0.25]
 ɸlˈɑi̯ski		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈɑi̯ski > flˈɑi̯ski	/ɸ/ > /f/
@@ -476,12 +459,12 @@ STAGE 4: EARLY MODERN DUTCH
 vɫˈeːsk > vɫˈeːsx	/sk/ > /sx/
 STAGE 5: AFRIKAANS
 vɫˈeːsx > vɫˈeːs	Word-final /sx/ simplified to /s/
-vɫˈeːs > fɫˈeːs	/v, z, ɣ/ merge with /f, s, χ/
-fɫˈeːs > fɫˈɪə̯s	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-fɫˈɪə̯s		Final form
+vɫˈeːs > v̥ɫˈeːs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ɫˈeːs > v̥ɫˈɪə̯s	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+v̥ɫˈɪə̯s		Final form
 
 "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
-	>Afrikaans: */fˈuɫj/ - /fˈuɫ/ <voel> [-0.2]
+	>Afrikaans: */v̥ˈuɫj/ - /v̥ˈuɫ/ <voel> [-0.17]
 ɸˈɔːlijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːlijɑnɑ̃ > ɸˈɔːlijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -496,13 +479,13 @@ fˈuːljen > vˈuːljen	Voiceless fricatives become voiced syllable-initially: /
 vˈuːljen > vˈuːljən	Unstressed vowels reduce to /ə/
 vˈuːljən > vˈuːɫjən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-vˈuːɫjən > fˈuːɫjən	/v, z, ɣ/ merge with /f, s, χ/
-fˈuːɫjən > fˈuɫjən	Long high vowels shorten: /iː, uː/ > /i, u/
-fˈuɫjən > fˈuɫj	Loss of /-ən/ suffix on verbs
-fˈuɫj		Final form
+vˈuːɫjən > v̥ˈuːɫjən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈuːɫjən > v̥ˈuɫjən	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥ˈuɫjən > v̥ˈuɫj	Loss of /-ən/ suffix on verbs
+v̥ˈuɫj		Final form
 
 "feet": /ɸˈɔːtiz/ <fōtiz>
-	>Afrikaans: */fˈut/ - /vˈutə/ <voete> [-0.4]
+	>Afrikaans: */v̥ˈut/ - /vˈutə/ <voete> [-0.4]
 ɸˈɔːtiz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːtiz > ɸˈɔːti	Loss of word final /-(i)z/ suffix
@@ -516,12 +499,12 @@ fˈuːte > vˈuːte	Voiceless fricatives become voiced syllable-initially: /f, �
 vˈuːte > vˈuːtə	Unstressed vowels reduce to /ə/
 vˈuːtə > vˈuːt	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-vˈuːt > fˈuːt	/v, z, ɣ/ merge with /f, s, χ/
-fˈuːt > fˈut	Long high vowels shorten: /iː, uː/ > /i, u/
-fˈut		Final form
+vˈuːt > v̥ˈuːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈuːt > v̥ˈut	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥ˈut		Final form
 
 "friend": /ɸrˈijɔːndz/ <frijōndz>
-	>Afrikaans: */frˈəɪ̯ənd̥/ - /frˈind̥/ <vriend> [-0.4]
+	>Afrikaans: */v̥rˈəɪ̯ənd̥/ - /v̥rˈind̥/ <vriend> [-0.36]
 ɸrˈijɔːndz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈijɔːndz > ɸrˈijɔndz	Long vowels are shortened in unstressed syllables
@@ -536,12 +519,12 @@ STAGE 4: MIDDLE DUTCH
 frˈɛi̯ɔnd̥ > vrˈɛi̯ɔnd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vrˈɛi̯ɔnd̥ > vrˈɛi̯ənd̥	Unstressed vowels reduce to /ə/
 STAGE 5: AFRIKAANS
-vrˈɛi̯ənd̥ > frˈɛi̯ənd̥	/v, z, ɣ/ merge with /f, s, χ/
-frˈɛi̯ənd̥ > frˈəɪ̯ənd̥	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-frˈəɪ̯ənd̥		Final form
+vrˈɛi̯ənd̥ > v̥rˈɛi̯ənd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥rˈɛi̯ənd̥ > v̥rˈəɪ̯ənd̥	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+v̥rˈəɪ̯ənd̥		Final form
 
 "fresh": /ɸrˈiskɑz/ <friskaz>
-	>Afrikaans: */frˈəs/ - /fˈars/ <fars> [-0.6]
+	>Afrikaans: */v̥rˈəs/ - /v̥ˈars/ <fars> [-0.5]
 ɸrˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈiskɑz > ɸrˈiskɑ	Loss of word final /-z/ suffix
@@ -554,12 +537,12 @@ STAGE 3: EARLY MODERN DUTCH
 vrˈɪsk > vrˈɪsx	/sk/ > /sx/
 STAGE 4: AFRIKAANS
 vrˈɪsx > vrˈɪs	Word-final /sx/ simplified to /s/
-vrˈɪs > frˈɪs	/v, z, ɣ/ merge with /f, s, χ/
-frˈɪs > frˈəs	/ɪ/ lowered further to /ə/
-frˈəs		Final form
+vrˈɪs > v̥rˈɪs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥rˈɪs > v̥rˈəs	/ɪ/ lowered further to /ə/
+v̥rˈəs		Final form
 
 "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>Afrikaans: */fˈʊə̯χəɫ/ - /fˈʊə̯ɫ/ <voël> [-0.25]
+	>Afrikaans: */v̥ˈʊə̯χəɫ/ - /v̥ˈʊə̯ɫ/ <voël> [-0.22]
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -574,12 +557,12 @@ fˈoɣəl > vˈoɣəl	Voiceless fricatives become voiced syllable-initially: /f,
 vˈoɣəl > vˈoɣəɫ	/l/ darkens to /ɫ/ everywhere
 vˈoɣəɫ > vˈoːɣəɫ	Short vowels in stressed open syllables become long
 STAGE 5: AFRIKAANS
-vˈoːɣəɫ > fˈoːχəɫ	/v, z, ɣ/ merge with /f, s, χ/
-fˈoːχəɫ > fˈʊə̯χəɫ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-fˈʊə̯χəɫ		Final form
+vˈoːɣəɫ > v̥ˈoːχəɫ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈoːχəɫ > v̥ˈʊə̯χəɫ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+v̥ˈʊə̯χəɫ		Final form
 
 "for": /ɸˈuri/ <furi>
-	>Afrikaans: */fˈʊə̯r/ - /fˈər/ <vir> [-0.33]
+	>Afrikaans: */v̥ˈʊə̯r/ - /v̥ˈər/ <vir> [-0.29]
 ɸˈuri		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈuri > fˈuri	/ɸ/ > /f/
@@ -592,9 +575,9 @@ vˈore > vˈorə	Unstressed vowels reduce to /ə/
 vˈorə > vˈoːrə	Short vowels in stressed open syllables become long
 vˈoːrə > vˈoːr	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-vˈoːr > fˈoːr	/v, z, ɣ/ merge with /f, s, χ/
-fˈoːr > fˈʊə̯r	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-fˈʊə̯r		Final form
+vˈoːr > v̥ˈoːr	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈoːr > v̥ˈʊə̯r	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+v̥ˈʊə̯r		Final form
 
 "ghost": /ɣˈɑi̯stɑz/ <gaistaz>
 	>Afrikaans: */χˈɪə̯st/ - /χˈɪə̯s/ <gees> [-0.14]
@@ -606,7 +589,7 @@ STAGE 2: OLD DUTCH
 ɣˈɑi̯st > ɣˈei̯st	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 ɣˈei̯st > ɣˈeːst	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: AFRIKAANS
-ɣˈeːst > χˈeːst	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈeːst > χˈeːst	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈeːst > χˈɪə̯st	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 χˈɪə̯st		Final form
 
@@ -619,7 +602,7 @@ STAGE 2: OLD DUTCH
 ɣˈɑi̯t > ɣˈei̯t	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 ɣˈei̯t > ɣˈeːt	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: AFRIKAANS
-ɣˈeːt > χˈeːt	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈeːt > χˈeːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈeːt > χˈɪə̯t	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 χˈɪə̯t		Final form
 
@@ -629,7 +612,7 @@ STAGE 3: AFRIKAANS
 STAGE 1: WEST GERMANIC
 ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: AFRIKAANS
-ɣˈɑrn > χˈɑrn	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈɑrn > χˈɑrn	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈɑrn > χˈarn	Short /ɑ/ > /a/
 χˈarn		Final form
 
@@ -644,7 +627,7 @@ STAGE 3: MIDDLE DUTCH
 ɣˈɑste > ɣˈɑstə	Unstressed vowels reduce to /ə/
 ɣˈɑstə > ɣˈɑst	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-ɣˈɑst > χˈɑst	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈɑst > χˈɑst	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈɑst > χˈast	Short /ɑ/ > /a/
 χˈast		Final form
 
@@ -660,7 +643,7 @@ STAGE 3: MIDDLE DUTCH
 ɣˈeʋɑn > ɣˈeʋən	Unstressed vowels reduce to /ə/
 ɣˈeʋən > ɣˈeːʋən	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-ɣˈeːʋən > χˈeːʋən	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈeːʋən > χˈeːʋən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈeːʋən > χˈeːvən	/ʋ/ > /v/
 χˈeːvən > χˈɪə̯vən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 χˈɪə̯vən > χˈɪə̯v	Loss of /-ən/ suffix on verbs
@@ -677,7 +660,7 @@ STAGE 2: MIDDLE DUTCH
 ɣˈelw > ɣˈelʋ	/w, v/ merged to /ʋ/
 ɣˈelʋ > ɣˈeɫʋ	/l/ darkens to /ɫ/ everywhere
 STAGE 3: AFRIKAANS
-ɣˈeɫʋ > χˈeɫʋ	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈeɫʋ > χˈeɫʋ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈeɫʋ > χˈeɫv	/ʋ/ > /v/
 χˈeɫv > χˈeɫv̥	Final obstruent devoicing
 χˈeɫv̥ > χˈɛɫv̥	Short mid vowels laxen and lower
@@ -746,7 +729,7 @@ STAGE 6: AFRIKAANS
 ɦˈəɪ̯n		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Afrikaans: */ɦˈʊə̯fəd̥/ - /ɦˈʊə̯f/ <hoof> [-0.33]
+	>Afrikaans: */ɦˈʊə̯v̥əd̥/ - /ɦˈʊə̯v̥/ <hoof> [-0.3]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -762,9 +745,9 @@ STAGE 3: MIDDLE DUTCH
 hˈoːvod̥ > ɦˈoːvod̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈoːvod̥ > ɦˈoːvəd̥	Unstressed vowels reduce to /ə/
 STAGE 4: AFRIKAANS
-ɦˈoːvəd̥ > ɦˈoːfəd̥	/v, z, ɣ/ merge with /f, s, χ/
-ɦˈoːfəd̥ > ɦˈʊə̯fəd̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-ɦˈʊə̯fəd̥		Final form
+ɦˈoːvəd̥ > ɦˈoːv̥əd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+ɦˈoːv̥əd̥ > ɦˈʊə̯v̥əd̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+ɦˈʊə̯v̥əd̥		Final form
 
 "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
 	>Afrikaans: */ɦˈʊə̯rj/ - /ɦˈʊə̯r/ <hoor> [-0.14]
@@ -818,7 +801,7 @@ STAGE 4: AFRIKAANS
 ɦˈɪə̯rt		Final form
 
 "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>Afrikaans: */ɫˈɛhɦ/ - /ɫˈaχ/ <lag> [-0.6]
+	>Afrikaans: */ɫˈɛh/ - /ɫˈaχ/ <lag> [-0.5]
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -831,12 +814,13 @@ lˈɑhhjɑn > lˈɛhhjɑn	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the 
 lˈɛhhjɑn > lˈɛhhjen	/-jɑn/ suffix becomes /-jen/
 lˈɛhhjen > lˈɛhhen	/j/ is lost following two consonants
 STAGE 3: MIDDLE DUTCH
-lˈɛhhen > lˈɛhɦen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-lˈɛhɦen > lˈɛhɦən	Unstressed vowels reduce to /ə/
-lˈɛhɦən > ɫˈɛhɦən	/l/ darkens to /ɫ/ everywhere
-STAGE 4: AFRIKAANS
-ɫˈɛhɦən > ɫˈɛhɦ	Loss of /-ən/ suffix on verbs
-ɫˈɛhɦ		Final form
+lˈɛhhen > lˈɛhhən	Unstressed vowels reduce to /ə/
+lˈɛhhən > ɫˈɛhhən	/l/ darkens to /ɫ/ everywhere
+STAGE 4: EARLY MODERN DUTCH
+ɫˈɛhhən > ɫˈɛhən	Loss of gemination
+STAGE 5: AFRIKAANS
+ɫˈɛhən > ɫˈɛh	Loss of /-ən/ suffix on verbs
+ɫˈɛh		Final form
 
 "nut": /xnˈuts/ <hnuts>
 	>Afrikaans: */nˈɔt/ - /nˈɪø̯t/ <neut> [-0.5]
@@ -869,7 +853,7 @@ rˈoɣɣ > rˈoɣɣ̥	Final obstruent devoicing
 STAGE 3: EARLY MODERN DUTCH
 rˈoɣɣ̥ > rˈoɣ̥	Loss of gemination
 STAGE 4: AFRIKAANS
-rˈoɣ̥ > rˈoχ	/v, z, ɣ/ merge with /f, s, χ/
+rˈoɣ̥ > rˈoχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 rˈoχ > rˈɔχ	Short mid vowels laxen and lower
 rˈɔχ		Final form
 
@@ -1000,22 +984,6 @@ STAGE 3: AFRIKAANS
 jˈœy̯ > jˈœɪ̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 jˈœɪ̯		Final form
 
-"calf": /kˈɑlβɑz/ <kalbaz>
-	>Afrikaans: */kˈaɫf/ - /kˈaɫv̥/ <kalf> [-0.33]
-kˈɑlβɑz		Etymon
-STAGE 1: WEST GERMANIC
-kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
-kˈɑlβɑ > kˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-kˈɑlβ > kˈɑlv	/β/ > /v/
-kˈɑlv > kˈɑlv̥	Final obstruent devoicing
-STAGE 3: MIDDLE DUTCH
-kˈɑlv̥ > kˈɑɫv̥	/l/ darkens to /ɫ/ everywhere
-STAGE 4: AFRIKAANS
-kˈɑɫv̥ > kˈɑɫf	/v, z, ɣ/ merge with /f, s, χ/
-kˈɑɫf > kˈaɫf	Short /ɑ/ > /a/
-kˈaɫf		Final form
-
 "ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
 	>Afrikaans: */kˈəɪ̯n/ - /kˈɛn/ <ken> [-0.5]
 kˈɑnnijɑnɑ̃		Etymon
@@ -1118,7 +1086,7 @@ STAGE 4: AFRIKAANS
 ɫˈamb̥		Final form
 
 "long": /lˈɑŋɡɑz/ <langaz>
-	>Afrikaans: */ɫˈaŋ/ - /ɫˈaŋɡ̊/ <lank> [-0.33]
+	>Afrikaans: */ɫˈaŋ/ - /ɫˈaŋk/ <lank> [-0.2]
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
@@ -1145,7 +1113,7 @@ lˈiə̯xt > ɫˈiə̯xt	/l/ darkens to /ɫ/ everywhere
 STAGE 4: EARLY MODERN DUTCH
 ɫˈiə̯xt > ɫˈiːxt	/iə̯/ > /iː/
 STAGE 5: AFRIKAANS
-ɫˈiːxt > ɫˈiːχt	/v, z, ɣ/ merge with /f, s, χ/
+ɫˈiːxt > ɫˈiːχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɫˈiːχt > ɫˈiχt	Long high vowels shorten: /iː, uː/ > /i, u/
 ɫˈiχt		Final form
 
@@ -1184,7 +1152,7 @@ lˈiɣɣən > ɫˈiɣɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: EARLY MODERN DUTCH
 ɫˈɪɣɣən > ɫˈɪɣən	Loss of gemination
 STAGE 5: AFRIKAANS
-ɫˈɪɣən > ɫˈɪχən	/v, z, ɣ/ merge with /f, s, χ/
+ɫˈɪɣən > ɫˈɪχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɫˈɪχən > ɫˈəχən	/ɪ/ lowered further to /ə/
 ɫˈəχən > ɫˈəχ	Loss of /-ən/ suffix on verbs
 ɫˈəχ		Final form
@@ -1199,7 +1167,7 @@ STAGE 2: MIDDLE DUTCH
 lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
 ɫˈĩːxt > ɫˈɪ̃ːxt	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: AFRIKAANS
-ɫˈɪ̃ːxt > ɫˈɪ̃ːχt	/v, z, ɣ/ merge with /f, s, χ/
+ɫˈɪ̃ːxt > ɫˈɪ̃ːχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɫˈɪ̃ːχt > ɫˈə̃ːχt	/ɪ/ lowered further to /ə/
 ɫˈə̃ːχt		Final form
 
@@ -1214,7 +1182,7 @@ STAGE 3: MIDDLE DUTCH
 mˈɑxte > mˈɑxtə	Unstressed vowels reduce to /ə/
 mˈɑxtə > mˈɑxt	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-mˈɑxt > mˈɑχt	/v, z, ɣ/ merge with /f, s, χ/
+mˈɑxt > mˈɑχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 mˈɑχt > mˈaχt	Short /ɑ/ > /a/
 mˈaχt		Final form
 
@@ -1311,7 +1279,7 @@ mˈoɣɣ > mˈoɣɣ̥	Final obstruent devoicing
 STAGE 5: EARLY MODERN DUTCH
 mˈoɣɣ̥ > mˈoɣ̥	Loss of gemination
 STAGE 6: AFRIKAANS
-mˈoɣ̥ > mˈoχ	/v, z, ɣ/ merge with /f, s, χ/
+mˈoɣ̥ > mˈoχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 mˈoχ > mˈɔχ	Short mid vowels laxen and lower
 mˈɔχ		Final form
 
@@ -1330,7 +1298,7 @@ mˈœy̯ze > mˈœy̯zə	Unstressed vowels reduce to /ə/
 mˈœy̯zə > mˈœy̯z	Final /ə/ is dropped
 mˈœy̯z > mˈœy̯z̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-mˈœy̯z̥ > mˈœy̯s	/v, z, ɣ/ merge with /f, s, χ/
+mˈœy̯z̥ > mˈœy̯s	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 mˈœy̯s > mˈœɪ̯s	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 mˈœɪ̯s		Final form
 
@@ -1346,7 +1314,7 @@ STAGE 3: MIDDLE DUTCH
 nˈɑɣəl > nˈɑɣəɫ	/l/ darkens to /ɫ/ everywhere
 nˈɑɣəɫ > nˈɑːɣəɫ	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-nˈɑːɣəɫ > nˈɑːχəɫ	/v, z, ɣ/ merge with /f, s, χ/
+nˈɑːɣəɫ > nˈɑːχəɫ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 nˈɑːχəɫ		Final form
 
 "night": /nˈɑxts/ <nahts>
@@ -1355,7 +1323,7 @@ nˈɑxts		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑxts > nˈɑxt	Loss of word final /-(i)z/ suffix
 STAGE 2: AFRIKAANS
-nˈɑxt > nˈɑχt	/v, z, ɣ/ merge with /f, s, χ/
+nˈɑxt > nˈɑχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 nˈɑχt > nˈaχt	Short /ɑ/ > /a/
 nˈaχt		Final form
 
@@ -1385,7 +1353,7 @@ nˈɑzə > nˈɑːzə	Short vowels in stressed open syllables become long
 nˈɑːzə > nˈɑːz	Final /ə/ is dropped
 nˈɑːz > nˈɑːz̥	Final obstruent devoicing
 STAGE 3: AFRIKAANS
-nˈɑːz̥ > nˈɑːs	/v, z, ɣ/ merge with /f, s, χ/
+nˈɑːz̥ > nˈɑːs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 nˈɑːs		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
@@ -1412,7 +1380,7 @@ STAGE 2: MIDDLE DUTCH
 nˈeɣon > nˈeɣən	Unstressed vowels reduce to /ə/
 nˈeɣən > nˈeːɣən	Short vowels in stressed open syllables become long
 STAGE 3: AFRIKAANS
-nˈeːɣən > nˈeːχən	/v, z, ɣ/ merge with /f, s, χ/
+nˈeːɣən > nˈeːχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 nˈeːχən > nˈɪə̯χən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 nˈɪə̯χən		Final form
 
@@ -1423,8 +1391,7 @@ STAGE 1: NORTHWEST GERMANIC
 nˈɛːθlɔː > nˈɛːθlɔ	Long vowels are shortened in unstressed syllables
 nˈɛːθlɔ > nˈɑːθlɔ	/ɛː/ > /ɑː/
 STAGE 2: MIDDLE DUTCH
-nˈɑːθlɔ > nˈɑːðlɔ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-nˈɑːðlɔ > nˈɑːdlɔ	Dental fricatives /θ, ð/ merged with /d/
+nˈɑːθlɔ > nˈɑːdlɔ	Dental fricatives /θ, ð/ merged with /d/
 nˈɑːdlɔ > nˈɑːdlə	Unstressed vowels reduce to /ə/
 nˈɑːdlə > nˈɑːdɫə	/l/ darkens to /ɫ/ everywhere
 nˈɑːdɫə > nˈɑːdɫ	Final /ə/ is dropped
@@ -1454,15 +1421,14 @@ nˈorθrɑ̃ > nˈorθr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD DUTCH
 nˈorθr > nˈorθər	Insert /ə/ to break up illegal consonant clusters at end of words
 STAGE 4: MIDDLE DUTCH
-nˈorθər > nˈorðər	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-nˈorðər > nˈordər	Dental fricatives /θ, ð/ merged with /d/
+nˈorθər > nˈordər	Dental fricatives /θ, ð/ merged with /d/
 nˈordər > nˈoːrdər	Lengthening of vowels before /r/ + dental consonant
 STAGE 5: AFRIKAANS
 nˈoːrdər > nˈʊə̯rdər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 nˈʊə̯rdər		Final form
 
 "red": /rˈɑu̯ðɑz/ <raudaz>
-	>Afrikaans: */rˈʊə̯d̥/ - /rˈoːɪ̯/ <rooi> [-0.71]
+	>Afrikaans: */rˈʊə̯d̥/ - /rˈoːj/ <rooi> [-0.71]
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -1486,7 +1452,7 @@ rˈeɣn > rˈeɣən	Insert /ə/ to break up illegal consonant clusters at end of
 STAGE 3: MIDDLE DUTCH
 rˈeɣən > rˈeːɣən	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-rˈeːɣən > rˈeːχən	/v, z, ɣ/ merge with /f, s, χ/
+rˈeːɣən > rˈeːχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 rˈeːχən > rˈɪə̯χən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 rˈɪə̯χən		Final form
 
@@ -1506,12 +1472,12 @@ zˈɛɣɣen > zˈɛɣɣən	Unstressed vowels reduce to /ə/
 STAGE 4: EARLY MODERN DUTCH
 zˈɛɣɣən > zˈɛɣən	Loss of gemination
 STAGE 5: AFRIKAANS
-zˈɛɣən > sˈɛχən	/v, z, ɣ/ merge with /f, s, χ/
+zˈɛɣən > sˈɛχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈɛχən > sˈɛχ	Loss of /-ən/ suffix on verbs
 sˈɛχ		Final form
 
 "soul": /sˈɑi̯wɑlu/ <saiwalu>
-	>Afrikaans: */sˈɪə̯wɫ/ - /sˈiɫ/ <ziel> [-0.57]
+	>Afrikaans: */sˈɪə̯wɫ/ - /sˈiɫ/ <siel> [-0.57]
 sˈɑi̯wɑlu		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wɑlu > sˈɑi̯wlu	Intertonic short non-high vowels lost
@@ -1525,7 +1491,7 @@ zˈeːwlo > zˈeːwlə	Unstressed vowels reduce to /ə/
 zˈeːwlə > zˈeːwɫə	/l/ darkens to /ɫ/ everywhere
 zˈeːwɫə > zˈeːwɫ	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-zˈeːwɫ > sˈeːwɫ	/v, z, ɣ/ merge with /f, s, χ/
+zˈeːwɫ > sˈeːwɫ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈeːwɫ > sˈɪə̯wɫ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈɪə̯wɫ		Final form
 
@@ -1545,7 +1511,7 @@ zˈeːɣe > zˈeːɣə	Unstressed vowels reduce to /ə/
 zˈeːɣə > zˈeːɣ	Final /ə/ is dropped
 zˈeːɣ > zˈeːɣ̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-zˈeːɣ̥ > sˈeːχ	/v, z, ɣ/ merge with /f, s, χ/
+zˈeːɣ̥ > sˈeːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈeːχ > sˈɪə̯χ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈɪə̯χ		Final form
 
@@ -1560,7 +1526,7 @@ sˈɑmd > sˈɑmd̥	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
 sˈɑmd̥ > zˈɑmd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-zˈɑmd̥ > sˈɑmd̥	/v, z, ɣ/ merge with /f, s, χ/
+zˈɑmd̥ > sˈɑmd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈɑmd̥ > sˈamd̥	Short /ɑ/ > /a/
 sˈamd̥		Final form
 
@@ -1576,7 +1542,7 @@ sˈeʋon > zˈeʋon	Voiceless fricatives become voiced syllable-initially: /f, �
 zˈeʋon > zˈeʋən	Unstressed vowels reduce to /ə/
 zˈeʋən > zˈeːʋən	Short vowels in stressed open syllables become long
 STAGE 3: AFRIKAANS
-zˈeːʋən > sˈeːʋən	/v, z, ɣ/ merge with /f, s, χ/
+zˈeːʋən > sˈeːʋən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈeːʋən > sˈeːvən	/ʋ/ > /v/
 sˈeːvən > sˈɪə̯vən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈɪə̯vən		Final form
@@ -1594,7 +1560,7 @@ sˈeɑn > zˈeɑn	Voiceless fricatives become voiced syllable-initially: /f, θ,
 zˈeɑn > zˈeən	Unstressed vowels reduce to /ə/
 zˈeən > zˈeːən	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-zˈeːən > sˈeːən	/v, z, ɣ/ merge with /f, s, χ/
+zˈeːən > sˈeːən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈeːən > sˈɪə̯n	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈɪə̯n		Final form
 
@@ -1614,7 +1580,7 @@ zˈɛi̯dɑ > zˈɛi̯də	Unstressed vowels reduce to /ə/
 zˈɛi̯də > zˈɛi̯d	Final /ə/ is dropped
 zˈɛi̯d > zˈɛi̯d̥	Final obstruent devoicing
 STAGE 5: AFRIKAANS
-zˈɛi̯d̥ > sˈɛi̯d̥	/v, z, ɣ/ merge with /f, s, χ/
+zˈɛi̯d̥ > sˈɛi̯d̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈɛi̯d̥ > sˈəɪ̯d̥	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 sˈəɪ̯d̥		Final form
 
@@ -1629,7 +1595,7 @@ zˈiŋɡʷɑn > zˈiŋɡʷən	Unstressed vowels reduce to /ə/
 zˈiŋɡʷən > zˈɪŋɡʷən	Short /i, y/ lowered to /ɪ, ʏ/
 zˈɪŋɡʷən > zˈɪŋʷən	/ŋɡ/ simplifies to /ŋ/
 STAGE 3: AFRIKAANS
-zˈɪŋʷən > sˈɪŋʷən	/v, z, ɣ/ merge with /f, s, χ/
+zˈɪŋʷən > sˈɪŋʷən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈɪŋʷən > sˈəŋʷən	/ɪ/ lowered further to /ə/
 sˈəŋʷən > sˈəŋʷ	Loss of /-ən/ suffix on verbs
 sˈəŋʷ		Final form
@@ -1643,7 +1609,7 @@ skˈɑrpɑ > skˈɑrp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: EARLY MODERN DUTCH
 skˈɑrp > sxˈɑrp	/sk/ > /sx/
 STAGE 3: AFRIKAANS
-sxˈɑrp > sχˈɑrp	/v, z, ɣ/ merge with /f, s, χ/
+sxˈɑrp > sχˈɑrp	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈɑrp > sχˈarp	Short /ɑ/ > /a/
 sχˈarp		Final form
 
@@ -1662,12 +1628,12 @@ skˈoːnə > skˈoːn	Final /ə/ is dropped
 STAGE 4: EARLY MODERN DUTCH
 skˈoːn > sxˈoːn	/sk/ > /sx/
 STAGE 5: AFRIKAANS
-sxˈoːn > sχˈoːn	/v, z, ɣ/ merge with /f, s, χ/
+sxˈoːn > sχˈoːn	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈoːn > sχˈʊə̯n	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sχˈʊə̯n		Final form
 
 "shield": /skˈelduz/ <skelduz>
-	>Afrikaans: */sχˈɛɫd̥/ - /skˈɪɫd̥/ <skild> [-0.29]
+	>Afrikaans: */sχˈɛɫd̥/ - /skˈəɫd̥/ <skild> [-0.29]
 skˈelduz		Etymon
 STAGE 1: WEST GERMANIC
 skˈelduz > skˈeldu	Loss of word final /-(i)z/ suffix
@@ -1681,7 +1647,7 @@ skˈeɫd > skˈeɫd̥	Final obstruent devoicing
 STAGE 4: EARLY MODERN DUTCH
 skˈeɫd̥ > sxˈeɫd̥	/sk/ > /sx/
 STAGE 5: AFRIKAANS
-sxˈeɫd̥ > sχˈeɫd̥	/v, z, ɣ/ merge with /f, s, χ/
+sxˈeɫd̥ > sχˈeɫd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈeɫd̥ > sχˈɛɫd̥	Short mid vowels laxen and lower
 sχˈɛɫd̥		Final form
 
@@ -1695,7 +1661,7 @@ skˈɑːpɑ̃ > skˈɑːp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: EARLY MODERN DUTCH
 skˈɑːp > sxˈɑːp	/sk/ > /sx/
 STAGE 4: AFRIKAANS
-sxˈɑːp > sχˈɑːp	/v, z, ɣ/ merge with /f, s, χ/
+sxˈɑːp > sχˈɑːp	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈɑːp		Final form
 
 "shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
@@ -1712,7 +1678,7 @@ STAGE 4: EARLY MODERN DUTCH
 skˈiə̯tən > skˈiːtən	/iə̯/ > /iː/
 skˈiːtən > sxˈiːtən	/sk/ > /sx/
 STAGE 5: AFRIKAANS
-sxˈiːtən > sχˈiːtən	/v, z, ɣ/ merge with /f, s, χ/
+sxˈiːtən > sχˈiːtən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈiːtən > sχˈitən	Long high vowels shorten: /iː, uː/ > /i, u/
 sχˈitən > sχˈit	Loss of /-ən/ suffix on verbs
 sχˈit		Final form
@@ -1727,7 +1693,7 @@ skˈip > skˈɪp	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: EARLY MODERN DUTCH
 skˈɪp > sxˈɪp	/sk/ > /sx/
 STAGE 4: AFRIKAANS
-sxˈɪp > sχˈɪp	/v, z, ɣ/ merge with /f, s, χ/
+sxˈɪp > sχˈɪp	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈɪp > sχˈəp	/ɪ/ lowered further to /ə/
 sχˈəp		Final form
 
@@ -1743,7 +1709,7 @@ skˈuo̯x > skˈuːx	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: EARLY MODERN DUTCH
 skˈuːx > sxˈuːx	/sk/ > /sx/
 STAGE 4: AFRIKAANS
-sxˈuːx > sχˈuːχ	/v, z, ɣ/ merge with /f, s, χ/
+sxˈuːx > sχˈuːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sχˈuːχ > sχˈuχ	Long high vowels shorten: /iː, uː/ > /i, u/
 sχˈuχ		Final form
 
@@ -1790,7 +1756,7 @@ STAGE 3: MIDDLE DUTCH
 sˈuːkjen > zˈuːkjen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈuːkjen > zˈuːkjən	Unstressed vowels reduce to /ə/
 STAGE 4: AFRIKAANS
-zˈuːkjən > sˈuːkjən	/v, z, ɣ/ merge with /f, s, χ/
+zˈuːkjən > sˈuːkjən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈuːkjən > sˈukjən	Long high vowels shorten: /iː, uː/ > /i, u/
 sˈukjən > sˈukj	Loss of /-ən/ suffix on verbs
 sˈukj		Final form
@@ -1823,7 +1789,7 @@ zˈono > zˈonə	Unstressed vowels reduce to /ə/
 zˈonə > zˈoːnə	Short vowels in stressed open syllables become long
 zˈoːnə > zˈoːn	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-zˈoːn > sˈoːn	/v, z, ɣ/ merge with /f, s, χ/
+zˈoːn > sˈoːn	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈoːn > sˈʊə̯n	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈʊə̯n		Final form
 
@@ -1839,29 +1805,12 @@ sˈyːr > sˈœy̯r	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /
 STAGE 3: MIDDLE DUTCH
 sˈœy̯r > zˈœy̯r	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-zˈœy̯r > sˈœy̯r	/v, z, ɣ/ merge with /f, s, χ/
+zˈœy̯r > sˈœy̯r	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈœy̯r > sˈœɪ̯r	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 sˈœɪ̯r		Final form
 
-"sweat": /swˈɑi̯tɑ̃/ <swaitą>
-	>Afrikaans: */swˈɪə̯t/ - /svˈɪə̯t/ <sweet> [-0.14]
-swˈɑi̯tɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-swˈɑi̯tɑ̃ > swˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-swˈɑi̯t > swˈei̯t	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-swˈei̯t > swˈeːt	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
-STAGE 3: MIDDLE DUTCH
-swˈeːt > sʋˈeːt	/w, v/ merged to /ʋ/
-sʋˈeːt > zʋˈeːt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-STAGE 4: AFRIKAANS
-zʋˈeːt > sʋˈeːt	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈeːt > swˈeːt	/ʋ/ > /w/
-swˈeːt > swˈɪə̯t	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-swˈɪə̯t		Final form
-
 "sword": /swˈerðɑ̃/ <swerdą>
-	>Afrikaans: */swˈɪə̯rd̥/ - /swˈɑːrd̥/ <swaard> [-0.33]
+	>Afrikaans: */svˈɪə̯rd̥/ - /svˈɑːrd̥/ <swaard> [-0.33]
 swˈerðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈerðɑ̃ > swˈerð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1873,13 +1822,13 @@ swˈerd̥ > sʋˈerd̥	/w, v/ merged to /ʋ/
 sʋˈerd̥ > zʋˈerd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zʋˈerd̥ > zʋˈeːrd̥	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: AFRIKAANS
-zʋˈeːrd̥ > sʋˈeːrd̥	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈeːrd̥ > swˈeːrd̥	/ʋ/ > /w/
-swˈeːrd̥ > swˈɪə̯rd̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-swˈɪə̯rd̥		Final form
+zʋˈeːrd̥ > sʋˈeːrd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈeːrd̥ > svˈeːrd̥	/ʋ/ > /v/
+svˈeːrd̥ > svˈɪə̯rd̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+svˈɪə̯rd̥		Final form
 
 "sister": /swˈestɛːr/ <swestēr>
-	>Afrikaans: */swˈɛstər/ - /sˈœstər/ <suster> [-0.25]
+	>Afrikaans: */svˈɛstər/ - /sˈœstər/ <suster> [-0.25]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
@@ -1888,13 +1837,13 @@ swˈestɛr > sʋˈestɛr	/w, v/ merged to /ʋ/
 sʋˈestɛr > zʋˈestɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zʋˈestɛr > zʋˈestər	Unstressed vowels reduce to /ə/
 STAGE 3: AFRIKAANS
-zʋˈestər > sʋˈestər	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈestər > swˈestər	/ʋ/ > /w/
-swˈestər > swˈɛstər	Short mid vowels laxen and lower
-swˈɛstər		Final form
+zʋˈestər > sʋˈestər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈestər > svˈestər	/ʋ/ > /v/
+svˈestər > svˈɛstər	Short mid vowels laxen and lower
+svˈɛstər		Final form
 
 "swim": /swˈimmɑnɑ̃/ <swimmaną>
-	>Afrikaans: */swˈəm/ - /svˈɛm/ <swem> [-0.4]
+	>Afrikaans: */svˈəm/ - /svˈɛm/ <swem> [-0.2]
 swˈimmɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈimmɑnɑ̃ > swˈimmɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1906,11 +1855,11 @@ zʋˈimmən > zʋˈɪmmən	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: EARLY MODERN DUTCH
 zʋˈɪmmən > zʋˈɪmən	Loss of gemination
 STAGE 4: AFRIKAANS
-zʋˈɪmən > sʋˈɪmən	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈɪmən > swˈɪmən	/ʋ/ > /w/
-swˈɪmən > swˈəmən	/ɪ/ lowered further to /ə/
-swˈəmən > swˈəm	Loss of /-ən/ suffix on verbs
-swˈəm		Final form
+zʋˈɪmən > sʋˈɪmən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈɪmən > svˈɪmən	/ʋ/ > /v/
+svˈɪmən > svˈəmən	/ɪ/ lowered further to /ə/
+svˈəmən > svˈəm	Loss of /-ən/ suffix on verbs
+svˈəm		Final form
 
 "toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
 	>Afrikaans: */tˈɪə̯/ - /tˈʊə̯n/ <toon> [-0.33]
@@ -1959,21 +1908,8 @@ STAGE 4: AFRIKAANS
 tˈeːən > tˈɪə̯n	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 tˈɪə̯n		Final form
 
-"two": /twˈɑi̯/ <twai>
-	>Afrikaans: */tvˈɪə̯/ - /twˈɪə̯/ <twee> [-0.17]
-twˈɑi̯		Etymon
-STAGE 1: OLD DUTCH
-twˈɑi̯ > twˈei̯	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-twˈei̯ > twˈeː	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
-STAGE 2: MIDDLE DUTCH
-twˈeː > tʋˈeː	/w, v/ merged to /ʋ/
-STAGE 3: AFRIKAANS
-tʋˈeː > tvˈeː	/ʋ/ > /v/
-tvˈeː > tvˈɪə̯	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-tvˈɪə̯		Final form
-
 "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>Afrikaans: */tvətˈɪə̯χv̥/ - /twˈɪntəχ/ <twintig> [-0.73]
+	>Afrikaans: */tvətˈɪə̯χv̥/ - /tvˈəntəχ/ <twintig> [-0.64]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -1989,14 +1925,14 @@ tʋətˈɪɣʋə > tʋətˈɪːɣʋə	Short vowels in stressed open syllables be
 tʋətˈɪːɣʋə > tʋətˈeːɣʋə	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
 tʋətˈeːɣʋə > tʋətˈeːɣʋ	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-tʋətˈeːɣʋ > tʋətˈeːχʋ	/v, z, ɣ/ merge with /f, s, χ/
+tʋətˈeːɣʋ > tʋətˈeːχʋ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 tʋətˈeːχʋ > tvətˈeːχv	/ʋ/ > /v/
 tvətˈeːχv > tvətˈeːχv̥	Final obstruent devoicing
 tvətˈeːχv̥ > tvətˈɪə̯χv̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 tvətˈɪə̯χv̥		Final form
 
 "twelve": /twˈɑliɸ/ <twalif>
-	>Afrikaans: */tvˈɑːɫəf/ - /twˈɑːɫf/ <twaalf> [-0.25]
+	>Afrikaans: */tvˈɑːɫəv̥/ - /tvˈɑːɫv̥/ <twaalf> [-0.11]
 twˈɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
@@ -2004,12 +1940,14 @@ STAGE 2: OLD DUTCH
 twˈɑlif > twˈɑlef	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
 twˈɑlef > tʋˈɑlef	/w, v/ merged to /ʋ/
-tʋˈɑlef > tʋˈɑləf	Unstressed vowels reduce to /ə/
-tʋˈɑləf > tʋˈɑɫəf	/l/ darkens to /ɫ/ everywhere
-tʋˈɑɫəf > tʋˈɑːɫəf	Short vowels in stressed open syllables become long
+tʋˈɑlef > tʋˈɑlev	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+tʋˈɑlev > tʋˈɑlev̥	Final obstruent devoicing
+tʋˈɑlev̥ > tʋˈɑləv̥	Unstressed vowels reduce to /ə/
+tʋˈɑləv̥ > tʋˈɑɫəv̥	/l/ darkens to /ɫ/ everywhere
+tʋˈɑɫəv̥ > tʋˈɑːɫəv̥	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-tʋˈɑːɫəf > tvˈɑːɫəf	/ʋ/ > /v/
-tvˈɑːɫəf		Final form
+tʋˈɑːɫəv̥ > tvˈɑːɫəv̥	/ʋ/ > /v/
+tvˈɑːɫəv̥		Final form
 
 "over": /ˈuβer/ <uber>
 	>Afrikaans: */ˈʊə̯vər/ - /ˈʊə̯r/ <oor> [-0.29]
@@ -2028,7 +1966,7 @@ STAGE 4: AFRIKAANS
 ˈʊə̯vər		Final form
 
 "oven": /ˈuɸnɑz/ <ufnaz>
-	>Afrikaans: */ˈʊə̯fən/ - /ˈʊə̯nt/ <oond> [-0.43]
+	>Afrikaans: */ˈʊə̯v̥ən/ - /ˈʊə̯nt/ <oond> [-0.5]
 ˈuɸnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuɸnɑz > ˈoɸnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2042,9 +1980,9 @@ STAGE 4: MIDDLE DUTCH
 ˈofən > ˈovən	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ˈovən > ˈoːvən	Short vowels in stressed open syllables become long
 STAGE 5: AFRIKAANS
-ˈoːvən > ˈoːfən	/v, z, ɣ/ merge with /f, s, χ/
-ˈoːfən > ˈʊə̯fən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-ˈʊə̯fən		Final form
+ˈoːvən > ˈoːv̥ən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+ˈoːv̥ən > ˈʊə̯v̥ən	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+ˈʊə̯v̥ən		Final form
 
 "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
 	>Afrikaans: */ˈœu̯ɫ/ - /ˈœɪ̯ɫ/ <uil> [-0.2]
@@ -2092,27 +2030,10 @@ wˈeɣ > wˈeɣ̥	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
 wˈeɣ̥ > ʋˈeɣ̥	/w, v/ merged to /ʋ/
 STAGE 4: AFRIKAANS
-ʋˈeɣ̥ > ʋˈeχ	/v, z, ɣ/ merge with /f, s, χ/
+ʋˈeɣ̥ > ʋˈeχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ʋˈeχ > vˈeχ	/ʋ/ > /v/
 vˈeχ > vˈɛχ	Short mid vowels laxen and lower
 vˈɛχ		Final form
-
-"wife": /wˈiːβɑ̃/ <wībą>
-	>Afrikaans: */vˈəɪ̯f/ - /vˈəɪ̯v̥/ <wyf> [-0.29]
-wˈiːβɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-wˈiːβ > wˈiːv	/β/ > /v/
-wˈiːv > wˈɛi̯v	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-wˈɛi̯v > wˈɛi̯v̥	Final obstruent devoicing
-STAGE 3: MIDDLE DUTCH
-wˈɛi̯v̥ > ʋˈɛi̯v̥	/w, v/ merged to /ʋ/
-STAGE 4: AFRIKAANS
-ʋˈɛi̯v̥ > ʋˈɛi̯f	/v, z, ɣ/ merge with /f, s, χ/
-ʋˈɛi̯f > vˈɛi̯f	/ʋ/ > /v/
-vˈɛi̯f > vˈəɪ̯f	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-vˈəɪ̯f		Final form
 
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
 	>Afrikaans: */vˈɔnsχ/ - /vˈɛns/ <wens> [-0.33]
@@ -2130,7 +2051,7 @@ wˈonsken > ʋˈonsken	/w, v/ merged to /ʋ/
 STAGE 4: EARLY MODERN DUTCH
 ʋˈonskən > ʋˈonsxən	/sk/ > /sx/
 STAGE 5: AFRIKAANS
-ʋˈonsxən > ʋˈonsχən	/v, z, ɣ/ merge with /f, s, χ/
+ʋˈonsxən > ʋˈonsχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ʋˈonsχən > vˈonsχən	/ʋ/ > /v/
 vˈonsχən > vˈɔnsχən	Short mid vowels laxen and lower
 vˈɔnsχən > vˈɔnsχ	Loss of /-ən/ suffix on verbs
@@ -2161,8 +2082,7 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: WEST GERMANIC
 θˈɑŋkɔnɑ̃ > θˈɑŋkɔn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: MIDDLE DUTCH
-θˈɑŋkɔn > ðˈɑŋkɔn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈɑŋkɔn > dˈɑŋkɔn	Dental fricatives /θ, ð/ merged with /d/
+θˈɑŋkɔn > dˈɑŋkɔn	Dental fricatives /θ, ð/ merged with /d/
 dˈɑŋkɔn > dˈɑŋkən	Unstressed vowels reduce to /ə/
 dˈɑŋkən > dˈɑŋən	/ŋɡ/ simplifies to /ŋ/
 STAGE 4: AFRIKAANS
@@ -2177,35 +2097,13 @@ STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
 θˈeku > θˈekʷiː	Adjectival /u/ suffix > /iː/
 STAGE 2: MIDDLE DUTCH
-θˈekʷiː > ðˈekʷiː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈekʷiː > dˈekʷiː	Dental fricatives /θ, ð/ merged with /d/
+θˈekʷiː > dˈekʷiː	Dental fricatives /θ, ð/ merged with /d/
 dˈekʷiː > dˈekʷə	Unstressed vowels reduce to /ə/
 dˈekʷə > dˈeːkʷə	Short vowels in stressed open syllables become long
 dˈeːkʷə > dˈeːkʷ	Final /ə/ is dropped
 STAGE 3: AFRIKAANS
 dˈeːkʷ > dˈɪə̯kʷ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 dˈɪə̯kʷ		Final form
-
-"thief": /θˈeu̯βɑz/ <þeubaz>
-	>Afrikaans: */dˈif/ - /dˈiv̥/ <dief> [-0.4]
-θˈeu̯βɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
-θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-θˈeu̯β > θˈeu̯v	/β/ > /v/
-θˈeu̯v > θˈio̯v	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-θˈio̯v > θˈio̯v̥	Final obstruent devoicing
-STAGE 3: MIDDLE DUTCH
-θˈio̯v̥ > ðˈio̯v̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈio̯v̥ > dˈio̯v̥	Dental fricatives /θ, ð/ merged with /d/
-dˈio̯v̥ > dˈiə̯v̥	/io̯/ > /iə̯/
-STAGE 4: EARLY MODERN DUTCH
-dˈiə̯v̥ > dˈiːv̥	/iə̯/ > /iː/
-STAGE 5: AFRIKAANS
-dˈiːv̥ > dˈiːf	/v, z, ɣ/ merge with /f, s, χ/
-dˈiːf > dˈif	Long high vowels shorten: /iː, uː/ > /i, u/
-dˈif		Final form
 
 "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
 	>Afrikaans: */dˈœɪ̯dəs/ - /dˈœɪ̯ts/ <duits> [-0.25]
@@ -2219,8 +2117,7 @@ STAGE 2: OLD DUTCH
 θˈyːdisk > θˈœy̯disk	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 θˈœy̯disk > θˈœy̯desk	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-θˈœy̯desk > ðˈœy̯desk	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈœy̯desk > dˈœy̯desk	Dental fricatives /θ, ð/ merged with /d/
+θˈœy̯desk > dˈœy̯desk	Dental fricatives /θ, ð/ merged with /d/
 dˈœy̯desk > dˈœy̯dəsk	Unstressed vowels reduce to /ə/
 STAGE 4: EARLY MODERN DUTCH
 dˈœy̯dəsk > dˈœy̯dəsx	/sk/ > /sx/
@@ -2238,8 +2135,7 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD DUTCH
 θrˈithun > θrˈithon	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-θrˈithon > ðrˈithon	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðrˈithon > drˈithon	Dental fricatives /θ, ð/ merged with /d/
+θrˈithon > drˈithon	Dental fricatives /θ, ð/ merged with /d/
 drˈithon > drˈithən	Unstressed vowels reduce to /ə/
 drˈithən > drˈɪthən	Short /i, y/ lowered to /ɪ, ʏ/
 drˈɪthən > drˈɪːthən	Short vowels in stressed open syllables become long
@@ -2256,8 +2152,7 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD DUTCH
 θrˈiː > θrˈɛi̯	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 STAGE 3: MIDDLE DUTCH
-θrˈɛi̯ > ðrˈɛi̯	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðrˈɛi̯ > drˈɛi̯	Dental fricatives /θ, ð/ merged with /d/
+θrˈɛi̯ > drˈɛi̯	Dental fricatives /θ, ð/ merged with /d/
 STAGE 4: AFRIKAANS
 drˈɛi̯ > drˈəɪ̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 drˈəɪ̯		Final form
@@ -2273,8 +2168,7 @@ STAGE 2: OLD DUTCH
 θrˈukkjen > θrˈukken	/j/ is lost following two consonants
 θrˈukken > θrˈokken	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-θrˈokken > ðrˈokken	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðrˈokken > drˈokken	Dental fricatives /θ, ð/ merged with /d/
+θrˈokken > drˈokken	Dental fricatives /θ, ð/ merged with /d/
 drˈokken > drˈokkən	Unstressed vowels reduce to /ə/
 STAGE 4: EARLY MODERN DUTCH
 drˈokkən > drˈokən	Loss of gemination
@@ -2292,8 +2186,7 @@ STAGE 2: OLD DUTCH
 θˈunni > θˈonni	Short /u/ lowered to /o/
 θˈonni > θˈonne	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-θˈonne > ðˈonne	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈonne > dˈonne	Dental fricatives /θ, ð/ merged with /d/
+θˈonne > dˈonne	Dental fricatives /θ, ð/ merged with /d/
 dˈonne > dˈonnə	Unstressed vowels reduce to /ə/
 dˈonnə > dˈonn	Final /ə/ is dropped
 STAGE 4: EARLY MODERN DUTCH
@@ -2311,8 +2204,7 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD DUTCH
 θˈunr > θˈonr	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-θˈonr > ðˈonr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈonr > dˈonr	Dental fricatives /θ, ð/ merged with /d/
+θˈonr > dˈonr	Dental fricatives /θ, ð/ merged with /d/
 STAGE 4: AFRIKAANS
 dˈonr > dˈɔnr	Short mid vowels laxen and lower
 dˈɔnr		Final form
@@ -2326,8 +2218,7 @@ STAGE 2: WEST GERMANIC
 θˈornɑz > θˈornɑ	Loss of word final /-(i)z/ suffix
 θˈornɑ > θˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: MIDDLE DUTCH
-θˈorn > ðˈorn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈorn > dˈorn	Dental fricatives /θ, ð/ merged with /d/
+θˈorn > dˈorn	Dental fricatives /θ, ð/ merged with /d/
 dˈorn > dˈoːrn	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: AFRIKAANS
 dˈoːrn > dˈʊə̯rn	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
@@ -2341,8 +2232,7 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD DUTCH
 θˈurstu > θˈorsto	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-θˈorsto > ðˈorsto	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈorsto > dˈorsto	Dental fricatives /θ, ð/ merged with /d/
+θˈorsto > dˈorsto	Dental fricatives /θ, ð/ merged with /d/
 dˈorsto > dˈorstə	Unstressed vowels reduce to /ə/
 dˈorstə > dˈorst	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
@@ -2358,18 +2248,18 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD DUTCH
 θˈursiː > θˈorsiː	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-θˈorsiː > ðˈorziː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈorziː > dˈorziː	Dental fricatives /θ, ð/ merged with /d/
+θˈorsiː > dˈorsiː	Dental fricatives /θ, ð/ merged with /d/
+dˈorsiː > dˈorziː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 dˈorziː > dˈorzə	Unstressed vowels reduce to /ə/
 dˈorzə > dˈorz	Final /ə/ is dropped
 dˈorz > dˈorz̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-dˈorz̥ > dˈors	/v, z, ɣ/ merge with /f, s, χ/
+dˈorz̥ > dˈors	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 dˈors > dˈɔrs	Short mid vowels laxen and lower
 dˈɔrs		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Afrikaans: */dˈœɪ̯snd̥/ - /dˈœɪ̯səd̥/ <duisend> [-0.11]
+	>Afrikaans: */dˈœɪ̯snd̥/ - /dˈœɪ̯sənd̥/ <duisend> [-0.1]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -2379,8 +2269,7 @@ STAGE 2: OLD DUTCH
 θˈyːsndi > θˈœy̯sndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 θˈœy̯sndi > θˈœy̯snde	Unstressed short /i/ merged with /e/
 STAGE 3: MIDDLE DUTCH
-θˈœy̯snde > ðˈœy̯snde	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈœy̯snde > dˈœy̯snde	Dental fricatives /θ, ð/ merged with /d/
+θˈœy̯snde > dˈœy̯snde	Dental fricatives /θ, ð/ merged with /d/
 dˈœy̯snde > dˈœy̯sndə	Unstressed vowels reduce to /ə/
 dˈœy̯sndə > dˈœy̯snd	Final /ə/ is dropped
 dˈœy̯snd > dˈœy̯snd̥	Final obstruent devoicing
@@ -2401,7 +2290,7 @@ kˈɑːze > kˈɑːzə	Unstressed vowels reduce to /ə/
 kˈɑːzə > kˈɑːz	Final /ə/ is dropped
 kˈɑːz > kˈɑːz̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-kˈɑːz̥ > kˈɑːs	/v, z, ɣ/ merge with /f, s, χ/
+kˈɑːz̥ > kˈɑːs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 kˈɑːs		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
@@ -2424,7 +2313,7 @@ STAGE 2: MIDDLE DUTCH
 ˈɑxtɔː > ˈɑxtə	Unstressed vowels reduce to /ə/
 ˈɑxtə > ˈɑxt	Final /ə/ is dropped
 STAGE 3: AFRIKAANS
-ˈɑxt > ˈɑχt	/v, z, ɣ/ merge with /f, s, χ/
+ˈɑxt > ˈɑχt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈɑχt > ˈaχt	Short /ɑ/ > /a/
 ˈaχt		Final form
 
@@ -2484,14 +2373,13 @@ STAGE 4: AFRIKAANS
 ˈaɫ		Final form
 
 "other": /ˈɑnθerɑz/ <anþeraz>
-	>Afrikaans: /ˈandər/ <ander> (6 changes)
+	>Afrikaans: /ˈandər/ <ander> (5 changes)
 ˈɑnθerɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑnθerɑz > ˈɑnθerɑ	Loss of word final /-z/ suffix
 ˈɑnθerɑ > ˈɑnθer	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-ˈɑnθer > ˈɑnðer	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ˈɑnðer > ˈɑnder	Dental fricatives /θ, ð/ merged with /d/
+ˈɑnθer > ˈɑnder	Dental fricatives /θ, ð/ merged with /d/
 ˈɑnder > ˈɑndər	Unstressed vowels reduce to /ə/
 STAGE 3: AFRIKAANS
 ˈɑndər > ˈandər	Short /ɑ/ > /a/
@@ -2538,7 +2426,7 @@ STAGE 2: AFRIKAANS
 ˈarm		Final form
 
 "ash": /ˈɑskɔ̃ː/ <askǭ>
-	>Afrikaans: /ˈas/ <ash> (7 changes)
+	>Afrikaans: /ˈas/ <as> (7 changes)
 ˈɑskɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑskɔ̃ː > ˈɑskɔ̃	Long vowels are shortened in unstressed syllables
@@ -2567,7 +2455,7 @@ STAGE 3: MIDDLE DUTCH
 ˈoːɣə > ˈoːɣ	Final /ə/ is dropped
 ˈoːɣ > ˈoːɣ̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-ˈoːɣ̥ > ˈoːχ	/v, z, ɣ/ merge with /f, s, χ/
+ˈoːɣ̥ > ˈoːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈoːχ > ˈʊə̯χ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 ˈʊə̯χ		Final form
 
@@ -2678,6 +2566,20 @@ STAGE 5: AFRIKAANS
 bˈɛi̯ > bˈəɪ̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 bˈəɪ̯		Final form
 
+"bind": /bˈindɑnɑ̃/ <bindaną>
+	>Afrikaans: /bˈənd̥/ <bind> (6 changes)
+bˈindɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈindɑnɑ̃ > bˈindɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+bˈindɑn > bˈindən	Unstressed vowels reduce to /ə/
+bˈindən > bˈɪndən	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 3: AFRIKAANS
+bˈɪndən > bˈəndən	/ɪ/ lowered further to /ə/
+bˈəndən > bˈənd	Loss of /-ən/ suffix on verbs
+bˈənd > bˈənd̥	Final obstruent devoicing
+bˈənd̥		Final form
+
 "bite": /bˈiːtɑnɑ̃/ <bītaną>
 	>Afrikaans: /bˈəɪ̯t/ <byt> (5 changes)
 bˈiːtɑnɑ̃		Etymon
@@ -2744,7 +2646,7 @@ dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 dˈɑɣ > dˈɑɣ̥	Final obstruent devoicing
 STAGE 3: AFRIKAANS
-dˈɑɣ̥ > dˈɑχ	/v, z, ɣ/ merge with /f, s, χ/
+dˈɑɣ̥ > dˈɑχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 dˈɑχ > dˈaχ	Short /ɑ/ > /a/
 dˈaχ		Final form
 
@@ -2764,7 +2666,7 @@ dˈoːd̥ > dˈʊə̯d̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪ�
 dˈʊə̯d̥		Final form
 
 "death": /dˈɑu̯θuz/ <dauþuz>
-	>Afrikaans: /dˈʊə̯d̥/ <dood> (10 changes)
+	>Afrikaans: /dˈʊə̯d̥/ <dood> (9 changes)
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
@@ -2773,8 +2675,7 @@ dˈɑu̯θu > dˈou̯θu	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, i
 dˈou̯θu > dˈoːθu	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 dˈoːθu > dˈoːθo	Short /u/ lowered to /o/
 STAGE 3: MIDDLE DUTCH
-dˈoːθo > dˈoːðo	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-dˈoːðo > dˈoːdo	Dental fricatives /θ, ð/ merged with /d/
+dˈoːθo > dˈoːdo	Dental fricatives /θ, ð/ merged with /d/
 dˈoːdo > dˈoːdə	Unstressed vowels reduce to /ə/
 dˈoːdə > dˈoːd	Final /ə/ is dropped
 dˈoːd > dˈoːd̥	Final obstruent devoicing
@@ -2828,7 +2729,7 @@ drˈoːɣe > drˈoːɣə	Unstressed vowels reduce to /ə/
 drˈoːɣə > drˈoːɣ	Final /ə/ is dropped
 drˈoːɣ > drˈoːɣ̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-drˈoːɣ̥ > drˈoːχ	/v, z, ɣ/ merge with /f, s, χ/
+drˈoːɣ̥ > drˈoːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 drˈoːχ > drˈʊə̯χ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 drˈʊə̯χ		Final form
 
@@ -2844,6 +2745,24 @@ drˈou̯m > drˈoːm	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: AFRIKAANS
 drˈoːm > drˈʊə̯m	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 drˈʊə̯m		Final form
+
+"drive": /drˈiːβɑnɑ̃/ <drībaną>
+	>Afrikaans: /drˈəɪ̯v̥/ <dryf> (9 changes)
+drˈiːβɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+drˈiːβɑnɑ̃ > drˈiːβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+drˈiːβɑn > drˈiːvɑn	/β/ > /v/
+drˈiːvɑn > drˈɛi̯vɑn	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+STAGE 3: MIDDLE DUTCH
+drˈɛi̯vɑn > drˈɛi̯ʋɑn	/w, v/ merged to /ʋ/
+drˈɛi̯ʋɑn > drˈɛi̯ʋən	Unstressed vowels reduce to /ə/
+STAGE 4: AFRIKAANS
+drˈɛi̯ʋən > drˈɛi̯vən	/ʋ/ > /v/
+drˈɛi̯vən > drˈəɪ̯vən	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+drˈəɪ̯vən > drˈəɪ̯v	Loss of /-ən/ suffix on verbs
+drˈəɪ̯v > drˈəɪ̯v̥	Final obstruent devoicing
+drˈəɪ̯v̥		Final form
 
 "dove": /dˈuːβɔ̃ː/ <dūbǭ>
 	>Afrikaans: /dˈœɪ̯v̥/ <duif> (11 changes)
@@ -2875,7 +2794,7 @@ dˈoxtɛːr > dˈoxtɛr	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE DUTCH
 dˈoxtɛr > dˈoxtər	Unstressed vowels reduce to /ə/
 STAGE 3: AFRIKAANS
-dˈoxtər > dˈoχtər	/v, z, ɣ/ merge with /f, s, χ/
+dˈoxtər > dˈoχtər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 dˈoχtər > dˈɔχtər	Short mid vowels laxen and lower
 dˈɔχtər		Final form
 
@@ -2905,7 +2824,7 @@ STAGE 3: AFRIKAANS
 ˈɪə̯t		Final form
 
 "father": /ɸˈɑðɛːr/ <fadēr>
-	>Afrikaans: /fˈɑːdər/ <vader> (7 changes)
+	>Afrikaans: /v̥ˈɑːdər/ <vader> (7 changes)
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -2917,11 +2836,11 @@ fˈɑdɛr > vˈɑdɛr	Voiceless fricatives become voiced syllable-initially: /f,
 vˈɑdɛr > vˈɑdər	Unstressed vowels reduce to /ə/
 vˈɑdər > vˈɑːdər	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-vˈɑːdər > fˈɑːdər	/v, z, ɣ/ merge with /f, s, χ/
-fˈɑːdər		Final form
+vˈɑːdər > v̥ˈɑːdər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈɑːdər		Final form
 
 "finger": /ɸˈiŋɡrɑz/ <fingraz>
-	>Afrikaans: /fˈəŋər/ <vinger> (9 changes)
+	>Afrikaans: /v̥ˈəŋər/ <vinger> (9 changes)
 ɸˈiŋɡrɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of word final /-(i)z/ suffix
@@ -2934,30 +2853,30 @@ fˈiŋɡər > vˈiŋɡər	Voiceless fricatives become voiced syllable-initially:
 vˈiŋɡər > vˈɪŋɡər	Short /i, y/ lowered to /ɪ, ʏ/
 vˈɪŋɡər > vˈɪŋər	/ŋɡ/ simplifies to /ŋ/
 STAGE 4: AFRIKAANS
-vˈɪŋər > fˈɪŋər	/v, z, ɣ/ merge with /f, s, χ/
-fˈɪŋər > fˈəŋər	/ɪ/ lowered further to /ə/
-fˈəŋər		Final form
+vˈɪŋər > v̥ˈɪŋər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈɪŋər > v̥ˈəŋər	/ɪ/ lowered further to /ə/
+v̥ˈəŋər		Final form
 
 "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Afrikaans: /fˈənd̥/ <vind> (11 changes)
+	>Afrikaans: /v̥ˈənd̥/ <vind> (10 changes)
 ɸˈinθɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈinθɑn > fˈinθɑn	/ɸ/ > /f/
 STAGE 2: MIDDLE DUTCH
-fˈinθɑn > vˈinðɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-vˈinðɑn > vˈindɑn	Dental fricatives /θ, ð/ merged with /d/
+fˈinθɑn > fˈindɑn	Dental fricatives /θ, ð/ merged with /d/
+fˈindɑn > vˈindɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈindɑn > vˈindən	Unstressed vowels reduce to /ə/
 vˈindən > vˈɪndən	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: AFRIKAANS
-vˈɪndən > fˈɪndən	/v, z, ɣ/ merge with /f, s, χ/
-fˈɪndən > fˈəndən	/ɪ/ lowered further to /ə/
-fˈəndən > fˈənd	Loss of /-ən/ suffix on verbs
-fˈənd > fˈənd̥	Final obstruent devoicing
-fˈənd̥		Final form
+vˈɪndən > v̥ˈɪndən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈɪndən > v̥ˈəndən	/ɪ/ lowered further to /ə/
+v̥ˈəndən > v̥ˈənd	Loss of /-ən/ suffix on verbs
+v̥ˈənd > v̥ˈənd̥	Final obstruent devoicing
+v̥ˈənd̥		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
-	>Afrikaans: /fˈəs/ <vis> (9 changes)
+	>Afrikaans: /v̥ˈəs/ <vis> (9 changes)
 ɸˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiskɑz > ɸˈiskɑ	Loss of word final /-(i)z/ suffix
@@ -2970,12 +2889,12 @@ STAGE 3: EARLY MODERN DUTCH
 vˈɪsk > vˈɪsx	/sk/ > /sx/
 STAGE 4: AFRIKAANS
 vˈɪsx > vˈɪs	Word-final /sx/ simplified to /s/
-vˈɪs > fˈɪs	/v, z, ɣ/ merge with /f, s, χ/
-fˈɪs > fˈəs	/ɪ/ lowered further to /ə/
-fˈəs		Final form
+vˈɪs > v̥ˈɪs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈɪs > v̥ˈəs	/ɪ/ lowered further to /ə/
+v̥ˈəs		Final form
 
 "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Afrikaans: /fɫˈiχ/ <vlieg> (12 changes)
+	>Afrikaans: /v̥ɫˈiχ/ <vlieg> (12 changes)
 ɸlˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2990,13 +2909,13 @@ vlˈiə̯ɣən > vɫˈiə̯ɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: EARLY MODERN DUTCH
 vɫˈiə̯ɣən > vɫˈiːɣən	/iə̯/ > /iː/
 STAGE 5: AFRIKAANS
-vɫˈiːɣən > fɫˈiːχən	/v, z, ɣ/ merge with /f, s, χ/
-fɫˈiːχən > fɫˈiχən	Long high vowels shorten: /iː, uː/ > /i, u/
-fɫˈiχən > fɫˈiχ	Loss of /-ən/ suffix on verbs
-fɫˈiχ		Final form
+vɫˈiːɣən > v̥ɫˈiːχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ɫˈiːχən > v̥ɫˈiχən	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥ɫˈiχən > v̥ɫˈiχ	Loss of /-ən/ suffix on verbs
+v̥ɫˈiχ		Final form
 
 "housefly": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
-	>Afrikaans: /fɫˈiχ/ <vlieg> (14 changes)
+	>Afrikaans: /v̥ɫˈiχ/ <vlieg> (14 changes)
 ɸlˈeu̯ɣɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸlˈeu̯ɣɔ̃ː > ɸlˈeu̯ɣɔ̃	Long vowels are shortened in unstressed syllables
@@ -3015,12 +2934,12 @@ vɫˈiə̯ɣ > vɫˈiə̯ɣ̥	Final obstruent devoicing
 STAGE 5: EARLY MODERN DUTCH
 vɫˈiə̯ɣ̥ > vɫˈiːɣ̥	/iə̯/ > /iː/
 STAGE 6: AFRIKAANS
-vɫˈiːɣ̥ > fɫˈiːχ	/v, z, ɣ/ merge with /f, s, χ/
-fɫˈiːχ > fɫˈiχ	Long high vowels shorten: /iː, uː/ > /i, u/
-fɫˈiχ		Final form
+vɫˈiːɣ̥ > v̥ɫˈiːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ɫˈiːχ > v̥ɫˈiχ	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥ɫˈiχ		Final form
 
 "fire": /ɸˈɔːr/ <fōr>
-	>Afrikaans: /fˈyːr/ <vuur> (6 changes)
+	>Afrikaans: /v̥ˈyːr/ <vuur> (6 changes)
 ɸˈɔːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːr > fˈɔːr	/ɸ/ > /f/
@@ -3031,11 +2950,11 @@ fˈuːr > fˈyːr	/uː/ > /yː/ before /r/
 STAGE 3: MIDDLE DUTCH
 fˈyːr > vˈyːr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-vˈyːr > fˈyːr	/v, z, ɣ/ merge with /f, s, χ/
-fˈyːr		Final form
+vˈyːr > v̥ˈyːr	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈyːr		Final form
 
 "foot": /ɸˈɔːts/ <fōts>
-	>Afrikaans: /fˈut/ <voet> (7 changes)
+	>Afrikaans: /v̥ˈut/ <voet> (7 changes)
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > ɸˈɔːt	Loss of word final /-(i)z/ suffix
@@ -3046,12 +2965,12 @@ fˈuo̯t > fˈuːt	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: MIDDLE DUTCH
 fˈuːt > vˈuːt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-vˈuːt > fˈuːt	/v, z, ɣ/ merge with /f, s, χ/
-fˈuːt > fˈut	Long high vowels shorten: /iː, uː/ > /i, u/
-fˈut		Final form
+vˈuːt > v̥ˈuːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈuːt > v̥ˈut	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥ˈut		Final form
 
 "woman": /ɸrˈɑwjɔ̃ː/ <frawjǭ>
-	>Afrikaans: /frˈœu̯/ <frou> (10 changes)
+	>Afrikaans: /v̥rˈœu̯/ <vrou> (10 changes)
 ɸrˈɑwjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈɑwjɔ̃ː > ɸrˈɑwjɔ̃	Long vowels are shortened in unstressed syllables
@@ -3066,12 +2985,12 @@ frˈou̯ɑ > vrˈou̯ɑ	Voiceless fricatives become voiced syllable-initially: /
 vrˈou̯ɑ > vrˈou̯ə	Unstressed vowels reduce to /ə/
 vrˈou̯ə > vrˈou̯	Final /ə/ is dropped
 STAGE 5: AFRIKAANS
-vrˈou̯ > frˈou̯	/v, z, ɣ/ merge with /f, s, χ/
-frˈou̯ > frˈœu̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-frˈœu̯		Final form
+vrˈou̯ > v̥rˈou̯	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥rˈou̯ > v̥rˈœu̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+v̥rˈœu̯		Final form
 
 "freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
-	>Afrikaans: /frˈis/ <vries> (12 changes)
+	>Afrikaans: /v̥rˈis/ <vries> (12 changes)
 ɸrˈeu̯sɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3085,13 +3004,13 @@ vrˈio̯zən > vrˈiə̯zən	/io̯/ > /iə̯/
 STAGE 4: EARLY MODERN DUTCH
 vrˈiə̯zən > vrˈiːzən	/iə̯/ > /iː/
 STAGE 5: AFRIKAANS
-vrˈiːzən > frˈiːsən	/v, z, ɣ/ merge with /f, s, χ/
-frˈiːsən > frˈisən	Long high vowels shorten: /iː, uː/ > /i, u/
-frˈisən > frˈis	Loss of /-ən/ suffix on verbs
-frˈis		Final form
+vrˈiːzən > v̥rˈiːsən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥rˈiːsən > v̥rˈisən	Long high vowels shorten: /iː, uː/ > /i, u/
+v̥rˈisən > v̥rˈis	Loss of /-ən/ suffix on verbs
+v̥rˈis		Final form
 
 "free": /ɸrˈijɑz/ <frijaz>
-	>Afrikaans: /frˈəɪ̯/ <vry> (8 changes)
+	>Afrikaans: /v̥rˈəɪ̯/ <vry> (8 changes)
 ɸrˈijɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
@@ -3103,12 +3022,12 @@ frˈiː > frˈɛi̯	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /
 STAGE 3: MIDDLE DUTCH
 frˈɛi̯ > vrˈɛi̯	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-vrˈɛi̯ > frˈɛi̯	/v, z, ɣ/ merge with /f, s, χ/
-frˈɛi̯ > frˈəɪ̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-frˈəɪ̯		Final form
+vrˈɛi̯ > v̥rˈɛi̯	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥rˈɛi̯ > v̥rˈəɪ̯	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+v̥rˈəɪ̯		Final form
 
 "fox": /ɸˈuxsɑz/ <fuhsaz>
-	>Afrikaans: /fˈɔs/ <vos> (9 changes)
+	>Afrikaans: /v̥ˈɔs/ <vos> (9 changes)
 ɸˈuxsɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3123,12 +3042,12 @@ fˈoss > vˈoss	Voiceless fricatives become voiced syllable-initially: /f, θ, s
 STAGE 5: EARLY MODERN DUTCH
 vˈoss > vˈos	Loss of gemination
 STAGE 6: AFRIKAANS
-vˈos > fˈos	/v, z, ɣ/ merge with /f, s, χ/
-fˈos > fˈɔs	Short mid vowels laxen and lower
-fˈɔs		Final form
+vˈos > v̥ˈos	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈos > v̥ˈɔs	Short mid vowels laxen and lower
+v̥ˈɔs		Final form
 
 "follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
-	>Afrikaans: /fˈɔɫχ/ <volg> (11 changes)
+	>Afrikaans: /v̥ˈɔɫχ/ <volg> (11 changes)
 ɸˈulɣɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3141,13 +3060,13 @@ fˈolɣɑn > vˈolɣɑn	Voiceless fricatives become voiced syllable-initially: /
 vˈolɣɑn > vˈolɣən	Unstressed vowels reduce to /ə/
 vˈolɣən > vˈoɫɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-vˈoɫɣən > fˈoɫχən	/v, z, ɣ/ merge with /f, s, χ/
-fˈoɫχən > fˈɔɫχən	Short mid vowels laxen and lower
-fˈɔɫχən > fˈɔɫχ	Loss of /-ən/ suffix on verbs
-fˈɔɫχ		Final form
+vˈoɫɣən > v̥ˈoɫχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈoɫχən > v̥ˈɔɫχən	Short mid vowels laxen and lower
+v̥ˈɔɫχən > v̥ˈɔɫχ	Loss of /-ən/ suffix on verbs
+v̥ˈɔɫχ		Final form
 
 "folk": /ɸˈulkɑ̃/ <fulką>
-	>Afrikaans: /fˈɔɫk/ <volk> (7 changes)
+	>Afrikaans: /v̥ˈɔɫk/ <volk> (7 changes)
 ɸˈulkɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3158,12 +3077,12 @@ STAGE 3: MIDDLE DUTCH
 fˈolk > vˈolk	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈolk > vˈoɫk	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-vˈoɫk > fˈoɫk	/v, z, ɣ/ merge with /f, s, χ/
-fˈoɫk > fˈɔɫk	Short mid vowels laxen and lower
-fˈɔɫk		Final form
+vˈoɫk > v̥ˈoɫk	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈoɫk > v̥ˈɔɫk	Short mid vowels laxen and lower
+v̥ˈɔɫk		Final form
 
 "full": /ɸˈullɑz/ <fullaz>
-	>Afrikaans: /fˈɔɫ/ <vol> (9 changes)
+	>Afrikaans: /v̥ˈɔɫ/ <vol> (9 changes)
 ɸˈullɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3177,9 +3096,9 @@ vˈoll > vˈoɫɫ	/l/ darkens to /ɫ/ everywhere
 STAGE 4: EARLY MODERN DUTCH
 vˈoɫɫ > vˈoɫ	Loss of gemination
 STAGE 5: AFRIKAANS
-vˈoɫ > fˈoɫ	/v, z, ɣ/ merge with /f, s, χ/
-fˈoɫ > fˈɔɫ	Short mid vowels laxen and lower
-fˈɔɫ		Final form
+vˈoɫ > v̥ˈoɫ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+v̥ˈoɫ > v̥ˈɔɫ	Short mid vowels laxen and lower
+v̥ˈɔɫ		Final form
 
 "go": /ɣˈɑːnɑ̃/ <gāną>
 	>Afrikaans: /χˈɑːn/ <gaan> (2 changes)
@@ -3187,14 +3106,17 @@ fˈɔɫ		Final form
 STAGE 1: WEST GERMANIC
 ɣˈɑːnɑ̃ > ɣˈɑːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: AFRIKAANS
-ɣˈɑːn > χˈɑːn	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈɑːn > χˈɑːn	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈɑːn		Final form
 
 "goose": /ɣˈɑns/ <gans>
-	>Afrikaans: /χˈans/ <gans> (2 changes)
+	>Afrikaans: /χˈans/ <gans> (5 changes)
 ɣˈɑns		Etymon
-STAGE 1: AFRIKAANS
-ɣˈɑns > χˈɑns	/v, z, ɣ/ merge with /f, s, χ/
+STAGE 1: MIDDLE DUTCH
+ɣˈɑns > ɣˈɑnz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ɣˈɑnz > ɣˈɑnz̥	Final obstruent devoicing
+STAGE 2: AFRIKAANS
+ɣˈɑnz̥ > χˈɑns	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈɑns > χˈans	Short /ɑ/ > /a/
 χˈans		Final form
 
@@ -3210,17 +3132,20 @@ STAGE 2: OLD DUTCH
 ɣˈuo̯d > ɣˈuːd	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 ɣˈuːd > ɣˈuːd̥	Final obstruent devoicing
 STAGE 3: AFRIKAANS
-ɣˈuːd̥ > χˈuːd̥	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈuːd̥ > χˈuːd̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈuːd̥ > χˈud̥	Long high vowels shorten: /iː, uː/ > /i, u/
 χˈud̥		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Afrikaans: /χrˈas/ <gras> (3 changes)
+	>Afrikaans: /χrˈas/ <gras> (6 changes)
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: AFRIKAANS
-ɣrˈɑs > χrˈɑs	/v, z, ɣ/ merge with /f, s, χ/
+STAGE 2: MIDDLE DUTCH
+ɣrˈɑs > ɣrˈɑz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ɣrˈɑz > ɣrˈɑz̥	Final obstruent devoicing
+STAGE 3: AFRIKAANS
+ɣrˈɑz̥ > χrˈɑs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χrˈɑs > χrˈas	Short /ɑ/ > /a/
 χrˈas		Final form
 
@@ -3234,7 +3159,7 @@ STAGE 2: OLD DUTCH
 ɣrˈɑu̯t > ɣrˈou̯t	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 ɣrˈou̯t > ɣrˈoːt	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: AFRIKAANS
-ɣrˈoːt > χrˈoːt	/v, z, ɣ/ merge with /f, s, χ/
+ɣrˈoːt > χrˈoːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χrˈoːt > χrˈʊə̯t	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 χrˈʊə̯t		Final form
 
@@ -3251,7 +3176,7 @@ STAGE 3: MIDDLE DUTCH
 ɣrˈuːne > ɣrˈuːnə	Unstressed vowels reduce to /ə/
 ɣrˈuːnə > ɣrˈuːn	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-ɣrˈuːn > χrˈuːn	/v, z, ɣ/ merge with /f, s, χ/
+ɣrˈuːn > χrˈuːn	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χrˈuːn > χrˈun	Long high vowels shorten: /iː, uː/ > /i, u/
 χrˈun		Final form
 
@@ -3266,7 +3191,7 @@ STAGE 2: WEST GERMANIC
 STAGE 3: OLD DUTCH
 ɣˈod > ɣˈod̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-ɣˈod̥ > χˈod̥	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈod̥ > χˈod̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈod̥ > χˈɔd̥	Short mid vowels laxen and lower
 χˈɔd̥		Final form
 
@@ -3285,7 +3210,7 @@ STAGE 4: MIDDLE DUTCH
 ɣˈou̯θ > ɣˈou̯d	Dental fricatives /θ, ð/ merged with /d/
 ɣˈou̯d > ɣˈou̯d̥	Final obstruent devoicing
 STAGE 5: AFRIKAANS
-ɣˈou̯d̥ > χˈou̯d̥	/v, z, ɣ/ merge with /f, s, χ/
+ɣˈou̯d̥ > χˈou̯d̥	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 χˈou̯d̥ > χˈœu̯d̥	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 χˈœu̯d̥		Final form
 
@@ -3305,12 +3230,12 @@ hˈɛi̯lɑɣ̥ > ɦˈɛi̯lɑɣ̥	Voiceless fricatives become voiced syllable-i
 ɦˈɛi̯lɑɣ̥ > ɦˈɛi̯ləɣ̥	Unstressed vowels reduce to /ə/
 ɦˈɛi̯ləɣ̥ > ɦˈɛi̯ɫəɣ̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-ɦˈɛi̯ɫəɣ̥ > ɦˈɛi̯ɫəχ	/v, z, ɣ/ merge with /f, s, χ/
+ɦˈɛi̯ɫəɣ̥ > ɦˈɛi̯ɫəχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɦˈɛi̯ɫəχ > ɦˈəɪ̯ɫəχ	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 ɦˈəɪ̯ɫəχ		Final form
 
 "half": /xˈɑlβɑz/ <halbaz>
-	>Afrikaans: /ɦˈaɫf/ <half> (9 changes)
+	>Afrikaans: /ɦˈaɫv̥/ <half> (8 changes)
 xˈɑlβɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑlβɑz > xˈɑlβɑ	Loss of word final /-(i)z/ suffix
@@ -3323,9 +3248,8 @@ STAGE 3: MIDDLE DUTCH
 hˈɑlv̥ > ɦˈɑlv̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈɑlv̥ > ɦˈɑɫv̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-ɦˈɑɫv̥ > ɦˈɑɫf	/v, z, ɣ/ merge with /f, s, χ/
-ɦˈɑɫf > ɦˈaɫf	Short /ɑ/ > /a/
-ɦˈaɫf		Final form
+ɦˈɑɫv̥ > ɦˈaɫv̥	Short /ɑ/ > /a/
+ɦˈaɫv̥		Final form
 
 "hand": /xˈɑnduz/ <handuz>
 	>Afrikaans: /ɦˈand̥/ <hand> (8 changes)
@@ -3358,7 +3282,7 @@ hˈɑsɔː > ɦˈɑzɔː	Voiceless fricatives become voiced syllable-initially: 
 ɦˈɑːzə > ɦˈɑːz	Final /ə/ is dropped
 ɦˈɑːz > ɦˈɑːz̥	Final obstruent devoicing
 STAGE 4: AFRIKAANS
-ɦˈɑːz̥ > ɦˈɑːs	/v, z, ɣ/ merge with /f, s, χ/
+ɦˈɑːz̥ > ɦˈɑːs	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɦˈɑːs		Final form
 
 "hate": /xˈɑtɑːnɑ̃/ <hatāną>
@@ -3390,7 +3314,7 @@ hˈou̯x > hˈoːx	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
 STAGE 3: MIDDLE DUTCH
 hˈoːx > ɦˈoːx	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-ɦˈoːx > ɦˈoːχ	/v, z, ɣ/ merge with /f, s, χ/
+ɦˈoːx > ɦˈoːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɦˈoːχ > ɦˈʊə̯χ	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 ɦˈʊə̯χ		Final form
 
@@ -3509,7 +3433,7 @@ STAGE 4: AFRIKAANS
 ɦˈɔŋər		Final form
 
 "house": /xˈuːsɑ̃/ <hūsą>
-	>Afrikaans: /ɦˈœɪ̯s/ <huis> (6 changes)
+	>Afrikaans: /ɦˈœɪ̯s/ <huis> (9 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3518,8 +3442,11 @@ STAGE 2: OLD DUTCH
 hˈuːs > hˈyːs	/uː/ > /yː/
 hˈyːs > hˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 STAGE 3: MIDDLE DUTCH
-hˈœy̯s > ɦˈœy̯s	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+hˈœy̯s > hˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+hˈœy̯z > hˈœy̯z̥	Final obstruent devoicing
+hˈœy̯z̥ > ɦˈœy̯z̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
+ɦˈœy̯z̥ > ɦˈœy̯s	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɦˈœy̯s > ɦˈœɪ̯s	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 ɦˈœɪ̯s		Final form
 
@@ -3533,13 +3460,17 @@ STAGE 2: AFRIKAANS
 ˈən		Final form
 
 "ice": /ˈiːsɑ̃/ <īsą>
-	>Afrikaans: /ˈəɪ̯s/ <ys> (3 changes)
+	>Afrikaans: /ˈəɪ̯s/ <ys> (6 changes)
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 ˈiːs > ˈɛi̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 3: AFRIKAANS
+STAGE 3: MIDDLE DUTCH
+ˈɛi̯s > ˈɛi̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ˈɛi̯z > ˈɛi̯z̥	Final obstruent devoicing
+STAGE 4: AFRIKAANS
+ˈɛi̯z̥ > ˈɛi̯s	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈɛi̯s > ˈəɪ̯s	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 ˈəɪ̯s		Final form
 
@@ -3566,6 +3497,21 @@ jˈoŋɡ̊ > jˈoŋ	/ŋɡ/ simplifies to /ŋ/
 STAGE 4: AFRIKAANS
 jˈoŋ > jˈɔŋ	Short mid vowels laxen and lower
 jˈɔŋ		Final form
+
+"calf": /kˈɑlβɑz/ <kalbaz>
+	>Afrikaans: /kˈaɫv̥/ <kalf> (6 changes)
+kˈɑlβɑz		Etymon
+STAGE 1: WEST GERMANIC
+kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
+kˈɑlβɑ > kˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+kˈɑlβ > kˈɑlv	/β/ > /v/
+kˈɑlv > kˈɑlv̥	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+kˈɑlv̥ > kˈɑɫv̥	/l/ darkens to /ɫ/ everywhere
+STAGE 4: AFRIKAANS
+kˈɑɫv̥ > kˈaɫv̥	Short /ɑ/ > /a/
+kˈaɫv̥		Final form
 
 "cold": /kˈɑldɑz/ <kaldaz>
 	>Afrikaans: /kˈœu̯d̥/ <koud> (8 changes)
@@ -3671,20 +3617,23 @@ lˈiə̯ɣən > ɫˈiə̯ɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: EARLY MODERN DUTCH
 ɫˈiə̯ɣən > ɫˈiːɣən	/iə̯/ > /iː/
 STAGE 5: AFRIKAANS
-ɫˈiːɣən > ɫˈiːχən	/v, z, ɣ/ merge with /f, s, χ/
+ɫˈiːɣən > ɫˈiːχən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɫˈiːχən > ɫˈiχən	Long high vowels shorten: /iː, uː/ > /i, u/
 ɫˈiχən > ɫˈiχ	Loss of /-ən/ suffix on verbs
 ɫˈiχ		Final form
 
 "louse": /lˈuːs/ <lūs>
-	>Afrikaans: /ɫˈœɪ̯s/ <luis> (4 changes)
+	>Afrikaans: /ɫˈœɪ̯s/ <luis> (7 changes)
 lˈuːs		Etymon
 STAGE 1: OLD DUTCH
 lˈuːs > lˈyːs	/uː/ > /yː/
 lˈyːs > lˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 STAGE 2: MIDDLE DUTCH
-lˈœy̯s > ɫˈœy̯s	/l/ darkens to /ɫ/ everywhere
+lˈœy̯s > lˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+lˈœy̯z > lˈœy̯z̥	Final obstruent devoicing
+lˈœy̯z̥ > ɫˈœy̯z̥	/l/ darkens to /ɫ/ everywhere
 STAGE 3: AFRIKAANS
+ɫˈœy̯z̥ > ɫˈœy̯s	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ɫˈœy̯s > ɫˈœɪ̯s	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 ɫˈœɪ̯s		Final form
 
@@ -3740,12 +3689,16 @@ mˈond̥ > mˈɔnd̥	Short mid vowels laxen and lower
 mˈɔnd̥		Final form
 
 "mouse": /mˈuːs/ <mūs>
-	>Afrikaans: /mˈœɪ̯s/ <muis> (3 changes)
+	>Afrikaans: /mˈœɪ̯s/ <muis> (6 changes)
 mˈuːs		Etymon
 STAGE 1: OLD DUTCH
 mˈuːs > mˈyːs	/uː/ > /yː/
 mˈyːs > mˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 2: AFRIKAANS
+STAGE 2: MIDDLE DUTCH
+mˈœy̯s > mˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+mˈœy̯z > mˈœy̯z̥	Final obstruent devoicing
+STAGE 3: AFRIKAANS
+mˈœy̯z̥ > mˈœy̯s	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 mˈœy̯s > mˈœɪ̯s	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 mˈœɪ̯s		Final form
 
@@ -3786,7 +3739,7 @@ plˈuːɣ > plˈuːɣ̥	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
 plˈuːɣ̥ > pɫˈuːɣ̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-pɫˈuːɣ̥ > pɫˈuːχ	/v, z, ɣ/ merge with /f, s, χ/
+pɫˈuːɣ̥ > pɫˈuːχ	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 pɫˈuːχ > pɫˈuχ	Long high vowels shorten: /iː, uː/ > /i, u/
 pɫˈuχ		Final form
 
@@ -3835,7 +3788,7 @@ sˈowt > sˈou̯t	/ow/ > /ou̯/
 STAGE 3: MIDDLE DUTCH
 sˈou̯t > zˈou̯t	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-zˈou̯t > sˈou̯t	/v, z, ɣ/ merge with /f, s, χ/
+zˈou̯t > sˈou̯t	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈou̯t > sˈœu̯t	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 sˈœu̯t		Final form
 
@@ -3849,7 +3802,7 @@ sˈess > zˈess	Voiceless fricatives become voiced syllable-initially: /f, θ, s
 STAGE 3: EARLY MODERN DUTCH
 zˈess > zˈes	Loss of gemination
 STAGE 4: AFRIKAANS
-zˈes > sˈes	/v, z, ɣ/ merge with /f, s, χ/
+zˈes > sˈes	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈes > sˈɛs	Short mid vowels laxen and lower
 sˈɛs		Final form
 
@@ -3867,7 +3820,7 @@ zˈio̯k > zˈiə̯k	/io̯/ > /iə̯/
 STAGE 4: EARLY MODERN DUTCH
 zˈiə̯k > zˈiːk	/iə̯/ > /iː/
 STAGE 5: AFRIKAANS
-zˈiːk > sˈiːk	/v, z, ɣ/ merge with /f, s, χ/
+zˈiːk > sˈiːk	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈiːk > sˈik	Long high vowels shorten: /iː, uː/ > /i, u/
 sˈik		Final form
 
@@ -3887,7 +3840,7 @@ zˈittən > zˈɪttən	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 4: EARLY MODERN DUTCH
 zˈɪttən > zˈɪtən	Loss of gemination
 STAGE 5: AFRIKAANS
-zˈɪtən > sˈɪtən	/v, z, ɣ/ merge with /f, s, χ/
+zˈɪtən > sˈɪtən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈɪtən > sˈətən	/ɪ/ lowered further to /ə/
 sˈətən > sˈət	Loss of /-ən/ suffix on verbs
 sˈət		Final form
@@ -3973,7 +3926,7 @@ STAGE 3: MIDDLE DUTCH
 sˈœy̯ɣɑn > zˈœy̯ɣɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈœy̯ɣɑn > zˈœy̯ɣən	Unstressed vowels reduce to /ə/
 STAGE 4: AFRIKAANS
-zˈœy̯ɣən > sˈœy̯χən	/v, z, ɣ/ merge with /f, s, χ/
+zˈœy̯ɣən > sˈœy̯χən	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈœy̯χən > sˈœɪ̯χən	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
 sˈœɪ̯χən > sˈœɪ̯χ	Loss of /-ən/ suffix on verbs
 sˈœɪ̯χ		Final form
@@ -3991,12 +3944,29 @@ sˈomɑr > zˈomɑr	Voiceless fricatives become voiced syllable-initially: /f, �
 zˈomɑr > zˈomər	Unstressed vowels reduce to /ə/
 zˈomər > zˈoːmər	Short vowels in stressed open syllables become long
 STAGE 4: AFRIKAANS
-zˈoːmər > sˈoːmər	/v, z, ɣ/ merge with /f, s, χ/
+zˈoːmər > sˈoːmər	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈoːmər > sˈʊə̯mər	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 sˈʊə̯mər		Final form
 
+"sweat": /swˈɑi̯tɑ̃/ <swaitą>
+	>Afrikaans: /svˈɪə̯t/ <sweet> (8 changes)
+swˈɑi̯tɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+swˈɑi̯tɑ̃ > swˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+swˈɑi̯t > swˈei̯t	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+swˈei̯t > swˈeːt	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
+STAGE 3: MIDDLE DUTCH
+swˈeːt > sʋˈeːt	/w, v/ merged to /ʋ/
+sʋˈeːt > zʋˈeːt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+STAGE 4: AFRIKAANS
+zʋˈeːt > sʋˈeːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈeːt > svˈeːt	/ʋ/ > /v/
+svˈeːt > svˈɪə̯t	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+svˈɪə̯t		Final form
+
 "black": /swˈɑrtɑz/ <swartaz>
-	>Afrikaans: /swˈart/ <swart> (7 changes)
+	>Afrikaans: /svˈart/ <swart> (7 changes)
 swˈɑrtɑz		Etymon
 STAGE 1: WEST GERMANIC
 swˈɑrtɑz > swˈɑrtɑ	Loss of word final /-z/ suffix
@@ -4005,13 +3975,13 @@ STAGE 2: MIDDLE DUTCH
 swˈɑrt > sʋˈɑrt	/w, v/ merged to /ʋ/
 sʋˈɑrt > zʋˈɑrt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 3: AFRIKAANS
-zʋˈɑrt > sʋˈɑrt	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈɑrt > swˈɑrt	/ʋ/ > /w/
-swˈɑrt > swˈart	Short /ɑ/ > /a/
-swˈart		Final form
+zʋˈɑrt > sʋˈɑrt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈɑrt > svˈɑrt	/ʋ/ > /v/
+svˈɑrt > svˈart	Short /ɑ/ > /a/
+svˈart		Final form
 
 "swine": /swˈiːnɑ̃/ <swīną>
-	>Afrikaans: /swˈəɪ̯n/ <swyn> (7 changes)
+	>Afrikaans: /svˈəɪ̯n/ <swyn> (7 changes)
 swˈiːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈiːnɑ̃ > swˈiːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -4021,10 +3991,10 @@ STAGE 3: MIDDLE DUTCH
 swˈɛi̯n > sʋˈɛi̯n	/w, v/ merged to /ʋ/
 sʋˈɛi̯n > zʋˈɛi̯n	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: AFRIKAANS
-zʋˈɛi̯n > sʋˈɛi̯n	/v, z, ɣ/ merge with /f, s, χ/
-sʋˈɛi̯n > swˈɛi̯n	/ʋ/ > /w/
-swˈɛi̯n > swˈəɪ̯n	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
-swˈəɪ̯n		Final form
+zʋˈɛi̯n > sʋˈɛi̯n	/v, z, ɣ/ are devoiced to /v̥, s, χ/
+sʋˈɛi̯n > svˈɛi̯n	/ʋ/ > /v/
+svˈɛi̯n > svˈəɪ̯n	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+svˈəɪ̯n		Final form
 
 "sweet": /swˈɔːtuz/ <swōtuz>
 	>Afrikaans: /sˈut/ <soet> (10 changes)
@@ -4041,7 +4011,7 @@ sˈuːtiː > zˈuːtiː	Voiceless fricatives become voiced syllable-initially: /
 zˈuːtiː > zˈuːtə	Unstressed vowels reduce to /ə/
 zˈuːtə > zˈuːt	Final /ə/ is dropped
 STAGE 4: AFRIKAANS
-zˈuːt > sˈuːt	/v, z, ɣ/ merge with /f, s, χ/
+zˈuːt > sˈuːt	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 sˈuːt > sˈut	Long high vowels shorten: /iː, uː/ > /i, u/
 sˈut		Final form
 
@@ -4108,6 +4078,19 @@ STAGE 5: AFRIKAANS
 tˈoŋ > tˈɔŋ	Short mid vowels laxen and lower
 tˈɔŋ		Final form
 
+"two": /twˈɑi̯/ <twai>
+	>Afrikaans: /tvˈɪə̯/ <twee> (5 changes)
+twˈɑi̯		Etymon
+STAGE 1: OLD DUTCH
+twˈɑi̯ > twˈei̯	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+twˈei̯ > twˈeː	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
+STAGE 2: MIDDLE DUTCH
+twˈeː > tʋˈeː	/w, v/ merged to /ʋ/
+STAGE 3: AFRIKAANS
+tʋˈeː > tvˈeː	/ʋ/ > /v/
+tvˈeː > tvˈɪə̯	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
+tvˈɪə̯		Final form
+
 "under": /ˈunder/ <under>
 	>Afrikaans: /ˈɔndər/ <onder> (3 changes)
 ˈunder		Etymon
@@ -4120,11 +4103,15 @@ STAGE 3: AFRIKAANS
 ˈɔndər		Final form
 
 "us": /ˈuns/ <uns>
-	>Afrikaans: /ˈɔns/ <ons> (2 changes)
+	>Afrikaans: /ˈɔns/ <ons> (5 changes)
 ˈuns		Etymon
 STAGE 1: OLD DUTCH
 ˈuns > ˈons	Short /u/ lowered to /o/
-STAGE 2: AFRIKAANS
+STAGE 2: MIDDLE DUTCH
+ˈons > ˈonz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ˈonz > ˈonz̥	Final obstruent devoicing
+STAGE 3: AFRIKAANS
+ˈonz̥ > ˈons	/v, z, ɣ/ are devoiced to /v̥, s, χ/
 ˈons > ˈɔns	Short mid vowels laxen and lower
 ˈɔns		Final form
 
@@ -4190,6 +4177,22 @@ STAGE 5: AFRIKAANS
 ʋˈɑːpən > vˈɑːpən	/ʋ/ > /v/
 vˈɑːpən		Final form
 
+"wife": /wˈiːβɑ̃/ <wībą>
+	>Afrikaans: /vˈəɪ̯v̥/ <wyf> (7 changes)
+wˈiːβɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+wˈiːβ > wˈiːv	/β/ > /v/
+wˈiːv > wˈɛi̯v	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+wˈɛi̯v > wˈɛi̯v̥	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+wˈɛi̯v̥ > ʋˈɛi̯v̥	/w, v/ merged to /ʋ/
+STAGE 4: AFRIKAANS
+ʋˈɛi̯v̥ > vˈɛi̯v̥	/ʋ/ > /v/
+vˈɛi̯v̥ > vˈəɪ̯v̥	Afrikaans diphthong shifts: /œy̯, ou̯, ɛi̯/ > /œɪ̯, œu̯, əɪ̯/
+vˈəɪ̯v̥		Final form
+
 "week": /wˈikɔ̃ː/ <wikǭ>
 	>Afrikaans: /vˈɪə̯k/ <week> (10 changes)
 wˈikɔ̃ː		Etymon
@@ -4210,7 +4213,7 @@ vˈeːk > vˈɪə̯k	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 vˈɪə̯k		Final form
 
 "wild": /wˈilθijɑz/ <wilþijaz>
-	>Afrikaans: /vˈəɫd̥/ <wild> (13 changes)
+	>Afrikaans: /vˈəɫd̥/ <wild> (12 changes)
 wˈilθijɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈilθijɑz > wˈilθijɑ	Loss of word final /-z/ suffix
@@ -4218,8 +4221,7 @@ wˈilθijɑ > wˈilθij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈilθij > wˈilθiː	/ij/ > /iː~j/
 STAGE 2: MIDDLE DUTCH
 wˈilθiː > ʋˈilθiː	/w, v/ merged to /ʋ/
-ʋˈilθiː > ʋˈilðiː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ʋˈilðiː > ʋˈildiː	Dental fricatives /θ, ð/ merged with /d/
+ʋˈilθiː > ʋˈildiː	Dental fricatives /θ, ð/ merged with /d/
 ʋˈildiː > ʋˈildə	Unstressed vowels reduce to /ə/
 ʋˈildə > ʋˈiɫdə	/l/ darkens to /ɫ/ everywhere
 ʋˈiɫdə > ʋˈɪɫdə	Short /i, y/ lowered to /ɪ, ʏ/
@@ -4296,7 +4298,7 @@ vˈɪə̯tən > vˈɪə̯t	Loss of /-ən/ suffix on verbs
 vˈɪə̯t		Final form
 
 "wolf": /wˈulɸɑz/ <wulfaz>
-	>Afrikaans: /vˈɔɫf/ <wolf> (8 changes)
+	>Afrikaans: /vˈɔɫv̥/ <wolf> (10 changes)
 wˈulɸɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈulɸɑz > wˈolɸɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -4306,11 +4308,13 @@ wˈolɸɑ > wˈolɸ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈolɸ > wˈolf	/ɸ/ > /f/
 STAGE 3: MIDDLE DUTCH
 wˈolf > ʋˈolf	/w, v/ merged to /ʋ/
-ʋˈolf > ʋˈoɫf	/l/ darkens to /ɫ/ everywhere
+ʋˈolf > ʋˈolv	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ʋˈolv > ʋˈolv̥	Final obstruent devoicing
+ʋˈolv̥ > ʋˈoɫv̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: AFRIKAANS
-ʋˈoɫf > vˈoɫf	/ʋ/ > /v/
-vˈoɫf > vˈɔɫf	Short mid vowels laxen and lower
-vˈɔɫf		Final form
+ʋˈoɫv̥ > vˈoɫv̥	/ʋ/ > /v/
+vˈoɫv̥ > vˈɔɫv̥	Short mid vowels laxen and lower
+vˈɔɫv̥		Final form
 
 "wool": /wˈullɔː/ <wullō>
 	>Afrikaans: /vˈɔɫ/ <wol> (9 changes)
@@ -4363,16 +4367,34 @@ STAGE 5: AFRIKAANS
 vˈoːrd̥ > vˈʊə̯rd̥	Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
 vˈʊə̯rd̥		Final form
 
+"thief": /θˈeu̯βɑz/ <þeubaz>
+	>Afrikaans: /dˈiv̥/ <dief> (9 changes)
+θˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
+θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD DUTCH
+θˈeu̯β > θˈeu̯v	/β/ > /v/
+θˈeu̯v > θˈio̯v	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+θˈio̯v > θˈio̯v̥	Final obstruent devoicing
+STAGE 3: MIDDLE DUTCH
+θˈio̯v̥ > dˈio̯v̥	Dental fricatives /θ, ð/ merged with /d/
+dˈio̯v̥ > dˈiə̯v̥	/io̯/ > /iə̯/
+STAGE 4: EARLY MODERN DUTCH
+dˈiə̯v̥ > dˈiːv̥	/iə̯/ > /iː/
+STAGE 5: AFRIKAANS
+dˈiːv̥ > dˈiv̥	Long high vowels shorten: /iː, uː/ > /i, u/
+dˈiv̥		Final form
+
 "thing": /θˈiŋɡɑ̃/ <þingą>
-	>Afrikaans: /dˈəŋ/ <ding> (7 changes)
+	>Afrikaans: /dˈəŋ/ <ding> (6 changes)
 θˈiŋɡɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 θˈiŋɡ > θˈiŋɡ̊	Final obstruent devoicing
 STAGE 3: MIDDLE DUTCH
-θˈiŋɡ̊ > ðˈiŋɡ̊	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈiŋɡ̊ > dˈiŋɡ̊	Dental fricatives /θ, ð/ merged with /d/
+θˈiŋɡ̊ > dˈiŋɡ̊	Dental fricatives /θ, ð/ merged with /d/
 dˈiŋɡ̊ > dˈɪŋɡ̊	Short /i, y/ lowered to /ɪ, ʏ/
 dˈɪŋɡ̊ > dˈɪŋ	/ŋɡ/ simplifies to /ŋ/
 STAGE 4: AFRIKAANS
@@ -4380,7 +4402,7 @@ dˈɪŋ > dˈəŋ	/ɪ/ lowered further to /ə/
 dˈəŋ		Final form
 
 "thumb": /θˈuːmɔːː/ <þūmô>
-	>Afrikaans: /dˈœɪ̯m/ <duim> (8 changes)
+	>Afrikaans: /dˈœɪ̯m/ <duim> (7 changes)
 θˈuːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
@@ -4388,8 +4410,7 @@ STAGE 2: OLD DUTCH
 θˈuːmɔː > θˈyːmɔː	/uː/ > /yː/
 θˈyːmɔː > θˈœy̯mɔː	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 STAGE 3: MIDDLE DUTCH
-θˈœy̯mɔː > ðˈœy̯mɔː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ðˈœy̯mɔː > dˈœy̯mɔː	Dental fricatives /θ, ð/ merged with /d/
+θˈœy̯mɔː > dˈœy̯mɔː	Dental fricatives /θ, ð/ merged with /d/
 dˈœy̯mɔː > dˈœy̯mə	Unstressed vowels reduce to /ə/
 dˈœy̯mə > dˈœy̯m	Final /ə/ is dropped
 STAGE 4: AFRIKAANS

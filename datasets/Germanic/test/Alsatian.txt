@@ -1,13 +1,13 @@
-Alsatian: 29.4% [65/221]
-Average 6.5 innovations
-Average similarity of predicted forms to etyma: 74.13%
+Alsatian: 27.1% [60/221]
+Average 6.8 innovations
+Average similarity of predicted forms to etyma: 72.89%
 
 Alsatian phones: 24 consonants, 27 vowels
-Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, v, w, x, ŋ, ɡ̊, ʁ, ʃ, ʋ, ʦ
+Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, p͡f, s, t, w, x, z̥, ŋ, ɡ̊, ʁ, ʃ, ʋ, ʦ
 Vowels: e, eː, i, ə, ˈai̯, ˈaː, ˈe, ˈei̯, ˈeː, ˈi, ˈiː, ˈo, ˈoː, ˈu, ˈyː, ˈæ, ˈæː, ˈø, ˈøi̯, ˈøː, ˈœ, ˈɒ, ˈɒː, ˈɔi̯, ˈəi̯, ˈɛ, ˈʊː
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Alsatian: */kˈɛːs/ - /kʰˈæːs/ <Käs> [-0.33]
+	>Alsatian: */kˈɛːs/ - /kʰˈæːz̥/ <Käs> [-0.57]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
@@ -851,6 +851,16 @@ STAGE 4: ALSATIAN
 ɡ̊ˈɒː > ɡ̊ˈoː	/ɒː/ > /oː/
 ɡ̊ˈoː		Final form
 
+"goose": /ɣˈɑns/ <gans>
+	>Alsatian: */ɡ̊ˈɒns/ - /ɡ̊ˈɒnz̥/ <Gàns> [-0.29]
+ɣˈɑns		Etymon
+STAGE 1: OLD HIGH GERMAN
+ɣˈɑns > ɡˈɑns	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈɑns > ɡ̊ˈɑns	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 2: UPPER GERMAN
+ɡ̊ˈɑns > ɡ̊ˈɒns	/ɑ/ > /ɒ/
+ɡ̊ˈɒns		Final form
+
 "give": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Alsatian: */ɡ̊ˈeːb̥ə/ - /ɡ̊ˈæn/ <gänn> [-0.62]
 ɣˈeβɑnɑ̃		Etymon
@@ -897,7 +907,7 @@ STAGE 3: ALEMANNIC
 ɡ̊ˈuə̯t		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Alsatian: */ɡ̊ʁˈoːs/ - /ɡ̊ʁˈɒːs/ <Gràs> [-0.14]
+	>Alsatian: */ɡ̊ʁˈoːs/ - /ɡ̊ʁˈɒːz̥/ <Gràs> [-0.38]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1132,6 +1142,16 @@ STAGE 4: ALSATIAN
 hˈuŋɡ̊ər > hˈuŋɡ̊əʁ	/r/ > /ʁ/
 hˈuŋɡ̊əʁ		Final form
 
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Alsatian: */hˈyːs/ - /hˈyːz̥/ <Hüs> [-0.33]
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: ALSATIAN
+hˈuːs > hˈyːs	/uː/ > /yː/
+hˈyːs		Final form
+
 "whale": /xʷˈɑlɑz/ <hwalaz>
 	>Alsatian: */ʋˈoːl/ - /ʋˈɒːl/ <Wàl> [-0.2]
 xʷˈɑlɑz		Etymon
@@ -1362,7 +1382,7 @@ lˈeu̯xt > lˈio̯xt	/eu̯~ew/ > /io̯/ when not umlauted
 lˈio̯xt		Final form
 
 "liver": /lˈiβrɔː/ <librō>
-	>Alsatian: */lˈiːb̥əʁ/ - /lˈævəʁ/ <Läwwer> [-0.5]
+	>Alsatian: */lˈiːb̥əʁ/ - /lˈæʋəʁ/ <Läwwer> [-0.5]
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
@@ -1406,6 +1426,13 @@ lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 lˈĩːxt > lˈiːxt	Loss of nasal vowels
 lˈiːxt		Final form
+
+"louse": /lˈuːs/ <lūs>
+	>Alsatian: */lˈyːs/ - /lˈyːz̥/ <Lüüs> [-0.33]
+lˈuːs		Etymon
+STAGE 1: ALSATIAN
+lˈuːs > lˈyːs	/uː/ > /yː/
+lˈyːs		Final form
 
 "person": /mˈɑnniskɑz/ <manniskaz>
 	>Alsatian: */mˈɛnʃ/ - /mˈenʃ/ <Mensch> [-0.2]
@@ -1528,8 +1555,15 @@ STAGE 5: UPPER GERMAN
 mˈyɡ̊ɡ̊ə > mˈyɡ̊ɡ̊	Loss of final schwa
 mˈyɡ̊ɡ̊		Final form
 
+"mouse": /mˈuːs/ <mūs>
+	>Alsatian: */mˈyːs/ - /mˈyːz̥/ <Müs> [-0.33]
+mˈuːs		Etymon
+STAGE 1: ALSATIAN
+mˈuːs > mˈyːs	/uː/ > /yː/
+mˈyːs		Final form
+
 "mice": /mˈuːsiz/ <mūsiz>
-	>Alsatian: */mˈyːs/ - /mˈiːs/ <Miis> [-0.2]
+	>Alsatian: */mˈyːs/ - /mˈiːz̥/ <Miis> [-0.5]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
@@ -1544,7 +1578,7 @@ mˈyːsə > mˈyːs	Loss of final schwa
 mˈyːs		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
-	>Alsatian: */nˈoːɡ̊l̩/ - /nˈaːvl̩/ <Naawel> [-0.38]
+	>Alsatian: */nˈoːɡ̊l̩/ - /nˈaːʋl̩/ <Naawel> [-0.38]
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-(i)z/ suffix
@@ -1587,7 +1621,7 @@ nˈɒːm > nˈoːm	/ɒː/ > /oː/
 nˈoːm		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Alsatian: */nˈoːs/ - /nˈɒːs/ <Nàs> [-0.2]
+	>Alsatian: */nˈoːs/ - /nˈɒːz̥/ <Nàs> [-0.5]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -1660,7 +1694,7 @@ rˈeːɡ̊n̩ > ʁˈeːɡ̊n̩	/r/ > /ʁ/
 ʁˈeːɡ̊n̩		Final form
 
 "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>Alsatian: */sˈɛːɡ̊ə/ - /sˈaːvə/ <saawe> [-0.43]
+	>Alsatian: */sˈɛːɡ̊ə/ - /sˈaːʋə/ <saawe> [-0.43]
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1698,7 +1732,7 @@ zˈeːəl > sˈeːəl	Loss of voicing distinction on stops
 sˈeːəl		Final form
 
 "seven": /sˈeβun/ <sebun>
-	>Alsatian: */sˈeːb̥ən/ - /sˈivə/ <siwwe> [-0.62]
+	>Alsatian: */sˈeːb̥ən/ - /sˈiʋə/ <siwwe> [-0.62]
 sˈeβun		Etymon
 STAGE 1: OLD HIGH GERMAN
 sˈeβun > sˈebun	/β, ɣ/ > /b, ɡ/ in all positions
@@ -2122,6 +2156,11 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ˈofn > ˈofn̩	Syllabification of nasals and /l/
 ˈofn̩ > ˈoːfn̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 ˈoːfn̩		Final form
+
+"us": /ˈuns/ <uns>
+	>Alsatian: */ˈuns/ - /ˈunz̥/ <uns> [-0.4]
+ˈuns		Etymon
+ˈuns		Final form
 
 "up": /ˈupp/ <upp>
 	>Alsatian: */ˈup͡f/ - /ˈuf/ <uf> [-0.4]
@@ -2684,16 +2723,6 @@ STAGE 3: ALSATIAN
 fˈoll > fˈol	Loss of gemination
 fˈol		Final form
 
-"goose": /ɣˈɑns/ <gans>
-	>Alsatian: /ɡ̊ˈɒns/ <Gàns> (3 changes)
-ɣˈɑns		Etymon
-STAGE 1: OLD HIGH GERMAN
-ɣˈɑns > ɡˈɑns	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈɑns > ɡ̊ˈɑns	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 2: UPPER GERMAN
-ɡ̊ˈɑns > ɡ̊ˈɒns	/ɑ/ > /ɒ/
-ɡ̊ˈɒns		Final form
-
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>Alsatian: /ɡ̊ʁˈoːs/ <gross> (9 changes)
 ɣrˈɑu̯tɑz		Etymon
@@ -2876,16 +2905,6 @@ STAGE 3: ALSATIAN
 hˈorn > hˈoʁn	/r/ > /ʁ/
 hˈoʁn		Final form
 
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Alsatian: /hˈyːs/ <Hüs> (3 changes)
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: ALSATIAN
-hˈuːs > hˈyːs	/uː/ > /yː/
-hˈyːs		Final form
-
 "what": /xʷˈɑt/ <hwat>
 	>Alsatian: /ʋˈɒs/ <wàs> (7 changes)
 xʷˈɑt		Etymon
@@ -2949,13 +2968,6 @@ lˈɑnd > lˈɒnd	/ɑ/ > /ɒ/
 lˈɒnd > lˈɒnd̥	Loss of voicing distinction on stops
 lˈɒnd̥		Final form
 
-"louse": /lˈuːs/ <lūs>
-	>Alsatian: /lˈyːs/ <Lüüs> (1 changes)
-lˈuːs		Etymon
-STAGE 1: ALSATIAN
-lˈuːs > lˈyːs	/uː/ > /yː/
-lˈyːs		Final form
-
 "man": /mˈɑnn/ <mann->
 	>Alsatian: /mˈɒn/ <Mànn> (2 changes)
 mˈɑnn		Etymon
@@ -2973,13 +2985,6 @@ mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: ALSATIAN
 mˈuːl > mˈyːl	/uː/ > /yː/
 mˈyːl		Final form
-
-"mouse": /mˈuːs/ <mūs>
-	>Alsatian: /mˈyːs/ <Müs> (1 changes)
-mˈuːs		Etymon
-STAGE 1: ALSATIAN
-mˈuːs > mˈyːs	/uː/ > /yː/
-mˈyːs		Final form
 
 "needle": /nˈɛːθlɔː/ <nēþlō>
 	>Alsatian: /nˈoːd̥l̩/ <Nodel> (10 changes)
@@ -3161,11 +3166,6 @@ STAGE 2: MIDDLE HIGH GERMAN
 STAGE 3: ALSATIAN
 ˈuntər > ˈuntəʁ	/r/ > /ʁ/
 ˈuntəʁ		Final form
-
-"us": /ˈuns/ <uns>
-	>Alsatian: /ˈuns/ <uns> (0 changes)
-ˈuns		Etymon
-ˈuns		Final form
 
 "out": /ˈuːt/ <ūt>
 	>Alsatian: /ˈyːs/ <üs> (4 changes)

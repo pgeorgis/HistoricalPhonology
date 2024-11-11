@@ -1,10 +1,10 @@
 Faroese: 20.8% [57/274]
-Average 7.3 innovations
-Average similarity of predicted forms to etyma: 70.33%
+Average 7.2 innovations
+Average similarity of predicted forms to etyma: 70.1%
 
-Faroese phones: 36 consonants, 27 vowels
-Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, n̩, p, pʰ, r, s, t, tʰ, v, v̥, w, ŋ, ɡ̊, ɲ, ɹ, ʃ, ʈ, ʎ, ʤ̊, ʧ, ʧʰ, ʰk, ʰp, ʰt, ʰʧ
-Vowels: a, ɑ, ɛ, ɪ, ʊ, ˈa, ˈai̯, ˈaːi̯, ˈeə̯, ˈeː, ˈiː, ˈoː, ˈuː, ˈøː, ˈœ, ˈɔ, ˈɔːi̯, ˈɔːu̯, ˈɔ̯aː, ˈɛ, ˈɛːa̯, ˈɛːi̯, ˈɪ, ˈʉːu̯, ˈʊ, ˈʊ̯iː, ˈʏ
+Faroese phones: 38 consonants, 24 vowels
+Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̥, m, n, n̥, n̩, p, pʰ, r, s, t, tʰ, t͡l̥, t͡n̥, v, v̥, w, ŋ, ɡ̊, ɲ, ɹ, ʃ, ʈ, ʤ̊, ʧ, ʧʰ, ʰk, ʰp, ʰt, ʰt͡n̥, ʰʧ
+Vowels: a, ɪ, ʊ, ˈa, ˈai̯, ˈaːi̯, ˈeː, ˈiː, ˈoː, ˈuː, ˈøː, ˈœ, ˈɔ, ˈɔːi̯, ˈɔːu̯, ˈɔ̯aː, ˈɛ, ˈɛːa̯, ˈɛːi̯, ˈɪ, ˈʉːu̯, ˈʊ, ˈʊ̯iː, ˈʏ
 
 "edge": /ˈɑɣjɔː/ <agjō>
 	>Faroese: */ˈøɡ̊ɡ̊/ - /ˈɛɡ̊ɡ̊/ <egg> [-0.17]
@@ -24,7 +24,7 @@ STAGE 5: FAROESE
 ˈøɡ̊ɡ̊		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
-	>Faroese: */ˈaʰtta/ - /ˈɔʰtta/ <átta> [-0.17]
+	>Faroese: */ˈaʰta/ - /ˈɔʰta/ <átta> [-0.2]
 ˈɑxtɔːu̯		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
@@ -35,9 +35,11 @@ STAGE 2: PROTO-NORSE
 ˈɑttɔː > ˈɑttɑ	Final long /ɔː/ becomes /ɑ/
 STAGE 3: OLD WEST NORSE
 ˈɑttɑ > ˈɑʰttɑ	Geminate voiceless stops develop preaspiration
-STAGE 4: FAROESE
-ˈɑʰttɑ > ˈaʰtta	Short high and mid vowels laxen and/or centralize
-ˈaʰtta		Final form
+STAGE 4: INSULAR WEST NORSE
+ˈɑʰttɑ > ˈɑʰtɑ	Loss of gemination in preaspirated plosives
+STAGE 5: FAROESE
+ˈɑʰtɑ > ˈaʰta	Short high and mid vowels laxen and/or centralize
+ˈaʰta		Final form
 
 "oak": /ˈɑi̯ks/ <aiks>
 	>Faroese: */ˈɛːi̯k/ - /ˈai̯k/ <eik> [-0.33]
@@ -71,7 +73,7 @@ STAGE 5: FAROESE
 ˈɛi̯ld̥ʊɹ		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Faroese: */ˈɛi̯nlf/ - /ˈɛtl̥ɪvʊ/ <ellivu> [-0.75]
+	>Faroese: */ˈɛi̯nlf/ - /ˈɛt͡l̥ɪvʊ/ <ellivu> [-0.78]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: PROTO-NORSE
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ, β/ > /f, v/
@@ -84,7 +86,7 @@ STAGE 3: OLD WEST NORSE
 ˈɛi̯nlf		Final form
 
 "one": /ˈɑi̯nɑz/ <ainaz>
-	>Faroese: */ˈɛi̯tn̥/ - /ˈai̯n/ <ein> [-0.43]
+	>Faroese: */ˈɛi̯t͡n̥/ - /ˈai̯n/ <ein> [-0.5]
 ˈɑi̯nɑz		Etymon
 STAGE 1: PROTO-NORSE
 ˈɑi̯nɑz > ˈɑi̯nɑʀ	/z/ > /ʀ/
@@ -94,10 +96,8 @@ STAGE 3: OLD WEST NORSE
 ˈɛi̯nɑʀ > ˈɛi̯nʀ	Most short unstressed vowels are lost
 ˈɛi̯nʀ > ˈɛi̯nn	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 STAGE 4: INSULAR WEST NORSE
-ˈɛi̯nn > ˈɛi̯tn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
-STAGE 5: FAROESE
-ˈɛi̯tn > ˈɛi̯tn̥	Sonorants devoice adjacent to a voiceless plosive
-ˈɛi̯tn̥		Final form
+ˈɛi̯nn > ˈɛi̯t͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
+ˈɛi̯t͡n̥		Final form
 
 "other": /ˈɑnθerɑz/ <anþeraz>
 	>Faroese: */ˈand̥jaɹʊɹ/ - /ˈannaɹ/ <annar> [-0.5]
@@ -216,7 +216,7 @@ b̥ˈɛːa̯tuɹ > b̥ˈɛːa̯tʊɹ	Short high and mid vowels laxen and/or cent
 b̥ˈɛːa̯tʊɹ		Final form
 
 "better": /bˈɑtizɔːː/ <batizô>
-	>Faroese: */b̥ˈɛʰtɹa/ - /b̥ˈeə̯ʰtɹɪ/ <betri> [-0.4]
+	>Faroese: */b̥ˈɛʰtɹa/ - /b̥ˈeːʰtɹɪ/ <betri> [-0.33]
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -251,7 +251,7 @@ b̥ˈɛːrj > b̥ˈɛːɹj	/r/ > /ɹ/
 b̥ˈɛːɹj		Final form
 
 "bear": /bˈerɔːː/ <berô>
-	>Faroese: */b̥jˈɛːa̯ɹa/ - /b̥jˈœtn̥/ <bjørn> [-0.6]
+	>Faroese: */b̥jˈɛːa̯ɹa/ - /b̥jˈœt͡n̥/ <bjørn> [-0.6]
 bˈerɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈerɔːː > bˈerɔː	Long vowels are shortened in unstressed syllables
@@ -536,7 +536,7 @@ d̥ɹˈøːi̯mɑ > d̥ɹˈøːi̯ma	Short high and mid vowels laxen and/or cent
 d̥ɹˈøːi̯ma		Final form
 
 "drink": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>Faroese: */d̥ɹˈɪʧʧa/ - /d̥ɹˈɛʰkka/ <drekka> [-0.44]
+	>Faroese: */d̥ɹˈɪʧʧa/ - /d̥ɹˈɛʰka/ <drekka> [-0.38]
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-(j)ɑ̃/ suffix
@@ -567,7 +567,7 @@ d̥ˈuːvɑ > d̥ˈuːva	Short high and mid vowels laxen and/or centralize
 d̥ˈuːva		Final form
 
 "daughter": /dˈuxtɛːr/ <duhtēr>
-	>Faroese: */d̥ˈɔʰttʊɹ/ - /d̥ˈœʰttɪɹ/ <dóttir> [-0.22]
+	>Faroese: */d̥ˈɔʰtʊɹ/ - /d̥ˈœʰtɪɹ/ <dóttir> [-0.25]
 dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -582,11 +582,12 @@ dˈottir > dˈottr	Most short unstressed vowels are lost
 dˈottr > dˈoʰttr	Geminate voiceless stops develop preaspiration
 STAGE 5: INSULAR WEST NORSE
 dˈoʰttr > dˈoʰttur	/u/ is inserted between a consonant and word-final /r/
+dˈoʰttur > dˈoʰtur	Loss of gemination in preaspirated plosives
 STAGE 6: FAROESE
-dˈoʰttur > d̥ˈoʰttur	Voicing distinction lost on stops and affricates
-d̥ˈoʰttur > d̥ˈoʰttuɹ	/r/ > /ɹ/
-d̥ˈoʰttuɹ > d̥ˈɔʰttʊɹ	Short high and mid vowels laxen and/or centralize
-d̥ˈɔʰttʊɹ		Final form
+dˈoʰtur > d̥ˈoʰtur	Voicing distinction lost on stops and affricates
+d̥ˈoʰtur > d̥ˈoʰtuɹ	/r/ > /ɹ/
+d̥ˈoʰtuɹ > d̥ˈɔʰtʊɹ	Short high and mid vowels laxen and/or centralize
+d̥ˈɔʰtʊɹ		Final form
 
 "dwarf": /dwˈerɣɑz/ <dwergaz>
 	>Faroese: */d̥vˈɛɹɣʊɹ/ - /d̥vˈœɹɡ̊ʊɹ/ <dvørgur> [-0.3]
@@ -613,7 +614,7 @@ STAGE 1: FAROESE
 ˈeːk		Final form
 
 "eel": /ˈɛːlɑz/ <ēlaz>
-	>Faroese: */ˈɛːa̯tl̥ʊɹ/ - /ˈɔ̯aːtl̥ʊɹ/ <állur> [-0.3]
+	>Faroese: */ˈɛːa̯t͡l̥/ - /ˈɔ̯aːt͡l̥ʊɹ/ <állur> [-0.45]
 ˈɛːlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɛːlɑz > ˈɑːlɑz	/ɛː/ > /ɑː/
@@ -623,14 +624,10 @@ STAGE 3: OLD WEST NORSE
 ˈɑːlɑʀ > ˈɑːlʀ	Most short unstressed vowels are lost
 ˈɑːlʀ > ˈɑːll	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 STAGE 4: INSULAR WEST NORSE
-ˈɑːll > ˈɑːtl	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ˈɑːll > ˈɑːt͡l̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 5: FAROESE
-ˈɑːtl > ˈɑːtlur	Paradigm leveling: <-ur> suffix generalized to all masculine nouns
-ˈɑːtlur > ˈɑːtluɹ	/r/ > /ɹ/
-ˈɑːtluɹ > ˈɛːa̯tluɹ	Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/
-ˈɛːa̯tluɹ > ˈɛːa̯tl̥uɹ	Sonorants devoice adjacent to a voiceless plosive
-ˈɛːa̯tl̥uɹ > ˈɛːa̯tl̥ʊɹ	Short high and mid vowels laxen and/or centralize
-ˈɛːa̯tl̥ʊɹ		Final form
+ˈɑːt͡l̥ > ˈɛːa̯t͡l̥	Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/
+ˈɛːa̯t͡l̥		Final form
 
 "earth": /ˈerθɔː/ <erþō>
 	>Faroese: */jˈɔːu̯ɹ/ - /jˈøːɹ/ <jørð> [-0.43]
@@ -891,7 +888,7 @@ fˈɔːu̯ɣluɹ > fˈɔːu̯ɣlʊɹ	Short high and mid vowels laxen and/or cent
 fˈɔːu̯ɣlʊɹ		Final form
 
 "follow": /ɸˈulɣijɑnɑ̃/ <fulgijaną>
-	>Faroese: */fˈɪlɣa/ - /fˈɪʎʤ̊a/ <fylgja> [-0.43]
+	>Faroese: */fˈɪlɣa/ - /fˈɪlʤ̊a/ <fylgja> [-0.29]
 ɸˈulɣijɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɸˈulɣijɑnɑ̃ > fˈulɣijɑnɑ̃	/ɸ, β/ > /f, v/
@@ -1045,7 +1042,7 @@ STAGE 5: FAROESE
 ʤ̊ˈɔːu̯lwʊɹ		Final form
 
 "green": /ɣrˈɔːniz/ <grōniz>
-	>Faroese: */ɡ̊ɹˈøːtn̥/ - /ɡ̊ɹˈøːnʊɹ/ <grønur> [-0.33]
+	>Faroese: */ɡ̊ɹˈøːt͡n̥/ - /ɡ̊ɹˈøːnʊɹ/ <grønur> [-0.4]
 ɣrˈɔːniz		Etymon
 STAGE 1: PROTO-NORSE
 ɣrˈɔːniz > ɣrˈɔːniʀ	/z/ > /ʀ/
@@ -1056,12 +1053,11 @@ STAGE 3: OLD WEST NORSE
 ɡrˈøːniʀ > ɡrˈøːnʀ	Most short unstressed vowels are lost
 ɡrˈøːnʀ > ɡrˈøːnn	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 STAGE 4: INSULAR WEST NORSE
-ɡrˈøːnn > ɡrˈøːtn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ɡrˈøːnn > ɡrˈøːt͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 5: FAROESE
-ɡrˈøːtn > ɡ̊rˈøːtn	Voicing distinction lost on stops and affricates
-ɡ̊rˈøːtn > ɡ̊ɹˈøːtn	/r/ > /ɹ/
-ɡ̊ɹˈøːtn > ɡ̊ɹˈøːtn̥	Sonorants devoice adjacent to a voiceless plosive
-ɡ̊ɹˈøːtn̥		Final form
+ɡrˈøːt͡n̥ > ɡ̊rˈøːt͡n̥	Voicing distinction lost on stops and affricates
+ɡ̊rˈøːt͡n̥ > ɡ̊ɹˈøːt͡n̥	/r/ > /ɹ/
+ɡ̊ɹˈøːt͡n̥		Final form
 
 "god": /ɣˈuðɑ̃/ <gudą>
 	>Faroese: */ɡ̊ˈɔːu̯/ - /ɡ̊ˈuːt/ <gud> [-0.43]
@@ -1183,7 +1179,7 @@ hˈɛːa̯sɑ > hˈɛːa̯sa	Short high and mid vowels laxen and/or centralize
 hˈɛːa̯sa		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Faroese: */hˈɔːu̯vʊ/ - /hˈœtt/ <høvd> [-0.75]
+	>Faroese: */hˈɔːu̯vʊ/ - /hˈœd̥/ <høvd> [-0.75]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 xˈɑu̯βuðɑ̃ > hˈɑu̯βuðɑ̃	/x/ > /h/
@@ -1417,7 +1413,7 @@ hˈuːwuɹ > hˈuːwʊɹ	Short high and mid vowels laxen and/or centralize
 hˈuːwʊɹ		Final form
 
 "honey": /xˈunɑŋɡɑ̃/ <hunangą>
-	>Faroese: */hˈɔːu̯naŋɡ̊/ - /hˈuːnɛŋɡ̊ʊɹ/ <hunangur> [-0.55]
+	>Faroese: */hˈɔːu̯naŋɡ̊/ - /hˈuːnaŋɡ̊ʊɹ/ <hunangur> [-0.45]
 xˈunɑŋɡɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑŋɡɑ̃ > xˈonɑŋɡɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1596,7 +1592,7 @@ kʰˈɑlvuɹ > kʰˈalvʊɹ	Short high and mid vowels laxen and/or centralize
 kʰˈalvʊɹ		Final form
 
 "cat": /kˈɑttuz/ <kattuz>
-	>Faroese: */kʰˈɔʰttʊɹ/ - /kʰˈœʰttʊɹ/ <køttur> [-0.11]
+	>Faroese: */kʰˈɔʰtʊɹ/ - /kʰˈœʰtʊɹ/ <køttur> [-0.12]
 kˈɑttuz		Etymon
 STAGE 1: PROTO-NORSE
 kˈɑttuz > kˈɑttuʀ	/z/ > /ʀ/
@@ -1608,10 +1604,11 @@ kˈɔttr > kˈɔʰttr	Geminate voiceless stops develop preaspiration
 kˈɔʰttr > kʰˈɔʰttr	Aspiration of voiceless stops before stressed syllables
 STAGE 3: INSULAR WEST NORSE
 kʰˈɔʰttr > kʰˈɔʰttur	/u/ is inserted between a consonant and word-final /r/
+kʰˈɔʰttur > kʰˈɔʰtur	Loss of gemination in preaspirated plosives
 STAGE 4: FAROESE
-kʰˈɔʰttur > kʰˈɔʰttuɹ	/r/ > /ɹ/
-kʰˈɔʰttuɹ > kʰˈɔʰttʊɹ	Short high and mid vowels laxen and/or centralize
-kʰˈɔʰttʊɹ		Final form
+kʰˈɔʰtur > kʰˈɔʰtuɹ	/r/ > /ɹ/
+kʰˈɔʰtuɹ > kʰˈɔʰtʊɹ	Short high and mid vowels laxen and/or centralize
+kʰˈɔʰtʊɹ		Final form
 
 "meat": /kˈetwɑ̃/ <ketwą>
 	>Faroese: */ʧʰˈeːtw/ - /ʧʰˈøːʰt/ <kjøt> [-0.43]
@@ -1637,7 +1634,7 @@ knˈeː > kʰnˈeː	Aspiration of voiceless stops before stressed syllables
 kʰnˈeː		Final form
 
 "knot": /knˈuttɔːː/ <knuttô>
-	>Faroese: */kʰnˈɔʰtta/ - /kʰnˈʉːu̯ʰtʊɹ/ <knútur> [-0.5]
+	>Faroese: */kʰnˈɔʰta/ - /kʰnˈʉːu̯ʰtʊɹ/ <knútur> [-0.5]
 knˈuttɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 knˈuttɔːː > knˈottɔːː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1647,9 +1644,11 @@ knˈottɔː > knˈottɑ	Final long /ɔː/ becomes /ɑ/
 STAGE 3: OLD WEST NORSE
 knˈottɑ > knˈoʰttɑ	Geminate voiceless stops develop preaspiration
 knˈoʰttɑ > kʰnˈoʰttɑ	Aspiration of voiceless stops before stressed syllables
-STAGE 4: FAROESE
-kʰnˈoʰttɑ > kʰnˈɔʰtta	Short high and mid vowels laxen and/or centralize
-kʰnˈɔʰtta		Final form
+STAGE 4: INSULAR WEST NORSE
+kʰnˈoʰttɑ > kʰnˈoʰtɑ	Loss of gemination in preaspirated plosives
+STAGE 5: FAROESE
+kʰnˈoʰtɑ > kʰnˈɔʰta	Short high and mid vowels laxen and/or centralize
+kʰnˈɔʰta		Final form
 
 "chicken": /kˈukkiliːŋɡaz/ <kukkilīngaz>
 	>Faroese: */ʧʰˈɪʧʧlɪŋɡ̊ʊɹ/ - /ʧʰˈʏʰklɪŋɡ̊ʊɹ/ <kjúklingur> [-0.23]
@@ -1879,7 +1878,7 @@ lˈiɡ̊ɡ̊ɑ > lˈɪɡ̊ɡ̊a	Short high and mid vowels laxen and/or centraliz
 lˈɪɡ̊ɡ̊a		Final form
 
 "light": /lˈĩːxtɑz/ <linhtaz>
-	>Faroese: */lˈʊ̯iːtʊɹ/ - /lˈaʰttʊɹ/ <lættur> [-0.44]
+	>Faroese: */lˈʊ̯iːtʊɹ/ - /lˈaʰtʊɹ/ <lættur> [-0.44]
 lˈĩːxtɑz		Etymon
 STAGE 1: PROTO-NORSE
 lˈĩːxtɑz > lˈĩːhtɑz	/x/ > /h/
@@ -1903,7 +1902,7 @@ lˈuːs		Etymon
 lˈuːs		Final form
 
 "might": /mˈɑxtiz/ <mahtiz>
-	>Faroese: */mˈɛʰttʊɹ/ - /mˈɔʰttʊɹ/ <máttur> [-0.12]
+	>Faroese: */mˈɛʰtʊɹ/ - /mˈɔʰtʊɹ/ <máttur> [-0.14]
 mˈɑxtiz		Etymon
 STAGE 1: PROTO-NORSE
 mˈɑxtiz > mˈɑhtiz	/x/ > /h/
@@ -1916,20 +1915,20 @@ mˈɛttʀ > mˈɛttr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 mˈɛttr > mˈɛʰttr	Geminate voiceless stops develop preaspiration
 STAGE 3: INSULAR WEST NORSE
 mˈɛʰttr > mˈɛʰttur	/u/ is inserted between a consonant and word-final /r/
+mˈɛʰttur > mˈɛʰtur	Loss of gemination in preaspirated plosives
 STAGE 4: FAROESE
-mˈɛʰttur > mˈɛʰttuɹ	/r/ > /ɹ/
-mˈɛʰttuɹ > mˈɛʰttʊɹ	Short high and mid vowels laxen and/or centralize
-mˈɛʰttʊɹ		Final form
+mˈɛʰtur > mˈɛʰtuɹ	/r/ > /ɹ/
+mˈɛʰtuɹ > mˈɛʰtʊɹ	Short high and mid vowels laxen and/or centralize
+mˈɛʰtʊɹ		Final form
 
 "man": /mˈɑnn/ <mann->
-	>Faroese: */mˈatn̥/ - /mˈɛːa̯vʊɹ/ <maður> [-0.67]
+	>Faroese: */mˈat͡n̥/ - /mˈɛːa̯vʊɹ/ <maður> [-0.67]
 mˈɑnn		Etymon
 STAGE 1: INSULAR WEST NORSE
-mˈɑnn > mˈɑtn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+mˈɑnn > mˈɑt͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 2: FAROESE
-mˈɑtn > mˈɑtn̥	Sonorants devoice adjacent to a voiceless plosive
-mˈɑtn̥ > mˈatn̥	Short high and mid vowels laxen and/or centralize
-mˈatn̥		Final form
+mˈɑt͡n̥ > mˈat͡n̥	Short high and mid vowels laxen and/or centralize
+mˈat͡n̥		Final form
 
 "person": /mˈɑnniskɑz/ <manniskaz>
 	>Faroese: */mˈɛnnɪskʊɹ/ - /mˈɛnnɪʃa/ <menniskja> [-0.4]
@@ -2099,7 +2098,7 @@ nˈɛːa̯ɣluɹ > nˈɛːa̯ɣlʊɹ	Short high and mid vowels laxen and/or cent
 nˈɛːa̯ɣlʊɹ		Final form
 
 "night": /nˈɑxts/ <nahts>
-	>Faroese: */nˈaʰtt/ - /nˈɔʰtt/ <nátt> [-0.17]
+	>Faroese: */nˈaʰt/ - /nˈɔʰt/ <nátt> [-0.2]
 nˈɑxts		Etymon
 STAGE 1: PROTO-NORSE
 nˈɑxts > nˈɑhts	/x/ > /h/
@@ -2108,12 +2107,14 @@ nˈɑtts > nˈɑttʀ	/z/ > /ʀ/
 nˈɑttʀ > nˈɑtt	Feminine nouns lose inflectional /-ʀ/
 STAGE 2: OLD WEST NORSE
 nˈɑtt > nˈɑʰtt	Geminate voiceless stops develop preaspiration
-STAGE 3: FAROESE
-nˈɑʰtt > nˈaʰtt	Short high and mid vowels laxen and/or centralize
-nˈaʰtt		Final form
+STAGE 3: INSULAR WEST NORSE
+nˈɑʰtt > nˈɑʰt	Loss of gemination in preaspirated plosives
+STAGE 4: FAROESE
+nˈɑʰt > nˈaʰt	Short high and mid vowels laxen and/or centralize
+nˈaʰt		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Faroese: */nˈɛːa̯kawʊɹ/ - /nˈɛːa̯ʰʧɪn/ <nakin> [-0.45]
+	>Faroese: */nˈɛːa̯kawʊɹ/ - /nˈɛːa̯ʧɪn/ <nakin> [-0.45]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: PROTO-NORSE
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑʀ	/z/ > /ʀ/
@@ -2174,7 +2175,7 @@ nˈøːxwist > nˈøːxwɪst	Short high and mid vowels laxen and/or centralize
 nˈøːxwɪst		Final form
 
 "nine": /nˈewun/ <newun>
-	>Faroese: */njˈɔːu̯uː/ - /nˈʊʧʧʊ/ <níggju> [-0.78]
+	>Faroese: */njˈɔːu̯uː/ - /nˈʊʤ̊ʤ̊ʊ/ <níggju> [-0.78]
 nˈewun		Etymon
 STAGE 1: OLD NORSE
 nˈewun > nˈeun	/w/ lost before rounded vowels
@@ -2301,7 +2302,7 @@ rˈeɣn > ɹˈeɣn	/r/ > /ɹ/
 ɹˈɛɣn		Final form
 
 "right": /rˈextɑz/ <rehtaz>
-	>Faroese: */ɹjˈaʰttʊɹ/ - /ɹˈɛːa̯ʰttʊɹ/ <rættur> [-0.36]
+	>Faroese: */ɹjˈaʰtʊɹ/ - /ɹˈɛːa̯ʰtʊɹ/ <rættur> [-0.4]
 rˈextɑz		Etymon
 STAGE 1: PROTO-NORSE
 rˈextɑz > rˈehtɑz	/x/ > /h/
@@ -2314,10 +2315,11 @@ rjˈɑttʀ > rjˈɑttr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 rjˈɑttr > rjˈɑʰttr	Geminate voiceless stops develop preaspiration
 STAGE 3: INSULAR WEST NORSE
 rjˈɑʰttr > rjˈɑʰttur	/u/ is inserted between a consonant and word-final /r/
+rjˈɑʰttur > rjˈɑʰtur	Loss of gemination in preaspirated plosives
 STAGE 4: FAROESE
-rjˈɑʰttur > ɹjˈɑʰttuɹ	/r/ > /ɹ/
-ɹjˈɑʰttuɹ > ɹjˈaʰttʊɹ	Short high and mid vowels laxen and/or centralize
-ɹjˈaʰttʊɹ		Final form
+rjˈɑʰtur > ɹjˈɑʰtuɹ	/r/ > /ɹ/
+ɹjˈɑʰtuɹ > ɹjˈaʰtʊɹ	Short high and mid vowels laxen and/or centralize
+ɹjˈaʰtʊɹ		Final form
 
 "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
 	>Faroese: */sˈɛɡ̊ɡ̊a/ - /sˈiːja/ <siga> [-0.62]
@@ -2560,7 +2562,7 @@ slˈɛːa̯ɑ > slˈɛːa̯a	Short high and mid vowels laxen and/or centralize
 slˈɛːa̯a		Final form
 
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Faroese: */sˈøːka/ - /sˈøːʧɑ/ <søkja> [-0.33]
+	>Faroese: */sˈøːka/ - /sˈøːʧa/ <søkja> [-0.17]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-(j)ɑ̃/ suffix
@@ -2572,7 +2574,7 @@ sˈøːkɑ > sˈøːka	Short high and mid vowels laxen and/or centralize
 sˈøːka		Final form
 
 "stone": /stˈɑi̯nɑz/ <stainaz>
-	>Faroese: */stˈɛːi̯tnʊɹ/ - /stˈaːi̯nʊɹ/ <steinur> [-0.18]
+	>Faroese: */stˈɛi̯t͡n̥/ - /stˈaːi̯nʊɹ/ <steinur> [-0.6]
 stˈɑi̯nɑz		Etymon
 STAGE 1: PROTO-NORSE
 stˈɑi̯nɑz > stˈɑi̯nɑʀ	/z/ > /ʀ/
@@ -2582,16 +2584,11 @@ STAGE 3: OLD WEST NORSE
 stˈɛi̯nɑʀ > stˈɛi̯nʀ	Most short unstressed vowels are lost
 stˈɛi̯nʀ > stˈɛi̯nn	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 STAGE 4: INSULAR WEST NORSE
-stˈɛi̯nn > stˈɛi̯tn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
-STAGE 5: FAROESE
-stˈɛi̯tn > stˈɛi̯tnur	Paradigm leveling: <-ur> suffix generalized to all masculine nouns
-stˈɛi̯tnur > stˈɛːi̯tnur	Short vowels in stressed open syllables become long
-stˈɛːi̯tnur > stˈɛːi̯tnuɹ	/r/ > /ɹ/
-stˈɛːi̯tnuɹ > stˈɛːi̯tnʊɹ	Short high and mid vowels laxen and/or centralize
-stˈɛːi̯tnʊɹ		Final form
+stˈɛi̯nn > stˈɛi̯t͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
+stˈɛi̯t͡n̥		Final form
 
 "star": /stˈernɔ̃ː/ <sternǭ>
-	>Faroese: */stjˈatna/ - /ʃtjˈœtna/ <stjørna> [-0.25]
+	>Faroese: */stjˈat͡n̥a/ - /ʃtjˈœt͡n̥a/ <stjørna> [-0.2]
 stˈernɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
@@ -2600,15 +2597,15 @@ stˈernɔ̃ > stˈernɑ	/-ɔ̃/ suffix becomes /-ɑ/
 STAGE 3: OLD WEST NORSE
 stˈernɑ > stjˈɑrnɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
 STAGE 4: INSULAR WEST NORSE
-stjˈɑrnɑ > stjˈɑrtnɑ	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+stjˈɑrnɑ > stjˈɑrt͡n̥ɑ	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 5: FAROESE
-stjˈɑrtnɑ > stjˈɑɹtnɑ	/r/ > /ɹ/
-stjˈɑɹtnɑ > stjˈɑtnɑ	/ɹtn/ cluster simplifies to /tn/
-stjˈɑtnɑ > stjˈatna	Short high and mid vowels laxen and/or centralize
-stjˈatna		Final form
+stjˈɑrt͡n̥ɑ > stjˈɑɹt͡n̥ɑ	/r/ > /ɹ/
+stjˈɑɹt͡n̥ɑ > stjˈɑt͡n̥ɑ	/ɹt͡n/ cluster simplifies to /t͡n/
+stjˈɑt͡n̥ɑ > stjˈat͡n̥a	Short high and mid vowels laxen and/or centralize
+stjˈat͡n̥a		Final form
 
 "stool": /stˈɔːlɑz/ <stōlaz>
-	>Faroese: */stˈɔːu̯tl̥ʊɹ/ - /stˈœlʊɹ/ <stólur> [-0.5]
+	>Faroese: */stˈɔːu̯t͡l̥/ - /stˈœlʊɹ/ <stólur> [-0.73]
 stˈɔːlɑz		Etymon
 STAGE 1: PROTO-NORSE
 stˈɔːlɑz > stˈɔːlɑʀ	/z/ > /ʀ/
@@ -2617,14 +2614,10 @@ STAGE 2: OLD WEST NORSE
 stˈoːlɑʀ > stˈoːlʀ	Most short unstressed vowels are lost
 stˈoːlʀ > stˈoːll	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 STAGE 3: INSULAR WEST NORSE
-stˈoːll > stˈoːtl	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+stˈoːll > stˈoːt͡l̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 4: FAROESE
-stˈoːtl > stˈoːtlur	Paradigm leveling: <-ur> suffix generalized to all masculine nouns
-stˈoːtlur > stˈoːtluɹ	/r/ > /ɹ/
-stˈoːtluɹ > stˈɔːu̯tluɹ	Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/
-stˈɔːu̯tluɹ > stˈɔːu̯tl̥uɹ	Sonorants devoice adjacent to a voiceless plosive
-stˈɔːu̯tl̥uɹ > stˈɔːu̯tl̥ʊɹ	Short high and mid vowels laxen and/or centralize
-stˈɔːu̯tl̥ʊɹ		Final form
+stˈoːt͡l̥ > stˈɔːu̯t͡l̥	Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/
+stˈɔːu̯t͡l̥		Final form
 
 "suck": /sˈuːɣɑnɑ̃/ <sūganą>
 	>Faroese: */sˈuːɣa/ - /sˈʏɡ̊v̥a/ <súgva> [-0.62]
@@ -2704,7 +2697,7 @@ sˈʊ̯iːɹuɹ > sˈʊ̯iːɹʊɹ	Short high and mid vowels laxen and/or centra
 sˈʊ̯iːɹʊɹ		Final form
 
 "sweat": /swˈɑi̯tɔːː/ <swaitô>
-	>Faroese: */svˈɛːi̯ta/ - /svˈai̯ʰttɪ/ <sveitti> [-0.5]
+	>Faroese: */svˈɛːi̯ta/ - /svˈai̯ʰtɪ/ <sveitti> [-0.44]
 swˈɑi̯tɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈɑi̯tɔːː > swˈɑi̯tɔː	Long vowels are shortened in unstressed syllables
@@ -3039,7 +3032,7 @@ vˈɛːi̯kuɹ > vˈɛːi̯kʊɹ	Short high and mid vowels laxen and/or centrali
 vˈɛːi̯kʊɹ		Final form
 
 "water": /wˈɑtnɔː/ <watnō>
-	>Faroese: */vˈɔʰtn̥/ - /vˈaʰtn̥/ <vatn> [-0.14]
+	>Faroese: */vˈɔʰtn̥/ - /vˈaʰt͡n̥/ <vatn> [-0.25]
 wˈɑtnɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɑtnɔː > wˈɑtnɔ	Long vowels are shortened in unstressed syllables
@@ -3122,7 +3115,7 @@ vˈʊ̯iːʧɑ > vˈʊ̯iːʧa	Short high and mid vowels laxen and/or centralize
 vˈʊ̯iːʧa		Final form
 
 "wild": /wˈilθijɑz/ <wilþijaz>
-	>Faroese: */vˈɪld̥jaɹ/ - /vˈɪtl̥ʊɹ/ <villur> [-0.44]
+	>Faroese: */vˈɪld̥jaɹ/ - /vˈɪt͡l̥ʊɹ/ <villur> [-0.56]
 wˈilθijɑz		Etymon
 STAGE 1: PROTO-NORSE
 wˈilθijɑz > wˈilθijɑʀ	/z/ > /ʀ/
@@ -3256,7 +3249,7 @@ STAGE 5: FAROESE
 ˈɪɹmʊɹ		Final form
 
 "thick": /θˈekuz/ <þekuz>
-	>Faroese: */tʰjˈɔːu̯kʊɹ/ - /ʧʰˈʏʰkkʊɹ/ <tjúkkur> [-0.55]
+	>Faroese: */tʰjˈɔːu̯kʊɹ/ - /ʧʰˈʏʰkʊɹ/ <tjúkkur> [-0.55]
 θˈekuz		Etymon
 STAGE 1: PROTO-NORSE
 θˈekuz > θˈekuʀ	/z/ > /ʀ/
@@ -3310,7 +3303,7 @@ tʰˈiŋɡ̊ > tʰˈɪŋɡ̊	Short high and mid vowels laxen and/or centralize
 tʰˈɪŋɡ̊		Final form
 
 "thirteen": /θrˈitexun/ <þritehun>
-	>Faroese: */tʰɹˈʊ̯iːtjuː/ - /tʰɹˈɛʰttan/ <trettan> [-0.58]
+	>Faroese: */tʰɹˈʊ̯iːtjuː/ - /tʰɹˈɛʰtan/ <trettan> [-0.58]
 θrˈitexun		Etymon
 STAGE 1: PROTO-NORSE
 θrˈitexun > θrˈitehun	/x/ > /h/
@@ -3347,7 +3340,7 @@ tʰɹˈiːɹ > tʰɹˈʊ̯iːɹ	Long vowels diphthongize: /ɔː, ɑː, iː/ > /�
 tʰɹˈʊ̯iːɹ		Final form
 
 "press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
-	>Faroese: */tʰɹˈɪʧʧa/ - /tʰɹˈɪʰʧʧa/ <trykkja> [-0.11]
+	>Faroese: */tʰɹˈɪʧʧa/ - /tʰɹˈɪʰʧa/ <trykkja> [-0.12]
 θrˈukkijɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-(j)ɑ̃/ suffix
@@ -3402,7 +3395,7 @@ tʰˈuɹstuɹ > tʰˈʊɹstʊɹ	Short high and mid vowels laxen and/or centraliz
 tʰˈʊɹstʊɹ		Final form
 
 "dry": /θˈursuz/ <þursuz>
-	>Faroese: */tʰˈʊɹs/ - /tʰˈʊɹɹʊɹ/ <turrur> [-0.38]
+	>Faroese: */tʰˈʊɹs/ - /tʰˈʊɹʊɹ/ <turrur> [-0.29]
 θˈursuz		Etymon
 STAGE 1: PROTO-NORSE
 θˈursuz > θˈursuʀ	/z/ > /ʀ/
@@ -3459,7 +3452,7 @@ STAGE 3: FAROESE
 ˈɛɡ̊ɡ̊		Final form
 
 "all": /ˈɑllɑz/ <allaz>
-	>Faroese: /ˈatl̥ʊɹ/ <allur> (9 changes)
+	>Faroese: /ˈat͡l̥ʊɹ/ <allur> (8 changes)
 ˈɑllɑz		Etymon
 STAGE 1: PROTO-NORSE
 ˈɑllɑz > ˈɑllɑʀ	/z/ > /ʀ/
@@ -3468,12 +3461,11 @@ STAGE 2: OLD WEST NORSE
 ˈɑllʀ > ˈɑllr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 STAGE 3: INSULAR WEST NORSE
 ˈɑllr > ˈɑllur	/u/ is inserted between a consonant and word-final /r/
-ˈɑllur > ˈɑtlur	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ˈɑllur > ˈɑt͡l̥ur	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 4: FAROESE
-ˈɑtlur > ˈɑtluɹ	/r/ > /ɹ/
-ˈɑtluɹ > ˈɑtl̥uɹ	Sonorants devoice adjacent to a voiceless plosive
-ˈɑtl̥uɹ > ˈatl̥ʊɹ	Short high and mid vowels laxen and/or centralize
-ˈatl̥ʊɹ		Final form
+ˈɑt͡l̥ur > ˈɑt͡l̥uɹ	/r/ > /ɹ/
+ˈɑt͡l̥uɹ > ˈat͡l̥ʊɹ	Short high and mid vowels laxen and/or centralize
+ˈat͡l̥ʊɹ		Final form
 
 "arm": /ˈɑrmɑz/ <armaz>
 	>Faroese: /ˈaɹmʊɹ/ <armur> (7 changes)
@@ -3491,19 +3483,18 @@ STAGE 4: FAROESE
 ˈaɹmʊɹ		Final form
 
 "child": /bˈɑrnɑ̃/ <barną>
-	>Faroese: /b̥ˈatn̥/ <barn> (7 changes)
+	>Faroese: /b̥ˈat͡n̥/ <barn> (6 changes)
 bˈɑrnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 bˈɑrnɑ̃ > bˈɑrn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: INSULAR WEST NORSE
-bˈɑrn > bˈɑrtn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+bˈɑrn > bˈɑrt͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 3: FAROESE
-bˈɑrtn > b̥ˈɑrtn	Voicing distinction lost on stops and affricates
-b̥ˈɑrtn > b̥ˈɑɹtn	/r/ > /ɹ/
-b̥ˈɑɹtn > b̥ˈɑtn	/ɹtn/ cluster simplifies to /tn/
-b̥ˈɑtn > b̥ˈɑtn̥	Sonorants devoice adjacent to a voiceless plosive
-b̥ˈɑtn̥ > b̥ˈatn̥	Short high and mid vowels laxen and/or centralize
-b̥ˈatn̥		Final form
+bˈɑrt͡n̥ > b̥ˈɑrt͡n̥	Voicing distinction lost on stops and affricates
+b̥ˈɑrt͡n̥ > b̥ˈɑɹt͡n̥	/r/ > /ɹ/
+b̥ˈɑɹt͡n̥ > b̥ˈɑt͡n̥	/ɹt͡n/ cluster simplifies to /t͡n/
+b̥ˈɑt͡n̥ > b̥ˈat͡n̥	Short high and mid vowels laxen and/or centralize
+b̥ˈat͡n̥		Final form
 
 "bath": /bˈɑθɑ̃/ <baþą>
 	>Faroese: /b̥ˈɛːa̯/ <bað> (6 changes)
@@ -3702,7 +3693,7 @@ fˈɔːu̯tuɹ > fˈɔːu̯tʊɹ	Short high and mid vowels laxen and/or centrali
 fˈɔːu̯tʊɹ		Final form
 
 "full": /ɸˈullɑz/ <fullaz>
-	>Faroese: /fˈʊtl̥ʊɹ/ <fullur> (9 changes)
+	>Faroese: /fˈʊt͡l̥ʊɹ/ <fullur> (8 changes)
 ɸˈullɑz		Etymon
 STAGE 1: PROTO-NORSE
 ɸˈullɑz > ɸˈullɑʀ	/z/ > /ʀ/
@@ -3712,29 +3703,27 @@ fˈullɑʀ > fˈullʀ	Most short unstressed vowels are lost
 fˈullʀ > fˈullr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 STAGE 3: INSULAR WEST NORSE
 fˈullr > fˈullur	/u/ is inserted between a consonant and word-final /r/
-fˈullur > fˈutlur	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+fˈullur > fˈut͡l̥ur	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 4: FAROESE
-fˈutlur > fˈutluɹ	/r/ > /ɹ/
-fˈutluɹ > fˈutl̥uɹ	Sonorants devoice adjacent to a voiceless plosive
-fˈutl̥uɹ > fˈʊtl̥ʊɹ	Short high and mid vowels laxen and/or centralize
-fˈʊtl̥ʊɹ		Final form
+fˈut͡l̥ur > fˈut͡l̥uɹ	/r/ > /ɹ/
+fˈut͡l̥uɹ > fˈʊt͡l̥ʊɹ	Short high and mid vowels laxen and/or centralize
+fˈʊt͡l̥ʊɹ		Final form
 
 "yarn": /ɣˈɑrnɑ̃/ <garną>
-	>Faroese: /ɡ̊ˈatn̥/ <garn> (8 changes)
+	>Faroese: /ɡ̊ˈat͡n̥/ <garn> (7 changes)
 ɣˈɑrnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD NORSE
 ɣˈɑrn > ɡˈɑrn	/ɣ/ > /ɡ/ word-initially
 STAGE 3: INSULAR WEST NORSE
-ɡˈɑrn > ɡˈɑrtn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ɡˈɑrn > ɡˈɑrt͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 4: FAROESE
-ɡˈɑrtn > ɡ̊ˈɑrtn	Voicing distinction lost on stops and affricates
-ɡ̊ˈɑrtn > ɡ̊ˈɑɹtn	/r/ > /ɹ/
-ɡ̊ˈɑɹtn > ɡ̊ˈɑtn	/ɹtn/ cluster simplifies to /tn/
-ɡ̊ˈɑtn > ɡ̊ˈɑtn̥	Sonorants devoice adjacent to a voiceless plosive
-ɡ̊ˈɑtn̥ > ɡ̊ˈatn̥	Short high and mid vowels laxen and/or centralize
-ɡ̊ˈatn̥		Final form
+ɡˈɑrt͡n̥ > ɡ̊ˈɑrt͡n̥	Voicing distinction lost on stops and affricates
+ɡ̊ˈɑrt͡n̥ > ɡ̊ˈɑɹt͡n̥	/r/ > /ɹ/
+ɡ̊ˈɑɹt͡n̥ > ɡ̊ˈɑt͡n̥	/ɹt͡n/ cluster simplifies to /t͡n/
+ɡ̊ˈɑt͡n̥ > ɡ̊ˈat͡n̥	Short high and mid vowels laxen and/or centralize
+ɡ̊ˈat͡n̥		Final form
 
 "good": /ɣˈɔːðɑz/ <gōdaz>
 	>Faroese: /ɡ̊ˈɔːu̯wʊɹ/ <góður> (11 changes)
@@ -3772,7 +3761,7 @@ STAGE 3: FAROESE
 ɡ̊ɹˈɛːa̯s		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
-	>Faroese: /ɡ̊ˈʊtl̥/ <gull> (9 changes)
+	>Faroese: /ɡ̊ˈʊt͡l̥/ <gull> (8 changes)
 ɣˈulθɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɣˈulθɑ̃ > ɣˈulðɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
@@ -3783,12 +3772,11 @@ STAGE 3: OLD WEST NORSE
 ɡˈulð > ɡˈulθ	/ð/ devoiced word-finally, unless immediately preceded by a vowel
 ɡˈulθ > ɡˈull	Cluster simplification: /lθ, nθ/ > /ll, nn/
 STAGE 4: INSULAR WEST NORSE
-ɡˈull > ɡˈutl	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ɡˈull > ɡˈut͡l̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 5: FAROESE
-ɡˈutl > ɡ̊ˈutl	Voicing distinction lost on stops and affricates
-ɡ̊ˈutl > ɡ̊ˈutl̥	Sonorants devoice adjacent to a voiceless plosive
-ɡ̊ˈutl̥ > ɡ̊ˈʊtl̥	Short high and mid vowels laxen and/or centralize
-ɡ̊ˈʊtl̥		Final form
+ɡˈut͡l̥ > ɡ̊ˈut͡l̥	Voicing distinction lost on stops and affricates
+ɡ̊ˈut͡l̥ > ɡ̊ˈʊt͡l̥	Short high and mid vowels laxen and/or centralize
+ɡ̊ˈʊt͡l̥		Final form
 
 "hand": /xˈɑnduz/ <handuz>
 	>Faroese: /hˈɔnd̥/ <hond> (6 changes)
@@ -3847,7 +3835,7 @@ hˈund̥uɹ > hˈʊnd̥ʊɹ	Short high and mid vowels laxen and/or centralize
 hˈʊnd̥ʊɹ		Final form
 
 "horn": /xˈurnɑ̃/ <hurną>
-	>Faroese: /hˈɔtn̥/ <horn> (8 changes)
+	>Faroese: /hˈɔt͡n̥/ <horn> (7 changes)
 xˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3855,13 +3843,12 @@ STAGE 2: PROTO-NORSE
 xˈornɑ̃ > hˈornɑ̃	/x/ > /h/
 hˈornɑ̃ > hˈorn	Loss of /-(j)ɑ̃/ suffix
 STAGE 3: INSULAR WEST NORSE
-hˈorn > hˈortn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+hˈorn > hˈort͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 4: FAROESE
-hˈortn > hˈoɹtn	/r/ > /ɹ/
-hˈoɹtn > hˈotn	/ɹtn/ cluster simplifies to /tn/
-hˈotn > hˈotn̥	Sonorants devoice adjacent to a voiceless plosive
-hˈotn̥ > hˈɔtn̥	Short high and mid vowels laxen and/or centralize
-hˈɔtn̥		Final form
+hˈort͡n̥ > hˈoɹt͡n̥	/r/ > /ɹ/
+hˈoɹt͡n̥ > hˈot͡n̥	/ɹt͡n/ cluster simplifies to /t͡n/
+hˈot͡n̥ > hˈɔt͡n̥	Short high and mid vowels laxen and/or centralize
+hˈɔt͡n̥		Final form
 
 "in": /ˈin/ <in>
 	>Faroese: /ˈʊ̯iː/ <í> (2 changes)
@@ -3937,7 +3924,7 @@ kʰˈunnɑ > kʰˈʊnna	Short high and mid vowels laxen and/or centralize
 kʰˈʊnna		Final form
 
 "corn": /kˈurnɑ̃/ <kurną>
-	>Faroese: /kʰˈɔtn̥/ <korn> (8 changes)
+	>Faroese: /kʰˈɔt͡n̥/ <korn> (7 changes)
 kˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3946,13 +3933,12 @@ kˈornɑ̃ > kˈorn	Loss of /-(j)ɑ̃/ suffix
 STAGE 3: OLD WEST NORSE
 kˈorn > kʰˈorn	Aspiration of voiceless stops before stressed syllables
 STAGE 4: INSULAR WEST NORSE
-kʰˈorn > kʰˈortn	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+kʰˈorn > kʰˈort͡n̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 5: FAROESE
-kʰˈortn > kʰˈoɹtn	/r/ > /ɹ/
-kʰˈoɹtn > kʰˈotn	/ɹtn/ cluster simplifies to /tn/
-kʰˈotn > kʰˈotn̥	Sonorants devoice adjacent to a voiceless plosive
-kʰˈotn̥ > kʰˈɔtn̥	Short high and mid vowels laxen and/or centralize
-kʰˈɔtn̥		Final form
+kʰˈort͡n̥ > kʰˈoɹt͡n̥	/r/ > /ɹ/
+kʰˈoɹt͡n̥ > kʰˈot͡n̥	/ɹt͡n/ cluster simplifies to /t͡n/
+kʰˈot͡n̥ > kʰˈɔt͡n̥	Short high and mid vowels laxen and/or centralize
+kʰˈɔt͡n̥		Final form
 
 "land": /lˈɑndɑ̃/ <landą>
 	>Faroese: /lˈand̥/ <land> (3 changes)
@@ -4160,13 +4146,15 @@ tʰvˈɛi̯ > tʰvˈɛːi̯	Short vowels in stressed open syllables become long
 tʰvˈɛːi̯		Final form
 
 "up": /ˈupp/ <upp>
-	>Faroese: /ˈʊʰpp/ <upp> (2 changes)
+	>Faroese: /ˈʊʰp/ <upp> (3 changes)
 ˈupp		Etymon
 STAGE 1: OLD WEST NORSE
 ˈupp > ˈuʰpp	Geminate voiceless stops develop preaspiration
-STAGE 2: FAROESE
-ˈuʰpp > ˈʊʰpp	Short high and mid vowels laxen and/or centralize
-ˈʊʰpp		Final form
+STAGE 2: INSULAR WEST NORSE
+ˈuʰpp > ˈuʰp	Loss of gemination in preaspirated plosives
+STAGE 3: FAROESE
+ˈuʰp > ˈʊʰp	Short high and mid vowels laxen and/or centralize
+ˈʊʰp		Final form
 
 "warm": /wˈɑrmɑz/ <warmaz>
 	>Faroese: /vˈaɹmʊɹ/ <varmur> (8 changes)
@@ -4227,7 +4215,7 @@ rˈoːt > ɹˈoːt	/r/ > /ɹ/
 ɹˈɔːu̯t		Final form
 
 "wool": /wˈullɔː/ <wullō>
-	>Faroese: /ˈʊtl̥/ <ull> (7 changes)
+	>Faroese: /ˈʊt͡l̥/ <ull> (6 changes)
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈullɔ	Long vowels are shortened in unstressed syllables
@@ -4238,11 +4226,10 @@ wˈullu > ˈullu	/w/ lost before rounded vowels
 STAGE 4: OLD WEST NORSE
 ˈullu > ˈull	Most short unstressed vowels are lost
 STAGE 5: INSULAR WEST NORSE
-ˈull > ˈutl	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+ˈull > ˈut͡l̥	Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/
 STAGE 6: FAROESE
-ˈutl > ˈutl̥	Sonorants devoice adjacent to a voiceless plosive
-ˈutl̥ > ˈʊtl̥	Short high and mid vowels laxen and/or centralize
-ˈʊtl̥		Final form
+ˈut͡l̥ > ˈʊt͡l̥	Short high and mid vowels laxen and/or centralize
+ˈʊt͡l̥		Final form
 
 "wonder": /wˈundrɑ̃/ <wundrą>
 	>Faroese: /ˈʊnd̥ʊɹ/ <undur> (6 changes)
@@ -4260,7 +4247,7 @@ STAGE 4: FAROESE
 ˈʊnd̥ʊɹ		Final form
 
 "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
-	>Faroese: /tʰˈaʰkka/ <takka> (10 changes)
+	>Faroese: /tʰˈaʰka/ <takka> (11 changes)
 θˈɑŋkɔːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈɑŋkɔːnɑ̃ > θˈɑŋkɔnɑ̃	Long vowels are shortened in unstressed syllables
@@ -4273,11 +4260,13 @@ STAGE 3: OLD NORSE
 STAGE 4: OLD WEST NORSE
 θˈɑ̃kkɑ > θˈɑkkɑ	Nasal vowels merge with oral vowels
 θˈɑkkɑ > θˈɑʰkkɑ	Geminate voiceless stops develop preaspiration
-STAGE 5: FAROESE
-θˈɑʰkkɑ > tˈɑʰkkɑ	/θ/ merged with /t/
-tˈɑʰkkɑ > tʰˈɑʰkkɑ	Aspiration of voiceless stops before stressed syllables
-tʰˈɑʰkkɑ > tʰˈaʰkka	Short high and mid vowels laxen and/or centralize
-tʰˈaʰkka		Final form
+STAGE 5: INSULAR WEST NORSE
+θˈɑʰkkɑ > θˈɑʰkɑ	Loss of gemination in preaspirated plosives
+STAGE 6: FAROESE
+θˈɑʰkɑ > tˈɑʰkɑ	/θ/ merged with /t/
+tˈɑʰkɑ > tʰˈɑʰkɑ	Aspiration of voiceless stops before stressed syllables
+tʰˈɑʰkɑ > tʰˈaʰka	Short high and mid vowels laxen and/or centralize
+tʰˈaʰka		Final form
 
 "thin": /θˈunnuz/ <þunnuz>
 	>Faroese: /tʰˈʊnnʊɹ/ <tunnur> (8 changes)

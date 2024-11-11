@@ -537,6 +537,9 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /x/ > /χ/
     word.sub('x', 'χ')
+    
+    # /l/ darkens to /ɫ/
+    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
 
     return word
 
@@ -678,25 +681,23 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
     # Bavarian diphthong shifts
     word.multisub(
-        patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯'],
+        patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯|io̯'],
         repls=['oɐ̯', 'ou̯', 'uɐ̯', 'iɐ̯'],
-        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/'
+        description='Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/'
     )
 
     # /yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
     word.multisub(
         patterns=['yː', 'øː', 'ø'],
-        repls=['iː', 'eː', 'ɛ'],
-        description='/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/'
+        repls=['iː', 'eː', 'e'],
+        description='/yː, ø(ː)/ unrounded and merged with /i, e/'
     )
+    
+    # /ɛ/ merged with /e/
+    word.sub('ɛ', 'e', description='/ɛ/ merged with /e/')
 
-    # Short /y/ laxens to /ʏ/ or backs to /u/ before velars
-    word.multisub(
-        patterns=['y(?=[kɡxŋ])', 'y'],
-        repls=['u', 'ʏ'],
-        description='Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere'
-    )
-    word.sub('y', 'ʏ', description='Short /y/ laxens to /ʏ/')
+    # Short /y/ merges with /i/
+    word.sub('y', 'i', description='Short /y/ merges with /i/')
 
     # Long high vowels become diphthongs
     word.multisub(
@@ -705,19 +706,15 @@ def toBavarian(word, pos='', regions=[], **kwargs):
         description='Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/'
     )
 
-    # Boarische Sülmschnitgsez
-    # Stops become lenis following long vowels and diphthongs
-    # Stops become fortis following short vowels
+    # Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+    # Exception is word-initial /k/ when a vowel follows
     word.multisub(
-        patterns=['(?<=[ː̯])p', '(?<=[ː̯])t', '(?<=[ː̯])k'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
-        description='Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs'
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'^kʰ?(?![ˈ{vowels}])', '(?<!^)k', 'ɡ̊?'],
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊'],
+        description="Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/"
     )
-    word.multisub(
-        patterns=[rf'(?<=[{vowels}])b̥?(?![̥̊]?b)', rf'(?<=[{vowels}])d̥?(?![̥̊]?d)', rf'(?<=[{vowels}])ɡ̊?(?![̥̊]?ɡ)'],
-        repls=['p', 't', 'k'],
-        description='Boarische Sülmschnitgsez: Stops become fortis following short vowels'
-    )
+    # Initial /k/ is aspirated
+    word.sub('^kʰ?', 'kʰ', description='Initial /k/ is aspirated')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants)+['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
@@ -725,9 +722,15 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
     # /ə/ dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
-    word.sub(fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '',
+    word.sub(fr'([{oral_obstruents}][̥̊]?)ə(?=[{plosives.union(nasals).union({"l"})}])', r'\1',
              description='/ə/ dropped between an oral obstruent and a nasal')
-    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+    # Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+    word.sub('ɡ̊n$', 'ŋ', description='Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/') 
+    # Final /b̥n/ > /b̥m/ > /m/
+    word.sub('b̥n$', 'm', description='Final /b̥n/ > /b̥m/ > /m/') 
+    word.sub(fr'([{obstruents}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
+    # /nf/ > /mf/
+    word.sub('nf', 'mf')
 
     # Loss of word-final /n/ after vowels
     word.sub(rf'([{vowels}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
@@ -914,6 +917,12 @@ Yiddish = Lect(
     name = "Yiddish",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toYiddish]
+)
+
+Wymysorys = Lect(
+    name = "Wymysorys",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman]
 )
 
 Luxembourgish = Lect(

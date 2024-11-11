@@ -1,13 +1,13 @@
-Bavarian: 28.5% [68/239]
-Average 7.4 innovations
-Average similarity of predicted forms to etyma: 73.34%
+Bavarian: 39.4% [100/254]
+Average 7.7 innovations
+Average similarity of predicted forms to etyma: 80.35%
 
-Bavarian phones: 24 consonants, 30 vowels
-Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, r, s, t, x, ç, ŋ, ɡ̊, ʃ, ʋ, ʦ
-Vowels: a, eɐ̯, i, ɐ, ə, ɪ, ˈa, ˈai̯, ˈau̯, ˈaː, ˈe, ˈeɐ̯, ˈeː, ˈi, ˈiɐ̯, ˈiː, ˈo, ˈou̯, ˈoɐ̯, ˈoː, ˈu, ˈuɐ̯, ˈy, ˈɑː, ˈɒ, ˈɒː, ˈɔ, ˈɛ, ˈɛː, ˈʏ
+Bavarian phones: 22 consonants, 25 vowels
+Consonants: b̥, b̥͡v̥, d̥, f, h, j, kʰ, l, l̩, m, n, n̩, r, s, x, ç, ŋ, ɡ̊, ʃ, ʋ, ʦ, β
+Vowels: a, eɐ̯, i, ɐ, ɑ, ə, ˈa, ˈai̯, ˈau̯, ˈaː, ˈe, ˈeɐ̯, ˈeː, ˈi, ˈiɐ̯, ˈiː, ˈo, ˈou̯, ˈoɐ̯, ˈoː, ˈu, ˈuɐ̯, ˈɑ, ˈɑː, ˈɒː
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
-	>Bavarian: */tˈeːd̥lix/ - /tˈed̥lɪç/ <tedlich> [-0.33]
+	>Bavarian: */d̥ˈeːd̥lix/ - /d̥ˈeːd̥liç/ <*dedlich> [-0.1]
 dˈɑu̯ðɑliːkɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈɑu̯ðɑliːkɑz > dˈɑu̯ðɑlikɑz	Long vowels are shortened in unstressed syllables
@@ -25,12 +25,26 @@ tˈøy̯dlixx > tˈøːdlixx	/øy̯/ > /øː/
 STAGE 5: UPPER GERMAN
 tˈøːdlixx > tˈøːd̥lixx	Loss of voicing distinction on stops
 STAGE 6: BAVARIAN
-tˈøːd̥lixx > tˈeːd̥lixx	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
-tˈeːd̥lixx > tˈeːd̥lix	Loss of gemination
-tˈeːd̥lix		Final form
+tˈøːd̥lixx > tˈeːd̥lixx	/yː, ø(ː)/ unrounded and merged with /i, e/
+tˈeːd̥lixx > d̥ˈeːd̥lixx	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈeːd̥lixx > d̥ˈeːd̥lix	Loss of gemination
+d̥ˈeːd̥lix		Final form
+
+"bee": /ˈimbiː/ <*imbī>
+	>Bavarian: */ˈimb̥/ - /ˈimb̥m/ <Imbbm> [-0.17]
+ˈimbiː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈimbiː > ˈimbi	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+ˈimbi > ˈimb̥i	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈimb̥i > ˈimb̥ə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+ˈimb̥ə > ˈimb̥	Loss of final schwa
+ˈimb̥		Final form
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Bavarian: */kˈɛːs/ - /kʰˈɑːs/ <Kààs> [-0.33]
+	>Bavarian: */kʰˈeːs/ - /kʰˈaːs/ <Kààs> [-0.17]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
@@ -42,10 +56,13 @@ kˈɛːsə > kˈɛːzə	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 kˈɛːzə > kˈɛːsə	Loss of voicing distinction on stops
 kˈɛːsə > kˈɛːs	Loss of final schwa
-kˈɛːs		Final form
+STAGE 5: BAVARIAN
+kˈɛːs > kˈeːs	/ɛ/ merged with /e/
+kˈeːs > kʰˈeːs	Initial /k/ is aspirated
+kʰˈeːs		Final form
 
 "church": /kˈirikɑː/ <*kirikā>
-	>Bavarian: */kˈiax/ - /kʰˈiɐç/ <Kiach> [-0.5]
+	>Bavarian: */kʰˈiax/ - /kʰˈiɐç/ <Kiach> [-0.33]
 kˈirikɑː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
@@ -58,12 +75,28 @@ kˈirixx > kˈirəxx	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
 kˈirəxx > kˈirxx	Schwa elided between licit consonants
 STAGE 6: BAVARIAN
-kˈirxx > kˈirx	Loss of gemination
-kˈirx > kˈiax	Postvocalic /r/ is vocalized to /a/
-kˈiax		Final form
+kˈirxx > kʰˈirxx	Initial /k/ is aspirated
+kʰˈirxx > kʰˈirx	Loss of gemination
+kʰˈirx > kʰˈiax	Postvocalic /r/ is vocalized to /a/
+kʰˈiax		Final form
+
+"eight": /ˈɑxtɔːu̯/ <ahtōu>
+	>Bavarian: */ˈɒxd̥/ - /ˈɑxd̥ə/ <achde> [-0.33]
+ˈɑxtɔːu̯		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
+ˈɑxtɔu̯ > ˈɑxtɔː	/ɔ(ː)u̯/ > /ɔː/
+STAGE 2: MIDDLE HIGH GERMAN
+ˈɑxtɔː > ˈɑxtə	Unstressed vowels reduce to schwa
+STAGE 3: UPPER GERMAN
+ˈɑxtə > ˈɒxtə	/ɑ/ > /ɒ/
+ˈɒxtə > ˈɒxt	Loss of final schwa
+STAGE 4: BAVARIAN
+ˈɒxt > ˈɒxd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ˈɒxd̥		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Bavarian: */ˈoɐ̯nlf/ - /ˈejf/ <ejf> [-0.71]
+	>Bavarian: */ˈoɐ̯nlf/ - /ˈejfə/ <äife> [-0.86]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
@@ -75,37 +108,40 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: EARLY NEW HIGH GERMAN
 ˈei̯nləf > ˈei̯nlf	Schwa elided between licit consonants
 STAGE 5: BAVARIAN
-ˈei̯nlf > ˈoɐ̯nlf	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ˈei̯nlf > ˈoɐ̯nlf	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ˈoɐ̯nlf		Final form
 
 "egg": /ˈɑjjɑ̃/ <ajją>
-	>Bavarian: */ˈɛj/ - /ˈoɐ̯/ <Oa> [-0.75]
+	>Bavarian: */ˈej/ - /ˈoɐ̯/ <Oa> [-0.75]
 ˈɑjjɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑjjɑ̃ > ˈɑjj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 ˈɑjj > ˈɛjj	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: BAVARIAN
-ˈɛjj > ˈɛj	Loss of gemination
-ˈɛj		Final form
+ˈɛjj > ˈejj	/ɛ/ merged with /e/
+ˈejj > ˈej	Loss of gemination
+ˈej		Final form
 
-"old": /ˈɑldɑz/ <aldaz>
-	>Bavarian: */ˈojt/ - /ˈojd̥/ <oid> [-0.4]
-ˈɑldɑz		Etymon
+"other": /ˈɑnθerɑz/ <anþeraz>
+	>Bavarian: */ˈɒnd̥a/ - /ˈɑnd̥a/ <anda> [-0.17]
+ˈɑnθerɑz		Etymon
 STAGE 1: WEST GERMANIC
-ˈɑldɑz > ˈɑldɑ	Loss of word final /-z/ suffix
-ˈɑldɑ > ˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈɑnθerɑz > ˈɑnθerɑ	Loss of word final /-z/ suffix
+ˈɑnθerɑ > ˈɑnθer	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ˈɑld > ˈɑlt	High German consonant shift: /d/ > /t(t)/
-STAGE 3: UPPER GERMAN
-ˈɑlt > ˈɒlt	/ɑ/ > /ɒ/
-STAGE 4: BAVARIAN
-ˈɒlt > ˈɒjt	/l/ > /j/ in syllable coda
-ˈɒjt > ˈojt	/ɒj/ > /oj/
-ˈojt		Final form
+ˈɑnθer > ˈɑnder	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈɑnder > ˈɑndər	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+ˈɑndər > ˈɒndər	/ɑ/ > /ɒ/
+ˈɒndər > ˈɒnd̥ər	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+ˈɒnd̥ər > ˈɒnd̥a	Postvocalic /r/ is vocalized to /a/
+ˈɒnd̥a		Final form
 
 "apple": /ˈɑpluz/ <apluz>
-	>Bavarian: */ˈɒp͡fl̩/ - /ˈop͡fə/ <Opfe> [-0.43]
+	>Bavarian: */ˈɒb̥͡v̥l̩/ - /ˈɑb̥͡v̥ə/ <Abbfe> [-0.33]
 ˈɑpluz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑpluz > ˈɑplu	Loss of word final /-(i)z/ suffix
@@ -118,12 +154,29 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ˈɑp͡fəl > ˈɒp͡fəl	/ɑ/ > /ɒ/
 STAGE 5: BAVARIAN
-ˈɒp͡fəl > ˈɒp͡fl	/ə/ dropped between an oral obstruent and a nasal
-ˈɒp͡fl > ˈɒp͡fl̩	Final sonorant after obstruent becomes syllabic
-ˈɒp͡fl̩		Final form
+ˈɒp͡fəl > ˈɒb̥͡v̥əl	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ˈɒb̥͡v̥əl > ˈɒb̥͡v̥l	/ə/ dropped between an oral obstruent and a nasal
+ˈɒb̥͡v̥l > ˈɒb̥͡v̥l̩	Final sonorant after obstruent becomes syllabic
+ˈɒb̥͡v̥l̩		Final form
+
+"ape": /ˈɑpɔːː/ <apô>
+	>Bavarian: */ˈɒf/ - /ˈɑf/ <Aff> [-0.33]
+ˈɑpɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈɑpɔːː > ˈɑpɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+ˈɑpɔː > ˈɑffɔː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈɑffɔː > ˈɑffə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+ˈɑffə > ˈɒffə	/ɑ/ > /ɒ/
+ˈɒffə > ˈɒff	Loss of final schwa
+STAGE 5: BAVARIAN
+ˈɒff > ˈɒf	Loss of gemination
+ˈɒf		Final form
 
 "arm": /ˈɑrmɑz/ <armaz>
-	>Bavarian: */ˈɒam/ - /ˈoɐ̯rm/ <Oarm> [-0.67]
+	>Bavarian: */ˈɒam/ - /ˈoɐm/ <Oam> [-0.5]
 ˈɑrmɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑrmɑz > ˈɑrmɑ	Loss of word final /-(i)z/ suffix
@@ -150,7 +203,7 @@ STAGE 4: UPPER GERMAN
 ˈou̯ɡ̊		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
-	>Bavarian: */ˈou̯s/ - /ˈoɐ̯r/ <Oar> [-0.4]
+	>Bavarian: */ˈou̯s/ - /ˈoɐ/ <Oa> [-0.6]
 ˈɑu̯sɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
@@ -164,8 +217,25 @@ STAGE 4: UPPER GERMAN
 ˈou̯sə > ˈou̯s	Loss of final schwa
 ˈou̯s		Final form
 
+"boat": /bˈɑi̯tɑz/ <baitaz>
+	>Bavarian: */b̥ˈoɐ̯s/ - /b̥ˈoːd̥/ <Bood> [-0.43]
+bˈɑi̯tɑz		Etymon
+STAGE 1: WEST GERMANIC
+bˈɑi̯tɑz > bˈɑi̯tɑ	Loss of word final /-(i)z/ suffix
+bˈɑi̯tɑ > bˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+bˈɑi̯t > bˈei̯t	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+bˈei̯t > bˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+bˈei̯s̻s̻ > b̥ˈei̯s̻s̻	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+b̥ˈei̯s̻s̻ > b̥ˈei̯ss	/s̻/ merged with /s/
+STAGE 4: BAVARIAN
+b̥ˈei̯ss > b̥ˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥ˈoɐ̯ss > b̥ˈoɐ̯s	Loss of gemination
+b̥ˈoɐ̯s		Final form
+
 "tree": /bˈɑu̯mɑz/ <baumaz>
-	>Bavarian: */b̥ˈou̯m/ - /b̥ˈaːm/ <Bam> [-0.43]
+	>Bavarian: */b̥ˈou̯m/ - /b̥ˈaːm/ <Baam> [-0.43]
 bˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
@@ -176,7 +246,7 @@ bˈou̯m > b̥ˈou̯m	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 b̥ˈou̯m		Final form
 
 "berry": /bˈɑzjɑ̃/ <bazją>
-	>Bavarian: */b̥ˈɛaj/ - /b̥ˈeːɐ/ <Beer> [-0.5]
+	>Bavarian: */b̥ˈeaj/ - /b̥ˈeːɐ/ <Bea> [-0.33]
 bˈɑzjɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑzjɑ̃ > bˈɑzj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -185,11 +255,12 @@ STAGE 2: OLD HIGH GERMAN
 bˈɑrj > bˈɛrj	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 bˈɛrj > b̥ˈɛrj	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-b̥ˈɛrj > b̥ˈɛaj	Postvocalic /r/ is vocalized to /a/
-b̥ˈɛaj		Final form
+b̥ˈɛrj > b̥ˈerj	/ɛ/ merged with /e/
+b̥ˈerj > b̥ˈeaj	Postvocalic /r/ is vocalized to /a/
+b̥ˈeaj		Final form
 
 "mountain": /bˈerɣɑz/ <bergaz>
-	>Bavarian: */b̥ˈɛaɡ̊/ - /b̥ˈɛɐɡ̊/ <Beag> [-0.14]
+	>Bavarian: */b̥ˈeaɡ̊/ - /b̥ˈeɐɡ̊/ <Beag> [-0.14]
 bˈerɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 bˈerɣɑz > bˈerɣɑ	Loss of word final /-(i)z/ suffix
@@ -200,11 +271,12 @@ bˈerɡ > b̥ˈerɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: EARLY NEW HIGH GERMAN
 b̥ˈerɡ̊ > b̥ˈɛrɡ̊	/e/ lowers to /ɛ/ before /r/ in closed syllables
 STAGE 4: BAVARIAN
-b̥ˈɛrɡ̊ > b̥ˈɛaɡ̊	Postvocalic /r/ is vocalized to /a/
-b̥ˈɛaɡ̊		Final form
+b̥ˈɛrɡ̊ > b̥ˈerɡ̊	/ɛ/ merged with /e/
+b̥ˈerɡ̊ > b̥ˈeaɡ̊	Postvocalic /r/ is vocalized to /a/
+b̥ˈeaɡ̊		Final form
 
 "bear": /bˈerɔːː/ <berô>
-	>Bavarian: */b̥ˈɛːa/ - /b̥ˈɛɐ/ <Bär> [-0.33]
+	>Bavarian: */b̥ˈeːa/ - /b̥ˈeɐ/ <Bäa> [-0.33]
 bˈerɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈerɔːː > bˈerɔː	Long vowels are shortened in unstressed syllables
@@ -217,11 +289,12 @@ STAGE 4: EARLY NEW HIGH GERMAN
 b̥ˈer > b̥ˈɛr	/e/ lowers to /ɛ/ before /r/ in closed syllables
 b̥ˈɛr > b̥ˈɛːr	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: BAVARIAN
-b̥ˈɛːr > b̥ˈɛːa	Postvocalic /r/ is vocalized to /a/
-b̥ˈɛːa		Final form
+b̥ˈɛːr > b̥ˈeːr	/ɛ/ merged with /e/
+b̥ˈeːr > b̥ˈeːa	Postvocalic /r/ is vocalized to /a/
+b̥ˈeːa		Final form
 
 "bid": /bˈeu̯ðɑnɑ̃/ <beudaną>
-	>Bavarian: */b̥ˈio̯d̥ə/ - /b̥ˈiːd̥n̩/ <biedn> [-0.44]
+	>Bavarian: */b̥ˈiɐ̯d̥n̩/ - /b̥ˈiːd̥n̩/ <biedn> [-0.2]
 bˈeu̯ðɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈeu̯ðɑnɑ̃ > bˈeu̯ðɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -233,84 +306,14 @@ bˈio̯tɑn > b̥ˈio̯tɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, �
 STAGE 3: MIDDLE HIGH GERMAN
 b̥ˈio̯tɑn > b̥ˈio̯tən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-b̥ˈio̯tən > b̥ˈio̯d̥ən	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-b̥ˈio̯d̥ən > b̥ˈio̯d̥ə	Loss of word-final /n/ after vowels
-b̥ˈio̯d̥ə		Final form
-
-"request": /bˈiðjɑnɑ̃/ <bidjaną>
-	>Bavarian: */b̥ˈitn̩/ - /b̥ˈid̥n̩/ <bitdn> [-0.25]
-bˈiðjɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-bˈiðjɑn > bˈidjɑn	/ð/ > /d/
-bˈidjɑn > bˈiddjɑn	West Germanic gemination before /j/
-STAGE 2: OLD HIGH GERMAN
-bˈiddjɑn > bˈiddɑn	/j/ is lost following two consonants
-bˈiddɑn > bˈittɑn	High German consonant shift: /d/ > /t(t)/
-bˈittɑn > b̥ˈittɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-b̥ˈittɑn > b̥ˈittən	Unstressed vowels reduce to schwa
-STAGE 4: BAVARIAN
-b̥ˈittən > b̥ˈitən	Loss of gemination
-b̥ˈitən > b̥ˈitn	/ə/ dropped between an oral obstruent and a nasal
-b̥ˈitn > b̥ˈitn̩	Final sonorant after obstruent becomes syllabic
-b̥ˈitn̩		Final form
-
-"bind": /bˈindɑnɑ̃/ <bindaną>
-	>Bavarian: */b̥ˈind̥ə/ - /b̥ˈind̥n̩/ <bindn> [-0.22]
-bˈindɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-bˈindɑnɑ̃ > bˈindɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-bˈindɑn > bˈintɑn	High German consonant shift: /d/ > /t(t)/
-bˈintɑn > b̥ˈintɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-b̥ˈintɑn > b̥ˈintən	Unstressed vowels reduce to schwa
-b̥ˈintən > b̥ˈindən	/nt/ revoices to /nd/
-STAGE 4: UPPER GERMAN
-b̥ˈindən > b̥ˈind̥ən	Loss of voicing distinction on stops
-STAGE 5: BAVARIAN
-b̥ˈind̥ən > b̥ˈind̥ə	Loss of word-final /n/ after vowels
-b̥ˈind̥ə		Final form
-
-"bee": /bˈiniz/ <biniz>
-	>Bavarian: */b̥ˈai̯/ - /b̥ˈeɐ̯nə/ <Beane> [-0.5]
-bˈiniz		Etymon
-STAGE 1: WEST GERMANIC
-bˈiniz > bˈini	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-bˈini > b̥ˈini	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-b̥ˈini > b̥ˈinə	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-b̥ˈinə > b̥ˈiːnə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 5: UPPER GERMAN
-b̥ˈiːnə > b̥ˈiːn	Loss of final schwa
-STAGE 6: BAVARIAN
-b̥ˈiːn > b̥ˈai̯n	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-b̥ˈai̯n > b̥ˈai̯	Loss of word-final /n/ after vowels
-b̥ˈai̯		Final form
-
-"bite": /bˈiːtɑnɑ̃/ <bītaną>
-	>Bavarian: */b̥ˈai̯sn̩/ - /b̥ˈoɐ̯sn̩/ <boassn> [-0.22]
-bˈiːtɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-bˈiːtɑn > bˈiːs̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-bˈiːs̻s̻ɑn > b̥ˈiːs̻s̻ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-b̥ˈiːs̻s̻ɑn > b̥ˈiːs̻s̻ən	Unstressed vowels reduce to schwa
-b̥ˈiːs̻s̻ən > b̥ˈiːssən	/s̻/ merged with /s/
-STAGE 4: BAVARIAN
-b̥ˈiːssən > b̥ˈai̯ssən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-b̥ˈai̯ssən > b̥ˈai̯sən	Loss of gemination
-b̥ˈai̯sən > b̥ˈai̯sn	/ə/ dropped between an oral obstruent and a nasal
-b̥ˈai̯sn > b̥ˈai̯sn̩	Final sonorant after obstruent becomes syllabic
-b̥ˈai̯sn̩		Final form
+b̥ˈio̯tən > b̥ˈiɐ̯tən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥ˈiɐ̯tən > b̥ˈiɐ̯d̥ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥ˈiɐ̯d̥ən > b̥ˈiɐ̯d̥n	/ə/ dropped between an oral obstruent and a nasal
+b̥ˈiɐ̯d̥n > b̥ˈiɐ̯d̥n̩	Final sonorant after obstruent becomes syllabic
+b̥ˈiɐ̯d̥n̩		Final form
 
 "leaf": /blˈɑðɑ̃/ <bladą>
-	>Bavarian: */b̥lˈɒt/ - /b̥lˈad̥l̩/ <Bladdl> [-0.56]
+	>Bavarian: */b̥lˈɒd̥/ - /b̥lˈɑd̥l̩/ <Bladdl> [-0.33]
 blˈɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -321,8 +324,9 @@ blˈɑtt > b̥lˈɑtt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: UPPER GERMAN
 b̥lˈɑtt > b̥lˈɒtt	/ɑ/ > /ɒ/
 STAGE 4: BAVARIAN
-b̥lˈɒtt > b̥lˈɒt	Loss of gemination
-b̥lˈɒt		Final form
+b̥lˈɒtt > b̥lˈɒd̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥lˈɒd̥d̥ > b̥lˈɒd̥	Loss of gemination
+b̥lˈɒd̥		Final form
 
 "flower": /blˈɔːmɔːː/ <blōmô>
 	>Bavarian: */b̥lˈuɐ̯m/ - /b̥lˈeɐ̯mə/ <Bleame> [-0.22]
@@ -337,11 +341,11 @@ b̥lˈuo̯mɔː > b̥lˈuo̯mə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 b̥lˈuo̯mə > b̥lˈuo̯m	Loss of final schwa
 STAGE 5: BAVARIAN
-b̥lˈuo̯m > b̥lˈuɐ̯m	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥lˈuo̯m > b̥lˈuɐ̯m	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 b̥lˈuɐ̯m		Final form
 
 "bleed": /blˈɔːθijɑnɑ̃/ <blōþijaną>
-	>Bavarian: */b̥lˈiɐ̯d̥ə/ - /b̥lˈuɐ̯d̥n̩/ <bluadn> [-0.27]
+	>Bavarian: */b̥lˈiɐ̯d̥n̩/ - /b̥lˈuɐ̯d̥n̩/ <bluaddn> [-0.09]
 blˈɔːθijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɔːθijɑnɑ̃ > blˈɔːðijɑnɑ̃	Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
@@ -357,68 +361,36 @@ blˈyə̯tɑn > b̥lˈyə̯tɑn	Upper High German consonant shift: /b, ɡ/ > /b�
 STAGE 3: MIDDLE HIGH GERMAN
 b̥lˈyə̯tɑn > b̥lˈyə̯tən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-b̥lˈyə̯tən > b̥lˈiɐ̯tən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-b̥lˈiɐ̯tən > b̥lˈiɐ̯d̥ən	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-b̥lˈiɐ̯d̥ən > b̥lˈiɐ̯d̥ə	Loss of word-final /n/ after vowels
-b̥lˈiɐ̯d̥ə		Final form
+b̥lˈyə̯tən > b̥lˈiɐ̯tən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥lˈiɐ̯tən > b̥lˈiɐ̯d̥ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥lˈiɐ̯d̥ən > b̥lˈiɐ̯d̥n	/ə/ dropped between an oral obstruent and a nasal
+b̥lˈiɐ̯d̥n > b̥lˈiɐ̯d̥n̩	Final sonorant after obstruent becomes syllabic
+b̥lˈiɐ̯d̥n̩		Final form
 
-"bread": /brˈɑu̯ðɑ̃/ <braudą>
-	>Bavarian: */b̥rˈoːd̥/ - /b̥rˈoɐ̯t/ <Broat> [-0.38]
-brˈɑu̯ðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-brˈɑu̯ð > brˈɑu̯d	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-brˈɑu̯d > brˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-brˈoːd > brˈoːt	High German consonant shift: /d/ > /t(t)/
-brˈoːt > b̥rˈoːt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: BAVARIAN
-b̥rˈoːt > b̥rˈoːd̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-b̥rˈoːd̥		Final form
-
-"breast": /brˈusts/ <brusts>
-	>Bavarian: */b̥rˈuʃt/ - /b̥rˈust/ <Brust> [-0.14]
-brˈusts		Etymon
-STAGE 1: WEST GERMANIC
-brˈusts > brˈust	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-brˈust > b̥rˈust	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-b̥rˈust > b̥rˈuʃt	/s/ > /ʃ/ before another consonant
-b̥rˈuʃt		Final form
-
-"day": /dˈɑɣɑz/ <dagaz>
-	>Bavarian: */tˈɒːɡ̊/ - /d̥ˈoːɡ̊/ <Dog> [-0.43]
-dˈɑɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-(i)z/ suffix
-dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-dˈɑɣ > dˈɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
-dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ > /t(t)/
-tˈɑɡ > tˈɑɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: EARLY NEW HIGH GERMAN
-tˈɑɡ̊ > tˈɑːɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 4: UPPER GERMAN
-tˈɑːɡ̊ > tˈɒːɡ̊	/ɑ/ > /ɒ/
-tˈɒːɡ̊		Final form
-
-"dough": /dˈɑi̯ɣɑz/ <daigaz>
-	>Bavarian: */tˈoɐ̯ɡ̊/ - /d̥ˈoɐ̯ɡ̊/ <Doag> [-0.25]
-dˈɑi̯ɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈɑi̯ɣɑz > dˈɑi̯ɣɑ	Loss of word final /-(i)z/ suffix
-dˈɑi̯ɣɑ > dˈɑi̯ɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-dˈɑi̯ɣ > dˈei̯ɣ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-dˈei̯ɣ > dˈei̯ɡ	/β, ɣ/ > /b, ɡ/ in all positions
-dˈei̯ɡ > tˈei̯ɡ	High German consonant shift: /d/ > /t(t)/
-tˈei̯ɡ > tˈei̯ɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: BAVARIAN
-tˈei̯ɡ̊ > tˈoɐ̯ɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-tˈoɐ̯ɡ̊		Final form
+"bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
+	>Bavarian: */b̥rˈiɡ̊/ - /b̥rˈuɡ̊n̩/ <Bruggn> [-0.33]
+brˈuɣjɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+brˈuɣjɔ̃ > brˈuɣjɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
+brˈuɣjɑ > brˈuɣɣjɑ	West Germanic gemination before /j/
+STAGE 3: OLD HIGH GERMAN
+brˈuɣɣjɑ > brˈyɣɣjɑ	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+brˈyɣɣjɑ > brˈyɣɣɑ	/j/ is lost following two consonants
+brˈyɣɣɑ > brˈyɡɡɑ	/β, ɣ/ > /b, ɡ/ in all positions
+brˈyɡɡɑ > b̥rˈyɡ̊ɡ̊ɑ	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 4: MIDDLE HIGH GERMAN
+b̥rˈyɡ̊ɡ̊ɑ > b̥rˈyɡ̊ɡ̊ə	Unstressed vowels reduce to schwa
+STAGE 5: UPPER GERMAN
+b̥rˈyɡ̊ɡ̊ə > b̥rˈyɡ̊ɡ̊	Loss of final schwa
+STAGE 6: BAVARIAN
+b̥rˈyɡ̊ɡ̊ > b̥rˈiɡ̊ɡ̊	Short /y/ merges with /i/
+b̥rˈiɡ̊ɡ̊ > b̥rˈiɡ̊	Loss of gemination
+b̥rˈiɡ̊		Final form
 
 "dead": /dˈɑu̯ðɑz/ <daudaz>
-	>Bavarian: */tˈoːd̥/ - /d̥ˈou̯d̥/ <doud> [-0.5]
+	>Bavarian: */d̥ˈoːd̥/ - /d̥ˈou̯d̥/ <doud> [-0.25]
 dˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯ðɑz > dˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -428,11 +400,11 @@ STAGE 2: OLD HIGH GERMAN
 dˈɑu̯d > dˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 dˈoːd > tˈoːt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: BAVARIAN
-tˈoːt > tˈoːd̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-tˈoːd̥		Final form
+tˈoːt > d̥ˈoːd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈoːd̥		Final form
 
 "death": /dˈɑu̯θuz/ <dauþuz>
-	>Bavarian: */tˈoːd̥/ - /d̥ˈou̯d̥/ <Doud> [-0.5]
+	>Bavarian: */d̥ˈoːd̥/ - /d̥ˈou̯d̥/ <Doud> [-0.25]
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
@@ -443,43 +415,27 @@ dˈoːθ > tˈoːθ	High German consonant shift: /d/ > /t(t)/
 tˈoːθ > tˈoːd	/θ/ > /d/
 STAGE 3: UPPER GERMAN
 tˈoːd > tˈoːd̥	Loss of voicing distinction on stops
-tˈoːd̥		Final form
-
-"deep": /dˈeu̯pɑz/ <deupaz>
-	>Bavarian: */tˈio̯f/ - /d̥ˈiɐ̯f/ <diaf> [-0.43]
-dˈeu̯pɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
-dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-dˈeu̯p > dˈio̯p	/eu̯~ew/ > /io̯/ when not umlauted
-dˈio̯p > dˈio̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-dˈio̯ff > tˈio̯ff	High German consonant shift: /d/ > /t(t)/
-STAGE 3: BAVARIAN
-tˈio̯ff > tˈio̯f	Loss of gemination
-tˈio̯f		Final form
-
-"expensive": /dˈiu̯rijɑz/ <diurijaz>
-	>Bavarian: */tˈai̯a/ - /d̥ˈai̯a/ <deia> [-0.29]
-dˈiu̯rijɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈiu̯rijɑz > dˈiu̯rijɑ	Loss of word final /-z/ suffix
-dˈiu̯rijɑ > dˈiu̯rij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-dˈiu̯rij > dˈiu̯riː	/ij/ > /iː~j/
-STAGE 2: OLD HIGH GERMAN
-dˈiu̯riː > tˈiu̯riː	High German consonant shift: /d/ > /t(t)/
-STAGE 3: MIDDLE HIGH GERMAN
-tˈiu̯riː > tˈyːriː	/iu̯/ > /yː/
-tˈyːriː > tˈyːrə	Unstressed vowels reduce to schwa
-tˈyːrə > tˈyːr	Word-final /ə/ drops after /r/
 STAGE 4: BAVARIAN
-tˈyːr > tˈiːr	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
-tˈiːr > tˈai̯r	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-tˈai̯r > tˈai̯a	Postvocalic /r/ is vocalized to /a/
-tˈai̯a		Final form
+tˈoːd̥ > d̥ˈoːd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈoːd̥		Final form
+
+"animal": /dˈeu̯zɑ̃/ <deuzą>
+	>Bavarian: */d̥ˈiɐ̯a/ - /d̥ˈiɐ̯/ <Dia> [-0.14]
+dˈeu̯zɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯zɑ̃ > dˈeu̯z	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+dˈeu̯z > dˈeu̯r	/z/ > /r/
+STAGE 2: OLD HIGH GERMAN
+dˈeu̯r > dˈio̯r	/eu̯~ew/ > /io̯/ when not umlauted
+dˈio̯r > tˈio̯r	High German consonant shift: /d/ > /t(t)/
+STAGE 3: BAVARIAN
+tˈio̯r > tˈiɐ̯r	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+tˈiɐ̯r > d̥ˈiɐ̯r	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈiɐ̯r > d̥ˈiɐ̯a	Postvocalic /r/ is vocalized to /a/
+d̥ˈiɐ̯a		Final form
 
 "dream": /drˈɑu̯mɑz/ <draumaz>
-	>Bavarian: */trˈou̯m/ - /d̥rˈaːm/ <Dràm> [-0.71]
+	>Bavarian: */d̥rˈou̯m/ - /d̥rˈaːm/ <Dràm> [-0.38]
 drˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
 drˈɑu̯mɑz > drˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
@@ -487,26 +443,31 @@ drˈɑu̯mɑ > drˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 drˈɑu̯m > drˈou̯m	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 drˈou̯m > trˈou̯m	High German consonant shift: /d/ > /t(t)/
-trˈou̯m		Final form
+STAGE 3: BAVARIAN
+trˈou̯m > d̥rˈou̯m	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈou̯m		Final form
 
-"drive": /drˈiːβɑnɑ̃/ <drībaną>
-	>Bavarian: */trˈai̯b̥ə/ - /d̥rˈai̯b̥n̩/ <dreibn> [-0.36]
-drˈiːβɑnɑ̃		Etymon
+"dream": /drˈɑu̯mijɑnɑ̃/ <draumijaną>
+	>Bavarian: */d̥rˈeːmə/ - /d̥rˈaːma/ <drama> [-0.25]
+drˈɑu̯mijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-drˈiːβɑnɑ̃ > drˈiːβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+drˈɑu̯mijɑnɑ̃ > drˈɑu̯mijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+drˈɑu̯mijɑn > drˈɑu̯mjɑn	/ij/ > /iː~j/
 STAGE 2: OLD HIGH GERMAN
-drˈiːβɑn > drˈiːbɑn	/β, ɣ/ > /b, ɡ/ in all positions
-drˈiːbɑn > trˈiːbɑn	High German consonant shift: /d/ > /t(t)/
-trˈiːbɑn > trˈiːb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+drˈɑu̯mjɑn > drˈøy̯mjɑn	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+drˈøy̯mjɑn > drˈøy̯mɑn	Verbal /-jɑn/ suffix reduces to /-ɑn/
+drˈøy̯mɑn > trˈøy̯mɑn	High German consonant shift: /d/ > /t(t)/
 STAGE 3: MIDDLE HIGH GERMAN
-trˈiːb̥ɑn > trˈiːb̥ən	Unstressed vowels reduce to schwa
+trˈøy̯mɑn > trˈøːmɑn	/øy̯/ > /øː/
+trˈøːmɑn > trˈøːmən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-trˈiːb̥ən > trˈai̯b̥ən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-trˈai̯b̥ən > trˈai̯b̥ə	Loss of word-final /n/ after vowels
-trˈai̯b̥ə		Final form
+trˈøːmən > trˈeːmən	/yː, ø(ː)/ unrounded and merged with /i, e/
+trˈeːmən > d̥rˈeːmən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈeːmən > d̥rˈeːmə	Loss of word-final /n/ after vowels
+d̥rˈeːmə		Final form
 
 "drink": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>Bavarian: */trˈiŋkn̩/ - /d̥rˈiŋa/ <dringa> [-0.62]
+	>Bavarian: */d̥rˈiŋŋ/ - /d̥rˈiŋɡ̊a/ <dringa> [-0.33]
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -515,23 +476,10 @@ drˈiŋkɑn > trˈiŋkɑn	High German consonant shift: /d/ > /t(t)/
 STAGE 3: MIDDLE HIGH GERMAN
 trˈiŋkɑn > trˈiŋkən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-trˈiŋkən > trˈiŋkn	/ə/ dropped between an oral obstruent and a nasal
-trˈiŋkn > trˈiŋkn̩	Final sonorant after obstruent becomes syllabic
-trˈiŋkn̩		Final form
-
-"daughter": /dˈuxtɛːr/ <duhtēr>
-	>Bavarian: */tˈoxta/ - /tˈɔxta/ <Tochta> [-0.17]
-dˈuxtɛːr		Etymon
-STAGE 1: NORTHWEST GERMANIC
-dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-dˈoxtɛːr > dˈoxtɛr	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-dˈoxtɛr > tˈoxtɛr	High German consonant shift: /d/ > /t(t)/
-STAGE 3: MIDDLE HIGH GERMAN
-tˈoxtɛr > tˈoxtər	Unstressed vowels reduce to schwa
-STAGE 4: BAVARIAN
-tˈoxtər > tˈoxta	Postvocalic /r/ is vocalized to /a/
-tˈoxta		Final form
+trˈiŋkən > d̥rˈiŋɡ̊ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈiŋɡ̊ən > d̥rˈiŋɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+d̥rˈiŋɡ̊n > d̥rˈiŋŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+d̥rˈiŋŋ		Final form
 
 "I": /ˈek/ <ek>
 	>Bavarian: */ˈɪx/ - /ˈi/ <i> [-0.67]
@@ -544,7 +492,7 @@ STAGE 2: BAVARIAN
 ˈɪx		Final form
 
 "earth": /ˈerθɔː/ <erþō>
-	>Bavarian: */ˈɛad̥/ - /ˈeɐd̥/ <Ead> [-0.4]
+	>Bavarian: */ˈead̥/ - /ˈeɐd̥n̩/ <Eadn> [-0.43]
 ˈerθɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
@@ -559,27 +507,12 @@ STAGE 5: UPPER GERMAN
 ˈɛrdə > ˈɛrd̥ə	Loss of voicing distinction on stops
 ˈɛrd̥ə > ˈɛrd̥	Loss of final schwa
 STAGE 6: BAVARIAN
-ˈɛrd̥ > ˈɛad̥	Postvocalic /r/ is vocalized to /a/
-ˈɛad̥		Final form
-
-"eat": /ˈetɑnɑ̃/ <etaną>
-	>Bavarian: */ˈesn̩/ - /ˈɛsn̩/ <essn> [-0.2]
-ˈetɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ˈetɑn > ˈes̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-ˈes̻s̻ɑn > ˈes̻s̻ən	Unstressed vowels reduce to schwa
-ˈes̻s̻ən > ˈessən	/s̻/ merged with /s/
-STAGE 4: BAVARIAN
-ˈessən > ˈesən	Loss of gemination
-ˈesən > ˈesn	/ə/ dropped between an oral obstruent and a nasal
-ˈesn > ˈesn̩	Final sonorant after obstruent becomes syllabic
-ˈesn̩		Final form
+ˈɛrd̥ > ˈerd̥	/ɛ/ merged with /e/
+ˈerd̥ > ˈead̥	Postvocalic /r/ is vocalized to /a/
+ˈead̥		Final form
 
 "father": /ɸˈɑðɛːr/ <fadēr>
-	>Bavarian: */fˈɒta/ - /fˈoːd̥a/ <Voda> [-0.57]
+	>Bavarian: */fˈɒd̥a/ - /fˈɒːd̥a/ <Vådda> [-0.14]
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -593,12 +526,31 @@ fˈɑttɛr > fˈɑttər	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 fˈɑttər > fˈɒttər	/ɑ/ > /ɒ/
 STAGE 6: BAVARIAN
-fˈɒttər > fˈɒtər	Loss of gemination
-fˈɒtər > fˈɒta	Postvocalic /r/ is vocalized to /a/
-fˈɒta		Final form
+fˈɒttər > fˈɒd̥d̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+fˈɒd̥d̥ər > fˈɒd̥ər	Loss of gemination
+fˈɒd̥ər > fˈɒd̥a	Postvocalic /r/ is vocalized to /a/
+fˈɒd̥a		Final form
+
+"fast": /ɸˈɑstuz/ <fastuz>
+	>Bavarian: */fˈesd̥/ - /fˈeʃd̥/ <feschd> [-0.17]
+ɸˈɑstuz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɑstuz > ɸˈɑstu	Loss of word final /-z/ suffix
+ɸˈɑstu > ɸˈɑstiː	Adjectival /u/ suffix > /iː/
+ɸˈɑstiː > fˈɑstiː	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈɑstiː > fˈɛstiː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+STAGE 3: MIDDLE HIGH GERMAN
+fˈɛstiː > fˈɛstə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+fˈɛstə > fˈɛst	Loss of final schwa
+STAGE 5: BAVARIAN
+fˈɛst > fˈest	/ɛ/ merged with /e/
+fˈest > fˈesd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+fˈesd̥		Final form
 
 "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Bavarian: */fˈio̯a/ - /fˈiɐ/ <vier> [-0.5]
+	>Bavarian: */fˈiɐ̯a/ - /fˈiɐ̯rə/ <viare> [-0.29]
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -609,8 +561,9 @@ STAGE 3: OLD HIGH GERMAN
 fˈewwɔr > fˈewɔr	/w/ lost before rounded vowels
 fˈewɔr > fˈio̯r	/eu̯~ew/ > /io̯/ when not umlauted
 STAGE 4: BAVARIAN
-fˈio̯r > fˈio̯a	Postvocalic /r/ is vocalized to /a/
-fˈio̯a		Final form
+fˈio̯r > fˈiɐ̯r	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+fˈiɐ̯r > fˈiɐ̯a	Postvocalic /r/ is vocalized to /a/
+fˈiɐ̯a		Final form
 
 "finger": /ɸˈiŋɡrɑz/ <fingraz>
 	>Bavarian: */fˈiŋɡ̊a/ - /fˈiŋa/ <Finga> [-0.29]
@@ -627,22 +580,6 @@ fˈiŋɡ̊ar > fˈiŋɡ̊ər	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
 fˈiŋɡ̊ər > fˈiŋɡ̊a	Postvocalic /r/ is vocalized to /a/
 fˈiŋɡ̊a		Final form
-
-"find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Bavarian: */fˈind̥ə/ - /fˈind̥n̩/ <findn> [-0.25]
-ɸˈinθɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈinθɑn > fˈinθɑn	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-fˈinθɑn > fˈindɑn	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-fˈindɑn > fˈindən	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-fˈindən > fˈind̥ən	Loss of voicing distinction on stops
-STAGE 5: BAVARIAN
-fˈind̥ən > fˈind̥ə	Loss of word-final /n/ after vowels
-fˈind̥ə		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
 	>Bavarian: */fˈiʃ/ - /fˈiːʃ/ <Fiisch> [-0.2]
@@ -668,27 +605,11 @@ flˈei̯ski > flˈei̯ʃʃ	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 flˈei̯ʃʃ > flˈei̯ʃ	/ʃʃ/ > /ʃ/
 STAGE 4: BAVARIAN
-flˈei̯ʃ > flˈoɐ̯ʃ	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+flˈei̯ʃ > flˈoɐ̯ʃ	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 flˈoɐ̯ʃ		Final form
 
-"fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Bavarian: */flˈio̯ɡ̊ə/ - /flˈiɐ̯ŋn̩/ <fliangn> [-0.44]
-ɸlˈeu̯ɣɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸlˈeu̯ɣɑn > flˈeu̯ɣɑn	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-flˈeu̯ɣɑn > flˈio̯ɣɑn	/eu̯~ew/ > /io̯/ when not umlauted
-flˈio̯ɣɑn > flˈio̯ɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-flˈio̯ɡɑn > flˈio̯ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-flˈio̯ɡ̊ɑn > flˈio̯ɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: BAVARIAN
-flˈio̯ɡ̊ən > flˈio̯ɡ̊ə	Loss of word-final /n/ after vowels
-flˈio̯ɡ̊ə		Final form
-
 "housefly": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
-	>Bavarian: */flˈio̯ɡ̊/ - /flˈujɡ̊/ <Fluig> [-0.38]
+	>Bavarian: */flˈiɐ̯ɡ̊/ - /flˈiɐɡ̊a/ <Fliaga> [-0.25]
 ɸlˈeu̯ɣɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸlˈeu̯ɣɔ̃ː > ɸlˈeu̯ɣɔ̃	Long vowels are shortened in unstressed syllables
@@ -703,7 +624,9 @@ STAGE 4: MIDDLE HIGH GERMAN
 flˈio̯ɡ̊ɑ > flˈio̯ɡ̊ə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 flˈio̯ɡ̊ə > flˈio̯ɡ̊	Loss of final schwa
-flˈio̯ɡ̊		Final form
+STAGE 6: BAVARIAN
+flˈio̯ɡ̊ > flˈiɐ̯ɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+flˈiɐ̯ɡ̊		Final form
 
 "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
 	>Bavarian: */fˈiɐ̯lə/ - /fˈujn/ <fuin> [-0.71]
@@ -719,7 +642,7 @@ fˈyə̯ljɑn > fˈyə̯lɑn	Verbal /-jɑn/ suffix reduces to /-ɑn/
 STAGE 3: MIDDLE HIGH GERMAN
 fˈyə̯lɑn > fˈyə̯lən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-fˈyə̯lən > fˈiɐ̯lən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+fˈyə̯lən > fˈiɐ̯lən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 fˈiɐ̯lən > fˈiɐ̯lə	Loss of word-final /n/ after vowels
 fˈiɐ̯lə		Final form
 
@@ -731,46 +654,12 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 fˈɔːr > fˈuo̯r	Stressed /ɔː/ > /uo̯/
 STAGE 3: BAVARIAN
-fˈuo̯r > fˈuɐ̯r	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+fˈuo̯r > fˈuɐ̯r	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 fˈuɐ̯r > fˈuɐ̯a	Postvocalic /r/ is vocalized to /a/
 fˈuɐ̯a		Final form
 
-"woman": /ɸrˈɑwjɔ̃ː/ <frawjǭ>
-	>Bavarian: */frˈou̯/ - /frˈau̯/ <Frau> [-0.17]
-ɸrˈɑwjɔ̃ː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸrˈɑwjɔ̃ː > ɸrˈɑwjɔ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-ɸrˈɑwjɔ̃ > ɸrˈɑwɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
-ɸrˈɑwɑ > frˈɑwɑ	/ɸ/ > /f/
-STAGE 3: OLD HIGH GERMAN
-frˈɑwɑ > frˈou̯ɑ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-STAGE 4: MIDDLE HIGH GERMAN
-frˈou̯ɑ > frˈou̯ə	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-frˈou̯ə > frˈou̯	Loss of final schwa
-frˈou̯		Final form
-
-"freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
-	>Bavarian: */frˈio̯sn̩/ - /frˈiːrn̩/ <friern> [-0.33]
-ɸrˈeu̯sɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸrˈeu̯sɑn > frˈeu̯sɑn	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-frˈeu̯sɑn > frˈio̯sɑn	/eu̯~ew/ > /io̯/ when not umlauted
-STAGE 3: MIDDLE HIGH GERMAN
-frˈio̯sɑn > frˈio̯sən	Unstressed vowels reduce to schwa
-frˈio̯sən > frˈio̯zən	Initial and intervocalic /s/ > /z/
-STAGE 4: UPPER GERMAN
-frˈio̯zən > frˈio̯sən	Loss of voicing distinction on stops
-STAGE 5: BAVARIAN
-frˈio̯sən > frˈio̯sn	/ə/ dropped between an oral obstruent and a nasal
-frˈio̯sn > frˈio̯sn̩	Final sonorant after obstruent becomes syllabic
-frˈio̯sn̩		Final form
-
 "fox": /ɸˈuxsɑz/ <fuhsaz>
-	>Bavarian: */fˈoxs/ - /fˈuks/ <Fuchs> [-0.4]
+	>Bavarian: */fˈoxs/ - /fˈuɡ̊s/ <*Fux> [-0.5]
 ɸˈuxsɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -779,25 +668,6 @@ STAGE 2: WEST GERMANIC
 ɸˈoxsɑ > ɸˈoxs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈoxs > fˈoxs	/ɸ/ > /f/
 fˈoxs		Final form
-
-"follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
-	>Bavarian: */fˈojɡ̊ə/ - /fˈojɡ̊n̩/ <foign> [-0.25]
-ɸˈulɣɑːnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈolɣɑn > fˈolɣɑn	/ɸ/ > /f/
-STAGE 3: OLD HIGH GERMAN
-fˈolɣɑn > fˈolɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-fˈolɡɑn > fˈolɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 4: MIDDLE HIGH GERMAN
-fˈolɡ̊ɑn > fˈolɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 5: BAVARIAN
-fˈolɡ̊ən > fˈolɡ̊ə	Loss of word-final /n/ after vowels
-fˈolɡ̊ə > fˈojɡ̊ə	/l/ > /j/ in syllable coda
-fˈojɡ̊ə		Final form
 
 "for": /ɸˈuri/ <furi>
 	>Bavarian: */fˈai̯a/ - /fˈiɐ/ <fia> [-0.5]
@@ -812,13 +682,13 @@ fˈyrə > fˈyr	Word-final /ə/ drops after /r/
 STAGE 4: EARLY NEW HIGH GERMAN
 fˈyr > fˈyːr	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: BAVARIAN
-fˈyːr > fˈiːr	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+fˈyːr > fˈiːr	/yː, ø(ː)/ unrounded and merged with /i, e/
 fˈiːr > fˈai̯r	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 fˈai̯r > fˈai̯a	Postvocalic /r/ is vocalized to /a/
 fˈai̯a		Final form
 
 "ghost": /ɣˈɑi̯stɑz/ <gaistaz>
-	>Bavarian: */ɡ̊ˈoɐ̯ʃt/ - /ɡ̊ˈist/ <Gist> [-0.5]
+	>Bavarian: */ɡ̊ˈoɐ̯ʃd̥/ - /ɡ̊ˈai̯ʃd̥/ <Geischd> [-0.22]
 ɣˈɑi̯stɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑi̯stɑz > ɣˈɑi̯stɑ	Loss of word final /-(i)z/ suffix
@@ -829,57 +699,36 @@ STAGE 2: OLD HIGH GERMAN
 ɡˈei̯st > ɡ̊ˈei̯st	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 ɡ̊ˈei̯st > ɡ̊ˈei̯ʃt	/s/ > /ʃ/ before another consonant
 STAGE 3: BAVARIAN
-ɡ̊ˈei̯ʃt > ɡ̊ˈoɐ̯ʃt	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-ɡ̊ˈoɐ̯ʃt		Final form
+ɡ̊ˈei̯ʃt > ɡ̊ˈoɐ̯ʃt	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ɡ̊ˈoɐ̯ʃt > ɡ̊ˈoɐ̯ʃd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ɡ̊ˈoɐ̯ʃd̥		Final form
 
-"go": /ɣˈɑŋɡɑnɑ̃/ <ganganą>
-	>Bavarian: */ɡ̊ˈɒŋɡ̊ə/ - /ɡ̊ˈeŋan/ <gengan> [-0.5]
-ɣˈɑŋɡɑnɑ̃		Etymon
+"go": /ɣˈɑːnɑ̃/ <gāną>
+	>Bavarian: */ɡ̊ˈɒː/ - /ɡ̊ˈeː/ <gee> [-0.2]
+ɣˈɑːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-ɣˈɑŋɡɑnɑ̃ > ɣˈɑŋɡɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣˈɑːnɑ̃ > ɣˈɑːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ɣˈɑŋɡɑn > ɡˈɑŋɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈɑŋɡɑn > ɡ̊ˈɑŋɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-ɡ̊ˈɑŋɡ̊ɑn > ɡ̊ˈɑŋɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-ɡ̊ˈɑŋɡ̊ən > ɡ̊ˈɒŋɡ̊ən	/ɑ/ > /ɒ/
-STAGE 5: BAVARIAN
-ɡ̊ˈɒŋɡ̊ən > ɡ̊ˈɒŋɡ̊ə	Loss of word-final /n/ after vowels
-ɡ̊ˈɒŋɡ̊ə		Final form
-
-"yarn": /ɣˈɑrnɑ̃/ <garną>
-	>Bavarian: */ɡ̊ˈɒan/ - /ɡ̊ˈarn/ <Garn> [-0.33]
-ɣˈɑrnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ɣˈɑrn > ɡˈɑrn	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈɑrn > ɡ̊ˈɑrn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+ɣˈɑːn > ɡˈɑːn	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈɑːn > ɡ̊ˈɑːn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: UPPER GERMAN
-ɡ̊ˈɑrn > ɡ̊ˈɒrn	/ɑ/ > /ɒ/
+ɡ̊ˈɑːn > ɡ̊ˈɒːn	/ɑ/ > /ɒ/
 STAGE 4: BAVARIAN
-ɡ̊ˈɒrn > ɡ̊ˈɒan	Postvocalic /r/ is vocalized to /a/
-ɡ̊ˈɒan		Final form
+ɡ̊ˈɒːn > ɡ̊ˈɒː	Loss of word-final /n/ after vowels
+ɡ̊ˈɒː		Final form
 
-"give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Bavarian: */ɡ̊ˈeːb̥ə/ - /ɡ̊ˈeːm/ <gebn> [-0.38]
-ɣˈeβɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ɣˈeβɑn > ɡˈebɑn	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈebɑn > ɡ̊ˈeb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-ɡ̊ˈeb̥ɑn > ɡ̊ˈeb̥ən	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-ɡ̊ˈeb̥ən > ɡ̊ˈeːb̥ən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 5: BAVARIAN
-ɡ̊ˈeːb̥ən > ɡ̊ˈeːb̥ə	Loss of word-final /n/ after vowels
-ɡ̊ˈeːb̥ə		Final form
+"goose": /ɣˈɑns/ <gans>
+	>Bavarian: */ɡ̊ˈɒns/ - /ɡ̊ˈɑns/ <Gans> [-0.17]
+ɣˈɑns		Etymon
+STAGE 1: OLD HIGH GERMAN
+ɣˈɑns > ɡˈɑns	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈɑns > ɡ̊ˈɑns	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 2: UPPER GERMAN
+ɡ̊ˈɑns > ɡ̊ˈɒns	/ɑ/ > /ɒ/
+ɡ̊ˈɒns		Final form
 
 "yellow": /ɣˈelwɑz/ <gelwaz>
-	>Bavarian: */ɡ̊ˈejʋ/ - /ɡ̊ˈejb̥/ <gejb> [-0.29]
+	>Bavarian: */ɡ̊ˈejʋ/ - /ɡ̊ˈejb̥/ <gäjb> [-0.29]
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelwɑ	Loss of word final /-z/ suffix
@@ -892,20 +741,6 @@ STAGE 3: UPPER GERMAN
 STAGE 4: BAVARIAN
 ɡ̊ˈelʋ > ɡ̊ˈejʋ	/l/ > /j/ in syllable coda
 ɡ̊ˈejʋ		Final form
-
-"grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Bavarian: */ɡ̊rˈɒːs/ - /ɡ̊rˈoːs/ <Gros> [-0.14]
-ɣrˈɑsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ɣrˈɑs > ɡrˈɑs	/β, ɣ/ > /b, ɡ/ in all positions
-ɡrˈɑs > ɡ̊rˈɑs	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: EARLY NEW HIGH GERMAN
-ɡ̊rˈɑs > ɡ̊rˈɑːs	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 4: UPPER GERMAN
-ɡ̊rˈɑːs > ɡ̊rˈɒːs	/ɑ/ > /ɒ/
-ɡ̊rˈɒːs		Final form
 
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>Bavarian: */ɡ̊rˈoːs/ - /ɡ̊rˈou̯s/ <grous> [-0.25]
@@ -939,12 +774,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ɡ̊rˈyə̯nə > ɡ̊rˈyə̯n	Loss of final schwa
 STAGE 5: BAVARIAN
-ɡ̊rˈyə̯n > ɡ̊rˈiɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ɡ̊rˈyə̯n > ɡ̊rˈiɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ɡ̊rˈiɐ̯n > ɡ̊rˈiɐ̯	Loss of word-final /n/ after vowels
 ɡ̊rˈiɐ̯		Final form
 
 "god": /ɣˈuðɑ̃/ <gudą>
-	>Bavarian: */ɡ̊ˈot/ - /ɡ̊ˈɔt/ <Gott> [-0.2]
+	>Bavarian: */ɡ̊ˈod̥/ - /ɡ̊ˈoːd̥/ <Good> [-0.14]
 ɣˈuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -956,11 +791,12 @@ STAGE 3: OLD HIGH GERMAN
 ɡˈod > ɡˈott	High German consonant shift: /d/ > /t(t)/
 ɡˈott > ɡ̊ˈott	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 4: BAVARIAN
-ɡ̊ˈott > ɡ̊ˈot	Loss of gemination
-ɡ̊ˈot		Final form
+ɡ̊ˈott > ɡ̊ˈod̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ɡ̊ˈod̥d̥ > ɡ̊ˈod̥	Loss of gemination
+ɡ̊ˈod̥		Final form
 
 "have": /xˈɑβjɑnɑ̃/ <habjaną>
-	>Bavarian: */hˈɛb̥ə/ - /hˈoːm/ <hom> [-0.67]
+	>Bavarian: */hˈem/ - /hˈɑːm/ <hām> [-0.4]
 xˈɑβjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑβjɑnɑ̃ > xˈɑβjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -974,31 +810,14 @@ hˈɛbbɑn > hˈɛb̥b̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, �
 STAGE 3: MIDDLE HIGH GERMAN
 hˈɛb̥b̥ɑn > hˈɛb̥b̥ən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-hˈɛb̥b̥ən > hˈɛb̥ən	Loss of gemination
-hˈɛb̥ən > hˈɛb̥ə	Loss of word-final /n/ after vowels
-hˈɛb̥ə		Final form
-
-"holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Bavarian: */hˈoɐ̯lik/ - /hˈai̯liɡ̊/ <heilig> [-0.44]
-xˈɑi̯lɑɣɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
-xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-hˈɑi̯lɑɣ > hˈei̯lɑɣ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-hˈei̯lɑɣ > hˈei̯lɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
-hˈei̯lɑɡ > hˈei̯lɑɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-hˈei̯lɑɡ̊ > hˈei̯ləɡ̊	Unstressed vowels reduce to schwa
-hˈei̯ləɡ̊ > hˈei̯liɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
-STAGE 4: BAVARIAN
-hˈei̯liɡ̊ > hˈoɐ̯liɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-hˈoɐ̯liɡ̊ > hˈoɐ̯lik	Boarische Sülmschnitgsez: Stops become fortis following short vowels
-hˈoɐ̯lik		Final form
+hˈɛb̥b̥ən > hˈeb̥b̥ən	/ɛ/ merged with /e/
+hˈeb̥b̥ən > hˈeb̥ən	Loss of gemination
+hˈeb̥ən > hˈeb̥n	/ə/ dropped between an oral obstruent and a nasal
+hˈeb̥n > hˈem	Final /b̥n/ > /b̥m/ > /m/
+hˈem		Final form
 
 "hand": /xˈɑnduz/ <handuz>
-	>Bavarian: */hˈɒnd̥/ - /hˈɔnd̥/ <Hond> [-0.17]
+	>Bavarian: */hˈɒnd̥/ - /hˈund̥/ <Hund> [-0.17]
 xˈɑnduz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑnduz > xˈɑndu	Loss of word final /-(i)z/ suffix
@@ -1014,7 +833,7 @@ hˈɒnd > hˈɒnd̥	Loss of voicing distinction on stops
 hˈɒnd̥		Final form
 
 "hen": /xˈɑnjɔː/ <hanjō>
-	>Bavarian: */hˈɛ/ - /hˈena/ <Hena> [-0.6]
+	>Bavarian: */hˈe/ - /hˈeːna/ <Heena> [-0.5]
 xˈɑnjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑnjɔː > xˈɑnjɔ	Long vowels are shortened in unstressed syllables
@@ -1030,30 +849,13 @@ hˈɛnnɔː > hˈɛnnə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 hˈɛnnə > hˈɛnn	Loss of final schwa
 STAGE 6: BAVARIAN
-hˈɛnn > hˈɛn	Loss of gemination
-hˈɛn > hˈɛ	Loss of word-final /n/ after vowels
-hˈɛ		Final form
-
-"hare": /xˈɑsɔːː/ <hasô>
-	>Bavarian: */hˈɒːs/ - /hˈoːs/ <Hos> [-0.2]
-xˈɑsɔːː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
-STAGE 3: MIDDLE HIGH GERMAN
-hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
-hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
-STAGE 4: EARLY NEW HIGH GERMAN
-hˈɑzə > hˈɑːzə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 5: UPPER GERMAN
-hˈɑːzə > hˈɒːzə	/ɑ/ > /ɒ/
-hˈɒːzə > hˈɒːsə	Loss of voicing distinction on stops
-hˈɒːsə > hˈɒːs	Loss of final schwa
-hˈɒːs		Final form
+hˈɛnn > hˈenn	/ɛ/ merged with /e/
+hˈenn > hˈen	Loss of gemination
+hˈen > hˈe	Loss of word-final /n/ after vowels
+hˈe		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Bavarian: */hˈou̯b̥ət/ - /hˈaːpt/ <Hapt> [-0.67]
+	>Bavarian: */hˈou̯b̥d̥/ - /hˈaːb̥d̥/ <Hapt> [-0.33]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1067,8 +869,10 @@ hˈou̯butt > hˈou̯b̥utt	Upper High German consonant shift: /b, ɡ/ > /b̥, �
 STAGE 3: MIDDLE HIGH GERMAN
 hˈou̯b̥utt > hˈou̯b̥ətt	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-hˈou̯b̥ətt > hˈou̯b̥ət	Loss of gemination
-hˈou̯b̥ət		Final form
+hˈou̯b̥ətt > hˈou̯b̥əd̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+hˈou̯b̥əd̥d̥ > hˈou̯b̥əd̥	Loss of gemination
+hˈou̯b̥əd̥ > hˈou̯b̥d̥	/ə/ dropped between an oral obstruent and a nasal
+hˈou̯b̥d̥		Final form
 
 "high": /xˈɑu̯xɑz/ <hauhaz>
 	>Bavarian: */hˈoːx/ - /hˈou̯x/ <houch> [-0.33]
@@ -1082,7 +886,7 @@ hˈɑu̯x > hˈoːx	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 hˈoːx		Final form
 
 "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
-	>Bavarian: */hˈeːrə/ - /hˈeɐn/ <hearn> [-0.5]
+	>Bavarian: */hˈeːrə/ - /hˈeːɐn/ <hean> [-0.33]
 xˈɑu̯zijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯zijɑnɑ̃ > xˈɑu̯zijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1096,7 +900,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 hˈøy̯rɑn > hˈøːrɑn	/øy̯/ > /øː/
 hˈøːrɑn > hˈøːrən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-hˈøːrən > hˈeːrən	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+hˈøːrən > hˈeːrən	/yː, ø(ː)/ unrounded and merged with /i, e/
 hˈeːrən > hˈeːrə	Loss of word-final /n/ after vowels
 hˈeːrə		Final form
 
@@ -1112,7 +916,7 @@ hˈie̯r > hˈie̯a	Postvocalic /r/ is vocalized to /a/
 hˈie̯a		Final form
 
 "help": /xˈelpɑnɑ̃/ <helpaną>
-	>Bavarian: */hˈejp͡fn̩/ - /hˈojfn̩/ <hoifn> [-0.33]
+	>Bavarian: */hˈejb̥͡v̥n̩/ - /hˈejfa/ <häiffa> [-0.64]
 xˈelpɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈelpɑnɑ̃ > xˈelpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1122,10 +926,11 @@ hˈelpɑn > hˈelp͡fɑn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ
 STAGE 3: MIDDLE HIGH GERMAN
 hˈelp͡fɑn > hˈelp͡fən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-hˈelp͡fən > hˈelp͡fn	/ə/ dropped between an oral obstruent and a nasal
-hˈelp͡fn > hˈelp͡fn̩	Final sonorant after obstruent becomes syllabic
-hˈelp͡fn̩ > hˈejp͡fn̩	/l/ > /j/ in syllable coda
-hˈejp͡fn̩		Final form
+hˈelp͡fən > hˈelb̥͡v̥ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+hˈelb̥͡v̥ən > hˈelb̥͡v̥n	/ə/ dropped between an oral obstruent and a nasal
+hˈelb̥͡v̥n > hˈelb̥͡v̥n̩	Final sonorant after obstruent becomes syllabic
+hˈelb̥͡v̥n̩ > hˈejb̥͡v̥n̩	/l/ > /j/ in syllable coda
+hˈejb̥͡v̥n̩		Final form
 
 "hair": /xˈɛːrɑ̃/ <hērą>
 	>Bavarian: */hˈɒːa/ - /hˈoɐ̯/ <Hoar> [-0.6]
@@ -1142,7 +947,7 @@ hˈɒːr > hˈɒːa	Postvocalic /r/ is vocalized to /a/
 hˈɒːa		Final form
 
 "heart": /xˈertɔːː/ <hertô>
-	>Bavarian: */hˈɛaʦ/ - /hˈeɐʦ/ <Herz> [-0.4]
+	>Bavarian: */hˈeaʦ/ - /hˈeɐʦ/ <Herz> [-0.2]
 xˈertɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈertɔːː > xˈertɔː	Long vowels are shortened in unstressed syllables
@@ -1157,8 +962,30 @@ hˈerʦə > hˈɛrʦə	/e/ lowers to /ɛ/ before /r/ in closed syllables
 STAGE 6: UPPER GERMAN
 hˈɛrʦə > hˈɛrʦ	Loss of final schwa
 STAGE 7: BAVARIAN
-hˈɛrʦ > hˈɛaʦ	Postvocalic /r/ is vocalized to /a/
-hˈɛaʦ		Final form
+hˈɛrʦ > hˈerʦ	/ɛ/ merged with /e/
+hˈerʦ > hˈeaʦ	Postvocalic /r/ is vocalized to /a/
+hˈeaʦ		Final form
+
+"laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
+	>Bavarian: */lˈɒxn̩/ - /lˈɒːxa/ <lācha> [-0.5]
+xlˈɑxjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xlˈɑxjɑn > hlˈɑhjɑn	/x/ > /h/ except before obstruents or word-finally
+hlˈɑhjɑn > l̥ˈɑhjɑn	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
+l̥ˈɑhjɑn > lˈɑhjɑn	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+lˈɑhjɑn > lˈɑhhjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+lˈɑhhjɑn > lˈɑxxɑn	/hh(j)/ > /xx/
+STAGE 3: MIDDLE HIGH GERMAN
+lˈɑxxɑn > lˈɑxxən	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+lˈɑxxən > lˈɒxxən	/ɑ/ > /ɒ/
+STAGE 5: BAVARIAN
+lˈɒxxən > lˈɒxən	Loss of gemination
+lˈɒxən > lˈɒxn	/ə/ dropped between an oral obstruent and a nasal
+lˈɒxn > lˈɒxn̩	Final sonorant after obstruent becomes syllabic
+lˈɒxn̩		Final form
 
 "leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
 	>Bavarian: */lˈou̯fn̩/ - /lˈafa/ <laffa> [-0.62]
@@ -1179,21 +1006,8 @@ lˈou̯fən > lˈou̯fn	/ə/ dropped between an oral obstruent and a nasal
 lˈou̯fn > lˈou̯fn̩	Final sonorant after obstruent becomes syllabic
 lˈou̯fn̩		Final form
 
-"ring": /xrˈiŋɡɑz/ <hringaz>
-	>Bavarian: */rˈiŋɡ̊/ - /rˈiŋ/ <Ring> [-0.33]
-xrˈiŋɡɑz		Etymon
-STAGE 1: WEST GERMANIC
-xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-(i)z/ suffix
-xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xrˈiŋɡ > hrˈiŋɡ	/x/ > /h/ except before obstruents or word-finally
-hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-STAGE 2: OLD HIGH GERMAN
-rˈiŋɡ > rˈiŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-rˈiŋɡ̊		Final form
-
 "ridge": /xrˈuɣjɑz/ <hrugjaz>
-	>Bavarian: */rˈuɡ̊/ - /rˈukn̩/ <Ruckn> [-0.5]
+	>Bavarian: */rˈiɡ̊/ - /rˈuɡ̊a/ <Rugga> [-0.33]
 xrˈuɣjɑz		Etymon
 STAGE 1: WEST GERMANIC
 xrˈuɣjɑz > xrˈuɣjɑ	Loss of word final /-(i)z/ suffix
@@ -1208,12 +1022,12 @@ rˈyɣɣj > rˈyɣɣ	/j/ is lost following two consonants
 rˈyɣɣ > rˈyɡɡ	/β, ɣ/ > /b, ɡ/ in all positions
 rˈyɡɡ > rˈyɡ̊ɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-rˈyɡ̊ɡ̊ > rˈuɡ̊ɡ̊	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-rˈuɡ̊ɡ̊ > rˈuɡ̊	Loss of gemination
-rˈuɡ̊		Final form
+rˈyɡ̊ɡ̊ > rˈiɡ̊ɡ̊	Short /y/ merges with /i/
+rˈiɡ̊ɡ̊ > rˈiɡ̊	Loss of gemination
+rˈiɡ̊		Final form
 
 "honey": /xˈunɑɣɑ̃/ <hunagą>
-	>Bavarian: */hˈoːnik/ - /hˈɛŋ/ <Heng> [-0.71]
+	>Bavarian: */hˈoːniɡ̊/ - /hˈuŋɡ̊/ <Hunk> [-0.5]
 xˈunɑɣɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑɣɑ̃ > xˈonɑɣɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1228,12 +1042,45 @@ hˈonɑɡ̊ > hˈonəɡ̊	Unstressed vowels reduce to schwa
 hˈonəɡ̊ > hˈoniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 5: EARLY NEW HIGH GERMAN
 hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 6: BAVARIAN
-hˈoːniɡ̊ > hˈoːnik	Boarische Sülmschnitgsez: Stops become fortis following short vowels
-hˈoːnik		Final form
+hˈoːniɡ̊		Final form
+
+"hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
+	>Bavarian: */hˈund̥rəd̥/ - /hˈund̥ad̥/ <hundad> [-0.2]
+xˈundɑrɑðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈundɑrɑð > hˈundɑrɑð	/x/ > /h/ except before obstruents or word-finally
+hˈundɑrɑð > hˈundɑrɑd	/ð/ > /d/
+hˈundɑrɑd > hˈundrɑd	Intertonic short non-high vowels lost
+STAGE 2: OLD HIGH GERMAN
+hˈundrɑd > hˈuntrɑtt	High German consonant shift: /d/ > /t(t)/
+STAGE 3: MIDDLE HIGH GERMAN
+hˈuntrɑtt > hˈuntrətt	Unstressed vowels reduce to schwa
+hˈuntrətt > hˈundrətt	/nt/ revoices to /nd/
+STAGE 4: UPPER GERMAN
+hˈundrətt > hˈund̥rətt	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+hˈund̥rətt > hˈund̥rəd̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+hˈund̥rəd̥d̥ > hˈund̥rəd̥	Loss of gemination
+hˈund̥rəd̥		Final form
+
+"hunger": /xˈuŋɡruz/ <hungruz>
+	>Bavarian: */hˈuŋɡ̊a/ - /hˈuŋa/ <Hunga> [-0.29]
+xˈuŋɡruz		Etymon
+STAGE 1: WEST GERMANIC
+xˈuŋɡruz > xˈuŋɡru	Loss of word final /-(i)z/ suffix
+xˈuŋɡru > hˈuŋɡru	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD HIGH GERMAN
+hˈuŋɡru > hˈuŋɡur	Liquid metathesis
+hˈuŋɡur > hˈuŋɡ̊ur	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+hˈuŋɡ̊ur > hˈuŋɡ̊ər	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+hˈuŋɡ̊ər > hˈuŋɡ̊a	Postvocalic /r/ is vocalized to /a/
+hˈuŋɡ̊a		Final form
 
 "horn": /xˈurnɑ̃/ <hurną>
-	>Bavarian: */hˈoan/ - /hˈoɐ̯n/ <Hoan> [-0.33]
+	>Bavarian: */hˈoan/ - /hˈoɐn/ <Hoan> [-0.2]
 xˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈurnɑ̃ > xˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1244,23 +1091,22 @@ STAGE 3: BAVARIAN
 hˈorn > hˈoan	Postvocalic /r/ is vocalized to /a/
 hˈoan		Final form
 
-"whale": /xʷˈɑlɑz/ <hwalaz>
-	>Bavarian: */ʋˈɒːj/ - /ʋˈoj/ <Woi> [-0.4]
-xʷˈɑlɑz		Etymon
+"what": /xʷˈɑt/ <hwat>
+	>Bavarian: */ʋˈɒs/ - /ʋˈɒːs/ <wås> [-0.2]
+xʷˈɑt		Etymon
 STAGE 1: WEST GERMANIC
-xʷˈɑlɑz > xʷˈɑlɑ	Loss of word final /-(i)z/ suffix
-xʷˈɑlɑ > xʷˈɑl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈɑl > hwˈɑl	/x/ > /h/ except before obstruents or word-finally
+xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD HIGH GERMAN
-hwˈɑl > wˈɑl	Initial /w, h/ are dropped before another consonant
-STAGE 3: EARLY NEW HIGH GERMAN
-wˈɑl > wˈɑːl	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+hwˈɑt > hwˈɑs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+hwˈɑs̻s̻ > wˈɑs̻s̻	Initial /w, h/ are dropped before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+wˈɑs̻s̻ > wˈɑss	/s̻/ merged with /s/
 STAGE 4: UPPER GERMAN
-wˈɑːl > ʋˈɑːl	/w/ > /ʋ/
-ʋˈɑːl > ʋˈɒːl	/ɑ/ > /ɒ/
+wˈɑss > ʋˈɑss	/w/ > /ʋ/
+ʋˈɑss > ʋˈɒss	/ɑ/ > /ɒ/
 STAGE 5: BAVARIAN
-ʋˈɒːl > ʋˈɒːj	/l/ > /j/ in syllable coda
-ʋˈɒːj		Final form
+ʋˈɒss > ʋˈɒs	Loss of gemination
+ʋˈɒs		Final form
 
 "in": /ˈin/ <in>
 	>Bavarian: */ˈai̯/ - /ˈin/ <in> [-0.5]
@@ -1286,7 +1132,7 @@ jˈɒːr > jˈɒːa	Postvocalic /r/ is vocalized to /a/
 jˈɒːa		Final form
 
 "ye": /jˈuːz/ <jūz>
-	>Bavarian: */jˈau̯/ - /ˈeːs/ <eß> [-0.8]
+	>Bavarian: */jˈau̯/ - /ˈeːs/ <es> [-0.8]
 jˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuːz > jˈuː	Loss of word final /-(i)z/ suffix
@@ -1295,7 +1141,7 @@ jˈuː > jˈau̯	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 jˈau̯		Final form
 
 "calf": /kˈɑlβɑz/ <kalbaz>
-	>Bavarian: */kˈojb̥/ - /kʰˈajb̥ə/ <Kaibe> [-0.38]
+	>Bavarian: */kʰˈojb̥/ - /kʰˈajβə/ <Kaiwe> [-0.43]
 kˈɑlβɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
@@ -1306,27 +1152,31 @@ kˈɑlb > kˈɑlb̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: UPPER GERMAN
 kˈɑlb̥ > kˈɒlb̥	/ɑ/ > /ɒ/
 STAGE 4: BAVARIAN
-kˈɒlb̥ > kˈɒjb̥	/l/ > /j/ in syllable coda
-kˈɒjb̥ > kˈojb̥	/ɒj/ > /oj/
-kˈojb̥		Final form
+kˈɒlb̥ > kʰˈɒlb̥	Initial /k/ is aspirated
+kʰˈɒlb̥ > kʰˈɒjb̥	/l/ > /j/ in syllable coda
+kʰˈɒjb̥ > kʰˈojb̥	/ɒj/ > /oj/
+kʰˈojb̥		Final form
 
-"cold": /kˈɑldɑz/ <kaldaz>
-	>Bavarian: */kˈojt/ - /kʰˈoid̥/ <koid> [-0.57]
-kˈɑldɑz		Etymon
+"ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
+	>Bavarian: */kʰˈenə/ - /kʰˈena/ <kenna> [-0.17]
+kˈɑnnijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
-kˈɑldɑ > kˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+kˈɑnnijɑnɑ̃ > kˈɑnnijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+kˈɑnnijɑn > kˈɑnnjɑn	/ij/ > /iː~j/
 STAGE 2: OLD HIGH GERMAN
-kˈɑld > kˈɑlt	High German consonant shift: /d/ > /t(t)/
-STAGE 3: UPPER GERMAN
-kˈɑlt > kˈɒlt	/ɑ/ > /ɒ/
+kˈɑnnjɑn > kˈɛnnjɑn	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+kˈɛnnjɑn > kˈɛnnɑn	/j/ is lost following two consonants
+STAGE 3: MIDDLE HIGH GERMAN
+kˈɛnnɑn > kˈɛnnən	Unstressed vowels reduce to schwa
 STAGE 4: BAVARIAN
-kˈɒlt > kˈɒjt	/l/ > /j/ in syllable coda
-kˈɒjt > kˈojt	/ɒj/ > /oj/
-kˈojt		Final form
+kˈɛnnən > kˈennən	/ɛ/ merged with /e/
+kˈennən > kʰˈennən	Initial /k/ is aspirated
+kʰˈennən > kʰˈenən	Loss of gemination
+kʰˈenən > kʰˈenə	Loss of word-final /n/ after vowels
+kʰˈenə		Final form
 
 "cat": /kˈɑttuz/ <kattuz>
-	>Bavarian: */kˈɒʦ/ - /kʰˈoʦ/ <Kotz> [-0.4]
+	>Bavarian: */kʰˈɒʦ/ - /kʰˈɑʦ/ <Katz> [-0.2]
 kˈɑttuz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑttuz > kˈɑttu	Loss of word final /-(i)z/ suffix
@@ -1335,30 +1185,12 @@ kˈɑttu > kˈɑtt	Loss of /-u, -i/ suffixes
 kˈɑtt > kˈɑʦ	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 3: UPPER GERMAN
 kˈɑʦ > kˈɒʦ	/ɑ/ > /ɒ/
-kˈɒʦ		Final form
-
-"child": /kˈinθɑ̃/ <kinþą>
-	>Bavarian: */kˈind̥/ - /kʰˈind̥/ <Kind> [-0.14]
-kˈinθɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-kˈinθ > kˈind	/θ/ > /d/
-STAGE 3: UPPER GERMAN
-kˈind > kˈind̥	Loss of voicing distinction on stops
-kˈind̥		Final form
-
-"knee": /knˈewɑ̃/ <knewą>
-	>Bavarian: */knˈio̯/ - /kʰnˈiɐ̯/ <Knia> [-0.29]
-knˈewɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-knˈew > knˈio̯	/eu̯~ew/ > /io̯/ when not umlauted
-knˈio̯		Final form
+STAGE 4: BAVARIAN
+kˈɒʦ > kʰˈɒʦ	Initial /k/ is aspirated
+kʰˈɒʦ		Final form
 
 "king": /kˈuniŋɡɑz/ <kuningaz>
-	>Bavarian: */kˈai̯nəŋɡ̊/ - /kʰˈini/ <Kini> [-0.7]
+	>Bavarian: */kʰˈai̯nəŋɡ̊/ - /kʰˈini/ <Kini> [-0.55]
 kˈuniŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuniŋɡɑz > kˈuniŋɡɑ	Loss of word final /-(i)z/ suffix
@@ -1371,46 +1203,38 @@ kˈyniŋɡ̊ > kˈynəŋɡ̊	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 kˈynəŋɡ̊ > kˈyːnəŋɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: BAVARIAN
-kˈyːnəŋɡ̊ > kˈiːnəŋɡ̊	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+kˈyːnəŋɡ̊ > kˈiːnəŋɡ̊	/yː, ø(ː)/ unrounded and merged with /i, e/
 kˈiːnəŋɡ̊ > kˈai̯nəŋɡ̊	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-kˈai̯nəŋɡ̊		Final form
+kˈai̯nəŋɡ̊ > kʰˈai̯nəŋɡ̊	Initial /k/ is aspirated
+kʰˈai̯nəŋɡ̊		Final form
 
-"head": /kˈuppɑz/ <kuppaz>
-	>Bavarian: */kˈop͡f/ - /kʰˈɔp͡f/ <Kopf> [-0.29]
-kˈuppɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-kˈuppɑz > kˈoppɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-kˈoppɑz > kˈoppɑ	Loss of word final /-(i)z/ suffix
-kˈoppɑ > kˈopp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD HIGH GERMAN
-kˈopp > kˈop͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-kˈop͡f		Final form
+"can": /kˈunnɑnɑ̃/ <kunnaną>
+	>Bavarian: */kʰˈunə/ - /kʰˈena/ <kenna> [-0.33]
+kˈunnɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+kˈunnɑnɑ̃ > kˈunnɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE HIGH GERMAN
+kˈunnɑn > kˈunnən	Unstressed vowels reduce to schwa
+STAGE 3: BAVARIAN
+kˈunnən > kʰˈunnən	Initial /k/ is aspirated
+kʰˈunnən > kʰˈunən	Loss of gemination
+kʰˈunən > kʰˈunə	Loss of word-final /n/ after vowels
+kʰˈunə		Final form
 
 "corn": /kˈurnɑ̃/ <kurną>
-	>Bavarian: */kˈoan/ - /kʰˈoɐ̯n/ <Koan> [-0.43]
+	>Bavarian: */kʰˈoan/ - /kʰˈoɐn/ <Koan> [-0.17]
 kˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 kˈornɑ̃ > kˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: BAVARIAN
-kˈorn > kˈoan	Postvocalic /r/ is vocalized to /a/
-kˈoan		Final form
-
-"cow": /kˈuːz/ <kūz>
-	>Bavarian: */kˈuɐ̯/ - /kʰˈuɐ̯/ <Kuah> [-0.17]
-kˈuːz		Etymon
-STAGE 1: WEST GERMANIC
-kˈuːz > kˈuː	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-kˈuː > kˈuo̯	Stressed /uː/ > /uo̯/ after velars [UNCERTAIN]
-STAGE 3: BAVARIAN
-kˈuo̯ > kˈuɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-kˈuɐ̯		Final form
+kˈorn > kʰˈorn	Initial /k/ is aspirated
+kʰˈorn > kʰˈoan	Postvocalic /r/ is vocalized to /a/
+kʰˈoan		Final form
 
 "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Bavarian: */kˈeːmə/ - /kʰˈoma/ <komma> [-0.67]
+	>Bavarian: */kʰˈeːmə/ - /kʰˈema~kʰˈuma/ <kemma~kumma> [-0.29]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1421,11 +1245,12 @@ kˈemɑn > kˈemən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 kˈemən > kˈeːmən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: BAVARIAN
-kˈeːmən > kˈeːmə	Loss of word-final /n/ after vowels
-kˈeːmə		Final form
+kˈeːmən > kʰˈeːmən	Initial /k/ is aspirated
+kʰˈeːmən > kʰˈeːmə	Loss of word-final /n/ after vowels
+kʰˈeːmə		Final form
 
 "land": /lˈɑndɑ̃/ <landą>
-	>Bavarian: */lˈɒnd̥/ - /lˈand̥/ <Land> [-0.17]
+	>Bavarian: */lˈɒnd̥/ - /lˈɑnd̥/ <Land> [-0.17]
 lˈɑndɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1438,6 +1263,18 @@ lˈɑnd > lˈɒnd	/ɑ/ > /ɒ/
 lˈɒnd > lˈɒnd̥	Loss of voicing distinction on stops
 lˈɒnd̥		Final form
 
+"long": /lˈɑŋɡɑz/ <langaz>
+	>Bavarian: */lˈɒŋɡ̊/ - /lˈɑŋɡ̊/ <lang> [-0.17]
+lˈɑŋɡɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
+lˈɑŋɡɑ > lˈɑŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈɑŋɡ > lˈɑŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: UPPER GERMAN
+lˈɑŋɡ̊ > lˈɒŋɡ̊	/ɑ/ > /ɒ/
+lˈɒŋɡ̊		Final form
+
 "leaf": /lˈɑu̯βɑ̃/ <laubą>
 	>Bavarian: */lˈou̯b̥/ - /lˈaːb̥/ <Laab> [-0.43]
 lˈɑu̯βɑ̃		Etymon
@@ -1449,32 +1286,8 @@ lˈou̯β > lˈou̯b	/β, ɣ/ > /b, ɡ/ in all positions
 lˈou̯b > lˈou̯b̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 lˈou̯b̥		Final form
 
-"tell lies": /lˈeu̯ɣɑnɑ̃/ <leuganą>
-	>Bavarian: */lˈio̯ɡ̊ə/ - /lˈiɐ̯ɡ̊n̩/ <liagn> [-0.33]
-lˈeu̯ɣɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯ɣɑnɑ̃ > lˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-lˈeu̯ɣɑn > lˈio̯ɣɑn	/eu̯~ew/ > /io̯/ when not umlauted
-lˈio̯ɣɑn > lˈio̯ɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-lˈio̯ɡɑn > lˈio̯ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-lˈio̯ɡ̊ɑn > lˈio̯ɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: BAVARIAN
-lˈio̯ɡ̊ən > lˈio̯ɡ̊ə	Loss of word-final /n/ after vowels
-lˈio̯ɡ̊ə		Final form
-
-"light": /lˈeu̯xtɑ̃/ <leuhtą>
-	>Bavarian: */lˈio̯xt/ - /lˈiɐ̯xd̥/ <Liachd> [-0.38]
-lˈeu̯xtɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-lˈeu̯xt > lˈio̯xt	/eu̯~ew/ > /io̯/ when not umlauted
-lˈio̯xt		Final form
-
 "liver": /lˈiβrɔː/ <librō>
-	>Bavarian: */lˈai̯b̥a/ - /lˈeːb̥a/ <Leba> [-0.38]
+	>Bavarian: */lˈai̯b̥a/ - /lˈeːβa/ <Lewa> [-0.62]
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
@@ -1492,7 +1305,7 @@ lˈai̯b̥ər > lˈai̯b̥a	Postvocalic /r/ is vocalized to /a/
 lˈai̯b̥a		Final form
 
 "lie": /lˈiɣjɑnɑ̃/ <ligjaną>
-	>Bavarian: */lˈiːɡ̊ə/ - /lˈiːɡ̊n̩/ <liegn> [-0.25]
+	>Bavarian: */lˈiːŋ/ - /lˈiŋ/ <ling> [-0.2]
 lˈiɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈiɣjɑnɑ̃ > lˈiɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1507,11 +1320,25 @@ lˈiɡ̊ɑn > lˈiɡ̊ən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 lˈiɡ̊ən > lˈiːɡ̊ən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: BAVARIAN
-lˈiːɡ̊ən > lˈiːɡ̊ə	Loss of word-final /n/ after vowels
-lˈiːɡ̊ə		Final form
+lˈiːɡ̊ən > lˈiːɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+lˈiːɡ̊n > lˈiːŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+lˈiːŋ		Final form
+
+"light": /lˈĩːxtɑz/ <linhtaz>
+	>Bavarian: */lˈai̯xd̥/ - /lˈoɐ̯xd̥/ <loachd> [-0.25]
+lˈĩːxtɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
+lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈĩːxt > lˈiːxt	Loss of nasal vowels
+STAGE 3: BAVARIAN
+lˈiːxt > lˈai̯xt	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+lˈai̯xt > lˈai̯xd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+lˈai̯xd̥		Final form
 
 "might": /mˈɑxtiz/ <mahtiz>
-	>Bavarian: */mˈɒxt/ - /mˈɔxt/ <Mocht> [-0.2]
+	>Bavarian: */mˈɒxd̥/ - /mˈoxd̥/ <Mocht> [-0.17]
 mˈɑxtiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑxtiz > mˈɑxti	Loss of word final /-(i)z/ suffix
@@ -1519,7 +1346,9 @@ STAGE 2: OLD HIGH GERMAN
 mˈɑxti > mˈɑxt	Loss of /-u, -i/ suffixes
 STAGE 3: UPPER GERMAN
 mˈɑxt > mˈɒxt	/ɑ/ > /ɒ/
-mˈɒxt		Final form
+STAGE 4: BAVARIAN
+mˈɒxt > mˈɒxd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+mˈɒxd̥		Final form
 
 "man": /mˈɑnn/ <mann->
 	>Bavarian: */mˈɒ/ - /mˈɒː/ <Må> [-0.25]
@@ -1532,7 +1361,7 @@ mˈɒn > mˈɒ	Loss of word-final /n/ after vowels
 mˈɒ		Final form
 
 "men": /mˈɑnniz/ <manniz>
-	>Bavarian: */mˈɛ/ - /mˈɒnɐ/ <Månner> [-0.6]
+	>Bavarian: */mˈe/ - /mˈɑːna/ <Mānna> [-0.67]
 mˈɑnniz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniz > mˈɑnni	Loss of word final /-(i)z/ suffix
@@ -1543,12 +1372,13 @@ mˈɛnni > mˈɛnnə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 mˈɛnnə > mˈɛnn	Loss of final schwa
 STAGE 5: BAVARIAN
-mˈɛnn > mˈɛn	Loss of gemination
-mˈɛn > mˈɛ	Loss of word-final /n/ after vowels
-mˈɛ		Final form
+mˈɛnn > mˈenn	/ɛ/ merged with /e/
+mˈenn > mˈen	Loss of gemination
+mˈen > mˈe	Loss of word-final /n/ after vowels
+mˈe		Final form
 
 "sea": /mˈɑri/ <mari>
-	>Bavarian: */mˈɛːa/ - /mˈeːɐ/ <Meea> [-0.4]
+	>Bavarian: */mˈeːa/ - /mˈeːɐ/ <Mea> [-0.2]
 mˈɑri		Etymon
 STAGE 1: OLD HIGH GERMAN
 mˈɑri > mˈɛri	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
@@ -1558,11 +1388,12 @@ mˈɛrə > mˈɛr	Word-final /ə/ drops after /r/
 STAGE 3: EARLY NEW HIGH GERMAN
 mˈɛr > mˈɛːr	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: BAVARIAN
-mˈɛːr > mˈɛːa	Postvocalic /r/ is vocalized to /a/
-mˈɛːa		Final form
+mˈɛːr > mˈeːr	/ɛ/ merged with /e/
+mˈeːr > mˈeːa	Postvocalic /r/ is vocalized to /a/
+mˈeːa		Final form
 
 "milk": /mˈeluks/ <meluks>
-	>Bavarian: */mˈɪːlux/ - /mˈujç/ <Muich> [-0.71]
+	>Bavarian: */mˈɪːlux/ - /mˈili/ <Milli> [-0.57]
 mˈeluks		Etymon
 STAGE 1: WEST GERMANIC
 mˈeluks > mˈeluk	Loss of word final /-(i)z/ suffix
@@ -1576,7 +1407,7 @@ mˈɪːluxx > mˈɪːlux	Loss of gemination
 mˈɪːlux		Final form
 
 "moon": /mˈɛːnɔːː/ <mēnô>
-	>Bavarian: */mˈɒː/ - /mˈɔnd̥/ <Mond> [-0.67]
+	>Bavarian: */mˈɒː/ - /mˈond̥/ <Mond> [-0.67]
 mˈɛːnɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːː > mˈɛːnɔː	Long vowels are shortened in unstressed syllables
@@ -1591,7 +1422,7 @@ mˈɒːn > mˈɒː	Loss of word-final /n/ after vowels
 mˈɒː		Final form
 
 "month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Bavarian: */mˈɒːnd̥/ - /mˈoːnat/ <Monat> [-0.43]
+	>Bavarian: */mˈɒːnd̥/ - /mˈoːnad̥/ <Monat> [-0.25]
 mˈɛːnɔːθs		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
@@ -1620,8 +1451,30 @@ STAGE 3: BAVARIAN
 mˈiː > mˈai̯	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 mˈai̯		Final form
 
+"midge": /mˈuɣjɔː/ <mugjō>
+	>Bavarian: */mˈiɡ̊/ - /mˈuɡ̊a/ <Mugga> [-0.33]
+mˈuɣjɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈuɣjɔː > mˈuɣjɔ	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+mˈuɣjɔ > mˈuɣɣjɔ	West Germanic gemination before /j/
+STAGE 3: OLD HIGH GERMAN
+mˈuɣɣjɔ > mˈuɣɣjɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
+mˈuɣɣjɔː > mˈyɣɣjɔː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+mˈyɣɣjɔː > mˈyɣɣɔː	/j/ is lost following two consonants
+mˈyɣɣɔː > mˈyɡɡɔː	/β, ɣ/ > /b, ɡ/ in all positions
+mˈyɡɡɔː > mˈyɡ̊ɡ̊ɔː	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 4: MIDDLE HIGH GERMAN
+mˈyɡ̊ɡ̊ɔː > mˈyɡ̊ɡ̊ə	Unstressed vowels reduce to schwa
+STAGE 5: UPPER GERMAN
+mˈyɡ̊ɡ̊ə > mˈyɡ̊ɡ̊	Loss of final schwa
+STAGE 6: BAVARIAN
+mˈyɡ̊ɡ̊ > mˈiɡ̊ɡ̊	Short /y/ merges with /i/
+mˈiɡ̊ɡ̊ > mˈiɡ̊	Loss of gemination
+mˈiɡ̊		Final form
+
 "mouth": /mˈuːlɑ̃/ <mūlą>
-	>Bavarian: */mˈau̯j/ - /mˈau̯l/ <Maul> [-0.17]
+	>Bavarian: */mˈau̯j/ - /mˈaj/ <Mai> [-0.33]
 mˈuːlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1630,17 +1483,35 @@ mˈuːl > mˈau̯l	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 mˈau̯l > mˈau̯j	/l/ > /j/ in syllable coda
 mˈau̯j		Final form
 
+"fingernail": /nˈɑɣlɑz/ <naglaz>
+	>Bavarian: */nˈɒːɡ̊l̩/ - /nˈɑːɡ̊l/ <Nāgl> [-0.25]
+nˈɑɣlɑz		Etymon
+STAGE 1: WEST GERMANIC
+nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-(i)z/ suffix
+nˈɑɣlɑ > nˈɑɣl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+nˈɑɣl > nˈɑɡl	/β, ɣ/ > /b, ɡ/ in all positions
+nˈɑɡl > nˈɑɡ̊l	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EARLY NEW HIGH GERMAN
+nˈɑɡ̊l > nˈɑɡ̊l̩	Syllabification of nasals and /l/
+nˈɑɡ̊l̩ > nˈɑːɡ̊l̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 4: UPPER GERMAN
+nˈɑːɡ̊l̩ > nˈɒːɡ̊l̩	/ɑ/ > /ɒ/
+nˈɒːɡ̊l̩		Final form
+
 "night": /nˈɑxts/ <nahts>
-	>Bavarian: */nˈɒxt/ - /nˈɔxt/ <Nocht> [-0.2]
+	>Bavarian: */nˈɒxd̥/ - /nˈɑːxd̥/ <Nāchd> [-0.29]
 nˈɑxts		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑxts > nˈɑxt	Loss of word final /-(i)z/ suffix
 STAGE 2: UPPER GERMAN
 nˈɑxt > nˈɒxt	/ɑ/ > /ɒ/
-nˈɒxt		Final form
+STAGE 3: BAVARIAN
+nˈɒxt > nˈɒxd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+nˈɒxd̥		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Bavarian: */nˈɒxt/ - /nˈakad̥/ <nackad> [-0.71]
+	>Bavarian: */nˈɒxd̥/ - /nˈɑːɡ̊ɑd̥/ <nāggad> [-0.56]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1655,12 +1526,13 @@ nˈɑxxɑtt > nˈɑxxətt	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 nˈɑxxətt > nˈɒxxətt	/ɑ/ > /ɒ/
 STAGE 5: BAVARIAN
-nˈɒxxətt > nˈɒxət	Loss of gemination
-nˈɒxət > nˈɒxt	/ə/ dropped between an oral obstruent and a nasal
-nˈɒxt		Final form
+nˈɒxxətt > nˈɒxxəd̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+nˈɒxxəd̥d̥ > nˈɒxəd̥	Loss of gemination
+nˈɒxəd̥ > nˈɒxd̥	/ə/ dropped between an oral obstruent and a nasal
+nˈɒxd̥		Final form
 
 "name": /nˈɑmɔːː/ <namô>
-	>Bavarian: */nˈɒːm/ - /nˈaːma/ <Nama> [-0.33]
+	>Bavarian: */nˈɒːm/ - /nˈɑːmɑ/ <Nāma> [-0.33]
 nˈɑmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
@@ -1674,7 +1546,7 @@ nˈɒːmə > nˈɒːm	Loss of final schwa
 nˈɒːm		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
-	>Bavarian: */nˈɛːəʃt/ - /nˈɛkʃt/ <nächst> [-0.29]
+	>Bavarian: */nˈeːəʃd̥/ - /nˈeɡ̊ʃd̥/ <nächst> [-0.25]
 nˈɛːxʷist		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːxʷist > nˈɑːxʷist	/ɛː/ > /ɑː/
@@ -1687,7 +1559,10 @@ STAGE 4: MIDDLE HIGH GERMAN
 nˈɛːhiʃt > nˈɛːhəʃt	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
 nˈɛːhəʃt > nˈɛːəʃt	Postvocalic /h/ > ∅ with compensatory lengthening
-nˈɛːəʃt		Final form
+STAGE 6: BAVARIAN
+nˈɛːəʃt > nˈeːəʃt	/ɛ/ merged with /e/
+nˈeːəʃt > nˈeːəʃd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+nˈeːəʃd̥		Final form
 
 "nine": /nˈewun/ <newun>
 	>Bavarian: */nˈai̯/ - /nˈai̯n/ <nein> [-0.17]
@@ -1698,7 +1573,7 @@ nˈio̯un > nˈiu̯un	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, 
 STAGE 2: MIDDLE HIGH GERMAN
 nˈiu̯un > nˈyːn	/iu̯/ > /yː/
 STAGE 3: BAVARIAN
-nˈyːn > nˈiːn	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+nˈyːn > nˈiːn	/yː, ø(ː)/ unrounded and merged with /i, e/
 nˈiːn > nˈai̯n	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 nˈai̯n > nˈai̯	Loss of word-final /n/ after vowels
 nˈai̯		Final form
@@ -1712,12 +1587,12 @@ nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE HIGH GERMAN
 nˈiu̯j > nˈyːj	/iu̯/ > /yː/
 STAGE 3: BAVARIAN
-nˈyːj > nˈiːj	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+nˈyːj > nˈiːj	/yː, ø(ː)/ unrounded and merged with /i, e/
 nˈiːj > nˈai̯j	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 nˈai̯j		Final form
 
 "north": /nˈurθrɑ̃/ <nurþrą>
-	>Bavarian: */nˈoad̥r/ - /nˈoɐ̯d̥/ <noad> [-0.43]
+	>Bavarian: */nˈoad̥r̩/ - /nˈoɐd̥n̩/ <Noadn> [-0.25]
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1728,11 +1603,12 @@ nˈorθr > nˈordr	/θ/ > /d/
 STAGE 4: UPPER GERMAN
 nˈordr > nˈord̥r	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-nˈord̥r > nˈoad̥r	Postvocalic /r/ is vocalized to /a/
-nˈoad̥r		Final form
+nˈord̥r > nˈord̥r̩	Final sonorant after obstruent becomes syllabic
+nˈord̥r̩ > nˈoad̥r̩	Postvocalic /r/ is vocalized to /a/
+nˈoad̥r̩		Final form
 
 "path": /pˈɑθɑz/ <paþaz>
-	>Bavarian: */p͡fˈɒːd̥/ - /p͡fˈaːd̥/ <Pfad> [-0.12]
+	>Bavarian: */b̥͡v̥ˈɒːd̥/ - /b̥͡v̥ˈaːd̥/ <Pfad> [-0.1]
 pˈɑθɑz		Etymon
 STAGE 1: WEST GERMANIC
 pˈɑθɑz > pˈɑθɑ	Loss of word final /-(i)z/ suffix
@@ -1745,7 +1621,9 @@ p͡fˈɑd > p͡fˈɑːd	Stressed short vowels lengthen in open syllables or when
 STAGE 4: UPPER GERMAN
 p͡fˈɑːd > p͡fˈɒːd	/ɑ/ > /ɒ/
 p͡fˈɒːd > p͡fˈɒːd̥	Loss of voicing distinction on stops
-p͡fˈɒːd̥		Final form
+STAGE 5: BAVARIAN
+p͡fˈɒːd̥ > b̥͡v̥ˈɒːd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥͡v̥ˈɒːd̥		Final form
 
 "red": /rˈɑu̯ðɑz/ <raudaz>
 	>Bavarian: */rˈoːd̥/ - /rˈou̯d̥/ <roud> [-0.29]
@@ -1758,7 +1636,7 @@ STAGE 2: OLD HIGH GERMAN
 rˈɑu̯d > rˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 rˈoːd > rˈoːt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: BAVARIAN
-rˈoːt > rˈoːd̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+rˈoːt > rˈoːd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 rˈoːd̥		Final form
 
 "smoke": /rˈɑu̯kiz/ <raukiz>
@@ -1775,7 +1653,7 @@ rˈøːxxi > rˈøːxxə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 rˈøːxxə > rˈøːxx	Loss of final schwa
 STAGE 5: BAVARIAN
-rˈøːxx > rˈeːxx	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+rˈøːxx > rˈeːxx	/yː, ø(ː)/ unrounded and merged with /i, e/
 rˈeːxx > rˈeːx	Loss of gemination
 rˈeːx		Final form
 
@@ -1811,7 +1689,7 @@ rˈai̯xx > rˈai̯x	Loss of gemination
 rˈai̯x		Final form
 
 "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>Bavarian: */sˈɛːɡ̊ə/ - /sˈoŋ/ <song> [-0.71]
+	>Bavarian: */sˈeːŋ/ - /sˈɒːŋ/ <sång> [-0.2]
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1830,23 +1708,10 @@ zˈɛɡ̊ən > zˈɛːɡ̊ən	Stressed short vowels lengthen in open syllables o
 STAGE 5: UPPER GERMAN
 zˈɛːɡ̊ən > sˈɛːɡ̊ən	Loss of voicing distinction on stops
 STAGE 6: BAVARIAN
-sˈɛːɡ̊ən > sˈɛːɡ̊ə	Loss of word-final /n/ after vowels
-sˈɛːɡ̊ə		Final form
-
-"sea": /sˈɑi̯wiz/ <saiwiz>
-	>Bavarian: */sˈeː/ - /sˈɛː/ <Sä> [-0.25]
-sˈɑi̯wiz		Etymon
-STAGE 1: WEST GERMANIC
-sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-sˈɑi̯wi > sˈeːi	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-STAGE 3: MIDDLE HIGH GERMAN
-sˈeːi > sˈeːə	Unstressed vowels reduce to schwa
-sˈeːə > zˈeːə	Initial and intervocalic /s/ > /z/
-STAGE 4: UPPER GERMAN
-zˈeːə > sˈeːə	Loss of voicing distinction on stops
-sˈeːə > sˈeː	Loss of final schwa
-sˈeː		Final form
+sˈɛːɡ̊ən > sˈeːɡ̊ən	/ɛ/ merged with /e/
+sˈeːɡ̊ən > sˈeːɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+sˈeːɡ̊n > sˈeːŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+sˈeːŋ		Final form
 
 "sand": /sˈɑmdɑz/ <samdaz>
 	>Bavarian: */sˈɒnd̥/ - /sˈond̥/ <Sond> [-0.17]
@@ -1867,7 +1732,7 @@ zˈɒnd > sˈɒnd̥	Loss of voicing distinction on stops
 sˈɒnd̥		Final form
 
 "seven": /sˈeβun/ <sebun>
-	>Bavarian: */sˈeːb̥ə/ - /sˈiːm/ <siebm> [-0.57]
+	>Bavarian: */sˈeːm/ - /sˈiːmə/ <sieme> [-0.33]
 sˈeβun		Etymon
 STAGE 1: OLD HIGH GERMAN
 sˈeβun > sˈebun	/β, ɣ/ > /b, ɡ/ in all positions
@@ -1880,11 +1745,12 @@ zˈeb̥ən > zˈeːb̥ən	Stressed short vowels lengthen in open syllables or wh
 STAGE 4: UPPER GERMAN
 zˈeːb̥ən > sˈeːb̥ən	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-sˈeːb̥ən > sˈeːb̥ə	Loss of word-final /n/ after vowels
-sˈeːb̥ə		Final form
+sˈeːb̥ən > sˈeːb̥n	/ə/ dropped between an oral obstruent and a nasal
+sˈeːb̥n > sˈeːm	Final /b̥n/ > /b̥m/ > /m/
+sˈeːm		Final form
 
 "six": /sˈexs/ <sehs>
-	>Bavarian: */sˈexs/ - /sˈeɡ̊s/ <sechs> [-0.33]
+	>Bavarian: */sˈexs/ - /sˈeɡ̊sə/ <sexe> [-0.43]
 sˈexs		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈexs > zˈexs	Initial and intervocalic /s/ > /z/
@@ -1892,8 +1758,25 @@ STAGE 2: UPPER GERMAN
 zˈexs > sˈexs	Loss of voicing distinction on stops
 sˈexs		Final form
 
+"see": /sˈexʷɑnɑ̃/ <sehwaną>
+	>Bavarian: */sˈeːə/ - /sˈeːŋ/ <seng> [-0.2]
+sˈexʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+sˈexʷɑn > sˈehɑn	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: MIDDLE HIGH GERMAN
+sˈehɑn > sˈehən	Unstressed vowels reduce to schwa
+sˈehən > zˈehən	Initial and intervocalic /s/ > /z/
+STAGE 3: EARLY NEW HIGH GERMAN
+zˈehən > zˈeːən	Postvocalic /h/ > ∅ with compensatory lengthening
+STAGE 4: UPPER GERMAN
+zˈeːən > sˈeːən	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+sˈeːən > sˈeːə	Loss of word-final /n/ after vowels
+sˈeːə		Final form
+
 "self": /sˈelβɑz/ <selbaz>
-	>Bavarian: */sˈejb̥/ - /sˈelb̥a/ <selba> [-0.29]
+	>Bavarian: */sˈejb̥/ - /sˈejβa/ <säiwa> [-0.33]
 sˈelβɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈelβɑz > sˈelβɑ	Loss of word final /-(i)z/ suffix
@@ -1910,7 +1793,7 @@ sˈelb̥ > sˈejb̥	/l/ > /j/ in syllable coda
 sˈejb̥		Final form
 
 "side": /sˈiːðɔ̃ː/ <sīdǭ>
-	>Bavarian: */sˈai̯d̥/ - /sˈai̯tn̩/ <Seitn> [-0.38]
+	>Bavarian: */sˈai̯d̥/ - /sˈai̯d̥n̩/ <Seiddn> [-0.22]
 sˈiːðɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈiːðɔ̃ː > sˈiːðɔ̃	Long vowels are shortened in unstressed syllables
@@ -1927,11 +1810,11 @@ zˈiːtə > sˈiːtə	Loss of voicing distinction on stops
 sˈiːtə > sˈiːt	Loss of final schwa
 STAGE 6: BAVARIAN
 sˈiːt > sˈai̯t	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-sˈai̯t > sˈai̯d̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+sˈai̯t > sˈai̯d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 sˈai̯d̥		Final form
 
 "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>Bavarian: */sˈiŋɡ̊ə/ - /sˈiŋn̩/ <singen> [-0.43]
+	>Bavarian: */sˈiŋŋ/ - /sˈiŋa/ <singa> [-0.2]
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1944,11 +1827,12 @@ sˈiŋɡ̊ən > zˈiŋɡ̊ən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈiŋɡ̊ən > sˈiŋɡ̊ən	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-sˈiŋɡ̊ən > sˈiŋɡ̊ə	Loss of word-final /n/ after vowels
-sˈiŋɡ̊ə		Final form
+sˈiŋɡ̊ən > sˈiŋɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+sˈiŋɡ̊n > sˈiŋŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+sˈiŋŋ		Final form
 
 "sharp": /skˈɑrpɑz/ <skarpaz>
-	>Bavarian: */ʃˈɒap͡f/ - /ʃˈarf/ <scharf> [-0.43]
+	>Bavarian: */ʃˈɒab̥͡v̥/ - /ʃˈarf/ <scharf> [-0.67]
 skˈɑrpɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑrpɑz > skˈɑrpɑ	Loss of word final /-z/ suffix
@@ -1959,8 +1843,9 @@ skˈɑrp͡f > ʃˈɑrp͡f	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 ʃˈɑrp͡f > ʃˈɒrp͡f	/ɑ/ > /ɒ/
 STAGE 4: BAVARIAN
-ʃˈɒrp͡f > ʃˈɒap͡f	Postvocalic /r/ is vocalized to /a/
-ʃˈɒap͡f		Final form
+ʃˈɒrp͡f > ʃˈɒrb̥͡v̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃˈɒrb̥͡v̥ > ʃˈɒab̥͡v̥	Postvocalic /r/ is vocalized to /a/
+ʃˈɒab̥͡v̥		Final form
 
 "sheep": /skˈɛːpɑ̃/ <skēpą>
 	>Bavarian: */ʃˈɒːf/ - /ʃˈoːf/ <Schof> [-0.2]
@@ -1978,26 +1863,20 @@ STAGE 5: BAVARIAN
 ʃˈɒːff > ʃˈɒːf	Loss of gemination
 ʃˈɒːf		Final form
 
-"shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
-	>Bavarian: */ʃˈio̯sn̩/ - /ʃˈiɐ̯sn̩/ <schiaßn> [-0.12]
-skˈeu̯tɑnɑ̃		Etymon
+"ship": /skˈipɑ̃/ <skipą>
+	>Bavarian: */ʃˈif/ - /ʃˈiːf/ <Schiif> [-0.2]
+skˈipɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈipɑ̃ > skˈip	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-skˈeu̯tɑn > skˈio̯tɑn	/eu̯~ew/ > /io̯/ when not umlauted
-skˈio̯tɑn > skˈio̯s̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-skˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ɑn	/sk/ > /ʃʃ/
-STAGE 3: MIDDLE HIGH GERMAN
-ʃˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ən	Unstressed vowels reduce to schwa
-ʃˈio̯s̻s̻ən > ʃˈio̯ssən	/s̻/ merged with /s/
-STAGE 4: BAVARIAN
-ʃˈio̯ssən > ʃˈio̯sən	Loss of gemination
-ʃˈio̯sən > ʃˈio̯sn	/ə/ dropped between an oral obstruent and a nasal
-ʃˈio̯sn > ʃˈio̯sn̩	Final sonorant after obstruent becomes syllabic
-ʃˈio̯sn̩		Final form
+skˈip > skˈiff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+skˈiff > ʃˈiff	/sk/ > /ʃʃ/
+STAGE 3: BAVARIAN
+ʃˈiff > ʃˈif	Loss of gemination
+ʃˈif		Final form
 
 "shit": /skˈitɑz/ <skitaz>
-	>Bavarian: */ʃˈis/ - /ʃˈai̯s/ <Scheiß> [-0.33]
+	>Bavarian: */ʃˈis/ - /ʃˈai̯s/ <Scheiss> [-0.33]
 skˈitɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈitɑz > skˈitɑ	Loss of word final /-(i)z/ suffix
@@ -2012,7 +1891,7 @@ STAGE 4: BAVARIAN
 ʃˈis		Final form
 
 "shoe": /skˈɔːxɑz/ <skōhaz>
-	>Bavarian: */ʃˈuɐ̯x/ - /ʃˈuɐ̯/ <Schuah> [-0.17]
+	>Bavarian: */ʃˈuɐ̯x/ - /ʃˈuɐ̯/ <Schua> [-0.17]
 skˈɔːxɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɔːxɑz > skˈɔːxɑ	Loss of word final /-(i)z/ suffix
@@ -2021,31 +1900,11 @@ STAGE 2: OLD HIGH GERMAN
 skˈɔːx > skˈuo̯x	Stressed /ɔː/ > /uo̯/
 skˈuo̯x > ʃˈuo̯x	/sk/ > /ʃʃ/
 STAGE 3: BAVARIAN
-ʃˈuo̯x > ʃˈuɐ̯x	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʃˈuo̯x > ʃˈuɐ̯x	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ʃˈuɐ̯x		Final form
 
-"slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>Bavarian: */ʃlˈɒːɡ̊ə/ - /ʃlˈɔɡ̊n̩/ <schlogn> [-0.5]
-slˈɑxɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-slˈɑxɑn > slˈɑhɑn	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-slˈɑhɑn > ʃlˈɑhɑn	/s/ > /ʃ/ before another consonant
-STAGE 3: MIDDLE HIGH GERMAN
-ʃlˈɑhɑn > ʃlˈɑhən	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-ʃlˈɑhən > ʃlˈɑɡən	Irregularity (/slˈɑxɑnɑ̃/): /ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms
-ʃlˈɑɡən > ʃlˈɑːɡən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 5: UPPER GERMAN
-ʃlˈɑːɡən > ʃlˈɒːɡən	/ɑ/ > /ɒ/
-ʃlˈɒːɡən > ʃlˈɒːɡ̊ən	Loss of voicing distinction on stops
-STAGE 6: BAVARIAN
-ʃlˈɒːɡ̊ən > ʃlˈɒːɡ̊ə	Loss of word-final /n/ after vowels
-ʃlˈɒːɡ̊ə		Final form
-
 "sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Bavarian: */ʃlˈɒːfn̩/ - /ʃlˈɔfa/ <schloffa> [-0.5]
+	>Bavarian: */ʃlˈɒːfn̩/ - /ʃlˈɑfa/ <schlaffa> [-0.5]
 slˈɛːpɑnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ > /ɑː/
@@ -2064,19 +1923,8 @@ STAGE 6: BAVARIAN
 ʃlˈɒːfn > ʃlˈɒːfn̩	Final sonorant after obstruent becomes syllabic
 ʃlˈɒːfn̩		Final form
 
-"snow": /snˈɑi̯wɑz/ <snaiwaz>
-	>Bavarian: */ʃnˈeː/ - /ʃnˈɛː/ <Schnää> [-0.2]
-snˈɑi̯wɑz		Etymon
-STAGE 1: WEST GERMANIC
-snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-(i)z/ suffix
-snˈɑi̯wɑ > snˈɑi̯w	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-snˈɑi̯w > snˈeː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-snˈeː > ʃnˈeː	/s/ > /ʃ/ before another consonant
-ʃnˈeː		Final form
-
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Bavarian: */sˈiɐ̯xn̩/ - /sˈuɐ̯xn̩/ <suachn> [-0.12]
+	>Bavarian: */sˈiɐ̯xn̩/ - /sˈuɐ̯xa/ <suacha> [-0.38]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2092,33 +1940,29 @@ sˈyə̯xxən > zˈyə̯xxən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈyə̯xxən > sˈyə̯xxən	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-sˈyə̯xxən > sˈiɐ̯xxən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+sˈyə̯xxən > sˈiɐ̯xxən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 sˈiɐ̯xxən > sˈiɐ̯xən	Loss of gemination
 sˈiɐ̯xən > sˈiɐ̯xn	/ə/ dropped between an oral obstruent and a nasal
 sˈiɐ̯xn > sˈiɐ̯xn̩	Final sonorant after obstruent becomes syllabic
 sˈiɐ̯xn̩		Final form
 
-"star": /stˈernɔ̃ː/ <sternǭ>
-	>Bavarian: */ʃtˈɛan/ - /ʃtˈeɐn/ <Stean> [-0.33]
-stˈernɔ̃ː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-stˈernɔ̃ > stˈernɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
-STAGE 3: OLD HIGH GERMAN
-stˈernɑ > ʃtˈernɑ	/s/ > /ʃ/ before another consonant
-STAGE 4: MIDDLE HIGH GERMAN
-ʃtˈernɑ > ʃtˈernə	Unstressed vowels reduce to schwa
-STAGE 5: EARLY NEW HIGH GERMAN
-ʃtˈernə > ʃtˈɛrnə	/e/ lowers to /ɛ/ before /r/ in closed syllables
-STAGE 6: UPPER GERMAN
-ʃtˈɛrnə > ʃtˈɛrn	Loss of final schwa
-STAGE 7: BAVARIAN
-ʃtˈɛrn > ʃtˈɛan	Postvocalic /r/ is vocalized to /a/
-ʃtˈɛan		Final form
+"stool": /stˈɔːlɑz/ <stōlaz>
+	>Bavarian: */ʃd̥ˈuɐ̯j/ - /ʃd̥ˈuj/ <Schdui> [-0.25]
+stˈɔːlɑz		Etymon
+STAGE 1: WEST GERMANIC
+stˈɔːlɑz > stˈɔːlɑ	Loss of word final /-(i)z/ suffix
+stˈɔːlɑ > stˈɔːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+stˈɔːl > stˈuo̯l	Stressed /ɔː/ > /uo̯/
+stˈuo̯l > ʃtˈuo̯l	/s/ > /ʃ/ before another consonant
+STAGE 3: BAVARIAN
+ʃtˈuo̯l > ʃtˈuɐ̯l	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʃtˈuɐ̯l > ʃd̥ˈuɐ̯l	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃd̥ˈuɐ̯l > ʃd̥ˈuɐ̯j	/l/ > /j/ in syllable coda
+ʃd̥ˈuɐ̯j		Final form
 
 "storm": /stˈurmɑz/ <sturmaz>
-	>Bavarian: */ʃtˈoam/ - /ʃtˈuɐm/ <Schduam> [-0.33]
+	>Bavarian: */ʃd̥ˈoam/ - /ʃd̥ˈuam/ <Schduam> [-0.14]
 stˈurmɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2128,26 +1972,9 @@ stˈormɑ > stˈorm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD HIGH GERMAN
 stˈorm > ʃtˈorm	/s/ > /ʃ/ before another consonant
 STAGE 4: BAVARIAN
-ʃtˈorm > ʃtˈoam	Postvocalic /r/ is vocalized to /a/
-ʃtˈoam		Final form
-
-"suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>Bavarian: */sˈau̯ɡ̊ə/ - /sˈau̯ɡ̊n̩/ <saugn> [-0.22]
-sˈuːɣɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-sˈuːɣɑn > sˈuːɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-sˈuːɡɑn > sˈuːɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-sˈuːɡ̊ɑn > sˈuːɡ̊ən	Unstressed vowels reduce to schwa
-sˈuːɡ̊ən > zˈuːɡ̊ən	Initial and intervocalic /s/ > /z/
-STAGE 4: UPPER GERMAN
-zˈuːɡ̊ən > sˈuːɡ̊ən	Loss of voicing distinction on stops
-STAGE 5: BAVARIAN
-sˈuːɡ̊ən > sˈau̯ɡ̊ən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-sˈau̯ɡ̊ən > sˈau̯ɡ̊ə	Loss of word-final /n/ after vowels
-sˈau̯ɡ̊ə		Final form
+ʃtˈorm > ʃd̥ˈorm	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃd̥ˈorm > ʃd̥ˈoam	Postvocalic /r/ is vocalized to /a/
+ʃd̥ˈoam		Final form
 
 "summer": /sˈumɑrɑz/ <sumaraz>
 	>Bavarian: */sˈoːma/ - /sˈuma/ <Summa> [-0.33]
@@ -2169,7 +1996,7 @@ sˈoːmər > sˈoːma	Postvocalic /r/ is vocalized to /a/
 sˈoːma		Final form
 
 "black": /swˈɑrtɑz/ <swartaz>
-	>Bavarian: */ʃʋˈɒaʦ/ - /ʃʋˈoɐ̯ʦ/ <schwoaz> [-0.43]
+	>Bavarian: */ʃʋˈɒaʦ/ - /ʃʋˈoɐʦ/ <schwoaz> [-0.33]
 swˈɑrtɑz		Etymon
 STAGE 1: WEST GERMANIC
 swˈɑrtɑz > swˈɑrtɑ	Loss of word final /-z/ suffix
@@ -2185,7 +2012,7 @@ STAGE 4: BAVARIAN
 ʃʋˈɒaʦ		Final form
 
 "sword": /swˈerðɑ̃/ <swerdą>
-	>Bavarian: */ʃʋˈɛat/ - /ʃʋˈɛrt/ <Schwert> [-0.17]
+	>Bavarian: */ʃʋˈead̥/ - /ʃʋˈeɐd̥/ <Schwead> [-0.14]
 swˈerðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈerðɑ̃ > swˈerð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2198,23 +2025,10 @@ STAGE 3: EARLY NEW HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ʃwˈɛrt > ʃʋˈɛrt	/w/ > /ʋ/
 STAGE 5: BAVARIAN
-ʃʋˈɛrt > ʃʋˈɛat	Postvocalic /r/ is vocalized to /a/
-ʃʋˈɛat		Final form
-
-"sister": /swˈestɛːr/ <swestēr>
-	>Bavarian: */ʃʋˈesta/ - /ʃʋˈɛsta/ <Schwesta> [-0.14]
-swˈestɛːr		Etymon
-STAGE 1: NORTHWEST GERMANIC
-swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-swˈestɛr > ʃwˈestɛr	/s/ > /ʃ/ before another consonant
-STAGE 3: MIDDLE HIGH GERMAN
-ʃwˈestɛr > ʃwˈestər	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-ʃwˈestər > ʃʋˈestər	/w/ > /ʋ/
-STAGE 5: BAVARIAN
-ʃʋˈestər > ʃʋˈesta	Postvocalic /r/ is vocalized to /a/
-ʃʋˈesta		Final form
+ʃʋˈɛrt > ʃʋˈert	/ɛ/ merged with /e/
+ʃʋˈert > ʃʋˈerd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃʋˈerd̥ > ʃʋˈead̥	Postvocalic /r/ is vocalized to /a/
+ʃʋˈead̥		Final form
 
 "swim": /swˈimmɑnɑ̃/ <swimmaną>
 	>Bavarian: */ʃʋˈimə/ - /ʃʋˈima/ <schwimma> [-0.17]
@@ -2232,27 +2046,27 @@ STAGE 5: BAVARIAN
 ʃʋˈimən > ʃʋˈimə	Loss of word-final /n/ after vowels
 ʃʋˈimə		Final form
 
-"token": /tˈɑi̯knɑ̃/ <taikną>
-	>Bavarian: */ʦˈoɐ̯xn̩/ - /ʦˈai̯çn̩/ <Zeichn> [-0.38]
-tˈɑi̯knɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
-tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-tˈei̯xxan > ʦˈei̯xxan	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: MIDDLE HIGH GERMAN
-ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
-STAGE 4: BAVARIAN
-ʦˈei̯xxən > ʦˈoɐ̯xxən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-ʦˈoɐ̯xxən > ʦˈoɐ̯xən	Loss of gemination
-ʦˈoɐ̯xən > ʦˈoɐ̯xn	/ə/ dropped between an oral obstruent and a nasal
-ʦˈoɐ̯xn > ʦˈoɐ̯xn̩	Final sonorant after obstruent becomes syllabic
-ʦˈoɐ̯xn̩		Final form
+"toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
+	>Bavarian: */ʦˈeː/ - /ʦˈeːça/ <Zächa> [-0.33]
+tˈɑi̯xʷɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈɑi̯xʷɔ̃ː > tˈɑi̯xʷɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈɑi̯xʷɔ̃ > tˈɑi̯xʷɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
+tˈɑi̯xʷɑ > tˈɑi̯hɑ	/x/ > /h/ except before obstruents or word-finally
+STAGE 3: OLD HIGH GERMAN
+tˈɑi̯hɑ > tˈeːhɑ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+tˈeːhɑ > ʦˈeːhɑ	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 4: MIDDLE HIGH GERMAN
+ʦˈeːhɑ > ʦˈeːhə	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+ʦˈeːhə > ʦˈeːə	Postvocalic /h/ > ∅ with compensatory lengthening
+STAGE 6: UPPER GERMAN
+ʦˈeːə > ʦˈeː	Loss of final schwa
+ʦˈeː		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
-	>Bavarian: */ʦˈɒnd̥/ - /ʦˈant/ <Zant> [-0.5]
+	>Bavarian: */ʦˈɒnd̥/ - /ʦˈand̥/ <Zant> [-0.17]
 tˈɑnθs		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑnθs > tˈɑnθ	Loss of word final /-(i)z/ suffix
@@ -2265,7 +2079,7 @@ STAGE 3: UPPER GERMAN
 ʦˈɒnd̥		Final form
 
 "ten": /tˈexun/ <tehun>
-	>Bavarian: */ʦˈeːə/ - /ʦˈeɐ̯/ <zeah> [-0.4]
+	>Bavarian: */ʦˈeːə/ - /ʦˈeːnə/ <zehne> [-0.17]
 tˈexun		Etymon
 STAGE 1: WEST GERMANIC
 tˈexun > tˈehun	/x/ > /h/ except before obstruents or word-finally
@@ -2278,25 +2092,6 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 5: BAVARIAN
 ʦˈeːən > ʦˈeːə	Loss of word-final /n/ after vowels
 ʦˈeːə		Final form
-
-"tear": /trˈɑxnuz/ <trahnuz>
-	>Bavarian: */trˈɒː/ - /d̥rˈɛːnə/ <Dräne> [-0.62]
-trˈɑxnuz		Etymon
-STAGE 1: WEST GERMANIC
-trˈɑxnuz > trˈɑxnu	Loss of word final /-(i)z/ suffix
-trˈɑxnu > trˈɑhnu	/x/ > /h/ except before obstruents or word-finally
-trˈɑhnu > trˈɑn̥u	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-trˈɑn̥u > trˈɑnu	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-STAGE 2: MIDDLE HIGH GERMAN
-trˈɑnu > trˈɑnə	Unstressed vowels reduce to schwa
-STAGE 3: EARLY NEW HIGH GERMAN
-trˈɑnə > trˈɑːnə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 4: UPPER GERMAN
-trˈɑːnə > trˈɒːnə	/ɑ/ > /ɒ/
-trˈɒːnə > trˈɒːn	Loss of final schwa
-STAGE 5: BAVARIAN
-trˈɒːn > trˈɒː	Loss of word-final /n/ after vowels
-trˈɒː		Final form
 
 "tongue": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Bavarian: */ʦˈuŋɡ̊/ - /ʦˈuŋa/ <Zunga> [-0.33]
@@ -2315,7 +2110,7 @@ STAGE 5: UPPER GERMAN
 ʦˈuŋɡ̊		Final form
 
 "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>Bavarian: */ʦʋəsˈiːɡ̊əʋ/ - /ʦʋˈanʦɡ̊/ <zwanzg> [-0.64]
+	>Bavarian: */ʦʋəsˈiːɡ̊əʋ/ - /ʦʋˈanʦɡ̊ə/ <zwanzge> [-0.55]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -2337,8 +2132,28 @@ STAGE 6: BAVARIAN
 ʦʋəssˈiːɡ̊əʋ > ʦʋəsˈiːɡ̊əʋ	Loss of gemination
 ʦʋəsˈiːɡ̊əʋ		Final form
 
+"twelve": /twˈɑliɸ/ <twalif>
+	>Bavarian: */ʦʋˈejf/ - /ʦʋˈejfə/ <zwäife> [-0.14]
+twˈɑliɸ		Etymon
+STAGE 1: WEST GERMANIC
+twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
+ʦwˈɛlf > ʦwˈølf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
+STAGE 5: UPPER GERMAN
+ʦwˈølf > ʦʋˈølf	/w/ > /ʋ/
+STAGE 6: BAVARIAN
+ʦʋˈølf > ʦʋˈelf	/yː, ø(ː)/ unrounded and merged with /i, e/
+ʦʋˈelf > ʦʋˈejf	/l/ > /j/ in syllable coda
+ʦʋˈejf		Final form
+
 "over": /ˈuβiri/ <ubiri>
-	>Bavarian: */ˈai̯b̥a/ - /ˈyb̥a/ <üba> [-0.43]
+	>Bavarian: */ˈai̯b̥a/ - /ˈiβa/ <iwa> [-0.57]
 ˈuβiri		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈuβiri > ˈyβiri	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
@@ -2350,7 +2165,7 @@ STAGE 2: MIDDLE HIGH GERMAN
 STAGE 3: EARLY NEW HIGH GERMAN
 ˈyb̥ər > ˈyːb̥ər	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: BAVARIAN
-ˈyːb̥ər > ˈiːb̥ər	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+ˈyːb̥ər > ˈiːb̥ər	/yː, ø(ː)/ unrounded and merged with /i, e/
 ˈiːb̥ər > ˈai̯b̥ər	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 ˈai̯b̥ər > ˈai̯b̥a	Postvocalic /r/ is vocalized to /a/
 ˈai̯b̥a		Final form
@@ -2370,14 +2185,16 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ˈoːfn̩		Final form
 
 "up": /ˈupp/ <upp>
-	>Bavarian: */ˈup͡f/ - /ˈaːf/ <af> [-0.6]
+	>Bavarian: */ˈub̥͡v̥/ - /ˈaːf/ <af> [-0.86]
 ˈupp		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈupp > ˈup͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-ˈup͡f		Final form
+STAGE 2: BAVARIAN
+ˈup͡f > ˈub̥͡v̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ˈub̥͡v̥		Final form
 
 "warm": /wˈɑrmɑz/ <warmaz>
-	>Bavarian: */ʋˈɒam/ - /ʋˈɒɐm/ <wårm> [-0.2]
+	>Bavarian: */ʋˈɒam/ - /ʋˈɒːɐm/ <wårm> [-0.33]
 wˈɑrmɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈɑrmɑz > wˈɑrmɑ	Loss of word final /-z/ suffix
@@ -2388,6 +2205,24 @@ wˈɑrm > ʋˈɑrm	/w/ > /ʋ/
 STAGE 3: BAVARIAN
 ʋˈɒrm > ʋˈɒam	Postvocalic /r/ is vocalized to /a/
 ʋˈɒam		Final form
+
+"water": /wˈɑtɔːr/ <watōr>
+	>Bavarian: */ʋˈɒsa/ - /ʋˈɑsa~ʋˈɑːsa/ <Wassa~Wāssa> [-0.2]
+wˈɑtɔːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+wˈɑtɔr > wˈɑs̻s̻ɔr	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+wˈɑs̻s̻ɔr > wˈɑs̻s̻ər	Unstressed vowels reduce to schwa
+wˈɑs̻s̻ər > wˈɑssər	/s̻/ merged with /s/
+STAGE 4: UPPER GERMAN
+wˈɑssər > ʋˈɑssər	/w/ > /ʋ/
+ʋˈɑssər > ʋˈɒssər	/ɑ/ > /ɒ/
+STAGE 5: BAVARIAN
+ʋˈɒssər > ʋˈɒsər	Loss of gemination
+ʋˈɒsər > ʋˈɒsa	Postvocalic /r/ is vocalized to /a/
+ʋˈɒsa		Final form
 
 "wife": /wˈiːβɑ̃/ <wībą>
 	>Bavarian: */ʋˈai̯b̥/ - /ʋˈai̯/ <Wei> [-0.29]
@@ -2404,7 +2239,7 @@ STAGE 4: BAVARIAN
 ʋˈai̯b̥		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
-	>Bavarian: */ʋˈix/ - /ʋˈoxa/ <Wocha> [-0.4]
+	>Bavarian: */ʋˈix/ - /ʋˈox~ʋˈoxa/ <Woch~Wocha> [-0.25]
 wˈikɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈikɔ̃ː > wˈikɔ̃	Long vowels are shortened in unstressed syllables
@@ -2434,7 +2269,7 @@ STAGE 3: BAVARIAN
 ʋˈai̯		Final form
 
 "winter": /wˈintruz/ <wintruz>
-	>Bavarian: */ʋˈinʦa/ - /ʋˈinta/ <Winta> [-0.17]
+	>Bavarian: */ʋˈinʦa/ - /ʋˈind̥a/ <Windda> [-0.29]
 wˈintruz		Etymon
 STAGE 1: WEST GERMANIC
 wˈintruz > wˈintru	Loss of word final /-(i)z/ suffix
@@ -2460,26 +2295,25 @@ STAGE 3: BAVARIAN
 ʋˈiː > ʋˈai̯	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 ʋˈai̯		Final form
 
-"wool": /wˈullɔː/ <wullō>
-	>Bavarian: */ʋˈoj/ - /ʋˈojə/ <Woie> [-0.2]
-wˈullɔː		Etymon
+"word": /wˈurðɑ̃/ <wurdą>
+	>Bavarian: */ʋˈoad̥/ - /ʋˈoɐd̥/ <Woadd> [-0.17]
+wˈurðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
-wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-wˈollɔ > wˈollɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
-STAGE 3: MIDDLE HIGH GERMAN
-wˈollɔː > wˈollə	Unstressed vowels reduce to schwa
+wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+wˈorðɑ̃ > wˈorð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+wˈorð > wˈord	/ð/ > /d/
+STAGE 3: OLD HIGH GERMAN
+wˈord > wˈort	High German consonant shift: /d/ > /t(t)/
 STAGE 4: UPPER GERMAN
-wˈollə > ʋˈollə	/w/ > /ʋ/
-ʋˈollə > ʋˈoll	Loss of final schwa
+wˈort > ʋˈort	/w/ > /ʋ/
 STAGE 5: BAVARIAN
-ʋˈoll > ʋˈol	Loss of gemination
-ʋˈol > ʋˈoj	/l/ > /j/ in syllable coda
-ʋˈoj		Final form
+ʋˈort > ʋˈord̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʋˈord̥ > ʋˈoad̥	Postvocalic /r/ is vocalized to /a/
+ʋˈoad̥		Final form
 
 "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
-	>Bavarian: */d̥ˈɒŋkn̩/ - /d̥ˈaŋkn̩/ <dankn> [-0.12]
+	>Bavarian: */d̥ˈɒŋŋ/ - /d̥ˈaŋɡ̊n̩/ <dankn> [-0.56]
 θˈɑŋkɔːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈɑŋkɔːnɑ̃ > θˈɑŋkɔnɑ̃	Long vowels are shortened in unstressed syllables
@@ -2493,52 +2327,13 @@ STAGE 5: UPPER GERMAN
 dˈɑŋkən > dˈɒŋkən	/ɑ/ > /ɒ/
 dˈɒŋkən > d̥ˈɒŋkən	Loss of voicing distinction on stops
 STAGE 6: BAVARIAN
-d̥ˈɒŋkən > d̥ˈɒŋkn	/ə/ dropped between an oral obstruent and a nasal
-d̥ˈɒŋkn > d̥ˈɒŋkn̩	Final sonorant after obstruent becomes syllabic
-d̥ˈɒŋkn̩		Final form
-
-"thief": /θˈeu̯βɑz/ <þeubaz>
-	>Bavarian: */d̥ˈio̯b̥/ - /d̥ˈeb̥/ <Deb> [-0.38]
-θˈeu̯βɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
-θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-θˈeu̯β > θˈio̯β	/eu̯~ew/ > /io̯/ when not umlauted
-θˈio̯β > θˈio̯b	/β, ɣ/ > /b, ɡ/ in all positions
-θˈio̯b > θˈio̯b̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-θˈio̯b̥ > dˈio̯b̥	/θ/ > /d/
-STAGE 3: UPPER GERMAN
-dˈio̯b̥ > d̥ˈio̯b̥	Loss of voicing distinction on stops
-d̥ˈio̯b̥		Final form
-
-"Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
-	>Bavarian: */d̥ˈai̯d̥ʃ/ - /d̥ˈai̯tʃ/ <deitsch> [-0.22]
-θˈiu̯ðiskɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
-θˈiu̯ðiskɑ > θˈiu̯ðisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-θˈiu̯ðisk > θˈiu̯disk	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-θˈiu̯disk > θˈiu̯tisk	High German consonant shift: /d/ > /t(t)/
-θˈiu̯tisk > θˈiu̯tiʃʃ	/sk/ > /ʃʃ/
-θˈiu̯tiʃʃ > dˈiu̯tiʃʃ	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-dˈiu̯tiʃʃ > dˈyːtiʃʃ	/iu̯/ > /yː/
-dˈyːtiʃʃ > dˈyːtəʃʃ	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between licit consonants
-STAGE 5: UPPER GERMAN
-dˈyːtʃʃ > dˈyːtʃ	/ʃʃ/ > /ʃ/
-dˈyːtʃ > d̥ˈyːtʃ	Loss of voicing distinction on stops
-STAGE 6: BAVARIAN
-d̥ˈyːtʃ > d̥ˈiːtʃ	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
-d̥ˈiːtʃ > d̥ˈai̯tʃ	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-d̥ˈai̯tʃ > d̥ˈai̯d̥ʃ	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
-d̥ˈai̯d̥ʃ		Final form
+d̥ˈɒŋkən > d̥ˈɒŋɡ̊ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈɒŋɡ̊ən > d̥ˈɒŋɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+d̥ˈɒŋɡ̊n > d̥ˈɒŋŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+d̥ˈɒŋŋ		Final form
 
 "thirteen": /θrˈitexun/ <þritehun>
-	>Bavarian: */d̥rˈithn̩/ - /d̥rˈai̯ʦeɐ̯/ <dreizeah> [-0.55]
+	>Bavarian: */d̥rˈid̥hn̩/ - /d̥rˈai̯ʦeɐ̯/ <dreizeah> [-0.55]
 θrˈitexun		Etymon
 STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
@@ -2550,9 +2345,32 @@ drˈithun > drˈithən	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 drˈithən > d̥rˈithən	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-d̥rˈithən > d̥rˈithn	/ə/ dropped between an oral obstruent and a nasal
-d̥rˈithn > d̥rˈithn̩	Final sonorant after obstruent becomes syllabic
-d̥rˈithn̩		Final form
+d̥rˈithən > d̥rˈid̥hən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈid̥hən > d̥rˈid̥hn	/ə/ dropped between an oral obstruent and a nasal
+d̥rˈid̥hn > d̥rˈid̥hn̩	Final sonorant after obstruent becomes syllabic
+d̥rˈid̥hn̩		Final form
+
+"press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
+	>Bavarian: */d̥rˈiŋ/ - /d̥rˈuɡ̊a/ <drugga> [-0.5]
+θrˈukkijɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+θrˈukkijɑn > θrˈukkjɑn	/ij/ > /iː~j/
+STAGE 2: OLD HIGH GERMAN
+θrˈukkjɑn > θrˈykkjɑn	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+θrˈykkjɑn > θrˈykkɑn	/j/ is lost following two consonants
+θrˈykkɑn > drˈykkɑn	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+drˈykkɑn > drˈykkən	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+drˈykkən > d̥rˈykkən	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+d̥rˈykkən > d̥rˈikkən	Short /y/ merges with /i/
+d̥rˈikkən > d̥rˈiɡ̊ɡ̊ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈiɡ̊ɡ̊ən > d̥rˈiɡ̊ən	Loss of gemination
+d̥rˈiɡ̊ən > d̥rˈiɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+d̥rˈiɡ̊n > d̥rˈiŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+d̥rˈiŋ		Final form
 
 "thou": /θˈuː/ <þū>
 	>Bavarian: */d̥ˈau̯/ - /d̥ˈu/ <du> [-0.33]
@@ -2582,7 +2400,7 @@ d̥ˈuːm > d̥ˈau̯m	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 d̥ˈau̯m		Final form
 
 "thin": /θˈunniz/ <þunniz>
-	>Bavarian: */d̥ˈʏ/ - /d̥ˈʏn/ <dünn> [-0.2]
+	>Bavarian: */d̥ˈi/ - /d̥ˈin/ <dinn> [-0.2]
 θˈunniz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunniz > θˈunni	Loss of word final /-z/ suffix
@@ -2595,13 +2413,13 @@ STAGE 4: UPPER GERMAN
 dˈynnə > d̥ˈynnə	Loss of voicing distinction on stops
 d̥ˈynnə > d̥ˈynn	Loss of final schwa
 STAGE 5: BAVARIAN
-d̥ˈynn > d̥ˈʏnn	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-d̥ˈʏnn > d̥ˈʏn	Loss of gemination
-d̥ˈʏn > d̥ˈʏ	Loss of word-final /n/ after vowels
-d̥ˈʏ		Final form
+d̥ˈynn > d̥ˈinn	Short /y/ merges with /i/
+d̥ˈinn > d̥ˈin	Loss of gemination
+d̥ˈin > d̥ˈi	Loss of word-final /n/ after vowels
+d̥ˈi		Final form
 
 "thunder": /θˈunrɑz/ <þunraz>
-	>Bavarian: */d̥ˈau̯na/ - /d̥ˈonɐ/ <Donna> [-0.5]
+	>Bavarian: */d̥ˈau̯na/ - /d̥ˈona/ <Donna> [-0.38]
 θˈunrɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunrɑ	Loss of word final /-(i)z/ suffix
@@ -2637,7 +2455,7 @@ d̥ˈorn > d̥ˈoan	Postvocalic /r/ is vocalized to /a/
 d̥ˈoan		Final form
 
 "thirst": /θˈurstuz/ <þurstuz>
-	>Bavarian: */d̥ˈuaʃt/ - /d̥ˈuɐ̯ʃt/ <Duascht> [-0.25]
+	>Bavarian: */d̥ˈuaʃd̥/ - /d̥ˈuɐʃd̥/ <Duaschd> [-0.12]
 θˈurstuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈurstuz > θˈurstu	Loss of word final /-(i)z/ suffix
@@ -2648,11 +2466,12 @@ STAGE 2: OLD HIGH GERMAN
 STAGE 3: UPPER GERMAN
 dˈurʃt > d̥ˈurʃt	Loss of voicing distinction on stops
 STAGE 4: BAVARIAN
-d̥ˈurʃt > d̥ˈuaʃt	Postvocalic /r/ is vocalized to /a/
-d̥ˈuaʃt		Final form
+d̥ˈurʃt > d̥ˈurʃd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈurʃd̥ > d̥ˈuaʃd̥	Postvocalic /r/ is vocalized to /a/
+d̥ˈuaʃd̥		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Bavarian: */d̥ˈau̯snd̥/ - /tˈau̯sn̩d̥/ <tausnd> [-0.3]
+	>Bavarian: */d̥ˈau̯snd̥/ - /d̥ˈau̯sad̥/ <dausad> [-0.1]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -2672,7 +2491,7 @@ d̥ˈau̯sənd̥ > d̥ˈau̯snd̥	/ə/ dropped between an oral obstruent and a n
 d̥ˈau̯snd̥		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
-	>Bavarian: /ʃprˈɒːx/ <Språch> (6 changes)
+	>Bavarian: /ʃb̥rˈɒːx/ <Schbråch> (7 changes)
 sprˈɑːku		Etymon
 STAGE 1: OLD HIGH GERMAN
 sprˈɑːku > sprˈɑːxxu	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
@@ -2683,11 +2502,12 @@ STAGE 3: UPPER GERMAN
 ʃprˈɑːxxə > ʃprˈɒːxxə	/ɑ/ > /ɒ/
 ʃprˈɒːxxə > ʃprˈɒːxx	Loss of final schwa
 STAGE 4: BAVARIAN
-ʃprˈɒːxx > ʃprˈɒːx	Loss of gemination
-ʃprˈɒːx		Final form
+ʃprˈɒːxx > ʃb̥rˈɒːxx	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃb̥rˈɒːxx > ʃb̥rˈɒːx	Loss of gemination
+ʃb̥rˈɒːx		Final form
 
 "edge": /ˈɑɣjɔː/ <agjō>
-	>Bavarian: /ˈɛɡ̊/ <Egg> (10 changes)
+	>Bavarian: /ˈeɡ̊/ <Egg> (11 changes)
 ˈɑɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑɣjɔː > ˈɑɣjɔ	Long vowels are shortened in unstressed syllables
@@ -2704,21 +2524,9 @@ STAGE 4: MIDDLE HIGH GERMAN
 STAGE 5: UPPER GERMAN
 ˈɛɡ̊ɡ̊ə > ˈɛɡ̊ɡ̊	Loss of final schwa
 STAGE 6: BAVARIAN
-ˈɛɡ̊ɡ̊ > ˈɛɡ̊	Loss of gemination
-ˈɛɡ̊		Final form
-
-"eight": /ˈɑxtɔːu̯/ <ahtōu>
-	>Bavarian: /ˈɒxt/ <acht> (5 changes)
-ˈɑxtɔːu̯		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
-ˈɑxtɔu̯ > ˈɑxtɔː	/ɔ(ː)u̯/ > /ɔː/
-STAGE 2: MIDDLE HIGH GERMAN
-ˈɑxtɔː > ˈɑxtə	Unstressed vowels reduce to schwa
-STAGE 3: UPPER GERMAN
-ˈɑxtə > ˈɒxtə	/ɑ/ > /ɒ/
-ˈɒxtə > ˈɒxt	Loss of final schwa
-ˈɒxt		Final form
+ˈɛɡ̊ɡ̊ > ˈeɡ̊ɡ̊	/ɛ/ merged with /e/
+ˈeɡ̊ɡ̊ > ˈeɡ̊	Loss of gemination
+ˈeɡ̊		Final form
 
 "oak": /ˈɑi̯ks/ <aiks>
 	>Bavarian: /ˈoɐ̯x/ <Oach> (5 changes)
@@ -2729,7 +2537,7 @@ STAGE 2: OLD HIGH GERMAN
 ˈɑi̯k > ˈei̯k	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 ˈei̯k > ˈei̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: BAVARIAN
-ˈei̯xx > ˈoɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ˈei̯xx > ˈoɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ˈoɐ̯xx > ˈoɐ̯x	Loss of gemination
 ˈoɐ̯x		Final form
 
@@ -2742,9 +2550,25 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 ˈɑi̯n > ˈei̯n	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: BAVARIAN
-ˈei̯n > ˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ˈei̯n > ˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ˈoɐ̯n > ˈoɐ̯	Loss of word-final /n/ after vowels
 ˈoɐ̯		Final form
+
+"old": /ˈɑldɑz/ <aldaz>
+	>Bavarian: /ˈojd̥/ <oid> (7 changes)
+ˈɑldɑz		Etymon
+STAGE 1: WEST GERMANIC
+ˈɑldɑz > ˈɑldɑ	Loss of word final /-z/ suffix
+ˈɑldɑ > ˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ˈɑld > ˈɑlt	High German consonant shift: /d/ > /t(t)/
+STAGE 3: UPPER GERMAN
+ˈɑlt > ˈɒlt	/ɑ/ > /ɒ/
+STAGE 4: BAVARIAN
+ˈɒlt > ˈɒld̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ˈɒld̥ > ˈɒjd̥	/l/ > /j/ in syllable coda
+ˈɒjd̥ > ˈojd̥	/ɒj/ > /oj/
+ˈojd̥		Final form
 
 "all": /ˈɑllɑz/ <allaz>
 	>Bavarian: /ˈoj/ <oi> (6 changes)
@@ -2760,22 +2584,6 @@ STAGE 3: BAVARIAN
 ˈɒj > ˈoj	/ɒj/ > /oj/
 ˈoj		Final form
 
-"ape": /ˈɑpɔːː/ <apô>
-	>Bavarian: /ˈɒf/ <Åff'> (6 changes)
-ˈɑpɔːː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ˈɑpɔːː > ˈɑpɔː	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-ˈɑpɔː > ˈɑffɔː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-ˈɑffɔː > ˈɑffə	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-ˈɑffə > ˈɒffə	/ɑ/ > /ɒ/
-ˈɒffə > ˈɒff	Loss of final schwa
-STAGE 5: BAVARIAN
-ˈɒff > ˈɒf	Loss of gemination
-ˈɒf		Final form
-
 "bone": /bˈɑi̯nɑ̃/ <bainą>
 	>Bavarian: /b̥ˈoɐ̯/ <Boa> (5 changes)
 bˈɑi̯nɑ̃		Etymon
@@ -2785,12 +2593,12 @@ STAGE 2: OLD HIGH GERMAN
 bˈɑi̯n > bˈei̯n	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 bˈei̯n > b̥ˈei̯n	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-b̥ˈei̯n > b̥ˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥ˈei̯n > b̥ˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 b̥ˈoɐ̯n > b̥ˈoɐ̯	Loss of word-final /n/ after vowels
 b̥ˈoɐ̯		Final form
 
 "better": /bˈɑtizɔːː/ <batizô>
-	>Bavarian: /b̥ˈɛsa/ <bessa> (10 changes)
+	>Bavarian: /b̥ˈesa/ <bessa> (11 changes)
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -2805,9 +2613,10 @@ b̥ˈɛs̻s̻irɔː > b̥ˈɛs̻s̻ərə	Unstressed vowels reduce to schwa
 b̥ˈɛs̻s̻ərə > b̥ˈɛs̻s̻ər	Word-final /ə/ drops after /r/
 b̥ˈɛs̻s̻ər > b̥ˈɛssər	/s̻/ merged with /s/
 STAGE 5: BAVARIAN
-b̥ˈɛssər > b̥ˈɛsər	Loss of gemination
-b̥ˈɛsər > b̥ˈɛsa	Postvocalic /r/ is vocalized to /a/
-b̥ˈɛsa		Final form
+b̥ˈɛssər > b̥ˈessər	/ɛ/ merged with /e/
+b̥ˈessər > b̥ˈesər	Loss of gemination
+b̥ˈesər > b̥ˈesa	Postvocalic /r/ is vocalized to /a/
+b̥ˈesa		Final form
 
 "bath": /bˈɑθɑ̃/ <baþą>
 	>Bavarian: /b̥ˈɒːd̥/ <Båd> (6 changes)
@@ -2824,6 +2633,62 @@ b̥ˈɑːd > b̥ˈɒːd	/ɑ/ > /ɒ/
 b̥ˈɒːd > b̥ˈɒːd̥	Loss of voicing distinction on stops
 b̥ˈɒːd̥		Final form
 
+"request": /bˈiðjɑnɑ̃/ <bidjaną>
+	>Bavarian: /b̥ˈid̥n̩/ <bitdn> (11 changes)
+bˈiðjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+bˈiðjɑn > bˈidjɑn	/ð/ > /d/
+bˈidjɑn > bˈiddjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+bˈiddjɑn > bˈiddɑn	/j/ is lost following two consonants
+bˈiddɑn > bˈittɑn	High German consonant shift: /d/ > /t(t)/
+bˈittɑn > b̥ˈittɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+b̥ˈittɑn > b̥ˈittən	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+b̥ˈittən > b̥ˈid̥d̥ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥ˈid̥d̥ən > b̥ˈid̥ən	Loss of gemination
+b̥ˈid̥ən > b̥ˈid̥n	/ə/ dropped between an oral obstruent and a nasal
+b̥ˈid̥n > b̥ˈid̥n̩	Final sonorant after obstruent becomes syllabic
+b̥ˈid̥n̩		Final form
+
+"bind": /bˈindɑnɑ̃/ <bindaną>
+	>Bavarian: /b̥ˈind̥n̩/ <bindn> (8 changes)
+bˈindɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈindɑnɑ̃ > bˈindɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+bˈindɑn > bˈintɑn	High German consonant shift: /d/ > /t(t)/
+bˈintɑn > b̥ˈintɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+b̥ˈintɑn > b̥ˈintən	Unstressed vowels reduce to schwa
+b̥ˈintən > b̥ˈindən	/nt/ revoices to /nd/
+STAGE 4: UPPER GERMAN
+b̥ˈindən > b̥ˈind̥ən	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+b̥ˈind̥ən > b̥ˈind̥n	/ə/ dropped between an oral obstruent and a nasal
+b̥ˈind̥n > b̥ˈind̥n̩	Final sonorant after obstruent becomes syllabic
+b̥ˈind̥n̩		Final form
+
+"bite": /bˈiːtɑnɑ̃/ <bītaną>
+	>Bavarian: /b̥ˈai̯sn̩/ <beissn> (9 changes)
+bˈiːtɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+bˈiːtɑn > bˈiːs̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+bˈiːs̻s̻ɑn > b̥ˈiːs̻s̻ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+b̥ˈiːs̻s̻ɑn > b̥ˈiːs̻s̻ən	Unstressed vowels reduce to schwa
+b̥ˈiːs̻s̻ən > b̥ˈiːssən	/s̻/ merged with /s/
+STAGE 4: BAVARIAN
+b̥ˈiːssən > b̥ˈai̯ssən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+b̥ˈai̯ssən > b̥ˈai̯sən	Loss of gemination
+b̥ˈai̯sən > b̥ˈai̯sn	/ə/ dropped between an oral obstruent and a nasal
+b̥ˈai̯sn > b̥ˈai̯sn̩	Final sonorant after obstruent becomes syllabic
+b̥ˈai̯sn̩		Final form
+
 "blood": /blˈɔːθɑ̃/ <blōþą>
 	>Bavarian: /b̥lˈuɐ̯d̥/ <Bluad> (8 changes)
 blˈɔːθɑ̃		Etymon
@@ -2836,8 +2701,8 @@ blˈɔːd > blˈuo̯d	Stressed /ɔː/ > /uo̯/
 blˈuo̯d > blˈuo̯t	High German consonant shift: /d/ > /t(t)/
 blˈuo̯t > b̥lˈuo̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-b̥lˈuo̯t > b̥lˈuɐ̯t	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-b̥lˈuɐ̯t > b̥lˈuɐ̯d̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+b̥lˈuo̯t > b̥lˈuɐ̯t	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥lˈuɐ̯t > b̥lˈuɐ̯d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 b̥lˈuɐ̯d̥		Final form
 
 "book": /bˈɔːks/ <bōks>
@@ -2850,9 +2715,23 @@ bˈɔːk > bˈuo̯k	Stressed /ɔː/ > /uo̯/
 bˈuo̯k > bˈuo̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 bˈuo̯xx > b̥ˈuo̯xx	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-b̥ˈuo̯xx > b̥ˈuɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥ˈuo̯xx > b̥ˈuɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 b̥ˈuɐ̯xx > b̥ˈuɐ̯x	Loss of gemination
 b̥ˈuɐ̯x		Final form
+
+"bread": /brˈɑu̯ðɑ̃/ <braudą>
+	>Bavarian: /b̥rˈoːd̥/ <Brod> (6 changes)
+brˈɑu̯ðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑu̯ð > brˈɑu̯d	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈɑu̯d > brˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+brˈoːd > brˈoːt	High German consonant shift: /d/ > /t(t)/
+brˈoːt > b̥rˈoːt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: BAVARIAN
+b̥rˈoːt > b̥rˈoːd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥rˈoːd̥		Final form
 
 "brother": /brˈɔːθɛːr/ <brōþēr>
 	>Bavarian: /b̥rˈuɐ̯d̥a/ <Bruada> (8 changes)
@@ -2868,31 +2747,140 @@ b̥rˈuo̯dɛr > b̥rˈuo̯dər	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 b̥rˈuo̯dər > b̥rˈuo̯d̥ər	Loss of voicing distinction on stops
 STAGE 5: BAVARIAN
-b̥rˈuo̯d̥ər > b̥rˈuɐ̯d̥ər	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+b̥rˈuo̯d̥ər > b̥rˈuɐ̯d̥ər	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 b̥rˈuɐ̯d̥ər > b̥rˈuɐ̯d̥a	Postvocalic /r/ is vocalized to /a/
 b̥rˈuɐ̯d̥a		Final form
 
-"bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Bavarian: /b̥rˈuɡ̊/ <Brugg> (12 changes)
-brˈuɣjɔ̃ː		Etymon
+"breast": /brˈusts/ <brusts>
+	>Bavarian: /b̥rˈuʃd̥/ <Bruschd> (4 changes)
+brˈusts		Etymon
+STAGE 1: WEST GERMANIC
+brˈusts > brˈust	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+brˈust > b̥rˈust	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+b̥rˈust > b̥rˈuʃt	/s/ > /ʃ/ before another consonant
+STAGE 3: BAVARIAN
+b̥rˈuʃt > b̥rˈuʃd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥rˈuʃd̥		Final form
+
+"day": /dˈɑɣɑz/ <dagaz>
+	>Bavarian: /d̥ˈɒːɡ̊/ <Dåg> (8 changes)
+dˈɑɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-(i)z/ suffix
+dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈɑɣ > dˈɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
+dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ > /t(t)/
+tˈɑɡ > tˈɑɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EARLY NEW HIGH GERMAN
+tˈɑɡ̊ > tˈɑːɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 4: UPPER GERMAN
+tˈɑːɡ̊ > tˈɒːɡ̊	/ɑ/ > /ɒ/
+STAGE 5: BAVARIAN
+tˈɒːɡ̊ > d̥ˈɒːɡ̊	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈɒːɡ̊		Final form
+
+"dough": /dˈɑi̯ɣɑz/ <daigaz>
+	>Bavarian: /d̥ˈoɐ̯ɡ̊/ <Doag> (8 changes)
+dˈɑi̯ɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑi̯ɣɑz > dˈɑi̯ɣɑ	Loss of word final /-(i)z/ suffix
+dˈɑi̯ɣɑ > dˈɑi̯ɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈɑi̯ɣ > dˈei̯ɣ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+dˈei̯ɣ > dˈei̯ɡ	/β, ɣ/ > /b, ɡ/ in all positions
+dˈei̯ɡ > tˈei̯ɡ	High German consonant shift: /d/ > /t(t)/
+tˈei̯ɡ > tˈei̯ɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: BAVARIAN
+tˈei̯ɡ̊ > tˈoɐ̯ɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+tˈoɐ̯ɡ̊ > d̥ˈoɐ̯ɡ̊	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈoɐ̯ɡ̊		Final form
+
+"deep": /dˈeu̯pɑz/ <deupaz>
+	>Bavarian: /d̥ˈiɐ̯f/ <diaf> (8 changes)
+dˈeu̯pɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
+dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈeu̯p > dˈio̯p	/eu̯~ew/ > /io̯/ when not umlauted
+dˈio̯p > dˈio̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈio̯ff > tˈio̯ff	High German consonant shift: /d/ > /t(t)/
+STAGE 3: BAVARIAN
+tˈio̯ff > tˈiɐ̯ff	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+tˈiɐ̯ff > d̥ˈiɐ̯ff	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈiɐ̯ff > d̥ˈiɐ̯f	Loss of gemination
+d̥ˈiɐ̯f		Final form
+
+"expensive": /dˈiu̯rijɑz/ <diurijaz>
+	>Bavarian: /d̥ˈai̯a/ <deia> (11 changes)
+dˈiu̯rijɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈiu̯rijɑz > dˈiu̯rijɑ	Loss of word final /-z/ suffix
+dˈiu̯rijɑ > dˈiu̯rij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+dˈiu̯rij > dˈiu̯riː	/ij/ > /iː~j/
+STAGE 2: OLD HIGH GERMAN
+dˈiu̯riː > tˈiu̯riː	High German consonant shift: /d/ > /t(t)/
+STAGE 3: MIDDLE HIGH GERMAN
+tˈiu̯riː > tˈyːriː	/iu̯/ > /yː/
+tˈyːriː > tˈyːrə	Unstressed vowels reduce to schwa
+tˈyːrə > tˈyːr	Word-final /ə/ drops after /r/
+STAGE 4: BAVARIAN
+tˈyːr > tˈiːr	/yː, ø(ː)/ unrounded and merged with /i, e/
+tˈiːr > tˈai̯r	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+tˈai̯r > d̥ˈai̯r	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈai̯r > d̥ˈai̯a	Postvocalic /r/ is vocalized to /a/
+d̥ˈai̯a		Final form
+
+"drive": /drˈiːβɑnɑ̃/ <drībaną>
+	>Bavarian: /d̥rˈai̯m/ <dreim> (9 changes)
+drˈiːβɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+drˈiːβɑnɑ̃ > drˈiːβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+drˈiːβɑn > drˈiːbɑn	/β, ɣ/ > /b, ɡ/ in all positions
+drˈiːbɑn > trˈiːbɑn	High German consonant shift: /d/ > /t(t)/
+trˈiːbɑn > trˈiːb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+trˈiːb̥ɑn > trˈiːb̥ən	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+trˈiːb̥ən > trˈai̯b̥ən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+trˈai̯b̥ən > d̥rˈai̯b̥ən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥rˈai̯b̥ən > d̥rˈai̯b̥n	/ə/ dropped between an oral obstruent and a nasal
+d̥rˈai̯b̥n > d̥rˈai̯m	Final /b̥n/ > /b̥m/ > /m/
+d̥rˈai̯m		Final form
+
+"daughter": /dˈuxtɛːr/ <duhtēr>
+	>Bavarian: /d̥ˈoxd̥a/ <Dochda> (6 changes)
+dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
-brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-brˈuɣjɔ̃ > brˈuɣjɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
-brˈuɣjɑ > brˈuɣɣjɑ	West Germanic gemination before /j/
-STAGE 3: OLD HIGH GERMAN
-brˈuɣɣjɑ > brˈyɣɣjɑ	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-brˈyɣɣjɑ > brˈyɣɣɑ	/j/ is lost following two consonants
-brˈyɣɣɑ > brˈyɡɡɑ	/β, ɣ/ > /b, ɡ/ in all positions
-brˈyɡɡɑ > b̥rˈyɡ̊ɡ̊ɑ	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 4: MIDDLE HIGH GERMAN
-b̥rˈyɡ̊ɡ̊ɑ > b̥rˈyɡ̊ɡ̊ə	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-b̥rˈyɡ̊ɡ̊ə > b̥rˈyɡ̊ɡ̊	Loss of final schwa
-STAGE 6: BAVARIAN
-b̥rˈyɡ̊ɡ̊ > b̥rˈuɡ̊ɡ̊	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-b̥rˈuɡ̊ɡ̊ > b̥rˈuɡ̊	Loss of gemination
-b̥rˈuɡ̊		Final form
+dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+dˈoxtɛːr > dˈoxtɛr	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+dˈoxtɛr > tˈoxtɛr	High German consonant shift: /d/ > /t(t)/
+STAGE 3: MIDDLE HIGH GERMAN
+tˈoxtɛr > tˈoxtər	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+tˈoxtər > d̥ˈoxd̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈoxd̥ər > d̥ˈoxd̥a	Postvocalic /r/ is vocalized to /a/
+d̥ˈoxd̥a		Final form
+
+"eat": /ˈetɑnɑ̃/ <etaną>
+	>Bavarian: /ˈesn̩/ <essn> (7 changes)
+ˈetɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ˈetɑn > ˈes̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈes̻s̻ɑn > ˈes̻s̻ən	Unstressed vowels reduce to schwa
+ˈes̻s̻ən > ˈessən	/s̻/ merged with /s/
+STAGE 4: BAVARIAN
+ˈessən > ˈesən	Loss of gemination
+ˈesən > ˈesn	/ə/ dropped between an oral obstruent and a nasal
+ˈesn > ˈesn̩	Final sonorant after obstruent becomes syllabic
+ˈesn̩		Final form
 
 "feather": /ɸˈeθrɔː/ <feþrō>
 	>Bavarian: /fˈeːd̥a/ <Feda> (8 changes)
@@ -2915,7 +2903,7 @@ fˈeːd̥ər > fˈeːd̥a	Postvocalic /r/ is vocalized to /a/
 fˈeːd̥a		Final form
 
 "five": /ɸˈimɸ/ <fimf>
-	>Bavarian: /fˈʏnf/ <fünf> (4 changes)
+	>Bavarian: /fˈimf/ <fimf> (5 changes)
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
@@ -2923,11 +2911,47 @@ STAGE 2: EARLY NEW HIGH GERMAN
 fˈimf > fˈymf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
 fˈymf > fˈynf	/m/ > /n/ in syllable coda before another consonant
 STAGE 3: BAVARIAN
-fˈynf > fˈʏnf	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-fˈʏnf		Final form
+fˈynf > fˈinf	Short /y/ merges with /i/
+fˈinf > fˈimf	/nf/ > /mf/
+fˈimf		Final form
+
+"find": /ɸˈinθɑnɑ̃/ <finþaną>
+	>Bavarian: /fˈind̥n̩/ <findn> (7 changes)
+ɸˈinθɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈinθɑn > fˈinθɑn	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈinθɑn > fˈindɑn	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+fˈindɑn > fˈindən	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+fˈindən > fˈind̥ən	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+fˈind̥ən > fˈind̥n	/ə/ dropped between an oral obstruent and a nasal
+fˈind̥n > fˈind̥n̩	Final sonorant after obstruent becomes syllabic
+fˈind̥n̩		Final form
+
+"fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
+	>Bavarian: /flˈiɐ̯ŋ/ <fliang> (9 changes)
+ɸlˈeu̯ɣɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸlˈeu̯ɣɑn > flˈeu̯ɣɑn	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+flˈeu̯ɣɑn > flˈio̯ɣɑn	/eu̯~ew/ > /io̯/ when not umlauted
+flˈio̯ɣɑn > flˈio̯ɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
+flˈio̯ɡɑn > flˈio̯ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+flˈio̯ɡ̊ɑn > flˈio̯ɡ̊ən	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+flˈio̯ɡ̊ən > flˈiɐ̯ɡ̊ən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+flˈiɐ̯ɡ̊ən > flˈiɐ̯ɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+flˈiɐ̯ɡ̊n > flˈiɐ̯ŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+flˈiɐ̯ŋ		Final form
 
 "feet": /ɸˈɔːtiz/ <fōtiz>
-	>Bavarian: /fˈiɐ̯s/ <Fiaß> (10 changes)
+	>Bavarian: /fˈiɐ̯s/ <Fiass> (10 changes)
 ɸˈɔːtiz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːtiz > ɸˈɔːti	Loss of word final /-(i)z/ suffix
@@ -2942,12 +2966,12 @@ fˈyə̯s̻s̻ə > fˈyə̯ssə	/s̻/ merged with /s/
 STAGE 4: UPPER GERMAN
 fˈyə̯ssə > fˈyə̯ss	Loss of final schwa
 STAGE 5: BAVARIAN
-fˈyə̯ss > fˈiɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+fˈyə̯ss > fˈiɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 fˈiɐ̯ss > fˈiɐ̯s	Loss of gemination
 fˈiɐ̯s		Final form
 
 "foot": /ɸˈɔːts/ <fōts>
-	>Bavarian: /fˈuɐ̯s/ <Fuaß> (7 changes)
+	>Bavarian: /fˈuɐ̯s/ <Fuass> (7 changes)
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > ɸˈɔːt	Loss of word final /-(i)z/ suffix
@@ -2958,7 +2982,7 @@ fˈuo̯t > fˈuo̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s�
 STAGE 3: MIDDLE HIGH GERMAN
 fˈuo̯s̻s̻ > fˈuo̯ss	/s̻/ merged with /s/
 STAGE 4: BAVARIAN
-fˈuo̯ss > fˈuɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+fˈuo̯ss > fˈuɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 fˈuɐ̯ss > fˈuɐ̯s	Loss of gemination
 fˈuɐ̯s		Final form
 
@@ -2992,7 +3016,7 @@ frˈyːnt > frˈyːnd	/nt/ revoices to /nd/
 STAGE 5: UPPER GERMAN
 frˈyːnd > frˈyːnd̥	Loss of voicing distinction on stops
 STAGE 6: BAVARIAN
-frˈyːnd̥ > frˈiːnd̥	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+frˈyːnd̥ > frˈiːnd̥	/yː, ø(ː)/ unrounded and merged with /i, e/
 frˈiːnd̥ > frˈai̯nd̥	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 frˈai̯nd̥		Final form
 
@@ -3026,8 +3050,28 @@ fˈoɡ̊l > fˈoɡ̊l̩	Syllabification of nasals and /l/
 fˈoɡ̊l̩ > fˈoːɡ̊l̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 fˈoːɡ̊l̩		Final form
 
+"follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
+	>Bavarian: /fˈojŋ/ <foing> (10 changes)
+ɸˈulɣɑːnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolɣɑn > fˈolɣɑn	/ɸ/ > /f/
+STAGE 3: OLD HIGH GERMAN
+fˈolɣɑn > fˈolɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
+fˈolɡɑn > fˈolɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 4: MIDDLE HIGH GERMAN
+fˈolɡ̊ɑn > fˈolɡ̊ən	Unstressed vowels reduce to schwa
+STAGE 5: BAVARIAN
+fˈolɡ̊ən > fˈolɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+fˈolɡ̊n > fˈolŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+fˈolŋ > fˈojŋ	/l/ > /j/ in syllable coda
+fˈojŋ		Final form
+
 "folk": /ɸˈulkɑ̃/ <fulką>
-	>Bavarian: /fˈojk/ <Voik> (4 changes)
+	>Bavarian: /fˈojɡ̊/ <Voigg> (5 changes)
 ɸˈulkɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3035,8 +3079,23 @@ STAGE 2: WEST GERMANIC
 ɸˈolkɑ̃ > ɸˈolk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈolk > fˈolk	/ɸ/ > /f/
 STAGE 3: BAVARIAN
-fˈolk > fˈojk	/l/ > /j/ in syllable coda
-fˈojk		Final form
+fˈolk > fˈolɡ̊	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+fˈolɡ̊ > fˈojɡ̊	/l/ > /j/ in syllable coda
+fˈojɡ̊		Final form
+
+"full": /ɸˈullɑz/ <fullaz>
+	>Bavarian: /fˈoj/ <voi> (6 changes)
+ɸˈullɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈollɑ	Loss of word final /-z/ suffix
+ɸˈollɑ > ɸˈoll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈoll > fˈoll	/ɸ/ > /f/
+STAGE 3: BAVARIAN
+fˈoll > fˈol	Loss of gemination
+fˈol > fˈoj	/l/ > /j/ in syllable coda
+fˈoj		Final form
 
 "goat": /ɣˈɑi̯ts/ <gaits>
 	>Bavarian: /ɡ̊ˈoɐ̯s/ <Goaß> (8 changes)
@@ -3051,9 +3110,26 @@ STAGE 2: OLD HIGH GERMAN
 STAGE 3: MIDDLE HIGH GERMAN
 ɡ̊ˈei̯s̻s̻ > ɡ̊ˈei̯ss	/s̻/ merged with /s/
 STAGE 4: BAVARIAN
-ɡ̊ˈei̯ss > ɡ̊ˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ɡ̊ˈei̯ss > ɡ̊ˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ɡ̊ˈoɐ̯ss > ɡ̊ˈoɐ̯s	Loss of gemination
 ɡ̊ˈoɐ̯s		Final form
+
+"give": /ɣˈeβɑnɑ̃/ <gebaną>
+	>Bavarian: /ɡ̊ˈeːm/ <gem> (9 changes)
+ɣˈeβɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ɣˈeβɑn > ɡˈebɑn	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈebɑn > ɡ̊ˈeb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+ɡ̊ˈeb̥ɑn > ɡ̊ˈeb̥ən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ɡ̊ˈeb̥ən > ɡ̊ˈeːb̥ən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 5: BAVARIAN
+ɡ̊ˈeːb̥ən > ɡ̊ˈeːb̥n	/ə/ dropped between an oral obstruent and a nasal
+ɡ̊ˈeːb̥n > ɡ̊ˈeːm	Final /b̥n/ > /b̥m/ > /m/
+ɡ̊ˈeːm		Final form
 
 "good": /ɣˈɔːðɑz/ <gōdaz>
 	>Bavarian: /ɡ̊ˈuɐ̯d̥/ <guad> (9 changes)
@@ -3068,9 +3144,23 @@ STAGE 2: OLD HIGH GERMAN
 ɡˈuo̯d > ɡˈuo̯t	High German consonant shift: /d/ > /t(t)/
 ɡˈuo̯t > ɡ̊ˈuo̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-ɡ̊ˈuo̯t > ɡ̊ˈuɐ̯t	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-ɡ̊ˈuɐ̯t > ɡ̊ˈuɐ̯d̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+ɡ̊ˈuo̯t > ɡ̊ˈuɐ̯t	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ɡ̊ˈuɐ̯t > ɡ̊ˈuɐ̯d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 ɡ̊ˈuɐ̯d̥		Final form
+
+"grass": /ɣrˈɑsɑ̃/ <grasą>
+	>Bavarian: /ɡ̊rˈɒːs/ <Grås> (5 changes)
+ɣrˈɑsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ɣrˈɑs > ɡrˈɑs	/β, ɣ/ > /b, ɡ/ in all positions
+ɡrˈɑs > ɡ̊rˈɑs	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EARLY NEW HIGH GERMAN
+ɡ̊rˈɑs > ɡ̊rˈɑːs	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 4: UPPER GERMAN
+ɡ̊rˈɑːs > ɡ̊rˈɒːs	/ɑ/ > /ɒ/
+ɡ̊rˈɒːs		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Bavarian: /ɡ̊ˈojd̥/ <Goid> (7 changes)
@@ -3099,11 +3189,11 @@ xˈɑi̯m > hˈɑi̯m	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD HIGH GERMAN
 hˈɑi̯m > hˈei̯m	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: BAVARIAN
-hˈei̯m > hˈoɐ̯m	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+hˈei̯m > hˈoɐ̯m	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 hˈoɐ̯m		Final form
 
 "hot": /xˈɑi̯tɑz/ <haitaz>
-	>Bavarian: /hˈoɐ̯s/ <hoaß> (8 changes)
+	>Bavarian: /hˈoɐ̯s/ <hoass> (8 changes)
 xˈɑi̯tɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
@@ -3115,7 +3205,7 @@ hˈei̯t > hˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s�
 STAGE 3: MIDDLE HIGH GERMAN
 hˈei̯s̻s̻ > hˈei̯ss	/s̻/ merged with /s/
 STAGE 4: BAVARIAN
-hˈei̯ss > hˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+hˈei̯ss > hˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 hˈoɐ̯ss > hˈoɐ̯s	Loss of gemination
 hˈoɐ̯s		Final form
 
@@ -3136,6 +3226,24 @@ hˈɒlb̥ > hˈɒjb̥	/l/ > /j/ in syllable coda
 hˈɒjb̥ > hˈojb̥	/ɒj/ > /oj/
 hˈojb̥		Final form
 
+"hare": /xˈɑsɔːː/ <hasô>
+	>Bavarian: /hˈɒːs/ <Hås> (8 changes)
+xˈɑsɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+STAGE 3: MIDDLE HIGH GERMAN
+hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
+hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
+STAGE 4: EARLY NEW HIGH GERMAN
+hˈɑzə > hˈɑːzə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 5: UPPER GERMAN
+hˈɑːzə > hˈɒːzə	/ɑ/ > /ɒ/
+hˈɒːzə > hˈɒːsə	Loss of voicing distinction on stops
+hˈɒːsə > hˈɒːs	Loss of final schwa
+hˈɒːs		Final form
+
 "nut": /xnˈuts/ <hnuts>
 	>Bavarian: /nˈus/ <Nuss> (7 changes)
 xnˈuts		Etymon
@@ -3152,6 +3260,19 @@ STAGE 4: BAVARIAN
 nˈuss > nˈus	Loss of gemination
 nˈus		Final form
 
+"ring": /xrˈiŋɡɑz/ <hringaz>
+	>Bavarian: /rˈiŋɡ̊/ <Ring> (6 changes)
+xrˈiŋɡɑz		Etymon
+STAGE 1: WEST GERMANIC
+xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-(i)z/ suffix
+xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xrˈiŋɡ > hrˈiŋɡ	/x/ > /h/ except before obstruents or word-finally
+hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
+r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+STAGE 2: OLD HIGH GERMAN
+rˈiŋɡ > rˈiŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+rˈiŋɡ̊		Final form
+
 "skin": /xˈuːðiz/ <hūdiz>
 	>Bavarian: /hˈau̯d̥/ <Haud> (7 changes)
 xˈuːðiz		Etymon
@@ -3164,7 +3285,7 @@ hˈuːdi > hˈuːd	Loss of /-u, -i/ suffixes
 hˈuːd > hˈuːt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: BAVARIAN
 hˈuːt > hˈau̯t	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-hˈau̯t > hˈau̯d̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+hˈau̯t > hˈau̯d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 hˈau̯d̥		Final form
 
 "dog": /xˈundɑz/ <hundaz>
@@ -3183,7 +3304,7 @@ hˈund > hˈund̥	Loss of voicing distinction on stops
 hˈund̥		Final form
 
 "house": /xˈuːsɑ̃/ <hūsą>
-	>Bavarian: /hˈau̯s/ <Hàus> (3 changes)
+	>Bavarian: /hˈau̯s/ <Haus> (3 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3191,23 +3312,6 @@ xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: BAVARIAN
 hˈuːs > hˈau̯s	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 hˈau̯s		Final form
-
-"what": /xʷˈɑt/ <hwat>
-	>Bavarian: /ʋˈɒs/ <wås> (7 changes)
-xʷˈɑt		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-hwˈɑt > hwˈɑs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-hwˈɑs̻s̻ > wˈɑs̻s̻	Initial /w, h/ are dropped before another consonant
-STAGE 3: MIDDLE HIGH GERMAN
-wˈɑs̻s̻ > wˈɑss	/s̻/ merged with /s/
-STAGE 4: UPPER GERMAN
-wˈɑss > ʋˈɑss	/w/ > /ʋ/
-ʋˈɑss > ʋˈɒss	/ɑ/ > /ɒ/
-STAGE 5: BAVARIAN
-ʋˈɒss > ʋˈɒs	Loss of gemination
-ʋˈɒs		Final form
 
 "white": /xʷˈiːtɑz/ <hwītaz>
 	>Bavarian: /ʋˈai̯s/ <weiß> (9 changes)
@@ -3247,6 +3351,118 @@ STAGE 2: OLD HIGH GERMAN
 jˈuŋɡ > jˈuŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 jˈuŋɡ̊		Final form
 
+"cold": /kˈɑldɑz/ <kaldaz>
+	>Bavarian: /kʰˈojd̥/ <koid> (8 changes)
+kˈɑldɑz		Etymon
+STAGE 1: WEST GERMANIC
+kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
+kˈɑldɑ > kˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+kˈɑld > kˈɑlt	High German consonant shift: /d/ > /t(t)/
+STAGE 3: UPPER GERMAN
+kˈɑlt > kˈɒlt	/ɑ/ > /ɒ/
+STAGE 4: BAVARIAN
+kˈɒlt > kˈɒld̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+kˈɒld̥ > kʰˈɒld̥	Initial /k/ is aspirated
+kʰˈɒld̥ > kʰˈɒjd̥	/l/ > /j/ in syllable coda
+kʰˈɒjd̥ > kʰˈojd̥	/ɒj/ > /oj/
+kʰˈojd̥		Final form
+
+"child": /kˈinθɑ̃/ <kinþą>
+	>Bavarian: /kʰˈind̥/ <Kind> (4 changes)
+kˈinθɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+kˈinθ > kˈind	/θ/ > /d/
+STAGE 3: UPPER GERMAN
+kˈind > kˈind̥	Loss of voicing distinction on stops
+STAGE 4: BAVARIAN
+kˈind̥ > kʰˈind̥	Initial /k/ is aspirated
+kʰˈind̥		Final form
+
+"knee": /knˈewɑ̃/ <knewą>
+	>Bavarian: /ɡ̊nˈiɐ̯/ <Gnia> (4 changes)
+knˈewɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+knˈew > knˈio̯	/eu̯~ew/ > /io̯/ when not umlauted
+STAGE 3: BAVARIAN
+knˈio̯ > knˈiɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+knˈiɐ̯ > ɡ̊nˈiɐ̯	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ɡ̊nˈiɐ̯		Final form
+
+"head": /kˈuppɑz/ <kuppaz>
+	>Bavarian: /kʰˈob̥͡v̥/ <Kobbf> (6 changes)
+kˈuppɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈuppɑz > kˈoppɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+kˈoppɑz > kˈoppɑ	Loss of word final /-(i)z/ suffix
+kˈoppɑ > kˈopp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+kˈopp > kˈop͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 4: BAVARIAN
+kˈop͡f > kˈob̥͡v̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+kˈob̥͡v̥ > kʰˈob̥͡v̥	Initial /k/ is aspirated
+kʰˈob̥͡v̥		Final form
+
+"cow": /kˈuːz/ <kūz>
+	>Bavarian: /kʰˈuɐ̯/ <Kua> (4 changes)
+kˈuːz		Etymon
+STAGE 1: WEST GERMANIC
+kˈuːz > kˈuː	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+kˈuː > kˈuo̯	Stressed /uː/ > /uo̯/ after velars [UNCERTAIN]
+STAGE 3: BAVARIAN
+kˈuo̯ > kˈuɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+kˈuɐ̯ > kʰˈuɐ̯	Initial /k/ is aspirated
+kʰˈuɐ̯		Final form
+
+"beloved": /lˈeu̯βɑz/ <leubaz>
+	>Bavarian: /lˈiɐ̯b̥/ <lieb> (6 changes)
+lˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯βɑz > lˈeu̯βɑ	Loss of word final /-z/ suffix
+lˈeu̯βɑ > lˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈeu̯β > lˈio̯β	/eu̯~ew/ > /io̯/ when not umlauted
+lˈio̯β > lˈio̯b	/β, ɣ/ > /b, ɡ/ in all positions
+lˈio̯b > lˈio̯b̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: BAVARIAN
+lˈio̯b̥ > lˈiɐ̯b̥	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+lˈiɐ̯b̥		Final form
+
+"tell lies": /lˈeu̯ɣɑnɑ̃/ <leuganą>
+	>Bavarian: /lˈiɐ̯ŋ/ <liang> (8 changes)
+lˈeu̯ɣɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯ɣɑnɑ̃ > lˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈeu̯ɣɑn > lˈio̯ɣɑn	/eu̯~ew/ > /io̯/ when not umlauted
+lˈio̯ɣɑn > lˈio̯ɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
+lˈio̯ɡɑn > lˈio̯ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+lˈio̯ɡ̊ɑn > lˈio̯ɡ̊ən	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+lˈio̯ɡ̊ən > lˈiɐ̯ɡ̊ən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+lˈiɐ̯ɡ̊ən > lˈiɐ̯ɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+lˈiɐ̯ɡ̊n > lˈiɐ̯ŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+lˈiɐ̯ŋ		Final form
+
+"light": /lˈeu̯xtɑ̃/ <leuhtą>
+	>Bavarian: /lˈiɐ̯xd̥/ <Liachd> (4 changes)
+lˈeu̯xtɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+lˈeu̯xt > lˈio̯xt	/eu̯~ew/ > /io̯/ when not umlauted
+STAGE 3: BAVARIAN
+lˈio̯xt > lˈiɐ̯xt	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+lˈiɐ̯xt > lˈiɐ̯xd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+lˈiɐ̯xd̥		Final form
+
 "louse": /lˈuːs/ <lūs>
 	>Bavarian: /lˈau̯s/ <Laus> (1 changes)
 lˈuːs		Etymon
@@ -3255,7 +3471,7 @@ lˈuːs > lˈau̯s	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 lˈau̯s		Final form
 
 "person": /mˈɑnniskɑz/ <manniskaz>
-	>Bavarian: /mˈɛnʃ/ <Mensch> (8 changes)
+	>Bavarian: /mˈenʃ/ <Mensch> (9 changes)
 mˈɑnniskɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniskɑz > mˈɑnniskɑ	Loss of word final /-(i)z/ suffix
@@ -3270,11 +3486,12 @@ mˈɛnnəʃʃ > mˈɛnnʃʃ	Schwa elided between licit consonants
 STAGE 5: UPPER GERMAN
 mˈɛnnʃʃ > mˈɛnnʃ	/ʃʃ/ > /ʃ/
 STAGE 6: BAVARIAN
-mˈɛnnʃ > mˈɛnʃ	Loss of gemination
-mˈɛnʃ		Final form
+mˈɛnnʃ > mˈennʃ	/ɛ/ merged with /e/
+mˈennʃ > mˈenʃ	Loss of gemination
+mˈenʃ		Final form
 
 "mother": /mˈɔːðɛːr/ <mōdēr>
-	>Bavarian: /mˈuɐ̯d̥a/ <Muada> (8 changes)
+	>Bavarian: /mˈuɐ̯d̥a/ <Muadda> (8 changes)
 mˈɔːðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɔːðɛːr > mˈɔːðɛr	Long vowels are shortened in unstressed syllables
@@ -3286,32 +3503,10 @@ mˈuo̯dɛr > mˈuo̯tɛr	High German consonant shift: /d/ > /t(t)/
 STAGE 4: MIDDLE HIGH GERMAN
 mˈuo̯tɛr > mˈuo̯tər	Unstressed vowels reduce to schwa
 STAGE 5: BAVARIAN
-mˈuo̯tər > mˈuɐ̯tər	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-mˈuɐ̯tər > mˈuɐ̯d̥ər	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+mˈuo̯tər > mˈuɐ̯tər	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+mˈuɐ̯tər > mˈuɐ̯d̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 mˈuɐ̯d̥ər > mˈuɐ̯d̥a	Postvocalic /r/ is vocalized to /a/
 mˈuɐ̯d̥a		Final form
-
-"midge": /mˈuɣjɔː/ <mugjō>
-	>Bavarian: /mˈuɡ̊/ <Mugg> (11 changes)
-mˈuɣjɔː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-mˈuɣjɔː > mˈuɣjɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-mˈuɣjɔ > mˈuɣɣjɔ	West Germanic gemination before /j/
-STAGE 3: OLD HIGH GERMAN
-mˈuɣɣjɔ > mˈuɣɣjɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
-mˈuɣɣjɔː > mˈyɣɣjɔː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-mˈyɣɣjɔː > mˈyɣɣɔː	/j/ is lost following two consonants
-mˈyɣɣɔː > mˈyɡɡɔː	/β, ɣ/ > /b, ɡ/ in all positions
-mˈyɡɡɔː > mˈyɡ̊ɡ̊ɔː	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 4: MIDDLE HIGH GERMAN
-mˈyɡ̊ɡ̊ɔː > mˈyɡ̊ɡ̊ə	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-mˈyɡ̊ɡ̊ə > mˈyɡ̊ɡ̊	Loss of final schwa
-STAGE 6: BAVARIAN
-mˈyɡ̊ɡ̊ > mˈuɡ̊ɡ̊	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-mˈuɡ̊ɡ̊ > mˈuɡ̊	Loss of gemination
-mˈuɡ̊		Final form
 
 "mouse": /mˈuːs/ <mūs>
 	>Bavarian: /mˈau̯s/ <Maus> (1 changes)
@@ -3334,12 +3529,12 @@ STAGE 4: UPPER GERMAN
 mˈyːzə > mˈyːsə	Loss of voicing distinction on stops
 mˈyːsə > mˈyːs	Loss of final schwa
 STAGE 5: BAVARIAN
-mˈyːs > mˈiːs	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+mˈyːs > mˈiːs	/yː, ø(ː)/ unrounded and merged with /i, e/
 mˈiːs > mˈai̯s	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 mˈai̯s		Final form
 
 "plough": /plˈɔːɣɑz/ <plōgaz>
-	>Bavarian: /p͡flˈuɐ̯ɡ̊/ <Pfluag> (7 changes)
+	>Bavarian: /b̥͡v̥lˈuɐ̯ɡ̊/ <Pfluag> (8 changes)
 plˈɔːɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 plˈɔːɣɑz > plˈɔːɣɑ	Loss of word final /-(i)z/ suffix
@@ -3350,8 +3545,24 @@ plˈuo̯ɣ > p͡flˈuo̯ɣ	(Upper) High German consonant shift: /p, t/ > /p͡f, 
 p͡flˈuo̯ɣ > p͡flˈuo̯ɡ	/β, ɣ/ > /b, ɡ/ in all positions
 p͡flˈuo̯ɡ > p͡flˈuo̯ɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: BAVARIAN
-p͡flˈuo̯ɡ̊ > p͡flˈuɐ̯ɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-p͡flˈuɐ̯ɡ̊		Final form
+p͡flˈuo̯ɡ̊ > p͡flˈuɐ̯ɡ̊	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+p͡flˈuɐ̯ɡ̊ > b̥͡v̥lˈuɐ̯ɡ̊	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+b̥͡v̥lˈuɐ̯ɡ̊		Final form
+
+"sea": /sˈɑi̯wiz/ <saiwiz>
+	>Bavarian: /sˈeː/ <Sä> (6 changes)
+sˈɑi̯wiz		Etymon
+STAGE 1: WEST GERMANIC
+sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+sˈɑi̯wi > sˈeːi	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 3: MIDDLE HIGH GERMAN
+sˈeːi > sˈeːə	Unstressed vowels reduce to schwa
+sˈeːə > zˈeːə	Initial and intervocalic /s/ > /z/
+STAGE 4: UPPER GERMAN
+zˈeːə > sˈeːə	Loss of voicing distinction on stops
+sˈeːə > sˈeː	Loss of final schwa
+sˈeː		Final form
 
 "salt": /sˈɑltɑ̃/ <saltą>
 	>Bavarian: /sˈojʦ/ <Soiz> (7 changes)
@@ -3371,7 +3582,7 @@ sˈɒjʦ > sˈojʦ	/ɒj/ > /oj/
 sˈojʦ		Final form
 
 "sit": /sˈitjɑnɑ̃/ <sitjaną>
-	>Bavarian: /sˈiʦn̩/ <sitzen> (9 changes)
+	>Bavarian: /sˈiʦn̩/ <sizzn> (9 changes)
 sˈitjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3403,24 +3614,63 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ʃˈøːnə > ʃˈøːn	Loss of final schwa
 STAGE 5: BAVARIAN
-ʃˈøːn > ʃˈeːn	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
+ʃˈøːn > ʃˈeːn	/yː, ø(ː)/ unrounded and merged with /i, e/
 ʃˈeːn > ʃˈeː	Loss of word-final /n/ after vowels
 ʃˈeː		Final form
 
-"ship": /skˈipɑ̃/ <skipą>
-	>Bavarian: /ʃˈif/ <Schiff> (5 changes)
-skˈipɑ̃		Etymon
+"shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
+	>Bavarian: /ʃˈiɐ̯sn̩/ <schiassn> (11 changes)
+skˈeu̯tɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-skˈipɑ̃ > skˈip	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-skˈip > skˈiff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-skˈiff > ʃˈiff	/sk/ > /ʃʃ/
-STAGE 3: BAVARIAN
-ʃˈiff > ʃˈif	Loss of gemination
-ʃˈif		Final form
+skˈeu̯tɑn > skˈio̯tɑn	/eu̯~ew/ > /io̯/ when not umlauted
+skˈio̯tɑn > skˈio̯s̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+skˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ɑn	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+ʃˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ən	Unstressed vowels reduce to schwa
+ʃˈio̯s̻s̻ən > ʃˈio̯ssən	/s̻/ merged with /s/
+STAGE 4: BAVARIAN
+ʃˈio̯ssən > ʃˈiɐ̯ssən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʃˈiɐ̯ssən > ʃˈiɐ̯sən	Loss of gemination
+ʃˈiɐ̯sən > ʃˈiɐ̯sn	/ə/ dropped between an oral obstruent and a nasal
+ʃˈiɐ̯sn > ʃˈiɐ̯sn̩	Final sonorant after obstruent becomes syllabic
+ʃˈiɐ̯sn̩		Final form
+
+"slay": /slˈɑxɑnɑ̃/ <slahaną>
+	>Bavarian: /ʃlˈɒːŋ/ <schlång> (10 changes)
+slˈɑxɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+slˈɑxɑn > slˈɑhɑn	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD HIGH GERMAN
+slˈɑhɑn > ʃlˈɑhɑn	/s/ > /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃlˈɑhɑn > ʃlˈɑhən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʃlˈɑhən > ʃlˈɑɡən	Irregularity (/slˈɑxɑnɑ̃/): /ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms
+ʃlˈɑɡən > ʃlˈɑːɡən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 5: UPPER GERMAN
+ʃlˈɑːɡən > ʃlˈɒːɡən	/ɑ/ > /ɒ/
+ʃlˈɒːɡən > ʃlˈɒːɡ̊ən	Loss of voicing distinction on stops
+STAGE 6: BAVARIAN
+ʃlˈɒːɡ̊ən > ʃlˈɒːɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+ʃlˈɒːɡ̊n > ʃlˈɒːŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+ʃlˈɒːŋ		Final form
+
+"snow": /snˈɑi̯wɑz/ <snaiwaz>
+	>Bavarian: /ʃnˈeː/ <Schnä> (4 changes)
+snˈɑi̯wɑz		Etymon
+STAGE 1: WEST GERMANIC
+snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-(i)z/ suffix
+snˈɑi̯wɑ > snˈɑi̯w	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+snˈɑi̯w > snˈeː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+snˈeː > ʃnˈeː	/s/ > /ʃ/ before another consonant
+ʃnˈeː		Final form
 
 "stone": /stˈɑi̯nɑz/ <stainaz>
-	>Bavarian: /ʃtˈoɐ̯/ <Stoa> (6 changes)
+	>Bavarian: /ʃd̥ˈoɐ̯/ <Schdoa> (7 changes)
 stˈɑi̯nɑz		Etymon
 STAGE 1: WEST GERMANIC
 stˈɑi̯nɑz > stˈɑi̯nɑ	Loss of word final /-(i)z/ suffix
@@ -3429,9 +3679,50 @@ STAGE 2: OLD HIGH GERMAN
 stˈɑi̯n > stˈei̯n	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 stˈei̯n > ʃtˈei̯n	/s/ > /ʃ/ before another consonant
 STAGE 3: BAVARIAN
-ʃtˈei̯n > ʃtˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
-ʃtˈoɐ̯n > ʃtˈoɐ̯	Loss of word-final /n/ after vowels
-ʃtˈoɐ̯		Final form
+ʃtˈei̯n > ʃtˈoɐ̯n	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʃtˈoɐ̯n > ʃd̥ˈoɐ̯n	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃd̥ˈoɐ̯n > ʃd̥ˈoɐ̯	Loss of word-final /n/ after vowels
+ʃd̥ˈoɐ̯		Final form
+
+"star": /stˈernɔ̃ː/ <sternǭ>
+	>Bavarian: /ʃd̥ˈean/ <Schdean> (9 changes)
+stˈernɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+stˈernɔ̃ > stˈernɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+stˈernɑ > ʃtˈernɑ	/s/ > /ʃ/ before another consonant
+STAGE 4: MIDDLE HIGH GERMAN
+ʃtˈernɑ > ʃtˈernə	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+ʃtˈernə > ʃtˈɛrnə	/e/ lowers to /ɛ/ before /r/ in closed syllables
+STAGE 6: UPPER GERMAN
+ʃtˈɛrnə > ʃtˈɛrn	Loss of final schwa
+STAGE 7: BAVARIAN
+ʃtˈɛrn > ʃtˈern	/ɛ/ merged with /e/
+ʃtˈern > ʃd̥ˈern	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃd̥ˈern > ʃd̥ˈean	Postvocalic /r/ is vocalized to /a/
+ʃd̥ˈean		Final form
+
+"suck": /sˈuːɣɑnɑ̃/ <sūganą>
+	>Bavarian: /sˈau̯ŋ/ <*saung> (9 changes)
+sˈuːɣɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+sˈuːɣɑn > sˈuːɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
+sˈuːɡɑn > sˈuːɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+sˈuːɡ̊ɑn > sˈuːɡ̊ən	Unstressed vowels reduce to schwa
+sˈuːɡ̊ən > zˈuːɡ̊ən	Initial and intervocalic /s/ > /z/
+STAGE 4: UPPER GERMAN
+zˈuːɡ̊ən > sˈuːɡ̊ən	Loss of voicing distinction on stops
+STAGE 5: BAVARIAN
+sˈuːɡ̊ən > sˈau̯ɡ̊ən	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+sˈau̯ɡ̊ən > sˈau̯ɡ̊n	/ə/ dropped between an oral obstruent and a nasal
+sˈau̯ɡ̊n > sˈau̯ŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
+sˈau̯ŋ		Final form
 
 "sour": /sˈuːrɑz/ <sūraz>
 	>Bavarian: /sˈau̯a/ <saua> (6 changes)
@@ -3461,6 +3752,41 @@ STAGE 4: BAVARIAN
 sˈuː > sˈau̯	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 sˈau̯		Final form
 
+"sweat": /swˈɑi̯tɑz/ <swaitaz>
+	>Bavarian: /ʃʋˈoɐ̯s/ <*Schwoass> (9 changes)
+swˈɑi̯tɑz		Etymon
+STAGE 1: WEST GERMANIC
+swˈɑi̯tɑz > swˈɑi̯tɑ	Loss of word final /-(i)z/ suffix
+swˈɑi̯tɑ > swˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+swˈɑi̯t > swˈei̯t	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+swˈei̯t > swˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+swˈei̯s̻s̻ > ʃwˈei̯s̻s̻	/s/ > /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃwˈei̯s̻s̻ > ʃwˈei̯ss	/s̻/ merged with /s/
+STAGE 4: UPPER GERMAN
+ʃwˈei̯ss > ʃʋˈei̯ss	/w/ > /ʋ/
+STAGE 5: BAVARIAN
+ʃʋˈei̯ss > ʃʋˈoɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʃʋˈoɐ̯ss > ʃʋˈoɐ̯s	Loss of gemination
+ʃʋˈoɐ̯s		Final form
+
+"sister": /swˈestɛːr/ <swestēr>
+	>Bavarian: /ʃʋˈesd̥a/ <Schwesda> (6 changes)
+swˈestɛːr		Etymon
+STAGE 1: NORTHWEST GERMANIC
+swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+swˈestɛr > ʃwˈestɛr	/s/ > /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃwˈestɛr > ʃwˈestər	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+ʃwˈestər > ʃʋˈestər	/w/ > /ʋ/
+STAGE 5: BAVARIAN
+ʃʋˈestər > ʃʋˈesd̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʃʋˈesd̥ər > ʃʋˈesd̥a	Postvocalic /r/ is vocalized to /a/
+ʃʋˈesd̥a		Final form
+
 "sweet": /swˈɔːtuz/ <swōtuz>
 	>Bavarian: /sˈiɐ̯s/ <siass> (13 changes)
 swˈɔːtuz		Etymon
@@ -3480,28 +3806,28 @@ STAGE 4: UPPER GERMAN
 zˈyə̯ssə > sˈyə̯ssə	Loss of voicing distinction on stops
 sˈyə̯ssə > sˈyə̯ss	Loss of final schwa
 STAGE 5: BAVARIAN
-sˈyə̯ss > sˈiɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+sˈyə̯ss > sˈiɐ̯ss	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 sˈiɐ̯ss > sˈiɐ̯s	Loss of gemination
 sˈiɐ̯s		Final form
 
-"toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
-	>Bavarian: /ʦˈeː/ <Zeh> (8 changes)
-tˈɑi̯xʷɔ̃ː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-tˈɑi̯xʷɔ̃ː > tˈɑi̯xʷɔ̃	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-tˈɑi̯xʷɔ̃ > tˈɑi̯xʷɑ	/(j)ɔ̃, ɔ/ suffix > /ɑ/ [UNCERTAIN]
-tˈɑi̯xʷɑ > tˈɑi̯hɑ	/x/ > /h/ except before obstruents or word-finally
-STAGE 3: OLD HIGH GERMAN
-tˈɑi̯hɑ > tˈeːhɑ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈeːhɑ > ʦˈeːhɑ	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 4: MIDDLE HIGH GERMAN
-ʦˈeːhɑ > ʦˈeːhə	Unstressed vowels reduce to schwa
-STAGE 5: EARLY NEW HIGH GERMAN
-ʦˈeːhə > ʦˈeːə	Postvocalic /h/ > ∅ with compensatory lengthening
-STAGE 6: UPPER GERMAN
-ʦˈeːə > ʦˈeː	Loss of final schwa
-ʦˈeː		Final form
+"token": /tˈɑi̯knɑ̃/ <taikną>
+	>Bavarian: /ʦˈoɐ̯xn̩/ <Zoachn> (10 changes)
+tˈɑi̯knɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
+tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈei̯xxan > ʦˈei̯xxan	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
+STAGE 4: BAVARIAN
+ʦˈei̯xxən > ʦˈoɐ̯xxən	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʦˈoɐ̯xxən > ʦˈoɐ̯xən	Loss of gemination
+ʦˈoɐ̯xən > ʦˈoɐ̯xn	/ə/ dropped between an oral obstruent and a nasal
+ʦˈoɐ̯xn > ʦˈoɐ̯xn̩	Final sonorant after obstruent becomes syllabic
+ʦˈoɐ̯xn̩		Final form
 
 "time": /tˈiːðiz/ <tīdiz>
 	>Bavarian: /ʦˈai̯d̥/ <Zeid> (7 changes)
@@ -3515,7 +3841,7 @@ tˈiːd > ʦˈiːd	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when
 ʦˈiːd > ʦˈiːt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: BAVARIAN
 ʦˈiːt > ʦˈai̯t	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
-ʦˈai̯t > ʦˈai̯d̥	Boarische Sülmschnitgsez: Stops become lenis following long vowels and diphthongs
+ʦˈai̯t > ʦˈai̯d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 ʦˈai̯d̥		Final form
 
 "two": /twˈɑi̯/ <twai>
@@ -3527,39 +3853,20 @@ twˈei̯ > ʦwˈei̯	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ wh
 STAGE 2: UPPER GERMAN
 ʦwˈei̯ > ʦʋˈei̯	/w/ > /ʋ/
 STAGE 3: BAVARIAN
-ʦʋˈei̯ > ʦʋˈoɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʦʋˈei̯ > ʦʋˈoɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ʦʋˈoɐ̯		Final form
 
-"twelve": /twˈɑliɸ/ <twalif>
-	>Bavarian: /ʦʋˈɛjf/ <zwäif> (9 changes)
-twˈɑliɸ		Etymon
-STAGE 1: WEST GERMANIC
-twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
-STAGE 2: OLD HIGH GERMAN
-twˈɑlif > twˈɛlif	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-twˈɛlif > ʦwˈɛlif	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
-STAGE 3: MIDDLE HIGH GERMAN
-ʦwˈɛlif > ʦwˈɛləf	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-ʦwˈɛləf > ʦwˈɛlf	Schwa elided between licit consonants
-ʦwˈɛlf > ʦwˈølf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
-STAGE 5: UPPER GERMAN
-ʦwˈølf > ʦʋˈølf	/w/ > /ʋ/
-STAGE 6: BAVARIAN
-ʦʋˈølf > ʦʋˈɛlf	/yː, ø(ː)/ unrounded and merged with /i, e~ɛ/
-ʦʋˈɛlf > ʦʋˈɛjf	/l/ > /j/ in syllable coda
-ʦʋˈɛjf		Final form
-
 "under": /ˈunder/ <under>
-	>Bavarian: /ˈunta/ <unta> (3 changes)
+	>Bavarian: /ˈund̥a/ <undda> (4 changes)
 ˈunder		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈunder > ˈunter	High German consonant shift: /d/ > /t(t)/
 STAGE 2: MIDDLE HIGH GERMAN
 ˈunter > ˈuntər	Unstressed vowels reduce to schwa
 STAGE 3: BAVARIAN
-ˈuntər > ˈunta	Postvocalic /r/ is vocalized to /a/
-ˈunta		Final form
+ˈuntər > ˈund̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ˈund̥ər > ˈund̥a	Postvocalic /r/ is vocalized to /a/
+ˈund̥a		Final form
 
 "us": /ˈuns/ <uns>
 	>Bavarian: /ˈuns/ <uns> (0 changes)
@@ -3591,30 +3898,12 @@ wˈei̯k > wˈei̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (
 STAGE 3: UPPER GERMAN
 wˈei̯xx > ʋˈei̯xx	/w/ > /ʋ/
 STAGE 4: BAVARIAN
-ʋˈei̯xx > ʋˈoɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+ʋˈei̯xx > ʋˈoɐ̯xx	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
 ʋˈoɐ̯xx > ʋˈoɐ̯x	Loss of gemination
 ʋˈoɐ̯x		Final form
 
-"water": /wˈɑtɔːr/ <watōr>
-	>Bavarian: /ʋˈɒsa/ <Wåssa> (8 changes)
-wˈɑtɔːr		Etymon
-STAGE 1: NORTHWEST GERMANIC
-wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-wˈɑtɔr > wˈɑs̻s̻ɔr	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-wˈɑs̻s̻ɔr > wˈɑs̻s̻ər	Unstressed vowels reduce to schwa
-wˈɑs̻s̻ər > wˈɑssər	/s̻/ merged with /s/
-STAGE 4: UPPER GERMAN
-wˈɑssər > ʋˈɑssər	/w/ > /ʋ/
-ʋˈɑssər > ʋˈɒssər	/ɑ/ > /ɒ/
-STAGE 5: BAVARIAN
-ʋˈɒssər > ʋˈɒsər	Loss of gemination
-ʋˈɒsər > ʋˈɒsa	Postvocalic /r/ is vocalized to /a/
-ʋˈɒsa		Final form
-
 "weather": /wˈeðrɑ̃/ <wedrą>
-	>Bavarian: /ʋˈeta/ <Wetta> (8 changes)
+	>Bavarian: /ʋˈed̥a/ <Weda> (9 changes)
 wˈeðrɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈeðrɑ̃ > wˈeðr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3627,9 +3916,25 @@ wˈettar > wˈettər	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 wˈettər > ʋˈettər	/w/ > /ʋ/
 STAGE 5: BAVARIAN
-ʋˈettər > ʋˈetər	Loss of gemination
-ʋˈetər > ʋˈeta	Postvocalic /r/ is vocalized to /a/
-ʋˈeta		Final form
+ʋˈettər > ʋˈed̥d̥ər	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+ʋˈed̥d̥ər > ʋˈed̥ər	Loss of gemination
+ʋˈed̥ər > ʋˈed̥a	Postvocalic /r/ is vocalized to /a/
+ʋˈed̥a		Final form
+
+"way": /wˈeɣɑz/ <wegaz>
+	>Bavarian: /ʋˈeːɡ̊/ <Weg> (6 changes)
+wˈeɣɑz		Etymon
+STAGE 1: WEST GERMANIC
+wˈeɣɑz > wˈeɣɑ	Loss of word final /-(i)z/ suffix
+wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+wˈeɣ > wˈeɡ	/β, ɣ/ > /b, ɡ/ in all positions
+wˈeɡ > wˈeɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EARLY NEW HIGH GERMAN
+wˈeɡ̊ > wˈeːɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 4: UPPER GERMAN
+wˈeːɡ̊ > ʋˈeːɡ̊	/w/ > /ʋ/
+ʋˈeːɡ̊		Final form
 
 "wind": /wˈindɑz/ <windaz>
 	>Bavarian: /ʋˈind̥/ <Wind> (6 changes)
@@ -3679,8 +3984,26 @@ STAGE 4: BAVARIAN
 ʋˈolf > ʋˈojf	/l/ > /j/ in syllable coda
 ʋˈojf		Final form
 
+"wool": /wˈullɔː/ <wullō>
+	>Bavarian: /ʋˈoj/ <Woi> (8 changes)
+wˈullɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+wˈollɔ > wˈollɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
+STAGE 3: MIDDLE HIGH GERMAN
+wˈollɔː > wˈollə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+wˈollə > ʋˈollə	/w/ > /ʋ/
+ʋˈollə > ʋˈoll	Loss of final schwa
+STAGE 5: BAVARIAN
+ʋˈoll > ʋˈol	Loss of gemination
+ʋˈol > ʋˈoj	/l/ > /j/ in syllable coda
+ʋˈoj		Final form
+
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
-	>Bavarian: /ʋˈʏnʃn̩/ <wünschn> (11 changes)
+	>Bavarian: /ʋˈinʃn̩/ <winschn> (11 changes)
 wˈunskijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈunskijɑnɑ̃ > wˈunskijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3695,10 +4018,52 @@ STAGE 4: UPPER GERMAN
 wˈynʃʃən > ʋˈynʃʃən	/w/ > /ʋ/
 ʋˈynʃʃən > ʋˈynʃən	/ʃʃ/ > /ʃ/
 STAGE 5: BAVARIAN
-ʋˈynʃən > ʋˈʏnʃən	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-ʋˈʏnʃən > ʋˈʏnʃn	/ə/ dropped between an oral obstruent and a nasal
-ʋˈʏnʃn > ʋˈʏnʃn̩	Final sonorant after obstruent becomes syllabic
-ʋˈʏnʃn̩		Final form
+ʋˈynʃən > ʋˈinʃən	Short /y/ merges with /i/
+ʋˈinʃən > ʋˈinʃn	/ə/ dropped between an oral obstruent and a nasal
+ʋˈinʃn > ʋˈinʃn̩	Final sonorant after obstruent becomes syllabic
+ʋˈinʃn̩		Final form
+
+"thief": /θˈeu̯βɑz/ <þeubaz>
+	>Bavarian: /d̥ˈiɐ̯b̥/ <Diab> (8 changes)
+θˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
+θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+θˈeu̯β > θˈio̯β	/eu̯~ew/ > /io̯/ when not umlauted
+θˈio̯β > θˈio̯b	/β, ɣ/ > /b, ɡ/ in all positions
+θˈio̯b > θˈio̯b̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+θˈio̯b̥ > dˈio̯b̥	/θ/ > /d/
+STAGE 3: UPPER GERMAN
+dˈio̯b̥ > d̥ˈio̯b̥	Loss of voicing distinction on stops
+STAGE 4: BAVARIAN
+d̥ˈio̯b̥ > d̥ˈiɐ̯b̥	Bavarian diphthong shifts: /ei̯, ao̯, uo̯, yə̯~io̯/ - /oɐ̯, ou̯, uɐ̯, iɐ̯/
+d̥ˈiɐ̯b̥		Final form
+
+"Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
+	>Bavarian: /d̥ˈai̯d̥ʃ/ <deidsch> (14 changes)
+θˈiu̯ðiskɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
+θˈiu̯ðiskɑ > θˈiu̯ðisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+θˈiu̯ðisk > θˈiu̯disk	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+θˈiu̯disk > θˈiu̯tisk	High German consonant shift: /d/ > /t(t)/
+θˈiu̯tisk > θˈiu̯tiʃʃ	/sk/ > /ʃʃ/
+θˈiu̯tiʃʃ > dˈiu̯tiʃʃ	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+dˈiu̯tiʃʃ > dˈyːtiʃʃ	/iu̯/ > /yː/
+dˈyːtiʃʃ > dˈyːtəʃʃ	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between licit consonants
+STAGE 5: UPPER GERMAN
+dˈyːtʃʃ > dˈyːtʃ	/ʃʃ/ > /ʃ/
+dˈyːtʃ > d̥ˈyːtʃ	Loss of voicing distinction on stops
+STAGE 6: BAVARIAN
+d̥ˈyːtʃ > d̥ˈiːtʃ	/yː, ø(ː)/ unrounded and merged with /i, e/
+d̥ˈiːtʃ > d̥ˈai̯tʃ	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
+d̥ˈai̯tʃ > d̥ˈai̯d̥ʃ	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
+d̥ˈai̯d̥ʃ		Final form
 
 "three": /θrˈiːz/ <þrīz>
 	>Bavarian: /d̥rˈai̯/ <drei> (4 changes)
@@ -3712,24 +4077,3 @@ drˈiː > d̥rˈiː	Loss of voicing distinction on stops
 STAGE 4: BAVARIAN
 d̥rˈiː > d̥rˈai̯	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 d̥rˈai̯		Final form
-
-"press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
-	>Bavarian: /d̥rˈukn̩/ <druckn> (11 changes)
-θrˈukkijɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-θrˈukkijɑn > θrˈukkjɑn	/ij/ > /iː~j/
-STAGE 2: OLD HIGH GERMAN
-θrˈukkjɑn > θrˈykkjɑn	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-θrˈykkjɑn > θrˈykkɑn	/j/ is lost following two consonants
-θrˈykkɑn > drˈykkɑn	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-drˈykkɑn > drˈykkən	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-drˈykkən > d̥rˈykkən	Loss of voicing distinction on stops
-STAGE 5: BAVARIAN
-d̥rˈykkən > d̥rˈukkən	Short /y/ merges with /u/ before velars, laxens to /ʏ/ elsewhere
-d̥rˈukkən > d̥rˈukən	Loss of gemination
-d̥rˈukən > d̥rˈukn	/ə/ dropped between an oral obstruent and a nasal
-d̥rˈukn > d̥rˈukn̩	Final sonorant after obstruent becomes syllabic
-d̥rˈukn̩		Final form

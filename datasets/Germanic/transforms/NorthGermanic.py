@@ -571,8 +571,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub('tʰ', 'ʦʰ', description='Aspirated /tʰ/ becomes affricated')
 
     # Voicing distinction lost on stops
+    # Voiceless unaspirated stops reanalized and merged with devoiced unaspirated stops 
     word.multisub(
-        patterns=['b', 'd', 'ɡ', 'ʣ'],
+        patterns=['b|p(?!ʰ)', 'd|t(?!ʰ)', 'ɡ|k(?!ʰ)', 'ʣ'],
         repls=['b̥', 'd̥', 'ɡ̊', 'ʣ̥'],
         description='Voicing distinction lost on stops'
     )

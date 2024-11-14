@@ -1,13 +1,34 @@
-Swiss German: 45.6% [123/270]
-Average 6.5 innovations
-Average similarity of predicted forms to etyma: 83.53%
+Swiss German: 45.2% [122/270]
+Average 7.8 innovations
+Average similarity of predicted forms to etyma: 82.86%
 
-Swiss German phones: 21 consonants, 26 vowels
-Consonants: b̥, d̥, f, h, j, k, l, m, n, p, p͡f, r, s, t, w, ŋ, ɡ̊, ʃ, ʋ, ʦ, χ
+Swiss German phones: 25 consonants, 26 vowels
+Consonants: b̥, d̥, fː, h, j, kː, l, m, n, pː, p͡f, r, sː, tː, v̥, w, z̥, ŋ, ɡ̊, ɣ̊, ʃː, ʋ, ʒ̊, ʦ, χː
 Vowels: i, æ, ə, ˈau̯, ˈe, ˈei̯, ˈeː, ˈi, ˈiə̯, ˈiː, ˈo, ˈoː, ˈu, ˈuə̯, ˈuː, ˈy, ˈyə̯, ˈyː, ˈæ, ˈæi̯, ˈæː, ˈø, ˈøi̯, ˈøː, ˈɒ, ˈɒː
 
+"cheese": /kˈɑːsiː/ <*kāsī>
+	>Swiss German: */ɣ̊ˈæːsː/ - /ɣ̊ˈæːz̥/ <Chääs> [-0.29]
+kˈɑːsiː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD HIGH GERMAN
+kˈɑːsi > kˈɛːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+kˈɛːsi > k͡xˈɛːsi	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
+STAGE 3: MIDDLE HIGH GERMAN
+k͡xˈɛːsi > k͡xˈɛːsə	Unstressed vowels reduce to schwa
+k͡xˈɛːsə > k͡xˈɛːzə	Initial and intervocalic /s/ > /z/
+STAGE 4: UPPER GERMAN
+k͡xˈɛːzə > k͡xˈɛːsə	Loss of voicing distinction on stops
+k͡xˈɛːsə > k͡xˈɛːs	Loss of final schwa
+STAGE 5: SWISS GERMAN
+k͡xˈɛːs > χˈɛːs	/k͡x~x/ > /χ/
+χˈɛːs > ɣ̊ˈɛːs	All initial fricatives become lenis
+ɣ̊ˈɛːs > ɣ̊ˈɛːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈɛːsː > ɣ̊ˈæːsː	/ɛ/ > /æ/
+ɣ̊ˈæːsː		Final form
+
 "church": /kˈirikɑː/ <*kirikā>
-	>Swiss German: */χˈirχ/ - /χˈirχə/ <Chirche> [-0.17]
+	>Swiss German: */ɣ̊ˈirχː/ - /ɣ̊ˈirχːə/ <Chirche> [-0.12]
 kˈirikɑː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈirikɑː > kˈirikɑ	Long vowels are shortened in unstressed syllables
@@ -22,10 +43,12 @@ STAGE 5: EARLY NEW HIGH GERMAN
 k͡xˈirəxx > k͡xˈirxx	Schwa elided between licit consonants
 STAGE 6: SWISS GERMAN
 k͡xˈirxx > χˈirχ	/k͡x~x/ > /χ/
-χˈirχ		Final form
+χˈirχ > ɣ̊ˈirχ	All initial fricatives become lenis
+ɣ̊ˈirχ > ɣ̊ˈirχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈirχː		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
-	>Swiss German: */ʃprˈɒːχ/ - /ʃprˈoːχ/ <Sproch> [-0.14]
+	>Swiss German: */ʒ̊pːrˈɒːχː/ - /ʒ̊pːrˈoːχː/ <Sproch> [-0.1]
 sprˈɑːku		Etymon
 STAGE 1: OLD HIGH GERMAN
 sprˈɑːku > sprˈɑːxxu	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
@@ -37,10 +60,12 @@ STAGE 3: UPPER GERMAN
 ʃprˈɒːxxə > ʃprˈɒːxx	Loss of final schwa
 STAGE 4: SWISS GERMAN
 ʃprˈɒːxx > ʃprˈɒːχ	/k͡x~x/ > /χ/
-ʃprˈɒːχ		Final form
+ʃprˈɒːχ > ʒ̊prˈɒːχ	All initial fricatives become lenis
+ʒ̊prˈɒːχ > ʒ̊pːrˈɒːχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊pːrˈɒːχː		Final form
 
 "edge": /ˈɑɣjɔː/ <agjō>
-	>Swiss German: */ˈæɡ̊ɡ̊/ - /ˈeɡ̊ɡ̊ə/ <Egge> [-0.29]
+	>Swiss German: */ˈæɡ̊ɡ̊/ - /ˈekːə/ <Egge> [-0.83]
 ˈɑɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑɣjɔː > ˈɑɣjɔ	Long vowels are shortened in unstressed syllables
@@ -61,7 +86,7 @@ STAGE 6: SWISS GERMAN
 ˈæɡ̊ɡ̊		Final form
 
 "oak": /ˈɑi̯ks/ <aiks>
-	>Swiss German: */ˈæi̯χ/ - /ˈæi̯χə/ <Äiche> [-0.17]
+	>Swiss German: */ˈæi̯χː/ - /ˈæi̯χːə/ <Äiche> [-0.14]
 ˈɑi̯ks		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯ks > ˈɑi̯k	Loss of word final /-(i)z/ suffix
@@ -70,11 +95,12 @@ STAGE 2: OLD HIGH GERMAN
 ˈei̯k > ˈei̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: SWISS GERMAN
 ˈei̯xx > ˈei̯χ	/k͡x~x/ > /χ/
-ˈei̯χ > ˈæi̯χ	/ei̯/ > /æi̯/
-ˈæi̯χ		Final form
+ˈei̯χ > ˈei̯χː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈei̯χː > ˈæi̯χː	/ei̯/ > /æi̯/
+ˈæi̯χː		Final form
 
 "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Swiss German: */ˈæi̯nlf/ - /ˈelf/ <elf> [-0.57]
+	>Swiss German: */ˈæi̯nlfː/ - /ˈelfː/ <elf> [-0.5]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
@@ -86,8 +112,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: EARLY NEW HIGH GERMAN
 ˈei̯nləf > ˈei̯nlf	Schwa elided between licit consonants
 STAGE 5: SWISS GERMAN
-ˈei̯nlf > ˈæi̯nlf	/ei̯/ > /æi̯/
-ˈæi̯nlf		Final form
+ˈei̯nlf > ˈei̯nlfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈei̯nlfː > ˈæi̯nlfː	/ei̯/ > /æi̯/
+ˈæi̯nlfː		Final form
 
 "one": /ˈɑi̯nɑz/ <ainaz>
 	>Swiss German: */ˈæi̯n/ - /ˈæi̯/ <äi> [-0.2]
@@ -102,15 +129,16 @@ STAGE 3: SWISS GERMAN
 ˈæi̯n		Final form
 
 "egg": /ˈɑjjɑ̃/ <ajją>
-	>Swiss German: */ˈæjj/ - /ˈæi̯/ <Äi> [-0.5]
+	>Swiss German: */ˈæj/ - /ˈæi̯/ <Äi> [-0.5]
 ˈɑjjɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑjjɑ̃ > ˈɑjj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 ˈɑjj > ˈɛjj	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: SWISS GERMAN
-ˈɛjj > ˈæjj	/ɛ/ > /æ/
-ˈæjj		Final form
+ˈɛjj > ˈɛj	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɛj > ˈæj	/ɛ/ > /æ/
+ˈæj		Final form
 
 "apple": /ˈɑpluz/ <apluz>
 	>Swiss German: */ˈɒp͡fəl/ - /ˈøp͡fəl/ <Öpfel> [-0.14]
@@ -138,7 +166,7 @@ STAGE 2: UPPER GERMAN
 ˈɒrm		Final form
 
 "ash": /ˈɑskɔ̃ː/ <askǭ>
-	>Swiss German: */ˈɒʃ/ - /ˈæʃʃə/ <Äsche> [-0.6]
+	>Swiss German: */ˈɒʃː/ - /ˈæʃːə/ <Äsche> [-0.4]
 ˈɑskɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑskɔ̃ː > ˈɑskɔ̃	Long vowels are shortened in unstressed syllables
@@ -152,10 +180,12 @@ STAGE 5: UPPER GERMAN
 ˈɑʃʃə > ˈɒʃʃə	/ɑ/ > /ɒ/
 ˈɒʃʃə > ˈɒʃə	/ʃʃ/ > /ʃ/
 ˈɒʃə > ˈɒʃ	Loss of final schwa
-ˈɒʃ		Final form
+STAGE 6: SWISS GERMAN
+ˈɒʃ > ˈɒʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɒʃː		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
-	>Swiss German: */ˈau̯s/ - /ˈoːr/ <Oor> [-0.8]
+	>Swiss German: */ˈau̯sː/ - /ˈoːr/ <Oor> [-0.83]
 ˈɑu̯sɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
@@ -169,7 +199,9 @@ STAGE 4: UPPER GERMAN
 ˈou̯sə > ˈou̯s	Loss of final schwa
 STAGE 5: ALEMANNIC
 ˈou̯s > ˈau̯s	/ou̯/ > /au̯/
-ˈau̯s		Final form
+STAGE 6: SWISS GERMAN
+ˈau̯s > ˈau̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈau̯sː		Final form
 
 "bone": /bˈɑi̯nɑ̃/ <bainą>
 	>Swiss German: */b̥ˈæi̯n/ - /b̥ˈæi̯/ <Bäi> [-0.14]
@@ -184,7 +216,7 @@ b̥ˈei̯n > b̥ˈæi̯n	/ei̯/ > /æi̯/
 b̥ˈæi̯n		Final form
 
 "better": /bˈɑtizɔːː/ <batizô>
-	>Swiss German: */b̥ˈæssər/ - /b̥ˈessər/ <besser> [-0.12]
+	>Swiss German: */b̥ˈæsːər/ - /b̥ˈesːər/ <besser> [-0.12]
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -199,8 +231,9 @@ b̥ˈɛs̻s̻irɔː > b̥ˈɛs̻s̻ərə	Unstressed vowels reduce to schwa
 b̥ˈɛs̻s̻ərə > b̥ˈɛs̻s̻ər	Word-final /ə/ drops after /r/
 b̥ˈɛs̻s̻ər > b̥ˈɛssər	/s̻/ merged with /s/
 STAGE 5: SWISS GERMAN
-b̥ˈɛssər > b̥ˈæssər	/ɛ/ > /æ/
-b̥ˈæssər		Final form
+b̥ˈɛssər > b̥ˈɛsːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥ˈɛsːər > b̥ˈæsːər	/ɛ/ > /æ/
+b̥ˈæsːər		Final form
 
 "berry": /bˈɑzjɑ̃/ <bazją>
 	>Swiss German: */b̥ˈærj/ - /b̥ˈeːri/ <Beeri> [-0.43]
@@ -216,7 +249,7 @@ b̥ˈɛrj > b̥ˈærj	/ɛ/ > /æ/
 b̥ˈærj		Final form
 
 "bear": /bˈerɔːː/ <berô>
-	>Swiss German: */b̥ˈæːr/ - /b̥ˈærr/ <Bärr> [-0.17]
+	>Swiss German: */b̥ˈæːr/ - /b̥ˈær/ <Bärr> [-0.17]
 bˈerɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈerɔːː > bˈerɔː	Long vowels are shortened in unstressed syllables
@@ -231,19 +264,6 @@ b̥ˈɛr > b̥ˈɛːr	Stressed short vowels lengthen in open syllables or when f
 STAGE 5: SWISS GERMAN
 b̥ˈɛːr > b̥ˈæːr	/ɛ/ > /æ/
 b̥ˈæːr		Final form
-
-"leaf": /blˈɑðɑ̃/ <bladą>
-	>Swiss German: */b̥lˈɒtt/ - /b̥lˈɒt/ <Blatt> [-0.14]
-blˈɑðɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-blˈɑð > blˈɑd	/ð/ > /d/
-STAGE 2: OLD HIGH GERMAN
-blˈɑd > blˈɑtt	High German consonant shift: /d/ > /t(t)/
-blˈɑtt > b̥lˈɑtt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: UPPER GERMAN
-b̥lˈɑtt > b̥lˈɒtt	/ɑ/ > /ɒ/
-b̥lˈɒtt		Final form
 
 "flower": /blˈɔːmɔːː/ <blōmô>
 	>Swiss German: */b̥lˈuə̯m/ - /b̥lˈuə̯mə/ <Blueme> [-0.11]
@@ -279,7 +299,7 @@ b̥rˈuo̯d̥ər > b̥rˈuə̯d̥ər	/uo̯/ reduced to /uə̯/
 b̥rˈuə̯d̥ər		Final form
 
 "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Swiss German: */b̥rˈyɡ̊ɡ̊/ - /b̥rˈuɡ̊ɡ̊/ <Brugg> [-0.11]
+	>Swiss German: */b̥rˈyɡ̊ɡ̊/ - /b̥rˈukː/ <Brugg> [-0.56]
 brˈuɣjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
@@ -298,7 +318,7 @@ b̥rˈyɡ̊ɡ̊ə > b̥rˈyɡ̊ɡ̊	Loss of final schwa
 b̥rˈyɡ̊ɡ̊		Final form
 
 "dead": /dˈɑu̯ðɑz/ <daudaz>
-	>Swiss German: */tˈoːt/ - /tˈoːd̥/ <tood> [-0.33]
+	>Swiss German: */tːˈoːtː/ - /tːˈoːd̥/ <tood> [-0.29]
 dˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯ðɑz > dˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -307,24 +327,12 @@ dˈɑu̯ð > dˈɑu̯d	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 dˈɑu̯d > dˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 dˈoːd > tˈoːt	High German consonant shift: /d/ > /t(t)/
-tˈoːt		Final form
-
-"deep": /dˈeu̯pɑz/ <deupaz>
-	>Swiss German: */tˈyːff/ - /tˈyːf/ <tüüf> [-0.17]
-dˈeu̯pɑz		Etymon
-STAGE 1: WEST GERMANIC
-dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
-dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-dˈeu̯p > dˈio̯p	/eu̯~ew/ > /io̯/ when not umlauted
-dˈio̯p > dˈio̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-dˈio̯ff > tˈio̯ff	High German consonant shift: /d/ > /t(t)/
 STAGE 3: SWISS GERMAN
-tˈio̯ff > tˈyːff	/io̯/ > /yː/
-tˈyːff		Final form
+tˈoːt > tːˈoːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈoːtː		Final form
 
 "animal": /dˈeu̯zɑ̃/ <deuzą>
-	>Swiss German: */tˈyːr/ - /tˈiə̯r/ <Tier> [-0.5]
+	>Swiss German: */tːˈyːr/ - /tːˈiə̯r/ <Tier> [-0.43]
 dˈeu̯zɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 dˈeu̯zɑ̃ > dˈeu̯z	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -334,10 +342,11 @@ dˈeu̯r > dˈio̯r	/eu̯~ew/ > /io̯/ when not umlauted
 dˈio̯r > tˈio̯r	High German consonant shift: /d/ > /t(t)/
 STAGE 3: SWISS GERMAN
 tˈio̯r > tˈyːr	/io̯/ > /yː/
-tˈyːr		Final form
+tˈyːr > tːˈyːr	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈyːr		Final form
 
 "dream": /drˈɑu̯mijɑnɑ̃/ <draumijaną>
-	>Swiss German: */trˈøːmə/ - /trˈøi̯mə/ <tröime> [-0.25]
+	>Swiss German: */tːrˈøːmə/ - /tːrˈøi̯mə/ <tröime> [-0.22]
 drˈɑu̯mijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈɑu̯mijɑnɑ̃ > drˈɑu̯mijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -350,11 +359,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 trˈøy̯mɑn > trˈøːmɑn	/øy̯/ > /øː/
 trˈøːmɑn > trˈøːmən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
-trˈøːmən > trˈøːmə	Loss of /-n/ on verbal infinitives
-trˈøːmə		Final form
+trˈøːmən > tːrˈøːmən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːrˈøːmən > tːrˈøːmə	Loss of /-n/ on verbal infinitives
+tːrˈøːmə		Final form
 
 "drink": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>Swiss German: */trˈiŋχə/ - /trˈiŋkə/ <trinke> [-0.14]
+	>Swiss German: */tːrˈiŋχːə/ - /tːrˈiŋkːə/ <trinke> [-0.11]
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -365,11 +375,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 trˈiŋk͡xɑn > trˈiŋk͡xən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 trˈiŋk͡xən > trˈiŋχən	/k͡x~x/ > /χ/
-trˈiŋχən > trˈiŋχə	Loss of /-n/ on verbal infinitives
-trˈiŋχə		Final form
+trˈiŋχən > tːrˈiŋχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːrˈiŋχːən > tːrˈiŋχːə	Loss of /-n/ on verbal infinitives
+tːrˈiŋχːə		Final form
 
 "dry": /drˈuknɑz/ <druknaz>
-	>Swiss German: */trˈoχən/ - /trˈoχə/ <troche> [-0.14]
+	>Swiss German: */tːrˈoχːən/ - /tːrˈoχːə/ <troche> [-0.11]
 drˈuknɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 drˈuknɑz > drˈoknɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -384,10 +395,11 @@ STAGE 4: MIDDLE HIGH GERMAN
 trˈoxxan > trˈoxxən	Unstressed vowels reduce to schwa
 STAGE 5: SWISS GERMAN
 trˈoxxən > trˈoχən	/k͡x~x/ > /χ/
-trˈoχən		Final form
+trˈoχən > tːrˈoχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːrˈoχːən		Final form
 
 "dwarf": /dwˈerɣɑz/ <dwergaz>
-	>Swiss German: */tʋˈærɡ̊/ - /ʦʋˈerɡ̊/ <Zwerg> [-0.29]
+	>Swiss German: */tːʋˈærɡ̊/ - /ʦʋˈerɡ̊/ <Zwerg> [-0.38]
 dwˈerɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dwˈerɣɑz > dwˈerɣɑ	Loss of word final /-(i)z/ suffix
@@ -401,18 +413,20 @@ twˈerɡ̊ > twˈɛrɡ̊	/e/ lowers to /ɛ/ before /r/ in closed syllables
 STAGE 4: UPPER GERMAN
 twˈɛrɡ̊ > tʋˈɛrɡ̊	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
-tʋˈɛrɡ̊ > tʋˈærɡ̊	/ɛ/ > /æ/
-tʋˈærɡ̊		Final form
+tʋˈɛrɡ̊ > tːʋˈɛrɡ̊	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːʋˈɛrɡ̊ > tːʋˈærɡ̊	/ɛ/ > /æ/
+tːʋˈærɡ̊		Final form
 
 "I": /ˈek/ <ek>
-	>Swiss German: */ˈɪχ/ - /ˈiɡ̊/ <ig> [-0.75]
+	>Swiss German: */ˈɪχː/ - /ˈiɡ̊/ <ig> [-0.75]
 ˈek		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈek > ˈexx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 ˈexx > ˈɪxx	/e/ > /ɪ/ before /x/
 STAGE 2: SWISS GERMAN
 ˈɪxx > ˈɪχ	/k͡x~x/ > /χ/
-ˈɪχ		Final form
+ˈɪχ > ˈɪχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɪχː		Final form
 
 "earth": /ˈerθɔː/ <erþō>
 	>Swiss German: */ˈærd̥/ - /hˈærd̥/ <Härd> [-0.17]
@@ -434,7 +448,7 @@ STAGE 6: SWISS GERMAN
 ˈærd̥		Final form
 
 "eat": /ˈetɑnɑ̃/ <etaną>
-	>Swiss German: */ˈessə/ - /ˈæssə/ <ässe> [-0.2]
+	>Swiss German: */ˈesːə/ - /ˈæsːə/ <ässe> [-0.2]
 ˈetɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -444,11 +458,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 ˈes̻s̻ɑn > ˈes̻s̻ən	Unstressed vowels reduce to schwa
 ˈes̻s̻ən > ˈessən	/s̻/ merged with /s/
 STAGE 4: SWISS GERMAN
-ˈessən > ˈessə	Loss of /-n/ on verbal infinitives
-ˈessə		Final form
+ˈessən > ˈesːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈesːən > ˈesːə	Loss of /-n/ on verbal infinitives
+ˈesːə		Final form
 
 "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Swiss German: */fˈyːr/ - /fˈiə̯r/ <fier> [-0.5]
+	>Swiss German: */v̥ˈyːr/ - /v̥ˈiə̯r/ <fier> [-0.43]
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -460,10 +475,11 @@ fˈewwɔr > fˈewɔr	/w/ lost before rounded vowels
 fˈewɔr > fˈio̯r	/eu̯~ew/ > /io̯/ when not umlauted
 STAGE 4: SWISS GERMAN
 fˈio̯r > fˈyːr	/io̯/ > /yː/
-fˈyːr		Final form
+fˈyːr > v̥ˈyːr	All initial fricatives become lenis
+v̥ˈyːr		Final form
 
 "feather": /ɸˈeθrɔː/ <feþrō>
-	>Swiss German: */fˈeːd̥ər/ - /fˈæd̥ərə/ <Fädere> [-0.38]
+	>Swiss German: */v̥ˈeːd̥ər/ - /v̥ˈæd̥ərə/ <Fädere> [-0.33]
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
@@ -478,20 +494,25 @@ STAGE 5: EARLY NEW HIGH GERMAN
 fˈedər > fˈeːdər	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 6: UPPER GERMAN
 fˈeːdər > fˈeːd̥ər	Loss of voicing distinction on stops
-fˈeːd̥ər		Final form
+STAGE 7: SWISS GERMAN
+fˈeːd̥ər > v̥ˈeːd̥ər	All initial fricatives become lenis
+v̥ˈeːd̥ər		Final form
 
 "five": /ɸˈimɸ/ <fimf>
-	>Swiss German: */fˈynf/ - /fˈyːf/ <füüf> [-0.2]
+	>Swiss German: */v̥ˈynfː/ - /v̥ˈyːfː/ <füüf> [-0.14]
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
 STAGE 2: EARLY NEW HIGH GERMAN
 fˈimf > fˈymf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
 fˈymf > fˈynf	/m/ > /n/ in syllable coda before another consonant
-fˈynf		Final form
+STAGE 3: SWISS GERMAN
+fˈynf > v̥ˈynf	All initial fricatives become lenis
+v̥ˈynf > v̥ˈynfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈynfː		Final form
 
 "finger": /ɸˈiŋɡrɑz/ <fingraz>
-	>Swiss German: */fˈiŋɡ̊ər/ - /fˈiŋər/ <Finger> [-0.25]
+	>Swiss German: */v̥ˈiŋɡ̊ər/ - /v̥ˈiŋər/ <Finger> [-0.22]
 ɸˈiŋɡrɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of word final /-(i)z/ suffix
@@ -502,10 +523,12 @@ fˈiŋɡr > fˈiŋɡar	/a/ inserted to break up illegal clusters
 fˈiŋɡar > fˈiŋɡ̊ar	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 fˈiŋɡ̊ar > fˈiŋɡ̊ər	Unstressed vowels reduce to schwa
-fˈiŋɡ̊ər		Final form
+STAGE 4: SWISS GERMAN
+fˈiŋɡ̊ər > v̥ˈiŋɡ̊ər	All initial fricatives become lenis
+v̥ˈiŋɡ̊ər		Final form
 
 "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>Swiss German: */flˈyːɡ̊ə/ - /flˈyɡ̊ə/ <flüge> [-0.12]
+	>Swiss German: */v̥lˈyːɡ̊ə/ - /v̥lˈyɡ̊ə/ <flüge> [-0.11]
 ɸlˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -518,11 +541,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 flˈio̯ɡ̊ɑn > flˈio̯ɡ̊ən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 flˈio̯ɡ̊ən > flˈyːɡ̊ən	/io̯/ > /yː/
-flˈyːɡ̊ən > flˈyːɡ̊ə	Loss of /-n/ on verbal infinitives
-flˈyːɡ̊ə		Final form
+flˈyːɡ̊ən > v̥lˈyːɡ̊ən	All initial fricatives become lenis
+v̥lˈyːɡ̊ən > v̥lˈyːɡ̊ə	Loss of /-n/ on verbal infinitives
+v̥lˈyːɡ̊ə		Final form
 
 "housefly": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
-	>Swiss German: */flˈyːɡ̊/ - /flˈyːɡ̊ə/ <Flüüge> [-0.12]
+	>Swiss German: */v̥lˈyːɡ̊/ - /v̥lˈyːɡ̊ə/ <Flüüge> [-0.11]
 ɸlˈeu̯ɣɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸlˈeu̯ɣɔ̃ː > ɸlˈeu̯ɣɔ̃	Long vowels are shortened in unstressed syllables
@@ -539,10 +563,11 @@ STAGE 5: UPPER GERMAN
 flˈio̯ɡ̊ə > flˈio̯ɡ̊	Loss of final schwa
 STAGE 6: SWISS GERMAN
 flˈio̯ɡ̊ > flˈyːɡ̊	/io̯/ > /yː/
-flˈyːɡ̊		Final form
+flˈyːɡ̊ > v̥lˈyːɡ̊	All initial fricatives become lenis
+v̥lˈyːɡ̊		Final form
 
 "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
-	>Swiss German: */fˈyə̯lə/ - /fˈyːlə/ <füüle> [-0.29]
+	>Swiss German: */v̥ˈyə̯lə/ - /v̥ˈyːlə/ <füüle> [-0.25]
 ɸˈɔːlijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːlijɑnɑ̃ > ɸˈɔːlijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -555,11 +580,12 @@ fˈyə̯ljɑn > fˈyə̯lɑn	Verbal /-jɑn/ suffix reduces to /-ɑn/
 STAGE 3: MIDDLE HIGH GERMAN
 fˈyə̯lɑn > fˈyə̯lən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
-fˈyə̯lən > fˈyə̯lə	Loss of /-n/ on verbal infinitives
-fˈyə̯lə		Final form
+fˈyə̯lən > v̥ˈyə̯lən	All initial fricatives become lenis
+v̥ˈyə̯lən > v̥ˈyə̯lə	Loss of /-n/ on verbal infinitives
+v̥ˈyə̯lə		Final form
 
 "fire": /ɸˈɔːr/ <fōr>
-	>Swiss German: */fˈuə̯r/ - /fˈyːr/ <Füür> [-0.5]
+	>Swiss German: */v̥ˈuə̯r/ - /v̥ˈyːr/ <Füür> [-0.43]
 ɸˈɔːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːr > fˈɔːr	/ɸ/ > /f/
@@ -567,10 +593,12 @@ STAGE 2: OLD HIGH GERMAN
 fˈɔːr > fˈuo̯r	Stressed /ɔː/ > /uo̯/
 STAGE 3: ALEMANNIC
 fˈuo̯r > fˈuə̯r	/uo̯/ reduced to /uə̯/
-fˈuə̯r		Final form
+STAGE 4: SWISS GERMAN
+fˈuə̯r > v̥ˈuə̯r	All initial fricatives become lenis
+v̥ˈuə̯r		Final form
 
 "freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
-	>Swiss German: */frˈyːsə/ - /ɡ̊frˈyːrə/ <gfrüüre> [-0.33]
+	>Swiss German: */v̥rˈyːsːə/ - /ɡ̊v̥rˈyːrə/ <gfrüüre> [-0.4]
 ɸrˈeu̯sɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -584,21 +612,25 @@ STAGE 4: UPPER GERMAN
 frˈio̯zən > frˈio̯sən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
 frˈio̯sən > frˈyːsən	/io̯/ > /yː/
-frˈyːsən > frˈyːsə	Loss of /-n/ on verbal infinitives
-frˈyːsə		Final form
+frˈyːsən > v̥rˈyːsən	All initial fricatives become lenis
+v̥rˈyːsən > v̥rˈyːsːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥rˈyːsːən > v̥rˈyːsːə	Loss of /-n/ on verbal infinitives
+v̥rˈyːsːə		Final form
 
 "free": /ɸrˈijɑz/ <frijaz>
-	>Swiss German: */frˈiː/ - /frˈei̯/ <frei> [-0.33]
+	>Swiss German: */v̥rˈiː/ - /v̥rˈei̯/ <frei> [-0.29]
 ɸrˈijɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
 ɸrˈijɑ > ɸrˈij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸrˈij > frˈij	/ɸ/ > /f/
 frˈij > frˈiː	/ij/ > /iː~j/
-frˈiː		Final form
+STAGE 2: SWISS GERMAN
+frˈiː > v̥rˈiː	All initial fricatives become lenis
+v̥rˈiː		Final form
 
 "friend": /ɸrˈijɔːndz/ <frijōndz>
-	>Swiss German: */frˈyːnd̥/ - /frˈynd̥/ <Fründ> [-0.12]
+	>Swiss German: */v̥rˈyːnd̥/ - /v̥rˈynd̥/ <Fründ> [-0.11]
 ɸrˈijɔːndz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈijɔːndz > ɸrˈijɔndz	Long vowels are shortened in unstressed syllables
@@ -614,10 +646,12 @@ frˈiːu̯nt > frˈyːnt	/iu̯/ > /yː/
 frˈyːnt > frˈyːnd	/nt/ revoices to /nd/
 STAGE 5: UPPER GERMAN
 frˈyːnd > frˈyːnd̥	Loss of voicing distinction on stops
-frˈyːnd̥		Final form
+STAGE 6: SWISS GERMAN
+frˈyːnd̥ > v̥rˈyːnd̥	All initial fricatives become lenis
+v̥rˈyːnd̥		Final form
 
 "fresh": /ɸrˈiskɑz/ <friskaz>
-	>Swiss German: */frˈiʃ/ - /frˈyʃ/ <früsch> [-0.2]
+	>Swiss German: */v̥rˈiʃː/ - /v̥rˈyʃː/ <früsch> [-0.14]
 ɸrˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈiskɑz > ɸrˈiskɑ	Loss of word final /-z/ suffix
@@ -627,10 +661,13 @@ STAGE 2: OLD HIGH GERMAN
 frˈisk > frˈiʃʃ	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 frˈiʃʃ > frˈiʃ	/ʃʃ/ > /ʃ/
-frˈiʃ		Final form
+STAGE 4: SWISS GERMAN
+frˈiʃ > v̥rˈiʃ	All initial fricatives become lenis
+v̥rˈiʃ > v̥rˈiʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥rˈiʃː		Final form
 
 "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>Swiss German: */fˈoːɡ̊l̩/ - /fˈoɡ̊l/ <Fogel> [-0.25]
+	>Swiss German: */v̥ˈoːɡ̊l̩/ - /v̥ˈoɡ̊l/ <Fogel> [-0.22]
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -644,10 +681,12 @@ fˈoɡl > fˈoɡ̊l	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 4: EARLY NEW HIGH GERMAN
 fˈoɡ̊l > fˈoɡ̊l̩	Syllabification of nasals and /l/
 fˈoɡ̊l̩ > fˈoːɡ̊l̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-fˈoːɡ̊l̩		Final form
+STAGE 5: SWISS GERMAN
+fˈoːɡ̊l̩ > v̥ˈoːɡ̊l̩	All initial fricatives become lenis
+v̥ˈoːɡ̊l̩		Final form
 
 "fox": /ɸˈuxsɑz/ <fuhsaz>
-	>Swiss German: */fˈoχs/ - /fˈuχs/ <Fuchs> [-0.2]
+	>Swiss German: */v̥ˈoχːs/ - /v̥ˈuχːsː/ <Fuchs> [-0.25]
 ɸˈuxsɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -657,10 +696,12 @@ STAGE 2: WEST GERMANIC
 ɸˈoxs > fˈoxs	/ɸ/ > /f/
 STAGE 3: SWISS GERMAN
 fˈoxs > fˈoχs	/k͡x~x/ > /χ/
-fˈoχs		Final form
+fˈoχs > v̥ˈoχs	All initial fricatives become lenis
+v̥ˈoχs > v̥ˈoχːs	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈoχːs		Final form
 
 "folk": /ɸˈulkɑ̃/ <fulką>
-	>Swiss German: */fˈolχ/ - /fˈowk/ <Vouk> [-0.4]
+	>Swiss German: */v̥ˈolχː/ - /v̥ˈowkː/ <Vouk> [-0.29]
 ɸˈulkɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulkɑ̃ > ɸˈolkɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -671,10 +712,12 @@ STAGE 3: OLD HIGH GERMAN
 fˈolk > fˈolk͡x	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
 STAGE 4: SWISS GERMAN
 fˈolk͡x > fˈolχ	/k͡x~x/ > /χ/
-fˈolχ		Final form
+fˈolχ > v̥ˈolχ	All initial fricatives become lenis
+v̥ˈolχ > v̥ˈolχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈolχː		Final form
 
 "for": /ɸˈuri/ <furi>
-	>Swiss German: */fˈyːr/ - /fˈyr/ <für> [-0.2]
+	>Swiss German: */v̥ˈyːr/ - /v̥ˈyr/ <für> [-0.17]
 ɸˈuri		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈuri > fˈuri	/ɸ/ > /f/
@@ -685,7 +728,21 @@ fˈyri > fˈyrə	Unstressed vowels reduce to schwa
 fˈyrə > fˈyr	Word-final /ə/ drops after /r/
 STAGE 4: EARLY NEW HIGH GERMAN
 fˈyr > fˈyːr	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-fˈyːr		Final form
+STAGE 5: SWISS GERMAN
+fˈyːr > v̥ˈyːr	All initial fricatives become lenis
+v̥ˈyːr		Final form
+
+"goose": /ɣˈɑns/ <gans>
+	>Swiss German: */ɡ̊ˈɒnsː/ - /ɡ̊ˈɒnz̥/ <Gans> [-0.29]
+ɣˈɑns		Etymon
+STAGE 1: OLD HIGH GERMAN
+ɣˈɑns > ɡˈɑns	/β, ɣ/ > /b, ɡ/ in all positions
+ɡˈɑns > ɡ̊ˈɑns	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 2: UPPER GERMAN
+ɡ̊ˈɑns > ɡ̊ˈɒns	/ɑ/ > /ɒ/
+STAGE 3: SWISS GERMAN
+ɡ̊ˈɒns > ɡ̊ˈɒnsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈɒnsː		Final form
 
 "give": /ɣˈeβɑnɑ̃/ <gebaną>
 	>Swiss German: */ɡ̊ˈeːb̥ə/ - /ɡ̊ˈæː/ <gää> [-0.5]
@@ -752,7 +809,7 @@ hˈɒnd > hˈɒnd̥	Loss of voicing distinction on stops
 hˈɒnd̥		Final form
 
 "hen": /xˈɑnjɔː/ <hanjō>
-	>Swiss German: */hˈænn/ - /hˈænə/ <Häne> [-0.2]
+	>Swiss German: */hˈæn/ - /hˈænə/ <Häne> [-0.2]
 xˈɑnjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑnjɔː > xˈɑnjɔ	Long vowels are shortened in unstressed syllables
@@ -768,11 +825,32 @@ hˈɛnnɔː > hˈɛnnə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 hˈɛnnə > hˈɛnn	Loss of final schwa
 STAGE 6: SWISS GERMAN
-hˈɛnn > hˈænn	/ɛ/ > /æ/
-hˈænn		Final form
+hˈɛnn > hˈɛn	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈɛn > hˈæn	/ɛ/ > /æ/
+hˈæn		Final form
+
+"hare": /xˈɑsɔːː/ <hasô>
+	>Swiss German: */hˈɒːsː/ - /hˈɒːz̥/ <Haas> [-0.33]
+xˈɑsɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+STAGE 3: MIDDLE HIGH GERMAN
+hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
+hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
+STAGE 4: EARLY NEW HIGH GERMAN
+hˈɑzə > hˈɑːzə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
+STAGE 5: UPPER GERMAN
+hˈɑːzə > hˈɒːzə	/ɑ/ > /ɒ/
+hˈɒːzə > hˈɒːsə	Loss of voicing distinction on stops
+hˈɒːsə > hˈɒːs	Loss of final schwa
+STAGE 6: SWISS GERMAN
+hˈɒːs > hˈɒːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈɒːsː		Final form
 
 "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Swiss German: */hˈau̯b̥ətt/ - /hˈau̯pt/ <Haupt> [-0.4]
+	>Swiss German: */hˈau̯b̥ətː/ - /hˈau̯pːtː/ <Haupt> [-0.3]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -787,7 +865,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 hˈou̯b̥utt > hˈou̯b̥ətt	Unstressed vowels reduce to schwa
 STAGE 4: ALEMANNIC
 hˈou̯b̥ətt > hˈau̯b̥ətt	/ou̯/ > /au̯/
-hˈau̯b̥ətt		Final form
+STAGE 5: SWISS GERMAN
+hˈau̯b̥ətt > hˈau̯b̥ətː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈau̯b̥ətː		Final form
 
 "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
 	>Swiss German: */hˈøːrə/ - /ɡ̊hˈøːrə/ <ghööre> [-0.25]
@@ -817,7 +897,7 @@ hˈeːr > hˈie̯r	Stressed long mid vowels diphthongize: /eː, oː~ɔː/ > /ie�
 hˈie̯r		Final form
 
 "help": /xˈelpɑnɑ̃/ <helpaną>
-	>Swiss German: */hˈelp͡fə/ - /hˈælfə/ <hälfe> [-0.38]
+	>Swiss German: */hˈelp͡fə/ - /hˈælfːə/ <hälfe> [-0.5]
 xˈelpɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈelpɑnɑ̃ > xˈelpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -849,25 +929,6 @@ STAGE 7: SWISS GERMAN
 hˈɛrʦ > hˈærʦ	/ɛ/ > /æ/
 hˈærʦ		Final form
 
-"leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
-	>Swiss German: */lˈau̯ffə/ - /lˈau̯fə/ <laufe> [-0.12]
-xlˈɑu̯pɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xlˈɑu̯pɑnɑ̃ > xlˈɑu̯pɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xlˈɑu̯pɑn > hlˈɑu̯pɑn	/x/ > /h/ except before obstruents or word-finally
-hlˈɑu̯pɑn > l̥ˈɑu̯pɑn	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-l̥ˈɑu̯pɑn > lˈɑu̯pɑn	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-STAGE 2: OLD HIGH GERMAN
-lˈɑu̯pɑn > lˈou̯pɑn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-lˈou̯pɑn > lˈou̯ffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-lˈou̯ffɑn > lˈou̯ffən	Unstressed vowels reduce to schwa
-STAGE 4: ALEMANNIC
-lˈou̯ffən > lˈau̯ffən	/ou̯/ > /au̯/
-STAGE 5: SWISS GERMAN
-lˈau̯ffən > lˈau̯ffə	Loss of /-n/ on verbal infinitives
-lˈau̯ffə		Final form
-
 "ring": /xrˈiŋɡɑz/ <hringaz>
 	>Swiss German: */rˈiŋɡ̊/ - /rˈiŋ/ <Ring> [-0.33]
 xrˈiŋɡɑz		Etymon
@@ -882,7 +943,7 @@ rˈiŋɡ > rˈiŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 rˈiŋɡ̊		Final form
 
 "ridge": /xrˈuɣjɑz/ <hrugjaz>
-	>Swiss German: */rˈyɡ̊ɡ̊/ - /rˈyɡ̊ɡ̊ə/ <Rügge> [-0.12]
+	>Swiss German: */rˈyɡ̊ɡ̊/ - /rˈykːə/ <Rügge> [-0.57]
 xrˈuɣjɑz		Etymon
 STAGE 1: WEST GERMANIC
 xrˈuɣjɑz > xrˈuɣjɑ	Loss of word final /-(i)z/ suffix
@@ -917,7 +978,7 @@ hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables or wh
 hˈoːniɡ̊		Final form
 
 "hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Swiss German: */hˈund̥rətt/ - /hˈund̥ərt/ <*hundert> [-0.2]
+	>Swiss German: */hˈund̥rətː/ - /hˈund̥ərtː/ <*hundert> [-0.2]
 xˈundɑrɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -931,7 +992,9 @@ hˈuntrɑtt > hˈuntrətt	Unstressed vowels reduce to schwa
 hˈuntrətt > hˈundrətt	/nt/ revoices to /nd/
 STAGE 4: UPPER GERMAN
 hˈundrətt > hˈund̥rətt	Loss of voicing distinction on stops
-hˈund̥rətt		Final form
+STAGE 5: SWISS GERMAN
+hˈund̥rətt > hˈund̥rətː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈund̥rətː		Final form
 
 "dog": /xˈundɑz/ <hundaz>
 	>Swiss German: */hˈund̥/ - /hˈuŋ/ <Hung> [-0.5]
@@ -948,20 +1011,15 @@ STAGE 4: UPPER GERMAN
 hˈund > hˈund̥	Loss of voicing distinction on stops
 hˈund̥		Final form
 
-"what": /xʷˈɑt/ <hwat>
-	>Swiss German: */ʋˈɒss/ - /ʋˈɒs/ <was> [-0.2]
-xʷˈɑt		Etymon
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Swiss German: */hˈuːsː/ - /hˈuːz̥/ <Huus> [-0.33]
+xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD HIGH GERMAN
-hwˈɑt > hwˈɑs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-hwˈɑs̻s̻ > wˈɑs̻s̻	Initial /w, h/ are dropped before another consonant
-STAGE 3: MIDDLE HIGH GERMAN
-wˈɑs̻s̻ > wˈɑss	/s̻/ merged with /s/
-STAGE 4: UPPER GERMAN
-wˈɑss > ʋˈɑss	/w/ > /ʋ/
-ʋˈɑss > ʋˈɒss	/ɑ/ > /ɒ/
-ʋˈɒss		Final form
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: SWISS GERMAN
+hˈuːs > hˈuːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈuːsː		Final form
 
 "in": /ˈin/ <in>
 	>Swiss German: */ˈiːn/ - /ˈi/ <i> [-0.5]
@@ -969,6 +1027,15 @@ wˈɑss > ʋˈɑss	/w/ > /ʋ/
 STAGE 1: EARLY NEW HIGH GERMAN
 ˈin > ˈiːn	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 ˈiːn		Final form
+
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Swiss German: */ˈiːsː/ - /ˈiːz̥/ <Iis> [-0.4]
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: SWISS GERMAN
+ˈiːs > ˈiːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈiːsː		Final form
 
 "ye": /jˈuːz/ <jūz>
 	>Swiss German: */jˈuː/ - /ˈir/ <ir> [-0.75]
@@ -978,7 +1045,7 @@ jˈuːz > jˈuː	Loss of word final /-(i)z/ suffix
 jˈuː		Final form
 
 "ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
-	>Swiss German: */χˈænnə/ - /kˈænnə/ <känne> [-0.17]
+	>Swiss German: */ɣ̊ˈænə/ - /kːˈænə/ <känne> [-0.33]
 kˈɑnnijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑnnijɑnɑ̃ > kˈɑnnijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -991,12 +1058,14 @@ STAGE 3: MIDDLE HIGH GERMAN
 k͡xˈɛnnɑn > k͡xˈɛnnən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 k͡xˈɛnnən > χˈɛnnən	/k͡x~x/ > /χ/
-χˈɛnnən > χˈænnən	/ɛ/ > /æ/
-χˈænnən > χˈænnə	Loss of /-n/ on verbal infinitives
-χˈænnə		Final form
+χˈɛnnən > ɣ̊ˈɛnnən	All initial fricatives become lenis
+ɣ̊ˈɛnnən > ɣ̊ˈɛnən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈɛnən > ɣ̊ˈænən	/ɛ/ > /æ/
+ɣ̊ˈænən > ɣ̊ˈænə	Loss of /-n/ on verbal infinitives
+ɣ̊ˈænə		Final form
 
 "chicken": /kˈiu̯kiːnɑ̃/ <kiukīną>
-	>Swiss German: */χˈyːχən/ - /χˈyːχə/ <Chüche> [-0.14]
+	>Swiss German: */ɣ̊ˈyːχːən/ - /ɣ̊ˈyːχːə/ <Chüche> [-0.11]
 kˈiu̯kiːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈiu̯kiːnɑ̃ > kˈiu̯kinɑ̃	Long vowels are shortened in unstressed syllables
@@ -1010,10 +1079,12 @@ k͡xˈiu̯xxin > k͡xˈyːxxin	/iu̯/ > /yː/
 k͡xˈyːxxin > k͡xˈyːxxən	Unstressed vowels reduce to schwa
 STAGE 5: SWISS GERMAN
 k͡xˈyːxxən > χˈyːχən	/k͡x~x/ > /χ/
-χˈyːχən		Final form
+χˈyːχən > ɣ̊ˈyːχən	All initial fricatives become lenis
+ɣ̊ˈyːχən > ɣ̊ˈyːχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈyːχːən		Final form
 
 "knot": /knˈuttɔːː/ <knuttô>
-	>Swiss German: */χnˈoʦ/ - /χnˈoːd̥ə/ <Chnode> [-0.5]
+	>Swiss German: */ɣ̊nˈoʦ/ - /ɣ̊nˈoːd̥ə/ <Chnode> [-0.44]
 knˈuttɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 knˈuttɔːː > knˈottɔːː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1027,10 +1098,11 @@ STAGE 4: UPPER GERMAN
 k͡xnˈoʦə > k͡xnˈoʦ	Loss of final schwa
 STAGE 5: SWISS GERMAN
 k͡xnˈoʦ > χnˈoʦ	/k͡x~x/ > /χ/
-χnˈoʦ		Final form
+χnˈoʦ > ɣ̊nˈoʦ	All initial fricatives become lenis
+ɣ̊nˈoʦ		Final form
 
 "king": /kˈuniŋɡɑz/ <kuningaz>
-	>Swiss German: */χˈyːnəŋɡ̊/ - /χˈøːniɡ̊/ <Chönig> [-0.33]
+	>Swiss German: */ɣ̊ˈyːnəŋɡ̊/ - /ɣ̊ˈøːniɡ̊/ <Chönig> [-0.3]
 kˈuniŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuniŋɡɑz > kˈuniŋɡɑ	Loss of word final /-(i)z/ suffix
@@ -1045,10 +1117,11 @@ STAGE 4: EARLY NEW HIGH GERMAN
 k͡xˈynəŋɡ̊ > k͡xˈyːnəŋɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: SWISS GERMAN
 k͡xˈyːnəŋɡ̊ > χˈyːnəŋɡ̊	/k͡x~x/ > /χ/
-χˈyːnəŋɡ̊		Final form
+χˈyːnəŋɡ̊ > ɣ̊ˈyːnəŋɡ̊	All initial fricatives become lenis
+ɣ̊ˈyːnəŋɡ̊		Final form
 
 "can": /kˈunnɑnɑ̃/ <kunnaną>
-	>Swiss German: */χˈunnə/ - /χˈønnə/ <chönne> [-0.17]
+	>Swiss German: */ɣ̊ˈunə/ - /ɣ̊ˈønə/ <chönne> [-0.17]
 kˈunnɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈunnɑnɑ̃ > kˈunnɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1058,11 +1131,13 @@ STAGE 3: MIDDLE HIGH GERMAN
 k͡xˈunnɑn > k͡xˈunnən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 k͡xˈunnən > χˈunnən	/k͡x~x/ > /χ/
-χˈunnən > χˈunnə	Loss of /-n/ on verbal infinitives
-χˈunnə		Final form
+χˈunnən > ɣ̊ˈunnən	All initial fricatives become lenis
+ɣ̊ˈunnən > ɣ̊ˈunən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈunən > ɣ̊ˈunə	Loss of /-n/ on verbal infinitives
+ɣ̊ˈunə		Final form
 
 "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Swiss German: */χˈeːmə/ - /χˈoː/ <choo> [-0.5]
+	>Swiss German: */ɣ̊ˈeːmə/ - /ɣ̊ˈoː/ <choo> [-0.43]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1075,8 +1150,9 @@ STAGE 4: EARLY NEW HIGH GERMAN
 k͡xˈemən > k͡xˈeːmən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: SWISS GERMAN
 k͡xˈeːmən > χˈeːmən	/k͡x~x/ > /χ/
-χˈeːmən > χˈeːmə	Loss of /-n/ on verbal infinitives
-χˈeːmə		Final form
+χˈeːmən > ɣ̊ˈeːmən	All initial fricatives become lenis
+ɣ̊ˈeːmən > ɣ̊ˈeːmə	Loss of /-n/ on verbal infinitives
+ɣ̊ˈeːmə		Final form
 
 "long": /lˈɑŋɡɑz/ <langaz>
 	>Swiss German: */lˈɒŋɡ̊/ - /lˈæŋ/ <läng> [-0.5]
@@ -1091,7 +1167,7 @@ lˈɑŋɡ̊ > lˈɒŋɡ̊	/ɑ/ > /ɒ/
 lˈɒŋɡ̊		Final form
 
 "light": /lˈeu̯xtɑ̃/ <leuhtą>
-	>Swiss German: */lˈyːχt/ - /lˈiə̯χt/ <Liecht> [-0.43]
+	>Swiss German: */lˈyːχːtː/ - /lˈiə̯χːtː/ <Liecht> [-0.33]
 lˈeu̯xtɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈeu̯xtɑ̃ > lˈeu̯xt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1100,7 +1176,8 @@ lˈeu̯xt > lˈio̯xt	/eu̯~ew/ > /io̯/ when not umlauted
 STAGE 3: SWISS GERMAN
 lˈio̯xt > lˈyːxt	/io̯/ > /yː/
 lˈyːxt > lˈyːχt	/k͡x~x/ > /χ/
-lˈyːχt		Final form
+lˈyːχt > lˈyːχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+lˈyːχːtː		Final form
 
 "liver": /lˈiβrɔː/ <librō>
 	>Swiss German: */lˈiːb̥ər/ - /lˈæb̥ərə/ <Läbere> [-0.38]
@@ -1117,8 +1194,24 @@ STAGE 4: EARLY NEW HIGH GERMAN
 lˈib̥ər > lˈiːb̥ər	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 lˈiːb̥ər		Final form
 
+"lie": /lˈiɣjɑnɑ̃/ <ligjaną>
+	>Swiss German: */lˈiɡ̊ɡ̊ə/ - /lˈikːə/ <ligge> [-0.5]
+lˈiɣjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈiɣjɑnɑ̃ > lˈiɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+lˈiɣjɑn > lˈiɣɣjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+lˈiɣɣjɑn > lˈiɣɣɑn	/j/ is lost following two consonants
+lˈiɣɣɑn > lˈiɡɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
+lˈiɡɡɑn > lˈiɡ̊ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: MIDDLE HIGH GERMAN
+lˈiɡ̊ɡ̊ɑn > lˈiɡ̊ɡ̊ən	Unstressed vowels reduce to schwa
+STAGE 4: SWISS GERMAN
+lˈiɡ̊ɡ̊ən > lˈiɡ̊ɡ̊ə	Loss of /-n/ on verbal infinitives
+lˈiɡ̊ɡ̊ə		Final form
+
 "light": /lˈĩːxtɑz/ <linhtaz>
-	>Swiss German: */lˈiːχt/ - /lˈiə̯χt/ <liecht> [-0.29]
+	>Swiss German: */lˈiːχːtː/ - /lˈiə̯χːtː/ <liecht> [-0.22]
 lˈĩːxtɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
@@ -1127,36 +1220,27 @@ STAGE 2: OLD HIGH GERMAN
 lˈĩːxt > lˈiːxt	Loss of nasal vowels
 STAGE 3: SWISS GERMAN
 lˈiːxt > lˈiːχt	/k͡x~x/ > /χ/
-lˈiːχt		Final form
+lˈiːχt > lˈiːχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+lˈiːχːtː		Final form
+
+"louse": /lˈuːs/ <lūs>
+	>Swiss German: */lˈuːsː/ - /lˈuːz̥/ <Luus> [-0.33]
+lˈuːs		Etymon
+STAGE 1: SWISS GERMAN
+lˈuːs > lˈuːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+lˈuːsː		Final form
 
 "man": /mˈɑnn/ <mann->
-	>Swiss German: */mˈɒnn/ - /mˈɒː/ <Maa> [-0.4]
+	>Swiss German: */mˈɒn/ - /mˈɒː/ <Maa> [-0.25]
 mˈɑnn		Etymon
 STAGE 1: UPPER GERMAN
 mˈɑnn > mˈɒnn	/ɑ/ > /ɒ/
-mˈɒnn		Final form
-
-"person": /mˈɑnniskɑz/ <manniskaz>
-	>Swiss German: */mˈænnʃ/ - /mˈænʃ/ <Mänsch> [-0.17]
-mˈɑnniskɑz		Etymon
-STAGE 1: WEST GERMANIC
-mˈɑnniskɑz > mˈɑnniskɑ	Loss of word final /-(i)z/ suffix
-mˈɑnniskɑ > mˈɑnnisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-mˈɑnnisk > mˈɛnnisk	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-mˈɛnnisk > mˈɛnniʃʃ	/sk/ > /ʃʃ/
-STAGE 3: MIDDLE HIGH GERMAN
-mˈɛnniʃʃ > mˈɛnnəʃʃ	Unstressed vowels reduce to schwa
-STAGE 4: EARLY NEW HIGH GERMAN
-mˈɛnnəʃʃ > mˈɛnnʃʃ	Schwa elided between licit consonants
-STAGE 5: UPPER GERMAN
-mˈɛnnʃʃ > mˈɛnnʃ	/ʃʃ/ > /ʃ/
-STAGE 6: SWISS GERMAN
-mˈɛnnʃ > mˈænnʃ	/ɛ/ > /æ/
-mˈænnʃ		Final form
+STAGE 2: SWISS GERMAN
+mˈɒnn > mˈɒn	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈɒn		Final form
 
 "men": /mˈɑnniz/ <manniz>
-	>Swiss German: */mˈænn/ - /mˈænnər/ <Männer> [-0.29]
+	>Swiss German: */mˈæn/ - /mˈænər/ <Männer> [-0.33]
 mˈɑnniz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniz > mˈɑnni	Loss of word final /-(i)z/ suffix
@@ -1167,11 +1251,12 @@ mˈɛnni > mˈɛnnə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 mˈɛnnə > mˈɛnn	Loss of final schwa
 STAGE 5: SWISS GERMAN
-mˈɛnn > mˈænn	/ɛ/ > /æ/
-mˈænn		Final form
+mˈɛnn > mˈɛn	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈɛn > mˈæn	/ɛ/ > /æ/
+mˈæn		Final form
 
 "milk": /mˈeluks/ <meluks>
-	>Swiss German: */mˈɪːluχ/ - /mˈilχ/ <Milch> [-0.43]
+	>Swiss German: */mˈɪːluχː/ - /mˈilχː/ <Milch> [-0.38]
 mˈeluks		Etymon
 STAGE 1: WEST GERMANIC
 mˈeluks > mˈeluk	Loss of word final /-(i)z/ suffix
@@ -1182,7 +1267,8 @@ STAGE 3: EARLY NEW HIGH GERMAN
 mˈɪluxx > mˈɪːluxx	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: SWISS GERMAN
 mˈɪːluxx > mˈɪːluχ	/k͡x~x/ > /χ/
-mˈɪːluχ		Final form
+mˈɪːluχ > mˈɪːluχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈɪːluχː		Final form
 
 "moon": /mˈɛːnɔːː/ <mēnô>
 	>Swiss German: */mˈɒːn/ - /mˈond̥/ <Mond> [-0.67]
@@ -1198,7 +1284,7 @@ mˈɒːnə > mˈɒːn	Loss of final schwa
 mˈɒːn		Final form
 
 "month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Swiss German: */mˈɒːnd̥/ - /mˈoːnət/ <Monet> [-0.43]
+	>Swiss German: */mˈɒːnd̥/ - /mˈoːnətː/ <Monet> [-0.5]
 mˈɛːnɔːθs		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
@@ -1226,7 +1312,7 @@ mˈi > mˈiː	Stressed short vowels lengthen in open syllables or when followed 
 mˈiː		Final form
 
 "midge": /mˈuɣjɔː/ <mugjō>
-	>Swiss German: */mˈyɡ̊ɡ̊/ - /mˈuɡ̊ɡ̊/ <Mugg> [-0.14]
+	>Swiss German: */mˈyɡ̊ɡ̊/ - /mˈukː/ <Mugg> [-0.71]
 mˈuɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈuɣjɔː > mˈuɣjɔ	Long vowels are shortened in unstressed syllables
@@ -1243,6 +1329,30 @@ mˈyɡ̊ɡ̊ɔː > mˈyɡ̊ɡ̊ə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 mˈyɡ̊ɡ̊ə > mˈyɡ̊ɡ̊	Loss of final schwa
 mˈyɡ̊ɡ̊		Final form
+
+"mouse": /mˈuːs/ <mūs>
+	>Swiss German: */mˈuːsː/ - /mˈuːz̥/ <Muus> [-0.33]
+mˈuːs		Etymon
+STAGE 1: SWISS GERMAN
+mˈuːs > mˈuːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈuːsː		Final form
+
+"mice": /mˈuːsiz/ <mūsiz>
+	>Swiss German: */mˈyːsː/ - /mˈyːz̥/ <Müüs> [-0.33]
+mˈuːsiz		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD HIGH GERMAN
+mˈuːsi > mˈyːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+STAGE 3: MIDDLE HIGH GERMAN
+mˈyːsi > mˈyːsə	Unstressed vowels reduce to schwa
+mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
+STAGE 4: UPPER GERMAN
+mˈyːzə > mˈyːsə	Loss of voicing distinction on stops
+mˈyːsə > mˈyːs	Loss of final schwa
+STAGE 5: SWISS GERMAN
+mˈyːs > mˈyːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈyːsː		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Swiss German: */nˈɒːɡ̊l̩/ - /nˈɒɡ̊l/ <Nagl> [-0.25]
@@ -1261,7 +1371,7 @@ nˈɑːɡ̊l̩ > nˈɒːɡ̊l̩	/ɑ/ > /ɒ/
 nˈɒːɡ̊l̩		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Swiss German: */nˈɒχətt/ - /nˈɒkt/ <nackt> [-0.43]
+	>Swiss German: */nˈɒχːətː/ - /nˈɒkːtː/ <nackt> [-0.25]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1277,7 +1387,8 @@ STAGE 4: UPPER GERMAN
 nˈɑxxətt > nˈɒxxətt	/ɑ/ > /ɒ/
 STAGE 5: SWISS GERMAN
 nˈɒxxətt > nˈɒχətt	/k͡x~x/ > /χ/
-nˈɒχətt		Final form
+nˈɒχətt > nˈɒχːətː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+nˈɒχːətː		Final form
 
 "name": /nˈɑmɔːː/ <namô>
 	>Swiss German: */nˈɒːm/ - /nˈɒːmə/ <Naame> [-0.17]
@@ -1294,7 +1405,7 @@ nˈɒːmə > nˈɒːm	Loss of final schwa
 nˈɒːm		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Swiss German: */nˈɒːs/ - /nˈɒsə/ <Nase> [-0.4]
+	>Swiss German: */nˈɒːsː/ - /nˈɒz̥ə/ <Nase> [-0.5]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -1309,10 +1420,12 @@ STAGE 5: UPPER GERMAN
 nˈɑːzə > nˈɒːzə	/ɑ/ > /ɒ/
 nˈɒːzə > nˈɒːsə	Loss of voicing distinction on stops
 nˈɒːsə > nˈɒːs	Loss of final schwa
-nˈɒːs		Final form
+STAGE 6: SWISS GERMAN
+nˈɒːs > nˈɒːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+nˈɒːsː		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
-	>Swiss German: */nˈæːəʃt/ - /nˈæχʃt/ <nächscht> [-0.29]
+	>Swiss German: */nˈæːəʃːtː/ - /nˈæχːʃːtː/ <nächscht> [-0.22]
 nˈɛːxʷist		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːxʷist > nˈɑːxʷist	/ɛː/ > /ɑː/
@@ -1326,8 +1439,9 @@ nˈɛːhiʃt > nˈɛːhəʃt	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
 nˈɛːhəʃt > nˈɛːəʃt	Postvocalic /h/ > ∅ with compensatory lengthening
 STAGE 6: SWISS GERMAN
-nˈɛːəʃt > nˈæːəʃt	/ɛ/ > /æ/
-nˈæːəʃt		Final form
+nˈɛːəʃt > nˈɛːəʃːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+nˈɛːəʃːtː > nˈæːəʃːtː	/ɛ/ > /æ/
+nˈæːəʃːtː		Final form
 
 "needle": /nˈɛːθlɔː/ <nēþlō>
 	>Swiss German: */nˈɒːd̥l̩/ - /nˈɒːd̥lə/ <Naadle> [-0.12]
@@ -1372,7 +1486,7 @@ nˈordr > nˈord̥r	Loss of voicing distinction on stops
 nˈord̥r		Final form
 
 "smoke": /rˈɑu̯kiz/ <raukiz>
-	>Swiss German: */rˈøːχ/ - /rˈau̯χ/ <Rauch> [-0.5]
+	>Swiss German: */rˈøːχː/ - /rˈau̯χː/ <Rauch> [-0.43]
 rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-(i)z/ suffix
@@ -1386,7 +1500,8 @@ STAGE 4: UPPER GERMAN
 rˈøːxxə > rˈøːxx	Loss of final schwa
 STAGE 5: SWISS GERMAN
 rˈøːxx > rˈøːχ	/k͡x~x/ > /χ/
-rˈøːχ		Final form
+rˈøːχ > rˈøːχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+rˈøːχː		Final form
 
 "rain": /rˈeɣnɑ̃/ <regną>
 	>Swiss German: */rˈeːɡ̊n̩/ - /rˈæːɡ̊ə/ <Rääge> [-0.38]
@@ -1402,17 +1517,18 @@ rˈeɡ̊n̩ > rˈeːɡ̊n̩	Stressed short vowels lengthen in open syllables or 
 rˈeːɡ̊n̩		Final form
 
 "right": /rˈextɑz/ <rehtaz>
-	>Swiss German: */rˈeχt/ - /rˈæχt/ <rächt> [-0.2]
+	>Swiss German: */rˈeχːtː/ - /rˈæχːtː/ <rächt> [-0.14]
 rˈextɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈextɑz > rˈextɑ	Loss of word final /-z/ suffix
 rˈextɑ > rˈext	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: SWISS GERMAN
 rˈext > rˈeχt	/k͡x~x/ > /χ/
-rˈeχt		Final form
+rˈeχt > rˈeχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+rˈeχːtː		Final form
 
 "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>Swiss German: */sˈæɡ̊ɡ̊ə/ - /sˈæɡ̊ə/ <säge> [-0.25]
+	>Swiss German: */z̥ˈæɡ̊ɡ̊ə/ - /z̥ˈæɡ̊ə/ <säge> [-0.22]
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1428,12 +1544,13 @@ sˈɛɡ̊ɡ̊ən > zˈɛɡ̊ɡ̊ən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈɛɡ̊ɡ̊ən > sˈɛɡ̊ɡ̊ən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-sˈɛɡ̊ɡ̊ən > sˈæɡ̊ɡ̊ən	/ɛ/ > /æ/
-sˈæɡ̊ɡ̊ən > sˈæɡ̊ɡ̊ə	Loss of /-n/ on verbal infinitives
-sˈæɡ̊ɡ̊ə		Final form
+sˈɛɡ̊ɡ̊ən > z̥ˈɛɡ̊ɡ̊ən	All initial fricatives become lenis
+z̥ˈɛɡ̊ɡ̊ən > z̥ˈæɡ̊ɡ̊ən	/ɛ/ > /æ/
+z̥ˈæɡ̊ɡ̊ən > z̥ˈæɡ̊ɡ̊ə	Loss of /-n/ on verbal infinitives
+z̥ˈæɡ̊ɡ̊ə		Final form
 
 "soul": /sˈɑi̯wɑlu/ <saiwalu>
-	>Swiss German: */sˈeːəl/ - /sˈeːl/ <Seel> [-0.17]
+	>Swiss German: */z̥ˈeːəl/ - /z̥ˈeːl/ <Seel> [-0.14]
 sˈɑi̯wɑlu		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wɑlu > sˈɑi̯wlu	Intertonic short non-high vowels lost
@@ -1445,10 +1562,12 @@ sˈeːul > sˈeːəl	Unstressed vowels reduce to schwa
 sˈeːəl > zˈeːəl	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈeːəl > sˈeːəl	Loss of voicing distinction on stops
-sˈeːəl		Final form
+STAGE 5: SWISS GERMAN
+sˈeːəl > z̥ˈeːəl	All initial fricatives become lenis
+z̥ˈeːəl		Final form
 
 "sand": /sˈɑmdɑz/ <samdaz>
-	>Swiss German: */sˈɒnd̥/ - /sˈɒŋ/ <Sang> [-0.5]
+	>Swiss German: */z̥ˈɒnd̥/ - /z̥ˈɒŋ/ <Sang> [-0.43]
 sˈɑmdɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑmdɑz > sˈɑmdɑ	Loss of word final /-(i)z/ suffix
@@ -1463,10 +1582,12 @@ zˈɑmd > zˈɑnd	/m/ > /n/ in syllable coda before another consonant
 STAGE 5: UPPER GERMAN
 zˈɑnd > zˈɒnd	/ɑ/ > /ɒ/
 zˈɒnd > sˈɒnd̥	Loss of voicing distinction on stops
-sˈɒnd̥		Final form
+STAGE 6: SWISS GERMAN
+sˈɒnd̥ > z̥ˈɒnd̥	All initial fricatives become lenis
+z̥ˈɒnd̥		Final form
 
 "seven": /sˈeβun/ <sebun>
-	>Swiss German: */sˈeːb̥ən/ - /sˈib̥ə/ <sibe> [-0.38]
+	>Swiss German: */z̥ˈeːb̥ən/ - /z̥ˈib̥ə/ <sibe> [-0.33]
 sˈeβun		Etymon
 STAGE 1: OLD HIGH GERMAN
 sˈeβun > sˈebun	/β, ɣ/ > /b, ɡ/ in all positions
@@ -1478,10 +1599,12 @@ STAGE 3: EARLY NEW HIGH GERMAN
 zˈeb̥ən > zˈeːb̥ən	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: UPPER GERMAN
 zˈeːb̥ən > sˈeːb̥ən	Loss of voicing distinction on stops
-sˈeːb̥ən		Final form
+STAGE 5: SWISS GERMAN
+sˈeːb̥ən > z̥ˈeːb̥ən	All initial fricatives become lenis
+z̥ˈeːb̥ən		Final form
 
 "six": /sˈexs/ <sehs>
-	>Swiss German: */sˈeχs/ - /sˈæχs/ <sächs> [-0.2]
+	>Swiss German: */z̥ˈeχːs/ - /z̥ˈæχːsː/ <sächs> [-0.25]
 sˈexs		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈexs > zˈexs	Initial and intervocalic /s/ > /z/
@@ -1489,10 +1612,12 @@ STAGE 2: UPPER GERMAN
 zˈexs > sˈexs	Loss of voicing distinction on stops
 STAGE 3: SWISS GERMAN
 sˈexs > sˈeχs	/k͡x~x/ > /χ/
-sˈeχs		Final form
+sˈeχs > z̥ˈeχs	All initial fricatives become lenis
+z̥ˈeχs > z̥ˈeχːs	Fortis-lenis distinction surfaces as geminate-singleton distinction
+z̥ˈeχːs		Final form
 
 "see": /sˈexʷɑnɑ̃/ <sehwaną>
-	>Swiss German: */sˈeːə/ - /ɡ̊sˈeː/ <gsee> [-0.5]
+	>Swiss German: */z̥ˈeːə/ - /ɡ̊z̥ˈeː/ <gsee> [-0.43]
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1505,11 +1630,12 @@ zˈehən > zˈeːən	Postvocalic /h/ > ∅ with compensatory lengthening
 STAGE 4: UPPER GERMAN
 zˈeːən > sˈeːən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-sˈeːən > sˈeːə	Loss of /-n/ on verbal infinitives
-sˈeːə		Final form
+sˈeːən > z̥ˈeːən	All initial fricatives become lenis
+z̥ˈeːən > z̥ˈeːə	Loss of /-n/ on verbal infinitives
+z̥ˈeːə		Final form
 
 "self": /sˈelβɑz/ <selbaz>
-	>Swiss German: */sˈelb̥/ - /sˈælb̥ər/ <sälber> [-0.38]
+	>Swiss German: */z̥ˈelb̥/ - /z̥ˈælb̥ər/ <sälber> [-0.33]
 sˈelβɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈelβɑz > sˈelβɑ	Loss of word final /-(i)z/ suffix
@@ -1521,10 +1647,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 sˈelb̥ > zˈelb̥	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈelb̥ > sˈelb̥	Loss of voicing distinction on stops
-sˈelb̥		Final form
+STAGE 5: SWISS GERMAN
+sˈelb̥ > z̥ˈelb̥	All initial fricatives become lenis
+z̥ˈelb̥		Final form
 
 "side": /sˈiːðɔ̃ː/ <sīdǭ>
-	>Swiss German: */sˈiːt/ - /sˈiːtə/ <Siite> [-0.17]
+	>Swiss German: */z̥ˈiːtː/ - /z̥ˈiːtːə/ <Siite> [-0.12]
 sˈiːðɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈiːðɔ̃ː > sˈiːðɔ̃	Long vowels are shortened in unstressed syllables
@@ -1539,10 +1667,13 @@ sˈiːtə > zˈiːtə	Initial and intervocalic /s/ > /z/
 STAGE 5: UPPER GERMAN
 zˈiːtə > sˈiːtə	Loss of voicing distinction on stops
 sˈiːtə > sˈiːt	Loss of final schwa
-sˈiːt		Final form
+STAGE 6: SWISS GERMAN
+sˈiːt > z̥ˈiːt	All initial fricatives become lenis
+z̥ˈiːt > z̥ˈiːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+z̥ˈiːtː		Final form
 
 "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>Swiss German: */sˈiŋɡ̊ə/ - /sˈiŋə/ <singe> [-0.29]
+	>Swiss German: */z̥ˈiŋɡ̊ə/ - /z̥ˈiŋə/ <singe> [-0.25]
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1555,11 +1686,12 @@ sˈiŋɡ̊ən > zˈiŋɡ̊ən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈiŋɡ̊ən > sˈiŋɡ̊ən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-sˈiŋɡ̊ən > sˈiŋɡ̊ə	Loss of /-n/ on verbal infinitives
-sˈiŋɡ̊ə		Final form
+sˈiŋɡ̊ən > z̥ˈiŋɡ̊ən	All initial fricatives become lenis
+z̥ˈiŋɡ̊ən > z̥ˈiŋɡ̊ə	Loss of /-n/ on verbal infinitives
+z̥ˈiŋɡ̊ə		Final form
 
 "sheep": /skˈɛːpɑ̃/ <skēpą>
-	>Swiss German: */ʃˈɒːff/ - /ʃˈoːf/ <Schoof> [-0.33]
+	>Swiss German: */ʒ̊ˈɒːfː/ - /ʒ̊ˈoːfː/ <Schoof> [-0.14]
 skˈɛːpɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 skˈɛːpɑ̃ > skˈɑːpɑ̃	/ɛː/ > /ɑː/
@@ -1570,10 +1702,13 @@ skˈɑːp > skˈɑːff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻,
 skˈɑːff > ʃˈɑːff	/sk/ > /ʃʃ/
 STAGE 4: UPPER GERMAN
 ʃˈɑːff > ʃˈɒːff	/ɑ/ > /ɒ/
-ʃˈɒːff		Final form
+STAGE 5: SWISS GERMAN
+ʃˈɒːff > ʒ̊ˈɒːff	All initial fricatives become lenis
+ʒ̊ˈɒːff > ʒ̊ˈɒːfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ˈɒːfː		Final form
 
 "shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
-	>Swiss German: */ʃˈyːssə/ - /ʃˈiːssə/ <schiesse> [-0.14]
+	>Swiss German: */ʒ̊ˈyːsːə/ - /ʒ̊ˈiːsːə/ <schiesse> [-0.12]
 skˈeu̯tɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1586,11 +1721,13 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʃˈio̯s̻s̻ən > ʃˈio̯ssən	/s̻/ merged with /s/
 STAGE 4: SWISS GERMAN
 ʃˈio̯ssən > ʃˈyːssən	/io̯/ > /yː/
-ʃˈyːssən > ʃˈyːssə	Loss of /-n/ on verbal infinitives
-ʃˈyːssə		Final form
+ʃˈyːssən > ʒ̊ˈyːssən	All initial fricatives become lenis
+ʒ̊ˈyːssən > ʒ̊ˈyːsːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ˈyːsːən > ʒ̊ˈyːsːə	Loss of /-n/ on verbal infinitives
+ʒ̊ˈyːsːə		Final form
 
 "shit": /skˈitɑz/ <skitaz>
-	>Swiss German: */ʃˈiss/ - /ʃˈiːssi/ <Schiissi> [-0.29]
+	>Swiss German: */ʒ̊ˈisː/ - /ʒ̊ˈiːsːi/ <Schiissi> [-0.25]
 skˈitɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈitɑz > skˈitɑ	Loss of word final /-(i)z/ suffix
@@ -1600,10 +1737,13 @@ skˈit > skˈis̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (
 skˈis̻s̻ > ʃˈis̻s̻	/sk/ > /ʃʃ/
 STAGE 3: MIDDLE HIGH GERMAN
 ʃˈis̻s̻ > ʃˈiss	/s̻/ merged with /s/
-ʃˈiss		Final form
+STAGE 4: SWISS GERMAN
+ʃˈiss > ʒ̊ˈiss	All initial fricatives become lenis
+ʒ̊ˈiss > ʒ̊ˈisː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ˈisː		Final form
 
 "shoe": /skˈɔːxɑz/ <skōhaz>
-	>Swiss German: */ʃˈuə̯χ/ - /ʃˈuə̯/ <Schue> [-0.17]
+	>Swiss German: */ʒ̊ˈuə̯χː/ - /ʒ̊ˈuə̯/ <Schue> [-0.25]
 skˈɔːxɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɔːxɑz > skˈɔːxɑ	Loss of word final /-(i)z/ suffix
@@ -1615,10 +1755,12 @@ STAGE 3: ALEMANNIC
 ʃˈuo̯x > ʃˈuə̯x	/uo̯/ reduced to /uə̯/
 STAGE 4: SWISS GERMAN
 ʃˈuə̯x > ʃˈuə̯χ	/k͡x~x/ > /χ/
-ʃˈuə̯χ		Final form
+ʃˈuə̯χ > ʒ̊ˈuə̯χ	All initial fricatives become lenis
+ʒ̊ˈuə̯χ > ʒ̊ˈuə̯χː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ˈuə̯χː		Final form
 
 "slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>Swiss German: */ʃlˈɒːɡ̊ə/ - /ʃlˈɒː/ <schlaa> [-0.38]
+	>Swiss German: */ʒ̊lˈɒːɡ̊ə/ - /ʒ̊lˈɒː/ <schlaa> [-0.33]
 slˈɑxɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1634,29 +1776,12 @@ STAGE 5: UPPER GERMAN
 ʃlˈɑːɡən > ʃlˈɒːɡən	/ɑ/ > /ɒ/
 ʃlˈɒːɡən > ʃlˈɒːɡ̊ən	Loss of voicing distinction on stops
 STAGE 6: SWISS GERMAN
-ʃlˈɒːɡ̊ən > ʃlˈɒːɡ̊ə	Loss of /-n/ on verbal infinitives
-ʃlˈɒːɡ̊ə		Final form
-
-"sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Swiss German: */ʃlˈɒːffə/ - /ʃlˈɒːfə/ <schlaafe> [-0.12]
-slˈɛːpɑnɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ > /ɑː/
-STAGE 2: WEST GERMANIC
-slˈɑːpɑnɑ̃ > slˈɑːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD HIGH GERMAN
-slˈɑːpɑn > slˈɑːffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-slˈɑːffɑn > ʃlˈɑːffɑn	/s/ > /ʃ/ before another consonant
-STAGE 4: MIDDLE HIGH GERMAN
-ʃlˈɑːffɑn > ʃlˈɑːffən	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-ʃlˈɑːffən > ʃlˈɒːffən	/ɑ/ > /ɒ/
-STAGE 6: SWISS GERMAN
-ʃlˈɒːffən > ʃlˈɒːffə	Loss of /-n/ on verbal infinitives
-ʃlˈɒːffə		Final form
+ʃlˈɒːɡ̊ən > ʒ̊lˈɒːɡ̊ən	All initial fricatives become lenis
+ʒ̊lˈɒːɡ̊ən > ʒ̊lˈɒːɡ̊ə	Loss of /-n/ on verbal infinitives
+ʒ̊lˈɒːɡ̊ə		Final form
 
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Swiss German: */sˈyə̯χə/ - /sˈuə̯χə/ <sueche> [-0.14]
+	>Swiss German: */z̥ˈyə̯χːə/ - /z̥ˈuə̯χːə/ <sueche> [-0.11]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1673,11 +1798,13 @@ STAGE 4: UPPER GERMAN
 zˈyə̯xxən > sˈyə̯xxən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
 sˈyə̯xxən > sˈyə̯χən	/k͡x~x/ > /χ/
-sˈyə̯χən > sˈyə̯χə	Loss of /-n/ on verbal infinitives
-sˈyə̯χə		Final form
+sˈyə̯χən > z̥ˈyə̯χən	All initial fricatives become lenis
+z̥ˈyə̯χən > z̥ˈyə̯χːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+z̥ˈyə̯χːən > z̥ˈyə̯χːə	Loss of /-n/ on verbal infinitives
+z̥ˈyə̯χːə		Final form
 
 "stone": /stˈɑi̯nɑz/ <stainaz>
-	>Swiss German: */ʃtˈæi̯n/ - /ʃtˈæi̯/ <Schtäi> [-0.14]
+	>Swiss German: */ʒ̊tːˈæi̯n/ - /ʒ̊tːˈæi̯/ <Schtäi> [-0.11]
 stˈɑi̯nɑz		Etymon
 STAGE 1: WEST GERMANIC
 stˈɑi̯nɑz > stˈɑi̯nɑ	Loss of word final /-(i)z/ suffix
@@ -1686,11 +1813,13 @@ STAGE 2: OLD HIGH GERMAN
 stˈɑi̯n > stˈei̯n	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 stˈei̯n > ʃtˈei̯n	/s/ > /ʃ/ before another consonant
 STAGE 3: SWISS GERMAN
-ʃtˈei̯n > ʃtˈæi̯n	/ei̯/ > /æi̯/
-ʃtˈæi̯n		Final form
+ʃtˈei̯n > ʒ̊tˈei̯n	All initial fricatives become lenis
+ʒ̊tˈei̯n > ʒ̊tːˈei̯n	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊tːˈei̯n > ʒ̊tːˈæi̯n	/ei̯/ > /æi̯/
+ʒ̊tːˈæi̯n		Final form
 
 "storm": /stˈurmɑz/ <sturmaz>
-	>Swiss German: */ʃtˈorm/ - /ʃtˈurm/ <Schturm> [-0.17]
+	>Swiss German: */ʒ̊tːˈorm/ - /ʒ̊tːˈurm/ <Schturm> [-0.12]
 stˈurmɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1699,10 +1828,13 @@ stˈormɑz > stˈormɑ	Loss of word final /-(i)z/ suffix
 stˈormɑ > stˈorm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD HIGH GERMAN
 stˈorm > ʃtˈorm	/s/ > /ʃ/ before another consonant
-ʃtˈorm		Final form
+STAGE 4: SWISS GERMAN
+ʃtˈorm > ʒ̊tˈorm	All initial fricatives become lenis
+ʒ̊tˈorm > ʒ̊tːˈorm	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊tːˈorm		Final form
 
 "summer": /sˈumɑrɑz/ <sumaraz>
-	>Swiss German: */sˈoːmər/ - /sˈummər/ <Summer> [-0.29]
+	>Swiss German: */z̥ˈoːmər/ - /z̥ˈumər/ <Summer> [-0.25]
 sˈumɑrɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈumɑrɑz > sˈomɑrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1716,10 +1848,12 @@ STAGE 4: EARLY NEW HIGH GERMAN
 zˈomər > zˈoːmər	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 5: UPPER GERMAN
 zˈoːmər > sˈoːmər	Loss of voicing distinction on stops
-sˈoːmər		Final form
+STAGE 6: SWISS GERMAN
+sˈoːmər > z̥ˈoːmər	All initial fricatives become lenis
+z̥ˈoːmər		Final form
 
 "son": /sˈunuz/ <sunuz>
-	>Swiss German: */sˈuːn/ - /sˈoːn/ <Soon> [-0.2]
+	>Swiss German: */z̥ˈuːn/ - /z̥ˈoːn/ <Soon> [-0.17]
 sˈunuz		Etymon
 STAGE 1: WEST GERMANIC
 sˈunuz > sˈunu	Loss of word final /-(i)z/ suffix
@@ -1731,10 +1865,12 @@ zˈunə > zˈuːnə	Stressed short vowels lengthen in open syllables or when fol
 STAGE 4: UPPER GERMAN
 zˈuːnə > sˈuːnə	Loss of voicing distinction on stops
 sˈuːnə > sˈuːn	Loss of final schwa
-sˈuːn		Final form
+STAGE 5: SWISS GERMAN
+sˈuːn > z̥ˈuːn	All initial fricatives become lenis
+z̥ˈuːn		Final form
 
 "sweat": /swˈɑi̯tɑz/ <swaitaz>
-	>Swiss German: */ʃʋˈøi̯ss/ - /ʃʋˈæi̯ss/ <Schwäiss> [-0.12]
+	>Swiss German: */ʒ̊ʋˈøi̯sː/ - /ʒ̊ʋˈæi̯sː/ <Schwäiss> [-0.11]
 swˈɑi̯tɑz		Etymon
 STAGE 1: WEST GERMANIC
 swˈɑi̯tɑz > swˈɑi̯tɑ	Loss of word final /-(i)z/ suffix
@@ -1749,10 +1885,12 @@ STAGE 4: UPPER GERMAN
 ʃwˈei̯ss > ʃʋˈei̯ss	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
 ʃʋˈei̯ss > ʃʋˈøi̯ss	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
-ʃʋˈøi̯ss		Final form
+ʃʋˈøi̯ss > ʒ̊ʋˈøi̯ss	All initial fricatives become lenis
+ʒ̊ʋˈøi̯ss > ʒ̊ʋˈøi̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ʋˈøi̯sː		Final form
 
 "sister": /swˈestɛːr/ <swestēr>
-	>Swiss German: */ʃʋˈøstər/ - /ʃʋˈøʃtər/ <Schwöschter> [-0.12]
+	>Swiss German: */ʒ̊ʋˈøsːtːər/ - /ʒ̊ʋˈøʃːtːər/ <Schwöschter> [-0.09]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
@@ -1764,10 +1902,12 @@ STAGE 4: UPPER GERMAN
 ʃwˈestər > ʃʋˈestər	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
 ʃʋˈestər > ʃʋˈøstər	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
-ʃʋˈøstər		Final form
+ʃʋˈøstər > ʒ̊ʋˈøstər	All initial fricatives become lenis
+ʒ̊ʋˈøstər > ʒ̊ʋˈøsːtːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ʋˈøsːtːər		Final form
 
 "token": /tˈɑi̯knɑ̃/ <taikną>
-	>Swiss German: */ʦˈæi̯χən/ - /ʦˈæi̯χə/ <Zäiche> [-0.12]
+	>Swiss German: */ʦˈæi̯χːən/ - /ʦˈæi̯χːə/ <Zäiche> [-0.11]
 tˈɑi̯knɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1780,8 +1920,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 ʦˈei̯xxən > ʦˈei̯χən	/k͡x~x/ > /χ/
-ʦˈei̯χən > ʦˈæi̯χən	/ei̯/ > /æi̯/
-ʦˈæi̯χən		Final form
+ʦˈei̯χən > ʦˈei̯χːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʦˈei̯χːən > ʦˈæi̯χːən	/ei̯/ > /æi̯/
+ʦˈæi̯χːən		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
 	>Swiss German: */ʦˈɒnd̥/ - /ʦˈɒŋ/ <Zang> [-0.5]
@@ -1826,7 +1967,7 @@ STAGE 5: UPPER GERMAN
 ʦˈuŋɡ̊		Final form
 
 "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>Swiss German: */ʦʋəssˈiːɡ̊əʋ/ - /ʦʋˈenʦiɡ̊/ <zwenzig> [-0.58]
+	>Swiss German: */ʦʋəsːˈiːɡ̊əʋ/ - /ʦʋˈenʦiɡ̊/ <zwenzig> [-0.58]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -1844,10 +1985,12 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 5: UPPER GERMAN
 ʦwəssˈiːɡ̊əwə > ʦʋəssˈiːɡ̊əʋə	/w/ > /ʋ/
 ʦʋəssˈiːɡ̊əʋə > ʦʋəssˈiːɡ̊əʋ	Loss of final schwa
-ʦʋəssˈiːɡ̊əʋ		Final form
+STAGE 6: SWISS GERMAN
+ʦʋəssˈiːɡ̊əʋ > ʦʋəsːˈiːɡ̊əʋ	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʦʋəsːˈiːɡ̊əʋ		Final form
 
 "oven": /ˈuɸnɑz/ <ufnaz>
-	>Swiss German: */ˈoːfn̩/ - /ˈoːfə/ <Ofe> [-0.33]
+	>Swiss German: */ˈoːfːn̩/ - /ˈoːfːə/ <Ofe> [-0.29]
 ˈuɸnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuɸnɑz > ˈoɸnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1858,40 +2001,37 @@ STAGE 2: WEST GERMANIC
 STAGE 3: EARLY NEW HIGH GERMAN
 ˈofn > ˈofn̩	Syllabification of nasals and /l/
 ˈofn̩ > ˈoːfn̩	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-ˈoːfn̩		Final form
+STAGE 4: SWISS GERMAN
+ˈoːfn̩ > ˈoːfːn̩	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈoːfːn̩		Final form
 
 "under": /ˈunder/ <under>
-	>Swiss German: */ˈuntər/ - /ˈund̥ər/ <under> [-0.29]
+	>Swiss German: */ˈuntːər/ - /ˈund̥ər/ <under> [-0.29]
 ˈunder		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈunder > ˈunter	High German consonant shift: /d/ > /t(t)/
 STAGE 2: MIDDLE HIGH GERMAN
 ˈunter > ˈuntər	Unstressed vowels reduce to schwa
-ˈuntər		Final form
+STAGE 3: SWISS GERMAN
+ˈuntər > ˈuntːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈuntːər		Final form
 
 "us": /ˈuns/ <uns>
-	>Swiss German: */ˈuns/ - /ˈøi̯s/ <öis> [-0.6]
+	>Swiss German: */ˈunsː/ - /ˈøi̯z̥/ <öis> [-0.83]
 ˈuns		Etymon
-ˈuns		Final form
+STAGE 1: SWISS GERMAN
+ˈuns > ˈunsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈunsː		Final form
 
 "up": /ˈupp/ <upp>
-	>Swiss German: */ˈup͡f/ - /ˈuf/ <uf> [-0.4]
+	>Swiss German: */ˈup͡f/ - /ˈufː/ <uf> [-0.6]
 ˈupp		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈupp > ˈup͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ˈup͡f		Final form
 
-"out": /ˈuːt/ <ūt>
-	>Swiss German: */ˈuːss/ - /ˈuːs/ <us> [-0.2]
-ˈuːt		Etymon
-STAGE 1: OLD HIGH GERMAN
-ˈuːt > ˈuːs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 2: MIDDLE HIGH GERMAN
-ˈuːs̻s̻ > ˈuːss	/s̻/ merged with /s/
-ˈuːss		Final form
-
 "weather": /wˈeðrɑ̃/ <wedrą>
-	>Swiss German: */ʋˈøttər/ - /ʋˈættər/ <Wätter> [-0.14]
+	>Swiss German: */ʋˈøtːər/ - /ʋˈætːər/ <Wätter> [-0.14]
 wˈeðrɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈeðrɑ̃ > wˈeðr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1905,7 +2045,8 @@ STAGE 4: UPPER GERMAN
 wˈettər > ʋˈettər	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
 ʋˈettər > ʋˈøttər	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
-ʋˈøttər		Final form
+ʋˈøttər > ʋˈøtːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈøtːər		Final form
 
 "way": /wˈeɣɑz/ <wegaz>
 	>Swiss German: */ʋˈeːɡ̊/ - /ʋˈæɡ̊/ <Wäg> [-0.33]
@@ -1923,7 +2064,7 @@ wˈeːɡ̊ > ʋˈeːɡ̊	/w/ > /ʋ/
 ʋˈeːɡ̊		Final form
 
 "weapon": /wˈɛːpnɑ̃/ <wēpną>
-	>Swiss German: */ʋˈɒːffən/ - /ʋˈɒːffə/ <Waaffe> [-0.12]
+	>Swiss German: */ʋˈɒːfːən/ - /ʋˈɒːfːə/ <Waaffe> [-0.12]
 wˈɛːpnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
@@ -1937,10 +2078,12 @@ wˈɑːffan > wˈɑːffən	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 wˈɑːffən > ʋˈɑːffən	/w/ > /ʋ/
 ʋˈɑːffən > ʋˈɒːffən	/ɑ/ > /ɒ/
-ʋˈɒːffən		Final form
+STAGE 6: SWISS GERMAN
+ʋˈɒːffən > ʋˈɒːfːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈɒːfːən		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
-	>Swiss German: */ʋˈyχ/ - /ʋˈuχə/ <Wuch> [-0.4]
+	>Swiss German: */ʋˈyχː/ - /ʋˈuχːə/ <Wuch> [-0.33]
 wˈikɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈikɔ̃ː > wˈikɔ̃	Long vowels are shortened in unstressed syllables
@@ -1956,7 +2099,8 @@ wˈixxə > ʋˈixxə	/w/ > /ʋ/
 STAGE 6: SWISS GERMAN
 ʋˈixx > ʋˈyxx	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
 ʋˈyxx > ʋˈyχ	/k͡x~x/ > /χ/
-ʋˈyχ		Final form
+ʋˈyχ > ʋˈyχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈyχː		Final form
 
 "wild": /wˈilθijɑz/ <wilþijaz>
 	>Swiss German: */ʋˈyld̥/ - /ʋˈild̥/ <wild> [-0.17]
@@ -2004,7 +2148,7 @@ STAGE 5: SWISS GERMAN
 ʋˈynd̥		Final form
 
 "winter": /wˈintruz/ <wintruz>
-	>Swiss German: */ʋˈynʦər/ - /ʋˈintər/ <Winter> [-0.29]
+	>Swiss German: */ʋˈynʦər/ - /ʋˈintːər/ <Winter> [-0.38]
 wˈintruz		Etymon
 STAGE 1: WEST GERMANIC
 wˈintruz > wˈintru	Loss of word final /-(i)z/ suffix
@@ -2029,7 +2173,7 @@ wˈiː > ʋˈiː	/w/ > /ʋ/
 ʋˈiː		Final form
 
 "wool": /wˈullɔː/ <wullō>
-	>Swiss German: */ʋˈoll/ - /ʋˈulə/ <Wule> [-0.4]
+	>Swiss German: */ʋˈol/ - /ʋˈulə/ <Wule> [-0.4]
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2041,10 +2185,12 @@ wˈollɔː > wˈollə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 wˈollə > ʋˈollə	/w/ > /ʋ/
 ʋˈollə > ʋˈoll	Loss of final schwa
-ʋˈoll		Final form
+STAGE 5: SWISS GERMAN
+ʋˈoll > ʋˈol	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈol		Final form
 
 "word": /wˈurðɑ̃/ <wurdą>
-	>Swiss German: */ʋˈort/ - /ʋˈoːrt/ <Woort> [-0.17]
+	>Swiss German: */ʋˈortː/ - /ʋˈoːrtː/ <Woort> [-0.14]
 wˈurðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2055,7 +2201,9 @@ STAGE 3: OLD HIGH GERMAN
 wˈord > wˈort	High German consonant shift: /d/ > /t(t)/
 STAGE 4: UPPER GERMAN
 wˈort > ʋˈort	/w/ > /ʋ/
-ʋˈort		Final form
+STAGE 5: SWISS GERMAN
+ʋˈort > ʋˈortː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈortː		Final form
 
 "worm": /wˈurmiz/ <wurmiz>
 	>Swiss German: */ʋˈyrm/ - /ʋˈurm/ <Wurm> [-0.2]
@@ -2072,7 +2220,7 @@ wˈyrmə > ʋˈyrmə	/w/ > /ʋ/
 ʋˈyrm		Final form
 
 "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
-	>Swiss German: */d̥ˈɒŋχə/ - /d̥ˈɒŋkə/ <danke> [-0.14]
+	>Swiss German: */d̥ˈɒŋχːə/ - /d̥ˈɒŋkːə/ <danke> [-0.12]
 θˈɑŋkɔːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈɑŋkɔːnɑ̃ > θˈɑŋkɔnɑ̃	Long vowels are shortened in unstressed syllables
@@ -2088,11 +2236,12 @@ dˈɑŋk͡xən > dˈɒŋk͡xən	/ɑ/ > /ɒ/
 dˈɒŋk͡xən > d̥ˈɒŋk͡xən	Loss of voicing distinction on stops
 STAGE 6: SWISS GERMAN
 d̥ˈɒŋk͡xən > d̥ˈɒŋχən	/k͡x~x/ > /χ/
-d̥ˈɒŋχən > d̥ˈɒŋχə	Loss of /-n/ on verbal infinitives
-d̥ˈɒŋχə		Final form
+d̥ˈɒŋχən > d̥ˈɒŋχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈɒŋχːən > d̥ˈɒŋχːə	Loss of /-n/ on verbal infinitives
+d̥ˈɒŋχːə		Final form
 
 "thick": /θˈekuz/ <þekuz>
-	>Swiss German: */d̥ˈɪχ/ - /d̥ˈik/ <dick> [-0.4]
+	>Swiss German: */d̥ˈɪχː/ - /d̥ˈikː/ <dick> [-0.33]
 θˈekuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
@@ -2109,7 +2258,8 @@ dˈɪxxə > d̥ˈɪxxə	Loss of voicing distinction on stops
 d̥ˈɪxxə > d̥ˈɪxx	Loss of final schwa
 STAGE 5: SWISS GERMAN
 d̥ˈɪxx > d̥ˈɪχ	/k͡x~x/ > /χ/
-d̥ˈɪχ		Final form
+d̥ˈɪχ > d̥ˈɪχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈɪχː		Final form
 
 "thief": /θˈeu̯βɑz/ <þeubaz>
 	>Swiss German: */d̥ˈyːb̥/ - /d̥ˈiə̯b̥/ <Dieb> [-0.38]
@@ -2129,7 +2279,7 @@ d̥ˈio̯b̥ > d̥ˈyːb̥	/io̯/ > /yː/
 d̥ˈyːb̥		Final form
 
 "thirteen": /θrˈitexun/ <þritehun>
-	>Swiss German: */d̥rˈithən/ - /d̥rˈiːʦæ/ <driizä> [-0.44]
+	>Swiss German: */d̥rˈitːhən/ - /d̥rˈiːʦæ/ <driizä> [-0.4]
 θrˈitexun		Etymon
 STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
@@ -2140,7 +2290,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 drˈithun > drˈithən	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 drˈithən > d̥rˈithən	Loss of voicing distinction on stops
-d̥rˈithən		Final form
+STAGE 5: SWISS GERMAN
+d̥rˈithən > d̥rˈitːhən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥rˈitːhən		Final form
 
 "three": /θrˈiːz/ <þrīz>
 	>Swiss German: */d̥rˈiː/ - /d̥rˈyː/ <drüü> [-0.17]
@@ -2154,7 +2306,7 @@ drˈiː > d̥rˈiː	Loss of voicing distinction on stops
 d̥rˈiː		Final form
 
 "press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
-	>Swiss German: */d̥rˈyχə/ - /d̥rˈykkə/ <drücke> [-0.25]
+	>Swiss German: */d̥rˈyχːə/ - /d̥rˈykːə/ <drücke> [-0.12]
 θrˈukkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2170,8 +2322,9 @@ STAGE 4: UPPER GERMAN
 drˈyk͡xən > d̥rˈyk͡xən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
 d̥rˈyk͡xən > d̥rˈyχən	/k͡x~x/ > /χ/
-d̥rˈyχən > d̥rˈyχə	Loss of /-n/ on verbal infinitives
-d̥rˈyχə		Final form
+d̥rˈyχən > d̥rˈyχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥rˈyχːən > d̥rˈyχːə	Loss of /-n/ on verbal infinitives
+d̥rˈyχːə		Final form
 
 "thou": /θˈuː/ <þū>
 	>Swiss German: */d̥ˈuː/ - /d̥ˈu/ <du> [-0.2]
@@ -2183,7 +2336,7 @@ dˈuː > d̥ˈuː	Loss of voicing distinction on stops
 d̥ˈuː		Final form
 
 "thumb": /θˈuːmɔːː/ <þūmô>
-	>Swiss German: */d̥ˈuːm/ - /tˈuːmə/ <Tuume> [-0.5]
+	>Swiss German: */d̥ˈuːm/ - /tːˈuːmə/ <Tuume> [-0.43]
 θˈuːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
@@ -2196,23 +2349,8 @@ dˈuːmə > d̥ˈuːmə	Loss of voicing distinction on stops
 d̥ˈuːmə > d̥ˈuːm	Loss of final schwa
 d̥ˈuːm		Final form
 
-"thin": /θˈunniz/ <þunniz>
-	>Swiss German: */d̥ˈynn/ - /d̥ˈyn/ <dünn> [-0.17]
-θˈunniz		Etymon
-STAGE 1: WEST GERMANIC
-θˈunniz > θˈunni	Loss of word final /-z/ suffix
-STAGE 2: OLD HIGH GERMAN
-θˈunni > θˈynni	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-θˈynni > dˈynni	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-dˈynni > dˈynnə	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-dˈynnə > d̥ˈynnə	Loss of voicing distinction on stops
-d̥ˈynnə > d̥ˈynn	Loss of final schwa
-d̥ˈynn		Final form
-
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Swiss German: */d̥ˈuːsənd̥/ - /tˈuːsiɡ̊/ <tuusig> [-0.6]
+	>Swiss German: */d̥ˈuːsːənd̥/ - /tːˈuːz̥iɡ̊/ <tuusig> [-0.73]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -2226,10 +2364,12 @@ dˈuːsənt > dˈuːzənt	Initial and intervocalic /s/ > /z/
 dˈuːzənt > dˈuːzənd	/nt/ revoices to /nd/
 STAGE 4: UPPER GERMAN
 dˈuːzənd > d̥ˈuːsənd̥	Loss of voicing distinction on stops
-d̥ˈuːsənd̥		Final form
+STAGE 5: SWISS GERMAN
+d̥ˈuːsənd̥ > d̥ˈuːsːənd̥	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈuːsːənd̥		Final form
 
 "deadly": /dˈɑu̯ðɑliːkɑz/ <*daudalīkaz>
-	>Swiss German: /tˈøːd̥liχ/ <tödlich> (11 changes)
+	>Swiss German: /tːˈøːd̥liχː/ <tödlich> (13 changes)
 dˈɑu̯ðɑliːkɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈɑu̯ðɑliːkɑz > dˈɑu̯ðɑlikɑz	Long vowels are shortened in unstressed syllables
@@ -2248,39 +2388,22 @@ STAGE 5: UPPER GERMAN
 tˈøːdlixx > tˈøːd̥lixx	Loss of voicing distinction on stops
 STAGE 6: SWISS GERMAN
 tˈøːd̥lixx > tˈøːd̥liχ	/k͡x~x/ > /χ/
-tˈøːd̥liχ		Final form
-
-"cheese": /kˈɑːsiː/ <*kāsī>
-	>Swiss German: /χˈæːs/ <Chääs> (9 changes)
-kˈɑːsiː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-kˈɑːsi > kˈɛːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-kˈɛːsi > k͡xˈɛːsi	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
-STAGE 3: MIDDLE HIGH GERMAN
-k͡xˈɛːsi > k͡xˈɛːsə	Unstressed vowels reduce to schwa
-k͡xˈɛːsə > k͡xˈɛːzə	Initial and intervocalic /s/ > /z/
-STAGE 4: UPPER GERMAN
-k͡xˈɛːzə > k͡xˈɛːsə	Loss of voicing distinction on stops
-k͡xˈɛːsə > k͡xˈɛːs	Loss of final schwa
-STAGE 5: SWISS GERMAN
-k͡xˈɛːs > χˈɛːs	/k͡x~x/ > /χ/
-χˈɛːs > χˈæːs	/ɛ/ > /æ/
-χˈæːs		Final form
+tˈøːd̥liχ > tːˈøːd̥liχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈøːd̥liχː		Final form
 
 "plight": /plˈixti/ <*plihti>
-	>Swiss German: /p͡flˈiχt/ <Pflicht> (3 changes)
+	>Swiss German: /p͡flˈiχːtː/ <Pflicht> (5 changes)
 plˈixti		Etymon
 STAGE 1: OLD HIGH GERMAN
 plˈixti > plˈixt	Loss of /-u, -i/ suffixes
 plˈixt > p͡flˈixt	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 2: SWISS GERMAN
 p͡flˈixt > p͡flˈiχt	/k͡x~x/ > /χ/
-p͡flˈiχt		Final form
+p͡flˈiχt > p͡flˈiχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+p͡flˈiχːtː		Final form
 
 "eight": /ˈɑxtɔːu̯/ <ahtōu>
-	>Swiss German: /ˈɒχt/ <acht> (6 changes)
+	>Swiss German: /ˈɒχːtː/ <acht> (8 changes)
 ˈɑxtɔːu̯		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔu̯	Long vowels are shortened in unstressed syllables
@@ -2292,10 +2415,11 @@ STAGE 3: UPPER GERMAN
 ˈɒxtə > ˈɒxt	Loss of final schwa
 STAGE 4: SWISS GERMAN
 ˈɒxt > ˈɒχt	/k͡x~x/ > /χ/
-ˈɒχt		Final form
+ˈɒχt > ˈɒχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɒχːtː		Final form
 
 "old": /ˈɑldɑz/ <aldaz>
-	>Swiss German: /ˈɒlt/ <alt> (4 changes)
+	>Swiss German: /ˈɒltː/ <alt> (5 changes)
 ˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑldɑz > ˈɑldɑ	Loss of word final /-z/ suffix
@@ -2304,17 +2428,21 @@ STAGE 2: OLD HIGH GERMAN
 ˈɑld > ˈɑlt	High German consonant shift: /d/ > /t(t)/
 STAGE 3: UPPER GERMAN
 ˈɑlt > ˈɒlt	/ɑ/ > /ɒ/
-ˈɒlt		Final form
+STAGE 4: SWISS GERMAN
+ˈɒlt > ˈɒltː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɒltː		Final form
 
 "all": /ˈɑllɑz/ <allaz>
-	>Swiss German: /ˈɒll/ <all> (3 changes)
+	>Swiss German: /ˈɒl/ <all> (4 changes)
 ˈɑllɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑllɑz > ˈɑllɑ	Loss of word final /-z/ suffix
 ˈɑllɑ > ˈɑll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: UPPER GERMAN
 ˈɑll > ˈɒll	/ɑ/ > /ɒ/
-ˈɒll		Final form
+STAGE 3: SWISS GERMAN
+ˈɒll > ˈɒl	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɒl		Final form
 
 "other": /ˈɑnθerɑz/ <anþeraz>
 	>Swiss German: /ˈɒnd̥ər/ <ander> (6 changes)
@@ -2332,7 +2460,7 @@ STAGE 4: UPPER GERMAN
 ˈɒnd̥ər		Final form
 
 "ape": /ˈɑpɔːː/ <apô>
-	>Swiss German: /ˈɒff/ <Aff> (5 changes)
+	>Swiss German: /ˈɒfː/ <Aff> (7 changes)
 ˈɑpɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑpɔːː > ˈɑpɔː	Long vowels are shortened in unstressed syllables
@@ -2343,7 +2471,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ˈɑffə > ˈɒffə	/ɑ/ > /ɒ/
 ˈɒffə > ˈɒff	Loss of final schwa
-ˈɒff		Final form
+STAGE 5: SWISS GERMAN
+ˈɒff > ˈɒfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈɒfː		Final form
 
 "eye": /ˈɑu̯ɣɔːː/ <augô>
 	>Swiss German: /ˈau̯ɡ̊/ <Aug> (7 changes)
@@ -2406,7 +2536,7 @@ b̥ˈɛrɡ̊ > b̥ˈærɡ̊	/ɛ/ > /æ/
 b̥ˈærɡ̊		Final form
 
 "bid": /bˈeu̯ðɑnɑ̃/ <beudaną>
-	>Swiss German: /b̥ˈyːtə/ <büüte> (8 changes)
+	>Swiss German: /b̥ˈyːtːə/ <büüte> (9 changes)
 bˈeu̯ðɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈeu̯ðɑnɑ̃ > bˈeu̯ðɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2419,11 +2549,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 b̥ˈio̯tɑn > b̥ˈio̯tən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 b̥ˈio̯tən > b̥ˈyːtən	/io̯/ > /yː/
-b̥ˈyːtən > b̥ˈyːtə	Loss of /-n/ on verbal infinitives
-b̥ˈyːtə		Final form
+b̥ˈyːtən > b̥ˈyːtːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥ˈyːtːən > b̥ˈyːtːə	Loss of /-n/ on verbal infinitives
+b̥ˈyːtːə		Final form
 
 "request": /bˈiðjɑnɑ̃/ <bidjaną>
-	>Swiss German: /b̥ˈittə/ <bitte> (8 changes)
+	>Swiss German: /b̥ˈitːə/ <bitte> (10 changes)
 bˈiðjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2436,8 +2567,9 @@ bˈittɑn > b̥ˈittɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 b̥ˈittɑn > b̥ˈittən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
-b̥ˈittən > b̥ˈittə	Loss of /-n/ on verbal infinitives
-b̥ˈittə		Final form
+b̥ˈittən > b̥ˈitːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥ˈitːən > b̥ˈitːə	Loss of /-n/ on verbal infinitives
+b̥ˈitːə		Final form
 
 "bind": /bˈindɑnɑ̃/ <bindaną>
 	>Swiss German: /b̥ˈind̥ə/ <binde> (7 changes)
@@ -2457,7 +2589,7 @@ b̥ˈind̥ən > b̥ˈind̥ə	Loss of /-n/ on verbal infinitives
 b̥ˈind̥ə		Final form
 
 "bite": /bˈiːtɑnɑ̃/ <bītaną>
-	>Swiss German: /b̥ˈiːssə/ <biisse> (6 changes)
+	>Swiss German: /b̥ˈiːsːə/ <biisse> (8 changes)
 bˈiːtɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2468,11 +2600,27 @@ STAGE 3: MIDDLE HIGH GERMAN
 b̥ˈiːs̻s̻ɑn > b̥ˈiːs̻s̻ən	Unstressed vowels reduce to schwa
 b̥ˈiːs̻s̻ən > b̥ˈiːssən	/s̻/ merged with /s/
 STAGE 4: SWISS GERMAN
-b̥ˈiːssən > b̥ˈiːssə	Loss of /-n/ on verbal infinitives
-b̥ˈiːssə		Final form
+b̥ˈiːssən > b̥ˈiːsːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥ˈiːsːən > b̥ˈiːsːə	Loss of /-n/ on verbal infinitives
+b̥ˈiːsːə		Final form
+
+"leaf": /blˈɑðɑ̃/ <bladą>
+	>Swiss German: /b̥lˈɒtː/ <Blatt> (7 changes)
+blˈɑðɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+blˈɑð > blˈɑd	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+blˈɑd > blˈɑtt	High German consonant shift: /d/ > /t(t)/
+blˈɑtt > b̥lˈɑtt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: UPPER GERMAN
+b̥lˈɑtt > b̥lˈɒtt	/ɑ/ > /ɒ/
+STAGE 4: SWISS GERMAN
+b̥lˈɒtt > b̥lˈɒtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥lˈɒtː		Final form
 
 "blood": /blˈɔːθɑ̃/ <blōþą>
-	>Swiss German: /b̥lˈuə̯t/ <Bluet> (7 changes)
+	>Swiss German: /b̥lˈuə̯tː/ <Bluet> (8 changes)
 blˈɔːθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɔːθɑ̃ > blˈɔːðɑ̃	Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
@@ -2484,10 +2632,12 @@ blˈuo̯d > blˈuo̯t	High German consonant shift: /d/ > /t(t)/
 blˈuo̯t > b̥lˈuo̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: ALEMANNIC
 b̥lˈuo̯t > b̥lˈuə̯t	/uo̯/ reduced to /uə̯/
-b̥lˈuə̯t		Final form
+STAGE 4: SWISS GERMAN
+b̥lˈuə̯t > b̥lˈuə̯tː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥lˈuə̯tː		Final form
 
 "bleed": /blˈɔːθijɑnɑ̃/ <blōþijaną>
-	>Swiss German: /b̥lˈyə̯tə/ <blüete> (11 changes)
+	>Swiss German: /b̥lˈyə̯tːə/ <blüete> (12 changes)
 blˈɔːθijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɔːθijɑnɑ̃ > blˈɔːðijɑnɑ̃	Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
@@ -2503,11 +2653,12 @@ blˈyə̯tɑn > b̥lˈyə̯tɑn	Upper High German consonant shift: /b, ɡ/ > /b�
 STAGE 3: MIDDLE HIGH GERMAN
 b̥lˈyə̯tɑn > b̥lˈyə̯tən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
-b̥lˈyə̯tən > b̥lˈyə̯tə	Loss of /-n/ on verbal infinitives
-b̥lˈyə̯tə		Final form
+b̥lˈyə̯tən > b̥lˈyə̯tːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥lˈyə̯tːən > b̥lˈyə̯tːə	Loss of /-n/ on verbal infinitives
+b̥lˈyə̯tːə		Final form
 
 "book": /bˈɔːks/ <bōks>
-	>Swiss German: /b̥ˈuə̯χ/ <Buech> (6 changes)
+	>Swiss German: /b̥ˈuə̯χː/ <Buech> (7 changes)
 bˈɔːks		Etymon
 STAGE 1: WEST GERMANIC
 bˈɔːks > bˈɔːk	Loss of word final /-(i)z/ suffix
@@ -2519,10 +2670,11 @@ STAGE 3: ALEMANNIC
 b̥ˈuo̯xx > b̥ˈuə̯xx	/uo̯/ reduced to /uə̯/
 STAGE 4: SWISS GERMAN
 b̥ˈuə̯xx > b̥ˈuə̯χ	/k͡x~x/ > /χ/
-b̥ˈuə̯χ		Final form
+b̥ˈuə̯χ > b̥ˈuə̯χː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥ˈuə̯χː		Final form
 
 "bread": /brˈɑu̯ðɑ̃/ <braudą>
-	>Swiss German: /b̥rˈoːt/ <Brot> (5 changes)
+	>Swiss German: /b̥rˈoːtː/ <Brot> (6 changes)
 brˈɑu̯ðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2531,20 +2683,24 @@ STAGE 2: OLD HIGH GERMAN
 brˈɑu̯d > brˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 brˈoːd > brˈoːt	High German consonant shift: /d/ > /t(t)/
 brˈoːt > b̥rˈoːt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-b̥rˈoːt		Final form
+STAGE 3: SWISS GERMAN
+b̥rˈoːt > b̥rˈoːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥rˈoːtː		Final form
 
 "breast": /brˈusts/ <brusts>
-	>Swiss German: /b̥rˈuʃt/ <Bruscht> (3 changes)
+	>Swiss German: /b̥rˈuʃːtː/ <Bruscht> (5 changes)
 brˈusts		Etymon
 STAGE 1: WEST GERMANIC
 brˈusts > brˈust	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD HIGH GERMAN
 brˈust > b̥rˈust	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 b̥rˈust > b̥rˈuʃt	/s/ > /ʃ/ before another consonant
-b̥rˈuʃt		Final form
+STAGE 3: SWISS GERMAN
+b̥rˈuʃt > b̥rˈuʃːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+b̥rˈuʃːtː		Final form
 
 "day": /dˈɑɣɑz/ <dagaz>
-	>Swiss German: /tˈɒːɡ̊/ <Taag> (7 changes)
+	>Swiss German: /tːˈɒːɡ̊/ <Taag> (8 changes)
 dˈɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-(i)z/ suffix
@@ -2557,10 +2713,12 @@ STAGE 3: EARLY NEW HIGH GERMAN
 tˈɑɡ̊ > tˈɑːɡ̊	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: UPPER GERMAN
 tˈɑːɡ̊ > tˈɒːɡ̊	/ɑ/ > /ɒ/
-tˈɒːɡ̊		Final form
+STAGE 5: SWISS GERMAN
+tˈɒːɡ̊ > tːˈɒːɡ̊	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈɒːɡ̊		Final form
 
 "dough": /dˈɑi̯ɣɑz/ <daigaz>
-	>Swiss German: /tˈæi̯ɡ̊/ <Täigg> (7 changes)
+	>Swiss German: /tːˈæi̯ɡ̊/ <Täigg> (8 changes)
 dˈɑi̯ɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑi̯ɣɑz > dˈɑi̯ɣɑ	Loss of word final /-(i)z/ suffix
@@ -2571,11 +2729,12 @@ dˈei̯ɣ > dˈei̯ɡ	/β, ɣ/ > /b, ɡ/ in all positions
 dˈei̯ɡ > tˈei̯ɡ	High German consonant shift: /d/ > /t(t)/
 tˈei̯ɡ > tˈei̯ɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: SWISS GERMAN
-tˈei̯ɡ̊ > tˈæi̯ɡ̊	/ei̯/ > /æi̯/
-tˈæi̯ɡ̊		Final form
+tˈei̯ɡ̊ > tːˈei̯ɡ̊	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈei̯ɡ̊ > tːˈæi̯ɡ̊	/ei̯/ > /æi̯/
+tːˈæi̯ɡ̊		Final form
 
 "death": /dˈɑu̯θuz/ <dauþuz>
-	>Swiss German: /tˈoːd̥/ <Tood> (6 changes)
+	>Swiss German: /tːˈoːd̥/ <Tood> (7 changes)
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
@@ -2586,10 +2745,27 @@ dˈoːθ > tˈoːθ	High German consonant shift: /d/ > /t(t)/
 tˈoːθ > tˈoːd	/θ/ > /d/
 STAGE 3: UPPER GERMAN
 tˈoːd > tˈoːd̥	Loss of voicing distinction on stops
-tˈoːd̥		Final form
+STAGE 4: SWISS GERMAN
+tˈoːd̥ > tːˈoːd̥	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈoːd̥		Final form
+
+"deep": /dˈeu̯pɑz/ <deupaz>
+	>Swiss German: /tːˈyːfː/ <tüüf> (9 changes)
+dˈeu̯pɑz		Etymon
+STAGE 1: WEST GERMANIC
+dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
+dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+dˈeu̯p > dˈio̯p	/eu̯~ew/ > /io̯/ when not umlauted
+dˈio̯p > dˈio̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈio̯ff > tˈio̯ff	High German consonant shift: /d/ > /t(t)/
+STAGE 3: SWISS GERMAN
+tˈio̯ff > tˈyːff	/io̯/ > /yː/
+tˈyːff > tːˈyːfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈyːfː		Final form
 
 "expensive": /dˈiu̯rijɑz/ <diurijaz>
-	>Swiss German: /tˈyːr/ <tüür> (7 changes)
+	>Swiss German: /tːˈyːr/ <tüür> (8 changes)
 dˈiu̯rijɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈiu̯rijɑz > dˈiu̯rijɑ	Loss of word final /-z/ suffix
@@ -2601,10 +2777,12 @@ STAGE 3: MIDDLE HIGH GERMAN
 tˈiu̯riː > tˈyːriː	/iu̯/ > /yː/
 tˈyːriː > tˈyːrə	Unstressed vowels reduce to schwa
 tˈyːrə > tˈyːr	Word-final /ə/ drops after /r/
-tˈyːr		Final form
+STAGE 4: SWISS GERMAN
+tˈyːr > tːˈyːr	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈyːr		Final form
 
 "dream": /drˈɑu̯mɑz/ <draumaz>
-	>Swiss German: /trˈau̯m/ <Traum> (5 changes)
+	>Swiss German: /tːrˈau̯m/ <Traum> (6 changes)
 drˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
 drˈɑu̯mɑz > drˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
@@ -2614,10 +2792,12 @@ drˈɑu̯m > drˈou̯m	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 drˈou̯m > trˈou̯m	High German consonant shift: /d/ > /t(t)/
 STAGE 3: ALEMANNIC
 trˈou̯m > trˈau̯m	/ou̯/ > /au̯/
-trˈau̯m		Final form
+STAGE 4: SWISS GERMAN
+trˈau̯m > tːrˈau̯m	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːrˈau̯m		Final form
 
 "drive": /drˈiːβɑnɑ̃/ <drībaną>
-	>Swiss German: /trˈiːb̥ə/ <triibe> (6 changes)
+	>Swiss German: /tːrˈiːb̥ə/ <triibe> (7 changes)
 drˈiːβɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiːβɑnɑ̃ > drˈiːβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2628,11 +2808,12 @@ trˈiːbɑn > trˈiːb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, �
 STAGE 3: MIDDLE HIGH GERMAN
 trˈiːb̥ɑn > trˈiːb̥ən	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
-trˈiːb̥ən > trˈiːb̥ə	Loss of /-n/ on verbal infinitives
-trˈiːb̥ə		Final form
+trˈiːb̥ən > tːrˈiːb̥ən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːrˈiːb̥ən > tːrˈiːb̥ə	Loss of /-n/ on verbal infinitives
+tːrˈiːb̥ə		Final form
 
 "dove": /dˈuːβɔ̃ː/ <dūbǭ>
-	>Swiss German: /tˈuːb̥/ <Tuub> (7 changes)
+	>Swiss German: /tːˈuːb̥/ <Tuub> (8 changes)
 dˈuːβɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
@@ -2646,10 +2827,12 @@ STAGE 4: MIDDLE HIGH GERMAN
 tˈuːb̥ɑ > tˈuːb̥ə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 tˈuːb̥ə > tˈuːb̥	Loss of final schwa
-tˈuːb̥		Final form
+STAGE 6: SWISS GERMAN
+tˈuːb̥ > tːˈuːb̥	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈuːb̥		Final form
 
 "daughter": /dˈuxtɛːr/ <duhtēr>
-	>Swiss German: /tˈoχtər/ <Tochter> (5 changes)
+	>Swiss German: /tːˈoχːtːər/ <Tochter> (7 changes)
 dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2660,7 +2843,8 @@ STAGE 3: MIDDLE HIGH GERMAN
 tˈoxtɛr > tˈoxtər	Unstressed vowels reduce to schwa
 STAGE 4: SWISS GERMAN
 tˈoxtər > tˈoχtər	/k͡x~x/ > /χ/
-tˈoχtər		Final form
+tˈoχtər > tːˈoχːtːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+tːˈoχːtːər		Final form
 
 "eel": /ˈɛːlɑz/ <ēlaz>
 	>Swiss German: /ˈɒːl/ <Aal> (4 changes)
@@ -2675,7 +2859,7 @@ STAGE 3: UPPER GERMAN
 ˈɒːl		Final form
 
 "father": /ɸˈɑðɛːr/ <fadēr>
-	>Swiss German: /fˈɒttər/ <Fatter> (6 changes)
+	>Swiss German: /v̥ˈɒtːər/ <Fatter> (9 changes)
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -2688,10 +2872,13 @@ STAGE 4: MIDDLE HIGH GERMAN
 fˈɑttɛr > fˈɑttər	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 fˈɑttər > fˈɒttər	/ɑ/ > /ɒ/
-fˈɒttər		Final form
+STAGE 6: SWISS GERMAN
+fˈɒttər > v̥ˈɒttər	All initial fricatives become lenis
+v̥ˈɒttər > v̥ˈɒtːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈɒtːər		Final form
 
 "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Swiss German: /fˈind̥ə/ <finde> (6 changes)
+	>Swiss German: /v̥ˈind̥ə/ <finde> (7 changes)
 ɸˈinθɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2703,11 +2890,12 @@ fˈindɑn > fˈindən	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 fˈindən > fˈind̥ən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-fˈind̥ən > fˈind̥ə	Loss of /-n/ on verbal infinitives
-fˈind̥ə		Final form
+fˈind̥ən > v̥ˈind̥ən	All initial fricatives become lenis
+v̥ˈind̥ən > v̥ˈind̥ə	Loss of /-n/ on verbal infinitives
+v̥ˈind̥ə		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
-	>Swiss German: /fˈiʃ/ <Fisch> (5 changes)
+	>Swiss German: /v̥ˈiʃː/ <Fisch> (7 changes)
 ɸˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiskɑz > ɸˈiskɑ	Loss of word final /-(i)z/ suffix
@@ -2717,10 +2905,13 @@ STAGE 2: OLD HIGH GERMAN
 fˈisk > fˈiʃʃ	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 fˈiʃʃ > fˈiʃ	/ʃʃ/ > /ʃ/
-fˈiʃ		Final form
+STAGE 4: SWISS GERMAN
+fˈiʃ > v̥ˈiʃ	All initial fricatives become lenis
+v̥ˈiʃ > v̥ˈiʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈiʃː		Final form
 
 "flesh": /ɸlˈɑi̯ski/ <flaiski>
-	>Swiss German: /flˈæi̯ʃ/ <Fläisch> (5 changes)
+	>Swiss German: /v̥lˈæi̯ʃː/ <Fläisch> (7 changes)
 ɸlˈɑi̯ski		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈɑi̯ski > flˈɑi̯ski	/ɸ/ > /f/
@@ -2730,11 +2921,13 @@ flˈei̯ski > flˈei̯ʃʃ	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 flˈei̯ʃʃ > flˈei̯ʃ	/ʃʃ/ > /ʃ/
 STAGE 4: SWISS GERMAN
-flˈei̯ʃ > flˈæi̯ʃ	/ei̯/ > /æi̯/
-flˈæi̯ʃ		Final form
+flˈei̯ʃ > v̥lˈei̯ʃ	All initial fricatives become lenis
+v̥lˈei̯ʃ > v̥lˈei̯ʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥lˈei̯ʃː > v̥lˈæi̯ʃː	/ei̯/ > /æi̯/
+v̥lˈæi̯ʃː		Final form
 
 "feet": /ɸˈɔːtiz/ <fōtiz>
-	>Swiss German: /fˈyə̯ss/ <Füess> (8 changes)
+	>Swiss German: /v̥ˈyə̯sː/ <Füess> (11 changes)
 ɸˈɔːtiz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːtiz > ɸˈɔːti	Loss of word final /-(i)z/ suffix
@@ -2748,10 +2941,13 @@ fˈyə̯s̻s̻i > fˈyə̯s̻s̻ə	Unstressed vowels reduce to schwa
 fˈyə̯s̻s̻ə > fˈyə̯ssə	/s̻/ merged with /s/
 STAGE 4: UPPER GERMAN
 fˈyə̯ssə > fˈyə̯ss	Loss of final schwa
-fˈyə̯ss		Final form
+STAGE 5: SWISS GERMAN
+fˈyə̯ss > v̥ˈyə̯ss	All initial fricatives become lenis
+v̥ˈyə̯ss > v̥ˈyə̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈyə̯sː		Final form
 
 "foot": /ɸˈɔːts/ <fōts>
-	>Swiss German: /fˈuə̯ss/ <Fuess> (6 changes)
+	>Swiss German: /v̥ˈuə̯sː/ <Fuess> (9 changes)
 ɸˈɔːts		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːts > ɸˈɔːt	Loss of word final /-(i)z/ suffix
@@ -2763,10 +2959,13 @@ STAGE 3: MIDDLE HIGH GERMAN
 fˈuo̯s̻s̻ > fˈuo̯ss	/s̻/ merged with /s/
 STAGE 4: ALEMANNIC
 fˈuo̯ss > fˈuə̯ss	/uo̯/ reduced to /uə̯/
-fˈuə̯ss		Final form
+STAGE 5: SWISS GERMAN
+fˈuə̯ss > v̥ˈuə̯ss	All initial fricatives become lenis
+v̥ˈuə̯ss > v̥ˈuə̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈuə̯sː		Final form
 
 "woman": /ɸrˈɑwjɔ̃ː/ <frawjǭ>
-	>Swiss German: /frˈau̯/ <Frau> (7 changes)
+	>Swiss German: /v̥rˈau̯/ <Frau> (8 changes)
 ɸrˈɑwjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈɑwjɔ̃ː > ɸrˈɑwjɔ̃	Long vowels are shortened in unstressed syllables
@@ -2781,10 +2980,12 @@ STAGE 5: UPPER GERMAN
 frˈou̯ə > frˈou̯	Loss of final schwa
 STAGE 6: ALEMANNIC
 frˈou̯ > frˈau̯	/ou̯/ > /au̯/
-frˈau̯		Final form
+STAGE 7: SWISS GERMAN
+frˈau̯ > v̥rˈau̯	All initial fricatives become lenis
+v̥rˈau̯		Final form
 
 "follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
-	>Swiss German: /fˈolɡ̊ə/ <folge> (8 changes)
+	>Swiss German: /v̥ˈolɡ̊ə/ <folge> (9 changes)
 ɸˈulɣɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2798,11 +2999,12 @@ fˈolɡɑn > fˈolɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ�
 STAGE 4: MIDDLE HIGH GERMAN
 fˈolɡ̊ɑn > fˈolɡ̊ən	Unstressed vowels reduce to schwa
 STAGE 5: SWISS GERMAN
-fˈolɡ̊ən > fˈolɡ̊ə	Loss of /-n/ on verbal infinitives
-fˈolɡ̊ə		Final form
+fˈolɡ̊ən > v̥ˈolɡ̊ən	All initial fricatives become lenis
+v̥ˈolɡ̊ən > v̥ˈolɡ̊ə	Loss of /-n/ on verbal infinitives
+v̥ˈolɡ̊ə		Final form
 
 "full": /ɸˈullɑz/ <fullaz>
-	>Swiss German: /fˈoll/ <voll> (4 changes)
+	>Swiss German: /v̥ˈol/ <voll> (6 changes)
 ɸˈullɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2810,10 +3012,13 @@ STAGE 2: WEST GERMANIC
 ɸˈollɑz > ɸˈollɑ	Loss of word final /-z/ suffix
 ɸˈollɑ > ɸˈoll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈoll > fˈoll	/ɸ/ > /f/
-fˈoll		Final form
+STAGE 3: SWISS GERMAN
+fˈoll > v̥ˈoll	All initial fricatives become lenis
+v̥ˈoll > v̥ˈol	Fortis-lenis distinction surfaces as geminate-singleton distinction
+v̥ˈol		Final form
 
 "ghost": /ɣˈɑi̯stɑz/ <gaistaz>
-	>Swiss German: /ɡ̊ˈæi̯ʃt/ <Gäischt> (7 changes)
+	>Swiss German: /ɡ̊ˈæi̯ʃːtː/ <Gäischt> (9 changes)
 ɣˈɑi̯stɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑi̯stɑz > ɣˈɑi̯stɑ	Loss of word final /-(i)z/ suffix
@@ -2824,11 +3029,12 @@ STAGE 2: OLD HIGH GERMAN
 ɡˈei̯st > ɡ̊ˈei̯st	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 ɡ̊ˈei̯st > ɡ̊ˈei̯ʃt	/s/ > /ʃ/ before another consonant
 STAGE 3: SWISS GERMAN
-ɡ̊ˈei̯ʃt > ɡ̊ˈæi̯ʃt	/ei̯/ > /æi̯/
-ɡ̊ˈæi̯ʃt		Final form
+ɡ̊ˈei̯ʃt > ɡ̊ˈei̯ʃːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈei̯ʃːtː > ɡ̊ˈæi̯ʃːtː	/ei̯/ > /æi̯/
+ɡ̊ˈæi̯ʃːtː		Final form
 
 "goat": /ɣˈɑi̯ts/ <gaits>
-	>Swiss German: /ɡ̊ˈæi̯ss/ <Gäiss> (7 changes)
+	>Swiss German: /ɡ̊ˈæi̯sː/ <Gäiss> (9 changes)
 ɣˈɑi̯ts		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑi̯ts > ɣˈɑi̯t	Loss of word final /-(i)z/ suffix
@@ -2840,8 +3046,9 @@ STAGE 2: OLD HIGH GERMAN
 STAGE 3: MIDDLE HIGH GERMAN
 ɡ̊ˈei̯s̻s̻ > ɡ̊ˈei̯ss	/s̻/ merged with /s/
 STAGE 4: SWISS GERMAN
-ɡ̊ˈei̯ss > ɡ̊ˈæi̯ss	/ei̯/ > /æi̯/
-ɡ̊ˈæi̯ss		Final form
+ɡ̊ˈei̯ss > ɡ̊ˈei̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈei̯sː > ɡ̊ˈæi̯sː	/ei̯/ > /æi̯/
+ɡ̊ˈæi̯sː		Final form
 
 "go": /ɣˈɑːnɑ̃/ <gāną>
 	>Swiss German: /ɡ̊ˈɒː/ <gaa> (5 changes)
@@ -2857,18 +3064,8 @@ STAGE 4: SWISS GERMAN
 ɡ̊ˈɒːn > ɡ̊ˈɒː	Loss of /-n/ on verbal infinitives
 ɡ̊ˈɒː		Final form
 
-"goose": /ɣˈɑns/ <gans>
-	>Swiss German: /ɡ̊ˈɒns/ <Gans> (3 changes)
-ɣˈɑns		Etymon
-STAGE 1: OLD HIGH GERMAN
-ɣˈɑns > ɡˈɑns	/β, ɣ/ > /b, ɡ/ in all positions
-ɡˈɑns > ɡ̊ˈɑns	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 2: UPPER GERMAN
-ɡ̊ˈɑns > ɡ̊ˈɒns	/ɑ/ > /ɒ/
-ɡ̊ˈɒns		Final form
-
 "guest": /ɣˈɑstiz/ <gastiz>
-	>Swiss German: /ɡ̊ˈɒʃt/ <Gascht> (6 changes)
+	>Swiss German: /ɡ̊ˈɒʃːtː/ <Gascht> (8 changes)
 ɣˈɑstiz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑstiz > ɣˈɑsti	Loss of word final /-(i)z/ suffix
@@ -2879,10 +3076,12 @@ STAGE 2: OLD HIGH GERMAN
 ɡ̊ˈɑst > ɡ̊ˈɑʃt	/s/ > /ʃ/ before another consonant
 STAGE 3: UPPER GERMAN
 ɡ̊ˈɑʃt > ɡ̊ˈɒʃt	/ɑ/ > /ɒ/
-ɡ̊ˈɒʃt		Final form
+STAGE 4: SWISS GERMAN
+ɡ̊ˈɒʃt > ɡ̊ˈɒʃːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈɒʃːtː		Final form
 
 "good": /ɣˈɔːðɑz/ <gōdaz>
-	>Swiss German: /ɡ̊ˈuə̯t/ <guet> (8 changes)
+	>Swiss German: /ɡ̊ˈuə̯tː/ <guet> (9 changes)
 ɣˈɔːðɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɔːðɑz > ɣˈɔːðɑ	Loss of word final /-z/ suffix
@@ -2895,10 +3094,12 @@ STAGE 2: OLD HIGH GERMAN
 ɡˈuo̯t > ɡ̊ˈuo̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: ALEMANNIC
 ɡ̊ˈuo̯t > ɡ̊ˈuə̯t	/uo̯/ reduced to /uə̯/
-ɡ̊ˈuə̯t		Final form
+STAGE 4: SWISS GERMAN
+ɡ̊ˈuə̯t > ɡ̊ˈuə̯tː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈuə̯tː		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Swiss German: /ɡ̊rˈɒːs/ <Graas> (5 changes)
+	>Swiss German: /ɡ̊rˈɒːsː/ <Graas> (6 changes)
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2909,10 +3110,12 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ɡ̊rˈɑs > ɡ̊rˈɑːs	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 STAGE 4: UPPER GERMAN
 ɡ̊rˈɑːs > ɡ̊rˈɒːs	/ɑ/ > /ɒ/
-ɡ̊rˈɒːs		Final form
+STAGE 5: SWISS GERMAN
+ɡ̊rˈɒːs > ɡ̊rˈɒːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊rˈɒːsː		Final form
 
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
-	>Swiss German: /ɡ̊rˈoːss/ <gross> (7 changes)
+	>Swiss German: /ɡ̊rˈoːsː/ <gross> (9 changes)
 ɣrˈɑu̯tɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑu̯tɑz > ɣrˈɑu̯tɑ	Loss of word final /-z/ suffix
@@ -2924,7 +3127,9 @@ STAGE 2: OLD HIGH GERMAN
 ɡrˈoːs̻s̻ > ɡ̊rˈoːs̻s̻	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 ɡ̊rˈoːs̻s̻ > ɡ̊rˈoːss	/s̻/ merged with /s/
-ɡ̊rˈoːss		Final form
+STAGE 4: SWISS GERMAN
+ɡ̊rˈoːss > ɡ̊rˈoːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊rˈoːsː		Final form
 
 "green": /ɣrˈɔːniz/ <grōniz>
 	>Swiss German: /ɡ̊rˈyə̯n/ <grüen> (7 changes)
@@ -2943,7 +3148,7 @@ STAGE 4: UPPER GERMAN
 ɡ̊rˈyə̯n		Final form
 
 "god": /ɣˈuðɑ̃/ <gudą>
-	>Swiss German: /ɡ̊ˈott/ <Gott> (6 changes)
+	>Swiss German: /ɡ̊ˈotː/ <Gott> (8 changes)
 ɣˈuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2954,7 +3159,9 @@ STAGE 3: OLD HIGH GERMAN
 ɣˈod > ɡˈod	/β, ɣ/ > /b, ɡ/ in all positions
 ɡˈod > ɡˈott	High German consonant shift: /d/ > /t(t)/
 ɡˈott > ɡ̊ˈott	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-ɡ̊ˈott		Final form
+STAGE 4: SWISS GERMAN
+ɡ̊ˈott > ɡ̊ˈotː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɡ̊ˈotː		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Swiss German: /ɡ̊ˈold̥/ <Gold> (6 changes)
@@ -2990,7 +3197,7 @@ hˈei̯liɡ̊ > hˈæi̯liɡ̊	/ei̯/ > /æi̯/
 hˈæi̯liɡ̊		Final form
 
 "hot": /xˈɑi̯tɑz/ <haitaz>
-	>Swiss German: /hˈæi̯ss/ <häiss> (7 changes)
+	>Swiss German: /hˈæi̯sː/ <häiss> (9 changes)
 xˈɑi̯tɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
@@ -3002,8 +3209,9 @@ hˈei̯t > hˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s�
 STAGE 3: MIDDLE HIGH GERMAN
 hˈei̯s̻s̻ > hˈei̯ss	/s̻/ merged with /s/
 STAGE 4: SWISS GERMAN
-hˈei̯ss > hˈæi̯ss	/ei̯/ > /æi̯/
-hˈæi̯ss		Final form
+hˈei̯ss > hˈei̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈei̯sː > hˈæi̯sː	/ei̯/ > /æi̯/
+hˈæi̯sː		Final form
 
 "half": /xˈɑlβɑz/ <halbaz>
 	>Swiss German: /hˈɒlb̥/ <halb> (6 changes)
@@ -3019,26 +3227,8 @@ STAGE 3: UPPER GERMAN
 hˈɑlb̥ > hˈɒlb̥	/ɑ/ > /ɒ/
 hˈɒlb̥		Final form
 
-"hare": /xˈɑsɔːː/ <hasô>
-	>Swiss German: /hˈɒːs/ <Haas> (8 changes)
-xˈɑsɔːː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
-STAGE 2: WEST GERMANIC
-xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
-STAGE 3: MIDDLE HIGH GERMAN
-hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
-hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
-STAGE 4: EARLY NEW HIGH GERMAN
-hˈɑzə > hˈɑːzə	Stressed short vowels lengthen in open syllables or when followed by a single consonant
-STAGE 5: UPPER GERMAN
-hˈɑːzə > hˈɒːzə	/ɑ/ > /ɒ/
-hˈɒːzə > hˈɒːsə	Loss of voicing distinction on stops
-hˈɒːsə > hˈɒːs	Loss of final schwa
-hˈɒːs		Final form
-
 "hate": /xˈɑtɑːnɑ̃/ <hatāną>
-	>Swiss German: /hˈɒssə/ <hasse> (8 changes)
+	>Swiss German: /hˈɒsːə/ <hasse> (10 changes)
 xˈɑtɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑtɑːnɑ̃ > xˈɑtɑnɑ̃	Long vowels are shortened in unstressed syllables
@@ -3053,11 +3243,12 @@ hˈɑs̻s̻ən > hˈɑssən	/s̻/ merged with /s/
 STAGE 5: UPPER GERMAN
 hˈɑssən > hˈɒssən	/ɑ/ > /ɒ/
 STAGE 6: SWISS GERMAN
-hˈɒssən > hˈɒssə	Loss of /-n/ on verbal infinitives
-hˈɒssə		Final form
+hˈɒssən > hˈɒsːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈɒsːən > hˈɒsːə	Loss of /-n/ on verbal infinitives
+hˈɒsːə		Final form
 
 "high": /xˈɑu̯xɑz/ <hauhaz>
-	>Swiss German: /hˈoːχ/ <hooch> (5 changes)
+	>Swiss German: /hˈoːχː/ <hooch> (6 changes)
 xˈɑu̯xɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯xɑz > xˈɑu̯xɑ	Loss of word final /-z/ suffix
@@ -3067,7 +3258,8 @@ STAGE 2: OLD HIGH GERMAN
 hˈɑu̯x > hˈoːx	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: SWISS GERMAN
 hˈoːx > hˈoːχ	/k͡x~x/ > /χ/
-hˈoːχ		Final form
+hˈoːχ > hˈoːχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈoːχː		Final form
 
 "hair": /xˈɛːrɑ̃/ <hērą>
 	>Swiss German: /hˈɒːr/ <Haar> (4 changes)
@@ -3082,7 +3274,7 @@ hˈɑːr > hˈɒːr	/ɑ/ > /ɒ/
 hˈɒːr		Final form
 
 "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>Swiss German: /lˈɒχə/ <lache> (10 changes)
+	>Swiss German: /lˈɒχːə/ <lache> (11 changes)
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3098,11 +3290,32 @@ STAGE 4: UPPER GERMAN
 lˈɑxxən > lˈɒxxən	/ɑ/ > /ɒ/
 STAGE 5: SWISS GERMAN
 lˈɒxxən > lˈɒχən	/k͡x~x/ > /χ/
-lˈɒχən > lˈɒχə	Loss of /-n/ on verbal infinitives
-lˈɒχə		Final form
+lˈɒχən > lˈɒχːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+lˈɒχːən > lˈɒχːə	Loss of /-n/ on verbal infinitives
+lˈɒχːə		Final form
+
+"leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
+	>Swiss German: /lˈau̯fːə/ <laufe> (11 changes)
+xlˈɑu̯pɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xlˈɑu̯pɑnɑ̃ > xlˈɑu̯pɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xlˈɑu̯pɑn > hlˈɑu̯pɑn	/x/ > /h/ except before obstruents or word-finally
+hlˈɑu̯pɑn > l̥ˈɑu̯pɑn	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
+l̥ˈɑu̯pɑn > lˈɑu̯pɑn	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
+STAGE 2: OLD HIGH GERMAN
+lˈɑu̯pɑn > lˈou̯pɑn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+lˈou̯pɑn > lˈou̯ffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+lˈou̯ffɑn > lˈou̯ffən	Unstressed vowels reduce to schwa
+STAGE 4: ALEMANNIC
+lˈou̯ffən > lˈau̯ffən	/ou̯/ > /au̯/
+STAGE 5: SWISS GERMAN
+lˈau̯ffən > lˈau̯fːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+lˈau̯fːən > lˈau̯fːə	Loss of /-n/ on verbal infinitives
+lˈau̯fːə		Final form
 
 "nut": /xnˈuts/ <hnuts>
-	>Swiss German: /nˈuss/ <Nuss> (6 changes)
+	>Swiss German: /nˈusː/ <Nuss> (8 changes)
 xnˈuts		Etymon
 STAGE 1: WEST GERMANIC
 xnˈuts > xnˈut	Loss of word final /-(i)z/ suffix
@@ -3113,10 +3326,12 @@ STAGE 2: OLD HIGH GERMAN
 nˈut > nˈus̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
 nˈus̻s̻ > nˈuss	/s̻/ merged with /s/
-nˈuss		Final form
+STAGE 4: SWISS GERMAN
+nˈuss > nˈusː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+nˈusː		Final form
 
 "horse": /xrˈussɑ̃/ <hrussą>
-	>Swiss German: /rˈoss/ <Ross> (5 changes)
+	>Swiss German: /rˈosː/ <Ross> (7 changes)
 xrˈussɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xrˈussɑ̃ > xrˈossɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3125,10 +3340,12 @@ xrˈossɑ̃ > xrˈoss	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xrˈoss > hrˈoss	/x/ > /h/ except before obstruents or word-finally
 hrˈoss > r̥ˈoss	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
 r̥ˈoss > rˈoss	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-rˈoss		Final form
+STAGE 3: SWISS GERMAN
+rˈoss > rˈosː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+rˈosː		Final form
 
 "skin": /xˈuːðiz/ <hūdiz>
-	>Swiss German: /hˈuːt/ <Huut> (5 changes)
+	>Swiss German: /hˈuːtː/ <Huut> (6 changes)
 xˈuːðiz		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːðiz > xˈuːði	Loss of word final /-(i)z/ suffix
@@ -3137,7 +3354,9 @@ hˈuːði > hˈuːdi	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 hˈuːdi > hˈuːd	Loss of /-u, -i/ suffixes
 hˈuːd > hˈuːt	High German consonant shift: /d/ > /t(t)/
-hˈuːt		Final form
+STAGE 3: SWISS GERMAN
+hˈuːt > hˈuːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+hˈuːtː		Final form
 
 "hunger": /xˈuŋɡruz/ <hungruz>
 	>Swiss German: /hˈuŋɡ̊ər/ <Hunger> (5 changes)
@@ -3162,16 +3381,25 @@ xˈornɑ̃ > xˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈorn > hˈorn	/x/ > /h/ except before obstruents or word-finally
 hˈorn		Final form
 
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Swiss German: /hˈuːs/ <Huus> (2 changes)
-xˈuːsɑ̃		Etymon
+"what": /xʷˈɑt/ <hwat>
+	>Swiss German: /ʋˈɒsː/ <was> (8 changes)
+xʷˈɑt		Etymon
 STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
+xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD HIGH GERMAN
+hwˈɑt > hwˈɑs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+hwˈɑs̻s̻ > wˈɑs̻s̻	Initial /w, h/ are dropped before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+wˈɑs̻s̻ > wˈɑss	/s̻/ merged with /s/
+STAGE 4: UPPER GERMAN
+wˈɑss > ʋˈɑss	/w/ > /ʋ/
+ʋˈɑss > ʋˈɒss	/ɑ/ > /ɒ/
+STAGE 5: SWISS GERMAN
+ʋˈɒss > ʋˈɒsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈɒsː		Final form
 
 "white": /xʷˈiːtɑz/ <hwītaz>
-	>Swiss German: /ʋˈiːss/ <wiiss> (7 changes)
+	>Swiss German: /ʋˈiːsː/ <wiiss> (9 changes)
 xʷˈiːtɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈiːtɑz > xʷˈiːtɑ	Loss of word final /-z/ suffix
@@ -3184,14 +3412,9 @@ STAGE 3: MIDDLE HIGH GERMAN
 wˈiːs̻s̻ > wˈiːss	/s̻/ merged with /s/
 STAGE 4: UPPER GERMAN
 wˈiːss > ʋˈiːss	/w/ > /ʋ/
-ʋˈiːss		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Swiss German: /ˈiːs/ <Iis> (1 changes)
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
+STAGE 5: SWISS GERMAN
+ʋˈiːss > ʋˈiːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈiːsː		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Swiss German: /jˈɒːr/ <Jaar> (3 changes)
@@ -3215,7 +3438,7 @@ jˈuŋɡ > jˈuŋɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 jˈuŋɡ̊		Final form
 
 "calf": /kˈɑlβɑz/ <kalbaz>
-	>Swiss German: /χˈɒlb̥/ <Chalb> (7 changes)
+	>Swiss German: /ɣ̊ˈɒlb̥/ <Chalb> (8 changes)
 kˈɑlβɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
@@ -3228,10 +3451,11 @@ STAGE 3: UPPER GERMAN
 k͡xˈɑlb̥ > k͡xˈɒlb̥	/ɑ/ > /ɒ/
 STAGE 4: SWISS GERMAN
 k͡xˈɒlb̥ > χˈɒlb̥	/k͡x~x/ > /χ/
-χˈɒlb̥		Final form
+χˈɒlb̥ > ɣ̊ˈɒlb̥	All initial fricatives become lenis
+ɣ̊ˈɒlb̥		Final form
 
 "cold": /kˈɑldɑz/ <kaldaz>
-	>Swiss German: /χˈɒlt/ <chalt> (6 changes)
+	>Swiss German: /ɣ̊ˈɒltː/ <chalt> (8 changes)
 kˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
@@ -3243,10 +3467,12 @@ STAGE 3: UPPER GERMAN
 k͡xˈɑlt > k͡xˈɒlt	/ɑ/ > /ɒ/
 STAGE 4: SWISS GERMAN
 k͡xˈɒlt > χˈɒlt	/k͡x~x/ > /χ/
-χˈɒlt		Final form
+χˈɒlt > ɣ̊ˈɒlt	All initial fricatives become lenis
+ɣ̊ˈɒlt > ɣ̊ˈɒltː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ɣ̊ˈɒltː		Final form
 
 "cat": /kˈɑttuz/ <kattuz>
-	>Swiss German: /χˈɒʦ/ <Chatz> (6 changes)
+	>Swiss German: /ɣ̊ˈɒʦ/ <Chatz> (7 changes)
 kˈɑttuz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑttuz > kˈɑttu	Loss of word final /-(i)z/ suffix
@@ -3258,10 +3484,11 @@ STAGE 3: UPPER GERMAN
 k͡xˈɑʦ > k͡xˈɒʦ	/ɑ/ > /ɒ/
 STAGE 4: SWISS GERMAN
 k͡xˈɒʦ > χˈɒʦ	/k͡x~x/ > /χ/
-χˈɒʦ		Final form
+χˈɒʦ > ɣ̊ˈɒʦ	All initial fricatives become lenis
+ɣ̊ˈɒʦ		Final form
 
 "child": /kˈinθɑ̃/ <kinþą>
-	>Swiss German: /χˈind̥/ <Chind> (5 changes)
+	>Swiss German: /ɣ̊ˈind̥/ <Chind> (6 changes)
 kˈinθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3272,10 +3499,11 @@ STAGE 3: UPPER GERMAN
 k͡xˈind > k͡xˈind̥	Loss of voicing distinction on stops
 STAGE 4: SWISS GERMAN
 k͡xˈind̥ > χˈind̥	/k͡x~x/ > /χ/
-χˈind̥		Final form
+χˈind̥ > ɣ̊ˈind̥	All initial fricatives become lenis
+ɣ̊ˈind̥		Final form
 
 "knee": /knˈewɑ̃/ <knewą>
-	>Swiss German: /χnˈyː/ <Chnü> (5 changes)
+	>Swiss German: /ɣ̊nˈyː/ <Chnü> (6 changes)
 knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3285,10 +3513,11 @@ knˈio̯ > k͡xnˈio̯	Upper High consonant shift: /k/ > /k͡x/ when word-initia
 STAGE 3: SWISS GERMAN
 k͡xnˈio̯ > k͡xnˈyː	/io̯/ > /yː/
 k͡xnˈyː > χnˈyː	/k͡x~x/ > /χ/
-χnˈyː		Final form
+χnˈyː > ɣ̊nˈyː	All initial fricatives become lenis
+ɣ̊nˈyː		Final form
 
 "head": /kˈuppɑz/ <kuppaz>
-	>Swiss German: /χˈop͡f/ <Chopf> (6 changes)
+	>Swiss German: /ɣ̊ˈop͡f/ <Chopf> (7 changes)
 kˈuppɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈuppɑz > kˈoppɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3300,10 +3529,11 @@ kˈopp > kˈop͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when 
 kˈop͡f > k͡xˈop͡f	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
 STAGE 4: SWISS GERMAN
 k͡xˈop͡f > χˈop͡f	/k͡x~x/ > /χ/
-χˈop͡f		Final form
+χˈop͡f > ɣ̊ˈop͡f	All initial fricatives become lenis
+ɣ̊ˈop͡f		Final form
 
 "corn": /kˈurnɑ̃/ <kurną>
-	>Swiss German: /χˈorn/ <Chorn> (4 changes)
+	>Swiss German: /ɣ̊ˈorn/ <Chorn> (5 changes)
 kˈurnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈurnɑ̃ > kˈornɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3313,10 +3543,11 @@ STAGE 3: OLD HIGH GERMAN
 kˈorn > k͡xˈorn	Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant
 STAGE 4: SWISS GERMAN
 k͡xˈorn > χˈorn	/k͡x~x/ > /χ/
-χˈorn		Final form
+χˈorn > ɣ̊ˈorn	All initial fricatives become lenis
+ɣ̊ˈorn		Final form
 
 "cow": /kˈuːz/ <kūz>
-	>Swiss German: /χˈuə̯/ <Chue> (5 changes)
+	>Swiss German: /ɣ̊ˈuə̯/ <Chue> (6 changes)
 kˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuːz > kˈuː	Loss of word final /-(i)z/ suffix
@@ -3327,7 +3558,8 @@ STAGE 3: ALEMANNIC
 k͡xˈuo̯ > k͡xˈuə̯	/uo̯/ reduced to /uə̯/
 STAGE 4: SWISS GERMAN
 k͡xˈuə̯ > χˈuə̯	/k͡x~x/ > /χ/
-χˈuə̯		Final form
+χˈuə̯ > ɣ̊ˈuə̯	All initial fricatives become lenis
+ɣ̊ˈuə̯		Final form
 
 "land": /lˈɑndɑ̃/ <landą>
 	>Swiss German: /lˈɒnd̥/ <Land> (5 changes)
@@ -3372,29 +3604,8 @@ lˈio̯ɡ̊ən > lˈyːɡ̊ən	/io̯/ > /yː/
 lˈyːɡ̊ən > lˈyːɡ̊ə	Loss of /-n/ on verbal infinitives
 lˈyːɡ̊ə		Final form
 
-"lie": /lˈiɣjɑnɑ̃/ <ligjaną>
-	>Swiss German: /lˈiɡ̊ɡ̊ə/ <ligge> (7 changes)
-lˈiɣjɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈiɣjɑnɑ̃ > lˈiɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-lˈiɣjɑn > lˈiɣɣjɑn	West Germanic gemination before /j/
-STAGE 2: OLD HIGH GERMAN
-lˈiɣɣjɑn > lˈiɣɣɑn	/j/ is lost following two consonants
-lˈiɣɣɑn > lˈiɡɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
-lˈiɡɡɑn > lˈiɡ̊ɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: MIDDLE HIGH GERMAN
-lˈiɡ̊ɡ̊ɑn > lˈiɡ̊ɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: SWISS GERMAN
-lˈiɡ̊ɡ̊ən > lˈiɡ̊ɡ̊ə	Loss of /-n/ on verbal infinitives
-lˈiɡ̊ɡ̊ə		Final form
-
-"louse": /lˈuːs/ <lūs>
-	>Swiss German: /lˈuːs/ <Luus> (0 changes)
-lˈuːs		Etymon
-lˈuːs		Final form
-
 "might": /mˈɑxtiz/ <mahtiz>
-	>Swiss German: /mˈɒχt/ <Macht> (4 changes)
+	>Swiss German: /mˈɒχːtː/ <Macht> (6 changes)
 mˈɑxtiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑxtiz > mˈɑxti	Loss of word final /-(i)z/ suffix
@@ -3404,10 +3615,31 @@ STAGE 3: UPPER GERMAN
 mˈɑxt > mˈɒxt	/ɑ/ > /ɒ/
 STAGE 4: SWISS GERMAN
 mˈɒxt > mˈɒχt	/k͡x~x/ > /χ/
-mˈɒχt		Final form
+mˈɒχt > mˈɒχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈɒχːtː		Final form
+
+"person": /mˈɑnniskɑz/ <manniskaz>
+	>Swiss German: /mˈænʃː/ <Mänsch> (10 changes)
+mˈɑnniskɑz		Etymon
+STAGE 1: WEST GERMANIC
+mˈɑnniskɑz > mˈɑnniskɑ	Loss of word final /-(i)z/ suffix
+mˈɑnniskɑ > mˈɑnnisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+mˈɑnnisk > mˈɛnnisk	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+mˈɛnnisk > mˈɛnniʃʃ	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+mˈɛnniʃʃ > mˈɛnnəʃʃ	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+mˈɛnnəʃʃ > mˈɛnnʃʃ	Schwa elided between licit consonants
+STAGE 5: UPPER GERMAN
+mˈɛnnʃʃ > mˈɛnnʃ	/ʃʃ/ > /ʃ/
+STAGE 6: SWISS GERMAN
+mˈɛnnʃ > mˈɛnʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈɛnʃː > mˈænʃː	/ɛ/ > /æ/
+mˈænʃː		Final form
 
 "mother": /mˈɔːðɛːr/ <mōdēr>
-	>Swiss German: /mˈuə̯tər/ <Mueter> (6 changes)
+	>Swiss German: /mˈuə̯tːər/ <Mueter> (7 changes)
 mˈɔːðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɔːðɛːr > mˈɔːðɛr	Long vowels are shortened in unstressed syllables
@@ -3420,7 +3652,9 @@ STAGE 4: MIDDLE HIGH GERMAN
 mˈuo̯tɛr > mˈuo̯tər	Unstressed vowels reduce to schwa
 STAGE 5: ALEMANNIC
 mˈuo̯tər > mˈuə̯tər	/uo̯/ reduced to /uə̯/
-mˈuə̯tər		Final form
+STAGE 6: SWISS GERMAN
+mˈuə̯tər > mˈuə̯tːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+mˈuə̯tːər		Final form
 
 "mouth": /mˈuːlɑ̃/ <mūlą>
 	>Swiss German: /mˈuːl/ <Muul> (1 changes)
@@ -3429,28 +3663,8 @@ STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈuːl		Final form
 
-"mouse": /mˈuːs/ <mūs>
-	>Swiss German: /mˈuːs/ <Muus> (0 changes)
-mˈuːs		Etymon
-mˈuːs		Final form
-
-"mice": /mˈuːsiz/ <mūsiz>
-	>Swiss German: /mˈyːs/ <Müüs> (6 changes)
-mˈuːsiz		Etymon
-STAGE 1: WEST GERMANIC
-mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD HIGH GERMAN
-mˈuːsi > mˈyːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-STAGE 3: MIDDLE HIGH GERMAN
-mˈyːsi > mˈyːsə	Unstressed vowels reduce to schwa
-mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
-STAGE 4: UPPER GERMAN
-mˈyːzə > mˈyːsə	Loss of voicing distinction on stops
-mˈyːsə > mˈyːs	Loss of final schwa
-mˈyːs		Final form
-
 "night": /nˈɑxts/ <nahts>
-	>Swiss German: /nˈɒχt/ <Nacht> (3 changes)
+	>Swiss German: /nˈɒχːtː/ <Nacht> (5 changes)
 nˈɑxts		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑxts > nˈɑxt	Loss of word final /-(i)z/ suffix
@@ -3458,7 +3672,8 @@ STAGE 2: UPPER GERMAN
 nˈɑxt > nˈɒxt	/ɑ/ > /ɒ/
 STAGE 3: SWISS GERMAN
 nˈɒxt > nˈɒχt	/k͡x~x/ > /χ/
-nˈɒχt		Final form
+nˈɒχt > nˈɒχːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+nˈɒχːtː		Final form
 
 "nine": /nˈewun/ <newun>
 	>Swiss German: /nˈyːn/ <nüün> (3 changes)
@@ -3502,7 +3717,7 @@ p͡flˈuo̯ɡ̊ > p͡flˈuə̯ɡ̊	/uo̯/ reduced to /uə̯/
 p͡flˈuə̯ɡ̊		Final form
 
 "red": /rˈɑu̯ðɑz/ <raudaz>
-	>Swiss German: /rˈoːt/ <root> (5 changes)
+	>Swiss German: /rˈoːtː/ <root> (6 changes)
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -3511,10 +3726,12 @@ rˈɑu̯ð > rˈɑu̯d	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 rˈɑu̯d > rˈoːd	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 rˈoːd > rˈoːt	High German consonant shift: /d/ > /t(t)/
-rˈoːt		Final form
+STAGE 3: SWISS GERMAN
+rˈoːt > rˈoːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+rˈoːtː		Final form
 
 "rich": /rˈiːkijɑz/ <rīkijaz>
-	>Swiss German: /rˈiːχ/ <riich> (7 changes)
+	>Swiss German: /rˈiːχː/ <riich> (8 changes)
 rˈiːkijɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈiːkijɑz > rˈiːkijɑ	Loss of word final /-z/ suffix
@@ -3528,10 +3745,11 @@ STAGE 4: UPPER GERMAN
 rˈiːxxə > rˈiːxx	Loss of final schwa
 STAGE 5: SWISS GERMAN
 rˈiːxx > rˈiːχ	/k͡x~x/ > /χ/
-rˈiːχ		Final form
+rˈiːχ > rˈiːχː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+rˈiːχː		Final form
 
 "sea": /sˈɑi̯wiz/ <saiwiz>
-	>Swiss German: /sˈeː/ <See> (6 changes)
+	>Swiss German: /z̥ˈeː/ <See> (7 changes)
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-(i)z/ suffix
@@ -3543,10 +3761,12 @@ sˈeːə > zˈeːə	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈeːə > sˈeːə	Loss of voicing distinction on stops
 sˈeːə > sˈeː	Loss of final schwa
-sˈeː		Final form
+STAGE 5: SWISS GERMAN
+sˈeː > z̥ˈeː	All initial fricatives become lenis
+z̥ˈeː		Final form
 
 "salt": /sˈɑltɑ̃/ <saltą>
-	>Swiss German: /sˈɒlʦ/ <Salz> (5 changes)
+	>Swiss German: /z̥ˈɒlʦ/ <Salz> (6 changes)
 sˈɑltɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑltɑ̃ > sˈɑlt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3557,10 +3777,12 @@ sˈɑlʦ > zˈɑlʦ	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈɑlʦ > zˈɒlʦ	/ɑ/ > /ɒ/
 zˈɒlʦ > sˈɒlʦ	Loss of voicing distinction on stops
-sˈɒlʦ		Final form
+STAGE 5: SWISS GERMAN
+sˈɒlʦ > z̥ˈɒlʦ	All initial fricatives become lenis
+z̥ˈɒlʦ		Final form
 
 "sit": /sˈitjɑnɑ̃/ <sitjaną>
-	>Swiss German: /sˈiʦə/ <sitze> (8 changes)
+	>Swiss German: /z̥ˈiʦə/ <sitze> (9 changes)
 sˈitjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3574,11 +3796,12 @@ sˈiʦən > zˈiʦən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈiʦən > sˈiʦən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-sˈiʦən > sˈiʦə	Loss of /-n/ on verbal infinitives
-sˈiʦə		Final form
+sˈiʦən > z̥ˈiʦən	All initial fricatives become lenis
+z̥ˈiʦən > z̥ˈiʦə	Loss of /-n/ on verbal infinitives
+z̥ˈiʦə		Final form
 
 "sharp": /skˈɑrpɑz/ <skarpaz>
-	>Swiss German: /ʃˈɒrp͡f/ <scharpf> (6 changes)
+	>Swiss German: /ʒ̊ˈɒrp͡f/ <scharpf> (7 changes)
 skˈɑrpɑz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑrpɑz > skˈɑrpɑ	Loss of word final /-z/ suffix
@@ -3588,10 +3811,12 @@ skˈɑrp > skˈɑrp͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ 
 skˈɑrp͡f > ʃˈɑrp͡f	/sk/ > /ʃʃ/
 STAGE 3: UPPER GERMAN
 ʃˈɑrp͡f > ʃˈɒrp͡f	/ɑ/ > /ɒ/
-ʃˈɒrp͡f		Final form
+STAGE 4: SWISS GERMAN
+ʃˈɒrp͡f > ʒ̊ˈɒrp͡f	All initial fricatives become lenis
+ʒ̊ˈɒrp͡f		Final form
 
 "beautiful": /skˈɑu̯niz/ <skauniz>
-	>Swiss German: /ʃˈøːn/ <schöön> (7 changes)
+	>Swiss German: /ʒ̊ˈøːn/ <schöön> (8 changes)
 skˈɑu̯niz		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑu̯niz > skˈɑu̯ni	Loss of word final /-z/ suffix
@@ -3603,20 +3828,45 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʃˈøːni > ʃˈøːnə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
 ʃˈøːnə > ʃˈøːn	Loss of final schwa
-ʃˈøːn		Final form
+STAGE 5: SWISS GERMAN
+ʃˈøːn > ʒ̊ˈøːn	All initial fricatives become lenis
+ʒ̊ˈøːn		Final form
 
 "ship": /skˈipɑ̃/ <skipą>
-	>Swiss German: /ʃˈiff/ <Schiff> (4 changes)
+	>Swiss German: /ʒ̊ˈifː/ <Schiff> (7 changes)
 skˈipɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈipɑ̃ > skˈip	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 skˈip > skˈiff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 skˈiff > ʃˈiff	/sk/ > /ʃʃ/
-ʃˈiff		Final form
+STAGE 3: SWISS GERMAN
+ʃˈiff > ʒ̊ˈiff	All initial fricatives become lenis
+ʒ̊ˈiff > ʒ̊ˈifː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ˈifː		Final form
+
+"sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
+	>Swiss German: /ʒ̊lˈɒːfːə/ <schlaafe> (10 changes)
+slˈɛːpɑnɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ > /ɑː/
+STAGE 2: WEST GERMANIC
+slˈɑːpɑnɑ̃ > slˈɑːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+slˈɑːpɑn > slˈɑːffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+slˈɑːffɑn > ʃlˈɑːffɑn	/s/ > /ʃ/ before another consonant
+STAGE 4: MIDDLE HIGH GERMAN
+ʃlˈɑːffɑn > ʃlˈɑːffən	Unstressed vowels reduce to schwa
+STAGE 5: UPPER GERMAN
+ʃlˈɑːffən > ʃlˈɒːffən	/ɑ/ > /ɒ/
+STAGE 6: SWISS GERMAN
+ʃlˈɒːffən > ʒ̊lˈɒːffən	All initial fricatives become lenis
+ʒ̊lˈɒːffən > ʒ̊lˈɒːfːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊lˈɒːfːən > ʒ̊lˈɒːfːə	Loss of /-n/ on verbal infinitives
+ʒ̊lˈɒːfːə		Final form
 
 "snow": /snˈɑi̯wɑz/ <snaiwaz>
-	>Swiss German: /ʃnˈeː/ <Schnee> (4 changes)
+	>Swiss German: /ʒ̊nˈeː/ <Schnee> (5 changes)
 snˈɑi̯wɑz		Etymon
 STAGE 1: WEST GERMANIC
 snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-(i)z/ suffix
@@ -3624,10 +3874,12 @@ snˈɑi̯wɑ > snˈɑi̯w	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 snˈɑi̯w > snˈeː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 snˈeː > ʃnˈeː	/s/ > /ʃ/ before another consonant
-ʃnˈeː		Final form
+STAGE 3: SWISS GERMAN
+ʃnˈeː > ʒ̊nˈeː	All initial fricatives become lenis
+ʒ̊nˈeː		Final form
 
 "star": /stˈernɔ̃ː/ <sternǭ>
-	>Swiss German: /ʃtˈærn/ <Schtärn> (7 changes)
+	>Swiss German: /ʒ̊tːˈærn/ <Schtärn> (9 changes)
 stˈernɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
@@ -3642,11 +3894,13 @@ STAGE 5: EARLY NEW HIGH GERMAN
 STAGE 6: UPPER GERMAN
 ʃtˈɛrnə > ʃtˈɛrn	Loss of final schwa
 STAGE 7: SWISS GERMAN
-ʃtˈɛrn > ʃtˈærn	/ɛ/ > /æ/
-ʃtˈærn		Final form
+ʃtˈɛrn > ʒ̊tˈɛrn	All initial fricatives become lenis
+ʒ̊tˈɛrn > ʒ̊tːˈɛrn	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊tːˈɛrn > ʒ̊tːˈærn	/ɛ/ > /æ/
+ʒ̊tːˈærn		Final form
 
 "stool": /stˈɔːlɑz/ <stōlaz>
-	>Swiss German: /ʃtˈuə̯l/ <Schtuel> (5 changes)
+	>Swiss German: /ʒ̊tːˈuə̯l/ <Schtuel> (7 changes)
 stˈɔːlɑz		Etymon
 STAGE 1: WEST GERMANIC
 stˈɔːlɑz > stˈɔːlɑ	Loss of word final /-(i)z/ suffix
@@ -3656,10 +3910,13 @@ stˈɔːl > stˈuo̯l	Stressed /ɔː/ > /uo̯/
 stˈuo̯l > ʃtˈuo̯l	/s/ > /ʃ/ before another consonant
 STAGE 3: ALEMANNIC
 ʃtˈuo̯l > ʃtˈuə̯l	/uo̯/ reduced to /uə̯/
-ʃtˈuə̯l		Final form
+STAGE 4: SWISS GERMAN
+ʃtˈuə̯l > ʒ̊tˈuə̯l	All initial fricatives become lenis
+ʒ̊tˈuə̯l > ʒ̊tːˈuə̯l	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊tːˈuə̯l		Final form
 
 "suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>Swiss German: /sˈuːɡ̊ə/ <suuge> (7 changes)
+	>Swiss German: /z̥ˈuːɡ̊ə/ <suuge> (8 changes)
 sˈuːɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3672,11 +3929,12 @@ sˈuːɡ̊ən > zˈuːɡ̊ən	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈuːɡ̊ən > sˈuːɡ̊ən	Loss of voicing distinction on stops
 STAGE 5: SWISS GERMAN
-sˈuːɡ̊ən > sˈuːɡ̊ə	Loss of /-n/ on verbal infinitives
-sˈuːɡ̊ə		Final form
+sˈuːɡ̊ən > z̥ˈuːɡ̊ən	All initial fricatives become lenis
+z̥ˈuːɡ̊ən > z̥ˈuːɡ̊ə	Loss of /-n/ on verbal infinitives
+z̥ˈuːɡ̊ə		Final form
 
 "sour": /sˈuːrɑz/ <sūraz>
-	>Swiss German: /sˈuːr/ <suur> (4 changes)
+	>Swiss German: /z̥ˈuːr/ <suur> (5 changes)
 sˈuːrɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːrɑz > sˈuːrɑ	Loss of word final /-z/ suffix
@@ -3685,10 +3943,12 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈuːr > zˈuːr	Initial and intervocalic /s/ > /z/
 STAGE 3: UPPER GERMAN
 zˈuːr > sˈuːr	Loss of voicing distinction on stops
-sˈuːr		Final form
+STAGE 4: SWISS GERMAN
+sˈuːr > z̥ˈuːr	All initial fricatives become lenis
+z̥ˈuːr		Final form
 
 "sow": /sˈuːz/ <sūz>
-	>Swiss German: /sˈuː/ <Suu> (3 changes)
+	>Swiss German: /z̥ˈuː/ <Suu> (4 changes)
 sˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːz > sˈuː	Loss of word final /-(i)z/ suffix
@@ -3696,10 +3956,12 @@ STAGE 2: MIDDLE HIGH GERMAN
 sˈuː > zˈuː	Initial and intervocalic /s/ > /z/
 STAGE 3: UPPER GERMAN
 zˈuː > sˈuː	Loss of voicing distinction on stops
-sˈuː		Final form
+STAGE 4: SWISS GERMAN
+sˈuː > z̥ˈuː	All initial fricatives become lenis
+z̥ˈuː		Final form
 
 "black": /swˈɑrtɑz/ <swartaz>
-	>Swiss German: /ʃʋˈɒrʦ/ <schwarz> (6 changes)
+	>Swiss German: /ʒ̊ʋˈɒrʦ/ <schwarz> (7 changes)
 swˈɑrtɑz		Etymon
 STAGE 1: WEST GERMANIC
 swˈɑrtɑz > swˈɑrtɑ	Loss of word final /-z/ suffix
@@ -3710,10 +3972,12 @@ swˈɑrʦ > ʃwˈɑrʦ	/s/ > /ʃ/ before another consonant
 STAGE 3: UPPER GERMAN
 ʃwˈɑrʦ > ʃʋˈɑrʦ	/w/ > /ʋ/
 ʃʋˈɑrʦ > ʃʋˈɒrʦ	/ɑ/ > /ɒ/
-ʃʋˈɒrʦ		Final form
+STAGE 4: SWISS GERMAN
+ʃʋˈɒrʦ > ʒ̊ʋˈɒrʦ	All initial fricatives become lenis
+ʒ̊ʋˈɒrʦ		Final form
 
 "sword": /swˈerðɑ̃/ <swerdą>
-	>Swiss German: /ʃʋˈært/ <Schwärt> (7 changes)
+	>Swiss German: /ʒ̊ʋˈærtː/ <Schwärt> (9 changes)
 swˈerðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈerðɑ̃ > swˈerð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3726,11 +3990,13 @@ STAGE 3: EARLY NEW HIGH GERMAN
 STAGE 4: UPPER GERMAN
 ʃwˈɛrt > ʃʋˈɛrt	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
-ʃʋˈɛrt > ʃʋˈært	/ɛ/ > /æ/
-ʃʋˈært		Final form
+ʃʋˈɛrt > ʒ̊ʋˈɛrt	All initial fricatives become lenis
+ʒ̊ʋˈɛrt > ʒ̊ʋˈɛrtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ʋˈɛrtː > ʒ̊ʋˈærtː	/ɛ/ > /æ/
+ʒ̊ʋˈærtː		Final form
 
 "swim": /swˈimmɑnɑ̃/ <swimmaną>
-	>Swiss German: /ʃʋˈymmə/ <schwümme> (6 changes)
+	>Swiss German: /ʒ̊ʋˈymə/ <schwümme> (8 changes)
 swˈimmɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈimmɑnɑ̃ > swˈimmɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3742,11 +4008,13 @@ STAGE 4: UPPER GERMAN
 ʃwˈimmən > ʃʋˈimmən	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
 ʃʋˈimmən > ʃʋˈymmən	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
-ʃʋˈymmən > ʃʋˈymmə	Loss of /-n/ on verbal infinitives
-ʃʋˈymmə		Final form
+ʃʋˈymmən > ʒ̊ʋˈymmən	All initial fricatives become lenis
+ʒ̊ʋˈymmən > ʒ̊ʋˈymən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʒ̊ʋˈymən > ʒ̊ʋˈymə	Loss of /-n/ on verbal infinitives
+ʒ̊ʋˈymə		Final form
 
 "sweet": /swˈɔːtuz/ <swōtuz>
-	>Swiss German: /sˈyə̯ss/ <süess> (11 changes)
+	>Swiss German: /z̥ˈyə̯sː/ <süess> (14 changes)
 swˈɔːtuz		Etymon
 STAGE 1: WEST GERMANIC
 swˈɔːtuz > swˈɔːtu	Loss of word final /-z/ suffix
@@ -3763,7 +4031,10 @@ sˈyə̯ssə > zˈyə̯ssə	Initial and intervocalic /s/ > /z/
 STAGE 4: UPPER GERMAN
 zˈyə̯ssə > sˈyə̯ssə	Loss of voicing distinction on stops
 sˈyə̯ssə > sˈyə̯ss	Loss of final schwa
-sˈyə̯ss		Final form
+STAGE 5: SWISS GERMAN
+sˈyə̯ss > z̥ˈyə̯ss	All initial fricatives become lenis
+z̥ˈyə̯ss > z̥ˈyə̯sː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+z̥ˈyə̯sː		Final form
 
 "toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
 	>Swiss German: /ʦˈeː/ <Zeh> (8 changes)
@@ -3785,7 +4056,7 @@ STAGE 6: UPPER GERMAN
 ʦˈeː		Final form
 
 "time": /tˈiːðiz/ <tīdiz>
-	>Swiss German: /ʦˈiːt/ <Ziit> (5 changes)
+	>Swiss German: /ʦˈiːtː/ <Ziit> (6 changes)
 tˈiːðiz		Etymon
 STAGE 1: WEST GERMANIC
 tˈiːðiz > tˈiːði	Loss of word final /-(i)z/ suffix
@@ -3794,7 +4065,9 @@ STAGE 2: OLD HIGH GERMAN
 tˈiːdi > tˈiːd	Loss of /-u, -i/ suffixes
 tˈiːd > ʦˈiːd	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ʦˈiːd > ʦˈiːt	High German consonant shift: /d/ > /t(t)/
-ʦˈiːt		Final form
+STAGE 3: SWISS GERMAN
+ʦˈiːt > ʦˈiːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʦˈiːtː		Final form
 
 "two": /twˈɑi̯/ <twai>
 	>Swiss German: /ʦʋˈøi̯/ <zwöi> (4 changes)
@@ -3809,7 +4082,7 @@ STAGE 3: SWISS GERMAN
 ʦʋˈøi̯		Final form
 
 "twelve": /twˈɑliɸ/ <twalif>
-	>Swiss German: /ʦʋˈølf/ <zwölf> (7 changes)
+	>Swiss German: /ʦʋˈølfː/ <zwölf> (8 changes)
 twˈɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
@@ -3823,7 +4096,9 @@ STAGE 4: EARLY NEW HIGH GERMAN
 ʦwˈɛlf > ʦwˈølf	/i, e~ɛ/ round to /y, ø/ when surrounded by labials within a syllable
 STAGE 5: UPPER GERMAN
 ʦwˈølf > ʦʋˈølf	/w/ > /ʋ/
-ʦʋˈølf		Final form
+STAGE 6: SWISS GERMAN
+ʦʋˈølf > ʦʋˈølfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʦʋˈølfː		Final form
 
 "over": /ˈuβiri/ <ubiri>
 	>Swiss German: /ˈyːb̥ər/ <über> (6 changes)
@@ -3839,6 +4114,17 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ˈyb̥ər > ˈyːb̥ər	Stressed short vowels lengthen in open syllables or when followed by a single consonant
 ˈyːb̥ər		Final form
 
+"out": /ˈuːt/ <ūt>
+	>Swiss German: /ˈuːsː/ <us> (4 changes)
+ˈuːt		Etymon
+STAGE 1: OLD HIGH GERMAN
+ˈuːt > ˈuːs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 2: MIDDLE HIGH GERMAN
+ˈuːs̻s̻ > ˈuːss	/s̻/ merged with /s/
+STAGE 3: SWISS GERMAN
+ˈuːss > ˈuːsː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ˈuːsː		Final form
+
 "warm": /wˈɑrmɑz/ <warmaz>
 	>Swiss German: /ʋˈɒrm/ <warm> (4 changes)
 wˈɑrmɑz		Etymon
@@ -3851,7 +4137,7 @@ wˈɑrm > ʋˈɑrm	/w/ > /ʋ/
 ʋˈɒrm		Final form
 
 "water": /wˈɑtɔːr/ <watōr>
-	>Swiss German: /ʋˈɒssər/ <Wasser> (6 changes)
+	>Swiss German: /ʋˈɒsːər/ <Wasser> (8 changes)
 wˈɑtɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
@@ -3863,7 +4149,9 @@ wˈɑs̻s̻ər > wˈɑssər	/s̻/ merged with /s/
 STAGE 4: UPPER GERMAN
 wˈɑssər > ʋˈɑssər	/w/ > /ʋ/
 ʋˈɑssər > ʋˈɒssər	/ɑ/ > /ɒ/
-ʋˈɒssər		Final form
+STAGE 5: SWISS GERMAN
+ʋˈɒssər > ʋˈɒsːər	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈɒsːər		Final form
 
 "wife": /wˈiːβɑ̃/ <wībą>
 	>Swiss German: /ʋˈiːb̥/ <Wiib> (4 changes)
@@ -3878,7 +4166,7 @@ wˈiːb̥ > ʋˈiːb̥	/w/ > /ʋ/
 ʋˈiːb̥		Final form
 
 "know": /wˈitɑnɑ̃/ <witaną>
-	>Swiss German: /ʋˈyssə/ <wüsse> (7 changes)
+	>Swiss German: /ʋˈysːə/ <wüsse> (9 changes)
 wˈitɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈitɑnɑ̃ > wˈitɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3891,11 +4179,12 @@ STAGE 4: UPPER GERMAN
 wˈissən > ʋˈissən	/w/ > /ʋ/
 STAGE 5: SWISS GERMAN
 ʋˈissən > ʋˈyssən	Short /e, i/ round to /ø, y/ adjacent to /ʋ/
-ʋˈyssən > ʋˈyssə	Loss of /-n/ on verbal infinitives
-ʋˈyssə		Final form
+ʋˈyssən > ʋˈysːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈysːən > ʋˈysːə	Loss of /-n/ on verbal infinitives
+ʋˈysːə		Final form
 
 "wolf": /wˈulɸɑz/ <wulfaz>
-	>Swiss German: /ʋˈolf/ <Wolf> (5 changes)
+	>Swiss German: /ʋˈolfː/ <Wolf> (6 changes)
 wˈulɸɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈulɸɑz > wˈolɸɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3905,7 +4194,9 @@ wˈolɸɑ > wˈolɸ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈolɸ > wˈolf	/ɸ/ > /f/
 STAGE 3: UPPER GERMAN
 wˈolf > ʋˈolf	/w/ > /ʋ/
-ʋˈolf		Final form
+STAGE 4: SWISS GERMAN
+ʋˈolf > ʋˈolfː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈolfː		Final form
 
 "wonder": /wˈundrɑ̃/ <wundrą>
 	>Swiss German: /ʋˈund̥ər/ <Wunder> (7 changes)
@@ -3924,7 +4215,7 @@ wˈundər > ʋˈundər	/w/ > /ʋ/
 ʋˈund̥ər		Final form
 
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
-	>Swiss German: /ʋˈynʃə/ <wünsche> (9 changes)
+	>Swiss German: /ʋˈynʃːə/ <wünsche> (10 changes)
 wˈunskijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈunskijɑnɑ̃ > wˈunskijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3939,11 +4230,12 @@ STAGE 4: UPPER GERMAN
 wˈynʃʃən > ʋˈynʃʃən	/w/ > /ʋ/
 ʋˈynʃʃən > ʋˈynʃən	/ʃʃ/ > /ʃ/
 STAGE 5: SWISS GERMAN
-ʋˈynʃən > ʋˈynʃə	Loss of /-n/ on verbal infinitives
-ʋˈynʃə		Final form
+ʋˈynʃən > ʋˈynʃːən	Fortis-lenis distinction surfaces as geminate-singleton distinction
+ʋˈynʃːən > ʋˈynʃːə	Loss of /-n/ on verbal infinitives
+ʋˈynʃːə		Final form
 
 "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
-	>Swiss German: /d̥ˈyːtʃ/ <düütsch> (11 changes)
+	>Swiss German: /d̥ˈyːtːʃː/ <düütsch> (13 changes)
 θˈiu̯ðiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
@@ -3961,7 +4253,26 @@ dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between licit consonants
 STAGE 5: UPPER GERMAN
 dˈyːtʃʃ > dˈyːtʃ	/ʃʃ/ > /ʃ/
 dˈyːtʃ > d̥ˈyːtʃ	Loss of voicing distinction on stops
-d̥ˈyːtʃ		Final form
+STAGE 6: SWISS GERMAN
+d̥ˈyːtʃ > d̥ˈyːtːʃː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈyːtːʃː		Final form
+
+"thin": /θˈunniz/ <þunniz>
+	>Swiss German: /d̥ˈyn/ <dünn> (7 changes)
+θˈunniz		Etymon
+STAGE 1: WEST GERMANIC
+θˈunniz > θˈunni	Loss of word final /-z/ suffix
+STAGE 2: OLD HIGH GERMAN
+θˈunni > θˈynni	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+θˈynni > dˈynni	/θ/ > /d/
+STAGE 3: MIDDLE HIGH GERMAN
+dˈynni > dˈynnə	Unstressed vowels reduce to schwa
+STAGE 4: UPPER GERMAN
+dˈynnə > d̥ˈynnə	Loss of voicing distinction on stops
+d̥ˈynnə > d̥ˈynn	Loss of final schwa
+STAGE 5: SWISS GERMAN
+d̥ˈynn > d̥ˈyn	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈyn		Final form
 
 "thorn": /θˈurnɑz/ <þurnaz>
 	>Swiss German: /d̥ˈorn/ <Dorn> (5 changes)
@@ -3978,7 +4289,7 @@ dˈorn > d̥ˈorn	Loss of voicing distinction on stops
 d̥ˈorn		Final form
 
 "thirst": /θˈurstuz/ <þurstuz>
-	>Swiss German: /d̥ˈurʃt/ <Turscht> (5 changes)
+	>Swiss German: /d̥ˈurʃːtː/ <Turscht> (7 changes)
 θˈurstuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈurstuz > θˈurstu	Loss of word final /-(i)z/ suffix
@@ -3988,4 +4299,6 @@ STAGE 2: OLD HIGH GERMAN
 θˈurʃt > dˈurʃt	/θ/ > /d/
 STAGE 3: UPPER GERMAN
 dˈurʃt > d̥ˈurʃt	Loss of voicing distinction on stops
-d̥ˈurʃt		Final form
+STAGE 4: SWISS GERMAN
+d̥ˈurʃt > d̥ˈurʃːtː	Fortis-lenis distinction surfaces as geminate-singleton distinction
+d̥ˈurʃːtː		Final form

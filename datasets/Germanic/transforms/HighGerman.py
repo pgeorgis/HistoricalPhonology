@@ -855,6 +855,26 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
     # /k͡x~x/ > /χ/
     word.sub('(k͡)?x+', 'χ', description='/k͡x~x/ > /χ/')
 
+    # All initial fricatives become lenis
+    word.multisub(
+        patterns=['^f', '^s', '^ʃ', '^χ',],
+        repls=['v̥', 'z̥', 'ʒ̊', 'ɣ̊'],
+        description='All initial fricatives become lenis'
+    )
+
+    # Fortis-lenis distinction surfaces as geminate-singleton distinction
+    # Except word-initial fricatives, which are always lenes (singletons)
+    word.multisub(
+        patterns=[
+            rf'([^{vowels}̯])ː',
+            rf'([^{vowels}̯])\1',
+            rf'([ptk])(?![ː͡])',
+            rf'([^͡])([fsʃχ])(?!ː)',
+            ],
+        repls=[r'\1', r'\1', r'\1ː', r'\1\2ː'],
+        description='Fortis-lenis distinction surfaces as geminate-singleton distinction'
+    )
+
     # /ɛ/ > /æ/
     word.sub('ɛ', 'æ')
     # /ei̯/ > /æi̯/

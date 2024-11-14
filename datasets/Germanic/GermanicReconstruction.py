@@ -9,7 +9,11 @@ from transforms.NorthSeaGermanic import (OldEnglish, BritishEnglish, AmericanEng
                                          WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
                                          EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, Afrikaans, Zeelandic, WestFlemish, Limburgish 
-from transforms.HighGerman import SwissGerman, Alsatian, Swabian, Bavarian, StandardGerman, Yiddish, Wymysorys, Hessian, PennsylvaniaGerman, Luxembourgish, Ripuarian
+from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
+                                   Bavarian, UpperFranconian, StandardGerman, 
+                                   Yiddish, Wymysorys, 
+                                   Hessian, PalatineGerman, PennsylvaniaGerman, 
+                                   Luxembourgish, Ripuarian)
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 lang_functions = {
@@ -42,10 +46,12 @@ lang_functions = {
     'Ripuarian':Ripuarian,
     'Luxembourgish':Luxembourgish,
     'Pennsylvania German':PennsylvaniaGerman,
+    'Palatine German':PalatineGerman,
     'Hessian':Hessian,
     'Wymysorys':Wymysorys,
     'Yiddish':Yiddish,
     'Standard German':StandardGerman,
+    'Upper Franconian':UpperFranconian,
     'Bavarian':Bavarian,
     'Swabian':Swabian,
     'Alsatian':Alsatian,

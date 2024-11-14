@@ -671,6 +671,11 @@ def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toPfaelzisch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Palatine German (Pfälzisch)')
+
+    return word
+
 def toHessian(word, pos='', regions=[], **kwargs):
     word.set_stage('Hessian')
 
@@ -907,6 +912,13 @@ Bavarian = Lect(
     regions = [UpperGermany]
 )
 
+UpperFranconian = Lect(
+    name = "Upper Franconian",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman],
+    regions = [UpperGermany]
+)
+
 StandardGerman = Lect(
     name = "Standard German",
     ancestor = MiddleHighGerman,
@@ -943,6 +955,13 @@ PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
+    regions = [CentralGermany]
+)
+
+PalatineGerman = Lect(
+    name = "Palatine German",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
     regions = [CentralGermany]
 )
 

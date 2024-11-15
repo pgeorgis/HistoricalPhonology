@@ -312,12 +312,13 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
-    word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
-             r'\1ː',
-             exception=[r'ː([ʦŋ]|.͡)'],
-             syl_type='ALL',
-             use_context=True,
-             description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
+    if 'Central Germany' not in regions:
+        word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
+                r'\1ː',
+                exception=[r'ː([ʦŋ]|.͡)'],
+                syl_type='ALL',
+                use_context=True,
+                description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
 
 
     # Upper German
@@ -658,8 +659,10 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     if word.pos == 'VERB':
         word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
 
-    # /oː, øː/ > /uː, yː/
-    word.multisub(patterns=['oː', 'øː'], repls=['uː', 'yː'], description='/oː, øː/ > /uː, yː/')
+    # Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/
+    word.multisub(patterns=['ɛː', 'oː', 'øː'],
+                  repls=['iː', 'uː', 'yː'],
+                  description='Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/')
 
     # /uə̯/ > /oː/
     word.sub('uə̯', 'oː')
@@ -674,7 +677,16 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     word.sub('ɑ', 'a')
 
     # /ɡ~ɣ/ > /j/
-    word.sub('(?<![nŋ])[ɡɣ]', 'j', description='/ɡ~ɣ/ > /j/')
+    word.multisub(
+        patterns=['(?<![nŋ])[ɡɣ](?!$|̊)', 'jn̩'],
+        repls=['j', 'jn'],
+        description='/ɡ~ɣ/ > /j/'
+    )
+    # Word-final /g/ > /x/
+    word.sub('ɡ̊?$', 'x', description='Word-final /g/ > /x/')
+    
+    # /ɛj/ sequence merges with /ɛː/
+    word.sub('ɛj', 'ɛː')
 
     # /ʏ/ > /œ/
     word.sub('ʏ', 'œ')

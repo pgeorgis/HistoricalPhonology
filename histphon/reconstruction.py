@@ -175,7 +175,7 @@ class Reflex:
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
 
-    def sub_syl(self, pattern, repl, syl_type, use_context=False, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
+    def sub_syl(self, pattern, repl, syl_type='ALL', use_context=False, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:

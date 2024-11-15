@@ -1,9 +1,9 @@
-Hessian: 6.0% [15/249]
-Average 5.7 innovations
-Average similarity of predicted forms to etyma: 58.57%
+Hessian: 5.6% [14/250]
+Average 5.6 innovations
+Average similarity of predicted forms to etyma: 58.19%
 
-Hessian phones: 27 consonants, 34 vowels
-Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, pʰ, s, t, v, v̥, x, ŋ, ɡ̊, ɣ̥, ʀ, ʃ, ʒ̥, ʣ̥, ʤ̥, ʦ
+Hessian phones: 28 consonants, 34 vowels
+Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, pʰ, s, t, v, v̥, x, z̥, ŋ, ɡ̊, ɣ̊, ʀ, ʃ, ʒ̊, ʣ̥, ʤ̥, ʦ
 Vowels: i, oː, æ̆, ɐ, ɑ, ə, ɛː, ˈa, ˈai̯, ˈau̯, ˈaː, ˈãː, ˈe, ˈeː, ˈẽː, ˈi, ˈiː, ˈĩː, ˈo, ˈoĩ̯, ˈoi̯, ˈoː, ˈõː, ˈu, ˈuː, ˈæ, ˈæː, ˈɑ, ˈɑː, ˈɑ̃i̯, ˈɔ, ˈɛ, ˈɛː, ˈɛ̃ː
 
 "cheese": /kˈɑːsiː/ <*kāsī>
@@ -49,7 +49,7 @@ plˈixt > plˈɪxt	Short high and mid vowels laxen and/or lower
 plˈɪxt		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
-	>Hessian: */ʃpʀˈɑːxə/ - /ʒ̥pʀˈɑːx/ <Schprååch> [-0.38]
+	>Hessian: */ʃpʀˈɑːxə/ - /ʒ̊pʀˈɑːx/ <Schprååch> [-0.38]
 sprˈɑːku		Etymon
 STAGE 1: OLD HIGH GERMAN
 sprˈɑːku > sprˈɑːxxu	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
@@ -257,7 +257,7 @@ bˈeːn > bˈeː	Loss of word-final /n/ after vowels
 bˈeː		Final form
 
 "better": /bˈɑtizɔːː/ <batizô>
-	>Hessian: */bˈɛsɑ/ - /b̥ˈesæ̆/ <bẹssä> [-0.57]
+	>Hessian: */bˈɛsɑ/ - /b̥ˈez̥æ̆/ <bẹssä> [-0.75]
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -397,7 +397,7 @@ bˈɪndən > bˈɪndə	Loss of word-final /n/ after vowels
 bˈɪndə		Final form
 
 "bite": /bˈiːtɑnɑ̃/ <bītaną>
-	>Hessian: */bˈaɪ̯sə/ - /b̥ˈai̯sə/ <baisě> [-0.25]
+	>Hessian: */bˈaɪ̯sə/ - /b̥ˈai̯z̥ə/ <baisě> [-0.44]
 bˈiːtɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -548,7 +548,7 @@ bʀˈuʃt > bʀˈʊʃt	Short high and mid vowels laxen and/or lower
 bʀˈʊʃt		Final form
 
 "day": /dˈɑɣɑz/ <dagaz>
-	>Hessian: */dˈɑːɡ̊/ - /d̥ˈɑːɣ̥/ <Dååch> [-0.43]
+	>Hessian: */dˈɑːɡ̊/ - /d̥ˈɑːɣ̊/ <Dååch> [-0.29]
 dˈɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-(i)z/ suffix
@@ -717,7 +717,7 @@ dˈuːvɑ > dˈuːvə	Unstressed vowels reduce to schwa
 dˈuːvə		Final form
 
 "dwarf": /dwˈerɣɑz/ <dwergaz>
-	>Hessian: */dʋˈɛʀɡ̊/ - /ʦvˈæɐʒ̥/ <Tswȁǎsch> [-0.86]
+	>Hessian: */dʋˈɛʀɡ̊/ - /ʦvˈæɐʒ̊/ <Tswȁǎsch> [-0.71]
 dwˈerɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dwˈerɣɑz > dwˈerɣɑ	Loss of word final /-(i)z/ suffix
@@ -758,6 +758,23 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 5: EARLY NEW HIGH GERMAN
 ˈɛrdə > ˈɛʀdə	/r/ > /ʀ/
 ˈɛʀdə		Final form
+
+"eat": /ˈetɑnɑ̃/ <etaną>
+	>Hessian: */ˈɛsə/ - /ˈɛz̥ə/ <ässě> [-0.4]
+ˈetɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+ˈetɑn > ˈes̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+ˈes̻s̻ɑn > ˈes̻s̻ən	Unstressed vowels reduce to schwa
+ˈes̻s̻ən > ˈessən	/s̻/ merged with /s/
+STAGE 4: EARLY NEW HIGH GERMAN
+ˈessən > ˈesən	Loss of gemination
+ˈesən > ˈɛsən	Short high and mid vowels laxen and/or lower
+STAGE 5: RHINE FRANCONIAN
+ˈɛsən > ˈɛsə	Loss of word-final /n/ after vowels
+ˈɛsə		Final form
 
 "father": /ɸˈɑðɛːr/ <fadēr>
 	>Hessian: */fˈɑːdɑ/ - /fˈad̥æ̆/ <Faddä> [-0.71]
@@ -1058,7 +1075,7 @@ fʀˈiʃ > fʀˈɪʃ	Short high and mid vowels laxen and/or lower
 fʀˈɪʃ		Final form
 
 "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>Hessian: */fˈoːɡl̩/ - /fˈoːɣ̥l̩/ <Foochl> [-0.25]
+	>Hessian: */fˈoːɡl̩/ - /fˈoːɣ̊l̩/ <Foochl> [-0.25]
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1447,7 +1464,7 @@ hˈɛrʦə > hˈɛʀʦə	/r/ > /ʀ/
 hˈɛʀʦə		Final form
 
 "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>Hessian: */lˈɑxə/ - /lˈaɣ̥ə/ <lachě> [-0.5]
+	>Hessian: */lˈɑxə/ - /lˈaɣ̊ə/ <lachě> [-0.5]
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1901,7 +1918,7 @@ lˈiə̯v̥ > lˈiːv̥	/iə̯/ > /iː/
 lˈiːv̥		Final form
 
 "tell lies": /lˈeu̯ɣɑnɑ̃/ <leuganą>
-	>Hessian: */lˈiːɡə/ - /lˈiʒ̥ə/ <lischě> [-0.33]
+	>Hessian: */lˈiːɡə/ - /lˈiʒ̊ə/ <lischě> [-0.33]
 lˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈeu̯ɣɑnɑ̃ > lˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2142,7 +2159,7 @@ mˈaɪ̯zə > mˈaɪ̯sə	/z/ > /s/
 mˈaɪ̯sə		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
-	>Hessian: */nˈɑːɡl̩/ - /nˈɑːɣ̥l̩/ <Nååchl> [-0.25]
+	>Hessian: */nˈɑːɡl̩/ - /nˈɑːɣ̊l̩/ <Nååchl> [-0.25]
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of word final /-(i)z/ suffix
@@ -2305,7 +2322,7 @@ STAGE 5: RHINE FRANCONIAN
 ʀˈeːxə		Final form
 
 "rain": /rˈeɣnɑ̃/ <regną>
-	>Hessian: */ʀˈeːɡn̩/ - /ʀˈɛːʒ̥ə/ <Rääschě> [-0.57]
+	>Hessian: */ʀˈeːɡn̩/ - /ʀˈɛːʒ̊ə/ <Rääschě> [-0.57]
 rˈeɣnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2349,7 +2366,7 @@ STAGE 5: RHINE FRANCONIAN
 ʀˈaɪ̯x		Final form
 
 "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>Hessian: */sˈɛːɡə/ - /sˈɑːɣ̥ə/ <sååchě> [-0.43]
+	>Hessian: */sˈɛːɡə/ - /sˈɑːɣ̊ə/ <sååchě> [-0.43]
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2550,7 +2567,7 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʃˈɪld̥		Final form
 
 "shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
-	>Hessian: */ʃˈiːsə/ - /ʃˈiːʒ̥ə/ <schiischě> [-0.29]
+	>Hessian: */ʃˈiːsə/ - /ʃˈiːʒ̊ə/ <schiischě> [-0.29]
 skˈeu̯tɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2614,7 +2631,7 @@ STAGE 6: RHINE FRANCONIAN
 ʃlˈɑːfə		Final form
 
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Hessian: */sˈiːxə/ - /sˈuɣ̥ə/ <suchě> [-0.5]
+	>Hessian: */sˈiːxə/ - /sˈuɣ̊ə/ <suchě> [-0.5]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2682,7 +2699,7 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ʃtˈuə̯l		Final form
 
 "suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>Hessian: */sˈuːɡə/ - /sˈau̯ɣ̥ə/ <sauchě> [-0.5]
+	>Hessian: */sˈuːɡə/ - /sˈau̯ɣ̊ə/ <sauchě> [-0.5]
 sˈuːɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3032,7 +3049,7 @@ wˈɑʀm > ʋˈɑʀm	/w/ > /ʋ/
 ʋˈɑʀm		Final form
 
 "water": /wˈɑtɔːr/ <watōr>
-	>Hessian: */ʋˈɑsɑ/ - /vˈasæ̆/ <Wassä> [-0.67]
+	>Hessian: */ʋˈɑsɑ/ - /vˈaz̥æ̆/ <Wassä> [-0.86]
 wˈɑtɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
@@ -3162,6 +3179,24 @@ STAGE 5: RHINE FRANCONIAN
 ʋˈɪnʦəʀ > ʋˈɪnʦɑ	Unstressed /əʀ/ > /ɑ/
 ʋˈɪnʦɑ		Final form
 
+"know": /wˈitɑnɑ̃/ <witaną>
+	>Hessian: */ʋˈɪsə/ - /vˈiz̥ə/ <wizsě> [-0.67]
+wˈitɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+wˈitɑnɑ̃ > wˈitɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+wˈitɑn > wˈis̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 3: MIDDLE HIGH GERMAN
+wˈis̻s̻ɑn > wˈis̻s̻ən	Unstressed vowels reduce to schwa
+wˈis̻s̻ən > wˈissən	/s̻/ merged with /s/
+STAGE 4: EARLY NEW HIGH GERMAN
+wˈissən > wˈisən	Loss of gemination
+wˈisən > ʋˈisən	/w/ > /ʋ/
+ʋˈisən > ʋˈɪsən	Short high and mid vowels laxen and/or lower
+STAGE 5: RHINE FRANCONIAN
+ʋˈɪsən > ʋˈɪsə	Loss of word-final /n/ after vowels
+ʋˈɪsə		Final form
+
 "we": /wˈiːz/ <wīz>
 	>Hessian: */ʋˈaɪ̯/ - /mˈiːɐ/ <miiǎ> [-0.8]
 wˈiːz		Etymon
@@ -3221,7 +3256,7 @@ STAGE 5: RHINE FRANCONIAN
 ʋˈʊndɑ		Final form
 
 "wish": /wˈunskijɑnɑ̃/ <wunskijaną>
-	>Hessian: */ʋˈʏnʃə/ - /vˈinʒ̥ə/ <winnschě> [-0.57]
+	>Hessian: */ʋˈʏnʃə/ - /vˈinʒ̊ə/ <winnschě> [-0.57]
 wˈunskijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈunskijɑnɑ̃ > wˈunskijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3517,23 +3552,6 @@ STAGE 2: WEST GERMANIC
 ˈɑːlɑz > ˈɑːlɑ	Loss of word final /-(i)z/ suffix
 ˈɑːlɑ > ˈɑːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈɑːl		Final form
-
-"eat": /ˈetɑnɑ̃/ <etaną>
-	>Hessian: /ˈɛsə/ <ässě> (7 changes)
-ˈetɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD HIGH GERMAN
-ˈetɑn > ˈes̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: MIDDLE HIGH GERMAN
-ˈes̻s̻ɑn > ˈes̻s̻ən	Unstressed vowels reduce to schwa
-ˈes̻s̻ən > ˈessən	/s̻/ merged with /s/
-STAGE 4: EARLY NEW HIGH GERMAN
-ˈessən > ˈesən	Loss of gemination
-ˈesən > ˈɛsən	Short high and mid vowels laxen and/or lower
-STAGE 5: RHINE FRANCONIAN
-ˈɛsən > ˈɛsə	Loss of word-final /n/ after vowels
-ˈɛsə		Final form
 
 "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
 	>Hessian: /fˈiːlə/ <fiilě> (10 changes)

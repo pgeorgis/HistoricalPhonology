@@ -463,10 +463,15 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
     
     # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
     word.multisub(
-        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'kʰ?(?![ˈ{vowels}])', 'k', 'ɡ̊?'],
-        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊'],
-        description="Binnendeutsche Konsonantenschwächung: all plosives become lenes"
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'kʰ?(?![ˈ{vowels}])', 'k', 'ɡ̊?',
+                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
+                  ],
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', r'\1z̥', r'\1v̥', r'\1ɣ̊'],
+        description="Binnendeutsche Konsonantenschwächung: obstruents undergo lenition"
     )
+    
     # Intervocalic /d/ > /ɾ/
     word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
     # Intervocalic /b̥/ > /β/

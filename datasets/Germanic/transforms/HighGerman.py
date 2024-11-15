@@ -639,7 +639,15 @@ def toCentralFranconian(word, pos='', regions=[], **kwargs):
     word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
 
     # /x/ > /ɕ/ except adjacent to back vowels
-    word.sub(r'x(?!ˈ?[aɑoɔuʊ])', 'ɕ', exception=[r'[aɑoɔuʊ][ː̯]*ɕ'], description='/x/ > /ɕ/ except adjacent to back vowels')
+    word.set_rule(
+        patterns=[r'x(?!ˈ?[aɑoɔuʊ])'],
+        repls=['ɕ'], 
+        exception=[r'[aɑoɔuʊ][ː̯ə]*ɕ'],
+        description='/x/ > /ɕ/ except adjacent to back vowels')
+    word.set_rule(
+        patterns=[r'ɕ(?=ˈ?[aɑoɔuʊ])', r'([aɑoɔuʊ][ː̯ə]*)ɕ'],
+        repls=['x', r'\1x'],
+        description='/ɕ/ > /x/ adjacent to back vowels')
 
     return word
 
@@ -650,14 +658,20 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     if word.pos == 'VERB':
         word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
 
-    # /ɑ/ > /a/
-    word.sub('ɑ', 'a')
-
     # /oː, øː/ > /uː, yː/
     word.multisub(patterns=['oː', 'øː'], repls=['uː', 'yː'], description='/oː, øː/ > /uː, yː/')
 
-    # /aː/ > /oː/
-    word.sub('aː', 'oː')
+    # /uə̯/ > /oː/
+    word.sub('uə̯', 'oː')
+
+    # /aː/ merged with /ɑː/
+    word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
+
+    # /ɑː/ > /oː/
+    word.sub('ɑː', 'oː')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
 
     # /ɡ~ɣ/ > /j/
     word.sub('(?<![nŋ])[ɡɣ]', 'j', description='/ɡ~ɣ/ > /j/')

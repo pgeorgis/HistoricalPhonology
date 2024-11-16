@@ -130,12 +130,14 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             description='Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant'
         )
 
-    # Central German: geminate /ɣɣ/ > /ɡɡ/
-    if 'Central Germany' in regions:
+    # North Central German: geminate /ɣɣ/ > /ɡɡ/
+    if 'North Rhine' in regions:
         word.sub('ɣɣ', 'ɡɡ', description='/ɣɣ/ > /ɡɡ/')
         word.sub('β', 'v')
+    if "South Rhine" in regions: # /β/ > /v/ medially
+        word.sub(rf'β(?=ˈ?[{vowels}])', 'v')
     # /β, ɣ/ > /b, ɡ/ in all positions
-    else:
+    if 'North Rhine' not in regions:
         word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
     # /gg/ > /g/ in verbal infinitives by analogy with third person singular form
@@ -145,7 +147,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             word.sub('ɡɡ(?=.n$)', 'ɡ', description='/gg/ > /g/ in verbal infinitives by analogy with third person singular form')
 
     # High German consonant shift: Phase 3 (~8-9th century)
-    # Not in Central Franconian (Luxembourgish, Ripuarian)
+    # Not in Central German
     if 'Central Germany' not in regions:
         word.multisub(
             patterns=[fr'([{vowels}])d+(?!d?l)', 'd(?!l)'], # blocked if followed by /l/
@@ -352,13 +354,6 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     # /mb/ simplifies to /mm/
     word.sub('mb', 'mm', description='/mb/ simplifies to /mm/')
 
-    # # Lengthening of stressed short vowels in open syllables
-    # word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː',
-    #              syl_type='OPEN',
-    #              split_affricate=True,
-    #              exception=[r'ː(ʦ|.͡)'],
-    #              description='Lengthening of stressed short vowels in open syllables')
-
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
@@ -377,7 +372,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
-    if "Upper Germany" not in regions:
+    if "Upper Germany" not in regions and "South Rhine" not in regions:
         word.sub('r', 'ʀ')
     # /w/ > /ʋ/
     word.sub('w', 'ʋ')
@@ -788,51 +783,145 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
 def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Rhine Franconian')
+    
+    word.end_rule(id='Germanic short vowel laxening')
+    
+    # Final /ə/ lost except after nasals
+    word.sub('(?<![mnŋ])ə$', '', description='Final /ə/ lost')
 
     # /aʊ̯/ > /aː/
     word.sub('aʊ̯', 'aː')
 
-    # /y, ø/ unrounded and merged with /i, e/
+    # /y, ʏ, ø, œ/ unrounded and merged with /i, ɪ, e, ɛ/
     word.multisub(
-        patterns=['y', 'ø'],
-        repls=['i', 'e'],
-        description='/y, ø/ unrounded and merged with /i, e/'
+        patterns=['y', 'ʏ', 'ø', 'œ'],
+        repls=['i', 'ɪ', 'e', 'ɛ'],
+        description='/y, ʏ, ø, œ/ unrounded and merged with /i, ɪ, e, ɛ/'
     )
 
-    # /iː/ > /aɪ̯/
-    word.sub('iː', 'aɪ̯')
+    # /uː/ > /aʊ̯/
+    word.sub('uː', 'aʊ̯')
+    # /iː/ > /ɛɪ̯/ > /aɪ̯/
+    word.sub('iː', 'ɛɪ̯')
+    word.sub('ɛ(ɪ̯|j)', 'aɪ̯', description='/ɛɪ̯/ > /aɪ̯/')
 
-    # /aː/ > /ɔː/
-    word.sub('aː', 'ɔː')
-
-    # /iə̯/ > /iː/
-    word.sub('iə̯', 'iː')
+    # /iə̯, uə̯/ > /iː, uː/
+    word.multisub(
+        patterns=['iə̯', 'uə̯'],
+        repls=['iː', 'uː'],
+        description='/iə̯, uə̯/ > /iː, uː/'
+    )
 
     # Loss of word-final /n/ after vowels
     word.sub(rf'([{vowels}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
+    
+    # Medial /nd/ reduced to /n/
+    word.sub('nd(?!̥?$)', 'n', description='') 
 
     # /z/ > /s/
     word.sub('z', 's')
 
-    # Unstressed /əʀ/ > /ɑ/
-    word.sub('(?<!ˈ)əʀ', 'ɑ', description='Unstressed /əʀ/ > /ɑ/')
+    # Final /ŋɡ̊/ > /ŋ/
+    word.sub('ŋɡ̊?$', 'ŋ', description='Final /ŋɡ/ > /ŋ/')
+    
+    # Initial /k/ acquires aspiration
+    if 'Pennsylvania' not in regions:
+        word.sub('^k(?!n)', 'kʰ', description='Initial /k/ acquires aspiration')
+
+    # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
+    word.multisub(
+        patterns=['p', 't', 'k(?!ʰ)',
+                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
+                  ],
+        repls=['b', 'd', 'ɡ', r'\1z̥', r'\1v̥', r'\1ɣ̊'],
+        description="Binnendeutsche Konsonantenschwächung: obstruents undergo lenition"
+    )
+
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ʀ/')
 
     return word
 
-def toPennsylvaniaGerman(word, pos='', regions=[], **kwargs):
-    word.set_stage('Pennsylvania German')
-
-    word.sub('ʀ', 'ɾ')
-
-    return word
 
 def toPfaelzisch(word, pos='', regions=[], **kwargs):
     word.set_stage('Palatine German (Pfälzisch)')
+    
+    word.sub('ɑː', 'ɔː')
+
+    if 'Pennsylvania' in regions:
+        word.set_stage('Pennsylvania German')
+        # /aː/ merged with /ɑː/
+        word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
+        
+        # /ɑː/ > /ɔː/
+        word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
+        
+        # Short /ɑ/ > /a/
+        word.sub('ɑ', 'a')
+
+        # /ɐ/ (from vocalized /r/) > /ɑ/
+        word.sub('ɐ', 'ɑ', description='/ɐ/ (from vocalized /r/) > /ɑ/')
+        
+        # /r/ > /ɾ/
+        word.sub('r', 'ɾ')
+
+        return word
+
+    # /aː/ > /ɑː/
+    word.sub('aː', 'ɑː')
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː')
+    # /ʊ/ > /u/
+    word.sub('ʊ(?!̯)', 'u', description='/ʊ/ > /u/')
+    # /ʋ/ > /β/
+    word.sub('ʋ', 'β')
+
+    # All lenes become voiceless
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='All lenes become voiceless'
+    )
+    # /ʦ/ > /ʣ̥/
+    word.sub('ʦ', 'ʣ̥')
 
     return word
 
 def toHessian(word, pos='', regions=[], **kwargs):
     word.set_stage('Hessian')
+
+    word.sub('aʊ̯', 'au̯')
+    #word.sub('aɪ̯', 'oi̯')
+    #word.sub('aɪ̯', 'ai̯')
+    word.sub('ɪ', 'i') # TODO should maybe have never become lax in the first place, same with ʊ
+    word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆')
+    # Short /ɑ/ > /a/ except before nasals
+    word.sub('ɑ(?![ːmnŋ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
+    
+    # /ʊ, ɔ/ > /o/
+    word.sub('[ʊɔ](?!̯)', 'o', description='/ʊ, ɔ/ > /o/')
+    # /o/ > /ɔ/ before /r/
+    word.sub('o(?=[rʀɐ]|æ̆)', 'ɔ', description='/o/ > /ɔ/ before /r/')
+    
+    word.sub('r', 'ʀ')
+    word.sub('ʋ', 'v')
+    
+    # All lenes become voiceless
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='All lenes become voiceless'
+    )
+    
+    # Before sonorants lenes are merged with fortes
+    word.multisub(
+        patterns=[r'b̥([rʀln]([^̩]|$))', r'd̥([rʀln]([^̩]|$))', r'ɡ̊([rʀln]([^̩]|$))'],
+        repls=[r'p\1', r't\1', r'k\1'],
+        syl_type='ALL',
+        description='Before sonorants lenes are merged with fortes',
+        uncertain=True
+    )
 
     return word
 
@@ -1044,6 +1133,9 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
 # Define regions
 UpperGermany = Region(name='Upper Germany')
 CentralGermany = Region(name='Central Germany')
+NorthRhine = Region(name='North Rhine', macroregion=CentralGermany)
+SouthRhine = Region(name='South Rhine', macroregion=CentralGermany)
+Pennsylvania = Region(name='Pennsylvania', macroregion=SouthRhine)
 Switzerland = Region(name='Switzerland', macroregion=UpperGermany)
 
 # Define lects
@@ -1116,33 +1208,33 @@ Luxembourgish = Lect(
     name = "Luxembourgish",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
-    regions = [CentralGermany]
+    regions = [NorthRhine]
 )
 
 Ripuarian = Lect(
     name = "Ripuarian",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
-    regions = [CentralGermany]
+    regions = [NorthRhine]
 )
 
 PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toRhineFranconian, toPennsylvaniaGerman],
-    regions = [CentralGermany]
+    innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
+    regions = [Pennsylvania]
 )
 
 PalatineGerman = Lect(
     name = "Palatine German",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
-    regions = [CentralGermany]
+    regions = [SouthRhine]
 )
 
 Hessian = Lect(
     name = "Hessian",
     ancestor = MiddleHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toHessian],
-    regions = [CentralGermany]
+    regions = [SouthRhine]
 )

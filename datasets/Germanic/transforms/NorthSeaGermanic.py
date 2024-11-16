@@ -285,7 +285,7 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     word.sub('̃', '', description='Loss of nasal vowels')
 
     # Loss of voiceless sonorants
-    word.sub('(?<=[lr])̥', '', description='Loss of voiceless sonorants')
+    word.sub('(?<=[lrn])̥', '', description='Loss of voiceless sonorants')
 
     # /æː/ > /ɛː/
     word.sub('æː', 'eː')
@@ -294,6 +294,9 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     word.sub('ɑu̯', 'ɑː')
     # /ɑi̯/ > /eː/
     word.sub('ɑi̯', 'eː', description='/ɑi̯/ > /eː/')
+
+    # Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
+    word.sub(r'(ˈ?)[ei](?=x[xst])', r'j\1u', description='Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/')
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
@@ -317,8 +320,12 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     # Loss of /-i/ suffix
     word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
 
-    # /θ/ > /t/
-    word.sub('θ', 't')
+    # /θ/ > /t/ initially, > /d/ elsewhere
+    word.multisub(
+        patterns=['^θ', 'θ'],
+        repls=['t', 'd'],
+        description='/θ/ > /t/ initially, > /d/ elsewhere'
+    )
 
     word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
 
@@ -330,9 +337,12 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     if word.pos in 'VERB':
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    
     word.set_stage('Modern Frisian')
+    
     if 'West Friesland' not in regions:
-
     # East + North Frisian
         word.sub('ɑː', 'oː')
         word.sub('eu̯', 'iː')
@@ -342,10 +352,23 @@ def toFrisian(word, pos='', regions=[], **kwargs):
 def toWestFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage("West Frisian")
     word.sub('w', 'ʋ')
+    
+    # /r/ lost before coronals /n, s, t, d/
     word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
-    word.sub('eː', 'iə̯')
-    word.sub('ɑː', 'ɪə̯')
-    word.sub('oː', 'uə̯')
+
+    # Short /i/ > /ɪ/
+    word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
+
+    # Long vowels break into diphthongs
+    word.multisub(
+        patterns=['eː', 'ɑː', 'oː'],
+        repls=['iə̯', 'ɪə̯', 'uə̯'],
+        description='Long vowels break into diphthongs'
+    )
+
+    # /eʝ/ > /ɛi̯/
+    word.sub('eʝ', 'ɛi̯')
+
     return word
 
 def toSaterlandFrisian(word, pos='', regions=[], **kwargs):
@@ -510,8 +533,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle English')
 
-    # /l̥, r̥/ merged with voiced equivalents /l, r/
-    word.sub(r'([lr])̥', r'\1', description='/l̥, r̥/ merged with voiced equivalents /l, r/')
+    # /l̥, r̥, n̥/ merged with voiced equivalents /l, r, n/
+    word.sub(r'([lrn])̥', r'\1', description='/l̥, r̥, n̥/ merged with voiced equivalents /l, r, n/')
 
     # # Homorganic lengthening:
     # # Vowels lengthened before /ld/, /mb/, /nd/, /rd/, probably also /ŋɡ/, /rl/, /rn/, when not followed by a third consonant or two consonants and two syllables
@@ -616,7 +639,7 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
 
     # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
     word.multisub(
-        patterns=['əɪ̯', 'ɛː(?!.̯)', 'əu̯', 'oː(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eː(?!.̯)'],
+        patterns=['əɪ̯', 'ɛː(?!.̯)', 'əu̯', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eː(?!.̯)'],
         repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
         description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
     )
@@ -648,12 +671,13 @@ def toBritishEnglish(word, pos='', regions=[], **kwargs):
 
     # /ʌɪ̯/ > /aɪ̯/ (20th century)
     word.sub('ʌɪ̯', 'aɪ̯')
+    word.sub('ʌ', 'ɐ')
     # /oʊ̯/ > /əɪ̯/ (20th century)
     word.sub('oʊ̯', 'əʊ̯')
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[r'əɹ', 'ʌɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
+        patterns=[r'əɹ', '[ʌɐ]ɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
         repls=[r'ɹ', 'ɜː', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening')
 

@@ -1,6 +1,6 @@
-Insular North Frisian: 3.3% [9/274]
-Average 4.2 innovations
-Average similarity of predicted forms to etyma: 51.07%
+Insular North Frisian: 3.6% [10/274]
+Average 4.4 innovations
+Average similarity of predicted forms to etyma: 51.75%
 
 Insular North Frisian phones: 27 consonants, 24 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, lʲ, m, n, nʲ, p, pʰ, r, s, t, tʰ, tʲ, v, x, z, ç, ŋ, ɡ, ɾ, ʃ
@@ -47,11 +47,13 @@ STAGE 5: NORTH FRISIAN
 sˈirək		Final form
 
 "plight": /plˈixti/ <*plihti>
-	>Insular North Frisian: */plˈixt/ - /pʰlˈɪçt/ <Plicht> [-0.43]
+	>Insular North Frisian: */pljˈyxt/ - /pʰlˈɪçt/ <Plicht> [-0.57]
 plˈixti		Etymon
 STAGE 1: OLD FRISIAN
-plˈixti > plˈixt	Loss of /-i/ suffix
-plˈixt		Final form
+plˈixti > pljˈuxti	Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
+pljˈuxti > pljˈyxti	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+pljˈyxti > pljˈyxt	Loss of /-i/ suffix
+pljˈyxt		Final form
 
 "speech": /sprˈɑːku/ <*sprāku>
 	>Insular North Frisian: */sprˈɛːkə/ - /sprˈɔːk/ <Spraak> [-0.25]
@@ -118,13 +120,15 @@ STAGE 3: NORTH FRISIAN
 ˈiːn		Final form
 
 "egg": /ˈɑjjɑ̃/ <ajją>
-	>Insular North Frisian: */ˈejj/ - /ˈaɪ̯/ <Ai> [-0.75]
+	>Insular North Frisian: */ˈej/ - /ˈaɪ̯/ <Ai> [-0.75]
 ˈɑjjɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑjjɑ̃ > ˈɑjj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: NORTH SEA GERMANIC
 ˈɑjj > ˈejj	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-ˈejj		Final form
+STAGE 3: MIDDLE FRISIAN
+ˈejj > ˈej	Loss of gemination
+ˈej		Final form
 
 "old": /ˈɑldɑz/ <aldaz>
 	>Insular North Frisian: */ˈæld/ - /ˈɔa̯l/ <ual> [-0.8]
@@ -137,15 +141,17 @@ STAGE 2: ANGLO-FRISIAN
 ˈæld		Final form
 
 "all": /ˈɑllɑz/ <allaz>
-	>Insular North Frisian: */ˈɑll/ - /ˈal/ <al> [-0.5]
+	>Insular North Frisian: */ˈɑl/ - /ˈal/ <al> [-0.33]
 ˈɑllɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑllɑz > ˈɑllɑ	Loss of word final /-z/ suffix
 ˈɑllɑ > ˈɑll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈɑll		Final form
+STAGE 2: MIDDLE FRISIAN
+ˈɑll > ˈɑl	Loss of gemination
+ˈɑl		Final form
 
 "other": /ˈɑnθerɑz/ <anþeraz>
-	>Insular North Frisian: */ˈuːtər/ - /ˈʏɾɐ/ <üđer> [-0.83]
+	>Insular North Frisian: */ˈuːdər/ - /ˈʏɾɐ/ <üđer> [-0.83]
 ˈɑnθerɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑnθerɑz > ˈɑnθerɑ	Loss of word final /-z/ suffix
@@ -155,22 +161,23 @@ STAGE 2: ANGLO-FRISIAN
 ˈɑ̃ːθer > ˈõːθer	/ɑ̃ː, ɑːN/ merged with /õː, oːN/
 STAGE 3: OLD FRISIAN
 ˈõːθer > ˈoːθer	Loss of nasal vowels
-ˈoːθer > ˈoːter	/θ/ > /t/
+ˈoːθer > ˈoːder	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
-ˈoːter > ˈoːtər	Unstressed vowels reduced to schwa
+ˈoːder > ˈoːdər	Unstressed vowels reduced to schwa
 STAGE 5: NORTH FRISIAN
-ˈoːtər > ˈuːtər	/oː/ > /uː/
-ˈuːtər		Final form
+ˈoːdər > ˈuːdər	/oː/ > /uː/
+ˈuːdər		Final form
 
 "apple": /ˈɑpluz/ <apluz>
-	>Insular North Frisian: */ˈɑpplə/ - /ˈɔːpəl/ <Aapel> [-0.67]
+	>Insular North Frisian: */ˈɑplə/ - /ˈɔːpəl/ <Aapel> [-0.67]
 ˈɑpluz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑpluz > ˈɑplu	Loss of word final /-(i)z/ suffix
 ˈɑplu > ˈɑpplu	West Germanic gemination before /l/
 STAGE 2: MIDDLE FRISIAN
 ˈɑpplu > ˈɑpplə	Unstressed vowels reduced to schwa
-ˈɑpplə		Final form
+ˈɑpplə > ˈɑplə	Loss of gemination
+ˈɑplə		Final form
 
 "ape": /ˈɑpɔːː/ <apô>
 	>Insular North Frisian: */ˈɑpə/ - /ˈɔːp/ <Aap> [-0.75]
@@ -313,7 +320,7 @@ bˈeu̯də > bˈiːdə	/eu̯/ > /iː/
 bˈiːdə		Final form
 
 "request": /bˈiðjɑnɑ̃/ <bidjaną>
-	>Insular North Frisian: */bˈiddə/ - /bˈɛɾ/ <ber> [-0.67]
+	>Insular North Frisian: */bˈidə/ - /bˈɛɾ/ <ber> [-0.6]
 bˈiðjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -324,7 +331,8 @@ bˈiddjɑn > bˈiddɑn	/j/ is lost following two consonants
 STAGE 3: MIDDLE FRISIAN
 bˈiddɑn > bˈiddən	Unstressed vowels reduced to schwa
 bˈiddən > bˈiddə	Verbal /-ən/ suffix reduces to /-ə/
-bˈiddə		Final form
+bˈiddə > bˈidə	Loss of gemination
+bˈidə		Final form
 
 "bind": /bˈindɑnɑ̃/ <bindaną>
 	>Insular North Frisian: */bˈində/ - /bˈɪnʲ/ <binj> [-0.5]
@@ -420,27 +428,28 @@ brˈeu̯st > brˈiːst	/eu̯/ > /iː/
 brˈiːst		Final form
 
 "brew": /brˈewwɑnɑ̃/ <brewwaną>
-	>Insular North Frisian: */brˈevvə/ - /brˈuː/ <bruu> [-0.57]
+	>Insular North Frisian: */brˈevə/ - /brˈuː/ <bruu> [-0.5]
 brˈewwɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈewwɑnɑ̃ > brˈewwɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE FRISIAN
 brˈewwɑn > brˈewwən	Unstressed vowels reduced to schwa
 brˈewwən > brˈewwə	Verbal /-ən/ suffix reduces to /-ə/
+brˈewwə > brˈewə	Loss of gemination
 STAGE 3: NORTH FRISIAN
-brˈewwə > brˈevvə	/w/ > /v/
-brˈevvə		Final form
+brˈewə > brˈevə	/w/ > /v/
+brˈevə		Final form
 
 "brother": /brˈɔːθɛːr/ <brōþēr>
-	>Insular North Frisian: */brˈɔːtər/ - /brˈœɾɐ/ <Bröđer> [-0.62]
+	>Insular North Frisian: */brˈɔːdər/ - /brˈœɾɐ/ <Bröđer> [-0.62]
 brˈɔːθɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈɔːθɛːr > brˈɔːθɛr	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD FRISIAN
-brˈɔːθɛr > brˈɔːtɛr	/θ/ > /t/
+brˈɔːθɛr > brˈɔːdɛr	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
-brˈɔːtɛr > brˈɔːtər	Unstressed vowels reduced to schwa
-brˈɔːtər		Final form
+brˈɔːdɛr > brˈɔːdər	Unstressed vowels reduced to schwa
+brˈɔːdər		Final form
 
 "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
 	>Insular North Frisian: */brˈyj/ - /brˈœç/ <Bröch> [-0.4]
@@ -488,20 +497,20 @@ dˈoːd > dˈuːd	/oː/ > /uː/
 dˈuːd		Final form
 
 "death": /dˈɑu̯θuz/ <dauþuz>
-	>Insular North Frisian: */dˈuːtə/ - /dˈɔa̯ɾ/ <Duar> [-0.67]
+	>Insular North Frisian: */dˈuːdə/ - /dˈɔa̯ɾ/ <Duar> [-0.67]
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD FRISIAN
 dˈɑu̯θu > dˈɑːθu	/ɑu̯/ > /ɑː/
-dˈɑːθu > dˈɑːtu	/θ/ > /t/
+dˈɑːθu > dˈɑːdu	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
-dˈɑːtu > dˈɑːtə	Unstressed vowels reduced to schwa
+dˈɑːdu > dˈɑːdə	Unstressed vowels reduced to schwa
 STAGE 4: MODERN FRISIAN
-dˈɑːtə > dˈoːtə	/ɑː/ > /oː/
+dˈɑːdə > dˈoːdə	/ɑː/ > /oː/
 STAGE 5: NORTH FRISIAN
-dˈoːtə > dˈuːtə	/oː/ > /uː/
-dˈuːtə		Final form
+dˈoːdə > dˈuːdə	/oː/ > /uː/
+dˈuːdə		Final form
 
 "animal": /dˈeu̯zɑ̃/ <deuzą>
 	>Insular North Frisian: */dˈiːr/ - /dˈiːɐxt/ <Diirt> [-0.43]
@@ -635,15 +644,15 @@ STAGE 5: NORTH FRISIAN
 ˈiːl		Final form
 
 "earth": /ˈerθɔː/ <erþō>
-	>Insular North Frisian: */ˈertə/ - /ˈøːɐxt/ <Öört> [-0.83]
+	>Insular North Frisian: */ˈerdə/ - /ˈøːɐxt/ <Öört> [-0.83]
 ˈerθɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD FRISIAN
-ˈerθɔ > ˈertɔ	/θ/ > /t/
+ˈerθɔ > ˈerdɔ	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
-ˈertɔ > ˈertə	Unstressed vowels reduced to schwa
-ˈertə		Final form
+ˈerdɔ > ˈerdə	Unstressed vowels reduced to schwa
+ˈerdə		Final form
 
 "eat": /ˈetɑnɑ̃/ <etaną>
 	>Insular North Frisian: */ˈetə/ - /ˈiːt/ <iit> [-0.75]
@@ -683,7 +692,7 @@ fˈestiː > fˈestə	Unstressed vowels reduced to schwa
 fˈestə		Final form
 
 "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Insular North Frisian: */fˈevvər/ - /fjˈuːɐ/ <fjuur> [-0.86]
+	>Insular North Frisian: */fˈevər/ - /fjˈuːɐ/ <fjuur> [-0.83]
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -692,22 +701,23 @@ STAGE 2: WEST GERMANIC
 ɸˈewwɔr > fˈewwɔr	/ɸ/ > /f/
 STAGE 3: MIDDLE FRISIAN
 fˈewwɔr > fˈewwər	Unstressed vowels reduced to schwa
+fˈewwər > fˈewər	Loss of gemination
 STAGE 4: NORTH FRISIAN
-fˈewwər > fˈevvər	/w/ > /v/
-fˈevvər		Final form
+fˈewər > fˈevər	/w/ > /v/
+fˈevər		Final form
 
 "feather": /ɸˈeθrɔː/ <feþrō>
-	>Insular North Frisian: */fˈetrə/ - /fˈɛɾɐ/ <Feđer> [-0.67]
+	>Insular North Frisian: */fˈedrə/ - /fˈɛɾɐ/ <Feđer> [-0.67]
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 ɸˈeθrɔ > fˈeθrɔ	/ɸ/ > /f/
 STAGE 3: OLD FRISIAN
-fˈeθrɔ > fˈetrɔ	/θ/ > /t/
+fˈeθrɔ > fˈedrɔ	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
-fˈetrɔ > fˈetrə	Unstressed vowels reduced to schwa
-fˈetrə		Final form
+fˈedrɔ > fˈedrə	Unstressed vowels reduced to schwa
+fˈedrə		Final form
 
 "five": /ɸˈimɸ/ <fimf>
 	>Insular North Frisian: */fˈiːf/ - /fˈɪf/ <fif> [-0.4]
@@ -730,7 +740,7 @@ STAGE 1: WEST GERMANIC
 fˈiŋɡr		Final form
 
 "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Insular North Frisian: */fˈiːtə/ - /fˈɪnʲ/ <finj> [-0.67]
+	>Insular North Frisian: */fˈiːdə/ - /fˈɪnʲ/ <finj> [-0.67]
 ɸˈinθɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -739,11 +749,11 @@ STAGE 2: ANGLO-FRISIAN
 fˈinθɑn > fˈĩːθɑn	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
 STAGE 3: OLD FRISIAN
 fˈĩːθɑn > fˈiːθɑn	Loss of nasal vowels
-fˈiːθɑn > fˈiːtɑn	/θ/ > /t/
+fˈiːθɑn > fˈiːdɑn	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
-fˈiːtɑn > fˈiːtən	Unstressed vowels reduced to schwa
-fˈiːtən > fˈiːtə	Verbal /-ən/ suffix reduces to /-ə/
-fˈiːtə		Final form
+fˈiːdɑn > fˈiːdən	Unstressed vowels reduced to schwa
+fˈiːdən > fˈiːdə	Verbal /-ən/ suffix reduces to /-ə/
+fˈiːdə		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
 	>Insular North Frisian: */fˈisk/ - /fˈɛsk/ <Fesk> [-0.2]
@@ -918,19 +928,6 @@ STAGE 4: NORTH FRISIAN
 fˈolɣə > fˈɔlɣə	Short /o/ > /ɔ/
 fˈɔlɣə		Final form
 
-"full": /ɸˈullɑz/ <fullaz>
-	>Insular North Frisian: */fˈɔll/ - /fˈɔl/ <fol> [-0.2]
-ɸˈullɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-ɸˈollɑz > ɸˈollɑ	Loss of word final /-z/ suffix
-ɸˈollɑ > ɸˈoll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈoll > fˈoll	/ɸ/ > /f/
-STAGE 3: NORTH FRISIAN
-fˈoll > fˈɔll	Short /o/ > /ɔ/
-fˈɔll		Final form
-
 "for": /ɸˈuri/ <furi>
 	>Insular North Frisian: */fˈyr/ - /fˈɔa̯/ <fuar> [-0.6]
 ɸˈuri		Etymon
@@ -1066,18 +1063,18 @@ STAGE 4: NORTH FRISIAN
 ɡˈɔd		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
-	>Insular North Frisian: */ɡˈɔlt/ - /ɡˈʊl/ <Gul> [-0.4]
+	>Insular North Frisian: */ɡˈɔld/ - /ɡˈʊl/ <Gul> [-0.4]
 ɣˈulθɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈulθɑ̃ > ɣˈolθɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 ɣˈolθɑ̃ > ɣˈolθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD FRISIAN
-ɣˈolθ > ɣˈolt	/θ/ > /t/
-ɣˈolt > ɡˈolt	Initial /ɣ/ > /ɡ/
+ɣˈolθ > ɣˈold	/θ/ > /t/ initially, > /d/ elsewhere
+ɣˈold > ɡˈold	Initial /ɣ/ > /ɡ/
 STAGE 4: NORTH FRISIAN
-ɡˈolt > ɡˈɔlt	Short /o/ > /ɔ/
-ɡˈɔlt		Final form
+ɡˈold > ɡˈɔld	Short /o/ > /ɔ/
+ɡˈɔld		Final form
 
 "have": /xˈɑβjɑnɑ̃/ <habjaną>
 	>Insular North Frisian: */hˈefβə/ - /hˈɔː/ <haa> [-0.67]
@@ -1138,7 +1135,7 @@ hˈɑndu > hˈɑndə	Unstressed vowels reduced to schwa
 hˈɑndə		Final form
 
 "hen": /xˈɑnjɔː/ <hanjō>
-	>Insular North Frisian: */hˈennə/ - /hˈɛn/ <Hen> [-0.5]
+	>Insular North Frisian: */hˈenə/ - /hˈɛn/ <Hen> [-0.4]
 xˈɑnjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑnjɔː > xˈɑnjɔ	Long vowels are shortened in unstressed syllables
@@ -1150,7 +1147,8 @@ hˈɑnnjɔ > hˈennjɔ	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when
 hˈennjɔ > hˈennɔ	/j/ is lost following two consonants
 STAGE 4: MIDDLE FRISIAN
 hˈennɔ > hˈennə	Unstressed vowels reduced to schwa
-hˈennə		Final form
+hˈennə > hˈenə	Loss of gemination
+hˈenə		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
 	>Insular North Frisian: */hˈɑsə/ - /hˈɔːs/ <Haas> [-0.6]
@@ -1272,7 +1270,7 @@ hˈertɔː > hˈertə	Unstressed vowels reduced to schwa
 hˈertə		Final form
 
 "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>Insular North Frisian: */lˈehhə/ - /lˈaxə/ <lachi> [-0.5]
+	>Insular North Frisian: */lˈehə/ - /lˈaxə/ <lachi> [-0.4]
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1287,7 +1285,8 @@ l̥ˈehhɑn > lˈehhɑn	Loss of voiceless sonorants
 STAGE 4: MIDDLE FRISIAN
 lˈehhɑn > lˈehhən	Unstressed vowels reduced to schwa
 lˈehhən > lˈehhə	Verbal /-ən/ suffix reduces to /-ə/
-lˈehhə		Final form
+lˈehhə > lˈehə	Loss of gemination
+lˈehə		Final form
 
 "leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
 	>Insular North Frisian: */lˈuːpə/ - /lˈɔːp/ <laap> [-0.33]
@@ -1309,13 +1308,15 @@ lˈoːpə > lˈuːpə	/oː/ > /uː/
 lˈuːpə		Final form
 
 "nut": /xnˈuts/ <hnuts>
-	>Insular North Frisian: */n̥ˈut/ - /nˈøːt/ <Nööt> [-0.6]
+	>Insular North Frisian: */nˈut/ - /nˈøːt/ <Nööt> [-0.4]
 xnˈuts		Etymon
 STAGE 1: WEST GERMANIC
 xnˈuts > xnˈut	Loss of word final /-(i)z/ suffix
 xnˈut > hnˈut	/x/ > /h/ except before obstruents or word-finally
 hnˈut > n̥ˈut	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-n̥ˈut		Final form
+STAGE 2: OLD FRISIAN
+n̥ˈut > nˈut	Loss of voiceless sonorants
+nˈut		Final form
 
 "ring": /xrˈiŋɡɑz/ <hringaz>
 	>Insular North Frisian: */rˈiŋɡ/ - /rˈɪŋ/ <Ring> [-0.4]
@@ -1550,7 +1551,7 @@ STAGE 4: NORTH FRISIAN
 sˈæld		Final form
 
 "ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
-	>Insular North Frisian: */sˈennə/ - /kʰˈeːn/ <keen> [-0.67]
+	>Insular North Frisian: */sˈenə/ - /kʰˈeːn/ <keen> [-0.67]
 kˈɑnnijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑnnijɑnɑ̃ > kˈɑnnijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1563,18 +1564,20 @@ kˈennɑn > ʧˈennɑn	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
 STAGE 4: MIDDLE FRISIAN
 ʧˈennɑn > ʧˈennən	Unstressed vowels reduced to schwa
 ʧˈennən > ʧˈennə	Verbal /-ən/ suffix reduces to /-ə/
+ʧˈennə > ʧˈenə	Loss of gemination
 STAGE 5: NORTH FRISIAN
-ʧˈennə > sˈennə	/ʧ/ > /s/
-sˈennə		Final form
+ʧˈenə > sˈenə	/ʧ/ > /s/
+sˈenə		Final form
 
 "cat": /kˈɑttuz/ <kattuz>
-	>Insular North Frisian: */kˈɑttə/ - /kʰˈat/ <Kat> [-0.67]
+	>Insular North Frisian: */kˈɑtə/ - /kʰˈat/ <Kat> [-0.6]
 kˈɑttuz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑttuz > kˈɑttu	Loss of word final /-(i)z/ suffix
 STAGE 2: MIDDLE FRISIAN
 kˈɑttu > kˈɑttə	Unstressed vowels reduced to schwa
-kˈɑttə		Final form
+kˈɑttə > kˈɑtə	Loss of gemination
+kˈɑtə		Final form
 
 "knee": /knˈewɑ̃/ <knewą>
 	>Insular North Frisian: */knˈev/ - /kʰnˈeː/ <*Knee> [-0.33]
@@ -1586,16 +1589,17 @@ knˈew > knˈev	/w/ > /v/
 knˈev		Final form
 
 "knot": /knˈuttɔːː/ <knuttô>
-	>Insular North Frisian: */knˈɔttə/ - /kʰnˈɛt/ <Knet> [-0.57]
+	>Insular North Frisian: */knˈɔtə/ - /kʰnˈɛt/ <Knet> [-0.5]
 knˈuttɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 knˈuttɔːː > knˈottɔːː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 knˈottɔːː > knˈottɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE FRISIAN
 knˈottɔː > knˈottə	Unstressed vowels reduced to schwa
+knˈottə > knˈotə	Loss of gemination
 STAGE 3: NORTH FRISIAN
-knˈottə > knˈɔttə	Short /o/ > /ɔ/
-knˈɔttə		Final form
+knˈotə > knˈɔtə	Short /o/ > /ɔ/
+knˈɔtə		Final form
 
 "king": /kˈuniŋɡɑz/ <kuningaz>
 	>Insular North Frisian: */sˈynəŋɡ/ - /kʰˈœnɪŋ/ <Köning> [-0.71]
@@ -1614,14 +1618,15 @@ STAGE 5: NORTH FRISIAN
 sˈynəŋɡ		Final form
 
 "can": /kˈunnɑnɑ̃/ <kunnaną>
-	>Insular North Frisian: */kˈunnə/ - /kʰˈɛn/ <ken> [-0.67]
+	>Insular North Frisian: */kˈunə/ - /kʰˈɛn/ <ken> [-0.6]
 kˈunnɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈunnɑnɑ̃ > kˈunnɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE FRISIAN
 kˈunnɑn > kˈunnən	Unstressed vowels reduced to schwa
 kˈunnən > kˈunnə	Verbal /-ən/ suffix reduces to /-ə/
-kˈunnə		Final form
+kˈunnə > kˈunə	Loss of gemination
+kˈunə		Final form
 
 "corn": /kˈurnɑ̃/ <kurną>
 	>Insular North Frisian: */kˈɔrn/ - /kʰˈuːɐn/ <Kuurn> [-0.57]
@@ -1755,23 +1760,27 @@ lˈuːs > lˈyːs	/uː/ > /yː/
 lˈyːs		Final form
 
 "might": /mˈɑxtiz/ <mahtiz>
-	>Insular North Frisian: */mˈext/ - /mˈaxt/ <Macht> [-0.2]
+	>Insular North Frisian: */mjˈyxt/ - /mˈaxt/ <Macht> [-0.33]
 mˈɑxtiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑxtiz > mˈɑxti	Loss of word final /-(i)z/ suffix
 STAGE 2: NORTH SEA GERMANIC
 mˈɑxti > mˈexti	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: OLD FRISIAN
-mˈexti > mˈext	Loss of /-i/ suffix
-mˈext		Final form
+mˈexti > mjˈuxti	Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
+mjˈuxti > mjˈyxti	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+mjˈyxti > mjˈyxt	Loss of /-i/ suffix
+mjˈyxt		Final form
 
 "man": /mˈɑnn/ <mann->
-	>Insular North Frisian: */mˈɑnn/ - /mˈan/ <Man> [-0.4]
+	>Insular North Frisian: */mˈɑn/ - /mˈan/ <Man> [-0.25]
 mˈɑnn		Etymon
-mˈɑnn		Final form
+STAGE 1: MIDDLE FRISIAN
+mˈɑnn > mˈɑn	Loss of gemination
+mˈɑn		Final form
 
 "person": /mˈɑnniskɑz/ <manniskaz>
-	>Insular North Frisian: */mˈennəsk/ - /mˈɛnsk/ <Mensk> [-0.38]
+	>Insular North Frisian: */mˈenəsk/ - /mˈɛnsk/ <Mensk> [-0.29]
 mˈɑnniskɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniskɑz > mˈɑnniskɑ	Loss of word final /-(i)z/ suffix
@@ -1780,10 +1789,11 @@ STAGE 2: NORTH SEA GERMANIC
 mˈɑnnisk > mˈennisk	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: MIDDLE FRISIAN
 mˈennisk > mˈennəsk	Unstressed vowels reduced to schwa
-mˈennəsk		Final form
+mˈennəsk > mˈenəsk	Loss of gemination
+mˈenəsk		Final form
 
 "men": /mˈɑnniz/ <manniz>
-	>Insular North Frisian: */mˈenn/ - /mˈɔːnɐ/ <Maaner> [-0.5]
+	>Insular North Frisian: */mˈen/ - /mˈɔːnɐ/ <Maaner> [-0.5]
 mˈɑnniz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniz > mˈɑnni	Loss of word final /-(i)z/ suffix
@@ -1791,7 +1801,9 @@ STAGE 2: NORTH SEA GERMANIC
 mˈɑnni > mˈenni	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: OLD FRISIAN
 mˈenni > mˈenn	Loss of /-i/ suffix
-mˈenn		Final form
+STAGE 4: MIDDLE FRISIAN
+mˈenn > mˈen	Loss of gemination
+mˈen		Final form
 
 "milk": /mˈeluks/ <meluks>
 	>Insular North Frisian: */mˈelək/ - /mˈɔlk/ <Molk> [-0.33]
@@ -1819,7 +1831,7 @@ mˈeːnə > mˈiːnə	/ɛː, eː/ > /iː/
 mˈiːnə		Final form
 
 "month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Insular North Frisian: */mˈiːnət/ - /mˈuːn/ <Muun> [-0.43]
+	>Insular North Frisian: */mˈiːnəd/ - /mˈuːn/ <Muun> [-0.43]
 mˈɛːnɔːθs		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
@@ -1830,12 +1842,12 @@ STAGE 3: ANGLO-FRISIAN
 mˈɑːnɔθ > mˈæːnɔθ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 4: OLD FRISIAN
 mˈæːnɔθ > mˈeːnɔθ	/æː/ > /eː/
-mˈeːnɔθ > mˈeːnɔt	/θ/ > /t/
+mˈeːnɔθ > mˈeːnɔd	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 5: MIDDLE FRISIAN
-mˈeːnɔt > mˈeːnət	Unstressed vowels reduced to schwa
+mˈeːnɔd > mˈeːnəd	Unstressed vowels reduced to schwa
 STAGE 6: NORTH FRISIAN
-mˈeːnət > mˈiːnət	/ɛː, eː/ > /iː/
-mˈiːnət		Final form
+mˈeːnəd > mˈiːnəd	/ɛː, eː/ > /iː/
+mˈiːnəd		Final form
 
 "me": /mˈiz/ <miz>
 	>Insular North Frisian: */mˈi/ - /mˈɪ/ <mi> [-0.33]
@@ -1872,7 +1884,7 @@ mˈyʝɔ > mˈyʝə	Unstressed vowels reduced to schwa
 mˈyʝə		Final form
 
 "mouth": /mˈunθɑz/ <munþaz>
-	>Insular North Frisian: */mˈyːt/ - /mˈʏɾ/ <Mür> [-0.6]
+	>Insular North Frisian: */mˈyːd/ - /mˈʏɾ/ <Mür> [-0.6]
 mˈunθɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈunθɑz > mˈunθɑ	Loss of word final /-(i)z/ suffix
@@ -1881,10 +1893,10 @@ STAGE 2: ANGLO-FRISIAN
 mˈunθ > mˈũːθ	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
 STAGE 3: OLD FRISIAN
 mˈũːθ > mˈuːθ	Loss of nasal vowels
-mˈuːθ > mˈuːt	/θ/ > /t/
+mˈuːθ > mˈuːd	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: NORTH FRISIAN
-mˈuːt > mˈyːt	/uː/ > /yː/
-mˈyːt		Final form
+mˈuːd > mˈyːd	/uː/ > /yː/
+mˈyːd		Final form
 
 "mouse": /mˈuːs/ <mūs>
 	>Insular North Frisian: */mˈyːs/ - /mˈʏs/ <Müs> [-0.4]
@@ -1981,7 +1993,7 @@ nˈewən > nˈevən	/w/ > /v/
 nˈevən		Final form
 
 "needle": /nˈɛːθlɔː/ <nēþlō>
-	>Insular North Frisian: */nˈiːtlə/ - /nˈeːɾəl/ <Neerel> [-0.57]
+	>Insular North Frisian: */nˈiːdlə/ - /nˈeːɾəl/ <Neerel> [-0.57]
 nˈɛːθlɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːθlɔː > nˈɛːθlɔ	Long vowels are shortened in unstressed syllables
@@ -1990,12 +2002,12 @@ STAGE 2: ANGLO-FRISIAN
 nˈɑːθlɔ > nˈæːθlɔ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD FRISIAN
 nˈæːθlɔ > nˈeːθlɔ	/æː/ > /eː/
-nˈeːθlɔ > nˈeːtlɔ	/θ/ > /t/
+nˈeːθlɔ > nˈeːdlɔ	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
-nˈeːtlɔ > nˈeːtlə	Unstressed vowels reduced to schwa
+nˈeːdlɔ > nˈeːdlə	Unstressed vowels reduced to schwa
 STAGE 5: NORTH FRISIAN
-nˈeːtlə > nˈiːtlə	/ɛː, eː/ > /iː/
-nˈiːtlə		Final form
+nˈeːdlə > nˈiːdlə	/ɛː, eː/ > /iː/
+nˈiːdlə		Final form
 
 "new": /nˈiu̯jɑz/ <niwjaz>
 	>Insular North Frisian: */nˈiu̯j/ - /nˈiː/ <nii> [-0.5]
@@ -2006,20 +2018,20 @@ nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈiu̯j		Final form
 
 "north": /nˈurθrɑ̃/ <nurþrą>
-	>Insular North Frisian: */nˈɔrtr/ - /nˈuːɐɾ/ <Nuurđ> [-0.67]
+	>Insular North Frisian: */nˈɔrdr/ - /nˈuːɐɾ/ <Nuurđ> [-0.67]
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 nˈorθrɑ̃ > nˈorθr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD FRISIAN
-nˈorθr > nˈortr	/θ/ > /t/
+nˈorθr > nˈordr	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: NORTH FRISIAN
-nˈortr > nˈɔrtr	Short /o/ > /ɔ/
-nˈɔrtr		Final form
+nˈordr > nˈɔrdr	Short /o/ > /ɔ/
+nˈɔrdr		Final form
 
 "path": /pˈɑθɑz/ <paþaz>
-	>Insular North Frisian: */pˈæt/ - /pʰˈad/ <Pad> [-0.6]
+	>Insular North Frisian: */pˈæd/ - /pʰˈad/ <Pad> [-0.4]
 pˈɑθɑz		Etymon
 STAGE 1: WEST GERMANIC
 pˈɑθɑz > pˈɑθɑ	Loss of word final /-(i)z/ suffix
@@ -2027,8 +2039,8 @@ pˈɑθɑ > pˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: ANGLO-FRISIAN
 pˈɑθ > pˈæθ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD FRISIAN
-pˈæθ > pˈæt	/θ/ > /t/
-pˈæt		Final form
+pˈæθ > pˈæd	/θ/ > /t/ initially, > /d/ elsewhere
+pˈæd		Final form
 
 "plough": /plˈɔːɣɑz/ <plōgaz>
 	>Insular North Frisian: */plˈɔːɣ/ - /pʰlˈɔx/ <Ploch> [-0.5]
@@ -2077,12 +2089,14 @@ rˈeɣn > rˈeʝn	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
 rˈeʝn		Final form
 
 "right": /rˈextɑz/ <rehtaz>
-	>Insular North Frisian: */rˈext/ - /rˈɔxt/ <rocht> [-0.2]
+	>Insular North Frisian: */rjˈuxt/ - /rˈɔxt/ <rocht> [-0.33]
 rˈextɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈextɑz > rˈextɑ	Loss of word final /-z/ suffix
 rˈextɑ > rˈext	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-rˈext		Final form
+STAGE 2: OLD FRISIAN
+rˈext > rjˈuxt	Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
+rjˈuxt		Final form
 
 "rich": /rˈiːkijɑz/ <rīkijaz>
 	>Insular North Frisian: */rˈiːsə/ - /rˈɪk/ <rik> [-0.67]
@@ -2220,7 +2234,7 @@ sˈiŋɡʷən > sˈiŋɡʷə	Verbal /-ən/ suffix reduces to /-ə/
 sˈiŋɡʷə		Final form
 
 "sit": /sˈitjɑnɑ̃/ <sitjaną>
-	>Insular North Frisian: */sˈittə/ - /sˈɛt/ <set> [-0.5]
+	>Insular North Frisian: */sˈitə/ - /sˈɛt/ <set> [-0.4]
 sˈitjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2230,7 +2244,8 @@ sˈittjɑn > sˈittɑn	/j/ is lost following two consonants
 STAGE 3: MIDDLE FRISIAN
 sˈittɑn > sˈittən	Unstressed vowels reduced to schwa
 sˈittən > sˈittə	Verbal /-ən/ suffix reduces to /-ə/
-sˈittə		Final form
+sˈittə > sˈitə	Loss of gemination
+sˈitə		Final form
 
 "sharp": /skˈɑrpɑz/ <skarpaz>
 	>Insular North Frisian: */ʃˈærp/ - /skˈaxp/ <skarp> [-0.67]
@@ -2527,16 +2542,17 @@ swˈestər > svˈestər	/w/ > /v/
 svˈestər		Final form
 
 "swim": /swˈimmɑnɑ̃/ <swimmaną>
-	>Insular North Frisian: */svˈimmə/ - /svˈʊm/ <swum> [-0.43]
+	>Insular North Frisian: */svˈimə/ - /svˈʊm/ <swum> [-0.33]
 swˈimmɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈimmɑnɑ̃ > swˈimmɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE FRISIAN
 swˈimmɑn > swˈimmən	Unstressed vowels reduced to schwa
 swˈimmən > swˈimmə	Verbal /-ən/ suffix reduces to /-ə/
+swˈimmə > swˈimə	Loss of gemination
 STAGE 3: NORTH FRISIAN
-swˈimmə > svˈimmə	/w/ > /v/
-svˈimmə		Final form
+swˈimə > svˈimə	/w/ > /v/
+svˈimə		Final form
 
 "swine": /swˈiːnɑ̃/ <swīną>
 	>Insular North Frisian: */svˈiːn/ - /svˈɪn/ <Swin> [-0.33]
@@ -2603,7 +2619,7 @@ tˈeːkn > tˈiːkn	/ɛː, eː/ > /iː/
 tˈiːkn		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
-	>Insular North Frisian: */tˈuːt/ - /tʰˈɛɾ/ <Ter> [-0.8]
+	>Insular North Frisian: */tˈuːd/ - /tʰˈɛɾ/ <Ter> [-0.8]
 tˈɑnθs		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑnθs > tˈɑnθ	Loss of word final /-(i)z/ suffix
@@ -2612,10 +2628,10 @@ tˈɑnθ > tˈɑ̃ːθ	Ingvaeonic nasal spirant law: Loss of nasals before frica
 tˈɑ̃ːθ > tˈõːθ	/ɑ̃ː, ɑːN/ merged with /õː, oːN/
 STAGE 3: OLD FRISIAN
 tˈõːθ > tˈoːθ	Loss of nasal vowels
-tˈoːθ > tˈoːt	/θ/ > /t/
+tˈoːθ > tˈoːd	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: NORTH FRISIAN
-tˈoːt > tˈuːt	/oː/ > /uː/
-tˈuːt		Final form
+tˈoːd > tˈuːd	/oː/ > /uː/
+tˈuːd		Final form
 
 "ten": /tˈexun/ <tehun>
 	>Insular North Frisian: */tˈehən/ - /tʰˈiːn/ <tiin> [-0.67]
@@ -2721,9 +2737,11 @@ STAGE 1: MIDDLE FRISIAN
 ˈundər		Final form
 
 "up": /ˈupp/ <upp>
-	>Insular North Frisian: */ˈupp/ - /ˈʏp/ <üp> [-0.5]
+	>Insular North Frisian: */ˈup/ - /ˈʏp/ <üp> [-0.33]
 ˈupp		Etymon
-ˈupp		Final form
+STAGE 1: MIDDLE FRISIAN
+ˈupp > ˈup	Loss of gemination
+ˈup		Final form
 
 "out": /ˈuːt/ <ūt>
 	>Insular North Frisian: */ˈyːt/ - /ˈʏt/ <üt> [-0.5]
@@ -2852,19 +2870,19 @@ wˈik > vˈik	/w/ > /v/
 vˈik		Final form
 
 "wild": /wˈilθijɑz/ <wilþijaz>
-	>Insular North Frisian: */vˈiltə/ - /vˈɪlʲ/ <wilj> [-0.5]
+	>Insular North Frisian: */vˈildə/ - /vˈɪlʲ/ <wilj> [-0.5]
 wˈilθijɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈilθijɑz > wˈilθijɑ	Loss of word final /-z/ suffix
 wˈilθijɑ > wˈilθij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈilθij > wˈilθiː	/ij/ > /iː~j/
 STAGE 2: OLD FRISIAN
-wˈilθiː > wˈiltiː	/θ/ > /t/
+wˈilθiː > wˈildiː	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
-wˈiltiː > wˈiltə	Unstressed vowels reduced to schwa
+wˈildiː > wˈildə	Unstressed vowels reduced to schwa
 STAGE 4: NORTH FRISIAN
-wˈiltə > vˈiltə	/w/ > /v/
-vˈiltə		Final form
+wˈildə > vˈildə	/w/ > /v/
+vˈildə		Final form
 
 "wind": /wˈindɑz/ <windaz>
 	>Insular North Frisian: */vˈind/ - /vˈɪnʲ/ <Winj> [-0.4]
@@ -2933,7 +2951,7 @@ wˈulf > vˈulf	/w/ > /v/
 vˈulf		Final form
 
 "wool": /wˈullɔː/ <wullō>
-	>Insular North Frisian: */vˈullə/ - /ˈʏl/ <Ül> [-0.67]
+	>Insular North Frisian: */vˈulə/ - /ˈʏl/ <Ül> [-0.6]
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2942,9 +2960,10 @@ STAGE 2: NORTH SEA GERMANIC
 wˈollɔ > wˈullɔ	/o/ > /u/ adjacent to /w/
 STAGE 3: MIDDLE FRISIAN
 wˈullɔ > wˈullə	Unstressed vowels reduced to schwa
+wˈullə > wˈulə	Loss of gemination
 STAGE 4: NORTH FRISIAN
-wˈullə > vˈullə	/w/ > /v/
-vˈullə		Final form
+wˈulə > vˈulə	/w/ > /v/
+vˈulə		Final form
 
 "wonder": /wˈundrɑ̃/ <wundrą>
 	>Insular North Frisian: */vˈundr/ - /vˈʊnɐ/ <Wuner> [-0.5]
@@ -3009,7 +3028,7 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: WEST GERMANIC
 θˈɑŋkɔnɑ̃ > θˈɑŋkɔn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD FRISIAN
-θˈɑŋkɔn > tˈɑŋkɔn	/θ/ > /t/
+θˈɑŋkɔn > tˈɑŋkɔn	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
 tˈɑŋkɔn > tˈɑŋkən	Unstressed vowels reduced to schwa
 tˈɑŋkən > tˈɑŋkə	Verbal /-ən/ suffix reduces to /-ə/
@@ -3022,7 +3041,7 @@ STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
 θˈeku > θˈekʷiː	Adjectival /u/ suffix > /iː/
 STAGE 2: OLD FRISIAN
-θˈekʷiː > tˈekʷiː	/θ/ > /t/
+θˈekʷiː > tˈekʷiː	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
 tˈekʷiː > tˈekʷə	Unstressed vowels reduced to schwa
 tˈekʷə		Final form
@@ -3035,7 +3054,7 @@ STAGE 1: WEST GERMANIC
 θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD FRISIAN
 θˈeu̯β > θˈeu̯f	/β/ merged with /v/ intervocalically, /f/ elsewhere
-θˈeu̯f > tˈeu̯f	/θ/ > /t/
+θˈeu̯f > tˈeu̯f	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MODERN FRISIAN
 tˈeu̯f > tˈiːf	/eu̯/ > /iː/
 tˈiːf		Final form
@@ -3046,7 +3065,7 @@ tˈiːf		Final form
 STAGE 1: WEST GERMANIC
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD FRISIAN
-θˈiŋɡ > tˈiŋɡ	/θ/ > /t/
+θˈiŋɡ > tˈiŋɡ	/θ/ > /t/ initially, > /d/ elsewhere
 tˈiŋɡ		Final form
 
 "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
@@ -3057,7 +3076,7 @@ STAGE 1: WEST GERMANIC
 θˈiu̯ðiskɑ > θˈiu̯ðisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 θˈiu̯ðisk > θˈiu̯disk	/ð/ > /d/
 STAGE 2: OLD FRISIAN
-θˈiu̯disk > tˈiu̯disk	/θ/ > /t/
+θˈiu̯disk > tˈiu̯disk	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
 tˈiu̯disk > tˈiu̯dəsk	Unstressed vowels reduced to schwa
 tˈiu̯dəsk		Final form
@@ -3069,7 +3088,7 @@ STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
 θrˈitehun > θrˈithun	Intertonic short non-high vowels lost
 STAGE 2: OLD FRISIAN
-θrˈithun > trˈithun	/θ/ > /t/
+θrˈithun > trˈithun	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
 trˈithun > trˈithən	Unstressed vowels reduced to schwa
 trˈithən		Final form
@@ -3080,11 +3099,11 @@ trˈithən		Final form
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiː	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD FRISIAN
-θrˈiː > trˈiː	/θ/ > /t/
+θrˈiː > trˈiː	/θ/ > /t/ initially, > /d/ elsewhere
 trˈiː		Final form
 
 "press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
-	>Insular North Frisian: */trˈykkə/ - /drˈʏɡə/ <drüki> [-0.57]
+	>Insular North Frisian: */trˈykə/ - /drˈʏɡə/ <drüki> [-0.5]
 θrˈukkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3093,17 +3112,18 @@ STAGE 2: NORTH SEA GERMANIC
 θrˈukkjɑn > θrˈykkjɑn	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 θrˈykkjɑn > θrˈykkɑn	/j/ is lost following two consonants
 STAGE 3: OLD FRISIAN
-θrˈykkɑn > trˈykkɑn	/θ/ > /t/
+θrˈykkɑn > trˈykkɑn	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
 trˈykkɑn > trˈykkən	Unstressed vowels reduced to schwa
 trˈykkən > trˈykkə	Verbal /-ən/ suffix reduces to /-ə/
-trˈykkə		Final form
+trˈykkə > trˈykə	Loss of gemination
+trˈykə		Final form
 
 "thou": /θˈuː/ <þū>
 	>Insular North Frisian: */tˈyː/ - /dˈʏ/ <dü> [-0.75]
 θˈuː		Etymon
 STAGE 1: OLD FRISIAN
-θˈuː > tˈuː	/θ/ > /t/
+θˈuː > tˈuː	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 2: NORTH FRISIAN
 tˈuː > tˈyː	/uː/ > /yː/
 tˈyː		Final form
@@ -3114,7 +3134,7 @@ tˈyː		Final form
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD FRISIAN
-θˈuːmɔː > tˈuːmɔː	/θ/ > /t/
+θˈuːmɔː > tˈuːmɔː	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
 tˈuːmɔː > tˈuːmə	Unstressed vowels reduced to schwa
 STAGE 4: NORTH FRISIAN
@@ -3122,7 +3142,7 @@ tˈuːmə > tˈyːmə	/uː/ > /yː/
 tˈyːmə		Final form
 
 "thin": /θˈunniz/ <þunniz>
-	>Insular North Frisian: */tˈynn/ - /tʰˈɛn/ <ten> [-0.6]
+	>Insular North Frisian: */tˈyn/ - /tʰˈɛn/ <ten> [-0.4]
 θˈunniz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunniz > θˈunni	Loss of word final /-z/ suffix
@@ -3130,8 +3150,10 @@ STAGE 2: NORTH SEA GERMANIC
 θˈunni > θˈynni	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: OLD FRISIAN
 θˈynni > θˈynn	Loss of /-i/ suffix
-θˈynn > tˈynn	/θ/ > /t/
-tˈynn		Final form
+θˈynn > tˈynn	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 4: MIDDLE FRISIAN
+tˈynn > tˈyn	Loss of gemination
+tˈyn		Final form
 
 "thunder": /θˈunrɑz/ <þunraz>
 	>Insular North Frisian: */tˈunr/ - /tʰˈœnɐ/ <Töner> [-0.5]
@@ -3140,7 +3162,7 @@ STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunrɑ	Loss of word final /-(i)z/ suffix
 θˈunrɑ > θˈunr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD FRISIAN
-θˈunr > tˈunr	/θ/ > /t/
+θˈunr > tˈunr	/θ/ > /t/ initially, > /d/ elsewhere
 tˈunr		Final form
 
 "thorn": /θˈurnɑz/ <þurnaz>
@@ -3152,7 +3174,7 @@ STAGE 2: WEST GERMANIC
 θˈornɑz > θˈornɑ	Loss of word final /-(i)z/ suffix
 θˈornɑ > θˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD FRISIAN
-θˈorn > tˈorn	/θ/ > /t/
+θˈorn > tˈorn	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: NORTH FRISIAN
 tˈorn > tˈɔrn	Short /o/ > /ɔ/
 tˈɔrn		Final form
@@ -3163,7 +3185,7 @@ tˈɔrn		Final form
 STAGE 1: WEST GERMANIC
 θˈurstuz > θˈurstu	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD FRISIAN
-θˈurstu > tˈurstu	/θ/ > /t/
+θˈurstu > tˈurstu	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 3: MIDDLE FRISIAN
 tˈurstu > tˈurstə	Unstressed vowels reduced to schwa
 tˈurstə		Final form
@@ -3177,7 +3199,7 @@ STAGE 2: NORTH SEA GERMANIC
 θˈuːsundi > θˈuːsyndi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: OLD FRISIAN
 θˈuːsyndi > θˈuːsynd	Loss of /-i/ suffix
-θˈuːsynd > tˈuːsynd	/θ/ > /t/
+θˈuːsynd > tˈuːsynd	/θ/ > /t/ initially, > /d/ elsewhere
 STAGE 4: MIDDLE FRISIAN
 tˈuːsynd > tˈuːsənd	Unstressed vowels reduced to schwa
 STAGE 5: NORTH FRISIAN
@@ -3237,6 +3259,21 @@ STAGE 2: WEST GERMANIC
 STAGE 3: NORTH FRISIAN
 fˈolk > fˈɔlk	Short /o/ > /ɔ/
 fˈɔlk		Final form
+
+"full": /ɸˈullɑz/ <fullaz>
+	>Insular North Frisian: /fˈɔl/ <fol> (6 changes)
+ɸˈullɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɸˈollɑz > ɸˈollɑ	Loss of word final /-z/ suffix
+ɸˈollɑ > ɸˈoll	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈoll > fˈoll	/ɸ/ > /f/
+STAGE 3: MIDDLE FRISIAN
+fˈoll > fˈol	Loss of gemination
+STAGE 4: NORTH FRISIAN
+fˈol > fˈɔl	Short /o/ > /ɔ/
+fˈɔl		Final form
 
 "goose": /ɣˈɑns/ <gans>
 	>Insular North Frisian: /ɡˈuːs/ <Guus> (5 changes)

@@ -1,6 +1,5 @@
-*/*.xlsx
-*/*/*.xlsx
-*/*/*/*.xlsx
+**/*.xlsx
+**/.DS_Store
 datasets/*/scripts/
 __pycache__/
 venv/

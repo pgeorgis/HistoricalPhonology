@@ -130,11 +130,11 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             description='Upper High consonant shift: /k/ > /k͡x/ when word-initial, geminate, or post-sonorant'
         )
 
-    # /β, ɣ/ > /b, ɡ/ in all positions
-    # Central German: /ɣ/ > /ɡ/ in all positions
+    # Central German: geminate /ɣɣ/ > /ɡɡ/
     if 'Central Germany' in regions:
-        word.sub('ɣ', 'ɡ', description='/ɣ/ > /ɡ/ in all positions')
+        word.sub('ɣɣ', 'ɡɡ', description='/ɣɣ/ > /ɡɡ/')
         word.sub('β', 'v')
+    # /β, ɣ/ > /b, ɡ/ in all positions
     else:
         word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
@@ -237,6 +237,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     # Final devoicing (not in Upper German)
     devoice_map = defaultdict(lambda x: x+'̥')
     devoice_map['ɡ'] = 'ɡ̊'
+    devoice_map['ɣ'] = 'ɣ̊'
     if 'Upper Germany' not in regions:
         word.set_rule(
             func=finalDevoicing,
@@ -374,9 +375,6 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     if 'Central Germany' in regions:
         # /ei̯/ > /eː/
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
-
-        # /aʊ̯/ > /aː/
-        word.sub('aʊ̯', 'aː')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
     if "Upper Germany" not in regions:
@@ -641,10 +639,10 @@ def toCentralFranconian(word, pos='', regions=[], **kwargs):
 
     # /x/ > /ɕ/ except adjacent to back vowels
     word.set_rule(
-        patterns=[r'x(?!ˈ?[aɑoɔuʊ])'],
+        patterns=[r'(x|ɣ̊)(?!ˈ?[aɑoɔuʊ])'],
         repls=['ɕ'], 
         exception=[r'[aɑoɔuʊ][ː̯ə]*ɕ'],
-        description='/x/ > /ɕ/ except adjacent to back vowels')
+        description='/x, ɣ̊/ > /ɕ/ except adjacent to back vowels')
     word.set_rule(
         patterns=[r'ɕ(?=ˈ?[aɑoɔuʊ])', r'([aɑoɔuʊ][ː̯ə]*)ɕ'],
         repls=['x', r'\1x'],
@@ -655,17 +653,34 @@ def toCentralFranconian(word, pos='', regions=[], **kwargs):
 def toRipuarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Ripuarian')
 
+    word.end_rule('Germanic short vowel laxening')
+
     # Loss of /-n/ on verbal infinitives
     if word.pos == 'VERB':
         word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
+
+    # /aʊ̯/ > /aː/ before /m/ (labials?)
+    word.sub('aʊ̯(?=m)', 'aː', description='/aʊ̯/ > /aː/ before /m/')
+    # elsewhere /aʊ̯/ > /ɔʊ̯/ # TODO really it would have been originally /ɔʊ̯/ before /aʊ̯/; should change in New High German
+    word.sub('aʊ̯', 'ɔʊ̯')
+
+    # Word-final /iː, uː/ > /eɪ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː$', 'uː$'],
+        repls=['eɪ̯', 'ɔʊ̯'],
+        description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
+    )
 
     # Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/
     word.multisub(patterns=['ɛː', 'oː', 'øː'],
                   repls=['iː', 'uː', 'yː'],
                   description='Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/')
 
-    # /uə̯/ > /oː/
+    # /yə̯/ > /øː/
+    word.sub('yə̯', 'øː')
+    # /uə̯, ʊ/ > /oː, o/
     word.sub('uə̯', 'oː')
+    word.sub('ʊ(?!̯)', 'o', description='/ʊ/ > /o/')
 
     # /aː/ merged with /ɑː/
     word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
@@ -676,23 +691,41 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
     # /ɑ/ > /a/
     word.sub('ɑ', 'a')
 
-    # /ɡ~ɣ/ > /j/
+    # Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda (unsure: with compensatory lengthening of previous vowel?)
     word.multisub(
-        patterns=['(?<![nŋ])[ɡɣ](?!$|̊)', 'jn̩'],
-        repls=['j', 'jn'],
-        description='/ɡ~ɣ/ > /j/'
+        patterns=[rf'([{vowels}])ː?([xɕʃ])([td]̥?)$', r'([xɕʃ])([td]̥?)$', '̯ː'], 
+        repls=[r'\1ː\2', r'\1', '̯'], 
+        description='Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compensatory lengthening')
+
+    # /ɣ/ > /j/ except after back vowels
+    word.multisub(
+        patterns=['(?<![nŋ])ɣ(?!$|̊)', 'j([ln])̩'],
+        repls=['j', r'j\1'],
+        exception=[r'[ɑɒɔouʊ][ː̯]*j(?=ˈ?[{vowels}])'],
+        description='/ɣ/ > /j/'
     )
     # Word-final /g/ > /x/
     word.sub('ɡ̊?$', 'x', description='Word-final /g/ > /x/')
     
-    # /ɛj/ sequence merges with /ɛː/
-    word.sub('ɛj', 'ɛː')
+    # /ɛj, aj/ > /ɛː/
+    word.sub('[ɛa]j', 'ɛː', description='/ɛj, aj/ > /ɛː/')
+
+    # /ɪ/ > /e/ except before palatals
+    word.sub('ɪ(?![̯ɕj])', 'e', description='/ɪ/ > /e/')
 
     # /ʏ/ > /œ/
     word.sub('ʏ', 'œ')
 
     # /iə̯/ > /eː/
     word.sub('iə̯', 'eː', description='/iə̯/ > /eː/')
+    
+    # /l/ > /ɫ/ in syllable coda
+    word.sub_syl(rf'l(?!.*[{vowels}])', r'ɫ', description='/l/ > /ɫ/ in syllable coda')
+
+    # R-vocalization
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+    # /aɐ, ɔɐ/ > /aː, ɔː/
+    word.sub(r'([aɔo])ɐ', r'\1ː', description='/aɐ, ɔɐ, oɐ/ > /aː, ɔː, oː/')
 
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     word.multisub(
@@ -701,15 +734,22 @@ def toRipuarian(word, pos='', regions=[], **kwargs):
         syl_type='CLOSED',
         description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/'
     )
-
-    # R-vocalization
-    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+    # Word-final /n/ > /ŋ/ following high vowels
+    word.multisub(
+        patterns=['iːn', 'yːn'],
+        repls=['ɪŋ', 'ʏŋ'],
+        description='Word-final /n/ > /ŋ/ following high vowels with shortening of preceding vowel',
+        uncertain=True
+    )
 
     return word
 
 
 def toLuxembourgish(word, pos='', regions=[], **kwargs):
     word.set_stage('Luxembourgish')
+
+    # /aʊ̯/ > /aː/
+    word.sub('aʊ̯', 'aː')
 
     # /ʋ/ > /v/~/w/
     word.multisub(
@@ -748,6 +788,9 @@ def toLuxembourgish(word, pos='', regions=[], **kwargs):
 
 def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage('Rhine Franconian')
+
+    # /aʊ̯/ > /aː/
+    word.sub('aʊ̯', 'aː')
 
     # /y, ø/ unrounded and merged with /i, e/
     word.multisub(

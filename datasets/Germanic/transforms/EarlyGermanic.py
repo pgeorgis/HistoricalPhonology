@@ -109,6 +109,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Intertonic short non-high vowels lost
     word.sub(rf'([{vowels}].*[^ˈ])([aɑæɐəɛeoɔœø])([^̯ː].*[{vowels}])', r'\1\3', description='Intertonic short non-high vowels lost')
     
+    # Postvocalic /s/ is voiced to /z/
+    word.sub(rf'([{vowels}][ː̃]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
+    word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
+    
     return word
 
 ProtoWestGermanic = Lect(

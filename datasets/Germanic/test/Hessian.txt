@@ -1,27 +1,28 @@
 Hessian: 37.6% [94/250]
-Average 8.3 innovations
-Average similarity of predicted forms to etyma: 77.42%
+Average 8.5 innovations
+Average similarity of predicted forms to etyma: 77.71%
 
 Hessian phones: 28 consonants, 34 vowels
 Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, pʰ, s, t, v, v̥, x, z̥, ŋ, ɡ̊, ɣ̊, ʀ, ʃ, ʒ̊, ʣ̥, ʤ̥, ʦ
 Vowels: i, oː, æ̆, ɐ, ɑ, ə, ɛː, ˈa, ˈai̯, ˈau̯, ˈaː, ˈãː, ˈe, ˈeː, ˈẽː, ˈi, ˈiː, ˈĩː, ˈo, ˈoĩ̯, ˈoi̯, ˈoː, ˈõː, ˈu, ˈuː, ˈæ, ˈæː, ˈɑ, ˈɑː, ˈɑ̃i̯, ˈɔ, ˈɛ, ˈɛː, ˈɛ̃ː
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Hessian: */kʰˈɛːs̥/ - /kʰˈeːs/ <Khẹẹs> [-0.29]
+	>Hessian: */kʰˈɛːs/ - /kʰˈeːs/ <Khẹẹs> [-0.17]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-kˈɑːsi > kˈɛːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-STAGE 3: MIDDLE HIGH GERMAN
-kˈɛːsi > kˈɛːsə	Unstressed vowels reduce to schwa
-kˈɛːsə > kˈɛːzə	Initial and intervocalic /s/ > /z/
-STAGE 4: RHINE FRANCONIAN
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD HIGH GERMAN
+kˈɑːzi > kˈɛːzi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+STAGE 4: MIDDLE HIGH GERMAN
+kˈɛːzi > kˈɛːzə	Unstressed vowels reduce to schwa
+STAGE 5: RHINE FRANCONIAN
 kˈɛːzə > kˈɛːz	Final /ə/ lost
-kˈɛːz > kˈɛːz̥	Allophonic final obstruent devoicing
-kˈɛːz̥ > kˈɛːs̥	/z/ > /s/
-kˈɛːs̥ > kʰˈɛːs̥	Initial /k/ acquires aspiration
-kʰˈɛːs̥		Final form
+kˈɛːz > kˈɛːz̥	/z/ surfaces as /z̥/ word-finally
+kˈɛːz̥ > kˈɛːs	/z/ > /s/
+kˈɛːs > kʰˈɛːs	Initial /k/ acquires aspiration
+kʰˈɛːs		Final form
 
 "church": /kˈirikɑː/ <*kirikā>
 	>Hessian: */kʰˈiɐx/ - /kʰˈæɐʃ/ <Khȁǎsch> [-0.33]
@@ -198,7 +199,7 @@ STAGE 5: RHINE FRANCONIAN
 ˈaːɡ̊		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
-	>Hessian: */ˈaːs̥/ - /ˈoːɐ/ <ơơǎ> [-0.6]
+	>Hessian: */ˈaːs/ - /ˈoːɐ/ <ơơǎ> [-0.5]
 ˈɑu̯sɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
@@ -211,10 +212,10 @@ STAGE 4: EARLY NEW HIGH GERMAN
 ˈou̯zə > ˈaʊ̯zə	/ou̯/ > /aʊ̯/
 STAGE 5: RHINE FRANCONIAN
 ˈaʊ̯zə > ˈaʊ̯z	Final /ə/ lost
-ˈaʊ̯z > ˈaʊ̯z̥	Allophonic final obstruent devoicing
+ˈaʊ̯z > ˈaʊ̯z̥	/z/ surfaces as /z̥/ word-finally
 ˈaʊ̯z̥ > ˈaːz̥	/aʊ̯/ > /aː/
-ˈaːz̥ > ˈaːs̥	/z/ > /s/
-ˈaːs̥		Final form
+ˈaːz̥ > ˈaːs	/z/ > /s/
+ˈaːs		Final form
 
 "bone": /bˈɑi̯nɑ̃/ <bainą>
 	>Hessian: */b̥ˈeː/ - /b̥ˈãː/ <Baañ> [-0.33]
@@ -893,9 +894,13 @@ STAGE 4: HESSIAN
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD HIGH GERMAN
-ɣrˈɑs > ɡrˈɑs	/β, ɣ/ > /b, ɡ/ in all positions
-STAGE 3: HESSIAN
+ɣrˈɑz̥ > ɡrˈɑz̥	/β, ɣ/ > /b, ɡ/ in all positions
+STAGE 3: RHINE FRANCONIAN
+ɡrˈɑz̥ > ɡrˈɑs	/z/ > /s/
+STAGE 4: HESSIAN
 ɡrˈɑs > ɡrˈas	Short /ɑ/ > /a/ except before nasals
 ɡrˈas > ɡʀˈas	/r/ > /ʀ/
 ɡʀˈas > ɡ̊ʀˈas	All lenes become voiceless
@@ -999,22 +1004,22 @@ hˈei̯m > hˈeːm	/ei̯/ > /eː/
 hˈeːm		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
-	>Hessian: */hˈas̥/ - /hˈɑːs/ <Håås> [-0.6]
+	>Hessian: */hˈas/ - /hˈɑːs/ <Håås> [-0.4]
 xˈɑsɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: MIDDLE HIGH GERMAN
-hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
-hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
+hˈɑzɔː > hˈɑzə	Unstressed vowels reduce to schwa
 STAGE 4: RHINE FRANCONIAN
 hˈɑzə > hˈɑz	Final /ə/ lost
-hˈɑz > hˈɑz̥	Allophonic final obstruent devoicing
-hˈɑz̥ > hˈɑs̥	/z/ > /s/
+hˈɑz > hˈɑz̥	/z/ surfaces as /z̥/ word-finally
+hˈɑz̥ > hˈɑs	/z/ > /s/
 STAGE 5: HESSIAN
-hˈɑs̥ > hˈas̥	Short /ɑ/ > /a/ except before nasals
-hˈas̥		Final form
+hˈɑs > hˈas	Short /ɑ/ > /a/ except before nasals
+hˈas		Final form
 
 "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
 	>Hessian: */hˈeːʀə/ - /hˈæːɐn/ <hȁȁǎn> [-0.5]
@@ -1626,25 +1631,25 @@ mˈɪɡ̊ > mˈiɡ̊	/ɪ/ > /i/
 mˈiɡ̊		Final form
 
 "mice": /mˈuːsiz/ <mūsiz>
-	>Hessian: */mˈai̯s̥/ - /mˈoi̯s/ <Mois> [-0.29]
+	>Hessian: */mˈai̯s/ - /mˈoi̯s/ <Mois> [-0.17]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
+mˈuːsi > mˈuːzi	Postvocalic /s/ is voiced to /z/
 STAGE 2: OLD HIGH GERMAN
-mˈuːsi > mˈyːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+mˈuːzi > mˈyːzi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: MIDDLE HIGH GERMAN
-mˈyːsi > mˈyːsə	Unstressed vowels reduce to schwa
-mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
+mˈyːzi > mˈyːzə	Unstressed vowels reduce to schwa
 STAGE 4: RHINE FRANCONIAN
 mˈyːzə > mˈyːz	Final /ə/ lost
-mˈyːz > mˈyːz̥	Allophonic final obstruent devoicing
+mˈyːz > mˈyːz̥	/z/ surfaces as /z̥/ word-finally
 mˈyːz̥ > mˈiːz̥	/y, ʏ, ø, œ/ unrounded and merged with /i, ɪ, e, ɛ/
 mˈiːz̥ > mˈɛɪ̯z̥	/iː/ > /ɛɪ̯/
 mˈɛɪ̯z̥ > mˈaɪ̯z̥	/ɛɪ̯/ > /aɪ̯/
-mˈaɪ̯z̥ > mˈaɪ̯s̥	/z/ > /s/
+mˈaɪ̯z̥ > mˈaɪ̯s	/z/ > /s/
 STAGE 5: HESSIAN
-mˈaɪ̯s̥ > mˈai̯s̥	/ɪ/ > /i/
-mˈai̯s̥		Final form
+mˈaɪ̯s > mˈai̯s	/ɪ/ > /i/
+mˈai̯s		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Hessian: */nˈaɡ̊l̩/ - /nˈɑːɣ̊l̩/ <Nååchl> [-0.38]
@@ -1695,22 +1700,23 @@ nˈɑɣ̊əd̥ > nˈaɣ̊əd̥	Short /ɑ/ > /a/ except before nasals
 nˈaɣ̊əd̥		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Hessian: */nˈas̥/ - /nˈɑːs/ <Nåås> [-0.6]
+	>Hessian: */nˈas/ - /nˈɑːs/ <Nåås> [-0.4]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-nˈɑsɔ > nˈɑsɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
-STAGE 3: MIDDLE HIGH GERMAN
-nˈɑsɔː > nˈɑsə	Unstressed vowels reduce to schwa
-nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
-STAGE 4: RHINE FRANCONIAN
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD HIGH GERMAN
+nˈɑzɔ > nˈɑzɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
+STAGE 4: MIDDLE HIGH GERMAN
+nˈɑzɔː > nˈɑzə	Unstressed vowels reduce to schwa
+STAGE 5: RHINE FRANCONIAN
 nˈɑzə > nˈɑz	Final /ə/ lost
-nˈɑz > nˈɑz̥	Allophonic final obstruent devoicing
-nˈɑz̥ > nˈɑs̥	/z/ > /s/
-STAGE 5: HESSIAN
-nˈɑs̥ > nˈas̥	Short /ɑ/ > /a/ except before nasals
-nˈas̥		Final form
+nˈɑz > nˈɑz̥	/z/ surfaces as /z̥/ word-finally
+nˈɑz̥ > nˈɑs	/z/ > /s/
+STAGE 6: HESSIAN
+nˈɑs > nˈas	Short /ɑ/ > /a/ except before nasals
+nˈas		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
 	>Hessian: */nˈɛːəʃd̥/ - /nˈɛks/ <näkks> [-0.62]
@@ -3546,13 +3552,16 @@ hˈoɐn > hˈɔɐn	/o/ > /ɔ/ before /r/
 hˈɔɐn		Final form
 
 "house": /xˈuːsɑ̃/ <hūsą>
-	>Hessian: /hˈau̯s/ <Haus> (4 changes)
+	>Hessian: /hˈau̯s/ <Haus> (7 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: RHINE FRANCONIAN
-hˈuːs > hˈaʊ̯s	/uː/ > /aʊ̯/
+hˈuːz̥ > hˈaʊ̯z̥	/uː/ > /aʊ̯/
+hˈaʊ̯z̥ > hˈaʊ̯s	/z/ > /s/
 STAGE 3: HESSIAN
 hˈaʊ̯s > hˈau̯s	/aʊ̯/ > /au̯/
 hˈau̯s		Final form
@@ -3581,13 +3590,16 @@ STAGE 6: HESSIAN
 vˈai̯s		Final form
 
 "ice": /ˈiːsɑ̃/ <īsą>
-	>Hessian: /ˈai̯s/ <Ais> (4 changes)
+	>Hessian: /ˈai̯s/ <Ais> (7 changes)
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: RHINE FRANCONIAN
-ˈiːs > ˈɛɪ̯s	/iː/ > /ɛɪ̯/
-ˈɛɪ̯s > ˈaɪ̯s	/ɛɪ̯/ > /aɪ̯/
+ˈiːz̥ > ˈɛɪ̯z̥	/iː/ > /ɛɪ̯/
+ˈɛɪ̯z̥ > ˈaɪ̯z̥	/ɛɪ̯/ > /aɪ̯/
+ˈaɪ̯z̥ > ˈaɪ̯s	/z/ > /s/
 STAGE 3: HESSIAN
 ˈaɪ̯s > ˈai̯s	/ɪ/ > /i/
 ˈai̯s		Final form
@@ -3740,11 +3752,15 @@ lˈiə̯b̥ > lˈiːb̥	/iə̯, uə̯/ > /iː, uː/
 lˈiːb̥		Final form
 
 "louse": /lˈuːs/ <lūs>
-	>Hessian: /lˈau̯s/ <Laus> (2 changes)
+	>Hessian: /lˈau̯s/ <Laus> (5 changes)
 lˈuːs		Etymon
-STAGE 1: RHINE FRANCONIAN
-lˈuːs > lˈaʊ̯s	/uː/ > /aʊ̯/
-STAGE 2: HESSIAN
+STAGE 1: WEST GERMANIC
+lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
+lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 2: RHINE FRANCONIAN
+lˈuːz̥ > lˈaʊ̯z̥	/uː/ > /aʊ̯/
+lˈaʊ̯z̥ > lˈaʊ̯s	/z/ > /s/
+STAGE 3: HESSIAN
 lˈaʊ̯s > lˈau̯s	/aʊ̯/ > /au̯/
 lˈau̯s		Final form
 
@@ -3760,11 +3776,15 @@ mˈaʊ̯l > mˈau̯l	/aʊ̯/ > /au̯/
 mˈau̯l		Final form
 
 "mouse": /mˈuːs/ <mūs>
-	>Hessian: /mˈau̯s/ <Maus> (2 changes)
+	>Hessian: /mˈau̯s/ <Maus> (5 changes)
 mˈuːs		Etymon
-STAGE 1: RHINE FRANCONIAN
-mˈuːs > mˈaʊ̯s	/uː/ > /aʊ̯/
-STAGE 2: HESSIAN
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 2: RHINE FRANCONIAN
+mˈuːz̥ > mˈaʊ̯z̥	/uː/ > /aʊ̯/
+mˈaʊ̯z̥ > mˈaʊ̯s	/z/ > /s/
+STAGE 3: HESSIAN
 mˈaʊ̯s > mˈau̯s	/aʊ̯/ > /au̯/
 mˈau̯s		Final form
 

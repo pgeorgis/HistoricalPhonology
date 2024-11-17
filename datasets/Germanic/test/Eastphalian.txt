@@ -1,6 +1,6 @@
-Eastphalian: 29.6% [75/253]
-Average 5.6 innovations
-Average similarity of predicted forms to etyma: 74.95%
+Eastphalian: 30.4% [77/253]
+Average 5.5 innovations
+Average similarity of predicted forms to etyma: 75.34%
 
 Eastphalian phones: 27 consonants, 26 vowels
 Consonants: b, d, f, h, j, k, l, l̩, m, m̩, n, n̩, p, r, s, t, v, w, x, z, z̥, ç, ŋ, ɡ, ɣ, ɣ̊, ʃ
@@ -155,7 +155,7 @@ STAGE 4: MODERN LOW GERMAN
 ˈɒːʃə		Final form
 
 "ear": /ˈɑu̯sɔːː/ <ausô>
-	>Eastphalian: */ˈeo̯zə/ - /ˈeo̯ɐ/ <Ohr> [-0.33]
+	>Eastphalian: */ˈeo̯sə/ - /ˈeo̯ɐ/ <Ohr> [-0.33]
 ˈɑu̯sɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
@@ -164,10 +164,9 @@ STAGE 2: OLD SAXON
 ˈoːsɔː > ˈoːsoː	/ɔː/ > /oː/
 STAGE 3: MIDDLE LOW GERMAN
 ˈoːsoː > ˈoːsə	Unstressed vowels reduce to /ə/
-ˈoːsə > ˈoːzə	Intervocalic /s/ > /z/
 STAGE 4: MODERN LOW GERMAN
-ˈoːzə > ˈeo̯zə	/oː, eː/ > /eo̯, ɛɪ̯/
-ˈeo̯zə		Final form
+ˈoːsə > ˈeo̯sə	/oː, eː/ > /eo̯, ɛɪ̯/
+ˈeo̯sə		Final form
 
 "boat": /bˈɑi̯tɑz/ <baitaz>
 	>Eastphalian: */bˈɛɪ̯t/ - /bˈeo̯t/ <Boot> [-0.33]
@@ -662,6 +661,22 @@ STAGE 4: MODERN LOW GERMAN
 frˈɑːvə > frˈɒːvə	/ɑː/ > /ɒː/
 frˈɒːvə		Final form
 
+"freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
+	>Eastphalian: */frˈɛɪ̯sn̩/ - /frˈɛɪ̯zn̩/ <freisen> [-0.11]
+ɸrˈeu̯sɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸrˈeu̯sɑn > frˈeu̯sɑn	/ɸ/ > /f/
+STAGE 2: OLD SAXON
+frˈeu̯sɑn > frˈeːsɑn	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
+STAGE 3: MIDDLE LOW GERMAN
+frˈeːsɑn > frˈeːsən	Unstressed vowels reduce to /ə/
+frˈeːsən > frˈeːsn	Schwa deletes between two consonants
+frˈeːsn > frˈeːsn̩	Final sonorant after an obstruent becomes syllabic
+STAGE 4: MODERN LOW GERMAN
+frˈeːsn̩ > frˈɛɪ̯sn̩	/oː, eː/ > /eo̯, ɛɪ̯/
+frˈɛɪ̯sn̩		Final form
+
 "friend": /ɸrˈijɔːndz/ <frijōndz>
 	>Eastphalian: */frˈiːənd̥/ - /frˈʏnd/ <Fründ> [-0.44]
 ɸrˈijɔːndz		Etymon
@@ -815,13 +830,15 @@ STAGE 4: MODERN LOW GERMAN
 ɣˈeo̯d̥		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Eastphalian: */ɣrˈas/ - /ɣrˈaːs/ <Gras> [-0.17]
+	>Eastphalian: */ɣrˈaz̥/ - /ɣrˈaːz̥/ <Gras> [-0.14]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: MODERN LOW GERMAN
-ɣrˈɑs > ɣrˈas	Short vowels laxen and/or lower
-ɣrˈas		Final form
+ɣrˈɑz̥ > ɣrˈaz̥	Short vowels laxen and/or lower
+ɣrˈaz̥		Final form
 
 "green": /ɣrˈɔːniz/ <grōniz>
 	>Eastphalian: */ɣrˈɔʏ̯nə/ - /jrˈɔʏ̯n/ <greun> [-0.25]
@@ -1126,14 +1143,6 @@ hˈuŋɡrə > hˈuŋrə	/ŋɡ, ŋk/ > /ŋ/
 hˈuŋrə > hˈʊŋrə	Short vowels laxen and/or lower
 hˈʊŋrə		Final form
 
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Eastphalian: */hˈuːs/ - /hˈuːz̥/ <Hus> [-0.33]
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
-
 "what": /xʷˈɑt/ <hwat>
 	>Eastphalian: */hvˈat/ - /vˈat/ <wat> [-0.2]
 xʷˈɑt		Etymon
@@ -1155,13 +1164,6 @@ xʷˈiːt > hwˈiːt	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: MIDDLE LOW GERMAN
 hwˈiːt > hvˈiːt	/w/ > /v/
 hvˈiːt		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Eastphalian: */ˈiːs/ - /ˈiːz̥/ <Ies> [-0.4]
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
 
 "ye": /jˈuːz/ <jūz>
 	>Eastphalian: */jˈuː/ - /ˈøːɐ/ <öhr> [-0.75]
@@ -1477,11 +1479,6 @@ STAGE 4: MODERN LOW GERMAN
 mˈund̥ > mˈʊnd̥	Short vowels laxen and/or lower
 mˈʊnd̥		Final form
 
-"mouse": /mˈuːs/ <mūs>
-	>Eastphalian: */mˈuːs/ - /mˈuːz̥/ <Mus> [-0.33]
-mˈuːs		Etymon
-mˈuːs		Final form
-
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Eastphalian: */nˈaɣl̩/ - /nˈɛːjl̩/ <Nägel> [-0.43]
 nˈɑɣlɑz		Etymon
@@ -1523,11 +1520,12 @@ nˈɒːkʷəd̥		Final form
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: MIDDLE LOW GERMAN
-nˈɑsɔ > nˈɑsə	Unstressed vowels reduce to /ə/
-nˈɑsə > nˈɑzə	Intervocalic /s/ > /z/
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+STAGE 3: MIDDLE LOW GERMAN
+nˈɑzɔ > nˈɑzə	Unstressed vowels reduce to /ə/
 nˈɑzə > nˈɑːzə	Short vowels in stressed open syllables become long
-STAGE 3: MODERN LOW GERMAN
+STAGE 4: MODERN LOW GERMAN
 nˈɑːzə > nˈɒːzə	/ɑː/ > /ɒː/
 nˈɒːzə		Final form
 
@@ -2441,13 +2439,14 @@ dˈʊɐst		Final form
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-STAGE 2: NORTH SEA GERMANIC
-θˈuːsundi > θˈuːsyndi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: OLD SAXON
-θˈuːsyndi > dˈuːsyndi	/θ/ > /d/
-STAGE 4: MIDDLE LOW GERMAN
-dˈuːsyndi > dˈuːsəndə	Unstressed vowels reduce to /ə/
-dˈuːsəndə > dˈuːzəndə	Intervocalic /s/ > /z/
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːzundi	Postvocalic /s/ is voiced to /z/
+STAGE 3: NORTH SEA GERMANIC
+θˈuːzundi > θˈuːzyndi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 4: OLD SAXON
+θˈuːzyndi > dˈuːzyndi	/θ/ > /d/
+STAGE 5: MIDDLE LOW GERMAN
+dˈuːzyndi > dˈuːzəndə	Unstressed vowels reduce to /ə/
 dˈuːzəndə > dˈuːzənnə	/nd/ > /nn/
 dˈuːzənnə > dˈuːzənə	Loss of gemination
 dˈuːzənə > dˈuːznə	Schwa deletes between two consonants
@@ -2458,12 +2457,13 @@ dˈuːznə		Final form
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: NORTH SEA GERMANIC
-kˈɑːsi > kˈeːsi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: MIDDLE LOW GERMAN
-kˈeːsi > kˈeːsə	Unstressed vowels reduce to /ə/
-kˈeːsə > kˈeːzə	Intervocalic /s/ > /z/
-STAGE 4: MODERN LOW GERMAN
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: NORTH SEA GERMANIC
+kˈɑːzi > kˈeːzi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 4: MIDDLE LOW GERMAN
+kˈeːzi > kˈeːzə	Unstressed vowels reduce to /ə/
+STAGE 5: MODERN LOW GERMAN
 kˈeːzə > kˈɛɪ̯zə	/oː, eː/ > /eo̯, ɛɪ̯/
 kˈɛɪ̯zə		Final form
 
@@ -2810,23 +2810,6 @@ STAGE 4: MODERN LOW GERMAN
 fˈøːtə > fˈɔʏ̯tə	/øː/ > /ɔʏ̯/
 fˈɔʏ̯tə		Final form
 
-"freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
-	>Eastphalian: /frˈɛɪ̯zn̩/ <freisen> (8 changes)
-ɸrˈeu̯sɑnɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸrˈeu̯sɑn > frˈeu̯sɑn	/ɸ/ > /f/
-STAGE 2: OLD SAXON
-frˈeu̯sɑn > frˈeːsɑn	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-STAGE 3: MIDDLE LOW GERMAN
-frˈeːsɑn > frˈeːsən	Unstressed vowels reduce to /ə/
-frˈeːsən > frˈeːzən	Intervocalic /s/ > /z/
-frˈeːzən > frˈeːzn	Schwa deletes between two consonants
-frˈeːzn > frˈeːzn̩	Final sonorant after an obstruent becomes syllabic
-STAGE 4: MODERN LOW GERMAN
-frˈeːzn̩ > frˈɛɪ̯zn̩	/oː, eː/ > /eo̯, ɛɪ̯/
-frˈɛɪ̯zn̩		Final form
-
 "free": /ɸrˈijɑz/ <frijaz>
 	>Eastphalian: /frˈiː/ <frie> (4 changes)
 ɸrˈijɑz		Etymon
@@ -2891,11 +2874,11 @@ STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: OLD SAXON
-hˈɑsɔː > hˈɑsoː	/ɔː/ > /oː/
+hˈɑzɔː > hˈɑzoː	/ɔː/ > /oː/
 STAGE 4: MIDDLE LOW GERMAN
-hˈɑsoː > hˈɑsə	Unstressed vowels reduce to /ə/
-hˈɑsə > hˈɑzə	Intervocalic /s/ > /z/
+hˈɑzoː > hˈɑzə	Unstressed vowels reduce to /ə/
 hˈɑzə > hˈɑːzə	Short vowels in stressed open syllables become long
 STAGE 5: MODERN LOW GERMAN
 hˈɑːzə > hˈɒːzə	/ɑː/ > /ɒː/
@@ -2957,12 +2940,31 @@ rˈiŋɡ̊ > rˈiŋ	/ŋɡ, ŋk/ > /ŋ/
 rˈiŋ > rˈɪŋ	Short vowels laxen and/or lower
 rˈɪŋ		Final form
 
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Eastphalian: /hˈuːz̥/ <Hus> (4 changes)
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
+hˈuːz̥		Final form
+
 "in": /ˈin/ <in>
 	>Eastphalian: /ˈɪn/ <in> (1 changes)
 ˈin		Etymon
 STAGE 1: MODERN LOW GERMAN
 ˈin > ˈɪn	Short vowels laxen and/or lower
 ˈɪn		Final form
+
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Eastphalian: /ˈiːz̥/ <Ies> (3 changes)
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
+ˈiːz̥		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Eastphalian: /jˈɒːɐ/ <Jahr> (4 changes)
@@ -3073,6 +3075,14 @@ mˈuːlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈuːl		Final form
+
+"mouse": /mˈuːs/ <mūs>
+	>Eastphalian: /mˈuːz̥/ <Mus> (2 changes)
+mˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+mˈuːz̥		Final form
 
 "name": /nˈɑmɔːː/ <namô>
 	>Eastphalian: /nˈɒːmə/ <Name> (5 changes)

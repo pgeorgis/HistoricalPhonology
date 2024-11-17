@@ -1,6 +1,6 @@
-Saterland Frisian: 10.8% [30/278]
-Average 4.2 innovations
-Average similarity of predicted forms to etyma: 63.85%
+Saterland Frisian: 9.7% [27/278]
+Average 4.5 innovations
+Average similarity of predicted forms to etyma: 63.42%
 
 Saterland Frisian phones: 20 consonants, 28 vowels
 Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, x, z, ŋ, ɡ, ɣ
@@ -32,18 +32,21 @@ STAGE 2: OLD FRISIAN
 ˈimb		Final form
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Saterland Frisian: */sˈeːs/ - /sˈiːs/ <Síes> [-0.2]
+	>Saterland Frisian: */sˈeːz̥/ - /sˈiːs/ <Síes> [-0.5]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: NORTH SEA GERMANIC
-kˈɑːsi > kˈeːsi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: OLD FRISIAN
-kˈeːsi > ʧˈeːsi	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
-ʧˈeːsi > ʧˈeːs	Loss of /-i/ suffix
-STAGE 4: SATERLAND FRISIAN
-ʧˈeːs > sˈeːs	/ʧ/ > /s/
-sˈeːs		Final form
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: NORTH SEA GERMANIC
+kˈɑːzi > kˈeːzi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 4: OLD FRISIAN
+kˈeːzi > ʧˈeːzi	/ɣ/ palatalizes to /ʝ/ adjacent to front vowels
+ʧˈeːzi > ʧˈeːz	Loss of /-i/ suffix
+ʧˈeːz > ʧˈeːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 5: SATERLAND FRISIAN
+ʧˈeːz̥ > sˈeːz̥	/ʧ/ > /s/
+sˈeːz̥		Final form
 
 "church": /kˈirikɑː/ <*kirikā>
 	>Saterland Frisian: */sˈirək/ - /sˈɛːrkə/ <Säärke> [-0.57]
@@ -984,15 +987,17 @@ STAGE 3: SATERLAND FRISIAN
 ɡˈoːu̯d		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Saterland Frisian: */ɡrˈæs/ - /ɣˈɛːrs/ <Gäärs> [-0.83]
+	>Saterland Frisian: */ɡrˈæz̥/ - /ɣˈɛːrs/ <Gäärs> [-1.0]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: ANGLO-FRISIAN
-ɣrˈɑs > ɣrˈæs	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+ɣrˈɑz̥ > ɣrˈæz̥	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD FRISIAN
-ɣrˈæs > ɡrˈæs	Initial /ɣ/ > /ɡ/
-ɡrˈæs		Final form
+ɣrˈæz̥ > ɡrˈæz̥	Initial /ɣ/ > /ɡ/
+ɡrˈæz̥		Final form
 
 "green": /ɣrˈɔːniz/ <grōniz>
 	>Saterland Frisian: */ɡrˈøːn/ - /ɣrˈɛɪ̯n/ <gräin> [-0.57]
@@ -1103,15 +1108,16 @@ hˈennə > hˈenə	Loss of gemination
 hˈenə		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
-	>Saterland Frisian: */hˈɑsə/ - /hˈɔːzə/ <Hoaze> [-0.5]
+	>Saterland Frisian: */hˈɑzə/ - /hˈɔːzə/ <Hoaze> [-0.33]
 xˈɑsɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: MIDDLE FRISIAN
-hˈɑsɔː > hˈɑsə	Unstressed vowels reduced to schwa
-hˈɑsə		Final form
+hˈɑzɔː > hˈɑzə	Unstressed vowels reduced to schwa
+hˈɑzə		Final form
 
 "hate": /xˈɑtɑːnɑ̃/ <hatāną>
 	>Saterland Frisian: */hˈɑtə/ - /hˈɔːtjə/ <hoatje> [-0.43]
@@ -1331,6 +1337,16 @@ xˈornɑ̃ > xˈorn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈorn > hˈorn	/x/ > /h/ except before obstruents or word-finally
 hˈorn		Final form
 
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Saterland Frisian: */hˈuːz̥/ - /hˈuːs/ <Húus> [-0.33]
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
+hˈuːz̥		Final form
+
 "what": /xʷˈɑt/ <hwat>
 	>Saterland Frisian: */hvˈæt/ - /vˈɛt/ <wät> [-0.4]
 xʷˈɑt		Etymon
@@ -1387,11 +1403,13 @@ hvˈiːt		Final form
 ˈin		Final form
 
 "ice": /ˈiːsɑ̃/ <īsą>
-	>Saterland Frisian: */ˈiːs/ - /ˈis/ <Ies> [-0.25]
+	>Saterland Frisian: */ˈiːz̥/ - /ˈis/ <Ies> [-0.6]
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
+ˈiːz̥		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Saterland Frisian: */jˈeːr/ - /jˈiːr/ <Jíer> [-0.2]
@@ -1663,6 +1681,14 @@ STAGE 2: OLD FRISIAN
 lˈĩːxt > lˈiːxt	Loss of nasal vowels
 lˈiːxt		Final form
 
+"louse": /lˈuːs/ <lūs>
+	>Saterland Frisian: */lˈuːz̥/ - /lˈuːs/ <Lúus> [-0.33]
+lˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
+lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
+lˈuːz̥		Final form
+
 "might": /mˈɑxtiz/ <mahtiz>
 	>Saterland Frisian: */mjˈyxt/ - /mˈaxt/ <Macht> [-0.33]
 mˈɑxtiz		Etymon
@@ -1778,16 +1804,26 @@ mˈũːθ > mˈuːθ	Loss of nasal vowels
 mˈuːθ > mˈuːd	/θ/ > /t/ initially, > /d/ elsewhere
 mˈuːd		Final form
 
+"mouse": /mˈuːs/ <mūs>
+	>Saterland Frisian: */mˈuːz̥/ - /mˈuːs/ <Múus> [-0.33]
+mˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+mˈuːz̥		Final form
+
 "mice": /mˈuːsiz/ <mūsiz>
-	>Saterland Frisian: */mˈyːs/ - /mˈuːzə/ <Muze> [-0.5]
+	>Saterland Frisian: */mˈyːz̥/ - /mˈuːzə/ <Muze> [-0.33]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
+mˈuːsi > mˈuːzi	Postvocalic /s/ is voiced to /z/
 STAGE 2: NORTH SEA GERMANIC
-mˈuːsi > mˈyːsi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+mˈuːzi > mˈyːzi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: OLD FRISIAN
-mˈyːsi > mˈyːs	Loss of /-i/ suffix
-mˈyːs		Final form
+mˈyːzi > mˈyːz	Loss of /-i/ suffix
+mˈyːz > mˈyːz̥	/z/ surfaces as /z̥/ word-finally
+mˈyːz̥		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Saterland Frisian: */nˈæʝl/ - /nˈaːi̯l/ <Nail> [-0.57]
@@ -1833,13 +1869,15 @@ nˈɑmɔː > nˈɑmə	Unstressed vowels reduced to schwa
 nˈɑmə		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Saterland Frisian: */nˈɑsə/ - /nˈoːzə/ <Noze> [-0.5]
+	>Saterland Frisian: */nˈɑzə/ - /nˈoːzə/ <Noze> [-0.33]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: MIDDLE FRISIAN
-nˈɑsɔ > nˈɑsə	Unstressed vowels reduced to schwa
-nˈɑsə		Final form
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+STAGE 3: MIDDLE FRISIAN
+nˈɑzɔ > nˈɑzə	Unstressed vowels reduced to schwa
+nˈɑzə		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
 	>Saterland Frisian: */nˈeːhəst/ - /nˈaːi̯st/ <naist> [-0.38]
@@ -2906,18 +2944,20 @@ tˈurstu > tˈurstə	Unstressed vowels reduced to schwa
 tˈurstə		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Saterland Frisian: */tˈuːsənd/ - /dˈuːzənd/ <duusend> [-0.25]
+	>Saterland Frisian: */tˈuːzənd/ - /dˈuːzənd/ <duusend> [-0.12]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-STAGE 2: NORTH SEA GERMANIC
-θˈuːsundi > θˈuːsyndi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-STAGE 3: OLD FRISIAN
-θˈuːsyndi > θˈuːsynd	Loss of /-i/ suffix
-θˈuːsynd > tˈuːsynd	/θ/ > /t/ initially, > /d/ elsewhere
-STAGE 4: MIDDLE FRISIAN
-tˈuːsynd > tˈuːsənd	Unstressed vowels reduced to schwa
-tˈuːsənd		Final form
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːzundi	Postvocalic /s/ is voiced to /z/
+STAGE 3: NORTH SEA GERMANIC
+θˈuːzundi > θˈuːzyndi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+STAGE 4: OLD FRISIAN
+θˈuːzyndi > θˈuːzynd	Loss of /-i/ suffix
+θˈuːzynd > tˈuːzynd	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 5: MIDDLE FRISIAN
+tˈuːzynd > tˈuːzənd	Unstressed vowels reduced to schwa
+tˈuːzənd		Final form
 
 "eye": /ˈɑu̯ɣɔːː/ <augô>
 	>Saterland Frisian: /ˈoːɣə/ <Oge> (4 changes)
@@ -3096,14 +3136,6 @@ STAGE 4: MODERN FRISIAN
 lˈɑːpə > lˈoːpə	/ɑː/ > /oː/
 lˈoːpə		Final form
 
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Saterland Frisian: /hˈuːs/ <Húus> (2 changes)
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
-
 "leaf": /lˈɑu̯βɑ̃/ <laubą>
 	>Saterland Frisian: /lˈoːf/ <Loof> (4 changes)
 lˈɑu̯βɑ̃		Etymon
@@ -3116,22 +3148,12 @@ STAGE 3: MODERN FRISIAN
 lˈɑːf > lˈoːf	/ɑː/ > /oː/
 lˈoːf		Final form
 
-"louse": /lˈuːs/ <lūs>
-	>Saterland Frisian: /lˈuːs/ <Lúus> (0 changes)
-lˈuːs		Etymon
-lˈuːs		Final form
-
 "me": /mˈiz/ <miz>
 	>Saterland Frisian: /mˈi/ <mie> (1 changes)
 mˈiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈiz > mˈi	Loss of word final /-(i)z/ suffix
 mˈi		Final form
-
-"mouse": /mˈuːs/ <mūs>
-	>Saterland Frisian: /mˈuːs/ <Múus> (0 changes)
-mˈuːs		Etymon
-mˈuːs		Final form
 
 "red": /rˈɑu̯ðɑz/ <raudaz>
 	>Saterland Frisian: /rˈoːd/ <rood> (5 changes)

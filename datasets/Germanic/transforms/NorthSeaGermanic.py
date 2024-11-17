@@ -102,9 +102,6 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
-    # Intervocalic /s/ > /z/
-    word.sub(rf'([{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Intervocalic /s/ > /z/')
-
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
 
@@ -484,9 +481,6 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
 
-    # Intervocalic /s/ > /z/
-    word.sub(rf'([{vowels}][̯̃ː]*)s(?=ˈ?[{vowels}])', r'\1z', description='Intervocalic /s/ > /z/')
-
     # Intervocalic /θ/ > /ð/
     word.sub(rf'([{vowels}][̯̃ː]*)θ(?=ˈ?[{vowels}])', r'\1ð', description='Intervocalic /θ/ > /ð/')
 
@@ -589,6 +583,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
 
     # Loss of word-final schwa
+    word.end_rule("/z/ final devoicing")
     word.sub('ə$', '', description='Loss of word-final schwa')
 
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening

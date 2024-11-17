@@ -1,6 +1,6 @@
-Ripuarian: 50.5% [138/273]
+Ripuarian: 52.0% [142/273]
 Average 7.5 innovations
-Average similarity of predicted forms to etyma: 81.95%
+Average similarity of predicted forms to etyma: 82.57%
 
 Ripuarian phones: 29 consonants, 27 vowels
 Consonants: b, d, d̥, f, h, j, k, l, m, n, p, s, t, v, v̥, x, z, z̥, ŋ, ɕ, ɡ̊, ɣ, ɣ̊, ɫ, ɫ̩, ʀ, ʃ, ʋ, ʦ
@@ -115,7 +115,7 @@ STAGE 4: EARLY NEW HIGH GERMAN
 ˈou̯zə > ˈaʊ̯zə	/ou̯/ > /aʊ̯/
 STAGE 5: CENTRAL FRANCONIAN
 ˈaʊ̯zə > ˈaʊ̯z	Loss of final schwa
-ˈaʊ̯z > ˈaʊ̯z̥	Allophonic final obstruent devoicing
+ˈaʊ̯z > ˈaʊ̯z̥	/z/ surfaces as /z̥/ word-finally
 STAGE 6: RIPUARIAN
 ˈaʊ̯z̥ > ˈɔʊ̯z̥	/aʊ̯/ > /ɔʊ̯/
 ˈɔʊ̯z̥		Final form
@@ -569,16 +569,18 @@ jˈɛlʋ > jˈɛɫʋ	/l/ > /ɫ/ in syllable coda
 jˈɛɫʋ		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Ripuarian: */jʀˈas/ - /jʀˈaːz̥/ <Jras> [-0.43]
+	>Ripuarian: */jʀˈaz̥/ - /jʀˈaːz̥/ <Jras> [-0.14]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: EARLY NEW HIGH GERMAN
-ɣrˈɑs > ɣʀˈɑs	/r/ > /ʀ/
+ɣrˈɑz̥ > ɣʀˈɑz̥	/r/ > /ʀ/
 STAGE 3: RIPUARIAN
-ɣʀˈɑs > ɣʀˈas	/ɑ/ > /a/
-ɣʀˈas > jʀˈas	/ɣ/ > /j/
-jʀˈas		Final form
+ɣʀˈɑz̥ > ɣʀˈaz̥	/ɑ/ > /a/
+ɣʀˈaz̥ > jʀˈaz̥	/ɣ/ > /j/
+jʀˈaz̥		Final form
 
 "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Ripuarian: */jˈɔɫd̥/ - /jˈoɫd̥/ <Jold> [-0.17]
@@ -646,12 +648,12 @@ STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: MIDDLE HIGH GERMAN
-hˈɑsɔː > hˈɑsə	Unstressed vowels reduce to schwa
-hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
+hˈɑzɔː > hˈɑzə	Unstressed vowels reduce to schwa
 STAGE 4: CENTRAL FRANCONIAN
 hˈɑzə > hˈɑz	Loss of final schwa
-hˈɑz > hˈɑz̥	Allophonic final obstruent devoicing
+hˈɑz > hˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 5: RIPUARIAN
 hˈɑz̥ > hˈaz̥	/ɑ/ > /a/
 hˈaz̥		Final form
@@ -830,14 +832,6 @@ hˈʊŋɡəʀ > hˈoŋɡəʀ	/ʊ/ > /o/
 hˈoŋɡəʀ > hˈoŋɡɐ	Postvocalic /r/ is vocalized to /ɐ/
 hˈoŋɡɐ		Final form
 
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Ripuarian: */hˈuːs/ - /hˈuːz̥/ <Huus> [-0.33]
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
-
 "whale": /xʷˈɑlɑz/ <hwalaz>
 	>Ripuarian: */ʋˈaɫ/ - /vˈaːɫ/ <Wal> [-0.4]
 xʷˈɑlɑz		Etymon
@@ -870,13 +864,6 @@ wˈɑs > ʋˈɑs	/w/ > /ʋ/
 STAGE 5: RIPUARIAN
 ʋˈɑs > ʋˈas	/ɑ/ > /a/
 ʋˈas		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Ripuarian: */ˈiːs/ - /ˈiːz̥/ <Ies> [-0.4]
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
 
 "young": /jˈuŋɡɑz/ <jungaz>
 	>Ripuarian: */jˈoŋ/ - /jˈoŋɡ̊/ <jonk> [-0.33]
@@ -1054,11 +1041,6 @@ STAGE 4: RIPUARIAN
 lˈiːɕt > lˈiːɕ	Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compensatory lengthening
 lˈiːɕ		Final form
 
-"louse": /lˈuːs/ <lūs>
-	>Ripuarian: */lˈuːs/ - /lˈuːz̥/ <Luus> [-0.33]
-lˈuːs		Etymon
-lˈuːs		Final form
-
 "person": /mˈɑnniskɑz/ <manniskaz>
 	>Ripuarian: */mˈɛnʃ/ - /mˈɪnʃ/ <Minsch> [-0.2]
 mˈɑnniskɑz		Etymon
@@ -1162,11 +1144,6 @@ mˈʊnd̥ > mˈond̥	/ʊ/ > /o/
 mˈond̥ > mˈoŋɡ̊	Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
 mˈoŋɡ̊		Final form
 
-"mouse": /mˈuːs/ <mūs>
-	>Ripuarian: */mˈuːs/ - /mˈuːz̥/ <Muus> [-0.33]
-mˈuːs		Etymon
-mˈuːs		Final form
-
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
 	>Ripuarian: */nˈaxəd̥/ - /nˈak/ <nack> [-0.57]
 nˈɑkʷɑðɑz		Etymon
@@ -1204,15 +1181,16 @@ nˈam		Final form
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-nˈɑsɔ > nˈɑsɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
-STAGE 3: MIDDLE HIGH GERMAN
-nˈɑsɔː > nˈɑsə	Unstressed vowels reduce to schwa
-nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
-STAGE 4: CENTRAL FRANCONIAN
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD HIGH GERMAN
+nˈɑzɔ > nˈɑzɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
+STAGE 4: MIDDLE HIGH GERMAN
+nˈɑzɔː > nˈɑzə	Unstressed vowels reduce to schwa
+STAGE 5: CENTRAL FRANCONIAN
 nˈɑzə > nˈɑz	Loss of final schwa
-nˈɑz > nˈɑz̥	Allophonic final obstruent devoicing
-STAGE 5: RIPUARIAN
+nˈɑz > nˈɑz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 6: RIPUARIAN
 nˈɑz̥ > nˈaz̥	/ɑ/ > /a/
 nˈaz̥		Final form
 
@@ -2164,14 +2142,15 @@ dˈuːm		Final form
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-θˈuːsundi > θˈuːsund	Loss of /-u, -i/ suffixes
-θˈuːsund > dˈuːsund	/θ/ > /d/
-STAGE 3: MIDDLE HIGH GERMAN
-dˈuːsund > dˈuːsənd	Unstressed vowels reduce to schwa
-dˈuːsənd > dˈuːzənd	Initial and intervocalic /s/ > /z/
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːzundi	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD HIGH GERMAN
+θˈuːzundi > θˈuːzund	Loss of /-u, -i/ suffixes
+θˈuːzund > dˈuːzund	/θ/ > /d/
+STAGE 4: MIDDLE HIGH GERMAN
+dˈuːzund > dˈuːzənd	Unstressed vowels reduce to schwa
 dˈuːzənd > dˈuːzənd̥	Allophonic final obstruent devoicing
-STAGE 4: RIPUARIAN
+STAGE 5: RIPUARIAN
 dˈuːzənd̥ > dˈuːzəŋɡ̊	Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
 dˈuːzəŋɡ̊		Final form
 
@@ -2180,15 +2159,16 @@ dˈuːzəŋɡ̊		Final form
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD HIGH GERMAN
-kˈɑːsi > kˈɛːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-STAGE 3: MIDDLE HIGH GERMAN
-kˈɛːsi > kˈɛːsə	Unstressed vowels reduce to schwa
-kˈɛːsə > kˈɛːzə	Initial and intervocalic /s/ > /z/
-STAGE 4: CENTRAL FRANCONIAN
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD HIGH GERMAN
+kˈɑːzi > kˈɛːzi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+STAGE 4: MIDDLE HIGH GERMAN
+kˈɛːzi > kˈɛːzə	Unstressed vowels reduce to schwa
+STAGE 5: CENTRAL FRANCONIAN
 kˈɛːzə > kˈɛːz	Loss of final schwa
-kˈɛːz > kˈɛːz̥	Allophonic final obstruent devoicing
-STAGE 5: RIPUARIAN
+kˈɛːz > kˈɛːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 6: RIPUARIAN
 kˈɛːz̥ > kˈiːz̥	Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/
 kˈiːz̥		Final form
 
@@ -3341,6 +3321,16 @@ hˈɔʀn > hˈɔɐn	Postvocalic /r/ is vocalized to /ɐ/
 hˈɔɐn > hˈɔːn	/aɐ, ɔɐ, oɐ/ > /aː, ɔː, oː/
 hˈɔːn		Final form
 
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Ripuarian: /hˈuːz̥/ <Huus> (4 changes)
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
+hˈuːz̥		Final form
+
 "white": /xʷˈiːtɑz/ <hwītaz>
 	>Ripuarian: /ʋˈiːs/ <wieß> (8 changes)
 xʷˈiːtɑz		Etymon
@@ -3366,6 +3356,15 @@ STAGE 1: EARLY NEW HIGH GERMAN
 STAGE 2: RIPUARIAN
 ˈɪn > ˈen	/ɪ/ > /e/
 ˈen		Final form
+
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Ripuarian: /ˈiːz̥/ <Ies> (3 changes)
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
+ˈiːz̥		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Ripuarian: /jˈoːɐ/ <Johr> (5 changes)
@@ -3557,6 +3556,14 @@ lˈiə̯ɕt > lˈiə̯ɕ	Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compe
 lˈiə̯ɕ > lˈeːɕ	/iə̯/ > /eː/
 lˈeːɕ		Final form
 
+"louse": /lˈuːs/ <lūs>
+	>Ripuarian: /lˈuːz̥/ <Luus> (2 changes)
+lˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
+lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
+lˈuːz̥		Final form
+
 "might": /mˈɑxtiz/ <mahtiz>
 	>Ripuarian: /mˈaːx/ <Maach> (4 changes)
 mˈɑxtiz		Etymon
@@ -3642,19 +3649,27 @@ STAGE 2: RIPUARIAN
 mˈuːl > mˈuːɫ	/l/ > /ɫ/ in syllable coda
 mˈuːɫ		Final form
 
+"mouse": /mˈuːs/ <mūs>
+	>Ripuarian: /mˈuːz̥/ <Muus> (2 changes)
+mˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+mˈuːz̥		Final form
+
 "mice": /mˈuːsiz/ <mūsiz>
 	>Ripuarian: /mˈyːz̥/ <Müüs> (6 changes)
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
+mˈuːsi > mˈuːzi	Postvocalic /s/ is voiced to /z/
 STAGE 2: OLD HIGH GERMAN
-mˈuːsi > mˈyːsi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+mˈuːzi > mˈyːzi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: MIDDLE HIGH GERMAN
-mˈyːsi > mˈyːsə	Unstressed vowels reduce to schwa
-mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
+mˈyːzi > mˈyːzə	Unstressed vowels reduce to schwa
 STAGE 4: CENTRAL FRANCONIAN
 mˈyːzə > mˈyːz	Loss of final schwa
-mˈyːz > mˈyːz̥	Allophonic final obstruent devoicing
+mˈyːz > mˈyːz̥	/z/ surfaces as /z̥/ word-finally
 mˈyːz̥		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>

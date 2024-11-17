@@ -1,6 +1,6 @@
-Limburgish: 0.3% [1/288]
-Average 1.0 innovations
-Average similarity of predicted forms to etyma: 40.98%
+Limburgish: 1.4% [4/288]
+Average 2.8 innovations
+Average similarity of predicted forms to etyma: 41.62%
 
 Limburgish phones: 24 consonants, 32 vowels
 Consonants: b, d, d̥, j, k, l, m, n, p, s, t, v, v̥, w, x, z, z̥, ŋ, ɡ, ɣ, ɦ, ʀ, ʃ, β
@@ -19,11 +19,13 @@ dˈɑu̯dɑlik > dˈɑu̯dlik	Intertonic short non-high vowels lost
 dˈɑu̯dlik		Final form
 
 "cheese": /kˈɑːsiː/ <*kāsī>
-	>Limburgish: */kˈɑːsi/ - /kˈiz̥/ <kies> [-0.67]
+	>Limburgish: */kˈɑːzi/ - /kˈiz̥/ <kies> [-0.5]
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-kˈɑːsi		Final form
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+kˈɑːzi		Final form
 
 "church": /kˈirikɑː/ <*kirikā>
 	>Limburgish: */kˈirik/ - /kˈɛːʀək/ <kèrk> [-0.57]
@@ -795,11 +797,13 @@ STAGE 1: WEST GERMANIC
 ɣˈɔːd		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Limburgish: */ɣrˈɑs/ - /ɣʀˈaːs/ <graas> [-0.5]
+	>Limburgish: */ɣrˈɑz̥/ - /ɣʀˈaːs/ <graas> [-0.67]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɣrˈɑs		Final form
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
+ɣrˈɑz̥		Final form
 
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>Limburgish: */ɣrˈɑu̯t/ - /ɣʀˈut/ <groet> [-0.43]
@@ -899,13 +903,14 @@ hˈɑnjɔ > hˈɑnnjɔ	West Germanic gemination before /j/
 hˈɑnnjɔ		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
-	>Limburgish: */hˈɑsɔː/ - /ɦˈɒːz̥/ <haos> [-0.83]
+	>Limburgish: */hˈɑzɔː/ - /ɦˈɒːz̥/ <haos> [-0.83]
 xˈɑsɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
-hˈɑsɔː		Final form
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
+hˈɑzɔː		Final form
 
 "hate": /xˈɑtɑːnɑ̃/ <hatāną>
 	>Limburgish: */hˈɑtɑn/ - /ɦˈaːtə/ <hate> [-0.83]
@@ -1090,12 +1095,14 @@ xˈorn > hˈorn	/x/ > /h/ except before obstruents or word-finally
 hˈorn		Final form
 
 "house": /xˈuːsɑ̃/ <hūsą>
-	>Limburgish: */hˈuːs/ - /ɦˈuːz̥/ <hoes> [-0.5]
+	>Limburgish: */hˈuːz̥/ - /ɦˈuːz̥/ <hoes> [-0.17]
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
+hˈuːz̥		Final form
 
 "whale": /xʷˈɑlɑz/ <hwalaz>
 	>Limburgish: */hwˈɑl/ - /βˈɑːl/ <wal> [-0.6]
@@ -1136,13 +1143,6 @@ hwˈiːt		Final form
 	>Limburgish: */ˈin/ - /ˈɪːn/ <in> [-0.5]
 ˈin		Etymon
 ˈin		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Limburgish: */ˈiːs/ - /ˈiːz̥/ <ies> [-0.4]
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Limburgish: */jˈɑːr/ - /jˈɒːʀ/ <jaor> [-0.4]
@@ -1346,11 +1346,6 @@ lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
 lˈĩːxtɑ > lˈĩːxt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 lˈĩːxt		Final form
 
-"louse": /lˈuːs/ <lūs>
-	>Limburgish: */lˈuːs/ - /lˈuːz̥/ <loes> [-0.33]
-lˈuːs		Etymon
-lˈuːs		Final form
-
 "might": /mˈɑxtiz/ <mahtiz>
 	>Limburgish: */mˈɑxti/ - /mˈɑx/ <mach> [-0.33]
 mˈɑxtiz		Etymon
@@ -1446,17 +1441,13 @@ mˈunθɑz > mˈunθɑ	Loss of word final /-(i)z/ suffix
 mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈunθ		Final form
 
-"mouse": /mˈuːs/ <mūs>
-	>Limburgish: */mˈuːs/ - /mˈuːz̥/ <moes> [-0.33]
-mˈuːs		Etymon
-mˈuːs		Final form
-
 "mice": /mˈuːsiz/ <mūsiz>
-	>Limburgish: */mˈuːsi/ - /mˈœi̯z̥/ <muis> [-0.71]
+	>Limburgish: */mˈuːzi/ - /mˈœi̯z̥/ <muis> [-0.57]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of word final /-(i)z/ suffix
-mˈuːsi		Final form
+mˈuːsi > mˈuːzi	Postvocalic /s/ is voiced to /z/
+mˈuːzi		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Limburgish: */nˈɑɣl/ - /nˈaːɣəl/ <nagel> [-0.43]
@@ -1490,11 +1481,13 @@ nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
 nˈɑmɔː		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
-	>Limburgish: */nˈɑsɔ/ - /nˈɒːz̥/ <naos> [-0.67]
+	>Limburgish: */nˈɑzɔ/ - /nˈɒːz̥/ <naos> [-0.5]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-nˈɑsɔ		Final form
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+nˈɑzɔ		Final form
 
 "nine": /nˈewun/ <newun>
 	>Limburgish: */nˈewun/ - /nˈeːɣə/ <nege> [-0.5]
@@ -2297,11 +2290,38 @@ STAGE 1: WEST GERMANIC
 θˈursiː		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Limburgish: */θˈuːsundi/ - /dˈuːzənd̥/ <doezend> [-0.44]
+	>Limburgish: */θˈuːzundi/ - /dˈuːzənd̥/ <doezend> [-0.33]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-θˈuːsundi		Final form
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːzundi	Postvocalic /s/ is voiced to /z/
+θˈuːzundi		Final form
+
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Limburgish: /ˈiːz̥/ <ies> (3 changes)
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
+ˈiːz̥		Final form
+
+"louse": /lˈuːs/ <lūs>
+	>Limburgish: /lˈuːz̥/ <loes> (2 changes)
+lˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
+lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
+lˈuːz̥		Final form
+
+"mouse": /mˈuːs/ <mūs>
+	>Limburgish: /mˈuːz̥/ <moes> (2 changes)
+mˈuːs		Etymon
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+mˈuːz̥		Final form
 
 "out": /ˈuːt/ <ūt>
 	>Limburgish: /ˈuːt/ <oet> (0 changes)

@@ -1,6 +1,6 @@
 Zeelandic: 6.9% [17/245]
 Average 5.4 innovations
-Average similarity of predicted forms to etyma: 60.6%
+Average similarity of predicted forms to etyma: 60.65%
 
 Zeelandic phones: 21 consonants, 25 vowels
 Consonants: b, d, d̥, j, k, l, m, n, p, s, t, v, v̥, w, x, z, z̥, ŋ, ɫ, ɾ, ʋ
@@ -11,13 +11,14 @@ Vowels: i, iː, ə, ɪ, ˈeː, ˈi, ˈiː, ˈiːə̯, ˈoː, ˈu, ˈuː, ˈuːə
 kˈɑːsiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD DUTCH
-kˈɑːsi > kˈɑːse	Unstressed short /i/ merged with /e/
-STAGE 3: MIDDLE DUTCH
-kˈɑːse > kˈɑːze	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD DUTCH
+kˈɑːzi > kˈɑːze	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
 kˈɑːze > kˈɑːzə	Unstressed vowels reduce to /ə/
 kˈɑːzə > kˈɑːz	Final /ə/ is dropped
-kˈɑːz > kˈɑːz̥	Final obstruent devoicing
+kˈɑːz > kˈɑːz̥	/z/ surfaces as /z̥/ word-finally
 kˈɑːz̥		Final form
 
 "church": /kˈirikɑː/ <*kirikā>
@@ -222,7 +223,7 @@ STAGE 3: MIDDLE DUTCH
 ˈoːsɔː > ˈoːzɔː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ˈoːzɔː > ˈoːzə	Unstressed vowels reduce to /ə/
 ˈoːzə > ˈoːz	Final /ə/ is dropped
-ˈoːz > ˈoːz̥	Final obstruent devoicing
+ˈoːz > ˈoːz̥	/z/ surfaces as /z̥/ word-finally
 ˈoːz̥		Final form
 
 "bone": /bˈɑi̯nɑ̃/ <bainą>
@@ -946,7 +947,7 @@ STAGE 1: WEST GERMANIC
 ɣˈɑns		Etymon
 STAGE 1: MIDDLE DUTCH
 ɣˈɑns > ɣˈɑnz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɣˈɑnz > ɣˈɑnz̥	Final obstruent devoicing
+ɣˈɑnz > ɣˈɑnz̥	/z/ surfaces as /z̥/ word-finally
 ɣˈɑnz̥		Final form
 
 "give": /ɣˈeβɑnɑ̃/ <gebaną>
@@ -991,9 +992,8 @@ STAGE 2: OLD DUTCH
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE DUTCH
-ɣrˈɑs > ɣrˈɑz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɣrˈɑz > ɣrˈɑz̥	Final obstruent devoicing
+ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
+ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
 ɣrˈɑz̥		Final form
 
 "great": /ɣrˈɑu̯tɑz/ <grautaz>
@@ -1106,12 +1106,13 @@ STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 xˈɑsɔː > hˈɑsɔː	/x/ > /h/ except before obstruents or word-finally
+hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: MIDDLE DUTCH
-hˈɑsɔː > ɦˈɑzɔː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+hˈɑzɔː > ɦˈɑzɔː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈɑzɔː > ɦˈɑzə	Unstressed vowels reduce to /ə/
 ɦˈɑzə > ɦˈɑːzə	Short vowels in stressed open syllables become long
 ɦˈɑːzə > ɦˈɑːz	Final /ə/ is dropped
-ɦˈɑːz > ɦˈɑːz̥	Final obstruent devoicing
+ɦˈɑːz > ɦˈɑːz̥	/z/ surfaces as /z̥/ word-finally
 ɦˈɑːz̥		Final form
 
 "hate": /xˈɑtɑːnɑ̃/ <hatāną>
@@ -1410,12 +1411,12 @@ xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
+hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD DUTCH
-hˈuːs > hˈyːs	/uː/ > /yː/
-hˈyːs > hˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+hˈuːz̥ > hˈyːz̥	/uː/ > /yː/
+hˈyːz̥ > hˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 STAGE 3: MIDDLE DUTCH
-hˈœy̯s > hˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-hˈœy̯z > hˈœy̯z̥	Final obstruent devoicing
 hˈœy̯z̥ > ɦˈœy̯z̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈœy̯z̥		Final form
 
@@ -1475,11 +1476,10 @@ hʋˈɛi̯t > ɦʋˈɛi̯t	Voiceless fricatives become voiced syllable-initially
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
+ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD DUTCH
-ˈiːs > ˈɛi̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 3: MIDDLE DUTCH
-ˈɛi̯s > ˈɛi̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ˈɛi̯z > ˈɛi̯z̥	Final obstruent devoicing
+ˈiːz̥ > ˈɛi̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 ˈɛi̯z̥		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
@@ -1771,12 +1771,13 @@ lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
 "louse": /lˈuːs/ <lūs>
 	>Zeelandic: */ɫˈœy̯z̥/ - /lˈyːz̥/ <luus> [-0.43]
 lˈuːs		Etymon
-STAGE 1: OLD DUTCH
-lˈuːs > lˈyːs	/uː/ > /yː/
-lˈyːs > lˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 2: MIDDLE DUTCH
-lˈœy̯s > lˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-lˈœy̯z > lˈœy̯z̥	Final obstruent devoicing
+STAGE 1: WEST GERMANIC
+lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
+lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 2: OLD DUTCH
+lˈuːz̥ > lˈyːz̥	/uː/ > /yː/
+lˈyːz̥ > lˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+STAGE 3: MIDDLE DUTCH
 lˈœy̯z̥ > ɫˈœy̯z̥	/l/ darkens to /ɫ/ everywhere
 ɫˈœy̯z̥		Final form
 
@@ -1915,12 +1916,12 @@ mˈond̥		Final form
 "mouse": /mˈuːs/ <mūs>
 	>Zeelandic: */mˈœy̯z̥/ - /mˈyːz̥/ <muus> [-0.29]
 mˈuːs		Etymon
-STAGE 1: OLD DUTCH
-mˈuːs > mˈyːs	/uː/ > /yː/
-mˈyːs > mˈœy̯s	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-STAGE 2: MIDDLE DUTCH
-mˈœy̯s > mˈœy̯z	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-mˈœy̯z > mˈœy̯z̥	Final obstruent devoicing
+STAGE 1: WEST GERMANIC
+mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
+mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 2: OLD DUTCH
+mˈuːz̥ > mˈyːz̥	/uː/ > /yː/
+mˈyːz̥ > mˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
 mˈœy̯z̥		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
@@ -1966,12 +1967,13 @@ nˈɑːm		Final form
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: MIDDLE DUTCH
-nˈɑsɔ > nˈɑzɔ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+STAGE 2: WEST GERMANIC
+nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
+STAGE 3: MIDDLE DUTCH
 nˈɑzɔ > nˈɑzə	Unstressed vowels reduce to /ə/
 nˈɑzə > nˈɑːzə	Short vowels in stressed open syllables become long
 nˈɑːzə > nˈɑːz	Final /ə/ is dropped
-nˈɑːz > nˈɑːz̥	Final obstruent devoicing
+nˈɑːz > nˈɑːz̥	/z/ surfaces as /z̥/ word-finally
 nˈɑːz̥		Final form
 
 "next": /nˈɛːxʷist/ <nēhwist>
@@ -2679,7 +2681,7 @@ STAGE 1: OLD DUTCH
 ˈuns > ˈons	Short /u/ lowered to /o/
 STAGE 2: MIDDLE DUTCH
 ˈons > ˈonz	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ˈonz > ˈonz̥	Final obstruent devoicing
+ˈonz > ˈonz̥	/z/ surfaces as /z̥/ word-finally
 ˈonz̥		Final form
 
 "up": /ˈupp/ <upp>
@@ -3043,25 +3045,27 @@ STAGE 3: MIDDLE DUTCH
 dˈorsiː > dˈorziː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 dˈorziː > dˈorzə	Unstressed vowels reduce to /ə/
 dˈorzə > dˈorz	Final /ə/ is dropped
-dˈorz > dˈorz̥	Final obstruent devoicing
+dˈorz > dˈorz̥	/z/ surfaces as /z̥/ word-finally
 dˈorz̥		Final form
 
 "thousand": /θˈuːsundiː/ <þūsundī>
-	>Zeelandic: */dˈœy̯snd̥/ - /dˈyːzənd̥/ <duzend> [-0.44]
+	>Zeelandic: */dˈœy̯znd̥/ - /dˈyːzənd̥/ <duzend> [-0.33]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD DUTCH
-θˈuːsundi > θˈuːsndi	Elision of intertonic unstressed vowels
-θˈuːsndi > θˈyːsndi	/uː/ > /yː/
-θˈyːsndi > θˈœy̯sndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
-θˈœy̯sndi > θˈœy̯snde	Unstressed short /i/ merged with /e/
-STAGE 3: MIDDLE DUTCH
-θˈœy̯snde > dˈœy̯snde	Dental fricatives /θ, ð/ merged with /d/
-dˈœy̯snde > dˈœy̯sndə	Unstressed vowels reduce to /ə/
-dˈœy̯sndə > dˈœy̯snd	Final /ə/ is dropped
-dˈœy̯snd > dˈœy̯snd̥	Final obstruent devoicing
-dˈœy̯snd̥		Final form
+STAGE 2: WEST GERMANIC
+θˈuːsundi > θˈuːzundi	Postvocalic /s/ is voiced to /z/
+STAGE 3: OLD DUTCH
+θˈuːzundi > θˈuːzndi	Elision of intertonic unstressed vowels
+θˈuːzndi > θˈyːzndi	/uː/ > /yː/
+θˈyːzndi > θˈœy̯zndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+θˈœy̯zndi > θˈœy̯znde	Unstressed short /i/ merged with /e/
+STAGE 4: MIDDLE DUTCH
+θˈœy̯znde > dˈœy̯znde	Dental fricatives /θ, ð/ merged with /d/
+dˈœy̯znde > dˈœy̯zndə	Unstressed vowels reduce to /ə/
+dˈœy̯zndə > dˈœy̯znd	Final /ə/ is dropped
+dˈœy̯znd > dˈœy̯znd̥	Final obstruent devoicing
+dˈœy̯znd̥		Final form
 
 "apple": /ˈɑpluz/ <apluz>
 	>Zeelandic: /ˈɑpəɫ/ <appel> (8 changes)

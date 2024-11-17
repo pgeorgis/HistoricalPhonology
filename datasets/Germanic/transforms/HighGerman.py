@@ -339,7 +339,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
         # Loss of voicing distinction on stops and fricatives
         word.multisub(
-            patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z'],
+            patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v', 'z̥?'],
             repls=['b̥', 'd̥', 'ɡ̊', 'f', 's'],
             description='Loss of voicing distinction on stops'
         )
@@ -558,6 +558,7 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # Loss of final obstruent devoicing
     word.end_rule('final obstruent devoicing')
+    word.end_rule('/z/ final devoicing')
     word.sub('[̥̊]', '', description='Loss of final obstruent devoicing')
 
     # Development of regressive voicing assimilation
@@ -819,7 +820,7 @@ def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.sub('nd(?!̥?$)', 'n', description='') 
 
     # /z/ > /s/
-    word.sub('z', 's')
+    word.sub('z̥?', 's', description='/z/ > /s/')
 
     # Final /ŋɡ̊/ > /ŋ/
     word.sub('ŋɡ̊?$', 'ŋ', description='Final /ŋɡ/ > /ŋ/')

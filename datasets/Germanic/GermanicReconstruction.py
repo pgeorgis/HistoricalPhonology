@@ -38,7 +38,7 @@ lang_functions = {
     'Westphalian':Westphalian, # Münsterländisch
     'Eastphalian':Eastphalian, # Raum Hannover
     'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)
-    'East Low German':EastLowGerman, # Mecklenburgisch-Vorpommersch
+    'Mecklenburgisch-Vorpommersch':EastLowGerman,
     'Dutch':Dutch,
     'Afrikaans':Afrikaans,
     'Zeelandic':Zeelandic,

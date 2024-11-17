@@ -1,9 +1,9 @@
-Eastphalian: 36.0% [91/253]
-Average 5.4 innovations
-Average similarity of predicted forms to etyma: 77.35%
+Eastphalian: 29.6% [75/253]
+Average 5.6 innovations
+Average similarity of predicted forms to etyma: 74.95%
 
-Eastphalian phones: 25 consonants, 26 vowels
-Consonants: b, d, f, h, j, k, l, l̩, m, m̩, n, n̩, p, r, s, t, v, w, x, z, ç, ŋ, ɡ, ɣ, ʃ
+Eastphalian phones: 27 consonants, 26 vowels
+Consonants: b, d, f, h, j, k, l, l̩, m, m̩, n, n̩, p, r, s, t, v, w, x, z, z̥, ç, ŋ, ɡ, ɣ, ɣ̊, ʃ
 Vowels: ɐ, ɒː, ə, ɪ, ˈa, ˈaɪ̯, ˈaʊ̯, ˈaː, ˈeo̯, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈøː, ˈœ, ˈɒː, ˈɔ, ˈɔʏ̯, ˈɛ, ˈɛə̯, ˈɛɪ̯, ˈɛː, ˈɪ, ˈʊ, ˈʏ
 
 "bee": /ˈimbiː/ <*imbī>
@@ -103,14 +103,16 @@ STAGE 4: MODERN LOW GERMAN
 ˈɛɪ̯j		Final form
 
 "old": /ˈɑldɑz/ <aldaz>
-	>Eastphalian: */ˈald/ - /ˈɔld/ <old> [-0.25]
+	>Eastphalian: */ˈald̥/ - /ˈɔld/ <old> [-0.4]
 ˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑldɑz > ˈɑldɑ	Loss of word final /-z/ suffix
 ˈɑldɑ > ˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MODERN LOW GERMAN
-ˈɑld > ˈald	Short vowels laxen and/or lower
-ˈald		Final form
+STAGE 2: MIDDLE LOW GERMAN
+ˈɑld > ˈɑld̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+ˈɑld̥ > ˈald̥	Short vowels laxen and/or lower
+ˈald̥		Final form
 
 "all": /ˈɑllɑz/ <allaz>
 	>Eastphalian: */ˈal/ - /ˈalə/ <alle> [-0.25]
@@ -214,28 +216,30 @@ bˈɛɪ̯rj > bˈɛɪ̯ɐj	Postvocalic /r/ is vocalized to /ɐ/
 bˈɛɪ̯ɐj		Final form
 
 "bath": /bˈɑθɑ̃/ <baþą>
-	>Eastphalian: */bˈad/ - /bˈaːd/ <Bad> [-0.2]
+	>Eastphalian: */bˈad̥/ - /bˈaːd/ <Bad> [-0.4]
 bˈɑθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑθɑ̃ > bˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 bˈɑθ > bˈɑd	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-bˈɑd > bˈad	Short vowels laxen and/or lower
-bˈad		Final form
+STAGE 3: MIDDLE LOW GERMAN
+bˈɑd > bˈɑd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+bˈɑd̥ > bˈad̥	Short vowels laxen and/or lower
+bˈad̥		Final form
 
 "mountain": /bˈerɣɑz/ <bergaz>
-	>Eastphalian: */bˈɛɐx/ - /bˈaɐx/ <Barg> [-0.2]
+	>Eastphalian: */bˈɛɐɣ̊/ - /bˈaɐx/ <Barg> [-0.5]
 bˈerɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 bˈerɣɑz > bˈerɣɑ	Loss of word final /-(i)z/ suffix
 bˈerɣɑ > bˈerɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
-bˈerɣ > bˈerx	Final obstruent devoicing (fricatives first, later stops)
+bˈerɣ > bˈerɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MODERN LOW GERMAN
-bˈerx > bˈɛrx	Short vowels laxen and/or lower
-bˈɛrx > bˈɛɐx	Postvocalic /r/ is vocalized to /ɐ/
-bˈɛɐx		Final form
+bˈerɣ̊ > bˈɛrɣ̊	Short vowels laxen and/or lower
+bˈɛrɣ̊ > bˈɛɐɣ̊	Postvocalic /r/ is vocalized to /ɐ/
+bˈɛɐɣ̊		Final form
 
 "bear": /bˈerɔːː/ <berô>
 	>Eastphalian: */bˈɛɪ̯ɐ/ - /bˈɛːɐ/ <Bär> [-0.33]
@@ -283,14 +287,16 @@ bˈinn > bˈɪnn	Short vowels laxen and/or lower
 bˈɪnn		Final form
 
 "leaf": /blˈɑðɑ̃/ <bladą>
-	>Eastphalian: */blˈad/ - /blˈɛə̯t/ <Bläet> [-0.57]
+	>Eastphalian: */blˈad̥/ - /blˈɛə̯t/ <Bläet> [-0.57]
 blˈɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 blˈɑð > blˈɑd	/ð/ > /d/
-STAGE 2: MODERN LOW GERMAN
-blˈɑd > blˈad	Short vowels laxen and/or lower
-blˈad		Final form
+STAGE 2: MIDDLE LOW GERMAN
+blˈɑd > blˈɑd̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+blˈɑd̥ > blˈad̥	Short vowels laxen and/or lower
+blˈad̥		Final form
 
 "flower": /blˈɔːmɔːː/ <blōmô>
 	>Eastphalian: */blˈeo̯mə/ - /blˈaʊ̯mə/ <Blaume> [-0.25]
@@ -306,7 +312,7 @@ blˈoːmə > blˈeo̯mə	/oː, eː/ > /eo̯, ɛɪ̯/
 blˈeo̯mə		Final form
 
 "blood": /blˈɔːθɑ̃/ <blōþą>
-	>Eastphalian: */blˈeo̯d/ - /blˈaʊ̯d/ <Blaut> [-0.29]
+	>Eastphalian: */blˈeo̯d̥/ - /blˈaʊ̯d/ <Blaut> [-0.38]
 blˈɔːθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɔːθɑ̃ > blˈɔːðɑ̃	Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
@@ -314,9 +320,11 @@ blˈɔːðɑ̃ > blˈɔːð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 blˈɔːð > blˈɔːd	/ð/ > /d/
 STAGE 2: OLD SAXON
 blˈɔːd > blˈoːd	/ɔː/ > /oː/
-STAGE 3: MODERN LOW GERMAN
-blˈoːd > blˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-blˈeo̯d		Final form
+STAGE 3: MIDDLE LOW GERMAN
+blˈoːd > blˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+blˈoːd̥ > blˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+blˈeo̯d̥		Final form
 
 "bleed": /blˈɔːθijɑnɑ̃/ <blōþijaną>
 	>Eastphalian: */blˈɔʏ̯djn/ - /blˈɔʏ̯n̩/ <bläuen> [-0.33]
@@ -347,16 +355,18 @@ bˈoːk > bˈeo̯k	/oː, eː/ > /eo̯, ɛɪ̯/
 bˈeo̯k		Final form
 
 "bread": /brˈɑu̯ðɑ̃/ <braudą>
-	>Eastphalian: */brˈeo̯d/ - /brˈeo̯t/ <Brot> [-0.14]
+	>Eastphalian: */brˈeo̯d̥/ - /brˈeo̯t/ <Brot> [-0.25]
 brˈɑu̯ðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 brˈɑu̯ð > brˈɑu̯d	/ð/ > /d/
 STAGE 2: OLD SAXON
 brˈɑu̯d > brˈoːd	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-STAGE 3: MODERN LOW GERMAN
-brˈoːd > brˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-brˈeo̯d		Final form
+STAGE 3: MIDDLE LOW GERMAN
+brˈoːd > brˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+brˈoːd̥ > brˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+brˈeo̯d̥		Final form
 
 "brew": /brˈewwɑnɑ̃/ <brewwaną>
 	>Eastphalian: */brˈɛvn̩/ - /brˈuːən/ <bruen> [-0.57]
@@ -398,7 +408,7 @@ brˈust > brˈʊst	Short vowels laxen and/or lower
 brˈʊst		Final form
 
 "dead": /dˈɑu̯ðɑz/ <daudaz>
-	>Eastphalian: */dˈeo̯d/ - /dˈeo̯t/ <dot> [-0.17]
+	>Eastphalian: */dˈeo̯d̥/ - /dˈeo̯t/ <dot> [-0.29]
 dˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯ðɑz > dˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -406,9 +416,26 @@ dˈɑu̯ðɑ > dˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 dˈɑu̯ð > dˈɑu̯d	/ð/ > /d/
 STAGE 2: OLD SAXON
 dˈɑu̯d > dˈoːd	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-STAGE 3: MODERN LOW GERMAN
-dˈoːd > dˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-dˈeo̯d		Final form
+STAGE 3: MIDDLE LOW GERMAN
+dˈoːd > dˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+dˈoːd̥ > dˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+dˈeo̯d̥		Final form
+
+"death": /dˈɑu̯θuz/ <dauþuz>
+	>Eastphalian: */dˈeo̯d̥/ - /dˈeo̯d/ <Dod> [-0.14]
+dˈɑu̯θuz		Etymon
+STAGE 1: WEST GERMANIC
+dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD SAXON
+dˈɑu̯θu > dˈɑu̯θ	Loss of /-u/ suffix
+dˈɑu̯θ > dˈoːθ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
+dˈoːθ > dˈoːd	/θ/ > /d/
+STAGE 3: MIDDLE LOW GERMAN
+dˈoːd > dˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+dˈoːd̥ > dˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+dˈeo̯d̥		Final form
 
 "animal": /dˈeu̯zɑ̃/ <deuzą>
 	>Eastphalian: */dˈɛɪ̯ɐ/ - /dˈɛɪ̯ɐt/ <Deirt> [-0.14]
@@ -636,7 +663,7 @@ frˈɑːvə > frˈɒːvə	/ɑː/ > /ɒː/
 frˈɒːvə		Final form
 
 "friend": /ɸrˈijɔːndz/ <frijōndz>
-	>Eastphalian: */frˈiːənd/ - /frˈʏnd/ <Fründ> [-0.38]
+	>Eastphalian: */frˈiːənd̥/ - /frˈʏnd/ <Fründ> [-0.44]
 ɸrˈijɔːndz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈijɔːndz > ɸrˈijɔndz	Long vowels are shortened in unstressed syllables
@@ -646,7 +673,8 @@ STAGE 2: WEST GERMANIC
 frˈijɔnd > frˈiːɔnd	/ij/ > /iː~j/
 STAGE 3: MIDDLE LOW GERMAN
 frˈiːɔnd > frˈiːənd	Unstressed vowels reduce to /ə/
-frˈiːənd		Final form
+frˈiːənd > frˈiːənd̥	Final obstruent devoicing (second stage: stops)
+frˈiːənd̥		Final form
 
 "bird": /ɸˈuɣlɑz/ <fuglaz>
 	>Eastphalian: */fˈɔɣl̩/ - /fˈuːɣl̩/ <Vugel> [-0.29]
@@ -759,20 +787,20 @@ STAGE 4: MODERN LOW GERMAN
 ɣˈɛɪ̯vn̩		Final form
 
 "yellow": /ɣˈelwɑz/ <gelwaz>
-	>Eastphalian: */ɣˈɛlf/ - /jˈɛl/ <gäl> [-0.4]
+	>Eastphalian: */ɣˈɛlv̥/ - /jˈɛl/ <gäl> [-0.5]
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelwɑ	Loss of word final /-z/ suffix
 ɣˈelwɑ > ɣˈelw	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE LOW GERMAN
 ɣˈelw > ɣˈelv	/w/ > /v/
-ɣˈelv > ɣˈelf	Final obstruent devoicing (fricatives first, later stops)
+ɣˈelv > ɣˈelv̥	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MODERN LOW GERMAN
-ɣˈelf > ɣˈɛlf	Short vowels laxen and/or lower
-ɣˈɛlf		Final form
+ɣˈelv̥ > ɣˈɛlv̥	Short vowels laxen and/or lower
+ɣˈɛlv̥		Final form
 
 "good": /ɣˈɔːðɑz/ <gōdaz>
-	>Eastphalian: */ɣˈeo̯d/ - /ɣˈʊt/ <gut> [-0.67]
+	>Eastphalian: */ɣˈeo̯d̥/ - /ɣˈʊt/ <gut> [-0.71]
 ɣˈɔːðɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɔːðɑz > ɣˈɔːðɑ	Loss of word final /-z/ suffix
@@ -780,9 +808,11 @@ STAGE 1: WEST GERMANIC
 ɣˈɔːð > ɣˈɔːd	/ð/ > /d/
 STAGE 2: OLD SAXON
 ɣˈɔːd > ɣˈoːd	/ɔː/ > /oː/
-STAGE 3: MODERN LOW GERMAN
-ɣˈoːd > ɣˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-ɣˈeo̯d		Final form
+STAGE 3: MIDDLE LOW GERMAN
+ɣˈoːd > ɣˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+ɣˈoːd̥ > ɣˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+ɣˈeo̯d̥		Final form
 
 "grass": /ɣrˈɑsɑ̃/ <grasą>
 	>Eastphalian: */ɣrˈas/ - /ɣrˈaːs/ <Gras> [-0.17]
@@ -807,16 +837,33 @@ STAGE 4: MODERN LOW GERMAN
 ɣrˈɔʏ̯nə		Final form
 
 "god": /ɣˈuðɑ̃/ <gudą>
-	>Eastphalian: */ɣˈɔd/ - /ɣˈɔt/ <Gott> [-0.25]
+	>Eastphalian: */ɣˈɔd̥/ - /ɣˈɔt/ <Gott> [-0.4]
 ɣˈuðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɣˈuðɑ̃ > ɣˈoðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 ɣˈoðɑ̃ > ɣˈoð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɣˈoð > ɣˈod	/ð/ > /d/
-STAGE 3: MODERN LOW GERMAN
-ɣˈod > ɣˈɔd	Short vowels laxen and/or lower
-ɣˈɔd		Final form
+STAGE 3: MIDDLE LOW GERMAN
+ɣˈod > ɣˈod̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+ɣˈod̥ > ɣˈɔd̥	Short vowels laxen and/or lower
+ɣˈɔd̥		Final form
+
+"gold": /ɣˈulθɑ̃/ <gulþą>
+	>Eastphalian: */ɣˈɔld̥/ - /ɣˈɔld/ <Gold> [-0.17]
+ɣˈulθɑ̃		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ɣˈulθɑ̃ > ɣˈolθɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ɣˈolθɑ̃ > ɣˈolθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD SAXON
+ɣˈolθ > ɣˈold	/θ/ > /d/
+STAGE 4: MIDDLE LOW GERMAN
+ɣˈold > ɣˈold̥	Final obstruent devoicing (second stage: stops)
+STAGE 5: MODERN LOW GERMAN
+ɣˈold̥ > ɣˈɔld̥	Short vowels laxen and/or lower
+ɣˈɔld̥		Final form
 
 "have": /xˈɑβjɑnɑ̃/ <habjaną>
 	>Eastphalian: */hˈɛvn̩/ - /hˈɛbn̩/ <hebben> [-0.17]
@@ -840,7 +887,7 @@ hˈevn̩ > hˈɛvn̩	Short vowels laxen and/or lower
 hˈɛvn̩		Final form
 
 "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Eastphalian: */hˈɛɪ̯lx/ - /hˈɪlɪç/ <hillig> [-0.57]
+	>Eastphalian: */hˈɛɪ̯lɣ̊/ - /hˈɪlɪç/ <hillig> [-0.5]
 xˈɑi̯lɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
@@ -848,13 +895,41 @@ xˈɑi̯lɑɣɑ > xˈɑi̯lɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯lɑɣ > hˈɑi̯lɑɣ	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD SAXON
 hˈɑi̯lɑɣ > hˈeːlɑɣ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-hˈeːlɑɣ > hˈeːlɑx	Final obstruent devoicing (fricatives first, later stops)
+hˈeːlɑɣ > hˈeːlɑɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MIDDLE LOW GERMAN
-hˈeːlɑx > hˈeːləx	Unstressed vowels reduce to /ə/
-hˈeːləx > hˈeːlx	Schwa deletes between two consonants
+hˈeːlɑɣ̊ > hˈeːləɣ̊	Unstressed vowels reduce to /ə/
+hˈeːləɣ̊ > hˈeːlɣ̊	Schwa deletes between two consonants
 STAGE 4: MODERN LOW GERMAN
-hˈeːlx > hˈɛɪ̯lx	/oː, eː/ > /eo̯, ɛɪ̯/
-hˈɛɪ̯lx		Final form
+hˈeːlɣ̊ > hˈɛɪ̯lɣ̊	/oː, eː/ > /eo̯, ɛɪ̯/
+hˈɛɪ̯lɣ̊		Final form
+
+"half": /xˈɑlβɑz/ <halbaz>
+	>Eastphalian: */hˈalv̥/ - /hˈalf/ <half> [-0.33]
+xˈɑlβɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑlβɑz > xˈɑlβɑ	Loss of word final /-(i)z/ suffix
+xˈɑlβɑ > xˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑlβ > hˈɑlβ	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD SAXON
+hˈɑlβ > hˈɑlv	/β/ > /v/
+hˈɑlv > hˈɑlv̥	Final obstruent devoicing (first stage: fricatives)
+STAGE 3: MODERN LOW GERMAN
+hˈɑlv̥ > hˈalv̥	Short vowels laxen and/or lower
+hˈalv̥		Final form
+
+"hand": /xˈɑnduz/ <handuz>
+	>Eastphalian: */hˈand̥/ - /hˈand/ <Hand> [-0.17]
+xˈɑnduz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑnduz > xˈɑndu	Loss of word final /-(i)z/ suffix
+xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD SAXON
+hˈɑndu > hˈɑnd	Loss of /-u/ suffix
+STAGE 3: MIDDLE LOW GERMAN
+hˈɑnd > hˈɑnd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+hˈɑnd̥ > hˈand̥	Short vowels laxen and/or lower
+hˈand̥		Final form
 
 "hen": /xˈɑnjɔː/ <hanjō>
 	>Eastphalian: */hˈɛnə/ - /hˈɛn/ <Henn> [-0.2]
@@ -973,7 +1048,7 @@ nˈut > nˈʊt	Short vowels laxen and/or lower
 nˈʊt		Final form
 
 "ridge": /xrˈuɣjɑz/ <hrugjaz>
-	>Eastphalian: */rˈʏçx/ - /rˈʏɣə/ <Rügge> [-0.4]
+	>Eastphalian: */rˈʏɡ̊/ - /rˈʏɣə/ <Rügge> [-0.4]
 xrˈuɣjɑz		Etymon
 STAGE 1: WEST GERMANIC
 xrˈuɣjɑz > xrˈuɣjɑ	Loss of word final /-(i)z/ suffix
@@ -985,13 +1060,14 @@ STAGE 2: NORTH SEA GERMANIC
 r̥ˈuɣɣj > r̥ˈyɣɣj	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 r̥ˈyɣɣj > r̥ˈyɣɣ	/j/ is lost following two consonants
 STAGE 3: OLD SAXON
-r̥ˈyɣɣ > r̥ˈyɣx	Final obstruent devoicing (fricatives first, later stops)
+r̥ˈyɣɣ > r̥ˈyɣɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 4: MIDDLE LOW GERMAN
-r̥ˈyɣx > rˈyɣx	Voiceless sonorants merge with voiced equivalents
-rˈyɣx > rˈyçx	/ɣ/ palatalizes to /ç/ following front vowels
+r̥ˈyɣɣ̊ > rˈyɣɣ̊	Voiceless sonorants merge with voiced equivalents
+rˈyɣɣ̊ > rˈyɡɡ̊	Fortition: /ɣɣ/ > /ɡɡ/
+rˈyɡɡ̊ > rˈyɡ̊	Loss of gemination
 STAGE 5: MODERN LOW GERMAN
-rˈyçx > rˈʏçx	Short vowels laxen and/or lower
-rˈʏçx		Final form
+rˈyɡ̊ > rˈʏɡ̊	Short vowels laxen and/or lower
+rˈʏɡ̊		Final form
 
 "skin": /xˈuːðiz/ <hūdiz>
 	>Eastphalian: */hˈyːdə/ - /hˈuːt/ <Hut> [-0.5]
@@ -1007,7 +1083,7 @@ hˈyːdi > hˈyːdə	Unstressed vowels reduce to /ə/
 hˈyːdə		Final form
 
 "honey": /xˈunɑɣɑ̃/ <hunagą>
-	>Eastphalian: */hˈeo̯nx/ - /hˈɔnɪç/ <Honnig> [-0.71]
+	>Eastphalian: */hˈeo̯nɣ̊/ - /hˈɔnɪç/ <Honnig> [-0.62]
 xˈunɑɣɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑɣɑ̃ > xˈonɑɣɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1015,14 +1091,27 @@ STAGE 2: WEST GERMANIC
 xˈonɑɣɑ̃ > xˈonɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈonɑɣ > hˈonɑɣ	/x/ > /h/ except before obstruents or word-finally
 STAGE 3: OLD SAXON
-hˈonɑɣ > hˈonɑx	Final obstruent devoicing (fricatives first, later stops)
+hˈonɑɣ > hˈonɑɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 4: MIDDLE LOW GERMAN
-hˈonɑx > hˈonəx	Unstressed vowels reduce to /ə/
-hˈonəx > hˈoːnəx	Short vowels in stressed open syllables become long
-hˈoːnəx > hˈoːnx	Schwa deletes between two consonants
+hˈonɑɣ̊ > hˈonəɣ̊	Unstressed vowels reduce to /ə/
+hˈonəɣ̊ > hˈoːnəɣ̊	Short vowels in stressed open syllables become long
+hˈoːnəɣ̊ > hˈoːnɣ̊	Schwa deletes between two consonants
 STAGE 5: MODERN LOW GERMAN
-hˈoːnx > hˈeo̯nx	/oː, eː/ > /eo̯, ɛɪ̯/
-hˈeo̯nx		Final form
+hˈoːnɣ̊ > hˈeo̯nɣ̊	/oː, eː/ > /eo̯, ɛɪ̯/
+hˈeo̯nɣ̊		Final form
+
+"dog": /xˈundɑz/ <hundaz>
+	>Eastphalian: */hˈʊnd̥/ - /hˈʊnd/ <Hund> [-0.17]
+xˈundɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈundɑz > xˈundɑ	Loss of word final /-(i)z/ suffix
+xˈundɑ > xˈund	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈund > hˈund	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: MIDDLE LOW GERMAN
+hˈund > hˈund̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+hˈund̥ > hˈʊnd̥	Short vowels laxen and/or lower
+hˈʊnd̥		Final form
 
 "hunger": /xˈuŋɡruz/ <hungruz>
 	>Eastphalian: */hˈʊŋrə/ - /hˈʊŋɐ/ <Hunger> [-0.33]
@@ -1036,6 +1125,14 @@ STAGE 3: MODERN LOW GERMAN
 hˈuŋɡrə > hˈuŋrə	/ŋɡ, ŋk/ > /ŋ/
 hˈuŋrə > hˈʊŋrə	Short vowels laxen and/or lower
 hˈʊŋrə		Final form
+
+"house": /xˈuːsɑ̃/ <hūsą>
+	>Eastphalian: */hˈuːs/ - /hˈuːz̥/ <Hus> [-0.33]
+xˈuːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
+hˈuːs		Final form
 
 "what": /xʷˈɑt/ <hwat>
 	>Eastphalian: */hvˈat/ - /vˈat/ <wat> [-0.2]
@@ -1059,6 +1156,13 @@ STAGE 2: MIDDLE LOW GERMAN
 hwˈiːt > hvˈiːt	/w/ > /v/
 hvˈiːt		Final form
 
+"ice": /ˈiːsɑ̃/ <īsą>
+	>Eastphalian: */ˈiːs/ - /ˈiːz̥/ <Ies> [-0.4]
+ˈiːsɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ˈiːs		Final form
+
 "ye": /jˈuːz/ <jūz>
 	>Eastphalian: */jˈuː/ - /ˈøːɐ/ <öhr> [-0.75]
 jˈuːz		Etymon
@@ -1066,15 +1170,30 @@ STAGE 1: WEST GERMANIC
 jˈuːz > jˈuː	Loss of word final /-(i)z/ suffix
 jˈuː		Final form
 
+"calf": /kˈɑlβɑz/ <kalbaz>
+	>Eastphalian: */kˈalv̥/ - /kˈalf/ <Kalf> [-0.33]
+kˈɑlβɑz		Etymon
+STAGE 1: WEST GERMANIC
+kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
+kˈɑlβɑ > kˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+kˈɑlβ > kˈɑlv	/β/ > /v/
+kˈɑlv > kˈɑlv̥	Final obstruent devoicing (first stage: fricatives)
+STAGE 3: MODERN LOW GERMAN
+kˈɑlv̥ > kˈalv̥	Short vowels laxen and/or lower
+kˈalv̥		Final form
+
 "cold": /kˈɑldɑz/ <kaldaz>
-	>Eastphalian: */kˈald/ - /kˈɔld/ <kold> [-0.2]
+	>Eastphalian: */kˈald̥/ - /kˈɔld/ <kold> [-0.33]
 kˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
 kˈɑldɑ > kˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MODERN LOW GERMAN
-kˈɑld > kˈald	Short vowels laxen and/or lower
-kˈald		Final form
+STAGE 2: MIDDLE LOW GERMAN
+kˈɑld > kˈɑld̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+kˈɑld̥ > kˈald̥	Short vowels laxen and/or lower
+kˈald̥		Final form
 
 "ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
 	>Eastphalian: */kˈɛnn/ - /kˈɛn̩/ <kennen> [-0.2]
@@ -1106,17 +1225,30 @@ STAGE 4: MODERN LOW GERMAN
 kˈɑt > kˈat	Short vowels laxen and/or lower
 kˈat		Final form
 
+"child": /kˈinθɑ̃/ <kinþą>
+	>Eastphalian: */kˈɪnd̥/ - /kˈɪnd/ <Kind> [-0.17]
+kˈinθɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+kˈinθ > kˈind	/θ/ > /d/
+STAGE 3: MIDDLE LOW GERMAN
+kˈind > kˈind̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+kˈind̥ > kˈɪnd̥	Short vowels laxen and/or lower
+kˈɪnd̥		Final form
+
 "knee": /knˈewɑ̃/ <knewą>
-	>Eastphalian: */knˈɛf/ - /knˈɛɪ̯/ <Knei> [-0.33]
+	>Eastphalian: */knˈɛv̥/ - /knˈɛɪ̯/ <Knei> [-0.33]
 knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE LOW GERMAN
 knˈew > knˈev	/w/ > /v/
-knˈev > knˈef	Final obstruent devoicing (fricatives first, later stops)
+knˈev > knˈev̥	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MODERN LOW GERMAN
-knˈef > knˈɛf	Short vowels laxen and/or lower
-knˈɛf		Final form
+knˈev̥ > knˈɛv̥	Short vowels laxen and/or lower
+knˈɛv̥		Final form
 
 "knot": /knˈuttɔːː/ <knuttô>
 	>Eastphalian: */knˈɔtə/ - /knˈʊtə/ <Knutte> [-0.17]
@@ -1167,14 +1299,41 @@ kʷˈeːmn > kʷˈɛɪ̯mn	/oː, eː/ > /eo̯, ɛɪ̯/
 kʷˈɛɪ̯mn		Final form
 
 "lamb": /lˈɑmbɑz/ <lambaz>
-	>Eastphalian: */lˈamb/ - /lˈam/ <Lamm> [-0.2]
+	>Eastphalian: */lˈamb̥/ - /lˈam/ <Lamm> [-0.33]
 lˈɑmbɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑmbɑz > lˈɑmbɑ	Loss of word final /-(i)z/ suffix
 lˈɑmbɑ > lˈɑmb	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MODERN LOW GERMAN
-lˈɑmb > lˈamb	Short vowels laxen and/or lower
-lˈamb		Final form
+STAGE 2: MIDDLE LOW GERMAN
+lˈɑmb > lˈɑmb̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+lˈɑmb̥ > lˈamb̥	Short vowels laxen and/or lower
+lˈamb̥		Final form
+
+"land": /lˈɑndɑ̃/ <landą>
+	>Eastphalian: */lˈand̥/ - /lˈand/ <Land> [-0.17]
+lˈɑndɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE LOW GERMAN
+lˈɑnd > lˈɑnd̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+lˈɑnd̥ > lˈand̥	Short vowels laxen and/or lower
+lˈand̥		Final form
+
+"beloved": /lˈeu̯βɑz/ <leubaz>
+	>Eastphalian: */lˈɛɪ̯v̥/ - /lˈɛɪ̯f/ <leif> [-0.29]
+lˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+lˈeu̯βɑz > lˈeu̯βɑ	Loss of word final /-z/ suffix
+lˈeu̯βɑ > lˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+lˈeu̯β > lˈeːβ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
+lˈeːβ > lˈeːv	/β/ > /v/
+lˈeːv > lˈeːv̥	Final obstruent devoicing (first stage: fricatives)
+STAGE 3: MODERN LOW GERMAN
+lˈeːv̥ > lˈɛɪ̯v̥	/oː, eː/ > /eo̯, ɛɪ̯/
+lˈɛɪ̯v̥		Final form
 
 "tell lies": /lˈeu̯ɣɑnɑ̃/ <leuganą>
 	>Eastphalian: */lˈɛɪ̯çn̩/ - /lˈɛɪ̯ŋ/ <leigen> [-0.38]
@@ -1270,6 +1429,24 @@ STAGE 4: MODERN LOW GERMAN
 mˈɑːnə > mˈɒːnə	/ɑː/ > /ɒː/
 mˈɒːnə		Final form
 
+"month": /mˈɛːnɔːθs/ <mēnōþs>
+	>Eastphalian: */mˈɒːnd̥/ - /mˈɒːnd/ <Maand> [-0.14]
+mˈɛːnɔːθs		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
+mˈɛːnɔθs > mˈɑːnɔθs	/ɛː/ > /ɑː/
+STAGE 2: WEST GERMANIC
+mˈɑːnɔθs > mˈɑːnɔθ	Loss of word final /-(i)z/ suffix
+STAGE 3: OLD SAXON
+mˈɑːnɔθ > mˈɑːnɔd	/θ/ > /d/
+STAGE 4: MIDDLE LOW GERMAN
+mˈɑːnɔd > mˈɑːnəd	Unstressed vowels reduce to /ə/
+mˈɑːnəd > mˈɑːnd	Schwa deletes between two consonants
+mˈɑːnd > mˈɑːnd̥	Final obstruent devoicing (second stage: stops)
+STAGE 5: MODERN LOW GERMAN
+mˈɑːnd̥ > mˈɒːnd̥	/ɑː/ > /ɒː/
+mˈɒːnd̥		Final form
+
 "mother": /mˈɔːðɛːr/ <mōdēr>
 	>Eastphalian: */mˈeo̯dɐ/ - /mˈʊdɐ/ <Mudder> [-0.43]
 mˈɔːðɛːr		Etymon
@@ -1285,6 +1462,25 @@ STAGE 5: MODERN LOW GERMAN
 mˈoːdər > mˈeo̯dər	/oː, eː/ > /eo̯, ɛɪ̯/
 mˈeo̯dər > mˈeo̯dɐ	Postvocalic /r/ is vocalized to /ɐ/
 mˈeo̯dɐ		Final form
+
+"mouth": /mˈunθɑz/ <munþaz>
+	>Eastphalian: */mˈʊnd̥/ - /mˈʊnd/ <Mund> [-0.17]
+mˈunθɑz		Etymon
+STAGE 1: WEST GERMANIC
+mˈunθɑz > mˈunθɑ	Loss of word final /-(i)z/ suffix
+mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+mˈunθ > mˈund	/θ/ > /d/
+STAGE 3: MIDDLE LOW GERMAN
+mˈund > mˈund̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+mˈund̥ > mˈʊnd̥	Short vowels laxen and/or lower
+mˈʊnd̥		Final form
+
+"mouse": /mˈuːs/ <mūs>
+	>Eastphalian: */mˈuːs/ - /mˈuːz̥/ <Mus> [-0.33]
+mˈuːs		Etymon
+mˈuːs		Final form
 
 "fingernail": /nˈɑɣlɑz/ <naglaz>
 	>Eastphalian: */nˈaɣl̩/ - /nˈɛːjl̩/ <Nägel> [-0.43]
@@ -1308,7 +1504,7 @@ nˈɑxt > nˈaxt	Short vowels laxen and/or lower
 nˈaxt		Final form
 
 "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Eastphalian: */nˈɒːkʷəd/ - /nˈɒːkət/ <naket> [-0.25]
+	>Eastphalian: */nˈɒːkʷəd̥/ - /nˈɒːkət/ <naket> [-0.33]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1317,9 +1513,10 @@ nˈɑkʷɑð > nˈɑkʷɑd	/ð/ > /d/
 STAGE 2: MIDDLE LOW GERMAN
 nˈɑkʷɑd > nˈɑkʷəd	Unstressed vowels reduce to /ə/
 nˈɑkʷəd > nˈɑːkʷəd	Short vowels in stressed open syllables become long
+nˈɑːkʷəd > nˈɑːkʷəd̥	Final obstruent devoicing (second stage: stops)
 STAGE 3: MODERN LOW GERMAN
-nˈɑːkʷəd > nˈɒːkʷəd	/ɑː/ > /ɒː/
-nˈɒːkʷəd		Final form
+nˈɑːkʷəd̥ > nˈɒːkʷəd̥	/ɑː/ > /ɒː/
+nˈɒːkʷəd̥		Final form
 
 "nose": /nˈɑsɔː/ <nasō>
 	>Eastphalian: */nˈɒːzə/ - /nˈɛːzə/ <Näse> [-0.17]
@@ -1358,19 +1555,21 @@ nˈiu̯j > nˈyːj	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː
 nˈyːj		Final form
 
 "path": /pˈɑθɑz/ <paþaz>
-	>Eastphalian: */pˈad/ - /pˈat/ <Pat> [-0.25]
+	>Eastphalian: */pˈad̥/ - /pˈat/ <Pat> [-0.4]
 pˈɑθɑz		Etymon
 STAGE 1: WEST GERMANIC
 pˈɑθɑz > pˈɑθɑ	Loss of word final /-(i)z/ suffix
 pˈɑθɑ > pˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 pˈɑθ > pˈɑd	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-pˈɑd > pˈad	Short vowels laxen and/or lower
-pˈad		Final form
+STAGE 3: MIDDLE LOW GERMAN
+pˈɑd > pˈɑd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+pˈɑd̥ > pˈad̥	Short vowels laxen and/or lower
+pˈad̥		Final form
 
 "red": /rˈɑu̯ðɑz/ <raudaz>
-	>Eastphalian: */rˈeo̯d/ - /rˈeo̯t/ <rot> [-0.17]
+	>Eastphalian: */rˈeo̯d̥/ - /rˈeo̯t/ <rot> [-0.29]
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -1378,9 +1577,11 @@ rˈɑu̯ðɑ > rˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 rˈɑu̯ð > rˈɑu̯d	/ð/ > /d/
 STAGE 2: OLD SAXON
 rˈɑu̯d > rˈoːd	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-STAGE 3: MODERN LOW GERMAN
-rˈoːd > rˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-rˈeo̯d		Final form
+STAGE 3: MIDDLE LOW GERMAN
+rˈoːd > rˈoːd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+rˈoːd̥ > rˈeo̯d̥	/oː, eː/ > /eo̯, ɛɪ̯/
+rˈeo̯d̥		Final form
 
 "smoke": /rˈɑu̯kiz/ <raukiz>
 	>Eastphalian: */rˈɔʏ̯kə/ - /rˈeo̯k/ <Rook> [-0.43]
@@ -1473,14 +1674,16 @@ sˈɑlt > sˈalt	Short vowels laxen and/or lower
 sˈalt		Final form
 
 "sand": /sˈɑmdɑz/ <samdaz>
-	>Eastphalian: */sˈamd/ - /zˈand/ <Sand> [-0.4]
+	>Eastphalian: */sˈamd̥/ - /zˈand/ <Sand> [-0.5]
 sˈɑmdɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑmdɑz > sˈɑmdɑ	Loss of word final /-(i)z/ suffix
 sˈɑmdɑ > sˈɑmd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MODERN LOW GERMAN
-sˈɑmd > sˈamd	Short vowels laxen and/or lower
-sˈamd		Final form
+STAGE 2: MIDDLE LOW GERMAN
+sˈɑmd > sˈɑmd̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+sˈɑmd̥ > sˈamd̥	Short vowels laxen and/or lower
+sˈamd̥		Final form
 
 "seven": /sˈeβun/ <sebun>
 	>Eastphalian: */sˈɛɪ̯vn̩/ - /zˈeːvn̩/ <seeben> [-0.5]
@@ -1511,17 +1714,17 @@ sˈeːn > sˈɛɪ̯n	/oː, eː/ > /eo̯, ɛɪ̯/
 sˈɛɪ̯n		Final form
 
 "self": /sˈelβɑz/ <selbaz>
-	>Eastphalian: */sˈɛlf/ - /zˈʏlvn̩/ <sülwen> [-0.71]
+	>Eastphalian: */sˈɛlv̥/ - /zˈʏlvn̩/ <sülwen> [-0.57]
 sˈelβɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈelβɑz > sˈelβɑ	Loss of word final /-(i)z/ suffix
 sˈelβɑ > sˈelβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 sˈelβ > sˈelv	/β/ > /v/
-sˈelv > sˈelf	Final obstruent devoicing (fricatives first, later stops)
+sˈelv > sˈelv̥	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MODERN LOW GERMAN
-sˈelf > sˈɛlf	Short vowels laxen and/or lower
-sˈɛlf		Final form
+sˈelv̥ > sˈɛlv̥	Short vowels laxen and/or lower
+sˈɛlv̥		Final form
 
 "side": /sˈiːðɔ̃ː/ <sīdǭ>
 	>Eastphalian: */sˈiːdə/ - /zˈiːtə/ <Siete> [-0.33]
@@ -1593,7 +1796,7 @@ STAGE 5: MODERN LOW GERMAN
 ʃˈɔʏ̯nə		Final form
 
 "shield": /skˈelduz/ <skelduz>
-	>Eastphalian: */ʃˈɛld/ - /ʃˈɪld/ <Schild> [-0.2]
+	>Eastphalian: */ʃˈɛld̥/ - /ʃˈɪld/ <Schild> [-0.33]
 skˈelduz		Etymon
 STAGE 1: WEST GERMANIC
 skˈelduz > skˈeldu	Loss of word final /-(i)z/ suffix
@@ -1601,9 +1804,10 @@ STAGE 2: OLD SAXON
 skˈeldu > skˈeld	Loss of /-u/ suffix
 STAGE 3: MIDDLE LOW GERMAN
 skˈeld > ʃˈeld	/sk/ > /ʃ/
+ʃˈeld > ʃˈeld̥	Final obstruent devoicing (second stage: stops)
 STAGE 4: MODERN LOW GERMAN
-ʃˈeld > ʃˈɛld	Short vowels laxen and/or lower
-ʃˈɛld		Final form
+ʃˈeld̥ > ʃˈɛld̥	Short vowels laxen and/or lower
+ʃˈɛld̥		Final form
 
 "shit": /skˈitɑz/ <skitaz>
 	>Eastphalian: */ʃˈɪt/ - /ʃˈiːtə/ <Schiete> [-0.5]
@@ -1647,7 +1851,7 @@ slˈɑːpn̩ > slˈɒːpn̩	/ɑː/ > /ɒː/
 slˈɒːpn̩		Final form
 
 "snow": /snˈɑi̯wɑz/ <snaiwaz>
-	>Eastphalian: */snˈɛɪ̯f/ - /snˈɛɪ̯/ <Snei> [-0.14]
+	>Eastphalian: */snˈɛɪ̯v̥/ - /snˈɛɪ̯/ <Snei> [-0.25]
 snˈɑi̯wɑz		Etymon
 STAGE 1: WEST GERMANIC
 snˈɑi̯wɑz > snˈɑi̯wɑ	Loss of word final /-(i)z/ suffix
@@ -1656,10 +1860,10 @@ STAGE 2: OLD SAXON
 snˈɑi̯w > snˈeːw	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
 STAGE 3: MIDDLE LOW GERMAN
 snˈeːw > snˈeːv	/w/ > /v/
-snˈeːv > snˈeːf	Final obstruent devoicing (fricatives first, later stops)
+snˈeːv > snˈeːv̥	Final obstruent devoicing (first stage: fricatives)
 STAGE 4: MODERN LOW GERMAN
-snˈeːf > snˈɛɪ̯f	/oː, eː/ > /eo̯, ɛɪ̯/
-snˈɛɪ̯f		Final form
+snˈeːv̥ > snˈɛɪ̯v̥	/oː, eː/ > /eo̯, ɛɪ̯/
+snˈɛɪ̯v̥		Final form
 
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
 	>Eastphalian: */sˈɔʏ̯kjn/ - /zˈɔʏ̯kn̩/ <seuken> [-0.38]
@@ -1836,15 +2040,17 @@ tˈeː > tˈɛɪ̯	/oː, eː/ > /eo̯, ɛɪ̯/
 tˈɛɪ̯		Final form
 
 "tooth": /tˈɑnθs/ <tanþs>
-	>Eastphalian: */tˈand/ - /tˈɛːnə/ <Tähne> [-0.5]
+	>Eastphalian: */tˈand̥/ - /tˈɛːnə/ <Tähne> [-0.67]
 tˈɑnθs		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑnθs > tˈɑnθ	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD SAXON
 tˈɑnθ > tˈɑnd	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-tˈɑnd > tˈand	Short vowels laxen and/or lower
-tˈand		Final form
+STAGE 3: MIDDLE LOW GERMAN
+tˈɑnd > tˈɑnd̥	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+tˈɑnd̥ > tˈand̥	Short vowels laxen and/or lower
+tˈand̥		Final form
 
 "time": /tˈiːðiz/ <tīdiz>
 	>Eastphalian: */tˈiːdə/ - /tˈiːd/ <Tied> [-0.17]
@@ -1995,19 +2201,17 @@ vˈedər > vˈɛdər	Short vowels laxen and/or lower
 vˈɛdər > vˈɛdɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈɛdɐ		Final form
 
-"way": /wˈeɣɑz/ <wegaz>
-	>Eastphalian: */vˈɛx/ - /vˈɛç/ <Weg> [-0.25]
-wˈeɣɑz		Etymon
+"wife": /wˈiːβɑ̃/ <wībą>
+	>Eastphalian: */vˈiːv̥/ - /vˈiːf/ <Wief> [-0.33]
+wˈiːβɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-wˈeɣɑz > wˈeɣɑ	Loss of word final /-(i)z/ suffix
-wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
-wˈeɣ > wˈex	Final obstruent devoicing (fricatives first, later stops)
+wˈiːβ > wˈiːv	/β/ > /v/
+wˈiːv > wˈiːv̥	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MIDDLE LOW GERMAN
-wˈex > vˈex	/w/ > /v/
-STAGE 4: MODERN LOW GERMAN
-vˈex > vˈɛx	Short vowels laxen and/or lower
-vˈɛx		Final form
+wˈiːv̥ > vˈiːv̥	/w/ > /v/
+vˈiːv̥		Final form
 
 "week": /wˈikɔ̃ː/ <wikǭ>
 	>Eastphalian: */vˈiːkə/ - /vˈeːkə/ <Weeke> [-0.17]
@@ -2037,6 +2241,19 @@ vˈildiː > vˈildə	Unstressed vowels reduce to /ə/
 STAGE 4: MODERN LOW GERMAN
 vˈildə > vˈɪldə	Short vowels laxen and/or lower
 vˈɪldə		Final form
+
+"wind": /wˈindɑz/ <windaz>
+	>Eastphalian: */vˈɪnd̥/ - /vˈɪnd/ <Wind> [-0.17]
+wˈindɑz		Etymon
+STAGE 1: WEST GERMANIC
+wˈindɑz > wˈindɑ	Loss of word final /-(i)z/ suffix
+wˈindɑ > wˈind	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE LOW GERMAN
+wˈind > vˈind	/w/ > /v/
+vˈind > vˈind̥	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+vˈind̥ > vˈɪnd̥	Short vowels laxen and/or lower
+vˈɪnd̥		Final form
 
 "winter": /wˈintruz/ <wintruz>
 	>Eastphalian: */vˈɪntrə/ - /vˈɪntɐ/ <Winter> [-0.29]
@@ -2077,7 +2294,7 @@ vˈʊndər > vˈʊndɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈʊndɐ		Final form
 
 "word": /wˈurðɑ̃/ <wurdą>
-	>Eastphalian: */vˈeo̯ɐd/ - /vˈoːɐt/ <Wort> [-0.43]
+	>Eastphalian: */vˈeo̯ɐd̥/ - /vˈoːɐt/ <Wort> [-0.5]
 wˈurðɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈurðɑ̃ > wˈorðɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2086,11 +2303,12 @@ wˈorðɑ̃ > wˈorð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈorð > wˈord	/ð/ > /d/
 STAGE 3: MIDDLE LOW GERMAN
 wˈord > vˈord	/w/ > /v/
+vˈord > vˈord̥	Final obstruent devoicing (second stage: stops)
 STAGE 4: MODERN LOW GERMAN
-vˈord > vˈoːrd	Lengthening of vowels before /r/ + dental consonant
-vˈoːrd > vˈeo̯rd	/oː, eː/ > /eo̯, ɛɪ̯/
-vˈeo̯rd > vˈeo̯ɐd	Postvocalic /r/ is vocalized to /ɐ/
-vˈeo̯ɐd		Final form
+vˈord̥ > vˈoːrd̥	Lengthening of vowels before /r/ + dental consonant
+vˈoːrd̥ > vˈeo̯rd̥	/oː, eː/ > /eo̯, ɛɪ̯/
+vˈeo̯rd̥ > vˈeo̯ɐd̥	Postvocalic /r/ is vocalized to /ɐ/
+vˈeo̯ɐd̥		Final form
 
 "worm": /wˈurmiz/ <wurmiz>
 	>Eastphalian: */vˈʏɐmə/ - /vˈoːɐm/ <Worm> [-0.5]
@@ -2121,6 +2339,21 @@ dˈekʷə > dˈeːkʷə	Short vowels in stressed open syllables become long
 STAGE 4: MODERN LOW GERMAN
 dˈeːkʷə > dˈɛɪ̯kʷə	/oː, eː/ > /eo̯, ɛɪ̯/
 dˈɛɪ̯kʷə		Final form
+
+"thief": /θˈeu̯βɑz/ <þeubaz>
+	>Eastphalian: */dˈɛɪ̯v̥/ - /dˈɛɪ̯f/ <Deif> [-0.29]
+θˈeu̯βɑz		Etymon
+STAGE 1: WEST GERMANIC
+θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
+θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+θˈeu̯β > θˈeːβ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
+θˈeːβ > dˈeːβ	/θ/ > /d/
+dˈeːβ > dˈeːv	/β/ > /v/
+dˈeːv > dˈeːv̥	Final obstruent devoicing (first stage: fricatives)
+STAGE 3: MODERN LOW GERMAN
+dˈeːv̥ > dˈɛɪ̯v̥	/oː, eː/ > /eo̯, ɛɪ̯/
+dˈɛɪ̯v̥		Final form
 
 "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
 	>Eastphalian: */dˈyːdʃ/ - /dˈʏtʃ/ <dütsch> [-0.5]
@@ -2385,29 +2618,16 @@ brˈyɡə > brˈʏɡə	Short vowels laxen and/or lower
 brˈʏɡə		Final form
 
 "day": /dˈɑɣɑz/ <dagaz>
-	>Eastphalian: /dˈax/ <Dag> (4 changes)
+	>Eastphalian: /dˈaɣ̊/ <Dag> (4 changes)
 dˈɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑɣɑz > dˈɑɣɑ	Loss of word final /-(i)z/ suffix
 dˈɑɣɑ > dˈɑɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
-dˈɑɣ > dˈɑx	Final obstruent devoicing (fricatives first, later stops)
+dˈɑɣ > dˈɑɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MODERN LOW GERMAN
-dˈɑx > dˈax	Short vowels laxen and/or lower
-dˈax		Final form
-
-"death": /dˈɑu̯θuz/ <dauþuz>
-	>Eastphalian: /dˈeo̯d/ <Dod> (5 changes)
-dˈɑu̯θuz		Etymon
-STAGE 1: WEST GERMANIC
-dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
-STAGE 2: OLD SAXON
-dˈɑu̯θu > dˈɑu̯θ	Loss of /-u/ suffix
-dˈɑu̯θ > dˈoːθ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-dˈoːθ > dˈoːd	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-dˈoːd > dˈeo̯d	/oː, eː/ > /eo̯, ɛɪ̯/
-dˈeo̯d		Final form
+dˈɑɣ̊ > dˈaɣ̊	Short vowels laxen and/or lower
+dˈaɣ̊		Final form
 
 "deep": /dˈeu̯pɑz/ <deupaz>
 	>Eastphalian: /dˈɛɪ̯p/ <deip> (4 changes)
@@ -2651,19 +2871,6 @@ STAGE 3: MODERN LOW GERMAN
 ɣrˈoːt > ɣrˈeo̯t	/oː, eː/ > /eo̯, ɛɪ̯/
 ɣrˈeo̯t		Final form
 
-"gold": /ɣˈulθɑ̃/ <gulþą>
-	>Eastphalian: /ɣˈɔld/ <Gold> (4 changes)
-ɣˈulθɑ̃		Etymon
-STAGE 1: NORTHWEST GERMANIC
-ɣˈulθɑ̃ > ɣˈolθɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-ɣˈolθɑ̃ > ɣˈolθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD SAXON
-ɣˈolθ > ɣˈold	/θ/ > /d/
-STAGE 4: MODERN LOW GERMAN
-ɣˈold > ɣˈɔld	Short vowels laxen and/or lower
-ɣˈɔld		Final form
-
 "hot": /xˈɑi̯tɑz/ <haitaz>
 	>Eastphalian: /hˈɛɪ̯t/ <heit> (5 changes)
 xˈɑi̯tɑz		Etymon
@@ -2676,32 +2883,6 @@ hˈɑi̯t > hˈeːt	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, ø�
 STAGE 3: MODERN LOW GERMAN
 hˈeːt > hˈɛɪ̯t	/oː, eː/ > /eo̯, ɛɪ̯/
 hˈɛɪ̯t		Final form
-
-"half": /xˈɑlβɑz/ <halbaz>
-	>Eastphalian: /hˈalf/ <half> (6 changes)
-xˈɑlβɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑlβɑz > xˈɑlβɑ	Loss of word final /-(i)z/ suffix
-xˈɑlβɑ > xˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑlβ > hˈɑlβ	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD SAXON
-hˈɑlβ > hˈɑlv	/β/ > /v/
-hˈɑlv > hˈɑlf	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MODERN LOW GERMAN
-hˈɑlf > hˈalf	Short vowels laxen and/or lower
-hˈalf		Final form
-
-"hand": /xˈɑnduz/ <handuz>
-	>Eastphalian: /hˈand/ <Hand> (4 changes)
-xˈɑnduz		Etymon
-STAGE 1: WEST GERMANIC
-xˈɑnduz > xˈɑndu	Loss of word final /-(i)z/ suffix
-xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD SAXON
-hˈɑndu > hˈɑnd	Loss of /-u/ suffix
-STAGE 3: MODERN LOW GERMAN
-hˈɑnd > hˈand	Short vowels laxen and/or lower
-hˈand		Final form
 
 "hare": /xˈɑsɔːː/ <hasô>
 	>Eastphalian: /hˈɒːzə/ <Hase> (7 changes)
@@ -2768,33 +2949,13 @@ xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of word final /-(i)z/ suffix
 xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xrˈiŋɡ > hrˈiŋɡ	/x/ > /h/ except before obstruents or word-finally
 hrˈiŋɡ > r̥ˈiŋɡ	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-STAGE 2: OLD SAXON
-r̥ˈiŋɡ > r̥ˈiŋk	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MIDDLE LOW GERMAN
-r̥ˈiŋk > rˈiŋk	Voiceless sonorants merge with voiced equivalents
-STAGE 4: MODERN LOW GERMAN
-rˈiŋk > rˈiŋ	/ŋɡ, ŋk/ > /ŋ/
+STAGE 2: MIDDLE LOW GERMAN
+r̥ˈiŋɡ > rˈiŋɡ	Voiceless sonorants merge with voiced equivalents
+rˈiŋɡ > rˈiŋɡ̊	Final obstruent devoicing (second stage: stops)
+STAGE 3: MODERN LOW GERMAN
+rˈiŋɡ̊ > rˈiŋ	/ŋɡ, ŋk/ > /ŋ/
 rˈiŋ > rˈɪŋ	Short vowels laxen and/or lower
 rˈɪŋ		Final form
-
-"dog": /xˈundɑz/ <hundaz>
-	>Eastphalian: /hˈʊnd/ <Hund> (4 changes)
-xˈundɑz		Etymon
-STAGE 1: WEST GERMANIC
-xˈundɑz > xˈundɑ	Loss of word final /-(i)z/ suffix
-xˈundɑ > xˈund	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈund > hˈund	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MODERN LOW GERMAN
-hˈund > hˈʊnd	Short vowels laxen and/or lower
-hˈʊnd		Final form
-
-"house": /xˈuːsɑ̃/ <hūsą>
-	>Eastphalian: /hˈuːs/ <Hus> (2 changes)
-xˈuːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
-hˈuːs		Final form
 
 "in": /ˈin/ <in>
 	>Eastphalian: /ˈɪn/ <in> (1 changes)
@@ -2802,13 +2963,6 @@ hˈuːs		Final form
 STAGE 1: MODERN LOW GERMAN
 ˈin > ˈɪn	Short vowels laxen and/or lower
 ˈɪn		Final form
-
-"ice": /ˈiːsɑ̃/ <īsą>
-	>Eastphalian: /ˈiːs/ <Ies> (1 changes)
-ˈiːsɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ˈiːs		Final form
 
 "year": /jˈɛːrɑ̃/ <jērą>
 	>Eastphalian: /jˈɒːɐ/ <Jahr> (4 changes)
@@ -2828,36 +2982,12 @@ jˈuŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuŋɡɑz > jˈuŋɡɑ	Loss of word final /-(i)z/ suffix
 jˈuŋɡɑ > jˈuŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-jˈuŋɡ > jˈuŋk	Final obstruent devoicing (fricatives first, later stops)
+STAGE 2: MIDDLE LOW GERMAN
+jˈuŋɡ > jˈuŋɡ̊	Final obstruent devoicing (second stage: stops)
 STAGE 3: MODERN LOW GERMAN
-jˈuŋk > jˈuŋ	/ŋɡ, ŋk/ > /ŋ/
+jˈuŋɡ̊ > jˈuŋ	/ŋɡ, ŋk/ > /ŋ/
 jˈuŋ > jˈʊŋ	Short vowels laxen and/or lower
 jˈʊŋ		Final form
-
-"calf": /kˈɑlβɑz/ <kalbaz>
-	>Eastphalian: /kˈalf/ <Kalf> (5 changes)
-kˈɑlβɑz		Etymon
-STAGE 1: WEST GERMANIC
-kˈɑlβɑz > kˈɑlβɑ	Loss of word final /-(i)z/ suffix
-kˈɑlβɑ > kˈɑlβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-kˈɑlβ > kˈɑlv	/β/ > /v/
-kˈɑlv > kˈɑlf	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MODERN LOW GERMAN
-kˈɑlf > kˈalf	Short vowels laxen and/or lower
-kˈalf		Final form
-
-"child": /kˈinθɑ̃/ <kinþą>
-	>Eastphalian: /kˈɪnd/ <Kind> (3 changes)
-kˈinθɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-kˈinθ > kˈind	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-kˈind > kˈɪnd	Short vowels laxen and/or lower
-kˈɪnd		Final form
 
 "chicken": /kˈiu̯kiːnɑ̃/ <kiukīną>
 	>Eastphalian: /kˈyːkn̩/ <Küken> (6 changes)
@@ -2888,41 +3018,18 @@ STAGE 4: MODERN LOW GERMAN
 kˈop > kˈɔp	Short vowels laxen and/or lower
 kˈɔp		Final form
 
-"land": /lˈɑndɑ̃/ <landą>
-	>Eastphalian: /lˈand/ <Land> (2 changes)
-lˈɑndɑ̃		Etymon
-STAGE 1: WEST GERMANIC
-lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MODERN LOW GERMAN
-lˈɑnd > lˈand	Short vowels laxen and/or lower
-lˈand		Final form
-
 "long": /lˈɑŋɡɑz/ <langaz>
 	>Eastphalian: /lˈaŋ/ <lang> (5 changes)
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
 lˈɑŋɡɑ > lˈɑŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-lˈɑŋɡ > lˈɑŋk	Final obstruent devoicing (fricatives first, later stops)
+STAGE 2: MIDDLE LOW GERMAN
+lˈɑŋɡ > lˈɑŋɡ̊	Final obstruent devoicing (second stage: stops)
 STAGE 3: MODERN LOW GERMAN
-lˈɑŋk > lˈɑŋ	/ŋɡ, ŋk/ > /ŋ/
+lˈɑŋɡ̊ > lˈɑŋ	/ŋɡ, ŋk/ > /ŋ/
 lˈɑŋ > lˈaŋ	Short vowels laxen and/or lower
 lˈaŋ		Final form
-
-"beloved": /lˈeu̯βɑz/ <leubaz>
-	>Eastphalian: /lˈɛɪ̯f/ <leif> (6 changes)
-lˈeu̯βɑz		Etymon
-STAGE 1: WEST GERMANIC
-lˈeu̯βɑz > lˈeu̯βɑ	Loss of word final /-z/ suffix
-lˈeu̯βɑ > lˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-lˈeu̯β > lˈeːβ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-lˈeːβ > lˈeːv	/β/ > /v/
-lˈeːv > lˈeːf	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MODERN LOW GERMAN
-lˈeːf > lˈɛɪ̯f	/oː, eː/ > /eo̯, ɛɪ̯/
-lˈɛɪ̯f		Final form
 
 "lie": /lˈiɣjɑnɑ̃/ <ligjaną>
 	>Eastphalian: /lˈɪɡn̩/ <liggen> (9 changes)
@@ -2951,23 +3058,6 @@ STAGE 2: MODERN LOW GERMAN
 mˈɑn > mˈan	Short vowels laxen and/or lower
 mˈan		Final form
 
-"month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Eastphalian: /mˈɒːnd/ <Maand> (7 changes)
-mˈɛːnɔːθs		Etymon
-STAGE 1: NORTHWEST GERMANIC
-mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
-mˈɛːnɔθs > mˈɑːnɔθs	/ɛː/ > /ɑː/
-STAGE 2: WEST GERMANIC
-mˈɑːnɔθs > mˈɑːnɔθ	Loss of word final /-(i)z/ suffix
-STAGE 3: OLD SAXON
-mˈɑːnɔθ > mˈɑːnɔd	/θ/ > /d/
-STAGE 4: MIDDLE LOW GERMAN
-mˈɑːnɔd > mˈɑːnəd	Unstressed vowels reduce to /ə/
-mˈɑːnəd > mˈɑːnd	Schwa deletes between two consonants
-STAGE 5: MODERN LOW GERMAN
-mˈɑːnd > mˈɒːnd	/ɑː/ > /ɒː/
-mˈɒːnd		Final form
-
 "me": /mˈiz/ <miz>
 	>Eastphalian: /mˈiː/ <mi> (2 changes)
 mˈiz		Etymon
@@ -2983,23 +3073,6 @@ mˈuːlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈuːl		Final form
-
-"mouth": /mˈunθɑz/ <munþaz>
-	>Eastphalian: /mˈʊnd/ <Mund> (4 changes)
-mˈunθɑz		Etymon
-STAGE 1: WEST GERMANIC
-mˈunθɑz > mˈunθɑ	Loss of word final /-(i)z/ suffix
-mˈunθɑ > mˈunθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-mˈunθ > mˈund	/θ/ > /d/
-STAGE 3: MODERN LOW GERMAN
-mˈund > mˈʊnd	Short vowels laxen and/or lower
-mˈʊnd		Final form
-
-"mouse": /mˈuːs/ <mūs>
-	>Eastphalian: /mˈuːs/ <Mus> (0 changes)
-mˈuːs		Etymon
-mˈuːs		Final form
 
 "name": /nˈɑmɔːː/ <namô>
 	>Eastphalian: /nˈɒːmə/ <Name> (5 changes)
@@ -3188,17 +3261,20 @@ vˈɑːtər > vˈɒːtər	/ɑː/ > /ɒː/
 vˈɒːtər > vˈɒːtɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈɒːtɐ		Final form
 
-"wife": /wˈiːβɑ̃/ <wībą>
-	>Eastphalian: /vˈiːf/ <Wief> (4 changes)
-wˈiːβɑ̃		Etymon
+"way": /wˈeɣɑz/ <wegaz>
+	>Eastphalian: /vˈɛç/ <Weg> (6 changes)
+wˈeɣɑz		Etymon
 STAGE 1: WEST GERMANIC
-wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+wˈeɣɑz > wˈeɣɑ	Loss of word final /-(i)z/ suffix
+wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
-wˈiːβ > wˈiːv	/β/ > /v/
-wˈiːv > wˈiːf	Final obstruent devoicing (fricatives first, later stops)
+wˈeɣ > wˈeɣ̊	Final obstruent devoicing (first stage: fricatives)
 STAGE 3: MIDDLE LOW GERMAN
-wˈiːf > vˈiːf	/w/ > /v/
-vˈiːf		Final form
+wˈeɣ̊ > vˈeɣ̊	/w/ > /v/
+vˈeɣ̊ > vˈeç	/ɣ/ palatalizes to /ç/ following front vowels
+STAGE 4: MODERN LOW GERMAN
+vˈeç > vˈɛç	Short vowels laxen and/or lower
+vˈɛç		Final form
 
 "wine": /wˈiːnɑ̃/ <wīną>
 	>Eastphalian: /vˈiːn/ <Wien> (2 changes)
@@ -3208,18 +3284,6 @@ wˈiːnɑ̃ > wˈiːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE LOW GERMAN
 wˈiːn > vˈiːn	/w/ > /v/
 vˈiːn		Final form
-
-"wind": /wˈindɑz/ <windaz>
-	>Eastphalian: /vˈɪnd/ <Wind> (4 changes)
-wˈindɑz		Etymon
-STAGE 1: WEST GERMANIC
-wˈindɑz > wˈindɑ	Loss of word final /-(i)z/ suffix
-wˈindɑ > wˈind	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE LOW GERMAN
-wˈind > vˈind	/w/ > /v/
-STAGE 3: MODERN LOW GERMAN
-vˈind > vˈɪnd	Short vowels laxen and/or lower
-vˈɪnd		Final form
 
 "we": /wˈiːz/ <wīz>
 	>Eastphalian: /vˈiː/ <wi> (2 changes)
@@ -3299,21 +3363,6 @@ STAGE 5: MODERN LOW GERMAN
 dˈɑŋkn̩ > dˈaŋkn̩	Short vowels laxen and/or lower
 dˈaŋkn̩		Final form
 
-"thief": /θˈeu̯βɑz/ <þeubaz>
-	>Eastphalian: /dˈɛɪ̯f/ <Deif> (7 changes)
-θˈeu̯βɑz		Etymon
-STAGE 1: WEST GERMANIC
-θˈeu̯βɑz > θˈeu̯βɑ	Loss of word final /-(i)z/ suffix
-θˈeu̯βɑ > θˈeu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-θˈeu̯β > θˈeːβ	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
-θˈeːβ > dˈeːβ	/θ/ > /d/
-dˈeːβ > dˈeːv	/β/ > /v/
-dˈeːv > dˈeːf	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MODERN LOW GERMAN
-dˈeːf > dˈɛɪ̯f	/oː, eː/ > /eo̯, ɛɪ̯/
-dˈɛɪ̯f		Final form
-
 "thing": /θˈiŋɡɑ̃/ <þingą>
 	>Eastphalian: /dˈɪŋ/ <Ding> (5 changes)
 θˈiŋɡɑ̃		Etymon
@@ -3321,9 +3370,10 @@ STAGE 1: WEST GERMANIC
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 θˈiŋɡ > dˈiŋɡ	/θ/ > /d/
-dˈiŋɡ > dˈiŋk	Final obstruent devoicing (fricatives first, later stops)
-STAGE 3: MODERN LOW GERMAN
-dˈiŋk > dˈiŋ	/ŋɡ, ŋk/ > /ŋ/
+STAGE 3: MIDDLE LOW GERMAN
+dˈiŋɡ > dˈiŋɡ̊	Final obstruent devoicing (second stage: stops)
+STAGE 4: MODERN LOW GERMAN
+dˈiŋɡ̊ > dˈiŋ	/ŋɡ, ŋk/ > /ŋ/
 dˈiŋ > dˈɪŋ	Short vowels laxen and/or lower
 dˈɪŋ		Final form
 

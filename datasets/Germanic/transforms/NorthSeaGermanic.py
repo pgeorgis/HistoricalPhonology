@@ -1,3 +1,4 @@
+from collections import defaultdict
 import os
 import sys
 from pathlib import Path
@@ -62,11 +63,14 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub('β', 'v')
 
     # Final obstruent devoicing (fricatives first, later stops)
-    #word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'], description='Final obstruent devoicing (fricatives first, later stops)')
+    devoice_map = defaultdict(lambda x: x+'̥')
+    devoice_map['ɡ'] = 'ɡ̊'
+    devoice_map['ɣ'] = 'ɣ̊'
     word.set_rule(finalDevoicing,
-                  phones=['v', 'z', 'ɣ', 'ɡ'],
-                  id='final devoicing',
-                  description='Final obstruent devoicing (fricatives first, later stops)')
+                  phones=['v', 'z', 'ɣ'],
+                  devoice_dict=devoice_map,
+                  id='final devoicing stage 1',
+                  description='Final obstruent devoicing (first stage: fricatives)')
 
     # MIDDLE LOW GERMAN
     word.set_stage('Middle Low German')
@@ -111,7 +115,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub('ɣɣ', 'ɡɡ', description='Fortition: /ɣɣ/ > /ɡɡ/')
 
     # /ɣ/ palatalizes to /ç/ following front vowels
-    word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
+    word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ̊?', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
@@ -134,6 +138,13 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         description='Final sonorant after an obstruent becomes syllabic'
         )
 
+    if 'Schleswig' not in regions and 'Westphalia' not in regions:
+        word.set_rule(finalDevoicing,
+                    phones=['b', 'd', 'ɡ'],
+                    devoice_dict=devoice_map,
+                    id='final devoicing stage 2',
+                    description='Final obstruent devoicing (second stage: stops)')
+
     # MODERN LOW GERMAN
     word.set_stage('Modern Low German')
 
@@ -141,7 +152,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(rf'([{vowels}])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # /ŋɡ/ > /ŋ/ (when?)
-    word.sub(fr'ŋ[ɡk](?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
+    word.sub(fr'ŋ[ɡk]̊?(?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
     if 'Westphalia' not in regions and 'Eastphalia' not in regions:
@@ -161,7 +172,6 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # Northern Low Saxon: voiceless consonants following stressed vowels become voiced (as in Danish)
     if 'Schleswig' in regions:
-        word.end_rule(id='final devoicing')
         word.multisub(
                 patterns=[
                         rf'([{vowels}]ː?([{vowels}]̯)?)p',

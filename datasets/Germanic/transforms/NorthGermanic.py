@@ -1076,6 +1076,12 @@ OldEastNorse = Lect(
     regions = [EastScandinavia]
 )
 
+Elfdalian = Lect(
+    name = "Swedish",
+    ancestor = OldEastNorse,
+    innovations = [toContinentalScandinavian]
+)
+
 Swedish = Lect(
     name = "Swedish",
     ancestor = OldEastNorse,

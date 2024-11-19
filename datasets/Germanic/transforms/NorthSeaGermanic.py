@@ -75,6 +75,9 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # MIDDLE LOW GERMAN
     word.set_stage('Middle Low German')
 
+    # /hw/ > /w/
+    word.sub('hw', 'w')
+
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
@@ -89,12 +92,18 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
         # Westphalia: /w/ > /v/ except as non-initial component of clusters, where it becomes /ʋ/
         word.sub_syl(rf'(?<=[{consonants}])w', 'ʋ', syl_type='ALL', description='Westphalia: /w/ > /ʋ/ within clusters')
+        word.sub('w', 'v')
 
+    # East Frisian: /sk/ remains unchanged
+    # /w/ after consonants remains unchanged
+    elif 'East Friesland' in regions:
+        word.sub(rf'(?<![{consonants}])w', 'v', description='/w/ > /v/')
+    
     else:
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
 
-    # /w/ > /v/
-    word.sub('w', 'v')
+        # /w/ > /v/
+        word.sub('w', 'v')
 
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(
@@ -102,24 +111,11 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
-
-    # Intervocalic /nd/ > /nn/
-    word.sub(fr'nd(?=[{vowels}])', 'nn')
-
     # Double /ɣɣ/ undergoes fortition to /ɡɡ/
     word.sub('ɣɣ', 'ɡɡ', description='Fortition: /ɣɣ/ > /ɡɡ/')
 
-    # /ɣ/ palatalizes to /ç/ following front vowels
-    word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ̊?', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
-
-    # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
-
     # Postvocalic /h/ > ∅ with compensatory lengthening (when?)
     word.sub(fr'([{vowels}])ː?hə?', r'\1ː', description='Postvocalic /h/ > ∅ with compensatory lengthening')
-
 
     # Schwa deletes between two consonants
     word.sub(fr'([{consonants}])ə(?=[{consonants}])', r'\1',
@@ -130,12 +126,12 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # Sonorant consonant then becomes syllabic
     sonorant_consonants = nasals.union(liquids)
     word.set_rule(
-        patterns=[fr'(?<=[{obstruents}])([{sonorant_consonants}])$'],
+        patterns=[fr'(?<=[{obstruents}mnŋ])([{sonorant_consonants}])$'],
         repls=[r'\1̩'],
         description='Final sonorant after an obstruent becomes syllabic'
         )
 
-    if 'Schleswig' not in regions and 'Westphalia' not in regions:
+    if 'Schleswig' not in regions:# and 'Westphalia' not in regions:
         word.set_rule(finalDevoicing,
                     phones=['b', 'd', 'ɡ'],
                     devoice_dict=devoice_map,
@@ -145,6 +141,42 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # MODERN LOW GERMAN
     word.set_stage('Modern Low German')
 
+
+    if 'Eastphalia' not in regions:
+        # Final /ə/ is dropped and blocks final devoicing from occurring, as if the /ə/ were still present
+        # Lengthens preceding vowel
+        word.end_rule('/z/ final devoicing')
+        word.end_rule('final devoicing stage 1')
+        if 'Westphalia' in regions:
+            # Final /ə/ is dropped in nouns whose stem ends in a voiceless consonant
+            if 'NOUN' in pos:
+                word.sub(rf'([{vowels}]ː?[bdɡvðzɣ])ə$', r'\1',
+                         uncertain=True,
+                         description='Final /ə/ is dropped in nouns whose stem ends in a voiced consonant')
+            else:
+                # on non-nouns (adjectives, numerals) final /ə/ is dropped across the board (unsure)
+                word.sub('ə$', '', 'Final /ə/ is dropped', uncertain=True)
+        else:
+            if 'Schleswig' not in regions: # Northern Low Saxon never had stage 2
+                word.end_rule('final devoicing stage 2')
+            word.multisub( # 
+                patterns=[
+                    rf'([{vowels}])(.̯)?([ptkfθsxχmnŋlr]+)ə$',
+                    rf'([{vowels}])(.̯)?([bdɡvðzɣ]+)ə$',
+                ],
+                repls=[r'\1ː\2\3', r'\1ː\2\3'],
+                description='Final /ə/ is dropped with compensatory lengthening of preceding vowel'
+            )
+
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', illegal_onset=['ŋ'], description='Short vowels in stressed open syllables become long')
+
+    # Intervocalic /nd/ > /nn/
+    word.sub(fr'nd(?=[{vowels}n])', 'nn')
+
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+
     # Lengthening of vowels before /r/ + dental consonant (shared with Dutch)
     word.sub(rf'([{vowels}])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
@@ -152,20 +184,20 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(fr'ŋ[ɡk]̊?(?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
-    if 'Westphalia' not in regions and 'Eastphalia' not in regions:
+    if 'Westphalia' not in regions and 'Eastphalia' not in regions and 'East Friesland' not in regions:
         # Allophonic aspiration of voiceless stops before stressed syllables
-        # No aspiration in Westphalian or Eastphalian
+        # No aspiration in Westphalian or Eastphalian or East Frisian
         word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
+    if 'Westphalia' not in regions and 'Eastphalia' not in regions:
         # /s/ > /z/ in syllable onset unless followed by another consonant
         word.sub_syl(f'^s(?!{[consonants]})', 'z', syl_type='ALL', description='/s/ > /z/ in syllable onset')
 
         # /ɣ/ > /ɡ/ in syllable onset
         word.sub_syl('^ɣ', 'ɡ', syl_type='ALL', description='/ɣ/ > /ɡ/ in syllable onset')
 
-    if 'Eastphalia' not in regions:
-        # Final /ə/ is dropped
-        word.sub('ə$', '', description='Final /ə/ is dropped')
+    # /ɣ/ palatalizes to /ç/ following front vowels
+    word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ̊?', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
 
     # Northern Low Saxon: voiceless consonants following stressed vowels become voiced (as in Danish)
     if 'Schleswig' in regions:
@@ -182,12 +214,16 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     # Westphalian
     if 'Westphalia' in regions:
         # /ɣ/ > /x/ in syllable onset
-        word.sub_syl('^ɣ', 'x', syl_type='ALL', description='/ɣ/ > /x/ in syllable onset')
+        word.sub_syl('^ɣ|ɣ̊', 'x', syl_type='ALL', description='Westphalia: /ɣ/ merged with /x/')
 
         # /ɑː/ > /ɔː/
         word.sub('ɑː', 'ɔː')
 
     # Diphthongization of long mid vowels
+    elif 'East Friesland' in regions:
+        # /øː/ > /œy̯/
+        word.sub('øː', 'œy̯')
+        
     else:
         # /øː/ > /ɔʏ̯/
         word.sub('øː', 'ɔʏ̯')
@@ -210,18 +246,26 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
             repls=['aʊ̯', 'aɪ̯'],
             description='/oː, eː/ > /aʊ̯, aɪ̯/'
         )
-        # /oː/ > /aʊ̯/
-        word.sub('oː', 'aʊ̯')
 
-        # /ɑː/ > /oː/
-        word.sub('ɑː', 'oː')
+        if 'East Friesland' in regions:
+            # /ɑː/ > /ɒː/
+            word.sub('ɑː', 'ɒː')
+            # Final /iː/ > /eɪ̯/
+            word.sub('iː$', 'eɪ̯')
 
-        # /s/ > /ʃ/ in syllable onset when followed by another consonant
-        word.sub_syl(f'^s(?={[consonants]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
+        else:
+            # /ɑː/ > /oː/
+            word.sub('ɑː', 'oː')
+
+            # /s/ > /ʃ/ in syllable onset when followed by another consonant
+            word.sub_syl(f'^s(?={[consonants]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
 
     # East Low German: /aɪ̯/ > /ae̯/
     if 'NortheastGermany' in regions:
         word.sub('aɪ̯', 'ae̯')
+    # East Frisian: /aɪ̯/ > /æɪ̯/
+    elif 'East Friesland' in regions:
+        word.sub('aɪ̯', 'æɪ̯')
 
     # Short vowels lower/laxen
     word.set_rule(

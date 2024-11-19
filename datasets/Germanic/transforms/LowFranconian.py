@@ -12,6 +12,9 @@ from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 def toOldDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Dutch')
 
+    # /hw/ > /w/
+    word.sub('hw', 'w')
+
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
                               r'\1ə\2',

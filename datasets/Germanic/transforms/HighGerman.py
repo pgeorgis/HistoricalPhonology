@@ -39,6 +39,24 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
+    # /kʷ, ɡʷ/ merged with /k, ɡ/
+    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
+
+    # High German consonant shift: Phase 1
+    # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives
+    # except in word-final position where they were shortened and merged with the existing single consonants
+    word.multisub(
+        patterns=[
+        rf'([{vowels}]̯?ː?)p(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)p(?=$)',
+        rf'([{vowels}]̯?ː?)t(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)t(?=$)',
+        rf'([{vowels}]̯?ː?)k(?=ˈ?[{vowels}])',
+        rf'([{vowels}]̯?ː?)k(?=$)'],
+        repls=[r'\1ff', r'\1ff', r'\1s̻s̻', r'\1s̻s̻', r'\1xx', r'\1xx'],
+        description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
+    )
+
     # Loss of /-i, -u/ suffix (seemingly only after coronals/dentals?)
     # not when plural suffix
     if not re.search('PL', word.pos):
@@ -51,12 +69,12 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut
     # unsure if /ɑ/ > /ɛ/ or /æ/, TBD # TODO
     word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))',
-                  rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))',
-                  rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
-                  rf'(eu̯|io̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
-                  rf'(uo̯)(?=[{consonants}]*([iu](?!.?̯)|j))',
-                  rf'(ɑu̯)(?=ː?[{consonants}]*(i(?!̯)|j))',
+        patterns=[rf'ɑ(?=ː?[{consonants}̻]*(i(?!̯)|j))',
+                  rf'ɔ(?=ː?[{consonants}̻]*(i(?!̯)|j))',
+                  rf'u(?=ː?[{consonants}̻]*(i(?!̯)|j))',
+                  rf'(eu̯|io̯)(?=[{consonants}̻]*([iu](?!.?̯)|j))',
+                  rf'(uo̯)(?=[{consonants}̻]*([iu](?!.?̯)|j))',
+                  rf'(ɑu̯)(?=ː?[{consonants}̻]*(i(?!̯)|j))',
                   ],
         repls=['ɛ', 'ø', 'y', 'iu̯', 'yə̯', 'øy̯'],
         id='High German umlaut',
@@ -85,27 +103,9 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     # /ɑi̯, ɑu̯/ > /eː, oː/ before /r/, /h/, /w/ and word-finally (and also before dentals for ɑu̯ > oː)
     # /ɑi̯, ɑu̯/ > /ei̯, ou̯/ elsewhere
     word.multisub(
-        patterns=['ɑi̯w', 'ɑi̯(?=[rhx])', 'ɑi̯', 'ɑu̯(?=[rhxwθðtd]|$)', 'ɑ(u̯|w)'],
+        patterns=['ɑi̯w', 'ɑi̯(?=[rh])', 'ɑi̯', 'ɑu̯(?=[rhxwθðtds]|$)', 'ɑ(u̯|w)'],
         repls=['eː', 'eː', 'ei̯', 'oː', 'ou̯'],
         description='/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/')
-
-    # /kʷ, ɡʷ/ merged with /k, ɡ/
-    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
-
-    # High German consonant shift: Phase 1
-    # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives
-    # except in word-final position where they were shortened and merged with the existing single consonants
-    word.multisub(
-        patterns=[
-        rf'([{vowels}]̯?ː?)p(?=ˈ?[{vowels}])',
-        rf'([{vowels}]̯?ː?)p(?=$)',
-        rf'([{vowels}]̯?ː?)t(?=ˈ?[{vowels}])',
-        rf'([{vowels}]̯?ː?)t(?=$)',
-        rf'([{vowels}]̯?ː?)k(?=ˈ?[{vowels}])',
-        rf'([{vowels}]̯?ː?)k(?=$)'],
-        repls=[r'\1ff', r'\1ff', r'\1s̻s̻', r'\1s̻s̻', r'\1xx', r'\1xx'],
-        description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
-    )
 
     # High German consonant shift: Phase 2 (by 8th century)
     # /p/ > /pf/ does not occur in Central German

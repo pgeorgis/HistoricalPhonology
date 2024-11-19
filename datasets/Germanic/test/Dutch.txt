@@ -1,6 +1,6 @@
-Dutch: 62.2% [181/291]
+Dutch: 63.2% [184/291]
 Average 6.9 innovations
-Average similarity of predicted forms to etyma: 88.51%
+Average similarity of predicted forms to etyma: 88.89%
 
 Dutch phones: 21 consonants, 18 vowels
 Consonants: b, d, d̥, j, k, m, n, p, s, t, v, v̥, w, z, z̥, ŋ, ɦ, ɫ, ɾ, ʋ, χ
@@ -705,58 +705,22 @@ STAGE 4: DUTCH
 ɦˈondɾəd̥ > ɦˈɔndɾəd̥	Short high and mid vowels laxen and/or lower
 ɦˈɔndɾəd̥		Final form
 
-"whale": /xʷˈɑlɑz/ <hwalaz>
-	>Dutch: */ɦʋˈɑɫ/ - /ʋˈɑɫ/ <wal> [-0.2]
-xʷˈɑlɑz		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈɑlɑz > xʷˈɑlɑ	Loss of word final /-(i)z/ suffix
-xʷˈɑlɑ > xʷˈɑl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈɑl > hwˈɑl	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE DUTCH
-hwˈɑl > hʋˈɑl	/w, v/ merged to /ʋ/
-hʋˈɑl > ɦʋˈɑl	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦʋˈɑl > ɦʋˈɑɫ	/l/ darkens to /ɫ/ everywhere
-ɦʋˈɑɫ		Final form
-
-"what": /xʷˈɑt/ <hwat>
-	>Dutch: */ɦʋˈɑt/ - /ʋˈɑt/ <wat> [-0.2]
-xʷˈɑt		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE DUTCH
-hwˈɑt > hʋˈɑt	/w, v/ merged to /ʋ/
-hʋˈɑt > ɦʋˈɑt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦʋˈɑt		Final form
-
 "wheel": /xʷˈexʷlɑ̃/ <hwehwlą>
-	>Dutch: */ɦʋˈɛɫ/ - /ʋˈiɫ/ <wiel> [-0.4]
+	>Dutch: */ʋˈɛɫ/ - /ʋˈiɫ/ <wiel> [-0.25]
 xʷˈexʷlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈexʷlɑ̃ > xʷˈexʷl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xʷˈexʷl > hwˈehl	/x/ > /h/ except before obstruents or word-finally
 hwˈehl > hwˈel̥	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
 hwˈel̥ > hwˈel	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
-STAGE 2: MIDDLE DUTCH
-hwˈel > hʋˈel	/w, v/ merged to /ʋ/
-hʋˈel > ɦʋˈel	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦʋˈel > ɦʋˈeɫ	/l/ darkens to /ɫ/ everywhere
-STAGE 3: DUTCH
-ɦʋˈeɫ > ɦʋˈɛɫ	Short high and mid vowels laxen and/or lower
-ɦʋˈɛɫ		Final form
-
-"white": /xʷˈiːtɑz/ <hwītaz>
-	>Dutch: */ɦʋˈɛi̯t/ - /ʋˈɪt/ <wit> [-0.57]
-xʷˈiːtɑz		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈiːtɑz > xʷˈiːtɑ	Loss of word final /-z/ suffix
-xʷˈiːtɑ > xʷˈiːt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈiːt > hwˈiːt	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD DUTCH
-hwˈiːt > hwˈɛi̯t	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/
+hwˈel > wˈel	/hw/ > /w/
 STAGE 3: MIDDLE DUTCH
-hwˈɛi̯t > hʋˈɛi̯t	/w, v/ merged to /ʋ/
-hʋˈɛi̯t > ɦʋˈɛi̯t	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦʋˈɛi̯t		Final form
+wˈel > ʋˈel	/w, v/ merged to /ʋ/
+ʋˈel > ʋˈeɫ	/l/ darkens to /ɫ/ everywhere
+STAGE 4: DUTCH
+ʋˈeɫ > ʋˈɛɫ	Short high and mid vowels laxen and/or lower
+ʋˈɛɫ		Final form
 
 "ye": /jˈuːz/ <jūz>
 	>Dutch: */jˈœy̯/ - /jˈɛi̯/ <jij> [-0.4]
@@ -1267,19 +1231,24 @@ sxˈeɫd̥ > sxˈɛɫd̥	Short high and mid vowels laxen and/or lower
 sxˈɛɫd̥ > sχˈɛɫd̥	/ɣ, x/ merged to /χ/
 sχˈɛɫd̥		Final form
 
-"shit": /skˈitɑz/ <skitaz>
-	>Dutch: */sχˈɪt/ - /sχˈɛi̯t/ <schijt> [-0.43]
-skˈitɑz		Etymon
+"shit": /skˈitiz/ <skitaz>
+	>Dutch: */sχˈeːt/ - /sχˈɛi̯t/ <schijt> [-0.43]
+skˈitiz		Etymon
 STAGE 1: WEST GERMANIC
-skˈitɑz > skˈitɑ	Loss of word final /-(i)z/ suffix
-skˈitɑ > skˈit	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE DUTCH
-skˈit > skˈɪt	Short /i, y/ lowered to /ɪ, ʏ/
-STAGE 3: EARLY MODERN DUTCH
-skˈɪt > sxˈɪt	/sk/ > /sx/
-STAGE 4: DUTCH
-sxˈɪt > sχˈɪt	/ɣ, x/ merged to /χ/
-sχˈɪt		Final form
+skˈitiz > skˈiti	Loss of word final /-(i)z/ suffix
+STAGE 2: OLD DUTCH
+skˈiti > skˈite	Unstressed short /i/ merged with /e/
+STAGE 3: MIDDLE DUTCH
+skˈite > skˈitə	Unstressed vowels reduce to /ə/
+skˈitə > skˈɪtə	Short /i, y/ lowered to /ɪ, ʏ/
+skˈɪtə > skˈɪːtə	Short vowels in stressed open syllables become long
+skˈɪːtə > skˈeːtə	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
+skˈeːtə > skˈeːt	Final /ə/ is dropped
+STAGE 4: EARLY MODERN DUTCH
+skˈeːt > sxˈeːt	/sk/ > /sx/
+STAGE 5: DUTCH
+sxˈeːt > sχˈeːt	/ɣ, x/ merged to /χ/
+sχˈeːt		Final form
 
 "shoe": /skˈɔːxɑz/ <skōhaz>
 	>Dutch: */sχˈuχ/ - /sχˈun/ <schoen> [-0.2]
@@ -3058,6 +3027,47 @@ hˈyːz̥ > hˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize 
 STAGE 3: MIDDLE DUTCH
 hˈœy̯z̥ > ɦˈœy̯z̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈœy̯z̥		Final form
+
+"whale": /xʷˈɑlɑz/ <hwalaz>
+	>Dutch: /ʋˈɑɫ/ <wal> (6 changes)
+xʷˈɑlɑz		Etymon
+STAGE 1: WEST GERMANIC
+xʷˈɑlɑz > xʷˈɑlɑ	Loss of word final /-(i)z/ suffix
+xʷˈɑlɑ > xʷˈɑl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xʷˈɑl > hwˈɑl	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD DUTCH
+hwˈɑl > wˈɑl	/hw/ > /w/
+STAGE 3: MIDDLE DUTCH
+wˈɑl > ʋˈɑl	/w, v/ merged to /ʋ/
+ʋˈɑl > ʋˈɑɫ	/l/ darkens to /ɫ/ everywhere
+ʋˈɑɫ		Final form
+
+"what": /xʷˈɑt/ <hwat>
+	>Dutch: /ʋˈɑt/ <wat> (3 changes)
+xʷˈɑt		Etymon
+STAGE 1: WEST GERMANIC
+xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD DUTCH
+hwˈɑt > wˈɑt	/hw/ > /w/
+STAGE 3: MIDDLE DUTCH
+wˈɑt > ʋˈɑt	/w, v/ merged to /ʋ/
+ʋˈɑt		Final form
+
+"white": /xʷˈittɑz/ <*hwittaz>
+	>Dutch: /ʋˈɪt/ <wit> (7 changes)
+xʷˈittɑz		Etymon
+STAGE 1: WEST GERMANIC
+xʷˈittɑz > xʷˈittɑ	Loss of word final /-z/ suffix
+xʷˈittɑ > xʷˈitt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xʷˈitt > hwˈitt	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD DUTCH
+hwˈitt > wˈitt	/hw/ > /w/
+STAGE 3: MIDDLE DUTCH
+wˈitt > ʋˈitt	/w, v/ merged to /ʋ/
+ʋˈitt > ʋˈɪtt	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 4: EARLY MODERN DUTCH
+ʋˈɪtt > ʋˈɪt	Loss of gemination
+ʋˈɪt		Final form
 
 "in": /ˈin/ <in>
 	>Dutch: /ˈɪn/ <in> (1 changes)

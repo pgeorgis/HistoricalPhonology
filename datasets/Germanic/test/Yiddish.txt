@@ -1,6 +1,6 @@
 Yiddish: 60.8% [152/250]
 Average 8.3 innovations
-Average similarity of predicted forms to etyma: 87.99%
+Average similarity of predicted forms to etyma: 87.92%
 
 Yiddish phones: 24 consonants, 12 vowels
 Consonants: b, d, f, h, j, k, m, n, n̩, p, s, t, v, z, ŋ, ŋ̩, ɡ, ɫ, ɫ̩, ʀ, ʃ, ʦ, ʧ, χ
@@ -17,8 +17,8 @@ dˈɑu̯ðɑlikɑ > dˈɑu̯ðɑlik	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 dˈɑu̯ðɑlik > dˈɑu̯dɑlik	/ð/ > /d/
 dˈɑu̯dɑlik > dˈɑu̯dlik	Intertonic short non-high vowels lost
 STAGE 3: OLD HIGH GERMAN
-dˈɑu̯dlik > dˈøy̯dlik	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-dˈøy̯dlik > dˈøy̯dlixx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈɑu̯dlik > dˈɑu̯dlixx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈɑu̯dlixx > dˈøy̯dlixx	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 dˈøy̯dlixx > tˈøy̯dlixx	High German consonant shift: /d/ > /t(t)/
 STAGE 4: MIDDLE HIGH GERMAN
 tˈøy̯dlixx > tˈøːdlixx	/øy̯/ > /øː/
@@ -145,13 +145,12 @@ STAGE 3: YIDDISH
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD HIGH GERMAN
-ˈɑu̯sɔː > ˈou̯sɔː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+ˈɑu̯sɔː > ˈoːsɔː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
-ˈou̯sɔː > ˈou̯sə	Unstressed vowels reduce to schwa
-ˈou̯sə > ˈou̯zə	Initial and intervocalic /s/ > /z/
-STAGE 4: EARLY NEW HIGH GERMAN
-ˈou̯zə > ˈaʊ̯zə	/ou̯/ > /aʊ̯/
-STAGE 5: YIDDISH
+ˈoːsɔː > ˈoːsə	Unstressed vowels reduce to schwa
+ˈoːsə > ˈoːzə	Initial and intervocalic /s/ > /z/
+STAGE 4: YIDDISH
+ˈoːzə > ˈaʊ̯zə	Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/
 ˈaʊ̯zə > ˈɔɪ̯zə	/aʊ̯/ > /ɔɪ̯/
 ˈɔɪ̯zə > ˈɔɪ̯z	Final /ə/ is dropped
 ˈɔɪ̯z		Final form
@@ -1029,8 +1028,8 @@ rˈɑu̯kiz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯kiz > rˈɑu̯ki	Loss of word final /-(i)z/ suffix
 STAGE 2: OLD HIGH GERMAN
-rˈɑu̯ki > rˈøy̯ki	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-rˈøy̯ki > rˈøy̯xxi	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+rˈɑu̯ki > rˈɑu̯xxi	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+rˈɑu̯xxi > rˈøy̯xxi	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: MIDDLE HIGH GERMAN
 rˈøy̯xxi > rˈøːxxi	/øy̯/ > /øː/
 rˈøːxxi > rˈøːxxə	Unstressed vowels reduce to schwa
@@ -1199,7 +1198,7 @@ STAGE 3: YIDDISH
 ʃnˈɛ		Final form
 
 "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Yiddish: */zˈɪχn̩/ - /zˈʊχn̩/ <זוכן> [-0.17]
+	>Yiddish: */zˈɪkn̩/ - /zˈʊχn̩/ <זוכן> [-0.33]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1208,20 +1207,16 @@ STAGE 2: OLD HIGH GERMAN
 sˈɔːkjɑn > sˈuo̯kjɑn	Stressed /ɔː/ > /uo̯/
 sˈuo̯kjɑn > sˈyə̯kjɑn	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 sˈyə̯kjɑn > sˈyə̯kɑn	Verbal /-jɑn/ suffix reduces to /-ɑn/
-sˈyə̯kɑn > sˈyə̯xxɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 3: MIDDLE HIGH GERMAN
-sˈyə̯xxɑn > sˈyə̯xxən	Unstressed vowels reduce to schwa
-sˈyə̯xxən > zˈyə̯xxən	Initial and intervocalic /s/ > /z/
-STAGE 4: EARLY NEW HIGH GERMAN
-zˈyə̯xxən > zˈyə̯xən	Loss of gemination
-STAGE 5: YIDDISH
-zˈyə̯xən > zˈyxən	Centralizing diphthongs simplified to monophthongs
-zˈyxən > zˈʏxən	Short high and mid vowels laxen and/or lower
-zˈʏxən > zˈɪxən	Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/
-zˈɪxən > zˈɪxn	/ə/ dropped between an oral obstruent and a nasal
-zˈɪxn > zˈɪxn̩	Final sonorant after obstruent becomes syllabic
-zˈɪxn̩ > zˈɪχn̩	/x/ > /χ/
-zˈɪχn̩		Final form
+sˈyə̯kɑn > sˈyə̯kən	Unstressed vowels reduce to schwa
+sˈyə̯kən > zˈyə̯kən	Initial and intervocalic /s/ > /z/
+STAGE 4: YIDDISH
+zˈyə̯kən > zˈykən	Centralizing diphthongs simplified to monophthongs
+zˈykən > zˈʏkən	Short high and mid vowels laxen and/or lower
+zˈʏkən > zˈɪkən	Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/
+zˈɪkən > zˈɪkn	/ə/ dropped between an oral obstruent and a nasal
+zˈɪkn > zˈɪkn̩	Final sonorant after obstruent becomes syllabic
+zˈɪkn̩		Final form
 
 "star": /stˈernɔ̃ː/ <sternǭ>
 	>Yiddish: */ʃtˈɛʀn/ - /ʃtˈɛʀən/ <שטערן> [-0.14]
@@ -1862,8 +1857,8 @@ bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 bˈɑtizɔː > bˈɑtirɔː	/z/ > /r/
 STAGE 3: OLD HIGH GERMAN
-bˈɑtirɔː > bˈɛtirɔː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-bˈɛtirɔː > bˈɛs̻s̻irɔː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+bˈɑtirɔː > bˈɑs̻s̻irɔː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+bˈɑs̻s̻irɔː > bˈɛs̻s̻irɔː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 4: MIDDLE HIGH GERMAN
 bˈɛs̻s̻irɔː > bˈɛs̻s̻ərə	Unstressed vowels reduce to schwa
 bˈɛs̻s̻ərə > bˈɛs̻s̻ər	Word-final /ə/ drops after /r/
@@ -2116,8 +2111,8 @@ STAGE 1: WEST GERMANIC
 dˈeu̯pɑz > dˈeu̯pɑ	Loss of word final /-z/ suffix
 dˈeu̯pɑ > dˈeu̯p	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-dˈeu̯p > dˈio̯p	/eu̯~ew/ > /io̯/ when not umlauted
-dˈio̯p > dˈio̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈeu̯p > dˈeu̯ff	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+dˈeu̯ff > dˈio̯ff	/eu̯~ew/ > /io̯/ when not umlauted
 dˈio̯ff > tˈio̯ff	High German consonant shift: /d/ > /t(t)/
 STAGE 3: EARLY NEW HIGH GERMAN
 tˈio̯ff > tˈio̯f	Loss of gemination
@@ -2387,8 +2382,8 @@ STAGE 1: WEST GERMANIC
 ɸˈɔːti > fˈɔːti	/ɸ/ > /f/
 STAGE 2: OLD HIGH GERMAN
 fˈɔːti > fˈuo̯ti	Stressed /ɔː/ > /uo̯/
-fˈuo̯ti > fˈyə̯ti	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-fˈyə̯ti > fˈyə̯s̻s̻i	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+fˈuo̯ti > fˈuo̯s̻s̻i	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+fˈuo̯s̻s̻i > fˈyə̯s̻s̻i	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: MIDDLE HIGH GERMAN
 fˈyə̯s̻s̻i > fˈyə̯s̻s̻ə	Unstressed vowels reduce to schwa
 fˈyə̯s̻s̻ə > fˈyə̯ssə	/s̻/ merged with /s/
@@ -2622,8 +2617,8 @@ STAGE 1: WEST GERMANIC
 ɣrˈɑu̯tɑz > ɣrˈɑu̯tɑ	Loss of word final /-z/ suffix
 ɣrˈɑu̯tɑ > ɣrˈɑu̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-ɣrˈɑu̯t > ɣrˈoːt	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-ɣrˈoːt > ɣrˈoːs̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+ɣrˈɑu̯t > ɣrˈɑu̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+ɣrˈɑu̯s̻s̻ > ɣrˈoːs̻s̻	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 ɣrˈoːs̻s̻ > ɡrˈoːs̻s̻	/β, ɣ/ > /b, ɡ/ in all positions
 STAGE 3: MIDDLE HIGH GERMAN
 ɡrˈoːs̻s̻ > ɡrˈoːss	/s̻/ merged with /s/
@@ -2711,8 +2706,8 @@ xˈɑi̯tɑz > xˈɑi̯tɑ	Loss of word final /-z/ suffix
 xˈɑi̯tɑ > xˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑi̯t > hˈɑi̯t	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD HIGH GERMAN
-hˈɑi̯t > hˈei̯t	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-hˈei̯t > hˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+hˈɑi̯t > hˈɑi̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+hˈɑi̯s̻s̻ > hˈei̯s̻s̻	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
 hˈei̯s̻s̻ > hˈei̯ss	/s̻/ merged with /s/
 STAGE 4: EARLY NEW HIGH GERMAN
@@ -2881,8 +2876,8 @@ xlˈɑu̯pɑn > hlˈɑu̯pɑn	/x/ > /h/ except before obstruents or word-finally
 hlˈɑu̯pɑn > l̥ˈɑu̯pɑn	/hr, hl, hn/ > voiceless /r̥, l̥, n̥/
 l̥ˈɑu̯pɑn > lˈɑu̯pɑn	Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents
 STAGE 2: OLD HIGH GERMAN
-lˈɑu̯pɑn > lˈou̯pɑn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-lˈou̯pɑn > lˈou̯ffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+lˈɑu̯pɑn > lˈɑu̯ffɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+lˈɑu̯ffɑn > lˈou̯ffɑn	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: MIDDLE HIGH GERMAN
 lˈou̯ffɑn > lˈou̯ffən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
@@ -3559,8 +3554,8 @@ skˈeu̯tɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-skˈeu̯tɑn > skˈio̯tɑn	/eu̯~ew/ > /io̯/ when not umlauted
-skˈio̯tɑn > skˈio̯s̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+skˈeu̯tɑn > skˈeu̯s̻s̻ɑn	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+skˈeu̯s̻s̻ɑn > skˈio̯s̻s̻ɑn	/eu̯~ew/ > /io̯/ when not umlauted
 skˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ɑn	/sk/ > /ʃʃ/
 STAGE 3: MIDDLE HIGH GERMAN
 ʃˈio̯s̻s̻ɑn > ʃˈio̯s̻s̻ən	Unstressed vowels reduce to schwa
@@ -3696,8 +3691,8 @@ STAGE 1: WEST GERMANIC
 swˈɑi̯tɑz > swˈɑi̯tɑ	Loss of word final /-(i)z/ suffix
 swˈɑi̯tɑ > swˈɑi̯t	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-swˈɑi̯t > swˈei̯t	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-swˈei̯t > swˈei̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+swˈɑi̯t > swˈɑi̯s̻s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+swˈɑi̯s̻s̻ > swˈei̯s̻s̻	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 swˈei̯s̻s̻ > ʃwˈei̯s̻s̻	/s/ > /ʃ/ before another consonant in syllable onset
 STAGE 3: MIDDLE HIGH GERMAN
 ʃwˈei̯s̻s̻ > ʃwˈei̯ss	/s̻/ merged with /s/
@@ -3769,8 +3764,8 @@ swˈɔːtu > swˈɔːtiː	Adjectival /u/ suffix > /iː/
 STAGE 2: OLD HIGH GERMAN
 swˈɔːtiː > swˈuo̯tiː	Stressed /ɔː/ > /uo̯/
 swˈuo̯tiː > sˈuo̯tiː	/w/ lost before rounded vowels
-sˈuo̯tiː > sˈyə̯tiː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-sˈyə̯tiː > sˈyə̯s̻s̻iː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈuo̯tiː > sˈuo̯s̻s̻iː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈuo̯s̻s̻iː > sˈyə̯s̻s̻iː	High German umlaut: /ɑ, o, u, uo̯, ɑu̯/ > /ɛ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 3: MIDDLE HIGH GERMAN
 sˈyə̯s̻s̻iː > sˈyə̯s̻s̻ə	Unstressed vowels reduce to schwa
 sˈyə̯s̻s̻ə > sˈyə̯ssə	/s̻/ merged with /s/
@@ -3791,8 +3786,8 @@ STAGE 1: WEST GERMANIC
 tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 tˈɑi̯kn > tˈɑi̯kan	/a/ inserted to break up illegal clusters
-tˈɑi̯kan > tˈei̯kan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-tˈei̯kan > tˈei̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈɑi̯kan > tˈɑi̯xxan	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+tˈɑi̯xxan > tˈei̯xxan	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 tˈei̯xxan > ʦˈei̯xxan	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 STAGE 3: MIDDLE HIGH GERMAN
 ʦˈei̯xxan > ʦˈei̯xxən	Unstressed vowels reduce to schwa
@@ -3904,9 +3899,9 @@ STAGE 1: WEST GERMANIC
 wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
 wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
-wˈɑi̯kʷ > wˈei̯kʷ	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
-wˈei̯kʷ > wˈei̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
-wˈei̯k > wˈei̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+wˈɑi̯kʷ > wˈɑi̯k	/kʷ, ɡʷ/ merged with /k, ɡ/
+wˈɑi̯k > wˈɑi̯xx	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+wˈɑi̯xx > wˈei̯xx	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
 STAGE 3: EARLY NEW HIGH GERMAN
 wˈei̯xx > wˈei̯x	Loss of gemination
 wˈei̯x > ʋˈei̯x	/w/ > /ʋ/

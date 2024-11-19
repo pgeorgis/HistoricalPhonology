@@ -383,9 +383,6 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     word.set_stage('Continental Scandinavian')
 
-    # /w/ (from /hw/) merged with /v/
-    word.sub('w', 'v', description='/w/ merged with /v/')
-
     # /θ/ > /ð/ in pronouns only
     if 'PRON' in word.pos:
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
@@ -395,6 +392,9 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
 def toDanish(word, pos='', regions=[], **kwargs):
     old_danish = "Old Danish"
     word.set_stage(old_danish) # ~ c. 1000
+
+    # /w/ (from /hw/) merged with /v/
+    word.sub('w', 'v', description='/w/ merged with /v/')
 
     # Word final /eː/ diphthongizes to /eːi̯/ (allows for stød in <træ>, <knæ>)
     # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
@@ -617,6 +617,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
 def toSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525
 
+    # /w/ (from /hw/) merged with /v/
+    word.sub('w', 'v', description='/w/ merged with /v/')
+
     # Short /ɔ/ merged with /o/ (needed for <jord>)
     word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/', uncertain=True)
 
@@ -722,9 +725,50 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 
     return word
 
+def toElfdalian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Elfdalian')
+    word.sub('θ', 't')
+    
+    # /kj/ > /ʨ/
+    word.sub('kj', 'ʨ')
+    
+    # /h/ is elided
+    word.sub('h', '', description='/h/ is elided')
+    
+    # /iː/ > /ɑːi̯/
+    word.sub('iː', 'ɑːi̯')
+    # /uː/ > /ɑːu̯/
+    word.sub('uː', 'ɑːu̯')
+    # /oː/ > /ʉːə̯/
+    word.sub('oː', 'ʉːə̯')
+    # /eː/ > /iːe̯/
+    word.sub('eː', 'iːe̯')
+    # /ø/ > /œ/
+    word.sub('ø', 'œ')
+    # /u/ > /ʉ/
+    word.sub('u(?![ː̯])', 'ʉ', description='/u/ > /ʉ/')
+    
+    # /ɑl/ > /ɔː/
+    word.sub('ɑl', 'ɔː')
+    # /nð/ > /nn/
+    word.sub('nð', 'nn')
+    
+    # /sl/ > /l̥/
+    word.sub('sl', 'l̥')
+    
+    # /l/ > /ɽ/
+    word.sub('(?<!l)l(?![l̥])', 'ɽ', description='/l/ > /ɽ/')
+
+    # Short /i/ > /ɪ/
+    word.sub(rf'i(?![ː̯]|.̯)', 'ɪ', description='Short /i/ > /ɪ/')
+    
+    return word
 
 def toOldNorwegian(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Norwegian')
+
+    # /w/ (from /hw/) merged with /v/
+    word.sub('w', 'v', description='/w/ merged with /v/')
 
     # Loss of inflectional /ʀ/
     word.if_inhistory(
@@ -1079,7 +1123,7 @@ OldEastNorse = Lect(
 Elfdalian = Lect(
     name = "Swedish",
     ancestor = OldEastNorse,
-    innovations = [toContinentalScandinavian]
+    innovations = [toContinentalScandinavian, toElfdalian]
 )
 
 Swedish = Lect(

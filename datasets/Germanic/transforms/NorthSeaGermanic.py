@@ -446,6 +446,13 @@ def toNorthFrisian(word, pos='', regions=[], **kwargs):
 
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
+    
+    # Initial /kʷ/ > /kw/, else > /k/
+    word.multisub(
+        patterns=['^kʷ', 'kʷ'],
+        repls=['kw', 'k'],
+        description='Initial /kʷ/ > /kw/, else > /k/'
+    )
 
     word.modify_rule(
         id='Germanic umlaut',
@@ -466,6 +473,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         add_repls=['iy̯', 'iːy̯', 'i'],
         immediate=True
     )
+    
+    # /iu̯/ > /iy̯/
+    word.sub('iu̯', 'iy̯')
 
     # Final short /ɔ/ becomes /u/
     word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
@@ -473,6 +483,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
     # /ɔː/ > /oː/
     word.sub('ɔː', 'oː')
+
+    # Long vowels are shortened in unstressed syllables
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
     word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ',
@@ -493,17 +506,17 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /ʝʝ/ > /ʤʤ/
     if 'Anglia' not in regions:
         word.multisub(
-            patterns=['ʝʝ', 'ʤʤ$'],
+            patterns=['ʝʝ', 'ʤʤ[æei]?$'],
             repls=['ʤʤ', 'ʤ'],
             description=' /ʝʝ/ > /ʤ(ʤ)/')
     else:
-        word.sub('ʝʝ$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
+        word.sub('ʝʝ[æei]?$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
 
     # Denasalization of vowels
     word.sub('̃', '', description='Vowel denasalization')
 
-    # "Breaking" (diphthongization) of (stressed?) front vowels before /r, l, x, w/
-    word.sub(r'(ˈ[æeɛiɪyʏ]ː?)(?=[rlxw])', r'\1u̯', description='"Breaking" (diphthongization) of front vowels before /r, l, x, w/')
+    # "Breaking" (diphthongization) of (stressed?) front (unrounded) vowels before /r, l, x, w/
+    word.sub(r'(ˈ[æeɛiɪ]ː?)(?=[rlxw])', r'\1u̯', description='"Breaking" (diphthongization) of front vowels before /r, l, x, w/')
 
     # Diphthong height harmonization
     word.multisub(
@@ -513,7 +526,13 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     )
 
     # /sk, sʧ(i)/ > /ʃ/
-    word.sub(rf's[kʧ](i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk, sʧ(i)/ > /ʃ/')
+    word.multisub(
+        patterns=[rf'^s[kʧ](i(ˈ?[{vowels}]|$))?', # word initial
+                  rf's[kʧ]i?$', # word final
+                  rf's[kʧ](iˈ?[{vowels}])?'], # word medial
+        repls=['ʃ', 'ʃ', 'ʃʃ'],
+        description='/sk, sʧ(i)/ > /ʃ(ʃ)/'
+    )
 
     # /lθ/ > /ld/
     word.sub('lθ', 'ld')
@@ -538,8 +557,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
              use_context=True,
              description='Stressed diphthongs lengthen in open syllables or when followed by a single consonant')
 
-    # /h/ lost in syllable coda
-    word.sub_syl('h$', '', syl_type='CLOSED', description='/h/ lost in syllable coda')
+    # Clusters /rs, rn/ > /rr/
+    word.sub(rf'r[sn](?!$|[^ˈ{vowels}])', 'rr', description='Intervocalic clusters /rs, rn/ > /rr/')
 
     # Late Old English
     word.set_stage('Late Old English')
@@ -560,8 +579,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
     word.multisub(
-        patterns=[r'(?<!ˈ)[æeɛi](?!̯)',
-                  r'(?<!ˈ)[ɑo](?!̯)'
+        patterns=[r'(?<!ˈ)[æeɛi]ː?(?!̯)',
+                  r'(?<!ˈ)[ɑo]ː?(?!̯)'
                   ],
         repls=[r'e', r'ɑ'],
         description='Unstressed vowel reduction'
@@ -577,6 +596,19 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # /hw/ > /ʍ/
     word.sub('hw', 'ʍ')
+    
+    # Intervocalic and intertonic /h/ lost
+    word.multisub(
+        patterns=[rf'([{vowels}]ː?)h(?=[{vowels}])'],
+        repls=[r'\1'],
+        description='Intervocalic /h/ lost'
+    )
+    # Hiatus resolution
+    word.multisub(
+        patterns=['eu', rf'([{vowels}]ː?)([{vowels}])(?!̯)'],
+        repls=['iːy̯', r'\1'],
+        description='Hiatus resolution'
+    )
 
     return word
 

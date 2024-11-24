@@ -59,7 +59,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # /ɔ̃/ suffix > /ɑ/
-    word.sub(f'((?<=w)j)?ɔ̃$', 'ɑ', description='/(j)ɔ̃, ɔ/ suffix > /ɑ/', uncertain=True)
+    word.sub(f'((?<=w)j)?ɔ̃$', 'ɑː', description='/(j)ɔ̃, ɔ/ suffix > /ɑː/', uncertain=True)
 
     # Adjectival /u/ suffix > /iː/
     if word.pos == 'ADJ':

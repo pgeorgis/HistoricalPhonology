@@ -305,11 +305,13 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # Anglo-Frisian "brightening" of /ɑ/ > /æ/
     # unless followed by a geminate, by a back vowel in the next syllable, or a nasal
-    word.multisub(
-        patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])', r'ɑː(?!w|.̯)'],
-        repls=['æ', 'æː'],
-        exception=[rf'æ([{consonants}])\1'],
-        description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
+    # NB: needs to apply at least twice (for "ash")
+    for i in range(2):
+        word.multisub(
+            patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])', r'ɑː(?!w|.̯)'],
+            repls=['æ', 'æː'],
+            exception=[rf'æ([{consonants}])\1'],
+            description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
 
     # /ɑ̃ː, ɑːN/ merged with /õː, oːN/
     word.multisub(

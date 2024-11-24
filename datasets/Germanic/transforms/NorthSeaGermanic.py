@@ -544,6 +544,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # Late Old English
     word.set_stage('Late Old English')
 
+    # /øy̯/ unrounds to /iy̯/
+    word.sub(r'ˈø(ː)?y̯', r'ˈi\1y̯', description='Stressed /ø(ː)y̯/ unrounds to /i(ː)y̯/')
     # /ø/ unrounds to /e/
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/')
 
@@ -604,9 +606,9 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     # Diphthong smoothing
     word.multisub(
-        patterns=[r'(æː?)ɑ̯', r'e(ː)?o̯'],
-        repls=[r'\1', r'ø\1'],
-        description='Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯/ > /æ(ː), ø(ː)/'
+        patterns=[r'(æː?)ɑ̯', r'e(ː)?o̯', r'i(ː)?y̯'],
+        repls=[r'\1', r'ø\1', r'e\1'],
+        description='Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/'
     )
 
     # Middle English stressed vowel changes

@@ -567,6 +567,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # /øy̯/ unrounds to /iy̯/
     word.sub(r'ˈø(ː)?y̯', r'ˈi\1y̯', description='Stressed /ø(ː)y̯/ unrounds to /i(ː)y̯/')
+    # /iy̯/ simplifies to /yː/ before /j/
+    word.sub('iː?y̯(?=[jʝ])', 'yː', description='/iy̯/ simplifies to /yː/ before /j/')
     # /ø/ unrounds to /e/
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/')
 
@@ -724,7 +726,7 @@ def toModernEnglish(word, pos='', regions=[], **kwargs):
 
     # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
     word.multisub(
-        patterns=['əɪ̯', 'ɛː(?!.̯)', 'əu̯', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eː(?!.̯)'],
+        patterns=['əɪ̯j?', 'ɛːj?(?!.̯)', 'əu̯w?', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eːj?(?!.̯)'],
         repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
         description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
     )

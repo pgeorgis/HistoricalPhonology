@@ -562,6 +562,9 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # Clusters /rs, rn/ > /rr/
     word.sub(rf'r[sn](?!$|[^ˈ{vowels}])', 'rr', description='Intervocalic clusters /rs, rn/ > /rr/')
 
+    # /md/ > /nd/
+    word.sub('md', 'nd')
+
     # Late Old English
     word.set_stage('Late Old English')
 
@@ -578,7 +581,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
 
     # /ɣ/ > /ɡ/ in all positions, ~10th century
-    word.sub('ɣ(?!̥)', 'ɡ', description='/ɣ/ > /ɡ/ in all positions')
+    # [ɣ] remains as an allophone of /ɡ/ intervocalically
+    word.sub(f'([{vowels}][ː̯]*)?ɣ(?![{vowels}̥])', r'\1ɡ', description='/ɣ/ > /ɡ/ except intervocalically')
 
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
@@ -609,8 +613,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     )
     # Hiatus resolution
     word.multisub(
-        patterns=['eu', rf'([{vowels}]ː?)([{vowels}])(?!̯)'],
-        repls=['iːy̯', r'\1'],
+        patterns=['eu', '[ɑæ]ː?ɑ(?!̯)', rf'([{vowels}]ː?)([{vowels}])(?!̯)'],
+        repls=['iːy̯', 'æːɑ̯', r'\1'],
         description='Hiatus resolution'
     )
 
@@ -784,6 +788,9 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
 
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
+    
+    # /əɹ/ > /ɚ/
+    word.sub('əɹ', 'ɚ')
 
     # /l/ darkens to /ɫ/ except word-initially and in pre-tonic position
     word.sub('(?<!^)l(?!ˈ)', 'ɫ', description='/l/ darkens to /ɫ/ except word-initially and in pre-tonic position')
@@ -792,6 +799,20 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
 
     word.sub('ʌɪ̯', 'aɪ̯')
+    
+    # /æ/ tenses to /ɛə̯/ before tautosyllabic /m, n/, to /eɪ̯/ before /ŋ/
+    word.multisub(
+        patterns=['æ(?=[nm])', 'æ(?=ŋ)'],
+        repls=['ɛə̯', 'eɪ̯'],
+        syl_type='CLOSED',
+        description='/æ/ raises to /ɛə̯~eɪ̯/ before tautosyllabic nasals'
+    )
+    
+    # "Canadian" raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants
+    # In Canada, /aʊ̯/ > /ʌʊ̯/ before voiceless consonants
+    word.sub('aɪ̯(?=[pfθtsʃkhʔ])', 'ʌɪ̯', description='Canadian raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants')
+    if "Canada" in regions:
+        word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
 
     # /t/ glottalization in syllable coda
     word.sub_syl(f'(?<![{obstruents}])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')

@@ -9,11 +9,8 @@ from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
-def toOldDutch(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old Dutch')
-
-    # /hw/ > /w/
-    word.sub('hw', 'w')
+def toLowFranconian(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Low Franconian')
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
@@ -28,6 +25,84 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
              exception=[f'[{consonants}]{3,}'],
              description='Elision of intertonic unstressed vowels')
 
+    # /hw/ > /w/
+    word.sub('hw', 'w')
+    # /kʷ/ > /kw/ initially, > /k/ elsewhere
+    word.multisub(
+        patterns=['^kʷ', 'kʷ'],
+        repls=['kw', 'k'],
+        description='/kʷ/ > /kw/ initially, > /k/ elsewhere'
+    )
+
+    # /w/ lost between a consonant and a rounded vowel
+    word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
+
+    return word
+
+def toLimburgish(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old East Low Franconian')
+    
+    # /ɑi̯/ > /ɛː/
+    word.sub('ɑi̯', 'ɛː')
+    
+    # /ɑu̯/ > /ou̯/
+    word.sub('ɑu̯', 'ou̯')
+    
+    # /eu̯/ > /eː/
+    word.sub('eu̯', 'eː')
+    
+    # /ɑː/ > /ɒː/
+    word.sub('ɑː', 'ɒː')
+
+    # Dental fricatives /θ, ð/ merged with /d/
+    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
+    
+    # /sk/ > /ʃ/ [uncertain when]
+    word.sub('sk', 'ʃ', uncertain=True)
+
+    # Final obstruent devoicing
+    devoice_map = defaultdict(lambda x: x+'̥')
+    devoice_map['ɡ'] = 'ɡ̊'
+    devoice_map['ɣ'] = 'ɣ̊'
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'],
+        devoice_dict=devoice_map,
+        description='Final obstruent devoicing')
+
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
+    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+
+    word.set_stage('Limburgish')
+
+    # /ɔː/ > /u̯o/ ? > /ʊː/
+    word.sub('ɔː', 'ʊː', description='/ɔː/ > /ʊː/')
+
+    # /ou̯/ > /ɔː/ before labials
+    word.sub('ou̯(?=[mbpβvf])', 'ɔː', description='/ou̯/ > /ɔː/ before labials')
+    # /ou̯/ > /u/ (any in-between steps?)
+    word.sub('ou̯', 'u', uncertain=True)
+
+    # /w/ > /β/
+    word.sub('w', 'β')
+
+    # Unstressed vowels reduce to /ə/
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
+        repls=[r'ə', 'ə'],
+        description='Unstressed vowels reduce to /ə/')
+    
+    # /r/ > /ʀ/
+    word.sub('r', 'ʀ')
+    
+    # Final /ən/ > /ə/
+    word.sub('ən$', 'ə', description='Final /ən/ > /ə/')
+
+    return word
+
+def toOldDutch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Old Dutch')
+
     # Old Dutch umlaut: /ɑ/ > [ɛ] when /j/ follows in the next syllable
     word.set_rule(
         patterns=[rf'ɑ(?=ː?[{consonants}]*j)',
@@ -36,9 +111,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         id='Old Dutch umlaut',
         description='Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable'
     )
-
-    # /w/ lost between a consonant and a rounded vowel
-    word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
     # /β/ > /v/
     word.sub('β', 'v')
@@ -55,11 +127,24 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /iu̯/ > /yː/
     word.sub('iu̯', 'yː')
 
-    # Long vowels /iː, yː, ɔː/ diphthongize to /ɛi̯, œy̯, u̯o/
+    # Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
     word.multisub(
-        patterns=['ˈiː', 'ˈyː', 'ˈɔː', 'ˈeː'],
-        repls=['ˈɛi̯', 'ˈœy̯', 'ˈuo̯', 'ˈiə̯'],
-        description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, uo̯, iə̯/'
+        patterns=['ˈɔː', 'ˈeː'],
+        repls=['ˈuo̯', 'ˈiə̯'],
+        description='Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/'
+    )
+
+    return word
+
+def toMiddleDutch(word, pos='', regions=[], **kwargs):
+    # MIDDLE DUTCH (c. 1150-1500 CE)
+    word.set_stage('Middle Dutch')
+
+    # Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/
+    word.multisub(
+        patterns=['ˈiː', 'ˈyː'],
+        repls=['ˈɛi̯', 'ˈœy̯'],
+        description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/'
     )
 
     # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
@@ -119,9 +204,6 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         devoice_dict=devoice_map,
         description='Final obstruent devoicing')
 
-    # MIDDLE DUTCH (c. 1150-1500 CE)
-    word.set_stage('Middle Dutch')
-
     # /w, v/ merged to /ʋ/ except in long diphthongs <eeuw>, <ieuw>
     word.sub('(?<!ː)[vw](?!̥)', 'ʋ', description='/w, v/ merged to /ʋ/')
 
@@ -180,7 +262,7 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
         repls=['eː', 'øː'],
         description='Lengthened /ɪː, ʏː/ lowered to /eː, øː/')
 
-    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Low German)
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Final /ə/ is dropped
@@ -317,46 +399,53 @@ def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default e
 
     return word
 
-def toLimburgish(word, pos='', regions=[], **kwargs):
-    word.set_stage('Limburgish')
-
-    return word
+ProtoLowFranconian = Lect(
+    name = "Proto-Low Franconian",
+    ancestor= ProtoWestGermanic,
+    innovations = [toLowFranconian]
+)
 
 OldDutch = Lect(
     name = "Old Dutch",
-    ancestor = ProtoWestGermanic,
+    ancestor = ProtoLowFranconian,
     innovations = [toOldDutch]
+)
+
+MiddleDutch = Lect(
+    name = "Middle Dutch",
+    ancestor = OldDutch,
+    innovations = [toMiddleDutch]
 )
 
 Dutch = Lect(
     name = "Dutch",
-    ancestor = OldDutch,
+    ancestor = MiddleDutch,
     innovations = [toModernDutch]
 )
 
 Afrikaans = Lect(
     name = "Afrikaans",
-    ancestor = OldDutch,
+    ancestor = MiddleDutch,
     innovations = [toAfrikaans]
 )
 
 Flanders = Region(name='Flanders')
 WestFlemish = Lect(
     name = "WestFlemish",
-    ancestor = OldDutch,
+    ancestor = MiddleDutch,
     innovations = [toWestFlemish],
     regions = [Flanders]
 )
 
 Zeelandic = Lect(
     name = "Zeelandic",
-    ancestor = OldDutch,
+    ancestor = MiddleDutch,
     innovations = [toZeelandic],
     regions = []
 )
 
 Limburgish = Lect(
     name = "Limburgish",
-    ancestor = ProtoWestGermanic,
+    ancestor = ProtoLowFranconian,
     innovations = [toLimburgish]
 )

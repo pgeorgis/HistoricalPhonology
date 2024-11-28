@@ -37,6 +37,9 @@ def toLowFranconian(word, pos='', regions=[], **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
+    # Unstressed long vowels shortened
+    word.sub(rf'(?<!ˈ)([{vowels}])ː', r'\1', description='Unstressed long vowels shortened')
+
     return word
 
 def toLimburgish(word, pos='', regions=[], **kwargs):
@@ -265,13 +268,19 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
+    # /sk/ > /sx/
+    word.sub('sk', 'sx')    
+
+    return word
+
+def toModernDutch(word, pos='', regions=[], **kwargs):
+    word.set_stage('Early Modern Dutch')
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
 
     # /ŋɡ/ simplifies to /ŋ/
     word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
-    word.set_stage('Early Modern Dutch')
 
     if 'Flanders' not in regions:
         word.sub('iə̯', 'iː')
@@ -279,12 +288,9 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
-    # /sk/ > /sx/
-    word.sub('sk', 'sx')
+    if 'South Africa' in regions:
+        return word
 
-    return word
-
-def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Dutch')
 
     # Word-final /sx/ simplified to /s/
@@ -399,6 +405,8 @@ def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default e
 
     return word
 
+SouthAfrica = Region(name='South Africa')
+
 ProtoLowFranconian = Lect(
     name = "Proto-Low Franconian",
     ancestor= ProtoWestGermanic,
@@ -426,7 +434,8 @@ Dutch = Lect(
 Afrikaans = Lect(
     name = "Afrikaans",
     ancestor = MiddleDutch,
-    innovations = [toAfrikaans]
+    innovations = [toModernDutch, toAfrikaans],
+    regions = [SouthAfrica]
 )
 
 Flanders = Region(name='Flanders')

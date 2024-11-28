@@ -8,7 +8,7 @@ from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, 
 from transforms.NorthSeaGermanic import (OldEnglish, BritishEnglish, AmericanEnglish, Scots, 
                                          WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
                                          EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
-from transforms.LowFranconian import Dutch, Afrikaans, Zeelandic, WestFlemish, Limburgish 
+from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish 
 from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
                                    Bavarian, UpperFranconian, StandardGerman, 
                                    Yiddish, Wymysorys, 
@@ -39,6 +39,8 @@ lang_functions = {
     'Eastphalian':Eastphalian, # Raum Hannover
     'Northern Low Saxon':NorthernLowSaxon, # Schleswigian (Schleswigsch)
     'Mecklenburgisch-Vorpommersch':EastLowGerman,
+    'Old Dutch':OldDutch,
+    'Middle Dutch':MiddleDutch,
     'Dutch':Dutch,
     'Afrikaans':Afrikaans,
     'Zeelandic':Zeelandic,

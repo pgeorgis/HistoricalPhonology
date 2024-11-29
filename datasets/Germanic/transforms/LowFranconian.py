@@ -275,6 +275,15 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Early Modern Dutch')
+    
+    # /x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing
+    word.add_irregularity(
+        etymons=['xˈɑu̯xɑz'],
+        patterns=['x$'],
+        repls=['ɣ̊'],
+        description='/x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing'
+    )
+    
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
 

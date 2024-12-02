@@ -1,25 +1,10 @@
-Middle Dutch: 25.0% [1/4]
-Average 7.0 innovations
-Average similarity of predicted forms to etyma: 81.46%
+Middle Dutch: 62.5% [5/8]
+Average 5.6 innovations
+Average similarity of predicted forms to etyma: 91.25%
 
-Middle Dutch phones: 8 consonants, 5 vowels
-Consonants: b, h, l, m, p, s, v, x
-Vowels: ə, ˈaː, ˈoː, ˈuə̯, ˈɪ
-
-"flower": /blˈɔːmɔːː/ <blōmô>
-	>Middle Dutch: */bɫˈuːmə/ - /blˈuə̯mə/ <bloeme> [-0.38]
-blˈɔːmɔːː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-blˈɔːmɔːː > blˈɔːmɔː	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD LOW FRANCONIAN
-blˈɔːmɔː > blˈɔːmɔ	Unstressed long vowels shortened
-STAGE 3: OLD DUTCH
-blˈɔːmɔ > blˈuo̯mɔ	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
-STAGE 4: MIDDLE DUTCH
-blˈuo̯mɔ > blˈuːmɔ	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
-blˈuːmɔ > blˈuːmə	Unstressed vowels reduce to /ə/
-blˈuːmə > bɫˈuːmə	/l/ darkens to /ɫ/ everywhere
-bɫˈuːmə		Final form
+Middle Dutch phones: 13 consonants, 8 vowels
+Consonants: b, d̥, h, k, m, n, p, r, s, v, x, z, ɫ
+Vowels: ə, ˈaː, ˈoː, ˈuə̯, ˈyː, ˈɑː, ˈɔ, ˈɪ
 
 "high": /xˈɑu̯xɑz/ <hauhaz>
 	>Middle Dutch: */ɦˈoːx/ - /hˈoːx/ <hooch> [-0.2]
@@ -28,11 +13,25 @@ STAGE 1: WEST GERMANIC
 xˈɑu̯xɑz > xˈɑu̯xɑ	Loss of word final /-z/ suffix
 xˈɑu̯xɑ > xˈɑu̯x	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑu̯x > hˈɑu̯x	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE DUTCH
+STAGE 2: OLD DUTCH
 hˈɑu̯x > hˈou̯x	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-hˈou̯x > hˈoːx	Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
+hˈou̯x > hˈoːx	Monophthongization: /ei̯, ou̯/ > /eː, oː/
+STAGE 3: MIDDLE DUTCH
 hˈoːx > ɦˈoːx	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈoːx		Final form
+
+"dog": /xˈundɑz/ <hundaz>
+	>Middle Dutch: */ɦˈond̥/ - /hˈɔnd̥/ <hont> [-0.33]
+xˈundɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈundɑz > xˈundɑ	Loss of word final /-(i)z/ suffix
+xˈundɑ > xˈund	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈund > hˈund	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: MIDDLE DUTCH
+hˈund > hˈond	Short /u/ lowered to /o/
+hˈond > hˈond̥	Final obstruent devoicing
+hˈond̥ > ɦˈond̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ɦˈond̥		Final form
 
 "sheep": /skˈɛːpɑ̃/ <skēpą>
 	>Middle Dutch: */sxˈɑːp/ - /sxˈaːp/ <schâep> [-0.17]
@@ -44,6 +43,41 @@ skˈɑːpɑ̃ > skˈɑːp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: MIDDLE DUTCH
 skˈɑːp > sxˈɑːp	/sk/ > /sx/
 sxˈɑːp		Final form
+
+"cheese": /kˈɑːsiː/ <*kāsī>
+	>Middle Dutch: /kˈɑːzə/ <câse> (4 changes)
+kˈɑːsiː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+kˈɑːsiː > kˈɑːsi	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+kˈɑːsi > kˈɑːzi	Postvocalic /s/ is voiced to /z/
+STAGE 3: MIDDLE DUTCH
+kˈɑːzi > kˈɑːze	Unstressed short /i/ merged with /e/
+kˈɑːze > kˈɑːzə	Unstressed vowels reduce to /ə/
+kˈɑːzə		Final form
+
+"speech": /sprˈɑːku/ <*sprāku>
+	>Middle Dutch: /sprˈɑːkə/ <sprâke> (2 changes)
+sprˈɑːku		Etymon
+STAGE 1: MIDDLE DUTCH
+sprˈɑːku > sprˈɑːko	Short /u/ lowered to /o/
+sprˈɑːko > sprˈɑːkə	Unstressed vowels reduce to /ə/
+sprˈɑːkə		Final form
+
+"flower": /blˈɔːmɔːː/ <blōmô>
+	>Middle Dutch: /bɫˈuə̯mə/ <bloeme> (6 changes)
+blˈɔːmɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+blˈɔːmɔːː > blˈɔːmɔː	Long vowels are shortened in unstressed syllables
+STAGE 2: OLD LOW FRANCONIAN
+blˈɔːmɔː > blˈɔːmɔ	Unstressed long vowels shortened
+STAGE 3: OLD DUTCH
+blˈɔːmɔ > blˈuo̯mɔ	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
+STAGE 4: MIDDLE DUTCH
+blˈuo̯mɔ > blˈuə̯mɔ	/uo̯/ > /uə̯/
+blˈuə̯mɔ > blˈuə̯mə	Unstressed vowels reduce to /ə/
+blˈuə̯mə > bɫˈuə̯mə	/l/ darkens to /ɫ/ everywhere
+bɫˈuə̯mə		Final form
 
 "fish": /ɸˈiskɑz/ <fiskaz>
 	>Middle Dutch: /vˈɪsx/ <visch> (6 changes)
@@ -57,3 +91,16 @@ fˈisk > vˈisk	Voiceless fricatives become voiced syllable-initially: /f, θ, s
 vˈisk > vˈɪsk	Short /i, y/ lowered to /ɪ, ʏ/
 vˈɪsk > vˈɪsx	/sk/ > /sx/
 vˈɪsx		Final form
+
+"fire": /ɸˈɔːr/ <fōr>
+	>Middle Dutch: /vˈyːr/ <vuur> (5 changes)
+ɸˈɔːr		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈɔːr > fˈɔːr	/ɸ/ > /f/
+STAGE 2: OLD DUTCH
+fˈɔːr > fˈuo̯r	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
+fˈuo̯r > fˈuːr	/uo̯/ > /uː/ before /r/
+fˈuːr > fˈyːr	/uː/ > /yː/
+STAGE 3: MIDDLE DUTCH
+fˈyːr > vˈyːr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vˈyːr		Final form

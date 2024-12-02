@@ -124,18 +124,39 @@ def toOldDutch(word, pos='', regions=[], **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
-    # /uː/ > /yː/
-    word.sub('uː', 'yː')
-
-    # /iu̯/ > /yː/
-    word.sub('iu̯', 'yː')
-
     # Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
     word.multisub(
         patterns=['ˈɔː', 'ˈeː'],
         repls=['ˈuo̯', 'ˈiə̯'],
         description='Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/'
     )
+
+    # /ˈuo̯/ > /uː/ before /r/
+    word.sub('uo̯r', 'uːr', description='/uo̯/ > /uː/ before /r/')
+
+    # /uː/ > /yː/
+    word.sub('uː', 'yː')
+
+    # /iu̯/ > /yː/
+    word.sub('iu̯', 'yː')
+
+    # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+    word.multisub(
+        patterns=['ɑi̯', 'ɑu̯', 'eu̯'],
+        repls=['ei̯', 'ou̯', 'io̯'],
+        description='Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/'
+    )
+
+    # Monophthongization: /ei̯, ou̯/ > /eː, oː/
+    # Diphthong /ei̯/ remains and merges with /ɛi̯/ in certain cases (before velars + /l/?): <eik>, <eigen>, <heilig>
+    word.multisub(
+        patterns=['ei̯(?![kɡɣxɫl])', 'ou̯'],
+        repls=['eː', 'oː'],
+        description='Monophthongization: /ei̯, ou̯/ > /eː, oː/'
+    )
+
+    # /ei̯/ > /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
+    word.sub('ei̯', 'ɛi̯', description='/ei̯/ > /ɛi̯/ elsewhere')
 
     return word
 
@@ -145,31 +166,13 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
 
     # Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/
     word.multisub(
-        patterns=['ˈiː', 'ˈyː'],
+        patterns=['ˈiː(?!r)', 'ˈyː(?!r)'],
         repls=['ˈɛi̯', 'ˈœy̯'],
         description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/'
     )
 
-    # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-    word.multisub(
-        patterns=['ɑi̯', 'ɑu̯', 'eu̯'],
-        repls=['ei̯', 'ou̯', 'io̯'],
-        description='Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/'
-    )
-
-    # Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/
-    # Diphthong /ei̯/ remains and merges with /ɛi̯/ in certain cases (before velars + /l/?): <eik>, <eigen>, <heilig>
-    word.multisub(
-        patterns=['ei̯(?![kɡɣxɫl])', 'ou̯', 'uo̯'],
-        repls=['eː', 'oː', 'uː'],
-        description='Monophthongization: /ei̯, ou̯, uo̯/ > /eː, oː, uː/'
-    )
-
-    # /ei̯/ > /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
-    word.sub('ei̯', 'ɛi̯', description='/ei̯/ > /ɛi̯/ elsewhere')
-
-    # /uː/ > /yː/ before /r/
-    word.sub('uːr', 'yːr', description='/uː/ > /yː/ before /r/')
+    # /uo̯/ > /uə̯/
+    word.sub("uo̯", "uə̯", description="/uo̯/ > /uə̯/")
 
     # Intervocalic /h/ is deleted
     word.sub(fr'([{vowels}][ː̯̃]?)h(ˈ?[{vowels}])', r'\1\2', description='Intervocalic /h/ is deleted')
@@ -181,7 +184,7 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
     word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
 
     # Short /u/ lowered to /o/
-    word.sub('u(?![̯ː])', 'o', description='Short /u/ lowered to /o/')
+    word.sub('u(?!ː|.̯)', 'o', description='Short /u/ lowered to /o/')
 
     # Unstressed short /i/ merged with /e/
     word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
@@ -275,6 +278,9 @@ def toMiddleDutch(word, pos='', regions=[], **kwargs):
 
 def toModernDutch(word, pos='', regions=[], **kwargs):
     word.set_stage('Early Modern Dutch')
+    
+    # /uə̯/ > /uː/
+    word.sub('uə̯', 'uː')
     
     # /x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing
     word.add_irregularity(

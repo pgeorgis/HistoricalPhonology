@@ -222,7 +222,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub(r'(ˈ)?eu̯', r'j\1ɒu̯', description='Vowel breaking: /eu̯/ > /jɒu̯/')
 
     # Old West Norse
-    if 'West Scandinavia' in regions and "East Scandinavia" not in regions:
+    if word.in_region("West Scandinavia") and not word.in_region("East Scandinavia"):
         word.set_stage('Old West Norse')
         Norse_U_umlaut()
         # Vowel breaking
@@ -292,7 +292,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         id='sonorant devoicing',
         description='/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ > /r̥, l̥, n̥/')
 
-    if 'East Scandinavia' in regions:
+    if word.in_region("East Scandinavia"):
         # /ɑː/ > /ɔː/
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
 
@@ -337,7 +337,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
     word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
 
-    if 'West Scandinavia' in regions and 'East Scandinavia' not in regions:
+    if word.in_region("West Scandinavia") and not word.in_region("East Scandinavia"):
         # Palatalization of velars before front vowels in Old West Norse
         word.multisub(
             patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
@@ -432,7 +432,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # /v/ weakens to /ʋ/ in all positions
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
-    if "West Scandinavia" not in regions:
+    if not word.in_region("West Scandinavia"):
         # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
         word.multisub(
             patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
@@ -450,7 +450,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Dano-Norwegian
-    if "West Scandinavia" in regions:
+    if word.in_region("West Scandinavia"):
         word.set_stage("Dano-Norwegian")
 
         # Norwegian pronunciation reinstated
@@ -835,7 +835,7 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
     word.sub('r+', 'ɾ')
     word.sub('v', 'ʋ')
 
-    if "East Scandinavia" in regions:  # Bokmål / East Norwegian
+    if word.in_region("East Scandinavia"):  # Bokmål / East Norwegian
         # /r/ merges with following alveolar consonant as a retroflex (shared with Swedish)
         word.multisub(
             patterns=['[rɾ]d', '[rɾ]t', '[rɾ]s', '[rɾ]n'],
@@ -1096,7 +1096,6 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 # Define regions
 UpperGerman = Region(name='Upper German')
 CentralGerman = Region(name='Central German')
-NorthSea = Region(name='North Sea')
 EastScandinavia = Region(name='East Scandinavia')
 WestScandinavia = Region(name='West Scandinavia')
 

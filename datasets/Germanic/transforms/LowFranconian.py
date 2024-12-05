@@ -10,7 +10,7 @@ from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
 def toLowFranconian(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old Low Franconian')
+    word.set_stage('Old Low Franconian', add_regions=regions)
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
@@ -297,13 +297,13 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
     word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
 
-    if 'Flanders' not in regions:
+    if not word.in_region('Flanders'):
         word.sub('iə̯', 'iː')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
-    if 'South Africa' in regions:
+    if word.in_region('South Africa'):
         return word
 
     word.set_stage('Dutch')

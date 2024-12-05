@@ -108,6 +108,7 @@ class Reflex:
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
+        self.regions = set()
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:
@@ -134,9 +135,11 @@ class Reflex:
                     n_changes += 1
         return n_changes
 
-    def set_stage(self, stage):
+    def set_stage(self, stage, add_regions=None, remove_regions=None):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
+        if add_regions or remove_regions:
+            self.update_regions(add_regions, remove_regions)
 
     def count_syllables(self, **kwargs):
         self.syllables = syllabify(self.form, **kwargs)
@@ -147,7 +150,16 @@ class Reflex:
         new_form = func(form, **kwargs)
         self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
-    def sub(self, pattern, repl, description='', exception=None, resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
+    def sub(self,
+            pattern,
+            repl,
+            description='',
+            exception=None,
+            resolve_illegal_seqs=True,
+            apply_rules=True,
+            uncertain=False
+            ):
+
         form = self.forms[-1]
         matches = re.findall(pattern, form)
         new_form = re.sub(pattern, repl, form)
@@ -175,7 +187,17 @@ class Reflex:
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
 
-    def sub_syl(self, pattern, repl, syl_type='ALL', use_context=False, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
+    def sub_syl(self,
+                pattern,
+                repl,
+                syl_type='ALL',
+                use_context=False,
+                description='',
+                exception=None,
+                apply_rules=True,
+                uncertain=False,
+                **kwargs
+                ):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
         try:
@@ -505,3 +527,12 @@ class Reflex:
             if description not in used:
                 unused.append(description)
         return set(unused)
+    
+    def update_regions(self, add_regions=None, remove_regions=None):
+        if add_regions:
+            self.regions.update(add_regions)
+        if remove_regions:
+            self.regions = self.regions - set(remove_regions)
+
+    def in_region(self, *regions):
+        return any(region in set(regions) for region in self.regions)

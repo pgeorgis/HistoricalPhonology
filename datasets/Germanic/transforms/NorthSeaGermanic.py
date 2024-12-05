@@ -85,7 +85,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
 
     # /sk, sʧ(i)/ > /ʃ/
-    if 'Westphalia' in regions:
+    if word.in_region('Westphalia'):
         # Westphalia: syllable onset > /ʃ/, /ʃk/ elsewhere
         word.sub_syl(rf'^sk', 'ʃ', syl_type='ALL', description='/sk/ > /ʃ/ in syllable onset')
         word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
@@ -96,7 +96,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # East Frisian: /sk/ remains unchanged
     # /w/ after consonants remains unchanged
-    elif 'East Friesland' in regions:
+    elif word.in_region('East Friesland'):
         word.sub(rf'(?<![{consonants}])w', 'v', description='/w/ > /v/')
     
     else:
@@ -131,7 +131,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         description='Final sonorant after an obstruent becomes syllabic'
         )
 
-    if 'Schleswig' not in regions:# and 'Westphalia' not in regions:
+    if not word.in_region('Schleswig'): # 'Westphalia'
         word.set_rule(finalDevoicing,
                     phones=['b', 'd', 'ɡ'],
                     devoice_dict=devoice_map,
@@ -142,12 +142,12 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Modern Low German')
 
 
-    if 'Eastphalia' not in regions:
+    if not word.in_region('Eastphalia'):
         # Final /ə/ is dropped and blocks final devoicing from occurring, as if the /ə/ were still present
         # Lengthens preceding vowel
         word.end_rule('/z/ final devoicing')
         word.end_rule('final devoicing stage 1')
-        if 'Westphalia' in regions:
+        if word.in_region('Westphalia'):
             # Final /ə/ is dropped in nouns whose stem ends in a voiceless consonant
             if 'NOUN' in pos:
                 word.sub(rf'([{vowels}]ː?[bdɡvðzɣ])ə$', r'\1',
@@ -157,7 +157,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
                 # on non-nouns (adjectives, numerals) final /ə/ is dropped across the board (unsure)
                 word.sub('ə$', '', 'Final /ə/ is dropped', uncertain=True)
         else:
-            if 'Schleswig' not in regions: # Northern Low Saxon never had stage 2
+            if not word.in_region('Schleswig'): # Northern Low Saxon never had stage 2
                 word.end_rule('final devoicing stage 2')
             word.multisub( # 
                 patterns=[
@@ -184,12 +184,12 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(fr'ŋ[ɡk]̊?(?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
-    if 'Westphalia' not in regions and 'Eastphalia' not in regions and 'East Friesland' not in regions:
+    if not word.in_region('Westphalia', 'Eastphalia', 'East Friesland'):
         # Allophonic aspiration of voiceless stops before stressed syllables
         # No aspiration in Westphalian or Eastphalian or East Frisian
         word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
-    if 'Westphalia' not in regions and 'Eastphalia' not in regions:
+    if not word.in_region('Westphalia', 'Eastphalia'):
         # /s/ > /z/ in syllable onset unless followed by another consonant
         word.sub_syl(f'^s(?!{[consonants]})', 'z', syl_type='ALL', description='/s/ > /z/ in syllable onset')
 
@@ -200,7 +200,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(r'([iyɪʏeɛøœ][̯ː]?)ɣ̊?', r'\1ç', description='/ɣ/ palatalizes to /ç/ following front vowels')
 
     # Northern Low Saxon: voiceless consonants following stressed vowels become voiced (as in Danish)
-    if 'Schleswig' in regions:
+    if word.in_region('Schleswig'):
         word.multisub(
                 patterns=[
                         rf'([{vowels}]ː?([{vowels}]̯)?)p',
@@ -212,7 +212,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
             )
 
     # Westphalian
-    if 'Westphalia' in regions:
+    if word.in_region('Westphalia'):
         # /ɣ/ > /x/ in syllable onset
         word.sub_syl('^ɣ|ɣ̊', 'x', syl_type='ALL', description='Westphalia: /ɣ/ merged with /x/')
 
@@ -220,7 +220,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         word.sub('ɑː', 'ɔː')
 
     # Diphthongization of long mid vowels
-    elif 'East Friesland' in regions:
+    elif word.in_region('East Friesland'):
         # /øː/ > /œy̯/
         word.sub('øː', 'œy̯')
         
@@ -229,7 +229,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         word.sub('øː', 'ɔʏ̯')
 
     # Eastphalian
-    if 'Eastphalia' in regions:
+    if word.in_region('Eastphalia'):
         # /oː, eː/ > /eo̯, ɛɪ̯/
         word.multisub(
             patterns=['oː', 'eː'],
@@ -247,7 +247,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
             description='/oː, eː/ > /aʊ̯, aɪ̯/'
         )
 
-        if 'East Friesland' in regions:
+        if word.in_region('East Friesland'):
             # /ɑː/ > /ɒː/
             word.sub('ɑː', 'ɒː')
             # Final /iː/ > /eɪ̯/
@@ -261,10 +261,10 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
             word.sub_syl(f'^s(?={[consonants]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
 
     # East Low German: /aɪ̯/ > /ae̯/
-    if 'NortheastGermany' in regions:
+    if word.in_region('NortheastGermany'):
         word.sub('aɪ̯', 'ae̯')
     # East Frisian: /aɪ̯/ > /æɪ̯/
-    elif 'East Friesland' in regions:
+    elif word.in_region('East Friesland'):
         word.sub('aɪ̯', 'æɪ̯')
 
     # Short vowels lower/laxen
@@ -282,7 +282,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     )
 
     # Postvocalic /r/ is vocalized to /ɐ̯/ (/æ/ in East Low German)
-    if 'NortheastGermany' in regions:
+    if word.in_region('NortheastGermany'):
         target = 'æ'
     else:
         target = 'ɐ'
@@ -395,7 +395,7 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     
     word.set_stage('Modern Frisian')
     
-    if 'West Friesland' not in regions:
+    if not word.in_region('West Friesland'):
     # East + North Frisian
         word.sub('ɑː', 'oː')
         word.sub('eu̯', 'iː')
@@ -506,7 +506,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     )
 
     # /ʝʝ/ > /ʤʤ/
-    if 'Anglia' not in regions:
+    if not word.in_region('Anglia'):
         word.multisub(
             patterns=['ʝʝ', 'ʤʤ[æei]?$'],
             repls=['ʤʤ', 'ʤ'],
@@ -674,7 +674,7 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
-    if 'Scotland' not in regions:
+    if not word.in_region('Scotland'):
         word.sub(r'(?<!r)ː?[xçɣ]̥?', 'ː', description='Loss of velar fricative /ɣ~x~ç/ > ∅ with compensatory lengthening')
     else: # Scots / Scotland
         # /ç/ only lost word-finally
@@ -811,7 +811,7 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     # "Canadian" raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants
     # In Canada, /aʊ̯/ > /ʌʊ̯/ before voiceless consonants
     word.sub('aɪ̯(?=[pfθtsʃkhʔ])', 'ʌɪ̯', description='Canadian raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants')
-    if "Canada" in regions:
+    if word.in_region("Canada"):
         word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
 
     # /t/ glottalization in syllable coda

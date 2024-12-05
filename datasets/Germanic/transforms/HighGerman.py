@@ -17,7 +17,7 @@ def GermanRVocalization(word, target='ɐ'):
     return word
 
 def toHighGerman(word, pos='', regions=[], **kwargs):
-    word.set_stage('Old High German')
+    word.set_stage('Old High German', add_regions=regions)
 
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
@@ -109,20 +109,20 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # High German consonant shift: Phase 2 (by 8th century)
     # /p/ > /pf/ does not occur in Central German
-    if 'Central Germany' in regions:
+    if word.in_region('Central Germany'):
         word.multisub(
             patterns=['tt', '^t', '(?<=[lrmnŋ])t'],
             repls=['ʦ', 'ʦ', 'ʦ'],
             exception=['ʦr'],
             description='High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
         )
-        if 'East Central Germany' in regions:
+        if word.in_region('East Central Germany'):
             word.multisub(
                 patterns=[r'(^|[lrmnŋ])p', '(?<!p)p$'],
                 repls=[r'\1p͡f', 'p͡f'],
                 description='High German consonant shift: /p/ > /p͡f/ when word-initial or post-sonorant'
             )
-        elif 'South Rhine' in regions:
+        elif word.in_region('South Rhine'):
             word.multisub(
                 patterns=[r'([lrmnŋ])p', '(?<!p)p$'],
                 repls=[r'\1p͡f', 'p͡f'],
@@ -135,7 +135,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             exception=['(ʦ|p͡f)r'],
             description='(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant'
         )
-    if 'Switzerland' in regions:
+    if word.in_region('Switzerland'):
         word.multisub(
             patterns=['kk', '^k', '(?<=[lrmnŋ])k'],
             repls=['k͡x', 'k͡x', 'k͡x'],
@@ -143,31 +143,31 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         )
 
     # North Central German: geminate /ɣɣ/ > /ɡɡ/
-    if 'North Rhine' in regions:
+    if word.in_region('North Rhine'):
         word.sub('ɣɣ', 'ɡɡ', description='/ɣɣ/ > /ɡɡ/')
         word.sub('β', 'v')
-    if "South Rhine" in regions: # /β/ > /v/ medially
+    if word.in_region("South Rhine"): # /β/ > /v/ medially
         word.sub(rf'β(?=ˈ?[{vowels}])', 'v')
     # /β, ɣ/ > /b, ɡ/ in all positions
-    if 'North Rhine' not in regions:
+    if not word.in_region('North Rhine'):
         word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
     # /gg/ > /g/ in verbal infinitives by analogy with third person singular form
     # /liggen/ > /ligen/
-    if 'Switzerland' not in regions:
+    if not word.in_region('Switzerland'):
         if word.pos == 'VERB':
             word.sub('ɡɡ(?=.n$)', 'ɡ', description='/gg/ > /g/ in verbal infinitives by analogy with third person singular form')
 
     # High German consonant shift: Phase 3 (~8-9th century)
     # Not in Central German
-    if 'West Central Germany' not in regions:
+    if not word.in_region('West Central Germany'):
         word.multisub(
             patterns=[fr'([{vowels}])d+(?!d?l)', 'd(?!l)'], # blocked if followed by /l/
             repls=[r'\1tt', 't'],
             description='High German consonant shift: /d/ > /t(t)/'
         )
     # /b, ɡ/ > /p~b̥, k~ɡ̊/ occurs only in geminates except in Upper German
-    if 'Upper Germany' in regions:
+    if word.in_region('Upper Germany'):
         word.multisub(
             patterns=['b', 'ɡ'],
             repls=['b̥', 'ɡ̊'],
@@ -176,7 +176,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
         word.multisub(
             patterns=['bb', 'ɡɡ'],
             repls=['pp', 'kk'],
-            description='High German consonant shift: /b, ɡ/ > /p, k/')
+            description='High German consonant shift: /bb, ɡɡ/ > /pp, kk/')
 
 
     # /β/ > /b/ intervocalically and after /l/
@@ -190,7 +190,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
     )
 
     # /s/ > /ʃ/ before another consonant (not before another /s/)
-    if 'Central Germany' in regions or 'Upper Germany' in regions:
+    if word.in_region('Central Germany', 'Upper Germany'):
         word.sub_syl(rf's(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant')
     else: # Standard German: only in syllable onset
         word.sub_syl(rf'^s(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
@@ -221,7 +221,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('øy̯', 'øː', description='/øy̯/ > /øː/')
 
     # Unstressed vowels reduce to /ə/
-    if 'Central Germany' not in regions:
+    if not word.in_region('Central Germany'):
         word.multisub(
             patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+'],
             repls=[r'ə', 'ə'],
@@ -252,7 +252,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     devoice_map = defaultdict(lambda x: x+'̥')
     devoice_map['ɡ'] = 'ɡ̊'
     devoice_map['ɣ'] = 'ɣ̊'
-    if 'Upper Germany' not in regions:
+    if not word.in_region('Upper Germany'):
         word.set_rule(
             func=finalDevoicing,
             phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'],
@@ -295,7 +295,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # /i, e, ɛ/ round to /y, ø, œ/ when surrounded by labials within a syllable
     # (not /m/ seemingly, so far)
-    if 'Central Germany' not in regions:
+    if not word.in_region('Central Germany'):
         word.multisub(
             patterns=[
                 r'(?<=[pbfvw])(ˈ)?i(?=[lnm]?[pbfvw])',
@@ -311,7 +311,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # Exception: DE schlagen
     # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
-    if 'Central Germany' not in regions:
+    if not word.in_region('Central Germany'):
         word.add_irregularity(
             etymons=['slˈɑxɑnɑ̃'],
             patterns=['h'],
@@ -327,7 +327,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
-    if 'Central Germany' not in regions:
+    if not word.in_region('Central Germany'):
         word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
                 r'\1ː',
                 exception=[r'ː([ʦŋ]|.͡)'],
@@ -337,7 +337,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
 
 
     # Upper German
-    if 'Upper Germany' in regions:
+    if word.in_region('Upper Germany'):
         word.set_stage('Upper German')
 
         word.sub('w', 'ʋ')
@@ -379,12 +379,12 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
         description='/uo̯, io̯/ reduced to /uə̯, iə̯/'
     )
 
-    if 'Central Germany' in regions:
+    if word.in_region('Central Germany'):
         # /ei̯/ > /eː/
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
-    if "Upper Germany" not in regions and "South Rhine" not in regions:
+    if not word.in_region("Upper Germany", "South Rhine"):
         word.sub('r', 'ʀ')
     # /w/ > /ʋ/
     word.sub('w', 'ʋ')
@@ -857,7 +857,7 @@ def toRhineFranconian(word, pos='', regions=[], **kwargs):
     word.sub('ŋɡ̊?$', 'ŋ', description='Final /ŋɡ/ > /ŋ/')
     
     # Initial /k/ acquires aspiration
-    if 'Pennsylvania' not in regions:
+    if not word.in_region('Pennsylvania'):
         word.sub('^k(?!n)', 'kʰ', description='Initial /k/ acquires aspiration')
 
     # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
@@ -881,7 +881,7 @@ def toPfaelzisch(word, pos='', regions=[], **kwargs):
     
     word.sub('ɑː', 'ɔː')
 
-    if 'Pennsylvania' in regions:
+    if word.in_region('Pennsylvania'):
         word.set_stage('Pennsylvania German')
         # /aː/ merged with /ɑː/
         word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')

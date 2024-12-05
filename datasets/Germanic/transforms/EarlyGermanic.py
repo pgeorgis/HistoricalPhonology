@@ -8,11 +8,11 @@ from phonUtils.initPhoneData import nasals
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word = Reflex(word, pos=pos)
-    word.set_stage('Northwest Germanic')
+    word.set_stage('Northwest Germanic', add_regions=regions)
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     # West Germanic version
-    if 'East Scandinavia' not in regions and 'West Scandinavia' not in regions:
+    if not word.in_region('East Scandinavia', 'West Scandinavia'):
         word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
                 exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j'],
                 description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
@@ -87,7 +87,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /hr, hl, hn/ > voiceless /r̥, l̥, n̥/
     word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ > voiceless /r̥, l̥, n̥/')
     # Then merged with voiced sonorants except in the North Sea Germanic languages
-    if 'North Sea' not in regions:
+    if not word.in_region('North Sea'):
         word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
 
     # /z/ > /r/

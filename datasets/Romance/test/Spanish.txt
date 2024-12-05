@@ -1,6 +1,6 @@
-Spanish: 84.4% [266/315]
+Spanish: 84.0% [267/318]
 Average 5.2 innovations
-Average similarity of predicted forms to etyma: 95.26%
+Average similarity of predicted forms to etyma: 95.17%
 
 Spanish phones: 25 consonants, 10 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, w, x, ð, ŋ, ɟ͡ʝ, ɡ, ɣ, ɲ, ɾ, ʝ, ʧ, β, θ
@@ -312,6 +312,22 @@ hˈas̪o > hˈaθo	/s̪/ > /θ/
 hˈaθo > ˈaθo	/h/ > ∅
 ˈaθo		Final form
 
+"BEAUTIFUL (F)": /foːrmˈoːsãː/ <fōrmōsam>
+	>Spanish: */oɾmˈosa/ - /eɾmˈosa/ <hermosa> [-0.14]
+foːrmˈoːsãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+foːrmˈoːsãː > formˈosã	Loss of vowel length distinctions
+formˈosã > formˈosa	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+formˈosa > formˈoza	/s, sʲ/ > /z, zʲ/ intervocalically
+STAGE 3: OLD SPANISH
+formˈoza > hormˈoza	Initial /f/ > /h/ in polysyllabic words except before /r, w/
+STAGE 4: MODERN SPANISH
+hormˈoza > hormˈosa	Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
+hormˈosa > ormˈosa	/h/ > ∅
+ormˈosa > oɾmˈosa	/rr, r/ > /r, ɾ/
+oɾmˈosa		Final form
+
 "BEAUTIFUL (M)": /foːrmˈoːsʊ̃ː/ <fōrmōsum>
 	>Spanish: */oɾmˈoso/ - /eɾmˈoso/ <hermoso> [-0.14]
 foːrmˈoːsʊ̃ː		Etymon
@@ -460,6 +476,17 @@ lˈɔŋɡʊ > lˈɔŋɡo	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 STAGE 3: OLD SPANISH
 lˈɔŋɡo > lˈoŋɡo	Vowel raising before syllable-final nasal: /ɔ, ɛ/ > /o, e/
 lˈoŋɡo		Final form
+
+"LIGHT": /ɫˈuːmɛ̃ː/ <lūmen>
+	>Spanish: */lˈume/ - /lˈumbɾe/ <lumbre> [-0.29]
+ɫˈuːmɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːmɛ̃ː > ɫˈumɛ̃	Loss of vowel length distinctions
+ɫˈumɛ̃ > lˈumɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+lˈumɛ̃ > lˈumɛ	Loss of vowel nasalization
+STAGE 2: IBERO-ROMANCE
+lˈumɛ > lˈume	Unstressed /ɛ, ɔ/ > /e, o/
+lˈume		Final form
 
 "KILL": /maktˈaːrɛ/ <mactāre>
 	>Spanish: */maʧˈaɾ/ - /matˈaɾ/ <matar> [-0.17]
@@ -967,23 +994,26 @@ STAGE 3: MODERN SPANISH
 ɡrˈasa > ɡɾˈasa	/rr, r/ > /r, ɾ/
 ɡɾˈasa		Final form
 
-"ISLAND": /ˈisʊla/ <*isula>
-	>Spanish: /ˈisla/ <isla> (4 changes)
-ˈisʊla		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
+"ISLAND": /ˈisʊɫa/ <*isula>
+	>Spanish: /ˈisla/ <isla> (5 changes)
+ˈisʊɫa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈisʊɫa > ˈisʊla	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
 ˈisʊla > ˈizʊla	/s, sʲ/ > /z, zʲ/ intervocalically
-STAGE 2: WESTERN ROMANCE
+STAGE 3: WESTERN ROMANCE
 ˈizʊla > ˈizola	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 ˈizola > ˈizla	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: MODERN SPANISH
+STAGE 4: MODERN SPANISH
 ˈizla > ˈisla	Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
 ˈisla		Final form
 
-"HONEY": /mˈɛlɛ̃ː/ <*melem>
-	>Spanish: /mjˈel/ <miel> (5 changes)
-mˈɛlɛ̃ː		Etymon
+"HONEY": /mˈɛɫɛ̃ː/ <*melem>
+	>Spanish: /mjˈel/ <miel> (6 changes)
+mˈɛɫɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈɛlɛ̃ː > mˈɛlɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ː > mˈɛɫɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ > mˈɛlɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 mˈɛlɛ̃ > mˈɛlɛ	Loss of vowel nasalization
 STAGE 2: IBERO-ROMANCE
 mˈɛlɛ > mˈɛle	Unstressed /ɛ, ɔ/ > /e, o/
@@ -1207,12 +1237,13 @@ STAGE 3: IBERO-ROMANCE
 aʝˈudo > aʝˈuðo	Iberian second lenition: intervocalic /p, b, d, ɡ, β, ð, ɣ/ > /b, β, ð, ɣ, j~ø/
 aʝˈuðo		Final form
 
-"EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
-	>Spanish: /iɣwˈal/ <igual> (9 changes)
-ae̯kʷˈaːlɛ̃		Etymon
+"EQUAL": /ae̯kʷˈaːɫɛ̃/ <aequālem>
+	>Spanish: /iɣwˈal/ <igual> (10 changes)
+ae̯kʷˈaːɫɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-ɛːkʷˈaːlɛ̃ > ɛkʷˈalɛ̃	Loss of vowel length distinctions
+ae̯kʷˈaːɫɛ̃ > ɛːkʷˈaːɫɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+ɛːkʷˈaːɫɛ̃ > ɛkʷˈaɫɛ̃	Loss of vowel length distinctions
+ɛkʷˈaɫɛ̃ > ɛkʷˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 ɛkʷˈalɛ̃ > ɛkʷˈalɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -1244,11 +1275,12 @@ STAGE 5: OLD SPANISH
 estˈivo > estˈio	/v/ deleted between /i/ and unstressed vowel
 estˈio		Final form
 
-"BLOW-FIND": /afflˈaːrɛ/ <afflāre>
-	>Spanish: /aʝˈaɾ/ <hallar> (8 changes)
-afflˈaːrɛ		Etymon
+"BLOW-FIND": /affɫˈaːrɛ/ <afflāre>
+	>Spanish: /aʝˈaɾ/ <hallar> (9 changes)
+affɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-afflˈaːrɛ > afflˈarɛ	Loss of vowel length distinctions
+affɫˈaːrɛ > affɫˈarɛ	Loss of vowel length distinctions
+affɫˈarɛ > afflˈarɛ	Neutralization of /ɫ, lʲ/ > /l/
 STAGE 2: ITALO-WESTERN ROMANCE
 afflˈarɛ > affʎˈarɛ	/pl, fl/ > /pʎ, fʎ/
 STAGE 3: IBERO-ROMANCE
@@ -1471,6 +1503,21 @@ STAGE 6: MODERN SPANISH
 eskuʧˈar > eskuʧˈaɾ	/rr, r/ > /r, ɾ/
 eskuʧˈaɾ		Final form
 
+"BIRD": /ˈawɛ̃ː/ <avem>
+	>Spanish: /ˈaβe/ <ave> (7 changes)
+ˈawɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈawɛ̃ː > ˈaβɛ̃ː	Pre-vocalic /w/ > /β/
+ˈaβɛ̃ː > ˈaβɛ̃	Loss of vowel length distinctions
+ˈaβɛ̃ > ˈaβɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ˈaβɛ > ˈavɛ	/β/ > /v/
+STAGE 3: IBERO-ROMANCE
+ˈavɛ > ˈave	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: OLD SPANISH
+ˈave > ˈaβe	Betacism: merger of /v/ with /b~β/
+ˈaβe		Final form
+
 "GOOSE": /ˈawɪkãː/ <avicam>
 	>Spanish: /ˈoka/ <oca> (5 changes)
 ˈawɪkãː		Etymon
@@ -1522,10 +1569,11 @@ STAGE 4: MODERN SPANISH
 beβˈer > beβˈeɾ	/rr, r/ > /r, ɾ/
 beβˈeɾ		Final form
 
-"WHITE": /blˈaŋkʊ̃ː/ <blancum>
-	>Spanish: /blˈaŋko/ <blanco> (3 changes)
-blˈaŋkʊ̃ː		Etymon
+"WHITE": /bɫˈaŋkʊ̃ː/ <blancum>
+	>Spanish: /blˈaŋko/ <blanco> (4 changes)
+bɫˈaŋkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bɫˈaŋkʊ̃ː > blˈaŋkʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 blˈaŋkʊ > blˈaŋko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -1937,12 +1985,13 @@ STAGE 5: MODERN SPANISH
 ʎamˈaɾ > ɟ͡ʝamˈaɾ	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 ɟ͡ʝamˈaɾ		Final form
 
-"KEY": /klˈaːwɛ̃ː/ <clāvem>
-	>Spanish: /ɟ͡ʝˈaβe/ <llave> (10 changes)
-klˈaːwɛ̃ː		Etymon
+"KEY": /kɫˈaːwɛ̃ː/ <clāvem>
+	>Spanish: /ɟ͡ʝˈaβe/ <llave> (11 changes)
+kɫˈaːwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
-klˈaːβɛ̃ː > klˈaβɛ̃	Loss of vowel length distinctions
+kɫˈaːwɛ̃ː > kɫˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
+kɫˈaːβɛ̃ː > kɫˈaβɛ̃	Loss of vowel length distinctions
+kɫˈaβɛ̃ > klˈaβɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ > /kʎ, ɡʎ/
@@ -2905,10 +2954,11 @@ lˈejte > lˈetʲe	/jt/ > /tʲ/
 lˈetʲe > lˈeʧe	/tʲ/ > /ʧ/
 lˈeʧe		Final form
 
-"LAKE": /lˈakʊ̃ː/ <lacum>
-	>Spanish: /lˈaɣo/ <lago> (5 changes)
-lˈakʊ̃ː		Etymon
+"LAKE": /ɫˈakʊ̃ː/ <lacum>
+	>Spanish: /lˈaɣo/ <lago> (6 changes)
+ɫˈakʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈakʊ̃ː > lˈakʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈakʊ̃ː > lˈakʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈakʊ > lˈako	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -2942,11 +2992,12 @@ lˈejto > lˈetʲo	/jt/ > /tʲ/
 lˈetʲo > lˈeʧo	/tʲ/ > /ʧ/
 lˈeʧo		Final form
 
-"LAW": /lˈeːɡɛ̃/ <lēgem>
-	>Spanish: /lˈej/ <ley> (8 changes)
-lˈeːɡɛ̃		Etymon
+"LAW": /ɫˈeːɡɛ̃/ <lēgem>
+	>Spanish: /lˈej/ <ley> (9 changes)
+ɫˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈeːɡɛ̃ > lˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeːɡɛ̃ > ɫˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeɡɛ̃ > lˈeɡɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈeɡɛ̃ > lˈeɡɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈeɡɛ > lˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -2998,11 +3049,12 @@ leβˈar > ʎeβˈar	/l/-initial verbs with /e-je/ root paradigm shift /lj/ > /�
 ʎeβˈaɾ > ɟ͡ʝeβˈaɾ	Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
 ɟ͡ʝeβˈaɾ		Final form
 
-"FREE": /lˈiːbɛr/ <līber>
-	>Spanish: /lˈiβɾe/ <libre> (8 changes)
-lˈiːbɛr		Etymon
+"FREE": /lʲˈiːbɛr/ <līber>
+	>Spanish: /lˈiβɾe/ <libre> (9 changes)
+lʲˈiːbɛr		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈiːbɛr > lˈibɛr	Loss of vowel length distinctions
+lʲˈiːbɛr > lʲˈibɛr	Loss of vowel length distinctions
+lʲˈibɛr > lˈibɛr	Neutralization of /ɫ, lʲ/ > /l/
 STAGE 2: CONTINENTAL ROMANCE
 lˈibɛr > lˈibrɛ	Metathesis of final /Er, Or/ > /rE, rO/
 STAGE 3: WESTERN ROMANCE
@@ -3016,10 +3068,11 @@ STAGE 6: MODERN SPANISH
 lˈiβre > lˈiβɾe	/rr, r/ > /r, ɾ/
 lˈiβɾe		Final form
 
-"WOOD": /lˈɪɡnʊ̃ː/ <lignum>
-	>Spanish: /lˈeɲo/ <leño> (6 changes)
-lˈɪɡnʊ̃ː		Etymon
+"WOOD": /lʲˈɪɡnʊ̃ː/ <lignum>
+	>Spanish: /lˈeɲo/ <leño> (7 changes)
+lʲˈɪɡnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lʲˈɪɡnʊ̃ː > lˈɪɡnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈɪɡnʊ̃ː > lˈɪɡnʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈɪɡnʊ > lˈeɡno	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -3027,11 +3080,12 @@ lˈeɡno > lˈejno	Post-vocalic velars /k, ɡ/ palatalize to /j/ before other co
 lˈejno > lˈeɲo	Palatalization: /jl, jn/ > /ʎ, ɲ/
 lˈeɲo		Final form
 
-"TONGUE": /lˈɪŋɡʷãː/ <linguam>
-	>Spanish: /lˈeŋɡwa/ <lengua> (4 changes)
-lˈɪŋɡʷãː		Etymon
+"TONGUE": /lʲˈɪŋɡʷãː/ <linguam>
+	>Spanish: /lˈeŋɡwa/ <lengua> (5 changes)
+lʲˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈɪŋɡʷãː > lˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷãː > lʲˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷã > lˈɪŋɡʷã	Neutralization of /ɫ, lʲ/ > /l/
 lˈɪŋɡʷã > lˈɪŋɡʷa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈɪŋɡʷa > lˈɪŋɡwa	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -3070,11 +3124,12 @@ STAGE 4: OLD SPANISH
 lˈɔɣo > lwˈeɣo	Stressed /ɛ, ɔ/ > /je, we/
 lwˈeɣo		Final form
 
-"LIGHT": /lˈuːkɛ̃ː/ <lūcem>
-	>Spanish: /lˈuθ/ <luz> (9 changes)
-lˈuːkɛ̃ː		Etymon
+"LIGHT": /ɫˈuːkɛ̃ː/ <lūcem>
+	>Spanish: /lˈuθ/ <luz> (10 changes)
+ɫˈuːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈuːkɛ̃ː > lˈukɛ̃	Loss of vowel length distinctions
+ɫˈuːkɛ̃ː > ɫˈukɛ̃	Loss of vowel length distinctions
+ɫˈukɛ̃ > lˈukɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈukɛ̃ > lˈukɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈukɛ > lˈukʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -3843,11 +3898,12 @@ pˈeʦ > pˈes̪	Spirantization: /ʦ, ʣ, ʤ/ > /s̪, z̪, ʒ/
 pˈes̪ > pˈeθ	/s̪/ > /θ/
 pˈeθ		Final form
 
-"PLAGUE": /plˈaːɡãː/ <plāgam>
-	>Spanish: /ɟ͡ʝˈaɣa/ <llaga> (6 changes)
-plˈaːɡãː		Etymon
+"PLAGUE": /pɫˈaːɡãː/ <plāgam>
+	>Spanish: /ɟ͡ʝˈaɣa/ <llaga> (7 changes)
+pɫˈaːɡãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-plˈaːɡãː > plˈaɡã	Loss of vowel length distinctions
+pɫˈaːɡãː > pɫˈaɡã	Loss of vowel length distinctions
+pɫˈaɡã > plˈaɡã	Neutralization of /ɫ, lʲ/ > /l/
 plˈaɡã > plˈaɡa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 plˈaɡa > pʎˈaɡa	/pl, fl/ > /pʎ, fʎ/

@@ -1,6 +1,6 @@
-French: 81.8% [265/324]
+French: 81.8% [266/325]
 Average 11.0 innovations
-Average similarity of predicted forms to etyma: 91.38%
+Average similarity of predicted forms to etyma: 91.25%
 
 French phones: 20 consonants, 14 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ɡ, ɥ, ɲ, ʁ, ʃ, ʒ
@@ -155,12 +155,13 @@ STAGE 8: MIDDLE FRENCH
 aʒˈy > aʒy	Loss of distinctive stress
 aʒy		Final form
 
-"EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
+"EQUAL": /ae̯kʷˈaːɫɛ̃/ <aequālem>
 	>French: */ɛjwal/ - /eɡal/ <égal> [-0.6]
-ae̯kʷˈaːlɛ̃		Etymon
+ae̯kʷˈaːɫɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-ɛːkʷˈaːlɛ̃ > ɛkʷˈalɛ̃	Loss of vowel length distinctions
+ae̯kʷˈaːɫɛ̃ > ɛːkʷˈaːɫɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+ɛːkʷˈaːɫɛ̃ > ɛkʷˈaɫɛ̃	Loss of vowel length distinctions
+ɛkʷˈaɫɛ̃ > ɛkʷˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 ɛkʷˈalɛ̃ > ɛkʷˈalɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -227,6 +228,40 @@ STAGE 6: MODERN FRENCH
 araɲə > aʁaɲə	/r/ > /ʁ/
 aʁaɲə > aʁaɲ	Elision of final /ə/ except after illicit consonant clusters
 aʁaɲ		Final form
+
+"SHEEP": /bɛrbˈeːkɛ̃ː/ <berbēcem>
+	>French: */bɛʁbwa/ - /bʁəbi/ <brebis> [-0.67]
+bɛrbˈeːkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bɛrbˈeːkɛ̃ː > bɛrbˈekɛ̃	Loss of vowel length distinctions
+bɛrbˈekɛ̃ > bɛrbˈekɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+bɛrbˈekɛ > bɛrbˈekʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: WESTERN ROMANCE
+bɛrbˈekʲɛ > bɛrbˈeʦʲɛ	Palatal assibilation: /kʲ, ɡʲ, nkʲ, ɲɡʲ/ > /ʦʲ, ʣʲ, ɲʧ, ɲʤ/
+STAGE 4: GALLO-ROMANCE
+bɛrbˈeʦʲɛ > bɛrbˈeːʦʲɛ	Lengthening of vowels in stressed, open syllables
+bɛrbˈeːʦʲɛ > bɛrbˈeːʣʲɛ	/ʦ/ > /ʣ/ intervocalically
+bɛrbˈeːʣʲɛ > bɛrbˈeːʣʲ	Loss of final unstressed vowels except /a/
+STAGE 5: OÏL-ARPITAN
+bɛrbˈeːʣʲ > bɛrbˈeːjʣʲ	Palatalization spreading: /VCʲ/ > /VjCʲ/
+bɛrbˈeːjʣʲ > bɛrbˈeːjʣ	Loss of remaining palatalization
+bɛrbˈeːjʣ > bɛrbˈejʣ	Loss of Gallo-Romance vowel length
+bɛrbˈejʣ > bɛrbˈejʦ	Final obstruent devoicing
+STAGE 6: OLD FRENCH
+bɛrbˈejʦ > bɛrbˈojʦ	Diphthong shifts: /ej, ow, wo/ > /oj, ew, we/
+STAGE 7: LATE OLD FRENCH
+bɛrbˈojʦ > bɛrbwˈɛʦ	/oj, ɔj/ > /wɛ/
+bɛrbwˈɛʦ > bɛrbwˈɛs̪	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+STAGE 8: MIDDLE FRENCH
+bɛrbwˈɛs̪ > bɛrbwɛs̪	Loss of distinctive stress
+bɛrbwɛs̪ > bɛrbwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
+STAGE 9: EARLY MODERN FRENCH
+bɛrbwɛs > bɛrbwas	/wɛ/ > /wa/
+bɛrbwas > bɛrbwa	Deletion of most final consonants
+STAGE 10: MODERN FRENCH
+bɛrbwa > bɛʁbwa	/r/ > /ʁ/
+bɛʁbwa		Final form
 
 "SEARCH": /kɪrkˈaːrɛ/ <circāre>
 	>French: */sɛʁʃe/ - /ʃɛʁʃe/ <chercher> [-0.2]
@@ -1335,29 +1370,6 @@ STAGE 7: MIDDLE FRENCH
 savˈy > savy	Loss of distinctive stress
 savy		Final form
 
-"SEED": /seːmˈɛntɛ̃ː/ <sementem>
-	>French: */səmɑ̃/ - /səmɑ̃s/ <semance> [-0.17]
-seːmˈɛntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-seːmˈɛntɛ̃ː > semˈɛntɛ̃	Loss of vowel length distinctions
-semˈɛntɛ̃ > semˈɛntɛ	Loss of vowel nasalization
-STAGE 2: GALLO-ROMANCE
-semˈɛntɛ > semˈɛnt	Loss of final unstressed vowels except /a/
-STAGE 3: OÏL-ARPITAN
-semˈɛnt > sẽmˈɛ̃nt	Vowel nasalization
-sẽmˈɛ̃nt > sẽmˈãnt	Nasal vowel shifts in stressed, late closed syllables: /Cɛ̃C, CẽC/ > /CãC/
-STAGE 4: OLD FRENCH
-sẽmˈãnt > sə̃mˈãnt	Unstressed /e/ > /ə/
-STAGE 5: MIDDLE FRENCH
-sə̃mˈãnt > səmˈãnt	Denasalization of nasal vowels in open syllables
-səmˈãnt > səmãnt	Loss of distinctive stress
-səmãnt > səmãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 6: EARLY MODERN FRENCH
-səmãt > səmã	Deletion of most final consonants
-STAGE 7: MODERN METROPOLITAN FRENCH
-səmã > səmɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-səmɑ̃		Final form
-
 "SEVEN": /sˈɛptɛ̃/ <septem>
 	>French: */se/ - /sɛt/ <sept> [-0.67]
 sˈɛptɛ̃		Etymon
@@ -1665,31 +1677,34 @@ STAGE 7: MODERN FRENCH
 ɡʁɛnə > ɡʁɛn	Elision of final /ə/ except after illicit consonant clusters
 ɡʁɛn		Final form
 
-"ISLAND": /ˈisʊla/ <*isula>
-	>French: /il/ <île> (9 changes)
-ˈisʊla		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
+"ISLAND": /ˈisʊɫa/ <*isula>
+	>French: /il/ <île> (10 changes)
+ˈisʊɫa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈisʊɫa > ˈisʊla	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
 ˈisʊla > ˈizʊla	/s, sʲ/ > /z, zʲ/ intervocalically
-STAGE 2: WESTERN ROMANCE
+STAGE 3: WESTERN ROMANCE
 ˈizʊla > ˈizola	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
 ˈizola > ˈizla	Loss of intertonic (unstressed, word medial) vowels except /a/
-STAGE 3: OÏL-ARPITAN
+STAGE 4: OÏL-ARPITAN
 ˈizla > ˈihla	Pre-consonantal /s, z/ debuccalize to /h/
 ˈihla > ˈiːla	Loss of pre-consonantal /h/, lengthens preceding vowel
-STAGE 4: OLD FRENCH
+STAGE 5: OLD FRENCH
 ˈiːla > ˈiːlə	Unstressed /a/ > /ə/
-STAGE 5: MIDDLE FRENCH
+STAGE 6: MIDDLE FRENCH
 ˈiːlə > iːlə	Loss of distinctive stress
-STAGE 6: MODERN FRENCH
+STAGE 7: MODERN FRENCH
 iːlə > iːl	Elision of final /ə/ except after illicit consonant clusters
 iːl > il	Loss of long vowels except /ɛː/
 il		Final form
 
-"HONEY": /mˈɛlɛ̃ː/ <*melem>
-	>French: /mjɛl/ <miel> (8 changes)
-mˈɛlɛ̃ː		Etymon
+"HONEY": /mˈɛɫɛ̃ː/ <*melem>
+	>French: /mjɛl/ <miel> (9 changes)
+mˈɛɫɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈɛlɛ̃ː > mˈɛlɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ː > mˈɛɫɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ > mˈɛlɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 mˈɛlɛ̃ > mˈɛlɛ	Loss of vowel nasalization
 STAGE 2: GALLO-ROMANCE
 mˈɛlɛ > mˈɛːlɛ	Lengthening of vowels in stressed, open syllables
@@ -1703,11 +1718,12 @@ STAGE 5: MIDDLE FRENCH
 mjˈɛl > mjɛl	Loss of distinctive stress
 mjɛl		Final form
 
-"QUAIL": /kʷˈaklãː/ <*quaclam>
-	>French: /kaj/ <caille> (13 changes)
-kʷˈaklãː		Etymon
+"QUAIL": /kʷˈakɫãː/ <*quaclam>
+	>French: /kaj/ <caille> (14 changes)
+kʷˈakɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kʷˈaklãː > kʷˈaklã	Loss of vowel length distinctions
+kʷˈakɫãː > kʷˈakɫã	Loss of vowel length distinctions
+kʷˈakɫã > kʷˈaklã	Neutralization of /ɫ, lʲ/ > /l/
 kʷˈaklã > kʷˈakla	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 kʷˈakla > kʷˈakʎa	/kl, ɡl/ > /kʎ, ɡʎ/
@@ -1731,11 +1747,12 @@ kaʎə > kajə	Merger of /ʎ/ with /j/
 kajə > kaj	Elision of final /ə/ except after illicit consonant clusters
 kaj		Final form
 
-"STAR": /stˈeːlãː/ <*stēlam>
-	>French: /etwal/ <étoile> (15 changes)
-stˈeːlãː		Etymon
+"STAR": /stˈeːɫãː/ <*stēlam>
+	>French: /etwal/ <étoile> (16 changes)
+stˈeːɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-stˈeːlãː > stˈelã	Loss of vowel length distinctions
+stˈeːɫãː > stˈeɫã	Loss of vowel length distinctions
+stˈeɫã > stˈelã	Neutralization of /ɫ, lʲ/ > /l/
 stˈelã > stˈela	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 stˈela > estˈela	Word-initial vowel epenthesis /sC/ > /esC/
@@ -2395,10 +2412,11 @@ bwarə > bwaʁə	/r/ > /ʁ/
 bwaʁə > bwaʁ	Elision of final /ə/ except after illicit consonant clusters
 bwaʁ		Final form
 
-"WHITE": /blˈaŋkʊ̃ː/ <blancum>
-	>French: /blɑ̃/ <blanc> (9 changes)
-blˈaŋkʊ̃ː		Etymon
+"WHITE": /bɫˈaŋkʊ̃ː/ <blancum>
+	>French: /blɑ̃/ <blanc> (10 changes)
+bɫˈaŋkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bɫˈaŋkʊ̃ː > blˈaŋkʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 blˈaŋkʊ > blˈaŋko	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -4888,11 +4906,12 @@ STAGE 6: EARLY MODERN FRENCH
 lit > li	Deletion of most final consonants
 li		Final form
 
-"LAW": /lˈeːɡɛ̃/ <lēgem>
-	>French: /lwa/ <loi> (14 changes)
-lˈeːɡɛ̃		Etymon
+"LAW": /ɫˈeːɡɛ̃/ <lēgem>
+	>French: /lwa/ <loi> (15 changes)
+ɫˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈeːɡɛ̃ > lˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeːɡɛ̃ > ɫˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeɡɛ̃ > lˈeɡɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈeɡɛ̃ > lˈeɡɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈeɡɛ > lˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -5013,11 +5032,12 @@ STAGE 7: MIDDLE FRENCH
 ləvˈe > ləve	Loss of distinctive stress
 ləve		Final form
 
-"FREE": /lˈiːbɛrʊ̃ː/ <līberum>
-	>French: /livʁ/ <livre> (13 changes)
-lˈiːbɛrʊ̃ː		Etymon
+"FREE": /lʲˈiːbɛrʊ̃ː/ <līberum>
+	>French: /livʁ/ <livre> (14 changes)
+lʲˈiːbɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈiːbɛrʊ̃ː > lˈibɛrʊ̃ː	Loss of vowel length distinctions
+lʲˈiːbɛrʊ̃ː > lʲˈibɛrʊ̃ː	Loss of vowel length distinctions
+lʲˈibɛrʊ̃ː > lˈibɛrʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: WESTERN ROMANCE
 lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -5037,11 +5057,12 @@ livrə > livʁə	/r/ > /ʁ/
 livʁə > livʁ	Elision of final /ə/ except after illicit consonant clusters
 livʁ		Final form
 
-"LINE": /lˈiːneãː/ <līneam>
-	>French: /liɲ/ <ligne> (11 changes)
-lˈiːneãː		Etymon
+"LINE": /lʲˈiːneãː/ <līneam>
+	>French: /liɲ/ <ligne> (12 changes)
+lʲˈiːneãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈiːneãː > lˈineã	Loss of vowel length distinctions
+lʲˈiːneãː > lʲˈineã	Loss of vowel length distinctions
+lʲˈineã > lˈineã	Neutralization of /ɫ, lʲ/ > /l/
 lˈineã > lˈinjã	Diphthongization: /IV, EV/ > /jV/
 lˈinjã > lˈiɲã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
 lˈiɲã > lˈiɲa	Loss of vowel nasalization
@@ -5059,11 +5080,12 @@ STAGE 6: MODERN FRENCH
 liɲə > liɲ	Elision of final /ə/ except after illicit consonant clusters
 liɲ		Final form
 
-"TONGUE": /lˈɪŋɡʷãː/ <linguam>
-	>French: /lɑ̃ɡ/ <langue> (12 changes)
-lˈɪŋɡʷãː		Etymon
+"TONGUE": /lʲˈɪŋɡʷãː/ <linguam>
+	>French: /lɑ̃ɡ/ <langue> (13 changes)
+lʲˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈɪŋɡʷãː > lˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷãː > lʲˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷã > lˈɪŋɡʷã	Neutralization of /ɫ, lʲ/ > /l/
 lˈɪŋɡʷã > lˈɪŋɡʷa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈɪŋɡʷa > lˈɪŋɡwa	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -6219,11 +6241,12 @@ penə > pen	Elision of final /ə/ except after illicit consonant clusters
 pen > pɛn	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
 pɛn		Final form
 
-"PLAGUE": /plˈaːɡãː/ <plāgam>
-	>French: /plɛ/ <plaie> (12 changes)
-plˈaːɡãː		Etymon
+"PLAGUE": /pɫˈaːɡãː/ <plāgam>
+	>French: /plɛ/ <plaie> (13 changes)
+pɫˈaːɡãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-plˈaːɡãː > plˈaɡã	Loss of vowel length distinctions
+pɫˈaːɡãː > pɫˈaɡã	Loss of vowel length distinctions
+pɫˈaɡã > plˈaɡã	Neutralization of /ɫ, lʲ/ > /l/
 plˈaɡã > plˈaɡa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 plˈaɡa > pʎˈaɡa	/pl, fl/ > /pʎ, fʎ/
@@ -7153,6 +7176,34 @@ swɛr > swar	/wɛ/ > /wa/
 STAGE 8: MODERN FRENCH
 swar > swaʁ	/r/ > /ʁ/
 swaʁ		Final form
+
+"SEED": /sɛmˈɛntia/ <sementia>
+	>French: /səmɑ̃s/ <semance> (15 changes)
+sɛmˈɛntia		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sɛmˈɛntia > sɛmˈɛntja	Diphthongization: /IV, EV/ > /jV/
+sɛmˈɛntja > sɛmˈɛntʲa	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+STAGE 2: GALLO-ROMANCE
+sɛmˈɛntʲa > sɛmˈɛnʦʲa	Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
+STAGE 3: OÏL-ARPITAN
+sɛmˈɛnʦʲa > sɛmˈɛnʦa	Loss of remaining palatalization
+sɛmˈɛnʦa > sɛ̃mˈɛ̃nʦa	Vowel nasalization
+sɛ̃mˈɛ̃nʦa > sɛ̃mˈãnʦa	Nasal vowel shifts in stressed, late closed syllables: /Cɛ̃C, CẽC/ > /CãC/
+STAGE 4: OLD FRENCH
+sɛ̃mˈãnʦa > sɛ̃mˈãnʦə	Unstressed /a/ > /ə/
+sɛ̃mˈãnʦə > sə̃mˈãnʦə	Unstressed /e/ > /ə/
+STAGE 5: LATE OLD FRENCH
+sə̃mˈãnʦə > sə̃mˈãns̪ə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+STAGE 6: MIDDLE FRENCH
+sə̃mˈãns̪ə > səmˈãns̪ə	Denasalization of nasal vowels in open syllables
+səmˈãns̪ə > səmãns̪ə	Loss of distinctive stress
+səmãns̪ə > səmãs̪ə	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
+səmãs̪ə > səmãsə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
+STAGE 7: MODERN FRENCH
+səmãsə > səmãs	Elision of final /ə/ except after illicit consonant clusters
+STAGE 8: MODERN METROPOLITAN FRENCH
+səmãs > səmɑ̃s	Metropolitan backing: /ã/ > /ɑ̃/
+səmɑ̃s		Final form
 
 "EVENING": /sˈeːrãː/ <sēram>
 	>French: /swaʁ/ <soir> (12 changes)

@@ -1,6 +1,6 @@
-Neapolitan: 31.2% [87/279]
+Neapolitan: 31.4% [88/280]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 79.19%
+Average similarity of predicted forms to etyma: 79.35%
 
 Neapolitan phones: 24 consonants, 13 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ɾ, ʃ, ʎ, ʤ, ʦ, ʧ
@@ -84,21 +84,24 @@ ivˈɛrnʊ > ivˈɛrno	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 ivˈɛrno > ivˈɛrnə	Unstressed vowel reduction
 ivˈɛrnə		Final form
 
-"ISLAND": /ˈisʊla/ <*isula>
+"ISLAND": /ˈisʊɫa/ <*isula>
 	>Neapolitan: */ˈizələ/ - /ˈisulə/ <isula> [-0.33]
-ˈisʊla		Etymon
-STAGE 1: ITALO-WESTERN ROMANCE
+ˈisʊɫa		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈisʊɫa > ˈisʊla	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: ITALO-WESTERN ROMANCE
 ˈisʊla > ˈizʊla	/s, sʲ/ > /z, zʲ/ intervocalically
-STAGE 2: NEAPOLITAN
+STAGE 3: NEAPOLITAN
 ˈizʊla > ˈizola	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 ˈizola > ˈizələ	Unstressed vowel reduction
 ˈizələ		Final form
 
-"HONEY": /mˈɛlɛ̃ː/ <*melem>
+"HONEY": /mˈɛɫɛ̃ː/ <*melem>
 	>Neapolitan: */mˈɛlə/ - /mjˈɛlə/ <miele> [-0.17]
-mˈɛlɛ̃ː		Etymon
+mˈɛɫɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈɛlɛ̃ː > mˈɛlɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ː > mˈɛɫɛ̃	Loss of vowel length distinctions
+mˈɛɫɛ̃ > mˈɛlɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 mˈɛlɛ̃ > mˈɛlɛ	Loss of vowel nasalization
 STAGE 2: SOUTHERN ITALIAN
 mˈɛlɛ > mˈɛle	Unstressed /ɛ, ɔ/ > /e, o/
@@ -121,6 +124,17 @@ STAGE 5: NEAPOLITAN
 nˈaʃʃere > nˈaʃʃeɾe	/r/ > /ɾ/ intervocalically
 nˈaʃʃeɾe > nˈaʃʃəɾə	Unstressed vowel reduction
 nˈaʃʃəɾə		Final form
+
+"ROOT": /radˈiːka/ <*radīca>
+	>Neapolitan: */raɾˈikə/ - /raɾˈekə/ <radeca> [-0.14]
+radˈiːka		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+radˈiːka > radˈika	Loss of vowel length distinctions
+STAGE 2: SOUTHERN ITALIAN
+radˈika > raɾˈika	Rhotacism: single intervocalic /d/ > /ɾ/
+STAGE 3: NEAPOLITAN
+raɾˈika > raɾˈikə	Unstressed vowel reduction
+raɾˈikə		Final form
 
 "SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
 	>Neapolitan: */səffəɾˈi/ - /suffrˈiɾə/ <suffriri> [-0.56]
@@ -239,12 +253,13 @@ STAGE 5: NEAPOLITAN
 aʦʦˈuto > aʦʦˈutə	Unstressed vowel reduction
 aʦʦˈutə		Final form
 
-"EQUAL": /ae̯kʷˈaːlɛ̃/ <aequālem>
+"EQUAL": /ae̯kʷˈaːɫɛ̃/ <aequālem>
 	>Neapolitan: */ekˈalə/ - /uɡwˈali/ <uguàli> [-0.57]
-ae̯kʷˈaːlɛ̃		Etymon
+ae̯kʷˈaːɫɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ae̯kʷˈaːlɛ̃ > ɛːkʷˈaːlɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-ɛːkʷˈaːlɛ̃ > ɛkʷˈalɛ̃	Loss of vowel length distinctions
+ae̯kʷˈaːɫɛ̃ > ɛːkʷˈaːɫɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+ɛːkʷˈaːɫɛ̃ > ɛkʷˈaɫɛ̃	Loss of vowel length distinctions
+ɛkʷˈaɫɛ̃ > ɛkʷˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 ɛkʷˈalɛ̃ > ɛkʷˈalɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -448,20 +463,6 @@ STAGE 4: NEAPOLITAN
 awʧˈɛllʊ > awʧˈɛllo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 awʧˈɛllo > awʧˈɛllə	Unstressed vowel reduction
 awʧˈɛllə		Final form
-
-"BATH": /bˈaneʊ̃ː/ <baneum>
-	>Neapolitan: */bˈaɲɲə/ - /vˈaɲɲə/ <bagno> [-0.17]
-bˈaneʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈaneʊ̃ː > bˈanjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-bˈanjʊ̃ː > bˈaɲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-bˈaɲʊ̃ː > bˈaɲʊ	Loss of vowel nasalization
-STAGE 2: ITALO-ROMANCE
-bˈaɲʊ > bˈaɲɲʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-STAGE 3: NEAPOLITAN
-bˈaɲɲʊ > bˈaɲɲo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
-bˈaɲɲo > bˈaɲɲə	Unstressed vowel reduction
-bˈaɲɲə		Final form
 
 "BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
 	>Neapolitan: */bˈɛllə/ - /bjˈɛllə/ <biello> [-0.14]
@@ -1403,7 +1404,7 @@ STAGE 2: NEAPOLITAN
 ˈepsə		Final form
 
 "JUDGE": /jˈuːdɪkɛ̃ː/ <iūdicem>
-	>Neapolitan: */ʤˈuɾiʧə/ - /jˈudiʃə/ <judice> [-0.43]
+	>Neapolitan: */ʤˈuɾiʧə/ - /jˈuɾiʃə/ <judice> [-0.29]
 jˈuːdɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːdɪkɛ̃ː > jˈudɪkɛ̃	Loss of vowel length distinctions
@@ -1448,11 +1449,12 @@ lˈɛttʊ > lˈɛtto	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 lˈɛtto > lˈɛttə	Unstressed vowel reduction
 lˈɛttə		Final form
 
-"LAW": /lˈeːɡɛ̃/ <lēgem>
+"LAW": /ɫˈeːɡɛ̃/ <lēgem>
 	>Neapolitan: */lˈe/ - /lˈeʤʤə/ <legge> [-0.5]
-lˈeːɡɛ̃		Etymon
+ɫˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈeːɡɛ̃ > lˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeːɡɛ̃ > ɫˈeɡɛ̃	Loss of vowel length distinctions
+ɫˈeɡɛ̃ > lˈeɡɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈeɡɛ̃ > lˈeɡɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈeɡɛ > lˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -1494,11 +1496,12 @@ STAGE 3: NEAPOLITAN
 ʎˈone > ʎˈonə	Unstressed vowel reduction
 ʎˈonə		Final form
 
-"FREE": /lˈiːbɛrʊ̃ː/ <līberum>
+"FREE": /lʲˈiːbɛrʊ̃ː/ <līberum>
 	>Neapolitan: */lˈibrə/ - /lˈibbəɾə/ <lìbbero> [-0.38]
-lˈiːbɛrʊ̃ː		Etymon
+lʲˈiːbɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈiːbɛrʊ̃ː > lˈibɛrʊ̃ː	Loss of vowel length distinctions
+lʲˈiːbɛrʊ̃ː > lʲˈibɛrʊ̃ː	Loss of vowel length distinctions
+lʲˈibɛrʊ̃ː > lˈibɛrʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 lˈibɛrʊ > lˈibrʊ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
@@ -1507,10 +1510,11 @@ lˈibrʊ > lˈibro	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 lˈibro > lˈibrə	Unstressed vowel reduction
 lˈibrə		Final form
 
-"WOOD": /lˈɪɡnʊ̃ː/ <lignum>
+"WOOD": /lʲˈɪɡnʊ̃ː/ <lignum>
 	>Neapolitan: */lˈeɲɲə/ - /lˈiɲɲə/ <ligno> [-0.17]
-lˈɪɡnʊ̃ː		Etymon
+lʲˈɪɡnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lʲˈɪɡnʊ̃ː > lˈɪɡnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈɪɡnʊ̃ː > lˈɪɡnʊ	Loss of vowel nasalization
 STAGE 2: ITALO-DALMATIAN
 lˈɪɡnʊ > lˈɪɲɲʊ	Consonant clusters become geminates
@@ -1519,11 +1523,12 @@ lˈɪɲɲʊ > lˈeɲɲo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 lˈeɲɲo > lˈeɲɲə	Unstressed vowel reduction
 lˈeɲɲə		Final form
 
-"TONGUE": /lˈɪŋɡʷãː/ <linguam>
+"TONGUE": /lʲˈɪŋɡʷãː/ <linguam>
 	>Neapolitan: */lˈiŋɡə/ - /lˈeŋɡwə/ <lengua> [-0.29]
-lˈɪŋɡʷãː		Etymon
+lʲˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈɪŋɡʷãː > lˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷãː > lʲˈɪŋɡʷã	Loss of vowel length distinctions
+lʲˈɪŋɡʷã > lˈɪŋɡʷã	Neutralization of /ɫ, lʲ/ > /l/
 lˈɪŋɡʷã > lˈɪŋɡʷa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈɪŋɡʷa > lˈɪŋɡwa	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
@@ -1564,11 +1569,12 @@ lˈoŋɡʊ > lˈoŋɡo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 lˈoŋɡo > lˈoŋɡə	Unstressed vowel reduction
 lˈoŋɡə		Final form
 
-"LIGHT": /lˈuːkɛ̃ː/ <lūcem>
+"LIGHT": /ɫˈuːkɛ̃ː/ <lūcem>
 	>Neapolitan: */lˈuʧə/ - /lˈuʃə/ <luce> [-0.2]
-lˈuːkɛ̃ː		Etymon
+ɫˈuːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-lˈuːkɛ̃ː > lˈukɛ̃	Loss of vowel length distinctions
+ɫˈuːkɛ̃ː > ɫˈukɛ̃	Loss of vowel length distinctions
+ɫˈukɛ̃ > lˈukɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 lˈukɛ̃ > lˈukɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 lˈukɛ > lˈukʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -1591,6 +1597,18 @@ mˈatrɛ > mˈatre	Unstressed /ɛ, ɔ/ > /e, o/
 STAGE 3: NEAPOLITAN
 mˈatre > mˈatrə	Unstressed vowel reduction
 mˈatrə		Final form
+
+"DOCTOR": /mˈɛdɪkʊ̃ː/ <medicum>
+	>Neapolitan: */mˈɛdkə/ - /mjˈɛɾəkə/ <miedeco> [-0.38]
+mˈɛdɪkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɛdɪkʊ̃ː > mˈɛdɪkʊ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+mˈɛdɪkʊ > mˈɛdkʊ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
+STAGE 3: NEAPOLITAN
+mˈɛdkʊ > mˈɛdko	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
+mˈɛdko > mˈɛdkə	Unstressed vowel reduction
+mˈɛdkə		Final form
 
 "HALF": /medietˈaːtɛ̃/ <medietātem>
 	>Neapolitan: */məʦtˈatə/ - /mətˈa/ <metà> [-0.38]
@@ -1869,7 +1887,7 @@ opskˈuɾo > opskˈuɾə	Unstressed vowel reduction
 opskˈuɾə		Final form
 
 "KILL": /ɔkkˈiːdɛrɛ/ <occīdere>
-	>Neapolitan: */oʧʧˈiɾə/ - /aʧʧˈidəɾə/ <accidere> [-0.33]
+	>Neapolitan: */oʧʧˈiɾə/ - /aʧʧˈiɾəɾə/ <accidere> [-0.33]
 ɔkkˈiːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔkkˈiːdɛrɛ > ɔkkˈidɛrɛ	Loss of vowel length distinctions
@@ -2274,22 +2292,6 @@ STAGE 5: NEAPOLITAN
 ʧˈiŋkwe > ʧˈiŋkwə	Unstressed vowel reduction
 ʧˈiŋkwə > ʧˈiŋkə	/kw, ɡw/ > /k, ɡ/
 ʧˈiŋkə		Final form
-
-"ROOT": /raːdiːkˈiːnãː/ <rādīcīnam>
-	>Neapolitan: */raɾiʧˈinə/ - /raɾˈekə/ <radeca> [-0.44]
-raːdiːkˈiːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-raːdiːkˈiːnãː > radikˈinã	Loss of vowel length distinctions
-radikˈinã > radikˈina	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-radikˈina > radikʲˈina	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-radikʲˈina > radiʧˈina	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-STAGE 4: SOUTHERN ITALIAN
-radiʧˈina > raɾiʧˈina	Rhotacism: single intervocalic /d/ > /ɾ/
-STAGE 5: NEAPOLITAN
-raɾiʧˈina > raɾiʧˈinə	Unstressed vowel reduction
-raɾiʧˈinə		Final form
 
 "REASON": /ratiˈoːnɛ̃ː/ <ratiōnem>
 	>Neapolitan: */raʦʦˈonə/ - /raʤˈunə/ <ragiune> [-0.38]
@@ -2781,10 +2783,25 @@ STAGE 4: NEAPOLITAN
 ˈakkwa > ˈakkwə	Unstressed vowel reduction
 ˈakkwə		Final form
 
-"WHITE": /blˈaŋkʊ̃ː/ <blancum>
-	>Neapolitan: /jˈaŋkə/ <janco> (9 changes)
-blˈaŋkʊ̃ː		Etymon
+"BATH": /bˈaneʊ̃ː/ <baneum>
+	>Neapolitan: /bˈaɲɲə/ <bagno> (7 changes)
+bˈaneʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈaneʊ̃ː > bˈanjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+bˈanjʊ̃ː > bˈaɲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+bˈaɲʊ̃ː > bˈaɲʊ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+bˈaɲʊ > bˈaɲɲʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: NEAPOLITAN
+bˈaɲɲʊ > bˈaɲɲo	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
+bˈaɲɲo > bˈaɲɲə	Unstressed vowel reduction
+bˈaɲɲə		Final form
+
+"WHITE": /bɫˈaŋkʊ̃ː/ <blancum>
+	>Neapolitan: /jˈaŋkə/ <janco> (10 changes)
+bɫˈaŋkʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bɫˈaŋkʊ̃ː > blˈaŋkʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 blˈaŋkʊ̃ː > blˈaŋkʊ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 blˈaŋkʊ > bʎˈaŋkʊ	Italian region: /bl/ > /bʎ/
@@ -2895,12 +2912,13 @@ kˈaro > kˈaɾo	/r/ > /ɾ/ intervocalically
 kˈaɾo > kˈaɾə	Unstressed vowel reduction
 kˈaɾə		Final form
 
-"KEY": /klˈaːwɛ̃ː/ <clāvem>
-	>Neapolitan: /kjˈavə/ <chiave> (8 changes)
-klˈaːwɛ̃ː		Etymon
+"KEY": /kɫˈaːwɛ̃ː/ <clāvem>
+	>Neapolitan: /kjˈavə/ <chiave> (9 changes)
+kɫˈaːwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-klˈaːwɛ̃ː > klˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
-klˈaːβɛ̃ː > klˈaβɛ̃	Loss of vowel length distinctions
+kɫˈaːwɛ̃ː > kɫˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
+kɫˈaːβɛ̃ː > kɫˈaβɛ̃	Loss of vowel length distinctions
+kɫˈaβɛ̃ > klˈaβɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 klˈaβɛ̃ > klˈaβɛ	Loss of vowel nasalization
 STAGE 2: CONTINENTAL ROMANCE
 klˈaβɛ > kʎˈaβɛ	/kl, ɡl/ > /kʎ, ɡʎ/
@@ -3244,10 +3262,11 @@ STAGE 4: NEAPOLITAN
 lˈatte > lˈattə	Unstressed vowel reduction
 lˈattə		Final form
 
-"LAKE": /lˈakʊ̃ː/ <lacum>
-	>Neapolitan: /lˈakə/ <laco> (4 changes)
-lˈakʊ̃ː		Etymon
+"LAKE": /ɫˈakʊ̃ː/ <lacum>
+	>Neapolitan: /lˈakə/ <laco> (5 changes)
+ɫˈakʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈakʊ̃ː > lˈakʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
 lˈakʊ̃ː > lˈakʊ	Loss of vowel nasalization
 STAGE 2: NEAPOLITAN
 lˈakʊ > lˈako	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
@@ -3522,11 +3541,12 @@ pˈɪʃʃe > pˈeʃʃe	Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/
 pˈeʃʃe > pˈeʃʃə	Unstressed vowel reduction
 pˈeʃʃə		Final form
 
-"PLAGUE": /plˈaːɡãː/ <plāgam>
-	>Neapolitan: /kjˈaɡə/ <chiaga> (6 changes)
-plˈaːɡãː		Etymon
+"PLAGUE": /pɫˈaːɡãː/ <plāgam>
+	>Neapolitan: /kjˈaɡə/ <chiaga> (7 changes)
+pɫˈaːɡãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-plˈaːɡãː > plˈaɡã	Loss of vowel length distinctions
+pɫˈaːɡãː > pɫˈaɡã	Loss of vowel length distinctions
+pɫˈaɡã > plˈaɡã	Neutralization of /ɫ, lʲ/ > /l/
 plˈaɡã > plˈaɡa	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
 plˈaɡa > pʎˈaɡa	/pl, fl/ > /pʎ, fʎ/

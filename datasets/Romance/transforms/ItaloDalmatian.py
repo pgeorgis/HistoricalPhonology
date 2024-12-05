@@ -38,7 +38,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
 
     # Italian peninsula and Sicily: Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ > /ʦ, ʣ, ʧ, ʤ/
     # Corsica: /ɡʲ, dʲ/ > /ɟ/ instead
-    if 'Corsica' in regions:
+    if word.in_region('Corsica'):
         word.sub('[ɡd]ʲ', 'ɟ', description='Corsica: /ɡʲ, dʲ/ > /ɟ/')
         nxt_descr = 'Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/'
     else:
@@ -81,7 +81,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     )
 
     # Divergence of Italo-Romance from Dalmatian (?)
-    if "Italy" not in regions:
+    if not word.in_region("Italy"):
         return word
     word.set_stage("Italo-Romance")
     

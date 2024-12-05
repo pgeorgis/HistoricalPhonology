@@ -5,8 +5,8 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex
 from histphon.reconstruction import Lect
 
-def VulgarLatin2ProtoRomance(word, pos='', **kwargs):
-    word = Reflex(word, pos=pos)
+def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
+    word = Reflex(word, pos=pos, regions=regions)
     word.set_stage('Vulgar Latin/Proto-Romance')
 
     # Multiword expressions re-analized as single phonological word

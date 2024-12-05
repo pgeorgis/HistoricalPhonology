@@ -27,7 +27,7 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     #/pl, fl/ > /pʎ, fʎ/ everywhere
     word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ > /pʎ, fʎ/')
     #In languages of the Italy region (Gallo-Italic, Venetian, Italo-Romance, but not Rhaeto-Romance) additionally /bl/ > /bʎ/
-    if 'Italy' in regions:
+    if word.in_region('Italy'):
         word.sub('(?<=b)l', 'ʎ', description='Italian region: /bl/ > /bʎ/')
 
     #Palatalization before /j/: /s, z/ > /sʲ, zʲ/
@@ -65,7 +65,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.set_stage('Western Romance')
 
     #/kw, ɡw/ > /k, ɡ/
-    if 'Liguria' not in regions:
+    if not word.in_region('Liguria'):
         word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ > /k, ɡ/ before front vowels')
 
     #/ɪ, ʊ/ > /e, o/
@@ -120,7 +120,7 @@ def WesternRomance(word, regions=[], **kwargs):
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     exception = [r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', r'[vð]n']
-    if 'Iberia' in regions:
+    if word.in_region('Iberia'):
         exception.extend([r'rbr'])
     word.multisub(
         patterns=[
@@ -180,7 +180,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/')
 
     # Sound changes that occurred everywhere except Italy (Gallo-Italic, Friulian, Venetian)
-    if 'Italy' not in regions and 'Alps' not in regions:
+    if not word.in_region('Italy', 'Alps'):
         #Word-initial epenthesis /sC/ > /esC/
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ > /esC/')
 

@@ -93,7 +93,7 @@ class Lect:
         return self.recipe(form, **kwargs)
 
 class Reflex:
-    def __init__(self, form, pos=''):
+    def __init__(self, form, pos='', regions=None):
         self.form = form
         self.forms = [form]
         self.etymon = self.forms[0]
@@ -108,7 +108,7 @@ class Reflex:
         self.stage = ''
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
-        self.regions = set()
+        self.regions = set(regions) if regions else set()
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:

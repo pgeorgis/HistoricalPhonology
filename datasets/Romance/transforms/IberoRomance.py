@@ -709,7 +709,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
         description='Diphthongs raise: /ɛj, ɔj/ > /ej, oj/'
     )
 
-    if 'Brazil' not in regions:
+    if not word.in_region('Brazil'):
         word.set_stage('European Portuguese')
 
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal

@@ -114,8 +114,20 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
             patterns=['tt', '^t', '(?<=[lrmnŋ])t'],
             repls=['ʦ', 'ʦ', 'ʦ'],
             exception=['ʦr'],
-            description='Central High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
+            description='High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
         )
+        if 'East Central Germany' in regions:
+            word.multisub(
+                patterns=[r'(^|[lrmnŋ])p', '(?<!p)p$'],
+                repls=[r'\1p͡f', 'p͡f'],
+                description='High German consonant shift: /p/ > /p͡f/ when word-initial or post-sonorant'
+            )
+        elif 'South Rhine' in regions:
+            word.multisub(
+                patterns=[r'([lrmnŋ])p', '(?<!p)p$'],
+                repls=[r'\1p͡f', 'p͡f'],
+                description='High German consonant shift: /p/ > /p͡f/ when post-sonorant'
+            )
     else:
         word.multisub(
             patterns=['pp', '^p', '(?<=[lrmnŋ])p', 'tt', '^t', '(?<=[lrmnŋ])t'],
@@ -148,7 +160,7 @@ def toHighGerman(word, pos='', regions=[], **kwargs):
 
     # High German consonant shift: Phase 3 (~8-9th century)
     # Not in Central German
-    if 'Central Germany' not in regions:
+    if 'West Central Germany' not in regions:
         word.multisub(
             patterns=[fr'([{vowels}])d+(?!d?l)', 'd(?!l)'], # blocked if followed by /l/
             repls=[r'\1tt', 't'],
@@ -564,18 +576,15 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
 
-    # /p͡f/ simplified to /f/
-    word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
-
-    # Centralizing diphthongs simplified to monophthongs
-    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
-
     # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
     word.multisub(
         patterns=['œ', 'øː', 'ʏ', 'yː'],
         repls=['ɛ', 'eː', 'ɪ', 'iː'],
         description='Front rounded vowels /œ, øː/ and /ʏ, yː/ merged with /ɛ, eː/ and /ɪ, iː/'
     )
+    
+    # /eː/ > /ɛɪ̯/
+    word.sub('eː', 'ɛɪ̯')
 
     # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
     word.multisub(
@@ -618,10 +627,32 @@ def toYiddish(word, pos='', regions=[], **kwargs):
 
     # /x/ > /χ/
     word.sub('x', 'χ')
-    
+
+    return word
+
+def toEastCentralGerman(word, pos='', regions=[], **kwargs):
+    word.set_stage("East Central German")
+
+    # Centralizing diphthongs simplified to monophthongs
+    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
+
+    # /p͡f/ simplified to /f/
+    word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
+
     # /l/ darkens to /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
 
+    return word
+
+def toWymysorys(word, pos='', regions=[], **kwargs):
+    word.set_stage("Wymysorys")
+
+    # /ʊ/ > /ʏ/
+    word.sub('ʊ', 'ʏ')
+    
+    # /ɫ/ > /w/
+    word.sub('ɫ', 'w')
+    
     return word
 
 def toCentralFranconian(word, pos='', regions=[], **kwargs):
@@ -1133,11 +1164,13 @@ def toSwissGerman(word, pos='', regions=[], **kwargs):
 
 # Define regions
 UpperGermany = Region(name='Upper Germany')
-CentralGermany = Region(name='Central Germany')
-NorthRhine = Region(name='North Rhine', macroregion=CentralGermany)
-SouthRhine = Region(name='South Rhine', macroregion=CentralGermany)
-Pennsylvania = Region(name='Pennsylvania', macroregion=SouthRhine)
 Switzerland = Region(name='Switzerland', macroregion=UpperGermany)
+CentralGermany = Region(name='Central Germany')
+EastCentralGermany = Region(name='East Central Germany', macroregion=CentralGermany)
+WestCentralGermany = Region(name='West Central Germany', macroregion=CentralGermany)
+NorthRhine = Region(name='North Rhine', macroregion=WestCentralGermany)
+SouthRhine = Region(name='South Rhine', macroregion=WestCentralGermany)
+Pennsylvania = Region(name='Pennsylvania', macroregion=SouthRhine)
 
 # Define lects
 OldHighGerman = Lect(
@@ -1193,16 +1226,23 @@ StandardGerman = Lect(
     innovations = [toNewHighGerman, toStandardGerman]
 )
 
+EastCentralGerman = Lect(
+    name = "East Central German",
+    ancestor = MiddleHighGerman,
+    innovations = [toNewHighGerman, toEastCentralGerman],
+    regions = [EastCentralGermany]
+)
+
 Yiddish = Lect(
     name = "Yiddish",
-    ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toYiddish]
+    ancestor = EastCentralGerman,
+    innovations = [toYiddish]
 )
 
 Wymysorys = Lect(
     name = "Wymysorys",
-    ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman]
+    ancestor = EastCentralGerman,
+    innovations = [toWymysorys]
 )
 
 Luxembourgish = Lect(

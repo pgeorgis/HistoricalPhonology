@@ -171,7 +171,7 @@ class SlavicWord(Reflex):
 
 def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word = SlavicWord(word, pos=pos)
-    word.set_stage('Common Slavic')
+    word.set_stage('Common Slavic', add_regions=regions)
 
     # Acute accent glottalization becomes rising pitch
     word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
@@ -206,13 +206,13 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
     word.set_rule(func=SlavicRegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
 
-    if 'North Slavic' in regions:
+    if word.in_region('North Slavic'):
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')
 
         # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-            if 'Lechitic-Sorbian' in regions: # no lengthening
+            if word.in_region('Lechitic-Sorbian'): # no lengthening
                 word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
                 word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')

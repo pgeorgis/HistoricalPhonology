@@ -61,11 +61,11 @@ def toWestSlavic(word, regions=[], **kwargs):
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
         r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
     repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
-    if 'Lechitic-Sorbian' in regions: # PL + Sorbian
+    if word.in_region('Lechitic-Sorbian'): # PL + Sorbian
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
         description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
-    elif 'North Slavic' in regions: # CZ
+    elif word.in_region('North Slavic'): # CZ
         patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
         repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/'
@@ -121,7 +121,7 @@ def toWestSlavic(word, regions=[], **kwargs):
     #             new_form += post_syls[i].syl
     #     return new_form
 
-    # if word.etymon == 'sôlĭ' and 'Lechitic' in regions:
+    # if word.etymon == 'sôlĭ' and word.in_region('Lechitic'):
     #     word.transform(WestSlavicWeakYers)
     word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ > ∅')
 

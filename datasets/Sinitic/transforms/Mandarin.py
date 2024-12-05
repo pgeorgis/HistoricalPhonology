@@ -43,12 +43,12 @@ def MC2Mandarin(word, regions=[], **kwargs):
     )
     
     # Tonal split triggered by merger of voiced with voiceless consonants
-    if 'Beijing' in regions:
+    if word.in_region('Beijing'):
         tone1 = '⁵⁵' # high level ˥ [⁵⁵]
         tone2 = '³⁵' # mid-rising ˧˥ [³⁵]
         tone3 = '²¹⁴' # falling-rising ˨˩˦ [²¹⁴]
         tone4 = '⁵¹' # high falling ˥˩ [⁵¹]
-    elif 'Sichuan' in regions:
+    elif word.in_region('Sichuan'):
         tone1 = '⁵⁵' # high level ˥ [⁵⁵]
         tone2 = '²¹' # low-falling ˨˩ [²¹]
         tone3 = '⁵³' # high-falling ˥˨ [⁵³]
@@ -57,7 +57,7 @@ def MC2Mandarin(word, regions=[], **kwargs):
         raise NotImplementedError
     # Checked syllables
     # Southwestern Mandarin (Sichuan)
-    if 'Sichuan' in regions:
+    if word.in_region('Sichuan'):
         word.sub_syl('(?<=̚)$', tone2, syl_type='ALL', description='Southwestern Mandarin: checked syllables acquire tone 2')
     word.multisub(
         patterns=[
@@ -102,14 +102,14 @@ def MC2Mandarin(word, regions=[], **kwargs):
     
     # /ɑ/ > /a/ except before /ŋ, w/
     # Sichuan: everywhere
-    if 'Sichuan' not in regions:
+    if not word.in_region('Sichuan'):
         word.sub('ɑ(?![ŋw])', 'a', description='/ɑ/ > /a/ except before /ŋ, w/')
     else:
         word.sub('ɑ', 'a', description='/ɑ/ > /a/')
     
     # Southeast Mandarin: /w/ > /v/ before /u/
     # else: /w/ > ∅ before /u/
-    if 'Sichuan' in regions:
+    if word.in_region('Sichuan'):
         word.sub('w(?=u)', 'v', description='/w/ > /v/ before /u/')
     else:
         word.sub('w(?=u)', '', description='/w/ > ∅ before /u/')

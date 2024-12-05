@@ -1,9 +1,9 @@
 from histphon.reconstruction import Lect, Reflex
 from histphon.constants import vowels, tonemes
 
-def Old2MiddleChinese(word, pos='', **kwargs):
+def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
     word = Reflex(word)
-    word.set_stage('Middle Chinese')
+    word.set_stage('Middle Chinese', add_regions=regions)
 
     # /Cr/ initial sequence becomes velarized /Cˠ/
     word.sub_syl(r'^(.+)r(?=.+)', r'\1ˠ', syl_type='ALL', description='/Cr/ initial sequence becomes velarized /Cˠ/')

@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 import editdistance
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
+from histphon.constants import ALT_FORM_SEP_CH, TRANSCRIPTION_SEP_CH
 from histphon.utils import strip_ch
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import _is_vowel, segment_ipa
@@ -36,42 +37,44 @@ class ReconstructionFile:
         except ValueError:
             raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
         columns = header.split(sep)
-        pos = 'POS' in [c.upper().strip() for c in columns]
+        pos_regex = re.compile(r'^\s*P(art)? *Of? *S(peech)?\s*$', re.IGNORECASE)
+        pos = any(pos_regex.match(c.strip()) for c in columns)
         if pos:
             pos_i = 0
-            pos_regex = re.compile(r'^\s*P(art)? *Of? *S(peech)?\s*$', re.IGNORECASE)
             for c in columns:
                 if pos_regex.match(c):
                     pos_i += columns.index(c)
                     break
+        else:
+            pos_i = None
         try:
             ancestor_i = columns.index(ancestor)
         except ValueError:
             raise ValueError(f'Error: ancestor "{ancestor}" not found in {input_file}')
 
-        languages = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [ancestor_i, concept_i, pos_i]]
-        
+        doculects = [header.split(sep)[i] for i in range(len(header.split(sep))) if i not in [ancestor_i, concept_i, pos_i]]
         test_data = defaultdict(lambda:defaultdict(lambda:[]))
-        for line in contents[1:]:
+        for line in contents[1:]:  # from 1 onwards = starting from line after header
             line = line.split(sep)
             concept = line[concept_i]
             if pos:
                 pos_tag = line[pos_i].strip()
             else:
                 pos_tag = ''
-                pos_i = None
-            reflexes = [line[i] for i in range(len(line)) if i not in [ancestor_i, concept_i, pos_i]]
-            try:
-                etymonOrth, etymonPhon = line[ancestor_i].split(' / ')
-            except ValueError:
-                etymonOrth, etymonPhon = None, line[ancestor_i]
+            reflexes = [line[i].strip() for i in range(len(line)) if i not in [ancestor_i, concept_i, pos_i]]
+            etymonForm = line[ancestor_i].strip()
+            transcription_split_regex = re.compile(rf'\s+{re.escape(TRANSCRIPTION_SEP_CH)}\s+')
+            if transcription_split_regex.search(etymonForm):
+                etymonOrth, etymonPhon = re.split(transcription_split_regex, etymonForm)
+            else:
+                etymonOrth, etymonPhon = None, etymonForm
             if etymonPhon != '':
-                for lang, reflex in zip(languages, reflexes):
+                for lang, reflex in zip(doculects, reflexes):
                     if reflex != '':
                         if not self.exclude_irregular and not reflex.startswith(IRREGULAR_CH) and not reflex.startswith(LOANWORD_CH):
-                            phonForms = reflex.split(' / ')[-1].split('~')
+                            phonForms = re.split(re.escape(ALT_FORM_SEP_CH), re.split(transcription_split_regex, reflex)[-1])
                             phonForms = map(normalize_ipa_ch, phonForms)
-                            orthForms = reflex.split(' / ')[0].split('~')
+                            orthForms = re.split(re.escape(ALT_FORM_SEP_CH), re.split(transcription_split_regex, reflex)[0])
                             test_data[(concept, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
         return test_data
     

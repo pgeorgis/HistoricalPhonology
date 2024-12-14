@@ -11,6 +11,6 @@ lang_functions = {
 }
 
 if __name__ == "__main__":
-    test_reconstruction(default_file='data/BalticReconstruction.csv', 
+    test_reconstruction(data_file='data/BalticReconstruction.csv', 
                         default_ancestor='Proto-Baltic',
                         lang_functions=lang_functions)

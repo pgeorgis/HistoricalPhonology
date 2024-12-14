@@ -10,7 +10,7 @@ def MC2Mandarin(word, regions=[], **kwargs):
     word.set_stage('Old Mandarin')
     word.sub('ɱ', 'v', description='/ɱ/ > /v/')
     word.sub('ɳ', 'n')
-    word.sub_syl(rf'ɻ(?![${tonemes}])', 'ʒ', syl_type='ALL', description='/ɻ/ > /ʒ/')
+    word.sub(rf'([^{vowels}][ː̃]*|^)ɻ', 'ʒ', description='/ɻ/ > /ʒ/')
     
     # Retroflex stops and palatal affricates merge with retroflex affricates
     word.multisub(

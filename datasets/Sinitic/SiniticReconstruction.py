@@ -14,28 +14,39 @@ from transforms.Jin import Jin
 from transforms.Mandarin import Mandarin, Sichuanese
 from transforms.SinoXenic import SinoVietnamese, SinoKorean, SinoJapanese
 
-lang_functions = {
-    'Middle Chinese':MiddleChinese,
-    'Mandarin (Beijing)':Mandarin,
-    'Sichuanese (Chengdu)':Sichuanese,
-    'Jin (Taiyuan)':Jin,
-    'Xiang (Changsha)':NewXiang,
-    'Wu (Shanghai)':Shanghainese,
-    'Gan (Nanchang)':Gan,
-    'Cantonese (Hong Kong)':Cantonese,
-    'Hoisanese (Taishan)':Hoisanese,
-    'Sixian Hakka (Miaoli)':Sixian,
-    'Meixian Hakka (Guangdong)':Meixian,
-    'Min Bei (Jian’ou)':MinBei,
-    'Min Dong (Fuzhou)':Fuzhounese, #Fuzhounese Min Dong
-    'Min Nan (Teochew)':Teochew,
-    'Min Nan (Taipei)':Hokkien, #Taiwanese Hokkien 
-    'Sino-Vietnamese (Hanoi)':SinoVietnamese,
-    'Sino-Korean':SinoKorean,
-    'Sino-Japanese':SinoJapanese 
+ancestral_tree = {
+    "name": "Old Chinese",
+    "descendants": {
+        "Middle Chinese": {
+            "name": "Middle Chinese",
+            "lect": MiddleChinese,
+            "descendants": {
+                "Mandarin (Beijing)": Mandarin,
+                "Sichuanese (Chengdu)": Sichuanese,
+                "Jin (Taiyuan)": Jin,
+                "Xiang (Changsha)": NewXiang,
+                "Wu (Shanghai)": Shanghainese,
+                "Gan (Nanchang)": Gan,
+                "Cantonese (Hong Kong)": Cantonese,
+                "Hoisanese (Taishan)": Hoisanese,
+                "Sixian Hakka (Miaoli)": Sixian,
+                "Meixian Hakka (Guangdong)": Meixian,
+                "Sino-Vietnamese (Hanoi)": SinoVietnamese,
+                "Sino-Korean": SinoKorean,
+                "Sino-Japanese": SinoJapanese 
+            }
+        },
+        "Min": {
+            "descendants": {
+                "Min Bei (Jian’ou)": MinBei,
+                "Min Dong (Fuzhou)": Fuzhounese, #Fuzhounese Min Dong
+                "Min Nan (Teochew)": Teochew,
+                "Min Nan (Taipei)": Hokkien, #Taiwanese Hokkien
+            }
+        }
+    }
 }
 
-if __name__ == "__main__":
-    test_reconstruction(default_file='data/SiniticReconstruction.csv', 
-                        default_ancestor='Old Chinese',
-                        lang_functions=lang_functions)
+if __name__ == "__main__": 
+    test_reconstruction(data_file="data/SiniticReconstruction.csv", 
+                        ancestral_tree=ancestral_tree)

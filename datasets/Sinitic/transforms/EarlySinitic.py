@@ -2,7 +2,6 @@ from histphon.reconstruction import Lect, Reflex
 from histphon.constants import vowels, tonemes
 
 def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
-    word = Reflex(word)
     word.set_stage('Middle Chinese', add_regions=regions)
 
     # /Cr/ initial sequence becomes velarized /Cˠ/
@@ -118,7 +117,7 @@ def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
 
     # Tonogenesis
     # Non-checked syllables acquire level tone
-    word.sub(r'(?<=[^ptk̚ʔs])$', '˦', description='Non-checked syllables acquire level tone')
+    word.sub(r'(?<=[^ptk̚ʔs˩˨˧˦˥])$', '˦', description='Non-checked syllables acquire level tone')
     # Final /ʔ/ > rising tone, loss of glottalized consonant
     word.sub('ʔ$', '˧˥', description='Syllables ending in /ʔ/ acquire rising tone')
     # Final /s/ > falling tone (via what? /h/?)
@@ -142,8 +141,8 @@ def Early2LateMiddleChinese(word, pos='', **kwargs):
     # Voiced stops and affricates become voiced aspirated
     word.sub(r'([bdɡʣ]|ɖ͡ʐ)', r'\1ʰ', description='Voiced stops and affricates become voiced aspirated')
 
-    # /ɨ/ > /j/
-    word.sub('ɨ', 'j', uncertain=True)
+    # Postvocalic /ɨ/ > /j/
+    word.sub(rf'(?<=[{vowels}])ɨ(?!$)', 'j', uncertain=True)
 
     # Loss of velarization
     word.sub('ˠ', '', description='Loss of velarization', uncertain=True)

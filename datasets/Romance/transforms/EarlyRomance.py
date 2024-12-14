@@ -2,12 +2,11 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Reflex
 from histphon.reconstruction import Lect
 
+
 def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
-    word = Reflex(word, pos=pos, regions=regions)
-    word.set_stage('Vulgar Latin/Proto-Romance')
+    word.set_stage('Vulgar Latin/Proto-Romance', add_regions=regions)
 
     # Multiword expressions re-analized as single phonological word
     word.sub('‿', '', description='Multiword expressions re-analized as single phonological word')
@@ -104,7 +103,7 @@ def ContinentalRomance(word, **kwargs):
     )
 
     #Final /-er/ > /-re/, /-or/ > /-ro/
-    word.sub(r'([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ > /rE, rO/')
+    word.sub(r'(?<!^)([eɛoɔ])r$', r'r\1', 'Metathesis of final /Er, Or/ > /rE, rO/')
 
     return word
 

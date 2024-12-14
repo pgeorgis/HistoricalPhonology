@@ -7,27 +7,41 @@ from datasets.Slavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
 from datasets.Slavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
 from datasets.Slavic.transforms.SouthSlavic import Slovenian, Croatian, Macedonian, Bulgarian
 
-lang_functions = {
-    'Czech':Czech,
-    'Slovak':Slovak,
-    'Upper Sorbian':UpperSorbian,
-    'Lower Sorbian':LowerSorbian,
-    'Polish':Polish,
-    'Kashubian':Kashubian,
-    'Ukrainian':Ukrainian,
-    'Belarusian':Belarusian,
-    'Russian':Russian,
-    'Bulgarian':Bulgarian,
-    'Macedonian':Macedonian,
-    #'Serbian':Serbian,
-    'Štokavian':Croatian,
-    #'Čakavian (Cres)':CresChakavian,
-    #'Čakavian (Istra)':IstrianChakavian,
-    #'Kajkavian':Kajkavian,
-    'Slovenian':Slovenian,
+ancestral_tree = {
+    "name": "Proto-Balto-Slavic",
+    "descendants": [
+        {
+            "name": "Proto-Slavic",
+            "descendants": {
+                "Czech":Czech,
+                "Slovak":Slovak,
+                "Upper Sorbian":UpperSorbian,
+                "Lower Sorbian":LowerSorbian,
+                "Polish":Polish,
+                "Kashubian":Kashubian,
+                "Ukrainian":Ukrainian,
+                "Belarusian":Belarusian,
+                "Russian":Russian,
+                "Bulgarian":Bulgarian,
+                "Macedonian":Macedonian,
+                #"Serbian":Serbian,
+                "Štokavian":Croatian,
+                #"Čakavian (Cres)":CresChakavian,
+                #"Čakavian (Istra)":IstrianChakavian,
+                #"Kajkavian":Kajkavian,
+                "Slovenian":Slovenian,
+            }
+        },
+        # {
+        #     "name": "Proto-East Baltic",
+        #     "descendants": {
+        #         "Lithuanian": Lithuanian,
+        #         "Latvian": Latvian
+        #     }
+        # }
+    ]
 }
 
 if __name__ == "__main__":
-    test_reconstruction(default_file='data/SlavicReconstruction.csv', 
-                        default_ancestor='Proto-Slavic',
-                        lang_functions=lang_functions)
+    test_reconstruction(data_file='data/SlavicReconstruction.csv', 
+                        ancestral_tree=ancestral_tree)

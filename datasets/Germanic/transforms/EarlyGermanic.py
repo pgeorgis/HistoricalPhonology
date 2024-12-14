@@ -7,7 +7,6 @@ from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
-    word = Reflex(word, pos=pos)
     word.set_stage('Northwest Germanic', add_regions=regions)
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable

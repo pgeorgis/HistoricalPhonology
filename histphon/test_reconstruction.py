@@ -292,6 +292,7 @@ def parse_args(default_file):
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-f','--file', default=default_file, help='Reconstruction input file')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-a', '--ancestor', default=None, help='Ancestral variety to use as starting point of derivation')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
     parser.add_argument('--exclude_irregular', action='store_true', dest='warn_unused', help='Exclude irregular forms from tests')
@@ -304,7 +305,14 @@ def get_lects(args, ancestral_tree):
     if args.langs is None:
         return parse_ancestral_tree(ancestral_tree)
     else:
-        return args.langs
+        ancestors, tips = parse_ancestral_tree(ancestral_tree)
+        filtered_tips = {label:lect for label, lect in tips.items() if label in args.langs}
+        filtered_ancestors = {
+            ancestor: descendants
+            for ancestor, descendants in ancestors.items()
+            if any(tip in ancestors[ancestor] for tip in filtered_tips)
+        }
+        return filtered_ancestors, filtered_tips
 
 
 def parse_ancestral_tree(data):
@@ -344,15 +352,18 @@ def parse_ancestral_tree(data):
     return ancestor_keys, tips
 
 
-def derive_forms(args, lang_functions):
-    langs = get_lects(args, lang_functions)
+def derive_forms(args, ancestral_tree):
+    ancestors, tips = get_lects(args, ancestral_tree)
     for word in args.words:
-        for lang in langs:
+        for lect_label, lect in tips.items():
             s = ''
-            func = lang_functions[lang].reflex
-            reflex = func(word)
-            l1 = f'{args.ancestor} /{word}/'
-            l2 = f'\t>{lang}: /{reflex.form}/ ({reflex.n_changes} changes)'
+            reflex = lect.reflex(word, start_from=args.ancestor)
+            if args.ancestor is None:
+                ancestor_label = list(ancestors.keys())[0]
+            else:
+                ancestor_label = args.ancestor
+            l1 = f'{ancestor_label} /{word}/'
+            l2 = f'\t>{lect_label}: /{reflex.form}/ ({reflex.n_changes} changes)'
             s += '\n\n' + l1 + '\n' + l2
             changes = reflex.trace_changes()
             s += '\n' + changes
@@ -362,7 +373,6 @@ def derive_forms(args, lang_functions):
 
 def run_test(args, ancestral_tree):
     if args.words is not None:
-        breakpoint()
         derive_forms(args, ancestral_tree)
 
     if 'test' in args.do:

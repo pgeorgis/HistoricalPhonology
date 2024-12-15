@@ -1,6 +1,6 @@
-Czech: 62.0% [75/121]
+Czech: 61.5% [75/122]
 Average 7.2 innovations
-Average similarity of predicted forms to etyma: 86.1%
+Average similarity of predicted forms to etyma: 85.91%
 
 Czech phones: 30 consonants, 16 vowels
 Consonants: b, c, d, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, ɟ, ɦ, ɲ, ʃ, ʒ, ʦ, ʧ, ˈl̩, ˈr̩
@@ -129,6 +129,22 @@ STAGE 3: CZECH
 ɦlas > ɦlˈas	Stress fixed on first syllable
 ɦlˈas > ɦlˈaːs	Czech vowel length conditioned by syllable structure and morphology
 ɦlˈaːs		Final form
+
+<Proto-Balto-Slavic "HEAD": /ɡalˀwáːˀ/ <galˀwā́ˀ>
+	>Czech: */ɦlˈaːːwa/ - /ɦlˈava/ <hlava> [-0.38]
+ɡalˀwáːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡalˀwáːˀ > ɡaľwá̌ː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡaľwá̌ː > ɡlaː̌wá̌ː	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+STAGE 3: CZECH-SLOVAK
+ɡlaː̌wá̌ː > ɦlaː̌wá̌ː	/ɡ/ > /ɦ/
+STAGE 4: CZECH
+ɦlaː̌wá̌ː > ɦlaːːwá̌ː	Old acute accent becomes distinctive vowel length in pre-final syllables: /V̌/ > /Vː/
+ɦlaːːwá̌ː > ɦlaːːwaː	Loss of other pitch accents
+ɦlaːːwaː > ɦlˈaːːwaː	Stress fixed on first syllable
+ɦlˈaːːwaː > ɦlˈaːːwa	Czech vowel length conditioned by syllable structure and morphology
+ɦlˈaːːwa		Final form
 
 <Proto-Slavic "HEAD": /ɡolvaˀ/ <golvȁ>
 	>Czech: */ɦlˈaːva/ - /ɦlˈava/ <hlava> [-0.14]

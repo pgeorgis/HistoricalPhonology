@@ -1,6 +1,6 @@
-Ukrainian: 63.0% [75/119]
+Ukrainian: 62.5% [75/120]
 Average 7.5 innovations
-Average similarity of predicted forms to etyma: 85.71%
+Average similarity of predicted forms to etyma: 85.41%
 
 Ukrainian phones: 37 consonants, 14 vowels
 Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ
@@ -128,6 +128,23 @@ STAGE 3: UKRAINIAN
 ɣoɫʲˈis > ɦoɫʲˈis	/ɣ/ > /ɦ/
 ɦoɫʲˈis > ɦɔɫʲˈis	/o/ > /ɔ/
 ɦɔɫʲˈis		Final form
+
+<Proto-Balto-Slavic "HEAD": /ɡalˀwáːˀ/ <galˀwā́ˀ>
+	>Ukrainian: */ɦɐˈɫʋˈɑ̌/ - /ɦɔɫɔʋˈɑ/ <голова> [-0.5]
+ɡalˀwáːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡalˀwáːˀ > ɡaľwá̌ː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ɡaľwá̌ː > ɡaˈlwˈǎː	Pitch accent becomes stress accent
+ɡaˈlwˈǎː > ɡaˈlwˈǎ	Loss of vowel length
+ɡaˈlwˈǎ > ɡaˈɫwˈǎ	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+ɡaˈɫwˈǎ > ɣaˈɫwˈǎ	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+ɣaˈɫwˈǎ > ɦaˈɫwˈǎ	/ɣ/ > /ɦ/
+ɦaˈɫwˈǎ > ɦaˈɫʋˈǎ	/v, w/ merged as /ʋ~w~ʍ/
+ɦaˈɫʋˈǎ > ɦɐˈɫʋˈɑ̌	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɦɐˈɫʋˈɑ̌		Final form
 
 <Proto-Slavic "CITY": /ɡôːrdŭ/ <gôrdъ>
 	>Ukrainian: */ɦɔrʲˈid/ - /ɦˈɔrɔd/ <город> [-0.57]

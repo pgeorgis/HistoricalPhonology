@@ -44,5 +44,5 @@ ancestral_tree = {
 }
 
 if __name__ == "__main__":
-    test_reconstruction(data_file='data/SlavicReconstruction.csv', 
+    test_reconstruction(data_file='data/BaltoSlavicReconstruction.csv', 
                         ancestral_tree=ancestral_tree)

@@ -1,3 +1,4 @@
+from functools import lru_cache
 import os
 import re
 import sys
@@ -8,6 +9,8 @@ from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 
+
+@lru_cache(maxsize=None)
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
 
@@ -517,6 +520,7 @@ def GalloRhaetian(word, **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def OilArpitan(word, **kwargs):
     word.set_stage('Oïl-Arpitan')
 
@@ -876,6 +880,7 @@ def Oil2FrancoProvencal(word, **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def Oil2OldFrench(word, **kwargs):
 
     #EARLY OLD FRENCH
@@ -964,6 +969,7 @@ def Oil2OldFrench(word, **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def Old2LateOldFrench(word, **kwargs):
     #LATE OLD FRENCH, c. 1250–1300
     word.set_stage('Late Old French')
@@ -1085,6 +1091,7 @@ def Old2LateOldFrench(word, **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def Old2MiddleFrench(word, metropolitan=True, **kwargs):
 
     #MIDDLE FRENCH, c. 1500
@@ -1121,6 +1128,7 @@ def Old2MiddleFrench(word, metropolitan=True, **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 
     #EARLY MODERN FRENCH, c. 1700

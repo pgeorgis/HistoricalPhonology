@@ -1,6 +1,8 @@
+from functools import lru_cache
 from histphon.reconstruction import Lect, Reflex
 from histphon.constants import vowels, tonemes
 
+@lru_cache(maxsize=None)
 def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle Chinese', add_regions=regions)
 
@@ -125,6 +127,7 @@ def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
 
     return word
 
+@lru_cache(maxsize=None)
 def Early2LateMiddleChinese(word, pos='', **kwargs):
     word.set_stage('Late Middle Chinese')
 

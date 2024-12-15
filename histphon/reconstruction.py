@@ -3,6 +3,7 @@ import re
 from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
 import logging
+from histphon.utils import make_hashable
 from phonUtils.syllables import syllabify
 
 logging.basicConfig(
@@ -104,6 +105,7 @@ class Lect:
                 r.rules = x.rules
                 r.rule_counter = x.rule_counter
             for stage, transform, args in components:
+                args = make_hashable(args)
                 if start_from is not None and not starting_point_found:
                     inherit_phonological_rules(transform)
                 elif start_from is None or (starting_point_found and stage != start_from):
@@ -117,6 +119,7 @@ class Lect:
         return func
 
     def reflex(self, form, start_from=None, pos='', **kwargs):
+        kwargs = make_hashable(kwargs)
         if isinstance(form, str):
             form = Reflex(form, pos=pos, regions=self.regions, **kwargs)
         return self.recipe(form, start_from=start_from, **kwargs)

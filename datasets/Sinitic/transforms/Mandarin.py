@@ -1,3 +1,4 @@
+from functools import lru_cache
 import os
 import sys
 from pathlib import Path
@@ -6,6 +7,7 @@ from transforms.EarlySinitic import LateMiddleChinese
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, tonemes
 
+@lru_cache(maxsize=None)
 def MC2Mandarin(word, regions=[], **kwargs):
     word.set_stage('Old Mandarin')
     word.sub('ɱ', 'v', description='/ɱ/ > /v/')

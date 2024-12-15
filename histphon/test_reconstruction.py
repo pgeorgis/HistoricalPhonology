@@ -9,7 +9,7 @@ import logging
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.constants import ALT_FORM_SEP_CH, IRREGULAR_CH, LOANWORD_CH, TRANSCRIPTION_SEP_CH
 from histphon.reconstruction import Lect
-from histphon.utils import strip_ch
+from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import _is_vowel, segment_ipa
 
@@ -109,12 +109,20 @@ class ReconstructionFile:
     def test(self, tips, **kwargs):
         for lect_name, lect in tips.items():
             lect_label = re.sub(' ', '', lect_name)
-            test_forms(lect_name, lect, test_data=self.content, log=f'test/{lect_label}.txt', **kwargs)
+            test_forms(
+                lect_name,
+                lect,
+                test_data=self.content,
+                ancestors=self.ancestors,
+                log=f'test/{lect_label}.txt',
+                **kwargs
+            )
 
 
 def test_forms(lect_name,
                lect,
                test_data,
+               ancestors,
                trace_incorrect=True,
                trace_correct=True,
                warn_unused=False,
@@ -122,6 +130,7 @@ def test_forms(lect_name,
                verbose=False,
                dist_func=length_norm_LD,
                **kwargs):
+    n_ancestors = len(ancestors)               
     ref_langs = set(l for entry in test_data for l in test_data[entry])
     if lect_name not in ref_langs:
         logger.warning(f'No references found for {lect_name}! Skipping.')
@@ -147,11 +156,30 @@ def test_forms(lect_name,
                 else:
                     consonants.add(phone)
             if hyp in phonRefs:
-                correct.append((concept, ancestor, etymonOrth, etymonPhon, reflex, refs))
+                correct.append(
+                    {
+                        "concept": concept,
+                        "ancestor": ancestor,
+                        "etymonOrth": etymonOrth,
+                        "etymonPhon": etymonPhon,
+                        "reflex": reflex,
+                        "refs": refs,
+                    }
+                )
                 changes.append(reflex.getNchanges())
             else:
                 dist = min([dist_func(hyp, ref) for ref in phonRefs])
-                incorrect.append((concept, ancestor, etymonOrth, etymonPhon, reflex, refs, dist))
+                incorrect.append(
+                    {
+                        "concept": concept,
+                        "ancestor": ancestor,
+                        "etymonOrth": etymonOrth,
+                        "etymonPhon": etymonPhon,
+                        "reflex": reflex,
+                        "refs": refs,
+                        "dist": dist,
+                    }
+                )
                 sims.append(1-dist)
             all_reflexes.append(reflex)
     n_correct = len(correct)
@@ -172,7 +200,14 @@ def test_forms(lect_name,
     s += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
     s += f'\nVowels: {", ".join(sorted(list(vowels)))}'
     if trace_incorrect:
-        for concept, ancestor, etymonOrth, etymonPhon, reflex, refs, dist in incorrect:
+        for entry in incorrect:
+            concept = entry["concept"]
+            ancestor = entry["ancestor"]
+            etymonOrth = entry["etymonOrth"]
+            etymonPhon = entry["etymonPhon"]
+            reflex = entry["reflex"]
+            refs = entry["refs"]
+            dist = entry["dist"]
             hyp = reflex.form
             orthRefs = [pair[0] for pair in refs]
             phonRefs = [pair[-1] for pair in refs]
@@ -187,7 +222,34 @@ def test_forms(lect_name,
             s += '\n\n' + l1 + '\n' + l2 + '\n' + changes
 
     if trace_correct:
-        for concept, ancestor, etymonOrth, etymonPhon, reflex, refs in correct:
+        for entry in correct:
+            concept = entry["concept"]
+            ancestor = entry["ancestor"]
+            etymonOrth = entry["etymonOrth"]
+            etymonPhon = entry["etymonPhon"]
+            reflex = entry["reflex"]
+            refs = entry["refs"]
+            
+            # If a form can be correctly derived from multiple ancestral starting points,
+            # skip from later starting points and include only the earliest starting point
+            if n_ancestors > 1:
+                skip_outer = False
+                for ancestor_x in ancestors:
+                    if ancestor in ancestors[ancestor_x]:
+                        duplicate_from_ancestor = match_dicts_from_list(
+                            correct,
+                            filter_dict = {
+                                "concept": concept,
+                                "ancestor": ancestor_x,
+                                "refs": refs,
+                            }
+                        )
+                        if len(duplicate_from_ancestor) > 0:
+                            skip_outer = True
+                            break
+                if skip_outer:
+                    continue
+
             hyp = reflex.form
             orthRefs = [pair[0] for pair in refs]
             phonRefs = [pair[-1] for pair in refs]
@@ -223,6 +285,7 @@ def test_forms(lect_name,
             os.makedirs(os.path.dirname(log))
         with open(log, 'w') as f:
             f.write(s)
+
 
 def parse_args(default_file):
     parser = argparse.ArgumentParser()

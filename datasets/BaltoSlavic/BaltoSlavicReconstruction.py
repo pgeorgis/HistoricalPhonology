@@ -14,23 +14,23 @@ ancestral_tree = {
         {
             "name": "Proto-Slavic",
             "descendants": {
-                "Czech":Czech,
-                "Slovak":Slovak,
-                "Upper Sorbian":UpperSorbian,
-                "Lower Sorbian":LowerSorbian,
-                "Polish":Polish,
-                "Kashubian":Kashubian,
-                "Ukrainian":Ukrainian,
-                "Belarusian":Belarusian,
-                "Russian":Russian,
-                "Bulgarian":Bulgarian,
-                "Macedonian":Macedonian,
-                #"Serbian":Serbian,
-                "Štokavian":Croatian,
-                #"Čakavian (Cres)":CresChakavian,
-                #"Čakavian (Istra)":IstrianChakavian,
-                #"Kajkavian":Kajkavian,
-                "Slovenian":Slovenian,
+                "Czech": Czech,
+                "Slovak": Slovak,
+                "Upper Sorbian": UpperSorbian,
+                "Lower Sorbian": LowerSorbian,
+                "Polish": Polish,
+                "Kashubian": Kashubian,
+                "Ukrainian": Ukrainian,
+                "Belarusian": Belarusian,
+                "Russian": Russian,
+                "Bulgarian": Bulgarian,
+                "Macedonian": Macedonian,
+                #"Serbian": Serbian,
+                "Štokavian": Croatian,
+                #"Čakavian (Cres)": CresChakavian,
+                #"Čakavian (Istra)": IstrianChakavian,
+                #"Kajkavian": Kajkavian,
+                "Slovenian": Slovenian,
             }
         },
         {
@@ -43,6 +43,6 @@ ancestral_tree = {
     ]
 }
 
-if __name__ == "__main__":
+if __name__ == "__main__": 
     test_reconstruction(data_file='data/BaltoSlavicReconstruction.csv', 
                         ancestral_tree=ancestral_tree)

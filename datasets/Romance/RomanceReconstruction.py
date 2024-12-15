@@ -11,34 +11,35 @@ from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Liguri
 from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, MeglenoRomanian, Aromanian
-from transforms.Sardinian import Logudorese, Campidanese
+from transforms.Sardinian import Nuorese, Logudorese, Campidanese
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 ancestral_tree = {
     "name": "Latin",
     "descendants": {
-        'Logudorese':Logudorese,
-        'Campidanese':Campidanese,
-        'Romanian':Romanian,
-        'Megleno-Romanian':MeglenoRomanian,
-        'Aromanian':Aromanian,
-        'Dalmatian':Dalmatian,
-        'Sicilian':Sicilian,
-        'Neapolitan':Neapolitan,
-        'Corsican':Corsican,
-        'Italian':Italian,
-        'Venetian':Venetian,
-        'Bellunese':Bellunese,
-        'Emilian':Emilian,
-        'Romagnol':Romagnol,
-        'Ligurian':Ligurian,
-        'Western Lombard':WestLombard,
-        'Eastern Lombard':EastLombard,
-        'Piedmontese':Piedmontese,
-        'Friulian':Friulian,
-        'Ladin':Ladin,
-        'Romansch':Romansch,
-        'Franco-Provençal':FrancoProvencal,
+        'Logudorese': Logudorese,
+        'Nuorese': Nuorese,
+        'Campidanese': Campidanese,
+        'Romanian': Romanian,
+        'Megleno-Romanian': MeglenoRomanian,
+        'Aromanian': Aromanian,
+        'Dalmatian': Dalmatian,
+        'Sicilian': Sicilian,
+        'Neapolitan': Neapolitan,
+        'Corsican': Corsican,
+        'Italian': Italian,
+        'Venetian': Venetian,
+        'Bellunese': Bellunese,
+        'Emilian': Emilian,
+        'Romagnol': Romagnol,
+        'Ligurian': Ligurian,
+        'Western Lombard': WestLombard,
+        'Eastern Lombard': EastLombard,
+        'Piedmontese': Piedmontese,
+        'Friulian': Friulian,
+        'Ladin': Ladin,
+        'Romansch': Romansch,
+        'Franco-Provençal': FrancoProvencal,
         'Old French': {
             'name': 'Old French',
             'lect': OldFrench,
@@ -47,26 +48,26 @@ ancestral_tree = {
                     'name': 'Middle French',
                     'lect': MiddleFrench,
                     'descendants': {
-                        'Québécois French':Quebecois,
-                        'French':ModernFrench,
+                        'Québécois French': Quebecois,
+                        'French': ModernFrench,
                     }
                 }
             }
         },
-        'Auvergnat':Auvergnat,
-        'Provençal':Provencal,
-        'Lengadocian':Lengadocian,
-        'Gascon':Gascon,
-        'Catalan':Catalan,
-        'Valencian':Valencian,
-        'Spanish':Spanish,
-        'Asturian':Asturian,
-        'Galician':Galician,
-        'Portuguese':Portuguese,
-        'Brazilian Portuguese':BrazilianPortuguese,
+        'Auvergnat': Auvergnat,
+        'Provençal': Provencal,
+        'Lengadocian': Lengadocian,
+        'Gascon': Gascon,
+        'Catalan': Catalan,
+        'Valencian': Valencian,
+        'Spanish': Spanish,
+        'Asturian': Asturian,
+        'Galician': Galician,
+        'Portuguese': Portuguese,
+        'Brazilian Portuguese': BrazilianPortuguese,
     }
 }
 
-if __name__ == "__main__":
+if __name__ == "__main__": 
     test_reconstruction(data_file='data/RomanceReconstruction.csv',
                         ancestral_tree=ancestral_tree)

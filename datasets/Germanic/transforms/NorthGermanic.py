@@ -42,8 +42,8 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
 
     # /z/ > /ʀ/
     word.multisub(
-        patterns=['z', '(?<=[ptkfɸθ])s$'],
-        repls=['ʀ', 'ʀ'],
+        patterns=['z(?!$)', 'z$', '(?<=[ptkfɸθ])s$'],
+        repls=['ʀ', 'ʀ̥', 'ʀ̥'],
         description='/z/ > /ʀ/')
 
     # /ɸ, β/ > /f, v/
@@ -114,7 +114,7 @@ def toProtoNorse(word, pos='', regions=[], **kwargs):
 
     # Feminine nouns lose inflectional /-ʀ/, unless immediately preceded by a stressed vowel
     if word.pos == 'NOUN_FEM':
-        word.sub('ʀ$', '',
+        word.sub('ʀ̥$', '',
                  exception=[rf'ˈ([{vowels}]ː?([{vowels}]̯)?)$'],
                  description='Feminine nouns lose inflectional /-ʀ/')
 
@@ -264,7 +264,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
             # Subsequent reduction of consonant clusters
             # /ðs/ > /ds/ > /ts/
             word.multisub(
-                patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr])$', 'ðs'],
+                patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr]̥?)$', 'ðs'],
                 repls=[r'\1', r'\1\2', 'ʦ'],
                 description='Consonant cluster reduction'
             )
@@ -279,8 +279,8 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # Assimilation or elision of inflectional /ʀ/
     #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
-    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
-    word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)([lns])[rʀ]$', r'\1\2', exception=[r'([lns])\1$'], description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)([lns])[rʀ]̥?$', r'\1\2', exception=[r'([lns])\1$'], description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
 
     # Nasal vowels merge with oral vowels
     word.sub('̃', '', description='Nasal vowels merge with oral vowels')
@@ -297,13 +297,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
 
         # Loss of inflectional /ʀ/
-        word.if_inhistory(
-            hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
-            stage='Proto-Norse',
-            patterns=[r'ʀ$'],
-            repls=[''],
-            match=True,
-            description='Loss of inflectional /ʀ/')
+        # word.if_inhistory(
+        #     hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
+        #     stage='Proto-Norse',
+        #     patterns=[r'ʀ$'],
+        #     repls=[''],
+        #     match=True,
+        #     description='Loss of inflectional /ʀ/')
+        word.sub('ʀ̥$', '', description='Loss of inflectional /ʀ/')
         Norse_R_umlaut()
 
         # Vowels lengthen if followed by only a single consonant
@@ -341,7 +342,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
         # Palatalization of velars before front vowels in Old West Norse
         word.multisub(
             patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
-                      r'([jiɪeɛyʏæ]ː?)([rl]̥?)?k(?!r?$)',
+                      r'([jiɪeɛyʏæ]ː?)([rl]̥?)?k(?!r?[̥̊]?$)',
                     '(?<!ɡ)ɡ(?=ˈ?[jiɪeɛyʏæ])',
                     'x(?=ˈ?[jiɪeɛyʏæ])',
                     'h(?=j)',
@@ -771,13 +772,14 @@ def toOldNorwegian(word, pos='', regions=[], **kwargs):
     word.sub('w', 'v', description='/w/ merged with /v/')
 
     # Loss of inflectional /ʀ/
-    word.if_inhistory(
-        hist_patterns=[rf'([^rj{vowels}](i?j)?[{vowels}]?)(z|(?<=[pfθtθkx])s)$'],
-        stage='Proto-Norse',
-        patterns=[r'r$'],
-        repls=[''],
-        match=True,
-        description='Loss of inflectional /r/')
+    # word.if_inhistory(
+    #     hist_patterns=[rf'([^rj{vowels}](i?j)?[{vowels}]?)(z|(?<=[pfθtθkx])s)$'],
+    #     stage='Proto-Norse',
+    #     patterns=[r'r$'],
+    #     repls=[''],
+    #     match=True,
+    #     description='Loss of inflectional /r/')
+    word.sub('[rʀ]̥$', '', description='Loss of inflectional /ʀ/')
 
     # Voiceless sonorants merged with voiced equivalents
     word.sub(r'([mnŋɲlr])̥', r'\1', description='Voiceless sonorants merged with voiced equivalents')
@@ -890,7 +892,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     word.set_stage('Insular West Norse')
 
     # /u/ is inserted between a consonant and word-final /r/
-    word.sub(fr'(?<=[{consonants}])r$', 'ur', description='/u/ is inserted between a consonant and word-final /r/')
+    word.sub(fr'(?<=[{consonants}])r(̥)?$', r'ur\1', description='/u/ is inserted between a consonant and word-final /r/')
 
     # Voiceless stops preaspirated also before /n, l, r/
     word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
@@ -951,8 +953,8 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         description='Voicing distinction lost on stops and affricates'
     )
 
-    # /r/ > /ɹ/
-    word.sub('r', 'ɹ', description='/r/ > /ɹ/')
+    # /r, r̥/ > /ɹ/
+    word.sub('r̥?', 'ɹ', description='/r, r̥/ > /ɹ/')
 
     # /ɹt͡n/ cluster simplifies to /t͡n/
     word.sub('ɹt͡n', 't͡n', description='/ɹt͡n/ cluster simplifies to /t͡n/')

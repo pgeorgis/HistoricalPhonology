@@ -8,6 +8,14 @@ from histphon.reconstruction import Lect
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):
     word.set_stage("Proto-East Baltic")
+
+    # Satemization
+    word.multisub(
+        patterns=['kʲ', 'ɡʲ'],
+        repls=['sʲ', 'zʲ'],
+        description='Satemization: /kʲ, ɡʲ/ > /sʲ, zʲ/'
+    )
+    
     return word
 
 def toLithuanian(word, pos='', regions=[], **kwargs):
@@ -25,10 +33,12 @@ ProtoEastBaltic = Lect(
 
 Lithuanian = Lect(
     name = "Lithuanian",
+    ancestor = ProtoEastBaltic,
     innovations = [toLithuanian]
 )
 
 Latvian = Lect(
     name = "Latvian",
+    ancestor = ProtoEastBaltic,
     innovations = [toLatvian]
 )

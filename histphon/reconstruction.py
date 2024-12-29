@@ -1,9 +1,15 @@
+import copy
 import re
 from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
-
+import logging
 from phonUtils.syllables import syllabify
 
+logging.basicConfig(
+    level=logging.DEBUG,
+    format='%(asctime)s - %(levelname)s - %(message)s'
+)
+logger = logging.getLogger(__name__)
 
 class Region:
     def __init__(self, name, macroregion=None):
@@ -35,7 +41,7 @@ class Lect:
 
         # Phylogenetic functions can accept an optional "regions" argument to allow regional variations to sound changes
         # Any regions a Lect is initialized with will be passed to all ancestral stages to generate a region-specific recipe
-        self.regions = regions
+        self.regions = set(regions)
         self.compile_regions()
 
         # Innovations: list of additional sound change transformations (functions) to apply,
@@ -65,7 +71,7 @@ class Lect:
                 all_regions.append(region)
             else:
                 all_regions.extend(region.regions)
-        self.regions = set(all_regions)
+        self.regions.update(set(all_regions))
 
     def compile_recipe(self):
         # Inherit all sound changes from ancestors with any regional variations
@@ -77,20 +83,43 @@ class Lect:
                     kwargs['regions'] = self.regions
                 else:
                     kwargs = {'regions':self.regions}
-                components.append((transform, kwargs))
+                components.append((stage.name, transform, kwargs))
 
         # Chain component functions into a single "recipe" of sound changes for the lect
-        def recipe(form, components, **kwargs):
+        def recipe(form, components, start_from=None, **kwargs):
             r = form
-            for transform, args in components:
-                r = transform(r, **args, **kwargs)
+            starting_point_found = False
+            all_stages = [stage for stage, _, _ in components]
+            if start_from is not None and start_from not in all_stages:
+                # If starting point lect is not listed as one of the stages
+                # assume all stages are to be used and default to no explicit starting point
+                start_from = None
+            def inherit_phonological_rules(stage_transform):
+                # Inherit properties such as phonological rules or constraints
+                # from earlier stages, insofar as they have not been ended,
+                # without applying sound changes from those stages
+                x = copy.deepcopy(r)
+                x = stage_transform(x, **args, **kwargs)
+                r.illegal_sequences = x.illegal_sequences
+                r.rules = x.rules
+                r.rule_counter = x.rule_counter
+            for stage, transform, args in components:
+                if start_from is not None and not starting_point_found:
+                    inherit_phonological_rules(transform)
+                elif start_from is None or (starting_point_found and stage != start_from):
+                    r = transform(r, **args, **kwargs)
+                if start_from is not None and stage == start_from:
+                    starting_point_found = True
+                    inherit_phonological_rules(transform)
             return r
 
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
         return func
 
-    def reflex(self, form, **kwargs):
-        return self.recipe(form, **kwargs)
+    def reflex(self, form, start_from=None, pos='', **kwargs):
+        if isinstance(form, str):
+            form = Reflex(form, pos=pos, regions=self.regions, **kwargs)
+        return self.recipe(form, start_from=start_from, **kwargs)
 
 class Reflex:
     def __init__(self, form, pos='', regions=None):
@@ -330,7 +359,8 @@ class Reflex:
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
             if stage not in self.stages:
-                raise KeyError(f'Error: word has no stage "{stage}"')
+                logger.warning(f'Reflex has no stage "{stage}"! Skipping history-based change.')
+                return
             earlier_forms = set(self.stages[stage])
         else:
             earlier_forms = set(self.forms[:-1])

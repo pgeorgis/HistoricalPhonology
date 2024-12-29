@@ -12,3 +12,9 @@ vowels = ''.join(vowels)
 sonorants = ''.join(sonorants)
 obstruents = ''.join(obstruents)
 tonemes = ''.join(tonemes)
+
+# Data parsing
+TRANSCRIPTION_SEP_CH = "/"
+ALT_FORM_SEP_CH = "~"
+IRREGULAR_CH = "**"
+LOANWORD_CH = "*>"

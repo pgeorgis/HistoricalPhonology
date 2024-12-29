@@ -1,12 +1,12 @@
-Hoisanese (Taishan): 0.0% [0/153]
+Hoisanese (Taishan): 0.0% [0/309]
 Average 0 innovations
-Average similarity of predicted forms to etyma: 17.82%
+Average similarity of predicted forms to etyma: 16.83%
 
 Hoisanese (Taishan) phones: 31 consonants, 7 vowels
 Consonants: f, h, j, k, kʰ, k̚, l, m, m̩, n, p, pʰ, s, t, tʰ, t̚, v, w, ², ²², ²¹, ³², ³³, ŋ, ɬ, ʦ, ʦʰ, ᵐb, ᵑɡ, ⁵⁵, ⁿd
 Vowels: a, e, i, u, ɔ, ɛ, ɵ
 
-"LOVE": /qɯːds/ <愛>
+<Old Chinese "LOVE": /qɯːds/ <愛>
 	>Hoisanese (Taishan): */ʔʌi˥˩/ - /wɔj³³/ <oi¹> [-1.0]
 qɯːds		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -17,7 +17,12 @@ qɯːds > ʔɯːds	/q/ > /ʔ~h/
 ʔʌis > ʔʌi˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ʔʌi˥˩		Final form
 
-"PEACE": /qaːn/ <安>
+<Middle Chinese "LOVE": /ʔʌi˥˩/ <愛>
+	>Hoisanese (Taishan): */ʔʌi˥˩/ - /wɔj³³/ <oi¹> [-1.0]
+ʔʌi˥˩		Etymon
+ʔʌi˥˩		Final form
+
+<Old Chinese "PEACE": /qaːn/ <安>
 	>Hoisanese (Taishan): */ʔɑn˦/ - /wɔn³³/ <on1> [-0.8]
 qaːn		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -26,7 +31,12 @@ qaːn > ʔaːn	/q/ > /ʔ~h/
 ʔɑn > ʔɑn˦	Non-checked syllables acquire level tone
 ʔɑn˦		Final form
 
-"EIGHT": /preːd/ <八>
+<Middle Chinese "PEACE": /ʔɑn˦/ <安>
+	>Hoisanese (Taishan): */ʔɑn˦/ - /wɔn³³/ <on1> [-0.8]
+ʔɑn˦		Etymon
+ʔɑn˦		Final form
+
+<Old Chinese "EIGHT": /preːd/ <八>
 	>Hoisanese (Taishan): */pɛt̚/ - /pat̚³³/ <bat1> [-0.5]
 preːd		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -39,7 +49,14 @@ STAGE 2: LATE MIDDLE CHINESE
 pˠɛt̚ > pɛt̚	Loss of velarization [UNCERTAIN]
 pɛt̚		Final form
 
-"HUNDRED": /praːɡ/ <百>
+<Middle Chinese "EIGHT": /pˠɛt̚/ <八>
+	>Hoisanese (Taishan): */pɛt̚/ - /pat̚³³/ <bat1> [-0.5]
+pˠɛt̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+pˠɛt̚ > pɛt̚	Loss of velarization [UNCERTAIN]
+pɛt̚		Final form
+
+<Old Chinese "HUNDRED": /praːɡ/ <百>
 	>Hoisanese (Taishan): */pæk̚/ - /pak̚³³/ <bak¹> [-0.5]
 praːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -51,7 +68,14 @@ STAGE 2: LATE MIDDLE CHINESE
 pˠæk̚ > pæk̚	Loss of velarization [UNCERTAIN]
 pæk̚		Final form
 
-"NORTH": /pɯːɡ/ <北>
+<Middle Chinese "HUNDRED": /pˠæk̚/ <百>
+	>Hoisanese (Taishan): */pæk̚/ - /pak̚³³/ <bak¹> [-0.5]
+pˠæk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+pˠæk̚ > pæk̚	Loss of velarization [UNCERTAIN]
+pæk̚		Final form
+
+<Old Chinese "NORTH": /pɯːɡ/ <北>
 	>Hoisanese (Taishan): */pək̚/ - /pak̚⁵⁵/ <bak²> [-0.5]
 pɯːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -60,7 +84,12 @@ pɯːk > pɯːk̚	Stops in syllable coda are unreleased
 pɯːk̚ > pək̚	/ɯː/ > /ə/
 pək̚		Final form
 
-"ORIGIN": /pɯːnʔ/ <本>
+<Middle Chinese "NORTH": /pək̚/ <北>
+	>Hoisanese (Taishan): */pək̚/ - /pak̚⁵⁵/ <bak²> [-0.5]
+pək̚		Etymon
+pək̚		Final form
+
+<Old Chinese "ORIGIN": /pɯːnʔ/ <本>
 	>Hoisanese (Taishan): */pən˧˥/ - /pwɔn⁵⁵/ <bon²> [-0.67]
 pɯːnʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -68,18 +97,25 @@ pɯːnʔ > pənʔ	/ɯː/ > /ə/
 pənʔ > pən˧˥	Syllables ending in /ʔ/ acquire rising tone
 pən˧˥		Final form
 
-"NOT": /pɯʔ/ <不>
-	>Hoisanese (Taishan): */fu˧˥/ - /put̚⁵⁵/ <but²> [-0.83]
+<Middle Chinese "ORIGIN": /puən˧˥/ <本>
+	>Hoisanese (Taishan): */puən˧˥/ - /pwɔn⁵⁵/ <bon²> [-0.67]
+puən˧˥		Etymon
+puən˧˥		Final form
+
+<Old Chinese "NOT": /pɯʔ/ <不>
+	>Hoisanese (Taishan): */pɨu˧˥/ - /put̚⁵⁵/ <but²> [-0.83]
 pɯʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 pɯʔ > pɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
 pɨuʔ > pɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-pɨu˧˥ > pju˧˥	/ɨ/ > /j/ [UNCERTAIN]
-pju˧˥ > fu˧˥	/pj/ + back vowel > /f~v/
-fu˧˥		Final form
+pɨu˧˥		Final form
 
-"VEGETABLE": /sʰɯːs/ <菜>
+<Middle Chinese "NOT": /pɨut̚/ <不>
+	>Hoisanese (Taishan): */pɨut̚/ - /put̚⁵⁵/ <but²> [-0.5]
+pɨut̚		Etymon
+pɨut̚		Final form
+
+<Old Chinese "VEGETABLE": /sʰɯːs/ <菜>
 	>Hoisanese (Taishan): */ʦʰə˥˩/ - /tʰwɔj³³/ <toi¹> [-0.86]
 sʰɯːs		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -88,7 +124,12 @@ sʰəs > ʦʰəs	/sʰ/ > /ʦʰ/
 ʦʰəs > ʦʰə˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ʦʰə˥˩		Final form
 
-"GRASS": /sʰuːʔ/ <草>
+<Middle Chinese "VEGETABLE": /ʦʰʌi˥˩/ <菜>
+	>Hoisanese (Taishan): */ʦʰʌi˥˩/ - /tʰwɔj³³/ <toi¹> [-0.86]
+ʦʰʌi˥˩		Etymon
+ʦʰʌi˥˩		Final form
+
+<Old Chinese "GRASS": /sʰuːʔ/ <草>
 	>Hoisanese (Taishan): */ʦʰɑu˧˥/ - /tʰaw⁵⁵/ <tau²> [-0.83]
 sʰuːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -97,7 +138,12 @@ sʰɑuʔ > ʦʰɑuʔ	/sʰ/ > /ʦʰ/
 ʦʰɑuʔ > ʦʰɑu˧˥	Syllables ending in /ʔ/ acquire rising tone
 ʦʰɑu˧˥		Final form
 
-"TEA": /rlaː/ <茶>
+<Middle Chinese "GRASS": /ʦʰɑu˧˥/ <草>
+	>Hoisanese (Taishan): */ʦʰɑu˧˥/ - /tʰaw⁵⁵/ <tau²> [-0.83]
+ʦʰɑu˧˥		Etymon
+ʦʰɑu˧˥		Final form
+
+<Old Chinese "TEA": /rlaː/ <茶>
 	>Hoisanese (Taishan): */ɖa˦/ - /ʦʰa²²/ <ca³> [-0.8]
 rlaː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -108,18 +154,28 @@ STAGE 2: LATE MIDDLE CHINESE
 ɖˠa˦ > ɖa˦	Loss of velarization [UNCERTAIN]
 ɖa˦		Final form
 
-"LONG": /daŋ/ <長>
-	>Hoisanese (Taishan): */ɖjɐŋ˦/ - /ʦʰjaŋ²²/ <ciang³> [-0.71]
+<Middle Chinese "TEA": /ɖˠa˦/ <茶>
+	>Hoisanese (Taishan): */ɖa˦/ - /ʦʰa²²/ <ca³> [-0.8]
+ɖˠa˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɖˠa˦ > ɖa˦	Loss of velarization [UNCERTAIN]
+ɖa˦		Final form
+
+<Old Chinese "LONG": /daŋ/ <長>
+	>Hoisanese (Taishan): */ɖɨɐŋ˦/ - /ʦʰjaŋ²²/ <ciang³> [-0.86]
 daŋ		Etymon
 STAGE 1: MIDDLE CHINESE
 daŋ > dɨɐŋ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 dɨɐŋ > ɖɨɐŋ	/t, d/ > /ʈ, ɖ/ before /ɨ/
 ɖɨɐŋ > ɖɨɐŋ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ɖɨɐŋ˦ > ɖjɐŋ˦	/ɨ/ > /j/ [UNCERTAIN]
-ɖjɐŋ˦		Final form
+ɖɨɐŋ˦		Final form
 
-"VEHICLE": /kʰlia/ <車>
+<Middle Chinese "LONG": /ɖɨɐŋ˦/ <長>
+	>Hoisanese (Taishan): */ɖɨɐŋ˦/ - /ʦʰjaŋ²²/ <ciang³> [-0.86]
+ɖɨɐŋ˦		Etymon
+ɖɨɐŋ˦		Final form
+
+<Old Chinese "VEHICLE": /kʰlia/ <車>
 	>Hoisanese (Taishan): */ʨʰia˦/ - /ʦʰjɛ³³/ <cie¹> [-0.83]
 kʰlia		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -129,7 +185,12 @@ kʰia > ʨʰia	/k, t/ > /ʨ/ before /i/
 ʨʰia > ʨʰia˦	Non-checked syllables acquire level tone
 ʨʰia˦		Final form
 
-"BECOME": /dieŋ/ <成>
+<Middle Chinese "VEHICLE": /ʨʰia˦/ <車>
+	>Hoisanese (Taishan): */ʨʰia˦/ - /ʦʰjɛ³³/ <cie¹> [-0.83]
+ʨʰia˦		Etymon
+ʨʰia˦		Final form
+
+<Old Chinese "BECOME": /dieŋ/ <成>
 	>Hoisanese (Taishan): */ʥieŋ˦/ - /sjaŋ²²/ <siang³> [-0.83]
 dieŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -137,19 +198,27 @@ dieŋ > ʥieŋ	/d/ > /ʥ/ before /i/
 ʥieŋ > ʥieŋ˦	Non-checked syllables acquire level tone
 ʥieŋ˦		Final form
 
-"INSECT": /lʼuŋ/ <蟲>
-	>Hoisanese (Taishan): */ɖjuŋ˦/ - /ʦʰɵŋ²²/ <cuung³> [-0.83]
+<Middle Chinese "BECOME": /ʥieŋ˦/ <成>
+	>Hoisanese (Taishan): */ʥieŋ˦/ - /sjaŋ²²/ <siang³> [-0.83]
+ʥieŋ˦		Etymon
+ʥieŋ˦		Final form
+
+<Old Chinese "INSECT": /lʼuŋ/ <蟲>
+	>Hoisanese (Taishan): */ɖɨuŋ˦/ - /ʦʰɵŋ²²/ <cuung³> [-0.83]
 lʼuŋ		Etymon
 STAGE 1: MIDDLE CHINESE
 lʼuŋ > lʼɨuŋ	Short /ɯ, u/ > /ɨu~iɪ/
 lʼɨuŋ > dɨuŋ	/lʼ/ > /d/
 dɨuŋ > ɖɨuŋ	/t, d/ > /ʈ, ɖ/ before /ɨ/
 ɖɨuŋ > ɖɨuŋ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ɖɨuŋ˦ > ɖjuŋ˦	/ɨ/ > /j/ [UNCERTAIN]
-ɖjuŋ˦		Final form
+ɖɨuŋ˦		Final form
 
-"EXIT": /kʰliuds/ <出>
+<Middle Chinese "INSECT": /ɖɨuŋ˦/ <蟲>
+	>Hoisanese (Taishan): */ɖɨuŋ˦/ - /ʦʰɵŋ²²/ <cuung³> [-0.83]
+ɖɨuŋ˦		Etymon
+ɖɨuŋ˦		Final form
+
+<Old Chinese "EXIT": /kʰliuds/ <出>
 	>Hoisanese (Taishan): */ʨʰiui˥˩/ - /ʦʰut̚⁵⁵/ <cut²> [-0.86]
 kʰliuds		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -159,7 +228,12 @@ kʰiuis > ʨʰiuis	/k, t/ > /ʨ/ before /i/
 ʨʰiuis > ʨʰiui˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ʨʰiui˥˩		Final form
 
-"RIVER": /kʰion/ <川>
+<Middle Chinese "EXIT": /t͡ɕʰiuit̚/ <出>
+	>Hoisanese (Taishan): */t͡ɕʰiuit̚/ - /ʦʰut̚⁵⁵/ <cut²> [-0.78]
+t͡ɕʰiuit̚		Etymon
+t͡ɕʰiuit̚		Final form
+
+<Old Chinese "RIVER": /kʰion/ <川>
 	>Hoisanese (Taishan): */ʨʰiɪjon˦/ - /ʦʰun³³/ <cun¹> [-0.88]
 kʰion		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -171,18 +245,26 @@ STAGE 2: LATE MIDDLE CHINESE
 ʨʰiɪɨon˦ > ʨʰiɪjon˦	/ɨ/ > /j/ [UNCERTAIN]
 ʨʰiɪjon˦		Final form
 
-"SPRING": /tʰjun/ <春>
-	>Hoisanese (Taishan): */ʨʰjjun˦/ - /ʦʰun³³/ <cun¹> [-0.71]
+<Middle Chinese "RIVER": /ʨʰiuɛn˦/ <川>
+	>Hoisanese (Taishan): */ʨʰiuɛn˦/ - /ʦʰun³³/ <cun¹> [-0.71]
+ʨʰiuɛn˦		Etymon
+ʨʰiuɛn˦		Final form
+
+<Old Chinese "SPRING": /tʰjun/ <春>
+	>Hoisanese (Taishan): */ʨʰjɨun˦/ - /ʦʰun³³/ <cun¹> [-0.71]
 tʰjun		Etymon
 STAGE 1: MIDDLE CHINESE
 tʰjun > tʰjɨun	Short /ɯ, u/ > /ɨu~iɪ/
 tʰjɨun > ʨʰjɨun	/k, t/ > /ʨ/ before /i/
 ʨʰjɨun > ʨʰjɨun˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ʨʰjɨun˦ > ʨʰjjun˦	/ɨ/ > /j/ [UNCERTAIN]
-ʨʰjjun˦		Final form
+ʨʰjɨun˦		Final form
 
-"VINEGAR": /sʰaːɡs/ <醋>
+<Middle Chinese "SPRING": /ʨʰiuɪn˦/ <春>
+	>Hoisanese (Taishan): */ʨʰiuɪn˦/ - /ʦʰun³³/ <cun¹> [-0.71]
+ʨʰiuɪn˦		Etymon
+ʨʰiuɪn˦		Final form
+
+<Old Chinese "VINEGAR": /sʰaːɡs/ <醋>
 	>Hoisanese (Taishan): */ʦʰɑk̚˥˩/ - /tʰu³³/ <tu¹> [-0.86]
 sʰaːɡs		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -193,7 +275,12 @@ sʰɑɡs > ʦʰɑɡs	/sʰ/ > /ʦʰ/
 ʦʰɑk˥˩ > ʦʰɑk̚˥˩	Stops in syllable coda are unreleased
 ʦʰɑk̚˥˩		Final form
 
-"BIG": /daːds/ <大>
+<Middle Chinese "VINEGAR": /ʦʰuo˥˩/ <醋>
+	>Hoisanese (Taishan): */ʦʰuo˥˩/ - /tʰu³³/ <tu¹> [-0.67]
+ʦʰuo˥˩		Etymon
+ʦʰuo˥˩		Final form
+
+<Old Chinese "BIG": /daːds/ <大>
 	>Hoisanese (Taishan): */dʰɑi˥˩/ - /aj³²/ <ai⁵> [-1.0]
 daːds		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -204,7 +291,21 @@ STAGE 2: LATE MIDDLE CHINESE
 dɑi˥˩ > dʰɑi˥˩	Voiced stops and affricates become voiced aspirated
 dʰɑi˥˩		Final form
 
-"EARTH": /lʼels/ <地>
+<Middle Chinese "BIG": /dɑi˥˩/ <大>
+	>Hoisanese (Taishan): */dʰɑi˥˩/ - /aj³²/ <ai⁵> [-1.0]
+dɑi˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+dɑi˥˩ > dʰɑi˥˩	Voiced stops and affricates become voiced aspirated
+dʰɑi˥˩		Final form
+
+<Middle Chinese "BIG": /dɑ˥˩/ <大>
+	>Hoisanese (Taishan): */dʰɑ˥˩/ - /aj³²/ <ai⁵> [-1.0]
+dɑ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+dɑ˥˩ > dʰɑ˥˩	Voiced stops and affricates become voiced aspirated
+dʰɑ˥˩		Final form
+
+<Old Chinese "EARTH": /lʼels/ <地>
 	>Hoisanese (Taishan): */dʰiɪ˥˩/ - /ej³²/ <ei⁵> [-1.0]
 lʼels		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -216,7 +317,14 @@ STAGE 2: LATE MIDDLE CHINESE
 diɪ˥˩ > dʰiɪ˥˩	Voiced stops and affricates become voiced aspirated
 dʰiɪ˥˩		Final form
 
-"HOLE": /doːŋs/ <洞>
+<Middle Chinese "EARTH": /diɪ˥˩/ <地>
+	>Hoisanese (Taishan): */dʰiɪ˥˩/ - /ej³²/ <ei⁵> [-1.0]
+diɪ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+diɪ˥˩ > dʰiɪ˥˩	Voiced stops and affricates become voiced aspirated
+dʰiɪ˥˩		Final form
+
+<Old Chinese "HOLE": /doːŋs/ <洞>
 	>Hoisanese (Taishan): */dʰuŋ˥˩/ - /ɵŋ³²/ <uung⁵> [-0.83]
 doːŋs		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -226,7 +334,14 @@ STAGE 2: LATE MIDDLE CHINESE
 duŋ˥˩ > dʰuŋ˥˩	Voiced stops and affricates become voiced aspirated
 dʰuŋ˥˩		Final form
 
-"EAST": /toːŋ/ <東>
+<Middle Chinese "HOLE": /duŋ˥˩/ <洞>
+	>Hoisanese (Taishan): */dʰuŋ˥˩/ - /ɵŋ³²/ <uung⁵> [-0.83]
+duŋ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+duŋ˥˩ > dʰuŋ˥˩	Voiced stops and affricates become voiced aspirated
+dʰuŋ˥˩		Final form
+
+<Old Chinese "EAST": /toːŋ/ <東>
 	>Hoisanese (Taishan): */tuŋ˦/ - /ɵŋ³³/ <uung¹> [-1.0]
 toːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -234,7 +349,12 @@ toːŋ > tuŋ	/oː/ > /u/
 tuŋ > tuŋ˦	Non-checked syllables acquire level tone
 tuŋ˦		Final form
 
-"MANY": /ʔlʼaːl/ <多>
+<Middle Chinese "EAST": /tuŋ˦/ <東>
+	>Hoisanese (Taishan): */tuŋ˦/ - /ɵŋ³³/ <uung¹> [-1.0]
+tuŋ˦		Etymon
+tuŋ˦		Final form
+
+<Old Chinese "MANY": /ʔlʼaːl/ <多>
 	>Hoisanese (Taishan): */tɑ˦/ - /wɔ³³/ <o¹> [-1.0]
 ʔlʼaːl		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -245,7 +365,12 @@ tɑl > tɑ	Loss of /l/ in syllable coda
 tɑ > tɑ˦	Non-checked syllables acquire level tone
 tɑ˦		Final form
 
-"KINDNESS": /qɯːn/ <恩>
+<Middle Chinese "MANY": /tɑ˦/ <多>
+	>Hoisanese (Taishan): */tɑ˦/ - /wɔ³³/ <o¹> [-1.0]
+tɑ˦		Etymon
+tɑ˦		Final form
+
+<Old Chinese "KINDNESS": /qɯːn/ <恩>
 	>Hoisanese (Taishan): */ʔən˦/ - /jin³³/ <yin¹> [-0.8]
 qɯːn		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -254,7 +379,12 @@ qɯːn > ʔɯːn	/q/ > /ʔ~h/
 ʔən > ʔən˦	Non-checked syllables acquire level tone
 ʔən˦		Final form
 
-"SON": /ŋie/ <兒>
+<Middle Chinese "KINDNESS": /ʔən˦/ <恩>
+	>Hoisanese (Taishan): */ʔən˦/ - /jin³³/ <yin¹> [-0.8]
+ʔən˦		Etymon
+ʔən˦		Final form
+
+<Old Chinese "SON": /ŋie/ <兒>
 	>Hoisanese (Taishan): */ɻie˦/ - /ᵑɡej²²/ <ngei³> [-0.83]
 ŋie		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -264,8 +394,15 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵie˦ > ɻie˦	/ɲ~ȵ/ > /ɻ/
 ɻie˦		Final form
 
-"AND": /njɯ/ <而>
-	>Hoisanese (Taishan): */ɻjju˦/ - /ᵑɡej²¹/ <ngei4> [-0.83]
+<Middle Chinese "SON": /ȵie˦/ <兒>
+	>Hoisanese (Taishan): */ɻie˦/ - /ᵑɡej²²/ <ngei³> [-0.83]
+ȵie˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵie˦ > ɻie˦	/ɲ~ȵ/ > /ɻ/
+ɻie˦		Final form
+
+<Old Chinese "AND": /njɯ/ <而>
+	>Hoisanese (Taishan): */ɻjɨu˦/ - /ᵑɡej²¹/ <ngei4> [-1.0]
 njɯ		Etymon
 STAGE 1: MIDDLE CHINESE
 njɯ > njɨu	Short /ɯ, u/ > /ɨu~iɪ/
@@ -273,10 +410,16 @@ njɨu > ȵjɨu	/n, ŋ/ > /ȵ/ before /i/
 ȵjɨu > ȵjɨu˦	Non-checked syllables acquire level tone
 STAGE 2: LATE MIDDLE CHINESE
 ȵjɨu˦ > ɻjɨu˦	/ɲ~ȵ/ > /ɻ/
-ɻjɨu˦ > ɻjju˦	/ɨ/ > /j/ [UNCERTAIN]
-ɻjju˦		Final form
+ɻjɨu˦		Final form
 
-"TWO": /niis/ <二>
+<Middle Chinese "AND": /ȵɨ/ <而>
+	>Hoisanese (Taishan): */ɻɨ/ - /ᵑɡej²¹/ <ngei4> [-1.0]
+ȵɨ		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵɨ > ɻɨ	/ɲ~ȵ/ > /ɻ/
+ɻɨ		Final form
+
+<Old Chinese "TWO": /niis/ <二>
 	>Hoisanese (Taishan): */ɻiɪ˥˩/ - /ᵑɡej³²/ <ngei⁵> [-1.0]
 niis		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -287,7 +430,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiɪ˥˩ > ɻiɪ˥˩	/ɲ~ȵ/ > /ɻ/
 ɻiɪ˥˩		Final form
 
-"LAW": /pqab/ <法>
+<Middle Chinese "TWO": /ȵiɪ˥˩/ <二>
+	>Hoisanese (Taishan): */ɻiɪ˥˩/ - /ᵑɡej³²/ <ngei⁵> [-1.0]
+ȵiɪ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵiɪ˥˩ > ɻiɪ˥˩	/ɲ~ȵ/ > /ɻ/
+ɻiɪ˥˩		Final form
+
+<Old Chinese "LAW": /pqab/ <法>
 	>Hoisanese (Taishan): */pʉɐp̚/ - /fat̚⁵⁵/ <fat²> [-1.0]
 pqab		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -298,7 +448,12 @@ pʔap̚ > pʔʉɐp̚	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 pʔʉɐp̚ > pʉɐp̚	Cluster reduction
 pʉɐp̚		Final form
 
-"SEND": /pad/ <發>
+<Middle Chinese "LAW": /pɨɐp̚/ <法>
+	>Hoisanese (Taishan): */pɨɐp̚/ - /fat̚⁵⁵/ <fat²> [-1.0]
+pɨɐp̚		Etymon
+pɨɐp̚		Final form
+
+<Old Chinese "SEND": /pad/ <發>
 	>Hoisanese (Taishan): */pʉɐt̚/ - /fat̚³³/ <fat¹> [-0.83]
 pad		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -307,18 +462,29 @@ pat > pat̚	Stops in syllable coda are unreleased
 pat̚ > pʉɐt̚	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 pʉɐt̚		Final form
 
-"COOKED RICE": /bons/ <飯>
-	>Hoisanese (Taishan): */bʰjon˥˩/ - /fan³²/ <fan⁵> [-0.86]
+<Middle Chinese "SEND": /pʉɐt̚/ <發>
+	>Hoisanese (Taishan): */pʉɐt̚/ - /fat̚³³/ <fat¹> [-0.83]
+pʉɐt̚		Etymon
+pʉɐt̚		Final form
+
+<Old Chinese "COOKED RICE": /bons/ <飯>
+	>Hoisanese (Taishan): */bʰɨon˥˩/ - /fan³²/ <fan⁵> [-0.86]
 bons		Etymon
 STAGE 1: MIDDLE CHINESE
 bons > bɨons	/o/ > /ɨo/
 bɨons > bɨon˥˩	Syllables ending in /s/ acquire departing (falling) tone
 STAGE 2: LATE MIDDLE CHINESE
 bɨon˥˩ > bʰɨon˥˩	Voiced stops and affricates become voiced aspirated
-bʰɨon˥˩ > bʰjon˥˩	/ɨ/ > /j/ [UNCERTAIN]
-bʰjon˥˩		Final form
+bʰɨon˥˩		Final form
 
-"DIRECTION": /paŋ/ <方>
+<Middle Chinese "COOKED RICE": /bʉɐn˥˩/ <飯>
+	>Hoisanese (Taishan): */bʰʉɐn˥˩/ - /fan³²/ <fan⁵> [-0.86]
+bʉɐn˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+bʉɐn˥˩ > bʰʉɐn˥˩	Voiced stops and affricates become voiced aspirated
+bʰʉɐn˥˩		Final form
+
+<Old Chinese "DIRECTION": /paŋ/ <方>
 	>Hoisanese (Taishan): */pʉɐŋ˦/ - /fɔŋ³³/ <fong¹> [-1.0]
 paŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -326,30 +492,39 @@ paŋ > pʉɐŋ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 pʉɐŋ > pʉɐŋ˦	Non-checked syllables acquire level tone
 pʉɐŋ˦		Final form
 
-"FLY": /pɯl/ <飛>
-	>Hoisanese (Taishan): */fu˦/ - /fej³³/ <fei¹> [-0.8]
+<Middle Chinese "DIRECTION": /pʉɐŋ˦/ <方>
+	>Hoisanese (Taishan): */pʉɐŋ˦/ - /fɔŋ³³/ <fong¹> [-1.0]
+pʉɐŋ˦		Etymon
+pʉɐŋ˦		Final form
+
+<Old Chinese "FLY": /pɯl/ <飛>
+	>Hoisanese (Taishan): */pɨu˦/ - /fej³³/ <fei¹> [-1.0]
 pɯl		Etymon
 STAGE 1: MIDDLE CHINESE
 pɯl > pɨul	Short /ɯ, u/ > /ɨu~iɪ/
 pɨul > pɨu	Loss of /l/ in syllable coda
 pɨu > pɨu˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-pɨu˦ > pju˦	/ɨ/ > /j/ [UNCERTAIN]
-pju˦ > fu˦	/pj/ + back vowel > /f~v/
-fu˦		Final form
+pɨu˦		Final form
 
-"DIVIDE": /pɯn/ <分>
-	>Hoisanese (Taishan): */fun˦/ - /fun³³/ <fun¹> [-0.4]
+<Middle Chinese "FLY": /pʉi˦/ <飛>
+	>Hoisanese (Taishan): */pʉi˦/ - /fej³³/ <fei¹> [-1.0]
+pʉi˦		Etymon
+pʉi˦		Final form
+
+<Old Chinese "DIVIDE": /pɯn/ <分>
+	>Hoisanese (Taishan): */pɨun˦/ - /fun³³/ <fun¹> [-0.8]
 pɯn		Etymon
 STAGE 1: MIDDLE CHINESE
 pɯn > pɨun	Short /ɯ, u/ > /ɨu~iɪ/
 pɨun > pɨun˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-pɨun˦ > pjun˦	/ɨ/ > /j/ [UNCERTAIN]
-pjun˦ > fun˦	/pj/ + back vowel > /f~v/
-fun˦		Final form
+pɨun˦		Final form
 
-"WIND": /plum/ <風>
+<Middle Chinese "DIVIDE": /pɨun˦/ <分>
+	>Hoisanese (Taishan): */pɨun˦/ - /fun³³/ <fun¹> [-0.8]
+pɨun˦		Etymon
+pɨun˦		Final form
+
+<Old Chinese "WIND": /plum/ <風>
 	>Hoisanese (Taishan): */pim˦/ - /fɵŋ³³/ <fuung¹> [-1.0]
 plum		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -358,30 +533,43 @@ pliɪm > pim	Cluster reduction
 pim > pim˦	Non-checked syllables acquire level tone
 pim˦		Final form
 
-"LUCK": /pɯɡ/ <福>
-	>Hoisanese (Taishan): */fuk̚/ - /fɵk̚⁵⁵/ <fuuk²> [-0.5]
+<Middle Chinese "WIND": /pɨuŋ˦/ <風>
+	>Hoisanese (Taishan): */pɨuŋ˦/ - /fɵŋ³³/ <fuung¹> [-1.0]
+pɨuŋ˦		Etymon
+pɨuŋ˦		Final form
+
+<Old Chinese "LUCK": /pɯɡ/ <福>
+	>Hoisanese (Taishan): */pɨuk̚/ - /fɵk̚⁵⁵/ <fuuk²> [-0.83]
 pɯɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 pɯɡ > pɯk	Final obstruent devoicing
 pɯk > pɯk̚	Stops in syllable coda are unreleased
 pɯk̚ > pɨuk̚	Short /ɯ, u/ > /ɨu~iɪ/
-STAGE 2: LATE MIDDLE CHINESE
-pɨuk̚ > pjuk̚	/ɨ/ > /j/ [UNCERTAIN]
-pjuk̚ > fuk̚	/pj/ + back vowel > /f~v/
-fuk̚		Final form
+pɨuk̚		Final form
 
-"WIFE": /bɯʔ/ <婦 >
-	>Hoisanese (Taishan): */bʰju˧˥/ - /fu²¹/ <fu⁴> [-0.83]
+<Middle Chinese "LUCK": /pɨuk̚/ <福>
+	>Hoisanese (Taishan): */pɨuk̚/ - /fɵk̚⁵⁵/ <fuuk²> [-0.83]
+pɨuk̚		Etymon
+pɨuk̚		Final form
+
+<Old Chinese "WIFE": /bɯʔ/ <婦>
+	>Hoisanese (Taishan): */bʰɨu˧˥/ - /fu²¹/ <fu⁴> [-0.83]
 bɯʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 bɯʔ > bɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
 bɨuʔ > bɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
 STAGE 2: LATE MIDDLE CHINESE
 bɨu˧˥ > bʰɨu˧˥	Voiced stops and affricates become voiced aspirated
-bʰɨu˧˥ > bʰju˧˥	/ɨ/ > /j/ [UNCERTAIN]
-bʰju˧˥		Final form
+bʰɨu˧˥		Final form
 
-"FEEL": /kɯːmʔ/ <感>
+<Middle Chinese "WIFE": /bɨu˧˥/ <婦>
+	>Hoisanese (Taishan): */bʰɨu˧˥/ - /fu²¹/ <fu⁴> [-0.83]
+bɨu˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+bɨu˧˥ > bʰɨu˧˥	Voiced stops and affricates become voiced aspirated
+bʰɨu˧˥		Final form
+
+<Old Chinese "FEEL": /kɯːmʔ/ <感>
 	>Hoisanese (Taishan): */kʌm˧˥/ - /kam⁵⁵/ <gam²> [-0.6]
 kɯːmʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -390,7 +578,12 @@ kəmʔ > kʌmʔ	/ə/ raises to /ʌ/ before /m/
 kʌmʔ > kʌm˧˥	Syllables ending in /ʔ/ acquire rising tone
 kʌm˧˥		Final form
 
-"HIGH": /kaːu/ <高>
+<Middle Chinese "FEEL": /kʌm˧˥/ <感>
+	>Hoisanese (Taishan): */kʌm˧˥/ - /kam⁵⁵/ <gam²> [-0.6]
+kʌm˧˥		Etymon
+kʌm˧˥		Final form
+
+<Old Chinese "HIGH": /kaːu/ <高>
 	>Hoisanese (Taishan): */kɑu˦/ - /kaw³³/ <gau¹> [-0.8]
 kaːu		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -398,8 +591,13 @@ kaːu > kɑu	/aː/ > /ɑ/
 kɑu > kɑu˦	Non-checked syllables acquire level tone
 kɑu˦		Final form
 
-"PUBLIC": /ɡloŋs/ <共>
-	>Hoisanese (Taishan): */ɡʰjoŋ˥˩/ - /kɵŋ³²/ <guung⁵> [-0.86]
+<Middle Chinese "HIGH": /kɑu˦/ <高>
+	>Hoisanese (Taishan): */kɑu˦/ - /kaw³³/ <gau¹> [-0.8]
+kɑu˦		Etymon
+kɑu˦		Final form
+
+<Old Chinese "PUBLIC": /ɡloŋs/ <共>
+	>Hoisanese (Taishan): */ɡʰɨoŋ˥˩/ - /kɵŋ³²/ <guung⁵> [-0.86]
 ɡloŋs		Etymon
 STAGE 1: MIDDLE CHINESE
 ɡloŋs > ɡlɨoŋs	/o/ > /ɨo/
@@ -407,10 +605,16 @@ STAGE 1: MIDDLE CHINESE
 ɡɨoŋs > ɡɨoŋ˥˩	Syllables ending in /s/ acquire departing (falling) tone
 STAGE 2: LATE MIDDLE CHINESE
 ɡɨoŋ˥˩ > ɡʰɨoŋ˥˩	Voiced stops and affricates become voiced aspirated
-ɡʰɨoŋ˥˩ > ɡʰjoŋ˥˩	/ɨ/ > /j/ [UNCERTAIN]
-ɡʰjoŋ˥˩		Final form
+ɡʰɨoŋ˥˩		Final form
 
-"LABOR": /koːŋ/ <工>
+<Middle Chinese "PUBLIC": /ɡɨoŋ˥˩/ <共>
+	>Hoisanese (Taishan): */ɡʰɨoŋ˥˩/ - /kɵŋ³²/ <guung⁵> [-0.86]
+ɡɨoŋ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɡɨoŋ˥˩ > ɡʰɨoŋ˥˩	Voiced stops and affricates become voiced aspirated
+ɡʰɨoŋ˥˩		Final form
+
+<Old Chinese "LABOR": /koːŋ/ <工>
 	>Hoisanese (Taishan): */kuŋ˦/ - /kɵŋ³³/ <guung¹> [-0.6]
 koːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -418,7 +622,12 @@ koːŋ > kuŋ	/oː/ > /u/
 kuŋ > kuŋ˦	Non-checked syllables acquire level tone
 kuŋ˦		Final form
 
-"COUNTRY": /kʷɯːɡ/ <國>
+<Middle Chinese "LABOR": /kuŋ˦/ <工>
+	>Hoisanese (Taishan): */kuŋ˦/ - /kɵŋ³³/ <guung¹> [-0.6]
+kuŋ˦		Etymon
+kuŋ˦		Final form
+
+<Old Chinese "COUNTRY": /kʷɯːɡ/ <國>
 	>Hoisanese (Taishan): */kwək̚/ - /kɔk̚⁵⁵/ <gok²> [-0.67]
 kʷɯːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -428,7 +637,12 @@ kwɯːk > kwɯːk̚	Stops in syllable coda are unreleased
 kwɯːk̚ > kwək̚	/ɯː/ > /ə/
 kwək̚		Final form
 
-"SEA": /hmlɯːʔ/ <海>
+<Middle Chinese "COUNTRY": /kwək̚/ <國>
+	>Hoisanese (Taishan): */kwək̚/ - /kɔk̚⁵⁵/ <gok²> [-0.67]
+kwək̚		Etymon
+kwək̚		Final form
+
+<Old Chinese "SEA": /hmlɯːʔ/ <海>
 	>Hoisanese (Taishan): */hə˧˥/ - /hwɔj⁵⁵/ <hoi²> [-0.83]
 hmlɯːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -437,7 +651,12 @@ hmləʔ > həʔ	Cluster reduction
 həʔ > hə˧˥	Syllables ending in /ʔ/ acquire rising tone
 hə˧˥		Final form
 
-"HAN": /hnaːns/ <漢>
+<Middle Chinese "SEA": /hʌi˧˥/ <海>
+	>Hoisanese (Taishan): */hʌi˧˥/ - /hwɔj⁵⁵/ <hoi²> [-0.83]
+hʌi˧˥		Etymon
+hʌi˧˥		Final form
+
+<Old Chinese "HAN": /hnaːns/ <漢>
 	>Hoisanese (Taishan): */hɑn˥˩/ - /hwɔn³³/ <hon¹> [-0.67]
 hnaːns		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -446,7 +665,12 @@ hnɑns > hɑns	Cluster reduction
 hɑns > hɑn˥˩	Syllables ending in /s/ acquire departing (falling) tone
 hɑn˥˩		Final form
 
-"LINE": /ɡaːŋ/ <行>
+<Middle Chinese "HAN": /hɑn˥˩/ <漢>
+	>Hoisanese (Taishan): */hɑn˥˩/ - /hwɔn³³/ <hon¹> [-0.67]
+hɑn˥˩		Etymon
+hɑn˥˩		Final form
+
+<Old Chinese "LINE": /ɡaːŋ/ <行>
 	>Hoisanese (Taishan): */ɦɑŋ˦/ - /hɔŋ²²/ <hong³> [-0.8]
 ɡaːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -455,7 +679,12 @@ STAGE 1: MIDDLE CHINESE
 ɦɑŋ > ɦɑŋ˦	Non-checked syllables acquire level tone
 ɦɑŋ˦		Final form
 
-"GOOD": /qʰuːʔ/ <好>
+<Middle Chinese "LINE": /ɦɑŋ˦/ <行>
+	>Hoisanese (Taishan): */ɦɑŋ˦/ - /hɔŋ²²/ <hong³> [-0.8]
+ɦɑŋ˦		Etymon
+ɦɑŋ˦		Final form
+
+<Old Chinese "GOOD": /qʰuːʔ/ <好>
 	>Hoisanese (Taishan): */hɑu˧˥/ - /haw⁵⁵/ <hau²> [-0.8]
 qʰuːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -464,7 +693,12 @@ huːʔ > hɑuʔ	/uː/ > /ɑu/
 hɑuʔ > hɑu˧˥	Syllables ending in /ʔ/ acquire rising tone
 hɑu˧˥		Final form
 
-"BLACK": /hmlɯːɡ/ <黑>
+<Middle Chinese "GOOD": /hɑu˧˥/ <好>
+	>Hoisanese (Taishan): */hɑu˧˥/ - /haw⁵⁵/ <hau²> [-0.8]
+hɑu˧˥		Etymon
+hɑu˧˥		Final form
+
+<Old Chinese "BLACK": /hmlɯːɡ/ <黑>
 	>Hoisanese (Taishan): */hək̚/ - /hak̚⁵⁵/ <hak²> [-0.5]
 hmlɯːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -474,7 +708,12 @@ hmlɯːk̚ > hmlək̚	/ɯː/ > /ə/
 hmlək̚ > hək̚	Cluster reduction
 hək̚		Final form
 
-"RED": /ɡoːŋ/ <紅>
+<Middle Chinese "BLACK": /hək̚/ <黑>
+	>Hoisanese (Taishan): */hək̚/ - /hak̚⁵⁵/ <hak²> [-0.5]
+hək̚		Etymon
+hək̚		Final form
+
+<Old Chinese "RED": /ɡoːŋ/ <紅>
 	>Hoisanese (Taishan): */ɦuŋ˦/ - /hɵŋ²²/ <huung³> [-0.8]
 ɡoːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -483,7 +722,12 @@ STAGE 1: MIDDLE CHINESE
 ɦuŋ > ɦuŋ˦	Non-checked syllables acquire level tone
 ɦuŋ˦		Final form
 
-"DRAW": /ɡʷreːɡ/ <畫>
+<Middle Chinese "RED": /ɦuŋ˦/ <紅>
+	>Hoisanese (Taishan): */ɦuŋ˦/ - /hɵŋ²²/ <huung³> [-0.8]
+ɦuŋ˦		Etymon
+ɦuŋ˦		Final form
+
+<Old Chinese "DRAW": /ɡʷreːɡ/ <畫>
 	>Hoisanese (Taishan): */ɦwek̚/ - /vak̚³²/ <vak⁵> [-0.83]
 ɡʷreːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -497,7 +741,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ɦˠwek̚ > ɦwek̚	Loss of velarization [UNCERTAIN]
 ɦwek̚		Final form
 
-"FLOWER": /hʷraː/ <花>
+<Middle Chinese "DRAW": /ɦˠwɛk̚/ <畫>
+	>Hoisanese (Taishan): */ɦwɛk̚/ - /vak̚³²/ <vak⁵> [-0.83]
+ɦˠwɛk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɦˠwɛk̚ > ɦwɛk̚	Loss of velarization [UNCERTAIN]
+ɦwɛk̚		Final form
+
+<Old Chinese "FLOWER": /hʷraː/ <花>
 	>Hoisanese (Taishan): */hwa˦/ - /fa³³/ <fa¹> [-1.0]
 hʷraː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -509,7 +760,14 @@ STAGE 2: LATE MIDDLE CHINESE
 hˠwa˦ > hwa˦	Loss of velarization [UNCERTAIN]
 hwa˦		Final form
 
-"YELLOW": /ɡʷaːŋ/ <黃>
+<Middle Chinese "FLOWER": /hˠwa˦/ <花>
+	>Hoisanese (Taishan): */hwa˦/ - /fa³³/ <fa¹> [-1.0]
+hˠwa˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+hˠwa˦ > hwa˦	Loss of velarization [UNCERTAIN]
+hwa˦		Final form
+
+<Old Chinese "YELLOW": /ɡʷaːŋ/ <黃>
 	>Hoisanese (Taishan): */ɦwɑŋ˦/ - /vɔŋ²²/ <vong³> [-1.0]
 ɡʷaːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -519,7 +777,12 @@ STAGE 1: MIDDLE CHINESE
 ɦwɑŋ > ɦwɑŋ˦	Non-checked syllables acquire level tone
 ɦwɑŋ˦		Final form
 
-"FIRE": /qʰʷaːlʔ/ <火>
+<Middle Chinese "YELLOW": /ɦwɑŋ˦/ <黃>
+	>Hoisanese (Taishan): */ɦwɑŋ˦/ - /vɔŋ²²/ <vong³> [-1.0]
+ɦwɑŋ˦		Etymon
+ɦwɑŋ˦		Final form
+
+<Old Chinese "FIRE": /qʰʷaːlʔ/ <火>
 	>Hoisanese (Taishan): */hwɑ˧˥/ - /fwɔ⁵⁵/ <fo²> [-0.8]
 qʰʷaːlʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -530,7 +793,12 @@ hwɑlʔ > hwɑʔ	Loss of /l/ in syllable coda
 hwɑʔ > hwɑ˧˥	Syllables ending in /ʔ/ acquire rising tone
 hwɑ˧˥		Final form
 
-"CHICKEN": /keː/ <雞>
+<Middle Chinese "FIRE": /hwɑ˧˥/ <火>
+	>Hoisanese (Taishan): */hwɑ˧˥/ - /fwɔ⁵⁵/ <fo²> [-0.8]
+hwɑ˧˥		Etymon
+hwɑ˧˥		Final form
+
+<Old Chinese "CHICKEN": /keː/ <雞>
 	>Hoisanese (Taishan): */kei˦/ - /kaj³³/ <gai¹> [-0.8]
 keː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -538,7 +806,12 @@ keː > kei	/eː/ > /ei/
 kei > kei˦	Non-checked syllables acquire level tone
 kei˦		Final form
 
-"HOUSE": /kraː/ <家>
+<Middle Chinese "CHICKEN": /kei˦/ <雞>
+	>Hoisanese (Taishan): */kei˦/ - /kaj³³/ <gai¹> [-0.8]
+kei˦		Etymon
+kei˦		Final form
+
+<Old Chinese "HOUSE": /kraː/ <家>
 	>Hoisanese (Taishan): */ka˦/ - /ka³³/ <ga¹> [-0.5]
 kraː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -549,7 +822,14 @@ STAGE 2: LATE MIDDLE CHINESE
 kˠa˦ > ka˦	Loss of velarization [UNCERTAIN]
 ka˦		Final form
 
-"SEE": /keːns/ <見>
+<Middle Chinese "HOUSE": /kˠa˦/ <家>
+	>Hoisanese (Taishan): */ka˦/ - /ka³³/ <ga¹> [-0.5]
+kˠa˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+kˠa˦ > ka˦	Loss of velarization [UNCERTAIN]
+ka˦		Final form
+
+<Old Chinese "SEE": /keːns/ <見>
 	>Hoisanese (Taishan): */ken˥˩/ - /ken³³/ <gen¹> [-0.4]
 keːns		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -557,7 +837,12 @@ keːns > kens	/eː/ > /e/
 kens > ken˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ken˥˩		Final form
 
-"GOLD": /krɯm/ <金>
+<Middle Chinese "SEE": /ken˥˩/ <見>
+	>Hoisanese (Taishan): */ken˥˩/ - /ken³³/ <gen¹> [-0.4]
+ken˥˩		Etymon
+ken˥˩		Final form
+
+<Old Chinese "GOLD": /krɯm/ <金>
 	>Hoisanese (Taishan): */kiɪm˦/ - /kim³³/ <gim¹> [-0.6]
 krɯm		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -568,17 +853,27 @@ STAGE 2: LATE MIDDLE CHINESE
 kˠiɪm˦ > kiɪm˦	Loss of velarization [UNCERTAIN]
 kiɪm˦		Final form
 
-"NINE": /kuʔ/ <九>
-	>Hoisanese (Taishan): */kju˧˥/ - /kiw⁵⁵/ <giu2> [-0.8]
+<Middle Chinese "GOLD": /kˠiɪm˦/ <金>
+	>Hoisanese (Taishan): */kiɪm˦/ - /kim³³/ <gim¹> [-0.6]
+kˠiɪm˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+kˠiɪm˦ > kiɪm˦	Loss of velarization [UNCERTAIN]
+kiɪm˦		Final form
+
+<Old Chinese "NINE": /kuʔ/ <九>
+	>Hoisanese (Taishan): */kɨu˧˥/ - /kiw⁵⁵/ <giu2> [-0.8]
 kuʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 kuʔ > kɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
 kɨuʔ > kɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-kɨu˧˥ > kju˧˥	/ɨ/ > /j/ [UNCERTAIN]
-kju˧˥		Final form
+kɨu˧˥		Final form
 
-"OPEN": /kʰɯːl/ <開>
+<Middle Chinese "NINE": /kɨu˧˥/ <九>
+	>Hoisanese (Taishan): */kɨu˧˥/ - /kiw⁵⁵/ <giu2> [-0.8]
+kɨu˧˥		Etymon
+kɨu˧˥		Final form
+
+<Old Chinese "OPEN": /kʰɯːl/ <開>
 	>Hoisanese (Taishan): */kʰʌi˦/ - /hwɔj³³/ <hoi¹> [-1.0]
 kʰɯːl		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -586,7 +881,12 @@ kʰɯːl > kʰʌi	/ɯːl/ > /ʌi/
 kʰʌi > kʰʌi˦	Non-checked syllables acquire level tone
 kʰʌi˦		Final form
 
-"LOOK": /kʰaːns/ <看>
+<Middle Chinese "OPEN": /kʰʌi˦/ <開>
+	>Hoisanese (Taishan): */kʰʌi˦/ - /hwɔj³³/ <hoi¹> [-1.0]
+kʰʌi˦		Etymon
+kʰʌi˦		Final form
+
+<Old Chinese "LOOK": /kʰaːns/ <看>
 	>Hoisanese (Taishan): */kʰɑn˥˩/ - /hwɔn³³/ <hon¹> [-0.83]
 kʰaːns		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -594,7 +894,12 @@ kʰaːns > kʰɑns	/aː/ > /ɑ/
 kʰɑns > kʰɑn˥˩	Syllables ending in /s/ acquire departing (falling) tone
 kʰɑn˥˩		Final form
 
-"GUEST": /kʰraːɡ/ <客>
+<Middle Chinese "LOOK": /kʰɑn˥˩/ <看>
+	>Hoisanese (Taishan): */kʰɑn˥˩/ - /hwɔn³³/ <hon¹> [-0.83]
+kʰɑn˥˩		Etymon
+kʰɑn˥˩		Final form
+
+<Old Chinese "GUEST": /kʰraːɡ/ <客>
 	>Hoisanese (Taishan): */kʰæk̚/ - /hak̚³³/ <hak1> [-0.83]
 kʰraːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -606,7 +911,14 @@ STAGE 2: LATE MIDDLE CHINESE
 kʰˠæk̚ > kʰæk̚	Loss of velarization [UNCERTAIN]
 kʰæk̚		Final form
 
-"MOUTH": /kʰoːʔ/ <口>
+<Middle Chinese "GUEST": /kʰˠæk̚/ <客>
+	>Hoisanese (Taishan): */kʰæk̚/ - /hak̚³³/ <hak1> [-0.83]
+kʰˠæk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+kʰˠæk̚ > kʰæk̚	Loss of velarization [UNCERTAIN]
+kʰæk̚		Final form
+
+<Old Chinese "MOUTH": /kʰoːʔ/ <口>
 	>Hoisanese (Taishan): */kʰəu˧˥/ - /hew⁵⁵/ <heu²> [-1.0]
 kʰoːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -614,7 +926,12 @@ kʰoːʔ > kʰəuʔ	/oː/ > /əu/
 kʰəuʔ > kʰəu˧˥	Syllables ending in /ʔ/ acquire rising tone
 kʰəu˧˥		Final form
 
-"BITTER": /kʰaːʔ/ <苦>
+<Middle Chinese "MOUTH": /kʰəu˧˥/ <口>
+	>Hoisanese (Taishan): */kʰəu˧˥/ - /hew⁵⁵/ <heu²> [-1.0]
+kʰəu˧˥		Etymon
+kʰəu˧˥		Final form
+
+<Old Chinese "BITTER": /kʰaːʔ/ <苦>
 	>Hoisanese (Taishan): */kʰa˧˥/ - /fu⁵⁵/ <fu2> [-1.0]
 kʰaːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -622,7 +939,12 @@ kʰaːʔ > kʰaʔ	/aː/ > /a/
 kʰaʔ > kʰa˧˥	Syllables ending in /ʔ/ acquire rising tone
 kʰa˧˥		Final form
 
-"FAST": /kʰʷraːds/ <快>
+<Middle Chinese "BITTER": /kʰuo˧˥/ <苦>
+	>Hoisanese (Taishan): */kʰuo˧˥/ - /fu⁵⁵/ <fu2> [-0.83]
+kʰuo˧˥		Etymon
+kʰuo˧˥		Final form
+
+<Old Chinese "FAST": /kʰʷraːds/ <快>
 	>Hoisanese (Taishan): */kʰwɑi˥˩/ - /faj³³/ <fai¹> [-1.0]
 kʰʷraːds		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -635,7 +957,14 @@ STAGE 2: LATE MIDDLE CHINESE
 kʰˠwɑi˥˩ > kʰwɑi˥˩	Loss of velarization [UNCERTAIN]
 kʰwɑi˥˩		Final form
 
-"COME": /mrɯːɡ/ <來>
+<Middle Chinese "FAST": /kʰˠuai˥˩/ <快>
+	>Hoisanese (Taishan): */kʰuai˥˩/ - /faj³³/ <fai¹> [-0.86]
+kʰˠuai˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+kʰˠuai˥˩ > kʰuai˥˩	Loss of velarization [UNCERTAIN]
+kʰuai˥˩		Final form
+
+<Old Chinese "COME": /mrɯːɡ/ <來>
 	>Hoisanese (Taishan): */mək̚/ - /lwɔj²²/ <loi³> [-1.0]
 mrɯːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -647,7 +976,12 @@ STAGE 2: LATE MIDDLE CHINESE
 mˠək̚ > mək̚	Loss of velarization [UNCERTAIN]
 mək̚		Final form
 
-"ELDERLY": /ruːʔ/ <老>
+<Middle Chinese "COME": /lʌi˦/ <來>
+	>Hoisanese (Taishan): */lʌi˦/ - /lwɔj²²/ <loi³> [-0.83]
+lʌi˦		Etymon
+lʌi˦		Final form
+
+<Old Chinese "ELDERLY": /ruːʔ/ <老>
 	>Hoisanese (Taishan): */lɑu˧˥/ - /law⁵⁵/ <lau²> [-0.8]
 ruːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -656,7 +990,12 @@ luːʔ > lɑuʔ	/uː/ > /ɑu/
 lɑuʔ > lɑu˧˥	Syllables ending in /ʔ/ acquire rising tone
 lɑu˧˥		Final form
 
-"COLD": /reːŋʔ/ <冷>
+<Middle Chinese "ELDERLY": /lɑu˧˥/ <老>
+	>Hoisanese (Taishan): */lɑu˧˥/ - /law⁵⁵/ <lau²> [-0.8]
+lɑu˧˥		Etymon
+lɑu˧˥		Final form
+
+<Old Chinese "COLD": /reːŋʔ/ <冷>
 	>Hoisanese (Taishan): */leŋ˧˥/ - /laŋ²¹/ <lang⁴> [-0.6]
 reːŋʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -665,7 +1004,19 @@ leːŋʔ > leŋʔ	/eː/ > /e/
 leŋʔ > leŋ˧˥	Syllables ending in /ʔ/ acquire rising tone
 leŋ˧˥		Final form
 
-"COMPLETE": /reːuʔ/ <了>
+<Middle Chinese "COLD": /lˠæŋ˧˥/ <冷>
+	>Hoisanese (Taishan): */læŋ˧˥/ - /laŋ²¹/ <lang⁴> [-0.6]
+lˠæŋ˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+lˠæŋ˧˥ > læŋ˧˥	Loss of velarization [UNCERTAIN]
+læŋ˧˥		Final form
+
+<Middle Chinese "COLD": /leŋ˧˥/ <冷>
+	>Hoisanese (Taishan): */leŋ˧˥/ - /laŋ²¹/ <lang⁴> [-0.6]
+leŋ˧˥		Etymon
+leŋ˧˥		Final form
+
+<Old Chinese "COMPLETE": /reːuʔ/ <了>
 	>Hoisanese (Taishan): */leu˧˥/ - /ljaw⁵⁵/ <liau²> [-0.83]
 reːuʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -674,31 +1025,42 @@ leːuʔ > leuʔ	/eː/ > /e/
 leuʔ > leu˧˥	Syllables ending in /ʔ/ acquire rising tone
 leu˧˥		Final form
 
-"SIX": /ruɡ/ <六>
-	>Hoisanese (Taishan): */ljuk̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
+<Middle Chinese "COMPLETE": /leu˧˥/ <了>
+	>Hoisanese (Taishan): */leu˧˥/ - /ljaw⁵⁵/ <liau²> [-0.83]
+leu˧˥		Etymon
+leu˧˥		Final form
+
+<Old Chinese "SIX": /ruɡ/ <六>
+	>Hoisanese (Taishan): */lɨuk̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
 ruɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 ruɡ > luɡ	/r/ > /l/
 luɡ > luk	Final obstruent devoicing
 luk > luk̚	Stops in syllable coda are unreleased
 luk̚ > lɨuk̚	Short /ɯ, u/ > /ɨu~iɪ/
-STAGE 2: LATE MIDDLE CHINESE
-lɨuk̚ > ljuk̚	/ɨ/ > /j/ [UNCERTAIN]
-ljuk̚		Final form
+lɨuk̚		Final form
 
-"GREEN": /roɡ/ <綠>
-	>Hoisanese (Taishan): */ljok̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
+<Middle Chinese "SIX": /lɨuk̚/ <六>
+	>Hoisanese (Taishan): */lɨuk̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
+lɨuk̚		Etymon
+lɨuk̚		Final form
+
+<Old Chinese "GREEN": /roɡ/ <綠>
+	>Hoisanese (Taishan): */lɨok̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
 roɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 roɡ > loɡ	/r/ > /l/
 loɡ > lok	Final obstruent devoicing
 lok > lok̚	Stops in syllable coda are unreleased
 lok̚ > lɨok̚	/o/ > /ɨo/
-STAGE 2: LATE MIDDLE CHINESE
-lɨok̚ > ljok̚	/ɨ/ > /j/ [UNCERTAIN]
-ljok̚		Final form
+lɨok̚		Final form
 
-"EGG": /ɡroːnʔ/ <卵>
+<Middle Chinese "GREEN": /lɨok̚/ <綠>
+	>Hoisanese (Taishan): */lɨok̚/ - /lɵk̚³²/ <luuk⁵> [-0.67]
+lɨok̚		Etymon
+lɨok̚		Final form
+
+<Old Chinese "EGG": /ɡroːnʔ/ <卵>
 	>Hoisanese (Taishan): */ɦuɑn˧˥/ - /lwɔn⁵⁵/ <lon²> [-0.83]
 ɡroːnʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -710,7 +1072,12 @@ STAGE 2: LATE MIDDLE CHINESE
 ɦˠuɑn˧˥ > ɦuɑn˧˥	Loss of velarization [UNCERTAIN]
 ɦuɑn˧˥		Final form
 
-"HORSE": /mraːʔ/ <馬>
+<Middle Chinese "EGG": /luɑn˧˥/ <卵>
+	>Hoisanese (Taishan): */luɑn˧˥/ - /lwɔn⁵⁵/ <lon²> [-0.67]
+luɑn˧˥		Etymon
+luɑn˧˥		Final form
+
+<Old Chinese "HORSE": /mraːʔ/ <馬>
 	>Hoisanese (Taishan): */ma˧˥/ - /ᵐba²¹/ <ma⁴> [-0.8]
 mraːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -721,7 +1088,14 @@ STAGE 2: LATE MIDDLE CHINESE
 mˠa˧˥ > ma˧˥	Loss of velarization [UNCERTAIN]
 ma˧˥		Final form
 
-"BEAUTY": /mriʔ/ <美>
+<Middle Chinese "HORSE": /mˠa˧˥/ <馬>
+	>Hoisanese (Taishan): */ma˧˥/ - /ᵐba²¹/ <ma⁴> [-0.8]
+mˠa˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+mˠa˧˥ > ma˧˥	Loss of velarization [UNCERTAIN]
+ma˧˥		Final form
+
+<Old Chinese "BEAUTY": /mriʔ/ <美>
 	>Hoisanese (Taishan): */miɪ˧˥/ - /ᵐbej²¹/ <mei⁴> [-1.0]
 mriʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -732,7 +1106,14 @@ STAGE 2: LATE MIDDLE CHINESE
 mˠiɪ˧˥ > miɪ˧˥	Loss of velarization [UNCERTAIN]
 miɪ˧˥		Final form
 
-"BRIGHT": /mraŋ/ <明>
+<Middle Chinese "BEAUTY": /mˠiɪ˧˥/ <美>
+	>Hoisanese (Taishan): */miɪ˧˥/ - /ᵐbej²¹/ <mei⁴> [-1.0]
+mˠiɪ˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+mˠiɪ˧˥ > miɪ˧˥	Loss of velarization [UNCERTAIN]
+miɪ˧˥		Final form
+
+<Old Chinese "BRIGHT": /mraŋ/ <明>
 	>Hoisanese (Taishan): */mʉɐŋ˦/ - /ᵐben²²/ <men³> [-1.0]
 mraŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -743,30 +1124,41 @@ STAGE 2: LATE MIDDLE CHINESE
 mˠʉɐŋ˦ > mʉɐŋ˦	Loss of velarization [UNCERTAIN]
 mʉɐŋ˦		Final form
 
-"MOTHER": /mɯʔ/ <母>
-	>Hoisanese (Taishan): */ɱu˧˥/ - /ᵐbu²¹/ <mu⁴> [-0.8]
+<Middle Chinese "BRIGHT": /mˠiæŋ˦/ <明>
+	>Hoisanese (Taishan): */miæŋ˦/ - /ᵐben²²/ <men³> [-1.0]
+mˠiæŋ˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+mˠiæŋ˦ > miæŋ˦	Loss of velarization [UNCERTAIN]
+miæŋ˦		Final form
+
+<Old Chinese "MOTHER": /mɯʔ/ <母>
+	>Hoisanese (Taishan): */mɨu˧˥/ - /ᵐbu²¹/ <mu⁴> [-0.8]
 mɯʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 mɯʔ > mɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
 mɨuʔ > mɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-mɨu˧˥ > mju˧˥	/ɨ/ > /j/ [UNCERTAIN]
-mju˧˥ > ɱu˧˥	/mj/ + back vowel > /ɱ/
-ɱu˧˥		Final form
+mɨu˧˥		Final form
 
-"EYE": /muɡ/ <目>
-	>Hoisanese (Taishan): */ɱuk̚/ - /ᵐbɵk̚³²/ <muuk⁵> [-0.71]
+<Middle Chinese "MOTHER": /məu˧˥/ <母>
+	>Hoisanese (Taishan): */məu˧˥/ - /ᵐbu²¹/ <mu⁴> [-0.8]
+məu˧˥		Etymon
+məu˧˥		Final form
+
+<Old Chinese "EYE": /muɡ/ <目>
+	>Hoisanese (Taishan): */mɨuk̚/ - /ᵐbɵk̚³²/ <muuk⁵> [-0.71]
 muɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 muɡ > muk	Final obstruent devoicing
 muk > muk̚	Stops in syllable coda are unreleased
 muk̚ > mɨuk̚	Short /ɯ, u/ > /ɨu~iɪ/
-STAGE 2: LATE MIDDLE CHINESE
-mɨuk̚ > mjuk̚	/ɨ/ > /j/ [UNCERTAIN]
-mjuk̚ > ɱuk̚	/mj/ + back vowel > /ɱ/
-ɱuk̚		Final form
+mɨuk̚		Final form
 
-"MAN": /nuːm/ <男>
+<Middle Chinese "EYE": /mɨuk̚/ <目>
+	>Hoisanese (Taishan): */mɨuk̚/ - /ᵐbɵk̚³²/ <muuk⁵> [-0.71]
+mɨuk̚		Etymon
+mɨuk̚		Final form
+
+<Old Chinese "MAN": /nuːm/ <男>
 	>Hoisanese (Taishan): */nʌm˦/ - /ⁿdam²²/ <nam³> [-0.83]
 nuːm		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -774,7 +1166,12 @@ nuːm > nʌm	/ɯː, uː/ > /ʌ/ before /m/
 nʌm > nʌm˦	Non-checked syllables acquire level tone
 nʌm˦		Final form
 
-"SOUTH": /nuːm/ <南>
+<Middle Chinese "MAN": /nʌm˦/ <男>
+	>Hoisanese (Taishan): */nʌm˦/ - /ⁿdam²²/ <nam³> [-0.83]
+nʌm˦		Etymon
+nʌm˦		Final form
+
+<Old Chinese "SOUTH": /nuːm/ <南>
 	>Hoisanese (Taishan): */nʌm˦/ - /ⁿdam²²/ <nam³> [-0.83]
 nuːm		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -782,7 +1179,12 @@ nuːm > nʌm	/ɯː, uː/ > /ʌ/ before /m/
 nʌm > nʌm˦	Non-checked syllables acquire level tone
 nʌm˦		Final form
 
-"YEAR": /niːŋ/ <年>
+<Middle Chinese "SOUTH": /nʌm˦/ <南>
+	>Hoisanese (Taishan): */nʌm˦/ - /ⁿdam²²/ <nam³> [-0.83]
+nʌm˦		Etymon
+nʌm˦		Final form
+
+<Old Chinese "YEAR": /niːŋ/ <年>
 	>Hoisanese (Taishan): */ɻiːŋ˦/ - /ⁿden²²/ <nen³> [-1.0]
 niːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -792,28 +1194,39 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiːŋ˦ > ɻiːŋ˦	/ɲ~ȵ/ > /ɻ/
 ɻiːŋ˦		Final form
 
-"COW": /ŋʷɯ/ <牛>
-	>Hoisanese (Taishan): */ŋwju˦/ - /ᵑɡew²²/ <ngeu³> [-1.0]
+<Middle Chinese "YEAR": /nen˦/ <年>
+	>Hoisanese (Taishan): */nen˦/ - /ⁿden²²/ <nen³> [-0.67]
+nen˦		Etymon
+nen˦		Final form
+
+<Old Chinese "COW": /ŋʷɯ/ <牛>
+	>Hoisanese (Taishan): */ŋwɨu˦/ - /ᵑɡew²²/ <ngeu³> [-1.0]
 ŋʷɯ		Etymon
 STAGE 1: MIDDLE CHINESE
 ŋʷɯ > ŋwɯ	Labialization becomes labial glide
 ŋwɯ > ŋwɨu	Short /ɯ, u/ > /ɨu~iɪ/
 ŋwɨu > ŋwɨu˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ŋwɨu˦ > ŋwju˦	/ɨ/ > /j/ [UNCERTAIN]
-ŋwju˦		Final form
+ŋwɨu˦		Final form
 
-"WOMAN": /naʔ/ <女>
-	>Hoisanese (Taishan): */njo˧˥/ - /ⁿduj⁵⁵/ <nui²> [-1.0]
+<Middle Chinese "COW": /ŋɨu˦/ <牛>
+	>Hoisanese (Taishan): */ŋɨu˦/ - /ᵑɡew²²/ <ngeu³> [-1.0]
+ŋɨu˦		Etymon
+ŋɨu˦		Final form
+
+<Old Chinese "WOMAN": /naʔ/ <女>
+	>Hoisanese (Taishan): */nɨo˧˥/ - /ⁿduj⁵⁵/ <nui²> [-1.0]
 naʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 naʔ > nɨoʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 nɨoʔ > nɨo˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-nɨo˧˥ > njo˧˥	/ɨ/ > /j/ [UNCERTAIN]
-njo˧˥		Final form
+nɨo˧˥		Final form
 
-"WARM": /noːnʔ/ <暖>
+<Middle Chinese "WOMAN": /ɳɨʌ˧˥/ <女>
+	>Hoisanese (Taishan): */ɳɨʌ˧˥/ - /ⁿduj⁵⁵/ <nui²> [-1.0]
+ɳɨʌ˧˥		Etymon
+ɳɨʌ˧˥		Final form
+
+<Old Chinese "WARM": /noːnʔ/ <暖>
 	>Hoisanese (Taishan): */nuɑn˧˥/ - /ⁿdwɔn²¹/ <non⁴> [-0.86]
 noːnʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -821,7 +1234,12 @@ noːnʔ > nuɑnʔ	/oː/ > /uɑ/
 nuɑnʔ > nuɑn˧˥	Syllables ending in /ʔ/ acquire rising tone
 nuɑn˧˥		Final form
 
-"HIT": /pʰraːɡ/ <拍>
+<Middle Chinese "WARM": /nuɑn˧˥/ <暖>
+	>Hoisanese (Taishan): */nuɑn˧˥/ - /ⁿdwɔn²¹/ <non⁴> [-0.86]
+nuɑn˧˥		Etymon
+nuɑn˧˥		Final form
+
+<Old Chinese "HIT": /pʰraːɡ/ <拍>
 	>Hoisanese (Taishan): */pʰæk̚/ - /pʰak̚³³/ <pak¹> [-0.43]
 pʰraːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -833,7 +1251,14 @@ STAGE 2: LATE MIDDLE CHINESE
 pʰˠæk̚ > pʰæk̚	Loss of velarization [UNCERTAIN]
 pʰæk̚		Final form
 
-"DISH": /baːn/ <盤>
+<Middle Chinese "HIT": /pʰˠæk̚/ <拍>
+	>Hoisanese (Taishan): */pʰæk̚/ - /pʰak̚³³/ <pak¹> [-0.43]
+pʰˠæk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+pʰˠæk̚ > pʰæk̚	Loss of velarization [UNCERTAIN]
+pʰæk̚		Final form
+
+<Old Chinese "DISH": /baːn/ <盤>
 	>Hoisanese (Taishan): */bʰɑn˦/ - /pʰwɔn²²/ <pon³> [-0.71]
 baːn		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -843,7 +1268,14 @@ STAGE 2: LATE MIDDLE CHINESE
 bɑn˦ > bʰɑn˦	Voiced stops and affricates become voiced aspirated
 bʰɑn˦		Final form
 
-"FRIEND": /bɯːŋ/ <朋>
+<Middle Chinese "DISH": /buɑn˦/ <盤>
+	>Hoisanese (Taishan): */bʰuɑn˦/ - /pʰwɔn²²/ <pon³> [-0.71]
+buɑn˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+buɑn˦ > bʰuɑn˦	Voiced stops and affricates become voiced aspirated
+bʰuɑn˦		Final form
+
+<Old Chinese "FRIEND": /bɯːŋ/ <朋>
 	>Hoisanese (Taishan): */bʰəŋ˦/ - /pʰaŋ²²/ <pang³> [-0.67]
 bɯːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -853,7 +1285,14 @@ STAGE 2: LATE MIDDLE CHINESE
 bəŋ˦ > bʰəŋ˦	Voiced stops and affricates become voiced aspirated
 bʰəŋ˦		Final form
 
-"SKIN": /bral/ <皮>
+<Middle Chinese "FRIEND": /bəŋ˦/ <朋>
+	>Hoisanese (Taishan): */bʰəŋ˦/ - /pʰaŋ²²/ <pang³> [-0.67]
+bəŋ˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+bəŋ˦ > bʰəŋ˦	Voiced stops and affricates become voiced aspirated
+bʰəŋ˦		Final form
+
+<Old Chinese "SKIN": /bral/ <皮>
 	>Hoisanese (Taishan): */bʰʉɐ˦/ - /pʰej²²/ <pei³> [-0.83]
 bral		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -866,7 +1305,15 @@ bˠʉɐ˦ > bʰˠʉɐ˦	Voiced stops and affricates become voiced aspirated
 bʰˠʉɐ˦ > bʰʉɐ˦	Loss of velarization [UNCERTAIN]
 bʰʉɐ˦		Final form
 
-"EVEN": /beŋ/ <平>
+<Middle Chinese "SKIN": /bˠie˦/ <皮>
+	>Hoisanese (Taishan): */bʰie˦/ - /pʰej²²/ <pei³> [-0.83]
+bˠie˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+bˠie˦ > bʰˠie˦	Voiced stops and affricates become voiced aspirated
+bʰˠie˦ > bʰie˦	Loss of velarization [UNCERTAIN]
+bʰie˦		Final form
+
+<Old Chinese "EVEN": /beŋ/ <平>
 	>Hoisanese (Taishan): */bʰiɪŋ˦/ - /pʰen²²/ <pen³> [-0.83]
 beŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -876,7 +1323,15 @@ STAGE 2: LATE MIDDLE CHINESE
 biɪŋ˦ > bʰiɪŋ˦	Voiced stops and affricates become voiced aspirated
 bʰiɪŋ˦		Final form
 
-"COMMON": /pʰaːʔ/ <普>
+<Middle Chinese "EVEN": /bˠiæŋ˦/ <平>
+	>Hoisanese (Taishan): */bʰiæŋ˦/ - /pʰen²²/ <pen³> [-0.83]
+bˠiæŋ˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+bˠiæŋ˦ > bʰˠiæŋ˦	Voiced stops and affricates become voiced aspirated
+bʰˠiæŋ˦ > bʰiæŋ˦	Loss of velarization [UNCERTAIN]
+bʰiæŋ˦		Final form
+
+<Old Chinese "COMMON": /pʰaːʔ/ <普>
 	>Hoisanese (Taishan): */pʰa˧˥/ - /pʰu⁵⁵/ <pu²> [-0.6]
 pʰaːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -884,18 +1339,26 @@ pʰaːʔ > pʰaʔ	/aː/ > /a/
 pʰaʔ > pʰa˧˥	Syllables ending in /ʔ/ acquire rising tone
 pʰa˧˥		Final form
 
-"AIR": /kʰɯds/ <氣>
-	>Hoisanese (Taishan): */kʰjui˥˩/ - /hej³³/ <hei¹> [-0.86]
+<Middle Chinese "COMMON": /pʰuo˧˥/ <普>
+	>Hoisanese (Taishan): */pʰuo˧˥/ - /pʰu⁵⁵/ <pu²> [-0.5]
+pʰuo˧˥		Etymon
+pʰuo˧˥		Final form
+
+<Old Chinese "AIR": /kʰɯds/ <氣>
+	>Hoisanese (Taishan): */kʰɨui˥˩/ - /hej³³/ <hei¹> [-1.0]
 kʰɯds		Etymon
 STAGE 1: MIDDLE CHINESE
 kʰɯds > kʰɨuds	Short /ɯ, u/ > /ɨu~iɪ/
 kʰɨuds > kʰɨuis	Cluster reduction
 kʰɨuis > kʰɨui˥˩	Syllables ending in /s/ acquire departing (falling) tone
-STAGE 2: LATE MIDDLE CHINESE
-kʰɨui˥˩ > kʰjui˥˩	/ɨ/ > /j/ [UNCERTAIN]
-kʰjui˥˩		Final form
+kʰɨui˥˩		Final form
 
-"BRIDGE": /ɡreu/ <橋>
+<Middle Chinese "AIR": /kʰɨi˥˩/ <氣>
+	>Hoisanese (Taishan): */kʰɨi˥˩/ - /hej³³/ <hei¹> [-1.0]
+kʰɨi˥˩		Etymon
+kʰɨi˥˩		Final form
+
+<Old Chinese "BRIDGE": /ɡreu/ <橋>
 	>Hoisanese (Taishan): */ɦiɪu˦/ - /kʰjaw²²/ <kiau³> [-1.0]
 ɡreu		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -907,7 +1370,15 @@ STAGE 2: LATE MIDDLE CHINESE
 ɦˠiɪu˦ > ɦiɪu˦	Loss of velarization [UNCERTAIN]
 ɦiɪu˦		Final form
 
-"BLUE-GREEN": /sʰleːŋ/ <青>
+<Middle Chinese "BRIDGE": /ɡˠieu˦/ <橋>
+	>Hoisanese (Taishan): */ɡʰieu˦/ - /kʰjaw²²/ <kiau³> [-0.86]
+ɡˠieu˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɡˠieu˦ > ɡʰˠieu˦	Voiced stops and affricates become voiced aspirated
+ɡʰˠieu˦ > ɡʰieu˦	Loss of velarization [UNCERTAIN]
+ɡʰieu˦		Final form
+
+<Old Chinese "BLUE-GREEN": /sʰleːŋ/ <青>
 	>Hoisanese (Taishan): */ʦʰieŋ˦/ - /tʰjaŋ³³/ <tiang¹> [-0.71]
 sʰleːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -917,7 +1388,12 @@ sʰieŋ > ʦʰieŋ	/sʰ/ > /ʦʰ/
 ʦʰieŋ > ʦʰieŋ˦	Non-checked syllables acquire level tone
 ʦʰieŋ˦		Final form
 
-"AUTUMN": /ʦʰiu/ <秋>
+<Middle Chinese "BLUE-GREEN": /ʦʰeŋ˦/ <青>
+	>Hoisanese (Taishan): */ʦʰeŋ˦/ - /tʰjaŋ³³/ <tiang¹> [-0.71]
+ʦʰeŋ˦		Etymon
+ʦʰeŋ˦		Final form
+
+<Old Chinese "AUTUMN": /ʦʰiu/ <秋>
 	>Hoisanese (Taishan): */ʦʰiɪu˦/ - /tʰiw³³/ <tiu¹> [-0.67]
 ʦʰiu		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -925,17 +1401,25 @@ STAGE 1: MIDDLE CHINESE
 ʦʰiɪu > ʦʰiɪu˦	Non-checked syllables acquire level tone
 ʦʰiɪu˦		Final form
 
-"GO": /kʰas/ <去>
-	>Hoisanese (Taishan): */kʰjʌ˥˩/ - /huj³³/ <hui¹> [-0.83]
+<Middle Chinese "AUTUMN": /ʦʰɨu˦/ <秋>
+	>Hoisanese (Taishan): */ʦʰɨu˦/ - /tʰiw³³/ <tiu¹> [-0.83]
+ʦʰɨu˦		Etymon
+ʦʰɨu˦		Final form
+
+<Old Chinese "GO": /kʰas/ <去>
+	>Hoisanese (Taishan): */kʰɨʌ˥˩/ - /huj³³/ <hui¹> [-1.0]
 kʰas		Etymon
 STAGE 1: MIDDLE CHINESE
 kʰas > kʰɨʌs	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 kʰɨʌs > kʰɨʌ˥˩	Syllables ending in /s/ acquire departing (falling) tone
-STAGE 2: LATE MIDDLE CHINESE
-kʰɨʌ˥˩ > kʰjʌ˥˩	/ɨ/ > /j/ [UNCERTAIN]
-kʰjʌ˥˩		Final form
+kʰɨʌ˥˩		Final form
 
-"DOG": /kʰʷeːnʔ/ <犬>
+<Middle Chinese "GO": /kʰɨʌ˥˩/ <去>
+	>Hoisanese (Taishan): */kʰɨʌ˥˩/ - /huj³³/ <hui¹> [-1.0]
+kʰɨʌ˥˩		Etymon
+kʰɨʌ˥˩		Final form
+
+<Old Chinese "DOG": /kʰʷeːnʔ/ <犬>
 	>Hoisanese (Taishan): */kʰwen˧˥/ - /hun⁵⁵/ <hun²> [-0.86]
 kʰʷeːnʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -944,7 +1428,12 @@ kʰweːnʔ > kʰwenʔ	/eː/ > /e/
 kʰwenʔ > kʰwen˧˥	Syllables ending in /ʔ/ acquire rising tone
 kʰwen˧˥		Final form
 
-"SPRINGWATER": /sɡʷen/ <泉>
+<Middle Chinese "DOG": /kʰwen˧˥/ <犬>
+	>Hoisanese (Taishan): */kʰwen˧˥/ - /hun⁵⁵/ <hun²> [-0.86]
+kʰwen˧˥		Etymon
+kʰwen˧˥		Final form
+
+<Old Chinese "SPRINGWATER": /sɡʷen/ <泉>
 	>Hoisanese (Taishan): */ʣʰwiɪn˦/ - /tʰun²²/ <tun³> [-0.86]
 sɡʷen		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -956,18 +1445,30 @@ STAGE 2: LATE MIDDLE CHINESE
 ʣwiɪn˦ > ʣʰwiɪn˦	Voiced stops and affricates become voiced aspirated
 ʣʰwiɪn˦		Final form
 
-"WHOLE": /zlon/ <全>
-	>Hoisanese (Taishan): */zjon˦/ - /tʰun²²/ <tun³> [-0.83]
+<Middle Chinese "SPRINGWATER": /ʣiuɛn˦/ <泉>
+	>Hoisanese (Taishan): */ʣʰiuɛn˦/ - /tʰun²²/ <tun³> [-0.71]
+ʣiuɛn˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʣiuɛn˦ > ʣʰiuɛn˦	Voiced stops and affricates become voiced aspirated
+ʣʰiuɛn˦		Final form
+
+<Old Chinese "WHOLE": /zlon/ <全>
+	>Hoisanese (Taishan): */zɨon˦/ - /tʰun²²/ <tun³> [-0.83]
 zlon		Etymon
 STAGE 1: MIDDLE CHINESE
 zlon > zlɨon	/o/ > /ɨo/
 zlɨon > zɨon	Cluster reduction
 zɨon > zɨon˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-zɨon˦ > zjon˦	/ɨ/ > /j/ [UNCERTAIN]
-zjon˦		Final form
+zɨon˦		Final form
 
-"HOT": /ŋied/ <熱>
+<Middle Chinese "WHOLE": /ʣiuɛn˦/ <全>
+	>Hoisanese (Taishan): */ʣʰiuɛn˦/ - /tʰun²²/ <tun³> [-0.71]
+ʣiuɛn˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʣiuɛn˦ > ʣʰiuɛn˦	Voiced stops and affricates become voiced aspirated
+ʣʰiuɛn˦		Final form
+
+<Old Chinese "HOT": /ŋied/ <熱>
 	>Hoisanese (Taishan): */ɻiet̚/ - /ᵑɡet̚³²/ <nget⁵> [-0.57]
 ŋied		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -978,7 +1479,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiet̚ > ɻiet̚	/ɲ~ȵ/ > /ɻ/
 ɻiet̚		Final form
 
-"PERSON": /niin/ <人>
+<Middle Chinese "HOT": /ȵiet̚/ <熱>
+	>Hoisanese (Taishan): */ɻiet̚/ - /ᵑɡet̚³²/ <nget⁵> [-0.57]
+ȵiet̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵiet̚ > ɻiet̚	/ɲ~ȵ/ > /ɻ/
+ɻiet̚		Final form
+
+<Old Chinese "PERSON": /niin/ <人>
 	>Hoisanese (Taishan): */ɻiɪn˦/ - /ᵑɡin²²/ <ngin³> [-0.83]
 niin		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -989,7 +1497,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiɪn˦ > ɻiɪn˦	/ɲ~ȵ/ > /ɻ/
 ɻiɪn˦		Final form
 
-"SUN": /niiɡ/ <日>
+<Middle Chinese "PERSON": /ȵiɪn˦/ <人>
+	>Hoisanese (Taishan): */ɻiɪn˦/ - /ᵑɡin²²/ <ngin³> [-0.83]
+ȵiɪn˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵiɪn˦ > ɻiɪn˦	/ɲ~ȵ/ > /ɻ/
+ɻiɪn˦		Final form
+
+<Old Chinese "SUN": /niiɡ/ <日>
 	>Hoisanese (Taishan): */ɻiɪk̚/ - /ᵑɡit̚³²/ <ngit⁵> [-0.86]
 niiɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1001,7 +1516,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiɪk̚ > ɻiɪk̚	/ɲ~ȵ/ > /ɻ/
 ɻiɪk̚		Final form
 
-"MEAT": /niuɡ/ <肉>
+<Middle Chinese "SUN": /ȵiɪt̚/ <日>
+	>Hoisanese (Taishan): */ɻiɪt̚/ - /ᵑɡit̚³²/ <ngit⁵> [-0.71]
+ȵiɪt̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵiɪt̚ > ɻiɪt̚	/ɲ~ȵ/ > /ɻ/
+ɻiɪt̚		Final form
+
+<Old Chinese "MEAT": /niuɡ/ <肉>
 	>Hoisanese (Taishan): */ɻiɪuk̚/ - /ᵑɡɵk̚³²/ <nguuk⁵> [-0.86]
 niuɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1013,7 +1535,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ȵiɪuk̚ > ɻiɪuk̚	/ɲ~ȵ/ > /ɻ/
 ɻiɪuk̚		Final form
 
-"THREE": /suːm/ <三>
+<Middle Chinese "MEAT": /ȵɨuk̚/ <肉>
+	>Hoisanese (Taishan): */ɻɨuk̚/ - /ᵑɡɵk̚³²/ <nguuk⁵> [-0.71]
+ȵɨuk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ȵɨuk̚ > ɻɨuk̚	/ɲ~ȵ/ > /ɻ/
+ɻɨuk̚		Final form
+
+<Old Chinese "THREE": /suːm/ <三>
 	>Hoisanese (Taishan): */sʌm˦/ - /ɬam³³/ <lham¹> [-0.8]
 suːm		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1021,8 +1550,13 @@ suːm > sʌm	/ɯː, uː/ > /ʌ/ before /m/
 sʌm > sʌm˦	Non-checked syllables acquire level tone
 sʌm˦		Final form
 
-"COLOR": /srɯɡ/ <色>
-	>Hoisanese (Taishan): */ʃjuk̚/ - /set̚⁵⁵/ <set²> [-1.0]
+<Middle Chinese "THREE": /sɑm˦/ <三>
+	>Hoisanese (Taishan): */sɑm˦/ - /ɬam³³/ <lham¹> [-0.8]
+sɑm˦		Etymon
+sɑm˦		Final form
+
+<Old Chinese "COLOR": /srɯɡ/ <色>
+	>Hoisanese (Taishan): */ʃɨuk̚/ - /set̚⁵⁵/ <set²> [-1.0]
 srɯɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 srɯɡ > sˠɯɡ	/Cr/ initial sequence becomes velarized /Cˠ/
@@ -1031,11 +1565,15 @@ sˠɯɡ > ʃˠɯɡ	/sˠ/ > /ʃˠ/
 ʃˠɯk > ʃˠɯk̚	Stops in syllable coda are unreleased
 ʃˠɯk̚ > ʃˠɨuk̚	Short /ɯ, u/ > /ɨu~iɪ/
 STAGE 2: LATE MIDDLE CHINESE
-ʃˠɨuk̚ > ʃˠjuk̚	/ɨ/ > /j/ [UNCERTAIN]
-ʃˠjuk̚ > ʃjuk̚	Loss of velarization [UNCERTAIN]
-ʃjuk̚		Final form
+ʃˠɨuk̚ > ʃɨuk̚	Loss of velarization [UNCERTAIN]
+ʃɨuk̚		Final form
 
-"MOUNTAIN": /sreːn/ <山>
+<Middle Chinese "COLOR": /ʃɨk̚/ <色>
+	>Hoisanese (Taishan): */ʃɨk̚/ - /set̚⁵⁵/ <set²> [-0.83]
+ʃɨk̚		Etymon
+ʃɨk̚		Final form
+
+<Old Chinese "MOUNTAIN": /sreːn/ <山>
 	>Hoisanese (Taishan): */ʃɛn˦/ - /san³³/ <san¹> [-0.8]
 sreːn		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1048,7 +1586,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ʃˠɛn˦ > ʃɛn˦	Loss of velarization [UNCERTAIN]
 ʃɛn˦		Final form
 
-"ABOVE": /diaŋs/ <上>
+<Middle Chinese "MOUNTAIN": /ʃˠɛn˦/ <山>
+	>Hoisanese (Taishan): */ʃɛn˦/ - /san³³/ <san¹> [-0.8]
+ʃˠɛn˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʃˠɛn˦ > ʃɛn˦	Loss of velarization [UNCERTAIN]
+ʃɛn˦		Final form
+
+<Old Chinese "ABOVE": /diaŋs/ <上>
 	>Hoisanese (Taishan): */ʥiɪaŋ˥˩/ - /sjaŋ³²/ <siang⁵> [-0.71]
 diaŋs		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1057,7 +1602,12 @@ diɪaŋs > ʥiɪaŋs	/d/ > /ʥ/ before /i/
 ʥiɪaŋs > ʥiɪaŋ˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ʥiɪaŋ˥˩		Final form
 
-"FEW": /hmieuʔ/ <少>
+<Middle Chinese "ABOVE": /ʥɨɐŋ˥˩/ <上>
+	>Hoisanese (Taishan): */ʥɨɐŋ˥˩/ - /sjaŋ³²/ <siang⁵> [-0.83]
+ʥɨɐŋ˥˩		Etymon
+ʥɨɐŋ˥˩		Final form
+
+<Old Chinese "FEW": /hmieuʔ/ <少>
 	>Hoisanese (Taishan): */ɕieu˧˥/ - /sjaw⁵⁵/ <siau²> [-1.0]
 hmieuʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1066,7 +1616,12 @@ hieuʔ > ɕieuʔ	/h/ > /ɕ/ before /i/
 ɕieuʔ > ɕieu˧˥	Syllables ending in /ʔ/ acquire rising tone
 ɕieu˧˥		Final form
 
-"SNAKE": /l̥ʰaːl/ <蛇>
+<Middle Chinese "FEW": /ɕieu˧˥/ <少>
+	>Hoisanese (Taishan): */ɕieu˧˥/ - /sjaw⁵⁵/ <siau²> [-1.0]
+ɕieu˧˥		Etymon
+ɕieu˧˥		Final form
+
+<Old Chinese "SNAKE": /l̥ʰaːl/ <蛇>
 	>Hoisanese (Taishan): */tʰɑ˦/ - /sjɛ²²/ <sie³> [-1.0]
 l̥ʰaːl		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1076,7 +1631,12 @@ tʰɑl > tʰɑ	Loss of /l/ in syllable coda
 tʰɑ > tʰɑ˦	Non-checked syllables acquire level tone
 tʰɑ˦		Final form
 
-"STONE": /djaɡ/ <石>
+<Middle Chinese "SNAKE": /ʑia˦/ <蛇>
+	>Hoisanese (Taishan): */ʑia˦/ - /sjɛ²²/ <sie³> [-1.0]
+ʑia˦		Etymon
+ʑia˦		Final form
+
+<Old Chinese "STONE": /djaɡ/ <石>
 	>Hoisanese (Taishan): */ʥjak̚/ - /sjak̚²¹/ <siak⁴> [-0.43]
 djaɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1085,19 +1645,31 @@ djak > djak̚	Stops in syllable coda are unreleased
 djak̚ > ʥjak̚	/d/ > /ʥ/ before /i/
 ʥjak̚		Final form
 
-"DEED": /zrɯs/ <事>
-	>Hoisanese (Taishan): */zju˥˩/ - /ɬu³²/ <lhu5> [-0.8]
+<Middle Chinese "STONE": /ʥiek̚/ <石>
+	>Hoisanese (Taishan): */ʥiek̚/ - /sjak̚²¹/ <siak⁴> [-0.71]
+ʥiek̚		Etymon
+ʥiek̚		Final form
+
+<Old Chinese "DEED": /zrɯs/ <事>
+	>Hoisanese (Taishan): */zɨu˥˩/ - /ɬu³²/ <lhu5> [-0.8]
 zrɯs		Etymon
 STAGE 1: MIDDLE CHINESE
 zrɯs > zˠɯs	/Cr/ initial sequence becomes velarized /Cˠ/
 zˠɯs > zˠɨus	Short /ɯ, u/ > /ɨu~iɪ/
 zˠɨus > zˠɨu˥˩	Syllables ending in /s/ acquire departing (falling) tone
 STAGE 2: LATE MIDDLE CHINESE
-zˠɨu˥˩ > zˠju˥˩	/ɨ/ > /j/ [UNCERTAIN]
-zˠju˥˩ > zju˥˩	Loss of velarization [UNCERTAIN]
-zju˥˩		Final form
+zˠɨu˥˩ > zɨu˥˩	Loss of velarization [UNCERTAIN]
+zɨu˥˩		Final form
 
-"HAND": /hniɯuʔ/ <手>
+<Middle Chinese "DEED": /ʤɨ˥˩/ <事>
+	>Hoisanese (Taishan): */ɖ͡ʐʰɨ˥˩/ - /ɬu³²/ <lhu5> [-1.0]
+ʤɨ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʤɨ˥˩ > ɖ͡ʐɨ˥˩	EMC palatals become retroflex
+ɖ͡ʐɨ˥˩ > ɖ͡ʐʰɨ˥˩	Voiced stops and affricates become voiced aspirated
+ɖ͡ʐʰɨ˥˩		Final form
+
+<Old Chinese "HAND": /hniɯuʔ/ <手>
 	>Hoisanese (Taishan): */ɕiɪɯu˧˥/ - /siw⁵⁵/ <siu²> [-0.86]
 hniɯuʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1107,7 +1679,12 @@ hiɪɯuʔ > ɕiɪɯuʔ	/h/ > /ɕ/ before /i/
 ɕiɪɯuʔ > ɕiɪɯu˧˥	Syllables ending in /ʔ/ acquire rising tone
 ɕiɪɯu˧˥		Final form
 
-"WATER": /qʰʷliilʔ/ <水>
+<Middle Chinese "HAND": /ɕɨu˧˥/ <手>
+	>Hoisanese (Taishan): */ɕɨu˧˥/ - /siw⁵⁵/ <siu²> [-1.0]
+ɕɨu˧˥		Etymon
+ɕɨu˧˥		Final form
+
+<Old Chinese "WATER": /qʰʷliilʔ/ <水>
 	>Hoisanese (Taishan): */hwi˧˥/ - /suj⁵⁵/ <sui²> [-1.0]
 qʰʷliilʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1119,7 +1696,14 @@ hwilʔ > hwiʔ	Loss of /l/ in syllable coda
 hwiʔ > hwi˧˥	Syllables ending in /ʔ/ acquire rising tone
 hwi˧˥		Final form
 
-"DIE": /hliiʔ/ <死>
+<Middle Chinese "WATER": /ɕˠiuɪ˧˥/ <水>
+	>Hoisanese (Taishan): */ɕiuɪ˧˥/ - /suj⁵⁵/ <sui²> [-0.83]
+ɕˠiuɪ˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɕˠiuɪ˧˥ > ɕiuɪ˧˥	Loss of velarization [UNCERTAIN]
+ɕiuɪ˧˥		Final form
+
+<Old Chinese "DIE": /hliiʔ/ <死>
 	>Hoisanese (Taishan): */ɕi˧˥/ - /ɬej⁵⁵/ <lhei²> [-1.0]
 hliiʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1129,7 +1713,14 @@ hiʔ > ɕiʔ	/h/ > /ɕ/ before /i/
 ɕiʔ > ɕi˧˥	Syllables ending in /ʔ/ acquire rising tone
 ɕi˧˥		Final form
 
-"SUGAR": /lʼaːŋ/ <糖>
+<Middle Chinese "DIE": /sˠiɪ˧˥/ <死>
+	>Hoisanese (Taishan): */siɪ˧˥/ - /ɬej⁵⁵/ <lhei²> [-1.0]
+sˠiɪ˧˥		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+sˠiɪ˧˥ > siɪ˧˥	Loss of velarization [UNCERTAIN]
+siɪ˧˥		Final form
+
+<Old Chinese "SUGAR": /lʼaːŋ/ <糖>
 	>Hoisanese (Taishan): */dʰɑŋ˦/ - /hɔŋ²²/ <hong³> [-1.0]
 lʼaːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1140,7 +1731,14 @@ STAGE 2: LATE MIDDLE CHINESE
 dɑŋ˦ > dʰɑŋ˦	Voiced stops and affricates become voiced aspirated
 dʰɑŋ˦		Final form
 
-"HOT WATER": /l̥ʰaːŋ/ <湯>
+<Middle Chinese "SUGAR": /dɑŋ˦/ <糖>
+	>Hoisanese (Taishan): */dʰɑŋ˦/ - /hɔŋ²²/ <hong³> [-1.0]
+dɑŋ˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+dɑŋ˦ > dʰɑŋ˦	Voiced stops and affricates become voiced aspirated
+dʰɑŋ˦		Final form
+
+<Old Chinese "HOT WATER": /l̥ʰaːŋ/ <湯>
 	>Hoisanese (Taishan): */tʰɑŋ˦/ - /hɔŋ³³/ <hong¹> [-1.0]
 l̥ʰaːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1149,7 +1747,12 @@ l̥ʰɑŋ > tʰɑŋ	/l̥/ > /t/
 tʰɑŋ > tʰɑŋ˦	Non-checked syllables acquire level tone
 tʰɑŋ˦		Final form
 
-"BODY": /r̥ʰiːʔ/ <體>
+<Middle Chinese "HOT WATER": /tʰɑŋ/ <湯>
+	>Hoisanese (Taishan): */tʰɑŋ/ - /hɔŋ³³/ <hong¹> [-1.0]
+tʰɑŋ		Etymon
+tʰɑŋ		Final form
+
+<Old Chinese "BODY": /r̥ʰiːʔ/ <體>
 	>Hoisanese (Taishan): */tʰei˧˥/ - /haj⁵⁵/ <hai²> [-1.0]
 r̥ʰiːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1159,7 +1762,12 @@ l̥ʰeiʔ > tʰeiʔ	/l̥/ > /t/
 tʰeiʔ > tʰei˧˥	Syllables ending in /ʔ/ acquire rising tone
 tʰei˧˥		Final form
 
-"HEAVEN": /qʰlʼiːn/ <天>
+<Middle Chinese "BODY": /tʰei˧˥/ <體>
+	>Hoisanese (Taishan): */tʰei˧˥/ - /haj⁵⁵/ <hai²> [-1.0]
+tʰei˧˥		Etymon
+tʰei˧˥		Final form
+
+<Old Chinese "HEAVEN": /qʰlʼiːn/ <天>
 	>Hoisanese (Taishan): */tʰen˦/ - /hen³³/ <hen¹> [-0.8]
 qʰlʼiːn		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1170,7 +1778,12 @@ hden > tʰen	/hd/ > /tʰ/
 tʰen > tʰen˦	Non-checked syllables acquire level tone
 tʰen˦		Final form
 
-"LISTEN": /l̥ʰeːŋ/ <聽>
+<Middle Chinese "HEAVEN": /tʰen˦/ <天>
+	>Hoisanese (Taishan): */tʰen˦/ - /hen³³/ <hen¹> [-0.8]
+tʰen˦		Etymon
+tʰen˦		Final form
+
+<Old Chinese "LISTEN": /l̥ʰeːŋ/ <聽>
 	>Hoisanese (Taishan): */tʰeŋ˦/ - /hjaŋ³³/ <hiang¹> [-0.83]
 l̥ʰeːŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1179,7 +1792,12 @@ l̥ʰeŋ > tʰeŋ	/l̥/ > /t/
 tʰeŋ > tʰeŋ˦	Non-checked syllables acquire level tone
 tʰeŋ˦		Final form
 
-"HEAD": /doː/ <頭>
+<Middle Chinese "LISTEN": /tʰeŋ˦/ <聽>
+	>Hoisanese (Taishan): */tʰeŋ˦/ - /hjaŋ³³/ <hiang¹> [-0.83]
+tʰeŋ˦		Etymon
+tʰeŋ˦		Final form
+
+<Old Chinese "HEAD": /doː/ <頭>
 	>Hoisanese (Taishan): */dʰəu˦/ - /hew²²/ <heu³> [-1.0]
 doː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1189,7 +1807,14 @@ STAGE 2: LATE MIDDLE CHINESE
 dəu˦ > dʰəu˦	Voiced stops and affricates become voiced aspirated
 dʰəu˦		Final form
 
-"OUT": /ŋʷaːds/ <外>
+<Middle Chinese "HEAD": /dəu˦/ <頭>
+	>Hoisanese (Taishan): */dʰəu˦/ - /hew²²/ <heu³> [-1.0]
+dəu˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+dəu˦ > dʰəu˦	Voiced stops and affricates become voiced aspirated
+dʰəu˦		Final form
+
+<Old Chinese "OUT": /ŋʷaːds/ <外>
 	>Hoisanese (Taishan): */ŋwɑi˥˩/ - /ᵑɡwɔj³²/ <ngoi5> [-0.86]
 ŋʷaːds		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1199,18 +1824,25 @@ STAGE 1: MIDDLE CHINESE
 ŋwɑis > ŋwɑi˥˩	Syllables ending in /s/ acquire departing (falling) tone
 ŋwɑi˥˩		Final form
 
-"EVENING": /monʔ/ <晚>
-	>Hoisanese (Taishan): */ɱon˧˥/ - /ᵐban²/ <man⁴> [-1.0]
+<Middle Chinese "OUT": /ŋuɑi˥˩/ <外>
+	>Hoisanese (Taishan): */ŋuɑi˥˩/ - /ᵑɡwɔj³²/ <ngoi5> [-1.0]
+ŋuɑi˥˩		Etymon
+ŋuɑi˥˩		Final form
+
+<Old Chinese "EVENING": /monʔ/ <晚>
+	>Hoisanese (Taishan): */mɨon˧˥/ - /ᵐban²/ <man⁴> [-0.83]
 monʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 monʔ > mɨonʔ	/o/ > /ɨo/
 mɨonʔ > mɨon˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-mɨon˧˥ > mjon˧˥	/ɨ/ > /j/ [UNCERTAIN]
-mjon˧˥ > ɱon˧˥	/mj/ + back vowel > /ɱ/
-ɱon˧˥		Final form
+mɨon˧˥		Final form
 
-"DEATH": /maŋ/ <亡>
+<Middle Chinese "EVENING": /mʉɐn˧˥/ <晚>
+	>Hoisanese (Taishan): */mʉɐn˧˥/ - /ᵐban²/ <man⁴> [-0.83]
+mʉɐn˧˥		Etymon
+mʉɐn˧˥		Final form
+
+<Old Chinese "DEATH": /maŋ/ <亡>
 	>Hoisanese (Taishan): */mʉɐŋ˦/ - /ᵐbɔŋ²²/ <mong³> [-0.83]
 maŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1218,7 +1850,12 @@ maŋ > mʉɐŋ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 mʉɐŋ > mʉɐŋ˦	Non-checked syllables acquire level tone
 mʉɐŋ˦		Final form
 
-"KING": /ɢʷaŋ/ <王>
+<Middle Chinese "DEATH": /mʉɐŋ˦/ <亡>
+	>Hoisanese (Taishan): */mʉɐŋ˦/ - /ᵐbɔŋ²²/ <mong³> [-0.83]
+mʉɐŋ˦		Etymon
+mʉɐŋ˦		Final form
+
+<Old Chinese "KING": /ɢʷaŋ/ <王>
 	>Hoisanese (Taishan): */ɦʉɐŋ˦/ - /vɔŋ²²/ <vong³> [-1.0]
 ɢʷaŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1227,29 +1864,38 @@ STAGE 1: MIDDLE CHINESE
 ɦʉɐŋ > ɦʉɐŋ˦	Non-checked syllables acquire level tone
 ɦʉɐŋ˦		Final form
 
-"SCRIPT": /mɯn/ <文>
-	>Hoisanese (Taishan): */ɱun˦/ - /ᵐbun²²/ <mun³> [-0.67]
+<Middle Chinese "KING": /ɦʉɐŋ˦/ <王>
+	>Hoisanese (Taishan): */ɦʉɐŋ˦/ - /vɔŋ²²/ <vong³> [-1.0]
+ɦʉɐŋ˦		Etymon
+ɦʉɐŋ˦		Final form
+
+<Old Chinese "SCRIPT": /mɯn/ <文>
+	>Hoisanese (Taishan): */mɨun˦/ - /ᵐbun²²/ <mun³> [-0.67]
 mɯn		Etymon
 STAGE 1: MIDDLE CHINESE
 mɯn > mɨun	Short /ɯ, u/ > /ɨu~iɪ/
 mɨun > mɨun˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-mɨun˦ > mjun˦	/ɨ/ > /j/ [UNCERTAIN]
-mjun˦ > ɱun˦	/mj/ + back vowel > /ɱ/
-ɱun˦		Final form
+mɨun˦		Final form
 
-"ASK": /mɯns/ <問>
-	>Hoisanese (Taishan): */ɱun˥˩/ - /ᵐbun³²/ <mun5> [-0.67]
+<Middle Chinese "SCRIPT": /mɨun˦/ <文>
+	>Hoisanese (Taishan): */mɨun˦/ - /ᵐbun²²/ <mun³> [-0.67]
+mɨun˦		Etymon
+mɨun˦		Final form
+
+<Old Chinese "ASK": /mɯns/ <問>
+	>Hoisanese (Taishan): */mɨun˥˩/ - /ᵐbun³²/ <mun5> [-0.67]
 mɯns		Etymon
 STAGE 1: MIDDLE CHINESE
 mɯns > mɨuns	Short /ɯ, u/ > /ɨu~iɪ/
 mɨuns > mɨun˥˩	Syllables ending in /s/ acquire departing (falling) tone
-STAGE 2: LATE MIDDLE CHINESE
-mɨun˥˩ > mjun˥˩	/ɨ/ > /j/ [UNCERTAIN]
-mjun˥˩ > ɱun˥˩	/mj/ + back vowel > /ɱ/
-ɱun˥˩		Final form
+mɨun˥˩		Final form
 
-"I": /ŋaːlʔ/ <我>
+<Middle Chinese "ASK": /mɨun˥˩/ <問>
+	>Hoisanese (Taishan): */mɨun˥˩/ - /ᵐbun³²/ <mun5> [-0.67]
+mɨun˥˩		Etymon
+mɨun˥˩		Final form
+
+<Old Chinese "I": /ŋaːlʔ/ <我>
 	>Hoisanese (Taishan): */ŋɑ˧˥/ - /ᵑɡwɔj³³/ <ngoi¹> [-1.0]
 ŋaːlʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1258,7 +1904,12 @@ STAGE 1: MIDDLE CHINESE
 ŋɑʔ > ŋɑ˧˥	Syllables ending in /ʔ/ acquire rising tone
 ŋɑ˧˥		Final form
 
-"FIVE": /ŋaːʔ/ <五>
+<Middle Chinese "I": /ŋɑ˧˥/ <我>
+	>Hoisanese (Taishan): */ŋɑ˧˥/ - /ᵑɡwɔj³³/ <ngoi¹> [-1.0]
+ŋɑ˧˥		Etymon
+ŋɑ˧˥		Final form
+
+<Old Chinese "FIVE": /ŋaːʔ/ <五>
 	>Hoisanese (Taishan): */ŋa˧˥/ - /m̩⁵⁵/ <m²> [-1.0]
 ŋaːʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1266,30 +1917,39 @@ STAGE 1: MIDDLE CHINESE
 ŋaʔ > ŋa˧˥	Syllables ending in /ʔ/ acquire rising tone
 ŋa˧˥		Final form
 
-"NON-": /ma/ <無>
-	>Hoisanese (Taishan): */ɱʌ˦/ - /ᵐbu²²/ <mu³> [-1.0]
+<Middle Chinese "FIVE": /ŋuo˧˥/ <五>
+	>Hoisanese (Taishan): */ŋuo˧˥/ - /m̩⁵⁵/ <m²> [-1.0]
+ŋuo˧˥		Etymon
+ŋuo˧˥		Final form
+
+<Old Chinese "NON-": /ma/ <無>
+	>Hoisanese (Taishan): */mɨʌ˦/ - /ᵐbu²²/ <mu³> [-1.0]
 ma		Etymon
 STAGE 1: MIDDLE CHINESE
 ma > mɨʌ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 mɨʌ > mɨʌ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-mɨʌ˦ > mjʌ˦	/ɨ/ > /j/ [UNCERTAIN]
-mjʌ˦ > ɱʌ˦	/mj/ + back vowel > /ɱ/
-ɱʌ˦		Final form
+mɨʌ˦		Final form
 
-"THING": /mɯd/ <物>
-	>Hoisanese (Taishan): */ɱut̚/ - /ᵐbwɔt̚³²/ <mot⁵> [-0.75]
+<Middle Chinese "NON-": /mɨo˦/ <無>
+	>Hoisanese (Taishan): */mɨo˦/ - /ᵐbu²²/ <mu³> [-1.0]
+mɨo˦		Etymon
+mɨo˦		Final form
+
+<Old Chinese "THING": /mɯd/ <物>
+	>Hoisanese (Taishan): */mɨut̚/ - /ᵐbwɔt̚³²/ <mot⁵> [-0.75]
 mɯd		Etymon
 STAGE 1: MIDDLE CHINESE
 mɯd > mɯt	Final obstruent devoicing
 mɯt > mɯt̚	Stops in syllable coda are unreleased
 mɯt̚ > mɨut̚	Short /ɯ, u/ > /ɨu~iɪ/
-STAGE 2: LATE MIDDLE CHINESE
-mɨut̚ > mjut̚	/ɨ/ > /j/ [UNCERTAIN]
-mjut̚ > ɱut̚	/mj/ + back vowel > /ɱ/
-ɱut̚		Final form
+mɨut̚		Final form
 
-"WEST": /sɯːl/ <西>
+<Middle Chinese "THING": /mɨut̚/ <物>
+	>Hoisanese (Taishan): */mɨut̚/ - /ᵐbwɔt̚³²/ <mot⁵> [-0.75]
+mɨut̚		Etymon
+mɨut̚		Final form
+
+<Old Chinese "WEST": /sɯːl/ <西>
 	>Hoisanese (Taishan): */sʌi˦/ - /ɬaj³³/ <lhai¹> [-1.0]
 sɯːl		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1297,7 +1957,12 @@ sɯːl > sʌi	/ɯːl/ > /ʌi/
 sʌi > sʌi˦	Non-checked syllables acquire level tone
 sʌi˦		Final form
 
-"SMALL": /smeuʔ/ <小>
+<Middle Chinese "WEST": /sei˦/ <西>
+	>Hoisanese (Taishan): */sei˦/ - /ɬaj³³/ <lhai¹> [-1.0]
+sei˦		Etymon
+sei˦		Final form
+
+<Old Chinese "SMALL": /smeuʔ/ <小>
 	>Hoisanese (Taishan): */smiɪu˧˥/ - /ɬjaw⁵⁵/ <lhiau²> [-1.0]
 smeuʔ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1305,18 +1970,26 @@ smeuʔ > smiɪuʔ	/e, i/ > /iɪ/
 smiɪuʔ > smiɪu˧˥	Syllables ending in /ʔ/ acquire rising tone
 smiɪu˧˥		Final form
 
-"LAUGH": /sqʰous/ <笑>
-	>Hoisanese (Taishan): */shjou˥˩/ - /ɬjaw³³/ <lhiau¹> [-0.86]
+<Middle Chinese "SMALL": /sieu˧˥/ <小>
+	>Hoisanese (Taishan): */sieu˧˥/ - /ɬjaw⁵⁵/ <lhiau²> [-1.0]
+sieu˧˥		Etymon
+sieu˧˥		Final form
+
+<Old Chinese "LAUGH": /sqʰous/ <笑>
+	>Hoisanese (Taishan): */shɨou˥˩/ - /ɬjaw³³/ <lhiau¹> [-1.0]
 sqʰous		Etymon
 STAGE 1: MIDDLE CHINESE
 sqʰous > shous	/q/ > /ʔ~h/
 shous > shɨous	/o/ > /ɨo/
 shɨous > shɨou˥˩	Syllables ending in /s/ acquire departing (falling) tone
-STAGE 2: LATE MIDDLE CHINESE
-shɨou˥˩ > shjou˥˩	/ɨ/ > /j/ [UNCERTAIN]
-shjou˥˩		Final form
+shɨou˥˩		Final form
 
-"NEW": /siŋ/ <新>
+<Middle Chinese "LAUGH": /sieu˦/ <笑>
+	>Hoisanese (Taishan): */sieu˦/ - /ɬjaw³³/ <lhiau¹> [-1.0]
+sieu˦		Etymon
+sieu˦		Final form
+
+<Old Chinese "NEW": /siŋ/ <新>
 	>Hoisanese (Taishan): */siɪŋ˦/ - /ɬin³³/ <lhin¹> [-0.8]
 siŋ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1324,17 +1997,25 @@ siŋ > siɪŋ	/e, i/ > /iɪ/
 siɪŋ > siɪŋ˦	Non-checked syllables acquire level tone
 siɪŋ˦		Final form
 
-"PROMISE": /hŋaʔ/ <許>
-	>Hoisanese (Taishan): */hŋjo˧˥/ - /huj⁵⁵/ <hui²> [-0.67]
+<Middle Chinese "NEW": /siɪn˦/ <新>
+	>Hoisanese (Taishan): */siɪn˦/ - /ɬin³³/ <lhin¹> [-0.8]
+siɪn˦		Etymon
+siɪn˦		Final form
+
+<Old Chinese "PROMISE": /hŋaʔ/ <許>
+	>Hoisanese (Taishan): */hŋɨo˧˥/ - /huj⁵⁵/ <hui²> [-0.83]
 hŋaʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 hŋaʔ > hŋɨoʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 hŋɨoʔ > hŋɨo˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-hŋɨo˧˥ > hŋjo˧˥	/ɨ/ > /j/ [UNCERTAIN]
-hŋjo˧˥		Final form
+hŋɨo˧˥		Final form
 
-"SNOW": /sqʰʷed/ <雪>
+<Middle Chinese "PROMISE": /hɨʌ˧˥/ <許>
+	>Hoisanese (Taishan): */hɨʌ˧˥/ - /huj⁵⁵/ <hui²> [-0.8]
+hɨʌ˧˥		Etymon
+hɨʌ˧˥		Final form
+
+<Old Chinese "SNOW": /sqʰʷed/ <雪>
 	>Hoisanese (Taishan): */shwiɪt̚/ - /ɬut̚⁵⁵/ <lhut²> [-1.0]
 sqʰʷed		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1345,7 +2026,12 @@ shwet > shwet̚	Stops in syllable coda are unreleased
 shwet̚ > shwiɪt̚	/e, i/ > /iɪ/
 shwiɪt̚		Final form
 
-"STUDY": /ɡruːɡ/ <學>
+<Middle Chinese "SNOW": /siuɛt̚/ <雪>
+	>Hoisanese (Taishan): */siuɛt̚/ - /ɬut̚⁵⁵/ <lhut²> [-0.83]
+siuɛt̚		Etymon
+siuɛt̚		Final form
+
+<Old Chinese "STUDY": /ɡruːɡ/ <學>
 	>Hoisanese (Taishan): */ɦʌk̚/ - /hɔk̚³²/ <hok⁵> [-0.67]
 ɡruːɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1358,7 +2044,14 @@ STAGE 2: LATE MIDDLE CHINESE
 ɦˠʌk̚ > ɦʌk̚	Loss of velarization [UNCERTAIN]
 ɦʌk̚		Final form
 
-"TOOTH": /ŋraː/ <牙>
+<Middle Chinese "STUDY": /ɦˠʌk̚/ <學>
+	>Hoisanese (Taishan): */ɦʌk̚/ - /hɔk̚³²/ <hok⁵> [-0.67]
+ɦˠʌk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ɦˠʌk̚ > ɦʌk̚	Loss of velarization [UNCERTAIN]
+ɦʌk̚		Final form
+
+<Old Chinese "TOOTH": /ŋraː/ <牙>
 	>Hoisanese (Taishan): */ŋa˦/ - /ᵑɡa²²/ <nga³> [-0.8]
 ŋraː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1369,17 +2062,29 @@ STAGE 2: LATE MIDDLE CHINESE
 ŋˠa˦ > ŋa˦	Loss of velarization [UNCERTAIN]
 ŋa˦		Final form
 
-"SHEEP": /laŋ/ <羊>
-	>Hoisanese (Taishan): */ljɐŋ˦/ - /jjaŋ²²/ <yiang³> [-0.67]
+<Middle Chinese "TOOTH": /ŋˠa˦/ <牙>
+	>Hoisanese (Taishan): */ŋa˦/ - /ᵑɡa²²/ <nga³> [-0.8]
+ŋˠa˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ŋˠa˦ > ŋa˦	Loss of velarization [UNCERTAIN]
+ŋa˦		Final form
+
+<Old Chinese "SHEEP": /laŋ/ <羊>
+	>Hoisanese (Taishan): */lɨɐŋ˦/ - /jjaŋ²²/ <yiang³> [-0.83]
 laŋ		Etymon
 STAGE 1: MIDDLE CHINESE
 laŋ > lɨɐŋ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 lɨɐŋ > lɨɐŋ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-lɨɐŋ˦ > ljɐŋ˦	/ɨ/ > /j/ [UNCERTAIN]
-ljɐŋ˦		Final form
+lɨɐŋ˦		Final form
 
-"ONE": /qliɡ/ <一>
+<Middle Chinese "SHEEP": /iɨɐŋ˦/ <羊>
+	>Hoisanese (Taishan): */ijɐŋ˦/ - /jjaŋ²²/ <yiang³> [-0.67]
+iɨɐŋ˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+iɨɐŋ˦ > ijɐŋ˦	/ɨ/ > /j/ [UNCERTAIN]
+ijɐŋ˦		Final form
+
+<Old Chinese "ONE": /qliɡ/ <一>
 	>Hoisanese (Taishan): */ʔik̚/ - /jit̚⁵⁵/ <yit²> [-0.67]
 qliɡ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1390,7 +2095,12 @@ qliɡ > ʔliɡ	/q/ > /ʔ~h/
 ʔliɪk̚ > ʔik̚	Cluster reduction
 ʔik̚		Final form
 
-"SOUND": /qrɯm/ <音>
+<Middle Chinese "ONE": /ʔiɪt̚/ <一>
+	>Hoisanese (Taishan): */ʔiɪt̚/ - /jit̚⁵⁵/ <yit²> [-0.67]
+ʔiɪt̚		Etymon
+ʔiɪt̚		Final form
+
+<Old Chinese "SOUND": /qrɯm/ <音>
 	>Hoisanese (Taishan): */ʔiɪm˦/ - /jim³³/ <yim¹> [-0.8]
 qrɯm		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1402,28 +2112,41 @@ STAGE 2: LATE MIDDLE CHINESE
 ʔˠiɪm˦ > ʔiɪm˦	Loss of velarization [UNCERTAIN]
 ʔiɪm˦		Final form
 
-"RAIN": /ɢʷaʔ/ <雨>
-	>Hoisanese (Taishan): */ɦjo˧˥/ - /ji²¹/ <yi⁴> [-0.8]
+<Middle Chinese "SOUND": /ʔˠiɪm˦/ <音>
+	>Hoisanese (Taishan): */ʔiɪm˦/ - /jim³³/ <yim¹> [-0.8]
+ʔˠiɪm˦		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʔˠiɪm˦ > ʔiɪm˦	Loss of velarization [UNCERTAIN]
+ʔiɪm˦		Final form
+
+<Old Chinese "RAIN": /ɢʷaʔ/ <雨>
+	>Hoisanese (Taishan): */ɦɨo˧˥/ - /ji²¹/ <yi⁴> [-1.0]
 ɢʷaʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 ɢʷaʔ > ɦaʔ	/ɢ, ɢʷ/ > /ɦ/
 ɦaʔ > ɦɨoʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 ɦɨoʔ > ɦɨo˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-ɦɨo˧˥ > ɦjo˧˥	/ɨ/ > /j/ [UNCERTAIN]
-ɦjo˧˥		Final form
+ɦɨo˧˥		Final form
 
-"FISH": /ŋa/ <魚>
-	>Hoisanese (Taishan): */ŋjʌ˦/ - /ᵑɡuj²²/ <ngui³> [-0.83]
+<Middle Chinese "RAIN": /ɦɨo˧˥/ <雨>
+	>Hoisanese (Taishan): */ɦɨo˧˥/ - /ji²¹/ <yi⁴> [-1.0]
+ɦɨo˧˥		Etymon
+ɦɨo˧˥		Final form
+
+<Old Chinese "FISH": /ŋa/ <魚>
+	>Hoisanese (Taishan): */ŋɨʌ˦/ - /ᵑɡuj²²/ <ngui³> [-1.0]
 ŋa		Etymon
 STAGE 1: MIDDLE CHINESE
 ŋa > ŋɨʌ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 ŋɨʌ > ŋɨʌ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ŋɨʌ˦ > ŋjʌ˦	/ɨ/ > /j/ [UNCERTAIN]
-ŋjʌ˦		Final form
+ŋɨʌ˦		Final form
 
-"GARDEN": /ɢʷan/ <園>
+<Middle Chinese "FISH": /ŋɨʌ˦/ <魚>
+	>Hoisanese (Taishan): */ŋɨʌ˦/ - /ᵑɡuj²²/ <ngui³> [-1.0]
+ŋɨʌ˦		Etymon
+ŋɨʌ˦		Final form
+
+<Old Chinese "GARDEN": /ɢʷan/ <園>
 	>Hoisanese (Taishan): */ɦʉɐn˦/ - /jwɔn²²/ <yon³> [-0.83]
 ɢʷan		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1432,29 +2155,40 @@ STAGE 1: MIDDLE CHINESE
 ɦʉɐn > ɦʉɐn˦	Non-checked syllables acquire level tone
 ɦʉɐn˦		Final form
 
-"MOON": /ŋod/ <月>
-	>Hoisanese (Taishan): */ŋjot̚/ - /ᵑɡut̚³²/ <ngut⁵> [-0.71]
+<Middle Chinese "GARDEN": /ɦʉɐn˦/ <園>
+	>Hoisanese (Taishan): */ɦʉɐn˦/ - /jwɔn²²/ <yon³> [-0.83]
+ɦʉɐn˦		Etymon
+ɦʉɐn˦		Final form
+
+<Old Chinese "MOON": /ŋod/ <月>
+	>Hoisanese (Taishan): */ŋɨot̚/ - /ᵑɡut̚³²/ <ngut⁵> [-0.71]
 ŋod		Etymon
 STAGE 1: MIDDLE CHINESE
 ŋod > ŋot	Final obstruent devoicing
 ŋot > ŋot̚	Stops in syllable coda are unreleased
 ŋot̚ > ŋɨot̚	/o/ > /ɨo/
-STAGE 2: LATE MIDDLE CHINESE
-ŋɨot̚ > ŋjot̚	/ɨ/ > /j/ [UNCERTAIN]
-ŋjot̚		Final form
+ŋɨot̚		Final form
 
-"CLOUD": /ɢun/ <雲>
-	>Hoisanese (Taishan): */ɦjun˦/ - /vun²²/ <vun³> [-0.8]
+<Middle Chinese "MOON": /ŋʉɐt̚/ <月>
+	>Hoisanese (Taishan): */ŋʉɐt̚/ - /ᵑɡut̚³²/ <ngut⁵> [-0.71]
+ŋʉɐt̚		Etymon
+ŋʉɐt̚		Final form
+
+<Old Chinese "CLOUD": /ɢun/ <雲>
+	>Hoisanese (Taishan): */ɦɨun˦/ - /vun²²/ <vun³> [-0.8]
 ɢun		Etymon
 STAGE 1: MIDDLE CHINESE
 ɢun > ɦun	/ɢ, ɢʷ/ > /ɦ/
 ɦun > ɦɨun	Short /ɯ, u/ > /ɨu~iɪ/
 ɦɨun > ɦɨun˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ɦɨun˦ > ɦjun˦	/ɨ/ > /j/ [UNCERTAIN]
-ɦjun˦		Final form
+ɦɨun˦		Final form
 
-"CALAMITY": /ʔslɯː/ <災>
+<Middle Chinese "CLOUD": /ɦɨun˦/ <雲>
+	>Hoisanese (Taishan): */ɦɨun˦/ - /vun²²/ <vun³> [-0.8]
+ɦɨun˦		Etymon
+ɦɨun˦		Final form
+
+<Old Chinese "CALAMITY": /ʔslɯː/ <災>
 	>Hoisanese (Taishan): */ʦiə˦/ - /twɔj³³/ <doi¹> [-1.0]
 ʔslɯː		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1464,18 +2198,26 @@ STAGE 1: MIDDLE CHINESE
 ʦiə > ʦiə˦	Non-checked syllables acquire level tone
 ʦiə˦		Final form
 
-"GROW": /taŋʔ/ <長>
-	>Hoisanese (Taishan): */ʈjɐŋ˧˥/ - /ʦjaŋ⁵⁵/ <ziang²> [-0.67]
+<Middle Chinese "CALAMITY": /ʦʌi˦/ <災>
+	>Hoisanese (Taishan): */ʦʌi˦/ - /twɔj³³/ <doi¹> [-1.0]
+ʦʌi˦		Etymon
+ʦʌi˦		Final form
+
+<Old Chinese "GROW": /taŋʔ/ <長>
+	>Hoisanese (Taishan): */ʈɨɐŋ˧˥/ - /ʦjaŋ⁵⁵/ <ziang²> [-0.83]
 taŋʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 taŋʔ > tɨɐŋʔ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 tɨɐŋʔ > ʈɨɐŋʔ	/t, d/ > /ʈ, ɖ/ before /ɨ/
 ʈɨɐŋʔ > ʈɨɐŋ˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-ʈɨɐŋ˧˥ > ʈjɐŋ˧˥	/ɨ/ > /j/ [UNCERTAIN]
-ʈjɐŋ˧˥		Final form
+ʈɨɐŋ˧˥		Final form
 
-"BRANCH": /kie/ <枝-支>
+<Middle Chinese "GROW": /ʈɨɐŋ˧˥/ <長>
+	>Hoisanese (Taishan): */ʈɨɐŋ˧˥/ - /ʦjaŋ⁵⁵/ <ziang²> [-0.83]
+ʈɨɐŋ˧˥		Etymon
+ʈɨɐŋ˧˥		Final form
+
+<Old Chinese "BRANCH": /kie/ <枝-支>
 	>Hoisanese (Taishan): */ʨie˦/ - /ʦi³³/ <zi¹> [-0.75]
 kie		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1483,7 +2225,12 @@ kie > ʨie	/k, t/ > /ʨ/ before /i/
 ʨie > ʨie˦	Non-checked syllables acquire level tone
 ʨie˦		Final form
 
-"KNOW": /ʔlʼe/ <知>
+<Middle Chinese "BRANCH": /ʨie˦/ <枝-支>
+	>Hoisanese (Taishan): */ʨie˦/ - /ʦi³³/ <zi¹> [-0.75]
+ʨie˦		Etymon
+ʨie˦		Final form
+
+<Old Chinese "KNOW": /ʔlʼe/ <知>
 	>Hoisanese (Taishan): */tiɪ˦/ - /ej³³/ <ei¹> [-1.0]
 ʔlʼe		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1493,18 +2240,26 @@ STAGE 1: MIDDLE CHINESE
 tiɪ > tiɪ˦	Non-checked syllables acquire level tone
 tiɪ˦		Final form
 
-"MIDDLE": /tuŋ/ <中>
-	>Hoisanese (Taishan): */ʈjuŋ˦/ - /ʦɵŋ³³/ <zuung¹> [-1.0]
+<Middle Chinese "KNOW": /ʈie˦/ <知>
+	>Hoisanese (Taishan): */ʈie˦/ - /ej³³/ <ei¹> [-1.0]
+ʈie˦		Etymon
+ʈie˦		Final form
+
+<Old Chinese "MIDDLE": /tuŋ/ <中>
+	>Hoisanese (Taishan): */ʈɨuŋ˦/ - /ʦɵŋ³³/ <zuung¹> [-1.0]
 tuŋ		Etymon
 STAGE 1: MIDDLE CHINESE
 tuŋ > tɨuŋ	Short /ɯ, u/ > /ɨu~iɪ/
 tɨuŋ > ʈɨuŋ	/t, d/ > /ʈ, ɖ/ before /ɨ/
 ʈɨuŋ > ʈɨuŋ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ʈɨuŋ˦ > ʈjuŋ˦	/ɨ/ > /j/ [UNCERTAIN]
-ʈjuŋ˦		Final form
+ʈɨuŋ˦		Final form
 
-"PROVINCE": /tiu/ <州>
+<Middle Chinese "MIDDLE": /ʈɨuŋ˦/ <中>
+	>Hoisanese (Taishan): */ʈɨuŋ˦/ - /ʦɵŋ³³/ <zuung¹> [-1.0]
+ʈɨuŋ˦		Etymon
+ʈɨuŋ˦		Final form
+
+<Old Chinese "PROVINCE": /tiu/ <州>
 	>Hoisanese (Taishan): */ʨiɪu˦/ - /ʦiw³³/ <ziu¹> [-0.8]
 tiu		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1513,18 +2268,26 @@ tiɪu > ʨiɪu	/k, t/ > /ʨ/ before /i/
 ʨiɪu > ʨiɪu˦	Non-checked syllables acquire level tone
 ʨiɪu˦		Final form
 
-"PIG": /ta/ <豬>
-	>Hoisanese (Taishan): */ʈjʌ˦/ - /ʦi³³/ <zi¹> [-1.0]
+<Middle Chinese "PROVINCE": /ʨɨu˦/ <州>
+	>Hoisanese (Taishan): */ʨɨu˦/ - /ʦiw³³/ <ziu¹> [-1.0]
+ʨɨu˦		Etymon
+ʨɨu˦		Final form
+
+<Old Chinese "PIG": /ta/ <豬>
+	>Hoisanese (Taishan): */ʈɨʌ˦/ - /ʦi³³/ <zi¹> [-1.0]
 ta		Etymon
 STAGE 1: MIDDLE CHINESE
 ta > tɨʌ	Short /a/ > /ʉɐ~ɨo~ɨɐ~ɨʌ/
 tɨʌ > ʈɨʌ	/t, d/ > /ʈ, ɖ/ before /ɨ/
 ʈɨʌ > ʈɨʌ˦	Non-checked syllables acquire level tone
-STAGE 2: LATE MIDDLE CHINESE
-ʈɨʌ˦ > ʈjʌ˦	/ɨ/ > /j/ [UNCERTAIN]
-ʈjʌ˦		Final form
+ʈɨʌ˦		Final form
 
-"TABLE": /rteːwɢ/ <桌>
+<Middle Chinese "PIG": /ʈɨʌ˦/ <豬>
+	>Hoisanese (Taishan): */ʈɨʌ˦/ - /ʦi³³/ <zi¹> [-1.0]
+ʈɨʌ˦		Etymon
+ʈɨʌ˦		Final form
+
+<Old Chinese "TABLE": /rteːwɢ/ <桌>
 	>Hoisanese (Taishan): */ltewɦ˦/ - /ʦjak̚⁵⁵/ <ziak2> [-1.0]
 rteːwɢ		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1534,42 +2297,60 @@ lteːwɦ > ltewɦ	/eː/ > /e/
 ltewɦ > ltewɦ˦	Non-checked syllables acquire level tone
 ltewɦ˦		Final form
 
-"CHILD": /ʔslɯʔ/ <子>
-	>Hoisanese (Taishan): */ʦju˧˥/ - /tu⁵⁵/ <du²> [-0.8]
+<Middle Chinese "TABLE": /ʈˠʌk̚/ <桌>
+	>Hoisanese (Taishan): */ʈʌk̚/ - /ʦjak̚⁵⁵/ <ziak2> [-0.71]
+ʈˠʌk̚		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʈˠʌk̚ > ʈʌk̚	Loss of velarization [UNCERTAIN]
+ʈʌk̚		Final form
+
+<Old Chinese "CHILD": /ʔslɯʔ/ <子>
+	>Hoisanese (Taishan): */ʦɨu˧˥/ - /tu⁵⁵/ <du²> [-0.8]
 ʔslɯʔ		Etymon
 STAGE 1: MIDDLE CHINESE
 ʔslɯʔ > ʔslɨuʔ	Short /ɯ, u/ > /ɨu~iɪ/
 ʔslɨuʔ > ʔsɨuʔ	Cluster reduction
 ʔsɨuʔ > ʦɨuʔ	/ʔs/ > /ʦ/
 ʦɨuʔ > ʦɨu˧˥	Syllables ending in /ʔ/ acquire rising tone
-STAGE 2: LATE MIDDLE CHINESE
-ʦɨu˧˥ > ʦju˧˥	/ɨ/ > /j/ [UNCERTAIN]
-ʦju˧˥		Final form
+ʦɨu˧˥		Final form
 
-"CHARACTER": /zlɯs/ <字>
-	>Hoisanese (Taishan): */zju˥˩/ - /tu³²/ <du5> [-0.8]
+<Middle Chinese "CHILD": /ʦɨ˧˥/ <子>
+	>Hoisanese (Taishan): */ʦɨ˧˥/ - /tu⁵⁵/ <du²> [-1.0]
+ʦɨ˧˥		Etymon
+ʦɨ˧˥		Final form
+
+<Old Chinese "CHARACTER": /zlɯs/ <字>
+	>Hoisanese (Taishan): */zɨu˥˩/ - /tu³²/ <du5> [-0.8]
 zlɯs		Etymon
 STAGE 1: MIDDLE CHINESE
 zlɯs > zlɨus	Short /ɯ, u/ > /ɨu~iɪ/
 zlɨus > zɨus	Cluster reduction
 zɨus > zɨu˥˩	Syllables ending in /s/ acquire departing (falling) tone
-STAGE 2: LATE MIDDLE CHINESE
-zɨu˥˩ > zju˥˩	/ɨ/ > /j/ [UNCERTAIN]
-zju˥˩		Final form
+zɨu˥˩		Final form
 
-"FOOT": /ʔsoɡ/ <足>
-	>Hoisanese (Taishan): */ʦjok̚/ - /tɵk̚⁵⁵/ <duuk²> [-0.83]
+<Middle Chinese "CHARACTER": /ʣɨ˥˩/ <字>
+	>Hoisanese (Taishan): */ʣʰɨ˥˩/ - /tu³²/ <du5> [-1.0]
+ʣɨ˥˩		Etymon
+STAGE 1: LATE MIDDLE CHINESE
+ʣɨ˥˩ > ʣʰɨ˥˩	Voiced stops and affricates become voiced aspirated
+ʣʰɨ˥˩		Final form
+
+<Old Chinese "FOOT": /ʔsoɡ/ <足>
+	>Hoisanese (Taishan): */ʦɨok̚/ - /tɵk̚⁵⁵/ <duuk²> [-0.83]
 ʔsoɡ		Etymon
 STAGE 1: MIDDLE CHINESE
 ʔsoɡ > ʔsok	Final obstruent devoicing
 ʔsok > ʔsok̚	Stops in syllable coda are unreleased
 ʔsok̚ > ʔsɨok̚	/o/ > /ɨo/
 ʔsɨok̚ > ʦɨok̚	/ʔs/ > /ʦ/
-STAGE 2: LATE MIDDLE CHINESE
-ʦɨok̚ > ʦjok̚	/ɨ/ > /j/ [UNCERTAIN]
-ʦjok̚		Final form
+ʦɨok̚		Final form
 
-"MAKE": /ʔsaːɡs/ <作>
+<Middle Chinese "FOOT": /ʦɨok̚/ <足>
+	>Hoisanese (Taishan): */ʦɨok̚/ - /tɵk̚⁵⁵/ <duuk²> [-0.83]
+ʦɨok̚		Etymon
+ʦɨok̚		Final form
+
+<Old Chinese "MAKE": /ʔsaːɡs/ <作>
 	>Hoisanese (Taishan): */ʦɑk̚˥˩/ - /tɔk̚⁵⁵/ <dok²> [-0.67]
 ʔsaːɡs		Etymon
 STAGE 1: MIDDLE CHINESE
@@ -1579,3 +2360,13 @@ STAGE 1: MIDDLE CHINESE
 ʦɑɡ˥˩ > ʦɑk˥˩	Final obstruent devoicing
 ʦɑk˥˩ > ʦɑk̚˥˩	Stops in syllable coda are unreleased
 ʦɑk̚˥˩		Final form
+
+<Middle Chinese "MAKE": /ʦuo˥˩/ <作>
+	>Hoisanese (Taishan): */ʦuo˥˩/ - /tɔk̚⁵⁵/ <dok²> [-1.0]
+ʦuo˥˩		Etymon
+ʦuo˥˩		Final form
+
+<Middle Chinese "MAKE": /ʦɑk̚/ <作>
+	>Hoisanese (Taishan): */ʦɑk̚/ - /tɔk̚⁵⁵/ <dok²> [-0.67]
+ʦɑk̚		Etymon
+ʦɑk̚		Final form

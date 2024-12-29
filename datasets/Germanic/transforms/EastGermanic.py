@@ -7,8 +7,7 @@ from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.phonTransforms import finalDevoicing
 
 def toGothic(word, pos='', regions=[], **kwargs):
-    word = Reflex(word, pos=pos)
-    word.set_stage('East Germanic')
+    word.set_stage('East Germanic', add_regions=regions)
     word.set_stage('Gothic')
 
     # /ɔː(ː)/ > /oː/

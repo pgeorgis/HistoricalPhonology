@@ -6,7 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import devoice_dict, regressiveVoicingAssimilation
-from histphon.reconstruction import Lect, Region, Reflex
+from histphon.reconstruction import Lect, Region
 
 # Regressive voicing assimilation
 # Modify standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
@@ -164,14 +164,10 @@ def AccentualParadigm(form):
     else:
         return 'UNKNOWN'
 
-class SlavicWord(Reflex):
-    def __init__(self, word, pos):
-        super().__init__(word, pos)
-        self.accent = AccentualParadigm(word)
 
 def toCommonSlavic(word, pos='', regions=[], **kwargs):
-    word = SlavicWord(word, pos=pos)
     word.set_stage('Common Slavic', add_regions=regions)
+    word.accent = AccentualParadigm(word.form)
 
     # Acute accent glottalization becomes rising pitch
     word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')

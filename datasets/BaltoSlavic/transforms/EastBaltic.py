@@ -2,8 +2,9 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-#from phonUtils.syllables import syllabify
-#from phonUtils.phonTransforms import devoice_dict, regressiveVoicingAssimilation
+from phonUtils.phonTransforms import shiftStress
+from transforms.CommonSlavic import RegressivePalatalizationAssimilation
+from histphon.constants import vowels, consonants, obstruents, sonorants
 from histphon.reconstruction import Lect
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):
@@ -16,14 +17,64 @@ def toEastBaltic(word, pos='', regions=[], **kwargs):
         description='Satemization: /kʲ, ɡʲ/ > /sʲ, zʲ/'
     )
     
+    # Accented /aː/ > /eː/
+    word.sub('ˈaː', 'ˈeː', description='Accented /aː/ > /eː/', uncertain=True)
+    
+    # Non-acuted stem accent shifts to ending (also occurred in Slavic)
+    word.sub(rf'ˈ([{vowels}]ː?(?![rlmn]?[ˀː]).*)([{vowels}]ː?ˀ?)$',
+             r'\1ˈ\2',
+             description='Non-acuted stem accent shifts to ending'
+    )
+    
+    # /w/ > /v/
+    word.sub('w', 'v', uncertain=True)
+    
     return word
 
 def toLithuanian(word, pos='', regions=[], **kwargs):
     word.set_stage("Lithuanian")
+    
+    # /zʲ/ > /ʒ/
+    word.sub('zʲ', 'ʒ', uncertain=True)
+    
+    # /n/ > /ŋ/ before velars
+    word.sub('n(?=ʲ?[kɡxɣ])', 'ŋ', description='/n/ > /ŋ/ before velars')
+    
+    # Palatalization
+    word.sub(r'([pbtdkɡʦʣfvʃʒxɣlrmnŋ])(?=ˈ?[eij])', r'\1ʲ',
+             description='Consonants are palatalized before front vowels')
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation,
+        id='regressive palatalization assimilation',
+        description='Regressive palatalization assimilation'
+    )
+    
+    # Vowel reduction
+    word.multisub(
+        patterns=['i(?!ː)', 'u(?!ː)', 'e(?!ː)', 'a(?!ː)'],
+        repls=['ɪ', 'ʊ', 'ɛ', 'ɐ'],
+        description='Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/'
+    )
+    
+    # /ʧʲ, ʃʲ, ʒʲ/ > [ʨ, ɕ, ʑ]
+    word.multisub(
+        patterns=['ʧʲ', 'ʃʲ', 'ʒʲ'],
+        repls=['ʨ', 'ɕ', 'ʑ'],
+        description='/ʧʲ, ʃʲ, ʒʲ/ > [ʨ, ɕ, ʑ]'
+    )
+    
     return word
 
 def toLatvian(word, pos='', regions=[], **kwargs):
     word.set_stage("Latvian")
+    
+    # /o/ > /uɔ̯/
+    word.sub('oː?', 'uɔ̯', description='/o/ > /uɔ̯/')
+    
+    # Stress fixed on first syllable
+    word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
+    
     return word
 
 ProtoEastBaltic = Lect(

@@ -1,6 +1,6 @@
-Upper Sorbian: 11.2% [13/116]
+Upper Sorbian: 10.4% [13/125]
 Average 5.8 innovations
-Average similarity of predicted forms to etyma: 63.36%
+Average similarity of predicted forms to etyma: 61.69%
 
 Upper Sorbian phones: 32 consonants, 15 vowels
 Consonants: b, bʲ, d, f, j, k, kʲ, l, m, mʲ, n, p, pʲ, r, rʲ, s, t, w, x, xʲ, z, ɥ, ɦ, ɲ, ʀ, ʀʲ, ʃ, ʒ, ʤ, ʦ, ʧ, β
@@ -245,6 +245,14 @@ jedʲǐn > jedʲˈin	Pitch accent becomes stress accent
 jedʲˈin > jeʥˈin	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
 jeʥˈin		Final form
 
+<Proto-Balto-Slavic "LAKE": /ˈeɡʲera/ <éźera>
+	>Upper Sorbian: */ˈeɦeʀa/ - /jˈezɔʀ/ <jězor> [-0.67]
+ˈeɡʲera		Etymon
+STAGE 1: UPPER SORBIAN
+ˈeɡʲera > ˈeɦera	/ɡ/ > /ɦ/
+ˈeɦera > ˈeɦeʀa	/r/ > /ʀ/
+ˈeɦeʀa		Final form
+
 <Proto-Slavic "LAKE": /êzero/ <ȅzero>
 	>Upper Sorbian: */jˈeʑeʀɔ/ - /jˈezɔʀ/ <jězor> [-0.43]
 êzero		Etymon
@@ -333,20 +341,20 @@ STAGE 4: UPPER SORBIAN
 ɡˈɔwup > ɦˈɔwup	/ɡ/ > /ɦ/
 ɦˈɔwup		Final form
 
-<Proto-Balto-Slavic "HEAD": /ɡalˀwáːˀ/ <galˀwā́ˀ>
-	>Upper Sorbian: */ɦwaˈwˈǎ/ - /ɦwˈɔβa/ <hłowa> [-0.5]
-ɡalˀwáːˀ		Etymon
+<Proto-Balto-Slavic "HEAD": /ɡalˀwˈaːˀ/ <galˀwā́ˀ>
+	>Upper Sorbian: */ɦwaˈwˈˈa/ - /ɦwˈɔβa/ <hłowa> [-0.5]
+ɡalˀwˈaːˀ		Etymon
 STAGE 1: COMMON SLAVIC
-ɡalˀwáːˀ > ɡaľwá̌ː	Glottalization in old acute syllables becomes rising pitch
+ɡalˀwˈaːˀ > ɡaľwˈǎː	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: WEST SLAVIC
-ɡaľwá̌ː > ɡlaː̌wá̌ː	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+ɡaľwˈǎː > ɡlaː̌wˈǎː	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
 STAGE 3: SORBIAN
-ɡlaː̌wá̌ː > ɡlaˈːwˈǎː	Pitch accent becomes stress accent
-ɡlaˈːwˈǎː > ɡwaˈːwˈǎː	Non-palatalized /l/ > /ɫ/ > /w/
-ɡwaˈːwˈǎː > ɡwaˈwˈǎ	Loss of vowel length distinctions
+ɡlaː̌wˈǎː > ɡlaˈːwˈˈaː	Pitch accent becomes stress accent
+ɡlaˈːwˈˈaː > ɡwaˈːwˈˈaː	Non-palatalized /l/ > /ɫ/ > /w/
+ɡwaˈːwˈˈaː > ɡwaˈwˈˈa	Loss of vowel length distinctions
 STAGE 4: UPPER SORBIAN
-ɡwaˈwˈǎ > ɦwaˈwˈǎ	/ɡ/ > /ɦ/
-ɦwaˈwˈǎ		Final form
+ɡwaˈwˈˈa > ɦwaˈwˈˈa	/ɡ/ > /ɦ/
+ɦwaˈwˈˈa		Final form
 
 <Proto-Slavic "HEAD": /ɡolvaˀ/ <golvȁ>
 	>Upper Sorbian: */ɦwɔβˈa/ - /ɦwˈɔβa/ <hłowa> [-0.33]
@@ -374,6 +382,20 @@ STAGE 2: UPPER SORBIAN
 ɡɔrˈa > ɦɔrˈa	/ɡ/ > /ɦ/
 ɦɔrˈa > ɦɔʀˈa	/r/ > /ʀ/
 ɦɔʀˈa		Final form
+
+<Proto-Balto-Slavic "STAR": /ɡʲwai̯zdˈaːˀ/ <źwaisdā́ˀ>
+	>Upper Sorbian: */ɦwai̯zdˈˈa/ - /ɦɥˈezda/ <hwězda> [-0.6]
+ɡʲwai̯zdˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲwai̯zdˈaːˀ > ɡʲwai̯zdˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡʲwai̯zdˈǎː > ɡwai̯zdˈǎː	Regressive palatalization assimilation
+STAGE 3: SORBIAN
+ɡwai̯zdˈǎː > ɡwai̯zdˈˈaː	Pitch accent becomes stress accent
+ɡwai̯zdˈˈaː > ɡwai̯zdˈˈa	Loss of vowel length distinctions
+STAGE 4: UPPER SORBIAN
+ɡwai̯zdˈˈa > ɦwai̯zdˈˈa	/ɡ/ > /ɦ/
+ɦwai̯zdˈˈa		Final form
 
 <Proto-Slavic "STAR": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>Upper Sorbian: */ɦɥɛzdˈa/ - /ɦɥˈezda/ <hwězda> [-0.43]
@@ -677,6 +699,13 @@ STAGE 2: UPPER SORBIAN
 nɔɡˈa > nɔɦˈa	/ɡ/ > /ɦ/
 nɔɦˈa		Final form
 
+<Proto-Balto-Slavic "FINGERNAIL": /nˈaɡas/ <nágas>
+	>Upper Sorbian: */nˈaɦas/ - /nˈɔxʧ/ <nochć> [-0.67]
+nˈaɡas		Etymon
+STAGE 1: UPPER SORBIAN
+nˈaɡas > nˈaɦas	/ɡ/ > /ɦ/
+nˈaɦas		Final form
+
 <Proto-Slavic "FINGERNAIL": /nôɡŭtĭ/ <nȍgъtь>
 	>Upper Sorbian: */nˈɔɦŭt/ - /nˈɔxʧ/ <nochć> [-0.57]
 nôɡŭtĭ		Etymon
@@ -691,6 +720,36 @@ nˈɔɡŭtʲ > nˈɔɡŭt	Loss of palatalization except before front vowels
 STAGE 4: UPPER SORBIAN
 nˈɔɡŭt > nˈɔɦŭt	/ɡ/ > /ɦ/
 nˈɔɦŭt		Final form
+
+<Proto-Balto-Slavic "NIGHT": /nˈaktis/ <náktis>
+	>Upper Sorbian: */nˈaʦis/ - /nˈoʦ/ <nóc> [-0.5]
+nˈaktis		Etymon
+STAGE 1: COMMON SLAVIC
+nˈaktis > nˈaktʲis	Palatalization before front vowels
+nˈaktʲis > nˈacis	/kt, ɡd/ > /c, ɟ/
+STAGE 2: WEST SLAVIC
+nˈacis > nˈaʦis	Palatal assibilation
+nˈaʦis		Final form
+
+<Proto-Balto-Slavic "NOSE": /nasˈus/ <nasús>
+	>Upper Sorbian: */nasˈus/ - /nˈos/ <nós> [-0.5]
+nasˈus		Etymon
+nasˈus		Final form
+
+<Proto-Balto-Slavic "FIRE": /ˈuŋɡnis/ <úngnis>
+	>Upper Sorbian: */ˈuŋɦɲis/ - /βɔɦˈɛɲ/ <woheń> [-0.86]
+ˈuŋɡnis		Etymon
+STAGE 1: COMMON SLAVIC
+ˈuŋɡnis > ˈuŋɡnʲis	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ˈuŋɡnʲis > ˈuŋɡʲnʲis	Regressive palatalization assimilation
+STAGE 3: SORBIAN
+ˈuŋɡʲnʲis > ˈuŋɡnʲis	Loss of palatalization except before front vowels
+ˈuŋɡnʲis > ˈuŋɡʲnʲis	Regressive palatalization assimilation
+ˈuŋɡʲnʲis > ˈuŋɡʲɲis	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+STAGE 4: UPPER SORBIAN
+ˈuŋɡʲɲis > ˈuŋɦɲis	/ɡ/ > /ɦ/
+ˈuŋɦɲis		Final form
 
 <Proto-Slavic "FIRE": /ǒɡɲĭ/ <ògňь>
 	>Upper Sorbian: */ˈɔɦɛɲ/ - /βɔɦˈɛɲ/ <woheń> [-0.33]
@@ -782,6 +841,19 @@ STAGE 3: SORBIAN
 pʲɛːsŭ̌k > pʲɛːsˈŭk	Pitch accent becomes stress accent
 pʲɛːsˈŭk > pʲɛsˈŭk	Loss of vowel length distinctions
 pʲɛsˈŭk		Final form
+
+<Proto-Balto-Slavic "FIVE": /pˈenki/ <pénki>
+	>Upper Sorbian: */pʲˈeɲkʲi/ - /pʲˈeʧ/ <pjeć> [-0.5]
+pˈenki		Etymon
+STAGE 1: COMMON SLAVIC
+pˈenki > pʲˈenkʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+pʲˈenkʲi > pʲˈenʲkʲi	Regressive palatalization assimilation
+STAGE 3: SORBIAN
+pʲˈenʲkʲi > pʲˈenkʲi	Loss of palatalization except before front vowels
+pʲˈenkʲi > pʲˈenʲkʲi	Regressive palatalization assimilation
+pʲˈenʲkʲi > pʲˈeɲkʲi	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+pʲˈeɲkʲi		Final form
 
 <Proto-Slavic "FIVE": /pẽ̂ːtĭ/ <pę̑tь>
 	>Upper Sorbian: */pʲˈɛt/ - /pʲˈeʧ/ <pjeć> [-0.4]
@@ -896,6 +968,14 @@ STAGE 3: UPPER SORBIAN
 rʲɛkˈa > ʀʲɛkˈa	/r/ > /ʀ/
 ʀʲɛkˈa		Final form
 
+<Proto-Balto-Slavic "HORN": /rˈaɡas/ <rágas>
+	>Upper Sorbian: */ʀˈaɦas/ - /ʀˈox/ <róh> [-0.67]
+rˈaɡas		Etymon
+STAGE 1: UPPER SORBIAN
+rˈaɡas > rˈaɦas	/ɡ/ > /ɦ/
+rˈaɦas > ʀˈaɦas	/r/ > /ʀ/
+ʀˈaɦas		Final form
+
 <Proto-Slavic "HORN": /rôɡŭ/ <rȍgъ>
 	>Upper Sorbian: */ʀˈɔk/ - /ʀˈox/ <róh> [-0.5]
 rôɡŭ		Etymon
@@ -908,6 +988,18 @@ rˈɔɡ > rˈɔk	Final obstruent devoicing
 STAGE 3: UPPER SORBIAN
 rˈɔk > ʀˈɔk	/r/ > /ʀ/
 ʀˈɔk		Final form
+
+<Proto-Balto-Slavic "HAND": /rˈaŋkaːˀ/ <ránkāˀ>
+	>Upper Sorbian: */ʀˈaŋkˈa/ - /ʀˈuka/ <ruka> [-0.43]
+rˈaŋkaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+rˈaŋkaːˀ > rˈaŋkǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SORBIAN
+rˈaŋkǎː > rˈaŋkˈaː	Pitch accent becomes stress accent
+rˈaŋkˈaː > rˈaŋkˈa	Loss of vowel length distinctions
+STAGE 3: UPPER SORBIAN
+rˈaŋkˈa > ʀˈaŋkˈa	/r/ > /ʀ/
+ʀˈaŋkˈa		Final form
 
 <Proto-Slavic "HAND": /rõːkǎ/ <rǭkà>
 	>Upper Sorbian: */ʀukˈa/ - /ʀˈuka/ <ruka> [-0.4]

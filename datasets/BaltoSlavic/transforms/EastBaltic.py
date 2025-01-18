@@ -6,10 +6,13 @@ from phonUtils.phonTransforms import shiftStress
 from datasets.BaltoSlavic.transforms.CommonSlavic import RegressivePalatalizationAssimilation
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from histphon.reconstruction import Lect
-
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):
     word.set_stage("Proto-East Baltic")
+
+    # Acute (glottalization) lost in unaccented syllables
+    word.sub(rf'([{vowels}][ː̃]*)ˀ', r'\1', description='Acute lost in unaccented syllables')
 
     # Satemization
     word.multisub(
@@ -19,11 +22,11 @@ def toEastBaltic(word, pos='', regions=[], **kwargs):
     )
     
     # Accented /aː/ > /eː/
-    word.sub('ˈaː', 'ˈeː', description='Accented /aː/ > /eː/', uncertain=True)
+    word.sub('áː', 'éː', description='Accented /aː/ > /eː/', uncertain=True)
     
     # Non-acuted stem accent shifts to ending (also occurred in Slavic)
-    word.sub(rf'ˈ([{vowels}]ː?(?![rlmn]?[ˀː]).*)([{vowels}]ː?ˀ?)$',
-             r'\1ˈ\2',
+    word.sub(rf'([{vowels}])́(ː?(?![rlmn]?[ˀː]).*)([{vowels}])(ː?ˀ?)$',
+             r'\1\2\3́\4',
              description='Non-acuted stem accent shifts to ending'
     )
     
@@ -34,6 +37,12 @@ def toEastBaltic(word, pos='', regions=[], **kwargs):
 
 def toLithuanian(word, pos='', regions=[], **kwargs):
     word.set_stage("Lithuanian")
+
+    # Accented /ai̯/ > /iə̯/ (intermediate stages?)
+    word.sub(r'ái̯', r'íə̯', description='/ai̯/ > /iə̯/', uncertain=True)
+    
+    # Pitch accents neutralize to stress accent
+    word.sub(rf'([{vowels}])[̀́̌̂]', r'ˈ\1', description='Pitch accents neutralize to stress accent')
     
     # /zʲ/ > /ʒ/
     word.sub('zʲ', 'ʒ', uncertain=True)
@@ -53,7 +62,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     
     # Vowel reduction
     word.multisub(
-        patterns=['i(?!ː)', 'u(?!ː)', 'e(?!ː)', 'a(?!ː)'],
+        patterns=['i(?!ː|.̯)', 'u(?!ː|.̯)', 'e(?!ː)', 'a(?!ː)'],
         repls=['ɪ', 'ʊ', 'ɛ', 'ɐ'],
         description='Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/'
     )
@@ -80,6 +89,7 @@ def toLatvian(word, pos='', regions=[], **kwargs):
 
 ProtoEastBaltic = Lect(
     name = "Proto-East Baltic",
+    ancestor=ProtoBaltoSlavic,
     innovations = [toEastBaltic]
 )
 

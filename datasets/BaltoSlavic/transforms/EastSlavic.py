@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.phonTransforms import devoice_dict, finalDevoicing, shiftStress
+from phonUtils.phonTransforms import finalDevoicing, shiftStress
 from histphon.reconstruction import Lect, Region
 from transforms.CommonSlavic import CommonSlavic, NorthSlavic, TransformYers, RegressivePalatalizationAssimilation
 
@@ -48,7 +48,7 @@ def toEastSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
         immediate=False,
-        exception=['[pbkɡ]ʲ[rnm]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ]ʲ', '[szʃʒ]ʲ[fv]ʲ', '[td]ʲ[kɡ]', 'rʲ[tdʦʣ]', r'([pbtdkɡ])ʲ([rl])'],
+        exception=['[pbkɡ][̥̊]?ʲ[rnm]ʲ', '[pbm][̥̊]?ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]', '[ɦxwŋʂʐɫ][̥̊]?ʲ', '[szʃʒ][̥̊]?ʲ[fv]ʲ', '[td][̥̊]?ʲ[kɡ]', 'rʲ[tdʦʣ]', r'([pbtdkɡ])[̥̊]?ʲ([rl])'],
         priority=2,
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
@@ -167,7 +167,12 @@ def toNESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'], id='final obstruent devoicing', description='Final obstruent devoicing') # 'ʤ'
+    word.set_rule(func=finalDevoicing,
+                  phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'],
+                  id='final obstruent devoicing',
+                  devoice_dict=word.devoice_dict,
+                  description='Final obstruent devoicing'
+    )
 
     # disable automatic palatalization of /ʦ, ʃ, ʒ/
     word.modify_rule(id='palatalization', add_exceptions=['[ʦʃʒʂʐ]ʲ'])
@@ -236,7 +241,7 @@ def toBelarusian(word, **kwargs):
     #word.set_rule(patterns=['ʁʲ'], repls=['ɣʲ'], immediate=False, description='/ʁʲ/ > /ɣʲ/')
 
     # Palatalization lost on labials word finally
-    word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
+    word.sub(r'([pbʋm]̥?)ʲ(?=$)', r'\1', description='Palatalization lost on labials word finally')
     # Palatalization lost on /r/
     word.modify_rule(id='palatalization', add_exceptions=['rʲ'])
     word.sub('rʲ', 'r', description='Palatalization lost on /r/')
@@ -284,7 +289,7 @@ def toUkrainian(word, **kwargs):
     # whereas earlier it would have been C[-voice]C[-voice], as in the rest of Slavic
     # the opposite still occurs, i.e. C[-voice][+voice] > C[+voice]C[+voice]
     word.modify_rule(id='regressive voicing assimilation', add_exceptions=['[ptkʦʧʨfsʃɕx]ʲ?[ptkʦʧʨfsʃɕx]'])
-    for voiced, voiceless in devoice_dict.items():
+    for voiced, voiceless in word.devoice_dict.items():
         if re.search(fr'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])', word.form):
             word.if_inhistory(
                 hist_patterns=[rf'{voiced}(?=ʲ?[ptkʦʧʨfsʃɕx])'],

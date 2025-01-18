@@ -1,27 +1,87 @@
-Ukrainian: 58.1% [75/129]
-Average 7.5 innovations
-Average similarity of predicted forms to etyma: 82.49%
+Ukrainian: 42.9% [76/177]
+Average 7.4 innovations
+Average similarity of predicted forms to etyma: 71.16%
 
 Ukrainian phones: 37 consonants, 14 vowels
 Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ
 Vowels: e, i, ɐ, ɔ, ɛ, ɪ, ʊ, ˈa, ˈi, ˈu, ˈɑ, ˈɔ, ˈɛ, ˈɪ
 
+<Proto-Balto-Slavic "I": /eːˀɡʲum/ <ēˀźum>
+	>Ukrainian: */wˈɔzʊm/ - /jˈɑ/ <я> [-0.83]
+eːˀɡʲum		Etymon
+STAGE 1: COMMON SLAVIC
+eːˀɡʲum > ěːɡʲum	Glottalization in old acute syllables becomes rising pitch
+ěːɡʲum > jěːɡʲum	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jěːɡʲum > jˈeːɡʲum	Pitch accent becomes stress accent
+jˈeːɡʲum > jˈeɡʲum	Loss of vowel length
+jˈeɡʲum > jˈeʣum	/ɡʲ/ > /ʣ/
+jˈeʣum > jˈezum	/ʣ/ > /z/
+jˈezum > ˈozum	Word-initial /je/ > /o/
+STAGE 3: RUTHENIAN
+ˈozum > vˈozum	/v/ epenthesis word initially before stressed /o, u/
+STAGE 4: UKRAINIAN
+vˈozum > wˈozum	/v, w/ merged as /ʋ~w~ʍ/
+wˈozum > wˈɔzum	/o/ > /ɔ/
+wˈɔzum > wˈɔzʊm	Unstressed /ɪ, u/ > /e, ʊ/
+wˈɔzʊm		Final form
+
+<Proto-Slavic "I": /jǎːzŭ/ <(j)ãzъ>
+	>Ukrainian: */jˈɑz/ - /jˈɑ/ <я> [-0.25]
+jǎːzŭ		Etymon
+STAGE 1: EAST SLAVIC
+jǎːzŭ > jˈaːzŭ	Pitch accent becomes stress accent
+jˈaːzŭ > jˈazŭ	Loss of vowel length
+jˈazŭ > jˈaz	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: UKRAINIAN
+jˈaz > jˈɑz	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+jˈɑz		Final form
+
+<Proto-Balto-Slavic "BERRY": /ˈoːˀɡaːˀ/ <ṓˀgāˀ>
+	>Ukrainian: */ˈˈɔɦˈɑ/ - /jˈɑɦɔdɐ/ <ягода> [-0.71]
+ˈoːˀɡaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ˈoːˀɡaːˀ > ˈǒːɡǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ˈǒːɡǎː > ˈˈoːɡˈaː	Pitch accent becomes stress accent
+ˈˈoːɡˈaː > ˈˈoɡˈa	Loss of vowel length
+STAGE 3: RUTHENIAN
+ˈˈoɡˈa > ˈˈoɣˈa	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+ˈˈoɣˈa > ˈˈoɦˈa	/ɣ/ > /ɦ/
+ˈˈoɦˈa > ˈˈɔɦˈa	/o/ > /ɔ/
+ˈˈɔɦˈa > ˈˈɔɦˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ˈˈɔɦˈɑ		Final form
+
+<Proto-Balto-Slavic "BEE": /bˈiteː/ <bitē>
+	>Ukrainian: */bˈɪtˈɛ/ - /bʤɔɫˈa/ <бджола> [-0.67]
+bˈiteː		Etymon
+STAGE 1: COMMON SLAVIC
+bˈiteː > bʲˈitʲeː	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+bʲˈitʲeː > bʲˈitʲˈeː	Long vowels acquire stress in unaccented words [UNCERTAIN]
+bʲˈitʲˈeː > bʲˈitʲˈe	Loss of vowel length
+STAGE 3: UKRAINIAN
+bʲˈitʲˈe > bˈɪtʲˈe	/i/ merged with /ɪ/
+bˈɪtʲˈe > bˈɪtˈɛ	Loss of palatalization before /e/
+bˈɪtˈɛ		Final form
+
 <Proto-Slavic "BEE": /bĭʧelǎ/ <bьčelà>
-	>Ukrainian: */bjʧɛɫˈɑ/ - /bʤɔɫˈa/ <бджола> [-0.57]
+	>Ukrainian: */b̥ʲʧɛɫˈɑ/ - /bʤɔɫˈa/ <бджола> [-0.62]
 bĭʧelǎ		Etymon
 STAGE 1: COMMON SLAVIC
 bĭʧelǎ > bʲĭʧʲelǎ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
 bʲĭʧʲelǎ > bʲĭʧʲelˈa	Pitch accent becomes stress accent
 bʲĭʧʲelˈa > bʲʧʲelˈa	Loss of weak yers /ĭ, ŭ/ > ∅
-bʲʧʲelˈa > pʲʧʲelˈa	Regressive voicing assimilation
-pʲʧʲelˈa > pʲʧʲeɫˈa	Non-palatalized /l/ > /ɫ/
+bʲʧʲelˈa > b̥ʲʧʲelˈa	Regressive voicing assimilation
+b̥ʲʧʲelˈa > b̥ʲʧʲeɫˈa	Non-palatalized /l/ > /ɫ/
 STAGE 3: UKRAINIAN
-pʲʧʲeɫˈa > bʲʧʲeɫˈa	Underlyingly voiced obstruents no longer regressively assimilate in voice
-bʲʧʲeɫˈa > bjʧʲeɫˈa	Palatalized labials /Bʲ/ > /Bj/
-bjʧʲeɫˈa > bjʧɛɫˈa	Loss of palatalization before /e/
-bjʧɛɫˈa > bjʧɛɫˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
-bjʧɛɫˈɑ		Final form
+b̥ʲʧʲeɫˈa > bʲʧʲeɫˈa	Underlyingly voiced obstruents no longer regressively assimilate in voice
+bʲʧʲeɫˈa > b̥ʲʧʲeɫˈa	Regressive voicing assimilation
+b̥ʲʧʲeɫˈa > b̥ʲʧɛɫˈa	Loss of palatalization before /e/
+b̥ʲʧɛɫˈa > b̥ʲʧɛɫˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+b̥ʲʧɛɫˈɑ		Final form
 
 <Proto-Slavic "PERSON": /ʧelovɛːkŭ/ <čelověkъ>
 	>Ukrainian: */ʧɛɫɔʋʲˈik/ - /ʧɔɫɔʋʲˈik/ <чоловік> [-0.11]
@@ -39,6 +99,21 @@ STAGE 3: UKRAINIAN
 ʧʲeɫoʋʲˈik > ʧɛɫoʋʲˈik	Loss of palatalization before /e/
 ʧɛɫoʋʲˈik > ʧɛɫɔʋʲˈik	/o/ > /ɔ/
 ʧɛɫɔʋʲˈik		Final form
+
+<Proto-Balto-Slavic "FOUR": /ketˈuːres/ <ketū́res>
+	>Ukrainian: */ʦɛtˈˈurʲis/ - /ʧɔtˈɪrɪ/ <чотири> [-0.7]
+ketˈuːres		Etymon
+STAGE 1: COMMON SLAVIC
+ketˈuːres > kʲetˈuːrʲes	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+kʲetˈuːrʲes > kʲetˈˈuːrʲes	Long vowels acquire stress in unaccented words [UNCERTAIN]
+kʲetˈˈuːrʲes > kʲetˈˈurʲes	Loss of vowel length
+kʲetˈˈurʲes > ʦetˈˈurʲes	/kʲ/ > /ʦ/
+ʦetˈˈurʲes > ʦʲetˈˈurʲes	Palatalization before front vowels
+STAGE 3: UKRAINIAN
+ʦʲetˈˈurʲes > ʦʲetˈˈurʲis	/e, o/ > /i/ in closed syllables
+ʦʲetˈˈurʲis > ʦɛtˈˈurʲis	Loss of palatalization before /e/
+ʦɛtˈˈurʲis		Final form
 
 <Proto-Slavic "FOUR": /ʧetɨ̌re/ <četỳre>
 	>Ukrainian: */ʧɛtˈɪrʲe/ - /ʧɔtˈɪrɪ/ <чотири> [-0.38]
@@ -71,6 +146,68 @@ STAGE 3: UKRAINIAN
 ʧʲˈirnɪj > ʧʲˈirnej	Unstressed /ɪ, u/ > /e, ʊ/
 ʧʲˈirnej		Final form
 
+<Proto-Balto-Slavic "TREE": /dˈerwa/ <dérwa>
+	>Ukrainian: */dˈɛrɛʋɐ/ - /dˈɛrɛwɔ/ <дерево> [-0.29]
+dˈerwa		Etymon
+STAGE 1: COMMON SLAVIC
+dˈerwa > dʲˈerwa	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲˈerwa > dʲˈerʲewa	Pleophony: CerC > CerʲeC
+STAGE 3: UKRAINIAN
+dʲˈerʲewa > dʲˈerʲeʋa	/v, w/ merged as /ʋ~w~ʍ/
+dʲˈerʲeʋa > dˈɛrɛʋa	Loss of palatalization before /e/
+dˈɛrɛʋa > dˈɛrɛʋɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+dˈɛrɛʋɐ		Final form
+
+<Proto-Balto-Slavic "TEN": /dˈekʲimt/ <déśimt>
+	>Ukrainian: */dˈɛʦemt/ - /dˈɛsʲɐtʲ/ <десять> [-0.5]
+dˈekʲimt		Etymon
+STAGE 1: COMMON SLAVIC
+dˈekʲimt > dʲˈekʲimt	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+dʲˈekʲimt > dʲˈeʦimt	/kʲ/ > /ʦ/
+dʲˈeʦimt > dʲˈeʦʲimt	Palatalization before front vowels
+STAGE 3: UKRAINIAN
+dʲˈeʦʲimt > dʲˈeʦɪmt	/i/ merged with /ɪ/
+dʲˈeʦɪmt > dˈɛʦɪmt	Loss of palatalization before /e/
+dˈɛʦɪmt > dˈɛʦemt	Unstressed /ɪ, u/ > /e, ʊ/
+dˈɛʦemt		Final form
+
+<Proto-Balto-Slavic "NINE": /nˈewin/ <néwin>
+	>Ukrainian: */nˈɛʋen/ - /dˈɛʋjɐtʲ/ <дев'ять> [-0.62]
+nˈewin		Etymon
+STAGE 1: COMMON SLAVIC
+nˈewin > nʲˈewʲin	Palatalization before front vowels
+STAGE 2: UKRAINIAN
+nʲˈewʲin > nʲˈewɪn	/i/ merged with /ɪ/
+nʲˈewɪn > nʲˈeʋɪn	/v, w/ merged as /ʋ~w~ʍ/
+nʲˈeʋɪn > nˈɛʋɪn	Loss of palatalization before /e/
+nˈɛʋɪn > nˈɛʋen	Unstressed /ɪ, u/ > /e, ʊ/
+nˈɛʋen		Final form
+
+<Proto-Balto-Slavic "SMOKE": /dˈuːˀmas/ <dū́ˀmas>
+	>Ukrainian: */dˈˈumɐs/ - /dˈɪm/ <дим> [-0.57]
+dˈuːˀmas		Etymon
+STAGE 1: COMMON SLAVIC
+dˈuːˀmas > dˈǔːmas	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+dˈǔːmas > dˈˈuːmas	Pitch accent becomes stress accent
+dˈˈuːmas > dˈˈumas	Loss of vowel length
+STAGE 3: UKRAINIAN
+dˈˈumas > dˈˈumɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+dˈˈumɐs		Final form
+
+<Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
+	>Ukrainian: */dʊwˈɔ/ - /dʋˈɑ/ <два> [-0.6]
+duwoː		Etymon
+STAGE 1: EAST SLAVIC
+duwoː > duwˈoː	Long vowels acquire stress in unaccented words [UNCERTAIN]
+duwˈoː > duwˈo	Loss of vowel length
+STAGE 2: UKRAINIAN
+duwˈo > duwˈɔ	/o/ > /ɔ/
+duwˈɔ > dʊwˈɔ	Unstressed /ɪ, u/ > /e, ʊ/
+dʊwˈɔ		Final form
+
 <Proto-Slavic "RAIN": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
 	>Ukrainian: */dʲˈiʒʤ/ - /dˈɔʃʧ/ <дощ> [-0.67]
 dŭ̌ʒʤĭ		Etymon
@@ -94,6 +231,20 @@ dʲˈinʲĭ > dʲˈinʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: UKRAINIAN
 dʲˈinʲ > dˈɪnʲ	/i/ merged with /ɪ/
 dˈɪnʲ		Final form
+
+<Proto-Balto-Slavic "ONE": /ˈai̯ˀnas/ <aiˀnas>
+	>Ukrainian: */ˈɑʲinɐs/ - /ɔdˈɪn/ <один> [-0.86]
+ˈai̯ˀnas		Etymon
+STAGE 1: COMMON SLAVIC
+ˈai̯ˀnas > ˈaǐ̯nas	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ˈaǐ̯nas > ˈaiˈ̯nas	Pitch accent becomes stress accent
+ˈaiˈ̯nas > ˈainas	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: UKRAINIAN
+ˈainas > ˈɑinas	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ˈɑinas > ˈɑʲinas	Palatalization before /i/
+ˈɑʲinas > ˈɑʲinɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ˈɑʲinɐs		Final form
 
 <Proto-Balto-Slavic "LAKE": /ˈeɡʲera/ <éźera>
 	>Ukrainian: */ˈezɛrɐ/ - /ˈɔzɛrɔ/ <озеро> [-0.33]
@@ -123,6 +274,41 @@ vˈozʲero > wˈozʲero	/v, w/ merged as /ʋ~w~ʍ/
 wˈozʲero > wˈozɛro	Loss of palatalization before /e/
 wˈozɛro > wˈɔzɛrɔ	/o/ > /ɔ/
 wˈɔzɛrɔ		Final form
+
+<Proto-Slavic "SMOOTH": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
+	>Ukrainian: */ɦɫˈɑd̥kej/ - /ɦɫɐdkˈɪj~ɦɫˈɑdkej/ <гладкий~гладкий> [-0.11]
+ɡlaˀdŭkŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ɡlǎdŭkŭjĭ > ɡlˈadŭkŭjĭ	Pitch accent becomes stress accent
+ɡlˈadŭkŭjĭ > ɡlˈadkŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡlˈadkŭj > ɡlˈad̥kŭj	Regressive voicing assimilation
+ɡlˈad̥kŭj > ɡlˈad̥kɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/
+ɡlˈad̥kɨj > ɡɫˈad̥kɨj	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+ɡɫˈad̥kɨj > ɣɫˈad̥kɨj	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+ɣɫˈad̥kɨj > ɣɫˈadkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
+ɣɫˈadkɨj > ɣɫˈad̥kɨj	Regressive voicing assimilation
+ɣɫˈad̥kɨj > ɣɫˈad̥kɪj	/ɨ/ > /ɪ/ [UNCERTAIN]
+ɣɫˈad̥kɪj > ɦɫˈad̥kɪj	/ɣ/ > /ɦ/
+ɦɫˈad̥kɪj > ɦɫˈɑd̥kɪj	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɦɫˈɑd̥kɪj > ɦɫˈɑd̥kej	Unstressed /ɪ, u/ > /e, ʊ/
+ɦɫˈɑd̥kej		Final form
+
+<Proto-Balto-Slavic "VOICE": /ɡalsˈas/ <galsás>
+	>Ukrainian: */ɦɔɫɔsˈɑs/ - /ɦˈɔɫɔs/ <голос> [-0.5]
+ɡalsˈas		Etymon
+STAGE 1: EAST SLAVIC
+ɡalsˈas > ɡoɫosˈas	Pleophony: CalC~CelC~ColC > ColoC
+STAGE 2: RUTHENIAN
+ɡoɫosˈas > ɣoɫosˈas	Lenition: /ɡ/ > /ɣ/
+STAGE 3: UKRAINIAN
+ɣoɫosˈas > ɦoɫosˈas	/ɣ/ > /ɦ/
+ɦoɫosˈas > ɦɔɫɔsˈas	/o/ > /ɔ/
+ɦɔɫɔsˈas > ɦɔɫɔsˈɑs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɦɔɫɔsˈɑs		Final form
 
 <Proto-Slavic "VOICE": /ɡôːlsŭ/ <gȏlsъ>
 	>Ukrainian: */ɦɔɫʲˈis/ - /ɦˈɔɫɔs/ <голос> [-0.57]
@@ -157,6 +343,21 @@ STAGE 4: UKRAINIAN
 ɦaˈɫwˈˈa > ɦaˈɫʋˈˈa	/v, w/ merged as /ʋ~w~ʍ/
 ɦaˈɫʋˈˈa > ɦɐˈɫʋˈˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 ɦɐˈɫʋˈˈɑ		Final form
+
+<Proto-Balto-Slavic "MOUNTAIN": /ɡarˈaːˀ/ <garā́ˀ>
+	>Ukrainian: */ɦɐrˈˈɑ/ - /ɦɔrˈɑ/ <гора> [-0.33]
+ɡarˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡarˈaːˀ > ɡarˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ɡarˈǎː > ɡarˈˈaː	Pitch accent becomes stress accent
+ɡarˈˈaː > ɡarˈˈa	Loss of vowel length
+STAGE 3: RUTHENIAN
+ɡarˈˈa > ɣarˈˈa	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+ɣarˈˈa > ɦarˈˈa	/ɣ/ > /ɦ/
+ɦarˈˈa > ɦɐrˈˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɦɐrˈˈɑ		Final form
 
 <Proto-Slavic "CITY": /ɡôːrdŭ/ <gôrdъ>
 	>Ukrainian: */ɦɔrʲˈid/ - /ɦˈɔrɔd/ <город> [-0.57]
@@ -210,6 +411,18 @@ jˈomjˈæ > jˈɔmjˈæ	/o/ > /ɔ/
 jˈɔmjˈæ > jˈɔmjˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 jˈɔmjˈɑ		Final form
 
+<Proto-Balto-Slavic "BARK": /karˈaːˀ/ <karā́ˀ>
+	>Ukrainian: */kɐrˈˈɑ/ - /kɔrˈɑ/ <кора> [-0.33]
+karˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+karˈaːˀ > karˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+karˈǎː > karˈˈaː	Pitch accent becomes stress accent
+karˈˈaː > karˈˈa	Loss of vowel length
+STAGE 3: UKRAINIAN
+karˈˈa > kɐrˈˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+kɐrˈˈɑ		Final form
+
 <Proto-Slavic "KING": /kǒːrʎŭ/ <kõrľь>
 	>Ukrainian: */kɔrʲˈilʲ/ - /kɔrˈɔlʲ/ <король> [-0.25]
 kǒːrʎŭ		Etymon
@@ -224,6 +437,39 @@ korˈolʲ > korˈilʲ	/e, o/ > /i/ in closed syllables
 korˈilʲ > korʲˈilʲ	Palatalization before /i/
 korʲˈilʲ > kɔrʲˈilʲ	/o/ > /ɔ/
 kɔrʲˈilʲ		Final form
+
+<Proto-Balto-Slavic "COW": /kˈarˀwaːˀ/ <kárˀwāˀ>
+	>Ukrainian: */kˈɑˈrʋˈɑ/ - /kɔrˈɔʋɐ/ <корова> [-0.62]
+kˈarˀwaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+kˈarˀwaːˀ > kˈařwǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+kˈařwǎː > kˈaˈrwˈaː	Pitch accent becomes stress accent
+kˈaˈrwˈaː > kˈaˈrwˈa	Loss of vowel length
+STAGE 3: UKRAINIAN
+kˈaˈrwˈa > kˈaˈrʋˈa	/v, w/ merged as /ʋ~w~ʍ/
+kˈaˈrʋˈa > kˈɑˈrʋˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+kˈɑˈrʋˈɑ		Final form
+
+<Proto-Balto-Slavic "BLOOD": /krˈau̯jas/ <kraujas>
+	>Ukrainian: */krˈɑʊ̯jɐs/ - /krˈɔw/ <кров> [-0.67]
+krˈau̯jas		Etymon
+STAGE 1: UKRAINIAN
+krˈau̯jas > krˈɑu̯jɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+krˈɑu̯jɐs > krˈɑʊ̯jɐs	Unstressed /ɪ, u/ > /e, ʊ/
+krˈɑʊ̯jɐs		Final form
+
+<Proto-Balto-Slavic "FLOWER": /kwai̯tas/ <kwaitas>
+	>Ukrainian: */kʋˈɑʲi̯tɐs/ - /ʦʋʲˈit/ <цвіт> [-0.7]
+kwai̯tas		Etymon
+STAGE 1: EAST SLAVIC
+kwai̯tas > kwˈai̯tas	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+STAGE 2: UKRAINIAN
+kwˈai̯tas > kʋˈai̯tas	/v, w/ merged as /ʋ~w~ʍ/
+kʋˈai̯tas > kʋˈɑi̯tas	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+kʋˈɑi̯tas > kʋˈɑʲi̯tas	Palatalization before /i/
+kʋˈɑʲi̯tas > kʋˈɑʲi̯tɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+kʋˈɑʲi̯tɐs		Final form
 
 <Proto-Slavic "FLOWER": /kvɛtŭ̂kŭ/ <kvě̑tъkъ>
 	>Ukrainian: */ʦʋʲitʲˈik/ - /kʋʲˈitkɐ/ <квітка> [-0.67]
@@ -245,6 +491,18 @@ STAGE 4: UKRAINIAN
 ʦvʲitˈik > ʦvʲitʲˈik	Palatalization before /i/
 ʦvʲitʲˈik > ʦʋʲitʲˈik	/v, w/ merged as /ʋ~w~ʍ/
 ʦʋʲitʲˈik		Final form
+
+<Proto-Balto-Slavic "SUMMER": /lai̯ta/ <laita>
+	>Ukrainian: */ɫˈɑʲi̯tɐ/ - /lʲˈitɔ/ <літо> [-0.75]
+lai̯ta		Etymon
+STAGE 1: EAST SLAVIC
+lai̯ta > lˈai̯ta	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+lˈai̯ta > ɫˈai̯ta	Non-palatalized /l/ > /ɫ/
+STAGE 2: UKRAINIAN
+ɫˈai̯ta > ɫˈɑi̯ta	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɫˈɑi̯ta > ɫˈɑʲi̯ta	Palatalization before /i/
+ɫˈɑʲi̯ta > ɫˈɑʲi̯tɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɫˈɑʲi̯tɐ		Final form
 
 <Proto-Slavic "LEAF": /lîːstŭ/ <lȋstъ>
 	>Ukrainian: */lˈɪst/ - /ɫˈɪst/ <лист> [-0.2]
@@ -274,6 +532,47 @@ STAGE 4: UKRAINIAN
 lʲˈew > lʲˈew	/v, w/ merged as /ʋ~w~ʍ/
 lʲˈew > lˈɛw	Loss of palatalization before /e/
 lˈɛw		Final form
+
+<Proto-Balto-Slavic "MEAT": /mˈeːns/ <mḗns>
+	>Ukrainian: */mjˈˈins/ - /mjˈɑsɔ/ <м'ясо> [-0.57]
+mˈeːns		Etymon
+STAGE 1: COMMON SLAVIC
+mˈeːns > mʲˈeːns	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲˈeːns > mʲˈˈeːns	Long vowels acquire stress in unaccented words [UNCERTAIN]
+mʲˈˈeːns > mʲˈˈens	Loss of vowel length
+STAGE 3: UKRAINIAN
+mʲˈˈens > mʲˈˈins	/e, o/ > /i/ in closed syllables
+mʲˈˈins > mjˈˈins	Palatalized labials /Bʲ/ > /Bj/
+mjˈˈins		Final form
+
+<Proto-Balto-Slavic "HUSBAND": /maŋɡjˈas/ <mangjás>
+	>Ukrainian: */mɐŋɦjˈɑs/ - /mˈuʒ/ <муж> [-0.75]
+maŋɡjˈas		Etymon
+STAGE 1: RUTHENIAN
+maŋɡjˈas > maŋɣjˈas	Lenition: /ɡ/ > /ɣ/
+STAGE 2: UKRAINIAN
+maŋɣjˈas > maŋɦjˈas	/ɣ/ > /ɦ/
+maŋɦjˈas > mɐŋɦjˈɑs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+mɐŋɦjˈɑs		Final form
+
+<Proto-Balto-Slavic "FOG": /mˈiɡlaːˀ/ <míglāˀ>
+	>Ukrainian: */mˈɪɦɫˈɑ/ - /imɫˈa/ <імла> [-0.71]
+mˈiɡlaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+mˈiɡlaːˀ > mˈiɡlǎː	Glottalization in old acute syllables becomes rising pitch
+mˈiɡlǎː > mʲˈiɡlǎː	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+mʲˈiɡlǎː > mʲˈiɡlˈaː	Pitch accent becomes stress accent
+mʲˈiɡlˈaː > mʲˈiɡlˈa	Loss of vowel length
+mʲˈiɡlˈa > mʲˈiɡɫˈa	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+mʲˈiɡɫˈa > mʲˈiɣɫˈa	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+mʲˈiɣɫˈa > mˈɪɣɫˈa	/i/ merged with /ɪ/
+mˈɪɣɫˈa > mˈɪɦɫˈa	/ɣ/ > /ɦ/
+mˈɪɦɫˈa > mˈɪɦɫˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+mˈɪɦɫˈɑ		Final form
 
 <Proto-Slavic "FOG": /mĭɡlǎ/ <mьglà>
 	>Ukrainian: */mɦɫˈɑ/ - /imɫˈa/ <імла> [-0.6]
@@ -323,6 +622,21 @@ nʲevʲˈista > nʲeʋʲˈista	/v, w/ merged as /ʋ~w~ʍ/
 nʲeʋʲˈista > nɛʋʲˈista	Loss of palatalization before /e/
 nɛʋʲˈista > nɛʋʲˈistɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 nɛʋʲˈistɐ		Final form
+
+<Proto-Balto-Slavic "FOOT": /naɡˈaːˀ/ <nagā́ˀ>
+	>Ukrainian: */nɐɦˈˈɑ/ - /nɔɦˈɑ/ <нога> [-0.33]
+naɡˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+naɡˈaːˀ > naɡˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+naɡˈǎː > naɡˈˈaː	Pitch accent becomes stress accent
+naɡˈˈaː > naɡˈˈa	Loss of vowel length
+STAGE 3: RUTHENIAN
+naɡˈˈa > naɣˈˈa	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+naɣˈˈa > naɦˈˈa	/ɣ/ > /ɦ/
+naɦˈˈa > nɐɦˈˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+nɐɦˈˈɑ		Final form
 
 <Proto-Balto-Slavic "FINGERNAIL": /nˈaɡas/ <nágas>
 	>Ukrainian: */nˈɑɦɐs/ - /nʲˈiɦɔtʲ/ <ніготь> [-0.62]
@@ -440,6 +754,34 @@ STAGE 4: UKRAINIAN
 ɫˈokʲitʲ > ɫˈɔkʲitʲ	/o/ > /ɔ/
 ɫˈɔkʲitʲ		Final form
 
+<Proto-Balto-Slavic "PLOUGH": /ˈarˀtla/ <árˀtla>
+	>Ukrainian: */ˈɑˈrɫɐ/ - /rˈɑɫɔ/ <рало> [-0.67]
+ˈarˀtla		Etymon
+STAGE 1: COMMON SLAVIC
+ˈarˀtla > ˈařtla	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+ˈařtla > ˈaˈrtla	Pitch accent becomes stress accent
+ˈaˈrtla > ˈaˈrtɫa	Non-palatalized /l/ > /ɫ/
+ˈaˈrtɫa > ˈaˈrɫa	/tl, dl/ > /l/
+STAGE 3: UKRAINIAN
+ˈaˈrɫa > ˈɑˈrɫɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ˈɑˈrɫɐ		Final form
+
+<Proto-Balto-Slavic "NUT": /arˈai̯ˀsas/ <aráiˀsas>
+	>Ukrainian: */jɐrˈɑʲisɐs/ - /ɦɔrʲˈix/ <горіх> [-0.8]
+arˈai̯ˀsas		Etymon
+STAGE 1: COMMON SLAVIC
+arˈai̯ˀsas > arˈaǐ̯sas	Glottalization in old acute syllables becomes rising pitch
+arˈaǐ̯sas > jarˈaǐ̯sas	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jarˈaǐ̯sas > jarˈaiˈ̯sas	Pitch accent becomes stress accent
+jarˈaiˈ̯sas > jarˈaisas	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: UKRAINIAN
+jarˈaisas > jarˈɑisas	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+jarˈɑisas > jarˈɑʲisas	Palatalization before /i/
+jarˈɑʲisas > jɐrˈɑʲisɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+jɐrˈɑʲisɐs		Final form
+
 <Proto-Slavic "NUT": /orɛ̌xŭ/ <orě̀xъ>
 	>Ukrainian: */ɔrʲˈix/ - /ɦɔrʲˈix/ <горіх> [-0.14]
 orɛ̌xŭ		Etymon
@@ -452,6 +794,33 @@ STAGE 3: UKRAINIAN
 orʲˈɛx > orʲˈix	/ɛ/ (reflex of CS <ě>) > /i/
 orʲˈix > ɔrʲˈix	/o/ > /ɔ/
 ɔrʲˈix		Final form
+
+<Proto-Balto-Slavic "WASP": /wˈapsaːˀ/ <wápsāˀ>
+	>Ukrainian: */ʋˈɑpsˈɑ/ - /ɔsˈɑ/ <оса> [-0.57]
+wˈapsaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+wˈapsaːˀ > wˈapsǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: EAST SLAVIC
+wˈapsǎː > wˈapsˈaː	Pitch accent becomes stress accent
+wˈapsˈaː > wˈapsˈa	Loss of vowel length
+STAGE 3: UKRAINIAN
+wˈapsˈa > ʋˈapsˈa	/v, w/ merged as /ʋ~w~ʍ/
+ʋˈapsˈa > ʋˈɑpsˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋˈɑpsˈɑ		Final form
+
+<Proto-Balto-Slavic "EIGHT": /akʲtˈoː/ <aśtṓ>
+	>Ukrainian: */jɐktˈˈɔ/ - /ʋʲˈisʲim/ <вісім> [-1.0]
+akʲtˈoː		Etymon
+STAGE 1: COMMON SLAVIC
+akʲtˈoː > jakʲtˈoː	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jakʲtˈoː > jakʲtˈˈoː	Long vowels acquire stress in unaccented words [UNCERTAIN]
+jakʲtˈˈoː > jakʲtˈˈo	Loss of vowel length
+jakʲtˈˈo > jaktˈˈo	Regressive palatalization assimilation
+STAGE 3: UKRAINIAN
+jaktˈˈo > jaktˈˈɔ	/o/ > /ɔ/
+jaktˈˈɔ > jɐktˈˈɔ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+jɐktˈˈɔ		Final form
 
 <Proto-Slavic "EIGHT": /ǒsmĭ/ <òsmь>
 	>Ukrainian: */ʋʲˈisʲm/ - /ʋʲˈisʲim/ <вісім> [-0.12]
@@ -501,6 +870,32 @@ pʲˈenʲʦʲi > pʲˈenʲʦɪ	/i/ merged with /ɪ/
 pʲˈenʲʦɪ > pʲˈinʲʦɪ	/e, o/ > /i/ in closed syllables
 pʲˈinʲʦɪ > pʲˈinʲʦe	Unstressed /ɪ, u/ > /e, ʊ/
 pʲˈinʲʦe		Final form
+
+<Proto-Balto-Slavic "DRINK": /pˈiːtei̯/ <pītei>
+	>Ukrainian: */pjˈˈitɛi̯/ - /pˈɪte/ <пити> [-0.67]
+pˈiːtei̯		Etymon
+STAGE 1: COMMON SLAVIC
+pˈiːtei̯ > pʲˈiːtʲei̯	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pʲˈiːtʲei̯ > pʲˈˈiːtʲei̯	Long vowels acquire stress in unaccented words [UNCERTAIN]
+pʲˈˈiːtʲei̯ > pʲˈˈitʲei̯	Loss of vowel length
+STAGE 3: UKRAINIAN
+pʲˈˈitʲei̯ > pjˈˈitʲei̯	Palatalized labials /Bʲ/ > /Bj/
+pjˈˈitʲei̯ > pjˈˈitɛi̯	Loss of palatalization before /e/
+pjˈˈitɛi̯		Final form
+
+<Proto-Balto-Slavic "WAY": /pˈantis/ <pántis>
+	>Ukrainian: */pˈɑnʲtes/ - /pˈutʲ/ <путь> [-0.62]
+pˈantis		Etymon
+STAGE 1: COMMON SLAVIC
+pˈantis > pˈantʲis	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+pˈantʲis > pˈanʲtʲis	Regressive palatalization assimilation
+STAGE 3: UKRAINIAN
+pˈanʲtʲis > pˈanʲtɪs	/i/ merged with /ɪ/
+pˈanʲtɪs > pˈɑnʲtɪs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+pˈɑnʲtɪs > pˈɑnʲtes	Unstressed /ɪ, u/ > /e, ʊ/
+pˈɑnʲtes		Final form
 
 <Proto-Slavic "BIRD": /pŭtǎːkŭ/ <pъtãkъ>
 	>Ukrainian: */ptˈɑk/ - /ptˈɑx/ <птах> [-0.2]
@@ -561,6 +956,72 @@ STAGE 3: UKRAINIAN
 rˈaŋkˈa > rˈɑŋkˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 rˈɑŋkˈɑ		Final form
 
+<Proto-Balto-Slavic "GARDEN": /saːdas/ <sādas>
+	>Ukrainian: */sˈɑdɐs/ - /sˈad/ <сад> [-0.5]
+saːdas		Etymon
+STAGE 1: EAST SLAVIC
+saːdas > sˈaːdas	Long vowels acquire stress in unaccented words [UNCERTAIN]
+sˈaːdas > sˈadas	Loss of vowel length
+STAGE 2: UKRAINIAN
+sˈadas > sˈɑdɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+sˈɑdɐs		Final form
+
+<Proto-Slavic "GARDEN": /sâːdŭ/ <sȃdъ>
+	>Ukrainian: */sˈɑd/ - /sˈad/ <сад> [-0.25]
+sâːdŭ		Etymon
+STAGE 1: EAST SLAVIC
+sâːdŭ > sˈaːdŭ	Pitch accent becomes stress accent
+sˈaːdŭ > sˈadŭ	Loss of vowel length
+sˈadŭ > sˈad	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: UKRAINIAN
+sˈad > sˈɑd	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+sˈɑd		Final form
+
+<Proto-Balto-Slavic "SEVEN": /septˈin/ <septín>
+	>Ukrainian: */sʲiptˈɪn/ - /sʲˈim/ <сім> [-0.62]
+septˈin		Etymon
+STAGE 1: COMMON SLAVIC
+septˈin > sʲeptʲˈin	Palatalization before front vowels
+STAGE 2: UKRAINIAN
+sʲeptʲˈin > sʲeptˈɪn	/i/ merged with /ɪ/
+sʲeptˈɪn > sʲiptˈɪn	/e, o/ > /i/ in closed syllables
+sʲiptˈɪn		Final form
+
+<Proto-Balto-Slavic "SIX": /ʃˈeʃ/ <šéš>
+	>Ukrainian: */ʃʲˈiʃ/ - /ʃʲˈistʲ/ <шість> [-0.43]
+ʃˈeʃ		Etymon
+STAGE 1: UKRAINIAN
+ʃˈeʃ > ʃˈiʃ	/e, o/ > /i/ in closed syllables
+ʃˈiʃ > ʃʲˈiʃ	Palatalization before /i/
+ʃʲˈiʃ		Final form
+
+<Proto-Balto-Slavic "SNOW": /snˈai̯ɡas/ <snáigas>
+	>Ukrainian: */snˈɑʲi̯ɦɐs/ - /snʲˈiɦ/ <сніг> [-0.6]
+snˈai̯ɡas		Etymon
+STAGE 1: RUTHENIAN
+snˈai̯ɡas > snˈai̯ɣas	Lenition: /ɡ/ > /ɣ/
+STAGE 2: UKRAINIAN
+snˈai̯ɣas > snˈai̯ɦas	/ɣ/ > /ɦ/
+snˈai̯ɦas > snˈɑi̯ɦas	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+snˈɑi̯ɦas > snˈɑʲi̯ɦas	Palatalization before /i/
+snˈɑʲi̯ɦas > snˈɑʲi̯ɦɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+snˈɑʲi̯ɦɐs		Final form
+
+<Proto-Balto-Slavic "SALT": /sˈaːˀlis/ <sāˀlis>
+	>Ukrainian: */sˈˈɑles/ - /sʲˈilʲ/ <сіль> [-0.57]
+sˈaːˀlis		Etymon
+STAGE 1: COMMON SLAVIC
+sˈaːˀlis > sˈǎːlis	Glottalization in old acute syllables becomes rising pitch
+sˈǎːlis > sˈǎːlʲis	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sˈǎːlʲis > sˈˈaːlʲis	Pitch accent becomes stress accent
+sˈˈaːlʲis > sˈˈalʲis	Loss of vowel length
+STAGE 3: UKRAINIAN
+sˈˈalʲis > sˈˈalɪs	/i/ merged with /ɪ/
+sˈˈalɪs > sˈˈɑlɪs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+sˈˈɑlɪs > sˈˈɑles	Unstressed /ɪ, u/ > /e, ʊ/
+sˈˈɑles		Final form
+
 <Proto-Slavic "OLD": /staˀrŭjĭ/ <sta̋rъjь>
 	>Ukrainian: */stˈɑrej/ - /stɐrˈɪj/ <старий> [-0.57]
 staˀrŭjĭ		Etymon
@@ -606,6 +1067,22 @@ sʲʧʲˈæsʲtʲje > sʲʧʲˈæstʲje	Reversal of palatalization assimilation
 sʲʧʲˈæstʲje > sʲʧʲˈɑstʲje	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 sʲʧʲˈɑstʲje		Final form
 
+<Proto-Balto-Slavic "SUN": /sˈau̯ˀlijaːˀ/ <sáuˀlijāˀ>
+	>Ukrainian: */sˈɑʊlejˈɑ/ - /sˈɔnʦɛ/ <сонце> [-0.78]
+sˈau̯ˀlijaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+sˈau̯ˀlijaːˀ > sˈaǔ̯lijǎː	Glottalization in old acute syllables becomes rising pitch
+sˈaǔ̯lijǎː > sˈaǔ̯lʲijǎː	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+sˈaǔ̯lʲijǎː > sˈauˈ̯lʲijˈaː	Pitch accent becomes stress accent
+sˈauˈ̯lʲijˈaː > sˈauˈ̯lʲijˈa	Loss of vowel length
+sˈauˈ̯lʲijˈa > sˈaulʲijˈa	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: UKRAINIAN
+sˈaulʲijˈa > sˈaulɪjˈa	/i/ merged with /ɪ/
+sˈaulɪjˈa > sˈɑulɪjˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+sˈɑulɪjˈɑ > sˈɑʊlejˈɑ	Unstressed /ɪ, u/ > /e, ʊ/
+sˈɑʊlejˈɑ		Final form
+
 <Proto-Slavic "SUN": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>Ukrainian: */sʲˈilʲnʲʦɛ/ - /sˈɔnʦɛ/ <сонце> [-0.5]
 sŭ̂lnĭʦe		Etymon
@@ -622,6 +1099,15 @@ sˈilʲnʲʦʲe > sʲˈilʲnʲʦʲe	Palatalization before /i/
 sʲˈilʲnʲʦʲe > sʲˈilʲnʲʦɛ	Loss of palatalization before /e/
 sʲˈilʲnʲʦɛ		Final form
 
+<Proto-Balto-Slavic "DEATH": /mirtˈis/ <mirtís>
+	>Ukrainian: */mɪrtˈɪs/ - /smˈɛrtʲ/ <смерть> [-0.86]
+mirtˈis		Etymon
+STAGE 1: COMMON SLAVIC
+mirtˈis > mʲirtʲˈis	Palatalization before front vowels
+STAGE 2: UKRAINIAN
+mʲirtʲˈis > mɪrtˈɪs	/i/ merged with /ɪ/
+mɪrtˈɪs		Final form
+
 <Proto-Slavic "DEATH": /sŭmĭrtĭ/ <sъmьrtь>
 	>Ukrainian: */sʲmʲˈirtʲ/ - /smˈɛrtʲ/ <смерть> [-0.33]
 sŭmĭrtĭ		Etymon
@@ -636,6 +1122,17 @@ smʲˈertʲ > sʲmʲˈertʲ	Sibilants also become palatalized regressively
 STAGE 4: UKRAINIAN
 sʲmʲˈertʲ > sʲmʲˈirtʲ	/e, o/ > /i/ in closed syllables
 sʲmʲˈirtʲ		Final form
+
+<Proto-Balto-Slavic "HEART": /kʲˈeːr/ <śḗr>
+	>Ukrainian: */ʦˈˈir/ - /sˈɛrʦɛ/ <серце> [-0.83]
+kʲˈeːr		Etymon
+STAGE 1: EAST SLAVIC
+kʲˈeːr > kʲˈˈeːr	Long vowels acquire stress in unaccented words [UNCERTAIN]
+kʲˈˈeːr > kʲˈˈer	Loss of vowel length
+kʲˈˈer > ʦˈˈer	/kʲ/ > /ʦ/
+STAGE 2: UKRAINIAN
+ʦˈˈer > ʦˈˈir	/e, o/ > /i/ in closed syllables
+ʦˈˈir		Final form
 
 <Proto-Slavic "HEART": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>Ukrainian: */sʲˈirʦɛ/ - /sˈɛrʦɛ/ <серце> [-0.29]
@@ -653,22 +1150,33 @@ sʲˈirʦʲe > sʲˈirʦɛ	Loss of palatalization before /e/
 sʲˈirʦɛ		Final form
 
 <Proto-Slavic "HEAVY": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>Ukrainian: */tʲˈɑʒkej/ - /tʲɐʒkˈɪj/ <тяжкий> [-0.5]
+	>Ukrainian: */tʲˈɑʒ̊kej/ - /tʲɐʒkˈɪj/ <тяжкий> [-0.56]
 tẽʒĭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
 STAGE 2: EAST SLAVIC
 tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ > ∅
-tʲẽʒkŭj > tʲẽʃkŭj	Regressive voicing assimilation
-tʲẽʃkŭj > tʲˈẽʃkŭj	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
-tʲˈẽʃkŭj > tʲˈẽʃkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/
-tʲˈẽʃkɨj > tʲˈæʃkɨj	Vowel denasalization: /ẽ/ > /æ/
+tʲẽʒkŭj > tʲẽʒ̊kŭj	Regressive voicing assimilation
+tʲẽʒ̊kŭj > tʲˈẽʒ̊kŭj	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+tʲˈẽʒ̊kŭj > tʲˈẽʒ̊kɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/
+tʲˈẽʒ̊kɨj > tʲˈæʒ̊kɨj	Vowel denasalization: /ẽ/ > /æ/
 STAGE 3: UKRAINIAN
-tʲˈæʃkɨj > tʲˈæʒkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
-tʲˈæʒkɨj > tʲˈæʒkɪj	/ɨ/ > /ɪ/ [UNCERTAIN]
-tʲˈæʒkɪj > tʲˈɑʒkɪj	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
-tʲˈɑʒkɪj > tʲˈɑʒkej	Unstressed /ɪ, u/ > /e, ʊ/
-tʲˈɑʒkej		Final form
+tʲˈæʒ̊kɨj > tʲˈæʒkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
+tʲˈæʒkɨj > tʲˈæʒ̊kɨj	Regressive voicing assimilation
+tʲˈæʒ̊kɨj > tʲˈæʒ̊kɪj	/ɨ/ > /ɪ/ [UNCERTAIN]
+tʲˈæʒ̊kɪj > tʲˈɑʒ̊kɪj	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+tʲˈɑʒ̊kɪj > tʲˈɑʒ̊kej	Unstressed /ɪ, u/ > /e, ʊ/
+tʲˈɑʒ̊kej		Final form
+
+<Proto-Balto-Slavic "THREE": /trˈijes/ <tríjes>
+	>Ukrainian: */trˈɪjis/ - /trˈɪ/ <три> [-0.43]
+trˈijes		Etymon
+STAGE 1: COMMON SLAVIC
+trˈijes > trʲˈijes	Palatalization before front vowels
+STAGE 2: UKRAINIAN
+trʲˈijes > trˈɪjes	/i/ merged with /ɪ/
+trˈɪjes > trˈɪjis	/e, o/ > /i/ in closed syllables
+trˈɪjis		Final form
 
 <Proto-Slavic "HARD": /tvĭ̂rdi/ <tvь̑rdi>
 	>Ukrainian: */tʋʲˈirde/ - /tʋerdˈɪj/ <твердий> [-0.75]
@@ -740,6 +1248,28 @@ vʲˈitˈir > vʲˈitʲˈir	Palatalization before /i/
 vʲˈitʲˈir > ʋʲˈitʲˈir	/v, w/ merged as /ʋ~w~ʍ/
 ʋʲˈitʲˈir		Final form
 
+<Proto-Balto-Slavic "WATER": /wandˈoː/ <wandō>
+	>Ukrainian: */ʋɐndˈˈɔ/ - /wɔdˈɑ/ <вода> [-0.71]
+wandˈoː		Etymon
+STAGE 1: EAST SLAVIC
+wandˈoː > wandˈˈoː	Long vowels acquire stress in unaccented words [UNCERTAIN]
+wandˈˈoː > wandˈˈo	Loss of vowel length
+STAGE 2: UKRAINIAN
+wandˈˈo > ʋandˈˈo	/v, w/ merged as /ʋ~w~ʍ/
+ʋandˈˈo > ʋandˈˈɔ	/o/ > /ɔ/
+ʋandˈˈɔ > ʋɐndˈˈɔ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋɐndˈˈɔ		Final form
+
+<Proto-Balto-Slavic "OX": /wˈalas/ <wálas>
+	>Ukrainian: */ʋˈɑɫɐs/ - /ʋʲˈiɫ/ <віл> [-0.67]
+wˈalas		Etymon
+STAGE 1: EAST SLAVIC
+wˈalas > wˈaɫas	Non-palatalized /l/ > /ɫ/
+STAGE 2: UKRAINIAN
+wˈaɫas > ʋˈaɫas	/v, w/ merged as /ʋ~w~ʍ/
+ʋˈaɫas > ʋˈɑɫɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋˈɑɫɐs		Final form
+
 <Proto-Slavic "TAKE": /vŭzẽti/ <vъzęti>
 	>Ukrainian: */ʋzʲˈɑte/ - /ʋzʲˈɑtɪ/ <взяти> [-0.14]
 vŭzẽti		Etymon
@@ -755,6 +1285,21 @@ vzʲˈætɪ > ʋzʲˈætɪ	/v, w/ merged as /ʋ~w~ʍ/
 ʋzʲˈætɪ > ʋzʲˈɑtɪ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 ʋzʲˈɑtɪ > ʋzʲˈɑte	Unstressed /ɪ, u/ > /e, ʊ/
 ʋzʲˈɑte		Final form
+
+<Proto-Balto-Slavic "WOLF": /wilkˈas/ <wilkás>
+	>Ukrainian: */ʋɪʍkˈɑs/ - /wˈɔʍk/ <вовк> [-0.86]
+wilkˈas		Etymon
+STAGE 1: COMMON SLAVIC
+wilkˈas > wʲilkˈas	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+wʲilkˈas > wʲiɫkˈas	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+wʲiɫkˈas > wʲiwkˈas	/ɫ/ > /w/ in syllable coda
+STAGE 4: UKRAINIAN
+wʲiwkˈas > wɪwkˈas	/i/ merged with /ɪ/
+wɪwkˈas > ʋɪʍkˈas	/v, w/ merged as /ʋ~w~ʍ/
+ʋɪʍkˈas > ʋɪʍkˈɑs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋɪʍkˈɑs		Final form
 
 <Proto-Slavic "WOLF": /vĭ̂lkŭ/ <vь̑lkъ>
 	>Ukrainian: */ʋʲˈiʍk/ - /wˈɔʍk/ <вовк> [-0.5]
@@ -802,6 +1347,22 @@ zʲelʲˈenɪj > zɛlˈɛnɪj	Loss of palatalization before /e/
 zɛlˈɛnɪj > zɛlˈɛnej	Unstressed /ɪ, u/ > /e, ʊ/
 zɛlˈɛnej		Final form
 
+<Proto-Balto-Slavic "EARTH": /ɡʲˈemeː/ <źémē>
+	>Ukrainian: */zˈɛmjˈe/ - /zɛmlʲˈɑ/ <земля> [-0.57]
+ɡʲˈemeː		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲˈemeː > ɡʲˈemʲeː	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡʲˈemʲeː > ɡʲˈemʲˈeː	Long vowels acquire stress in unaccented words [UNCERTAIN]
+ɡʲˈemʲˈeː > ɡʲˈemʲˈe	Loss of vowel length
+ɡʲˈemʲˈe > ʣˈemʲˈe	/ɡʲ/ > /ʣ/
+ʣˈemʲˈe > ʣʲˈemʲˈe	Palatalization before front vowels
+ʣʲˈemʲˈe > zʲˈemʲˈe	/ʣ/ > /z/
+STAGE 3: UKRAINIAN
+zʲˈemʲˈe > zʲˈemjˈe	Palatalized labials /Bʲ/ > /Bj/
+zʲˈemjˈe > zˈɛmjˈe	Loss of palatalization before /e/
+zˈɛmjˈe		Final form
+
 <Proto-Slavic "EARTH": /zemʎǎ/ <zemľà>
 	>Ukrainian: */zʲimlʲˈɑ/ - /zɛmlʲˈɑ/ <земля> [-0.25]
 zemʎǎ		Etymon
@@ -815,6 +1376,23 @@ zʲemlʲˈa > zʲimlʲˈa	/e, o/ > /i/ in closed syllables
 zʲimlʲˈa > zʲimlʲˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 zʲimlʲˈɑ		Final form
 
+<Proto-Balto-Slavic "WOMAN": /ɡˈenaːˀ/ <génāˀ>
+	>Ukrainian: */zˈɛnˈɑ/ - /ʒʲˈinkɐ/ <жінка> [-0.71]
+ɡˈenaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡˈenaːˀ > ɡˈenǎː	Glottalization in old acute syllables becomes rising pitch
+ɡˈenǎː > ɡʲˈenǎː	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡʲˈenǎː > ɡʲˈenˈaː	Pitch accent becomes stress accent
+ɡʲˈenˈaː > ɡʲˈenˈa	Loss of vowel length
+ɡʲˈenˈa > ʣˈenˈa	/ɡʲ/ > /ʣ/
+ʣˈenˈa > ʣʲˈenˈa	Palatalization before front vowels
+ʣʲˈenˈa > zʲˈenˈa	/ʣ/ > /z/
+STAGE 3: UKRAINIAN
+zʲˈenˈa > zˈɛnˈa	Loss of palatalization before /e/
+zˈɛnˈa > zˈɛnˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+zˈɛnˈɑ		Final form
+
 <Proto-Slavic "WOMAN": /ʒenǎ/ <ženà>
 	>Ukrainian: */ʒenˈɑ/ - /ʒʲˈinkɐ/ <жінка> [-0.71]
 ʒenǎ		Etymon
@@ -823,6 +1401,53 @@ STAGE 1: EAST SLAVIC
 STAGE 2: UKRAINIAN
 ʒenˈa > ʒenˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 ʒenˈɑ		Final form
+
+<Proto-Balto-Slavic "KNOW": /ɡʲinoːˀtei̯/ <źinōˀtei>
+	>Ukrainian: */zɪnˈɔtɛi̯/ - /znˈɑte/ <знати> [-0.56]
+ɡʲinoːˀtei̯		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲinoːˀtei̯ > ɡʲinǒːtei̯	Glottalization in old acute syllables becomes rising pitch
+ɡʲinǒːtei̯ > ɡʲinǒːtʲei̯	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡʲinǒːtʲei̯ > ɡʲinˈoːtʲei̯	Pitch accent becomes stress accent
+ɡʲinˈoːtʲei̯ > ɡʲinˈotʲei̯	Loss of vowel length
+ɡʲinˈotʲei̯ > ʣinˈotʲei̯	/ɡʲ/ > /ʣ/
+ʣinˈotʲei̯ > ʣʲinˈotʲei̯	Palatalization before front vowels
+ʣʲinˈotʲei̯ > zʲinˈotʲei̯	/ʣ/ > /z/
+STAGE 3: UKRAINIAN
+zʲinˈotʲei̯ > zɪnˈotʲei̯	/i/ merged with /ɪ/
+zɪnˈotʲei̯ > zɪnˈotɛi̯	Loss of palatalization before /e/
+zɪnˈotɛi̯ > zɪnˈɔtɛi̯	/o/ > /ɔ/
+zɪnˈɔtɛi̯		Final form
+
+<Proto-Balto-Slavic "TOOTH": /ɡʲˈambas/ <źámbas>
+	>Ukrainian: */zˈɑmbɐs/ - /zˈub/ <зуб> [-0.57]
+ɡʲˈambas		Etymon
+STAGE 1: EAST SLAVIC
+ɡʲˈambas > ʣˈambas	/ɡʲ/ > /ʣ/
+ʣˈambas > zˈambas	/ʣ/ > /z/
+STAGE 2: UKRAINIAN
+zˈambas > zˈɑmbɐs	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+zˈɑmbɐs		Final form
+
+<Proto-Balto-Slavic "BEAST": /ɡʲweːˀrˈis/ <źwēˀrís>
+	>Ukrainian: */zʲʋjˈerˈes/ - /zʲʋʲˈir/ <звір> [-0.5]
+ɡʲweːˀrˈis		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲweːˀrˈis > ɡʲwěːrˈis	Glottalization in old acute syllables becomes rising pitch
+ɡʲwěːrˈis > ɡʲwʲěːrʲˈis	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡʲwʲěːrʲˈis > ɡʲwʲˈeːrʲˈis	Pitch accent becomes stress accent
+ɡʲwʲˈeːrʲˈis > ɡʲwʲˈerʲˈis	Loss of vowel length
+ɡʲwʲˈerʲˈis > ʣwʲˈerʲˈis	/ɡʲ/ > /ʣ/
+ʣwʲˈerʲˈis > zwʲˈerʲˈis	/ʣ/ > /z/
+zwʲˈerʲˈis > zʲwʲˈerʲˈis	Regressive palatalization assimilation
+STAGE 3: UKRAINIAN
+zʲwʲˈerʲˈis > zʲwʲˈerˈɪs	/i/ merged with /ɪ/
+zʲwʲˈerˈɪs > zʲʋʲˈerˈɪs	/v, w/ merged as /ʋ~w~ʍ/
+zʲʋʲˈerˈɪs > zʲʋjˈerˈɪs	Palatalized labials /Bʲ/ > /Bj/
+zʲʋjˈerˈɪs > zʲʋjˈerˈes	Unstressed /ɪ, u/ > /e, ʊ/
+zʲʋjˈerˈes		Final form
 
 <Proto-Slavic "BERRY": /aˀɡoda/ <a̋goda>
 	>Ukrainian: /jˈɑɦɔdɐ/ <ягода> (8 changes)
@@ -1024,27 +1649,6 @@ STAGE 3: UKRAINIAN
 jæzˈɨk > jæzˈɪk	/ɨ/ > /ɪ/ [UNCERTAIN]
 jæzˈɪk > jɐzˈɪk	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 jɐzˈɪk		Final form
-
-<Proto-Slavic "SMOOTH": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
-	>Ukrainian: /ɦɫˈɑdkej/ <гладкий> (12 changes)
-ɡlaˀdŭkŭjĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
-STAGE 2: EAST SLAVIC
-ɡlǎdŭkŭjĭ > ɡlˈadŭkŭjĭ	Pitch accent becomes stress accent
-ɡlˈadŭkŭjĭ > ɡlˈadkŭj	Loss of weak yers /ĭ, ŭ/ > ∅
-ɡlˈadkŭj > ɡlˈatkŭj	Regressive voicing assimilation
-ɡlˈatkŭj > ɡlˈatkɨj	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/
-ɡlˈatkɨj > ɡɫˈatkɨj	Non-palatalized /l/ > /ɫ/
-STAGE 3: RUTHENIAN
-ɡɫˈatkɨj > ɣɫˈatkɨj	Lenition: /ɡ/ > /ɣ/
-STAGE 4: UKRAINIAN
-ɣɫˈatkɨj > ɣɫˈadkɨj	Underlyingly voiced obstruents no longer regressively assimilate in voice
-ɣɫˈadkɨj > ɣɫˈadkɪj	/ɨ/ > /ɪ/ [UNCERTAIN]
-ɣɫˈadkɪj > ɦɫˈadkɪj	/ɣ/ > /ɦ/
-ɦɫˈadkɪj > ɦɫˈɑdkɪj	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
-ɦɫˈɑdkɪj > ɦɫˈɑdkej	Unstressed /ɪ, u/ > /e, ʊ/
-ɦɫˈɑdkej		Final form
 
 <Proto-Slavic "STUPID": /ɡlǔːpŭjĭ/ <glũpъjь>
 	>Ukrainian: /ɦɫˈupej/ <глупий> (9 changes)
@@ -1476,6 +2080,16 @@ rˈost > rˈist	/e, o/ > /i/ in closed syllables
 rˈist > rʲˈist	Palatalization before /i/
 rʲˈist		Final form
 
+<Proto-Slavic "WASP": /osǎ/ <osà>
+	>Ukrainian: /ɔsˈɑ/ <оса> (3 changes)
+osǎ		Etymon
+STAGE 1: EAST SLAVIC
+osǎ > osˈa	Pitch accent becomes stress accent
+STAGE 2: UKRAINIAN
+osˈa > ɔsˈa	/o/ > /ɔ/
+ɔsˈa > ɔsˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ɔsˈɑ		Final form
+
 <Proto-Slavic "FIVE": /pẽ̂ːtĭ/ <pę̑tь>
 	>Ukrainian: /pjˈɑtʲ/ <п'ять> (7 changes)
 pẽ̂ːtĭ		Etymon
@@ -1869,6 +2483,19 @@ STAGE 3: UKRAINIAN
 ʒʲˈitʲi > ʒˈɪtɪ	/i/ merged with /ɪ/
 ʒˈɪtɪ > ʒˈɪte	Unstressed /ɪ, u/ > /e, ʊ/
 ʒˈɪte		Final form
+
+<Proto-Slavic "KNOW": /znǎti/ <znàti>
+	>Ukrainian: /znˈɑte/ <знати> (5 changes)
+znǎti		Etymon
+STAGE 1: COMMON SLAVIC
+znǎti > znǎtʲi	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+znǎtʲi > znˈatʲi	Pitch accent becomes stress accent
+STAGE 3: UKRAINIAN
+znˈatʲi > znˈatɪ	/i/ merged with /ɪ/
+znˈatɪ > znˈɑtɪ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+znˈɑtɪ > znˈɑte	Unstressed /ɪ, u/ > /e, ʊ/
+znˈɑte		Final form
 
 <Proto-Slavic "TOOTH": /zõ̂bŭ/ <zǫ̑bъ>
 	>Ukrainian: /zˈub/ <зуб> (3 changes)

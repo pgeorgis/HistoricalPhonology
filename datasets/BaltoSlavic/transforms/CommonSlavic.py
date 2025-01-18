@@ -5,14 +5,41 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify
-from phonUtils.phonTransforms import devoice_dict, regressiveVoicingAssimilation
+from phonUtils.phonTransforms import regressiveVoicingAssimilation
+from histphon.constants import VOICED_CONSONANTS
 from histphon.reconstruction import Lect, Region
 
 # Regressive voicing assimilation
-# Modify standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
-devoice_dict['ɦ'] = 'x'
+slavic_devoice_dict = {
+    'b': 'b̥',
+    'd':'d̥',
+    'ɡ':'ɡ̊',
+    'ʣ':'ʣ̥',
+    'ʤ':'ʤ̥',
+    'v':'f',
+    'z':'z̥',
+    'ʒ':'ʒ̊',
+    'ʐ':'ʐ̊',
+    'ɣ':'x',
+    'ʁ':'χ',
+    # Modify standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
+    'ɦ':'x',
+}
+slavic_voicing_dict = {
+    'p':'b',
+    't':'d',
+    'k':'ɡ',
+    'f':'v',
+    's':'z',
+    'ʃ':'ʒ',
+}
 def SlavicRegressiveVoicingAssimilation(form, **kwargs):
-    return regressiveVoicingAssimilation(form, devoice_dict=devoice_dict, **kwargs)
+    return regressiveVoicingAssimilation(
+        form,
+        devoice_dict=slavic_devoice_dict,
+        voicing_dict=slavic_voicing_dict,
+        **kwargs
+    )
 
 def HavliksLaw(word):
     """Havlík's law describes the pattern in which weak and strong yers occur. 
@@ -118,7 +145,7 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
         form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ > /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjʦʣʃʒɕʑʤʧʨʥcɟv])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjʦʣʃʒɕʑʤʧʨʥcɟv])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̥̃̆̊]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     # form = re.sub('nʲ', 'ɲ')
@@ -199,8 +226,15 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 
     # Set regressive voicing assimilation constraint
-    # Add exception for /v/, which doesn't trigger assimilation but does assimilate itself
-    word.set_rule(func=SlavicRegressiveVoicingAssimilation, immediate=True, exception=['[bdɡʣʤʥzʒɣɦ]ʲ?[vʋ]'], id='regressive voicing assimilation', description='Regressive voicing assimilation')
+    # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
+    word.devoice_dict = slavic_devoice_dict
+    word.set_rule(
+        func=SlavicRegressiveVoicingAssimilation,
+        immediate=True,
+        exception=[f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]'],
+        id='regressive voicing assimilation',
+        description='Regressive voicing assimilation'
+    )
 
     if word.in_region('North Slavic'):
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)

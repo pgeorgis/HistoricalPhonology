@@ -3,9 +3,10 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.phonTransforms import shiftStress
-from transforms.CommonSlavic import RegressivePalatalizationAssimilation
+from datasets.BaltoSlavic.transforms.CommonSlavic import RegressivePalatalizationAssimilation
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from histphon.reconstruction import Lect
+
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):
     word.set_stage("Proto-East Baltic")

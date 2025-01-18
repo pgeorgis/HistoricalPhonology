@@ -107,7 +107,12 @@ def toSoutheastSlavic(word, **kwargs):
     word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ > /e/')
 
     # Final devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing'
+    )
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     # /ɤ/ between plain consonants, /e/ between palatal(ized)
@@ -355,7 +360,12 @@ def toSlovenian(word, **kwargs):
     word.sub('(?<![̀́̂̌])ː', '', description='Loss of vowel length distinction in unstressed syllables')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʤ'], description='Final obstruent devoicing')
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʤ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing'
+    )
 
     # /nʲ, lʲ/ merged with /n, l/
     word.multisub(

@@ -1,10 +1,43 @@
-Kashubian: 2.5% [3/118]
+Kashubian: 1.9% [3/160]
 Average 3.7 innovations
-Average similarity of predicted forms to etyma: 48.56%
+Average similarity of predicted forms to etyma: 43.94%
 
-Kashubian phones: 28 consonants, 21 vowels
-Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, x, z, ŋ, ɡ, ɲ, ɾ, ʂ, ʃ, ʐ, ʒ, ʣ, ʤ, ʦ, ʧ
+Kashubian phones: 32 consonants, 21 vowels
+Consonants: b, b̥, d, d̥, f, j, k, l, m, n, p, r, s, t, v, w, x, z, ŋ, ɡ, ɡ̊, ɲ, ɾ, ʃ, ʐ, ʐ̊, ʒ, ʒ̊, ʣ, ʤ, ʦ, ʧ
 Vowels: a, ã, e, i, õ, u, u̯ɛ, u̯ˈɛ, ɔ, ə, ɛ, ˈa, ˈe, ˈi, ˈõ, ˈu, ˈɔ, ˈə, ˈɛ, ˈɞ, ˈʉ
+
+<Proto-Balto-Slavic "I": /eːˀɡʲum/ <ēˀźum>
+	>Kashubian: */jˈeɡʲum/ - /jˈɞ/ <jô> [-0.71]
+eːˀɡʲum		Etymon
+STAGE 1: COMMON SLAVIC
+eːˀɡʲum > ěːɡʲum	Glottalization in old acute syllables becomes rising pitch
+ěːɡʲum > jěːɡʲum	Addition of /j/ before word-initial front vowels
+STAGE 2: LECHITIC
+jěːɡʲum > jeːɡʲum	Loss of pitch accent
+jeːɡʲum > jˈeːɡʲum	Stress fixed on penultimate syllable
+jˈeːɡʲum > jˈeɡʲum	Loss of vowel length on oral vowels
+jˈeɡʲum		Final form
+
+<Proto-Slavic "I": /jǎːzŭ/ <(j)ãzъ>
+	>Kashubian: */jˈaz/ - /jˈɞ/ <jô> [-0.5]
+jǎːzŭ		Etymon
+STAGE 1: WEST SLAVIC
+jǎːzŭ > jǎːz	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: LECHITIC
+jǎːz > jaːz	Loss of pitch accent
+jaːz > jˈaːz	Stress fixed on penultimate syllable
+jˈaːz > jˈaz	Loss of vowel length on oral vowels
+jˈaz		Final form
+
+<Proto-Balto-Slavic "BERRY": /ˈoːˀɡaːˀ/ <ṓˀgāˀ>
+	>Kashubian: */ˈoɡa/ - /jˈaɡu̯ɛda/ <jagòda> [-0.67]
+ˈoːˀɡaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ˈoːˀɡaːˀ > ˈǒːɡǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: LECHITIC
+ˈǒːɡǎː > ˈoːɡaː	Loss of pitch accent
+ˈoːɡaː > ˈoɡa	Loss of vowel length on oral vowels
+ˈoɡa		Final form
 
 <Proto-Slavic "BERRY": /aˀɡoda/ <a̋goda>
 	>Kashubian: */jaɡˈoda/ - /jˈaɡu̯ɛda/ <jagòda> [-0.44]
@@ -35,7 +68,7 @@ bʲˈalɨ > bʲˈali	/ɨ/ merged with /i/
 bʲˈali		Final form
 
 <Proto-Slavic "GOD": /bôːɡŭ/ <bȏgъ>
-	>Kashubian: */bˈoːɡ/ - /bˈuk/ <bóg> [-0.6]
+	>Kashubian: */bˈoːɡ/ - /bˈuɡ̊/ <bóg> [-0.6]
 bôːɡŭ		Etymon
 STAGE 1: WEST SLAVIC
 bôːɡŭ > bôːɡ	Loss of weak yers /ĭ, ŭ/ > ∅
@@ -46,8 +79,17 @@ bˈoːɡ > bˈoɡ	Loss of vowel length on oral vowels
 bˈoɡ > bˈoːɡ	/o/ lengthens to /oː/ before word-final voiced consonants
 bˈoːɡ		Final form
 
+<Proto-Balto-Slavic "BEE": /bˈiteː/ <bitē>
+	>Kashubian: */bʲˈitʲe/ - /pʃʧˈɔwa/ <pszczoła> [-1.0]
+bˈiteː		Etymon
+STAGE 1: COMMON SLAVIC
+bˈiteː > bʲˈitʲeː	Palatalization before front vowels
+STAGE 2: LECHITIC
+bʲˈitʲeː > bʲˈitʲe	Loss of vowel length on oral vowels
+bʲˈitʲe		Final form
+
 <Proto-Slavic "BEE": /bĭʧelǎ/ <bьčelà>
-	>Kashubian: */pʧlˈa/ - /pʃʧˈɔwa/ <pszczoła> [-0.57]
+	>Kashubian: */b̥ʧlˈa/ - /pʃʧˈɔwa/ <pszczoła> [-0.71]
 bĭʧelǎ		Etymon
 STAGE 1: COMMON SLAVIC
 bĭʧelǎ > bʲĭʧʲelǎ	Palatalization before front vowels
@@ -55,12 +97,12 @@ STAGE 2: WEST SLAVIC
 bʲĭʧʲelǎ > bʲĭʧʲlǎ	Pretonic /e/ is deleted after palatal consonants
 bʲĭʧʲlǎ > bʲĭʧlǎ	Regressive palatalization assimilation
 bʲĭʧlǎ > bʲʧlǎ	Loss of weak yers /ĭ, ŭ/ > ∅
-bʲʧlǎ > pʲʧlǎ	Regressive voicing assimilation
-pʲʧlǎ > pʧlǎ	Regressive palatalization assimilation
+bʲʧlǎ > b̥ʲʧlǎ	Regressive voicing assimilation
+b̥ʲʧlǎ > b̥ʧlǎ	Regressive palatalization assimilation
 STAGE 3: LECHITIC
-pʧlǎ > pʧla	Loss of pitch accent
-pʧla > pʧlˈa	Stress fixed on penultimate syllable
-pʧlˈa		Final form
+b̥ʧlǎ > b̥ʧla	Loss of pitch accent
+b̥ʧla > b̥ʧlˈa	Stress fixed on penultimate syllable
+b̥ʧlˈa		Final form
 
 <Proto-Slavic "PERSON": /ʧelovɛːkŭ/ <čelověkъ>
 	>Kashubian: */ʧlˈovʲɛk/ - /ʧwˈɔvjɛk/ <człowiek> [-0.38]
@@ -93,6 +135,16 @@ STAGE 3: LECHITIC
 STAGE 4: KASHUBIAN
 ʦˈalɨ > ʦˈali	/ɨ/ merged with /i/
 ʦˈali		Final form
+
+<Proto-Balto-Slavic "FOUR": /ketˈuːres/ <ketū́res>
+	>Kashubian: */kʲotˈurʲos/ - /ʃtˈəɾə/ <sztërë> [-0.8]
+ketˈuːres		Etymon
+STAGE 1: COMMON SLAVIC
+ketˈuːres > kʲetˈuːrʲes	Palatalization before front vowels
+STAGE 2: LECHITIC
+kʲetˈuːrʲes > kʲotˈuːrʲos	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
+kʲotˈuːrʲos > kʲotˈurʲos	Loss of vowel length on oral vowels
+kʲotˈurʲos		Final form
 
 <Proto-Slavic "FOUR": /ʧetɨ̌re/ <četỳre>
 	>Kashubian: */ʧtˈirʲi/ - /ʃtˈəɾə/ <sztërë> [-0.71]
@@ -127,6 +179,20 @@ STAGE 4: KASHUBIAN
 ʧʲˈarnɨ > ʧʲˈarni	/ɨ/ merged with /i/
 ʧʲˈarni		Final form
 
+<Proto-Balto-Slavic "TREE": /dˈerwa/ <dérwa>
+	>Kashubian: */drʲˈewa/ - /dʐˈevu̯ɛ/ <drzéwò> [-0.75]
+dˈerwa		Etymon
+STAGE 1: COMMON SLAVIC
+dˈerwa > dʲˈerwa	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+dʲˈerwa > dʲˈreːwa	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+dʲˈreːwa > dʲˈrʲeːwa	Palatalization before front vowels
+STAGE 3: LECHITIC
+dʲˈrʲeːwa > dʲrʲˈeːwa	Stress fixed on penultimate syllable
+dʲrʲˈeːwa > drʲˈeːwa	Plosives lose palatalization in clusters with liquids
+drʲˈeːwa > drʲˈewa	Loss of vowel length on oral vowels
+drʲˈewa		Final form
+
 <Proto-Slavic "TREE": /dêːrvo/ <dȇrvo>
 	>Kashubian: */drʲˈevo/ - /dʐˈevu̯ɛ/ <drzéwò> [-0.62]
 dêːrvo		Etymon
@@ -141,6 +207,13 @@ drʲeːvo > drʲˈeːvo	Stress fixed on penultimate syllable
 drʲˈeːvo > drʲˈevo	Loss of vowel length on oral vowels
 drʲˈevo		Final form
 
+<Proto-Balto-Slavic "TEN": /dˈekʲimt/ <déśimt>
+	>Kashubian: */dʲˈekʲimt/ - /ʣˈɛsaŋʦ/ <dzesãc> [-0.89]
+dˈekʲimt		Etymon
+STAGE 1: COMMON SLAVIC
+dˈekʲimt > dʲˈekʲimt	Palatalization before front vowels
+dʲˈekʲimt		Final form
+
 <Proto-Slavic "TEN": /dêsẽtĭ/ <dȅsętь>
 	>Kashubian: */dʲˈesʲẽtʲ/ - /ʣˈɛsaŋʦ/ <dzesãc> [-0.8]
 dêsẽtĭ		Etymon
@@ -152,6 +225,13 @@ STAGE 3: LECHITIC
 dʲêsʲẽtʲ > dʲesʲẽtʲ	Loss of pitch accent
 dʲesʲẽtʲ > dʲˈesʲẽtʲ	Stress fixed on penultimate syllable
 dʲˈesʲẽtʲ		Final form
+
+<Proto-Balto-Slavic "NINE": /nˈewin/ <néwin>
+	>Kashubian: */nʲˈewʲin/ - /ʣˈɛvjaŋʦ/ <dzewiãc> [-1.0]
+nˈewin		Etymon
+STAGE 1: COMMON SLAVIC
+nˈewin > nʲˈewʲin	Palatalization before front vowels
+nʲˈewʲin		Final form
 
 <Proto-Slavic "NINE": /dêvẽtĭ/ <dȅvętь>
 	>Kashubian: */dʲˈevʲẽtʲ/ - /ʣˈɛvjaŋʦ/ <dzewiãc> [-0.8]
@@ -178,6 +258,24 @@ dˈobrɨː > dˈobrɨ	Loss of vowel length on oral vowels
 STAGE 3: KASHUBIAN
 dˈobrɨ > dˈobri	/ɨ/ merged with /i/
 dˈobri		Final form
+
+<Proto-Balto-Slavic "SMOKE": /dˈuːˀmas/ <dū́ˀmas>
+	>Kashubian: */dˈumas/ - /dˈim/ <dim> [-0.5]
+dˈuːˀmas		Etymon
+STAGE 1: COMMON SLAVIC
+dˈuːˀmas > dˈǔːmas	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: LECHITIC
+dˈǔːmas > dˈuːmas	Loss of pitch accent
+dˈuːmas > dˈumas	Loss of vowel length on oral vowels
+dˈumas		Final form
+
+<Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
+	>Kashubian: */dˈuwo/ - /dvˈa/ <dwa> [-0.8]
+duwoː		Etymon
+STAGE 1: LECHITIC
+duwoː > dˈuwoː	Stress fixed on penultimate syllable
+dˈuwoː > dˈuwo	Loss of vowel length on oral vowels
+dˈuwo		Final form
 
 <Proto-Slavic "RAIN": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
 	>Kashubian: */dˈɛʒʤ/ - /dˈɛʃʧ/ <deszcz> [-0.4]
@@ -218,6 +316,15 @@ STAGE 3: LECHITIC
 dʲînʲ > dʲinʲ	Loss of pitch accent
 dʲinʲ > dʲˈinʲ	Stress fixed on penultimate syllable
 dʲˈinʲ		Final form
+
+<Proto-Balto-Slavic "ONE": /ˈai̯ˀnas/ <aiˀnas>
+	>Kashubian: */ˈai̯nas/ - /jˈɛdɛn/ <jeden> [-0.86]
+ˈai̯ˀnas		Etymon
+STAGE 1: COMMON SLAVIC
+ˈai̯ˀnas > ˈaǐ̯nas	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: LECHITIC
+ˈaǐ̯nas > ˈai̯nas	Loss of pitch accent
+ˈai̯nas		Final form
 
 <Proto-Slavic "ONE": /edǐnŭ/ <edìnъ>
 	>Kashubian: */jˈedʲin/ - /jˈɛdɛn/ <jeden> [-0.43]
@@ -268,21 +375,21 @@ jˈẽzɨk > jˈẽzik	/ɨ/ merged with /i/
 jˈẽzik		Final form
 
 <Proto-Slavic "SMOOTH": /ɡlaˀdŭkŭjĭ/ <glàdъkъjь>
-	>Kashubian: */ɡlˈatki/ - /ɡwˈɞtʧi/ <głôdczi> [-0.43]
+	>Kashubian: */ɡlˈad̥ki/ - /ɡwˈɞd̥ʧi/ <głôdczi> [-0.38]
 ɡlaˀdŭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡlaˀdŭkŭjĭ > ɡlǎdŭkŭjĭ	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: WEST SLAVIC
 ɡlǎdŭkŭjĭ > ɡlǎdkŭj	Loss of weak yers /ĭ, ŭ/ > ∅
-ɡlǎdkŭj > ɡlǎtkŭj	Regressive voicing assimilation
-ɡlǎtkŭj > ɡlǎtkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+ɡlǎdkŭj > ɡlǎd̥kŭj	Regressive voicing assimilation
+ɡlǎd̥kŭj > ɡlǎd̥kɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
 STAGE 3: LECHITIC
-ɡlǎtkɨː > ɡlatkɨː	Loss of pitch accent
-ɡlatkɨː > ɡlˈatkɨː	Stress fixed on penultimate syllable
-ɡlˈatkɨː > ɡlˈatkɨ	Loss of vowel length on oral vowels
+ɡlǎd̥kɨː > ɡlad̥kɨː	Loss of pitch accent
+ɡlad̥kɨː > ɡlˈad̥kɨː	Stress fixed on penultimate syllable
+ɡlˈad̥kɨː > ɡlˈad̥kɨ	Loss of vowel length on oral vowels
 STAGE 4: KASHUBIAN
-ɡlˈatkɨ > ɡlˈatki	/ɨ/ merged with /i/
-ɡlˈatki		Final form
+ɡlˈad̥kɨ > ɡlˈad̥ki	/ɨ/ merged with /i/
+ɡlˈad̥ki		Final form
 
 <Proto-Slavic "HOUR": /ɡodina/ <godina>
 	>Kashubian: */ɡodʲˈina/ - /ɡu̯ˈɛʣəna/ <gòdzëna> [-0.67]
@@ -294,7 +401,7 @@ STAGE 2: LECHITIC
 ɡodʲˈina		Final form
 
 <Proto-Slavic "DOVE": /ɡôlõːbĭ/ <gȍlǭbь>
-	>Kashubian: */ɡˈolõːbʲ/ - /ɡuˈɛwõp/ <gòłąb> [-0.67]
+	>Kashubian: */ɡˈolõːbʲ/ - /ɡuˈɛwõb̥/ <gòłąb> [-0.56]
 ɡôlõːbĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡôlõːbĭ > ɡôlõːbʲĭ	Palatalization before front vowels
@@ -304,6 +411,16 @@ STAGE 3: LECHITIC
 ɡôlõːbʲ > ɡolõːbʲ	Loss of pitch accent
 ɡolõːbʲ > ɡˈolõːbʲ	Stress fixed on penultimate syllable
 ɡˈolõːbʲ		Final form
+
+<Proto-Balto-Slavic "VOICE": /ɡalsˈas/ <galsás>
+	>Kashubian: */ɡlˈasas/ - /ɡwˈɔs/ <głos> [-0.57]
+ɡalsˈas		Etymon
+STAGE 1: WEST SLAVIC
+ɡalsˈas > ɡlaːsˈas	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 2: LECHITIC
+ɡlaːsˈas > ɡlˈaːsas	Stress fixed on penultimate syllable
+ɡlˈaːsas > ɡlˈasas	Loss of vowel length on oral vowels
+ɡlˈasas		Final form
 
 <Proto-Slavic "VOICE": /ɡôːlsŭ/ <gȏlsъ>
 	>Kashubian: */ɡlˈos/ - /ɡwˈɔs/ <głos> [-0.4]
@@ -342,6 +459,19 @@ STAGE 3: LECHITIC
 ɡlova > ɡlˈova	Stress fixed on penultimate syllable
 ɡlˈova		Final form
 
+<Proto-Balto-Slavic "MOUNTAIN": /ɡarˈaːˀ/ <garā́ˀ>
+	>Kashubian: */ɡrˈaa/ - /ɡˈura/ <góra> [-0.6]
+ɡarˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡarˈaːˀ > ɡarˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ɡarˈǎː > ɡraːˈǎː	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+ɡraːˈǎː > ɡraːˈaː	Loss of pitch accent
+ɡraːˈaː > ɡrˈaːaː	Stress fixed on penultimate syllable
+ɡrˈaːaː > ɡrˈaa	Loss of vowel length on oral vowels
+ɡrˈaa		Final form
+
 <Proto-Slavic "MOUNTAIN": /ɡorǎ/ <gorà>
 	>Kashubian: */ɡˈora/ - /ɡˈura/ <góra> [-0.2]
 ɡorǎ		Etymon
@@ -351,7 +481,7 @@ STAGE 1: LECHITIC
 ɡˈora		Final form
 
 <Proto-Slavic "CITY": /ɡôːrdŭ/ <gôrdъ>
-	>Kashubian: */ɡrˈoːd/ - /ɡˈart/ <gard> [-0.67]
+	>Kashubian: */ɡrˈoːd/ - /ɡˈard̥/ <gard> [-0.67]
 ɡôːrdŭ		Etymon
 STAGE 1: WEST SLAVIC
 ɡôːrdŭ > ɡrôːdŭ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
@@ -420,6 +550,19 @@ kǒɲ > koɲ	Loss of pitch accent
 koɲ > kˈoɲ	Stress fixed on penultimate syllable
 kˈoɲ		Final form
 
+<Proto-Balto-Slavic "BARK": /karˈaːˀ/ <karā́ˀ>
+	>Kashubian: */krˈaa/ - /ku̯ˈɛra/ <kòra> [-0.57]
+karˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+karˈaːˀ > karˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+karˈǎː > kraːˈǎː	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+kraːˈǎː > kraːˈaː	Loss of pitch accent
+kraːˈaː > krˈaːaː	Stress fixed on penultimate syllable
+krˈaːaː > krˈaa	Loss of vowel length on oral vowels
+krˈaa		Final form
+
 <Proto-Slavic "BARK": /korǎ/ <korà>
 	>Kashubian: */kˈora/ - /ku̯ˈɛra/ <kòra> [-0.43]
 korǎ		Etymon
@@ -454,6 +597,19 @@ krˈoːʎ > krˈoʎ	Loss of vowel length on oral vowels
 krˈoʎ > krˈoːʎ	/o/ lengthens to /oː/ before word-final voiced consonants
 krˈoːʎ		Final form
 
+<Proto-Balto-Slavic "COW": /kˈarˀwaːˀ/ <kárˀwāˀ>
+	>Kashubian: */krˈawa/ - /kˈarva/ <karwa> [-0.5]
+kˈarˀwaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+kˈarˀwaːˀ > kˈařwǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+kˈařwǎː > kˈraː̌wǎː	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+kˈraː̌wǎː > kˈraːwaː	Loss of pitch accent
+kˈraːwaː > krˈaːwaː	Stress fixed on penultimate syllable
+krˈaːwaː > krˈawa	Loss of vowel length on oral vowels
+krˈawa		Final form
+
 <Proto-Slavic "COW": /koˀrva/ <kőrva>
 	>Kashubian: */krˈova/ - /kˈarva/ <karwa> [-0.5]
 koˀrva		Etymon
@@ -480,7 +636,7 @@ kosʲtʲ > kˈosʲtʲ	Stress fixed on penultimate syllable
 kˈosʲtʲ		Final form
 
 <Proto-Slavic "WING": /kriːdlǒ/ <krīdlò>
-	>Kashubian: */krʲˈidlo/ - /skʂˈidwɔ/ <*skrzidło> [-0.62]
+	>Kashubian: */krʲˈidlo/ - /skʐ̊ˈidwɔ/ <*skrzidło> [-0.56]
 kriːdlǒ		Etymon
 STAGE 1: COMMON SLAVIC
 kriːdlǒ > krʲiːdlǒ	Palatalization before front vowels
@@ -489,6 +645,11 @@ krʲiːdlǒ > krʲiːdlo	Loss of pitch accent
 krʲiːdlo > krʲˈiːdlo	Stress fixed on penultimate syllable
 krʲˈiːdlo > krʲˈidlo	Loss of vowel length on oral vowels
 krʲˈidlo		Final form
+
+<Proto-Balto-Slavic "BLOOD": /krˈau̯jas/ <kraujas>
+	>Kashubian: */krˈau̯jas/ - /krˈɛf/ <krew> [-0.67]
+krˈau̯jas		Etymon
+krˈau̯jas		Final form
 
 <Proto-Slavic "BLOOD": /krŭ̂vĭ/ <krъ̏vь>
 	>Kashubian: */krˈɛvʲ/ - /krˈɛf/ <krew> [-0.33]
@@ -502,6 +663,13 @@ krŭ̂vʲ > krŭvʲ	Loss of pitch accent
 krŭvʲ > krˈŭvʲ	Stress fixed on penultimate syllable
 krˈŭvʲ > krˈɛvʲ	Strong yers /ĭ, ŭ/ > /ɛ/
 krˈɛvʲ		Final form
+
+<Proto-Balto-Slavic "FLOWER": /kwai̯tas/ <kwaitas>
+	>Kashubian: */kwˈai̯tas/ - /kfjˈat/ <kwiat> [-0.67]
+kwai̯tas		Etymon
+STAGE 1: LECHITIC
+kwai̯tas > kwˈai̯tas	Stress fixed on penultimate syllable
+kwˈai̯tas		Final form
 
 <Proto-Slavic "FLOWER": /kvɛ̂ːtŭ/ <kvě̑tъ>
 	>Kashubian: */kvʲˈat/ - /kfjˈat/ <kwiat> [-0.33]
@@ -517,7 +685,7 @@ kvʲˈɛːt > kvʲˈat	Ablaut of vowels before hard (non-palatalized) alveolar c
 kvʲˈat		Final form
 
 <Proto-Slavic "ICE": /lêdŭ/ <lȅdъ>
-	>Kashubian: */lʲˈoːd/ - /lˈut/ <lód> [-0.67]
+	>Kashubian: */lʲˈoːd/ - /lˈud̥/ <lód> [-0.67]
 lêdŭ		Etymon
 STAGE 1: COMMON SLAVIC
 lêdŭ > lʲêdŭ	Palatalization before front vowels
@@ -542,6 +710,13 @@ lʲɛ̂ːs > lʲɛːs	Loss of pitch accent
 lʲɛːs > lʲˈɛːs	Stress fixed on penultimate syllable
 lʲˈɛːs > lʲˈas	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
 lʲˈas		Final form
+
+<Proto-Balto-Slavic "SUMMER": /lai̯ta/ <laita>
+	>Kashubian: */lˈai̯ta/ - /lˈatɔ/ <lato> [-0.43]
+lai̯ta		Etymon
+STAGE 1: LECHITIC
+lai̯ta > lˈai̯ta	Stress fixed on penultimate syllable
+lˈai̯ta		Final form
 
 <Proto-Slavic "SUMMER": /lɛ̌to/ <lě̀to>
 	>Kashubian: */lʲˈato/ - /lˈatɔ/ <lato> [-0.33]
@@ -608,6 +783,15 @@ mʲɛsʲẽːʦʲ > mʲˈɛsʲẽːʦʲ	Stress fixed on penultimate syllable
 mʲˈɛsʲẽːʦʲ > mʲˈɛsʲẽːʦ	/ʦʲ/ hardens to /ʦ/ [UNCERTAIN]
 mʲˈɛsʲẽːʦ		Final form
 
+<Proto-Balto-Slavic "MEAT": /mˈeːns/ <mḗns>
+	>Kashubian: */mʲˈens/ - /mjˈaŋsɔ/ <miãso> [-0.57]
+mˈeːns		Etymon
+STAGE 1: COMMON SLAVIC
+mˈeːns > mʲˈeːns	Palatalization before front vowels
+STAGE 2: LECHITIC
+mʲˈeːns > mʲˈens	Loss of vowel length on oral vowels
+mʲˈens		Final form
+
 <Proto-Slavic "MEAT": /mẽ̂ːso/ <mę̑so>
 	>Kashubian: */mʲˈẽːso/ - /mjˈaŋsɔ/ <miãso> [-0.62]
 mẽ̂ːso		Etymon
@@ -638,8 +822,15 @@ môrʲe > morʲe	Loss of pitch accent
 morʲe > mˈorʲe	Stress fixed on penultimate syllable
 mˈorʲe		Final form
 
+<Proto-Balto-Slavic "HUSBAND": /maŋɡjˈas/ <mangjás>
+	>Kashubian: */mˈaŋɡjas/ - /mˈõʒ̊/ <mąż> [-0.75]
+maŋɡjˈas		Etymon
+STAGE 1: LECHITIC
+maŋɡjˈas > mˈaŋɡjas	Stress fixed on penultimate syllable
+mˈaŋɡjas		Final form
+
 <Proto-Slavic "HUSBAND": /mõ̂ːʒĭ/ <mǫ̑žь>
-	>Kashubian: */mˈõːʒ/ - /mˈõʃ/ <mąż> [-0.33]
+	>Kashubian: */mˈõːʒ/ - /mˈõʒ̊/ <mąż> [-0.33]
 mõ̂ːʒĭ		Etymon
 STAGE 1: WEST SLAVIC
 mõ̂ːʒĭ > mõ̂ːʒ	Loss of weak yers /ĭ, ŭ/ > ∅
@@ -664,6 +855,17 @@ STAGE 4: KASHUBIAN
 mˈɨsʲlʲ > mˈisʲlʲ	/ɨ/ merged with /i/
 mˈisʲlʲ		Final form
 
+<Proto-Balto-Slavic "FOG": /mˈiɡlaːˀ/ <míglāˀ>
+	>Kashubian: */mʲˈiɡla/ - /mɡwˈa/ <mgła> [-0.71]
+mˈiɡlaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+mˈiɡlaːˀ > mˈiɡlǎː	Glottalization in old acute syllables becomes rising pitch
+mˈiɡlǎː > mʲˈiɡlǎː	Palatalization before front vowels
+STAGE 2: LECHITIC
+mʲˈiɡlǎː > mʲˈiɡlaː	Loss of pitch accent
+mʲˈiɡlaː > mʲˈiɡla	Loss of vowel length on oral vowels
+mʲˈiɡla		Final form
+
 <Proto-Slavic "FOG": /mĭɡlǎ/ <mьglà>
 	>Kashubian: */mɡlˈa/ - /mɡwˈa/ <mgła> [-0.2]
 mĭɡlǎ		Etymon
@@ -676,6 +878,17 @@ STAGE 3: LECHITIC
 mɡlǎ > mɡla	Loss of pitch accent
 mɡla > mɡlˈa	Stress fixed on penultimate syllable
 mɡlˈa		Final form
+
+<Proto-Balto-Slavic "FOOT": /naɡˈaːˀ/ <nagā́ˀ>
+	>Kashubian: */nˈaɡa/ - /nˈɔɡa/ <noga> [-0.2]
+naɡˈaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+naɡˈaːˀ > naɡˈǎː	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: LECHITIC
+naɡˈǎː > naɡˈaː	Loss of pitch accent
+naɡˈaː > nˈaɡaː	Stress fixed on penultimate syllable
+nˈaɡaː > nˈaɡa	Loss of vowel length on oral vowels
+nˈaɡa		Final form
 
 <Proto-Slavic "FOOT": /noɡǎ/ <nogà>
 	>Kashubian: */nˈoɡa/ - /nˈɔɡa/ <noga> [-0.2]
@@ -789,6 +1002,19 @@ lokŭtʲ > lˈokŭtʲ	Stress fixed on penultimate syllable
 lˈokŭtʲ > lˈokɛtʲ	Strong yers /ĭ, ŭ/ > /ɛ/
 lˈokɛtʲ		Final form
 
+<Proto-Balto-Slavic "PLOUGH": /ˈarˀtla/ <árˀtla>
+	>Kashubian: */rˈatla/ - /rˈɛdwɔ/ <redło> [-0.67]
+ˈarˀtla		Etymon
+STAGE 1: COMMON SLAVIC
+ˈarˀtla > ˈařtla	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+ˈařtla > ˈraː̌tla	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+ˈraː̌tla > ˈraːtla	Loss of pitch accent
+ˈraːtla > rˈaːtla	Stress fixed on penultimate syllable
+rˈaːtla > rˈatla	Loss of vowel length on oral vowels
+rˈatla		Final form
+
 <Proto-Slavic "PLOUGH": /oˀrdlo/ <őrdlo>
 	>Kashubian: */rˈadlo/ - /rˈɛdwɔ/ <redło> [-0.5]
 oˀrdlo		Etymon
@@ -801,6 +1027,19 @@ raːdlo > rˈaːdlo	Stress fixed on penultimate syllable
 rˈaːdlo > rˈadlo	Loss of vowel length on oral vowels
 rˈadlo		Final form
 
+<Proto-Balto-Slavic "NUT": /arˈai̯ˀsas/ <aráiˀsas>
+	>Kashubian: */jraˈai̯sas/ - /u̯ˈɛʐɛx/ <òrzech> [-0.9]
+arˈai̯ˀsas		Etymon
+STAGE 1: COMMON SLAVIC
+arˈai̯ˀsas > arˈaǐ̯sas	Glottalization in old acute syllables becomes rising pitch
+arˈaǐ̯sas > jarˈaǐ̯sas	Addition of /j/ before word-initial front vowels
+STAGE 2: WEST SLAVIC
+jarˈaǐ̯sas > jraːˈaǐ̯sas	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+jraːˈaǐ̯sas > jraːˈai̯sas	Loss of pitch accent
+jraːˈai̯sas > jraˈai̯sas	Loss of vowel length on oral vowels
+jraˈai̯sas		Final form
+
 <Proto-Slavic "NUT": /orɛ̌xŭ/ <orě̀xъ>
 	>Kashubian: */ˈorʲɛx/ - /u̯ˈɛʐɛx/ <òrzech> [-0.71]
 orɛ̌xŭ		Etymon
@@ -812,6 +1051,18 @@ STAGE 3: LECHITIC
 orʲɛ̌x > orʲɛx	Loss of pitch accent
 orʲɛx > ˈorʲɛx	Stress fixed on penultimate syllable
 ˈorʲɛx		Final form
+
+<Proto-Balto-Slavic "EIGHT": /akʲtˈoː/ <aśtṓ>
+	>Kashubian: */jˈakto/ - /u̯ˈɛsmə/ <òsmë> [-0.86]
+akʲtˈoː		Etymon
+STAGE 1: COMMON SLAVIC
+akʲtˈoː > jakʲtˈoː	Addition of /j/ before word-initial front vowels
+STAGE 2: WEST SLAVIC
+jakʲtˈoː > jaktˈoː	Regressive palatalization assimilation
+STAGE 3: LECHITIC
+jaktˈoː > jˈaktoː	Stress fixed on penultimate syllable
+jˈaktoː > jˈakto	Loss of vowel length on oral vowels
+jˈakto		Final form
 
 <Proto-Slavic "EIGHT": /ǒsmĭ/ <òsmь>
 	>Kashubian: */ˈosʲmʲ/ - /u̯ˈɛsmə/ <òsmë> [-0.71]
@@ -860,6 +1111,15 @@ STAGE 3: LECHITIC
 pʲẽ̂ːtʲ > pʲẽːtʲ	Loss of pitch accent
 pʲẽːtʲ > pʲˈẽːtʲ	Stress fixed on penultimate syllable
 pʲˈẽːtʲ		Final form
+
+<Proto-Balto-Slavic "DRINK": /pˈiːtei̯/ <pītei>
+	>Kashubian: */pʲˈitʲei̯/ - /pˈiʦ/ <pic> [-0.67]
+pˈiːtei̯		Etymon
+STAGE 1: COMMON SLAVIC
+pˈiːtei̯ > pʲˈiːtʲei̯	Palatalization before front vowels
+STAGE 2: LECHITIC
+pʲˈiːtʲei̯ > pʲˈitʲei̯	Loss of vowel length on oral vowels
+pʲˈitʲei̯		Final form
 
 <Proto-Slavic "DRINK": /pǐti/ <pìti>
 	>Kashubian: */pʲˈitʲ/ - /pˈiʦ/ <pic> [-0.5]
@@ -941,12 +1201,12 @@ rʲˈɛːka > rʲˈɛka	Loss of vowel length on oral vowels
 rʲˈɛka		Final form
 
 <Proto-Balto-Slavic "HORN": /rˈaɡas/ <rágas>
-	>Kashubian: */rˈaɡas/ - /rˈuk/ <róg> [-0.67]
+	>Kashubian: */rˈaɡas/ - /rˈuɡ̊/ <róg> [-0.5]
 rˈaɡas		Etymon
 rˈaɡas		Final form
 
 <Proto-Slavic "HORN": /rôɡŭ/ <rȍgъ>
-	>Kashubian: */rˈoːɡ/ - /rˈuk/ <róg> [-0.6]
+	>Kashubian: */rˈoːɡ/ - /rˈuɡ̊/ <róg> [-0.6]
 rôɡŭ		Etymon
 STAGE 1: WEST SLAVIC
 rôɡŭ > rôɡ	Loss of weak yers /ĭ, ŭ/ > ∅
@@ -974,6 +1234,15 @@ STAGE 2: KASHUBIAN
 rˈɨba > rˈiba	/ɨ/ merged with /i/
 rˈiba		Final form
 
+<Proto-Balto-Slavic "SEVEN": /septˈin/ <septín>
+	>Kashubian: */sʲˈeptʲin/ - /sˈedmə/ <sétmë> [-0.67]
+septˈin		Etymon
+STAGE 1: COMMON SLAVIC
+septˈin > sʲeptʲˈin	Palatalization before front vowels
+STAGE 2: LECHITIC
+sʲeptʲˈin > sʲˈeptʲin	Stress fixed on penultimate syllable
+sʲˈeptʲin		Final form
+
 <Proto-Slavic "SEVEN": /sědmĭ/ <sèdmь>
 	>Kashubian: */sʲˈedʲɛmʲ/ - /sˈedmə/ <sétmë> [-0.44]
 sědmĭ		Etymon
@@ -987,6 +1256,11 @@ STAGE 3: LECHITIC
 sʲědʲɛmʲ > sʲedʲɛmʲ	Loss of pitch accent
 sʲedʲɛmʲ > sʲˈedʲɛmʲ	Stress fixed on penultimate syllable
 sʲˈedʲɛmʲ		Final form
+
+<Proto-Balto-Slavic "SIX": /ʃˈeʃ/ <šéš>
+	>Kashubian: */ʃˈeʃ/ - /ʃˈɛsʦ/ <szesc> [-0.6]
+ʃˈeʃ		Etymon
+ʃˈeʃ		Final form
 
 <Proto-Slavic "SIX": /ʃêːstĭ/ <šȇstь>
 	>Kashubian: */ʃˈesʲtʲ/ - /ʃˈɛsʦ/ <szesc> [-0.57]
@@ -1002,8 +1276,13 @@ STAGE 3: LECHITIC
 ʃˈeːsʲtʲ > ʃˈesʲtʲ	Loss of vowel length on oral vowels
 ʃˈesʲtʲ		Final form
 
+<Proto-Balto-Slavic "SNOW": /snˈai̯ɡas/ <snáigas>
+	>Kashubian: */snˈai̯ɡas/ - /sɲˈeɡ̊/ <sniég> [-0.67]
+snˈai̯ɡas		Etymon
+snˈai̯ɡas		Final form
+
 <Proto-Slavic "SNOW": /snɛ̂ːɡŭ/ <sně̑gъ>
-	>Kashubian: */sʲnʲˈɛɡ/ - /sɲˈek/ <sniég> [-0.71]
+	>Kashubian: */sʲnʲˈɛɡ/ - /sɲˈeɡ̊/ <sniég> [-0.71]
 snɛ̂ːɡŭ		Etymon
 STAGE 1: COMMON SLAVIC
 snɛ̂ːɡŭ > snʲɛ̂ːɡŭ	Palatalization before front vowels
@@ -1015,6 +1294,17 @@ sʲnʲɛ̂ːɡ > sʲnʲɛːɡ	Loss of pitch accent
 sʲnʲɛːɡ > sʲnʲˈɛːɡ	Stress fixed on penultimate syllable
 sʲnʲˈɛːɡ > sʲnʲˈɛɡ	Loss of vowel length on oral vowels
 sʲnʲˈɛɡ		Final form
+
+<Proto-Balto-Slavic "SALT": /sˈaːˀlis/ <sāˀlis>
+	>Kashubian: */sˈalʲis/ - /sˈul/ <sól> [-0.57]
+sˈaːˀlis		Etymon
+STAGE 1: COMMON SLAVIC
+sˈaːˀlis > sˈǎːlis	Glottalization in old acute syllables becomes rising pitch
+sˈǎːlis > sˈǎːlʲis	Palatalization before front vowels
+STAGE 2: LECHITIC
+sˈǎːlʲis > sˈaːlʲis	Loss of pitch accent
+sˈaːlʲis > sˈalʲis	Loss of vowel length on oral vowels
+sˈalʲis		Final form
 
 <Proto-Slavic "SALT": /sôlĭ/ <sȍlь>
 	>Kashubian: */sˈolʲ/ - /sˈul/ <sól> [-0.4]
@@ -1072,6 +1362,18 @@ sʲʧʲẽ̂ːsʲtʲje > sʲʧʲẽːsʲtʲje	Loss of pitch accent
 sʲʧʲẽːsʲtʲje > sʲʧʲˈẽːsʲtʲje	Stress fixed on penultimate syllable
 sʲʧʲˈẽːsʲtʲje		Final form
 
+<Proto-Balto-Slavic "SUN": /sˈau̯ˀlijaːˀ/ <sáuˀlijāˀ>
+	>Kashubian: */sau̯lʲˈija/ - /swˈuɲʦɛ/ <słuńce> [-0.9]
+sˈau̯ˀlijaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+sˈau̯ˀlijaːˀ > sˈaǔ̯lijǎː	Glottalization in old acute syllables becomes rising pitch
+sˈaǔ̯lijǎː > sˈaǔ̯lʲijǎː	Palatalization before front vowels
+STAGE 2: LECHITIC
+sˈaǔ̯lʲijǎː > sˈau̯lʲijaː	Loss of pitch accent
+sˈau̯lʲijaː > sau̯lʲˈijaː	Stress fixed on penultimate syllable
+sau̯lʲˈijaː > sau̯lʲˈija	Loss of vowel length on oral vowels
+sau̯lʲˈija		Final form
+
 <Proto-Slavic "SUN": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>Kashubian: */sˈɛlnʦe/ - /swˈuɲʦɛ/ <słuńce> [-0.71]
 sŭ̂lnĭʦe		Etymon
@@ -1088,6 +1390,17 @@ sˈɛlʲnʲʦʲe > sˈɛlʲnʲʦe	/ʦʲ/ hardens to /ʦ/ [UNCERTAIN]
 sˈɛlʲnʲʦe > sˈɛlnʦe	Regressive palatalization assimilation
 sˈɛlnʦe		Final form
 
+<Proto-Balto-Slavic "DEATH": /mirtˈis/ <mirtís>
+	>Kashubian: */mʲˈirʲtʲis/ - /smjˈɛrʦ/ <smierc> [-0.8]
+mirtˈis		Etymon
+STAGE 1: COMMON SLAVIC
+mirtˈis > mʲirtʲˈis	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲirtʲˈis > mʲirʲtʲˈis	Regressive palatalization assimilation
+STAGE 3: LECHITIC
+mʲirʲtʲˈis > mʲˈirʲtʲis	Stress fixed on penultimate syllable
+mʲˈirʲtʲis		Final form
+
 <Proto-Slavic "DEATH": /sŭmĭrtĭ/ <sъmьrtь>
 	>Kashubian: */sʲmʲˈɛrʲtʲ/ - /smjˈɛrʦ/ <smierc> [-0.5]
 sŭmĭrtĭ		Etymon
@@ -1101,6 +1414,13 @@ STAGE 3: LECHITIC
 sʲmʲĭrʲtʲ > sʲmʲˈĭrʲtʲ	Stress fixed on penultimate syllable
 sʲmʲˈĭrʲtʲ > sʲmʲˈɛrʲtʲ	Strong yers /ĭ, ŭ/ > /ɛ/
 sʲmʲˈɛrʲtʲ		Final form
+
+<Proto-Balto-Slavic "HEART": /kʲˈeːr/ <śḗr>
+	>Kashubian: */kʲˈer/ - /sˈɛrʦɛ/ <serce> [-0.83]
+kʲˈeːr		Etymon
+STAGE 1: LECHITIC
+kʲˈeːr > kʲˈer	Loss of vowel length on oral vowels
+kʲˈer		Final form
 
 <Proto-Slavic "HEART": /sĭ̂rdĭʦe/ <sь̑rdьce>
 	>Kashubian: */sʲˈarʦe/ - /sˈɛrʦɛ/ <serce> [-0.43]
@@ -1148,20 +1468,20 @@ tʲˈeplɨ > tʲˈepli	/ɨ/ merged with /i/
 tʲˈepli		Final form
 
 <Proto-Slavic "HEAVY": /tẽʒĭkŭjĭ/ <tęžьkъjь>
-	>Kashubian: */tʲˈẽʃki/ - /ʧˈaŋʃʧi/ <czãżczi> [-0.62]
+	>Kashubian: */tʲˈẽʒ̊ki/ - /ʧˈaŋʒ̊ʧi/ <czãżczi> [-0.56]
 tẽʒĭkŭjĭ		Etymon
 STAGE 1: COMMON SLAVIC
 tẽʒĭkŭjĭ > tʲẽʒĭkŭjĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
 tʲẽʒĭkŭjĭ > tʲẽʒkŭj	Loss of weak yers /ĭ, ŭ/ > ∅
-tʲẽʒkŭj > tʲẽʃkŭj	Regressive voicing assimilation
-tʲẽʃkŭj > tʲẽʃkɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+tʲẽʒkŭj > tʲẽʒ̊kŭj	Regressive voicing assimilation
+tʲẽʒ̊kŭj > tʲẽʒ̊kɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
 STAGE 3: LECHITIC
-tʲẽʃkɨː > tʲˈẽʃkɨː	Stress fixed on penultimate syllable
-tʲˈẽʃkɨː > tʲˈẽʃkɨ	Loss of vowel length on oral vowels
+tʲẽʒ̊kɨː > tʲˈẽʒ̊kɨː	Stress fixed on penultimate syllable
+tʲˈẽʒ̊kɨː > tʲˈẽʒ̊kɨ	Loss of vowel length on oral vowels
 STAGE 4: KASHUBIAN
-tʲˈẽʃkɨ > tʲˈẽʃki	/ɨ/ merged with /i/
-tʲˈẽʃki		Final form
+tʲˈẽʒ̊kɨ > tʲˈẽʒ̊ki	/ɨ/ merged with /i/
+tʲˈẽʒ̊ki		Final form
 
 <Proto-Slavic "GRASS": /traːvǎ/ <trāvà>
 	>Kashubian: */trˈava/ - /trˈɞva/ <trôwa> [-0.17]
@@ -1172,8 +1492,17 @@ traːva > trˈaːva	Stress fixed on penultimate syllable
 trˈaːva > trˈava	Loss of vowel length on oral vowels
 trˈava		Final form
 
+<Proto-Balto-Slavic "THREE": /trˈijes/ <tríjes>
+	>Kashubian: */trʲˈijos/ - /tʐ̊ˈə/ <trzë> [-0.75]
+trˈijes		Etymon
+STAGE 1: COMMON SLAVIC
+trˈijes > trʲˈijes	Palatalization before front vowels
+STAGE 2: LECHITIC
+trʲˈijes > trʲˈijos	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
+trʲˈijos		Final form
+
 <Proto-Slavic "THREE": /tri/ <tri>
-	>Kashubian: */trʲˈi/ - /tʂˈə/ <trzë> [-0.6]
+	>Kashubian: */trʲˈi/ - /tʐ̊ˈə/ <trzë> [-0.6]
 tri		Etymon
 STAGE 1: COMMON SLAVIC
 tri > trʲi	Palatalization before front vowels
@@ -1265,6 +1594,14 @@ vʲǐdʲɛtʲ > vʲidʲɛtʲ	Loss of pitch accent
 vʲidʲɛtʲ > vʲˈidʲɛtʲ	Stress fixed on penultimate syllable
 vʲˈidʲɛtʲ		Final form
 
+<Proto-Balto-Slavic "WATER": /wandˈoː/ <wandō>
+	>Kashubian: */wˈando/ - /vu̯ˈɛda/ <wòda> [-0.86]
+wandˈoː		Etymon
+STAGE 1: LECHITIC
+wandˈoː > wˈandoː	Stress fixed on penultimate syllable
+wˈandoː > wˈando	Loss of vowel length on oral vowels
+wˈando		Final form
+
 <Proto-Slavic "WATER": /vodǎ/ <vodà>
 	>Kashubian: */vˈoda/ - /vu̯ˈɛda/ <wòda> [-0.43]
 vodǎ		Etymon
@@ -1285,6 +1622,15 @@ STAGE 3: LECHITIC
 vzʲẽtʲ > vzʲˈẽtʲ	Stress fixed on penultimate syllable
 vzʲˈẽtʲ		Final form
 
+<Proto-Balto-Slavic "WOLF": /wilkˈas/ <wilkás>
+	>Kashubian: */wʲˈilkas/ - /vˈɞwk/ <wôłk> [-0.75]
+wilkˈas		Etymon
+STAGE 1: COMMON SLAVIC
+wilkˈas > wʲilkˈas	Palatalization before front vowels
+STAGE 2: LECHITIC
+wʲilkˈas > wʲˈilkas	Stress fixed on penultimate syllable
+wʲˈilkas		Final form
+
 <Proto-Slavic "WOLF": /vĭ̂lkŭ/ <vь̑lkъ>
 	>Kashubian: */vʲˈalk/ - /vˈɞwk/ <wôłk> [-0.5]
 vĭ̂lkŭ		Etymon
@@ -1300,7 +1646,7 @@ vʲˈɛlk > vʲˈalk	Ablaut of vowels before hard (non-palatalized) alveolar con
 vʲˈalk		Final form
 
 <Proto-Slavic "BREAD": /xlɛ̌bŭ/ <xlě̀bъ>
-	>Kashubian: */xlʲˈɛb/ - /xlˈep/ <chléb> [-0.5]
+	>Kashubian: */xlʲˈɛb/ - /xlˈeb̥/ <chléb> [-0.5]
 xlɛ̌bŭ		Etymon
 STAGE 1: COMMON SLAVIC
 xlɛ̌bŭ > xlʲɛ̌bŭ	Palatalization before front vowels
@@ -1330,7 +1676,7 @@ xlˈodnɨ > xlˈodni	/ɨ/ merged with /i/
 xlˈodni		Final form
 
 <Proto-Slavic "SPINE": /xrĭbĭtŭ/ <xrьbьtъ>
-	>Kashubian: */xrʲbʲˈat/ - /xʂˈəpt/ <chrzëbt> [-0.75]
+	>Kashubian: */xrʲbʲˈat/ - /xʐ̊ˈəpt/ <chrzëbt> [-0.75]
 xrĭbĭtŭ		Etymon
 STAGE 1: COMMON SLAVIC
 xrĭbĭtŭ > xrʲĭbʲĭtŭ	Palatalization before front vowels
@@ -1359,6 +1705,15 @@ STAGE 4: KASHUBIAN
 zʲelʲˈonɨ > zʲelʲˈoni	/ɨ/ merged with /i/
 zʲelʲˈoni		Final form
 
+<Proto-Balto-Slavic "EARTH": /ɡʲˈemeː/ <źémē>
+	>Kashubian: */ɡʲˈemʲe/ - /zˈɛmja/ <zemia> [-0.71]
+ɡʲˈemeː		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲˈemeː > ɡʲˈemʲeː	Palatalization before front vowels
+STAGE 2: LECHITIC
+ɡʲˈemʲeː > ɡʲˈemʲe	Loss of vowel length on oral vowels
+ɡʲˈemʲe		Final form
+
 <Proto-Slavic "EARTH": /zemʎǎ/ <zemľà>
 	>Kashubian: */zʲˈemʎa/ - /zˈɛmja/ <zemia> [-0.43]
 zemʎǎ		Etymon
@@ -1368,6 +1723,18 @@ STAGE 2: LECHITIC
 zʲemʎǎ > zʲemʎa	Loss of pitch accent
 zʲemʎa > zʲˈemʎa	Stress fixed on penultimate syllable
 zʲˈemʎa		Final form
+
+<Proto-Balto-Slavic "WOMAN": /ɡˈenaːˀ/ <génāˀ>
+	>Kashubian: */ɡʲˈona/ - /ʒˈɔna/ <żona> [-0.5]
+ɡˈenaːˀ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡˈenaːˀ > ɡˈenǎː	Glottalization in old acute syllables becomes rising pitch
+ɡˈenǎː > ɡʲˈenǎː	Palatalization before front vowels
+STAGE 2: LECHITIC
+ɡʲˈenǎː > ɡʲˈenaː	Loss of pitch accent
+ɡʲˈenaː > ɡʲˈonaː	Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
+ɡʲˈonaː > ɡʲˈona	Loss of vowel length on oral vowels
+ɡʲˈona		Final form
 
 <Proto-Slavic "WOMAN": /ʒenǎ/ <ženà>
 	>Kashubian: */ʒˈona/ - /ʒˈɔna/ <żona> [-0.2]
@@ -1390,8 +1757,37 @@ STAGE 3: LECHITIC
 ʒitʲ > ʒˈitʲ	Stress fixed on penultimate syllable
 ʒˈitʲ		Final form
 
+<Proto-Balto-Slavic "KNOW": /ɡʲinoːˀtei̯/ <źinōˀtei>
+	>Kashubian: */ɡʲinˈotʲei̯/ - /znˈaʦ/ <znac> [-0.82]
+ɡʲinoːˀtei̯		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲinoːˀtei̯ > ɡʲinǒːtei̯	Glottalization in old acute syllables becomes rising pitch
+ɡʲinǒːtei̯ > ɡʲinǒːtʲei̯	Palatalization before front vowels
+STAGE 2: LECHITIC
+ɡʲinǒːtʲei̯ > ɡʲinoːtʲei̯	Loss of pitch accent
+ɡʲinoːtʲei̯ > ɡʲinˈoːtʲei̯	Stress fixed on penultimate syllable
+ɡʲinˈoːtʲei̯ > ɡʲinˈotʲei̯	Loss of vowel length on oral vowels
+ɡʲinˈotʲei̯		Final form
+
+<Proto-Slavic "KNOW": /znǎti/ <znàti>
+	>Kashubian: */znˈatʲ/ - /znˈaʦ/ <znac> [-0.33]
+znǎti		Etymon
+STAGE 1: COMMON SLAVIC
+znǎti > znǎtʲi	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+znǎtʲi > znǎtʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: LECHITIC
+znǎtʲ > znatʲ	Loss of pitch accent
+znatʲ > znˈatʲ	Stress fixed on penultimate syllable
+znˈatʲ		Final form
+
+<Proto-Balto-Slavic "TOOTH": /ɡʲˈambas/ <źámbas>
+	>Kashubian: */ɡʲˈambas/ - /zˈõb̥/ <ząb> [-0.75]
+ɡʲˈambas		Etymon
+ɡʲˈambas		Final form
+
 <Proto-Slavic "TOOTH": /zõ̂bŭ/ <zǫ̑bъ>
-	>Kashubian: */zˈõːb/ - /zˈõp/ <ząb> [-0.33]
+	>Kashubian: */zˈõːb/ - /zˈõb̥/ <ząb> [-0.33]
 zõ̂bŭ		Etymon
 STAGE 1: WEST SLAVIC
 zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ > ∅
@@ -1400,6 +1796,20 @@ zõ̂b > zõb	Loss of pitch accent
 zõb > zˈõb	Stress fixed on penultimate syllable
 zˈõb > zˈõːb	/o/ lengthens to /oː/ before word-final voiced consonants
 zˈõːb		Final form
+
+<Proto-Balto-Slavic "BEAST": /ɡʲweːˀrˈis/ <źwēˀrís>
+	>Kashubian: */ɡʲwrʲˈeis/ - /zvjˈɛʐã/ <zwierzã> [-1.0]
+ɡʲweːˀrˈis		Etymon
+STAGE 1: COMMON SLAVIC
+ɡʲweːˀrˈis > ɡʲwěːrˈis	Glottalization in old acute syllables becomes rising pitch
+ɡʲwěːrˈis > ɡʲwʲěːrʲˈis	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ɡʲwʲěːrʲˈis > ɡʲwrʲěːˈis	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 3: LECHITIC
+ɡʲwrʲěːˈis > ɡʲwrʲeːˈis	Loss of pitch accent
+ɡʲwrʲeːˈis > ɡʲwrʲˈeːis	Stress fixed on penultimate syllable
+ɡʲwrʲˈeːis > ɡʲwrʲˈeis	Loss of vowel length on oral vowels
+ɡʲwrʲˈeis		Final form
 
 <Proto-Slavic "BEAST": /zvɛ̂ːrĭ/ <zvě̑rь>
 	>Kashubian: */zvʲˈɛrʲ/ - /zvjˈɛʐã/ <zwierzã> [-0.5]

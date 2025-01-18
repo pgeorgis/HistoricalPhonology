@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.phonTransforms import devoice_dict, finalDevoicing, shiftStress
+from phonUtils.phonTransforms import finalDevoicing, shiftStress
 from phonUtils.syllables import countMorae
 from histphon.reconstruction import Lect, Region
 from transforms.CommonSlavic import CommonSlavic, NorthSlavic, TransformYers, RegressivePalatalizationAssimilation
@@ -227,8 +227,6 @@ def toCzech(word, **kwargs):
     word.set_stage('Czech')
 
     # Final obstruent devoicing
-    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
-    word.devoice_dict['ɦ'] = 'x'
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     if word.accent == 'ACUTE':
@@ -310,8 +308,6 @@ def toSlovak(word, **kwargs):
     word.set_stage('Slovak')
 
     # Final obstruent devoicing
-    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
-    word.devoice_dict['ɦ'] = 'x'
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
@@ -401,8 +397,6 @@ def toSorbian(word, **kwargs):
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
 
     # Final obstruent devoicing
-    word.devoice_dict = {d:devoice_dict[d] for d in devoice_dict}
-    word.devoice_dict['ɦ'] = 'x'
     word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʣ', 'ʤ', 'ʥ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
     # Chain shift:
@@ -511,7 +505,12 @@ def toPolish(word, **kwargs):
     word.sub('ː', '', description='Loss of vowel length')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'], description='Final obstruent devoicing')
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing',
+    )
 
     # Voicing assimilation
     word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')

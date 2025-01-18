@@ -11,6 +11,7 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+
 class Region:
     def __init__(self, name, macroregion=None):
         self.name = name
@@ -177,6 +178,9 @@ class Reflex:
     def transform(self, func, description='', apply_rules=True, uncertain=False, **kwargs):
         form = self.form
         new_form = func(form, **kwargs)
+        exception = kwargs.get('exception', None)
+        if check_exceptions(form, new_form, exception):
+            return
         self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
     def sub(self,
@@ -196,11 +200,8 @@ class Reflex:
             self.subs[len(self.forms)] = matches, repl
 
         #Cancel the substitution if it matches one of the exceptions, if the exception was not previously present
-        if exception:
-            for exc in exception:
-                if not re.search(exc, form):
-                    if re.search(exc, new_form):
-                        return
+        if check_exceptions(form, new_form, exception):
+            return
 
         #Auto-generate a description if none is provided based on what matched
         if description == '':
@@ -299,10 +300,8 @@ class Reflex:
                 new_form += ''.join(syllables[syl].syl)
 
         #Cancel the substitution if it matches one of the exceptions
-        if exception:
-            for exc in exception:
-                if re.search(exc, new_form):
-                    return
+        if check_exceptions(self.forms[-1], new_form, exception):
+            return
 
         self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
@@ -320,10 +319,8 @@ class Reflex:
             new_form = re.sub(pattern, repl, self.forms[-1])
 
             #Cancel the substitution if it matches one of the exceptions
-            if exception:
-                for exc in exception:
-                    if re.search(exc, new_form):
-                        return
+            if check_exceptions(self.forms[-1], new_form, exception):
+                return     
 
             self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
@@ -566,3 +563,16 @@ class Reflex:
 
     def in_region(self, *regions):
         return any(region in set(regions) for region in self.regions)
+
+
+def check_exceptions(original_form, new_form, exception):
+    """Check if a new form violates/matches one of the exceptions to a substition,
+    if the exception was not previously present in the original form"""
+    if exception is None:
+        return False
+    for exc in exception:
+        matches = re.findall(exc, new_form)
+        for match in matches:
+            if match not in original_form:
+                return True
+    return False

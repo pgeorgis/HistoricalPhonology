@@ -339,6 +339,8 @@ def parse_ancestral_tree(data):
                     elif isinstance(d["descendants"], list):
                         for subtree in d["descendants"]:
                             ancestor_keys[value].update(subtree["descendants"].keys())
+                            if "lect" in subtree:
+                                ancestor_keys[value].add(subtree["name"])
                     _, dtips = parse_ancestral_tree(d["descendants"])
                     ancestor_keys[value].update(dtips.keys())
                 elif isinstance(key, str) and isinstance(value, Lect):

@@ -8,6 +8,7 @@ from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.constants import VOICED_CONSONANTS
 from histphon.reconstruction import Lect, Region
+from transforms.ProtoBaltoSlavic import ProtoSlavic
 
 # Regressive voicing assimilation
 slavic_devoice_dict = {
@@ -257,5 +258,6 @@ NorthSlavic = Region(name = 'North Slavic')
 
 CommonSlavic = Lect(
     name = "Common Slavic",
+    ancestor=ProtoSlavic,
     innovations = [toCommonSlavic]
 )

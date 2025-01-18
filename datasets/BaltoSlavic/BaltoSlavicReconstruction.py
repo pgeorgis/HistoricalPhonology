@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
 from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
 from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
@@ -15,6 +16,7 @@ ancestral_tree = {
     "descendants": [
         {
             "name": "Proto-Slavic",
+            'lect': ProtoSlavic,
             "descendants": {
                 "Czech": Czech,
                 "Slovak": Slovak,

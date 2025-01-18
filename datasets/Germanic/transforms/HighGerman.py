@@ -330,7 +330,7 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
     if not word.in_region('Central Germany'):
         word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
                 r'\1ː',
-                exception=[r'ː([ʦŋ]|.͡)'],
+                exception=[r'(ː([ʦŋ]|.͡))'],
                 syl_type='ALL',
                 use_context=True,
                 description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
@@ -574,7 +574,7 @@ def toYiddish(word, pos='', regions=[], **kwargs):
     word.sub('[̥̊]', '', description='Loss of final obstruent devoicing')
 
     # Development of regressive voicing assimilation
-    word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣzʒɣɦ]v'], description='Regressive voicing assimilation')
+    word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'], description='Regressive voicing assimilation')
 
     # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
     word.multisub(

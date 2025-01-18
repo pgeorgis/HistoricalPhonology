@@ -572,7 +572,11 @@ def check_exceptions(original_form, new_form, exception):
         return False
     for exc in exception:
         matches = re.findall(exc, new_form)
+        if len(matches) > 0 and isinstance(matches[0], tuple):
+            matches = set(match_i for match in matches for match_i in match)
         for match in matches:
             if match not in original_form:
                 return True
+        if len(matches) > 0 and not re.search(exc, original_form):
+            return True
     return False

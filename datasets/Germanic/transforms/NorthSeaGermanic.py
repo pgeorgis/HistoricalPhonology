@@ -310,7 +310,7 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
         word.multisub(
             patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])', r'ɑː(?!w|.̯)'],
             repls=['æ', 'æː'],
-            exception=[rf'æ([{consonants}])\1'],
+            exception=[rf'(æ([{consonants}])\2)'],
             description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
 
     # /ɑ̃ː, ɑːN/ merged with /õː, oːN/
@@ -596,8 +596,8 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # /l/ darkens in syllable coda
     word.multisub(
-        patterns=[rf'([{vowels}].*)l'],
-        repls=[r'\1ɫ'],
+        patterns=[rf'([{vowels}][^lɫ]*)(l+)'],
+        repls=[lambda m: m.group(1) + 'ɫ' * len(m.group(2))],
         syl_type='CLOSED',
         description='/l/ darkens in syllable coda',
         )

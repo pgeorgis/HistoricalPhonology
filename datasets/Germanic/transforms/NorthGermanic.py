@@ -279,8 +279,14 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     # Assimilation or elision of inflectional /ʀ/
     #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
-    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$', r'\1\3\3', description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
-    word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)([lns])[rʀ]̥?$', r'\1\2', exception=[r'([lns])\1$'], description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$',
+             r'\1\3\3',
+             description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)(?<![lns])([lns])[rʀ]̥?$',
+             r'\1\2',
+             exception=[r'([lns])\1$'],
+             description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable'
+    )
 
     # Nasal vowels merge with oral vowels
     word.sub('̃', '', description='Nasal vowels merge with oral vowels')

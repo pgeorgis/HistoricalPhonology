@@ -8,6 +8,8 @@ from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukra
 from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
 from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Croatian, Macedonian, Bulgarian
 
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
+
 ancestral_tree = {
     "name": "Proto-Balto-Slavic",
     "descendants": [
@@ -44,5 +46,7 @@ ancestral_tree = {
 }
 
 if __name__ == "__main__": 
-    test_reconstruction(data_file='data/BaltoSlavicReconstruction.csv', 
-                        ancestral_tree=ancestral_tree)
+    test_reconstruction(
+        data_file=os.path.join(CURRENT_DIR, 'data/BaltoSlavicReconstruction.csv'),
+        outdir=os.path.join(CURRENT_DIR, 'test'),
+        ancestral_tree=ancestral_tree)

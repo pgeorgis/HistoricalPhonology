@@ -106,7 +106,9 @@ class ReconstructionFile:
                                     test_data[(concept, ancestor, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
         return test_data
 
-    def test(self, tips, **kwargs):
+    def test(self, tips, log_outdir=None, **kwargs):
+        if log_outdir is None:
+            log_outdir = os.path.join(os.path.dirname(self.file), 'test')
         for lect_name, lect in tips.items():
             lect_label = re.sub(' ', '', lect_name)
             test_forms(
@@ -114,7 +116,7 @@ class ReconstructionFile:
                 lect,
                 test_data=self.content,
                 ancestors=self.ancestors,
-                log=f'test/{lect_label}.txt',
+                log=os.path.join(log_outdir, f'{lect_label}.txt'),
                 **kwargs
             )
 
@@ -371,7 +373,7 @@ def derive_forms(args, ancestral_tree):
         print('\n')
     exit()
 
-def run_test(args, ancestral_tree):
+def run_test(args, ancestral_tree, outdir=""):
     if args.words is not None:
         derive_forms(args, ancestral_tree)
 
@@ -387,11 +389,12 @@ def run_test(args, ancestral_tree):
                                  trace_incorrect=True,
                                  trace_correct=True,
                                  warn_unused=args.warn_unused,
+                                 log_outdir=outdir,
                                  )
 
     else:
         raise NotImplementedError
 
-def test_reconstruction(data_file, ancestral_tree):
+def test_reconstruction(data_file, ancestral_tree, outdir=""):
     args = parse_args(data_file)
-    run_test(args, ancestral_tree)
+    run_test(args, ancestral_tree, outdir)

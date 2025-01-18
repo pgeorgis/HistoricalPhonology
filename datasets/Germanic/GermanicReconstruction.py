@@ -16,6 +16,7 @@ from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
                                    Luxembourgish, Ripuarian,
                                    OldHighGerman, MiddleHighGerman)
 
+CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 ancestral_tree = {
     "name": "Proto-Germanic",
@@ -128,6 +129,9 @@ ancestral_tree = {
 }
 
 
-if __name__ == "__main__": 
-    test_reconstruction(data_file='data/GermanicReconstruction.csv',
-                        ancestral_tree=ancestral_tree)
+if __name__ == "__main__":
+    test_reconstruction(
+        data_file=os.path.join(CURRENT_DIR, 'data/GermanicReconstruction.csv'),
+        outdir=os.path.join(CURRENT_DIR, 'test'),
+        ancestral_tree=ancestral_tree
+    )

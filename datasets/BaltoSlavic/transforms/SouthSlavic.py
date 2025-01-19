@@ -5,10 +5,18 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, shiftStress
 from histphon.reconstruction import Lect
-from transforms.CommonSlavic import CommonSlavic, TransformYers
+from transforms.CommonSlavic import CommonSlavic, TransformYers, slavic_devoice_dict
 
 def toSouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
+
+    # Try to access accent attribute of word, if not there then set to ""
+    try:
+        word.accent = word.accent
+    except AttributeError:
+        word.accent = ""
+    #word.accent = getattr(word, 'accent', "") # TODO required for Old Church Slavonic starting point
+    word.devoice_dict = getattr(word, 'devoice_dict', slavic_devoice_dict) # TODO required for Old Church Slavonic starting point
 
     # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
@@ -80,6 +88,14 @@ def toSouthSlavic(word, **kwargs):
 
 def toSoutheastSlavic(word, **kwargs):
     word.set_stage('Southeast Slavic')
+
+    # Try to access accent attribute of word, if not there then set to ""
+    try:
+        word.accent = word.accent
+    except AttributeError:
+        word.accent = ""
+    #word.accent = getattr(word, 'accent', "") # TODO required for Old Church Slavonic starting point
+    word.devoice_dict = getattr(word, 'devoice_dict', slavic_devoice_dict) # TODO required for Old Church Slavonic starting point
 
     # Pitch accent shifts to second syllable in circumflex/short accented words ending in /e, o/ (neuter words?)
     if word.accent in ('CIRCUMFLEX', 'SHORT') and re.search('[eo]$', word.form): # long falling pitch
@@ -530,14 +546,20 @@ Serbian = Lect(
     innovations = [toSouthwestSlavic, toShtokavian, toSerbian]
 )
 
+OldChurchSlavonic = Lect(
+    name = 'Old Church Slavonic',
+    ancestor = ProtoSouthSlavic,
+    innovations = [toSoutheastSlavic]
+)
+
 Bulgarian = Lect(
     name = 'Bulgarian',
-    ancestor = ProtoSouthSlavic,
-    innovations = [toSoutheastSlavic, toBulgarian]
+    ancestor = OldChurchSlavonic,
+    innovations = [toBulgarian]
 )
 
 Macedonian = Lect(
     name = 'Macedonian',
-    ancestor = ProtoSouthSlavic,
-    innovations = [toSoutheastSlavic, toMacedonian]
+    ancestor = OldChurchSlavonic,
+    innovations = [toMacedonian]
 )

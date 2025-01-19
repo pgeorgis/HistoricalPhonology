@@ -27,7 +27,11 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Liquid diphthongs' shift glottalization to vocalic component: /VLˀ/ > /VˀL/
     word.sub(r'([lrmn]́?)ˀ', r'ˀ\1', description="'Sonorant diphthongs' shift glottalization to vocalic component")
-    
+
+    # Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables
+    word.sub(rf'([{vowels}])́([ː̃]*)([^ˀ{vowels}]*[{vowels}])(?=ː?̃?ˀ)', r'\1\2\3́',
+             description="Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables")    
+
     # Word-final syllables with the Balto-Slavic acute shortened
     word.sub(rf'(([{vowels}]̃?)ː?)ˀ$', r'\2ˀ', description='Word-final syllables with Balto-Slavic acute shortened')
 
@@ -39,7 +43,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
 
     # Velar spirantization before front vowels: /k/ > /ʦ/, /g/ > /ʣ/
     word.multisub(
-        patterns=['k(?=ˈ?[ieɛj])', 'g(?=ˈ?[ieɛj])'],
+        patterns=['k(?=ˈ?[ieɛj])', 'ɡ(?=ˈ?[ieɛj])'],
         repls=['ʦ', 'ʣ'],
         description='Velar palatalization before front vowels: /k/ > /ʦ/, /g/ > /ʣ/'
     )

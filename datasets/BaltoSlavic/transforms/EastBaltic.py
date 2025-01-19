@@ -44,8 +44,13 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # Pitch accents neutralize to stress accent
     word.sub(rf'([{vowels}])[̀́̌̂]', r'ˈ\1', description='Pitch accents neutralize to stress accent')
     
-    # /zʲ/ > /ʒ/
-    word.sub('zʲ', 'ʒ', uncertain=True)
+    # /zʲ, sʲ/ > /ʒ, ʃ/
+    word.multisub(
+        patterns=['zʲ', 'sʲ'],
+        repls=['ʒ', 'ʃ'],
+        description='/zʲ, sʲ/ > /ʒ, ʃ/',
+        uncertain=True
+    )
     
     # /n/ > /ŋ/ before velars
     word.sub('n(?=ʲ?[kɡxɣ])', 'ŋ', description='/n/ > /ŋ/ before velars')

@@ -3,12 +3,11 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.segment import segment_ipa
 from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.constants import VOICED_CONSONANTS
 from histphon.reconstruction import Lect, Region
-from transforms.ProtoBaltoSlavic import ProtoSlavic
+from transforms.ProtoBaltoSlavic import ProtoSlavic, HavliksLaw
 
 # Regressive voicing assimilation
 slavic_devoice_dict = {
@@ -41,28 +40,6 @@ def SlavicRegressiveVoicingAssimilation(form, **kwargs):
         voicing_dict=slavic_voicing_dict,
         **kwargs
     )
-
-def HavliksLaw(word):
-    """Havlík's law describes the pattern in which weak and strong yers occur. 
-    Counting from the last yer in a word, the final yer is weak, 
-    the previous yer is strong, the previous yer is weak, etc., 
-    until a full vowel is reached, and then the pattern is started 
-    again with alternating weak then strong yers."""
-
-    segments = segment_ipa(word)
-    yers_i = {i:None for i, seg in enumerate(segments) if re.search('̆', seg)} # short diacritic, only found with yers
-    yer_type = ['WEAK', 'STRONG']
-    for i in range(len(segments)-1, -1, -1):
-        seg = segments[i]
-        if i in yers_i:
-            yers_i[i] = yer_type[0]
-            yer_type.reverse()
-        elif re.search('[aeɛiɨoɔu]', seg):
-            yer_type = ['WEAK', 'STRONG']
-    weak = [i for i in yers_i if yers_i[i] == 'WEAK']
-    strong = [i for i in yers_i if yers_i[i] == 'STRONG']
-
-    return segments, weak, strong
 
 def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_back=None, type='ALL', remove_accent=False, exc=None, exc_repl=None):
     original = form[:]

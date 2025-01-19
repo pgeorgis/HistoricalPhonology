@@ -38,6 +38,9 @@ def toEastBaltic(word, pos='', regions=[], **kwargs):
 def toLithuanian(word, pos='', regions=[], **kwargs):
     word.set_stage("Lithuanian")
 
+    # /tl/ > /kl/
+    word.sub('tl', 'kl', description='/tl/ > /kl/')
+
     # Accented /ai̯/ > /iə̯/ (intermediate stages?)
     word.sub(r'ái̯', r'íə̯', description='/ai̯/ > /iə̯/', uncertain=True)
     

@@ -44,8 +44,8 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # Accented /ai̯/ > /iə̯/ (intermediate stages?)
     word.sub(r'ái̯', r'íə̯', description='/ai̯/ > /iə̯/', uncertain=True)
     
-    # Pitch accents neutralize to stress accent
-    word.sub(rf'([{vowels}])[̀́̌̂]', r'ˈ\1', description='Pitch accents neutralize to stress accent')
+    # # Pitch accents neutralize to stress accent
+    # word.sub(rf'([{vowels}])[̀́̌̂]', r'ˈ\1', description='Pitch accents neutralize to stress accent')
     
     # /zʲ, sʲ/ > /ʒ, ʃ/
     word.multisub(

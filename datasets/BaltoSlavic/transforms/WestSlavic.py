@@ -388,6 +388,9 @@ def toSorbian(word, **kwargs):
 
     # Pitch accent becomes stress accent
     word.sub(r'(.)([̃̆])?[́̀̂̌](̃)?', r'ˈ\1\2\3', description='Pitch accent becomes stress accent')
+    
+    # Stress fixed on first syllable
+    word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     # Vowel denasalization
     word.sub('[eɛ]̃', 'ɛ', description='Vowel denasalization: /ẽ/ > /æ/')

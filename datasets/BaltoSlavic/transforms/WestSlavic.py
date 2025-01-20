@@ -481,6 +481,8 @@ def toLechitic(word, **kwargs):
     # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
     word.sub(r'o(̃)?(?=[bdɡvzʒʐɣɦlɫʎr]+$)', r'o\1ː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
+    word.sub('l(?!ʲ)', 'ɫ', description='/l/ > /ɫ/')
+
     return word
 
 def toPolish(word, **kwargs):
@@ -521,8 +523,7 @@ def toPolish(word, **kwargs):
 
     word.set_stage('Modern Polish')
 
-    # /l/ > /ɫ/ > /w/
-    word.sub('l(?!ʲ)', 'ɫ', description='/l/ > /ɫ/')
+    # /ɫ/ > /w/
     word.sub('ɫ', 'w', description='/ɫ/ > /w/')
 
     # Velar plosives become palatalized before /i~ɨ/, causes /ɨ/ > /i/ (shared with RU+BE)
@@ -593,6 +594,38 @@ def toKashubian(word, **kwargs):
 
     # /ɨ/ merged with /i/
     word.sub('ɨ', 'i', description='/ɨ/ merged with /i/')
+
+    # Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length')
+
+    # /tʲ, rʲ, nʲ/ > /ʦ, ʐ, ɲ/
+    word.multisub(
+        patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'nʲj?'],
+        repls=['ʐ', 'ʦ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, rʲ, nʲ/ > /ʦ, ʐ, ɲ/'
+    )
+    
+    # Loss of palatalization /lʲ, zʲ/ > /l, z/
+    word.multisub(
+        patterns=['lʲ', 'zʲ'],
+        repls=['l', 'z'],
+        description='Loss of palatalization /lʲ, zʲ/ > /l, z/'
+    )
+
+    # Final obstruent devoicing
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ', 'ʐ', 'ɦ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing',
+    )
+
+    # /ɫ/ > /w/
+    word.sub('ɫ', 'w', description='/ɫ/ > /w/')
+
+    # /e, o/ > /ɛ, ɔ/
+    word.sub('e', 'ɛ', description='/e/ > /ɛ/')
+    word.sub('o(?!̃)', 'ɔ', description='/o/ > /ɔ/')
 
     return word
 

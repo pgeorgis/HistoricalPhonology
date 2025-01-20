@@ -73,6 +73,9 @@ def toProtoSlavic(word, regions=[], **kwargs):
     # Long /aː/ shortened
     word.sub(r'a(́)?ː', r'a\1', description='Long /aː/ shortened')
     
+    # Long /oː/ > /a/
+    word.sub(r'o(́)?ː', r'a\1', description='Long /oː/ > /a/')
+    
     # Long /uː/ unrounded to *y /ɨ/
     word.sub(r'u(́)?ː', r'ɨ\1', description='Long /uː/ unrounded to *y /ɨ/')
 

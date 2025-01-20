@@ -1,10 +1,10 @@
-Lower Sorbian: 23.1% [40/173]
-Average 6.8 innovations
-Average similarity of predicted forms to etyma: 70.0%
+Lower Sorbian: 24.8% [51/206]
+Average 6.7 innovations
+Average similarity of predicted forms to etyma: 70.23%
 
-Lower Sorbian phones: 37 consonants, 16 vowels
-Consonants: b, bʲ, b̥, d, d̥, f, j, k, kʲ, l, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, t͡ʂ, v, vʲ, w, x, z, ɕ, ɡ, ɡʲ, ɡ̊, ɲ, ʂ, ʐ, ʐ̊, ʑ, ʦ, ʨ
-Vowels: a, e, i, u, ɔ, ɛ, ɨ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ, ˈɨ, ˈɪ
+Lower Sorbian phones: 39 consonants, 15 vowels
+Consonants: b, bʲ, b̥, d, d̥, f, j, k, kʲ, l, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, t͡ʂ, v, vʲ, w, x, z, ɕ, ɡ, ɡʲ, ɡ̊, ɲ, ʂ, ʐ, ʐ̊, ʑ, ʒ, ʦ, ʨ, β
+Vowels: a, e, i, u, ɔ, ɛ, ɨ, ˈa, ˈe, ˈi, ˈu, ˈɔ, ˈɛ, ˈɨ, ˈɪ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Lower Sorbian: */jˈɛns/ - /jˈaden/ <jaden> [-0.67]
@@ -40,6 +40,36 @@ STAGE 4: LOWER SORBIAN
 jˈeʥin > jˈeʑin	/ʨ, ʥ/ merged with /ɕ, ʑ/
 jˈeʑin		Final form
 
+<Proto-Balto-Slavic "SNAKE": /áŋɡis/ <ángis>
+	>Lower Sorbian: */ˈuʒ̊/ - /vˈuʐ̊/ <wuž> [-0.4]
+áŋɡis		Etymon
+STAGE 1: PROTO-SLAVIC
+áŋɡis > óŋɡis	Short /a/ > /o/
+óŋɡis > ôŋɡis	Non-acuted accented syllables acquire falling pitch
+ôŋɡis > ôŋɟis	Velar palatalization before front vowels: /k/ > /c/, /g/ > /ɟ/
+ôŋɟis > ôŋʒis	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
+ôŋʒis > õ̂ʒis	Vowels nasalized before NC syllable coda
+õ̂ʒis > õ̂ʒi	Loss of nominal/adjectival /-s/ suffix
+õ̂ʒi > õ̂ʒĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: WEST SLAVIC
+õ̂ʒĭ > õ̂ʒ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+õ̂ʒ > ˈõʒ	Pitch accent becomes stress accent
+ˈõʒ > ˈuʒ	Vowel denasalization: /õ/ > /u/
+ˈuʒ > ˈuʒ̊	Final obstruent devoicing
+ˈuʒ̊		Final form
+
+<Proto-Slavic "SNAKE": /õ̌ːʒĭ/ <ǫ̃žь>
+	>Lower Sorbian: */ˈuʒ̊/ - /vˈuʐ̊/ <wuž> [-0.4]
+õ̌ːʒĭ		Etymon
+STAGE 1: WEST SLAVIC
+õ̌ːʒĭ > õ̌ːʒ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SORBIAN
+õ̌ːʒ > ˈõːʒ	Pitch accent becomes stress accent
+ˈõːʒ > ˈuʒ	Vowel denasalization: /õ/ > /u/
+ˈuʒ > ˈuʒ̊	Final obstruent devoicing
+ˈuʒ̊		Final form
+
 <Proto-Balto-Slavic "NUT": /arái̯ˀsas/ <aráiˀsas>
 	>Lower Sorbian: */ˈɔrʲɛs/ - /vˈɛrʲɛx/ <wórjech> [-0.43]
 arái̯ˀsas		Etymon
@@ -74,6 +104,39 @@ orʲɛ̌x > orʲˈɛx	Pitch accent becomes stress accent
 orʲˈɛx > ˈorʲɛx	Stress fixed on first syllable
 ˈorʲɛx > ˈɔrʲɛx	Short /o/ > /ɔ/
 ˈɔrʲɛx		Final form
+
+<Proto-Balto-Slavic "EAGLE": /arélis/ <arélis>
+	>Lower Sorbian: */ˈɔrʲel/ - /jˈɛrʲɛw/ <jerjeł> [-0.57]
+arélis		Etymon
+STAGE 1: PROTO-SLAVIC
+arélis > orélis	Short /a/ > /o/
+orélis > orêlis	Non-acuted accented syllables acquire falling pitch
+orêlis > orêli	Loss of nominal/adjectival /-s/ suffix
+orêli > orêlĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+orêlĭ > orʲêlʲĭ	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+orʲêlʲĭ > orʲêlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+orʲêlʲ > orʲˈelʲ	Pitch accent becomes stress accent
+orʲˈelʲ > ˈorʲelʲ	Stress fixed on first syllable
+ˈorʲelʲ > ˈɔrʲelʲ	Short /o/ > /ɔ/
+ˈɔrʲelʲ > ˈɔrʲel	Palatalized /lʲ/ > /l/
+ˈɔrʲel		Final form
+
+<Proto-Slavic "EAGLE": /orĭ̌lŭ/ <orь̀lъ>
+	>Lower Sorbian: */ˈɔrʲĭw/ - /jˈɛrʲɛw/ <jerjeł> [-0.57]
+orĭ̌lŭ		Etymon
+STAGE 1: COMMON SLAVIC
+orĭ̌lŭ > orʲĭ̌lŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+orʲĭ̌lŭ > orʲĭ̌l	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+orʲĭ̌l > orʲˈĭl	Pitch accent becomes stress accent
+orʲˈĭl > ˈorʲĭl	Stress fixed on first syllable
+ˈorʲĭl > ˈɔrʲĭl	Short /o/ > /ɔ/
+ˈɔrʲĭl > ˈɔrʲĭw	Non-palatalized /l/ > /ɫ/ > /w/
+ˈɔrʲĭw		Final form
 
 <Proto-Balto-Slavic "EIGHT": /asʲtóː/ <aśtṓ>
 	>Lower Sorbian: */ˈɔsto/ - /vˈɛsɨm/ <wósym> [-0.67]
@@ -282,6 +345,48 @@ STAGE 1: SORBIAN
 ɡˈora > ɡˈɔra	Short /o/ > /ɔ/
 ɡˈɔra		Final form
 
+<Proto-Slavic "CITY": /ɡôːrdŭ/ <gôrdъ>
+	>Lower Sorbian: */ɡrˈod̥/ - /ɡrˈɔd̥/ <grod> [-0.17]
+ɡôːrdŭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡôːrdŭ > ɡrôːdŭ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+ɡrôːdŭ > ɡrôːd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SORBIAN
+ɡrôːd > ɡrˈoːd	Pitch accent becomes stress accent
+ɡrˈoːd > ɡrˈoːd̥	Final obstruent devoicing
+ɡrˈoːd̥ > ɡrˈod̥	Loss of vowel length distinctions
+ɡrˈod̥		Final form
+
+<Proto-Balto-Slavic "IRON": /ɡeleːzʲ/ <gelēź->
+	>Lower Sorbian: */ʒˈelɛz̥/ - /zˈɛlɛzɔ/ <zelezo> [-0.43]
+ɡeleːzʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡeleːzʲ > ɡelɛːzʲ	Long /eː/ lowered to /ɛː/
+ɡelɛːzʲ > ɟelɛːzʲ	Velar palatalization before front vowels: /k/ > /c/, /g/ > /ɟ/
+ɟelɛːzʲ > ʒelɛːzʲ	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
+ʒelɛːzʲ > ʒelɛːz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: COMMON SLAVIC
+ʒelɛːz > ʒelʲɛːz	Palatalization before front vowels
+STAGE 3: SORBIAN
+ʒelʲɛːz > ʒˈelʲɛːz	Stress fixed on first syllable
+ʒˈelʲɛːz > ʒˈelʲɛːz̥	Final obstruent devoicing
+ʒˈelʲɛːz̥ > ʒˈelɛːz̥	Palatalized /lʲ/ > /l/
+ʒˈelɛːz̥ > ʒˈelɛz̥	Loss of vowel length distinctions
+ʒˈelɛz̥		Final form
+
+<Proto-Slavic "IRON": /ʒelɛ̌ːzo/ <želě̀zo>
+	>Lower Sorbian: */ʒˈelɛzɔ/ - /zˈɛlɛzɔ/ <zelezo> [-0.29]
+ʒelɛ̌ːzo		Etymon
+STAGE 1: COMMON SLAVIC
+ʒelɛ̌ːzo > ʒelʲɛ̌ːzo	Palatalization before front vowels
+STAGE 2: SORBIAN
+ʒelʲɛ̌ːzo > ʒelʲˈɛːzo	Pitch accent becomes stress accent
+ʒelʲˈɛːzo > ʒˈelʲɛːzo	Stress fixed on first syllable
+ʒˈelʲɛːzo > ʒˈelʲɛːzɔ	Short /o/ > /ɔ/
+ʒˈelʲɛːzɔ > ʒˈelɛːzɔ	Palatalized /lʲ/ > /l/
+ʒˈelɛːzɔ > ʒˈelɛzɔ	Loss of vowel length distinctions
+ʒˈelɛzɔ		Final form
+
 <Proto-Balto-Slavic "WOMAN": /ɡénaːˀ/ <génāˀ>
 	>Lower Sorbian: */ʒˈena/ - /ʐˈɔna/ <žona> [-0.4]
 ɡénaːˀ		Etymon
@@ -305,6 +410,30 @@ STAGE 1: SORBIAN
 ʒenǎ > ʒenˈa	Pitch accent becomes stress accent
 ʒenˈa > ʒˈena	Stress fixed on first syllable
 ʒˈena		Final form
+
+<Proto-Balto-Slavic "IN": /in/ <in>
+	>Lower Sorbian: */jʲˈɛn/ - /v/ <w> [-1.0]
+in		Etymon
+STAGE 1: PROTO-SLAVIC
+in > ĭn	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+ĭn > jĭn	Addition of /j/ before word-initial front vowels
+STAGE 3: WEST SLAVIC
+jĭn > jĭɛn	Fleeting vowel epenthesis to resolve illegal clusters
+jĭɛn > jĭʲɛn	Palatalization before front vowels
+jĭʲɛn > jʲɛn	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+jʲɛn > jʲˈɛn	Stress fixed on first syllable
+jʲˈɛn		Final form
+
+<Proto-Slavic "IN": /vŭ/ <vъ>
+	>Lower Sorbian: */f/ - /v/ <w> [-1.0]
+vŭ		Etymon
+STAGE 1: WEST SLAVIC
+vŭ > v	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SORBIAN
+v > f	Final obstruent devoicing
+f		Final form
 
 <Proto-Balto-Slavic "FOUR": /ketúːres/ <ketū́res>
 	>Lower Sorbian: */ʦʲˈetɨrʲes/ - /stˈɨrʲi/ <styri> [-0.6]
@@ -392,6 +521,37 @@ lʲˈɛto > lʲˈɛtɔ	Short /o/ > /ɔ/
 lʲˈɛtɔ > lˈɛtɔ	Palatalized /lʲ/ > /l/
 lˈɛtɔ		Final form
 
+<Proto-Balto-Slavic "ICE": /ledús/ <ledús>
+	>Lower Sorbian: */lˈed̥/ - /lˈɔd̥/ <lod> [-0.2]
+ledús		Etymon
+STAGE 1: PROTO-SLAVIC
+ledús > ledûs	Non-acuted accented syllables acquire falling pitch
+ledûs > ledû	Loss of nominal/adjectival /-s/ suffix
+ledû > ledŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ledŭ̂ > lêdŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+lʲêd > lʲˈed	Pitch accent becomes stress accent
+lʲˈed > lʲˈed̥	Final obstruent devoicing
+lʲˈed̥ > lˈed̥	Palatalized /lʲ/ > /l/
+lˈed̥		Final form
+
+<Proto-Slavic "ICE": /lêdŭ/ <lȅdъ>
+	>Lower Sorbian: */lˈed̥/ - /lˈɔd̥/ <lod> [-0.2]
+lêdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+lêdŭ > lʲêdŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+lʲêd > lʲˈed	Pitch accent becomes stress accent
+lʲˈed > lʲˈed̥	Final obstruent devoicing
+lʲˈed̥ > lˈed̥	Palatalized /lʲ/ > /l/
+lˈed̥		Final form
+
 <Proto-Balto-Slavic "HUSBAND": /maŋɡjás/ <mangjás>
 	>Lower Sorbian: */mˈuʒ̊/ - /mˈuʐ̊/ <muž> [-0.2]
 maŋɡjás		Etymon
@@ -423,6 +583,54 @@ mõ̂ːʒ > mˈõːʒ	Pitch accent becomes stress accent
 mˈõːʒ > mˈuʒ	Vowel denasalization: /õ/ > /u/
 mˈuʒ > mˈuʒ̊	Final obstruent devoicing
 mˈuʒ̊		Final form
+
+<Proto-Balto-Slavic "BRAIN": /masɡás/ <masgás>
+	>Lower Sorbian: */mˈɔz̥ɡ̊/ - /mˈɛrzɡʲi/ <mórzgi> [-0.62]
+masɡás		Etymon
+STAGE 1: PROTO-SLAVIC
+masɡás > mosɡós	Short /a/ > /o/
+mosɡós > mosɡôs	Non-acuted accented syllables acquire falling pitch
+mosɡôs > mosɡûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+mosɡûs > mosɡû	Loss of nominal/adjectival /-s/ suffix
+mosɡû > mosɡŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+mosɡŭ̂ > môsɡŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: COMMON SLAVIC
+môsɡŭ > môzɡŭ	Regressive voicing assimilation
+STAGE 3: WEST SLAVIC
+môzɡŭ > môzɡ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+môzɡ > mˈozɡ	Pitch accent becomes stress accent
+mˈozɡ > mˈɔzɡ	Short /o/ > /ɔ/
+mˈɔzɡ > mˈɔzɡ̊	Final obstruent devoicing
+mˈɔzɡ̊ > mˈɔz̥ɡ̊	Regressive voicing assimilation
+mˈɔz̥ɡ̊		Final form
+
+<Proto-Balto-Slavic "HONEY": /médu/ <médu>
+	>Lower Sorbian: */mʲˈed̥/ - /mʲɔd̥/ <mjod> [-0.33]
+médu		Etymon
+STAGE 1: PROTO-SLAVIC
+médu > mêdu	Non-acuted accented syllables acquire falling pitch
+mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+mêdŭ > mʲêdŭ	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+mʲêdŭ > mʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+mʲêd > mʲˈed	Pitch accent becomes stress accent
+mʲˈed > mʲˈed̥	Final obstruent devoicing
+mʲˈed̥		Final form
+
+<Proto-Slavic "HONEY": /mêdŭ/ <mȅdъ>
+	>Lower Sorbian: */mʲˈed̥/ - /mʲɔd̥/ <mjod> [-0.33]
+mêdŭ		Etymon
+STAGE 1: COMMON SLAVIC
+mêdŭ > mʲêdŭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+mʲêdŭ > mʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+mʲêd > mʲˈed	Pitch accent becomes stress accent
+mʲˈed > mʲˈed̥	Final obstruent devoicing
+mʲˈed̥		Final form
 
 <Proto-Balto-Slavic "MEAT": /méːns/ <mḗns>
 	>Lower Sorbian: */mʲˈɛn/ - /mʲˈɪsɔ/ <měso> [-0.5]
@@ -855,6 +1063,49 @@ STAGE 3: SORBIAN
 ʃˈeːst > ʃˈest	Loss of vowel length distinctions
 ʃˈest		Final form
 
+<Proto-Balto-Slavic "HUNDRED": /sʲímta/ <śímta>
+	>Lower Sorbian: */ɕˈɛtɔ/ - /stˈɔ/ <sto> [-0.8]
+sʲímta		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲímta > sʲímto	Short /a/ > /o/
+sʲímto > sʲîmto	Non-acuted accented syllables acquire falling pitch
+sʲîmto > sʲĩ̂to	Vowels nasalized before NC syllable coda
+sʲĩ̂to > sʲẽ̂to	/ĩ/ > /ẽ/
+sʲẽ̂to > sẽ̂to	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: COMMON SLAVIC
+sẽ̂to > sʲẽ̂to	Palatalization before front vowels
+STAGE 3: SORBIAN
+sʲẽ̂to > sʲˈẽto	Pitch accent becomes stress accent
+sʲˈẽto > sʲˈɛto	Vowel denasalization: /ẽ/ > /æ/
+sʲˈɛto > sʲˈɛtɔ	Short /o/ > /ɔ/
+sʲˈɛtɔ > ɕˈɛtɔ	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+ɕˈɛtɔ		Final form
+
+<Proto-Balto-Slavic "GLORY": /sʲlóːˀwaːˀ/ <ślṓˀwāˀ>
+	>Lower Sorbian: */swˈova/ - /swˈaβa/ <sława> [-0.33]
+sʲlóːˀwaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲlóːˀwaːˀ > sʲlóːˀwaˀ	Long /aː/ shortened
+sʲlóːˀwaˀ > sʲlóːˀwa	Acute lost in unaccented syllables
+sʲlóːˀwa > sʲloːˀwa	Acute glottalization replaces pitch accent on acute syllables
+sʲloːˀwa > sloːˀwa	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+sloːˀwa > sloːˀva	/w/ > /v/
+STAGE 2: COMMON SLAVIC
+sloːˀva > slǒːva	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: SORBIAN
+slǒːva > slˈoːva	Pitch accent becomes stress accent
+slˈoːva > swˈoːva	Non-palatalized /l/ > /ɫ/ > /w/
+swˈoːva > swˈova	Loss of vowel length distinctions
+swˈova		Final form
+
+<Proto-Slavic "GLORY": /slǎva/ <slàva>
+	>Lower Sorbian: */swˈava/ - /swˈaβa/ <sława> [-0.17]
+slǎva		Etymon
+STAGE 1: SORBIAN
+slǎva > slˈava	Pitch accent becomes stress accent
+slˈava > swˈava	Non-palatalized /l/ > /ɫ/ > /w/
+swˈava		Final form
+
 <Proto-Balto-Slavic "SNOW": /snái̯ɡas/ <snáigas>
 	>Lower Sorbian: */ɕɲˈɛɡ̊/ - /snʲˈɪɡ̊/ <sněg> [-0.57]
 snái̯ɡas		Etymon
@@ -895,6 +1146,18 @@ snʲˈɛːɡ̊ > sʲnʲˈɛːɡ̊	Regressive palatalization assimilation
 sʲnʲˈɛːɡ̊ > ɕɲˈɛːɡ̊	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
 ɕɲˈɛːɡ̊ > ɕɲˈɛɡ̊	Loss of vowel length distinctions
 ɕɲˈɛɡ̊		Final form
+
+<Proto-Balto-Slavic "TABLE": /stála/ <stála>
+	>Lower Sorbian: */stˈɔwɔ/ - /stˈɔw/ <stoł> [-0.17]
+stála		Etymon
+STAGE 1: PROTO-SLAVIC
+stála > stólo	Short /a/ > /o/
+stólo > stôlo	Non-acuted accented syllables acquire falling pitch
+STAGE 2: SORBIAN
+stôlo > stˈolo	Pitch accent becomes stress accent
+stˈolo > stˈɔlɔ	Short /o/ > /ɔ/
+stˈɔlɔ > stˈɔwɔ	Non-palatalized /l/ > /ɫ/ > /w/
+stˈɔwɔ		Final form
 
 <Proto-Balto-Slavic "THREE": /tríjes/ <tríjes>
 	>Lower Sorbian: */trʲjˈes/ - /tɕˈi/ <tśi> [-0.71]
@@ -949,6 +1212,27 @@ STAGE 2: SORBIAN
 ǒɡɛɲ > ˈoɡɛɲ	Pitch accent becomes stress accent
 ˈoɡɛɲ > ˈɔɡɛɲ	Short /o/ > /ɔ/
 ˈɔɡɛɲ		Final form
+
+<Proto-Balto-Slavic "OTTER": /úːˀdraːˀ/ <ū́ˀdrāˀ>
+	>Lower Sorbian: */ˈɨdra/ - /vˈudra/ <wudra> [-0.33]
+úːˀdraːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+úːˀdraːˀ > úːˀdraˀ	Long /aː/ shortened
+úːˀdraˀ > ɨ́ˀdraˀ	Long /uː/ unrounded to *y /ɨ/
+ɨ́ˀdraˀ > ɨ́ˀdra	Acute lost in unaccented syllables
+ɨ́ˀdra > ɨˀdra	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+ɨˀdra > ɨ̌dra	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: SORBIAN
+ɨ̌dra > ˈɨdra	Pitch accent becomes stress accent
+ˈɨdra		Final form
+
+<Proto-Slavic "OTTER": /vɨ̌dra/ <vỳdra>
+	>Lower Sorbian: */vˈɨdra/ - /vˈudra/ <wudra> [-0.17]
+vɨ̌dra		Etymon
+STAGE 1: SORBIAN
+vɨ̌dra > vˈɨdra	Pitch accent becomes stress accent
+vˈɨdra		Final form
 
 <Proto-Balto-Slavic "WATER": /wandoː/ <wandō>
 	>Lower Sorbian: */ˈudo/ - /vˈɛda/ <wóda> [-0.6]
@@ -1032,6 +1316,33 @@ STAGE 3: SORBIAN
 vʲĭ̂lk > vʲˈĭlk	Pitch accent becomes stress accent
 vʲˈĭlk > vʲˈĭwk	Non-palatalized /l/ > /ɫ/ > /w/
 vʲˈĭwk		Final form
+
+<Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
+	>Lower Sorbian: */ʑˈei̯ma/ - /zˈɨma/ <zyma> [-0.57]
+zʲei̯máːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+zʲei̯máːˀ > zʲei̯máˀ	Long /aː/ shortened
+zʲei̯máˀ > zʲei̯maˀ	Acute glottalization replaces pitch accent on acute syllables
+zʲei̯maˀ > zei̯maˀ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: COMMON SLAVIC
+zei̯maˀ > zei̯mǎ	Glottalization in old acute syllables becomes rising pitch
+zei̯mǎ > zʲei̯mǎ	Palatalization before front vowels
+STAGE 3: SORBIAN
+zʲei̯mǎ > zʲei̯mˈa	Pitch accent becomes stress accent
+zʲei̯mˈa > zʲˈei̯ma	Stress fixed on first syllable
+zʲˈei̯ma > ʑˈei̯ma	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+ʑˈei̯ma		Final form
+
+<Proto-Slavic "WINTER": /zimǎ/ <zimà>
+	>Lower Sorbian: */ʑˈima/ - /zˈɨma/ <zyma> [-0.4]
+zimǎ		Etymon
+STAGE 1: COMMON SLAVIC
+zimǎ > zʲimǎ	Palatalization before front vowels
+STAGE 2: SORBIAN
+zʲimǎ > zʲimˈa	Pitch accent becomes stress accent
+zʲimˈa > zʲˈima	Stress fixed on first syllable
+zʲˈima > ʑˈima	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+ʑˈima		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Lower Sorbian: */ʑˈemʲɛ/ - /zˈemʲa/ <zemja> [-0.33]
@@ -1321,18 +1632,6 @@ STAGE 3: LOWER SORBIAN
 ɡˈɔʥina > ɡˈɔʑina	/ʨ, ʥ/ merged with /ɕ, ʑ/
 ɡˈɔʑina		Final form
 
-<Proto-Slavic "CITY": /ɡôːrdŭ/ <gôrdъ>
-	>Lower Sorbian: */ɡrˈod̥/ - /ɡrˈɔd̥/ <grod> [-0.17]
-ɡôːrdŭ		Etymon
-STAGE 1: WEST SLAVIC
-ɡôːrdŭ > ɡrôːdŭ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
-ɡrôːdŭ > ɡrôːd	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 2: SORBIAN
-ɡrôːd > ɡrˈoːd	Pitch accent becomes stress accent
-ɡrˈoːd > ɡrˈoːd̥	Final obstruent devoicing
-ɡrˈoːd̥ > ɡrˈod̥	Loss of vowel length distinctions
-ɡrˈod̥		Final form
-
 <Proto-Slavic "NAME": /jĭ̂mẽ/ <jь̏mę>
 	>Lower Sorbian: */jmʲˈɛ/ - /mʲˈɪ/ <mě> [-0.4]
 jĭ̂mẽ		Etymon
@@ -1436,19 +1735,6 @@ STAGE 1: SORBIAN
 krɨ̂ː > krˈɨː	Pitch accent becomes stress accent
 krˈɨː > krˈɨ	Loss of vowel length distinctions
 krˈɨ		Final form
-
-<Proto-Slavic "ICE": /lêdŭ/ <lȅdъ>
-	>Lower Sorbian: */lˈed̥/ - /lˈɔd̥/ <lod> [-0.2]
-lêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-lêdŭ > lʲêdŭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: SORBIAN
-lʲêd > lʲˈed	Pitch accent becomes stress accent
-lʲˈed > lʲˈed̥	Final obstruent devoicing
-lʲˈed̥ > lˈed̥	Palatalized /lʲ/ > /l/
-lˈed̥		Final form
 
 <Proto-Slavic "FOREST": /lɛ̂ːsŭ/ <lě̑sъ>
 	>Lower Sorbian: */lˈɛs/ - /lˈɪs/ <lěs> [-0.25]
@@ -1640,6 +1926,20 @@ rʲɛːkǎ > rʲɛːkˈa	Pitch accent becomes stress accent
 rʲɛːkˈa > rʲˈɛːka	Stress fixed on first syllable
 rʲˈɛːka > rʲˈɛka	Loss of vowel length distinctions
 rʲˈɛka		Final form
+
+<Proto-Slavic "HOLY": /svẽ̂ːtŭjĭ/ <svę̑tъjь>
+	>Lower Sorbian: */svʲˈɛtɨ/ - /svʲˈɪtɨ/ <swěty> [-0.14]
+svẽ̂ːtŭjĭ		Etymon
+STAGE 1: COMMON SLAVIC
+svẽ̂ːtŭjĭ > svʲẽ̂ːtŭjĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+svʲẽ̂ːtŭjĭ > svʲẽ̂ːtŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+svʲẽ̂ːtŭj > svʲẽ̂ːtɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 3: SORBIAN
+svʲẽ̂ːtɨː > svʲˈẽːtɨː	Pitch accent becomes stress accent
+svʲˈẽːtɨː > svʲˈɛːtɨː	Vowel denasalization: /ẽ/ > /æ/
+svʲˈɛːtɨː > svʲˈɛtɨ	Loss of vowel length distinctions
+svʲˈɛtɨ		Final form
 
 <Proto-Slavic "HEALTHY": /sŭdǒrvŭjĭ/ <sъdòrvъjь>
 	>Lower Sorbian: */zdrˈɔvɨ/ - /strˈɔvɨ/ <strowy> [-0.29]
@@ -1905,8 +2205,19 @@ STAGE 3: SORBIAN
 ʒˈitʲ > ʒˈit	Loss of palatalization except before front vowels
 ʒˈit		Final form
 
+<Proto-Slavic "ALIVE": /ʒîːvŭjĭ/ <žȋvъjь>
+	>Lower Sorbian: */ʒˈivɨ/ - /ʒˈɨvɨ/ <žywy> [-0.2]
+ʒîːvŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ʒîːvŭjĭ > ʒîːvŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+ʒîːvŭj > ʒîːvɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 2: SORBIAN
+ʒîːvɨː > ʒˈiːvɨː	Pitch accent becomes stress accent
+ʒˈiːvɨː > ʒˈivɨ	Loss of vowel length distinctions
+ʒˈivɨ		Final form
+
 <Proto-Slavic "YELLOW": /ʒĭ̂ltŭjĭ/ <žь̑ltъjь>
-	>Lower Sorbian: */ʒwtˈɨ/ - /ʐˈowtɨ/ <žołty> [-0.67]
+	>Lower Sorbian: */ʒwtˈɨ/ - /ʐˈɔwtɨ/ <žołty> [-0.67]
 ʒĭ̂ltŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 ʒĭ̂ltŭjĭ > ʒltŭj	Loss of weak yers /ĭ, ŭ/ > ∅
@@ -1934,6 +2245,23 @@ rˈaːdlo > rˈaːdlɔ	Short /o/ > /ɔ/
 rˈaːdlɔ > rˈaːdwɔ	Non-palatalized /l/ > /ɫ/ > /w/
 rˈaːdwɔ > rˈadwɔ	Loss of vowel length distinctions
 rˈadwɔ		Final form
+
+<Proto-Balto-Slavic "BEARD": /bardáːˀ/ <bardā́ˀ>
+	>Lower Sorbian: /brˈɔda/ <broda> (8 changes)
+bardáːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+bardáːˀ > bordáːˀ	Short /a/ > /o/
+bordáːˀ > bordáˀ	Long /aː/ shortened
+bordáˀ > bordaˀ	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+bordaˀ > bordǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: WEST SLAVIC
+bordǎ > brodǎ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+STAGE 4: SORBIAN
+brodǎ > brodˈa	Pitch accent becomes stress accent
+brodˈa > brˈoda	Stress fixed on first syllable
+brˈoda > brˈɔda	Short /o/ > /ɔ/
+brˈɔda		Final form
 
 <Proto-Balto-Slavic "TREE": /dérwa/ <dérwa>
 	>Lower Sorbian: /drʲˈevɔ/ <drjewo> (9 changes)
@@ -2020,6 +2348,24 @@ STAGE 4: SORBIAN
 ɡlˈɔva > ɡwˈɔva	Non-palatalized /l/ > /ɫ/ > /w/
 ɡwˈɔva		Final form
 
+<Proto-Balto-Slavic "CITY": /ɡárdas/ <gárdas>
+	>Lower Sorbian: /ɡrˈɔd̥/ <grod> (10 changes)
+ɡárdas		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡárdas > ɡórdos	Short /a/ > /o/
+ɡórdos > ɡôrdos	Non-acuted accented syllables acquire falling pitch
+ɡôrdos > ɡôrdus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+ɡôrdus > ɡôrdu	Loss of nominal/adjectival /-s/ suffix
+ɡôrdu > ɡôrdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: WEST SLAVIC
+ɡôrdŭ > ɡrôdŭ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
+ɡrôdŭ > ɡrôd	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+ɡrôd > ɡrˈod	Pitch accent becomes stress accent
+ɡrˈod > ɡrˈɔd	Short /o/ > /ɔ/
+ɡrˈɔd > ɡrˈɔd̥	Final obstruent devoicing
+ɡrˈɔd̥		Final form
+
 <Proto-Balto-Slavic "COW": /kárˀwaːˀ/ <kárˀwāˀ>
 	>Lower Sorbian: /krˈɔva/ <krowa> (10 changes)
 kárˀwaːˀ		Etymon
@@ -2038,6 +2384,23 @@ STAGE 4: SORBIAN
 krǒva > krˈova	Pitch accent becomes stress accent
 krˈova > krˈɔva	Short /o/ > /ɔ/
 krˈɔva		Final form
+
+<Proto-Balto-Slavic "HOUSEFLY": /máu̯ʃaːˀ/ <máušāˀ>
+	>Lower Sorbian: /mˈuxa/ <mucha> (9 changes)
+máu̯ʃaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+máu̯ʃaːˀ > máu̯ʃaˀ	Long /aː/ shortened
+máu̯ʃaˀ > múːʃaˀ	/au̯/ > /uː/
+múːʃaˀ > múːxaˀ	Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
+múːxaˀ > muːxáˀ	Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables
+muːxáˀ > muːxaˀ	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+muːxaˀ > muːxǎ	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: SORBIAN
+muːxǎ > muːxˈa	Pitch accent becomes stress accent
+muːxˈa > mˈuːxa	Stress fixed on first syllable
+mˈuːxa > mˈuxa	Loss of vowel length distinctions
+mˈuxa		Final form
 
 <Proto-Balto-Slavic "FOOT": /naɡáːˀ/ <nagā́ˀ>
 	>Lower Sorbian: /nˈɔɡa/ <noga> (7 changes)
@@ -2163,6 +2526,43 @@ sˈolʲ > sˈɔlʲ	Short /o/ > /ɔ/
 sˈɔlʲ > sˈɔl	Palatalized /lʲ/ > /l/
 sˈɔl		Final form
 
+<Proto-Slavic "HUNDRED": /sŭ̂to/ <sъ̏to>
+	>Lower Sorbian: /stˈɔ/ <sto> (3 changes)
+sŭ̂to		Etymon
+STAGE 1: WEST SLAVIC
+sŭ̂to > sto	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SORBIAN
+sto > stˈo	Stress fixed on first syllable
+stˈo > stˈɔ	Short /o/ > /ɔ/
+stˈɔ		Final form
+
+<Proto-Slavic "TABLE": /stǒlŭ/ <stòlъ>
+	>Lower Sorbian: /stˈɔw/ <stoł> (4 changes)
+stǒlŭ		Etymon
+STAGE 1: WEST SLAVIC
+stǒlŭ > stǒl	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SORBIAN
+stǒl > stˈol	Pitch accent becomes stress accent
+stˈol > stˈɔl	Short /o/ > /ɔ/
+stˈɔl > stˈɔw	Non-palatalized /l/ > /ɫ/ > /w/
+stˈɔw		Final form
+
+<Proto-Balto-Slavic "SON": /súːˀnus/ <sū́ˀnus>
+	>Lower Sorbian: /sˈɨn/ <syn> (7 changes)
+súːˀnus		Etymon
+STAGE 1: PROTO-SLAVIC
+súːˀnus > sɨ́ˀnus	Long /uː/ unrounded to *y /ɨ/
+sɨ́ˀnus > sɨˀnus	Acute glottalization replaces pitch accent on acute syllables
+sɨˀnus > sɨˀnu	Loss of nominal/adjectival /-s/ suffix
+sɨˀnu > sɨˀnŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+sɨˀnŭ > sɨ̌nŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: WEST SLAVIC
+sɨ̌nŭ > sɨ̌n	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+sɨ̌n > sˈɨn	Pitch accent becomes stress accent
+sˈɨn		Final form
+
 <Proto-Balto-Slavic "OX": /wálas/ <wálas>
 	>Lower Sorbian: /ˈɔw/ <woł> (11 changes)
 wálas		Etymon
@@ -2214,6 +2614,18 @@ dˈobrɨː > dˈɔbrɨː	Short /o/ > /ɔ/
 dˈɔbrɨː > dˈɔbrɨ	Loss of vowel length distinctions
 dˈɔbrɨ		Final form
 
+<Proto-Slavic "DEAF": /ɡlûːxŭjĭ/ <glȗxъjь>
+	>Lower Sorbian: /ɡwˈuxɨ/ <głuchy> (5 changes)
+ɡlûːxŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+ɡlûːxŭjĭ > ɡlûːxŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡlûːxŭj > ɡlûːxɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 2: SORBIAN
+ɡlûːxɨː > ɡlˈuːxɨː	Pitch accent becomes stress accent
+ɡlˈuːxɨː > ɡwˈuːxɨː	Non-palatalized /l/ > /ɫ/ > /w/
+ɡwˈuːxɨː > ɡwˈuxɨ	Loss of vowel length distinctions
+ɡwˈuxɨ		Final form
+
 <Proto-Slavic "DOVE": /ɡôlõːbĭ/ <gȍlǭbь>
 	>Lower Sorbian: /ɡˈɔwub̥/ <gołub> (8 changes)
 ɡôlõːbĭ		Etymon
@@ -2242,6 +2654,18 @@ lʲîːst > lʲˈiːst	Pitch accent becomes stress accent
 lʲˈiːst > lˈiːst	Palatalized /lʲ/ > /l/
 lˈiːst > lˈist	Loss of vowel length distinctions
 lˈist		Final form
+
+<Proto-Slavic "WISE": /mõ̌ːdrŭjĭ/ <mǫ̃drъjь>
+	>Lower Sorbian: /mˈudrɨ/ <mudry> (5 changes)
+mõ̌ːdrŭjĭ		Etymon
+STAGE 1: WEST SLAVIC
+mõ̌ːdrŭjĭ > mõ̌ːdrŭj	Loss of weak yers /ĭ, ŭ/ > ∅
+mõ̌ːdrŭj > mõ̌ːdrɨː	Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+STAGE 2: SORBIAN
+mõ̌ːdrɨː > mˈõːdrɨː	Pitch accent becomes stress accent
+mˈõːdrɨː > mˈudrɨː	Vowel denasalization: /õ/ > /u/
+mˈudrɨː > mˈudrɨ	Loss of vowel length distinctions
+mˈudrɨ		Final form
 
 <Proto-Slavic "THOUGHT": /mɨ̂ːslĭ/ <my̑slь>
 	>Lower Sorbian: /mˈɨsl/ <mysl> (7 changes)

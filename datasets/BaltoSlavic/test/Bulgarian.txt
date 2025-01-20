@@ -1,5 +1,5 @@
 Bulgarian: 39.1% [108/276]
-Average 6.0 innovations
+Average 6.1 innovations
 Average similarity of predicted forms to etyma: 74.13%
 
 Bulgarian phones: 36 consonants, 11 vowels
@@ -736,10 +736,11 @@ vɫˈɪkʊ		Final form
 zˈɔ̃bʊ		Etymon
 zˈɔ̃bʊ		Final form
 
-<Proto-Slavic "WINTER": /zimǎ/ <zimà>
+<Proto-Slavic "WINTER": /zimaˀ/ <zimà>
 	>Bulgarian: */zimˈa/ - /zˈimɐ/ <зима> [-0.6]
-zimǎ		Etymon
+zimaˀ		Etymon
 STAGE 1: COMMON SLAVIC
+zimaˀ > zimǎ	Glottalization in old acute syllables becomes rising pitch
 zimǎ > zʲimǎ	Palatalization before front vowels
 STAGE 2: SOUTHEAST SLAVIC
 zʲimǎ > zʲimˈa	Pitch accent becomes stress accent
@@ -1541,7 +1542,7 @@ STAGE 3: BULGARIAN
 ɡlˈas > ɡɫˈas	/l/ darkening
 ɡɫˈas		Final form
 
-<Proto-Slavic "HEAD": /ɡolvaˀ/ <golvȁ>
+<Proto-Slavic "HEAD": /ɡolvaˀ/ <golvà>
 	>Bulgarian: /ɡɫɐvˈa/ <глава> (6 changes)
 ɡolvaˀ		Etymon
 STAGE 1: COMMON SLAVIC
@@ -2083,16 +2084,18 @@ STAGE 3: BULGARIAN
 sʲˈin > sˈin	Loss of palatalization except before stressed yat <ě> or /j/
 sˈin		Final form
 
-<Proto-Slavic "CHEESE": /sɨ̌rŭ/ <sỳrъ>
-	>Bulgarian: /sˈir/ <сир> (5 changes)
-sɨ̌rŭ		Etymon
-STAGE 1: SOUTH SLAVIC
+<Proto-Slavic "CHEESE": /sɨˀrŭ/ <sỳrъ>
+	>Bulgarian: /sˈir/ <сир> (6 changes)
+sɨˀrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+sɨˀrŭ > sɨ̌rŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
 sɨ̌rŭ > sɨ̌r	Loss of weak yers /ĭ, ŭ/ > ∅
 sɨ̌r > sǐr	/ɨ/ > /i/
 sǐr > sʲǐr	Palatalization before front vowels
-STAGE 2: SOUTHEAST SLAVIC
+STAGE 3: SOUTHEAST SLAVIC
 sʲǐr > sʲˈir	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
+STAGE 4: BULGARIAN
 sʲˈir > sˈir	Loss of palatalization except before stressed yat <ě> or /j/
 sˈir		Final form
 
@@ -2167,15 +2170,17 @@ STAGE 3: BULGARIAN
 ˈoɡɐn > ˈɔɡɐn	Mid vowels open: /e, o/ > /ɛ, ɔ/
 ˈɔɡɐn		Final form
 
-<Proto-Slavic "OTTER": /vɨ̌dra/ <vỳdra>
-	>Bulgarian: /vˈidrɐ/ <видра> (5 changes)
-vɨ̌dra		Etymon
-STAGE 1: SOUTH SLAVIC
+<Proto-Slavic "OTTER": /vɨˀdra/ <vỳdra>
+	>Bulgarian: /vˈidrɐ/ <видра> (6 changes)
+vɨˀdra		Etymon
+STAGE 1: COMMON SLAVIC
+vɨˀdra > vɨ̌dra	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
 vɨ̌dra > vǐdra	/ɨ/ > /i/
 vǐdra > vʲǐdra	Palatalization before front vowels
-STAGE 2: SOUTHEAST SLAVIC
+STAGE 3: SOUTHEAST SLAVIC
 vʲǐdra > vʲˈidra	Pitch accent becomes stress accent
-STAGE 3: BULGARIAN
+STAGE 4: BULGARIAN
 vʲˈidra > vˈidra	Loss of palatalization except before stressed yat <ě> or /j/
 vˈidra > vˈidrɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 vˈidrɐ		Final form
@@ -2221,13 +2226,14 @@ vʲˈɤlk > vˈɤlk	Loss of palatalization except before stressed yat <ě> or /
 vˈɤlk > vˈɤɫk	/l/ darkening
 vˈɤɫk		Final form
 
-<Proto-Slavic "TOOTH": /zõ̂bŭ/ <zǫ̑bъ>
-	>Bulgarian: /zˈɤb̥/ <зъб> (4 changes)
-zõ̂bŭ		Etymon
+<Proto-Slavic "TOOTH": /zõ̂ːbŭ/ <zǫ̑bъ>
+	>Bulgarian: /zˈɤb̥/ <зъб> (5 changes)
+zõ̂ːbŭ		Etymon
 STAGE 1: SOUTH SLAVIC
-zõ̂bŭ > zõ̂b	Loss of weak yers /ĭ, ŭ/ > ∅
+zõ̂ːbŭ > zõ̂ːb	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 2: SOUTHEAST SLAVIC
-zõ̂b > zˈõb	Pitch accent becomes stress accent
+zõ̂ːb > zˈõːb	Pitch accent becomes stress accent
+zˈõːb > zˈõb	Loss of vowel length
 zˈõb > zˈɤb	Vowel denasalization: /õ/ > /ɤ/
 zˈɤb > zˈɤb̥	Final obstruent devoicing
 zˈɤb̥		Final form

@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.segment import segment_ipa
 # from phonUtils.syllables import syllabify
-# from phonUtils.phonTransforms import regressiveVoicingAssimilation
+from phonUtils.phonTransforms import shiftAccent
 from histphon.constants import VOICED_CONSONANTS, vowels, consonants
 from histphon.reconstruction import Lect, Region
 
@@ -51,7 +51,7 @@ def IvsicsLaw(word):
             # Remove the pitch accent from the current weak yer
             segments[weak_idx] = re.sub('[́̂̌]', '', segments[weak_idx])
             # Add the pitch accent to the previous vowel segment
-            segments[prev_vowel_idx] = re.sub(rf'^([{vowels}]̃?)', rf'\1{pitch_accent}', segments[prev_vowel_idx])
+            segments[prev_vowel_idx] = re.sub(rf'^([{vowels}][̆̃]*)', rf'\1{pitch_accent}', segments[prev_vowel_idx])
             break
     
     return ''.join(segments)
@@ -81,9 +81,6 @@ def toProtoSlavic(word, regions=[], **kwargs):
 
     # /au̯/ > /aw/
     word.sub(r'a(́)?u̯', r'u\1ː', description='/au̯/ > /uː/')
-    
-    # Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
-    word.sub(rf'([ruki][́̂̌̃ːˀ]*)ʃ(?![{consonants}])', r'\1x', description='Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/')
 
     # Long /eː/ lowered to /ɛː/
     word.sub(r'e(́)?ː', r'ɛ\1ː', description='Long /eː/ lowered to /ɛː/')
@@ -123,17 +120,6 @@ def toProtoSlavic(word, regions=[], **kwargs):
         repls=['ʦ', 'ʒ'],
         description='Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/'
     )
-
-    # Vowels nasalized before NC cluster
-    word.sub_syl(rf'([{vowels}])([̌́̂]*)[mnŋ](?=[{consonants}])',
-                 r'\1̃\2',
-                 use_context=True,
-                 syl_type='CLOSED',
-                 description='Vowels nasalized before NC syllable coda'
-    )
-    
-    # /ĩ/ > /ẽ/
-    word.sub('ĩ', 'ẽ', description='/ĩ/ > /ẽ/')
     
     # /-os/ suffix reduced to /-us/
     word.sub('o([́̂̌]?)s(?=$)', r'u\1s', description='/-os/ suffix reduced to /-us/', uncertain=True)
@@ -148,12 +134,39 @@ def toProtoSlavic(word, regions=[], **kwargs):
         repls=['ĭ', 'ŭ'],
         description='Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/'
     )
-    
+
+    # /ei̯/ > /i/
+    word.sub(r'e(́)?i̯', r'i\1', description='/ei̯/ > /i/')
+
+    # Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
+    word.sub(rf'([ruki][́̂̌̃ːˀ]*)ʃ(?![{consonants}])', r'\1x', description='Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/')
+
     # Ivšić's Law
     # Pitch accent shifted one syllable leftward when it falls on a weak yer
     # Acquires rising neoacute pitch accent
     word.transform(IvsicsLaw, description="Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer")
+
+    # Unaccented + non-acuted words acquire falling accent on penultimate syllable
+    if not re.search("[̀́̂̌ˀ]", word.form):
+        word.transform(shiftAccent,
+                       n_syl=-2,
+                       accent_ch="̂",
+                       description='Formerly unaccented words acquire falling pitch accent on penultimate syllable',
+                       uncertain=True
+        )
+
+    # Vowels nasalized before NC cluster
+    word.multisub(
+        patterns=[rf'([{vowels}])([̌́̂])[mnŋ](?=[{consonants}])', rf'([{vowels}]̆?)[mnŋ](?=[{consonants}])'],
+        repls=[r'\1̃\2ː', r'\1̃'],
+        use_context=True,
+        syl_type='CLOSED',
+        description='Vowels nasalized before NC syllable coda'
+    )
     
+    # /ĩ/ > /ẽ/
+    word.sub('ĭ?̃', 'ẽ', description='/ĩ/ > /ẽ/')
+
     # *ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
     word.multisub(
         patterns=['zʲ', 'sʲ'],
@@ -165,11 +178,11 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub('ps', 's', description='Simplification of clusters')
     
     # /w/ lost in syllable onset before unaccented rounded vowels
-    word.sub_syl(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', syl_type='ALL', description='/w/ lost in syllable onset before rounded vowels')
+    word.sub(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', description='Initial /w/ lost before rounded vowels')
 
     # /w/ > /v/
     word.sub('w', 'v', description='/w/ > /v/')
-    
+
     return word
 
 def toProtoWestBaltic():

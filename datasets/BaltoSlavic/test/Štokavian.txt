@@ -1,6 +1,6 @@
-Štokavian: 54.3% [125/230]
+Štokavian: 54.8% [126/230]
 Average 6.1 innovations
-Average similarity of predicted forms to etyma: 81.57%
+Average similarity of predicted forms to etyma: 82.2%
 
 Štokavian phones: 28 consonants, 27 vowels
 Consonants: b, d, d̥, j, k, l, m, n, p, r, r̩̂, r̩̂ː, r̩̂, ř̩, s, t, x, z, ɡ, ɡ̊, ɲ, ʃ, ʋ, ʎ, ʒ, ʦ, ʧ, ʨ
@@ -131,15 +131,16 @@ rǎːlo > râːlo	Neo-Štokavian shift: Loss of pitch distinction, all rising 
 râːlo		Final form
 
 <Proto-Balto-Slavic "EIGHT": /asʲtóː/ <aśtṓ>
-	>Štokavian: */ǒstoː/ - /ôsam/ <ȍsam> [-0.67]
+	>Štokavian: */ǒsta/ - /ôsam/ <ȍsam> [-0.6]
 asʲtóː		Etymon
 STAGE 1: PROTO-SLAVIC
 asʲtóː > osʲtóː	Short /a/ > /o/
-osʲtóː > osʲtôː	Non-acuted accented syllables acquire falling pitch
-osʲtôː > ostôː	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+osʲtóː > osʲtá	Long /oː/ > /a/
+osʲtá > osʲtâ	Non-acuted accented syllables acquire falling pitch
+osʲtâ > ostâ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 STAGE 2: ŠTOKAVIAN
-ostôː > ǒstoː	Neo-Štokavian shift: non-initial accents are retracted and become rising
-ǒstoː		Final form
+ostâ > ǒsta	Neo-Štokavian shift: non-initial accents are retracted and become rising
+ǒsta		Final form
 
 <Proto-Balto-Slavic "WHITE": /bálˀtas/ <bálˀtas>
 	>Štokavian: */blâːt/ - /bjêːl/ <bijȇl> [-0.5]
@@ -269,16 +270,19 @@ d̥tʲî > d̥tî	Loss of palatalization
 d̥tî		Final form
 
 <Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
-	>Štokavian: */dôː/ - /dʋâː/ <dvȃ> [-0.4]
+	>Štokavian: */dʋâ/ - /dʋâː/ <dvȃ> [-0.2]
 duwoː		Etymon
 STAGE 1: PROTO-SLAVIC
-duwoː > dŭwoː	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-dŭwoː > dŭoː	/w/ lost in syllable onset before rounded vowels
+duwoː > duwa	Long /oː/ > /a/
+duwa > dŭwa	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+dŭwa > dŭva	/w/ > /v/
 STAGE 2: SOUTH SLAVIC
-dŭoː > doː	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: ŠTOKAVIAN
-doː > dôː	Falling tones added to unaccented monosyllabic words
-dôː		Final form
+dŭva > dva	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+dva > dʋa	/v/ > /ʋ/
+STAGE 4: ŠTOKAVIAN
+dʋa > dʋâ	Falling tones added to unaccented monosyllabic words
+dʋâ		Final form
 
 <Proto-Slavic "TWO": /dŭ̂va/ <dъ̏va>
 	>Štokavian: */dʋâ/ - /dʋâː/ <dvȃ> [-0.2]
@@ -784,17 +788,19 @@ nêːvn > nêːʋn	/v/ > /ʋ/
 nêːʋn		Final form
 
 <Proto-Balto-Slavic "BERRY": /óːˀɡaːˀ/ <ṓˀgāˀ>
-	>Štokavian: */ôːɡa/ - /jâɡoda/ <jȁgoda> [-0.71]
+	>Štokavian: */jâɡa/ - /jâɡoda/ <jȁgoda> [-0.29]
 óːˀɡaːˀ		Etymon
 STAGE 1: PROTO-SLAVIC
 óːˀɡaːˀ > óːˀɡaˀ	Long /aː/ shortened
-óːˀɡaˀ > óːˀɡa	Acute lost in unaccented syllables
-óːˀɡa > oːˀɡa	Acute glottalization replaces pitch accent on acute syllables
+óːˀɡaˀ > áˀɡaˀ	Long /oː/ > /a/
+áˀɡaˀ > áˀɡa	Acute lost in unaccented syllables
+áˀɡa > aˀɡa	Acute glottalization replaces pitch accent on acute syllables
 STAGE 2: COMMON SLAVIC
-oːˀɡa > ǒːɡa	Glottalization in old acute syllables becomes rising pitch
+aˀɡa > ǎɡa	Glottalization in old acute syllables becomes rising pitch
+ǎɡa > jǎɡa	Addition of /j/ before word-initial front vowels
 STAGE 3: ŠTOKAVIAN
-ǒːɡa > ôːɡa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-ôːɡa		Final form
+jǎɡa > jâɡa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
+jâɡa		Final form
 
 <Proto-Balto-Slavic "FIVE": /pénki/ <pénki>
 	>Štokavian: */pêːʨ/ - /pêːt/ <pȇt> [-0.2]
@@ -1024,23 +1030,6 @@ sŭ̂to		Etymon
 STAGE 1: SOUTH SLAVIC
 sŭ̂to > stô	Loss of weak yers /ĭ, ŭ/ > ∅
 stô		Final form
-
-<Proto-Balto-Slavic "GLORY": /sʲlóːˀwaːˀ/ <ślṓˀwāˀ>
-	>Štokavian: */slôːʋa/ - /slâʋa/ <slȁva> [-0.29]
-sʲlóːˀwaːˀ		Etymon
-STAGE 1: PROTO-SLAVIC
-sʲlóːˀwaːˀ > sʲlóːˀwaˀ	Long /aː/ shortened
-sʲlóːˀwaˀ > sʲlóːˀwa	Acute lost in unaccented syllables
-sʲlóːˀwa > sʲloːˀwa	Acute glottalization replaces pitch accent on acute syllables
-sʲloːˀwa > sloːˀwa	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-sloːˀwa > sloːˀva	/w/ > /v/
-STAGE 2: COMMON SLAVIC
-sloːˀva > slǒːva	Glottalization in old acute syllables becomes rising pitch
-STAGE 3: SOUTHWEST SLAVIC
-slǒːva > slǒːʋa	/v/ > /ʋ/
-STAGE 4: ŠTOKAVIAN
-slǒːʋa > slôːʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
-slôːʋa		Final form
 
 <Proto-Balto-Slavic "TABLE": /stála/ <stála>
 	>Štokavian: */stôlo/ - /stôːl/ <stȏl> [-0.33]
@@ -1282,15 +1271,16 @@ STAGE 4: STANDARD CROATIAN
 ʋûː		Final form
 
 <Proto-Balto-Slavic "WATER": /wandoː/ <wandō>
-	>Štokavian: */uːdoː/ - /ʋǒda/ <vòda> [-1.0]
+	>Štokavian: */uːda/ - /ʋǒda/ <vòda> [-0.6]
 wandoː		Etymon
 STAGE 1: PROTO-SLAVIC
 wandoː > wondoː	Short /a/ > /o/
-wondoː > wõdoː	Vowels nasalized before NC syllable coda
-wõdoː > õdoː	/w/ lost in syllable onset before rounded vowels
+wondoː > wonda	Long /oː/ > /a/
+wonda > wõda	Vowels nasalized before NC syllable coda
+wõda > õda	/w/ lost in syllable onset before rounded vowels
 STAGE 2: ŠTOKAVIAN
-õdoː > uːdoː	Denasalization: /õ/ > /uː/
-uːdoː		Final form
+õda > uːda	Denasalization: /õ/ > /uː/
+uːda		Final form
 
 <Proto-Balto-Slavic "WOLF": /wilkás/ <wilkás>
 	>Štokavian: */ʋîː̆wk/ - /ʋûːk/ <vȗk> [-0.43]
@@ -1360,19 +1350,20 @@ zêmɛː > zêmjeː	Ijekavian: yat of yat <ě> /ɛ/ > /je/
 zêmjeː		Final form
 
 <Proto-Balto-Slavic "KNOW": /zʲinoːˀtei̯/ <źinōˀtei>
-	>Štokavian: */znoːtei̯/ - /znâti/ <znȁti> [-0.5]
+	>Štokavian: */znatei̯/ - /znâti/ <znȁti> [-0.43]
 zʲinoːˀtei̯		Etymon
 STAGE 1: PROTO-SLAVIC
-zʲinoːˀtei̯ > zʲinoːtei̯	Acute lost in unaccented syllables
-zʲinoːtei̯ > zʲĭnoːtei̯	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-zʲĭnoːtei̯ > zĭnoːtei̯	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+zʲinoːˀtei̯ > zʲinaˀtei̯	Long /oː/ > /a/
+zʲinaˀtei̯ > zʲinatei̯	Acute lost in unaccented syllables
+zʲinatei̯ > zʲĭnatei̯	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+zʲĭnatei̯ > zĭnatei̯	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 STAGE 2: COMMON SLAVIC
-zĭnoːtei̯ > zʲĭnoːtʲei̯	Palatalization before front vowels
+zĭnatei̯ > zʲĭnatʲei̯	Palatalization before front vowels
 STAGE 3: SOUTH SLAVIC
-zʲĭnoːtʲei̯ > zʲnoːtʲei̯	Loss of weak yers /ĭ, ŭ/ > ∅
+zʲĭnatʲei̯ > zʲnatʲei̯	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 4: SOUTHWEST SLAVIC
-zʲnoːtʲei̯ > znoːtei̯	Loss of palatalization
-znoːtei̯		Final form
+zʲnatʲei̯ > znatei̯	Loss of palatalization
+znatei̯		Final form
 
 <Proto-Slavic "PERSON": /ʧelovɛːkŭ/ <čelověkъ>
 	>Štokavian: */ʧloʋjeːk/ - /ʧǒʋjek/ <čòvjek> [-0.38]
@@ -2207,12 +2198,21 @@ STAGE 3: SOUTHWEST SLAVIC
 ʃêːstʲ > ʃêːst	Loss of palatalization
 ʃêːst		Final form
 
-<Proto-Slavic "GLORY": /slǎva/ <slàva>
-	>Štokavian: /slâʋa/ <slȁva> (2 changes)
-slǎva		Etymon
-STAGE 1: SOUTHWEST SLAVIC
+<Proto-Balto-Slavic "GLORY": /sʲlóːˀwaːˀ/ <ślṓˀwāˀ>
+	>Štokavian: /slâʋa/ <slȁva> (9 changes)
+sʲlóːˀwaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲlóːˀwaːˀ > sʲlóːˀwaˀ	Long /aː/ shortened
+sʲlóːˀwaˀ > sʲláˀwaˀ	Long /oː/ > /a/
+sʲláˀwaˀ > sʲláˀwa	Acute lost in unaccented syllables
+sʲláˀwa > sʲlaˀwa	Acute glottalization replaces pitch accent on acute syllables
+sʲlaˀwa > slaˀwa	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+slaˀwa > slaˀva	/w/ > /v/
+STAGE 2: COMMON SLAVIC
+slaˀva > slǎva	Glottalization in old acute syllables becomes rising pitch
+STAGE 3: SOUTHWEST SLAVIC
 slǎva > slǎʋa	/v/ > /ʋ/
-STAGE 2: ŠTOKAVIAN
+STAGE 4: ŠTOKAVIAN
 slǎʋa > slâʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 slâʋa		Final form
 

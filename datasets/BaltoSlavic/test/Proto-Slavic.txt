@@ -1,10 +1,10 @@
-Proto-Slavic: 21.2% [14/66]
-Average 6.5 innovations
-Average similarity of predicted forms to etyma: 69.21%
+Proto-Slavic: 18.4% [16/87]
+Average 6.1 innovations
+Average similarity of predicted forms to etyma: 69.56%
 
-Proto-Slavic phones: 21 consonants, 36 vowels
-Consonants: b, d, j, k, l, m, n, p, r, s, t, v, x, z, ɡ, ɲ, ʃ, ʎ, ʒ, ʦ, ʧ
-Vowels: a, aˀ, âː, ǎ, ǎː, e, ê, êː, ẽ, ẽ̂ː, ě, i, ĭ, ĭˀ, ĭ̂, ĭ̌, ĭ̌ː, ǐ, o, oˀ, ô, ôː, õː, õ̂, õ̂ː, õ̌ː, ǒ, ûː, ŭ, ŭ̂, ɛː, ɛ̂ː, ɛ̌, ɛ̌ː, ɨˀ, ɨ̌
+Proto-Slavic phones: 22 consonants, 39 vowels
+Consonants: b, d, j, k, l, m, n, p, r, s, t, tʲ, v, x, z, ɡ, ɲ, ʃ, ʎ, ʒ, ʦ, ʧ
+Vowels: a, aˀ, âː, ǎ, ǎː, e, ê, êː, ẽ, ẽ̂ː, ě, i, îː, ĭ, ĭˀ, ĭ̂, ĭ̌, ĭ̌ː, ǐ, o, oˀ, ô, ôː, õː, õ̂, õ̂ː, õ̌ː, ǒ, ûː, ŭ, ŭ̂, ǔ, ɛː, ɛ̂ː, ɛ̌, ɛ̌ː, ɨˀ, ɨ̂ː, ɨ̌
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Proto-Slavic: */ɛːnŭs/ - /edǐnŭ/ <edìnъ> [-0.71]
@@ -17,6 +17,19 @@ ai̯ˀnas > ɛːˀnas	/ai̯/ > /ɛː/
 ɛːnus > ɛːnŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 ɛːnŭs		Final form
 
+<Proto-Balto-Slavic "SNAKE": /áŋɡis/ <ángis>
+	>Proto-Slavic: */õ̂ʒĭ/ - /õ̌ːʒĭ/ <ǫ̃žь> [-0.29]
+áŋɡis		Etymon
+STAGE 1: PROTO-SLAVIC
+áŋɡis > óŋɡis	Short /a/ > /o/
+óŋɡis > ôŋɡis	Non-acuted accented syllables acquire falling pitch
+ôŋɡis > ôŋɟis	Velar palatalization before front vowels: /k/ > /c/, /g/ > /ɟ/
+ôŋɟis > ôŋʒis	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
+ôŋʒis > õ̂ʒis	Vowels nasalized before NC syllable coda
+õ̂ʒis > õ̂ʒi	Loss of nominal/adjectival /-s/ suffix
+õ̂ʒi > õ̂ʒĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+õ̂ʒĭ		Final form
+
 <Proto-Balto-Slavic "NUT": /arái̯ˀsas/ <aráiˀsas>
 	>Proto-Slavic: */orɛːˀsŭ/ - /orɛ̌xŭ/ <orě̀xъ> [-0.38]
 arái̯ˀsas		Etymon
@@ -28,6 +41,16 @@ orɛːˀsos > orɛːˀsus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
 orɛːˀsus > orɛːˀsu	Loss of nominal/adjectival /-s/ suffix
 orɛːˀsu > orɛːˀsŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 orɛːˀsŭ		Final form
+
+<Proto-Balto-Slavic "EAGLE": /arélis/ <arélis>
+	>Proto-Slavic: */orêlĭ/ - /orĭ̌lŭ/ <orь̀lъ> [-0.5]
+arélis		Etymon
+STAGE 1: PROTO-SLAVIC
+arélis > orélis	Short /a/ > /o/
+orélis > orêlis	Non-acuted accented syllables acquire falling pitch
+orêlis > orêli	Loss of nominal/adjectival /-s/ suffix
+orêli > orêlĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+orêlĭ		Final form
 
 <Proto-Balto-Slavic "EIGHT": /asʲtóː/ <aśtṓ>
 	>Proto-Slavic: */ostôː/ - /ǒsmĭ/ <òsmь> [-0.83]
@@ -49,6 +72,15 @@ boˀltos > boˀltus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
 boˀltus > boˀltu	Loss of nominal/adjectival /-s/ suffix
 boˀltu > boˀltŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 boˀltŭ		Final form
+
+<Proto-Balto-Slavic "BEARD": /bardáːˀ/ <bardā́ˀ>
+	>Proto-Slavic: */bordaˀ/ - /bordǎ/ <bordà> [-0.17]
+bardáːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+bardáːˀ > bordáːˀ	Short /a/ > /o/
+bordáːˀ > bordáˀ	Long /aː/ shortened
+bordáˀ > bordaˀ	Acute glottalization replaces pitch accent on acute syllables
+bordaˀ		Final form
 
 <Proto-Balto-Slavic "BEE": /biteː/ <bitē>
 	>Proto-Slavic: */bĭtɛː/ - /bĭʧelǎ/ <bьčelà> [-0.62]
@@ -76,6 +108,15 @@ dêsʲimt > dêsʲĩt	Vowels nasalized before NC syllable coda
 dêsʲĩt > dêsʲẽt	/ĩ/ > /ẽ/
 dêsʲẽt > dêsẽt	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 dêsẽt		Final form
+
+<Proto-Balto-Slavic "DAUGHTER": /duktéː/ <duktḗ>
+	>Proto-Slavic: */dŭktɛ̂ː/ - /dŭ̂tʲi/ <dъ̏ťi> [-0.5]
+duktéː		Etymon
+STAGE 1: PROTO-SLAVIC
+duktéː > duktɛ́ː	Long /eː/ lowered to /ɛː/
+duktɛ́ː > duktɛ̂ː	Non-acuted accented syllables acquire falling pitch
+duktɛ̂ː > dŭktɛ̂ː	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+dŭktɛ̂ː		Final form
 
 <Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
 	>Proto-Slavic: */dŭoː/ - /dŭ̂va/ <dъ̏va> [-0.5]
@@ -116,6 +157,27 @@ STAGE 1: PROTO-SLAVIC
 ɡoráˀ > ɡoraˀ	Acute glottalization replaces pitch accent on acute syllables
 ɡoraˀ		Final form
 
+<Proto-Balto-Slavic "CITY": /ɡárdas/ <gárdas>
+	>Proto-Slavic: */ɡôrdŭ/ - /ɡôːrdŭ/ <gôrdъ> [-0.12]
+ɡárdas		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡárdas > ɡórdos	Short /a/ > /o/
+ɡórdos > ɡôrdos	Non-acuted accented syllables acquire falling pitch
+ɡôrdos > ɡôrdus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+ɡôrdus > ɡôrdu	Loss of nominal/adjectival /-s/ suffix
+ɡôrdu > ɡôrdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ɡôrdŭ		Final form
+
+<Proto-Balto-Slavic "IRON": /ɡeleːzʲ/ <gelēź->
+	>Proto-Slavic: */ʒelɛːz/ - /ʒelɛ̌ːzo/ <želě̀zo> [-0.25]
+ɡeleːzʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡeleːzʲ > ɡelɛːzʲ	Long /eː/ lowered to /ɛː/
+ɡelɛːzʲ > ɟelɛːzʲ	Velar palatalization before front vowels: /k/ > /c/, /g/ > /ɟ/
+ɟelɛːzʲ > ʒelɛːzʲ	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
+ʒelɛːzʲ > ʒelɛːz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+ʒelɛːz		Final form
+
 <Proto-Balto-Slavic "WOMAN": /ɡénaːˀ/ <génāˀ>
 	>Proto-Slavic: */ʒenaˀ/ - /ʒenǎ/ <ženà> [-0.2]
 ɡénaːˀ		Etymon
@@ -127,6 +189,34 @@ STAGE 1: PROTO-SLAVIC
 ɟenaˀ > ʒenaˀ	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
 ʒenaˀ		Final form
 
+<Proto-Balto-Slavic "ALIVE": /ɡiːˀwás/ <gīˀwás>
+	>Proto-Slavic: */ʒîːŭ/ - /ʒîːvŭ/ <žȋvъ> [-0.14]
+ɡiːˀwás		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡiːˀwás > ɡiːˀwós	Short /a/ > /o/
+ɡiːˀwós > ɡiːwós	Acute lost in unaccented syllables
+ɡiːwós > ɡiːwôs	Non-acuted accented syllables acquire falling pitch
+ɡiːwôs > ɟiːwôs	Velar palatalization before front vowels: /k/ > /c/, /g/ > /ɟ/
+ɟiːwôs > ʒiːwôs	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
+ʒiːwôs > ʒiːwûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+ʒiːwûs > ʒiːwû	Loss of nominal/adjectival /-s/ suffix
+ʒiːwû > ʒiːwŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ʒiːwŭ̂ > ʒîːwŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+ʒîːwŭ > ʒîːŭ	/w/ lost in syllable onset before rounded vowels
+ʒîːŭ		Final form
+
+<Proto-Balto-Slavic "DEAF": /ɡlau̯ʃas/ <glaušas>
+	>Proto-Slavic: */ɡluːxŭ/ - /ɡlûːxŭ/ <glȗxъ> [-0.12]
+ɡlau̯ʃas		Etymon
+STAGE 1: PROTO-SLAVIC
+ɡlau̯ʃas > ɡlau̯ʃos	Short /a/ > /o/
+ɡlau̯ʃos > ɡluːʃos	/au̯/ > /uː/
+ɡluːʃos > ɡluːxos	Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
+ɡluːxos > ɡluːxus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+ɡluːxus > ɡluːxu	Loss of nominal/adjectival /-s/ suffix
+ɡluːxu > ɡluːxŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ɡluːxŭ		Final form
+
 <Proto-Balto-Slavic "SMOOTH": /ɡláːˀdus/ <glā́ˀdus>
 	>Proto-Slavic: */ɡlaˀdŭ/ - /ɡlaˀdŭkŭ/ <glàdъkъ> [-0.3]
 ɡláːˀdus		Etymon
@@ -136,6 +226,13 @@ STAGE 1: PROTO-SLAVIC
 ɡlaˀdus > ɡlaˀdu	Loss of nominal/adjectival /-s/ suffix
 ɡlaˀdu > ɡlaˀdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 ɡlaˀdŭ		Final form
+
+<Proto-Balto-Slavic "IN": /in/ <in>
+	>Proto-Slavic: */ĭn/ - /vŭ/ <vъ> [-1.0]
+in		Etymon
+STAGE 1: PROTO-SLAVIC
+in > ĭn	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ĭn		Final form
 
 <Proto-Balto-Slavic "BARK": /karáːˀ/ <karā́ˀ>
 	>Proto-Slavic: */koraˀ/ - /korǎ/ <korà> [-0.2]
@@ -202,6 +299,17 @@ mõʒî > mõʒĭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 mõʒĭ̂ > mõ̂ʒĭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
 mõ̂ʒĭ		Final form
 
+<Proto-Balto-Slavic "HOUSEFLY": /máu̯ʃaːˀ/ <máušāˀ>
+	>Proto-Slavic: */muːxaˀ/ - /mǔxa/ <mùxa> [-0.33]
+máu̯ʃaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+máu̯ʃaːˀ > máu̯ʃaˀ	Long /aː/ shortened
+máu̯ʃaˀ > múːʃaˀ	/au̯/ > /uː/
+múːʃaˀ > múːxaˀ	Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
+múːxaˀ > muːxáˀ	Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables
+muːxáˀ > muːxaˀ	Acute glottalization replaces pitch accent on acute syllables
+muːxaˀ		Final form
+
 <Proto-Balto-Slavic "MEAT": /méːns/ <mḗns>
 	>Proto-Slavic: */mɛ̂ːn/ - /mẽ̂ːso/ <mę̑so> [-0.57]
 méːns		Etymon
@@ -241,6 +349,16 @@ mirtwus > mirtwu	Loss of nominal/adjectival /-s/ suffix
 mirtwu > mĭrtwŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 mĭrtwŭ > mĭrtvŭ	/w/ > /v/
 mĭrtvŭ		Final form
+
+<Proto-Balto-Slavic "WISE": /mondros/ <mondros>
+	>Proto-Slavic: */mõdrŭ/ - /mõ̌ːdrŭ/ <mǫ̃drъ> [-0.22]
+mondros		Etymon
+STAGE 1: PROTO-SLAVIC
+mondros > mõdros	Vowels nasalized before NC syllable coda
+mõdros > mõdrus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+mõdrus > mõdru	Loss of nominal/adjectival /-s/ suffix
+mõdru > mõdrŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+mõdrŭ		Final form
 
 <Proto-Balto-Slavic "FINGERNAIL": /náɡas/ <nágas>
 	>Proto-Slavic: */nôɡŭ/ - /nôɡŭtĭ/ <nȍgъtь> [-0.33]
@@ -405,6 +523,73 @@ STAGE 1: PROTO-SLAVIC
 ʃéʃ > ʃêʃ	Non-acuted accented syllables acquire falling pitch
 ʃêʃ		Final form
 
+<Proto-Balto-Slavic "HUNDRED": /sʲímta/ <śímta>
+	>Proto-Slavic: */sẽ̂to/ - /sŭ̂to/ <sъ̏to> [-0.33]
+sʲímta		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲímta > sʲímto	Short /a/ > /o/
+sʲímto > sʲîmto	Non-acuted accented syllables acquire falling pitch
+sʲîmto > sʲĩ̂to	Vowels nasalized before NC syllable coda
+sʲĩ̂to > sʲẽ̂to	/ĩ/ > /ẽ/
+sʲẽ̂to > sẽ̂to	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+sẽ̂to		Final form
+
+<Proto-Balto-Slavic "GLORY": /sʲlóːˀwaːˀ/ <ślṓˀwāˀ>
+	>Proto-Slavic: */sloːˀva/ - /slǎva/ <slàva> [-0.43]
+sʲlóːˀwaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲlóːˀwaːˀ > sʲlóːˀwaˀ	Long /aː/ shortened
+sʲlóːˀwaˀ > sʲlóːˀwa	Acute lost in unaccented syllables
+sʲlóːˀwa > sʲloːˀwa	Acute glottalization replaces pitch accent on acute syllables
+sʲloːˀwa > sloːˀwa	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+sloːˀwa > sloːˀva	/w/ > /v/
+sloːˀva		Final form
+
+<Proto-Balto-Slavic "TABLE": /stála/ <stála>
+	>Proto-Slavic: */stôlo/ - /stǒlŭ/ <stòlъ> [-0.43]
+stála		Etymon
+STAGE 1: PROTO-SLAVIC
+stála > stólo	Short /a/ > /o/
+stólo > stôlo	Non-acuted accented syllables acquire falling pitch
+stôlo		Final form
+
+<Proto-Balto-Slavic "SON": /súːˀnus/ <sū́ˀnus>
+	>Proto-Slavic: */sɨˀnŭ/ - /sɨ̂ːnŭ/ <sy̑nъ> [-0.29]
+súːˀnus		Etymon
+STAGE 1: PROTO-SLAVIC
+súːˀnus > sɨ́ˀnus	Long /uː/ unrounded to *y /ɨ/
+sɨ́ˀnus > sɨˀnus	Acute glottalization replaces pitch accent on acute syllables
+sɨˀnus > sɨˀnu	Loss of nominal/adjectival /-s/ suffix
+sɨˀnu > sɨˀnŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+sɨˀnŭ		Final form
+
+<Proto-Balto-Slavic "CHEESE": /súːˀras/ <sū́ˀras>
+	>Proto-Slavic: */sɨˀrŭ/ - /sɨ̌rŭ/ <sỳrъ> [-0.17]
+súːˀras		Etymon
+STAGE 1: PROTO-SLAVIC
+súːˀras > súːˀros	Short /a/ > /o/
+súːˀros > sɨ́ˀros	Long /uː/ unrounded to *y /ɨ/
+sɨ́ˀros > sɨˀros	Acute glottalization replaces pitch accent on acute syllables
+sɨˀros > sɨˀrus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+sɨˀrus > sɨˀru	Loss of nominal/adjectival /-s/ suffix
+sɨˀru > sɨˀrŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+sɨˀrŭ		Final form
+
+<Proto-Balto-Slavic "HOLY": /sʲwentás/ <śwentás>
+	>Proto-Slavic: */svẽ̂tŭ/ - /svẽ̂ːtŭ/ <svę̑tъ> [-0.11]
+sʲwentás		Etymon
+STAGE 1: PROTO-SLAVIC
+sʲwentás > sʲwentós	Short /a/ > /o/
+sʲwentós > sʲwentôs	Non-acuted accented syllables acquire falling pitch
+sʲwentôs > sʲwẽtôs	Vowels nasalized before NC syllable coda
+sʲwẽtôs > sʲwẽtûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+sʲwẽtûs > sʲwẽtû	Loss of nominal/adjectival /-s/ suffix
+sʲwẽtû > sʲwẽtŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+sʲwẽtŭ̂ > sʲwẽ̂tŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+sʲwẽ̂tŭ > swẽ̂tŭ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+swẽ̂tŭ > svẽ̂tŭ	/w/ > /v/
+svẽ̂tŭ		Final form
+
 <Proto-Balto-Slavic "QUIET": /tei̯ʃus/ <teišus>
 	>Proto-Slavic: */tei̯ʃŭ/ - /tixŭ/ <tixъ> [-0.43]
 tei̯ʃus		Etymon
@@ -459,6 +644,16 @@ ũ̂ɡnis > ũ̂ɡni	Loss of nominal/adjectival /-s/ suffix
 ũ̂ɡni > ũ̂ɡnĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 ũ̂ɡnĭ		Final form
 
+<Proto-Balto-Slavic "OTTER": /úːˀdraːˀ/ <ū́ˀdrāˀ>
+	>Proto-Slavic: */ɨˀdra/ - /vɨ̌dra/ <vỳdra> [-0.33]
+úːˀdraːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+úːˀdraːˀ > úːˀdraˀ	Long /aː/ shortened
+úːˀdraˀ > ɨ́ˀdraˀ	Long /uː/ unrounded to *y /ɨ/
+ɨ́ˀdraˀ > ɨ́ˀdra	Acute lost in unaccented syllables
+ɨ́ˀdra > ɨˀdra	Acute glottalization replaces pitch accent on acute syllables
+ɨˀdra		Final form
+
 <Proto-Balto-Slavic "OX": /wálas/ <wálas>
 	>Proto-Slavic: */vôlŭ/ - /vǒlŭ/ <vòlъ> [-0.17]
 wálas		Etymon
@@ -504,6 +699,15 @@ wilkû > wĭlkŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 wĭlkŭ̂ > wî̆lkŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
 wî̆lkŭ > vî̆lkŭ	/w/ > /v/
 vî̆lkŭ		Final form
+
+<Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
+	>Proto-Slavic: */zei̯maˀ/ - /zimǎ/ <zimà> [-0.43]
+zʲei̯máːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+zʲei̯máːˀ > zʲei̯máˀ	Long /aː/ shortened
+zʲei̯máˀ > zʲei̯maˀ	Acute glottalization replaces pitch accent on acute syllables
+zʲei̯maˀ > zei̯maˀ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+zei̯maˀ		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Proto-Slavic: */zêmɛː/ - /zemʎǎ/ <zemľà> [-0.67]
@@ -614,6 +818,24 @@ kóˀrwaˀ > kóˀrwa	Acute lost in unaccented syllables
 kóˀrwa > koˀrwa	Acute glottalization replaces pitch accent on acute syllables
 koˀrwa > koˀrva	/w/ > /v/
 koˀrva		Final form
+
+<Proto-Balto-Slavic "ICE": /ledús/ <ledús>
+	>Proto-Slavic: /lêdŭ/ <lȅdъ> (4 changes)
+ledús		Etymon
+STAGE 1: PROTO-SLAVIC
+ledús > ledûs	Non-acuted accented syllables acquire falling pitch
+ledûs > ledû	Loss of nominal/adjectival /-s/ suffix
+ledû > ledŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+ledŭ̂ > lêdŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+lêdŭ		Final form
+
+<Proto-Balto-Slavic "HONEY": /médu/ <médu>
+	>Proto-Slavic: /mêdŭ/ <mȅdъ> (2 changes)
+médu		Etymon
+STAGE 1: PROTO-SLAVIC
+médu > mêdu	Non-acuted accented syllables acquire falling pitch
+mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+mêdŭ		Final form
 
 <Proto-Balto-Slavic "FULL": /pílˀnas/ <pílˀnas>
 	>Proto-Slavic: /pĭˀlnŭ/ <pь̋lnъ> (7 changes)

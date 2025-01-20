@@ -1,6 +1,6 @@
-Czech: 49.3% [106/215]
+Czech: 49.8% [107/215]
 Average 7.8 innovations
-Average similarity of predicted forms to etyma: 80.12%
+Average similarity of predicted forms to etyma: 80.59%
 
 Czech phones: 33 consonants, 16 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, ɟ, ɦ, ɲ, ʃ, ʒ, ʒ̊, ʦ, ʧ, ˈl̩, ˈr̩
@@ -389,15 +389,6 @@ STAGE 4: CZECH
 jʲɛn > jʲˈɛn	Stress fixed on first syllable
 jʲˈɛn > jˈɛn	Loss of palatalization elsewhere
 jˈɛn		Final form
-
-<Proto-Slavic "IN": /vŭ/ <vъ>
-	>Czech: */f/ - /v/ <v> [-1.0]
-vŭ		Etymon
-STAGE 1: WEST SLAVIC
-vŭ > v	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 2: CZECH
-v > f	Final obstruent devoicing
-f		Final form
 
 <Proto-Balto-Slavic "FOUR": /ketúːres/ <ketū́res>
 	>Czech: */ʦˈɛtɪr̝ɛs/ - /ʧtˈɪr̝ɪ/ <čtyři> [-0.67]
@@ -2007,6 +1998,13 @@ STAGE 3: CZECH
 ʒena > ʒˈena	Stress fixed on first syllable
 ʒˈena > ʒˈɛna	/e, æ/ > /ɛ/
 ʒˈɛna		Final form
+
+<Proto-Slavic "IN": /vŭ/ <vъ>
+	>Czech: /v/ <v> (1 changes)
+vŭ		Etymon
+STAGE 1: WEST SLAVIC
+vŭ > v	Loss of weak yers /ĭ, ŭ/ > ∅
+v		Final form
 
 <Proto-Balto-Slavic "BARK": /karáːˀ/ <karā́ˀ>
 	>Czech: /kˈuːra/ <kůra> (9 changes)

@@ -1,10 +1,10 @@
-Lithuanian: 0.0% [0/76]
+Lithuanian: 0.0% [0/90]
 Average 0 innovations
-Average similarity of predicted forms to etyma: 51.21%
+Average similarity of predicted forms to etyma: 50.04%
 
-Lithuanian phones: 36 consonants, 30 vowels
+Lithuanian phones: 36 consonants, 36 vowels
 Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, m̌, n, nʲ, ň, p, pʲ, r, rʲ, ř, s, sʲ, t, tʲ, v, vʲ, z, ŋ, ŋʲ, ɕ, ɡ, ɡʲ, ɫ, ɫ̌, ʃ, ʑ, ʒ
-Vowels: âʊ̯, âː, ǎː, eː, ěː, iə̯, iː, îə̯, îː, ǐə̯, ǐː, oː, ôː, ǒː, uə̯, uː, ûə̯, ûː, ǔə̯, æ̌ː, ɐ, ɐɪ̯, ɐ̌ʊ̯, ɛ, ɛɪ̯, ɪ, ʊ, ˈɐ, ˈɪ, ˈʊ
+Vowels: aː, âi̯, âɪ̯, âʊ̯, âː, ǎː, eː, ěː, iə̯, iː, îə̯, îː, ǐə̯, ǐː, oː, ôː, ǒː, uə̯, uː, ûə̯, ûː, ǔə̯, æ̂ɪ̯, æ̂ː, æ̌ː, ɐ, ɐɪ̯, ɐ̌ʊ̯, ɛ, ɛɪ̯, ɪ, ʊ, ˈɐ, ˈɛ, ˈɪ, ˈʊ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Lithuanian: */ɐɪ̯ˀnɐs/ - /vʲîə̯nɐs/ <víenas> [-0.67]
@@ -12,6 +12,23 @@ ai̯ˀnas		Etymon
 STAGE 1: LITHUANIAN
 ai̯ˀnas > ɐɪ̯ˀnɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 ɐɪ̯ˀnɐs		Final form
+
+<Proto-Balto-Slavic "CLEAR": /ái̯ˀʃknas/ <áiˀšknas>
+	>Lithuanian: */ɪ́ə̯ˀʃknɐs/ - /âi̯ʃkʊs/ <áiškus> [-0.6]
+ái̯ˀʃknas		Etymon
+STAGE 1: LITHUANIAN
+ái̯ˀʃknas > íə̯ˀʃknas	/ai̯/ > /iə̯/ [UNCERTAIN]
+íə̯ˀʃknas > ɪ́ə̯ˀʃknɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+ɪ́ə̯ˀʃknɐs		Final form
+
+<Proto-Balto-Slavic "STONE": /ákmoː/ <ákmō>
+	>Lithuanian: */ɐkmóː/ - /ɐkmǔə̯/ <akmuõ> [-0.57]
+ákmoː		Etymon
+STAGE 1: PROTO-EAST BALTIC
+ákmoː > akmóː	Non-acuted stem accent shifts to ending
+STAGE 2: LITHUANIAN
+akmóː > ɐkmóː	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+ɐkmóː		Final form
 
 <Proto-Balto-Slavic "SNAKE": /áŋɡis/ <ángis>
 	>Lithuanian: */ɐ́ŋʲɡʲɪs/ - /ɐŋʲɡʲˈɪs/ <angìs> [-0.25]
@@ -73,6 +90,30 @@ bardʲéːˀ > barʲdʲéːˀ	Regressive palatalization assimilation
 barʲdʲéːˀ > bɐrʲdʲɛ́ːˀ	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 bɐrʲdʲɛ́ːˀ		Final form
 
+<Proto-Balto-Slavic "BEAVER": /bébrus/ <bébrus>
+	>Lithuanian: */bʲɛ́brʊs/ - /bʲæ̌ːbrɐs/ <bẽbras> [-0.44]
+bébrus		Etymon
+STAGE 1: LITHUANIAN
+bébrus > bʲébrus	Consonants are palatalized before front vowels
+bʲébrus > bʲɛ́brʊs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+bʲɛ́brʊs		Final form
+
+<Proto-Balto-Slavic "BIRCH": /bérˀzʲas/ <bérˀźas>
+	>Lithuanian: */bʲɛ́rˀʒɐs/ - /bʲæ̂ːrʒɐs/ <béržas> [-0.44]
+bérˀzʲas		Etymon
+STAGE 1: LITHUANIAN
+bérˀzʲas > bérˀʒas	/zʲ, sʲ/ > /ʒ, ʃ/ [UNCERTAIN]
+bérˀʒas > bʲérˀʒas	Consonants are palatalized before front vowels
+bʲérˀʒas > bʲɛ́rˀʒɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+bʲɛ́rˀʒɐs		Final form
+
+<Proto-Balto-Slavic "WITHOUT": /bɛzʲ/ <beź>
+	>Lithuanian: */bɛʒ/ - /bʲˈɛ/ <bè> [-0.75]
+bɛzʲ		Etymon
+STAGE 1: LITHUANIAN
+bɛzʲ > bɛʒ	/zʲ, sʲ/ > /ʒ, ʃ/ [UNCERTAIN]
+bɛʒ		Final form
+
 <Proto-Balto-Slavic "BEE": /biteː/ <bitē>
 	>Lithuanian: */bʲɪtʲeː/ - /bʲˈɪtʲeː/ <bìtė> [-0.12]
 biteː		Etymon
@@ -80,6 +121,15 @@ STAGE 1: LITHUANIAN
 biteː > bʲitʲeː	Consonants are palatalized before front vowels
 bʲitʲeː > bʲɪtʲeː	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 bʲɪtʲeː		Final form
+
+<Proto-Balto-Slavic "BE": /búːˀtei̯/ <bū́ˀtei>
+	>Lithuanian: */bʊ́ːˀʲtʲɛɪ̯/ - /bûːtʲɪ/ <bū́ti> [-0.55]
+búːˀtei̯		Etymon
+STAGE 1: LITHUANIAN
+búːˀtei̯ > búːˀtʲei̯	Consonants are palatalized before front vowels
+búːˀtʲei̯ > búːˀʲtʲei̯	Regressive palatalization assimilation
+búːˀʲtʲei̯ > bʊ́ːˀʲtʲɛɪ̯	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+bʊ́ːˀʲtʲɛɪ̯		Final form
 
 <Proto-Balto-Slavic "GOD": /dei̯wás/ <deiwás>
 	>Lithuanian: */dʲɛɪ̯vɐ́s/ - /dʲǐə̯vɐs/ <diẽvas> [-0.44]
@@ -223,12 +273,56 @@ STAGE 2: LITHUANIAN
 ɡʲlʲéːˀdus > ɡʲlʲɛ́ːˀdʊs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 ɡʲlʲɛ́ːˀdʊs		Final form
 
+<Proto-Balto-Slavic "FUNGUS": /ɡléi̯ˀwaːˀ/ <gléiˀwāˀ>
+	>Lithuanian: */ɡʲlʲɛɪ̯ˀvɐ́ː/ - /ɡlʲæ̂ɪ̯vʲeːs/ <gléivės> [-0.58]
+ɡléi̯ˀwaːˀ		Etymon
+STAGE 1: PROTO-EAST BALTIC
+ɡléi̯ˀwaːˀ > ɡléi̯ˀwaː	Acute lost in unaccented syllables
+ɡléi̯ˀwaː > ɡlei̯ˀwáː	Non-acuted stem accent shifts to ending
+ɡlei̯ˀwáː > ɡlei̯ˀváː	/w/ > /v/ [UNCERTAIN]
+STAGE 2: LITHUANIAN
+ɡlei̯ˀváː > ɡlʲei̯ˀváː	Consonants are palatalized before front vowels
+ɡlʲei̯ˀváː > ɡʲlʲei̯ˀváː	Regressive palatalization assimilation
+ɡʲlʲei̯ˀváː > ɡʲlʲɛɪ̯ˀvɐ́ː	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+ɡʲlʲɛɪ̯ˀvɐ́ː		Final form
+
 <Proto-Balto-Slavic "IN": /in/ <in>
 	>Lithuanian: */ɪn/ - /ǐː/ <į̃> [-1.0]
 in		Etymon
 STAGE 1: LITHUANIAN
 in > ɪn	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 ɪn		Final form
+
+<Proto-Balto-Slavic "SOUP": /jáu̯ʃaːˀ/ <jáušāˀ>
+	>Lithuanian: */jɐʊ̯ʃɐ́ː/ - /jûːɕeː/ <jū́šė> [-0.75]
+jáu̯ʃaːˀ		Etymon
+STAGE 1: PROTO-EAST BALTIC
+jáu̯ʃaːˀ > jáu̯ʃaː	Acute lost in unaccented syllables
+jáu̯ʃaː > jau̯ʃáː	Non-acuted stem accent shifts to ending
+STAGE 2: LITHUANIAN
+jau̯ʃáː > jɐʊ̯ʃɐ́ː	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+jɐʊ̯ʃɐ́ː		Final form
+
+<Proto-Balto-Slavic "PRICE": /kai̯náːˀ/ <kainā́ˀ>
+	>Lithuanian: */kɐɪ̯nʲɛ́ːˀ/ - /kâɪ̯nɐ/ <káina> [-0.7]
+kai̯náːˀ		Etymon
+STAGE 1: PROTO-EAST BALTIC
+kai̯náːˀ > kai̯néːˀ	Accented /aː/ > /eː/ [UNCERTAIN]
+STAGE 2: LITHUANIAN
+kai̯néːˀ > kai̯nʲéːˀ	Consonants are palatalized before front vowels
+kai̯nʲéːˀ > kɐɪ̯nʲɛ́ːˀ	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+kɐɪ̯nʲɛ́ːˀ		Final form
+
+<Proto-Balto-Slavic "BITE": /kanˀstei̯/ <kanˀstei>
+	>Lithuanian: */kɐɲˀʲsʲtʲɛɪ̯/ - /kâːsʲtʲɪ/ <ką́sti> [-0.5]
+kanˀstei̯		Etymon
+STAGE 1: LITHUANIAN
+kanˀstei̯ > kanˀstʲei̯	Consonants are palatalized before front vowels
+kanˀstʲei̯ > kanˀsʲtʲei̯	Regressive palatalization assimilation
+kanˀsʲtʲei̯ > kanˀsʲtʲeɪ̯	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+kanˀsʲtʲeɪ̯ > kaɲˀʲsʲtʲeɪ̯	Regressive palatalization assimilation
+kaɲˀʲsʲtʲeɪ̯ > kɐɲˀʲsʲtʲɛɪ̯	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+kɐɲˀʲsʲtʲɛɪ̯		Final form
 
 <Proto-Balto-Slavic "COW": /kárˀwaːˀ/ <kárˀwāˀ>
 	>Lithuanian: */kɐ́rˀvaː/ - /kâːrʲvʲeː/ <kárvė> [-0.6]
@@ -524,6 +618,13 @@ stʲéːˀras > sʲtʲéːˀras	Regressive palatalization assimilation
 sʲtʲéːˀras > sʲtʲɛ́ːˀrɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 sʲtʲɛ́ːˀrɐs		Final form
 
+<Proto-Balto-Slavic "DREAM": /súpnas/ <súpnas>
+	>Lithuanian: */sʊ́pnɐs/ - /sǎːpnɐs/ <sãpnas> [-0.38]
+súpnas		Etymon
+STAGE 1: LITHUANIAN
+súpnas > sʊ́pnɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+sʊ́pnɐs		Final form
+
 <Proto-Balto-Slavic "SON": /súːˀnus/ <sū́ˀnus>
 	>Lithuanian: */sʊ́ːˀnʊs/ - /suːnˈʊs/ <sūnùs> [-0.5]
 súːˀnus		Etymon
@@ -625,6 +726,27 @@ STAGE 2: LITHUANIAN
 vapsáː > vɐpsɐ́ː	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 vɐpsɐ́ː		Final form
 
+<Proto-Balto-Slavic "WAX": /wásʲka/ <wáśka>
+	>Lithuanian: */vɐʃkɐ́/ - /vǎːʃkɐs/ <vãškas> [-0.5]
+wásʲka		Etymon
+STAGE 1: PROTO-EAST BALTIC
+wásʲka > wasʲká	Non-acuted stem accent shifts to ending
+wasʲká > vasʲká	/w/ > /v/ [UNCERTAIN]
+STAGE 2: LITHUANIAN
+vasʲká > vaʃká	/zʲ, sʲ/ > /ʒ, ʃ/ [UNCERTAIN]
+vaʃká > vɐʃkɐ́	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+vɐʃkɐ́		Final form
+
+<Proto-Balto-Slavic "EVENING": /wékeras/ <wékeras>
+	>Lithuanian: */vʲɛ́kʲɛrɐs/ - /vǎːkɐrɐs/ <vãkaras> [-0.5]
+wékeras		Etymon
+STAGE 1: PROTO-EAST BALTIC
+wékeras > vékeras	/w/ > /v/ [UNCERTAIN]
+STAGE 2: LITHUANIAN
+vékeras > vʲékʲeras	Consonants are palatalized before front vowels
+vʲékʲeras > vʲɛ́kʲɛrɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+vʲɛ́kʲɛrɐs		Final form
+
 <Proto-Balto-Slavic "WOLF": /wilkás/ <wilkás>
 	>Lithuanian: */vʲɪlkɐ́s/ - /vʲɪɫ̌kɐs/ <vil̃kas> [-0.38]
 wilkás		Etymon
@@ -642,6 +764,14 @@ STAGE 1: LITHUANIAN
 zʲámbas > ʒámbas	/zʲ, sʲ/ > /ʒ, ʃ/ [UNCERTAIN]
 ʒámbas > ʒɐ́mbɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 ʒɐ́mbɐs		Final form
+
+<Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
+	>Lithuanian: */ʒɐnsɪ́s/ - /ʒaːsʲˈɪs/ <žąsìs> [-0.62]
+zʲansís		Etymon
+STAGE 1: LITHUANIAN
+zʲansís > ʒansís	/zʲ, sʲ/ > /ʒ, ʃ/ [UNCERTAIN]
+ʒansís > ʒɐnsɪ́s	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+ʒɐnsɪ́s		Final form
 
 <Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
 	>Lithuanian: */ʑɛɪ̯mʲɛ́ːˀ/ - /ʑiə̯mˈɐ/ <žiemà> [-0.7]

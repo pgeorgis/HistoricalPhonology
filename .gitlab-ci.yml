@@ -51,7 +51,8 @@ prepare:ci:
       || (docker pull ${CI_BRANCH_NAME} && docker tag ${CI_BRANCH_NAME} ${CI_IMAGE} && echo "Using branch image") 
       || (docker pull ${CI_MAIN_NAME} && docker tag ${CI_MAIN_NAME} ${CI_IMAGE} && echo "Using main image") 
       || echo "Using no image and building from scratch"
-    - docker build -f ci/ci.dockerfile -t ${CI_IMAGE} --cache-to type=inline --cache-from ${CI_IMAGE} .
+    - cd ci
+    - docker build -f ci.dockerfile -t ${CI_IMAGE} --cache-to type=inline --cache-from ${CI_IMAGE} .
     - docker tag ${CI_IMAGE} ${CI_BRANCH_NAME}
     - docker push ${CI_TAG_NAME} --all-tags
   cache: []

@@ -79,7 +79,7 @@ prepare:install_dependencies:
   artifacts:
     paths:
       - datasets/$FAMILY/test/test.diff
-    when: always
+    when: on_failure
 
 test:balto-slavic:
   extends: .test-job

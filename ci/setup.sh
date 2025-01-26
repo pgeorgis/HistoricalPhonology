@@ -8,5 +8,3 @@ python -m ensurepip --upgrade
 pip install --upgrade pip
 pip install --upgrade setuptools
 pip install -r requirements.txt
-
-pip install -r phonUtils/requirements.txt

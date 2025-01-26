@@ -7,7 +7,7 @@ if [ "$OS_TYPE" == "Darwin" ]; then
     brew install python@3.12 gfortran
 elif [ "$OS_TYPE" == "Linux" ]; then
     if [ -f "/etc/alpine-release" ]; then
-        apk add --no-cache python3 gfortran git
+        apk add --no-cache python3 python3-dev gfortran git
     else
         echo "Unsupported OS."
         exit 1

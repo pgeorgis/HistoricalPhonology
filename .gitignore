@@ -1,6 +1,8 @@
 **/*.xlsx
 **/.DS_Store
 datasets/*/scripts/
+datasets/*/test/test.diff
 __pycache__/
 venv/
+.venv/
 **/.idea/

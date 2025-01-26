@@ -26,16 +26,7 @@ Four example datasets with sound changes are included:
 - Sinosphere (Sinitic + Sino-Korean, Sino-Japanese, and Sino-Vietnamese), with Classical Chinese as the ancestral variety
 
 # Setup 
-When setting up for the first time, please create and activate the virtual environment (venv) and install required packages. After the initial set up, only activation of the venv is required. 
-
-- Create the virtual environment:
-
-`python3 -m venv venv`
-
-- Activate virtual environment:
-
-`source venv/bin/activate`
-
-- Install required packages:
-
-`venv/bin/pip3 install -r requirements.txt`
+When setting up for the first time, please create and activate the virtual environment (venv) and install required packages. After the initial set up, only activation of the venv is required.
+All of this can be done by running the convenience script `./ci/setup.sh` from the root directory of the project.
+```bash
+./ci/setup.sh

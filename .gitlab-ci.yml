@@ -64,7 +64,7 @@ prepare:install_dependencies:
     - prepare:ci
   interruptible: true
   script:
-    - ./setup.sh
+    - ./ci/setup.sh
   cache:
     <<: *commit-cache
     policy: pull-push

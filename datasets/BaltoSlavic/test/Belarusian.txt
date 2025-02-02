@@ -1,10 +1,10 @@
-Belarusian: 61.6% [146/237]
+Belarusian: 60.1% [146/243]
 Average 7.3 innovations
-Average similarity of predicted forms to etyma: 84.47%
+Average similarity of predicted forms to etyma: 83.44%
 
-Belarusian phones: 40 consonants, 18 vowels
+Belarusian phones: 40 consonants, 19 vowels
 Consonants: b, bʲ, b̥, d, d̥, d̥ʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, v, vʲ, w, x, xʲ, z, zʲ, z̥, ɣ, ɣʲ, ɫ, ʂ, ʃ, ʐ, ʐ̊, ʣʲ, ʤ̥, ʦ, ʦʲ, ʧ
-Vowels: a, e, i, u, æ, ɨ, ɵ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ
+Vowels: a, e, i, u, æ, ɨ, ɵ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Belarusian: */vˈons/ - /aʣʲˈin/ <адзін> [-0.83]
@@ -26,6 +26,44 @@ jˈɛns > ˈons	Word-initial /je/ > /o/
 STAGE 4: RUTHENIAN
 ˈons > vˈons	/v/ epenthesis word initially before stressed /o, u/
 vˈons		Final form
+
+<Proto-Balto-Slavic "COAL": /aŋˀɡlís/ <anˀglís>
+	>Belarusian: */aˈŋɣˈolʲ/ - /vˈuɣalʲ/ <вугаль> [-0.5]
+aŋˀɡlís		Etymon
+STAGE 1: PROTO-SLAVIC
+aŋˀɡlís > oŋˀɡlís	Short /a/ > /o/
+oŋˀɡlís > oŋˀɡlîs	Non-acuted accented syllables acquire falling pitch
+oŋˀɡlîs > oŋˀɡlî	Loss of nominal/adjectival /-s/ suffix
+oŋˀɡlî > oŋˀɡlĭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+oŋˀɡlĭ̂ > ôŋˀɡlĭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: COMMON SLAVIC
+ôŋˀɡlĭ > ôŋ̌ɡlĭ	Glottalization in old acute syllables becomes rising pitch
+ôŋ̌ɡlĭ > ôŋ̌ɡlʲĭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+ôŋ̌ɡlʲĭ > ˈoˈŋɡlʲĭ	Pitch accent becomes stress accent
+ˈoˈŋɡlʲĭ > ˈoˈŋɡlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ˈoˈŋɡlʲ > oˈŋɡˈolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+STAGE 4: RUTHENIAN
+oˈŋɡˈolʲ > oˈŋɣˈolʲ	Lenition: /ɡ/ > /ɣ/
+STAGE 5: BELARUSIAN
+oˈŋɣˈolʲ > aˈŋɣˈolʲ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+aˈŋɣˈolʲ		Final form
+
+<Proto-Slavic "COAL": /õːˀɡlĭ/ <ǫ̀glь>
+	>Belarusian: */uɣˈolʲ/ - /vˈuɣalʲ/ <вугаль> [-0.57]
+õːˀɡlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+õːˀɡlĭ > õ̌ːɡlĭ	Glottalization in old acute syllables becomes rising pitch
+õ̌ːɡlĭ > õ̌ːɡlʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+õ̌ːɡlʲĭ > ˈõːɡlʲĭ	Pitch accent becomes stress accent
+ˈõːɡlʲĭ > ˈõɡlʲĭ	Loss of vowel length
+ˈõɡlʲĭ > ˈõɡlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ˈõɡlʲ > õɡˈolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+õɡˈolʲ > uɡˈolʲ	Vowel denasalization: /õ/ > /u/
+STAGE 3: RUTHENIAN
+uɡˈolʲ > uɣˈolʲ	Lenition: /ɡ/ > /ɣ/
+uɣˈolʲ		Final form
 
 <Proto-Balto-Slavic "NUT": /arái̯ˀsas/ <aráiˀsas>
 	>Belarusian: */arˈɛs/ - /arˈɛx/ <арэх> [-0.2]
@@ -85,6 +123,41 @@ orʲˈeɫ > orˈeɫ	Palatalization lost on /r/
 orˈeɫ > orˈɛɫ	/i, e/ > /ɨ, ɛ/ after non-palatal consonants
 orˈɛɫ > arˈɛɫ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 arˈɛɫ		Final form
+
+<Proto-Balto-Slavic "APPLE": /áːˀboːl/ <ā́ˀbōl>
+	>Belarusian: */jˈæbaɫ/ - /jˈabɫɨk/ <яблык> [-0.57]
+áːˀboːl		Etymon
+STAGE 1: PROTO-SLAVIC
+áːˀboːl > áˀboːl	Long /aː/ shortened
+áˀboːl > áˀbal	Long /oː/ > /a/
+áˀbal > aˀbal	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+aˀbal > ǎbal	Glottalization in old acute syllables becomes rising pitch
+ǎbal > jǎbal	Addition of /j/ before word-initial front vowels
+STAGE 3: EAST SLAVIC
+jǎbal > jˈabal	Pitch accent becomes stress accent
+jˈabal > jˈabaɫ	Non-palatalized /l/ > /ɫ/
+STAGE 4: BELARUSIAN
+jˈabaɫ > jˈæbaɫ	/a/ > /æ/ after palatal consonants
+jˈæbaɫ		Final form
+
+<Proto-Slavic "APPLE": /aˀblŭko/ <àblъko>
+	>Belarusian: */jˈæbˈowka/ - /jˈabɫɨk/ <яблык> [-0.56]
+aˀblŭko		Etymon
+STAGE 1: COMMON SLAVIC
+aˀblŭko > ǎblŭko	Glottalization in old acute syllables becomes rising pitch
+ǎblŭko > jǎblŭko	Addition of /j/ before word-initial front vowels
+STAGE 2: EAST SLAVIC
+jǎblŭko > jˈablŭko	Pitch accent becomes stress accent
+jˈablŭko > jˈablko	Loss of weak yers /ĭ, ŭ/ > ∅
+jˈablko > jˈabˈolko	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+jˈabˈolko > jˈabˈoɫko	Non-palatalized /l/ > /ɫ/
+STAGE 3: RUTHENIAN
+jˈabˈoɫko > jˈabˈowko	/ɫ/ > /w/ in syllable coda
+STAGE 4: BELARUSIAN
+jˈabˈowko > jˈabˈowka	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+jˈabˈowka > jˈæbˈowka	/a/ > /æ/ after palatal consonants
+jˈæbˈowka		Final form
 
 <Proto-Balto-Slavic "EIGHT": /asʲtóː/ <aśtṓ>
 	>Belarusian: */astˈa/ - /vˈosʲem/ <восем> [-0.86]
@@ -553,6 +626,42 @@ krûːĭ > krˈuːĭ	Pitch accent becomes stress accent
 krˈuːĭ > krˈuĭ	Loss of vowel length
 krˈuĭ > krˈu	Loss of weak yers /ĭ, ŭ/ > ∅
 krˈu		Final form
+
+<Proto-Balto-Slavic "PEOPLE": /ljáu̯dis/ <ljáudis>
+	>Belarusian: */ɫjˈɵd̥ʲ/ - /lʲˈʉʣʲi/ <людзі> [-0.86]
+ljáu̯dis		Etymon
+STAGE 1: PROTO-SLAVIC
+ljáu̯dis > ljúːdis	/au̯/ > /uː/
+ljúːdis > ljûːdis	Non-acuted accented syllables acquire falling pitch
+ljûːdis > ljûːdi	Loss of nominal/adjectival /-s/ suffix
+ljûːdi > ljŭ̂ːdĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+ljŭ̂ːdĭ > ljŭ̂ːdʲĭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+ljŭ̂ːdʲĭ > ljˈŭːdʲĭ	Pitch accent becomes stress accent
+ljˈŭːdʲĭ > ljˈŭdʲĭ	Loss of vowel length
+ljˈŭdʲĭ > ljˈŭdʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ljˈŭdʲ > ljˈodʲ	Strong yers /ĭ, ŭ/ > /e, o/
+ljˈodʲ > ɫjˈodʲ	Non-palatalized /l/ > /ɫ/
+STAGE 4: NORTHEAST SLAVIC
+ɫjˈodʲ > ɫjˈod̥ʲ	Final obstruent devoicing
+ɫjˈod̥ʲ > ɫjˈɵd̥ʲ	/o/ > /ɵ/ after palatal consonants
+ɫjˈɵd̥ʲ		Final form
+
+<Proto-Slavic "PEOPLE": /ʎûːdĭje/ <ľȗdьje>
+	>Belarusian: */lʲˈuʣʲja/ - /lʲˈʉʣʲi/ <людзі> [-0.38]
+ʎûːdĭje		Etymon
+STAGE 1: COMMON SLAVIC
+ʎûːdĭje > ʎûːdʲĭje	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʎûːdʲĭje > lʲûːdʲĭje	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
+lʲûːdʲĭje > lʲˈuːdʲĭje	Pitch accent becomes stress accent
+lʲˈuːdʲĭje > lʲˈudʲĭje	Loss of vowel length
+lʲˈudʲĭje > lʲˈudʲje	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: BELARUSIAN
+lʲˈudʲje > lʲˈuʣʲje	Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
+lʲˈuʣʲje > lʲˈuʣʲja	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+lʲˈuʣʲja		Final form
 
 <Proto-Balto-Slavic "BRAIN": /masɡás/ <masgás>
 	>Belarusian: */mˈoz̥ɡ̊/ - /mˈoz̥x/ <мозг> [-0.29]

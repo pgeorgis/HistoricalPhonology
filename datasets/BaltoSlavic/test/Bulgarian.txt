@@ -1,6 +1,6 @@
-Bulgarian: 38.5% [115/299]
+Bulgarian: 37.7% [115/305]
 Average 6.1 innovations
-Average similarity of predicted forms to etyma: 73.65%
+Average similarity of predicted forms to etyma: 73.13%
 
 Bulgarian phones: 36 consonants, 11 vowels
 Consonants: b, bʲ, b̥, d, dʲ, d̥, f, j, k, l, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, tʲ, v, vʲ, x, z, z̥, ɡ, ɡ̊, ɫ, ʃ, ʒ, ʒ̊, ʦ, ʦʲ, ʧ
@@ -35,6 +35,32 @@ jˈasɐn		Final form
 	>Bulgarian: */jˈɑsnʊ/ - /jˈasɛn/ <ясен> [-0.5]
 jˈɑsnʊ		Etymon
 jˈɑsnʊ		Final form
+
+<Proto-Slavic "COAL": /õːˀɡlĭ/ <ǫ̀glь>
+	>Bulgarian: */ˈɤɡɐɫ/ - /vˈɤɡlɛn/ <въглен> [-0.57]
+õːˀɡlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+õːˀɡlĭ > õ̌ːɡlĭ	Glottalization in old acute syllables becomes rising pitch
+õ̌ːɡlĭ > õ̌ːɡlʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+õ̌ːɡlʲĭ > õ̌ːɡlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+õ̌ːɡlʲ > ˈõːɡlʲ	Pitch accent becomes stress accent
+ˈõːɡlʲ > ˈõɡlʲ	Loss of vowel length
+ˈõɡlʲ > ˈɤɡlʲ	Vowel denasalization: /õ/ > /ɤ/
+ˈɤɡlʲ > ˈɤɡɤlʲ	Fleeting vowel epenthesis to break up consonant clusters
+STAGE 4: BULGARIAN
+ˈɤɡɤlʲ > ˈɤɡɤl	Loss of palatalization except before stressed yat <ě> or /j/
+ˈɤɡɤl > ˈɤɡɤɫ	/l/ darkening
+ˈɤɡɤɫ > ˈɤɡɐɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ˈɤɡɐɫ		Final form
+
+<Old Church Slavonic "COAL": /ˈɔ̃ɡlɪ/ <ѫгль>
+	>Bulgarian: */ˈɔ̃ɡɫɪ/ - /vˈɤɡlɛn/ <въглен> [-0.86]
+ˈɔ̃ɡlɪ		Etymon
+STAGE 1: BULGARIAN
+ˈɔ̃ɡlɪ > ˈɔ̃ɡɫɪ	/l/ darkening
+ˈɔ̃ɡɫɪ		Final form
 
 <Proto-Slavic "NUT": /orɛ̌ːxŭ/ <orě̀xъ>
 	>Bulgarian: */orʲˈax/ - /ˈɔrɛx/ <орех> [-0.83]
@@ -87,6 +113,30 @@ STAGE 1: BULGARIAN
 rˈɑlɔ > rˈɑɫɔ	/l/ darkening
 rˈɑɫɔ > rˈɑɫo	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 rˈɑɫo		Final form
+
+<Proto-Slavic "APPLE": /aˀblŭko/ <àblъko>
+	>Bulgarian: */jˈabɐɫko/ - /jˈabɐɫkɐ/ <ябълка> [-0.12]
+aˀblŭko		Etymon
+STAGE 1: COMMON SLAVIC
+aˀblŭko > ǎblŭko	Glottalization in old acute syllables becomes rising pitch
+ǎblŭko > jǎblŭko	Addition of /j/ before word-initial front vowels
+STAGE 2: SOUTH SLAVIC
+jǎblŭko > jǎbl̩ko	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+jǎbl̩ko > jˈabl̩ko	Pitch accent becomes stress accent
+STAGE 4: BULGARIAN
+jˈabl̩ko > jˈabɫ̩ko	/l/ darkening
+jˈabɫ̩ko > jˈabɤɫko	/ɤ/ inserted before syllabic liquids
+jˈabɤɫko > jˈabɐɫko	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+jˈabɐɫko		Final form
+
+<Old Church Slavonic "APPLE": /jˈablʊkɔ/ <аблъко>
+	>Bulgarian: */jˈabɫʊko/ - /jˈabɐɫkɐ/ <ябълка> [-0.38]
+jˈablʊkɔ		Etymon
+STAGE 1: BULGARIAN
+jˈablʊkɔ > jˈabɫʊkɔ	/l/ darkening
+jˈabɫʊkɔ > jˈabɫʊko	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+jˈabɫʊko		Final form
 
 <Old Church Slavonic "EIGHT": /ˈɔsmɪ/ <осмь>
 	>Bulgarian: */ˈɔsmɪ/ - /ˈɔsɛm/ <осем> [-0.4]
@@ -411,6 +461,33 @@ STAGE 1: BULGARIAN
 lˈɛdʊ > lʲˈɛdʊ	Palatalization before front vowels
 lʲˈɛdʊ > lʲˈadʊ	/ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 lʲˈadʊ		Final form
+
+<Proto-Slavic "PEOPLE": /ʎûːdĭje/ <ľȗdьje>
+	>Bulgarian: */ɫudˈɛ/ - /lʲˈudɛ/ <люде> [-0.67]
+ʎûːdĭje		Etymon
+STAGE 1: COMMON SLAVIC
+ʎûːdĭje > ʎûːdʲĭje	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʎûːdʲĭje > ʎûːdʲje	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʎûːdʲje > ʎuːdʲjê	Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ > /VV̂/
+ʎuːdʲjê > ʎuːdʲjˈe	Pitch accent becomes stress accent
+ʎuːdʲjˈe > ʎudʲjˈe	Loss of vowel length
+STAGE 4: BULGARIAN
+ʎudʲjˈe > ʎudʲˈe	Loss of palatalization except before stressed yat <ě> or /j/
+ʎudʲˈe > ludʲˈe	/ɲ, ʎ/ merged with /n, l/
+ludʲˈe > ɫudʲˈe	/l/ darkening
+ɫudʲˈe > ɫudˈe	Loss of remaining palatalization except before stressed /a/
+ɫudˈe > ɫudˈɛ	Mid vowels open: /e, o/ > /ɛ, ɔ/
+ɫudˈɛ		Final form
+
+<Old Church Slavonic "PEOPLE": /lʲˈudɪjɛ/ <людьѥ>
+	>Bulgarian: */ɫˈudɪjɛ/ - /lʲˈudɛ/ <люде> [-0.57]
+lʲˈudɪjɛ		Etymon
+STAGE 1: BULGARIAN
+lʲˈudɪjɛ > lˈudɪjɛ	Loss of palatalization except before stressed yat <ě> or /j/
+lˈudɪjɛ > ɫˈudɪjɛ	/l/ darkening
+ɫˈudɪjɛ		Final form
 
 <Old Church Slavonic "HUSBAND": /mˈɔ̃ʒʊ/ <мѫжь>
 	>Bulgarian: */mˈɔ̃ʒʊ/ - /mˈɤʒ̊/ <мъж> [-0.5]

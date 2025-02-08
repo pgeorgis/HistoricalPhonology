@@ -408,15 +408,15 @@ def toSorbian(word, **kwargs):
     word.sub('l(?!ʲ)', 'w', description='Non-palatalized /l/ > /ɫ/ > /w/')
     word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
 
-    # Loss of palatalization except before /i, e, j/
-    word.sub('ʲ(?!ˈ?[ieɛj])', '', description='Loss of palatalization except before front vowels')
-
     # /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
     word.multisub(
         patterns=['tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
         repls=['ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
         description='Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/'
     )
+
+    # Loss of palatalization except before /i, e, j/
+    word.sub('ʲ(?!ˈ?[ieɛj])', '', description='Loss of palatalization except before front vowels')
 
     # Loss of vowel length distinctions
     word.sub('ː', '', description='Loss of vowel length distinctions')
@@ -434,9 +434,9 @@ def toUpperSorbian(word, **kwargs):
 
     # /v, vʲ/ > /β, ɥ/
     word.multisub(
-        patterns=['v', '[vβ]ʲ'],
-        repls=['β', 'ɥ'],
-        description='/v, vʲ/ > /β, ɥ/'
+        patterns=['v', '[vβw]ʲ'],
+        repls=['w', 'ɥ'],
+        description='/v, vʲ/ > /w, ɥ/'
     )
 
     return word

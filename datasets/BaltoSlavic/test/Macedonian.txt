@@ -1,6 +1,6 @@
-Macedonian: 38.4% [113/294]
+Macedonian: 38.3% [113/295]
 Average 5.9 innovations
-Average similarity of predicted forms to etyma: 75.57%
+Average similarity of predicted forms to etyma: 75.69%
 
 Macedonian phones: 32 consonants, 14 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɡ, ɡ̊, ɫ, ɲ, ɾ, ʃ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩
@@ -413,6 +413,27 @@ kɔ̃sˈɑtʲi > kɔ̃sˈɑti	Loss of palatalization
 kɔ̃sˈɑti > kˈɔ̃sɑti	Stress fixed on antepenultimate syllable
 kˈɔ̃sɑti > kˈõsɑti	Mid vowels: /e, o/ > /ɛ, o/
 kˈõsɑti		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Macedonian: */ʧtˈo/ - /ʃtˈo/ <што> [-0.25]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʧʲto > ʧʲtˈo	Unaccented words acquire stress on penultimate syllable
+STAGE 4: MACEDONIAN
+ʧʲtˈo > ʧtˈo	Loss of palatalization
+ʧtˈo		Final form
+
+<Old Church Slavonic "WHAT": /ʧɪtˈɔ/ <чьто>
+	>Macedonian: */ʧˈɪto/ - /ʃtˈo/ <што> [-0.8]
+ʧɪtˈɔ		Etymon
+STAGE 1: MACEDONIAN
+ʧɪtˈɔ > ʧˈɪtɔ	Stress fixed on antepenultimate syllable
+ʧˈɪtɔ > ʧˈɪto	Mid vowels: /e, o/ > /ɛ, o/
+ʧˈɪto		Final form
 
 <Proto-Slavic "STONE": /kaˀmɨ/ <kàmy>
 	>Macedonian: */kˈami/ - /kˈamɛn/ <камен> [-0.33]
@@ -970,27 +991,18 @@ STAGE 1: MACEDONIAN
 zˈɔ̃bʊ > zˈõbʊ	Mid vowels: /e, o/ > /ɛ, o/
 zˈõbʊ		Final form
 
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Macedonian: */ɡˈõs/ - /ɡˈuska/ <гуска> [-0.67]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: SOUTHEAST SLAVIC
-ɡɔ̃̂ːsʲ > ɡˈɔ̃ːsʲ	Pitch accent becomes stress accent
-ɡˈɔ̃ːsʲ > ɡˈɔ̃sʲ	Loss of vowel length
-STAGE 4: MACEDONIAN
-ɡˈɔ̃sʲ > ɡˈɔ̃s	Loss of palatalization
-ɡˈɔ̃s > ɡˈõs	Mid vowels: /e, o/ > /ɛ, o/
-ɡˈõs		Final form
-
-<Old Church Slavonic "GOOSE": /ɡˈɔ̃sɪ/ <гѫсь>
-	>Macedonian: */ɡˈõsɪ/ - /ɡˈuska/ <гуска> [-0.67]
-ɡˈɔ̃sɪ		Etymon
-STAGE 1: MACEDONIAN
-ɡˈɔ̃sɪ > ɡˈõsɪ	Mid vowels: /e, o/ > /ɛ, o/
-ɡˈõsɪ		Final form
+<Proto-Slavic "GOOSE": /ɡõ̂ːsŭka/ <gǫ̑sъka>
+	>Macedonian: */ɡˈaska/ - /ɡˈuska/ <гуска> [-0.17]
+ɡõ̂ːsŭka		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡõ̂ːsŭka > ɡõ̂ːska	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SOUTHEAST SLAVIC
+ɡõ̂ːska > ɡˈõːska	Pitch accent becomes stress accent
+ɡˈõːska > ɡˈõska	Loss of vowel length
+ɡˈõska > ɡˈɤska	Vowel denasalization: /õ/ > /ɤ/
+STAGE 3: MACEDONIAN
+ɡˈɤska > ɡˈaska	/ɤ/ merged with /a/ elsewhere
+ɡˈaska		Final form
 
 <Old Church Slavonic "WINTER": /zimˈɑ/ <зима>
 	>Macedonian: */zˈimɑ/ - /zˈima/ <зима> [-0.2]

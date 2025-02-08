@@ -1,6 +1,6 @@
-Štokavian: 49.6% [131/264]
+Štokavian: 49.2% [131/266]
 Average 6.3 innovations
-Average similarity of predicted forms to etyma: 80.74%
+Average similarity of predicted forms to etyma: 80.82%
 
 Štokavian phones: 28 consonants, 27 vowels
 Consonants: b, d, d̥, j, k, l, m, n, p, r, r̩̂, r̩̂ː, r̩̂, ř̩, s, t, x, z, ɡ, ɡ̊, ɲ, ʃ, ʋ, ʎ, ʒ, ʦ, ʧ, ʨ
@@ -735,6 +735,31 @@ krǎːva > krǎːʋa	/v/ > /ʋ/
 STAGE 4: ŠTOKAVIAN
 krǎːʋa > krâːʋa	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 krâːʋa		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Štokavian: */k̂s/ - /ʃtô/ <štȍ> [-1.0]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: SOUTH SLAVIC
+kŭ̂s > k̂s	Loss of weak yers /ĭ, ŭ/ > ∅
+k̂s		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Štokavian: */ʧtô/ - /ʃtô/ <štȍ> [-0.25]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHWEST SLAVIC
+ʧʲto > ʧto	Loss of palatalization
+STAGE 4: ŠTOKAVIAN
+ʧto > ʧtô	Falling tones added to unaccented monosyllabic words
+ʧtô		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Štokavian: */kâma/ - /kâmeːn/ <kȁmēn> [-0.43]
@@ -1668,37 +1693,28 @@ vʲêʧʲer > vêʧer	Loss of palatalization
 vêʧer > ʋêʧer	/v/ > /ʋ/
 ʋêʧer		Final form
 
-<Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
-	>Štokavian: */zûːs/ - /ɡûska/ <gȕska> [-0.67]
-zʲansís		Etymon
+<Proto-Balto-Slavic "GOOSE": /zʲanskaːˀ/ <źanskāˀ>
+	>Štokavian: */zûːska/ - /ɡûska/ <gȕska> [-0.29]
+zʲanskaːˀ		Etymon
 STAGE 1: PROTO-SLAVIC
-zʲansís > zʲonsís	Short /a/ > /o/
-zʲonsís > zʲonsîs	Non-acuted accented syllables acquire falling pitch
-zʲonsîs > zʲonsî	Loss of nominal/adjectival /-s/ suffix
-zʲonsî > zʲonsĭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-zʲonsĭ̂ > zʲônsĭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
-zʲônsĭ > zʲõ̂ːsĭ	Vowels nasalized before NC syllable coda
-zʲõ̂ːsĭ > zõ̂ːsĭ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-STAGE 2: COMMON SLAVIC
-zõ̂ːsĭ > zõ̂ːsʲĭ	Palatalization before front vowels
-STAGE 3: SOUTH SLAVIC
-zõ̂ːsʲĭ > zõ̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 4: SOUTHWEST SLAVIC
-zõ̂ːsʲ > zõ̂ːs	Loss of palatalization
-STAGE 5: ŠTOKAVIAN
-zõ̂ːs > zûːs	Denasalization: /õ/ > /uː/
-zûːs		Final form
+zʲanskaːˀ > zʲonskaːˀ	Short /a/ > /o/
+zʲonskaːˀ > zʲonskaˀ	Long /aː/ shortened
+zʲonskaˀ > zʲonska	Acute lost in unaccented syllables
+zʲonska > zʲônska	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+zʲônska > zʲõ̂ːska	Vowels nasalized before NC syllable coda
+zʲõ̂ːska > zõ̂ːska	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: ŠTOKAVIAN
+zõ̂ːska > zûːska	Denasalization: /õ/ > /uː/
+zûːska		Final form
 
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Štokavian: */ɡɔ̃̂ːs/ - /ɡûska/ <gȕska> [-0.83]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: SOUTHWEST SLAVIC
-ɡɔ̃̂ːsʲ > ɡɔ̃̂ːs	Loss of palatalization
-ɡɔ̃̂ːs		Final form
+<Proto-Slavic "GOOSE": /ɡõ̂ːsŭka/ <gǫ̑sъka>
+	>Štokavian: */ɡûːska/ - /ɡûska/ <gȕska> [-0.14]
+ɡõ̂ːsŭka		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡõ̂ːsŭka > ɡõ̂ːska	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: ŠTOKAVIAN
+ɡõ̂ːska > ɡûːska	Denasalization: /õ/ > /uː/
+ɡûːska		Final form
 
 <Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
 	>Štokavian: */zǐma/ - /zǐːma/ <zíma> [-0.17]

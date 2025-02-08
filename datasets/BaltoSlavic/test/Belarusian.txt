@@ -1,6 +1,6 @@
-Belarusian: 60.1% [146/243]
+Belarusian: 60.0% [147/245]
 Average 7.3 innovations
-Average similarity of predicted forms to etyma: 83.44%
+Average similarity of predicted forms to etyma: 83.2%
 
 Belarusian phones: 40 consonants, 19 vowels
 Consonants: b, bʲ, b̥, d, d̥, d̥ʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, v, vʲ, w, x, xʲ, z, zʲ, z̥, ɣ, ɣʲ, ɫ, ʂ, ʃ, ʐ, ʐ̊, ʣʲ, ʤ̥, ʦ, ʦʲ, ʧ
@@ -552,6 +552,30 @@ kˈusʲtʲi > kˈusʲtʲ	Loss of final /i/ on verbal infinitives
 STAGE 5: BELARUSIAN
 kˈusʲtʲ > kˈusʲʦʲ	Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
 kˈusʲʦʲ		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Belarusian: */ks/ - /ʂtˈo/ <што> [-1.0]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: EAST SLAVIC
+kŭ̂s > kˈŭs	Pitch accent becomes stress accent
+kˈŭs > ks	Loss of weak yers /ĭ, ŭ/ > ∅
+ks		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Belarusian: */ʧtˈo/ - /ʂtˈo/ <што> [-0.25]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+ʧʲto > ʧto	Regressive palatalization assimilation
+ʧto > ʧtˈo	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+ʧtˈo		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Belarusian: */kˈama/ - /kˈamʲenʲ/ <камень> [-0.5]
@@ -1240,19 +1264,6 @@ zˈõːsʲĭ > zˈõsʲĭ	Loss of vowel length
 zˈõsʲĭ > zˈõsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 zˈõsʲ > zˈusʲ	Vowel denasalization: /õ/ > /u/
 zˈusʲ		Final form
-
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Belarusian: */ɣˈɔ̃sʲ/ - /ɣˈusʲ/ <гусь> [-0.33]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡˈɔ̃ːsʲĭ	Pitch accent becomes stress accent
-ɡˈɔ̃ːsʲĭ > ɡˈɔ̃sʲĭ	Loss of vowel length
-ɡˈɔ̃sʲĭ > ɡˈɔ̃sʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: RUTHENIAN
-ɡˈɔ̃sʲ > ɣˈɔ̃sʲ	Lenition: /ɡ/ > /ɣ/
-ɣˈɔ̃sʲ		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Belarusian: */zʲˈemʲa/ - /zʲæmlʲˈæ/ <зямля> [-0.62]
@@ -2513,6 +2524,20 @@ zˈõb > zˈub	Vowel denasalization: /õ/ > /u/
 STAGE 3: NORTHEAST SLAVIC
 zˈub > zˈub̥	Final obstruent devoicing
 zˈub̥		Final form
+
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Belarusian: /ɣˈusʲ/ <гусь> (6 changes)
+ɡõ̂ːsĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡõ̂ːsʲĭ > ɡˈõːsʲĭ	Pitch accent becomes stress accent
+ɡˈõːsʲĭ > ɡˈõsʲĭ	Loss of vowel length
+ɡˈõsʲĭ > ɡˈõsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡˈõsʲ > ɡˈusʲ	Vowel denasalization: /õ/ > /u/
+STAGE 3: RUTHENIAN
+ɡˈusʲ > ɣˈusʲ	Lenition: /ɡ/ > /ɣ/
+ɣˈusʲ		Final form
 
 <Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
 	>Belarusian: /zʲimˈa/ <зима> (7 changes)

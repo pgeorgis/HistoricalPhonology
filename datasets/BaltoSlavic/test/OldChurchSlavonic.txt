@@ -1,6 +1,6 @@
-Old Church Slavonic: 0.0% [0/152]
+Old Church Slavonic: 0.0% [0/153]
 Average 0 innovations
-Average similarity of predicted forms to etyma: 47.89%
+Average similarity of predicted forms to etyma: 47.76%
 
 Old Church Slavonic phones: 22 consonants, 23 vowels
 Consonants: b, d, j, k, l, lʲ, m, n, nʲ, p, r, rʲ, s, t, v, x, z, ɡ, ʃ, ʒ, ʦ, ʧ
@@ -409,6 +409,17 @@ kõːsǎtʲi > kõːsˈatʲi	Pitch accent becomes stress accent
 kõːsˈatʲi > kõsˈatʲi	Loss of vowel length
 kõsˈatʲi > kɤsˈatʲi	Vowel denasalization: /õ/ > /ɤ/
 kɤsˈatʲi		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Old Church Slavonic: */ʧʲtˈo/ - /ʧɪtˈɔ/ <чьто> [-0.4]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʧʲto > ʧʲtˈo	Unaccented words acquire stress on penultimate syllable
+ʧʲtˈo		Final form
 
 <Proto-Slavic "STONE": /kaˀmɨ/ <kàmy>
 	>Old Church Slavonic: */kˈamʲi/ - /kˈɑmɯ/ <камꙑ> [-0.5]
@@ -1015,17 +1026,18 @@ zˈõb > zˈɤb	Vowel denasalization: /õ/ > /ɤ/
 zˈɤb > zˈɤb̥	Final obstruent devoicing
 zˈɤb̥		Final form
 
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Old Church Slavonic: */ɡˈɔ̃sʲ/ - /ɡˈɔ̃sɪ/ <гѫсь> [-0.17]
-ɡɔ̃̂ːsĭ		Etymon
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Old Church Slavonic: */ɡˈɤsʲ/ - /ɡˈɔ̃sɪ/ <гѫсь> [-0.5]
+ɡõ̂ːsĭ		Etymon
 STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
 STAGE 2: SOUTH SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡõ̂ːsʲĭ > ɡõ̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHEAST SLAVIC
-ɡɔ̃̂ːsʲ > ɡˈɔ̃ːsʲ	Pitch accent becomes stress accent
-ɡˈɔ̃ːsʲ > ɡˈɔ̃sʲ	Loss of vowel length
-ɡˈɔ̃sʲ		Final form
+ɡõ̂ːsʲ > ɡˈõːsʲ	Pitch accent becomes stress accent
+ɡˈõːsʲ > ɡˈõsʲ	Loss of vowel length
+ɡˈõsʲ > ɡˈɤsʲ	Vowel denasalization: /õ/ > /ɤ/
+ɡˈɤsʲ		Final form
 
 <Proto-Slavic "WINTER": /zimaˀ/ <zimà>
 	>Old Church Slavonic: */zʲimˈa/ - /zimˈɑ/ <зима> [-0.33]

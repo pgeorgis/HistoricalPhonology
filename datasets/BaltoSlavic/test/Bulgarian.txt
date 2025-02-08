@@ -1,6 +1,6 @@
-Bulgarian: 37.7% [115/305]
+Bulgarian: 37.9% [116/306]
 Average 6.1 innovations
-Average similarity of predicted forms to etyma: 73.13%
+Average similarity of predicted forms to etyma: 73.44%
 
 Bulgarian phones: 36 consonants, 11 vowels
 Consonants: b, bʲ, b̥, d, dʲ, d̥, f, j, k, l, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, tʲ, v, vʲ, x, z, z̥, ɡ, ɡ̊, ɫ, ʃ, ʒ, ʒ̊, ʦ, ʦʲ, ʧ
@@ -397,6 +397,25 @@ kɔ̃sˈɑti > kɔ̃sˈɑtʲi	Palatalization before front vowels
 kɔ̃sˈɑtʲi > kɔ̃sˈɑti	Loss of palatalization except before stressed yat <ě> or /j/
 kɔ̃sˈɑti > kõsˈɑti	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 kõsˈɑti		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Bulgarian: */ʧtˈɔ/ - /ʃtˈɔ/ <що> [-0.25]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+ʧʲto > ʧʲtˈo	Unaccented words acquire stress on penultimate syllable
+STAGE 4: BULGARIAN
+ʧʲtˈo > ʧtˈo	Loss of palatalization except before stressed yat <ě> or /j/
+ʧtˈo > ʧtˈɔ	Mid vowels open: /e, o/ > /ɛ, ɔ/
+ʧtˈɔ		Final form
+
+<Old Church Slavonic "WHAT": /ʧɪtˈɔ/ <чьто>
+	>Bulgarian: */ʧɪtˈɔ/ - /ʃtˈɔ/ <що> [-0.4]
+ʧɪtˈɔ		Etymon
+ʧɪtˈɔ		Final form
 
 <Proto-Slavic "STONE": /kaˀmɨ/ <kàmy>
 	>Bulgarian: */kˈami/ - /kˈamɐk/ <камък> [-0.33]
@@ -945,25 +964,6 @@ vɫˈɪkʊ		Final form
 	>Bulgarian: */zˈɔ̃bʊ/ - /zˈɤb̥/ <зъб> [-0.5]
 zˈɔ̃bʊ		Etymon
 zˈɔ̃bʊ		Final form
-
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Bulgarian: */ɡˈɔ̃s/ - /ɡˈɤskɐ/ <гъска> [-0.67]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: SOUTH SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: SOUTHEAST SLAVIC
-ɡɔ̃̂ːsʲ > ɡˈɔ̃ːsʲ	Pitch accent becomes stress accent
-ɡˈɔ̃ːsʲ > ɡˈɔ̃sʲ	Loss of vowel length
-STAGE 4: BULGARIAN
-ɡˈɔ̃sʲ > ɡˈɔ̃s	Loss of palatalization except before stressed yat <ě> or /j/
-ɡˈɔ̃s		Final form
-
-<Old Church Slavonic "GOOSE": /ɡˈɔ̃sɪ/ <гѫсь>
-	>Bulgarian: */ɡˈɔ̃sɪ/ - /ɡˈɤskɐ/ <гъска> [-0.67]
-ɡˈɔ̃sɪ		Etymon
-ɡˈɔ̃sɪ		Final form
 
 <Proto-Slavic "WINTER": /zimaˀ/ <zimà>
 	>Bulgarian: */zimˈa/ - /zˈimɐ/ <зима> [-0.6]
@@ -2556,6 +2556,19 @@ zˈõːb > zˈõb	Loss of vowel length
 zˈõb > zˈɤb	Vowel denasalization: /õ/ > /ɤ/
 zˈɤb > zˈɤb̥	Final obstruent devoicing
 zˈɤb̥		Final form
+
+<Proto-Slavic "GOOSE": /ɡõ̂ːsŭka/ <gǫ̑sъka>
+	>Bulgarian: /ɡˈɤskɐ/ <гъска> (5 changes)
+ɡõ̂ːsŭka		Etymon
+STAGE 1: SOUTH SLAVIC
+ɡõ̂ːsŭka > ɡõ̂ːska	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SOUTHEAST SLAVIC
+ɡõ̂ːska > ɡˈõːska	Pitch accent becomes stress accent
+ɡˈõːska > ɡˈõska	Loss of vowel length
+ɡˈõska > ɡˈɤska	Vowel denasalization: /õ/ > /ɤ/
+STAGE 3: BULGARIAN
+ɡˈɤska > ɡˈɤskɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ɡˈɤskɐ		Final form
 
 <Proto-Slavic "STAR": /ɡvɛːzdǎ/ <gvě̄zdà>
 	>Bulgarian: /zvɛzdˈa/ <звезда> (7 changes)

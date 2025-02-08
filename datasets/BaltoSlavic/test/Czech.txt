@@ -1,6 +1,6 @@
-Czech: 47.2% [117/248]
+Czech: 46.8% [117/250]
 Average 8.1 innovations
-Average similarity of predicted forms to etyma: 80.39%
+Average similarity of predicted forms to etyma: 80.21%
 
 Czech phones: 34 consonants, 17 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, z̥, ɟ, ɦ, ɲ, ʃ, ʒ, ʒ̊, ʦ, ʧ, ˈl̩, ˈr̩
@@ -675,6 +675,33 @@ kusǎtʲ > kusatʲ	Loss of other pitch accents
 kusatʲ > kˈusatʲ	Stress fixed on first syllable
 kˈusatʲ > kˈusat	Loss of palatalization elsewhere
 kˈusat		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Czech: */kˈɛs/ - /ʦˈo/ <co> [-0.75]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+kŭ̂s > ks	Loss of weak yers /ĭ, ŭ/ > ∅
+ks > kɛs	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 3: CZECH
+kɛs > kˈɛs	Stress fixed on first syllable
+kˈɛs		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Czech: */ʧtˈo/ - /ʦˈo/ <co> [-0.5]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+ʧʲto > ʧto	Regressive palatalization assimilation
+STAGE 3: CZECH
+ʧto > ʧtˈo	Stress fixed on first syllable
+ʧtˈo		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Czech: */kˈaːma/ - /kˈaːmɛn/ <kámen> [-0.29]
@@ -1790,21 +1817,22 @@ zusʲ > zˈusʲ	Stress fixed on first syllable
 zˈusʲ > zˈus	Loss of palatalization elsewhere
 zˈus		Final form
 
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Czech: */ɦˈɔ̃s/ - /ɦˈusa/ <husa> [-0.6]
-ɡɔ̃̂ːsĭ		Etymon
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Czech: */ɦˈus/ - /ɦˈusa/ <husa> [-0.2]
+ɡõ̂ːsĭ		Etymon
 STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡõ̂ːsʲĭ > ɡõ̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: CZECH-SLOVAK
-ɡɔ̃̂ːsʲ > ɦɔ̃̂ːsʲ	/ɡ/ > /ɦ/
+ɡõ̂ːsʲ > ɦõ̂ːsʲ	/ɡ/ > /ɦ/
+ɦõ̂ːsʲ > ɦûːsʲ	Vowel denasalization: /õ/ > /u/
 STAGE 4: CZECH
-ɦɔ̃̂ːsʲ > ɦɔ̃̂sʲ	Non-final vowels shortened in words with circumflex accent
-ɦɔ̃̂sʲ > ɦɔ̃sʲ	Loss of other pitch accents
-ɦɔ̃sʲ > ɦˈɔ̃sʲ	Stress fixed on first syllable
-ɦˈɔ̃sʲ > ɦˈɔ̃s	Loss of palatalization elsewhere
-ɦˈɔ̃s		Final form
+ɦûːsʲ > ɦûsʲ	Non-final vowels shortened in words with circumflex accent
+ɦûsʲ > ɦusʲ	Loss of other pitch accents
+ɦusʲ > ɦˈusʲ	Stress fixed on first syllable
+ɦˈusʲ > ɦˈus	Loss of palatalization elsewhere
+ɦˈus		Final form
 
 <Proto-Slavic "EARTH": /zemʎǎ/ <zemľà>
 	>Czech: */zˈɛmla/ - /zˈɛmɲɛ/ <země> [-0.33]

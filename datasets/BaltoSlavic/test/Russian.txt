@@ -1,6 +1,6 @@
-Russian: 63.7% [158/248]
+Russian: 63.6% [159/250]
 Average 7.0 innovations
-Average similarity of predicted forms to etyma: 84.75%
+Average similarity of predicted forms to etyma: 84.5%
 
 Russian phones: 43 consonants, 17 vowels
 Consonants: b, bʲ, b̥, b̥ʲ, d, dʲ, d̥, d̥ʲ, f, fʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, v, vʲ, x, xʲ, z, zʲ, z̥, ɕː, ɡ, ɡʲ, ɡ̊, ɫ, ʂ, ʐ, ʐ̊, ʦ, ʨ
@@ -572,6 +572,32 @@ kˈõsʲtʲi > kˈusʲtʲi	Vowel denasalization: /õ/ > /u/
 STAGE 4: NORTHEAST SLAVIC
 kˈusʲtʲi > kˈusʲtʲ	Loss of final /i/ on verbal infinitives
 kˈusʲtʲ		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Russian: */ks/ - /ʂtˈo/ <что> [-1.0]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: EAST SLAVIC
+kŭ̂s > kˈŭs	Pitch accent becomes stress accent
+kˈŭs > ks	Loss of weak yers /ĭ, ŭ/ > ∅
+ks		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Russian: */ʨtˈo/ - /ʂtˈo/ <что> [-0.25]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+ʧʲto > ʧto	Regressive palatalization assimilation
+ʧto > ʧtˈo	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+STAGE 3: RUSSIAN
+ʧtˈo > ʨtˈo	/ʧ/ becomes soft /ʨ/
+ʨtˈo		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Russian: */kˈamə/ - /kˈamʲɪnʲ/ <камень> [-0.5]
@@ -1187,17 +1213,6 @@ zˈõːsʲĭ > zˈõsʲĭ	Loss of vowel length
 zˈõsʲĭ > zˈõsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 zˈõsʲ > zˈusʲ	Vowel denasalization: /õ/ > /u/
 zˈusʲ		Final form
-
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Russian: */ɡˈɔ̃sʲ/ - /ɡˈusʲ/ <гусь> [-0.33]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡˈɔ̃ːsʲĭ	Pitch accent becomes stress accent
-ɡˈɔ̃ːsʲĭ > ɡˈɔ̃sʲĭ	Loss of vowel length
-ɡˈɔ̃sʲĭ > ɡˈɔ̃sʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ɡˈɔ̃sʲ		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Russian: */zʲˈemʲe/ - /zʲɪmlʲˈa/ <земля> [-0.62]
@@ -2371,6 +2386,18 @@ zˈõb > zˈub	Vowel denasalization: /õ/ > /u/
 STAGE 3: NORTHEAST SLAVIC
 zˈub > zˈub̥	Final obstruent devoicing
 zˈub̥		Final form
+
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Russian: /ɡˈusʲ/ <гусь> (5 changes)
+ɡõ̂ːsĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
+STAGE 2: EAST SLAVIC
+ɡõ̂ːsʲĭ > ɡˈõːsʲĭ	Pitch accent becomes stress accent
+ɡˈõːsʲĭ > ɡˈõsʲĭ	Loss of vowel length
+ɡˈõsʲĭ > ɡˈõsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡˈõsʲ > ɡˈusʲ	Vowel denasalization: /õ/ > /u/
+ɡˈusʲ		Final form
 
 <Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
 	>Russian: /zʲɪmˈa/ <зима> (8 changes)

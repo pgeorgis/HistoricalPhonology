@@ -1,10 +1,10 @@
-Proto-Slavic: 26.9% [28/104]
+Proto-Slavic: 26.4% [28/106]
 Average 6.2 innovations
-Average similarity of predicted forms to etyma: 73.74%
+Average similarity of predicted forms to etyma: 73.32%
 
-Proto-Slavic phones: 22 consonants, 45 vowels
+Proto-Slavic phones: 22 consonants, 44 vowels
 Consonants: b, d, j, k, l, m, n, p, r, s, t, tʲ, v, x, z, ɡ, ɲ, ʃ, ʎ, ʒ, ʦ, ʧ
-Vowels: a, aˀ, âː, ǎ, ǎː, e, eˀ, ê, êː, ẽ, ẽ̂ː, ě, i, iˀ, îː, ĭ, ĭˀ, ĭ̂, ĭ̌, ĭ̌ː, ǐ, o, oˀ, ô, ôː, õː, õːˀ, õ̂ː, õ̌ː, ǒ, uː, ûː, ŭ, ŭ̂, ŭ̌, ǔ, ɔ̃̂ː, ɛː, ɛːˀ, ɛ̂ː, ɛ̌ː, ɨ, ɨˀ, ɨ̂ː, ɨ̌
+Vowels: a, aˀ, âː, ǎ, ǎː, e, eˀ, ê, êː, ẽ, ẽ̂ː, ě, i, iˀ, îː, ĭ, ĭˀ, ĭ̂, ĭ̌, ĭ̌ː, ǐ, o, oˀ, ô, ôː, õː, õːˀ, õ̂ː, õ̌ː, ǒ, uː, ûː, ŭ, ŭ̂, ŭ̌, ǔ, ɛː, ɛːˀ, ɛ̂ː, ɛ̌ː, ɨ, ɨˀ, ɨ̂ː, ɨ̌
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Proto-Slavic: */ɛ̂ːnŭs/ - /edǐnŭ/ <edìnъ> [-0.71]
@@ -308,6 +308,16 @@ karáːˀ > koráːˀ	Short /a/ > /o/
 koráːˀ > koráˀ	Long /aː/ shortened
 koráˀ > koraˀ	Acute glottalization replaces pitch accent on acute syllables
 koraˀ		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Proto-Slavic: */kŭ̂s/ - /ʧĭto/ <čьto> [-0.8]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+kŭ̂s		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Proto-Slavic: */kaˀma/ - /kaˀmɨ/ <kàmy> [-0.2]
@@ -756,7 +766,7 @@ wêʦerŭ > vêʦerŭ	/w/ > /v/
 vêʦerŭ		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
-	>Proto-Slavic: */zõ̂ːsĭ/ - /ɡɔ̃̂ːsĭ/ <gǫ̑sь> [-0.25]
+	>Proto-Slavic: */zõ̂ːsĭ/ - /ɡõ̂ːsĭ/ <gǫ̑sь> [-0.12]
 zʲansís		Etymon
 STAGE 1: PROTO-SLAVIC
 zʲansís > zʲonsís	Short /a/ > /o/
@@ -767,6 +777,18 @@ zʲonsĭ̂ > zʲônsĭ	Ivšić's Law: pitch accent shifted one syllable leftw
 zʲônsĭ > zʲõ̂ːsĭ	Vowels nasalized before NC syllable coda
 zʲõ̂ːsĭ > zõ̂ːsĭ	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 zõ̂ːsĭ		Final form
+
+<Proto-Balto-Slavic "GOOSE": /zʲanskaːˀ/ <źanskāˀ>
+	>Proto-Slavic: */zõ̂ːska/ - /ɡõ̂ːsŭka/ <gǫ̑sъka> [-0.3]
+zʲanskaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+zʲanskaːˀ > zʲonskaːˀ	Short /a/ > /o/
+zʲonskaːˀ > zʲonskaˀ	Long /aː/ shortened
+zʲonskaˀ > zʲonska	Acute lost in unaccented syllables
+zʲonska > zʲônska	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+zʲônska > zʲõ̂ːska	Vowels nasalized before NC syllable coda
+zʲõ̂ːska > zõ̂ːska	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+zõ̂ːska		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Proto-Slavic: */zêmɛː/ - /zemʎǎ/ <zemľà> [-0.67]

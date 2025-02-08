@@ -1,6 +1,6 @@
-Polish: 59.5% [147/247]
+Polish: 59.0% [147/249]
 Average 9.3 innovations
-Average similarity of predicted forms to etyma: 83.94%
+Average similarity of predicted forms to etyma: 83.56%
 
 Polish phones: 33 consonants, 12 vowels
 Consonants: b, b̥, d, d̥, f, j, k, l, m, n, p, r, s, t, v, w, w̃, x, z, z̥, ŋ, ɕ, ɡ, ɡ̊, ɲ, ʂ, ʈ͡ʂ, ʐ, ʐ̊, ʑ, ʥ, ʦ, ʨ
@@ -843,6 +843,37 @@ kˈɛ̃sʲtʲ > kˈɛ̃ɕʨ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, r
 kˈɛ̃ɕʨ > kˈɛɲɕʨ	ṼC > VNC
 kˈɛɲɕʨ		Final form
 
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Polish: */kˈas/ - /ʦˈɔ/ <co> [-0.75]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+kŭ̂s > ks	Loss of weak yers /ĭ, ŭ/ > ∅
+ks > kɛs	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 3: LECHITIC
+kɛs > kˈɛs	Stress fixed on penultimate syllable
+kˈɛs > kˈas	Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a
+kˈas		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Polish: */ʈ͡ʂtˈɔ/ - /ʦˈɔ/ <co> [-0.67]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+ʧʲto > ʧto	Regressive palatalization assimilation
+STAGE 3: LECHITIC
+ʧto > ʧtˈo	Stress fixed on penultimate syllable
+STAGE 4: MODERN POLISH
+ʧtˈo > ʈ͡ʂtˈo	/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
+ʈ͡ʂtˈo > ʈ͡ʂtˈɔ	/o/ > /ɔ/
+ʈ͡ʂtˈɔ		Final form
+
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Polish: */kˈama/ - /kˈamjɛɲ/ <kamień> [-0.43]
 káːˀmoː		Etymon
@@ -1653,22 +1684,23 @@ zˈɛ̃sʲ > zˈɛ̃ɕ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, n
 zˈɛ̃ɕ > zˈɛɲɕ	ṼC > VNC
 zˈɛɲɕ		Final form
 
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Polish: */ɡˈɔɲɕ/ - /ɡˈɛw̃ɕ/ <gęś> [-0.5]
-ɡɔ̃̂ːsĭ		Etymon
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Polish: */ɡˈɛɲɕ/ - /ɡˈɛw̃ɕ/ <gęś> [-0.33]
+ɡõ̂ːsĭ		Etymon
 STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
 STAGE 2: WEST SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ɡõ̂ːsʲĭ > ɡõ̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: LECHITIC
-ɡɔ̃̂ːsʲ > ɡɔ̃ːsʲ	Loss of pitch accent
-ɡɔ̃ːsʲ > ɡˈɔ̃ːsʲ	Stress fixed on penultimate syllable
+ɡõ̂ːsʲ > ɡõːsʲ	Loss of pitch accent
+ɡõːsʲ > ɡˈõːsʲ	Stress fixed on penultimate syllable
 STAGE 4: OLD POLISH
-ɡˈɔ̃ːsʲ > ɡˈɔ̃sʲ	Loss of vowel length
+ɡˈõːsʲ > ɡˈãːsʲ	Nasal vowels /ẽ/ and /õ/ merge as /ã/
+ɡˈãːsʲ > ɡˈɛ̃sʲ	Short /ã/ > /ɛ̃/
 STAGE 5: MODERN POLISH
-ɡˈɔ̃sʲ > ɡˈɔ̃ɕ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
-ɡˈɔ̃ɕ > ɡˈɔɲɕ	ṼC > VNC
-ɡˈɔɲɕ		Final form
+ɡˈɛ̃sʲ > ɡˈɛ̃ɕ	Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/
+ɡˈɛ̃ɕ > ɡˈɛɲɕ	ṼC > VNC
+ɡˈɛɲɕ		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Polish: */ʑˈɛmjɛ/ - /ʑˈɛmja/ <ziemia> [-0.17]

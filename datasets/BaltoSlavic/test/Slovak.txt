@@ -1,6 +1,6 @@
-Slovak: 56.0% [139/248]
+Slovak: 56.0% [140/250]
 Average 8.0 innovations
-Average similarity of predicted forms to etyma: 82.35%
+Average similarity of predicted forms to etyma: 82.15%
 
 Slovak phones: 36 consonants, 25 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɟ̊, ɡ̊, ɦ, ɫ, ɲ, ʃ, ʋ, ʎ, ʒ, ʒ̊, ʦ, ʧ, ˈr̩, ˈr̩ː, ˈɫ̩
@@ -664,6 +664,35 @@ korǎ > kora	Pitch accents are lost (neoacute: vowel length preserved)
 kora > kˈora	Stress fixed on first syllable
 kˈora > kˈɔra	/o/ > /ɔ/
 kˈɔra		Final form
+
+<Proto-Balto-Slavic "WHAT": /kas/ <kas>
+	>Slovak: */kˈɛs/ - /ʧˈɔ/ <čo> [-0.75]
+kas		Etymon
+STAGE 1: PROTO-SLAVIC
+kas > kos	Short /a/ > /o/
+kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+kŭ̂s > ks	Loss of weak yers /ĭ, ŭ/ > ∅
+ks > kɛs	Fleeting vowel epenthesis to resolve illegal clusters
+STAGE 3: SLOVAK
+kɛs > kˈɛs	Stress fixed on first syllable
+kˈɛs		Final form
+
+<Proto-Slavic "WHAT": /ʧĭto/ <čьto>
+	>Slovak: */ʃtˈɔ/ - /ʧˈɔ/ <čo> [-0.5]
+ʧĭto		Etymon
+STAGE 1: COMMON SLAVIC
+ʧĭto > ʧʲĭto	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
+ʧʲto > ʧto	Regressive palatalization assimilation
+STAGE 3: SLOVAK
+ʧto > ʧtˈo	Stress fixed on first syllable
+ʧtˈo > ʃtˈo	Lenition of certain stops/affricates before another stop
+ʃtˈo > ʃtˈɔ	/o/ > /ɔ/
+ʃtˈɔ		Final form
 
 <Proto-Balto-Slavic "STONE": /káːˀmoː/ <kā́ˀmō>
 	>Slovak: */kˈama/ - /kˈamɛɲ/ <kameň> [-0.33]
@@ -1540,21 +1569,6 @@ zûːsʲ > zusʲ	Pitch accents are lost
 zusʲ > zˈusʲ	Stress fixed on first syllable
 zˈusʲ > zˈus	Loss of palatalization elsewhere
 zˈus		Final form
-
-<Proto-Slavic "GOOSE": /ɡɔ̃̂ːsĭ/ <gǫ̑sь>
-	>Slovak: */ɦˈɔ̃s/ - /ɦˈus/ <hus> [-0.4]
-ɡɔ̃̂ːsĭ		Etymon
-STAGE 1: COMMON SLAVIC
-ɡɔ̃̂ːsĭ > ɡɔ̃̂ːsʲĭ	Palatalization before front vowels
-STAGE 2: WEST SLAVIC
-ɡɔ̃̂ːsʲĭ > ɡɔ̃̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: CZECH-SLOVAK
-ɡɔ̃̂ːsʲ > ɦɔ̃̂ːsʲ	/ɡ/ > /ɦ/
-STAGE 4: SLOVAK
-ɦɔ̃̂ːsʲ > ɦɔ̃sʲ	Pitch accents are lost
-ɦɔ̃sʲ > ɦˈɔ̃sʲ	Stress fixed on first syllable
-ɦˈɔ̃sʲ > ɦˈɔ̃s	Loss of palatalization elsewhere
-ɦˈɔ̃s		Final form
 
 <Proto-Balto-Slavic "EARTH": /zʲémeː/ <źémē>
 	>Slovak: */zˈɛmɛ/ - /zˈɛm/ <zem> [-0.2]
@@ -2811,6 +2825,22 @@ zûːb > zûːb̥	Final obstruent devoicing
 zûːb̥ > zub̥	Pitch accents are lost
 zub̥ > zˈub̥	Stress fixed on first syllable
 zˈub̥		Final form
+
+<Proto-Slavic "GOOSE": /ɡõ̂ːsĭ/ <gǫ̑sь>
+	>Slovak: /ɦˈus/ <hus> (7 changes)
+ɡõ̂ːsĭ		Etymon
+STAGE 1: COMMON SLAVIC
+ɡõ̂ːsĭ > ɡõ̂ːsʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+ɡõ̂ːsʲĭ > ɡõ̂ːsʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+ɡõ̂ːsʲ > ɦõ̂ːsʲ	/ɡ/ > /ɦ/
+ɦõ̂ːsʲ > ɦûːsʲ	Vowel denasalization: /õ/ > /u/
+STAGE 4: SLOVAK
+ɦûːsʲ > ɦusʲ	Pitch accents are lost
+ɦusʲ > ɦˈusʲ	Stress fixed on first syllable
+ɦˈusʲ > ɦˈus	Loss of palatalization elsewhere
+ɦˈus		Final form
 
 <Proto-Balto-Slavic "WINTER": /zʲei̯máːˀ/ <źeimā́ˀ>
 	>Slovak: /zˈima/ <zima> (9 changes)

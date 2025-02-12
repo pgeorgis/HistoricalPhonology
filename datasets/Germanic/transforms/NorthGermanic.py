@@ -411,7 +411,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ > /yː/')
 
     # /ɑ/ fronted to /a/ except before velars, and /r, m, ŋ/
-    word.sub(fr'ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
+    word.sub(fr'(?<!r)ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
 
     word.sub('θ', 't') # c. 1300s
 
@@ -440,12 +440,12 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
     if not word.in_region("West Scandinavia"):
-        # Postvocalic single /ʋ, d, ɡ/ lenited to /w, ð, j~w/
+        # Postvocalic single /ʋ, d, ɡ~ɣ/ lenited to /w, ð, j~w/
         word.multisub(
             patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
                     rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
-                    rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?)ɣ(?!ɣ)',
-                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?)ɣ(?!ɣ)'],
+                    rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?l?)ɣ(?!ɣ)',
+                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?l?)ɣ(?!ɣ)'],
             repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
             description='Postvocalic /ʋ, d, ɣ/ undergo lenition > /w, ð, j~w/'
         )
@@ -512,9 +512,6 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
         return word
 
-    # /ɑ/ fronted to /æ/ before /j/
-    word.sub(r'a([ːˀ]*)?j', r'æ\1j', description='/a/ fronted to /æ/ before /j/', uncertain=True)
-
     # /ð/ undergoes lenition and velarization > /ð̞ˠ/
     word.sub('ð', 'ð̞ˠ', description='/ð/ undergoes lenition and velarization > /ð̞ˠ/')
 
@@ -565,14 +562,18 @@ def toDanish(word, pos='', regions=[], **kwargs):
     word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')
 
     # /r/ affects surrounding vowels
-    word.multisub(
-        patterns=[r'(rˈ?)e'],
-        repls=[r'\1ɛ'],
+    word.set_rule(
+        patterns=[r'([rʁ]ˈ?)e', 'e(?=[rʁɐ])', r'([rʁ]ˈ?)ø', 'ø(?=[rʁɐ])'],
+        repls=[r'\1ɛ', 'ɛ', r'\1œ', 'œ'],
         description='/r/ affects surrounding vowels'
     )
 
-    # /l/ affects surrounding vowels (when?)
-    word.sub('al', 'ɛl', description='/a/ > /ɛ/ before /l/', uncertain=True)
+    # /ɛː/ > /eː/
+    word.sub('ɛː', 'eː', description='/ɛː/ > /eː/')
+    # /a/ > /æ/ except before /r/
+    word.sub(r'(?<!r)(ˈ)?a(?!r)', r'\1æ', description='/a/ > /æ/ except adjacent to /r/')
+    # /æː/ > /ɛː/
+    word.sub('æː', 'ɛː', description='/æː/ > /ɛː/')
 
     # Aspirated /tʰ/ becomes affricated
     word.sub('tʰ', 'ʦʰ', description='Aspirated /tʰ/ becomes affricated')
@@ -594,9 +595,10 @@ def toDanish(word, pos='', regions=[], **kwargs):
         description='Postvocalic /ʁ/ is vocalized to /ɐ/')
 
     # Vowel changes (when?)
+    word.sub(r'ɔ(?=[jlmn])', r'ʌ', description='/ɔ/ > /ʌ/ before /j, l/ and nasals')
     word.multisub(
-        patterns=[r'(?<![rʁˈ])(ˈ)?e(ː)?(?![ˀrʁ])', 'ɛˀ(?!ɐ)', 'i(?![ː̯ˀɐ])', r'ø(ˀ)?(?![ː̯ɐ])', r'ɔ(?![ːˀ])'],
-        repls=[r'\1ɛ\2', 'eˀ', 'e', r'œ\1', r'ʌ'],
+        patterns=['(?![ɐʁr])ɛ(?![ːɐʁr])', 'i(?![ː̯ˀɐ])', 'y(?![ː̯ˀɐ])'],
+        repls=['e', 'e', 'ø'],
         description='Danish vowel reduction'
     )
     word.multisub(

@@ -1,10 +1,10 @@
-Russian: 63.6% [159/250]
+Russian: 64.4% [161/250]
 Average 7.0 innovations
-Average similarity of predicted forms to etyma: 84.5%
+Average similarity of predicted forms to etyma: 84.64%
 
-Russian phones: 43 consonants, 17 vowels
+Russian phones: 43 consonants, 16 vowels
 Consonants: b, bʲ, b̥, b̥ʲ, d, dʲ, d̥, d̥ʲ, f, fʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, v, vʲ, x, xʲ, z, zʲ, z̥, ɕː, ɡ, ɡʲ, ɡ̊, ɫ, ʂ, ʐ, ʐ̊, ʦ, ʨ
-Vowels: e, ɐ, ə, ɨ, ɪ, ɵ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
+Vowels: e, ɐ, ə, ɨ, ɪ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Russian: */ˈons/ - /ɐdʲˈin/ <один> [-0.83]
@@ -707,37 +707,6 @@ muːxˈa > muxˈa	Loss of vowel length
 STAGE 4: RUSSIAN
 muxˈa > mʊxˈa	Unstressed vowel reduction
 mʊxˈa		Final form
-
-<Proto-Balto-Slavic "HONEY": /médu/ <médu>
-	>Russian: */mʲˈɵd̥/ - /mʲɵd̥/ <мёд> [-0.17]
-médu		Etymon
-STAGE 1: PROTO-SLAVIC
-médu > mêdu	Non-acuted accented syllables acquire falling pitch
-mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-STAGE 2: COMMON SLAVIC
-mêdŭ > mʲêdŭ	Palatalization before front vowels
-STAGE 3: EAST SLAVIC
-mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
-mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 4: NORTHEAST SLAVIC
-mʲˈed > mʲˈed̥	Final obstruent devoicing
-mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
-mʲˈɵd̥		Final form
-
-<Proto-Slavic "HONEY": /mêdŭ/ <mȅdъ>
-	>Russian: */mʲˈɵd̥/ - /mʲɵd̥/ <мёд> [-0.17]
-mêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-mêdŭ > mʲêdŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
-mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: NORTHEAST SLAVIC
-mʲˈed > mʲˈed̥	Final obstruent devoicing
-mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
-mʲˈɵd̥		Final form
 
 <Proto-Balto-Slavic "MEAT": /méːns/ <mḗns>
 	>Russian: */mʲˈen/ - /mʲˈasə/ <мясо> [-0.5]
@@ -1917,6 +1886,23 @@ mǔxa > mˈuxa	Pitch accent becomes stress accent
 STAGE 2: RUSSIAN
 mˈuxa > mˈuxə	Unstressed vowel reduction
 mˈuxə		Final form
+
+<Proto-Balto-Slavic "HONEY": /médu/ <médu>
+	>Russian: /mʲˈɵd̥/ <мёд> (8 changes)
+médu		Etymon
+STAGE 1: PROTO-SLAVIC
+médu > mêdu	Non-acuted accented syllables acquire falling pitch
+mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+mêdŭ > mʲêdŭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
+mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: NORTHEAST SLAVIC
+mʲˈed > mʲˈed̥	Final obstruent devoicing
+mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
+mʲˈɵd̥		Final form
 
 <Proto-Slavic "MEAT": /mẽ̂ːso/ <mę̑so>
 	>Russian: /mʲˈasə/ <мясо> (6 changes)

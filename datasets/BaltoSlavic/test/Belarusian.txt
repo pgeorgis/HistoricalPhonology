@@ -1,10 +1,10 @@
-Belarusian: 60.0% [147/245]
+Belarusian: 60.8% [149/245]
 Average 7.3 innovations
-Average similarity of predicted forms to etyma: 83.2%
+Average similarity of predicted forms to etyma: 83.34%
 
-Belarusian phones: 40 consonants, 19 vowels
+Belarusian phones: 40 consonants, 18 vowels
 Consonants: b, bʲ, b̥, d, d̥, d̥ʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, v, vʲ, w, x, xʲ, z, zʲ, z̥, ɣ, ɣʲ, ɫ, ʂ, ʃ, ʐ, ʐ̊, ʣʲ, ʤ̥, ʦ, ʦʲ, ʧ
-Vowels: a, e, i, u, æ, ɨ, ɵ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
+Vowels: a, e, i, u, æ, ɨ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Belarusian: */vˈons/ - /aʣʲˈin/ <адзін> [-0.83]
@@ -722,37 +722,6 @@ STAGE 3: EAST SLAVIC
 muːxǎ > muːxˈa	Pitch accent becomes stress accent
 muːxˈa > muxˈa	Loss of vowel length
 muxˈa		Final form
-
-<Proto-Balto-Slavic "HONEY": /médu/ <médu>
-	>Belarusian: */mʲˈɵd̥/ - /mʲɵd̥/ <мёд> [-0.17]
-médu		Etymon
-STAGE 1: PROTO-SLAVIC
-médu > mêdu	Non-acuted accented syllables acquire falling pitch
-mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-STAGE 2: COMMON SLAVIC
-mêdŭ > mʲêdŭ	Palatalization before front vowels
-STAGE 3: EAST SLAVIC
-mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
-mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 4: NORTHEAST SLAVIC
-mʲˈed > mʲˈed̥	Final obstruent devoicing
-mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
-mʲˈɵd̥		Final form
-
-<Proto-Slavic "HONEY": /mêdŭ/ <mȅdъ>
-	>Belarusian: */mʲˈɵd̥/ - /mʲɵd̥/ <мёд> [-0.17]
-mêdŭ		Etymon
-STAGE 1: COMMON SLAVIC
-mêdŭ > mʲêdŭ	Palatalization before front vowels
-STAGE 2: EAST SLAVIC
-mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
-mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
-STAGE 3: NORTHEAST SLAVIC
-mʲˈed > mʲˈed̥	Final obstruent devoicing
-mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
-mʲˈɵd̥		Final form
 
 <Proto-Balto-Slavic "MEAT": /méːns/ <mḗns>
 	>Belarusian: */mʲˈen/ - /mʲˈæsa/ <мяса> [-0.5]
@@ -2065,6 +2034,23 @@ mǔxa		Etymon
 STAGE 1: EAST SLAVIC
 mǔxa > mˈuxa	Pitch accent becomes stress accent
 mˈuxa		Final form
+
+<Proto-Balto-Slavic "HONEY": /médu/ <médu>
+	>Belarusian: /mʲˈɵd̥/ <мёд> (8 changes)
+médu		Etymon
+STAGE 1: PROTO-SLAVIC
+médu > mêdu	Non-acuted accented syllables acquire falling pitch
+mêdu > mêdŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: COMMON SLAVIC
+mêdŭ > mʲêdŭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+mʲêdŭ > mʲˈedŭ	Pitch accent becomes stress accent
+mʲˈedŭ > mʲˈed	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: NORTHEAST SLAVIC
+mʲˈed > mʲˈed̥	Final obstruent devoicing
+mʲˈed̥ > mʲˈod̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+mʲˈod̥ > mʲˈɵd̥	/o/ > /ɵ/ after palatal consonants
+mʲˈɵd̥		Final form
 
 <Proto-Slavic "MEAT": /mẽ̂ːso/ <mę̑so>
 	>Belarusian: /mʲˈæsa/ <мяса> (5 changes)

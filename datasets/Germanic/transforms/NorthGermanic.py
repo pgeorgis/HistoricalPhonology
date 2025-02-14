@@ -301,6 +301,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     if word.in_region("East Scandinavia"):
         # /ɑː/ > /ɔː/
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
+        word.sub('uːʀ', 'oːʀ', description='/uː/ > /oː/ before /ʀ/')
 
         # Loss of inflectional /ʀ/
         # word.if_inhistory(
@@ -331,6 +332,12 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
         # Monophthongization: /ɑu̯, øy̯/ > /øː/
         word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ > /øː/')
+        # /CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+        word.multisub(
+            patterns=[r'(?!^)([ʋvw])(ˈ)?e(?!r)', r'(?!^)([ʋvw])(ˈ)?ɛ(?!r)'],
+            repls=[r'\1\2o', r'\1\2ɔ'],
+            description='/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/'
+        )
         word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
 
         # /xw/ simplified to /w/
@@ -387,9 +394,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
-    word.set_stage('Continental Scandinavian')
-
+def ContinentalScandinavian(word, pos='', regions=[], **kwargs):
     # /θ/ > /ð/ in pronouns only
     if 'PRON' in word.pos:
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
@@ -397,6 +402,7 @@ def toContinentalScandinavian(word, pos='', regions=[], **kwargs):
     return word
 
 def toDanish(word, pos='', regions=[], **kwargs):
+    word = ContinentalScandinavian(word, pos, regions, **kwargs)
     old_danish = "Old Danish"
     word.set_stage(old_danish) # ~ c. 1000
 
@@ -452,6 +458,13 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
         # Loss of voiced geminates
         word.sub(fr'([bdɡ])(ˀ)?\1', r'\1\2', description='Loss of voiced plosive geminates')
+
+    # /CWo, CWɔ/ sequences simplify to /Co, Cɔ/
+    word.multisub(
+        patterns=[r'(?!^)[ʋvw](ˈ)?o(?!r|i̯)', r'(?!^)[ʋvw](ˈ)?ɔ(?!r|i̯)'],
+        repls=[r'\1o', r'\1ɔ'],
+        description='/CWo, CWɔ/ sequences simplify to /Co, Cɔ/'
+    )
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
@@ -540,6 +553,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
         exception=['[sʦʣpbtdkɡ]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
         description='Heavy stressed syllables develop stød'
     )
+    # Long final vowels also develop stød
+    word.sub(rf'(ˈ[{vowels}])ː$', r'\1ˀ', description='Long final vowels develop stød')
 
     # Loss of any voiced plosives or fricatives in post-stød complex coda
     word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
@@ -624,6 +639,7 @@ def toDanish(word, pos='', regions=[], **kwargs):
     return word
 
 def toOldSwedish(word, pos='', regions=[], **kwargs):
+    word = ContinentalScandinavian(word, pos, regions, **kwargs)
     word.set_stage('Old Swedish') # c. 1225-1525
 
     # /jøː/ > /yː/
@@ -664,7 +680,7 @@ def toOldSwedish(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toSwedish(word, pos='', regions=[], **kwargs):
+def toModernSwedish(word, pos='', regions=[], **kwargs):
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
@@ -801,6 +817,7 @@ def toElfdalian(word, pos='', regions=[], **kwargs):
     return word
 
 def toOldNorwegian(word, pos='', regions=[], **kwargs):
+    word = ContinentalScandinavian(word, pos, regions, **kwargs)
     word.set_stage('Old Norwegian')
 
     # /w/ (from /hw/) merged with /v/
@@ -923,7 +940,7 @@ def toModernNorwegian(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toInsularScandinavian(word, pos='', regions=[], **kwargs):
+def InsularScandinavian(word, pos='', regions=[], **kwargs):
     word.set_stage('Insular West Norse')
 
     # /u/ is inserted between a consonant and word-final /r/
@@ -948,6 +965,7 @@ def toInsularScandinavian(word, pos='', regions=[], **kwargs):
     return word
 
 def toFaroese(word, pos='', regions=[], **kwargs):
+    word = InsularScandinavian(word, pos, regions, **kwargs)
     word.set_stage('Faroese')
 
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
@@ -1043,6 +1061,7 @@ def toFaroese(word, pos='', regions=[], **kwargs):
     return word
 
 def toIcelandic(word, pos='', regions=[], **kwargs):
+    word = InsularScandinavian(word, pos, regions, **kwargs)
 
     # OLD ICELANDIC
     word.set_stage('Old Icelandic')
@@ -1135,6 +1154,8 @@ UpperGerman = Region(name='Upper German')
 CentralGerman = Region(name='Central German')
 EastScandinavia = Region(name='East Scandinavia')
 WestScandinavia = Region(name='West Scandinavia')
+ContinentalScandinavia = Region(name='Continental Scandinavia')
+InsularScandinavia = Region(name='Insular Scandinavia')
 
 # Define lects
 ProtoNorse = Lect(
@@ -1153,13 +1174,13 @@ OldEastNorse = Lect(
     name = "Old East Norse",
     ancestor = ProtoNorse,
     innovations = [toOldNorse],
-    regions = [EastScandinavia]
+    regions = [EastScandinavia, ContinentalScandinavia]
 )
 
 OldSwedish = Lect(
     name = "Old Swedish",
     ancestor=OldEastNorse,
-    innovations=[toContinentalScandinavian, toOldSwedish],
+    innovations=[toOldSwedish],
 )
 
 Elfdalian = Lect(
@@ -1171,13 +1192,13 @@ Elfdalian = Lect(
 Swedish = Lect(
     name = "Swedish",
     ancestor = OldSwedish,
-    innovations = [toSwedish]
+    innovations = [toModernSwedish]
 )
 
 Danish = Lect(
     name = "Danish",
     ancestor = OldEastNorse,
-    innovations = [toContinentalScandinavian, toDanish]
+    innovations = [toDanish]
 )
 
 Bokmal = Lect(
@@ -1190,17 +1211,20 @@ Bokmal = Lect(
 Nynorsk = Lect(
     name = "Nynorsk",
     ancestor = OldWestNorse,
-    innovations = [toContinentalScandinavian, toOldNorwegian, toModernNorwegian]
+    innovations = [toOldNorwegian, toModernNorwegian],
+    regions = [ContinentalScandinavia]
 )
 
 Faroese = Lect(
     name = "Faroese",
     ancestor = OldWestNorse,
-    innovations = [toInsularScandinavian, toFaroese]
+    innovations = [toFaroese],
+    regions = [InsularScandinavia]
 )
 
 Icelandic = Lect(
     name = "Icelandic",
     ancestor = OldWestNorse,
-    innovations = [toInsularScandinavian, toIcelandic]
+    innovations = [toIcelandic],
+    regions = [InsularScandinavia]
 )

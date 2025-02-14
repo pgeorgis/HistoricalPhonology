@@ -1,6 +1,6 @@
-Swedish: 45.0% [126/280]
+Swedish: 45.7% [128/280]
 Average 5.5 innovations
-Average similarity of predicted forms to etyma: 80.74%
+Average similarity of predicted forms to etyma: 80.92%
 
 Swedish phones: 25 consonants, 26 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, r, s, t, tʰ, v, ŋ, ɕ, ɖ, ɡ, ɧ, ɳ, ʂ, ʈ
@@ -963,17 +963,18 @@ wˈɑːt > vˈɑːt	/w/ merged with /v/
 vˈɑːt		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
-	>Swedish: */ˈʉː/ - /nˈiː/ <ni> [-0.5]
+	>Swedish: */ˈuː/ - /nˈiː/ <ni> [-0.5]
 jˈuːz		Etymon
 STAGE 1: PROTO-NORSE
 jˈuːz > jˈuːʀ̥	/z/ > /ʀ/
 STAGE 2: OLD NORSE
 jˈuːʀ̥ > ˈuːʀ̥	Word-initial /j/ lost
 STAGE 3: OLD EAST NORSE
-ˈuːʀ̥ > ˈuː	Loss of inflectional /ʀ/
+ˈuːʀ̥ > ˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+ˈoːʀ̥ > ˈoː	Loss of inflectional /ʀ/
 STAGE 4: OLD SWEDISH
-ˈuː > ˈʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-ˈʉː		Final form
+ˈoː > ˈuː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+ˈuː		Final form
 
 <Proto-Germanic "cold": /kˈɑldɑz/ <kaldaz>
 	>Swedish: */kʰˈald/ - /kʰˈall/ <kall> [-0.17]
@@ -1052,18 +1053,6 @@ STAGE 4: MODERN SWEDISH
 ɕˈynŋɡɑ > ɕˈynŋɑ	/ŋɡ/ simplifies to /ŋ/
 ɕˈynŋɑ > ɕˈʏnŋa	Short high and mid vowels laxen and/or centralize
 ɕˈʏnŋa		Final form
-
-<Proto-Germanic "cow": /kˈuːz/ <kūz>
-	>Swedish: */kʰˈʉː/ - /kʰˈuː/ <ko> [-0.2]
-kˈuːz		Etymon
-STAGE 1: PROTO-NORSE
-kˈuːz > kˈuːʀ̥	/z/ > /ʀ/
-STAGE 2: OLD EAST NORSE
-kˈuːʀ̥ > kˈuː	Loss of inflectional /ʀ/
-kˈuː > kʰˈuː	Aspiration of voiceless stops before stressed syllables
-STAGE 3: OLD SWEDISH
-kʰˈuː > kʰˈʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-kʰˈʉː		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
 	>Swedish: */ɕˈɑːma/ - /kʰˈɔmma/ <komma> [-0.57]
@@ -1722,19 +1711,8 @@ STAGE 3: OLD SWEDISH
 sˈuːn > sˈʉːn	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 sˈʉːn		Final form
 
-<Proto-Germanic "sow": /sˈuːz/ <sūz>
-	>Swedish: */sˈʉː/ - /sˈuː/ <so> [-0.25]
-sˈuːz		Etymon
-STAGE 1: PROTO-NORSE
-sˈuːz > sˈuːʀ̥	/z/ > /ʀ/
-STAGE 2: OLD EAST NORSE
-sˈuːʀ̥ > sˈuː	Loss of inflectional /ʀ/
-STAGE 3: OLD SWEDISH
-sˈuː > sˈʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-sˈʉː		Final form
-
 <Proto-Germanic "sweat": /swˈɑi̯tɑz/ <swaitaz>
-	>Swedish: */svˈeːt/ - /svˈɛtt/ <svett> [-0.33]
+	>Swedish: */svˈoi̯t/ - /svˈɛtt/ <svett> [-0.43]
 swˈɑi̯tɑz		Etymon
 STAGE 1: PROTO-NORSE
 swˈɑi̯tɑz > swˈɑi̯tɑʀ̥	/z/ > /ʀ/
@@ -1744,11 +1722,13 @@ STAGE 3: OLD EAST NORSE
 swˈɛi̯tɑʀ̥ > swˈɛi̯tʀ̥	Most short unstressed vowels are lost
 swˈɛi̯tʀ̥ > svˈɛi̯tʀ̥	/w/ > /v/ in syllable onset
 svˈɛi̯tʀ̥ > svˈɛi̯t	Loss of inflectional /ʀ/
-svˈɛi̯t > svˈeːt	Monophthongization: /ɛi̯/ > /eː/
-svˈeːt		Final form
+svˈɛi̯t > svˈɔi̯t	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+STAGE 4: OLD SWEDISH
+svˈɔi̯t > svˈoi̯t	Short /ɔ/ merged with /o/ [UNCERTAIN]
+svˈoi̯t		Final form
 
 <Proto-Germanic "sleep": /swˈeɸɑnɑ̃/ <swefaną>
-	>Swedish: */svˈɛːva/ - /sˈoːva/ <sova> [-0.29]
+	>Swedish: */svˈoːva/ - /sˈoːva/ <sova> [-0.14]
 swˈeɸɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 swˈeɸɑnɑ̃ > swˈefɑnɑ̃	/ɸ, β/ > /f, v/
@@ -1760,9 +1740,12 @@ STAGE 3: OLD EAST NORSE
 swˈevɑ > svˈevɑ	/w/ > /v/ in syllable onset
 svˈevɑ > svˈeːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 svˈeːvɑ > svˈɛːvɑ	/eː/ > /ɛː/
-STAGE 4: MODERN SWEDISH
-svˈɛːvɑ > svˈɛːva	Short high and mid vowels laxen and/or centralize
-svˈɛːva		Final form
+svˈɛːvɑ > svˈɔːvɑ	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+STAGE 4: OLD SWEDISH
+svˈɔːvɑ > svˈoːvɑ	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+STAGE 5: MODERN SWEDISH
+svˈoːvɑ > svˈoːva	Short high and mid vowels laxen and/or centralize
+svˈoːva		Final form
 
 <Proto-Germanic "sword": /swˈerðɑ̃/ <swerdą>
 	>Swedish: */svˈeːɖ/ - /svˈæːɖ/ <svärd> [-0.17]
@@ -1779,7 +1762,7 @@ svˈeːrd > svˈeːɖ	/r/ merges with following alveolar consonant as a retrofle
 svˈeːɖ		Final form
 
 <Proto-Germanic "sister": /swˈestɛːr/ <swestēr>
-	>Swedish: */svˈɛstr/ - /sˈʏstɛr/ <syster> [-0.43]
+	>Swedish: */svˈɔstr/ - /sˈʏstɛr/ <syster> [-0.43]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
@@ -1788,9 +1771,10 @@ swˈestɛr > swˈestir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 3: OLD EAST NORSE
 swˈestir > swˈestr	Most short unstressed vowels are lost
 swˈestr > svˈestr	/w/ > /v/ in syllable onset
+svˈestr > svˈostr	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
 STAGE 4: MODERN SWEDISH
-svˈestr > svˈɛstr	Short high and mid vowels laxen and/or centralize
-svˈɛstr		Final form
+svˈostr > svˈɔstr	Short high and mid vowels laxen and/or centralize
+svˈɔstr		Final form
 
 <Proto-Germanic "swim": /swˈimmɑnɑ̃/ <swimmaną>
 	>Swedish: */svˈɪmma/ - /sˈɪmma/ <simma> [-0.14]
@@ -1902,15 +1886,17 @@ tʰˈuŋŋɑ > tʰˈɵŋŋa	Short high and mid vowels laxen and/or centralize
 tʰˈɵŋŋa		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
-	>Swedish: */tʰvˈeː/ - /tʰvˈoː/ <två> [-0.17]
+	>Swedish: */tʰvˈoi̯/ - /tʰvˈoː/ <två> [-0.29]
 twˈɑi̯		Etymon
 STAGE 1: OLD NORSE
 twˈɑi̯ > twˈɛi̯	/ɑi̯/ > /ɛi̯/
 STAGE 2: OLD EAST NORSE
 twˈɛi̯ > tvˈɛi̯	/w/ > /v/ in syllable onset
-tvˈɛi̯ > tvˈeː	Monophthongization: /ɛi̯/ > /eː/
-tvˈeː > tʰvˈeː	Aspiration of voiceless stops before stressed syllables
-tʰvˈeː		Final form
+tvˈɛi̯ > tvˈɔi̯	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔi̯ > tʰvˈɔi̯	Aspiration of voiceless stops before stressed syllables
+STAGE 3: OLD SWEDISH
+tʰvˈɔi̯ > tʰvˈoi̯	Short /ɔ/ merged with /o/ [UNCERTAIN]
+tʰvˈoi̯		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
 	>Swedish: */tʰvii̯tʰˈiːɡiː/ - /ɕˈʉːɡʊ/ <tjugo> [-0.79]
@@ -1931,7 +1917,7 @@ tʰvii̯tʰˈiːɣiː > tʰvii̯tʰˈiːɡiː	Fricatives /θ, ð, ɣ/ become sto
 tʰvii̯tʰˈiːɡiː		Final form
 
 <Proto-Germanic "twelve": /twˈɑliɸ/ <twalif>
-	>Swedish: */tʰvˈɛlf/ - /tʰˈɔlv/ <tolv> [-0.43]
+	>Swedish: */tʰvˈɔlf/ - /tʰˈɔlv/ <tolv> [-0.29]
 twˈɑliɸ		Etymon
 STAGE 1: PROTO-NORSE
 twˈɑliɸ > twˈɑlif	/ɸ, β/ > /f, v/
@@ -1939,8 +1925,13 @@ twˈɑlif > twˈɛlif	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy
 STAGE 2: OLD EAST NORSE
 twˈɛlif > twˈɛlf	Most short unstressed vowels are lost
 twˈɛlf > tvˈɛlf	/w/ > /v/ in syllable onset
-tvˈɛlf > tʰvˈɛlf	Aspiration of voiceless stops before stressed syllables
-tʰvˈɛlf		Final form
+tvˈɛlf > tvˈɔlf	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔlf > tʰvˈɔlf	Aspiration of voiceless stops before stressed syllables
+STAGE 3: OLD SWEDISH
+tʰvˈɔlf > tʰvˈolf	Short /ɔ/ merged with /o/ [UNCERTAIN]
+STAGE 4: MODERN SWEDISH
+tʰvˈolf > tʰvˈɔlf	Short high and mid vowels laxen and/or centralize
+tʰvˈɔlf		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
 	>Swedish: */ˈʏvr/ - /ˈøːvɛr/ <över> [-0.5]
@@ -2154,7 +2145,7 @@ STAGE 4: MODERN SWEDISH
 ˈʏrm		Final form
 
 <Proto-Germanic "thick": /θˈekuz/ <þekuz>
-	>Swedish: */ɕˈoːk/ - /ɕˈɔk/ <tjock> [-0.4]
+	>Swedish: */ɕˈoːk/ - /ɕˈɔkk/ <tjock> [-0.4]
 θˈekuz		Etymon
 STAGE 1: PROTO-NORSE
 θˈekuz > θˈekuʀ̥	/z/ > /ʀ/
@@ -3325,6 +3316,19 @@ STAGE 5: MODERN SWEDISH
 kʰˈuːrn > kʰˈuːɳ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
 kʰˈuːɳ		Final form
 
+<Proto-Germanic "cow": /kˈuːz/ <kūz>
+	>Swedish: /kʰˈuː/ <ko> (5 changes)
+kˈuːz		Etymon
+STAGE 1: PROTO-NORSE
+kˈuːz > kˈuːʀ̥	/z/ > /ʀ/
+STAGE 2: OLD EAST NORSE
+kˈuːʀ̥ > kˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+kˈoːʀ̥ > kˈoː	Loss of inflectional /ʀ/
+kˈoː > kʰˈoː	Aspiration of voiceless stops before stressed syllables
+STAGE 3: OLD SWEDISH
+kʰˈoː > kʰˈuː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+kʰˈuː		Final form
+
 <Proto-Germanic "land": /lˈɑndɑ̃/ <landą>
 	>Swedish: /lˈand/ <land> (2 changes)
 lˈɑndɑ̃		Etymon
@@ -3730,6 +3734,18 @@ STAGE 3: OLD SWEDISH
 sˈuːr > sˈʉːr	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 sˈʉːr		Final form
 
+<Proto-Germanic "sow": /sˈuːz/ <sūz>
+	>Swedish: /sˈuː/ <so> (4 changes)
+sˈuːz		Etymon
+STAGE 1: PROTO-NORSE
+sˈuːz > sˈuːʀ̥	/z/ > /ʀ/
+STAGE 2: OLD EAST NORSE
+sˈuːʀ̥ > sˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+sˈoːʀ̥ > sˈoː	Loss of inflectional /ʀ/
+STAGE 3: OLD SWEDISH
+sˈoː > sˈuː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+sˈuː		Final form
+
 <Proto-Germanic "black": /swˈɑrtɑz/ <swartaz>
 	>Swedish: /svˈaʈʈ/ <svart> (7 changes)
 swˈɑrtɑz		Etymon
@@ -4014,7 +4030,7 @@ tʰrˈʏkka		Final form
 <Proto-Germanic "thou": /θˈuː/ <þū>
 	>Swedish: /dˈʉː/ <du> (3 changes)
 θˈuː		Etymon
-STAGE 1: CONTINENTAL SCANDINAVIAN
+STAGE 1: OLD EAST NORSE
 θˈuː > ðˈuː	/θ/ > /ð/ in pronouns
 STAGE 2: OLD SWEDISH
 ðˈuː > dˈuː	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/

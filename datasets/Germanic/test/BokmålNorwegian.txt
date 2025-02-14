@@ -1,6 +1,6 @@
 Bokmål Norwegian: 43.1% [119/276]
-Average 6.5 innovations
-Average similarity of predicted forms to etyma: 79.1%
+Average 6.6 innovations
+Average similarity of predicted forms to etyma: 79.13%
 
 Bokmål Norwegian phones: 23 consonants, 23 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, s, t, tʰ, ç, ŋ, ɡ, ɳ, ɾ, ʂ, ʈ, ʋ
@@ -1189,17 +1189,18 @@ STAGE 4: DANO-NORWEGIAN
 ʋˈɑːt		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
-	>Bokmål Norwegian: */ˈʉː/ - /dˈeːɾə/ <dere> [-0.67]
+	>Bokmål Norwegian: */ˈuː/ - /dˈeːɾə/ <dere> [-0.67]
 jˈuːz		Etymon
 STAGE 1: PROTO-NORSE
 jˈuːz > jˈuːʀ̥	/z/ > /ʀ/
 STAGE 2: OLD NORSE
 jˈuːʀ̥ > ˈuːʀ̥	Word-initial /j/ lost
 STAGE 3: OLD EAST NORSE
-ˈuːʀ̥ > ˈuː	Loss of inflectional /ʀ/
+ˈuːʀ̥ > ˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+ˈoːʀ̥ > ˈoː	Loss of inflectional /ʀ/
 STAGE 4: MODERN NORWEGIAN
-ˈuː > ˈʉː	/u/ > /ʉ/
-ˈʉː		Final form
+ˈoː > ˈuː	/o/ > /u/
+ˈuː		Final form
 
 <Proto-Germanic "cat": /kˈɑttuz/ <kattuz>
 	>Bokmål Norwegian: */kʰˈɔtt/ - /kʰˈɑtt/ <katt> [-0.17]
@@ -1307,6 +1308,19 @@ STAGE 5: MODERN NORWEGIAN
 cʰˈynŋɡə > çˈynŋɡə	/c > ç/
 çˈynŋɡə > çˈʏnŋɡə	Short high and mid vowels laxen and/or centralize
 çˈʏnŋɡə		Final form
+
+<Proto-Germanic "cow": /kˈuːz/ <kūz>
+	>Bokmål Norwegian: */kʰˈuː/ - /kʰˈʉː/ <ku> [-0.2]
+kˈuːz		Etymon
+STAGE 1: PROTO-NORSE
+kˈuːz > kˈuːʀ̥	/z/ > /ʀ/
+STAGE 2: OLD EAST NORSE
+kˈuːʀ̥ > kˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+kˈoːʀ̥ > kˈoː	Loss of inflectional /ʀ/
+kˈoː > kʰˈoː	Aspiration of voiceless stops before stressed syllables
+STAGE 3: MODERN NORWEGIAN
+kʰˈoː > kʰˈuː	/o/ > /u/
+kʰˈuː		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
 	>Bokmål Norwegian: */çˈɑːmə/ - /kʰˈɔmmə/ <komme> [-0.57]
@@ -2005,7 +2019,7 @@ sˈuːn > sˈʉːn	/u/ > /ʉ/
 sˈʉːn		Final form
 
 <Proto-Germanic "sweat": /swˈɑi̯tɑz/ <swaitaz>
-	>Bokmål Norwegian: */sʋˈeːt/ - /sʋˈɛttə/ <svette> [-0.43]
+	>Bokmål Norwegian: */sʋˈoi̯t/ - /sʋˈɛttə/ <svette> [-0.57]
 swˈɑi̯tɑz		Etymon
 STAGE 1: PROTO-NORSE
 swˈɑi̯tɑz > swˈɑi̯tɑʀ̥	/z/ > /ʀ/
@@ -2015,13 +2029,12 @@ STAGE 3: OLD EAST NORSE
 swˈɛi̯tɑʀ̥ > swˈɛi̯tʀ̥	Most short unstressed vowels are lost
 swˈɛi̯tʀ̥ > svˈɛi̯tʀ̥	/w/ > /v/ in syllable onset
 svˈɛi̯tʀ̥ > svˈɛi̯t	Loss of inflectional /ʀ/
-svˈɛi̯t > svˈeːt	Monophthongization: /ɛi̯/ > /eː/
+svˈɛi̯t > svˈɔi̯t	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
 STAGE 4: OLD DANISH
-svˈeːt > svˈeːd	Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, j~w/
-svˈeːd > sʋˈeːd	/v/ weakens to /ʋ/
-STAGE 5: DANO-NORWEGIAN
-sʋˈeːd > sʋˈeːt	Reversal of Danish lenition to reinstate Norwegian pronunciation
-sʋˈeːt		Final form
+svˈɔi̯t > sʋˈɔi̯t	/v/ weakens to /ʋ/
+STAGE 5: MODERN NORWEGIAN
+sʋˈɔi̯t > sʋˈoi̯t	/ɔ/ merged with /o/
+sʋˈoi̯t		Final form
 
 <Proto-Germanic "black": /swˈɑrtɑz/ <swartaz>
 	>Bokmål Norwegian: */sʋˈɑːʈ/ - /sʋˈɑʈ/ <svart> [-0.17]
@@ -2039,27 +2052,6 @@ sʋˈɑrt > sʋˈɑɾt	/r/ > /ɾ/
 sʋˈɑɾt > sʋˈɑʈ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
 sʋˈɑʈ > sʋˈɑːʈ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 sʋˈɑːʈ		Final form
-
-<Proto-Germanic "sleep": /swˈeɸɑnɑ̃/ <swefaną>
-	>Bokmål Norwegian: */sʋˈæːʋə/ - /sˈoːʋə/ <sove> [-0.29]
-swˈeɸɑnɑ̃		Etymon
-STAGE 1: PROTO-NORSE
-swˈeɸɑnɑ̃ > swˈefɑnɑ̃	/ɸ, β/ > /f, v/
-swˈefɑnɑ̃ > swˈevɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
-swˈevɑnɑ̃ > swˈevɑn	Loss of /-(j)ɑ̃/ suffix
-STAGE 2: OLD NORSE
-swˈevɑn > swˈevɑ	Verb infinitive suffixes simplify to /-ɑ/
-STAGE 3: OLD EAST NORSE
-swˈevɑ > svˈevɑ	/w/ > /v/ in syllable onset
-svˈevɑ > svˈeːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
-svˈeːvɑ > svˈɛːvɑ	/eː/ > /ɛː/
-STAGE 4: OLD DANISH
-svˈɛːvɑ > svˈɛːva	/ɑ/ fronted to /a/
-svˈɛːva > svˈɛːvə	Unstressed vowels reduced to schwa
-svˈɛːvə > sʋˈɛːʋə	/v/ weakens to /ʋ/
-STAGE 5: MODERN NORWEGIAN
-sʋˈɛːʋə > sʋˈæːʋə	/ɛː/ > /æː/
-sʋˈæːʋə		Final form
 
 <Proto-Germanic "sword": /swˈerðɑ̃/ <swerdą>
 	>Bokmål Norwegian: */sʋˈeːɾ/ - /sʋˈæːɾ/ <sverd> [-0.17]
@@ -2079,7 +2071,7 @@ sʋˈeɾ > sʋˈeːɾ	Lengthening of stressed short vowels in closed syllables w
 sʋˈeːɾ		Final form
 
 <Proto-Germanic "sister": /swˈestɛːr/ <swestēr>
-	>Bokmål Norwegian: */sʋˈɛstəɾ/ - /sˈœstəɾ/ <søster> [-0.25]
+	>Bokmål Norwegian: */sˈʊstəɾ/ - /sˈœstəɾ/ <søster> [-0.14]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
@@ -2088,13 +2080,16 @@ swˈestɛr > swˈestir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 3: OLD EAST NORSE
 swˈestir > swˈestr	Most short unstressed vowels are lost
 swˈestr > svˈestr	/w/ > /v/ in syllable onset
+svˈestr > svˈostr	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
 STAGE 4: OLD DANISH
-svˈestr > sʋˈestr	/v/ weakens to /ʋ/
+svˈostr > sʋˈostr	/v/ weakens to /ʋ/
+sʋˈostr > sˈostr	/CWo, CWɔ/ sequences simplify to /Co, Cɔ/
 STAGE 5: MODERN NORWEGIAN
-sʋˈestr > sʋˈestər	Schwa inserted between obstruent and final sonorant
-sʋˈestər > sʋˈestəɾ	/r/ > /ɾ/
-sʋˈestəɾ > sʋˈɛstəɾ	Short high and mid vowels laxen and/or centralize
-sʋˈɛstəɾ		Final form
+sˈostr > sˈostər	Schwa inserted between obstruent and final sonorant
+sˈostər > sˈostəɾ	/r/ > /ɾ/
+sˈostəɾ > sˈustəɾ	/o/ > /u/
+sˈustəɾ > sˈʊstəɾ	Short high and mid vowels laxen and/or centralize
+sˈʊstəɾ		Final form
 
 <Proto-Germanic "swim": /swˈimmɑnɑ̃/ <swimmaną>
 	>Bokmål Norwegian: */sʋˈɪmmə/ - /sʋˈœmmə/ <svømme> [-0.14]
@@ -2206,17 +2201,19 @@ tʰˈuŋɡə > tʰˈʉŋɡə	/u/ > /ʉ/
 tʰˈʉŋɡə		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
-	>Bokmål Norwegian: */tʰʋˈeː/ - /tʰˈuː/ <to> [-0.33]
+	>Bokmål Norwegian: */tʰʋˈoi̯/ - /tʰˈuː/ <to> [-0.57]
 twˈɑi̯		Etymon
 STAGE 1: OLD NORSE
 twˈɑi̯ > twˈɛi̯	/ɑi̯/ > /ɛi̯/
 STAGE 2: OLD EAST NORSE
 twˈɛi̯ > tvˈɛi̯	/w/ > /v/ in syllable onset
-tvˈɛi̯ > tvˈeː	Monophthongization: /ɛi̯/ > /eː/
-tvˈeː > tʰvˈeː	Aspiration of voiceless stops before stressed syllables
+tvˈɛi̯ > tvˈɔi̯	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔi̯ > tʰvˈɔi̯	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD DANISH
-tʰvˈeː > tʰʋˈeː	/v/ weakens to /ʋ/
-tʰʋˈeː		Final form
+tʰvˈɔi̯ > tʰʋˈɔi̯	/v/ weakens to /ʋ/
+STAGE 4: MODERN NORWEGIAN
+tʰʋˈɔi̯ > tʰʋˈoi̯	/ɔ/ merged with /o/
+tʰʋˈoi̯		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
 	>Bokmål Norwegian: */tʰʋəi̯tʰˈiːjə/ - /çˈʉːə/ <tjue> [-0.77]
@@ -2243,7 +2240,7 @@ tʰʋəi̯tʰˈiːɡə > tʰʋəi̯tʰˈiːjə	/ɡ/ > /j/ following front vowels
 tʰʋəi̯tʰˈiːjə		Final form
 
 <Proto-Germanic "twelve": /twˈɑliɸ/ <twalif>
-	>Bokmål Norwegian: */tʰʋˈɛlf/ - /tʰˈɔll/ <tolv> [-0.43]
+	>Bokmål Norwegian: */tʰˈɔlf/ - /tʰˈɔll/ <tolv> [-0.17]
 twˈɑliɸ		Etymon
 STAGE 1: PROTO-NORSE
 twˈɑliɸ > twˈɑlif	/ɸ, β/ > /f, v/
@@ -2251,10 +2248,15 @@ twˈɑlif > twˈɛlif	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy
 STAGE 2: OLD EAST NORSE
 twˈɛlif > twˈɛlf	Most short unstressed vowels are lost
 twˈɛlf > tvˈɛlf	/w/ > /v/ in syllable onset
-tvˈɛlf > tʰvˈɛlf	Aspiration of voiceless stops before stressed syllables
+tvˈɛlf > tvˈɔlf	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔlf > tʰvˈɔlf	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD DANISH
-tʰvˈɛlf > tʰʋˈɛlf	/v/ weakens to /ʋ/
-tʰʋˈɛlf		Final form
+tʰvˈɔlf > tʰʋˈɔlf	/v/ weakens to /ʋ/
+tʰʋˈɔlf > tʰˈɔlf	/CWo, CWɔ/ sequences simplify to /Co, Cɔ/
+STAGE 4: MODERN NORWEGIAN
+tʰˈɔlf > tʰˈolf	/ɔ/ merged with /o/
+tʰˈolf > tʰˈɔlf	Short high and mid vowels laxen and/or centralize
+tʰˈɔlf		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
 	>Bokmål Norwegian: */ˈʏʋɾ/ - /ˈoːʋəɾ/ <over> [-0.5]
@@ -3627,18 +3629,6 @@ kʰˈoɳ > kʰˈoːɳ	Lengthening of stressed short vowels in closed syllables w
 kʰˈoːɳ > kʰˈuːɳ	/o/ > /u/
 kʰˈuːɳ		Final form
 
-<Proto-Germanic "cow": /kˈuːz/ <kūz>
-	>Bokmål Norwegian: /kʰˈʉː/ <ku> (4 changes)
-kˈuːz		Etymon
-STAGE 1: PROTO-NORSE
-kˈuːz > kˈuːʀ̥	/z/ > /ʀ/
-STAGE 2: OLD EAST NORSE
-kˈuːʀ̥ > kˈuː	Loss of inflectional /ʀ/
-kˈuː > kʰˈuː	Aspiration of voiceless stops before stressed syllables
-STAGE 3: MODERN NORWEGIAN
-kʰˈuː > kʰˈʉː	/u/ > /ʉ/
-kʰˈʉː		Final form
-
 <Proto-Germanic "lamb": /lˈɑmbɑz/ <lambaz>
 	>Bokmål Norwegian: /lˈɑmm/ <lam> (4 changes)
 lˈɑmbɑz		Etymon
@@ -4080,6 +4070,29 @@ sˈuːr > sˈuːɾ	/r/ > /ɾ/
 sˈuːɾ > sˈʉːɾ	/u/ > /ʉ/
 sˈʉːɾ		Final form
 
+<Proto-Germanic "sleep": /swˈeɸɑnɑ̃/ <swefaną>
+	>Bokmål Norwegian: /sˈoːʋə/ <sove> (13 changes)
+swˈeɸɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+swˈeɸɑnɑ̃ > swˈefɑnɑ̃	/ɸ, β/ > /f, v/
+swˈefɑnɑ̃ > swˈevɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
+swˈevɑnɑ̃ > swˈevɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+swˈevɑn > swˈevɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD EAST NORSE
+swˈevɑ > svˈevɑ	/w/ > /v/ in syllable onset
+svˈevɑ > svˈeːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
+svˈeːvɑ > svˈɛːvɑ	/eː/ > /ɛː/
+svˈɛːvɑ > svˈɔːvɑ	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+STAGE 4: OLD DANISH
+svˈɔːvɑ > svˈɔːva	/ɑ/ fronted to /a/
+svˈɔːva > svˈɔːvə	Unstressed vowels reduced to schwa
+svˈɔːvə > sʋˈɔːʋə	/v/ weakens to /ʋ/
+sʋˈɔːʋə > sˈɔːʋə	/CWo, CWɔ/ sequences simplify to /Co, Cɔ/
+STAGE 5: MODERN NORWEGIAN
+sˈɔːʋə > sˈoːʋə	/ɔ/ merged with /o/
+sˈoːʋə		Final form
+
 <Proto-Germanic "swine": /swˈiːnɑ̃/ <swīną>
 	>Bokmål Norwegian: /sʋˈiːn/ <svin> (3 changes)
 swˈiːnɑ̃		Etymon
@@ -4424,7 +4437,7 @@ tʰɾˈʏkkə		Final form
 <Proto-Germanic "thou": /θˈuː/ <þū>
 	>Bokmål Norwegian: /dˈʉː/ <du> (3 changes)
 θˈuː		Etymon
-STAGE 1: CONTINENTAL SCANDINAVIAN
+STAGE 1: OLD EAST NORSE
 θˈuː > ðˈuː	/θ/ > /ð/ in pronouns
 STAGE 2: DANO-NORWEGIAN
 ðˈuː > dˈuː	Dental and velar fricatives become stops /ð, ɣ/ > /d, ɡ/

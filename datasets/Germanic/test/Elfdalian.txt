@@ -1,6 +1,6 @@
 Elfdalian: 33.1% [86/260]
 Average 5.1 innovations
-Average similarity of predicted forms to etyma: 71.55%
+Average similarity of predicted forms to etyma: 71.65%
 
 Elfdalian phones: 26 consonants, 37 vowels
 Consonants: b, d, f, j, k, kʰ, l, l̥, m, n, n̩, p, pʰ, r, s, t, tʰ, v, w, ð, ŋ, ɡ, ɣ, ɽ, ʥ, ʨ
@@ -960,17 +960,18 @@ STAGE 2: ELFDALIAN
 ˈɑːi̯		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
-	>Elfdalian: */ˈɑːu̯/ - /ˈɪːð/ <ið> [-0.6]
+	>Elfdalian: */ˈʉːə̯/ - /ˈɪːð/ <ið> [-0.6]
 jˈuːz		Etymon
 STAGE 1: PROTO-NORSE
 jˈuːz > jˈuːʀ̥	/z/ > /ʀ/
 STAGE 2: OLD NORSE
 jˈuːʀ̥ > ˈuːʀ̥	Word-initial /j/ lost
 STAGE 3: OLD EAST NORSE
-ˈuːʀ̥ > ˈuː	Loss of inflectional /ʀ/
+ˈuːʀ̥ > ˈoːʀ̥	/uː/ > /oː/ before /ʀ/
+ˈoːʀ̥ > ˈoː	Loss of inflectional /ʀ/
 STAGE 4: ELFDALIAN
-ˈuː > ˈɑːu̯	/uː/ > /ɑːu̯/
-ˈɑːu̯		Final form
+ˈoː > ˈʉːə̯	/oː, ʉː/ > /ʉːə̯/
+ˈʉːə̯		Final form
 
 <Proto-Germanic "cold": /kˈɑldɑz/ <kaldaz>
 	>Elfdalian: */kʰˈɔːd/ - /kʰˈold/ <kold> [-0.33]
@@ -1732,7 +1733,7 @@ sˈuːn > sˈɑːu̯n	/uː/ > /ɑːu̯/
 sˈɑːu̯n		Final form
 
 <Proto-Germanic "sweat": /swˈɑi̯tɑz/ <swaitaz>
-	>Elfdalian: */svˈiːe̯t/ - /swˈɛtt/ <swett> [-0.62]
+	>Elfdalian: */svˈɔi̯t/ - /swˈɛtt/ <swett> [-0.57]
 swˈɑi̯tɑz		Etymon
 STAGE 1: PROTO-NORSE
 swˈɑi̯tɑz > swˈɑi̯tɑʀ̥	/z/ > /ʀ/
@@ -1742,10 +1743,8 @@ STAGE 3: OLD EAST NORSE
 swˈɛi̯tɑʀ̥ > swˈɛi̯tʀ̥	Most short unstressed vowels are lost
 swˈɛi̯tʀ̥ > svˈɛi̯tʀ̥	/w/ > /v/ in syllable onset
 svˈɛi̯tʀ̥ > svˈɛi̯t	Loss of inflectional /ʀ/
-svˈɛi̯t > svˈeːt	Monophthongization: /ɛi̯/ > /eː/
-STAGE 4: ELFDALIAN
-svˈeːt > svˈiːe̯t	/eː/ > /iːe̯/
-svˈiːe̯t		Final form
+svˈɛi̯t > svˈɔi̯t	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+svˈɔi̯t		Final form
 
 <Proto-Germanic "black": /swˈɑrtɑz/ <swartaz>
 	>Elfdalian: */svˈɑrt/ - /swˈɑrt/ <swart> [-0.17]
@@ -1759,7 +1758,7 @@ svˈɑrtʀ̥ > svˈɑrt	Loss of inflectional /ʀ/
 svˈɑrt		Final form
 
 <Proto-Germanic "sleep": /swˈeɸɑnɑ̃/ <swefaną>
-	>Elfdalian: */svˈɛːvɑ/ - /sˈɔvɔ/ <såvå> [-0.57]
+	>Elfdalian: */svˈɔːvɑ/ - /sˈɔvɔ/ <såvå> [-0.43]
 swˈeɸɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 swˈeɸɑnɑ̃ > swˈefɑnɑ̃	/ɸ, β/ > /f, v/
@@ -1771,7 +1770,8 @@ STAGE 3: OLD EAST NORSE
 swˈevɑ > svˈevɑ	/w/ > /v/ in syllable onset
 svˈevɑ > svˈeːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 svˈeːvɑ > svˈɛːvɑ	/eː/ > /ɛː/
-svˈɛːvɑ		Final form
+svˈɛːvɑ > svˈɔːvɑ	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+svˈɔːvɑ		Final form
 
 <Proto-Germanic "sword": /swˈerðɑ̃/ <swerdą>
 	>Elfdalian: */svˈerd/ - /swˈærd/ <swärd> [-0.33]
@@ -1785,7 +1785,7 @@ svˈerð > svˈerd	/rð/ > /rd/
 svˈerd		Final form
 
 <Proto-Germanic "sister": /swˈestɛːr/ <swestēr>
-	>Elfdalian: */svˈestr/ - /sˈʏstɛr/ <syster> [-0.43]
+	>Elfdalian: */svˈostr/ - /sˈʏstɛr/ <syster> [-0.43]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
@@ -1794,7 +1794,8 @@ swˈestɛr > swˈestir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 3: OLD EAST NORSE
 swˈestir > swˈestr	Most short unstressed vowels are lost
 swˈestr > svˈestr	/w/ > /v/ in syllable onset
-svˈestr		Final form
+svˈestr > svˈostr	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+svˈostr		Final form
 
 <Proto-Germanic "swim": /swˈimmɑnɑ̃/ <swimmaną>
 	>Elfdalian: */svˈɪmmɑ/ - /sˈɪmmɑ/ <simma> [-0.14]
@@ -1905,17 +1906,15 @@ trˈɛː > tʰrˈɛː	Aspiration of voiceless stops before stressed syllables
 tʰrˈɛː		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
-	>Elfdalian: */tʰvˈiːe̯/ - /tʰwˈɔː/ <twå> [-0.5]
+	>Elfdalian: */tʰvˈɔi̯/ - /tʰwˈɔː/ <twå> [-0.43]
 twˈɑi̯		Etymon
 STAGE 1: OLD NORSE
 twˈɑi̯ > twˈɛi̯	/ɑi̯/ > /ɛi̯/
 STAGE 2: OLD EAST NORSE
 twˈɛi̯ > tvˈɛi̯	/w/ > /v/ in syllable onset
-tvˈɛi̯ > tvˈeː	Monophthongization: /ɛi̯/ > /eː/
-tvˈeː > tʰvˈeː	Aspiration of voiceless stops before stressed syllables
-STAGE 3: ELFDALIAN
-tʰvˈeː > tʰvˈiːe̯	/eː/ > /iːe̯/
-tʰvˈiːe̯		Final form
+tvˈɛi̯ > tvˈɔi̯	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔi̯ > tʰvˈɔi̯	Aspiration of voiceless stops before stressed syllables
+tʰvˈɔi̯		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
 	>Elfdalian: */tʰvii̯tʰˈɑːi̯ɣɑːi̯/ - /tʰjˈʉːɣʉ/ <tiugu> [-0.72]
@@ -1936,7 +1935,7 @@ tʰvii̯tʰˈiːɣiː > tʰvii̯tʰˈɑːi̯ɣɑːi̯	/iː/ > /ɑːi̯/
 tʰvii̯tʰˈɑːi̯ɣɑːi̯		Final form
 
 <Proto-Germanic "twelve": /twˈɑliɸ/ <twalif>
-	>Elfdalian: */tʰvˈɛɽf/ - /tʰˈoɽv/ <tolv> [-0.43]
+	>Elfdalian: */tʰvˈɔɽf/ - /tʰˈoɽv/ <tolv> [-0.43]
 twˈɑliɸ		Etymon
 STAGE 1: PROTO-NORSE
 twˈɑliɸ > twˈɑlif	/ɸ, β/ > /f, v/
@@ -1944,10 +1943,11 @@ twˈɑlif > twˈɛlif	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy
 STAGE 2: OLD EAST NORSE
 twˈɛlif > twˈɛlf	Most short unstressed vowels are lost
 twˈɛlf > tvˈɛlf	/w/ > /v/ in syllable onset
-tvˈɛlf > tʰvˈɛlf	Aspiration of voiceless stops before stressed syllables
+tvˈɛlf > tvˈɔlf	/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+tvˈɔlf > tʰvˈɔlf	Aspiration of voiceless stops before stressed syllables
 STAGE 3: ELFDALIAN
-tʰvˈɛlf > tʰvˈɛɽf	/l/ > /ɽ/
-tʰvˈɛɽf		Final form
+tʰvˈɔlf > tʰvˈɔɽf	/l/ > /ɽ/
+tʰvˈɔɽf		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
 	>Elfdalian: */ˈyvr/ - /ˈʏːvʏr/ <yvyr> [-0.5]
@@ -2314,7 +2314,7 @@ tʰrˈykkɑ		Final form
 <Proto-Germanic "thou": /θˈuː/ <þū>
 	>Elfdalian: */ðˈɑːu̯/ - /dˈʉː/ <du> [-0.67]
 θˈuː		Etymon
-STAGE 1: CONTINENTAL SCANDINAVIAN
+STAGE 1: OLD EAST NORSE
 θˈuː > ðˈuː	/θ/ > /ð/ in pronouns
 STAGE 2: ELFDALIAN
 ðˈuː > ðˈɑːu̯	/uː/ > /ɑːu̯/

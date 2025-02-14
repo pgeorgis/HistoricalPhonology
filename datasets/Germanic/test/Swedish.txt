@@ -1,6 +1,6 @@
-Swedish: 44.3% [124/280]
+Swedish: 45.0% [126/280]
 Average 5.5 innovations
-Average similarity of predicted forms to etyma: 80.77%
+Average similarity of predicted forms to etyma: 80.74%
 
 Swedish phones: 25 consonants, 26 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, pʰ, r, s, t, tʰ, v, ŋ, ɕ, ɖ, ɡ, ɧ, ɳ, ʂ, ʈ
@@ -33,10 +33,10 @@ STAGE 2: OLD EAST NORSE
 kˈirikɑ > kˈirkɑ	Most short unstressed vowels are lost
 kˈirkɑ > kʰˈirkɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD SWEDISH
-kʰˈirkɑ > kʰʲˈirkɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈirkɑ > ʧˈirkɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰˈirkɑ > kʰʲˈirkɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈirkɑ > ʨˈirkɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-ʧˈirkɑ > ɕˈirkɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈirkɑ > ɕˈirkɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈirkɑ > ɕˈɪrka	Short high and mid vowels laxen and/or centralize
 ɕˈɪrka		Final form
 
@@ -83,7 +83,7 @@ STAGE 3: MODERN SWEDISH
 ˈatta		Final form
 
 <Proto-Germanic "fire": /ˈɑi̯liðɑz/ <ailidaz>
-	>Swedish: */ˈeːld/ - /ˈɛld/ <eld> [-0.4]
+	>Swedish: */ˈeːll/ - /ˈɛld/ <eld> [-0.6]
 ˈɑi̯liðɑz		Etymon
 STAGE 1: PROTO-NORSE
 ˈɑi̯liðɑz > ˈɑi̯liðɑʀ̥	/z/ > /ʀ/
@@ -94,8 +94,8 @@ STAGE 3: OLD EAST NORSE
 ˈɛi̯lðʀ̥ > ˈɛi̯lð	Loss of inflectional /ʀ/
 ˈɛi̯lð > ˈeːlð	Monophthongization: /ɛi̯/ > /eː/
 STAGE 4: OLD SWEDISH
-ˈeːlð > ˈeːld	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-ˈeːld		Final form
+ˈeːlð > ˈeːll	/nð, lð/ > /nn, ll/
+ˈeːll		Final form
 
 <Proto-Germanic "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
 	>Swedish: */ˈeːnlf/ - /ˈɛlva/ <elva> [-0.83]
@@ -125,7 +125,7 @@ STAGE 3: OLD EAST NORSE
 ˈeːnn		Final form
 
 <Proto-Germanic "other": /ˈɑnθerɑz/ <anþeraz>
-	>Swedish: */ˈanjar/ - /ˈannan/ <annan> [-0.33]
+	>Swedish: */ˈannjar/ - /ˈannan/ <annan> [-0.29]
 ˈɑnθerɑz		Etymon
 STAGE 1: PROTO-NORSE
 ˈɑnθerɑz > ˈɑnθerɑʀ̥	/z/ > /ʀ/
@@ -135,14 +135,10 @@ STAGE 2: OLD EAST NORSE
 ˈɑnðjɑrɑʀ̥ > ˈɑnðjɑrʀ̥	Most short unstressed vowels are lost
 ˈɑnðjɑrʀ̥ > ˈɑnðjɑr	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-ˈɑnðjɑr > ˈɑndjɑr	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-ˈɑndjɑr > ˈɑndʲɑr	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-ˈɑndʲɑr > ˈɑnʤɑr	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+ˈɑnðjɑr > ˈɑnnjɑr	/nð, lð/ > /nn, ll/
 STAGE 4: MODERN SWEDISH
-ˈɑnʤɑr > ˈɑnʝɑr	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
-ˈɑnʝɑr > ˈɑnjɑr	/ʝ, ʎ/ merged with /j/
-ˈɑnjɑr > ˈanjar	Short high and mid vowels laxen and/or centralize
-ˈanjar		Final form
+ˈɑnnjɑr > ˈannjar	Short high and mid vowels laxen and/or centralize
+ˈannjar		Final form
 
 <Proto-Germanic "apple": /ˈɑpɑlijɑ̃/ <apaliją>
 	>Swedish: */ˈɛplɪ/ - /ˈɛpplɛ/ <äpple> [-0.33]
@@ -210,7 +206,7 @@ bˈerɣɑʀ̥ > bjˈɑrɣɑʀ̥	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a
 bjˈɑrɣɑʀ̥ > bjˈɑrɣʀ̥	Most short unstressed vowels are lost
 bjˈɑrɣʀ̥ > bjˈɑrɣ	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-bjˈɑrɣ > bjˈɑrɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+bjˈɑrɣ > bjˈɑrɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 bjˈɑrɡ > bjˈɑrʝ	/ɡ/ undergoes lenition to /ʝ/ following /r/
 bjˈɑrʝ > bjˈɑrj	/ʝ, ʎ/ merged with /j/
@@ -232,22 +228,21 @@ bjˈɑːrɑ > bjˈɑːra	Short high and mid vowels laxen and/or centralize
 bjˈɑːra		Final form
 
 <Proto-Germanic "request": /bˈiðjɑnɑ̃/ <bidjaną>
-	>Swedish: */bˈiːja/ - /bˈeː/ <be> [-0.5]
+	>Swedish: */bˈɪjja/ - /bˈeː/ <be> [-0.67]
 bˈiðjɑnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD NORSE
 bˈiðjɑn > bˈiðjɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-bˈiðjɑ > bˈidjɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-bˈidjɑ > bˈidʲɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-bˈidʲɑ > bˈiʤɑ	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+bˈiðjɑ > bˈidjɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
+bˈidjɑ > bˈidʲɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 STAGE 4: MODERN SWEDISH
-bˈiʤɑ > bˈiːʤɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
-bˈiːʤɑ > bˈiːʝɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
-bˈiːʝɑ > bˈiːjɑ	/ʝ, ʎ/ merged with /j/
-bˈiːjɑ > bˈiːja	Short high and mid vowels laxen and/or centralize
-bˈiːja		Final form
+bˈidʲɑ > bˈiʝɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
+bˈiʝɑ > bˈijɑ	/ʝ, ʎ/ merged with /j/
+bˈijɑ > bˈijjɑ	Single consonants become geminated in stressed syllables after short vowels
+bˈijjɑ > bˈɪjja	Short high and mid vowels laxen and/or centralize
+bˈɪjja		Final form
 
 <Proto-Germanic "bee": /bˈijɔ̃ː/ <bijǭ>
 	>Swedish: */bˈiːja/ - /bˈiː/ <bi> [-0.33]
@@ -317,7 +312,7 @@ brˈɔːðɛr > brˈoːðɛr	/ɔ/ > /o/
 STAGE 3: OLD NORSE
 brˈoːðɛr > brˈoːðir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 4: OLD SWEDISH
-brˈoːðir > brˈoːdir	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+brˈoːðir > brˈoːdir	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 brˈoːdir > brˈuːdir	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
 brˈuːdir > brˈuːdɪr	Short high and mid vowels laxen and/or centralize
@@ -400,7 +395,7 @@ fˈɑðɛr > fˈɑðir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 4: OLD EAST NORSE
 fˈɑðir > fˈɑːðir	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 5: OLD SWEDISH
-fˈɑːðir > fˈɑːdir	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+fˈɑːðir > fˈɑːdir	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 6: MODERN SWEDISH
 fˈɑːdir > fˈɑːdɪr	Short high and mid vowels laxen and/or centralize
 fˈɑːdɪr		Final form
@@ -434,7 +429,7 @@ STAGE 4: OLD EAST NORSE
 fˈeðør > fˈeːðør	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 fˈeːðør > fˈɛːðør	/eː/ > /ɛː/
 STAGE 5: OLD SWEDISH
-fˈɛːðør > fˈɛːdør	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+fˈɛːðør > fˈɛːdør	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 fˈɛːdør		Final form
 
 <Proto-Germanic "feather": /ɸˈeθrɔː/ <feþrō>
@@ -452,7 +447,7 @@ fjˈɑðru > fjˈɔðru	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒ
 fjˈɔðru > fjˈɔðr	Most short unstressed vowels are lost
 STAGE 4: OLD SWEDISH
 fjˈɔðr > fjˈoðr	Short /ɔ/ merged with /o/ [UNCERTAIN]
-fjˈoðr > fjˈodr	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+fjˈoðr > fjˈodr	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 5: MODERN SWEDISH
 fjˈodr > fjˈɔdr	Short high and mid vowels laxen and/or centralize
 fjˈɔdr		Final form
@@ -481,21 +476,6 @@ fˈiŋɡrɑ > fˈiŋrɑ	/ŋɡ/ simplifies to /ŋ/
 fˈiŋrɑ > fˈɪŋra	Short high and mid vowels laxen and/or centralize
 fˈɪŋra		Final form
 
-<Proto-Germanic "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Swedish: */fˈɪnda/ - /fˈɪnna/ <finna> [-0.17]
-ɸˈinθɑnɑ̃		Etymon
-STAGE 1: PROTO-NORSE
-ɸˈinθɑnɑ̃ > fˈinθɑnɑ̃	/ɸ, β/ > /f, v/
-fˈinθɑnɑ̃ > fˈinðɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
-fˈinðɑnɑ̃ > fˈinðɑn	Loss of /-(j)ɑ̃/ suffix
-STAGE 2: OLD NORSE
-fˈinðɑn > fˈinðɑ	Verb infinitive suffixes simplify to /-ɑ/
-STAGE 3: OLD SWEDISH
-fˈinðɑ > fˈindɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-STAGE 4: MODERN SWEDISH
-fˈindɑ > fˈɪnda	Short high and mid vowels laxen and/or centralize
-fˈɪnda		Final form
-
 <Proto-Germanic "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
 	>Swedish: */fjˈʉːɡa/ - /flˈyːɡa/ <flyga> [-0.29]
 ɸlˈeu̯ɣɑnɑ̃		Etymon
@@ -508,9 +488,9 @@ STAGE 3: OLD EAST NORSE
 flˈeu̯ɣɑ > fljˈɒu̯ɣɑ	Vowel breaking: /eu̯/ > /jɒu̯/
 fljˈɒu̯ɣɑ > fljˈøːɣɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
-fljˈøːɣɑ > fljˈøːɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-fljˈøːɡɑ > fljˈʉːɡɑ	/jøː/ > /jʉː/
-fljˈʉːɡɑ > flʲˈʉːɡɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+fljˈøːɣɑ > fljˈʉːɣɑ	/jøː/ > /jʉː/
+fljˈʉːɣɑ > fljˈʉːɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
+fljˈʉːɡɑ > flʲˈʉːɡɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 flʲˈʉːɡɑ > fʎˈʉːɡɑ	/lʲ/ > /ʎ/
 STAGE 5: MODERN SWEDISH
 fʎˈʉːɡɑ > fjˈʉːɡɑ	/ʝ, ʎ/ merged with /j/
@@ -529,9 +509,9 @@ STAGE 3: OLD EAST NORSE
 flˈeu̯ɣɑ > fljˈɒu̯ɣɑ	Vowel breaking: /eu̯/ > /jɒu̯/
 fljˈɒu̯ɣɑ > fljˈøːɣɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
-fljˈøːɣɑ > fljˈøːɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-fljˈøːɡɑ > fljˈʉːɡɑ	/jøː/ > /jʉː/
-fljˈʉːɡɑ > flʲˈʉːɡɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+fljˈøːɣɑ > fljˈʉːɣɑ	/jøː/ > /jʉː/
+fljˈʉːɣɑ > fljˈʉːɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
+fljˈʉːɡɑ > flʲˈʉːɡɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 flʲˈʉːɡɑ > fʎˈʉːɡɑ	/lʲ/ > /ʎ/
 STAGE 5: MODERN SWEDISH
 fʎˈʉːɡɑ > fjˈʉːɡɑ	/ʝ, ʎ/ merged with /j/
@@ -605,7 +585,7 @@ STAGE 3: OLD EAST NORSE
 fˈoɣlɑʀ̥ > fˈoɣlʀ̥	Most short unstressed vowels are lost
 fˈoɣlʀ̥ > fˈoɣl	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
 STAGE 4: OLD SWEDISH
-fˈoɣl > fˈoɡl	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+fˈoɣl > fˈoɡl	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 5: MODERN SWEDISH
 fˈoɡl > fˈɔɡl	Short high and mid vowels laxen and/or centralize
 fˈɔɡl		Final form
@@ -620,7 +600,7 @@ fˈulɣijɑn > fˈylɣijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, 
 STAGE 2: OLD NORSE
 fˈylɣijɑn > fˈylɣɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-fˈylɣɑ > fˈylɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+fˈylɣɑ > fˈylɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 fˈylɡɑ > fˈʏlɡa	Short high and mid vowels laxen and/or centralize
 fˈʏlɡa		Final form
@@ -672,10 +652,10 @@ STAGE 3: OLD EAST NORSE
 ɡˈevɑ > ɡjˈɑvɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
 ɡjˈɑvɑ > ɡjˈɑːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 4: OLD SWEDISH
-ɡjˈɑːvɑ > ɡʲˈɑːvɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-ɡʲˈɑːvɑ > ʤˈɑːvɑ	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+ɡjˈɑːvɑ > ɡʲˈɑːvɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+ɡʲˈɑːvɑ > ʥˈɑːvɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʤˈɑːvɑ > ʝˈɑːvɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʥˈɑːvɑ > ʝˈɑːvɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈɑːvɑ > jˈɑːvɑ	/ʝ, ʎ/ merged with /j/
 jˈɑːvɑ > jˈɑːva	Short high and mid vowels laxen and/or centralize
 jˈɑːva		Final form
@@ -693,12 +673,12 @@ STAGE 3: OLD EAST NORSE
 ɡjˈɔlwɑʀ̥ > ɡjˈɔlwʀ̥	Most short unstressed vowels are lost
 ɡjˈɔlwʀ̥ > ɡjˈɔlw	Loss of inflectional /ʀ/
 STAGE 4: OLD SWEDISH
-ɡjˈɔlw > ɡjˈɔlv	/w/ merged with /v/
-ɡjˈɔlv > ɡjˈolv	Short /ɔ/ merged with /o/ [UNCERTAIN]
-ɡjˈolv > ɡʲˈolv	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-ɡʲˈolv > ʤˈolv	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+ɡjˈɔlw > ɡʲˈɔlw	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+ɡʲˈɔlw > ʥˈɔlw	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+ʥˈɔlw > ʥˈɔlv	/w/ merged with /v/
+ʥˈɔlv > ʥˈolv	Short /ɔ/ merged with /o/ [UNCERTAIN]
 STAGE 5: MODERN SWEDISH
-ʤˈolv > ʝˈolv	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʥˈolv > ʝˈolv	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈolv > jˈolv	/ʝ, ʎ/ merged with /j/
 jˈolv > jˈɔlv	Short high and mid vowels laxen and/or centralize
 jˈɔlv		Final form
@@ -739,7 +719,7 @@ STAGE 3: OLD NORSE
 STAGE 4: OLD EAST NORSE
 ɡˈoð > ɡˈoːð	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 5: OLD SWEDISH
-ɡˈoːð > ɡˈoːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ɡˈoːð > ɡˈoːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 ɡˈoːd > ɡˈuːd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 ɡˈuːd		Final form
 
@@ -770,7 +750,7 @@ hˈɛi̯lɑɣɑʀ̥ > hˈɛi̯lɑɣʀ̥	Most short unstressed vowels are lost
 hˈɛi̯lɑɣʀ̥ > hˈɛi̯lɑɣ	Loss of inflectional /ʀ/
 hˈɛi̯lɑɣ > hˈeːlɑɣ	Monophthongization: /ɛi̯/ > /eː/
 STAGE 4: OLD SWEDISH
-hˈeːlɑɣ > hˈeːlɑɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+hˈeːlɑɣ > hˈeːlɑɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 5: MODERN SWEDISH
 hˈeːlɑɡ > hˈeːlaɡ	Short high and mid vowels laxen and/or centralize
 hˈeːlaɡ		Final form
@@ -830,7 +810,7 @@ STAGE 2: OLD EAST NORSE
 hˈɑu̯vuð > hˈɒu̯vuð	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
 hˈɒu̯vuð > hˈøːvuð	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-hˈøːvuð > hˈøːvud	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+hˈøːvuð > hˈøːvud	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 hˈøːvud > hˈøːvɵd	Short high and mid vowels laxen and/or centralize
 hˈøːvɵd		Final form
@@ -952,7 +932,7 @@ STAGE 1: PROTO-NORSE
 xˈundɑrɑðɑ̃ > hˈundɑrɑðɑ̃	/x/ > /h/
 hˈundɑrɑðɑ̃ > hˈundɑrɑð	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD SWEDISH
-hˈundɑrɑð > hˈundɑrɑd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+hˈundɑrɑð > hˈundɑrɑd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 3: MODERN SWEDISH
 hˈundɑrɑd > hˈɵndarad	Short high and mid vowels laxen and/or centralize
 hˈɵndarad		Final form
@@ -981,24 +961,6 @@ xwˈɑːt > wˈɑːt	/xw/ simplified to /w/
 STAGE 3: OLD SWEDISH
 wˈɑːt > vˈɑːt	/w/ merged with /v/
 vˈɑːt		Final form
-
-<Proto-Germanic "wheel": /xʷˈeu̯lɔː/ <hweulō>
-	>Swedish: */vjˈʉːl/ - /jˈʉːl/ <hjul> [-0.17]
-xʷˈeu̯lɔː		Etymon
-STAGE 1: NORTHWEST GERMANIC
-xʷˈeu̯lɔː > xʷˈeu̯lɔ	Long vowels are shortened in unstressed syllables
-STAGE 2: PROTO-NORSE
-xʷˈeu̯lɔ > xwˈeu̯lɔ	/xʷ/ > /xw/
-xwˈeu̯lɔ > xwˈeu̯lu	Final short /ɔ/ becomes /u/
-STAGE 3: OLD EAST NORSE
-xwˈeu̯lu > xwjˈɒu̯lu	Vowel breaking: /eu̯/ > /jɒu̯/
-xwjˈɒu̯lu > xwjˈɒu̯l	Most short unstressed vowels are lost
-xwjˈɒu̯l > xwjˈøːl	Monophthongization: /ɑu̯, øy̯/ > /øː/
-xwjˈøːl > wjˈøːl	/xw/ simplified to /w/
-STAGE 4: OLD SWEDISH
-wjˈøːl > vjˈøːl	/w/ merged with /v/
-vjˈøːl > vjˈʉːl	/jøː/ > /jʉː/
-vjˈʉːl		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
 	>Swedish: */ˈʉː/ - /nˈiː/ <ni> [-0.5]
@@ -1050,11 +1012,11 @@ kˈetwɑ̃ > kˈetw	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 kˈetw > kʰˈetw	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD SWEDISH
-kʰˈetw > kʰˈetv	/w/ merged with /v/
-kʰˈetv > kʰʲˈetv	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈetv > ʧˈetv	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰˈetw > kʰʲˈetw	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈetw > ʨˈetw	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+ʨˈetw > ʨˈetv	/w/ merged with /v/
 STAGE 4: MODERN SWEDISH
-ʧˈetv > ɕˈetv	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈetv > ɕˈetv	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈetv > ɕˈɛtv	Short high and mid vowels laxen and/or centralize
 ɕˈɛtv		Final form
 
@@ -1083,10 +1045,10 @@ kˈyniŋɡɑʀ̥ > kˈynŋɡɑʀ̥	Most short unstressed vowels are lost
 kˈynŋɡɑʀ̥ > kˈynŋɡɑ	Loss of inflectional /ʀ/
 kˈynŋɡɑ > kʰˈynŋɡɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD SWEDISH
-kʰˈynŋɡɑ > kʰʲˈynŋɡɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈynŋɡɑ > ʧˈynŋɡɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰˈynŋɡɑ > kʰʲˈynŋɡɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈynŋɡɑ > ʨˈynŋɡɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-ʧˈynŋɡɑ > ɕˈynŋɡɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈynŋɡɑ > ɕˈynŋɡɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈynŋɡɑ > ɕˈynŋɑ	/ŋɡ/ simplifies to /ŋ/
 ɕˈynŋɑ > ɕˈʏnŋa	Short high and mid vowels laxen and/or centralize
 ɕˈʏnŋa		Final form
@@ -1116,10 +1078,10 @@ kˈemɑ > kjˈɑmɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel 
 kjˈɑmɑ > kjˈɑːmɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 kjˈɑːmɑ > kʰjˈɑːmɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-kʰjˈɑːmɑ > kʰʲˈɑːmɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈɑːmɑ > ʧˈɑːmɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰjˈɑːmɑ > kʰʲˈɑːmɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈɑːmɑ > ʨˈɑːmɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʧˈɑːmɑ > ɕˈɑːmɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈɑːmɑ > ɕˈɑːmɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈɑːmɑ > ɕˈɑːma	Short high and mid vowels laxen and/or centralize
 ɕˈɑːma		Final form
 
@@ -1136,10 +1098,10 @@ kˈenɑ > kjˈɑnɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel 
 kjˈɑnɑ > kjˈɑːnɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 kjˈɑːnɑ > kʰjˈɑːnɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-kʰjˈɑːnɑ > kʰʲˈɑːnɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈɑːnɑ > ʧˈɑːnɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰjˈɑːnɑ > kʰʲˈɑːnɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈɑːnɑ > ʨˈɑːnɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʧˈɑːnɑ > ɕˈɑːnɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈɑːnɑ > ɕˈɑːnɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈɑːnɑ > ɕˈɑːna	Short high and mid vowels laxen and/or centralize
 ɕˈɑːna		Final form
 
@@ -1282,7 +1244,7 @@ mˈoːnɑ > mˈoːna	Short high and mid vowels laxen and/or centralize
 mˈoːna		Final form
 
 <Proto-Germanic "month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Swedish: */mˈoːnd/ - /mˈoːnad/ <månad> [-0.14]
+	>Swedish: */mˈoːnn/ - /mˈoːnad/ <månad> [-0.29]
 mˈɛːnɔːθs		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːθs > mˈɛːnɔθs	Long vowels are shortened in unstressed syllables
@@ -1296,9 +1258,9 @@ mˈɑːnoðʀ̥ > mˈɑːnðʀ̥	Most short unstressed vowels are lost
 mˈɑːnðʀ̥ > mˈɔːnðʀ̥	/ɑː/ > /ɔː/
 mˈɔːnðʀ̥ > mˈɔːnð	Loss of inflectional /ʀ/
 STAGE 4: OLD SWEDISH
-mˈɔːnð > mˈɔːnd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-mˈɔːnd > mˈoːnd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-mˈoːnd		Final form
+mˈɔːnð > mˈɔːnn	/nð, lð/ > /nn, ll/
+mˈɔːnn > mˈoːnn	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
+mˈoːnn		Final form
 
 <Proto-Germanic "mother": /mˈɔːðɛːr/ <mōdēr>
 	>Swedish: */mˈuːdɪr/ - /mˈuːr/ <mor> [-0.29]
@@ -1310,26 +1272,11 @@ mˈɔːðɛr > mˈoːðɛr	/ɔ/ > /o/
 STAGE 3: OLD NORSE
 mˈoːðɛr > mˈoːðir	Unstressed /ɛ/ raised to /i/ [UNCERTAIN]
 STAGE 4: OLD SWEDISH
-mˈoːðir > mˈoːdir	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+mˈoːðir > mˈoːdir	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 mˈoːdir > mˈuːdir	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
 mˈuːdir > mˈuːdɪr	Short high and mid vowels laxen and/or centralize
 mˈuːdɪr		Final form
-
-<Proto-Germanic "mouth": /mˈunθɑz/ <munþaz>
-	>Swedish: */mˈɵnd/ - /mˈɵnn/ <mun> [-0.2]
-mˈunθɑz		Etymon
-STAGE 1: PROTO-NORSE
-mˈunθɑz > mˈunθɑʀ̥	/z/ > /ʀ/
-mˈunθɑʀ̥ > mˈunðɑʀ̥	Post-sonorant /f, θ/ voiced to /v, ð/
-STAGE 2: OLD EAST NORSE
-mˈunðɑʀ̥ > mˈunðʀ̥	Most short unstressed vowels are lost
-mˈunðʀ̥ > mˈunð	Loss of inflectional /ʀ/
-STAGE 3: OLD SWEDISH
-mˈunð > mˈund	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-STAGE 4: MODERN SWEDISH
-mˈund > mˈɵnd	Short high and mid vowels laxen and/or centralize
-mˈɵnd		Final form
 
 <Proto-Germanic "mice": /mˈuːsiz/ <mūsiz>
 	>Swedish: */mˈʉːss/ - /mˈœss/ <möss> [-0.33]
@@ -1352,7 +1299,7 @@ STAGE 2: OLD EAST NORSE
 nˈɑɣlɑʀ̥ > nˈɑɣlʀ̥	Most short unstressed vowels are lost
 nˈɑɣlʀ̥ > nˈɑɣl	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
 STAGE 3: OLD SWEDISH
-nˈɑɣl > nˈɑɡl	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+nˈɑɣl > nˈɑɡl	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 nˈɑɡl > nˈaɡl	Short high and mid vowels laxen and/or centralize
 nˈaɡl		Final form
@@ -1368,7 +1315,7 @@ nˈɑkɑðɑʀ̥ > nˈɑkɑðʀ̥	Most short unstressed vowels are lost
 nˈɑkɑðʀ̥ > nˈɑkɑð	Loss of inflectional /ʀ/
 nˈɑkɑð > nˈɑːkɑð	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-nˈɑːkɑð > nˈɑːkɑd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+nˈɑːkɑð > nˈɑːkɑd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 nˈɑːkɑd > nˈɑːkad	Short high and mid vowels laxen and/or centralize
 nˈɑːkad		Final form
@@ -1443,8 +1390,8 @@ STAGE 2: PROTO-NORSE
 nˈorθrɑ̃ > nˈorðrɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
 nˈorðrɑ̃ > nˈorðr	Loss of /-(j)ɑ̃/ suffix
 STAGE 3: OLD SWEDISH
-nˈorðr > nˈoːrðr	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
-nˈoːrðr > nˈoːrdr	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+nˈorðr > nˈordr	/rð/ > /rd/
+nˈordr > nˈoːrdr	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
 nˈoːrdr > nˈuːrdr	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 4: MODERN SWEDISH
 nˈuːrdr > nˈuːɖr	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -1531,7 +1478,7 @@ sjˈɑvuː > sjˈɔvuː	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒ
 sjˈɔvuː > sjˈɔːvuː	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 4: OLD SWEDISH
 sjˈɔːvuː > sjˈoːvʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-sjˈoːvʉː > sʲˈoːvʉː	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+sjˈoːvʉː > sʲˈoːvʉː	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 sʲˈoːvʉː > ʃˈoːvʉː	/sʲ/ > /ʃ/
 STAGE 5: MODERN SWEDISH
 ʃˈoːvʉː > ɧˈoːvʉː	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
@@ -1562,7 +1509,7 @@ sjˈɔxwɑ > sjˈɔwɑ	/xw/ simplified to /w/
 STAGE 4: OLD SWEDISH
 sjˈɔwɑ > sjˈɔvɑ	/w/ merged with /v/
 sjˈɔvɑ > sjˈovɑ	Short /ɔ/ merged with /o/ [UNCERTAIN]
-sjˈovɑ > sʲˈovɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+sjˈovɑ > sʲˈovɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 sʲˈovɑ > ʃˈovɑ	/sʲ/ > /ʃ/
 STAGE 5: MODERN SWEDISH
 ʃˈovɑ > ʃˈoːvɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
@@ -1581,7 +1528,7 @@ sˈelvɑʀ̥ > sjˈɑlvɑʀ̥	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a b
 sjˈɑlvɑʀ̥ > sjˈɑlvʀ̥	Most short unstressed vowels are lost
 sjˈɑlvʀ̥ > sjˈɑlv	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-sjˈɑlv > sʲˈɑlv	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+sjˈɑlv > sʲˈɑlv	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 sʲˈɑlv > ʃˈɑlv	/sʲ/ > /ʃ/
 STAGE 4: MODERN SWEDISH
 ʃˈɑlv > ɧˈɑlv	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
@@ -1610,11 +1557,11 @@ sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD NORSE
 sˈitjɑn > sˈitjɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-sˈitjɑ > sˈitʲɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-sˈitʲɑ > sˈiʧɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+sˈitjɑ > sˈitʲɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+sˈitʲɑ > sˈiʨɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-sˈiʧɑ > sˈiːʧɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
-sˈiːʧɑ > sˈiːɕɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sˈiʨɑ > sˈiːʨɑ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
+sˈiːʨɑ > sˈiːɕɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sˈiːɕɑ > sˈiːɕa	Short high and mid vowels laxen and/or centralize
 sˈiːɕa		Final form
 
@@ -1629,10 +1576,10 @@ skˈøy̯niʀ̥ > skˈøy̯nʀ̥	Most short unstressed vowels are lost
 skˈøy̯nʀ̥ > skˈøy̯nn	Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable
 skˈøy̯nn > skˈøːnn	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-skˈøːnn > skʲˈøːnn	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-skʲˈøːnn > sʧˈøːnn	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+skˈøːnn > skʲˈøːnn	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+skʲˈøːnn > sʨˈøːnn	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-sʧˈøːnn > sɕˈøːnn	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈøːnn > sɕˈøːnn	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈøːnn > ɧˈøːnn	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈøːnn		Final form
 
@@ -1647,11 +1594,11 @@ skjˈɑlduʀ̥ > skjˈɔlduʀ̥	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø
 skjˈɔlduʀ̥ > skjˈɔldʀ̥	Most short unstressed vowels are lost
 skjˈɔldʀ̥ > skjˈɔld	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-skjˈɔld > skjˈold	Short /ɔ/ merged with /o/ [UNCERTAIN]
-skjˈold > skʲˈold	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-skʲˈold > sʧˈold	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+skjˈɔld > skʲˈɔld	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+skʲˈɔld > sʨˈɔld	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+sʨˈɔld > sʨˈold	Short /ɔ/ merged with /o/ [UNCERTAIN]
 STAGE 4: MODERN SWEDISH
-sʧˈold > sɕˈold	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈold > sɕˈold	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈold > ɧˈold	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈold > ɧˈɔld	Short high and mid vowels laxen and/or centralize
 ɧˈɔld		Final form
@@ -1664,10 +1611,10 @@ skˈipɑ̃ > skˈip	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 skˈip > skˈiːp	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-skˈiːp > skʲˈiːp	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-skʲˈiːp > sʧˈiːp	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+skˈiːp > skʲˈiːp	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+skʲˈiːp > sʨˈiːp	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-sʧˈiːp > sɕˈiːp	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈiːp > sɕˈiːp	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈiːp > ɧˈiːp	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈiːp		Final form
 
@@ -1722,10 +1669,10 @@ stˈernɔ̃ > stˈernɑ	/-ɔ̃/ suffix becomes /-ɑ/
 STAGE 3: OLD EAST NORSE
 stˈernɑ > stjˈɑrnɑ	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable
 STAGE 4: OLD SWEDISH
-stjˈɑrnɑ > stʲˈɑrnɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-stʲˈɑrnɑ > sʧˈɑrnɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+stjˈɑrnɑ > stʲˈɑrnɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+stʲˈɑrnɑ > sʨˈɑrnɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-sʧˈɑrnɑ > sɕˈɑrnɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈɑrnɑ > sɕˈɑrnɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈɑrnɑ > ɧˈɑrnɑ	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈɑrnɑ > ɧˈɑɳɑ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
 ɧˈɑɳɑ > ɧˈɑɳɳɑ	Single consonants become geminated in stressed syllables after short vowels
@@ -1825,8 +1772,8 @@ swˈerðɑ̃ > swˈerð	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 swˈerð > svˈerð	/w/ > /v/ in syllable onset
 STAGE 3: OLD SWEDISH
-svˈerð > svˈeːrð	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
-svˈeːrð > svˈeːrd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+svˈerð > svˈerd	/rð/ > /rd/
+svˈerd > svˈeːrd	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
 STAGE 4: MODERN SWEDISH
 svˈeːrd > svˈeːɖ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
 svˈeːɖ		Final form
@@ -1902,6 +1849,21 @@ tˈɛi̯kn > tˈeːkn	Monophthongization: /ɛi̯/ > /eː/
 tˈeːkn > tʰˈeːkn	Aspiration of voiceless stops before stressed syllables
 tʰˈeːkn		Final form
 
+<Proto-Germanic "tooth": /tˈɑnθs/ <tanþs>
+	>Swedish: */tʰˈann/ - /tʰˈand/ <tand> [-0.17]
+tˈɑnθs		Etymon
+STAGE 1: PROTO-NORSE
+tˈɑnθs > tˈɑnθʀ̥	/z/ > /ʀ/
+tˈɑnθʀ̥ > tˈɑnðʀ̥	Post-sonorant /f, θ/ voiced to /v, ð/
+STAGE 2: OLD EAST NORSE
+tˈɑnðʀ̥ > tˈɑnð	Loss of inflectional /ʀ/
+tˈɑnð > tʰˈɑnð	Aspiration of voiceless stops before stressed syllables
+STAGE 3: OLD SWEDISH
+tʰˈɑnð > tʰˈɑnn	/nð, lð/ > /nn, ll/
+STAGE 4: MODERN SWEDISH
+tʰˈɑnn > tʰˈann	Short high and mid vowels laxen and/or centralize
+tʰˈann		Final form
+
 <Proto-Germanic "ten": /tˈexun/ <tehun>
 	>Swedish: */ɕˈɔʉː/ - /tʰˈiːʊ/ <tio> [-0.83]
 tˈexun		Etymon
@@ -1915,12 +1877,12 @@ tˈeuː > tjˈɑuː	Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel 
 tjˈɑuː > tjˈɔuː	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
 tjˈɔuː > tʰjˈɔuː	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-tʰjˈɔuː > tʰjˈouː	Short /ɔ/ merged with /o/ [UNCERTAIN]
-tʰjˈouː > tʰjˈoʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-tʰjˈoʉː > tʰʲˈoʉː	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-tʰʲˈoʉː > ʧˈoʉː	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+tʰjˈɔuː > tʰʲˈɔuː	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+tʰʲˈɔuː > ʨˈɔuː	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+ʨˈɔuː > ʨˈouː	Short /ɔ/ merged with /o/ [UNCERTAIN]
+ʨˈouː > ʨˈoʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
-ʧˈoʉː > ɕˈoʉː	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈoʉː > ɕˈoʉː	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈoʉː > ɕˈɔʉː	Short high and mid vowels laxen and/or centralize
 ɕˈɔʉː		Final form
 
@@ -1951,7 +1913,7 @@ tvˈeː > tʰvˈeː	Aspiration of voiceless stops before stressed syllables
 tʰvˈeː		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>Swedish: */tʰvii̯tʰˈiːjiː/ - /ɕˈʉːɡʊ/ <tjugo> [-0.86]
+	>Swedish: */tʰvii̯tʰˈiːɡiː/ - /ɕˈʉːɡʊ/ <tjugo> [-0.79]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: PROTO-NORSE
 twɑi̯tˈiɣiwiz > twɑi̯tˈiɣiwiʀ̥	/z/ > /ʀ/
@@ -1965,13 +1927,8 @@ tvii̯tˈiɣiːʀ̥ > tvii̯tˈiɣiː	Loss of inflectional /ʀ/
 tvii̯tˈiɣiː > tvii̯tˈiːɣiː	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 tvii̯tˈiːɣiː > tʰvii̯tʰˈiːɣiː	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-tʰvii̯tʰˈiːɣiː > tʰvii̯tʰˈiːɡiː	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-tʰvii̯tʰˈiːɡiː > tʰvii̯tʰˈiːɡʲiː	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-tʰvii̯tʰˈiːɡʲiː > tʰvii̯tʰˈiːʤiː	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
-STAGE 5: MODERN SWEDISH
-tʰvii̯tʰˈiːʤiː > tʰvii̯tʰˈiːʝiː	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
-tʰvii̯tʰˈiːʝiː > tʰvii̯tʰˈiːjiː	/ʝ, ʎ/ merged with /j/
-tʰvii̯tʰˈiːjiː		Final form
+tʰvii̯tʰˈiːɣiː > tʰvii̯tʰˈiːɡiː	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
+tʰvii̯tʰˈiːɡiː		Final form
 
 <Proto-Germanic "twelve": /twˈɑliɸ/ <twalif>
 	>Swedish: */tʰvˈɛlf/ - /tʰˈɔlv/ <tolv> [-0.43]
@@ -2075,7 +2032,7 @@ wˈeðrɑ̃ > wˈeðr	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 wˈeðr > vˈeðr	/w/ > /v/ in syllable onset
 STAGE 3: OLD SWEDISH
-vˈeðr > vˈedr	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+vˈeðr > vˈedr	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 vˈedr > vˈɛdr	Short high and mid vowels laxen and/or centralize
 vˈɛdr		Final form
@@ -2119,12 +2076,11 @@ wˈilðijɑʀ̥ > wˈilðjɑʀ̥	Most short unstressed vowels are lost
 wˈilðjɑʀ̥ > vˈilðjɑʀ̥	/w/ > /v/ in syllable onset
 vˈilðjɑʀ̥ > vˈilðjɑ	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-vˈilðjɑ > vˈildjɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-vˈildjɑ > vˈildʲɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-vˈildʲɑ > vˈilʤɑ	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+vˈilðjɑ > vˈilljɑ	/nð, lð/ > /nn, ll/
+vˈilljɑ > vˈillʲɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
+vˈillʲɑ > vˈilʎɑ	/lʲ/ > /ʎ/
 STAGE 4: MODERN SWEDISH
-vˈilʤɑ > vˈilʝɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
-vˈilʝɑ > vˈiljɑ	/ʝ, ʎ/ merged with /j/
+vˈilʎɑ > vˈiljɑ	/ʝ, ʎ/ merged with /j/
 vˈiljɑ > vˈɪlja	Short high and mid vowels laxen and/or centralize
 vˈɪlja		Final form
 
@@ -2209,13 +2165,13 @@ STAGE 2: OLD EAST NORSE
 θjˈɔkʀ̥ > θjˈɔk	Loss of inflectional /ʀ/
 θjˈɔk > θjˈɔːk	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-θjˈɔːk > tjˈɔːk	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θjˈɔːk > tjˈɔːk	/θ/ > /t/
 tjˈɔːk > tʰjˈɔːk	Aspiration of voiceless stops before stressed syllables
-tʰjˈɔːk > tʰjˈoːk	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-tʰjˈoːk > tʰʲˈoːk	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-tʰʲˈoːk > ʧˈoːk	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+tʰjˈɔːk > tʰʲˈɔːk	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+tʰʲˈɔːk > ʨˈɔːk	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+ʨˈɔːk > ʨˈoːk	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 4: MODERN SWEDISH
-ʧˈoːk > ɕˈoːk	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈoːk > ɕˈoːk	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈoːk		Final form
 
 <Proto-Germanic "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
@@ -2230,7 +2186,7 @@ STAGE 2: OLD EAST NORSE
 θˈyːʦkɑʀ̥ > θˈyːʦkʀ̥	Most short unstressed vowels are lost
 θˈyːʦkʀ̥ > θˈyːʦk	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-θˈyːʦk > tˈyːʦk	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈyːʦk > tˈyːʦk	/θ/ > /t/
 tˈyːʦk > tʰˈyːʦk	Aspiration of voiceless stops before stressed syllables
 tʰˈyːʦk		Final form
 
@@ -2248,14 +2204,14 @@ STAGE 3: OLD EAST NORSE
 θrˈitjɔuː > θrˈitjuː	Most short unstressed vowels are lost
 θrˈitjuː > θrˈytjuː	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
 STAGE 4: OLD SWEDISH
-θrˈytjuː > trˈytjuː	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θrˈytjuː > trˈytjuː	/θ/ > /t/
 trˈytjuː > tʰrˈytjuː	Aspiration of voiceless stops before stressed syllables
-tʰrˈytjuː > tʰrˈytjʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
-tʰrˈytjʉː > tʰrˈytʲʉː	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-tʰrˈytʲʉː > tʰrˈyʧʉː	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+tʰrˈytjuː > tʰrˈytʲuː	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+tʰrˈytʲuː > tʰrˈyʨuː	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
+tʰrˈyʨuː > tʰrˈyʨʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
-tʰrˈyʧʉː > tʰrˈyːʧʉː	Lengthening of stressed short vowels in closed syllables with a single consonant coda
-tʰrˈyːʧʉː > tʰrˈyːɕʉː	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+tʰrˈyʨʉː > tʰrˈyːʨʉː	Lengthening of stressed short vowels in closed syllables with a single consonant coda
+tʰrˈyːʨʉː > tʰrˈyːɕʉː	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 tʰrˈyːɕʉː		Final form
 
 <Proto-Germanic "three": /θrˈiːz/ <þrīz>
@@ -2266,7 +2222,7 @@ STAGE 1: PROTO-NORSE
 STAGE 2: OLD EAST NORSE
 θrˈiːʀ̥ > θrˈiː	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-θrˈiː > trˈiː	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θrˈiː > trˈiː	/θ/ > /t/
 trˈiː > tʰrˈiː	Aspiration of voiceless stops before stressed syllables
 tʰrˈiː		Final form
 
@@ -2278,7 +2234,7 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: PROTO-NORSE
 θˈuːmɔː > θˈuːmɑ	Final long /ɔː/ becomes /ɑ/
 STAGE 3: OLD SWEDISH
-θˈuːmɑ > tˈuːmɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈuːmɑ > tˈuːmɑ	/θ/ > /t/
 tˈuːmɑ > tʰˈuːmɑ	Aspiration of voiceless stops before stressed syllables
 tʰˈuːmɑ > tʰˈʉːmɑ	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 4: MODERN SWEDISH
@@ -2286,7 +2242,7 @@ tʰˈʉːmɑ > tʰˈʉːma	Short high and mid vowels laxen and/or centralize
 tʰˈʉːma		Final form
 
 <Proto-Germanic "thorn": /θˈurnɑz/ <þurnaz>
-	>Swedish: */tʰˈuːɳ/ - /tʰˈœɳɳɛ/ <törne> [-0.43]
+	>Swedish: */tʰˈuːɳ/ - /tʰˈœɳɛ/ <törne> [-0.5]
 θˈurnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈurnɑz > θˈornɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2296,9 +2252,9 @@ STAGE 3: OLD EAST NORSE
 θˈornɑʀ̥ > θˈornʀ̥	Most short unstressed vowels are lost
 θˈornʀ̥ > θˈorn	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
 STAGE 4: OLD SWEDISH
-θˈorn > θˈoːrn	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
-θˈoːrn > tˈoːrn	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-tˈoːrn > tʰˈoːrn	Aspiration of voiceless stops before stressed syllables
+θˈorn > tˈorn	/θ/ > /t/
+tˈorn > tʰˈorn	Aspiration of voiceless stops before stressed syllables
+tʰˈorn > tʰˈoːrn	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
 tʰˈoːrn > tʰˈuːrn	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
 tʰˈuːrn > tʰˈuːɳ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -2312,7 +2268,7 @@ STAGE 1: PROTO-NORSE
 STAGE 2: OLD EAST NORSE
 θˈurstuʀ̥ > θˈurstu	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-θˈurstu > tˈurstu	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈurstu > tˈurstu	/θ/ > /t/
 tˈurstu > tʰˈurstu	Aspiration of voiceless stops before stressed syllables
 STAGE 4: MODERN SWEDISH
 tʰˈurstu > tʰˈuʂtu	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -2328,7 +2284,7 @@ STAGE 2: OLD EAST NORSE
 θˈursuʀ̥ > θˈursʀ̥	Most short unstressed vowels are lost
 θˈursʀ̥ > θˈurs	Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable
 STAGE 3: OLD SWEDISH
-θˈurs > tˈurs	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈurs > tˈurs	/θ/ > /t/
 tˈurs > tʰˈurs	Aspiration of voiceless stops before stressed syllables
 STAGE 4: MODERN SWEDISH
 tʰˈurs > tʰˈuʂ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -2346,7 +2302,7 @@ STAGE 2: PROTO-NORSE
 STAGE 3: OLD EAST NORSE
 θˈuːsyndi > θˈuːsnd	Most short unstressed vowels are lost
 STAGE 4: OLD SWEDISH
-θˈuːsnd > tˈuːsnd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈuːsnd > tˈuːsnd	/θ/ > /t/
 tˈuːsnd > tʰˈuːsnd	Aspiration of voiceless stops before stressed syllables
 tʰˈuːsnd > tʰˈʉːsnd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 tʰˈʉːsnd		Final form
@@ -2441,7 +2397,7 @@ STAGE 2: PROTO-NORSE
 STAGE 3: OLD EAST NORSE
 ˈɑu̯ɣɑ > ˈøːɣɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
-ˈøːɣɑ > ˈøːɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ˈøːɣɑ > ˈøːɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 5: MODERN SWEDISH
 ˈøːɡɑ > ˈøːɡa	Short high and mid vowels laxen and/or centralize
 ˈøːɡa		Final form
@@ -2492,7 +2448,7 @@ bˈɑðɑ̃ > bˈɑð	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 bˈɑð > bˈɑːð	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-bˈɑːð > bˈɑːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+bˈɑːð > bˈɑːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 bˈɑːd		Final form
 
 <Proto-Germanic "bid": /bˈeu̯ðɑnɑ̃/ <beudaną>
@@ -2506,8 +2462,8 @@ STAGE 3: OLD EAST NORSE
 bˈeu̯ðɑ > bjˈɒu̯ðɑ	Vowel breaking: /eu̯/ > /jɒu̯/
 bjˈɒu̯ðɑ > bjˈøːðɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
-bjˈøːðɑ > bjˈøːdɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-bjˈøːdɑ > bjˈʉːdɑ	/jøː/ > /jʉː/
+bjˈøːðɑ > bjˈʉːðɑ	/jøː/ > /jʉː/
+bjˈʉːðɑ > bjˈʉːdɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 5: MODERN SWEDISH
 bjˈʉːdɑ > bjˈʉːda	Short high and mid vowels laxen and/or centralize
 bjˈʉːda		Final form
@@ -2542,7 +2498,7 @@ blˈɑðɑ̃ > blˈɑð	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 blˈɑð > blˈɑːð	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-blˈɑːð > blˈɑːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+blˈɑːð > blˈɑːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 blˈɑːd		Final form
 
 <Proto-Germanic "blood": /blˈɔːθɑ̃/ <blōþą>
@@ -2553,7 +2509,7 @@ blˈɔːθɑ̃ > blˈɔːðɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
 blˈɔːðɑ̃ > blˈɔːð	Loss of /-(j)ɑ̃/ suffix
 blˈɔːð > blˈoːð	/ɔ/ > /o/
 STAGE 2: OLD SWEDISH
-blˈoːð > blˈoːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+blˈoːð > blˈoːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 blˈoːd > blˈuːd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 blˈuːd		Final form
 
@@ -2567,7 +2523,7 @@ blˈɔːðijɑn > blˈøːðijɑn	Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ
 STAGE 2: OLD NORSE
 blˈøːðijɑn > blˈøːðɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-blˈøːðɑ > blˈøːdɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+blˈøːðɑ > blˈøːdɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 blˈøːdɑ > blˈøːda	Short high and mid vowels laxen and/or centralize
 blˈøːda		Final form
@@ -2591,7 +2547,7 @@ brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD EAST NORSE
 brˈɑu̯ð > brˈøːð	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-brˈøːð > brˈøːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+brˈøːð > brˈøːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 brˈøːd		Final form
 
 <Proto-Germanic "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
@@ -2618,7 +2574,7 @@ dˈɑɣɑʀ̥ > dˈɑɣʀ̥	Most short unstressed vowels are lost
 dˈɑɣʀ̥ > dˈɑɣ	Loss of inflectional /ʀ/
 dˈɑɣ > dˈɑːɣ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-dˈɑːɣ > dˈɑːɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+dˈɑːɣ > dˈɑːɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 dˈɑːɡ		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
@@ -2633,7 +2589,7 @@ dˈɛi̯ɣɑʀ̥ > dˈɛi̯ɣʀ̥	Most short unstressed vowels are lost
 dˈɛi̯ɣʀ̥ > dˈɛi̯ɣ	Loss of inflectional /ʀ/
 dˈɛi̯ɣ > dˈeːɣ	Monophthongization: /ɛi̯/ > /eː/
 STAGE 4: OLD SWEDISH
-dˈeːɣ > dˈeːɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+dˈeːɣ > dˈeːɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 dˈeːɡ		Final form
 
 <Proto-Germanic "dead": /dˈɑu̯ðɑz/ <daudaz>
@@ -2646,7 +2602,7 @@ dˈɑu̯ðɑʀ̥ > dˈɑu̯ðʀ̥	Most short unstressed vowels are lost
 dˈɑu̯ðʀ̥ > dˈɑu̯ð	Loss of inflectional /ʀ/
 dˈɑu̯ð > dˈøːð	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-dˈøːð > dˈøːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+dˈøːð > dˈøːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 dˈøːd		Final form
 
 <Proto-Germanic "death": /dˈɑu̯θuz/ <dauþuz>
@@ -2661,11 +2617,11 @@ dˈɒu̯ðuʀ̥ > dˈɒu̯ðʀ̥	Most short unstressed vowels are lost
 dˈɒu̯ðʀ̥ > dˈɒu̯ð	Loss of inflectional /ʀ/
 dˈɒu̯ð > dˈøːð	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-dˈøːð > dˈøːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+dˈøːð > dˈøːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 dˈøːd		Final form
 
 <Proto-Germanic "deep": /dˈeu̯pɑz/ <deupaz>
-	>Swedish: /jˈʉːp/ <djup> (10 changes)
+	>Swedish: /jˈʉːp/ <djup> (9 changes)
 dˈeu̯pɑz		Etymon
 STAGE 1: PROTO-NORSE
 dˈeu̯pɑz > dˈeu̯pɑʀ̥	/z/ > /ʀ/
@@ -2676,15 +2632,14 @@ djˈɒu̯pʀ̥ > djˈɒu̯p	Loss of inflectional /ʀ/
 djˈɒu̯p > djˈøːp	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
 djˈøːp > djˈʉːp	/jøː/ > /jʉː/
-djˈʉːp > dʲˈʉːp	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-dʲˈʉːp > ʤˈʉːp	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+djˈʉːp > dʲˈʉːp	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 STAGE 4: MODERN SWEDISH
-ʤˈʉːp > ʝˈʉːp	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+dʲˈʉːp > ʝˈʉːp	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈʉːp > jˈʉːp	/ʝ, ʎ/ merged with /j/
 jˈʉːp		Final form
 
 <Proto-Germanic "animal": /dˈeu̯zɑ̃/ <deuzą>
-	>Swedish: /jˈʉːr/ <djur> (10 changes)
+	>Swedish: /jˈʉːr/ <djur> (9 changes)
 dˈeu̯zɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 dˈeu̯zɑ̃ > dˈeu̯ʀɑ̃	/z/ > /ʀ/
@@ -2695,10 +2650,9 @@ djˈɒu̯ʀ > djˈøːʀ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 djˈøːʀ > djˈøːr	/ʀ/ from Proto-Germanic /z/ merged with /r/
 STAGE 3: OLD SWEDISH
 djˈøːr > djˈʉːr	/jøː/ > /jʉː/
-djˈʉːr > dʲˈʉːr	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-dʲˈʉːr > ʤˈʉːr	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+djˈʉːr > dʲˈʉːr	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 STAGE 4: MODERN SWEDISH
-ʤˈʉːr > ʝˈʉːr	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+dʲˈʉːr > ʝˈʉːr	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈʉːr > jˈʉːr	/ʝ, ʎ/ merged with /j/
 jˈʉːr		Final form
 
@@ -2764,7 +2718,7 @@ dwˈerɣɑʀ̥ > dwˈerɣʀ̥	Most short unstressed vowels are lost
 dwˈerɣʀ̥ > dvˈerɣʀ̥	/w/ > /v/ in syllable onset
 dvˈerɣʀ̥ > dvˈerɣ	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-dvˈerɣ > dvˈerɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+dvˈerɣ > dvˈerɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 dvˈerɡ > dvˈerʝ	/ɡ/ undergoes lenition to /ʝ/ following /r/
 dvˈerʝ > dvˈerj	/ʝ, ʎ/ merged with /j/
@@ -2785,9 +2739,9 @@ STAGE 3: OLD EAST NORSE
 jˈɑrðu > jˈɔrðu	Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable
 jˈɔrðu > jˈɔrð	Most short unstressed vowels are lost
 STAGE 4: OLD SWEDISH
-jˈɔrð > jˈorð	Short /ɔ/ merged with /o/ [UNCERTAIN]
-jˈorð > jˈoːrð	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
-jˈoːrð > jˈoːrd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+jˈɔrð > jˈɔrd	/rð/ > /rd/
+jˈɔrd > jˈord	Short /ɔ/ merged with /o/ [UNCERTAIN]
+jˈord > jˈoːrd	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
 jˈoːrd > jˈuːrd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
 jˈuːrd > jˈuːɖ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -2820,6 +2774,21 @@ fˈɔːʀ̥ > fˈɔː	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
 fˈɔː > fˈoː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 fˈoː		Final form
+
+<Proto-Germanic "find": /ɸˈinθɑnɑ̃/ <finþaną>
+	>Swedish: /fˈɪnna/ <finna> (7 changes)
+ɸˈinθɑnɑ̃		Etymon
+STAGE 1: PROTO-NORSE
+ɸˈinθɑnɑ̃ > fˈinθɑnɑ̃	/ɸ, β/ > /f, v/
+fˈinθɑnɑ̃ > fˈinðɑnɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
+fˈinðɑnɑ̃ > fˈinðɑn	Loss of /-(j)ɑ̃/ suffix
+STAGE 2: OLD NORSE
+fˈinðɑn > fˈinðɑ	Verb infinitive suffixes simplify to /-ɑ/
+STAGE 3: OLD SWEDISH
+fˈinðɑ > fˈinnɑ	/nð, lð/ > /nn, ll/
+STAGE 4: MODERN SWEDISH
+fˈinnɑ > fˈɪnna	Short high and mid vowels laxen and/or centralize
+fˈɪnna		Final form
 
 <Proto-Germanic "fish": /ɸˈiskɑz/ <fiskaz>
 	>Swedish: /fˈɪsk/ <fisk> (5 changes)
@@ -2885,10 +2854,10 @@ STAGE 3: OLD EAST NORSE
 ɡˈɛi̯tʀ̥ > ɡˈɛi̯t	Loss of inflectional /ʀ/
 ɡˈɛi̯t > ɡˈeːt	Monophthongization: /ɛi̯/ > /eː/
 STAGE 4: OLD SWEDISH
-ɡˈeːt > ɡʲˈeːt	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-ɡʲˈeːt > ʤˈeːt	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+ɡˈeːt > ɡʲˈeːt	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+ɡʲˈeːt > ʥˈeːt	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʤˈeːt > ʝˈeːt	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʥˈeːt > ʝˈeːt	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈeːt > jˈeːt	/ʝ, ʎ/ merged with /j/
 jˈeːt		Final form
 
@@ -2930,10 +2899,10 @@ STAGE 3: OLD EAST NORSE
 ɡˈɛstiʀ̥ > ɡˈɛstʀ̥	Most short unstressed vowels are lost
 ɡˈɛstʀ̥ > ɡˈɛst	Loss of inflectional /ʀ/
 STAGE 4: OLD SWEDISH
-ɡˈɛst > ɡʲˈɛst	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-ɡʲˈɛst > ʤˈɛst	Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/
+ɡˈɛst > ɡʲˈɛst	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+ɡʲˈɛst > ʥˈɛst	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʤˈɛst > ʝˈɛst	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʥˈɛst > ʝˈɛst	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ʝˈɛst > jˈɛst	/ʝ, ʎ/ merged with /j/
 jˈɛst		Final form
 
@@ -2949,12 +2918,12 @@ STAGE 3: OLD EAST NORSE
 ɡˈoːðɑʀ̥ > ɡˈoːðʀ̥	Most short unstressed vowels are lost
 ɡˈoːðʀ̥ > ɡˈoːð	Loss of inflectional /ʀ/
 STAGE 4: OLD SWEDISH
-ɡˈoːð > ɡˈoːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ɡˈoːð > ɡˈoːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 ɡˈoːd > ɡˈuːd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 ɡˈuːd		Final form
 
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
-	>Swedish: /ɡˈɵld/ <guld> (5 changes)
+	>Swedish: /ɡˈɵll/ <gull> (5 changes)
 ɣˈulθɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 ɣˈulθɑ̃ > ɣˈulðɑ̃	Post-sonorant /f, θ/ voiced to /v, ð/
@@ -2962,10 +2931,10 @@ STAGE 1: PROTO-NORSE
 STAGE 2: OLD NORSE
 ɣˈulð > ɡˈulð	/ɣ/ > /ɡ/ word-initially
 STAGE 3: OLD SWEDISH
-ɡˈulð > ɡˈuld	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ɡˈulð > ɡˈull	/nð, lð/ > /nn, ll/
 STAGE 4: MODERN SWEDISH
-ɡˈuld > ɡˈɵld	Short high and mid vowels laxen and/or centralize
-ɡˈɵld		Final form
+ɡˈull > ɡˈɵll	Short high and mid vowels laxen and/or centralize
+ɡˈɵll		Final form
 
 <Proto-Germanic "hot": /xˈɑi̯tɑz/ <haitaz>
 	>Swedish: /hˈeːt/ <het> (6 changes)
@@ -3022,7 +2991,7 @@ hˈɑu̯ɣɑʀ̥ > hˈɑu̯ɣʀ̥	Most short unstressed vowels are lost
 hˈɑu̯ɣʀ̥ > hˈɑu̯ɣ	Loss of inflectional /ʀ/
 hˈɑu̯ɣ > hˈøːɣ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-hˈøːɣ > hˈøːɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+hˈøːɣ > hˈøːɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 hˈøːɡ		Final form
 
 <Proto-Germanic "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
@@ -3129,7 +3098,7 @@ STAGE 2: OLD EAST NORSE
 hˈuːðiʀ̥ > hˈuːðʀ̥	Most short unstressed vowels are lost
 hˈuːðʀ̥ > hˈuːð	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-hˈuːð > hˈuːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+hˈuːð > hˈuːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 hˈuːd > hˈʉːd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 hˈʉːd		Final form
 
@@ -3185,6 +3154,24 @@ xwˈɑːl > wˈɑːl	/xw/ simplified to /w/
 STAGE 3: OLD SWEDISH
 wˈɑːl > vˈɑːl	/w/ merged with /v/
 vˈɑːl		Final form
+
+<Proto-Germanic "wheel": /xʷˈeu̯lɔː/ <hweulō>
+	>Swedish: /jˈʉːl/ <hjul> (9 changes)
+xʷˈeu̯lɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+xʷˈeu̯lɔː > xʷˈeu̯lɔ	Long vowels are shortened in unstressed syllables
+STAGE 2: PROTO-NORSE
+xʷˈeu̯lɔ > xwˈeu̯lɔ	/xʷ/ > /xw/
+xwˈeu̯lɔ > xwˈeu̯lu	Final short /ɔ/ becomes /u/
+STAGE 3: OLD EAST NORSE
+xwˈeu̯lu > xwjˈɒu̯lu	Vowel breaking: /eu̯/ > /jɒu̯/
+xwjˈɒu̯lu > xwjˈɒu̯l	Most short unstressed vowels are lost
+xwjˈɒu̯l > xwjˈøːl	Monophthongization: /ɑu̯, øy̯/ > /øː/
+xwjˈøːl > wjˈøːl	/xw/ simplified to /w/
+STAGE 4: OLD SWEDISH
+wjˈøːl > wjˈʉːl	/jøː/ > /jʉː/
+wjˈʉːl > jˈʉːl	/wj/ > /j/
+jˈʉːl		Final form
 
 <Proto-Germanic "white": /xʷˈiːtɑz/ <hwītaz>
 	>Swedish: /vˈiːt/ <vit> (6 changes)
@@ -3270,10 +3257,10 @@ kˈɛnnijɑn > kˈɛnnɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD EAST NORSE
 kˈɛnnɑ > kʰˈɛnnɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-kʰˈɛnnɑ > kʰʲˈɛnnɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈɛnnɑ > ʧˈɛnnɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰˈɛnnɑ > kʰʲˈɛnnɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈɛnnɑ > ʨˈɛnnɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʧˈɛnnɑ > ɕˈɛnnɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈɛnnɑ > ɕˈɛnnɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈɛnnɑ > ɕˈɛnna	Short high and mid vowels laxen and/or centralize
 ɕˈɛnna		Final form
 
@@ -3301,10 +3288,10 @@ kˈykkiliŋɡaʀ̥ > kˈykkliŋɡʀ̥	Most short unstressed vowels are lost
 kˈykkliŋɡʀ̥ > kˈykkliŋɡ	Loss of inflectional /ʀ/
 kˈykkliŋɡ > kʰˈykkliŋɡ	Aspiration of voiceless stops before stressed syllables
 STAGE 4: OLD SWEDISH
-kʰˈykkliŋɡ > kʰʲˈykkliŋɡ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-kʰʲˈykkliŋɡ > ʧˈykkliŋɡ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+kʰˈykkliŋɡ > kʰʲˈykkliŋɡ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+kʰʲˈykkliŋɡ > ʨˈykkliŋɡ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-ʧˈykkliŋɡ > ɕˈykkliŋɡ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈykkliŋɡ > ɕˈykkliŋɡ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈykkliŋɡ > ɕˈykkliŋ	/ŋɡ/ simplifies to /ŋ/
 ɕˈykkliŋ > ɕˈʏkklɪŋ	Short high and mid vowels laxen and/or centralize
 ɕˈʏkklɪŋ		Final form
@@ -3370,7 +3357,7 @@ ljˈɒu̯vʀ̥ > ljˈɒu̯v	Loss of inflectional /ʀ/
 ljˈɒu̯v > ljˈøːv	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
 ljˈøːv > ljˈʉːv	/jøː/ > /jʉː/
-ljˈʉːv > lʲˈʉːv	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+ljˈʉːv > lʲˈʉːv	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 lʲˈʉːv > ʎˈʉːv	/lʲ/ > /ʎ/
 STAGE 4: MODERN SWEDISH
 ʎˈʉːv > jˈʉːv	/ʝ, ʎ/ merged with /j/
@@ -3387,9 +3374,9 @@ STAGE 3: OLD EAST NORSE
 lˈeu̯ɣɑ > ljˈɒu̯ɣɑ	Vowel breaking: /eu̯/ > /jɒu̯/
 ljˈɒu̯ɣɑ > ljˈøːɣɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
-ljˈøːɣɑ > ljˈøːɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-ljˈøːɡɑ > ljˈʉːɡɑ	/jøː/ > /jʉː/
-ljˈʉːɡɑ > lʲˈʉːɡɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+ljˈøːɣɑ > ljˈʉːɣɑ	/jøː/ > /jʉː/
+ljˈʉːɣɑ > ljˈʉːɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
+ljˈʉːɡɑ > lʲˈʉːɡɑ	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 lʲˈʉːɡɑ > ʎˈʉːɡɑ	/lʲ/ > /ʎ/
 STAGE 5: MODERN SWEDISH
 ʎˈʉːɡɑ > jˈʉːɡɑ	/ʝ, ʎ/ merged with /j/
@@ -3408,7 +3395,7 @@ lˈeu̯s > ljˈɒu̯s	Vowel breaking: /eu̯/ > /jɒu̯/
 ljˈɒu̯s > ljˈøːs	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
 ljˈøːs > ljˈʉːs	/jøː/ > /jʉː/
-ljˈʉːs > lʲˈʉːs	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+ljˈʉːs > lʲˈʉːs	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 lʲˈʉːs > ʎˈʉːs	/lʲ/ > /ʎ/
 STAGE 4: MODERN SWEDISH
 ʎˈʉːs > jˈʉːs	/ʝ, ʎ/ merged with /j/
@@ -3448,6 +3435,21 @@ mˈyɡɡu > mˈyɡɡ	Most short unstressed vowels are lost
 STAGE 5: MODERN SWEDISH
 mˈyɡɡ > mˈʏɡɡ	Short high and mid vowels laxen and/or centralize
 mˈʏɡɡ		Final form
+
+<Proto-Germanic "mouth": /mˈunθɑz/ <munþaz>
+	>Swedish: /mˈɵnn/ <mun> (6 changes)
+mˈunθɑz		Etymon
+STAGE 1: PROTO-NORSE
+mˈunθɑz > mˈunθɑʀ̥	/z/ > /ʀ/
+mˈunθɑʀ̥ > mˈunðɑʀ̥	Post-sonorant /f, θ/ voiced to /v, ð/
+STAGE 2: OLD EAST NORSE
+mˈunðɑʀ̥ > mˈunðʀ̥	Most short unstressed vowels are lost
+mˈunðʀ̥ > mˈunð	Loss of inflectional /ʀ/
+STAGE 3: OLD SWEDISH
+mˈunð > mˈunn	/nð, lð/ > /nn, ll/
+STAGE 4: MODERN SWEDISH
+mˈunn > mˈɵnn	Short high and mid vowels laxen and/or centralize
+mˈɵnn		Final form
 
 <Proto-Germanic "mouse": /mˈuːs/ <mūs>
 	>Swedish: /mˈʉːs/ <mus> (1 changes)
@@ -3507,7 +3509,7 @@ plˈoːɣɑʀ̥ > plˈoːɣʀ̥	Most short unstressed vowels are lost
 plˈoːɣʀ̥ > plˈoːɣ	Loss of inflectional /ʀ/
 plˈoːɣ > pʰlˈoːɣ	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD SWEDISH
-pʰlˈoːɣ > pʰlˈoːɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+pʰlˈoːɣ > pʰlˈoːɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 pʰlˈoːɡ > pʰlˈuːɡ	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 pʰlˈuːɡ		Final form
 
@@ -3521,7 +3523,7 @@ rˈɑu̯ðɑʀ̥ > rˈɑu̯ðʀ̥	Most short unstressed vowels are lost
 rˈɑu̯ðʀ̥ > rˈɑu̯ð	Loss of inflectional /ʀ/
 rˈɑu̯ð > rˈøːð	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-rˈøːð > rˈøːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+rˈøːð > rˈøːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 rˈøːd		Final form
 
 <Proto-Germanic "smoke": /rˈɑu̯kiz/ <raukiz>
@@ -3542,7 +3544,7 @@ rˈeɣnɑ̃		Etymon
 STAGE 1: PROTO-NORSE
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD SWEDISH
-rˈeɣn > rˈeɡn	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+rˈeɣn > rˈeɡn	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 3: MODERN SWEDISH
 rˈeɡn > rˈeŋn	/ɡ/ nasalizes to /ŋ/ before /n/
 rˈeŋn > rˈɛŋn	Short high and mid vowels laxen and/or centralize
@@ -3580,7 +3582,7 @@ sjˈɒu̯kʀ̥ > sjˈɒu̯k	Loss of inflectional /ʀ/
 sjˈɒu̯k > sjˈøːk	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
 sjˈøːk > sjˈʉːk	/jøː/ > /jʉː/
-sjˈʉːk > sʲˈʉːk	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
+sjˈʉːk > sʲˈʉːk	Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/
 sʲˈʉːk > ʃˈʉːk	/sʲ/ > /ʃ/
 STAGE 4: MODERN SWEDISH
 ʃˈʉːk > ɧˈʉːk	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
@@ -3594,7 +3596,7 @@ sˈiːðɔ̃ː > sˈiːðɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: PROTO-NORSE
 sˈiːðɔ̃ > sˈiːðɑ	/-ɔ̃/ suffix becomes /-ɑ/
 STAGE 3: OLD SWEDISH
-sˈiːðɑ > sˈiːdɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+sˈiːðɑ > sˈiːdɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 STAGE 4: MODERN SWEDISH
 sˈiːdɑ > sˈiːda	Short high and mid vowels laxen and/or centralize
 sˈiːda		Final form
@@ -3623,10 +3625,10 @@ skˈeu̯tɑ > skjˈɒu̯tɑ	Vowel breaking: /eu̯/ > /jɒu̯/
 skjˈɒu̯tɑ > skjˈøːtɑ	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 4: OLD SWEDISH
 skjˈøːtɑ > skjˈʉːtɑ	/jøː/ > /jʉː/
-skjˈʉːtɑ > skʲˈʉːtɑ	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-skʲˈʉːtɑ > sʧˈʉːtɑ	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+skjˈʉːtɑ > skʲˈʉːtɑ	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+skʲˈʉːtɑ > sʨˈʉːtɑ	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 5: MODERN SWEDISH
-sʧˈʉːtɑ > sɕˈʉːtɑ	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈʉːtɑ > sɕˈʉːtɑ	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈʉːtɑ > ɧˈʉːtɑ	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈʉːtɑ > ɧˈʉːta	Short high and mid vowels laxen and/or centralize
 ɧˈʉːta		Final form
@@ -3641,10 +3643,10 @@ skˈitiʀ̥ > skˈitʀ̥	Most short unstressed vowels are lost
 skˈitʀ̥ > skˈit	Loss of inflectional /ʀ/
 skˈit > skˈiːt	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 STAGE 3: OLD SWEDISH
-skˈiːt > skʲˈiːt	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-skʲˈiːt > sʧˈiːt	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+skˈiːt > skʲˈiːt	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+skʲˈiːt > sʨˈiːt	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-sʧˈiːt > sɕˈiːt	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+sʨˈiːt > sɕˈiːt	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 sɕˈiːt > ɧˈiːt	/sk, skj, stj, sj/ > /sɕ, ʃ/ > /ɧ/
 ɧˈiːt		Final form
 
@@ -3710,7 +3712,7 @@ sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD NORSE
 sˈuːɣɑn > sˈuːɣɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-sˈuːɣɑ > sˈuːɡɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+sˈuːɣɑ > sˈuːɡɑ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 sˈuːɡɑ > sˈʉːɡɑ	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 4: MODERN SWEDISH
 sˈʉːɡɑ > sˈʉːɡa	Short high and mid vowels laxen and/or centralize
@@ -3765,21 +3767,6 @@ sˈøːtuʀ̥ > sˈøːtʀ̥	Most short unstressed vowels are lost
 sˈøːtʀ̥ > sˈøːt	Loss of inflectional /ʀ/
 sˈøːt		Final form
 
-<Proto-Germanic "tooth": /tˈɑnθs/ <tanþs>
-	>Swedish: /tʰˈand/ <tand> (6 changes)
-tˈɑnθs		Etymon
-STAGE 1: PROTO-NORSE
-tˈɑnθs > tˈɑnθʀ̥	/z/ > /ʀ/
-tˈɑnθʀ̥ > tˈɑnðʀ̥	Post-sonorant /f, θ/ voiced to /v, ð/
-STAGE 2: OLD EAST NORSE
-tˈɑnðʀ̥ > tˈɑnð	Loss of inflectional /ʀ/
-tˈɑnð > tʰˈɑnð	Aspiration of voiceless stops before stressed syllables
-STAGE 3: OLD SWEDISH
-tʰˈɑnð > tʰˈɑnd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-STAGE 4: MODERN SWEDISH
-tʰˈɑnd > tʰˈand	Short high and mid vowels laxen and/or centralize
-tʰˈand		Final form
-
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
 	>Swedish: /tʰˈiːd/ <tid> (5 changes)
 tˈiːðiz		Etymon
@@ -3790,7 +3777,7 @@ tˈiːðiʀ̥ > tˈiːðʀ̥	Most short unstressed vowels are lost
 tˈiːðʀ̥ > tˈiːð	Loss of inflectional /ʀ/
 tˈiːð > tʰˈiːð	Aspiration of voiceless stops before stressed syllables
 STAGE 3: OLD SWEDISH
-tʰˈiːð > tʰˈiːd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+tʰˈiːð > tʰˈiːd	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 tʰˈiːd		Final form
 
 <Proto-Germanic "tree": /trˈewɑ̃/ <trewą>
@@ -3858,7 +3845,7 @@ vˈeɣʀ̥ > vˈeɣ	Loss of inflectional /ʀ/
 vˈeɣ > vˈeːɣ	Lengthening of stressed short vowels in closed syllables with a single consonant coda
 vˈeːɣ > vˈɛːɣ	/eː/ > /ɛː/
 STAGE 3: OLD SWEDISH
-vˈɛːɣ > vˈɛːɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+vˈɛːɣ > vˈɛːɡ	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 vˈɛːɡ		Final form
 
 <Proto-Germanic "wine": /wˈiːnɑ̃/ <wīną>
@@ -3947,8 +3934,8 @@ wˈorðɑ̃ > wˈorð	Loss of /-(j)ɑ̃/ suffix
 STAGE 3: OLD NORSE
 wˈorð > ˈorð	/w/ lost before rounded vowels
 STAGE 4: OLD SWEDISH
-ˈorð > ˈoːrð	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
-ˈoːrð > ˈoːrd	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ˈorð > ˈord	/rð/ > /rd/
+ˈord > ˈoːrd	Vowels lengthen before /r/ + voiced dental consonant [UNCERTAIN]
 ˈoːrd > ˈuːrd	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 STAGE 5: MODERN SWEDISH
 ˈuːrd > ˈuːɖ	/r/ merges with following alveolar consonant as a retroflex: /rd, rt, rs, rn/ > /ɖ, ʈ, ʂ, ɳ/
@@ -3968,7 +3955,7 @@ STAGE 3: OLD NORSE
 STAGE 4: OLD EAST NORSE
 θˈɑ̃kkɑ > θˈɑkkɑ	Nasal vowels merge with oral vowels
 STAGE 5: OLD SWEDISH
-θˈɑkkɑ > tˈɑkkɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈɑkkɑ > tˈɑkkɑ	/θ/ > /t/
 tˈɑkkɑ > tʰˈɑkkɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 6: MODERN SWEDISH
 tʰˈɑkkɑ > tʰˈakka	Short high and mid vowels laxen and/or centralize
@@ -3986,13 +3973,13 @@ STAGE 2: OLD EAST NORSE
 θjˈɒu̯vʀ̥ > θjˈɒu̯v	Loss of inflectional /ʀ/
 θjˈɒu̯v > θjˈøːv	Monophthongization: /ɑu̯, øy̯/ > /øː/
 STAGE 3: OLD SWEDISH
-θjˈøːv > tjˈøːv	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
-tjˈøːv > tʰjˈøːv	Aspiration of voiceless stops before stressed syllables
-tʰjˈøːv > tʰjˈʉːv	/jøː/ > /jʉː/
-tʰjˈʉːv > tʰʲˈʉːv	Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/
-tʰʲˈʉːv > ʧˈʉːv	Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/
+θjˈøːv > θjˈʉːv	/jøː/ > /jʉː/
+θjˈʉːv > tjˈʉːv	/θ/ > /t/
+tjˈʉːv > tʰjˈʉːv	Aspiration of voiceless stops before stressed syllables
+tʰjˈʉːv > tʰʲˈʉːv	Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/
+tʰʲˈʉːv > ʨˈʉːv	Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/
 STAGE 4: MODERN SWEDISH
-ʧˈʉːv > ɕˈʉːv	/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+ʨˈʉːv > ɕˈʉːv	/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/
 ɕˈʉːv		Final form
 
 <Proto-Germanic "thing": /θˈiŋɡɑ̃/ <þingą>
@@ -4001,7 +3988,7 @@ STAGE 4: MODERN SWEDISH
 STAGE 1: PROTO-NORSE
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-(j)ɑ̃/ suffix
 STAGE 2: OLD SWEDISH
-θˈiŋɡ > tˈiŋɡ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈiŋɡ > tˈiŋɡ	/θ/ > /t/
 tˈiŋɡ > tʰˈiŋɡ	Aspiration of voiceless stops before stressed syllables
 STAGE 3: MODERN SWEDISH
 tʰˈiŋɡ > tʰˈiŋ	/ŋɡ/ simplifies to /ŋ/
@@ -4018,7 +4005,7 @@ STAGE 1: PROTO-NORSE
 STAGE 2: OLD NORSE
 θrˈykkijɑn > θrˈykkɑ	Verb infinitive suffixes simplify to /-ɑ/
 STAGE 3: OLD SWEDISH
-θrˈykkɑ > trˈykkɑ	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θrˈykkɑ > trˈykkɑ	/θ/ > /t/
 trˈykkɑ > tʰrˈykkɑ	Aspiration of voiceless stops before stressed syllables
 STAGE 4: MODERN SWEDISH
 tʰrˈykkɑ > tʰrˈʏkka	Short high and mid vowels laxen and/or centralize
@@ -4030,7 +4017,7 @@ tʰrˈʏkka		Final form
 STAGE 1: CONTINENTAL SCANDINAVIAN
 θˈuː > ðˈuː	/θ/ > /ð/ in pronouns
 STAGE 2: OLD SWEDISH
-ðˈuː > dˈuː	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+ðˈuː > dˈuː	Fricatives /θ, ð, ɣ/ become stops /d, ɡ/
 dˈuː > dˈʉː	Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/
 dˈʉː		Final form
 
@@ -4043,7 +4030,7 @@ STAGE 2: OLD EAST NORSE
 θˈunnuʀ̥ > θˈunnʀ̥	Most short unstressed vowels are lost
 θˈunnʀ̥ > θˈunn	Loss of inflectional /ʀ/
 STAGE 3: OLD SWEDISH
-θˈunn > tˈunn	Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+θˈunn > tˈunn	/θ/ > /t/
 tˈunn > tʰˈunn	Aspiration of voiceless stops before stressed syllables
 STAGE 4: MODERN SWEDISH
 tʰˈunn > tʰˈɵnn	Short high and mid vowels laxen and/or centralize

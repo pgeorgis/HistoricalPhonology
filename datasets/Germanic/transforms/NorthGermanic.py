@@ -563,8 +563,8 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     # /r/ affects surrounding vowels
     word.set_rule(
-        patterns=[r'([rʁ]ˈ?)e', 'e(?=[rʁɐ])', r'([rʁ]ˈ?)ø', 'ø(?=[rʁɐ])'],
-        repls=[r'\1ɛ', 'ɛ', r'\1œ', 'œ'],
+        patterns=[r'([rʁ]ˈ?)e', 'e(?=[rʁɐ])', r'([rʁ]ˈ?)ø', 'ø(?=[rʁɐ])', 'ɔ(?=[rʁɐ])'],
+        repls=[r'\1ɛ', 'ɛ', r'\1œ', 'œ', 'o'],
         description='/r/ affects surrounding vowels'
     )
 
@@ -623,8 +623,48 @@ def toDanish(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toSwedish(word, pos='', regions=[], **kwargs):
+def toOldSwedish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525
+
+    # /jøː/ > /yː/
+    word.sub(r'j(ˈ)?øː', r'j\1ʉː', description='/jøː/ > /jʉː/')
+
+    # /wj/ > /j/
+    word.sub('wj', 'j')
+
+    # /θ/ > /t
+    word.sub('θ', 't')
+
+    # Old Swedish palatalization before /j/
+    # Velars also palatalized before front vowels
+    word.multisub(
+        patterns=[
+            r't(ʰ)?j',
+            r'k(ʰ)?j', r'k(ʰ)?(?=ˈ?[æɛeiɪøœyʏ])',
+            'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
+            ],
+        repls=[r't\1ʲ',
+               r'k\1ʲ', r'k\1ʲ',
+               'ɡʲ', 'ɡʲ',
+        ],
+        description='Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/'
+    )
+
+   # Palatal strengthening/spirantization
+    word.multisub(
+       patterns=['[tk]ʰ?ʲ', 'ɡʲ'],
+       repls=['ʨ', 'ʥ'],
+       description='Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/'
+    )
+
+    # /nð, lð/ > /nn, ll/
+    word.sub(r'([nl])ð', r'\1\1', description='/nð, lð/ > /nn, ll/')
+    # /rð/ > /rd/
+    word.sub('rð', 'rd')
+
+    return word
+
+def toSwedish(word, pos='', regions=[], **kwargs):
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
@@ -637,11 +677,11 @@ def toSwedish(word, pos='', regions=[], **kwargs):
                  description='Vowels lengthen before /r/ + voiced dental consonant',
                  uncertain=True)
 
-    # Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/
+    # Fricatives /ð, ɣ/ become stops /t, d, ɡ/
     word.multisub(
-        patterns=['θ', 'ð', 'ɣ'],
-        repls=['t', 'd', 'ɡ'],
-        description='Fricatives /θ, ð, ɣ/ become stops /t, d, ɡ/')
+        patterns=['ð', 'ɣ'],
+        repls=['d', 'ɡ'],
+        description='Fricatives /θ, ð, ɣ/ become stops /d, ɡ/')
 
     # Late Old Swedish (Yngre fornsvenska), c. 1375-1525
     word.multisub(
@@ -649,28 +689,21 @@ def toSwedish(word, pos='', regions=[], **kwargs):
         repls=['ʉː', 'uː', 'oː'],
         description='Late Old Swedish vowel chain shift: /uː, oː, ɔː/ > /ʉː, uː, oː/'
     )
-    # /jøː/ > /yː/
-    word.sub(r'j(ˈ)?øː', r'j\1ʉː', description='/jøː/ > /jʉː/')
 
     # Swedish palatalization before /j/
     # Velars also palatalized before front vowels
     word.multisub(
         patterns=[
-            r't(ʰ)?j',
             'dj',
-            r'k(ʰ)?j', r'k(ʰ)?(?=ˈ?[æɛeiɪøœyʏ])',
-            'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
+            #'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
             'sj',
             'lj'
             ],
-        repls=[r't\1ʲ', 'dʲ', r'k\1ʲ', r'k\1ʲ', 'ɡʲ', 'ɡʲ', 'sʲ', 'lʲ'],
-        description='Palatalization: /tj, dj, kj, ɡj, sj, lj/ > /tʲ, dʲ, kʲ, ɡʲ, sʲ, lʲ/'
+        repls=['dʲ',
+               #'ɡʲ', 'ɡʲ',
+               'sʲ', 'lʲ'],
+        description='Palatalization: /dj, sj, lj/ > /dʲ, sʲ, lʲ/'
     )
-
-    #The Modern Swedish tje-sound ([ɕ]) and sje-sound ([ɧ]) were probably [ʧ] and [ʃ], respectively
-    # Palatal strengthening/spirantization
-    word.sub('[tk]ʰ?ʲ', 'ʧ', description='Palatal spirantization: /tʲ, kʲ/ merged as /ʧ/')
-    word.sub('[dɡ]ʲ', 'ʤ', description='Palatal spirantization: /dʲ, ɡʲ/ merged as /ʤ/')
     word.sub('sʲ', 'ʃ')
     word.sub('lʲ', 'ʎ')
 
@@ -679,11 +712,11 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
-    # /ʧ, ʤ/ undergo lenition to /ɕ, ʝ/
+    # /ʨ, ʥ/ undergo lenition to /ɕ, ʝ/
     word.multisub(
-        patterns=['ʧ', 'ʤ'],
-        repls=['ɕ', 'ʝ'],
-        description='/ʧ, ʤ/ undergo lenition to /ɕ, ʝ/'
+        patterns=['[ʧʨ]', 'dʲ', 'ʥ'],
+        repls=['ɕ', 'ʝ', 'ʝ'],
+        description='/ʨ, dʲ~ʥ/ undergo lenition to /ɕ, ʝ/'
     )
 
     # /sk, skj, stj, sj/ > /sʧ/ > /sɕ/ > /ɧ/
@@ -693,7 +726,7 @@ def toSwedish(word, pos='', regions=[], **kwargs):
     word.sub('rɡ', 'rʝ', description='/ɡ/ undergoes lenition to /ʝ/ following /r/')
 
     # /ʝ, ʎ/ merged with /j/
-    word.sub('[ʝʎj]', 'j', description='/ʝ, ʎ/ merged with /j/')
+    word.sub('[ʝʎ]', 'j', description='/ʝ, ʎ/ merged with /j/')
 
     # /ɡ/ nasalizes to /ŋ/ before /n/
     word.sub('ɡ(?=n)', 'ŋ', description='/ɡ/ nasalizes to /ŋ/ before /n/')
@@ -736,10 +769,6 @@ def toSwedish(word, pos='', regions=[], **kwargs):
 
 def toElfdalian(word, pos='', regions=[], **kwargs):
     word.set_stage('Elfdalian')
-    word.sub('θ', 't')
-    
-    # /kj/ > /ʨ/
-    word.sub('kj', 'ʨ')
     
     # /h/ is elided
     word.sub('h', '', description='/h/ is elided')
@@ -748,8 +777,8 @@ def toElfdalian(word, pos='', regions=[], **kwargs):
     word.sub('iː', 'ɑːi̯')
     # /uː/ > /ɑːu̯/
     word.sub('uː', 'ɑːu̯')
-    # /oː/ > /ʉːə̯/
-    word.sub('oː', 'ʉːə̯')
+    # /oː, ʉː/ > /ʉːə̯/
+    word.sub('[oʉ]ː', 'ʉːə̯', description='/oː, ʉː/ > /ʉːə̯/')
     # /eː/ > /iːe̯/
     word.sub('eː', 'iːe̯')
     # /ø/ > /œ/
@@ -759,8 +788,6 @@ def toElfdalian(word, pos='', regions=[], **kwargs):
     
     # /ɑl/ > /ɔː/
     word.sub('ɑl', 'ɔː')
-    # /nð/ > /nn/
-    word.sub('nð', 'nn')
     
     # /sl/ > /l̥/
     word.sub('sl', 'l̥')
@@ -1129,16 +1156,22 @@ OldEastNorse = Lect(
     regions = [EastScandinavia]
 )
 
+OldSwedish = Lect(
+    name = "Old Swedish",
+    ancestor=OldEastNorse,
+    innovations=[toContinentalScandinavian, toOldSwedish],
+)
+
 Elfdalian = Lect(
-    name = "Swedish",
-    ancestor = OldEastNorse,
-    innovations = [toContinentalScandinavian, toElfdalian]
+    name = "Elfdalian",
+    ancestor = OldSwedish,
+    innovations = [toElfdalian]
 )
 
 Swedish = Lect(
     name = "Swedish",
-    ancestor = OldEastNorse,
-    innovations = [toContinentalScandinavian, toSwedish]
+    ancestor = OldSwedish,
+    innovations = [toSwedish]
 )
 
 Danish = Lect(

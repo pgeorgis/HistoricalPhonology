@@ -8,7 +8,7 @@ from transforms.GalloRomance import (OldFrench, ModernFrench, Quebecois, FrancoP
                                      Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
 from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
-from transforms.ItaloDalmatian import Italian, Corsican, Neapolitan, Sicilian, Dalmatian
+from transforms.ItaloDalmatian import Italian, Corsican, Gallurese, Sassarese, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, MeglenoRomanian, Aromanian
 from transforms.Sardinian import Nuorese, Logudorese, Campidanese
@@ -29,6 +29,8 @@ ancestral_tree = {
         'Sicilian': Sicilian,
         'Neapolitan': Neapolitan,
         'Corsican': Corsican,
+        'Gallurese': Gallurese,
+        'Sassarese': Sassarese,
         'Italian': Italian,
         'Venetian': Venetian,
         'Bellunese': Bellunese,

@@ -519,3 +519,16 @@ Corsican = Lect(
     innovations = [ItaloDalmatian2Corsican],
     regions = [Corsica]
 )
+Sardinia = Region('Sardinia', macroregion=Corsica)
+Gallurese = Lect(
+    name = "Gallurese",
+    ancestor = Corsican,
+    innovations = [],
+    regions = [Sardinia]
+)
+Sassarese = Lect(
+    name = "Sassarese",
+    ancestor = Corsican,
+    innovations = [],
+    regions = [Sardinia]
+)

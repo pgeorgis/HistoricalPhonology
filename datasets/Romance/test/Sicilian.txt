@@ -1,6 +1,6 @@
 Sicilian: 47.1% [139/295]
 Average 3.8 innovations
-Average similarity of predicted forms to etyma: 84.17%
+Average similarity of predicted forms to etyma: 84.29%
 
 Sicilian phones: 31 consonants, 13 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ç, ŋ, ɕ, ɖ, ɟ, ɡ, ɲ, ɽ, ɾ, ʃ, ʈ, ʐ, ʤ, ʦ, ʧ
@@ -1161,7 +1161,7 @@ mˈɛdɪkʊ > mˈɛdkʊ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and
 mˈɛdkʊ		Final form
 
 <Latin "HALF": /medietˈaːtɛ̃/ <medietātem>
-	>Sicilian: */meʦtˈatɪ/ - /mitˈa/ <mità> [-0.5]
+	>Sicilian: */miʦtˈatɪ/ - /mitˈa/ <mità> [-0.38]
 medietˈaːtɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 medietˈaːtɛ̃ > medietˈatɛ̃	Loss of vowel length distinctions
@@ -1172,12 +1172,14 @@ STAGE 2: ITALO-WESTERN ROMANCE
 medʲetˈatɛ > medʲtˈatɛ	Loss of intertonic /e/
 STAGE 3: ITALO-DALMATIAN
 medʲtˈatɛ > meʣtˈatɛ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-STAGE 4: SOUTHERN ITALIAN
-meʣtˈatɛ > meʣtˈate	Unstressed /ɛ, ɔ/ > /e, o/
-meʣtˈate > meʦtˈate	/ʣ/ merged with /ʦ/, except after /n/
-STAGE 5: SICILIAN
-meʦtˈate > meʦtˈatɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
-meʦtˈatɪ		Final form
+STAGE 4: ITALO-ROMANCE
+meʣtˈatɛ > miʣtˈatɛ	Pretonic /e/ > /i/
+STAGE 5: SOUTHERN ITALIAN
+miʣtˈatɛ > miʣtˈate	Unstressed /ɛ, ɔ/ > /e, o/
+miʣtˈate > miʦtˈate	/ʣ/ merged with /ʦ/, except after /n/
+STAGE 6: SICILIAN
+miʦtˈate > miʦtˈatɪ	Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/
+miʦtˈatɪ		Final form
 
 <Latin "BETTER": /mɛlʲiˈoːrɛ̃ː/ <meliōrem>
 	>Sicilian: */miʎʎˈurɪ/ - /miɟɟˈuɾɪ/ <migghiuri> [-0.38]
@@ -1550,7 +1552,7 @@ pˈɛkora > pˈɛkura	Vowel raising before palatals and coronal sonorants: /e, o
 pˈɛkura		Final form
 
 <Latin "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
-	>Sicilian: */peɾˈuccjʊ/ - /piɾˈɔccʊ/ <pirocchiu> [-0.33]
+	>Sicilian: */piɾˈuccjʊ/ - /piɾˈɔccʊ/ <pirocchiu> [-0.22]
 peːdˈukʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 peːdˈukʊɫʊ̃ː > pedˈukʊɫʊ̃ː	Loss of vowel length distinctions
@@ -1562,11 +1564,12 @@ pedˈuklʊ > pedˈukʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
 STAGE 3: ITALO-ROMANCE
 pedˈukʎʊ > pedˈukjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 pedˈukjʊ > pedˈukkjʊ	Invervocalic plosives geminated before glides
+pedˈukkjʊ > pidˈukkjʊ	Pretonic /e/ > /i/
 STAGE 4: SOUTHERN ITALIAN
-pedˈukkjʊ > peɾˈukkjʊ	Rhotacism: single intervocalic /d/ > /ɾ/
+pidˈukkjʊ > piɾˈukkjʊ	Rhotacism: single intervocalic /d/ > /ɾ/
 STAGE 5: SICILIAN
-peɾˈukkjʊ > peɾˈuccjʊ	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
-peɾˈuccjʊ		Final form
+piɾˈukkjʊ > piɾˈuccjʊ	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
+piɾˈuccjʊ		Final form
 
 <Latin "FEATHER": /pˈɛnnãː/ <pennam>
 	>Sicilian: */pˈɛnna/ - /pˈinna/ <pinna> [-0.17]
@@ -1823,7 +1826,7 @@ rˈe > ʐˈe	Geminate and word-initial /r/ > /ʐ/
 ʐˈɪ		Final form
 
 <Latin "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
-	>Sicilian: */ʐejˈina/ - /ʐiʤʤˈina/ <riggina> [-0.38]
+	>Sicilian: */ʐijˈina/ - /ʐiʤʤˈina/ <riggina> [-0.25]
 reːɡˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
@@ -1833,10 +1836,12 @@ reɡˈina > reɡʲˈina	Velar palatalization before front vowels: /k, ɡ/ > /kʲ
 reɡʲˈina > rejˈina	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
 rejˈina > reʤˈina	Fortition: /j/ > /ʤ/ before stressed /i/
-STAGE 4: SICILIAN
-reʤˈina > rejˈina	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
-rejˈina > ʐejˈina	Geminate and word-initial /r/ > /ʐ/
-ʐejˈina		Final form
+STAGE 4: ITALO-ROMANCE
+reʤˈina > riʤˈina	Pretonic /e/ > /i/
+STAGE 5: SICILIAN
+riʤˈina > rijˈina	/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/
+rijˈina > ʐijˈina	Geminate and word-initial /r/ > /ʐ/
+ʐijˈina		Final form
 
 <Latin "RIVER": /rˈiːwʊ̃ː/ <rīvum>
 	>Sicilian: */ʐˈivʊ/ - /ʐˈiʊ/ <rìu> [-0.2]
@@ -2144,9 +2149,10 @@ STAGE 2: ITALO-WESTERN ROMANCE
 vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
 STAGE 3: ITALO-DALMATIAN
 vekʲˈinʊ > veʧˈinʊ	Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/
-STAGE 4: SICILIAN
-veʧˈinʊ > veɕˈinʊ	Spirantization: /ʧ/ > /ɕ/
-veɕˈinʊ > viɕˈinʊ	Vowel raising before palatals and coronal sonorants: /e, o/ > /i, u/
+STAGE 4: ITALO-ROMANCE
+veʧˈinʊ > viʧˈinʊ	Pretonic /e/ > /i/
+STAGE 5: SICILIAN
+viʧˈinʊ > viɕˈinʊ	Spirantization: /ʧ/ > /ɕ/
 viɕˈinʊ		Final form
 
 <Latin "LAMB": /aŋnˈɛlʲlʲʊ̃ː/ <agnellum>

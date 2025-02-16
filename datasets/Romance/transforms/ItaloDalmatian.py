@@ -126,6 +126,9 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         repls=['ʎʎ', 'ɲɲ', 'ʃʃ', 'ʦʦ', 'ʣʣ'],
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
+    
+    # Pretonic /e/ > /i/
+    word.sub('e(?=.*ˈ)', 'i', description='Pretonic /e/ > /i/')
 
     return word
 
@@ -144,11 +147,83 @@ def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
     # Unstressed /ɛ, ɔ/ > /e, o/
     word.transform(unstressedVowelReduction, vowels=['ɛ', 'ɔ'], reduced=['e', 'o'], description='Unstressed /ɛ, ɔ/ > /e, o/')
 
+    # /kkj/ > /cc/
+    word.multisub(
+        patterns=['kkj', 'kj'],
+        repls=['cc', 'c'],
+        description='/kj/ > /c/'
+    )
+
+    if 'Sardinia' in regions:
+        return word
+
+    # Stressed /e/ lowered to /ɛ/ before /r/
+    word.sub('ˈer', 'ˈɛr', description='Stressed /e/ lowered to /ɛ/ before /r/')
+
+    # Metaphony: /ɛ, ɔ/ > /e, o/ if /i, u/ follow later in word
+    word.multisub(
+        patterns=['ɛ(?=.*[iu])', 'ɔ(?=.*[iu])'],
+        repls=['e', 'o'],
+        exception=['[eo][rnm]'],
+        description='Metaphony: /ɛ, ɔ/ > /e, o/ if /i, u/ follow later in word'
+    )
+    # Metaphony: stressed /e, o/ > /ɛ, ɔ/ if /i, u/ NOT later in word
+    word.multisub(
+        patterns=['ˈe(?!.*[iu])', 'ˈo(?!.*[iu])'],
+        repls=['ˈɛ', 'ˈɔ'],
+        exception=['ɔl'],
+        description='Metaphony: stressed /e, o/ > /ɛ, ɔ/ if /i, u/ do NOT appear later in word'
+    )
+
     # Degemination of palatal consonants except /ʦ/
-    word.transform(degeminate, phones=['ʎ', 'ɲ', 'ʃ', 'ʣ'], description='Palatal consonants de-geminate')
+    word.transform(degeminate, phones=['ʎ', 'ɲ', 'ʃ', 'ʣ', 'c'], description='Palatal consonants de-geminate')
 
     return word
 
+
+def SouthernCorsican(word, regions=[], **kwargs):
+    word.set_stage("Southern Corsican")
+    # Geminate /ll, ʎʎ/ > /ɖɖ/
+    word.sub(r'(ʎʎ)|(ll)', 'ɖɖ', description='Geminate /ll, ʎʎ/ > /ɖɖ/')
+    
+    # Final /e/ reduced to /i/
+    word.sub('(?<!ˈ)e$', 'i', description='Final /e/ reduced to /i/')
+    
+    # /rs/ > /ss/
+    word.sub('rs', 'ss')
+    
+    # Post-vocalic /r/ > /l/
+    word.sub(rf'(?<=[{vowels}])r(?!r)(?=[{consonants}])', 'l', description='Post-vocalic /r/ > /l/')
+    
+    return word
+
+def toSassarese(word, regions=[], **kwargs):
+    word.set_stage("Sassarese")
+
+    # /ɖɖ/ > /dd/
+    word.sub('ɖɖ', 'dd')
+    
+    # Single /ʧ/ > /ʦ/
+    word.sub('(?<!ʧ)ʧ(?!ʧ)', 'ʦ')
+    
+    # /c/ > /ʧ/
+    word.sub('c', 'ʧ')
+    
+    # /lt/ > /ɬt/
+    word.sub('lt', 'ɬt')
+    # /sk/ > /(i)x(x)/
+    word.multisub(
+        patterns=['^sk', 'skr', 'sk'],
+        repls=['isk', 'xr', 'xx'],
+        description='/sk/ > /(i)x(x)/'
+    )
+    
+    # Partial betacism: /v/ merged with /b/ as [β] in intervocalic position
+    word.sub(rf'(?<=[{vowels}])[vb](?=ˈ?[{vowels}])', 'β', description='Partial betacism: /v/ merged with /b/ as [β] in intervocalic position')
+    # [β] then lost before unstressed vowels (not after /ɔ~o/ seemingly)
+    word.sub('(?<![ɔo])β(?!ˈ)', '', description='[β] elided before unstressed vowels')
+    
+    return word
 
 def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
     word.set_stage('Standard Italian')
@@ -523,12 +598,12 @@ Sardinia = Region('Sardinia', macroregion=Corsica)
 Gallurese = Lect(
     name = "Gallurese",
     ancestor = Corsican,
-    innovations = [],
+    innovations = [SouthernCorsican],
     regions = [Sardinia]
 )
 Sassarese = Lect(
     name = "Sassarese",
     ancestor = Corsican,
-    innovations = [],
+    innovations = [SouthernCorsican, toSassarese],
     regions = [Sardinia]
 )

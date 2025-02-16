@@ -1,13 +1,13 @@
-Gallurese: 22.3% [66/296]
-Average 2.4 innovations
-Average similarity of predicted forms to etyma: 72.93%
+Gallurese: 39.9% [118/296]
+Average 3.2 innovations
+Average similarity of predicted forms to etyma: 81.21%
 
-Gallurese phones: 27 consonants, 13 vowels
+Gallurese phones: 27 consonants, 12 vowels
 Consonants: b, c, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɖ, ɟ, ɡ, ɲ, ʃ, ʒ, ʣ, ʤ, ʦ, ʧ
-Vowels: a, e, i, o, u, ɔ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
+Vowels: a, e, i, o, u, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 <Latin "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
-	>Gallurese: */arʤˈilla/ - /alʣˈiɖɖa/ <alzidda> [-0.5]
+	>Gallurese: */alʤˈiɖɖa/ - /alʣˈiɖɖa/ <alzidda> [-0.12]
 arɡˈiːlʲlʲãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 arɡˈiːlʲlʲãː > arɡˈilʲlʲã	Loss of vowel length distinctions
@@ -18,7 +18,10 @@ arɡˈilla > arɡʲˈilla	Velar palatalization before front vowels: /k, ɡ/ > /k
 arɡʲˈilla > arjˈilla	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
 arjˈilla > arʤˈilla	Fortition: /j/ > /ʤ/ before stressed /i/
-arʤˈilla		Final form
+STAGE 4: SOUTHERN CORSICAN
+arʤˈilla > arʤˈiɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+arʤˈiɖɖa > alʤˈiɖɖa	Post-vocalic /r/ > /l/
+alʤˈiɖɖa		Final form
 
 <Latin "I": /ˈɛɔ/ <*eo>
 	>Gallurese: */ˈɛo/ - /ˈeu/ <eu> [-0.67]
@@ -36,18 +39,6 @@ fˈinʊ̃ː > fˈinʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 fˈinʊ > fˈinu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈinu		Final form
-
-<Latin "STRENGTH": /fˈɔrtiãː/ <*fortiam>
-	>Gallurese: */fˈɔrʦa/ - /fˈɔlʦa/ <folza> [-0.17]
-fˈɔrtiãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔrtiãː > fˈɔrtiã	Loss of vowel length distinctions
-fˈɔrtiã > fˈɔrtjã	Diphthongization: /IV, EV/ > /jV/
-fˈɔrtjã > fˈɔrtʲã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-fˈɔrtʲã > fˈɔrtʲa	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-fˈɔrtʲa > fˈɔrʦa	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-fˈɔrʦa		Final form
 
 <Latin "CAT": /ɡˈattʊ̃ː/ <*gattum>
 	>Gallurese: */ɡˈattu/ - /ɟˈattu/ <ghjattu> [-0.17]
@@ -78,23 +69,27 @@ STAGE 6: CORSICAN
 ɡjˈaʧʧu		Final form
 
 <Latin "SWIM": /nɔtˈaːrɛ/ <*notāre>
-	>Gallurese: */notˈare/ - /nutˈa/ <nutà> [-0.43]
+	>Gallurese: */notˈari/ - /nutˈa/ <nutà> [-0.43]
 nɔtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɔtˈaːrɛ > nɔtˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 nɔtˈarɛ > notˈare	Unstressed /ɛ, ɔ/ > /e, o/
-notˈare		Final form
+STAGE 3: SOUTHERN CORSICAN
+notˈare > notˈari	Final /e/ reduced to /i/
+notˈari		Final form
 
 <Latin "SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
-	>Gallurese: */sufferˈire/ - /suffrˈi/ <suffrì> [-0.3]
+	>Gallurese: */sufferˈiri/ - /suffrˈi/ <suffrì> [-0.3]
 sʊffɛrˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 sʊffɛrˈirɛ > suffɛrˈirɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 suffɛrˈirɛ > sufferˈire	Unstressed /ɛ, ɔ/ > /e, o/
-sufferˈire		Final form
+STAGE 3: SOUTHERN CORSICAN
+sufferˈire > sufferˈiri	Final /e/ reduced to /i/
+sufferˈiri		Final form
 
 <Latin "ALL (PL)": /tˈoːttiː/ <*tōttī>
 	>Gallurese: */tˈotti/ - /tˈutti/ <tutti> [-0.17]
@@ -113,24 +108,8 @@ STAGE 2: CORSICAN
 tˈottʊ > tˈottu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 tˈottu		Final form
 
-<Latin "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
-	>Gallurese: */veʧˈinu/ - /viʧˈinu/ <vicinu> [-0.14]
-weːkˈiːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
-βeːkˈiːnʊ̃ː > βekˈinʊ̃ː	Loss of vowel length distinctions
-βekˈinʊ̃ː > βekˈinʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βekˈinʊ > vekˈinʊ	/β/ > /v/
-vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-vekʲˈinʊ > veʧˈinʊ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-veʧˈinʊ > veʧˈinu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-veʧˈinu		Final form
-
 <Latin "SHAME": /wɛrɛkˈʊnniãː/ <*verecunniam>
-	>Gallurese: */verekˈuɲa/ - /valɡˈɔɲɲa/ <valgogna> [-0.67]
+	>Gallurese: */verekˈuɲɲa/ - /valɡˈɔɲɲa/ <valgogna> [-0.5]
 wɛrɛkˈʊnniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛrɛkˈʊnniãː > βɛrɛkˈʊnniãː	Pre-vocalic /w/ > /β/
@@ -145,11 +124,10 @@ vɛrɛkˈʊɲa > vɛrɛkˈʊɲɲa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervoc
 STAGE 4: CORSICAN
 vɛrɛkˈʊɲɲa > vɛrɛkˈuɲɲa	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 vɛrɛkˈuɲɲa > verekˈuɲɲa	Unstressed /ɛ, ɔ/ > /e, o/
-verekˈuɲɲa > verekˈuɲa	Palatal consonants de-geminate
-verekˈuɲa		Final form
+verekˈuɲɲa		Final form
 
 <Latin "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
-	>Gallurese: */aɟutˈare/ - /aɟɟutˈa/ <agghjutà> [-0.38]
+	>Gallurese: */aɟutˈari/ - /aɟɟutˈa/ <agghjutà> [-0.38]
 adiuːtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 adiuːtˈaːrɛ > adiutˈarɛ	Loss of vowel length distinctions
@@ -159,10 +137,12 @@ STAGE 2: ITALO-DALMATIAN
 adʲutˈarɛ > aɟutˈarɛ	Corsica: /ɡʲ, dʲ/ > /ɟ/
 STAGE 3: CORSICAN
 aɟutˈarɛ > aɟutˈare	Unstressed /ɛ, ɔ/ > /e, o/
-aɟutˈare		Final form
+STAGE 4: SOUTHERN CORSICAN
+aɟutˈare > aɟutˈari	Final /e/ reduced to /i/
+aɟutˈari		Final form
 
 <Latin "EQUAL": /ae̯kʷˈaːɫɛ̃/ <aequālem>
-	>Gallurese: */ekwˈale/ - /uɡwˈali/ <uguali> [-0.43]
+	>Gallurese: */ekwˈali/ - /uɡwˈali/ <uguali> [-0.29]
 ae̯kʷˈaːɫɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ae̯kʷˈaːɫɛ̃ > ɛːkʷˈaːɫɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
@@ -173,7 +153,9 @@ STAGE 2: ITALO-WESTERN ROMANCE
 ɛkʷˈalɛ > ɛkwˈalɛ	/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels
 STAGE 3: CORSICAN
 ɛkwˈalɛ > ekwˈale	Unstressed /ɛ, ɔ/ > /e, o/
-ekwˈale		Final form
+STAGE 4: SOUTHERN CORSICAN
+ekwˈale > ekwˈali	Final /e/ reduced to /i/
+ekwˈali		Final form
 
 <Latin "SUMMER": /ae̯stˈiːwʊ̃ː/ <aestīvum>
 	>Gallurese: */estˈivu/ - /istˈiu/ <istiu> [-0.29]
@@ -191,7 +173,7 @@ STAGE 3: CORSICAN
 estˈivu		Final form
 
 <Latin "GARLIC": /ˈaːlʲiʊ̃ː/ <ālium>
-	>Gallurese: */ˈaʎu/ - /ˈaʧu/ <àciu> [-0.25]
+	>Gallurese: */ˈaɖɖu/ - /ˈaʧu/ <àciu> [-0.4]
 ˈaːlʲiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaːlʲiʊ̃ː > ˈalʲiʊ̃ː	Loss of vowel length distinctions
@@ -203,8 +185,9 @@ STAGE 2: ITALO-ROMANCE
 ˈaʎʊ > ˈaʎʎʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 3: CORSICAN
 ˈaʎʎʊ > ˈaʎʎu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ˈaʎʎu > ˈaʎu	Palatal consonants de-geminate
-ˈaʎu		Final form
+STAGE 4: SOUTHERN CORSICAN
+ˈaʎʎu > ˈaɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+ˈaɖɖu		Final form
 
 <Latin "OTHER": /ˈaɫtɛrʊ̃ː/ <alterum>
 	>Gallurese: */ˈaltru/ - /ˈaltu/ <altu> [-0.17]
@@ -217,17 +200,6 @@ STAGE 2: ITALO-DALMATIAN
 STAGE 3: CORSICAN
 ˈaltrʊ > ˈaltru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ˈaltru		Final form
-
-<Latin "RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
-	>Gallurese: */anˈɛllu/ - /anˈɛɖɖu/ <aneddu> [-0.29]
-aːnˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
-anˈɛlʲlʲʊ̃ː > anˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-anˈɛllʊ̃ː > anˈɛllʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-anˈɛllʊ > anˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-anˈɛllu		Final form
 
 <Latin "ANGEL": /ˈaŋɡɛɫʊ̃ː/ <angelum>
 	>Gallurese: */ˈaɲɟelu/ - /ˈaɲɲulu/ <àgnulu> [-0.29]
@@ -246,14 +218,16 @@ STAGE 4: CORSICAN
 ˈaɲɟelu		Final form
 
 <Latin "BEE": /ˈapɛ̃ː/ <apem>
-	>Gallurese: */ˈape/ - /ˈabba/ <abba> [-0.6]
+	>Gallurese: */ˈapi/ - /ˈabba/ <abba> [-0.6]
 ˈapɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈapɛ̃ː > ˈapɛ̃	Loss of vowel length distinctions
 ˈapɛ̃ > ˈapɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 ˈapɛ > ˈape	Unstressed /ɛ, ɔ/ > /e, o/
-ˈape		Final form
+STAGE 3: SOUTHERN CORSICAN
+ˈape > ˈapi	Final /e/ reduced to /i/
+ˈapi		Final form
 
 <Latin "WATER": /ˈakʷãː/ <aquam>
 	>Gallurese: */ˈakkwa/ - /ˈɛa/ <ea> [-0.67]
@@ -268,7 +242,7 @@ STAGE 3: ITALO-ROMANCE
 ˈakkwa		Final form
 
 <Latin "SPIDER": /arˈaːneʊ̃ː/ <arāneum>
-	>Gallurese: */arˈaɲu/ - /rˈaɲɲu/ <ragnu> [-0.33]
+	>Gallurese: */arˈaɲɲu/ - /rˈaɲɲu/ <ragnu> [-0.14]
 arˈaːneʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 arˈaːneʊ̃ː > arˈaneʊ̃ː	Loss of vowel length distinctions
@@ -279,21 +253,23 @@ STAGE 2: ITALO-ROMANCE
 arˈaɲʊ > arˈaɲɲʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 3: CORSICAN
 arˈaɲɲʊ > arˈaɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-arˈaɲɲu > arˈaɲu	Palatal consonants de-geminate
-arˈaɲu		Final form
+arˈaɲɲu		Final form
 
 <Latin "TREE": /ˈarbɔrɛ̃ː/ <arborem>
-	>Gallurese: */ˈarbore/ - /ˈalburu/ <àlburu> [-0.43]
+	>Gallurese: */ˈalbori/ - /ˈalburu/ <àlburu> [-0.29]
 ˈarbɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈarbɔrɛ̃ː > ˈarbɔrɛ̃	Loss of vowel length distinctions
 ˈarbɔrɛ̃ > ˈarbɔrɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 ˈarbɔrɛ > ˈarbore	Unstressed /ɛ, ɔ/ > /e, o/
-ˈarbore		Final form
+STAGE 3: SOUTHERN CORSICAN
+ˈarbore > ˈarbori	Final /e/ reduced to /i/
+ˈarbori > ˈalbori	Post-vocalic /r/ > /l/
+ˈalbori		Final form
 
 <Latin "EAR": /au̯rˈɪkʊɫãː/ <auriculam>
-	>Gallurese: */au̯rˈikkja/ - /arˈicc/ <aricchj> [-0.6]
+	>Gallurese: */au̯rˈicca/ - /arˈicc/ <aricchj> [-0.33]
 au̯rˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫãː > au̯rˈɪkʊɫã	Loss of vowel length distinctions
@@ -307,7 +283,8 @@ au̯rˈɪkʎa > au̯rˈɪkja	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 au̯rˈɪkja > au̯rˈɪkkja	Invervocalic plosives geminated before glides
 STAGE 4: CORSICAN
 au̯rˈɪkkja > au̯rˈikkja	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-au̯rˈikkja		Final form
+au̯rˈikkja > au̯rˈicca	/kj/ > /c/
+au̯rˈicca		Final form
 
 <Latin "GOLD": /ˈau̯rʊ̃ː/ <aurum>
 	>Gallurese: */ˈau̯ru/ - /ˈoru/ <oru> [-0.5]
@@ -319,7 +296,7 @@ STAGE 2: CORSICAN
 ˈau̯ru		Final form
 
 <Latin "LISTEN": /au̯skʊɫtˈaːrɛ/ <auscultāre>
-	>Gallurese: */askultˈare/ - /askultˈa/ <ascultà> [-0.2]
+	>Gallurese: */askultˈari/ - /askultˈa/ <ascultà> [-0.2]
 au̯skʊɫtˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯skʊɫtˈaːrɛ > au̯skʊɫtˈarɛ	Loss of vowel length distinctions
@@ -329,7 +306,9 @@ au̯skʊltˈarɛ > askʊltˈarɛ	/au̯/ reduces to /a/ in closed syllables
 STAGE 3: CORSICAN
 askʊltˈarɛ > askultˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 askultˈarɛ > askultˈare	Unstressed /ɛ, ɔ/ > /e, o/
-askultˈare		Final form
+STAGE 4: SOUTHERN CORSICAN
+askultˈare > askultˈari	Final /e/ reduced to /i/
+askultˈari		Final form
 
 <Latin "AUTUMN": /au̯tˈʊmnʊ̃ː/ <autumnum>
 	>Gallurese: */au̯tˈunnu/ - /attˈuɲɲu/ <attugnu> [-0.44]
@@ -352,7 +331,7 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈawka		Final form
 
 <Latin "BIRD": /awɪkˈɛlʲlʲʊ̃ː/ <avicellum>
-	>Gallurese: */awʧˈɛllu/ - /aʧʧˈeɖɖa/ <accedda> [-0.62]
+	>Gallurese: */awʧˈɛɖɖu/ - /aʧʧˈɛɖɖa/ <accedda> [-0.25]
 awɪkˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 awɪkˈɛlʲlʲʊ̃ː > awkˈɛlʲlʲʊ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -364,58 +343,43 @@ STAGE 3: ITALO-DALMATIAN
 awkʲˈɛllʊ > awʧˈɛllʊ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 awʧˈɛllʊ > awʧˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-awʧˈɛllu		Final form
-
-<Latin "BATH": /bˈaneʊ̃ː/ <baneum>
-	>Gallurese: */bˈaɲu/ - /bˈaɲɲu/ <bagnu> [-0.17]
-bˈaneʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈaneʊ̃ː > bˈanjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
-bˈanjʊ̃ː > bˈaɲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-bˈaɲʊ̃ː > bˈaɲʊ	Loss of vowel nasalization
-STAGE 2: ITALO-ROMANCE
-bˈaɲʊ > bˈaɲɲʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-STAGE 3: CORSICAN
-bˈaɲɲʊ > bˈaɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-bˈaɲɲu > bˈaɲu	Palatal consonants de-geminate
-bˈaɲu		Final form
-
-<Latin "BEAUTIFUL (F)": /bˈɛlʲlʲãː/ <bellam>
-	>Gallurese: */bˈɛlla/ - /bˈɛɖɖa/ <bedda> [-0.33]
-bˈɛlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈɛlʲlʲãː > bˈɛlʲlʲã	Loss of vowel length distinctions
-bˈɛlʲlʲã > bˈɛllã	Neutralization of /ɫ, lʲ/ > /l/
-bˈɛllã > bˈɛlla	Loss of vowel nasalization
-bˈɛlla		Final form
-
-<Latin "BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
-	>Gallurese: */bˈɛllu/ - /bˈɛɖɖu/ <beddu> [-0.33]
-bˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈɛlʲlʲʊ̃ː > bˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-bˈɛllʊ̃ː > bˈɛllʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-bˈɛllʊ > bˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-bˈɛllu		Final form
+STAGE 5: SOUTHERN CORSICAN
+awʧˈɛllu > awʧˈɛɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+awʧˈɛɖɖu		Final form
 
 <Latin "WELL (ADV)": /bˈɛnɛ/ <bene>
-	>Gallurese: */bˈɛne/ - /bˈɛ/ <bè> [-0.4]
+	>Gallurese: */bˈɛni/ - /bˈɛ/ <bè> [-0.4]
 bˈɛnɛ		Etymon
 STAGE 1: CORSICAN
 bˈɛnɛ > bˈɛne	Unstressed /ɛ, ɔ/ > /e, o/
-bˈɛne		Final form
+STAGE 2: SOUTHERN CORSICAN
+bˈɛne > bˈɛni	Final /e/ reduced to /i/
+bˈɛni		Final form
 
 <Latin "DRINK": /bˈɪbɛrɛ/ <bibere>
-	>Gallurese: */bˈibere/ - /bˈi/ <bì> [-0.57]
+	>Gallurese: */bˈiberi/ - /bˈi/ <bì> [-0.57]
 bˈɪbɛrɛ		Etymon
 STAGE 1: CORSICAN
 bˈɪbɛrɛ > bˈibɛrɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 bˈibɛrɛ > bˈibere	Unstressed /ɛ, ɔ/ > /e, o/
-bˈibere		Final form
+STAGE 2: SOUTHERN CORSICAN
+bˈibere > bˈiberi	Final /e/ reduced to /i/
+bˈiberi		Final form
+
+<Latin "GOOD (F.PL)": /bˈɔnae̯/ <bonae>
+	>Gallurese: */bˈɔni/ - /bˈɔne/ <bone> [-0.2]
+bˈɔnae̯		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɔnae̯ > bˈɔnɛː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+bˈɔnɛː > bˈɔnɛ	Loss of vowel length distinctions
+STAGE 2: CORSICAN
+bˈɔnɛ > bˈɔne	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+bˈɔne > bˈɔni	Final /e/ reduced to /i/
+bˈɔni		Final form
 
 <Latin "OX": /bˈɔwɛ̃ː/ <bovem>
-	>Gallurese: */bˈɔve/ - /bˈoju/ <bóiu> [-0.6]
+	>Gallurese: */bˈɔvi/ - /bˈoju/ <bóiu> [-0.6]
 bˈɔwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔwɛ̃ː > bˈɔβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -425,43 +389,21 @@ STAGE 2: ITALO-WESTERN ROMANCE
 bˈɔβɛ > bˈɔvɛ	/β/ > /v/
 STAGE 3: CORSICAN
 bˈɔvɛ > bˈɔve	Unstressed /ɛ, ɔ/ > /e, o/
-bˈɔve		Final form
-
-<Latin "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
-	>Gallurese: */kabˈallu/ - /kabˈaɖɖu/ <cabaddu> [-0.25]
-kabˈalʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kabˈallʊ̃ː > kabˈallʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kabˈallʊ > kabˈallu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kabˈallu		Final form
-
-<Latin "SKY": /kˈae̯ɫʊ̃ː/ <caelum>
-	>Gallurese: */ʧˈɛlu/ - /ʧˈelu/ <celu> [-0.2]
-kˈae̯ɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈae̯ɫʊ̃ː > kˈɛːɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-kˈɛːɫʊ̃ː > kˈɛɫʊ̃ː	Loss of vowel length distinctions
-kˈɛɫʊ̃ː > kˈɛlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kˈɛlʊ̃ː > kˈɛlʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-kˈɛlʊ > kʲˈɛlʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-kʲˈɛlʊ > ʧˈɛlʊ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-ʧˈɛlʊ > ʧˈɛlu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ʧˈɛlu		Final form
+STAGE 4: SOUTHERN CORSICAN
+bˈɔve > bˈɔvi	Final /e/ reduced to /i/
+bˈɔvi		Final form
 
 <Latin "CHANGE": /kambiˈaːrɛ/ <cambiāre>
-	>Gallurese: */kambjˈare/ - /kambjˈa/ <cambià> [-0.22]
+	>Gallurese: */kambjˈari/ - /kambjˈa/ <cambià> [-0.22]
 kambiˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kambiˈaːrɛ > kambiˈarɛ	Loss of vowel length distinctions
 kambiˈarɛ > kambjˈarɛ	Diphthongization: /IV, EV/ > /jV/
 STAGE 2: CORSICAN
 kambjˈarɛ > kambjˈare	Unstressed /ɛ, ɔ/ > /e, o/
-kambjˈare		Final form
+STAGE 3: SOUTHERN CORSICAN
+kambjˈare > kambjˈari	Final /e/ reduced to /i/
+kambjˈari		Final form
 
 <Latin "CHAMBER": /kˈamɛrãː/ <cameram>
 	>Gallurese: */kˈamera/ - /kˈammara/ <càmmara> [-0.25]
@@ -473,37 +415,19 @@ STAGE 2: CORSICAN
 kˈamɛra > kˈamera	Unstressed /ɛ, ɔ/ > /e, o/
 kˈamera		Final form
 
-<Latin "DOG": /kˈanɛ̃ː/ <canem>
-	>Gallurese: */kˈane/ - /kˈani/ <cani> [-0.2]
-kˈanɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈanɛ̃ː > kˈanɛ̃	Loss of vowel length distinctions
-kˈanɛ̃ > kˈanɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
-kˈane		Final form
-
 <Latin "SING": /kantˈaːrɛ/ <cantāre>
-	>Gallurese: */kantˈare/ - /kantˈa/ <cantà> [-0.25]
+	>Gallurese: */kantˈari/ - /kantˈa/ <cantà> [-0.25]
 kantˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 kantˈarɛ > kantˈare	Unstressed /ɛ, ɔ/ > /e, o/
-kantˈare		Final form
-
-<Latin "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
-	>Gallurese: */kapˈillu/ - /kapˈiɖɖu/ <capiddu> [-0.25]
-kapˈɪlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kapˈɪlʲlʲʊ̃ː > kapˈɪllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kapˈɪllʊ̃ː > kapˈɪllʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kapˈɪllʊ > kapˈillu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kapˈillu		Final form
+STAGE 3: SOUTHERN CORSICAN
+kantˈare > kantˈari	Final /e/ reduced to /i/
+kantˈari		Final form
 
 <Latin "HUNT": /kaptiˈaːrɛ/ <captiāre>
-	>Gallurese: */kaʧʧˈare/ - /kaʧʧˈa/ <caccià> [-0.25]
+	>Gallurese: */kaʧʧˈari/ - /kaʧʧˈa/ <caccià> [-0.25]
 kaptiˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kaptiˈaːrɛ > kaptiˈarɛ	Loss of vowel length distinctions
@@ -514,35 +438,22 @@ kaptʲˈarɛ > kapʦˈarɛ	Assibilation of voiceless palatalized stops: /tʲ, k�
 kapʦˈarɛ > kaʧʧˈarɛ	Consonant clusters become geminates
 STAGE 3: CORSICAN
 kaʧʧˈarɛ > kaʧʧˈare	Unstressed /ɛ, ɔ/ > /e, o/
-kaʧʧˈare		Final form
+STAGE 4: SOUTHERN CORSICAN
+kaʧʧˈare > kaʧʧˈari	Final /e/ reduced to /i/
+kaʧʧˈari		Final form
 
 <Latin "MEAT": /kˈarnɛ̃ː/ <carnem>
-	>Gallurese: */kˈarne/ - /kˈarri/ <carri> [-0.33]
+	>Gallurese: */kˈalni/ - /kˈarri/ <carri> [-0.33]
 kˈarnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈarnɛ̃ː > kˈarnɛ̃	Loss of vowel length distinctions
 kˈarnɛ̃ > kˈarnɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 kˈarnɛ > kˈarne	Unstressed /ɛ, ɔ/ > /e, o/
-kˈarne		Final form
-
-<Latin "CASTLE": /kastˈɛlʲlʲʊ̃ː/ <castellum>
-	>Gallurese: */kastˈɛllu/ - /kastˈɛɖɖu/ <casteddu> [-0.22]
-kastˈɛlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kastˈɛlʲlʲʊ̃ː > kastˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kastˈɛllʊ̃ː > kastˈɛllʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kastˈɛllʊ > kastˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kastˈɛllu		Final form
-
-<Latin "CHAIN": /katˈeːnãː/ <catēnam>
-	>Gallurese: */katˈena/ - /katˈɛna/ <catena> [-0.14]
-katˈeːnãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-katˈeːnãː > katˈenã	Loss of vowel length distinctions
-katˈenã > katˈena	Loss of vowel nasalization
-katˈena		Final form
+STAGE 3: SOUTHERN CORSICAN
+kˈarne > kˈarni	Final /e/ reduced to /i/
+kˈarni > kˈalni	Post-vocalic /r/ > /l/
+kˈalni		Final form
 
 <Latin "THING": /kˈau̯sãː/ <causam>
 	>Gallurese: */kˈau̯za/ - /kˈɔza/ <cosa> [-0.43]
@@ -554,20 +465,8 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈau̯sa > kˈau̯za	/s, sʲ/ > /z, zʲ/ intervocalically
 kˈau̯za		Final form
 
-<Latin "WAX": /kˈeːrãː/ <cēram>
-	>Gallurese: */ʧˈera/ - /ʧˈɛra/ <cera> [-0.2]
-kˈeːrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈeːrãː > kˈerã	Loss of vowel length distinctions
-kˈerã > kˈera	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-kˈera > kʲˈera	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-kʲˈera > ʧˈera	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-ʧˈera		Final form
-
 <Latin "ASH": /kˈɪnɛrɛ̃ː/ <cinerem>
-	>Gallurese: */ʧˈinere/ - /ʧˈɛnnara/ <cennara> [-0.5]
+	>Gallurese: */ʧˈineri/ - /ʧˈɛnnara/ <cennara> [-0.5]
 kˈɪnɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɪnɛrɛ̃ː > kˈɪnɛrɛ̃	Loss of vowel length distinctions
@@ -579,10 +478,12 @@ kʲˈɪnɛrɛ > ʧˈɪnɛrɛ	Assibilation of voiceless palatalized stops: /tʲ, 
 STAGE 4: CORSICAN
 ʧˈɪnɛrɛ > ʧˈinɛrɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʧˈinɛrɛ > ʧˈinere	Unstressed /ɛ, ɔ/ > /e, o/
-ʧˈinere		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʧˈinere > ʧˈineri	Final /e/ reduced to /i/
+ʧˈineri		Final form
 
 <Latin "SEARCH": /kɪrkˈaːrɛ/ <circāre>
-	>Gallurese: */ʧerkˈare/ - /ʧilkˈa/ <cilcà> [-0.5]
+	>Gallurese: */ʧelkˈari/ - /ʧilkˈa/ <cilcà> [-0.38]
 kɪrkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
@@ -593,10 +494,13 @@ kʲɪrkˈarɛ > ʧɪrkˈarɛ	Assibilation of voiceless palatalized stops: /tʲ, 
 STAGE 4: CORSICAN
 ʧɪrkˈarɛ > ʧerkˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʧerkˈarɛ > ʧerkˈare	Unstressed /ɛ, ɔ/ > /e, o/
-ʧerkˈare		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʧerkˈare > ʧerkˈari	Final /e/ reduced to /i/
+ʧerkˈari > ʧelkˈari	Post-vocalic /r/ > /l/
+ʧelkˈari		Final form
 
 <Latin "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
-	>Gallurese: */ʧiwtˈate/ - /ʧittˈai/ <cittai> [-0.38]
+	>Gallurese: */ʧiwtˈati/ - /ʧittˈai/ <cittai> [-0.25]
 kiːwɪtˈaːtɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kiːwɪtˈaːtɛ̃ː > kiːwtˈaːtɛ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -608,10 +512,12 @@ STAGE 3: ITALO-DALMATIAN
 kʲiwtˈatɛ > ʧiwtˈatɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 ʧiwtˈatɛ > ʧiwtˈate	Unstressed /ɛ, ɔ/ > /e, o/
-ʧiwtˈate		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʧiwtˈate > ʧiwtˈati	Final /e/ reduced to /i/
+ʧiwtˈati		Final form
 
 <Latin "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
-	>Gallurese: */kjamˈare/ - /camˈa/ <chjamà> [-0.5]
+	>Gallurese: */camˈari/ - /camˈa/ <chjamà> [-0.29]
 kɫaːmˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɫaːmˈaːrɛ > kɫamˈarɛ	Loss of vowel length distinctions
@@ -622,10 +528,13 @@ STAGE 3: ITALO-ROMANCE
 kʎamˈarɛ > kjamˈarɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 STAGE 4: CORSICAN
 kjamˈarɛ > kjamˈare	Unstressed /ɛ, ɔ/ > /e, o/
-kjamˈare		Final form
+kjamˈare > camˈare	/kj/ > /c/
+STAGE 5: SOUTHERN CORSICAN
+camˈare > camˈari	Final /e/ reduced to /i/
+camˈari		Final form
 
 <Latin "KEY": /kɫˈaːwɛ̃ː/ <clāvem>
-	>Gallurese: */kjˈave/ - /cˈai/ <chjai> [-0.67]
+	>Gallurese: */cˈavi/ - /cˈai/ <chjai> [-0.2]
 kɫˈaːwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɫˈaːwɛ̃ː > kɫˈaːβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -640,18 +549,13 @@ STAGE 4: ITALO-ROMANCE
 kʎˈavɛ > kjˈavɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 STAGE 5: CORSICAN
 kjˈavɛ > kjˈave	Unstressed /ɛ, ɔ/ > /e, o/
-kjˈave		Final form
-
-<Latin "TAIL": /kˈoːdãː/ <cōdam>
-	>Gallurese: */kˈoda/ - /kˈɔda/ <coda> [-0.2]
-kˈoːdãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈoːdãː > kˈodã	Loss of vowel length distinctions
-kˈodã > kˈoda	Loss of vowel nasalization
-kˈoda		Final form
+kjˈave > cˈave	/kj/ > /c/
+STAGE 6: SOUTHERN CORSICAN
+cˈave > cˈavi	Final /e/ reduced to /i/
+cˈavi		Final form
 
 <Latin "BE ACQUAINTED WITH": /kɔɡnˈoːskɛrɛ/ <cognōscere>
-	>Gallurese: */koɲˈoʃere/ - /kunniʃʃˈi/ <cunniscì> [-0.78]
+	>Gallurese: */koɲɲˈoʃʃeri/ - /kunniʃʃˈi/ <cunniscì> [-0.64]
 kɔɡnˈoːskɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɔɡnˈoːskɛrɛ > kɔɡnˈoskɛrɛ	Loss of vowel length distinctions
@@ -664,21 +568,12 @@ STAGE 4: ITALO-ROMANCE
 kɔɲɲˈoʃɛrɛ > kɔɲɲˈoʃʃɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 5: CORSICAN
 kɔɲɲˈoʃʃɛrɛ > koɲɲˈoʃʃere	Unstressed /ɛ, ɔ/ > /e, o/
-koɲɲˈoʃʃere > koɲˈoʃere	Palatal consonants de-geminate
-koɲˈoʃere		Final form
-
-<Latin "NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
-	>Gallurese: */kˈɔllu/ - /kˈɔɖɖu/ <coddu> [-0.33]
-kˈɔlʲlʲʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kˈɔllʊ > kˈɔllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kˈɔllu		Final form
+STAGE 6: SOUTHERN CORSICAN
+koɲɲˈoʃʃere > koɲɲˈoʃʃeri	Final /e/ reduced to /i/
+koɲɲˈoʃʃeri		Final form
 
 <Latin "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
-	>Gallurese: */kolˈore/ - /kulˈɔri/ <culori> [-0.43]
+	>Gallurese: */kolˈori/ - /kulˈori/ <culori> [-0.14]
 koɫˈoːrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 koɫˈoːrɛ̃ː > koɫˈorɛ̃	Loss of vowel length distinctions
@@ -686,45 +581,18 @@ koɫˈorɛ̃ > kolˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 kolˈorɛ̃ > kolˈorɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 kolˈorɛ > kolˈore	Unstressed /ɛ, ɔ/ > /e, o/
-kolˈore		Final form
-
-<Latin "HEART": /kˈɔrɛ̃ː/ <corem>
-	>Gallurese: */kˈɔre/ - /kˈɔri/ <cori> [-0.2]
-kˈɔrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔrɛ̃ː > kˈɔrɛ̃	Loss of vowel length distinctions
-kˈɔrɛ̃ > kˈɔrɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kˈɔrɛ > kˈɔre	Unstressed /ɛ, ɔ/ > /e, o/
-kˈɔre		Final form
+STAGE 3: SOUTHERN CORSICAN
+kolˈore > kolˈori	Final /e/ reduced to /i/
+kolˈori		Final form
 
 <Latin "HORN": /kˈɔrnuː/ <cornū>
-	>Gallurese: */kˈɔrnu/ - /kˈɔrru/ <corru> [-0.17]
+	>Gallurese: */kˈɔlnu/ - /kˈɔrru/ <corru> [-0.33]
 kˈɔrnuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔrnuː > kˈɔrnu	Loss of vowel length distinctions
-kˈɔrnu		Final form
-
-<Latin "BODY": /kˈɔrpʊ̃ː/ <corpum>
-	>Gallurese: */kˈɔrpu/ - /kˈɔlpu/ <colpu> [-0.17]
-kˈɔrpʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔrpʊ̃ː > kˈɔrpʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kˈɔrpʊ > kˈɔrpu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kˈɔrpu		Final form
-
-<Latin "THIGH": /kˈɔksãː/ <coxam>
-	>Gallurese: */kˈɔʃa/ - /kˈɔʃʃa/ <coscia> [-0.17]
-kˈɔksãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈɔksãː > kˈɔksã	Loss of vowel length distinctions
-kˈɔksã > kˈɔksa	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-kˈɔksa > kˈɔʃʃa	Consonant clusters become geminates
-STAGE 3: CORSICAN
-kˈɔʃʃa > kˈɔʃa	Palatal consonants de-geminate
-kˈɔʃa		Final form
+STAGE 2: SOUTHERN CORSICAN
+kˈɔrnu > kˈɔlnu	Post-vocalic /r/ > /l/
+kˈɔlnu		Final form
 
 <Latin "FAT": /krˈassʊ̃ː/ <crassum>
 	>Gallurese: */krˈassu/ - /ɡrˈassu/ <grassu> [-0.14]
@@ -736,47 +604,27 @@ krˈassʊ > krˈassu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 krˈassu		Final form
 
 <Latin "BELIEVE": /krˈeːdɛrɛ/ <crēdere>
-	>Gallurese: */krˈedere/ - /kridˈe/ <cridé> [-0.5]
+	>Gallurese: */krˈederi/ - /kridˈe/ <cridé> [-0.62]
 krˈeːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 krˈedɛrɛ > krˈedere	Unstressed /ɛ, ɔ/ > /e, o/
-krˈedere		Final form
-
-<Latin "CROSS": /krˈʊkɛ̃ː/ <crucem>
-	>Gallurese: */krˈuʧe/ - /krˈuʧi/ <cruci> [-0.17]
-krˈʊkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-krˈʊkɛ̃ː > krˈʊkɛ̃	Loss of vowel length distinctions
-krˈʊkɛ̃ > krˈʊkɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-krˈʊkɛ > krˈʊkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-krˈʊkʲɛ > krˈʊʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-krˈʊʧɛ > krˈuʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-krˈuʧɛ > krˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
-krˈuʧe		Final form
-
-<Latin "SHORT": /kˈʊrtʊ̃ː/ <curtum>
-	>Gallurese: */kˈurtu/ - /kˈultu/ <cultu> [-0.17]
-kˈʊrtʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-kˈʊrtʊ̃ː > kˈʊrtʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-kˈʊrtʊ > kˈurtu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-kˈurtu		Final form
+STAGE 3: SOUTHERN CORSICAN
+krˈedere > krˈederi	Final /e/ reduced to /i/
+krˈederi		Final form
 
 <Latin "GIVE": /dˈarɛ/ <dare>
-	>Gallurese: */dˈare/ - /dˈa/ <dà> [-0.4]
+	>Gallurese: */dˈari/ - /dˈa/ <dà> [-0.4]
 dˈarɛ		Etymon
 STAGE 1: CORSICAN
 dˈarɛ > dˈare	Unstressed /ɛ, ɔ/ > /e, o/
-dˈare		Final form
+STAGE 2: SOUTHERN CORSICAN
+dˈare > dˈari	Final /e/ reduced to /i/
+dˈari		Final form
 
 <Latin "TEN": /dˈɛkɛ̃ː/ <decem>
-	>Gallurese: */dˈɛʧe/ - /dˈeʧi/ <deci> [-0.4]
+	>Gallurese: */dˈɛʧi/ - /dˈeʧi/ <deci> [-0.2]
 dˈɛkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɛkɛ̃ː > dˈɛkɛ̃	Loss of vowel length distinctions
@@ -787,17 +635,9 @@ STAGE 3: ITALO-DALMATIAN
 dˈɛkʲɛ > dˈɛʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 dˈɛʧɛ > dˈɛʧe	Unstressed /ɛ, ɔ/ > /e, o/
-dˈɛʧe		Final form
-
-<Latin "TOOTH": /dˈɛntɛ̃ː/ <dentem>
-	>Gallurese: */dˈɛnte/ - /dˈɛnti/ <denti> [-0.17]
-dˈɛntɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
-dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-dˈɛntɛ > dˈɛnte	Unstressed /ɛ, ɔ/ > /e, o/
-dˈɛnte		Final form
+STAGE 5: SOUTHERN CORSICAN
+dˈɛʧe > dˈɛʧi	Final /e/ reduced to /i/
+dˈɛʧi		Final form
 
 <Latin "GOD": /dˈeʊs/ <deus>
 	>Gallurese: */dˈeus/ - /dˈeu/ <deu> [-0.2]
@@ -807,14 +647,16 @@ dˈeʊs > dˈeus	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 dˈeus		Final form
 
 <Latin "DAY": /dˈiɛ̃ː/ <diem>
-	>Gallurese: */dˈie/ - /dˈi/ <dì> [-0.25]
+	>Gallurese: */dˈii/ - /dˈi/ <dì> [-0.25]
 dˈiɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiɛ̃ː > dˈiɛ̃	Loss of vowel length distinctions
 dˈiɛ̃ > dˈiɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 dˈiɛ > dˈie	Unstressed /ɛ, ɔ/ > /e, o/
-dˈie		Final form
+STAGE 3: SOUTHERN CORSICAN
+dˈie > dˈii	Final /e/ reduced to /i/
+dˈii		Final form
 
 <Latin "FINGER": /dˈɪɡɪtʊ̃ː/ <digitum>
 	>Gallurese: */dˈetu/ - /dˈitu/ <ditu> [-0.2]
@@ -841,39 +683,28 @@ dˈonʊ > dˈonu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 dˈonu		Final form
 
 <Latin "SLEEP": /dɔrmˈiːrɛ/ <dormīre>
-	>Gallurese: */dormˈire/ - /drummˈi/ <drummì> [-0.62]
+	>Gallurese: */dolmˈiri/ - /drummˈi/ <drummì> [-0.62]
 dɔrmˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dɔrmˈiːrɛ > dɔrmˈirɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 dɔrmˈirɛ > dormˈire	Unstressed /ɛ, ɔ/ > /e, o/
-dormˈire		Final form
+STAGE 3: SOUTHERN CORSICAN
+dormˈire > dormˈiri	Final /e/ reduced to /i/
+dormˈiri > dolmˈiri	Post-vocalic /r/ > /l/
+dolmˈiri		Final form
 
 <Latin "DRAGON": /drakˈoːnɛ̃ː/ <dracōnem>
-	>Gallurese: */drakˈone/ - /draɡˈɔni/ <dragoni> [-0.38]
+	>Gallurese: */drakˈoni/ - /draɡˈoni/ <dragoni> [-0.12]
 drakˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 drakˈoːnɛ̃ː > drakˈonɛ̃	Loss of vowel length distinctions
 drakˈonɛ̃ > drakˈonɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 drakˈonɛ > drakˈone	Unstressed /ɛ, ɔ/ > /e, o/
-drakˈone		Final form
-
-<Latin "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
-	>Gallurese: */dˈulʧe/ - /dˈulʧi/ <dulci> [-0.17]
-dˈʊɫkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-dˈʊɫkɛ̃ː > dˈʊɫkɛ̃	Loss of vowel length distinctions
-dˈʊɫkɛ̃ > dˈʊlkɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-dˈʊlkɛ̃ > dˈʊlkɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-dˈʊlkɛ > dˈʊlkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-dˈʊlkʲɛ > dˈʊlʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-dˈʊlʧɛ > dˈulʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-dˈulʧɛ > dˈulʧe	Unstressed /ɛ, ɔ/ > /e, o/
-dˈulʧe		Final form
+STAGE 3: SOUTHERN CORSICAN
+drakˈone > drakˈoni	Final /e/ reduced to /i/
+drakˈoni		Final form
 
 <Latin "TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
 	>Gallurese: */dˈɔdeʧi/ - /dˈodiʧi/ <dódici> [-0.29]
@@ -898,7 +729,7 @@ dˈuoːs > dˈuos	Loss of vowel length distinctions
 dˈuos		Final form
 
 <Latin "SPEAK": /faːbʊɫˈaːrɛ/ <fābulāre>
-	>Gallurese: */fabjˈare/ - /faiɖɖˈa/ <faiddà> [-0.62]
+	>Gallurese: */fabjˈari/ - /faiɖɖˈa/ <faiddà> [-0.62]
 faːbʊɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 faːbʊɫˈaːrɛ > fabʊɫˈarɛ	Loss of vowel length distinctions
@@ -910,7 +741,9 @@ STAGE 3: ITALO-ROMANCE
 fabʎˈarɛ > fabjˈarɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 STAGE 4: CORSICAN
 fabjˈarɛ > fabjˈare	Unstressed /ɛ, ɔ/ > /e, o/
-fabjˈare		Final form
+STAGE 5: SOUTHERN CORSICAN
+fabjˈare > fabjˈari	Final /e/ reduced to /i/
+fabjˈari		Final form
 
 <Latin "FALSE": /fˈaɫsʊ̃ː/ <falsum>
 	>Gallurese: */fˈalsu/ - /fˈalʦu/ <falzu> [-0.17]
@@ -922,22 +755,14 @@ STAGE 2: CORSICAN
 fˈalsʊ > fˈalsu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈalsu		Final form
 
-<Latin "HUNGER": /fˈamɛ̃ː/ <famem>
-	>Gallurese: */fˈame/ - /fˈami/ <fami> [-0.2]
-fˈamɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
-fˈamɛ̃ > fˈamɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-fˈamɛ > fˈame	Unstressed /ɛ, ɔ/ > /e, o/
-fˈame		Final form
-
 <Latin "DO": /fˈarɛ/ <fare>
-	>Gallurese: */fˈare/ - /fˈa/ <fà> [-0.4]
+	>Gallurese: */fˈari/ - /fˈa/ <fà> [-0.4]
 fˈarɛ		Etymon
 STAGE 1: CORSICAN
 fˈarɛ > fˈare	Unstressed /ɛ, ɔ/ > /e, o/
-fˈare		Final form
+STAGE 2: SOUTHERN CORSICAN
+fˈare > fˈari	Final /e/ reduced to /i/
+fˈari		Final form
 
 <Latin "WOMAN_FEMALE": /fˈeːmɪnãː/ <fēminam>
 	>Gallurese: */fˈemina/ - /fˈɛmina/ <fèmina> [-0.14]
@@ -968,7 +793,7 @@ fˈikatʊ > fˈikatu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈikatu		Final form
 
 <Latin "SON": /fˈiːlʲiʊ̃ː/ <filium>
-	>Gallurese: */fˈiʎu/ - /fiɖɖˈɔlu/ <fiddolu> [-0.62]
+	>Gallurese: */fˈiɖɖu/ - /fiɖɖˈɔlu/ <fiddolu> [-0.5]
 fˈiːlʲiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːlʲiʊ̃ː > fˈilʲiʊ̃ː	Loss of vowel length distinctions
@@ -980,18 +805,9 @@ STAGE 2: ITALO-ROMANCE
 fˈiʎʊ > fˈiʎʎʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 3: CORSICAN
 fˈiʎʎʊ > fˈiʎʎu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-fˈiʎʎu > fˈiʎu	Palatal consonants de-geminate
-fˈiʎu		Final form
-
-<Latin "END": /fˈiːnɛ̃ː/ <fīnem>
-	>Gallurese: */fˈine/ - /fˈini/ <fìni> [-0.2]
-fˈiːnɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
-fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-fˈinɛ > fˈine	Unstressed /ɛ, ɔ/ > /e, o/
-fˈine		Final form
+STAGE 4: SOUTHERN CORSICAN
+fˈiʎʎu > fˈiɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+fˈiɖɖu		Final form
 
 <Latin "FLAME": /fɫˈammãː/ <flammam>
 	>Gallurese: */fjˈamma/ - /fjˈama/ <fiama> [-0.14]
@@ -1006,38 +822,8 @@ STAGE 3: ITALO-ROMANCE
 fʎˈamma > fjˈamma	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 fjˈamma		Final form
 
-<Latin "FLOWER": /fɫˈoːrɛ̃ː/ <flōrem>
-	>Gallurese: */fjˈore/ - /fjˈɔri/ <fiori> [-0.33]
-fɫˈoːrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fɫˈoːrɛ̃ː > fɫˈorɛ̃	Loss of vowel length distinctions
-fɫˈorɛ̃ > flˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-flˈorɛ̃ > flˈorɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-flˈorɛ > fʎˈorɛ	/pl, fl/ > /pʎ, fʎ/
-STAGE 3: ITALO-ROMANCE
-fʎˈorɛ > fjˈorɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-STAGE 4: CORSICAN
-fjˈorɛ > fjˈore	Unstressed /ɛ, ɔ/ > /e, o/
-fjˈore		Final form
-
-<Latin "LEAF": /fˈɔlʲiãː/ <foliam>
-	>Gallurese: */fˈɔʎa/ - /fˈɔɖɖa/ <fodda> [-0.33]
-fˈɔlʲiãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔlʲiãː > fˈɔlʲiã	Loss of vowel length distinctions
-fˈɔlʲiã > fˈɔliã	Neutralization of /ɫ, lʲ/ > /l/
-fˈɔliã > fˈɔljã	Diphthongization: /IV, EV/ > /jV/
-fˈɔljã > fˈɔʎã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-fˈɔʎã > fˈɔʎa	Loss of vowel nasalization
-STAGE 2: ITALO-ROMANCE
-fˈɔʎa > fˈɔʎʎa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-STAGE 3: CORSICAN
-fˈɔʎʎa > fˈɔʎa	Palatal consonants de-geminate
-fˈɔʎa		Final form
-
 <Latin "BEAUTIFUL (M)": /foːrmˈoːsʊ̃ː/ <fōrmōsum>
-	>Gallurese: */formˈozu/ - /fulmˈozo/ <fulmosu> [-0.38]
+	>Gallurese: */folmˈozu/ - /fulmˈozo/ <fulmosu> [-0.25]
 foːrmˈoːsʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 foːrmˈoːsʊ̃ː > formˈosʊ̃ː	Loss of vowel length distinctions
@@ -1046,17 +832,9 @@ STAGE 2: ITALO-WESTERN ROMANCE
 formˈosʊ > formˈozʊ	/s, sʲ/ > /z, zʲ/ intervocalically
 STAGE 3: CORSICAN
 formˈozʊ > formˈozu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-formˈozu		Final form
-
-<Latin "STRONG": /fˈɔrtɛ̃ː/ <fortem>
-	>Gallurese: */fˈɔrte/ - /fˈɔlti/ <folti> [-0.33]
-fˈɔrtɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-fˈɔrtɛ̃ː > fˈɔrtɛ̃	Loss of vowel length distinctions
-fˈɔrtɛ̃ > fˈɔrtɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-fˈɔrtɛ > fˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
-fˈɔrte		Final form
+STAGE 4: SOUTHERN CORSICAN
+formˈozu > folmˈozu	Post-vocalic /r/ > /l/
+folmˈozu		Final form
 
 <Latin "COLD": /frˈiːɡɪdʊ̃ː/ <frīgidum>
 	>Gallurese: */frˈedu/ - /frˈittu/ <frittu> [-0.43]
@@ -1096,7 +874,7 @@ fˈumʊ > fˈumu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈumu		Final form
 
 <Latin "FREEZE": /ɡɛɫˈaːrɛ/ <gelāre>
-	>Gallurese: */ʤelˈare/ - /ɟlˈa/ <ghjlà> [-0.57]
+	>Gallurese: */ʤelˈari/ - /ɟlˈa/ <ghjlà> [-0.57]
 ɡɛɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛɫˈaːrɛ > ɡɛɫˈarɛ	Loss of vowel length distinctions
@@ -1108,10 +886,12 @@ STAGE 3: ITALO-ROMANCE
 jɛlˈarɛ > ʤɛlˈarɛ	Word-initial /j/ > /ʤ/
 STAGE 4: CORSICAN
 ʤɛlˈarɛ > ʤelˈare	Unstressed /ɛ, ɔ/ > /e, o/
-ʤelˈare		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʤelˈare > ʤelˈari	Final /e/ reduced to /i/
+ʤelˈari		Final form
 
 <Latin "ICE": /ɡˈɛɫuː/ <gelū>
-	>Gallurese: */ʤˈɛlu/ - /ɟˈelu/ <ghjelu> [-0.4]
+	>Gallurese: */ʤˈɛlu/ - /ɟˈɛlu/ <ghjelu> [-0.2]
 ɡˈɛɫuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
@@ -1139,7 +919,7 @@ STAGE 4: CORSICAN
 ʤˈɛneru		Final form
 
 <Latin "PEOPLE": /ɡˈɛntɛ̃ː/ <gentem>
-	>Gallurese: */ʤˈɛnte/ - /ɟˈɛnti/ <ghjenti> [-0.33]
+	>Gallurese: */ʤˈɛnti/ - /ɟˈɛnti/ <ghjenti> [-0.17]
 ɡˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛntɛ̃ː > ɡˈɛntɛ̃	Loss of vowel length distinctions
@@ -1151,10 +931,12 @@ STAGE 3: ITALO-ROMANCE
 jˈɛntɛ > ʤˈɛntɛ	Word-initial /j/ > /ʤ/
 STAGE 4: CORSICAN
 ʤˈɛntɛ > ʤˈɛnte	Unstressed /ɛ, ɔ/ > /e, o/
-ʤˈɛnte		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʤˈɛnte > ʤˈɛnti	Final /e/ reduced to /i/
+ʤˈɛnti		Final form
 
 <Latin "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
-	>Gallurese: */ʤenˈukkju/ - /ɟnˈɔccu/ <ghjnocchju> [-0.67]
+	>Gallurese: */ʤenˈuccu/ - /ɟnˈɔccu/ <ghjnocchju> [-0.38]
 ɡɛnˈʊkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1172,10 +954,11 @@ jɛnˈʊkkjʊ > ʤɛnˈʊkkjʊ	Word-initial /j/ > /ʤ/
 STAGE 5: CORSICAN
 ʤɛnˈʊkkjʊ > ʤɛnˈukkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʤɛnˈukkju > ʤenˈukkju	Unstressed /ɛ, ɔ/ > /e, o/
-ʤenˈukkju		Final form
+ʤenˈukkju > ʤenˈuccu	/kj/ > /c/
+ʤenˈuccu		Final form
 
 <Latin "BROTHER": /ɡɛrmˈaːnʊ̃ː/ <germānum>
-	>Gallurese: */ʤermˈanu/ - /ɟlmˈanu/ <ghjlmanu> [-0.38]
+	>Gallurese: */ʤelmˈanu/ - /ɟlmˈanu/ <ghjlmanu> [-0.25]
 ɡɛrmˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛrmˈaːnʊ̃ː > ɡɛrmˈanʊ̃ː	Loss of vowel length distinctions
@@ -1188,7 +971,9 @@ jɛrmˈanʊ > ʤɛrmˈanʊ	Word-initial /j/ > /ʤ/
 STAGE 4: CORSICAN
 ʤɛrmˈanʊ > ʤɛrmˈanu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʤɛrmˈanu > ʤermˈanu	Unstressed /ɛ, ɔ/ > /e, o/
-ʤermˈanu		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʤermˈanu > ʤelmˈanu	Post-vocalic /r/ > /l/
+ʤelmˈanu		Final form
 
 <Latin "GUMS": /ɡɪŋɡˈiːwãː/ <gingīvam>
 	>Gallurese: */ʤiɲɟˈiva/ - /ˈunʤa/ <ungia> [-0.88]
@@ -1210,8 +995,20 @@ STAGE 5: CORSICAN
 ʤɪɲɟˈiva > ʤiɲɟˈiva	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʤiɲɟˈiva		Final form
 
+<Latin "BIG": /ɡrˈandɛ̃ː/ <grandem>
+	>Gallurese: */ɡrˈandi/ - /ɡrˈande/ <grande> [-0.14]
+ɡrˈandɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
+ɡrˈandɛ̃ > ɡrˈandɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+ɡrˈandɛ > ɡrˈande	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+ɡrˈande > ɡrˈandi	Final /e/ reduced to /i/
+ɡrˈandi		Final form
+
 <Latin "SAND": /harˈeːnãː/ <harēnam>
-	>Gallurese: */arˈena/ - /rˈɛna/ <rena> [-0.33]
+	>Gallurese: */arˈena/ - /rˈena/ <rena> [-0.17]
 harˈeːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 harˈeːnãː > harˈenã	Loss of vowel length distinctions
@@ -1220,16 +1017,18 @@ arˈenã > arˈena	Loss of vowel nasalization
 arˈena		Final form
 
 <Latin "GRASS": /hˈɛrbãː/ <herbam>
-	>Gallurese: */ˈɛrba/ - /ˈalba/ <alba> [-0.4]
+	>Gallurese: */ˈɛlba/ - /ˈalba/ <alba> [-0.2]
 hˈɛrbãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hˈɛrbãː > hˈɛrbã	Loss of vowel length distinctions
 hˈɛrbã > ˈɛrbã	/h/ > ø
 ˈɛrbã > ˈɛrba	Loss of vowel nasalization
-ˈɛrba		Final form
+STAGE 2: SOUTHERN CORSICAN
+ˈɛrba > ˈɛlba	Post-vocalic /r/ > /l/
+ˈɛlba		Final form
 
 <Latin "WINTER": /hiːbˈɛrnʊ̃ː/ <hībernum>
-	>Gallurese: */ibˈɛrnu/ - /invˈarru/ <invarru> [-0.5]
+	>Gallurese: */ibˈɛlnu/ - /invˈarru/ <invarru> [-0.62]
 hiːbˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hiːbˈɛrnʊ̃ː > hibˈɛrnʊ̃ː	Loss of vowel length distinctions
@@ -1237,7 +1036,9 @@ hibˈɛrnʊ̃ː > ibˈɛrnʊ̃ː	/h/ > ø
 ibˈɛrnʊ̃ː > ibˈɛrnʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 ibˈɛrnʊ > ibˈɛrnu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ibˈɛrnu		Final form
+STAGE 3: SOUTHERN CORSICAN
+ibˈɛrnu > ibˈɛlnu	Post-vocalic /r/ > /l/
+ibˈɛlnu		Final form
 
 <Latin "MAN": /hˈɔmoː/ <homō>
 	>Gallurese: */ˈɔmo/ - /ˈɔmu/ <omu> [-0.25]
@@ -1258,19 +1059,8 @@ STAGE 2: CORSICAN
 ˈumɛru > ˈumeru	Unstressed /ɛ, ɔ/ > /e, o/
 ˈumeru		Final form
 
-<Latin "SHE": /ˈɪlʲlʲãː/ <illam>
-	>Gallurese: */ˈilla/ - /ˈiɖɖa/ <idda> [-0.4]
-ˈɪlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈɪlʲlʲãː > ˈɪlʲlʲã	Loss of vowel length distinctions
-ˈɪlʲlʲã > ˈɪllã	Neutralization of /ɫ, lʲ/ > /l/
-ˈɪllã > ˈɪlla	Loss of vowel nasalization
-STAGE 2: CORSICAN
-ˈɪlla > ˈilla	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ˈilla		Final form
-
 <Latin "GAME": /jˈɔkʊ̃ː/ <iocum>
-	>Gallurese: */ʤˈɔku/ - /ɟˈoku/ <ghjocu> [-0.4]
+	>Gallurese: */ʤˈɔku/ - /ɟˈɔku/ <ghjocu> [-0.2]
 jˈɔkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈɔkʊ̃ː > jˈɔkʊ	Loss of vowel nasalization
@@ -1281,7 +1071,7 @@ STAGE 3: CORSICAN
 ʤˈɔku		Final form
 
 <Latin "JUDGE": /jˈuːdɪkɛ̃ː/ <iūdicem>
-	>Gallurese: */ʤˈudiʧe/ - /ɟˈudiʧi/ <ghjudici> [-0.29]
+	>Gallurese: */ʤˈudiʧi/ - /ɟˈudiʧi/ <ghjudici> [-0.14]
 jˈuːdɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːdɪkɛ̃ː > jˈudɪkɛ̃	Loss of vowel length distinctions
@@ -1295,10 +1085,12 @@ jˈudɪʧɛ > ʤˈudɪʧɛ	Word-initial /j/ > /ʤ/
 STAGE 5: CORSICAN
 ʤˈudɪʧɛ > ʤˈudiʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʤˈudiʧɛ > ʤˈudiʧe	Unstressed /ɛ, ɔ/ > /e, o/
-ʤˈudiʧe		Final form
+STAGE 6: SOUTHERN CORSICAN
+ʤˈudiʧe > ʤˈudiʧi	Final /e/ reduced to /i/
+ʤˈudiʧi		Final form
 
 <Latin "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Gallurese: */ʤˈovene/ - /ʧˈɔanu/ <ciòanu> [-0.71]
+	>Gallurese: */ʤˈoveni/ - /ʧˈoanu/ <ciòanu> [-0.57]
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1311,7 +1103,9 @@ STAGE 3: ITALO-ROMANCE
 jˈovɛnɛ > ʤˈovɛnɛ	Word-initial /j/ > /ʤ/
 STAGE 4: CORSICAN
 ʤˈovɛnɛ > ʤˈovene	Unstressed /ɛ, ɔ/ > /e, o/
-ʤˈovene		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʤˈovene > ʤˈoveni	Final /e/ reduced to /i/
+ʤˈoveni		Final form
 
 <Latin "TEAR": /ɫˈakrɪmãː/ <lacrimam>
 	>Gallurese: */lˈakrima/ - /lˈaɡrima/ <làgrima> [-0.12]
@@ -1324,33 +1118,8 @@ STAGE 2: CORSICAN
 lˈakrɪma > lˈakrima	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 lˈakrima		Final form
 
-<Latin "MILK": /ɫˈaktɛ̃ː/ <lactem>
-	>Gallurese: */lˈatte/ - /lˈatti/ <latti> [-0.17]
-ɫˈaktɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈaktɛ̃ː > ɫˈaktɛ̃	Loss of vowel length distinctions
-ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-lˈaktɛ̃ > lˈaktɛ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-lˈaktɛ > lˈattɛ	Consonant clusters become geminates
-STAGE 3: CORSICAN
-lˈattɛ > lˈatte	Unstressed /ɛ, ɔ/ > /e, o/
-lˈatte		Final form
-
-<Latin "BED": /ɫˈɛktʊ̃ː/ <lectum>
-	>Gallurese: */lˈɛttu/ - /lˈettu/ <lettu> [-0.17]
-ɫˈɛktʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈɛktʊ̃ː > lˈɛktʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-lˈɛktʊ̃ː > lˈɛktʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-lˈɛktʊ > lˈɛttʊ	Consonant clusters become geminates
-STAGE 3: CORSICAN
-lˈɛttʊ > lˈɛttu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-lˈɛttu		Final form
-
 <Latin "LAW": /ɫˈeːɡɛ̃/ <lēgem>
-	>Gallurese: */lˈe/ - /lˈɛɟɟ/ <legghj> [-0.6]
+	>Gallurese: */lˈe/ - /lˈeɟɟ/ <legghj> [-0.4]
 ɫˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈeːɡɛ̃ > ɫˈeɡɛ̃	Loss of vowel length distinctions
@@ -1364,7 +1133,7 @@ lˈejɛ > lˈe	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
 lˈe		Final form
 
 <Latin "READ": /ɫˈɛɡɛrɛ/ <legere>
-	>Gallurese: */lˈere/ - /lˈiɟɟ/ <ligghj'> [-0.6]
+	>Gallurese: */lˈeri/ - /lˈiɟɟ/ <ligghj'> [-0.6]
 ɫˈɛɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛɡɛrɛ > lˈɛɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -1375,10 +1144,12 @@ STAGE 3: ITALO-DALMATIAN
 lˈɛjɛrɛ > lˈerɛ	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
 STAGE 4: CORSICAN
 lˈerɛ > lˈere	Unstressed /ɛ, ɔ/ > /e, o/
-lˈere		Final form
+STAGE 5: SOUTHERN CORSICAN
+lˈere > lˈeri	Final /e/ reduced to /i/
+lˈeri		Final form
 
 <Latin "LION": /ɫeˈoːnɛ̃ː/ <leōnem>
-	>Gallurese: */ʎˈone/ - /liˈoni/ <lioni> [-0.5]
+	>Gallurese: */ʎˈoni/ - /liˈoni/ <lioni> [-0.33]
 ɫeˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫeˈoːnɛ̃ː > ɫeˈonɛ̃	Loss of vowel length distinctions
@@ -1388,10 +1159,12 @@ ljˈonɛ̃ > ʎˈonɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ
 ʎˈonɛ̃ > ʎˈonɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 ʎˈonɛ > ʎˈone	Unstressed /ɛ, ɔ/ > /e, o/
-ʎˈone		Final form
+STAGE 3: SOUTHERN CORSICAN
+ʎˈone > ʎˈoni	Final /e/ reduced to /i/
+ʎˈoni		Final form
 
 <Latin "HARE": /ɫˈɛpɔrɛ̃ː/ <leporem>
-	>Gallurese: */lˈɛpore/ - /lˈɛpparu/ <lèpparu> [-0.38]
+	>Gallurese: */lˈɛpori/ - /lˈɛpparu/ <lèpparu> [-0.38]
 ɫˈɛpɔrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛpɔrɛ̃ː > ɫˈɛpɔrɛ̃	Loss of vowel length distinctions
@@ -1399,7 +1172,9 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈɛpɔrɛ̃ > lˈɛpɔrɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 lˈɛpɔrɛ > lˈɛpore	Unstressed /ɛ, ɔ/ > /e, o/
-lˈɛpore		Final form
+STAGE 3: SOUTHERN CORSICAN
+lˈɛpore > lˈɛpori	Final /e/ reduced to /i/
+lˈɛpori		Final form
 
 <Latin "FREE": /lʲˈiːbɛrʊ̃ː/ <līberum>
 	>Gallurese: */lˈibru/ - /lˈibbaru/ <lìbbaru> [-0.25]
@@ -1415,7 +1190,7 @@ lˈibrʊ > lˈibru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 lˈibru		Final form
 
 <Latin "WOOD": /lʲˈɪɡnʊ̃ː/ <lignum>
-	>Gallurese: */lˈiɲu/ - /lˈɛɲɲu/ <legnu> [-0.33]
+	>Gallurese: */lˈiɲɲu/ - /lˈɛɲɲu/ <legnu> [-0.17]
 lʲˈɪɡnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lʲˈɪɡnʊ̃ː > lˈɪɡnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1424,8 +1199,7 @@ STAGE 2: ITALO-DALMATIAN
 lˈɪɡnʊ > lˈɪɲɲʊ	Consonant clusters become geminates
 STAGE 3: CORSICAN
 lˈɪɲɲʊ > lˈiɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-lˈiɲɲu > lˈiɲu	Palatal consonants de-geminate
-lˈiɲu		Final form
+lˈiɲɲu		Final form
 
 <Latin "TONGUE": /lʲˈɪŋɡʷãː/ <linguam>
 	>Gallurese: */lˈiŋɡwa/ - /lˈiŋɡa/ <linga> [-0.14]
@@ -1453,21 +1227,6 @@ lˈɪttɛra > lˈittɛra	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 lˈittɛra > lˈittera	Unstressed /ɛ, ɔ/ > /e, o/
 lˈittera		Final form
 
-<Latin "LIGHT": /ɫˈuːkɛ̃ː/ <lūcem>
-	>Gallurese: */lˈuʧe/ - /lˈuʧi/ <luci> [-0.2]
-ɫˈuːkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɫˈuːkɛ̃ː > ɫˈukɛ̃	Loss of vowel length distinctions
-ɫˈukɛ̃ > lˈukɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-lˈukɛ̃ > lˈukɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-lˈukɛ > lˈukʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-lˈukʲɛ > lˈuʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-lˈuʧɛ > lˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
-lˈuʧe		Final form
-
 <Latin "FIGHT": /ɫˈuːktãː/ <lūctam>
 	>Gallurese: */lˈutta/ - /lˈɔtta/ <lotta> [-0.17]
 ɫˈuːktãː		Etymon
@@ -1480,7 +1239,7 @@ lˈukta > lˈutta	Consonant clusters become geminates
 lˈutta		Final form
 
 <Latin "LIGHT": /ɫˈuːmɛ̃ː/ <lūmen>
-	>Gallurese: */lˈume/ - /lˈumu/ <lumu> [-0.2]
+	>Gallurese: */lˈumi/ - /lˈumu/ <lumu> [-0.2]
 ɫˈuːmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːmɛ̃ː > ɫˈumɛ̃	Loss of vowel length distinctions
@@ -1488,7 +1247,9 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lˈumɛ̃ > lˈumɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 lˈumɛ > lˈume	Unstressed /ɛ, ɔ/ > /e, o/
-lˈume		Final form
+STAGE 3: SOUTHERN CORSICAN
+lˈume > lˈumi	Final /e/ reduced to /i/
+lˈumi		Final form
 
 <Latin "WOLF": /ɫˈʊpʊ̃ː/ <lupum>
 	>Gallurese: */lˈupu/ - /lˈuppu/ <luppu> [-0.17]
@@ -1501,7 +1262,7 @@ lˈʊpʊ > lˈupu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 lˈupu		Final form
 
 <Latin "BIG": /mˈaŋnʊ̃ː/ <magnum>
-	>Gallurese: */mˈaɲu/ - /mˈannu/ <mannu> [-0.33]
+	>Gallurese: */mˈaɲɲu/ - /mˈannu/ <mannu> [-0.33]
 mˈaŋnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈaŋnʊ̃ː > mˈaŋnʊ	Loss of vowel nasalization
@@ -1509,15 +1270,7 @@ STAGE 2: ITALO-DALMATIAN
 mˈaŋnʊ > mˈaɲɲʊ	Consonant clusters become geminates
 STAGE 3: CORSICAN
 mˈaɲɲʊ > mˈaɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-mˈaɲɲu > mˈaɲu	Palatal consonants de-geminate
-mˈaɲu		Final form
-
-<Latin "SEA": /mˈarɛ/ <mare>
-	>Gallurese: */mˈare/ - /mˈari/ <mari> [-0.2]
-mˈarɛ		Etymon
-STAGE 1: CORSICAN
-mˈarɛ > mˈare	Unstressed /ɛ, ɔ/ > /e, o/
-mˈare		Final form
+mˈaɲɲu		Final form
 
 <Latin "I_OBL": /mˈeː/ <mē>
 	>Gallurese: */mˈe/ - /mˈi/ <mi> [-0.33]
@@ -1538,7 +1291,7 @@ mˈɛdkʊ > mˈɛdku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 mˈɛdku		Final form
 
 <Latin "HALF": /medietˈaːtɛ̃/ <medietātem>
-	>Gallurese: */meɟtˈate/ - /mitˈai/ <mitai> [-0.5]
+	>Gallurese: */miɟtˈati/ - /mitˈai/ <mitai> [-0.25]
 medietˈaːtɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 medietˈaːtɛ̃ > medietˈatɛ̃	Loss of vowel length distinctions
@@ -1549,12 +1302,16 @@ STAGE 2: ITALO-WESTERN ROMANCE
 medʲetˈatɛ > medʲtˈatɛ	Loss of intertonic /e/
 STAGE 3: ITALO-DALMATIAN
 medʲtˈatɛ > meɟtˈatɛ	Corsica: /ɡʲ, dʲ/ > /ɟ/
-STAGE 4: CORSICAN
-meɟtˈatɛ > meɟtˈate	Unstressed /ɛ, ɔ/ > /e, o/
-meɟtˈate		Final form
+STAGE 4: ITALO-ROMANCE
+meɟtˈatɛ > miɟtˈatɛ	Pretonic /e/ > /i/
+STAGE 5: CORSICAN
+miɟtˈatɛ > miɟtˈate	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 6: SOUTHERN CORSICAN
+miɟtˈate > miɟtˈati	Final /e/ reduced to /i/
+miɟtˈati		Final form
 
 <Latin "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
-	>Gallurese: */mˈɛɟu/ - /mˈeʣu/ <mezu> [-0.4]
+	>Gallurese: */mˈɛɟu/ - /mˈɛʣu/ <mezu> [-0.2]
 mˈɛdiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛdiʊ̃ː > mˈɛdjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -1567,7 +1324,7 @@ mˈɛɟʊ > mˈɛɟu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 mˈɛɟu		Final form
 
 <Latin "BETTER": /mˈɛlʲiʊs/ <melius>
-	>Gallurese: */mˈɛʎus/ - /mˈeɖɖu/ <meddu> [-0.67]
+	>Gallurese: */mˈɛɖɖus/ - /mˈɛɖɖu/ <meddu> [-0.14]
 mˈɛlʲiʊs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɛlʲiʊs > mˈɛliʊs	Neutralization of /ɫ, lʲ/ > /l/
@@ -1577,21 +1334,12 @@ STAGE 2: ITALO-ROMANCE
 mˈɛʎʊs > mˈɛʎʎʊs	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 3: CORSICAN
 mˈɛʎʎʊs > mˈɛʎʎus	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-mˈɛʎʎus > mˈɛʎus	Palatal consonants de-geminate
-mˈɛʎus		Final form
-
-<Latin "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
-	>Gallurese: */mˈille/ - /mˈiɖɖi/ <middi> [-0.5]
-mˈiːlʲlʲɛ		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈiːlʲlʲɛ > mˈilʲlʲɛ	Loss of vowel length distinctions
-mˈilʲlʲɛ > mˈillɛ	Neutralization of /ɫ, lʲ/ > /l/
-STAGE 2: CORSICAN
-mˈillɛ > mˈille	Unstressed /ɛ, ɔ/ > /e, o/
-mˈille		Final form
+STAGE 4: SOUTHERN CORSICAN
+mˈɛʎʎus > mˈɛɖɖus	Geminate /ll, ʎʎ/ > /ɖɖ/
+mˈɛɖɖus		Final form
 
 <Latin "MOUNTAIN": /mɔntˈaniãː/ <montaniam>
-	>Gallurese: */montˈaɲa/ - /muntˈaɲɲa/ <muntagna> [-0.22]
+	>Gallurese: */montˈaɲɲa/ - /muntˈaɲɲa/ <muntagna> [-0.11]
 mɔntˈaniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔntˈaniãː > mɔntˈaniã	Loss of vowel length distinctions
@@ -1602,63 +1350,42 @@ STAGE 2: ITALO-ROMANCE
 mɔntˈaɲa > mɔntˈaɲɲa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 3: CORSICAN
 mɔntˈaɲɲa > montˈaɲɲa	Unstressed /ɛ, ɔ/ > /e, o/
-montˈaɲɲa > montˈaɲa	Palatal consonants de-geminate
-montˈaɲa		Final form
+montˈaɲɲa		Final form
 
 <Latin "DIE": /mɔrˈiːrɛ/ <morīre>
-	>Gallurese: */morˈire/ - /murˈi/ <murì> [-0.43]
+	>Gallurese: */morˈiri/ - /murˈi/ <murì> [-0.43]
 mɔrˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔrˈiːrɛ > mɔrˈirɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 mɔrˈirɛ > morˈire	Unstressed /ɛ, ɔ/ > /e, o/
-morˈire		Final form
+STAGE 3: SOUTHERN CORSICAN
+morˈire > morˈiri	Final /e/ reduced to /i/
+morˈiri		Final form
 
 <Latin "BITE": /mɔrsɪkˈaːrɛ/ <morsicāre>
-	>Gallurese: */morsikˈare/ - /mussikˈa/ <mussicà> [-0.4]
+	>Gallurese: */mossikˈari/ - /mussikˈa/ <mussicà> [-0.3]
 mɔrsɪkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔrsɪkˈaːrɛ > mɔrsɪkˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 mɔrsɪkˈarɛ > mɔrsikˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 mɔrsikˈarɛ > morsikˈare	Unstressed /ɛ, ɔ/ > /e, o/
-morsikˈare		Final form
-
-<Latin "DEATH": /mˈɔrtɛ̃ː/ <mortem>
-	>Gallurese: */mˈɔrte/ - /mˈɔlti/ <molti> [-0.33]
-mˈɔrtɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mˈɔrtɛ̃ː > mˈɔrtɛ̃	Loss of vowel length distinctions
-mˈɔrtɛ̃ > mˈɔrtɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-mˈɔrtɛ > mˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
-mˈɔrte		Final form
-
-<Latin "WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
-	>Gallurese: */muʎˈɛre/ - /muɖɖˈɛri/ <mudderi> [-0.38]
-mʊlʲiˈɛrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
-mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
-mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
-mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
-STAGE 2: ITALO-ROMANCE
-mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
-STAGE 3: CORSICAN
-mʊʎʎˈɛrɛ > muʎʎˈɛrɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-muʎʎˈɛrɛ > muʎʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
-muʎʎˈɛre > muʎˈɛre	Palatal consonants de-geminate
-muʎˈɛre		Final form
+STAGE 3: SOUTHERN CORSICAN
+morsikˈare > morsikˈari	Final /e/ reduced to /i/
+morsikˈari > mossikˈari	/rs/ > /ss/
+mossikˈari		Final form
 
 <Latin "SWIM": /natˈaːrɛ/ <natāre>
-	>Gallurese: */natˈare/ - /natˈa/ <natà> [-0.29]
+	>Gallurese: */natˈari/ - /natˈa/ <natà> [-0.29]
 natˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 natˈaːrɛ > natˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 natˈarɛ > natˈare	Unstressed /ɛ, ɔ/ > /e, o/
-natˈare		Final form
+STAGE 3: SOUTHERN CORSICAN
+natˈare > natˈari	Final /e/ reduced to /i/
+natˈari		Final form
 
 <Latin "NONE": /neː‿ipse‿ˈuːnʊ̃ː/ <nē ipse ūnum>
 	>Gallurese: */ɲipsjˈunu/ - /niʃʃˈunu/ <nisciunu> [-0.44]
@@ -1693,7 +1420,7 @@ nˈɛbja > nˈɛbbja	Invervocalic plosives geminated before glides
 nˈɛbbja		Final form
 
 <Latin "BLACK": /niɡˈɛlʲlʲʊ̃ː/ <nigellum>
-	>Gallurese: */nˈellu/ - /niˈɛɖɖu/ <nieddu> [-0.57]
+	>Gallurese: */nˈeɖɖu/ - /niˈɛɖɖu/ <nieddu> [-0.29]
 niɡˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 niɡˈɛlʲlʲʊ̃ː > niɡˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1705,10 +1432,12 @@ STAGE 3: ITALO-DALMATIAN
 nijˈɛllʊ > nˈellʊ	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
 STAGE 4: CORSICAN
 nˈellʊ > nˈellu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-nˈellu		Final form
+STAGE 5: SOUTHERN CORSICAN
+nˈellu > nˈeɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+nˈeɖɖu		Final form
 
 <Latin "SNOW": /nˈɪwɛ̃ː/ <nivem>
-	>Gallurese: */nˈɛve/ - /nˈii/ <nii> [-0.6]
+	>Gallurese: */nˈɛvi/ - /nˈii/ <nii> [-0.4]
 nˈɪwɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɪwɛ̃ː > nˈɪβɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1720,10 +1449,12 @@ STAGE 3: ITALO-WESTERN ROMANCE
 nˈɛβɛ > nˈɛvɛ	/β/ > /v/
 STAGE 4: CORSICAN
 nˈɛvɛ > nˈɛve	Unstressed /ɛ, ɔ/ > /e, o/
-nˈɛve		Final form
+STAGE 5: SOUTHERN CORSICAN
+nˈɛve > nˈɛvi	Final /e/ reduced to /i/
+nˈɛvi		Final form
 
 <Latin "SNOW (VERB)": /nɪwɪkˈaːrɛ/ <nivicāre>
-	>Gallurese: */niwkˈare/ - /niikˈa/ <niicà> [-0.38]
+	>Gallurese: */niwkˈari/ - /niikˈa/ <niicà> [-0.38]
 nɪwɪkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nɪwɪkˈaːrɛ > nɪwkˈaːrɛ	Intertonic vowel deleted between glide and obstruent
@@ -1731,19 +1462,9 @@ nɪwkˈaːrɛ > nɪwkˈarɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 nɪwkˈarɛ > niwkˈarɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 niwkˈarɛ > niwkˈare	Unstressed /ɛ, ɔ/ > /e, o/
-niwkˈare		Final form
-
-<Latin "NIGHT": /nˈɔktɛ̃ː/ <noctem>
-	>Gallurese: */nˈɔtte/ - /nˈɔtti/ <notti> [-0.17]
-nˈɔktɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-nˈɔktɛ̃ː > nˈɔktɛ̃	Loss of vowel length distinctions
-nˈɔktɛ̃ > nˈɔktɛ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-nˈɔktɛ > nˈɔttɛ	Consonant clusters become geminates
-STAGE 3: CORSICAN
-nˈɔttɛ > nˈɔtte	Unstressed /ɛ, ɔ/ > /e, o/
-nˈɔtte		Final form
+STAGE 3: SOUTHERN CORSICAN
+niwkˈare > niwkˈari	Final /e/ reduced to /i/
+niwkˈari		Final form
 
 <Latin "KNOT": /nˈoːdʊ̃ː/ <nōdum>
 	>Gallurese: */nˈodu/ - /nˈɔdu/ <nodu> [-0.2]
@@ -1756,31 +1477,26 @@ nˈodʊ > nˈodu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 nˈodu		Final form
 
 <Latin "NAME": /nˈoːmɛ̃ː/ <nōmen>
-	>Gallurese: */nˈome/ - /nˈɔmmu/ <nommu> [-0.5]
+	>Gallurese: */nˈomi/ - /nˈommu/ <nommu> [-0.33]
 nˈoːmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
 nˈomɛ̃ > nˈomɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 nˈomɛ > nˈome	Unstressed /ɛ, ɔ/ > /e, o/
-nˈome		Final form
-
-<Latin "NOT": /noːn/ <nōn>
-	>Gallurese: */non/ - /nɔn/ <non> [-0.33]
-noːn		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-noːn > non	Loss of vowel length distinctions
-non		Final form
+STAGE 3: SOUTHERN CORSICAN
+nˈome > nˈomi	Final /e/ reduced to /i/
+nˈomi		Final form
 
 <Latin "WE": /nˈoːs/ <nōs>
-	>Gallurese: */nˈos/ - /nˈɔj/ <noi> [-0.5]
+	>Gallurese: */nˈos/ - /nˈoj/ <noi> [-0.25]
 nˈoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːs > nˈos	Loss of vowel length distinctions
 nˈos		Final form
 
 <Latin "OUR": /nˈɔstrʊ̃ː/ <nostrum>
-	>Gallurese: */nˈɔstru/ - /nˈostro/ <nostro> [-0.29]
+	>Gallurese: */nˈɔstru/ - /nˈɔstro/ <nostro> [-0.14]
 nˈɔstrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɔstrʊ̃ː > nˈɔstrʊ	Loss of vowel nasalization
@@ -1789,7 +1505,7 @@ nˈɔstrʊ > nˈɔstru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 nˈɔstru		Final form
 
 <Latin "NINE": /nˈowɛ̃/ <novem>
-	>Gallurese: */nˈɔve/ - /nˈɔi/ <noi> [-0.4]
+	>Gallurese: */nˈɔvi/ - /nˈɔi/ <noi> [-0.2]
 nˈowɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈowɛ̃ > nˈoβɛ̃	Pre-vocalic /w/ > /β/
@@ -1800,7 +1516,9 @@ STAGE 3: ITALO-WESTERN ROMANCE
 nˈɔβɛ > nˈɔvɛ	/β/ > /v/
 STAGE 4: CORSICAN
 nˈɔvɛ > nˈɔve	Unstressed /ɛ, ɔ/ > /e, o/
-nˈɔve		Final form
+STAGE 5: SOUTHERN CORSICAN
+nˈɔve > nˈɔvi	Final /e/ reduced to /i/
+nˈɔvi		Final form
 
 <Latin "NEW": /nˈɔwʊ̃ː/ <novum>
 	>Gallurese: */nˈɔvu/ - /nˈɔu/ <nou> [-0.2]
@@ -1815,7 +1533,7 @@ nˈɔvʊ > nˈɔvu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 nˈɔvu		Final form
 
 <Latin "NUT": /nˈʊkɛ̃ː/ <nucem>
-	>Gallurese: */nˈuʧe/ - /nˈɔʧi/ <noci> [-0.4]
+	>Gallurese: */nˈuʧi/ - /nˈɔʧi/ <noci> [-0.2]
 nˈʊkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈʊkɛ̃ː > nˈʊkɛ̃	Loss of vowel length distinctions
@@ -1827,10 +1545,12 @@ nˈʊkʲɛ > nˈʊʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, s
 STAGE 4: CORSICAN
 nˈʊʧɛ > nˈuʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 nˈuʧɛ > nˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
-nˈuʧe		Final form
+STAGE 5: SOUTHERN CORSICAN
+nˈuʧe > nˈuʧi	Final /e/ reduced to /i/
+nˈuʧi		Final form
 
 <Latin "KILL": /ɔkkˈiːdɛrɛ/ <occīdere>
-	>Gallurese: */oʧʧˈidere/ - /uʦʦidˈi/ <uzzidì> [-0.78]
+	>Gallurese: */oʧʧˈideri/ - /uʦʦidˈi/ <uzzidì> [-0.67]
 ɔkkˈiːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔkkˈiːdɛrɛ > ɔkkˈidɛrɛ	Loss of vowel length distinctions
@@ -1841,7 +1561,9 @@ STAGE 3: ITALO-DALMATIAN
 ɔkʧˈidɛrɛ > ɔʧʧˈidɛrɛ	Consonant clusters become geminates
 STAGE 4: CORSICAN
 ɔʧʧˈidɛrɛ > oʧʧˈidere	Unstressed /ɛ, ɔ/ > /e, o/
-oʧʧˈidere		Final form
+STAGE 5: SOUTHERN CORSICAN
+oʧʧˈidere > oʧʧˈideri	Final /e/ reduced to /i/
+oʧʧˈideri		Final form
 
 <Latin "EIGHT": /ˈɔktoː/ <octō>
 	>Gallurese: */ˈɔtto/ - /ˈottu/ <ottu> [-0.4]
@@ -1853,7 +1575,7 @@ STAGE 2: ITALO-DALMATIAN
 ˈɔtto		Final form
 
 <Latin "EYE": /ˈɔkʊɫʊ̃ː/ <oculum>
-	>Gallurese: */ˈɔkkju/ - /ˈocc/ <occhj> [-0.83]
+	>Gallurese: */ˈɔccu/ - /ˈɔcc/ <occhj> [-0.2]
 ˈɔkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔkʊɫʊ̃ː > ˈɔkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1866,7 +1588,8 @@ STAGE 3: ITALO-ROMANCE
 ˈɔkjʊ > ˈɔkkjʊ	Invervocalic plosives geminated before glides
 STAGE 4: CORSICAN
 ˈɔkkjʊ > ˈɔkkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ˈɔkkju		Final form
+ˈɔkkju > ˈɔccu	/kj/ > /c/
+ˈɔccu		Final form
 
 <Latin "WORK": /ˈɔpɛrãː/ <operam>
 	>Gallurese: */ˈɔpra/ - /ˈɔpara/ <òpara> [-0.17]
@@ -1894,7 +1617,7 @@ STAGE 3: CORSICAN
 operˈaju		Final form
 
 <Latin "EGG": /ˈoːwʊ̃ː/ <ōvum>
-	>Gallurese: */ˈɔvu/ - /ˈou/ <ou> [-0.5]
+	>Gallurese: */ˈɔvu/ - /ˈɔu/ <ou> [-0.25]
 ˈoːwʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈoːwʊ̃ː > ˈoːβʊ̃ː	Pre-vocalic /w/ > /β/
@@ -1908,32 +1631,8 @@ STAGE 4: CORSICAN
 ˈɔvʊ > ˈɔvu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ˈɔvu		Final form
 
-<Latin "PEACE": /pˈaːkɛ̃ː/ <pācem>
-	>Gallurese: */pˈaʧe/ - /pˈaʧi/ <paci> [-0.2]
-pˈaːkɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈaːkɛ̃ː > pˈakɛ̃	Loss of vowel length distinctions
-pˈakɛ̃ > pˈakɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-pˈakɛ > pˈakʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-STAGE 3: ITALO-DALMATIAN
-pˈakʲɛ > pˈaʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
-STAGE 4: CORSICAN
-pˈaʧɛ > pˈaʧe	Unstressed /ɛ, ɔ/ > /e, o/
-pˈaʧe		Final form
-
-<Latin "BREAD": /pˈaːnɛ̃ː/ <pānem>
-	>Gallurese: */pˈane/ - /pˈani/ <pani> [-0.2]
-pˈaːnɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
-pˈanɛ̃ > pˈanɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-pˈanɛ > pˈane	Unstressed /ɛ, ɔ/ > /e, o/
-pˈane		Final form
-
 <Latin "BELLY": /pˈantɪkɛ̃ː/ <panticem>
-	>Gallurese: */pˈantiʧe/ - /pˈanʦa/ <panza> [-0.5]
+	>Gallurese: */pˈantiʧi/ - /pˈanʦa/ <panza> [-0.5]
 pˈantɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈantɪkɛ̃ː > pˈantɪkɛ̃	Loss of vowel length distinctions
@@ -1945,7 +1644,9 @@ pˈantɪkʲɛ > pˈantɪʧɛ	Assibilation of voiceless palatalized stops: /tʲ, 
 STAGE 4: CORSICAN
 pˈantɪʧɛ > pˈantiʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 pˈantiʧɛ > pˈantiʧe	Unstressed /ɛ, ɔ/ > /e, o/
-pˈantiʧe		Final form
+STAGE 5: SOUTHERN CORSICAN
+pˈantiʧe > pˈantiʧi	Final /e/ reduced to /i/
+pˈantiʧi		Final form
 
 <Latin "WORD": /parˈabɔɫãː/ <parabolam>
 	>Gallurese: */parˈabola/ - /parˈawla/ <paràula> [-0.22]
@@ -1968,7 +1669,7 @@ pˈau̯kʊ > pˈau̯ku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 pˈau̯ku		Final form
 
 <Latin "POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
-	>Gallurese: */pˈau̯pre/ - /pˈɔaru/ <pòaru> [-0.62]
+	>Gallurese: */pˈau̯pri/ - /pˈɔaru/ <pòaru> [-0.62]
 pˈau̯pɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
@@ -1977,7 +1678,9 @@ STAGE 2: ITALO-DALMATIAN
 pˈau̯pɛrɛ > pˈau̯prɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
 STAGE 3: CORSICAN
 pˈau̯prɛ > pˈau̯pre	Unstressed /ɛ, ɔ/ > /e, o/
-pˈau̯pre		Final form
+STAGE 4: SOUTHERN CORSICAN
+pˈau̯pre > pˈau̯pri	Final /e/ reduced to /i/
+pˈau̯pri		Final form
 
 <Latin "SHEEP": /pˈɛkɔra/ <pecora>
 	>Gallurese: */pˈɛkora/ - /pˈekura/ <pecura> [-0.29]
@@ -1986,29 +1689,20 @@ STAGE 1: CORSICAN
 pˈɛkɔra > pˈɛkora	Unstressed /ɛ, ɔ/ > /e, o/
 pˈɛkora		Final form
 
-<Latin "BREAST": /pˈɛktʊ̃ː/ <pectum>
-	>Gallurese: */pˈɛttu/ - /pˈettu/ <pettu> [-0.17]
-pˈɛktʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈɛktʊ̃ː > pˈɛktʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-pˈɛktʊ > pˈɛttʊ	Consonant clusters become geminates
-STAGE 3: CORSICAN
-pˈɛttʊ > pˈɛttu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-pˈɛttu		Final form
-
 <Latin "FOOT": /pˈɛdɛ̃ː/ <pedem>
-	>Gallurese: */pˈɛde/ - /pˈedi/ <pede> [-0.4]
+	>Gallurese: */pˈɛdi/ - /pˈedi/ <pede> [-0.2]
 pˈɛdɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛdɛ̃ː > pˈɛdɛ̃	Loss of vowel length distinctions
 pˈɛdɛ̃ > pˈɛdɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 pˈɛdɛ > pˈɛde	Unstressed /ɛ, ɔ/ > /e, o/
-pˈɛde		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈɛde > pˈɛdi	Final /e/ reduced to /i/
+pˈɛdi		Final form
 
 <Latin "LOUSE": /peːdˈukʊɫʊ̃ː/ <pēduculum>
-	>Gallurese: */pedˈukkju/ - /pidˈɔccu/ <pidocchju> [-0.56]
+	>Gallurese: */pidˈuccu/ - /pidˈɔccu/ <pidocchju> [-0.12]
 peːdˈukʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 peːdˈukʊɫʊ̃ː > pedˈukʊɫʊ̃ː	Loss of vowel length distinctions
@@ -2020,12 +1714,14 @@ pedˈuklʊ > pedˈukʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
 STAGE 3: ITALO-ROMANCE
 pedˈukʎʊ > pedˈukjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 pedˈukjʊ > pedˈukkjʊ	Invervocalic plosives geminated before glides
+pedˈukkjʊ > pidˈukkjʊ	Pretonic /e/ > /i/
 STAGE 4: CORSICAN
-pedˈukkjʊ > pedˈukkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-pedˈukkju		Final form
+pidˈukkjʊ > pidˈukkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+pidˈukkju > pidˈuccu	/kj/ > /c/
+pidˈuccu		Final form
 
 <Latin "SKIN": /pˈɛlʲlʲɛ̃ː/ <pellem>
-	>Gallurese: */pˈɛlle/ - /pˈeɖɖi/ <peddi> [-0.67]
+	>Gallurese: */pˈɛɖɖi/ - /pˈeɖɖi/ <peddi> [-0.17]
 pˈɛlʲlʲɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛlʲlʲɛ̃ː > pˈɛlʲlʲɛ̃	Loss of vowel length distinctions
@@ -2033,17 +1729,22 @@ pˈɛlʲlʲɛ̃ > pˈɛllɛ̃	Neutralization of /ɫ, lʲ/ > /l/
 pˈɛllɛ̃ > pˈɛllɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 pˈɛllɛ > pˈɛlle	Unstressed /ɛ, ɔ/ > /e, o/
-pˈɛlle		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈɛlle > pˈɛɖɖe	Geminate /ll, ʎʎ/ > /ɖɖ/
+pˈɛɖɖe > pˈɛɖɖi	Final /e/ reduced to /i/
+pˈɛɖɖi		Final form
 
 <Latin "PEACH": /pˈɛrsɪkãː/ <persicam>
-	>Gallurese: */pˈɛrsika/ - /pˈɛlsika~prˈɛska/ <pèlsica~presca> [-0.12]
+	>Gallurese: */pˈɛssika/ - /pˈɛlsika~prˈɛska/ <pèlsica~presca> [-0.12]
 pˈɛrsɪkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛrsɪkãː > pˈɛrsɪkã	Loss of vowel length distinctions
 pˈɛrsɪkã > pˈɛrsɪka	Loss of vowel nasalization
 STAGE 2: CORSICAN
 pˈɛrsɪka > pˈɛrsika	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-pˈɛrsika		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈɛrsika > pˈɛssika	/rs/ > /ss/
+pˈɛssika		Final form
 
 <Latin "STONE": /pˈɛtrãː/ <petram>
 	>Gallurese: */pˈɛtra/ - /pˈetra/ <petra> [-0.17]
@@ -2054,7 +1755,7 @@ pˈɛtrã > pˈɛtra	Loss of vowel nasalization
 pˈɛtra		Final form
 
 <Latin "FISH": /pˈɪskɛ̃ː/ <piscem>
-	>Gallurese: */pˈiʃe/ - /pˈɛʃʃu/ <pèsciu> [-0.5]
+	>Gallurese: */pˈiʃʃi/ - /pˈɛʃʃu/ <pèsciu> [-0.33]
 pˈɪskɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɪskɛ̃ː > pˈɪskɛ̃	Loss of vowel length distinctions
@@ -2068,11 +1769,12 @@ pˈɪʃɛ > pˈɪʃʃɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 5: CORSICAN
 pˈɪʃʃɛ > pˈiʃʃɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 pˈiʃʃɛ > pˈiʃʃe	Unstressed /ɛ, ɔ/ > /e, o/
-pˈiʃʃe > pˈiʃe	Palatal consonants de-geminate
-pˈiʃe		Final form
+STAGE 6: SOUTHERN CORSICAN
+pˈiʃʃe > pˈiʃʃi	Final /e/ reduced to /i/
+pˈiʃʃi		Final form
 
 <Latin "WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
-	>Gallurese: */pjˈaɲɟere/ - /piɲɲˈi/ <pignì> [-0.78]
+	>Gallurese: */pjˈaɲɟeri/ - /piɲɲˈi/ <pignì> [-0.67]
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -2086,7 +1788,9 @@ STAGE 4: ITALO-ROMANCE
 pʎˈaɲɟɛrɛ > pjˈaɲɟɛrɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 STAGE 5: CORSICAN
 pjˈaɲɟɛrɛ > pjˈaɲɟere	Unstressed /ɛ, ɔ/ > /e, o/
-pjˈaɲɟere		Final form
+STAGE 6: SOUTHERN CORSICAN
+pjˈaɲɟere > pjˈaɲɟeri	Final /e/ reduced to /i/
+pjˈaɲɟeri		Final form
 
 <Latin "FULL": /pɫˈeːnʊ̃ː/ <plēnum>
 	>Gallurese: */pjˈenu/ - /pjˈɛnu/ <pienu> [-0.17]
@@ -2116,54 +1820,53 @@ STAGE 3: CORSICAN
 pˈɔɟʊ > pˈɔɟu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 pˈɔɟu		Final form
 
-<Latin "PAIN": /pˈoe̯nãː/ <poenam>
-	>Gallurese: */pˈena/ - /pˈɛna/ <pena> [-0.2]
-pˈoe̯nãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈoe̯nãː > pˈeːnãː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-pˈeːnãː > pˈenã	Loss of vowel length distinctions
-pˈenã > pˈena	Loss of vowel nasalization
-pˈena		Final form
-
 <Latin "PUT": /pˈoːnɛrɛ/ <pōnere>
-	>Gallurese: */pˈonere/ - /punˈi/ <punì> [-0.71]
+	>Gallurese: */pˈoneri/ - /punˈi/ <punì> [-0.57]
 pˈoːnɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈoːnɛrɛ > pˈonɛrɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 pˈonɛrɛ > pˈonere	Unstressed /ɛ, ɔ/ > /e, o/
-pˈonere		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈonere > pˈoneri	Final /e/ reduced to /i/
+pˈoneri		Final form
 
 <Latin "BRIDGE": /pˈɔntɛ̃ː/ <pontem>
-	>Gallurese: */pˈɔnte/ - /pˈonti/ <ponti> [-0.33]
+	>Gallurese: */pˈɔnti/ - /pˈonti/ <ponti> [-0.17]
 pˈɔntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɔntɛ̃ː > pˈɔntɛ̃	Loss of vowel length distinctions
 pˈɔntɛ̃ > pˈɔntɛ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 pˈɔntɛ > pˈɔnte	Unstressed /ɛ, ɔ/ > /e, o/
-pˈɔnte		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈɔnte > pˈɔnti	Final /e/ reduced to /i/
+pˈɔnti		Final form
 
 <Latin "PIG": /pˈɔrkʊ̃ː/ <porcum>
-	>Gallurese: */pˈɔrku/ - /pˈɔlʧu/ <pòlciu> [-0.33]
+	>Gallurese: */pˈɔlku/ - /pˈɔlʧu/ <pòlciu> [-0.17]
 pˈɔrkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɔrkʊ̃ː > pˈɔrkʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 pˈɔrkʊ > pˈɔrku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-pˈɔrku		Final form
+STAGE 3: SOUTHERN CORSICAN
+pˈɔrku > pˈɔlku	Post-vocalic /r/ > /l/
+pˈɔlku		Final form
 
 <Latin "CAN": /poːtˈeːrɛ/ <pōtēre>
-	>Gallurese: */potˈere/ - /pudˈe/ <pudé> [-0.57]
+	>Gallurese: */potˈeri/ - /pudˈe/ <pudé> [-0.57]
 poːtˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 poːtˈeːrɛ > potˈerɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 potˈerɛ > potˈere	Unstressed /ɛ, ɔ/ > /e, o/
-potˈere		Final form
+STAGE 3: SOUTHERN CORSICAN
+potˈere > potˈeri	Final /e/ reduced to /i/
+potˈeri		Final form
 
 <Latin "PRICE": /prˈɛtiʊ̃ː/ <pretium>
-	>Gallurese: */prˈɛʦʦu/ - /prˈeʒu/ <présgiu> [-0.43]
+	>Gallurese: */prˈɛʦʦu/ - /prˈɛʒu/ <présgiu> [-0.29]
 prˈɛtiʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 prˈɛtiʊ̃ː > prˈɛtjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -2176,18 +1879,6 @@ prˈɛʦʊ > prˈɛʦʦʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 4: CORSICAN
 prˈɛʦʦʊ > prˈɛʦʦu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 prˈɛʦʦu		Final form
-
-<Latin "FIST": /pˈʊŋnʊ̃ː/ <pugnum>
-	>Gallurese: */pˈuɲu/ - /pˈuɲɲu/ <pugnu> [-0.17]
-pˈʊŋnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-pˈʊŋnʊ̃ː > pˈʊŋnʊ	Loss of vowel nasalization
-STAGE 2: ITALO-DALMATIAN
-pˈʊŋnʊ > pˈʊɲɲʊ	Consonant clusters become geminates
-STAGE 3: CORSICAN
-pˈʊɲɲʊ > pˈuɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-pˈuɲɲu > pˈuɲu	Palatal consonants de-geminate
-pˈuɲu		Final form
 
 <Latin "FOUR": /kʷˈattuɔr/ <quattuor>
 	>Gallurese: */kwˈattro/ - /kˈattru/ <cattru> [-0.25]
@@ -2212,7 +1903,7 @@ kʷˈi > kˈi	/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels
 kˈi		Final form
 
 <Latin "FIFTY": /kʷiːŋkʷaːɡˈɪntaː/ <quīnquāgintā>
-	>Gallurese: */ʧiŋkwaʣˈinta/ - /ʧiŋkˈanta/ <cincanta> [-0.33]
+	>Gallurese: */ʧiŋkwaʣʣˈinta/ - /ʧiŋkˈanta/ <cincanta> [-0.38]
 kʷiːŋkʷaːɡˈɪntaː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷiːŋkʷaːɡˈɪntaː > kʷiŋkʷaɡˈɪnta	Loss of vowel length distinctions
@@ -2230,11 +1921,10 @@ STAGE 4: ITALO-ROMANCE
 ʧiŋkwaʣˈɪnta > ʧiŋkwaʣʣˈɪnta	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 5: CORSICAN
 ʧiŋkwaʣʣˈɪnta > ʧiŋkwaʣʣˈinta	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ʧiŋkwaʣʣˈinta > ʧiŋkwaʣˈinta	Palatal consonants de-geminate
-ʧiŋkwaʣˈinta		Final form
+ʧiŋkwaʣʣˈinta		Final form
 
 <Latin "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
-	>Gallurese: */ʧˈiŋkwe/ - /ʧˈiŋku/ <cincu> [-0.29]
+	>Gallurese: */ʧˈiŋkwi/ - /ʧˈiŋku/ <cincu> [-0.29]
 kʷˈiːŋkʷɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈiːŋkʷɛ > kʷˈiŋkʷɛ	Loss of vowel length distinctions
@@ -2248,10 +1938,12 @@ kʲˈiːŋkwɛ > kʲˈiŋkwɛ	Loss of vowel length
 kʲˈiŋkwɛ > ʧˈiŋkwɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 ʧˈiŋkwɛ > ʧˈiŋkwe	Unstressed /ɛ, ɔ/ > /e, o/
-ʧˈiŋkwe		Final form
+STAGE 5: SOUTHERN CORSICAN
+ʧˈiŋkwe > ʧˈiŋkwi	Final /e/ reduced to /i/
+ʧˈiŋkwi		Final form
 
 <Latin "ROOT": /raːdˈiːkɛ̃ː/ <rādīcem>
-	>Gallurese: */radˈiʧe/ - /radˈiʧa/ <radìcia> [-0.14]
+	>Gallurese: */radˈiʧi/ - /radˈiʧa/ <radìcia> [-0.14]
 raːdˈiːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 raːdˈiːkɛ̃ː > radˈikɛ̃	Loss of vowel length distinctions
@@ -2262,10 +1954,12 @@ STAGE 3: ITALO-DALMATIAN
 radˈikʲɛ > radˈiʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 radˈiʧɛ > radˈiʧe	Unstressed /ɛ, ɔ/ > /e, o/
-radˈiʧe		Final form
+STAGE 5: SOUTHERN CORSICAN
+radˈiʧe > radˈiʧi	Final /e/ reduced to /i/
+radˈiʧi		Final form
 
 <Latin "REASON": /ratiˈoːnɛ̃ː/ <ratiōnem>
-	>Gallurese: */raʦʦˈone/ - /raʒˈoni/ <rasgioni> [-0.38]
+	>Gallurese: */raʦʦˈoni/ - /raʒˈoni/ <rasgioni> [-0.25]
 ratiˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ratiˈoːnɛ̃ː > ratiˈonɛ̃	Loss of vowel length distinctions
@@ -2278,20 +1972,24 @@ STAGE 3: ITALO-ROMANCE
 raʦˈonɛ > raʦʦˈonɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 4: CORSICAN
 raʦʦˈonɛ > raʦʦˈone	Unstressed /ɛ, ɔ/ > /e, o/
-raʦʦˈone		Final form
+STAGE 5: SOUTHERN CORSICAN
+raʦʦˈone > raʦʦˈoni	Final /e/ reduced to /i/
+raʦʦˈoni		Final form
 
-<Latin "KING": /rˈeːɡɛ̃ː/ <rēgem>
-	>Gallurese: */rˈe/ - /rˈɛ/ <re> [-0.33]
-rˈeːɡɛ̃ː		Etymon
+<Latin "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
+	>Gallurese: */riʤˈina/ - /reʤˈina/ <regina> [-0.14]
+reːɡˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-rˈeːɡɛ̃ː > rˈeɡɛ̃	Loss of vowel length distinctions
-rˈeɡɛ̃ > rˈeɡɛ	Loss of vowel nasalization
+reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
+reɡˈinã > reɡˈina	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
-rˈeɡɛ > rˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-rˈeɡʲɛ > rˈejɛ	Palatalization: /gj~ɡʲ/ > /j/
+reɡˈina > reɡʲˈina	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+reɡʲˈina > rejˈina	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
-rˈejɛ > rˈe	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
-rˈe		Final form
+rejˈina > reʤˈina	Fortition: /j/ > /ʤ/ before stressed /i/
+STAGE 4: ITALO-ROMANCE
+reʤˈina > riʤˈina	Pretonic /e/ > /i/
+riʤˈina		Final form
 
 <Latin "RIVER": /rˈiːwʊ̃ː/ <rīvum>
 	>Gallurese: */rˈivu/ - /rˈiu/ <riu> [-0.2]
@@ -2328,30 +2026,8 @@ STAGE 3: CORSICAN
 rˈʊbbjʊ > rˈubbju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 rˈubbju		Final form
 
-<Latin "SALT": /sˈaɫɛ̃ː/ <salem>
-	>Gallurese: */sˈale/ - /sˈali/ <sali> [-0.2]
-sˈaɫɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈaɫɛ̃ː > sˈaɫɛ̃	Loss of vowel length distinctions
-sˈaɫɛ̃ > sˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-sˈalɛ̃ > sˈalɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-sˈalɛ > sˈale	Unstressed /ɛ, ɔ/ > /e, o/
-sˈale		Final form
-
-<Latin "HEALTH": /saɫˈuːtɛ̃ː/ <salūtem>
-	>Gallurese: */salˈute/ - /salˈuti/ <saluti> [-0.14]
-saɫˈuːtɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-saɫˈuːtɛ̃ː > saɫˈutɛ̃	Loss of vowel length distinctions
-saɫˈutɛ̃ > salˈutɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-salˈutɛ̃ > salˈutɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-salˈutɛ > salˈute	Unstressed /ɛ, ɔ/ > /e, o/
-salˈute		Final form
-
 <Latin "BLOOD": /sˈaŋɡʷɛ̃ː/ <sanguem>
-	>Gallurese: */sˈaŋɡwe/ - /sˈaŋɡu/ <sangu> [-0.29]
+	>Gallurese: */sˈaŋɡwi/ - /sˈaŋɡu/ <sangu> [-0.29]
 sˈaŋɡʷɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaŋɡʷɛ̃ː > sˈaŋɡʷɛ̃	Loss of vowel length distinctions
@@ -2363,14 +2039,18 @@ sˈaŋɡwɛ > sˈaːŋɡwɛ	/ŋk, ŋɡ/ lengthens preceding vowel
 sˈaːŋɡwɛ > sˈaŋɡwɛ	Loss of vowel length
 STAGE 4: CORSICAN
 sˈaŋɡwɛ > sˈaŋɡwe	Unstressed /ɛ, ɔ/ > /e, o/
-sˈaŋɡwe		Final form
+STAGE 5: SOUTHERN CORSICAN
+sˈaŋɡwe > sˈaŋɡwi	Final /e/ reduced to /i/
+sˈaŋɡwi		Final form
 
 <Latin "KNOW": /sˈapɛrɛ/ <sapere>
-	>Gallurese: */sˈapere/ - /sapˈe/ <sapé> [-0.43]
+	>Gallurese: */sˈaperi/ - /sapˈe/ <sapé> [-0.57]
 sˈapɛrɛ		Etymon
 STAGE 1: CORSICAN
 sˈapɛrɛ > sˈapere	Unstressed /ɛ, ɔ/ > /e, o/
-sˈapere		Final form
+STAGE 2: SOUTHERN CORSICAN
+sˈapere > sˈaperi	Final /e/ reduced to /i/
+sˈaperi		Final form
 
 <Latin "WISE": /sˈapɪdʊ̃ː/ <sapidum>
 	>Gallurese: */sˈavju/ - /sˈaju/ <sàiu> [-0.17]
@@ -2385,33 +2065,41 @@ sˈavjʊ > sˈavju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 sˈavju		Final form
 
 <Latin "WRITE": /skrˈiːbɛrɛ/ <scrībere>
-	>Gallurese: */skrˈibere/ - /skriˈi/ <scriì> [-0.56]
+	>Gallurese: */skrˈiberi/ - /skriˈi/ <scriì> [-0.44]
 skrˈiːbɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 skrˈibɛrɛ > skrˈibere	Unstressed /ɛ, ɔ/ > /e, o/
-skrˈibere		Final form
+STAGE 3: SOUTHERN CORSICAN
+skrˈibere > skrˈiberi	Final /e/ reduced to /i/
+skrˈiberi		Final form
 
 <Latin "SAFE": /seːkˈuːrʊ̃ː/ <sēcūrum>
-	>Gallurese: */sekˈuru/ - /siɡˈuru/ <siguru> [-0.29]
+	>Gallurese: */sikˈuru/ - /siɡˈuru/ <siguru> [-0.14]
 seːkˈuːrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 seːkˈuːrʊ̃ː > sekˈurʊ̃ː	Loss of vowel length distinctions
 sekˈurʊ̃ː > sekˈurʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-sekˈurʊ > sekˈuru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-sekˈuru		Final form
+STAGE 2: ITALO-ROMANCE
+sekˈurʊ > sikˈurʊ	Pretonic /e/ > /i/
+STAGE 3: CORSICAN
+sikˈurʊ > sikˈuru	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+sikˈuru		Final form
 
 <Latin "SEED": /seːmˈɛntɛ̃ː/ <sementem>
-	>Gallurese: */semˈɛnte/ - /simˈɛnta/ <simenta> [-0.25]
+	>Gallurese: */simˈɛnti/ - /simˈɛnta/ <simenta> [-0.12]
 seːmˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 seːmˈɛntɛ̃ː > semˈɛntɛ̃	Loss of vowel length distinctions
 semˈɛntɛ̃ > semˈɛntɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-semˈɛntɛ > semˈɛnte	Unstressed /ɛ, ɔ/ > /e, o/
-semˈɛnte		Final form
+STAGE 2: ITALO-ROMANCE
+semˈɛntɛ > simˈɛntɛ	Pretonic /e/ > /i/
+STAGE 3: CORSICAN
+simˈɛntɛ > simˈɛnte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SOUTHERN CORSICAN
+simˈɛnte > simˈɛnti	Final /e/ reduced to /i/
+simˈɛnti		Final form
 
 <Latin "SEED": /sɛmˈɛntia/ <sementia>
 	>Gallurese: */semˈɛnʦa/ - /simˈɛnʦa/ <simenza> [-0.12]
@@ -2426,7 +2114,7 @@ sɛmˈɛnʦa > semˈɛnʦa	Unstressed /ɛ, ɔ/ > /e, o/
 semˈɛnʦa		Final form
 
 <Latin "SEVEN": /sˈɛptɛ̃/ <septem>
-	>Gallurese: */sˈɛtte/ - /sˈetti/ <setti> [-0.33]
+	>Gallurese: */sˈɛtti/ - /sˈetti/ <setti> [-0.17]
 sˈɛptɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈɛptɛ̃ > sˈɛptɛ	Loss of vowel nasalization
@@ -2434,39 +2122,14 @@ STAGE 2: ITALO-DALMATIAN
 sˈɛptɛ > sˈɛttɛ	Consonant clusters become geminates
 STAGE 3: CORSICAN
 sˈɛttɛ > sˈɛtte	Unstressed /ɛ, ɔ/ > /e, o/
-sˈɛtte		Final form
-
-<Latin "EVENING": /sˈeːrãː/ <sēram>
-	>Gallurese: */sˈera/ - /sˈɛra/ <sera> [-0.2]
-sˈeːrãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈeːrãː > sˈerã	Loss of vowel length distinctions
-sˈerã > sˈera	Loss of vowel nasalization
-sˈera		Final form
-
-<Latin "SILK": /sˈeːtãː/ <sētam>
-	>Gallurese: */sˈeta/ - /sˈɛta/ <seta> [-0.2]
-sˈeːtãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈeːtãː > sˈetã	Loss of vowel length distinctions
-sˈetã > sˈeta	Loss of vowel nasalization
-sˈeta		Final form
+STAGE 4: SOUTHERN CORSICAN
+sˈɛtte > sˈɛtti	Final /e/ reduced to /i/
+sˈɛtti		Final form
 
 <Latin "SIX": /sˈɛks/ <sex>
 	>Gallurese: */sˈɛks/ - /sˈej/ <sei> [-0.6]
 sˈɛks		Etymon
 sˈɛks		Final form
-
-<Latin "SUN": /sˈoːɫɛ̃ː/ <sōlem>
-	>Gallurese: */sˈole/ - /sˈoli/ <soli> [-0.2]
-sˈoːɫɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-sˈoːɫɛ̃ː > sˈoɫɛ̃	Loss of vowel length distinctions
-sˈoɫɛ̃ > sˈolɛ̃	Neutralization of /ɫ, lʲ/ > /l/
-sˈolɛ̃ > sˈolɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-sˈolɛ > sˈole	Unstressed /ɛ, ɔ/ > /e, o/
-sˈole		Final form
 
 <Latin "SWORD": /spˈatʰãː/ <spatham>
 	>Gallurese: */spˈata/ - /spˈada/ <spada> [-0.17]
@@ -2477,24 +2140,17 @@ spˈatãː > spˈatã	Loss of vowel length distinctions
 spˈatã > spˈata	Loss of vowel nasalization
 spˈata		Final form
 
-<Latin "STAR": /stˈeːlʲlʲãː/ <stēllam>
-	>Gallurese: */stˈella/ - /stˈeɖɖa/ <stedda> [-0.29]
-stˈeːlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-stˈeːlʲlʲãː > stˈelʲlʲã	Loss of vowel length distinctions
-stˈelʲlʲã > stˈellã	Neutralization of /ɫ, lʲ/ > /l/
-stˈellã > stˈella	Loss of vowel nasalization
-stˈella		Final form
-
 <Latin "ABOVE": /sˈʊpɛr/ <super>
-	>Gallurese: */sˈupre/ - /sˈupra/ <supra> [-0.17]
+	>Gallurese: */sˈupri/ - /sˈupra/ <supra> [-0.17]
 sˈʊpɛr		Etymon
 STAGE 1: CONTINENTAL ROMANCE
 sˈʊpɛr > sˈʊprɛ	Metathesis of final /Er, Or/ > /rE, rO/
 STAGE 2: CORSICAN
 sˈʊprɛ > sˈuprɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 sˈuprɛ > sˈupre	Unstressed /ɛ, ɔ/ > /e, o/
-sˈupre		Final form
+STAGE 3: SOUTHERN CORSICAN
+sˈupre > sˈupri	Final /e/ reduced to /i/
+sˈupri		Final form
 
 <Latin "BULL": /tˈau̯rʊ̃ː/ <taurum>
 	>Gallurese: */tˈau̯ru/ - /trˈau/ <trau> [-0.57]
@@ -2514,21 +2170,23 @@ tˈɛrrã > tˈɛrra	Loss of vowel nasalization
 tˈɛrra		Final form
 
 <Latin "THREE": /trˈeːs/ <trēs>
-	>Gallurese: */trˈes/ - /trˈɛ/ <tre> [-0.4]
+	>Gallurese: */trˈes/ - /trˈe/ <tre> [-0.2]
 trˈeːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
 trˈes		Final form
 
 <Latin "COUGH": /tʊssˈiːrɛ/ <tussīre>
-	>Gallurese: */tussˈire/ - /tusˈi/ <tussì> [-0.38]
+	>Gallurese: */tussˈiri/ - /tusˈi/ <tussì> [-0.38]
 tʊssˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
 STAGE 2: CORSICAN
 tʊssˈirɛ > tussˈirɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 tussˈirɛ > tussˈire	Unstressed /ɛ, ɔ/ > /e, o/
-tussˈire		Final form
+STAGE 3: SOUTHERN CORSICAN
+tussˈire > tussˈiri	Final /e/ reduced to /i/
+tussˈiri		Final form
 
 <Latin "NAVEL": /ʊmbɪlʲˈiːkʊ̃ː/ <umbilīcum>
 	>Gallurese: */umbilˈiku/ - /bˈiɖɖiku/ <biddicu> [-0.56]
@@ -2540,15 +2198,6 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: CORSICAN
 ʊmbɪlˈikʊ > umbilˈiku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 umbilˈiku		Final form
-
-<Latin "BEAR": /ˈʊrsʊ̃ː/ <ursum>
-	>Gallurese: */ˈursu/ - /ˈussu/ <ussu> [-0.2]
-ˈʊrsʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-ˈʊrsʊ > ˈursu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-ˈursu		Final form
 
 <Latin "COW": /wˈakkãː/ <vaccam>
 	>Gallurese: */vˈakka/ - /ˈussu/ <ussu> [-0.83]
@@ -2562,7 +2211,7 @@ STAGE 2: ITALO-WESTERN ROMANCE
 vˈakka		Final form
 
 <Latin "COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>Gallurese: */venˈire/ - /vinˈe/ <viné> [-0.43]
+	>Gallurese: */venˈiri/ - /vinˈe/ <viné> [-0.57]
 wɛnˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
@@ -2571,23 +2220,12 @@ STAGE 2: ITALO-WESTERN ROMANCE
 βɛnˈirɛ > vɛnˈirɛ	/β/ > /v/
 STAGE 3: CORSICAN
 vɛnˈirɛ > venˈire	Unstressed /ɛ, ɔ/ > /e, o/
-venˈire		Final form
-
-<Latin "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>Gallurese: */vˈɛntre/ - /vˈɛntri/ <ventri> [-0.14]
-wˈɛntrɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
-βˈɛntrɛ̃ː > βˈɛntrɛ̃	Loss of vowel length distinctions
-βˈɛntrɛ̃ > βˈɛntrɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɛntrɛ > vˈɛntrɛ	/β/ > /v/
-STAGE 3: CORSICAN
-vˈɛntrɛ > vˈɛntre	Unstressed /ɛ, ɔ/ > /e, o/
-vˈɛntre		Final form
+STAGE 4: SOUTHERN CORSICAN
+venˈire > venˈiri	Final /e/ reduced to /i/
+venˈiri		Final form
 
 <Latin "WORM": /wˈɛrmɛ̃ː/ <vermem>
-	>Gallurese: */vˈɛrme/ - /vˈɛrmu/ <vermu> [-0.17]
+	>Gallurese: */vˈɛlmi/ - /vˈɛrmu/ <vermu> [-0.33]
 wˈɛrmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2597,30 +2235,13 @@ STAGE 2: ITALO-WESTERN ROMANCE
 βˈɛrmɛ > vˈɛrmɛ	/β/ > /v/
 STAGE 3: CORSICAN
 vˈɛrmɛ > vˈɛrme	Unstressed /ɛ, ɔ/ > /e, o/
-vˈɛrme		Final form
-
-<Latin "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
-	>Gallurese: */vˈɛkkju/ - /vˈeccu/ <vecchju> [-0.57]
-wˈɛtʊɫʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
-βˈɛtʊɫʊ̃ː > βˈɛtʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βˈɛtʊlʊ̃ː > βˈɛtlʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
-βˈɛtlʊ̃ː > βˈɛklʊ̃ː	/tl/ > /kl/
-βˈɛklʊ̃ː > βˈɛklʊ	Loss of vowel nasalization
-STAGE 2: CONTINENTAL ROMANCE
-βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
-STAGE 3: ITALO-WESTERN ROMANCE
-βˈɛkʎʊ > vˈɛkʎʊ	/β/ > /v/
-STAGE 4: ITALO-ROMANCE
-vˈɛkʎʊ > vˈɛkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-vˈɛkjʊ > vˈɛkkjʊ	Invervocalic plosives geminated before glides
-STAGE 5: CORSICAN
-vˈɛkkjʊ > vˈɛkkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-vˈɛkkju		Final form
+STAGE 4: SOUTHERN CORSICAN
+vˈɛrme > vˈɛrmi	Final /e/ reduced to /i/
+vˈɛrmi > vˈɛlmi	Post-vocalic /r/ > /l/
+vˈɛlmi		Final form
 
 <Latin "SEE": /wɪdˈeːrɛ/ <vidēre>
-	>Gallurese: */vidˈere/ - /vidˈe/ <vidé> [-0.29]
+	>Gallurese: */vidˈeri/ - /vidˈe/ <vidé> [-0.29]
 wɪdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
@@ -2630,7 +2251,9 @@ STAGE 2: ITALO-WESTERN ROMANCE
 STAGE 3: CORSICAN
 vɪdˈerɛ > vidˈerɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 vidˈerɛ > vidˈere	Unstressed /ɛ, ɔ/ > /e, o/
-vidˈere		Final form
+STAGE 4: SOUTHERN CORSICAN
+vidˈere > vidˈeri	Final /e/ reduced to /i/
+vidˈeri		Final form
 
 <Latin "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
 	>Gallurese: */vˈenti/ - /vˈinti/ <vinti> [-0.17]
@@ -2646,50 +2269,8 @@ STAGE 3: ITALO-DALMATIAN
 vijˈɪnti > vˈenti	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
 vˈenti		Final form
 
-<Latin "TOWN": /wˈiːlʲlʲãː/ <vīllam>
-	>Gallurese: */vˈilla/ - /vˈiɖɖa/ <vidda> [-0.33]
-wˈiːlʲlʲãː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈiːlʲlʲãː > βˈiːlʲlʲãː	Pre-vocalic /w/ > /β/
-βˈiːlʲlʲãː > βˈilʲlʲã	Loss of vowel length distinctions
-βˈilʲlʲã > βˈillã	Neutralization of /ɫ, lʲ/ > /l/
-βˈillã > βˈilla	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈilla > vˈilla	/β/ > /v/
-vˈilla		Final form
-
-<Latin "VILLAIN": /wiːlʲlʲˈaːnʊ̃ː/ <vīllānum>
-	>Gallurese: */villˈanu/ - /viɖɖˈanu/ <viddanu> [-0.25]
-wiːlʲlʲˈaːnʊ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wiːlʲlʲˈaːnʊ̃ː > βiːlʲlʲˈaːnʊ̃ː	Pre-vocalic /w/ > /β/
-βiːlʲlʲˈaːnʊ̃ː > βilʲlʲˈanʊ̃ː	Loss of vowel length distinctions
-βilʲlʲˈanʊ̃ː > βillˈanʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
-βillˈanʊ̃ː > βillˈanʊ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βillˈanʊ > villˈanʊ	/β/ > /v/
-STAGE 3: CORSICAN
-villˈanʊ > villˈanu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-villˈanu		Final form
-
-<Latin "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
-	>Gallurese: */vˈerde/ - /vˈeldi/ <veldi> [-0.33]
-wˈɪrɪdɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
-βˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃	Loss of vowel length distinctions
-βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
-STAGE 2: ITALO-WESTERN ROMANCE
-βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ > /v/
-STAGE 3: ITALO-DALMATIAN
-vˈɪrɪdɛ > vˈɪrdɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
-STAGE 4: CORSICAN
-vˈɪrdɛ > vˈerdɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-vˈerdɛ > vˈerde	Unstressed /ɛ, ɔ/ > /e, o/
-vˈerde		Final form
-
 <Latin "CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
-	>Gallurese: */vitˈɛllu/ - /vˈiɟɟu/ <vigghju> [-0.62]
+	>Gallurese: */vitˈɛɖɖu/ - /vˈiɟɟu/ <vigghju> [-0.62]
 wɪtˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ > /β/
@@ -2699,10 +2280,12 @@ STAGE 2: ITALO-WESTERN ROMANCE
 βɪtˈɛllʊ > vɪtˈɛllʊ	/β/ > /v/
 STAGE 3: CORSICAN
 vɪtˈɛllʊ > vitˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
-vitˈɛllu		Final form
+STAGE 4: SOUTHERN CORSICAN
+vitˈɛllu > vitˈɛɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+vitˈɛɖɖu		Final form
 
 <Latin "VOICE": /wˈoːkɛ̃ː/ <vōcem>
-	>Gallurese: */vˈoʧe/ - /bˈoʧi/ <boci> [-0.4]
+	>Gallurese: */vˈoʧi/ - /bˈoʧi/ <boci> [-0.2]
 wˈoːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
@@ -2715,10 +2298,12 @@ STAGE 3: ITALO-DALMATIAN
 vˈokʲɛ > vˈoʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 STAGE 4: CORSICAN
 vˈoʧɛ > vˈoʧe	Unstressed /ɛ, ɔ/ > /e, o/
-vˈoʧe		Final form
+STAGE 5: SOUTHERN CORSICAN
+vˈoʧe > vˈoʧi	Final /e/ reduced to /i/
+vˈoʧi		Final form
 
 <Latin "FLY": /wɔɫˈaːrɛ/ <volāre>
-	>Gallurese: */volˈare/ - /bulˈa/ <bulà> [-0.57]
+	>Gallurese: */volˈari/ - /bulˈa/ <bulà> [-0.57]
 wɔɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɔɫˈaːrɛ > βɔɫˈaːrɛ	Pre-vocalic /w/ > /β/
@@ -2728,10 +2313,12 @@ STAGE 2: ITALO-WESTERN ROMANCE
 βɔlˈarɛ > vɔlˈarɛ	/β/ > /v/
 STAGE 3: CORSICAN
 vɔlˈarɛ > volˈare	Unstressed /ɛ, ɔ/ > /e, o/
-volˈare		Final form
+STAGE 4: SOUTHERN CORSICAN
+volˈare > volˈari	Final /e/ reduced to /i/
+volˈari		Final form
 
 <Latin "YOU (PL)": /wˈoːs/ <vōs>
-	>Gallurese: */vˈos/ - /vˈɔj/ <voi> [-0.5]
+	>Gallurese: */vˈos/ - /vˈoj/ <voi> [-0.25]
 wˈoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːs > βˈoːs	Pre-vocalic /w/ > /β/
@@ -2759,6 +2346,20 @@ STAGE 2: CORSICAN
 kˈɔlpʊ > kˈɔlpu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 kˈɔlpu		Final form
 
+<Latin "STRENGTH": /fˈɔrtiãː/ <*fortiam>
+	>Gallurese: /fˈɔlʦa/ <folza> (6 changes)
+fˈɔrtiãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔrtiãː > fˈɔrtiã	Loss of vowel length distinctions
+fˈɔrtiã > fˈɔrtjã	Diphthongization: /IV, EV/ > /jV/
+fˈɔrtjã > fˈɔrtʲã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+fˈɔrtʲã > fˈɔrtʲa	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+fˈɔrtʲa > fˈɔrʦa	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 3: SOUTHERN CORSICAN
+fˈɔrʦa > fˈɔlʦa	Post-vocalic /r/ > /l/
+fˈɔlʦa		Final form
+
 <Latin "ISLAND": /ˈisʊɫa/ <*isula>
 	>Gallurese: /ˈizula/ <isula> (3 changes)
 ˈisʊɫa		Etymon
@@ -2779,6 +2380,24 @@ STAGE 2: CORSICAN
 tˈʊndʊ > tˈundu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 tˈundu		Final form
 
+<Latin "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
+	>Gallurese: /viʧˈinu/ <vicinu> (9 changes)
+weːkˈiːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
+βeːkˈiːnʊ̃ː > βekˈinʊ̃ː	Loss of vowel length distinctions
+βekˈinʊ̃ː > βekˈinʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βekˈinʊ > vekˈinʊ	/β/ > /v/
+vekˈinʊ > vekʲˈinʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+vekʲˈinʊ > veʧˈinʊ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: ITALO-ROMANCE
+veʧˈinʊ > viʧˈinʊ	Pretonic /e/ > /i/
+STAGE 5: CORSICAN
+viʧˈinʊ > viʧˈinu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+viʧˈinu		Final form
+
 <Latin "NEEDLE": /ˈakʊ̃ː/ <acum>
 	>Gallurese: /ˈaku/ <acu> (3 changes)
 ˈakʊ̃ː		Etymon
@@ -2796,6 +2415,19 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaɫbã > ˈalbã	Neutralization of /ɫ, lʲ/ > /l/
 ˈalbã > ˈalba	Loss of vowel nasalization
 ˈalba		Final form
+
+<Latin "RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
+	>Gallurese: /anˈɛɖɖu/ <aneddu> (6 changes)
+aːnˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
+anˈɛlʲlʲʊ̃ː > anˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+anˈɛllʊ̃ː > anˈɛllʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+anˈɛllʊ > anˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+anˈɛllu > anˈɛɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+anˈɛɖɖu		Final form
 
 <Latin "SOUL": /ˈanɪmãː/ <animam>
 	>Gallurese: /ˈanima/ <ànima> (3 changes)
@@ -2816,6 +2448,19 @@ STAGE 2: CORSICAN
 ˈannʊ > ˈannu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ˈannu		Final form
 
+<Latin "BATH": /bˈaneʊ̃ː/ <baneum>
+	>Gallurese: /bˈaɲɲu/ <bagnu> (6 changes)
+bˈaneʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈaneʊ̃ː > bˈanjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
+bˈanjʊ̃ː > bˈaɲʊ̃ː	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+bˈaɲʊ̃ː > bˈaɲʊ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+bˈaɲʊ > bˈaɲɲʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: CORSICAN
+bˈaɲɲʊ > bˈaɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+bˈaɲɲu		Final form
+
 <Latin "LOW": /bˈassʊ̃ː/ <bassum>
 	>Gallurese: /bˈassu/ <bassu> (3 changes)
 bˈassʊ̃ː		Etymon
@@ -2824,6 +2469,29 @@ bˈassʊ̃ː > bˈassʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 bˈassʊ > bˈassu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 bˈassu		Final form
+
+<Latin "BEAUTIFUL (F)": /bˈɛlʲlʲãː/ <bellam>
+	>Gallurese: /bˈɛɖɖa/ <bedda> (4 changes)
+bˈɛlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɛlʲlʲãː > bˈɛlʲlʲã	Loss of vowel length distinctions
+bˈɛlʲlʲã > bˈɛllã	Neutralization of /ɫ, lʲ/ > /l/
+bˈɛllã > bˈɛlla	Loss of vowel nasalization
+STAGE 2: SOUTHERN CORSICAN
+bˈɛlla > bˈɛɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+bˈɛɖɖa		Final form
+
+<Latin "BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
+	>Gallurese: /bˈɛɖɖu/ <beddu> (5 changes)
+bˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+bˈɛlʲlʲʊ̃ː > bˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+bˈɛllʊ̃ː > bˈɛllʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+bˈɛllʊ > bˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+bˈɛllu > bˈɛɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+bˈɛɖɖu		Final form
 
 <Latin "WHITE": /bɫˈaŋkʊ̃ː/ <blancum>
 	>Gallurese: /bjˈaŋku/ <biancu> (8 changes)
@@ -2841,16 +2509,6 @@ bʎˈaŋkʊ > bjˈaŋkʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 STAGE 5: CORSICAN
 bjˈaŋkʊ > bjˈaŋku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 bjˈaŋku		Final form
-
-<Latin "GOOD (F.PL)": /bˈɔnae̯/ <bonae>
-	>Gallurese: /bˈɔne/ <bone> (3 changes)
-bˈɔnae̯		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-bˈɔnae̯ > bˈɔnɛː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
-bˈɔnɛː > bˈɔnɛ	Loss of vowel length distinctions
-STAGE 2: CORSICAN
-bˈɔnɛ > bˈɔne	Unstressed /ɛ, ɔ/ > /e, o/
-bˈɔne		Final form
 
 <Latin "GOOD (F.SG)": /bˈɔnãː/ <bonam>
 	>Gallurese: /bˈɔna/ <bona> (2 changes)
@@ -2886,6 +2544,34 @@ STAGE 2: CORSICAN
 bˈʊkka > bˈukka	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 bˈukka		Final form
 
+<Latin "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
+	>Gallurese: /kabˈaɖɖu/ <cabaddu> (5 changes)
+kabˈalʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kabˈallʊ̃ː > kabˈallʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kabˈallʊ > kabˈallu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kabˈallu > kabˈaɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+kabˈaɖɖu		Final form
+
+<Latin "SKY": /kˈae̯ɫʊ̃ː/ <caelum>
+	>Gallurese: /ʧˈɛlu/ <celu> (8 changes)
+kˈae̯ɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈae̯ɫʊ̃ː > kˈɛːɫʊ̃ː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+kˈɛːɫʊ̃ː > kˈɛɫʊ̃ː	Loss of vowel length distinctions
+kˈɛɫʊ̃ː > kˈɛlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kˈɛlʊ̃ː > kˈɛlʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈɛlʊ > kʲˈɛlʊ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+kʲˈɛlʊ > ʧˈɛlʊ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+ʧˈɛlʊ > ʧˈɛlu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+ʧˈɛlu		Final form
+
 <Latin "HOT": /kˈaɫdʊ̃ː/ <caldum>
 	>Gallurese: /kˈaldu/ <caldu> (4 changes)
 kˈaɫdʊ̃ː		Etymon
@@ -2896,6 +2582,18 @@ STAGE 2: CORSICAN
 kˈaldʊ > kˈaldu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 kˈaldu		Final form
 
+<Latin "DOG": /kˈanɛ̃ː/ <canem>
+	>Gallurese: /kˈani/ <cani> (4 changes)
+kˈanɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈanɛ̃ː > kˈanɛ̃	Loss of vowel length distinctions
+kˈanɛ̃ > kˈanɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kˈanɛ > kˈane	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+kˈane > kˈani	Final /e/ reduced to /i/
+kˈani		Final form
+
 <Latin "SONG": /kˈantʊ̃ː/ <cantum>
 	>Gallurese: /kˈantu/ <cantu> (3 changes)
 kˈantʊ̃ː		Etymon
@@ -2904,6 +2602,18 @@ kˈantʊ̃ː > kˈantʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 kˈantʊ > kˈantu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 kˈantu		Final form
+
+<Latin "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
+	>Gallurese: /kapˈiɖɖu/ <capiddu> (6 changes)
+kapˈɪlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kapˈɪlʲlʲʊ̃ː > kapˈɪllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kapˈɪllʊ̃ː > kapˈɪllʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kapˈɪllʊ > kapˈillu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kapˈillu > kapˈiɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+kapˈiɖɖu		Final form
 
 <Latin "GOAT": /kˈaprãː/ <capram>
 	>Gallurese: /kˈapra/ <capra> (2 changes)
@@ -2942,6 +2652,26 @@ STAGE 2: ITALO-WESTERN ROMANCE
 kˈasa > kˈaza	/s, sʲ/ > /z, zʲ/ intervocalically
 kˈaza		Final form
 
+<Latin "CASTLE": /kastˈɛlʲlʲʊ̃ː/ <castellum>
+	>Gallurese: /kastˈɛɖɖu/ <casteddu> (5 changes)
+kastˈɛlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kastˈɛlʲlʲʊ̃ː > kastˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kastˈɛllʊ̃ː > kastˈɛllʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kastˈɛllʊ > kastˈɛllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kastˈɛllu > kastˈɛɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+kastˈɛɖɖu		Final form
+
+<Latin "CHAIN": /katˈeːnãː/ <catēnam>
+	>Gallurese: /katˈena/ <catena> (2 changes)
+katˈeːnãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+katˈeːnãː > katˈenã	Loss of vowel length distinctions
+katˈenã > katˈena	Loss of vowel nasalization
+katˈena		Final form
+
 <Latin "HUNDRED": /kˈɛntʊ̃ː/ <centum>
 	>Gallurese: /ʧˈɛntu/ <centu> (5 changes)
 kˈɛntʊ̃ː		Etymon
@@ -2955,6 +2685,61 @@ STAGE 4: CORSICAN
 ʧˈɛntʊ > ʧˈɛntu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ʧˈɛntu		Final form
 
+<Latin "WAX": /kˈeːrãː/ <cēram>
+	>Gallurese: /ʧˈera/ <cera> (4 changes)
+kˈeːrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈeːrãː > kˈerã	Loss of vowel length distinctions
+kˈerã > kˈera	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+kˈera > kʲˈera	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+kʲˈera > ʧˈera	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+ʧˈera		Final form
+
+<Latin "TAIL": /kˈoːdãː/ <cōdam>
+	>Gallurese: /kˈoda/ <coda> (2 changes)
+kˈoːdãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈoːdãː > kˈodã	Loss of vowel length distinctions
+kˈodã > kˈoda	Loss of vowel nasalization
+kˈoda		Final form
+
+<Latin "NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
+	>Gallurese: /kˈɔɖɖu/ <coddu> (5 changes)
+kˈɔlʲlʲʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔlʲlʲʊ̃ː > kˈɔllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+kˈɔllʊ̃ː > kˈɔllʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kˈɔllʊ > kˈɔllu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kˈɔllu > kˈɔɖɖu	Geminate /ll, ʎʎ/ > /ɖɖ/
+kˈɔɖɖu		Final form
+
+<Latin "HEART": /kˈɔrɛ̃ː/ <corem>
+	>Gallurese: /kˈɔri/ <cori> (4 changes)
+kˈɔrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔrɛ̃ː > kˈɔrɛ̃	Loss of vowel length distinctions
+kˈɔrɛ̃ > kˈɔrɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kˈɔrɛ > kˈɔre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+kˈɔre > kˈɔri	Final /e/ reduced to /i/
+kˈɔri		Final form
+
+<Latin "BODY": /kˈɔrpʊ̃ː/ <corpum>
+	>Gallurese: /kˈɔlpu/ <colpu> (4 changes)
+kˈɔrpʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔrpʊ̃ː > kˈɔrpʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kˈɔrpʊ > kˈɔrpu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kˈɔrpu > kˈɔlpu	Post-vocalic /r/ > /l/
+kˈɔlpu		Final form
+
 <Latin "COAST": /kˈɔstãː/ <costam>
 	>Gallurese: /kˈɔsta/ <costa> (2 changes)
 kˈɔstãː		Etymon
@@ -2962,6 +2747,33 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔstãː > kˈɔstã	Loss of vowel length distinctions
 kˈɔstã > kˈɔsta	Loss of vowel nasalization
 kˈɔsta		Final form
+
+<Latin "THIGH": /kˈɔksãː/ <coxam>
+	>Gallurese: /kˈɔʃʃa/ <coscia> (3 changes)
+kˈɔksãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈɔksãː > kˈɔksã	Loss of vowel length distinctions
+kˈɔksã > kˈɔksa	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+kˈɔksa > kˈɔʃʃa	Consonant clusters become geminates
+kˈɔʃʃa		Final form
+
+<Latin "CROSS": /krˈʊkɛ̃ː/ <crucem>
+	>Gallurese: /krˈuʧi/ <cruci> (7 changes)
+krˈʊkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+krˈʊkɛ̃ː > krˈʊkɛ̃	Loss of vowel length distinctions
+krˈʊkɛ̃ > krˈʊkɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+krˈʊkɛ > krˈʊkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+krˈʊkʲɛ > krˈʊʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+krˈʊʧɛ > krˈuʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+krˈuʧɛ > krˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+krˈuʧe > krˈuʧi	Final /e/ reduced to /i/
+krˈuʧi		Final form
 
 <Latin "BUTTOCKS": /kˈuːɫʊ̃ː/ <cūlum>
 	>Gallurese: /kˈulu/ <culu> (5 changes)
@@ -2973,6 +2785,17 @@ kˈulʊ̃ː > kˈulʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 kˈulʊ > kˈulu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 kˈulu		Final form
+
+<Latin "SHORT": /kˈʊrtʊ̃ː/ <curtum>
+	>Gallurese: /kˈultu/ <cultu> (4 changes)
+kˈʊrtʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+kˈʊrtʊ̃ː > kˈʊrtʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+kˈʊrtʊ > kˈurtu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+kˈurtu > kˈultu	Post-vocalic /r/ > /l/
+kˈultu		Final form
 
 <Latin "SUMMIT": /kˈyːmãː/ <cȳmam>
 	>Gallurese: /ʧˈima/ <cima> (5 changes)
@@ -2986,6 +2809,48 @@ kˈima > kʲˈima	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ
 STAGE 3: ITALO-DALMATIAN
 kʲˈima > ʧˈima	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
 ʧˈima		Final form
+
+<Latin "TOOTH": /dˈɛntɛ̃ː/ <dentem>
+	>Gallurese: /dˈɛnti/ <denti> (4 changes)
+dˈɛntɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
+dˈɛntɛ̃ > dˈɛntɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+dˈɛntɛ > dˈɛnte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+dˈɛnte > dˈɛnti	Final /e/ reduced to /i/
+dˈɛnti		Final form
+
+<Latin "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
+	>Gallurese: /dˈulʧi/ <dulci> (8 changes)
+dˈʊɫkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+dˈʊɫkɛ̃ː > dˈʊɫkɛ̃	Loss of vowel length distinctions
+dˈʊɫkɛ̃ > dˈʊlkɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+dˈʊlkɛ̃ > dˈʊlkɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+dˈʊlkɛ > dˈʊlkʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+dˈʊlkʲɛ > dˈʊlʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+dˈʊlʧɛ > dˈulʧɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+dˈulʧɛ > dˈulʧe	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+dˈulʧe > dˈulʧi	Final /e/ reduced to /i/
+dˈulʧi		Final form
+
+<Latin "HUNGER": /fˈamɛ̃ː/ <famem>
+	>Gallurese: /fˈami/ <fami> (4 changes)
+fˈamɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
+fˈamɛ̃ > fˈamɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+fˈamɛ > fˈame	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+fˈame > fˈami	Final /e/ reduced to /i/
+fˈami		Final form
 
 <Latin "FLOUR": /farˈiːnãː/ <farīnam>
 	>Gallurese: /farˈina/ <farina> (2 changes)
@@ -3023,6 +2888,35 @@ STAGE 2: CORSICAN
 fˈilʊ > fˈilu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈilu		Final form
 
+<Latin "END": /fˈiːnɛ̃ː/ <fīnem>
+	>Gallurese: /fˈini/ <fìni> (4 changes)
+fˈiːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
+fˈinɛ̃ > fˈinɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+fˈinɛ > fˈine	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+fˈine > fˈini	Final /e/ reduced to /i/
+fˈini		Final form
+
+<Latin "FLOWER": /fɫˈoːrɛ̃ː/ <flōrem>
+	>Gallurese: /fjˈori/ <fiori> (7 changes)
+fɫˈoːrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fɫˈoːrɛ̃ː > fɫˈorɛ̃	Loss of vowel length distinctions
+fɫˈorɛ̃ > flˈorɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+flˈorɛ̃ > flˈorɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+flˈorɛ > fʎˈorɛ	/pl, fl/ > /pʎ, fʎ/
+STAGE 3: ITALO-ROMANCE
+fʎˈorɛ > fjˈorɛ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
+STAGE 4: CORSICAN
+fjˈorɛ > fjˈore	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+fjˈore > fjˈori	Final /e/ reduced to /i/
+fjˈori		Final form
+
 <Latin "FIRE": /fˈɔkʊ̃ː/ <focum>
 	>Gallurese: /fˈɔku/ <focu> (3 changes)
 fˈɔkʊ̃ː		Etymon
@@ -3031,6 +2925,34 @@ fˈɔkʊ̃ː > fˈɔkʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 fˈɔkʊ > fˈɔku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 fˈɔku		Final form
+
+<Latin "LEAF": /fˈɔlʲiãː/ <foliam>
+	>Gallurese: /fˈɔɖɖa/ <fodda> (7 changes)
+fˈɔlʲiãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔlʲiãː > fˈɔlʲiã	Loss of vowel length distinctions
+fˈɔlʲiã > fˈɔliã	Neutralization of /ɫ, lʲ/ > /l/
+fˈɔliã > fˈɔljã	Diphthongization: /IV, EV/ > /jV/
+fˈɔljã > fˈɔʎã	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+fˈɔʎã > fˈɔʎa	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+fˈɔʎa > fˈɔʎʎa	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: SOUTHERN CORSICAN
+fˈɔʎʎa > fˈɔɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+fˈɔɖɖa		Final form
+
+<Latin "STRONG": /fˈɔrtɛ̃ː/ <fortem>
+	>Gallurese: /fˈɔlti/ <folti> (5 changes)
+fˈɔrtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+fˈɔrtɛ̃ː > fˈɔrtɛ̃	Loss of vowel length distinctions
+fˈɔrtɛ̃ > fˈɔrtɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+fˈɔrtɛ > fˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+fˈɔrte > fˈɔrti	Final /e/ reduced to /i/
+fˈɔrti > fˈɔlti	Post-vocalic /r/ > /l/
+fˈɔlti		Final form
 
 <Latin "FRUIT": /frˈuːktʊ̃ː/ <frūctum>
 	>Gallurese: /frˈuttu/ <fruttu> (5 changes)
@@ -3043,16 +2965,6 @@ frˈuktʊ > frˈuttʊ	Consonant clusters become geminates
 STAGE 3: CORSICAN
 frˈuttʊ > frˈuttu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 frˈuttu		Final form
-
-<Latin "BIG": /ɡrˈandɛ̃ː/ <grandem>
-	>Gallurese: /ɡrˈande/ <grande> (3 changes)
-ɡrˈandɛ̃ː		Etymon
-STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
-ɡrˈandɛ̃ > ɡrˈandɛ	Loss of vowel nasalization
-STAGE 2: CORSICAN
-ɡrˈandɛ > ɡrˈande	Unstressed /ɛ, ɔ/ > /e, o/
-ɡrˈande		Final form
 
 <Latin "GRAIN": /ɡrˈaːnʊ̃ː/ <grānum>
 	>Gallurese: /ɡrˈanu/ <granu> (4 changes)
@@ -3084,6 +2996,34 @@ STAGE 2: CORSICAN
 ɡˈʊla > ɡˈula	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ɡˈula		Final form
 
+<Latin "SHE": /ˈɪlʲlʲãː/ <illam>
+	>Gallurese: /ˈiɖɖa/ <idda> (5 changes)
+ˈɪlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈɪlʲlʲãː > ˈɪlʲlʲã	Loss of vowel length distinctions
+ˈɪlʲlʲã > ˈɪllã	Neutralization of /ɫ, lʲ/ > /l/
+ˈɪllã > ˈɪlla	Loss of vowel nasalization
+STAGE 2: CORSICAN
+ˈɪlla > ˈilla	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+ˈilla > ˈiɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+ˈiɖɖa		Final form
+
+<Latin "MILK": /ɫˈaktɛ̃ː/ <lactem>
+	>Gallurese: /lˈatti/ <latti> (6 changes)
+ɫˈaktɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈaktɛ̃ː > ɫˈaktɛ̃	Loss of vowel length distinctions
+ɫˈaktɛ̃ > lˈaktɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+lˈaktɛ̃ > lˈaktɛ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+lˈaktɛ > lˈattɛ	Consonant clusters become geminates
+STAGE 3: CORSICAN
+lˈattɛ > lˈatte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SOUTHERN CORSICAN
+lˈatte > lˈatti	Final /e/ reduced to /i/
+lˈatti		Final form
+
 <Latin "LAKE": /ɫˈakʊ̃ː/ <lacum>
 	>Gallurese: /lˈaku/ <lacu> (4 changes)
 ɫˈakʊ̃ː		Etymon
@@ -3102,6 +3042,18 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈanã > lˈanã	Neutralization of /ɫ, lʲ/ > /l/
 lˈanã > lˈana	Loss of vowel nasalization
 lˈana		Final form
+
+<Latin "BED": /ɫˈɛktʊ̃ː/ <lectum>
+	>Gallurese: /lˈɛttu/ <lettu> (5 changes)
+ɫˈɛktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈɛktʊ̃ː > lˈɛktʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+lˈɛktʊ̃ː > lˈɛktʊ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+lˈɛktʊ > lˈɛttʊ	Consonant clusters become geminates
+STAGE 3: CORSICAN
+lˈɛttʊ > lˈɛttu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+lˈɛttu		Final form
 
 <Latin "PLACE": /ɫˈɔkʊ̃ː/ <locum>
 	>Gallurese: /lˈɔku/ <locu> (4 changes)
@@ -3126,6 +3078,23 @@ STAGE 3: CORSICAN
 lˈoŋɡʊ > lˈoŋɡu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 lˈoŋɡu		Final form
 
+<Latin "LIGHT": /ɫˈuːkɛ̃ː/ <lūcem>
+	>Gallurese: /lˈuʧi/ <luci> (7 changes)
+ɫˈuːkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɫˈuːkɛ̃ː > ɫˈukɛ̃	Loss of vowel length distinctions
+ɫˈukɛ̃ > lˈukɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+lˈukɛ̃ > lˈukɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+lˈukɛ > lˈukʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+lˈukʲɛ > lˈuʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+lˈuʧɛ > lˈuʧe	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+lˈuʧe > lˈuʧi	Final /e/ reduced to /i/
+lˈuʧi		Final form
+
 <Latin "MOON": /ɫˈuːnãː/ <lunam>
 	>Gallurese: /lˈuna/ <luna> (3 changes)
 ɫˈuːnãː		Etymon
@@ -3143,6 +3112,60 @@ mˈanʊ̃ː > mˈanʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 mˈanʊ > mˈanu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 mˈanu		Final form
+
+<Latin "SEA": /mˈarɛ/ <mare>
+	>Gallurese: /mˈari/ <mari> (2 changes)
+mˈarɛ		Etymon
+STAGE 1: CORSICAN
+mˈarɛ > mˈare	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 2: SOUTHERN CORSICAN
+mˈare > mˈari	Final /e/ reduced to /i/
+mˈari		Final form
+
+<Latin "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
+	>Gallurese: /mˈiɖɖi/ <middi> (5 changes)
+mˈiːlʲlʲɛ		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈiːlʲlʲɛ > mˈilʲlʲɛ	Loss of vowel length distinctions
+mˈilʲlʲɛ > mˈillɛ	Neutralization of /ɫ, lʲ/ > /l/
+STAGE 2: CORSICAN
+mˈillɛ > mˈille	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+mˈille > mˈiɖɖe	Geminate /ll, ʎʎ/ > /ɖɖ/
+mˈiɖɖe > mˈiɖɖi	Final /e/ reduced to /i/
+mˈiɖɖi		Final form
+
+<Latin "DEATH": /mˈɔrtɛ̃ː/ <mortem>
+	>Gallurese: /mˈɔlti/ <molti> (5 changes)
+mˈɔrtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mˈɔrtɛ̃ː > mˈɔrtɛ̃	Loss of vowel length distinctions
+mˈɔrtɛ̃ > mˈɔrtɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+mˈɔrtɛ > mˈɔrte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+mˈɔrte > mˈɔrti	Final /e/ reduced to /i/
+mˈɔrti > mˈɔlti	Post-vocalic /r/ > /l/
+mˈɔlti		Final form
+
+<Latin "WOMAN_WIFE": /mʊlʲiˈɛrɛ̃ː/ <mulierem>
+	>Gallurese: /muɖɖˈɛri/ <mudderi> (10 changes)
+mʊlʲiˈɛrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+mʊlʲiˈɛrɛ̃ː > mʊlʲiˈɛrɛ̃	Loss of vowel length distinctions
+mʊlʲiˈɛrɛ̃ > mʊliˈɛrɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+mʊliˈɛrɛ̃ > mʊljˈɛrɛ̃	Diphthongization: /IV, EV/ > /jV/
+mʊljˈɛrɛ̃ > mʊʎˈɛrɛ̃	Coronal palatalization: /tj, dj, rj, nj, lj/ > /tʲ, dʲ, rʲ, ɲ, ʎ/
+mʊʎˈɛrɛ̃ > mʊʎˈɛrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-ROMANCE
+mʊʎˈɛrɛ > mʊʎʎˈɛrɛ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
+STAGE 3: CORSICAN
+mʊʎʎˈɛrɛ > muʎʎˈɛrɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+muʎʎˈɛrɛ > muʎʎˈɛre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SOUTHERN CORSICAN
+muʎʎˈɛre > muɖɖˈɛre	Geminate /ll, ʎʎ/ > /ɖɖ/
+muɖɖˈɛre > muɖɖˈɛri	Final /e/ reduced to /i/
+muɖɖˈɛri		Final form
 
 <Latin "FLY": /mˈʊskãː/ <muscam>
 	>Gallurese: /mˈuska/ <musca> (3 changes)
@@ -3166,6 +3189,27 @@ STAGE 3: CORSICAN
 nˈazʊ > nˈazu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 nˈazu		Final form
 
+<Latin "NIGHT": /nˈɔktɛ̃ː/ <noctem>
+	>Gallurese: /nˈɔtti/ <notti> (5 changes)
+nˈɔktɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+nˈɔktɛ̃ː > nˈɔktɛ̃	Loss of vowel length distinctions
+nˈɔktɛ̃ > nˈɔktɛ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+nˈɔktɛ > nˈɔttɛ	Consonant clusters become geminates
+STAGE 3: CORSICAN
+nˈɔttɛ > nˈɔtte	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SOUTHERN CORSICAN
+nˈɔtte > nˈɔtti	Final /e/ reduced to /i/
+nˈɔtti		Final form
+
+<Latin "NOT": /noːn/ <nōn>
+	>Gallurese: /non/ <non> (1 changes)
+noːn		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+noːn > non	Loss of vowel length distinctions
+non		Final form
+
 <Latin "BONE": /ˈɔssʊ̃ː/ <ossum>
 	>Gallurese: /ˈɔssu/ <ossu> (3 changes)
 ˈɔssʊ̃ː		Etymon
@@ -3174,6 +3218,22 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 STAGE 2: CORSICAN
 ˈɔssʊ > ˈɔssu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ˈɔssu		Final form
+
+<Latin "PEACE": /pˈaːkɛ̃ː/ <pācem>
+	>Gallurese: /pˈaʧi/ <paci> (6 changes)
+pˈaːkɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈaːkɛ̃ː > pˈakɛ̃	Loss of vowel length distinctions
+pˈakɛ̃ > pˈakɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+pˈakɛ > pˈakʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+STAGE 3: ITALO-DALMATIAN
+pˈakʲɛ > pˈaʧɛ	Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/
+STAGE 4: CORSICAN
+pˈaʧɛ > pˈaʧe	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+pˈaʧe > pˈaʧi	Final /e/ reduced to /i/
+pˈaʧi		Final form
 
 <Latin "PALACE": /paɫˈatiʊ̃ː/ <palātium>
 	>Gallurese: /palˈaʦʦu/ <palazzu> (8 changes)
@@ -3190,6 +3250,29 @@ palˈaʦʊ > palˈaʦʦʊ	/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
 STAGE 4: CORSICAN
 palˈaʦʦʊ > palˈaʦʦu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 palˈaʦʦu		Final form
+
+<Latin "BREAD": /pˈaːnɛ̃ː/ <pānem>
+	>Gallurese: /pˈani/ <pani> (4 changes)
+pˈaːnɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
+pˈanɛ̃ > pˈanɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+pˈanɛ > pˈane	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+pˈane > pˈani	Final /e/ reduced to /i/
+pˈani		Final form
+
+<Latin "BREAST": /pˈɛktʊ̃ː/ <pectum>
+	>Gallurese: /pˈɛttu/ <pettu> (4 changes)
+pˈɛktʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈɛktʊ̃ː > pˈɛktʊ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+pˈɛktʊ > pˈɛttʊ	Consonant clusters become geminates
+STAGE 3: CORSICAN
+pˈɛttʊ > pˈɛttu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+pˈɛttu		Final form
 
 <Latin "HAIR": /pˈɪɫʊ̃ː/ <pilum>
 	>Gallurese: /pˈilu/ <pilu> (5 changes)
@@ -3237,6 +3320,26 @@ STAGE 3: ITALO-ROMANCE
 pʎˈuma > pjˈuma	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
 pjˈuma		Final form
 
+<Latin "PAIN": /pˈoe̯nãː/ <poenam>
+	>Gallurese: /pˈena/ <pena> (3 changes)
+pˈoe̯nãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈoe̯nãː > pˈeːnãː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
+pˈeːnãː > pˈenã	Loss of vowel length distinctions
+pˈenã > pˈena	Loss of vowel nasalization
+pˈena		Final form
+
+<Latin "FIST": /pˈʊŋnʊ̃ː/ <pugnum>
+	>Gallurese: /pˈuɲɲu/ <pugnu> (4 changes)
+pˈʊŋnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+pˈʊŋnʊ̃ː > pˈʊŋnʊ	Loss of vowel nasalization
+STAGE 2: ITALO-DALMATIAN
+pˈʊŋnʊ > pˈʊɲɲʊ	Consonant clusters become geminates
+STAGE 3: CORSICAN
+pˈʊɲɲʊ > pˈuɲɲu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+pˈuɲɲu		Final form
+
 <Latin "POINT": /pˈʊŋktʊ̃ː/ <punctum>
 	>Gallurese: /pˈuntu/ <puntu> (5 changes)
 pˈʊŋktʊ̃ː		Etymon
@@ -3264,18 +3367,18 @@ STAGE 4: CORSICAN
 pˈʊʦʦʊ > pˈuʦʦu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 pˈuʦʦu		Final form
 
-<Latin "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
-	>Gallurese: /reʤˈina/ <regina> (5 changes)
-reːɡˈiːnãː		Etymon
+<Latin "KING": /rˈeːɡɛ̃ː/ <rēgem>
+	>Gallurese: /rˈe/ <re> (5 changes)
+rˈeːɡɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
-reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
-reɡˈinã > reɡˈina	Loss of vowel nasalization
+rˈeːɡɛ̃ː > rˈeɡɛ̃	Loss of vowel length distinctions
+rˈeɡɛ̃ > rˈeɡɛ	Loss of vowel nasalization
 STAGE 2: ITALO-WESTERN ROMANCE
-reɡˈina > reɡʲˈina	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
-reɡʲˈina > rejˈina	Palatalization: /gj~ɡʲ/ > /j/
+rˈeɡɛ > rˈeɡʲɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+rˈeɡʲɛ > rˈejɛ	Palatalization: /gj~ɡʲ/ > /j/
 STAGE 3: ITALO-DALMATIAN
-rejˈina > reʤˈina	Fortition: /j/ > /ʤ/ before stressed /i/
-reʤˈina		Final form
+rˈejɛ > rˈe	Monophthongization: /eji, ije, iji, (e)je/ > /i, e, e, e/
+rˈe		Final form
 
 <Latin "WHEEL": /rˈɔtãː/ <rotam>
 	>Gallurese: /rˈɔta/ <rota> (2 changes)
@@ -3284,6 +3387,32 @@ STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
 rˈɔtã > rˈɔta	Loss of vowel nasalization
 rˈɔta		Final form
+
+<Latin "SALT": /sˈaɫɛ̃ː/ <salem>
+	>Gallurese: /sˈali/ <sali> (5 changes)
+sˈaɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈaɫɛ̃ː > sˈaɫɛ̃	Loss of vowel length distinctions
+sˈaɫɛ̃ > sˈalɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+sˈalɛ̃ > sˈalɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+sˈalɛ > sˈale	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+sˈale > sˈali	Final /e/ reduced to /i/
+sˈali		Final form
+
+<Latin "HEALTH": /saɫˈuːtɛ̃ː/ <salūtem>
+	>Gallurese: /salˈuti/ <saluti> (5 changes)
+saɫˈuːtɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+saɫˈuːtɛ̃ː > saɫˈutɛ̃	Loss of vowel length distinctions
+saɫˈutɛ̃ > salˈutɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+salˈutɛ̃ > salˈutɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+salˈutɛ > salˈute	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+salˈute > salˈuti	Final /e/ reduced to /i/
+salˈuti		Final form
 
 <Latin "KNOWN": /sapˈuːtʊ̃ː/ <sapūtum>
 	>Gallurese: /sapˈutu/ <saputu> (4 changes)
@@ -3295,6 +3424,22 @@ STAGE 2: CORSICAN
 sapˈutʊ > sapˈutu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 sapˈutu		Final form
 
+<Latin "EVENING": /sˈeːrãː/ <sēram>
+	>Gallurese: /sˈera/ <sera> (2 changes)
+sˈeːrãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈeːrãː > sˈerã	Loss of vowel length distinctions
+sˈerã > sˈera	Loss of vowel nasalization
+sˈera		Final form
+
+<Latin "SILK": /sˈeːtãː/ <sētam>
+	>Gallurese: /sˈeta/ <seta> (2 changes)
+sˈeːtãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈeːtãː > sˈetã	Loss of vowel length distinctions
+sˈetã > sˈeta	Loss of vowel nasalization
+sˈeta		Final form
+
 <Latin "DRY (M)": /sˈɪkkʊ̃ː/ <siccum>
 	>Gallurese: /sˈikku/ <siccu> (4 changes)
 sˈɪkkʊ̃ː		Etymon
@@ -3303,6 +3448,19 @@ sˈɪkkʊ̃ː > sˈɪkkʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 sˈɪkkʊ > sˈikku	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 sˈikku		Final form
+
+<Latin "SUN": /sˈoːɫɛ̃ː/ <sōlem>
+	>Gallurese: /sˈoli/ <soli> (5 changes)
+sˈoːɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+sˈoːɫɛ̃ː > sˈoɫɛ̃	Loss of vowel length distinctions
+sˈoɫɛ̃ > sˈolɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+sˈolɛ̃ > sˈolɛ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+sˈolɛ > sˈole	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 3: SOUTHERN CORSICAN
+sˈole > sˈoli	Final /e/ reduced to /i/
+sˈoli		Final form
 
 <Latin "EAR OF GRAIN": /spˈiːkãː/ <spīcam>
 	>Gallurese: /spˈika/ <spica> (2 changes)
@@ -3328,6 +3486,17 @@ stˈatʊ̃ː > stˈatʊ	Loss of vowel nasalization
 STAGE 2: CORSICAN
 stˈatʊ > stˈatu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 stˈatu		Final form
+
+<Latin "STAR": /stˈeːlʲlʲãː/ <stēllam>
+	>Gallurese: /stˈeɖɖa/ <stedda> (4 changes)
+stˈeːlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+stˈeːlʲlʲãː > stˈelʲlʲã	Loss of vowel length distinctions
+stˈelʲlʲã > stˈellã	Neutralization of /ɫ, lʲ/ > /l/
+stˈellã > stˈella	Loss of vowel nasalization
+STAGE 2: SOUTHERN CORSICAN
+stˈella > stˈeɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+stˈeɖɖa		Final form
 
 <Latin "TIME": /tˈɛmpʊ̃ː/ <tempum>
 	>Gallurese: /tˈɛmpu/ <tempu> (3 changes)
@@ -3372,6 +3541,32 @@ STAGE 2: CORSICAN
 ˈunʊ > ˈunu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 ˈunu		Final form
 
+<Latin "BEAR": /ˈʊrsʊ̃ː/ <ursum>
+	>Gallurese: /ˈussu/ <ussu> (4 changes)
+ˈʊrsʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
+STAGE 2: CORSICAN
+ˈʊrsʊ > ˈursu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 3: SOUTHERN CORSICAN
+ˈursu > ˈussu	/rs/ > /ss/
+ˈussu		Final form
+
+<Latin "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
+	>Gallurese: /vˈɛntri/ <ventri> (6 changes)
+wˈɛntrɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
+βˈɛntrɛ̃ː > βˈɛntrɛ̃	Loss of vowel length distinctions
+βˈɛntrɛ̃ > βˈɛntrɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɛntrɛ > vˈɛntrɛ	/β/ > /v/
+STAGE 3: CORSICAN
+vˈɛntrɛ > vˈɛntre	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 4: SOUTHERN CORSICAN
+vˈɛntre > vˈɛntri	Final /e/ reduced to /i/
+vˈɛntri		Final form
+
 <Latin "WIND": /wˈɛntʊ̃ː/ <ventum>
 	>Gallurese: /vˈɛntu/ <ventu> (5 changes)
 wˈɛntʊ̃ː		Etymon
@@ -3384,6 +3579,27 @@ STAGE 3: CORSICAN
 vˈɛntʊ > vˈɛntu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 vˈɛntu		Final form
 
+<Latin "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
+	>Gallurese: /vˈɛccu/ <vecchju> (12 changes)
+wˈɛtʊɫʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
+βˈɛtʊɫʊ̃ː > βˈɛtʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+βˈɛtʊlʊ̃ː > βˈɛtlʊ̃ː	Unstressed /ʊ/ deleted between plosives and intervocalic /l, r/
+βˈɛtlʊ̃ː > βˈɛklʊ̃ː	/tl/ > /kl/
+βˈɛklʊ̃ː > βˈɛklʊ	Loss of vowel nasalization
+STAGE 2: CONTINENTAL ROMANCE
+βˈɛklʊ > βˈɛkʎʊ	/kl, ɡl/ > /kʎ, ɡʎ/
+STAGE 3: ITALO-WESTERN ROMANCE
+βˈɛkʎʊ > vˈɛkʎʊ	/β/ > /v/
+STAGE 4: ITALO-ROMANCE
+vˈɛkʎʊ > vˈɛkjʊ	/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
+vˈɛkjʊ > vˈɛkkjʊ	Invervocalic plosives geminated before glides
+STAGE 5: CORSICAN
+vˈɛkkjʊ > vˈɛkkju	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+vˈɛkkju > vˈɛccu	/kj/ > /c/
+vˈɛccu		Final form
+
 <Latin "ROAD": /wˈiãː/ <viam>
 	>Gallurese: /vˈia/ <via> (4 changes)
 wˈiãː		Etymon
@@ -3394,6 +3610,36 @@ wˈiãː > βˈiãː	Pre-vocalic /w/ > /β/
 STAGE 2: ITALO-WESTERN ROMANCE
 βˈia > vˈia	/β/ > /v/
 vˈia		Final form
+
+<Latin "TOWN": /wˈiːlʲlʲãː/ <vīllam>
+	>Gallurese: /vˈiɖɖa/ <vidda> (6 changes)
+wˈiːlʲlʲãː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈiːlʲlʲãː > βˈiːlʲlʲãː	Pre-vocalic /w/ > /β/
+βˈiːlʲlʲãː > βˈilʲlʲã	Loss of vowel length distinctions
+βˈilʲlʲã > βˈillã	Neutralization of /ɫ, lʲ/ > /l/
+βˈillã > βˈilla	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈilla > vˈilla	/β/ > /v/
+STAGE 3: SOUTHERN CORSICAN
+vˈilla > vˈiɖɖa	Geminate /ll, ʎʎ/ > /ɖɖ/
+vˈiɖɖa		Final form
+
+<Latin "VILLAIN": /wiːlʲlʲˈaːnʊ̃ː/ <vīllānum>
+	>Gallurese: /viɖɖˈanu/ <viddanu> (8 changes)
+wiːlʲlʲˈaːnʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wiːlʲlʲˈaːnʊ̃ː > βiːlʲlʲˈaːnʊ̃ː	Pre-vocalic /w/ > /β/
+βiːlʲlʲˈaːnʊ̃ː > βilʲlʲˈanʊ̃ː	Loss of vowel length distinctions
+βilʲlʲˈanʊ̃ː > βillˈanʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+βillˈanʊ̃ː > βillˈanʊ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βillˈanʊ > villˈanʊ	/β/ > /v/
+STAGE 3: CORSICAN
+villˈanʊ > villˈanu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+STAGE 4: SOUTHERN CORSICAN
+villˈanu > viɖɖˈanu	Geminate /ll, ʎʎ/ > /ɖɖ/
+viɖɖˈanu		Final form
 
 <Latin "WINE": /wˈiːnʊ̃ː/ <vīnum>
 	>Gallurese: /vˈinu/ <vinu> (6 changes)
@@ -3407,6 +3653,25 @@ STAGE 2: ITALO-WESTERN ROMANCE
 STAGE 3: CORSICAN
 vˈinʊ > vˈinu	Vowel shift: /ɪ, ʊ/ > /i~e, u/
 vˈinu		Final form
+
+<Latin "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
+	>Gallurese: /vˈeldi/ <veldi> (9 changes)
+wˈɪrɪdɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
+βˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃	Loss of vowel length distinctions
+βˈɪrɪdɛ̃ > βˈɪrɪdɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+βˈɪrɪdɛ > vˈɪrɪdɛ	/β/ > /v/
+STAGE 3: ITALO-DALMATIAN
+vˈɪrɪdɛ > vˈɪrdɛ	Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables
+STAGE 4: CORSICAN
+vˈɪrdɛ > vˈerdɛ	Vowel shift: /ɪ, ʊ/ > /i~e, u/
+vˈerdɛ > vˈerde	Unstressed /ɛ, ɔ/ > /e, o/
+STAGE 5: SOUTHERN CORSICAN
+vˈerde > vˈerdi	Final /e/ reduced to /i/
+vˈerdi > vˈeldi	Post-vocalic /r/ > /l/
+vˈeldi		Final form
 
 <Latin "LIFE": /wˈiːtãː/ <vītam>
 	>Gallurese: /vˈita/ <vita> (4 changes)

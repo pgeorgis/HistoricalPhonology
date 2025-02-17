@@ -624,8 +624,10 @@ def toDanish(word, pos='', regions=[], **kwargs):
     # Cluster reduction
     word.multisub(
         patterns=[fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)',
-                  fr'[ʦʣ]̥?(?=[{consonants}])'],
-        repls=[r'\1', r's'],
+                  fr'[ʦʣ]̥?(?=[{consonants}])',
+                  'nd̥',
+                  ],
+        repls=[r'\1', r's', 'n'],
         description='Cluster reduction'
     )
 

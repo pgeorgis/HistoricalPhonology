@@ -356,8 +356,6 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
             description='Loss of voicing distinction on stops'
         )
 
-        # Loss of final schwa
-        word.sub('ə$', '', description='Loss of final schwa')
     return word
 
 def toNewHighGerman(word, pos='', regions=[], **kwargs):
@@ -367,7 +365,7 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
     word.sub('mb', 'mm', description='/mb/ simplifies to /mm/')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     # /ou̯/ > /au̯/
     word.sub('ou̯', 'aʊ̯')
@@ -420,7 +418,14 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
 
 def toUpperFranconian(word, pos='', regions=[], **kwargs):
     word.set_stage("Upper Franconian")
-    
+
+    # Loss of final schwa after vowels, fricatives, and all coronal obstruents except /n/
+    word.set_rule(
+        patterns=[fr'([tdszʃfvxɣ{vowels}][̥̊ː]*)ə$'],
+        repls=[r'\1'],
+        description='Loss of final schwa after vowels, fricatives and coronal obstruents'
+    )
+
     # /ʋ/ > /v/ [unsure of exact articulation of <w> in Upper Franconian]
     word.sub('ʋ', 'v', uncertain=True)
 
@@ -428,8 +433,18 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
     word.set_rule(
         patterns=[r'x(?!ˈ?[aɑoɔuʊ])'],
         repls=['ç'], 
-        exception=[r'[aɑɒoɔuʊ][ː̯]*ç'],
-        description='/x/ > /ç/ except adjacent to back vowels')    
+        exception=[r'[aɑɒoɔuʊ](ə̯)?[ː̯]*ç'],
+        description='/x/ > /ç/ except adjacent to back vowels')
+
+    # /aʊ̯, ei̯/ > /aː/
+    word.sub("aʊ̯|ei̯", "aː", description="/aʊ̯, ei̯/ > /aː/")
+
+    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
+        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
+    )
 
     # Middle High German /eː, oː/ > /iː, uː/
     word.multisub(
@@ -437,9 +452,6 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
         repls=["iː", "uː"],
         description="/eː, oː/ raise to /iː, uː/"
     )
-
-    # /yː/ > /ɔʏ̯/ > /aɪ̯/
-    word.sub('yːj?', 'aɪ̯', description='/yː/ > /ɔʏ̯/ > /aɪ̯/')
 
     # Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, yː/
     word.multisub(
@@ -451,19 +463,13 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
     # /ɒː/ > /oː/
     word.sub('ɒː', 'oː')
     
-    # /aʊ̯, ei̯/ > /aː/
-    word.sub("aʊ̯|ei̯", "aː", description="/aʊ̯, ei̯/ > /aː/")
-
-    # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
-    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
-    
-    # Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
-    word.sub("[ɪʏ]ɐ", "ɘ", description="Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/")
+    # /ʊr/ > /ɔr/
+    word.sub('[ʊu]r', 'ɔr', description='/ʊr/ > /ɔr/')
     
     # Entrundung/entlabialisierung: front rounded vowels are unrounded
     word.multisub(
-        patterns=['œ', r'ø(ː?)', 'ʏ', r'y(ː?)'],
-        repls=['ɛ', r'e\1', 'ɪ', r'i\1'],
+        patterns=['œ', r'ø(ː?)', 'ɔʏ̯', 'ʏ', r'y(ː?)'],
+        repls=['ɛ', r'e\1', 'aɪ̯', 'ɪ', r'i\1'],
         description='Entrundung/entlabialisierung: front rounded vowels are unrounded'
     )
     
@@ -478,12 +484,10 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
         description="Binnendeutsche Konsonantenschwächung: obstruents undergo lenition"
     )
     
-    # Intervocalic /d/ > /ɾ/
-    word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
     # Intervocalic /b̥/ > /β/
     word.sub(rf'([{vowels}][ː̯̃]*)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
-    # Postvocalic /ɡ̊/ > /x/ except after back vowels
-    word.sub(fr'([{vowels}][ː̯̃]*)ɡ̊', r'\1x', exception=[r'[ɑɒoɔuʊ][ː̯]*x'], description='Postvocalic /ɡ̊/ > /x/')
+    # Postvocalic /ɡ̊/ > /x/ after long front vowels
+    word.sub(fr'([eɛiɪʏya]ː)ɡ̊(?!ɡ)', r'\1x', description='Postvocalic /ɡ̊/ > /x/ after long front vowels')
     # Final /ç/ is dropped after /i/
     word.sub('(?<=[ɪi])ç$', '', description='Final /ç/ is dropped after /i, ɪ/')
 
@@ -492,14 +496,38 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
     word.sub(fr'([{oral_obstruents}][̥̊]?)ə(?=[{plosives.union(nasals).union({"l"})}])', r'\1',
              description='/ə/ dropped between an oral obstruent and a sonorant')
+
+    # Loss of postvocalic final /n/
+    word.sub(rf'([{vowels}][ː̯]*)n$', r'\1', description='Loss of postvocalic final /n/')
+
+    # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+    
+    # Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
+    word.sub("[ɪʏ]ɐ", "ɘ", description="Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/")
+
+    # /ŋɡ̊/ > /ŋ/
+    word.sub('ŋɡ̊', 'ŋ', description='/ŋɡ̊/ > /ŋ/')
+    # /ŋn/ > /ŋn̩/
+    word.sub('ŋn$', 'ŋn̩', description='/ŋn/ > /ŋn̩/')
     # Final /ɡ̊n, çn/ > /ɡ̊ŋ, çŋ/ > /ŋ/
-    word.sub('(ɡ̊|ç)n̩?$', 'ŋ', description='Final /ɡ̊n, çn/ > /ɡ̊ŋ, çŋ/ > /ŋ/') 
+    word.sub('(ɡ̊|x|ç)n̩?$', 'ŋ', description='Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/') 
     # Final /b̥n/ > /b̥m/ > /m/
-    word.sub('b̥n̩?$', 'm', description='Final /b̥n/ > /b̥m/ > /m/') 
+    word.sub('(b̥|β)n̩?$', 'm', description='Final /b̥n~βn/ > /b̥m/ > /m/') 
     word.sub(fr'([{obstruents}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
     # /nf/ > /mf/
     word.sub('nf', 'mf')
- 
+    # /βd̥/ > /d̥/
+    word.sub('βd̥', 'd̥')
+
+    # Remaining final schwa merged with /a/ or syllabic /n/
+    word.sub('([bpmβvnŋ]̥?)ə$', r'\1a', description='Remaining final schwa merged with /a/ after labials and nasals')
+    # /ə/ > /n̩/ elsewhere
+    word.sub('ə$', 'n̩', description='Remaining final schwa merged with syllabic /n/')
+
+    # Intervocalic /d/ > /ɾ/
+    word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
+    
     
     return word
 
@@ -960,6 +988,9 @@ def toHessian(word, pos='', regions=[], **kwargs):
 def toBavarian(word, pos='', regions=[], **kwargs):
     word.set_stage('Bavarian')
 
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+
     # Bavarian diphthong shifts
     word.multisub(
         patterns=['ei̯', 'ao̯', 'uo̯', 'yə̯|io̯'],
@@ -1029,6 +1060,9 @@ def toBavarian(word, pos='', regions=[], **kwargs):
 
 def toAlemannic(word, pos='', regions=[], **kwargs):
     word.set_stage('Alemannic')
+
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
 
     # /mb/ simplifies to /mm/
     word.sub(r'mb[̥̊]?', 'mm', description='/mb/ simplifies to /mm/')

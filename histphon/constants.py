@@ -1,6 +1,9 @@
+import logging
 import os
 import sys
 from pathlib import Path
+
+logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent)
 from phonUtils.initPhoneData import (consonants, obstruents, sonorants,

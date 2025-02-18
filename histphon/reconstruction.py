@@ -5,10 +5,6 @@ from operator import eq, ge, gt, le, lt, ne
 import logging
 from phonUtils.syllables import syllabify
 
-logging.basicConfig(
-    level=logging.DEBUG,
-    format='%(asctime)s - %(levelname)s - %(message)s'
-)
 logger = logging.getLogger(__name__)
 
 

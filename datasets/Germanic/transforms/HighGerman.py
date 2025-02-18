@@ -426,8 +426,8 @@ def toNewHighGerman(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toUpperFranconian(word, pos='', regions=[], **kwargs):
-    word.set_stage("Upper Franconian")
+def toEastFranconian(word, pos='', regions=[], **kwargs):
+    word.set_stage("East Franconian")
 
     # Loss of final schwa after vowels, fricatives, and all coronal obstruents except /n/
     word.set_rule(
@@ -436,7 +436,7 @@ def toUpperFranconian(word, pos='', regions=[], **kwargs):
         description='Loss of final schwa after vowels, fricatives and coronal obstruents'
     )
 
-    # /ʋ/ > /v/ [unsure of exact articulation of <w> in Upper Franconian]
+    # /ʋ/ > /v/ [unsure of exact articulation of <w> in East Franconian]
     word.sub('ʋ', 'v', uncertain=True)
 
     # /x/ > /ç/ except adjacent to back vowels
@@ -1259,10 +1259,10 @@ Bavarian = Lect(
     regions = [UpperGermany]
 )
 
-UpperFranconian = Lect(
-    name = "Upper Franconian",
+EastFranconian = Lect(
+    name = "East Franconian",
     ancestor = MiddleHighGerman,
-    innovations = [toNewHighGerman, toUpperFranconian],
+    innovations = [toNewHighGerman, toEastFranconian],
     regions = [UpperGermany]
 )
 

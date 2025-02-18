@@ -10,7 +10,7 @@ from transforms.NorthSeaGermanic import (OldEnglish, MiddleEnglish, BritishEngli
                                          EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish
 from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
-                                   Bavarian, UpperFranconian, StandardGerman,
+                                   Bavarian, EastFranconian, StandardGerman,
                                    Yiddish, Wymysorys,
                                    Hessian, PalatineGerman, PennsylvaniaGerman,
                                    Luxembourgish, Ripuarian,
@@ -117,7 +117,7 @@ ancestral_tree = {
                     'Wymysorys': Wymysorys,
                     'Yiddish': Yiddish,
                     'Standard German': StandardGerman,
-                    'Upper Franconian': UpperFranconian,
+                    'East Franconian': EastFranconian,
                     'Bavarian': Bavarian,
                     'Swabian': Swabian,
                     'Alsatian': Alsatian,

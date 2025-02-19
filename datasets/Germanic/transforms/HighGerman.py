@@ -281,8 +281,9 @@ def toMiddleHighGerman(word, pos='', regions=[], **kwargs):
             repls=['ld'],
             description='Sporadic revoicing of /lt/ > /ld/'
         )
+    return word
 
-
+def toEarlyNewHighGerman(word, pos='', regions=[], **kwargs):
     word.set_stage('Early New High German')
     # /ə/ elided between licit consonants
     word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])',
@@ -1231,51 +1232,58 @@ MiddleHighGerman = Lect(
     innovations = [toMiddleHighGerman]
 )
 
+
+EarlyNewHighGerman = Lect(
+    name = "Early New High German",
+    ancestor = MiddleHighGerman,
+    innovations = [toEarlyNewHighGerman]
+)
+
 SwissGerman = Lect(
     name = "Swiss German",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toAlemannic, toSwissGerman],
     regions = [Switzerland]
 )
 
 Alsatian = Lect(
     name = "Alsatian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toAlemannic, toAlsatian],
     regions = [UpperGermany]
 )
 
 Swabian = Lect(
     name = "Swabian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toAlemannic, toSwabian],
     regions = [UpperGermany]
 )
 
 Bavarian = Lect(
     name = "Bavarian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toBavarian],
     regions = [UpperGermany]
 )
 
 EastFranconian = Lect(
     name = "East Franconian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toEastFranconian],
     regions = [UpperGermany]
 )
 
 StandardGerman = Lect(
     name = "Standard German",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toStandardGerman],
     regions = [EastCentralGermany, UpperGermany],
 )
 
 EastCentralGerman = Lect(
     name = "East Central German",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toEastCentralGerman],
     regions = [EastCentralGermany]
 )
@@ -1294,35 +1302,35 @@ Wymysorys = Lect(
 
 Luxembourgish = Lect(
     name = "Luxembourgish",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
     regions = [NorthRhine]
 )
 
 Ripuarian = Lect(
     name = "Ripuarian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
     regions = [NorthRhine]
 )
 
 PennsylvaniaGerman = Lect(
     name = "Pennsylvania German",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
     regions = [Pennsylvania]
 )
 
 PalatineGerman = Lect(
     name = "Palatine German",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
     regions = [SouthRhine]
 )
 
 Hessian = Lect(
     name = "Hessian",
-    ancestor = MiddleHighGerman,
+    ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toRhineFranconian, toHessian],
     regions = [SouthRhine]
 )

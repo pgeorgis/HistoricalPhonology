@@ -6,6 +6,7 @@ from collections import defaultdict
 from pathlib import Path
 import editdistance
 import logging
+import pandas as pd
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.constants import ALT_FORM_SEP_CH, IRREGULAR_CH, LOANWORD_CH, TRANSCRIPTION_SEP_CH
 from histphon.reconstruction import Lect
@@ -106,13 +107,12 @@ class ReconstructionFile:
         if log_outdir is None:
             log_outdir = os.path.join(os.path.dirname(self.file), 'test')
         for lect_name, lect in tips.items():
-            lect_label = re.sub(' ', '', lect_name)
             test_forms(
                 lect_name,
                 lect,
                 test_data=self.content,
                 ancestors=self.ancestors,
-                log_file=os.path.join(log_outdir, f'{lect_label}.txt'),
+                log_outdir=log_outdir,
                 **kwargs
             )
 
@@ -121,156 +121,174 @@ def test_forms(lect_name,
                lect,
                test_data,
                ancestors,
-               log_file,
+               log_outdir,
+               trace_correct_from_oldest_only=False,
                warn_unused=False,
                dist_func=length_norm_LD,
                **kwargs):
+    lect_label = re.sub(' ', '', lect_name)
+    lect_log_outdir = os.path.join(log_outdir, lect_label)
+    os.makedirs(lect_log_outdir, exist_ok=True)
     n_ancestors = len(ancestors)               
     ref_langs = set(l for entry in test_data for l in test_data[entry])
     if lect_name not in ref_langs:
         logger.warning(f'No references found for {lect_name}! Skipping.')
         return
-    correct = []
-    incorrect = []
-    changes = []
-    sims = []
-    all_reflexes = []
-    consonants = set()
-    vowels = set()
-    for entry in test_data:
-        concept, ancestor, etymonOrth, etymonPhon, pos_tag = entry
-        if lect_name in test_data[entry]:
-            reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag, **kwargs)
-            hyp = reflex.form
-            refs = test_data[entry][lect_name]
-            phonRefs = [pair[-1] for pair in refs]
-            phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
-            for phone in phones:
-                if _is_vowel(phone):
-                    vowels.add(phone)
-                else:
-                    consonants.add(phone)
-            if hyp in phonRefs:
-                correct.append(
-                    {
-                        "concept": concept,
-                        "ancestor": ancestor,
-                        "etymonOrth": etymonOrth,
-                        "etymonPhon": etymonPhon,
-                        "reflex": reflex,
-                        "refs": refs,
-                    }
-                )
-                changes.append(reflex.getNchanges())
-            else:
-                dist = min([dist_func(hyp, ref) for ref in phonRefs])
-                incorrect.append(
-                    {
-                        "concept": concept,
-                        "ancestor": ancestor,
-                        "etymonOrth": etymonOrth,
-                        "etymonPhon": etymonPhon,
-                        "reflex": reflex,
-                        "refs": refs,
-                        "dist": dist,
-                    }
-                )
-                sims.append(1-dist)
-            all_reflexes.append(reflex)
-    n_correct = len(correct)
-    total = n_correct + len(incorrect)
-    accuracy = (n_correct / total)*100
-    avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims))
-    avg_sim_percent = round(100 * avg_sim, 2)
-    try:
-        avg_changes = sum(changes) / len(changes)
-    except  ZeroDivisionError:
-        avg_changes = 0
-    summary = f'{lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
-    logger.info(f'{summary} | {avg_sim_percent}%')
-    avg_changes = f'Average {round(avg_changes, 1)} innovations'
-    avg_sim = f'Average similarity of predicted forms to etyma: {avg_sim_percent}%'
-    header = '\n'.join([summary, avg_changes, avg_sim])
-    header += f'\n\n{lect_name} phones: {len(consonants)} consonants, {len(vowels)} vowels'
-    header += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
-    header += f'\nVowels: {", ".join(sorted(list(vowels)))}'
 
-    # Assemble traces
-    traces = {}
-    for entry in incorrect:
-        concept = entry["concept"]
-        ancestor = entry["ancestor"]
-        etymonOrth = entry["etymonOrth"]
-        etymonPhon = entry["etymonPhon"]
-        reflex = entry["reflex"]
-        refs = entry["refs"]
-        dist = entry["dist"]
-        hyp = reflex.form
-        orthRefs = [pair[0] for pair in refs]
-        phonRefs = [pair[-1] for pair in refs]
-        l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-        l2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{round(dist, 2)}]'
-        trace = reflex.trace_changes()
-        trace_str = l1 + '\n' + l2 + '\n' + trace
-        traces[(concept.lower(), hyp, ancestor, etymonPhon)] = trace_str
-
-    for entry in correct:
-        concept = entry["concept"]
-        ancestor = entry["ancestor"]
-        etymonOrth = entry["etymonOrth"]
-        etymonPhon = entry["etymonPhon"]
-        reflex = entry["reflex"]
-        refs = entry["refs"]
-        
-        # If a form can be correctly derived from multiple ancestral starting points,
-        # skip from later starting points and include only the earliest starting point
-        if n_ancestors > 1:
-            skip_outer = False
-            for ancestor_x in ancestors:
-                if ancestor in ancestors[ancestor_x]:
-                    duplicate_from_ancestor = match_dicts_from_list(
-                        correct,
-                        filter_dict = {
+    for ancestor in ancestors:
+        correct = []
+        incorrect = []
+        changes = []
+        sims = []
+        all_reflexes = []
+        consonants = set()
+        vowels = set()
+        ancestor_data = {
+            (concept, ancestor_i, etymonOrth, etymonPhon, pos_tag):value for 
+            (concept, ancestor_i, etymonOrth, etymonPhon, pos_tag), value in test_data.items() if ancestor_i == ancestor
+        }
+        for key, data in ancestor_data.items():
+            concept, _, etymonOrth, etymonPhon, pos_tag = key
+            if lect_name in data:
+                reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag, **kwargs)
+                hyp = reflex.form
+                refs = data[lect_name]
+                phonRefs = [pair[-1] for pair in refs]
+                phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
+                for phone in phones:
+                    if _is_vowel(phone):
+                        vowels.add(phone)
+                    else:
+                        consonants.add(phone)
+                if hyp in phonRefs:
+                    correct.append(
+                        {
                             "concept": concept,
-                            "ancestor": ancestor_x,
+                            "ancestor": ancestor,
+                            "etymonOrth": etymonOrth,
+                            "etymonPhon": etymonPhon,
+                            "reflex": reflex,
                             "refs": refs,
                         }
                     )
-                    if len(duplicate_from_ancestor) > 0:
-                        skip_outer = True
-                        break
-            if skip_outer:
+                    changes.append(reflex.getNchanges())
+                else:
+                    dist = min([dist_func(hyp, ref) for ref in phonRefs])
+                    incorrect.append(
+                        {
+                            "concept": concept,
+                            "ancestor": ancestor,
+                            "etymonOrth": etymonOrth,
+                            "etymonPhon": etymonPhon,
+                            "reflex": reflex,
+                            "refs": refs,
+                            "dist": dist,
+                        }
+                    )
+                    sims.append(1-dist)
+                all_reflexes.append(reflex)
+        n_correct = len(correct)
+        total = n_correct + len(incorrect)
+        if total == 0:
+            continue
+        accuracy = (n_correct / total)*100 if total > 0 else 0
+        avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims)) if (n_correct + len(sims)) > 0 else 0
+        avg_sim_percent = round(100 * avg_sim, 2)
+        try:
+            avg_changes = sum(changes) / len(changes)
+        except  ZeroDivisionError:
+            avg_changes = 0
+        summary = f'{ancestor} > {lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
+        logger.info(summary)
+        avg_changes = f'Average {round(avg_changes, 1)} innovations'
+        avg_sim = f'Average similarity of predicted forms to etyma: {avg_sim_percent}%'
+        header = '\n'.join([summary, avg_changes, avg_sim])
+        header += f'\n\n{lect_name} phones: {len(consonants)} consonants, {len(vowels)} vowels'
+        header += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
+        header += f'\nVowels: {", ".join(sorted(list(vowels)))}'
+
+        # Assemble traces
+        traces = defaultdict(lambda: {})
+        for entry in incorrect:
+            concept = entry["concept"]
+            ancestor = entry["ancestor"]
+            etymonOrth = entry["etymonOrth"]
+            etymonPhon = entry["etymonPhon"]
+            reflex = entry["reflex"]
+            refs = entry["refs"]
+            dist = entry["dist"]
+            hyp = reflex.form
+            orthRefs = [pair[0] for pair in refs]
+            phonRefs = [pair[-1] for pair in refs]
+            l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
+            l2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{round(dist, 2)}]'
+            trace = reflex.trace_changes()
+            trace_str = l1 + '\n' + l2 + '\n' + trace
+            traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
+
+        for entry in correct:
+            concept = entry["concept"]
+            ancestor = entry["ancestor"]
+            etymonOrth = entry["etymonOrth"]
+            etymonPhon = entry["etymonPhon"]
+            reflex = entry["reflex"]
+            refs = entry["refs"]
+            
+            # If a form can be correctly derived from multiple ancestral starting points,
+            # skip from later starting points and include only the earliest starting point
+            if n_ancestors > 1 and trace_correct_from_oldest_only:
+                skip_outer = False
+                for ancestor_x in ancestors:
+                    if ancestor in ancestors[ancestor_x]:
+                        duplicate_from_ancestor = match_dicts_from_list(
+                            correct,
+                            filter_dict = {
+                                "concept": concept,
+                                "ancestor": ancestor_x,
+                                "refs": refs,
+                            }
+                        )
+                        if len(duplicate_from_ancestor) > 0:
+                            skip_outer = True
+                            break
+                if skip_outer:
+                    continue
+
+            hyp = reflex.form
+            orthRefs = [pair[0] for pair in refs]
+            phonRefs = [pair[-1] for pair in refs]
+            ref_i = phonRefs.index(hyp)
+            orthRef = orthRefs[ref_i]
+            l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
+            l2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
+            trace = reflex.trace_changes()
+            trace_str = l1 + '\n' + l2 + '\n' + trace
+            traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
+
+        #Print warning about rules/transformations that are unused and do not affect the development of any reflex
+        if warn_unused:
+            used_count = defaultdict(lambda:0)
+            for reflex in all_reflexes:
+                used_i = reflex.used_transforms()
+                for rule in used_i:
+                    used_count[rule] += 1
+            for i in reflex.transforms:
+                rule = reflex.transforms[i][0]
+                if used_count[rule] == 0:
+                    logger.warning(f'Transform "{rule}" is not used by any word form.')
+
+        # Write traces to log files
+        for ancestor in traces:
+            if len(traces[ancestor]) == 0:
                 continue
-
-        hyp = reflex.form
-        orthRefs = [pair[0] for pair in refs]
-        phonRefs = [pair[-1] for pair in refs]
-        ref_i = phonRefs.index(hyp)
-        orthRef = orthRefs[ref_i]
-        l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-        l2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
-        trace = reflex.trace_changes()
-        trace_str = l1 + '\n' + l2 + '\n' + trace
-        traces[(concept.lower(), hyp, ancestor, etymonPhon)] = trace_str
-    sorted_trace_keys = sorted(list(traces.keys()))
-    traces = "\n\n".join([traces[key] for key in sorted_trace_keys])
-
-    #Print warning about rules/transformations that are unused and do not affect the development of any reflex
-    if warn_unused:
-        used_count = defaultdict(lambda:0)
-        for reflex in all_reflexes:
-            used_i = reflex.used_transforms()
-            for rule in used_i:
-                used_count[rule] += 1
-        for i in reflex.transforms:
-            rule = reflex.transforms[i][0]
-            if used_count[rule] == 0:
-                logger.warning(f'Transform "{rule}" is not used by any word form.')
-
-    log_content = "\n\n".join([header, traces])
-    os.makedirs(os.path.dirname(log_file), exist_ok=True)
-    with open(log_file, 'w') as f:
-        f.write(log_content)
+            ancestor_label = re.sub(' ', '', ancestor)
+            traces_from_ancestor = traces[ancestor]
+            sorted_trace_keys = sorted(list(traces_from_ancestor.keys()))
+            trace_str = "\n\n".join([traces_from_ancestor[key] for key in sorted_trace_keys])
+            log_content = "\n\n".join([header, trace_str])
+            log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
+            with open(log_file, 'w') as f:
+                f.write(log_content)
 
 
 def parse_args(default_file):

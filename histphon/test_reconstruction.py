@@ -212,7 +212,7 @@ def test_forms(lect_name,
         l2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{round(dist, 2)}]'
         trace = reflex.trace_changes()
         trace_str = l1 + '\n' + l2 + '\n' + trace
-        traces[(etymonPhon, concept, ancestor)] = trace_str
+        traces[(concept.lower(), hyp, ancestor, etymonPhon)] = trace_str
 
     for entry in correct:
         concept = entry["concept"]
@@ -251,7 +251,7 @@ def test_forms(lect_name,
         l2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
         trace = reflex.trace_changes()
         trace_str = l1 + '\n' + l2 + '\n' + trace
-        traces[(etymonPhon, concept, ancestor)] = trace_str
+        traces[(concept.lower(), hyp, ancestor, etymonPhon)] = trace_str
     sorted_trace_keys = sorted(list(traces.keys()))
     traces = "\n\n".join([traces[key] for key in sorted_trace_keys])
 

@@ -302,14 +302,18 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
+    
+    # First Anglo-Frisian /ɑ/-fronting
+    # <ā> /ɑː/ fronted to /æː/ unless followed by /m, n/
+    word.sub('ɑː(?![mn])', 'æː', description='First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/')
 
     # Anglo-Frisian "brightening" of /ɑ/ > /æ/
     # unless followed by a geminate, by a back vowel in the next syllable, or a nasal
     # NB: needs to apply at least twice (for "ash")
     for i in range(2):
         word.multisub(
-            patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])', r'ɑː(?!w|.̯)'],
-            repls=['æ', 'æː'],
+            patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
+            repls=['æ'],
             exception=[rf'(æ([{consonants}])\2)'],
             description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
 
@@ -461,6 +465,16 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         add_patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))'],
         add_repls=['æ'],
     )
+    
+    if word.in_region('Anglia'):
+        word.sub('æː', 'ɛː', description='Anglian: /æː/ > /ɛː/')
+
+    # /lθ, θl/ > /ld, dl/
+    word.multisub(
+        patterns=['lθ', 'θl'],
+        repls=['ld', 'dl'],
+        description='/lθ, θl/ > /ld, dl/'
+    )
 
     # Old English i-mutation (continuation of Germanic umlaut):
     # /æɑ̯, eo̯/ > /iy̯/ (later > /yː/)
@@ -479,8 +493,17 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     # /iu̯/ > /iy̯/
     word.sub('iu̯', 'iy̯')
 
-    # Final short /ɔ/ becomes /u/
-    word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
+    # /ɔ/ suffix is lost
+    word.sub('ɔ$', '', description='/ɔ/ suffix is lost')
+    # Resulting illicit final clusters resolved
+    word.multisub(
+        patterns=[rf'([{obstruents}])([θðβvf])$', rf'([θðβfv])(?![n])([{consonants}])$'],
+        repls=[r'\1\2e', r'\1e\2'],
+        description='Resulting final clusters resolved'
+    )
+    
+    # # Final short /ɔ/ becomes /u/
+    # word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
     # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
     # /ɔː/ > /oː/
@@ -500,8 +523,12 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
             r'([æeɛiɪyʏj]ː?)ɣɣ', r'ɣɣ(?=ˈ?[æeɛiɪyʏj])',
             r'([æeɛiɪyʏj]ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪyʏj])',
             r'([æeɛiɪyʏj]ː?)x', r'x(?=ˈ?[æeɛiɪyʏj])',
-            rf'([æeɛiɪyʏj]ː?)k+(?![{obstruents}])', r'k+(?=ˈ?[æeɛiɪyʏj])'],
-        repls=[r'\1ʝʝ', r'ʝʝ', r'\1ʝ', r'ʝ', r'\1ç', r'ç', r'\1ʧ', r'ʧ'],
+            r'kk(?=ˈ?[æeɛiɪyʏj])',
+            rf'([æeɛiɪyʏj]ː?)kk(?![{obstruents}])',
+            rf'([æeɛiɪyʏj]ː?)k(?![{obstruents}])',
+            r'k(?=ˈ?[æeɛiɪyʏj])',
+        ],
+        repls=[r'\1ʝʝ', r'ʝʝ', r'\1ʝ', r'ʝ', r'\1ç', r'ç', r'ʧʧ', r'\1ʧʧ', r'\1ʧ', r'ʧ'],
         description='Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels'
     )
 
@@ -536,18 +563,15 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         description='/sk, sʧ(i)/ > /ʃ(ʃ)/'
     )
 
-    # /lθ/ > /ld/
-    word.sub('lθ', 'ld')
-
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
-        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}])', r'^[fβv]', rf'[fβv](?=$|[{consonants}])'],
+        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}n])', r'^[fβv]', rf'[fβv](?!n)(?=$|[{consonants}])'],
         repls=[r'\1v', 'f', 'f'],
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
 
     # Intervocalic /θ/ > /ð/
-    word.sub(rf'([{vowels}][̯̃ː]*)θ(?=ˈ?[{vowels}])', r'\1ð', description='Intervocalic /θ/ > /ð/')
+    word.sub(rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', r'\1ð', description='Intervocalic /θ/ > /ð/')
 
     # /ʝ/ > /j/
     word.sub('ʝ', 'j')
@@ -652,7 +676,6 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
     )
 
     # Middle English stressed vowel changes
-    word.sub('ˈæː', 'ˈɛː', description='Stressed /æː/ > /ɛː/')
     word.sub(f'ˈɑː(?![{consonants}]*ɑ)', 'ˈɔː', description='Stressed /ɑː/ > /ɔː/') # unless followed by /ɑ/ in the next syllable, e.g. <name>
     word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/') # happens again, separate from Old English

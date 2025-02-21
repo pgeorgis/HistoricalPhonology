@@ -1,6 +1,6 @@
-Scots: 25.1% [142/566]
+Scots: 24.4% [138/566]
 Average 5.5 innovations
-Average similarity of predicted forms to etyma: 72.35%
+Average similarity of predicted forms to etyma: 71.97%
 
 Scots phones: 31 consonants, 27 vowels
 Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, pʰ, r, s, t, tʰ, v, w, x, z, ç, ð, ŋ, ɡ, ʃ, ʍ, ʤ, ʧ, θ
@@ -165,7 +165,7 @@ brˈuːðər > brˈøðər	/uː/ > /ø/
 brˈøðər		Final form
 
 <Proto-Germanic "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>Scots: */brˈɪʤ/ - /brˈɪɡ/ <brig> [-0.2]
+	>Scots: */brˈɪj/ - /brˈɪɡ/ <brig> [-0.2]
 brˈuɣjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
@@ -176,16 +176,23 @@ STAGE 3: NORTH SEA GERMANIC
 brˈuɣɣjɑː > brˈyɣɣjɑː	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 brˈyɣɣjɑː > brˈyɣɣɑː	/j/ is lost following two consonants
 STAGE 4: ANGLO-FRISIAN
-brˈyɣɣɑː > brˈyɣɣæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+brˈyɣɣɑː > brˈyɣɣæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 5: OLD ENGLISH
-brˈyɣɣæː > brˈyɣɣæ	Long vowels are shortened in unstressed syllables
-brˈyɣɣæ > brˈyʝʝæ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-brˈyʝʝæ > brˈyʤ	Anglian: /ʝʝ/ > /ʤ/ word finally only
-STAGE 6: MIDDLE ENGLISH
-brˈyʤ > brˈiʤ	Stressed /y(ː)/ > /i(ː)/
-STAGE 7: SCOTS
-brˈiʤ > brˈɪʤ	Short high and mid vowels laxen and/or lower
-brˈɪʤ		Final form
+brˈyɣɣæː > brˈyɣɣɛː	Anglian: /æː/ > /ɛː/
+brˈyɣɣɛː > brˈyɣɣɛ	Long vowels are shortened in unstressed syllables
+brˈyɣɣɛ > brˈyʝʝɛ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+brˈyʝʝɛ > brˈyjjɛ	/ʝ/ > /j/
+STAGE 6: LATE OLD ENGLISH
+brˈyjjɛ > brˈyjje	Unstressed vowel reduction
+STAGE 7: MIDDLE ENGLISH
+brˈyjje > brˈyje	Loss of gemination
+brˈyje > brˈije	Stressed /y(ː)/ > /i(ː)/
+brˈije > brˈijə	Unstressed vowels reduced to schwa
+STAGE 8: LATE MIDDLE ENGLISH
+brˈijə > brˈij	Loss of word-final schwa
+STAGE 9: SCOTS
+brˈij > brˈɪj	Short high and mid vowels laxen and/or lower
+brˈɪj		Final form
 
 <Old English "bridge": /brˈyʤ/ <bryċġ>
 	>Scots: */brˈɪʤ/ - /brˈɪɡ/ <brig> [-0.2]
@@ -196,8 +203,20 @@ STAGE 2: SCOTS
 brˈiʤ > brˈɪʤ	Short high and mid vowels laxen and/or lower
 brˈɪʤ		Final form
 
+<Old English "bread": /brˈæːɑ̯d/ <brēad>
+	>Scots: */brˈæd/ - /brˈed/ <breid> [-0.2]
+brˈæːɑ̯d		Etymon
+STAGE 1: MIDDLE ENGLISH
+brˈæːɑ̯d > brˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+brˈæːd > brˈaːd	Stressed /æ, ɑ/ merged to /a/
+STAGE 2: LATE MIDDLE ENGLISH
+brˈaːd > brˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+STAGE 3: SCOTS
+brˈæːd > brˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+brˈæd		Final form
+
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
-	>Scots: /brˈed/ <breid> (9 changes)
+	>Scots: */brˈæd/ - /brˈed/ <breid> [-0.2]
 brˈɑu̯ðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -207,12 +226,12 @@ brˈɑu̯d > brˈæɑ̯d	Diphthong height harmonization
 brˈæɑ̯d > brˈæːɑ̯d	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 brˈæːɑ̯d > brˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-brˈæːd > brˈɛːd	Stressed /æː/ > /ɛː/
+brˈæːd > brˈaːd	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-brˈɛːd > brˈeːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+brˈaːd > brˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-brˈeːd > brˈed	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-brˈed		Final form
+brˈæːd > brˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+brˈæd		Final form
 
 <Proto-Germanic "brother": /brˈɔːθɛːr/ <brōþēr>
 	>Scots: */brˈøðər/ - /brˈɪðər/ <brither> [-0.14]
@@ -369,11 +388,12 @@ STAGE 2: WEST GERMANIC
 bˈijɔ̃ > bˈijɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 bˈijɑː > bˈiːɑː	/ij/ > /iː~j/
 STAGE 3: ANGLO-FRISIAN
-bˈiːɑː > bˈiːæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+bˈiːɑː > bˈiːæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-bˈiːæː > bˈiːæ	Long vowels are shortened in unstressed syllables
+bˈiːæː > bˈiːɛː	Anglian: /æː/ > /ɛː/
+bˈiːɛː > bˈiːɛ	Long vowels are shortened in unstressed syllables
 STAGE 5: LATE OLD ENGLISH
-bˈiːæ > bˈiːe	Unstressed vowel reduction
+bˈiːɛ > bˈiːe	Unstressed vowel reduction
 bˈiːe > bˈiː	Hiatus resolution
 STAGE 6: LATE MIDDLE ENGLISH
 bˈiː > bˈiɪ̯	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
@@ -639,16 +659,16 @@ drˈɪɪ̯j > drˈəi̯j	/ɪɪ̯/ > /əi̯/
 drˈəi̯j		Final form
 
 <Old English "dream": /drˈæːɑ̯m/ <drēam>
-	>Scots: */drˈem/ - /drˈiːm/ <dream> [-0.33]
+	>Scots: */drˈæm/ - /drˈiːm/ <dream> [-0.33]
 drˈæːɑ̯m		Etymon
 STAGE 1: MIDDLE ENGLISH
 drˈæːɑ̯m > drˈæːm	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-drˈæːm > drˈɛːm	Stressed /æː/ > /ɛː/
+drˈæːm > drˈaːm	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-drˈɛːm > drˈeːm	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+drˈaːm > drˈæːm	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-drˈeːm > drˈem	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-drˈem		Final form
+drˈæːm > drˈæm	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+drˈæm		Final form
 
 <Proto-Germanic "dream": /drˈɑu̯mijɑnɑ̃/ <draumijaną>
 	>Scots: */drˈɛmj/ - /drˈiːm/ <dream> [-0.5]
@@ -671,7 +691,7 @@ drˈemj > drˈɛmj	Short high and mid vowels laxen and/or lower
 drˈɛmj		Final form
 
 <Proto-Germanic "dream": /drˈɑu̯mɑz/ <draumaz>
-	>Scots: */drˈem/ - /drˈiːm/ <dream> [-0.33]
+	>Scots: */drˈæm/ - /drˈiːm/ <dream> [-0.33]
 drˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
 drˈɑu̯mɑz > drˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
@@ -681,12 +701,12 @@ drˈɑu̯m > drˈæɑ̯m	Diphthong height harmonization
 drˈæɑ̯m > drˈæːɑ̯m	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 drˈæːɑ̯m > drˈæːm	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-drˈæːm > drˈɛːm	Stressed /æː/ > /ɛː/
+drˈæːm > drˈaːm	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-drˈɛːm > drˈeːm	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+drˈaːm > drˈæːm	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-drˈeːm > drˈem	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-drˈem		Final form
+drˈæːm > drˈæm	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+drˈæm		Final form
 
 <Proto-Germanic "dry": /drˈɑu̯ɣiz/ <draugiz>
 	>Scots: */drˈəi̯j/ - /drˈaɪ̯/ <dry> [-0.43]
@@ -827,12 +847,13 @@ dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 dˈuːβɔ̃ > dˈuːβɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-dˈuːβɑː > dˈuːβæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+dˈuːβɑː > dˈuːβæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-dˈuːβæː > dˈuːβæ	Long vowels are shortened in unstressed syllables
-dˈuːβæ > dˈuːvæ	/β/ merged with /v/ intervocalically, /f/ elsewhere
+dˈuːβæː > dˈuːβɛː	Anglian: /æː/ > /ɛː/
+dˈuːβɛː > dˈuːβɛ	Long vowels are shortened in unstressed syllables
+dˈuːβɛ > dˈuːvɛ	/β/ merged with /v/ intervocalically, /f/ elsewhere
 STAGE 5: LATE OLD ENGLISH
-dˈuːvæ > dˈuːve	Unstressed vowel reduction
+dˈuːvɛ > dˈuːve	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 dˈuːve > dˈuːvə	Unstressed vowels reduced to schwa
 STAGE 7: LATE MIDDLE ENGLISH
@@ -850,30 +871,42 @@ dˈæːi̯ > dˈæːɪ̯	Short high and mid vowels laxen and/or lower
 dˈæːɪ̯ > dˈæɪ̯	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 dˈæɪ̯		Final form
 
+<Old English "dead": /dˈæːɑ̯d/ <dēad>
+	>Scots: */dˈæd/ - /dˈed/ <deid> [-0.25]
+dˈæːɑ̯d		Etymon
+STAGE 1: MIDDLE ENGLISH
+dˈæːɑ̯d > dˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+dˈæːd > dˈaːd	Stressed /æ, ɑ/ merged to /a/
+STAGE 2: LATE MIDDLE ENGLISH
+dˈaːd > dˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+STAGE 3: SCOTS
+dˈæːd > dˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+dˈæd		Final form
+
 <Old English "deadly": /dˈæːɑ̯dliːʧ/ <dēadlīċ>
-	>Scots: */dˈedləʧ/ - /dˈedlɪ/ <deidly> [-0.29]
+	>Scots: */dˈædləʧ/ - /dˈedlɪ/ <deidly> [-0.43]
 dˈæːɑ̯dliːʧ		Etymon
 STAGE 1: MIDDLE ENGLISH
 dˈæːɑ̯dliːʧ > dˈæːdliːʧ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-dˈæːdliːʧ > dˈɛːdliːʧ	Stressed /æː/ > /ɛː/
-dˈɛːdliːʧ > dˈɛːdləʧ	Unstressed vowels reduced to schwa
+dˈæːdliːʧ > dˈaːdliːʧ	Stressed /æ, ɑ/ merged to /a/
+dˈaːdliːʧ > dˈaːdləʧ	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-dˈɛːdləʧ > dˈeːdləʧ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+dˈaːdləʧ > dˈæːdləʧ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-dˈeːdləʧ > dˈedləʧ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-dˈedləʧ		Final form
+dˈæːdləʧ > dˈædləʧ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+dˈædləʧ		Final form
 
 <Old English "death": /dˈæːɑ̯θ/ <dēaþ>
-	>Scots: */dˈeθ/ - /dˈeːθ/ <daith> [-0.2]
+	>Scots: */dˈæθ/ - /dˈeːθ/ <daith> [-0.4]
 dˈæːɑ̯θ		Etymon
 STAGE 1: MIDDLE ENGLISH
 dˈæːɑ̯θ > dˈæːθ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-dˈæːθ > dˈɛːθ	Stressed /æː/ > /ɛː/
+dˈæːθ > dˈaːθ	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-dˈɛːθ > dˈeːθ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+dˈaːθ > dˈæːθ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-dˈeːθ > dˈeθ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-dˈeθ		Final form
+dˈæːθ > dˈæθ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+dˈæθ		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
 	>Scots: */dˈɔɣ̥/ - /dˈex/ <daich> [-0.6]
@@ -916,7 +949,7 @@ dˈedləʧ > dˈɛdləʧ	Short high and mid vowels laxen and/or lower
 dˈɛdləʧ		Final form
 
 <Proto-Germanic "dead": /dˈɑu̯ðɑz/ <daudaz>
-	>Scots: /dˈed/ <deid> (10 changes)
+	>Scots: */dˈæd/ - /dˈed/ <deid> [-0.25]
 dˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯ðɑz > dˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -927,15 +960,15 @@ dˈɑu̯d > dˈæɑ̯d	Diphthong height harmonization
 dˈæɑ̯d > dˈæːɑ̯d	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 dˈæːɑ̯d > dˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-dˈæːd > dˈɛːd	Stressed /æː/ > /ɛː/
+dˈæːd > dˈaːd	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-dˈɛːd > dˈeːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+dˈaːd > dˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-dˈeːd > dˈed	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-dˈed		Final form
+dˈæːd > dˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+dˈæd		Final form
 
 <Proto-Germanic "death": /dˈɑu̯θuz/ <dauþuz>
-	>Scots: */dˈeːð/ - /dˈeːθ/ <daith> [-0.2]
+	>Scots: */dˈæːð/ - /dˈeːθ/ <daith> [-0.4]
 dˈɑu̯θuz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑu̯θuz > dˈɑu̯θu	Loss of word final /-(i)z/ suffix
@@ -945,12 +978,12 @@ dˈæɑ̯θu > dˈæɑ̯ðu	Intervocalic /θ/ > /ð/
 dˈæɑ̯ðu > dˈæːɑ̯ðu	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 dˈæːɑ̯ðu > dˈæːðu	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-dˈæːðu > dˈɛːðu	Stressed /æː/ > /ɛː/
-dˈɛːðu > dˈɛːðə	Unstressed vowels reduced to schwa
+dˈæːðu > dˈaːðu	Stressed /æ, ɑ/ merged to /a/
+dˈaːðu > dˈaːðə	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-dˈɛːðə > dˈɛːð	Loss of word-final schwa
-dˈɛːð > dˈeːð	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-dˈeːð		Final form
+dˈaːðə > dˈaːð	Loss of word-final schwa
+dˈaːð > dˈæːð	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+dˈæːð		Final form
 
 <Proto-Germanic "day": /dˈɑɣɑz/ <dagaz>
 	>Scots: */dˈæɪ̯/ - /dˈeː/ <day> [-0.6]
@@ -1009,15 +1042,15 @@ flˈiːɣ > flˈiɣ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v,
 flˈiɣ		Final form
 
 <Old English "flesh": /flˈæːʃ/ <flǣsċ>
-	>Scots: */flˈeʃ/ - /flˈɛʃ/ <flesh> [-0.2]
+	>Scots: */flˈæʃ/ - /flˈɛʃ/ <flesh> [-0.2]
 flˈæːʃ		Etymon
 STAGE 1: MIDDLE ENGLISH
-flˈæːʃ > flˈɛːʃ	Stressed /æː/ > /ɛː/
+flˈæːʃ > flˈaːʃ	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-flˈɛːʃ > flˈeːʃ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+flˈaːʃ > flˈæːʃ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-flˈeːʃ > flˈeʃ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-flˈeʃ		Final form
+flˈæːʃ > flˈæʃ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+flˈæʃ		Final form
 
 <Old English "free": /frˈeːo̯/ <frēo>
 	>Scots: /frˈiː/ <free> (3 changes)
@@ -1198,17 +1231,17 @@ fˈɪɪ̯r > fˈəi̯r	/ɪɪ̯/ > /əi̯/
 fˈəi̯r		Final form
 
 <Old English "father": /fˈæder/ <fæder>
-	>Scots: */fˈedər/ - /fˈeːðər/ <faither> [-0.29]
+	>Scots: */fˈædər/ - /fˈeːðər/ <faither> [-0.43]
 fˈæder		Etymon
 STAGE 1: MIDDLE ENGLISH
 fˈæder > fˈæːder	Lengthening of stressed short vowels in open syllables
-fˈæːder > fˈɛːder	Stressed /æː/ > /ɛː/
-fˈɛːder > fˈɛːdər	Unstressed vowels reduced to schwa
+fˈæːder > fˈaːder	Stressed /æ, ɑ/ merged to /a/
+fˈaːder > fˈaːdər	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-fˈɛːdər > fˈeːdər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+fˈaːdər > fˈæːdər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-fˈeːdər > fˈedər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-fˈedər		Final form
+fˈæːdər > fˈædər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+fˈædər		Final form
 
 <Old English "fast": /fˈæst/ <fæst>
 	>Scots: */fˈast/ - /fˈɛst/ <fest> [-0.2]
@@ -1283,29 +1316,38 @@ STAGE 1: LATE MIDDLE ENGLISH
 hˈuːs > hˈʊu̯s	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 hˈʊu̯s		Final form
 
+<Old English "hair": /hˈæːr/ <hǣr>
+	>Scots: */hˈæːr/ - /hˈeːr/ <hair> [-0.2]
+hˈæːr		Etymon
+STAGE 1: MIDDLE ENGLISH
+hˈæːr > hˈaːr	Stressed /æ, ɑ/ merged to /a/
+STAGE 2: LATE MIDDLE ENGLISH
+hˈaːr > hˈæːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈæːr		Final form
+
 <Old English "head": /hˈæːɑ̯vod/ <hēafod>
-	>Scots: */hˈeːvəd/ - /hˈid/ <heid> [-0.57]
+	>Scots: */hˈæːvəd/ - /hˈid/ <heid> [-0.57]
 hˈæːɑ̯vod		Etymon
 STAGE 1: MIDDLE ENGLISH
 hˈæːɑ̯vod > hˈæːvod	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-hˈæːvod > hˈɛːvod	Stressed /æː/ > /ɛː/
-hˈɛːvod > hˈɛːvəd	Unstressed vowels reduced to schwa
+hˈæːvod > hˈaːvod	Stressed /æ, ɑ/ merged to /a/
+hˈaːvod > hˈaːvəd	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-hˈɛːvəd > hˈeːvəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-hˈeːvəd		Final form
+hˈaːvəd > hˈæːvəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈæːvəd		Final form
 
 <Old English "high": /hˈæːɑ̯x/ <hēah>
-	>Scots: */hˈeç/ - /hˈiç/ <heech> [-0.25]
+	>Scots: */hˈæç/ - /hˈiç/ <heech> [-0.25]
 hˈæːɑ̯x		Etymon
 STAGE 1: MIDDLE ENGLISH
 hˈæːɑ̯x > hˈæːx	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-hˈæːx > hˈɛːx	Stressed /æː/ > /ɛː/
+hˈæːx > hˈaːx	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-hˈɛːx > hˈeːx	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈaːx > hˈæːx	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-hˈeːx > hˈeːç	/x/ palatalizes to /ç/ adjacent to front vowels and /j/
-hˈeːç > hˈeç	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-hˈeç		Final form
+hˈæːx > hˈæːç	/x/ palatalizes to /ç/ adjacent to front vowels and /j/
+hˈæːç > hˈæç	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+hˈæç		Final form
 
 <Old English "have": /hˈɑbbɑn/ <habban>
 	>Scots: */hˈab/ - /hˈeː/ <hae> [-0.5]
@@ -1339,33 +1381,33 @@ hˈaːr > hˈæːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, u
 hˈæːr		Final form
 
 <Old English "hate": /hˈɑtiɑn/ <hatian>
-	>Scots: */hˈetə/ - /hˈet/ <hate> [-0.2]
+	>Scots: */hˈætə/ - /hˈet/ <hate> [-0.4]
 hˈɑtiɑn		Etymon
 STAGE 1: MIDDLE ENGLISH
 hˈɑtiɑn > hˈætiɑn	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 hˈætiɑn > hˈæːtiɑn	Lengthening of stressed short vowels in open syllables
-hˈæːtiɑn > hˈɛːtiɑn	Stressed /æː/ > /ɛː/
-hˈɛːtiɑn > hˈɛːtəən	Unstressed vowels reduced to schwa
+hˈæːtiɑn > hˈaːtiɑn	Stressed /æ, ɑ/ merged to /a/
+hˈaːtiɑn > hˈaːtəən	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-hˈɛːtəən > hˈɛːtəə	Verbal /-ən/ suffix reduces to /-ə/
-hˈɛːtəə > hˈɛːtə	Loss of word-final schwa
-hˈɛːtə > hˈeːtə	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈaːtəən > hˈaːtəə	Verbal /-ən/ suffix reduces to /-ə/
+hˈaːtəə > hˈaːtə	Loss of word-final schwa
+hˈaːtə > hˈæːtə	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-hˈeːtə > hˈetə	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-hˈetə		Final form
+hˈæːtə > hˈætə	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+hˈætə		Final form
 
 <Old English "holy": /hˈɑːlij/ <hāliġ>
-	>Scots: */hˈeləj/ - /hˈɛli/ <haly> [-0.5]
+	>Scots: */hˈæləj/ - /hˈɛli/ <haly> [-0.5]
 hˈɑːlij		Etymon
 STAGE 1: MIDDLE ENGLISH
 hˈɑːlij > hˈæːlij	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-hˈæːlij > hˈɛːlij	Stressed /æː/ > /ɛː/
-hˈɛːlij > hˈɛːləj	Unstressed vowels reduced to schwa
+hˈæːlij > hˈaːlij	Stressed /æ, ɑ/ merged to /a/
+hˈaːlij > hˈaːləj	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-hˈɛːləj > hˈeːləj	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈaːləj > hˈæːləj	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-hˈeːləj > hˈeləj	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-hˈeləj		Final form
+hˈæːləj > hˈæləj	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+hˈæləj		Final form
 
 <Old English "home": /hˈɑːm/ <hām>
 	>Scots: */hˈɔm/ - /hˈem/ <hame> [-0.25]
@@ -1463,33 +1505,34 @@ jˈærn > jˈarn	Stressed /æ, ɑ/ merged to /a/
 jˈarn		Final form
 
 <Old English "year": /jˈæːɑ̯r/ <ġēar>
-	>Scots: */jˈeːr/ - /jˈiːr/ <year> [-0.2]
+	>Scots: */jˈæːr/ - /jˈiːr/ <year> [-0.2]
 jˈæːɑ̯r		Etymon
 STAGE 1: MIDDLE ENGLISH
 jˈæːɑ̯r > jˈæːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-jˈæːr > jˈɛːr	Stressed /æː/ > /ɛː/
+jˈæːr > jˈaːr	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-jˈɛːr > jˈeːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-jˈeːr		Final form
+jˈaːr > jˈæːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+jˈæːr		Final form
 
 <Proto-Germanic "year": /jˈɛːrɑ̃/ <jērą>
-	>Scots: */jˈeːr/ - /jˈiːr/ <year> [-0.2]
+	>Scots: /jˈiːr/ <year> (9 changes)
 jˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 jˈɛːrɑ̃ > jˈɑːrɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 jˈɑːrɑ̃ > jˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: ANGLO-FRISIAN
-jˈɑːr > jˈæːr	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+jˈɑːr > jˈæːr	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-jˈæːr > jˈæːu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-jˈæːu̯r > jˈæːɑ̯r	Diphthong height harmonization
+jˈæːr > jˈɛːr	Anglian: /æː/ > /ɛː/
+jˈɛːr > jˈɛːu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+jˈɛːu̯r > jˈeːo̯r	Diphthong height harmonization
 STAGE 5: MIDDLE ENGLISH
-jˈæːɑ̯r > jˈæːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-jˈæːr > jˈɛːr	Stressed /æː/ > /ɛː/
+jˈeːo̯r > jˈøːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+jˈøːr > jˈeːr	Stressed /ø(ː)/ > /e(ː)/
 STAGE 6: LATE MIDDLE ENGLISH
-jˈɛːr > jˈeːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-jˈeːr		Final form
+jˈeːr > jˈiːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+jˈiːr		Final form
 
 <Proto-Germanic "knee": /knˈewɑ̃/ <knewą>
 	>Scots: */knˈiw/ - /knˈiː/ <knee> [-0.2]
@@ -1585,12 +1628,13 @@ kʷˈenɔ̃ː > kʷˈenɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 kʷˈenɔ̃ > kʷˈenɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-kʷˈenɑː > kʷˈenæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+kʷˈenɑː > kʷˈenæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
 kʷˈenæː > kwˈenæː	Initial /kʷ/ > /kw/, else > /k/
-kwˈenæː > kwˈenæ	Long vowels are shortened in unstressed syllables
+kwˈenæː > kwˈenɛː	Anglian: /æː/ > /ɛː/
+kwˈenɛː > kwˈenɛ	Long vowels are shortened in unstressed syllables
 STAGE 5: LATE OLD ENGLISH
-kwˈenæ > kwˈene	Unstressed vowel reduction
+kwˈenɛ > kwˈene	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 kwˈene > kwˈeːne	Lengthening of stressed short vowels in open syllables
 kwˈeːne > kwˈeːnə	Unstressed vowels reduced to schwa
@@ -2010,23 +2054,23 @@ lˈiːu̯xt > lˈiu̯xt	Scottish vowel length rule: /Vː/ > /i/ except before /r
 lˈiu̯xt		Final form
 
 <Proto-Germanic "liver": /lˈiβrɔː/ <librō>
-	>Scots: */lˈəi̯fr/ - /lˈɪvər/ <liver> [-0.57]
+	>Scots: */lˈəi̯vər/ - /lˈɪvər/ <liver> [-0.38]
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD ENGLISH
-lˈiβrɔ > lˈiβru	Final short /ɔ/ becomes /u/
-lˈiβru > lˈifru	/β/ merged with /v/ intervocalically, /f/ elsewhere
+lˈiβrɔ > lˈiβr	/ɔ/ suffix is lost
+lˈiβr > lˈiβer	Resulting final clusters resolved
+lˈiβer > lˈiver	/β/ merged with /v/ intervocalically, /f/ elsewhere
 STAGE 3: MIDDLE ENGLISH
-lˈifru > lˈiːfru	Lengthening of stressed short vowels in open syllables
-lˈiːfru > lˈiːfrə	Unstressed vowels reduced to schwa
+lˈiver > lˈiːver	Lengthening of stressed short vowels in open syllables
+lˈiːver > lˈiːvər	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-lˈiːfrə > lˈiːfr	Loss of word-final schwa
-lˈiːfr > lˈiɪ̯fr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+lˈiːvər > lˈiɪ̯vər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-lˈiɪ̯fr > lˈɪɪ̯fr	Short high and mid vowels laxen and/or lower
-lˈɪɪ̯fr > lˈəi̯fr	/ɪɪ̯/ > /əi̯/
-lˈəi̯fr		Final form
+lˈiɪ̯vər > lˈɪɪ̯vər	Short high and mid vowels laxen and/or lower
+lˈɪɪ̯vər > lˈəi̯vər	/ɪɪ̯/ > /əi̯/
+lˈəi̯vər		Final form
 
 <Old English "louse": /lˈuːs/ <lūs>
 	>Scots: */lˈʊu̯s/ - /lˈus/ <loose> [-0.33]
@@ -2046,16 +2090,16 @@ lˈuːz̥ > lˈʊu̯z̥	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, �
 lˈʊu̯z̥		Final form
 
 <Old English "leaf": /lˈæːɑ̯f/ <lēaf>
-	>Scots: */lˈef/ - /lˈif/ <leaf> [-0.25]
+	>Scots: */lˈæf/ - /lˈif/ <leaf> [-0.25]
 lˈæːɑ̯f		Etymon
 STAGE 1: MIDDLE ENGLISH
 lˈæːɑ̯f > lˈæːf	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-lˈæːf > lˈɛːf	Stressed /æː/ > /ɛː/
+lˈæːf > lˈaːf	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-lˈɛːf > lˈeːf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+lˈaːf > lˈæːf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-lˈeːf > lˈef	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-lˈef		Final form
+lˈæːf > lˈæf	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+lˈæf		Final form
 
 <Old English "lamb": /lˈɑmb/ <lamb>
 	>Scots: */lˈamb/ - /lˈam/ <lamm> [-0.2]
@@ -2091,7 +2135,7 @@ lˈɑnd > lˈand	Stressed /æ, ɑ/ merged to /a/
 lˈand		Final form
 
 <Proto-Germanic "leaf": /lˈɑu̯βɑ̃/ <laubą>
-	>Scots: */lˈef/ - /lˈif/ <leaf> [-0.25]
+	>Scots: */lˈæf/ - /lˈif/ <leaf> [-0.25]
 lˈɑu̯βɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑu̯βɑ̃ > lˈɑu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2101,12 +2145,12 @@ lˈæɑ̯β > lˈæɑ̯f	/β/ merged with /v/ intervocalically, /f/ elsewhere
 lˈæɑ̯f > lˈæːɑ̯f	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 lˈæːɑ̯f > lˈæːf	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-lˈæːf > lˈɛːf	Stressed /æː/ > /ɛː/
+lˈæːf > lˈaːf	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-lˈɛːf > lˈeːf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+lˈaːf > lˈæːf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-lˈeːf > lˈef	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-lˈef		Final form
+lˈæːf > lˈæf	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+lˈæf		Final form
 
 <Proto-Germanic "long": /lˈɑŋɡɑz/ <langaz>
 	>Scots: /lˈaŋ/ <lang> (4 changes)
@@ -2135,20 +2179,20 @@ lˈeçx > lˈɛçx	Short high and mid vowels laxen and/or lower
 lˈɛçx		Final form
 
 <Old English "leap": /l̥ˈæːɑ̯pɑn/ <hlēapan>
-	>Scots: */lˈep/ - /lˈip/ <leap> [-0.25]
+	>Scots: */lˈæp/ - /lˈip/ <leap> [-0.25]
 l̥ˈæːɑ̯pɑn		Etymon
 STAGE 1: MIDDLE ENGLISH
 l̥ˈæːɑ̯pɑn > lˈæːɑ̯pɑn	/l̥, r̥, n̥/ merged with voiced equivalents /l, r, n/
 lˈæːɑ̯pɑn > lˈæːpɑn	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-lˈæːpɑn > lˈɛːpɑn	Stressed /æː/ > /ɛː/
-lˈɛːpɑn > lˈɛːpən	Unstressed vowels reduced to schwa
+lˈæːpɑn > lˈaːpɑn	Stressed /æ, ɑ/ merged to /a/
+lˈaːpɑn > lˈaːpən	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-lˈɛːpən > lˈɛːpə	Verbal /-ən/ suffix reduces to /-ə/
-lˈɛːpə > lˈɛːp	Loss of word-final schwa
-lˈɛːp > lˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+lˈaːpən > lˈaːpə	Verbal /-ən/ suffix reduces to /-ə/
+lˈaːpə > lˈaːp	Loss of word-final schwa
+lˈaːp > lˈæːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-lˈeːp > lˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-lˈep		Final form
+lˈæːp > lˈæp	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+lˈæp		Final form
 
 <Proto-Germanic "milk": /mˈeluks/ <meluks>
 	>Scots: */mˈilək/ - /mˈɪlk/ <milk> [-0.33]
@@ -2388,9 +2432,9 @@ mˈɛːnɔː > mˈɑːnɔː	/ɛː/ > /ɑː/
 STAGE 2: ANGLO-FRISIAN
 mˈɑːnɔː > mˈæːnɔː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD ENGLISH
-mˈæːnɔː > mˈæːnɑ	Final long /ɔː/ becomes /ɑ/
+mˈæːnɔː > mˈɛːnɔː	Anglian: /æː/ > /ɛː/
+mˈɛːnɔː > mˈɛːnɑ	Final long /ɔː/ becomes /ɑ/
 STAGE 4: MIDDLE ENGLISH
-mˈæːnɑ > mˈɛːnɑ	Stressed /æː/ > /ɛː/
 mˈɛːnɑ > mˈɛːnə	Unstressed vowels reduced to schwa
 STAGE 5: LATE MIDDLE ENGLISH
 mˈɛːnə > mˈɛːn	Loss of word-final schwa
@@ -2409,12 +2453,13 @@ STAGE 2: WEST GERMANIC
 mˈɑːnɔθs > mˈɑːnɔθ	Loss of word final /-(i)z/ suffix
 STAGE 3: ANGLO-FRISIAN
 mˈɑːnɔθ > mˈæːnɔθ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-STAGE 4: MIDDLE ENGLISH
-mˈæːnɔθ > mˈɛːnɔθ	Stressed /æː/ > /ɛː/
+STAGE 4: OLD ENGLISH
+mˈæːnɔθ > mˈɛːnɔθ	Anglian: /æː/ > /ɛː/
+STAGE 5: MIDDLE ENGLISH
 mˈɛːnɔθ > mˈɛːnəθ	Unstressed vowels reduced to schwa
-STAGE 5: LATE MIDDLE ENGLISH
+STAGE 6: LATE MIDDLE ENGLISH
 mˈɛːnəθ > mˈeːnəθ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-STAGE 6: SCOTS
+STAGE 7: SCOTS
 mˈeːnəθ > mˈenəθ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 mˈenəθ		Final form
 
@@ -2519,13 +2564,18 @@ nˈuːz > nˈøz	/uː/ > /ø/
 nˈøz		Final form
 
 <Proto-Germanic "north": /nˈurθrɑ̃/ <nurþrą>
-	>Scots: */nˈorθr/ - /nˈorθ/ <north> [-0.17]
+	>Scots: */nˈorðər/ - /nˈorθ/ <north> [-0.43]
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 nˈorθrɑ̃ > nˈorθr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-nˈorθr		Final form
+STAGE 3: OLD ENGLISH
+nˈorθr > nˈorθer	Resulting final clusters resolved
+nˈorθer > nˈorðer	Intervocalic /θ/ > /ð/
+STAGE 4: MIDDLE ENGLISH
+nˈorðer > nˈorðər	Unstressed vowels reduced to schwa
+nˈorðər		Final form
 
 <Old English "fingernail": /nˈæjɫ/ <næġl>
 	>Scots: */nˈæɪ̯w/ - /nˈel/ <nail> [-0.67]
@@ -2539,16 +2589,16 @@ nˈæːɪ̯w > nˈæɪ̯w	Scottish vowel length rule: /Vː/ > /i/ except before 
 nˈæɪ̯w		Final form
 
 <Old English "needle": /nˈæːdɫ/ <nǣdl>
-	>Scots: */nˈedw/ - /nˈidl̩/ <nidl> [-0.5]
+	>Scots: */nˈædw/ - /nˈidl̩/ <nidl> [-0.5]
 nˈæːdɫ		Etymon
 STAGE 1: MIDDLE ENGLISH
-nˈæːdɫ > nˈɛːdɫ	Stressed /æː/ > /ɛː/
+nˈæːdɫ > nˈaːdɫ	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-nˈɛːdɫ > nˈeːdɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+nˈaːdɫ > nˈæːdɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-nˈeːdɫ > nˈeːdw	/l/ > /w/ in syllable coda
-nˈeːdw > nˈedw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-nˈedw		Final form
+nˈæːdɫ > nˈæːdw	/l/ > /w/ in syllable coda
+nˈæːdw > nˈædw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+nˈædw		Final form
 
 <Old English "naked": /nˈɑkod/ <nacod>
 	>Scots: */nˈɔkəd/ - /nˈekət/ <nakit> [-0.33]
@@ -2562,7 +2612,7 @@ nˈɔːkəd > nˈɔkəd	Scottish vowel length rule: /Vː/ > /i/ except before /r
 nˈɔkəd		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Scots: */nˈeʧəd/ - /nˈekət/ <nakit> [-0.33]
+	>Scots: */nˈæʧəd/ - /nˈekət/ <nakit> [-0.5]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -2577,13 +2627,13 @@ STAGE 4: LATE OLD ENGLISH
 nˈæʧæd > nˈæʧed	Unstressed vowel reduction
 STAGE 5: MIDDLE ENGLISH
 nˈæʧed > nˈæːʧed	Lengthening of stressed short vowels in open syllables
-nˈæːʧed > nˈɛːʧed	Stressed /æː/ > /ɛː/
-nˈɛːʧed > nˈɛːʧəd	Unstressed vowels reduced to schwa
+nˈæːʧed > nˈaːʧed	Stressed /æ, ɑ/ merged to /a/
+nˈaːʧed > nˈaːʧəd	Unstressed vowels reduced to schwa
 STAGE 6: LATE MIDDLE ENGLISH
-nˈɛːʧəd > nˈeːʧəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+nˈaːʧəd > nˈæːʧəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 7: SCOTS
-nˈeːʧəd > nˈeʧəd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-nˈeʧəd		Final form
+nˈæːʧəd > nˈæʧəd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+nˈæʧəd		Final form
 
 <Old English "name": /nˈɑmɑ/ <nama>
 	>Scots: */nˈæm/ - /nˈem/ <name> [-0.25]
@@ -2618,21 +2668,18 @@ nˈæːm > nˈæm	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, �
 nˈæm		Final form
 
 <Proto-Germanic "nose": /nˈɑsɔː/ <nasō>
-	>Scots: */nˈɔːz/ - /nˈoːz/ <nose> [-0.2]
+	>Scots: */nˈaz̥/ - /nˈoːz/ <nose> [-0.6]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 nˈɑsɔ > nˈɑzɔ	Postvocalic /s/ is voiced to /z/
 STAGE 3: OLD ENGLISH
-nˈɑzɔ > nˈɑzu	Final short /ɔ/ becomes /u/
+nˈɑzɔ > nˈɑz	/ɔ/ suffix is lost
+nˈɑz > nˈɑz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 4: MIDDLE ENGLISH
-nˈɑzu > nˈɑːzu	Lengthening of stressed short vowels in open syllables
-nˈɑːzu > nˈɔːzu	Stressed /ɑː/ > /ɔː/
-nˈɔːzu > nˈɔːzə	Unstressed vowels reduced to schwa
-STAGE 5: LATE MIDDLE ENGLISH
-nˈɔːzə > nˈɔːz	Loss of word-final schwa
-nˈɔːz		Final form
+nˈɑz̥ > nˈaz̥	Stressed /æ, ɑ/ merged to /a/
+nˈaz̥		Final form
 
 <Proto-Germanic "night": /nˈɑxts/ <nahts>
 	>Scots: */nˈaçt/ - /nˈɪçt/ <nicht> [-0.2]
@@ -2688,25 +2735,25 @@ nˈiːst > nˈist	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, �
 nˈist		Final form
 
 <Proto-Germanic "needle": /nˈɛːθlɔː/ <nēþlō>
-	>Scots: */nˈeθw/ - /nˈidl̩/ <nidl> [-0.67]
+	>Scots: */nˈedw/ - /nˈidl̩/ <nidl> [-0.5]
 nˈɛːθlɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːθlɔː > nˈɛːθlɔ	Long vowels are shortened in unstressed syllables
 nˈɛːθlɔ > nˈɑːθlɔ	/ɛː/ > /ɑː/
 STAGE 2: ANGLO-FRISIAN
-nˈɑːθlɔ > nˈæːθlɔ	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+nˈɑːθlɔ > nˈæːθlɔ	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 3: OLD ENGLISH
-nˈæːθlɔ > nˈæːθlu	Final short /ɔ/ becomes /u/
-STAGE 4: MIDDLE ENGLISH
-nˈæːθlu > nˈɛːθlu	Stressed /æː/ > /ɛː/
-nˈɛːθlu > nˈɛːθlə	Unstressed vowels reduced to schwa
+nˈæːθlɔ > nˈɛːθlɔ	Anglian: /æː/ > /ɛː/
+nˈɛːθlɔ > nˈɛːdlɔ	/lθ, θl/ > /ld, dl/
+nˈɛːdlɔ > nˈɛːdl	/ɔ/ suffix is lost
+STAGE 4: LATE OLD ENGLISH
+nˈɛːdl > nˈɛːdɫ	/l/ darkens in syllable coda
 STAGE 5: LATE MIDDLE ENGLISH
-nˈɛːθlə > nˈɛːθl	Loss of word-final schwa
-nˈɛːθl > nˈeːθl	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+nˈɛːdɫ > nˈeːdɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
-nˈeːθl > nˈeːθw	/l/ > /w/ in syllable coda
-nˈeːθw > nˈeθw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-nˈeθw		Final form
+nˈeːdɫ > nˈeːdw	/l/ > /w/ in syllable coda
+nˈeːdw > nˈedw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+nˈedw		Final form
 
 <Old English "nut": /n̥ˈutu/ <hnutu>
 	>Scots: */nˈʊu̯t/ - /nˈɪt/ <nit> [-0.5]
@@ -2869,16 +2916,16 @@ rˈɪɪ̯ʧ > rˈəi̯ʧ	/ɪɪ̯/ > /əi̯/
 rˈəi̯ʧ		Final form
 
 <Old English "red": /rˈæːɑ̯d/ <rēad>
-	>Scots: */rˈed/ - /rˈid/ <reid> [-0.25]
+	>Scots: */rˈæd/ - /rˈid/ <reid> [-0.25]
 rˈæːɑ̯d		Etymon
 STAGE 1: MIDDLE ENGLISH
 rˈæːɑ̯d > rˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-rˈæːd > rˈɛːd	Stressed /æː/ > /ɛː/
+rˈæːd > rˈaːd	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-rˈɛːd > rˈeːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+rˈaːd > rˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-rˈeːd > rˈed	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-rˈed		Final form
+rˈæːd > rˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+rˈæd		Final form
 
 <Proto-Germanic "smoke": /rˈɑu̯kiz/ <raukiz>
 	>Scots: */rˈiʧ/ - /rˈik/ <reek> [-0.25]
@@ -2904,7 +2951,7 @@ rˈiːʧ > rˈiʧ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, �
 rˈiʧ		Final form
 
 <Proto-Germanic "red": /rˈɑu̯ðɑz/ <raudaz>
-	>Scots: */rˈed/ - /rˈid/ <reid> [-0.25]
+	>Scots: */rˈæd/ - /rˈid/ <reid> [-0.25]
 rˈɑu̯ðɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈɑu̯ðɑz > rˈɑu̯ðɑ	Loss of word final /-z/ suffix
@@ -2915,12 +2962,12 @@ rˈɑu̯d > rˈæɑ̯d	Diphthong height harmonization
 rˈæɑ̯d > rˈæːɑ̯d	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 rˈæːɑ̯d > rˈæːd	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-rˈæːd > rˈɛːd	Stressed /æː/ > /ɛː/
+rˈæːd > rˈaːd	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-rˈɛːd > rˈeːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+rˈaːd > rˈæːd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-rˈeːd > rˈed	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-rˈed		Final form
+rˈæːd > rˈæd	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+rˈæd		Final form
 
 <Old English "ridge": /r̥ˈyʤ/ <hryċġ>
 	>Scots: */rˈɪʤ/ - /rˈɪɡ/ <rig> [-0.25]
@@ -3074,46 +3121,45 @@ skˈɛːpɑ̃ > skˈɑːpɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 skˈɑːpɑ̃ > skˈɑːp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: ANGLO-FRISIAN
-skˈɑːp > skˈæːp	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+skˈɑːp > skˈæːp	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-skˈæːp > sʧˈæːp	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-sʧˈæːp > ʃˈæːp	/sk, sʧ(i)/ > /ʃ(ʃ)/
-STAGE 5: MIDDLE ENGLISH
-ʃˈæːp > ʃˈɛːp	Stressed /æː/ > /ɛː/
-STAGE 6: LATE MIDDLE ENGLISH
+skˈæːp > skˈɛːp	Anglian: /æː/ > /ɛː/
+skˈɛːp > sʧˈɛːp	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+sʧˈɛːp > ʃˈɛːp	/sk, sʧ(i)/ > /ʃ(ʃ)/
+STAGE 5: LATE MIDDLE ENGLISH
 ʃˈɛːp > ʃˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-STAGE 7: SCOTS
+STAGE 6: SCOTS
 ʃˈeːp > ʃˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 ʃˈep		Final form
 
 <Old English "sleep": /slˈæːpɑn/ <slǣpan>
-	>Scots: */slˈep/ - /slˈip/ <sleep> [-0.2]
+	>Scots: */slˈæp/ - /slˈip/ <sleep> [-0.2]
 slˈæːpɑn		Etymon
 STAGE 1: MIDDLE ENGLISH
-slˈæːpɑn > slˈɛːpɑn	Stressed /æː/ > /ɛː/
-slˈɛːpɑn > slˈɛːpən	Unstressed vowels reduced to schwa
+slˈæːpɑn > slˈaːpɑn	Stressed /æ, ɑ/ merged to /a/
+slˈaːpɑn > slˈaːpən	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-slˈɛːpən > slˈɛːpə	Verbal /-ən/ suffix reduces to /-ə/
-slˈɛːpə > slˈɛːp	Loss of word-final schwa
-slˈɛːp > slˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+slˈaːpən > slˈaːpə	Verbal /-ən/ suffix reduces to /-ə/
+slˈaːpə > slˈaːp	Loss of word-final schwa
+slˈaːp > slˈæːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-slˈeːp > slˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-slˈep		Final form
+slˈæːp > slˈæp	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+slˈæp		Final form
 
 <Old English "slay": /slˈæːɑ̯n/ <slēan>
-	>Scots: */slˈen/ - /slˈeː/ <slay> [-0.2]
+	>Scots: */slˈæn/ - /slˈeː/ <slay> [-0.4]
 slˈæːɑ̯n		Etymon
 STAGE 1: MIDDLE ENGLISH
 slˈæːɑ̯n > slˈæːn	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-slˈæːn > slˈɛːn	Stressed /æː/ > /ɛː/
+slˈæːn > slˈaːn	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-slˈɛːn > slˈeːn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+slˈaːn > slˈæːn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-slˈeːn > slˈen	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-slˈen		Final form
+slˈæːn > slˈæn	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+slˈæn		Final form
 
 <Proto-Germanic "slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>Scots: */slˈen/ - /slˈeː/ <slay> [-0.2]
+	>Scots: */slˈæn/ - /slˈeː/ <slay> [-0.4]
 slˈɑxɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3123,12 +3169,12 @@ slˈɑhɑn > slˈɑɑn	Intervocalic /h/ lost
 slˈɑɑn > slˈæːɑ̯n	Hiatus resolution
 STAGE 3: MIDDLE ENGLISH
 slˈæːɑ̯n > slˈæːn	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-slˈæːn > slˈɛːn	Stressed /æː/ > /ɛː/
+slˈæːn > slˈaːn	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-slˈɛːn > slˈeːn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+slˈaːn > slˈæːn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-slˈeːn > slˈen	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-slˈen		Final form
+slˈæːn > slˈæn	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+slˈæn		Final form
 
 <Proto-Germanic "sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
 	>Scots: */slˈep/ - /slˈip/ <sleep> [-0.2]
@@ -3138,15 +3184,16 @@ slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 slˈɑːpɑnɑ̃ > slˈɑːpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: ANGLO-FRISIAN
-slˈɑːpɑn > slˈæːpɑn	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-STAGE 4: MIDDLE ENGLISH
-slˈæːpɑn > slˈɛːpɑn	Stressed /æː/ > /ɛː/
+slˈɑːpɑn > slˈæːpɑn	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
+STAGE 4: OLD ENGLISH
+slˈæːpɑn > slˈɛːpɑn	Anglian: /æː/ > /ɛː/
+STAGE 5: MIDDLE ENGLISH
 slˈɛːpɑn > slˈɛːpən	Unstressed vowels reduced to schwa
-STAGE 5: LATE MIDDLE ENGLISH
+STAGE 6: LATE MIDDLE ENGLISH
 slˈɛːpən > slˈɛːpə	Verbal /-ən/ suffix reduces to /-ə/
 slˈɛːpə > slˈɛːp	Loss of word-final schwa
 slˈɛːp > slˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-STAGE 6: SCOTS
+STAGE 7: SCOTS
 slˈeːp > slˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 slˈep		Final form
 
@@ -3187,14 +3234,15 @@ stˈernɔ̃ː > stˈernɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 stˈernɔ̃ > stˈernɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-stˈernɑː > stˈernæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+stˈernɑː > stˈernæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-stˈernæː > stˈernæ	Long vowels are shortened in unstressed syllables
-stˈernæ > stˈeu̯rnæ	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-stˈeu̯rnæ > stˈeo̯rnæ	Diphthong height harmonization
-stˈeo̯rnæ > stˈeo̯rræ	Intervocalic clusters /rs, rn/ > /rr/
+stˈernæː > stˈernɛː	Anglian: /æː/ > /ɛː/
+stˈernɛː > stˈernɛ	Long vowels are shortened in unstressed syllables
+stˈernɛ > stˈeu̯rnɛ	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+stˈeu̯rnɛ > stˈeo̯rnɛ	Diphthong height harmonization
+stˈeo̯rnɛ > stˈeo̯rrɛ	Intervocalic clusters /rs, rn/ > /rr/
 STAGE 5: LATE OLD ENGLISH
-stˈeo̯rræ > stˈeo̯rre	Unstressed vowel reduction
+stˈeo̯rrɛ > stˈeo̯rre	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 stˈeo̯rre > stˈeo̯re	Loss of gemination
 stˈeo̯re > stˈøre	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
@@ -3593,7 +3641,7 @@ sˈiŋɡʷ > sˈɪŋɡʷ	Short high and mid vowels laxen and/or lower
 sˈɪŋɡʷ		Final form
 
 <Proto-Germanic "side": /sˈiːðɔ̃ː/ <sīdǭ>
-	>Scots: /sˈəi̯d/ <side> (11 changes)
+	>Scots: /sˈəi̯d/ <side> (12 changes)
 sˈiːðɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈiːðɔ̃ː > sˈiːðɔ̃	Long vowels are shortened in unstressed syllables
@@ -3601,11 +3649,12 @@ STAGE 2: WEST GERMANIC
 sˈiːðɔ̃ > sˈiːðɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 sˈiːðɑː > sˈiːdɑː	/ð/ > /d/
 STAGE 3: ANGLO-FRISIAN
-sˈiːdɑː > sˈiːdæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+sˈiːdɑː > sˈiːdæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-sˈiːdæː > sˈiːdæ	Long vowels are shortened in unstressed syllables
+sˈiːdæː > sˈiːdɛː	Anglian: /æː/ > /ɛː/
+sˈiːdɛː > sˈiːdɛ	Long vowels are shortened in unstressed syllables
 STAGE 5: LATE OLD ENGLISH
-sˈiːdæ > sˈiːde	Unstressed vowel reduction
+sˈiːdɛ > sˈiːde	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 sˈiːde > sˈiːdə	Unstressed vowels reduced to schwa
 STAGE 7: LATE MIDDLE ENGLISH
@@ -3740,16 +3789,16 @@ sˈuː > sˈʊu̯	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, u�
 sˈʊu̯		Final form
 
 <Old English "sea": /sˈæː/ <sǣ>
-	>Scots: */sˈeː/ - /sˈiː/ <sea> [-0.25]
+	>Scots: */sˈæː/ - /sˈiː/ <sea> [-0.25]
 sˈæː		Etymon
 STAGE 1: MIDDLE ENGLISH
-sˈæː > sˈɛː	Stressed /æː/ > /ɛː/
+sˈæː > sˈaː	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-sˈɛː > sˈeː	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-sˈeː		Final form
+sˈaː > sˈæː	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+sˈæː		Final form
 
 <Proto-Germanic "sea": /sˈɑi̯wiz/ <saiwiz>
-	>Scots: */sˈew/ - /sˈiː/ <sea> [-0.5]
+	>Scots: */sˈæw/ - /sˈiː/ <sea> [-0.5]
 sˈɑi̯wiz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wiz > sˈɑi̯wi	Loss of word final /-(i)z/ suffix
@@ -3759,14 +3808,14 @@ sˈɑːwi > sˈæːwi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when 
 STAGE 3: LATE OLD ENGLISH
 sˈæːwi > sˈæːwe	Unstressed vowel reduction
 STAGE 4: MIDDLE ENGLISH
-sˈæːwe > sˈɛːwe	Stressed /æː/ > /ɛː/
-sˈɛːwe > sˈɛːwə	Unstressed vowels reduced to schwa
+sˈæːwe > sˈaːwe	Stressed /æ, ɑ/ merged to /a/
+sˈaːwe > sˈaːwə	Unstressed vowels reduced to schwa
 STAGE 5: LATE MIDDLE ENGLISH
-sˈɛːwə > sˈɛːw	Loss of word-final schwa
-sˈɛːw > sˈeːw	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+sˈaːwə > sˈaːw	Loss of word-final schwa
+sˈaːw > sˈæːw	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
-sˈeːw > sˈew	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-sˈew		Final form
+sˈæːw > sˈæw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+sˈæw		Final form
 
 <Proto-Germanic "soul": /sˈɑi̯wɑlu/ <saiwalu>
 	>Scots: /sˈɑːl/ <saul> (8 changes)
@@ -4081,11 +4130,12 @@ tˈuŋɡɔ̃ː > tˈuŋɡɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 tˈuŋɡɔ̃ > tˈuŋɡɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-tˈuŋɡɑː > tˈuŋɡæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+tˈuŋɡɑː > tˈuŋɡæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-tˈuŋɡæː > tˈuŋɡæ	Long vowels are shortened in unstressed syllables
+tˈuŋɡæː > tˈuŋɡɛː	Anglian: /æː/ > /ɛː/
+tˈuŋɡɛː > tˈuŋɡɛ	Long vowels are shortened in unstressed syllables
 STAGE 5: LATE OLD ENGLISH
-tˈuŋɡæ > tˈuŋɡe	Unstressed vowel reduction
+tˈuŋɡɛ > tˈuŋɡe	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 tˈuŋɡe > tˈuŋɡə	Unstressed vowels reduced to schwa
 STAGE 7: LATE MIDDLE ENGLISH
@@ -4095,14 +4145,14 @@ tˈuŋɡ > tˈuŋ	/ŋɡ/ > /ŋ/
 tˈuŋ		Final form
 
 <Old English "tear": /tˈæːɑ̯r/ <tēar>
-	>Scots: */tˈeːr/ - /tʰˈiːr/ <tear> [-0.33]
+	>Scots: */tˈæːr/ - /tʰˈiːr/ <tear> [-0.33]
 tˈæːɑ̯r		Etymon
 STAGE 1: MIDDLE ENGLISH
 tˈæːɑ̯r > tˈæːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-tˈæːr > tˈɛːr	Stressed /æː/ > /ɛː/
+tˈæːr > tˈaːr	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-tˈɛːr > tˈeːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-tˈeːr		Final form
+tˈaːr > tˈæːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+tˈæːr		Final form
 
 <Proto-Germanic "token": /tˈɑi̯knɑ̃/ <taikną>
 	>Scots: */tˈɔkn/ - /tʰˈekən/ <taiken> [-0.43]
@@ -4126,12 +4176,13 @@ STAGE 2: WEST GERMANIC
 tˈɑi̯xʷɔ̃ > tˈɑi̯xʷɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 tˈɑi̯xʷɑː > tˈɑi̯hɑː	/x/ > /h/ except before obstruents or word-finally
 STAGE 3: ANGLO-FRISIAN
-tˈɑi̯hɑː > tˈɑi̯hæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+tˈɑi̯hɑː > tˈɑi̯hæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-tˈɑi̯hæː > tˈɑi̯hæ	Long vowels are shortened in unstressed syllables
-tˈɑi̯hæ > tˈɑːhæ	Diphthong height harmonization
+tˈɑi̯hæː > tˈɑi̯hɛː	Anglian: /æː/ > /ɛː/
+tˈɑi̯hɛː > tˈɑi̯hɛ	Long vowels are shortened in unstressed syllables
+tˈɑi̯hɛ > tˈɑːhɛ	Diphthong height harmonization
 STAGE 5: LATE OLD ENGLISH
-tˈɑːhæ > tˈɑːhe	Unstressed vowel reduction
+tˈɑːhɛ > tˈɑːhe	Unstressed vowel reduction
 tˈɑːhe > tˈɑːe	Intervocalic /h/ lost
 tˈɑːe > tˈɑː	Hiatus resolution
 STAGE 6: MIDDLE ENGLISH
@@ -4258,12 +4309,13 @@ wˈikɔ̃ː > wˈikɔ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 wˈikɔ̃ > wˈikɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-wˈikɑː > wˈikæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+wˈikɑː > wˈikæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-wˈikæː > wˈikæ	Long vowels are shortened in unstressed syllables
-wˈikæ > wˈiʧæ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+wˈikæː > wˈikɛː	Anglian: /æː/ > /ɛː/
+wˈikɛː > wˈikɛ	Long vowels are shortened in unstressed syllables
+wˈikɛ > wˈiʧɛ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
 STAGE 5: LATE OLD ENGLISH
-wˈiʧæ > wˈiʧe	Unstressed vowel reduction
+wˈiʧɛ > wˈiʧe	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 wˈiʧe > wˈiːʧe	Lengthening of stressed short vowels in open syllables
 wˈiːʧe > wˈiːʧə	Unstressed vowels reduced to schwa
@@ -4283,9 +4335,9 @@ wˈilθijɑz > wˈilθijɑ	Loss of word final /-z/ suffix
 wˈilθijɑ > wˈilθij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈilθij > wˈilθiː	/ij/ > /iː~j/
 STAGE 2: OLD ENGLISH
-wˈilθiː > wˈilθi	Long vowels are shortened in unstressed syllables
-wˈilθi > wˈiu̯lθi	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-wˈiu̯lθi > wˈiu̯ldi	/lθ/ > /ld/
+wˈilθiː > wˈildiː	/lθ, θl/ > /ld, dl/
+wˈildiː > wˈildi	Long vowels are shortened in unstressed syllables
+wˈildi > wˈiu̯ldi	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
 STAGE 3: LATE OLD ENGLISH
 wˈiu̯ldi > wˈiu̯lde	Unstressed vowel reduction
 wˈiu̯lde > wˈiu̯ɫde	/l/ darkens in syllable coda
@@ -4433,7 +4485,7 @@ wˈord		Etymon
 wˈord		Final form
 
 <Proto-Germanic "wool": /wˈullɔː/ <wullō>
-	>Scots: */wˈuɫw/ - /ˈuː/ <oo> [-0.6]
+	>Scots: */wˈuw/ - /ˈuː/ <oo> [-0.5]
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -4441,16 +4493,14 @@ wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: NORTH SEA GERMANIC
 wˈollɔ > wˈullɔ	/o/ > /u/ adjacent to /w/
 STAGE 3: OLD ENGLISH
-wˈullɔ > wˈullu	Final short /ɔ/ becomes /u/
+wˈullɔ > wˈull	/ɔ/ suffix is lost
 STAGE 4: LATE OLD ENGLISH
-wˈullu > wˈuɫlu	/l/ darkens in syllable coda
+wˈull > wˈuɫɫ	/l/ darkens in syllable coda
 STAGE 5: MIDDLE ENGLISH
-wˈuɫlu > wˈuɫlə	Unstressed vowels reduced to schwa
-STAGE 6: LATE MIDDLE ENGLISH
-wˈuɫlə > wˈuɫl	Loss of word-final schwa
-STAGE 7: SCOTS
-wˈuɫl > wˈuɫw	/l/ > /w/ in syllable coda
-wˈuɫw		Final form
+wˈuɫɫ > wˈuɫ	Loss of gemination
+STAGE 6: SCOTS
+wˈuɫ > wˈuw	/l/ > /w/ in syllable coda
+wˈuw		Final form
 
 <Proto-Germanic "wolf": /wˈulɸɑz/ <wulfaz>
 	>Scots: */wˈuwf/ - /ˈuf/ <wouf> [-0.4]
@@ -4571,17 +4621,17 @@ wˈɪɪ̯ʃ > wˈəi̯ʃ	/ɪɪ̯/ > /əi̯/
 wˈəi̯ʃ		Final form
 
 <Old English "water": /wˈæter/ <wæter>
-	>Scots: */wˈetər/ - /wˈatər/ <watter> [-0.17]
+	>Scots: */wˈætər/ - /wˈatər/ <watter> [-0.17]
 wˈæter		Etymon
 STAGE 1: MIDDLE ENGLISH
 wˈæter > wˈæːter	Lengthening of stressed short vowels in open syllables
-wˈæːter > wˈɛːter	Stressed /æː/ > /ɛː/
-wˈɛːter > wˈɛːtər	Unstressed vowels reduced to schwa
+wˈæːter > wˈaːter	Stressed /æ, ɑ/ merged to /a/
+wˈaːter > wˈaːtər	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-wˈɛːtər > wˈeːtər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+wˈaːtər > wˈæːtər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-wˈeːtər > wˈetər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-wˈetər		Final form
+wˈæːtər > wˈætər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+wˈætər		Final form
 
 <Old English "warm": /wˈæɑ̯rm/ <wearm>
 	>Scots: */wˈarm/ - /wˈeːrm/ <wairm> [-0.33]
@@ -4592,15 +4642,15 @@ wˈærm > wˈarm	Stressed /æ, ɑ/ merged to /a/
 wˈarm		Final form
 
 <Old English "weapon": /wˈæːpn̩/ <wǣpn>
-	>Scots: */wˈepn̩/ - /wˈapən/ <wappen> [-0.5]
+	>Scots: */wˈæpn̩/ - /wˈapən/ <wappen> [-0.5]
 wˈæːpn̩		Etymon
 STAGE 1: MIDDLE ENGLISH
-wˈæːpn̩ > wˈɛːpn̩	Stressed /æː/ > /ɛː/
+wˈæːpn̩ > wˈaːpn̩	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-wˈɛːpn̩ > wˈeːpn̩	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+wˈaːpn̩ > wˈæːpn̩	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-wˈeːpn̩ > wˈepn̩	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-wˈepn̩		Final form
+wˈæːpn̩ > wˈæpn̩	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+wˈæpn̩		Final form
 
 <Proto-Germanic "weak": /wˈɑi̯kʷɑz/ <waikwaz>
 	>Scots: */wˈɔk/ - /wˈek/ <waik> [-0.25]
@@ -4663,9 +4713,9 @@ wˈɛːpnɑ̃ > wˈɑːpnɑ̃	/ɛː/ > /ɑː/
 STAGE 2: WEST GERMANIC
 wˈɑːpnɑ̃ > wˈɑːpn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: ANGLO-FRISIAN
-wˈɑːpn > wˈæːpn	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-STAGE 4: MIDDLE ENGLISH
-wˈæːpn > wˈɛːpn	Stressed /æː/ > /ɛː/
+wˈɑːpn > wˈæːpn	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
+STAGE 4: OLD ENGLISH
+wˈæːpn > wˈɛːpn	Anglian: /æː/ > /ɛː/
 STAGE 5: LATE MIDDLE ENGLISH
 wˈɛːpn > wˈeːpn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
@@ -4673,7 +4723,7 @@ wˈeːpn > wˈepn	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, �
 wˈepn		Final form
 
 <Proto-Germanic "leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
-	>Scots: */lˈep/ - /lˈip/ <leap> [-0.25]
+	>Scots: */lˈæp/ - /lˈip/ <leap> [-0.25]
 xlˈɑu̯pɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑu̯pɑnɑ̃ > xlˈɑu̯pɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -4685,15 +4735,15 @@ l̥ˈæɑ̯pɑn > l̥ˈæːɑ̯pɑn	Stressed diphthongs lengthen in open syllabl
 STAGE 3: MIDDLE ENGLISH
 l̥ˈæːɑ̯pɑn > lˈæːɑ̯pɑn	/l̥, r̥, n̥/ merged with voiced equivalents /l, r, n/
 lˈæːɑ̯pɑn > lˈæːpɑn	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-lˈæːpɑn > lˈɛːpɑn	Stressed /æː/ > /ɛː/
-lˈɛːpɑn > lˈɛːpən	Unstressed vowels reduced to schwa
+lˈæːpɑn > lˈaːpɑn	Stressed /æ, ɑ/ merged to /a/
+lˈaːpɑn > lˈaːpən	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-lˈɛːpən > lˈɛːpə	Verbal /-ən/ suffix reduces to /-ə/
-lˈɛːpə > lˈɛːp	Loss of word-final schwa
-lˈɛːp > lˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+lˈaːpən > lˈaːpə	Verbal /-ən/ suffix reduces to /-ə/
+lˈaːpə > lˈaːp	Loss of word-final schwa
+lˈaːp > lˈæːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-lˈeːp > lˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-lˈep		Final form
+lˈæːp > lˈæp	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+lˈæp		Final form
 
 <Proto-Germanic "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
 	>Scots: */lˈɛh/ - /lˈɑːx/ <lauch> [-0.6]
@@ -4817,7 +4867,7 @@ STAGE 4: SCOTS
 ʍˈəi̯t		Final form
 
 <Proto-Germanic "whale": /xʷˈɑlɑz/ <hwalaz>
-	>Scots: */ʍˈew/ - /ʍˈɑːl/ <whaul> [-0.6]
+	>Scots: */ʍˈæw/ - /ʍˈɑːl/ <whaul> [-0.6]
 xʷˈɑlɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈɑlɑz > xʷˈɑlɑ	Loss of word final /-(i)z/ suffix
@@ -4834,13 +4884,13 @@ hwˈæːɑ̯l > hwˈæːɑ̯ɫ	/l/ darkens in syllable coda
 hwˈæːɑ̯ɫ > ʍˈæːɑ̯ɫ	/hw/ > /ʍ/
 STAGE 5: MIDDLE ENGLISH
 ʍˈæːɑ̯ɫ > ʍˈæːɫ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ʍˈæːɫ > ʍˈɛːɫ	Stressed /æː/ > /ɛː/
+ʍˈæːɫ > ʍˈaːɫ	Stressed /æ, ɑ/ merged to /a/
 STAGE 6: LATE MIDDLE ENGLISH
-ʍˈɛːɫ > ʍˈeːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ʍˈaːɫ > ʍˈæːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 7: SCOTS
-ʍˈeːɫ > ʍˈeːw	/l/ > /w/ in syllable coda
-ʍˈeːw > ʍˈew	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ʍˈew		Final form
+ʍˈæːɫ > ʍˈæːw	/l/ > /w/ in syllable coda
+ʍˈæːw > ʍˈæw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ʍˈæw		Final form
 
 <Proto-Germanic "what": /xʷˈɑt/ <hwat>
 	>Scots: */ʍˈat/ - /ʍˈɪt/ <what> [-0.25]
@@ -5108,7 +5158,7 @@ hˈandə > hˈand	Loss of word-final schwa
 hˈand		Final form
 
 <Proto-Germanic "hen": /xˈɑnjɔː/ <hanjō>
-	>Scots: /hˈɛn/ <hen> (10 changes)
+	>Scots: /hˈɛn/ <hen> (8 changes)
 xˈɑnjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑnjɔː > xˈɑnjɔ	Long vowels are shortened in unstressed syllables
@@ -5119,13 +5169,10 @@ STAGE 3: NORTH SEA GERMANIC
 hˈɑnnjɔ > hˈennjɔ	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 hˈennjɔ > hˈennɔ	/j/ is lost following two consonants
 STAGE 4: OLD ENGLISH
-hˈennɔ > hˈennu	Final short /ɔ/ becomes /u/
+hˈennɔ > hˈenn	/ɔ/ suffix is lost
 STAGE 5: MIDDLE ENGLISH
-hˈennu > hˈenu	Loss of gemination
-hˈenu > hˈenə	Unstressed vowels reduced to schwa
-STAGE 6: LATE MIDDLE ENGLISH
-hˈenə > hˈen	Loss of word-final schwa
-STAGE 7: SCOTS
+hˈenn > hˈen	Loss of gemination
+STAGE 6: SCOTS
 hˈen > hˈɛn	Short high and mid vowels laxen and/or lower
 hˈɛn		Final form
 
@@ -5169,7 +5216,7 @@ hˈæːt > hˈæt	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, �
 hˈæt		Final form
 
 <Proto-Germanic "high": /xˈɑu̯xɑz/ <hauhaz>
-	>Scots: */hˈeç/ - /hˈiç/ <heech> [-0.25]
+	>Scots: */hˈæç/ - /hˈiç/ <heech> [-0.25]
 xˈɑu̯xɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯xɑz > xˈɑu̯xɑ	Loss of word final /-z/ suffix
@@ -5180,13 +5227,13 @@ hˈɑu̯x > hˈæɑ̯x	Diphthong height harmonization
 hˈæɑ̯x > hˈæːɑ̯x	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 hˈæːɑ̯x > hˈæːx	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-hˈæːx > hˈɛːx	Stressed /æː/ > /ɛː/
+hˈæːx > hˈaːx	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-hˈɛːx > hˈeːx	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈaːx > hˈæːx	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-hˈeːx > hˈeːç	/x/ palatalizes to /ç/ adjacent to front vowels and /j/
-hˈeːç > hˈeç	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-hˈeç		Final form
+hˈæːx > hˈæːç	/x/ palatalizes to /ç/ adjacent to front vowels and /j/
+hˈæːç > hˈæç	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+hˈæç		Final form
 
 <Proto-Germanic "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
 	>Scots: */hˈɛrj/ - /hˈiːr/ <hear> [-0.6]
@@ -5211,7 +5258,7 @@ hˈerj > hˈɛrj	Short high and mid vowels laxen and/or lower
 hˈɛrj		Final form
 
 <Proto-Germanic "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Scots: */hˈeːvəd/ - /hˈid/ <heid> [-0.57]
+	>Scots: */hˈæːvəd/ - /hˈid/ <heid> [-0.57]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -5223,11 +5270,11 @@ hˈæɑ̯βud > hˈæɑ̯vud	/β/ merged with /v/ intervocalically, /f/ elsewher
 hˈæɑ̯vud > hˈæːɑ̯vud	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 hˈæːɑ̯vud > hˈæːvud	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-hˈæːvud > hˈɛːvud	Stressed /æː/ > /ɛː/
-hˈɛːvud > hˈɛːvəd	Unstressed vowels reduced to schwa
+hˈæːvud > hˈaːvud	Stressed /æ, ɑ/ merged to /a/
+hˈaːvud > hˈaːvəd	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-hˈɛːvəd > hˈeːvəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-hˈeːvəd		Final form
+hˈaːvəd > hˈæːvəd	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈæːvəd		Final form
 
 <Proto-Germanic "have": /xˈɑβjɑnɑ̃/ <habjaną>
 	>Scots: */hˈifβ/ - /hˈeː/ <hae> [-0.6]
@@ -5253,7 +5300,7 @@ hˈiːfβ > hˈifβ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v,
 hˈifβ		Final form
 
 <Proto-Germanic "hair": /xˈɛːrɑ̃/ <hērą>
-	>Scots: /hˈeːr/ <hair> (9 changes)
+	>Scots: */hˈiːr/ - /hˈeːr/ <hair> [-0.2]
 xˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɛːrɑ̃ > xˈɑːrɑ̃	/ɛː/ > /ɑː/
@@ -5261,16 +5308,17 @@ STAGE 2: WEST GERMANIC
 xˈɑːrɑ̃ > xˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑːr > hˈɑːr	/x/ > /h/ except before obstruents or word-finally
 STAGE 3: ANGLO-FRISIAN
-hˈɑːr > hˈæːr	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+hˈɑːr > hˈæːr	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-hˈæːr > hˈæːu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-hˈæːu̯r > hˈæːɑ̯r	Diphthong height harmonization
+hˈæːr > hˈɛːr	Anglian: /æː/ > /ɛː/
+hˈɛːr > hˈɛːu̯r	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+hˈɛːu̯r > hˈeːo̯r	Diphthong height harmonization
 STAGE 5: MIDDLE ENGLISH
-hˈæːɑ̯r > hˈæːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-hˈæːr > hˈɛːr	Stressed /æː/ > /ɛː/
+hˈeːo̯r > hˈøːr	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+hˈøːr > hˈeːr	Stressed /ø(ː)/ > /e(ː)/
 STAGE 6: LATE MIDDLE ENGLISH
-hˈɛːr > hˈeːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-hˈeːr		Final form
+hˈeːr > hˈiːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+hˈiːr		Final form
 
 <Old English "grass": /ɡrˈæs/ <græs>
 	>Scots: */ɡrˈas/ - /ɡrˈɛs/ <gress> [-0.2]
@@ -5280,16 +5328,16 @@ STAGE 1: MIDDLE ENGLISH
 ɡrˈas		Final form
 
 <Old English "great": /ɡrˈæːɑ̯t/ <grēat>
-	>Scots: */ɡrˈet/ - /ɡrˈɛt/ <great> [-0.2]
+	>Scots: */ɡrˈæt/ - /ɡrˈɛt/ <great> [-0.2]
 ɡrˈæːɑ̯t		Etymon
 STAGE 1: MIDDLE ENGLISH
 ɡrˈæːɑ̯t > ɡrˈæːt	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ɡrˈæːt > ɡrˈɛːt	Stressed /æː/ > /ɛː/
+ɡrˈæːt > ɡrˈaːt	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-ɡrˈɛːt > ɡrˈeːt	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ɡrˈaːt > ɡrˈæːt	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-ɡrˈeːt > ɡrˈet	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ɡrˈet		Final form
+ɡrˈæːt > ɡrˈæt	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ɡrˈæt		Final form
 
 <Old English "gold": /ɡˈoɫd/ <gold>
 	>Scots: */ɡˈʌʉ̯d/ - /ɡˈʌu̯d/ <gowd> [-0.17]
@@ -5342,7 +5390,7 @@ STAGE 4: MIDDLE ENGLISH
 ɡrˈaz̥		Final form
 
 <Proto-Germanic "great": /ɣrˈɑu̯tɑz/ <grautaz>
-	>Scots: */ɡrˈet/ - /ɡrˈɛt/ <great> [-0.2]
+	>Scots: */ɡrˈæt/ - /ɡrˈɛt/ <great> [-0.2]
 ɣrˈɑu̯tɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑu̯tɑz > ɣrˈɑu̯tɑ	Loss of word final /-z/ suffix
@@ -5354,12 +5402,12 @@ STAGE 3: LATE OLD ENGLISH
 ɣrˈæːɑ̯t > ɡrˈæːɑ̯t	/ɣ/ > /ɡ/ except intervocalically
 STAGE 4: MIDDLE ENGLISH
 ɡrˈæːɑ̯t > ɡrˈæːt	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ɡrˈæːt > ɡrˈɛːt	Stressed /æː/ > /ɛː/
+ɡrˈæːt > ɡrˈaːt	Stressed /æ, ɑ/ merged to /a/
 STAGE 5: LATE MIDDLE ENGLISH
-ɡrˈɛːt > ɡrˈeːt	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ɡrˈaːt > ɡrˈæːt	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
-ɡrˈeːt > ɡrˈet	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ɡrˈet		Final form
+ɡrˈæːt > ɡrˈæt	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ɡrˈæt		Final form
 
 <Proto-Germanic "green": /ɣrˈɔːniz/ <grōniz>
 	>Scots: /ɡrˈin/ <green> (9 changes)
@@ -5425,7 +5473,7 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: WEST GERMANIC
 ɣˈolθɑ̃ > ɣˈolθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD ENGLISH
-ɣˈolθ > ɣˈold	/lθ/ > /ld/
+ɣˈolθ > ɣˈold	/lθ, θl/ > /ld, dl/
 STAGE 4: LATE OLD ENGLISH
 ɣˈold > ɡˈold	/ɣ/ > /ɡ/ except intervocalically
 ɡˈold > ɡˈoɫd	/l/ darkens in syllable coda
@@ -5537,13 +5585,12 @@ STAGE 1: WEST GERMANIC
 STAGE 2: ANGLO-FRISIAN
 ɣˈɑːn > ɣˈæːn	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD ENGLISH
-ɣˈæːn > ʝˈæːn	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-ʝˈæːn > jˈæːn	/ʝ/ > /j/
-STAGE 4: MIDDLE ENGLISH
-jˈæːn > jˈɛːn	Stressed /æː/ > /ɛː/
-STAGE 5: LATE MIDDLE ENGLISH
+ɣˈæːn > ɣˈɛːn	Anglian: /æː/ > /ɛː/
+ɣˈɛːn > ʝˈɛːn	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+ʝˈɛːn > jˈɛːn	/ʝ/ > /j/
+STAGE 4: LATE MIDDLE ENGLISH
 jˈɛːn > jˈeːn	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-STAGE 6: SCOTS
+STAGE 5: SCOTS
 jˈeːn > jˈen	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 jˈen		Final form
 
@@ -5594,17 +5641,18 @@ STAGE 2: WEST GERMANIC
 ɸlˈeu̯ɣɔ̃ > ɸlˈeu̯ɣɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 ɸlˈeu̯ɣɑː > flˈeu̯ɣɑː	/ɸ/ > /f/
 STAGE 3: ANGLO-FRISIAN
-flˈeu̯ɣɑː > flˈeu̯ɣæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+flˈeu̯ɣɑː > flˈeu̯ɣæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-flˈeu̯ɣæː > flˈeu̯ɣæ	Long vowels are shortened in unstressed syllables
-flˈeu̯ɣæ > flˈeu̯ʝæ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-flˈeu̯ʝæ > flˈeo̯ʝæ	Diphthong height harmonization
-flˈeo̯ʝæ > flˈeo̯jæ	/ʝ/ > /j/
-flˈeo̯jæ > flˈiy̯jæ	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-flˈiy̯jæ > flˈiːy̯jæ	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+flˈeu̯ɣæː > flˈeu̯ɣɛː	Anglian: /æː/ > /ɛː/
+flˈeu̯ɣɛː > flˈeu̯ɣɛ	Long vowels are shortened in unstressed syllables
+flˈeu̯ɣɛ > flˈeu̯ʝɛ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+flˈeu̯ʝɛ > flˈeo̯ʝɛ	Diphthong height harmonization
+flˈeo̯ʝɛ > flˈeo̯jɛ	/ʝ/ > /j/
+flˈeo̯jɛ > flˈiy̯jɛ	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
+flˈiy̯jɛ > flˈiːy̯jɛ	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 5: LATE OLD ENGLISH
-flˈiːy̯jæ > flˈyːjæ	/iy̯/ simplifies to /yː/ before /j/
-flˈyːjæ > flˈyːje	Unstressed vowel reduction
+flˈiːy̯jɛ > flˈyːjɛ	/iy̯/ simplifies to /yː/ before /j/
+flˈyːjɛ > flˈyːje	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 flˈyːje > flˈiːje	Stressed /y(ː)/ > /i(ː)/
 flˈiːje > flˈiːjə	Unstressed vowels reduced to schwa
@@ -5617,7 +5665,7 @@ flˈɪɪ̯j > flˈəi̯j	/ɪɪ̯/ > /əi̯/
 flˈəi̯j		Final form
 
 <Proto-Germanic "flesh": /ɸlˈɑi̯ski/ <flaiski>
-	>Scots: */flˈeʃ/ - /flˈɛʃ/ <flesh> [-0.2]
+	>Scots: */flˈæʃ/ - /flˈɛʃ/ <flesh> [-0.2]
 ɸlˈɑi̯ski		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈɑi̯ski > flˈɑi̯ski	/ɸ/ > /f/
@@ -5627,12 +5675,12 @@ flˈɑi̯sʧi > flˈɑːsʧi	Diphthong height harmonization
 flˈɑːsʧi > flˈæːsʧi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 flˈæːsʧi > flˈæːʃ	/sk, sʧ(i)/ > /ʃ(ʃ)/
 STAGE 3: MIDDLE ENGLISH
-flˈæːʃ > flˈɛːʃ	Stressed /æː/ > /ɛː/
+flˈæːʃ > flˈaːʃ	Stressed /æ, ɑ/ merged to /a/
 STAGE 4: LATE MIDDLE ENGLISH
-flˈɛːʃ > flˈeːʃ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+flˈaːʃ > flˈæːʃ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-flˈeːʃ > flˈeʃ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-flˈeʃ		Final form
+flˈæːʃ > flˈæʃ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+flˈæʃ		Final form
 
 <Proto-Germanic "freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
 	>Scots: */frˈis/ - /frˈiːz/ <freeze> [-0.33]
@@ -5722,23 +5770,22 @@ fˈewər > fˈɛwər	Short high and mid vowels laxen and/or lower
 fˈɛwər		Final form
 
 <Proto-Germanic "feather": /ɸˈeθrɔː/ <feþrō>
-	>Scots: */fˈiθr/ - /fˈɛðər/ <feather> [-0.5]
+	>Scots: */fˈiːðər/ - /fˈɛðər/ <feather> [-0.29]
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 ɸˈeθrɔ > fˈeθrɔ	/ɸ/ > /f/
 STAGE 3: OLD ENGLISH
-fˈeθrɔ > fˈeθru	Final short /ɔ/ becomes /u/
+fˈeθrɔ > fˈeθr	/ɔ/ suffix is lost
+fˈeθr > fˈeθer	Resulting final clusters resolved
+fˈeθer > fˈeðer	Intervocalic /θ/ > /ð/
 STAGE 4: MIDDLE ENGLISH
-fˈeθru > fˈeːθru	Lengthening of stressed short vowels in open syllables
-fˈeːθru > fˈeːθrə	Unstressed vowels reduced to schwa
+fˈeðer > fˈeːðer	Lengthening of stressed short vowels in open syllables
+fˈeːðer > fˈeːðər	Unstressed vowels reduced to schwa
 STAGE 5: LATE MIDDLE ENGLISH
-fˈeːθrə > fˈeːθr	Loss of word-final schwa
-fˈeːθr > fˈiːθr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-STAGE 6: SCOTS
-fˈiːθr > fˈiθr	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-fˈiθr		Final form
+fˈeːðər > fˈiːðər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+fˈiːðər		Final form
 
 <Proto-Germanic "five": /ɸˈimɸ/ <fimf>
 	>Scots: */fˈəi̯f/ - /fˈaːɪ̯v/ <five> [-0.57]
@@ -5929,7 +5976,7 @@ fˈist > fˈɪst	Short high and mid vowels laxen and/or lower
 fˈɪst		Final form
 
 <Proto-Germanic "few": /ɸˈɑwɑz/ <fawaz>
-	>Scots: */fˈew/ - /fjˈu/ <feu> [-0.75]
+	>Scots: */fˈæw/ - /fjˈu/ <feu> [-0.75]
 ɸˈɑwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɑwɑz > ɸˈɑwɑ	Loss of word final /-z/ suffix
@@ -5943,15 +5990,15 @@ fˈæu̯w > fˈæɑ̯w	Diphthong height harmonization
 fˈæɑ̯w > fˈæːɑ̯w	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 4: MIDDLE ENGLISH
 fˈæːɑ̯w > fˈæːw	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-fˈæːw > fˈɛːw	Stressed /æː/ > /ɛː/
+fˈæːw > fˈaːw	Stressed /æ, ɑ/ merged to /a/
 STAGE 5: LATE MIDDLE ENGLISH
-fˈɛːw > fˈeːw	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+fˈaːw > fˈæːw	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
-fˈeːw > fˈew	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-fˈew		Final form
+fˈæːw > fˈæw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+fˈæw		Final form
 
 <Proto-Germanic "father": /ɸˈɑðɛːr/ <fadēr>
-	>Scots: */fˈedər/ - /fˈeːðər/ <faither> [-0.29]
+	>Scots: */fˈædər/ - /fˈeːðər/ <faither> [-0.43]
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -5964,13 +6011,13 @@ STAGE 4: LATE OLD ENGLISH
 fˈædɛr > fˈæder	Unstressed vowel reduction
 STAGE 5: MIDDLE ENGLISH
 fˈæder > fˈæːder	Lengthening of stressed short vowels in open syllables
-fˈæːder > fˈɛːder	Stressed /æː/ > /ɛː/
-fˈɛːder > fˈɛːdər	Unstressed vowels reduced to schwa
+fˈæːder > fˈaːder	Stressed /æ, ɑ/ merged to /a/
+fˈaːder > fˈaːdər	Unstressed vowels reduced to schwa
 STAGE 6: LATE MIDDLE ENGLISH
-fˈɛːdər > fˈeːdər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+fˈaːdər > fˈæːdər	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 7: SCOTS
-fˈeːdər > fˈedər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-fˈedər		Final form
+fˈæːdər > fˈædər	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+fˈædər		Final form
 
 <Proto-Germanic "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
 	>Scots: */fˈilj/ - /fˈil/ <feel> [-0.2]
@@ -6083,16 +6130,16 @@ STAGE 1: MIDDLE ENGLISH
 ʃˈarp		Final form
 
 <Old English "sheep": /ʃˈæːɑ̯p/ <sċēap>
-	>Scots: */ʃˈep/ - /ʃˈip/ <sheep> [-0.25]
+	>Scots: */ʃˈæp/ - /ʃˈip/ <sheep> [-0.25]
 ʃˈæːɑ̯p		Etymon
 STAGE 1: MIDDLE ENGLISH
 ʃˈæːɑ̯p > ʃˈæːp	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ʃˈæːp > ʃˈɛːp	Stressed /æː/ > /ɛː/
+ʃˈæːp > ʃˈaːp	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-ʃˈɛːp > ʃˈeːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ʃˈaːp > ʃˈæːp	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-ʃˈeːp > ʃˈep	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ʃˈep		Final form
+ʃˈæːp > ʃˈæp	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ʃˈæp		Final form
 
 <Old English "what": /ʍˈæt/ <hwæt>
 	>Scots: */ʍˈat/ - /ʍˈɪt/ <what> [-0.25]
@@ -6198,16 +6245,13 @@ STAGE 3: SCOTS
 STAGE 1: NORTHWEST GERMANIC
 ˈerθɔː > ˈerθɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD ENGLISH
-ˈerθɔ > ˈerθu	Final short /ɔ/ becomes /u/
-ˈerθu > ˈeu̯rθu	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-ˈeu̯rθu > ˈeo̯rθu	Diphthong height harmonization
+ˈerθɔ > ˈerθ	/ɔ/ suffix is lost
+ˈerθ > ˈeu̯rθ	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+ˈeu̯rθ > ˈeo̯rθ	Diphthong height harmonization
 STAGE 3: MIDDLE ENGLISH
-ˈeo̯rθu > ˈørθu	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈørθu > ˈerθu	Stressed /ø(ː)/ > /e(ː)/
-ˈerθu > ˈerθə	Unstressed vowels reduced to schwa
-STAGE 4: LATE MIDDLE ENGLISH
-ˈerθə > ˈerθ	Loss of word-final schwa
-STAGE 5: SCOTS
+ˈeo̯rθ > ˈørθ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+ˈørθ > ˈerθ	Stressed /ø(ː)/ > /e(ː)/
+STAGE 4: SCOTS
 ˈerθ > ˈɛrθ	Short high and mid vowels laxen and/or lower
 ˈɛrθ		Final form
 
@@ -6226,13 +6270,6 @@ STAGE 3: LATE MIDDLE ENGLISH
 STAGE 4: SCOTS
 ˈiːt > ˈit	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
 ˈit		Final form
-
-<Old English "edge": /ˈeʤ/ <eċġ>
-	>Scots: /ˈɛʤ/ <edge> (1 changes)
-ˈeʤ		Etymon
-STAGE 1: SCOTS
-ˈeʤ > ˈɛʤ	Short high and mid vowels laxen and/or lower
-ˈɛʤ		Final form
 
 <Proto-Germanic "in": /ˈin/ <in>
 	>Scots: /ˈɪn/ <in> (1 changes)
@@ -6351,12 +6388,13 @@ STAGE 2: WEST GERMANIC
 STAGE 3: NORTH SEA GERMANIC
 ˈowwlɑː > ˈuwwlɑː	/o/ > /u/ adjacent to /w/
 STAGE 4: ANGLO-FRISIAN
-ˈuwwlɑː > ˈuwwlæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+ˈuwwlɑː > ˈuwwlæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 ˈuwwlæː > ˈuːlæː	/uw/ > /uː/
 STAGE 5: OLD ENGLISH
-ˈuːlæː > ˈuːlæ	Long vowels are shortened in unstressed syllables
+ˈuːlæː > ˈuːlɛː	Anglian: /æː/ > /ɛː/
+ˈuːlɛː > ˈuːlɛ	Long vowels are shortened in unstressed syllables
 STAGE 6: LATE OLD ENGLISH
-ˈuːlæ > ˈuːle	Unstressed vowel reduction
+ˈuːlɛ > ˈuːle	Unstressed vowel reduction
 STAGE 7: MIDDLE ENGLISH
 ˈuːle > ˈuːlə	Unstressed vowels reduced to schwa
 STAGE 8: LATE MIDDLE ENGLISH
@@ -6367,7 +6405,7 @@ STAGE 9: SCOTS
 ˈʊu̯w		Final form
 
 <Proto-Germanic "oven": /ˈuɸnɑz/ <ufnaz>
-	>Scots: */ˈofn/ - /ˈøn/ <uin> [-0.5]
+	>Scots: */ˈovn/ - /ˈøn/ <uin> [-0.5]
 ˈuɸnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuɸnɑz > ˈoɸnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -6375,7 +6413,9 @@ STAGE 2: WEST GERMANIC
 ˈoɸnɑz > ˈoɸnɑ	Loss of word final /-(i)z/ suffix
 ˈoɸnɑ > ˈoɸn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈoɸn > ˈofn	/ɸ/ > /f/
-ˈofn		Final form
+STAGE 3: OLD ENGLISH
+ˈofn > ˈovn	/β/ merged with /v/ intervocalically, /f/ elsewhere
+ˈovn		Final form
 
 <Old English "owl": /ˈuːle/ <ūle>
 	>Scots: */ˈʊu̯w/ - /ˈul/ <oul> [-0.6]
@@ -6479,53 +6519,53 @@ STAGE 2: LATE MIDDLE ENGLISH
 ˈaʃ		Final form
 
 <Old English "egg": /ˈæːj/ <ǣġ>
-	>Scots: */ˈej/ - /ˈɛɡ/ <egg> [-0.67]
+	>Scots: */ˈæj/ - /ˈɛɡ/ <egg> [-0.67]
 ˈæːj		Etymon
 STAGE 1: MIDDLE ENGLISH
-ˈæːj > ˈɛːj	Stressed /æː/ > /ɛː/
+ˈæːj > ˈaːj	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-ˈɛːj > ˈeːj	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːj > ˈæːj	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-ˈeːj > ˈej	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈej		Final form
+ˈæːj > ˈæj	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈæj		Final form
 
 <Old English "ear": /ˈæːɑ̯re/ <ēare>
-	>Scots: */ˈeːr/ - /ˈiːr/ <ear> [-0.25]
+	>Scots: */ˈæːr/ - /ˈiːr/ <ear> [-0.25]
 ˈæːɑ̯re		Etymon
 STAGE 1: MIDDLE ENGLISH
 ˈæːɑ̯re > ˈæːre	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈæːre > ˈɛːre	Stressed /æː/ > /ɛː/
-ˈɛːre > ˈɛːrə	Unstressed vowels reduced to schwa
+ˈæːre > ˈaːre	Stressed /æ, ɑ/ merged to /a/
+ˈaːre > ˈaːrə	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-ˈɛːrə > ˈɛːr	Loss of word-final schwa
-ˈɛːr > ˈeːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
-ˈeːr		Final form
+ˈaːrə > ˈaːr	Loss of word-final schwa
+ˈaːr > ˈæːr	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈæːr		Final form
 
 <Old English "eye": /ˈæːɑ̯ɣe/ <ēaġe>
-	>Scots: */ˈeɣ/ - /ˈiː/ <ee> [-0.67]
+	>Scots: */ˈæɣ/ - /ˈiː/ <ee> [-0.67]
 ˈæːɑ̯ɣe		Etymon
 STAGE 1: MIDDLE ENGLISH
 ˈæːɑ̯ɣe > ˈæːɣe	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈæːɣe > ˈɛːɣe	Stressed /æː/ > /ɛː/
-ˈɛːɣe > ˈɛːɣə	Unstressed vowels reduced to schwa
+ˈæːɣe > ˈaːɣe	Stressed /æ, ɑ/ merged to /a/
+ˈaːɣe > ˈaːɣə	Unstressed vowels reduced to schwa
 STAGE 2: LATE MIDDLE ENGLISH
-ˈɛːɣə > ˈɛːɣ	Loss of word-final schwa
-ˈɛːɣ > ˈeːɣ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːɣə > ˈaːɣ	Loss of word-final schwa
+ˈaːɣ > ˈæːɣ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-ˈeːɣ > ˈeɣ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈeɣ		Final form
+ˈæːɣ > ˈæɣ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈæɣ		Final form
 
 <Old English "eel": /ˈæːɫ/ <ǣl>
-	>Scots: */ˈew/ - /ˈil/ <eel> [-0.67]
+	>Scots: */ˈæw/ - /ˈil/ <eel> [-0.67]
 ˈæːɫ		Etymon
 STAGE 1: MIDDLE ENGLISH
-ˈæːɫ > ˈɛːɫ	Stressed /æː/ > /ɛː/
+ˈæːɫ > ˈaːɫ	Stressed /æ, ɑ/ merged to /a/
 STAGE 2: LATE MIDDLE ENGLISH
-ˈɛːɫ > ˈeːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːɫ > ˈæːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 3: SCOTS
-ˈeːɫ > ˈeːw	/l/ > /w/ in syllable coda
-ˈeːw > ˈew	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈew		Final form
+ˈæːɫ > ˈæːw	/l/ > /w/ in syllable coda
+ˈæːw > ˈæw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈæw		Final form
 
 <Proto-Germanic "oak": /ˈɑi̯ks/ <aiks>
 	>Scots: */ˈɔk/ - /ˈek/ <aik> [-0.33]
@@ -6541,7 +6581,7 @@ STAGE 4: SCOTS
 ˈɔk		Final form
 
 <Proto-Germanic "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
-	>Scots: */ˈenləf/ - /əlˈeːvn̩/ <eleiven> [-0.75]
+	>Scots: */ˈænləf/ - /əlˈeːvn̩/ <eleiven> [-0.88]
 ˈɑi̯nɑliɸ		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑliɸ > ˈɑi̯nɑlif	/ɸ/ > /f/
@@ -6552,13 +6592,13 @@ STAGE 2: OLD ENGLISH
 STAGE 3: LATE OLD ENGLISH
 ˈæːnlif > ˈæːnlef	Unstressed vowel reduction
 STAGE 4: MIDDLE ENGLISH
-ˈæːnlef > ˈɛːnlef	Stressed /æː/ > /ɛː/
-ˈɛːnlef > ˈɛːnləf	Unstressed vowels reduced to schwa
+ˈæːnlef > ˈaːnlef	Stressed /æ, ɑ/ merged to /a/
+ˈaːnlef > ˈaːnləf	Unstressed vowels reduced to schwa
 STAGE 5: LATE MIDDLE ENGLISH
-ˈɛːnləf > ˈeːnləf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːnləf > ˈæːnləf	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 6: SCOTS
-ˈeːnləf > ˈenləf	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈenləf		Final form
+ˈæːnləf > ˈænləf	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈænləf		Final form
 
 <Proto-Germanic "one": /ˈɑi̯nɑz/ <ainaz>
 	>Scots: */ˈɔn/ - /ˈen/ <ane> [-0.33]
@@ -6716,13 +6756,15 @@ STAGE 1: NORTHWEST GERMANIC
 STAGE 2: WEST GERMANIC
 ˈɑskɔ̃ > ˈɑskɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: ANGLO-FRISIAN
-ˈɑskɑː > ˈæskæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+ˈɑskɑː > ˈɑskæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
+ˈɑskæː > ˈæskæː	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 4: OLD ENGLISH
-ˈæskæː > ˈæskæ	Long vowels are shortened in unstressed syllables
-ˈæskæ > ˈæsʧæ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-ˈæsʧæ > ˈæʃʃæ	/sk, sʧ(i)/ > /ʃ(ʃ)/
+ˈæskæː > ˈæskɛː	Anglian: /æː/ > /ɛː/
+ˈæskɛː > ˈæskɛ	Long vowels are shortened in unstressed syllables
+ˈæskɛ > ˈæsʧɛ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+ˈæsʧɛ > ˈæʃʃɛ	/sk, sʧ(i)/ > /ʃ(ʃ)/
 STAGE 5: LATE OLD ENGLISH
-ˈæʃʃæ > ˈæʃʃe	Unstressed vowel reduction
+ˈæʃʃɛ > ˈæʃʃe	Unstressed vowel reduction
 STAGE 6: MIDDLE ENGLISH
 ˈæʃʃe > ˈæʃe	Loss of gemination
 ˈæʃe > ˈaʃe	Stressed /æ, ɑ/ merged to /a/
@@ -6732,7 +6774,7 @@ STAGE 7: LATE MIDDLE ENGLISH
 ˈaʃ		Final form
 
 <Proto-Germanic "ear": /ˈɑu̯sɔːː/ <ausô>
-	>Scots: */ˈes/ - /ˈiːr/ <ear> [-0.75]
+	>Scots: */ˈæs/ - /ˈiːr/ <ear> [-0.75]
 ˈɑu̯sɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯sɔːː > ˈɑu̯sɔː	Long vowels are shortened in unstressed syllables
@@ -6742,17 +6784,17 @@ STAGE 2: OLD ENGLISH
 ˈæɑ̯sɑ > ˈæːɑ̯sɑ	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 ˈæːɑ̯sɑ > ˈæːsɑ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈæːsɑ > ˈɛːsɑ	Stressed /æː/ > /ɛː/
-ˈɛːsɑ > ˈɛːsə	Unstressed vowels reduced to schwa
+ˈæːsɑ > ˈaːsɑ	Stressed /æ, ɑ/ merged to /a/
+ˈaːsɑ > ˈaːsə	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-ˈɛːsə > ˈɛːs	Loss of word-final schwa
-ˈɛːs > ˈeːs	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːsə > ˈaːs	Loss of word-final schwa
+ˈaːs > ˈæːs	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-ˈeːs > ˈes	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈes		Final form
+ˈæːs > ˈæs	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈæs		Final form
 
 <Proto-Germanic "eye": /ˈɑu̯ɣɔːː/ <augô>
-	>Scots: */ˈeɣ/ - /ˈiː/ <ee> [-0.67]
+	>Scots: */ˈæɣ/ - /ˈiː/ <ee> [-0.67]
 ˈɑu̯ɣɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑu̯ɣɔːː > ˈɑu̯ɣɔː	Long vowels are shortened in unstressed syllables
@@ -6762,14 +6804,14 @@ STAGE 2: OLD ENGLISH
 ˈæɑ̯ɣɑ > ˈæːɑ̯ɣɑ	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: MIDDLE ENGLISH
 ˈæːɑ̯ɣɑ > ˈæːɣɑ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈæːɣɑ > ˈɛːɣɑ	Stressed /æː/ > /ɛː/
-ˈɛːɣɑ > ˈɛːɣə	Unstressed vowels reduced to schwa
+ˈæːɣɑ > ˈaːɣɑ	Stressed /æ, ɑ/ merged to /a/
+ˈaːɣɑ > ˈaːɣə	Unstressed vowels reduced to schwa
 STAGE 4: LATE MIDDLE ENGLISH
-ˈɛːɣə > ˈɛːɣ	Loss of word-final schwa
-ˈɛːɣ > ˈeːɣ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈaːɣə > ˈaːɣ	Loss of word-final schwa
+ˈaːɣ > ˈæːɣ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 5: SCOTS
-ˈeːɣ > ˈeɣ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈeɣ		Final form
+ˈæːɣ > ˈæɣ	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈæɣ		Final form
 
 <Proto-Germanic "eight": /ˈɑxtɔːu̯/ <ahtōu>
 	>Scots: */ˈaxt/ - /ˈɛçt/ <echt> [-0.5]
@@ -6787,7 +6829,7 @@ STAGE 4: LATE MIDDLE ENGLISH
 ˈaxt		Final form
 
 <Proto-Germanic "edge": /ˈɑɣjɔː/ <agjō>
-	>Scots: */ˈɛj/ - /ˈɛʤ/ <edge> [-0.33]
+	>Scots: /ˈɛʤ/ <edge> (8 changes)
 ˈɑɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑɣjɔː > ˈɑɣjɔ	Long vowels are shortened in unstressed syllables
@@ -6797,17 +6839,12 @@ STAGE 3: NORTH SEA GERMANIC
 ˈɑɣɣjɔ > ˈeɣɣjɔ	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
 ˈeɣɣjɔ > ˈeɣɣɔ	/j/ is lost following two consonants
 STAGE 4: OLD ENGLISH
-ˈeɣɣɔ > ˈeɣɣu	Final short /ɔ/ becomes /u/
-ˈeɣɣu > ˈeʝʝu	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-ˈeʝʝu > ˈejju	/ʝ/ > /j/
-STAGE 5: MIDDLE ENGLISH
-ˈejju > ˈeju	Loss of gemination
-ˈeju > ˈejə	Unstressed vowels reduced to schwa
-STAGE 6: LATE MIDDLE ENGLISH
-ˈejə > ˈej	Loss of word-final schwa
-STAGE 7: SCOTS
-ˈej > ˈɛj	Short high and mid vowels laxen and/or lower
-ˈɛj		Final form
+ˈeɣɣɔ > ˈeɣɣ	/ɔ/ suffix is lost
+ˈeɣɣ > ˈeʝʝ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+ˈeʝʝ > ˈeʤ	Anglian: /ʝʝ/ > /ʤ/ word finally only
+STAGE 5: SCOTS
+ˈeʤ > ˈɛʤ	Short high and mid vowels laxen and/or lower
+ˈɛʤ		Final form
 
 <Old English "oak": /ˈɑːk/ <āc>
 	>Scots: */ˈɔk/ - /ˈek/ <aik> [-0.33]
@@ -6828,7 +6865,7 @@ STAGE 2: SCOTS
 ˈɔn		Final form
 
 <Proto-Germanic "eel": /ˈɛːlɑz/ <ēlaz>
-	>Scots: */ˈew/ - /ˈil/ <eel> [-0.67]
+	>Scots: */ˈiw/ - /ˈil/ <eel> [-0.33]
 ˈɛːlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɛːlɑz > ˈɑːlɑz	/ɛː/ > /ɑː/
@@ -6836,21 +6873,22 @@ STAGE 2: WEST GERMANIC
 ˈɑːlɑz > ˈɑːlɑ	Loss of word final /-(i)z/ suffix
 ˈɑːlɑ > ˈɑːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: ANGLO-FRISIAN
-ˈɑːl > ˈæːl	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+ˈɑːl > ˈæːl	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 4: OLD ENGLISH
-ˈæːl > ˈæːu̯l	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-ˈæːu̯l > ˈæːɑ̯l	Diphthong height harmonization
+ˈæːl > ˈɛːl	Anglian: /æː/ > /ɛː/
+ˈɛːl > ˈɛːu̯l	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+ˈɛːu̯l > ˈeːo̯l	Diphthong height harmonization
 STAGE 5: LATE OLD ENGLISH
-ˈæːɑ̯l > ˈæːɑ̯ɫ	/l/ darkens in syllable coda
+ˈeːo̯l > ˈeːo̯ɫ	/l/ darkens in syllable coda
 STAGE 6: MIDDLE ENGLISH
-ˈæːɑ̯ɫ > ˈæːɫ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
-ˈæːɫ > ˈɛːɫ	Stressed /æː/ > /ɛː/
+ˈeːo̯ɫ > ˈøːɫ	Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/
+ˈøːɫ > ˈeːɫ	Stressed /ø(ː)/ > /e(ː)/
 STAGE 7: LATE MIDDLE ENGLISH
-ˈɛːɫ > ˈeːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
+ˈeːɫ > ˈiːɫ	Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/
 STAGE 8: SCOTS
-ˈeːɫ > ˈeːw	/l/ > /w/ in syllable coda
-ˈeːw > ˈew	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-ˈew		Final form
+ˈiːɫ > ˈiːw	/l/ > /w/ in syllable coda
+ˈiːw > ˈiw	Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
+ˈiw		Final form
 
 <Old English "thirteen": /θrˈeːo̯tiːy̯ne/ <þreotiene>
 	>Scots: */θrˈitən/ - /θrˈɪtin/ <thritteen> [-0.29]

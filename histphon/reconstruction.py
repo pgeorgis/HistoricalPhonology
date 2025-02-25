@@ -173,8 +173,8 @@ class Reflex:
 
     def transform(self, func, description='', apply_rules=True, uncertain=False, **kwargs):
         form = self.form
+        exception = kwargs.pop('exception', None)
         new_form = func(form, **kwargs)
-        exception = kwargs.get('exception', None)
         if check_exceptions(form, new_form, exception):
             return
         self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)

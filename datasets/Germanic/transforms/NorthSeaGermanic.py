@@ -683,7 +683,9 @@ def toMiddleEnglish(word, pos='', regions=[], **kwargs):
 
     # Most unstressed vowels reduced to schwa
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+    return word
 
+def toLateMiddleEnglish(word, pos='', **kwargs):
     word.set_stage('Late Middle English') # (c. 1400)
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
@@ -997,18 +999,18 @@ MiddleEnglish = Lect(
 Scots = Lect(
     name = "Scots",
     ancestor = MiddleEnglish,
-    innovations = [toScots],
+    innovations = [toLateMiddleEnglish, toScots],
     regions = [Scotland]
 )
 
 BritishEnglish = Lect(
     name = "British English",
     ancestor = MiddleEnglish,
-    innovations = [toModernEnglish, toBritishEnglish]
+    innovations = [toLateMiddleEnglish, toModernEnglish, toBritishEnglish]
 )
 
 AmericanEnglish = Lect(
     name = "American English",
     ancestor = MiddleEnglish,
-    innovations = [toModernEnglish, toAmericanEnglish]
+    innovations = [toLateMiddleEnglish, toModernEnglish, toAmericanEnglish]
 )

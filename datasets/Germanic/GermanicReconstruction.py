@@ -6,8 +6,8 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish, Elfdalian
 from transforms.NorthSeaGermanic import (OldEnglish, MiddleEnglish, BritishEnglish, AmericanEnglish, Scots,
-                                         WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
-                                         EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
+                                         OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
+                                         OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish
 from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
                                    Bavarian, EastFranconian, StandardGerman,
@@ -59,6 +59,7 @@ ancestral_tree = {
         },
         'Frisian': {
             'name': 'Old Frisian',
+            'lect': OldFrisian,
             'descendants': {
                 'West Frisian': WestFrisian,
                 'Saterland Frisian': SaterlandFrisian,
@@ -69,7 +70,9 @@ ancestral_tree = {
         },
         'Low German': {
             'name': 'Old Saxon',
+            'lect': OldSaxon,
             'descendants': {
+                'East Frisian Low Saxon': EastFrisianLowSaxon,
                 'Westphalian': Westphalian, # Münsterländisch
                 'Eastphalian': Eastphalian, # Raum Hannover
                 'Northern Low Saxon': NorthernLowSaxon, # Schleswigian (Schleswigsch)

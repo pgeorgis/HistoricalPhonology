@@ -335,7 +335,7 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     return word
 
-def toFrisian(word, pos='', regions=[], **kwargs):
+def toOldFrisian(word, pos='', **kwargs):
     word.set_stage('Old Frisian')
 
     # Loss of nasal vowels
@@ -385,7 +385,10 @@ def toFrisian(word, pos='', regions=[], **kwargs):
     )
 
     word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+    
+    return word
 
+def toMiddleFrisian(word, pos='', **kwargs):
     word.set_stage('Middle Frisian')
     # Most unstressed vowels reduced to schwa
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
@@ -951,20 +954,20 @@ EastFrisianLowSaxon = Lect(
 OldFrisian = Lect(
     name = "Old Frisian",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toFrisian]
+    innovations = [toIngvaeonic, toAngloFrisian, toOldFrisian]
 )
 
 WestFrisian = Lect(
     name = "West Frisian",
     ancestor = OldFrisian,
-    innovations = [toWestFrisian],
+    innovations = [toMiddleFrisian, toWestFrisian],
     regions = [WestFriesland]
 )
 
 SaterlandFrisian = Lect(
     name = "Saterland Frisian",
     ancestor = OldFrisian,
-    innovations = [toSaterlandFrisian],
+    innovations = [toMiddleFrisian, toSaterlandFrisian],
     regions = [EastFriesland]
 )
 
@@ -978,7 +981,7 @@ InsularNorthFrisian = Lect(
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
     ancestor = OldFrisian,
-    innovations = [toNorthFrisian],
+    innovations = [toMiddleFrisian, toNorthFrisian],
     regions = [NorthFriesland]
 )
 

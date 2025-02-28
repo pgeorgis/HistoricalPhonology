@@ -312,9 +312,9 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
     # NB: needs to apply at least twice (for "ash")
     for i in range(2):
         word.multisub(
-            patterns=[rf'ɑ(?!([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
+            patterns=[rf'ɑ(?!$|ː?([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
             repls=['æ'],
-            exception=[rf'(æ([{consonants}])\2)'],
+            exception=[rf'(æː?([{consonants}])\2)', 'æː?[mnŋ]'],
             description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
 
     # /ɑ̃ː, ɑːN/ merged with /õː, oːN/
@@ -323,15 +323,42 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
         repls=['õː', r'oː\1'],
         description='/ɑ̃ː, ɑːN/ merged with /õː, oːN/')
 
-    # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
-    # This must follow Anglo-Frisian brightening because these vowels condition it in some words
-    word.sub('(æ|ɑ̃?)$', '',
-             #exception=[rf'[{consonants}wj]{3,}$'], # blocked where it would produce an illegal final consonant cluster
-             exception=[rf'[wŋ][lɡ]$'], # blocked where it would produce an illegal final consonant cluster
-             description='Loss of word-final /æ/, /ɑ/ and /ɑ̃/')
+    # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
+    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
+
+    # Long vowels are shortened in unstressed syllables
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
+
+    # # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
+    # # This must follow Anglo-Frisian brightening because these vowels condition it in some words
+    # word.sub('(æ|ɑ̃?)$', '',
+    #          #exception=[rf'[{consonants}wj]{3,}$'], # blocked where it would produce an illegal final consonant cluster
+    #          exception=[rf'[wŋ][lɡ]$'], # blocked where it would produce an illegal final consonant cluster
+    #          description='Loss of word-final /æ/, /ɑ/ and /ɑ̃/')
 
     # /uw/ > /uː/
     word.sub_syl('uw+', 'uː', syl_type='ALL', description='/uw/ > /uː/')
+
+    # /ɔː/ > /oː/
+    word.sub('ˈɔː', 'ˈoː', description='/ɔː/ > /oː/')
+
+    # Intervocalic /θ, s/ > /ð, z/
+    word.set_rule(
+        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'], 
+        repls=[r'\1ð', r'\1z', 's'],
+        exception=['rz'],
+        description='Intervocalic /θ, s/ > /ð, z/'
+    )
+
+    # /lθ, θl/ > /ld, dl/
+    word.multisub(
+        patterns=['lθ', 'θl'],
+        repls=['ld', 'dl'],
+        description='/lθ, θl/ > /ld, dl/'
+    )
+    
+    # /jj/ > /j/
+    word.sub('jj', 'j')
 
     return word
 
@@ -341,19 +368,45 @@ def toOldFrisian(word, pos='', **kwargs):
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
 
+    # Loss of final /-n/ in verbal infinitives
+    if 'VERB' in word.pos:
+        word.sub(r'(?<!t)j([ɑa])n', r'\1n', 'Infinitival /-jan/ suffix simplifies to /-an/') # except after /t/ ? hatian
+        word.sub('(?<!ː)n$', '', description='Loss of final /-n/ in verbal infinitives')
+
     # Loss of voiceless sonorants
     word.sub('(?<=[lrn])̥', '', description='Loss of voiceless sonorants')
 
-    # /æː/ > /ɛː/
-    word.sub('æː', 'eː')
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+    
+    # /ær/ > /ar/
+    word.sub('ær(?![mn])', 'ar')
 
+    # /æ/ > /e/
+    word.sub('æ', 'e', description='/æ/ > /e/')
+
+    # /eu̯/ > /i̯aː/
+    word.sub('eu̯', 'i̯aː')
+    # /ew/ > /i̯uː/
+    word.sub('ew', 'i̯uː')
     # /ɑu̯/ > /ɑː/
-    word.sub('ɑu̯', 'ɑː')
-    # /ɑi̯/ > /eː/
-    word.sub('ɑi̯', 'eː', description='/ɑi̯/ > /eː/')
+    word.sub('[ɑa]u̯', 'aː')
+    # /ɑi̯/ > /ɛː/
+    word.sub('[ɑa]i̯', 'ɛː')
+    # Front rounded vowels are unrounded /øː, yː/ > /eː, iː/
+    word.multisub(
+        patterns=['øː', 'yː', 'øy̯', 'y',],
+        repls=['eː', 'iː', 'ɛi̯', 'e',],
+        description='Front rounded vowels are unrounded /øː, yː, øy̯, y/ > /eː, iː, ɛi̯, e/'
+    )
+    word.sub('ɛi̯', 'ɛː')
 
     # Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
     word.sub(r'(ˈ?)[ei](?=x[xst])', r'j\1u', description='Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/')
+
+    # /ββ, ɣɣ/ > /bb, ɡɡ/
+    word.sub('ββ', 'bb')
+    word.sub('ɣɣ', 'ɡɡ')
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
@@ -362,36 +415,42 @@ def toOldFrisian(word, pos='', **kwargs):
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
 
-    # /k, ɣ/ palatalize to /ʧ, ʝ/ adjacent to front vowels and /j/
+    # /k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
     word.set_rule(
-        patterns=[r'ɣ+(?=ˈ?[æeɛiɪyʏj])',
-                  r'k+(?=ˈ?[æeɛiɪyj])',
-                  r'([æeɛiɪyʏj]̯?ː?)ɣ+(?=$)',
-                  r'([æeɛiɪyʏj]̯?ː?)ɣ+',
-                  r'ɣ+(?=ˈ?[æeɛiɪyʏj])'
+        patterns=[r'ɣ+(?=ˈ[eɛiɪyʏj])',
+                  r'(?<!s)k+(?=ˈ?[eɛiɪyj])',
+                  r'([eɛiɪyʏj]̯?ː?)ɣ+(?=$)',
+                  r'([eɛiɪyʏj]̯?ː?)ɣ+',
                   ],
-        repls=['ʝ', 'ʧ', r'\1j', r'\1ʝ', r'ʝ'],
-        description='/ɣ/ palatalizes to /ʝ/ adjacent to front vowels'
+        repls=['j', 'ʦ', r'\1j', r'\1j'],
+        description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
     )
 
-    # Loss of /-i/ suffix
-    word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
+    # Loss of /-i/ suffix on nouns
+    if 'NOUN' in word.pos:
+        word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
 
+    # Unstressed vowels reduce to /ə/
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{vowels}](?!ː|(.?̯)|̃)', r'ə+'],
+        repls=[r'ə', 'ə'],
+        description='Unstressed vowels reduce to /ə/')
+
+    word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+    
+    # /e, ɔ/ lengthen before /r, l/ plus /n, d, ð/
+    word.sub(fr'([eɔ])(?=[lr][ndð])', r'\1ː', description='/e, ɔ/ lengthen before /r, l/ plus dental consonant')
+    
+    return word
+
+def toMiddleFrisian(word, pos='', **kwargs):
+    word.set_stage('Middle Frisian')
     # /θ/ > /t/ initially, > /d/ elsewhere
     word.multisub(
         patterns=['^θ', 'θ'],
         repls=['t', 'd'],
         description='/θ/ > /t/ initially, > /d/ elsewhere'
     )
-
-    word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
-    
-    return word
-
-def toMiddleFrisian(word, pos='', **kwargs):
-    word.set_stage('Middle Frisian')
-    # Most unstressed vowels reduced to schwa
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
     if word.pos in 'VERB':
@@ -426,8 +485,8 @@ def toWestFrisian(word, pos='', regions=[], **kwargs):
         description='Long vowels break into diphthongs'
     )
 
-    # /eʝ/ > /ɛi̯/
-    word.sub('eʝ', 'ɛi̯')
+    # /ej/ > /ɛi̯/
+    word.sub('ej', 'ɛi̯')
 
     return word
 
@@ -472,13 +531,6 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
     if word.in_region('Anglia'):
         word.sub('æː', 'ɛː', description='Anglian: /æː/ > /ɛː/')
 
-    # /lθ, θl/ > /ld, dl/
-    word.multisub(
-        patterns=['lθ', 'θl'],
-        repls=['ld', 'dl'],
-        description='/lθ, θl/ > /ld, dl/'
-    )
-
     # Old English i-mutation (continuation of Germanic umlaut):
     # /æɑ̯, eo̯/ > /iy̯/ (later > /yː/)
     # /e/ > /i/
@@ -504,16 +556,6 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         repls=[r'\1\2e', r'\1e\2'],
         description='Resulting final clusters resolved'
     )
-    
-    # # Final short /ɔ/ becomes /u/
-    # word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
-    # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
-    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
-    # /ɔː/ > /oː/
-    word.sub('ɔː', 'oː')
-
-    # Long vowels are shortened in unstressed syllables
-    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
     word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ',
@@ -572,9 +614,6 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         repls=[r'\1v', 'f', 'f'],
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
-
-    # Intervocalic /θ/ > /ð/
-    word.sub(rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', r'\1ð', description='Intervocalic /θ/ > /ð/')
 
     # /ʝ/ > /j/
     word.sub('ʝ', 'j')

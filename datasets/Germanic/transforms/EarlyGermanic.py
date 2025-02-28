@@ -53,8 +53,12 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Adjectives lose only /-z/, others (= nouns) lose /-iz/
     if word.pos == 'ADJ':
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
-    else:
-        word.sub(fr'([{vowels}|̩].*)i?(z|(?<=[ptkfɸθ])s)$', r'\1', description='Loss of word final /-(i)z/ suffix')
+    elif 'NOUN' in word.pos:
+        if 'PL' not in word.pos:
+            word.sub('(.+)(?<!ˈ)iz$', r'\1', 'Loss of /-iz/ suffix from singular nouns')
+            word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-iz/~/-s/ suffix from singular nouns')
+        #word.sub(rf'([{vowels}]ː?)z$', r'\1', description='Loss of /-z/ suffix')
+        word.sub(rf'z$', r'', description='Loss of /-z/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # /ɔ̃/ suffix > /ɑ/
@@ -82,12 +86,6 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /ð/ > /d/
     word.sub('ð', 'd')
-
-    # /hr, hl, hn/ > voiceless /r̥, l̥, n̥/
-    word.sub(r'h([rln])', r'\1̥', description='/hr, hl, hn/ > voiceless /r̥, l̥, n̥/')
-    # Then merged with voiced sonorants except in the North Sea Germanic languages
-    if not word.in_region('North Sea'):
-        word.sub(r'([rln])̥', r'\1', description='Voiceless sonorants /r̥, l̥, n̥/ merged with voiced equivalents')
 
     # /z/ > /r/
     word.sub('z', 'r')

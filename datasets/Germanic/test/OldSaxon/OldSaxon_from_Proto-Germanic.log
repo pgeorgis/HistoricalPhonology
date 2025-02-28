@@ -1,16 +1,16 @@
-Proto-Germanic > Old Saxon: 0.0% [0/18]
+Proto-Germanic > Old Saxon: 0.0% [0/22]
 Average 0 innovations
-Average similarity of predicted forms to etyma: 44.75%
+Average similarity of predicted forms to etyma: 46.84%
 
-Old Saxon phones: 16 consonants, 15 vowels
-Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, z, ɣ, ʝ
-Vowels: i, ɑ, ɔ, ɛ, ˈe, ˈeː, ˈoː, ˈøː, ˈɑ, ˈɑː, ˈɔ, ˈɔː, ˈɛ, ˈɛː, ˈɪ
+Old Saxon phones: 17 consonants, 16 vowels
+Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, z, ɣ, ʝ
+Vowels: i, ɑ, ɔ, ɛ, ˈe, ˈeː, ˈoː, ˈuː, ˈøː, ˈɑ, ˈɑː, ˈɔ, ˈɔː, ˈɛ, ˈɛː, ˈɪ
 
 <Proto-Germanic "tree": /bˈɑu̯mɑz/ <baumaz>
 	>Old Saxon: */bˈaʊ̯m/ - /bˈɔːm/ <bōm> [-0.5]
 bˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
-bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
+bˈɑu̯mɑz > bˈɑu̯mɑ	Loss of /-z/ suffix
 bˈɑu̯mɑ > bˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 bˈɑu̯m > bˈoːm	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
@@ -39,7 +39,7 @@ drˈɔʏ̯mjn		Final form
 	>Old Saxon: */drˈaʊ̯m/ - /drˈɔːm/ <drōm> [-0.43]
 drˈɑu̯mɑz		Etymon
 STAGE 1: WEST GERMANIC
-drˈɑu̯mɑz > drˈɑu̯mɑ	Loss of word final /-(i)z/ suffix
+drˈɑu̯mɑz > drˈɑu̯mɑ	Loss of /-z/ suffix
 drˈɑu̯mɑ > drˈɑu̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 drˈɑu̯m > drˈoːm	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
@@ -63,6 +63,20 @@ kˈeːzə > kʰˈeːzə	Allophonic aspiration of voiceless stops before stressed
 kʰˈeːzə > kʰˈaɪ̯zə	/oː, eː/ > /aʊ̯, aɪ̯/
 kʰˈaɪ̯zə		Final form
 
+<Proto-Germanic "moon": /mˈɛːnɔːː/ <mēnô>
+	>Old Saxon: */mˈoːnə/ - /mˈɑːnɔ/ <māno> [-0.33]
+mˈɛːnɔːː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+mˈɛːnɔːː > mˈɛːnɔː	Long vowels are shortened in unstressed syllables
+mˈɛːnɔː > mˈɑːnɔː	/ɛː/ > /ɑː/
+STAGE 2: OLD SAXON
+mˈɑːnɔː > mˈɑːnoː	/ɔː/ > /oː/
+STAGE 3: MIDDLE LOW GERMAN
+mˈɑːnoː > mˈɑːnə	Unstressed vowels reduce to /ə/
+STAGE 4: MODERN LOW GERMAN
+mˈɑːnə > mˈoːnə	/ɑː/ > /oː/
+mˈoːnə		Final form
+
 <Proto-Germanic "speech": /sprˈɑːku/ <*sprāku>
 	>Old Saxon: */ʃprˈoːkə/ - /sprˈɑːkɑ/ <sprāka> [-0.38]
 sprˈɑːku		Etymon
@@ -72,6 +86,30 @@ STAGE 2: MODERN LOW GERMAN
 sprˈɑːkə > sprˈoːkə	/ɑː/ > /oː/
 sprˈoːkə > ʃprˈoːkə	/s/ > /ʃ/ in syllable onset before another consonant
 ʃprˈoːkə		Final form
+
+<Proto-Germanic "skin": /xˈuːðiz/ <hūdiz>
+	>Old Saxon: */hˈuːd̥/ - /hˈuːd/ <hūd> [-0.17]
+xˈuːðiz		Etymon
+STAGE 1: WEST GERMANIC
+xˈuːðiz > xˈuːð	Loss of /-iz/ suffix from singular nouns
+xˈuːð > hˈuːð	/x/ > /h/ except before obstruents or word-finally
+hˈuːð > hˈuːd	/ð/ > /d/
+STAGE 2: MIDDLE LOW GERMAN
+hˈuːd > hˈuːd̥	Final obstruent devoicing (second stage: stops)
+hˈuːd̥		Final form
+
+<Proto-Germanic "home": /xˈɑi̯mɑz/ <haimaz>
+	>Old Saxon: */hˈaɪ̯m/ - /hˈɛːm/ <hēm> [-0.5]
+xˈɑi̯mɑz		Etymon
+STAGE 1: WEST GERMANIC
+xˈɑi̯mɑz > xˈɑi̯mɑ	Loss of /-z/ suffix
+xˈɑi̯mɑ > xˈɑi̯m	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑi̯m > hˈɑi̯m	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: OLD SAXON
+hˈɑi̯m > hˈeːm	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
+STAGE 3: MODERN LOW GERMAN
+hˈeːm > hˈaɪ̯m	/oː, eː/ > /aʊ̯, aɪ̯/
+hˈaɪ̯m		Final form
 
 <Proto-Germanic "have": /xˈɑβjɑnɑ̃/ <habjaną>
 	>Old Saxon: */hˈɛvn̩/ - /hˈebbjɑn/ <hebbian> [-0.75]
@@ -147,6 +185,23 @@ STAGE 3: MODERN LOW GERMAN
 ɡˈelv̥ > ɡˈɛlv̥	Short vowels laxen and/or lower
 ɡˈɛlv̥		Final form
 
+<Proto-Germanic "give": /ɣˈeβɑnɑ̃/ <gebaną>
+	>Old Saxon: */ɡˈaɪ̯vn̩/ - /ʝˈɛvɑn/ <geƀan> [-0.75]
+ɣˈeβɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD SAXON
+ɣˈeβɑn > ɣˈevɑn	/β/ > /v/
+STAGE 3: MIDDLE LOW GERMAN
+ɣˈevɑn > ɣˈevən	Unstressed vowels reduce to /ə/
+ɣˈevən > ɣˈevn	Schwa deletes between two consonants
+ɣˈevn > ɣˈevn̩	Final sonorant after an obstruent becomes syllabic
+STAGE 4: MODERN LOW GERMAN
+ɣˈevn̩ > ɣˈeːvn̩	Short vowels in stressed open syllables become long
+ɣˈeːvn̩ > ɡˈeːvn̩	/ɣ/ > /ɡ/ in syllable onset
+ɡˈeːvn̩ > ɡˈaɪ̯vn̩	/oː, eː/ > /aʊ̯, aɪ̯/
+ɡˈaɪ̯vn̩		Final form
+
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Old Saxon: */ɡˈɔld̥/ - /ɣˈɔld/ <gold> [-0.33]
 ɣˈulθɑ̃		Etymon
@@ -216,7 +271,7 @@ fˈɪnn̩		Final form
 	>Old Saxon: */fˈɪʃ/ - /fˈɪsk/ <fisk> [-0.4]
 ɸˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
-ɸˈiskɑz > ɸˈiskɑ	Loss of word final /-(i)z/ suffix
+ɸˈiskɑz > ɸˈiskɑ	Loss of /-z/ suffix
 ɸˈiskɑ > ɸˈisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈisk > fˈisk	/ɸ/ > /f/
 STAGE 2: MIDDLE LOW GERMAN
@@ -229,7 +284,7 @@ fˈɪʃ		Final form
 	>Old Saxon: */ˈaɪ̯k/ - /ˈɛːk/ <ēk> [-0.6]
 ˈɑi̯ks		Etymon
 STAGE 1: WEST GERMANIC
-ˈɑi̯ks > ˈɑi̯k	Loss of word final /-(i)z/ suffix
+ˈɑi̯ks > ˈɑi̯k	Loss of /-iz/~/-s/ suffix from singular nouns
 STAGE 2: OLD SAXON
 ˈɑi̯k > ˈeːk	/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/
 STAGE 3: MODERN LOW GERMAN

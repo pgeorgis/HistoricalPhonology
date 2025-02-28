@@ -341,8 +341,9 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
 def toAfrikaans(word, pos='', regions=[], **kwargs):
     word.set_stage('Afrikaans')
 
-    # Word-final /sx/ simplified to /s/
+    # Word-final /sx, xt/ simplified to /s, x/
     word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
+    word.sub('xt$', 'x', description='Word-final /xt/ simplified to /x/')
 
     # /v, z, ɣ/ merge with /f, s, χ/
     word.multisub(

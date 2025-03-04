@@ -1,15 +1,17 @@
-Old Frisian > West Frisian: 15.9% [33/207]
-Average 1.8 innovations
-Average similarity of predicted forms to etyma: 64.41%
+Old Frisian > West Frisian: 29.7% [83/279]
+Average 2.2 innovations
+Average similarity of predicted forms to etyma: 73.54%
 
-West Frisian phones: 22 consonants, 24 vowels
-Consonants: b, d, d̥, f, h, j, k, l, m, n, p, r, s, t, v, z, ŋ, ɡ, ɣ, ʋ, ʦ, χ
-Vowels: ə, ˈa, ˈaː, ˈeː, ˈi, ˈiə̯, ˈiː, ˈoə̯, ˈoː, ˈu, ˈuə̯, ˈuː, ˈu̯o, ˈyː, ˈø, ˈøə̯, ˈɔ, ˈɔu̯, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː, ˈɪ, ˈɪə̯
+West Frisian phones: 24 consonants, 27 vowels
+Consonants: b, d, d̥, f, h, j, k, l, m, n, p, r, s, t, v, z, ŋ, ɕ, ɡ, ɣ, ɣ̥, ʋ, ʦ, χ
+Vowels: ə, ɪ, ˈa, ˈai̯, ˈaː, ˈeː, ˈi, ˈiə̯, ˈiː, ˈoə̯, ˈoː, ˈu, ˈuə̯, ˈuː, ˈu̯o, ˈy, ˈyː, ˈø, ˈøə̯, ˈɔ, ˈɔu̯, ˈɔː, ˈɛ, ˈɛi̯, ˈɛː, ˈɪ, ˈɪə̯
 
 <Old Frisian "leaf": /blˈed/ <bled>
-	>West Frisian: */blˈed/ - /blˈɛːd̥/ <blêd> [-0.43]
+	>West Frisian: */blˈɛd/ - /blˈɛːd̥/ <blêd> [-0.29]
 blˈed		Etymon
-blˈed		Final form
+STAGE 1: WEST FRISIAN
+blˈed > blˈɛd	Short vowels laxen
+blˈɛd		Final form
 
 <Old Frisian "bleed": /blˈeːdə/ <blēda>
 	>West Frisian: /blˈiə̯də/ <bliede> (1 changes)
@@ -33,63 +35,74 @@ blˈoːmə > blˈuə̯mə	Long vowels break into diphthongs
 blˈuə̯mə		Final form
 
 <Old Frisian "bread": /brˈaːd/ <brād>
-	>West Frisian: */brˈaːd/ - /brˈɪə̯/ <brea> [-0.5]
+	>West Frisian: */brˈɪə̯d/ - /brˈɪə̯/ <brea> [-0.14]
 brˈaːd		Etymon
-brˈaːd		Final form
+STAGE 1: WEST FRISIAN
+brˈaːd > brˈɪə̯d	Long vowels break into diphthongs
+brˈɪə̯d		Final form
 
 <Old Frisian "bridge": /brˈeɡɡə/ <bregge>
-	>West Frisian: */brˈeɡə/ - /brˈɛːɣə/ <brêge> [-0.43]
+	>West Frisian: */brˈɛi̯ə/ - /brˈɛːɣə/ <brêge> [-0.29]
 brˈeɡɡə		Etymon
 STAGE 1: MIDDLE FRISIAN
 brˈeɡɡə > brˈeɡə	Loss of gemination
-brˈeɡə		Final form
+brˈeɡə > brˈeɣə	Non-initial single /ɡ/ > /ɣ/
+brˈeɣə > brˈejə	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
+STAGE 2: WEST FRISIAN
+brˈejə > brˈɛjə	Short vowels laxen
+brˈɛjə > brˈɛi̯ə	/ɛj/ > /ɛi̯/
+brˈɛi̯ə		Final form
 
 <Old Frisian "brew": /brˈi̯uːwə/ <briūwa>
-	>West Frisian: */brˈɪ̯uːʋə/ - /brˈɔu̯ə/ <brouwe> [-0.44]
+	>West Frisian: */brˈi̯uːvə/ - /brˈɔu̯ə/ <brouwe> [-0.44]
 brˈi̯uːwə		Etymon
 STAGE 1: WEST FRISIAN
-brˈi̯uːwə > brˈi̯uːʋə	/w/ > /ʋ/
-brˈi̯uːʋə > brˈɪ̯uːʋə	Short /i/ > /ɪ/
-brˈɪ̯uːʋə		Final form
+brˈi̯uːwə > brˈi̯uːvə	/w/ > /ʋ~v/
+brˈi̯uːvə		Final form
 
 <Old Frisian "brother": /brˈoːðər/ <brōther>
-	>West Frisian: */brˈuə̯ðər/ - /brˈuə̯r/ <broer> [-0.22]
+	>West Frisian: /brˈuə̯r/ <broer> (2 changes)
 brˈoːðər		Etymon
-STAGE 1: WEST FRISIAN
-brˈoːðər > brˈuə̯ðər	Long vowels break into diphthongs
-brˈuə̯ðər		Final form
+STAGE 1: MODERN FRISIAN
+brˈoːðər > brˈoːr	/ðər/ reduces to /r/
+STAGE 2: WEST FRISIAN
+brˈoːr > brˈuə̯r	Long vowels break into diphthongs
+brˈuə̯r		Final form
 
 <Old Frisian "tree": /bˈaːm/ <bām>
-	>West Frisian: */bˈaːm/ - /bˈɪə̯m/ <beam> [-0.5]
+	>West Frisian: /bˈɪə̯m/ <beam> (1 changes)
 bˈaːm		Etymon
-bˈaːm		Final form
+STAGE 1: WEST FRISIAN
+bˈaːm > bˈɪə̯m	Long vowels break into diphthongs
+bˈɪə̯m		Final form
 
 <Old Frisian "berry": /bˈerjə/ <berie>
-	>West Frisian: */bˈerjə/ - /bˈɛi̯/ <bei> [-0.67]
+	>West Frisian: */bˈɛrjə/ - /bˈɛi̯/ <bei> [-0.5]
 bˈerjə		Etymon
-bˈerjə		Final form
-
-<Old Frisian "child": /bˈern/ <bern>
-	>West Frisian: */bˈen/ - /bˈɛːn/ <bern> [-0.4]
-bˈern		Etymon
 STAGE 1: WEST FRISIAN
-bˈern > bˈen	/r/ lost before coronals /n, s, t, d/
-bˈen		Final form
-
-<Old Frisian "mountain": /bˈerx/ <berch>
-	>West Frisian: */bˈerx/ - /bˈɛrχ/ <berch> [-0.4]
-bˈerx		Etymon
-bˈerx		Final form
+bˈerjə > bˈɛrjə	Short vowels laxen
+bˈɛrjə		Final form
 
 <Old Frisian "bear": /bˈerə/ <bera>
-	>West Frisian: */bˈerə/ - /bˈɪə̯r/ <bear> [-0.67]
+	>West Frisian: */bˈɛrə/ - /bˈɪə̯r/ <bear> [-0.67]
 bˈerə		Etymon
-bˈerə		Final form
+STAGE 1: WEST FRISIAN
+bˈerə > bˈɛrə	Short vowels laxen
+bˈɛrə		Final form
+
+<Old Frisian "mountain": /bˈerɣ̥/ <berch>
+	>West Frisian: /bˈɛrɣ̥/ <berch> (1 changes)
+bˈerɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+bˈerɣ̥ > bˈɛrɣ̥	Short vowels laxen
+bˈɛrɣ̥		Final form
 
 <Old Frisian "better": /bˈetərə/ <betera>
-	>West Frisian: */bˈetərə/ - /bˈɛtər/ <better> [-0.29]
+	>West Frisian: */bˈɛtərə/ - /bˈɛtər/ <better> [-0.14]
 bˈetərə		Etymon
-bˈetərə		Final form
+STAGE 1: WEST FRISIAN
+bˈetərə > bˈɛtərə	Short vowels laxen
+bˈɛtərə		Final form
 
 <Old Frisian "bee": /bˈeː/ <bē>
 	>West Frisian: */bˈiə̯/ - /bˈɛj/ <bij> [-0.6]
@@ -98,12 +111,22 @@ STAGE 1: WEST FRISIAN
 bˈeː > bˈiə̯	Long vowels break into diphthongs
 bˈiə̯		Final form
 
+<Old Frisian "child": /bˈeːrn/ <bern>
+	>West Frisian: */bˈiə̯n/ - /bˈɛːn/ <bern> [-0.5]
+bˈeːrn		Etymon
+STAGE 1: WEST FRISIAN
+bˈeːrn > bˈeːn	/r/ lost before coronals /n, s, t, d/
+bˈeːn > bˈiə̯n	Long vowels break into diphthongs
+bˈiə̯n		Final form
+
 <Old Frisian "bath": /bˈeθ/ <beth>
-	>West Frisian: */bˈed/ - /bˈad̥/ <bad> [-0.4]
+	>West Frisian: */bˈɛd/ - /bˈad̥/ <bad> [-0.4]
 bˈeθ		Etymon
-STAGE 1: MIDDLE FRISIAN
-bˈeθ > bˈed	/θ/ > /t/ initially, > /d/ elsewhere
-bˈed		Final form
+STAGE 1: MODERN FRISIAN
+bˈeθ > bˈed	Non-initial /θ/ > /d/
+STAGE 2: WEST FRISIAN
+bˈed > bˈɛd	Short vowels laxen
+bˈɛd		Final form
 
 <Old Frisian "request": /bˈiddə/ <bidda>
 	>West Frisian: /bˈɪdə/ <bidde> (2 changes)
@@ -111,14 +134,14 @@ bˈiddə		Etymon
 STAGE 1: MIDDLE FRISIAN
 bˈiddə > bˈidə	Loss of gemination
 STAGE 2: WEST FRISIAN
-bˈidə > bˈɪdə	Short /i/ > /ɪ/
+bˈidə > bˈɪdə	Short vowels laxen
 bˈɪdə		Final form
 
 <Old Frisian "bind": /bˈində/ <binda>
 	>West Frisian: */bˈɪndə/ - /bˈiːnə/ <bine> [-0.5]
 bˈində		Etymon
 STAGE 1: WEST FRISIAN
-bˈində > bˈɪndə	Short /i/ > /ɪ/
+bˈində > bˈɪndə	Short vowels laxen
 bˈɪndə		Final form
 
 <Old Frisian "bite": /bˈiːtə/ <bīta>
@@ -127,11 +150,11 @@ bˈiːtə		Etymon
 bˈiːtə		Final form
 
 <Old Frisian "bid": /bˈi̯aːdə/ <biāda>
-	>West Frisian: */bˈɪ̯aːdə/ - /bˈiə̯də/ <biede> [-0.5]
+	>West Frisian: /bˈiə̯də/ <biede> (1 changes)
 bˈi̯aːdə		Etymon
 STAGE 1: WEST FRISIAN
-bˈi̯aːdə > bˈɪ̯aːdə	Short /i/ > /ɪ/
-bˈɪ̯aːdə		Final form
+bˈi̯aːdə > bˈiə̯də	/i̯aː/ > /iə̯/
+bˈiə̯də		Final form
 
 <Old Frisian "book": /bˈoːk/ <bōk>
 	>West Frisian: /bˈuə̯k/ <boek> (1 changes)
@@ -141,20 +164,24 @@ bˈoːk > bˈuə̯k	Long vowels break into diphthongs
 bˈuə̯k		Final form
 
 <Old Frisian "bone": /bˈɛːn/ <bēn>
-	>West Frisian: */bˈɛːn/ - /bˈiə̯n/ <bien> [-0.5]
+	>West Frisian: /bˈiə̯n/ <bien> (1 changes)
 bˈɛːn		Etymon
-bˈɛːn		Final form
+STAGE 1: WEST FRISIAN
+bˈɛːn > bˈiə̯n	Long vowels break into diphthongs
+bˈiə̯n		Final form
 
 <Old Frisian "dream": /drˈaːm/ <drām>
-	>West Frisian: */drˈaːm/ - /drˈɪə̯m/ <dream> [-0.43]
+	>West Frisian: /drˈɪə̯m/ <dream> (1 changes)
 drˈaːm		Etymon
-drˈaːm		Final form
+STAGE 1: WEST FRISIAN
+drˈaːm > drˈɪə̯m	Long vowels break into diphthongs
+drˈɪə̯m		Final form
 
 <Old Frisian "drink": /drˈiŋkə/ <drinka>
 	>West Frisian: /drˈɪŋkə/ <drinke> (1 changes)
 drˈiŋkə		Etymon
 STAGE 1: WEST FRISIAN
-drˈiŋkə > drˈɪŋkə	Short /i/ > /ɪ/
+drˈiŋkə > drˈɪŋkə	Short vowels laxen
 drˈɪŋkə		Final form
 
 <Old Frisian "drive": /drˈiːvə/ <drīva>
@@ -163,54 +190,77 @@ drˈiːvə		Etymon
 drˈiːvə		Final form
 
 <Old Frisian "dry": /drˈuːɣə/ <drūge>
-	>West Frisian: */drˈuːɣə/ - /drˈuːχ/ <drûch> [-0.29]
+	>West Frisian: */drˈuːɣə/ - /drˈuːɣ̥/ <drûch> [-0.14]
 drˈuːɣə		Etymon
 drˈuːɣə		Final form
 
+<Old Frisian "dwarf": /dwˈerɣ̥/ <dwerch>
+	>West Frisian: /dvˈɛrɣ̥/ <dwerch> (2 changes)
+dwˈerɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+dwˈerɣ̥ > dvˈerɣ̥	/w/ > /ʋ~v/
+dvˈerɣ̥ > dvˈɛrɣ̥	Short vowels laxen
+dvˈɛrɣ̥		Final form
+
 <Old Frisian "dead": /dˈaːd/ <dād>
-	>West Frisian: */dˈaːd/ - /dˈɪə̯/ <dea> [-0.6]
+	>West Frisian: */dˈɪə̯d/ - /dˈɪə̯/ <dea> [-0.17]
 dˈaːd		Etymon
-dˈaːd		Final form
+STAGE 1: WEST FRISIAN
+dˈaːd > dˈɪə̯d	Long vowels break into diphthongs
+dˈɪə̯d		Final form
+
+<Old Frisian "deadly": /dˈaːðliːk/ <dāthlīk>
+	>West Frisian: */dˈɪə̯dliːk/ - /dˈɪə̯dlɪk/ <deadlik> [-0.2]
+dˈaːðliːk		Etymon
+STAGE 1: MODERN FRISIAN
+dˈaːðliːk > dˈaːdliːk	/ð/ > /d/
+STAGE 2: WEST FRISIAN
+dˈaːdliːk > dˈɪə̯dliːk	Long vowels break into diphthongs
+dˈɪə̯dliːk		Final form
 
 <Old Frisian "death": /dˈaːθ/ <dāth>
-	>West Frisian: */dˈaːd/ - /dˈɪə̯/ <dea> [-0.6]
+	>West Frisian: */dˈɪə̯d/ - /dˈɪə̯/ <dea> [-0.17]
 dˈaːθ		Etymon
-STAGE 1: MIDDLE FRISIAN
-dˈaːθ > dˈaːd	/θ/ > /t/ initially, > /d/ elsewhere
-dˈaːd		Final form
+STAGE 1: MODERN FRISIAN
+dˈaːθ > dˈaːd	Non-initial /θ/ > /d/
+STAGE 2: WEST FRISIAN
+dˈaːd > dˈɪə̯d	Long vowels break into diphthongs
+dˈɪə̯d		Final form
 
 <Old Frisian "day": /dˈej/ <dei>
-	>West Frisian: /dˈɛi̯/ <dei> (1 changes)
+	>West Frisian: /dˈɛi̯/ <dei> (2 changes)
 dˈej		Etymon
 STAGE 1: WEST FRISIAN
-dˈej > dˈɛi̯	/ej/ > /ɛi̯/
+dˈej > dˈɛj	Short vowels laxen
+dˈɛj > dˈɛi̯	/ɛj/ > /ɛi̯/
 dˈɛi̯		Final form
 
 <Old Frisian "deep": /dˈi̯aːp/ <diāp>
-	>West Frisian: */dˈɪ̯aːp/ - /djˈɪp/ <djip> [-0.57]
+	>West Frisian: */dˈiə̯p/ - /djˈɪp/ <djip> [-0.67]
 dˈi̯aːp		Etymon
 STAGE 1: WEST FRISIAN
-dˈi̯aːp > dˈɪ̯aːp	Short /i/ > /ɪ/
-dˈɪ̯aːp		Final form
+dˈi̯aːp > dˈiə̯p	/i̯aː/ > /iə̯/
+dˈiə̯p		Final form
 
 <Old Frisian "animal": /dˈi̯aːr/ <diār>
-	>West Frisian: */dˈɪ̯aːr/ - /dˈiə̯r/ <dier> [-0.57]
+	>West Frisian: /dˈiə̯r/ <dier> (1 changes)
 dˈi̯aːr		Etymon
 STAGE 1: WEST FRISIAN
-dˈi̯aːr > dˈɪ̯aːr	Short /i/ > /ɪ/
-dˈɪ̯aːr		Final form
+dˈi̯aːr > dˈiə̯r	/i̯aː/ > /iə̯/
+dˈiə̯r		Final form
 
 <Old Frisian "expensive": /dˈi̯uːrə/ <diure>
-	>West Frisian: */dˈɪ̯uːrə/ - /djˈuə̯r/ <djoer> [-0.75]
+	>West Frisian: */dˈi̯uːrə/ - /djˈuə̯r/ <djoer> [-0.75]
 dˈi̯uːrə		Etymon
-STAGE 1: WEST FRISIAN
-dˈi̯uːrə > dˈɪ̯uːrə	Short /i/ > /ɪ/
-dˈɪ̯uːrə		Final form
+dˈi̯uːrə		Final form
 
 <Old Frisian "daughter": /dˈoxtər/ <dochter>
-	>West Frisian: */dˈoxtər/ - /dˈɔχtər/ <dochter> [-0.29]
+	>West Frisian: /dˈɔχtər/ <dochter> (2 changes)
 dˈoxtər		Etymon
-dˈoxtər		Final form
+STAGE 1: WEST FRISIAN
+dˈoxtər > dˈɔxtər	Short vowels laxen
+dˈɔxtər > dˈɔχtər	/x/ > /χ/
+dˈɔχtər		Final form
 
 <Old Frisian "dove": /dˈuːvə/ <dūve>
 	>West Frisian: */dˈuːvə/ - /dˈoː/ <do> [-0.5]
@@ -218,16 +268,18 @@ dˈuːvə		Etymon
 dˈuːvə		Final form
 
 <Old Frisian "flesh": /flˈaːsk/ <flāsk>
-	>West Frisian: */flˈaːsk/ - /flˈɛːsk/ <flêsk> [-0.14]
+	>West Frisian: */flˈɪə̯sk/ - /flˈɛːsk/ <flêsk> [-0.38]
 flˈaːsk		Etymon
-flˈaːsk		Final form
+STAGE 1: WEST FRISIAN
+flˈaːsk > flˈɪə̯sk	Long vowels break into diphthongs
+flˈɪə̯sk		Final form
 
 <Old Frisian "fly": /flˈi̯aːɣə/ <fliāga>
-	>West Frisian: */flˈɪ̯aːɣə/ - /flˈɪə̯nə/ <fleane> [-0.44]
+	>West Frisian: */flˈiə̯ɣə/ - /flˈɪə̯nə/ <fleane> [-0.25]
 flˈi̯aːɣə		Etymon
 STAGE 1: WEST FRISIAN
-flˈi̯aːɣə > flˈɪ̯aːɣə	Short /i/ > /ɪ/
-flˈɪ̯aːɣə		Final form
+flˈi̯aːɣə > flˈiə̯ɣə	/i̯aː/ > /iə̯/
+flˈiə̯ɣə		Final form
 
 <Old Frisian "free": /frˈiː/ <frī>
 	>West Frisian: */frˈiː/ - /frˈɛj/ <frij> [-0.4]
@@ -235,35 +287,47 @@ frˈiː		Etymon
 frˈiː		Final form
 
 <Old Frisian "freeze": /frˈi̯aːzə/ <friāsa>
-	>West Frisian: */frˈɪ̯aːzə/ - /frˈiə̯zə/ <frieze> [-0.44]
+	>West Frisian: /frˈiə̯zə/ <frieze> (1 changes)
 frˈi̯aːzə		Etymon
 STAGE 1: WEST FRISIAN
-frˈi̯aːzə > frˈɪ̯aːzə	Short /i/ > /ɪ/
-frˈɪ̯aːzə		Final form
+frˈi̯aːzə > frˈiə̯zə	/i̯aː/ > /iə̯/
+frˈiə̯zə		Final form
 
 <Old Frisian "friend": /frˈi̯uːnd/ <friūnd>
-	>West Frisian: */frˈɪ̯uːnd/ - /frˈøə̯n/ <freon> [-0.56]
+	>West Frisian: */frˈi̯uːnd/ - /frˈøə̯n/ <freon> [-0.56]
 frˈi̯uːnd		Etymon
-STAGE 1: WEST FRISIAN
-frˈi̯uːnd > frˈɪ̯uːnd	Short /i/ > /ɪ/
-frˈɪ̯uːnd		Final form
+frˈi̯uːnd		Final form
 
 <Old Frisian "father": /fˈedər/ <feder>
-	>West Frisian: */fˈedər/ - /fˈaːdər/ <fader> [-0.29]
+	>West Frisian: */fˈɛdər/ - /fˈaːdər/ <fader> [-0.29]
 fˈedər		Etymon
-fˈedər		Final form
+STAGE 1: WEST FRISIAN
+fˈedər > fˈɛdər	Short vowels laxen
+fˈɛdər		Final form
 
 <Old Frisian "fresh": /fˈersk/ <fersk>
-	>West Frisian: */fˈesk/ - /fˈask/ <farsk> [-0.2]
+	>West Frisian: */fˈɛsk/ - /fˈask/ <farsk> [-0.2]
 fˈersk		Etymon
 STAGE 1: WEST FRISIAN
 fˈersk > fˈesk	/r/ lost before coronals /n, s, t, d/
-fˈesk		Final form
+fˈesk > fˈɛsk	Short vowels laxen
+fˈɛsk		Final form
+
+<Old Frisian "fast": /fˈest/ <fæst>
+	>West Frisian: */fˈɛst/ - /fˈɛːst/ <fêst> [-0.17]
+fˈest		Etymon
+STAGE 1: WEST FRISIAN
+fˈest > fˈɛst	Short vowels laxen
+fˈɛst		Final form
 
 <Old Frisian "feather": /fˈeðərə/ <fethere>
-	>West Frisian: */fˈeðərə/ - /fˈɪə̯r/ <fear> [-0.57]
+	>West Frisian: */fˈɛrə/ - /fˈɪə̯r/ <fear> [-0.67]
 fˈeðərə		Etymon
-fˈeðərə		Final form
+STAGE 1: MODERN FRISIAN
+fˈeðərə > fˈerə	/ðər/ reduces to /r/
+STAGE 2: WEST FRISIAN
+fˈerə > fˈɛrə	Short vowels laxen
+fˈɛrə		Final form
 
 <Old Frisian "feel": /fˈeːlə/ <fēla>
 	>West Frisian: /fˈiə̯lə/ <fiele> (1 changes)
@@ -283,22 +347,24 @@ fˈiə̯t		Final form
 	>West Frisian: */fˈɪndə/ - /fˈiːnə/ <fine> [-0.5]
 fˈində		Etymon
 STAGE 1: WEST FRISIAN
-fˈində > fˈɪndə	Short /i/ > /ɪ/
+fˈində > fˈɪndə	Short vowels laxen
 fˈɪndə		Final form
 
 <Old Frisian "fish": /fˈisk/ <fisk>
 	>West Frisian: /fˈɪsk/ <fisk> (1 changes)
 fˈisk		Etymon
 STAGE 1: WEST FRISIAN
-fˈisk > fˈɪsk	Short /i/ > /ɪ/
+fˈisk > fˈɪsk	Short vowels laxen
 fˈɪsk		Final form
 
 <Old Frisian "finger": /fˈiŋɡər/ <finger>
-	>West Frisian: */fˈɪŋɡər/ - /fˈɪŋər/ <finger> [-0.14]
+	>West Frisian: /fˈɪŋər/ <finger> (2 changes)
 fˈiŋɡər		Etymon
-STAGE 1: WEST FRISIAN
-fˈiŋɡər > fˈɪŋɡər	Short /i/ > /ɪ/
-fˈɪŋɡər		Final form
+STAGE 1: MODERN FRISIAN
+fˈiŋɡər > fˈiŋər	/ŋɡ/ simplifies to /ŋ/
+STAGE 2: WEST FRISIAN
+fˈiŋər > fˈɪŋər	Short vowels laxen
+fˈɪŋər		Final form
 
 <Old Frisian "five": /fˈiːf/ <fīf>
 	>West Frisian: /fˈiːf/ <fiif> (0 changes)
@@ -306,46 +372,51 @@ fˈiːf		Etymon
 fˈiːf		Final form
 
 <Old Frisian "wheel": /fˈi̯aːl/ <fiāl>
-	>West Frisian: */fˈɪ̯aːl/ - /fˈiə̯l/ <fiel> [-0.57]
+	>West Frisian: /fˈiə̯l/ <fiel> (1 changes)
 fˈi̯aːl		Etymon
 STAGE 1: WEST FRISIAN
-fˈi̯aːl > fˈɪ̯aːl	Short /i/ > /ɪ/
-fˈɪ̯aːl		Final form
+fˈi̯aːl > fˈiə̯l	/i̯aː/ > /iə̯/
+fˈiə̯l		Final form
 
 <Old Frisian "fire": /fˈi̯uːr/ <fiūr>
-	>West Frisian: */fˈɪ̯uːr/ - /fjˈuə̯r/ <fjoer> [-0.71]
+	>West Frisian: */fˈi̯uːr/ - /fjˈuə̯r/ <fjoer> [-0.71]
 fˈi̯uːr		Etymon
-STAGE 1: WEST FRISIAN
-fˈi̯uːr > fˈɪ̯uːr	Short /i/ > /ɪ/
-fˈɪ̯uːr		Final form
+fˈi̯uːr		Final form
 
 <Old Frisian "four": /fˈi̯uːwər/ <fiūwer>
-	>West Frisian: */fˈɪ̯uːʋər/ - /fjˈɔu̯ər/ <fjouwer> [-0.56]
+	>West Frisian: */fˈi̯uːvər/ - /fjˈɔu̯ər/ <fjouwer> [-0.56]
 fˈi̯uːwər		Etymon
 STAGE 1: WEST FRISIAN
-fˈi̯uːwər > fˈi̯uːʋər	/w/ > /ʋ/
-fˈi̯uːʋər > fˈɪ̯uːʋər	Short /i/ > /ɪ/
-fˈɪ̯uːʋər		Final form
+fˈi̯uːwər > fˈi̯uːvər	/w/ > /ʋ~v/
+fˈi̯uːvər		Final form
 
 <Old Frisian "fox": /fˈoks/ <fox>
-	>West Frisian: */fˈoks/ - /fˈɔks/ <foks> [-0.2]
+	>West Frisian: /fˈɔks/ <foks> (1 changes)
 fˈoks		Etymon
-fˈoks		Final form
+STAGE 1: WEST FRISIAN
+fˈoks > fˈɔks	Short vowels laxen
+fˈɔks		Final form
 
 <Old Frisian "folk": /fˈolk/ <folc>
-	>West Frisian: */fˈolk/ - /fˈɔlk/ <folk> [-0.2]
+	>West Frisian: /fˈɔlk/ <folk> (1 changes)
 fˈolk		Etymon
-fˈolk		Final form
+STAGE 1: WEST FRISIAN
+fˈolk > fˈɔlk	Short vowels laxen
+fˈɔlk		Final form
 
 <Old Frisian "follow": /fˈolɣjə/ <folgia>
-	>West Frisian: */fˈolɣjə/ - /fˈɔlɣjə/ <folgje> [-0.14]
+	>West Frisian: /fˈɔlɣjə/ <folgje> (1 changes)
 fˈolɣjə		Etymon
-fˈolɣjə		Final form
+STAGE 1: WEST FRISIAN
+fˈolɣjə > fˈɔlɣjə	Short vowels laxen
+fˈɔlɣjə		Final form
 
 <Old Frisian "for": /fˈor/ <for>
-	>West Frisian: */fˈor/ - /fˈoə̯r/ <foar> [-0.33]
+	>West Frisian: */fˈɔr/ - /fˈoə̯r/ <foar> [-0.5]
 fˈor		Etymon
-fˈor		Final form
+STAGE 1: WEST FRISIAN
+fˈor > fˈɔr	Short vowels laxen
+fˈɔr		Final form
 
 <Old Frisian "foot": /fˈoːt/ <fōt>
 	>West Frisian: /fˈuə̯t/ <foet> (1 changes)
@@ -366,50 +437,88 @@ fˈul		Final form
 fˈuɣəl		Etymon
 fˈuɣəl		Final form
 
+<Old Frisian "laugh": /hlˈakkjə/ <hlakkia>
+	>West Frisian: */lˈakjə/ - /lˈai̯ʦjə/ <laitsje> [-0.38]
+hlˈakkjə		Etymon
+STAGE 1: MIDDLE FRISIAN
+hlˈakkjə > lˈakkjə	Initial /h/ lost before sonorants
+lˈakkjə > lˈakjə	Loss of gemination
+lˈakjə		Final form
+
 <Old Frisian "leap": /hlˈaːpə/ <hlāpa>
-	>West Frisian: */hlˈaːpə/ - /ljˈɛpə/ <ljeppe> [-0.57]
+	>West Frisian: */lˈɪə̯pə/ - /ljˈɛpə/ <ljeppe> [-0.57]
 hlˈaːpə		Etymon
-hlˈaːpə		Final form
+STAGE 1: MIDDLE FRISIAN
+hlˈaːpə > lˈaːpə	Initial /h/ lost before sonorants
+STAGE 2: WEST FRISIAN
+lˈaːpə > lˈɪə̯pə	Long vowels break into diphthongs
+lˈɪə̯pə		Final form
 
 <Old Frisian "ridge": /hrˈeɡɡ/ <hregg>
-	>West Frisian: */hrˈeɡ/ - /rˈɛːχ/ <rêch> [-0.8]
+	>West Frisian: */rˈɛi̯/ - /rˈɛːɣ̥/ <rêch> [-0.5]
 hrˈeɡɡ		Etymon
 STAGE 1: MIDDLE FRISIAN
-hrˈeɡɡ > hrˈeɡ	Loss of gemination
-hrˈeɡ		Final form
+hrˈeɡɡ > rˈeɡɡ	Initial /h/ lost before sonorants
+rˈeɡɡ > rˈeɡ	Loss of gemination
+rˈeɡ > rˈeɣ	Non-initial single /ɡ/ > /ɣ/
+rˈeɣ > rˈej	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
+STAGE 2: WEST FRISIAN
+rˈej > rˈɛj	Short vowels laxen
+rˈɛj > rˈɛi̯	/ɛj/ > /ɛi̯/
+rˈɛi̯		Final form
 
 <Old Frisian "ring": /hrˈiŋɡ/ <hring>
-	>West Frisian: */hrˈɪŋɡ/ - /rˈɪŋ/ <ring> [-0.33]
+	>West Frisian: /rˈɪŋ/ <ring> (3 changes)
 hrˈiŋɡ		Etymon
-STAGE 1: WEST FRISIAN
-hrˈiŋɡ > hrˈɪŋɡ	Short /i/ > /ɪ/
-hrˈɪŋɡ		Final form
+STAGE 1: MIDDLE FRISIAN
+hrˈiŋɡ > rˈiŋɡ	Initial /h/ lost before sonorants
+STAGE 2: MODERN FRISIAN
+rˈiŋɡ > rˈiŋ	/ŋɡ/ simplifies to /ŋ/
+STAGE 3: WEST FRISIAN
+rˈiŋ > rˈɪŋ	Short vowels laxen
+rˈɪŋ		Final form
 
 <Old Frisian "whale": /hwˈal/ <hwal>
-	>West Frisian: */hʋˈal/ - /ʋˈal/ <wal> [-0.2]
+	>West Frisian: /ʋˈal/ <wal> (2 changes)
 hwˈal		Etymon
-STAGE 1: WEST FRISIAN
-hwˈal > hʋˈal	/w/ > /ʋ/
-hʋˈal		Final form
+STAGE 1: MIDDLE FRISIAN
+hwˈal > wˈal	Initial /h/ lost before sonorants
+STAGE 2: WEST FRISIAN
+wˈal > ʋˈal	/w/ > /ʋ~v/
+ʋˈal		Final form
 
 <Old Frisian "what": /hwˈet/ <hwet>
-	>West Frisian: */hʋˈet/ - /ʋˈat/ <wat> [-0.4]
+	>West Frisian: */ʋˈɛt/ - /ʋˈat/ <wat> [-0.25]
 hwˈet		Etymon
-STAGE 1: WEST FRISIAN
-hwˈet > hʋˈet	/w/ > /ʋ/
-hʋˈet		Final form
+STAGE 1: MIDDLE FRISIAN
+hwˈet > wˈet	Initial /h/ lost before sonorants
+STAGE 2: WEST FRISIAN
+wˈet > ʋˈet	/w/ > /ʋ~v/
+ʋˈet > ʋˈɛt	Short vowels laxen
+ʋˈɛt		Final form
 
 <Old Frisian "white": /hwˈiːt/ <hwīt>
-	>West Frisian: */hʋˈiːt/ - /ʋˈit/ <wyt> [-0.33]
+	>West Frisian: */ʋˈiːt/ - /ʋˈit/ <wyt> [-0.2]
 hwˈiːt		Etymon
+STAGE 1: MIDDLE FRISIAN
+hwˈiːt > wˈiːt	Initial /h/ lost before sonorants
+STAGE 2: WEST FRISIAN
+wˈiːt > ʋˈiːt	/w/ > /ʋ~v/
+ʋˈiːt		Final form
+
+<Old Frisian "half": /hˈalf/ <half>
+	>West Frisian: */hˈɔːf/ - /hˈɪə̯l/ <heal> [-0.67]
+hˈalf		Etymon
 STAGE 1: WEST FRISIAN
-hwˈiːt > hʋˈiːt	/w/ > /ʋ/
-hʋˈiːt		Final form
+hˈalf > hˈɔːf	/al/ > /ɔː/ before another consonant
+hˈɔːf		Final form
 
 <Old Frisian "hate": /hˈatjə/ <hatia>
-	>West Frisian: */hˈatjə/ - /hˈaːʦjə/ <haatsje> [-0.29]
+	>West Frisian: */hˈaʦjə/ - /hˈaːʦjə/ <haatsje> [-0.14]
 hˈatjə		Etymon
-hˈatjə		Final form
+STAGE 1: WEST FRISIAN
+hˈatjə > hˈaʦjə	/t/ > /ʦ/ before /j/
+hˈaʦjə		Final form
 
 <Old Frisian "hare": /hˈazə/ <hasa>
 	>West Frisian: /hˈazə/ <hazze> (0 changes)
@@ -417,33 +526,51 @@ hˈazə		Etymon
 hˈazə		Final form
 
 <Old Frisian "head": /hˈaːvəd/ <hāved>
-	>West Frisian: */hˈaːvəd/ - /hˈaːt/ <haad> [-0.43]
+	>West Frisian: */hˈɪə̯vəd/ - /hˈaːt/ <haad> [-0.75]
 hˈaːvəd		Etymon
-hˈaːvəd		Final form
+STAGE 1: WEST FRISIAN
+hˈaːvəd > hˈɪə̯vəd	Long vowels break into diphthongs
+hˈɪə̯vəd		Final form
 
-<Old Frisian "high": /hˈaːx/ <hāh>
-	>West Frisian: */hˈaːx/ - /hˈeːχ/ <heech> [-0.4]
-hˈaːx		Etymon
-hˈaːx		Final form
+<Old Frisian "high": /hˈaːɣ̥/ <hāg>
+	>West Frisian: */hˈɪə̯ɣ̥/ - /hˈeːɣ̥/ <heech> [-0.43]
+hˈaːɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+hˈaːɣ̥ > hˈɪə̯ɣ̥	Long vowels break into diphthongs
+hˈɪə̯ɣ̥		Final form
 
 <Old Frisian "have": /hˈebbə/ <hebba>
-	>West Frisian: */hˈebə/ - /hˈavə/ <hawwe> [-0.4]
+	>West Frisian: */hˈɛbə/ - /hˈavə/ <hawwe> [-0.4]
 hˈebbə		Etymon
 STAGE 1: MIDDLE FRISIAN
 hˈebbə > hˈebə	Loss of gemination
-hˈebə		Final form
+STAGE 2: WEST FRISIAN
+hˈebə > hˈɛbə	Short vowels laxen
+hˈɛbə		Final form
 
 <Old Frisian "help": /hˈelpə/ <helpa>
-	>West Frisian: */hˈelpə/ - /hˈɛlpə/ <helpe> [-0.17]
+	>West Frisian: /hˈɛlpə/ <helpe> (1 changes)
 hˈelpə		Etymon
-hˈelpə		Final form
+STAGE 1: WEST FRISIAN
+hˈelpə > hˈɛlpə	Short vowels laxen
+hˈɛlpə		Final form
+
+<Old Frisian "hen": /hˈenn/ <henn>
+	>West Frisian: */hˈɛn/ - /hˈɪn/ <hin> [-0.25]
+hˈenn		Etymon
+STAGE 1: MIDDLE FRISIAN
+hˈenn > hˈen	Loss of gemination
+STAGE 2: WEST FRISIAN
+hˈen > hˈɛn	Short vowels laxen
+hˈɛn		Final form
 
 <Old Frisian "heart": /hˈertə/ <herte>
-	>West Frisian: */hˈetə/ - /hˈɛːt/ <hert> [-0.6]
+	>West Frisian: */hˈɛtə/ - /hˈɛːt/ <hert> [-0.4]
 hˈertə		Etymon
 STAGE 1: WEST FRISIAN
 hˈertə > hˈetə	/r/ lost before coronals /n, s, t, d/
-hˈetə		Final form
+hˈetə > hˈɛtə	Short vowels laxen
+hˈɛtə		Final form
 
 <Old Frisian "hair": /hˈeːr/ <hēr>
 	>West Frisian: /hˈiə̯r/ <hier> (1 changes)
@@ -459,22 +586,39 @@ STAGE 1: WEST FRISIAN
 hˈeːr > hˈiə̯r	Long vowels break into diphthongs
 hˈiə̯r		Final form
 
-<Old Frisian "hand": /hˈond/ <hond>
-	>West Frisian: */hˈond/ - /hˈɔːn/ <hân> [-0.6]
-hˈond		Etymon
-hˈond		Final form
-
-<Old Frisian "horn": /hˈorn/ <horn>
-	>West Frisian: */hˈon/ - /hˈoə̯n/ <hoarn> [-0.33]
-hˈorn		Etymon
+<Old Frisian "horse": /hˈors/ <hors>
+	>West Frisian: */hˈɔs/ - /hˈoə̯s/ <hoars> [-0.5]
+hˈors		Etymon
 STAGE 1: WEST FRISIAN
-hˈorn > hˈon	/r/ lost before coronals /n, s, t, d/
-hˈon		Final form
+hˈors > hˈos	/r/ lost before coronals /n, s, t, d/
+hˈos > hˈɔs	Short vowels laxen
+hˈɔs		Final form
 
 <Old Frisian "dog": /hˈund/ <hund>
 	>West Frisian: */hˈund/ - /hˈuːn/ <hûn> [-0.4]
 hˈund		Etymon
 hˈund		Final form
+
+<Old Frisian "hundred": /hˈundərd/ <hundred>
+	>West Frisian: */hˈundəd/ - /hˈundət/ <hûndert> [-0.14]
+hˈundərd		Etymon
+STAGE 1: WEST FRISIAN
+hˈundərd > hˈundəd	/r/ lost before coronals /n, s, t, d/
+hˈundəd		Final form
+
+<Old Frisian "honey": /hˈuniɣ̥/ <hunig>
+	>West Frisian: */hˈunɪɣ̥/ - /hˈynɪɣ̥/ <hunich> [-0.14]
+hˈuniɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+hˈuniɣ̥ > hˈunɪɣ̥	Short vowels laxen
+hˈunɪɣ̥		Final form
+
+<Old Frisian "hunger": /hˈuŋɡər/ <hunger>
+	>West Frisian: */hˈuŋər/ - /hˈɔŋər/ <honger> [-0.17]
+hˈuŋɡər		Etymon
+STAGE 1: MODERN FRISIAN
+hˈuŋɡər > hˈuŋər	/ŋɡ/ simplifies to /ŋ/
+hˈuŋər		Final form
 
 <Old Frisian "skin": /hˈuːd/ <hūd>
 	>West Frisian: */hˈuːd/ - /hˈuːd̥/ <hûd> [-0.17]
@@ -486,35 +630,74 @@ hˈuːd		Final form
 hˈuːs		Etymon
 hˈuːs		Final form
 
+<Old Frisian "hand": /hˈɔːnd/ <hond>
+	>West Frisian: */hˈɔːnd/ - /hˈɔːn/ <hân> [-0.17]
+hˈɔːnd		Etymon
+hˈɔːnd		Final form
+
+<Old Frisian "horn": /hˈɔːrn/ <hōrn>
+	>West Frisian: */hˈɔːn/ - /hˈoə̯n/ <hoarn> [-0.5]
+hˈɔːrn		Etymon
+STAGE 1: WEST FRISIAN
+hˈɔːrn > hˈɔːn	/r/ lost before coronals /n, s, t, d/
+hˈɔːn		Final form
+
+<Old Frisian "holy": /hˈɛːliɣ̥/ <hēlich>
+	>West Frisian: */hˈiə̯lɪɣ̥/ - /hˈɪlɪɣ̥/ <hillich> [-0.33]
+hˈɛːliɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+hˈɛːliɣ̥ > hˈɛːlɪɣ̥	Short vowels laxen
+hˈɛːlɪɣ̥ > hˈiə̯lɪɣ̥	Long vowels break into diphthongs
+hˈiə̯lɪɣ̥		Final form
+
 <Old Frisian "home": /hˈɛːm/ <hēm>
-	>West Frisian: */hˈɛːm/ - /hˈiə̯m/ <hiem> [-0.5]
+	>West Frisian: /hˈiə̯m/ <hiem> (1 changes)
 hˈɛːm		Etymon
-hˈɛːm		Final form
+STAGE 1: WEST FRISIAN
+hˈɛːm > hˈiə̯m	Long vowels break into diphthongs
+hˈiə̯m		Final form
 
 <Old Frisian "hear": /hˈɛːrə/ <hēra>
-	>West Frisian: */hˈɛːrə/ - /hˈɪə̯rə/ <hearre> [-0.43]
+	>West Frisian: */hˈiə̯rə/ - /hˈɪə̯rə/ <hearre> [-0.14]
 hˈɛːrə		Etymon
-hˈɛːrə		Final form
+STAGE 1: WEST FRISIAN
+hˈɛːrə > hˈiə̯rə	Long vowels break into diphthongs
+hˈiə̯rə		Final form
 
 <Old Frisian "hot": /hˈɛːt/ <hēt>
-	>West Frisian: */hˈɛːt/ - /hˈit/ <hyt> [-0.4]
+	>West Frisian: */hˈiə̯t/ - /hˈit/ <hyt> [-0.33]
 hˈɛːt		Etymon
-hˈɛːt		Final form
+STAGE 1: WEST FRISIAN
+hˈɛːt > hˈiə̯t	Long vowels break into diphthongs
+hˈiə̯t		Final form
+
+<Old Frisian "year": /jˈaːr/ <jār>
+	>West Frisian: */jˈɪə̯r/ - /jˈiə̯r/ <jier> [-0.17]
+jˈaːr		Etymon
+STAGE 1: WEST FRISIAN
+jˈaːr > jˈɪə̯r	Long vowels break into diphthongs
+jˈɪə̯r		Final form
 
 <Old Frisian "yellow": /jˈelə/ <jele>
-	>West Frisian: */jˈelə/ - /ɡˈiə̯l/ <giel> [-0.83]
+	>West Frisian: */jˈɛlə/ - /ɡˈiə̯l/ <giel> [-0.83]
 jˈelə		Etymon
-jˈelə		Final form
+STAGE 1: WEST FRISIAN
+jˈelə > jˈɛlə	Short vowels laxen
+jˈɛlə		Final form
 
 <Old Frisian "guest": /jˈest/ <jest>
-	>West Frisian: */jˈest/ - /ɡˈast/ <gast> [-0.4]
+	>West Frisian: */jˈɛst/ - /ɡˈast/ <gast> [-0.4]
 jˈest		Etymon
-jˈest		Final form
+STAGE 1: WEST FRISIAN
+jˈest > jˈɛst	Short vowels laxen
+jˈɛst		Final form
 
 <Old Frisian "give": /jˈevə/ <jeva>
-	>West Frisian: */jˈevə/ - /jˈaːn/ <jaan> [-0.6]
+	>West Frisian: */jˈɛvə/ - /jˈaːn/ <jaan> [-0.6]
 jˈevə		Etymon
-jˈevə		Final form
+STAGE 1: WEST FRISIAN
+jˈevə > jˈɛvə	Short vowels laxen
+jˈɛvə		Final form
 
 <Old Frisian "year": /jˈeːr/ <jēr>
 	>West Frisian: /jˈiə̯r/ <jier> (1 changes)
@@ -537,9 +720,11 @@ jˈiː		Etymon
 jˈiː		Final form
 
 <Old Frisian "young": /jˈuŋɡ/ <jung>
-	>West Frisian: */jˈuŋɡ/ - /jˈɔŋ/ <jong> [-0.4]
+	>West Frisian: */jˈuŋ/ - /jˈɔŋ/ <jong> [-0.25]
 jˈuŋɡ		Etymon
-jˈuŋɡ		Final form
+STAGE 1: MODERN FRISIAN
+jˈuŋɡ > jˈuŋ	/ŋɡ/ simplifies to /ŋ/
+jˈuŋ		Final form
 
 <Old Frisian "knee": /knˈiː/ <knī>
 	>West Frisian: */knˈiː/ - /knˈɪbəl/ <knibbel> [-0.57]
@@ -547,14 +732,18 @@ knˈiː		Etymon
 knˈiː		Final form
 
 <Old Frisian "cold": /kˈald/ <kald>
-	>West Frisian: */kˈald/ - /kˈɔːd̥/ <kâld> [-0.5]
+	>West Frisian: */kˈɔːd/ - /kˈɔːd̥/ <kâld> [-0.17]
 kˈald		Etymon
-kˈald		Final form
+STAGE 1: WEST FRISIAN
+kˈald > kˈɔːd	/al/ > /ɔː/ before another consonant
+kˈɔːd		Final form
 
 <Old Frisian "calf": /kˈalf/ <kalf>
-	>West Frisian: */kˈalf/ - /kˈɪə̯l/ <keal> [-0.67]
+	>West Frisian: */kˈɔːf/ - /kˈɪə̯l/ <keal> [-0.67]
 kˈalf		Etymon
-kˈalf		Final form
+STAGE 1: WEST FRISIAN
+kˈalf > kˈɔːf	/al/ > /ɔː/ before another consonant
+kˈɔːf		Final form
 
 <Old Frisian "cat": /kˈattə/ <katte>
 	>West Frisian: */kˈatə/ - /kˈat/ <kat> [-0.2]
@@ -563,66 +752,180 @@ STAGE 1: MIDDLE FRISIAN
 kˈattə > kˈatə	Loss of gemination
 kˈatə		Final form
 
+<Old Frisian "king": /kˈeniŋɡ/ <kening>
+	>West Frisian: */kˈɛnɪŋ/ - /kˈeːnɪŋ/ <kening> [-0.29]
+kˈeniŋɡ		Etymon
+STAGE 1: MODERN FRISIAN
+kˈeniŋɡ > kˈeniŋ	/ŋɡ/ simplifies to /ŋ/
+STAGE 2: WEST FRISIAN
+kˈeniŋ > kˈɛnɪŋ	Short vowels laxen
+kˈɛnɪŋ		Final form
+
 <Old Frisian "ken": /kˈennə/ <kenna>
-	>West Frisian: */ʦˈenə/ - /kˈɛnə/ <kenne> [-0.4]
+	>West Frisian: /kˈɛnə/ <kenne> (2 changes)
 kˈennə		Etymon
 STAGE 1: MIDDLE FRISIAN
-kˈennə > ʦˈennə	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
-ʦˈennə > ʦˈenə	Loss of gemination
-ʦˈenə		Final form
+kˈennə > kˈenə	Loss of gemination
+STAGE 2: WEST FRISIAN
+kˈenə > kˈɛnə	Short vowels laxen
+kˈɛnə		Final form
 
-<Old Frisian "corn": /kˈorn/ <korn>
-	>West Frisian: */kˈon/ - /kˈoə̯n/ <koarn> [-0.33]
-kˈorn		Etymon
+<Old Frisian "come": /kˈomə/ <koma>
+	>West Frisian: /kˈɔmə/ <komme> (1 changes)
+kˈomə		Etymon
 STAGE 1: WEST FRISIAN
-kˈorn > kˈon	/r/ lost before coronals /n, s, t, d/
-kˈon		Final form
+kˈomə > kˈɔmə	Short vowels laxen
+kˈɔmə		Final form
+
+<Old Frisian "can": /kˈunnə/ <kunna>
+	>West Frisian: */kˈunə/ - /kˈɪnə/ <kinne> [-0.2]
+kˈunnə		Etymon
+STAGE 1: MIDDLE FRISIAN
+kˈunnə > kˈunə	Loss of gemination
+kˈunə		Final form
 
 <Old Frisian "cow": /kˈuː/ <kū>
 	>West Frisian: */kˈuː/ - /kˈoː/ <ko> [-0.25]
 kˈuː		Etymon
 kˈuː		Final form
 
+<Old Frisian "corn": /kˈɔːrn/ <kōrn>
+	>West Frisian: */kˈɔːn/ - /kˈoə̯n/ <koarn> [-0.5]
+kˈɔːrn		Etymon
+STAGE 1: WEST FRISIAN
+kˈɔːrn > kˈɔːn	/r/ lost before coronals /n, s, t, d/
+kˈɔːn		Final form
+
+<Old Frisian "lamb": /lˈam/ <lam>
+	>West Frisian: */lˈam/ - /lˈaːm/ <laam> [-0.2]
+lˈam		Etymon
+lˈam		Final form
+
 <Old Frisian "leaf": /lˈaːf/ <lāf>
-	>West Frisian: */lˈaːf/ - /lˈɪə̯f/ <leaf> [-0.5]
+	>West Frisian: /lˈɪə̯f/ <leaf> (1 changes)
 lˈaːf		Etymon
-lˈaːf		Final form
+STAGE 1: WEST FRISIAN
+lˈaːf > lˈɪə̯f	Long vowels break into diphthongs
+lˈɪə̯f		Final form
+
+<Old Frisian "liver": /lˈivərə/ <livere>
+	>West Frisian: */lˈɪvərə/ - /lˈeːvər/ <lever> [-0.43]
+lˈivərə		Etymon
+STAGE 1: WEST FRISIAN
+lˈivərə > lˈɪvərə	Short vowels laxen
+lˈɪvərə		Final form
+
+<Old Frisian "light": /lˈixt/ <licht>
+	>West Frisian: /lˈɪχt/ <licht> (2 changes)
+lˈixt		Etymon
+STAGE 1: WEST FRISIAN
+lˈixt > lˈɪxt	Short vowels laxen
+lˈɪxt > lˈɪχt	/x/ > /χ/
+lˈɪχt		Final form
+
+<Old Frisian "lie": /lˈiʣjə/ <lidzia>
+	>West Frisian: */lˈɪzjə/ - /lˈɪzə/ <lizze> [-0.17]
+lˈiʣjə		Etymon
+STAGE 1: MODERN FRISIAN
+lˈiʣjə > lˈizjə	/ʣ/ > /z/
+STAGE 2: WEST FRISIAN
+lˈizjə > lˈɪzjə	Short vowels laxen
+lˈɪzjə		Final form
 
 <Old Frisian "beloved": /lˈi̯aːf/ <liāf>
-	>West Frisian: */lˈɪ̯aːf/ - /lˈɪə̯f/ <leaf> [-0.43]
+	>West Frisian: */lˈiə̯f/ - /lˈɪə̯f/ <leaf> [-0.17]
 lˈi̯aːf		Etymon
 STAGE 1: WEST FRISIAN
-lˈi̯aːf > lˈɪ̯aːf	Short /i/ > /ɪ/
-lˈɪ̯aːf		Final form
+lˈi̯aːf > lˈiə̯f	/i̯aː/ > /iə̯/
+lˈiə̯f		Final form
 
 <Old Frisian "light": /lˈi̯aːxt/ <liācht>
-	>West Frisian: */lˈɪ̯aːxt/ - /ljˈɔχt/ <ljocht> [-0.75]
+	>West Frisian: */lˈiə̯χt/ - /ljˈɔχt/ <ljocht> [-0.57]
 lˈi̯aːxt		Etymon
 STAGE 1: WEST FRISIAN
-lˈi̯aːxt > lˈɪ̯aːxt	Short /i/ > /ɪ/
-lˈɪ̯aːxt		Final form
+lˈi̯aːxt > lˈiə̯xt	/i̯aː/ > /iə̯/
+lˈiə̯xt > lˈiə̯χt	/x/ > /χ/
+lˈiə̯χt		Final form
 
-<Old Frisian "land": /lˈond/ <lond>
-	>West Frisian: */lˈond/ - /lˈɔːn/ <lân> [-0.6]
-lˈond		Etymon
-lˈond		Final form
+<Old Frisian "tell lies": /lˈi̯aːɣə/ <liāga>
+	>West Frisian: */lˈiə̯ɣə/ - /lˈiːɣə/ <lige> [-0.29]
+lˈi̯aːɣə		Etymon
+STAGE 1: WEST FRISIAN
+lˈi̯aːɣə > lˈiə̯ɣə	/i̯aː/ > /iə̯/
+lˈiə̯ɣə		Final form
 
 <Old Frisian "louse": /lˈuːs/ <lūs>
 	>West Frisian: /lˈuːs/ <lus> (0 changes)
 lˈuːs		Etymon
 lˈuːs		Final form
 
+<Old Frisian "land": /lˈɔːnd/ <lond>
+	>West Frisian: */lˈɔːnd/ - /lˈɔːn/ <lân> [-0.17]
+lˈɔːnd		Etymon
+lˈɔːnd		Final form
+
+<Old Frisian "long": /lˈɔːŋɡ/ <long>
+	>West Frisian: */lˈɔːŋ/ - /lˈaŋ/ <lang> [-0.4]
+lˈɔːŋɡ		Etymon
+STAGE 1: MODERN FRISIAN
+lˈɔːŋɡ > lˈɔːŋ	/ŋɡ/ simplifies to /ŋ/
+lˈɔːŋ		Final form
+
 <Old Frisian "might": /mˈaxt/ <macht>
-	>West Frisian: */mˈaxt/ - /mˈaχt/ <macht> [-0.2]
+	>West Frisian: /mˈaχt/ <macht> (1 changes)
 mˈaxt		Etymon
-mˈaxt		Final form
+STAGE 1: WEST FRISIAN
+mˈaxt > mˈaχt	/x/ > /χ/
+mˈaχt		Final form
+
+<Old Frisian "milk": /mˈelək/ <melok>
+	>West Frisian: */mˈɛlək/ - /mˈɔlkə/ <molke> [-0.5]
+mˈelək		Etymon
+STAGE 1: WEST FRISIAN
+mˈelək > mˈɛlək	Short vowels laxen
+mˈɛlək		Final form
+
+<Old Frisian "person": /mˈenniskə/ <menniska>
+	>West Frisian: */mˈɛnɪskə/ - /mˈɪnskə/ <minske> [-0.25]
+mˈenniskə		Etymon
+STAGE 1: MIDDLE FRISIAN
+mˈenniskə > mˈeniskə	Loss of gemination
+STAGE 2: WEST FRISIAN
+mˈeniskə > mˈɛnɪskə	Short vowels laxen
+mˈɛnɪskə		Final form
+
+<Old Frisian "sea": /mˈerə/ <mere>
+	>West Frisian: */mˈɛrə/ - /mˈar/ <mar> [-0.4]
+mˈerə		Etymon
+STAGE 1: WEST FRISIAN
+mˈerə > mˈɛrə	Short vowels laxen
+mˈɛrə		Final form
 
 <Old Frisian "midge": /mˈeɡɡə/ <megge>
-	>West Frisian: */mˈeɡə/ - /mˈɪχ/ <mich> [-0.6]
+	>West Frisian: */mˈɛi̯ə/ - /mˈɪɣ̥/ <mich> [-0.67]
 mˈeɡɡə		Etymon
 STAGE 1: MIDDLE FRISIAN
 mˈeɡɡə > mˈeɡə	Loss of gemination
-mˈeɡə		Final form
+mˈeɡə > mˈeɣə	Non-initial single /ɡ/ > /ɣ/
+mˈeɣə > mˈejə	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
+STAGE 2: WEST FRISIAN
+mˈejə > mˈɛjə	Short vowels laxen
+mˈɛjə > mˈɛi̯ə	/ɛj/ > /ɛi̯/
+mˈɛi̯ə		Final form
+
+<Old Frisian "me": /mˈeː/ <mē>
+	>West Frisian: */mˈiə̯/ - /mˈi/ <my> [-0.4]
+mˈeː		Etymon
+STAGE 1: WEST FRISIAN
+mˈeː > mˈiə̯	Long vowels break into diphthongs
+mˈiə̯		Final form
+
+<Old Frisian "mother": /mˈoːdər/ <mōder>
+	>West Frisian: */mˈuə̯dər/ - /mˈuə̯r/ <moer> [-0.25]
+mˈoːdər		Etymon
+STAGE 1: WEST FRISIAN
+mˈoːdər > mˈuə̯dər	Long vowels break into diphthongs
+mˈuə̯dər		Final form
 
 <Old Frisian "mouse": /mˈuːs/ <mūs>
 	>West Frisian: /mˈuːs/ <mûs> (0 changes)
@@ -632,9 +935,14 @@ mˈuːs		Final form
 <Old Frisian "mouth": /mˈuːθ/ <mūth>
 	>West Frisian: */mˈuːd/ - /mˈuːn/ <mûn> [-0.2]
 mˈuːθ		Etymon
-STAGE 1: MIDDLE FRISIAN
-mˈuːθ > mˈuːd	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+mˈuːθ > mˈuːd	Non-initial /θ/ > /d/
 mˈuːd		Final form
+
+<Old Frisian "man": /mˈɔːn/ <mon>
+	>West Frisian: */mˈɔːn/ - /mˈan/ <man> [-0.4]
+mˈɔːn		Etymon
+mˈɔːn		Final form
 
 <Old Frisian "moon": /mˈɔːnə/ <mōna>
 	>West Frisian: */mˈɔːnə/ - /mˈoə̯nə/ <moanne> [-0.43]
@@ -644,21 +952,41 @@ mˈɔːnə		Final form
 <Old Frisian "month": /mˈɔːnəθ/ <mōnath>
 	>West Frisian: */mˈɔːnəd/ - /mˈoə̯nə/ <moanne> [-0.57]
 mˈɔːnəθ		Etymon
-STAGE 1: MIDDLE FRISIAN
-mˈɔːnəθ > mˈɔːnəd	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+mˈɔːnəθ > mˈɔːnəd	Non-initial /θ/ > /d/
 mˈɔːnəd		Final form
 
+<Old Frisian "naked": /nˈakəd/ <naked>
+	>West Frisian: */nˈakəd/ - /nˈɪə̯kən/ <neaken> [-0.5]
+nˈakəd		Etymon
+nˈakəd		Final form
+
 <Old Frisian "night": /nˈaxt/ <nacht>
-	>West Frisian: */nˈaxt/ - /nˈaχt/ <nacht> [-0.2]
+	>West Frisian: /nˈaχt/ <nacht> (1 changes)
 nˈaxt		Etymon
-nˈaxt		Final form
+STAGE 1: WEST FRISIAN
+nˈaxt > nˈaχt	/x/ > /χ/
+nˈaχt		Final form
+
+<Old Frisian "nose": /nˈazə/ <nase>
+	>West Frisian: */nˈazə/ - /nˈoə̯s/ <noas> [-0.67]
+nˈazə		Etymon
+nˈazə		Final form
 
 <Old Frisian "fingernail": /nˈejl/ <neil>
-	>West Frisian: /nˈɛi̯l/ <neil> (1 changes)
+	>West Frisian: /nˈɛi̯l/ <neil> (2 changes)
 nˈejl		Etymon
 STAGE 1: WEST FRISIAN
-nˈejl > nˈɛi̯l	/ej/ > /ɛi̯/
+nˈejl > nˈɛjl	Short vowels laxen
+nˈɛjl > nˈɛi̯l	/ɛj/ > /ɛi̯/
 nˈɛi̯l		Final form
+
+<Old Frisian "next": /nˈest/ <nest>
+	>West Frisian: */nˈɛst/ - /nˈɛi̯st/ <neist> [-0.29]
+nˈest		Etymon
+STAGE 1: WEST FRISIAN
+nˈest > nˈɛst	Short vowels laxen
+nˈɛst		Final form
 
 <Old Frisian "needle": /nˈeːdlə/ <nēdle>
 	>West Frisian: */nˈiə̯dlə/ - /nˈølə/ <nulle> [-0.5]
@@ -667,32 +995,117 @@ STAGE 1: WEST FRISIAN
 nˈeːdlə > nˈiə̯dlə	Long vowels break into diphthongs
 nˈiə̯dlə		Final form
 
+<Old Frisian "new": /nˈiːə/ <nīe>
+	>West Frisian: */nˈiːə/ - /nˈɛj/ <nij> [-0.6]
+nˈiːə		Etymon
+nˈiːə		Final form
+
+<Old Frisian "nine": /nˈi̯uːɣən/ <niūgun>
+	>West Frisian: */nˈi̯uːɣən/ - /njˈɔɣən/ <njoggen> [-0.56]
+nˈi̯uːɣən		Etymon
+nˈi̯uːɣən		Final form
+
 <Old Frisian "nut": /nˈutə/ <nutu>
 	>West Frisian: */nˈutə/ - /nˈyːt/ <nút> [-0.6]
 nˈutə		Etymon
 nˈutə		Final form
 
+<Old Frisian "name": /nˈɔːmə/ <noma>
+	>West Frisian: */nˈɔːmə/ - /nˈamə/ <namme> [-0.33]
+nˈɔːmə		Etymon
+nˈɔːmə		Final form
+
+<Old Frisian "north": /nˈɔːrθ/ <nōrth>
+	>West Frisian: */nˈɔːd/ - /nˈoə̯d̥/ <noard> [-0.57]
+nˈɔːrθ		Etymon
+STAGE 1: MODERN FRISIAN
+nˈɔːrθ > nˈɔːrd	Non-initial /θ/ > /d/
+STAGE 2: WEST FRISIAN
+nˈɔːrd > nˈɔːd	/r/ lost before coronals /n, s, t, d/
+nˈɔːd		Final form
+
 <Old Frisian "plight": /plˈixt/ <plicht>
-	>West Frisian: */plˈɪxt/ - /plˈɪχt/ <plicht> [-0.17]
+	>West Frisian: /plˈɪχt/ <plicht> (2 changes)
 plˈixt		Etymon
 STAGE 1: WEST FRISIAN
-plˈixt > plˈɪxt	Short /i/ > /ɪ/
-plˈɪxt		Final form
+plˈixt > plˈɪxt	Short vowels laxen
+plˈɪxt > plˈɪχt	/x/ > /χ/
+plˈɪχt		Final form
+
+<Old Frisian "plough": /plˈoːɣ̥/ <plōch>
+	>West Frisian: */plˈuə̯ɣ̥/ - /plˈuə̯ɣə/ <ploege> [-0.12]
+plˈoːɣ̥		Etymon
+STAGE 1: WEST FRISIAN
+plˈoːɣ̥ > plˈuə̯ɣ̥	Long vowels break into diphthongs
+plˈuə̯ɣ̥		Final form
+
+<Old Frisian "path": /pˈaθ/ <path>
+	>West Frisian: */pˈad/ - /pˈaːd̥/ <paad> [-0.33]
+pˈaθ		Etymon
+STAGE 1: MODERN FRISIAN
+pˈaθ > pˈad	Non-initial /θ/ > /d/
+pˈad		Final form
+
+<Old Frisian "right": /rjˈoxt/ <riocht>
+	>West Frisian: /rjˈɔχt/ <rjocht> (2 changes)
+rjˈoxt		Etymon
+STAGE 1: WEST FRISIAN
+rjˈoxt > rjˈɔxt	Short vowels laxen
+rjˈɔxt > rjˈɔχt	/x/ > /χ/
+rjˈɔχt		Final form
 
 <Old Frisian "red": /rˈaːd/ <rād>
-	>West Frisian: */rˈaːd/ - /rˈɪə̯d̥/ <read> [-0.57]
+	>West Frisian: */rˈɪə̯d/ - /rˈɪə̯d̥/ <read> [-0.14]
 rˈaːd		Etymon
-rˈaːd		Final form
+STAGE 1: WEST FRISIAN
+rˈaːd > rˈɪə̯d	Long vowels break into diphthongs
+rˈɪə̯d		Final form
 
-<Old Frisian "shield": /skˈeld/ <skeld>
-	>West Frisian: */skˈeld/ - /skˈild̥/ <skyld> [-0.29]
-skˈeld		Etymon
-skˈeld		Final form
+<Old Frisian "rain": /rˈejn/ <rein>
+	>West Frisian: /rˈɛi̯n/ <rein> (2 changes)
+rˈejn		Etymon
+STAGE 1: WEST FRISIAN
+rˈejn > rˈɛjn	Short vowels laxen
+rˈɛjn > rˈɛi̯n	/ɛj/ > /ɛi̯/
+rˈɛi̯n		Final form
+
+<Old Frisian "rich": /rˈiːkə/ <rīke>
+	>West Frisian: */rˈiːkə/ - /rˈik/ <ryk> [-0.33]
+rˈiːkə		Etymon
+rˈiːkə		Final form
+
+<Old Frisian "smoke": /rˈɛːk/ <rēk>
+	>West Frisian: */rˈiə̯k/ - /rˈɪə̯k/ <reak> [-0.17]
+rˈɛːk		Etymon
+STAGE 1: WEST FRISIAN
+rˈɛːk > rˈiə̯k	Long vowels break into diphthongs
+rˈiə̯k		Final form
+
+<Old Frisian "sing": /sjˈuŋɡə/ <siunga>
+	>West Frisian: */sjˈuŋə/ - /ɕˈɔŋə/ <sjonge> [-0.5]
+sjˈuŋɡə		Etymon
+STAGE 1: MODERN FRISIAN
+sjˈuŋɡə > sjˈuŋə	/ŋɡ/ simplifies to /ŋ/
+sjˈuŋə		Final form
+
+<Old Frisian "sharp": /skˈarp/ <skarp>
+	>West Frisian: */skˈarp/ - /skˈɛrp/ <skerp> [-0.17]
+skˈarp		Etymon
+skˈarp		Final form
 
 <Old Frisian "sharp": /skˈerp/ <skerp>
-	>West Frisian: */skˈerp/ - /skˈɛrp/ <skerp> [-0.17]
+	>West Frisian: /skˈɛrp/ <skerp> (1 changes)
 skˈerp		Etymon
-skˈerp		Final form
+STAGE 1: WEST FRISIAN
+skˈerp > skˈɛrp	Short vowels laxen
+skˈɛrp		Final form
+
+<Old Frisian "shield": /skˈeːld/ <skēld>
+	>West Frisian: */skˈiə̯ld/ - /skˈild̥/ <skyld> [-0.38]
+skˈeːld		Etymon
+STAGE 1: WEST FRISIAN
+skˈeːld > skˈiə̯ld	Long vowels break into diphthongs
+skˈiə̯ld		Final form
 
 <Old Frisian "sheep": /skˈeːp/ <skēp>
 	>West Frisian: /skˈiə̯p/ <skiep> (1 changes)
@@ -705,18 +1118,44 @@ skˈiə̯p		Final form
 	>West Frisian: /skˈɪp/ <skip> (1 changes)
 skˈip		Etymon
 STAGE 1: WEST FRISIAN
-skˈip > skˈɪp	Short /i/ > /ɪ/
+skˈip > skˈɪp	Short vowels laxen
 skˈɪp		Final form
 
+<Old Frisian "shit": /skˈitə/ <skite>
+	>West Frisian: */skˈɪtə/ - /skˈit/ <skyt> [-0.33]
+skˈitə		Etymon
+STAGE 1: WEST FRISIAN
+skˈitə > skˈɪtə	Short vowels laxen
+skˈɪtə		Final form
+
+<Old Frisian "shoot": /skˈi̯aːtə/ <skiāta>
+	>West Frisian: */skˈiə̯tə/ - /sjˈɪtə/ <sjitte> [-0.5]
+skˈi̯aːtə		Etymon
+STAGE 1: WEST FRISIAN
+skˈi̯aːtə > skˈiə̯tə	/i̯aː/ > /iə̯/
+skˈiə̯tə		Final form
+
+<Old Frisian "shoe": /skˈoːx/ <skōch>
+	>West Frisian: /skˈuə̯χ/ <skoech> (2 changes)
+skˈoːx		Etymon
+STAGE 1: WEST FRISIAN
+skˈoːx > skˈuə̯x	Long vowels break into diphthongs
+skˈuə̯x > skˈuə̯χ	/x/ > /χ/
+skˈuə̯χ		Final form
+
 <Old Frisian "beautiful": /skˈɛːnə/ <skēne>
-	>West Frisian: */skˈɛːnə/ - /skjˈɪn/ <skjin> [-0.57]
+	>West Frisian: */skˈiə̯nə/ - /skjˈɪn/ <skjin> [-0.62]
 skˈɛːnə		Etymon
-skˈɛːnə		Final form
+STAGE 1: WEST FRISIAN
+skˈɛːnə > skˈiə̯nə	Long vowels break into diphthongs
+skˈiə̯nə		Final form
 
 <Old Frisian "slay": /slˈaː/ <slā>
-	>West Frisian: */slˈaː/ - /slˈaːn/ <slaan> [-0.17]
+	>West Frisian: */slˈɪə̯/ - /slˈaːn/ <slaan> [-0.5]
 slˈaː		Etymon
-slˈaː		Final form
+STAGE 1: WEST FRISIAN
+slˈaː > slˈɪə̯	Long vowels break into diphthongs
+slˈɪə̯		Final form
 
 <Old Frisian "sleep": /slˈeːpə/ <slēpa>
 	>West Frisian: /slˈiə̯pə/ <sliepe> (1 changes)
@@ -725,24 +1164,33 @@ STAGE 1: WEST FRISIAN
 slˈeːpə > slˈiə̯pə	Long vowels break into diphthongs
 slˈiə̯pə		Final form
 
-<Old Frisian "speech": /sprˈeːke/ <sprēke>
-	>West Frisian: */sprˈiə̯ʦe/ - /sprˈaːkə/ <sprake> [-0.56]
-sprˈeːke		Etymon
-STAGE 1: MIDDLE FRISIAN
-sprˈeːke > sprˈeːʦe	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
-STAGE 2: WEST FRISIAN
-sprˈeːʦe > sprˈiə̯ʦe	Long vowels break into diphthongs
-sprˈiə̯ʦe		Final form
+<Old Frisian "snow": /snˈɛː/ <snē>
+	>West Frisian: /snˈiə̯/ <snie> (1 changes)
+snˈɛː		Etymon
+STAGE 1: WEST FRISIAN
+snˈɛː > snˈiə̯	Long vowels break into diphthongs
+snˈiə̯		Final form
+
+<Old Frisian "speech": /sprˈeːkə/ <sprēke>
+	>West Frisian: */sprˈiə̯kə/ - /sprˈaːkə/ <sprake> [-0.33]
+sprˈeːkə		Etymon
+STAGE 1: WEST FRISIAN
+sprˈeːkə > sprˈiə̯kə	Long vowels break into diphthongs
+sprˈiə̯kə		Final form
 
 <Old Frisian "star": /stˈerə/ <stera>
-	>West Frisian: */stˈerə/ - /stjˈɛr/ <stjer> [-0.5]
+	>West Frisian: */stˈɛrə/ - /stjˈɛr/ <stjer> [-0.33]
 stˈerə		Etymon
-stˈerə		Final form
+STAGE 1: WEST FRISIAN
+stˈerə > stˈɛrə	Short vowels laxen
+stˈɛrə		Final form
 
 <Old Frisian "storm": /stˈorm/ <storm>
-	>West Frisian: */stˈorm/ - /stˈoə̯rm/ <stoarm> [-0.25]
+	>West Frisian: */stˈɔrm/ - /stˈoə̯rm/ <stoarm> [-0.38]
 stˈorm		Etymon
-stˈorm		Final form
+STAGE 1: WEST FRISIAN
+stˈorm > stˈɔrm	Short vowels laxen
+stˈɔrm		Final form
 
 <Old Frisian "stool": /stˈoːl/ <stōl>
 	>West Frisian: /stˈuə̯l/ <stoel> (1 changes)
@@ -752,70 +1200,96 @@ stˈoːl > stˈuə̯l	Long vowels break into diphthongs
 stˈuə̯l		Final form
 
 <Old Frisian "stone": /stˈɛːn/ <stēn>
-	>West Frisian: */stˈɛːn/ - /stˈiə̯n/ <stien> [-0.43]
+	>West Frisian: /stˈiə̯n/ <stien> (1 changes)
 stˈɛːn		Etymon
-stˈɛːn		Final form
+STAGE 1: WEST FRISIAN
+stˈɛːn > stˈiə̯n	Long vowels break into diphthongs
+stˈiə̯n		Final form
 
 <Old Frisian "black": /swˈart/ <swart>
-	>West Frisian: */sʋˈat/ - /svˈat/ <swart> [-0.2]
+	>West Frisian: /svˈat/ <swart> (2 changes)
 swˈart		Etymon
 STAGE 1: WEST FRISIAN
-swˈart > sʋˈart	/w/ > /ʋ/
-sʋˈart > sʋˈat	/r/ lost before coronals /n, s, t, d/
-sʋˈat		Final form
+swˈart > svˈart	/w/ > /ʋ~v/
+svˈart > svˈat	/r/ lost before coronals /n, s, t, d/
+svˈat		Final form
 
 <Old Frisian "sister": /swˈestər/ <swester>
-	>West Frisian: */sʋˈestər/ - /sˈøstər/ <suster> [-0.25]
+	>West Frisian: */svˈɛstər/ - /sˈøstər/ <suster> [-0.25]
 swˈestər		Etymon
 STAGE 1: WEST FRISIAN
-swˈestər > sʋˈestər	/w/ > /ʋ/
-sʋˈestər		Final form
+swˈestər > svˈestər	/w/ > /ʋ~v/
+svˈestər > svˈɛstər	Short vowels laxen
+svˈɛstər		Final form
 
 <Old Frisian "sword": /swˈeːrd/ <swērd>
-	>West Frisian: */sʋˈiə̯d/ - /svˈød̥/ <swurd> [-0.71]
+	>West Frisian: */svˈiə̯d/ - /svˈød̥/ <swurd> [-0.57]
 swˈeːrd		Etymon
 STAGE 1: WEST FRISIAN
-swˈeːrd > sʋˈeːrd	/w/ > /ʋ/
-sʋˈeːrd > sʋˈeːd	/r/ lost before coronals /n, s, t, d/
-sʋˈeːd > sʋˈiə̯d	Long vowels break into diphthongs
-sʋˈiə̯d		Final form
+swˈeːrd > svˈeːrd	/w/ > /ʋ~v/
+svˈeːrd > svˈeːd	/r/ lost before coronals /n, s, t, d/
+svˈeːd > svˈiə̯d	Long vowels break into diphthongs
+svˈiə̯d		Final form
 
 <Old Frisian "sweet": /swˈeːtə/ <swēte>
-	>West Frisian: */sʋˈiə̯tə/ - /svˈiə̯t/ <swiet> [-0.25]
+	>West Frisian: */svˈiə̯tə/ - /svˈiə̯t/ <swiet> [-0.12]
 swˈeːtə		Etymon
 STAGE 1: WEST FRISIAN
-swˈeːtə > sʋˈeːtə	/w/ > /ʋ/
-sʋˈeːtə > sʋˈiə̯tə	Long vowels break into diphthongs
-sʋˈiə̯tə		Final form
+swˈeːtə > svˈeːtə	/w/ > /ʋ~v/
+svˈeːtə > svˈiə̯tə	Long vowels break into diphthongs
+svˈiə̯tə		Final form
 
 <Old Frisian "swim": /swˈimmə/ <swimma>
-	>West Frisian: */sʋˈɪmə/ - /svˈɪmə/ <swimme> [-0.17]
+	>West Frisian: /svˈɪmə/ <swimme> (3 changes)
 swˈimmə		Etymon
 STAGE 1: MIDDLE FRISIAN
 swˈimmə > swˈimə	Loss of gemination
 STAGE 2: WEST FRISIAN
-swˈimə > sʋˈimə	/w/ > /ʋ/
-sʋˈimə > sʋˈɪmə	Short /i/ > /ɪ/
-sʋˈɪmə		Final form
+swˈimə > svˈimə	/w/ > /ʋ~v/
+svˈimə > svˈɪmə	Short vowels laxen
+svˈɪmə		Final form
 
 <Old Frisian "swine": /swˈiːn/ <swīn>
-	>West Frisian: */sʋˈiːn/ - /svˈin/ <swyn> [-0.33]
+	>West Frisian: /svˈin/ <swyn> (2 changes)
 swˈiːn		Etymon
 STAGE 1: WEST FRISIAN
-swˈiːn > sʋˈiːn	/w/ > /ʋ/
-sʋˈiːn		Final form
+swˈiːn > svˈiːn	/w/ > /ʋ~v/
+svˈiːn > svˈin	/iː/ shortens before /n/
+svˈin		Final form
 
 <Old Frisian "sweat": /swˈɛːt/ <swēt>
-	>West Frisian: */sʋˈɛːt/ - /svˈɪt/ <swit> [-0.5]
+	>West Frisian: */svˈiə̯t/ - /svˈɪt/ <swit> [-0.43]
 swˈɛːt		Etymon
 STAGE 1: WEST FRISIAN
-swˈɛːt > sʋˈɛːt	/w/ > /ʋ/
-sʋˈɛːt		Final form
+swˈɛːt > svˈɛːt	/w/ > /ʋ~v/
+svˈɛːt > svˈiə̯t	Long vowels break into diphthongs
+svˈiə̯t		Final form
 
 <Old Frisian "salt": /sˈalt/ <salt>
-	>West Frisian: */sˈalt/ - /sˈɔːt/ <sâlt> [-0.4]
+	>West Frisian: /sˈɔːt/ <sâlt> (1 changes)
 sˈalt		Etymon
-sˈalt		Final form
+STAGE 1: WEST FRISIAN
+sˈalt > sˈɔːt	/al/ > /ɔː/ before another consonant
+sˈɔːt		Final form
+
+<Old Frisian "sand": /sˈand/ <sand>
+	>West Frisian: */sˈand/ - /sˈɔːn/ <sân> [-0.6]
+sˈand		Etymon
+sˈand		Final form
+
+<Old Frisian "six": /sˈeks/ <six>
+	>West Frisian: */sˈɛks/ - /sˈɛi̯s/ <seis> [-0.33]
+sˈeks		Etymon
+STAGE 1: WEST FRISIAN
+sˈeks > sˈɛks	Short vowels laxen
+sˈɛks		Final form
+
+<Old Frisian "self": /sˈelf/ <self>
+	>West Frisian: */sˈɛlf/ - /sˈɛls/ <sels> [-0.2]
+sˈelf		Etymon
+STAGE 1: WEST FRISIAN
+sˈelf > sˈɛlf	Short vowels laxen
+sˈɛlf		Final form
 
 <Old Frisian "sea": /sˈeː/ <sē>
 	>West Frisian: */sˈiə̯/ - /sˈeː/ <see> [-0.6]
@@ -824,26 +1298,54 @@ STAGE 1: WEST FRISIAN
 sˈeː > sˈiə̯	Long vowels break into diphthongs
 sˈiə̯		Final form
 
+<Old Frisian "seek": /sˈeːkə/ <sēka>
+	>West Frisian: */sˈiə̯kə/ - /sˈikjə/ <sykje> [-0.43]
+sˈeːkə		Etymon
+STAGE 1: WEST FRISIAN
+sˈeːkə > sˈiə̯kə	Long vowels break into diphthongs
+sˈiə̯kə		Final form
+
 <Old Frisian "sit": /sˈittə/ <sitta>
 	>West Frisian: /sˈɪtə/ <sitte> (2 changes)
 sˈittə		Etymon
 STAGE 1: MIDDLE FRISIAN
 sˈittə > sˈitə	Loss of gemination
 STAGE 2: WEST FRISIAN
-sˈitə > sˈɪtə	Short /i/ > /ɪ/
+sˈitə > sˈɪtə	Short vowels laxen
 sˈɪtə		Final form
+
+<Old Frisian "say": /sˈiʣə/ <sidza>
+	>West Frisian: /sˈɪzə/ <sizze> (2 changes)
+sˈiʣə		Etymon
+STAGE 1: MODERN FRISIAN
+sˈiʣə > sˈizə	/ʣ/ > /z/
+STAGE 2: WEST FRISIAN
+sˈizə > sˈɪzə	Short vowels laxen
+sˈɪzə		Final form
 
 <Old Frisian "side": /sˈiːdə/ <sīde>
 	>West Frisian: /sˈiːdə/ <side> (0 changes)
 sˈiːdə		Etymon
 sˈiːdə		Final form
 
+<Old Frisian "see": /sˈi̯aː/ <siā>
+	>West Frisian: */sˈiə̯/ - /ɕˈeːn/ <sjen> [-0.8]
+sˈi̯aː		Etymon
+STAGE 1: WEST FRISIAN
+sˈi̯aː > sˈiə̯	/i̯aː/ > /iə̯/
+sˈiə̯		Final form
+
 <Old Frisian "sick": /sˈi̯aːk/ <siāk>
-	>West Frisian: */sˈɪ̯aːk/ - /sˈiːk/ <siik> [-0.43]
+	>West Frisian: */sˈiə̯k/ - /sˈiːk/ <siik> [-0.33]
 sˈi̯aːk		Etymon
 STAGE 1: WEST FRISIAN
-sˈi̯aːk > sˈɪ̯aːk	Short /i/ > /ɪ/
-sˈɪ̯aːk		Final form
+sˈi̯aːk > sˈiə̯k	/i̯aː/ > /iə̯/
+sˈiə̯k		Final form
+
+<Old Frisian "seven": /sˈi̯uːɣən/ <siūgun>
+	>West Frisian: */sˈi̯uːɣən/ - /sˈɔːn/ <sân> [-0.56]
+sˈi̯uːɣən		Etymon
+sˈi̯uːɣən		Final form
 
 <Old Frisian "summer": /sˈumər/ <sumer>
 	>West Frisian: */sˈumər/ - /sˈɪmər/ <simmer> [-0.17]
@@ -865,39 +1367,51 @@ sˈuːr		Final form
 sˈuːɣə		Etymon
 sˈuːɣə		Final form
 
+<Old Frisian "soul": /sˈɛːlə/ <sēla>
+	>West Frisian: */sˈiə̯lə/ - /sˈiə̯l/ <siel> [-0.14]
+sˈɛːlə		Etymon
+STAGE 1: WEST FRISIAN
+sˈɛːlə > sˈiə̯lə	Long vowels break into diphthongs
+sˈiə̯lə		Final form
+
 <Old Frisian "two": /twˈaː/ <twā>
-	>West Frisian: */tʋˈaː/ - /tvˈaː/ <twa> [-0.2]
+	>West Frisian: */tvˈɪə̯/ - /tvˈaː/ <twa> [-0.5]
 twˈaː		Etymon
 STAGE 1: WEST FRISIAN
-twˈaː > tʋˈaː	/w/ > /ʋ/
-tʋˈaː		Final form
+twˈaː > tvˈaː	/w/ > /ʋ~v/
+tvˈaː > tvˈɪə̯	Long vowels break into diphthongs
+tvˈɪə̯		Final form
 
 <Old Frisian "twelve": /twˈeləf/ <twelef>
-	>West Frisian: */tʋˈeləf/ - /tˈɔlvə/ <tolve> [-0.57]
+	>West Frisian: */tvˈɛləf/ - /tˈɔlvə/ <tolve> [-0.57]
 twˈeləf		Etymon
 STAGE 1: WEST FRISIAN
-twˈeləf > tʋˈeləf	/w/ > /ʋ/
-tʋˈeləf		Final form
+twˈeləf > tvˈeləf	/w/ > /ʋ~v/
+tvˈeləf > tvˈɛləf	Short vowels laxen
+tvˈɛləf		Final form
 
-<Old Frisian "twenty": /twˈintəx/ <twintich>
-	>West Frisian: */tʋˈɪntəx/ - /tvˈɛi̯ntəχ/ <tweintich> [-0.5]
-twˈintəx		Etymon
+<Old Frisian "twenty": /twˈintiɣ̥/ <twintig>
+	>West Frisian: */tvˈɪntɪɣ̥/ - /tvˈɛi̯ntɪɣ̥/ <tweintich> [-0.27]
+twˈintiɣ̥		Etymon
 STAGE 1: WEST FRISIAN
-twˈintəx > tʋˈintəx	/w/ > /ʋ/
-tʋˈintəx > tʋˈɪntəx	Short /i/ > /ɪ/
-tʋˈɪntəx		Final form
+twˈintiɣ̥ > tvˈintiɣ̥	/w/ > /ʋ~v/
+tvˈintiɣ̥ > tvˈɪntɪɣ̥	Short vowels laxen
+tvˈɪntɪɣ̥		Final form
 
 <Old Frisian "two": /twˈɛːnə/ <twēne>
-	>West Frisian: */tʋˈɛːnə/ - /tvˈaː/ <twa> [-0.57]
+	>West Frisian: */tvˈiə̯nə/ - /tvˈaː/ <twa> [-0.62]
 twˈɛːnə		Etymon
 STAGE 1: WEST FRISIAN
-twˈɛːnə > tʋˈɛːnə	/w/ > /ʋ/
-tʋˈɛːnə		Final form
+twˈɛːnə > tvˈɛːnə	/w/ > /ʋ~v/
+tvˈɛːnə > tvˈiə̯nə	Long vowels break into diphthongs
+tvˈiə̯nə		Final form
 
 <Old Frisian "toe": /tˈaːnə/ <tāne>
-	>West Frisian: */tˈaːnə/ - /tˈɪə̯n/ <tean> [-0.67]
+	>West Frisian: */tˈɪə̯nə/ - /tˈɪə̯n/ <tean> [-0.14]
 tˈaːnə		Etymon
-tˈaːnə		Final form
+STAGE 1: WEST FRISIAN
+tˈaːnə > tˈɪə̯nə	Long vowels break into diphthongs
+tˈɪə̯nə		Final form
 
 <Old Frisian "time": /tˈiːd/ <tīd>
 	>West Frisian: */tˈiːd/ - /tˈiːd̥/ <tiid> [-0.17]
@@ -905,104 +1419,177 @@ tˈiːd		Etymon
 tˈiːd		Final form
 
 <Old Frisian "ten": /tˈi̯aːn/ <tiān>
-	>West Frisian: */tˈɪ̯aːn/ - /ʦˈiə̯n/ <tsien> [-0.71]
+	>West Frisian: */tˈiə̯n/ - /ʦˈiə̯n/ <tsien> [-0.17]
 tˈi̯aːn		Etymon
 STAGE 1: WEST FRISIAN
-tˈi̯aːn > tˈɪ̯aːn	Short /i/ > /ɪ/
-tˈɪ̯aːn		Final form
+tˈi̯aːn > tˈiə̯n	/i̯aː/ > /iə̯/
+tˈiə̯n		Final form
 
 <Old Frisian "tooth": /tˈoːθ/ <tōth>
 	>West Frisian: */tˈuə̯d/ - /tˈiːnə/ <tine> [-0.67]
 tˈoːθ		Etymon
-STAGE 1: MIDDLE FRISIAN
-tˈoːθ > tˈoːd	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+tˈoːθ > tˈoːd	Non-initial /θ/ > /d/
 STAGE 2: WEST FRISIAN
 tˈoːd > tˈuə̯d	Long vowels break into diphthongs
 tˈuə̯d		Final form
 
 <Old Frisian "tongue": /tˈuŋɡə/ <tunge>
-	>West Frisian: */tˈuŋɡə/ - /tˈuŋə/ <tûnge> [-0.17]
+	>West Frisian: /tˈuŋə/ <tûnge> (1 changes)
 tˈuŋɡə		Etymon
-tˈuŋɡə		Final form
+STAGE 1: MODERN FRISIAN
+tˈuŋɡə > tˈuŋə	/ŋɡ/ simplifies to /ŋ/
+tˈuŋə		Final form
 
 <Old Frisian "token": /tˈɛːkən/ <tēken>
-	>West Frisian: */tˈɛːkən/ - /tˈeːkən/ <teken> [-0.14]
+	>West Frisian: */tˈiə̯kən/ - /tˈeːkən/ <teken> [-0.38]
 tˈɛːkən		Etymon
-tˈɛːkən		Final form
+STAGE 1: WEST FRISIAN
+tˈɛːkən > tˈiə̯kən	Long vowels break into diphthongs
+tˈiə̯kən		Final form
+
+<Old Frisian "warm": /wˈarm/ <warm>
+	>West Frisian: */ʋˈarm/ - /ʋˈaːrm/ <waarm> [-0.17]
+wˈarm		Etymon
+STAGE 1: WEST FRISIAN
+wˈarm > ʋˈarm	/w/ > /ʋ~v/
+ʋˈarm		Final form
 
 <Old Frisian "weak": /wˈaːk/ <wāk>
-	>West Frisian: */ʋˈaːk/ - /vˈɪə̯k/ <weak> [-0.67]
+	>West Frisian: /ʋˈɪə̯k/ <weak> (2 changes)
 wˈaːk		Etymon
 STAGE 1: WEST FRISIAN
-wˈaːk > ʋˈaːk	/w/ > /ʋ/
-ʋˈaːk		Final form
+wˈaːk > ʋˈaːk	/w/ > /ʋ~v/
+ʋˈaːk > ʋˈɪə̯k	Long vowels break into diphthongs
+ʋˈɪə̯k		Final form
+
+<Old Frisian "weather": /wˈedər/ <weder>
+	>West Frisian: */ʋˈɛdər/ - /ʋˈaːr/ <waar> [-0.5]
+wˈedər		Etymon
+STAGE 1: WEST FRISIAN
+wˈedər > ʋˈedər	/w/ > /ʋ~v/
+ʋˈedər > ʋˈɛdər	Short vowels laxen
+ʋˈɛdər		Final form
 
 <Old Frisian "way": /wˈej/ <wei>
-	>West Frisian: /ʋˈɛi̯/ <wei> (2 changes)
+	>West Frisian: /ʋˈɛi̯/ <wei> (3 changes)
 wˈej		Etymon
 STAGE 1: WEST FRISIAN
-wˈej > ʋˈej	/w/ > /ʋ/
-ʋˈej > ʋˈɛi̯	/ej/ > /ɛi̯/
+wˈej > ʋˈej	/w/ > /ʋ~v/
+ʋˈej > ʋˈɛj	Short vowels laxen
+ʋˈɛj > ʋˈɛi̯	/ɛj/ > /ɛi̯/
 ʋˈɛi̯		Final form
 
 <Old Frisian "wish": /wˈenskjə/ <wenskia>
-	>West Frisian: */ʋˈenskjə/ - /ʋˈɪnskjə/ <winskje> [-0.12]
+	>West Frisian: */ʋˈɛnskjə/ - /ʋˈɪnskjə/ <winskje> [-0.12]
 wˈenskjə		Etymon
 STAGE 1: WEST FRISIAN
-wˈenskjə > ʋˈenskjə	/w/ > /ʋ/
-ʋˈenskjə		Final form
+wˈenskjə > ʋˈenskjə	/w/ > /ʋ~v/
+ʋˈenskjə > ʋˈɛnskjə	Short vowels laxen
+ʋˈɛnskjə		Final form
 
-<Old Frisian "water": /wˈeter/ <weter>
-	>West Frisian: */ʋˈeter/ - /ʋˈɛtər/ <wetter> [-0.33]
-wˈeter		Etymon
+<Old Frisian "worm": /wˈerm/ <werm>
+	>West Frisian: */ʋˈɛrm/ - /ʋjˈɪrm/ <wjirm> [-0.33]
+wˈerm		Etymon
 STAGE 1: WEST FRISIAN
-wˈeter > ʋˈeter	/w/ > /ʋ/
-ʋˈeter		Final form
+wˈerm > ʋˈerm	/w/ > /ʋ~v/
+ʋˈerm > ʋˈɛrm	Short vowels laxen
+ʋˈɛrm		Final form
+
+<Old Frisian "water": /wˈetər/ <weter>
+	>West Frisian: /ʋˈɛtər/ <wetter> (2 changes)
+wˈetər		Etymon
+STAGE 1: WEST FRISIAN
+wˈetər > ʋˈetər	/w/ > /ʋ~v/
+ʋˈetər > ʋˈɛtər	Short vowels laxen
+ʋˈɛtər		Final form
+
+<Old Frisian "weapon": /wˈeːpən/ <wēpin>
+	>West Frisian: */ʋˈiə̯pən/ - /ʋˈaːpən/ <wapen> [-0.38]
+wˈeːpən		Etymon
+STAGE 1: WEST FRISIAN
+wˈeːpən > ʋˈeːpən	/w/ > /ʋ~v/
+ʋˈeːpən > ʋˈiə̯pən	Long vowels break into diphthongs
+ʋˈiə̯pən		Final form
+
+<Old Frisian "week": /wˈikə/ <wike>
+	>West Frisian: */ʋˈɪkə/ - /ʋˈiːkə/ <wike> [-0.33]
+wˈikə		Etymon
+STAGE 1: WEST FRISIAN
+wˈikə > ʋˈikə	/w/ > /ʋ~v/
+ʋˈikə > ʋˈɪkə	Short vowels laxen
+ʋˈɪkə		Final form
 
 <Old Frisian "wild": /wˈildə/ <wilde>
 	>West Frisian: */ʋˈɪldə/ - /ʋˈild̥/ <wyld> [-0.33]
 wˈildə		Etymon
 STAGE 1: WEST FRISIAN
-wˈildə > ʋˈildə	/w/ > /ʋ/
-ʋˈildə > ʋˈɪldə	Short /i/ > /ɪ/
+wˈildə > ʋˈildə	/w/ > /ʋ~v/
+ʋˈildə > ʋˈɪldə	Short vowels laxen
 ʋˈɪldə		Final form
+
+<Old Frisian "wind": /wˈind/ <wind>
+	>West Frisian: */ʋˈɪnd/ - /ʋˈin/ <wyn> [-0.4]
+wˈind		Etymon
+STAGE 1: WEST FRISIAN
+wˈind > ʋˈind	/w/ > /ʋ~v/
+ʋˈind > ʋˈɪnd	Short vowels laxen
+ʋˈɪnd		Final form
+
+<Old Frisian "winter": /wˈintər/ <winter>
+	>West Frisian: /ʋˈɪntər/ <winter> (2 changes)
+wˈintər		Etymon
+STAGE 1: WEST FRISIAN
+wˈintər > ʋˈintər	/w/ > /ʋ~v/
+ʋˈintər > ʋˈɪntər	Short vowels laxen
+ʋˈɪntər		Final form
 
 <Old Frisian "know": /wˈitə/ <wita>
 	>West Frisian: /ʋˈɪtə/ <witte> (2 changes)
 wˈitə		Etymon
 STAGE 1: WEST FRISIAN
-wˈitə > ʋˈitə	/w/ > /ʋ/
-ʋˈitə > ʋˈɪtə	Short /i/ > /ɪ/
+wˈitə > ʋˈitə	/w/ > /ʋ~v/
+ʋˈitə > ʋˈɪtə	Short vowels laxen
 ʋˈɪtə		Final form
+
+<Old Frisian "we": /wˈiː/ <wī>
+	>West Frisian: */ʋˈiː/ - /ʋˈi/ <wy> [-0.25]
+wˈiː		Etymon
+STAGE 1: WEST FRISIAN
+wˈiː > ʋˈiː	/w/ > /ʋ~v/
+ʋˈiː		Final form
 
 <Old Frisian "wife": /wˈiːf/ <wīf>
 	>West Frisian: /ʋˈiːf/ <wiif> (1 changes)
 wˈiːf		Etymon
 STAGE 1: WEST FRISIAN
-wˈiːf > ʋˈiːf	/w/ > /ʋ/
+wˈiːf > ʋˈiːf	/w/ > /ʋ~v/
 ʋˈiːf		Final form
 
 <Old Frisian "wine": /wˈiːn/ <wīn>
-	>West Frisian: */ʋˈiːn/ - /ʋˈin/ <wyn> [-0.2]
+	>West Frisian: /ʋˈin/ <wyn> (2 changes)
 wˈiːn		Etymon
 STAGE 1: WEST FRISIAN
-wˈiːn > ʋˈiːn	/w/ > /ʋ/
-ʋˈiːn		Final form
+wˈiːn > ʋˈiːn	/w/ > /ʋ~v/
+ʋˈiːn > ʋˈin	/iː/ shortens before /n/
+ʋˈin		Final form
 
 <Old Frisian "wolf": /wˈolf/ <wolf>
-	>West Frisian: */ʋˈolf/ - /ʋˈɔlf/ <wolf> [-0.2]
+	>West Frisian: /ʋˈɔlf/ <wolf> (2 changes)
 wˈolf		Etymon
 STAGE 1: WEST FRISIAN
-wˈolf > ʋˈolf	/w/ > /ʋ/
-ʋˈolf		Final form
+wˈolf > ʋˈolf	/w/ > /ʋ~v/
+ʋˈolf > ʋˈɔlf	Short vowels laxen
+ʋˈɔlf		Final form
 
-<Old Frisian "word": /wˈord/ <word>
-	>West Frisian: */ʋˈod/ - /ˈuə̯r/ <oer> [-1.0]
-wˈord		Etymon
+<Old Frisian "root": /wˈortəl/ <wortel>
+	>West Frisian: */ʋˈɔtəl/ - /ʋˈoə̯təl/ <woartel> [-0.38]
+wˈortəl		Etymon
 STAGE 1: WEST FRISIAN
-wˈord > ʋˈord	/w/ > /ʋ/
-ʋˈord > ʋˈod	/r/ lost before coronals /n, s, t, d/
-ʋˈod		Final form
+wˈortəl > ʋˈortəl	/w/ > /ʋ~v/
+ʋˈortəl > ʋˈotəl	/r/ lost before coronals /n, s, t, d/
+ʋˈotəl > ʋˈɔtəl	Short vowels laxen
+ʋˈɔtəl		Final form
 
 <Old Frisian "wool": /wˈullə/ <wulle>
 	>West Frisian: */ʋˈulə/ - /ʋˈɔlə/ <wolle> [-0.2]
@@ -1010,44 +1597,59 @@ wˈullə		Etymon
 STAGE 1: MIDDLE FRISIAN
 wˈullə > wˈulə	Loss of gemination
 STAGE 2: WEST FRISIAN
-wˈulə > ʋˈulə	/w/ > /ʋ/
+wˈulə > ʋˈulə	/w/ > /ʋ~v/
 ʋˈulə		Final form
 
 <Old Frisian "wonder": /wˈundər/ <wunder>
 	>West Frisian: /ʋˈundər/ <wûnder> (1 changes)
 wˈundər		Etymon
 STAGE 1: WEST FRISIAN
-wˈundər > ʋˈundər	/w/ > /ʋ/
+wˈundər > ʋˈundər	/w/ > /ʋ~v/
 ʋˈundər		Final form
 
-<Old Frisian "great": /ɡrˈaːt/ <grāt>
-	>West Frisian: */ɡrˈaːt/ - /ɡrˈuːt/ <grut> [-0.17]
-ɡrˈaːt		Etymon
-ɡrˈaːt		Final form
-
-<Old Frisian "green": /ɡrˈeːne/ <grēne>
-	>West Frisian: */ɡrˈiə̯ne/ - /ɡrˈiə̯n/ <grien> [-0.12]
-ɡrˈeːne		Etymon
+<Old Frisian "word": /wˈɔːrd/ <wōrd>
+	>West Frisian: */ʋˈɔːd/ - /ˈuə̯r/ <oer> [-1.0]
+wˈɔːrd		Etymon
 STAGE 1: WEST FRISIAN
-ɡrˈeːne > ɡrˈiə̯ne	Long vowels break into diphthongs
-ɡrˈiə̯ne		Final form
+wˈɔːrd > ʋˈɔːrd	/w/ > /ʋ~v/
+ʋˈɔːrd > ʋˈɔːd	/r/ lost before coronals /n, s, t, d/
+ʋˈɔːd		Final form
+
+<Old Frisian "great": /ɡrˈaːt/ <grāt>
+	>West Frisian: */ɡrˈɪə̯t/ - /ɡrˈuːt/ <grut> [-0.43]
+ɡrˈaːt		Etymon
+STAGE 1: WEST FRISIAN
+ɡrˈaːt > ɡrˈɪə̯t	Long vowels break into diphthongs
+ɡrˈɪə̯t		Final form
+
+<Old Frisian "green": /ɡrˈeːnə/ <grēne>
+	>West Frisian: */ɡrˈiə̯nə/ - /ɡrˈiə̯n/ <grien> [-0.12]
+ɡrˈeːnə		Etymon
+STAGE 1: WEST FRISIAN
+ɡrˈeːnə > ɡrˈiə̯nə	Long vowels break into diphthongs
+ɡrˈiə̯nə		Final form
 
 <Old Frisian "go": /ɡˈaːn/ <gān>
-	>West Frisian: */ɡˈaːn/ - /ɡˈɪə̯n/ <gean> [-0.5]
+	>West Frisian: /ɡˈɪə̯n/ <gean> (1 changes)
 ɡˈaːn		Etymon
-ɡˈaːn		Final form
+STAGE 1: WEST FRISIAN
+ɡˈaːn > ɡˈɪə̯n	Long vowels break into diphthongs
+ɡˈɪə̯n		Final form
 
 <Old Frisian "grass": /ɡˈers/ <gers>
-	>West Frisian: */ɡˈes/ - /ɡˈɛːs/ <gers> [-0.4]
+	>West Frisian: */ɡˈɛs/ - /ɡˈɛːs/ <gers> [-0.2]
 ɡˈers		Etymon
 STAGE 1: WEST FRISIAN
 ɡˈers > ɡˈes	/r/ lost before coronals /n, s, t, d/
-ɡˈes		Final form
+ɡˈes > ɡˈɛs	Short vowels laxen
+ɡˈɛs		Final form
 
 <Old Frisian "god": /ɡˈod/ <god>
-	>West Frisian: */ɡˈod/ - /ɡˈɔd̥/ <god> [-0.4]
+	>West Frisian: */ɡˈɔd/ - /ɡˈɔd̥/ <god> [-0.2]
 ɡˈod		Etymon
-ɡˈod		Final form
+STAGE 1: WEST FRISIAN
+ɡˈod > ɡˈɔd	Short vowels laxen
+ɡˈɔd		Final form
 
 <Old Frisian "good": /ɡˈoːd/ <gōd>
 	>West Frisian: */ɡˈuə̯d/ - /ɡˈuə̯d̥/ <goed> [-0.14]
@@ -1069,26 +1671,30 @@ STAGE 1: WEST FRISIAN
 ɡˈɔːld		Final form
 
 <Old Frisian "ghost": /ɡˈɛːst/ <gēst>
-	>West Frisian: */ɡˈɛːst/ - /ɡˈɪə̯st/ <geast> [-0.43]
+	>West Frisian: */ɡˈiə̯st/ - /ɡˈɪə̯st/ <geast> [-0.14]
 ɡˈɛːst		Etymon
-ɡˈɛːst		Final form
+STAGE 1: WEST FRISIAN
+ɡˈɛːst > ɡˈiə̯st	Long vowels break into diphthongs
+ɡˈiə̯st		Final form
 
 <Old Frisian "goat": /ɡˈɛːt/ <gēt>
-	>West Frisian: */ɡˈɛːt/ - /ɡˈɛi̯t/ <geit> [-0.33]
+	>West Frisian: */ɡˈiə̯t/ - /ɡˈɛi̯t/ <geit> [-0.33]
 ɡˈɛːt		Etymon
-ɡˈɛːt		Final form
+STAGE 1: WEST FRISIAN
+ɡˈɛːt > ɡˈiə̯t	Long vowels break into diphthongs
+ɡˈiə̯t		Final form
 
 <Old Frisian "church": /ʦˈirkə/ <tsirke>
 	>West Frisian: */ʦˈɪrkə/ - /ʦjˈɛrkə/ <tsjerke> [-0.29]
 ʦˈirkə		Etymon
 STAGE 1: WEST FRISIAN
-ʦˈirkə > ʦˈɪrkə	Short /i/ > /ɪ/
+ʦˈirkə > ʦˈɪrkə	Short vowels laxen
 ʦˈɪrkə		Final form
 
-<Old Frisian "cheese": /ʦˈiːze/ <tzīse>
-	>West Frisian: */ʦˈiːze/ - /ʦˈiːs/ <tsiis> [-0.33]
-ʦˈiːze		Etymon
-ʦˈiːze		Final form
+<Old Frisian "cheese": /ʦˈiːzə/ <tzīse>
+	>West Frisian: */ʦˈiːzə/ - /ʦˈiːs/ <tsiis> [-0.33]
+ʦˈiːzə		Etymon
+ʦˈiːzə		Final form
 
 <Old Frisian "all": /ˈal/ <al>
 	>West Frisian: /ˈal/ <al> (0 changes)
@@ -1096,16 +1702,23 @@ STAGE 1: WEST FRISIAN
 ˈal		Final form
 
 <Old Frisian "old": /ˈald/ <ald>
-	>West Frisian: */ˈald/ - /ˈaːj/ <aai> [-0.5]
+	>West Frisian: */ˈɔːd/ - /ˈaːj/ <aai> [-0.5]
 ˈald		Etymon
-ˈald		Final form
+STAGE 1: WEST FRISIAN
+ˈald > ˈɔːd	/al/ > /ɔː/ before another consonant
+ˈɔːd		Final form
 
-<Old Frisian "apple": /ˈappel/ <appel>
-	>West Frisian: */ˈapel/ - /ˈaːpəl/ <apel> [-0.33]
-ˈappel		Etymon
+<Old Frisian "eleven": /ˈandləvə/ <andlova>
+	>West Frisian: */ˈandləvə/ - /ˈalvə/ <alve> [-0.38]
+ˈandləvə		Etymon
+ˈandləvə		Final form
+
+<Old Frisian "apple": /ˈappəl/ <appel>
+	>West Frisian: */ˈapəl/ - /ˈaːpəl/ <apel> [-0.17]
+ˈappəl		Etymon
 STAGE 1: MIDDLE FRISIAN
-ˈappel > ˈapel	Loss of gemination
-ˈapel		Final form
+ˈappəl > ˈapəl	Loss of gemination
+ˈapəl		Final form
 
 <Old Frisian "ape": /ˈapə/ <apa>
 	>West Frisian: */ˈapə/ - /ˈaːp/ <aap> [-0.5]
@@ -1113,43 +1726,56 @@ STAGE 1: MIDDLE FRISIAN
 ˈapə		Final form
 
 <Old Frisian "eight": /ˈaxtə/ <achta>
-	>West Frisian: */ˈaxtə/ - /ˈaχt/ <acht> [-0.4]
+	>West Frisian: */ˈaχtə/ - /ˈaχt/ <acht> [-0.2]
 ˈaxtə		Etymon
-ˈaxtə		Final form
+STAGE 1: WEST FRISIAN
+ˈaxtə > ˈaχtə	/x/ > /χ/
+ˈaχtə		Final form
+
+<Old Frisian "egg": /ˈaːj/ <āi>
+	>West Frisian: /ˈaːj/ <aai> (0 changes)
+ˈaːj		Etymon
+ˈaːj		Final form
 
 <Old Frisian "ear": /ˈaːrə/ <āre>
-	>West Frisian: */ˈaːrə/ - /ˈɪə̯r/ <ear> [-0.8]
+	>West Frisian: */ˈɪə̯rə/ - /ˈɪə̯r/ <ear> [-0.17]
 ˈaːrə		Etymon
-ˈaːrə		Final form
+STAGE 1: WEST FRISIAN
+ˈaːrə > ˈɪə̯rə	Long vowels break into diphthongs
+ˈɪə̯rə		Final form
 
 <Old Frisian "eye": /ˈaːɣə/ <āge>
-	>West Frisian: */ˈaːɣə/ - /ˈɪə̯χ/ <each> [-0.8]
+	>West Frisian: */ˈɪə̯ɣə/ - /ˈɪə̯ɣ̥/ <each> [-0.17]
 ˈaːɣə		Etymon
-ˈaːɣə		Final form
-
-<Old Frisian "egg": /ˈej/ <ei>
-	>West Frisian: */ˈɛi̯/ - /ˈaːj/ <aai> [-0.75]
-ˈej		Etymon
 STAGE 1: WEST FRISIAN
-ˈej > ˈɛi̯	/ej/ > /ɛi̯/
-ˈɛi̯		Final form
+ˈaːɣə > ˈɪə̯ɣə	Long vowels break into diphthongs
+ˈɪə̯ɣə		Final form
 
 <Old Frisian "arm": /ˈerm/ <erm>
-	>West Frisian: */ˈerm/ - /ˈɪə̯rm/ <earm> [-0.5]
+	>West Frisian: */ˈɛrm/ - /ˈɪə̯rm/ <earm> [-0.5]
 ˈerm		Etymon
-ˈerm		Final form
+STAGE 1: WEST FRISIAN
+ˈerm > ˈɛrm	Short vowels laxen
+ˈɛrm		Final form
 
 <Old Frisian "ash": /ˈeskə/ <eske>
-	>West Frisian: */ˈeskə/ - /jˈɪskə/ <jiske> [-0.33]
+	>West Frisian: */ˈɛskə/ - /jˈɪskə/ <jiske> [-0.33]
 ˈeskə		Etymon
-ˈeskə		Final form
+STAGE 1: WEST FRISIAN
+ˈeskə > ˈɛskə	Short vowels laxen
+ˈɛskə		Final form
 
 <Old Frisian "edge": /ˈeɡɡə/ <egge>
-	>West Frisian: */ˈeɡə/ - /ˈɪɣə/ <igge> [-0.5]
+	>West Frisian: */ˈɛi̯ə/ - /ˈɪɣə/ <igge> [-0.6]
 ˈeɡɡə		Etymon
 STAGE 1: MIDDLE FRISIAN
 ˈeɡɡə > ˈeɡə	Loss of gemination
-ˈeɡə		Final form
+ˈeɡə > ˈeɣə	Non-initial single /ɡ/ > /ɣ/
+ˈeɣə > ˈejə	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
+STAGE 2: WEST FRISIAN
+ˈejə > ˈɛjə	Short vowels laxen
+ˈɛjə > ˈɛi̯ə	/ɛj/ > /ɛi̯/
+ˈɛi̯ə		Final form
 
 <Old Frisian "eel": /ˈeːl/ <ēl>
 	>West Frisian: /ˈiə̯l/ <iel> (1 changes)
@@ -1159,42 +1785,71 @@ STAGE 1: WEST FRISIAN
 ˈiə̯l		Final form
 
 <Old Frisian "earth": /ˈeːrðə/ <erthe>
-	>West Frisian: */ˈiə̯rðə/ - /ˈiə̯də/ <ierde> [-0.29]
+	>West Frisian: /ˈiə̯də/ <ierde> (3 changes)
 ˈeːrðə		Etymon
-STAGE 1: WEST FRISIAN
-ˈeːrðə > ˈiə̯rðə	Long vowels break into diphthongs
-ˈiə̯rðə		Final form
+STAGE 1: MODERN FRISIAN
+ˈeːrðə > ˈeːrdə	/ð/ > /d/
+STAGE 2: WEST FRISIAN
+ˈeːrdə > ˈeːdə	/r/ lost before coronals /n, s, t, d/
+ˈeːdə > ˈiə̯də	Long vowels break into diphthongs
+ˈiə̯də		Final form
 
 <Old Frisian "I": /ˈik/ <ik>
 	>West Frisian: /ˈɪk/ <ik> (1 changes)
 ˈik		Etymon
 STAGE 1: WEST FRISIAN
-ˈik > ˈɪk	Short /i/ > /ɪ/
+ˈik > ˈɪk	Short vowels laxen
 ˈɪk		Final form
 
 <Old Frisian "in": /ˈin/ <in>
 	>West Frisian: */ˈɪn/ - /ˈin/ <yn> [-0.33]
 ˈin		Etymon
 STAGE 1: WEST FRISIAN
-ˈin > ˈɪn	Short /i/ > /ɪ/
+ˈin > ˈɪn	Short vowels laxen
 ˈɪn		Final form
+
+<Old Frisian "eat": /ˈitə/ <ita>
+	>West Frisian: */ˈɪtə/ - /ˈitə/ <ite> [-0.25]
+ˈitə		Etymon
+STAGE 1: WEST FRISIAN
+ˈitə > ˈɪtə	Short vowels laxen
+ˈɪtə		Final form
 
 <Old Frisian "ice": /ˈiːs/ <īs>
 	>West Frisian: /ˈiːs/ <iis> (0 changes)
 ˈiːs		Etymon
 ˈiːs		Final form
 
-<Old Frisian "other": /ˈoːðər/ <ōther>
-	>West Frisian: */ˈuə̯ðər/ - /ˈoə̯r/ <oar> [-0.43]
-ˈoːðər		Etymon
+<Old Frisian "over": /ˈovər/ <over>
+	>West Frisian: */ˈɔvər/ - /ˈuə̯r/ <oer> [-0.6]
+ˈovər		Etymon
 STAGE 1: WEST FRISIAN
-ˈoːðər > ˈuə̯ðər	Long vowels break into diphthongs
-ˈuə̯ðər		Final form
+ˈovər > ˈɔvər	Short vowels laxen
+ˈɔvər		Final form
+
+<Old Frisian "other": /ˈoːðər/ <ōther>
+	>West Frisian: */ˈuə̯r/ - /ˈoə̯r/ <oar> [-0.2]
+ˈoːðər		Etymon
+STAGE 1: MODERN FRISIAN
+ˈoːðər > ˈoːr	/ðər/ reduces to /r/
+STAGE 2: WEST FRISIAN
+ˈoːr > ˈuə̯r	Long vowels break into diphthongs
+ˈuə̯r		Final form
+
+<Old Frisian "under": /ˈundər/ <under>
+	>West Frisian: /ˈundər/ <ûnder> (0 changes)
+ˈundər		Etymon
+ˈundər		Final form
 
 <Old Frisian "up": /ˈup/ <up>
 	>West Frisian: */ˈup/ - /ˈɔp/ <op> [-0.33]
 ˈup		Etymon
 ˈup		Final form
+
+<Old Frisian "owl": /ˈuːlə/ <ūle>
+	>West Frisian: /ˈuːlə/ <ûle> (0 changes)
+ˈuːlə		Etymon
+ˈuːlə		Final form
 
 <Old Frisian "us": /ˈuːs/ <ūs>
 	>West Frisian: */ˈuːs/ - /ˈyːs/ <ús> [-0.25]
@@ -1207,103 +1862,149 @@ STAGE 1: WEST FRISIAN
 ˈuːt		Final form
 
 <Old Frisian "oak": /ˈɛːk/ <ēk>
-	>West Frisian: */ˈɛːk/ - /ˈiːk/ <iik> [-0.25]
+	>West Frisian: */ˈiə̯k/ - /ˈiːk/ <iik> [-0.4]
 ˈɛːk		Etymon
-ˈɛːk		Final form
+STAGE 1: WEST FRISIAN
+ˈɛːk > ˈiə̯k	Long vowels break into diphthongs
+ˈiə̯k		Final form
 
 <Old Frisian "one": /ˈɛːn/ <ēn>
-	>West Frisian: */ˈɛːn/ - /ˈiə̯n/ <ien> [-0.6]
+	>West Frisian: /ˈiə̯n/ <ien> (1 changes)
 ˈɛːn		Etymon
-ˈɛːn		Final form
+STAGE 1: WEST FRISIAN
+ˈɛːn > ˈiə̯n	Long vowels break into diphthongs
+ˈiə̯n		Final form
 
 <Old Frisian "Teutonic": /θjˈoːsk/ <thiōsk>
-	>West Frisian: */tjˈuə̯sk/ - /dˈyːtsk/ <dútsk> [-0.62]
+	>West Frisian: */ʦjˈuə̯sk/ - /ʦjˈytsk/ <tsjutsk> [-0.38]
 θjˈoːsk		Etymon
-STAGE 1: MIDDLE FRISIAN
-θjˈoːsk > tjˈoːsk	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θjˈoːsk > tjˈoːsk	/θ/ > /t/ initially
 STAGE 2: WEST FRISIAN
 tjˈoːsk > tjˈuə̯sk	Long vowels break into diphthongs
-tjˈuə̯sk		Final form
+tjˈuə̯sk > ʦjˈuə̯sk	/t/ > /ʦ/ before /j/
+ʦjˈuə̯sk		Final form
+
+<Old Frisian "thirteen": /θrˈetiːnə/ <thretīne>
+	>West Frisian: */trˈɛtinə/ - /trˈɛtjɪn/ <trettjin> [-0.38]
+θrˈetiːnə		Etymon
+STAGE 1: MODERN FRISIAN
+θrˈetiːnə > trˈetiːnə	/θ/ > /t/ initially
+STAGE 2: WEST FRISIAN
+trˈetiːnə > trˈɛtiːnə	Short vowels laxen
+trˈɛtiːnə > trˈɛtinə	/iː/ shortens before /n/
+trˈɛtinə		Final form
 
 <Old Frisian "three": /θrˈeː/ <thrē>
 	>West Frisian: */trˈiə̯/ - /trˈɛjə/ <trije> [-0.5]
 θrˈeː		Etymon
-STAGE 1: MIDDLE FRISIAN
-θrˈeː > trˈeː	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θrˈeː > trˈeː	/θ/ > /t/ initially
 STAGE 2: WEST FRISIAN
 trˈeː > trˈiə̯	Long vowels break into diphthongs
 trˈiə̯		Final form
 
+<Old Frisian "press": /θrˈikkə/ <thrikka>
+	>West Frisian: */trˈɪkə/ - /drˈykə/ <drukke> [-0.33]
+θrˈikkə		Etymon
+STAGE 1: MIDDLE FRISIAN
+θrˈikkə > θrˈikə	Loss of gemination
+STAGE 2: MODERN FRISIAN
+θrˈikə > trˈikə	/θ/ > /t/ initially
+STAGE 3: WEST FRISIAN
+trˈikə > trˈɪkə	Short vowels laxen
+trˈɪkə		Final form
+
 <Old Frisian "thin": /θˈennə/ <thenne>
-	>West Frisian: */tˈenə/ - /tˈɪn/ <tin> [-0.4]
+	>West Frisian: */tˈɛnə/ - /tˈɪn/ <tin> [-0.4]
 θˈennə		Etymon
 STAGE 1: MIDDLE FRISIAN
-θˈennə > tˈennə	/θ/ > /t/ initially, > /d/ elsewhere
-tˈennə > tˈenə	Loss of gemination
-tˈenə		Final form
+θˈennə > θˈenə	Loss of gemination
+STAGE 2: MODERN FRISIAN
+θˈenə > tˈenə	/θ/ > /t/ initially
+STAGE 3: WEST FRISIAN
+tˈenə > tˈɛnə	Short vowels laxen
+tˈɛnə		Final form
 
 <Old Frisian "thick": /θˈikkə/ <thikke>
 	>West Frisian: */tˈɪkə/ - /ʦjˈɔk/ <tsjok> [-0.8]
 θˈikkə		Etymon
 STAGE 1: MIDDLE FRISIAN
-θˈikkə > tˈikkə	/θ/ > /t/ initially, > /d/ elsewhere
-tˈikkə > tˈikə	Loss of gemination
-STAGE 2: WEST FRISIAN
-tˈikə > tˈɪkə	Short /i/ > /ɪ/
+θˈikkə > θˈikə	Loss of gemination
+STAGE 2: MODERN FRISIAN
+θˈikə > tˈikə	/θ/ > /t/ initially
+STAGE 3: WEST FRISIAN
+tˈikə > tˈɪkə	Short vowels laxen
 tˈɪkə		Final form
 
 <Old Frisian "thing": /θˈiŋɡ/ <þing>
-	>West Frisian: */tˈɪŋɡ/ - /dˈɪŋ/ <ding> [-0.4]
+	>West Frisian: /tˈɪŋ/ <ting> (3 changes)
 θˈiŋɡ		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈiŋɡ > tˈiŋɡ	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θˈiŋɡ > θˈiŋ	/ŋɡ/ simplifies to /ŋ/
+θˈiŋ > tˈiŋ	/θ/ > /t/ initially
 STAGE 2: WEST FRISIAN
-tˈiŋɡ > tˈɪŋɡ	Short /i/ > /ɪ/
-tˈɪŋɡ		Final form
+tˈiŋ > tˈɪŋ	Short vowels laxen
+tˈɪŋ		Final form
 
 <Old Frisian "thief": /θˈi̯aːf/ <thiāf>
-	>West Frisian: */tˈɪ̯aːf/ - /ʦjˈɪə̯f/ <tsjeaf> [-0.71]
+	>West Frisian: */tˈiə̯f/ - /ʦjˈɪə̯f/ <tsjeaf> [-0.43]
 θˈi̯aːf		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈi̯aːf > tˈi̯aːf	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θˈi̯aːf > tˈi̯aːf	/θ/ > /t/ initially
 STAGE 2: WEST FRISIAN
-tˈi̯aːf > tˈɪ̯aːf	Short /i/ > /ɪ/
-tˈɪ̯aːf		Final form
+tˈi̯aːf > tˈiə̯f	/i̯aː/ > /iə̯/
+tˈiə̯f		Final form
 
-<Old Frisian "thorn": /θˈorn/ <thorn>
-	>West Frisian: */tˈon/ - /tˈoə̯n/ <toarn> [-0.33]
-θˈorn		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈorn > tˈorn	/θ/ > /t/ initially, > /d/ elsewhere
-STAGE 2: WEST FRISIAN
-tˈorn > tˈon	/r/ lost before coronals /n, s, t, d/
-tˈon		Final form
-
-<Old Frisian "thank": /θˈoŋkja/ <thonkia>
-	>West Frisian: */tˈoŋʦja/ - /tˈankjə/ <tankje> [-0.57]
-θˈoŋkja		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈoŋkja > tˈoŋkja	/θ/ > /t/ initially, > /d/ elsewhere
-tˈoŋkja > tˈoŋʦja	/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
-tˈoŋʦja		Final form
+<Old Frisian "thunder": /θˈunər/ <thuner>
+	>West Frisian: */tˈunər/ - /tˈɔŋər/ <tonger> [-0.33]
+θˈunər		Etymon
+STAGE 1: MODERN FRISIAN
+θˈunər > tˈunər	/θ/ > /t/ initially
+tˈunər		Final form
 
 <Old Frisian "thou": /θˈuː/ <thū>
-	>West Frisian: */tˈuː/ - /dˈoː/ <do> [-0.5]
+	>West Frisian: */dˈuː/ - /dˈoː/ <do> [-0.25]
 θˈuː		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈuː > tˈuː	/θ/ > /t/ initially, > /d/ elsewhere
-tˈuː		Final form
+STAGE 1: MODERN FRISIAN
+θˈuː > dˈuː	Initial /θ/ > /d/ in pronouns
+dˈuː		Final form
 
 <Old Frisian "thumb": /θˈuːmə/ <thūma>
 	>West Frisian: */tˈuːmə/ - /tˈɔmə/ <tomme> [-0.33]
 θˈuːmə		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈuːmə > tˈuːmə	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θˈuːmə > tˈuːmə	/θ/ > /t/ initially
 tˈuːmə		Final form
 
 <Old Frisian "thousand": /θˈuːzənd/ <thūsend>
 	>West Frisian: */tˈuːzənd/ - /tˈuːzən/ <tûzen> [-0.12]
 θˈuːzənd		Etymon
-STAGE 1: MIDDLE FRISIAN
-θˈuːzənd > tˈuːzənd	/θ/ > /t/ initially, > /d/ elsewhere
+STAGE 1: MODERN FRISIAN
+θˈuːzənd > tˈuːzənd	/θ/ > /t/ initially
 tˈuːzənd		Final form
+
+<Old Frisian "thorn": /θˈɔːrn/ <thōrn>
+	>West Frisian: */tˈɔːn/ - /tˈoə̯n/ <toarn> [-0.5]
+θˈɔːrn		Etymon
+STAGE 1: MODERN FRISIAN
+θˈɔːrn > tˈɔːrn	/θ/ > /t/ initially
+STAGE 2: WEST FRISIAN
+tˈɔːrn > tˈɔːn	/r/ lost before coronals /n, s, t, d/
+tˈɔːn		Final form
+
+<Old Frisian "thirst": /θˈɔːrst/ <thōrst>
+	>West Frisian: */tˈɔːst/ - /tˈoə̯st/ <toarst> [-0.43]
+θˈɔːrst		Etymon
+STAGE 1: MODERN FRISIAN
+θˈɔːrst > tˈɔːrst	/θ/ > /t/ initially
+STAGE 2: WEST FRISIAN
+tˈɔːrst > tˈɔːst	/r/ lost before coronals /n, s, t, d/
+tˈɔːst		Final form
+
+<Old Frisian "thank": /θˈɔːŋkjə/ <thonkia>
+	>West Frisian: */tˈɔːŋkjə/ - /tˈankjə/ <tankje> [-0.38]
+θˈɔːŋkjə		Etymon
+STAGE 1: MODERN FRISIAN
+θˈɔːŋkjə > tˈɔːŋkjə	/θ/ > /t/ initially
+tˈɔːŋkjə		Final form

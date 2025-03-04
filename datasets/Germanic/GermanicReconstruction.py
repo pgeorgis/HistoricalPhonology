@@ -65,7 +65,6 @@ ancestral_tree = {
                 'Saterland Frisian': SaterlandFrisian,
                 'Insular North Frisian': InsularNorthFrisian,  # Söl'ring
                 'Mainland North Frisian': MainlandNorthFrisian,  # Mooring
-                'East Frisian Low Saxon': EastFrisianLowSaxon,
             }
         },
         'Low German': {

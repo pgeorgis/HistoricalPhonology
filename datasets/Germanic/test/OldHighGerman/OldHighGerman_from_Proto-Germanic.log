@@ -1,9 +1,9 @@
-Proto-Germanic > Old High German: 42.4% [123/290]
+Proto-Germanic > Old High German: 42.3% [123/291]
 Average 3.9 innovations
-Average similarity of predicted forms to etyma: 84.27%
+Average similarity of predicted forms to etyma: 84.07%
 
-Old High German phones: 21 consonants, 27 vowels
-Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, p͡f, r, s, s̻, t, w, x, ŋ, ɡ, ʦ
+Old High German phones: 22 consonants, 27 vowels
+Consonants: b, d, f, h, j, k, kʰ, l, m, n, p, p͡f, r, s, s̻, t, v, w, x, ŋ, ɡ, ʦ
 Vowels: e, eː, i, o, ou̯, oː, u, ɑ, ə, ɛ, ˈe, ˈei̯, ˈeː, ˈi, ˈie̯, ˈio̯, ˈiu̯, ˈiː, ˈo, ˈou̯, ˈoː, ˈu, ˈuo̯, ˈuː, ˈɑ, ˈɑː, ˈɛ
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
@@ -1599,6 +1599,17 @@ STAGE 2: OLD HIGH GERMAN
 tˈɑhr > tʰˈɑhr	Allophonic aspiration of voiceless stops before stressed syllables
 tʰˈɑhr > ʦˈɑhr	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ʦˈɑhr		Final form
+
+<Proto-Germanic "root": /wrˈɔːts/ <wrōts>
+	>Old High German: */rˈuo̯s̻/ - /vˈurʦɑlɑ/ <wurzala> [-0.75]
+wrˈɔːts		Etymon
+STAGE 1: WEST GERMANIC
+wrˈɔːts > wrˈɔːt	Loss of /-iz/~/-s/ suffix from singular nouns
+STAGE 2: OLD HIGH GERMAN
+wrˈɔːt > wrˈuo̯t	Stressed /ɔː/ > /uo̯/
+wrˈuo̯t > wrˈuo̯s̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+wrˈuo̯s̻ > rˈuo̯s̻	Initial /w, h/ are dropped before another consonant
+rˈuo̯s̻		Final form
 
 <Proto-Germanic "weather": /wˈeðrɑ̃/ <wedrą>
 	>Old High German: */wˈɛttar/ - /wˈɛtɑr/ <wetar> [-0.29]

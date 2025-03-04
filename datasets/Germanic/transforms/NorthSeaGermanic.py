@@ -96,9 +96,9 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
 
     # East Frisian: /sk/ remains unchanged
     # /w/ after consonants remains unchanged
-    elif word.in_region('East Friesland'):
+    elif word.in_region('East Frisia'):
         word.sub(rf'(?<![{consonants}])w', 'v', description='/w/ > /v/')
-    
+
     else:
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='/sk/ > /ʃ/')
 
@@ -159,7 +159,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         else:
             if not word.in_region('Schleswig'): # Northern Low Saxon never had stage 2
                 word.end_rule('final devoicing stage 2')
-            word.multisub( # 
+            word.multisub( #
                 patterns=[
                     rf'([{vowels}])(.̯)?([ptkfθsxχmnŋlr]+)ə$',
                     rf'([{vowels}])(.̯)?([bdɡvðzɣ]+)ə$',
@@ -184,7 +184,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     word.sub(fr'ŋ[ɡk]̊?(?=$|[{vowels}r])', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
-    if not word.in_region('Westphalia', 'Eastphalia', 'East Friesland'):
+    if not word.in_region('Westphalia', 'Eastphalia', 'East Frisia'):
         # Allophonic aspiration of voiceless stops before stressed syllables
         # No aspiration in Westphalian or Eastphalian or East Frisian
         word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
@@ -220,10 +220,10 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
         word.sub('ɑː', 'ɔː')
 
     # Diphthongization of long mid vowels
-    elif word.in_region('East Friesland'):
+    elif word.in_region('East Frisia'):
         # /øː/ > /œy̯/
         word.sub('øː', 'œy̯')
-        
+
     else:
         # /øː/ > /ɔʏ̯/
         word.sub('øː', 'ɔʏ̯')
@@ -247,7 +247,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
             description='/oː, eː/ > /aʊ̯, aɪ̯/'
         )
 
-        if word.in_region('East Friesland'):
+        if word.in_region('East Frisia'):
             # /ɑː/ > /ɒː/
             word.sub('ɑː', 'ɒː')
             # Final /iː/ > /eɪ̯/
@@ -264,7 +264,7 @@ def toLowGerman(word, pos='', regions=[], **kwargs):
     if word.in_region('NortheastGermany'):
         word.sub('aɪ̯', 'ae̯')
     # East Frisian: /aɪ̯/ > /æɪ̯/
-    elif word.in_region('East Friesland'):
+    elif word.in_region('East Frisia'):
         word.sub('aɪ̯', 'æɪ̯')
 
     # Short vowels lower/laxen
@@ -302,7 +302,7 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
-    
+
     # First Anglo-Frisian /ɑ/-fronting
     # <ā> /ɑː/ fronted to /æː/ unless followed by /m, n/
     word.sub('ɑː(?![mn])', 'æː', description='First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/')
@@ -344,9 +344,10 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
     # Intervocalic /θ, s/ > /ð, z/
     word.set_rule(
-        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'], 
+        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'],
         repls=[r'\1ð', r'\1z', 's'],
         exception=['rz'],
+        id='Intervocalic fricative voicing',
         description='Intervocalic /θ, s/ > /ð, z/'
     )
 
@@ -356,7 +357,7 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
         repls=['ld', 'dl'],
         description='/lθ, θl/ > /ld, dl/'
     )
-    
+
     # /jj/ > /j/
     word.sub('jj', 'j')
 
@@ -364,6 +365,8 @@ def toAngloFrisian(word, pos='', regions=[], **kwargs):
 
 def toOldFrisian(word, pos='', **kwargs):
     word.set_stage('Old Frisian')
+    word.end_rule('Germanic umlaut')
+    word.end_rule('/z/ final devoicing')
 
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
@@ -378,7 +381,7 @@ def toOldFrisian(word, pos='', **kwargs):
 
     # /ɑ/ > /a/
     word.sub('ɑ', 'a')
-    
+
     # /ær/ > /ar/
     word.sub('ær(?![mn])', 'ar')
 
@@ -415,12 +418,12 @@ def toOldFrisian(word, pos='', **kwargs):
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
 
-    # /k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels
+    # /k, ɣ/ palatalize to /ʦ, j/ adjacent to (stressed) front vowels
     word.set_rule(
         patterns=[r'ɣ+(?=ˈ[eɛiɪyʏj])',
-                  r'(?<!s)k+(?=ˈ?[eɛiɪyj])',
+                  r'(?<!s)k+(?=ˈ[iɪyj])',
                   r'([eɛiɪyʏj]̯?ː?)ɣ+(?=$)',
-                  r'([eɛiɪyʏj]̯?ː?)ɣ+',
+                  r'([eɛiɪyʏj]̯?ː?)ɣ+(?!̥)',
                   ],
         repls=['j', 'ʦ', r'\1j', r'\1j'],
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
@@ -436,85 +439,287 @@ def toOldFrisian(word, pos='', **kwargs):
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
-    word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
-    
+    # Initial /ɣ/ > /ɡ/ (not in East Frisian)
+    if not word.in_region('East Frisia'):
+        word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+    # Final /ɣ/ > [ɣ̥]
+    word.set_rule(patterns=['ɣ$'], repls=['ɣ̥'], description='Final /ɣ/ > [ɣ̥]')
+
     # /e, ɔ/ lengthen before /r, l/ plus /n, d, ð/
     word.sub(fr'([eɔ])(?=[lr][ndð])', r'\1ː', description='/e, ɔ/ lengthen before /r, l/ plus dental consonant')
-    
+
+    # Late Old Frisian
+    word.set_stage("Late Old Frisian")
+
+    # /o, e/ > /ɔː, eː/ before /r, l/ plus dental
+    word.multisub(
+        patterns=["o(?=[rl]s?[tdðθn])", "e(?=[rl]s?[tdðθn])"],
+        repls=['ɔː', 'eː'],
+        syl_type='ALL',
+        description='/o, e/ > /ɔː, eː/ before /r, l/ plus dental'
+    )
+
     return word
 
 def toMiddleFrisian(word, pos='', **kwargs):
     word.set_stage('Middle Frisian')
-    # /θ/ > /t/ initially, > /d/ elsewhere
-    word.multisub(
-        patterns=['^θ', 'θ'],
-        repls=['t', 'd'],
-        description='/θ/ > /t/ initially, > /d/ elsewhere'
-    )
+    # Initial /h/ lost before sonorants
+    word.sub('h(?=[nrlw])', '', description='Initial /h/ lost before sonorants')
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
     if word.pos in 'VERB':
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
+    # Stressed vowels lengthen in open syllables (East Frisia only?)
+    if word.in_region('East Frisia'):
+        word.sub_syl(
+            rf'(ˈ[{vowels}])(?!ː|.?̯)',
+            r'\1ː',
+            syl_type='OPEN',
+            g_open=False,
+            description='Stressed vowels lengthen in open syllables')
+
+
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
-    
+    # Non-initial single /ɡ/ > /ɣ/
+    word.sub(r'([^ŋ])ɡ', r'\1ɣ', description='Non-initial single /ɡ/ > /ɣ/')
+
+    if word.in_region('North Frisia'):
+        word.sub('aː', 'oː')
+        word.sub_syl(rf'ˈa(?!ː|.?̯)', 'ˈaː', syl_type='OPEN', illegal_coda=['x'], description='Stressed /a/ lengthens in open syllables')
+
     word.set_stage('Modern Frisian')
-    
-    if not word.in_region('West Friesland'):
+
+    # /ŋɡ/ simplifies to /ŋ/
+    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+
+    if not word.in_region('West Frisia'):
     # East + North Frisian
-        word.sub('ɑː', 'oː')
         word.sub('eu̯', 'iː')
+
+    # /θ/ > /t/ initially, /d/ elsewhere
+    # Except in pronouns, articles, > /d/
+    if 'PRON' not in word.pos:
+        word.sub('^θ', 't', description='/θ/ > /t/ initially')
+    else:
+        word.sub('^θ', 'd', description='Initial /θ/ > /d/ in pronouns')
+    if not word.in_region('North Frisia'):
+        word.sub('ðər', 'r', description='/ðər/ reduces to /r/')
+        
+        # /ð/ > /d/
+        word.sub('θ', 'd', description='Non-initial /θ/ > /d/')
+        word.sub('ð', 'd')
+        
+        # /ʣ/ > /z/
+        word.sub('ʣ', 'z')
 
     return word
 
 def toWestFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage("West Frisian")
-    word.sub('w', 'ʋ')
-    
+
+    word.multisub(
+        patterns=['^w', 'w'],
+        repls=['ʋ', 'v'],
+        description='/w/ > /ʋ~v/'
+    )
+
     # /r/ lost before coronals /n, s, t, d/
     word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
 
-    # Short /i/ > /ɪ/
-    word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
+    # /al/ > /ɔː/ before another consonant
+    word.sub(fr'al(?=[{consonants}])', 'ɔː', description='/al/ > /ɔː/ before another consonant')
 
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?![ː̯])',
+                rf'o(?!ː)',
+                rf'e(?!ː)',
+                ],
+        repls=['ɪ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
+
+    # /iː/ shortens before /n/ but does not laxen
+    word.sub('iː(?=n)', 'i', description='/iː/ shortens before /n/')
+
+    word.sub('i̯aː', 'iə̯')
     # Long vowels break into diphthongs
     word.multisub(
-        patterns=['eː', 'ɑː', 'oː'],
+        patterns=['[ɛe]ː', '(?<!̯)aː(?!j)', 'oː'],
         repls=['iə̯', 'ɪə̯', 'uə̯'],
         description='Long vowels break into diphthongs'
     )
 
     # /ej/ > /ɛi̯/
-    word.sub('ej', 'ɛi̯')
+    word.sub('[eɛ]j', 'ɛi̯')
+
+    # /x/ > /χ/
+    word.sub('x', 'χ')
+
+    # /t/ > /ʦ/ before /j/
+    word.sub('tj', 'ʦj', description='/t/ > /ʦ/ before /j/')
 
     return word
 
 def toSaterlandFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage("Saterland Frisian")
+    word.sub('ð', 'd')
 
-    word.sub('ɔː', 'oːu̯')
-    word.sub('ʧ', 's')
+    # /oː, i̯aː/ > /uː, iː/ before /r/
+    word.sub('oː(?=r)', 'uː', description='/oː/ > /uː/ before /r/')
+    word.sub('i̯aː(?=r)', 'iː', description='/i̯aː/ > /iː/ before /r/')
+    
+    # /i̯aː, i̯uː/ > /jaː, juː/
+    word.multisub(
+        patterns=[r'(ˈ)?i̯aː', r'(ˈ)?i̯uː'],
+        repls=[r'j\1aː', r'j\1uː'],
+        description='/i̯aː, i̯uː/ > /jaː, juː/'
+    )
+    # /ɛj/ > /aːi̯/
+    word.sub('ej', 'aːi̯')
+
+    # /r/ lost before /d, t/
+    word.sub('r(?=[td])', '', description='/r/ lost before /d, t/')
+    # /r/ > /d/ before /n/
+    word.sub('r(?=n)', 'd', description='/r/ > /d/ before /n/')
+    # Schwa epenthesis between /d/ and /n/
+    # /rn/ > /rən/ > /dən/
+    word.sub('dn', 'dən', description='Schwa epenthesis between /d/ and /n/')
+
+    # /ɔː~oː, eː/ diphthongize to /oːu̯, ɛɪ̯/
+    word.sub('[oɔ]ː(?![ŋr])', 'oːu̯', description='/ɔː, oː/ > /oːu̯/')
+    word.sub('eː', 'ɛɪ̯')
+
+    # /aː/ > /oː/
+    word.sub('aː(?!i̯|j)', 'oː', description='/aː/ > /oː/')
+    
+    # /dj/ > /j/
+    word.sub('dj', 'j')
+
+    word.sub('[ʧʦ]', 's')
     word.sub('w', 'v')
+
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?![ː̯])',
+                rf'o(?!ː)',
+                rf'e(?!ː)',
+                ],
+        repls=['ɪ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
 
     return word
 
 def toNorthFrisian(word, pos='', regions=[], **kwargs):
     word.set_stage("North Frisian")
-    word.sub('sʧ', 'ʃ')
-    word.sub('ʧ', 's')
+    word.end_rule('Intervocalic fricative voicing')
+    if 'ADJ' in word.pos:
+        word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
+    word.sub('aː', 'ɔː')
+    if not word.in_region('North Frisian Islands'):
+        word.sub('ɔː', 'ɒː')
+        word.multisub(
+            patterns=['θ', 'z$'],
+            repls=['z', 'z̥'],
+            description='/θ/ > /z/'
+        )
+        word.sub('i̯oː', 'iː')
+    else:
+        word.sub('z', 's')
+        word.sub(r'([rl]ˈ?)i̯oː', r'\1yː', description='/i̯oː/ > /yː/ following liquids')
+        word.sub('i̯oː(?=[pfvmr])', 'iː')
+        word.sub('i̯oː(?=[xɣɾðtdszn])', 'eː')
+    word.sub('ʣ', 'd')
+    word.sub('ʦ', 's')
     word.sub('(?<!r)ˈeː(?!r)', 'ˈiː', description='/ɛː, eː/ > /iː/')
-    #word.sub('(?<!r)ˈeː(?!r)', 'ˈɛi̯', description='/ɛː, eː/ > /ɛi̯/')
-    word.sub('ˈeː', 'ˈɛː', description='/eː/ > /ɛː/ adjacent to /r/')
-    word.sub('uː', 'yː')
-    word.sub('oː', 'uː')
+    word.sub('ˈeːr', 'ˈɛːr', description='/eː/ > /ɛː/ adjacent to /r/')
+    word.sub('ej', 'ɛi̯')
+    if word.in_region('North Frisian Islands'):
+        word.sub('ɛi̯', 'aɪ̯')
+    
+    word.sub('(i̯)?uː', 'yː', description='/uː, i̯uː/ > /yː/')
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
     word.sub('w', 'v')
+
+    # /nd, ld/ > /nʲ, lʲ/
+    word.sub(r'([nl])d', r'\1ʲ', description='/nd, ld/ > /nʲ, lʲ/')
+    # /tj/ > /tʲ/
+    word.sub('tj', 'tʲ')
+
+    if not word.in_region("North Frisian Islands"):
+        # Mainland: /e/ lengthens before /n/ in coda
+        word.sub_syl('e(?=n)', 'eː', syl_type='CLOSED', description='/e/ lengthens before /n/ in coda')
+
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?![ː̯])',
+                rf'o(?!ː)',
+                rf'e(?!ː)',
+                ],
+        repls=['ɪ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
+
+    # Loss of final schwa
+    # In Mainland North Frisian, schwa is retained on verbal infinitives but lost on nouns/adjectives
+    if word.in_region('North Frisian Islands'):
+        word.sub('ə$', '', description='Loss of final schwa')
+    else:
+        if 'VERB' not in word.pos:
+            word.sub('ə$', '', description='Loss of final schwa')
+
+    # Stressed /ɪ/ lowers to /ə/
+    word.sub('ˈɪ', 'ˈə', description='/ɪ/ lowers to /ə/')
+    # Mainland: /ə/ further lowers to /a/
+    if not word.in_region('North Frisian Islands'):
+        word.sub('ˈə', 'ˈa', description='/ə/ further lowers to /a/')
+
+    word.sub('sj', 'ʃ')
+    if word.in_region('North Frisian Islands'):
+
+        # Insular: /sk/ > /ʃ/ before /i, j/ only
+        word.sub('sk(?=ˈ?[ij])', 'ʃ', description='Insular North Frisian: /sk/ > /ʃ/ before /i/ only')
+        
+        # Postvocalic /d/ > /ð/, postvocalic but not intervocalic /ð~θ/ > /ɾ/
+        word.sub(rf'([{vowels}][ː̯]*)d', r'\1ð', description='Postvocalic /d/ > /ð/')
+        # /ðj/ > /j/
+        word.sub('ðj', 'j')
+        word.sub(rf'([{vowels}][ː̯]*)[ðθ](?=[^ˈ{vowels}]|$)', r'\1ɾ', description='Non-intervocalic /ð~θ/ > /ɾ/')
+        
+        # /oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/
+        word.sub('oː(?=[rɾln])', 'ua̯', description='/oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/')
+        
+        # /r/ in syllable coda before an obstruent > /x/
+        word.sub_syl(rf'r(?=[{obstruents}]$)', 'ʁ̥', syl_type='CLOSED', description='/r/ in coda before obstruents > /ʀ̥/')
+
+        # Postvocalic /r/ is vocalized to /ɐ/
+        word.multisub(
+            patterns=['ərə?', rf'([{vowels}][ː̯]?)rə?', 'a̯ɐ'],
+            repls=['ɐ', r'\1ɐ', 'a̯'],
+            description=f'Postvocalic /r/ is vocalized to /ɐ/')
+
+        # Allophonic aspiration of voiceless stops before stressed syllables
+        word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+        
+    else:  # Mainland
+        word.sub('oː', 'uː')
+        word.sub('r', 'ʀ')
+        word.sub('sk', 'ʃ')
+
+    # Voiceless consonants following stressed vowels become voiced (similar to Danish and North Low Saxon)
+    word.sub(rf'([{vowels}]ː?([{vowels}]̯)?)t(?!$|[{consonants}])', r'\1d', description='/t/ > /d/ after stressed vowels')
+    
+    # /eː/ > /iː/ in open syllables
+    word.sub_syl('eː', 'iː', syl_type='OPEN', description='/eː/ > /iː/ in open syllables')
+
     return word
 
 def toOldEnglish(word, pos='', regions=[], **kwargs):
     word.set_stage('Old English')
-    
+
     # Initial /kʷ/ > /kw/, else > /k/
     word.multisub(
         patterns=['^kʷ', 'kʷ'],
@@ -527,7 +732,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         add_patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))'],
         add_repls=['æ'],
     )
-    
+
     if word.in_region('Anglia'):
         word.sub('æː', 'ɛː', description='Anglian: /æː/ > /ɛː/')
 
@@ -544,7 +749,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
         add_repls=['iy̯', 'iːy̯', 'i'],
         immediate=True
     )
-    
+
     # /iu̯/ > /iy̯/
     word.sub('iu̯', 'iy̯')
 
@@ -670,7 +875,7 @@ def toOldEnglish(word, pos='', regions=[], **kwargs):
 
     # /hw/ > /ʍ/
     word.sub('hw', 'ʍ')
-    
+
     # Intervocalic and intertonic /h/ lost
     word.multisub(
         patterns=[rf'([{vowels}]ː?)h(?=[{vowels}])'],
@@ -855,7 +1060,7 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
 
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
-    
+
     # /əɹ/ > /ɚ/
     word.sub('əɹ', 'ɚ')
 
@@ -866,7 +1071,7 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
     word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
 
     word.sub('ʌɪ̯', 'aɪ̯')
-    
+
     # /æ/ tenses to /ɛə̯/ before tautosyllabic /m, n/, to /eɪ̯/ before /ŋ/
     word.multisub(
         patterns=['æ(?=[nm])', 'æ(?=ŋ)'],
@@ -874,7 +1079,7 @@ def toAmericanEnglish(word, pos='', regions=[], **kwargs):
         syl_type='CLOSED',
         description='/æ/ raises to /ɛə̯~eɪ̯/ before tautosyllabic nasals'
     )
-    
+
     # "Canadian" raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants
     # In Canada, /aʊ̯/ > /ʌʊ̯/ before voiceless consonants
     word.sub('aɪ̯(?=[pfθtsʃkhʔ])', 'ʌɪ̯', description='Canadian raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants')
@@ -944,9 +1149,10 @@ Westphalia = Region(name='Westphalia', macroregion=NorthSea)
 Eastphalia = Region(name='Eastphalia', macroregion=NorthSea)
 Schleswig = Region(name='Schleswig', macroregion=NorthSea)
 NortheastGermany = Region(name='NortheastGermany', macroregion=NorthSea)
-NorthFriesland = Region(name='North Friesland', macroregion=NorthSea)
-EastFriesland = Region(name='East Friesland', macroregion=NorthSea)
-WestFriesland = Region(name='West Friesland', macroregion=NorthSea)
+NorthFrisia = Region(name='North Frisia', macroregion=NorthSea)
+NorthFrisianIslands = Region(name='North Frisian Islands', macroregion=NorthFrisia)
+EastFrisia = Region(name='East Frisia', macroregion=NorthSea)
+WestFrisia = Region(name='West Frisia', macroregion=NorthSea)
 
 # Define lects
 OldSaxon = Lect(
@@ -987,7 +1193,7 @@ EastFrisianLowSaxon = Lect(
     name="East Frisian Low Saxon",
     ancestor = OldSaxon,
     innovations=[],
-    regions=[EastFriesland]
+    regions=[EastFrisia]
 )
 
 OldFrisian = Lect(
@@ -1000,28 +1206,28 @@ WestFrisian = Lect(
     name = "West Frisian",
     ancestor = OldFrisian,
     innovations = [toMiddleFrisian, toWestFrisian],
-    regions = [WestFriesland]
+    regions = [WestFrisia]
 )
 
 SaterlandFrisian = Lect(
     name = "Saterland Frisian",
     ancestor = OldFrisian,
     innovations = [toMiddleFrisian, toSaterlandFrisian],
-    regions = [EastFriesland]
+    regions = [EastFrisia]
 )
 
 InsularNorthFrisian = Lect(
     name = "Insular North Frisian",
     ancestor = OldFrisian,
-    innovations = [toNorthFrisian],
-    regions = [NorthFriesland]
+    innovations = [toMiddleFrisian, toNorthFrisian],
+    regions = [NorthFrisianIslands]
 )
 
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
     ancestor = OldFrisian,
     innovations = [toMiddleFrisian, toNorthFrisian],
-    regions = [NorthFriesland]
+    regions = [NorthFrisia]
 )
 
 OldEnglish = Lect(

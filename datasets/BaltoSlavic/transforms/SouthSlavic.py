@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, shiftStress
+from histphon.constants import consonants
 from histphon.reconstruction import Lect
 from transforms.CommonSlavic import CommonSlavic, TransformYers, slavic_devoice_dict
 
@@ -48,7 +49,7 @@ def toSouthSlavic(word, **kwargs):
     word.sub('ɡʲ', 'ʣ')
 
     # Syllabification of /r, l/
-    word.set_rule(patterns=[r'([rl][̂̌])(?!̩)'], repls=[r'\1̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([rl])([̂̌])(?!̩)'], repls=[r'\1̩\2'], description='Syllabification of /r, l/')
 
     def SouthSlavicWeakYers(form):
         # Loss of weak yers /ĭ, ŭ/ > ∅
@@ -406,22 +407,8 @@ def toKajkavian(word, **kwargs):
 
     return word
 
-def toChakavian(word, **kwargs):
-    word.set_stage('Čakavian')
-
-    return word
-
-def toShtokavian(word, regions=[], **kwargs):
-    word.set_stage('Štokavian')
-
-    # Falling tones added to unaccented monosyllabic words
-    word.sub_nsyl(r'([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
-
-    # /c/ > /ʨ/
-    word.sub('c', 'ʨ')
-
-    # /ʧ/ > /ʦ/ before /r/ (shared with Macedonian)
-    word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ > /ʦ/ before /r/')
+def toShtokavianChakavian(word, **kwargs):
+    word.set_stage('Štokavian-Čakavian')
 
     # Denasalization: /ẽ, õ/ > /eː, uː/
     word.sub(r'ẽ([̀́̂̌])?ː?', r'e\1ː', description='Denasalization: /ẽ/ > /eː/')
@@ -429,33 +416,89 @@ def toShtokavian(word, regions=[], **kwargs):
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     word.set_rule(
-        patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'([fvszʃʒx])([mn]ʲ?)$'],
+        patterns=[r'([ptkbdɡ])([ptkbdɡfvszmnrlɲʎ]ʲ?)$', r'([fvszʃʒx])([mnlrɲʎ]ʲ?)$'],
         repls=[r'\1a\2', r'\1a\2'],
         description='Fleeting vowel epenthesis to break up consonant clusters'
     )
-
-    # Neo-Štokavian accent retraction/shift
-    # Step 1: Loss of pitch distinction, all rising accents become falling
-    word.sub('̌', '̂', description='Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling')
-    # Step 2: All non-initial accents are shifted backwards one syllable; when this results in initial stress, the pitch becomes rising
-    word.sub(r'([aeɛiou̩])(.+)̂', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
-
-    # /Vw/ > /uː/
-    word.set_rule(patterns=[r'[aəiou]([̂̌])ː?w'], repls=[r'u\1ː'], immediate=True, description='/Vw/ > /uː/')
-
-    # Final /w/ is fully vocalized to /o/
-    word.set_rule(patterns=['w$'], repls=['o'], description='Word-final /w/ vocalized to /o/')
 
     # /ə/ > /a, ∅/
     word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ > /a/')
     word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
-    # /lj, nj/ sequences will be merged with /ʎ, ɲ/ if not part of a long diphthong
+    if word.accent == 'NEOACUTE':
+        word.sub_nsyl('([̂̌])ː', r'\1', n_syl=1, op='>', description='Neoacute accent shortened in polysyllabic words')
+
+    # /lC/ > /wC/ in syllable coda
+    word.sub_syl(f'l(?=[{consonants}])', 'w', description='/lC/ > /wC/ in syllable coda')
+
+    # /Vw/ > /uː/
+    word.set_rule(patterns=[rf'[aəiou]([̂̌])ː?w(?=[{consonants}])'], repls=[r'u\1ː'], immediate=True, description='/VwC/ > /uːC/')
+
+    return word
+
+
+def toChakavian(word, **kwargs):
+    word.set_stage('Čakavian')
+    
+    # All rising accents become falling
+    # Except in acute accented words and monosyllabic (?) neoacute words
+    if word.accent == 'NEOACUTE':
+        word.sub_nsyl('̌', '̂', n_syl=1, op='>', description='Neoacute rising tones become falling in polysyllabic words')
+    elif word.accent != 'ACUTE':
+        word.sub('̌', '̂', description='All rising accents become falling except in acute accented words')
+
+    # Post-accentual length is lost
+    word.sub(r'([̂̌].{2,})ː', r'\1', description='Post-accentual length is lost')
+
+    # /ʎ/ depalatalizes to /l/
+    word.sub('ʎ', 'l', description='/ʎ/ depalatalizes to /l/')
+
+    # Final in unaccented syllables /m/ > /n/
+    word.sub('(?<![̂̌ː])m$', 'n', description='Final /m/ > /n/')
+
+    # Ikavian: /ɛ/ > /i/
+    word.sub('ɛ', 'i')
+
+    # Final obstruent devoicing
     word.set_rule(
-        patterns=['(?<!^)lj(?!e[̀́̂̌]?ː)', '(?<!^)nj(?!e[̀́̂̌]?ː)'],
-        repls=['ʎ', 'ɲ'],
-        description='/lj, nj/ sequences merged with /ʎ, ɲ/'
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ʤ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing'
     )
+
+    return word
+
+def toShtokavian(word, regions=[], **kwargs):
+    word.set_stage('Štokavian')
+
+    # Falling tones added to unaccented monosyllabic words
+    word.sub_nsyl(r'(?<![̀́̂̌])([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
+
+    # /c/ > /ʨ/
+    word.sub('c', 'ʨ')
+
+    # /ʧ/ > /ʦ/ before /r/ (shared with Macedonian)
+    word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ > /ʦ/ before /r/')
+
+    # Neo-Štokavian accent retraction/shift
+    # Step 1: Loss of pitch distinction, all rising accents become falling
+    word.sub('̌', '̂', description='Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling')
+    # Step 2: All non-initial accents are shifted backwards one syllable and become rising
+    word.sub(r'([aeɛiou̩])(.+)̂', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
+
+    # Final /w/ is fully vocalized to /o/
+    word.set_rule(patterns=['w$'], repls=['o'], description='Word-final /w/ vocalized to /o/')
+
+    # /l/ > /w/ in syllable coda, unless preceded by /ɛ/
+    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'(je|ɛ)[̂̌]?ː?w'], description='/l/ > /w/ in syllable coda')
+
+    # # /lj, nj/ sequences will be merged with /ʎ, ɲ/ if not part of a long diphthong
+    # word.set_rule(
+    #     patterns=['(?<!^)lj(?!e[̀́̂̌]?ː)', '(?<!^)nj(?!e[̀́̂̌]?ː)'],
+    #     repls=['ʎ', 'ɲ'],
+    #     description='/lj, nj/ sequences merged with /ʎ, ɲ/'
+    # )
 
     return word
 
@@ -479,9 +522,6 @@ def toCroatian(word, yat_reflex='IJE', **kwargs):
     else:
         word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
 
-    # /l/ > /w/ in syllable coda, unless preceded by diphthong /je/
-    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ > /w/ in syllable coda')
-
     return word
 
 def toSerbian(word, yat_reflex='E', **kwargs):
@@ -503,10 +543,6 @@ def toSerbian(word, yat_reflex='E', **kwargs):
     # Ekavian: /ɛ/ > /e/
     else:
         word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
-
-    # /l/ > /w/ in syllable coda, unless preceded by diphthong /je/
-    word.set_rule(patterns=[r'([aeɛəiou].*)l(?=.*$)'], repls=[r'\1w'], syl_type='CLOSED', exception=[r'je[̂̌]?ː?w'], description='/l/ > /w/ in syllable coda')
-
 
     return word
 
@@ -531,19 +567,25 @@ Kajkavian = Lect(
 Chakavian = Lect(
     name = 'Čakavian',
     ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toChakavian]
+    innovations = [toSouthwestSlavic, toShtokavianChakavian, toChakavian]
+)
+
+Shtokavian = Lect(
+    name = 'Štokavian',
+    ancestor = ProtoSouthSlavic,
+    innovations = [toSouthwestSlavic, toShtokavianChakavian, toShtokavian]
 )
 
 Croatian = Lect(
     name = 'Croatian',
-    ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toShtokavian, toCroatian]
+    ancestor = Shtokavian,
+    innovations = [toCroatian] # TODO change to region
 )
 
 Serbian = Lect(
     name = 'Serbian',
-    ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toShtokavian, toSerbian]
+    ancestor = Shtokavian,
+    innovations = [toSerbian] # TODO change to region
 )
 
 OldChurchSlavonic = Lect(

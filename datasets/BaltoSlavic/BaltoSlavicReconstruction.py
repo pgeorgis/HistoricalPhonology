@@ -7,7 +7,7 @@ from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
 from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
 from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
-from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Chakavian, Croatian, OldChurchSlavonic, Macedonian, Bulgarian
+from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Chakavian, StandardCroatian, StandardSerbian, OldChurchSlavonic, Macedonian, Bulgarian
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -35,8 +35,8 @@ ancestral_tree = {
                         "Macedonian": Macedonian,
                     }
                 },
-                #"Serbian": Serbian,
-                "Štokavian": Croatian,
+                "Standard Croatian": StandardCroatian,
+                "Standard Serbian": StandardSerbian,
                 "Čakavian": Chakavian,
                 #"Čakavian (Cres)": CresChakavian,
                 #"Čakavian (Istra)": IstrianChakavian,

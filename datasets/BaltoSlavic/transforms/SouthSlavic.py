@@ -576,14 +576,14 @@ Shtokavian = Lect(
     innovations = [toSouthwestSlavic, toShtokavianChakavian, toShtokavian]
 )
 
-Croatian = Lect(
-    name = 'Croatian',
+StandardCroatian = Lect(
+    name = 'Standard Croatian',
     ancestor = Shtokavian,
     innovations = [toCroatian] # TODO change to region
 )
 
-Serbian = Lect(
-    name = 'Serbian',
+StandardSerbian = Lect(
+    name = 'Standard Serbian',
     ancestor = Shtokavian,
     innovations = [toSerbian] # TODO change to region
 )

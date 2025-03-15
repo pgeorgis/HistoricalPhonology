@@ -49,7 +49,11 @@ def toSouthSlavic(word, **kwargs):
     word.sub('ɡʲ', 'ʣ')
 
     # Syllabification of /r, l/
-    word.set_rule(patterns=[r'([rl])([̂̌])(?!̩)'], repls=[r'\1̩\2'], description='Syllabification of /r, l/')
+    word.set_rule(
+        patterns=[r'([rl])([̂̌])(?!̩)', rf'([{consonants}]r)([̂̌]*[{consonants}])'],
+        repls=[r'\1̩\2', r'\1̩\2'],
+        description='Syllabification of /r, l/'
+    )
 
     def SouthSlavicWeakYers(form):
         # Loss of weak yers /ĭ, ŭ/ > ∅
@@ -422,8 +426,8 @@ def toShtokavianChakavian(word, **kwargs):
     )
 
     # /ə/ > /a, ∅/
-    word.sub('ə(?![̂̌]r)', 'a', description='Strong yer reflex /ə/ > /a/')
-    word.sub(r'ə([̂̌])r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
+    word.sub('ə(?![̂̌]*r)', 'a', description='Strong yer reflex /ə/ > /a/')
+    word.sub(r'ə([̂̌]*)r', r'r\1', description='Strong yer reflex /ə/ deleted before /r/')
 
     if word.accent == 'NEOACUTE':
         word.sub_nsyl('([̂̌])ː', r'\1', n_syl=1, op='>', description='Neoacute accent shortened in polysyllabic words')
@@ -434,6 +438,9 @@ def toShtokavianChakavian(word, **kwargs):
     # /Vw/ > /uː/
     word.set_rule(patterns=[rf'[aəiou]([̂̌])ː?w(?=[{consonants}])'], repls=[r'u\1ː'], immediate=True, description='/VwC/ > /uːC/')
 
+    # Falling tones added to unaccented monosyllabic words
+    word.sub_nsyl(r'(?<![̀́̂̌])([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
+
     return word
 
 
@@ -441,9 +448,9 @@ def toChakavian(word, **kwargs):
     word.set_stage('Čakavian')
     
     # All rising accents become falling
-    # Except in acute accented words and monosyllabic (?) neoacute words
-    if word.accent == 'NEOACUTE':
-        word.sub_nsyl('̌', '̂', n_syl=1, op='>', description='Neoacute rising tones become falling in polysyllabic words')
+    # Except in monosyllabic(?) (neo)acute accented words
+    if word.accent in {'NEOACUTE', 'ACUTE'}:
+        word.sub_nsyl('̌', '̂', n_syl=1, op='>', description='(Neo)acute rising tones become falling in polysyllabic words')
     elif word.accent != 'ACUTE':
         word.sub('̌', '̂', description='All rising accents become falling except in acute accented words')
 
@@ -457,7 +464,10 @@ def toChakavian(word, **kwargs):
     word.sub('(?<![̂̌ː])m$', 'n', description='Final /m/ > /n/')
 
     # Ikavian: /ɛ/ > /i/
-    word.sub('ɛ', 'i')
+    word.sub('ɛ', 'i', description='Ikavian: /ɛ/ > /i/')
+
+    # Cluster reduction
+    word.sub(r'([bptdkɡ][̥̊]*)?([ʧtd])([bptdkɡ][̥̊]*)?', r'\2', description='Cluster reduction')
 
     # Final obstruent devoicing
     word.set_rule(
@@ -466,14 +476,14 @@ def toChakavian(word, **kwargs):
         devoice_dict=word.devoice_dict,
         description='Final obstruent devoicing'
     )
+    
+    # /l/ lost in syllable coda following /o, u/
+    word.sub_syl(r'([uo][̂̌]?)ː?l$', r'\1ː', syl_type="CLOSED", description="/l/ lost in syllable coda following /o, u/")
 
     return word
 
 def toShtokavian(word, regions=[], **kwargs):
     word.set_stage('Štokavian')
-
-    # Falling tones added to unaccented monosyllabic words
-    word.sub_nsyl(r'(?<![̀́̂̌])([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')
 
     # /c/ > /ʨ/
     word.sub('c', 'ʨ')
@@ -543,6 +553,9 @@ def toSerbian(word, yat_reflex='E', **kwargs):
     # Ekavian: /ɛ/ > /e/
     else:
         word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
+
+    # /l/ lost in syllable coda following /o, u/
+    word.sub_syl(r'([uo][̂̌]?)ː?l$', r'\1ː', syl_type="CLOSED", description="/l/ lost in syllable coda following /o, u/")
 
     return word
 

@@ -1,31 +1,35 @@
-Proto-Slavic > Čakavian: 50.4% [69/137]
-Average 4.9 innovations
-Average similarity of predicted forms to etyma: 84.42%
+Proto-Slavic > Čakavian: 59.1% [81/137]
+Average 5.0 innovations
+Average similarity of predicted forms to etyma: 87.84%
 
 Čakavian phones: 28 consonants, 25 vowels
 Consonants: b, b̥, c, d, d̥, j, k, l, m, n, p, r, r̩̂, r̩, r̩̂, s, t, x, z, ɡ, ɡ̊, ɲ, ʃ, ʋ, ʒ, ʒ̊, ʦ, ʧ
 Vowels: a, aː, â, âː, ǎː, e, eː, ê, êː, ěː, i, iː, î, îː, ǐ, ǐː, o, ô, ôː, ǒː, u, uː, û, ûː, ǔː
 
 <Proto-Slavic "APPLE": /aˀblŭko/ <àblъko>
-	>Čakavian: */jǎbl̩ko/ - /jâbuka/ <jȁbuka> [-0.5]
+	>Čakavian: */jâbl̩ko/ - /jâbuka/ <jȁbuka> [-0.38]
 aˀblŭko		Etymon
 STAGE 1: COMMON SLAVIC
 aˀblŭko > ǎblŭko	Glottalization in old acute syllables becomes rising pitch
 ǎblŭko > jǎblŭko	Addition of /j/ before word-initial front vowels
 STAGE 2: SOUTH SLAVIC
 jǎblŭko > jǎbl̩ko	Loss of weak yers /ĭ, ŭ/ > ∅
-jǎbl̩ko		Final form
+STAGE 3: ČAKAVIAN
+jǎbl̩ko > jâbl̩ko	(Neo)acute rising tones become falling in polysyllabic words
+jâbl̩ko		Final form
 
 <Proto-Slavic "BERRY": /aˀɡoda/ <a̋goda>
-	>Čakavian: */jǎɡoda/ - /jâɡoda/ <jȁgoda> [-0.14]
+	>Čakavian: /jâɡoda/ <jȁgoda> (3 changes)
 aˀɡoda		Etymon
 STAGE 1: COMMON SLAVIC
 aˀɡoda > ǎɡoda	Glottalization in old acute syllables becomes rising pitch
 ǎɡoda > jǎɡoda	Addition of /j/ before word-initial front vowels
-jǎɡoda		Final form
+STAGE 2: ČAKAVIAN
+jǎɡoda > jâɡoda	(Neo)acute rising tones become falling in polysyllabic words
+jâɡoda		Final form
 
 <Proto-Slavic "BEE": /bĭʧelǎ/ <bьčelà>
-	>Čakavian: */b̥ʧlǎ/ - /ʧêla/ <čȅla> [-0.67]
+	>Čakavian: */ʧlǎ/ - /ʧêla/ <čȅla> [-0.6]
 bĭʧelǎ		Etymon
 STAGE 1: COMMON SLAVIC
 bĭʧelǎ > bʲĭʧʲelǎ	Palatalization before front vowels
@@ -35,7 +39,9 @@ bʲʧʲelǎ > b̥ʲʧʲelǎ	Regressive voicing assimilation
 b̥ʲʧʲelǎ > b̥ʲʧʲlǎ	Pretonic /e/ is deleted after palatal consonants
 STAGE 3: SOUTHWEST SLAVIC
 b̥ʲʧʲlǎ > b̥ʧlǎ	Loss of palatalization
-b̥ʧlǎ		Final form
+STAGE 4: ČAKAVIAN
+b̥ʧlǎ > ʧlǎ	Cluster reduction
+ʧlǎ		Final form
 
 <Proto-Slavic "BEARD": /bordǎ/ <bordà>
 	>Čakavian: /braːdâ/ <brādȁ> (2 changes)
@@ -43,7 +49,7 @@ bordǎ		Etymon
 STAGE 1: SOUTH SLAVIC
 bordǎ > braːdǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
 STAGE 2: ČAKAVIAN
-braːdǎ > braːdâ	Neoacute rising tones become falling in polysyllabic words
+braːdǎ > braːdâ	(Neo)acute rising tones become falling in polysyllabic words
 braːdâ		Final form
 
 <Proto-Slavic "GOD": /bôːɡŭ/ <bȏgъ>
@@ -65,11 +71,11 @@ bʲɛ̌ːlŭ > bʲɛ̌ːl	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 bʲɛ̌ːl > bɛ̌ːl	Loss of palatalization
 STAGE 4: ČAKAVIAN
-bɛ̌ːl > bǐːl	/ɛ/ > /i/
+bɛ̌ːl > bǐːl	Ikavian: /ɛ/ > /i/
 bǐːl		Final form
 
 <Proto-Slavic "BE": /bɨˀti/ <bỳti>
-	>Čakavian: */bǐti/ - /bîti/ <bȉti> [-0.2]
+	>Čakavian: /bîti/ <bȉti> (6 changes)
 bɨˀti		Etymon
 STAGE 1: COMMON SLAVIC
 bɨˀti > bɨ̌ti	Glottalization in old acute syllables becomes rising pitch
@@ -79,7 +85,9 @@ bɨ̌tʲi > bǐtʲi	/ɨ/ > /i/
 bǐtʲi > bʲǐtʲi	Palatalization before front vowels
 STAGE 3: SOUTHWEST SLAVIC
 bʲǐtʲi > bǐti	Loss of palatalization
-bǐti		Final form
+STAGE 4: ČAKAVIAN
+bǐti > bîti	(Neo)acute rising tones become falling in polysyllabic words
+bîti		Final form
 
 <Proto-Slavic "TEN": /dêsẽtĭ/ <dȅsętь>
 	>Čakavian: /dêset/ <dȅset> (5 changes)
@@ -165,18 +173,20 @@ dǒbrŭ > dǒbr	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 2: ŠTOKAVIAN-ČAKAVIAN
 dǒbr > dǒbar	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 3: ČAKAVIAN
-dǒbar > dôbar	Neoacute rising tones become falling in polysyllabic words
+dǒbar > dôbar	(Neo)acute rising tones become falling in polysyllabic words
 dôbar		Final form
 
 <Proto-Slavic "DAUGHTER": /dŭ̂tʲi/ <dъ̏ťi>
-	>Čakavian: */d̥tî/ - /xcîː/ <hćî> [-0.8]
+	>Čakavian: */tî/ - /xcîː/ <hćî> [-0.6]
 dŭ̂tʲi		Etymon
 STAGE 1: SOUTH SLAVIC
 dŭ̂tʲi > dtʲî	Loss of weak yers /ĭ, ŭ/ > ∅
 dtʲî > d̥tʲî	Regressive voicing assimilation
 STAGE 2: SOUTHWEST SLAVIC
 d̥tʲî > d̥tî	Loss of palatalization
-d̥tî		Final form
+STAGE 3: ČAKAVIAN
+d̥tî > tî	Cluster reduction
+tî		Final form
 
 <Proto-Slavic "TWO": /dŭ̂va/ <dъ̏va>
 	>Čakavian: */dʋâ/ - /dʋâː/ <dvȃ> [-0.2]
@@ -226,7 +236,7 @@ jedʲǐnŭ > jedʲǐn	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 jedʲǐn > jedǐn	Loss of palatalization
 STAGE 4: ČAKAVIAN
-jedǐn > jedîn	Neoacute rising tones become falling in polysyllabic words
+jedǐn > jedîn	(Neo)acute rising tones become falling in polysyllabic words
 jedîn		Final form
 
 <Proto-Slavic "LAKE": /êzero/ <ȅzero>
@@ -240,7 +250,7 @@ jêzʲero > jêzero	Loss of palatalization
 jêzero		Final form
 
 <Proto-Slavic "TONGUE": /ẽzɨˀkŭ/ <ęzy̋kъ>
-	>Čakavian: */jeːzǐk/ - /jazîk/ <jazȉk> [-0.43]
+	>Čakavian: */jeːzîk/ - /jazîk/ <jazȉk> [-0.29]
 ẽzɨˀkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ẽzɨˀkŭ > ẽzɨ̌kŭ	Glottalization in old acute syllables becomes rising pitch
@@ -253,7 +263,9 @@ STAGE 3: SOUTHWEST SLAVIC
 jẽzʲǐk > jẽzǐk	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 jẽzǐk > jeːzǐk	Denasalization: /ẽ/ > /eː/
-jeːzǐk		Final form
+STAGE 5: ČAKAVIAN
+jeːzǐk > jeːzîk	(Neo)acute rising tones become falling in polysyllabic words
+jeːzîk		Final form
 
 <Proto-Slavic "NAME": /jĭ̂mẽ/ <jь̏mę>
 	>Čakavian: */jmễ/ - /îme/ <ȉme> [-0.8]
@@ -270,11 +282,11 @@ jmễ		Final form
 	>Čakavian: /juːxâ/ <jūhȁ> (1 changes)
 juːxǎ		Etymon
 STAGE 1: ČAKAVIAN
-juːxǎ > juːxâ	Neoacute rising tones become falling in polysyllabic words
+juːxǎ > juːxâ	(Neo)acute rising tones become falling in polysyllabic words
 juːxâ		Final form
 
 <Proto-Slavic "STONE": /kaˀmɨ/ <kàmy>
-	>Čakavian: */kǎmi/ - /kâmen/ <kȁmen> [-0.5]
+	>Čakavian: */kâmi/ - /kâmen/ <kȁmen> [-0.33]
 kaˀmɨ		Etymon
 STAGE 1: COMMON SLAVIC
 kaˀmɨ > kǎmɨ	Glottalization in old acute syllables becomes rising pitch
@@ -283,10 +295,12 @@ kǎmɨ > kǎmi	/ɨ/ > /i/
 kǎmi > kǎmʲi	Palatalization before front vowels
 STAGE 3: SOUTHWEST SLAVIC
 kǎmʲi > kǎmi	Loss of palatalization
-kǎmi		Final form
+STAGE 4: ČAKAVIAN
+kǎmi > kâmi	(Neo)acute rising tones become falling in polysyllabic words
+kâmi		Final form
 
 <Proto-Slavic "KNEE": /kolɛːˀno/ <kolě̋no>
-	>Čakavian: */kolǐːno/ - /kolîno/ <kolȉno> [-0.25]
+	>Čakavian: */kolîːno/ - /kolîno/ <kolȉno> [-0.12]
 kolɛːˀno		Etymon
 STAGE 1: COMMON SLAVIC
 kolɛːˀno > kolɛ̌ːno	Glottalization in old acute syllables becomes rising pitch
@@ -294,18 +308,19 @@ kolɛ̌ːno > kolʲɛ̌ːno	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 kolʲɛ̌ːno > kolɛ̌ːno	Loss of palatalization
 STAGE 3: ČAKAVIAN
-kolɛ̌ːno > kolǐːno	/ɛ/ > /i/
-kolǐːno		Final form
+kolɛ̌ːno > kolɛ̂ːno	(Neo)acute rising tones become falling in polysyllabic words
+kolɛ̂ːno > kolîːno	Ikavian: /ɛ/ > /i/
+kolîːno		Final form
 
 <Proto-Slavic "BARK": /korǎ/ <korà>
 	>Čakavian: */korâ/ - /kôra/ <kȍra> [-0.4]
 korǎ		Etymon
 STAGE 1: ČAKAVIAN
-korǎ > korâ	Neoacute rising tones become falling in polysyllabic words
+korǎ > korâ	(Neo)acute rising tones become falling in polysyllabic words
 korâ		Final form
 
 <Proto-Slavic "COW": /koˀrva/ <kőrva>
-	>Čakavian: */krǎːʋa/ - /krâʋa/ <krȁva> [-0.29]
+	>Čakavian: */krâːʋa/ - /krâʋa/ <krȁva> [-0.14]
 koˀrva		Etymon
 STAGE 1: COMMON SLAVIC
 koˀrva > kǒrva	Glottalization in old acute syllables becomes rising pitch
@@ -313,7 +328,9 @@ STAGE 2: SOUTH SLAVIC
 kǒrva > krǎːva	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
 STAGE 3: SOUTHWEST SLAVIC
 krǎːva > krǎːʋa	/v/ > /ʋ/
-krǎːʋa		Final form
+STAGE 4: ČAKAVIAN
+krǎːʋa > krâːʋa	(Neo)acute rising tones become falling in polysyllabic words
+krâːʋa		Final form
 
 <Proto-Slavic "ROOT": /kôrɛːnĭ/ <kȍrě̄nь>
 	>Čakavian: */kôrin/ - /kôren/ <kȍren> [-0.17]
@@ -326,7 +343,7 @@ STAGE 3: SOUTHWEST SLAVIC
 kôrʲɛːnʲ > kôrɛːn	Loss of palatalization
 STAGE 4: ČAKAVIAN
 kôrɛːn > kôrɛn	Post-accentual length is lost
-kôrɛn > kôrin	/ɛ/ > /i/
+kôrɛn > kôrin	Ikavian: /ɛ/ > /i/
 kôrin		Final form
 
 <Proto-Slavic "BONE": /kôstĭ/ <kȍstь>
@@ -352,7 +369,7 @@ kǒɲ		Final form
 	>Čakavian: /kôʒa/ <kȍža> (1 changes)
 kǒʒa		Etymon
 STAGE 1: ČAKAVIAN
-kǒʒa > kôʒa	Neoacute rising tones become falling in polysyllabic words
+kǒʒa > kôʒa	(Neo)acute rising tones become falling in polysyllabic words
 kôʒa		Final form
 
 <Proto-Slavic "KING": /kǒːrʎŭ/ <kõrľь>
@@ -375,7 +392,7 @@ krʲiːdlǒ > krʲiːlǒ	Simplification of consonant clusters
 STAGE 3: SOUTHWEST SLAVIC
 krʲiːlǒ > kriːlǒ	Loss of palatalization
 STAGE 4: ČAKAVIAN
-kriːlǒ > kriːlô	Neoacute rising tones become falling in polysyllabic words
+kriːlǒ > kriːlô	(Neo)acute rising tones become falling in polysyllabic words
 kriːlô		Final form
 
 <Proto-Slavic "BLOOD": /krŭ̂vĭ/ <krъ̏vь>
@@ -406,7 +423,7 @@ STAGE 3: SOUTHWEST SLAVIC
 ʦvʲɛ̂ːt > ʦvɛ̂ːt	Loss of palatalization
 ʦvɛ̂ːt > ʦʋɛ̂ːt	/v/ > /ʋ/
 STAGE 4: ČAKAVIAN
-ʦʋɛ̂ːt > ʦʋîːt	/ɛ/ > /i/
+ʦʋɛ̂ːt > ʦʋîːt	Ikavian: /ɛ/ > /i/
 ʦʋîːt		Final form
 
 <Proto-Slavic "ICE": /lêdŭ/ <lȅdъ>
@@ -444,8 +461,8 @@ lʲɛ̌ːto > lɛ̌ːto	Loss of palatalization
 STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 lɛ̌ːto > lɛ̌to	Neoacute accent shortened in polysyllabic words
 STAGE 4: ČAKAVIAN
-lɛ̌to > lɛ̂to	Neoacute rising tones become falling in polysyllabic words
-lɛ̂to > lîto	/ɛ/ > /i/
+lɛ̌to > lɛ̂to	(Neo)acute rising tones become falling in polysyllabic words
+lɛ̂to > lîto	Ikavian: /ɛ/ > /i/
 lîto		Final form
 
 <Proto-Slavic "HONEY": /mêdŭ/ <mȅdъ>
@@ -527,14 +544,14 @@ mõ̌ːdr > mǔːdr	Denasalization: /õ/ > /uː/
 mǔːdr > mǔːdar	Fleeting vowel epenthesis to break up consonant clusters
 mǔːdar > mǔdar	Neoacute accent shortened in polysyllabic words
 STAGE 3: ČAKAVIAN
-mǔdar > mûdar	Neoacute rising tones become falling in polysyllabic words
+mǔdar > mûdar	(Neo)acute rising tones become falling in polysyllabic words
 mûdar		Final form
 
 <Proto-Slavic "HOUSEFLY": /mǔxa/ <mùxa>
 	>Čakavian: /mûxa/ <mȕha> (1 changes)
 mǔxa		Etymon
 STAGE 1: ČAKAVIAN
-mǔxa > mûxa	Neoacute rising tones become falling in polysyllabic words
+mǔxa > mûxa	(Neo)acute rising tones become falling in polysyllabic words
 mûxa		Final form
 
 <Proto-Slavic "MILK": /mɛlkǒ/ <mělkò>
@@ -548,12 +565,12 @@ mʲlɛːkǒ > mʲlʲɛːkǒ	Palatalization before front vowels
 STAGE 3: SOUTHWEST SLAVIC
 mʲlʲɛːkǒ > mlɛːkǒ	Loss of palatalization
 STAGE 4: ČAKAVIAN
-mlɛːkǒ > mlɛːkô	Neoacute rising tones become falling in polysyllabic words
-mlɛːkô > mliːkô	/ɛ/ > /i/
+mlɛːkǒ > mlɛːkô	(Neo)acute rising tones become falling in polysyllabic words
+mlɛːkô > mliːkô	Ikavian: /ɛ/ > /i/
 mliːkô		Final form
 
 <Proto-Slavic "PLACE": /mɛˀsto/ <mě̀sto>
-	>Čakavian: */mǐsto/ - /mîsto/ <mȉsto> [-0.17]
+	>Čakavian: /mîsto/ <mȉsto> (5 changes)
 mɛˀsto		Etymon
 STAGE 1: COMMON SLAVIC
 mɛˀsto > mɛ̌sto	Glottalization in old acute syllables becomes rising pitch
@@ -561,8 +578,9 @@ mɛ̌sto > mʲɛ̌sto	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 mʲɛ̌sto > mɛ̌sto	Loss of palatalization
 STAGE 3: ČAKAVIAN
-mɛ̌sto > mǐsto	/ɛ/ > /i/
-mǐsto		Final form
+mɛ̌sto > mɛ̂sto	(Neo)acute rising tones become falling in polysyllabic words
+mɛ̂sto > mîsto	Ikavian: /ɛ/ > /i/
+mîsto		Final form
 
 <Proto-Slavic "MONTH": /mɛ̌ːsẽːʦĭ/ <mě̀sę̄cь>
 	>Čakavian: /mîseʦ/ <mȉsec> (8 changes)
@@ -577,9 +595,9 @@ STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 mɛ̌ːsẽːʦ > mɛ̌ːseːʦ	Denasalization: /ẽ/ > /eː/
 mɛ̌ːseːʦ > mɛ̌seːʦ	Neoacute accent shortened in polysyllabic words
 STAGE 5: ČAKAVIAN
-mɛ̌seːʦ > mɛ̂seːʦ	Neoacute rising tones become falling in polysyllabic words
+mɛ̌seːʦ > mɛ̂seːʦ	(Neo)acute rising tones become falling in polysyllabic words
 mɛ̂seːʦ > mɛ̂seʦ	Post-accentual length is lost
-mɛ̂seʦ > mîseʦ	/ɛ/ > /i/
+mɛ̂seʦ > mîseʦ	Ikavian: /ɛ/ > /i/
 mîseʦ		Final form
 
 <Proto-Slavic "THOUGHT": /mɨ̂ːslĭ/ <my̑slь>
@@ -608,15 +626,15 @@ nevɛ̌ːsta > neʋɛ̌ːsta	/v/ > /ʋ/
 STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 neʋɛ̌ːsta > neʋɛ̌sta	Neoacute accent shortened in polysyllabic words
 STAGE 4: ČAKAVIAN
-neʋɛ̌sta > neʋɛ̂sta	Neoacute rising tones become falling in polysyllabic words
-neʋɛ̂sta > neʋîsta	/ɛ/ > /i/
+neʋɛ̌sta > neʋɛ̂sta	(Neo)acute rising tones become falling in polysyllabic words
+neʋɛ̂sta > neʋîsta	Ikavian: /ɛ/ > /i/
 neʋîsta		Final form
 
 <Proto-Slavic "FOOT": /noɡǎ/ <nogà>
 	>Čakavian: /noɡâ/ <nogȁ> (1 changes)
 noɡǎ		Etymon
 STAGE 1: ČAKAVIAN
-noɡǎ > noɡâ	Neoacute rising tones become falling in polysyllabic words
+noɡǎ > noɡâ	(Neo)acute rising tones become falling in polysyllabic words
 noɡâ		Final form
 
 <Proto-Slavic "FINGERNAIL": /nôɡŭtĭ/ <nȍgъtь>
@@ -662,7 +680,7 @@ STAGE 2: SOUTHWEST SLAVIC
 nǒvʲiː > nǒviː	Loss of palatalization
 nǒviː > nǒʋiː	/v/ > /ʋ/
 STAGE 3: ČAKAVIAN
-nǒʋiː > nôʋiː	Neoacute rising tones become falling in polysyllabic words
+nǒʋiː > nôʋiː	(Neo)acute rising tones become falling in polysyllabic words
 nôʋiː > nôʋi	Post-accentual length is lost
 nôʋi		Final form
 
@@ -678,8 +696,8 @@ orʲɛ̌ːx > orɛ̌ːx	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 orɛ̌ːx > orɛ̌x	Neoacute accent shortened in polysyllabic words
 STAGE 5: ČAKAVIAN
-orɛ̌x > orɛ̂x	Neoacute rising tones become falling in polysyllabic words
-orɛ̂x > orîx	/ɛ/ > /i/
+orɛ̌x > orɛ̂x	(Neo)acute rising tones become falling in polysyllabic words
+orɛ̂x > orîx	Ikavian: /ɛ/ > /i/
 orîx		Final form
 
 <Proto-Slavic "CLOUD": /ôbolkŭ/ <ȍbolkъ>
@@ -713,7 +731,7 @@ lâkət > lâkat	Strong yer reflex /ə/ > /a/
 lâkat		Final form
 
 <Proto-Slavic "COAL": /õːˀɡlĭ/ <ǫ̀glь>
-	>Čakavian: */ǔːɡal/ - /ûɡlen/ <ȕgljen> [-0.83]
+	>Čakavian: */ûːɡal/ - /ûɡlen/ <ȕgljen> [-0.67]
 õːˀɡlĭ		Etymon
 STAGE 1: COMMON SLAVIC
 õːˀɡlĭ > õ̌ːɡlĭ	Glottalization in old acute syllables becomes rising pitch
@@ -725,7 +743,9 @@ õ̌ːɡlʲ > õ̌ːɡl	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 õ̌ːɡl > ǔːɡl	Denasalization: /õ/ > /uː/
 ǔːɡl > ǔːɡal	Fleeting vowel epenthesis to break up consonant clusters
-ǔːɡal		Final form
+STAGE 5: ČAKAVIAN
+ǔːɡal > ûːɡal	(Neo)acute rising tones become falling in polysyllabic words
+ûːɡal		Final form
 
 <Proto-Slavic "EIGHT": /ǒsmĭ/ <òsmь>
 	>Čakavian: /ôsan/ <ȍsan> (6 changes)
@@ -739,7 +759,7 @@ ǒsmʲ > ǒsm	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 ǒsm > ǒsam	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 5: ČAKAVIAN
-ǒsam > ôsam	Neoacute rising tones become falling in polysyllabic words
+ǒsam > ôsam	(Neo)acute rising tones become falling in polysyllabic words
 ôsam > ôsan	Final /m/ > /n/
 ôsan		Final form
 
@@ -751,7 +771,7 @@ ǒɡɲĭ > ǒɡɲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 2: ŠTOKAVIAN-ČAKAVIAN
 ǒɡɲ > ǒɡaɲ	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 3: ČAKAVIAN
-ǒɡaɲ > ôɡaɲ	Neoacute rising tones become falling in polysyllabic words
+ǒɡaɲ > ôɡaɲ	(Neo)acute rising tones become falling in polysyllabic words
 ôɡaɲ		Final form
 
 <Proto-Slavic "FIVE": /pẽ̂ːtĭ/ <pę̑tь>
@@ -821,7 +841,7 @@ pǐti > pʲǐtʲi	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 pʲǐtʲi > pǐti	Loss of palatalization
 STAGE 3: ČAKAVIAN
-pǐti > pîti	Neoacute rising tones become falling in polysyllabic words
+pǐti > pîti	(Neo)acute rising tones become falling in polysyllabic words
 pîti		Final form
 
 <Proto-Slavic "ASH": /pôpelŭ/ <pȍpelъ>
@@ -849,7 +869,7 @@ põ̌ːt > pǔːt	Denasalization: /õ/ > /uː/
 pǔːt		Final form
 
 <Proto-Slavic "BIRD": /pŭtiˀʦa/ <pъti̋ca>
-	>Čakavian: */ptǐʦa/ - /tîʦa/ <tȉca> [-0.33]
+	>Čakavian: /tîʦa/ <tȉca> (6 changes)
 pŭtiˀʦa		Etymon
 STAGE 1: COMMON SLAVIC
 pŭtiˀʦa > pŭtǐʦa	Glottalization in old acute syllables becomes rising pitch
@@ -858,7 +878,10 @@ STAGE 2: SOUTH SLAVIC
 pŭtʲǐʦa > ptʲǐʦa	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 ptʲǐʦa > ptǐʦa	Loss of palatalization
-ptǐʦa		Final form
+STAGE 4: ČAKAVIAN
+ptǐʦa > ptîʦa	(Neo)acute rising tones become falling in polysyllabic words
+ptîʦa > tîʦa	Cluster reduction
+tîʦa		Final form
 
 <Proto-Slavic "HORN": /rôɡŭ/ <rȍgъ>
 	>Čakavian: /rôːɡ̊/ <rȏg> (3 changes)
@@ -877,7 +900,7 @@ rõːkǎ		Etymon
 STAGE 1: ŠTOKAVIAN-ČAKAVIAN
 rõːkǎ > ruːkǎ	Denasalization: /õ/ > /uː/
 STAGE 2: ČAKAVIAN
-ruːkǎ > ruːkâ	Neoacute rising tones become falling in polysyllabic words
+ruːkǎ > ruːkâ	(Neo)acute rising tones become falling in polysyllabic words
 ruːkâ		Final form
 
 <Proto-Slavic "RIVER": /rɛːkǎ/ <rěkà>
@@ -888,8 +911,8 @@ rɛːkǎ > rʲɛːkǎ	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 rʲɛːkǎ > rɛːkǎ	Loss of palatalization
 STAGE 3: ČAKAVIAN
-rɛːkǎ > rɛːkâ	Neoacute rising tones become falling in polysyllabic words
-rɛːkâ > riːkâ	/ɛ/ > /i/
+rɛːkǎ > rɛːkâ	(Neo)acute rising tones become falling in polysyllabic words
+rɛːkâ > riːkâ	Ikavian: /ɛ/ > /i/
 riːkâ		Final form
 
 <Proto-Slavic "FISH": /rɨ̌ba/ <rỳba>
@@ -901,7 +924,7 @@ rǐba > rʲǐba	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 rʲǐba > rǐba	Loss of palatalization
 STAGE 3: ČAKAVIAN
-rǐba > rîba	Neoacute rising tones become falling in polysyllabic words
+rǐba > rîba	(Neo)acute rising tones become falling in polysyllabic words
 rîba		Final form
 
 <Proto-Slavic "SEVEN": /sědmĭ/ <sèdmь>
@@ -916,12 +939,12 @@ sʲědmʲ > sědm	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 sědm > sědam	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 5: ČAKAVIAN
-sědam > sêdam	Neoacute rising tones become falling in polysyllabic words
+sědam > sêdam	(Neo)acute rising tones become falling in polysyllabic words
 sêdam > sêdan	Final /m/ > /n/
 sêdan		Final form
 
 <Proto-Slavic "HEART": /sĭ̂rdĭʦe/ <sь̑rdьce>
-	>Čakavian: */sr̩̂ʦe/ - /sr̩̂ʦe/ <sȑce> [-0.33]
+	>Čakavian: /sr̩̂ʦe/ <sȑce> (7 changes)
 sĭ̂rdĭʦe		Etymon
 STAGE 1: COMMON SLAVIC
 sĭ̂rdĭʦe > sʲĭ̂rdʲĭʦʲe	Palatalization before front vowels
@@ -937,13 +960,15 @@ sr̂ʦe > sr̩̂ʦe	Syllabification of /r, l/
 sr̩̂ʦe		Final form
 
 <Proto-Slavic "GLORY": /slaˀva/ <slàva>
-	>Čakavian: */slǎʋa/ - /slâʋa/ <slȁva> [-0.17]
+	>Čakavian: /slâʋa/ <slȁva> (3 changes)
 slaˀva		Etymon
 STAGE 1: COMMON SLAVIC
 slaˀva > slǎva	Glottalization in old acute syllables becomes rising pitch
 STAGE 2: SOUTHWEST SLAVIC
 slǎva > slǎʋa	/v/ > /ʋ/
-slǎʋa		Final form
+STAGE 3: ČAKAVIAN
+slǎʋa > slâʋa	(Neo)acute rising tones become falling in polysyllabic words
+slâʋa		Final form
 
 <Proto-Slavic "SNOW": /snɛ̂ːɡŭ/ <sně̑gъ>
 	>Čakavian: /snîːɡ̊/ <snȋg> (5 changes)
@@ -955,12 +980,12 @@ snʲɛ̂ːɡŭ > snʲɛ̂ːɡ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 snʲɛ̂ːɡ > snɛ̂ːɡ	Loss of palatalization
 STAGE 4: ČAKAVIAN
-snɛ̂ːɡ > snîːɡ	/ɛ/ > /i/
+snɛ̂ːɡ > snîːɡ	Ikavian: /ɛ/ > /i/
 snîːɡ > snîːɡ̊	Final obstruent devoicing
 snîːɡ̊		Final form
 
 <Proto-Slavic "SALT": /sôlĭ/ <sȍlь>
-	>Čakavian: */sôːl/ - /sôː/ <sȏ> [-0.2]
+	>Čakavian: /sôː/ <sȏ> (5 changes)
 sôlĭ		Etymon
 STAGE 1: COMMON SLAVIC
 sôlĭ > sôlʲĭ	Palatalization before front vowels
@@ -969,7 +994,9 @@ sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 sôlʲ > sôːlʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
 sôːlʲ > sôːl	Loss of palatalization
-sôːl		Final form
+STAGE 4: ČAKAVIAN
+sôːl > sôː	/l/ lost in syllable coda following /o, u/
+sôː		Final form
 
 <Proto-Slavic "OLD": /staˀrŭ/ <sta̋rъ>
 	>Čakavian: */stǎr/ - /stǎːr/ <stãr> [-0.17]
@@ -981,11 +1008,13 @@ stǎrŭ > stǎr	Loss of weak yers /ĭ, ŭ/ > ∅
 stǎr		Final form
 
 <Proto-Slavic "TABLE": /stǒlŭ/ <stòlъ>
-	>Čakavian: */stǒl/ - /stǒː/ <stõ> [-0.2]
+	>Čakavian: /stǒː/ <stõ> (2 changes)
 stǒlŭ		Etymon
 STAGE 1: SOUTH SLAVIC
 stǒlŭ > stǒl	Loss of weak yers /ĭ, ŭ/ > ∅
-stǒl		Final form
+STAGE 2: ČAKAVIAN
+stǒl > stǒː	/l/ lost in syllable coda following /o, u/
+stǒː		Final form
 
 <Proto-Slavic "DRY": /sûːxŭ/ <sȗxъ>
 	>Čakavian: /sûːx/ <sȗh> (1 changes)
@@ -1006,7 +1035,7 @@ zdrǎːv > zdrǎːʋ	/v/ > /ʋ/
 zdrǎːʋ		Final form
 
 <Proto-Slavic "DEATH": /sŭmĭrtĭ/ <sъmьrtь>
-	>Čakavian: */smart/ - /smr̩̂t/ <smȑt> [-0.5]
+	>Čakavian: /smr̩̂t/ <smȑt> (7 changes)
 sŭmĭrtĭ		Etymon
 STAGE 1: COMMON SLAVIC
 sŭmĭrtĭ > sŭmʲĭrtʲĭ	Palatalization before front vowels
@@ -1016,8 +1045,10 @@ STAGE 3: SOUTHWEST SLAVIC
 smʲĭrtʲ > smʲərtʲ	Strong yers /ĭ, ŭ/ > /ə/
 smʲərtʲ > smərt	Loss of palatalization
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
-smərt > smart	Strong yer reflex /ə/ > /a/
-smart		Final form
+smərt > smrt	Strong yer reflex /ə/ deleted before /r/
+smrt > smr̩t	Syllabification of /r, l/
+smr̩t > smr̩̂t	Falling tones added to unaccented monosyllabic words
+smr̩̂t		Final form
 
 <Proto-Slavic "SUN": /sŭ̂lnĭʦe/ <sъ̏lnьce>
 	>Čakavian: /sûːnʦe/ <sȗnce> (7 changes)
@@ -1120,7 +1151,7 @@ tʲěpliː > tʲěplʲiː	Palatalization before front vowels
 STAGE 3: SOUTHWEST SLAVIC
 tʲěplʲiː > těpliː	Loss of palatalization
 STAGE 4: ČAKAVIAN
-těpliː > têpliː	Neoacute rising tones become falling in polysyllabic words
+těpliː > têpliː	(Neo)acute rising tones become falling in polysyllabic words
 têpliː > têpli	Post-accentual length is lost
 têpli		Final form
 
@@ -1130,17 +1161,19 @@ traːvǎ		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 traːvǎ > traːʋǎ	/v/ > /ʋ/
 STAGE 2: ČAKAVIAN
-traːʋǎ > traːʋâ	Neoacute rising tones become falling in polysyllabic words
+traːʋǎ > traːʋâ	(Neo)acute rising tones become falling in polysyllabic words
 traːʋâ		Final form
 
 <Proto-Slavic "THREE": /tri/ <tri>
-	>Čakavian: */tri/ - /trîː/ <trȋ> [-0.4]
+	>Čakavian: */trî/ - /trîː/ <trȋ> [-0.2]
 tri		Etymon
 STAGE 1: COMMON SLAVIC
 tri > trʲi	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 trʲi > tri	Loss of palatalization
-tri		Final form
+STAGE 3: ŠTOKAVIAN-ČAKAVIAN
+tri > trî	Falling tones added to unaccented monosyllabic words
+trî		Final form
 
 <Proto-Slavic "HARD": /tvĭ̂rdŭ/ <tvь̑rdъ>
 	>Čakavian: /tʋr̩̂d̥/ <tvȑd> (9 changes)
@@ -1165,7 +1198,7 @@ tʋr̩̂d̥		Final form
 	>Čakavian: */uːstâ/ - /ǔːsta/ <ũsta> [-0.33]
 uːstǎ		Etymon
 STAGE 1: ČAKAVIAN
-uːstǎ > uːstâ	Neoacute rising tones become falling in polysyllabic words
+uːstǎ > uːstâ	(Neo)acute rising tones become falling in polysyllabic words
 uːstâ		Final form
 
 <Proto-Slavic "EAR": /ûːxo/ <ȗxo>
@@ -1184,7 +1217,7 @@ STAGE 3: SOUTHWEST SLAVIC
 vʲelʲǐk > velǐk	Loss of palatalization
 velǐk > ʋelǐk	/v/ > /ʋ/
 STAGE 4: ČAKAVIAN
-ʋelǐk > ʋelîk	Neoacute rising tones become falling in polysyllabic words
+ʋelǐk > ʋelîk	(Neo)acute rising tones become falling in polysyllabic words
 ʋelîk		Final form
 
 <Proto-Slavic "DRAG": /velkti/ <velkti>
@@ -1224,7 +1257,7 @@ vẽːzǎti > ʋẽːzǎti	/v/ > /ʋ/
 STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 ʋẽːzǎti > ʋeːzǎti	Denasalization: /ẽ/ > /eː/
 STAGE 4: ČAKAVIAN
-ʋeːzǎti > ʋeːzâti	Neoacute rising tones become falling in polysyllabic words
+ʋeːzǎti > ʋeːzâti	(Neo)acute rising tones become falling in polysyllabic words
 ʋeːzâti		Final form
 
 <Proto-Slavic "WOLF": /vĭ̂lkŭ/ <vь̑lkъ>
@@ -1253,9 +1286,9 @@ STAGE 2: SOUTHWEST SLAVIC
 vʲǐdʲɛːtʲi > vǐdɛːti	Loss of palatalization
 vǐdɛːti > ʋǐdɛːti	/v/ > /ʋ/
 STAGE 3: ČAKAVIAN
-ʋǐdɛːti > ʋîdɛːti	Neoacute rising tones become falling in polysyllabic words
+ʋǐdɛːti > ʋîdɛːti	(Neo)acute rising tones become falling in polysyllabic words
 ʋîdɛːti > ʋîdɛti	Post-accentual length is lost
-ʋîdɛti > ʋîditi	/ɛ/ > /i/
+ʋîdɛti > ʋîditi	Ikavian: /ɛ/ > /i/
 ʋîditi		Final form
 
 <Proto-Slavic "WATER": /vodǎ/ <vodà>
@@ -1264,7 +1297,7 @@ vodǎ		Etymon
 STAGE 1: SOUTHWEST SLAVIC
 vodǎ > ʋodǎ	/v/ > /ʋ/
 STAGE 2: ČAKAVIAN
-ʋodǎ > ʋodâ	Neoacute rising tones become falling in polysyllabic words
+ʋodǎ > ʋodâ	(Neo)acute rising tones become falling in polysyllabic words
 ʋodâ		Final form
 
 <Proto-Slavic "WAX": /vôskŭ/ <vȍskъ>
@@ -1287,7 +1320,7 @@ v > ʋ	/v/ > /ʋ/
 ʋ		Final form
 
 <Proto-Slavic "WIND": /vɛːˀtrŭ/ <vě̀trъ>
-	>Čakavian: */ʋǐːtar/ - /ʋîtar/ <vȉtar> [-0.29]
+	>Čakavian: */ʋîːtar/ - /ʋîtar/ <vȉtar> [-0.14]
 vɛːˀtrŭ		Etymon
 STAGE 1: COMMON SLAVIC
 vɛːˀtrŭ > vɛ̌ːtrŭ	Glottalization in old acute syllables becomes rising pitch
@@ -1300,8 +1333,9 @@ vɛ̌ːtr > ʋɛ̌ːtr	/v/ > /ʋ/
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 ʋɛ̌ːtr > ʋɛ̌ːtar	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 5: ČAKAVIAN
-ʋɛ̌ːtar > ʋǐːtar	/ɛ/ > /i/
-ʋǐːtar		Final form
+ʋɛ̌ːtar > ʋɛ̂ːtar	(Neo)acute rising tones become falling in polysyllabic words
+ʋɛ̂ːtar > ʋîːtar	Ikavian: /ɛ/ > /i/
+ʋîːtar		Final form
 
 <Proto-Slavic "BREAD": /xlɛ̌ːbŭ/ <xlě̀bъ>
 	>Čakavian: */xlǐːb̥/ - /xlîb̥/ <hlȉb> [-0.29]
@@ -1313,7 +1347,7 @@ xlʲɛ̌ːbŭ > xlʲɛ̌ːb	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 xlʲɛ̌ːb > xlɛ̌ːb	Loss of palatalization
 STAGE 4: ČAKAVIAN
-xlɛ̌ːb > xlǐːb	/ɛ/ > /i/
+xlɛ̌ːb > xlǐːb	Ikavian: /ɛ/ > /i/
 xlǐːb > xlǐːb̥	Final obstruent devoicing
 xlǐːb̥		Final form
 
@@ -1342,7 +1376,7 @@ zʲelʲěnŭ > zʲelʲěn	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 zʲelʲěn > zelěn	Loss of palatalization
 STAGE 4: ČAKAVIAN
-zelěn > zelên	Neoacute rising tones become falling in polysyllabic words
+zelěn > zelên	(Neo)acute rising tones become falling in polysyllabic words
 zelên		Final form
 
 <Proto-Slavic "EARTH": /zemʎǎ/ <zemľà>
@@ -1353,19 +1387,21 @@ zemʎǎ > zʲemʎǎ	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 zʲemʎǎ > zemʎǎ	Loss of palatalization
 STAGE 3: ČAKAVIAN
-zemʎǎ > zemʎâ	Neoacute rising tones become falling in polysyllabic words
+zemʎǎ > zemʎâ	(Neo)acute rising tones become falling in polysyllabic words
 zemʎâ > zemlâ	/ʎ/ depalatalizes to /l/
 zemlâ		Final form
 
 <Proto-Slavic "WINTER": /zimaˀ/ <zimà>
-	>Čakavian: */zimǎ/ - /ziːmâ/ <zīmȁ> [-0.33]
+	>Čakavian: */zimâ/ - /ziːmâ/ <zīmȁ> [-0.17]
 zimaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 zimaˀ > zimǎ	Glottalization in old acute syllables becomes rising pitch
 zimǎ > zʲimǎ	Palatalization before front vowels
 STAGE 2: SOUTHWEST SLAVIC
 zʲimǎ > zimǎ	Loss of palatalization
-zimǎ		Final form
+STAGE 3: ČAKAVIAN
+zimǎ > zimâ	(Neo)acute rising tones become falling in polysyllabic words
+zimâ		Final form
 
 <Proto-Slavic "TOOTH": /zõ̂ːbŭ/ <zǫ̑bъ>
 	>Čakavian: /zûːb̥/ <zȗb> (3 changes)
@@ -1390,11 +1426,11 @@ STAGE 3: SOUTHWEST SLAVIC
 zʲvʲɛ̂ːrʲ > zvɛ̂ːr	Loss of palatalization
 zvɛ̂ːr > zʋɛ̂ːr	/v/ > /ʋ/
 STAGE 4: ČAKAVIAN
-zʋɛ̂ːr > zʋîːr	/ɛ/ > /i/
+zʋɛ̂ːr > zʋîːr	Ikavian: /ɛ/ > /i/
 zʋîːr		Final form
 
 <Proto-Slavic "SMOOTH": /ɡlaˀdŭkŭ/ <glàdъkъ>
-	>Čakavian: */ɡlǎdak/ - /ɡlâdak/ <glȁdak> [-0.14]
+	>Čakavian: /ɡlâdak/ <glȁdak> (5 changes)
 ɡlaˀdŭkŭ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡlaˀdŭkŭ > ɡlǎdŭkŭ	Glottalization in old acute syllables becomes rising pitch
@@ -1404,7 +1440,9 @@ STAGE 3: SOUTHWEST SLAVIC
 ɡlǎdŭk > ɡlǎdək	Strong yers /ĭ, ŭ/ > /ə/
 STAGE 4: ŠTOKAVIAN-ČAKAVIAN
 ɡlǎdək > ɡlǎdak	Strong yer reflex /ə/ > /a/
-ɡlǎdak		Final form
+STAGE 5: ČAKAVIAN
+ɡlǎdak > ɡlâdak	(Neo)acute rising tones become falling in polysyllabic words
+ɡlâdak		Final form
 
 <Proto-Slavic "STUPID": /ɡlûːpŭ/ <glũpъ>
 	>Čakavian: /ɡlûːp/ <glȗp> (1 changes)
@@ -1430,7 +1468,7 @@ STAGE 2: SOUTHWEST SLAVIC
 ɡodina		Final form
 
 <Proto-Slavic "HEAD": /ɡolvaˀ/ <golvà>
-	>Čakavian: */ɡlaːʋǎ/ - /ɡlaːʋâ/ <glāvȁ> [-0.14]
+	>Čakavian: /ɡlaːʋâ/ <glāvȁ> (4 changes)
 ɡolvaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡolvaˀ > ɡolvǎ	Glottalization in old acute syllables becomes rising pitch
@@ -1438,13 +1476,15 @@ STAGE 2: SOUTH SLAVIC
 ɡolvǎ > ɡlaːvǎ	Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
 STAGE 3: SOUTHWEST SLAVIC
 ɡlaːvǎ > ɡlaːʋǎ	/v/ > /ʋ/
-ɡlaːʋǎ		Final form
+STAGE 4: ČAKAVIAN
+ɡlaːʋǎ > ɡlaːʋâ	(Neo)acute rising tones become falling in polysyllabic words
+ɡlaːʋâ		Final form
 
 <Proto-Slavic "MOUNTAIN": /ɡorǎ/ <gorà>
 	>Čakavian: /ɡorâ/ <gorȁ> (1 changes)
 ɡorǎ		Etymon
 STAGE 1: ČAKAVIAN
-ɡorǎ > ɡorâ	Neoacute rising tones become falling in polysyllabic words
+ɡorǎ > ɡorâ	(Neo)acute rising tones become falling in polysyllabic words
 ɡorâ		Final form
 
 <Proto-Slavic "DOVE": /ɡôlõːbĭ/ <gȍlǭbь>
@@ -1494,8 +1534,8 @@ STAGE 3: SOUTHWEST SLAVIC
 ʣvɛːzdǎ > zvɛːzdǎ	/ʣ/ > /z/
 zvɛːzdǎ > zʋɛːzdǎ	/v/ > /ʋ/
 STAGE 4: ČAKAVIAN
-zʋɛːzdǎ > zʋɛːzdâ	Neoacute rising tones become falling in polysyllabic words
-zʋɛːzdâ > zʋiːzdâ	/ɛ/ > /i/
+zʋɛːzdǎ > zʋɛːzdâ	(Neo)acute rising tones become falling in polysyllabic words
+zʋɛːzdâ > zʋiːzdâ	Ikavian: /ɛ/ > /i/
 zʋiːzdâ		Final form
 
 <Proto-Slavic "SIX": /ʃêːstĭ/ <šȇstь>
@@ -1532,15 +1572,15 @@ STAGE 2: SOUTHWEST SLAVIC
 STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 ʒelɛ̌ːzo > ʒelɛ̌zo	Neoacute accent shortened in polysyllabic words
 STAGE 4: ČAKAVIAN
-ʒelɛ̌zo > ʒelɛ̂zo	Neoacute rising tones become falling in polysyllabic words
-ʒelɛ̂zo > ʒelîzo	/ɛ/ > /i/
+ʒelɛ̌zo > ʒelɛ̂zo	(Neo)acute rising tones become falling in polysyllabic words
+ʒelɛ̂zo > ʒelîzo	Ikavian: /ɛ/ > /i/
 ʒelîzo		Final form
 
 <Proto-Slavic "WOMAN": /ʒenǎ/ <ženà>
 	>Čakavian: /ʒenâ/ <ženȁ> (1 changes)
 ʒenǎ		Etymon
 STAGE 1: ČAKAVIAN
-ʒenǎ > ʒenâ	Neoacute rising tones become falling in polysyllabic words
+ʒenǎ > ʒenâ	(Neo)acute rising tones become falling in polysyllabic words
 ʒenâ		Final form
 
 <Proto-Slavic "LIVE": /ʒivɛːti/ <živěti>
@@ -1552,7 +1592,7 @@ STAGE 2: SOUTHWEST SLAVIC
 ʒivʲɛːtʲi > ʒivɛːti	Loss of palatalization
 ʒivɛːti > ʒiʋɛːti	/v/ > /ʋ/
 STAGE 3: ČAKAVIAN
-ʒiʋɛːti > ʒiʋiːti	/ɛ/ > /i/
+ʒiʋɛːti > ʒiʋiːti	Ikavian: /ɛ/ > /i/
 ʒiʋiːti		Final form
 
 <Proto-Slavic "ALIVE": /ʒîːvŭ/ <žȋvъ>
@@ -1578,7 +1618,7 @@ STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 ʒûːt		Final form
 
 <Proto-Slavic "PRICE": /ʦɛːnaˀ/ <cěnà>
-	>Čakavian: */ʦiːnǎ/ - /ʦiːnâ/ <cīnȁ> [-0.17]
+	>Čakavian: /ʦiːnâ/ <cīnȁ> (5 changes)
 ʦɛːnaˀ		Etymon
 STAGE 1: COMMON SLAVIC
 ʦɛːnaˀ > ʦɛːnǎ	Glottalization in old acute syllables becomes rising pitch
@@ -1586,8 +1626,9 @@ STAGE 1: COMMON SLAVIC
 STAGE 2: SOUTHWEST SLAVIC
 ʦʲɛːnǎ > ʦɛːnǎ	Loss of palatalization
 STAGE 3: ČAKAVIAN
-ʦɛːnǎ > ʦiːnǎ	/ɛ/ > /i/
-ʦiːnǎ		Final form
+ʦɛːnǎ > ʦɛːnâ	(Neo)acute rising tones become falling in polysyllabic words
+ʦɛːnâ > ʦiːnâ	Ikavian: /ɛ/ > /i/
+ʦiːnâ		Final form
 
 <Proto-Slavic "WHOLE": /ʦɛ̂ːlŭ/ <cě̑lъ>
 	>Čakavian: /ʦîːl/ <cȋl> (4 changes)
@@ -1599,7 +1640,7 @@ STAGE 2: SOUTH SLAVIC
 STAGE 3: SOUTHWEST SLAVIC
 ʦʲɛ̂ːl > ʦɛ̂ːl	Loss of palatalization
 STAGE 4: ČAKAVIAN
-ʦɛ̂ːl > ʦîːl	/ɛ/ > /i/
+ʦɛ̂ːl > ʦîːl	Ikavian: /ɛ/ > /i/
 ʦîːl		Final form
 
 <Proto-Slavic "PERSON": /ʧelovɛːkŭ/ <čelověkъ>
@@ -1614,7 +1655,7 @@ STAGE 3: SOUTHWEST SLAVIC
 ʧʲlovʲɛːk > ʧlovɛːk	Loss of palatalization
 ʧlovɛːk > ʧloʋɛːk	/v/ > /ʋ/
 STAGE 4: ČAKAVIAN
-ʧloʋɛːk > ʧloʋiːk	/ɛ/ > /i/
+ʧloʋɛːk > ʧloʋiːk	Ikavian: /ɛ/ > /i/
 ʧloʋiːk		Final form
 
 <Proto-Slavic "FOUR": /ʧetɨ̌re/ <četỳre>
@@ -1629,11 +1670,11 @@ STAGE 3: SOUTHWEST SLAVIC
 ʧʲetʲǐrʲe > ʧʲetʲǐrʲi	Final /e/ raises to /i/ if preceding syllable also has /i/
 ʧʲetʲǐrʲi > ʧetǐri	Loss of palatalization
 STAGE 4: ČAKAVIAN
-ʧetǐri > ʧetîri	Neoacute rising tones become falling in polysyllabic words
+ʧetǐri > ʧetîri	(Neo)acute rising tones become falling in polysyllabic words
 ʧetîri		Final form
 
 <Proto-Slavic "WHAT": /ʧĭto/ <čьto>
-	>Čakavian: */ʧto/ - /ʧâ/ <čȁ> [-0.67]
+	>Čakavian: */ʧô/ - /ʧâ/ <čȁ> [-0.33]
 ʧĭto		Etymon
 STAGE 1: COMMON SLAVIC
 ʧĭto > ʧʲĭto	Palatalization before front vowels
@@ -1641,7 +1682,11 @@ STAGE 2: SOUTH SLAVIC
 ʧʲĭto > ʧʲto	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHWEST SLAVIC
 ʧʲto > ʧto	Loss of palatalization
-ʧto		Final form
+STAGE 4: ŠTOKAVIAN-ČAKAVIAN
+ʧto > ʧtô	Falling tones added to unaccented monosyllabic words
+STAGE 5: ČAKAVIAN
+ʧtô > ʧô	Cluster reduction
+ʧô		Final form
 
 <Proto-Slavic "BLACK": /ʧĭ̌rnŭ/ <čь̀rnъ>
 	>Čakavian: */ʧř̩n/ - /ʧr̩̂n/ <čȑn> [-0.4]

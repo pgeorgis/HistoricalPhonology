@@ -1,13 +1,13 @@
 Proto-Slavic > Russian: 75.8% [122/161]
 Average 6.0 innovations
-Average similarity of predicted forms to etyma: 91.35%
+Average similarity of predicted forms to etyma: 91.4%
 
 Russian phones: 43 consonants, 16 vowels
 Consonants: b, bʲ, b̥, b̥ʲ, d, dʲ, d̥, d̥ʲ, f, fʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, v, vʲ, x, xʲ, z, zʲ, z̥, ɕː, ɡ, ɡʲ, ɡ̊, ɫ, ʂ, ʐ, ʐ̊, ʦ, ʨ
 Vowels: e, ɐ, ə, ɨ, ɪ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
 
 <Proto-Slavic "APPLE": /aˀblŭko/ <àblъko>
-	>Russian: */jˈabˈoɫkə/ - /jˈabɫəkə/ <яблоко> [-0.33]
+	>Russian: */jabˈoɫkə/ - /jˈabɫəkə/ <яблоко> [-0.5]
 aˀblŭko		Etymon
 STAGE 1: COMMON SLAVIC
 aˀblŭko > ǎblŭko	Glottalization in old acute syllables becomes rising pitch
@@ -15,11 +15,12 @@ ǎblŭko > jǎblŭko	Addition of /j/ before word-initial front vowels
 STAGE 2: EAST SLAVIC
 jǎblŭko > jˈablŭko	Pitch accent becomes stress accent
 jˈablŭko > jˈablko	Loss of weak yers /ĭ, ŭ/ > ∅
-jˈablko > jˈabˈolko	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-jˈabˈolko > jˈabˈoɫko	Non-palatalized /l/ > /ɫ/
+jˈablko > jabolko	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+jabolko > jabˈolko	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+jabˈolko > jabˈoɫko	Non-palatalized /l/ > /ɫ/
 STAGE 3: RUSSIAN
-jˈabˈoɫko > jˈabˈoɫkə	Unstressed vowel reduction
-jˈabˈoɫkə		Final form
+jabˈoɫko > jabˈoɫkə	Unstressed vowel reduction
+jabˈoɫkə		Final form
 
 <Proto-Slavic "BERRY": /aˀɡoda/ <a̋goda>
 	>Russian: /jˈaɡədə/ <ягода> (4 changes)
@@ -97,13 +98,16 @@ bˈoɡ > bˈoɡ̊	Final obstruent devoicing
 bˈoɡ̊		Final form
 
 <Proto-Slavic "BEAVER": /bǒbrŭ/ <bòbrъ>
-	>Russian: */bˈobˈor/ - /bˈobr/ <бобр> [-0.29]
+	>Russian: */bˈobər/ - /bˈobr/ <бобр> [-0.17]
 bǒbrŭ		Etymon
 STAGE 1: EAST SLAVIC
 bǒbrŭ > bˈobrŭ	Pitch accent becomes stress accent
 bˈobrŭ > bˈobr	Loss of weak yers /ĭ, ŭ/ > ∅
-bˈobr > bˈobˈor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-bˈobˈor		Final form
+bˈobr > bobor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+bobor > bˈobor	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+STAGE 2: RUSSIAN
+bˈobor > bˈobər	Unstressed vowel reduction
+bˈobər		Final form
 
 <Proto-Slavic "WHITE": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>Russian: /bʲˈeɫɨj/ <белый> (7 changes)
@@ -868,7 +872,7 @@ rˈostŭ > rˈost	Loss of weak yers /ĭ, ŭ/ > ∅
 rˈost		Final form
 
 <Proto-Slavic "COAL": /õːˀɡlĭ/ <ǫ̀glь>
-	>Russian: */ʊɡˈolʲ/ - /ˈuɡəlʲ/ <уголь> [-0.67]
+	>Russian: /ˈuɡəlʲ/ <уголь> (9 changes)
 õːˀɡlĭ		Etymon
 STAGE 1: COMMON SLAVIC
 õːˀɡlĭ > õ̌ːɡlĭ	Glottalization in old acute syllables becomes rising pitch
@@ -877,11 +881,12 @@ STAGE 2: EAST SLAVIC
 õ̌ːɡlʲĭ > ˈõːɡlʲĭ	Pitch accent becomes stress accent
 ˈõːɡlʲĭ > ˈõɡlʲĭ	Loss of vowel length
 ˈõɡlʲĭ > ˈõɡlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ˈõɡlʲ > õɡˈolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-õɡˈolʲ > uɡˈolʲ	Vowel denasalization: /õ/ > /u/
+ˈõɡlʲ > õɡolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+õɡolʲ > ˈõɡolʲ	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+ˈõɡolʲ > ˈuɡolʲ	Vowel denasalization: /õ/ > /u/
 STAGE 3: RUSSIAN
-uɡˈolʲ > ʊɡˈolʲ	Unstressed vowel reduction
-ʊɡˈolʲ		Final form
+ˈuɡolʲ > ˈuɡəlʲ	Unstressed vowel reduction
+ˈuɡəlʲ		Final form
 
 <Proto-Slavic "SNAKE": /õ̌ːʒĭ/ <ǫ̃žь>
 	>Russian: /ˈuʐ̊/ <уж> (6 changes)
@@ -897,7 +902,7 @@ STAGE 2: NORTHEAST SLAVIC
 ˈuʐ̊		Final form
 
 <Proto-Slavic "EIGHT": /ǒsmĭ/ <òsmь>
-	>Russian: */ˈosʲmʲ/ - /vˈosʲɪmʲ/ <восемь> [-0.25]
+	>Russian: */ˈosʲɪmʲ/ - /vˈosʲɪmʲ/ <восемь> [-0.12]
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -905,19 +910,23 @@ STAGE 2: EAST SLAVIC
 ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ˈosʲmʲ		Final form
+ˈosʲmʲ > ˈosʲemʲ	Simplification or resolution of certain word-final clusters
+STAGE 3: RUSSIAN
+ˈosʲemʲ > ˈosʲɪmʲ	Unstressed vowel reduction
+ˈosʲɪmʲ		Final form
 
 <Proto-Slavic "FIRE": /ǒɡɲĭ/ <ògňь>
-	>Russian: /ɐɡˈonʲ/ <огонь> (6 changes)
+	>Russian: */ˈoɡənʲ/ - /ɐɡˈonʲ/ <огонь> [-0.67]
 ǒɡɲĭ		Etymon
 STAGE 1: EAST SLAVIC
 ǒɡɲĭ > ǒɡnʲĭ	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲĭ > ˈoɡnʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ˈoɡnʲ > oɡˈonʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+ˈoɡnʲ > oɡonʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+oɡonʲ > ˈoɡonʲ	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
 STAGE 2: RUSSIAN
-oɡˈonʲ > ɐɡˈonʲ	Unstressed vowel reduction
-ɐɡˈonʲ		Final form
+ˈoɡonʲ > ˈoɡənʲ	Unstressed vowel reduction
+ˈoɡənʲ		Final form
 
 <Proto-Slavic "ASH": /pêpelŭ/ <pȅpelъ>
 	>Russian: /pʲˈepʲɪɫ/ <пепел> (5 changes)
@@ -1101,7 +1110,7 @@ STAGE 2: EAST SLAVIC
 sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
 sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
 sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
+sʲˈedʲmʲ > sʲˈemʲ	Simplification or resolution of certain word-final clusters
 sʲˈemʲ		Final form
 
 <Proto-Slavic "HEART": /sĭ̂rdĭʦe/ <sь̑rdьce>
@@ -1550,7 +1559,7 @@ vzʲˈætʲi > vzʲˈætʲ	Loss of final /i/ on verbal infinitives
 vzʲˈætʲ		Final form
 
 <Proto-Slavic "WIND": /vɛːˀtrŭ/ <vě̀trъ>
-	>Russian: */vʲˈetˈor/ - /vʲˈetʲɪr/ <ветер> [-0.25]
+	>Russian: */vʲˈetər/ - /vʲˈetʲɪr/ <ветер> [-0.25]
 vɛːˀtrŭ		Etymon
 STAGE 1: COMMON SLAVIC
 vɛːˀtrŭ > vɛ̌ːtrŭ	Glottalization in old acute syllables becomes rising pitch
@@ -1559,10 +1568,12 @@ STAGE 2: EAST SLAVIC
 vʲɛ̌ːtrŭ > vʲˈɛːtrŭ	Pitch accent becomes stress accent
 vʲˈɛːtrŭ > vʲˈɛtrŭ	Loss of vowel length
 vʲˈɛtrŭ > vʲˈɛtr	Loss of weak yers /ĭ, ŭ/ > ∅
-vʲˈɛtr > vʲˈɛtˈor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+vʲˈɛtr > vʲɛtor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+vʲɛtor > vʲˈɛtor	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
 STAGE 3: RUSSIAN
-vʲˈɛtˈor > vʲˈetˈor	/ɛ/ (reflex of CS <ě>) > /e/
-vʲˈetˈor		Final form
+vʲˈɛtor > vʲˈetor	/ɛ/ (reflex of CS <ě>) > /e/
+vʲˈetor > vʲˈetər	Unstressed vowel reduction
+vʲˈetər		Final form
 
 <Proto-Slavic "OTTER": /vɨˀdra/ <vỳdra>
 	>Russian: /vˈɨdrə/ <выдра> (3 changes)

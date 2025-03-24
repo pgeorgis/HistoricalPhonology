@@ -1,13 +1,13 @@
-Proto-Slavic > Belarusian: 70.4% [112/159]
+Proto-Slavic > Belarusian: 71.1% [113/159]
 Average 6.4 innovations
-Average similarity of predicted forms to etyma: 89.23%
+Average similarity of predicted forms to etyma: 89.19%
 
 Belarusian phones: 40 consonants, 18 vowels
 Consonants: b, bʲ, b̥, d, d̥, d̥ʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, v, vʲ, w, x, xʲ, z, zʲ, z̥, ɣ, ɣʲ, ɫ, ʂ, ʃ, ʐ, ʐ̊, ʣʲ, ʤ̥, ʦ, ʦʲ, ʧ
 Vowels: a, e, i, u, æ, ɨ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
 
 <Proto-Slavic "APPLE": /aˀblŭko/ <àblъko>
-	>Belarusian: */jˈæbˈowka/ - /jˈabɫɨk/ <яблык> [-0.56]
+	>Belarusian: */jæbˈowka/ - /jˈabɫɨk/ <яблык> [-0.75]
 aˀblŭko		Etymon
 STAGE 1: COMMON SLAVIC
 aˀblŭko > ǎblŭko	Glottalization in old acute syllables becomes rising pitch
@@ -15,14 +15,15 @@ ǎblŭko > jǎblŭko	Addition of /j/ before word-initial front vowels
 STAGE 2: EAST SLAVIC
 jǎblŭko > jˈablŭko	Pitch accent becomes stress accent
 jˈablŭko > jˈablko	Loss of weak yers /ĭ, ŭ/ > ∅
-jˈablko > jˈabˈolko	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-jˈabˈolko > jˈabˈoɫko	Non-palatalized /l/ > /ɫ/
+jˈablko > jabolko	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+jabolko > jabˈolko	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+jabˈolko > jabˈoɫko	Non-palatalized /l/ > /ɫ/
 STAGE 3: RUTHENIAN
-jˈabˈoɫko > jˈabˈowko	/ɫ/ > /w/ in syllable coda
+jabˈoɫko > jabˈowko	/ɫ/ > /w/ in syllable coda
 STAGE 4: BELARUSIAN
-jˈabˈowko > jˈabˈowka	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
-jˈabˈowka > jˈæbˈowka	/a/ > /æ/ after palatal consonants
-jˈæbˈowka		Final form
+jabˈowko > jabˈowka	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+jabˈowka > jæbˈowka	/a/ > /æ/ after palatal consonants
+jæbˈowka		Final form
 
 <Proto-Slavic "BERRY": /aˀɡoda/ <a̋goda>
 	>Belarusian: /jˈæɣada/ <ягада> (6 changes)
@@ -109,13 +110,16 @@ bˈoɣ > bˈox	Final obstruent devoicing
 bˈox		Final form
 
 <Proto-Slavic "BEAVER": /bǒbrŭ/ <bòbrъ>
-	>Belarusian: */bˈobˈor/ - /babʲˈɵr/ <бабёр> [-0.57]
+	>Belarusian: */bˈobar/ - /babʲˈɵr/ <бабёр> [-0.71]
 bǒbrŭ		Etymon
 STAGE 1: EAST SLAVIC
 bǒbrŭ > bˈobrŭ	Pitch accent becomes stress accent
 bˈobrŭ > bˈobr	Loss of weak yers /ĭ, ŭ/ > ∅
-bˈobr > bˈobˈor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-bˈobˈor		Final form
+bˈobr > bobor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+bobor > bˈobor	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+STAGE 2: BELARUSIAN
+bˈobor > bˈobar	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+bˈobar		Final form
 
 <Proto-Slavic "WHITE": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>Belarusian: /bʲˈeɫɨ/ <белы> (8 changes)
@@ -936,7 +940,7 @@ rˈostŭ > rˈost	Loss of weak yers /ĭ, ŭ/ > ∅
 rˈost		Final form
 
 <Proto-Slavic "COAL": /õːˀɡlĭ/ <ǫ̀glь>
-	>Belarusian: */uɣˈolʲ/ - /vˈuɣalʲ/ <вугаль> [-0.57]
+	>Belarusian: /vˈuɣalʲ/ <вугаль> (11 changes)
 õːˀɡlĭ		Etymon
 STAGE 1: COMMON SLAVIC
 õːˀɡlĭ > õ̌ːɡlĭ	Glottalization in old acute syllables becomes rising pitch
@@ -945,11 +949,15 @@ STAGE 2: EAST SLAVIC
 õ̌ːɡlʲĭ > ˈõːɡlʲĭ	Pitch accent becomes stress accent
 ˈõːɡlʲĭ > ˈõɡlʲĭ	Loss of vowel length
 ˈõɡlʲĭ > ˈõɡlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ˈõɡlʲ > õɡˈolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
-õɡˈolʲ > uɡˈolʲ	Vowel denasalization: /õ/ > /u/
+ˈõɡlʲ > õɡolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+õɡolʲ > ˈõɡolʲ	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+ˈõɡolʲ > ˈuɡolʲ	Vowel denasalization: /õ/ > /u/
 STAGE 3: RUTHENIAN
-uɡˈolʲ > uɣˈolʲ	Lenition: /ɡ/ > /ɣ/
-uɣˈolʲ		Final form
+ˈuɡolʲ > ˈuɣolʲ	Lenition: /ɡ/ > /ɣ/
+ˈuɣolʲ > vˈuɣolʲ	/v/ epenthesis word initially before stressed /o, u/
+STAGE 4: BELARUSIAN
+vˈuɣolʲ > vˈuɣalʲ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+vˈuɣalʲ		Final form
 
 <Proto-Slavic "SNAKE": /õ̌ːʒĭ/ <ǫ̃žь>
 	>Belarusian: /vˈuʐ̊/ <вуж> (7 changes)
@@ -967,7 +975,7 @@ vˈuʒ̊ > vˈuʐ̊	/ʃ, ʒ/ harden to /ʂ, ʐ/
 vˈuʐ̊		Final form
 
 <Proto-Slavic "EIGHT": /ǒsmĭ/ <òsmь>
-	>Belarusian: */vˈosm/ - /vˈosʲem/ <восем> [-0.29]
+	>Belarusian: /vˈosʲem/ <восем> (7 changes)
 ǒsmĭ		Etymon
 STAGE 1: COMMON SLAVIC
 ǒsmĭ > ǒsmʲĭ	Palatalization before front vowels
@@ -975,26 +983,28 @@ STAGE 2: EAST SLAVIC
 ǒsmʲĭ > ˈosmʲĭ	Pitch accent becomes stress accent
 ˈosmʲĭ > ˈosʲmʲĭ	Regressive palatalization assimilation
 ˈosʲmʲĭ > ˈosʲmʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ˈosʲmʲ > ˈosʲemʲ	Simplification or resolution of certain word-final clusters
 STAGE 3: RUTHENIAN
-ˈosʲmʲ > vˈosʲmʲ	/v/ epenthesis word initially before stressed /o, u/
+ˈosʲemʲ > vˈosʲemʲ	/v/ epenthesis word initially before stressed /o, u/
 STAGE 4: BELARUSIAN
-vˈosʲmʲ > vˈosʲm	Palatalization lost on labials word finally
-vˈosʲm > vˈosm	Regressive palatalization assimilation
-vˈosm		Final form
+vˈosʲemʲ > vˈosʲem	Palatalization lost on labials word finally
+vˈosʲem		Final form
 
 <Proto-Slavic "FIRE": /ǒɡɲĭ/ <ògňь>
-	>Belarusian: /aɣˈonʲ/ <агонь> (6 changes)
+	>Belarusian: */vˈoɣanʲ/ - /aɣˈonʲ/ <агонь> [-0.57]
 ǒɡɲĭ		Etymon
 STAGE 1: EAST SLAVIC
 ǒɡɲĭ > ǒɡnʲĭ	Proto-Slavic /ɲ, ʎ/ merged with Common Slavic /nʲ, lʲ/
 ǒɡnʲĭ > ˈoɡnʲĭ	Pitch accent becomes stress accent
 ˈoɡnʲĭ > ˈoɡnʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-ˈoɡnʲ > oɡˈonʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+ˈoɡnʲ > oɡonʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+oɡonʲ > ˈoɡonʲ	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
 STAGE 2: RUTHENIAN
-oɡˈonʲ > oɣˈonʲ	Lenition: /ɡ/ > /ɣ/
+ˈoɡonʲ > ˈoɣonʲ	Lenition: /ɡ/ > /ɣ/
+ˈoɣonʲ > vˈoɣonʲ	/v/ epenthesis word initially before stressed /o, u/
 STAGE 3: BELARUSIAN
-oɣˈonʲ > aɣˈonʲ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
-aɣˈonʲ		Final form
+vˈoɣonʲ > vˈoɣanʲ	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+vˈoɣanʲ		Final form
 
 <Proto-Slavic "FIVE": /pẽ̂ːtĭ/ <pę̑tь>
 	>Belarusian: /pʲˈæʦʲ/ <пяць> (6 changes)
@@ -1166,7 +1176,7 @@ STAGE 2: EAST SLAVIC
 sʲědmʲĭ > sʲˈedmʲĭ	Pitch accent becomes stress accent
 sʲˈedmʲĭ > sʲˈedʲmʲĭ	Regressive palatalization assimilation
 sʲˈedʲmʲĭ > sʲˈedʲmʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-sʲˈedʲmʲ > sʲˈemʲ	Simplification of some word-final clusters
+sʲˈedʲmʲ > sʲˈemʲ	Simplification or resolution of certain word-final clusters
 STAGE 3: BELARUSIAN
 sʲˈemʲ > sʲˈem	Palatalization lost on labials word finally
 sʲˈem		Final form
@@ -1656,7 +1666,7 @@ vzʲˈætʲ > vzʲˈæʦʲ	Palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
 vzʲˈæʦʲ		Final form
 
 <Proto-Slavic "WIND": /vɛːˀtrŭ/ <vě̀trъ>
-	>Belarusian: */vʲˈetˈor/ - /vʲˈeʦʲer/ <вецер> [-0.38]
+	>Belarusian: */vʲˈetar/ - /vʲˈeʦʲer/ <вецер> [-0.38]
 vɛːˀtrŭ		Etymon
 STAGE 1: COMMON SLAVIC
 vɛːˀtrŭ > vɛ̌ːtrŭ	Glottalization in old acute syllables becomes rising pitch
@@ -1665,10 +1675,12 @@ STAGE 2: EAST SLAVIC
 vʲɛ̌ːtrŭ > vʲˈɛːtrŭ	Pitch accent becomes stress accent
 vʲˈɛːtrŭ > vʲˈɛtrŭ	Loss of vowel length
 vʲˈɛtrŭ > vʲˈɛtr	Loss of weak yers /ĭ, ŭ/ > ∅
-vʲˈɛtr > vʲˈɛtˈor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+vʲˈɛtr > vʲɛtor	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+vʲɛtor > vʲˈɛtor	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
 STAGE 3: BELARUSIAN
-vʲˈɛtˈor > vʲˈetˈor	/ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere
-vʲˈetˈor		Final form
+vʲˈɛtor > vʲˈetor	/ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere
+vʲˈetor > vʲˈetar	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
+vʲˈetar		Final form
 
 <Proto-Slavic "OTTER": /vɨˀdra/ <vỳdra>
 	>Belarusian: /vˈɨdra/ <выдра> (2 changes)

@@ -30,15 +30,17 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     # Simplification of some word-final clusters
     word.set_rule(
-        patterns=[r'[pbtdkɡ]ʲ?(mʲ?)$'],
-        repls=[r'\1'],
+        patterns=[r'[pbtdkɡ]ʲ?(mʲ?)$', r'([sz]ʲ?)(mʲ?)$'],
+        repls=[r'\1', r'\1e\2'],
         priority=0,
-        description='Simplification of some word-final clusters')
+        description='Simplification or resolution of certain word-final clusters')
 
     # Fleeting vowel epenthesis to resolve illegal sequences
     word.set_rule(
-        patterns=[r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'],
-        repls=[r'\2\3\4ˈo\6'],
+        patterns=[r'(ˈ)(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])',
+                  r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'
+                  ],
+        repls=[r'\2\3\4o\6', r'\2\3\4ˈo\6'],
         immediate=True,
         priority=1,
         description='Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/'

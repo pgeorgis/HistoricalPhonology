@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Czech: 29.0% [27/93]
-Average 11.7 innovations
-Average similarity of predicted forms to etyma: 71.85%
+Proto-Balto-Slavic > Czech: 29.9% [29/97]
+Average 11.6 innovations
+Average similarity of predicted forms to etyma: 71.71%
 
 Czech phones: 33 consonants, 15 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, z̥, ɦ, ɲ, ʃ, ʒ, ʒ̊, ʦ, ʧ, ˈl̩, ˈr̩
@@ -316,6 +316,28 @@ dʲesʲæt > dʲˈesʲæt	Stress fixed on first syllable
 dʲˈesʲæt > dˈesæt	Loss of palatalization elsewhere
 dˈesæt > dˈɛsɛt	/e, æ/ > /ɛ/
 dˈɛsɛt		Final form
+
+<Proto-Balto-Slavic "FRIEND": /drau̯ɡás/ <draugás>
+	>Czech: /drˈux/ <druh> (13 changes)
+drau̯ɡás		Etymon
+STAGE 1: PROTO-SLAVIC
+drau̯ɡás > drau̯ɡós	Short /a/ > /o/
+drau̯ɡós > druːɡós	/au̯/ > /uː/
+druːɡós > druːɡôs	Non-acuted accented syllables acquire falling pitch
+druːɡôs > druːɡûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+druːɡûs > druːɡû	Loss of nominal/adjectival /-s/ suffix
+druːɡû > druːɡŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+druːɡŭ̂ > drûːɡŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: WEST SLAVIC
+drûːɡŭ > drûːɡ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+drûːɡ > drûːɦ	/ɡ/ > /ɦ/
+STAGE 4: CZECH
+drûːɦ > drûːx	Final obstruent devoicing
+drûːx > drûx	Non-final vowels shortened in words with circumflex accent
+drûx > drux	Loss of other pitch accents
+drux > drˈux	Stress fixed on first syllable
+drˈux		Final form
 
 <Proto-Balto-Slavic "DAUGHTER": /duktéː/ <duktḗ>
 	>Czech: */ʦˈɛ/ - /ʦˈɛra/ <dcera> [-0.4]
@@ -784,6 +806,21 @@ STAGE 3: CZECH
 muːxǎ > muːxa	Loss of other pitch accents
 muːxa > mˈuːxa	Stress fixed on first syllable
 mˈuːxa		Final form
+
+<Proto-Balto-Slavic "WE": /mes/ <mes>
+	>Czech: */mɲˈɛs/ - /mˈɪ/ <my> [-0.6]
+mes		Etymon
+STAGE 1: PROTO-SLAVIC
+mes > mês	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+mês > mʲês	Palatalization before front vowels
+STAGE 3: CZECH
+mʲês > mʲes	Loss of other pitch accents
+mʲes > mʲˈes	Stress fixed on first syllable
+mʲˈes > mjˈes	Labial Cʲ > Cj
+mjˈes > mɲˈes	Nasal assimilation: /mj/ > /mɲ/
+mɲˈes > mɲˈɛs	/e, æ/ > /ɛ/
+mɲˈɛs		Final form
 
 <Proto-Balto-Slavic "HONEY": /médu/ <médu>
 	>Czech: */mɲˈɛd̥/ - /mˈɛd̥/ <med> [-0.17]
@@ -1364,6 +1401,21 @@ tr̩jes > tˈr̩jes	Stress fixed on first syllable
 tˈr̩jes > tˈr̩jɛs	/e, æ/ > /ɛ/
 tˈr̩jɛs		Final form
 
+<Proto-Balto-Slavic "THOU": /tuːˀ/ <tūˀ>
+	>Czech: /tˈɪ/ <ty> (7 changes)
+tuːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+tuːˀ > tɨˀ	Long /uː/ unrounded to *y /ɨ/
+tɨˀ > tɨ	Acute lost in unaccented syllables
+tɨ > tɨ̂	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: CZECH-SLOVAK
+tɨ̂ > tî	/ɨ/ > /i/
+STAGE 3: CZECH
+tî > ti	Loss of other pitch accents
+ti > tˈi	Stress fixed on first syllable
+tˈi > tˈɪ	Short /i/ > /ɪ/
+tˈɪ		Final form
+
 <Proto-Balto-Slavic "FIRE": /úŋɡnis/ <úngnis>
 	>Czech: */ŋɦˈɛn/ - /ˈoɦɛɲ/ <oheň> [-0.8]
 úŋɡnis		Etymon
@@ -1540,6 +1592,21 @@ vlna > vl̩na	Syllabification of /r, l/
 STAGE 5: CZECH
 vl̩na > vˈl̩na	Stress fixed on first syllable
 vˈl̩na		Final form
+
+<Proto-Balto-Slavic "YOU": /woːns/ <wōns>
+	>Czech: */vˈaː̃s/ - /vˈɪ/ <vy> [-0.67]
+woːns		Etymon
+STAGE 1: PROTO-SLAVIC
+woːns > wans	Long /oː/ > /a/
+wans > wâns	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+wâns > wã̂ːs	Vowels nasalized before NC syllable coda
+wã̂ːs > vã̂ːs	/w/ > /v/
+STAGE 2: CZECH
+vã̂ːs > vã̂s	Non-final vowels shortened in words with circumflex accent
+vã̂s > vãs	Loss of other pitch accents
+vãs > vˈãs	Stress fixed on first syllable
+vˈãs > vˈaː̃s	Czech vowel length conditioned by syllable structure and morphology
+vˈaː̃s		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
 	>Czech: */zˈus/ - /ɦˈusa/ <husa> [-0.4]

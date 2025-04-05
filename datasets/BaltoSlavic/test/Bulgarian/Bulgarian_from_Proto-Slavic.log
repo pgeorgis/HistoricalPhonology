@@ -1,6 +1,6 @@
-Proto-Slavic > Bulgarian: 69.7% [115/165]
+Proto-Slavic > Bulgarian: 69.2% [117/169]
 Average 6.1 innovations
-Average similarity of predicted forms to etyma: 88.13%
+Average similarity of predicted forms to etyma: 87.97%
 
 Bulgarian phones: 36 consonants, 11 vowels
 Consonants: b, bʲ, b̥, d, dʲ, d̥, f, j, k, l, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, tʲ, v, vʲ, x, z, z̥, ɡ, ɡ̊, ɫ, ʃ, ʒ, ʒ̊, ʦ, ʦʲ, ʧ
@@ -223,6 +223,17 @@ STAGE 3: BULGARIAN
 dˈobɤr > dˈobɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 dˈobɐr > dˈɔbɐr	Mid vowels open: /e, o/ > /ɛ, ɔ/
 dˈɔbɐr		Final form
+
+<Proto-Slavic "FRIEND": /drûːɡŭ/ <drȗgъ>
+	>Bulgarian: /drˈuɡ̊/ <друг> (4 changes)
+drûːɡŭ		Etymon
+STAGE 1: SOUTH SLAVIC
+drûːɡŭ > drûːɡ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: SOUTHEAST SLAVIC
+drûːɡ > drˈuːɡ	Pitch accent becomes stress accent
+drˈuːɡ > drˈuɡ	Loss of vowel length
+drˈuɡ > drˈuɡ̊	Final obstruent devoicing
+drˈuɡ̊		Final form
 
 <Proto-Slavic "TREE": /drŭ̂vo/ <drъ̏vo>
 	>Bulgarian: /dɐrvˈɔ/ <дърво> (6 changes)
@@ -824,6 +835,18 @@ mʲˈɛsʲeʦʲ > mʲˈɛseʦ	Loss of palatalization except before stressed yat 
 mʲˈɛseʦ > mˈɛseʦ	Loss of remaining palatalization except before stressed /a/
 mˈɛseʦ > mˈɛsɛʦ	Mid vowels open: /e, o/ > /ɛ, ɔ/
 mˈɛsɛʦ		Final form
+
+<Proto-Slavic "WE": /mɨ/ <my>
+	>Bulgarian: */mˈi/ - /nˈiɛ/ <ние> [-0.5]
+mɨ		Etymon
+STAGE 1: SOUTH SLAVIC
+mɨ > mi	/ɨ/ > /i/
+mi > mʲi	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+mʲi > mʲˈi	Unaccented words acquire stress on penultimate syllable
+STAGE 3: BULGARIAN
+mʲˈi > mˈi	Loss of palatalization except before stressed yat <ě> or /j/
+mˈi		Final form
 
 <Proto-Slavic "THOUGHT": /mɨ̂ːslĭ/ <my̑slь>
 	>Bulgarian: */mˈisɫ/ - /mˈisɐɫ/ <мисъл> [-0.17]
@@ -1595,6 +1618,18 @@ tʲˈɛlo > tʲˈɛɫo	/l/ darkening
 tʲˈɛɫo > tʲˈaɫo	/ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 tʲˈaɫo		Final form
 
+<Proto-Slavic "THOU": /tɨ/ <ty>
+	>Bulgarian: /tˈi/ <ти> (4 changes)
+tɨ		Etymon
+STAGE 1: SOUTH SLAVIC
+tɨ > ti	/ɨ/ > /i/
+ti > tʲi	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+tʲi > tʲˈi	Unaccented words acquire stress on penultimate syllable
+STAGE 3: BULGARIAN
+tʲˈi > tˈi	Loss of palatalization except before stressed yat <ě> or /j/
+tˈi		Final form
+
 <Proto-Slavic "MOUTH": /uːstǎ/ <ūstà>
 	>Bulgarian: /ustˈa/ <уста> (2 changes)
 uːstǎ		Etymon
@@ -1783,6 +1818,18 @@ STAGE 4: BULGARIAN
 vʲˈɛtɤr > vʲˈatɤr	/ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
 vʲˈatɤr > vʲˈatɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 vʲˈatɐr		Final form
+
+<Proto-Slavic "YOU": /vɨ/ <vy>
+	>Bulgarian: */vˈi/ - /vˈiɛ/ <вие> [-0.25]
+vɨ		Etymon
+STAGE 1: SOUTH SLAVIC
+vɨ > vi	/ɨ/ > /i/
+vi > vʲi	Palatalization before front vowels
+STAGE 2: SOUTHEAST SLAVIC
+vʲi > vʲˈi	Unaccented words acquire stress on penultimate syllable
+STAGE 3: BULGARIAN
+vʲˈi > vˈi	Loss of palatalization except before stressed yat <ě> or /j/
+vˈi		Final form
 
 <Proto-Slavic "OTTER": /vɨˀdra/ <vỳdra>
 	>Bulgarian: /vˈidrɐ/ <видра> (6 changes)

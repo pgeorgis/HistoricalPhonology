@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Lower Sorbian: 29.1% [25/86]
-Average 9.8 innovations
-Average similarity of predicted forms to etyma: 66.85%
+Proto-Balto-Slavic > Lower Sorbian: 30.0% [27/90]
+Average 9.7 innovations
+Average similarity of predicted forms to etyma: 66.99%
 
 Lower Sorbian phones: 34 consonants, 15 vowels
 Consonants: b, b̥, d, d̥, j, k, l, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, v, vʲ, w, x, z, z̥, ɕ, ɡ, ɡʲ, ɡ̊, ɲ, ʂ, ʐ, ʐ̊, ʑ, ʦ, ʨ
@@ -340,6 +340,25 @@ dʲˈesʲɛt > ʥˈeɕɛt	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ,
 STAGE 4: LOWER SORBIAN
 ʥˈeɕɛt > ʑˈeɕɛt	/ʨ, ʥ/ merged with /ɕ, ʑ/
 ʑˈeɕɛt		Final form
+
+<Proto-Balto-Slavic "FRIEND": /drau̯ɡás/ <draugás>
+	>Lower Sorbian: /drˈuɡ̊/ <drug> (11 changes)
+drau̯ɡás		Etymon
+STAGE 1: PROTO-SLAVIC
+drau̯ɡás > drau̯ɡós	Short /a/ > /o/
+drau̯ɡós > druːɡós	/au̯/ > /uː/
+druːɡós > druːɡôs	Non-acuted accented syllables acquire falling pitch
+druːɡôs > druːɡûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+druːɡûs > druːɡû	Loss of nominal/adjectival /-s/ suffix
+druːɡû > druːɡŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+druːɡŭ̂ > drûːɡŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: WEST SLAVIC
+drûːɡŭ > drûːɡ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+drûːɡ > drˈuːɡ	Pitch accent becomes stress accent
+drˈuːɡ > drˈuːɡ̊	Final obstruent devoicing
+drˈuːɡ̊ > drˈuɡ̊	Loss of vowel length distinctions
+drˈuɡ̊		Final form
 
 <Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
 	>Lower Sorbian: /dvˈa/ <dwa> (6 changes)
@@ -721,6 +740,17 @@ muːxǎ > muːxˈa	Pitch accent becomes stress accent
 muːxˈa > mˈuːxa	Stress fixed on first syllable
 mˈuːxa > mˈuxa	Loss of vowel length distinctions
 mˈuxa		Final form
+
+<Proto-Balto-Slavic "WE": /mes/ <mes>
+	>Lower Sorbian: */mʲˈes/ - /mˈɨ/ <my> [-0.6]
+mes		Etymon
+STAGE 1: PROTO-SLAVIC
+mes > mês	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+mês > mʲês	Palatalization before front vowels
+STAGE 3: SORBIAN
+mʲês > mʲˈes	Pitch accent becomes stress accent
+mʲˈes		Final form
 
 <Proto-Balto-Slavic "HONEY": /médu/ <médu>
 	>Lower Sorbian: */mʲˈed̥/ - /mʲɔd̥/ <mjod> [-0.33]
@@ -1177,6 +1207,17 @@ STAGE 4: SORBIAN
 trʲjês > trʲjˈes	Pitch accent becomes stress accent
 trʲjˈes		Final form
 
+<Proto-Balto-Slavic "THOU": /tuːˀ/ <tūˀ>
+	>Lower Sorbian: /tˈɨ/ <ty> (4 changes)
+tuːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+tuːˀ > tɨˀ	Long /uː/ unrounded to *y /ɨ/
+tɨˀ > tɨ	Acute lost in unaccented syllables
+tɨ > tɨ̂	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: SORBIAN
+tɨ̂ > tˈɨ	Pitch accent becomes stress accent
+tˈɨ		Final form
+
 <Proto-Balto-Slavic "FIRE": /úŋɡnis/ <úngnis>
 	>Lower Sorbian: */ˈŭŋɡʲɛɲ/ - /ˈɔɡʲɛɲ/ <wogeń> [-0.38]
 úŋɡnis		Etymon
@@ -1338,6 +1379,19 @@ STAGE 4: SORBIAN
 vlna > vlnˈa	Stress fixed on first syllable
 vlnˈa > vwnˈa	Non-palatalized /l/ > /ɫ/ > /w/
 vwnˈa		Final form
+
+<Proto-Balto-Slavic "YOU": /woːns/ <wōns>
+	>Lower Sorbian: */vˈãs/ - /vˈɨ/ <wy> [-0.6]
+woːns		Etymon
+STAGE 1: PROTO-SLAVIC
+woːns > wans	Long /oː/ > /a/
+wans > wâns	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+wâns > wã̂ːs	Vowels nasalized before NC syllable coda
+wã̂ːs > vã̂ːs	/w/ > /v/
+STAGE 2: SORBIAN
+vã̂ːs > vˈãːs	Pitch accent becomes stress accent
+vˈãːs > vˈãs	Loss of vowel length distinctions
+vˈãs		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
 	>Lower Sorbian: */zˈuɕ/ - /ɡˈus/ <gus> [-0.5]

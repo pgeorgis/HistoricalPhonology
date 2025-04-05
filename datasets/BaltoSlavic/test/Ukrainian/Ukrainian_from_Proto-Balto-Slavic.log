@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Ukrainian: 37.6% [35/93]
-Average 11.2 innovations
-Average similarity of predicted forms to etyma: 67.3%
+Proto-Balto-Slavic > Ukrainian: 38.1% [37/97]
+Average 11.1 innovations
+Average similarity of predicted forms to etyma: 67.42%
 
 Ukrainian phones: 35 consonants, 15 vowels
 Consonants: b, d, j, k, lʲ, m, mʲ, n, nʲ, p, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɦʲ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
@@ -338,6 +338,27 @@ STAGE 4: UKRAINIAN
 dʲˈesʲæt > dˈɛsʲæt	Loss of palatalization before /e/
 dˈɛsʲæt > dˈɛsʲɐt	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 dˈɛsʲɐt		Final form
+
+<Proto-Balto-Slavic "FRIEND": /drau̯ɡás/ <draugás>
+	>Ukrainian: /drˈuɦ/ <друг> (12 changes)
+drau̯ɡás		Etymon
+STAGE 1: PROTO-SLAVIC
+drau̯ɡás > drau̯ɡós	Short /a/ > /o/
+drau̯ɡós > druːɡós	/au̯/ > /uː/
+druːɡós > druːɡôs	Non-acuted accented syllables acquire falling pitch
+druːɡôs > druːɡûs	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+druːɡûs > druːɡû	Loss of nominal/adjectival /-s/ suffix
+druːɡû > druːɡŭ̂	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+druːɡŭ̂ > drûːɡŭ	Ivšić's Law: pitch accent shifted one syllable leftward when it falls on a weak yer
+STAGE 2: EAST SLAVIC
+drûːɡŭ > drˈuːɡŭ	Pitch accent becomes stress accent
+drˈuːɡŭ > drˈuɡŭ	Loss of vowel length
+drˈuɡŭ > drˈuɡ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: RUTHENIAN
+drˈuɡ > drˈuɣ	Lenition: /ɡ/ > /ɣ/
+STAGE 4: UKRAINIAN
+drˈuɣ > drˈuɦ	/ɣ/ > /ɦ/
+drˈuɦ		Final form
 
 <Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
 	>Ukrainian: /dʋˈɑ/ <два> (9 changes)
@@ -784,6 +805,19 @@ STAGE 4: UKRAINIAN
 muxˈa > muxˈɑ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 muxˈɑ > mʊxˈɑ	Unstressed /ɪ, u/ > /e, ʊ/
 mʊxˈɑ		Final form
+
+<Proto-Balto-Slavic "WE": /mes/ <mes>
+	>Ukrainian: */mʲˈis/ - /mˈɪ/ <ми> [-0.6]
+mes		Etymon
+STAGE 1: PROTO-SLAVIC
+mes > mês	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+mês > mʲês	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+mʲês > mʲˈes	Pitch accent becomes stress accent
+STAGE 4: UKRAINIAN
+mʲˈes > mʲˈis	/e, o/ > /i/ in closed syllables
+mʲˈis		Final form
 
 <Proto-Balto-Slavic "HONEY": /médu/ <médu>
 	>Ukrainian: */mʲˈid/ - /mˈɛd/ <мед> [-0.4]
@@ -1334,6 +1368,19 @@ tˈorʲjˈes > tˈorʲjˈis	/e, o/ > /i/ in closed syllables
 tˈorʲjˈis > tˈɔrʲjˈis	/o/ > /ɔ/
 tˈɔrʲjˈis		Final form
 
+<Proto-Balto-Slavic "THOU": /tuːˀ/ <tūˀ>
+	>Ukrainian: /tˈɪ/ <ти> (5 changes)
+tuːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+tuːˀ > tɨˀ	Long /uː/ unrounded to *y /ɨ/
+tɨˀ > tɨ	Acute lost in unaccented syllables
+tɨ > tɨ̂	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: EAST SLAVIC
+tɨ̂ > tˈɨ	Pitch accent becomes stress accent
+STAGE 3: UKRAINIAN
+tˈɨ > tˈɪ	/ɨ/ > /ɪ/ [UNCERTAIN]
+tˈɪ		Final form
+
 <Proto-Balto-Slavic "FIRE": /úŋɡnis/ <úngnis>
 	>Ukrainian: */ʋʲˈiŋɦʲinʲ/ - /wɔɦˈɔnʲ/ <вогонь> [-0.7]
 úŋɡnis		Etymon
@@ -1524,6 +1571,22 @@ vʲˈowna > ʋʲˈoʋna	/v, w/ merged as /ʋ~w~ʍ/
 ʋjˈoʋna > ʋjˈɔʋna	/o/ > /ɔ/
 ʋjˈɔʋna > ʋjˈɔʋnɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
 ʋjˈɔʋnɐ		Final form
+
+<Proto-Balto-Slavic "YOU": /woːns/ <wōns>
+	>Ukrainian: */ʋˈɑ̃s/ - /ʋˈɪ/ <ви> [-0.6]
+woːns		Etymon
+STAGE 1: PROTO-SLAVIC
+woːns > wans	Long /oː/ > /a/
+wans > wâns	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+wâns > wã̂ːs	Vowels nasalized before NC syllable coda
+wã̂ːs > vã̂ːs	/w/ > /v/
+STAGE 2: EAST SLAVIC
+vã̂ːs > vˈãːs	Pitch accent becomes stress accent
+vˈãːs > vˈãs	Loss of vowel length
+STAGE 3: UKRAINIAN
+vˈãs > ʋˈãs	/v, w/ merged as /ʋ~w~ʍ/
+ʋˈãs > ʋˈɑ̃s	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋˈɑ̃s		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲanskaːˀ/ <źanskāˀ>
 	>Ukrainian: */zˈuskɐ/ - /ɦˈuskɐ/ <гуска> [-0.17]

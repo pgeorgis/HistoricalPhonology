@@ -734,7 +734,7 @@ def OilArpitan(word, **kwargs):
     word.sub(r'(?<![jʎɲʃʒʧʤʣʦw])ˈ([ae)])(?=[mn][^mn]?.*$)', r'ˈ\1j', exception=[r'j[mn][mn]'], description='/a, e/ > /aj, ej/ before single nasals, unless preceded by palatal or glide')
 
     #/u/ > /uj/ before /nC/
-    word.sub('(?<![jʎɲʃʒʧʤʣʦ])ˈu(?=n[^ˈaeɛəioɔuy])', 'uj', description='/u/ > /uj/ before /nC/')
+    word.sub('(?<![jʎɲʃʒʧʤʣʦ])ˈu(?=n[^ˈaeɛəioɔuy])', 'ˈuj', description='/u/ > /uj/ before /nC/')
 
     #/ɲ, ʎ/ depalatalize to /(j)n, l/ in syllable coda
     word.multisub(
@@ -837,16 +837,22 @@ def Oil2FrancoProvencal(word, **kwargs):
     # /ã/ > /ɑ̃/
     word.sub('ã', 'ɑ̃')
 
-    #/ũ/ > /õ/ > /ɔ̃/
-    word.sub('ũ', 'ɔ̃', description='/ũ/ > /õ/ > /ɔ̃/')
+    # /ũ, uN/ > /õ, oN/ > /ɔ̃, ɔN/
+    word.sub('ˈu(?=[̃mnɲŋ])', 'ˈɔ', description='/ũ, uN/ > /õ, oN/ > /ɔ̃, ɔN/')
+
+    # /õj, ɔ̃j/ > /wɛ̃/
+    word.sub('ˈ[oɔ]̃j', 'wˈɛ̃', description='/õj, ɔ̃j/ > /wɛ̃/')
 
     # /ej, ij/ > /eː/
     word.sub(r'[ei]j', 'eː', description='/ej, ij/ > /eː/')
 
+    # /ẽ, ɛ̃/ merged as /ɛ̃/
+    word.sub('ẽ', 'ɛ̃', description='/ẽ, ɛ̃/ merged as /ɛ̃/')
+
     # Reversal of /e/ and /ɛ/ (similar to Catalan)
     word.multisub(
-        patterns=[r'(.+)ˈe(?!j)',
-                  'ɛ(?![wŋ])',
+        patterns=[r'(.+)ˈe(?![j̃])',
+                  'ɛ(?![wŋ̃])',
                   'ˈə'
                   ],
         repls=[r'\1ˈə', 'e', 'ˈɛ'],
@@ -858,6 +864,9 @@ def Oil2FrancoProvencal(word, **kwargs):
 
     # Stressed /al/ > /oː/ before another consonant
     word.sub(fr'ˈal(?=[{consonants}])', 'ˈoː', description='Stressed /al/ > /oː/ before another consonant')
+
+    # /ow/ > (ew?) > /ø/
+    word.sub('ow', 'ø')
 
     # /ɔ/ > /ø/ before /r/
     word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ > /ø/ before /r/')
@@ -873,6 +882,9 @@ def Oil2FrancoProvencal(word, **kwargs):
 
     # Loss of many final consonants
     word.sub('[tp]?s?$', '', description='Loss of many final consonants')
+
+    # Unstressed final /o, e/ reduce to /ə/
+    word.sub('(?<!ˈ)[oe]$', 'ə', description='Unstressed final /o, e/ reduce to /ə/')
 
     return word
 

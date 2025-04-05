@@ -49,8 +49,12 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # /ije/ > /iː/
     word.sub(r'i([̂̌])je', r'i\1ː', description='/ije/ > /iː/')
 
-    # /tl/ > /kl/
-    word.sub('tl', 'kl', description='/tl/ > /kl/')
+    # /tl, dl/ > /kl, ɡl/
+    word.multisub(
+        patterns=['tl', 'dl'],
+        repls=['kl', 'ɡl'],
+        description='/tl, dl/ > /kl, ɡl/'
+    )
     
     # /VNS/ > /VːS/
     word.sub(rf'([{vowels}])[nɲ](ˀ?)s', r'\1ː\2s', description='/VNS/ > /VːS/')
@@ -85,6 +89,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(rf'([{vowels}])(.)̯([̂̌])', r'\1\3\2̯', description='Pitch accent notation correction')
     word.sub('ˀ', '', 'Acute glottalization lost')
 
+    word.sub('e(?![̂̌]?ː|[̂̌]?.̯)', 'ɛ', description='Short /e/ > /ɛ/')
     # Accented /a, ɛ, o/ lengthen
     word.sub(rf'([aeɛo][̀́̌̂])(?!ː|.̯)', r'\1ː', exception=['a[̀́̌̂]?ːs$', rf'[aeɛo]̌ː?[nmrl][^ˈ{vowels}]'], description='Accented /a, e, ɛ, o/ lengthen')
 
@@ -104,6 +109,9 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
 
     # /aː/ > /oː/
     # word.sub(r'a([̀́̌̂])ː', r'o\1ː', description='/aː/ > /oː/')
+    
+    # /ia/ > /ɛ/
+    word.sub('ia', 'ɛ')
 
     # /zʲ, sʲ/ > /ʒ, ʃ/
     word.multisub(
@@ -117,7 +125,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     word.sub('n(?=ʲ?[kɡxɣ])', 'ŋ', description='/n/ > /ŋ/ before velars')
     
     # Palatalization
-    word.sub(r'([pbtdkɡʦʣfvszʃʒxɣlrmnŋ])(?=ˈ?[eij])', r'\1ʲ',
+    word.sub(r'([pbtdkɡʦʣfvszʃʒxɣlrmnŋ])(?=ˈ?[eɛij])', r'\1ʲ',
              description='Consonants are palatalized before front vowels')
     # Set regressive palatalization assimilation rule
     word.set_rule(
@@ -128,7 +136,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     
     # Vowel reduction
     word.multisub(
-        patterns=['i(?!ː|[̂̌]?.̯|[̂̌])', 'u(?!ː|[̂̌]?.̯)', 'e(?!ː)', fr'a(?![ː̂]|̌ː)'],
+        patterns=['i(?!ː|[̂̌]?.̯|[̂̌])', 'u(?!ː|[̂̌]?.̯)', 'e(?![̂̌]?ː)', fr'a(?![ː̂]|̌ː)'],
         # NB: /a/ does not reduce in acute syllables or diphthongs (/á(u)/ but does in circumflex diphthongs /aũ/
         repls=['ɪ', 'ʊ', 'ɛ', 'ɐ'],
         description='Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/'

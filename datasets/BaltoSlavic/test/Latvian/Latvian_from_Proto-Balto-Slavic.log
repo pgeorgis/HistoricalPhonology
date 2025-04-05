@@ -1,9 +1,9 @@
-Proto-Balto-Slavic > Latvian: 1.3% [1/79]
+Proto-Balto-Slavic > Latvian: 1.1% [1/91]
 Average 2.0 innovations
-Average similarity of predicted forms to etyma: 52.09%
+Average similarity of predicted forms to etyma: 52.44%
 
-Latvian phones: 27 consonants, 21 vowels
-Consonants: b, b̥, d, d̥, j, k, l, l̩, m, n, p, r, r̩, s, t, v, w, z, z̥, ɡ, ɡ̊, ɲ, ʃ, ʎ, ʣ, ʦ, ʧ
+Latvian phones: 28 consonants, 21 vowels
+Consonants: b, b̥, d, d̥, j, k, l, l̩, m, n, p, r, r̩, s, t, v, w, z, z̥, ɡ, ɡ̊, ɲ, ʃ, ʎ, ʒ̊, ʣ, ʦ, ʧ
 Vowels: a, aː, i, u, uɔ̯, æ, ɛ, ˈa, ˈai̯, ˈau̯, ˈaː, ˈi, ˈiɛ̯, ˈiː, ˈu, ˈuɔ̯, ˈuː, ˈæ, ˈæː, ˈɛ, ˈɛː
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
@@ -75,6 +75,13 @@ STAGE 2: LATVIAN
 éːˀboːl > éːˀbuɔ̯l	/o/ > /uɔ̯/
 éːˀbuɔ̯l > ˈéːˀbuɔ̯l	Stress fixed on first syllable
 ˈéːˀbuɔ̯l		Final form
+
+<Proto-Balto-Slavic "VOICE": /balsas/ <balsas>
+	>Latvian: */bˈalsas/ - /bˈalss/ <balss> [-0.14]
+balsas		Etymon
+STAGE 1: LATVIAN
+balsas > bˈalsas	Stress fixed on first syllable
+bˈalsas		Final form
 
 <Proto-Balto-Slavic "BEARD": /bardáːˀ/ <bardā́ˀ>
 	>Latvian: */bˈardéːˀ/ - /bˈaːrda/ <bārda> [-0.56]
@@ -150,6 +157,16 @@ STAGE 1: LATVIAN
 dílˀɡas > dˈílˀɡas	Stress fixed on first syllable
 dˈílˀɡas		Final form
 
+<Proto-Balto-Slavic "BREAD": /dóːˀnaːˀ/ <dṓˀnāˀ>
+	>Latvian: */dˈuɔ̯́ːˀnaː/ - /dˈuɔ̯na/ <dona> [-0.36]
+dóːˀnaːˀ		Etymon
+STAGE 1: PROTO-EAST BALTIC
+dóːˀnaːˀ > dóːˀnaː	Acute lost in unaccented syllables
+STAGE 2: LATVIAN
+dóːˀnaː > duɔ̯́ːˀnaː	/o/ > /uɔ̯/
+duɔ̯́ːˀnaː > dˈuɔ̯́ːˀnaː	Stress fixed on first syllable
+dˈuɔ̯́ːˀnaː		Final form
+
 <Proto-Balto-Slavic "TWO": /duwoː/ <duwō>
 	>Latvian: */dˈuvuɔ̯/ - /dˈivi/ <divi> [-0.57]
 duwoː		Etymon
@@ -208,6 +225,20 @@ STAGE 1: LATVIAN
 kas > kˈas	Stress fixed on first syllable
 kˈas		Final form
 
+<Proto-Balto-Slavic "BONE": /káu̯ˀlas/ <káuˀlas>
+	>Latvian: */kˈáu̯ˀlas/ - /kˈau̯ls/ <kauls> [-0.3]
+káu̯ˀlas		Etymon
+STAGE 1: LATVIAN
+káu̯ˀlas > kˈáu̯ˀlas	Stress fixed on first syllable
+kˈáu̯ˀlas		Final form
+
+<Proto-Balto-Slavic "WAY": /kel/ <kel>
+	>Latvian: */kˈel/ - /ʦˈɛʎʃ/ <ceļš> [-0.8]
+kel		Etymon
+STAGE 1: LATVIAN
+kel > kˈel	Stress fixed on first syllable
+kˈel		Final form
+
 <Proto-Balto-Slavic "FOUR": /ketúːres/ <ketū́res>
 	>Latvian: */kˈetúːres/ - /ʧˈɛtri/ <četri> [-0.7]
 ketúːres		Etymon
@@ -215,12 +246,36 @@ STAGE 1: LATVIAN
 ketúːres > kˈetúːres	Stress fixed on first syllable
 kˈetúːres		Final form
 
+<Proto-Balto-Slavic "DOG": /kwóː/ <kwṓ>
+	>Latvian: */kvˈuɔ̯́ː/ - /sˈuns/ <suns> [-0.75]
+kwóː		Etymon
+STAGE 1: PROTO-EAST BALTIC
+kwóː > kvóː	/w/ > /v/ [UNCERTAIN]
+STAGE 2: LATVIAN
+kvóː > kvuɔ̯́ː	/o/ > /uɔ̯/
+kvuɔ̯́ː > kvˈuɔ̯́ː	Stress fixed on first syllable
+kvˈuɔ̯́ː		Final form
+
+<Proto-Balto-Slavic "GOOD": /labas/ <labas>
+	>Latvian: */lˈabas/ - /lˈab̥s/ <labs> [-0.17]
+labas		Etymon
+STAGE 1: LATVIAN
+labas > lˈabas	Stress fixed on first syllable
+lˈabas		Final form
+
 <Proto-Balto-Slavic "ICE": /ledús/ <ledús>
 	>Latvian: */lˈedús/ - /lˈædus/ <ledus> [-0.29]
 ledús		Etymon
 STAGE 1: LATVIAN
 ledús > lˈedús	Stress fixed on first syllable
 lˈedús		Final form
+
+<Proto-Balto-Slavic "RAIN": /lei̯tus/ <leitus>
+	>Latvian: */lˈei̯tus/ - /lˈiɛ̯tus/ <lietus> [-0.25]
+lei̯tus		Etymon
+STAGE 1: LATVIAN
+lei̯tus > lˈei̯tus	Stress fixed on first syllable
+lˈei̯tus		Final form
 
 <Proto-Balto-Slavic "PEOPLE": /ljáu̯dis/ <ljáudis>
 	>Latvian: */ljˈáu̯dis/ - /ʎˈau̯dis/ <ļaudis> [-0.3]
@@ -238,6 +293,13 @@ máu̯ʃaː > mau̯ʃáː	Non-acuted stem accent shifts to ending
 STAGE 2: LATVIAN
 mau̯ʃáː > mˈau̯ʃáː	Stress fixed on first syllable
 mˈau̯ʃáː		Final form
+
+<Proto-Balto-Slavic "FOREST": /medjas/ <medjas>
+	>Latvian: */mˈedjas/ - /mˈɛʒ̊s/ <mežs> [-0.57]
+medjas		Etymon
+STAGE 1: LATVIAN
+medjas > mˈedjas	Stress fixed on first syllable
+mˈedjas		Final form
 
 <Proto-Balto-Slavic "HONEY": /médu/ <médu>
 	>Latvian: */mˈedú/ - /mˈædus/ <medus> [-0.33]
@@ -312,6 +374,15 @@ STAGE 2: LATVIAN
 óːˀɡaː > uɔ̯́ːˀɡaː	/o/ > /uɔ̯/
 uɔ̯́ːˀɡaː > ˈuɔ̯́ːˀɡaː	Stress fixed on first syllable
 ˈuɔ̯́ːˀɡaː		Final form
+
+<Proto-Balto-Slavic "MILK": /páːˀi̯nas/ <pā́ˀinas>
+	>Latvian: */pˈéːˀi̯nas/ - /pˈiɛ̯ns/ <piens> [-0.55]
+páːˀi̯nas		Etymon
+STAGE 1: PROTO-EAST BALTIC
+páːˀi̯nas > péːˀi̯nas	Accented /aː/ > /eː/ [UNCERTAIN]
+STAGE 2: LATVIAN
+péːˀi̯nas > pˈéːˀi̯nas	Stress fixed on first syllable
+pˈéːˀi̯nas		Final form
 
 <Proto-Balto-Slavic "FIVE": /pénki/ <pénki>
 	>Latvian: */pˈenkí/ - /pˈiɛ̯ʦi/ <pieci> [-0.71]
@@ -490,6 +561,15 @@ vandoː > vanduɔ̯	/o/ > /uɔ̯/
 vanduɔ̯ > vˈanduɔ̯	Stress fixed on first syllable
 vˈanduɔ̯		Final form
 
+<Proto-Balto-Slavic "NAME": /wardas/ <wardas>
+	>Latvian: */vˈardas/ - /vˈaːrd̥s/ <vārds> [-0.25]
+wardas		Etymon
+STAGE 1: PROTO-EAST BALTIC
+wardas > vardas	/w/ > /v/ [UNCERTAIN]
+STAGE 2: LATVIAN
+vardas > vˈardas	Stress fixed on first syllable
+vˈardas		Final form
+
 <Proto-Balto-Slavic "WASP": /wápsaːˀ/ <wápsāˀ>
 	>Latvian: */vˈapsáː/ - /lˈapsɛnɛ/ <lapsene> [-0.5]
 wápsaːˀ		Etymon
@@ -571,6 +651,13 @@ zʲinoːtei̯ > zʲinuɔ̯tei̯	/o/ > /uɔ̯/
 zʲinuɔ̯tei̯ > zʲˈinuɔ̯tei̯	Stress fixed on first syllable
 zʲˈinuɔ̯tei̯		Final form
 
+<Proto-Balto-Slavic "FISH": /zʲúːˀs/ <źū́ˀs>
+	>Latvian: */zʲˈúːˀs/ - /zˈiws/ <zivs> [-0.62]
+zʲúːˀs		Etymon
+STAGE 1: LATVIAN
+zʲúːˀs > zʲˈúːˀs	Stress fixed on first syllable
+zʲˈúːˀs		Final form
+
 <Proto-Balto-Slavic "STAR": /zʲwai̯zdáːˀ/ <źwaisdā́ˀ>
 	>Latvian: */zʲvˈai̯zdéːˀ/ - /zvˈai̯ɡznɛ/ <zvaigzne> [-0.54]
 zʲwai̯zdáːˀ		Etymon
@@ -614,6 +701,13 @@ STAGE 1: LATVIAN
 STAGE 1: LATVIAN
 ɡeleːzʲ > ɡˈeleːzʲ	Stress fixed on first syllable
 ɡˈeleːzʲ		Final form
+
+<Proto-Balto-Slavic "DRINK": /ɡerˀtei̯/ <gerˀtei>
+	>Latvian: */ɡˈerˀtei̯/ - /ʣˈɛrt/ <dzert> [-0.67]
+ɡerˀtei̯		Etymon
+STAGE 1: LATVIAN
+ɡerˀtei̯ > ɡˈerˀtei̯	Stress fixed on first syllable
+ɡˈerˀtei̯		Final form
 
 <Proto-Balto-Slavic "ALIVE": /ɡiːˀwás/ <gīˀwás>
 	>Latvian: */ɡˈiːvás/ - /ʣˈiːws/ <dzīvs> [-0.5]

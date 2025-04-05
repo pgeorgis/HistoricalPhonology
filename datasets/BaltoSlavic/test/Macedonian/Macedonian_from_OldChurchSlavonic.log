@@ -1,10 +1,10 @@
-Old Church Slavonic > Macedonian: 4.2% [6/143]
+Old Church Slavonic > Macedonian: 4.1% [6/147]
 Average 3.5 innovations
-Average similarity of predicted forms to etyma: 60.25%
+Average similarity of predicted forms to etyma: 60.0%
 
-Macedonian phones: 32 consonants, 14 vowels
+Macedonian phones: 32 consonants, 12 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɡ, ɡ̊, ɫ, ɲ, ɾ, ʃ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩
-Vowels: a, e, i, o, u, ɔ, ɛ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
+Vowels: a, i, o, u, ɔ, ɛ, ˈa, ˈi, ˈo, ˈu, ˈɔ, ˈɛ
 
 <Old Church Slavonic "BEARD": /brɑdˈɑ/ <брада>
 	>Macedonian: */bˈr̩ɑdɑ/ - /brˈada/ <брада> [-0.57]
@@ -18,6 +18,13 @@ bˈr̩ɑdɑ		Final form
 	>Macedonian: */brˈæzɑ/ - /brˈɛza/ <бреза> [-0.33]
 brˈæzɑ		Etymon
 brˈæzɑ		Final form
+
+<Old Church Slavonic "BROTHER": /brˈɑtrʊ/ <братръ>
+	>Macedonian: */brˈɑtr̩ʊ/ - /brˈat/ <брат> [-0.5]
+brˈɑtrʊ		Etymon
+STAGE 1: MACEDONIAN
+brˈɑtrʊ > brˈɑtr̩ʊ	Syllabification of /r, l/
+brˈɑtr̩ʊ		Final form
 
 <Old Church Slavonic "BEE": /bʊʧˈɛlɑ/ <бъчела>
 	>Macedonian: */bˈʊʧɛɫɑ/ - /pʧˈɛɫa/ <пчела> [-0.71]
@@ -112,6 +119,15 @@ jɛdˈinʊ > jɛdʲˈinʊ	Palatalization before front vowels
 jɛdʲˈinʊ > jɛdˈinʊ	Loss of palatalization
 jɛdˈinʊ > jˈɛdinʊ	Stress fixed on antepenultimate syllable
 jˈɛdinʊ		Final form
+
+<Old Church Slavonic "DEER": /jɛlˈɛnɪ/ <ѥлень>
+	>Macedonian: */jˈɛlɛnɪ/ - /ˈɛlɛn/ <елен> [-0.29]
+jɛlˈɛnɪ		Etymon
+STAGE 1: MACEDONIAN
+jɛlˈɛnɪ > jɛlʲˈɛnɪ	Palatalization before front vowels
+jɛlʲˈɛnɪ > jɛlˈɛnɪ	Loss of palatalization
+jɛlˈɛnɪ > jˈɛlɛnɪ	Stress fixed on antepenultimate syllable
+jˈɛlɛnɪ		Final form
 
 <Old Church Slavonic "TONGUE": /jɛ̃zˈɯkʊ/ <ѩзꙑкъ>
 	>Macedonian: */jˈɛ̃zɯkʊ/ - /jˈazik/ <јазик> [-0.5]
@@ -707,6 +723,13 @@ STAGE 1: MACEDONIAN
 vlˈɪkʊ > vɫˈɪkʊ	/l/ darkening
 vɫˈɪkʊ		Final form
 
+<Old Church Slavonic "WOOL": /vlˈɪnɑ/ <вльна>
+	>Macedonian: */vɫˈɪnɑ/ - /vˈɔɫna/ <волна> [-0.67]
+vlˈɪnɑ		Etymon
+STAGE 1: MACEDONIAN
+vlˈɪnɑ > vɫˈɪnɑ	/l/ darkening
+vɫˈɪnɑ		Final form
+
 <Old Church Slavonic "WATER": /vɔdˈɑ/ <вода>
 	>Macedonian: */vˈodɑ/ - /vˈoda/ <вода> [-0.2]
 vɔdˈɑ		Etymon
@@ -779,7 +802,7 @@ lˈæbʊ > ɫˈæbʊ	/l/ darkening
 ɫˈæbʊ		Final form
 
 <Old Church Slavonic "COLD": /xlˈɑdɪnʊ/ <хладьнъ>
-	>Macedonian: */ɫˈɑdɪnʊ/ - /ɫˈaden/ <ладен> [-0.43]
+	>Macedonian: */ɫˈɑdɪnʊ/ - /ɫˈadɛn/ <ладен> [-0.43]
 xlˈɑdɪnʊ		Etymon
 STAGE 1: MACEDONIAN
 xlˈɑdɪnʊ > lˈɑdɪnʊ	/x/ lost or merged with /v/
@@ -819,7 +842,7 @@ zvæzdˈɑ > zvˈæzdɑ	Stress fixed on antepenultimate syllable
 zvˈæzdɑ		Final form
 
 <Old Church Slavonic "BEAST": /zvˈærɪ/ <звѣрь>
-	>Macedonian: */zvˈærɪ/ - /ʣvˈer/ <ѕвер> [-0.5]
+	>Macedonian: */zvˈærɪ/ - /ʣvˈɛr/ <ѕвер> [-0.5]
 zvˈærɪ		Etymon
 zvˈærɪ		Final form
 
@@ -875,6 +898,14 @@ STAGE 1: MACEDONIAN
 ɔsˈɑ > ˈɔsɑ	Stress fixed on antepenultimate syllable
 ˈɔsɑ > ˈosɑ	Mid vowels: /e, o/ > /ɛ, o/
 ˈosɑ		Final form
+
+<Old Church Slavonic "FATHER": /ɔtˈɪʦɪ/ <отьць>
+	>Macedonian: */ˈotɪʦɪ/ - /ˈɔtɛʦ/ <отец> [-0.5]
+ɔtˈɪʦɪ		Etymon
+STAGE 1: MACEDONIAN
+ɔtˈɪʦɪ > ˈɔtɪʦɪ	Stress fixed on antepenultimate syllable
+ˈɔtɪʦɪ > ˈotɪʦɪ	Mid vowels: /e, o/ > /ɛ, o/
+ˈotɪʦɪ		Final form
 
 <Old Church Slavonic "HEAD": /ɡlɑvˈɑ/ <глава>
 	>Macedonian: */ɡˈɫ̩ɑvɑ/ - /ɡɫˈava/ <глава> [-0.57]

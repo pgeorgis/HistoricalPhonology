@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Upper Sorbian: 21.7% [18/83]
+Proto-Balto-Slavic > Upper Sorbian: 20.7% [18/87]
 Average 10.4 innovations
-Average similarity of predicted forms to etyma: 63.49%
+Average similarity of predicted forms to etyma: 63.26%
 
 Upper Sorbian phones: 31 consonants, 16 vowels
 Consonants: b, bʲ, b̥, d, d̥, j, k, l, m, mʲ, n, p, pʲ, s, t, w, x, z, z̥, ɥ, ɦ, ɲ, ʀ, ʀʲ, ʃ, ʒ, ʒ̊, ʥ, ʦ, ʧ, ʨ
@@ -266,6 +266,24 @@ b̥ʲʨˈɛː > b̥ʨˈɛː	Loss of palatalization except before front vowels
 b̥ʨˈɛː > b̥ʨˈɛ	Loss of vowel length distinctions
 b̥ʨˈɛ		Final form
 
+<Proto-Balto-Slavic "BROTHER": /bráːˀteː/ <brā́ˀtē>
+	>Upper Sorbian: */bʀˈaʨɛ/ - /bʀˈatʀ/ <bratr> [-0.33]
+bráːˀteː		Etymon
+STAGE 1: PROTO-SLAVIC
+bráːˀteː > bráˀteː	Long /aː/ shortened
+bráˀteː > bráˀtɛː	Long /eː/ lowered to /ɛː/
+bráˀtɛː > braˀtɛː	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+braˀtɛː > brǎtɛː	Glottalization in old acute syllables becomes rising pitch
+brǎtɛː > brǎtʲɛː	Palatalization before front vowels
+STAGE 3: SORBIAN
+brǎtʲɛː > brˈatʲɛː	Pitch accent becomes stress accent
+brˈatʲɛː > brˈaʨɛː	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+brˈaʨɛː > brˈaʨɛ	Loss of vowel length distinctions
+STAGE 4: UPPER SORBIAN
+brˈaʨɛ > bʀˈaʨɛ	/r/ > /ʀ/
+bʀˈaʨɛ		Final form
+
 <Proto-Balto-Slavic "BE": /búːˀtei̯/ <bū́ˀtei>
 	>Upper Sorbian: */bˈɨʨ/ - /bˈɪʨ/ <być> [-0.25]
 búːˀtei̯		Etymon
@@ -368,6 +386,68 @@ dɨ̌mŭ > dɨ̌m	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 4: SORBIAN
 dɨ̌m > dˈɨm	Pitch accent becomes stress accent
 dˈɨm		Final form
+
+<Proto-Balto-Slavic "FIR": /edlis/ <edlis>
+	>Upper Sorbian: */jˈedl/ - /jˈedla/ <jědla> [-0.17]
+edlis		Etymon
+STAGE 1: PROTO-SLAVIC
+edlis > edli	Loss of nominal/adjectival /-s/ suffix
+edli > edlĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+edlĭ > êdlĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+êdlĭ > jêdlĭ	Addition of /j/ before word-initial front vowels
+jêdlĭ > jêdlʲĭ	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+STAGE 4: SORBIAN
+jêdlʲ > jˈedlʲ	Pitch accent becomes stress accent
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedl	Palatalized /lʲ/ > /l/
+jˈedl		Final form
+
+<Proto-Balto-Slavic "DEER": /elenias/ <elenias>
+	>Upper Sorbian: */jˈeleɲĭ/ - /jˈɛlɛɲ/ <jeleń> [-0.5]
+elenias		Etymon
+STAGE 1: PROTO-SLAVIC
+elenias > elenios	Short /a/ > /o/
+elenios > elenius	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+elenius > eleniu	Loss of nominal/adjectival /-s/ suffix
+eleniu > elenĭŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+elenĭŭ > elenĭ̂ŭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+elenĭ̂ŭ > jelenĭ̂ŭ	Addition of /j/ before word-initial front vowels
+jelenĭ̂ŭ > jelʲenʲĭ̂ŭ	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+jelʲenʲĭ̂ŭ > jelʲenʲĭ̂	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SORBIAN
+jelʲenʲĭ̂ > jelʲenʲˈĭ	Pitch accent becomes stress accent
+jelʲenʲˈĭ > jˈelʲenʲĭ	Stress fixed on first syllable
+jˈelʲenʲĭ > jˈelenʲĭ	Palatalized /lʲ/ > /l/
+jˈelenʲĭ > jˈeleɲĭ	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+jˈeleɲĭ		Final form
 
 <Proto-Balto-Slavic "I": /eːˀzʲum/ <ēˀźum>
 	>Upper Sorbian: */jˈɛʑɛm/ - /jˈa/ <ja> [-0.67]
@@ -1313,6 +1393,29 @@ vʲˈĭlk > vʲˈĭwk	Non-palatalized /l/ > /ɫ/ > /w/
 STAGE 5: UPPER SORBIAN
 vʲˈĭwk > ɥˈĭwk	/v, vʲ/ > /w, ɥ/
 ɥˈĭwk		Final form
+
+<Proto-Balto-Slavic "WOOL": /wílˀnaːˀ/ <wílˀnāˀ>
+	>Upper Sorbian: */wwnˈa/ - /wˈɔwma/ <wołma> [-0.67]
+wílˀnaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+wílˀnaːˀ > wílˀnaˀ	Long /aː/ shortened
+wílˀnaˀ > wíˀlnaˀ	'Sonorant diphthongs' shift glottalization to vocalic component
+wíˀlnaˀ > wíˀlna	Acute lost in unaccented syllables
+wíˀlna > wiˀlna	Acute glottalization replaces pitch accent on acute syllables
+wiˀlna > wĭˀlna	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+wĭˀlna > vĭˀlna	/w/ > /v/
+STAGE 2: COMMON SLAVIC
+vĭˀlna > vĭ̌lna	Glottalization in old acute syllables becomes rising pitch
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 3: WEST SLAVIC
+vʲĭ̌lna > vʲlna	Loss of weak yers /ĭ, ŭ/ > ∅
+vʲlna > vlna	Regressive palatalization assimilation
+STAGE 4: SORBIAN
+vlna > vlnˈa	Stress fixed on first syllable
+vlnˈa > vwnˈa	Non-palatalized /l/ > /ɫ/ > /w/
+STAGE 5: UPPER SORBIAN
+vwnˈa > wwnˈa	/v, vʲ/ > /w, ɥ/
+wwnˈa		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
 	>Upper Sorbian: */zˈuɕ/ - /ɦˈus/ <hus> [-0.5]

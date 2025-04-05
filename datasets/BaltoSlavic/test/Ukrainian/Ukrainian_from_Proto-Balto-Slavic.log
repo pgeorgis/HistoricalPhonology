@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Ukrainian: 39.3% [35/89]
+Proto-Balto-Slavic > Ukrainian: 37.6% [35/93]
 Average 11.2 innovations
-Average similarity of predicted forms to etyma: 68.12%
+Average similarity of predicted forms to etyma: 67.3%
 
 Ukrainian phones: 35 consonants, 15 vowels
 Consonants: b, d, j, k, lʲ, m, mʲ, n, nʲ, p, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɦʲ, ɫ, ʃ, ʃʲ, ʋ, ʋʲ, ʍ, ʒ, ʒʲ, ʤ, ʦ, ʦʲ, ʧ, ʧʲ
@@ -252,6 +252,24 @@ bʲtʲˈɛ > b̥ʲtʲˈɛ	Regressive voicing assimilation
 b̥ʲtʲˈɛ > b̥ʲtʲˈi	/ɛ/ (reflex of CS <ě>) > /i/
 b̥ʲtʲˈi		Final form
 
+<Proto-Balto-Slavic "BROTHER": /bráːˀteː/ <brā́ˀtē>
+	>Ukrainian: */brˈɑtʲi/ - /brˈɑt/ <брат> [-0.29]
+bráːˀteː		Etymon
+STAGE 1: PROTO-SLAVIC
+bráːˀteː > bráˀteː	Long /aː/ shortened
+bráˀteː > bráˀtɛː	Long /eː/ lowered to /ɛː/
+bráˀtɛː > braˀtɛː	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+braˀtɛː > brǎtɛː	Glottalization in old acute syllables becomes rising pitch
+brǎtɛː > brǎtʲɛː	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+brǎtʲɛː > brˈatʲɛː	Pitch accent becomes stress accent
+brˈatʲɛː > brˈatʲɛ	Loss of vowel length
+STAGE 4: UKRAINIAN
+brˈatʲɛ > brˈatʲi	/ɛ/ (reflex of CS <ě>) > /i/
+brˈatʲi > brˈɑtʲi	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+brˈɑtʲi		Final form
+
 <Proto-Balto-Slavic "BE": /búːˀtei̯/ <bū́ˀtei>
 	>Ukrainian: */bˈɪte/ - /bˈute/ <бути> [-0.2]
 búːˀtei̯		Etymon
@@ -356,6 +374,53 @@ dˈɨmŭ > dˈɨm	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 4: UKRAINIAN
 dˈɨm > dˈɪm	/ɨ/ > /ɪ/ [UNCERTAIN]
 dˈɪm		Final form
+
+<Proto-Balto-Slavic "FIR": /edlis/ <edlis>
+	>Ukrainian: */wˈɔdʲilʲ/ - /jˈɑlʲ/ <яль> [-0.62]
+edlis		Etymon
+STAGE 1: PROTO-SLAVIC
+edlis > edli	Loss of nominal/adjectival /-s/ suffix
+edli > edlĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+edlĭ > êdlĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+êdlĭ > jêdlĭ	Addition of /j/ before word-initial front vowels
+jêdlĭ > jêdlʲĭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+jêdlʲĭ > jˈedlʲĭ	Pitch accent becomes stress accent
+jˈedlʲĭ > jˈedlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+jˈedlʲ > jedolʲ	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+jedolʲ > jˈedolʲ	Unaccented words acquire stress on penultimate syllable [UNCERTAIN]
+jˈedolʲ > ˈodolʲ	Word-initial /je/ > /o/
+STAGE 4: RUTHENIAN
+ˈodolʲ > vˈodolʲ	/v/ epenthesis word initially before stressed /o, u/
+STAGE 5: UKRAINIAN
+vˈodolʲ > vˈodilʲ	/e, o/ > /i/ in closed syllables
+vˈodilʲ > vˈodʲilʲ	Palatalization before /i/
+vˈodʲilʲ > wˈodʲilʲ	/v, w/ merged as /ʋ~w~ʍ/
+wˈodʲilʲ > wˈɔdʲilʲ	/o/ > /ɔ/
+wˈɔdʲilʲ		Final form
+
+<Proto-Balto-Slavic "DEER": /elenias/ <elenias>
+	>Ukrainian: */ɔlɛnˈɛ/ - /ˈɔɫenʲ/ <олень> [-0.83]
+elenias		Etymon
+STAGE 1: PROTO-SLAVIC
+elenias > elenios	Short /a/ > /o/
+elenios > elenius	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+elenius > eleniu	Loss of nominal/adjectival /-s/ suffix
+eleniu > elenĭŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+elenĭŭ > elenĭ̂ŭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+elenĭ̂ŭ > jelenĭ̂ŭ	Addition of /j/ before word-initial front vowels
+jelenĭ̂ŭ > jelʲenʲĭ̂ŭ	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+jelʲenʲĭ̂ŭ > jelʲenʲˈĭŭ	Pitch accent becomes stress accent
+jelʲenʲˈĭŭ > jelʲenʲˈĭ	Loss of weak yers /ĭ, ŭ/ > ∅
+jelʲenʲˈĭ > jelʲenʲˈe	Strong yers /ĭ, ŭ/ > /e, o/
+jelʲenʲˈe > olʲenʲˈe	Word-initial /je/ > /o/
+STAGE 4: UKRAINIAN
+olʲenʲˈe > olɛnˈɛ	Loss of palatalization before /e/
+olɛnˈɛ > ɔlɛnˈɛ	/o/ > /ɔ/
+ɔlɛnˈɛ		Final form
 
 <Proto-Balto-Slavic "I": /eːˀzʲum/ <ēˀźum>
 	>Ukrainian: */wˈɔzʲim/ - /jˈɑ/ <я> [-0.86]
@@ -1432,6 +1497,33 @@ STAGE 5: UKRAINIAN
 vʲˈewk > vʲˈiwk	/e, o/ > /i/ in closed syllables
 vʲˈiwk > ʋʲˈiʍk	/v, w/ merged as /ʋ~w~ʍ/
 ʋʲˈiʍk		Final form
+
+<Proto-Balto-Slavic "WOOL": /wílˀnaːˀ/ <wílˀnāˀ>
+	>Ukrainian: */ʋjˈɔʋnɐ/ - /wˈɔʋnɐ/ <вовна> [-0.29]
+wílˀnaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+wílˀnaːˀ > wílˀnaˀ	Long /aː/ shortened
+wílˀnaˀ > wíˀlnaˀ	'Sonorant diphthongs' shift glottalization to vocalic component
+wíˀlnaˀ > wíˀlna	Acute lost in unaccented syllables
+wíˀlna > wiˀlna	Acute glottalization replaces pitch accent on acute syllables
+wiˀlna > wĭˀlna	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+wĭˀlna > vĭˀlna	/w/ > /v/
+STAGE 2: COMMON SLAVIC
+vĭˀlna > vĭ̌lna	Glottalization in old acute syllables becomes rising pitch
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 3: EAST SLAVIC
+vʲĭ̌lna > vʲˈĭlna	Pitch accent becomes stress accent
+vʲˈĭlna > vʲlna	Loss of weak yers /ĭ, ŭ/ > ∅
+vʲlna > vʲˈolna	Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/
+vʲˈolna > vʲˈoɫna	Non-palatalized /l/ > /ɫ/
+STAGE 4: RUTHENIAN
+vʲˈoɫna > vʲˈowna	/ɫ/ > /w/ in syllable coda
+STAGE 5: UKRAINIAN
+vʲˈowna > ʋʲˈoʋna	/v, w/ merged as /ʋ~w~ʍ/
+ʋʲˈoʋna > ʋjˈoʋna	Palatalized labials /Bʲ/ > /Bj/
+ʋjˈoʋna > ʋjˈɔʋna	/o/ > /ɔ/
+ʋjˈɔʋna > ʋjˈɔʋnɐ	Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+ʋjˈɔʋnɐ		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲanskaːˀ/ <źanskāˀ>
 	>Ukrainian: */zˈuskɐ/ - /ɦˈuskɐ/ <гуска> [-0.17]

@@ -1,6 +1,6 @@
-Proto-Slavic > Old Church Slavonic: 0.0% [0/154]
+Proto-Slavic > Old Church Slavonic: 0.0% [0/158]
 Average 0 innovations
-Average similarity of predicted forms to etyma: 47.71%
+Average similarity of predicted forms to etyma: 47.29%
 
 Old Church Slavonic phones: 22 consonants, 23 vowels
 Consonants: b, d, j, k, l, lʲ, m, n, nʲ, p, r, rʲ, s, t, v, x, z, ɡ, ʃ, ʒ, ʦ, ʧ
@@ -88,6 +88,18 @@ bôːɡ > bˈoːɡ	Pitch accent becomes stress accent
 bˈoːɡ > bˈoɡ	Loss of vowel length
 bˈoɡ > bˈoɡ̊	Final obstruent devoicing
 bˈoɡ̊		Final form
+
+<Proto-Slavic "BROTHER": /braˀtrŭ/ <bràtrъ>
+	>Old Church Slavonic: */brˈatɤr/ - /brˈɑtrʊ/ <братръ> [-0.43]
+braˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+braˀtrŭ > brǎtrŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: SOUTH SLAVIC
+brǎtrŭ > brǎtr	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+brǎtr > brˈatr	Pitch accent becomes stress accent
+brˈatr > brˈatɤr	Fleeting vowel epenthesis to break up consonant clusters
+brˈatɤr		Final form
 
 <Proto-Slavic "WHITE": /bɛ̌ːlŭ/ <bě̃lъ>
 	>Old Church Slavonic: */bʲˈɛl/ - /bˈælʊ/ <бѣлъ> [-0.6]
@@ -243,6 +255,19 @@ STAGE 3: SOUTHEAST SLAVIC
 jedʲǐn > jedʲˈin	Pitch accent becomes stress accent
 jedʲˈin > edʲˈin	Initial /je/ > /e/
 edʲˈin		Final form
+
+<Proto-Slavic "DEER": /eleɲĭ/ <eleňь>
+	>Old Church Slavonic: */ˈelʲeɲ/ - /jɛlˈɛnɪ/ <ѥлень> [-0.86]
+eleɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+eleɲĭ > jeleɲĭ	Addition of /j/ before word-initial front vowels
+jeleɲĭ > jelʲeɲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+jelʲeɲĭ > jelʲeɲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+jelʲeɲ > jˈelʲeɲ	Unaccented words acquire stress on penultimate syllable
+jˈelʲeɲ > ˈelʲeɲ	Initial /je/ > /e/
+ˈelʲeɲ		Final form
 
 <Proto-Slavic "LAKE": /êzero/ <ȅzero>
 	>Old Church Slavonic: */ˈezʲero/ - /jˈɛzɛrʊ/ <ѥзеръ> [-0.71]
@@ -691,6 +716,17 @@ osǎ		Etymon
 STAGE 1: SOUTHEAST SLAVIC
 osǎ > osˈa	Pitch accent becomes stress accent
 osˈa		Final form
+
+<Proto-Slavic "FATHER": /otĭ̌ʦĭ/ <otь̀cь>
+	>Old Church Slavonic: */otʲˈĭʦʲ/ - /ɔtˈɪʦɪ/ <отьць> [-0.62]
+otĭ̌ʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+otĭ̌ʦĭ > otʲĭ̌ʦʲĭ	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+otʲĭ̌ʦʲĭ > otʲĭ̌ʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+otʲĭ̌ʦʲ > otʲˈĭʦʲ	Pitch accent becomes stress accent
+otʲˈĭʦʲ		Final form
 
 <Proto-Slavic "PLOUGH": /oˀrdlo/ <őrdlo>
 	>Old Church Slavonic: */rˈalo/ - /rˈɑlɔ/ <рало> [-0.4]
@@ -1290,6 +1326,17 @@ vʲĭ̂lkŭ > vʲĭ̂lk	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 3: SOUTHEAST SLAVIC
 vʲĭ̂lk > vʲˈĭlk	Pitch accent becomes stress accent
 vʲˈĭlk		Final form
+
+<Proto-Slavic "WOOL": /vĭ̌lna/ <vь̀lna>
+	>Old Church Slavonic: */vʲlnˈa/ - /vlˈɪnɑ/ <вльна> [-0.83]
+vĭ̌lna		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 2: SOUTH SLAVIC
+vʲĭ̌lna > vʲlnǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SOUTHEAST SLAVIC
+vʲlnǎ > vʲlnˈa	Pitch accent becomes stress accent
+vʲlnˈa		Final form
 
 <Proto-Slavic "SEE": /vǐdɛːti/ <vìděti>
 	>Old Church Slavonic: */vʲˈidʲɛtʲi/ - /vidˈæti/ <видѣти> [-0.5]

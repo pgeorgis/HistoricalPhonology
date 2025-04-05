@@ -1,6 +1,6 @@
-Proto-Slavic > Czech: 57.4% [93/162]
+Proto-Slavic > Czech: 56.9% [95/167]
 Average 7.1 innovations
-Average similarity of predicted forms to etyma: 85.25%
+Average similarity of predicted forms to etyma: 85.01%
 
 Czech phones: 34 consonants, 17 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, z̥, ɟ, ɦ, ɲ, ʃ, ʒ, ʒ̊, ʦ, ʧ, ˈl̩, ˈr̩
@@ -118,6 +118,20 @@ STAGE 3: CZECH
 bǒbr̩ > bobr̩	Loss of other pitch accents
 bobr̩ > bˈobr̩	Stress fixed on first syllable
 bˈobr̩		Final form
+
+<Proto-Slavic "BROTHER": /braˀtrŭ/ <bràtrъ>
+	>Czech: /brˈatr̩/ <bratr> (5 changes)
+braˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+braˀtrŭ > brǎtrŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+brǎtrŭ > brǎtr	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+brǎtr > brǎtr̩	Syllabification of /r, l/
+STAGE 4: CZECH
+brǎtr̩ > bratr̩	Loss of other pitch accents
+bratr̩ > brˈatr̩	Stress fixed on first syllable
+brˈatr̩		Final form
 
 <Proto-Slavic "WHITE": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>Czech: /bˈiːliː/ <bílý> (8 changes)
@@ -314,6 +328,46 @@ jˈedʲin > jˈeɟin	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
 jˈeɟin > jˈeɟɪn	Short /i/ > /ɪ/
 jˈeɟɪn > jˈɛɟɪn	/e, æ/ > /ɛ/
 jˈɛɟɪn		Final form
+
+<Proto-Slavic "DEER": /eleɲĭ/ <eleňь>
+	>Czech: */jˈɛlɛɲ/ - /jˈɛlɛn/ <jelen> [-0.17]
+eleɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+eleɲĭ > jeleɲĭ	Addition of /j/ before word-initial front vowels
+jeleɲĭ > jelʲeɲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jelʲeɲĭ > jelʲeɲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH
+jelʲeɲ > jˈelʲeɲ	Stress fixed on first syllable
+jˈelʲeɲ > jˈeleɲ	Loss of palatalization elsewhere
+jˈeleɲ > jˈɛlɛɲ	/e, æ/ > /ɛ/
+jˈɛlɛɲ		Final form
+
+<Proto-Slavic "FIR": /êdlĭ/ <ȅdlь>
+	>Czech: */jˈɛdl̩/ - /jˈɛdlɛ/ <jedle> [-0.17]
+êdlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+êdlĭ > jêdlĭ	Addition of /j/ before word-initial front vowels
+jêdlĭ > jêdlʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+STAGE 3: CZECH-SLOVAK
+jêdlʲ > jêdl̩	Syllabification of /r, l/
+STAGE 4: CZECH
+jêdl̩ > jedl̩	Loss of other pitch accents
+jedl̩ > jˈedl̩	Stress fixed on first syllable
+jˈedl̩ > jˈɛdl̩	/e, æ/ > /ɛ/
+jˈɛdl̩		Final form
 
 <Proto-Slavic "LAKE": /êzero/ <ȅzero>
 	>Czech: /jˈɛzɛro/ <jezero> (6 changes)
@@ -925,6 +979,24 @@ STAGE 1: CZECH
 osǎ > osa	Loss of other pitch accents
 osa > ˈosa	Stress fixed on first syllable
 ˈosa		Final form
+
+<Proto-Slavic "FATHER": /otĭ̌ʦĭ/ <otь̀cь>
+	>Czech: */ˈuːʦ/ - /otˈɛʦ/ <otec> [-0.8]
+otĭ̌ʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+otĭ̌ʦĭ > otʲĭ̌ʦʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+otʲĭ̌ʦʲĭ > otʲĭ̌ʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: CZECH-SLOVAK
+otʲĭ̌ʦʲ > otʲʦʲ	Strong yers /ĭ, ŭ/ deleted
+otʲʦʲ > oʦʲ	/tʦ, dʦ/ > /ʦ/
+STAGE 4: CZECH
+oʦʲ > ˈoʦʲ	Stress fixed on first syllable
+ˈoʦʲ > ˈoːʦʲ	Czech vowel length conditioned by syllable structure and morphology
+ˈoːʦʲ > ˈʊ̯oʦʲ	/oː/ diphthongizes to /ʊ̯o/
+ˈʊ̯oʦʲ > ˈʊ̯oʦ	Loss of palatalization elsewhere
+ˈʊ̯oʦ > ˈuːʦ	Monophthongization: /ʊ̯o/ > /uː/
+ˈuːʦ		Final form
 
 <Proto-Slavic "PLOUGH": /oˀrdlo/ <őrdlo>
 	>Czech: /rˈaːdlo/ <rádlo> (4 changes)
@@ -1719,6 +1791,20 @@ vlk > vl̩k	Syllabification of /r, l/
 STAGE 4: CZECH
 vl̩k > vˈl̩k	Stress fixed on first syllable
 vˈl̩k		Final form
+
+<Proto-Slavic "WOOL": /vĭ̌lna/ <vь̀lna>
+	>Czech: /vˈl̩na/ <vlna> (5 changes)
+vĭ̌lna		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲĭ̌lna > vʲlna	Loss of weak yers /ĭ, ŭ/ > ∅
+vʲlna > vlna	Regressive palatalization assimilation
+STAGE 3: CZECH-SLOVAK
+vlna > vl̩na	Syllabification of /r, l/
+STAGE 4: CZECH
+vl̩na > vˈl̩na	Stress fixed on first syllable
+vˈl̩na		Final form
 
 <Proto-Slavic "SEE": /vǐdɛːti/ <vìděti>
 	>Czech: */vjˈɪɟɛt/ - /vˈɪɟɛt/ <vidět> [-0.14]

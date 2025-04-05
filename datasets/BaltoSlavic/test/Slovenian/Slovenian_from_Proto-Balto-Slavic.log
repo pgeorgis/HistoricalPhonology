@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Slovenian: 36.3% [37/102]
+Proto-Balto-Slavic > Slovenian: 34.9% [37/106]
 Average 10.4 innovations
-Average similarity of predicted forms to etyma: 71.35%
+Average similarity of predicted forms to etyma: 70.34%
 
 Slovenian phones: 25 consonants, 26 vowels
 Consonants: b, b̥, d, d̥, j, k, l, m, n, p, r, s, t, w, x, z, z̥, ɡ, ɡ̊, ʃ, ʋ, ʒ, ʒ̊, ʦ, ʧ
@@ -255,6 +255,25 @@ bréz > brɛ́z	Short stressed /ɛ, e/ neutralized to /ɛ/, /ɔ, o/ to /ɔ/
 brɛ́z > brɛ́z̥	Final obstruent devoicing
 brɛ́z̥		Final form
 
+<Proto-Balto-Slavic "BROTHER": /bráːˀteː/ <brā́ˀtē>
+	>Slovenian: */bràːtɛ/ - /brát/ <brȁt> [-0.43]
+bráːˀteː		Etymon
+STAGE 1: PROTO-SLAVIC
+bráːˀteː > bráˀteː	Long /aː/ shortened
+bráˀteː > bráˀtɛː	Long /eː/ lowered to /ɛː/
+bráˀtɛː > braˀtɛː	Acute glottalization replaces pitch accent on acute syllables
+STAGE 2: COMMON SLAVIC
+braˀtɛː > brǎtɛː	Glottalization in old acute syllables becomes rising pitch
+brǎtɛː > brǎtʲɛː	Palatalization before front vowels
+STAGE 3: SOUTHWEST SLAVIC
+brǎtʲɛː > brǎtɛː	Loss of palatalization
+STAGE 4: SLOVENIAN
+brǎtɛː > brǎteː	/ɛ/ <ě> > /e/
+brǎteː > bràːteː	Old acute (rising) accent becomes long low pitch accent in polysyllabic words: /VV̌, V̌V/ > /V̀ːV/
+bràːteː > bràːtɛː	Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables
+bràːtɛː > bràːtɛ	Loss of vowel length distinction in unstressed syllables
+bràːtɛ		Final form
+
 <Proto-Balto-Slavic "BE": /búːˀtei̯/ <bū́ˀtei>
 	>Slovenian: /bìːti/ <bíti> (9 changes)
 búːˀtei̯		Etymon
@@ -410,6 +429,48 @@ dʲǐm > dǐm	Loss of palatalization
 STAGE 5: SLOVENIAN
 dǐm > dím	Old acute (rising) accent becomes short high pitch accent: /V̌/ > /V́/
 dím		Final form
+
+<Proto-Balto-Slavic "FIR": /edlis/ <edlis>
+	>Slovenian: */jéːw/ - /jéːl/ <jẹ̑l> [-0.2]
+edlis		Etymon
+STAGE 1: PROTO-SLAVIC
+edlis > edli	Loss of nominal/adjectival /-s/ suffix
+edli > edlĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+edlĭ > êdlĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+êdlĭ > jêdlĭ	Addition of /j/ before word-initial front vowels
+jêdlĭ > jêdlʲĭ	Palatalization before front vowels
+STAGE 3: SOUTH SLAVIC
+jêdlʲĭ > jêdlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+jêdlʲ > jêlʲ	Simplification of consonant clusters
+STAGE 4: SOUTHWEST SLAVIC
+jêlʲ > jêːlʲ	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+jêːlʲ > jêːl	Loss of palatalization
+STAGE 5: SLOVENIAN
+jêːl > jéːl	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ > /V́ː/
+jéːl > jéːw	/l/ vocalizes to /u̯/ in syllable coda
+jéːw		Final form
+
+<Proto-Balto-Slavic "DEER": /elenias/ <elenias>
+	>Slovenian: */jelenə́ː/ - /jɛ̀ːlɛn/ <jélen> [-0.88]
+elenias		Etymon
+STAGE 1: PROTO-SLAVIC
+elenias > elenios	Short /a/ > /o/
+elenios > elenius	/-os/ suffix reduced to /-us/ [UNCERTAIN]
+elenius > eleniu	Loss of nominal/adjectival /-s/ suffix
+eleniu > elenĭŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+elenĭŭ > elenĭ̂ŭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: COMMON SLAVIC
+elenĭ̂ŭ > jelenĭ̂ŭ	Addition of /j/ before word-initial front vowels
+jelenĭ̂ŭ > jelʲenʲĭ̂ŭ	Palatalization before front vowels
+STAGE 3: SOUTH SLAVIC
+jelʲenʲĭ̂ŭ > jelʲenʲĭ̂	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SOUTHWEST SLAVIC
+jelʲenʲĭ̂ > jelʲenʲə̂	Strong yers /ĭ, ŭ/ > /ə/
+jelʲenʲə̂ > jelenə̂	Loss of palatalization
+STAGE 5: SLOVENIAN
+jelenə̂ > jelenə́ː	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch: /V̂V, VV̂/ > /VV́ː/
+jelenə́ː		Final form
 
 <Proto-Balto-Slavic "I": /eːˀzʲum/ <ēˀźum>
 	>Slovenian: */jéːzəm/ - /jáz̥/ <jȁz> [-0.57]
@@ -1606,6 +1667,28 @@ STAGE 5: SLOVENIAN
 ʋə̂lk > ʋə́ːlk	Slovene accentual shift: falling pitch accents (circumflex/short) become long high pitch accent: /V̂/ > /V́ː/
 ʋə́ːlk > ʋə́ːwk	/l/ vocalizes to /u̯/ in syllable coda
 ʋə́ːwk		Final form
+
+<Proto-Balto-Slavic "WOOL": /wílˀnaːˀ/ <wílˀnāˀ>
+	>Slovenian: */ʋlná/ - /ʋɔ̀ːwna/ <vółna> [-0.71]
+wílˀnaːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+wílˀnaːˀ > wílˀnaˀ	Long /aː/ shortened
+wílˀnaˀ > wíˀlnaˀ	'Sonorant diphthongs' shift glottalization to vocalic component
+wíˀlnaˀ > wíˀlna	Acute lost in unaccented syllables
+wíˀlna > wiˀlna	Acute glottalization replaces pitch accent on acute syllables
+wiˀlna > wĭˀlna	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+wĭˀlna > vĭˀlna	/w/ > /v/
+STAGE 2: COMMON SLAVIC
+vĭˀlna > vĭ̌lna	Glottalization in old acute syllables becomes rising pitch
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 3: SOUTH SLAVIC
+vʲĭ̌lna > vʲlnǎ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SOUTHWEST SLAVIC
+vʲlnǎ > vlnǎ	Loss of palatalization
+vlnǎ > ʋlnǎ	/v/ > /ʋ/
+STAGE 5: SLOVENIAN
+ʋlnǎ > ʋlná	Old acute (rising) accent becomes short high pitch accent: /V̌/ > /V́/
+ʋlná		Final form
 
 <Proto-Balto-Slavic "GOOSE": /zʲansís/ <źansís>
 	>Slovenian: */zóːs/ - /ɡóːs/ <gọ̑s> [-0.2]

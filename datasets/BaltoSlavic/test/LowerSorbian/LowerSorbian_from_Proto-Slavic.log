@@ -1,6 +1,6 @@
-Proto-Slavic > Lower Sorbian: 27.9% [43/154]
+Proto-Slavic > Lower Sorbian: 27.0% [43/159]
 Average 5.1 innovations
-Average similarity of predicted forms to etyma: 75.47%
+Average similarity of predicted forms to etyma: 74.78%
 
 Lower Sorbian phones: 39 consonants, 15 vowels
 Consonants: b, bʲ, b̥, d, d̥, f, j, k, kʲ, l, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, t͡ʂ, v, vʲ, w, x, z, z̥, ɕ, ɡ, ɡʲ, ɡ̊, ɲ, ʂ, ʐ, ʐ̊, ʑ, ʒ, ʦ, ʨ
@@ -104,6 +104,17 @@ STAGE 2: SORBIAN
 bǒbr > bˈobr	Pitch accent becomes stress accent
 bˈobr > bˈɔbr	Short /o/ > /ɔ/
 bˈɔbr		Final form
+
+<Proto-Slavic "BROTHER": /braˀtrŭ/ <bràtrъ>
+	>Lower Sorbian: */brˈatr/ - /brˈatʂ/ <bratš> [-0.17]
+braˀtrŭ		Etymon
+STAGE 1: COMMON SLAVIC
+braˀtrŭ > brǎtrŭ	Glottalization in old acute syllables becomes rising pitch
+STAGE 2: WEST SLAVIC
+brǎtrŭ > brǎtr	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+brǎtr > brˈatr	Pitch accent becomes stress accent
+brˈatr		Final form
 
 <Proto-Slavic "WHITE": /bɛ̌ːlŭjĭ/ <bě̃lъjь>
 	>Lower Sorbian: */bʲˈɛwɨ/ - /bʲˈɪwɨ/ <běły> [-0.17]
@@ -266,6 +277,56 @@ jˈedʲin > jˈeʥin	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, 
 STAGE 4: LOWER SORBIAN
 jˈeʥin > jˈeʑin	/ʨ, ʥ/ merged with /ɕ, ʑ/
 jˈeʑin		Final form
+
+<Proto-Slavic "DEER": /eleɲĭ/ <eleňь>
+	>Lower Sorbian: */jˈeleɲ/ - /jˈɛlɛɲ/ <jeleń> [-0.33]
+eleɲĭ		Etymon
+STAGE 1: COMMON SLAVIC
+eleɲĭ > jeleɲĭ	Addition of /j/ before word-initial front vowels
+jeleɲĭ > jelʲeɲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jelʲeɲĭ > jelʲeɲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+jelʲeɲ > jˈelʲeɲ	Stress fixed on first syllable
+jˈelʲeɲ > jˈeleɲ	Palatalized /lʲ/ > /l/
+jˈeleɲ		Final form
+
+<Proto-Slavic "FIR": /êdlĭ/ <ȅdlь>
+	>Lower Sorbian: */jˈedl/ - /jˈɛdwa/ <jedła> [-0.5]
+êdlĭ		Etymon
+STAGE 1: COMMON SLAVIC
+êdlĭ > jêdlĭ	Addition of /j/ before word-initial front vowels
+jêdlĭ > jêdlʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdʲlʲĭ	Regressive palatalization assimilation
+jêdʲlʲĭ > jêdlʲĭ	Plosives lose palatalization in clusters with liquids
+jêdlʲĭ > jêdlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+jêdlʲ > jêdʲlʲ	Regressive palatalization assimilation
+jêdʲlʲ > jêdlʲ	Plosives lose palatalization in clusters with liquids
+STAGE 3: SORBIAN
+jêdlʲ > jˈedlʲ	Pitch accent becomes stress accent
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedʲlʲ	Regressive palatalization assimilation
+jˈedʲlʲ > jˈedlʲ	Plosives lose palatalization in clusters with liquids
+jˈedlʲ > jˈedl	Palatalized /lʲ/ > /l/
+jˈedl		Final form
 
 <Proto-Slavic "LAKE": /êzero/ <ȅzero>
 	>Lower Sorbian: */jˈeʑerɔ/ - /jˈazɔrɔ/ <jazoro> [-0.43]
@@ -787,6 +848,23 @@ osǎ > osˈa	Pitch accent becomes stress accent
 osˈa > ˈosa	Stress fixed on first syllable
 ˈosa > ˈɔsa	Short /o/ > /ɔ/
 ˈɔsa		Final form
+
+<Proto-Slavic "FATHER": /otĭ̌ʦĭ/ <otь̀cь>
+	>Lower Sorbian: */ˈɔɕĭʦ/ - /vˈɛɕʦ/ <wóśc> [-0.67]
+otĭ̌ʦĭ		Etymon
+STAGE 1: COMMON SLAVIC
+otĭ̌ʦĭ > otʲĭ̌ʦʲĭ	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+otʲĭ̌ʦʲĭ > otʲĭ̌ʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: SORBIAN
+otʲĭ̌ʦʲ > otʲˈĭʦʲ	Pitch accent becomes stress accent
+otʲˈĭʦʲ > ˈotʲĭʦʲ	Stress fixed on first syllable
+ˈotʲĭʦʲ > ˈɔtʲĭʦʲ	Short /o/ > /ɔ/
+ˈɔtʲĭʦʲ > ˈɔʨĭʦʲ	Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
+ˈɔʨĭʦʲ > ˈɔʨĭʦ	Loss of palatalization except before front vowels
+STAGE 4: LOWER SORBIAN
+ˈɔʨĭʦ > ˈɔɕĭʦ	/ʨ, ʥ/ merged with /ɕ, ʑ/
+ˈɔɕĭʦ		Final form
 
 <Proto-Slavic "PLOUGH": /oˀrdlo/ <őrdlo>
 	>Lower Sorbian: /rˈadwɔ/ <radło> (6 changes)
@@ -1463,6 +1541,19 @@ STAGE 3: SORBIAN
 vʲĭ̂lk > vʲˈĭlk	Pitch accent becomes stress accent
 vʲˈĭlk > vʲˈĭwk	Non-palatalized /l/ > /ɫ/ > /w/
 vʲˈĭwk		Final form
+
+<Proto-Slavic "WOOL": /vĭ̌lna/ <vь̀lna>
+	>Lower Sorbian: */vwnˈa/ - /vˈawma/ <wałma> [-0.67]
+vĭ̌lna		Etymon
+STAGE 1: COMMON SLAVIC
+vĭ̌lna > vʲĭ̌lna	Palatalization before front vowels
+STAGE 2: WEST SLAVIC
+vʲĭ̌lna > vʲlna	Loss of weak yers /ĭ, ŭ/ > ∅
+vʲlna > vlna	Regressive palatalization assimilation
+STAGE 3: SORBIAN
+vlna > vlnˈa	Stress fixed on first syllable
+vlnˈa > vwnˈa	Non-palatalized /l/ > /ɫ/ > /w/
+vwnˈa		Final form
 
 <Proto-Slavic "SEE": /vǐdɛːti/ <vìděti>
 	>Lower Sorbian: */vʲˈiʑɛɕ/ - /vʲˈiʑeɕ/ <wiźeś> [-0.14]

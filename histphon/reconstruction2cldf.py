@@ -7,7 +7,7 @@ from pathlib import Path
 
 from utils import strip_ch
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
 from phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.segment import segment_ipa
 

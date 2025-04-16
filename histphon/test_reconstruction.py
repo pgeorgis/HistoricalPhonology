@@ -94,10 +94,12 @@ class ReconstructionFile:
                     etymonOrthForms = split_variants(etymonOrth)
                     etymonPhonForms = split_variants(etymonPhon)
                     for etymonOrth, etymonPhon in zip(etymonOrthForms, etymonPhonForms):
+                        etymonPhon = self.preprocess_reflex(etymonPhon)
                         for lang, reflex in reflexes.items():
                             if reflex != '':
                                 if not self.exclude_irregular and not reflex.startswith(IRREGULAR_CH) and not reflex.startswith(LOANWORD_CH):
                                     phonForms = split_variants(re.split(transcription_split_regex, reflex)[-1])
+                                    phonForms = map(self.preprocess_reflex, phonForms)
                                     phonForms = map(normalize_ipa_ch, phonForms)
                                     orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
                                     test_data[(concept, ancestor, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
@@ -115,6 +117,12 @@ class ReconstructionFile:
                 log_outdir=log_outdir,
                 **kwargs
             )
+    
+    @staticmethod
+    def preprocess_reflex(reflex):
+        # Default preprocessing: remove "-" for morphological segmentation
+        reflex = re.sub(r'\-', '', reflex)
+        return reflex
 
 
 def test_forms(lect_name,

@@ -4,7 +4,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.EastGermanic import Gothic
-from transforms.NorthGermanic import OldWestNorse, Icelandic, Faroese, Nynorsk, Bokmal, Danish, Swedish, Elfdalian
+from transforms.NorthGermanic import (OldWestNorse, Icelandic, Faroese, Nynorsk, 
+                                      Bokmal, Danish, SouthJutlandic, WestJutlandic, EastJutlandic,
+                                      Swedish, Elfdalian)
 from transforms.NorthSeaGermanic import (OldEnglish, MiddleEnglish, BritishEnglish, AmericanEnglish, Scots,
                                          OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
                                          OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
@@ -38,8 +40,16 @@ ancestral_tree = {
                     'descendants': {
                         'Elfdalian': Elfdalian,
                         'Swedish': Swedish,
-                        'Bokmål Norwegian': Bokmal,
-                        'Danish': Danish,
+                        'Old Danish': {
+                            'descendants': {
+                                'Danish': Danish,
+                                'South Jutlandic': SouthJutlandic,
+                                'West Jutlandic': WestJutlandic,
+                                'East Jutlandic': EastJutlandic,
+                                'Bokmål Norwegian': Bokmal,
+                            }
+                        }
+                        
                     }
                 }
             ]

@@ -1203,6 +1203,24 @@ Danish = Lect(
     innovations = [toDanish]
 )
 
+SouthJutlandic = Lect(
+    name = "South Jutlandic",
+    ancestor = OldEastNorse,
+    innovations = [toDanish]
+)
+
+WestJutlandic = Lect(
+    name = "West Jutlandic",
+    ancestor = OldEastNorse,
+    innovations = [toDanish]
+)
+
+EastJutlandic = Lect(
+    name = "East Jutlandic",
+    ancestor = OldEastNorse,
+    innovations = [toDanish]
+)
+
 Bokmal = Lect(
     name = "Bokmål",
     ancestor = Danish,

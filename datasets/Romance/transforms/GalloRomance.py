@@ -888,6 +888,13 @@ def Oil2FrancoProvencal(word, **kwargs):
 
     return word
 
+
+def Oil2Walloon(word, **kwargs):
+    word.set_stage('Walloon')
+
+    return word
+
+
 def Oil2OldFrench(word, **kwargs):
 
     #EARLY OLD FRENCH
@@ -1586,6 +1593,12 @@ Quebecois = Lect(
     name = "Québécois French",
     ancestor = MiddleFrench,
     innovations = [Middle2ModernFrench]
+)
+
+Walloon = Lect(
+    name = "Walloon",
+    ancestor = GalloRoman,
+    innovations = [GalloRhaetian, OilArpitan, Oil2Walloon]
 )
 
 FrancoProvencal = Lect(

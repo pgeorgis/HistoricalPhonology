@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese
-from transforms.GalloRomance import (OldFrench, ModernFrench, Quebecois, FrancoProvencal, MiddleFrench,
+from transforms.GalloRomance import (OldFrench, MiddleFrench, ModernFrench, Quebecois, Walloon, FrancoProvencal,
                                      Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
 from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
@@ -44,6 +44,7 @@ ancestral_tree = {
         'Ladin': Ladin,
         'Romansch': Romansch,
         'Franco-Provençal': FrancoProvencal,
+        'Walloon': Walloon,
         'Old French': {
             'name': 'Old French',
             'lect': OldFrench,

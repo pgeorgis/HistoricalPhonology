@@ -26,6 +26,7 @@ def GalloRomance(word, regions=[], **kwargs):
         repls=['jˈe', 'wˈo'],
         syl_type='OPEN',
         illegal_onset=['dz'],
+        exception=['ʎj'],
         description='Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables'
     )
 
@@ -96,10 +97,10 @@ def GalloRomance(word, regions=[], **kwargs):
         form = re.sub('(?<=dzʲ)$', 'e', form)
         form = re.sub('(?<=[ʧʤ])$', 'e', form)
         form = re.sub('(?<=[mnɲŋ]r)$', 'e', form)
-        form = re.sub('(?<=[mɲŋ]n)$', 'e', form)
+        form = re.sub(r'([mɲŋl]n+)$', r'\1e', form)
 
         #Excepted: two of the same consonant
-        form = re.sub(r'([ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
+        form = re.sub(rf'((?<![{consonants}])[ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
 
         #Excepted: /ts, ps, bs/
         form = re.sub(r'([tpb])se$', r'\1s', form)
@@ -765,26 +766,12 @@ def OilArpitan(word, **kwargs):
         description='Vowel nasalization'
     )
 
-    #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal sonorant
-    word.multisub(
-        patterns=[
-            r'(?<![jʎɲ])ˈ[eɛ]̃(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
-        ],
-        repls=[r'ˈã'],
-        syl_type='CLOSED',
-        use_context=True,
-        description='Nasal vowel shifts in stressed, late closed syllables: /Cɛ̃C, CẽC/ > /CãC/'
-    )
-
-    #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
-
     #/ae̯/ > /ɛ/
     word.sub('ae̯', 'ɛ', description='/ae̯/ > /ɛ/')
 
     #Loss of /s, z/ before another consonant (passing first through /h/), lengthens preceding vowel
     #/s, z/ > /h/ > /ː/
-    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuy])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
+    word.sub('(?<=[aɑeɛəioɔuy])[sz](?=[^ˈaɑeɛəioɔuys])', 'h', description='Pre-consonantal /s, z/ debuccalize to /h/')
     word.sub('(?<=[aɑeɛəioɔuy])h(?=[^ˈaɑeɛəioɔuy])', 'ː', description='Loss of pre-consonantal /h/, lengthens preceding vowel')
 
     return word
@@ -792,21 +779,45 @@ def OilArpitan(word, **kwargs):
 def Oil2FrancoProvencal(word, **kwargs):
     word.set_stage('Franco-Provençal')
 
+    #De-geminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
+
     # Hiatus resolution
     word.set_rule(
         patterns=[
             r'([eɛ])(ˈ[eɛ])',
+            'ˈoa',
+            'eːˈi'
             ],
-        repls=[r'\2'],
+        repls=[r'\2',
+               'ˈova',
+               'ˈej'],
         description='Hiatus resolution'
     )
+    
+    # Stressed /a/ lengthens before /r, l/
+    word.sub('ˈa(?=[rl])', 'ˈaː', description='Stressed /a/ lengthens before /r, l/')
+
+    # /oj, ɔj/ > /we, wɛ/
+    word.multisub(
+        patterns=[r'(ˈ)?oj', r'(ˈ)?ɔj'],
+        repls=[r'w\1e', r'w\1ɛ'],
+        description='/oj, ɔj/ > /we, wɛ/'
+    )
+    # /wɔ/ > /wɛ/ in closed syllables
+    word.sub_syl('wˈ[ɔo](?![̃r])', 'wˈe', syl_type='CLOSED', description='/wɔ/ > /we/ in closed syllables')
+    # /wo/ simplifies to /oː/ elsewhere
+    word.sub('wˈo(?![̃ː])', 'ˈoː', description='/wo/ simplifies to /oː/') 
+
+    #Loss of remaining palatal and velar fricatives
+    word.sub('[ɣxç]', '', description='Loss of velar fricatives /ɣ, x, ç/')
 
     # Postvocalic final /r/ deleted
-    word.sub(rf'([{vowels}]ː?)r$', r'\1', description='Postvocalic final /r/ deleted')
+    word.sub_nsyl(rf'([{vowels}]ː?)r$', r'\1', n_syl=1, op='>', description='Postvocalic final /r/ deleted')
 
     # Loss of dental fricatives  /θ, ð/ in intervocalic and final position with compensatory lengthening
     word.multisub(
-        patterns=[rf'([{vowels}])[θð]', rf'([jw])[θð]'],
+        patterns=[rf'([{vowels}])ː?[θð]', rf'([jw])[θð]'],
         repls=[r'\1ː', r'\1'],
         description='Loss of postvocalic dental fricatives /θ, ð/ with compensatory lengthening'
     )
@@ -818,24 +829,50 @@ def Oil2FrancoProvencal(word, **kwargs):
         description='Cluster reduction'
     )
 
+    # Hiatus resolution
+    word.sub(rf'[{vowels}]ː?(ˈ[{vowels}])', r'\1', description='Hiatus resolution')
+
     #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
     word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʧ', 'ʤ'],
+        patterns=['ʦ', 'ʣ|dz', 'ʧ', 'ʤ'],
         repls=['s', 'z', 'ʃ', 'ʒ'],
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s, z, ʃ, ʒ/'
     ) #dental?
 
-    # Unstressed final /a/ raises to /i/ adjacent to palatal
-    word.sub('([ʃʒ])a$', r'\1i', description='Unstressed final /a/ raises to /i/ adjacent to palatal')
+    word.set_rule(
+        patterns=[r'(ˈ)?yj', r'(ˈ)?uj', r'(ˈ)?ỹj'],
+        repls=[r'w\1i', r'w\1i', r'w\1ĩ'],
+        description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ > /ɥi, ɥĩ, wĩ/'
+    )
+
+    # /ũ/ > /ɔ̃/
+    word.sub('ũ', 'ɔ̃')
+
+    # /u/ > /y/ (except before a nasal + consonant)
+    word.sub('u(?!̃?j?[mnɲŋ][^ˈaeɛəioɔuymnɲŋ])', 'y', description='/u/ > /y/')
+
+    # /ɔː/ > /uː/
+    word.sub('ɔː', 'uː')
+
+    # /aj/ > /ɛ/
+    word.sub(rf'a(̃)?(ː)?j(?!ʎ)(?=[{consonants}]|$)', r'ɛ\1\2', description='/aj/ > /ɛ/')
 
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
 
     #Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
+    word.sub(r'(̃j?)[nmɲŋ]', r'\1', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
+
+    # Unstressed /ej/ > /eː/ (uncertain)
+    word.sub(r'(?<!ˈ)e(̃)?j', r'e\1ː', uncertain=True, description='Unstressed /ej/ > /eː/')
+
+    # (most?/some dialects) /pʎ, bʎ/ > /pl, bl/ (but not /fʎ, kʎ, ɡʎ/)
+    word.sub(r'([pb])ʎ', r'\1l', description='/pʎ, bʎ/ > /pl, bl/') 
 
     # /ã/ > /ɑ̃/
     word.sub('ã', 'ɑ̃')
+    # /aː/ > /ɑː/
+    word.sub('aː', 'ɑː')
 
     # /ũ, uN/ > /õ, oN/ > /ɔ̃, ɔN/
     word.sub('ˈu(?=[̃mnɲŋ])', 'ˈɔ', description='/ũ, uN/ > /õ, oN/ > /ɔ̃, ɔN/')
@@ -843,16 +880,21 @@ def Oil2FrancoProvencal(word, **kwargs):
     # /õj, ɔ̃j/ > /wɛ̃/
     word.sub('ˈ[oɔ]̃j', 'wˈɛ̃', description='/õj, ɔ̃j/ > /wɛ̃/')
 
-    # /ej, ij/ > /eː/
-    word.sub(r'[ei]j', 'eː', description='/ej, ij/ > /eː/')
+    # /ej, ij/ > /eː, iː/
+    word.sub(rf'ej(?=$|[{consonants}])', 'eː', description='/ej/ > /eː/')
+    word.sub(rf'ij(?=$|[{consonants}])', 'iː', description='/ij/ > /iː/')
 
     # /ẽ, ɛ̃/ merged as /ɛ̃/
-    word.sub('ẽ', 'ɛ̃', description='/ẽ, ɛ̃/ merged as /ɛ̃/')
+    word.sub('ẽː?', 'ɛ̃', description='/ẽ(ː), ɛ̃/ merged as /ɛ̃/')
+    # /jɛ̃/ > /ĩ/ following palatals
+    word.sub(r'(?<=[ʃɲʎ])j(ˈ)?ɛ̃', r'\1ĩ', description='/jɛ̃/ > /ĩ/ following palatals')
 
+    # Unstressed /e/ reduces to /ə/ everywhere
+    word.set_rule(patterns=['(?<!ˈ)e(?!ː)'], repls=['ə'], description='Unstressed /e/ reduces to /ə/')
     # Reversal of /e/ and /ɛ/ (similar to Catalan)
     word.multisub(
-        patterns=[r'(.+)ˈe(?![j̃])',
-                  'ɛ(?![wŋ̃])',
+        patterns=[r'(.+)ˈe(?![j̃l])',
+                  'ɛ(?![wŋ̃r])',
                   'ˈə'
                   ],
         repls=[r'\1ˈə', 'e', 'ˈɛ'],
@@ -860,31 +902,43 @@ def Oil2FrancoProvencal(word, **kwargs):
     )
 
     # Long vowels /eː, iː, uː/ shortened
-    word.sub(r'([eiu])ː', r'\1', description='Long vowels /eː, iː, uː/ shortened')
+    word.sub(r'([eiuy])ː', r'\1', description='Long vowels /eː, iː, uː, yː/ shortened')
 
-    # Stressed /al/ > /oː/ before another consonant
-    word.sub(fr'ˈal(?=[{consonants}])', 'ˈoː', description='Stressed /al/ > /oː/ before another consonant')
+    # Stressed /a(ː)l, ɔ(ː)l/ > /oː/ before another consonant
+    word.sub(fr'ˈ[aɑɔ]ː?l(?=[{consonants}])', 'ˈoː', description='Stressed /a(ː)l, ɔ(ː)l/ > /oː/ before another consonant')
 
-    # /ow/ > (ew?) > /ø/
-    word.sub('ow', 'ø')
+    # /ow/ > /ɔ/ (in some dialects /ø/)
+    word.sub('ow', 'ɔ')
 
-    # /ɔ/ > /ø/ before /r/
-    word.sub('ˈɔ(?=r)', 'ˈø', description='/ɔ/ > /ø/ before /r/')
+    # /ɔ/ > /o/ before /r/
+    word.sub('ɔ(?=r)', 'o', description='/ɔ/ > /o/ before /r/')
 
-    # Intervocalic /r/ > /ð/
+    # Unstressed /a, e, ə/ raise to /i/ adjacent to palatal
+    word.sub('([ʃʒʎɲj])[aeə]', r'\1i', description='Unstressed /a, e, ə/ raises to /i/ when preceded by palatal')
+
+    # Intervocalic /r/ > /ʒ/ > /ð/
     word.sub(rf'([{vowels}]ː?)[rʁ]+(?=ˈ?[{vowels}])', r'\1ʒ', description='Intervocalic /r/ assibilates to /ʒ/')
-
     # /ʒ/ > /ð/
     word.sub('ʒ', 'ð')
+
+    # Short /o/ > /ɔ/ (except preceding /r/)
+    word.sub('o(?![ːrʁð])', 'ɔ', description='Short /o/ > /ɔ/')
 
     #/r/ > /ʁ/
     word.sub('r+', 'ʁ', description='/r/ > /ʁ/')
 
     # Loss of many final consonants
-    word.sub('[tp]?s?$', '', description='Loss of many final consonants')
+    word.multisub(
+        patterns=['[pbftdkɡsz]?s?$', r'([rʁ])[mnpbtdkɡsz]s?$'],
+        repls=['', r'\1'],
+        description='Loss of many final consonants'
+    )
 
     # Unstressed final /o, e/ reduce to /ə/
     word.sub('(?<!ˈ)[oe]$', 'ə', description='Unstressed final /o, e/ reduce to /ə/')
+    
+    # Final /ʎ/ > /j/
+    word.sub('ʎ$', 'j', description='Final /ʎ/ > /j/')
 
     return word
 
@@ -976,6 +1030,20 @@ def Oil2OldFrench(word, **kwargs):
 
     #OLD FRENCH, c. 1100
     word.set_stage('Old French')
+
+    #Nasal vowel shifts in stressed, late closed syllables (Vulgar Latin: CˈVCV, Gallo-Romance: CˈVC) unless preceded by palatal sonorant
+    word.multisub(
+        patterns=[
+            r'(?<![jʎɲ])ˈ[eɛ]̃(?=[ptkbdɡʦʣʧʤfvθðszʃʒlʎrmnɲ]($|[^ˈaeɛəioɔuyn]))',
+        ],
+        repls=[r'ˈã'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Nasal vowel shifts in stressed, late closed syllables: /Cɛ̃C, CẽC/ > /CãC/'
+    )
+
+    #De-geminate consonants
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʦ', 'ʣ', 'ʤ', 's', 'z', 'ʃ', 'ʒ', 'f', 'v', 'm', 'n', 'ɲ', 'l'], description='De-geminate consonants')
 
     #/u/ > /y/ (except before a nasal + consonant)
     word.sub('u(?!̃?j?[mnɲŋ][^ˈaeɛəioɔuymnɲŋ])', 'y', description='/u/ > /y/')

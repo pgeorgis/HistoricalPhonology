@@ -892,6 +892,80 @@ def Oil2FrancoProvencal(word, **kwargs):
 def Oil2Walloon(word, **kwargs):
     word.set_stage('Walloon')
 
+    #Apical /s/ <s> and dental/alveolar /s/ <c, ç> merged
+    word.sub(r'([sz])̪', r'\1', description='Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged')    
+
+    #/ũ/ > /õ/ > /ɔ̃/
+    word.sub('ũ', 'ɔ̃', description='/ũ/ > /õ/ > /ɔ̃/')
+
+    #Denasalization of nasal vowels in open syllables
+    word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
+
+    #Most remaining final consonants are deleted (not /f, k, l, ʎ, j, w/)
+    word.sub('[ptz]?s?$', '', description='Deletion of most final consonants')
+
+    # /ʎ/ > /j/
+    word.sub('ʎ', 'j')
+
+    # /ỹj/ > /œ̃/
+    word.sub('ỹj', 'œ̃')
+    
+    # /ĩ/ > /ẽ/
+    word.sub('ĩ', 'ẽ')
+    
+    # /œːj/ > /ɔːj/
+    word.sub('œːj', 'ɔːj')
+    
+    # /œː/ > /øː/
+    word.sub('œː', 'øː')
+    
+    # /øː/ > /uː/ before /v, f, w/
+    word.sub('øː(?=[wfv])', 'uː', description='/øː/ > /uː/ before /v, f, w/')
+
+    #Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
+    word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
+
+    # /VrC/ > /VːC/
+    word.sub_syl(rf'([{vowels}]̃?)r', r'\1ː', syl_type='CLOSED', exception=['əː'], description='/VrC/ > /VːC/')
+
+    # /l/ > /w/ in syllable coda after low vowels
+    word.sub_syl(rf'([aoɔ][ː̯̃]*)l', r'\1w', syl_type='CLOSED', description='/l/ > /w/ in syllable coda')
+
+    # Final /ɛaw/ sequence > /ja/
+    word.sub(r'(ˈ?)ɛaw(s?)$', r'j\1a\2', description='Final /ɛaw/ sequence > /ja/')
+    # Elsewhere /ɛa/ > /ɛː/
+    word.sub('ɛa', 'ɛː')
+
+    # /aw/ > /ɔː/
+    word.sub('(?<![eɛ])aw', 'ɔː')
+    # /aː/ > /ɔː/
+    word.sub('(?<![eɛ])aː', 'ɔː')
+    
+    # /ã/ > /ɑ̃/
+    word.sub('ã', 'ɑ̃')
+
+    # Elision of /ə/
+    word.sub('ə', '', description='Elision of /ə/')
+    # Subsequent voicing assimilation
+    word.multisub(
+        patterns=[r'([ptksʃʧ])v'],
+        repls=[r'\1f'],
+        description='Voicing assimilation'
+    )
+    
+    # Subsequent resolution of certain final consonant clusters
+    word.multisub(
+        patterns=[r'([pbtdfvsz])r$', r'([ɡk])l$'],
+        repls=[r'\1', r'\1'],
+        description='Resolution of certain final consonant clusters'
+    )
+    
+    # Final obstruent devoicing
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'], description='Final obstruent devoicing')
+
+    # /r/ > /ʀ/
+    word.sub('r', 'ʀ')
+
     return word
 
 
@@ -976,7 +1050,8 @@ def Oil2OldFrench(word, **kwargs):
     word.sub('ˈa(?=([^̃jʧʤʣʦɲʎ][ˈaeɛəiouy]|$))', 'ˈe', description='Stressed /a/ > /e/ in open syllables not followed by a palatal')
 
     #/ɛ/ > /e/ in the final syllable of a word and preceding one of the consonants /p, t, ʦ, ʣ, s, z, r/ that will later be deleted word-finally
-    word.sub('ɛ(?=[ptszʦʣr]$)', 'e', description='/ɛ/ > /e/ in final syllables preceding certain consonants')
+    #word.sub('ɛ(?=[ptszʦʣr]$)', 'e', description='/ɛ/ > /e/ in final syllables preceding certain consonants')
+    word.sub('ɛ(?=[rʦʣsz]$)', 'e', description='/ɛ/ > /e/ in final syllables preceding certain consonants')
 
     #Unstressed /e/ > /ə/ (except before a palatal or /r/?)
     word.sub_syl('(?<!ˈ)[eɛ](?![ːʧʤʦʣjʎɲ]|(r[^ˈaɑeɛəioɔuy]))', 'ə', syl_type='ALL', use_context=True, description='Unstressed /e/ > /ə/')
@@ -995,11 +1070,12 @@ def Old2LateOldFrench(word, **kwargs):
     word.sub('o(?=$|[^jw])', 'u', description='/o/ > /u/')
 
     #Rising diphthongs emerge
-    word.set_rule(
-        patterns=['yj', 'uj', 'ỹj', 'ũj'],
-        repls=['ɥi', 'wi', 'ɥĩ', 'wĩ'],
-        description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ > /ɥi, ɥĩ, wi, wĩ/'
-    )
+    if not word.in_region('Wallonia'):
+        word.set_rule(
+            patterns=['yj', 'uj', 'ỹj', 'ũj'],
+            repls=['ɥi', 'wi', 'ɥĩ', 'wĩ'],
+            description='Rising diphthongs emerge: /yj, ỹj, uj, ũj/ > /ɥi, ɥĩ, wi, wĩ/'
+        )
 
     #Word-final /el/ > /ɛw/ (but not /jel/)
     word.multisub(
@@ -1012,8 +1088,8 @@ def Old2LateOldFrench(word, **kwargs):
     #/ew, we/ > /œ/ (blocked if vowel is nasal or if part of triphthong /wew/)
     word.multisub(
         patterns=[r'(?<!w)ˈew', r'w(ˈ)?e(?![̃w])'],
-        repls=[r'ˈœ', r'\1œ'],
-        description='/ew, we/ > /œ/'
+        repls=[r'ˈœː', r'\1œː'],
+        description='/ew, we/ > /œː/'
     )
 
     #/kw, ɡw/ > /k, ɡ/
@@ -1047,7 +1123,7 @@ def Old2LateOldFrench(word, **kwargs):
     #/ɛl/ > /ɛal/ in closed syllables, but not after glides
     word.multisub(
         patterns=['(?<![jw])ˈɛl', '(?<![jwˈ])ɛl'],
-        repls=['ɛal', 'ɛal'],
+        repls=['ˈɛal', 'ˈɛal'],
         description='/ɛl/ > /ɛal/ in closed syllables',
         syl_type='CLOSED'
     )
@@ -1093,14 +1169,20 @@ def Old2LateOldFrench(word, **kwargs):
     )
 
     #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+    # /ʤ, ʧ/ remain in Wallonia
+    patterns = ['ʦ', 'ʣ|dz']
+    repls = ['s̪', 'z̪']
+    if not word.in_region('Wallonia'):
+        patterns.extend(['ʧ', 'ʤ'])
+        repls.extend(['ʃ', 'ʒ'])
     word.multisub(
-        patterns=['ʦ', 'ʣ|dz', 'ʧ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʃ', 'ʒ'],
+        patterns=patterns,
+        repls=repls,
         description='Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/'
     )
 
     #/ʎ/ lost word finally except after /e, i/
-    word.sub(r'(?<![ieɛaœy])ʎ$', r'', description='/ʎ/ lost word finally except after front vowels')
+    word.sub(r'(?<![ieɛaœyː])(ː)?ʎ$', r'\1', description='/ʎ/ lost word finally except after front vowels')
 
     return word
 
@@ -1220,8 +1302,9 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
         #/ə/ > /ø/
         #word.sub('ə', 'ø', description='')
 
-        #Word final /ɔ/ > /o/
+        #Word final /ɔ, œ/ > /o, ø/
         word.sub('ɔ$', 'o', description='Metropolitan merger of word final /ɔ/ with /o/')
+        word.sub('œ$', 'ø', description='Metropolitan merger of word final /œ/ with /ø/')
 
     return word
 
@@ -1564,6 +1647,7 @@ def Rhaeto2Friulian(word, **kwargs):
 
 Alps = Region(name='Alps')
 Occitania = Region(name='Occitania')
+Wallonia = Region(name='Wallonia')
 
 GalloRoman = Lect(
     name = "Gallo-Roman",
@@ -1597,8 +1681,9 @@ Quebecois = Lect(
 
 Walloon = Lect(
     name = "Walloon",
-    ancestor = GalloRoman,
-    innovations = [GalloRhaetian, OilArpitan, Oil2Walloon]
+    ancestor = OldFrench,
+    innovations = [Old2LateOldFrench, Oil2Walloon],
+    regions = [Wallonia]
 )
 
 FrancoProvencal = Lect(

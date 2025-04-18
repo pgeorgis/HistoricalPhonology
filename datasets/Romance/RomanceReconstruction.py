@@ -44,11 +44,11 @@ ancestral_tree = {
         'Ladin': Ladin,
         'Romansch': Romansch,
         'Franco-Provençal': FrancoProvencal,
-        'Walloon': Walloon,
         'Old French': {
             'name': 'Old French',
             'lect': OldFrench,
             'descendants': {
+                'Walloon': Walloon,
                 'Middle French': {
                     'name': 'Middle French',
                     'lect': MiddleFrench,

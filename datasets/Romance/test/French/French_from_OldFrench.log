@@ -1,6 +1,6 @@
-Old French > French: 67.5% [210/311]
+Old French > French: 67.8% [211/311]
 Average 4.4 innovations
-Average similarity of predicted forms to etyma: 88.1%
+Average similarity of predicted forms to etyma: 88.21%
 
 French phones: 20 consonants, 14 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ɡ, ɥ, ɲ, ʁ, ʃ, ʒ
@@ -52,25 +52,27 @@ aɡɥiə > aɡɥi	Elision of final /ə/ except after illicit consonant clusters
 aɡɥi		Final form
 
 <Old French "RING": /ãnˈɛl/ <anel>
-	>French: /ano/ <anneau> (4 changes)
+	>French: /ano/ <anneau> (5 changes)
 ãnˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-ãnˈɛl > ãnɛal	/ɛl/ > /ɛal/ in closed syllables
-ãnɛal > ãnɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+ãnˈɛl > ãnˈɛal	/ɛl/ > /ɛal/ in closed syllables
+ãnˈɛal > ãnˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-ãnɛaw > ãno	/aw, ɛaw/ > /o/
-ãno > ano	Denasalization of nasal vowels in open syllables
+ãnˈɛaw > ãnˈo	/aw, ɛaw/ > /o/
+ãnˈo > anˈo	Denasalization of nasal vowels in open syllables
+anˈo > ano	Loss of distinctive stress
 ano		Final form
 
 <Old French "LAMB": /ãɲˈɛl/ <agnel>
-	>French: /aɲo/ <agneau> (4 changes)
+	>French: /aɲo/ <agneau> (5 changes)
 ãɲˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-ãɲˈɛl > ãɲɛal	/ɛl/ > /ɛal/ in closed syllables
-ãɲɛal > ãɲɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+ãɲˈɛl > ãɲˈɛal	/ɛl/ > /ɛal/ in closed syllables
+ãɲˈɛal > ãɲˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-ãɲɛaw > ãɲo	/aw, ɛaw/ > /o/
-ãɲo > aɲo	Denasalization of nasal vowels in open syllables
+ãɲˈɛaw > ãɲˈo	/aw, ɛaw/ > /o/
+ãɲˈo > aɲˈo	Denasalization of nasal vowels in open syllables
+aɲˈo > aɲo	Loss of distinctive stress
 aɲo		Final form
 
 <Old French "WELL (ADV)": /bjˈẽn/ <bien>
@@ -207,13 +209,14 @@ bwaʁə > bwaʁ	Elision of final /ə/ except after illicit consonant clusters
 bwaʁ		Final form
 
 <Old French "BEAUTIFUL (M)": /bˈɛl/ <bel>
-	>French: /bo/ <beau> (3 changes)
+	>French: /bo/ <beau> (4 changes)
 bˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-bˈɛl > bɛal	/ɛl/ > /ɛal/ in closed syllables
-bɛal > bɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+bˈɛl > bˈɛal	/ɛl/ > /ɛal/ in closed syllables
+bˈɛal > bˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-bɛaw > bo	/aw, ɛaw/ > /o/
+bˈɛaw > bˈo	/aw, ɛaw/ > /o/
+bˈo > bo	Loss of distinctive stress
 bo		Final form
 
 <Old French "BEAUTIFUL (F)": /bˈɛlə/ <bele>
@@ -255,15 +258,19 @@ damə > dam	Elision of final /ə/ except after illicit consonant clusters
 dam		Final form
 
 <Old French "TWO (F)": /dˈews/ <deus>
-	>French: */dœ/ - /dø/ <deux> [-0.5]
+	>French: /dø/ <deux> (5 changes)
 dˈews		Etymon
 STAGE 1: LATE OLD FRENCH
-dˈews > dˈœs	/ew, we/ > /œ/
+dˈews > dˈœːs	/ew, we/ > /œː/
 STAGE 2: MIDDLE FRENCH
-dˈœs > dœs	Loss of distinctive stress
+dˈœːs > dœːs	Loss of distinctive stress
 STAGE 3: EARLY MODERN FRENCH
-dœs > dœ	Deletion of most final consonants
-dœ		Final form
+dœːs > dœː	Deletion of most final consonants
+STAGE 4: MODERN FRENCH
+dœː > dœ	Loss of long vowels except /ɛː/
+STAGE 5: MODERN METROPOLITAN FRENCH
+dœ > dø	Metropolitan merger of word final /œ/ with /ø/
+dø		Final form
 
 <Old French "TOOTH": /dˈẽnt/ <dent>
 	>French: /dɑ̃/ <dent> (5 changes)
@@ -1323,14 +1330,16 @@ nes > ne	Deletion of most final consonants
 ne		Final form
 
 <Old French "KNOT": /nˈew/ <neu>
-	>French: /nø/ <nœud> (3 changes)
+	>French: /nø/ <nœud> (4 changes)
 nˈew		Etymon
 STAGE 1: LATE OLD FRENCH
-nˈew > nˈœ	/ew, we/ > /œ/
+nˈew > nˈœː	/ew, we/ > /œː/
 STAGE 2: MIDDLE FRENCH
-nˈœ > nœ	Loss of distinctive stress
-STAGE 3: EARLY MODERN FRENCH
-nœ > nø	Raise /ɛ, œ/ > /e, ø/ word-finally
+nˈœː > nœː	Loss of distinctive stress
+STAGE 3: MODERN FRENCH
+nœː > nœ	Loss of long vowels except /ɛː/
+STAGE 4: MODERN METROPOLITAN FRENCH
+nœ > nø	Metropolitan merger of word final /œ/ with /ø/
 nø		Final form
 
 <Old French "WE": /nˈus/ <nos>
@@ -1547,16 +1556,16 @@ puvwar > puvwaʁ	/r/ > /ʁ/
 puvwaʁ		Final form
 
 <Old French "LOUSE": /puˈiʎ/ <pouil>
-	>French: */pi/ - /pu/ <pou> [-0.5]
+	>French: */pij/ - /pu/ <pou> [-0.67]
 puˈiʎ		Etymon
 STAGE 1: LATE OLD FRENCH
 puˈiʎ > pˈiːʎ	Resolution of hiatus and double vowels
-pˈiːʎ > pˈiː	/ʎ/ lost word finally except after front vowels
 STAGE 2: MIDDLE FRENCH
-pˈiː > piː	Loss of distinctive stress
+pˈiːʎ > piːʎ	Loss of distinctive stress
 STAGE 3: MODERN FRENCH
-piː > pi	Loss of long vowels except /ɛː/
-pi		Final form
+piːʎ > piːj	Merger of /ʎ/ with /j/
+piːj > pij	Loss of long vowels except /ɛː/
+pij		Final form
 
 <Old French "SMALL": /pətˈit/ <petit>
 	>French: /pəti/ <petit> (2 changes)
@@ -1721,13 +1730,14 @@ pɔvʁə > pɔvʁ	Elision of final /ə/ except after illicit consonant clusters
 pɔvʁ		Final form
 
 <Old French "SKIN": /pˈɛl/ <pel>
-	>French: /po/ <peau> (3 changes)
+	>French: /po/ <peau> (4 changes)
 pˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-pˈɛl > pɛal	/ɛl/ > /ɛal/ in closed syllables
-pɛal > pɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+pˈɛl > pˈɛal	/ɛl/ > /ɛal/ in closed syllables
+pˈɛal > pˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-pɛaw > po	/aw, ɛaw/ > /o/
+pˈɛaw > pˈo	/aw, ɛaw/ > /o/
+pˈo > po	Loss of distinctive stress
 po		Final form
 
 <Old French "FEATHER": /pˈɛnə/ <penne>
@@ -2131,10 +2141,11 @@ sɛk		Final form
 	>French: */so/ - /sɛl/ <sel> [-0.67]
 sˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-sˈɛl > sɛal	/ɛl/ > /ɛal/ in closed syllables
-sɛal > sɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+sˈɛl > sˈɛal	/ɛl/ > /ɛal/ in closed syllables
+sˈɛal > sˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-sɛaw > so	/aw, ɛaw/ > /o/
+sˈɛaw > sˈo	/aw, ɛaw/ > /o/
+sˈo > so	Loss of distinctive stress
 so		Final form
 
 <Old French "SEVEN": /sˈɛt/ <set>
@@ -2175,10 +2186,11 @@ tʁwa		Final form
 	>French: */tuʁo/ - /toʁo/ <taureau> [-0.25]
 turˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-turˈɛl > turɛal	/ɛl/ > /ɛal/ in closed syllables
-turɛal > turɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+turˈɛl > turˈɛal	/ɛl/ > /ɛal/ in closed syllables
+turˈɛal > turˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-turɛaw > turo	/aw, ɛaw/ > /o/
+turˈɛaw > turˈo	/aw, ɛaw/ > /o/
+turˈo > turo	Loss of distinctive stress
 STAGE 3: MODERN FRENCH
 turo > tuʁo	/r/ > /ʁ/
 tuʁo		Final form
@@ -2376,11 +2388,12 @@ vəwaʁ		Final form
 	>French: */veo/ - /vo/ <veau> [-0.33]
 vəˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-vəˈɛl > vəɛal	/ɛl/ > /ɛal/ in closed syllables
-vəɛal > vəɛaw	/l/ > /ɫ/ > /w/ in syllable coda
-vəɛaw > vɛːaw	Resolution of hiatus and double vowels
+vəˈɛl > vəˈɛal	/ɛl/ > /ɛal/ in closed syllables
+vəˈɛal > vəˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+vəˈɛaw > vˈɛːaw	Resolution of hiatus and double vowels
 STAGE 2: MIDDLE FRENCH
-vɛːaw > vɛːo	/aw, ɛaw/ > /o/
+vˈɛːaw > vˈɛːo	/aw, ɛaw/ > /o/
+vˈɛːo > vɛːo	Loss of distinctive stress
 STAGE 3: MODERN FRENCH
 vɛːo > veːo	/ɛ/ > /e/ in word-medial open syllables
 veːo > veo	Loss of long vowels except /ɛː/
@@ -2577,14 +2590,15 @@ waʎ > waj	Merger of /ʎ/ with /j/
 waj		Final form
 
 <Old French "BIRD": /ɔjzˈɛl/ <oisel>
-	>French: /wazo/ <oiseau> (5 changes)
+	>French: /wazo/ <oiseau> (6 changes)
 ɔjzˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
 ɔjzˈɛl > wɛzˈɛl	/oj, ɔj/ > /wɛ/
-wɛzˈɛl > wɛzɛal	/ɛl/ > /ɛal/ in closed syllables
-wɛzɛal > wɛzɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+wɛzˈɛl > wɛzˈɛal	/ɛl/ > /ɛal/ in closed syllables
+wɛzˈɛal > wɛzˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 2: MIDDLE FRENCH
-wɛzɛaw > wɛzo	/aw, ɛaw/ > /o/
+wɛzˈɛaw > wɛzˈo	/aw, ɛaw/ > /o/
+wɛzˈo > wɛzo	Loss of distinctive stress
 STAGE 3: EARLY MODERN FRENCH
 wɛzo > wazo	/wɛ/ > /wa/
 wazo		Final form
@@ -2999,11 +3013,12 @@ STAGE 3: MODERN FRENCH
 	>French: */ʃasto/ - /ʃato/ <château> [-0.2]
 ʧastˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-ʧastˈɛl > ʧastɛal	/ɛl/ > /ɛal/ in closed syllables
-ʧastɛal > ʧastɛaw	/l/ > /ɫ/ > /w/ in syllable coda
-ʧastɛaw > ʃastɛaw	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+ʧastˈɛl > ʧastˈɛal	/ɛl/ > /ɛal/ in closed syllables
+ʧastˈɛal > ʧastˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+ʧastˈɛaw > ʃastˈɛaw	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 2: MIDDLE FRENCH
-ʃastɛaw > ʃasto	/aw, ɛaw/ > /o/
+ʃastˈɛaw > ʃastˈo	/aw, ɛaw/ > /o/
+ʃastˈo > ʃasto	Loss of distinctive stress
 ʃasto		Final form
 
 <Old French "HUNT": /ʧaʦjˈer/ <chacier>
@@ -3110,11 +3125,12 @@ STAGE 2: MIDDLE FRENCH
 	>French: */ʃəvo/ - /ʃəvø/ <cheveu> [-0.25]
 ʧəvˈɛl		Etymon
 STAGE 1: LATE OLD FRENCH
-ʧəvˈɛl > ʧəvɛal	/ɛl/ > /ɛal/ in closed syllables
-ʧəvɛal > ʧəvɛaw	/l/ > /ɫ/ > /w/ in syllable coda
-ʧəvɛaw > ʃəvɛaw	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
+ʧəvˈɛl > ʧəvˈɛal	/ɛl/ > /ɛal/ in closed syllables
+ʧəvˈɛal > ʧəvˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
+ʧəvˈɛaw > ʃəvˈɛaw	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 2: MIDDLE FRENCH
-ʃəvɛaw > ʃəvo	/aw, ɛaw/ > /o/
+ʃəvˈɛaw > ʃəvˈo	/aw, ɛaw/ > /o/
+ʃəvˈo > ʃəvo	Loss of distinctive stress
 ʃəvo		Final form
 
 <Old French "MEAT": /ʧˈar/ <char>

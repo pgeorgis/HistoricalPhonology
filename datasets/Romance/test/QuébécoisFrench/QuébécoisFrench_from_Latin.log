@@ -1,10 +1,10 @@
-Latin > Québécois French: 25.4% [83/327]
-Average 10.9 innovations
-Average similarity of predicted forms to etyma: 65.74%
+Latin > Québécois French: 68.8% [225/327]
+Average 11.2 innovations
+Average similarity of predicted forms to etyma: 84.93%
 
-Québécois French phones: 22 consonants, 23 vowels
+Québécois French phones: 22 consonants, 22 vowels
 Consonants: b, d, f, j, k, l, m, n, p, s, t, v, w, z, ɡ, ɥ, ɲ, ʁ, ʃ, ʒ, ʣ, ʦ
-Vowels: a, aœ̯, ã, e, ẽɪ̯̃, i, o, oʊ̯, u, y, æɛ̯, øʏ̯, œ, œ̃ʏ̯̃, ɑ, ɑɔ̯, ɒ̃ʊ̯̃, ɔ, ɛ, ɛɪ̯, ɪ, ʊ, ʏ
+Vowels: a, aœ̯, ã, e, ẽɪ̯̃, i, o, oʊ̯, u, y, æɛ̯, øʏ̯, œ, œ̃ʏ̯̃, ɑ, ɑɔ̯, ɒ̃ʊ̯̃, ɔ, ɛ, ɪ, ʊ, ʏ
 
 <Latin "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>Québécois French: */ɛde/ - /æɛ̯de/ <aider> [-0.4]
@@ -60,7 +60,7 @@ aʒˈy > aʒy	Loss of distinctive stress
 aʒy		Final form
 
 <Latin "EQUAL": /ae̯kʷˈaːɫɛ̃/ <aequālem>
-	>Québécois French: */ɛjwal/ - /eɡal/ <égal> [-0.6]
+	>Québécois French: */æɛ̯jwal/ - /eɡal/ <égal> [-0.71]
 ae̯kʷˈaːɫɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ae̯kʷˈaːɫɛ̃ > ɛːkʷˈaːɫɛ̃	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
@@ -80,7 +80,9 @@ STAGE 5: OÏL-ARPITAN
 ɛjwˈaːl > ɛjwˈal	Loss of Gallo-Romance vowel length
 STAGE 6: MIDDLE FRENCH
 ɛjwˈal > ɛjwal	Loss of distinctive stress
-ɛjwal		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ɛjwal > æɛ̯jwal	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+æɛ̯jwal		Final form
 
 <Latin "SUMMER": /ae̯stˈaːtɛ̃ː/ <aestātem>
 	>Québécois French: /ete/ <été> (16 changes)
@@ -141,7 +143,7 @@ aɡɥiə > aɡɥi	Elision of final /ə/ except after illicit consonant clusters
 aɡɥi		Final form
 
 <Latin "CLAY": /arɡˈiːlʲlʲãː/ <*argillam>
-	>Québécois French: */aʁʒil/ - /aʁʒɪl/ <argile> [-0.2]
+	>Québécois French: /aʁʒɪl/ <argile> (14 changes)
 arɡˈiːlʲlʲãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 arɡˈiːlʲlʲãː > arɡˈilʲlʲã	Loss of vowel length distinctions
@@ -162,7 +164,9 @@ arʒˈilə > arʒilə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 arʒilə > aʁʒilə	/r/ > /ʁ/
 aʁʒilə > aʁʒil	Elision of final /ə/ except after illicit consonant clusters
-aʁʒil		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+aʁʒil > aʁʒɪl	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+aʁʒɪl		Final form
 
 <Latin "SPIDER": /arˈaːneãː/ <arāneam>
 	>Québécois French: */aʁaɲ/ - /aʁæɛ̯ɲe/ <araignée> [-0.57]
@@ -188,7 +192,7 @@ aʁaɲə > aʁaɲ	Elision of final /ə/ except after illicit consonant clusters
 aʁaɲ		Final form
 
 <Latin "EAR": /au̯rˈɪkʊɫãː/ <auriculam>
-	>Québécois French: */ɔʁɛj/ - /ɑɔ̯ʁæɛ̯j/ <oreille> [-0.5]
+	>Québécois French: /ɑɔ̯ʁæɛ̯j/ <oreille> (20 changes)
 au̯rˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 au̯rˈɪkʊɫãː > au̯rˈɪkʊɫã	Loss of vowel length distinctions
@@ -216,7 +220,10 @@ STAGE 8: MODERN FRENCH
 ɔʁeʎə > ɔʁejə	Merger of /ʎ/ with /j/
 ɔʁejə > ɔʁej	Elision of final /ə/ except after illicit consonant clusters
 ɔʁej > ɔʁɛj	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-ɔʁɛj		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ɔʁɛj > ɔʁæɛ̯j	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+ɔʁæɛ̯j > ɑɔ̯ʁæɛ̯j	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+ɑɔ̯ʁæɛ̯j		Final form
 
 <Latin "LISTEN": /au̯skʊɫtˈaːrɛ/ <auscultāre>
 	>Québécois French: /ekute/ <écouter> (17 changes)
@@ -250,7 +257,7 @@ eːkute > ekute	Loss of long vowels except /ɛː/
 ekute		Final form
 
 <Latin "BIRD": /awɪkˈɛlʲlʲʊ̃ː/ <avicellum>
-	>Québécois French: */waso/ - /wɛzoʊ̯/ <oiseau> [-0.67]
+	>Québécois French: */wɛsoʊ̯/ - /wɛzoʊ̯/ <oiseau> [-0.17]
 awɪkˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 awɪkˈɛlʲlʲʊ̃ː > awkˈɛlʲlʲʊ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -276,12 +283,12 @@ wɛsˈɛal > wɛsˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 8: MIDDLE FRENCH
 wɛsˈɛaw > wɛsˈo	/aw, ɛaw/ > /o/
 wɛsˈo > wɛso	Loss of distinctive stress
-STAGE 9: EARLY MODERN FRENCH
-wɛso > waso	/wɛ/ > /wa/
-waso		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+wɛso > wɛsoʊ̯	/o/ diphthongizes to /oʊ̯/
+wɛsoʊ̯		Final form
 
 <Latin "LAMB": /aŋnˈɛlʲlʲʊ̃ː/ <agnellum>
-	>Québécois French: */aɲo/ - /aɲoʊ̯/ <agneau> [-0.4]
+	>Québécois French: /aɲoʊ̯/ <agneau> (14 changes)
 aŋnˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aŋnˈɛlʲlʲʊ̃ː > aŋnˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -302,10 +309,12 @@ STAGE 7: MIDDLE FRENCH
 ãɲˈɛaw > ãɲˈo	/aw, ɛaw/ > /o/
 ãɲˈo > aɲˈo	Denasalization of nasal vowels in open syllables
 aɲˈo > aɲo	Loss of distinctive stress
-aɲo		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+aɲo > aɲoʊ̯	/o/ diphthongizes to /oʊ̯/
+aɲoʊ̯		Final form
 
 <Latin "RING": /aːnˈɛlʲlʲʊ̃ː/ <ānellum>
-	>Québécois French: */ano/ - /anoʊ̯/ <anneau> [-0.4]
+	>Québécois French: /anoʊ̯/ <anneau> (14 changes)
 aːnˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 aːnˈɛlʲlʲʊ̃ː > anˈɛlʲlʲʊ̃ː	Loss of vowel length distinctions
@@ -326,10 +335,12 @@ STAGE 7: MIDDLE FRENCH
 ãnˈɛaw > ãnˈo	/aw, ɛaw/ > /o/
 ãnˈo > anˈo	Denasalization of nasal vowels in open syllables
 anˈo > ano	Loss of distinctive stress
-ano		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ano > anoʊ̯	/o/ diphthongizes to /oʊ̯/
+anoʊ̯		Final form
 
 <Latin "SHEEP": /bɛrbˈeːkɛ̃ː/ <berbēcem>
-	>Québécois French: */bɛʁbwa/ - /bʁœbi/ <brebis> [-0.67]
+	>Québécois French: */bæɛ̯ʁbwɛ/ - /bʁœbi/ <brebis> [-0.75]
 bɛrbˈeːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bɛrbˈeːkɛ̃ː > bɛrbˈekɛ̃	Loss of vowel length distinctions
@@ -356,14 +367,15 @@ STAGE 8: MIDDLE FRENCH
 bɛrbwˈɛs̪ > bɛrbwɛs̪	Loss of distinctive stress
 bɛrbwɛs̪ > bɛrbwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 9: EARLY MODERN FRENCH
-bɛrbwɛs > bɛrbwas	/wɛ/ > /wa/
-bɛrbwas > bɛrbwa	Deletion of most final consonants
+bɛrbwɛs > bɛrbwɛ	Deletion of most final consonants
 STAGE 10: MODERN FRENCH
-bɛrbwa > bɛʁbwa	/r/ > /ʁ/
-bɛʁbwa		Final form
+bɛrbwɛ > bɛʁbwɛ	/r/ > /ʁ/
+STAGE 11: QUÉBÉCOIS FRENCH
+bɛʁbwɛ > bæɛ̯ʁbwɛ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+bæɛ̯ʁbwɛ		Final form
 
 <Latin "WHITE": /bɫˈaŋkʊ̃ː/ <blancum>
-	>Québécois French: */blɑ̃/ - /blã/ <blanc> [-0.25]
+	>Québécois French: /blã/ <blanc> (9 changes)
 bɫˈaŋkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bɫˈaŋkʊ̃ː > blˈaŋkʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -378,12 +390,10 @@ blˈaŋ > blˈãŋ	Vowel nasalization
 STAGE 5: MIDDLE FRENCH
 blˈãŋ > blãŋ	Loss of distinctive stress
 blãŋ > blã	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 6: MODERN METROPOLITAN FRENCH
-blã > blɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-blɑ̃		Final form
+blã		Final form
 
 <Latin "BATH": /bˈaneʊ̃ː/ <baneum>
-	>Québécois French: */bɛ̃/ - /bẽɪ̯̃/ <bain> [-0.67]
+	>Québécois French: /bẽɪ̯̃/ <bain> (14 changes)
 bˈaneʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈaneʊ̃ː > bˈanjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -403,10 +413,12 @@ bˈãjn > bˈɛ̃n	/aj/ > /ɛ/
 STAGE 6: MIDDLE FRENCH
 bˈɛ̃n > bɛ̃n	Loss of distinctive stress
 bɛ̃n > bɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-bɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+bɛ̃ > bẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+bẽɪ̯̃		Final form
 
 <Latin "LOW": /bˈassʊ̃ː/ <bassum>
-	>Québécois French: */ba/ - /bɑ/ <bas> [-0.5]
+	>Québécois French: /bɑ/ <bas> (8 changes)
 bˈassʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈassʊ̃ː > bˈassʊ	Loss of vowel nasalization
@@ -422,9 +434,7 @@ STAGE 6: MIDDLE FRENCH
 bˈɑs > bɑs	Loss of distinctive stress
 STAGE 7: EARLY MODERN FRENCH
 bɑs > bɑ	Deletion of most final consonants
-STAGE 8: MODERN METROPOLITAN FRENCH
-bɑ > ba	Metropolitan merger of /ɑ/ with /a/
-ba		Final form
+bɑ		Final form
 
 <Latin "GOOD (F.PL)": /bˈɔnaːs/ <bonās>
 	>Québécois French: /bɔn/ <bonnes> (13 changes)
@@ -476,7 +486,7 @@ bɔnə > bɔn	Elision of final /ə/ except after illicit consonant clusters
 bɔn		Final form
 
 <Latin "GOOD (M.PL)": /bˈɔnoːs/ <bonōs>
-	>Québécois French: */bɔ̃/ - /bɒ̃ʊ̯̃/ <bons> [-0.67]
+	>Québécois French: /bɒ̃ʊ̯̃/ <bons> (13 changes)
 bˈɔnoːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnoːs > bˈɔnos	Loss of vowel length distinctions
@@ -497,10 +507,12 @@ bˈɔ̃ns > bɔ̃ns	Loss of distinctive stress
 bɔ̃ns > bɔ̃s	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: EARLY MODERN FRENCH
 bɔ̃s > bɔ̃	Deletion of most final consonants
-bɔ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+bɔ̃ > bɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+bɒ̃ʊ̯̃		Final form
 
 <Latin "GOOD (M.SG)": /bˈɔnʊ̃ː/ <bonum>
-	>Québécois French: */bɔ̃/ - /bɒ̃ʊ̯̃/ <bon> [-0.67]
+	>Québécois French: /bɒ̃ʊ̯̃/ <bon> (14 changes)
 bˈɔnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɔnʊ̃ː > bˈɔnʊ	Loss of vowel nasalization
@@ -521,7 +533,9 @@ bwˈɛ̃n > bˈɔ̃n	/wẽ/ > /wɛ̃/ > /ɔ̃/
 STAGE 7: MIDDLE FRENCH
 bˈɔ̃n > bɔ̃n	Loss of distinctive stress
 bɔ̃n > bɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-bɔ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+bɔ̃ > bɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+bɒ̃ʊ̯̃		Final form
 
 <Latin "OX": /bˈɔwɛ̃ː/ <bovem>
 	>Québécois French: /bœf/ <bœuf> (13 changes)
@@ -567,7 +581,7 @@ bɛlə > bɛl	Elision of final /ə/ except after illicit consonant clusters
 bɛl		Final form
 
 <Latin "BEAUTIFUL (M)": /bˈɛlʲlʲʊ̃ː/ <bellum>
-	>Québécois French: */bo/ - /boʊ̯/ <beau> [-0.5]
+	>Québécois French: /boʊ̯/ <beau> (11 changes)
 bˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈɛlʲlʲʊ̃ː > bˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -584,10 +598,12 @@ bˈɛal > bˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 6: MIDDLE FRENCH
 bˈɛaw > bˈo	/aw, ɛaw/ > /o/
 bˈo > bo	Loss of distinctive stress
-bo		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+bo > boʊ̯	/o/ diphthongizes to /oʊ̯/
+boʊ̯		Final form
 
 <Latin "WELL (ADV)": /bˈɛnɛ/ <bene>
-	>Québécois French: */bjɛ̃/ - /bjẽɪ̯̃/ <bien> [-0.57]
+	>Québécois French: /bjẽɪ̯̃/ <bien> (9 changes)
 bˈɛnɛ		Etymon
 STAGE 1: GALLO-ROMANCE
 bˈɛnɛ > bˈɛːnɛ	Lengthening of vowels in stressed, open syllables
@@ -601,10 +617,12 @@ bjˈẽn > bjˈɛ̃n	/e/ > /ɛ/ in certain closed syllables
 STAGE 4: MIDDLE FRENCH
 bjˈɛ̃n > bjɛ̃n	Loss of distinctive stress
 bjɛ̃n > bjɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-bjɛ̃		Final form
+STAGE 5: QUÉBÉCOIS FRENCH
+bjɛ̃ > bjẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+bjẽɪ̯̃		Final form
 
 <Latin "DRINK": /bˈɪbɛrɛ/ <bibere>
-	>Québécois French: */bwaʁ/ - /bwɛʁ/ <boire> [-0.25]
+	>Québécois French: /bwɛʁ/ <boire> (14 changes)
 bˈɪbɛrɛ		Etymon
 STAGE 1: WESTERN ROMANCE
 bˈɪbɛrɛ > bˈebɛrɛ	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -624,15 +642,13 @@ bˈojvrə > bˈojrə	Verbal infinitives in /-vrə/ > /-rə/
 bˈojrə > bwˈɛrə	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 bwˈɛrə > bwɛrə	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-bwɛrə > bwarə	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-bwarə > bwaʁə	/r/ > /ʁ/
-bwaʁə > bwaʁ	Elision of final /ə/ except after illicit consonant clusters
-bwaʁ		Final form
+STAGE 7: MODERN FRENCH
+bwɛrə > bwɛʁə	/r/ > /ʁ/
+bwɛʁə > bwɛʁ	Elision of final /ə/ except after illicit consonant clusters
+bwɛʁ		Final form
 
 <Latin "MOUTH": /bˈʊkkãː/ <bucca>
-	>Québécois French: */buʃ/ - /bʊʃ/ <bouche> [-0.33]
+	>Québécois French: /bʊʃ/ <bouche> (11 changes)
 bˈʊkkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 bˈʊkkãː > bˈʊkkã	Loss of vowel length distinctions
@@ -652,10 +668,12 @@ STAGE 7: MIDDLE FRENCH
 bˈuʃə > buʃə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 buʃə > buʃ	Elision of final /ə/ except after illicit consonant clusters
-buʃ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+buʃ > bʊʃ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+bʊʃ		Final form
 
 <Latin "DAY": /diˈʊrnʊ̃ː/ <diurnum>
-	>Québécois French: /ʒuʁ/ <jour> (13 changes)
+	>Québécois French: /ʒʊʁ/ <jour> (14 changes)
 diˈʊrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 diˈʊrnʊ̃ː > djˈʊrnʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -675,10 +693,12 @@ STAGE 5: MIDDLE FRENCH
 ʒˈur > ʒur	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 ʒur > ʒuʁ	/r/ > /ʁ/
-ʒuʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ʒuʁ > ʒʊʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʒʊʁ		Final form
 
 <Latin "DRAGON": /drakˈoːnɛ̃ː/ <dracōnem>
-	>Québécois French: */dʁaɡɔ̃/ - /dʁaɡɒ̃ʊ̯̃/ <dragon> [-0.44]
+	>Québécois French: /dʁaɡɒ̃ʊ̯̃/ <dragon> (13 changes)
 drakˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 drakˈoːnɛ̃ː > drakˈonɛ̃	Loss of vowel length distinctions
@@ -699,10 +719,12 @@ draɡˈɔ̃n > draɡɔ̃n	Loss of distinctive stress
 draɡɔ̃n > draɡɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 draɡɔ̃ > dʁaɡɔ̃	/r/ > /ʁ/
-dʁaɡɔ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+dʁaɡɔ̃ > dʁaɡɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+dʁaɡɒ̃ʊ̯̃		Final form
 
 <Latin "TWELVE": /duˈɔdɛkɪ̃/ <duodecim>
-	>Québécois French: /duz/ <douze> (18 changes)
+	>Québécois French: /dʊz/ <douze> (19 changes)
 duˈɔdɛkɪ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 duˈɔdɛkɪ̃ > dˈɔdɛkɪ̃	/uɔ/ > /ɔ/
@@ -731,10 +753,12 @@ dˈuz̪ə > duz̪ə	Loss of distinctive stress
 duz̪ə > duzə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 9: MODERN FRENCH
 duzə > duz	Elision of final /ə/ except after illicit consonant clusters
-duz		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+duz > dʊz	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+dʊz		Final form
 
 <Latin "SLEEP": /dɔrmˈiːrɛ/ <dormīre>
-	>Québécois French: */dɔʁmiʁ/ - /dɑɔ̯ʁmiʁ/ <dormir> [-0.25]
+	>Québécois French: /dɑɔ̯ʁmɪʁ/ <dormir> (8 changes)
 dɔrmˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dɔrmˈiːrɛ > dɔrmˈirɛ	Loss of vowel length distinctions
@@ -747,10 +771,13 @@ STAGE 4: MIDDLE FRENCH
 dɔrmˈir > dɔrmir	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 dɔrmir > dɔʁmiʁ	/r/ > /ʁ/
-dɔʁmiʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+dɔʁmiʁ > dɑɔ̯ʁmiʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+dɑɔ̯ʁmiʁ > dɑɔ̯ʁmɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+dɑɔ̯ʁmɪʁ		Final form
 
 <Latin "GOD": /dˈeʊs/ <deus>
-	>Québécois French: */dwa/ - /ʣjøʏ̯/ <dieu> [-1.0]
+	>Québécois French: */dwɛ/ - /ʣjøʏ̯/ <dieu> [-1.0]
 dˈeʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 dˈeʊs > dˈeos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -767,12 +794,11 @@ dˈojs > dwˈɛs	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 dwˈɛs > dwɛs	Loss of distinctive stress
 STAGE 7: EARLY MODERN FRENCH
-dwɛs > dwas	/wɛ/ > /wa/
-dwas > dwa	Deletion of most final consonants
-dwa		Final form
+dwɛs > dwɛ	Deletion of most final consonants
+dwɛ		Final form
 
 <Latin "SAY-1SG": /dˈiːkoː/ <dīcō>
-	>Québécois French: */di/ - /ʣi/ <dis> [-0.5]
+	>Québécois French: /ʣi/ <dis> (11 changes)
 dˈiːkoː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiːkoː > dˈiko	Loss of vowel length distinctions
@@ -791,10 +817,12 @@ STAGE 6: OLD FRENCH
 dˈiç > dˈi	Loss of velar fricatives /ɣ, x, ç/
 STAGE 7: MIDDLE FRENCH
 dˈi > di	Loss of distinctive stress
-di		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+di > ʣi	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʣi		Final form
 
 <Latin "SAY-INF": /dˈiːrɛ/ <dīre>
-	>Québécois French: */diʁ/ - /ʣiʁ/ <dire> [-0.33]
+	>Québécois French: /ʣɪʁ/ <dire> (8 changes)
 dˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈiːrɛ > dˈirɛ	Loss of vowel length distinctions
@@ -807,7 +835,10 @@ STAGE 4: MIDDLE FRENCH
 dˈir > dir	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 dir > diʁ	/r/ > /ʁ/
-diʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+diʁ > ʣiʁ	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʣiʁ > ʣɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʣɪʁ		Final form
 
 <Latin "GIVE-3SG": /dˈoːnat/ <dōnat>
 	>Québécois French: /dɔn/ <donne> (11 changes)
@@ -833,7 +864,7 @@ dɔnə > dɔn	Elision of final /ə/ except after illicit consonant clusters
 dɔn		Final form
 
 <Latin "GIFT": /dˈoːnʊ̃ː/ <dōnum>
-	>Québécois French: */dɔ̃/ - /dɒ̃ʊ̯̃/ <don> [-0.67]
+	>Québécois French: /dɒ̃ʊ̯̃/ <don> (13 changes)
 dˈoːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈoːnʊ̃ː > dˈonʊ̃ː	Loss of vowel length distinctions
@@ -852,10 +883,12 @@ STAGE 6: MIDDLE FRENCH
 dˈũn > dˈɔ̃n	/ũ/ > /õ/ > /ɔ̃/
 dˈɔ̃n > dɔ̃n	Loss of distinctive stress
 dɔ̃n > dɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-dɔ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+dɔ̃ > dɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+dɒ̃ʊ̯̃		Final form
 
 <Latin "TWO (F)": /dˈuaːs/ <duās>
-	>Québécois French: */dy/ - /døʏ̯/ <deux> [-0.75]
+	>Québécois French: */ʣy/ - /døʏ̯/ <deux> [-1.0]
 dˈuaːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈuaːs > dˈuas	Loss of vowel length distinctions
@@ -872,7 +905,9 @@ STAGE 6: EARLY MODERN FRENCH
 dyəs > dyə	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
 dyə > dy	Elision of final /ə/ except after illicit consonant clusters
-dy		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+dy > ʣy	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʣy		Final form
 
 <Latin "LADY": /dˈɔmɪnãː/ <dominam>
 	>Québécois French: */dɔm/ - /dam/ <dame> [-0.33]
@@ -898,7 +933,7 @@ dɔmə > dɔm	Elision of final /ə/ except after illicit consonant clusters
 dɔm		Final form
 
 <Latin "TEN": /dˈɛkɛ̃ː/ <decem>
-	>Québécois French: */di/ - /ʣɪs~ʣi/ <dix~dix> [-0.5]
+	>Québécois French: /ʣi/ <dix> (17 changes)
 dˈɛkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɛkɛ̃ː > dˈɛkɛ̃	Loss of vowel length distinctions
@@ -924,10 +959,12 @@ dˈis̪ > dis̪	Loss of distinctive stress
 dis̪ > dis	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 8: EARLY MODERN FRENCH
 dis > di	Deletion of most final consonants
-di		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+di > ʣi	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʣi		Final form
 
 <Latin "TOOTH": /dˈɛntɛ̃ː/ <dentem>
-	>Québécois French: */dɑ̃/ - /dã/ <dent> [-0.33]
+	>Québécois French: /dã/ <dent> (8 changes)
 dˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɛntɛ̃ː > dˈɛntɛ̃	Loss of vowel length distinctions
@@ -943,12 +980,10 @@ dˈãnt > dãnt	Loss of distinctive stress
 dãnt > dãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 6: EARLY MODERN FRENCH
 dãt > dã	Deletion of most final consonants
-STAGE 7: MODERN METROPOLITAN FRENCH
-dã > dɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-dɑ̃		Final form
+dã		Final form
 
 <Latin "FINGER": /dˈɪɡɪtʊ̃ː/ <digitum>
-	>Québécois French: */dwa/ - /dwɛ/ <doigt> [-0.33]
+	>Québécois French: /dwɛ/ <doigt> (16 changes)
 dˈɪɡɪtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 dˈɪɡɪtʊ̃ː > dˈɪɡɪtʊ	Loss of vowel nasalization
@@ -973,9 +1008,8 @@ dˈojt > dwˈɛt	/oj, ɔj/ > /wɛ/
 STAGE 9: MIDDLE FRENCH
 dwˈɛt > dwɛt	Loss of distinctive stress
 STAGE 10: EARLY MODERN FRENCH
-dwɛt > dwat	/wɛ/ > /wa/
-dwat > dwa	Deletion of most final consonants
-dwa		Final form
+dwɛt > dwɛ	Deletion of most final consonants
+dwɛ		Final form
 
 <Latin "SWEET": /dˈʊɫkɛ̃ː/ <dulcem>
 	>Québécois French: /du/ <doux> (15 changes)
@@ -1006,7 +1040,7 @@ dus > du	Deletion of most final consonants
 du		Final form
 
 <Latin "FLOUR": /farˈiːnãː/ <farīnam>
-	>Québécois French: */faʁin/ - /faʁɪn/ <farine> [-0.2]
+	>Québécois French: /faʁɪn/ <farine> (11 changes)
 farˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 farˈiːnãː > farˈinã	Loss of vowel length distinctions
@@ -1024,7 +1058,9 @@ farˈinə > farinə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 farinə > faʁinə	/r/ > /ʁ/
 faʁinə > faʁin	Elision of final /ə/ except after illicit consonant clusters
-faʁin		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+faʁin > faʁɪn	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+faʁɪn		Final form
 
 <Latin "STRING": /filʲikˈɛlʲlʲãː/ <filicellam>
 	>Québécois French: /fisɛl/ <ficelle> (15 changes)
@@ -1055,7 +1091,7 @@ fisɛlə > fisɛl	Elision of final /ə/ except after illicit consonant clusters
 fisɛl		Final form
 
 <Latin "BROTHER": /frˈaːtrɛ̃ː/ <frātrem>
-	>Québécois French: */fʁɛʁ/ - /fʁæɛ̯ʁ/ <frère> [-0.33]
+	>Québécois French: /fʁæɛ̯ʁ/ <frère> (13 changes)
 frˈaːtrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 frˈaːtrɛ̃ː > frˈatrɛ̃	Loss of vowel length distinctions
@@ -1077,10 +1113,12 @@ frˈɛrə > frɛrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 frɛrə > fʁɛʁə	/r/ > /ʁ/
 fʁɛʁə > fʁɛʁ	Elision of final /ə/ except after illicit consonant clusters
-fʁɛʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+fʁɛʁ > fʁæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+fʁæɛ̯ʁ		Final form
 
 <Latin "COLD": /frˈiːɡɪdʊ̃ː/ <frīgidum>
-	>Québécois French: */fʁwa/ - /fʁwɛ/ <froid> [-0.25]
+	>Québécois French: */fʁwe/ - /fʁwɛ/ <froid> [-0.25]
 frˈiːɡɪdʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 frˈiːɡɪdʊ̃ː > frˈiɡɪdʊ̃ː	Loss of vowel length distinctions
@@ -1108,10 +1146,10 @@ frˈoj > frwˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 9: MIDDLE FRENCH
 frwˈɛ > frwɛ	Loss of distinctive stress
 STAGE 10: EARLY MODERN FRENCH
-frwɛ > frwa	/wɛ/ > /wa/
+frwɛ > frwe	Raise /ɛ, œ/ > /e, ø/ word-finally
 STAGE 11: MODERN FRENCH
-frwa > fʁwa	/r/ > /ʁ/
-fʁwa		Final form
+frwe > fʁwe	/r/ > /ʁ/
+fʁwe		Final form
 
 <Latin "FRUIT": /frˈuːktʊ̃ː/ <frūctum>
 	>Québécois French: /fʁɥi/ <fruit> (13 changes)
@@ -1246,7 +1284,7 @@ fɛs > fɛ	Deletion of most final consonants
 fɛ		Final form
 
 <Latin "HUNGER": /fˈamɛ̃ː/ <famem>
-	>Québécois French: */fɛ̃/ - /fẽɪ̯̃/ <faim> [-0.67]
+	>Québécois French: /fẽɪ̯̃/ <faim> (11 changes)
 fˈamɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈamɛ̃ː > fˈamɛ̃	Loss of vowel length distinctions
@@ -1263,10 +1301,12 @@ fˈãjm > fˈɛ̃m	/aj/ > /ɛ/
 STAGE 5: MIDDLE FRENCH
 fˈɛ̃m > fɛ̃m	Loss of distinctive stress
 fɛ̃m > fɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-fɛ̃		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɛ̃ > fẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+fẽɪ̯̃		Final form
 
 <Latin "DO": /fˈarɛ/ <fare>
-	>Québécois French: */fɛʁ/ - /fæɛ̯ʁ/ <faire> [-0.4]
+	>Québécois French: /fæɛ̯ʁ/ <faire> (8 changes)
 fˈarɛ		Etymon
 STAGE 1: GALLO-ROMANCE
 fˈarɛ > fˈaːrɛ	Lengthening of vowels in stressed, open syllables
@@ -1280,10 +1320,12 @@ STAGE 4: MIDDLE FRENCH
 fˈɛr > fɛr	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 fɛr > fɛʁ	/r/ > /ʁ/
-fɛʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɛʁ > fæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+fæɛ̯ʁ		Final form
 
 <Latin "FALSE": /fˈaɫsʊ̃ː/ <falsum>
-	>Québécois French: */fo/ - /foʊ̯/ <faux> [-0.5]
+	>Québécois French: /foʊ̯/ <faux> (10 changes)
 fˈaɫsʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈaɫsʊ̃ː > fˈalsʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1299,7 +1341,9 @@ fˈaws > fˈos	/aw, ɛaw/ > /o/
 fˈos > fos	Loss of distinctive stress
 STAGE 6: EARLY MODERN FRENCH
 fos > fo	Deletion of most final consonants
-fo		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+fo > foʊ̯	/o/ diphthongizes to /oʊ̯/
+foʊ̯		Final form
 
 <Latin "FATE": /fˈaːtãː/ <fātam>
 	>Québécois French: /fe/ <fée> (13 changes)
@@ -1351,7 +1395,7 @@ famə > fam	Elision of final /ə/ except after illicit consonant clusters
 fam		Final form
 
 <Latin "LIVER": /fˈiːkaːtʊ̃ː/ <fīcātum>
-	>Québécois French: */fwa/ - /fwɛ/ <foie> [-0.33]
+	>Québécois French: /fwɛ/ <foie> (18 changes)
 fˈiːkaːtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːkaːtʊ̃ː > fˈikatʊ̃ː	Loss of vowel length distinctions
@@ -1377,11 +1421,9 @@ STAGE 7: LATE OLD FRENCH
 fˈojə > fwˈɛə	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 fwˈɛə > fwɛə	Loss of distinctive stress
-STAGE 9: EARLY MODERN FRENCH
-fwɛə > fwaə	/wɛ/ > /wa/
-STAGE 10: MODERN FRENCH
-fwaə > fwa	Elision of final /ə/ except after illicit consonant clusters
-fwa		Final form
+STAGE 9: MODERN FRENCH
+fwɛə > fwɛ	Elision of final /ə/ except after illicit consonant clusters
+fwɛ		Final form
 
 <Latin "DAUGHTER": /fˈiːlʲiãː/ <fīliam>
 	>Québécois French: */fij/ - /fɪj/ <fille> [-0.33]
@@ -1434,7 +1476,7 @@ fis > fi	Deletion of most final consonants
 fi		Final form
 
 <Latin "END": /fˈiːnɛ̃ː/ <fīnem>
-	>Québécois French: */fɛ̃/ - /fẽɪ̯̃/ <fin> [-0.67]
+	>Québécois French: /fẽɪ̯̃/ <fin> (10 changes)
 fˈiːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːnɛ̃ː > fˈinɛ̃	Loss of vowel length distinctions
@@ -1450,10 +1492,12 @@ fˈĩn > fĩn	Loss of distinctive stress
 fĩn > fĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 5: MODERN FRENCH
 fĩ > fɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-fɛ̃		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɛ̃ > fẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+fẽɪ̯̃		Final form
 
 <Latin "THIN": /fˈiːnʊ̃ː/ <*fīnum>
-	>Québécois French: */fɛ̃/ - /fẽɪ̯̃/ <fin> [-0.67]
+	>Québécois French: /fẽɪ̯̃/ <fin> (12 changes)
 fˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈiːnʊ̃ː > fˈinʊ̃ː	Loss of vowel length distinctions
@@ -1471,7 +1515,9 @@ fˈĩn > fĩn	Loss of distinctive stress
 fĩn > fĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 6: MODERN FRENCH
 fĩ > fɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-fɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+fɛ̃ > fẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+fẽɪ̯̃		Final form
 
 <Latin "STRING": /fˈiːɫʊ̃ː/ <filum>
 	>Québécois French: */fi/ - /fɪl/ <fil> [-0.67]
@@ -1495,7 +1541,7 @@ fˈi > fi	Loss of distinctive stress
 fi		Final form
 
 <Latin "FIRE": /fˈɔkʊ̃ː/ <focum>
-	>Québécois French: */fø/ - /føʏ̯/ <feu> [-0.5]
+	>Québécois French: */fœ/ - /føʏ̯/ <feu> [-0.75]
 fˈɔkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔkʊ̃ː > fˈɔkʊ	Loss of vowel nasalization
@@ -1521,9 +1567,7 @@ STAGE 8: MIDDLE FRENCH
 fˈœː > fœː	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 fœː > fœ	Loss of long vowels except /ɛː/
-STAGE 10: MODERN METROPOLITAN FRENCH
-fœ > fø	Metropolitan merger of word final /œ/ with /ø/
-fø		Final form
+fœ		Final form
 
 <Latin "LEAF": /fˈɔlʲiãː/ <foliam>
 	>Québécois French: /fœj/ <feuille> (15 changes)
@@ -1571,7 +1615,7 @@ fˈu > fu	Loss of distinctive stress
 fu		Final form
 
 <Latin "STRENGTH": /fˈɔrtiãː/ <*fortiam>
-	>Québécois French: */fɔʁs/ - /fɑɔ̯ʁs/ <force> [-0.33]
+	>Québécois French: /fɑɔ̯ʁs/ <force> (13 changes)
 fˈɔrtiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔrtiãː > fˈɔrtiã	Loss of vowel length distinctions
@@ -1592,10 +1636,12 @@ fɔrs̪ə > fɔrsə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/
 STAGE 7: MODERN FRENCH
 fɔrsə > fɔʁsə	/r/ > /ʁ/
 fɔʁsə > fɔʁs	Elision of final /ə/ except after illicit consonant clusters
-fɔʁs		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+fɔʁs > fɑɔ̯ʁs	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+fɑɔ̯ʁs		Final form
 
 <Latin "STRONG": /fˈɔrtɛ̃ː/ <fortem>
-	>Québécois French: */fɔʁ/ - /fɑɔ̯ʁ/ <fort> [-0.4]
+	>Québécois French: /fɑɔ̯ʁ/ <fort> (7 changes)
 fˈɔrtɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɔrtɛ̃ː > fˈɔrtɛ̃	Loss of vowel length distinctions
@@ -1608,10 +1654,12 @@ STAGE 4: EARLY MODERN FRENCH
 fɔrt > fɔr	Deletion of most final consonants
 STAGE 5: MODERN FRENCH
 fɔr > fɔʁ	/r/ > /ʁ/
-fɔʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɔʁ > fɑɔ̯ʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+fɑɔ̯ʁ		Final form
 
 <Latin "IRON": /fˈɛrrʊ̃ː/ <ferrum>
-	>Québécois French: */fɛʁ/ - /fæɛ̯ʁ/ <fer> [-0.4]
+	>Québécois French: /fæɛ̯ʁ/ <fer> (7 changes)
 fˈɛrrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɛrrʊ̃ː > fˈɛrrʊ	Loss of vowel nasalization
@@ -1623,10 +1671,12 @@ STAGE 4: MIDDLE FRENCH
 fˈɛrr > fɛrr	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 fɛrr > fɛʁ	/r/ > /ʁ/
-fɛʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɛʁ > fæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+fæɛ̯ʁ		Final form
 
 <Latin "PARTY": /fˈɛstãː/ <festam>
-	>Québécois French: */fɛt/ - /fɛɪ̯t/ <fête> [-0.4]
+	>Québécois French: /fæɛ̯t/ <fête> (8 changes)
 fˈɛstãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 fˈɛstãː > fˈɛstã	Loss of vowel length distinctions
@@ -1640,11 +1690,12 @@ STAGE 4: MIDDLE FRENCH
 fˈɛːtə > fɛːtə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 fɛːtə > fɛːt	Elision of final /ə/ except after illicit consonant clusters
-fɛːt > fɛt	Metropolitan merger of /ɛː/ with /ɛ/
-fɛt		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+fɛːt > fæɛ̯t	/ɛː/ diphthongizes to /æɛ̯/
+fæɛ̯t		Final form
 
 <Latin "WINTER": /hiːbˈɛrnʊ̃ː/ <hībernum>
-	>Québécois French: */ivɛʁ/ - /ivæɛ̯ʁ/ <hiver> [-0.33]
+	>Québécois French: /ivæɛ̯ʁ/ <hiver> (12 changes)
 hiːbˈɛrnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hiːbˈɛrnʊ̃ː > hibˈɛrnʊ̃ː	Loss of vowel length distinctions
@@ -1663,7 +1714,9 @@ STAGE 6: MIDDLE FRENCH
 ivˈɛr > ivɛr	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 ivɛr > ivɛʁ	/r/ > /ʁ/
-ivɛʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ivɛʁ > ivæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+ivæɛ̯ʁ		Final form
 
 <Latin "MAN": /hˈɔmɪnɛ̃ː/ <hominem>
 	>Québécois French: /ɔm/ <homme> (14 changes)
@@ -1693,7 +1746,7 @@ STAGE 8: MODERN FRENCH
 ɔm		Final form
 
 <Latin "GRASS": /hˈɛrbãː/ <herbam>
-	>Québécois French: */ɛʁb/ - /æɛ̯ʁb/ <herbe> [-0.4]
+	>Québécois French: /æɛ̯ʁb/ <herbe> (8 changes)
 hˈɛrbãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 hˈɛrbãː > hˈɛrbã	Loss of vowel length distinctions
@@ -1706,10 +1759,12 @@ STAGE 3: MIDDLE FRENCH
 STAGE 4: MODERN FRENCH
 ɛrbə > ɛʁbə	/r/ > /ʁ/
 ɛʁbə > ɛʁb	Elision of final /ə/ except after illicit consonant clusters
-ɛʁb		Final form
+STAGE 5: QUÉBÉCOIS FRENCH
+ɛʁb > æɛ̯ʁb	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+æɛ̯ʁb		Final form
 
 <Latin "YOUNG": /jˈuwɛnɛ̃ː/ <iuvenem>
-	>Québécois French: */ʒuvə̃/ - /ʒœn/ <jeune> [-0.8]
+	>Québécois French: */ʒuvœ̃/ - /ʒœn/ <jeune> [-0.6]
 jˈuwɛnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuwɛnɛ̃ː > jˈuβɛnɛ̃ː	Pre-vocalic /w/ > /β/
@@ -1735,10 +1790,12 @@ STAGE 6: LATE OLD FRENCH
 STAGE 7: MIDDLE FRENCH
 ʒˈuvə̃n > ʒuvə̃n	Loss of distinctive stress
 ʒuvə̃n > ʒuvə̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-ʒuvə̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ʒuvə̃ > ʒuvœ̃	/ə/ > /œ/
+ʒuvœ̃		Final form
 
 <Latin "JUDGE": /jˈuːdɪkɛ̃ː/ <iūdicem>
-	>Québécois French: */ʒyz/ - /ʒyʒ/ <juge> [-0.33]
+	>Québécois French: */ʒʏz/ - /ʒʏʒ/ <juge> [-0.33]
 jˈuːdɪkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːdɪkɛ̃ː > jˈudɪkɛ̃	Loss of vowel length distinctions
@@ -1767,10 +1824,12 @@ STAGE 8: MIDDLE FRENCH
 ʒyz̪ə > ʒyzə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 9: MODERN FRENCH
 ʒyzə > ʒyz	Elision of final /ə/ except after illicit consonant clusters
-ʒyz		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʒyz > ʒʏz	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʒʏz		Final form
 
 <Latin "JUNE": /jˈuːniʊ̃ː/ <iūnium>
-	>Québécois French: */ʒɥɛ̃/ - /ʒɥẽɪ̯̃/ <juin> [-0.57]
+	>Québécois French: /ʒɥẽɪ̯̃/ <juin> (20 changes)
 jˈuːniʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːniʊ̃ː > jˈuniʊ̃ː	Loss of vowel length distinctions
@@ -1797,10 +1856,12 @@ STAGE 7: MIDDLE FRENCH
 ʒɥĩn > ʒɥĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 8: MODERN FRENCH
 ʒɥĩ > ʒɥɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-ʒɥɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʒɥɛ̃ > ʒɥẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʒɥẽɪ̯̃		Final form
 
 <Latin "JOINED": /jˈuːŋktʊ̃ː/ <iūnctum>
-	>Québécois French: */ʒwɛ̃/ - /ʒwẽɪ̯̃/ <joint> [-0.57]
+	>Québécois French: /ʒwẽɪ̯̃/ <joint> (18 changes)
 jˈuːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈuːŋktʊ̃ː > jˈuŋktʊ̃ː	Loss of vowel length distinctions
@@ -1825,10 +1886,12 @@ STAGE 7: EARLY MODERN FRENCH
 ʒwĩt > ʒwĩ	Deletion of most final consonants
 STAGE 8: MODERN FRENCH
 ʒwĩ > ʒwɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-ʒwɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʒwɛ̃ > ʒwẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʒwẽɪ̯̃		Final form
 
 <Latin "GAME": /jˈɔkʊ̃ː/ <iocum>
-	>Québécois French: */ʒø/ - /ʒøʏ̯/ <jeu> [-0.5]
+	>Québécois French: */ʒœ/ - /ʒøʏ̯/ <jeu> [-0.75]
 jˈɔkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 jˈɔkʊ̃ː > jˈɔkʊ	Loss of vowel nasalization
@@ -1856,12 +1919,10 @@ STAGE 8: MIDDLE FRENCH
 ʒˈœː > ʒœː	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʒœː > ʒœ	Loss of long vowels except /ɛː/
-STAGE 10: MODERN METROPOLITAN FRENCH
-ʒœ > ʒø	Metropolitan merger of word final /œ/ with /ø/
-ʒø		Final form
+ʒœ		Final form
 
 <Latin "HORSE": /kabˈalʲlʲʊ̃ː/ <caballum>
-	>Québécois French: */ʃəval/ - /ʃœval/ <cheval> [-0.2]
+	>Québécois French: /ʃœval/ <cheval> (15 changes)
 kabˈalʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kabˈalʲlʲʊ̃ː > kabˈallʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -1884,10 +1945,12 @@ STAGE 7: LATE OLD FRENCH
 ʧəvˈal > ʃəvˈal	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 8: MIDDLE FRENCH
 ʃəvˈal > ʃəval	Loss of distinctive stress
-ʃəval		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʃəval > ʃœval	/ə/ > /œ/
+ʃœval		Final form
 
 <Latin "CHANGE": /kambiˈaːrɛ/ <cambiāre>
-	>Québécois French: */ʃɑ̃ʒe/ - /ʃãʒe/ <changer> [-0.2]
+	>Québécois French: /ʃãʒe/ <changer> (18 changes)
 kambiˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kambiˈaːrɛ > kambiˈarɛ	Loss of vowel length distinctions
@@ -1913,12 +1976,10 @@ STAGE 6: LATE OLD FRENCH
 STAGE 7: MIDDLE FRENCH
 ʃãmʒˈe > ʃãmʒe	Loss of distinctive stress
 ʃãmʒe > ʃãʒe	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 8: MODERN METROPOLITAN FRENCH
-ʃãʒe > ʃɑ̃ʒe	Metropolitan backing: /ã/ > /ɑ̃/
-ʃɑ̃ʒe		Final form
+ʃãʒe		Final form
 
 <Latin "SING": /kantˈaːrɛ/ <cantāre>
-	>Québécois French: */ʃɑ̃te/ - /ʃãte/ <chanter> [-0.2]
+	>Québécois French: /ʃãte/ <chanter> (12 changes)
 kantˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kantˈaːrɛ > kantˈarɛ	Loss of vowel length distinctions
@@ -1939,9 +2000,7 @@ STAGE 6: LATE OLD FRENCH
 STAGE 7: MIDDLE FRENCH
 ʃãntˈe > ʃãnte	Loss of distinctive stress
 ʃãnte > ʃãte	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 8: MODERN METROPOLITAN FRENCH
-ʃãte > ʃɑ̃te	Metropolitan backing: /ã/ > /ɑ̃/
-ʃɑ̃te		Final form
+ʃãte		Final form
 
 <Latin "HUNT": /kaptiˈaːrɛ/ <captiāre>
 	>Québécois French: /ʃase/ <chasser> (20 changes)
@@ -1976,7 +2035,7 @@ STAGE 8: MIDDLE FRENCH
 ʃase		Final form
 
 <Latin "HAIR": /kapˈɪlʲlʲʊ̃ː/ <capillum>
-	>Québécois French: */ʃəvø/ - /ʃœvøʏ̯/ <cheveu> [-0.5]
+	>Québécois French: */ʃœvø/ - /ʃœvøʏ̯/ <cheveu> [-0.33]
 kapˈɪlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kapˈɪlʲlʲʊ̃ː > kapˈɪllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -2000,10 +2059,12 @@ STAGE 7: LATE OLD FRENCH
 ʧəvɛw > ʃəvɛw	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 8: EARLY MODERN FRENCH
 ʃəvɛw > ʃəvø	/ɛw/ > /ø/ in late closed syllables
-ʃəvø		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʃəvø > ʃœvø	/ə/ > /œ/
+ʃœvø		Final form
 
 <Latin "CASTLE": /kastˈɛlʲlʲʊ̃ː/ <castellum>
-	>Québécois French: */ʃato/ - /ʃɑtoʊ̯/ <château> [-0.5]
+	>Québécois French: /ʃɑtoʊ̯/ <château> (18 changes)
 kastˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kastˈɛlʲlʲʊ̃ː > kastˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -2030,12 +2091,12 @@ STAGE 8: MIDDLE FRENCH
 ʃɑːtˈo > ʃɑːto	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʃɑːto > ʃɑto	Loss of long vowels except /ɛː/
-STAGE 10: MODERN METROPOLITAN FRENCH
-ʃɑto > ʃato	Metropolitan merger of /ɑ/ with /a/
-ʃato		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʃɑto > ʃɑtoʊ̯	/o/ diphthongizes to /oʊ̯/
+ʃɑtoʊ̯		Final form
 
 <Latin "CHAIN": /katˈeːnãː/ <catēnam>
-	>Québécois French: */ʃɛn/ - /ʃæɛ̯n/ <chaîne> [-0.4]
+	>Québécois French: /ʃæɛ̯n/ <chaîne> (19 changes)
 katˈeːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 katˈeːnãː > katˈenã	Loss of vowel length distinctions
@@ -2064,11 +2125,12 @@ STAGE 8: MIDDLE FRENCH
 ʃˈɛːnə > ʃɛːnə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʃɛːnə > ʃɛːn	Elision of final /ə/ except after illicit consonant clusters
-ʃɛːn > ʃɛn	Metropolitan merger of /ɛː/ with /ɛ/
-ʃɛn		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʃɛːn > ʃæɛ̯n	/ɛː/ diphthongizes to /æɛ̯/
+ʃæɛ̯n		Final form
 
 <Latin "CITY": /kiːwɪtˈaːtɛ̃ː/ <cīvitātem>
-	>Québécois French: */swate/ - /site/ <cité> [-0.4]
+	>Québécois French: */swɛte/ - /site/ <cité> [-0.4]
 kiːwɪtˈaːtɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kiːwɪtˈaːtɛ̃ː > kiːwtˈaːtɛ̃ː	Intertonic vowel deleted between glide and obstruent
@@ -2101,9 +2163,7 @@ STAGE 8: LATE OLD FRENCH
 STAGE 9: MIDDLE FRENCH
 s̪wɛtˈe > s̪wɛte	Loss of distinctive stress
 s̪wɛte > swɛte	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
-STAGE 10: EARLY MODERN FRENCH
-swɛte > swate	/wɛ/ > /wa/
-swate		Final form
+swɛte		Final form
 
 <Latin "COLOR": /koɫˈoːrɛ̃ː/ <colōrem>
 	>Québécois French: */kulœʁ/ - /kulaœ̯ʁ/ <couleur> [-0.29]
@@ -2131,7 +2191,7 @@ kulœːʁ > kulœʁ	Loss of long vowels except /ɛː/
 kulœʁ		Final form
 
 <Latin "BELIEVE": /krˈeːdɛrɛ/ <crēdere>
-	>Québécois French: */kʁwaʁ/ - /kʁwɛʁ/ <croire> [-0.2]
+	>Québécois French: /kʁwɛʁ/ <croire> (13 changes)
 krˈeːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 krˈeːdɛrɛ > krˈedɛrɛ	Loss of vowel length distinctions
@@ -2151,15 +2211,13 @@ STAGE 6: LATE OLD FRENCH
 krˈojrə > krwˈɛrə	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 krwˈɛrə > krwɛrə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-krwɛrə > krwarə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-krwarə > kʁwaʁə	/r/ > /ʁ/
-kʁwaʁə > kʁwaʁ	Elision of final /ə/ except after illicit consonant clusters
-kʁwaʁ		Final form
+STAGE 8: MODERN FRENCH
+krwɛrə > kʁwɛʁə	/r/ > /ʁ/
+kʁwɛʁə > kʁwɛʁ	Elision of final /ə/ except after illicit consonant clusters
+kʁwɛʁ		Final form
 
 <Latin "CROSS": /krˈʊkɛ̃ː/ <crucem>
-	>Québécois French: */kʁwa/ - /kʁwɛ/ <croix> [-0.25]
+	>Québécois French: /kʁwɛ/ <croix> (18 changes)
 krˈʊkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 krˈʊkɛ̃ː > krˈʊkɛ̃	Loss of vowel length distinctions
@@ -2185,14 +2243,13 @@ STAGE 7: MIDDLE FRENCH
 krwˈɛs̪ > krwɛs̪	Loss of distinctive stress
 krwɛs̪ > krwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 8: EARLY MODERN FRENCH
-krwɛs > krwas	/wɛ/ > /wa/
-krwas > krwa	Deletion of most final consonants
+krwɛs > krwɛ	Deletion of most final consonants
 STAGE 9: MODERN FRENCH
-krwa > kʁwa	/r/ > /ʁ/
-kʁwa		Final form
+krwɛ > kʁwɛ	/r/ > /ʁ/
+kʁwɛ		Final form
 
 <Latin "BE ACQUAINTED WITH": /kɔnˈoːskɛrɛ/ <conōscere>
-	>Québécois French: */kɔnœsəʁ/ - /kɔnæɛ̯tʁ/ <connaître> [-0.5]
+	>Québécois French: */kɔnœsœʁ/ - /kɔnæɛ̯tʁ/ <connaître> [-0.5]
 kɔnˈoːskɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɔnˈoːskɛrɛ > kɔnˈoskɛrɛ	Loss of vowel length distinctions
@@ -2219,10 +2276,12 @@ kɔnˈœːsər > kɔnœːsər	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 kɔnœːsər > kɔnœːsəʁ	/r/ > /ʁ/
 kɔnœːsəʁ > kɔnœsəʁ	Loss of long vowels except /ɛː/
-kɔnœsəʁ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+kɔnœsəʁ > kɔnœsœʁ	/ə/ > /œ/
+kɔnœsœʁ		Final form
 
 <Latin "CHERRY": /kɛrˈɛsiãː/ <ceresiam>
-	>Québécois French: */səʁiz/ - /sœʁiz/ <cerise> [-0.2]
+	>Québécois French: */sœʁɪz/ - /sœʁiz/ <cerise> [-0.2]
 kɛrˈɛsiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɛrˈɛsiãː > kɛrˈɛsiã	Loss of vowel length distinctions
@@ -2252,10 +2311,13 @@ s̪ərizə > sərizə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z�
 STAGE 9: MODERN FRENCH
 sərizə > səʁizə	/r/ > /ʁ/
 səʁizə > səʁiz	Elision of final /ə/ except after illicit consonant clusters
-səʁiz		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+səʁiz > səʁɪz	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+səʁɪz > sœʁɪz	/ə/ > /œ/
+sœʁɪz		Final form
 
 <Latin "SEARCH": /kɪrkˈaːrɛ/ <circāre>
-	>Québécois French: */sɛʁʃe/ - /ʃæɛ̯ʁʃe/ <chercher> [-0.43]
+	>Québécois French: */sæɛ̯ʁʃe/ - /ʃæɛ̯ʁʃe/ <chercher> [-0.14]
 kɪrkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kɪrkˈaːrɛ > kɪrkˈarɛ	Loss of vowel length distinctions
@@ -2286,7 +2348,9 @@ s̪erʃe > serʃe	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <
 STAGE 10: MODERN FRENCH
 serʃe > seʁʃe	/r/ > /ʁ/
 seʁʃe > sɛʁʃe	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-sɛʁʃe		Final form
+STAGE 11: QUÉBÉCOIS FRENCH
+sɛʁʃe > sæɛ̯ʁʃe	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+sæɛ̯ʁʃe		Final form
 
 <Latin "CALL": /kɫaːmˈaːrɛ/ <clāmāre>
 	>Québécois French: /klame/ <clamer> (12 changes)
@@ -2313,7 +2377,7 @@ klamˈe > klame	Loss of distinctive stress
 klame		Final form
 
 <Latin "FIFTY": /kʷiːŋkʷaːɡˈɪntaː/ <quīnquāgintā>
-	>Québécois French: */sɛ̃kɑ̃t/ - /sẽɪ̯̃kãt/ <cinquante> [-0.5]
+	>Québécois French: /sẽɪ̯̃kãt/ <cinquante> (22 changes)
 kʷiːŋkʷaːɡˈɪntaː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷiːŋkʷaːɡˈɪntaː > kʷiŋkʷaɡˈɪnta	Loss of vowel length distinctions
@@ -2342,9 +2406,9 @@ s̪ĩkãtə > sĩkãtə	Apical coronals /s, z/ <s, z> and dental coronals /s
 STAGE 8: MODERN FRENCH
 sĩkãtə > sĩkãt	Elision of final /ə/ except after illicit consonant clusters
 sĩkãt > sɛ̃kãt	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-STAGE 9: MODERN METROPOLITAN FRENCH
-sɛ̃kãt > sɛ̃kɑ̃t	Metropolitan backing: /ã/ > /ɑ̃/
-sɛ̃kɑ̃t		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sɛ̃kãt > sẽɪ̯̃kãt	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+sẽɪ̯̃kãt		Final form
 
 <Latin "QUAIL": /kʷˈakɫãː/ <*quaclam>
 	>Québécois French: */kaj/ - /kæɛ̯j/ <caille> [-0.6]
@@ -2415,7 +2479,7 @@ kˈi > ki	Loss of distinctive stress
 ki		Final form
 
 <Latin "FIVE": /kʷˈiːŋkʷɛ/ <quīnque>
-	>Québécois French: */sɛ̃k/ - /sẽɪ̯̃k/ <cinq> [-0.57]
+	>Québécois French: /sẽɪ̯̃k/ <cinq> (15 changes)
 kʷˈiːŋkʷɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kʷˈiːŋkʷɛ > kʷˈiŋkʷɛ	Loss of vowel length distinctions
@@ -2439,10 +2503,12 @@ s̪ĩŋk > s̪ĩk	Loss of nasal consonants after nasalized vowels: /ṼN/ > /V
 s̪ĩk > sĩk	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 8: MODERN FRENCH
 sĩk > sɛ̃k	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-sɛ̃k		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sɛ̃k > sẽɪ̯̃k	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+sẽɪ̯̃k		Final form
 
 <Latin "WHAT": /kʷˈɪd/ <quid>
-	>Québécois French: */kwa/ - /kwɛ~kœ/ <quoi~que> [-0.33]
+	>Québécois French: */kwe/ - /kwɛ~kœ/ <quoi~que> [-0.33]
 kʷˈɪd		Etymon
 STAGE 1: ITALO-WESTERN ROMANCE
 kʷˈɪd > kˈɪd	/kʷ, ɡʷ/ > /k, ɡ/ before word-initial front vowels
@@ -2461,8 +2527,8 @@ kˈoj > kwˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 kwˈɛ > kwɛ	Loss of distinctive stress
 STAGE 8: EARLY MODERN FRENCH
-kwɛ > kwa	/wɛ/ > /wa/
-kwa		Final form
+kwɛ > kwe	Raise /ɛ, œ/ > /e, ø/ word-finally
+kwe		Final form
 
 <Latin "SKY": /kˈae̯ɫʊ̃ː/ <caelum>
 	>Québécois French: /sjɛl/ <ciel> (17 changes)
@@ -2493,7 +2559,7 @@ s̪jɛl > sjɛl	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c,
 sjɛl		Final form
 
 <Latin "CHAMBER": /kˈamɛrãː/ <cameram>
-	>Québécois French: */ʃɑ̃bʁ/ - /ʃãbʁ/ <chambre> [-0.2]
+	>Québécois French: /ʃãbʁ/ <chambre> (13 changes)
 kˈamɛrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈamɛrãː > kˈamɛrã	Loss of vowel length distinctions
@@ -2517,12 +2583,10 @@ STAGE 8: MIDDLE FRENCH
 STAGE 9: MODERN FRENCH
 ʃãbrə > ʃãbʁə	/r/ > /ʁ/
 ʃãbʁə > ʃãbʁ	Elision of final /ə/ except after illicit consonant clusters
-STAGE 10: MODERN METROPOLITAN FRENCH
-ʃãbʁ > ʃɑ̃bʁ	Metropolitan backing: /ã/ > /ɑ̃/
-ʃɑ̃bʁ		Final form
+ʃãbʁ		Final form
 
 <Latin "SONG": /kˈantʊ̃ː/ <cantum>
-	>Québécois French: */ʃɑ̃/ - /ʃã/ <chant> [-0.33]
+	>Québécois French: /ʃã/ <chant> (11 changes)
 kˈantʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈantʊ̃ː > kˈantʊ	Loss of vowel nasalization
@@ -2542,12 +2606,10 @@ STAGE 7: MIDDLE FRENCH
 ʃãnt > ʃãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 8: EARLY MODERN FRENCH
 ʃãt > ʃã	Deletion of most final consonants
-STAGE 9: MODERN METROPOLITAN FRENCH
-ʃã > ʃɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-ʃɑ̃		Final form
+ʃã		Final form
 
 <Latin "DOG": /kˈanɛ̃ː/ <canem>
-	>Québécois French: */ʃjɛ̃/ - /ʃjẽɪ̯̃/ <chien> [-0.57]
+	>Québécois French: /ʃjẽɪ̯̃/ <chien> (13 changes)
 kˈanɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈanɛ̃ː > kˈanɛ̃	Loss of vowel length distinctions
@@ -2567,7 +2629,9 @@ STAGE 5: LATE OLD FRENCH
 STAGE 6: MIDDLE FRENCH
 ʃjˈɛ̃n > ʃjɛ̃n	Loss of distinctive stress
 ʃjɛ̃n > ʃjɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-ʃjɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ʃjɛ̃ > ʃjẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʃjẽɪ̯̃		Final form
 
 <Latin "GOAT": /kˈaprãː/ <capram>
 	>Québécois French: /ʃɛvʁ/ <chèvre> (13 changes)
@@ -2623,7 +2687,7 @@ STAGE 8: MIDDLE FRENCH
 ʃɛf		Final form
 
 <Latin "MEAT": /kˈarnɛ̃ː/ <carnem>
-	>Québécois French: */ʃɛʁ/ - /ʃæɛ̯ʁ/ <chair> [-0.4]
+	>Québécois French: /ʃæɛ̯ʁ/ <chair> (12 changes)
 kˈarnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈarnɛ̃ː > kˈarnɛ̃	Loss of vowel length distinctions
@@ -2643,7 +2707,9 @@ STAGE 6: MIDDLE FRENCH
 ʃˈɛr > ʃɛr	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 ʃɛr > ʃɛʁ	/r/ > /ʁ/
-ʃɛʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ʃɛʁ > ʃæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+ʃæɛ̯ʁ		Final form
 
 <Latin "HOUSE": /kˈasae̯/ <casae>
 	>Québécois French: /ʃe/ <chez> (15 changes)
@@ -2698,7 +2764,7 @@ STAGE 9: EARLY MODERN FRENCH
 ʃa		Final form
 
 <Latin "THING": /kˈau̯sãː/ <causam>
-	>Québécois French: /ʃoz/ <chose> (13 changes)
+	>Québécois French: */ʃoʊ̯z/ - /ʃoz/ <chose> [-0.4]
 kˈau̯sãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈau̯sãː > kˈau̯sã	Loss of vowel length distinctions
@@ -2722,10 +2788,12 @@ STAGE 8: MIDDLE FRENCH
 ʃˈozə > ʃozə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʃozə > ʃoz	Elision of final /ə/ except after illicit consonant clusters
-ʃoz		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʃoz > ʃoʊ̯z	/o/ diphthongizes to /oʊ̯/
+ʃoʊ̯z		Final form
 
 <Latin "HOT": /kˈaɫdʊ̃ː/ <caldum>
-	>Québécois French: */ʃo/ - /ʃoʊ̯/ <chaud> [-0.5]
+	>Québécois French: /ʃoʊ̯/ <chaud> (14 changes)
 kˈaɫdʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈaɫdʊ̃ː > kˈaldʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -2747,10 +2815,12 @@ STAGE 7: MIDDLE FRENCH
 ʃˈot > ʃot	Loss of distinctive stress
 STAGE 8: EARLY MODERN FRENCH
 ʃot > ʃo	Deletion of most final consonants
-ʃo		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʃo > ʃoʊ̯	/o/ diphthongizes to /oʊ̯/
+ʃoʊ̯		Final form
 
 <Latin "DEAR": /kˈaːrʊ̃ː/ <cārum>
-	>Québécois French: */ʃɛʁ/ - /ʃæɛ̯ʁ/ <cher> [-0.4]
+	>Québécois French: /ʃæɛ̯ʁ/ <cher> (17 changes)
 kˈaːrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈaːrʊ̃ː > kˈarʊ̃ː	Loss of vowel length distinctions
@@ -2776,10 +2846,12 @@ STAGE 8: MIDDLE FRENCH
 STAGE 9: MODERN FRENCH
 ʃer > ʃeʁ	/r/ > /ʁ/
 ʃeʁ > ʃɛʁ	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-ʃɛʁ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʃɛʁ > ʃæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+ʃæɛ̯ʁ		Final form
 
 <Latin "WAX": /kˈeːrãː/ <cēram>
-	>Québécois French: /siʁ/ <cire> (14 changes)
+	>Québécois French: /sɪʁ/ <cire> (15 changes)
 kˈeːrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈeːrãː > kˈerã	Loss of vowel length distinctions
@@ -2804,7 +2876,9 @@ s̪irə > sirə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c,
 STAGE 9: MODERN FRENCH
 sirə > siʁə	/r/ > /ʁ/
 siʁə > siʁ	Elision of final /ə/ except after illicit consonant clusters
-siʁ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+siʁ > sɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+sɪʁ		Final form
 
 <Latin "TAIL": /kˈoːdãː/ <cōdam>
 	>Québécois French: */ku/ - /køʏ̯/ <queue> [-0.75]
@@ -2853,7 +2927,7 @@ kˈy > ky	Loss of distinctive stress
 ky		Final form
 
 <Latin "SUMMIT": /kˈyːmãː/ <cȳmam>
-	>Québécois French: */sim/ - /sɪm/ <cime> [-0.33]
+	>Québécois French: /sɪm/ <cime> (16 changes)
 kˈyːmãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈyːmãː > kˈymã	Loss of vowel length distinctions
@@ -2879,10 +2953,12 @@ s̪ˈimə > s̪imə	Loss of distinctive stress
 s̪imə > simə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 9: MODERN FRENCH
 simə > sim	Elision of final /ə/ except after illicit consonant clusters
-sim		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+sim > sɪm	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+sɪm		Final form
 
 <Latin "THIGH": /kˈɔksãː/ <coxam>
-	>Québécois French: */kɥis/ - /kɥɪs/ <cuisse> [-0.25]
+	>Québécois French: /kɥɪs/ <cuisse> (14 changes)
 kˈɔksãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔksãː > kˈɔksã	Loss of vowel length distinctions
@@ -2905,7 +2981,9 @@ STAGE 7: MIDDLE FRENCH
 kˈɥisə > kɥisə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 kɥisə > kɥis	Elision of final /ə/ except after illicit consonant clusters
-kɥis		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+kɥis > kɥɪs	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+kɥɪs		Final form
 
 <Latin "NECK": /kˈɔlʲlʲʊ̃ː/ <collum>
 	>Québécois French: /ku/ <cou> (9 changes)
@@ -2927,7 +3005,7 @@ kˈu > ku	Loss of distinctive stress
 ku		Final form
 
 <Latin "HORN": /kˈɔrna/ <*corna>
-	>Québécois French: */kɔʁn/ - /kɑɔ̯ʁn/ <corne> [-0.33]
+	>Québécois French: /kɑɔ̯ʁn/ <corne> (5 changes)
 kˈɔrna		Etymon
 STAGE 1: OLD FRENCH
 kˈɔrna > kˈɔrnə	Unstressed /a/ > /ə/
@@ -2936,10 +3014,12 @@ kˈɔrnə > kɔrnə	Loss of distinctive stress
 STAGE 3: MODERN FRENCH
 kɔrnə > kɔʁnə	/r/ > /ʁ/
 kɔʁnə > kɔʁn	Elision of final /ə/ except after illicit consonant clusters
-kɔʁn		Final form
+STAGE 4: QUÉBÉCOIS FRENCH
+kɔʁn > kɑɔ̯ʁn	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+kɑɔ̯ʁn		Final form
 
 <Latin "BODY": /kˈɔrpʊs/ <corpus>
-	>Québécois French: */kɔʁ/ - /kɑɔ̯ʁ/ <corps> [-0.4]
+	>Québécois French: /kɑɔ̯ʁ/ <corps> (7 changes)
 kˈɔrpʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 kˈɔrpʊs > kˈɔrpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -2953,7 +3033,9 @@ STAGE 5: EARLY MODERN FRENCH
 kɔrs > kɔr	Deletion of most final consonants
 STAGE 6: MODERN FRENCH
 kɔr > kɔʁ	/r/ > /ʁ/
-kɔʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+kɔʁ > kɑɔ̯ʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+kɑɔ̯ʁ		Final form
 
 <Latin "HEART": /kˈɔrɛ̃ː/ <corem>
 	>Québécois French: */kœʁ/ - /kaœ̯ʁ/ <cœur> [-0.4]
@@ -2979,7 +3061,7 @@ kœːʁ > kœʁ	Loss of long vowels except /ɛː/
 kœʁ		Final form
 
 <Latin "COAST": /kˈɔstãː/ <costam>
-	>Québécois French: /kot/ <côte> (8 changes)
+	>Québécois French: */koʊ̯t/ - /kot/ <côte> [-0.4]
 kˈɔstãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɔstãː > kˈɔstã	Loss of vowel length distinctions
@@ -2994,7 +3076,9 @@ kˈɔːtə > kˈotə	/ɔː/ > /o/
 kˈotə > kotə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 kotə > kot	Elision of final /ə/ except after illicit consonant clusters
-kot		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+kot > koʊ̯t	/o/ diphthongizes to /oʊ̯/
+koʊ̯t		Final form
 
 <Latin "STRIKE": /kˈɔɫpʊ̃ː/ <*colpum>
 	>Québécois French: /ku/ <coup> (9 changes)
@@ -3016,7 +3100,7 @@ kup > ku	Deletion of most final consonants
 ku		Final form
 
 <Latin "HUNDRED": /kˈɛntʊ̃ː/ <centum>
-	>Québécois French: */sɑ̃/ - /sã/ <cent> [-0.33]
+	>Québécois French: /sã/ <cent> (14 changes)
 kˈɛntʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɛntʊ̃ː > kˈɛntʊ	Loss of vowel nasalization
@@ -3040,12 +3124,10 @@ s̪ãnt > s̪ãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /V�
 s̪ãt > sãt	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 9: EARLY MODERN FRENCH
 sãt > sã	Deletion of most final consonants
-STAGE 10: MODERN METROPOLITAN FRENCH
-sã > sɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-sɑ̃		Final form
+sã		Final form
 
 <Latin "ASH": /kˈɪnɛrɛ̃ː/ <cinerem>
-	>Québécois French: */sɑ̃dʁ/ - /sãdʁ/ <cendre> [-0.2]
+	>Québécois French: /sãdʁ/ <cendre> (19 changes)
 kˈɪnɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈɪnɛrɛ̃ː > kˈɪnɛrɛ̃	Loss of vowel length distinctions
@@ -3075,12 +3157,10 @@ s̪ãdrə > sãdrə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z�
 STAGE 9: MODERN FRENCH
 sãdrə > sãdʁə	/r/ > /ʁ/
 sãdʁə > sãdʁ	Elision of final /ə/ except after illicit consonant clusters
-STAGE 10: MODERN METROPOLITAN FRENCH
-sãdʁ > sɑ̃dʁ	Metropolitan backing: /ã/ > /ɑ̃/
-sɑ̃dʁ		Final form
+sãdʁ		Final form
 
 <Latin "CORNER": /kˈʊneʊ̃ː/ <cuneum>
-	>Québécois French: */kwɛ̃/ - /kwẽɪ̯̃/ <coin> [-0.57]
+	>Québécois French: /kwẽɪ̯̃/ <coin> (16 changes)
 kˈʊneʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈʊneʊ̃ː > kˈʊnjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -3103,10 +3183,12 @@ kˈwĩn > kwĩn	Loss of distinctive stress
 kwĩn > kwĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 kwĩ > kwɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-kwɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+kwɛ̃ > kwẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+kwẽɪ̯̃		Final form
 
 <Latin "SHORT": /kˈʊrtʊ̃ː/ <curtum>
-	>Québécois French: /kuʁ/ <court> (8 changes)
+	>Québécois French: /kʊʁ/ <court> (9 changes)
 kˈʊrtʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 kˈʊrtʊ̃ː > kˈʊrtʊ	Loss of vowel nasalization
@@ -3122,10 +3204,12 @@ STAGE 6: EARLY MODERN FRENCH
 kurt > kur	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
 kur > kuʁ	/r/ > /ʁ/
-kuʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+kuʁ > kʊʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+kʊʁ		Final form
 
 <Latin "FREE": /lʲˈiːbɛrʊ̃ː/ <līberum>
-	>Québécois French: /livʁ/ <livre> (14 changes)
+	>Québécois French: /lɪvʁ/ <livre> (15 changes)
 lʲˈiːbɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lʲˈiːbɛrʊ̃ː > lʲˈibɛrʊ̃ː	Loss of vowel length distinctions
@@ -3147,10 +3231,12 @@ lˈivrə > livrə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 livrə > livʁə	/r/ > /ʁ/
 livʁə > livʁ	Elision of final /ə/ except after illicit consonant clusters
-livʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+livʁ > lɪvʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+lɪvʁ		Final form
 
 <Latin "LINE": /lʲˈiːneãː/ <līneam>
-	>Québécois French: */liɲ/ - /lɪɲ/ <ligne> [-0.33]
+	>Québécois French: /lɪɲ/ <ligne> (13 changes)
 lʲˈiːneãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lʲˈiːneãː > lʲˈineã	Loss of vowel length distinctions
@@ -3170,7 +3256,9 @@ lˈĩɲə > lˈiɲə	Denasalization of nasal vowels in open syllables
 lˈiɲə > liɲə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 liɲə > liɲ	Elision of final /ə/ except after illicit consonant clusters
-liɲ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+liɲ > lɪɲ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+lɪɲ		Final form
 
 <Latin "LETTER": /lʲˈɪttɛrãː/ <litteram>
 	>Québécois French: /lɛtʁ/ <lettre> (11 changes)
@@ -3194,7 +3282,7 @@ letʁ > lɛtʁ	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
 lɛtʁ		Final form
 
 <Latin "TONGUE": /lʲˈɪŋɡʷãː/ <linguam>
-	>Québécois French: */lɑ̃ɡ/ - /lãɡ/ <langue> [-0.25]
+	>Québécois French: /lãɡ/ <langue> (14 changes)
 lʲˈɪŋɡʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 lʲˈɪŋɡʷãː > lʲˈɪŋɡʷã	Loss of vowel length distinctions
@@ -3217,7 +3305,9 @@ lɛ̃ŋɡə > lɛ̃ɡə	Loss of nasal consonants after nasalized vowels: /ṼN/ 
 lɛ̃ɡə > lɑ̃ɡə	/ẽ, ɛ̃/ > /ɑ̃/ in (early) closed syllables
 STAGE 8: MODERN FRENCH
 lɑ̃ɡə > lɑ̃ɡ	Elision of final /ə/ except after illicit consonant clusters
-lɑ̃ɡ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+lɑ̃ɡ > lãɡ	/ɑ̃/ > /ã/
+lãɡ		Final form
 
 <Latin "KILL": /maktˈaːrɛ/ <mactāre>
 	>Québécois French: */mɛte/ - /mate/ <mater> [-0.25]
@@ -3245,7 +3335,7 @@ mɛtˈe > mɛte	Loss of distinctive stress
 mɛte		Final form
 
 <Latin "EAT": /manduːkˈaːrɛ/ <mandūcāre>
-	>Québécois French: */mɑ̃ʒe/ - /mãʒe/ <manger> [-0.2]
+	>Québécois French: /mãʒe/ <manger> (15 changes)
 manduːkˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 manduːkˈaːrɛ > mandukˈarɛ	Loss of vowel length distinctions
@@ -3269,12 +3359,10 @@ mãnʤˈe > mãnʒˈe	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 7: MIDDLE FRENCH
 mãnʒˈe > mãnʒe	Loss of distinctive stress
 mãnʒe > mãʒe	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 8: MODERN METROPOLITAN FRENCH
-mãʒe > mɑ̃ʒe	Metropolitan backing: /ã/ > /ɑ̃/
-mɑ̃ʒe		Final form
+mãʒe		Final form
 
 <Latin "MATURE": /maːtˈuːrʊ̃ː/ <mātūrum>
-	>Québécois French: /myʁ/ <mûr> (15 changes)
+	>Québécois French: /mʏʁ/ <mûr> (16 changes)
 maːtˈuːrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 maːtˈuːrʊ̃ː > matˈurʊ̃ː	Loss of vowel length distinctions
@@ -3298,10 +3386,12 @@ mˈyːr > myːr	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 myːr > myːʁ	/r/ > /ʁ/
 myːʁ > myʁ	Loss of long vowels except /ɛː/
-myʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+myʁ > mʏʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+mʏʁ		Final form
 
 <Latin "HALF": /medietˈaːtɛ̃/ <medietātem>
-	>Québécois French: */mwatje/ - /mwɛʦje/ <moitié> [-0.33]
+	>Québécois French: /mwɛʦje/ <moitié> (21 changes)
 medietˈaːtɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 medietˈaːtɛ̃ > medietˈatɛ̃	Loss of vowel length distinctions
@@ -3332,12 +3422,13 @@ mojtjˈɛ > mwɛtjˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 9: MIDDLE FRENCH
 mwɛtjˈɛ > mwɛtjɛ	Loss of distinctive stress
 STAGE 10: EARLY MODERN FRENCH
-mwɛtjɛ > mwatjɛ	/wɛ/ > /wa/
-mwatjɛ > mwatje	Raise /ɛ, œ/ > /e, ø/ word-finally
-mwatje		Final form
+mwɛtjɛ > mwɛtje	Raise /ɛ, œ/ > /e, ø/ word-finally
+STAGE 11: QUÉBÉCOIS FRENCH
+mwɛtje > mwɛʦje	/t, d/ > /ʦ, ʣ/ before high front vowels
+mwɛʦje		Final form
 
 <Latin "MOUNTAIN": /mɔntˈaniãː/ <montaniam>
-	>Québécois French: */mɔ̃taɲ/ - /mɒ̃ʊ̯̃taɲ/ <montagne> [-0.44]
+	>Québécois French: /mɒ̃ʊ̯̃taɲ/ <montagne> (14 changes)
 mɔntˈaniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔntˈaniãː > mɔntˈaniã	Loss of vowel length distinctions
@@ -3357,10 +3448,12 @@ mɔ̃ntˈaɲə > mɔ̃ntaɲə	Loss of distinctive stress
 mɔ̃ntaɲə > mɔ̃taɲə	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 6: MODERN FRENCH
 mɔ̃taɲə > mɔ̃taɲ	Elision of final /ə/ except after illicit consonant clusters
-mɔ̃taɲ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+mɔ̃taɲ > mɒ̃ʊ̯̃taɲ	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+mɒ̃ʊ̯̃taɲ		Final form
 
 <Latin "DIE": /mɔrˈiːrɛ/ <morīre>
-	>Québécois French: /muʁiʁ/ <mourir> (8 changes)
+	>Québécois French: /muʁɪʁ/ <mourir> (9 changes)
 mɔrˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɔrˈiːrɛ > mɔrˈirɛ	Loss of vowel length distinctions
@@ -3376,10 +3469,12 @@ STAGE 5: MIDDLE FRENCH
 murˈir > murir	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 murir > muʁiʁ	/r/ > /ʁ/
-muʁiʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+muʁiʁ > muʁɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+muʁɪʁ		Final form
 
 <Latin "BETTER": /mɛlʲiˈoːrɛ̃ː/ <meliōrem>
-	>Québécois French: */mɛjœʁ/ - /mæɛ̯jaœ̯ʁ/ <meilleur> [-0.44]
+	>Québécois French: */mæɛ̯jœʁ/ - /mæɛ̯jaœ̯ʁ/ <meilleur> [-0.22]
 mɛlʲiˈoːrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mɛlʲiˈoːrɛ̃ː > mɛlʲiˈorɛ̃	Loss of vowel length distinctions
@@ -3403,10 +3498,12 @@ STAGE 7: MODERN FRENCH
 mɛʎœːr > mɛʎœːʁ	/r/ > /ʁ/
 mɛʎœːʁ > mɛjœːʁ	Merger of /ʎ/ with /j/
 mɛjœːʁ > mɛjœʁ	Loss of long vowels except /ɛː/
-mɛjœʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+mɛjœʁ > mæɛ̯jœʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+mæɛ̯jœʁ		Final form
 
 <Latin "HAND": /mˈanʊ̃ː/ <manum>
-	>Québécois French: */mɛ̃/ - /mẽɪ̯̃/ <main> [-0.67]
+	>Québécois French: /mẽɪ̯̃/ <main> (12 changes)
 mˈanʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈanʊ̃ː > mˈanʊ	Loss of vowel nasalization
@@ -3424,10 +3521,12 @@ mˈãjn > mˈɛ̃n	/aj/ > /ɛ/
 STAGE 6: MIDDLE FRENCH
 mˈɛ̃n > mɛ̃n	Loss of distinctive stress
 mɛ̃n > mɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-mɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+mɛ̃ > mẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+mẽɪ̯̃		Final form
 
 <Latin "SEA": /mˈarɛ/ <mare>
-	>Québécois French: */mɛʁ/ - /mæɛ̯ʁ/ <mer> [-0.4]
+	>Québécois French: /mæɛ̯ʁ/ <mer> (8 changes)
 mˈarɛ		Etymon
 STAGE 1: GALLO-ROMANCE
 mˈarɛ > mˈaːrɛ	Lengthening of vowels in stressed, open syllables
@@ -3441,10 +3540,12 @@ STAGE 4: MIDDLE FRENCH
 mˈɛr > mɛr	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 mɛr > mɛʁ	/r/ > /ʁ/
-mɛʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+mɛʁ > mæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+mæɛ̯ʁ		Final form
 
 <Latin "MOTHER": /mˈaːtrɛ̃ː/ <mātrem>
-	>Québécois French: */mɛʁ/ - /mæɛ̯ʁ/ <mère> [-0.4]
+	>Québécois French: /mæɛ̯ʁ/ <mère> (13 changes)
 mˈaːtrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈaːtrɛ̃ː > mˈatrɛ̃	Loss of vowel length distinctions
@@ -3466,10 +3567,12 @@ mˈɛrə > mɛrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 mɛrə > mɛʁə	/r/ > /ʁ/
 mɛʁə > mɛʁ	Elision of final /ə/ except after illicit consonant clusters
-mɛʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+mɛʁ > mæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+mæɛ̯ʁ		Final form
 
 <Latin "I_OBL": /mˈeː/ <mē>
-	>Québécois French: */mwa/ - /mwɛ/ <moi> [-0.33]
+	>Québécois French: */mwe/ - /mwɛ/ <moi> [-0.33]
 mˈeː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈeː > mˈe	Loss of vowel length distinctions
@@ -3485,11 +3588,11 @@ mˈoj > mwˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 mwˈɛ > mwɛ	Loss of distinctive stress
 STAGE 7: EARLY MODERN FRENCH
-mwɛ > mwa	/wɛ/ > /wa/
-mwa		Final form
+mwɛ > mwe	Raise /ɛ, œ/ > /e, ø/ word-finally
+mwe		Final form
 
 <Latin "CRUMB": /mˈiːkãː/ <mīcam>
-	>Québécois French: */mwa/ - /mi/ <mie> [-0.67]
+	>Québécois French: */mwɛ/ - /mi/ <mie> [-0.67]
 mˈiːkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈiːkãː > mˈikã	Loss of vowel length distinctions
@@ -3510,11 +3613,9 @@ STAGE 7: LATE OLD FRENCH
 mˈojə > mwˈɛə	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 mwˈɛə > mwɛə	Loss of distinctive stress
-STAGE 9: EARLY MODERN FRENCH
-mwɛə > mwaə	/wɛ/ > /wa/
-STAGE 10: MODERN FRENCH
-mwaə > mwa	Elision of final /ə/ except after illicit consonant clusters
-mwa		Final form
+STAGE 9: MODERN FRENCH
+mwɛə > mwɛ	Elision of final /ə/ except after illicit consonant clusters
+mwɛ		Final form
 
 <Latin "THOUSAND": /mˈiːlʲlʲɛ/ <mīlle>
 	>Québécois French: */mi/ - /mɪl/ <mille> [-0.67]
@@ -3534,7 +3635,7 @@ mˈi > mi	Loss of distinctive stress
 mi		Final form
 
 <Latin "BITE": /mˈɔrdeːrɛ/ <mordēre>
-	>Québécois French: */mɔʁdʁ/ - /mɑɔ̯ʁdʁ/ <mordre> [-0.29]
+	>Québécois French: /mɑɔ̯ʁdʁ/ <mordre> (9 changes)
 mˈɔrdeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɔrdeːrɛ > mˈɔrderɛ	Loss of vowel length distinctions
@@ -3550,10 +3651,12 @@ mˈɔrdrə > mɔrdrə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 mɔrdrə > mɔʁdʁə	/r/ > /ʁ/
 mɔʁdʁə > mɔʁdʁ	Elision of final /ə/ except after illicit consonant clusters
-mɔʁdʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+mɔʁdʁ > mɑɔ̯ʁdʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+mɑɔ̯ʁdʁ		Final form
 
 <Latin "DEATH": /mˈɔrtɛ̃ː/ <mortem>
-	>Québécois French: */mɔʁ/ - /mɑɔ̯ʁ/ <mort> [-0.4]
+	>Québécois French: /mɑɔ̯ʁ/ <mort> (7 changes)
 mˈɔrtɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈɔrtɛ̃ː > mˈɔrtɛ̃	Loss of vowel length distinctions
@@ -3566,7 +3669,9 @@ STAGE 4: EARLY MODERN FRENCH
 mɔrt > mɔr	Deletion of most final consonants
 STAGE 5: MODERN FRENCH
 mɔr > mɔʁ	/r/ > /ʁ/
-mɔʁ		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+mɔʁ > mɑɔ̯ʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+mɑɔ̯ʁ		Final form
 
 <Latin "MIDDLE": /mˈɛdiʊ̃ː/ <medium>
 	>Québécois French: */mje/ - /mi/ <mi-> [-0.67]
@@ -3641,7 +3746,7 @@ mjˈɛl > mjɛl	Loss of distinctive stress
 mjɛl		Final form
 
 <Latin "FLY": /mˈʊskãː/ <muscam>
-	>Québécois French: */muʃ/ - /mʊʃ/ <mouche> [-0.33]
+	>Québécois French: /mʊʃ/ <mouche> (14 changes)
 mˈʊskãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 mˈʊskãː > mˈʊskã	Loss of vowel length distinctions
@@ -3664,10 +3769,12 @@ mˈuːʃə > muːʃə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 muːʃə > muːʃ	Elision of final /ə/ except after illicit consonant clusters
 muːʃ > muʃ	Loss of long vowels except /ɛː/
-muʃ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+muʃ > mʊʃ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+mʊʃ		Final form
 
 <Latin "NOT": /noːn/ <nōn>
-	>Québécois French: */nɔ̃/ - /nɒ̃ʊ̯̃/ <non> [-0.67]
+	>Québécois French: /nɒ̃ʊ̯̃/ <non> (6 changes)
 noːn		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 noːn > non	Loss of vowel length distinctions
@@ -3678,7 +3785,9 @@ nõn > nũn	/o/ > /u/
 STAGE 4: MIDDLE FRENCH
 nũn > nɔ̃n	/ũ/ > /õ/ > /ɔ̃/
 nɔ̃n > nɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-nɔ̃		Final form
+STAGE 5: QUÉBÉCOIS FRENCH
+nɔ̃ > nɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+nɒ̃ʊ̯̃		Final form
 
 <Latin "SNOW (VERB)": /nɪwɪkˈaːrɛ/ <nivicāre>
 	>Québécois French: /neʒe/ <neiger> (16 changes)
@@ -3710,7 +3819,7 @@ neʒˈe > neʒe	Loss of distinctive stress
 neʒe		Final form
 
 <Latin "BE BORN": /nˈaskɛrɛ/ <*nascere>
-	>Québécois French: */nɛsəʁ/ - /næɛ̯tʁ/ <naître> [-0.5]
+	>Québécois French: */nɛsœʁ/ - /næɛ̯tʁ/ <naître> [-0.5]
 nˈaskɛrɛ		Etymon
 STAGE 1: ITALO-WESTERN ROMANCE
 nˈaskɛrɛ > nˈaskʲɛrɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
@@ -3730,10 +3839,12 @@ STAGE 6: MIDDLE FRENCH
 nˈɛsər > nɛsər	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 nɛsər > nɛsəʁ	/r/ > /ʁ/
-nɛsəʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+nɛsəʁ > nɛsœʁ	/ə/ > /œ/
+nɛsœʁ		Final form
 
 <Latin "NOSE": /nˈaːsʊ̃ː/ <nāsum>
-	>Québécois French: */na/ - /ne/ <nez> [-0.5]
+	>Québécois French: */nɑ/ - /ne/ <nez> [-0.5]
 nˈaːsʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈaːsʊ̃ː > nˈasʊ̃ː	Loss of vowel length distinctions
@@ -3754,9 +3865,7 @@ STAGE 7: MIDDLE FRENCH
 nˈɑs > nɑs	Loss of distinctive stress
 STAGE 8: EARLY MODERN FRENCH
 nɑs > nɑ	Deletion of most final consonants
-STAGE 9: MODERN METROPOLITAN FRENCH
-nɑ > na	Metropolitan merger of /ɑ/ with /a/
-na		Final form
+nɑ		Final form
 
 <Latin "NINE": /nˈowɛ̃/ <novem>
 	>Québécois French: /nœf/ <neuf> (13 changes)
@@ -3787,7 +3896,7 @@ nœːf > nœf	Loss of long vowels except /ɛː/
 nœf		Final form
 
 <Latin "KNOT": /nˈoːdʊ̃ː/ <nōdum>
-	>Québécois French: */nø/ - /nøʏ̯/ <nœud> [-0.5]
+	>Québécois French: */nœ/ - /nøʏ̯/ <nœud> [-0.75]
 nˈoːdʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːdʊ̃ː > nˈodʊ̃ː	Loss of vowel length distinctions
@@ -3812,12 +3921,10 @@ STAGE 8: MIDDLE FRENCH
 nˈœː > nœː	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 nœː > nœ	Loss of long vowels except /ɛː/
-STAGE 10: MODERN METROPOLITAN FRENCH
-nœ > nø	Metropolitan merger of word final /œ/ with /ø/
-nø		Final form
+nœ		Final form
 
 <Latin "NAME": /nˈoːmɛ̃ː/ <nōmen>
-	>Québécois French: */nɔ̃/ - /nɒ̃ʊ̯̃/ <nom> [-0.67]
+	>Québécois French: /nɒ̃ʊ̯̃/ <nom> (11 changes)
 nˈoːmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈoːmɛ̃ː > nˈomɛ̃	Loss of vowel length distinctions
@@ -3834,7 +3941,9 @@ STAGE 5: MIDDLE FRENCH
 nˈũm > nˈɔ̃m	/ũ/ > /õ/ > /ɔ̃/
 nˈɔ̃m > nɔ̃m	Loss of distinctive stress
 nɔ̃m > nɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-nɔ̃		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+nɔ̃ > nɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+nɒ̃ʊ̯̃		Final form
 
 <Latin "WE": /nˈoːs/ <nōs>
 	>Québécois French: /nu/ <nous> (4 changes)
@@ -3850,7 +3959,7 @@ nus > nu	Deletion of most final consonants
 nu		Final form
 
 <Latin "CLOUD": /nˈuːbɛ̃ː/ <nūbem>
-	>Québécois French: */nyf/ - /ny~nɥaʒ/ <nue~nuage> [-0.33]
+	>Québécois French: */nʏf/ - /ny~nɥaʒ/ <nue~nuage> [-0.67]
 nˈuːbɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈuːbɛ̃ː > nˈubɛ̃	Loss of vowel length distinctions
@@ -3868,7 +3977,9 @@ STAGE 5: OLD FRENCH
 nˈuf > nˈyf	/u/ > /y/
 STAGE 6: MIDDLE FRENCH
 nˈyf > nyf	Loss of distinctive stress
-nyf		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+nyf > nʏf	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+nʏf		Final form
 
 <Latin "NIGHT": /nˈɔktɛ̃ː/ <noctem>
 	>Québécois French: /nɥi/ <nuit> (13 changes)
@@ -3897,7 +4008,7 @@ nɥit > nɥi	Deletion of most final consonants
 nɥi		Final form
 
 <Latin "OUR": /nˈɔstrʊ̃ː/ <nostrum>
-	>Québécois French: /notʁ/ <nôtre> (12 changes)
+	>Québécois French: */noʊ̯tʁ/ - /notʁ/ <nôtre> [-0.33]
 nˈɔstrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɔstrʊ̃ː > nˈɔstrʊ	Loss of vowel nasalization
@@ -3917,7 +4028,9 @@ nˈotrə > notrə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 notrə > notʁə	/r/ > /ʁ/
 notʁə > notʁ	Elision of final /ə/ except after illicit consonant clusters
-notʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+notʁ > noʊ̯tʁ	/o/ diphthongizes to /oʊ̯/
+noʊ̯tʁ		Final form
 
 <Latin "NEW": /nˈɔwʊ̃ː/ <novum>
 	>Québécois French: /nœf/ <neuf> (14 changes)
@@ -3948,7 +4061,7 @@ nœːf > nœf	Loss of long vowels except /ɛː/
 nœf		Final form
 
 <Latin "BLACK": /nˈɪɡrʊ̃ː/ <nigrum>
-	>Québécois French: */nwaʁ/ - /nwɛʁ/ <noir> [-0.25]
+	>Québécois French: /nwɛʁ/ <noir> (11 changes)
 nˈɪɡrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈɪɡrʊ̃ː > nˈɪɡrʊ	Loss of vowel nasalization
@@ -3964,14 +4077,12 @@ STAGE 5: LATE OLD FRENCH
 nˈojr > nwˈɛr	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 nwˈɛr > nwɛr	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-nwɛr > nwar	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-nwar > nwaʁ	/r/ > /ʁ/
-nwaʁ		Final form
+STAGE 7: MODERN FRENCH
+nwɛr > nwɛʁ	/r/ > /ʁ/
+nwɛʁ		Final form
 
 <Latin "NUT": /nˈʊkɛ̃ː/ <nucem>
-	>Québécois French: */nwa/ - /nwɛ/ <noix> [-0.33]
+	>Québécois French: /nwɛ/ <noix> (17 changes)
 nˈʊkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 nˈʊkɛ̃ː > nˈʊkɛ̃	Loss of vowel length distinctions
@@ -3997,12 +4108,11 @@ STAGE 7: MIDDLE FRENCH
 nwˈɛs̪ > nwɛs̪	Loss of distinctive stress
 nwɛs̪ > nwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 8: EARLY MODERN FRENCH
-nwɛs > nwas	/wɛ/ > /wa/
-nwas > nwa	Deletion of most final consonants
-nwa		Final form
+nwɛs > nwɛ	Deletion of most final consonants
+nwɛ		Final form
 
 <Latin "SHEEP": /owˈɪkʊɫãː/ <oviculam>
-	>Québécois French: */uvɛj/ - /waj/ <ouaille> [-0.75]
+	>Québécois French: */uvæɛ̯j/ - /waj/ <ouaille> [-0.83]
 owˈɪkʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 owˈɪkʊɫãː > oβˈɪkʊɫãː	Pre-vocalic /w/ > /β/
@@ -4034,7 +4144,9 @@ STAGE 10: MODERN FRENCH
 uveʎə > uvejə	Merger of /ʎ/ with /j/
 uvejə > uvej	Elision of final /ə/ except after illicit consonant clusters
 uvej > uvɛj	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-uvɛj		Final form
+STAGE 11: QUÉBÉCOIS FRENCH
+uvɛj > uvæɛ̯j	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+uvæɛ̯j		Final form
 
 <Latin "WORD": /parˈabɔɫãː/ <parabolam>
 	>Québécois French: /paʁɔl/ <parole> (11 changes)
@@ -4123,7 +4235,7 @@ pyj > pɥi	Rising diphthongs emerge: /yj, ỹj, uj, ũj/ > /ɥi, ɥĩ, wi, wi�
 pɥi		Final form
 
 <Latin "CAN": /poːtˈeːrɛ/ <pōtēre>
-	>Québécois French: */puvwaʁ/ - /puvwɛʁ/ <pouvoir> [-0.17]
+	>Québécois French: /puvwɛʁ/ <pouvoir> (14 changes)
 poːtˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 poːtˈeːrɛ > potˈerɛ	Loss of vowel length distinctions
@@ -4145,11 +4257,9 @@ povˈojr > puvˈojr	/o/ > /u/
 puvˈojr > puvwˈɛr	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 puvwˈɛr > puvwɛr	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-puvwɛr > puvwar	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-puvwar > puvwaʁ	/r/ > /ʁ/
-puvwaʁ		Final form
+STAGE 8: MODERN FRENCH
+puvwɛr > puvwɛʁ	/r/ > /ʁ/
+puvwɛʁ		Final form
 
 <Latin "PRICE": /prˈɛtiʊ̃ː/ <pretium>
 	>Québécois French: /pʁi/ <prix> (19 changes)
@@ -4183,7 +4293,7 @@ pri > pʁi	/r/ > /ʁ/
 pʁi		Final form
 
 <Latin "FISH": /pɪskˈoːnɛ̃ː/ <piscōnem>
-	>Québécois French: */pekɔ̃/ - /pwɛsɒ̃ʊ̯̃/ <poisson> [-0.78]
+	>Québécois French: */pekɒ̃ʊ̯̃/ - /pwɛsɒ̃ʊ̯̃/ <poisson> [-0.33]
 pɪskˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɪskˈoːnɛ̃ː > pɪskˈonɛ̃	Loss of vowel length distinctions
@@ -4206,7 +4316,9 @@ peːkˈɔ̃n > peːkɔ̃n	Loss of distinctive stress
 peːkɔ̃n > peːkɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 peːkɔ̃ > pekɔ̃	Loss of long vowels except /ɛː/
-pekɔ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+pekɔ̃ > pekɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pekɒ̃ʊ̯̃		Final form
 
 <Latin "WEEP": /pɫoːrˈaːrɛ/ <plōrāre>
 	>Québécois French: */pluʁe/ - /plœʁe/ <pleurer> [-0.2]
@@ -4234,7 +4346,7 @@ plure > pluʁe	/r/ > /ʁ/
 pluʁe		Final form
 
 <Latin "WEEP": /pɫˈaŋɡɛrɛ/ <plangēre>
-	>Québécois French: */plɛ̃dʁ/ - /plẽɪ̯̃dʁ/ <plaindre> [-0.44]
+	>Québécois French: /plẽɪ̯̃dʁ/ <plaindre> (19 changes)
 pɫˈaŋɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈaŋɡɛrɛ > plˈaŋɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -4263,7 +4375,9 @@ plɛ̃ndrə > plɛ̃drə	Loss of nasal consonants after nasalized vowels: /ṼN/
 STAGE 9: MODERN FRENCH
 plɛ̃drə > plɛ̃dʁə	/r/ > /ʁ/
 plɛ̃dʁə > plɛ̃dʁ	Elision of final /ə/ except after illicit consonant clusters
-plɛ̃dʁ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+plɛ̃dʁ > plẽɪ̯̃dʁ	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+plẽɪ̯̃dʁ		Final form
 
 <Latin "PLAGUE": /pɫˈaːɡãː/ <plāgam>
 	>Québécois French: */plɛ/ - /plæɛ̯/ <plaie> [-0.4]
@@ -4293,7 +4407,7 @@ plɛə > plɛ	Elision of final /ə/ except after illicit consonant clusters
 plɛ		Final form
 
 <Latin "FULL": /pɫˈeːnʊ̃ː/ <plēnum>
-	>Québécois French: */plɛ̃/ - /plẽɪ̯̃/ <plein> [-0.57]
+	>Québécois French: /plẽɪ̯̃/ <plein> (15 changes)
 pɫˈeːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈeːnʊ̃ː > pɫˈenʊ̃ː	Loss of vowel length distinctions
@@ -4316,10 +4430,12 @@ plˈẽn > plˈɛ̃n	/e/ > /ɛ/ in certain closed syllables
 STAGE 8: MIDDLE FRENCH
 plˈɛ̃n > plɛ̃n	Loss of distinctive stress
 plɛ̃n > plɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-plɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+plɛ̃ > plẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+plẽɪ̯̃		Final form
 
 <Latin "FEATHER": /pɫˈuːmãː/ <plūmam>
-	>Québécois French: */plym/ - /plʏm/ <plume> [-0.25]
+	>Québécois French: /plʏm/ <plume> (14 changes)
 pɫˈuːmãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pɫˈuːmãː > pɫˈumã	Loss of vowel length distinctions
@@ -4341,7 +4457,9 @@ plˈỹmə > plˈymə	Denasalization of nasal vowels in open syllables
 plˈymə > plymə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 plymə > plym	Elision of final /ə/ except after illicit consonant clusters
-plym		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+plym > plʏm	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+plʏm		Final form
 
 <Latin "RAIN": /pɫˈʊwiãː/ <pluviam>
 	>Québécois French: /plɥi/ <pluie> (16 changes)
@@ -4373,7 +4491,7 @@ plɥiə > plɥi	Elision of final /ə/ except after illicit consonant clusters
 plɥi		Final form
 
 <Latin "FATHER": /pˈatrɛ̃ː/ <patrem>
-	>Québécois French: */pɛʁ/ - /pæɛ̯ʁ/ <père> [-0.4]
+	>Québécois French: /pæɛ̯ʁ/ <père> (13 changes)
 pˈatrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈatrɛ̃ː > pˈatrɛ̃	Loss of vowel length distinctions
@@ -4395,10 +4513,12 @@ pˈɛrə > pɛrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 pɛrə > pɛʁə	/r/ > /ʁ/
 pɛʁə > pɛʁ	Elision of final /ə/ except after illicit consonant clusters
-pɛʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+pɛʁ > pæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+pæɛ̯ʁ		Final form
 
 <Latin "LITTLE": /pˈau̯kʊ̃ː/ <paucum>
-	>Québécois French: */po/ - /pøʏ̯/ <peu> [-0.75]
+	>Québécois French: */pɔ/ - /pøʏ̯/ <peu> [-0.75]
 pˈau̯kʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯kʊ̃ː > pˈau̯kʊ	Loss of vowel nasalization
@@ -4416,12 +4536,10 @@ STAGE 6: OLD FRENCH
 pˈɔx > pˈɔ	Loss of velar fricatives /ɣ, x, ç/
 STAGE 7: MIDDLE FRENCH
 pˈɔ > pɔ	Loss of distinctive stress
-STAGE 8: MODERN METROPOLITAN FRENCH
-pɔ > po	Metropolitan merger of word final /ɔ/ with /o/
-po		Final form
+pɔ		Final form
 
 <Latin "POOR": /pˈau̯pɛrɛ̃ː/ <pauperem>
-	>Québécois French: */povʁ/ - /poʊ̯vʁ/ <pauvre> [-0.33]
+	>Québécois French: /poʊ̯vʁ/ <pauvre> (16 changes)
 pˈau̯pɛrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈau̯pɛrɛ̃ː > pˈau̯pɛrɛ̃	Loss of vowel length distinctions
@@ -4446,7 +4564,9 @@ pˈovrə > povrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 povrə > povʁə	/r/ > /ʁ/
 povʁə > povʁ	Elision of final /ə/ except after illicit consonant clusters
-povʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+povʁ > poʊ̯vʁ	/o/ diphthongizes to /oʊ̯/
+poʊ̯vʁ		Final form
 
 <Latin "PEACE": /pˈaːkɛ̃ː/ <pācem>
 	>Québécois French: */pɛ/ - /pæɛ̯/ <paix> [-0.5]
@@ -4478,7 +4598,7 @@ pɛs > pɛ	Deletion of most final consonants
 pɛ		Final form
 
 <Latin "BREAD": /pˈaːnɛ̃ː/ <pānem>
-	>Québécois French: */pɛ̃/ - /pẽɪ̯̃/ <pain> [-0.67]
+	>Québécois French: /pẽɪ̯̃/ <pain> (11 changes)
 pˈaːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈaːnɛ̃ː > pˈanɛ̃	Loss of vowel length distinctions
@@ -4495,10 +4615,12 @@ pˈãjn > pˈɛ̃n	/aj/ > /ɛ/
 STAGE 5: MIDDLE FRENCH
 pˈɛ̃n > pɛ̃n	Loss of distinctive stress
 pɛ̃n > pɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-pɛ̃		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+pɛ̃ > pẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pẽɪ̯̃		Final form
 
 <Latin "PAIN": /pˈoe̯nãː/ <poenam>
-	>Québécois French: */pɛn/ - /pæɛ̯n/ <peine> [-0.4]
+	>Québécois French: */pæɛ̯jn/ - /pæɛ̯n/ <peine> [-0.17]
 pˈoe̯nãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈoe̯nãː > pˈeːnãː	Monophthongization: /ae̯, oe̯/ > /ɛː, eː/
@@ -4515,13 +4637,15 @@ pˈẽjna > pˈẽjnə	Unstressed /a/ > /ə/
 STAGE 5: MIDDLE FRENCH
 pˈẽjnə > pˈejnə	Denasalization of nasal vowels in open syllables
 pˈejnə > pejnə	Loss of distinctive stress
-pejnə > pɛnə	Metropolitan: /ej/ > /ɛ/
 STAGE 6: MODERN FRENCH
-pɛnə > pɛn	Elision of final /ə/ except after illicit consonant clusters
-pɛn		Final form
+pejnə > pejn	Elision of final /ə/ except after illicit consonant clusters
+pejn > pɛjn	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
+STAGE 7: QUÉBÉCOIS FRENCH
+pɛjn > pæɛ̯jn	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+pæɛ̯jn		Final form
 
 <Latin "PUT": /pˈoːnɛrɛ/ <pōnere>
-	>Québécois French: */pɔ̃dʁ/ - /pɒ̃ʊ̯̃dʁ/ <pondre> [-0.5]
+	>Québécois French: /pɒ̃ʊ̯̃dʁ/ <pondre> (14 changes)
 pˈoːnɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈoːnɛrɛ > pˈonɛrɛ	Loss of vowel length distinctions
@@ -4544,10 +4668,12 @@ pɔ̃ndrə > pɔ̃drə	Loss of nasal consonants after nasalized vowels: /ṼN/ >
 STAGE 8: MODERN FRENCH
 pɔ̃drə > pɔ̃dʁə	/r/ > /ʁ/
 pɔ̃dʁə > pɔ̃dʁ	Elision of final /ə/ except after illicit consonant clusters
-pɔ̃dʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+pɔ̃dʁ > pɒ̃ʊ̯̃dʁ	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pɒ̃ʊ̯̃dʁ		Final form
 
 <Latin "PUT-2SG": /pˈoːnɪs/ <pōnis>
-	>Québécois French: */pɔ̃/ - /pɒ̃ʊ̯̃/ <ponds> [-0.67]
+	>Québécois French: /pɒ̃ʊ̯̃/ <ponds> (12 changes)
 pˈoːnɪs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈoːnɪs > pˈonɪs	Loss of vowel length distinctions
@@ -4567,7 +4693,9 @@ pˈɔ̃ns > pɔ̃ns	Loss of distinctive stress
 pɔ̃ns > pɔ̃s	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: EARLY MODERN FRENCH
 pɔ̃s > pɔ̃	Deletion of most final consonants
-pɔ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+pɔ̃ > pɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pɒ̃ʊ̯̃		Final form
 
 <Latin "PODIUM": /pˈɔdiʊ̃ː/ <podium>
 	>Québécois French: */pœj/ - /pɥi/ <puy> [-0.67]
@@ -4596,7 +4724,7 @@ pœːj > pœj	Loss of long vowels except /ɛː/
 pœj		Final form
 
 <Latin "BRIDGE": /pˈɔntɛ̃ː/ <pontem>
-	>Québécois French: */pɔ̃/ - /pɒ̃ʊ̯̃/ <pont> [-0.67]
+	>Québécois French: /pɒ̃ʊ̯̃/ <pont> (8 changes)
 pˈɔntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɔntɛ̃ː > pˈɔntɛ̃	Loss of vowel length distinctions
@@ -4610,10 +4738,12 @@ pˈɔ̃nt > pɔ̃nt	Loss of distinctive stress
 pɔ̃nt > pɔ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 5: EARLY MODERN FRENCH
 pɔ̃t > pɔ̃	Deletion of most final consonants
-pɔ̃		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+pɔ̃ > pɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pɒ̃ʊ̯̃		Final form
 
 <Latin "PIG": /pˈɔrkʊ̃ː/ <porcum>
-	>Québécois French: */pɔʁ/ - /pɑɔ̯ʁ/ <porc> [-0.4]
+	>Québécois French: /pɑɔ̯ʁ/ <porc> (10 changes)
 pˈɔrkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɔrkʊ̃ː > pˈɔrkʊ	Loss of vowel nasalization
@@ -4631,7 +4761,9 @@ STAGE 7: MIDDLE FRENCH
 pˈɔr > pɔr	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 pɔr > pɔʁ	/r/ > /ʁ/
-pɔʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+pɔʁ > pɑɔ̯ʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+pɑɔ̯ʁ		Final form
 
 <Latin "FOOT": /pˈɛdɛ̃ː/ <pedem>
 	>Québécois French: /pje/ <pied> (10 changes)
@@ -4677,7 +4809,7 @@ pit > pi	Deletion of most final consonants
 pi		Final form
 
 <Latin "SKIN": /pˈɛlʲlʲɛ̃ː/ <pellem>
-	>Québécois French: */po/ - /poʊ̯/ <peau> [-0.5]
+	>Québécois French: /poʊ̯/ <peau> (10 changes)
 pˈɛlʲlʲɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛlʲlʲɛ̃ː > pˈɛlʲlʲɛ̃	Loss of vowel length distinctions
@@ -4693,10 +4825,12 @@ pˈɛal > pˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 5: MIDDLE FRENCH
 pˈɛaw > pˈo	/aw, ɛaw/ > /o/
 pˈo > po	Loss of distinctive stress
-po		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+po > poʊ̯	/o/ diphthongizes to /oʊ̯/
+poʊ̯		Final form
 
 <Latin "PEACH": /pˈɛrsɪkãː/ <persicam>
-	>Québécois French: */pɛʁsjə/ - /pɛɪ̯ʃ/ <pêche> [-0.67]
+	>Québécois French: */pæɛ̯ʁsjœ/ - /pæɛ̯ʃ/ <pêche> [-0.5]
 pˈɛrsɪkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛrsɪkãː > pˈɛrsɪkã	Loss of vowel length distinctions
@@ -4714,10 +4848,13 @@ STAGE 6: MIDDLE FRENCH
 pˈɛrsjə > pɛrsjə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 pɛrsjə > pɛʁsjə	/r/ > /ʁ/
-pɛʁsjə		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+pɛʁsjə > pæɛ̯ʁsjə	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+pæɛ̯ʁsjə > pæɛ̯ʁsjœ	/ə/ > /œ/
+pæɛ̯ʁsjœ		Final form
 
 <Latin "STONE": /pˈɛtrãː/ <petram>
-	>Québécois French: */pjɛʁ/ - /pjæɛ̯ʁ/ <pierre> [-0.33]
+	>Québécois French: /pjæɛ̯ʁ/ <pierre> (12 changes)
 pˈɛtrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɛtrãː > pˈɛtrã	Loss of vowel length distinctions
@@ -4737,7 +4874,9 @@ STAGE 7: MODERN FRENCH
 pjerə > pjeʁə	/r/ > /ʁ/
 pjeʁə > pjeʁ	Elision of final /ə/ except after illicit consonant clusters
 pjeʁ > pjɛʁ	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-pjɛʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+pjɛʁ > pjæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+pjæɛ̯ʁ		Final form
 
 <Latin "FEATHER": /pˈɪnnãː/ <pinnam>
 	>Québécois French: /pɛn/ <penne> (10 changes)
@@ -4761,7 +4900,7 @@ pen > pɛn	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
 pɛn		Final form
 
 <Latin "HAIR": /pˈɪɫʊ̃ː/ <pilum>
-	>Québécois French: */pwal/ - /pwɛl/ <poil> [-0.25]
+	>Québécois French: /pwɛl/ <poil> (12 changes)
 pˈɪɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈɪɫʊ̃ː > pˈɪlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -4780,12 +4919,10 @@ STAGE 6: LATE OLD FRENCH
 pˈojl > pwˈɛl	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 pwˈɛl > pwɛl	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-pwɛl > pwal	/wɛ/ > /wa/
-pwal		Final form
+pwɛl		Final form
 
 <Latin "WELL": /pˈʊteʊ̃ː/ <puteum>
-	>Québécois French: */pwa/ - /pɥi/ <puits> [-0.67]
+	>Québécois French: */pwɛ/ - /pɥi/ <puits> [-0.67]
 pˈʊteʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈʊteʊ̃ː > pˈʊtjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -4810,12 +4947,11 @@ STAGE 6: MIDDLE FRENCH
 pwˈɛs̪ > pwɛs̪	Loss of distinctive stress
 pwɛs̪ > pwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 7: EARLY MODERN FRENCH
-pwɛs > pwas	/wɛ/ > /wa/
-pwas > pwa	Deletion of most final consonants
-pwa		Final form
+pwɛs > pwɛ	Deletion of most final consonants
+pwɛ		Final form
 
 <Latin "POINT": /pˈʊŋktʊ̃ː/ <punctum>
-	>Québécois French: */pwɛ̃/ - /pwẽɪ̯̃/ <point> [-0.57]
+	>Québécois French: /pwẽɪ̯̃/ <point> (15 changes)
 pˈʊŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈʊŋktʊ̃ː > pˈʊŋtʊ̃ː	Consonant cluster reduction
@@ -4838,10 +4974,12 @@ STAGE 7: EARLY MODERN FRENCH
 pwĩt > pwĩ	Deletion of most final consonants
 STAGE 8: MODERN FRENCH
 pwĩ > pwɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-pwɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+pwɛ̃ > pwẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pwẽɪ̯̃		Final form
 
 <Latin "FIST": /pˈʊŋnʊ̃ː/ <pugnum>
-	>Québécois French: */pwɛ̃/ - /pwẽɪ̯̃/ <poing> [-0.57]
+	>Québécois French: /pwẽɪ̯̃/ <poing> (15 changes)
 pˈʊŋnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 pˈʊŋnʊ̃ː > pˈʊŋnʊ	Loss of vowel nasalization
@@ -4863,10 +5001,12 @@ pˈwĩn > pwĩn	Loss of distinctive stress
 pwĩn > pwĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 pwĩ > pwɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-pwɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+pwɛ̃ > pwẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+pwẽɪ̯̃		Final form
 
 <Latin "RAISIN": /rakˈiːmʊ̃ː/ <racīmum>
-	>Québécois French: */ʁɛzɛ̃/ - /ʁæɛ̯zẽɪ̯̃/ <raisin> [-0.6]
+	>Québécois French: */ʁɛzẽɪ̯̃/ - /ʁæɛ̯zẽɪ̯̃/ <raisin> [-0.2]
 rakˈiːmʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rakˈiːmʊ̃ː > rakˈimʊ̃ː	Loss of vowel length distinctions
@@ -4895,10 +5035,12 @@ rɛz̪ĩ > rɛzĩ	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/
 STAGE 8: MODERN FRENCH
 rɛzĩ > ʁɛzĩ	/r/ > /ʁ/
 ʁɛzĩ > ʁɛzɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-ʁɛzɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʁɛzɛ̃ > ʁɛzẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʁɛzẽɪ̯̃		Final form
 
 <Latin "REASON": /ratiˈoːnɛ̃ː/ <ratiōnem>
-	>Québécois French: */ʁɛzɔ̃/ - /ʁæɛ̯zɒ̃ʊ̯̃/ <raison> [-0.6]
+	>Québécois French: */ʁɛzɒ̃ʊ̯̃/ - /ʁæɛ̯zɒ̃ʊ̯̃/ <raison> [-0.2]
 ratiˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ratiˈoːnɛ̃ː > ratiˈonɛ̃	Loss of vowel length distinctions
@@ -4926,10 +5068,12 @@ rɛz̪ɔ̃n > rɛz̪ɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/
 rɛz̪ɔ̃ > rɛzɔ̃	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 6: MODERN FRENCH
 rɛzɔ̃ > ʁɛzɔ̃	/r/ > /ʁ/
-ʁɛzɔ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ʁɛzɔ̃ > ʁɛzɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʁɛzɒ̃ʊ̯̃		Final form
 
 <Latin "ROOT": /raːdiːkˈiːnãː/ <rādīcīnam>
-	>Québécois French: */ʁazin/ - /ʁasɪn/ <racine> [-0.4]
+	>Québécois French: */ʁazɪn/ - /ʁasɪn/ <racine> [-0.2]
 raːdiːkˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 raːdiːkˈiːnãː > radikˈinã	Loss of vowel length distinctions
@@ -4958,10 +5102,12 @@ raz̪inə > razinə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/
 STAGE 9: MODERN FRENCH
 razinə > ʁazinə	/r/ > /ʁ/
 ʁazinə > ʁazin	Elision of final /ə/ except after illicit consonant clusters
-ʁazin		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʁazin > ʁazɪn	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʁazɪn		Final form
 
 <Latin "QUEEN": /reːɡˈiːnãː/ <rēgīnam>
-	>Québécois French: */ʁwan/ - /ʁæɛ̯n/ <reine> [-0.6]
+	>Québécois French: */ʁwæɛ̯n/ - /ʁæɛ̯n/ <reine> [-0.17]
 reːɡˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 reːɡˈiːnãː > reɡˈinã	Loss of vowel length distinctions
@@ -4983,16 +5129,15 @@ rwɛˈĩnə > rwˈɛ̃ːnə	Resolution of hiatus and double vowels
 STAGE 7: MIDDLE FRENCH
 rwˈɛ̃ːnə > rwˈɛːnə	Denasalization of nasal vowels in open syllables
 rwˈɛːnə > rwɛːnə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-rwɛːnə > rwaːnə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-rwaːnə > ʁwaːnə	/r/ > /ʁ/
-ʁwaːnə > ʁwaːn	Elision of final /ə/ except after illicit consonant clusters
-ʁwaːn > ʁwan	Loss of long vowels except /ɛː/
-ʁwan		Final form
+STAGE 8: MODERN FRENCH
+rwɛːnə > ʁwɛːnə	/r/ > /ʁ/
+ʁwɛːnə > ʁwɛːn	Elision of final /ə/ except after illicit consonant clusters
+STAGE 9: QUÉBÉCOIS FRENCH
+ʁwɛːn > ʁwæɛ̯n	/ɛː/ diphthongizes to /æɛ̯/
+ʁwæɛ̯n		Final form
 
 <Latin "ROMAN": /roːmˈaːnʊ̃ː/ <rōmānum>
-	>Québécois French: */ʁɔmɛ̃/ - /ʁɔmẽɪ̯̃/ <romain> [-0.5]
+	>Québécois French: /ʁɔmẽɪ̯̃/ <romain> (18 changes)
 roːmˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 roːmˈaːnʊ̃ː > romˈanʊ̃ː	Loss of vowel length distinctions
@@ -5016,10 +5161,12 @@ rɔmˈɛ̃n > rɔmɛ̃n	Loss of distinctive stress
 rɔmɛ̃n > rɔmɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 rɔmɛ̃ > ʁɔmɛ̃	/r/ > /ʁ/
-ʁɔmɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ʁɔmɛ̃ > ʁɔmẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʁɔmẽɪ̯̃		Final form
 
 <Latin "ROUND": /rɔtˈʊndʊ̃ː/ <rotundum>
-	>Québécois French: */ʁɔdɔ̃/ - /ʁɒ̃ʊ̯̃/ <rond> [-0.67]
+	>Québécois French: */ʁɔdɒ̃ʊ̯̃/ - /ʁɒ̃ʊ̯̃/ <rond> [-0.25]
 rɔtˈʊndʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rɔtˈʊndʊ̃ː > rɔtˈʊndʊ	Loss of vowel nasalization
@@ -5042,10 +5189,12 @@ STAGE 8: EARLY MODERN FRENCH
 rɔdɔ̃t > rɔdɔ̃	Deletion of most final consonants
 STAGE 9: MODERN FRENCH
 rɔdɔ̃ > ʁɔdɔ̃	/r/ > /ʁ/
-ʁɔdɔ̃		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʁɔdɔ̃ > ʁɔdɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ʁɔdɒ̃ʊ̯̃		Final form
 
 <Latin "KING": /rˈeːɡɛ̃ː/ <rēgem>
-	>Québécois French: */ʁwa/ - /ʁwɛ/ <roi> [-0.33]
+	>Québécois French: */ʁwe/ - /ʁwɛ/ <roi> [-0.33]
 rˈeːɡɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈeːɡɛ̃ː > rˈeɡɛ̃	Loss of vowel length distinctions
@@ -5069,13 +5218,13 @@ rˈoj > rwˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 rwˈɛ > rwɛ	Loss of distinctive stress
 STAGE 9: EARLY MODERN FRENCH
-rwɛ > rwa	/wɛ/ > /wa/
+rwɛ > rwe	Raise /ɛ, œ/ > /e, ø/ word-finally
 STAGE 10: MODERN FRENCH
-rwa > ʁwa	/r/ > /ʁ/
-ʁwa		Final form
+rwe > ʁwe	/r/ > /ʁ/
+ʁwe		Final form
 
 <Latin "RIVER": /rˈiːwʊ̃ː/ <rīvum>
-	>Québécois French: */ʁif/ - /ʁy/ <ru> [-0.67]
+	>Québécois French: */ʁɪf/ - /ʁy/ <ru> [-0.67]
 rˈiːwʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈiːwʊ̃ː > rˈiːβʊ̃ː	Pre-vocalic /w/ > /β/
@@ -5096,10 +5245,12 @@ STAGE 7: MIDDLE FRENCH
 rˈif > rif	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 rif > ʁif	/r/ > /ʁ/
-ʁif		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ʁif > ʁɪf	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʁɪf		Final form
 
 <Latin "WHEEL": /rˈɔtãː/ <rotam>
-	>Québécois French: */ʁo/ - /ʁu/ <roue> [-0.5]
+	>Québécois French: */ʁoʊ̯/ - /ʁu/ <roue> [-0.75]
 rˈɔtãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈɔtãː > rˈɔtã	Loss of vowel length distinctions
@@ -5121,10 +5272,12 @@ rˈoə > roə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 roə > ʁoə	/r/ > /ʁ/
 ʁoə > ʁo	Elision of final /ə/ except after illicit consonant clusters
-ʁo		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ʁo > ʁoʊ̯	/o/ diphthongizes to /oʊ̯/
+ʁoʊ̯		Final form
 
 <Latin "RED": /rˈʊbeʊ̃ː/ <rubeum>
-	>Québécois French: /ʁuʒ/ <rouge> (15 changes)
+	>Québécois French: /ʁʊʒ/ <rouge> (16 changes)
 rˈʊbeʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 rˈʊbeʊ̃ː > rˈʊbjʊ̃ː	Diphthongization: /IV, EV/ > /jV/
@@ -5149,7 +5302,9 @@ rˈuʒə > ruʒə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ruʒə > ʁuʒə	/r/ > /ʁ/
 ʁuʒə > ʁuʒ	Elision of final /ə/ except after illicit consonant clusters
-ʁuʒ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʁuʒ > ʁʊʒ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʁʊʒ		Final form
 
 <Latin "KNOWN": /sapˈuːtʊ̃ː/ <sapūtum>
 	>Québécois French: */savy/ - /sy/ <su> [-0.5]
@@ -5201,7 +5356,7 @@ salˈy > saly	Loss of distinctive stress
 saly		Final form
 
 <Latin "SAFE": /seːkˈuːrʊ̃ː/ <sēcūrum>
-	>Québécois French: /syʁ/ <sûr> (16 changes)
+	>Québécois French: /sʏʁ/ <sûr> (17 changes)
 seːkˈuːrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 seːkˈuːrʊ̃ː > sekˈurʊ̃ː	Loss of vowel length distinctions
@@ -5226,10 +5381,12 @@ sˈyːr > syːr	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 syːr > syːʁ	/r/ > /ʁ/
 syːʁ > syʁ	Loss of long vowels except /ɛː/
-syʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+syʁ > sʏʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+sʏʁ		Final form
 
 <Latin "WRITE": /skrˈiːbɛrɛ/ <scrībere>
-	>Québécois French: /ekʁiʁ/ <écrire> (15 changes)
+	>Québécois French: /ekʁɪʁ/ <écrire> (16 changes)
 skrˈiːbɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 skrˈiːbɛrɛ > skrˈibɛrɛ	Loss of vowel length distinctions
@@ -5254,10 +5411,12 @@ STAGE 8: MODERN FRENCH
 eːkrirə > eːkʁiʁə	/r/ > /ʁ/
 eːkʁiʁə > eːkʁiʁ	Elision of final /ə/ except after illicit consonant clusters
 eːkʁiʁ > ekʁiʁ	Loss of long vowels except /ɛː/
-ekʁiʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ekʁiʁ > ekʁɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ekʁɪʁ		Final form
 
 <Latin "BARK": /skˈɔrteãː/ <scorteam>
-	>Québécois French: */ekɔʁs/ - /ekɑɔ̯ʁs/ <écorce> [-0.29]
+	>Québécois French: /ekɑɔ̯ʁs/ <écorce> (17 changes)
 skˈɔrteãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 skˈɔrteãː > skˈɔrteã	Loss of vowel length distinctions
@@ -5283,10 +5442,12 @@ STAGE 8: MODERN FRENCH
 eːkɔrsə > eːkɔʁsə	/r/ > /ʁ/
 eːkɔʁsə > eːkɔʁs	Elision of final /ə/ except after illicit consonant clusters
 eːkɔʁs > ekɔʁs	Loss of long vowels except /ɛː/
-ekɔʁs		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ekɔʁs > ekɑɔ̯ʁs	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+ekɑɔ̯ʁs		Final form
 
 <Latin "SUN": /soːɫˈɪkʊɫʊ̃ː/ <*sōliculum>
-	>Québécois French: */sulɛj/ - /sɔlæɛ̯j/ <soleil> [-0.43]
+	>Québécois French: */sulæɛ̯j/ - /sɔlæɛ̯j/ <soleil> [-0.14]
 soːɫˈɪkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 soːɫˈɪkʊɫʊ̃ː > soɫˈɪkʊɫʊ̃ː	Loss of vowel length distinctions
@@ -5311,7 +5472,9 @@ STAGE 7: MIDDLE FRENCH
 sulˈɛʎ > sulɛʎ	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 sulɛʎ > sulɛj	Merger of /ʎ/ with /j/
-sulɛj		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sulɛj > sulæɛ̯j	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+sulæɛ̯j		Final form
 
 <Latin "SWORD": /spˈatʰãː/ <spatham>
 	>Québécois French: /epe/ <épée> (18 changes)
@@ -5373,7 +5536,7 @@ eːpi > epi	Loss of long vowels except /ɛː/
 epi		Final form
 
 <Latin "SPINE": /spˈiːnãː/ <spīnam>
-	>Québécois French: */epin/ - /epɪn/ <épine> [-0.25]
+	>Québécois French: /epɪn/ <épine> (14 changes)
 spˈiːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 spˈiːnãː > spˈinã	Loss of vowel length distinctions
@@ -5395,10 +5558,12 @@ eːpˈinə > eːpinə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 eːpinə > eːpin	Elision of final /ə/ except after illicit consonant clusters
 eːpin > epin	Loss of long vowels except /ɛː/
-epin		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+epin > epɪn	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+epɪn		Final form
 
 <Latin "STAR": /stˈeːɫãː/ <*stēlam>
-	>Québécois French: */etwal/ - /etwɛl/ <étoile> [-0.2]
+	>Québécois French: /etwɛl/ <étoile> (15 changes)
 stˈeːɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 stˈeːɫãː > stˈeɫã	Loss of vowel length distinctions
@@ -5420,15 +5585,13 @@ STAGE 6: LATE OLD FRENCH
 eːtˈojlə > eːtwˈɛlə	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 eːtwˈɛlə > eːtwɛlə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-eːtwɛlə > eːtwalə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-eːtwalə > eːtwal	Elision of final /ə/ except after illicit consonant clusters
-eːtwal > etwal	Loss of long vowels except /ɛː/
-etwal		Final form
+STAGE 8: MODERN FRENCH
+eːtwɛlə > eːtwɛl	Elision of final /ə/ except after illicit consonant clusters
+eːtwɛl > etwɛl	Loss of long vowels except /ɛː/
+etwɛl		Final form
 
 <Latin "SIT": /sɛdˈeːrɛ/ <sedēre>
-	>Québécois French: */swaʁ/ - /aswɛʁ~swɛʁ/ <asseoir~seoir> [-0.25]
+	>Québécois French: /swɛʁ/ <seoir> (11 changes)
 sɛdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛdˈeːrɛ > sɛdˈerɛ	Loss of vowel length distinctions
@@ -5446,14 +5609,12 @@ STAGE 5: LATE OLD FRENCH
 sˈojr > swˈɛr	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 swˈɛr > swɛr	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-swɛr > swar	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-swar > swaʁ	/r/ > /ʁ/
-swaʁ		Final form
+STAGE 7: MODERN FRENCH
+swɛr > swɛʁ	/r/ > /ʁ/
+swɛʁ		Final form
 
 <Latin "SEED": /sɛmˈɛntia/ <sementia>
-	>Québécois French: */səmɑ̃s/ - /sœmãs/ <semance> [-0.33]
+	>Québécois French: /sœmãs/ <semance> (15 changes)
 sɛmˈɛntia		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛmˈɛntia > sɛmˈɛntja	Diphthongization: /IV, EV/ > /jV/
@@ -5476,12 +5637,12 @@ səmãns̪ə > səmãs̪ə	Loss of nasal consonants after nasalized vowels: /V
 səmãs̪ə > səmãsə	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 7: MODERN FRENCH
 səmãsə > səmãs	Elision of final /ə/ except after illicit consonant clusters
-STAGE 8: MODERN METROPOLITAN FRENCH
-səmãs > səmɑ̃s	Metropolitan backing: /ã/ > /ɑ̃/
-səmɑ̃s		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+səmãs > sœmãs	/ə/ > /œ/
+sœmãs		Final form
 
 <Latin "WEEK": /sɛptɪmˈaːnãː/ <septimānam>
-	>Québécois French: */sətmɛn/ - /sœmæɛ̯n/ <semaine> [-0.57]
+	>Québécois French: */sœtmɛn/ - /sœmæɛ̯n/ <semaine> [-0.43]
 sɛptɪmˈaːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sɛptɪmˈaːnãː > sɛptɪmˈanã	Loss of vowel length distinctions
@@ -5506,10 +5667,12 @@ sətmˈɛ̃nə > sətmˈɛnə	Denasalization of nasal vowels in open syllables
 sətmˈɛnə > sətmɛnə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 sətmɛnə > sətmɛn	Elision of final /ə/ except after illicit consonant clusters
-sətmɛn		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sətmɛn > sœtmɛn	/ə/ > /œ/
+sœtmɛn		Final form
 
 <Latin "SUFFER": /sʊffɛrˈiːrɛ/ <*sufferīre>
-	>Québécois French: /sufʁiʁ/ <souffrir> (10 changes)
+	>Québécois French: /sufʁɪʁ/ <souffrir> (11 changes)
 sʊffɛrˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sʊffɛrˈiːrɛ > sʊffɛrˈirɛ	Loss of vowel length distinctions
@@ -5529,7 +5692,9 @@ STAGE 7: MIDDLE FRENCH
 sufrˈir > sufrir	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 sufrir > sufʁiʁ	/r/ > /ʁ/
-sufʁiʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sufʁiʁ > sufʁɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+sufʁɪʁ		Final form
 
 <Latin "SAND": /sˈabʊɫa/ <sabula>
 	>Québécois French: /sabl/ <sable> (5 changes)
@@ -5567,7 +5732,7 @@ saʃə > saʃ	Elision of final /ə/ except after illicit consonant clusters
 saʃ		Final form
 
 <Latin "KNOW": /sˈapɛrɛ/ <sapere>
-	>Québécois French: */sɛʁ/ - /savwɛʁ/ <savoir> [-0.5]
+	>Québécois French: */sæɛ̯ʁ/ - /savwɛʁ/ <savoir> [-0.67]
 sˈapɛrɛ		Etymon
 STAGE 1: WESTERN ROMANCE
 sˈapɛrɛ > sˈabɛrɛ	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
@@ -5589,7 +5754,9 @@ sˈɛrə > sɛrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 sɛrə > sɛʁə	/r/ > /ʁ/
 sɛʁə > sɛʁ	Elision of final /ə/ except after illicit consonant clusters
-sɛʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+sɛʁ > sæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+sæɛ̯ʁ		Final form
 
 <Latin "WISE": /sˈapɪdʊ̃ː/ <sapidum>
 	>Québécois French: /saʒ/ <sage> (15 changes)
@@ -5641,7 +5808,7 @@ sɛs > sɛ	Deletion of most final consonants
 sɛ		Final form
 
 <Latin "BLOOD": /sˈaŋɡʷɛ̃ː/ <sanguem>
-	>Québécois French: */sɑ̃/ - /sã/ <sang> [-0.33]
+	>Québécois French: /sã/ <sang> (10 changes)
 sˈaŋɡʷɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaŋɡʷɛ̃ː > sˈaŋɡʷɛ̃	Loss of vowel length distinctions
@@ -5660,12 +5827,10 @@ sˈaŋ > sˈãŋ	Vowel nasalization
 STAGE 7: MIDDLE FRENCH
 sˈãŋ > sãŋ	Loss of distinctive stress
 sãŋ > sã	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 8: MODERN METROPOLITAN FRENCH
-sã > sɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-sɑ̃		Final form
+sã		Final form
 
 <Latin "SAUCE": /sˈaɫsãː/ <salsam>
-	>Québécois French: */sos/ - /soʊ̯s/ <sauce> [-0.4]
+	>Québécois French: /soʊ̯s/ <sauce> (9 changes)
 sˈaɫsãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaɫsãː > sˈaɫsã	Loss of vowel length distinctions
@@ -5680,7 +5845,9 @@ sˈawsə > sˈosə	/aw, ɛaw/ > /o/
 sˈosə > sosə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 sosə > sos	Elision of final /ə/ except after illicit consonant clusters
-sos		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+sos > soʊ̯s	/o/ diphthongizes to /oʊ̯/
+soʊ̯s		Final form
 
 <Latin "SALT": /sˈaɫɛ̃ː/ <salem>
 	>Québécois French: */sal/ - /sɛl/ <sel> [-0.33]
@@ -5722,7 +5889,7 @@ sɛnə > sɛn	Elision of final /ə/ except after illicit consonant clusters
 sɛn		Final form
 
 <Latin "HEALTHY (M)": /sˈaːnʊ̃ː/ <sānum>
-	>Québécois French: */sɛ̃/ - /sẽɪ̯̃/ <sain> [-0.67]
+	>Québécois French: /sẽɪ̯̃/ <sain> (13 changes)
 sˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːnʊ̃ː > sˈanʊ̃ː	Loss of vowel length distinctions
@@ -5741,10 +5908,12 @@ sˈãjn > sˈɛ̃n	/aj/ > /ɛ/
 STAGE 6: MIDDLE FRENCH
 sˈɛ̃n > sɛ̃n	Loss of distinctive stress
 sɛ̃n > sɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-sɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+sɛ̃ > sẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+sẽɪ̯̃		Final form
 
 <Latin "SACRED": /sˈaːŋktʊ̃ː/ <sānctum>
-	>Québécois French: */sɑ̃/ - /sẽɪ̯̃/ <saint> [-0.67]
+	>Québécois French: */sã/ - /sẽɪ̯̃/ <saint> [-0.67]
 sˈaːŋktʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈaːŋktʊ̃ː > sˈaŋktʊ̃ː	Loss of vowel length distinctions
@@ -5766,10 +5935,12 @@ sɛ̃nt > sɛ̃t	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 sɛ̃t > sɑ̃t	/ẽ, ɛ̃/ > /ɑ̃/ in (early) closed syllables
 STAGE 7: EARLY MODERN FRENCH
 sɑ̃t > sɑ̃	Deletion of most final consonants
-sɑ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+sɑ̃ > sã	/ɑ̃/ > /ã/
+sã		Final form
 
 <Latin "EVENING": /sˈeːrãː/ <sēram>
-	>Québécois French: */swaʁ/ - /swɛʁ/ <soir> [-0.25]
+	>Québécois French: /swɛʁ/ <soir> (11 changes)
 sˈeːrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈeːrãː > sˈerã	Loss of vowel length distinctions
@@ -5786,15 +5957,13 @@ STAGE 5: LATE OLD FRENCH
 sˈojrə > swˈɛrə	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 swˈɛrə > swɛrə	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-swɛrə > swarə	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-swarə > swaʁə	/r/ > /ʁ/
-swaʁə > swaʁ	Elision of final /ə/ except after illicit consonant clusters
-swaʁ		Final form
+STAGE 7: MODERN FRENCH
+swɛrə > swɛʁə	/r/ > /ʁ/
+swɛʁə > swɛʁ	Elision of final /ə/ except after illicit consonant clusters
+swɛʁ		Final form
 
 <Latin "SILK": /sˈeːtãː/ <sētam>
-	>Québécois French: */swa/ - /swɛ/ <soie> [-0.33]
+	>Québécois French: /swɛ/ <soie> (13 changes)
 sˈeːtãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 sˈeːtãː > sˈetã	Loss of vowel length distinctions
@@ -5815,11 +5984,9 @@ STAGE 6: LATE OLD FRENCH
 sˈojə > swˈɛə	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 swˈɛə > swɛə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-swɛə > swaə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-swaə > swa	Elision of final /ə/ except after illicit consonant clusters
-swa		Final form
+STAGE 8: MODERN FRENCH
+swɛə > swɛ	Elision of final /ə/ except after illicit consonant clusters
+swɛ		Final form
 
 <Latin "SIX": /sˈɛks/ <sex>
 	>Québécois French: /si/ <six> (7 changes)
@@ -5896,7 +6063,7 @@ sˈɛk > sɛk	Loss of distinctive stress
 sɛk		Final form
 
 <Latin "ABOVE": /sˈʊpɛr/ <super>
-	>Québécois French: */suvʁ/ - /syʁ/ <sur> [-0.5]
+	>Québécois French: */sʊvʁ/ - /sʏʁ/ <sur> [-0.5]
 sˈʊpɛr		Etymon
 STAGE 1: CONTINENTAL ROMANCE
 sˈʊpɛr > sˈʊprɛ	Metathesis of final /Er, Or/ > /rE, rO/
@@ -5917,10 +6084,12 @@ sˈuvrə > suvrə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 suvrə > suvʁə	/r/ > /ʁ/
 suvʁə > suvʁ	Elision of final /ə/ except after illicit consonant clusters
-suvʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+suvʁ > sʊvʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+sʊvʁ		Final form
 
 <Latin "BULL": /tau̯rˈɛlʲlʲʊ̃ː/ <*taurellum>
-	>Québécois French: */tɔʁo/ - /toʊ̯ʁoʊ̯/ <taureau> [-0.62]
+	>Québécois French: */tɑɔ̯ʁoʊ̯/ - /toʊ̯ʁoʊ̯/ <taureau> [-0.25]
 tau̯rˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tau̯rˈɛlʲlʲʊ̃ː > tau̯rˈɛllʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -5942,10 +6111,13 @@ tɔrˈɛaw > tɔrˈo	/aw, ɛaw/ > /o/
 tɔrˈo > tɔro	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 tɔro > tɔʁo	/r/ > /ʁ/
-tɔʁo		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+tɔʁo > tɑɔ̯ʁo	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+tɑɔ̯ʁo > tɑɔ̯ʁoʊ̯	/o/ diphthongizes to /oʊ̯/
+tɑɔ̯ʁoʊ̯		Final form
 
 <Latin "THREE": /trˈeːs/ <trēs>
-	>Québécois French: */tʁwa/ - /tʁwɛ/ <trois> [-0.25]
+	>Québécois French: /tʁwɛ/ <trois> (7 changes)
 trˈeːs		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 trˈeːs > trˈes	Loss of vowel length distinctions
@@ -5958,14 +6130,13 @@ trˈojs > trwˈɛs	/oj, ɔj/ > /wɛ/
 STAGE 5: MIDDLE FRENCH
 trwˈɛs > trwɛs	Loss of distinctive stress
 STAGE 6: EARLY MODERN FRENCH
-trwɛs > trwas	/wɛ/ > /wa/
-trwas > trwa	Deletion of most final consonants
+trwɛs > trwɛ	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
-trwa > tʁwa	/r/ > /ʁ/
-tʁwa		Final form
+trwɛ > tʁwɛ	/r/ > /ʁ/
+tʁwɛ		Final form
 
 <Latin "COUGH": /tʊssˈiːrɛ/ <tussīre>
-	>Québécois French: */tusiʁ/ - /tuse/ <tousser> [-0.4]
+	>Québécois French: */tusɪʁ/ - /tuse/ <tousser> [-0.4]
 tʊssˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tʊssˈiːrɛ > tʊssˈirɛ	Loss of vowel length distinctions
@@ -5984,7 +6155,9 @@ STAGE 7: MIDDLE FRENCH
 tusˈir > tusir	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 tusir > tusiʁ	/r/ > /ʁ/
-tusiʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+tusiʁ > tusɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+tusɪʁ		Final form
 
 <Latin "ALL (PL)": /tˈoːttoːs/ <*tōttōs>
 	>Québécois French: /tu/ <tous> (6 changes)
@@ -6024,7 +6197,7 @@ tut > tu	Deletion of most final consonants
 tu		Final form
 
 <Latin "THOU": /tˈuː/ <tū>
-	>Québécois French: */ty/ - /ʦy/ <tu> [-0.5]
+	>Québécois French: /ʦy/ <tu> (6 changes)
 tˈuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈuː > tˈu	Loss of vowel length distinctions
@@ -6036,10 +6209,12 @@ STAGE 4: OLD FRENCH
 tˈu > tˈy	/u/ > /y/
 STAGE 5: MIDDLE FRENCH
 tˈy > ty	Loss of distinctive stress
-ty		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+ty > ʦy	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʦy		Final form
 
 <Latin "KILL": /tˈuːtaːriː/ <tūtārī>
-	>Québécois French: */tyəʁ/ - /ʦɥe/ <tuer> [-1.0]
+	>Québécois French: */ʦyœʁ/ - /ʦɥe/ <tuer> [-0.75]
 tˈuːtaːriː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈuːtaːriː > tˈutari	Loss of vowel length distinctions
@@ -6060,10 +6235,13 @@ STAGE 6: MIDDLE FRENCH
 tˈyər > tyər	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 tyər > tyəʁ	/r/ > /ʁ/
-tyəʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+tyəʁ > ʦyəʁ	/t, d/ > /ʦ, ʣ/ before high front vowels
+ʦyəʁ > ʦyœʁ	/ə/ > /œ/
+ʦyœʁ		Final form
 
 <Latin "TIME": /tˈɛmpʊs/ <tempus>
-	>Québécois French: */tɑ̃/ - /tã/ <temps> [-0.33]
+	>Québécois French: /tã/ <temps> (8 changes)
 tˈɛmpʊs		Etymon
 STAGE 1: WESTERN ROMANCE
 tˈɛmpʊs > tˈɛmpos	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
@@ -6079,12 +6257,10 @@ tˈãms > tãms	Loss of distinctive stress
 tãms > tãs	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 6: EARLY MODERN FRENCH
 tãs > tã	Deletion of most final consonants
-STAGE 7: MODERN METROPOLITAN FRENCH
-tã > tɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-tɑ̃		Final form
+tã		Final form
 
 <Latin "EARTH": /tˈɛrrãː/ <terram>
-	>Québécois French: */tɛʁ/ - /tæɛ̯ʁ/ <terre> [-0.4]
+	>Québécois French: /tæɛ̯ʁ/ <terre> (7 changes)
 tˈɛrrãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈɛrrãː > tˈɛrrã	Loss of vowel length distinctions
@@ -6096,10 +6272,12 @@ tˈɛrrə > tɛrrə	Loss of distinctive stress
 STAGE 4: MODERN FRENCH
 tɛrrə > tɛʁə	/r/ > /ʁ/
 tɛʁə > tɛʁ	Elision of final /ə/ except after illicit consonant clusters
-tɛʁ		Final form
+STAGE 5: QUÉBÉCOIS FRENCH
+tɛʁ > tæɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+tæɛ̯ʁ		Final form
 
 <Latin "SKULL": /tˈɛstãː/ <testam>
-	>Québécois French: */tɛt/ - /tɛɪ̯t/ <tête> [-0.4]
+	>Québécois French: /tæɛ̯t/ <tête> (8 changes)
 tˈɛstãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 tˈɛstãː > tˈɛstã	Loss of vowel length distinctions
@@ -6113,11 +6291,12 @@ STAGE 4: MIDDLE FRENCH
 tˈɛːtə > tɛːtə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 tɛːtə > tɛːt	Elision of final /ə/ except after illicit consonant clusters
-tɛːt > tɛt	Metropolitan merger of /ɛː/ with /ɛ/
-tɛt		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+tɛːt > tæɛ̯t	/ɛː/ diphthongizes to /æɛ̯/
+tæɛ̯t		Final form
 
 <Latin "NEIGHBOR": /weːkˈiːnʊ̃ː/ <*vēcīnum>
-	>Québécois French: */vwazɛ̃/ - /vwɛzẽɪ̯̃/ <voisin> [-0.56]
+	>Québécois French: /vwɛzẽɪ̯̃/ <voisin> (23 changes)
 weːkˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 weːkˈiːnʊ̃ː > βeːkˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6147,14 +6326,14 @@ STAGE 8: MIDDLE FRENCH
 vwɛz̪ˈĩn > vwɛz̪ĩn	Loss of distinctive stress
 vwɛz̪ĩn > vwɛz̪ĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 vwɛz̪ĩ > vwɛzĩ	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
-STAGE 9: EARLY MODERN FRENCH
-vwɛzĩ > vwazĩ	/wɛ/ > /wa/
-STAGE 10: MODERN FRENCH
-vwazĩ > vwazɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-vwazɛ̃		Final form
+STAGE 9: MODERN FRENCH
+vwɛzĩ > vwɛzɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
+STAGE 10: QUÉBÉCOIS FRENCH
+vwɛzɛ̃ > vwɛzẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+vwɛzẽɪ̯̃		Final form
 
 <Latin "JOURNEY": /wiˈaːtɪkʊ̃ː/ <viāticum>
-	>Québécois French: */vwajaʒ/ - /vwɛjaʒ/ <voyage> [-0.17]
+	>Québécois French: /vwɛjaʒ/ <voyage> (22 changes)
 wiˈaːtɪkʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiˈaːtɪkʊ̃ː > wijˈaːtɪkʊ̃ː	Glide insertion to break up word-medial hiatus
@@ -6182,14 +6361,12 @@ vwɛˈaʤə > vwɛjˈaʤə	Resolution of hiatus and double vowels
 vwɛjˈaʤə > vwɛjˈaʒə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 7: MIDDLE FRENCH
 vwɛjˈaʒə > vwɛjaʒə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-vwɛjaʒə > vwajaʒə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-vwajaʒə > vwajaʒ	Elision of final /ə/ except after illicit consonant clusters
-vwajaʒ		Final form
+STAGE 8: MODERN FRENCH
+vwɛjaʒə > vwɛjaʒ	Elision of final /ə/ except after illicit consonant clusters
+vwɛjaʒ		Final form
 
 <Latin "VILLAIN": /wiːlʲlʲˈaːnʊ̃ː/ <vīllānum>
-	>Québécois French: */vilɛ̃/ - /vilẽɪ̯̃/ <vilain> [-0.5]
+	>Québécois French: /vilẽɪ̯̃/ <vilain> (17 changes)
 wiːlʲlʲˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːlʲlʲˈaːnʊ̃ː > βiːlʲlʲˈaːnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6214,10 +6391,12 @@ vilˈãjn > vilˈɛ̃n	/aj/ > /ɛ/
 STAGE 8: MIDDLE FRENCH
 vilˈɛ̃n > vilɛ̃n	Loss of distinctive stress
 vilɛ̃n > vilɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-vilɛ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+vilɛ̃ > vilẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+vilẽɪ̯̃		Final form
 
 <Latin "TWENTY": /wiːɡˈɪntiː/ <vīgintī>
-	>Québécois French: */vwɛ̃n/ - /vẽɪ̯̃/ <vingt> [-0.83]
+	>Québécois French: */vwẽɪ̯̃n/ - /vẽɪ̯̃/ <vingt> [-0.25]
 wiːɡˈɪntiː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wiːɡˈɪntiː > βiːɡˈɪntiː	Pre-vocalic /w/ > /β/
@@ -6245,7 +6424,9 @@ STAGE 9: EARLY MODERN FRENCH
 vwɛ̃ːnt > vwɛ̃ːn	Deletion of most final consonants
 STAGE 10: MODERN FRENCH
 vwɛ̃ːn > vwɛ̃n	Loss of long vowels except /ɛː/
-vwɛ̃n		Final form
+STAGE 11: QUÉBÉCOIS FRENCH
+vwɛ̃n > vwẽɪ̯̃n	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+vwẽɪ̯̃n		Final form
 
 <Latin "FLY": /wɔɫˈaːrɛ/ <volāre>
 	>Québécois French: /vɔle/ <voler> (10 changes)
@@ -6270,7 +6451,7 @@ vɔlˈe > vɔle	Loss of distinctive stress
 vɔle		Final form
 
 <Latin "COME-INF": /wɛnˈiːrɛ/ <venīre>
-	>Québécois French: */vəniʁ/ - /vœniʁ/ <venir> [-0.2]
+	>Québécois French: /vœnɪʁ/ <venir> (13 changes)
 wɛnˈiːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛnˈiːrɛ > βɛnˈiːrɛ	Pre-vocalic /w/ > /β/
@@ -6290,10 +6471,13 @@ və̃nˈir > vənˈir	Denasalization of nasal vowels in open syllables
 vənˈir > vənir	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 vənir > vəniʁ	/r/ > /ʁ/
-vəniʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+vəniʁ > vənɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+vənɪʁ > vœnɪʁ	/ə/ > /œ/
+vœnɪʁ		Final form
 
 <Latin "SHAME": /wɛrɛkˈʊnniãː/ <*verecunniam>
-	>Québécois French: */vɛʁɡɔɲ/ - /væɛ̯ʁɡɔɲ/ <vergogne> [-0.25]
+	>Québécois French: /væɛ̯ʁɡɔɲ/ <vergogne> (20 changes)
 wɛrɛkˈʊnniãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɛrɛkˈʊnniãː > βɛrɛkˈʊnniãː	Pre-vocalic /w/ > /β/
@@ -6323,10 +6507,12 @@ vɛrɡˈɔɲə > vɛrɡɔɲə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 vɛrɡɔɲə > vɛʁɡɔɲə	/r/ > /ʁ/
 vɛʁɡɔɲə > vɛʁɡɔɲ	Elision of final /ə/ except after illicit consonant clusters
-vɛʁɡɔɲ		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+vɛʁɡɔɲ > væɛ̯ʁɡɔɲ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+væɛ̯ʁɡɔɲ		Final form
 
 <Latin "SEE": /wɪdˈeːrɛ/ <vidēre>
-	>Québécois French: */vwaʁ/ - /vwɛʁ/ <voir> [-0.25]
+	>Québécois French: /vwɛʁ/ <voir> (14 changes)
 wɪdˈeːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪdˈeːrɛ > βɪdˈeːrɛ	Pre-vocalic /w/ > /β/
@@ -6349,14 +6535,12 @@ STAGE 7: LATE OLD FRENCH
 vˈojr > vwˈɛr	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 vwˈɛr > vwɛr	Loss of distinctive stress
-STAGE 9: EARLY MODERN FRENCH
-vwɛr > vwar	/wɛ/ > /wa/
-STAGE 10: MODERN FRENCH
-vwar > vwaʁ	/r/ > /ʁ/
-vwaʁ		Final form
+STAGE 9: MODERN FRENCH
+vwɛr > vwɛʁ	/r/ > /ʁ/
+vwɛʁ		Final form
 
 <Latin "CALF": /wɪtˈɛlʲlʲʊ̃ː/ <vitellum>
-	>Québécois French: */vo/ - /voʊ̯/ <veau> [-0.5]
+	>Québécois French: /voʊ̯/ <veau> (17 changes)
 wɪtˈɛlʲlʲʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wɪtˈɛlʲlʲʊ̃ː > βɪtˈɛlʲlʲʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6380,7 +6564,9 @@ vˈɛal > vˈɛaw	/l/ > /ɫ/ > /w/ in syllable coda
 STAGE 8: MIDDLE FRENCH
 vˈɛaw > vˈo	/aw, ɛaw/ > /o/
 vˈo > vo	Loss of distinctive stress
-vo		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+vo > voʊ̯	/o/ diphthongizes to /oʊ̯/
+voʊ̯		Final form
 
 <Latin "COW": /wˈakkãː/ <vaccam>
 	>Québécois French: /vaʃ/ <vache> (10 changes)
@@ -6406,7 +6592,7 @@ vaʃə > vaʃ	Elision of final /ə/ except after illicit consonant clusters
 vaʃ		Final form
 
 <Latin "ROAD": /wˈiãː/ <viam>
-	>Québécois French: */vwa/ - /vwɛ/ <voie> [-0.33]
+	>Québécois French: /vwɛ/ <voie> (13 changes)
 wˈiãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiãː > βˈiãː	Pre-vocalic /w/ > /β/
@@ -6427,14 +6613,12 @@ STAGE 6: LATE OLD FRENCH
 vˈojə > vwˈɛə	/oj, ɔj/ > /wɛ/
 STAGE 7: MIDDLE FRENCH
 vwˈɛə > vwɛə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-vwɛə > vwaə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-vwaə > vwa	Elision of final /ə/ except after illicit consonant clusters
-vwa		Final form
+STAGE 8: MODERN FRENCH
+vwɛə > vwɛ	Elision of final /ə/ except after illicit consonant clusters
+vwɛ		Final form
 
 <Latin "TOWN": /wˈiːlʲlʲãː/ <vīllam>
-	>Québécois French: */vil/ - /vɪl/ <ville> [-0.33]
+	>Québécois French: /vɪl/ <ville> (10 changes)
 wˈiːlʲlʲãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiːlʲlʲãː > βˈiːlʲlʲãː	Pre-vocalic /w/ > /β/
@@ -6450,10 +6634,12 @@ STAGE 4: MIDDLE FRENCH
 vˈilə > vilə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 vilə > vil	Elision of final /ə/ except after illicit consonant clusters
-vil		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+vil > vɪl	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+vɪl		Final form
 
 <Latin "WINE": /wˈiːnʊ̃ː/ <vīnum>
-	>Québécois French: */vɛ̃/ - /vẽɪ̯̃/ <vin> [-0.67]
+	>Québécois French: /vẽɪ̯̃/ <vin> (14 changes)
 wˈiːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈiːnʊ̃ː > βˈiːnʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6474,7 +6660,9 @@ vˈĩn > vĩn	Loss of distinctive stress
 vĩn > vĩ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 vĩ > vɛ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-vɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+vɛ̃ > vẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+vẽɪ̯̃		Final form
 
 <Latin "LIFE": /wˈiːtãː/ <vītam>
 	>Québécois French: /vi/ <vie> (12 changes)
@@ -6502,7 +6690,7 @@ viə > vi	Elision of final /ə/ except after illicit consonant clusters
 vi		Final form
 
 <Latin "VOICE": /wˈoːkɛ̃ː/ <vōcem>
-	>Québécois French: */vwa/ - /vwɛ/ <voix> [-0.33]
+	>Québécois French: /vwɛ/ <voix> (18 changes)
 wˈoːkɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈoːkɛ̃ː > βˈoːkɛ̃ː	Pre-vocalic /w/ > /β/
@@ -6529,9 +6717,8 @@ STAGE 7: MIDDLE FRENCH
 vwˈɛs̪ > vwɛs̪	Loss of distinctive stress
 vwɛs̪ > vwɛs	Apical coronals /s, z/ <s, z> and dental coronals /s̪, z̪/ <c, ç, z> merged
 STAGE 8: EARLY MODERN FRENCH
-vwɛs > vwas	/wɛ/ > /wa/
-vwas > vwa	Deletion of most final consonants
-vwa		Final form
+vwɛs > vwɛ	Deletion of most final consonants
+vwɛ		Final form
 
 <Latin "YOU (PL)": /wˈoːs/ <vōs>
 	>Québécois French: /vu/ <vous> (6 changes)
@@ -6550,7 +6737,7 @@ vus > vu	Deletion of most final consonants
 vu		Final form
 
 <Latin "COME-1SG": /wˈɛnioː/ <veniō>
-	>Québécois French: */vjɛ̃/ - /vjẽɪ̯̃/ <viens> [-0.57]
+	>Québécois French: /vjẽɪ̯̃/ <viens> (15 changes)
 wˈɛnioː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛnioː > βˈɛnioː	Pre-vocalic /w/ > /β/
@@ -6572,10 +6759,12 @@ vjˈẽn > vjˈɛ̃n	/e/ > /ɛ/ in certain closed syllables
 STAGE 6: MIDDLE FRENCH
 vjˈɛ̃n > vjɛ̃n	Loss of distinctive stress
 vjɛ̃n > vjɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-vjɛ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+vjɛ̃ > vjẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+vjẽɪ̯̃		Final form
 
 <Latin "BELLY": /wˈɛntrɛ̃ː/ <ventrem>
-	>Québécois French: */vɑ̃tʁ/ - /vãtʁ/ <ventre> [-0.2]
+	>Québécois French: /vãtʁ/ <ventre> (13 changes)
 wˈɛntrɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntrɛ̃ː > βˈɛntrɛ̃ː	Pre-vocalic /w/ > /β/
@@ -6597,12 +6786,10 @@ vãntrə > vãtrə	Loss of nasal consonants after nasalized vowels: /ṼN/ > /
 STAGE 7: MODERN FRENCH
 vãtrə > vãtʁə	/r/ > /ʁ/
 vãtʁə > vãtʁ	Elision of final /ə/ except after illicit consonant clusters
-STAGE 8: MODERN METROPOLITAN FRENCH
-vãtʁ > vɑ̃tʁ	Metropolitan backing: /ã/ > /ɑ̃/
-vɑ̃tʁ		Final form
+vãtʁ		Final form
 
 <Latin "WIND": /wˈɛntʊ̃ː/ <ventum>
-	>Québécois French: */vɑ̃/ - /vã/ <vent> [-0.33]
+	>Québécois French: /vã/ <vent> (11 changes)
 wˈɛntʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛntʊ̃ː > βˈɛntʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6622,12 +6809,10 @@ vˈãnt > vãnt	Loss of distinctive stress
 vãnt > vãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 8: EARLY MODERN FRENCH
 vãt > vã	Deletion of most final consonants
-STAGE 9: MODERN METROPOLITAN FRENCH
-vã > vɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-vɑ̃		Final form
+vã		Final form
 
 <Latin "WORM": /wˈɛrmɛ̃ː/ <vermem>
-	>Québécois French: */vɛʁ/ - /væɛ̯ʁ/ <ver> [-0.4]
+	>Québécois French: /væɛ̯ʁ/ <ver> (9 changes)
 wˈɛrmɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛrmɛ̃ː > βˈɛrmɛ̃ː	Pre-vocalic /w/ > /β/
@@ -6643,7 +6828,9 @@ STAGE 5: MIDDLE FRENCH
 vˈɛr > vɛr	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 vɛr > vɛʁ	/r/ > /ʁ/
-vɛʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+vɛʁ > væɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+væɛ̯ʁ		Final form
 
 <Latin "OLD": /wˈɛtʊɫʊs/ <vetulus>
 	>Québécois French: */vjø/ - /vjøʏ̯/ <vieux> [-0.4]
@@ -6682,7 +6869,7 @@ vjɛw > vjø	/ɛw/ > /ø/ in late closed syllables
 vjø		Final form
 
 <Latin "OLD": /wˈɛtʊɫʊ̃ː/ <vetulum>
-	>Québécois French: */vjɛj/ - /vjæɛ̯j/ <vieil> [-0.33]
+	>Québécois French: /vjæɛ̯j/ <vieil> (19 changes)
 wˈɛtʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɛtʊɫʊ̃ː > βˈɛtʊɫʊ̃ː	Pre-vocalic /w/ > /β/
@@ -6710,10 +6897,12 @@ STAGE 8: MIDDLE FRENCH
 vjˈɛʎ > vjɛʎ	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 vjɛʎ > vjɛj	Merger of /ʎ/ with /j/
-vjɛj		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+vjɛj > vjæɛ̯j	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+vjæɛ̯j		Final form
 
 <Latin "GREEN": /wˈɪrɪdɛ̃ː/ <viridem>
-	>Québécois French: */vɛʁ/ - /væɛ̯ʁ/ <vert> [-0.4]
+	>Québécois French: /væɛ̯ʁ/ <vert> (14 changes)
 wˈɪrɪdɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 wˈɪrɪdɛ̃ː > βˈɪrɪdɛ̃ː	Pre-vocalic /w/ > /β/
@@ -6736,7 +6925,9 @@ vˈer > ver	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 ver > veʁ	/r/ > /ʁ/
 veʁ > vɛʁ	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
-vɛʁ		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+vɛʁ > væɛ̯ʁ	/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/
+væɛ̯ʁ		Final form
 
 <Latin "ODOR": /ɔdˈoːrɛ̃ː/ <odōrem>
 	>Québécois French: */ɔdœʁ/ - /ɔdaœ̯ʁ/ <odeur> [-0.33]
@@ -6762,7 +6953,7 @@ STAGE 7: MODERN FRENCH
 ɔdœʁ		Final form
 
 <Latin "KILL": /ɔkkˈiːdɛrɛ/ <occīdere>
-	>Québécois French: */wasiʁ/ - /ɔksiʁ/ <occire> [-0.4]
+	>Québécois French: */wɛsɪʁ/ - /ɔksɪʁ/ <occire> [-0.4]
 ɔkkˈiːdɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔkkˈiːdɛrɛ > ɔkkˈidɛrɛ	Loss of vowel length distinctions
@@ -6786,15 +6977,15 @@ STAGE 7: LATE OLD FRENCH
 ojsˈirə > wɛsˈirə	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 wɛsˈirə > wɛsirə	Loss of distinctive stress
-STAGE 9: EARLY MODERN FRENCH
-wɛsirə > wasirə	/wɛ/ > /wa/
-STAGE 10: MODERN FRENCH
-wasirə > wasiʁə	/r/ > /ʁ/
-wasiʁə > wasiʁ	Elision of final /ə/ except after illicit consonant clusters
-wasiʁ		Final form
+STAGE 9: MODERN FRENCH
+wɛsirə > wɛsiʁə	/r/ > /ʁ/
+wɛsiʁə > wɛsiʁ	Elision of final /ə/ except after illicit consonant clusters
+STAGE 10: QUÉBÉCOIS FRENCH
+wɛsiʁ > wɛsɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+wɛsɪʁ		Final form
 
 <Latin "WORKER": /ɔpɛrˈaːriʊ̃ː/ <operārium>
-	>Québécois French: /uvʁije/ <ouvrier> (22 changes)
+	>Québécois French: */ʊvʁije/ - /uvʁije/ <ouvrier> [-0.17]
 ɔpɛrˈaːriʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɔpɛrˈaːriʊ̃ː > ɔpɛrˈariʊ̃ː	Loss of vowel length distinctions
@@ -6826,10 +7017,12 @@ uvrjˈe > uvrje	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 uvrje > uvʁje	/r/ > /ʁ/
 uvʁje > uvʁije	/i/ inserted to break up /ʁj/
-uvʁije		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+uvʁije > ʊvʁije	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʊvʁije		Final form
 
 <Latin "BIG": /ɡrˈandɛ̃ː/ <grandem>
-	>Québécois French: */ɡʁɑ̃/ - /ɡʁã/ <grand> [-0.25]
+	>Québécois French: /ɡʁã/ <grand> (13 changes)
 ɡrˈandɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈandɛ̃ː > ɡrˈandɛ̃	Loss of vowel length distinctions
@@ -6851,10 +7044,12 @@ STAGE 7: EARLY MODERN FRENCH
 ɡrɑ̃t > ɡrɑ̃	Deletion of most final consonants
 STAGE 8: MODERN FRENCH
 ɡrɑ̃ > ɡʁɑ̃	/r/ > /ʁ/
-ɡʁɑ̃		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ɡʁɑ̃ > ɡʁã	/ɑ̃/ > /ã/
+ɡʁã		Final form
 
 <Latin "FAT": /ɡrˈassãː/ <*grassam>
-	>Québécois French: */ɡʁas/ - /ɡʁæɛ̯s/ <graisse> [-0.5]
+	>Québécois French: */ɡʁɑs/ - /ɡʁæɛ̯s/ <graisse> [-0.5]
 ɡrˈassãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈassãː > ɡrˈassã	Loss of vowel length distinctions
@@ -6869,9 +7064,7 @@ STAGE 4: MIDDLE FRENCH
 STAGE 5: MODERN FRENCH
 ɡrɑsə > ɡʁɑsə	/r/ > /ʁ/
 ɡʁɑsə > ɡʁɑs	Elision of final /ə/ except after illicit consonant clusters
-STAGE 6: MODERN METROPOLITAN FRENCH
-ɡʁɑs > ɡʁas	Metropolitan merger of /ɑ/ with /a/
-ɡʁas		Final form
+ɡʁɑs		Final form
 
 <Latin "GRAIN": /ɡrˈaːna/ <*grāna>
 	>Québécois French: */ɡʁɛn/ - /ɡʁæɛ̯n/ <graine> [-0.33]
@@ -6897,7 +7090,7 @@ STAGE 7: MODERN FRENCH
 ɡʁɛn		Final form
 
 <Latin "GRAIN": /ɡrˈaːnʊ̃ː/ <grānum>
-	>Québécois French: */ɡʁɛ̃/ - /ɡʁẽɪ̯̃/ <grain> [-0.57]
+	>Québécois French: /ɡʁẽɪ̯̃/ <grain> (14 changes)
 ɡrˈaːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈaːnʊ̃ː > ɡrˈanʊ̃ː	Loss of vowel length distinctions
@@ -6918,10 +7111,12 @@ STAGE 6: MIDDLE FRENCH
 ɡrɛ̃n > ɡrɛ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 ɡrɛ̃ > ɡʁɛ̃	/r/ > /ʁ/
-ɡʁɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ɡʁɛ̃ > ɡʁẽɪ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ɡʁẽɪ̯̃		Final form
 
 <Latin "THICK": /ɡrˈɔssʊ̃ː/ <grossum>
-	>Québécois French: /ɡʁo/ <gros> (9 changes)
+	>Québécois French: /ɡʁɔ/ <gros> (8 changes)
 ɡrˈɔssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡrˈɔssʊ̃ː > ɡrˈɔssʊ	Loss of vowel nasalization
@@ -6937,12 +7132,10 @@ STAGE 6: EARLY MODERN FRENCH
 ɡrɔs > ɡrɔ	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
 ɡrɔ > ɡʁɔ	/r/ > /ʁ/
-STAGE 8: MODERN METROPOLITAN FRENCH
-ɡʁɔ > ɡʁo	Metropolitan merger of word final /ɔ/ with /o/
-ɡʁo		Final form
+ɡʁɔ		Final form
 
 <Latin "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
-	>Québécois French: */ʒənu/ - /ʒœnu/ <genou> [-0.25]
+	>Québécois French: /ʒœnu/ <genou> (23 changes)
 ɡɛnˈʊkʊɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛnˈʊkʊɫʊ̃ː > ɡɛnˈʊkʊlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -6973,10 +7166,12 @@ STAGE 8: LATE OLD FRENCH
 STAGE 9: MIDDLE FRENCH
 ʒə̃nˈu > ʒənˈu	Denasalization of nasal vowels in open syllables
 ʒənˈu > ʒənu	Loss of distinctive stress
-ʒənu		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʒənu > ʒœnu	/ə/ > /œ/
+ʒœnu		Final form
 
 <Latin "FREEZE": /ɡɛɫˈaːrɛ/ <gelāre>
-	>Québécois French: */ʒəle/ - /ʒœle/ <geler> [-0.25]
+	>Québécois French: /ʒœle/ <geler> (15 changes)
 ɡɛɫˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɛɫˈaːrɛ > ɡɛɫˈarɛ	Loss of vowel length distinctions
@@ -6998,10 +7193,12 @@ STAGE 6: LATE OLD FRENCH
 ʤəlˈe > ʒəlˈe	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 7: MIDDLE FRENCH
 ʒəlˈe > ʒəle	Loss of distinctive stress
-ʒəle		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ʒəle > ʒœle	/ə/ > /œ/
+ʒœle		Final form
 
 <Latin "GUMS": /ɡɪŋɡˈiːwãː/ <gingīvam>
-	>Québécois French: */ʒə̃jnʒiv/ - /ʒãsiv/ <gencive> [-0.5]
+	>Québécois French: */ʒœ̃jnʒɪv/ - /ʒãsɪv/ <gencive> [-0.5]
 ɡɪŋɡˈiːwãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡɪŋɡˈiːwãː > ɡɪŋɡˈiːβãː	Pre-vocalic /w/ > /β/
@@ -7031,7 +7228,10 @@ STAGE 8: MIDDLE FRENCH
 ʒə̃jnʒˈivə > ʒə̃jnʒivə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʒə̃jnʒivə > ʒə̃jnʒiv	Elision of final /ə/ except after illicit consonant clusters
-ʒə̃jnʒiv		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʒə̃jnʒiv > ʒə̃jnʒɪv	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʒə̃jnʒɪv > ʒœ̃jnʒɪv	/ə/ > /œ/
+ʒœ̃jnʒɪv		Final form
 
 <Latin "FREEZE": /ɡɫakiˈaːrɛ/ <glaciāre>
 	>Québécois French: */ɡlaze/ - /ɡlase/ <glacer> [-0.2]
@@ -7099,7 +7299,7 @@ STAGE 10: MODERN FRENCH
 ɡlaz		Final form
 
 <Latin "JOY": /ɡˈau̯diãː/ <gaudiam>
-	>Québécois French: */ʒwa/ - /ʒwɛ/ <joie> [-0.33]
+	>Québécois French: /ʒwɛ/ <joie> (14 changes)
 ɡˈau̯diãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈau̯diãː > ɡˈau̯diã	Loss of vowel length distinctions
@@ -7121,14 +7321,12 @@ STAGE 6: LATE OLD FRENCH
 ʤwˈɛə > ʒwˈɛə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
 STAGE 7: MIDDLE FRENCH
 ʒwˈɛə > ʒwɛə	Loss of distinctive stress
-STAGE 8: EARLY MODERN FRENCH
-ʒwɛə > ʒwaə	/wɛ/ > /wa/
-STAGE 9: MODERN FRENCH
-ʒwaə > ʒwa	Elision of final /ə/ except after illicit consonant clusters
-ʒwa		Final form
+STAGE 8: MODERN FRENCH
+ʒwɛə > ʒwɛ	Elision of final /ə/ except after illicit consonant clusters
+ʒwɛ		Final form
 
 <Latin "YELLOW": /ɡˈaɫbɪnʊ̃ː/ <galbinum>
-	>Québécois French: */ʒon/ - /ʒoʊ̯n/ <jaune> [-0.4]
+	>Québécois French: /ʒoʊ̯n/ <jaune> (19 changes)
 ɡˈaɫbɪnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈaɫbɪnʊ̃ː > ɡˈalbɪnʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -7155,10 +7353,12 @@ STAGE 8: MIDDLE FRENCH
 ʒˈonə > ʒonə	Loss of distinctive stress
 STAGE 9: MODERN FRENCH
 ʒonə > ʒon	Elision of final /ə/ except after illicit consonant clusters
-ʒon		Final form
+STAGE 10: QUÉBÉCOIS FRENCH
+ʒon > ʒoʊ̯n	/o/ diphthongizes to /oʊ̯/
+ʒoʊ̯n		Final form
 
 <Latin "PEOPLE": /ɡˈɛntɛ̃ː/ <gentem>
-	>Québécois French: */ʒɑ̃/ - /ʒã/ <gens> [-0.33]
+	>Québécois French: /ʒã/ <gens> (13 changes)
 ɡˈɛntɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛntɛ̃ː > ɡˈɛntɛ̃	Loss of vowel length distinctions
@@ -7180,12 +7380,10 @@ STAGE 7: MIDDLE FRENCH
 ʒãnt > ʒãt	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 8: EARLY MODERN FRENCH
 ʒãt > ʒã	Deletion of most final consonants
-STAGE 9: MODERN METROPOLITAN FRENCH
-ʒã > ʒɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-ʒɑ̃		Final form
+ʒã		Final form
 
 <Latin "SON-IN-LAW": /ɡˈɛnɛrʊ̃ː/ <generum>
-	>Québécois French: */ʒɑ̃dʁ/ - /ʒãdʁ/ <gendre> [-0.2]
+	>Québécois French: /ʒãdʁ/ <gendre> (19 changes)
 ɡˈɛnɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛnɛrʊ̃ː > ɡˈɛnɛrʊ	Loss of vowel nasalization
@@ -7213,12 +7411,10 @@ STAGE 8: MIDDLE FRENCH
 STAGE 9: MODERN FRENCH
 ʒãdrə > ʒãdʁə	/r/ > /ʁ/
 ʒãdʁə > ʒãdʁ	Elision of final /ə/ except after illicit consonant clusters
-STAGE 10: MODERN METROPOLITAN FRENCH
-ʒãdʁ > ʒɑ̃dʁ	Metropolitan backing: /ã/ > /ɑ̃/
-ʒɑ̃dʁ		Final form
+ʒãdʁ		Final form
 
 <Latin "ICE": /ɡˈɛɫuː/ <gelū>
-	>Québécois French: */ʒo/ - /ʒɛl/ <gel> [-0.67]
+	>Québécois French: */ʒoʊ̯/ - /ʒɛl/ <gel> [-0.75]
 ɡˈɛɫuː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈɛɫuː > ɡˈɛɫu	Loss of vowel length distinctions
@@ -7239,10 +7435,12 @@ STAGE 5: LATE OLD FRENCH
 STAGE 6: MIDDLE FRENCH
 ʒˈɛaw > ʒˈo	/aw, ɛaw/ > /o/
 ʒˈo > ʒo	Loss of distinctive stress
-ʒo		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ʒo > ʒoʊ̯	/o/ diphthongizes to /oʊ̯/
+ʒoʊ̯		Final form
 
 <Latin "DROP": /ɡˈʊttãː/ <guttam>
-	>Québécois French: */ɡut/ - /ɡʊt/ <goutte> [-0.33]
+	>Québécois French: /ɡʊt/ <goutte> (9 changes)
 ɡˈʊttãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɡˈʊttãː > ɡˈʊttã	Loss of vowel length distinctions
@@ -7258,7 +7456,9 @@ STAGE 5: MIDDLE FRENCH
 ɡˈutə > ɡutə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 ɡutə > ɡut	Elision of final /ə/ except after illicit consonant clusters
-ɡut		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ɡut > ɡʊt	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ɡʊt		Final form
 
 <Latin "THROAT": /ɡˈʊɫãː/ <gulam>
 	>Québécois French: /ɡœl/ <gueule> (13 changes)
@@ -7287,7 +7487,7 @@ STAGE 8: MODERN FRENCH
 ɡœl		Final form
 
 <Latin "LION": /ɫeˈoːnɛ̃ː/ <leōnem>
-	>Québécois French: */ljɔ̃/ - /ljɒ̃ʊ̯̃/ <lion> [-0.57]
+	>Québécois French: /ljɒ̃ʊ̯̃/ <lion> (15 changes)
 ɫeˈoːnɛ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫeˈoːnɛ̃ː > ɫeˈonɛ̃	Loss of vowel length distinctions
@@ -7309,10 +7509,12 @@ STAGE 5: MIDDLE FRENCH
 ʎɔ̃n > ʎɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 6: MODERN FRENCH
 ʎɔ̃ > ljɔ̃	/ʎ/ > /lj/
-ljɔ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ljɔ̃ > ljɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ljɒ̃ʊ̯̃		Final form
 
 <Latin "CARRY": /ɫɛwˈaːrɛ/ <levāre>
-	>Québécois French: */ləve/ - /lœve/ <lever> [-0.25]
+	>Québécois French: /lœve/ <lever> (12 changes)
 ɫɛwˈaːrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫɛwˈaːrɛ > ɫɛβˈaːrɛ	Pre-vocalic /w/ > /β/
@@ -7332,7 +7534,9 @@ STAGE 6: LATE OLD FRENCH
 ləvˈer > ləvˈe	Final /r/ deleted after /e/ in polysyllabic words
 STAGE 7: MIDDLE FRENCH
 ləvˈe > ləve	Loss of distinctive stress
-ləve		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ləve > lœve	/ə/ > /œ/
+lœve		Final form
 
 <Latin "TEAR": /ɫˈakrɪmãː/ <lacrimam>
 	>Québécois French: /laʁm/ <larme> (13 changes)
@@ -7406,7 +7610,7 @@ lɛnə > lɛn	Elision of final /ə/ except after illicit consonant clusters
 lɛn		Final form
 
 <Latin "LAW": /ɫˈeːɡɛ̃/ <lēgem>
-	>Québécois French: */lwa/ - /lwɛ/ <loi> [-0.33]
+	>Québécois French: */lwe/ - /lwɛ/ <loi> [-0.33]
 ɫˈeːɡɛ̃		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈeːɡɛ̃ > ɫˈeɡɛ̃	Loss of vowel length distinctions
@@ -7431,11 +7635,11 @@ lˈoj > lwˈɛ	/oj, ɔj/ > /wɛ/
 STAGE 8: MIDDLE FRENCH
 lwˈɛ > lwɛ	Loss of distinctive stress
 STAGE 9: EARLY MODERN FRENCH
-lwɛ > lwa	/wɛ/ > /wa/
-lwa		Final form
+lwɛ > lwe	Raise /ɛ, œ/ > /e, ø/ word-finally
+lwe		Final form
 
 <Latin "FIGHT": /ɫˈuːktãː/ <lūctam>
-	>Québécois French: */lɥit/ - /lʏt/ <lutte> [-0.5]
+	>Québécois French: */lɥɪt/ - /lʏt/ <lutte> [-0.5]
 ɫˈuːktãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːktãː > ɫˈuktã	Loss of vowel length distinctions
@@ -7455,10 +7659,12 @@ STAGE 6: MIDDLE FRENCH
 lˈɥitə > lɥitə	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 lɥitə > lɥit	Elision of final /ə/ except after illicit consonant clusters
-lɥit		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+lɥit > lɥɪt	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+lɥɪt		Final form
 
 <Latin "MOON": /ɫˈuːnãː/ <lunam>
-	>Québécois French: */lyn/ - /lʏn/ <lune> [-0.33]
+	>Québécois French: /lʏn/ <lune> (12 changes)
 ɫˈuːnãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈuːnãː > ɫˈunã	Loss of vowel length distinctions
@@ -7477,7 +7683,9 @@ lˈỹnə > lˈynə	Denasalization of nasal vowels in open syllables
 lˈynə > lynə	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 lynə > lyn	Elision of final /ə/ except after illicit consonant clusters
-lyn		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+lyn > lʏn	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+lʏn		Final form
 
 <Latin "PLACE": /ɫˈɔkʊs/ <locus>
 	>Québécois French: */lœɡs/ - /ljøʏ̯/ <lieu> [-0.8]
@@ -7507,7 +7715,7 @@ lœːɡs > lœɡs	Loss of long vowels except /ɛː/
 lœɡs		Final form
 
 <Latin "LONG": /ɫˈɔŋɡʊ̃ː/ <longum>
-	>Québécois French: */lɔ̃/ - /lɒ̃ʊ̯̃/ <long> [-0.67]
+	>Québécois French: /lɒ̃ʊ̯̃/ <long> (11 changes)
 ɫˈɔŋɡʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɔŋɡʊ̃ː > lˈɔŋɡʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -7524,7 +7732,9 @@ lˈɔŋ > lˈɔ̃ŋ	Vowel nasalization
 STAGE 6: MIDDLE FRENCH
 lˈɔ̃ŋ > lɔ̃ŋ	Loss of distinctive stress
 lɔ̃ŋ > lɔ̃	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-lɔ̃		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+lɔ̃ > lɒ̃ʊ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+lɒ̃ʊ̯̃		Final form
 
 <Latin "BED": /ɫˈɛktʊ̃ː/ <lectum>
 	>Québécois French: /li/ <lit> (12 changes)
@@ -7575,7 +7785,7 @@ ljevʁ > ljɛvʁ	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
 ljɛvʁ		Final form
 
 <Latin "READ": /ɫˈɛɡɛrɛ/ <legere>
-	>Québécois French: /liʁ/ <lire> (11 changes)
+	>Québécois French: /lɪʁ/ <lire> (12 changes)
 ɫˈɛɡɛrɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ɫˈɛɡɛrɛ > lˈɛɡɛrɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -7595,10 +7805,12 @@ STAGE 6: MIDDLE FRENCH
 lˈir > lir	Loss of distinctive stress
 STAGE 7: MODERN FRENCH
 lir > liʁ	/r/ > /ʁ/
-liʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+liʁ > lɪʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+lɪʁ		Final form
 
 <Latin "WATER": /ˈakʷãː/ <aquam>
-	>Québécois French: */o/ - /oʊ̯/ <eau> [-0.67]
+	>Québécois French: /oʊ̯/ <eau> (13 changes)
 ˈakʷãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈakʷãː > ˈakʷã	Loss of vowel length distinctions
@@ -7620,10 +7832,12 @@ STAGE 7: MIDDLE FRENCH
 ˈoə > oə	Loss of distinctive stress
 STAGE 8: MODERN FRENCH
 oə > o	Elision of final /ə/ except after illicit consonant clusters
-o		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+o > oʊ̯	/o/ diphthongizes to /oʊ̯/
+oʊ̯		Final form
 
 <Latin "YEAR": /ˈannʊ̃ː/ <annum>
-	>Québécois French: */ɑ̃/ - /ã/ <an> [-0.5]
+	>Québécois French: /ã/ <an> (8 changes)
 ˈannʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈannʊ̃ː > ˈannʊ	Loss of vowel nasalization
@@ -7638,9 +7852,7 @@ STAGE 5: OLD FRENCH
 STAGE 6: MIDDLE FRENCH
 ˈãn > ãn	Loss of distinctive stress
 ãn > ã	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
-STAGE 7: MODERN METROPOLITAN FRENCH
-ã > ɑ̃	Metropolitan backing: /ã/ > /ɑ̃/
-ɑ̃		Final form
+ã		Final form
 
 <Latin "SOUL": /ˈanɪmãː/ <animam>
 	>Québécois French: */am/ - /ɑm/ <âme> [-0.5]
@@ -7685,7 +7897,7 @@ aʁbʁə > aʁbʁ	Elision of final /ə/ except after illicit consonant clusters
 aʁbʁ		Final form
 
 <Latin "GOLD": /ˈau̯rʊ̃ː/ <aurum>
-	>Québécois French: */ɔʁ/ - /ɑɔ̯ʁ/ <or> [-0.5]
+	>Québécois French: /ɑɔ̯ʁ/ <or> (9 changes)
 ˈau̯rʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈau̯rʊ̃ː > ˈau̯rʊ	Loss of vowel nasalization
@@ -7700,10 +7912,12 @@ STAGE 5: MIDDLE FRENCH
 ˈɔr > ɔr	Loss of distinctive stress
 STAGE 6: MODERN FRENCH
 ɔr > ɔʁ	/r/ > /ʁ/
-ɔʁ		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+ɔʁ > ɑɔ̯ʁ	/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+ɑɔ̯ʁ		Final form
 
 <Latin "GOOSE": /ˈawɪkãː/ <avicam>
-	>Québécois French: */wa/ - /wɛ/ <oie> [-0.5]
+	>Québécois French: /wɛ/ <oie> (10 changes)
 ˈawɪkãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈawɪkãː > ˈawkãː	Intertonic vowel deleted between glide and obstruent
@@ -7720,14 +7934,12 @@ STAGE 5: LATE OLD FRENCH
 ˈɔjə > wˈɛə	/oj, ɔj/ > /wɛ/
 STAGE 6: MIDDLE FRENCH
 wˈɛə > wɛə	Loss of distinctive stress
-STAGE 7: EARLY MODERN FRENCH
-wɛə > waə	/wɛ/ > /wa/
-STAGE 8: MODERN FRENCH
-waə > wa	Elision of final /ə/ except after illicit consonant clusters
-wa		Final form
+STAGE 7: MODERN FRENCH
+wɛə > wɛ	Elision of final /ə/ except after illicit consonant clusters
+wɛ		Final form
 
 <Latin "ANGEL": /ˈaŋɡɛɫʊ̃ː/ <angelum>
-	>Québécois French: */ɑ̃ʒəl/ - /ãʒ/ <ange> [-0.6]
+	>Québécois French: */ãʒœl/ - /ãʒ/ <ange> [-0.4]
 ˈaŋɡɛɫʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaŋɡɛɫʊ̃ː > ˈaŋɡɛlʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -7752,10 +7964,13 @@ STAGE 8: MIDDLE FRENCH
 ˈɛ̃nʒəl > ɛ̃nʒəl	Loss of distinctive stress
 ɛ̃nʒəl > ɛ̃ʒəl	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 ɛ̃ʒəl > ɑ̃ʒəl	/ẽ, ɛ̃/ > /ɑ̃/ in (early) closed syllables
-ɑ̃ʒəl		Final form
+STAGE 9: QUÉBÉCOIS FRENCH
+ɑ̃ʒəl > ãʒəl	/ɑ̃/ > /ã/
+ãʒəl > ãʒœl	/ə/ > /œ/
+ãʒœl		Final form
 
 <Latin "DAWN": /ˈaɫbãː/ <albam>
-	>Québécois French: */ob/ - /oʊ̯b/ <aube> [-0.5]
+	>Québécois French: /oʊ̯b/ <aube> (9 changes)
 ˈaɫbãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaɫbãː > ˈaɫbã	Loss of vowel length distinctions
@@ -7770,10 +7985,12 @@ STAGE 4: MIDDLE FRENCH
 ˈobə > obə	Loss of distinctive stress
 STAGE 5: MODERN FRENCH
 obə > ob	Elision of final /ə/ except after illicit consonant clusters
-ob		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+ob > oʊ̯b	/o/ diphthongizes to /oʊ̯/
+oʊ̯b		Final form
 
 <Latin "OTHER": /ˈaɫtɛrʊ̃ː/ <alterum>
-	>Québécois French: */otʁ/ - /oʊ̯tʁ/ <autre> [-0.4]
+	>Québécois French: /oʊ̯tʁ/ <autre> (14 changes)
 ˈaɫtɛrʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈaɫtɛrʊ̃ː > ˈaltɛrʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
@@ -7794,7 +8011,9 @@ STAGE 6: MIDDLE FRENCH
 STAGE 7: MODERN FRENCH
 otrə > otʁə	/r/ > /ʁ/
 otʁə > otʁ	Elision of final /ə/ except after illicit consonant clusters
-otʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+otʁ > oʊ̯tʁ	/o/ diphthongizes to /oʊ̯/
+oʊ̯tʁ		Final form
 
 <Latin "GARLIC": /ˈaːlʲiʊ̃ː/ <ālium>
 	>Québécois French: */aj/ - /æɛ̯j/ <ail> [-0.75]
@@ -7819,7 +8038,7 @@ aʎ > aj	Merger of /ʎ/ with /j/
 aj		Final form
 
 <Latin "ISLAND": /ˈisʊɫa/ <*isula>
-	>Québécois French: */il/ - /ɪl/ <île> [-0.5]
+	>Québécois French: /ɪl/ <île> (11 changes)
 ˈisʊɫa		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈisʊɫa > ˈisʊla	Neutralization of /ɫ, lʲ/ > /l/
@@ -7838,7 +8057,9 @@ STAGE 6: MIDDLE FRENCH
 STAGE 7: MODERN FRENCH
 iːlə > iːl	Elision of final /ə/ except after illicit consonant clusters
 iːl > il	Loss of long vowels except /ɛː/
-il		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+il > ɪl	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ɪl		Final form
 
 <Latin "EGG": /ˈoːwʊ̃ː/ <ōvum>
 	>Québécois French: /œf/ <œuf> (16 changes)
@@ -7872,7 +8093,7 @@ STAGE 11: MODERN FRENCH
 œf		Final form
 
 <Latin "ONE": /ˈuːnʊ̃ː/ <unum>
-	>Québécois French: */ɛ̃/ - /œ̃ʏ̯̃/ <un> [-0.8]
+	>Québécois French: /œ̃ʏ̯̃/ <un> (13 changes)
 ˈuːnʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈuːnʊ̃ː > ˈunʊ̃ː	Loss of vowel length distinctions
@@ -7892,9 +8113,9 @@ STAGE 6: MIDDLE FRENCH
 ỹn > ỹ	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 ỹ > œ̃	Nasal vowel lowering: /ỹ, ĩ~ẽ/ > /œ̃, ɛ̃/
-STAGE 8: MODERN METROPOLITAN FRENCH
-œ̃ > ɛ̃	Metropolitan merger of /œ̃/ with /ɛ̃/
-ɛ̃		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+œ̃ > œ̃ʏ̯̃	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+œ̃ʏ̯̃		Final form
 
 <Latin "EIGHT": /ˈɔktoː/ <octō>
 	>Québécois French: /ɥi/ <huit> (12 changes)
@@ -8011,7 +8232,7 @@ STAGE 8: MODERN FRENCH
 œvʁ		Final form
 
 <Latin "BONE": /ˈɔssʊ̃ː/ <ossum>
-	>Québécois French: */o/ - /ɔs/ <os> [-1.0]
+	>Québécois French: */ɔ/ - /ɔs/ <os> [-0.5]
 ˈɔssʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɔssʊ̃ː > ˈɔssʊ	Loss of vowel nasalization
@@ -8025,12 +8246,10 @@ STAGE 5: MIDDLE FRENCH
 ˈɔs > ɔs	Loss of distinctive stress
 STAGE 6: EARLY MODERN FRENCH
 ɔs > ɔ	Deletion of most final consonants
-STAGE 7: MODERN METROPOLITAN FRENCH
-ɔ > o	Metropolitan merger of word final /ɔ/ with /o/
-o		Final form
+ɔ		Final form
 
 <Latin "I": /ˈɛɔ/ <*eo>
-	>Québécois French: */ʒə/ - /ʒœ/ <je> [-0.5]
+	>Québécois French: /ʒœ/ <je> (10 changes)
 ˈɛɔ		Etymon
 STAGE 1: GALLO-ROMANCE
 ˈɛɔ > ˈɛːɔ	Lengthening of vowels in stressed, open syllables
@@ -8044,7 +8263,9 @@ STAGE 3: OLD FRENCH
 ʤe > ʤə	Unstressed /e/ > /ə/
 STAGE 4: LATE OLD FRENCH
 ʤə > ʒə	Spirantization: /ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
-ʒə		Final form
+STAGE 5: QUÉBÉCOIS FRENCH
+ʒə > ʒœ	/ə/ > /œ/
+ʒœ		Final form
 
 <Latin "SHE": /ˈɪlʲlʲãː/ <illam>
 	>Québécois French: /ɛl/ <elle> (9 changes)
@@ -8066,7 +8287,7 @@ el > ɛl	Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/
 ɛl		Final form
 
 <Latin "HE": /ˈɪlʲlʲuɪ/ <*illui>
-	>Québécois French: */o/ - /lɥi/ <lui> [-1.0]
+	>Québécois French: */oʊ̯/ - /lɥi/ <lui> [-1.0]
 ˈɪlʲlʲuɪ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɪlʲlʲuɪ > ˈɪlluɪ	Neutralization of /ɫ, lʲ/ > /l/
@@ -8083,10 +8304,12 @@ STAGE 4: LATE OLD FRENCH
 STAGE 5: MIDDLE FRENCH
 ˈɛaw > ˈo	/aw, ɛaw/ > /o/
 ˈo > o	Loss of distinctive stress
-o		Final form
+STAGE 6: QUÉBÉCOIS FRENCH
+o > oʊ̯	/o/ diphthongizes to /oʊ̯/
+oʊ̯		Final form
 
 <Latin "HE": /ˈɪlʲlʲɛ/ <ille>
-	>Québécois French: */o/ - /ɪl/ <il> [-1.0]
+	>Québécois French: */oʊ̯/ - /ɪl/ <il> [-1.0]
 ˈɪlʲlʲɛ		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈɪlʲlʲɛ > ˈɪllɛ	Neutralization of /ɫ, lʲ/ > /l/
@@ -8103,10 +8326,12 @@ STAGE 5: LATE OLD FRENCH
 STAGE 6: MIDDLE FRENCH
 ˈɛaw > ˈo	/aw, ɛaw/ > /o/
 ˈo > o	Loss of distinctive stress
-o		Final form
+STAGE 7: QUÉBÉCOIS FRENCH
+o > oʊ̯	/o/ diphthongizes to /oʊ̯/
+oʊ̯		Final form
 
 <Latin "BEAR": /ˈʊrsʊ̃ː/ <ursum>
-	>Québécois French: */uʁ/ - /uʁs/ <ours> [-0.33]
+	>Québécois French: */ʊʁ/ - /ʊʁs/ <ours> [-0.33]
 ˈʊrsʊ̃ː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈʊrsʊ̃ː > ˈʊrsʊ	Loss of vowel nasalization
@@ -8122,10 +8347,12 @@ STAGE 6: EARLY MODERN FRENCH
 urs > ur	Deletion of most final consonants
 STAGE 7: MODERN FRENCH
 ur > uʁ	/r/ > /ʁ/
-uʁ		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+uʁ > ʊʁ	/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables
+ʊʁ		Final form
 
 <Latin "FINGERNAIL": /ˈʊŋɡʊɫãː/ <ungulam>
-	>Québécois French: */ɔ̃ɡl/ - /ɒ̃ʊ̯̃ɡl/ <ongle> [-0.57]
+	>Québécois French: /ɒ̃ʊ̯̃ɡl/ <ongle> (15 changes)
 ˈʊŋɡʊɫãː		Etymon
 STAGE 1: VULGAR LATIN/PROTO-ROMANCE
 ˈʊŋɡʊɫãː > ˈʊŋɡʊɫã	Loss of vowel length distinctions
@@ -8148,4 +8375,6 @@ STAGE 6: MIDDLE FRENCH
 ɔ̃ŋɡlə > ɔ̃ɡlə	Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
 STAGE 7: MODERN FRENCH
 ɔ̃ɡlə > ɔ̃ɡl	Elision of final /ə/ except after illicit consonant clusters
-ɔ̃ɡl		Final form
+STAGE 8: QUÉBÉCOIS FRENCH
+ɔ̃ɡl > ɒ̃ʊ̯̃ɡl	/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+ɒ̃ʊ̯̃ɡl		Final form

@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import finalDevoicing, degeminate
+from phonUtils.phonTransforms import finalDevoicing, degeminate, shiftStress
 from histphon.reconstruction import Lect, Region
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
@@ -1254,7 +1254,7 @@ def Old2LateOldFrench(word, **kwargs):
 
     return word
 
-def Old2MiddleFrench(word, metropolitan=True, **kwargs):
+def Old2MiddleFrench(word, **kwargs):
 
     #MIDDLE FRENCH, c. 1500
     word.set_stage('Middle French')
@@ -1275,7 +1275,7 @@ def Old2MiddleFrench(word, metropolitan=True, **kwargs):
     word.sub('ˈ', '', description='Loss of distinctive stress')
 
     #/ej/ > /ɛ/ (not in Québec)
-    if metropolitan:
+    if not word.in_region(Quebec):
         word.multisub(['ej(?!ʎ)', 'ejʎ'], ['ɛ', 'ɛjʎ'], description='Metropolitan: /ej/ > /ɛ/')
 
     #Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/
@@ -1290,7 +1290,7 @@ def Old2MiddleFrench(word, metropolitan=True, **kwargs):
 
     return word
 
-def Middle2ModernFrench(word, metropolitan=True, **kwargs):
+def Middle2ModernFrench(word, **kwargs):
 
     #EARLY MODERN FRENCH, c. 1700
     word.set_stage('Early Modern French')
@@ -1298,8 +1298,9 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     #reintroduced Germanic /h/ elided
     word.sub('h', '', description='Elision of reintroduced Germanic /h/')
 
-    #/wɛ/ > /wa/ (not nasalized)
-    word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ > /wa/')
+    #/wɛ/ > /wa/ (not nasalized) [not in Québec]
+    if word.in_region(Paris):
+        word.sub('wɛ(?!̃)', 'wa', description='/wɛ/ > /wa/')
 
     #Raise /ɛ, œ/ > /e, ø/ word-finally
     word.multisub(
@@ -1348,7 +1349,7 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     )
 
     #Metropolitan French: not in Belgium, Switzerland, Quebec
-    if metropolitan:
+    if word.in_region(Paris):
         #/ɛː/ > /ɛ/
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
 
@@ -1356,7 +1357,7 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
     word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
     word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
 
-    if metropolitan:
+    if word.in_region(Paris) and not word.in_region(Caribbean):
         word.set_stage('Modern Metropolitan French')
         #/œ̃/ > /ɛ̃/
         word.sub('œ̃', 'ɛ̃', description='Metropolitan merger of /œ̃/ with /ɛ̃/')
@@ -1378,7 +1379,60 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 
 def French2HaitianCreole(word, **kwargs):
     word.set_stage('Haitian Creole')
+    
+    # Stress fixed on final syllable
+    word.transform(shiftStress, n_syl=-1, description='Stress fixed on final syllable')
+    
+    # /y, ø, œ/ unround to /i, e, ɛ/
+    word.multisub(
+        patterns=['y', 'ø', 'œ'],
+        repls=['i', 'e', 'ɛ'],
+        description='/y, ø, œ/ unround to /i, e, ɛ/'
+    )
 
+    return word
+
+def French2Quebecois(word, **kwargs):
+    word.set_stage('Québécois French')
+    
+    # /ɛː/ diphthongizes to /æɛ̯/
+    word.sub('ɛː', 'æɛ̯', description='/ɛː/ diphthongizes to /æɛ̯/')
+    # /ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/ (not if part of /wɛ/ <oi>)
+    word.sub('(?<!w)ɛ(?=[ʁj])', 'æɛ̯', description='/ɛ/ diphthongizes to /æɛ̯/ before /ʁ, j/')
+    # /ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/
+    word.sub('ɔ(?=ʁ)', 'ɑɔ̯', description='/ɔ/ diphthongizes to /ɑɔ̯/ before /ʁ/')
+    
+    # /o/ diphthongizes to /oʊ̯/
+    word.sub('o', 'oʊ̯', description='/o/ diphthongizes to /oʊ̯/')
+    
+    # /ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/
+    word.multisub(
+        patterns=['ɛ̃', 'ɔ̃', 'œ̃'],
+        repls=['ẽɪ̯̃', 'ɒ̃ʊ̯̃', 'œ̃ʏ̯̃'],
+        description='/ɛ̃, ɔ̃, œ̃/ diphthongize to /ẽɪ̯̃, ɒ̃ʊ̯̃, œ̃ʏ̯̃/'
+    )
+    
+    # /ɑ̃/ > /ã/
+    word.sub('ɑ̃', 'ã')
+    
+    # /t, d/ > /ʦ, ʣ/ before high front vowels
+    word.multisub(
+        patterns=['t(?=ˈ?[iyjɥ])', 'd(?=ˈ?[iyjɥ])'],
+        repls=['ʦ', 'ʣ'],
+        description='/t, d/ > /ʦ, ʣ/ before high front vowels'
+    )
+    
+    # /i, y, u/ > /ɪ, ʏ, ʊ/ in closed syllables
+    word.multisub(
+        patterns=['i', 'y', 'u'],
+        repls=['ɪ', 'ʏ', 'ʊ'],
+        syl_type='CLOSED',
+        description='/i, y, u/ laxen to /ɪ, ʏ, ʊ/ in closed syllables'
+    )
+    
+    # /ə/ > /œ/
+    word.sub('ə', 'œ')
+    
     return word
 
 def RhaetoRomance(word, **kwargs):
@@ -1721,6 +1775,8 @@ def Rhaeto2Friulian(word, **kwargs):
 Alps = Region(name='Alps')
 Occitania = Region(name='Occitania')
 Wallonia = Region(name='Wallonia')
+Paris = Region(name='Paris')
+Quebec = Region(name='Québec')
 Caribbean = Region(name='Caribbean')
 
 GalloRoman = Lect(
@@ -1744,13 +1800,15 @@ MiddleFrench = Lect(
 ModernFrench = Lect(
     name = "Modern French",
     ancestor = MiddleFrench,
-    innovations = [Middle2ModernFrench]
+    innovations = [Middle2ModernFrench],
+    regions = [Paris]
 )
 
 Quebecois = Lect(
     name = "Québécois French",
     ancestor = MiddleFrench,
-    innovations = [Middle2ModernFrench]
+    innovations = [Middle2ModernFrench, French2Quebecois],
+    regions = [Quebec]
 )
 
 HaitianCreole = Lect(

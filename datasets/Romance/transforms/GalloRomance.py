@@ -1376,6 +1376,11 @@ def Middle2ModernFrench(word, metropolitan=True, **kwargs):
 
     return word
 
+def French2HaitianCreole(word, **kwargs):
+    word.set_stage('Haitian Creole')
+
+    return word
+
 def RhaetoRomance(word, **kwargs):
     word.set_stage('Rhaeto-Romance')
 
@@ -1716,6 +1721,7 @@ def Rhaeto2Friulian(word, **kwargs):
 Alps = Region(name='Alps')
 Occitania = Region(name='Occitania')
 Wallonia = Region(name='Wallonia')
+Caribbean = Region(name='Caribbean')
 
 GalloRoman = Lect(
     name = "Gallo-Roman",
@@ -1745,6 +1751,13 @@ Quebecois = Lect(
     name = "Québécois French",
     ancestor = MiddleFrench,
     innovations = [Middle2ModernFrench]
+)
+
+HaitianCreole = Lect(
+    name = "Haitian Creole",
+    ancestor = ModernFrench,
+    innovations = [French2HaitianCreole],
+    regions = [Caribbean]
 )
 
 Walloon = Lect(

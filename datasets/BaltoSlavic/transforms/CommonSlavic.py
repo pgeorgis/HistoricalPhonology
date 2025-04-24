@@ -199,7 +199,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʤʨʥɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʤʨʥʎɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 

@@ -91,7 +91,7 @@ def toEastSlavic(word, regions=[], **kwargs):
     word.sub(r'(?<=[ʃʒ])(ˈ?)ɛ', r'\1a', description='/ɛ/ (reflex of CS <ě>) > /a/ after postalveolar sibilants')
 
     # Non-palatalized /l/ > /ɫ/
-    word.sub('l(?!ʲ)', 'ɫ', description='Non-palatalized /l/ > /ɫ/')
+    word.set_rule(patterns=['l(?!ʲ)'], repls=['ɫ'], id='/l/-darkening', description='Non-palatalized /l/ > /ɫ/')
 
     # /tl, dl/ > /l/
     word.sub('[td][lɫ](?!ʲ)', 'ɫ', description='/tl, dl/ > /l/')

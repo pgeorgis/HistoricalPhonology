@@ -1,6 +1,6 @@
-Proto-Balto-Slavic > Standard Croatian: 34.5% [39/113]
+Proto-Balto-Slavic > Standard Croatian: 34.2% [39/114]
 Average 9.6 innovations
-Average similarity of predicted forms to etyma: 71.27%
+Average similarity of predicted forms to etyma: 71.08%
 
 Standard Croatian phones: 25 consonants, 24 vowels
 Consonants: b, d, j, k, l, m, n, p, r, r̩̂ː, r̩̂, ř̩, s, t, x, z, ɡ, ɲ, ʃ, ʋ, ʎ, ʒ, ʦ, ʧ, ʨ
@@ -23,6 +23,18 @@ jɛ̂ːnŭs > jɛ̂ːns	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 4: STANDARD CROATIAN
 jɛ̂ːns > jjêːns	Ijekavian: yat of yat <ě> /ɛ/ > /je/
 jjêːns		Final form
+
+<Proto-Balto-Slavic "ELBOW": /alk/ <alk->
+	>Standard Croatian: */lâːk/ - /lâkat/ <lȁkat> [-0.5]
+alk		Etymon
+STAGE 1: PROTO-SLAVIC
+alk > olk	Short /a/ > /o/
+olk > ôlk	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: SOUTH SLAVIC
+ôlk > lâk	Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/
+STAGE 3: SOUTHWEST SLAVIC
+lâk > lâːk	Proto-Slavic falling accents merge as circumflex in monosyllabic words
+lâːk		Final form
 
 <Proto-Balto-Slavic "NUT": /arái̯ˀsas/ <aráiˀsas>
 	>Standard Croatian: */ǒrjeːs/ - /ǒrax/ <òrah> [-0.57]
@@ -286,12 +298,11 @@ bɨˀtei̯ > bɨˀti	/ei̯/ > /i/
 STAGE 2: COMMON SLAVIC
 bɨˀti > bɨ̌ti	Glottalization in old acute syllables becomes rising pitch
 bɨ̌ti > bɨ̌tʲi	Palatalization before front vowels
-STAGE 3: SOUTH SLAVIC
+STAGE 3: SOUTHWEST SLAVIC
 bɨ̌tʲi > bǐtʲi	/ɨ/ > /i/
 bǐtʲi > bʲǐtʲi	Palatalization before front vowels
-STAGE 4: SOUTHWEST SLAVIC
 bʲǐtʲi > bǐti	Loss of palatalization
-STAGE 5: ŠTOKAVIAN
+STAGE 4: ŠTOKAVIAN
 bǐti > bîti	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
 bîti		Final form
 
@@ -415,9 +426,9 @@ STAGE 2: COMMON SLAVIC
 dɨˀmŭ > dɨ̌mŭ	Glottalization in old acute syllables becomes rising pitch
 STAGE 3: SOUTH SLAVIC
 dɨ̌mŭ > dɨ̌m	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SOUTHWEST SLAVIC
 dɨ̌m > dǐm	/ɨ/ > /i/
 dǐm > dʲǐm	Palatalization before front vowels
-STAGE 4: SOUTHWEST SLAVIC
 dʲǐm > dǐm	Loss of palatalization
 STAGE 5: ŠTOKAVIAN
 dǐm > dîm	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
@@ -655,12 +666,11 @@ ketɨ̂res > cetɨ̂res	Velar palatalization before front vowels: /k/ > /c/, /g/
 cetɨ̂res > ʦetɨ̂res	Palatal spirantization: /c/ > /ʦ/, /ɟ/ > /ʣ/ > /ʒ/
 STAGE 2: COMMON SLAVIC
 ʦetɨ̂res > ʦʲetɨ̂rʲes	Palatalization before front vowels
-STAGE 3: SOUTH SLAVIC
+STAGE 3: SOUTHWEST SLAVIC
 ʦʲetɨ̂rʲes > ʦʲetîrʲes	/ɨ/ > /i/
 ʦʲetîrʲes > ʦʲetʲîrʲes	Palatalization before front vowels
-STAGE 4: SOUTHWEST SLAVIC
 ʦʲetʲîrʲes > ʦetîres	Loss of palatalization
-STAGE 5: ŠTOKAVIAN
+STAGE 4: ŠTOKAVIAN
 ʦetîres > ʦětires	Neo-Štokavian shift: non-initial accents are retracted and become rising
 ʦětires		Final form
 
@@ -1336,9 +1346,9 @@ STAGE 2: COMMON SLAVIC
 sɨˀnŭ > sɨ̌nŭ	Glottalization in old acute syllables becomes rising pitch
 STAGE 3: SOUTH SLAVIC
 sɨ̌nŭ > sɨ̌n	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SOUTHWEST SLAVIC
 sɨ̌n > sǐn	/ɨ/ > /i/
 sǐn > sʲǐn	Palatalization before front vowels
-STAGE 4: SOUTHWEST SLAVIC
 sʲǐn > sǐn	Loss of palatalization
 STAGE 5: ŠTOKAVIAN
 sǐn > sîn	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
@@ -1358,9 +1368,9 @@ STAGE 2: COMMON SLAVIC
 sɨˀrŭ > sɨ̌rŭ	Glottalization in old acute syllables becomes rising pitch
 STAGE 3: SOUTH SLAVIC
 sɨ̌rŭ > sɨ̌r	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 4: SOUTHWEST SLAVIC
 sɨ̌r > sǐr	/ɨ/ > /i/
 sǐr > sʲǐr	Palatalization before front vowels
-STAGE 4: SOUTHWEST SLAVIC
 sʲǐr > sǐr	Loss of palatalization
 STAGE 5: ŠTOKAVIAN
 sǐr > sîr	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling
@@ -1506,10 +1516,9 @@ STAGE 1: PROTO-SLAVIC
 tuːˀ > tɨˀ	Long /uː/ unrounded to *y /ɨ/
 tɨˀ > tɨ	Acute lost in unaccented syllables
 tɨ > tɨ̂	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: SOUTH SLAVIC
+STAGE 2: SOUTHWEST SLAVIC
 tɨ̂ > tî	/ɨ/ > /i/
 tî > tʲî	Palatalization before front vowels
-STAGE 3: SOUTHWEST SLAVIC
 tʲî > tʲîː	Proto-Slavic falling accents merge as circumflex in monosyllabic words
 tʲîː > tîː	Loss of palatalization
 tîː		Final form
@@ -1570,7 +1579,7 @@ úːˀdraˀ > ɨ́ˀdraˀ	Long /uː/ unrounded to *y /ɨ/
 ɨ́ˀdra > ɨˀdra	Acute glottalization replaces pitch accent on acute syllables
 STAGE 2: COMMON SLAVIC
 ɨˀdra > ɨ̌dra	Glottalization in old acute syllables becomes rising pitch
-STAGE 3: SOUTH SLAVIC
+STAGE 3: SOUTHWEST SLAVIC
 ɨ̌dra > ǐdra	/ɨ/ > /i/
 STAGE 4: ŠTOKAVIAN
 ǐdra > îdra	Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling

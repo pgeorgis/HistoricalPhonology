@@ -86,9 +86,6 @@ def toSouthSlavic(word, **kwargs):
         repls=['l', 'ʒd'],
         description='Simplification of consonant clusters')
 
-    # /ɨ/ > /i/
-    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
-
     return word
 
 def toSoutheastSlavic(word, **kwargs):
@@ -144,6 +141,19 @@ def toSoutheastSlavic(word, **kwargs):
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
+    # Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
+    word.multisub(
+        patterns=['ɛ', 'e', 'o'],
+        repls=['æ', 'ɛ', 'ɔ'],
+        description='Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/'
+    )
+    
+    # Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/
+    if 'palatalization' in word.rules:
+        # would not be in rules if Old Church Slavonic is starting point; rule added during Common Slavic 
+        word.end_rule('palatalization')
+    word.sub('(?<![tdnlr])ʲ', '', description='Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/')
+
     return word
 
 def toBulgarian(word, **kwargs):
@@ -157,11 +167,10 @@ def toBulgarian(word, **kwargs):
     word.sub('ʣ', 'z')
 
     # Loss of palatalization
-    word.end_rule('palatalization')
     word.multisub(
-        patterns=['ʲ(?!ˈɛ|j)', 'ʲj'],
+        patterns=['ʲ(?!ˈæ|j)', 'ʲj'],
         repls=['', 'ʲ'],
-        description='Loss of palatalization except before stressed yat <ě> or /j/' # except before /ɛ/ (<ě>)
+        description='Loss of palatalization except before stressed yat <ě> or /j/'
     )
 
     # /l/ darkening
@@ -177,9 +186,13 @@ def toBulgarian(word, **kwargs):
     # /c/ > /ʧ/ > /ʃt/
     word.sub('c', 'ʃt', description='/c/ > /ʧ/ > /ʃt/')
 
-    # /ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable
-    #word.sub(r'ˈɛː?([tdszʦrlɫnkɡx])(?!ʲ)', r'ˈa\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
-    word.sub(r'ˈɛː?(?=([^aeɛioɔuˈ]ʲ?)+($|[^eɛiʲ]))', r'ˈa', description='/ʲɛ/ > /ʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a')
+    # /C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable
+    word.sub(r'ʲ?ˈæː?(?=([^aeɛioɔuˈ]ʲ?)+($|[^eɛiʲ]))', r'ʲˈa', description='/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a')
+
+    # Remaining /æ/ merged with /ɛ/
+    word.sub('æ', 'ɛ', description='Remaining /æ/ merged with /ɛ/')
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
 
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
@@ -194,28 +207,21 @@ def toBulgarian(word, **kwargs):
         description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/'
     )
 
-    # Stressed mid vowels vowels > open
-    word.set_rule(
-        patterns=['e', 'ˈo'],
-        repls=['ɛ', 'ˈɔ'],
-        description='Mid vowels open: /e, o/ > /ɛ, ɔ/'
-    )
-
     return word
 
 def toMacedonian(word, **kwargs):
     word.set_stage('Macedonian')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[r'([^aæeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaæeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
-    # Strong yers /ĭ, ŭ/ > /o/
+    # Strong yers /ĭ, ŭ/ > /ɔ/
     # type='ALL' because weak yers were already lost
-    #word.transform(TransformYers, strong_back='o', strong_front='o', type='ALL', description='Strong yers /ĭ, ŭ/ > /o/')
+    #word.transform(TransformYers, strong_back='ɔ', strong_front='ɔ', type='ALL', description='Strong yers /ĭ, ŭ/ > /o/')
     word.multisub(
         patterns=['rˈ[iu]̆', '[iu]̆(?!r)', '[iu]̆'],
-        repls=['r', 'o', ''],
-        description='Strong yers /ĭ, ŭ/ > /o/ or deleted'
+        repls=['r', 'ɔ', ''],
+        description='Strong yers /ĭ, ŭ/ > /ɔ/ or deleted'
     )
 
     # /ɤ/ merged with /a/
@@ -225,9 +231,12 @@ def toMacedonian(word, **kwargs):
         description='/ɤ/ harmonizes to preceding vowel'
     )
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/ elsewhere')
+    # /æ/ merged with /ɛ/
+    word.sub('æ', 'ɛ', description='/æ/ merged with /ɛ/')
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
 
     # Loss of palatalization
-    word.end_rule('palatalization')
     word.multisub(
         patterns=['ʲ', r'(^|[aeɛiɨɤoɔu])ʎ', 'ʎ'],
         repls=['', r'\1l', 'j'],
@@ -253,17 +262,13 @@ def toMacedonian(word, **kwargs):
         description='/l/ darkening'
     )
 
-    # Stressed mid vowels vowels > /ɛ, o/
-    word.set_rule(
-        patterns=['e', '[oɔ]'],
-        repls=['ɛ', 'o'],
-        description='Mid vowels: /e, o/ > /ɛ, o/'
-    )
-
     return word
 
 def toSouthwestSlavic(word, **kwargs):
     word.set_stage('Southwest Slavic')
+
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
 
     word.count_syllables()
     if word.accent == 'SHORT' and word.n_syl == 1:

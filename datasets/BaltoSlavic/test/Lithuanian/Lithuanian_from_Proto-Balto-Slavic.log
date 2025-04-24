@@ -1,10 +1,10 @@
-Proto-Balto-Slavic > Lithuanian: 27.6% [32/116]
+Proto-Balto-Slavic > Lithuanian: 27.1% [32/118]
 Average 6.3 innovations
-Average similarity of predicted forms to etyma: 66.53%
+Average similarity of predicted forms to etyma: 66.23%
 
-Lithuanian phones: 33 consonants, 41 vowels
+Lithuanian phones: 33 consonants, 42 vowels
 Consonants: b, bʲ, d, dʲ, j, k, kʲ, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, v, vʲ, z, ŋ, ŋʲ, ɕ, ɡ, ɡʲ, ɫ, ɫ̌, ʃ, ʑ, ʒ
-Vowels: aː, âɪ̯, âʊ̯, âː, ǎː, eː, êː, ěː, iə̯, iː, îə̯, îː, ǐə̯, ǐː, oː, ôː, ǒː, uə̯, uː, ûə̯, ûː, ǔə̯, ǔː, æ̂ɪ̯, æ̂ː, æ̌ː, ɐ, ɐɪ̯, ɐ̌, ɐ̌ʊ̯, ɛ, ɛɪ̯, ɛ̂ʊ̯, ɛ̌, ɪ, ɪ̌, ʊ, ˈɐ, ˈɛ, ˈɪ, ˈʊ
+Vowels: aː, âɪ̯, âʊ̯, âː, ǎː, e, eː, êː, ěː, iə̯, iː, îə̯, îː, ǐə̯, ǐː, oː, ôː, ǒː, uə̯, uː, ûə̯, ûː, ǔə̯, ǔː, æ̂ɪ̯, æ̂ː, æ̌ː, ɐ, ɐɪ̯, ɐ̌, ɐ̌ʊ̯, ɛ, ɛɪ̯, ɛ̂ʊ̯, ɛ̌, ɪ, ɪ̌, ʊ, ˈɐ, ˈɛ, ˈɪ, ˈʊ
 
 <Proto-Balto-Slavic "ONE": /ai̯ˀnas/ <aiˀnas>
 	>Lithuanian: */âɪ̯nɐs/ - /vʲîə̯nɐs/ <víenas> [-0.44]
@@ -16,6 +16,15 @@ ai̯ˀ̂nas > aî̯nas	Acute glottalization lost
 aî̯nas > âi̯nas	Pitch accent notation correction
 âi̯nas > âɪ̯nɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 âɪ̯nɐs		Final form
+
+<Proto-Balto-Slavic "ELBOW": /alk/ <alk->
+	>Lithuanian: */ɐ̌ɫk/ - /ɐɫkûːnʲe/ <alkū́nė> [-0.78]
+alk		Etymon
+STAGE 1: LITHUANIAN
+alk > ǎlk	Unaccented words acquire rising pitch accent on penultimate syllable [UNCERTAIN]
+ǎlk > ɐ̌lk	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+ɐ̌lk > ɐ̌ɫk	Non-palatalized /l/ is dark [ɫ]
+ɐ̌ɫk		Final form
 
 <Proto-Balto-Slavic "NUT": /arái̯ˀsas/ <aráiˀsas>
 	>Lithuanian: */ɐrʲîə̯sɐs/ - /rʲîə̯ʃʊtɐs/ <ríešutas> [-0.36]
@@ -496,6 +505,16 @@ lǎbas > lǎːbas	Accented /a, e, ɛ, o/ lengthen
 lǎːbas > lǎːbɐs	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
 lǎːbɐs > ɫǎːbɐs	Non-palatalized /l/ is dark [ɫ]
 ɫǎːbɐs		Final form
+
+<Proto-Balto-Slavic "FIELD": /lau̯k/ <lauk->
+	>Lithuanian: */ɫɐ̌ʊ̯k/ - /ɫɐ̌ʊ̯kɐs/ <laũkas> [-0.25]
+lau̯k		Etymon
+STAGE 1: LITHUANIAN
+lau̯k > laǔ̯k	Unaccented words acquire rising pitch accent on penultimate syllable [UNCERTAIN]
+laǔ̯k > lǎu̯k	Pitch accent notation correction
+lǎu̯k > lɐ̌ʊ̯k	Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/
+lɐ̌ʊ̯k > ɫɐ̌ʊ̯k	Non-palatalized /l/ is dark [ɫ]
+ɫɐ̌ʊ̯k		Final form
 
 <Proto-Balto-Slavic "ICE": /ledús/ <ledús>
 	>Lithuanian: */lʲɛdˈʊs/ - /lʲæ̌ːdɐs/ <lẽdas> [-0.62]

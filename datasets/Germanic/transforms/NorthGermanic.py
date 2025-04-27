@@ -164,6 +164,7 @@ def toOldNorse(word, pos='', regions=[], **kwargs):
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
         word.sub('(ij)?[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
+        word.sub('ɑɑ', 'ɑː')
     # /n/ also lost in syllable coda and lengthens preceding vowel
     #word.sub_syl(rf'(?<=[{vowels}])n$', 'ː', syl_type='CLOSED', description='/n/ lost in syllable coda and lengthens preceding vowel')
     # /n/ lost word-finally and lengthens preceding vowel
@@ -465,6 +466,9 @@ def toDanish(word, pos='', regions=[], **kwargs):
         repls=[r'\1o', r'\1ɔ'],
         description='/CWo, CWɔ/ sequences simplify to /Co, Cɔ/'
     )
+    
+    # /hj/ > /j/
+    word.sub('hj', 'j')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
@@ -982,6 +986,11 @@ def toFaroese(word, pos='', regions=[], **kwargs):
         word.sub(rf'([{consonants}])$', r'\1ur',
                  exception=['urur$'],
                  description='Paradigm leveling: <-ur> suffix generalized to all masculine nouns')
+    elif word.pos == 'ADJ':
+        word.sub('(?<!ur̥)$', 'ur', description='Paradigm leveling: <-ur> suffix added to all adjectives')
+
+    # /ɑː/ > /ɔ̯aː/ (originally long /ɑː/ in Old Norse)
+    word.sub('ɑː', 'ɔ̯aː')
 
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
@@ -1073,20 +1082,11 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
 
     # /ll/ > /t͡l̥/
     word.sub('ll', 't͡l̥')
+    # /sl/ > /stl/
+    word.sub('sl', 'st͡l̥')
 
     # Short /ɔ/ > /œ/
     word.sub('ɔ(?!ː)', 'œ', description='Short /ɔ/ > /œ/')
-
-    # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
-                 syl_type='OPEN',
-                 g_open=True,
-                 use_context=True,
-                 illegal_onset=['t͡l', 't͡l̥'],
-                 description='Short vowels in stressed open syllables become long')
-
-    # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /hj/ > /ç/ (when?)
     word.sub('hj', 'ç')
@@ -1104,16 +1104,27 @@ def toIcelandic(word, pos='', regions=[], **kwargs):
         description='Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/'
     )
 
-    # /ɑː, oː, eː, øː/ diphthongize to /ɑu̯, oːu̯, jɛː, aːi̯/
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
+                 syl_type='OPEN',
+                 g_open=True,
+                 use_context=True,
+                 illegal_onset=['t͡l', 't͡l̥'],
+                 description='Short vowels in stressed open syllables become long')
+
+    # Vowels lengthen if followed by only a single consonant
+    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    # /ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/
     word.multisub(
         patterns=['ɑː', 'oː', r'(ˈ)?eː', 'øː'],
-        repls=['ɑu̯', 'oːu̯', r'j\1ɛː', 'aːi̯'],
-        description='/ɑː, oː, eː, øː/ diphthongize to /ɑu̯, oːu̯, jɛː, aːi̯/'
+        repls=['ɑːu̯', 'oːu̯', r'j\1ɛː', 'aːi̯'],
+        description='/ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/'
     )
 
     # Vowel changes before dorsal nasals
     word.multisub(
-        patterns=[r'a(ː)(?=[ŋɲ])', r'e(ː)?(?=[ŋɲ])', r'ɪ(ː)?(?=[ŋɲ])',
+        patterns=[r'a(ː)?(?=[ŋɲ])', r'e(ː)?(?=[ŋɲ])', r'ɪ(ː)?(?=[ŋɲ])',
                   r'o(ː)?(?=[ŋɲ])', r'u(ː)?(?=[ŋɲ])', r'æ(ː)?(?=[ŋɲ])', r'œ(ː)?(?=[ŋɲ])'],
         repls=[r'ɑ\1u̯', r'e\1i̯', r'i\1', r'o\1u̯', r'u\1', r'a\1i̯', r'œ\1i̯'],
         description='Vowel changes before dorsal nasals: /a, e, ɪ, o, u, æ, œ/ > /ɑu̯, ei̯, i, ou̯, u, ai̯, œi̯/'

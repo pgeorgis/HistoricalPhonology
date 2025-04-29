@@ -5,13 +5,14 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex, Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
+from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('Northwest Germanic', add_regions=regions)
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     # West Germanic version
-    if not word.in_region('East Scandinavia', 'West Scandinavia'):
+    if not word.in_region(EastScandinavia, WestScandinavia):
         word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
                 exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j'],
                 description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')

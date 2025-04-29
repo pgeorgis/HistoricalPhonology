@@ -4,8 +4,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Romance.transforms.ItaloWesternRomance import Italy
 from datasets.Romance.transforms.GalloRomance import GalloRoman
+from datasets.Romance.transforms.regions import Italy, Liguria
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 
 
@@ -329,7 +330,6 @@ def GalloItalic2Ligurian(word, **kwargs):
 
     return word
 
-Liguria = Region(name='Liguria', macroregion=Italy)
 
 ProtoGalloItalic = Lect(
     name = "Proto-Gallo-Italic",

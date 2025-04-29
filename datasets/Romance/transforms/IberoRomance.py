@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
+from datasets.Romance.transforms.regions import Iberia, Brazil
 
 def IberianRomance(word, **kwargs):
 
@@ -709,7 +710,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
         description='Diphthongs raise: /ɛj, ɔj/ > /ej, oj/'
     )
 
-    if not word.in_region('Brazil'):
+    if not word.in_region(Brazil):
         word.set_stage('European Portuguese')
 
         #Nasal vowels in open syllables denasalize when following syllable starts with nasal
@@ -786,7 +787,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
 
     return word
 
-Iberia = Region(name='Iberia')
+
 
 ProtoIberianRomance = Lect(
     name = "Proto-Iberian Romance",
@@ -829,5 +830,5 @@ BrazilianPortuguese = Lect(
     name = "Portuguese",
     ancestor = GalicianPortuguese,
     innovations = [GaPt2Portuguese],
-    regions = ['Brazil']
+    regions = [Brazil]
 )

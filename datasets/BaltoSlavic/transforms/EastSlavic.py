@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, shiftStress
-from histphon.reconstruction import Lect, Region
-from transforms.CommonSlavic import CommonSlavic, NorthSlavic, TransformYers, RegressivePalatalizationAssimilation
+from histphon.reconstruction import Lect
+from transforms.CommonSlavic import CommonSlavic, TransformYers, RegressivePalatalizationAssimilation
+from transforms.regions import NorthSlavic, NortheastSlavic
 
 def toEastSlavic(word, regions=[], **kwargs):
     word.set_stage('East Slavic')
@@ -361,8 +362,6 @@ def toUkrainian(word, **kwargs):
     )
 
     return word
-
-NortheastSlavic = Region(name = 'Northeast Slavic', macroregion=NorthSlavic)
 
 ProtoEastSlavic = Lect(
     name = "Proto-East Slavic",

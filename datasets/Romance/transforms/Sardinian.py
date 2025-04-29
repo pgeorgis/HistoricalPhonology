@@ -2,9 +2,10 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
+from datasets.Romance.transforms.regions import NorthSardinia, Nuoro, SouthSardinia
 
 def Sardinian(word, regions=[], **kwargs):
     word.set_stage('Sardinian')
@@ -17,7 +18,7 @@ def Sardinian(word, regions=[], **kwargs):
         )
 
     #Campidanese dialect only
-    if word.in_region('Southern Sardinia'):
+    if word.in_region(SouthSardinia):
         word.sub('(?<=[kɡ])l', 'ʎ', description='Campidanese: /kl, ɡl/ > /kʎ, ɡʎ/')
 
     #/ɛ, ɪ, ɔ, ʊ/ > /e, i, o, u/
@@ -45,7 +46,7 @@ def Sardinian(word, regions=[], **kwargs):
     word.sub('[βv]', 'b', description='Betacism: /β~v/ merged with /b/')
 
     #Logudorese: /kʷ, ɡʷ/ > /b/
-    if not word.in_region('Southern Sardinia'):
+    if not word.in_region(SouthSardinia):
         word.multisub(
             patterns=['(?<=[aeiou])[kɡ]ʷ', '^[kɡ]ʷ', 'ŋ[kɡ]ʷ'],
             repls=['bb', 'b', 'mb'],
@@ -68,7 +69,7 @@ def Sardinian(word, regions=[], **kwargs):
     word.sub('ss', 'ʃʃ')
 
     #Metathesis of /r/: /C(r)VCrV/ > /CrVCV/
-    if word.in_region('Southern Sardinia'):
+    if word.in_region(SouthSardinia):
         word.sub(r'([ptkf])(r?)(ˈ?)([aeiou])([ptk])r(ˈ?)([aeiou])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ > /CrVCV/')
 
     #Cl > Cr
@@ -82,7 +83,7 @@ def Sardinian(word, regions=[], **kwargs):
     #Single stops undergo lenition intervocalically
     #Logudorese and Campidanese: both voiced and voiceless stops undergo lenition
     #Nuorese: only voiced stops
-    if not word.in_region("Nuoro"):
+    if not word.in_region(Nuoro):
         word.multisub(
             patterns=[
                 '(?<=[aeiou])p(?=[ˈaeiouj])',
@@ -92,7 +93,7 @@ def Sardinian(word, regions=[], **kwargs):
             description='Intervocalic lenition of voiceless stops /p, t, k/ > /b, d, ɡ/'
         )
     #Campidanese only: palatalization of velars before front vowels
-    if word.in_region("Southern Sardinia"):
+    if word.in_region(SouthSardinia):
         word.multisub(
             patterns=['sk(?=ˈ?[ie])', 'k(?=ˈ?[ie])', 'ɡ(?=j?ˈ?[ie])'],
             repls=['ʃʃ', 'ʧ', 'ʒ'],
@@ -112,14 +113,14 @@ def Sardinian(word, regions=[], **kwargs):
     word.sub(r'([i])ɣ(ˈ?)\1', r'\2\1', description='/iɣi/ > /iji/ > /i/')
 
     #Campidanese: Final unstressed /e, o/ reduce to /i, u/
-    if word.in_region("Southern Sardinia"):
+    if word.in_region(SouthSardinia):
         word.multisub(
             patterns=[r'(?<!ˈ)e$', r'(?<!ˈ)o$'],
             repls=['i', 'u'],
             description='Campidanese: Final unstressed /e, o/ reduce to /i, u/'
         )
 
-    if not word.in_region("Nuoro"):
+    if not word.in_region(Nuoro):
         #/iβe, iβa/ > /ie, ia/
         word.multisub(
             patterns=[r'iβ([ea])', r'(?<!ˈ)i([ea])'],
@@ -145,7 +146,7 @@ def Sardinian(word, regions=[], **kwargs):
     word.sub('ɭɭ', 'ɖɖ')
 
     #/ʎ, dʲ, tʲ/ > /ʣ, ʣ, ʦ/
-    if not word.in_region("Southern Sardinia"):
+    if not word.in_region(SouthSardinia):
         word.sub('ʎ', 'ʣ')
     else:
         word.sub('ʎ', 'll')
@@ -162,10 +163,6 @@ def Sardinian(word, regions=[], **kwargs):
     word.sub(r'([ptks])\1', r'\1', description='De-gemination of voiceless consonants')
 
     return word
-
-SouthSardinia = Region(name='Southern Sardinia')
-NorthSardinia = Region(name='Northern Sardinia')
-Nuoro = Region(name='Nuoro', macroregion=NorthSardinia)
 
 Nuorese = Lect(
     name = "Nuorese",

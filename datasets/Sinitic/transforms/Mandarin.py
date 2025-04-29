@@ -5,6 +5,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.EarlySinitic import LateMiddleChinese
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, tonemes
+from transforms.regions import Beijing, Sichuan
 
 def MC2Mandarin(word, regions=[], **kwargs):
     word.set_stage('Old Mandarin')
@@ -43,12 +44,12 @@ def MC2Mandarin(word, regions=[], **kwargs):
     )
     
     # Tonal split triggered by merger of voiced with voiceless consonants
-    if word.in_region('Beijing'):
+    if word.in_region(Beijing):
         tone1 = '⁵⁵' # high level ˥ [⁵⁵]
         tone2 = '³⁵' # mid-rising ˧˥ [³⁵]
         tone3 = '²¹⁴' # falling-rising ˨˩˦ [²¹⁴]
         tone4 = '⁵¹' # high falling ˥˩ [⁵¹]
-    elif word.in_region('Sichuan'):
+    elif word.in_region(Sichuan):
         tone1 = '⁵⁵' # high level ˥ [⁵⁵]
         tone2 = '²¹' # low-falling ˨˩ [²¹]
         tone3 = '⁵³' # high-falling ˥˨ [⁵³]
@@ -57,7 +58,7 @@ def MC2Mandarin(word, regions=[], **kwargs):
         raise NotImplementedError
     # Checked syllables
     # Southwestern Mandarin (Sichuan)
-    if word.in_region('Sichuan'):
+    if word.in_region(Sichuan):
         word.sub_syl('(?<=̚)$', tone2, syl_type='ALL', description='Southwestern Mandarin: checked syllables acquire tone 2')
     word.multisub(
         patterns=[
@@ -102,30 +103,31 @@ def MC2Mandarin(word, regions=[], **kwargs):
     
     # /ɑ/ > /a/ except before /ŋ, w/
     # Sichuan: everywhere
-    if not word.in_region('Sichuan'):
+    if not word.in_region(Sichuan):
         word.sub('ɑ(?![ŋw])', 'a', description='/ɑ/ > /a/ except before /ŋ, w/')
     else:
         word.sub('ɑ', 'a', description='/ɑ/ > /a/')
     
     # Southeast Mandarin: /w/ > /v/ before /u/
     # else: /w/ > ∅ before /u/
-    if word.in_region('Sichuan'):
+    if word.in_region(Sichuan):
         word.sub('w(?=u)', 'v', description='/w/ > /v/ before /u/')
     else:
         word.sub('w(?=u)', '', description='/w/ > ∅ before /u/')
     
     return word
 
+
 Mandarin = Lect(
     name = "Mandarin",
     ancestor = LateMiddleChinese,
     innovations = [MC2Mandarin],
-    regions=['Beijing']
+    regions=[Beijing]
 )
 
 Sichuanese = Lect(
     name = "Sichuanese Mandarin",
     ancestor = LateMiddleChinese,
     innovations = [MC2Mandarin],
-    regions=['Sichuan']
+    regions=[Sichuan]
 )

@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 
@@ -297,13 +297,13 @@ def toModernDutch(word, pos='', regions=[], **kwargs):
     word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
 
-    if not word.in_region('Flanders'):
+    if not word.in_region(Flanders):
         word.sub('iə̯', 'iː')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
-    if word.in_region('South Africa'):
+    if word.in_region(SouthAfrica):
         return word
 
     word.set_stage('Dutch')
@@ -421,7 +421,6 @@ def toWestFlemish(word, pos='', regions=[], **kwargs): # TODO create a default e
 
     return word
 
-SouthAfrica = Region(name='South Africa')
 
 ProtoLowFranconian = Lect(
     name = "Proto-Low Franconian",
@@ -454,7 +453,6 @@ Afrikaans = Lect(
     regions = [SouthAfrica]
 )
 
-Flanders = Region(name='Flanders')
 WestFlemish = Lect(
     name = "WestFlemish",
     ancestor = MiddleDutch,

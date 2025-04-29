@@ -6,8 +6,9 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.constants import VOICED_CONSONANTS
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from transforms.ProtoBaltoSlavic import ProtoSlavic, HavliksLaw
+from transforms.regions import NorthSlavic, LechiticSorbian
 
 # Regressive voicing assimilation
 slavic_devoice_dict = {
@@ -214,24 +215,19 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
         description='Regressive voicing assimilation'
     )
 
-    if word.in_region('North Slavic'):
+    if word.in_region(NorthSlavic):
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)
         word.set_stage('North Slavic')
 
         # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-            if word.in_region('Lechitic-Sorbian'): # no lengthening
+            if word.in_region(LechiticSorbian): # no lengthening
                 word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
                 word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
 
     return word
 
-
-# Define regions
-NorthSlavic = Region(name = 'North Slavic')
-# TODO: can make Southeast/Southwest Slavic into regions within South Slavic?
-# TODO: can make Czech/Slovak as region within West Slavic?
 
 CommonSlavic = Lect(
     name = "Common Slavic",

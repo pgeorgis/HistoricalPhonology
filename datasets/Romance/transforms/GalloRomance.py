@@ -4,9 +4,10 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, degeminate, shiftStress
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
+from datasets.Romance.transforms.regions import Paris, Quebec, Caribbean, Wallonia, Occitania, Alps
 
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
@@ -1138,7 +1139,7 @@ def Old2LateOldFrench(word, **kwargs):
     word.sub('o(?=$|[^jw])', 'u', description='/o/ > /u/')
 
     #Rising diphthongs emerge
-    if not word.in_region('Wallonia'):
+    if not word.in_region(Wallonia):
         word.set_rule(
             patterns=['yj', 'uj', 'ỹj', 'ũj'],
             repls=['ɥi', 'wi', 'ɥĩ', 'wĩ'],
@@ -1240,7 +1241,7 @@ def Old2LateOldFrench(word, **kwargs):
     # /ʤ, ʧ/ remain in Wallonia
     patterns = ['ʦ', 'ʣ|dz']
     repls = ['s̪', 'z̪']
-    if not word.in_region('Wallonia'):
+    if not word.in_region(Wallonia):
         patterns.extend(['ʧ', 'ʤ'])
         repls.extend(['ʃ', 'ʒ'])
     word.multisub(
@@ -1771,13 +1772,6 @@ def Rhaeto2Friulian(word, **kwargs):
 
     return word
 
-
-Alps = Region(name='Alps')
-Occitania = Region(name='Occitania')
-Wallonia = Region(name='Wallonia')
-Paris = Region(name='Paris')
-Quebec = Region(name='Québec')
-Caribbean = Region(name='Caribbean')
 
 GalloRoman = Lect(
     name = "Gallo-Roman",

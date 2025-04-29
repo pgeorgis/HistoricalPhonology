@@ -4,8 +4,9 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
+from datasets.Romance.transforms.regions import Alps, Iberia, Italy, Liguria
 
 def ItaloWesternRomance(word, regions=[], **kwargs):
 
@@ -27,7 +28,7 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     #/pl, fl/ > /pʎ, fʎ/ everywhere
     word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ > /pʎ, fʎ/')
     #In languages of the Italy region (Gallo-Italic, Venetian, Italo-Romance, but not Rhaeto-Romance) additionally /bl/ > /bʎ/
-    if word.in_region('Italy'):
+    if word.in_region(Italy):
         word.sub('(?<=b)l', 'ʎ', description='Italian region: /bl/ > /bʎ/')
 
     #Palatalization before /j/: /s, z/ > /sʲ, zʲ/
@@ -65,7 +66,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.set_stage('Western Romance')
 
     #/kw, ɡw/ > /k, ɡ/
-    if not word.in_region('Liguria'):
+    if not word.in_region(Liguria):
         word.sub(r'([kɡ])w(?!ˈ?[aoɔuʊ])', r'\1', description='/kw, ɡw/ > /k, ɡ/ before front vowels')
 
     #/ɪ, ʊ/ > /e, o/
@@ -120,7 +121,7 @@ def WesternRomance(word, regions=[], **kwargs):
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     exception = [r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', r'[vð]n']
-    if word.in_region('Iberia'):
+    if word.in_region(Iberia):
         exception.extend([r'rbr'])
     word.multisub(
         patterns=[
@@ -180,7 +181,7 @@ def WesternRomance(word, regions=[], **kwargs):
     word.sub('^[ao](?=s[^aeɛioɔuˈ])', 'e', description='Unstressed initial /a, o/ before /sC/ becomes /e/: /asC, osC/ > /esC/')
 
     # Sound changes that occurred everywhere except Italy (Gallo-Italic, Friulian, Venetian)
-    if not word.in_region('Italy', 'Alps'):
+    if not word.in_region(Italy, Alps):
         #Word-initial epenthesis /sC/ > /esC/
         word.sub('^(?=s[ptkf])', 'e', description='Word-initial vowel epenthesis /sC/ > /esC/')
 
@@ -258,10 +259,7 @@ def WRomance2Venetian(word, **kwargs):
 
     return word
 
-# Define regions
-Italy = Region(name='Italy')
 
-# Define lects
 ProtoWesternRomance = Lect(
     name = "Proto-Western Romance",
     ancestor = ProtoRomance,

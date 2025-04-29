@@ -4,10 +4,11 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import unstressedVowelReduction, degeminate
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance, Italy
+from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
+from datasets.Romance.transforms.regions import Corsica, Italy, Sardinia
 
 def ItaloDalmatian(word, regions=[], **kwargs):
     word.set_stage('Italo-Dalmatian')
@@ -38,7 +39,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
 
     # Italian peninsula and Sicily: Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ > /ʦ, ʣ, ʧ, ʤ/
     # Corsica: /ɡʲ, dʲ/ > /ɟ/ instead
-    if word.in_region('Corsica'):
+    if word.in_region(Corsica):
         word.sub('[ɡd]ʲ', 'ɟ', description='Corsica: /ɡʲ, dʲ/ > /ɟ/')
         nxt_descr = 'Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/'
     else:
@@ -81,7 +82,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     )
 
     # Divergence of Italo-Romance from Dalmatian (?)
-    if not word.in_region("Italy"):
+    if not word.in_region(Italy):
         return word
     word.set_stage("Italo-Romance")
     
@@ -587,14 +588,14 @@ Italian = Lect(
     regions = [Italy]
 )
 
-Corsica = Region('Corsica', macroregion=Italy)
+
 Corsican = Lect(
     name = "Corsican",
     ancestor = ProtoItaloDalmatian,
     innovations = [ItaloDalmatian2Corsican],
     regions = [Corsica]
 )
-Sardinia = Region('Sardinia', macroregion=Corsica)
+
 Gallurese = Lect(
     name = "Gallurese",
     ancestor = Corsican,

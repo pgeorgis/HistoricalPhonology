@@ -7,7 +7,7 @@ from phonUtils.segment import segment_ipa
 # from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import shiftAccent
 from histphon.constants import VOICED_CONSONANTS, vowels, consonants
-from histphon.reconstruction import Lect, Region
+from histphon.reconstruction import Lect
 
 
 def HavliksLaw(word):

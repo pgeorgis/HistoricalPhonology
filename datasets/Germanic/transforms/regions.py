@@ -1,0 +1,38 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+
+from histphon.reconstruction import Region
+
+SouthwestNetherlands = Region(name='Southwest Netherlands')
+Flanders = Region(name='Flanders', macroregion=SouthwestNetherlands)
+SouthAfrica = Region(name='South Africa', macroregion=SouthwestNetherlands)
+EastScandinavia = Region(name='East Scandinavia')
+WestScandinavia = Region(name='West Scandinavia')
+ContinentalScandinavia = Region(name='Continental Scandinavia')
+InsularScandinavia = Region(name='Insular Scandinavia')
+Anglia = Region(name='Anglia')
+Scotland = Region(name='Scotland')
+America = Region(name='America')
+Canada = Region(name='Canada', macroregion=America)
+NorthSea = Region(name='North Sea')
+Westphalia = Region(name='Westphalia', macroregion=NorthSea)
+Eastphalia = Region(name='Eastphalia', macroregion=NorthSea)
+Schleswig = Region(name='Schleswig', macroregion=NorthSea)
+NortheastGermany = Region(name='NortheastGermany', macroregion=NorthSea)
+NorthFrisia = Region(name='North Frisia', macroregion=NorthSea)
+NorthFrisianIslands = Region(name='North Frisian Islands', macroregion=NorthFrisia)
+EastFrisia = Region(name='East Frisia', macroregion=NorthSea)
+WestFrisia = Region(name='West Frisia', macroregion=NorthSea)
+CentralGermany = Region(name='Central Germany')
+EastCentralGermany = Region(name='East Central Germany', macroregion=CentralGermany)
+WestCentralGermany = Region(name='West Central Germany', macroregion=CentralGermany)
+NorthRhine = Region(name='North Rhine', macroregion=WestCentralGermany)
+CentralRhine = Region(name='Central Rhine', macroregion=NorthRhine)
+SouthRhine = Region(name='South Rhine', macroregion=WestCentralGermany)
+Pennsylvania = Region(name='Pennsylvania', macroregion=SouthRhine)
+UpperGermany = Region(name='Upper Germany')
+Bavaria = Region(name='Bavaria', macroregion=UpperGermany)
+Swabia = Region(name='Swabia', macroregion=UpperGermany)
+Switzerland = Region(name='Switzerland', macroregion=UpperGermany)

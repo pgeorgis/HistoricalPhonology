@@ -18,6 +18,7 @@ class Region:
     def compile_regions(self):
         if self.macroregion is not None:
             self.regions.extend(self.macroregion.regions)
+        self.regions.append(self)
         self.regions.append(self.name)
 
 class Lect:

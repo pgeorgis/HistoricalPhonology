@@ -1,13 +1,13 @@
-Proto-Germanic > West Flemish: 24.1% [57/237]
-Average 6.0 innovations
-Average similarity of predicted forms to etyma: 71.79%
+Proto-Germanic > West Flemish: 52.9% [129/244]
+Average 6.9 innovations
+Average similarity of predicted forms to etyma: 84.25%
 
-West Flemish phones: 26 consonants, 19 vowels
-Consonants: b, d, d̥, h, j, k, l, m, n, n̩, p, s, t, v, v̥, w, z, z̥, ç, ŋ, ɦ, ɦ̥, ɾ, ɾ̩, ʃ, ʋ
-Vowels: iə̯, ə, ɪ, ˈeː, ˈi, ˈiə̯, ˈoː, ˈu, ˈuə̯, ˈyː, ˈæ, ˈøː, ˈœ, ˈɑ, ˈɒː, ˈɔ, ˈɛ, ˈɛː, ˈɪ
+West Flemish phones: 27 consonants, 18 vowels
+Consonants: b, d, d̥, h, j, k, m, n, n̩, p, s, t, v, v̥, w, z, z̥, ç, ŋ, ɡ̊, ɦ, ɦ̥, ɫ, ɾ, ɾ̩, ʃ, ʋ
+Vowels: iə̯, ə, ɪ, ˈeː, ˈi, ˈiə̯, ˈoː, ˈu, ˈuə̯, ˈyː, ˈæ, ˈøː, ˈœ, ˈɑ, ˈɒː, ˈɔ, ˈɛ, ˈɛː
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
-	>West Flemish: */bɫˈɑd̥/ - /blˈɒːɾ/ <bloar> [-0.67]
+	>West Flemish: */bɫˈɑd̥/ - /bɫˈɒːɾ/ <bloar> [-0.5]
 blˈɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɑðɑ̃ > blˈɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -18,7 +18,7 @@ blˈɑd̥ > bɫˈɑd̥	/l/ darkens to /ɫ/ everywhere
 bɫˈɑd̥		Final form
 
 <Proto-Germanic "flower": /blˈɔːmɔːː/ <blōmô>
-	>West Flemish: */bɫˈuə̯mə/ - /blˈuə̯mə/ <bloeme> [-0.12]
+	>West Flemish: /bɫˈuə̯mə/ <bloeme> (6 changes)
 blˈɔːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 blˈɔːmɔːː > blˈɔːmɔː	Long vowels are shortened in unstressed syllables
@@ -33,7 +33,7 @@ blˈuə̯mə > bɫˈuə̯mə	/l/ darkens to /ɫ/ everywhere
 bɫˈuə̯mə		Final form
 
 <Proto-Germanic "blood": /blˈɔːθɑ̃/ <blōþą>
-	>West Flemish: */bɫˈuə̯d̥/ - /blˈuə̯d̥/ <bloed> [-0.12]
+	>West Flemish: /bɫˈuə̯d̥/ <bloed> (7 changes)
 blˈɔːθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 blˈɔːθɑ̃ > blˈɔːðɑ̃	Verner's Law: /θ/ > /ð/ when non-initial and stem-final, preceding inflectional suffix
@@ -48,17 +48,19 @@ blˈuə̯d̥ > bɫˈuə̯d̥	/l/ darkens to /ɫ/ everywhere
 bɫˈuə̯d̥		Final form
 
 <Proto-Germanic "brew": /brˈewwɑnɑ̃/ <brewwaną>
-	>West Flemish: */bɾˈæʋʋən/ - /bɾˈuʋn̩/ <brouwn> [-0.5]
+	>West Flemish: */bɾˈæʋn̩/ - /bɾˈuʋn̩/ <brouwn> [-0.14]
 brˈewwɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈewwɑnɑ̃ > brˈewwɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-brˈewwɑn > brˈeʋʋɑn	/w, v/ merged to /ʋ/
+brˈewwɑn > brˈeʋʋɑn	/ʋ/ > /w/
 brˈeʋʋɑn > brˈeʋʋən	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
-brˈeʋʋən > bɾˈeʋʋən	/r/ > /ɾ/
-bɾˈeʋʋən > bɾˈæʋʋən	Short mid vowels laxen and lower
-bɾˈæʋʋən		Final form
+brˈeʋʋən > brˈeʋən	Loss of gemination
+brˈeʋən > bɾˈeʋən	/r/ > /ɾ/
+bɾˈeʋən > bɾˈæʋən	Short vowels laxen and lower
+bɾˈæʋən > bɾˈæʋn̩	/-ən/ simplifies to /n̩/
+bɾˈæʋn̩		Final form
 
 <Proto-Germanic "breast": /brˈusts/ <brusts>
 	>West Flemish: */bɾˈɔst/ - /bˈɔɾst/ <borst> [-0.33]
@@ -69,11 +71,11 @@ STAGE 2: MIDDLE DUTCH
 brˈust > brˈost	Short /u/ lowered to /o/
 STAGE 3: WEST FLEMISH
 brˈost > bɾˈost	/r/ > /ɾ/
-bɾˈost > bɾˈɔst	Short mid vowels laxen and lower
+bɾˈost > bɾˈɔst	Short vowels laxen and lower
 bɾˈɔst		Final form
 
 <Proto-Germanic "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
-	>West Flemish: */bɾˈɔɦɦə/ - /bɾˈœɦə/ <brugge> [-0.29]
+	>West Flemish: /bɾˈœɦə/ <brugge> (10 changes)
 brˈuɣjɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈuɣjɔ̃ː > brˈuɣjɔ̃	Long vowels are shortened in unstressed syllables
@@ -85,13 +87,29 @@ brˈuɣɣjɑː > brˈuɣɣjɑ	Unstressed long vowels shortened
 STAGE 4: OLD DUTCH
 brˈuɣɣjɑ > brˈuɣɣɑ	/j/ is lost following two consonants
 STAGE 5: MIDDLE DUTCH
-brˈuɣɣɑ > brˈoɣɣɑ	Short /u/ lowered to /o/
-brˈoɣɣɑ > brˈoɣɣə	Unstressed vowels reduce to /ə/
+brˈuɣɣɑ > brˈuɣɣə	Unstressed vowels reduce to /ə/
 STAGE 6: WEST FLEMISH
-brˈoɣɣə > brˈoɦɦə	/ɣ/ > /ɦ/
-brˈoɦɦə > bɾˈoɦɦə	/r/ > /ɾ/
-bɾˈoɦɦə > bɾˈɔɦɦə	Short mid vowels laxen and lower
-bɾˈɔɦɦə		Final form
+brˈuɣɣə > brˈuɣə	Loss of gemination
+brˈuɣə > brˈuɦə	/ɣ/ > /ɦ/
+brˈuɦə > bɾˈuɦə	/r/ > /ɾ/
+bɾˈuɦə > bɾˈœɦə	Short vowels laxen and lower
+bɾˈœɦə		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>West Flemish: /bɾˈeːd̥/ <breed> (7 changes)
+brˈɑi̯ðɑz		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑi̯ðɑz > brˈɑi̯ðɑ	Loss of word final /-z/ suffix
+brˈɑi̯ðɑ > brˈɑi̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑi̯ð > brˈɑi̯d	/ð/ > /d/
+STAGE 2: OLD DUTCH
+brˈɑi̯d > brˈei̯d	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+brˈei̯d > brˈeːd	Monophthongization: /ei̯, ou̯/ > /eː, oː/
+STAGE 3: MIDDLE DUTCH
+brˈeːd > brˈeːd̥	Final obstruent devoicing
+STAGE 4: WEST FLEMISH
+brˈeːd̥ > bɾˈeːd̥	/r/ > /ɾ/
+bɾˈeːd̥		Final form
 
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
 	>West Flemish: /bɾˈoːd̥/ <brood> (6 changes)
@@ -109,7 +127,7 @@ brˈoːd̥ > bɾˈoːd̥	/r/ > /ɾ/
 bɾˈoːd̥		Final form
 
 <Proto-Germanic "brother": /brˈɔːθɛːr/ <brōþēr>
-	>West Flemish: */bɾˈuə̯dəɾ/ - /bɾˈuə̯ɾ/ <broer> [-0.22]
+	>West Flemish: */bɾˈuə̯dɾ̩/ - /bɾˈuə̯ɾ/ <broer> [-0.22]
 brˈɔːθɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 brˈɔːθɛːr > brˈɔːθɛr	Long vowels are shortened in unstressed syllables
@@ -121,7 +139,8 @@ brˈuə̯θɛr > brˈuə̯dɛr	Dental fricatives /θ, ð/ merged with /d/
 brˈuə̯dɛr > brˈuə̯dər	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
 brˈuə̯dər > bɾˈuə̯dəɾ	/r/ > /ɾ/
-bɾˈuə̯dəɾ		Final form
+bɾˈuə̯dəɾ > bɾˈuə̯dɾ̩	/-əɾ/ simplifies to /ɾ̩/
+bɾˈuə̯dɾ̩		Final form
 
 <Proto-Germanic "mountain": /bˈerɣɑz/ <bergaz>
 	>West Flemish: /bˈæɾɦ̥/ <berg> (6 changes)
@@ -134,11 +153,11 @@ bˈerɣ > bˈerɣ̥	Final obstruent devoicing
 STAGE 3: WEST FLEMISH
 bˈerɣ̥ > bˈerɦ̥	/ɣ/ > /ɦ/
 bˈerɦ̥ > bˈeɾɦ̥	/r/ > /ɾ/
-bˈeɾɦ̥ > bˈæɾɦ̥	Short mid vowels laxen and lower
+bˈeɾɦ̥ > bˈæɾɦ̥	Short vowels laxen and lower
 bˈæɾɦ̥		Final form
 
 <Proto-Germanic "bee": /bˈijɔ̃ː/ <bijǭ>
-	>West Flemish: */bˈɛi̯ə/ - /bˈiə̯/ <bie> [-0.5]
+	>West Flemish: */bˈiə/ - /bˈiə̯/ <bie> [-0.2]
 bˈijɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈijɔ̃ː > bˈijɔ̃	Long vowels are shortened in unstressed syllables
@@ -148,29 +167,35 @@ bˈijɑː > bˈiːɑː	/ij/ > /iː~j/
 STAGE 3: OLD LOW FRANCONIAN
 bˈiːɑː > bˈiːɑ	Unstressed long vowels shortened
 STAGE 4: MIDDLE DUTCH
-bˈiːɑ > bˈɛi̯ɑ	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-bˈɛi̯ɑ > bˈɛi̯ə	Unstressed vowels reduce to /ə/
-bˈɛi̯ə		Final form
+bˈiːɑ > bˈiːə	Unstressed vowels reduce to /ə/
+STAGE 5: WEST FLEMISH
+bˈiːə > bˈiə	/iː/ > /i/
+bˈiə		Final form
 
 <Proto-Germanic "bind": /bˈindɑnɑ̃/ <bindaną>
-	>West Flemish: */bˈɪndən/ - /bˈɪndn̩/ <binden> [-0.29]
+	>West Flemish: /bˈɛndn̩/ <binden> (5 changes)
 bˈindɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈindɑnɑ̃ > bˈindɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
 bˈindɑn > bˈindən	Unstressed vowels reduce to /ə/
 bˈindən > bˈɪndən	Short /i, y/ lowered to /ɪ, ʏ/
-bˈɪndən		Final form
+STAGE 3: WEST FLEMISH
+bˈɪndən > bˈɛndən	Short vowels laxen and lower
+bˈɛndən > bˈɛndn̩	/-ən/ simplifies to /n̩/
+bˈɛndn̩		Final form
 
 <Proto-Germanic "bite": /bˈiːtɑnɑ̃/ <bītaną>
-	>West Flemish: */bˈɛi̯tən/ - /bˈitn̩/ <bitn> [-0.5]
+	>West Flemish: /bˈitn̩/ <bitn> (4 changes)
 bˈiːtɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈiːtɑnɑ̃ > bˈiːtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-bˈiːtɑn > bˈɛi̯tɑn	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-bˈɛi̯tɑn > bˈɛi̯tən	Unstressed vowels reduce to /ə/
-bˈɛi̯tən		Final form
+bˈiːtɑn > bˈiːtən	Unstressed vowels reduce to /ə/
+STAGE 3: WEST FLEMISH
+bˈiːtən > bˈitən	/iː/ > /i/
+bˈitən > bˈitn̩	/-ən/ simplifies to /n̩/
+bˈitn̩		Final form
 
 <Proto-Germanic "bone": /bˈɑi̯nɑ̃/ <bainą>
 	>West Flemish: */bˈeːn/ - /bˈɛːn/ <beên> [-0.2]
@@ -183,7 +208,7 @@ bˈei̯n > bˈeːn	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 bˈeːn		Final form
 
 <Proto-Germanic "better": /bˈɑtizɔːː/ <batizô>
-	>West Flemish: */bˈɒːtɾə/ - /bˈeːtəɾ/ <beter> [-0.43]
+	>West Flemish: */bˈɒːtɾə/ - /bˈeːtɾ̩/ <beter> [-0.29]
 bˈɑtizɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈɑtizɔːː > bˈɑtizɔː	Long vowels are shortened in unstressed syllables
@@ -233,7 +258,7 @@ bˈuo̯k > bˈuə̯k	/uo̯/ > /uə̯/
 bˈuə̯k		Final form
 
 <Proto-Germanic "drink": /drˈiŋkɑnɑ̃/ <drinkaną>
-	>West Flemish: */dɾˈɪŋkən/ - /dɾˈɪŋkn̩/ <drinkn> [-0.25]
+	>West Flemish: /dɾˈɛŋkn̩/ <drinkn> (6 changes)
 drˈiŋkɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 drˈiŋkɑnɑ̃ > drˈiŋkɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -242,7 +267,9 @@ drˈiŋkɑn > drˈiŋkən	Unstressed vowels reduce to /ə/
 drˈiŋkən > drˈɪŋkən	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: WEST FLEMISH
 drˈɪŋkən > dɾˈɪŋkən	/r/ > /ɾ/
-dɾˈɪŋkən		Final form
+dɾˈɪŋkən > dɾˈɛŋkən	Short vowels laxen and lower
+dɾˈɛŋkən > dɾˈɛŋkn̩	/-ən/ simplifies to /n̩/
+dɾˈɛŋkn̩		Final form
 
 <Proto-Germanic "dream": /drˈɑu̯mɑz/ <draumaz>
 	>West Flemish: /dɾˈoːm/ <droom> (5 changes)
@@ -300,7 +327,7 @@ dˈiə̯r > dˈiə̯ɾ	/r/ > /ɾ/
 dˈiə̯ɾ		Final form
 
 <Proto-Germanic "expensive": /dˈiu̯rijɑz/ <diurijaz>
-	>West Flemish: */dˈyːɾə/ - /dˈiə̯ɾə/ <diere> [-0.43]
+	>West Flemish: /dˈiə̯ɾə/ <diere> (9 changes)
 dˈiu̯rijɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈiu̯rijɑz > dˈiu̯rijɑ	Loss of word final /-z/ suffix
@@ -308,17 +335,17 @@ dˈiu̯rijɑ > dˈiu̯rij	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 dˈiu̯rij > dˈiu̯riː	/ij/ > /iː~j/
 STAGE 2: OLD LOW FRANCONIAN
 dˈiu̯riː > dˈiu̯ri	Unstressed long vowels shortened
-STAGE 3: OLD DUTCH
-dˈiu̯ri > dˈyːri	/iu̯/ > /yː/
-STAGE 4: MIDDLE DUTCH
-dˈyːri > dˈyːre	Unstressed short /i/ merged with /e/
-dˈyːre > dˈyːrə	Unstressed vowels reduce to /ə/
-STAGE 5: WEST FLEMISH
-dˈyːrə > dˈyːɾə	/r/ > /ɾ/
-dˈyːɾə		Final form
+STAGE 3: MIDDLE DUTCH
+dˈiu̯ri > dˈio̯ri	Short /u/ lowered to /o/
+dˈio̯ri > dˈio̯re	Unstressed short /i/ merged with /e/
+dˈio̯re > dˈio̯rə	Unstressed vowels reduce to /ə/
+dˈio̯rə > dˈiə̯rə	/io̯/ > /iə̯/
+STAGE 4: WEST FLEMISH
+dˈiə̯rə > dˈiə̯ɾə	/r/ > /ɾ/
+dˈiə̯ɾə		Final form
 
 <Proto-Germanic "daughter": /dˈuxtɛːr/ <duhtēr>
-	>West Flemish: */dˈɔhtəɾ/ - /dˈɔhtɾ̩/ <dochter> [-0.29]
+	>West Flemish: /dˈɔhtɾ̩/ <dochter> (7 changes)
 dˈuxtɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuxtɛːr > dˈoxtɛːr	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -328,11 +355,12 @@ dˈoxtɛr > dˈoxtər	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
 dˈoxtər > dˈohtər	/x/ > /h/
 dˈohtər > dˈohtəɾ	/r/ > /ɾ/
-dˈohtəɾ > dˈɔhtəɾ	Short mid vowels laxen and lower
-dˈɔhtəɾ		Final form
+dˈohtəɾ > dˈɔhtəɾ	Short vowels laxen and lower
+dˈɔhtəɾ > dˈɔhtɾ̩	/-əɾ/ simplifies to /ɾ̩/
+dˈɔhtɾ̩		Final form
 
 <Proto-Germanic "dove": /dˈuːβɔ̃ː/ <dūbǭ>
-	>West Flemish: */dˈœy̯ʋə/ - /dˈyːvə/ <duuve> [-0.43]
+	>West Flemish: /dˈyːvə/ <duuve> (6 changes)
 dˈuːβɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
@@ -344,13 +372,11 @@ STAGE 4: OLD DUTCH
 dˈuːβɑ > dˈuːvɑ	/β/ > /v/
 dˈuːvɑ > dˈyːvɑ	/uː/ > /yː/
 STAGE 5: MIDDLE DUTCH
-dˈyːvɑ > dˈœy̯vɑ	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-dˈœy̯vɑ > dˈœy̯ʋɑ	/w, v/ merged to /ʋ/
-dˈœy̯ʋɑ > dˈœy̯ʋə	Unstressed vowels reduce to /ə/
-dˈœy̯ʋə		Final form
+dˈyːvɑ > dˈyːvə	Unstressed vowels reduce to /ə/
+dˈyːvə		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
-	>West Flemish: */dˈɛi̯ɦ̥/ - /dˈeːɦ̥/ <deeg> [-0.43]
+	>West Flemish: */dˈɛːɦ̥/ - /dˈeːɦ̥/ <deeg> [-0.17]
 dˈɑi̯ɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑi̯ɣɑz > dˈɑi̯ɣɑ	Loss of /-z/ suffix
@@ -362,7 +388,8 @@ STAGE 3: MIDDLE DUTCH
 dˈɛi̯ɣ > dˈɛi̯ɣ̥	Final obstruent devoicing
 STAGE 4: WEST FLEMISH
 dˈɛi̯ɣ̥ > dˈɛi̯ɦ̥	/ɣ/ > /ɦ/
-dˈɛi̯ɦ̥		Final form
+dˈɛi̯ɦ̥ > dˈɛːɦ̥	/ɛi̯~ɛj/ > /ɛː/
+dˈɛːɦ̥		Final form
 
 <Proto-Germanic "dead": /dˈɑu̯ðɑz/ <daudaz>
 	>West Flemish: /dˈoːd̥/ <dood> (6 changes)
@@ -405,7 +432,7 @@ dˈɑɣ̥ > dˈɑɦ̥	/ɣ/ > /ɦ/
 dˈɑɦ̥		Final form
 
 <Proto-Germanic "young": /jˈuŋɡɑz/ <jungaz>
-	>West Flemish: */jˈɔŋɡ̊/ - /jˈuŋk/ <joung> [-0.5]
+	>West Flemish: */jˈɔŋɡ̊/ - /jˈuŋɡ̊/ <joung> [-0.17]
 jˈuŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuŋɡɑz > jˈuŋɡɑ	Loss of /-z/ suffix
@@ -414,7 +441,7 @@ STAGE 2: MIDDLE DUTCH
 jˈuŋɡ > jˈoŋɡ	Short /u/ lowered to /o/
 jˈoŋɡ > jˈoŋɡ̊	Final obstruent devoicing
 STAGE 3: WEST FLEMISH
-jˈoŋɡ̊ > jˈɔŋɡ̊	Short mid vowels laxen and lower
+jˈoŋɡ̊ > jˈɔŋɡ̊	Short vowels laxen and lower
 jˈɔŋɡ̊		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
@@ -446,26 +473,28 @@ knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-knˈew > knˈeʋ	/w, v/ merged to /ʋ/
+knˈew > knˈeʋ	/ʋ/ > /w/
 STAGE 3: WEST FLEMISH
-knˈeʋ > knˈæʋ	Short mid vowels laxen and lower
+knˈeʋ > knˈæʋ	Short vowels laxen and lower
 knˈæʋ		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>West Flemish: */kʋˈeːmən/ - /kˈoːmn̩/ <komn> [-0.5]
+	>West Flemish: */kʋˈeːmn̩/ - /kˈoːmn̩/ <komn> [-0.25]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD LOW FRANCONIAN
 kʷˈemɑn > kwˈemɑn	/kʷ/ > /kw/ initially, > /k/ elsewhere
 STAGE 3: MIDDLE DUTCH
-kwˈemɑn > kʋˈemɑn	/w, v/ merged to /ʋ/
+kwˈemɑn > kʋˈemɑn	/ʋ/ > /w/
 kʋˈemɑn > kʋˈemən	Unstressed vowels reduce to /ə/
 kʋˈemən > kʋˈeːmən	Short vowels in stressed open syllables become long
-kʋˈeːmən		Final form
+STAGE 4: WEST FLEMISH
+kʋˈeːmən > kʋˈeːmn̩	/-ən/ simplifies to /n̩/
+kʋˈeːmn̩		Final form
 
 <Proto-Germanic "child": /kˈinθɑ̃/ <kinþą>
-	>West Flemish: /kˈɪnd̥/ <kind> (4 changes)
+	>West Flemish: /kˈɛnd̥/ <kind> (5 changes)
 kˈinθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈinθɑ̃ > kˈinθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -473,7 +502,9 @@ STAGE 2: MIDDLE DUTCH
 kˈinθ > kˈind	Dental fricatives /θ, ð/ merged with /d/
 kˈind > kˈind̥	Final obstruent devoicing
 kˈind̥ > kˈɪnd̥	Short /i, y/ lowered to /ɪ, ʏ/
-kˈɪnd̥		Final form
+STAGE 3: WEST FLEMISH
+kˈɪnd̥ > kˈɛnd̥	Short vowels laxen and lower
+kˈɛnd̥		Final form
 
 <Proto-Germanic "church": /kˈirikɑː/ <*kirikā>
 	>West Flemish: */kˈeːɾək/ - /kˈæɾkə/ <kerke> [-0.57]
@@ -493,22 +524,23 @@ kˈeːrək > kˈeːɾək	/r/ > /ɾ/
 kˈeːɾək		Final form
 
 <Proto-Germanic "chicken": /kˈiu̯kiːnɑ̃/ <kiukīną>
-	>West Flemish: */kˈœy̯kən/ - /kˈiə̯kn̩/ <kiekn> [-0.5]
+	>West Flemish: /kˈiə̯kn̩/ <kiekn> (7 changes)
 kˈiu̯kiːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈiu̯kiːnɑ̃ > kˈiu̯kinɑ̃	Long vowels are shortened in unstressed syllables
 STAGE 2: WEST GERMANIC
 kˈiu̯kinɑ̃ > kˈiu̯kin	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD DUTCH
-kˈiu̯kin > kˈyːkin	/iu̯/ > /yː/
-STAGE 4: MIDDLE DUTCH
-kˈyːkin > kˈœy̯kin	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-kˈœy̯kin > kˈœy̯ken	Unstressed short /i/ merged with /e/
-kˈœy̯ken > kˈœy̯kən	Unstressed vowels reduce to /ə/
-kˈœy̯kən		Final form
+STAGE 3: MIDDLE DUTCH
+kˈiu̯kin > kˈio̯kin	Short /u/ lowered to /o/
+kˈio̯kin > kˈio̯ken	Unstressed short /i/ merged with /e/
+kˈio̯ken > kˈio̯kən	Unstressed vowels reduce to /ə/
+kˈio̯kən > kˈiə̯kən	/io̯/ > /iə̯/
+STAGE 4: WEST FLEMISH
+kˈiə̯kən > kˈiə̯kn̩	/-ən/ simplifies to /n̩/
+kˈiə̯kn̩		Final form
 
 <Proto-Germanic "king": /kˈuniŋɡɑz/ <kuningaz>
-	>West Flemish: */kˈoːnəŋɡ̊/ - /kˈoːnɪŋk/ <koning> [-0.33]
+	>West Flemish: */kˈoːnəŋɡ̊/ - /kˈoːnɪŋɡ̊/ <koning> [-0.11]
 kˈuniŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuniŋɡɑz > kˈuniŋɡɑ	Loss of /-z/ suffix
@@ -522,7 +554,7 @@ kˈonəŋɡ̊ > kˈoːnəŋɡ̊	Short vowels in stressed open syllables become l
 kˈoːnəŋɡ̊		Final form
 
 <Proto-Germanic "head": /kˈuppɑz/ <kuppaz>
-	>West Flemish: */kˈɔpp/ - /kˈɔp/ <kop> [-0.2]
+	>West Flemish: /kˈɔp/ <kop> (5 changes)
 kˈuppɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈuppɑz > kˈoppɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -530,8 +562,9 @@ STAGE 2: WEST GERMANIC
 kˈoppɑz > kˈoppɑ	Loss of /-z/ suffix
 kˈoppɑ > kˈopp	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: WEST FLEMISH
-kˈopp > kˈɔpp	Short mid vowels laxen and lower
-kˈɔpp		Final form
+kˈopp > kˈop	Loss of gemination
+kˈop > kˈɔp	Short vowels laxen and lower
+kˈɔp		Final form
 
 <Proto-Germanic "corn": /kˈurnɑ̃/ <kurną>
 	>West Flemish: /kˈoːɾn/ <koorn> (4 changes)
@@ -547,15 +580,13 @@ kˈoːrn > kˈoːɾn	/r/ > /ɾ/
 kˈoːɾn		Final form
 
 <Proto-Germanic "cow": /kˈuːz/ <kūz>
-	>West Flemish: */kˈœy̯/ - /kˈuə̯/ <koe> [-0.4]
+	>West Flemish: */kˈyː/ - /kˈuə̯/ <koe> [-0.6]
 kˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuːz > kˈuː	Loss of /-z/ suffix
 STAGE 2: OLD DUTCH
 kˈuː > kˈyː	/uː/ > /yː/
-STAGE 3: MIDDLE DUTCH
-kˈyː > kˈœy̯	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-kˈœy̯		Final form
+kˈyː		Final form
 
 <Proto-Germanic "cold": /kˈɑldɑz/ <kaldaz>
 	>West Flemish: /kˈud̥/ <koud> (8 changes)
@@ -590,22 +621,25 @@ kˈɑwv̥ > kˈɔwv̥	/ɑ/ > /ɔ/ before /w/
 kˈɔwv̥		Final form
 
 <Proto-Germanic "ken": /kˈɑnnijɑnɑ̃/ <kannijaną>
-	>West Flemish: */kˈɛi̯nnən/ - /kˈænən/ <kennen> [-0.44]
+	>West Flemish: */kˈɛːnn̩/ - /kˈænən/ <kennen> [-0.57]
 kˈɑnnijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑnnijɑnɑ̃ > kˈɑnnijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 kˈɑnnijɑn > kˈɑnnjɑn	/ij/ > /iː~j/
 STAGE 2: OLD DUTCH
 kˈɑnnjɑn > kˈɛnnjɑn	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable
-kˈɛnnjɑn > kˈɛnnjen	/-jɑn/ suffix becomes /-jen/
-kˈɛnnjen > kˈɛnnen	/j/ is lost following two consonants
+kˈɛnnjɑn > kˈɛnnen	/-jɑn/ verbal suffix simplifies to /-en/
 STAGE 3: MIDDLE DUTCH
 kˈɛnnen > kˈɛi̯nnen	/ɛ/ > /ɛi̯/ before /n/ plus another consonant
 kˈɛi̯nnen > kˈɛi̯nnən	Unstressed vowels reduce to /ə/
-kˈɛi̯nnən		Final form
+STAGE 4: WEST FLEMISH
+kˈɛi̯nnən > kˈɛi̯nən	Loss of gemination
+kˈɛi̯nən > kˈɛːnən	/ɛi̯~ɛj/ > /ɛː/
+kˈɛːnən > kˈɛːnn̩	/-ən/ simplifies to /n̩/
+kˈɛːnn̩		Final form
 
 <Proto-Germanic "cat": /kˈɑttɔ̃ː/ <kattǭ>
-	>West Flemish: */kˈɑttə/ - /kˈɑtə/ <katte> [-0.17]
+	>West Flemish: /kˈɑtə/ <katte> (5 changes)
 kˈɑttɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 kˈɑttɔ̃ː > kˈɑttɔ̃	Long vowels are shortened in unstressed syllables
@@ -615,7 +649,9 @@ STAGE 3: OLD LOW FRANCONIAN
 kˈɑttɑː > kˈɑttɑ	Unstressed long vowels shortened
 STAGE 4: MIDDLE DUTCH
 kˈɑttɑ > kˈɑttə	Unstressed vowels reduce to /ə/
-kˈɑttə		Final form
+STAGE 5: WEST FLEMISH
+kˈɑttə > kˈɑtə	Loss of gemination
+kˈɑtə		Final form
 
 <Proto-Germanic "cheese": /kˈɑːsiː/ <*kāsī>
 	>West Flemish: */kˈɒːzə/ - /kˈɒːz̥/ <koas> [-0.17]
@@ -632,7 +668,7 @@ kˈɑːzə > kˈɒːzə	/ɑː/ > /ɒː/
 kˈɒːzə		Final form
 
 <Proto-Germanic "beloved": /lˈeu̯βɑz/ <leubaz>
-	>West Flemish: */ɫˈiə̯v̥/ - /lˈiə̯v̥/ <lief> [-0.14]
+	>West Flemish: /ɫˈiə̯v̥/ <lief> (7 changes)
 lˈeu̯βɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈeu̯βɑz > lˈeu̯βɑ	Loss of word final /-z/ suffix
@@ -647,7 +683,7 @@ lˈiə̯v̥ > ɫˈiə̯v̥	/l/ darkens to /ɫ/ everywhere
 ɫˈiə̯v̥		Final form
 
 <Proto-Germanic "light": /lˈĩːxtɑz/ <linhtaz>
-	>West Flemish: */ɫˈɪ̃ːht/ - /lˈœht/ <lucht> [-0.57]
+	>West Flemish: */ɫˈɛ̃ːht/ - /ɫˈœht/ <lucht> [-0.43]
 lˈĩːxtɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈĩːxtɑz > lˈĩːxtɑ	Loss of word final /-z/ suffix
@@ -657,26 +693,28 @@ lˈĩːxt > ɫˈĩːxt	/l/ darkens to /ɫ/ everywhere
 ɫˈĩːxt > ɫˈɪ̃ːxt	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: WEST FLEMISH
 ɫˈɪ̃ːxt > ɫˈɪ̃ːht	/x/ > /h/
-ɫˈɪ̃ːht		Final form
+ɫˈɪ̃ːht > ɫˈɛ̃ːht	Short vowels laxen and lower
+ɫˈɛ̃ːht		Final form
 
 <Proto-Germanic "liver": /lˈiβrɔː/ <librō>
-	>West Flemish: */ɫˈɪʋɾə/ - /lˈeːvɾ̩/ <lever> [-0.71]
+	>West Flemish: */ɫˈeːvɾə/ - /ɫˈeːvɾ̩/ <lever> [-0.14]
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD DUTCH
 lˈiβrɔ > lˈivrɔ	/β/ > /v/
 STAGE 3: MIDDLE DUTCH
-lˈivrɔ > lˈiʋrɔ	/w, v/ merged to /ʋ/
-lˈiʋrɔ > lˈiʋrə	Unstressed vowels reduce to /ə/
-lˈiʋrə > ɫˈiʋrə	/l/ darkens to /ɫ/ everywhere
-ɫˈiʋrə > ɫˈɪʋrə	Short /i, y/ lowered to /ɪ, ʏ/
+lˈivrɔ > lˈivrə	Unstressed vowels reduce to /ə/
+lˈivrə > ɫˈivrə	/l/ darkens to /ɫ/ everywhere
+ɫˈivrə > ɫˈɪvrə	Short /i, y/ lowered to /ɪ, ʏ/
+ɫˈɪvrə > ɫˈɪːvrə	Short vowels in stressed open syllables become long
+ɫˈɪːvrə > ɫˈeːvrə	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
 STAGE 4: WEST FLEMISH
-ɫˈɪʋrə > ɫˈɪʋɾə	/r/ > /ɾ/
-ɫˈɪʋɾə		Final form
+ɫˈeːvrə > ɫˈeːvɾə	/r/ > /ɾ/
+ɫˈeːvɾə		Final form
 
 <Proto-Germanic "louse": /lˈuːs/ <lūs>
-	>West Flemish: */ɫˈœy̯z̥/ - /lˈyːz̥/ <luus> [-0.43]
+	>West Flemish: /ɫˈyːz̥/ <luus> (4 changes)
 lˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
@@ -684,12 +722,11 @@ lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD DUTCH
 lˈuːz̥ > lˈyːz̥	/uː/ > /yː/
 STAGE 3: MIDDLE DUTCH
-lˈyːz̥ > lˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-lˈœy̯z̥ > ɫˈœy̯z̥	/l/ darkens to /ɫ/ everywhere
-ɫˈœy̯z̥		Final form
+lˈyːz̥ > ɫˈyːz̥	/l/ darkens to /ɫ/ everywhere
+ɫˈyːz̥		Final form
 
 <Proto-Germanic "lamb": /lˈɑmbɑz/ <lambaz>
-	>West Flemish: */ɫˈɑmb̥/ - /lˈɑm/ <lam> [-0.5]
+	>West Flemish: */ɫˈɑmb̥/ - /ɫˈɑm/ <lam> [-0.33]
 lˈɑmbɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑmbɑz > lˈɑmbɑ	Loss of /-z/ suffix
@@ -700,7 +737,7 @@ lˈɑmb̥ > ɫˈɑmb̥	/l/ darkens to /ɫ/ everywhere
 ɫˈɑmb̥		Final form
 
 <Proto-Germanic "land": /lˈɑndɑ̃/ <landą>
-	>West Flemish: */ɫˈɑnd̥/ - /lˈɑnd̥/ <land> [-0.17]
+	>West Flemish: /ɫˈɑnd̥/ <land> (3 changes)
 lˈɑndɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -710,7 +747,7 @@ lˈɑnd̥ > ɫˈɑnd̥	/l/ darkens to /ɫ/ everywhere
 ɫˈɑnd̥		Final form
 
 <Proto-Germanic "leaf": /lˈɑu̯βɑ̃/ <laubą>
-	>West Flemish: */ɫˈoːv̥/ - /lˈoːv̥/ <loof> [-0.17]
+	>West Flemish: /ɫˈoːv̥/ <loof> (6 changes)
 lˈɑu̯βɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑu̯βɑ̃ > lˈɑu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -724,7 +761,7 @@ lˈoːv̥ > ɫˈoːv̥	/l/ darkens to /ɫ/ everywhere
 ɫˈoːv̥		Final form
 
 <Proto-Germanic "long": /lˈɑŋɡɑz/ <langaz>
-	>West Flemish: */ɫˈɑŋɡ̊/ - /lˈɑŋk/ <lang> [-0.5]
+	>West Flemish: /ɫˈɑŋɡ̊/ <lang> (4 changes)
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
@@ -757,11 +794,11 @@ mˈunθ > mˈonθ	Short /u/ lowered to /o/
 mˈonθ > mˈond	Dental fricatives /θ, ð/ merged with /d/
 mˈond > mˈond̥	Final obstruent devoicing
 STAGE 3: WEST FLEMISH
-mˈond̥ > mˈɔnd̥	Short mid vowels laxen and lower
+mˈond̥ > mˈɔnd̥	Short vowels laxen and lower
 mˈɔnd̥		Final form
 
 <Proto-Germanic "midge": /mˈuɣjɔː/ <mugjō>
-	>West Flemish: */mˈɔɦɦə/ - /mˈœɦə/ <mugge> [-0.33]
+	>West Flemish: /mˈœɦə/ <mugge> (7 changes)
 mˈuɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈuɣjɔː > mˈuɣjɔ	Long vowels are shortened in unstressed syllables
@@ -770,27 +807,25 @@ mˈuɣjɔ > mˈuɣɣjɔ	West Germanic gemination before /j/
 STAGE 3: OLD DUTCH
 mˈuɣɣjɔ > mˈuɣɣɔ	/j/ is lost following two consonants
 STAGE 4: MIDDLE DUTCH
-mˈuɣɣɔ > mˈoɣɣɔ	Short /u/ lowered to /o/
-mˈoɣɣɔ > mˈoɣɣə	Unstressed vowels reduce to /ə/
+mˈuɣɣɔ > mˈuɣɣə	Unstressed vowels reduce to /ə/
 STAGE 5: WEST FLEMISH
-mˈoɣɣə > mˈoɦɦə	/ɣ/ > /ɦ/
-mˈoɦɦə > mˈɔɦɦə	Short mid vowels laxen and lower
-mˈɔɦɦə		Final form
+mˈuɣɣə > mˈuɣə	Loss of gemination
+mˈuɣə > mˈuɦə	/ɣ/ > /ɦ/
+mˈuɦə > mˈœɦə	Short vowels laxen and lower
+mˈœɦə		Final form
 
 <Proto-Germanic "mouse": /mˈuːs/ <mūs>
-	>West Flemish: */mˈœy̯z̥/ - /mˈyːz̥/ <muus> [-0.29]
+	>West Flemish: /mˈyːz̥/ <muus> (3 changes)
 mˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
 mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD DUTCH
 mˈuːz̥ > mˈyːz̥	/uː/ > /yː/
-STAGE 3: MIDDLE DUTCH
-mˈyːz̥ > mˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-mˈœy̯z̥		Final form
+mˈyːz̥		Final form
 
 <Proto-Germanic "person": /mˈɑnniskɑz/ <manniskaz>
-	>West Flemish: */mˈɑnnəʃh/ - /mˈɪns/ <mins> [-0.62]
+	>West Flemish: */mˈɑnəʃh/ - /mˈɛns/ <mins> [-0.57]
 mˈɑnniskɑz		Etymon
 STAGE 1: WEST GERMANIC
 mˈɑnniskɑz > mˈɑnniskɑ	Loss of /-z/ suffix
@@ -800,9 +835,10 @@ mˈɑnnisk > mˈɑnnesk	Unstressed short /i/ merged with /e/
 mˈɑnnesk > mˈɑnnəsk	Unstressed vowels reduce to /ə/
 mˈɑnnəsk > mˈɑnnəsx	/sk/ > /sx/
 STAGE 3: WEST FLEMISH
-mˈɑnnəsx > mˈɑnnəʃx	/sx/ > /ʃx/
-mˈɑnnəʃx > mˈɑnnəʃh	/x/ > /h/
-mˈɑnnəʃh		Final form
+mˈɑnnəsx > mˈɑnəsx	Loss of gemination
+mˈɑnəsx > mˈɑnəʃx	/sx/ > /ʃx/
+mˈɑnəʃx > mˈɑnəʃh	/x/ > /h/
+mˈɑnəʃh		Final form
 
 <Proto-Germanic "might": /mˈɑxtiz/ <mahtiz>
 	>West Flemish: /mˈɑht/ <macht> (2 changes)
@@ -814,7 +850,7 @@ mˈɑxt > mˈɑht	/x/ > /h/
 mˈɑht		Final form
 
 <Proto-Germanic "mother": /mˈɔːðɛːr/ <mōdēr>
-	>West Flemish: */mˈuə̯dəɾ/ - /mˈuə̯dɾ̩/ <moedr> [-0.25]
+	>West Flemish: /mˈuə̯dɾ̩/ <moedr> (7 changes)
 mˈɔːðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɔːðɛːr > mˈɔːðɛr	Long vowels are shortened in unstressed syllables
@@ -827,7 +863,8 @@ mˈuo̯dɛr > mˈuə̯dɛr	/uo̯/ > /uə̯/
 mˈuə̯dɛr > mˈuə̯dər	Unstressed vowels reduce to /ə/
 STAGE 5: WEST FLEMISH
 mˈuə̯dər > mˈuə̯dəɾ	/r/ > /ɾ/
-mˈuə̯dəɾ		Final form
+mˈuə̯dəɾ > mˈuə̯dɾ̩	/-əɾ/ simplifies to /ɾ̩/
+mˈuə̯dɾ̩		Final form
 
 <Proto-Germanic "moon": /mˈɛːnɔːː/ <mēnô>
 	>West Flemish: /mˈɒːnə/ <moane> (5 changes)
@@ -844,7 +881,7 @@ mˈɑːnə > mˈɒːnə	/ɑː/ > /ɒː/
 mˈɒːnə		Final form
 
 <Proto-Germanic "nine": /nˈewun/ <newun>
-	>West Flemish: */nˈeːɦən/ - /nˈeːɦn̩/ <neegn> [-0.29]
+	>West Flemish: /nˈeːɦn̩/ <neegn> (6 changes)
 nˈewun		Etymon
 STAGE 1: MIDDLE DUTCH
 nˈewun > nˈewon	Short /u/ lowered to /o/
@@ -853,22 +890,22 @@ nˈeɣon > nˈeɣən	Unstressed vowels reduce to /ə/
 nˈeɣən > nˈeːɣən	Short vowels in stressed open syllables become long
 STAGE 2: WEST FLEMISH
 nˈeːɣən > nˈeːɦən	/ɣ/ > /ɦ/
-nˈeːɦən		Final form
+nˈeːɦən > nˈeːɦn̩	/-ən/ simplifies to /n̩/
+nˈeːɦn̩		Final form
 
 <Proto-Germanic "new": /nˈiu̯jɑz/ <niwjaz>
-	>West Flemish: */nˈœy̯j/ - /nˈiə̯ʋə/ <nieuwe> [-0.57]
+	>West Flemish: */nˈiə̯j/ - /nˈiə̯ʋə/ <nieuwe> [-0.29]
 nˈiu̯jɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈiu̯jɑz > nˈiu̯jɑ	Loss of word final /-z/ suffix
 nˈiu̯jɑ > nˈiu̯j	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD DUTCH
-nˈiu̯j > nˈyːj	/iu̯/ > /yː/
-STAGE 3: MIDDLE DUTCH
-nˈyːj > nˈœy̯j	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-nˈœy̯j		Final form
+STAGE 2: MIDDLE DUTCH
+nˈiu̯j > nˈio̯j	Short /u/ lowered to /o/
+nˈio̯j > nˈiə̯j	/io̯/ > /iə̯/
+nˈiə̯j		Final form
 
 <Proto-Germanic "north": /nˈurθrɑ̃/ <nurþrą>
-	>West Flemish: */nˈoːɾdəɾ/ - /nˈoːɾd̥/ <nôord> [-0.25]
+	>West Flemish: */nˈoːɾdɾ̩/ - /nˈoːɾd̥/ <nôord> [-0.25]
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -881,7 +918,8 @@ nˈorθər > nˈordər	Dental fricatives /θ, ð/ merged with /d/
 nˈordər > nˈoːrdər	Lengthening of vowels before /r/ + dental consonant
 STAGE 5: WEST FLEMISH
 nˈoːrdər > nˈoːɾdəɾ	/r/ > /ɾ/
-nˈoːɾdəɾ		Final form
+nˈoːɾdəɾ > nˈoːɾdɾ̩	/-əɾ/ simplifies to /ɾ̩/
+nˈoːɾdɾ̩		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
 	>West Flemish: /nˈɒːmə/ <noame> (5 changes)
@@ -921,7 +959,7 @@ nˈɑxt > nˈɑht	/x/ > /h/
 nˈɑht		Final form
 
 <Proto-Germanic "fingernail": /nˈɑɣlɑz/ <naglaz>
-	>West Flemish: */nˈɒːɦəɫ/ - /nˈɒːɦəl/ <noagel> [-0.14]
+	>West Flemish: /nˈɒːɦəɫ/ <noagel> (7 changes)
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of /-z/ suffix
@@ -937,7 +975,7 @@ nˈɑːɦəɫ > nˈɒːɦəɫ	/ɑː/ > /ɒː/
 nˈɒːɦəɫ		Final form
 
 <Proto-Germanic "plight": /plˈixti/ <*plihti>
-	>West Flemish: */pɫˈɪhtə/ - /plˈɛht/ <plicht> [-0.43]
+	>West Flemish: */pɫˈɛhtə/ - /pɫˈɛht/ <plicht> [-0.14]
 plˈixti		Etymon
 STAGE 1: MIDDLE DUTCH
 plˈixti > plˈixte	Unstressed short /i/ merged with /e/
@@ -946,10 +984,11 @@ plˈixtə > pɫˈixtə	/l/ darkens to /ɫ/ everywhere
 pɫˈixtə > pɫˈɪxtə	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 2: WEST FLEMISH
 pɫˈɪxtə > pɫˈɪhtə	/x/ > /h/
-pɫˈɪhtə		Final form
+pɫˈɪhtə > pɫˈɛhtə	Short vowels laxen and lower
+pɫˈɛhtə		Final form
 
 <Proto-Germanic "plough": /plˈɔːɣɑz/ <plōgaz>
-	>West Flemish: */pɫˈuə̯ɦ̥/ - /plˈuə̯ɦ̥/ <ploeg> [-0.12]
+	>West Flemish: /pɫˈuə̯ɦ̥/ <ploeg> (7 changes)
 plˈɔːɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 plˈɔːɣɑz > plˈɔːɣɑ	Loss of /-z/ suffix
@@ -973,11 +1012,11 @@ rˈextɑ > rˈext	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: WEST FLEMISH
 rˈext > rˈeht	/x/ > /h/
 rˈeht > ɾˈeht	/r/ > /ɾ/
-ɾˈeht > ɾˈæht	Short mid vowels laxen and lower
+ɾˈeht > ɾˈæht	Short vowels laxen and lower
 ɾˈæht		Final form
 
 <Proto-Germanic "rain": /rˈeɣnɑ̃/ <regną>
-	>West Flemish: */ɾˈeːɦən/ - /ɾˈeːɦn̩/ <regn> [-0.29]
+	>West Flemish: /ɾˈeːɦn̩/ <regn> (6 changes)
 rˈeɣnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -988,10 +1027,11 @@ rˈeɣən > rˈeːɣən	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
 rˈeːɣən > rˈeːɦən	/ɣ/ > /ɦ/
 rˈeːɦən > ɾˈeːɦən	/r/ > /ɾ/
-ɾˈeːɦən		Final form
+ɾˈeːɦən > ɾˈeːɦn̩	/-ən/ simplifies to /n̩/
+ɾˈeːɦn̩		Final form
 
 <Proto-Germanic "rich": /rˈiːkijɑz/ <rīkijaz>
-	>West Flemish: */ɾˈɛi̯kə/ - /ɾˈik/ <ryk> [-0.43]
+	>West Flemish: */ɾˈikə/ - /ɾˈik/ <ryk> [-0.2]
 rˈiːkijɑz		Etymon
 STAGE 1: WEST GERMANIC
 rˈiːkijɑz > rˈiːkijɑ	Loss of word final /-z/ suffix
@@ -1000,12 +1040,12 @@ rˈiːkij > rˈiːkiː	/ij/ > /iː~j/
 STAGE 2: OLD LOW FRANCONIAN
 rˈiːkiː > rˈiːki	Unstressed long vowels shortened
 STAGE 3: MIDDLE DUTCH
-rˈiːki > rˈɛi̯ki	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-rˈɛi̯ki > rˈɛi̯ke	Unstressed short /i/ merged with /e/
-rˈɛi̯ke > rˈɛi̯kə	Unstressed vowels reduce to /ə/
+rˈiːki > rˈiːke	Unstressed short /i/ merged with /e/
+rˈiːke > rˈiːkə	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-rˈɛi̯kə > ɾˈɛi̯kə	/r/ > /ɾ/
-ɾˈɛi̯kə		Final form
+rˈiːkə > ɾˈiːkə	/r/ > /ɾ/
+ɾˈiːkə > ɾˈikə	/iː/ > /i/
+ɾˈikə		Final form
 
 <Proto-Germanic "smoke": /rˈɑu̯kiz/ <raukiz>
 	>West Flemish: /ɾˈoːk/ <rook> (4 changes)
@@ -1036,7 +1076,7 @@ rˈoːd̥ > ɾˈoːd̥	/r/ > /ɾ/
 ɾˈoːd̥		Final form
 
 <Proto-Germanic "shield": /skˈelduz/ <skelduz>
-	>West Flemish: */ʃhˈæwdə/ - /ʃhˈɪwd̥/ <schild> [-0.29]
+	>West Flemish: */ʃhˈæwdə/ - /ʃhˈɛwd̥/ <schild> [-0.29]
 skˈelduz		Etymon
 STAGE 1: WEST GERMANIC
 skˈelduz > skˈeldu	Loss of /-z/ suffix
@@ -1049,11 +1089,11 @@ STAGE 3: WEST FLEMISH
 sxˈeɫdə > ʃxˈeɫdə	/sx/ > /ʃx/
 ʃxˈeɫdə > ʃhˈeɫdə	/x/ > /h/
 ʃhˈeɫdə > ʃhˈewdə	/ɫ/ > /w/ in coda before another consonant
-ʃhˈewdə > ʃhˈæwdə	Short mid vowels laxen and lower
+ʃhˈewdə > ʃhˈæwdə	Short vowels laxen and lower
 ʃhˈæwdə		Final form
 
 <Proto-Germanic "shoot": /skˈeu̯tɑnɑ̃/ <skeutaną>
-	>West Flemish: */ʃhˈiə̯tən/ - /ʃhˈiə̯tn̩/ <schietn> [-0.22]
+	>West Flemish: /ʃhˈiə̯tn̩/ <schietn> (8 changes)
 skˈeu̯tɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈeu̯tɑnɑ̃ > skˈeu̯tɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1066,10 +1106,11 @@ skˈiə̯tən > sxˈiə̯tən	/sk/ > /sx/
 STAGE 4: WEST FLEMISH
 sxˈiə̯tən > ʃxˈiə̯tən	/sx/ > /ʃx/
 ʃxˈiə̯tən > ʃhˈiə̯tən	/x/ > /h/
-ʃhˈiə̯tən		Final form
+ʃhˈiə̯tən > ʃhˈiə̯tn̩	/-ən/ simplifies to /n̩/
+ʃhˈiə̯tn̩		Final form
 
 <Proto-Germanic "shit": /skˈitiz/ <skitaz>
-	>West Flemish: */ʃhˈɪt/ - /ʃhˈit/ <schyt> [-0.2]
+	>West Flemish: */ʃhˈɛt/ - /ʃhˈit/ <schyt> [-0.2]
 skˈitiz		Etymon
 STAGE 1: WEST GERMANIC
 skˈitiz > skˈit	Loss of /-iz/ suffix from singular nouns
@@ -1079,7 +1120,28 @@ skˈɪt > sxˈɪt	/sk/ > /sx/
 STAGE 3: WEST FLEMISH
 sxˈɪt > ʃxˈɪt	/sx/ > /ʃx/
 ʃxˈɪt > ʃhˈɪt	/x/ > /h/
-ʃhˈɪt		Final form
+ʃhˈɪt > ʃhˈɛt	Short vowels laxen and lower
+ʃhˈɛt		Final form
+
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>West Flemish: /ʃhˈæpn̩/ <schepn> (11 changes)
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈɑpjɑn > skˈɑppjɑn	West Germanic gemination before /j/
+STAGE 2: OLD DUTCH
+skˈɑppjɑn > skˈɛppjɑn	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable
+skˈɛppjɑn > skˈɛppen	/-jɑn/ verbal suffix simplifies to /-en/
+STAGE 3: MIDDLE DUTCH
+skˈɛppen > skˈɛppən	Unstressed vowels reduce to /ə/
+skˈɛppən > sxˈɛppən	/sk/ > /sx/
+STAGE 4: WEST FLEMISH
+sxˈɛppən > sxˈɛpən	Loss of gemination
+sxˈɛpən > ʃxˈɛpən	/sx/ > /ʃx/
+ʃxˈɛpən > ʃhˈɛpən	/x/ > /h/
+ʃhˈɛpən > ʃhˈæpən	Short vowels laxen and lower
+ʃhˈæpən > ʃhˈæpn̩	/-ən/ simplifies to /n̩/
+ʃhˈæpn̩		Final form
 
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>West Flemish: */ʃhˈɑɾp/ - /ʃhˈæɾp/ <scherp> [-0.17]
@@ -1144,7 +1206,7 @@ sxˈɑːp > ʃxˈɑːp	/sx/ > /ʃx/
 ʃhˈɒːp		Final form
 
 <Proto-Germanic "slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>West Flemish: */sɫˈɒːən/ - /slˈɒːn/ <slaon> [-0.29]
+	>West Flemish: */sɫˈɒːn̩/ - /sɫˈɒːn/ <slaon> [-0.14]
 slˈɑxɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1156,10 +1218,11 @@ slˈɑən > sɫˈɑən	/l/ darkens to /ɫ/ everywhere
 sɫˈɑən > sɫˈɑːən	Short vowels in stressed open syllables become long
 STAGE 3: WEST FLEMISH
 sɫˈɑːən > sɫˈɒːən	/ɑː/ > /ɒː/
-sɫˈɒːən		Final form
+sɫˈɒːən > sɫˈɒːn̩	/-ən/ simplifies to /n̩/
+sɫˈɒːn̩		Final form
 
 <Proto-Germanic "snake": /slˈɑŋɡɔːː/ <slangô>
-	>West Flemish: */sɫˈɑŋɡə/ - /slˈɑŋ/ <slang> [-0.43]
+	>West Flemish: */sɫˈɑŋə/ - /sɫˈɑŋ/ <slang> [-0.17]
 slˈɑŋɡɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 slˈɑŋɡɔːː > slˈɑŋɡɔː	Long vowels are shortened in unstressed syllables
@@ -1168,10 +1231,12 @@ slˈɑŋɡɔː > slˈɑŋɡɔ	Unstressed long vowels shortened
 STAGE 3: MIDDLE DUTCH
 slˈɑŋɡɔ > slˈɑŋɡə	Unstressed vowels reduce to /ə/
 slˈɑŋɡə > sɫˈɑŋɡə	/l/ darkens to /ɫ/ everywhere
-sɫˈɑŋɡə		Final form
+STAGE 4: WEST FLEMISH
+sɫˈɑŋɡə > sɫˈɑŋə	/ŋɡ/ simplifies to /ŋ/
+sɫˈɑŋə		Final form
 
 <Proto-Germanic "sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>West Flemish: */sɫˈɒːpən/ - /slˈɒːpn̩/ <sloapn> [-0.38]
+	>West Flemish: /sɫˈɒːpn̩/ <sloapn> (6 changes)
 slˈɛːpɑnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	/ɛː/ > /ɑː/
@@ -1182,7 +1247,8 @@ slˈɑːpɑn > slˈɑːpən	Unstressed vowels reduce to /ə/
 slˈɑːpən > sɫˈɑːpən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
 sɫˈɑːpən > sɫˈɒːpən	/ɑː/ > /ɒː/
-sɫˈɒːpən		Final form
+sɫˈɒːpən > sɫˈɒːpn̩	/-ən/ simplifies to /n̩/
+sɫˈɒːpn̩		Final form
 
 <Proto-Germanic "snow": /snˈɑi̯wɑz/ <snaiwaz>
 	>West Flemish: */snˈeːw/ - /snˈɛːw/ <snêeuw> [-0.17]
@@ -1205,6 +1271,19 @@ STAGE 2: WEST FLEMISH
 sprˈɑːkə > spɾˈɑːkə	/r/ > /ɾ/
 spɾˈɑːkə > spɾˈɒːkə	/ɑː/ > /ɒː/
 spɾˈɒːkə		Final form
+
+<Proto-Germanic "steal": /stˈelɑnɑ̃/ <stelaną>
+	>West Flemish: /stˈeːɫn̩/ <steln> (5 changes)
+stˈelɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+stˈelɑnɑ̃ > stˈelɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE DUTCH
+stˈelɑn > stˈelən	Unstressed vowels reduce to /ə/
+stˈelən > stˈeɫən	/l/ darkens to /ɫ/ everywhere
+stˈeɫən > stˈeːɫən	Short vowels in stressed open syllables become long
+STAGE 3: WEST FLEMISH
+stˈeːɫən > stˈeːɫn̩	/-ən/ simplifies to /n̩/
+stˈeːɫn̩		Final form
 
 <Proto-Germanic "star": /stˈernɔ̃ː/ <sternǭ>
 	>West Flemish: */stˈeːɾnə/ - /stˈæɾə/ <sterre> [-0.38]
@@ -1232,7 +1311,7 @@ stˈormɑz > stˈormɑ	Loss of /-z/ suffix
 stˈormɑ > stˈorm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: WEST FLEMISH
 stˈorm > stˈoɾm	/r/ > /ɾ/
-stˈoɾm > stˈɔɾm	Short mid vowels laxen and lower
+stˈoɾm > stˈɔɾm	Short vowels laxen and lower
 stˈɔɾm		Final form
 
 <Proto-Germanic "stone": /stˈɑi̯nɑz/ <stainaz>
@@ -1247,7 +1326,7 @@ stˈei̯n > stˈeːn	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 stˈeːn		Final form
 
 <Proto-Germanic "stool": /stˈɔːlɑz/ <stōlaz>
-	>West Flemish: */stˈuə̯ɫ/ - /stˈuə̯l/ <stoel> [-0.14]
+	>West Flemish: /stˈuə̯ɫ/ <stoel> (5 changes)
 stˈɔːlɑz		Etymon
 STAGE 1: WEST GERMANIC
 stˈɔːlɑz > stˈɔːlɑ	Loss of /-z/ suffix
@@ -1267,7 +1346,7 @@ swˈerðɑ̃ > swˈerð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 swˈerð > swˈerd	/ð/ > /d/
 STAGE 2: MIDDLE DUTCH
 swˈerd > swˈerd̥	Final obstruent devoicing
-swˈerd̥ > sʋˈerd̥	/w, v/ merged to /ʋ/
+swˈerd̥ > sʋˈerd̥	/ʋ/ > /w/
 sʋˈerd̥ > zʋˈerd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zʋˈerd̥ > zʋˈeːrd̥	Lengthening of vowels before /r/ + dental consonant
 STAGE 3: WEST FLEMISH
@@ -1275,41 +1354,47 @@ zʋˈeːrd̥ > zʋˈeːɾd̥	/r/ > /ɾ/
 zʋˈeːɾd̥		Final form
 
 <Proto-Germanic "sister": /swˈestɛːr/ <swestēr>
-	>West Flemish: */zʋˈæstəɾ/ - /zˈœstɾ̩/ <zustr> [-0.5]
+	>West Flemish: */zʋˈæstɾ̩/ - /zˈœstɾ̩/ <zustr> [-0.25]
 swˈestɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 swˈestɛːr > swˈestɛr	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE DUTCH
-swˈestɛr > sʋˈestɛr	/w, v/ merged to /ʋ/
+swˈestɛr > sʋˈestɛr	/ʋ/ > /w/
 sʋˈestɛr > zʋˈestɛr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zʋˈestɛr > zʋˈestər	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
 zʋˈestər > zʋˈestəɾ	/r/ > /ɾ/
-zʋˈestəɾ > zʋˈæstəɾ	Short mid vowels laxen and lower
-zʋˈæstəɾ		Final form
+zʋˈestəɾ > zʋˈæstəɾ	Short vowels laxen and lower
+zʋˈæstəɾ > zʋˈæstɾ̩	/-əɾ/ simplifies to /ɾ̩/
+zʋˈæstɾ̩		Final form
 
 <Proto-Germanic "swim": /swˈimmɑnɑ̃/ <swimmaną>
-	>West Flemish: */zʋˈɪmmən/ - /zʋˈæmn̩/ <zwemmn> [-0.5]
+	>West Flemish: */zʋˈɛmn̩/ - /zʋˈæmn̩/ <zwemmn> [-0.14]
 swˈimmɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈimmɑnɑ̃ > swˈimmɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-swˈimmɑn > sʋˈimmɑn	/w, v/ merged to /ʋ/
+swˈimmɑn > sʋˈimmɑn	/ʋ/ > /w/
 sʋˈimmɑn > zʋˈimmɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zʋˈimmɑn > zʋˈimmən	Unstressed vowels reduce to /ə/
 zʋˈimmən > zʋˈɪmmən	Short /i, y/ lowered to /ɪ, ʏ/
-zʋˈɪmmən		Final form
+STAGE 3: WEST FLEMISH
+zʋˈɪmmən > zʋˈɪmən	Loss of gemination
+zʋˈɪmən > zʋˈɛmən	Short vowels laxen and lower
+zʋˈɛmən > zʋˈɛmn̩	/-ən/ simplifies to /n̩/
+zʋˈɛmn̩		Final form
 
 <Proto-Germanic "swine": /swˈiːnɑ̃/ <swīną>
-	>West Flemish: */zʋˈɛi̯n/ - /zʋˈin/ <zwyn> [-0.29]
+	>West Flemish: /zʋˈin/ <zwyn> (4 changes)
 swˈiːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 swˈiːnɑ̃ > swˈiːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-swˈiːn > swˈɛi̯n	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-swˈɛi̯n > sʋˈɛi̯n	/w, v/ merged to /ʋ/
-sʋˈɛi̯n > zʋˈɛi̯n	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zʋˈɛi̯n		Final form
+swˈiːn > sʋˈiːn	/ʋ/ > /w/
+sʋˈiːn > zʋˈiːn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+STAGE 3: WEST FLEMISH
+zʋˈiːn > zʋˈin	/iː/ > /i/
+zʋˈin		Final form
 
 <Proto-Germanic "black": /swˈɑrtɑz/ <swartaz>
 	>West Flemish: /zʋˈɑɾt/ <zwart> (5 changes)
@@ -1318,7 +1403,7 @@ STAGE 1: WEST GERMANIC
 swˈɑrtɑz > swˈɑrtɑ	Loss of word final /-z/ suffix
 swˈɑrtɑ > swˈɑrt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-swˈɑrt > sʋˈɑrt	/w, v/ merged to /ʋ/
+swˈɑrt > sʋˈɑrt	/ʋ/ > /w/
 sʋˈɑrt > zʋˈɑrt	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 3: WEST FLEMISH
 zʋˈɑrt > zʋˈɑɾt	/r/ > /ɾ/
@@ -1343,21 +1428,22 @@ zˈuə̯te > zˈuə̯tə	Unstressed vowels reduce to /ə/
 zˈuə̯tə		Final form
 
 <Proto-Germanic "self": /sˈelβɑz/ <selbaz>
-	>West Flemish: */zˈeːɫʋəɾ/ - /zˈæwv̥/ <zelf> [-0.75]
+	>West Flemish: */zˈæwvɾ̩/ - /zˈæwv̥/ <zelf> [-0.29]
 sˈelβɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈelβɑz > sˈelβɑr	/z/ > /r/
 STAGE 2: OLD DUTCH
 sˈelβɑr > sˈelvɑr	/β/ > /v/
 STAGE 3: MIDDLE DUTCH
-sˈelvɑr > sˈelʋɑr	/w, v/ merged to /ʋ/
-sˈelʋɑr > zˈelʋɑr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈelʋɑr > zˈelʋər	Unstressed vowels reduce to /ə/
-zˈelʋər > zˈeɫʋər	/l/ darkens to /ɫ/ everywhere
-zˈeɫʋər > zˈeːɫʋər	Short vowels in stressed open syllables become long
+sˈelvɑr > zˈelvɑr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈelvɑr > zˈelvər	Unstressed vowels reduce to /ə/
+zˈelvər > zˈeɫvər	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
-zˈeːɫʋər > zˈeːɫʋəɾ	/r/ > /ɾ/
-zˈeːɫʋəɾ		Final form
+zˈeɫvər > zˈeɫvəɾ	/r/ > /ɾ/
+zˈeɫvəɾ > zˈewvəɾ	/ɫ/ > /w/ in coda before another consonant
+zˈewvəɾ > zˈæwvəɾ	Short vowels laxen and lower
+zˈæwvəɾ > zˈæwvɾ̩	/-əɾ/ simplifies to /ɾ̩/
+zˈæwvɾ̩		Final form
 
 <Proto-Germanic "sick": /sˈeu̯kɑz/ <seukaz>
 	>West Flemish: /zˈiə̯k/ <ziek> (5 changes)
@@ -1373,17 +1459,18 @@ zˈio̯k > zˈiə̯k	/io̯/ > /iə̯/
 zˈiə̯k		Final form
 
 <Proto-Germanic "six": /sˈexs/ <sehs>
-	>West Flemish: */zˈæss/ - /zˈɛsə/ <zèsse> [-0.4]
+	>West Flemish: */zˈæs/ - /zˈɛsə/ <zèsse> [-0.4]
 sˈexs		Etymon
 STAGE 1: MIDDLE DUTCH
 sˈexs > sˈess	/xs/ becomes geminate /ss/
 sˈess > zˈess	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 2: WEST FLEMISH
-zˈess > zˈæss	Short mid vowels laxen and lower
-zˈæss		Final form
+zˈess > zˈes	Loss of gemination
+zˈes > zˈæs	Short vowels laxen and lower
+zˈæs		Final form
 
 <Proto-Germanic "see": /sˈexʷɑnɑ̃/ <sehwaną>
-	>West Flemish: */zˈeːən/ - /zˈiə̯n/ <zien> [-0.5]
+	>West Flemish: */zˈeːn̩/ - /zˈiə̯n/ <zien> [-0.67]
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1393,49 +1480,61 @@ sˈehɑn > sˈeɑn	Intervocalic /h/ is deleted
 sˈeɑn > zˈeɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈeɑn > zˈeən	Unstressed vowels reduce to /ə/
 zˈeən > zˈeːən	Short vowels in stressed open syllables become long
-zˈeːən		Final form
+STAGE 3: WEST FLEMISH
+zˈeːən > zˈeːn̩	/-ən/ simplifies to /n̩/
+zˈeːn̩		Final form
 
 <Proto-Germanic "seven": /sˈeβun/ <sebun>
-	>West Flemish: */zˈeːʋən/ - /zˈeːvn̩/ <zeevn> [-0.43]
+	>West Flemish: /zˈeːvn̩/ <zeevn> (6 changes)
 sˈeβun		Etymon
 STAGE 1: OLD DUTCH
 sˈeβun > sˈevun	/β/ > /v/
 STAGE 2: MIDDLE DUTCH
 sˈevun > sˈevon	Short /u/ lowered to /o/
-sˈevon > sˈeʋon	/w, v/ merged to /ʋ/
-sˈeʋon > zˈeʋon	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈeʋon > zˈeʋən	Unstressed vowels reduce to /ə/
-zˈeʋən > zˈeːʋən	Short vowels in stressed open syllables become long
-zˈeːʋən		Final form
+sˈevon > zˈevon	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈevon > zˈevən	Unstressed vowels reduce to /ə/
+zˈevən > zˈeːvən	Short vowels in stressed open syllables become long
+STAGE 3: WEST FLEMISH
+zˈeːvən > zˈeːvn̩	/-ən/ simplifies to /n̩/
+zˈeːvn̩		Final form
 
 <Proto-Germanic "sit": /sˈitjɑnɑ̃/ <sitjaną>
-	>West Flemish: */zˈɪttən/ - /zˈɛtn̩/ <zitn> [-0.57]
+	>West Flemish: /zˈɛtn̩/ <zitn> (9 changes)
 sˈitjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 sˈitjɑn > sˈittjɑn	West Germanic gemination before /j/
 STAGE 2: OLD DUTCH
-sˈittjɑn > sˈittjen	/-jɑn/ suffix becomes /-jen/
-sˈittjen > sˈitten	/j/ is lost following two consonants
+sˈittjɑn > sˈitten	/-jɑn/ verbal suffix simplifies to /-en/
 STAGE 3: MIDDLE DUTCH
 sˈitten > zˈitten	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈitten > zˈittən	Unstressed vowels reduce to /ə/
 zˈittən > zˈɪttən	Short /i, y/ lowered to /ɪ, ʏ/
-zˈɪttən		Final form
+STAGE 4: WEST FLEMISH
+zˈɪttən > zˈɪtən	Loss of gemination
+zˈɪtən > zˈɛtən	Short vowels laxen and lower
+zˈɛtən > zˈɛtn̩	/-ən/ simplifies to /n̩/
+zˈɛtn̩		Final form
 
 <Proto-Germanic "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>West Flemish: */zˈɪŋɡʷən/ - /zˈɪŋn̩/ <zingn> [-0.5]
+	>West Flemish: /zˈɛŋn̩/ <zingn> (8 changes)
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: MIDDLE DUTCH
-sˈiŋɡʷɑn > zˈiŋɡʷɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈiŋɡʷɑn > zˈiŋɡʷən	Unstressed vowels reduce to /ə/
-zˈiŋɡʷən > zˈɪŋɡʷən	Short /i, y/ lowered to /ɪ, ʏ/
-zˈɪŋɡʷən		Final form
+STAGE 2: OLD LOW FRANCONIAN
+sˈiŋɡʷɑn > sˈiŋɡɑn	/ɡʷ/ > /ɡ/
+STAGE 3: MIDDLE DUTCH
+sˈiŋɡɑn > zˈiŋɡɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈiŋɡɑn > zˈiŋɡən	Unstressed vowels reduce to /ə/
+zˈiŋɡən > zˈɪŋɡən	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 4: WEST FLEMISH
+zˈɪŋɡən > zˈɪŋən	/ŋɡ/ simplifies to /ŋ/
+zˈɪŋən > zˈɛŋən	Short vowels laxen and lower
+zˈɛŋən > zˈɛŋn̩	/-ən/ simplifies to /n̩/
+zˈɛŋn̩		Final form
 
 <Proto-Germanic "side": /sˈiːðɔ̃ː/ <sīdǭ>
-	>West Flemish: */zˈɛi̯də/ - /zˈidə/ <zyde> [-0.29]
+	>West Flemish: /zˈidə/ <zyde> (7 changes)
 sˈiːðɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈiːðɔ̃ː > sˈiːðɔ̃	Long vowels are shortened in unstressed syllables
@@ -1445,13 +1544,14 @@ sˈiːðɑː > sˈiːdɑː	/ð/ > /d/
 STAGE 3: OLD LOW FRANCONIAN
 sˈiːdɑː > sˈiːdɑ	Unstressed long vowels shortened
 STAGE 4: MIDDLE DUTCH
-sˈiːdɑ > sˈɛi̯dɑ	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-sˈɛi̯dɑ > zˈɛi̯dɑ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈɛi̯dɑ > zˈɛi̯də	Unstressed vowels reduce to /ə/
-zˈɛi̯də		Final form
+sˈiːdɑ > zˈiːdɑ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈiːdɑ > zˈiːdə	Unstressed vowels reduce to /ə/
+STAGE 5: WEST FLEMISH
+zˈiːdə > zˈidə	/iː/ > /i/
+zˈidə		Final form
 
 <Proto-Germanic "summer": /sˈumɑrɑz/ <sumaraz>
-	>West Flemish: /zˈoːməɾ/ <zomer> (7 changes)
+	>West Flemish: /zˈoːmɾ̩/ <zomer> (8 changes)
 sˈumɑrɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈumɑrɑz > sˈomɑrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1464,7 +1564,8 @@ zˈomɑr > zˈomər	Unstressed vowels reduce to /ə/
 zˈomər > zˈoːmər	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
 zˈoːmər > zˈoːməɾ	/r/ > /ɾ/
-zˈoːməɾ		Final form
+zˈoːməɾ > zˈoːmɾ̩	/-əɾ/ simplifies to /ɾ̩/
+zˈoːmɾ̩		Final form
 
 <Proto-Germanic "son": /sˈunuz/ <sunuz>
 	>West Flemish: */zˈoːnə/ - /zˈøːnə/ <zeune> [-0.17]
@@ -1493,19 +1594,19 @@ zˈyːr > zˈyːɾ	/r/ > /ɾ/
 zˈyːɾ		Final form
 
 <Proto-Germanic "suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>West Flemish: */zˈœy̯ɦən/ - /zˈoːɦn̩/ <zoogn> [-0.62]
+	>West Flemish: */zˈyːɦn̩/ - /zˈoːɦn̩/ <zoogn> [-0.14]
 sˈuːɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 sˈuːɣɑn > sˈyːɣɑn	/uː/ > /yː/
 STAGE 3: MIDDLE DUTCH
-sˈyːɣɑn > sˈœy̯ɣɑn	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-sˈœy̯ɣɑn > zˈœy̯ɣɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈœy̯ɣɑn > zˈœy̯ɣən	Unstressed vowels reduce to /ə/
+sˈyːɣɑn > zˈyːɣɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈyːɣɑn > zˈyːɣən	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-zˈœy̯ɣən > zˈœy̯ɦən	/ɣ/ > /ɦ/
-zˈœy̯ɦən		Final form
+zˈyːɣən > zˈyːɦən	/ɣ/ > /ɦ/
+zˈyːɦən > zˈyːɦn̩	/-ən/ simplifies to /n̩/
+zˈyːɦn̩		Final form
 
 <Proto-Germanic "honey": /sˈɑi̯mɑz/ <saimaz>
 	>West Flemish: */zˈeːm/ - /zˈɛːm/ <zêem> [-0.2]
@@ -1520,6 +1621,23 @@ STAGE 3: MIDDLE DUTCH
 sˈeːm > zˈeːm	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈeːm		Final form
 
+<Proto-Germanic "soap": /sˈɑi̯pɔ̃ː/ <saipǭ>
+	>West Flemish: */zˈeːpə/ - /zjˈɛpə/ <zjìpe> [-0.5]
+sˈɑi̯pɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑi̯pɔ̃ː > sˈɑi̯pɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+sˈɑi̯pɔ̃ > sˈɑi̯pɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD LOW FRANCONIAN
+sˈɑi̯pɑː > sˈɑi̯pɑ	Unstressed long vowels shortened
+STAGE 4: OLD DUTCH
+sˈɑi̯pɑ > sˈei̯pɑ	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+sˈei̯pɑ > sˈeːpɑ	Monophthongization: /ei̯, ou̯/ > /eː, oː/
+STAGE 5: MIDDLE DUTCH
+sˈeːpɑ > zˈeːpɑ	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈeːpɑ > zˈeːpə	Unstressed vowels reduce to /ə/
+zˈeːpə		Final form
+
 <Proto-Germanic "sea": /sˈɑi̯wiz/ <saiwiz>
 	>West Flemish: */zˈeːw/ - /zˈɛː/ <zêe> [-0.4]
 sˈɑi̯wiz		Etymon
@@ -1533,7 +1651,7 @@ sˈeːw > zˈeːw	Voiceless fricatives become voiced syllable-initially: /f, θ,
 zˈeːw		Final form
 
 <Proto-Germanic "soul": /sˈɑi̯wɑlu/ <saiwalu>
-	>West Flemish: */zˈeːwɫə/ - /zˈiə̯lə/ <ziele> [-0.57]
+	>West Flemish: */zˈeːwɫə/ - /zˈiə̯ɫə/ <ziele> [-0.43]
 sˈɑi̯wɑlu		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑi̯wɑlu > sˈɑi̯wlu	Intertonic short non-high vowels lost
@@ -1574,36 +1692,40 @@ sˈɑmd̥ > zˈɑmd̥	Voiceless fricatives become voiced syllable-initially: /f,
 zˈɑmd̥		Final form
 
 <Proto-Germanic "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>West Flemish: */zˈɛɦɦən/ - /zˈɛɦn̩/ <zegn> [-0.43]
+	>West Flemish: /zˈæɦn̩/ <zegn> (10 changes)
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 sˈɑɣjɑn > sˈɑɣɣjɑn	West Germanic gemination before /j/
 STAGE 2: OLD DUTCH
 sˈɑɣɣjɑn > sˈɛɣɣjɑn	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable
-sˈɛɣɣjɑn > sˈɛɣɣjen	/-jɑn/ suffix becomes /-jen/
-sˈɛɣɣjen > sˈɛɣɣen	/j/ is lost following two consonants
+sˈɛɣɣjɑn > sˈɛɣɣen	/-jɑn/ verbal suffix simplifies to /-en/
 STAGE 3: MIDDLE DUTCH
 sˈɛɣɣen > zˈɛɣɣen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 zˈɛɣɣen > zˈɛɣɣən	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-zˈɛɣɣən > zˈɛɦɦən	/ɣ/ > /ɦ/
-zˈɛɦɦən		Final form
+zˈɛɣɣən > zˈɛɣən	Loss of gemination
+zˈɛɣən > zˈɛɦən	/ɣ/ > /ɦ/
+zˈɛɦən > zˈæɦən	Short vowels laxen and lower
+zˈæɦən > zˈæɦn̩	/-ən/ simplifies to /n̩/
+zˈæɦn̩		Final form
 
 <Proto-Germanic "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>West Flemish: */zˈuə̯kjən/ - /zˈuə̯kn̩/ <zoekn> [-0.33]
+	>West Flemish: /zˈuə̯kn̩/ <zoekn> (8 changes)
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɔːkijɑnɑ̃ > sˈɔːkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 sˈɔːkijɑn > sˈɔːkjɑn	/ij/ > /iː~j/
 STAGE 2: OLD DUTCH
-sˈɔːkjɑn > sˈɔːkjen	/-jɑn/ suffix becomes /-jen/
-sˈɔːkjen > sˈuo̯kjen	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
+sˈɔːkjɑn > sˈɔːken	/-jɑn/ verbal suffix simplifies to /-en/
+sˈɔːken > sˈuo̯ken	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
 STAGE 3: MIDDLE DUTCH
-sˈuo̯kjen > sˈuə̯kjen	/uo̯/ > /uə̯/
-sˈuə̯kjen > zˈuə̯kjen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-zˈuə̯kjen > zˈuə̯kjən	Unstressed vowels reduce to /ə/
-zˈuə̯kjən		Final form
+sˈuo̯ken > sˈuə̯ken	/uo̯/ > /uə̯/
+sˈuə̯ken > zˈuə̯ken	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+zˈuə̯ken > zˈuə̯kən	Unstressed vowels reduce to /ə/
+STAGE 4: WEST FLEMISH
+zˈuə̯kən > zˈuə̯kn̩	/-ən/ simplifies to /n̩/
+zˈuə̯kn̩		Final form
 
 <Proto-Germanic "tear": /trˈɑxnuz/ <trahnuz>
 	>West Flemish: */tɾˈɒːhnə/ - /tɾˈɒːn/ <troan> [-0.25]
@@ -1621,7 +1743,7 @@ tɾˈɑːhnə > tɾˈɒːhnə	/ɑː/ > /ɒː/
 tɾˈɒːhnə		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>West Flemish: */tʋətˈeːɦʋəɾ/ - /tʋˈiə̯ntəɦ̥/ <twientig> [-0.82]
+	>West Flemish: */tʋətˈeːɦʋɾ̩/ - /tʋˈiə̯ntəɦ̥/ <twientig> [-0.82]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -1631,7 +1753,7 @@ twɛːtˈiɣiwir > twɛːtˈiɣwir	Elision of intertonic unstressed vowels
 twɛːtˈiɣwir > twɛtˈiɣwir	Unstressed long vowels shortened
 STAGE 3: MIDDLE DUTCH
 twɛtˈiɣwir > twɛtˈiɣwer	Unstressed short /i/ merged with /e/
-twɛtˈiɣwer > tʋɛtˈiɣʋer	/w, v/ merged to /ʋ/
+twɛtˈiɣwer > tʋɛtˈiɣʋer	/ʋ/ > /w/
 tʋɛtˈiɣʋer > tʋətˈiɣʋər	Unstressed vowels reduce to /ə/
 tʋətˈiɣʋər > tʋətˈɪɣʋər	Short /i, y/ lowered to /ɪ, ʏ/
 tʋətˈɪɣʋər > tʋətˈɪːɣʋər	Short vowels in stressed open syllables become long
@@ -1639,7 +1761,8 @@ tʋətˈɪːɣʋər > tʋətˈeːɣʋər	Lengthened /ɪː, ʏː/ lowered to /eː
 STAGE 4: WEST FLEMISH
 tʋətˈeːɣʋər > tʋətˈeːɦʋər	/ɣ/ > /ɦ/
 tʋətˈeːɦʋər > tʋətˈeːɦʋəɾ	/r/ > /ɾ/
-tʋətˈeːɦʋəɾ		Final form
+tʋətˈeːɦʋəɾ > tʋətˈeːɦʋɾ̩	/-əɾ/ simplifies to /ɾ̩/
+tʋətˈeːɦʋɾ̩		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
 	>West Flemish: */tʋˈeː/ - /tʋˈɛː/ <twêe> [-0.2]
@@ -1648,7 +1771,7 @@ STAGE 1: OLD DUTCH
 twˈɑi̯ > twˈei̯	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 twˈei̯ > twˈeː	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 STAGE 2: MIDDLE DUTCH
-twˈeː > tʋˈeː	/w, v/ merged to /ʋ/
+twˈeː > tʋˈeː	/ʋ/ > /w/
 tʋˈeː		Final form
 
 <Proto-Germanic "twelve": /twˈɑliɸ/ <twalif>
@@ -1658,7 +1781,7 @@ STAGE 1: WEST GERMANIC
 twˈɑliɸ > twˈɑlif	/ɸ/ > /f/
 STAGE 2: MIDDLE DUTCH
 twˈɑlif > twˈɑlef	Unstressed short /i/ merged with /e/
-twˈɑlef > tʋˈɑlef	/w, v/ merged to /ʋ/
+twˈɑlef > tʋˈɑlef	/ʋ/ > /w/
 tʋˈɑlef > tʋˈɑlev	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 tʋˈɑlev > tʋˈɑlev̥	Final obstruent devoicing
 tʋˈɑlev̥ > tʋˈɑləv̥	Unstressed vowels reduce to /ə/
@@ -1669,7 +1792,7 @@ tʋˈɑːɫəv̥ > tʋˈɒːɫəv̥	/ɑː/ > /ɒː/
 tʋˈɒːɫəv̥		Final form
 
 <Proto-Germanic "ten": /tˈexun/ <tehun>
-	>West Flemish: */tˈeːən/ - /tˈiə̯nə/ <tienne> [-0.57]
+	>West Flemish: */tˈeːn̩/ - /tˈiə̯nə/ <tienne> [-0.57]
 tˈexun		Etymon
 STAGE 1: WEST GERMANIC
 tˈexun > tˈehun	/x/ > /h/ except before obstruents or word-finally
@@ -1678,21 +1801,44 @@ tˈehun > tˈeun	Intervocalic /h/ is deleted
 tˈeun > tˈeon	Short /u/ lowered to /o/
 tˈeon > tˈeən	Unstressed vowels reduce to /ə/
 tˈeən > tˈeːən	Short vowels in stressed open syllables become long
-tˈeːən		Final form
+STAGE 3: WEST FLEMISH
+tˈeːən > tˈeːn̩	/-ən/ simplifies to /n̩/
+tˈeːn̩		Final form
+
+<Proto-Germanic "tile": /tˈiɣulɔ̃ː/ <tigulǭ>
+	>West Flemish: */tˈeːɦɫə/ - /tˈɛɦɫə/ <tèhle> [-0.29]
+tˈiɣulɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈiɣulɔ̃ː > tˈiɣulɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈiɣulɔ̃ > tˈiɣulɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD LOW FRANCONIAN
+tˈiɣulɑː > tˈiɣlɑː	Elision of intertonic unstressed vowels
+tˈiɣlɑː > tˈiɣlɑ	Unstressed long vowels shortened
+STAGE 4: MIDDLE DUTCH
+tˈiɣlɑ > tˈiɣlə	Unstressed vowels reduce to /ə/
+tˈiɣlə > tˈiɣɫə	/l/ darkens to /ɫ/ everywhere
+tˈiɣɫə > tˈɪɣɫə	Short /i, y/ lowered to /ɪ, ʏ/
+tˈɪɣɫə > tˈɪːɣɫə	Short vowels in stressed open syllables become long
+tˈɪːɣɫə > tˈeːɣɫə	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
+STAGE 5: WEST FLEMISH
+tˈeːɣɫə > tˈeːɦɫə	/ɣ/ > /ɦ/
+tˈeːɦɫə		Final form
 
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
-	>West Flemish: */tˈɛi̯d̥/ - /tˈid̥/ <tyd> [-0.29]
+	>West Flemish: /tˈid̥/ <tyd> (4 changes)
 tˈiːðiz		Etymon
 STAGE 1: WEST GERMANIC
 tˈiːðiz > tˈiːð	Loss of /-iz/ suffix from singular nouns
 tˈiːð > tˈiːd	/ð/ > /d/
 STAGE 2: MIDDLE DUTCH
-tˈiːd > tˈɛi̯d	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-tˈɛi̯d > tˈɛi̯d̥	Final obstruent devoicing
-tˈɛi̯d̥		Final form
+tˈiːd > tˈiːd̥	Final obstruent devoicing
+STAGE 3: WEST FLEMISH
+tˈiːd̥ > tˈid̥	/iː/ > /i/
+tˈid̥		Final form
 
 <Proto-Germanic "tongue": /tˈuŋɡɔ̃ː/ <tungǭ>
-	>West Flemish: */tˈɔŋɡə/ - /tˈuŋə/ <tonge> [-0.33]
+	>West Flemish: */tˈɔŋə/ - /tˈuŋə/ <tonge> [-0.2]
 tˈuŋɡɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 tˈuŋɡɔ̃ː > tˈuŋɡɔ̃	Long vowels are shortened in unstressed syllables
@@ -1704,11 +1850,12 @@ STAGE 4: MIDDLE DUTCH
 tˈuŋɡɑ > tˈoŋɡɑ	Short /u/ lowered to /o/
 tˈoŋɡɑ > tˈoŋɡə	Unstressed vowels reduce to /ə/
 STAGE 5: WEST FLEMISH
-tˈoŋɡə > tˈɔŋɡə	Short mid vowels laxen and lower
-tˈɔŋɡə		Final form
+tˈoŋɡə > tˈoŋə	/ŋɡ/ simplifies to /ŋ/
+tˈoŋə > tˈɔŋə	Short vowels laxen and lower
+tˈɔŋə		Final form
 
 <Proto-Germanic "token": /tˈɑi̯knɑ̃/ <taikną>
-	>West Flemish: */tˈɛi̯kən/ - /tˈeːkən/ <teken> [-0.38]
+	>West Flemish: */tˈɛːkn̩/ - /tˈeːkən/ <teken> [-0.43]
 tˈɑi̯knɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑi̯knɑ̃ > tˈɑi̯kn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1717,7 +1864,10 @@ tˈɑi̯kn > tˈɑi̯kən	Insert /ə/ to break up illegal consonant clusters at 
 STAGE 3: OLD DUTCH
 tˈɑi̯kən > tˈei̯kən	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 tˈei̯kən > tˈɛi̯kən	/ei̯/ > /ɛi̯/ elsewhere
-tˈɛi̯kən		Final form
+STAGE 4: WEST FLEMISH
+tˈɛi̯kən > tˈɛːkən	/ɛi̯~ɛj/ > /ɛː/
+tˈɛːkən > tˈɛːkn̩	/-ən/ simplifies to /n̩/
+tˈɛːkn̩		Final form
 
 <Proto-Germanic "toe": /tˈɑi̯xʷɔ̃ː/ <taihwǭ>
 	>West Flemish: */tˈeːə/ - /tˈeːn/ <teen> [-0.2]
@@ -1748,7 +1898,7 @@ tˈɑnd > tˈɑnd̥	Final obstruent devoicing
 tˈɑnd̥		Final form
 
 <Proto-Germanic "weather": /wˈeðrɑ̃/ <wedrą>
-	>West Flemish: */ʋˈeːdəɾ/ - /ʋˈeːɾ/ <weer> [-0.29]
+	>West Flemish: */ʋˈeːdɾ̩/ - /ʋˈeːɾ/ <weer> [-0.29]
 wˈeðrɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈeðrɑ̃ > wˈeðr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1756,11 +1906,12 @@ wˈeðr > wˈedr	/ð/ > /d/
 STAGE 2: OLD LOW FRANCONIAN
 wˈedr > wˈedər	Insert /ə/ to break up illegal consonant clusters at end of words
 STAGE 3: MIDDLE DUTCH
-wˈedər > ʋˈedər	/w, v/ merged to /ʋ/
+wˈedər > ʋˈedər	/ʋ/ > /w/
 ʋˈedər > ʋˈeːdər	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
 ʋˈeːdər > ʋˈeːdəɾ	/r/ > /ɾ/
-ʋˈeːdəɾ		Final form
+ʋˈeːdəɾ > ʋˈeːdɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ʋˈeːdɾ̩		Final form
 
 <Proto-Germanic "way": /wˈeɣɑz/ <wegaz>
 	>West Flemish: /ʋˈæɦ̥/ <weg> (6 changes)
@@ -1770,10 +1921,10 @@ wˈeɣɑz > wˈeɣɑ	Loss of /-z/ suffix
 wˈeɣɑ > wˈeɣ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
 wˈeɣ > wˈeɣ̥	Final obstruent devoicing
-wˈeɣ̥ > ʋˈeɣ̥	/w, v/ merged to /ʋ/
+wˈeɣ̥ > ʋˈeɣ̥	/ʋ/ > /w/
 STAGE 3: WEST FLEMISH
 ʋˈeɣ̥ > ʋˈeɦ̥	/ɣ/ > /ɦ/
-ʋˈeɦ̥ > ʋˈæɦ̥	Short mid vowels laxen and lower
+ʋˈeɦ̥ > ʋˈæɦ̥	Short vowels laxen and lower
 ʋˈæɦ̥		Final form
 
 <Proto-Germanic "week": /wˈikɔ̃ː/ <wikǭ>
@@ -1786,7 +1937,7 @@ wˈikɔ̃ > wˈikɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
 STAGE 3: OLD LOW FRANCONIAN
 wˈikɑː > wˈikɑ	Unstressed long vowels shortened
 STAGE 4: MIDDLE DUTCH
-wˈikɑ > ʋˈikɑ	/w, v/ merged to /ʋ/
+wˈikɑ > ʋˈikɑ	/ʋ/ > /w/
 ʋˈikɑ > ʋˈikə	Unstressed vowels reduce to /ə/
 ʋˈikə > ʋˈɪkə	Short /i, y/ lowered to /ɪ, ʏ/
 ʋˈɪkə > ʋˈɪːkə	Short vowels in stressed open syllables become long
@@ -1794,79 +1945,85 @@ wˈikɑ > ʋˈikɑ	/w, v/ merged to /ʋ/
 ʋˈeːkə		Final form
 
 <Proto-Germanic "wind": /wˈindɑz/ <windaz>
-	>West Flemish: /ʋˈɪnd̥/ <wind> (5 changes)
+	>West Flemish: /ʋˈɛnd̥/ <wind> (6 changes)
 wˈindɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈindɑz > wˈindɑ	Loss of /-z/ suffix
 wˈindɑ > wˈind	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
 wˈind > wˈind̥	Final obstruent devoicing
-wˈind̥ > ʋˈind̥	/w, v/ merged to /ʋ/
+wˈind̥ > ʋˈind̥	/ʋ/ > /w/
 ʋˈind̥ > ʋˈɪnd̥	Short /i, y/ lowered to /ɪ, ʏ/
-ʋˈɪnd̥		Final form
+STAGE 3: WEST FLEMISH
+ʋˈɪnd̥ > ʋˈɛnd̥	Short vowels laxen and lower
+ʋˈɛnd̥		Final form
 
 <Proto-Germanic "winter": /wˈintruz/ <wintruz>
-	>West Flemish: */ʋˈɪntɾə/ - /ʋˈɪntəɾ/ <winter> [-0.29]
+	>West Flemish: */ʋˈɛntɾə/ - /ʋˈɛntɾ̩/ <winter> [-0.14]
 wˈintruz		Etymon
 STAGE 1: WEST GERMANIC
 wˈintruz > wˈintru	Loss of /-z/ suffix
 STAGE 2: MIDDLE DUTCH
 wˈintru > wˈintro	Short /u/ lowered to /o/
-wˈintro > ʋˈintro	/w, v/ merged to /ʋ/
+wˈintro > ʋˈintro	/ʋ/ > /w/
 ʋˈintro > ʋˈintrə	Unstressed vowels reduce to /ə/
 ʋˈintrə > ʋˈɪntrə	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 3: WEST FLEMISH
 ʋˈɪntrə > ʋˈɪntɾə	/r/ > /ɾ/
-ʋˈɪntɾə		Final form
+ʋˈɪntɾə > ʋˈɛntɾə	Short vowels laxen and lower
+ʋˈɛntɾə		Final form
 
 <Proto-Germanic "wine": /wˈiːnɑ̃/ <wīną>
-	>West Flemish: */ʋˈɛi̯n/ - /ʋˈin/ <wyn> [-0.33]
+	>West Flemish: /ʋˈin/ <wyn> (3 changes)
 wˈiːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈiːnɑ̃ > wˈiːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-wˈiːn > wˈɛi̯n	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-wˈɛi̯n > ʋˈɛi̯n	/w, v/ merged to /ʋ/
-ʋˈɛi̯n		Final form
+wˈiːn > ʋˈiːn	/ʋ/ > /w/
+STAGE 3: WEST FLEMISH
+ʋˈiːn > ʋˈin	/iː/ > /i/
+ʋˈin		Final form
 
 <Proto-Germanic "we": /wˈiːz/ <wīz>
-	>West Flemish: */ʋˈiːɾ/ - /ʋˈidəɾ/ <wyder> [-0.33]
+	>West Flemish: */ʋˈyːɾ/ - /ʋˈidɾ̩/ <wyder> [-0.5]
 wˈiːz		Etymon
 STAGE 1: WEST GERMANIC
 wˈiːz > wˈiːr	/z/ > /r/
 STAGE 2: MIDDLE DUTCH
-wˈiːr > ʋˈiːr	/w, v/ merged to /ʋ/
+wˈiːr > ʋˈiːr	/ʋ/ > /w/
 STAGE 3: WEST FLEMISH
 ʋˈiːr > ʋˈiːɾ	/r/ > /ɾ/
-ʋˈiːɾ		Final form
+ʋˈiːɾ > ʋˈyːɾ	/iː/ > /yː/ adjacent to labials
+ʋˈyːɾ		Final form
 
 <Proto-Germanic "wife": /wˈiːβɑ̃/ <wībą>
-	>West Flemish: */ʋˈɛi̯v̥/ - /ʋˈyːv̥/ <wuuf> [-0.43]
+	>West Flemish: /ʋˈyːv̥/ <wuuf> (5 changes)
 wˈiːβɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 wˈiːβɑ̃ > wˈiːβ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 wˈiːβ > wˈiːv	/β/ > /v/
 STAGE 3: MIDDLE DUTCH
-wˈiːv > wˈɛi̯v	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-wˈɛi̯v > wˈɛi̯v̥	Final obstruent devoicing
-wˈɛi̯v̥ > ʋˈɛi̯v̥	/w, v/ merged to /ʋ/
-ʋˈɛi̯v̥		Final form
+wˈiːv > wˈiːv̥	Final obstruent devoicing
+wˈiːv̥ > ʋˈiːv̥	/ʋ/ > /w/
+STAGE 4: WEST FLEMISH
+ʋˈiːv̥ > ʋˈyːv̥	/iː/ > /yː/ adjacent to labials
+ʋˈyːv̥		Final form
 
 <Proto-Germanic "wool": /wˈullɔː/ <wullō>
-	>West Flemish: */ʋˈɔwɫə/ - /ʋˈœlə/ <wulle> [-0.5]
+	>West Flemish: */ʋˈɔɫə/ - /ʋˈœɫə/ <wulle> [-0.2]
 wˈullɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈullɔː > wˈollɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 wˈollɔː > wˈollɔ	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE DUTCH
-wˈollɔ > ʋˈollɔ	/w, v/ merged to /ʋ/
+wˈollɔ > ʋˈollɔ	/ʋ/ > /w/
 ʋˈollɔ > ʋˈollə	Unstressed vowels reduce to /ə/
 ʋˈollə > ʋˈoɫɫə	/l/ darkens to /ɫ/ everywhere
 STAGE 3: WEST FLEMISH
-ʋˈoɫɫə > ʋˈowɫə	/ɫ/ > /w/ in coda before another consonant
-ʋˈowɫə > ʋˈɔwɫə	Short mid vowels laxen and lower
-ʋˈɔwɫə		Final form
+ʋˈoɫɫə > ʋˈoɫə	Loss of gemination
+ʋˈoɫə > ʋˈɔɫə	Short vowels laxen and lower
+ʋˈɔɫə		Final form
 
 <Proto-Germanic "word": /wˈurðɑ̃/ <wurdą>
 	>West Flemish: /ʋˈoːɾd̥/ <woord> (7 changes)
@@ -1878,7 +2035,7 @@ wˈorðɑ̃ > wˈorð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 wˈorð > wˈord	/ð/ > /d/
 STAGE 3: MIDDLE DUTCH
 wˈord > wˈord̥	Final obstruent devoicing
-wˈord̥ > ʋˈord̥	/w, v/ merged to /ʋ/
+wˈord̥ > ʋˈord̥	/ʋ/ > /w/
 ʋˈord̥ > ʋˈoːrd̥	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: WEST FLEMISH
 ʋˈoːrd̥ > ʋˈoːɾd̥	/r/ > /ɾ/
@@ -1891,27 +2048,28 @@ STAGE 1: WEST GERMANIC
 wˈɑrmɑz > wˈɑrmɑ	Loss of word final /-z/ suffix
 wˈɑrmɑ > wˈɑrm	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-wˈɑrm > ʋˈɑrm	/w, v/ merged to /ʋ/
+wˈɑrm > ʋˈɑrm	/ʋ/ > /w/
 STAGE 3: WEST FLEMISH
 ʋˈɑrm > ʋˈɑɾm	/r/ > /ɾ/
 ʋˈɑɾm		Final form
 
 <Proto-Germanic "water": /wˈɑtɔːr/ <watōr>
-	>West Flemish: */ʋˈɒːtəɾ/ - /ʋˈɒːtɾ̩/ <woater> [-0.29]
+	>West Flemish: /ʋˈɒːtɾ̩/ <woater> (7 changes)
 wˈɑtɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE DUTCH
-wˈɑtɔr > ʋˈɑtɔr	/w, v/ merged to /ʋ/
+wˈɑtɔr > ʋˈɑtɔr	/ʋ/ > /w/
 ʋˈɑtɔr > ʋˈɑtər	Unstressed vowels reduce to /ə/
 ʋˈɑtər > ʋˈɑːtər	Short vowels in stressed open syllables become long
 STAGE 3: WEST FLEMISH
 ʋˈɑːtər > ʋˈɑːtəɾ	/r/ > /ɾ/
 ʋˈɑːtəɾ > ʋˈɒːtəɾ	/ɑː/ > /ɒː/
-ʋˈɒːtəɾ		Final form
+ʋˈɒːtəɾ > ʋˈɒːtɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ʋˈɒːtɾ̩		Final form
 
 <Proto-Germanic "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>West Flemish: */ɫˈɛhhən/ - /lˈɑhn̩/ <lachn> [-0.71]
+	>West Flemish: */ɫˈæhn̩/ - /ɫˈɑhn̩/ <lachn> [-0.17]
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1919,15 +2077,17 @@ xlˈɑxjɑn > hlˈɑhjɑn	/x/ > /h/ except before obstruents or word-finally
 hlˈɑhjɑn > hlˈɑhhjɑn	West Germanic gemination before /j/
 STAGE 2: OLD DUTCH
 hlˈɑhhjɑn > hlˈɛhhjɑn	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable
-hlˈɛhhjɑn > hlˈɛhhjen	/-jɑn/ suffix becomes /-jen/
-hlˈɛhhjen > hlˈɛhhen	/j/ is lost following two consonants
+hlˈɛhhjɑn > hlˈɛhhen	/-jɑn/ verbal suffix simplifies to /-en/
 STAGE 3: MIDDLE DUTCH
 hlˈɛhhen > ɦlˈɛhhen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦlˈɛhhen > ɦlˈɛhhən	Unstressed vowels reduce to /ə/
 ɦlˈɛhhən > ɦɫˈɛhhən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
-ɦɫˈɛhhən > ɫˈɛhhən	/ɦ/ > //
-ɫˈɛhhən		Final form
+ɦɫˈɛhhən > ɦɫˈɛhən	Loss of gemination
+ɦɫˈɛhən > ɫˈɛhən	Loss of /ɦ/
+ɫˈɛhən > ɫˈæhən	Short vowels laxen and lower
+ɫˈæhən > ɫˈæhn̩	/-ən/ simplifies to /n̩/
+ɫˈæhn̩		Final form
 
 <Proto-Germanic "nut": /xnˈuts/ <hnuts>
 	>West Flemish: */nˈɔt/ - /nˈøːt/ <neut> [-0.4]
@@ -1939,88 +2099,92 @@ STAGE 2: MIDDLE DUTCH
 hnˈut > hnˈot	Short /u/ lowered to /o/
 hnˈot > ɦnˈot	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 3: WEST FLEMISH
-ɦnˈot > nˈot	/ɦ/ > //
-nˈot > nˈɔt	Short mid vowels laxen and lower
+ɦnˈot > nˈot	Loss of /ɦ/
+nˈot > nˈɔt	Short vowels laxen and lower
 nˈɔt		Final form
 
 <Proto-Germanic "ring": /xrˈiŋɡɑz/ <hringaz>
-	>West Flemish: */ɾˈɪŋɡ̊/ - /ɾˈɪŋk/ <ring> [-0.33]
+	>West Flemish: /ɾˈɛŋɡ̊/ <ring> (8 changes)
 xrˈiŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 xrˈiŋɡɑz > xrˈiŋɡɑ	Loss of /-z/ suffix
 xrˈiŋɡɑ > xrˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xrˈiŋɡ > hrˈiŋɡ	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE DUTCH
-hrˈiŋɡ > hrˈiŋɡ̊	Final obstruent devoicing
-hrˈiŋɡ̊ > ɦrˈiŋɡ̊	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦrˈiŋɡ̊ > ɦrˈɪŋɡ̊	Short /i, y/ lowered to /ɪ, ʏ/
-STAGE 3: WEST FLEMISH
-ɦrˈɪŋɡ̊ > rˈɪŋɡ̊	/ɦ/ > //
+STAGE 2: OLD LOW FRANCONIAN
+hrˈiŋɡ > rˈiŋɡ	/hw, hr/ > /w, r/
+STAGE 3: MIDDLE DUTCH
+rˈiŋɡ > rˈiŋɡ̊	Final obstruent devoicing
+rˈiŋɡ̊ > rˈɪŋɡ̊	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 4: WEST FLEMISH
 rˈɪŋɡ̊ > ɾˈɪŋɡ̊	/r/ > /ɾ/
-ɾˈɪŋɡ̊		Final form
+ɾˈɪŋɡ̊ > ɾˈɛŋɡ̊	Short vowels laxen and lower
+ɾˈɛŋɡ̊		Final form
 
 <Proto-Germanic "horse": /xrˈussɑ̃/ <hrussą>
-	>West Flemish: */ɾˈɔss/ - /ˈɔɾs/ <ors> [-0.4]
+	>West Flemish: */ɾˈɔs/ - /ˈɔɾs/ <ors> [-0.5]
 xrˈussɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xrˈussɑ̃ > xrˈossɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
 xrˈossɑ̃ > xrˈoss	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xrˈoss > hrˈoss	/x/ > /h/ except before obstruents or word-finally
-STAGE 3: MIDDLE DUTCH
-hrˈoss > ɦrˈoss	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+STAGE 3: OLD LOW FRANCONIAN
+hrˈoss > rˈoss	/hw, hr/ > /w, r/
 STAGE 4: WEST FLEMISH
-ɦrˈoss > rˈoss	/ɦ/ > //
-rˈoss > ɾˈoss	/r/ > /ɾ/
-ɾˈoss > ɾˈɔss	Short mid vowels laxen and lower
-ɾˈɔss		Final form
+rˈoss > rˈos	Loss of gemination
+rˈos > ɾˈos	/r/ > /ɾ/
+ɾˈos > ɾˈɔs	Short vowels laxen and lower
+ɾˈɔs		Final form
 
 <Proto-Germanic "ridge": /xrˈuɣjɑz/ <hrugjaz>
-	>West Flemish: */ɾˈɔɦɦ̥/ - /ɾˈɪk/ <rik> [-0.67]
+	>West Flemish: */ɾˈœɦ̥/ - /ɾˈɛk/ <rik> [-0.6]
 xrˈuɣjɑz		Etymon
 STAGE 1: WEST GERMANIC
 xrˈuɣjɑz > xrˈuɣjɑ	Loss of /-z/ suffix
 xrˈuɣjɑ > xrˈuɣj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xrˈuɣj > hrˈuɣj	/x/ > /h/ except before obstruents or word-finally
 hrˈuɣj > hrˈuɣɣj	West Germanic gemination before /j/
-STAGE 2: OLD DUTCH
-hrˈuɣɣj > hrˈuɣɣ	/j/ is lost following two consonants
-STAGE 3: MIDDLE DUTCH
-hrˈuɣɣ > hrˈoɣɣ	Short /u/ lowered to /o/
-hrˈoɣɣ > hrˈoɣɣ̥	Final obstruent devoicing
-hrˈoɣɣ̥ > ɦrˈoɣɣ̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-STAGE 4: WEST FLEMISH
-ɦrˈoɣɣ̥ > rˈoɣɣ̥	/ɦ/ > //
-rˈoɣɣ̥ > rˈoɦɦ̥	/ɣ/ > /ɦ/
-rˈoɦɦ̥ > ɾˈoɦɦ̥	/r/ > /ɾ/
-ɾˈoɦɦ̥ > ɾˈɔɦɦ̥	Short mid vowels laxen and lower
-ɾˈɔɦɦ̥		Final form
+STAGE 2: OLD LOW FRANCONIAN
+hrˈuɣɣj > rˈuɣɣj	/hw, hr/ > /w, r/
+STAGE 3: OLD DUTCH
+rˈuɣɣj > rˈuɣɣ	/j/ is lost following two consonants
+STAGE 4: MIDDLE DUTCH
+rˈuɣɣ > rˈuɣɣ̥	Final obstruent devoicing
+STAGE 5: WEST FLEMISH
+rˈuɣɣ̥ > rˈuɣ̥	Loss of gemination
+rˈuɣ̥ > rˈuɦ̥	/ɣ/ > /ɦ/
+rˈuɦ̥ > ɾˈuɦ̥	/r/ > /ɾ/
+ɾˈuɦ̥ > ɾˈœɦ̥	Short vowels laxen and lower
+ɾˈœɦ̥		Final form
 
 <Proto-Germanic "white": /xʷˈittɑz/ <*hwittaz>
-	>West Flemish: */ʋˈɪtt/ - /ʋˈɛt/ <wit> [-0.4]
+	>West Flemish: /ʋˈɛt/ <wit> (8 changes)
 xʷˈittɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈittɑz > xʷˈittɑ	Loss of word final /-z/ suffix
 xʷˈittɑ > xʷˈitt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xʷˈitt > hwˈitt	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD LOW FRANCONIAN
-hwˈitt > wˈitt	/hw/ > /w/
+hwˈitt > wˈitt	/hw, hr/ > /w, r/
 STAGE 3: MIDDLE DUTCH
-wˈitt > ʋˈitt	/w, v/ merged to /ʋ/
+wˈitt > ʋˈitt	/ʋ/ > /w/
 ʋˈitt > ʋˈɪtt	Short /i, y/ lowered to /ɪ, ʏ/
-ʋˈɪtt		Final form
+STAGE 4: WEST FLEMISH
+ʋˈɪtt > ʋˈɪt	Loss of gemination
+ʋˈɪt > ʋˈɛt	Short vowels laxen and lower
+ʋˈɛt		Final form
 
 <Proto-Germanic "whale": /xʷˈɑlɑz/ <hwalaz>
-	>West Flemish: */ʋˈɑɫ/ - /ʋˈɑl/ <wal> [-0.25]
+	>West Flemish: /ʋˈɑɫ/ <wal> (6 changes)
 xʷˈɑlɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈɑlɑz > xʷˈɑlɑ	Loss of /-z/ suffix
 xʷˈɑlɑ > xʷˈɑl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xʷˈɑl > hwˈɑl	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD LOW FRANCONIAN
-hwˈɑl > wˈɑl	/hw/ > /w/
+hwˈɑl > wˈɑl	/hw, hr/ > /w, r/
 STAGE 3: MIDDLE DUTCH
-wˈɑl > ʋˈɑl	/w, v/ merged to /ʋ/
+wˈɑl > ʋˈɑl	/ʋ/ > /w/
 ʋˈɑl > ʋˈɑɫ	/l/ darkens to /ɫ/ everywhere
 ʋˈɑɫ		Final form
 
@@ -2030,13 +2194,13 @@ xʷˈɑt		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD LOW FRANCONIAN
-hwˈɑt > wˈɑt	/hw/ > /w/
+hwˈɑt > wˈɑt	/hw, hr/ > /w, r/
 STAGE 3: MIDDLE DUTCH
-wˈɑt > ʋˈɑt	/w, v/ merged to /ʋ/
+wˈɑt > ʋˈɑt	/ʋ/ > /w/
 ʋˈɑt		Final form
 
 <Proto-Germanic "help": /xˈelpɑnɑ̃/ <helpaną>
-	>West Flemish: */ˈæwpən/ - /ˈæwpn̩/ <elpn> [-0.33]
+	>West Flemish: /ˈæwpn̩/ <elpn> (9 changes)
 xˈelpɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈelpɑnɑ̃ > xˈelpɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2046,10 +2210,11 @@ hˈelpɑn > ɦˈelpɑn	Voiceless fricatives become voiced syllable-initially: /f
 ɦˈelpɑn > ɦˈelpən	Unstressed vowels reduce to /ə/
 ɦˈelpən > ɦˈeɫpən	/l/ darkens to /ɫ/ everywhere
 STAGE 3: WEST FLEMISH
-ɦˈeɫpən > ˈeɫpən	/ɦ/ > //
+ɦˈeɫpən > ˈeɫpən	Loss of /ɦ/
 ˈeɫpən > ˈewpən	/ɫ/ > /w/ in coda before another consonant
-ˈewpən > ˈæwpən	Short mid vowels laxen and lower
-ˈæwpən		Final form
+ˈewpən > ˈæwpən	Short vowels laxen and lower
+ˈæwpən > ˈæwpn̩	/-ən/ simplifies to /n̩/
+ˈæwpn̩		Final form
 
 <Proto-Germanic "heart": /xˈertɔːː/ <hertô>
 	>West Flemish: */ˈeːɾtə/ - /ˈæɾtə/ <erte> [-0.33]
@@ -2065,7 +2230,7 @@ hˈertɔ > ɦˈertɔ	Voiceless fricatives become voiced syllable-initially: /f, 
 ɦˈertɔ > ɦˈertə	Unstressed vowels reduce to /ə/
 ɦˈertə > ɦˈeːrtə	Lengthening of vowels before /r/ + dental consonant
 STAGE 5: WEST FLEMISH
-ɦˈeːrtə > ˈeːrtə	/ɦ/ > //
+ɦˈeːrtə > ˈeːrtə	Loss of /ɦ/
 ˈeːrtə > ˈeːɾtə	/r/ > /ɾ/
 ˈeːɾtə		Final form
 
@@ -2081,8 +2246,8 @@ hˈund > hˈond	Short /u/ lowered to /o/
 hˈond > hˈond̥	Final obstruent devoicing
 hˈond̥ > ɦˈond̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 3: WEST FLEMISH
-ɦˈond̥ > ˈond̥	/ɦ/ > //
-ˈond̥ > ˈɔnd̥	Short mid vowels laxen and lower
+ɦˈond̥ > ˈond̥	Loss of /ɦ/
+ˈond̥ > ˈɔnd̥	Short vowels laxen and lower
 ˈɔnd̥		Final form
 
 <Proto-Germanic "horn": /xˈurnɑ̃/ <hurną>
@@ -2097,12 +2262,12 @@ STAGE 3: MIDDLE DUTCH
 hˈorn > ɦˈorn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈorn > ɦˈoːrn	Lengthening of vowels before /r/ + dental consonant
 STAGE 4: WEST FLEMISH
-ɦˈoːrn > ˈoːrn	/ɦ/ > //
+ɦˈoːrn > ˈoːrn	Loss of /ɦ/
 ˈoːrn > ˈoːɾn	/r/ > /ɾ/
 ˈoːɾn		Final form
 
 <Proto-Germanic "hunger": /xˈuŋɡruz/ <hungruz>
-	>West Flemish: */ˈɔŋɡɾə/ - /ˈuŋɾ̩/ <ounger> [-0.5]
+	>West Flemish: */ˈɔŋɾə/ - /ˈuŋɾ̩/ <ounger> [-0.4]
 xˈuŋɡruz		Etymon
 STAGE 1: WEST GERMANIC
 xˈuŋɡruz > xˈuŋɡru	Loss of /-z/ suffix
@@ -2112,13 +2277,14 @@ hˈuŋɡru > hˈoŋɡro	Short /u/ lowered to /o/
 hˈoŋɡro > ɦˈoŋɡro	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈoŋɡro > ɦˈoŋɡrə	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
-ɦˈoŋɡrə > ˈoŋɡrə	/ɦ/ > //
-ˈoŋɡrə > ˈoŋɡɾə	/r/ > /ɾ/
-ˈoŋɡɾə > ˈɔŋɡɾə	Short mid vowels laxen and lower
-ˈɔŋɡɾə		Final form
+ɦˈoŋɡrə > ɦˈoŋrə	/ŋɡ/ simplifies to /ŋ/
+ɦˈoŋrə > ˈoŋrə	Loss of /ɦ/
+ˈoŋrə > ˈoŋɾə	/r/ > /ɾ/
+ˈoŋɾə > ˈɔŋɾə	Short vowels laxen and lower
+ˈɔŋɾə		Final form
 
 <Proto-Germanic "house": /xˈuːsɑ̃/ <hūsą>
-	>West Flemish: */ˈœy̯z̥/ - /ˈyːz̥/ <uus> [-0.33]
+	>West Flemish: /ˈyːz̥/ <uus> (7 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2128,14 +2294,13 @@ hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: OLD DUTCH
 hˈuːz̥ > hˈyːz̥	/uː/ > /yː/
 STAGE 3: MIDDLE DUTCH
-hˈyːz̥ > hˈœy̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-hˈœy̯z̥ > ɦˈœy̯z̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+hˈyːz̥ > ɦˈyːz̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: WEST FLEMISH
-ɦˈœy̯z̥ > ˈœy̯z̥	/ɦ/ > //
-ˈœy̯z̥		Final form
+ɦˈyːz̥ > ˈyːz̥	Loss of /ɦ/
+ˈyːz̥		Final form
 
 <Proto-Germanic "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>West Flemish: */ˈɛi̯ɫəɦ̥/ - /ˈɛləç/ <eillig> [-0.62]
+	>West Flemish: */ˈɛːɫəɦ̥/ - /ˈɛɫəç/ <eillig> [-0.43]
 xˈɑi̯lɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑi̯lɑɣɑz > xˈɑi̯lɑɣɑ	Loss of word final /-z/ suffix
@@ -2150,9 +2315,10 @@ hˈɛi̯lɑɣ̥ > ɦˈɛi̯lɑɣ̥	Voiceless fricatives become voiced syllable-i
 ɦˈɛi̯lɑɣ̥ > ɦˈɛi̯ləɣ̥	Unstressed vowels reduce to /ə/
 ɦˈɛi̯ləɣ̥ > ɦˈɛi̯ɫəɣ̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
-ɦˈɛi̯ɫəɣ̥ > ˈɛi̯ɫəɣ̥	/ɦ/ > //
+ɦˈɛi̯ɫəɣ̥ > ˈɛi̯ɫəɣ̥	Loss of /ɦ/
 ˈɛi̯ɫəɣ̥ > ˈɛi̯ɫəɦ̥	/ɣ/ > /ɦ/
-ˈɛi̯ɫəɦ̥		Final form
+ˈɛi̯ɫəɦ̥ > ˈɛːɫəɦ̥	/ɛi̯~ɛj/ > /ɛː/
+ˈɛːɫəɦ̥		Final form
 
 <Proto-Germanic "home": /xˈɑi̯mɑz/ <haimaz>
 	>West Flemish: /ˈeːm/ <heem> (7 changes)
@@ -2167,11 +2333,11 @@ hˈei̯m > hˈeːm	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 STAGE 3: MIDDLE DUTCH
 hˈeːm > ɦˈeːm	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: WEST FLEMISH
-ɦˈeːm > ˈeːm	/ɦ/ > //
+ɦˈeːm > ˈeːm	Loss of /ɦ/
 ˈeːm		Final form
 
 <Proto-Germanic "half": /xˈɑlβɑz/ <halbaz>
-	>West Flemish: */ˈɔwv̥/ - /ˈɑwv̥/ <half> [-0.2]
+	>West Flemish: /ˈɔwv̥/ <olf> (10 changes)
 xˈɑlβɑz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑlβɑz > xˈɑlβɑ	Loss of /-z/ suffix
@@ -2184,7 +2350,7 @@ hˈɑlv > hˈɑlv̥	Final obstruent devoicing
 hˈɑlv̥ > ɦˈɑlv̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈɑlv̥ > ɦˈɑɫv̥	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
-ɦˈɑɫv̥ > ˈɑɫv̥	/ɦ/ > //
+ɦˈɑɫv̥ > ˈɑɫv̥	Loss of /ɦ/
 ˈɑɫv̥ > ˈɑwv̥	/ɫ/ > /w/ in coda before another consonant
 ˈɑwv̥ > ˈɔwv̥	/ɑ/ > /ɔ/ before /w/
 ˈɔwv̥		Final form
@@ -2200,7 +2366,7 @@ hˈɑndu > hˈɑndo	Short /u/ lowered to /o/
 hˈɑndo > ɦˈɑndo	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈɑndo > ɦˈɑndə	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
-ɦˈɑndə > ˈɑndə	/ɦ/ > //
+ɦˈɑndə > ˈɑndə	Loss of /ɦ/
 ˈɑndə		Final form
 
 <Proto-Germanic "hare": /xˈɑsɔːː/ <hasô>
@@ -2218,12 +2384,12 @@ hˈɑzɔ > ɦˈɑzɔ	Voiceless fricatives become voiced syllable-initially: /f, 
 ɦˈɑzɔ > ɦˈɑzə	Unstressed vowels reduce to /ə/
 ɦˈɑzə > ɦˈɑːzə	Short vowels in stressed open syllables become long
 STAGE 5: WEST FLEMISH
-ɦˈɑːzə > ˈɑːzə	/ɦ/ > //
+ɦˈɑːzə > ˈɑːzə	Loss of /ɦ/
 ˈɑːzə > ˈɒːzə	/ɑː/ > /ɒː/
 ˈɒːzə		Final form
 
 <Proto-Germanic "hate": /xˈɑtɑːnɑ̃/ <hatāną>
-	>West Flemish: */ˈɒːtən/ - /ˈɒːtn̩/ <haatn> [-0.33]
+	>West Flemish: /ˈɒːtn̩/ <haatn> (9 changes)
 xˈɑtɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑtɑːnɑ̃ > xˈɑtɑnɑ̃	Long vowels are shortened in unstressed syllables
@@ -2235,9 +2401,10 @@ hˈɑtɑn > ɦˈɑtɑn	Voiceless fricatives become voiced syllable-initially: /f
 ɦˈɑtɑn > ɦˈɑtən	Unstressed vowels reduce to /ə/
 ɦˈɑtən > ɦˈɑːtən	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
-ɦˈɑːtən > ˈɑːtən	/ɦ/ > //
+ɦˈɑːtən > ˈɑːtən	Loss of /ɦ/
 ˈɑːtən > ˈɒːtən	/ɑː/ > /ɒː/
-ˈɒːtən		Final form
+ˈɒːtən > ˈɒːtn̩	/-ən/ simplifies to /n̩/
+ˈɒːtn̩		Final form
 
 <Proto-Germanic "high": /xˈɑu̯xɑz/ <hauhaz>
 	>West Flemish: */ˈoːh/ - /ˈoːɦ̥/ <oog> [-0.4]
@@ -2252,12 +2419,12 @@ hˈou̯x > hˈoːx	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 STAGE 3: MIDDLE DUTCH
 hˈoːx > ɦˈoːx	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: WEST FLEMISH
-ɦˈoːx > ˈoːx	/ɦ/ > //
+ɦˈoːx > ˈoːx	Loss of /ɦ/
 ˈoːx > ˈoːh	/x/ > /h/
 ˈoːh		Final form
 
 <Proto-Germanic "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
-	>West Flemish: */ˈoːɾjən/ - /ˈoːɾn̩/ <ôor'n> [-0.43]
+	>West Flemish: /ˈoːɾn̩/ <ôor'n> (12 changes)
 xˈɑu̯zijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑu̯zijɑnɑ̃ > xˈɑu̯zijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2265,16 +2432,17 @@ xˈɑu̯zijɑn > hˈɑu̯zijɑn	/x/ > /h/ except before obstruents or word-final
 hˈɑu̯zijɑn > hˈɑu̯rijɑn	/z/ > /r/
 hˈɑu̯rijɑn > hˈɑu̯rjɑn	/ij/ > /iː~j/
 STAGE 2: OLD DUTCH
-hˈɑu̯rjɑn > hˈɑu̯rjen	/-jɑn/ suffix becomes /-jen/
-hˈɑu̯rjen > hˈou̯rjen	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
-hˈou̯rjen > hˈoːrjen	Monophthongization: /ei̯, ou̯/ > /eː, oː/
+hˈɑu̯rjɑn > hˈɑu̯ren	/-jɑn/ verbal suffix simplifies to /-en/
+hˈɑu̯ren > hˈou̯ren	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
+hˈou̯ren > hˈoːren	Monophthongization: /ei̯, ou̯/ > /eː, oː/
 STAGE 3: MIDDLE DUTCH
-hˈoːrjen > ɦˈoːrjen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-ɦˈoːrjen > ɦˈoːrjən	Unstressed vowels reduce to /ə/
+hˈoːren > ɦˈoːren	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+ɦˈoːren > ɦˈoːrən	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-ɦˈoːrjən > ˈoːrjən	/ɦ/ > //
-ˈoːrjən > ˈoːɾjən	/r/ > /ɾ/
-ˈoːɾjən		Final form
+ɦˈoːrən > ˈoːrən	Loss of /ɦ/
+ˈoːrən > ˈoːɾən	/r/ > /ɾ/
+ˈoːɾən > ˈoːɾn̩	/-ən/ simplifies to /n̩/
+ˈoːɾn̩		Final form
 
 <Proto-Germanic "head": /xˈɑu̯βuðɑ̃/ <haubudą>
 	>West Flemish: */ˈoːvəd̥/ - /ˈoːv̥d̥/ <oofd> [-0.14]
@@ -2293,7 +2461,7 @@ hˈoːvod > hˈoːvod̥	Final obstruent devoicing
 hˈoːvod̥ > ɦˈoːvod̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ɦˈoːvod̥ > ɦˈoːvəd̥	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-ɦˈoːvəd̥ > ˈoːvəd̥	/ɦ/ > //
+ɦˈoːvəd̥ > ˈoːvəd̥	Loss of /ɦ/
 ˈoːvəd̥		Final form
 
 <Proto-Germanic "hair": /xˈɛːrɑ̃/ <hērą>
@@ -2307,7 +2475,7 @@ xˈɑːr > hˈɑːr	/x/ > /h/ except before obstruents or word-finally
 STAGE 3: MIDDLE DUTCH
 hˈɑːr > ɦˈɑːr	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: WEST FLEMISH
-ɦˈɑːr > ˈɑːr	/ɦ/ > //
+ɦˈɑːr > ˈɑːr	Loss of /ɦ/
 ˈɑːr > ˈɑːɾ	/r/ > /ɾ/
 ˈɑːɾ > ˈɒːɾ	/ɑː/ > /ɒː/
 ˈɒːɾ		Final form
@@ -2355,34 +2523,34 @@ STAGE 4: WEST FLEMISH
 ɦɾˈuə̯nə		Final form
 
 <Proto-Germanic "yellow": /ɣˈelwɑz/ <gelwaz>
-	>West Flemish: */ɦˈæwʋ/ - /ɦˈeːl/ <geel> [-0.6]
+	>West Flemish: */ɦˈæwʋ/ - /ɦˈeːɫ/ <geel> [-0.6]
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelwɑ	Loss of word final /-z/ suffix
 ɣˈelwɑ > ɣˈelw	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
-ɣˈelw > ɣˈelʋ	/w, v/ merged to /ʋ/
+ɣˈelw > ɣˈelʋ	/ʋ/ > /w/
 ɣˈelʋ > ɣˈeɫʋ	/l/ darkens to /ɫ/ everywhere
 STAGE 3: WEST FLEMISH
 ɣˈeɫʋ > ɦˈeɫʋ	/ɣ/ > /ɦ/
 ɦˈeɫʋ > ɦˈewʋ	/ɫ/ > /w/ in coda before another consonant
-ɦˈewʋ > ɦˈæwʋ	Short mid vowels laxen and lower
+ɦˈewʋ > ɦˈæwʋ	Short vowels laxen and lower
 ɦˈæwʋ		Final form
 
 <Proto-Germanic "give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>West Flemish: */ɦˈeːʋən/ - /ɦˈeːvn̩/ <geevn> [-0.43]
+	>West Flemish: /ɦˈeːvn̩/ <geevn> (6 changes)
 ɣˈeβɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD DUTCH
 ɣˈeβɑn > ɣˈevɑn	/β/ > /v/
 STAGE 3: MIDDLE DUTCH
-ɣˈevɑn > ɣˈeʋɑn	/w, v/ merged to /ʋ/
-ɣˈeʋɑn > ɣˈeʋən	Unstressed vowels reduce to /ə/
-ɣˈeʋən > ɣˈeːʋən	Short vowels in stressed open syllables become long
+ɣˈevɑn > ɣˈevən	Unstressed vowels reduce to /ə/
+ɣˈevən > ɣˈeːvən	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
-ɣˈeːʋən > ɦˈeːʋən	/ɣ/ > /ɦ/
-ɦˈeːʋən		Final form
+ɣˈeːvən > ɦˈeːvən	/ɣ/ > /ɦ/
+ɦˈeːvən > ɦˈeːvn̩	/-ən/ simplifies to /n̩/
+ɦˈeːvn̩		Final form
 
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
 	>West Flemish: /ɦˈud̥/ <goud> (9 changes)
@@ -2414,7 +2582,7 @@ STAGE 3: MIDDLE DUTCH
 ɣˈod > ɣˈod̥	Final obstruent devoicing
 STAGE 4: WEST FLEMISH
 ɣˈod̥ > ɦˈod̥	/ɣ/ > /ɦ/
-ɦˈod̥ > ɦˈɔd̥	Short mid vowels laxen and lower
+ɦˈod̥ > ɦˈɔd̥	Short vowels laxen and lower
 ɦˈɔd̥		Final form
 
 <Proto-Germanic "ghost": /ɣˈɑi̯stɑz/ <gaistaz>
@@ -2431,7 +2599,7 @@ STAGE 3: WEST FLEMISH
 ɦˈeːst		Final form
 
 <Proto-Germanic "goat": /ɣˈɑi̯ts/ <gaits>
-	>West Flemish: */ɦˈeːt/ - /ɦjˈɪtə/ <gjitte> [-0.67]
+	>West Flemish: */ɦˈeːt/ - /ɦjˈɛtə/ <gjitte> [-0.67]
 ɣˈɑi̯ts		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑi̯ts > ɣˈɑi̯t	Loss of /-iz/~/-s/ suffix from singular nouns
@@ -2488,7 +2656,7 @@ STAGE 4: WEST FLEMISH
 ɦˈuə̯d̥		Final form
 
 <Proto-Germanic "fly": /ɸlˈeu̯ɣɑnɑ̃/ <fleuganą>
-	>West Flemish: */vɫˈiə̯ɦən/ - /vlˈiə̯ɦn̩/ <vliegn> [-0.33]
+	>West Flemish: /vɫˈiə̯ɦn̩/ <vliegn> (9 changes)
 ɸlˈeu̯ɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈeu̯ɣɑnɑ̃ > ɸlˈeu̯ɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2502,10 +2670,11 @@ vlˈio̯ɣən > vlˈiə̯ɣən	/io̯/ > /iə̯/
 vlˈiə̯ɣən > vɫˈiə̯ɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
 vɫˈiə̯ɣən > vɫˈiə̯ɦən	/ɣ/ > /ɦ/
-vɫˈiə̯ɦən		Final form
+vɫˈiə̯ɦən > vɫˈiə̯ɦn̩	/-ən/ simplifies to /n̩/
+vɫˈiə̯ɦn̩		Final form
 
 <Proto-Germanic "housefly": /ɸlˈeu̯ɣɔ̃ː/ <fleugǭ>
-	>West Flemish: */vɫˈiə̯ɦə/ - /vlˈiə̯ɦə/ <vliege> [-0.12]
+	>West Flemish: /vɫˈiə̯ɦə/ <vliege> (10 changes)
 ɸlˈeu̯ɣɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸlˈeu̯ɣɔ̃ː > ɸlˈeu̯ɣɔ̃	Long vowels are shortened in unstressed syllables
@@ -2526,7 +2695,7 @@ vɫˈiə̯ɣə > vɫˈiə̯ɦə	/ɣ/ > /ɦ/
 vɫˈiə̯ɦə		Final form
 
 <Proto-Germanic "flesh": /ɸlˈɑi̯ski/ <flaiski>
-	>West Flemish: */vɫˈeːʃhə/ - /vlˈeːs/ <vlees> [-0.5]
+	>West Flemish: */vɫˈeːʃhə/ - /vɫˈeːs/ <vlees> [-0.38]
 ɸlˈɑi̯ski		Etymon
 STAGE 1: WEST GERMANIC
 ɸlˈɑi̯ski > flˈɑi̯ski	/ɸ/ > /f/
@@ -2545,7 +2714,7 @@ vɫˈeːʃxə > vɫˈeːʃhə	/x/ > /h/
 vɫˈeːʃhə		Final form
 
 <Proto-Germanic "freeze": /ɸrˈeu̯sɑnɑ̃/ <freusaną>
-	>West Flemish: */vɾˈiə̯zən/ - /vɾˈiə̯zn̩/ <vriezn> [-0.22]
+	>West Flemish: /vɾˈiə̯zn̩/ <vriezn> (9 changes)
 ɸrˈeu̯sɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈeu̯sɑnɑ̃ > ɸrˈeu̯sɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2558,10 +2727,11 @@ vrˈio̯zɑn > vrˈio̯zən	Unstressed vowels reduce to /ə/
 vrˈio̯zən > vrˈiə̯zən	/io̯/ > /iə̯/
 STAGE 4: WEST FLEMISH
 vrˈiə̯zən > vɾˈiə̯zən	/r/ > /ɾ/
-vɾˈiə̯zən		Final form
+vɾˈiə̯zən > vɾˈiə̯zn̩	/-ən/ simplifies to /n̩/
+vɾˈiə̯zn̩		Final form
 
 <Proto-Germanic "free": /ɸrˈijɑz/ <frijaz>
-	>West Flemish: */vɾˈɛi̯/ - /vɾˈi/ <vry> [-0.33]
+	>West Flemish: /vɾˈi/ <vry> (7 changes)
 ɸrˈijɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈijɑz > ɸrˈijɑ	Loss of word final /-z/ suffix
@@ -2569,14 +2739,14 @@ STAGE 1: WEST GERMANIC
 ɸrˈij > frˈij	/ɸ/ > /f/
 frˈij > frˈiː	/ij/ > /iː~j/
 STAGE 2: MIDDLE DUTCH
-frˈiː > frˈɛi̯	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-frˈɛi̯ > vrˈɛi̯	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+frˈiː > vrˈiː	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 3: WEST FLEMISH
-vrˈɛi̯ > vɾˈɛi̯	/r/ > /ɾ/
-vɾˈɛi̯		Final form
+vrˈiː > vɾˈiː	/r/ > /ɾ/
+vɾˈiː > vɾˈi	/iː/ > /i/
+vɾˈi		Final form
 
 <Proto-Germanic "friend": /ɸrˈijɔːndz/ <frijōndz>
-	>West Flemish: */vɾˈɛi̯ənd̥/ - /vɾˈiə̯nd̥/ <vriend> [-0.3]
+	>West Flemish: /vɾˈiə̯nd̥/ <vriend> (10 changes)
 ɸrˈijɔːndz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸrˈijɔːndz > ɸrˈijɔndz	Long vowels are shortened in unstressed syllables
@@ -2584,17 +2754,19 @@ STAGE 2: WEST GERMANIC
 ɸrˈijɔndz > ɸrˈijɔnd	Loss of /-z/ suffix
 ɸrˈijɔnd > frˈijɔnd	/ɸ/ > /f/
 frˈijɔnd > frˈiːɔnd	/ij/ > /iː~j/
-STAGE 3: MIDDLE DUTCH
-frˈiːɔnd > frˈɛi̯ɔnd	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-frˈɛi̯ɔnd > frˈɛi̯ɔnd̥	Final obstruent devoicing
-frˈɛi̯ɔnd̥ > vrˈɛi̯ɔnd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-vrˈɛi̯ɔnd̥ > vrˈɛi̯ənd̥	Unstressed vowels reduce to /ə/
-STAGE 4: WEST FLEMISH
-vrˈɛi̯ənd̥ > vɾˈɛi̯ənd̥	/r/ > /ɾ/
-vɾˈɛi̯ənd̥		Final form
+STAGE 3: OLD DUTCH
+frˈiːɔnd > frˈiu̯nd	/iːɔ/ > /iu̯/
+STAGE 4: MIDDLE DUTCH
+frˈiu̯nd > frˈio̯nd	Short /u/ lowered to /o/
+frˈio̯nd > frˈio̯nd̥	Final obstruent devoicing
+frˈio̯nd̥ > vrˈio̯nd̥	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vrˈio̯nd̥ > vrˈiə̯nd̥	/io̯/ > /iə̯/
+STAGE 5: WEST FLEMISH
+vrˈiə̯nd̥ > vɾˈiə̯nd̥	/r/ > /ɾ/
+vɾˈiə̯nd̥		Final form
 
 <Proto-Germanic "fresh": /ɸrˈiskɑz/ <friskaz>
-	>West Flemish: */vɾˈɪʃh/ - /vˈæɾs/ <vers> [-0.67]
+	>West Flemish: */vɾˈɛʃh/ - /vˈæɾs/ <vers> [-0.67]
 ɸrˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸrˈiskɑz > ɸrˈiskɑ	Loss of word final /-z/ suffix
@@ -2608,7 +2780,8 @@ STAGE 3: WEST FLEMISH
 vrˈɪsx > vrˈɪʃx	/sx/ > /ʃx/
 vrˈɪʃx > vrˈɪʃh	/x/ > /h/
 vrˈɪʃh > vɾˈɪʃh	/r/ > /ɾ/
-vɾˈɪʃh		Final form
+vɾˈɪʃh > vɾˈɛʃh	Short vowels laxen and lower
+vɾˈɛʃh		Final form
 
 <Proto-Germanic "woman": /ɸrˈɑwjɔ̃ː/ <frawjǭ>
 	>West Flemish: */vɾˈuə/ - /vɾˈuʋə/ <vrouwe> [-0.17]
@@ -2630,8 +2803,25 @@ vrˈou̯ə > vɾˈou̯ə	/r/ > /ɾ/
 vɾˈou̯ə > vɾˈuə	/ou̯/ > /u/
 vɾˈuə		Final form
 
+<Proto-Germanic "field": /ɸˈelθuz/ <felþuz>
+	>West Flemish: */vˈæwdə/ - /vˈæwd̥/ <veld> [-0.17]
+ɸˈelθuz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈelθuz > ɸˈelθu	Loss of /-z/ suffix
+ɸˈelθu > fˈelθu	/ɸ/ > /f/
+STAGE 2: MIDDLE DUTCH
+fˈelθu > fˈelθo	Short /u/ lowered to /o/
+fˈelθo > fˈeldo	Dental fricatives /θ, ð/ merged with /d/
+fˈeldo > vˈeldo	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vˈeldo > vˈeldə	Unstressed vowels reduce to /ə/
+vˈeldə > vˈeɫdə	/l/ darkens to /ɫ/ everywhere
+STAGE 3: WEST FLEMISH
+vˈeɫdə > vˈewdə	/ɫ/ > /w/ in coda before another consonant
+vˈewdə > vˈæwdə	Short vowels laxen and lower
+vˈæwdə		Final form
+
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
-	>West Flemish: */vˈeːɦəɾ/ - /vˈiə̯ɾə/ <viere> [-0.71]
+	>West Flemish: */vˈeːɦɾ̩/ - /vˈiə̯ɾə/ <viere> [-0.57]
 ɸˈeðwɔːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
@@ -2648,10 +2838,11 @@ vˈeɣər > vˈeːɣər	Short vowels in stressed open syllables become long
 STAGE 5: WEST FLEMISH
 vˈeːɣər > vˈeːɦər	/ɣ/ > /ɦ/
 vˈeːɦər > vˈeːɦəɾ	/r/ > /ɾ/
-vˈeːɦəɾ		Final form
+vˈeːɦəɾ > vˈeːɦɾ̩	/-əɾ/ simplifies to /ɾ̩/
+vˈeːɦɾ̩		Final form
 
 <Proto-Germanic "five": /ɸˈimɸ/ <fimf>
-	>West Flemish: */vˈɪmv̥/ - /vˈœvə/ <vuve> [-0.5]
+	>West Flemish: */vˈɛmv̥/ - /vˈœvə/ <vuve> [-0.5]
 ɸˈimɸ		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈimɸ > fˈimf	/ɸ/ > /f/
@@ -2659,10 +2850,12 @@ STAGE 2: MIDDLE DUTCH
 fˈimf > vˈimv	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈimv > vˈimv̥	Final obstruent devoicing
 vˈimv̥ > vˈɪmv̥	Short /i, y/ lowered to /ɪ, ʏ/
-vˈɪmv̥		Final form
+STAGE 3: WEST FLEMISH
+vˈɪmv̥ > vˈɛmv̥	Short vowels laxen and lower
+vˈɛmv̥		Final form
 
 <Proto-Germanic "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>West Flemish: */vˈɪndən/ - /vˈɪndn̩/ <vinden> [-0.29]
+	>West Flemish: /vˈɛndn̩/ <vinden> (8 changes)
 ɸˈinθɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2672,10 +2865,13 @@ fˈinθɑn > fˈindɑn	Dental fricatives /θ, ð/ merged with /d/
 fˈindɑn > vˈindɑn	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈindɑn > vˈindən	Unstressed vowels reduce to /ə/
 vˈindən > vˈɪndən	Short /i, y/ lowered to /ɪ, ʏ/
-vˈɪndən		Final form
+STAGE 3: WEST FLEMISH
+vˈɪndən > vˈɛndən	Short vowels laxen and lower
+vˈɛndən > vˈɛndn̩	/-ən/ simplifies to /n̩/
+vˈɛndn̩		Final form
 
 <Proto-Germanic "fish": /ɸˈiskɑz/ <fiskaz>
-	>West Flemish: */vˈɪʃh/ - /vˈɛs/ <vis> [-0.6]
+	>West Flemish: */vˈɛʃh/ - /vˈɛs/ <vis> [-0.4]
 ɸˈiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiskɑz > ɸˈiskɑ	Loss of /-z/ suffix
@@ -2688,10 +2884,11 @@ vˈɪsk > vˈɪsx	/sk/ > /sx/
 STAGE 3: WEST FLEMISH
 vˈɪsx > vˈɪʃx	/sx/ > /ʃx/
 vˈɪʃx > vˈɪʃh	/x/ > /h/
-vˈɪʃh		Final form
+vˈɪʃh > vˈɛʃh	Short vowels laxen and lower
+vˈɛʃh		Final form
 
 <Proto-Germanic "finger": /ɸˈiŋɡrɑz/ <fingraz>
-	>West Flemish: */vˈɪŋɡəɾ/ - /vˈɪŋɾ̩/ <vinger> [-0.43]
+	>West Flemish: /vˈɛŋɾ̩/ <vinger> (10 changes)
 ɸˈiŋɡrɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈiŋɡrɑz > ɸˈiŋɡrɑ	Loss of /-z/ suffix
@@ -2703,8 +2900,11 @@ STAGE 3: MIDDLE DUTCH
 fˈiŋɡər > vˈiŋɡər	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈiŋɡər > vˈɪŋɡər	Short /i, y/ lowered to /ɪ, ʏ/
 STAGE 4: WEST FLEMISH
-vˈɪŋɡər > vˈɪŋɡəɾ	/r/ > /ɾ/
-vˈɪŋɡəɾ		Final form
+vˈɪŋɡər > vˈɪŋər	/ŋɡ/ simplifies to /ŋ/
+vˈɪŋər > vˈɪŋəɾ	/r/ > /ɾ/
+vˈɪŋəɾ > vˈɛŋəɾ	Short vowels laxen and lower
+vˈɛŋəɾ > vˈɛŋɾ̩	/-əɾ/ simplifies to /ɾ̩/
+vˈɛŋɾ̩		Final form
 
 <Proto-Germanic "folk": /ɸˈulkɑ̃/ <fulką>
 	>West Flemish: /vˈɔwk/ <volk> (7 changes)
@@ -2719,11 +2919,11 @@ fˈolk > vˈolk	Voiceless fricatives become voiced syllable-initially: /f, θ, s
 vˈolk > vˈoɫk	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
 vˈoɫk > vˈowk	/ɫ/ > /w/ in coda before another consonant
-vˈowk > vˈɔwk	Short mid vowels laxen and lower
+vˈowk > vˈɔwk	Short vowels laxen and lower
 vˈɔwk		Final form
 
 <Proto-Germanic "full": /ɸˈullɑz/ <fullaz>
-	>West Flemish: */vˈɔwɫ/ - /vˈœl/ <vul> [-0.6]
+	>West Flemish: */vˈɔɫ/ - /vˈœɫ/ <vul> [-0.25]
 ɸˈullɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈullɑz > ɸˈollɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2735,12 +2935,12 @@ STAGE 3: MIDDLE DUTCH
 fˈoll > vˈoll	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 vˈoll > vˈoɫɫ	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
-vˈoɫɫ > vˈowɫ	/ɫ/ > /w/ in coda before another consonant
-vˈowɫ > vˈɔwɫ	Short mid vowels laxen and lower
-vˈɔwɫ		Final form
+vˈoɫɫ > vˈoɫ	Loss of gemination
+vˈoɫ > vˈɔɫ	Short vowels laxen and lower
+vˈɔɫ		Final form
 
 <Proto-Germanic "follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
-	>West Flemish: */vˈɔwɦən/ - /vˈɔwɦn̩/ <volgn> [-0.29]
+	>West Flemish: /vˈɔwɦn̩/ <volgn> (11 changes)
 ɸˈulɣɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2755,8 +2955,9 @@ vˈolɣən > vˈoɫɣən	/l/ darkens to /ɫ/ everywhere
 STAGE 4: WEST FLEMISH
 vˈoɫɣən > vˈoɫɦən	/ɣ/ > /ɦ/
 vˈoɫɦən > vˈowɦən	/ɫ/ > /w/ in coda before another consonant
-vˈowɦən > vˈɔwɦən	Short mid vowels laxen and lower
-vˈɔwɦən		Final form
+vˈowɦən > vˈɔwɦən	Short vowels laxen and lower
+vˈɔwɦən > vˈɔwɦn̩	/-ən/ simplifies to /n̩/
+vˈɔwɦn̩		Final form
 
 <Proto-Germanic "for": /ɸˈuri/ <furi>
 	>West Flemish: */vˈoːɾə/ - /vˈøːɾ/ <veur> [-0.33]
@@ -2774,7 +2975,7 @@ vˈoːrə > vˈoːɾə	/r/ > /ɾ/
 vˈoːɾə		Final form
 
 <Proto-Germanic "fox": /ɸˈuxsɑz/ <fuhsaz>
-	>West Flemish: */vˈɔss/ - /vˈɔs/ <vos> [-0.2]
+	>West Flemish: /vˈɔs/ <vos> (8 changes)
 ɸˈuxsɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuxsɑz > ɸˈoxsɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2786,11 +2987,12 @@ STAGE 3: MIDDLE DUTCH
 fˈoxs > fˈoss	/xs/ becomes geminate /ss/
 fˈoss > vˈoss	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 STAGE 4: WEST FLEMISH
-vˈoss > vˈɔss	Short mid vowels laxen and lower
-vˈɔss		Final form
+vˈoss > vˈos	Loss of gemination
+vˈos > vˈɔs	Short vowels laxen and lower
+vˈɔs		Final form
 
 <Proto-Germanic "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>West Flemish: */vˈoːɦəɫ/ - /vˈøːɦəl/ <veugel> [-0.29]
+	>West Flemish: */vˈoːɦəɫ/ - /vˈøːɦəɫ/ <veugel> [-0.14]
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2824,7 +3026,7 @@ vˈɑste > vˈɑstə	Unstressed vowels reduce to /ə/
 vˈɑstə		Final form
 
 <Proto-Germanic "father": /ɸˈɑðɛːr/ <fadēr>
-	>West Flemish: */vˈɒːdəɾ/ - /vˈɒːdɾ̩/ <voader> [-0.29]
+	>West Flemish: /vˈɒːdɾ̩/ <voader> (9 changes)
 ɸˈɑðɛːr		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -2838,24 +3040,27 @@ vˈɑdər > vˈɑːdər	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
 vˈɑːdər > vˈɑːdəɾ	/r/ > /ɾ/
 vˈɑːdəɾ > vˈɒːdəɾ	/ɑː/ > /ɒː/
-vˈɒːdəɾ		Final form
+vˈɒːdəɾ > vˈɒːdɾ̩	/-əɾ/ simplifies to /ɾ̩/
+vˈɒːdɾ̩		Final form
 
 <Proto-Germanic "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
-	>West Flemish: */vˈuə̯ɫjən/ - /vˈuə̯ln̩/ <voeln> [-0.44]
+	>West Flemish: /vˈuə̯ɫn̩/ <voeln> (10 changes)
 ɸˈɔːlijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːlijɑnɑ̃ > ɸˈɔːlijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈɔːlijɑn > fˈɔːlijɑn	/ɸ/ > /f/
 fˈɔːlijɑn > fˈɔːljɑn	/ij/ > /iː~j/
 STAGE 2: OLD DUTCH
-fˈɔːljɑn > fˈɔːljen	/-jɑn/ suffix becomes /-jen/
-fˈɔːljen > fˈuo̯ljen	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
+fˈɔːljɑn > fˈɔːlen	/-jɑn/ verbal suffix simplifies to /-en/
+fˈɔːlen > fˈuo̯len	Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
 STAGE 3: MIDDLE DUTCH
-fˈuo̯ljen > fˈuə̯ljen	/uo̯/ > /uə̯/
-fˈuə̯ljen > vˈuə̯ljen	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
-vˈuə̯ljen > vˈuə̯ljən	Unstressed vowels reduce to /ə/
-vˈuə̯ljən > vˈuə̯ɫjən	/l/ darkens to /ɫ/ everywhere
-vˈuə̯ɫjən		Final form
+fˈuo̯len > fˈuə̯len	/uo̯/ > /uə̯/
+fˈuə̯len > vˈuə̯len	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vˈuə̯len > vˈuə̯lən	Unstressed vowels reduce to /ə/
+vˈuə̯lən > vˈuə̯ɫən	/l/ darkens to /ɫ/ everywhere
+STAGE 4: WEST FLEMISH
+vˈuə̯ɫən > vˈuə̯ɫn̩	/-ən/ simplifies to /n̩/
+vˈuə̯ɫn̩		Final form
 
 <Proto-Germanic "fire": /ɸˈɔːr/ <fōr>
 	>West Flemish: */vˈyːɾ/ - /vˈiə̯ɾ/ <vier> [-0.5]
@@ -2904,7 +3109,7 @@ vˈuə̯t		Final form
 	>West Flemish: */ˈæk/ - /ək/ <k> [-0.67]
 ˈek		Etymon
 STAGE 1: WEST FLEMISH
-ˈek > ˈæk	Short mid vowels laxen and lower
+ˈek > ˈæk	Short vowels laxen and lower
 ˈæk		Final form
 
 <Proto-Germanic "earth": /ˈerθɔː/ <erþō>
@@ -2921,55 +3126,78 @@ STAGE 3: WEST FLEMISH
 ˈeːɾdə		Final form
 
 <Proto-Germanic "eat": /ˈetɑnɑ̃/ <etaną>
-	>West Flemish: */ˈeːtən/ - /ˈeːtn̩/ <eetn> [-0.33]
+	>West Flemish: /ˈeːtn̩/ <eetn> (4 changes)
 ˈetɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈetɑnɑ̃ > ˈetɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE DUTCH
 ˈetɑn > ˈetən	Unstressed vowels reduce to /ə/
 ˈetən > ˈeːtən	Short vowels in stressed open syllables become long
-ˈeːtən		Final form
+STAGE 3: WEST FLEMISH
+ˈeːtən > ˈeːtn̩	/-ən/ simplifies to /n̩/
+ˈeːtn̩		Final form
 
 <Proto-Germanic "in": /ˈin/ <in>
-	>West Flemish: /ˈɪn/ <in> (1 changes)
+	>West Flemish: /ˈɛn/ <in> (2 changes)
 ˈin		Etymon
 STAGE 1: MIDDLE DUTCH
 ˈin > ˈɪn	Short /i, y/ lowered to /ɪ, ʏ/
-ˈɪn		Final form
+STAGE 2: WEST FLEMISH
+ˈɪn > ˈɛn	Short vowels laxen and lower
+ˈɛn		Final form
 
 <Proto-Germanic "ice": /ˈiːsɑ̃/ <īsą>
-	>West Flemish: */ˈɛi̯z̥/ - /ˈiz̥/ <ys> [-0.33]
+	>West Flemish: /ˈiz̥/ <ys> (4 changes)
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
 ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
-STAGE 2: MIDDLE DUTCH
-ˈiːz̥ > ˈɛi̯z̥	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-ˈɛi̯z̥		Final form
+STAGE 2: WEST FLEMISH
+ˈiːz̥ > ˈiz̥	/iː/ > /i/
+ˈiz̥		Final form
 
 <Proto-Germanic "under": /ˈunder/ <under>
-	>West Flemish: /ˈɔndəɾ/ <onder> (4 changes)
+	>West Flemish: /ˈɔndɾ̩/ <onder> (5 changes)
 ˈunder		Etymon
 STAGE 1: MIDDLE DUTCH
 ˈunder > ˈonder	Short /u/ lowered to /o/
 ˈonder > ˈondər	Unstressed vowels reduce to /ə/
 STAGE 2: WEST FLEMISH
 ˈondər > ˈondəɾ	/r/ > /ɾ/
-ˈondəɾ > ˈɔndəɾ	Short mid vowels laxen and lower
-ˈɔndəɾ		Final form
+ˈondəɾ > ˈɔndəɾ	Short vowels laxen and lower
+ˈɔndəɾ > ˈɔndɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ˈɔndɾ̩		Final form
 
 <Proto-Germanic "up": /ˈupp/ <upp>
-	>West Flemish: */ˈɔpp/ - /ˈɔp/ <op> [-0.25]
+	>West Flemish: /ˈɔp/ <op> (3 changes)
 ˈupp		Etymon
 STAGE 1: MIDDLE DUTCH
 ˈupp > ˈopp	Short /u/ lowered to /o/
 STAGE 2: WEST FLEMISH
-ˈopp > ˈɔpp	Short mid vowels laxen and lower
-ˈɔpp		Final form
+ˈopp > ˈop	Loss of gemination
+ˈop > ˈɔp	Short vowels laxen and lower
+ˈɔp		Final form
+
+<Proto-Germanic "otter": /ˈutrɑz/ <utraz>
+	>West Flemish: */ˈoːtɾ̩/ - /ˈɔtɾ̩/ <otter> [-0.33]
+ˈutrɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈutrɑz > ˈotrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈotrɑz > ˈotrɑ	Loss of /-z/ suffix
+ˈotrɑ > ˈotr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD LOW FRANCONIAN
+ˈotr > ˈotər	Insert /ə/ to break up illegal consonant clusters at end of words
+STAGE 4: MIDDLE DUTCH
+ˈotər > ˈoːtər	Short vowels in stressed open syllables become long
+STAGE 5: WEST FLEMISH
+ˈoːtər > ˈoːtəɾ	/r/ > /ɾ/
+ˈoːtəɾ > ˈoːtɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ˈoːtɾ̩		Final form
 
 <Proto-Germanic "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
-	>West Flemish: */ˈuɫə/ - /ˈyːl/ <uul> [-0.75]
+	>West Flemish: */ˈuɫə/ - /ˈyːɫ/ <uul> [-0.75]
 ˈuwwɑlɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuwwɑlɔ̃ː > ˈowwɑlɔ̃ː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2988,7 +3216,7 @@ STAGE 5: WEST FLEMISH
 ˈuɫə		Final form
 
 <Proto-Germanic "oven": /ˈuɸnɑz/ <ufnaz>
-	>West Flemish: */ˈoːvən/ - /ˈoːvn̩/ <oovn> [-0.33]
+	>West Flemish: /ˈoːvn̩/ <oovn> (8 changes)
 ˈuɸnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuɸnɑz > ˈoɸnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3001,41 +3229,43 @@ STAGE 3: OLD LOW FRANCONIAN
 STAGE 4: MIDDLE DUTCH
 ˈofən > ˈovən	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
 ˈovən > ˈoːvən	Short vowels in stressed open syllables become long
-ˈoːvən		Final form
+STAGE 5: WEST FLEMISH
+ˈoːvən > ˈoːvn̩	/-ən/ simplifies to /n̩/
+ˈoːvn̩		Final form
 
 <Proto-Germanic "out": /ˈuːt/ <ūt>
-	>West Flemish: */ˈœy̯t/ - /ˈyːt/ <uut> [-0.4]
+	>West Flemish: /ˈyːt/ <uut> (1 changes)
 ˈuːt		Etymon
 STAGE 1: OLD DUTCH
 ˈuːt > ˈyːt	/uː/ > /yː/
-STAGE 2: MIDDLE DUTCH
-ˈyːt > ˈœy̯t	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-ˈœy̯t		Final form
+ˈyːt		Final form
 
 <Proto-Germanic "over": /ˈuβer/ <uber>
-	>West Flemish: */ˈoːʋəɾ/ - /ˈoːvɾ̩/ <oovr> [-0.5]
+	>West Flemish: /ˈoːvɾ̩/ <oovr> (6 changes)
 ˈuβer		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuβer > ˈoβer	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: OLD DUTCH
 ˈoβer > ˈover	/β/ > /v/
 STAGE 3: MIDDLE DUTCH
-ˈover > ˈoʋer	/w, v/ merged to /ʋ/
-ˈoʋer > ˈoʋər	Unstressed vowels reduce to /ə/
-ˈoʋər > ˈoːʋər	Short vowels in stressed open syllables become long
+ˈover > ˈovər	Unstressed vowels reduce to /ə/
+ˈovər > ˈoːvər	Short vowels in stressed open syllables become long
 STAGE 4: WEST FLEMISH
-ˈoːʋər > ˈoːʋəɾ	/r/ > /ɾ/
-ˈoːʋəɾ		Final form
+ˈoːvər > ˈoːvəɾ	/r/ > /ɾ/
+ˈoːvəɾ > ˈoːvɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ˈoːvɾ̩		Final form
 
 <Proto-Germanic "oak": /ˈɑi̯ks/ <aiks>
-	>West Flemish: */ˈɛi̯k/ - /ˈɛːk/ <eik> [-0.4]
+	>West Flemish: /ˈɛːk/ <eik> (4 changes)
 ˈɑi̯ks		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯ks > ˈɑi̯k	Loss of /-iz/~/-s/ suffix from singular nouns
 STAGE 2: OLD DUTCH
 ˈɑi̯k > ˈei̯k	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
 ˈei̯k > ˈɛi̯k	/ei̯/ > /ɛi̯/ elsewhere
-ˈɛi̯k		Final form
+STAGE 3: WEST FLEMISH
+ˈɛi̯k > ˈɛːk	/ɛi̯~ɛj/ > /ɛː/
+ˈɛːk		Final form
 
 <Proto-Germanic "eleven": /ˈɑi̯nɑliɸ/ <ainalif>
 	>West Flemish: */ˈeːnɫəv̥/ - /ˈæwvə/ <elve> [-0.75]
@@ -3055,7 +3285,7 @@ STAGE 3: MIDDLE DUTCH
 ˈeːnɫəv̥		Final form
 
 <Proto-Germanic "one": /ˈɑi̯nɑz/ <ainaz>
-	>West Flemish: */ˈeːnəɾ/ - /ˈɛːn/ <êen> [-0.5]
+	>West Flemish: */ˈeːnɾ̩/ - /ˈɛːn/ <êen> [-0.5]
 ˈɑi̯nɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑi̯nɑz > ˈɑi̯nɑr	/z/ > /r/
@@ -3066,10 +3296,11 @@ STAGE 3: MIDDLE DUTCH
 ˈeːnɑr > ˈeːnər	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
 ˈeːnər > ˈeːnəɾ	/r/ > /ɾ/
-ˈeːnəɾ		Final form
+ˈeːnəɾ > ˈeːnɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ˈeːnɾ̩		Final form
 
 <Proto-Germanic "egg": /ˈɑjjɑ̃/ <ajją>
-	>West Flemish: */ˈɛːjj/ - /ˈɛː/ <ei> [-0.4]
+	>West Flemish: /ˈɛː/ <ei> (5 changes)
 ˈɑjjɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑjjɑ̃ > ˈɑjj	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3077,7 +3308,10 @@ STAGE 2: OLD DUTCH
 ˈɑjj > ˈɛjj	Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable
 STAGE 3: MIDDLE DUTCH
 ˈɛjj > ˈɛːjj	Short vowels in stressed open syllables become long
-ˈɛːjj		Final form
+STAGE 4: WEST FLEMISH
+ˈɛːjj > ˈɛːj	Loss of gemination
+ˈɛːj > ˈɛː	/ɛi̯~ɛj/ > /ɛː/
+ˈɛː		Final form
 
 <Proto-Germanic "old": /ˈɑldɑz/ <aldaz>
 	>West Flemish: /ˈud̥/ <oud> (8 changes)
@@ -3096,7 +3330,7 @@ STAGE 3: WEST FLEMISH
 ˈud̥		Final form
 
 <Proto-Germanic "other": /ˈɑnθerɑz/ <anþeraz>
-	>West Flemish: /ˈɑndəɾ/ <ander> (5 changes)
+	>West Flemish: /ˈɑndɾ̩/ <ander> (6 changes)
 ˈɑnθerɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑnθerɑz > ˈɑnθerɑ	Loss of word final /-z/ suffix
@@ -3106,10 +3340,11 @@ STAGE 2: MIDDLE DUTCH
 ˈɑnder > ˈɑndər	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
 ˈɑndər > ˈɑndəɾ	/r/ > /ɾ/
-ˈɑndəɾ		Final form
+ˈɑndəɾ > ˈɑndɾ̩	/-əɾ/ simplifies to /ɾ̩/
+ˈɑndɾ̩		Final form
 
 <Proto-Germanic "apple": /ˈɑpluz/ <apluz>
-	>West Flemish: */ˈɑppɫə/ - /ˈɑpəl/ <appel> [-0.5]
+	>West Flemish: */ˈɑpɫə/ - /ˈɑpəɫ/ <appel> [-0.4]
 ˈɑpluz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑpluz > ˈɑplu	Loss of /-z/ suffix
@@ -3118,7 +3353,9 @@ STAGE 2: MIDDLE DUTCH
 ˈɑpplu > ˈɑpplo	Short /u/ lowered to /o/
 ˈɑpplo > ˈɑpplə	Unstressed vowels reduce to /ə/
 ˈɑpplə > ˈɑppɫə	/l/ darkens to /ɫ/ everywhere
-ˈɑppɫə		Final form
+STAGE 3: WEST FLEMISH
+ˈɑppɫə > ˈɑpɫə	Loss of gemination
+ˈɑpɫə		Final form
 
 <Proto-Germanic "ape": /ˈɑpɔːː/ <apô>
 	>West Flemish: */ˈɒːpə/ - /ˈɒːp/ <oap> [-0.2]
@@ -3207,7 +3444,7 @@ STAGE 4: WEST FLEMISH
 ˈɑhtə		Final form
 
 <Proto-Germanic "edge": /ˈɑɣjɔː/ <agjō>
-	>West Flemish: */ˈɛɦɦə/ - /ˈɛɦə/ <egge> [-0.2]
+	>West Flemish: /ˈæɦə/ <egge> (8 changes)
 ˈɑɣjɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑɣjɔː > ˈɑɣjɔ	Long vowels are shortened in unstressed syllables
@@ -3219,11 +3456,13 @@ STAGE 3: OLD DUTCH
 STAGE 4: MIDDLE DUTCH
 ˈɛɣɣɔ > ˈɛɣɣə	Unstressed vowels reduce to /ə/
 STAGE 5: WEST FLEMISH
-ˈɛɣɣə > ˈɛɦɦə	/ɣ/ > /ɦ/
-ˈɛɦɦə		Final form
+ˈɛɣɣə > ˈɛɣə	Loss of gemination
+ˈɛɣə > ˈɛɦə	/ɣ/ > /ɦ/
+ˈɛɦə > ˈæɦə	Short vowels laxen and lower
+ˈæɦə		Final form
 
 <Proto-Germanic "thirteen": /θrˈitexun/ <þritehun>
-	>West Flemish: */dɾˈeːthən/ - /dˈæɾtiə̯nə/ <dertienne> [-0.6]
+	>West Flemish: */dɾˈeːthn̩/ - /dˈæɾtiə̯nə/ <dertienne> [-0.7]
 θrˈitexun		Etymon
 STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
@@ -3237,10 +3476,11 @@ drˈɪthən > drˈɪːthən	Short vowels in stressed open syllables become long
 drˈɪːthən > drˈeːthən	Lengthened /ɪː, ʏː/ lowered to /eː, øː/
 STAGE 3: WEST FLEMISH
 drˈeːthən > dɾˈeːthən	/r/ > /ɾ/
-dɾˈeːthən		Final form
+dɾˈeːthən > dɾˈeːthn̩	/-ən/ simplifies to /n̩/
+dɾˈeːthn̩		Final form
 
 <Proto-Germanic "three": /θrˈiːz/ <þrīz>
-	>West Flemish: */dɾˈiːɾ/ - /dɾˈiə̯jə/ <drieje> [-0.5]
+	>West Flemish: */dɾˈiɾ/ - /dɾˈiə̯jə/ <drieje> [-0.5]
 θrˈiːz		Etymon
 STAGE 1: WEST GERMANIC
 θrˈiːz > θrˈiːr	/z/ > /r/
@@ -3248,25 +3488,27 @@ STAGE 2: MIDDLE DUTCH
 θrˈiːr > drˈiːr	Dental fricatives /θ, ð/ merged with /d/
 STAGE 3: WEST FLEMISH
 drˈiːr > dɾˈiːɾ	/r/ > /ɾ/
-dɾˈiːɾ		Final form
+dɾˈiːɾ > dɾˈiɾ	/iː/ > /i/
+dɾˈiɾ		Final form
 
 <Proto-Germanic "press": /θrˈukkijɑnɑ̃/ <þrukkijaną>
-	>West Flemish: */dɾˈɔkkən/ - /dɾˈœkn̩/ <drukkn> [-0.5]
+	>West Flemish: */dɾˈɔkn̩/ - /dɾˈœkn̩/ <drukkn> [-0.14]
 θrˈukkijɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θrˈukkijɑnɑ̃ > θrˈukkijɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 θrˈukkijɑn > θrˈukkjɑn	/ij/ > /iː~j/
 STAGE 2: OLD DUTCH
-θrˈukkjɑn > θrˈukkjen	/-jɑn/ suffix becomes /-jen/
-θrˈukkjen > θrˈukken	/j/ is lost following two consonants
+θrˈukkjɑn > θrˈukken	/-jɑn/ verbal suffix simplifies to /-en/
 STAGE 3: MIDDLE DUTCH
 θrˈukken > θrˈokken	Short /u/ lowered to /o/
 θrˈokken > drˈokken	Dental fricatives /θ, ð/ merged with /d/
 drˈokken > drˈokkən	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FLEMISH
-drˈokkən > dɾˈokkən	/r/ > /ɾ/
-dɾˈokkən > dɾˈɔkkən	Short mid vowels laxen and lower
-dɾˈɔkkən		Final form
+drˈokkən > drˈokən	Loss of gemination
+drˈokən > dɾˈokən	/r/ > /ɾ/
+dɾˈokən > dɾˈɔkən	Short vowels laxen and lower
+dɾˈɔkən > dɾˈɔkn̩	/-ən/ simplifies to /n̩/
+dɾˈɔkn̩		Final form
 
 <Proto-Germanic "thief": /θˈeu̯βɑz/ <þeubaz>
 	>West Flemish: /dˈiə̯v̥/ <dief> (7 changes)
@@ -3284,27 +3526,26 @@ dˈio̯v̥ > dˈiə̯v̥	/io̯/ > /iə̯/
 dˈiə̯v̥		Final form
 
 <Proto-Germanic "Teutonic": /θˈiu̯ðiskɑz/ <þiudiskaz>
-	>West Flemish: */dˈœy̯dəʃh/ - /dˈyːts/ <duuts> [-0.67]
+	>West Flemish: */dˈiə̯dəʃh/ - /dˈyːts/ <duuts> [-0.78]
 θˈiu̯ðiskɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈiu̯ðiskɑz > θˈiu̯ðiskɑ	Loss of word final /-z/ suffix
 θˈiu̯ðiskɑ > θˈiu̯ðisk	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 θˈiu̯ðisk > θˈiu̯disk	/ð/ > /d/
-STAGE 2: OLD DUTCH
-θˈiu̯disk > θˈyːdisk	/iu̯/ > /yː/
-STAGE 3: MIDDLE DUTCH
-θˈyːdisk > θˈœy̯disk	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-θˈœy̯disk > θˈœy̯desk	Unstressed short /i/ merged with /e/
-θˈœy̯desk > dˈœy̯desk	Dental fricatives /θ, ð/ merged with /d/
-dˈœy̯desk > dˈœy̯dəsk	Unstressed vowels reduce to /ə/
-dˈœy̯dəsk > dˈœy̯dəsx	/sk/ > /sx/
-STAGE 4: WEST FLEMISH
-dˈœy̯dəsx > dˈœy̯dəʃx	/sx/ > /ʃx/
-dˈœy̯dəʃx > dˈœy̯dəʃh	/x/ > /h/
-dˈœy̯dəʃh		Final form
+STAGE 2: MIDDLE DUTCH
+θˈiu̯disk > θˈio̯disk	Short /u/ lowered to /o/
+θˈio̯disk > θˈio̯desk	Unstressed short /i/ merged with /e/
+θˈio̯desk > dˈio̯desk	Dental fricatives /θ, ð/ merged with /d/
+dˈio̯desk > dˈio̯dəsk	Unstressed vowels reduce to /ə/
+dˈio̯dəsk > dˈiə̯dəsk	/io̯/ > /iə̯/
+dˈiə̯dəsk > dˈiə̯dəsx	/sk/ > /sx/
+STAGE 3: WEST FLEMISH
+dˈiə̯dəsx > dˈiə̯dəʃx	/sx/ > /ʃx/
+dˈiə̯dəʃx > dˈiə̯dəʃh	/x/ > /h/
+dˈiə̯dəʃh		Final form
 
 <Proto-Germanic "thing": /θˈiŋɡɑ̃/ <þingą>
-	>West Flemish: */dˈɪŋɡ̊/ - /dˈɪŋk/ <ding> [-0.33]
+	>West Flemish: /dˈɛŋɡ̊/ <ding> (5 changes)
 θˈiŋɡɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 θˈiŋɡɑ̃ > θˈiŋɡ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3312,10 +3553,12 @@ STAGE 2: MIDDLE DUTCH
 θˈiŋɡ > θˈiŋɡ̊	Final obstruent devoicing
 θˈiŋɡ̊ > dˈiŋɡ̊	Dental fricatives /θ, ð/ merged with /d/
 dˈiŋɡ̊ > dˈɪŋɡ̊	Short /i, y/ lowered to /ɪ, ʏ/
-dˈɪŋɡ̊		Final form
+STAGE 3: WEST FLEMISH
+dˈɪŋɡ̊ > dˈɛŋɡ̊	Short vowels laxen and lower
+dˈɛŋɡ̊		Final form
 
 <Proto-Germanic "thin": /θˈunniz/ <þunniz>
-	>West Flemish: */dˈɔnnə/ - /dˈɪnə/ <dinne> [-0.33]
+	>West Flemish: */dˈɔnə/ - /dˈɛnə/ <dinne> [-0.2]
 θˈunniz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunniz > θˈunni	Loss of word final /-z/ suffix
@@ -3325,8 +3568,9 @@ STAGE 2: MIDDLE DUTCH
 θˈonne > dˈonne	Dental fricatives /θ, ð/ merged with /d/
 dˈonne > dˈonnə	Unstressed vowels reduce to /ə/
 STAGE 3: WEST FLEMISH
-dˈonnə > dˈɔnnə	Short mid vowels laxen and lower
-dˈɔnnə		Final form
+dˈonnə > dˈonə	Loss of gemination
+dˈonə > dˈɔnə	Short vowels laxen and lower
+dˈɔnə		Final form
 
 <Proto-Germanic "thunder": /θˈunrɑz/ <þunraz>
 	>West Flemish: */dˈɔnɾ/ - /dˈœndɾ̩/ <dundr> [-0.43]
@@ -3339,7 +3583,7 @@ STAGE 2: MIDDLE DUTCH
 θˈonr > dˈonr	Dental fricatives /θ, ð/ merged with /d/
 STAGE 3: WEST FLEMISH
 dˈonr > dˈonɾ	/r/ > /ɾ/
-dˈonɾ > dˈɔnɾ	Short mid vowels laxen and lower
+dˈonɾ > dˈɔnɾ	Short vowels laxen and lower
 dˈɔnɾ		Final form
 
 <Proto-Germanic "thorn": /θˈurnɑz/ <þurnaz>
@@ -3358,7 +3602,7 @@ dˈoːrn > dˈoːɾn	/r/ > /ɾ/
 dˈoːɾn		Final form
 
 <Proto-Germanic "thumb": /θˈuːmɔːː/ <þūmô>
-	>West Flemish: */dˈœy̯mə/ - /dˈyːmə/ <duume> [-0.29]
+	>West Flemish: /dˈyːmə/ <duume> (5 changes)
 θˈuːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
@@ -3367,13 +3611,12 @@ STAGE 2: OLD LOW FRANCONIAN
 STAGE 3: OLD DUTCH
 θˈuːmɔ > θˈyːmɔ	/uː/ > /yː/
 STAGE 4: MIDDLE DUTCH
-θˈyːmɔ > θˈœy̯mɔ	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-θˈœy̯mɔ > dˈœy̯mɔ	Dental fricatives /θ, ð/ merged with /d/
-dˈœy̯mɔ > dˈœy̯mə	Unstressed vowels reduce to /ə/
-dˈœy̯mə		Final form
+θˈyːmɔ > dˈyːmɔ	Dental fricatives /θ, ð/ merged with /d/
+dˈyːmɔ > dˈyːmə	Unstressed vowels reduce to /ə/
+dˈyːmə		Final form
 
 <Proto-Germanic "thousand": /θˈuːsundiː/ <þūsundī>
-	>West Flemish: */dˈœy̯zndə/ - /dˈyːsd̥/ <duusd> [-0.56]
+	>West Flemish: */dˈyːzndə/ - /dˈyːsd̥/ <duusd> [-0.38]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -3384,8 +3627,7 @@ STAGE 3: OLD LOW FRANCONIAN
 STAGE 4: OLD DUTCH
 θˈuːzndi > θˈyːzndi	/uː/ > /yː/
 STAGE 5: MIDDLE DUTCH
-θˈyːzndi > θˈœy̯zndi	Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/
-θˈœy̯zndi > θˈœy̯znde	Unstressed short /i/ merged with /e/
-θˈœy̯znde > dˈœy̯znde	Dental fricatives /θ, ð/ merged with /d/
-dˈœy̯znde > dˈœy̯zndə	Unstressed vowels reduce to /ə/
-dˈœy̯zndə		Final form
+θˈyːzndi > θˈyːznde	Unstressed short /i/ merged with /e/
+θˈyːznde > dˈyːznde	Dental fricatives /θ, ð/ merged with /d/
+dˈyːznde > dˈyːzndə	Unstressed vowels reduce to /ə/
+dˈyːzndə		Final form

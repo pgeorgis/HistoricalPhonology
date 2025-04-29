@@ -363,7 +363,9 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
                 syl_type='ALL',
                 use_context=True,
                 description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
-    elif word.in_region(EastCentralGerman, SouthRhine):  # Standard German + Rhine Franconian
+    elif word.in_region(EastCentralGermany, SouthRhine) \
+        or (word.in_region(UpperGermany) and not word.in_region(Bavaria, Swabia, Switzerland)):
+        # High Franconian (Standard German + East Franconian) + Rhine Franconian 
         # word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
         #         r'\1ː',
         #         exception=[r'(ː([ʦŋ]|.͡))'],
@@ -398,6 +400,7 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
         # /ɑː, ɑ/ > /ɔː, ɒ/
         if word.in_region(Bavaria, Swabia):
             word.sub('ɑː', 'ɔː')
+            word.sub('uː', 'au̯')
         if not word.in_region(Swabia):
             word.sub('[ɔɑ]ː', 'oː')
             word.sub('ˈɑ', 'ˈɒ')
@@ -581,6 +584,11 @@ def toEastFranconian(word, pos='', **kwargs):
     # Remaining final schwa merged with /a/ or syllabic /n/
     word.sub('([bpmβvnŋ]̥?)ə$', r'\1a', description='Remaining final schwa merged with /a/ after labials and nasals')
     # /ə/ > /n̩/ elsewhere
+    word.multisub(
+        patterns=['(?<!̩)ə$', '(?<=̩)ə'],
+        repls=['n̩', ''],
+        description='Remaining final schwa merged with syllabic /n/ or dropped'
+    )
     word.sub('ə$', 'n̩', description='Remaining final schwa merged with syllabic /n/')
 
     # Intervocalic /d/ > /ɾ/
@@ -1089,7 +1097,7 @@ def toPfaelzisch(word, pos='', **kwargs):
     # /ɔː/ > /oː/
     word.sub('ɔː', 'oː')
     # /ʊ/ > /u/
-    word.sub('ʊ(?!̯)', 'u', description='/ʊ/ > /u/')
+    word.sub('ʊ', 'u', description='/ʊ/ > /u/')
     # /ʋ/ > /β/
     word.sub('ʋ', 'β')
 

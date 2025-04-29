@@ -605,6 +605,9 @@ def toDanish(word, pos='', **kwargs):
         repls=['b̥', 'd̥', 'ɡ̊', 'ʣ̥'],
         description='Voicing distinction lost on stops'
     )
+    
+    # /tj~dj/ > /ʨ/
+    word.sub('[td]̥?j', 'ʨ', description='/tj~dj/ > /ʨ/')
 
     # /r/ > /ʁ/ (mid-18th century)
     word.sub('r', 'ʁ', description='skarre-R: /r/ > /ʁ/')
@@ -1037,10 +1040,13 @@ def toFaroese(word, pos='', **kwargs):
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
-        patterns=['[ɔo]ː', 'ɑː', 'iː'],
-        repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː'],
-        description='Long vowels diphthongize: /ɔː, ɑː, iː/ > /ɔːu̯, ɛːa̯, ʊ̯iː/'
+        patterns=['[ɔo]ː', 'ɑː', 'iː', 'uː'],
+        repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː', 'ʉːu̯'],
+        description='Long vowels diphthongize: /ɔː, ɑː, iː, uː/ > /ɔːu̯, ɛːa̯, ʊ̯iː, ʉːu̯/'
     )
+    
+    # /ɛ(ː)i̯/ > /a(ː)i̯/
+    word.sub(r'ɛ(ː)?i̯', r'a\1i̯', description='/ɛi̯/ > /ai̯/')
 
     # /t͡l/ from <ll> is always /t͡l̥/ [tɬ], including medially
     word.sub('t͡l(?!̥)', 't͡l̥', description='Sonorants devoice adjacent to a voiceless plosive')

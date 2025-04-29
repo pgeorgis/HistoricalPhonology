@@ -1,10 +1,11 @@
+from collections import defaultdict
 import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Reflex, Lect
-from histphon.constants import vowels, consonants, obstruents, sonorants
-from phonUtils.phonTransforms import finalDevoicing
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, obstruents, consonants
+from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation
 
 def toGothic(word, pos='', regions=[], **kwargs):
     word.set_stage('East Germanic', add_regions=regions)
@@ -34,12 +35,12 @@ def toGothic(word, pos='', regions=[], **kwargs):
 
     # Loss of unstressed short vowels, except where this would produce an illegal consonant cluster
     word.sub(fr'(?<!ˈ)[{vowels}](?![ː̯])', '',
-             exception=[f'[{obstruents}]n'],
+             exception=[f'[{obstruents}mʍʷ]j?n'],
              description='Loss of unstressed vowels')
 
-    # /ɣ/ > /ɡ/ word-initially or before voiced consonants (needs to include /z/)
+    # /ɣ/ > /ɡ/ word-initially or before voiced consonants (not including /z/)
     word.multisub(
-        patterns=['^ɣ', rf'ɣ(?=[rlnmz])'],
+        patterns=['^ɣ', rf'ɣ(?=[rlnm])'],
         repls=['ɡ', 'ɡ'],
         description='/ɣ/ > /ɡ/ word-initially or before sonorants'
     )
@@ -55,11 +56,28 @@ def toGothic(word, pos='', regions=[], **kwargs):
     # /xʷ/ > /hʷ/ > /ʍ/
     word.sub('[hx]ʷ', 'ʍ', description='/xʷ/ > /hʷ/ > /ʍ/')
 
-    # /e/ raises to /i/ before velars
-    word.sub('e(?=[kɡɣx])', 'i', description='/e/ raises to /i/ before velars')
+    # /e/ raises to /i/ before velars or before two consonants (not before /r, h~x/)
+    word.sub(fr'e(?=(ð?[kɡɣxwβ])|([{consonants}][{consonants}]))', 'i', exception=['i[rhx]'], description='/e/ raises to /i/ before certain consonants')
+    word.sub('iw', 'iu̯')
+    
+    # Short /e/ > /ɛ/
+    word.sub('e(?!ː)', 'ɛ', description='Short /e/ > /ɛ/')
+
+    # # Final /oː/ > /a/
+    # word.sub('(?<!ˈ)o$', 'a', description='Final /oː/ > /a/')
 
     # Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'z'], description='Final obstruent devoicing')
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ð', 'z'], description='Final obstruent devoicing')
+
+    # Regressive voicing assimilation
+    devoice_map = defaultdict(lambda x: x+'̥')
+    devoice_map['ɡ'] = 'ɡ̊'
+    devoice_map['ɣ'] = 'ɣ̊'
+    word.set_rule(func=regressiveVoicingAssimilation,
+                  devoice_dict=devoice_map,
+                  exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'],
+                  description='Regressive voicing assimilation'
+    )
 
     return word
 

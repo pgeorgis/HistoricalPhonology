@@ -1,6 +1,6 @@
-Proto-Germanic > Swabian: 36.0% [90/250]
+Proto-Germanic > Swabian: 40.4% [103/255]
 Average 8.1 innovations
-Average similarity of predicted forms to etyma: 78.6%
+Average similarity of predicted forms to etyma: 80.87%
 
 Swabian phones: 22 consonants, 29 vowels
 Consonants: b, b̥͡f, d, f, h, j, kʰ, l, l̩, m, n, s, t, x, ç, ŋ, ɡ, ʁ, ʃ, ʋ, ʕ, ʦ
@@ -113,6 +113,40 @@ b̥rˈyɡ̊ɡ̊ > brˈyɡɡ	Voicing distinction lost on stops
 brˈyɡɡ > brˈyɡ	Loss of gemination
 brˈyɡ > bʁˈyɡ	/r/ > /ʁ/
 bʁˈyɡ		Final form
+
+<Proto-Germanic "bride": /brˈuːðiz/ <brūdiz>
+	>Swabian: /bʁˈao̯d/ <Braud> (9 changes)
+brˈuːðiz		Etymon
+STAGE 1: WEST GERMANIC
+brˈuːðiz > brˈuːð	Loss of /-iz/ suffix from singular nouns
+brˈuːð > brˈuːd	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈuːd > brˈuːt	High German consonant shift: /d/ > /t(t)/
+brˈuːt > b̥rˈuːt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: UPPER GERMAN
+b̥rˈuːt > b̥rˈau̯t	/uː/ > /au̯/
+STAGE 4: SWABIAN
+b̥rˈau̯t > b̥rˈao̯t	/au̯/ > /ao̯/
+b̥rˈao̯t > brˈao̯d	Voicing distinction lost on stops
+brˈao̯d > bʁˈao̯d	/r/ > /ʁ/
+bʁˈao̯d		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>Swabian: /bʁˈɔe̯d/ <broid> (10 changes)
+brˈɑi̯ðɑz		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑi̯ðɑz > brˈɑi̯ðɑ	Loss of word final /-z/ suffix
+brˈɑi̯ðɑ > brˈɑi̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑi̯ð > brˈɑi̯d	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈɑi̯d > brˈei̯d	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+brˈei̯d > brˈei̯t	High German consonant shift: /d/ > /t(t)/
+brˈei̯t > b̥rˈei̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: SWABIAN
+b̥rˈei̯t > b̥rˈɔe̯t	/ei̯/ > /ɔe̯/
+b̥rˈɔe̯t > brˈɔe̯d	Voicing distinction lost on stops
+brˈɔe̯d > bʁˈɔe̯d	/r/ > /ʁ/
+bʁˈɔe̯d		Final form
 
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
 	>Swabian: /bʁˈoːd/ <Brod> (8 changes)
@@ -497,7 +531,7 @@ dˈoxdəʁ > dˈoxdʌ	/əʁ/ > /ʌ/
 dˈoxdʌ		Final form
 
 <Proto-Germanic "dove": /dˈuːβɔ̃ː/ <dūbǭ>
-	>Swabian: */dˈuːb/ - /dˈao̯b/ <Daub> [-0.5]
+	>Swabian: /dˈao̯b/ <Daub> (12 changes)
 dˈuːβɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
@@ -510,11 +544,14 @@ tˈuːbɑː > tˈuːb̥ɑː	Upper High German consonant shift: /b, ɡ/ > /b̥, �
 STAGE 4: MIDDLE HIGH GERMAN
 tˈuːb̥ɑː > tˈuːb̥ɑ	Unstressed long vowels are shortened
 tˈuːb̥ɑ > tˈuːb̥ə	Unstressed vowels reduce to schwa
-STAGE 5: ALEMANNIC
-tˈuːb̥ə > tˈuːb̥	Loss of final schwa
-STAGE 6: SWABIAN
-tˈuːb̥ > dˈuːb	Voicing distinction lost on stops
-dˈuːb		Final form
+STAGE 5: UPPER GERMAN
+tˈuːb̥ə > tˈau̯b̥ə	/uː/ > /au̯/
+STAGE 6: ALEMANNIC
+tˈau̯b̥ə > tˈau̯b̥	Loss of final schwa
+STAGE 7: SWABIAN
+tˈau̯b̥ > tˈao̯b̥	/au̯/ > /ao̯/
+tˈao̯b̥ > dˈao̯b	Voicing distinction lost on stops
+dˈao̯b		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
 	>Swabian: /dˈɔe̯ɡ/ <Doig> (9 changes)
@@ -590,14 +627,17 @@ jˈuŋɡ̊ > jˈuŋɡ	Voicing distinction lost on stops
 jˈuŋɡ		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
-	>Swabian: */jˈuːʕ/ - /ˈiːʕ/ <ihr> [-0.4]
+	>Swabian: */jˈao̯ʕ/ - /ˈiːʕ/ <ihr> [-0.67]
 jˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuːz > jˈuːr	/z/ > /r/
-STAGE 2: SWABIAN
-jˈuːr > jˈuːʁ	/r/ > /ʁ/
-jˈuːʁ > jˈuːʕ	Post-vocalic /ʁ/ > /ʕ/
-jˈuːʕ		Final form
+STAGE 2: UPPER GERMAN
+jˈuːr > jˈau̯r	/uː/ > /au̯/
+STAGE 3: SWABIAN
+jˈau̯r > jˈao̯r	/au̯/ > /ao̯/
+jˈao̯r > jˈao̯ʁ	/r/ > /ʁ/
+jˈao̯ʁ > jˈao̯ʕ	Post-vocalic /ʁ/ > /ʕ/
+jˈao̯ʕ		Final form
 
 <Proto-Germanic "year": /jˈɛːrɑ̃/ <jērą>
 	>Swabian: /jˈɔːʕ/ <Johr> (5 changes)
@@ -859,14 +899,18 @@ lˈɛbəʁ > lˈɛbʌ	/əʁ/ > /ʌ/
 lˈɛbʌ		Final form
 
 <Proto-Germanic "louse": /lˈuːs/ <lūs>
-	>Swabian: */lˈuːs/ - /lˈao̯s/ <Laus> [-0.5]
+	>Swabian: /lˈao̯s/ <Laus> (5 changes)
 lˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
 lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
-STAGE 2: ALEMANNIC
-lˈuːz̥ > lˈuːs	/z/ merged with /s/
-lˈuːs		Final form
+STAGE 2: UPPER GERMAN
+lˈuːz̥ > lˈau̯z̥	/uː/ > /au̯/
+STAGE 3: ALEMANNIC
+lˈau̯z̥ > lˈau̯s	/z/ merged with /s/
+STAGE 4: SWABIAN
+lˈau̯s > lˈao̯s	/au̯/ > /ao̯/
+lˈao̯s		Final form
 
 <Proto-Germanic "land": /lˈɑndɑ̃/ <landą>
 	>Swabian: /lˈand/ <Land> (6 changes)
@@ -950,21 +994,29 @@ mˈyɡɡ > mˈyɡ	Loss of gemination
 mˈyɡ		Final form
 
 <Proto-Germanic "mouth": /mˈuːlɑ̃/ <mūlą>
-	>Swabian: */mˈuːl/ - /mˈao̯l/ <Maul> [-0.5]
+	>Swabian: /mˈao̯l/ <Maul> (3 changes)
 mˈuːlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-mˈuːl		Final form
+STAGE 2: UPPER GERMAN
+mˈuːl > mˈau̯l	/uː/ > /au̯/
+STAGE 3: SWABIAN
+mˈau̯l > mˈao̯l	/au̯/ > /ao̯/
+mˈao̯l		Final form
 
 <Proto-Germanic "mouse": /mˈuːs/ <mūs>
-	>Swabian: */mˈuːs/ - /mˈao̯s/ <Maus> [-0.5]
+	>Swabian: /mˈao̯s/ <Maus> (5 changes)
 mˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
 mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
-STAGE 2: ALEMANNIC
-mˈuːz̥ > mˈuːs	/z/ merged with /s/
-mˈuːs		Final form
+STAGE 2: UPPER GERMAN
+mˈuːz̥ > mˈau̯z̥	/uː/ > /au̯/
+STAGE 3: ALEMANNIC
+mˈau̯z̥ > mˈau̯s	/z/ merged with /s/
+STAGE 4: SWABIAN
+mˈau̯s > mˈao̯s	/au̯/ > /ao̯/
+mˈao̯s		Final form
 
 <Proto-Germanic "mice": /mˈuːsiz/ <mūsiz>
 	>Swabian: /mˈae̯s/ <Meis> (8 changes)
@@ -1346,6 +1398,24 @@ skˈis̻ > ʃˈis̻	/sk/ > /ʃʃ/
 STAGE 3: MIDDLE HIGH GERMAN
 ʃˈis̻ > ʃˈis	/s̻/ merged with /s/
 ʃˈis		Final form
+
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>Swabian: /ʃˈeb̥͡fa/ <schepfa> (11 changes)
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈɑpjɑn > skˈɑppjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+skˈɑppjɑn > skˈeppjɑn	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+skˈeppjɑn > skˈeppɑn	/j/ is lost following two consonants
+skˈeppɑn > skˈep͡fɑn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+skˈep͡fɑn > ʃˈep͡fɑn	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+ʃˈep͡fɑn > ʃˈep͡fən	Unstressed vowels reduce to schwa
+STAGE 4: SWABIAN
+ʃˈep͡fən > ʃˈeb̥͡fən	Voicing distinction lost on stops
+ʃˈeb̥͡fən > ʃˈeb̥͡fa	/-ən/ suffix > /-a/
+ʃˈeb̥͡fa		Final form
 
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>Swabian: */ʃˈaʕb̥͡f/ - /ʃˈaʕf/ <scharf> [-0.38]
@@ -1785,25 +1855,32 @@ sˈunə > sˈun	Loss of final schwa
 sˈun		Final form
 
 <Proto-Germanic "sour": /sˈuːrɑz/ <sūraz>
-	>Swabian: */sˈuːʕ/ - /sˈao̯ʌ/ <sauer> [-0.67]
+	>Swabian: */sˈao̯ʕ/ - /sˈao̯ʌ/ <sauer> [-0.17]
 sˈuːrɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːrɑz > sˈuːrɑ	Loss of word final /-z/ suffix
 sˈuːrɑ > sˈuːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: SWABIAN
-sˈuːr > sˈuːʁ	/r/ > /ʁ/
-sˈuːʁ > sˈuːʕ	Post-vocalic /ʁ/ > /ʕ/
-sˈuːʕ		Final form
+STAGE 2: UPPER GERMAN
+sˈuːr > sˈau̯r	/uː/ > /au̯/
+STAGE 3: SWABIAN
+sˈau̯r > sˈao̯r	/au̯/ > /ao̯/
+sˈao̯r > sˈao̯ʁ	/r/ > /ʁ/
+sˈao̯ʁ > sˈao̯ʕ	Post-vocalic /ʁ/ > /ʕ/
+sˈao̯ʕ		Final form
 
 <Proto-Germanic "sow": /sˈuːz/ <sūz>
-	>Swabian: */sˈuː/ - /sˈao̯/ <Sau> [-0.6]
+	>Swabian: /sˈao̯/ <Sau> (3 changes)
 sˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːz > sˈuː	Loss of /-z/ suffix
-sˈuː		Final form
+STAGE 2: UPPER GERMAN
+sˈuː > sˈau̯	/uː/ > /au̯/
+STAGE 3: SWABIAN
+sˈau̯ > sˈao̯	/au̯/ > /ao̯/
+sˈao̯		Final form
 
 <Proto-Germanic "suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>Swabian: */sˈuːɡa/ - /sˈao̯ɡa/ <sauga> [-0.43]
+	>Swabian: /sˈao̯ɡa/ <sauga> (8 changes)
 sˈuːɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1812,10 +1889,33 @@ sˈuːɣɑn > sˈuːɡɑn	/β, ɣ/ > /b, ɡ/ in all positions
 sˈuːɡɑn > sˈuːɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 sˈuːɡ̊ɑn > sˈuːɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: SWABIAN
-sˈuːɡ̊ən > sˈuːɡən	Voicing distinction lost on stops
-sˈuːɡən > sˈuːɡa	/-ən/ suffix > /-a/
-sˈuːɡa		Final form
+STAGE 4: UPPER GERMAN
+sˈuːɡ̊ən > sˈau̯ɡ̊ən	/uː/ > /au̯/
+STAGE 5: SWABIAN
+sˈau̯ɡ̊ən > sˈao̯ɡ̊ən	/au̯/ > /ao̯/
+sˈao̯ɡ̊ən > sˈao̯ɡən	Voicing distinction lost on stops
+sˈao̯ɡən > sˈao̯ɡa	/-ən/ suffix > /-a/
+sˈao̯ɡa		Final form
+
+<Proto-Germanic "soap": /sˈɑi̯pɔ̃ː/ <saipǭ>
+	>Swabian: /sˈɔe̯f/ <Soif> (9 changes)
+sˈɑi̯pɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑi̯pɔ̃ː > sˈɑi̯pɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+sˈɑi̯pɔ̃ > sˈɑi̯pɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+sˈɑi̯pɑː > sˈɑi̯ffɑː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈɑi̯ffɑː > sˈei̯ffɑː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 4: MIDDLE HIGH GERMAN
+sˈei̯ffɑː > sˈei̯ffɑ	Unstressed long vowels are shortened
+sˈei̯ffɑ > sˈei̯ffə	Unstressed vowels reduce to schwa
+STAGE 5: ALEMANNIC
+sˈei̯ffə > sˈei̯ff	Loss of final schwa
+STAGE 6: SWABIAN
+sˈei̯ff > sˈɔe̯ff	/ei̯/ > /ɔe̯/
+sˈɔe̯ff > sˈɔe̯f	Loss of gemination
+sˈɔe̯f		Final form
 
 <Proto-Germanic "soul": /sˈɑi̯wɑlu/ <saiwalu>
 	>Swabian: */sˈae̯l/ - /sˈeːl/ <Seel> [-0.33]
@@ -1989,6 +2089,27 @@ STAGE 4: EARLY NEW HIGH GERMAN
 STAGE 5: SWABIAN
 ʦˈɛːən > ʦˈɛːa	/-ən/ suffix > /-a/
 ʦˈɛːa		Final form
+
+<Proto-Germanic "tile": /tˈiɣulɔ̃ː/ <tigulǭ>
+	>Swabian: */ʦˈiɡəl/ - /ʦˈiːɡl̩/ <Ziegel> [-0.43]
+tˈiɣulɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈiɣulɔ̃ː > tˈiɣulɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈiɣulɔ̃ > tˈiɣulɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+tˈiɣulɑː > tʰˈiɣulɑː	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈiɣulɑː > ʦˈiɣulɑː	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈiɣulɑː > ʦˈiɡulɑː	/β, ɣ/ > /b, ɡ/ in all positions
+ʦˈiɡulɑː > ʦˈiɡ̊ulɑː	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 4: MIDDLE HIGH GERMAN
+ʦˈiɡ̊ulɑː > ʦˈiɡ̊ulɑ	Unstressed long vowels are shortened
+ʦˈiɡ̊ulɑ > ʦˈiɡ̊ələ	Unstressed vowels reduce to schwa
+STAGE 5: ALEMANNIC
+ʦˈiɡ̊ələ > ʦˈiɡ̊əl	Loss of final schwa
+STAGE 6: SWABIAN
+ʦˈiɡ̊əl > ʦˈiɡəl	Voicing distinction lost on stops
+ʦˈiɡəl		Final form
 
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
 	>Swabian: */ʦˈae̯d/ - /ʦˈəi̯d/ <Zeid> [-0.33]
@@ -2611,19 +2732,23 @@ hˈuŋɡəʁ > hˈuŋɡʌ	/əʁ/ > /ʌ/
 hˈuŋɡʌ		Final form
 
 <Proto-Germanic "house": /xˈuːsɑ̃/ <hūsą>
-	>Swabian: */hˈuːs/ - /hˈao̯s/ <Haus> [-0.5]
+	>Swabian: /hˈao̯s/ <Haus> (7 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
 hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
 hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
-STAGE 2: ALEMANNIC
-hˈuːz̥ > hˈuːs	/z/ merged with /s/
-hˈuːs		Final form
+STAGE 2: UPPER GERMAN
+hˈuːz̥ > hˈau̯z̥	/uː/ > /au̯/
+STAGE 3: ALEMANNIC
+hˈau̯z̥ > hˈau̯s	/z/ merged with /s/
+STAGE 4: SWABIAN
+hˈau̯s > hˈao̯s	/au̯/ > /ao̯/
+hˈao̯s		Final form
 
 <Proto-Germanic "skin": /xˈuːðiz/ <hūdiz>
-	>Swabian: */hˈuːd/ - /hˈao̯d/ <Haud> [-0.5]
+	>Swabian: /hˈao̯d/ <Haud> (7 changes)
 xˈuːðiz		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːðiz > xˈuːð	Loss of /-iz/ suffix from singular nouns
@@ -2631,9 +2756,12 @@ xˈuːð > hˈuːð	/x/ > /h/ except before obstruents or word-finally
 hˈuːð > hˈuːd	/ð/ > /d/
 STAGE 2: OLD HIGH GERMAN
 hˈuːd > hˈuːt	High German consonant shift: /d/ > /t(t)/
-STAGE 3: SWABIAN
-hˈuːt > hˈuːd	Voicing distinction lost on stops
-hˈuːd		Final form
+STAGE 3: UPPER GERMAN
+hˈuːt > hˈau̯t	/uː/ > /au̯/
+STAGE 4: SWABIAN
+hˈau̯t > hˈao̯t	/au̯/ > /ao̯/
+hˈao̯t > hˈao̯d	Voicing distinction lost on stops
+hˈao̯d		Final form
 
 <Proto-Germanic "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
 	>Swabian: */hˈɔe̯liɡ/ - /hˈae̯lɪɡ/ <heilig> [-0.25]
@@ -3563,13 +3691,17 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ˈofn̩		Final form
 
 <Proto-Germanic "out": /ˈuːt/ <ūt>
-	>Swabian: */ˈuːs/ - /ˈao̯s/ <aus> [-0.6]
+	>Swabian: /ˈao̯s/ <aus> (4 changes)
 ˈuːt		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈuːt > ˈuːs̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
 STAGE 2: MIDDLE HIGH GERMAN
 ˈuːs̻ > ˈuːs	/s̻/ merged with /s/
-ˈuːs		Final form
+STAGE 3: UPPER GERMAN
+ˈuːs > ˈau̯s	/uː/ > /au̯/
+STAGE 4: SWABIAN
+ˈau̯s > ˈao̯s	/au̯/ > /ao̯/
+ˈao̯s		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
 	>Swabian: */ˈybʌ/ - /ˈibʌ/ <iber> [-0.25]
@@ -4001,18 +4133,20 @@ dˈuʁʃd > dˈuʕʃd	Post-vocalic /ʁ/ > /ʕ/
 dˈuʕʃd		Final form
 
 <Proto-Germanic "thou": /θˈuː/ <þū>
-	>Swabian: /dˈuː/ <du> (3 changes)
+	>Swabian: */dˈao̯/ - /dˈuː/ <du> [-0.6]
 θˈuː		Etymon
 STAGE 1: OLD HIGH GERMAN
 θˈuː > dˈuː	/θ/ > /d/
 STAGE 2: UPPER GERMAN
-dˈuː > d̥ˈuː	Loss of voicing distinction on stops
+dˈuː > dˈau̯	/uː/ > /au̯/
+dˈau̯ > d̥ˈau̯	Loss of voicing distinction on stops
 STAGE 3: SWABIAN
-d̥ˈuː > dˈuː	Voicing distinction lost on stops
-dˈuː		Final form
+d̥ˈau̯ > d̥ˈao̯	/au̯/ > /ao̯/
+d̥ˈao̯ > dˈao̯	Voicing distinction lost on stops
+dˈao̯		Final form
 
 <Proto-Germanic "thumb": /θˈuːmɔːː/ <þūmô>
-	>Swabian: */dˈuːm/ - /dˈao̯m/ <Daum> [-0.5]
+	>Swabian: /dˈao̯m/ <Daum> (9 changes)
 θˈuːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
@@ -4022,15 +4156,17 @@ STAGE 3: MIDDLE HIGH GERMAN
 dˈuːmɔː > dˈuːmɔ	Unstressed long vowels are shortened
 dˈuːmɔ > dˈuːmə	Unstressed vowels reduce to schwa
 STAGE 4: UPPER GERMAN
-dˈuːmə > d̥ˈuːmə	Loss of voicing distinction on stops
+dˈuːmə > dˈau̯mə	/uː/ > /au̯/
+dˈau̯mə > d̥ˈau̯mə	Loss of voicing distinction on stops
 STAGE 5: ALEMANNIC
-d̥ˈuːmə > d̥ˈuːm	Loss of final schwa
+d̥ˈau̯mə > d̥ˈau̯m	Loss of final schwa
 STAGE 6: SWABIAN
-d̥ˈuːm > dˈuːm	Voicing distinction lost on stops
-dˈuːm		Final form
+d̥ˈau̯m > d̥ˈao̯m	/au̯/ > /ao̯/
+d̥ˈao̯m > dˈao̯m	Voicing distinction lost on stops
+dˈao̯m		Final form
 
 <Proto-Germanic "thousand": /θˈuːsundiː/ <þūsundī>
-	>Swabian: */dˈuːsənd/ - /dˈao̯sad/ <dausad> [-0.62]
+	>Swabian: */dˈao̯sənd/ - /dˈao̯sad/ <dausad> [-0.22]
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -4044,12 +4180,14 @@ STAGE 4: MIDDLE HIGH GERMAN
 dˈuːzunt > dˈuːzənt	Unstressed vowels reduce to schwa
 dˈuːzənt > dˈuːzənd	/nt/ revoices to /nd/
 STAGE 5: UPPER GERMAN
-dˈuːzənd > d̥ˈuːzənd̥	Loss of voicing distinction on stops
+dˈuːzənd > dˈau̯zənd	/uː/ > /au̯/
+dˈau̯zənd > d̥ˈau̯zənd̥	Loss of voicing distinction on stops
 STAGE 6: ALEMANNIC
-d̥ˈuːzənd̥ > d̥ˈuːsənd̥	/z/ merged with /s/
+d̥ˈau̯zənd̥ > d̥ˈau̯sənd̥	/z/ merged with /s/
 STAGE 7: SWABIAN
-d̥ˈuːsənd̥ > dˈuːsənd	Voicing distinction lost on stops
-dˈuːsənd		Final form
+d̥ˈau̯sənd̥ > d̥ˈao̯sənd̥	/au̯/ > /ao̯/
+d̥ˈao̯sənd̥ > dˈao̯sənd	Voicing distinction lost on stops
+dˈao̯sənd		Final form
 
 <Proto-Germanic "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
 	>Swabian: /dˈaŋɡa/ <danga> (9 changes)

@@ -1,6 +1,6 @@
-Middle High German > Luxembourgish: 25.6% [71/277]
+Middle High German > Luxembourgish: 25.7% [73/284]
 Average 3.5 innovations
-Average similarity of predicted forms to etyma: 72.17%
+Average similarity of predicted forms to etyma: 72.3%
 
 Luxembourgish phones: 32 consonants, 26 vowels
 Consonants: b, d, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, pʰ, s, t, tʰ, v, v̥, w, z, z̥, ŋ, ɕ, ɡ, ɡ̊, ɣ̊, ʀ, ʃ, ʑ, ʦ, χ
@@ -34,6 +34,15 @@ blˈutən		Final form
 blˈɑt		Etymon
 blˈɑt		Final form
 
+<Middle High German "broad": /brˈei̯t/ <breit>
+	>Luxembourgish: */bʀˈeːt/ - /bʀˈeːd̥/ <breet> [-0.29]
+brˈei̯t		Etymon
+STAGE 1: NEW HIGH GERMAN
+brˈei̯t > brˈeːt	/ei̯/ > /eː/
+STAGE 2: CENTRAL FRANCONIAN
+brˈeːt > bʀˈeːt	/r/ > /ʀ/
+bʀˈeːt		Final form
+
 <Middle High German "bread": /brˈoːt/ <brôt>
 	>Luxembourgish: */bʀˈəʊ̯t/ - /bʀˈəʊ̯d̥/ <Brout> [-0.25]
 brˈoːt		Etymon
@@ -60,6 +69,15 @@ STAGE 2: LUXEMBOURGISH
 bʀˈuə̯dəʀ > bʀˈudəʀ	/uə̯/ > /u/
 bʀˈudəʀ > bʀˈudɐ	/ʀ/ is vocalized and/or lengthens preceding vowel
 bʀˈudɐ		Final form
+
+<Middle High German "bride": /brˈuːt/ <brūt>
+	>Luxembourgish: */bʀˈæːʊ̯t/ - /bʀˈæːʊ̯d̥/ <Braut> [-0.22]
+brˈuːt		Etymon
+STAGE 1: CENTRAL FRANCONIAN
+brˈuːt > bʀˈuːt	/r/ > /ʀ/
+STAGE 2: LUXEMBOURGISH
+bʀˈuːt > bʀˈæːʊ̯t	Diphthongization of long vowels
+bʀˈæːʊ̯t		Final form
 
 <Middle High German "brew": /brˈuːwən/ <brûwen>
 	>Luxembourgish: */bʀˈɑʊ̯vən/ - /bʀˈɑʊ̯ən/ <brauen> [-0.11]
@@ -519,15 +537,15 @@ STAGE 1: LUXEMBOURGISH
 kʰnˈiə̯ > kʰnˈɜɪ̯	/iə̯/ > /ɜɪ̯/
 kʰnˈɜɪ̯		Final form
 
-<Middle High German "come": /kʰwˈɛmɑn/ <queman>
-	>Luxembourgish: */kʰvˈiə̯mɑn/ - /kʰˈomən/ <kommen> [-0.5]
-kʰwˈɛmɑn		Etymon
+<Middle High German "come": /kʰwˈɛmən/ <queman>
+	>Luxembourgish: */kʰvˈiə̯mən/ - /kʰˈomən/ <kommen> [-0.4]
+kʰwˈɛmən		Etymon
 STAGE 1: NEW HIGH GERMAN
-kʰwˈɛmɑn > kʰʋˈɛmɑn	/w/ > /ʋ/
+kʰwˈɛmən > kʰʋˈɛmən	/w/ > /ʋ/
 STAGE 2: LUXEMBOURGISH
-kʰʋˈɛmɑn > kʰvˈɛmɑn	/ʋ/ > /v/~/w/
-kʰvˈɛmɑn > kʰvˈiə̯mɑn	Short /ɛ/ > /iə̯/
-kʰvˈiə̯mɑn		Final form
+kʰʋˈɛmən > kʰvˈɛmən	/ʋ/ > /v/~/w/
+kʰvˈɛmən > kʰvˈiə̯mən	Short /ɛ/ > /iə̯/
+kʰvˈiə̯mən		Final form
 
 <Middle High German "ken": /kʰˈennən/ <kennen>
 	>Luxembourgish: */kʰˈənən/ - /kʰˈenən/ <kennen> [-0.14]
@@ -1058,6 +1076,17 @@ STAGE 3: LUXEMBOURGISH
 spʀˈɑx > spʀˈɑχ	/x/ > /χ/
 spʀˈɑχ		Final form
 
+<Middle High German "soap": /sˈei̯fə/ <seife>
+	>Luxembourgish: /zˈeːf/ <Seef> (3 changes)
+sˈei̯fə		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈei̯fə > zˈei̯fə	Initial and intervocalic /s/ > /z/
+STAGE 2: NEW HIGH GERMAN
+zˈei̯fə > zˈeːfə	/ei̯/ > /eː/
+STAGE 3: CENTRAL FRANCONIAN
+zˈeːfə > zˈeːf	Loss of final schwa
+zˈeːf		Final form
+
 <Middle High German "sea": /sˈeː/ <sê>
 	>Luxembourgish: */zˈeː/ - /zˈɜɪ̯/ <Séi> [-0.6]
 sˈeː		Etymon
@@ -1500,6 +1529,11 @@ vʀˈyːnd̥ > vʀˈɔʏ̯nd̥	Diphthongization of long vowels
 vʀˈɔʏ̯nd̥ > vʀˈɑɪ̯nd̥	Front round vowels are unrounded
 vʀˈɑɪ̯nd̥ > vʀˈənd̥	/ɛD, eD, ɑɪ̯D/ > /əD/
 vʀˈənd̥		Final form
+
+<Middle High German "field": /vˈeld̥/ <veld>
+	>Luxembourgish: */vˈeld̥/ - /fˈɛld̥/ <Feld> [-0.33]
+vˈeld̥		Etymon
+vˈeld̥		Final form
 
 <Middle High German "find": /vˈindən/ <vinden>
 	>Luxembourgish: */vˈɑnən/ - /fˈɑnən/ <fannen> [-0.17]
@@ -2092,6 +2126,11 @@ STAGE 1: NEW HIGH GERMAN
 ʃtˈei̯n > ʃtˈeːn	/ei̯/ > /eː/
 ʃtˈeːn		Final form
 
+<Middle High German "steal": /ʃtˈelən/ <stelan>
+	>Luxembourgish: */ʃtˈelən/ - /ʃtˈiə̯lən/ <stielen> [-0.33]
+ʃtˈelən		Etymon
+ʃtˈelən		Final form
+
 <Middle High German "storm": /ʃtˈurm/ <sturm>
 	>Luxembourgish: /ʃtˈuːɐm/ <Stuerm> (4 changes)
 ʃtˈurm		Etymon
@@ -2237,6 +2276,13 @@ STAGE 2: LUXEMBOURGISH
 ʃˈøːn > ʃˈɜɪ̯n	Diphthongization of long vowels
 ʃˈɜɪ̯n		Final form
 
+<Middle High German "shape": /ʃˈɑffən/ <schaffen>
+	>Luxembourgish: /ʃˈɑfən/ <schaffen> (1 changes)
+ʃˈɑffən		Etymon
+STAGE 1: NEW HIGH GERMAN
+ʃˈɑffən > ʃˈɑfən	Loss of gemination
+ʃˈɑfən		Final form
+
 <Middle High German "sharp": /ʃˈɑrp͡f/ <scharpf>
 	>Luxembourgish: */ʃˈaːp͡f/ - /ʃˈaːf/ <schaarf> [-0.29]
 ʃˈɑrp͡f		Etymon
@@ -2308,6 +2354,18 @@ STAGE 1: EARLY NEW HIGH GERMAN
 STAGE 2: CENTRAL FRANCONIAN
 ʦˈeːə > ʦˈeː	Loss of final schwa
 ʦˈeː		Final form
+
+<Middle High German "tile": /ʦˈiə̯ɡəl/ <ziegel>
+	>Luxembourgish: */ʦˈɜɪ̯l/ - /ʦˈil/ <Zill> [-0.5]
+ʦˈiə̯ɡəl		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+ʦˈiə̯ɡəl > ʦˈiə̯ɡl	Schwa elided between licit consonants
+ʦˈiə̯ɡl > ʦˈiə̯ɡl̩	Syllabification of nasals and /l/
+STAGE 2: CENTRAL FRANCONIAN
+ʦˈiə̯ɡl̩ > ʦˈiə̯jl	/ɣ~ɡ/ > /j/
+STAGE 3: LUXEMBOURGISH
+ʦˈiə̯jl > ʦˈɜɪ̯l	/iə̯/ > /ɜɪ̯/
+ʦˈɜɪ̯l		Final form
 
 <Middle High German "time": /ʦˈiːt/ <zît>
 	>Luxembourgish: /ʦˈæːɪ̯t/ <Zäit> (1 changes)

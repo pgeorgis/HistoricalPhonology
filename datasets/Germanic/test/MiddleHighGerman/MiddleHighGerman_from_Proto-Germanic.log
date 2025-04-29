@@ -1,10 +1,10 @@
-Proto-Germanic > Middle High German: 55.4% [160/289]
+Proto-Germanic > Middle High German: 54.5% [162/297]
 Average 5.1 innovations
-Average similarity of predicted forms to etyma: 89.17%
+Average similarity of predicted forms to etyma: 88.94%
 
-Middle High German phones: 26 consonants, 28 vowels
+Middle High German phones: 26 consonants, 27 vowels
 Consonants: b, b̥, d, d̥, f, h, j, k, kʰ, l, m, n, p, p͡f, r, s, s̻, t, v, w, x, ŋ, ɡ, ɡ̊, ʃ, ʦ
-Vowels: i, ou̯, oː, ɑ, ɑː, ə, ɛ, ˈe, ˈei̯, ˈeː, ˈi, ˈiə̯, ˈiː, ˈo, ˈou̯, ˈoː, ˈu, ˈuə̯, ˈuː, ˈy, ˈyə̯, ˈyː, ˈæː, ˈøy̯, ˈøː, ˈɑ, ˈɑː, ˈɛ
+Vowels: i, ou̯, oː, ɑː, ə, ɛ, ˈe, ˈei̯, ˈeː, ˈi, ˈiə̯, ˈiː, ˈo, ˈou̯, ˈoː, ˈu, ˈuə̯, ˈuː, ˈy, ˈyə̯, ˈyː, ˈæː, ˈøy̯, ˈøː, ˈɑ, ˈɑː, ˈɛ
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
 	>Middle High German: */blˈɑtt/ - /blˈɑt/ <blat> [-0.17]
@@ -96,6 +96,28 @@ STAGE 4: MIDDLE HIGH GERMAN
 brˈykkɑː > brˈykkɑ	Unstressed long vowels are shortened
 brˈykkɑ > brˈykkə	Unstressed vowels reduce to schwa
 brˈykkə		Final form
+
+<Proto-Germanic "bride": /brˈuːðiz/ <brūdiz>
+	>Middle High German: /brˈuːt/ <brūt> (3 changes)
+brˈuːðiz		Etymon
+STAGE 1: WEST GERMANIC
+brˈuːðiz > brˈuːð	Loss of /-iz/ suffix from singular nouns
+brˈuːð > brˈuːd	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈuːd > brˈuːt	High German consonant shift: /d/ > /t(t)/
+brˈuːt		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>Middle High German: /brˈei̯t/ <breit> (5 changes)
+brˈɑi̯ðɑz		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑi̯ðɑz > brˈɑi̯ðɑ	Loss of word final /-z/ suffix
+brˈɑi̯ðɑ > brˈɑi̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑi̯ð > brˈɑi̯d	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈɑi̯d > brˈei̯d	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+brˈei̯d > brˈei̯t	High German consonant shift: /d/ > /t(t)/
+brˈei̯t		Final form
 
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
 	>Middle High German: /brˈoːt/ <brôt> (4 changes)
@@ -530,7 +552,7 @@ kʰnˈoʦɔ > kʰnˈoʦə	Unstressed vowels reduce to schwa
 kʰnˈoʦə		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Middle High German: */kʰˈɛmən/ - /kʰwˈɛmɑn/ <queman> [-0.25]
+	>Middle High German: */kʰˈɛmən/ - /kʰwˈɛmən/ <queman> [-0.12]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1233,6 +1255,21 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʃˈis̻ > ʃˈis	/s̻/ merged with /s/
 ʃˈis		Final form
 
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>Middle High German: */ʃˈep͡fən/ - /ʃˈɑffən/ <schaffen> [-0.38]
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈɑpjɑn > skˈɑppjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+skˈɑppjɑn > skˈeppjɑn	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+skˈeppjɑn > skˈeppɑn	/j/ is lost following two consonants
+skˈeppɑn > skˈep͡fɑn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+skˈep͡fɑn > ʃˈep͡fɑn	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+ʃˈep͡fɑn > ʃˈep͡fən	Unstressed vowels reduce to schwa
+ʃˈep͡fən		Final form
+
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>Middle High German: /ʃˈɑrp͡f/ <scharpf> (5 changes)
 skˈɑrpɑz		Etymon
@@ -1340,6 +1377,18 @@ sprˈɑːxxu > ʃprˈɑːxxu	/s/ > /ʃ/ before another consonant in syllable ons
 STAGE 2: MIDDLE HIGH GERMAN
 ʃprˈɑːxxu > ʃprˈɑːxxə	Unstressed vowels reduce to schwa
 ʃprˈɑːxxə		Final form
+
+<Proto-Germanic "steal": /stˈelɑnɑ̃/ <stelaną>
+	>Middle High German: */ʃtˈɛlən/ - /ʃtˈelən/ <stelan> [-0.14]
+stˈelɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+stˈelɑnɑ̃ > stˈelɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+stˈelɑn > stˈɛlɑn	/e/ > /ɛ/
+stˈɛlɑn > ʃtˈɛlɑn	/s/ > /ʃ/ before another consonant in syllable onset
+STAGE 3: MIDDLE HIGH GERMAN
+ʃtˈɛlɑn > ʃtˈɛlən	Unstressed vowels reduce to schwa
+ʃtˈɛlən		Final form
 
 <Proto-Germanic "star": /stˈernɔ̃ː/ <sternǭ>
 	>Middle High German: /ʃtˈɛrnə/ <stërne> (6 changes)
@@ -1618,6 +1667,21 @@ STAGE 3: MIDDLE HIGH GERMAN
 sˈuːɡɑn > sˈuːɡən	Unstressed vowels reduce to schwa
 sˈuːɡən		Final form
 
+<Proto-Germanic "soap": /sˈɑi̯pɔ̃ː/ <saipǭ>
+	>Middle High German: */sˈei̯ffə/ - /sˈei̯fə/ <seife> [-0.12]
+sˈɑi̯pɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑi̯pɔ̃ː > sˈɑi̯pɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+sˈɑi̯pɔ̃ > sˈɑi̯pɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+sˈɑi̯pɑː > sˈɑi̯ffɑː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈɑi̯ffɑː > sˈei̯ffɑː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 4: MIDDLE HIGH GERMAN
+sˈei̯ffɑː > sˈei̯ffɑ	Unstressed long vowels are shortened
+sˈei̯ffɑ > sˈei̯ffə	Unstressed vowels reduce to schwa
+sˈei̯ffə		Final form
+
 <Proto-Germanic "sea": /sˈɑi̯wiz/ <saiwiz>
 	>Middle High German: /sˈeː/ <sê> (2 changes)
 sˈɑi̯wiz		Etymon
@@ -1752,6 +1816,22 @@ tʰˈɛhun > ʦˈɛhun	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ 
 STAGE 3: MIDDLE HIGH GERMAN
 ʦˈɛhun > ʦˈɛhən	Unstressed vowels reduce to schwa
 ʦˈɛhən		Final form
+
+<Proto-Germanic "tile": /tˈiɣulɔ̃ː/ <tigulǭ>
+	>Middle High German: */ʦˈiɡələ/ - /ʦˈiə̯ɡəl/ <ziegel> [-0.38]
+tˈiɣulɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈiɣulɔ̃ː > tˈiɣulɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈiɣulɔ̃ > tˈiɣulɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+tˈiɣulɑː > tʰˈiɣulɑː	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈiɣulɑː > ʦˈiɣulɑː	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈiɣulɑː > ʦˈiɡulɑː	/β, ɣ/ > /b, ɡ/ in all positions
+STAGE 4: MIDDLE HIGH GERMAN
+ʦˈiɡulɑː > ʦˈiɡulɑ	Unstressed long vowels are shortened
+ʦˈiɡulɑ > ʦˈiɡələ	Unstressed vowels reduce to schwa
+ʦˈiɡələ		Final form
 
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
 	>Middle High German: /ʦˈiːt/ <zît> (5 changes)
@@ -2760,6 +2840,21 @@ frˈou̯ɑː > frˈou̯ɑ	Unstressed long vowels are shortened
 frˈou̯ɑ > frˈou̯ə	Unstressed vowels reduce to schwa
 frˈou̯ə		Final form
 
+<Proto-Germanic "field": /ɸˈelθuz/ <felþuz>
+	>Middle High German: */fˈild̥/ - /vˈeld̥/ <veld> [-0.33]
+ɸˈelθuz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈelθuz > ɸˈelθu	Loss of /-z/ suffix
+ɸˈelθu > fˈelθu	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈelθu > fˈɛlθu	/e/ > /ɛ/
+fˈɛlθu > fˈɛlθ	Loss of /-u, -i/ suffixes
+fˈɛlθ > fˈɛld	/θ/ > /d/
+fˈɛld > fˈild	/e/ > /i/ before tautosyllabic /lC/ [UNCERTAIN]
+STAGE 3: MIDDLE HIGH GERMAN
+fˈild > fˈild̥	Allophonic final obstruent devoicing
+fˈild̥		Final form
+
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
 	>Middle High German: */fˈiə̯r/ - /vˈiə̯r/ <vier> [-0.17]
 ɸˈeðwɔːr		Etymon
@@ -3066,6 +3161,22 @@ STAGE 2: MIDDLE HIGH GERMAN
 STAGE 1: OLD HIGH GERMAN
 ˈupp > ˈup͡f	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 ˈup͡f		Final form
+
+<Proto-Germanic "otter": /ˈutrɑz/ <utraz>
+	>Middle High German: */ˈossər/ - /ˈottər/ <otter> [-0.33]
+ˈutrɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈutrɑz > ˈotrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈotrɑz > ˈotrɑ	Loss of /-z/ suffix
+ˈotrɑ > ˈotr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+ˈotr > ˈotar	/a/ inserted to break up illegal clusters
+ˈotar > ˈos̻s̻ar	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+ˈos̻s̻ar > ˈos̻s̻ər	Unstressed vowels reduce to schwa
+ˈos̻s̻ər > ˈossər	/s̻/ merged with /s/
+ˈossər		Final form
 
 <Proto-Germanic "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
 	>Middle High German: */ˈowwlə/ - /ˈyːlə/ <iule> [-0.5]

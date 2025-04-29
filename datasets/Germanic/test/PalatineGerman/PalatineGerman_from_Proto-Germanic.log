@@ -1,10 +1,10 @@
-Proto-Germanic > Palatine German: 42.8% [122/285]
-Average 7.9 innovations
-Average similarity of predicted forms to etyma: 82.17%
+Proto-Germanic > Palatine German: 46.4% [136/293]
+Average 7.8 innovations
+Average similarity of predicted forms to etyma: 82.93%
 
-Palatine German phones: 19 consonants, 28 vowels
+Palatine German phones: 19 consonants, 27 vowels
 Consonants: b̥, d̥, f, h, j, kʰ, l, l̩, m, n, r, s, x, ŋ, ɡ̊, ɣ̊, ʃ, ʣ̥, β
-Vowels: eː, ɐ, ɑ, ə, ɪ, ˈau̯, ˈau̯̯, ˈaɪ̯, ˈeː, ˈẽː, ˈi, ˈiː, ˈĩː, ˈo, ˈoː, ˈõː, ˈu, ˈuː, ˈɑ, ˈɑː, ˈɑːɪ̯, ˈɑ̃ɪ̯, ˈɑ̃ː, ˈɔ, ˈɛ, ˈɛː, ˈɛ̃ː, ˈɪ
+Vowels: eː, ɐ, ɑ, ə, ɪ, ˈau̯, ˈaɪ̯, ˈeː, ˈẽː, ˈi, ˈiː, ˈĩː, ˈo, ˈoː, ˈõː, ˈu, ˈuː, ˈɑ, ˈɑː, ˈɑːɪ̯, ˈɑ̃ɪ̯, ˈɑ̃ː, ˈɔ, ˈɛ, ˈɛː, ˈɛ̃ː, ˈɪ
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
 	>Palatine German: */b̥lˈoːd̥/ - /b̥lˈɑːd̥/ <Blaat> [-0.12]
@@ -124,6 +124,38 @@ STAGE 7: PALATINE GERMAN (PFÄLZISCH)
 brˈɪɡ̊ > b̥rˈɪɡ̊	All lenes become voiceless
 b̥rˈɪɡ̊ > b̥rˈɪɣ̊	Postvocalic /ɡ/ > /ɣ/
 b̥rˈɪɣ̊		Final form
+
+<Proto-Germanic "bride": /brˈuːðiz/ <brūdiz>
+	>Palatine German: /b̥rˈau̯d̥/ <Braut> (6 changes)
+brˈuːðiz		Etymon
+STAGE 1: WEST GERMANIC
+brˈuːðiz > brˈuːð	Loss of /-iz/ suffix from singular nouns
+brˈuːð > brˈuːd	/ð/ > /d/
+STAGE 2: MIDDLE HIGH GERMAN
+brˈuːd > brˈuːd̥	Allophonic final obstruent devoicing
+STAGE 3: RHINE FRANCONIAN
+brˈuːd̥ > brˈaʊ̯d̥	/uː/ > /aʊ̯/
+STAGE 4: PALATINE GERMAN (PFÄLZISCH)
+brˈaʊ̯d̥ > brˈau̯d̥	/ʊ/ > /u/
+brˈau̯d̥ > b̥rˈau̯d̥	All lenes become voiceless
+b̥rˈau̯d̥		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>Palatine German: /b̥rˈeːd̥/ <breed> (7 changes)
+brˈɑi̯ðɑz		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑi̯ðɑz > brˈɑi̯ðɑ	Loss of word final /-z/ suffix
+brˈɑi̯ðɑ > brˈɑi̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑi̯ð > brˈɑi̯d	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈɑi̯d > brˈei̯d	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 3: MIDDLE HIGH GERMAN
+brˈei̯d > brˈei̯d̥	Allophonic final obstruent devoicing
+STAGE 4: NEW HIGH GERMAN
+brˈei̯d̥ > brˈeːd̥	/ei̯/ > /eː/
+STAGE 5: PALATINE GERMAN (PFÄLZISCH)
+brˈeːd̥ > b̥rˈeːd̥	All lenes become voiceless
+b̥rˈeːd̥		Final form
 
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
 	>Palatine German: /b̥rˈoːd̥/ <Brot> (5 changes)
@@ -539,7 +571,7 @@ dˈɔxdɐ > d̥ˈɔxd̥ɐ	All lenes become voiceless
 d̥ˈɔxd̥ɐ		Final form
 
 <Proto-Germanic "dove": /dˈuːβɔ̃ː/ <dūbǭ>
-	>Palatine German: */d̥ˈaʊ̯v̥/ - /d̥ˈau̯b̥/ <Daub> [-0.25]
+	>Palatine German: */d̥ˈau̯v̥/ - /d̥ˈau̯b̥/ <Daub> [-0.12]
 dˈuːβɔ̃ː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 dˈuːβɔ̃ː > dˈuːβɔ̃	Long vowels are shortened in unstressed syllables
@@ -555,8 +587,9 @@ dˈuːvə > dˈuːv	Final /ə/ lost
 dˈuːv > dˈuːv̥	Allophonic final obstruent devoicing
 dˈuːv̥ > dˈaʊ̯v̥	/uː/ > /aʊ̯/
 STAGE 6: PALATINE GERMAN (PFÄLZISCH)
-dˈaʊ̯v̥ > d̥ˈaʊ̯v̥	All lenes become voiceless
-d̥ˈaʊ̯v̥		Final form
+dˈaʊ̯v̥ > dˈau̯v̥	/ʊ/ > /u/
+dˈau̯v̥ > d̥ˈau̯v̥	All lenes become voiceless
+d̥ˈau̯v̥		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
 	>Palatine German: */d̥ˈeːɣ̊/ - /d̥ˈɛːʃ/ <Dääg> [-0.43]
@@ -642,14 +675,16 @@ jˈuŋ > jˈʊŋ	Short high and mid vowels laxen and/or lower
 jˈʊŋ		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
-	>Palatine German: */jˈaʊ̯ɐ/ - /ˈeːɐ/ <ehr> [-0.67]
+	>Palatine German: */jˈau̯ɐ/ - /ˈeːɐ/ <ehr> [-0.67]
 jˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 jˈuːz > jˈuːr	/z/ > /r/
 STAGE 2: RHINE FRANCONIAN
 jˈuːr > jˈaʊ̯r	/uː/ > /aʊ̯/
 jˈaʊ̯r > jˈaʊ̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-jˈaʊ̯ɐ		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+jˈaʊ̯ɐ > jˈau̯ɐ	/ʊ/ > /u/
+jˈau̯ɐ		Final form
 
 <Proto-Germanic "year": /jˈɛːrɑ̃/ <jērą>
 	>Palatine German: /jˈoːɐ/ <Johr> (5 changes)
@@ -1027,7 +1062,7 @@ lˈɛːvər > lˈɛːvɐ	Postvocalic /r/ is vocalized to /ʀ/
 lˈɛːvɐ		Final form
 
 <Proto-Germanic "louse": /lˈuːs/ <lūs>
-	>Palatine German: */lˈaʊ̯s/ - /lˈau̯s/ <Laus> [-0.17]
+	>Palatine German: /lˈau̯s/ <Laus> (5 changes)
 lˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
@@ -1035,7 +1070,9 @@ lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: RHINE FRANCONIAN
 lˈuːz̥ > lˈaʊ̯z̥	/uː/ > /aʊ̯/
 lˈaʊ̯z̥ > lˈaʊ̯s	/z/ > /s/
-lˈaʊ̯s		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+lˈaʊ̯s > lˈau̯s	/ʊ/ > /u/
+lˈau̯s		Final form
 
 <Proto-Germanic "lamb": /lˈɑmbɑz/ <lambaz>
 	>Palatine German: /lˈɑm/ <Lamm> (5 changes)
@@ -1157,16 +1194,18 @@ mˈɪɡ̊ > mˈɪɣ̊	Postvocalic /ɡ/ > /ɣ/
 mˈɪɣ̊		Final form
 
 <Proto-Germanic "mouth": /mˈuːlɑ̃/ <mūlą>
-	>Palatine German: */mˈaʊ̯l/ - /mˈau̯l/ <Maul> [-0.17]
+	>Palatine German: /mˈau̯l/ <Maul> (3 changes)
 mˈuːlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: RHINE FRANCONIAN
 mˈuːl > mˈaʊ̯l	/uː/ > /aʊ̯/
-mˈaʊ̯l		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+mˈaʊ̯l > mˈau̯l	/ʊ/ > /u/
+mˈau̯l		Final form
 
 <Proto-Germanic "mouse": /mˈuːs/ <mūs>
-	>Palatine German: */mˈaʊ̯s/ - /mˈau̯s/ <Maus> [-0.17]
+	>Palatine German: /mˈau̯s/ <Maus> (5 changes)
 mˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
@@ -1174,7 +1213,9 @@ mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: RHINE FRANCONIAN
 mˈuːz̥ > mˈaʊ̯z̥	/uː/ > /aʊ̯/
 mˈaʊ̯z̥ > mˈaʊ̯s	/z/ > /s/
-mˈaʊ̯s		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+mˈaʊ̯s > mˈau̯s	/ʊ/ > /u/
+mˈau̯s		Final form
 
 <Proto-Germanic "mice": /mˈuːsiz/ <mūsiz>
 	>Palatine German: /mˈaɪ̯s/ <Mais> (10 changes)
@@ -1654,6 +1695,28 @@ STAGE 4: RHINE FRANCONIAN
 ʃˈis > ʃˈɪs	Short high and mid vowels laxen and/or lower
 ʃˈɪs		Final form
 
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>Palatine German: */ʃˈɛb̥ə/ - /ʃˈɑfə/ <schaffe> [-0.5]
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈɑpjɑn > skˈɑppjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+skˈɑppjɑn > skˈeppjɑn	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+skˈeppjɑn > skˈeppɑn	/j/ is lost following two consonants
+skˈeppɑn > ʃˈeppɑn	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+ʃˈeppɑn > ʃˈeppən	Unstressed vowels reduce to schwa
+STAGE 4: NEW HIGH GERMAN
+ʃˈeppən > ʃˈepən	Loss of gemination
+STAGE 5: RHINE FRANCONIAN
+ʃˈepən > ʃˈɛpən	Short high and mid vowels laxen and/or lower
+ʃˈɛpən > ʃˈɛpə	Loss of word-final /n/ after vowels
+ʃˈɛpə > ʃˈɛbə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 6: PALATINE GERMAN (PFÄLZISCH)
+ʃˈɛbə > ʃˈɛb̥ə	All lenes become voiceless
+ʃˈɛb̥ə		Final form
+
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>Palatine German: */ʃˈɑɐb̥͡f/ - /ʃˈɑɐf/ <scharf> [-0.38]
 skˈɑrpɑz		Etymon
@@ -1803,6 +1866,25 @@ STAGE 5: PALATINE GERMAN (PFÄLZISCH)
 ʃbrˈɔːx > ʃbrˈoːx	/ɔː/ > /oː/
 ʃbrˈoːx > ʃb̥rˈoːx	All lenes become voiceless
 ʃb̥rˈoːx		Final form
+
+<Proto-Germanic "steal": /stˈelɑnɑ̃/ <stelaną>
+	>Palatine German: /ʃd̥ˈɛːlə/ <stehle> (8 changes)
+stˈelɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+stˈelɑnɑ̃ > stˈelɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+stˈelɑn > stˈɛlɑn	/e/ > /ɛ/
+stˈɛlɑn > ʃtˈɛlɑn	/s/ > /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃtˈɛlɑn > ʃtˈɛlən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʃtˈɛlən > ʃtˈɛːlən	Stressed short vowels lengthen in open syllables
+STAGE 5: RHINE FRANCONIAN
+ʃtˈɛːlən > ʃtˈɛːlə	Loss of word-final /n/ after vowels
+ʃtˈɛːlə > ʃdˈɛːlə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 6: PALATINE GERMAN (PFÄLZISCH)
+ʃdˈɛːlə > ʃd̥ˈɛːlə	All lenes become voiceless
+ʃd̥ˈɛːlə		Final form
 
 <Proto-Germanic "star": /stˈernɔ̃ː/ <sternǭ>
 	>Palatine German: */ʃd̥ˈɛɐnə/ - /ʃd̥ˈɛɐn/ <Stern> [-0.12]
@@ -2148,7 +2230,7 @@ sˈoːmər > sˈoːmɐ	Postvocalic /r/ is vocalized to /ʀ/
 sˈoːmɐ		Final form
 
 <Proto-Germanic "son": /sˈunuz/ <sunuz>
-	>Palatine German: */sˈaʊ̯nə/ - /sˈõː/ <Sohⁿ> [-0.71]
+	>Palatine German: */sˈau̯nə/ - /sˈõː/ <Sohⁿ> [-0.71]
 sˈunuz		Etymon
 STAGE 1: WEST GERMANIC
 sˈunuz > sˈunu	Loss of /-z/ suffix
@@ -2158,10 +2240,12 @@ STAGE 3: EARLY NEW HIGH GERMAN
 sˈunə > sˈuːnə	Stressed short vowels lengthen in open syllables
 STAGE 4: RHINE FRANCONIAN
 sˈuːnə > sˈaʊ̯nə	/uː/ > /aʊ̯/
-sˈaʊ̯nə		Final form
+STAGE 5: PALATINE GERMAN (PFÄLZISCH)
+sˈaʊ̯nə > sˈau̯nə	/ʊ/ > /u/
+sˈau̯nə		Final form
 
 <Proto-Germanic "sour": /sˈuːrɑz/ <sūraz>
-	>Palatine German: */sˈaʊ̯ɐ/ - /sˈau̯ɐ/ <sauer> [-0.17]
+	>Palatine German: /sˈau̯ɐ/ <sauer> (5 changes)
 sˈuːrɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːrɑz > sˈuːrɑ	Loss of word final /-z/ suffix
@@ -2169,19 +2253,23 @@ sˈuːrɑ > sˈuːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: RHINE FRANCONIAN
 sˈuːr > sˈaʊ̯r	/uː/ > /aʊ̯/
 sˈaʊ̯r > sˈaʊ̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-sˈaʊ̯ɐ		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+sˈaʊ̯ɐ > sˈau̯ɐ	/ʊ/ > /u/
+sˈau̯ɐ		Final form
 
 <Proto-Germanic "sow": /sˈuːz/ <sūz>
-	>Palatine German: */sˈaʊ̯/ - /sˈau̯/ <Sau> [-0.2]
+	>Palatine German: /sˈau̯/ <Sau> (3 changes)
 sˈuːz		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːz > sˈuː	Loss of /-z/ suffix
 STAGE 2: RHINE FRANCONIAN
 sˈuː > sˈaʊ̯	/uː/ > /aʊ̯/
-sˈaʊ̯		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+sˈaʊ̯ > sˈau̯	/ʊ/ > /u/
+sˈau̯		Final form
 
 <Proto-Germanic "suck": /sˈuːɣɑnɑ̃/ <sūganą>
-	>Palatine German: */sˈaʊ̯ɣ̊ə/ - /sˈau̯ɣ̊ə/ <sauche> [-0.12]
+	>Palatine German: /sˈau̯ɣ̊ə/ <sauche> (8 changes)
 sˈuːɣɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈuːɣɑnɑ̃ > sˈuːɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2193,9 +2281,30 @@ STAGE 4: RHINE FRANCONIAN
 sˈuːɡən > sˈaʊ̯ɡən	/uː/ > /aʊ̯/
 sˈaʊ̯ɡən > sˈaʊ̯ɡə	Loss of word-final /n/ after vowels
 STAGE 5: PALATINE GERMAN (PFÄLZISCH)
-sˈaʊ̯ɡə > sˈaʊ̯ɡ̊ə	All lenes become voiceless
-sˈaʊ̯ɡ̊ə > sˈaʊ̯ɣ̊ə	Postvocalic /ɡ/ > /ɣ/
-sˈaʊ̯ɣ̊ə		Final form
+sˈaʊ̯ɡə > sˈau̯ɡə	/ʊ/ > /u/
+sˈau̯ɡə > sˈau̯ɡ̊ə	All lenes become voiceless
+sˈau̯ɡ̊ə > sˈau̯ɣ̊ə	Postvocalic /ɡ/ > /ɣ/
+sˈau̯ɣ̊ə		Final form
+
+<Proto-Germanic "soap": /sˈɑi̯pɔ̃ː/ <saipǭ>
+	>Palatine German: */sˈeːf/ - /sˈɛːf/ <Sääf> [-0.2]
+sˈɑi̯pɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑi̯pɔ̃ː > sˈɑi̯pɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+sˈɑi̯pɔ̃ > sˈɑi̯pɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+sˈɑi̯pɑː > sˈɑi̯ffɑː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈɑi̯ffɑː > sˈei̯ffɑː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 4: MIDDLE HIGH GERMAN
+sˈei̯ffɑː > sˈei̯ffɑ	Unstressed long vowels are shortened
+sˈei̯ffɑ > sˈei̯ffə	Unstressed vowels reduce to schwa
+STAGE 5: NEW HIGH GERMAN
+sˈei̯ffə > sˈei̯fə	Loss of gemination
+sˈei̯fə > sˈeːfə	/ei̯/ > /eː/
+STAGE 6: RHINE FRANCONIAN
+sˈeːfə > sˈeːf	Final /ə/ lost
+sˈeːf		Final form
 
 <Proto-Germanic "sea": /sˈɑi̯wiz/ <saiwiz>
 	>Palatine German: /sˈeː/ <See> (2 changes)
@@ -2368,7 +2477,7 @@ STAGE 7: PALATINE GERMAN (PFÄLZISCH)
 ʣ̥βˈɛlf		Final form
 
 <Proto-Germanic "ten": /tˈexun/ <tehun>
-	>Palatine German: */ʣ̥ˈɛːə/ - /ʣ̥ˈẽː/ <zehⁿ> [-0.5]
+	>Palatine German: */ʣ̥ˈɛːə/ - /ʣ̥ˈɛ̃ː/ <zehⁿ> [-0.33]
 tˈexun		Etymon
 STAGE 1: WEST GERMANIC
 tˈexun > tˈehun	/x/ > /h/ except before obstruents or word-finally
@@ -2384,6 +2493,32 @@ STAGE 5: RHINE FRANCONIAN
 STAGE 6: PALATINE GERMAN (PFÄLZISCH)
 ʦˈɛːə > ʣ̥ˈɛːə	/ʦ/ > /ʣ̥/
 ʣ̥ˈɛːə		Final form
+
+<Proto-Germanic "tile": /tˈiɣulɔ̃ː/ <tigulǭ>
+	>Palatine German: */ʣ̥ˈaɪ̯ɣ̊l/ - /ʣ̥ˈɪɣ̊l̩/ <Zichel> [-0.33]
+tˈiɣulɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈiɣulɔ̃ː > tˈiɣulɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈiɣulɔ̃ > tˈiɣulɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+tˈiɣulɑː > ʦˈiɣulɑː	High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈiɣulɑː > ʦˈiɡulɑː	/β, ɣ/ > /b, ɡ/ in all positions
+STAGE 4: MIDDLE HIGH GERMAN
+ʦˈiɡulɑː > ʦˈiɡulɑ	Unstressed long vowels are shortened
+ʦˈiɡulɑ > ʦˈiɡələ	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+ʦˈiɡələ > ʦˈiɡlə	Schwa elided between licit consonants
+ʦˈiɡlə > ʦˈiːɡlə	Stressed short vowels lengthen in open syllables
+STAGE 6: RHINE FRANCONIAN
+ʦˈiːɡlə > ʦˈiːɡl	Final /ə/ lost
+ʦˈiːɡl > ʦˈɛɪ̯ɡl	/iː/ > /ɛɪ̯/
+ʦˈɛɪ̯ɡl > ʦˈaɪ̯ɡl	/ɛɪ̯/ > /aɪ̯/
+STAGE 7: PALATINE GERMAN (PFÄLZISCH)
+ʦˈaɪ̯ɡl > ʦˈaɪ̯ɡ̊l	All lenes become voiceless
+ʦˈaɪ̯ɡ̊l > ʣ̥ˈaɪ̯ɡ̊l	/ʦ/ > /ʣ̥/
+ʣ̥ˈaɪ̯ɡ̊l > ʣ̥ˈaɪ̯ɣ̊l	Postvocalic /ɡ/ > /ɣ/
+ʣ̥ˈaɪ̯ɣ̊l		Final form
 
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
 	>Palatine German: /ʣ̥ˈaɪ̯d̥/ <Zeit> (7 changes)
@@ -3177,7 +3312,7 @@ hˈʊŋɡɐ > hˈʊŋɡ̊ɐ	All lenes become voiceless
 hˈʊŋɡ̊ɐ		Final form
 
 <Proto-Germanic "house": /xˈuːsɑ̃/ <hūsą>
-	>Palatine German: */hˈaʊ̯s/ - /hˈau̯s/ <Haus> [-0.17]
+	>Palatine German: /hˈau̯s/ <Haus> (7 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3187,10 +3322,12 @@ hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: RHINE FRANCONIAN
 hˈuːz̥ > hˈaʊ̯z̥	/uː/ > /aʊ̯/
 hˈaʊ̯z̥ > hˈaʊ̯s	/z/ > /s/
-hˈaʊ̯s		Final form
+STAGE 3: PALATINE GERMAN (PFÄLZISCH)
+hˈaʊ̯s > hˈau̯s	/ʊ/ > /u/
+hˈau̯s		Final form
 
 <Proto-Germanic "skin": /xˈuːðiz/ <hūdiz>
-	>Palatine German: */hˈaʊ̯d̥/ - /hˈau̯̯d̥/ <Haut> [-0.25]
+	>Palatine German: /hˈau̯d̥/ <Haut> (6 changes)
 xˈuːðiz		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːðiz > xˈuːð	Loss of /-iz/ suffix from singular nouns
@@ -3200,7 +3337,9 @@ STAGE 2: MIDDLE HIGH GERMAN
 hˈuːd > hˈuːd̥	Allophonic final obstruent devoicing
 STAGE 3: RHINE FRANCONIAN
 hˈuːd̥ > hˈaʊ̯d̥	/uː/ > /aʊ̯/
-hˈaʊ̯d̥		Final form
+STAGE 4: PALATINE GERMAN (PFÄLZISCH)
+hˈaʊ̯d̥ > hˈau̯d̥	/ʊ/ > /u/
+hˈau̯d̥		Final form
 
 <Proto-Germanic "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
 	>Palatine German: */hˈeːlɪɣ̊/ - /hˈaɪ̯lɪʃ/ <heilich> [-0.62]
@@ -3804,6 +3943,23 @@ STAGE 7: PALATINE GERMAN (PFÄLZISCH)
 frˈaː > frˈɑː	/aː/ > /ɑː/
 frˈɑː		Final form
 
+<Proto-Germanic "field": /ɸˈelθuz/ <felþuz>
+	>Palatine German: */fˈɪld̥/ - /fˈɛld̥/ <Feld> [-0.17]
+ɸˈelθuz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈelθuz > ɸˈelθu	Loss of /-z/ suffix
+ɸˈelθu > fˈelθu	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈelθu > fˈɛlθu	/e/ > /ɛ/
+fˈɛlθu > fˈɛlθ	Loss of /-u, -i/ suffixes
+fˈɛlθ > fˈɛld	/θ/ > /d/
+fˈɛld > fˈild	/e/ > /i/ before tautosyllabic /lC/ [UNCERTAIN]
+STAGE 3: MIDDLE HIGH GERMAN
+fˈild > fˈild̥	Allophonic final obstruent devoicing
+STAGE 4: RHINE FRANCONIAN
+fˈild̥ > fˈɪld̥	Short high and mid vowels laxen and/or lower
+fˈɪld̥		Final form
+
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
 	>Palatine German: /fˈiːɐ/ <vier> (7 changes)
 ɸˈeðwɔːr		Etymon
@@ -4234,6 +4390,27 @@ STAGE 3: PALATINE GERMAN (PFÄLZISCH)
 ˈub̥ > ˈʊb̥	Short high and mid vowels laxen and/or lower
 ˈʊb̥		Final form
 
+<Proto-Germanic "otter": /ˈutrɑz/ <utraz>
+	>Palatine German: */ˈɔsɐ/ - /ˈɔd̥ɐ/ <Oddeʳ> [-0.4]
+ˈutrɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈutrɑz > ˈotrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈotrɑz > ˈotrɑ	Loss of /-z/ suffix
+ˈotrɑ > ˈotr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+ˈotr > ˈotar	/a/ inserted to break up illegal clusters
+ˈotar > ˈos̻s̻ar	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+ˈos̻s̻ar > ˈos̻s̻ər	Unstressed vowels reduce to schwa
+ˈos̻s̻ər > ˈossər	/s̻/ merged with /s/
+STAGE 5: NEW HIGH GERMAN
+ˈossər > ˈosər	Loss of gemination
+STAGE 6: RHINE FRANCONIAN
+ˈosər > ˈɔsər	Short high and mid vowels laxen and/or lower
+ˈɔsər > ˈɔsɐ	Postvocalic /r/ is vocalized to /ʀ/
+ˈɔsɐ		Final form
+
 <Proto-Germanic "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
 	>Palatine German: */ˈɔβl/ - /ˈaɪ̯l/ <Eil> [-0.6]
 ˈuwwɑlɔ̃ː		Etymon
@@ -4271,7 +4448,7 @@ STAGE 3: EARLY NEW HIGH GERMAN
 ˈoːfn̩		Final form
 
 <Proto-Germanic "out": /ˈuːt/ <ūt>
-	>Palatine German: */ˈaʊ̯s/ - /ˈau̯s/ <aus> [-0.2]
+	>Palatine German: /ˈau̯s/ <aus> (4 changes)
 ˈuːt		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈuːt > ˈuːs̻	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
@@ -4279,7 +4456,9 @@ STAGE 2: MIDDLE HIGH GERMAN
 ˈuːs̻ > ˈuːs	/s̻/ merged with /s/
 STAGE 3: RHINE FRANCONIAN
 ˈuːs > ˈaʊ̯s	/uː/ > /aʊ̯/
-ˈaʊ̯s		Final form
+STAGE 4: PALATINE GERMAN (PFÄLZISCH)
+ˈaʊ̯s > ˈau̯s	/ʊ/ > /u/
+ˈau̯s		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
 	>Palatine German: */ˈaɪ̯vɐ/ - /ˈɪβɐ/ <iwwer> [-0.5]
@@ -4713,7 +4892,7 @@ dˈɪ > d̥ˈɪ	All lenes become voiceless
 d̥ˈɪ		Final form
 
 <Proto-Germanic "thunder": /θˈunrɑz/ <þunraz>
-	>Palatine German: */d̥ˈaʊ̯nɐ/ - /d̥ˈunɐ/ <Dunner> [-0.38]
+	>Palatine German: */d̥ˈau̯nɐ/ - /d̥ˈunɐ/ <Dunner> [-0.25]
 θˈunrɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunrɑ	Loss of /-z/ suffix
@@ -4729,8 +4908,9 @@ STAGE 5: RHINE FRANCONIAN
 dˈuːnər > dˈaʊ̯nər	/uː/ > /aʊ̯/
 dˈaʊ̯nər > dˈaʊ̯nɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 6: PALATINE GERMAN (PFÄLZISCH)
-dˈaʊ̯nɐ > d̥ˈaʊ̯nɐ	All lenes become voiceless
-d̥ˈaʊ̯nɐ		Final form
+dˈaʊ̯nɐ > dˈau̯nɐ	/ʊ/ > /u/
+dˈau̯nɐ > d̥ˈau̯nɐ	All lenes become voiceless
+d̥ˈau̯nɐ		Final form
 
 <Proto-Germanic "thorn": /θˈurnɑz/ <þurnaz>
 	>Palatine German: /d̥ˈɔɐn/ <Dorn> (7 changes)
@@ -4792,18 +4972,19 @@ dˈɪɐs > d̥ˈɪɐs	All lenes become voiceless
 d̥ˈɪɐs		Final form
 
 <Proto-Germanic "thou": /θˈuː/ <þū>
-	>Palatine German: */d̥ˈaʊ̯/ - /d̥ˈuː/ <du> [-0.5]
+	>Palatine German: */d̥ˈau̯/ - /d̥ˈuː/ <du> [-0.33]
 θˈuː		Etymon
 STAGE 1: OLD HIGH GERMAN
 θˈuː > dˈuː	/θ/ > /d/
 STAGE 2: RHINE FRANCONIAN
 dˈuː > dˈaʊ̯	/uː/ > /aʊ̯/
 STAGE 3: PALATINE GERMAN (PFÄLZISCH)
-dˈaʊ̯ > d̥ˈaʊ̯	All lenes become voiceless
-d̥ˈaʊ̯		Final form
+dˈaʊ̯ > dˈau̯	/ʊ/ > /u/
+dˈau̯ > d̥ˈau̯	All lenes become voiceless
+d̥ˈau̯		Final form
 
 <Proto-Germanic "thumb": /θˈuːmɔːː/ <þūmô>
-	>Palatine German: */d̥ˈaʊ̯mə/ - /d̥ˈau̯mə/ <Daume> [-0.12]
+	>Palatine German: /d̥ˈau̯mə/ <Daume> (7 changes)
 θˈuːmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːmɔːː > θˈuːmɔː	Long vowels are shortened in unstressed syllables
@@ -4815,11 +4996,12 @@ dˈuːmɔ > dˈuːmə	Unstressed vowels reduce to schwa
 STAGE 4: RHINE FRANCONIAN
 dˈuːmə > dˈaʊ̯mə	/uː/ > /aʊ̯/
 STAGE 5: PALATINE GERMAN (PFÄLZISCH)
-dˈaʊ̯mə > d̥ˈaʊ̯mə	All lenes become voiceless
-d̥ˈaʊ̯mə		Final form
+dˈaʊ̯mə > dˈau̯mə	/ʊ/ > /u/
+dˈau̯mə > d̥ˈau̯mə	All lenes become voiceless
+d̥ˈau̯mə		Final form
 
 <Proto-Germanic "thousand": /θˈuːsundiː/ <þūsundī>
-	>Palatine German: */d̥ˈaʊ̯sənd̥/ - /d̥ˈau̯sənd̥/ <dausend> [-0.09]
+	>Palatine German: /d̥ˈau̯sənd̥/ <dausend> (10 changes)
 θˈuːsundiː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 θˈuːsundiː > θˈuːsundi	Long vowels are shortened in unstressed syllables
@@ -4835,8 +5017,9 @@ STAGE 5: RHINE FRANCONIAN
 dˈuːzənd̥ > dˈaʊ̯zənd̥	/uː/ > /aʊ̯/
 dˈaʊ̯zənd̥ > dˈaʊ̯sənd̥	/z/ > /s/
 STAGE 6: PALATINE GERMAN (PFÄLZISCH)
-dˈaʊ̯sənd̥ > d̥ˈaʊ̯sənd̥	All lenes become voiceless
-d̥ˈaʊ̯sənd̥		Final form
+dˈaʊ̯sənd̥ > dˈau̯sənd̥	/ʊ/ > /u/
+dˈau̯sənd̥ > d̥ˈau̯sənd̥	All lenes become voiceless
+d̥ˈau̯sənd̥		Final form
 
 <Proto-Germanic "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
 	>Palatine German: /d̥ˈɑŋɡ̊ə/ <danke> (8 changes)

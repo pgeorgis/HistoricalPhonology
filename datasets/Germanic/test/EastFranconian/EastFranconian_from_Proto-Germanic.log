@@ -1,6 +1,6 @@
-Proto-Germanic > East Franconian: 56.4% [154/273]
+Proto-Germanic > East Franconian: 56.6% [159/281]
 Average 8.4 innovations
-Average similarity of predicted forms to etyma: 84.59%
+Average similarity of predicted forms to etyma: 85.61%
 
 East Franconian phones: 27 consonants, 22 vowels
 Consonants: b̥, b̥͡v̥, d̥, f, h, j, kʰ, l, l̩, m, n, n̩, r, s, v, v̥, x, z̥, ç, ŋ, ɡ̊, ɣ, ɣ̊, ɾ, ʃ, ʦ, β
@@ -96,8 +96,38 @@ STAGE 7: EAST FRANCONIAN
 b̥rˈʏɡ̊ə > b̥rˈɪɡ̊ə	Entrundung/entlabialisierung: front rounded vowels are unrounded
 b̥rˈɪɡ̊ə > b̥rˈɪɣ̊ə	Postvocalic /ɡ/ > /ɣ/
 b̥rˈɪɣ̊ə > b̥rˈɪçə	/x/ > /ç/ except adjacent to back vowels
-b̥rˈɪçə > b̥rˈɪçn̩	Remaining final schwa merged with syllabic /n/
+b̥rˈɪçə > b̥rˈɪçn̩	Remaining final schwa merged with syllabic /n/ or dropped
 b̥rˈɪçn̩		Final form
+
+<Proto-Germanic "bride": /brˈuːðiz/ <brūdiz>
+	>East Franconian: /b̥rˈaʊ̯d̥/ <Braut> (6 changes)
+brˈuːðiz		Etymon
+STAGE 1: WEST GERMANIC
+brˈuːðiz > brˈuːð	Loss of /-iz/ suffix from singular nouns
+brˈuːð > brˈuːd	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈuːd > brˈuːt	High German consonant shift: /d/ > /t(t)/
+brˈuːt > b̥rˈuːt	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EAST FRANCONIAN
+b̥rˈuːt > b̥rˈaʊ̯t	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+b̥rˈaʊ̯t > b̥rˈaʊ̯d̥	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+b̥rˈaʊ̯d̥		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>East Franconian: /b̥rˈaːd̥/ <brat> (8 changes)
+brˈɑi̯ðɑz		Etymon
+STAGE 1: WEST GERMANIC
+brˈɑi̯ðɑz > brˈɑi̯ðɑ	Loss of word final /-z/ suffix
+brˈɑi̯ðɑ > brˈɑi̯ð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈɑi̯ð > brˈɑi̯d	/ð/ > /d/
+STAGE 2: OLD HIGH GERMAN
+brˈɑi̯d > brˈei̯d	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+brˈei̯d > brˈei̯t	High German consonant shift: /d/ > /t(t)/
+brˈei̯t > b̥rˈei̯t	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 3: EAST FRANCONIAN
+b̥rˈei̯t > b̥rˈaːt	/aʊ̯, ei̯/ > /aː/
+b̥rˈaːt > b̥rˈaːd̥	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+b̥rˈaːd̥		Final form
 
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
 	>East Franconian: /b̥rˈuːd̥/ <Brut> (7 changes)
@@ -135,7 +165,7 @@ b̥rˈuːd̥ɐ > b̥rˈuːɾɐ	Intervocalic /d/ > /ɾ/
 b̥rˈuːɾɐ		Final form
 
 <Proto-Germanic "bear": /bˈerɔːː/ <berô>
-	>East Franconian: */b̥ˈɛɐ/ - /b̥ˈɛːɐ/ <Bär> [-0.17]
+	>East Franconian: /b̥ˈɛːɐ/ <Bär> (8 changes)
 bˈerɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 bˈerɔːː > bˈerɔː	Long vowels are shortened in unstressed syllables
@@ -146,9 +176,11 @@ STAGE 3: MIDDLE HIGH GERMAN
 b̥ˈɛrɔː > b̥ˈɛrɔ	Unstressed long vowels are shortened
 b̥ˈɛrɔ > b̥ˈɛrə	Unstressed vowels reduce to schwa
 b̥ˈɛrə > b̥ˈɛr	Word-final /ə/ drops after /r/
-STAGE 4: EAST FRANCONIAN
-b̥ˈɛr > b̥ˈɛɐ	Postvocalic /r/ is vocalized to /ɐ/
-b̥ˈɛɐ		Final form
+STAGE 4: EARLY NEW HIGH GERMAN
+b̥ˈɛr > b̥ˈɛːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 5: EAST FRANCONIAN
+b̥ˈɛːr > b̥ˈɛːɐ	Postvocalic /r/ is vocalized to /ɐ/
+b̥ˈɛːɐ		Final form
 
 <Proto-Germanic "mountain": /bˈerɣɑz/ <bergaz>
 	>East Franconian: /b̥ˈɛɐç/ <Beag> (9 changes)
@@ -282,17 +314,21 @@ b̥ˈaʊ̯m > b̥ˈaːm	/aʊ̯, ei̯/ > /aː/
 b̥ˈaːm		Final form
 
 <Proto-Germanic "bath": /bˈɑθɑ̃/ <baþą>
-	>East Franconian: */b̥ˈɒd̥/ - /b̥ˈoːd̥/ <Båd> [-0.29]
+	>East Franconian: */b̥ˈuːd̥/ - /b̥ˈoːd̥/ <Båd> [-0.14]
 bˈɑθɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 bˈɑθɑ̃ > bˈɑθ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD HIGH GERMAN
 bˈɑθ > b̥ˈɑθ	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 b̥ˈɑθ > b̥ˈɑd	/θ/ > /d/
-STAGE 3: UPPER GERMAN
-b̥ˈɑd > b̥ˈɒd	/ˈɑ/ > /ˈɒ/
-b̥ˈɒd > b̥ˈɒd̥	Loss of voicing distinction on stops
-b̥ˈɒd̥		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+b̥ˈɑd > b̥ˈɑːd	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 4: UPPER GERMAN
+b̥ˈɑːd > b̥ˈoːd	/ɑː/ > /oː/
+b̥ˈoːd > b̥ˈoːd̥	Loss of voicing distinction on stops
+STAGE 5: EAST FRANCONIAN
+b̥ˈoːd̥ > b̥ˈuːd̥	/eː, oː/ raise to /iː, uː/
+b̥ˈuːd̥		Final form
 
 <Proto-Germanic "book": /bˈɔːks/ <bōks>
 	>East Franconian: /b̥ˈuːx/ <Buch> (6 changes)
@@ -598,7 +634,7 @@ tˈuːd̥ > d̥ˈuːd̥	Binnendeutsche Konsonantenschwächung: obstruents underg
 d̥ˈuːd̥		Final form
 
 <Proto-Germanic "day": /dˈɑɣɑz/ <dagaz>
-	>East Franconian: */d̥ˈɒɣ̊/ - /d̥ˈoːɣ̊/ <Dåg> [-0.29]
+	>East Franconian: */d̥ˈuːɣ̊/ - /d̥ˈoːɣ̊/ <Dåg> [-0.14]
 dˈɑɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 dˈɑɣɑz > dˈɑɣɑ	Loss of /-z/ suffix
@@ -607,12 +643,15 @@ STAGE 2: OLD HIGH GERMAN
 dˈɑɣ > dˈɑɡ	/β, ɣ/ > /b, ɡ/ in all positions
 dˈɑɡ > tˈɑɡ	High German consonant shift: /d/ > /t(t)/
 tˈɑɡ > tˈɑɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: UPPER GERMAN
-tˈɑɡ̊ > tˈɒɡ̊	/ˈɑ/ > /ˈɒ/
-STAGE 4: EAST FRANCONIAN
-tˈɒɡ̊ > d̥ˈɒɡ̊	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
-d̥ˈɒɡ̊ > d̥ˈɒɣ̊	Postvocalic /ɡ/ > /ɣ/
-d̥ˈɒɣ̊		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+tˈɑɡ̊ > tˈɑːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 4: UPPER GERMAN
+tˈɑːɡ̊ > tˈoːɡ̊	/ɑː/ > /oː/
+STAGE 5: EAST FRANCONIAN
+tˈoːɡ̊ > tˈuːɡ̊	/eː, oː/ raise to /iː, uː/
+tˈuːɡ̊ > d̥ˈuːɡ̊	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+d̥ˈuːɡ̊ > d̥ˈuːɣ̊	Postvocalic /ɡ/ > /ɣ/
+d̥ˈuːɣ̊		Final form
 
 <Proto-Germanic "young": /jˈuŋɡɑz/ <jungaz>
 	>East Franconian: /jˈʊŋ/ <jung> (5 changes)
@@ -657,7 +696,7 @@ kʰnˈiə̯ > kʰnˈiː	Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, y
 kʰnˈiː		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>East Franconian: */kʰˈɛma/ - /kʰˈʊma/ <kumma> [-0.17]
+	>East Franconian: */kʰˈɛːma/ - /kʰˈʊma/ <kumma> [-0.29]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -667,10 +706,12 @@ kʷˈɛmɑn > kˈɛmɑn	/kʷ, ɡʷ/ merged with /k, ɡ/
 kˈɛmɑn > kʰˈɛmɑn	Allophonic aspiration of voiceless stops before stressed syllables
 STAGE 3: MIDDLE HIGH GERMAN
 kʰˈɛmɑn > kʰˈɛmən	Unstressed vowels reduce to schwa
-STAGE 4: EAST FRANCONIAN
-kʰˈɛmən > kʰˈɛmə	Loss of postvocalic final /n/
-kʰˈɛmə > kʰˈɛma	Remaining final schwa merged with /a/ after labials and nasals
-kʰˈɛma		Final form
+STAGE 4: EARLY NEW HIGH GERMAN
+kʰˈɛmən > kʰˈɛːmən	Stressed short vowels lengthen in open syllables
+STAGE 5: EAST FRANCONIAN
+kʰˈɛːmən > kʰˈɛːmə	Loss of postvocalic final /n/
+kʰˈɛːmə > kʰˈɛːma	Remaining final schwa merged with /a/ after labials and nasals
+kʰˈɛːma		Final form
 
 <Proto-Germanic "child": /kˈinθɑ̃/ <kinþą>
 	>East Franconian: /kʰˈɪnd̥/ <Kind> (5 changes)
@@ -709,7 +750,7 @@ kʰˈɪɐç > kʰˈɘç	Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
 kʰˈɘç		Final form
 
 <Proto-Germanic "king": /kˈuniŋɡɑz/ <kuningaz>
-	>East Franconian: */kʰˈɪnɪ/ - /kʰˈeːniç/ <Keniç> [-0.5]
+	>East Franconian: */kʰˈaɪ̯nɪ/ - /kʰˈeːniç/ <Keniç> [-0.62]
 kˈuniŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈuniŋɡɑz > kˈuniŋɡɑ	Loss of /-z/ suffix
@@ -723,14 +764,16 @@ kʰˈyniŋɡ̊ > kʰˈyniɡ̊	/niŋɡ/ suffix > /niɡ/
 kʰˈyniɡ̊ > kʰˈynəɡ̊	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 kʰˈynəɡ̊ > kʰˈyniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+kʰˈyniɡ̊ > kʰˈyːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 5: HIGH FRANCONIAN
-kʰˈyniɡ̊ > kʰˈʏnɪɡ̊	Short high and mid vowels laxen and/or lower
+kʰˈyːniɡ̊ > kʰˈyːnɪɡ̊	Short high and mid vowels laxen and/or lower
 STAGE 6: EAST FRANCONIAN
-kʰˈʏnɪɡ̊ > kʰˈɪnɪɡ̊	Entrundung/entlabialisierung: front rounded vowels are unrounded
-kʰˈɪnɪɡ̊ > kʰˈɪnɪɣ̊	Postvocalic /ɡ/ > /ɣ/
-kʰˈɪnɪɣ̊ > kʰˈɪnɪç	/x/ > /ç/ except adjacent to back vowels
-kʰˈɪnɪç > kʰˈɪnɪ	Final /ç/ is dropped after /i, ɪ/
-kʰˈɪnɪ		Final form
+kʰˈyːnɪɡ̊ > kʰˈɔʏ̯nɪɡ̊	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+kʰˈɔʏ̯nɪɡ̊ > kʰˈaɪ̯nɪɡ̊	Entrundung/entlabialisierung: front rounded vowels are unrounded
+kʰˈaɪ̯nɪɡ̊ > kʰˈaɪ̯nɪɣ̊	Postvocalic /ɡ/ > /ɣ/
+kʰˈaɪ̯nɪɣ̊ > kʰˈaɪ̯nɪç	/x/ > /ç/ except adjacent to back vowels
+kʰˈaɪ̯nɪç > kʰˈaɪ̯nɪ	Final /ç/ is dropped after /i, ɪ/
+kʰˈaɪ̯nɪ		Final form
 
 <Proto-Germanic "can": /kˈunnɑnɑ̃/ <kunnaną>
 	>East Franconian: */kʰˈʊna/ - /kʰˈɛna/ <kenna> [-0.17]
@@ -862,7 +905,7 @@ kʰˈɑʦɑ > kʰˈɑʦə	Unstressed vowels reduce to schwa
 STAGE 5: UPPER GERMAN
 kʰˈɑʦə > kʰˈɒʦə	/ˈɑ/ > /ˈɒ/
 STAGE 6: EAST FRANCONIAN
-kʰˈɒʦə > kʰˈɒʦn̩	Remaining final schwa merged with syllabic /n/
+kʰˈɒʦə > kʰˈɒʦn̩	Remaining final schwa merged with syllabic /n/ or dropped
 kʰˈɒʦn̩		Final form
 
 <Proto-Germanic "cheese": /kˈɑːsiː/ <*kāsī>
@@ -936,7 +979,7 @@ lˈiə̯b̥ > lˈiːb̥	Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, y
 lˈiːb̥		Final form
 
 <Proto-Germanic "lie": /lˈiɣjɑnɑ̃/ <ligjaną>
-	>East Franconian: */lˈɪŋ/ - /lˈiːŋ/ <lieng> [-0.4]
+	>East Franconian: /lˈiːŋ/ <lieng> (12 changes)
 lˈiɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈiɣjɑnɑ̃ > lˈiɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -948,14 +991,14 @@ lˈiɡɡɑn > lˈiɡɑn	/gg/ > /g/ in verbal infinitives by analogy with third p
 lˈiɡɑn > lˈiɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 lˈiɡ̊ɑn > lˈiɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: HIGH FRANCONIAN
-lˈiɡ̊ən > lˈɪɡ̊ən	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+lˈiɡ̊ən > lˈiːɡ̊ən	Stressed short vowels lengthen in open syllables
 STAGE 5: EAST FRANCONIAN
-lˈɪɡ̊ən > lˈɪɣ̊ən	Postvocalic /ɡ/ > /ɣ/
-lˈɪɣ̊ən > lˈɪçən	/x/ > /ç/ except adjacent to back vowels
-lˈɪçən > lˈɪçn̩	/ə/ dropped between an oral obstruent and a sonorant
-lˈɪçn̩ > lˈɪŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
-lˈɪŋ		Final form
+lˈiːɡ̊ən > lˈiːɣ̊ən	Postvocalic /ɡ/ > /ɣ/
+lˈiːɣ̊ən > lˈiːçən	/x/ > /ç/ except adjacent to back vowels
+lˈiːçən > lˈiːçn̩	/ə/ dropped between an oral obstruent and a sonorant
+lˈiːçn̩ > lˈiːŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
+lˈiːŋ		Final form
 
 <Proto-Germanic "light": /lˈĩːxtɑz/ <linhtaz>
 	>East Franconian: /lˈaɪ̯çd̥/ <leichd> (6 changes)
@@ -973,7 +1016,7 @@ lˈaɪ̯çt > lˈaɪ̯çd̥	Binnendeutsche Konsonantenschwächung: obstruents un
 lˈaɪ̯çd̥		Final form
 
 <Proto-Germanic "liver": /lˈiβrɔː/ <librō>
-	>East Franconian: */lˈɛβɐ/ - /lˈeːβɐ/ <Lewer> [-0.33]
+	>East Franconian: */lˈɛːβɐ/ - /lˈeːβɐ/ <Lewer> [-0.17]
 lˈiβrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 lˈiβrɔː > lˈiβrɔ	Long vowels are shortened in unstressed syllables
@@ -985,10 +1028,12 @@ lˈɛβɔr > lˈɛbɔr	/β, ɣ/ > /b, ɡ/ in all positions
 lˈɛbɔr > lˈɛb̥ɔr	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 lˈɛb̥ɔr > lˈɛb̥ər	Unstressed vowels reduce to schwa
-STAGE 4: EAST FRANCONIAN
-lˈɛb̥ər > lˈɛβər	Intervocalic /b̥/ > /β/
-lˈɛβər > lˈɛβɐ	Postvocalic /r/ is vocalized to /ɐ/
-lˈɛβɐ		Final form
+STAGE 4: EARLY NEW HIGH GERMAN
+lˈɛb̥ər > lˈɛːb̥ər	Stressed short vowels lengthen in open syllables
+STAGE 5: EAST FRANCONIAN
+lˈɛːb̥ər > lˈɛːβər	Intervocalic /b̥/ > /β/
+lˈɛːβər > lˈɛːβɐ	Postvocalic /r/ is vocalized to /ɐ/
+lˈɛːβɐ		Final form
 
 <Proto-Germanic "louse": /lˈuːs/ <lūs>
 	>East Franconian: /lˈaʊ̯z̥/ <Laus> (3 changes)
@@ -1075,28 +1120,30 @@ mˈɪç > mˈɪ	Final /ç/ is dropped after /i, ɪ/
 mˈɪ		Final form
 
 <Proto-Germanic "milk": /mˈeluks/ <meluks>
-	>East Franconian: */mˈɛlʊx/ - /mˈɪlç/ <Milch> [-0.5]
+	>East Franconian: */mˈɛːlʊx/ - /mˈɪlç/ <Milch> [-0.57]
 mˈeluks		Etymon
 STAGE 1: WEST GERMANIC
 mˈeluks > mˈeluk	Loss of /-iz/~/-s/ suffix from singular nouns
 STAGE 2: OLD HIGH GERMAN
 mˈeluk > mˈɛluk	/e/ > /ɛ/
 mˈɛluk > mˈɛlux	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
-STAGE 3: HIGH FRANCONIAN
-mˈɛlux > mˈɛlʊx	Short high and mid vowels laxen and/or lower
-mˈɛlʊx		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+mˈɛlux > mˈɛːlux	Stressed short vowels lengthen in open syllables
+STAGE 4: HIGH FRANCONIAN
+mˈɛːlux > mˈɛːlʊx	Short high and mid vowels laxen and/or lower
+mˈɛːlʊx		Final form
 
 <Proto-Germanic "me": /mˈiz/ <miz>
-	>East Franconian: */mˈɘ/ - /mˈiːɐ/ <mir> [-0.6]
+	>East Franconian: */mˈaɪ̯ɐ/ - /mˈiːɐ/ <mir> [-0.5]
 mˈiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈiz > mˈir	/z/ > /r/
-STAGE 2: HIGH FRANCONIAN
-mˈir > mˈɪr	Short high and mid vowels laxen and/or lower
+STAGE 2: EARLY NEW HIGH GERMAN
+mˈir > mˈiːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 3: EAST FRANCONIAN
-mˈɪr > mˈɪɐ	Postvocalic /r/ is vocalized to /ɐ/
-mˈɪɐ > mˈɘ	Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
-mˈɘ		Final form
+mˈiːr > mˈaɪ̯r	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+mˈaɪ̯r > mˈaɪ̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
+mˈaɪ̯ɐ		Final form
 
 <Proto-Germanic "mouth": /mˈunθɑz/ <munþaz>
 	>East Franconian: /mˈʊnd̥/ <Mund> (5 changes)
@@ -1136,7 +1183,7 @@ STAGE 7: EAST FRANCONIAN
 mˈʏɡ̊ə > mˈɪɡ̊ə	Entrundung/entlabialisierung: front rounded vowels are unrounded
 mˈɪɡ̊ə > mˈɪɣ̊ə	Postvocalic /ɡ/ > /ɣ/
 mˈɪɣ̊ə > mˈɪçə	/x/ > /ç/ except adjacent to back vowels
-mˈɪçə > mˈɪçn̩	Remaining final schwa merged with syllabic /n/
+mˈɪçə > mˈɪçn̩	Remaining final schwa merged with syllabic /n/ or dropped
 mˈɪçn̩		Final form
 
 <Proto-Germanic "mouth": /mˈuːlɑ̃/ <mūlą>
@@ -1206,18 +1253,19 @@ mˈenʃ > mˈɛnʃ	Short high and mid vowels laxen and/or lower
 mˈɛnʃ		Final form
 
 <Proto-Germanic "sea": /mˈɑri/ <mari>
-	>East Franconian: */mˈɛɐ/ - /mˈeːɐ/ <Meer> [-0.4]
+	>East Franconian: */mˈiːɐ/ - /mˈeːɐ/ <Meer> [-0.2]
 mˈɑri		Etymon
 STAGE 1: OLD HIGH GERMAN
 mˈɑri > mˈeri	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 STAGE 2: MIDDLE HIGH GERMAN
 mˈeri > mˈerə	Unstressed vowels reduce to schwa
 mˈerə > mˈer	Word-final /ə/ drops after /r/
-STAGE 3: HIGH FRANCONIAN
-mˈer > mˈɛr	Short high and mid vowels laxen and/or lower
+STAGE 3: EARLY NEW HIGH GERMAN
+mˈer > mˈeːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 4: EAST FRANCONIAN
-mˈɛr > mˈɛɐ	Postvocalic /r/ is vocalized to /ɐ/
-mˈɛɐ		Final form
+mˈeːr > mˈiːr	/eː, oː/ raise to /iː, uː/
+mˈiːr > mˈiːɐ	Postvocalic /r/ is vocalized to /ɐ/
+mˈiːɐ		Final form
 
 <Proto-Germanic "might": /mˈɑxtiz/ <mahtiz>
 	>East Franconian: /mˈɒxd̥/ <Macht> (3 changes)
@@ -1337,21 +1385,24 @@ nˈɒɣ̊əd̥ > nˈɒɣ̊d̩̥	/ə/ dropped between an oral obstruent and a son
 nˈɒɣ̊d̩̥		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
-	>East Franconian: */nˈɒma/ - /nˈoːma/ <Nåma> [-0.33]
+	>East Franconian: */nˈuːma/ - /nˈoːma/ <Nåma> [-0.17]
 nˈɑmɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑmɔːː > nˈɑmɔː	Long vowels are shortened in unstressed syllables
 STAGE 2: MIDDLE HIGH GERMAN
 nˈɑmɔː > nˈɑmɔ	Unstressed long vowels are shortened
 nˈɑmɔ > nˈɑmə	Unstressed vowels reduce to schwa
-STAGE 3: UPPER GERMAN
-nˈɑmə > nˈɒmə	/ˈɑ/ > /ˈɒ/
-STAGE 4: EAST FRANCONIAN
-nˈɒmə > nˈɒma	Remaining final schwa merged with /a/ after labials and nasals
-nˈɒma		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+nˈɑmə > nˈɑːmə	Stressed short vowels lengthen in open syllables
+STAGE 4: UPPER GERMAN
+nˈɑːmə > nˈoːmə	/ɑː/ > /oː/
+STAGE 5: EAST FRANCONIAN
+nˈoːmə > nˈuːmə	/eː, oː/ raise to /iː, uː/
+nˈuːmə > nˈuːma	Remaining final schwa merged with /a/ after labials and nasals
+nˈuːma		Final form
 
 <Proto-Germanic "nose": /nˈɑsɔː/ <nasō>
-	>East Franconian: */nˈɒz̥/ - /nˈoːz̥/ <Nås> [-0.33]
+	>East Franconian: */nˈuːz̥/ - /nˈoːz̥/ <Nås> [-0.17]
 nˈɑsɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɑsɔː > nˈɑsɔ	Long vowels are shortened in unstressed syllables
@@ -1362,12 +1413,15 @@ nˈɑzɔ > nˈɑzɔː	/ɔ/ lengthens in open syllables [UNCERTAIN]
 STAGE 4: MIDDLE HIGH GERMAN
 nˈɑzɔː > nˈɑzɔ	Unstressed long vowels are shortened
 nˈɑzɔ > nˈɑzə	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-nˈɑzə > nˈɒzə	/ˈɑ/ > /ˈɒ/
-STAGE 6: EAST FRANCONIAN
-nˈɒzə > nˈɒz	Loss of final schwa after vowels, fricatives and coronal obstruents
-nˈɒz > nˈɒz̥	/z/ surfaces as /z̥/ word-finally
-nˈɒz̥		Final form
+STAGE 5: EARLY NEW HIGH GERMAN
+nˈɑzə > nˈɑːzə	Stressed short vowels lengthen in open syllables
+STAGE 6: UPPER GERMAN
+nˈɑːzə > nˈoːzə	/ɑː/ > /oː/
+STAGE 7: EAST FRANCONIAN
+nˈoːzə > nˈoːz	Loss of final schwa after vowels, fricatives and coronal obstruents
+nˈoːz > nˈoːz̥	/z/ surfaces as /z̥/ word-finally
+nˈoːz̥ > nˈuːz̥	/eː, oː/ raise to /iː, uː/
+nˈuːz̥		Final form
 
 <Proto-Germanic "night": /nˈɑxts/ <nahts>
 	>East Franconian: /nˈɒxd̥/ <Nacht> (3 changes)
@@ -1381,7 +1435,7 @@ nˈɒxt > nˈɒxd̥	Binnendeutsche Konsonantenschwächung: obstruents undergo le
 nˈɒxd̥		Final form
 
 <Proto-Germanic "fingernail": /nˈɑɣlɑz/ <naglaz>
-	>East Franconian: */nˈɒɣ̊l̩/ - /nˈoːɣl̩/ <Nogl> [-0.43]
+	>East Franconian: */nˈuːɣ̊l̩/ - /nˈoːɣl̩/ <Nogl> [-0.25]
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of /-z/ suffix
@@ -1391,11 +1445,13 @@ nˈɑɣl > nˈɑɡl	/β, ɣ/ > /b, ɡ/ in all positions
 nˈɑɡl > nˈɑɡ̊l	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: EARLY NEW HIGH GERMAN
 nˈɑɡ̊l > nˈɑɡ̊l̩	Syllabification of nasals and /l/
+nˈɑɡ̊l̩ > nˈɑːɡ̊l̩	Stressed short vowels lengthen in open syllables
 STAGE 4: UPPER GERMAN
-nˈɑɡ̊l̩ > nˈɒɡ̊l̩	/ˈɑ/ > /ˈɒ/
+nˈɑːɡ̊l̩ > nˈoːɡ̊l̩	/ɑː/ > /oː/
 STAGE 5: EAST FRANCONIAN
-nˈɒɡ̊l̩ > nˈɒɣ̊l̩	Postvocalic /ɡ/ > /ɣ/
-nˈɒɣ̊l̩		Final form
+nˈoːɡ̊l̩ > nˈuːɡ̊l̩	/eː, oː/ raise to /iː, uː/
+nˈuːɡ̊l̩ > nˈuːɣ̊l̩	Postvocalic /ɡ/ > /ɣ/
+nˈuːɣ̊l̩		Final form
 
 <Proto-Germanic "next": /nˈɛːxʷist/ <nēhwist>
 	>East Franconian: */nˈiːəʃd̥/ - /nˈɛɡ̊sd̥/ <nägst> [-0.5]
@@ -1458,7 +1514,7 @@ b̥͡v̥lˈuːɡ̊ > b̥͡v̥lˈuːɣ̊	Postvocalic /ɡ/ > /ɣ/
 b̥͡v̥lˈuːɣ̊		Final form
 
 <Proto-Germanic "path": /pˈɑθɑz/ <paþaz>
-	>East Franconian: */b̥͡v̥ˈɒd̥/ - /b̥͡v̥ˈoːd̥/ <Pfåd> [-0.2]
+	>East Franconian: */b̥͡v̥ˈuːd̥/ - /b̥͡v̥ˈoːd̥/ <Pfåd> [-0.1]
 pˈɑθɑz		Etymon
 STAGE 1: WEST GERMANIC
 pˈɑθɑz > pˈɑθɑ	Loss of /-z/ suffix
@@ -1467,12 +1523,15 @@ STAGE 2: OLD HIGH GERMAN
 pˈɑθ > pʰˈɑθ	Allophonic aspiration of voiceless stops before stressed syllables
 pʰˈɑθ > p͡fˈɑθ	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
 p͡fˈɑθ > p͡fˈɑd	/θ/ > /d/
-STAGE 3: UPPER GERMAN
-p͡fˈɑd > p͡fˈɒd	/ˈɑ/ > /ˈɒ/
-p͡fˈɒd > p͡fˈɒd̥	Loss of voicing distinction on stops
-STAGE 4: EAST FRANCONIAN
-p͡fˈɒd̥ > b̥͡v̥ˈɒd̥	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
-b̥͡v̥ˈɒd̥		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+p͡fˈɑd > p͡fˈɑːd	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 4: UPPER GERMAN
+p͡fˈɑːd > p͡fˈoːd	/ɑː/ > /oː/
+p͡fˈoːd > p͡fˈoːd̥	Loss of voicing distinction on stops
+STAGE 5: EAST FRANCONIAN
+p͡fˈoːd̥ > p͡fˈuːd̥	/eː, oː/ raise to /iː, uː/
+p͡fˈuːd̥ > b̥͡v̥ˈuːd̥	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+b̥͡v̥ˈuːd̥		Final form
 
 <Proto-Germanic "right": /rˈextɑz/ <rehtaz>
 	>East Franconian: /rˈɛçd̥/ <Recht> (5 changes)
@@ -1489,7 +1548,7 @@ rˈɛçt > rˈɛçd̥	Binnendeutsche Konsonantenschwächung: obstruents undergo 
 rˈɛçd̥		Final form
 
 <Proto-Germanic "rain": /rˈeɣnɑ̃/ <regną>
-	>East Franconian: */rˈɪŋ/ - /rˈeːŋ/ <Reng> [-0.4]
+	>East Franconian: */rˈɛːŋ/ - /rˈeːŋ/ <Reng> [-0.2]
 rˈeɣnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1499,13 +1558,12 @@ rˈɛɣn > rˈɛɡn	/β, ɣ/ > /b, ɡ/ in all positions
 rˈɛɡn > rˈɛɡ̊n	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: EARLY NEW HIGH GERMAN
 rˈɛɡ̊n > rˈɛɡ̊n̩	Syllabification of nasals and /l/
+rˈɛɡ̊n̩ > rˈɛːɡ̊n̩	Stressed short vowels lengthen in open syllables
 STAGE 4: EAST FRANCONIAN
-rˈɛɡ̊n̩ > rˈɛɣ̊n̩	Postvocalic /ɡ/ > /ɣ/
-rˈɛɣ̊n̩ > rˈɛçn̩	/x/ > /ç/ except adjacent to back vowels
-rˈɛçn̩ > rˈɛŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
-rˈɛŋ > rˈiŋ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-rˈiŋ > rˈɪŋ	Short high and mid vowels laxen and/or lower
-rˈɪŋ		Final form
+rˈɛːɡ̊n̩ > rˈɛːɣ̊n̩	Postvocalic /ɡ/ > /ɣ/
+rˈɛːɣ̊n̩ > rˈɛːçn̩	/x/ > /ç/ except adjacent to back vowels
+rˈɛːçn̩ > rˈɛːŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
+rˈɛːŋ		Final form
 
 <Proto-Germanic "rich": /rˈiːkijɑz/ <rīkijaz>
 	>East Franconian: /rˈaɪ̯ç/ <reich> (10 changes)
@@ -1622,6 +1680,26 @@ STAGE 4: HIGH FRANCONIAN
 ʃˈis > ʃˈɪs	Short high and mid vowels laxen and/or lower
 ʃˈɪs		Final form
 
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>East Franconian: /ʃˈɛb̥͡v̥n̩/ <schepfn> (11 changes)
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+skˈɑpjɑn > skˈɑppjɑn	West Germanic gemination before /j/
+STAGE 2: OLD HIGH GERMAN
+skˈɑppjɑn > skˈeppjɑn	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+skˈeppjɑn > skˈeppɑn	/j/ is lost following two consonants
+skˈeppɑn > skˈep͡fɑn	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+skˈep͡fɑn > ʃˈep͡fɑn	/sk/ > /ʃʃ/
+STAGE 3: MIDDLE HIGH GERMAN
+ʃˈep͡fɑn > ʃˈep͡fən	Unstressed vowels reduce to schwa
+STAGE 4: HIGH FRANCONIAN
+ʃˈep͡fən > ʃˈɛp͡fən	Short high and mid vowels laxen and/or lower
+STAGE 5: EAST FRANCONIAN
+ʃˈɛp͡fən > ʃˈɛb̥͡v̥ən	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+ʃˈɛb̥͡v̥ən > ʃˈɛb̥͡v̥n̩	/ə/ dropped between an oral obstruent and a sonorant
+ʃˈɛb̥͡v̥n̩		Final form
+
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>East Franconian: */ʃˈɒɐb̥͡v̥/ - /ʃˈaɐf/ <scharf> [-0.67]
 skˈɑrpɑz		Etymon
@@ -1688,7 +1766,7 @@ STAGE 5: EAST FRANCONIAN
 ʃˈuːf		Final form
 
 <Proto-Germanic "slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>East Franconian: */ʃlˈɒŋ/ - /ʃlˈoːŋ/ <schlång> [-0.33]
+	>East Franconian: */ʃlˈuːŋ/ - /ʃlˈoːŋ/ <schlång> [-0.17]
 slˈɑxɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1699,14 +1777,16 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʃlˈɑhɑn > ʃlˈɑhən	Unstressed vowels reduce to schwa
 STAGE 4: EARLY NEW HIGH GERMAN
 ʃlˈɑhən > ʃlˈɑɡən	Irregularity (/slˈɑxɑnɑ̃/): /ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms
+ʃlˈɑɡən > ʃlˈɑːɡən	Stressed short vowels lengthen in open syllables
 STAGE 5: UPPER GERMAN
-ʃlˈɑɡən > ʃlˈɒɡən	/ˈɑ/ > /ˈɒ/
-ʃlˈɒɡən > ʃlˈɒɡ̊ən	Loss of voicing distinction on stops
+ʃlˈɑːɡən > ʃlˈoːɡən	/ɑː/ > /oː/
+ʃlˈoːɡən > ʃlˈoːɡ̊ən	Loss of voicing distinction on stops
 STAGE 6: EAST FRANCONIAN
-ʃlˈɒɡ̊ən > ʃlˈɒɣ̊ən	Postvocalic /ɡ/ > /ɣ/
-ʃlˈɒɣ̊ən > ʃlˈɒɣ̊n̩	/ə/ dropped between an oral obstruent and a sonorant
-ʃlˈɒɣ̊n̩ > ʃlˈɒŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
-ʃlˈɒŋ		Final form
+ʃlˈoːɡ̊ən > ʃlˈuːɡ̊ən	/eː, oː/ raise to /iː, uː/
+ʃlˈuːɡ̊ən > ʃlˈuːɣ̊ən	Postvocalic /ɡ/ > /ɣ/
+ʃlˈuːɣ̊ən > ʃlˈuːɣ̊n̩	/ə/ dropped between an oral obstruent and a sonorant
+ʃlˈuːɣ̊n̩ > ʃlˈuːŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
+ʃlˈuːŋ		Final form
 
 <Proto-Germanic "snake": /slˈɑŋɡɔːː/ <slangô>
 	>East Franconian: /ʃlˈɒŋa/ <Schlanga> (8 changes)
@@ -1778,6 +1858,24 @@ STAGE 5: EAST FRANCONIAN
 ʃprˈoːx > ʃprˈuːx	/eː, oː/ raise to /iː, uː/
 ʃprˈuːx > ʃb̥rˈuːx	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
 ʃb̥rˈuːx		Final form
+
+<Proto-Germanic "steal": /stˈelɑnɑ̃/ <stelaną>
+	>East Franconian: */ʃd̥ˈɛːln̩/ - /ʃd̥ˈɛln̩/ <schtelln> [-0.11]
+stˈelɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+stˈelɑnɑ̃ > stˈelɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: OLD HIGH GERMAN
+stˈelɑn > stˈɛlɑn	/e/ > /ɛ/
+stˈɛlɑn > ʃtˈɛlɑn	/s/ > /ʃ/ before another consonant
+STAGE 3: MIDDLE HIGH GERMAN
+ʃtˈɛlɑn > ʃtˈɛlən	Unstressed vowels reduce to schwa
+STAGE 4: EARLY NEW HIGH GERMAN
+ʃtˈɛlən > ʃtˈɛːlən	Stressed short vowels lengthen in open syllables
+STAGE 5: EAST FRANCONIAN
+ʃtˈɛːlən > ʃd̥ˈɛːlən	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+ʃd̥ˈɛːlən > ʃd̥ˈɛːlə	Loss of postvocalic final /n/
+ʃd̥ˈɛːlə > ʃd̥ˈɛːln̩	Remaining final schwa merged with syllabic /n/ or dropped
+ʃd̥ˈɛːln̩		Final form
 
 <Proto-Germanic "star": /stˈernɔ̃ː/ <sternǭ>
 	>East Franconian: */ʃd̥ˈɛɐna/ - /ʃd̥ˈɛɐn/ <Stern> [-0.12]
@@ -2040,7 +2138,7 @@ sˈɛːə > sˈɛː	Loss of final schwa after vowels, fricatives and coronal obs
 sˈɛː		Final form
 
 <Proto-Germanic "seven": /sˈeβun/ <sebun>
-	>East Franconian: */sˈɛm/ - /sˈiːm/ <siem> [-0.4]
+	>East Franconian: */sˈɛːm/ - /sˈiːm/ <siem> [-0.2]
 sˈeβun		Etymon
 STAGE 1: OLD HIGH GERMAN
 sˈeβun > sˈɛβun	/e/ > /ɛ/
@@ -2048,11 +2146,13 @@ sˈɛβun > sˈɛbun	/β, ɣ/ > /b, ɡ/ in all positions
 sˈɛbun > sˈɛb̥un	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 2: MIDDLE HIGH GERMAN
 sˈɛb̥un > sˈɛb̥ən	Unstressed vowels reduce to schwa
-STAGE 3: EAST FRANCONIAN
-sˈɛb̥ən > sˈɛβən	Intervocalic /b̥/ > /β/
-sˈɛβən > sˈɛβn̩	/ə/ dropped between an oral obstruent and a sonorant
-sˈɛβn̩ > sˈɛm	Final /b̥n~βn/ > /b̥m/ > /m/
-sˈɛm		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+sˈɛb̥ən > sˈɛːb̥ən	Stressed short vowels lengthen in open syllables
+STAGE 4: EAST FRANCONIAN
+sˈɛːb̥ən > sˈɛːβən	Intervocalic /b̥/ > /β/
+sˈɛːβən > sˈɛːβn̩	/ə/ dropped between an oral obstruent and a sonorant
+sˈɛːβn̩ > sˈɛːm	Final /b̥n~βn/ > /b̥m/ > /m/
+sˈɛːm		Final form
 
 <Proto-Germanic "sit": /sˈitjɑnɑ̃/ <sitjaną>
 	>East Franconian: /sˈɪʦn̩/ <sitzen> (7 changes)
@@ -2108,7 +2208,7 @@ sˈaɪ̯t > sˈaɪ̯d̥	Binnendeutsche Konsonantenschwächung: obstruents underg
 sˈaɪ̯d̥		Final form
 
 <Proto-Germanic "summer": /sˈumɑrɑz/ <sumaraz>
-	>East Franconian: */sˈɔmɐ/ - /sˈʊmɐ/ <Summer> [-0.2]
+	>East Franconian: */sˈuːmɐ/ - /sˈʊmɐ/ <Summer> [-0.33]
 sˈumɑrɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 sˈumɑrɑz > sˈomɑrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -2117,24 +2217,26 @@ sˈomɑrɑz > sˈomɑrɑ	Loss of /-z/ suffix
 sˈomɑrɑ > sˈomɑr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: MIDDLE HIGH GERMAN
 sˈomɑr > sˈomər	Unstressed vowels reduce to schwa
-STAGE 4: HIGH FRANCONIAN
-sˈomər > sˈɔmər	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+sˈomər > sˈoːmər	Stressed short vowels lengthen in open syllables
 STAGE 5: EAST FRANCONIAN
-sˈɔmər > sˈɔmɐ	Postvocalic /r/ is vocalized to /ɐ/
-sˈɔmɐ		Final form
+sˈoːmər > sˈuːmər	/eː, oː/ raise to /iː, uː/
+sˈuːmər > sˈuːmɐ	Postvocalic /r/ is vocalized to /ɐ/
+sˈuːmɐ		Final form
 
 <Proto-Germanic "son": /sˈunuz/ <sunuz>
-	>East Franconian: */sˈʊna/ - /sˈuː/ <Su> [-0.6]
+	>East Franconian: */sˈaʊ̯na/ - /sˈuː/ <Su> [-0.71]
 sˈunuz		Etymon
 STAGE 1: WEST GERMANIC
 sˈunuz > sˈunu	Loss of /-z/ suffix
 STAGE 2: MIDDLE HIGH GERMAN
 sˈunu > sˈunə	Unstressed vowels reduce to schwa
-STAGE 3: HIGH FRANCONIAN
-sˈunə > sˈʊnə	Short high and mid vowels laxen and/or lower
+STAGE 3: EARLY NEW HIGH GERMAN
+sˈunə > sˈuːnə	Stressed short vowels lengthen in open syllables
 STAGE 4: EAST FRANCONIAN
-sˈʊnə > sˈʊna	Remaining final schwa merged with /a/ after labials and nasals
-sˈʊna		Final form
+sˈuːnə > sˈaʊ̯nə	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+sˈaʊ̯nə > sˈaʊ̯na	Remaining final schwa merged with /a/ after labials and nasals
+sˈaʊ̯na		Final form
 
 <Proto-Germanic "sour": /sˈuːrɑz/ <sūraz>
 	>East Franconian: /sˈaʊ̯ɐ/ <sauer> (4 changes)
@@ -2171,6 +2273,26 @@ sˈuːɡ̊ən > sˈaʊ̯ɡ̊ən	Diphthongization of long high vowels /iː, yː, 
 sˈaʊ̯ɡ̊ən > sˈaʊ̯ɡ̊n̩	/ə/ dropped between an oral obstruent and a sonorant
 sˈaʊ̯ɡ̊n̩ > sˈaʊ̯ŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
 sˈaʊ̯ŋ		Final form
+
+<Proto-Germanic "soap": /sˈɑi̯pɔ̃ː/ <saipǭ>
+	>East Franconian: */sˈaːf/ - /sˈaːfn̩/ <Saafn> [-0.29]
+sˈɑi̯pɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈɑi̯pɔ̃ː > sˈɑi̯pɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+sˈɑi̯pɔ̃ > sˈɑi̯pɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+sˈɑi̯pɑː > sˈɑi̯ffɑː	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+sˈɑi̯ffɑː > sˈei̯ffɑː	/ɑi̯(w), ɑu̯/ > /ei̯~eː, ou̯~oː/
+STAGE 4: MIDDLE HIGH GERMAN
+sˈei̯ffɑː > sˈei̯ffɑ	Unstressed long vowels are shortened
+sˈei̯ffɑ > sˈei̯ffə	Unstressed vowels reduce to schwa
+STAGE 5: NEW HIGH GERMAN
+sˈei̯ffə > sˈei̯fə	Loss of gemination
+STAGE 6: EAST FRANCONIAN
+sˈei̯fə > sˈei̯f	Loss of final schwa after vowels, fricatives and coronal obstruents
+sˈei̯f > sˈaːf	/aʊ̯, ei̯/ > /aː/
+sˈaːf		Final form
 
 <Proto-Germanic "soul": /sˈɑi̯wɑlu/ <saiwalu>
 	>East Franconian: /sˈiːl/ <Siel> (6 changes)
@@ -2215,7 +2337,7 @@ sˈɒnd > sˈɒnd̥	Loss of voicing distinction on stops
 sˈɒnd̥		Final form
 
 <Proto-Germanic "say": /sˈɑɣjɑnɑ̃/ <sagjaną>
-	>East Franconian: */sˈɪŋ/ - /sˈoːŋ/ <song> [-0.4]
+	>East Franconian: */sˈiːŋ/ - /sˈoːŋ/ <song> [-0.2]
 sˈɑɣjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑɣjɑnɑ̃ > sˈɑɣjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -2228,16 +2350,15 @@ sˈeɡɡɑn > sˈeɡɑn	/gg/ > /g/ in verbal infinitives by analogy with third p
 sˈeɡɑn > sˈeɡ̊ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 sˈeɡ̊ɑn > sˈeɡ̊ən	Unstressed vowels reduce to schwa
-STAGE 4: HIGH FRANCONIAN
-sˈeɡ̊ən > sˈɛɡ̊ən	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+sˈeɡ̊ən > sˈeːɡ̊ən	Stressed short vowels lengthen in open syllables
 STAGE 5: EAST FRANCONIAN
-sˈɛɡ̊ən > sˈɛɣ̊ən	Postvocalic /ɡ/ > /ɣ/
-sˈɛɣ̊ən > sˈɛçən	/x/ > /ç/ except adjacent to back vowels
-sˈɛçən > sˈɛçn̩	/ə/ dropped between an oral obstruent and a sonorant
-sˈɛçn̩ > sˈɛŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
-sˈɛŋ > sˈiŋ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-sˈiŋ > sˈɪŋ	Short high and mid vowels laxen and/or lower
-sˈɪŋ		Final form
+sˈeːɡ̊ən > sˈiːɡ̊ən	/eː, oː/ raise to /iː, uː/
+sˈiːɡ̊ən > sˈiːɣ̊ən	Postvocalic /ɡ/ > /ɣ/
+sˈiːɣ̊ən > sˈiːçən	/x/ > /ç/ except adjacent to back vowels
+sˈiːçən > sˈiːçn̩	/ə/ dropped between an oral obstruent and a sonorant
+sˈiːçn̩ > sˈiːŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
+sˈiːŋ		Final form
 
 <Proto-Germanic "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
 	>East Franconian: */sˈiːŋ/ - /sˈuːxn̩/ <suchn> [-0.57]
@@ -2282,7 +2403,7 @@ d̥rˈuːnə > d̥rˈuːna	Remaining final schwa merged with /a/ after labials a
 d̥rˈuːna		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>East Franconian: */ʦvəz̥ˈɪçəvɐ/ - /ʦvˈɒnʦɡ̊/ <zwanzg> [-0.73]
+	>East Franconian: */ʦvəz̥ˈiːçəvɐ/ - /ʦvˈɒnʦɡ̊/ <zwanzg> [-0.75]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -2297,19 +2418,19 @@ STAGE 3: MIDDLE HIGH GERMAN
 ʦwɛːs̻s̻ˈiɡ̊iwir > ʦwɛs̻s̻ˈiɡ̊iwir	Unstressed long vowels are shortened
 ʦwɛs̻s̻ˈiɡ̊iwir > ʦwəs̻s̻ˈiɡ̊əwər	Unstressed vowels reduce to schwa
 ʦwəs̻s̻ˈiɡ̊əwər > ʦwəssˈiɡ̊əwər	/s̻/ merged with /s/
-STAGE 4: UPPER GERMAN
-ʦwəssˈiɡ̊əwər > ʦʋəssˈiɡ̊əʋər	/w/ > /ʋ/
-STAGE 5: NEW HIGH GERMAN
-ʦʋəssˈiɡ̊əʋər > ʦʋəsˈiɡ̊əʋər	Loss of gemination
-STAGE 6: HIGH FRANCONIAN
-ʦʋəsˈiɡ̊əʋər > ʦʋəsˈɪɡ̊əʋər	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+ʦwəssˈiɡ̊əwər > ʦwəssˈiːɡ̊əwər	Stressed short vowels lengthen in open syllables
+STAGE 5: UPPER GERMAN
+ʦwəssˈiːɡ̊əwər > ʦʋəssˈiːɡ̊əʋər	/w/ > /ʋ/
+STAGE 6: NEW HIGH GERMAN
+ʦʋəssˈiːɡ̊əʋər > ʦʋəsˈiːɡ̊əʋər	Loss of gemination
 STAGE 7: EAST FRANCONIAN
-ʦʋəsˈɪɡ̊əʋər > ʦvəsˈɪɡ̊əvər	/ʋ/ > /v/ [UNCERTAIN]
-ʦvəsˈɪɡ̊əvər > ʦvəz̥ˈɪɡ̊əvər	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
-ʦvəz̥ˈɪɡ̊əvər > ʦvəz̥ˈɪɣ̊əvər	Postvocalic /ɡ/ > /ɣ/
-ʦvəz̥ˈɪɣ̊əvər > ʦvəz̥ˈɪçəvər	/x/ > /ç/ except adjacent to back vowels
-ʦvəz̥ˈɪçəvər > ʦvəz̥ˈɪçəvɐ	Postvocalic /r/ is vocalized to /ɐ/
-ʦvəz̥ˈɪçəvɐ		Final form
+ʦʋəsˈiːɡ̊əʋər > ʦvəsˈiːɡ̊əvər	/ʋ/ > /v/ [UNCERTAIN]
+ʦvəsˈiːɡ̊əvər > ʦvəz̥ˈiːɡ̊əvər	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+ʦvəz̥ˈiːɡ̊əvər > ʦvəz̥ˈiːɣ̊əvər	Postvocalic /ɡ/ > /ɣ/
+ʦvəz̥ˈiːɣ̊əvər > ʦvəz̥ˈiːçəvər	/x/ > /ç/ except adjacent to back vowels
+ʦvəz̥ˈiːçəvər > ʦvəz̥ˈiːçəvɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʦvəz̥ˈiːçəvɐ		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
 	>East Franconian: /ʦvˈaː/ <zwaa> (6 changes)
@@ -2365,6 +2486,30 @@ STAGE 5: EAST FRANCONIAN
 ʦˈɛːən > ʦˈɛːə	Loss of postvocalic final /n/
 ʦˈɛːə > ʦˈɛː	Loss of final schwa after vowels, fricatives and coronal obstruents
 ʦˈɛː		Final form
+
+<Proto-Germanic "tile": /tˈiɣulɔ̃ː/ <tigulǭ>
+	>East Franconian: /ʦˈiːçl̩/ <Ziegel> (13 changes)
+tˈiɣulɔ̃ː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+tˈiɣulɔ̃ː > tˈiɣulɔ̃	Long vowels are shortened in unstressed syllables
+STAGE 2: WEST GERMANIC
+tˈiɣulɔ̃ > tˈiɣulɑː	/(j)ɔ̃, ɔ/ suffix > /ɑː/ [UNCERTAIN]
+STAGE 3: OLD HIGH GERMAN
+tˈiɣulɑː > tʰˈiɣulɑː	Allophonic aspiration of voiceless stops before stressed syllables
+tʰˈiɣulɑː > ʦˈiɣulɑː	(Upper) High German consonant shift: /p, t/ > /p͡f, ʦ/ when word-initial, geminate, or post-sonorant
+ʦˈiɣulɑː > ʦˈiɡulɑː	/β, ɣ/ > /b, ɡ/ in all positions
+ʦˈiɡulɑː > ʦˈiɡ̊ulɑː	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
+STAGE 4: MIDDLE HIGH GERMAN
+ʦˈiɡ̊ulɑː > ʦˈiɡ̊ulɑ	Unstressed long vowels are shortened
+ʦˈiɡ̊ulɑ > ʦˈiɡ̊ələ	Unstressed vowels reduce to schwa
+STAGE 5: EARLY NEW HIGH GERMAN
+ʦˈiɡ̊ələ > ʦˈiːɡ̊ələ	Stressed short vowels lengthen in open syllables
+STAGE 6: EAST FRANCONIAN
+ʦˈiːɡ̊ələ > ʦˈiːɣ̊ələ	Postvocalic /ɡ/ > /ɣ/
+ʦˈiːɣ̊ələ > ʦˈiːçələ	/x/ > /ç/ except adjacent to back vowels
+ʦˈiːçələ > ʦˈiːçl̩ə	/ə/ dropped between an oral obstruent and a sonorant
+ʦˈiːçl̩ə > ʦˈiːçl̩	Remaining final schwa merged with syllabic /n/ or dropped
+ʦˈiːçl̩		Final form
 
 <Proto-Germanic "time": /tˈiːðiz/ <tīdiz>
 	>East Franconian: /ʦˈaɪ̯d̥/ <Zeit> (7 changes)
@@ -2501,7 +2646,7 @@ vˈɛd̥ɐ > vˈɛɾɐ	Intervocalic /d/ > /ɾ/
 vˈɛɾɐ		Final form
 
 <Proto-Germanic "way": /wˈeɣɑz/ <wegaz>
-	>East Franconian: */vˈɪ/ - /vˈeːç/ <Weg> [-0.6]
+	>East Franconian: */vˈiːç/ - /vˈeːç/ <Weg> [-0.2]
 wˈeɣɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈeɣɑz > wˈeɣɑ	Loss of /-z/ suffix
@@ -2512,16 +2657,14 @@ wˈɛɣ > wˈɛɡ	/β, ɣ/ > /b, ɡ/ in all positions
 wˈɛɡ > wˈɛɡ̊	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: EARLY NEW HIGH GERMAN
 wˈɛɡ̊ > wˈiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+wˈiɡ̊ > wˈiːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 4: UPPER GERMAN
-wˈiɡ̊ > ʋˈiɡ̊	/w/ > /ʋ/
-STAGE 5: HIGH FRANCONIAN
-ʋˈiɡ̊ > ʋˈɪɡ̊	Short high and mid vowels laxen and/or lower
-STAGE 6: EAST FRANCONIAN
-ʋˈɪɡ̊ > vˈɪɡ̊	/ʋ/ > /v/ [UNCERTAIN]
-vˈɪɡ̊ > vˈɪɣ̊	Postvocalic /ɡ/ > /ɣ/
-vˈɪɣ̊ > vˈɪç	/x/ > /ç/ except adjacent to back vowels
-vˈɪç > vˈɪ	Final /ç/ is dropped after /i, ɪ/
-vˈɪ		Final form
+wˈiːɡ̊ > ʋˈiːɡ̊	/w/ > /ʋ/
+STAGE 5: EAST FRANCONIAN
+ʋˈiːɡ̊ > vˈiːɡ̊	/ʋ/ > /v/ [UNCERTAIN]
+vˈiːɡ̊ > vˈiːɣ̊	Postvocalic /ɡ/ > /ɣ/
+vˈiːɣ̊ > vˈiːç	/x/ > /ç/ except adjacent to back vowels
+vˈiːç		Final form
 
 <Proto-Germanic "week": /wˈikɔ̃ː/ <wikǭ>
 	>East Franconian: */vˈɪçn̩/ - /vˈɔɣ̊n̩/ <Wochn> [-0.43]
@@ -2544,7 +2687,7 @@ STAGE 7: HIGH FRANCONIAN
 ʋˈɪxə > ʋˈɪçə	/x/ > /ç/ except adjacent to back vowels
 STAGE 8: EAST FRANCONIAN
 ʋˈɪçə > vˈɪçə	/ʋ/ > /v/ [UNCERTAIN]
-vˈɪçə > vˈɪçn̩	Remaining final schwa merged with syllabic /n/
+vˈɪçə > vˈɪçn̩	Remaining final schwa merged with syllabic /n/ or dropped
 vˈɪçn̩		Final form
 
 <Proto-Germanic "wild": /wˈilθijɑz/ <wilþijaz>
@@ -2690,7 +2833,7 @@ STAGE 6: HIGH FRANCONIAN
 ʋˈolə > ʋˈɔlə	Short high and mid vowels laxen and/or lower
 STAGE 7: EAST FRANCONIAN
 ʋˈɔlə > vˈɔlə	/ʋ/ > /v/ [UNCERTAIN]
-vˈɔlə > vˈɔln̩	Remaining final schwa merged with syllabic /n/
+vˈɔlə > vˈɔln̩	Remaining final schwa merged with syllabic /n/ or dropped
 vˈɔln̩		Final form
 
 <Proto-Germanic "wolf": /wˈulɸɑz/ <wulfaz>
@@ -3022,7 +3165,7 @@ hˈɛrʦɔː > hˈɛrʦɔ	Unstressed long vowels are shortened
 hˈɛrʦɔ > hˈɛrʦə	Unstressed vowels reduce to schwa
 STAGE 5: EAST FRANCONIAN
 hˈɛrʦə > hˈɛɐʦə	Postvocalic /r/ is vocalized to /ɐ/
-hˈɛɐʦə > hˈɛɐʦn̩	Remaining final schwa merged with syllabic /n/
+hˈɛɐʦə > hˈɛɐʦn̩	Remaining final schwa merged with syllabic /n/ or dropped
 hˈɛɐʦn̩		Final form
 
 <Proto-Germanic "here": /xˈeːr/ <hē₂r>
@@ -3077,7 +3220,7 @@ hˈund̥ > hˈʊnd̥	Short high and mid vowels laxen and/or lower
 hˈʊnd̥		Final form
 
 <Proto-Germanic "honey": /xˈunɑɣɑ̃/ <hunagą>
-	>East Franconian: */hˈɔnɪ/ - /hˈoːnɪç/ <Honich> [-0.43]
+	>East Franconian: */hˈuːnɪ/ - /hˈoːnɪç/ <Honich> [-0.29]
 xˈunɑɣɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈunɑɣɑ̃ > xˈonɑɣɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3091,13 +3234,15 @@ STAGE 4: MIDDLE HIGH GERMAN
 hˈonɑɡ̊ > hˈonəɡ̊	Unstressed vowels reduce to schwa
 STAGE 5: EARLY NEW HIGH GERMAN
 hˈonəɡ̊ > hˈoniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 6: HIGH FRANCONIAN
-hˈoniɡ̊ > hˈɔnɪɡ̊	Short high and mid vowels laxen and/or lower
+hˈoːniɡ̊ > hˈoːnɪɡ̊	Short high and mid vowels laxen and/or lower
 STAGE 7: EAST FRANCONIAN
-hˈɔnɪɡ̊ > hˈɔnɪɣ̊	Postvocalic /ɡ/ > /ɣ/
-hˈɔnɪɣ̊ > hˈɔnɪç	/x/ > /ç/ except adjacent to back vowels
-hˈɔnɪç > hˈɔnɪ	Final /ç/ is dropped after /i, ɪ/
-hˈɔnɪ		Final form
+hˈoːnɪɡ̊ > hˈuːnɪɡ̊	/eː, oː/ raise to /iː, uː/
+hˈuːnɪɡ̊ > hˈuːnɪɣ̊	Postvocalic /ɡ/ > /ɣ/
+hˈuːnɪɣ̊ > hˈuːnɪç	/x/ > /ç/ except adjacent to back vowels
+hˈuːnɪç > hˈuːnɪ	Final /ç/ is dropped after /i, ɪ/
+hˈuːnɪ		Final form
 
 <Proto-Germanic "horn": /xˈurnɑ̃/ <hurną>
 	>East Franconian: /hˈɔɐn/ <Horn> (5 changes)
@@ -3264,7 +3409,7 @@ hˈɛnə > hˈɛna	Remaining final schwa merged with /a/ after labials and nasal
 hˈɛna		Final form
 
 <Proto-Germanic "hare": /xˈɑsɔːː/ <hasô>
-	>East Franconian: */hˈɒz̥/ - /hˈoːs/ <Hås> [-0.6]
+	>East Franconian: */hˈuːz̥/ - /hˈoːs/ <Hås> [-0.5]
 xˈɑsɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɑsɔːː > xˈɑsɔː	Long vowels are shortened in unstressed syllables
@@ -3274,12 +3419,15 @@ hˈɑsɔː > hˈɑzɔː	Postvocalic /s/ is voiced to /z/
 STAGE 3: MIDDLE HIGH GERMAN
 hˈɑzɔː > hˈɑzɔ	Unstressed long vowels are shortened
 hˈɑzɔ > hˈɑzə	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-hˈɑzə > hˈɒzə	/ˈɑ/ > /ˈɒ/
-STAGE 5: EAST FRANCONIAN
-hˈɒzə > hˈɒz	Loss of final schwa after vowels, fricatives and coronal obstruents
-hˈɒz > hˈɒz̥	/z/ surfaces as /z̥/ word-finally
-hˈɒz̥		Final form
+STAGE 4: EARLY NEW HIGH GERMAN
+hˈɑzə > hˈɑːzə	Stressed short vowels lengthen in open syllables
+STAGE 5: UPPER GERMAN
+hˈɑːzə > hˈoːzə	/ɑː/ > /oː/
+STAGE 6: EAST FRANCONIAN
+hˈoːzə > hˈoːz	Loss of final schwa after vowels, fricatives and coronal obstruents
+hˈoːz > hˈoːz̥	/z/ surfaces as /z̥/ word-finally
+hˈoːz̥ > hˈuːz̥	/eː, oː/ raise to /iː, uː/
+hˈuːz̥		Final form
 
 <Proto-Germanic "high": /xˈɑu̯xɑz/ <hauhaz>
 	>East Franconian: /hˈuːx/ <huch> (5 changes)
@@ -3311,7 +3459,7 @@ hˈøːrɑn > hˈøːrən	Unstressed vowels reduce to schwa
 STAGE 4: EAST FRANCONIAN
 hˈøːrən > hˈeːrən	Entrundung/entlabialisierung: front rounded vowels are unrounded
 hˈeːrən > hˈeːrə	Loss of postvocalic final /n/
-hˈeːrə > hˈeːrn̩	Remaining final schwa merged with syllabic /n/
+hˈeːrə > hˈeːrn̩	Remaining final schwa merged with syllabic /n/ or dropped
 hˈeːrn̩		Final form
 
 <Proto-Germanic "head": /xˈɑu̯βuðɑ̃/ <haubudą>
@@ -3381,7 +3529,7 @@ hˈuːr > hˈuːɐ	Postvocalic /r/ is vocalized to /ɐ/
 hˈuːɐ		Final form
 
 <Proto-Germanic "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>East Franconian: */ɡ̊rˈɒz̥/ - /ɡ̊rˈoːz̥/ <Grås> [-0.25]
+	>East Franconian: */ɡ̊rˈuːz̥/ - /ɡ̊rˈoːz̥/ <Grås> [-0.12]
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3390,9 +3538,13 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD HIGH GERMAN
 ɣrˈɑz̥ > ɡrˈɑz̥	/β, ɣ/ > /b, ɡ/ in all positions
 ɡrˈɑz̥ > ɡ̊rˈɑz̥	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
-STAGE 3: UPPER GERMAN
-ɡ̊rˈɑz̥ > ɡ̊rˈɒz̥	/ˈɑ/ > /ˈɒ/
-ɡ̊rˈɒz̥		Final form
+STAGE 3: EARLY NEW HIGH GERMAN
+ɡ̊rˈɑz̥ > ɡ̊rˈɑːz̥	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 4: UPPER GERMAN
+ɡ̊rˈɑːz̥ > ɡ̊rˈoːz̥	/ɑː/ > /oː/
+STAGE 5: EAST FRANCONIAN
+ɡ̊rˈoːz̥ > ɡ̊rˈuːz̥	/eː, oː/ raise to /iː, uː/
+ɡ̊rˈuːz̥		Final form
 
 <Proto-Germanic "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>East Franconian: /ɡ̊rˈuːs/ <gruß> (8 changes)
@@ -3448,7 +3600,7 @@ STAGE 4: EAST FRANCONIAN
 ɡ̊ˈɛlv		Final form
 
 <Proto-Germanic "give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>East Franconian: */ɡ̊ˈɛm/ - /ɡ̊ˈeːm/ <gem> [-0.33]
+	>East Franconian: */ɡ̊ˈɛːm/ - /ɡ̊ˈeːm/ <gem> [-0.17]
 ɣˈeβɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3458,11 +3610,13 @@ STAGE 2: OLD HIGH GERMAN
 ɡˈɛbɑn > ɡ̊ˈɛb̥ɑn	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 3: MIDDLE HIGH GERMAN
 ɡ̊ˈɛb̥ɑn > ɡ̊ˈɛb̥ən	Unstressed vowels reduce to schwa
-STAGE 4: EAST FRANCONIAN
-ɡ̊ˈɛb̥ən > ɡ̊ˈɛβən	Intervocalic /b̥/ > /β/
-ɡ̊ˈɛβən > ɡ̊ˈɛβn̩	/ə/ dropped between an oral obstruent and a sonorant
-ɡ̊ˈɛβn̩ > ɡ̊ˈɛm	Final /b̥n~βn/ > /b̥m/ > /m/
-ɡ̊ˈɛm		Final form
+STAGE 4: EARLY NEW HIGH GERMAN
+ɡ̊ˈɛb̥ən > ɡ̊ˈɛːb̥ən	Stressed short vowels lengthen in open syllables
+STAGE 5: EAST FRANCONIAN
+ɡ̊ˈɛːb̥ən > ɡ̊ˈɛːβən	Intervocalic /b̥/ > /β/
+ɡ̊ˈɛːβən > ɡ̊ˈɛːβn̩	/ə/ dropped between an oral obstruent and a sonorant
+ɡ̊ˈɛːβn̩ > ɡ̊ˈɛːm	Final /b̥n~βn/ > /b̥m/ > /m/
+ɡ̊ˈɛːm		Final form
 
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
 	>East Franconian: /ɡ̊ˈɔld̥/ <Gold> (7 changes)
@@ -3700,6 +3854,23 @@ frˈaʊ̯ə > frˈaːə	/aʊ̯, ei̯/ > /aː/
 frˈaːə > frˈaː	Loss of final schwa after vowels, fricatives and coronal obstruents
 frˈaː		Final form
 
+<Proto-Germanic "field": /ɸˈelθuz/ <felþuz>
+	>East Franconian: */fˈɪld̥/ - /fˈɛld̥/ <Feld> [-0.17]
+ɸˈelθuz		Etymon
+STAGE 1: WEST GERMANIC
+ɸˈelθuz > ɸˈelθu	Loss of /-z/ suffix
+ɸˈelθu > fˈelθu	/ɸ/ > /f/
+STAGE 2: OLD HIGH GERMAN
+fˈelθu > fˈɛlθu	/e/ > /ɛ/
+fˈɛlθu > fˈɛlθ	Loss of /-u, -i/ suffixes
+fˈɛlθ > fˈɛld	/θ/ > /d/
+fˈɛld > fˈild	/e/ > /i/ before tautosyllabic /lC/ [UNCERTAIN]
+STAGE 3: UPPER GERMAN
+fˈild > fˈild̥	Loss of voicing distinction on stops
+STAGE 4: HIGH FRANCONIAN
+fˈild̥ > fˈɪld̥	Short high and mid vowels laxen and/or lower
+fˈɪld̥		Final form
+
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
 	>East Franconian: /fˈiːɐ/ <vier> (7 changes)
 ɸˈeðwɔːr		Etymon
@@ -3718,7 +3889,7 @@ fˈiːr > fˈiːɐ	Postvocalic /r/ is vocalized to /ɐ/
 fˈiːɐ		Final form
 
 <Proto-Germanic "feather": /ɸˈeθrɔː/ <feþrō>
-	>East Franconian: */fˈɛɾɐ/ - /fˈeːɾɐ/ <Feder> [-0.33]
+	>East Franconian: */fˈɛːɾɐ/ - /fˈeːɾɐ/ <Feder> [-0.17]
 ɸˈeθrɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈeθrɔː > ɸˈeθrɔ	Long vowels are shortened in unstressed syllables
@@ -3730,12 +3901,14 @@ fˈeθɔr > fˈɛθɔr	/e/ > /ɛ/
 fˈɛθɔr > fˈɛdɔr	/θ/ > /d/
 STAGE 4: MIDDLE HIGH GERMAN
 fˈɛdɔr > fˈɛdər	Unstressed vowels reduce to schwa
-STAGE 5: UPPER GERMAN
-fˈɛdər > fˈɛd̥ər	Loss of voicing distinction on stops
-STAGE 6: EAST FRANCONIAN
-fˈɛd̥ər > fˈɛd̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
-fˈɛd̥ɐ > fˈɛɾɐ	Intervocalic /d/ > /ɾ/
-fˈɛɾɐ		Final form
+STAGE 5: EARLY NEW HIGH GERMAN
+fˈɛdər > fˈɛːdər	Stressed short vowels lengthen in open syllables
+STAGE 6: UPPER GERMAN
+fˈɛːdər > fˈɛːd̥ər	Loss of voicing distinction on stops
+STAGE 7: EAST FRANCONIAN
+fˈɛːd̥ər > fˈɛːd̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
+fˈɛːd̥ɐ > fˈɛːɾɐ	Intervocalic /d/ > /ɾ/
+fˈɛːɾɐ		Final form
 
 <Proto-Germanic "five": /ɸˈimɸ/ <fimf>
 	>East Franconian: /fˈɪmf/ <fimf> (6 changes)
@@ -3859,7 +4032,7 @@ fˈɔlçn̩ > fˈɔlŋ	Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/
 fˈɔlŋ		Final form
 
 <Proto-Germanic "for": /ɸˈuri/ <furi>
-	>East Franconian: /fˈɘ/ <fä> (8 changes)
+	>East Franconian: */fˈaɪ̯ɐ/ - /fˈɘ/ <fä> [-0.67]
 ɸˈuri		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈuri > fˈuri	/ɸ/ > /f/
@@ -3868,13 +4041,13 @@ fˈuri > fˈyri	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, �
 STAGE 3: MIDDLE HIGH GERMAN
 fˈyri > fˈyrə	Unstressed vowels reduce to schwa
 fˈyrə > fˈyr	Word-final /ə/ drops after /r/
-STAGE 4: HIGH FRANCONIAN
-fˈyr > fˈʏr	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+fˈyr > fˈyːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 5: EAST FRANCONIAN
-fˈʏr > fˈɪr	Entrundung/entlabialisierung: front rounded vowels are unrounded
-fˈɪr > fˈɪɐ	Postvocalic /r/ is vocalized to /ɐ/
-fˈɪɐ > fˈɘ	Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
-fˈɘ		Final form
+fˈyːr > fˈɔʏ̯r	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+fˈɔʏ̯r > fˈaɪ̯r	Entrundung/entlabialisierung: front rounded vowels are unrounded
+fˈaɪ̯r > fˈaɪ̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
+fˈaɪ̯ɐ		Final form
 
 <Proto-Germanic "fox": /ɸˈuxsɑz/ <fuhsaz>
 	>East Franconian: */fˈɔɣ̊s/ - /fˈʊɡ̊s/ <Fuchs> [-0.33]
@@ -3894,7 +4067,7 @@ fˈɔɡ̊s > fˈɔɣ̊s	Postvocalic /ɡ/ > /ɣ/
 fˈɔɣ̊s		Final form
 
 <Proto-Germanic "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>East Franconian: */fˈɔɣ̊l̩/ - /fˈuːɣ̊l̩/ <Vugel> [-0.25]
+	>East Franconian: /fˈuːɣ̊l̩/ <Vugel> (10 changes)
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3907,11 +4080,11 @@ fˈoɣl > fˈoɡl	/β, ɣ/ > /b, ɡ/ in all positions
 fˈoɡl > fˈoɡ̊l	Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/
 STAGE 4: EARLY NEW HIGH GERMAN
 fˈoɡ̊l > fˈoɡ̊l̩	Syllabification of nasals and /l/
-STAGE 5: HIGH FRANCONIAN
-fˈoɡ̊l̩ > fˈɔɡ̊l̩	Short high and mid vowels laxen and/or lower
-STAGE 6: EAST FRANCONIAN
-fˈɔɡ̊l̩ > fˈɔɣ̊l̩	Postvocalic /ɡ/ > /ɣ/
-fˈɔɣ̊l̩		Final form
+fˈoɡ̊l̩ > fˈoːɡ̊l̩	Stressed short vowels lengthen in open syllables
+STAGE 5: EAST FRANCONIAN
+fˈoːɡ̊l̩ > fˈuːɡ̊l̩	/eː, oː/ raise to /iː, uː/
+fˈuːɡ̊l̩ > fˈuːɣ̊l̩	Postvocalic /ɡ/ > /ɣ/
+fˈuːɣ̊l̩		Final form
 
 <Proto-Germanic "fast": /ɸˈɑstuz/ <fastuz>
 	>East Franconian: /fˈɛʃd̥/ <feschd> (10 changes)
@@ -3973,7 +4146,7 @@ STAGE 4: EAST FRANCONIAN
 fˈyə̯lən > fˈyːlən	Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, yː/
 fˈyːlən > fˈiːlən	Entrundung/entlabialisierung: front rounded vowels are unrounded
 fˈiːlən > fˈiːlə	Loss of postvocalic final /n/
-fˈiːlə > fˈiːln̩	Remaining final schwa merged with syllabic /n/
+fˈiːlə > fˈiːln̩	Remaining final schwa merged with syllabic /n/ or dropped
 fˈiːln̩		Final form
 
 <Proto-Germanic "fire": /ɸˈɔːr/ <fōr>
@@ -4097,13 +4270,14 @@ STAGE 6: EAST FRANCONIAN
 ˈɪma		Final form
 
 <Proto-Germanic "in": /ˈin/ <in>
-	>East Franconian: */ˈɪ/ - /ˈɪn/ <in> [-0.33]
+	>East Franconian: */ˈaɪ̯/ - /ˈɪn/ <in> [-0.5]
 ˈin		Etymon
-STAGE 1: HIGH FRANCONIAN
-ˈin > ˈɪn	Short high and mid vowels laxen and/or lower
+STAGE 1: EARLY NEW HIGH GERMAN
+ˈin > ˈiːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 2: EAST FRANCONIAN
-ˈɪn > ˈɪ	Loss of postvocalic final /n/
-ˈɪ		Final form
+ˈiːn > ˈaɪ̯n	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+ˈaɪ̯n > ˈaɪ̯	Loss of postvocalic final /n/
+ˈaɪ̯		Final form
 
 <Proto-Germanic "ice": /ˈiːsɑ̃/ <īsą>
 	>East Franconian: /ˈaɪ̯z̥/ <Eis> (4 changes)
@@ -4149,6 +4323,29 @@ STAGE 3: EAST FRANCONIAN
 ˈʊp͡f > ˈʊb̥͡v̥	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
 ˈʊb̥͡v̥		Final form
 
+<Proto-Germanic "otter": /ˈutrɑz/ <utraz>
+	>East Franconian: */ˈɔz̥ɐ/ - /ˈɔd̥ɐ/ <Otter> [-0.2]
+ˈutrɑz		Etymon
+STAGE 1: NORTHWEST GERMANIC
+ˈutrɑz > ˈotrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+STAGE 2: WEST GERMANIC
+ˈotrɑz > ˈotrɑ	Loss of /-z/ suffix
+ˈotrɑ > ˈotr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 3: OLD HIGH GERMAN
+ˈotr > ˈotar	/a/ inserted to break up illegal clusters
+ˈotar > ˈos̻s̻ar	High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/
+STAGE 4: MIDDLE HIGH GERMAN
+ˈos̻s̻ar > ˈos̻s̻ər	Unstressed vowels reduce to schwa
+ˈos̻s̻ər > ˈossər	/s̻/ merged with /s/
+STAGE 5: NEW HIGH GERMAN
+ˈossər > ˈosər	Loss of gemination
+STAGE 6: HIGH FRANCONIAN
+ˈosər > ˈɔsər	Short high and mid vowels laxen and/or lower
+STAGE 7: EAST FRANCONIAN
+ˈɔsər > ˈɔz̥ər	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+ˈɔz̥ər > ˈɔz̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈɔz̥ɐ		Final form
+
 <Proto-Germanic "owl": /ˈuwwɑlɔ̃ː/ <uwwalǭ>
 	>East Franconian: */ˈɔvln̩/ - /ˈaɪ̯ln̩/ <Eiln> [-0.43]
 ˈuwwɑlɔ̃ː		Etymon
@@ -4169,11 +4366,11 @@ STAGE 6: HIGH FRANCONIAN
 ˈoʋlə > ˈɔʋlə	Short high and mid vowels laxen and/or lower
 STAGE 7: EAST FRANCONIAN
 ˈɔʋlə > ˈɔvlə	/ʋ/ > /v/ [UNCERTAIN]
-ˈɔvlə > ˈɔvln̩	Remaining final schwa merged with syllabic /n/
+ˈɔvlə > ˈɔvln̩	Remaining final schwa merged with syllabic /n/ or dropped
 ˈɔvln̩		Final form
 
 <Proto-Germanic "oven": /ˈuɸnɑz/ <ufnaz>
-	>East Franconian: */ˈɔfn̩/ - /ˈuːfn̩/ <Ufn> [-0.33]
+	>East Franconian: /ˈuːfn̩/ <Ufn> (7 changes)
 ˈuɸnɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈuɸnɑz > ˈoɸnɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -4183,9 +4380,10 @@ STAGE 2: WEST GERMANIC
 ˈoɸn > ˈofn	/ɸ/ > /f/
 STAGE 3: EARLY NEW HIGH GERMAN
 ˈofn > ˈofn̩	Syllabification of nasals and /l/
-STAGE 4: HIGH FRANCONIAN
-ˈofn̩ > ˈɔfn̩	Short high and mid vowels laxen and/or lower
-ˈɔfn̩		Final form
+ˈofn̩ > ˈoːfn̩	Stressed short vowels lengthen in open syllables
+STAGE 4: EAST FRANCONIAN
+ˈoːfn̩ > ˈuːfn̩	/eː, oː/ raise to /iː, uː/
+ˈuːfn̩		Final form
 
 <Proto-Germanic "out": /ˈuːt/ <ūt>
 	>East Franconian: /ˈaʊ̯s/ <aus> (3 changes)
@@ -4199,7 +4397,7 @@ STAGE 3: EAST FRANCONIAN
 ˈaʊ̯s		Final form
 
 <Proto-Germanic "over": /ˈuβiri/ <ubiri>
-	>East Franconian: /ˈɪβɐ/ <iwwer> (9 changes)
+	>East Franconian: */ˈaɪ̯βɐ/ - /ˈiːβɐ/ <iwer> [-0.5]
 ˈuβiri		Etymon
 STAGE 1: OLD HIGH GERMAN
 ˈuβiri > ˈyβiri	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
@@ -4208,13 +4406,14 @@ STAGE 1: OLD HIGH GERMAN
 STAGE 2: MIDDLE HIGH GERMAN
 ˈyb̥iri > ˈyb̥ərə	Unstressed vowels reduce to schwa
 ˈyb̥ərə > ˈyb̥ər	Word-final /ə/ drops after /r/
-STAGE 3: HIGH FRANCONIAN
-ˈyb̥ər > ˈʏb̥ər	Short high and mid vowels laxen and/or lower
+STAGE 3: EARLY NEW HIGH GERMAN
+ˈyb̥ər > ˈyːb̥ər	Stressed short vowels lengthen in open syllables
 STAGE 4: EAST FRANCONIAN
-ˈʏb̥ər > ˈɪb̥ər	Entrundung/entlabialisierung: front rounded vowels are unrounded
-ˈɪb̥ər > ˈɪβər	Intervocalic /b̥/ > /β/
-ˈɪβər > ˈɪβɐ	Postvocalic /r/ is vocalized to /ɐ/
-ˈɪβɐ		Final form
+ˈyːb̥ər > ˈɔʏ̯b̥ər	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+ˈɔʏ̯b̥ər > ˈaɪ̯b̥ər	Entrundung/entlabialisierung: front rounded vowels are unrounded
+ˈaɪ̯b̥ər > ˈaɪ̯βər	Intervocalic /b̥/ > /β/
+ˈaɪ̯βər > ˈaɪ̯βɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈaɪ̯βɐ		Final form
 
 <Proto-Germanic "oak": /ˈɑi̯ks/ <aiks>
 	>East Franconian: */ˈaːç/ - /ˈaːŋ/ <Aang> [-0.25]
@@ -4461,7 +4660,7 @@ STAGE 6: HIGH FRANCONIAN
 STAGE 7: EAST FRANCONIAN
 ˈɛɡ̊ə > ˈɛɣ̊ə	Postvocalic /ɡ/ > /ɣ/
 ˈɛɣ̊ə > ˈɛçə	/x/ > /ç/ except adjacent to back vowels
-ˈɛçə > ˈɛçn̩	Remaining final schwa merged with syllabic /n/
+ˈɛçə > ˈɛçn̩	Remaining final schwa merged with syllabic /n/ or dropped
 ˈɛçn̩		Final form
 
 <Proto-Germanic "eel": /ˈɛːlɑz/ <ēlaz>
@@ -4479,7 +4678,7 @@ STAGE 4: EAST FRANCONIAN
 ˈuːl		Final form
 
 <Proto-Germanic "thirteen": /θrˈitexun/ <þritehun>
-	>East Franconian: */d̥rˈɪd̥hn̩/ - /d̥rˈaɪ̯ʦeː/ <dreize> [-0.6]
+	>East Franconian: */d̥rˈaɪ̯d̥hn̩/ - /d̥rˈaɪ̯ʦeː/ <dreize> [-0.42]
 θrˈitexun		Etymon
 STAGE 1: WEST GERMANIC
 θrˈitexun > θrˈitehun	/x/ > /h/ except before obstruents or word-finally
@@ -4488,14 +4687,15 @@ STAGE 2: OLD HIGH GERMAN
 θrˈithun > drˈithun	/θ/ > /d/
 STAGE 3: MIDDLE HIGH GERMAN
 drˈithun > drˈithən	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-drˈithən > d̥rˈithən	Loss of voicing distinction on stops
-STAGE 5: HIGH FRANCONIAN
-d̥rˈithən > d̥rˈɪthən	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+drˈithən > drˈiːthən	Stressed short vowels lengthen in open syllables
+STAGE 5: UPPER GERMAN
+drˈiːthən > d̥rˈiːthən	Loss of voicing distinction on stops
 STAGE 6: EAST FRANCONIAN
-d̥rˈɪthən > d̥rˈɪd̥hən	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
-d̥rˈɪd̥hən > d̥rˈɪd̥hn̩	/ə/ dropped between an oral obstruent and a sonorant
-d̥rˈɪd̥hn̩		Final form
+d̥rˈiːthən > d̥rˈaɪ̯thən	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+d̥rˈaɪ̯thən > d̥rˈaɪ̯d̥hən	Binnendeutsche Konsonantenschwächung: obstruents undergo lenition
+d̥rˈaɪ̯d̥hən > d̥rˈaɪ̯d̥hn̩	/ə/ dropped between an oral obstruent and a sonorant
+d̥rˈaɪ̯d̥hn̩		Final form
 
 <Proto-Germanic "three": /θrˈiːz/ <þrīz>
 	>East Franconian: */d̥rˈaɪ̯ɐ/ - /d̥rˈaɪ̯/ <drei> [-0.12]
@@ -4649,7 +4849,7 @@ d̥ˈɪn > d̥ˈɪ	Loss of postvocalic final /n/
 d̥ˈɪ		Final form
 
 <Proto-Germanic "thunder": /θˈunrɑz/ <þunraz>
-	>East Franconian: /d̥ˈʊnɐ/ <Dunner> (8 changes)
+	>East Franconian: */d̥ˈaʊ̯nɐ/ - /d̥ˈʊnɐ/ <Dunner> [-0.25]
 θˈunrɑz		Etymon
 STAGE 1: WEST GERMANIC
 θˈunrɑz > θˈunrɑ	Loss of /-z/ suffix
@@ -4659,13 +4859,14 @@ STAGE 2: OLD HIGH GERMAN
 θˈunar > dˈunar	/θ/ > /d/
 STAGE 3: MIDDLE HIGH GERMAN
 dˈunar > dˈunər	Unstressed vowels reduce to schwa
-STAGE 4: UPPER GERMAN
-dˈunər > d̥ˈunər	Loss of voicing distinction on stops
-STAGE 5: HIGH FRANCONIAN
-d̥ˈunər > d̥ˈʊnər	Short high and mid vowels laxen and/or lower
+STAGE 4: EARLY NEW HIGH GERMAN
+dˈunər > dˈuːnər	Stressed short vowels lengthen in open syllables
+STAGE 5: UPPER GERMAN
+dˈuːnər > d̥ˈuːnər	Loss of voicing distinction on stops
 STAGE 6: EAST FRANCONIAN
-d̥ˈʊnər > d̥ˈʊnɐ	Postvocalic /r/ is vocalized to /ɐ/
-d̥ˈʊnɐ		Final form
+d̥ˈuːnər > d̥ˈaʊ̯nər	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+d̥ˈaʊ̯nər > d̥ˈaʊ̯nɐ	Postvocalic /r/ is vocalized to /ɐ/
+d̥ˈaʊ̯nɐ		Final form
 
 <Proto-Germanic "thorn": /θˈurnɑz/ <þurnaz>
 	>East Franconian: /d̥ˈɔɐn/ <Dorn> (7 changes)

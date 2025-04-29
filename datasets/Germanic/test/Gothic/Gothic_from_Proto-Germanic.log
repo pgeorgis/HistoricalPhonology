@@ -1,9 +1,9 @@
-Proto-Germanic > Gothic: 40.0% [72/180]
-Average 3.1 innovations
-Average similarity of predicted forms to etyma: 84.61%
+Proto-Germanic > Gothic: 50.0% [92/184]
+Average 3.3 innovations
+Average similarity of predicted forms to etyma: 87.89%
 
-Gothic phones: 25 consonants, 20 vowels
-Consonants: b, d, f, h, j, k, kʷ, l, m, n, p, r, s, t, w, x, z, ð, ŋ, ɡ, ɡʷ, ɣ, ʍ, β, θ
+Gothic phones: 27 consonants, 20 vowels
+Consonants: b, d, d̥, f, h, j, k, kʷ, l, m, n, p, r, s, t, w, z, ð, ŋ, ɡ, ɡʷ, ɡ̊, ɣ, ɣ̊, ʍ, β, θ
 Vowels: a, aː, e, i, iː, oː, u, ɔː, ˈa, ˈeː, ˈi, ˈiu̯, ˈiː, ˈoː, ˈu, ˈuː, ˈɔ, ˈɔː, ˈɛ, ˈɛː
 
 <Proto-Germanic "flower": /blˈɔːmɔːː/ <blōmô>
@@ -26,13 +26,31 @@ blˈoːθ		Final form
 brˈusts		Etymon
 brˈusts		Final form
 
+<Proto-Germanic "bride": /brˈuːðiz/ <brūdiz>
+	>Gothic: */brˈuːðs/ - /brˈuːθs/ <𐌱𐍂𐌿𐌸𐍃> [-0.14]
+brˈuːðiz		Etymon
+STAGE 1: GOTHIC
+brˈuːðiz > brˈuːðz	Loss of unstressed vowels
+brˈuːðz > brˈuːðs	Final obstruent devoicing
+brˈuːðs		Final form
+
+<Proto-Germanic "broad": /brˈɑi̯ðɑz/ <braidaz>
+	>Gothic: */brˈɛːðs/ - /brˈɛːθs/ <𐌱𐍂𐌰𐌹𐌸𐍃> [-0.14]
+brˈɑi̯ðɑz		Etymon
+STAGE 1: GOTHIC
+brˈɑi̯ðɑz > brˈɛːðɑz	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
+brˈɛːðɑz > brˈɛːðz	Loss of unstressed vowels
+brˈɛːðz > brˈɛːðs	Final obstruent devoicing
+brˈɛːðs		Final form
+
 <Proto-Germanic "bread": /brˈɑu̯ðɑ̃/ <braudą>
-	>Gothic: */brˈɔːð/ - /brˈɔθ/ <𐌱𐍂𐌰𐌿𐌸> [-0.33]
+	>Gothic: /brˈɔːθ/ <𐌱𐍂𐌰𐌿𐌸> (3 changes)
 brˈɑu̯ðɑ̃		Etymon
 STAGE 1: GOTHIC
 brˈɑu̯ðɑ̃ > brˈɑu̯ð	Loss of /-ɑ̃/ suffix
 brˈɑu̯ð > brˈɔːð	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
-brˈɔːð		Final form
+brˈɔːð > brˈɔːθ	Final obstruent devoicing
+brˈɔːθ		Final form
 
 <Proto-Germanic "brother": /brˈɔːθɛːr/ <brōþēr>
 	>Gothic: */brˈoːθɛːr/ - /brˈoːθar/ <𐌱𐍂𐍉𐌸𐌰𐍂> [-0.22]
@@ -42,20 +60,22 @@ brˈɔːθɛːr > brˈoːθɛːr	/ɔː(ː)/ > /oː/
 brˈoːθɛːr		Final form
 
 <Proto-Germanic "bear": /bˈerɔːː/ <berô>
-	>Gothic: */bˈeroː/ - /bˈɛra/ <𐌱𐌰𐌹𐍂𐌰> [-0.5]
+	>Gothic: */bˈɛroː/ - /bˈɛra/ <𐌱𐌰𐌹𐍂𐌰> [-0.33]
 bˈerɔːː		Etymon
 STAGE 1: GOTHIC
 bˈerɔːː > bˈeroː	/ɔː(ː)/ > /oː/
-bˈeroː		Final form
+bˈeroː > bˈɛroː	Short /e/ > /ɛ/
+bˈɛroː		Final form
 
 <Proto-Germanic "mountain": /bˈerɣɑz/ <bergaz>
-	>Gothic: */bˈerɡs/ - /bˈɛrɡs/ <𐌱𐌰𐌹𐍂𐌲𐍃> [-0.17]
+	>Gothic: /bˈɛrɣ̊s/ <𐌱𐌰𐌹𐍂𐌲𐍃> (4 changes)
 bˈerɣɑz		Etymon
 STAGE 1: GOTHIC
 bˈerɣɑz > bˈerɣz	Loss of unstressed vowels
-bˈerɣz > bˈerɡz	/ɣ/ > /ɡ/ word-initially or before sonorants
-bˈerɡz > bˈerɡs	Final obstruent devoicing
-bˈerɡs		Final form
+bˈerɣz > bˈɛrɣz	Short /e/ > /ɛ/
+bˈɛrɣz > bˈɛrɣs	Final obstruent devoicing
+bˈɛrɣs > bˈɛrɣ̊s	Regressive voicing assimilation
+bˈɛrɣ̊s		Final form
 
 <Proto-Germanic "bind": /bˈindɑnɑ̃/ <bindaną>
 	>Gothic: /bˈindan/ <𐌱𐌹𐌽𐌳𐌰𐌽> (2 changes)
@@ -66,12 +86,12 @@ bˈindɑn > bˈindan	/ɑ/ > /a/
 bˈindan		Final form
 
 <Proto-Germanic "request": /bˈiðjɑnɑ̃/ <bidjaną>
-	>Gothic: */bˈiðjn/ - /bˈiðjan/ <𐌱𐌹𐌳𐌾𐌰𐌽> [-0.14]
+	>Gothic: /bˈiðjan/ <𐌱𐌹𐌳𐌾𐌰𐌽> (2 changes)
 bˈiðjɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 bˈiðjɑnɑ̃ > bˈiðjɑn	Loss of /-ɑ̃/ suffix
-bˈiðjɑn > bˈiðjn	Loss of unstressed vowels
-bˈiðjn		Final form
+bˈiðjɑn > bˈiðjan	/ɑ/ > /a/
+bˈiðjan		Final form
 
 <Proto-Germanic "bite": /bˈiːtɑnɑ̃/ <bītaną>
 	>Gothic: /bˈiːtan/ <𐌱𐌴𐌹𐍄𐌰𐌽> (2 changes)
@@ -157,14 +177,14 @@ dˈuxtɛːr > dˈuhtɛːr	/x/ > /h/
 dˈuhtɛːr		Final form
 
 <Proto-Germanic "dough": /dˈɑi̯ɣɑz/ <daigaz>
-	>Gothic: */dˈɛːɡs/ - /dˈɛːxs/ <𐌳𐌰𐌹𐌲𐍃> [-0.17]
+	>Gothic: /dˈɛːɣ̊s/ <𐌳𐌰𐌹𐌲𐍃> (4 changes)
 dˈɑi̯ɣɑz		Etymon
 STAGE 1: GOTHIC
 dˈɑi̯ɣɑz > dˈɛːɣɑz	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
 dˈɛːɣɑz > dˈɛːɣz	Loss of unstressed vowels
-dˈɛːɣz > dˈɛːɡz	/ɣ/ > /ɡ/ word-initially or before sonorants
-dˈɛːɡz > dˈɛːɡs	Final obstruent devoicing
-dˈɛːɡs		Final form
+dˈɛːɣz > dˈɛːɣs	Final obstruent devoicing
+dˈɛːɣs > dˈɛːɣ̊s	Regressive voicing assimilation
+dˈɛːɣ̊s		Final form
 
 <Proto-Germanic "dead": /dˈɑu̯ðɑz/ <daudaz>
 	>Gothic: */dˈɔːðs/ - /dˈɔːθs/ <𐌳𐌰𐌿𐌸𐍃> [-0.17]
@@ -185,22 +205,23 @@ dˈɔːθz > dˈɔːθs	Final obstruent devoicing
 dˈɔːθs		Final form
 
 <Proto-Germanic "day": /dˈɑɣɑz/ <dagaz>
-	>Gothic: */dˈaɡs/ - /dˈaxs/ <𐌳𐌰𐌲𐍃> [-0.2]
+	>Gothic: /dˈaɣ̊s/ <𐌳𐌰𐌲𐍃> (4 changes)
 dˈɑɣɑz		Etymon
 STAGE 1: GOTHIC
 dˈɑɣɑz > dˈɑɣz	Loss of unstressed vowels
-dˈɑɣz > dˈɑɡz	/ɣ/ > /ɡ/ word-initially or before sonorants
-dˈɑɡz > dˈaɡz	/ɑ/ > /a/
-dˈaɡz > dˈaɡs	Final obstruent devoicing
-dˈaɡs		Final form
+dˈɑɣz > dˈaɣz	/ɑ/ > /a/
+dˈaɣz > dˈaɣs	Final obstruent devoicing
+dˈaɣs > dˈaɣ̊s	Regressive voicing assimilation
+dˈaɣ̊s		Final form
 
 <Proto-Germanic "young": /jˈuŋɡɑz/ <jungaz>
-	>Gothic: /jˈuŋɡs/ <𐌾𐌿𐌲𐌲𐍃> (2 changes)
+	>Gothic: /jˈuŋɡ̊s/ <𐌾𐌿𐌲𐌲𐍃> (3 changes)
 jˈuŋɡɑz		Etymon
 STAGE 1: GOTHIC
 jˈuŋɡɑz > jˈuŋɡz	Loss of unstressed vowels
 jˈuŋɡz > jˈuŋɡs	Final obstruent devoicing
-jˈuŋɡs		Final form
+jˈuŋɡs > jˈuŋɡ̊s	Regressive voicing assimilation
+jˈuŋɡ̊s		Final form
 
 <Proto-Germanic "ye": /jˈuːz/ <jūz>
 	>Gothic: /jˈuːs/ <𐌾𐌿𐍃> (1 changes)
@@ -217,26 +238,30 @@ jˈɛːrɑ̃ > jˈɛːr	Loss of /-ɑ̃/ suffix
 jˈɛːr		Final form
 
 <Proto-Germanic "knee": /knˈewɑ̃/ <knewą>
-	>Gothic: */knˈew/ - /knˈiu̯/ <𐌺𐌽𐌹𐌿> [-0.5]
+	>Gothic: /knˈiu̯/ <𐌺𐌽𐌹𐌿> (3 changes)
 knˈewɑ̃		Etymon
 STAGE 1: GOTHIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ̃/ suffix
-knˈew		Final form
+knˈew > knˈiw	/e/ raises to /i/ before certain consonants
+knˈiw > knˈiu̯	/iw/ > /iu̯/
+knˈiu̯		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Gothic: */kʷˈemn/ - /kʷˈiman/ <𐌵𐌹𐌼𐌰𐌽> [-0.29]
+	>Gothic: */kʷˈɛman/ - /kʷˈiman/ <𐌵𐌹𐌼𐌰𐌽> [-0.14]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ̃/ suffix
-kʷˈemɑn > kʷˈemn	Loss of unstressed vowels
-kʷˈemn		Final form
+kʷˈemɑn > kʷˈeman	/ɑ/ > /a/
+kʷˈeman > kʷˈɛman	Short /e/ > /ɛ/
+kʷˈɛman		Final form
 
 <Proto-Germanic "woman": /kʷˈenɔ̃ː/ <kwenǭ>
-	>Gothic: */kʷˈeñː/ - /kʷˈinoː/ <𐌵𐌹𐌽𐍉> [-0.29]
+	>Gothic: */kʷˈɛñː/ - /kʷˈinoː/ <𐌵𐌹𐌽𐍉> [-0.29]
 kʷˈenɔ̃ː		Etymon
 STAGE 1: GOTHIC
 kʷˈenɔ̃ː > kʷˈeñː	Loss of unstressed vowels
-kʷˈeñː		Final form
+kʷˈeñː > kʷˈɛñː	Short /e/ > /ɛ/
+kʷˈɛñː		Final form
 
 <Proto-Germanic "can": /kˈunnɑnɑ̃/ <kunnaną>
 	>Gothic: */kˈunnn/ - /kˈunnan/ <𐌺𐌿𐌽𐌽𐌰𐌽> [-0.14]
@@ -299,12 +324,12 @@ lˈiu̯βz > lˈiu̯βs	Final obstruent devoicing
 lˈiu̯βs		Final form
 
 <Proto-Germanic "lie": /lˈiɣjɑnɑ̃/ <ligjaną>
-	>Gothic: */lˈiɣjn/ - /lˈiɣan/ <𐌻𐌹𐌲𐌰𐌽> [-0.17]
+	>Gothic: */lˈiɣjan/ - /lˈiɣan/ <𐌻𐌹𐌲𐌰𐌽> [-0.14]
 lˈiɣjɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 lˈiɣjɑnɑ̃ > lˈiɣjɑn	Loss of /-ɑ̃/ suffix
-lˈiɣjɑn > lˈiɣjn	Loss of unstressed vowels
-lˈiɣjn		Final form
+lˈiɣjɑn > lˈiɣjan	/ɑ/ > /a/
+lˈiɣjan		Final form
 
 <Proto-Germanic "lamb": /lˈɑmbɑz/ <lambaz>
 	>Gothic: */lˈambs/ - /lˈamb/ <𐌻𐌰𐌼𐌱> [-0.17]
@@ -333,27 +358,29 @@ lˈɑu̯β > lˈɔːβ	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
 lˈɔːβ		Final form
 
 <Proto-Germanic "long": /lˈɑŋɡɑz/ <langaz>
-	>Gothic: /lˈaŋɡs/ <𐌻𐌰𐌲𐌲𐍃> (3 changes)
+	>Gothic: /lˈaŋɡ̊s/ <𐌻𐌰𐌲𐌲𐍃> (4 changes)
 lˈɑŋɡɑz		Etymon
 STAGE 1: GOTHIC
 lˈɑŋɡɑz > lˈɑŋɡz	Loss of unstressed vowels
 lˈɑŋɡz > lˈaŋɡz	/ɑ/ > /a/
 lˈaŋɡz > lˈaŋɡs	Final obstruent devoicing
-lˈaŋɡs		Final form
+lˈaŋɡs > lˈaŋɡ̊s	Regressive voicing assimilation
+lˈaŋɡ̊s		Final form
 
 <Proto-Germanic "me": /mˈek/ <mek>
 	>Gothic: /mˈik/ <𐌼𐌹𐌺> (1 changes)
 mˈek		Etymon
 STAGE 1: GOTHIC
-mˈek > mˈik	/e/ raises to /i/ before velars
+mˈek > mˈik	/e/ raises to /i/ before certain consonants
 mˈik		Final form
 
 <Proto-Germanic "milk": /mˈeluks/ <meluks>
-	>Gothic: */mˈelks/ - /mˈiluks/ <𐌼𐌹𐌻𐌿𐌺𐍃> [-0.29]
+	>Gothic: */mˈilks/ - /mˈiluks/ <𐌼𐌹𐌻𐌿𐌺𐍃> [-0.14]
 mˈeluks		Etymon
 STAGE 1: GOTHIC
 mˈeluks > mˈelks	Loss of unstressed vowels
-mˈelks		Final form
+mˈelks > mˈilks	/e/ raises to /i/ before certain consonants
+mˈilks		Final form
 
 <Proto-Germanic "me": /mˈiz/ <miz>
 	>Gothic: /mˈis/ <𐌼𐌹𐍃> (1 changes)
@@ -418,11 +445,13 @@ mˈɛːnɔːθs > mˈɛːnoːθs	/ɔː(ː)/ > /oː/
 mˈɛːnoːθs		Final form
 
 <Proto-Germanic "nine": /nˈewun/ <newun>
-	>Gothic: */nˈewn/ - /nˈiu̯n/ <𐌽𐌹𐌿𐌽> [-0.5]
+	>Gothic: /nˈiu̯n/ <𐌽𐌹𐌿𐌽> (3 changes)
 nˈewun		Etymon
 STAGE 1: GOTHIC
 nˈewun > nˈewn	Loss of unstressed vowels
-nˈewn		Final form
+nˈewn > nˈiwn	/e/ raises to /i/ before certain consonants
+nˈiwn > nˈiu̯n	/iw/ > /iu̯/
+nˈiu̯n		Final form
 
 <Proto-Germanic "new": /nˈiu̯jɑz/ <niwjaz>
 	>Gothic: */nˈiu̯js/ - /nˈiu̯jis/ <𐌽𐌹𐌿𐌾𐌹𐍃> [-0.12]
@@ -466,13 +495,14 @@ nˈɛːθlɔː > nˈɛːθloː	/ɔː(ː)/ > /oː/
 nˈɛːθloː		Final form
 
 <Proto-Germanic "right": /rˈextɑz/ <rehtaz>
-	>Gothic: */rˈehts/ - /rˈɛhts/ <𐍂𐌰𐌹𐌷𐍄𐍃> [-0.17]
+	>Gothic: /rˈɛhts/ <𐍂𐌰𐌹𐌷𐍄𐍃> (4 changes)
 rˈextɑz		Etymon
 STAGE 1: GOTHIC
 rˈextɑz > rˈextz	Loss of unstressed vowels
 rˈextz > rˈehtz	/x/ > /h/
-rˈehtz > rˈehts	Final obstruent devoicing
-rˈehts		Final form
+rˈehtz > rˈɛhtz	Short /e/ > /ɛ/
+rˈɛhtz > rˈɛhts	Final obstruent devoicing
+rˈɛhts		Final form
 
 <Proto-Germanic "rain": /rˈeɣnɑ̃/ <regną>
 	>Gothic: /rˈiɡn/ <𐍂𐌹𐌲𐌽> (3 changes)
@@ -480,7 +510,7 @@ rˈeɣnɑ̃		Etymon
 STAGE 1: GOTHIC
 rˈeɣnɑ̃ > rˈeɣn	Loss of /-ɑ̃/ suffix
 rˈeɣn > rˈeɡn	/ɣ/ > /ɡ/ word-initially or before sonorants
-rˈeɡn > rˈiɡn	/e/ raises to /i/ before velars
+rˈeɡn > rˈiɡn	/e/ raises to /i/ before certain consonants
 rˈiɡn		Final form
 
 <Proto-Germanic "rich": /rˈiːkijɑz/ <rīkijaz>
@@ -501,12 +531,13 @@ rˈɔːðz > rˈɔːðs	Final obstruent devoicing
 rˈɔːðs		Final form
 
 <Proto-Germanic "shield": /skˈelduz/ <skelduz>
-	>Gothic: */skˈelds/ - /skˈildus/ <𐍃𐌺𐌹𐌻𐌳𐌿𐍃> [-0.25]
+	>Gothic: */skˈilds/ - /skˈildus/ <𐍃𐌺𐌹𐌻𐌳𐌿𐍃> [-0.12]
 skˈelduz		Etymon
 STAGE 1: GOTHIC
 skˈelduz > skˈeldz	Loss of unstressed vowels
-skˈeldz > skˈelds	Final obstruent devoicing
-skˈelds		Final form
+skˈeldz > skˈildz	/e/ raises to /i/ before certain consonants
+skˈildz > skˈilds	Final obstruent devoicing
+skˈilds		Final form
 
 <Proto-Germanic "ship": /skˈipɑ̃/ <skipą>
 	>Gothic: /skˈip/ <𐍃𐌺𐌹𐍀> (1 changes)
@@ -514,6 +545,14 @@ skˈipɑ̃		Etymon
 STAGE 1: GOTHIC
 skˈipɑ̃ > skˈip	Loss of /-ɑ̃/ suffix
 skˈip		Final form
+
+<Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
+	>Gothic: */skˈapjan/ - /ɡaskˈapjan/ <𐌲𐌰𐍃𐌺𐌰𐍀𐌾𐌰𐌽> [-0.2]
+skˈɑpjɑnɑ̃		Etymon
+STAGE 1: GOTHIC
+skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ̃/ suffix
+skˈɑpjɑn > skˈapjan	/ɑ/ > /a/
+skˈapjan		Final form
 
 <Proto-Germanic "sharp": /skˈɑrpɑz/ <skarpaz>
 	>Gothic: /skˈarps/ <𐍃𐌺𐌰𐍂𐍀𐍃> (3 changes)
@@ -569,12 +608,22 @@ snˈɛːwɑz > snˈɛːwz	Loss of unstressed vowels
 snˈɛːwz > snˈɛːws	Final obstruent devoicing
 snˈɛːws		Final form
 
+<Proto-Germanic "steal": /stˈelɑnɑ̃/ <stelaną>
+	>Gothic: */stˈiln/ - /stˈilan/ <𐍃𐍄𐌹𐌻𐌰𐌽> [-0.14]
+stˈelɑnɑ̃		Etymon
+STAGE 1: GOTHIC
+stˈelɑnɑ̃ > stˈelɑn	Loss of /-ɑ̃/ suffix
+stˈelɑn > stˈeln	Loss of unstressed vowels
+stˈeln > stˈiln	/e/ raises to /i/ before certain consonants
+stˈiln		Final form
+
 <Proto-Germanic "star": /stˈernɔ̃ː/ <sternǭ>
-	>Gothic: */stˈerñː/ - /stˈɛrnoː/ <𐍃𐍄𐌰𐌹𐍂𐌽𐍉> [-0.25]
+	>Gothic: */stˈɛrñː/ - /stˈɛrnoː/ <𐍃𐍄𐌰𐌹𐍂𐌽𐍉> [-0.12]
 stˈernɔ̃ː		Etymon
 STAGE 1: GOTHIC
 stˈernɔ̃ː > stˈerñː	Loss of unstressed vowels
-stˈerñː		Final form
+stˈerñː > stˈɛrñː	Short /e/ > /ɛ/
+stˈɛrñː		Final form
 
 <Proto-Germanic "stone": /stˈɑi̯nɑz/ <stainaz>
 	>Gothic: /stˈɛːns/ <𐍃𐍄𐌰𐌹𐌽𐍃> (3 changes)
@@ -595,9 +644,11 @@ stˈoːlz > stˈoːls	Final obstruent devoicing
 stˈoːls		Final form
 
 <Proto-Germanic "sister": /swˈestɛːr/ <swestēr>
-	>Gothic: */swˈestɛːr/ - /swˈistar/ <𐍃𐍅𐌹𐍃𐍄𐌰𐍂> [-0.33]
+	>Gothic: */swˈistɛːr/ - /swˈistar/ <𐍃𐍅𐌹𐍃𐍄𐌰𐍂> [-0.22]
 swˈestɛːr		Etymon
-swˈestɛːr		Final form
+STAGE 1: GOTHIC
+swˈestɛːr > swˈistɛːr	/e/ raises to /i/ before certain consonants
+swˈistɛːr		Final form
 
 <Proto-Germanic "swine": /swˈiːnɑ̃/ <swīną>
 	>Gothic: /swˈiːn/ <𐍃𐍅𐌴𐌹𐌽> (1 changes)
@@ -616,12 +667,13 @@ swˈartz > swˈarts	Final obstruent devoicing
 swˈarts		Final form
 
 <Proto-Germanic "self": /sˈelβɑz/ <selbaz>
-	>Gothic: */sˈelβs/ - /sˈilβa/ <𐍃𐌹𐌻𐌱𐌰> [-0.33]
+	>Gothic: */sˈilβs/ - /sˈilβa/ <𐍃𐌹𐌻𐌱𐌰> [-0.17]
 sˈelβɑz		Etymon
 STAGE 1: GOTHIC
 sˈelβɑz > sˈelβz	Loss of unstressed vowels
-sˈelβz > sˈelβs	Final obstruent devoicing
-sˈelβs		Final form
+sˈelβz > sˈilβz	/e/ raises to /i/ before certain consonants
+sˈilβz > sˈilβs	Final obstruent devoicing
+sˈilβs		Final form
 
 <Proto-Germanic "sick": /sˈeu̯kɑz/ <seukaz>
 	>Gothic: /sˈiu̯ks/ <𐍃𐌹𐌿𐌺𐍃> (3 changes)
@@ -633,42 +685,46 @@ sˈiu̯kz > sˈiu̯ks	Final obstruent devoicing
 sˈiu̯ks		Final form
 
 <Proto-Germanic "six": /sˈexs/ <sehs>
-	>Gothic: */sˈehs/ - /sˈɛhs/ <𐍃𐌰𐌹𐌷𐍃> [-0.2]
+	>Gothic: /sˈɛhs/ <𐍃𐌰𐌹𐌷𐍃> (2 changes)
 sˈexs		Etymon
 STAGE 1: GOTHIC
 sˈexs > sˈehs	/x/ > /h/
-sˈehs		Final form
+sˈehs > sˈɛhs	Short /e/ > /ɛ/
+sˈɛhs		Final form
 
 <Proto-Germanic "see": /sˈexʷɑnɑ̃/ <sehwaną>
-	>Gothic: */sˈeʍn/ - /sˈɛʍan/ <𐍃𐌰𐌹𐍈𐌰𐌽> [-0.33]
+	>Gothic: /sˈɛʍan/ <𐍃𐌰𐌹𐍈𐌰𐌽> (5 changes)
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ̃/ suffix
-sˈexʷɑn > sˈexʷn	Loss of unstressed vowels
-sˈexʷn > sˈehʷn	/x/ > /h/
-sˈehʷn > sˈeʍn	/xʷ/ > /hʷ/ > /ʍ/
-sˈeʍn		Final form
+sˈexʷɑn > sˈexʷan	/ɑ/ > /a/
+sˈexʷan > sˈehʷan	/x/ > /h/
+sˈehʷan > sˈeʍan	/xʷ/ > /hʷ/ > /ʍ/
+sˈeʍan > sˈɛʍan	Short /e/ > /ɛ/
+sˈɛʍan		Final form
 
 <Proto-Germanic "seven": /sˈeβun/ <sebun>
-	>Gothic: */sˈeβun/ - /sˈiβun/ <𐍃𐌹𐌱𐌿𐌽> [-0.17]
+	>Gothic: /sˈiβun/ <𐍃𐌹𐌱𐌿𐌽> (1 changes)
 sˈeβun		Etymon
-sˈeβun		Final form
+STAGE 1: GOTHIC
+sˈeβun > sˈiβun	/e/ raises to /i/ before certain consonants
+sˈiβun		Final form
 
 <Proto-Germanic "sit": /sˈitjɑnɑ̃/ <sitjaną>
-	>Gothic: */sˈitjn/ - /sˈitan/ <𐍃𐌹𐍄𐌰𐌽> [-0.17]
+	>Gothic: */sˈitjan/ - /sˈitan/ <𐍃𐌹𐍄𐌰𐌽> [-0.14]
 sˈitjɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 sˈitjɑnɑ̃ > sˈitjɑn	Loss of /-ɑ̃/ suffix
-sˈitjɑn > sˈitjn	Loss of unstressed vowels
-sˈitjn		Final form
+sˈitjɑn > sˈitjan	/ɑ/ > /a/
+sˈitjan		Final form
 
 <Proto-Germanic "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>Gothic: */sˈiŋɡʷn/ - /sˈiŋɡʷan/ <𐍃𐌹𐌲𐌲𐍅𐌰𐌽> [-0.12]
+	>Gothic: /sˈiŋɡʷan/ <𐍃𐌹𐌲𐌲𐍅𐌰𐌽> (2 changes)
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ̃/ suffix
-sˈiŋɡʷɑn > sˈiŋɡʷn	Loss of unstressed vowels
-sˈiŋɡʷn		Final form
+sˈiŋɡʷɑn > sˈiŋɡʷan	/ɑ/ > /a/
+sˈiŋɡʷan		Final form
 
 <Proto-Germanic "son": /sˈunuz/ <sunuz>
 	>Gothic: */sˈuns/ - /sˈunus/ <𐍃𐌿𐌽𐌿𐍃> [-0.17]
@@ -696,20 +752,22 @@ sˈɑlt > sˈalt	/ɑ/ > /a/
 sˈalt		Final form
 
 <Proto-Germanic "seek": /sˈɔːkijɑnɑ̃/ <sōkijaną>
-	>Gothic: */sˈoːkjn/ - /sˈoːkjan/ <𐍃𐍉𐌺𐌾𐌰𐌽> [-0.12]
+	>Gothic: */sˈoːkijan/ - /sˈoːkjan/ <𐍃𐍉𐌺𐌾𐌰𐌽> [-0.11]
 sˈɔːkijɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 sˈɔːkijɑnɑ̃ > sˈoːkijɑnɑ̃	/ɔː(ː)/ > /oː/
 sˈoːkijɑnɑ̃ > sˈoːkijɑn	Loss of /-ɑ̃/ suffix
-sˈoːkijɑn > sˈoːkjn	Loss of unstressed vowels
-sˈoːkjn		Final form
+sˈoːkijɑn > sˈoːkijan	/ɑ/ > /a/
+sˈoːkijan		Final form
 
 <Proto-Germanic "tree": /trˈewɑ̃/ <trewą>
-	>Gothic: */trˈew/ - /trˈiu̯/ <𐍄𐍂𐌹𐌿> [-0.5]
+	>Gothic: /trˈiu̯/ <𐍄𐍂𐌹𐌿> (3 changes)
 trˈewɑ̃		Etymon
 STAGE 1: GOTHIC
 trˈewɑ̃ > trˈew	Loss of /-ɑ̃/ suffix
-trˈew		Final form
+trˈew > trˈiw	/e/ raises to /i/ before certain consonants
+trˈiw > trˈiu̯	/iw/ > /iu̯/
+trˈiu̯		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
 	>Gothic: */twɛːtˈiɣws/ - /twˈɛːtˈiɣjus/ <𐍄𐍅𐌰𐌹 𐍄𐌹𐌲𐌾𐌿𐍃> [-0.25]
@@ -737,11 +795,12 @@ twˈɑlf > twˈalf	/ɑ/ > /a/
 twˈalf		Final form
 
 <Proto-Germanic "ten": /tˈexun/ <tehun>
-	>Gothic: */tˈehun/ - /tˈɛhun/ <𐍄𐌰𐌹𐌷𐌿𐌽> [-0.17]
+	>Gothic: /tˈɛhun/ <𐍄𐌰𐌹𐌷𐌿𐌽> (2 changes)
 tˈexun		Etymon
 STAGE 1: GOTHIC
 tˈexun > tˈehun	/x/ > /h/
-tˈehun		Final form
+tˈehun > tˈɛhun	Short /e/ > /ɛ/
+tˈɛhun		Final form
 
 <Proto-Germanic "tongue": /tˈuŋɡɔ̃ː/ <tungǭ>
 	>Gothic: */tˈuŋɡ̃ː/ - /tˈuŋɡoː/ <𐍄𐌿𐌲𐌲𐍉> [-0.14]
@@ -766,14 +825,14 @@ tˈɑnθs > tˈanθs	/ɑ/ > /a/
 tˈanθs		Final form
 
 <Proto-Germanic "way": /wˈeɣɑz/ <wegaz>
-	>Gothic: /wˈiɡs/ <𐍅𐌹𐌲𐍃> (4 changes)
+	>Gothic: /wˈiɣ̊s/ <𐍅𐌹𐌲𐍃> (4 changes)
 wˈeɣɑz		Etymon
 STAGE 1: GOTHIC
 wˈeɣɑz > wˈeɣz	Loss of unstressed vowels
-wˈeɣz > wˈeɡz	/ɣ/ > /ɡ/ word-initially or before sonorants
-wˈeɡz > wˈiɡz	/e/ raises to /i/ before velars
-wˈiɡz > wˈiɡs	Final obstruent devoicing
-wˈiɡs		Final form
+wˈeɣz > wˈiɣz	/e/ raises to /i/ before certain consonants
+wˈiɣz > wˈiɣs	Final obstruent devoicing
+wˈiɣs > wˈiɣ̊s	Regressive voicing assimilation
+wˈiɣ̊s		Final form
 
 <Proto-Germanic "week": /wˈikɔ̃ː/ <wikǭ>
 	>Gothic: */wˈik̃ː/ - /wˈikoː/ <𐍅𐌹𐌺𐍉> [-0.17]
@@ -853,11 +912,12 @@ wˈurmz > wˈurms	Final obstruent devoicing
 wˈurms		Final form
 
 <Proto-Germanic "word": /wˈurðɑ̃/ <wurdą>
-	>Gothic: */wˈurð/ - /wˈɔrt/ <𐍅𐌰𐌿𐍂𐌳> [-0.4]
+	>Gothic: */wˈurθ/ - /wˈɔrd̥/ <𐍅𐌰𐌿𐍂𐌳> [-0.5]
 wˈurðɑ̃		Etymon
 STAGE 1: GOTHIC
 wˈurðɑ̃ > wˈurð	Loss of /-ɑ̃/ suffix
-wˈurð		Final form
+wˈurð > wˈurθ	Final obstruent devoicing
+wˈurθ		Final form
 
 <Proto-Germanic "water": /wˈɑtɔːr/ <watōr>
 	>Gothic: */wˈatoːr/ - /wˈatoː/ <𐍅𐌰𐍄𐍉> [-0.14]
@@ -885,23 +945,23 @@ xlˈɔːpan > hlˈɔːpan	/x/ > /h/
 hlˈɔːpan		Final form
 
 <Proto-Germanic "laugh": /xlˈɑxjɑnɑ̃/ <hlahjaną>
-	>Gothic: */hlˈahjn/ - /hlˈahjan/ <𐌷𐌻𐌰𐌷𐌾𐌰𐌽> [-0.12]
+	>Gothic: /hlˈahjan/ <𐌷𐌻𐌰𐌷𐌾𐌰𐌽> (3 changes)
 xlˈɑxjɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 xlˈɑxjɑnɑ̃ > xlˈɑxjɑn	Loss of /-ɑ̃/ suffix
-xlˈɑxjɑn > xlˈɑxjn	Loss of unstressed vowels
-xlˈɑxjn > xlˈaxjn	/ɑ/ > /a/
-xlˈaxjn > hlˈahjn	/x/ > /h/
-hlˈahjn		Final form
+xlˈɑxjɑn > xlˈaxjan	/ɑ/ > /a/
+xlˈaxjan > hlˈahjan	/x/ > /h/
+hlˈahjan		Final form
 
 <Proto-Germanic "ring": /xrˈiŋɡɑz/ <hringaz>
-	>Gothic: /hrˈiŋɡs/ <𐌷𐍂𐌹𐌲𐌲𐍃> (3 changes)
+	>Gothic: /hrˈiŋɡ̊s/ <𐌷𐍂𐌹𐌲𐌲𐍃> (4 changes)
 xrˈiŋɡɑz		Etymon
 STAGE 1: GOTHIC
 xrˈiŋɡɑz > xrˈiŋɡz	Loss of unstressed vowels
 xrˈiŋɡz > hrˈiŋɡz	/x/ > /h/
 hrˈiŋɡz > hrˈiŋɡs	Final obstruent devoicing
-hrˈiŋɡs		Final form
+hrˈiŋɡs > hrˈiŋɡ̊s	Regressive voicing assimilation
+hrˈiŋɡ̊s		Final form
 
 <Proto-Germanic "white": /xʷˈiːtɑz/ <hwītaz>
 	>Gothic: /ʍˈiːts/ <𐍈𐌴𐌹𐍄𐍃> (4 changes)
@@ -923,21 +983,23 @@ hʷˈat > ʍˈat	/xʷ/ > /hʷ/ > /ʍ/
 ʍˈat		Final form
 
 <Proto-Germanic "help": /xˈelpɑnɑ̃/ <helpaną>
-	>Gothic: */hˈelpan/ - /hˈilpan/ <𐌷𐌹𐌻𐍀𐌰𐌽> [-0.14]
+	>Gothic: /hˈilpan/ <𐌷𐌹𐌻𐍀𐌰𐌽> (4 changes)
 xˈelpɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 xˈelpɑnɑ̃ > xˈelpɑn	Loss of /-ɑ̃/ suffix
 xˈelpɑn > xˈelpan	/ɑ/ > /a/
 xˈelpan > hˈelpan	/x/ > /h/
-hˈelpan		Final form
+hˈelpan > hˈilpan	/e/ raises to /i/ before certain consonants
+hˈilpan		Final form
 
 <Proto-Germanic "heart": /xˈertɔːː/ <hertô>
-	>Gothic: */hˈertoː/ - /hˈɛrtoː/ <𐌷𐌰𐌹𐍂𐍄𐍉> [-0.14]
+	>Gothic: /hˈɛrtoː/ <𐌷𐌰𐌹𐍂𐍄𐍉> (3 changes)
 xˈertɔːː		Etymon
 STAGE 1: GOTHIC
 xˈertɔːː > xˈertoː	/ɔː(ː)/ > /oː/
 xˈertoː > hˈertoː	/x/ > /h/
-hˈertoː		Final form
+hˈertoː > hˈɛrtoː	Short /e/ > /ɛ/
+hˈɛrtoː		Final form
 
 <Proto-Germanic "here": /xˈeːr/ <hē₂r>
 	>Gothic: /hˈeːr/ <𐌷𐌴𐍂> (1 changes)
@@ -947,13 +1009,14 @@ xˈeːr > hˈeːr	/x/ > /h/
 hˈeːr		Final form
 
 <Proto-Germanic "hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Gothic: */hˈundrð/ - /hˈund/ <𐌷𐌿𐌽𐌳> [-0.29]
+	>Gothic: */hˈundrθ/ - /hˈund/ <𐌷𐌿𐌽𐌳> [-0.29]
 xˈundɑrɑðɑ̃		Etymon
 STAGE 1: GOTHIC
 xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ̃/ suffix
 xˈundɑrɑð > xˈundrð	Loss of unstressed vowels
 xˈundrð > hˈundrð	/x/ > /h/
-hˈundrð		Final form
+hˈundrð > hˈundrθ	Final obstruent devoicing
+hˈundrθ		Final form
 
 <Proto-Germanic "dog": /xˈundɑz/ <hundaz>
 	>Gothic: /hˈunds/ <𐌷𐌿𐌽𐌳𐍃> (3 changes)
@@ -990,15 +1053,15 @@ xˈuːs > hˈuːs	/x/ > /h/
 hˈuːs		Final form
 
 <Proto-Germanic "holy": /xˈɑi̯lɑɣɑz/ <hailagaz>
-	>Gothic: */hˈɛːlɡs/ - /hˈɛːlaxs/ <𐌷𐌰𐌹𐌻𐌰𐌲𐍃> [-0.25]
+	>Gothic: */hˈɛːlɣ̊s/ - /hˈɛːlaɣ̊s/ <𐌷𐌰𐌹𐌻𐌰𐌲𐍃> [-0.11]
 xˈɑi̯lɑɣɑz		Etymon
 STAGE 1: GOTHIC
 xˈɑi̯lɑɣɑz > xˈɛːlɑɣɑz	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
 xˈɛːlɑɣɑz > xˈɛːlɣz	Loss of unstressed vowels
-xˈɛːlɣz > xˈɛːlɡz	/ɣ/ > /ɡ/ word-initially or before sonorants
-xˈɛːlɡz > hˈɛːlɡz	/x/ > /h/
-hˈɛːlɡz > hˈɛːlɡs	Final obstruent devoicing
-hˈɛːlɡs		Final form
+xˈɛːlɣz > hˈɛːlɣz	/x/ > /h/
+hˈɛːlɣz > hˈɛːlɣs	Final obstruent devoicing
+hˈɛːlɣs > hˈɛːlɣ̊s	Regressive voicing assimilation
+hˈɛːlɣ̊s		Final form
 
 <Proto-Germanic "home": /xˈɑi̯mɑz/ <haimaz>
 	>Gothic: /hˈɛːms/ <𐌷𐌰𐌹𐌼𐍃> (4 changes)
@@ -1050,43 +1113,44 @@ hˈɔːhz > hˈɔːhs	Final obstruent devoicing
 hˈɔːhs		Final form
 
 <Proto-Germanic "hear": /xˈɑu̯zijɑnɑ̃/ <hauzijaną>
-	>Gothic: */hˈɔːzjn/ - /hˈɔːsjan/ <𐌷𐌰𐌿𐍃𐌾𐌰𐌽> [-0.25]
+	>Gothic: */hˈɔːzijan/ - /hˈɔːsjan/ <𐌷𐌰𐌿𐍃𐌾𐌰𐌽> [-0.22]
 xˈɑu̯zijɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 xˈɑu̯zijɑnɑ̃ > xˈɑu̯zijɑn	Loss of /-ɑ̃/ suffix
 xˈɑu̯zijɑn > xˈɔːzijɑn	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
-xˈɔːzijɑn > xˈɔːzjn	Loss of unstressed vowels
-xˈɔːzjn > hˈɔːzjn	/x/ > /h/
-hˈɔːzjn		Final form
+xˈɔːzijɑn > xˈɔːzijan	/ɑ/ > /a/
+xˈɔːzijan > hˈɔːzijan	/x/ > /h/
+hˈɔːzijan		Final form
 
 <Proto-Germanic "head": /xˈɑu̯βuðɑ̃/ <haubudą>
-	>Gothic: */hˈɔːβð/ - /hˈɔβiθ/ <𐌷𐌰𐌿𐌱𐌹𐌸> [-0.5]
+	>Gothic: */hˈɔːβθ/ - /hˈɔβiθ/ <𐌷𐌰𐌿𐌱𐌹𐌸> [-0.33]
 xˈɑu̯βuðɑ̃		Etymon
 STAGE 1: GOTHIC
 xˈɑu̯βuðɑ̃ > xˈɑu̯βuð	Loss of /-ɑ̃/ suffix
 xˈɑu̯βuð > xˈɔːβuð	/ɑi̯, ɑu̯/ > /ɛː, ɔː/
 xˈɔːβuð > xˈɔːβð	Loss of unstressed vowels
 xˈɔːβð > hˈɔːβð	/x/ > /h/
-hˈɔːβð		Final form
+hˈɔːβð > hˈɔːβθ	Final obstruent devoicing
+hˈɔːβθ		Final form
 
 <Proto-Germanic "have": /xˈɑβjɑnɑ̃/ <habjaną>
-	>Gothic: */hˈaβjn/ - /hˈaβaːn/ <𐌷𐌰𐌱𐌰𐌽> [-0.29]
+	>Gothic: */hˈaβjan/ - /hˈaβaːn/ <𐌷𐌰𐌱𐌰𐌽> [-0.29]
 xˈɑβjɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 xˈɑβjɑnɑ̃ > xˈɑβjɑn	Loss of /-ɑ̃/ suffix
-xˈɑβjɑn > xˈɑβjn	Loss of unstressed vowels
-xˈɑβjn > xˈaβjn	/ɑ/ > /a/
-xˈaβjn > hˈaβjn	/x/ > /h/
-hˈaβjn		Final form
+xˈɑβjɑn > xˈaβjan	/ɑ/ > /a/
+xˈaβjan > hˈaβjan	/x/ > /h/
+hˈaβjan		Final form
 
 <Proto-Germanic "give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Gothic: */ɡˈeβan/ - /ɡˈiβan/ <𐌲𐌹𐌱𐌰𐌽> [-0.17]
+	>Gothic: /ɡˈiβan/ <𐌲𐌹𐌱𐌰𐌽> (4 changes)
 ɣˈeβɑnɑ̃		Etymon
 STAGE 1: GOTHIC
 ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ̃/ suffix
 ɣˈeβɑn > ɡˈeβɑn	/ɣ/ > /ɡ/ word-initially or before sonorants
 ɡˈeβɑn > ɡˈeβan	/ɑ/ > /a/
-ɡˈeβan		Final form
+ɡˈeβan > ɡˈiβan	/e/ raises to /i/ before certain consonants
+ɡˈiβan		Final form
 
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Gothic: /ɡˈulθ/ <𐌲𐌿𐌻𐌸> (2 changes)
@@ -1097,12 +1161,13 @@ STAGE 1: GOTHIC
 ɡˈulθ		Final form
 
 <Proto-Germanic "god": /ɣˈuðɑ̃/ <gudą>
-	>Gothic: */ɡˈuð/ - /ɡˈuθ/ <𐌲𐌿𐌸> [-0.25]
+	>Gothic: /ɡˈuθ/ <𐌲𐌿𐌸> (3 changes)
 ɣˈuðɑ̃		Etymon
 STAGE 1: GOTHIC
 ɣˈuðɑ̃ > ɣˈuð	Loss of /-ɑ̃/ suffix
 ɣˈuð > ɡˈuð	/ɣ/ > /ɡ/ word-initially or before sonorants
-ɡˈuð		Final form
+ɡˈuð > ɡˈuθ	Final obstruent devoicing
+ɡˈuθ		Final form
 
 <Proto-Germanic "goat": /ɣˈɑi̯ts/ <gaits>
 	>Gothic: /ɡˈɛːts/ <𐌲𐌰𐌹𐍄𐍃> (2 changes)
@@ -1158,12 +1223,13 @@ frˈijoːndz > frˈijoːnds	Final obstruent devoicing
 frˈijoːnds		Final form
 
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Gothic: */fˈeðwoːr/ - /fˈiðwoːr/ <𐍆𐌹𐌳𐍅𐍉𐍂> [-0.12]
+	>Gothic: /fˈiðwoːr/ <𐍆𐌹𐌳𐍅𐍉𐍂> (3 changes)
 ɸˈeðwɔːr		Etymon
 STAGE 1: GOTHIC
 ɸˈeðwɔːr > ɸˈeðwoːr	/ɔː(ː)/ > /oː/
 ɸˈeðwoːr > fˈeðwoːr	/ɸ/ > /f/
-fˈeðwoːr		Final form
+fˈeðwoːr > fˈiðwoːr	/e/ raises to /i/ before certain consonants
+fˈiðwoːr		Final form
 
 <Proto-Germanic "five": /ɸˈimɸ/ <fimf>
 	>Gothic: /fˈimf/ <𐍆𐌹𐌼𐍆> (1 changes)
@@ -1264,15 +1330,16 @@ fˈoːts		Final form
 	>Gothic: /ˈik/ <𐌹𐌺> (1 changes)
 ˈek		Etymon
 STAGE 1: GOTHIC
-ˈek > ˈik	/e/ raises to /i/ before velars
+ˈek > ˈik	/e/ raises to /i/ before certain consonants
 ˈik		Final form
 
 <Proto-Germanic "earth": /ˈerθɔː/ <erþō>
-	>Gothic: */ˈerθoː/ - /ˈɛrθa/ <𐌰𐌹𐍂𐌸𐌰> [-0.5]
+	>Gothic: */ˈɛrθoː/ - /ˈɛrθa/ <𐌰𐌹𐍂𐌸𐌰> [-0.33]
 ˈerθɔː		Etymon
 STAGE 1: GOTHIC
 ˈerθɔː > ˈerθoː	/ɔː(ː)/ > /oː/
-ˈerθoː		Final form
+ˈerθoː > ˈɛrθoː	Short /e/ > /ɛ/
+ˈɛrθoː		Final form
 
 <Proto-Germanic "in": /ˈin/ <in>
 	>Gothic: /ˈin/ <𐌹𐌽> (0 changes)

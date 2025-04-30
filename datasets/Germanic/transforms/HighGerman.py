@@ -179,17 +179,11 @@ def toOldHighGerman(word, pos='', **kwargs):
             repls=[r'\1tt', 't'],
             description='High German consonant shift: /d/ > /t(t)/'
         )
-    # /b, ɡ/ > /p~b̥, k~ɡ̊/ occurs only in geminates except in Upper German
-    if word.in_region(UpperGermany) and not word.in_region(EastCentralGermany):
-        word.multisub(
-            patterns=['b', 'ɡ'],
-            repls=['b̥', 'ɡ̊'],
-            description='Upper High German consonant shift: /b, ɡ/ > /b̥, ɡ̊/')
-    else:
-        word.multisub(
-            patterns=['bb', 'ɡɡ'],
-            repls=['pp', 'kk'],
-            description='High German consonant shift: /bb, ɡɡ/ > /pp, kk/')
+    # Geminates /bb, ɡɡ/ > /pp, kk/
+    word.multisub(
+        patterns=['bb', 'ɡɡ'],
+        repls=['pp', 'kk'],
+        description='High German consonant shift: /bb, ɡɡ/ > /pp, kk/')
 
 
     # /β/ > /b/ intervocalically and after /l/
@@ -1417,28 +1411,35 @@ def toSwissGerman(word, pos='', **kwargs):
     # /nd̥/ in coda > /ŋɡ̊/
     word.sub('nd̥$', 'ŋ', exception=['[iy]ː?ŋ'], description='/nd̥/ in coda > /ŋ/')
 
-    # Single consonants become lenis
-    # All initial fricatives are lenis
-    # Geminates and fortis categories merged
-    # Intervocalically fortis plosives surface as geminates, else singleton voiceless
-    # Fricatives can be fortis or lenis in medial and final position
+    # Swiss German lenis-fortis rules:
+    # Fricatives
+    # - Initial fricatives are voiceless lenes [v̥, z̥, ʒ̊, ɣ̊], unless followed by a fortis consonant
+    # - Medial and final fricatives may be either lenis [v̥, z̥, ʒ̊, ɣ̊] or fortis [f, s, ʃ, χ]
+    # - Fortis fricatives correspond to former geminates (or pre-fortis plosives), else lenes 
+    
+    # Plosives
+    # - Former geminates are fortis [p, t, k]
+    # - Former voiceless plosives are fortis [p, t, k]
+    # - Former voiced plosives are voiceless lenes [b̥, d̥, ɡ̊]
+    # - Intervocalically fortis plosives surface as geminates, else singleton voiceless
     word.multisub(
         patterns=[
-            '^f', '^s', '(?<!s)s(?!s)',  '^ʃ', '(?<!ʃ)ʃ(?![ʃt])', '^χ',
-            'f(?=f?$)','s(?=s?$)', 'ʃ(?=ʃ?$)', '(?<!k͡)χ(?=χ?$)',
-            rf'(?<![{vowels}̯ː])ʃʃ',
-            'p(?=p?$)', 't(?=t?$)', 'tt$', 'k(?=k?$)',
+            '^f', '^s', '^ʃ(?![ptk])', '^χ', 
+            '(?<![fp͡])f(?!f)', '(?<![sχ])s(?![sptk])', '(?<!ʃ)ʃ(?![ʃptk])', '(?<![kχ͡])χ(?![χsptk])',
+            'ff','ss', 'ʃʃ', 'χχ',
+            'pp', 'tt', 'kk',
+            #'(?<!p)p(?!(p|͡f)$', '(?<!t)t(?!t$)', '(?<!k)k(?!k|͡χ)',
             ],
         repls=[
-            'v̥', 'z̥', 'z̥', 'ʒ̊', 'ʒ̊', 'ɣ̊',
+            'v̥', 'z̥', 'ʒ̊', 'ɣ̊',
+            'v̥', 'z̥', 'ʒ̊', 'ɣ̊',
             'f', 's', 'ʃ', 'χ',
-            'ʃ',
-            'p', 't', 't', 'k',
+            'p', 't', 'k',
             ],
-        description='Single consonants become lenes, geminates and fortis merged'
+        description='Swiss German fortis/lenis realignment'
     )
-    # Loss of geminated nasals
-    word.sub(r'([mn])\1', r'\1', description='Loss of geminated nasals')
+    # Loss of geminated sonorants
+    word.sub(r'([mnl])\1', r'\1', description='Loss of geminated sonorants')
     
     # Low vowels lengthened in monosyllabic words ending in a lenis consonant
     word.sub_nsyl(r'([ɑɒaæ])(?=[bdɡzlrmn][̥̊]$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
@@ -1454,9 +1455,11 @@ def toSwissGerman(word, pos='', **kwargs):
     # /oː/ > /ɒː/ before /r, l/
     word.sub('oː(?=[rl])', 'ɒː', description='/oː/ > /ɒː/ before /r, l/')
     
-    # Loss of /-n/ on verbal infinitives
-    if word.pos == 'VERB':
-        word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
+    # Loss of final /-n/ in unstressed syllable
+    if 'VERB' in word.pos:
+        word.sub('n$', '', 'Loss of final /-n/ on verbal infinitives')
+    else:
+        word.sub(r'(ə|i̯)n$', r'\1', description='Loss of final /-n/')
 
     return word
 

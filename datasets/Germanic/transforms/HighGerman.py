@@ -1331,25 +1331,46 @@ def toSwabian(word, pos='', **kwargs):
 
 def toAlsatian(word, pos='', **kwargs):
     word.set_stage('Alsatian')
+    
+    # /xs/ > /ks/ (later: /ɡ̊s/)
+    word.sub('xs', 'ks')
+
+    # Voicing distinction lost on stops; all become voiceless lenis
+    # except initial /k/, which is aspirated
+    word.multisub(
+        patterns=['p(?!ʰ)|b̥?', 't(?!ʰ)|d̥?', 'k(?!ʰ)|ɡ̊?'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='Voicing distinction lost on stops; all become voiceless lenes'
+    )
 
     # Loss of /-n/ on verbal infinitives
     if word.pos == 'VERB':
         word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
-
-    # MHG /uə̯/ > /ʊː/
-    word.sub('uə̯', 'ʊː', description='Middle High German /uə̯/ > /ʊː/')
     
     # /ɛː/ > /æː/
     word.sub('ɛː', 'æː')
 
     # /ɒː/ > /oː/
     word.sub('ɒː', 'oː')
+    
+    # /y/ unrounds to /i/
+    word.sub('y', 'i', description='/y/ unrounds to /i/')
 
-    # /uː/ > /yː/
+    # /uː, uə̯/ > /yː, yə̯/
     word.sub('uː', 'yː')
+    word.sub('uə̯', 'yə̯')
+    
+    # /ei̯/ > /ai̯/
+    word.sub('ei̯', 'ai̯')
+    
+    # /x/ > /ʃ/ after high front vowels
+    word.sub(r'([iy](ə?̯)?)x', r'\1ʃ', description='/x/ > /ʃ/ after high front vowels')
+
+    # /yə̯/ > /ʊː/
+    word.sub('yə̯', 'ʊː')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(consonants) + ['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
 
     # /r/ > /ʁ/
     word.sub('r', 'ʁ')
@@ -1370,12 +1391,12 @@ def toSwissGerman(word, pos='', **kwargs):
     # /øy̯/ > /øi̯/
     word.sub('øy̯', 'øi̯')
     
-    # /yː/ shortened in closed syllables ending in two consonants
-    word.sub_syl(rf'yː(?=[{consonants}][{consonants}])',
-                 'y',
-                 syl_type='CLOSED',
-                 description='/yː/ shortened in closed syllables ending in two consonants'
-    )
+    # # /yː/ shortened in closed syllables ending in two consonants
+    # word.sub_syl(rf'yː(?=[{consonants}][{consonants}])',
+    #              'y',
+    #              syl_type='CLOSED',
+    #              description='/yː/ shortened in closed syllables ending in two consonants'
+    # )
 
     # Short /e, i/ and /iə̯/. round to /ø, y, yː/ adjacent to labials (and velars?)
     # /iə̯/ > /yə̯/ > /yː/

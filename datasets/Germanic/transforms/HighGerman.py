@@ -10,7 +10,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.regions import UpperGermany, Swabia, Switzerland, Bavaria, CentralGermany, SouthRhine, Pennsylvania, CentralRhine, NorthRhine, WestCentralGermany, EastCentralGermany
+from datasets.Germanic.transforms.regions import UpperGermany, Swabia, Switzerland, Bavaria, CentralGermany, SouthRhine, Pennsylvania, CentralRhine, NorthRhine, WestCentralGermany, EastCentralGermany, Poland
 
 def GermanRVocalization(word, target='ɐ'):
     word = re.sub(fr'ə[rʁʀɾ](?!ˈ?[{vowels}])', target, word)
@@ -421,8 +421,8 @@ def toNewHighGerman(word, pos='', **kwargs):
         # /ei̯/ > /eː/
         word.sub('ei̯', 'eː', description='/ei̯/ > /eː/')
 
-    # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German)
-    if word.in_region(EastCentralGermany):
+    # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German or Wymysorys)
+    if word.in_region(EastCentralGermany) and not word.in_region(Poland):
         word.sub('r', 'ʀ')
     # /w/ > /ʋ/
     word.sub('w', 'ʋ')
@@ -661,23 +661,9 @@ def toYiddish(word, pos='', **kwargs):
 
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'], description='Regressive voicing assimilation')
-
-    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
-    word.multisub(
-        patterns=['œ', r'ø(ː)?', 'ʏ', r'y(ː)?'],
-        repls=['ɛ', r'e\1', 'ɪ', r'i\1'],
-        description='Front rounded vowels are unrounded'
-    )
     
     # /eː/ > /ɛɪ̯/
     word.sub('eː', 'ɛɪ̯')
-
-    # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
-    word.multisub(
-        patterns=['iː(?![ɡ])', '[uo]ː'],
-        repls=['aɪ̯', 'aʊ̯'],
-        description='Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/'
-    )
 
     # /aʊ̯/ > /ɔɪ̯/
     word.sub('a[uʊ]̯', 'ɔɪ̯', description='/au̯/ > /ɔɪ̯/')
@@ -688,8 +674,6 @@ def toYiddish(word, pos='', **kwargs):
     # Short /ɑ/ > /a/
     word.sub('ɑ', 'a')
 
-    # Final /ə/ is dropped
-    word.sub('ə$', '', description='Final /ə/ is dropped')
     # /ə/ dropped between a fricative and stop or nasal
     #word.sub(fr'(?<=[^mnŋ][{obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
@@ -719,11 +703,31 @@ def toYiddish(word, pos='', **kwargs):
 def toEastCentralGerman(word, pos='', **kwargs):
     word.set_stage("East Central German")
 
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+
+    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
+    word.multisub(
+        patterns=['œ', r'ø(ː)?', 'ʏ', r'y(ː)?'],
+        repls=['ɛ', r'e\1', 'ɪ', r'i\1'],
+        description='Front rounded vowels are unrounded'
+    )
+
+    # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː(?![ɡ])', '[uo]ː'],
+        repls=['aɪ̯', 'aʊ̯'],
+        description='Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/'
+    )
+
     # Centralizing diphthongs simplified to monophthongs
-    word.sub('ə̯', '', description='Centralizing diphthongs simplified to monophthongs')
+    word.sub('ə̯', 'ː', description='Centralizing diphthongs simplified to long monophthongs')
 
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
+    
+    # /xs/ > /ks/
+    word.sub('xs', 'ks')
 
     # /l/ darkens to /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
@@ -732,12 +736,49 @@ def toEastCentralGerman(word, pos='', **kwargs):
 
 def toWymysorys(word, pos='', **kwargs):
     word.set_stage("Wymysorys")
+    
+    # /aɪ̯, aʊ̯/ > /ɑi̯, ɑu̯/
+    word.multisub(
+        patterns=['aɪ̯', 'aʊ̯'],
+        repls=['ɑi̯', 'ɑu̯'],
+        description='/aɪ̯, aʊ̯/ > /ɑi̯, ɑu̯/'
+    )
 
+    # /k, ɡ/ > /c, ɟ/ after front vowels
+    word.multisub(
+        patterns=[r'(iː?ŋ)k', r'(iː?ŋ)ɡ'],
+        repls=[r'\1c', r'\1ɟ'],
+        description='/k, ɡ/ > /c, ɟ/ after front vowels'
+    )
+
+    # Short /i/ > /ɘ̟/
+    word.sub('i(?![ː̯])', 'ɘ̟', description='Short /i/ > /ɘ̟/')
+    # Long vowels shortened
+    word.sub('ː', '', description='Long vowels shortened')
     # /ʊ/ > /ʏ/
     word.sub('[ʊu](?!ː)', 'ʏ')
+
+    # /ɫ/ > /w/ after back vowels
+    # /ɫ/ > /l/ after front vowels
+    word.multisub(
+        patterns=['(?<![aiʏy])ɫ̩(?![cɟ])', '(?<![aiʏy])ɫ(?![cɟ])', 'ɫ'],
+        repls=['uw', 'w', 'l'],
+        description='/ɫ/ > /(u)w/ after back vowels, > /l/ after front vowels'
+    )
+
+    # /o/ > /u/ before /ɫ~w/
+    word.sub('o(?=[ɫw])', 'u', description='/o/ > /u/ before /ɫ/')
+    # /o/ > /ɔ/
+    word.sub('o', 'ɔ')
+    # /aʏ̯/ > /ɑi̯/
+    word.sub('[ɑa]ʏ̯', 'ɑi̯', description='/ɑʏ̯/ > /ɑi̯/')
+    # /ei̯/ > /ɑi̯/
+    word.sub('ei̯', 'ɑi̯', description='/ei̯/ > /ɑi̯/')
+    # /ɛ(r)/ > /ɑ/
+    word.sub('ɛr?', 'ɑ', description='/ɛ(r)/ > /ɑ/')
     
-    # /ɫ/ > /w/
-    word.sub('ɫ', 'w')
+    # /ən/ suffix simplifies to /a/
+    word.sub('ən$', 'a', description='/ən/ suffix simplifies to /a/')
     
     return word
 
@@ -1542,7 +1583,8 @@ Yiddish = Lect(
 Wymysorys = Lect(
     name = "Wymysorys",
     ancestor = EastCentralGerman,
-    innovations = [toWymysorys]
+    innovations = [toWymysorys],
+    regions = [Poland]
 )
 
 Luxembourgish = Lect(

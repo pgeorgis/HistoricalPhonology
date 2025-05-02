@@ -1,6 +1,6 @@
-Old High German > Swiss German: 46.4% [129/278]
-Average 3.7 innovations
-Average similarity of predicted forms to etyma: 83.14%
+Old High German > Swiss German: 56.8% [158/278]
+Average 3.9 innovations
+Average similarity of predicted forms to etyma: 87.21%
 
 Swiss German phones: 26 consonants, 25 vowels
 Consonants: b̥, d̥, f, h, j, k, k͡χ, l, l̩, m, n, p, p͡f, r, s, t, v̥, z̥, ŋ, ɡ̊, ɣ̊, ʃ, ʋ, ʒ̊, ʦ, χ
@@ -84,11 +84,13 @@ brˈuə̯dər > b̥rˈuə̯d̥ər	Loss of voicing distinction on stops
 b̥rˈuə̯d̥ər		Final form
 
 <Old High German "breast": /brˈust/ <brust>
-	>Swiss German: */b̥rˈust/ - /b̥rˈuʃt/ <Bruscht> [-0.14]
+	>Swiss German: /b̥rˈuʃt/ <Bruscht> (2 changes)
 brˈust		Etymon
-STAGE 1: UPPER GERMAN
-brˈust > b̥rˈust	Loss of voicing distinction on stops
-b̥rˈust		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+brˈust > brˈuʃt	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+brˈuʃt > b̥rˈuʃt	Loss of voicing distinction on stops
+b̥rˈuʃt		Final form
 
 <Old High German "bride": /brˈuːt/ <brūt>
 	>Swiss German: /b̥rˈuːt/ <Bruut> (1 changes)
@@ -118,6 +120,21 @@ bˈer > b̥ˈer	Loss of voicing distinction on stops
 STAGE 3: SWISS GERMAN
 b̥ˈer > b̥ˈær	/e, ei̯/ > /æ, æi̯/
 b̥ˈær		Final form
+
+<Old High German "better": /bˈes̻s̻iro/ <beȥȥiro>
+	>Swiss German: */b̥ˈæsər/ - /b̥ˈesər/ <besser> [-0.14]
+bˈes̻s̻iro		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+bˈes̻s̻iro > bˈes̻s̻ərə	Unstressed vowels except <a> reduce to schwa
+bˈes̻s̻ərə > bˈes̻s̻ər	Word-final /ə/ drops after /r/
+STAGE 2: EARLY NEW HIGH GERMAN
+bˈes̻s̻ər > bˈessər	/s̻/ merged with /s/
+STAGE 3: UPPER GERMAN
+bˈessər > b̥ˈessər	Loss of voicing distinction on stops
+STAGE 4: SWISS GERMAN
+b̥ˈessər > b̥ˈesər	Swiss German fortis/lenis realignment
+b̥ˈesər > b̥ˈæsər	/e, ei̯/ > /æ, æi̯/
+b̥ˈæsər		Final form
 
 <Old High German "bind": /bˈintɑn/ <bintan>
 	>Swiss German: /b̥ˈind̥ə/ <binde> (5 changes)
@@ -156,9 +173,9 @@ b̥ˈitən > b̥ˈitə	Loss of final /-n/ on verbal infinitives
 b̥ˈitə		Final form
 
 <Old High German "bite": /bˈiːs̻ɑn/ <bîȥan>
-	>Swiss German: */b̥ˈiːz̥ə/ - /b̥ˈiːsə/ <biisse> [-0.25]
+	>Swiss German: /b̥ˈiːz̥ə/ <biisse> (5 changes)
 bˈiːs̻ɑn		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 bˈiːs̻ɑn > bˈiːsɑn	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 bˈiːsɑn > b̥ˈiːsɑn	Loss of voicing distinction on stops
@@ -220,20 +237,6 @@ STAGE 2: SWISS GERMAN
 b̥ˈɛrɡ̊ > b̥ˈærɡ̊	/ɛ/ > /æ/
 b̥ˈærɡ̊		Final form
 
-<Old High German "better": /bˈɛs̻s̻iro/ <beȥȥiro>
-	>Swiss German: */b̥ˈæsər/ - /b̥ˈesər/ <besser> [-0.14]
-bˈɛs̻s̻iro		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
-bˈɛs̻s̻iro > bˈɛs̻s̻ərə	Unstressed vowels except <a> reduce to schwa
-bˈɛs̻s̻ərə > bˈɛs̻s̻ər	Word-final /ə/ drops after /r/
-bˈɛs̻s̻ər > bˈɛssər	/s̻/ merged with /s/
-STAGE 2: UPPER GERMAN
-bˈɛssər > b̥ˈɛssər	Loss of voicing distinction on stops
-STAGE 3: SWISS GERMAN
-b̥ˈɛssər > b̥ˈɛsər	Swiss German fortis/lenis realignment
-b̥ˈɛsər > b̥ˈæsər	/ɛ/ > /æ/
-b̥ˈæsər		Final form
-
 <Old High German "three": /drˈiː/ <drî>
 	>Swiss German: */d̥rˈiː/ - /d̥rˈyː/ <drüü> [-0.17]
 drˈiː		Etymon
@@ -290,16 +293,19 @@ dˈiə̯b > d̥ˈiə̯b̥	Loss of voicing distinction on stops
 d̥ˈiə̯b̥		Final form
 
 <Old High German "Teutonic": /dˈiu̯tisk/ <diutisk>
-	>Swiss German: */d̥ˈyːtsk/ - /d̥ˈyːtʃ/ <dütsch> [-0.25]
+	>Swiss German: /d̥ˈyːtʃ/ <dütsch> (6 changes)
 dˈiu̯tisk		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-dˈiu̯tisk > dˈyːtisk	/iu̯/ > /yː/
-dˈyːtisk > dˈyːtəsk	Unstressed vowels except <a> reduce to schwa
+dˈiu̯tisk > dˈiu̯tiʃʃ	/sk/ > /ʃʃ/
+dˈiu̯tiʃʃ > dˈyːtiʃʃ	/iu̯/ > /yː/
+dˈyːtiʃʃ > dˈyːtəʃʃ	Unstressed vowels except <a> reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-dˈyːtəsk > dˈyːtsk	Schwa elided between licit consonants
+dˈyːtəʃʃ > dˈyːtʃʃ	Schwa elided between licit consonants
 STAGE 3: UPPER GERMAN
-dˈyːtsk > d̥ˈyːtsk	Loss of voicing distinction on stops
-d̥ˈyːtsk		Final form
+dˈyːtʃʃ > d̥ˈyːtʃʃ	Loss of voicing distinction on stops
+STAGE 4: SWISS GERMAN
+d̥ˈyːtʃʃ > d̥ˈyːtʃ	Swiss German fortis/lenis realignment
+d̥ˈyːtʃ		Final form
 
 <Old High German "thorn": /dˈorn/ <dorn>
 	>Swiss German: /d̥ˈorn/ <Dorn> (1 changes)
@@ -323,11 +329,13 @@ d̥ˈynn > d̥ˈyn	Loss of geminated sonorants
 d̥ˈyn		Final form
 
 <Old High German "thirst": /dˈurst/ <durst>
-	>Swiss German: */d̥ˈurst/ - /d̥ˈurʃt/ <Turscht> [-0.14]
+	>Swiss German: /d̥ˈurʃt/ <Turscht> (2 changes)
 dˈurst		Etymon
-STAGE 1: UPPER GERMAN
-dˈurst > d̥ˈurst	Loss of voicing distinction on stops
-d̥ˈurst		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+dˈurst > dˈurʃt	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+dˈurʃt > d̥ˈurʃt	Loss of voicing distinction on stops
+d̥ˈurʃt		Final form
 
 <Old High German "thou": /dˈuː/ <dû>
 	>Swiss German: */d̥ˈuː/ - /d̥ˈu/ <du> [-0.2]
@@ -365,8 +373,7 @@ d̥ˈuːz̥iŋ		Final form
 	>Swiss German: */d̥ˈɒŋkə/ - /d̥ˈɒŋk͡χə/ <danke> [-0.22]
 dˈɑŋkoːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-dˈɑŋkoːn > dˈɑŋkon	Unstressed long vowels are shortened
-dˈɑŋkon > dˈɑŋkən	Unstressed vowels except <a> reduce to schwa
+dˈɑŋkoːn > dˈɑŋkən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
 dˈɑŋkən > dˈɒŋkən	/ˈɑ/ > /ˈɒ/
 dˈɒŋkən > d̥ˈɒŋkən	Loss of voicing distinction on stops
@@ -375,12 +382,14 @@ d̥ˈɒŋkən > d̥ˈɒŋkə	Loss of final /-n/ on verbal infinitives
 d̥ˈɒŋkə		Final form
 
 <Old High German "flesh": /flˈei̯sk/ <fleisk>
-	>Swiss German: */v̥lˈæi̯sk/ - /v̥lˈæi̯ʃ/ <Fläisch> [-0.22]
+	>Swiss German: /v̥lˈæi̯ʃ/ <Fläisch> (4 changes)
 flˈei̯sk		Etymon
-STAGE 1: SWISS GERMAN
-flˈei̯sk > v̥lˈei̯sk	Swiss German fortis/lenis realignment
-v̥lˈei̯sk > v̥lˈæi̯sk	/e, ei̯/ > /æ, æi̯/
-v̥lˈæi̯sk		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+flˈei̯sk > flˈei̯ʃʃ	/sk/ > /ʃʃ/
+STAGE 2: SWISS GERMAN
+flˈei̯ʃʃ > v̥lˈei̯ʃ	Swiss German fortis/lenis realignment
+v̥lˈei̯ʃ > v̥lˈæi̯ʃ	/e, ei̯/ > /æ, æi̯/
+v̥lˈæi̯ʃ		Final form
 
 <Old High German "housefly": /flˈio̯ɡɑ/ <flioga>
 	>Swiss German: /v̥lˈyːɡ̊ə/ <Flüüge> (6 changes)
@@ -424,12 +433,14 @@ v̥rˈyə̯z̥ən > v̥rˈyə̯z̥ə	Loss of final /-n/ on verbal infinitives
 v̥rˈyə̯z̥ə		Final form
 
 <Old High German "fresh": /frˈisk/ <frisc>
-	>Swiss German: */v̥rˈysk/ - /v̥rˈyʃ/ <früsch> [-0.29]
+	>Swiss German: /v̥rˈyʃ/ <früsch> (4 changes)
 frˈisk		Etymon
-STAGE 1: SWISS GERMAN
-frˈisk > frˈysk	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
-frˈysk > v̥rˈysk	Swiss German fortis/lenis realignment
-v̥rˈysk		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+frˈisk > frˈiʃʃ	/sk/ > /ʃʃ/
+STAGE 2: SWISS GERMAN
+frˈiʃʃ > frˈyʃʃ	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
+frˈyʃʃ > v̥rˈyʃ	Swiss German fortis/lenis realignment
+v̥rˈyʃ		Final form
 
 <Old High German "friend": /frˈiu̯nt/ <friunt>
 	>Swiss German: /v̥rˈyːnd̥/ <Fründ> (4 changes)
@@ -474,16 +485,17 @@ fˈøld̥ > v̥ˈøld̥	Swiss German fortis/lenis realignment
 v̥ˈøld̥		Final form
 
 <Old High German "fast": /fˈesti/ <festi>
-	>Swiss German: */v̥ˈøst/ - /v̥ˈeʃt/ <fescht> [-0.33]
+	>Swiss German: */v̥ˈøʃt/ - /v̥ˈeʃt/ <fescht> [-0.17]
 fˈesti		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-fˈesti > fˈestə	Unstressed vowels except <a> reduce to schwa
+fˈesti > fˈeʃti	/s/ > /ʃ/ before another consonant
+fˈeʃti > fˈeʃtə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: ALEMANNIC
-fˈestə > fˈest	Loss of final schwa
+fˈeʃtə > fˈeʃt	Loss of final schwa
 STAGE 3: SWISS GERMAN
-fˈest > fˈøst	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
-fˈøst > v̥ˈøst	Swiss German fortis/lenis realignment
-v̥ˈøst		Final form
+fˈeʃt > fˈøʃt	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
+fˈøʃt > v̥ˈøʃt	Swiss German fortis/lenis realignment
+v̥ˈøʃt		Final form
 
 <Old High German "five": /fˈimf/ <fimf>
 	>Swiss German: */v̥ˈynv̥/ - /v̥ˈyːv̥/ <füüf> [-0.14]
@@ -518,12 +530,14 @@ fˈyːr > v̥ˈyːr	Swiss German fortis/lenis realignment
 v̥ˈyːr		Final form
 
 <Old High German "fish": /fˈisk/ <fisc>
-	>Swiss German: */v̥ˈysk/ - /v̥ˈiʃ/ <Fisch> [-0.5]
+	>Swiss German: */v̥ˈyʃ/ - /v̥ˈiʃ/ <Fisch> [-0.2]
 fˈisk		Etymon
-STAGE 1: SWISS GERMAN
-fˈisk > fˈysk	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
-fˈysk > v̥ˈysk	Swiss German fortis/lenis realignment
-v̥ˈysk		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+fˈisk > fˈiʃʃ	/sk/ > /ʃʃ/
+STAGE 2: SWISS GERMAN
+fˈiʃʃ > fˈyʃʃ	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
+fˈyʃʃ > v̥ˈyʃ	Swiss German fortis/lenis realignment
+v̥ˈyʃ		Final form
 
 <Old High German "fire": /fˈiu̯r/ <fiur>
 	>Swiss German: /v̥ˈyːr/ <Füür> (2 changes)
@@ -560,11 +574,10 @@ v̥ˈoll > v̥ˈol	Loss of geminated sonorants
 v̥ˈol		Final form
 
 <Old High German "follow": /fˈolɡeːn/ <folgēn>
-	>Swiss German: /v̥ˈolɡ̊ə/ <folge> (5 changes)
+	>Swiss German: /v̥ˈolɡ̊ə/ <folge> (4 changes)
 fˈolɡeːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-fˈolɡeːn > fˈolɡen	Unstressed long vowels are shortened
-fˈolɡen > fˈolɡən	Unstressed vowels except <a> reduce to schwa
+fˈolɡeːn > fˈolɡən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
 fˈolɡən > fˈolɡ̊ən	Loss of voicing distinction on stops
 STAGE 3: SWISS GERMAN
@@ -598,21 +611,23 @@ v̥ˈuə̯lə		Final form
 fˈuo̯s̻		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 fˈuo̯s̻ > fˈuə̯s̻	/uo̯, io̯/ reduced to /uə̯, iə̯/
+STAGE 2: EARLY NEW HIGH GERMAN
 fˈuə̯s̻ > fˈuə̯s	/s̻/ merged with /s/
-STAGE 2: SWISS GERMAN
+STAGE 3: SWISS GERMAN
 fˈuə̯s > v̥ˈuə̯z̥	Swiss German fortis/lenis realignment
 v̥ˈuə̯z̥		Final form
 
 <Old High German "feet": /fˈuo̯s̻i/ <fuoȥi>
-	>Swiss German: */v̥ˈyə̯z̥/ - /v̥ˈyə̯s/ <Füess> [-0.25]
+	>Swiss German: /v̥ˈyə̯z̥/ <Füess> (6 changes)
 fˈuo̯s̻i		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 fˈuo̯s̻i > fˈyə̯s̻i	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 fˈyə̯s̻i > fˈyə̯s̻ə	Unstressed vowels except <a> reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
 fˈyə̯s̻ə > fˈyə̯sə	/s̻/ merged with /s/
-STAGE 2: ALEMANNIC
+STAGE 3: ALEMANNIC
 fˈyə̯sə > fˈyə̯s	Loss of final schwa
-STAGE 3: SWISS GERMAN
+STAGE 4: SWISS GERMAN
 fˈyə̯s > v̥ˈyə̯z̥	Swiss German fortis/lenis realignment
 v̥ˈyə̯z̥		Final form
 
@@ -672,7 +687,7 @@ hˈæi̯liɡ̊		Final form
 <Old High German "hot": /hˈei̯s̻/ <heiȥ>
 	>Swiss German: /hˈæi̯z̥/ <häiss> (3 changes)
 hˈei̯s̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 hˈei̯s̻ > hˈei̯s	/s̻/ merged with /s/
 STAGE 2: SWISS GERMAN
 hˈei̯s > hˈei̯z̥	Swiss German fortis/lenis realignment
@@ -777,8 +792,7 @@ hˈuːt		Final form
 	>Swiss German: */hˈɒb̥ə/ - /hˈɒː/ <haa> [-0.5]
 hˈɑbeːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-hˈɑbeːn > hˈɑben	Unstressed long vowels are shortened
-hˈɑben > hˈɑbən	Unstressed vowels except <a> reduce to schwa
+hˈɑbeːn > hˈɑbən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
 hˈɑbən > hˈɒbən	/ˈɑ/ > /ˈɒ/
 hˈɒbən > hˈɒb̥ən	Loss of voicing distinction on stops
@@ -821,15 +835,15 @@ hˈɒz̥ > hˈɒːz̥	Low vowels lengthened in monosyllabic words ending in a le
 hˈɒːz̥		Final form
 
 <Old High German "hate": /hˈɑs̻s̻oːn/ <haȥȥōn>
-	>Swiss German: /hˈɒsə/ <hasse> (6 changes)
+	>Swiss German: /hˈɒsə/ <hasse> (5 changes)
 hˈɑs̻s̻oːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-hˈɑs̻s̻oːn > hˈɑs̻s̻on	Unstressed long vowels are shortened
-hˈɑs̻s̻on > hˈɑs̻s̻ən	Unstressed vowels except <a> reduce to schwa
+hˈɑs̻s̻oːn > hˈɑs̻s̻ən	Unstressed vowels except <a> reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
 hˈɑs̻s̻ən > hˈɑssən	/s̻/ merged with /s/
-STAGE 2: UPPER GERMAN
+STAGE 3: UPPER GERMAN
 hˈɑssən > hˈɒssən	/ˈɑ/ > /ˈɒ/
-STAGE 3: SWISS GERMAN
+STAGE 4: SWISS GERMAN
 hˈɒssən > hˈɒsən	Swiss German fortis/lenis realignment
 hˈɒsən > hˈɒsə	Loss of final /-n/ on verbal infinitives
 hˈɒsə		Final form
@@ -970,15 +984,15 @@ STAGE 1: UPPER GERMAN
 kʰˈɑlt > kʰˈɒlt	/ˈɑ/ > /ˈɒ/
 kʰˈɒlt		Final form
 
-<Old High German "cat": /kʰˈɑʦʦɑ/ <kazza>
-	>Swiss German: */kʰˈɒʦʦ/ - /ɣ̊ˈɒʦ/ <Chatz> [-0.5]
-kʰˈɑʦʦɑ		Etymon
+<Old High German "cat": /kʰˈɑʦɑ/ <kazza>
+	>Swiss German: */kʰˈɒʦ/ - /ɣ̊ˈɒʦ/ <Chatz> [-0.4]
+kʰˈɑʦɑ		Etymon
 STAGE 1: UPPER GERMAN
-kʰˈɑʦʦɑ > kʰˈɒʦʦɑ	/ˈɑ/ > /ˈɒ/
+kʰˈɑʦɑ > kʰˈɒʦɑ	/ˈɑ/ > /ˈɒ/
 STAGE 2: SWISS GERMAN
-kʰˈɒʦʦɑ > kʰˈɒʦʦə	Unstressed /ɑ/ reduces to schwa
-kʰˈɒʦʦə > kʰˈɒʦʦ	Final /ə/ lost except after velars
-kʰˈɒʦʦ		Final form
+kʰˈɒʦɑ > kʰˈɒʦə	Unstressed /ɑ/ reduces to schwa
+kʰˈɒʦə > kʰˈɒʦ	Final /ə/ lost except after velars
+kʰˈɒʦ		Final form
 
 <Old High German "cheese": /kʰˈɑːsi/ <châsi>
 	>Swiss German: */kʰˈeːz̥/ - /ɣ̊ˈæːs/ <Chääs> [-0.71]
@@ -1065,7 +1079,7 @@ lˈiːxt > lˈiːχt	/x/ > /χ/
 lˈiːχt		Final form
 
 <Old High German "leap": /lˈou̯fɑn/ <loufan>
-	>Swiss German: */lˈau̯v̥ə/ - /lˈau̯fə/ <lauffe> [-0.25]
+	>Swiss German: /lˈau̯v̥ə/ <lauffe> (4 changes)
 lˈou̯fɑn		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 lˈou̯fɑn > lˈau̯fɑn	/ou̯/ > /au̯/
@@ -1127,18 +1141,20 @@ lˈɛb̥ər > lˈæb̥ər	/ɛ/ > /æ/
 lˈæb̥ər		Final form
 
 <Old High German "person": /mˈennisko/ <mennisko>
-	>Swiss German: */mˈænsk/ - /mˈænʃ/ <Mänsch> [-0.33]
+	>Swiss German: /mˈænʃ/ <Mänsch> (7 changes)
 mˈennisko		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-mˈennisko > mˈennəskə	Unstressed vowels except <a> reduce to schwa
+mˈennisko > mˈenniʃʃo	/sk/ > /ʃʃ/
+mˈenniʃʃo > mˈennəʃʃə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-mˈennəskə > mˈennskə	Schwa elided between licit consonants
+mˈennəʃʃə > mˈennʃʃə	Schwa elided between licit consonants
 STAGE 3: ALEMANNIC
-mˈennskə > mˈennsk	Loss of final schwa
+mˈennʃʃə > mˈennʃʃ	Loss of final schwa
 STAGE 4: SWISS GERMAN
-mˈennsk > mˈensk	Loss of geminated sonorants
-mˈensk > mˈænsk	/e, ei̯/ > /æ, æi̯/
-mˈænsk		Final form
+mˈennʃʃ > mˈennʃ	Swiss German fortis/lenis realignment
+mˈennʃ > mˈenʃ	Loss of geminated sonorants
+mˈenʃ > mˈænʃ	/e, ei̯/ > /æ, æi̯/
+mˈænʃ		Final form
 
 <Old High German "milk": /mˈilux/ <miluh>
 	>Swiss German: */mˈiluɣ̊/ - /mˈilɣ̊/ <Milch> [-0.14]
@@ -1243,8 +1259,7 @@ mˈoːn		Final form
 	>Swiss German: */mˈoːŋ/ - /mˈoːnət/ <Monet> [-0.43]
 mˈɑːnoːd		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-mˈɑːnoːd > mˈɑːnod	Unstressed long vowels are shortened
-mˈɑːnod > mˈɑːnəd	Unstressed vowels except <a> reduce to schwa
+mˈɑːnoːd > mˈɑːnəd	Unstressed vowels except <a> reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
 mˈɑːnəd > mˈɑːnd	Schwa elided between licit consonants
 STAGE 3: UPPER GERMAN
@@ -1283,7 +1298,7 @@ nˈord̥		Final form
 <Old High German "nut": /nˈus̻/ <nuȥ>
 	>Swiss German: /nˈuz̥/ <Nuss> (2 changes)
 nˈus̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 nˈus̻ > nˈus	/s̻/ merged with /s/
 STAGE 2: SWISS GERMAN
 nˈus > nˈuz̥	Swiss German fortis/lenis realignment
@@ -1356,17 +1371,18 @@ nˈoːd̥ələ > nˈoːd̥əl	Final /ə/ lost except after velars
 nˈoːd̥əl		Final form
 
 <Old High German "next": /nˈɑːxisto/ <nâhisto>
-	>Swiss German: */nˈeːɣ̊əst/ - /nˈæχʃt/ <nächscht> [-0.67]
+	>Swiss German: */nˈeːɣ̊əʃt/ - /nˈæχʃt/ <nächscht> [-0.56]
 nˈɑːxisto		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 nˈɑːxisto > nˈeːxisto	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-nˈeːxisto > nˈeːxəstə	Unstressed vowels except <a> reduce to schwa
+nˈeːxisto > nˈeːxiʃto	/s/ > /ʃ/ before another consonant
+nˈeːxiʃto > nˈeːxəʃtə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: ALEMANNIC
-nˈeːxəstə > nˈeːxəst	Loss of final schwa
+nˈeːxəʃtə > nˈeːxəʃt	Loss of final schwa
 STAGE 3: SWISS GERMAN
-nˈeːxəst > nˈeːχəst	/x/ > /χ/
-nˈeːχəst > nˈeːɣ̊əst	Swiss German fortis/lenis realignment
-nˈeːɣ̊əst		Final form
+nˈeːxəʃt > nˈeːχəʃt	/x/ > /χ/
+nˈeːχəʃt > nˈeːɣ̊əʃt	Swiss German fortis/lenis realignment
+nˈeːɣ̊əʃt		Final form
 
 <Old High German "plight": /p͡flˈixt/ <pfliht>
 	>Swiss German: /p͡flˈiχt/ <Pflicht> (1 changes)
@@ -1401,17 +1417,17 @@ STAGE 1: UPPER GERMAN
 rˈiŋɡ > rˈiŋɡ̊	Loss of voicing distinction on stops
 rˈiŋɡ̊		Final form
 
-<Old High German "rich": /rˈiːxxi/ <rîhhi>
-	>Swiss German: /rˈiːχ/ <riich> (4 changes)
-rˈiːxxi		Etymon
+<Old High German "rich": /rˈiːxi/ <rîhhi>
+	>Swiss German: /rˈiːɣ̊/ <riich> (4 changes)
+rˈiːxi		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-rˈiːxxi > rˈiːxxə	Unstressed vowels except <a> reduce to schwa
+rˈiːxi > rˈiːxə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: ALEMANNIC
-rˈiːxxə > rˈiːxx	Loss of final schwa
+rˈiːxə > rˈiːx	Loss of final schwa
 STAGE 3: SWISS GERMAN
-rˈiːxx > rˈiːχχ	/x/ > /χ/
-rˈiːχχ > rˈiːχ	Swiss German fortis/lenis realignment
-rˈiːχ		Final form
+rˈiːx > rˈiːχ	/x/ > /χ/
+rˈiːχ > rˈiːɣ̊	Swiss German fortis/lenis realignment
+rˈiːɣ̊		Final form
 
 <Old High German "horse": /rˈos/ <ros>
 	>Swiss German: */rˈoz̥/ - /rˈos/ <Ross> [-0.4]
@@ -1467,237 +1483,269 @@ rˈæɡ̊ən > rˈæɡ̊ə	Loss of final /-n/
 rˈæɡ̊ə		Final form
 
 <Old High German "ship": /skˈif/ <skif>
-	>Swiss German: */z̥kˈiv̥/ - /ʒ̊ˈiv̥/ <Schiff> [-0.43]
+	>Swiss German: /ʒ̊ˈiv̥/ <Schiff> (4 changes)
 skˈif		Etymon
-STAGE 1: SWISS GERMAN
-skˈif > z̥kˈiv̥	Swiss German fortis/lenis realignment
-z̥kˈiv̥		Final form
-
-<Old High German "shoot": /skˈio̯s̻s̻ɑn/ <scioȥȥan>
-	>Swiss German: */z̥kˈiə̯sə/ - /ʒ̊ˈiə̯sə/ <schiesse> [-0.33]
-skˈio̯s̻s̻ɑn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-skˈio̯s̻s̻ɑn > skˈiə̯s̻s̻ɑn	/uo̯, io̯/ reduced to /uə̯, iə̯/
-skˈiə̯s̻s̻ɑn > skˈiə̯ssɑn	/s̻/ merged with /s/
+skˈif > ʃˈif	/sk/ > /ʃʃ/
 STAGE 2: SWISS GERMAN
-skˈiə̯ssɑn > skˈiə̯ssən	Unstressed /ɑ/ reduces to schwa
-skˈiə̯ssən > z̥kˈiə̯sən	Swiss German fortis/lenis realignment
-z̥kˈiə̯sən > z̥kˈiə̯sə	Loss of final /-n/ on verbal infinitives
-z̥kˈiə̯sə		Final form
+ʃˈif > ʒ̊ˈiv̥	Swiss German fortis/lenis realignment
+ʒ̊ˈiv̥		Final form
+
+<Old High German "shoot": /skˈio̯s̻ɑn/ <scioȥan>
+	>Swiss German: /ʒ̊ˈiə̯z̥ə/ <schiesse> (8 changes)
+skˈio̯s̻ɑn		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+skˈio̯s̻ɑn > ʃˈio̯s̻ɑn	/sk/ > /ʃʃ/
+ʃˈio̯s̻ɑn > ʃˈiə̯s̻ɑn	/uo̯, io̯/ reduced to /uə̯, iə̯/
+STAGE 2: EARLY NEW HIGH GERMAN
+ʃˈiə̯s̻ɑn > ʃˈiə̯sɑn	/s̻/ merged with /s/
+STAGE 3: SWISS GERMAN
+ʃˈiə̯sɑn > ʃˈiə̯sən	Unstressed /ɑ/ reduces to schwa
+ʃˈiə̯sən > ʒ̊ˈiə̯z̥ən	Swiss German fortis/lenis realignment
+ʒ̊ˈiə̯z̥ən > ʒ̊ˈiə̯z̥ə	Loss of final /-n/ on verbal infinitives
+ʒ̊ˈiə̯z̥ə		Final form
 
 <Old High German "shit": /skˈiːs̻i/ <skîȥi>
-	>Swiss German: */z̥kˈiːz̥/ - /ʒ̊ˈiːsi/ <Schiissi> [-0.62]
+	>Swiss German: */ʒ̊ˈiːz̥/ - /ʒ̊ˈiːsi/ <Schiissi> [-0.29]
 skˈiːs̻i		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-skˈiːs̻i > skˈiːs̻ə	Unstressed vowels except <a> reduce to schwa
-skˈiːs̻ə > skˈiːsə	/s̻/ merged with /s/
-STAGE 2: ALEMANNIC
-skˈiːsə > skˈiːs	Loss of final schwa
-STAGE 3: SWISS GERMAN
-skˈiːs > z̥kˈiːz̥	Swiss German fortis/lenis realignment
-z̥kˈiːz̥		Final form
+skˈiːs̻i > ʃˈiːs̻i	/sk/ > /ʃʃ/
+ʃˈiːs̻i > ʃˈiːs̻ə	Unstressed vowels except <a> reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
+ʃˈiːs̻ə > ʃˈiːsə	/s̻/ merged with /s/
+STAGE 3: ALEMANNIC
+ʃˈiːsə > ʃˈiːs	Loss of final schwa
+STAGE 4: SWISS GERMAN
+ʃˈiːs > ʒ̊ˈiːz̥	Swiss German fortis/lenis realignment
+ʒ̊ˈiːz̥		Final form
 
 <Old High German "beautiful": /skˈoːni/ <scôni>
-	>Swiss German: */z̥kˈøːn/ - /ʒ̊ˈøːn/ <schöön> [-0.43]
+	>Swiss German: /ʒ̊ˈøːn/ <schöön> (6 changes)
 skˈoːni		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-skˈoːni > skˈøːni	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
-skˈøːni > skˈøːnə	Unstressed vowels except <a> reduce to schwa
+skˈoːni > ʃʃˈoːni	/sk/ > /ʃʃ/
+ʃʃˈoːni > ʃʃˈøːni	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
+ʃʃˈøːni > ʃˈøːni	/sk/ > /ʃʃ/
+ʃˈøːni > ʃˈøːnə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: ALEMANNIC
-skˈøːnə > skˈøːn	Loss of final schwa
+ʃˈøːnə > ʃˈøːn	Loss of final schwa
 STAGE 3: SWISS GERMAN
-skˈøːn > z̥kˈøːn	Swiss German fortis/lenis realignment
-z̥kˈøːn		Final form
+ʃˈøːn > ʒ̊ˈøːn	Swiss German fortis/lenis realignment
+ʒ̊ˈøːn		Final form
 
 <Old High German "shoe": /skˈuo̯x/ <scuoh>
-	>Swiss German: */z̥kˈuə̯ɣ̊/ - /ʒ̊ˈuə̯/ <Schue> [-0.56]
+	>Swiss German: */ʒ̊ˈuə̯ɣ̊/ - /ʒ̊ˈuə̯/ <Schue> [-0.25]
 skˈuo̯x		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-skˈuo̯x > skˈuə̯x	/uo̯, io̯/ reduced to /uə̯, iə̯/
+skˈuo̯x > ʃˈuo̯x	/sk/ > /ʃʃ/
+ʃˈuo̯x > ʃˈuə̯x	/uo̯, io̯/ reduced to /uə̯, iə̯/
 STAGE 2: SWISS GERMAN
-skˈuə̯x > skˈuə̯χ	/x/ > /χ/
-skˈuə̯χ > z̥kˈuə̯ɣ̊	Swiss German fortis/lenis realignment
-z̥kˈuə̯ɣ̊		Final form
+ʃˈuə̯x > ʃˈuə̯χ	/x/ > /χ/
+ʃˈuə̯χ > ʒ̊ˈuə̯ɣ̊	Swiss German fortis/lenis realignment
+ʒ̊ˈuə̯ɣ̊		Final form
 
 <Old High German "shape": /skˈɑffɑn/ <scaffan>
-	>Swiss German: */z̥kˈɒfə/ - /ʒ̊ˈøp͡fə/ <schöpfe> [-0.75]
+	>Swiss German: */ʒ̊ˈɒfə/ - /ʒ̊ˈøp͡fə/ <schöpfe> [-0.38]
 skˈɑffɑn		Etymon
-STAGE 1: UPPER GERMAN
-skˈɑffɑn > skˈɒffɑn	/ˈɑ/ > /ˈɒ/
-STAGE 2: SWISS GERMAN
-skˈɒffɑn > skˈɒffən	Unstressed /ɑ/ reduces to schwa
-skˈɒffən > z̥kˈɒfən	Swiss German fortis/lenis realignment
-z̥kˈɒfən > z̥kˈɒfə	Loss of final /-n/ on verbal infinitives
-z̥kˈɒfə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+skˈɑffɑn > ʃˈɑffɑn	/sk/ > /ʃʃ/
+STAGE 2: UPPER GERMAN
+ʃˈɑffɑn > ʃˈɒffɑn	/ˈɑ/ > /ˈɒ/
+STAGE 3: SWISS GERMAN
+ʃˈɒffɑn > ʃˈɒffən	Unstressed /ɑ/ reduces to schwa
+ʃˈɒffən > ʒ̊ˈɒfən	Swiss German fortis/lenis realignment
+ʒ̊ˈɒfən > ʒ̊ˈɒfə	Loss of final /-n/ on verbal infinitives
+ʒ̊ˈɒfə		Final form
 
 <Old High German "sharp": /skˈɑrf/ <scarf>
-	>Swiss German: */z̥kˈɒrv̥/ - /ʒ̊ˈɒrp͡f/ <scharpf> [-0.75]
+	>Swiss German: */ʒ̊ˈɒrv̥/ - /ʒ̊ˈɒrp͡f/ <scharpf> [-0.38]
 skˈɑrf		Etymon
-STAGE 1: UPPER GERMAN
-skˈɑrf > skˈɒrf	/ˈɑ/ > /ˈɒ/
-STAGE 2: SWISS GERMAN
-skˈɒrf > z̥kˈɒrv̥	Swiss German fortis/lenis realignment
-z̥kˈɒrv̥		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+skˈɑrf > ʃˈɑrf	/sk/ > /ʃʃ/
+STAGE 2: UPPER GERMAN
+ʃˈɑrf > ʃˈɒrf	/ˈɑ/ > /ˈɒ/
+STAGE 3: SWISS GERMAN
+ʃˈɒrf > ʒ̊ˈɒrv̥	Swiss German fortis/lenis realignment
+ʒ̊ˈɒrv̥		Final form
 
 <Old High German "sheep": /skˈɑːf/ <scâf>
-	>Swiss German: */z̥kˈoːv̥/ - /ʒ̊ˈoːv̥/ <Schoof> [-0.38]
+	>Swiss German: /ʒ̊ˈoːv̥/ <Schoof> (5 changes)
 skˈɑːf		Etymon
-STAGE 1: UPPER GERMAN
-skˈɑːf > skˈoːf	/ɑː/ > /oː/
-STAGE 2: SWISS GERMAN
-skˈoːf > z̥kˈoːv̥	Swiss German fortis/lenis realignment
-z̥kˈoːv̥		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+skˈɑːf > ʃˈɑːf	/sk/ > /ʃʃ/
+STAGE 2: UPPER GERMAN
+ʃˈɑːf > ʃˈoːf	/ɑː/ > /oː/
+STAGE 3: SWISS GERMAN
+ʃˈoːf > ʒ̊ˈoːv̥	Swiss German fortis/lenis realignment
+ʒ̊ˈoːv̥		Final form
 
 <Old High German "slay": /slˈɑhɑn/ <slahan>
-	>Swiss German: */z̥lˈoːə/ - /ʒ̊lˈɒː/ <schlaa> [-0.57]
+	>Swiss German: */ʒ̊lˈoːə/ - /ʒ̊lˈɒː/ <schlaa> [-0.29]
 slˈɑhɑn		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-slˈɑhɑn > slˈɑːɑn	Postvocalic /h/ > ∅ with compensatory lengthening
-STAGE 2: UPPER GERMAN
-slˈɑːɑn > slˈoːɑn	/ɑː/ > /oː/
-STAGE 3: SWISS GERMAN
-slˈoːɑn > slˈoːən	Unstressed /ɑ/ reduces to schwa
-slˈoːən > z̥lˈoːən	Swiss German fortis/lenis realignment
-z̥lˈoːən > z̥lˈoːə	Loss of final /-n/ on verbal infinitives
-z̥lˈoːə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+slˈɑhɑn > ʃlˈɑhɑn	/s/ > /ʃ/ before another consonant
+STAGE 2: EARLY NEW HIGH GERMAN
+ʃlˈɑhɑn > ʃlˈɑːɑn	Postvocalic /h/ > ∅ with compensatory lengthening
+STAGE 3: UPPER GERMAN
+ʃlˈɑːɑn > ʃlˈoːɑn	/ɑː/ > /oː/
+STAGE 4: SWISS GERMAN
+ʃlˈoːɑn > ʃlˈoːən	Unstressed /ɑ/ reduces to schwa
+ʃlˈoːən > ʒ̊lˈoːən	Swiss German fortis/lenis realignment
+ʒ̊lˈoːən > ʒ̊lˈoːə	Loss of final /-n/ on verbal infinitives
+ʒ̊lˈoːə		Final form
 
 <Old High German "sleep": /slˈɑːfɑn/ <slâfan>
-	>Swiss German: */z̥lˈoːv̥ə/ - /ʒ̊lˈoːfə/ <schloofe> [-0.44]
+	>Swiss German: /ʒ̊lˈoːv̥ə/ <schloofe> (6 changes)
 slˈɑːfɑn		Etymon
-STAGE 1: UPPER GERMAN
-slˈɑːfɑn > slˈoːfɑn	/ɑː/ > /oː/
-STAGE 2: SWISS GERMAN
-slˈoːfɑn > slˈoːfən	Unstressed /ɑ/ reduces to schwa
-slˈoːfən > z̥lˈoːv̥ən	Swiss German fortis/lenis realignment
-z̥lˈoːv̥ən > z̥lˈoːv̥ə	Loss of final /-n/ on verbal infinitives
-z̥lˈoːv̥ə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+slˈɑːfɑn > ʃlˈɑːfɑn	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ʃlˈɑːfɑn > ʃlˈoːfɑn	/ɑː/ > /oː/
+STAGE 3: SWISS GERMAN
+ʃlˈoːfɑn > ʃlˈoːfən	Unstressed /ɑ/ reduces to schwa
+ʃlˈoːfən > ʒ̊lˈoːv̥ən	Swiss German fortis/lenis realignment
+ʒ̊lˈoːv̥ən > ʒ̊lˈoːv̥ə	Loss of final /-n/ on verbal infinitives
+ʒ̊lˈoːv̥ə		Final form
 
 <Old High German "snow": /snˈeːo/ <snêo>
-	>Swiss German: */z̥nˈeː/ - /ʒ̊nˈeː/ <Schnee> [-0.33]
+	>Swiss German: /ʒ̊nˈeː/ <Schnee> (4 changes)
 snˈeːo		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-snˈeːo > snˈeː	Unstressed vowels except <a> reduce to schwa
+snˈeːo > ʃnˈeːo	/s/ > /ʃ/ before another consonant
+ʃnˈeːo > ʃnˈeː	Unstressed vowels except <a> reduce to schwa
 STAGE 2: SWISS GERMAN
-snˈeː > z̥nˈeː	Swiss German fortis/lenis realignment
-z̥nˈeː		Final form
+ʃnˈeː > ʒ̊nˈeː	Swiss German fortis/lenis realignment
+ʒ̊nˈeː		Final form
 
-<Old High German "speech": /sprˈɑːxxɑ/ <sprâhha>
-	>Swiss German: */z̥prˈoːχə/ - /ʃprˈoːχ/ <Sproch> [-0.33]
-sprˈɑːxxɑ		Etymon
-STAGE 1: UPPER GERMAN
-sprˈɑːxxɑ > sprˈoːxxɑ	/ɑː/ > /oː/
-STAGE 2: SWISS GERMAN
-sprˈoːxxɑ > sprˈoːxxə	Unstressed /ɑ/ reduces to schwa
-sprˈoːxxə > sprˈoːχχə	/x/ > /χ/
-sprˈoːχχə > z̥prˈoːχə	Swiss German fortis/lenis realignment
-z̥prˈoːχə		Final form
+<Old High German "speech": /sprˈɑːxɑ/ <sprâhha>
+	>Swiss German: */ʃprˈoːɣ̊ə/ - /ʃprˈoːɣ̊/ <Sproch> [-0.11]
+sprˈɑːxɑ		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+sprˈɑːxɑ > ʃprˈɑːxɑ	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ʃprˈɑːxɑ > ʃprˈoːxɑ	/ɑː/ > /oː/
+STAGE 3: SWISS GERMAN
+ʃprˈoːxɑ > ʃprˈoːxə	Unstressed /ɑ/ reduces to schwa
+ʃprˈoːxə > ʃprˈoːχə	/x/ > /χ/
+ʃprˈoːχə > ʃprˈoːɣ̊ə	Swiss German fortis/lenis realignment
+ʃprˈoːɣ̊ə		Final form
 
 <Old High German "stone": /stˈei̯n/ <stein>
-	>Swiss German: */z̥tˈæi̯/ - /ʃtˈæi̯/ <Schtäi> [-0.29]
+	>Swiss German: /ʃtˈæi̯/ <Schtäi> (3 changes)
 stˈei̯n		Etymon
-STAGE 1: SWISS GERMAN
-stˈei̯n > z̥tˈei̯n	Swiss German fortis/lenis realignment
-z̥tˈei̯n > z̥tˈæi̯n	/e, ei̯/ > /æ, æi̯/
-z̥tˈæi̯n > z̥tˈæi̯	Loss of final /-n/
-z̥tˈæi̯		Final form
-
-<Old High German "steal": /stˈelɑn/ <stelan>
-	>Swiss German: */z̥tˈælə/ - /ʃtˈælə/ <schtäle> [-0.29]
-stˈelɑn		Etymon
-STAGE 1: SWISS GERMAN
-stˈelɑn > stˈelən	Unstressed /ɑ/ reduces to schwa
-stˈelən > z̥tˈelən	Swiss German fortis/lenis realignment
-z̥tˈelən > z̥tˈælən	/e, ei̯/ > /æ, æi̯/
-z̥tˈælən > z̥tˈælə	Loss of final /-n/ on verbal infinitives
-z̥tˈælə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+stˈei̯n > ʃtˈei̯n	/s/ > /ʃ/ before another consonant
+STAGE 2: SWISS GERMAN
+ʃtˈei̯n > ʃtˈæi̯n	/e, ei̯/ > /æ, æi̯/
+ʃtˈæi̯n > ʃtˈæi̯	Loss of final /-n/
+ʃtˈæi̯		Final form
 
 <Old High German "stool": /stˈuo̯l/ <stuol>
-	>Swiss German: */z̥tˈuə̯l/ - /ʃtˈuə̯l/ <Schtuel> [-0.25]
+	>Swiss German: /ʃtˈuə̯l/ <Schtuel> (2 changes)
 stˈuo̯l		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-stˈuo̯l > stˈuə̯l	/uo̯, io̯/ reduced to /uə̯, iə̯/
-STAGE 2: SWISS GERMAN
-stˈuə̯l > z̥tˈuə̯l	Swiss German fortis/lenis realignment
-z̥tˈuə̯l		Final form
+stˈuo̯l > ʃtˈuo̯l	/s/ > /ʃ/ before another consonant
+ʃtˈuo̯l > ʃtˈuə̯l	/uo̯, io̯/ reduced to /uə̯, iə̯/
+ʃtˈuə̯l		Final form
 
 <Old High German "storm": /stˈurm/ <sturm>
-	>Swiss German: */z̥tˈurm/ - /ʃtˈurm/ <Schturm> [-0.29]
+	>Swiss German: /ʃtˈurm/ <Schturm> (1 changes)
 stˈurm		Etymon
-STAGE 1: SWISS GERMAN
-stˈurm > z̥tˈurm	Swiss German fortis/lenis realignment
-z̥tˈurm		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+stˈurm > ʃtˈurm	/s/ > /ʃ/ before another consonant
+ʃtˈurm		Final form
+
+<Old High German "steal": /stˈɛlɑn/ <stelan>
+	>Swiss German: /ʃtˈælə/ <schtäle> (4 changes)
+stˈɛlɑn		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+stˈɛlɑn > ʃtˈɛlɑn	/s/ > /ʃ/ before another consonant
+STAGE 2: SWISS GERMAN
+ʃtˈɛlɑn > ʃtˈɛlən	Unstressed /ɑ/ reduces to schwa
+ʃtˈɛlən > ʃtˈælən	/ɛ/ > /æ/
+ʃtˈælən > ʃtˈælə	Loss of final /-n/ on verbal infinitives
+ʃtˈælə		Final form
 
 <Old High German "star": /stˈɛrno/ <sterno>
-	>Swiss German: */z̥tˈærn/ - /ʃtˈærn/ <Schtärn> [-0.29]
+	>Swiss German: /ʃtˈærn/ <Schtärn> (4 changes)
 stˈɛrno		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-stˈɛrno > stˈɛrnə	Unstressed vowels except <a> reduce to schwa
+stˈɛrno > ʃtˈɛrno	/s/ > /ʃ/ before another consonant
+ʃtˈɛrno > ʃtˈɛrnə	Unstressed vowels except <a> reduce to schwa
 STAGE 2: ALEMANNIC
-stˈɛrnə > stˈɛrn	Loss of final schwa
+ʃtˈɛrnə > ʃtˈɛrn	Loss of final schwa
 STAGE 3: SWISS GERMAN
-stˈɛrn > z̥tˈɛrn	Swiss German fortis/lenis realignment
-z̥tˈɛrn > z̥tˈærn	/ɛ/ > /æ/
-z̥tˈærn		Final form
+ʃtˈɛrn > ʃtˈærn	/ɛ/ > /æ/
+ʃtˈærn		Final form
 
 <Old High German "sweat": /swˈei̯s̻/ <sweiȥ>
-	>Swiss German: */z̥ʋˈæi̯z̥/ - /ʒ̊ʋˈæi̯z̥/ <Schwäiss> [-0.22]
+	>Swiss German: /ʒ̊ʋˈæi̯z̥/ <Schwäiss> (6 changes)
 swˈei̯s̻		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-swˈei̯s̻ > swˈei̯s	/s̻/ merged with /s/
-STAGE 2: UPPER GERMAN
-swˈei̯s > sʋˈei̯s	/w/ > /ʋ/
-STAGE 3: SWISS GERMAN
-sʋˈei̯s > z̥ʋˈei̯z̥	Swiss German fortis/lenis realignment
-z̥ʋˈei̯z̥ > z̥ʋˈæi̯z̥	/e, ei̯/ > /æ, æi̯/
-z̥ʋˈæi̯z̥		Final form
+swˈei̯s̻ > ʃwˈei̯s̻	/s/ > /ʃ/ before another consonant
+STAGE 2: EARLY NEW HIGH GERMAN
+ʃwˈei̯s̻ > ʃwˈei̯s	/s̻/ merged with /s/
+STAGE 3: UPPER GERMAN
+ʃwˈei̯s > ʃʋˈei̯s	/w/ > /ʋ/
+STAGE 4: SWISS GERMAN
+ʃʋˈei̯s > ʒ̊ʋˈei̯z̥	Swiss German fortis/lenis realignment
+ʒ̊ʋˈei̯z̥ > ʒ̊ʋˈæi̯z̥	/e, ei̯/ > /æ, æi̯/
+ʒ̊ʋˈæi̯z̥		Final form
 
 <Old High German "swim": /swˈimmɑn/ <swimman>
-	>Swiss German: */z̥ʋˈymə/ - /ʒ̊ʋˈymə/ <schwümme> [-0.29]
+	>Swiss German: /ʒ̊ʋˈymə/ <schwümme> (7 changes)
 swˈimmɑn		Etymon
-STAGE 1: UPPER GERMAN
-swˈimmɑn > sʋˈimmɑn	/w/ > /ʋ/
-STAGE 2: SWISS GERMAN
-sʋˈimmɑn > sʋˈimmən	Unstressed /ɑ/ reduces to schwa
-sʋˈimmən > sʋˈymmən	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
-sʋˈymmən > z̥ʋˈymmən	Swiss German fortis/lenis realignment
-z̥ʋˈymmən > z̥ʋˈymən	Loss of geminated sonorants
-z̥ʋˈymən > z̥ʋˈymə	Loss of final /-n/ on verbal infinitives
-z̥ʋˈymə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+swˈimmɑn > ʃwˈimmɑn	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ʃwˈimmɑn > ʃʋˈimmɑn	/w/ > /ʋ/
+STAGE 3: SWISS GERMAN
+ʃʋˈimmɑn > ʃʋˈimmən	Unstressed /ɑ/ reduces to schwa
+ʃʋˈimmən > ʃʋˈymmən	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
+ʃʋˈymmən > ʒ̊ʋˈymmən	Swiss German fortis/lenis realignment
+ʒ̊ʋˈymmən > ʒ̊ʋˈymən	Loss of geminated sonorants
+ʒ̊ʋˈymən > ʒ̊ʋˈymə	Loss of final /-n/ on verbal infinitives
+ʒ̊ʋˈymə		Final form
 
 <Old High German "black": /swˈɑrʦ/ <swarz>
-	>Swiss German: */z̥ʋˈɒrʦ/ - /ʒ̊ʋˈɒrʦ/ <schwarz> [-0.29]
+	>Swiss German: /ʒ̊ʋˈɒrʦ/ <schwarz> (4 changes)
 swˈɑrʦ		Etymon
-STAGE 1: UPPER GERMAN
-swˈɑrʦ > sʋˈɑrʦ	/w/ > /ʋ/
-sʋˈɑrʦ > sʋˈɒrʦ	/ˈɑ/ > /ˈɒ/
-STAGE 2: SWISS GERMAN
-sʋˈɒrʦ > z̥ʋˈɒrʦ	Swiss German fortis/lenis realignment
-z̥ʋˈɒrʦ		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+swˈɑrʦ > ʃwˈɑrʦ	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ʃwˈɑrʦ > ʃʋˈɑrʦ	/w/ > /ʋ/
+ʃʋˈɑrʦ > ʃʋˈɒrʦ	/ˈɑ/ > /ˈɒ/
+STAGE 3: SWISS GERMAN
+ʃʋˈɒrʦ > ʒ̊ʋˈɒrʦ	Swiss German fortis/lenis realignment
+ʒ̊ʋˈɒrʦ		Final form
 
 <Old High German "sword": /swˈɛrt/ <swert>
-	>Swiss German: */z̥ʋˈært/ - /ʒ̊ʋˈært/ <Schwärt> [-0.29]
+	>Swiss German: /ʒ̊ʋˈært/ <Schwärt> (4 changes)
 swˈɛrt		Etymon
-STAGE 1: UPPER GERMAN
-swˈɛrt > sʋˈɛrt	/w/ > /ʋ/
-STAGE 2: SWISS GERMAN
-sʋˈɛrt > z̥ʋˈɛrt	Swiss German fortis/lenis realignment
-z̥ʋˈɛrt > z̥ʋˈært	/ɛ/ > /æ/
-z̥ʋˈært		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+swˈɛrt > ʃwˈɛrt	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ʃwˈɛrt > ʃʋˈɛrt	/w/ > /ʋ/
+STAGE 3: SWISS GERMAN
+ʃʋˈɛrt > ʒ̊ʋˈɛrt	Swiss German fortis/lenis realignment
+ʒ̊ʋˈɛrt > ʒ̊ʋˈært	/ɛ/ > /æ/
+ʒ̊ʋˈært		Final form
 
 <Old High German "sister": /swˈɛstɛr/ <swester>
-	>Swiss German: */z̥ʋˈøstər/ - /ʒ̊ʋˈøʃtər/ <Schwöschter> [-0.33]
+	>Swiss German: /ʒ̊ʋˈøʃtər/ <Schwöschter> (5 changes)
 swˈɛstɛr		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-swˈɛstɛr > swˈɛstər	Unstressed vowels except <a> reduce to schwa
+swˈɛstɛr > ʃwˈɛʃtɛr	/s/ > /ʃ/ before another consonant
+ʃwˈɛʃtɛr > ʃwˈɛʃtər	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
-swˈɛstər > sʋˈɛstər	/w/ > /ʋ/
+ʃwˈɛʃtər > ʃʋˈɛʃtər	/w/ > /ʋ/
 STAGE 3: SWISS GERMAN
-sʋˈɛstər > sʋˈøstər	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
-sʋˈøstər > z̥ʋˈøstər	Swiss German fortis/lenis realignment
-z̥ʋˈøstər		Final form
+ʃʋˈɛʃtər > ʃʋˈøʃtər	Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials
+ʃʋˈøʃtər > ʒ̊ʋˈøʃtər	Swiss German fortis/lenis realignment
+ʒ̊ʋˈøʃtər		Final form
 
 <Old High German "soap": /sˈei̯fɑ/ <seifa>
-	>Swiss German: */z̥ˈæi̯v̥/ - /z̥ˈæi̯fi/ <Säifi> [-0.25]
+	>Swiss German: */z̥ˈæi̯v̥/ - /z̥ˈæi̯v̥i/ <Säifi> [-0.11]
 sˈei̯fɑ		Etymon
 STAGE 1: SWISS GERMAN
 sˈei̯fɑ > sˈei̯fə	Unstressed /ɑ/ reduces to schwa
@@ -1747,15 +1795,15 @@ sˈiŋɡ̊ən > z̥ˈiŋɡ̊ən	Swiss German fortis/lenis realignment
 z̥ˈiŋɡ̊ən > z̥ˈiŋɡ̊ə	Loss of final /-n/ on verbal infinitives
 z̥ˈiŋɡ̊ə		Final form
 
-<Old High German "sit": /sˈiʦʦen/ <sizzen>
-	>Swiss German: */z̥ˈiʦʦə/ - /z̥ˈiʦə/ <sitze> [-0.14]
-sˈiʦʦen		Etymon
+<Old High German "sit": /sˈiʦen/ <sizzen>
+	>Swiss German: /z̥ˈiʦə/ <sitze> (3 changes)
+sˈiʦen		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-sˈiʦʦen > sˈiʦʦən	Unstressed vowels except <a> reduce to schwa
+sˈiʦen > sˈiʦən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: SWISS GERMAN
-sˈiʦʦən > z̥ˈiʦʦən	Swiss German fortis/lenis realignment
-z̥ˈiʦʦən > z̥ˈiʦʦə	Loss of final /-n/ on verbal infinitives
-z̥ˈiʦʦə		Final form
+sˈiʦən > z̥ˈiʦən	Swiss German fortis/lenis realignment
+z̥ˈiʦən > z̥ˈiʦə	Loss of final /-n/ on verbal infinitives
+z̥ˈiʦə		Final form
 
 <Old High German "side": /sˈiːtɑ/ <sîta>
 	>Swiss German: */z̥ˈiːt/ - /z̥ˈiːtə/ <Siite> [-0.14]
@@ -1786,29 +1834,30 @@ sˈun > z̥ˈun	Swiss German fortis/lenis realignment
 z̥ˈun		Final form
 
 <Old High German "sweet": /sˈuo̯s̻i/ <suoȥi>
-	>Swiss German: */z̥ˈyə̯z̥/ - /z̥ˈyə̯s/ <süess> [-0.25]
+	>Swiss German: /z̥ˈyə̯z̥/ <süess> (6 changes)
 sˈuo̯s̻i		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈuo̯s̻i > sˈyə̯s̻i	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 sˈyə̯s̻i > sˈyə̯s̻ə	Unstressed vowels except <a> reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
 sˈyə̯s̻ə > sˈyə̯sə	/s̻/ merged with /s/
-STAGE 2: ALEMANNIC
+STAGE 3: ALEMANNIC
 sˈyə̯sə > sˈyə̯s	Loss of final schwa
-STAGE 3: SWISS GERMAN
+STAGE 4: SWISS GERMAN
 sˈyə̯s > z̥ˈyə̯z̥	Swiss German fortis/lenis realignment
 z̥ˈyə̯z̥		Final form
 
-<Old High German "seek": /sˈuo̯xxen/ <suohhen>
-	>Swiss German: /z̥ˈuə̯χə/ <sueche> (6 changes)
-sˈuo̯xxen		Etymon
+<Old High German "seek": /sˈuo̯xen/ <suohhen>
+	>Swiss German: /z̥ˈuə̯ɣ̊ə/ <sueche> (6 changes)
+sˈuo̯xen		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-sˈuo̯xxen > sˈuo̯xxən	Unstressed vowels except <a> reduce to schwa
-sˈuo̯xxən > sˈuə̯xxən	/uo̯, io̯/ reduced to /uə̯, iə̯/
+sˈuo̯xen > sˈuo̯xən	Unstressed vowels except <a> reduce to schwa
+sˈuo̯xən > sˈuə̯xən	/uo̯, io̯/ reduced to /uə̯, iə̯/
 STAGE 2: SWISS GERMAN
-sˈuə̯xxən > sˈuə̯χχən	/x/ > /χ/
-sˈuə̯χχən > z̥ˈuə̯χən	Swiss German fortis/lenis realignment
-z̥ˈuə̯χən > z̥ˈuə̯χə	Loss of final /-n/ on verbal infinitives
-z̥ˈuə̯χə		Final form
+sˈuə̯xən > sˈuə̯χən	/x/ > /χ/
+sˈuə̯χən > z̥ˈuə̯ɣ̊ən	Swiss German fortis/lenis realignment
+z̥ˈuə̯ɣ̊ən > z̥ˈuə̯ɣ̊ə	Loss of final /-n/ on verbal infinitives
+z̥ˈuə̯ɣ̊ə		Final form
 
 <Old High German "sow": /sˈuː/ <sû>
 	>Swiss German: /z̥ˈuː/ <Suu> (1 changes)
@@ -1861,8 +1910,7 @@ z̥ˈɒŋ		Final form
 	>Swiss German: */z̥ˈɒɡ̊ə/ - /z̥ˈæɡ̊ə/ <säge> [-0.14]
 sˈɑɡeːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-sˈɑɡeːn > sˈɑɡen	Unstressed long vowels are shortened
-sˈɑɡen > sˈɑɡən	Unstressed vowels except <a> reduce to schwa
+sˈɑɡeːn > sˈɑɡən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
 sˈɑɡən > sˈɒɡən	/ˈɑ/ > /ˈɒ/
 sˈɒɡən > sˈɒɡ̊ən	Loss of voicing distinction on stops
@@ -2095,7 +2143,7 @@ wˈir > ʋˈir	/w/ > /ʋ/
 <Old High German "know": /wˈis̻s̻ɑn/ <wiȥȥan>
 	>Swiss German: /ʋˈysə/ <wüsse> (6 changes)
 wˈis̻s̻ɑn		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 wˈis̻s̻ɑn > wˈissɑn	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 wˈissɑn > ʋˈissɑn	/w/ > /ʋ/
@@ -2124,7 +2172,7 @@ wˈiːn > ʋˈiːn	/w/ > /ʋ/
 <Old High German "white": /wˈiːs̻/ <wîȥ>
 	>Swiss German: /ʋˈiːz̥/ <wiiss> (3 changes)
 wˈiːs̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 wˈiːs̻ > wˈiːs	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 wˈiːs > ʋˈiːs	/w/ > /ʋ/
@@ -2171,15 +2219,17 @@ STAGE 2: SWISS GERMAN
 ʋˈoχə		Final form
 
 <Old High German "wish": /wˈunsken/ <wunsken>
-	>Swiss German: */ʋˈunskə/ - /ʋˈynʃə/ <wünsche> [-0.43]
+	>Swiss German: */ʋˈunʃə/ - /ʋˈynʃə/ <wünsche> [-0.17]
 wˈunsken		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
-wˈunsken > wˈunskən	Unstressed vowels except <a> reduce to schwa
+wˈunsken > wˈunʃʃen	/sk/ > /ʃʃ/
+wˈunʃʃen > wˈunʃʃən	Unstressed vowels except <a> reduce to schwa
 STAGE 2: UPPER GERMAN
-wˈunskən > ʋˈunskən	/w/ > /ʋ/
+wˈunʃʃən > ʋˈunʃʃən	/w/ > /ʋ/
 STAGE 3: SWISS GERMAN
-ʋˈunskən > ʋˈunskə	Loss of final /-n/ on verbal infinitives
-ʋˈunskə		Final form
+ʋˈunʃʃən > ʋˈunʃən	Swiss German fortis/lenis realignment
+ʋˈunʃən > ʋˈunʃə	Loss of final /-n/ on verbal infinitives
+ʋˈunʃə		Final form
 
 <Old High German "wonder": /wˈuntɑr/ <wuntar>
 	>Swiss German: /ʋˈund̥ər/ <Wunder> (4 changes)
@@ -2211,7 +2261,7 @@ wˈɑrm > ʋˈɑrm	/w/ > /ʋ/
 <Old High German "what": /wˈɑs̻/ <waȥ>
 	>Swiss German: /ʋˈɒːz̥/ <was> (5 changes)
 wˈɑs̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 wˈɑs̻ > wˈɑs	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 wˈɑs > ʋˈɑs	/w/ > /ʋ/
@@ -2224,7 +2274,7 @@ STAGE 3: SWISS GERMAN
 <Old High German "water": /wˈɑs̻s̻ɑr/ <waȥȥar>
 	>Swiss German: /ʋˈɒsər/ <Wasser> (5 changes)
 wˈɑs̻s̻ɑr		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 wˈɑs̻s̻ɑr > wˈɑssɑr	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 wˈɑssɑr > ʋˈɑssɑr	/w/ > /ʋ/
@@ -2235,7 +2285,7 @@ STAGE 3: SWISS GERMAN
 ʋˈɒsər		Final form
 
 <Old High German "weapon": /wˈɑːfɑn/ <wâfan>
-	>Swiss German: */ʋˈoːv̥ə/ - /ʋˈɒːfə/ <Waaffe> [-0.43]
+	>Swiss German: */ʋˈoːv̥ə/ - /ʋˈɒːv̥ə/ <Waaffe> [-0.14]
 wˈɑːfɑn		Etymon
 STAGE 1: UPPER GERMAN
 wˈɑːfɑn > ʋˈɑːfɑn	/w/ > /ʋ/
@@ -2271,7 +2321,7 @@ STAGE 3: SWISS GERMAN
 <Old High German "great": /ɡrˈoːs̻/ <grôȥ>
 	>Swiss German: /ɡ̊rˈoːz̥/ <gross> (3 changes)
 ɡrˈoːs̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 ɡrˈoːs̻ > ɡrˈoːs	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 ɡrˈoːs > ɡ̊rˈoːs	Loss of voicing distinction on stops
@@ -2303,18 +2353,20 @@ STAGE 2: SWISS GERMAN
 ɡ̊rˈɒːz̥		Final form
 
 <Old High German "ghost": /ɡˈei̯st/ <geist>
-	>Swiss German: */ɡ̊ˈæi̯st/ - /ɡ̊ˈæi̯ʃt/ <Gäischt> [-0.12]
+	>Swiss German: /ɡ̊ˈæi̯ʃt/ <Gäischt> (3 changes)
 ɡˈei̯st		Etymon
-STAGE 1: UPPER GERMAN
-ɡˈei̯st > ɡ̊ˈei̯st	Loss of voicing distinction on stops
-STAGE 2: SWISS GERMAN
-ɡ̊ˈei̯st > ɡ̊ˈæi̯st	/e, ei̯/ > /æ, æi̯/
-ɡ̊ˈæi̯st		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+ɡˈei̯st > ɡˈei̯ʃt	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ɡˈei̯ʃt > ɡ̊ˈei̯ʃt	Loss of voicing distinction on stops
+STAGE 3: SWISS GERMAN
+ɡ̊ˈei̯ʃt > ɡ̊ˈæi̯ʃt	/e, ei̯/ > /æ, æi̯/
+ɡ̊ˈæi̯ʃt		Final form
 
 <Old High German "goat": /ɡˈei̯s̻/ <geiȥ>
 	>Swiss German: /ɡ̊ˈæi̯z̥/ <Gäiss> (4 changes)
 ɡˈei̯s̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 ɡˈei̯s̻ > ɡˈei̯s	/s̻/ merged with /s/
 STAGE 2: UPPER GERMAN
 ɡˈei̯s > ɡ̊ˈei̯s	Loss of voicing distinction on stops
@@ -2357,12 +2409,14 @@ STAGE 2: SWISS GERMAN
 ɡ̊ˈɒnz̥		Final form
 
 <Old High German "guest": /ɡˈɑst/ <gast>
-	>Swiss German: */ɡ̊ˈɒst/ - /ɡ̊ˈɒʃt/ <Gascht> [-0.17]
+	>Swiss German: /ɡ̊ˈɒʃt/ <Gascht> (3 changes)
 ɡˈɑst		Etymon
-STAGE 1: UPPER GERMAN
-ɡˈɑst > ɡˈɒst	/ˈɑ/ > /ˈɒ/
-ɡˈɒst > ɡ̊ˈɒst	Loss of voicing distinction on stops
-ɡ̊ˈɒst		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+ɡˈɑst > ɡˈɑʃt	/s/ > /ʃ/ before another consonant
+STAGE 2: UPPER GERMAN
+ɡˈɑʃt > ɡˈɒʃt	/ˈɑ/ > /ˈɒ/
+ɡˈɒʃt > ɡ̊ˈɒʃt	Loss of voicing distinction on stops
+ɡ̊ˈɒʃt		Final form
 
 <Old High German "go": /ɡˈɑːn/ <gân>
 	>Swiss German: /ɡ̊ˈoː/ <go> (3 changes)
@@ -2435,16 +2489,16 @@ STAGE 4: SWISS GERMAN
 ʦʋˈølf > ʦʋˈølv̥	Swiss German fortis/lenis realignment
 ʦʋˈølv̥		Final form
 
-<Old High German "token": /ʦˈei̯xxɑn/ <zeihhan>
-	>Swiss German: /ʦˈæi̯χə/ <Zäiche> (5 changes)
-ʦˈei̯xxɑn		Etymon
+<Old High German "token": /ʦˈei̯xɑn/ <zeihhan>
+	>Swiss German: /ʦˈæi̯ɣ̊ə/ <Zäiche> (5 changes)
+ʦˈei̯xɑn		Etymon
 STAGE 1: SWISS GERMAN
-ʦˈei̯xxɑn > ʦˈei̯xxən	Unstressed /ɑ/ reduces to schwa
-ʦˈei̯xxən > ʦˈei̯χχən	/x/ > /χ/
-ʦˈei̯χχən > ʦˈei̯χən	Swiss German fortis/lenis realignment
-ʦˈei̯χən > ʦˈæi̯χən	/e, ei̯/ > /æ, æi̯/
-ʦˈæi̯χən > ʦˈæi̯χə	Loss of final /-n/
-ʦˈæi̯χə		Final form
+ʦˈei̯xɑn > ʦˈei̯xən	Unstressed /ɑ/ reduces to schwa
+ʦˈei̯xən > ʦˈei̯χən	/x/ > /χ/
+ʦˈei̯χən > ʦˈei̯ɣ̊ən	Swiss German fortis/lenis realignment
+ʦˈei̯ɣ̊ən > ʦˈæi̯ɣ̊ən	/e, ei̯/ > /æ, æi̯/
+ʦˈæi̯ɣ̊ən > ʦˈæi̯ɣ̊ə	Loss of final /-n/
+ʦˈæi̯ɣ̊ə		Final form
 
 <Old High German "toe": /ʦˈeːhɑ/ <zêha>
 	>Swiss German: /ʦˈeː/ <Zeh> (3 changes)
@@ -2647,7 +2701,7 @@ STAGE 1: SWISS GERMAN
 <Old High German "out": /ˈuːs̻/ <ûȥ>
 	>Swiss German: /ˈuːz̥/ <us> (2 changes)
 ˈuːs̻		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 ˈuːs̻ > ˈuːs	/s̻/ merged with /s/
 STAGE 2: SWISS GERMAN
 ˈuːs > ˈuːz̥	Swiss German fortis/lenis realignment
@@ -2709,13 +2763,17 @@ STAGE 1: UPPER GERMAN
 ˈɒrm		Final form
 
 <Old High German "ash": /ˈɑskɑ/ <asca>
-	>Swiss German: */ˈɒskə/ - /ˈæʃə/ <Äsche> [-0.6]
+	>Swiss German: */ˈɒʃ/ - /ˈæʃə/ <Äsche> [-0.5]
 ˈɑskɑ		Etymon
-STAGE 1: UPPER GERMAN
-ˈɑskɑ > ˈɒskɑ	/ˈɑ/ > /ˈɒ/
-STAGE 2: SWISS GERMAN
-ˈɒskɑ > ˈɒskə	Unstressed /ɑ/ reduces to schwa
-ˈɒskə		Final form
+STAGE 1: MIDDLE HIGH GERMAN
+ˈɑskɑ > ˈɑʃʃɑ	/sk/ > /ʃʃ/
+STAGE 2: UPPER GERMAN
+ˈɑʃʃɑ > ˈɒʃʃɑ	/ˈɑ/ > /ˈɒ/
+STAGE 3: SWISS GERMAN
+ˈɒʃʃɑ > ˈɒʃʃə	Unstressed /ɑ/ reduces to schwa
+ˈɒʃʃə > ˈɒʃʃ	Final /ə/ lost except after velars
+ˈɒʃʃ > ˈɒʃ	Swiss German fortis/lenis realignment
+ˈɒʃ		Final form
 
 <Old High German "eight": /ˈɑxto/ <ahto>
 	>Swiss German: /ˈɒχt/ <acht> (4 changes)
@@ -2753,7 +2811,7 @@ STAGE 2: SWISS GERMAN
 <Old High German "eat": /ˈɛs̻s̻ɑn/ <eȥȥan>
 	>Swiss German: /ˈæsə/ <ässe> (5 changes)
 ˈɛs̻s̻ɑn		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
+STAGE 1: EARLY NEW HIGH GERMAN
 ˈɛs̻s̻ɑn > ˈɛssɑn	/s̻/ merged with /s/
 STAGE 2: SWISS GERMAN
 ˈɛssɑn > ˈɛssən	Unstressed /ɑ/ reduces to schwa

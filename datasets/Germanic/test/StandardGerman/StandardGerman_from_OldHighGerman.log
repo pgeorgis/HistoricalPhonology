@@ -1,6 +1,6 @@
-Old High German > Standard German: 72.0% [216/300]
-Average 4.8 innovations
-Average similarity of predicted forms to etyma: 91.79%
+Old High German > Standard German: 72.3% [217/300]
+Average 4.7 innovations
+Average similarity of predicted forms to etyma: 91.83%
 
 Standard German phones: 30 consonants, 23 vowels
 Consonants: b, b̥, d, d̥, f, h, j, k, kʰ, l, l̩, m, n, n̩, p, p͡f, s, t, tʰ, v, x, z, z̥, ç, ŋ, ɡ, ɡ̊, ʁ, ʃ, ʦ
@@ -819,7 +819,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 hˈei̯lɑɡ > hˈei̯ləɡ	Unstressed vowels reduce to schwa
 hˈei̯ləɡ > hˈei̯ləɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-hˈei̯ləɡ̊ > hˈei̯liɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+hˈei̯ləɡ̊ > hˈei̯liɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: HIGH FRANCONIAN
 hˈei̯liɡ̊ > hˈei̯lɪɡ̊	Short high and mid vowels laxen and/or lower
 STAGE 4: STANDARD GERMAN
@@ -873,7 +873,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 hˈonɑɡ > hˈonəɡ	Unstressed vowels reduce to schwa
 hˈonəɡ > hˈonəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-hˈonəɡ̊ > hˈoniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+hˈonəɡ̊ > hˈoniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 3: HIGH FRANCONIAN
 hˈoːniɡ̊ > hˈoːnɪɡ̊	Short high and mid vowels laxen and/or lower
@@ -905,12 +905,14 @@ STAGE 3: STANDARD GERMAN
 hˈøy̯bt > hˈɔʏ̯bt	/ei̯~ɛi̯, øy̯/ > /aɪ̯, ɔʏ̯/
 hˈɔʏ̯bt		Final form
 
-<Old High German "hear": /hˈoːrən/ <hôren>
+<Old High German "hear": /hˈoːren/ <hôren>
 	>Standard German: */hˈoːʁən/ - /hˈøːʁən/ <hören> [-0.14]
-hˈoːrən		Etymon
-STAGE 1: NEW HIGH GERMAN
+hˈoːren		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+hˈoːren > hˈoːrən	Unstressed vowels reduce to schwa
+STAGE 2: NEW HIGH GERMAN
 hˈoːrən > hˈoːʀən	/r/ > /ʀ/
-STAGE 2: STANDARD GERMAN
+STAGE 3: STANDARD GERMAN
 hˈoːʀən > hˈoːʁən	/ʀ/ > /ʁ/
 hˈoːʁən		Final form
 
@@ -1090,14 +1092,16 @@ STAGE 2: EARLY NEW HIGH GERMAN
 kʰnˈotə > kʰnˈoːtə	Stressed short vowels lengthen in open syllables
 kʰnˈoːtə		Final form
 
-<Old High German "come": /kʰwˈɛmən/ <quëmen>
+<Old High German "come": /kʰwˈɛmen/ <quëmen>
 	>Standard German: */kʰvˈɛːmən/ - /kʰˈɔmən/ <kommen> [-0.33]
-kʰwˈɛmən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
+kʰwˈɛmen		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+kʰwˈɛmen > kʰwˈɛmən	Unstressed vowels reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
 kʰwˈɛmən > kʰwˈɛːmən	Stressed short vowels lengthen in open syllables
-STAGE 2: NEW HIGH GERMAN
+STAGE 3: NEW HIGH GERMAN
 kʰwˈɛːmən > kʰʋˈɛːmən	/w/ > /ʋ/
-STAGE 3: STANDARD GERMAN
+STAGE 4: STANDARD GERMAN
 kʰʋˈɛːmən > kʰvˈɛːmən	/ʋ/ > /v/
 kʰvˈɛːmən		Final form
 
@@ -1149,7 +1153,7 @@ kʰˈyniŋɡ > kʰˈyniɡ	/niŋɡ/ suffix > /niɡ/
 kʰˈyniɡ > kʰˈynəɡ	Unstressed vowels reduce to schwa
 kʰˈynəɡ > kʰˈynəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-kʰˈynəɡ̊ > kʰˈyniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+kʰˈynəɡ̊ > kʰˈyniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 kʰˈyniɡ̊ > kʰˈyːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 3: HIGH FRANCONIAN
 kʰˈyːniɡ̊ > kʰˈyːnɪɡ̊	Short high and mid vowels laxen and/or lower
@@ -1234,17 +1238,6 @@ STAGE 4: STANDARD GERMAN
 kˈʊnən > kʰˈʊnən	Allophonic aspiration of voiceless stops before stressed syllables
 kʰˈʊnən		Final form
 
-<Old High German "leaf": /lou̯b/ <loub>
-	>Standard German: */laʊ̯b̥/ - /lˈaʊ̯b̥/ <Laub> [-0.14]
-lou̯b		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
-lou̯b > lou̯b̥	Allophonic final obstruent devoicing
-STAGE 2: EARLY NEW HIGH GERMAN
-lou̯b̥ > lau̯b̥	/ou̯/ > /au̯/
-STAGE 3: HIGH FRANCONIAN
-lau̯b̥ > laʊ̯b̥	/au̯/ > /aʊ̯/
-laʊ̯b̥		Final form
-
 <Old High German "beloved": /lˈio̯b/ <liob>
 	>Standard German: /lˈiːb̥/ <lieb> (3 changes)
 lˈio̯b		Etymon
@@ -1298,6 +1291,17 @@ lˈiːxt > lˈiːçt	/x/ > /ç/ except adjacent to back vowels
 STAGE 2: STANDARD GERMAN
 lˈiːçt > lˈaɪ̯çt	Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
 lˈaɪ̯çt		Final form
+
+<Old High German "leaf": /lˈou̯b/ <loub>
+	>Standard German: /lˈaʊ̯b̥/ <Laub> (3 changes)
+lˈou̯b		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+lˈou̯b > lˈou̯b̥	Allophonic final obstruent devoicing
+STAGE 2: EARLY NEW HIGH GERMAN
+lˈou̯b̥ > lˈau̯b̥	/ou̯/ > /au̯/
+STAGE 3: HIGH FRANCONIAN
+lˈau̯b̥ > lˈaʊ̯b̥	/au̯/ > /aʊ̯/
+lˈaʊ̯b̥		Final form
 
 <Old High German "leap": /lˈou̯fɑn/ <loufan>
 	>Standard German: /lˈaʊ̯fn̩/ <laufen> (5 changes)
@@ -2900,18 +2904,17 @@ vˈɛːtəʁ > vˈɛːtɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈɛːtɐ		Final form
 
 <Old High German "way": /wˈɛɡ/ <weg>
-	>Standard German: */vˈiːɡ̊/ - /vˈeːɡ̊/ <Weg> [-0.17]
+	>Standard German: */vˈɛːɡ̊/ - /vˈeːɡ̊/ <Weg> [-0.17]
 wˈɛɡ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 wˈɛɡ > wˈɛɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-wˈɛɡ̊ > wˈiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-wˈiɡ̊ > wˈiːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
+wˈɛɡ̊ > wˈɛːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 3: NEW HIGH GERMAN
-wˈiːɡ̊ > ʋˈiːɡ̊	/w/ > /ʋ/
+wˈɛːɡ̊ > ʋˈɛːɡ̊	/w/ > /ʋ/
 STAGE 4: STANDARD GERMAN
-ʋˈiːɡ̊ > vˈiːɡ̊	/ʋ/ > /v/
-vˈiːɡ̊		Final form
+ʋˈɛːɡ̊ > vˈɛːɡ̊	/ʋ/ > /v/
+vˈɛːɡ̊		Final form
 
 <Old High German "great": /ɡrˈoːs̻/ <grôȥ>
 	>Standard German: /ɡʁˈoːs/ <groß> (3 changes)
@@ -3061,7 +3064,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 ʦwˈei̯nʦuɡ > ʦwˈei̯nʦəɡ	Unstressed vowels reduce to schwa
 ʦwˈei̯nʦəɡ > ʦwˈei̯nʦəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-ʦwˈei̯nʦəɡ̊ > ʦwˈei̯nʦiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+ʦwˈei̯nʦəɡ̊ > ʦwˈei̯nʦiɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: NEW HIGH GERMAN
 ʦwˈei̯nʦiɡ̊ > ʦʋˈei̯nʦiɡ̊	/w/ > /ʋ/
 STAGE 4: HIGH FRANCONIAN

@@ -1,6 +1,6 @@
-Old High German > Pennsylvania German: 51.6% [147/285]
+Old High German > Pennsylvania German: 52.3% [149/285]
 Average 4.7 innovations
-Average similarity of predicted forms to etyma: 84.03%
+Average similarity of predicted forms to etyma: 84.27%
 
 Pennsylvania German phones: 23 consonants, 19 vowels
 Consonants: b, b̥, d, d̥, f, h, j, k, l, l̩, m, n, s, x, ç, ŋ, ɡ, ɡ̊, ɣ, ɾ, ʃ, ʋ, ʦ
@@ -794,7 +794,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 hˈei̯lɑɡ > hˈei̯ləɡ	Unstressed vowels reduce to schwa
 hˈei̯ləɡ > hˈei̯ləɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-hˈei̯ləɡ̊ > hˈei̯liɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+hˈei̯ləɡ̊ > hˈei̯liɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: NEW HIGH GERMAN
 hˈei̯liɡ̊ > hˈeːliɡ̊	/ei̯/ > /eː/
 STAGE 4: RHINE FRANCONIAN
@@ -824,7 +824,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 hˈonɑɡ > hˈonəɡ	Unstressed vowels reduce to schwa
 hˈonəɡ > hˈonəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-hˈonəɡ̊ > hˈoniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+hˈonəɡ̊ > hˈoniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 3: RHINE FRANCONIAN
 hˈoːniɡ̊ > hˈoːnɪɡ̊	Short high and mid vowels laxen and/or lower
@@ -854,12 +854,14 @@ hˈei̯bt > hˈei̯bd	Binnendeutsche Konsonantenschwächung: all plosives become
 hˈei̯bd > hˈei̯bd̥	Allophonic final obstruent devoicing
 hˈei̯bd̥		Final form
 
-<Old High German "hear": /hˈoːrən/ <hôren>
+<Old High German "hear": /hˈoːren/ <hôren>
 	>Pennsylvania German: */hˈoːɾə/ - /hˈeːɾə/ <heere> [-0.17]
-hˈoːrən		Etymon
-STAGE 1: RHINE FRANCONIAN
+hˈoːren		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+hˈoːren > hˈoːrən	Unstressed vowels reduce to schwa
+STAGE 2: RHINE FRANCONIAN
 hˈoːrən > hˈoːrə	Loss of word-final /n/ after vowels
-STAGE 2: PENNSYLVANIA GERMAN
+STAGE 3: PENNSYLVANIA GERMAN
 hˈoːrə > hˈoːɾə	/r/ > /ɾ/
 hˈoːɾə		Final form
 
@@ -1028,14 +1030,16 @@ STAGE 2: RHINE FRANCONIAN
 kʰnˈiə̯ > kʰnˈiː	/iə̯, uə̯/ > /iː, uː/
 kʰnˈiː		Final form
 
-<Old High German "come": /kʰwˈɛmən/ <quëmen>
+<Old High German "come": /kʰwˈɛmen/ <quëmen>
 	>Pennsylvania German: */kʰʋˈɛːmə/ - /kˈʊmə/ <kumme> [-0.5]
-kʰwˈɛmən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
+kʰwˈɛmen		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+kʰwˈɛmen > kʰwˈɛmən	Unstressed vowels reduce to schwa
+STAGE 2: EARLY NEW HIGH GERMAN
 kʰwˈɛmən > kʰwˈɛːmən	Stressed short vowels lengthen in open syllables
-STAGE 2: NEW HIGH GERMAN
+STAGE 3: NEW HIGH GERMAN
 kʰwˈɛːmən > kʰʋˈɛːmən	/w/ > /ʋ/
-STAGE 3: RHINE FRANCONIAN
+STAGE 4: RHINE FRANCONIAN
 kʰʋˈɛːmən > kʰʋˈɛːmə	Loss of word-final /n/ after vowels
 kʰʋˈɛːmə		Final form
 
@@ -1087,7 +1091,7 @@ kʰˈyniŋɡ > kʰˈyniɡ	/niŋɡ/ suffix > /niɡ/
 kʰˈyniɡ > kʰˈynəɡ	Unstressed vowels reduce to schwa
 kʰˈynəɡ > kʰˈynəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-kʰˈynəɡ̊ > kʰˈyniɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+kʰˈynəɡ̊ > kʰˈyniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 kʰˈyniɡ̊ > kʰˈyːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 3: RHINE FRANCONIAN
 kʰˈyːniɡ̊ > kʰˈyːnɪɡ̊	Short high and mid vowels laxen and/or lower
@@ -1176,20 +1180,6 @@ kˈʊnən > kˈʊnə	Loss of word-final /n/ after vowels
 kˈʊnə > ɡˈʊnə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 ɡˈʊnə		Final form
 
-<Old High German "leaf": /lou̯b/ <loub>
-	>Pennsylvania German: */lɔːb̥/ - /lˈɔːb̥/ <Laab> [-0.17]
-lou̯b		Etymon
-STAGE 1: MIDDLE HIGH GERMAN
-lou̯b > lou̯b̥	Allophonic final obstruent devoicing
-STAGE 2: EARLY NEW HIGH GERMAN
-lou̯b̥ > lau̯b̥	/ou̯/ > /au̯/
-STAGE 3: RHINE FRANCONIAN
-lau̯b̥ > laːb̥	/au̯/ > /aː/
-STAGE 4: PENNSYLVANIA GERMAN
-laːb̥ > lɑːb̥	/aː/ merged with /ɑː/
-lɑːb̥ > lɔːb̥	/ɑː/ > /ɔː/
-lɔːb̥		Final form
-
 <Old High German "beloved": /lˈio̯b/ <liob>
 	>Pennsylvania German: /lˈiːb̥/ <lieb> (3 changes)
 lˈio̯b		Etymon
@@ -1244,6 +1234,20 @@ lˈɛɪ̯xt > lˈaɪ̯xt	/ɛɪ̯/ > /aɪ̯/
 lˈaɪ̯xt > lˈaɪ̯xd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 lˈaɪ̯xd > lˈaɪ̯xd̥	Allophonic final obstruent devoicing
 lˈaɪ̯xd̥		Final form
+
+<Old High German "leaf": /lˈou̯b/ <loub>
+	>Pennsylvania German: /lˈɔːb̥/ <Laab> (5 changes)
+lˈou̯b		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+lˈou̯b > lˈou̯b̥	Allophonic final obstruent devoicing
+STAGE 2: EARLY NEW HIGH GERMAN
+lˈou̯b̥ > lˈau̯b̥	/ou̯/ > /au̯/
+STAGE 3: RHINE FRANCONIAN
+lˈau̯b̥ > lˈaːb̥	/au̯/ > /aː/
+STAGE 4: PENNSYLVANIA GERMAN
+lˈaːb̥ > lˈɑːb̥	/aː/ merged with /ɑː/
+lˈɑːb̥ > lˈɔːb̥	/ɑː/ > /ɔː/
+lˈɔːb̥		Final form
 
 <Old High German "leap": /lˈou̯fɑn/ <loufan>
 	>Pennsylvania German: /lˈɔːfə/ <laafe> (6 changes)
@@ -2734,19 +2738,15 @@ STAGE 5: PENNSYLVANIA GERMAN
 ʋˈɛːdɑ		Final form
 
 <Old High German "way": /wˈɛɡ/ <weg>
-	>Pennsylvania German: */ʋˈaɪ̯ɡ̊/ - /ʋˈeːɡ̊/ <Weg> [-0.43]
+	>Pennsylvania German: */ʋˈɛːɡ̊/ - /ʋˈeːɡ̊/ <Weg> [-0.17]
 wˈɛɡ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 wˈɛɡ > wˈɛɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-wˈɛɡ̊ > wˈiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-wˈiɡ̊ > wˈiːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
+wˈɛɡ̊ > wˈɛːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
 STAGE 3: NEW HIGH GERMAN
-wˈiːɡ̊ > ʋˈiːɡ̊	/w/ > /ʋ/
-STAGE 4: RHINE FRANCONIAN
-ʋˈiːɡ̊ > ʋˈɛɪ̯ɡ̊	/iː/ > /ɛɪ̯/
-ʋˈɛɪ̯ɡ̊ > ʋˈaɪ̯ɡ̊	/ɛɪ̯/ > /aɪ̯/
-ʋˈaɪ̯ɡ̊		Final form
+wˈɛːɡ̊ > ʋˈɛːɡ̊	/w/ > /ʋ/
+ʋˈɛːɡ̊		Final form
 
 <Old High German "great": /ɡrˈoːs̻/ <grôȥ>
 	>Pennsylvania German: /ɡɾˈoːs/ <grooss> (2 changes)
@@ -2906,7 +2906,7 @@ STAGE 1: MIDDLE HIGH GERMAN
 ʦwˈei̯nʦuɡ > ʦwˈei̯nʦəɡ	Unstressed vowels reduce to schwa
 ʦwˈei̯nʦəɡ > ʦwˈei̯nʦəɡ̊	Allophonic final obstruent devoicing
 STAGE 2: EARLY NEW HIGH GERMAN
-ʦwˈei̯nʦəɡ̊ > ʦwˈei̯nʦiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+ʦwˈei̯nʦəɡ̊ > ʦwˈei̯nʦiɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: NEW HIGH GERMAN
 ʦwˈei̯nʦiɡ̊ > ʦwˈeːnʦiɡ̊	/ei̯/ > /eː/
 ʦwˈeːnʦiɡ̊ > ʦʋˈeːnʦiɡ̊	/w/ > /ʋ/
@@ -3051,7 +3051,7 @@ STAGE 1: NEW HIGH GERMAN
 ˈeːx		Final form
 
 <Old High German "edge": /ˈekkɑ/ <ecka>
-	>Pennsylvania German: */ˈɪɡ̊/ - /ˈɛɡ̊/ <Eck> [-0.25]
+	>Pennsylvania German: /ˈɛɡ̊/ <Eck> (6 changes)
 ˈekkɑ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 ˈekkɑ > ˈekkə	Unstressed vowels reduce to schwa
@@ -3060,11 +3060,9 @@ STAGE 2: NEW HIGH GERMAN
 STAGE 3: RHINE FRANCONIAN
 ˈekə > ˈɛkə	Short high and mid vowels laxen and/or lower
 ˈɛkə > ˈɛk	Final /ə/ lost
-ˈɛk > ˈik	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-ˈik > ˈɪk	Short high and mid vowels laxen and/or lower
-ˈɪk > ˈɪɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ˈɪɡ > ˈɪɡ̊	Allophonic final obstruent devoicing
-ˈɪɡ̊		Final form
+ˈɛk > ˈɛɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+ˈɛɡ > ˈɛɡ̊	Allophonic final obstruent devoicing
+ˈɛɡ̊		Final form
 
 <Old High German "bee": /ˈimbi/ <imbi>
 	>Pennsylvania German: */ˈɪmə/ - /ˈiːm/ <Iem> [-0.75]

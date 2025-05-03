@@ -239,13 +239,13 @@ def toMiddleHighGerman(word, pos='', **kwargs):
         word.sub(r'niŋɡ(̊)?$', r'niɡ\1', description='/niŋɡ/ suffix > /niɡ/')
 
     # Unstressed vowels reduce to /ə/
-    if not word.in_region(WestCentralGermany, Bavaria, Switzerland):
+    if not word.in_region(WestCentralGermany, Bavaria):
         word.multisub(
             patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', 'ːə'],
             repls=[r'ə', 'ə', 'ː'],
             exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
             description='Unstressed vowels reduce to schwa')
-    elif word.in_region(Bavaria, Switzerland): # except <a>
+    elif word.in_region(Bavaria): # except <a>
         vowels_to_reduce = vowels.replace('ɑ', '')
         word.multisub(
             patterns=[rf'(?<!ˈ)[{vowels_to_reduce}]ː?(?!(.̯)|[̯̃])', 'ə+', 'ːə'],
@@ -308,7 +308,7 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
     word.set_stage('Early New High German')
     word.end_rule('High German umlaut')
     # /ə/ > /i/ adjacent to palatals/velars
-    word.set_rule(patterns=[r'[eɛə](?=[kɡŋç]̊?$)'], repls=['i'], description='/e~ɛ~ə/ > /i/ adjacent to velars', uncertain=True)
+    word.set_rule(patterns=[r'ə(?=[kɡŋç]̊?$)'], repls=['i'], description='/ə/ > /i/ adjacent to velars', uncertain=True)
     # /ə/ elided between licit consonants
     word.sub(rf'([{vowels}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])',
              r'\1\2',
@@ -1443,9 +1443,12 @@ def toSwissGerman(word, pos='', **kwargs):
     # Short /e, i/ and /iə̯/. round to /ø, y, yː/ adjacent to labials (and velars?)
     # /iə̯/ > /yə̯/ > /yː/
     word.multisub(
-        patterns=[r'([ʋvf]r?ˈ?)[eɛ](?!ː|[rnŋ]|i̯)', r'([ʋvf]r?ˈ?)i(?!ː|[rnŋ]|i̯)', 'iə̯(?=[wʋvfmɡ]|$)'],
-        repls=[r'\1ø', r'\1y', 'yə̯'],
-        description='Short /e, i/ and /iə̯/. round to /ø, y, yə̯/ adjacent to labials'
+        patterns=[r'((?<!p͡)[ʋvf][lr]?ˈ?)[eɛ](?!ː|[rnŋ]|i̯)',
+                  r'((?<!p͡)[ʋvf][lr]?ˈ?)i(?!ː|[rnŋ]|i̯)',
+                  r'((?<!p͡)[ʋvf][lr]?ˈ?)iə̯(?=[wʋvfmɡ]|$)',
+                  ],
+        repls=[r'\1ø', r'\1y', r'\1yə̯'],
+        description='Short /e, i/ and /iə̯/ round to /ø, y, yə̯/ adjacent to labials'
     )
     # /yə̯/ > /yː/ in certain contexts (labials, /r/, /g/, word finally?)
     word.sub('yə̯(?=[wʋvfmɡr]|$)', 'yː', description='/yə̯/ > /yː/')
@@ -1475,13 +1478,16 @@ def toSwissGerman(word, pos='', **kwargs):
             '^f', '^s', '^ʃ(?![ptk])', '^χ', 
             '(?<![fp͡])f(?!f)', '(?<![sχ])s(?![sptk])', '(?<!ʃ)ʃ(?![ʃptk])', '(?<![kχ͡])χ(?![χsptk])',
             'ff','ss', 'ʃʃ', 'χχ',
+            #r'([^psʃ])p(?!(p|͡f|$))', r'([^tsʃ])t(?!t|$)', r'([^ksʃ])k(?!k|͡χ|$)',
+            'nt',
             'pp', 'tt', 'kk',
-            #'(?<!p)p(?!(p|͡f)$', '(?<!t)t(?!t$)', '(?<!k)k(?!k|͡χ)',
             ],
         repls=[
             'v̥', 'z̥', 'ʒ̊', 'ɣ̊',
             'v̥', 'z̥', 'ʒ̊', 'ɣ̊',
             'f', 's', 'ʃ', 'χ',
+            #r'\1b̥', r'\1d̥', r'\1ɡ̊',
+            'nd̥',
             'p', 't', 'k',
             ],
         description='Swiss German fortis/lenis realignment'
@@ -1493,11 +1499,8 @@ def toSwissGerman(word, pos='', **kwargs):
     word.sub_nsyl(r'([ɑɒaæ])(?=[bdɡzlrmn][̥̊]$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /e, ei̯/ > /æ(ː), æi̯/
-    word.multisub(
-        patterns=['e(i̯|j+)', 'e(?!ː)'],
-        repls=['æi̯', 'æ'],
-        description='/e, ei̯/ > /æ, æi̯/'
-    )
+    word.sub('e(i̯|j+)', 'ɛi̯', description='/ei̯/ > /ɛi̯/')
+    word.sub_syl('e(?![ː̯])', 'ɛ', syl_type='CLOSED', description='/e/ > /ɛ/ in closed syllables')
     word.sub('ɛ', 'æ')
     
     # /oː/ > /ɒː/ before /r, l/

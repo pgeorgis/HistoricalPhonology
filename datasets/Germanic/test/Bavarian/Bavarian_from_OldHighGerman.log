@@ -1,6 +1,6 @@
-Old High German > Bavarian: 51.0% [133/261]
+Old High German > Bavarian: 51.7% [135/261]
 Average 4.2 innovations
-Average similarity of predicted forms to etyma: 85.98%
+Average similarity of predicted forms to etyma: 86.14%
 
 Bavarian phones: 22 consonants, 27 vowels
 Consonants: b̥, b̥͡v̥, d̥, f, h, j, kʰ, l, l̩, m, n, n̩, r, s, x, ç, ŋ, ɡ̊, ʃ, ʋ, ʦ, β
@@ -722,10 +722,12 @@ hˈey̯b̥t > hˈei̯b̥t	Short /y/ merges with /i/
 hˈei̯b̥t > hˈei̯b̥d̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 hˈei̯b̥d̥		Final form
 
-<Old High German "hear": /hˈoːrən/ <hôren>
+<Old High German "hear": /hˈoːren/ <hôren>
 	>Bavarian: */hˈoːrə/ - /hˈeːɐn/ <hean> [-0.5]
-hˈoːrən		Etymon
-STAGE 1: BAVARIAN
+hˈoːren		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+hˈoːren > hˈoːrən	Unstressed vowels except <a> reduce to schwa
+STAGE 2: BAVARIAN
 hˈoːrən > hˈoːrə	Loss of word-final /n/ after vowels
 hˈoːrə		Final form
 
@@ -870,12 +872,14 @@ kʰnˈiə̯ > kʰnˈiɐ̯	Bavarian diphthong shifts: /ei̯, ao̯, uə̯, yə̯~i
 kʰnˈiɐ̯ > ɡ̊nˈiɐ̯	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 ɡ̊nˈiɐ̯		Final form
 
-<Old High German "come": /kʰwˈɛmən/ <quëmen>
+<Old High German "come": /kʰwˈɛmen/ <quëmen>
 	>Bavarian: */ɡ̊ʋˈɛmə/ - /kʰˈema~kʰˈuma/ <kemma~kumma> [-0.71]
-kʰwˈɛmən		Etymon
-STAGE 1: UPPER GERMAN
+kʰwˈɛmen		Etymon
+STAGE 1: MIDDLE HIGH GERMAN
+kʰwˈɛmen > kʰwˈɛmən	Unstressed vowels except <a> reduce to schwa
+STAGE 2: UPPER GERMAN
 kʰwˈɛmən > kʰʋˈɛmən	/w/ > /ʋ/
-STAGE 2: BAVARIAN
+STAGE 3: BAVARIAN
 kʰʋˈɛmən > ɡ̊ʋˈɛmən	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 ɡ̊ʋˈɛmən > ɡ̊ʋˈɛmə	Loss of word-final /n/ after vowels
 ɡ̊ʋˈɛmə		Final form
@@ -918,7 +922,7 @@ kʰˈuniŋɡ > kʰˈyniŋɡ	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø,
 kʰˈyniŋɡ > kʰˈyniɡ	/niŋɡ/ suffix > /niɡ/
 kʰˈyniɡ > kʰˈynəɡ	Unstressed vowels except <a> reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-kʰˈynəɡ > kʰˈyniɡ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+kʰˈynəɡ > kʰˈyniɡ	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: UPPER GERMAN
 kʰˈyniɡ > kʰˈyniɡ̊	Loss of voicing distinction on stops
 STAGE 4: BAVARIAN
@@ -997,17 +1001,6 @@ kˈunnɑn > kʰˈunnɑn	Initial /k/ is aspirated
 kʰˈunnɑn > kʰˈunnɑ	Loss of word-final /n/ after vowels
 kʰˈunnɑ		Final form
 
-<Old High German "leaf": /lou̯b/ <loub>
-	>Bavarian: */laːb̥/ - /lˈaːb̥/ <Lààb> [-0.17]
-lou̯b		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-lou̯b > lau̯b	/ou̯/ > /au̯/
-STAGE 2: UPPER GERMAN
-lau̯b > lau̯b̥	Loss of voicing distinction on stops
-STAGE 3: BAVARIAN
-lau̯b̥ > laːb̥	/au̯/ > /aː/ before labials
-laːb̥		Final form
-
 <Old High German "beloved": /lˈio̯b/ <liob>
 	>Bavarian: /lˈiɐ̯b̥/ <lieb> (3 changes)
 lˈio̯b		Etymon
@@ -1062,6 +1055,17 @@ lˈiːxt > lˈiːçt	/x/ > /ç/ except adjacent to back vowels
 lˈiːçt > lˈai̯çt	Long vowels become diphthongs: /iː, uː/ > /ai̯, au̯/
 lˈai̯çt > lˈai̯çd̥	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 lˈai̯çd̥		Final form
+
+<Old High German "leaf": /lˈou̯b/ <loub>
+	>Bavarian: /lˈaːb̥/ <Lààb> (3 changes)
+lˈou̯b		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+lˈou̯b > lˈau̯b	/ou̯/ > /au̯/
+STAGE 2: UPPER GERMAN
+lˈau̯b > lˈau̯b̥	Loss of voicing distinction on stops
+STAGE 3: BAVARIAN
+lˈau̯b̥ > lˈaːb̥	/au̯/ > /aː/ before labials
+lˈaːb̥		Final form
 
 <Old High German "leap": /lˈou̯fɑn/ <loufan>
 	>Bavarian: */lˈaːfn̩/ - /lˈaffa/ <laffa> [-0.43]
@@ -1448,15 +1452,14 @@ rˈiɡ̊ɡ̊ > rˈiɡ̊	Loss of gemination except intervocalically
 rˈiɡ̊		Final form
 
 <Old High German "rain": /rˈɛɡɑn/ <regan>
-	>Bavarian: */rˈiŋ/ - /rˈeŋ/ <Reng> [-0.25]
+	>Bavarian: */rˈɛŋ/ - /rˈeŋ/ <Reng> [-0.25]
 rˈɛɡɑn		Etymon
 STAGE 1: UPPER GERMAN
 rˈɛɡɑn > rˈɛɡ̊ɑn	Loss of voicing distinction on stops
 STAGE 2: BAVARIAN
 rˈɛɡ̊ɑn > rˈɛɡ̊n̩	Unstressed vowels dropped between an oral obstruent and a sonorant
 rˈɛɡ̊n̩ > rˈɛŋ	Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
-rˈɛŋ > rˈiŋ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-rˈiŋ		Final form
+rˈɛŋ		Final form
 
 <Old High German "ship": /skˈif/ <skif>
 	>Bavarian: */ʃˈif/ - /ʃˈiːf/ <Schiif> [-0.2]
@@ -2190,14 +2193,12 @@ STAGE 2: BAVARIAN
 ʋˈɛd̥ɐ		Final form
 
 <Old High German "way": /wˈɛɡ/ <weg>
-	>Bavarian: */ʋˈiɡ̊/ - /ʋˈeːɡ̊/ <Weg> [-0.33]
+	>Bavarian: */ʋˈɛɡ̊/ - /ʋˈeːɡ̊/ <Weg> [-0.33]
 wˈɛɡ		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-wˈɛɡ > wˈiɡ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-STAGE 2: UPPER GERMAN
-wˈiɡ > ʋˈiɡ	/w/ > /ʋ/
-ʋˈiɡ > ʋˈiɡ̊	Loss of voicing distinction on stops
-ʋˈiɡ̊		Final form
+STAGE 1: UPPER GERMAN
+wˈɛɡ > ʋˈɛɡ	/w/ > /ʋ/
+ʋˈɛɡ > ʋˈɛɡ̊	Loss of voicing distinction on stops
+ʋˈɛɡ̊		Final form
 
 <Old High German "great": /ɡrˈoːs̻/ <grôȥ>
 	>Bavarian: */ɡ̊rˈoːs/ - /ɡ̊rˈou̯s/ <grous> [-0.25]
@@ -2340,7 +2341,7 @@ STAGE 2: BAVARIAN
 STAGE 1: MIDDLE HIGH GERMAN
 ʦwˈei̯nʦuɡ > ʦwˈei̯nʦəɡ	Unstressed vowels except <a> reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-ʦwˈei̯nʦəɡ > ʦwˈei̯nʦiɡ	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
+ʦwˈei̯nʦəɡ > ʦwˈei̯nʦiɡ	/ə/ > /i/ adjacent to velars [UNCERTAIN]
 STAGE 3: UPPER GERMAN
 ʦwˈei̯nʦiɡ > ʦʋˈei̯nʦiɡ	/w/ > /ʋ/
 ʦʋˈei̯nʦiɡ > ʦʋˈei̯nʦiɡ̊	Loss of voicing distinction on stops
@@ -2470,14 +2471,13 @@ STAGE 1: BAVARIAN
 ˈoɐ̯x		Final form
 
 <Old High German "edge": /ˈekkɑ/ <ecka>
-	>Bavarian: */ˈiɡ̊/ - /ˈeɡ̊/ <Egg> [-0.25]
+	>Bavarian: /ˈeɡ̊/ <Egg> (3 changes)
 ˈekkɑ		Etymon
 STAGE 1: BAVARIAN
 ˈekkɑ > ˈekk	Loss of final unstressed vowels
 ˈekk > ˈeɡ̊ɡ̊	Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
 ˈeɡ̊ɡ̊ > ˈeɡ̊	Loss of gemination except intervocalically
-ˈeɡ̊ > ˈiɡ̊	/e~ɛ~ə/ > /i/ adjacent to velars [UNCERTAIN]
-ˈiɡ̊		Final form
+ˈeɡ̊		Final form
 
 <Old High German "bee": /ˈimbi/ <imbi>
 	>Bavarian: */ˈimb̥/ - /ˈimb̥m/ <Imbbm> [-0.17]

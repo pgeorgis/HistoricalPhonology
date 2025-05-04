@@ -1,0 +1,412 @@
+import os
+import re
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from phonUtils.initPhoneData import nasals
+from phonUtils.phonTransforms import finalDevoicing
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, consonants, obstruents, sonorants
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
+from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia
+
+
+def toProtoNorse(word, pos='', **kwargs):
+    word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
+
+    # Vowel changes before /x/
+    word.multisub(
+        patterns=['iː?(?=[hx])', '(u|ɑu̯)(?=[hx])', 'ɑi̯(?=[hx])'],
+        repls=['eː', 'oː', 'ɑː'],
+        description='Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/'
+    )
+
+    # /x/ > /h/, then lost everywhere but word-initially
+    # Labialized /xʷ/ remains distinct as /xw/
+    word.sub('x(?!ʷ)', 'h', description='/x/ > /h/')
+    word.sub('xʷ', 'xw')
+    word.sub(rf'([^ː̯])h([{obstruents}])', r'\1\2\2', description='Loss of non-initial /h/ with gemination of following obstruent')
+    word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
+
+    # /b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal
+    word.multisub(
+        patterns=[r'([bβ])(ː|\1)', rf'(?<=[{nasals}])[bβ]', rf'([{vowels}][ː̯̃]?)[bβ](?=ˈ?[{vowels}])',
+                  r'([dð])(ː|\1)', rf'(?<=[{nasals}])[dð]', rf'([{vowels}][ː̯̃]?)[dð](?=ˈ?[{vowels}])',
+                  r'([ɡɣ])(ː|\1)', rf'(?<=[{nasals}])[ɡɣ]', rf'([{vowels}][ː̯̃]?)[ɡɣ](?=ˈ?[{vowels}])',
+                  ],
+        repls=['bb', 'b', r'\1β', 'dd', 'd', r'\1ð', 'ɡɡ', 'ɡ', r'\1ɣ'],
+        description='/b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal')
+
+    # Word-final /b, d, ɡ/ are devoiced and merged with /p, t, k/
+    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ'], description='Word-final /b, d, ɡ/ are devoiced and merged with /p, t, k/')
+
+    # /z/ > /ʀ/
+    word.multisub(
+        patterns=['z(?!$)', 'z$', '(?<=[ptkfɸθ])s$'],
+        repls=['ʀ', 'ʀ̥', 'ʀ̥'],
+        description='/z/ > /ʀ/')
+
+    # /ɸ, β/ > /f, v/
+    word.multisub(
+        patterns=['ɸ', 'β'],
+        repls=['f', 'v'],
+        description='/ɸ, β/ > /f, v/')
+
+    # Postvocalic /f, θ/ are voiced to /v, ð/
+    word.multisub(
+        patterns=[rf'([{sonorants}][ː̯̃]?)θ(?!$)',
+                  rf'([{sonorants}][ː̯̃]?)f(?!$)'],
+        repls=[r'\1ð', r'\1v'],
+        description='Post-sonorant /f, θ/ voiced to /v, ð/'
+    )
+
+    # Loss of /-(j)ɑ̃/ suffix
+    #word.sub(fr'(ɑ̃|(?<=[{vowels}])(ː̯)?jɑ̃)$', r'\2', description='Loss of  /-ɑ̃/ suffix')
+    word.multisub(
+        patterns=[rf'([{vowels}][ː̯]*)jɑ̃', 'ɑ̃$'],
+        repls=[r'\1', ''],
+        description='Loss of /-(j)ɑ̃/ suffix'
+    )
+
+    # /-ɔ̃/ suffix becomes /-ɑ/
+    word.sub('ɔ̃$', 'ɑ', description='/-ɔ̃/ suffix becomes /-ɑ/')
+
+    # Word final /-ij/ reduces to /i/
+    #word.sub('ij$', 'i', description='Word final /ij/ reduces to /i/')
+
+    # Appearance of umlauts: i-umlaut, a-umlaut, u-umlaut
+    # Simultaneous i-umlaut + u-umlaut of /a/ > /œ/, e.g. gøra (gjǫra, geyra) < Proto-Germanic *garwijaną, søkkva < *sankwijaną
+    word.set_rule(
+        patterns=[rf'ɑ(?=(ː?[{consonants}]*([iu](?!̯)|[jw]))){2,}'],
+        repls=[r'œ'],
+        description='Simultaneous i-umlaut + u-umlaut of /a/ > /œ/'
+    )
+    # i-umlaut (c. 500 CE)
+    for i in range(2):
+        word.set_rule(
+            patterns=[rf'ɑ(ː)?u̯(?=[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))',
+                    rf'ɑ(?=ː?[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))',
+                    rf'ɔ(?=ː?[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))',
+                    rf'u(?=[{consonants}]*[eɛ]*[{consonants}]*(i(?!̯)|j))'],
+            repls=[r'ø\1y̯', 'ɛ', 'ø', 'y'],
+            id='Norse i-umlaut',
+            immediate=True,
+            description='Proto-Norse i-umlaut: /ɑ, ɔ, u, ɑu̯/ > /ɛ, ø, y, øy̯/ when /i, j/ follow in the next syllable'
+        )
+    word.end_rule('Norse i-umlaut')
+
+    # Final short /ɔ/ becomes /u/
+    word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
+    # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
+    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
+
+    # Elsewhere /ɔ/ > /o/
+    word.sub('ɔ', 'o', description='/ɔ/ > /o/')
+
+    # /w/ in coda lost and lengthens preceding vowel
+    word.sub_syl(rf'(?<=[{vowels}̯])ː?w([^{vowels}ˈ])*$', r'ː\1', syl_type='ALL', description='/w/ in coda lost and lengthens preceding vowel')
+
+    # /iu̯/ > /yː/ (when? does following /j/ get consumed also?)
+    word.sub('iu̯j?', 'yː', description='/iu̯/ > /yː/')
+
+    # /VwV/ > /Vː/
+    word.sub(rf'([{vowels}])w\1', r'\1ː', description='/VwV/ > /Vː/')
+
+    # Feminine nouns lose inflectional /-ʀ/, unless immediately preceded by a stressed vowel
+    if word.pos == 'NOUN_FEM':
+        word.sub('ʀ̥$', '',
+                 exception=[rf'ˈ([{vowels}]ː?([{vowels}]̯)?)$'],
+                 description='Feminine nouns lose inflectional /-ʀ/')
+
+    # Loss of labialized series of consonants
+    word.sub('ʷ', '', description='Loss of labialized series of consonants')
+
+    return word
+
+
+def toOldNorse(word, pos='', **kwargs):
+
+    word.set_stage('Old Norse') # c. 800 CE
+
+    # Non-initial /wo, wɔ/ > /ø, œ/
+    word.multisub(
+        patterns=[r'(?<=.)w(ˈ)?o', r'(?<=.)w(ˈ)?ɔ'],
+        repls=[r'\1ø', r'\1œ'],
+        syl_type='ALL',
+        description='Non-initial /wo, wɔ/ > /ø, œ/'
+    )
+    # /w/ lost before rounded vowels
+    word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
+    # /w/ lost before another consonant
+    word.sub(rf'w(?=[{consonants}])', '', description='/w/ lost before another consonant')
+    # Word-initial /j/ lost
+    word.sub('^j', '', description='Word-initial /j/ lost')
+
+    # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
+    word.multisub(
+        patterns=['jj$', 'jj', 'ww'],
+        repls=['ɡɡ', 'ɡɡj', 'ɡɡv'],
+        description="Holtzmann's Law: /jj, ww/ > /ɡɡ(j), ɡɡv/"
+    )
+
+    # /ɣ/ > /ɡ/ word-initially
+    word.sub('^ɣ', 'ɡ', description='/ɣ/ > /ɡ/ word-initially')
+    # /ɣj/ > /ɡɡ/
+    word.sub('ɣj', 'ɡɡ')
+
+    # Nasals lost preceding certain consonants
+    # Nasalizes and lengthens vowel (before fricatives?), geminates following /k/ (stops?)
+    word.multisub(
+        patterns=[rf'ː?([{nasals}])([k])', rf'ː?([{nasals}])([s])'],
+        repls=[r'̃\2\2', r'̃ː\2'],
+        description='Nasals lost preceding certain consonants: /VNC/ > /ṼCC, ṼːC/'
+    )
+
+    # /-n/ of verbal infinitives is lost
+    if word.pos == 'VERB':
+        word.sub('(ij)?[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
+        word.sub('ɑɑ', 'ɑː')
+    # /n/ also lost in syllable coda and lengthens preceding vowel
+    #word.sub_syl(rf'(?<=[{vowels}])n$', 'ː', syl_type='CLOSED', description='/n/ lost in syllable coda and lengthens preceding vowel')
+    # /n/ lost word-finally and lengthens preceding vowel
+    word.sub(rf'(?<=[{vowels}])n$', 'ː', description='/n/ lost word-finally and lengthens preceding vowel')
+
+    # Irregularity: <bátr> loaned from Old English <bāt>
+    word.add_irregularity(
+        etymons=["bˈɑi̯tɑz"],
+        patterns=["ɑi̯"],
+        repls=["ɑː"],
+        description="Loaned from Old English <bāt>"
+    )
+
+    # /ɑi̯/ > /ɛi̯/
+    word.sub('ɑi̯', 'ɛi̯')
+
+    # Unstressed /ɛ/ raised to /i/ (needed for <faðir>, <bróðir>, <móðir>)
+    word.sub('(?<!ˈ)ɛ', 'i', description='Unstressed /ɛ/ raised to /i/', uncertain=True)
+
+    # Norse u-umlaut, r-umlaut, and vowel breaking appear to have occurred in different sequences in East vs. West Old Norse
+    # u-umlaut primarily occurs in Old West Norse (seems to emerge earlier than in the Eastern dialect), only sparse examples in Old East Norse, e.g. Swedish <jord>, <mjölk>
+    # r-umlaut occurs after u-umlaut
+    def Norse_U_umlaut():
+        word.set_rule(
+            patterns=[rf'i(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    rf'ɛ(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    rf'ɑ(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    rf'ɑu̯(?=ː?[{consonants}]*(u(?!̯)|w))',
+                    ],
+            repls=['y', 'ø', 'ɔ', 'ɒu̯'],
+            id='Norse u-umlaut',
+            description='Proto-Norse u-umlaut: /i, e, ɑ, ɑu̯/ > /y, ø, ɔ, ɒu̯/ when /u, w/ follow in the next syllable'
+        )
+
+    def Norse_R_umlaut():
+        # ʀ-umlaut also primarily in OWN
+        word.multisub(
+            patterns=[rf'ˈɑ(ː)?u̯(?=ʀ)',
+                      rf'ˈɑ(?=ʀ)',
+                      rf'ˈu(?=ː?ʀ)',
+                      ],
+            repls=[r'ˈø\1y̯', 'ˈɛ', 'ˈy'],
+            #id='Norse ʀ-umlaut',
+            description='Proto-Norse ʀ-umlaut: /u, ɑ, ɑu̯/ > /y, ɛ, øy̯/ when immediately followed by Runic /ʀ/'
+        )
+
+    # Vowel breaking: front vowel split into a semivowel-vowel sequence before a back vowel in the following syllable; blocked by preceding /w, l, ʀ/
+    def Norse_vowel_breaking():
+        word.multisub(
+            patterns=[rf'(?<![wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*r[{consonants}]*[ɑoɔu](?!̯))',
+                      rf'([^wlʀˈ])(ˈ)?e(?=ː?[{consonants}]*[ɑoɔu](?!̯))',
+                      ],
+            repls=[r'j\1ɑ', r'\1j\2ɑ'],
+            description='Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable'
+        )
+        word.sub(r'(ˈ)?eu̯', r'j\1ɒu̯', description='Vowel breaking: /eu̯/ > /jɒu̯/')
+
+    # Old West Norse
+    if word.in_region(WestScandinavia) and not word.in_region(EastScandinavia):
+        word.set_stage('Old West Norse')
+        Norse_U_umlaut()
+        # Vowel breaking
+         # Old West Norse: only /e/ breaks
+        Norse_vowel_breaking()
+        Norse_R_umlaut()
+
+    # Old East Norse
+    else:
+        word.set_stage('Old East Norse')
+
+        # Vowel breaking
+        # Old East Norse: both /e/ and /i/ break
+        # TODO what does /i/ break to? example?
+        Norse_vowel_breaking()
+        Norse_U_umlaut()
+
+    # Both dialects
+    # Most short unstressed vowels are lost
+    # exceptions:
+    #   - verbal infinitive /-ɑ/
+    #   - final /-ɑ/ on (feminine) nouns
+    #   - where an illegal consonant cluster would be produced: *ðr
+    if word.pos != 'VERB':
+        vowels_to_drop = re.sub('ɑ', '', vowels) # exclude /ɑ/ from elided vowels, except before inflectional /ʀ/
+        for i in range(2):
+            word.multisub(
+                patterns=[rf'(?<!ˈ)[{vowels_to_drop}]([{consonants}]+)([{vowels_to_drop}])',
+                        rf'(?<!ˈ)[{vowels_to_drop}](?!̃?[ː̯]|.̯)',
+                        rf'(?<!ˈ)([{vowels}])ʀ'
+                        ],
+                repls=[r'\1\2', '', 'ʀ'],
+                exception=[r'ðr',
+                           r'[pb]l$',
+                           r'[v][ðθ]',
+                           rf'[{consonants}][{consonants}][{consonants}][{consonants}]'],
+                description='Most short unstressed vowels are lost')
+
+            # Subsequent reduction of consonant clusters
+            # /ðs/ > /ds/ > /ts/
+            word.multisub(
+                patterns=[rf'ð([ln])(?!ˈ?[{vowels}])', rf'([{consonants}])j([ʀr]̥?)$', 'ðs'],
+                repls=[r'\1', r'\1\2', 'ʦ'],
+                description='Consonant cluster reduction'
+            )
+
+    # /w/ > /v/ (when?)
+    word.sub_syl(rf'(?<=^)([{consonants}])*w',
+                 r'\1v',
+                 syl_type='ALL',
+                 g_open=False,
+                 exception=['xv'],
+                 description='/w/ > /v/ in syllable onset')
+
+    # Assimilation or elision of inflectional /ʀ/
+    #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
+    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$',
+             r'\1\3\3',
+             description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
+    word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)(?<![lns])([lns])[rʀ]̥?$',
+             r'\1\2',
+             exception=[r'([lns])\1$'],
+             description='Inflectional /ʀ/ is elided after stem-final /l, n, s/ when short vowel is in accented syllable'
+    )
+
+    # Nasal vowels merge with oral vowels
+    word.sub('̃', '', description='Nasal vowels merge with oral vowels')
+
+    # Sequence of /h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ > /r̥, l̥, n̥/
+    word.set_rule(
+        patterns=[r'h([rln])'],
+        repls=[r'\1̥'],
+        id='sonorant devoicing',
+        description='/h/ plus sonorant yields voiceless sonorant: /hr, hl, hn/ > /r̥, l̥, n̥/')
+
+    if word.in_region(EastScandinavia):
+        # /ɑː/ > /ɔː/
+        word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
+        word.sub('uːʀ', 'oːʀ', description='/uː/ > /oː/ before /ʀ/')
+
+        # Loss of inflectional /ʀ/
+        # word.if_inhistory(
+        #     hist_patterns=[r'(z|(?<=[pfθtθkx])s)$'],
+        #     stage='Proto-Norse',
+        #     patterns=[r'ʀ$'],
+        #     repls=[''],
+        #     match=True,
+        #     description='Loss of inflectional /ʀ/')
+        word.sub('ʀ̥$', '', description='Loss of inflectional /ʀ/')
+        Norse_R_umlaut()
+
+        # Vowels lengthen if followed by only a single consonant
+        word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+        # /i/ lowers to /e/ before /m/ in closed syllables (needed for <fem>)
+        word.sub_syl(
+            rf'i(?=[m][^m{vowels}])',
+            'e',
+            syl_type='CLOSED',
+            use_context=True,
+            description='/i/ lowers to /e/ before /m/',
+            uncertain=True
+        )
+
+        # /eː/ > /ɛː/
+        word.sub('eː', 'ɛː')
+
+        # Monophthongization: /ɑu̯, øy̯/ > /øː/
+        word.sub('([ɑɒ]ː?u̯|øː?y̯)', 'øː', description='Monophthongization: /ɑu̯, øy̯/ > /øː/')
+        # /CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/
+        word.multisub(
+            patterns=[r'(?!^)([ʋvw])(ˈ)?e(?!r)', r'(?!^)([ʋvw])(ˈ)?ɛ(?!r)'],
+            repls=[r'\1\2o', r'\1\2ɔ'],
+            description='/CWe, CWɛ/ sequences round mid-vowel to /CWo, CWɔ/'
+        )
+        word.sub('ɛi̯', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
+
+        # /xw/ simplified to /w/
+        word.sub('xw', 'w', description='/xw/ simplified to /w/')
+
+        # Voiceless sonorants merged with voiced equivalents
+        word.sub(r'([mnŋɲlr])̥', r'\1', description='Voiceless sonorants merged with voiced equivalents')
+        word.end_rule('sonorant devoicing')
+
+
+    # /ʀ/ from former /z/ merged with /r/ (when? occurs earlier in Old East Norse than in Old West Norse)
+    word.sub('ʀ', 'r', description='/ʀ/ from Proto-Germanic /z/ merged with /r/')
+
+    if word.in_region(WestScandinavia) and not word.in_region(EastScandinavia):
+        # Palatalization of velars before front vowels in Old West Norse
+        word.multisub(
+            patterns=['k(?=ˈ?[jiɪeɛyʏæ])',
+                      r'([jiɪeɛyʏæ]ː?)([rl]̥?)?k(?!r?[̥̊]?$)',
+                    '(?<!ɡ)ɡ(?=ˈ?[jiɪeɛyʏæ])',
+                    'x(?=ˈ?[jiɪeɛyʏæ])',
+                    'h(?=j)',
+                    'ɣ(?=ˈ?[jiɪeɛyʏæ])',
+                    r'([cɟçʝ])j',
+                    r'ck',
+                    ],
+            repls=['c', r'\1\2c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1', r'cc'],
+            description='Palatalization of velars before front vowels'
+        )
+
+        # /ð/ must have been devoiced word-finally, unless immediately preceded by a vowel
+        # or else the next word won't produce <gull> 'gold'
+        word.sub(rf'(?<=[{consonants}])ð$', 'θ', exception=['rθ$'], description='/ð/ devoiced word-finally, unless immediately preceded by a vowel')
+
+        # Cluster simplification: /lθ, nθ/ > /ll, nn/
+        word.sub(r'([ln])θ', r'\1\1', description='Cluster simplification: /lθ, nθ/ > /ll, nn/')
+        # /lð, nð/ > /ld, nd/
+        word.sub(r'([ln])ð', r'\1d', description='/lð, nð/ > /ld, nd/')
+
+        # /ɒu̯/ > /oː/
+        word.sub('ɒu̯', 'oː')
+
+        # Geminate voiceless stops become preaspirated
+        word.multisub(
+            patterns=['pp', 'tt', 'kk'],
+            repls=['ʰpp', 'ʰtt', 'ʰkk'],
+            description='Geminate voiceless stops develop preaspiration'
+        )
+
+    # End umlaut rules
+    word.end_rule('Norse u-umlaut')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')
+
+    return word
+
+
+def ContinentalScandinavian(word, pos='', **kwargs):
+    # /θ/ > /ð/ in pronouns only
+    if 'PRON' in word.pos:
+        word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
+
+    return word
+
+
+ProtoNorse = Lect(
+    name = "Proto-Norse",
+    innovations = [toNorthwestGermanic, toProtoNorse]
+)

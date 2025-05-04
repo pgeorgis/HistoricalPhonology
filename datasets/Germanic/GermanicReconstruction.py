@@ -4,9 +4,10 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.EastGermanic import Gothic
-from transforms.NorthGermanic import (OldWestNorse, Icelandic, Faroese, Nynorsk, 
-                                      Bokmal, Danish, SouthJutlandic, WestJutlandic, EastJutlandic,
-                                      Swedish, Elfdalian)
+from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, Nynorsk
+from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
+                                                       Bokmal, Danish,
+                                                       SouthJutlandic, WestJutlandic, EastJutlandic)
 from transforms.NorthSeaGermanic import (OldEnglish, MiddleEnglish, BritishEnglish, AmericanEnglish, Scots,
                                          OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
                                          OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)

@@ -1,0 +1,275 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, consonants
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
+from datasets.Germanic.transforms.regions import CentralRhine, NorthRhine
+
+
+def toCentralFranconian(word, pos='', **kwargs):
+    word.set_stage('Central Franconian')
+    
+    # /øy̯/ > /øː/
+    word.sub('øy̯', 'øː')
+
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+
+    if word.in_region(CentralRhine): # Luxembourgish
+        # /ɑː/ > /oː/
+        word.sub('ɑː', 'oː')
+        # /aʊ̯/ > /aː/ before labials
+        word.sub('a[uʊ]̯(?=[mbpfv]|$)', 'aː', description='/au̯/ > /aː/ before labials or word-finally')
+        # /ar/ > /aː/ before dental consonants
+        word.sub(r'([aɑ])([rʀ])([tdʦszn])', r'\1ː\2', description='/ɑr/ > /ɑː/ before dental consonants')
+    else: # North Rhine: Ripuarian
+        # /aʊ̯/ > /aː/ before /m/ only
+        word.sub('a[uʊ]̯(?=m)', 'aː', description='/au̯/ > /aː/ before labials')
+        # /ɑː/ > /oː/
+        word.sub('ɑː', 'ɔː')
+
+        # /ar/ > /aː/ before dental consonants
+        word.sub(r'([aɑ])[rʀ](?=[tdʦszn])', r'\1ː', description='/ɑr/ > /ɑː/ before dental consonants')
+
+    word.sub('r', 'ʀ')
+
+    # /o/ raises to /u/ before velar fricatives
+    word.sub('o(?=[ɣxχɡ])', 'u', description='/o/ raises to /u/ before velar fricatives')
+
+    # Short /u, y/ > /o, œ/
+    word.sub('[ʊu](?![^ɣxχɡv]?[ː̯ɣxχv])', 'o', description='Short /u/ > /o/')
+    word.sub('[yʏ](?![^rʀɣxχɡv]?[ː̯rʀɣxχv])', 'œ', description='Short /y/ > /œ/')
+
+    # /xs/ > /ss/ > /s/
+    word.sub('xs', 's', description='/xs/ > /ss/ > /s/')
+
+    # Intervocalic /ŋɡ/ simplifies to /ŋ/
+    word.sub(rf'([{vowels}][ː̯]*)ŋɡ(?=ˈ?[{vowels}])', r'\1ŋ', description='Intervocalic /ŋɡ/ simplifies to /ŋ/')
+    
+    # /x/ > /ɕ/ except adjacent to back vowels
+    word.set_rule(
+        patterns=[r'(x|ɣ̊)(?!ˈ?[aɑoɔuʊ])'],
+        repls=['ɕ'], 
+        exception=[r'[aɑoɔuʊ][ː̯ə]*ɕ'],
+        description='/x, ɣ̊/ > /ɕ/ except adjacent to back vowels')
+    word.set_rule(
+        patterns=[r'ɕ(?=ˈ?[aɑoɔuʊ])', r'([aɑoɔuʊ][ː̯ə]*)ɕ'],
+        repls=['x', r'\1x'],
+        description='/ɕ/ > /x/ adjacent to back vowels')
+
+    # Schwa inserted between coronal sonorant and final fricative
+    word.sub(fr'([rʀlɫn])(?=[fszʃʒxχçɕ]$)', r'\1ə', description='Schwa inserted between coronal sonorant and final fricative')
+
+    # /ɣ/ > /j/ except after back vowels
+    #word.end_rule('High German umlaut')
+    word.multisub(
+        patterns=[r'([^nŋ])[ɣɡ](?!$|̊)', 'j([ln])̩'],
+        repls=[r'\1j', r'j\1'],
+        exception=[r'[ɑɒɔouʊ][ː̯]*j(?=ˈ?[{vowels}])'],
+        description='/ɣ~ɡ/ > /j/'
+    )
+
+    # Short /i/ > /e/ except before palatals
+    word.sub('[ɪi](?!.?[ː̯ɕjɣ])', 'e', description='Short /i/ > /e/')
+    
+
+    return word
+
+
+def toRipuarian(word, pos='', **kwargs):
+    word.set_stage('Ripuarian')
+
+    # /ɣ/ > /j/ in initial position
+    word.sub('^ɣ', 'j', description='/ɣ/ > /j/ in initial position')
+
+    # Loss of /-n/ on verbal infinitives
+    if word.pos == 'VERB':
+        word.sub('n$', '', exception=['[ː̯]ə$'], description='Loss of verbal /-n/ suffix following consonantal stems')
+        word.sub('(?<=[ː̯])ən$', 'n',description='Verbal /-en/ suffix > /-n/ following vowel stems')
+
+    # elsewhere /au̯/ > /ɔʊ̯/
+    word.sub('a[uʊ]̯', 'ɔʊ̯', description='/au̯/ > /ɔʊ̯/')
+
+    # Word-final /iː, uː/ > /eɪ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː$', 'uː$'],
+        repls=['eɪ̯', 'ɔʊ̯'],
+        description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
+    )
+    # /ej/ > /eɪ̯/
+    word.sub('ej', 'eɪ̯')
+
+    # Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/
+    word.multisub(patterns=['ɛː', 'oː(?![mn])', 'øː(?!m)'],
+                  repls=['iː', 'uː', 'yː'],
+                  description='Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/')
+
+    # /aː/ > /oː/
+    word.sub('aː', 'oː')
+
+    # /yə̯/ > /øː/
+    word.sub('yə̯', 'øː')
+    # /uə̯, u/ > /oː, o/
+    word.sub('uə̯', 'oː')
+    
+    # Short /e, i/ round to /ø, y/ adjacent to /v, f/
+    word.multisub(
+        patterns=[r'([vf]ˈ?)e(?![ːrʀ])', r'([vf]ˈ?)i(?![ːrʀ]|ə̯)'],
+        repls=[r'\1œ', r'\1y'],
+        description='Short /e, i/ round to /ø, y/ adjacent to /v, f/'
+    )
+
+    # /aː/ merged with /ɑː/
+    word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+
+    # Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda (unsure: with compensatory lengthening of previous vowel?)
+    word.multisub(
+        patterns=[rf'([{vowels}])ː?ʀ?([xɕʃ])([td]̥?)$', r'([xɕʃ])([td]̥?)$', '̯ː'], 
+        repls=[r'\1ː\2', r'\1', '̯'], 
+        description='Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compensatory lengthening')
+
+    # Word-final /g/ > /x/
+    word.sub('ɡ̊?$', 'x', description='Word-final /g/ > /x/')
+    
+    # /ɛj, aj/ > /ɛː/
+    word.sub('[ɛa]j', 'ɛː', description='/ɛj, aj/ > /ɛː/')
+
+    # /iə̯/ > /eː/
+    word.sub('iə̯', 'eː', description='/iə̯/ > /eː/')
+    
+    # /l/ > /ɫ/ in syllable coda
+    word.sub_syl(rf'l(?!.*[{vowels}])', r'ɫ', description='/l/ > /ɫ/ in syllable coda')
+
+    # /aʀ/ > /ɛʀ/ except before dental consonants (shared with Low Franconian)
+    word.sub(r'aʀ(?![tdʦszn])', 'ɛʀ', description='/aʀ/ > /ɛʀ/ except before dental consonants')
+
+    # /ɛʀ/ > /ɛː/ before dental consonants
+    word.sub('ɛʀ(?=[tdʦszn])', 'ɛː', description='/ɛʀ/ > /ɛː/ before dental consonants')
+
+    # /V(ː)ʀN/ > /VːN/
+    word.sub(rf'([{vowels}])ː?ʀ(?=[n])', r'\1ː', description='/V(ː)ʀN/ > /VːN/')
+    # R-vocalization
+    word.sub('əʀ', 'ɐ', description='R-vocalization')
+
+    # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
+    word.multisub(
+        patterns=['nt$', 'nd̥(?=[rʀ]?$)', 'nd(?=[rʀ]?$)'],
+        repls=['ŋk', 'ŋɡ̊', 'ŋɡ'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/'
+    )
+    # Word-final /n/ > /ŋ/ following high vowels
+    word.multisub(
+        patterns=['iːn', 'yːn'],
+        repls=['ɪŋ', 'ʏŋ'],
+        description='Word-final /n/ > /ŋ/ following high vowels with shortening of preceding vowel',
+        uncertain=True
+    )
+
+    return word
+
+
+def toLuxembourgish(word, pos='', **kwargs):
+    word.set_stage('Luxembourgish')
+
+    # /dl̩/ simplifies to /l/
+    word.sub('dl̩', 'l', description='/dl̩/ simplifies to /l/')
+
+    # /ʋ/ > /v/~/w/
+    word.multisub(
+        patterns=[fr'(?<=[{consonants}])ʋ', 'ʋ'],
+        repls=[r'w', 'v'],
+        description='/ʋ/ > /v/~/w/'
+    )
+    
+    # /x/ > /χ/
+    word.sub('x', 'χ')
+    
+    # Word-initial /ɣ/ > /ɡ/
+    word.sub('^ɣ', 'ɡ', description='Word-initial /ɣ/ > /ɡ/')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
+    # some only before dentals or word boundary
+    word.multisub(
+        patterns=['yːj?', 'iː(?=[tdʦszn]|$)', 'iː', 'uː(?=[tdʦszn]|$)', 'uː', 'oː(?=[tdʦszn]|$)', 'ɛː', 'øː'],
+        repls=['ɔʏ̯', 'æːɪ̯', 'ɑɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯', 'ɜɪ̯'],
+        description='Diphthongization of long vowels'
+    )
+    # Front round vowels are unrounded
+    word.multisub(
+        patterns=['ø', 'œ', 'y', 'ɔʏ̯'],
+        repls=['ɛ', 'e', 'i', 'ɑɪ̯'],
+        description='Front round vowels are unrounded'
+    )
+
+    # /aʊ̯, aɪ̯, yə̯/ > /æːʊ̯, æːɪ̯, əɪ̯/
+    word.sub(r'a(?=[ʊɪ]̯)', r'æː', description='/aʊ̯, aɪ̯/ > /æːʊ̯, æːɪ̯/')
+    # /iə̯/ > /ɜɪ̯/
+    word.sub('iə̯j?', 'ɜɪ̯', description='/iə̯/ > /ɜɪ̯/')
+    # /uə̯/ > /u/
+    word.sub('uə̯', 'u')
+    
+    # # /u, a/ > /uə̯/ before /x/
+    # word.sub('[uaɑ][χx]', 'uə̯ɕ', description='/u, ɑ/ > /uə̯/ before /x/')
+
+    # /ɛ, o/ raise to /i/ before /ʀ/
+    word.multisub(
+        patterns=['[eɛ](?=ʀ(?![td]))', 'o(?=ʀ(?![td]))'],
+        repls=['i', 'u'],
+        description='/ɛ~e, o/ raise to /i, u/ before /ʀ/'
+    )
+
+    # /ʀ/ lengthens preceding vowel and either undergoes vocalization or is assimilated into preceding vowel
+    word.multisub(
+        patterns=[
+            'əʀ',
+            rf'([{vowels}])ː?ʀə?',
+            rf'([{vowels}]̯)ʀə?',
+            r'([ɑ])ːɐə?'
+                  ],
+        repls=[
+            r'ɐ',
+            r'\1ːɐ',
+            r'\1ɐ',
+            r'\1ː'
+               ],
+        description='/ʀ/ is vocalized and/or lengthens preceding vowel')
+
+    # /ɑː/ > /aː/
+    word.sub('ɑː', 'aː')
+
+    # Short /ɛ/ > /iə̯/
+    word.sub('ɛ(?!ː)', 'iə̯', description='Short /ɛ/ > /iə̯/')
+    # /ɛND, eND/ > /əND/
+    word.sub('([ɛe])n(?=[tdʦsʃz])', 'ɑn', description='/ɛND, eND/ > /ɑND/')
+    # /ɛD, eD, ɑɪ̯D/ > /əD/
+    word.sub('([ɛe]|ɑɪ̯)(?=[tdʦsʃzn])', 'ə', description='/ɛD, eD, ɑɪ̯D/ > /əD/')
+    # Intervocalic /nd/ simplifies to /n/
+    word.sub(rf'([{vowels}][ː̯]*)nd(?=ˈ?[{vowels}])', r'\1n', description='Intervocalic /nd/ simplifies to /n/')
+
+    return word
+
+
+Luxembourgish = Lect(
+    name = "Luxembourgish",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toCentralFranconian, toLuxembourgish],
+    regions = [CentralRhine]
+)
+
+Ripuarian = Lect(
+    name = "Ripuarian",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toCentralFranconian, toRipuarian],
+    regions = [NorthRhine]
+)

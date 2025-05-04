@@ -1,0 +1,232 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from phonUtils.initPhoneData import plosives, liquids, nasals
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, obstruents
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
+from datasets.Germanic.transforms.regions import UpperGermany, EastCentralGermany
+
+
+def toHighFranconian(word, pos='', **kwargs):
+    word.set_stage("High Franconian")
+
+    # /xs/ > /ks/
+    word.sub('xs', 'ks')
+
+    # /lp͡f/ simplifies to /lf/
+    word.sub('lp͡f', 'lf', description='/lp͡f/ simplifies to /lf/')
+
+    # Short vowels lower/laxen
+    word.set_rule(
+        patterns=[rf'i(?![ː̯]|.̯)',
+                  rf'y(?![ː̯]|.̯)',
+                  rf'u(?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  rf'ø(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'œ'],
+        id='Germanic short vowel laxening',
+        description='Short high and mid vowels laxen and/or lower'
+    )
+
+    # /au̯/ > /aʊ̯/
+    word.sub('au̯', 'aʊ̯')
+
+    # /x/ > /ç/ except adjacent to back vowels
+    word.set_rule(
+        patterns=[r'(x|ɣ̊)(?!ˈ?[aɑoɔuʊ])'],
+        repls=['ç'], 
+        exception=[r'[aɑɒoɔuʊ](ə̯)?[ː̯]*ç'],
+        description='/x/ > /ç/ except adjacent to back vowels')
+
+    return word
+    
+
+def toEastFranconian(word, pos='', **kwargs):
+    word.set_stage("East Franconian")
+
+    # Loss of final schwa after vowels, fricatives, and all coronal obstruents except /n/
+    word.set_rule(
+        patterns=[fr'([tdszʃfvxɣ{vowels}][̥̊ː]*)ə$'],
+        repls=[r'\1'],
+        description='Loss of final schwa after vowels, fricatives and coronal obstruents'
+    )
+
+    # /ʋ/ > /v/ [unsure of exact articulation of <w> in East Franconian]
+    word.sub('ʋ', 'v', uncertain=True)
+
+    # /aʊ̯, ei̯/ > /aː/
+    word.sub("aʊ̯|ei̯", "aː", description="/aʊ̯, ei̯/ > /aː/")
+
+    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
+        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
+    )
+
+    # Middle High German /eː, oː/ > /iː, uː/
+    word.multisub(
+        patterns=["eː", "oː"],
+        repls=["iː", "uː"],
+        description="/eː, oː/ raise to /iː, uː/"
+    )
+
+    # Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, yː/
+    word.multisub(
+        patterns=['uə̯', 'iə̯', 'yə̯'],
+        repls=['uː', 'iː', 'yː'],
+        description='Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, yː/'
+    )
+
+    # /ɒː/ > /oː/
+    word.sub('ɒː', 'oː')
+    
+    # /ʊr/ > /ɔr/
+    word.sub('[ʊu]r', 'ɔr', description='/ʊr/ > /ɔr/')
+    
+    # Entrundung/entlabialisierung: front rounded vowels are unrounded
+    word.multisub(
+        patterns=['œ', r'ø(ː?)', 'ɔʏ̯', 'ʏ', r'y(ː?)'],
+        repls=['ɛ', r'e\1', 'aɪ̯', 'ɪ', r'i\1'],
+        description='Entrundung/entlabialisierung: front rounded vowels are unrounded'
+    )
+    
+    # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
+    word.multisub(
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{vowels}])', 'k(?!ʰ)', 'ɡ̊?',
+                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
+                  ],
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', r'\1z̥', r'\1v̥', r'\1ɣ̊'],
+        description="Binnendeutsche Konsonantenschwächung: obstruents undergo lenition"
+    )
+    
+    # Intervocalic /b̥/ > /β/
+    word.sub(rf'([{vowels}][ː̯̃]*)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
+    # Postvocalic /ɡ̊/ > /ɣ/
+    word.sub(fr'([{vowels}]ː?[rl]?)ɡ(̊)?(?!ɡ)', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
+    # Final /ç/ is dropped after /i/
+    word.sub('(?<=[ɪi])ç$', '', description='Final /ç/ is dropped after /i, ɪ/')
+
+    # (copied from Bavarian)
+    # /ə/ dropped between an oral obstruent and a nasal
+    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    word.sub(fr'([{oral_obstruents}][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
+             description='/ə/ dropped between an oral obstruent and a sonorant')
+
+    # Loss of postvocalic final /n/
+    word.sub(rf'([{vowels}][ː̯]*)n$', r'\1', description='Loss of postvocalic final /n/')
+
+    # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+    
+    # Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/
+    word.sub("[ɪʏ]ɐ", "ɘ", description="Short front (mid-) high vowels /ɪ, ʏ/ + /ɐ/ > /ɘ/")
+
+    # /ŋɡ̊/ > /ŋ/
+    word.sub('ŋɡ̊', 'ŋ', description='/ŋɡ̊/ > /ŋ/')
+    # /ŋn/ > /ŋn̩/
+    word.sub('ŋn$', 'ŋn̩', description='/ŋn/ > /ŋn̩/')
+    # Final /ɡ̊n, çn/ > /ɡ̊ŋ, çŋ/ > /ŋ/
+    word.sub('[ɡxɣç][̥̊]?n̩?$', 'ŋ', description='Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/') 
+    # Final /b̥n/ > /b̥m/ > /m/
+    word.sub('(b̥|β)n̩?$', 'm', description='Final /b̥n~βn/ > /b̥m/ > /m/') 
+    word.sub(fr'([{obstruents}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
+    # /nf/ > /mf/
+    word.sub('nf', 'mf')
+    # /βd̥/ > /d̥/
+    word.sub('βd̥', 'd̥')
+
+    # Remaining final schwa merged with /a/ or syllabic /n/
+    word.sub('([bpmβvnŋ]̥?)ə$', r'\1a', description='Remaining final schwa merged with /a/ after labials and nasals')
+    # /ə/ > /n̩/ elsewhere
+    word.multisub(
+        patterns=['(?<!̩)ə$', '(?<=̩)ə'],
+        repls=['n̩', ''],
+        description='Remaining final schwa merged with syllabic /n/ or dropped'
+    )
+    word.sub('ə$', 'n̩', description='Remaining final schwa merged with syllabic /n/')
+
+    # Intervocalic /d/ > /ɾ/
+    word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
+    
+    
+    return word
+
+def toStandardGerman(word, pos='', **kwargs):
+
+    word.set_stage('Standard German')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
+
+    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
+    word.multisub(
+        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
+        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
+        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
+    )
+    word.multisub(
+        patterns=['[eɛ](i̯|j)', 'øy̯'],
+        repls=['aɪ̯', 'ɔʏ̯'],
+        description='/ei̯~ɛi̯, øy̯/ > /aɪ̯, ɔʏ̯/'
+    )
+
+    # Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/
+    word.sub(r'(?<=[iyu])ə̯', r'ː', description='Monophthongization of the high centering diphthongs /iə̯, yə̯, uə̯/ > /iː, yː, uː/')
+
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+
+    # /ŋɡ/ simplified to /ŋ/
+    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
+
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
+
+    # Central and northern dialects: final /ɡ̊/ merged with /ç/
+    word.sub('(?<=[iɪyʏeɛøœ])ɡ̊$', 'ç', description='Non-southern German: final /ɡ̊/ merged with /ç/')
+
+    # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
+    if word.pos == 'NOUN_FEM':
+        word.sub_nsyl(fr'(?<=[ç])$', 'ə', n_syl=1, op='=', description='Feminine nouns add /ə/ suffix')
+
+    # /ʀ/ > /ʁ/
+    word.sub('ʀ', 'ʁ')
+
+    # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+
+    # /ə/ dropped between an oral obstruent and a nasal
+    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    word.multisub(
+        patterns=[fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])',
+                  fr'(?<=[l])ə([{nasals}])',
+                  ],
+        repls=['', r'\1̩'],
+        exception=['ʁ[tdn]'],
+        description='/ə/ dropped between an oral obstruent and any obstruent or /l/')
+    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+
+    return word
+
+
+EastFranconian = Lect(
+    name = "East Franconian",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toHighFranconian, toEastFranconian],
+    regions = [UpperGermany]
+)
+
+StandardGerman = Lect(
+    name = "Standard German",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toHighFranconian, toStandardGerman],
+    regions = [EastCentralGermany, UpperGermany],
+)

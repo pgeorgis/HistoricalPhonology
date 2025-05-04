@@ -1,0 +1,240 @@
+import os
+import sys
+from pathlib import Path
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, consonants
+from datasets.Germanic.transforms.HighGerman.HighGerman import GermanRVocalization, EarlyNewHighGerman, toNewHighGerman
+from datasets.Germanic.transforms.regions import SouthRhine, Pennsylvania
+
+
+def toRhineFranconian(word, pos='', **kwargs):
+    word.set_stage('Rhine Franconian')
+    
+    # Final /ə/ lost except after nasals
+    word.sub('(?<![mnŋ])ə$', '', description='Final /ə/ lost')
+
+    # /aʊ̯/ > /aː/
+    word.sub('a[uʊ]̯', 'aː')
+
+    # /y, ø/ unrounded and merged with /i, e/
+    word.multisub(
+        patterns=['y', 'ø'],
+        repls=['i', 'e'],
+        description='/y, ø/ unrounded and merged with /i, e/'
+    )
+
+    # /uː/ > /aʊ̯/
+    word.sub('uː', 'au̯')
+    # /iː/ > /ɛɪ̯/ > /aɪ̯/
+    word.sub('iː', 'ei̯')
+    word.sub('[ɛe](i̯|j)', 'ai̯', description='/ei̯/ > /ai̯/')
+
+    # /iə̯, uə̯/ > /iː, uː/
+    word.multisub(
+        patterns=['iə̯', 'uə̯'],
+        repls=['iː', 'uː'],
+        description='/iə̯, uə̯/ > /iː, uː/'
+    )
+
+    # Medial /nd/ reduced to /n/
+    word.sub('nd(?!̥?$)', 'n', description='') 
+
+    # Loss of word-final /n/ after vowels
+    # Stressed vowels retain nasalization
+    word.multisub(
+        patterns=[rf'(ˈ[{vowels}])([ː̯̃]*)n(?![ʃs])$', rf'([{vowels}][ː̯̃]*)n(?![ʃs])$'],
+        repls=[r'\1̃\2', r'\1'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Loss of coda /n/ with nasalization of stressed vowels'
+    )
+
+    # /z/ > /s/
+    word.sub('z̥?', 's', description='/z/ > /s/')
+    
+    # /xs/ > /ks/
+    word.sub('xs', 'ks')
+
+    # Final /ŋɡ̊/ > /ŋ/
+    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ > /ŋ/')
+    
+    # Initial /k/ acquires aspiration
+    if not word.in_region(Pennsylvania):
+        word.sub('^k(?![nʰ])', 'kʰ', description='Initial /k/ acquires aspiration')
+
+    # Binnendeutsche Konsonantenschwächung: all plosives become lenes
+    word.multisub(
+        patterns=['p', 't', 'k(?!ʰ)'],
+        repls=['b', 'd', 'ɡ'],
+        description="Binnendeutsche Konsonantenschwächung: all plosives become lenes"
+    )
+    
+    # /x/ > /ç/ except adjacent to back vowels or before consonants
+    word.set_rule(
+        patterns=[r'x(?!ˈ?[aɑoɔuʊsʃ])'],
+        repls=['ç'], 
+        exception=[r'[aɑɒɐoɔuʊ](ə̯|ɐ̯)?[ː̯]*ç'],
+        description='/x/ > /ç/')
+
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ʀ/')
+
+    return word
+
+
+def toPfaelzisch(word, pos='', **kwargs):
+    word.set_stage('Palatine German (Pfälzisch)')
+
+    # Short vowels lower/laxen
+    word.set_rule(
+        patterns=[rf'i(?![ː̯̃]|.̯)',
+                  rf'y(?![ː̯̃]|.̯)',
+                  rf'u(?![ː̯̃]|.̯)',
+                  rf'o(?![ː̯̃]|.̯)',
+                  rf'e(?![ː̯̃]|.̯)',
+                  rf'ø(?![ː̯̃]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'œ'],
+        id='Germanic short vowel laxening',
+        description='Short high and mid vowels laxen and/or lower'
+    )
+
+    word.sub('ɑː', 'ɔː')
+
+    if word.in_region(Pennsylvania):
+        word.set_stage('Pennsylvania German')
+        # Loss of nasal vowels
+        word.sub('̃', '', description='Loss of nasal vowels')
+
+        # Vowels lengthen before r(C) in coda
+        word.sub(rf'(ˈ[{vowels}])([rɐ])([{consonants}]|$)', r'\1ː\2\3', description='Vowels lengthen before r(C) in coda')
+
+        # /aː/ merged with /ɑː/
+        word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
+        
+        # /ɑː/ > /ɔː/
+        word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
+        
+        # Short /ɑ/ > /a/
+        word.sub('ɑ', 'a')
+
+        # Diphthongs laxen
+        word.multisub(
+            patterns=['ai̯', 'au̯'],
+            repls=['aɪ̯', 'aʊ̯'],
+            description='Diphthongs laxen'
+        )
+
+        # /ɐ/ (from vocalized /r/) > /ɑ/
+        word.sub('ɐ', 'ɑ', description='/ɐ/ (from vocalized /r/) > /ɑ/')
+        
+        # /r/ > /ɾ/
+        word.sub('r', 'ɾ')
+
+        return word
+
+    # /aː/ > /ɑː/
+    word.sub('aː', 'ɑː')
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː')
+    # /ʊ/ > /u/
+    word.sub('ʊ', 'u', description='/ʊ/ > /u/')
+    # /ʋ/ > /β/
+    word.sub('ʋ', 'β')
+
+    # All lenes become voiceless
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='All lenes become voiceless'
+    )
+    # /ʦ/ > /ʣ̥/
+    word.sub('ʦ', 'ʣ̥')
+    # Postvocalic /ɡ/ > /ɣ/
+    word.sub(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
+    # /ç/ > /ʃ/
+    word.sub('ç', 'ʃ')
+    # /ɣ̊/ > /ʃ/ after non-back vowels
+    word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
+
+    return word
+
+def toHessian(word, pos='', **kwargs):
+    word.set_stage('Hessian')
+
+    # Postvocalic /ɡ/ > /ɣ/
+    word.sub_syl(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', syl_type='CLOSED', description='Postvocalic /ɡ/ > /ɣ/')
+    # /ç/ > /ʃ/
+    word.sub('ç', 'ʃ')
+    # /ɣ̊/ > /ʃ/ after non-back vowels
+    word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
+
+    # Binnendeutsche Konsonantenschwächung, part 2: intervocalic fricatives become (voiceless) lenes
+    word.multisub(
+        patterns=[
+                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)ʃ(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
+                  rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
+                  ],
+        repls=[r'\1z̥', r'\1ʒ̊', r'\1v̥', r'\1ɣ̊'],
+        description="Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes"
+    )
+
+    word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆')
+    # Short /ɑ/ > /a/ except before nasals
+    word.sub('ɑ(?![ːmnŋ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
+    
+    # /ʊ, ɔ/ > /o/
+    word.sub('[ʊɔ](?!̯)', 'o', description='/ʊ, ɔ/ > /o/')
+    # /o/ > /ɔ/ before /r/
+    word.sub('o(?=[rʀɐ]|æ̆)', 'ɔ', description='/o/ > /ɔ/ before /r/')
+    
+    # /ai̯/ > /aː/ before labials
+    word.sub('ai̯(?=[mbp])', 'aː', description='/ai̯/ > /aː/ before labials')
+    
+    # Stressed /ɛ/ > /æ/ before /r/
+    word.sub('ˈɛ(?=ː?[rʀɐ])', 'ˈæ', description='Stressed /ɛ/ > /æ/ before /r/')
+    
+    word.sub('r', 'ʀ')
+    word.sub('ʋ', 'v')
+    
+    # All lenes become voiceless
+    word.multisub(
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊'],
+        description='All lenes become voiceless'
+    )
+    
+    # Before sonorants lenes are merged with fortes
+    word.multisub(
+        patterns=[r'b̥([rʀln]([^̩]|$))', r'd̥([rʀln]([^̩]|$))', r'ɡ̊([rʀln]([^̩]|$))'],
+        repls=[r'p\1', r't\1', r'k\1'],
+        syl_type='ALL',
+        description='Before sonorants lenes are merged with fortes',
+        uncertain=True
+    )
+
+    return word
+
+
+PennsylvaniaGerman = Lect(
+    name = "Pennsylvania German",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
+    regions = [Pennsylvania]
+)
+
+PalatineGerman = Lect(
+    name = "Palatine German",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toPfaelzisch],
+    regions = [SouthRhine]
+)
+
+Hessian = Lect(
+    name = "Hessian",
+    ancestor = EarlyNewHighGerman,
+    innovations = [toNewHighGerman, toRhineFranconian, toHessian],
+    regions = [SouthRhine]
+)

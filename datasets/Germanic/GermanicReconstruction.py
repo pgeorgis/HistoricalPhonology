@@ -11,12 +11,12 @@ from transforms.NorthSeaGermanic import (OldEnglish, MiddleEnglish, BritishEngli
                                          OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian,
                                          OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman)
 from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish
-from transforms.HighGerman import (SwissGerman, Alsatian, Swabian,
-                                   Bavarian, EastFranconian, StandardGerman,
-                                   Yiddish, Wymysorys,
-                                   Hessian, PalatineGerman, PennsylvaniaGerman,
-                                   Luxembourgish, Ripuarian,
-                                   OldHighGerman, MiddleHighGerman)
+from transforms.HighGerman.HighGerman import OldHighGerman, MiddleHighGerman
+from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
+from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
+from transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish
+from transforms.HighGerman.HighFranconian import StandardGerman, EastFranconian
+from transforms.HighGerman.UpperGerman import Bavarian, Swabian, Alsatian, SwissGerman
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 

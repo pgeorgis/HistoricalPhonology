@@ -11,7 +11,10 @@ from datasets.Germanic.transforms.regions import CentralRhine, NorthRhine
 
 def toCentralFranconian(word, pos='', **kwargs):
     word.set_stage('Central Franconian')
-    
+
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')    
+
     # /øy̯/ > /øː/
     word.sub('øy̯', 'øː')
 

@@ -5,13 +5,16 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import plosives, liquids, nasals
 from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.reconstruction import Lect
-from histphon.constants import obstruents
+from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
 from datasets.Germanic.transforms.regions import EastCentralGermany, Poland
 
 
 def toEastCentralGerman(word, pos='', **kwargs):
     word.set_stage("East Central German")
+
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     # /ʋ/ > /v/
     word.sub('ʋ', 'v')

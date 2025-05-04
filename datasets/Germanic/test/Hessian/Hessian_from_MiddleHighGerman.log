@@ -1,6 +1,6 @@
-Middle High German > Hessian: 41.0% [107/261]
-Average 3.9 innovations
-Average similarity of predicted forms to etyma: 81.02%
+Middle High German > Hessian: 40.6% [106/261]
+Average 4.1 innovations
+Average similarity of predicted forms to etyma: 81.39%
 
 Hessian phones: 28 consonants, 34 vowels
 Consonants: b̥, d̥, f, h, j, k, kʰ, l, l̩, m, n, p, pʰ, s, t, v, v̥, x, z̥, ŋ, ɡ̊, ɣ̊, ʀ, ʃ, ʒ̊, ʣ̥, ʤ̥, ʦ
@@ -29,16 +29,16 @@ b̥lˈuːd̥ > plˈuːd̥	Before sonorants lenes are merged with fortes [UNCERTA
 plˈuːd̥		Final form
 
 <Middle High German "leaf": /blˈɑt/ <blat>
-	>Hessian: /plˈad̥/ <Platt> (5 changes)
+	>Hessian: */plˈɑːd̥/ - /plˈad̥/ <Platt> [-0.29]
 blˈɑt		Etymon
 STAGE 1: RHINE FRANCONIAN
 blˈɑt > blˈɑd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 blˈɑd > blˈɑd̥	Allophonic final obstruent devoicing
 STAGE 2: HESSIAN
-blˈɑd̥ > blˈad̥	Short /ɑ/ > /a/ except before nasals
-blˈad̥ > b̥lˈad̥	All lenes become voiceless
-b̥lˈad̥ > plˈad̥	Before sonorants lenes are merged with fortes [UNCERTAIN]
-plˈad̥		Final form
+blˈɑd̥ > blˈɑːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+blˈɑːd̥ > b̥lˈɑːd̥	All lenes become voiceless
+b̥lˈɑːd̥ > plˈɑːd̥	Before sonorants lenes are merged with fortes [UNCERTAIN]
+plˈɑːd̥		Final form
 
 <Middle High German "broad": /brˈei̯t/ <breit>
 	>Hessian: */pʀˈeːd̥/ - /pʀˈaːd̥/ <praat> [-0.14]
@@ -83,9 +83,9 @@ pʀˈusd̥		Final form
 brˈuə̯dər		Etymon
 STAGE 1: RHINE FRANCONIAN
 brˈuə̯dər > brˈuːdər	/iə̯, uə̯/ > /iː, uː/
-brˈuːdər > brˈuːdɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
-brˈuːdɐ > brˈuːdæ̆	/d/ > /\1æ̆/
+brˈuːdər > brˈuːdɐ	Postvocalic /r/ is vocalized to /ɐ/
+brˈuːdɐ > brˈuːdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 brˈuːdæ̆ > bʀˈuːdæ̆	/r/ > /ʀ/
 bʀˈuːdæ̆ > b̥ʀˈuːd̥æ̆	All lenes become voiceless
 b̥ʀˈuːd̥æ̆ > pʀˈuːd̥æ̆	Before sonorants lenes are merged with fortes [UNCERTAIN]
@@ -109,14 +109,14 @@ pʀˈau̯və		Final form
 <Middle High German "bridge": /brˈykkə/ <brücke>
 	>Hessian: */pʀˈiʃ/ - /pʀˈik/ <Prikk> [-0.2]
 brˈykkə		Etymon
-STAGE 1: NEW HIGH GERMAN
-brˈykkə > brˈykə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-brˈykə > brˈyk	Final /ə/ lost
-brˈyk > brˈik	/y, ø/ unrounded and merged with /i, e/
-brˈik > brˈiɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-brˈiɡ > brˈiɡ̊	Allophonic final obstruent devoicing
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+brˈykkə > brˈykk	Final /ə/ lost
+brˈykk > brˈikk	/y, ø/ unrounded and merged with /i, e/
+brˈikk > brˈiɡɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+brˈiɡɡ > brˈiɡɡ̊	Allophonic final obstruent devoicing
+brˈiɡɡ̊ > brˈiɡ̊ɡ̊	Regressive voicing assimilation
+STAGE 2: HESSIAN
+brˈiɡ̊ɡ̊ > brˈiɡ̊	Loss of gemination
 brˈiɡ̊ > brˈiɣ̊	Postvocalic /ɡ/ > /ɣ/
 brˈiɣ̊ > brˈiʃ	/ɣ̊/ > /ʃ/ after front vowels
 brˈiʃ > bʀˈiʃ	/r/ > /ʀ/
@@ -138,11 +138,9 @@ b̥ˈẽː		Final form
 <Middle High German "berry": /bˈer/ <ber>
 	>Hessian: */b̥ˈeːɐ/ - /b̥ˈæːɐ/ <Bȁȁǎ> [-0.17]
 bˈer		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-bˈer > bˈeːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-bˈeːr > bˈeːɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 1: HESSIAN
+bˈer > bˈeːr	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+bˈeːr > bˈeːɐ	Postvocalic /r/ is vocalized to /ɐ/
 bˈeːɐ > b̥ˈeːɐ	All lenes become voiceless
 b̥ˈeːɐ		Final form
 
@@ -151,35 +149,33 @@ b̥ˈeːɐ		Final form
 bˈes̻s̻ər		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 bˈes̻s̻ər > bˈessər	/s̻/ merged with /s/
-STAGE 2: NEW HIGH GERMAN
+STAGE 2: HESSIAN
 bˈessər > bˈesər	Loss of gemination
-STAGE 3: RHINE FRANCONIAN
-bˈesər > bˈesɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 4: HESSIAN
+bˈesər > bˈesɐ	Postvocalic /r/ is vocalized to /ɐ/
 bˈesɐ > bˈez̥ɐ	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
-bˈez̥ɐ > bˈez̥æ̆	/̥/ > /\1æ̆/
+bˈez̥ɐ > bˈez̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 bˈez̥æ̆ > b̥ˈez̥æ̆	All lenes become voiceless
 b̥ˈez̥æ̆		Final form
 
 <Middle High German "bind": /bˈindən/ <binden>
-	>Hessian: /b̥ˈinə/ <binně> (3 changes)
+	>Hessian: /b̥ˈinə/ <binně> (4 changes)
 bˈindən		Etymon
 STAGE 1: RHINE FRANCONIAN
-bˈindən > bˈinən	/nd/ > /n/
-bˈinən > bˈinə	Loss of coda /n/ with nasalization of stressed vowels
+bˈindən > bˈinnən	Medial /nd/ reduced to /nn/
+bˈinnən > bˈinnə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 2: HESSIAN
+bˈinnə > bˈinə	Loss of gemination
 bˈinə > b̥ˈinə	All lenes become voiceless
 b̥ˈinə		Final form
 
 <Middle High German "request": /bˈittən/ <bitten>
 	>Hessian: /b̥ˈid̥ə/ <biddě> (5 changes)
 bˈittən		Etymon
-STAGE 1: NEW HIGH GERMAN
-bˈittən > bˈitən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-bˈitən > bˈitə	Loss of coda /n/ with nasalization of stressed vowels
-bˈitə > bˈidə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+bˈittən > bˈittə	Loss of coda /n/ with nasalization of stressed vowels
+bˈittə > bˈiddə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+bˈiddə > bˈidə	Loss of gemination
 bˈidə > b̥ˈid̥ə	All lenes become voiceless
 b̥ˈid̥ə		Final form
 
@@ -231,20 +227,17 @@ b̥ˈuːx		Final form
 <Middle High German "bath": /bˈɑd̥/ <bat>
 	>Hessian: /b̥ˈɑːd̥/ <Bååt> (2 changes)
 bˈɑd̥		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-bˈɑd̥ > bˈɑːd̥	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+bˈɑd̥ > bˈɑːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 bˈɑːd̥ > b̥ˈɑːd̥	All lenes become voiceless
 b̥ˈɑːd̥		Final form
 
 <Middle High German "bear": /bˈɛr/ <bër>
 	>Hessian: /b̥ˈæːɐ/ <Bȁȁǎ> (4 changes)
 bˈɛr		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-bˈɛr > bˈɛːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-bˈɛːr > bˈɛːɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 1: HESSIAN
+bˈɛr > bˈɛːr	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+bˈɛːr > bˈɛːɐ	Postvocalic /r/ is vocalized to /ɐ/
 bˈɛːɐ > bˈæːɐ	Stressed /ɛ/ > /æ/ before /r/
 bˈæːɐ > b̥ˈæːɐ	All lenes become voiceless
 b̥ˈæːɐ		Final form
@@ -252,9 +245,8 @@ b̥ˈæːɐ		Final form
 <Middle High German "mountain": /bˈɛrɡ̊/ <bërc>
 	>Hessian: /b̥ˈæɐʃ/ <Bȁǎsch> (5 changes)
 bˈɛrɡ̊		Etymon
-STAGE 1: RHINE FRANCONIAN
-bˈɛrɡ̊ > bˈɛɐɡ̊	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+bˈɛrɡ̊ > bˈɛɐɡ̊	Postvocalic /r/ is vocalized to /ɐ/
 bˈɛɐɡ̊ > bˈɛɐɣ̊	Postvocalic /ɡ/ > /ɣ/
 bˈɛɐɣ̊ > bˈɛɐʃ	/ɣ̊/ > /ʃ/ after front vowels
 bˈɛɐʃ > bˈæɐʃ	Stressed /ɛ/ > /æ/ before /r/
@@ -291,13 +283,12 @@ tʀˈai̯ʦɛːə		Final form
 <Middle High German "press": /drˈykkən/ <drücken>
 	>Hessian: /tʀˈiɡ̊ə/ <triggě> (8 changes)
 drˈykkən		Etymon
-STAGE 1: NEW HIGH GERMAN
-drˈykkən > drˈykən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-drˈykən > drˈikən	/y, ø/ unrounded and merged with /i, e/
-drˈikən > drˈikə	Loss of coda /n/ with nasalization of stressed vowels
-drˈikə > drˈiɡə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+drˈykkən > drˈikkən	/y, ø/ unrounded and merged with /i, e/
+drˈikkən > drˈikkə	Loss of coda /n/ with nasalization of stressed vowels
+drˈikkə > drˈiɡɡə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+drˈiɡɡə > drˈiɡə	Loss of gemination
 drˈiɡə > dʀˈiɡə	/r/ > /ʀ/
 dʀˈiɡə > d̥ʀˈiɡ̊ə	All lenes become voiceless
 d̥ʀˈiɡ̊ə > tʀˈiɡ̊ə	Before sonorants lenes are merged with fortes [UNCERTAIN]
@@ -307,12 +298,13 @@ tʀˈiɡ̊ə		Final form
 	>Hessian: */d̥ˈiʃ/ - /d̥ˈik/ <dikk> [-0.2]
 dˈikkə		Etymon
 STAGE 1: NEW HIGH GERMAN
-dˈikkə > dˈikə	Loss of gemination
-dˈikə > dˈik	Loss of /-ə/ suffix on adjectives
+dˈikkə > dˈikk	Loss of /-ə/ suffix on adjectives
 STAGE 2: RHINE FRANCONIAN
-dˈik > dˈiɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-dˈiɡ > dˈiɡ̊	Allophonic final obstruent devoicing
+dˈikk > dˈiɡɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+dˈiɡɡ > dˈiɡɡ̊	Allophonic final obstruent devoicing
+dˈiɡɡ̊ > dˈiɡ̊ɡ̊	Regressive voicing assimilation
 STAGE 3: HESSIAN
+dˈiɡ̊ɡ̊ > dˈiɡ̊	Loss of gemination
 dˈiɡ̊ > dˈiɣ̊	Postvocalic /ɡ/ > /ɣ/
 dˈiɣ̊ > dˈiʃ	/ɣ̊/ > /ʃ/ after front vowels
 dˈiʃ > d̥ˈiʃ	All lenes become voiceless
@@ -337,23 +329,19 @@ dˈiːb̥ > d̥ˈiːb̥	All lenes become voiceless
 d̥ˈiːb̥		Final form
 
 <Middle High German "thunder": /dˈonər/ <doner>
-	>Hessian: */d̥ˈoːnæ̆/ - /d̥ˈonæ̆/ <Donnä> [-0.12]
+	>Hessian: /d̥ˈonæ̆/ <Donnä> (3 changes)
 dˈonər		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-dˈonər > dˈoːnər	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-dˈoːnər > dˈoːnɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-dˈoːnɐ > dˈoːnæ̆	/n/ > /\1æ̆/
-dˈoːnæ̆ > d̥ˈoːnæ̆	All lenes become voiceless
-d̥ˈoːnæ̆		Final form
+STAGE 1: HESSIAN
+dˈonər > dˈonɐ	Postvocalic /r/ is vocalized to /ɐ/
+dˈonɐ > dˈonæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+dˈonæ̆ > d̥ˈonæ̆	All lenes become voiceless
+d̥ˈonæ̆		Final form
 
 <Middle High German "thorn": /dˈorn/ <dorn>
 	>Hessian: /d̥ˈɔɐn/ <Dǫǎnn> (3 changes)
 dˈorn		Etymon
-STAGE 1: RHINE FRANCONIAN
-dˈorn > dˈoɐn	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+dˈorn > dˈoɐn	Postvocalic /r/ is vocalized to /ɐ/
 dˈoɐn > dˈɔɐn	/o/ > /ɔ/ before /r/
 dˈɔɐn > d̥ˈɔɐn	All lenes become voiceless
 d̥ˈɔɐn		Final form
@@ -364,8 +352,8 @@ dˈurst		Etymon
 STAGE 1: RHINE FRANCONIAN
 dˈurst > dˈursd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 dˈursd > dˈursd̥	Allophonic final obstruent devoicing
-dˈursd̥ > dˈuɐsd̥	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+dˈursd̥ > dˈuɐsd̥	Postvocalic /r/ is vocalized to /ɐ/
 dˈuɐsd̥ > d̥ˈuɐsd̥	All lenes become voiceless
 d̥ˈuɐsd̥		Final form
 
@@ -388,28 +376,27 @@ dˈau̯mə > d̥ˈau̯mə	All lenes become voiceless
 d̥ˈau̯mə		Final form
 
 <Middle High German "thin": /dˈynnə/ <dünne>
-	>Hessian: */d̥ˈĩ/ - /d̥ˈin/ <dinn> [-0.2]
+	>Hessian: /d̥ˈin/ <dinn> (4 changes)
 dˈynnə		Etymon
 STAGE 1: NEW HIGH GERMAN
-dˈynnə > dˈynə	Loss of gemination
-dˈynə > dˈyn	Loss of /-ə/ suffix on adjectives
+dˈynnə > dˈynn	Loss of /-ə/ suffix on adjectives
 STAGE 2: RHINE FRANCONIAN
-dˈyn > dˈin	/y, ø/ unrounded and merged with /i, e/
-dˈin > dˈĩ	Loss of coda /n/ with nasalization of stressed vowels
+dˈynn > dˈinn	/y, ø/ unrounded and merged with /i, e/
 STAGE 3: HESSIAN
-dˈĩ > d̥ˈĩ	All lenes become voiceless
-d̥ˈĩ		Final form
+dˈinn > dˈin	Loss of gemination
+dˈin > d̥ˈin	All lenes become voiceless
+d̥ˈin		Final form
 
 <Middle High German "dry": /dˈyrrə/ <dürre>
 	>Hessian: */d̥ˈiɐ/ - /d̥ˈæɐ/ <dȁǎ> [-0.2]
 dˈyrrə		Etymon
 STAGE 1: NEW HIGH GERMAN
-dˈyrrə > dˈyrə	Loss of gemination
-dˈyrə > dˈyr	Loss of /-ə/ suffix on adjectives
+dˈyrrə > dˈyrr	Loss of /-ə/ suffix on adjectives
 STAGE 2: RHINE FRANCONIAN
-dˈyr > dˈir	/y, ø/ unrounded and merged with /i, e/
-dˈir > dˈiɐ	Postvocalic /r/ is vocalized to /ʀ/
+dˈyrr > dˈirr	/y, ø/ unrounded and merged with /i, e/
 STAGE 3: HESSIAN
+dˈirr > dˈir	Loss of gemination
+dˈir > dˈiɐ	Postvocalic /r/ is vocalized to /ɐ/
 dˈiɐ > d̥ˈiɐ	All lenes become voiceless
 d̥ˈiɐ		Final form
 
@@ -453,22 +440,20 @@ hˈei̯m > hˈeːm	/ei̯/ > /eː/
 hˈeːm		Final form
 
 <Middle High German "honey": /hˈonəɡ̊/ <honec>
-	>Hessian: /hˈoːniʃ/ <Honig> (4 changes)
+	>Hessian: */hˈoniʃ/ - /hˈoːniʃ/ <Hoonisch> [-0.14]
 hˈonəɡ̊		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 hˈonəɡ̊ > hˈoniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
-hˈoniɡ̊ > hˈoːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 2: HESSIAN
-hˈoːniɡ̊ > hˈoːniɣ̊	Postvocalic /ɡ/ > /ɣ/
-hˈoːniɣ̊ > hˈoːniʃ	/ɣ̊/ > /ʃ/ after front vowels
-hˈoːniʃ		Final form
+hˈoniɡ̊ > hˈoniɣ̊	Postvocalic /ɡ/ > /ɣ/
+hˈoniɣ̊ > hˈoniʃ	/ɣ̊/ > /ʃ/ after front vowels
+hˈoniʃ		Final form
 
 <Middle High German "horn": /hˈorn/ <horn>
 	>Hessian: /hˈɔɐn/ <Hǫǎnn> (2 changes)
 hˈorn		Etymon
-STAGE 1: RHINE FRANCONIAN
-hˈorn > hˈoɐn	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+hˈorn > hˈoɐn	Postvocalic /r/ is vocalized to /ɐ/
 hˈoɐn > hˈɔɐn	/o/ > /ɔ/ before /r/
 hˈɔɐn		Final form
 
@@ -481,12 +466,13 @@ hˈoːx		Final form
 	>Hessian: */hˈunæ̆d̥/ - /hˈunæ̆t/ <hunnät> [-0.25]
 hˈundərt		Etymon
 STAGE 1: RHINE FRANCONIAN
-hˈundərt > hˈunərt	/nd/ > /n/
-hˈunərt > hˈunərd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-hˈunərd > hˈunərd̥	Allophonic final obstruent devoicing
-hˈunərd̥ > hˈunɐd̥	Postvocalic /r/ is vocalized to /ʀ/
+hˈundərt > hˈunnərt	Medial /nd/ reduced to /nn/
+hˈunnərt > hˈunnərd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+hˈunnərd > hˈunnərd̥	Allophonic final obstruent devoicing
 STAGE 2: HESSIAN
-hˈunɐd̥ > hˈunæ̆d̥	/n/ > /\1æ̆/
+hˈunnərd̥ > hˈunərd̥	Loss of gemination
+hˈunərd̥ > hˈunɐd̥	Postvocalic /r/ is vocalized to /ɐ/
+hˈunɐd̥ > hˈunæ̆d̥	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 hˈunæ̆d̥		Final form
 
 <Middle High German "dog": /hˈund̥/ <hunt>
@@ -521,15 +507,14 @@ hˈeːrə > hˈeːʀə	/r/ > /ʀ/
 hˈeːʀə		Final form
 
 <Middle High German "have": /hˈɑbən/ <haben>
-	>Hessian: */hˈɑːb̥ə/ - /hˈɑvə/ <håwwě> [-0.43]
+	>Hessian: */hˈab̥ə/ - /hˈɑvə/ <håwwě> [-0.5]
 hˈɑbən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-hˈɑbən > hˈɑːbən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-hˈɑːbən > hˈɑːbə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-hˈɑːbə > hˈɑːb̥ə	All lenes become voiceless
-hˈɑːb̥ə		Final form
+STAGE 1: RHINE FRANCONIAN
+hˈɑbən > hˈɑbə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+hˈɑbə > hˈabə	Short /ɑ/ > /a/ except before nasals
+hˈabə > hˈab̥ə	All lenes become voiceless
+hˈab̥ə		Final form
 
 <Middle High German "half": /hˈɑlb̥/ <halp>
 	>Hessian: /hˈalb̥/ <hǎlb> (1 changes)
@@ -544,19 +529,23 @@ hˈɑnd̥		Etymon
 hˈɑnd̥		Final form
 
 <Middle High German "hare": /hˈɑsə/ <hase>
-	>Hessian: /hˈɑːs/ <Håås> (2 changes)
+	>Hessian: /hˈɑːs/ <Håås> (5 changes)
 hˈɑsə		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-hˈɑsə > hˈɑːsə	Stressed short vowels lengthen in open syllables
+hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-hˈɑːsə > hˈɑːs	Final /ə/ lost
+hˈɑzə > hˈɑz	Final /ə/ lost
+hˈɑz > hˈɑz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 3: HESSIAN
+hˈɑz̥ > hˈɑːz̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+hˈɑːz̥ > hˈɑːs	/z/ > /s/
 hˈɑːs		Final form
 
 <Middle High German "hair": /hˈɑːr/ <hâr>
 	>Hessian: */hˈɑːɐ/ - /hˈɑː/ <Håå> [-0.2]
 hˈɑːr		Etymon
-STAGE 1: RHINE FRANCONIAN
-hˈɑːr > hˈɑːɐ	Postvocalic /r/ is vocalized to /ʀ/
+STAGE 1: HESSIAN
+hˈɑːr > hˈɑːɐ	Postvocalic /r/ is vocalized to /ɐ/
 hˈɑːɐ		Final form
 
 <Middle High German "help": /hˈɛlfən/ <hëlfen>
@@ -571,8 +560,8 @@ hˈɛlfə		Final form
 hˈɛrʦə		Etymon
 STAGE 1: RHINE FRANCONIAN
 hˈɛrʦə > hˈɛrʦ	Final /ə/ lost
-hˈɛrʦ > hˈɛɐʦ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+hˈɛrʦ > hˈɛɐʦ	Postvocalic /r/ is vocalized to /ɐ/
 hˈɛɐʦ > hˈæɐʦ	Stressed /ɛ/ > /æ/ before /r/
 hˈæɐʦ		Final form
 
@@ -586,8 +575,8 @@ jˈuŋ		Final form
 <Middle High German "year": /jˈɑːr/ <jâr>
 	>Hessian: */jˈɑːɐ/ - /jˈɑː/ <Jåå> [-0.2]
 jˈɑːr		Etymon
-STAGE 1: RHINE FRANCONIAN
-jˈɑːr > jˈɑːɐ	Postvocalic /r/ is vocalized to /ʀ/
+STAGE 1: HESSIAN
+jˈɑːr > jˈɑːɐ	Postvocalic /r/ is vocalized to /ɐ/
 jˈɑːɐ		Final form
 
 <Middle High German "knee": /kʰnˈiə̯/ <knie>
@@ -600,34 +589,32 @@ kʰnˈiː		Final form
 <Middle High German "knot": /kʰnˈotə/ <knote>
 	>Hessian: */kʰnˈoːd̥/ - /knˈoːd̥ə/ <Knoodě> [-0.25]
 kʰnˈotə		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-kʰnˈotə > kʰnˈoːtə	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-kʰnˈoːtə > kʰnˈoːt	Final /ə/ lost
-kʰnˈoːt > kʰnˈoːd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-kʰnˈoːd > kʰnˈoːd̥	Allophonic final obstruent devoicing
+STAGE 1: RHINE FRANCONIAN
+kʰnˈotə > kʰnˈot	Final /ə/ lost
+kʰnˈot > kʰnˈod	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+kʰnˈod > kʰnˈod̥	Allophonic final obstruent devoicing
+STAGE 2: HESSIAN
+kʰnˈod̥ > kʰnˈoːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 kʰnˈoːd̥		Final form
 
 <Middle High German "come": /kʰwˈɛmən/ <queman>
-	>Hessian: */kʰvˈɛːmə/ - /kʰˈomə/ <khommě> [-0.38]
+	>Hessian: */kʰvˈɛmə/ - /kʰˈomə/ <khommě> [-0.29]
 kʰwˈɛmən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-kʰwˈɛmən > kʰwˈɛːmən	Stressed short vowels lengthen in open syllables
-STAGE 2: NEW HIGH GERMAN
-kʰwˈɛːmən > kʰʋˈɛːmən	/w/ > /ʋ/
-STAGE 3: RHINE FRANCONIAN
-kʰʋˈɛːmən > kʰʋˈɛːmə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 4: HESSIAN
-kʰʋˈɛːmə > kʰvˈɛːmə	/ʋ/ > /v/
-kʰvˈɛːmə		Final form
+STAGE 1: NEW HIGH GERMAN
+kʰwˈɛmən > kʰʋˈɛmən	/w/ > /ʋ/
+STAGE 2: RHINE FRANCONIAN
+kʰʋˈɛmən > kʰʋˈɛmə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+kʰʋˈɛmə > kʰvˈɛmə	/ʋ/ > /v/
+kʰvˈɛmə		Final form
 
 <Middle High German "ken": /kʰˈennən/ <kennen>
 	>Hessian: /kʰˈenə/ <khẹnně> (2 changes)
 kʰˈennən		Etymon
-STAGE 1: NEW HIGH GERMAN
-kʰˈennən > kʰˈenən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-kʰˈenən > kʰˈenə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 1: RHINE FRANCONIAN
+kʰˈennən > kʰˈennə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+kʰˈennə > kʰˈenə	Loss of gemination
 kʰˈenə		Final form
 
 <Middle High German "child": /kʰˈind̥/ <kint>
@@ -647,9 +634,8 @@ kʰˈob̥͡f		Final form
 <Middle High German "corn": /kʰˈorn/ <korn>
 	>Hessian: /kʰˈɔɐn/ <Khǫǎnn> (2 changes)
 kʰˈorn		Etymon
-STAGE 1: RHINE FRANCONIAN
-kʰˈorn > kʰˈoɐn	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+kʰˈorn > kʰˈoɐn	Postvocalic /r/ is vocalized to /ɐ/
 kʰˈoɐn > kʰˈɔɐn	/o/ > /ɔ/ before /r/
 kʰˈɔɐn		Final form
 
@@ -661,25 +647,27 @@ kʰˈuə̯ > kʰˈuː	/iə̯, uə̯/ > /iː, uː/
 kʰˈuː		Final form
 
 <Middle High German "king": /kʰˈynəɡ̊/ <künec>
-	>Hessian: */kʰˈai̯niʃ/ - /kʰˈeːniʃ/ <Khẹẹnisch> [-0.33]
+	>Hessian: */kʰˈiniʃ/ - /kʰˈeːniʃ/ <Khẹẹnisch> [-0.25]
 kʰˈynəɡ̊		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 kʰˈynəɡ̊ > kʰˈyniɡ̊	/ə/ > /i/ adjacent to velars [UNCERTAIN]
-kʰˈyniɡ̊ > kʰˈyːniɡ̊	Stressed short vowels lengthen in open syllables
 STAGE 2: RHINE FRANCONIAN
-kʰˈyːniɡ̊ > kʰˈiːniɡ̊	/y, ø/ unrounded and merged with /i, e/
-kʰˈiːniɡ̊ > kʰˈei̯niɡ̊	/iː/ > /ei̯/
-kʰˈei̯niɡ̊ > kʰˈai̯niɡ̊	/ei̯/ > /ai̯/
+kʰˈyniɡ̊ > kʰˈiniɡ̊	/y, ø/ unrounded and merged with /i, e/
 STAGE 3: HESSIAN
-kʰˈai̯niɡ̊ > kʰˈai̯niɣ̊	Postvocalic /ɡ/ > /ɣ/
-kʰˈai̯niɣ̊ > kʰˈai̯niʃ	/ɣ̊/ > /ʃ/ after front vowels
-kʰˈai̯niʃ		Final form
+kʰˈiniɡ̊ > kʰˈiniɣ̊	Postvocalic /ɡ/ > /ɣ/
+kʰˈiniɣ̊ > kʰˈiniʃ	/ɣ̊/ > /ʃ/ after front vowels
+kʰˈiniʃ		Final form
 
 <Middle High German "cheese": /kʰˈæːsə/ <kæse>
 	>Hessian: */kʰˈæːs/ - /kʰˈeːs/ <Khẹẹs> [-0.17]
 kʰˈæːsə		Etymon
-STAGE 1: RHINE FRANCONIAN
-kʰˈæːsə > kʰˈæːs	Final /ə/ lost
+STAGE 1: EARLY NEW HIGH GERMAN
+kʰˈæːsə > kʰˈæːzə	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+kʰˈæːzə > kʰˈæːz	Final /ə/ lost
+kʰˈæːz > kʰˈæːz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 3: HESSIAN
+kʰˈæːz̥ > kʰˈæːs	/z/ > /s/
 kʰˈæːs		Final form
 
 <Middle High German "calf": /kʰˈɑlb̥/ <kalp>
@@ -711,26 +699,25 @@ kʰˈaʦ		Final form
 <Middle High German "church": /kˈirxxə/ <kirche>
 	>Hessian: */kʰˈiɐʃ/ - /kʰˈæɐʃ/ <Khȁǎsch> [-0.17]
 kˈirxxə		Etymon
-STAGE 1: NEW HIGH GERMAN
-kˈirxxə > kˈirxə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-kˈirxə > kˈirx	Final /ə/ lost
-kˈirx > kʰˈirx	Initial /k/ acquires aspiration
-kʰˈirx > kʰˈirç	/x/ > /ç/
-kʰˈirç > kʰˈiɐç	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+kˈirxxə > kˈirxx	Final /ə/ lost
+kˈirxx > kʰˈirxx	Initial /k/ acquires aspiration
+kʰˈirxx > kʰˈirçç	/x/ > /ç/
+STAGE 2: HESSIAN
+kʰˈirçç > kʰˈirç	Loss of gemination
+kʰˈirç > kʰˈiɐç	Postvocalic /r/ is vocalized to /ɐ/
 kʰˈiɐç > kʰˈiɐʃ	/ç/ > /ʃ/
 kʰˈiɐʃ		Final form
 
 <Middle High German "can": /kˈynnən/ <künnen>
 	>Hessian: */kʰˈinə/ - /kʰˈenə/ <khẹnně> [-0.17]
 kˈynnən		Etymon
-STAGE 1: NEW HIGH GERMAN
-kˈynnən > kˈynən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-kˈynən > kˈinən	/y, ø/ unrounded and merged with /i, e/
-kˈinən > kˈinə	Loss of coda /n/ with nasalization of stressed vowels
-kˈinə > kʰˈinə	Initial /k/ acquires aspiration
+STAGE 1: RHINE FRANCONIAN
+kˈynnən > kˈinnən	/y, ø/ unrounded and merged with /i, e/
+kˈinnən > kˈinnə	Loss of coda /n/ with nasalization of stressed vowels
+kˈinnə > kʰˈinnə	Initial /k/ acquires aspiration
+STAGE 2: HESSIAN
+kʰˈinnə > kʰˈinə	Loss of gemination
 kʰˈinə		Final form
 
 <Middle High German "beloved": /lˈiə̯b̥/ <liep>
@@ -763,17 +750,13 @@ lˈiːɡə > lˈiːɡ̊ə	All lenes become voiceless
 lˈiːɡ̊ə		Final form
 
 <Middle High German "lie": /lˈiɡən/ <ligen>
-	>Hessian: */lˈai̯ɡ̊ə/ - /lˈiːjə/ <liiịjě> [-0.5]
+	>Hessian: */lˈiɡ̊ə/ - /lˈiːjə/ <liiịjě> [-0.33]
 lˈiɡən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-lˈiɡən > lˈiːɡən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-lˈiːɡən > lˈei̯ɡən	/iː/ > /ei̯/
-lˈei̯ɡən > lˈai̯ɡən	/ei̯/ > /ai̯/
-lˈai̯ɡən > lˈai̯ɡə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-lˈai̯ɡə > lˈai̯ɡ̊ə	All lenes become voiceless
-lˈai̯ɡ̊ə		Final form
+STAGE 1: RHINE FRANCONIAN
+lˈiɡən > lˈiɡə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+lˈiɡə > lˈiɡ̊ə	All lenes become voiceless
+lˈiɡ̊ə		Final form
 
 <Middle High German "light": /lˈiːxt/ <lîht>
 	>Hessian: */lˈai̯ʃd̥/ - /lˈai̯ʃt/ <laischt> [-0.25]
@@ -824,11 +807,10 @@ lˈɑnd̥		Final form
 <Middle High German "laugh": /lˈɑxxən/ <lahhen>
 	>Hessian: /lˈaɣ̊ə/ <lachě> (4 changes)
 lˈɑxxən		Etymon
-STAGE 1: NEW HIGH GERMAN
-lˈɑxxən > lˈɑxən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-lˈɑxən > lˈɑxə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+lˈɑxxən > lˈɑxxə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+lˈɑxxə > lˈɑxə	Loss of gemination
 lˈɑxə > lˈɑɣ̊ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 lˈɑɣ̊ə > lˈaɣ̊ə	Short /ɑ/ > /a/ except before nasals
 lˈaɣ̊ə		Final form
@@ -841,25 +823,23 @@ lˈɑŋɡ̊ > lˈɑŋ	/ŋɡ/ > /ŋ/
 lˈɑŋ		Final form
 
 <Middle High German "liver": /lˈɛbərə/ <lebere>
-	>Hessian: */lˈɛːb̥æ̆/ - /lˈɛvæ̆/ <Läwwä> [-0.38]
+	>Hessian: */lˈɛb̥æ̆/ - /lˈɛvæ̆/ <Läwwä> [-0.29]
 lˈɛbərə		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-lˈɛbərə > lˈɛːbərə	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-lˈɛːbərə > lˈɛːbər	Final /ə/ lost
-lˈɛːbər > lˈɛːbɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-lˈɛːbɐ > lˈɛːbæ̆	/b/ > /\1æ̆/
-lˈɛːbæ̆ > lˈɛːb̥æ̆	All lenes become voiceless
-lˈɛːb̥æ̆		Final form
+STAGE 1: RHINE FRANCONIAN
+lˈɛbərə > lˈɛbər	Final /ə/ lost
+STAGE 2: HESSIAN
+lˈɛbər > lˈɛbɐ	Postvocalic /r/ is vocalized to /ɐ/
+lˈɛbɐ > lˈɛbæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+lˈɛbæ̆ > lˈɛb̥æ̆	All lenes become voiceless
+lˈɛb̥æ̆		Final form
 
 <Middle High German "person": /mˈenʃʃə/ <mensche>
 	>Hessian: */mˈenʃ/ - /mˈenʤ̥/ <Mẹnndsch> [-0.33]
 mˈenʃʃə		Etymon
-STAGE 1: NEW HIGH GERMAN
-mˈenʃʃə > mˈenʃə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-mˈenʃə > mˈenʃ	Final /ə/ lost
+STAGE 1: RHINE FRANCONIAN
+mˈenʃʃə > mˈenʃʃ	Final /ə/ lost
+STAGE 2: HESSIAN
+mˈenʃʃ > mˈenʃ	Loss of gemination
 mˈenʃ		Final form
 
 <Middle High German "milk": /mˈilx/ <milch>
@@ -872,17 +852,11 @@ mˈilç > mˈilʃ	/ç/ > /ʃ/
 mˈilʃ		Final form
 
 <Middle High German "me": /mˈir/ <mir>
-	>Hessian: */mˈai̯æ̆/ - /mæ̆/ <mä> [-0.57]
+	>Hessian: */mˈiɐ/ - /mæ̆/ <mä> [-0.75]
 mˈir		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-mˈir > mˈiːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-mˈiːr > mˈei̯r	/iː/ > /ei̯/
-mˈei̯r > mˈai̯r	/ei̯/ > /ai̯/
-mˈai̯r > mˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-mˈai̯ɐ > mˈai̯æ̆	/̯/ > /\1æ̆/
-mˈai̯æ̆		Final form
+STAGE 1: HESSIAN
+mˈir > mˈiɐ	Postvocalic /r/ is vocalized to /ɐ/
+mˈiɐ		Final form
 
 <Middle High German "me": /mˈix/ <mich>
 	>Hessian: /mˈiʃ/ <misch> (2 changes)
@@ -899,9 +873,9 @@ mˈuə̯tər		Etymon
 STAGE 1: RHINE FRANCONIAN
 mˈuə̯tər > mˈuːtər	/iə̯, uə̯/ > /iː, uː/
 mˈuːtər > mˈuːdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-mˈuːdər > mˈuːdɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
-mˈuːdɐ > mˈuːdæ̆	/d/ > /\1æ̆/
+mˈuːdər > mˈuːdɐ	Postvocalic /r/ is vocalized to /ɐ/
+mˈuːdɐ > mˈuːdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 mˈuːdæ̆ > mˈuːd̥æ̆	All lenes become voiceless
 mˈuːd̥æ̆		Final form
 
@@ -922,14 +896,14 @@ mˈau̯s		Final form
 <Middle High German "midge": /mˈykkə/ <mücke>
 	>Hessian: */mˈiʃ/ - /mˈik/ <Mikk> [-0.25]
 mˈykkə		Etymon
-STAGE 1: NEW HIGH GERMAN
-mˈykkə > mˈykə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-mˈykə > mˈyk	Final /ə/ lost
-mˈyk > mˈik	/y, ø/ unrounded and merged with /i, e/
-mˈik > mˈiɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-mˈiɡ > mˈiɡ̊	Allophonic final obstruent devoicing
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+mˈykkə > mˈykk	Final /ə/ lost
+mˈykk > mˈikk	/y, ø/ unrounded and merged with /i, e/
+mˈikk > mˈiɡɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+mˈiɡɡ > mˈiɡɡ̊	Allophonic final obstruent devoicing
+mˈiɡɡ̊ > mˈiɡ̊ɡ̊	Regressive voicing assimilation
+STAGE 2: HESSIAN
+mˈiɡ̊ɡ̊ > mˈiɡ̊	Loss of gemination
 mˈiɡ̊ > mˈiɣ̊	Postvocalic /ɡ/ > /ɣ/
 mˈiɣ̊ > mˈiʃ	/ɣ̊/ > /ʃ/ after front vowels
 mˈiʃ		Final form
@@ -937,23 +911,26 @@ mˈiʃ		Final form
 <Middle High German "mice": /mˈyːsə/ <miuse>
 	>Hessian: */mˈai̯s/ - /mˈoi̯s/ <Mois> [-0.17]
 mˈyːsə		Etymon
-STAGE 1: RHINE FRANCONIAN
-mˈyːsə > mˈyːs	Final /ə/ lost
-mˈyːs > mˈiːs	/y, ø/ unrounded and merged with /i, e/
-mˈiːs > mˈei̯s	/iː/ > /ei̯/
-mˈei̯s > mˈai̯s	/ei̯/ > /ai̯/
+STAGE 1: EARLY NEW HIGH GERMAN
+mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+mˈyːzə > mˈyːz	Final /ə/ lost
+mˈyːz > mˈyːz̥	/z/ surfaces as /z̥/ word-finally
+mˈyːz̥ > mˈiːz̥	/y, ø/ unrounded and merged with /i, e/
+mˈiːz̥ > mˈei̯z̥	/iː/ > /ei̯/
+mˈei̯z̥ > mˈai̯z̥	/ei̯/ > /ai̯/
+STAGE 3: HESSIAN
+mˈai̯z̥ > mˈai̯s	/z/ > /s/
 mˈai̯s		Final form
 
 <Middle High German "man": /mˈɑn/ <man>
-	>Hessian: */mˈãː/ - /mˈɑn/ <Månn> [-0.6]
+	>Hessian: */mˈã/ - /mˈɑn/ <Månn> [-0.5]
 mˈɑn		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-mˈɑn > mˈɑːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-mˈɑːn > mˈɑ̃ː	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-mˈɑ̃ː > mˈãː	Short /ɑ/ > /a/ except before nasals
-mˈãː		Final form
+STAGE 1: RHINE FRANCONIAN
+mˈɑn > mˈɑ̃	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+mˈɑ̃ > mˈã	Short /ɑ/ > /a/ except before nasals
+mˈã		Final form
 
 <Middle High German "might": /mˈɑxt/ <maht>
 	>Hessian: */mˈaxd̥/ - /mˈɑxt/ <Måchtt> [-0.5]
@@ -1012,32 +989,33 @@ nˈai̯v̥		Final form
 nˈɑkkət		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 nˈɑkkət > nˈɑkkt	Schwa elided between licit consonants
-STAGE 2: NEW HIGH GERMAN
-nˈɑkkt > nˈɑkt	Loss of gemination
-STAGE 3: RHINE FRANCONIAN
-nˈɑkt > nˈɑkd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-nˈɑkd > nˈɑkd̥	Allophonic final obstruent devoicing
-nˈɑkd̥ > nˈɑɡd̥	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-nˈɑɡd̥ > nˈɑɡ̊d̥	Regressive voicing assimilation
-STAGE 4: HESSIAN
+STAGE 2: RHINE FRANCONIAN
+nˈɑkkt > nˈɑkkd	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+nˈɑkkd > nˈɑkkd̥	Allophonic final obstruent devoicing
+nˈɑkkd̥ > nˈɑɡɡd̥	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+nˈɑɡɡd̥ > nˈɑɡ̊ɡ̊d̥	Regressive voicing assimilation
+STAGE 3: HESSIAN
+nˈɑɡ̊ɡ̊d̥ > nˈɑɡ̊d̥	Loss of gemination
 nˈɑɡ̊d̥ > nˈɑɣ̊d̥	Postvocalic /ɡ/ > /ɣ/
 nˈɑɣ̊d̥ > nˈaɣ̊d̥	Short /ɑ/ > /a/ except before nasals
 nˈaɣ̊d̥		Final form
 
 <Middle High German "name": /nˈɑmə/ <name>
-	>Hessian: */nˈɑːmə/ - /nˈɑmə/ <Nåmě> [-0.17]
+	>Hessian: /nˈɑmə/ <Nåmě> (0 changes)
 nˈɑmə		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-nˈɑmə > nˈɑːmə	Stressed short vowels lengthen in open syllables
-nˈɑːmə		Final form
+nˈɑmə		Final form
 
 <Middle High German "nose": /nˈɑsə/ <nase>
-	>Hessian: /nˈɑːs/ <Nåås> (2 changes)
+	>Hessian: /nˈɑːs/ <Nåås> (5 changes)
 nˈɑsə		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-nˈɑsə > nˈɑːsə	Stressed short vowels lengthen in open syllables
+nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-nˈɑːsə > nˈɑːs	Final /ə/ lost
+nˈɑzə > nˈɑz	Final /ə/ lost
+nˈɑz > nˈɑz̥	/z/ surfaces as /z̥/ word-finally
+STAGE 3: HESSIAN
+nˈɑz̥ > nˈɑːz̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+nˈɑːz̥ > nˈɑːs	/z/ > /s/
 nˈɑːs		Final form
 
 <Middle High German "night": /nˈɑxt/ <naht>
@@ -1051,15 +1029,15 @@ nˈɑxd̥ > nˈaxd̥	Short /ɑ/ > /a/ except before nasals
 nˈaxd̥		Final form
 
 <Middle High German "fingernail": /nˈɑɡəl/ <nagel>
-	>Hessian: */nˈɑːɡ̊l̩/ - /nˈɑːɣ̊l̩/ <Nååchl> [-0.12]
+	>Hessian: */nˈaɡ̊l̩/ - /nˈɑːɣ̊l̩/ <Nååchl> [-0.38]
 nˈɑɡəl		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 nˈɑɡəl > nˈɑɡl	Schwa elided between licit consonants
 nˈɑɡl > nˈɑɡl̩	Syllabification of nasals and /l/
-nˈɑɡl̩ > nˈɑːɡl̩	Stressed short vowels lengthen in open syllables
 STAGE 2: HESSIAN
-nˈɑːɡl̩ > nˈɑːɡ̊l̩	All lenes become voiceless
-nˈɑːɡ̊l̩		Final form
+nˈɑɡl̩ > nˈaɡl̩	Short /ɑ/ > /a/ except before nasals
+nˈaɡl̩ > nˈaɡ̊l̩	All lenes become voiceless
+nˈaɡ̊l̩		Final form
 
 <Middle High German "needle": /nˈɑːdələ/ <nâdele>
 	>Hessian: */nˈɑːtl/ - /nˈɑːd̥l̩/ <Nåådl> [-0.38]
@@ -1087,11 +1065,10 @@ b̥͡flˈuːɣ̊		Final form
 <Middle High German "path": /p͡fˈɑd̥/ <pfad>
 	>Hessian: */b̥͡fˈɑːd̥/ - /pʰˈɑːd̥/ <Phååt> [-0.44]
 p͡fˈɑd̥		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-p͡fˈɑd̥ > p͡fˈɑːd̥	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-p͡fˈɑːd̥ > b͡fˈɑːd̥	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+p͡fˈɑd̥ > b͡fˈɑd̥	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+b͡fˈɑd̥ > b͡fˈɑːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 b͡fˈɑːd̥ > b̥͡fˈɑːd̥	All lenes become voiceless
 b̥͡fˈɑːd̥		Final form
 
@@ -1142,14 +1119,14 @@ rˈoːd̥ > ʀˈoːd̥	/r/ > /ʀ/
 <Middle High German "ridge": /rˈykkə/ <rücke>
 	>Hessian: */ʀˈiʃ/ - /ʀˈiɡ̊ə/ <Riggě> [-0.5]
 rˈykkə		Etymon
-STAGE 1: NEW HIGH GERMAN
-rˈykkə > rˈykə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-rˈykə > rˈyk	Final /ə/ lost
-rˈyk > rˈik	/y, ø/ unrounded and merged with /i, e/
-rˈik > rˈiɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-rˈiɡ > rˈiɡ̊	Allophonic final obstruent devoicing
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+rˈykkə > rˈykk	Final /ə/ lost
+rˈykk > rˈikk	/y, ø/ unrounded and merged with /i, e/
+rˈikk > rˈiɡɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+rˈiɡɡ > rˈiɡɡ̊	Allophonic final obstruent devoicing
+rˈiɡɡ̊ > rˈiɡ̊ɡ̊	Regressive voicing assimilation
+STAGE 2: HESSIAN
+rˈiɡ̊ɡ̊ > rˈiɡ̊	Loss of gemination
 rˈiɡ̊ > rˈiɣ̊	Postvocalic /ɡ/ > /ɣ/
 rˈiɣ̊ > rˈiʃ	/ɣ̊/ > /ʃ/ after front vowels
 rˈiʃ > ʀˈiʃ	/r/ > /ʀ/
@@ -1168,147 +1145,182 @@ rˈɛʃd̥ > ʀˈɛʃd̥	/r/ > /ʀ/
 ʀˈɛʃd̥		Final form
 
 <Middle High German "rain": /rˈɛɡən/ <rëgen>
-	>Hessian: */ʀˈɛːɡ̊ə/ - /ʀˈɛːʒ̊ə/ <Rääschě> [-0.14]
+	>Hessian: */ʀˈɛɡ̊ə/ - /ʀˈɛːʒ̊ə/ <Rääschě> [-0.29]
 rˈɛɡən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-rˈɛɡən > rˈɛːɡən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-rˈɛːɡən > rˈɛːɡə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-rˈɛːɡə > ʀˈɛːɡə	/r/ > /ʀ/
-ʀˈɛːɡə > ʀˈɛːɡ̊ə	All lenes become voiceless
-ʀˈɛːɡ̊ə		Final form
+STAGE 1: RHINE FRANCONIAN
+rˈɛɡən > rˈɛɡə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+rˈɛɡə > ʀˈɛɡə	/r/ > /ʀ/
+ʀˈɛɡə > ʀˈɛɡ̊ə	All lenes become voiceless
+ʀˈɛɡ̊ə		Final form
 
 <Middle High German "soap": /sˈei̯fə/ <seife>
 	>Hessian: */sˈeːf/ - /sˈaːf/ <Saaf> [-0.2]
 sˈei̯fə		Etymon
-STAGE 1: NEW HIGH GERMAN
-sˈei̯fə > sˈeːfə	/ei̯/ > /eː/
-STAGE 2: RHINE FRANCONIAN
-sˈeːfə > sˈeːf	Final /ə/ lost
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈei̯fə > zˈei̯fə	Initial and intervocalic /s/ > /z/
+STAGE 2: NEW HIGH GERMAN
+zˈei̯fə > zˈeːfə	/ei̯/ > /eː/
+STAGE 3: RHINE FRANCONIAN
+zˈeːfə > zˈeːf	Final /ə/ lost
+STAGE 4: HESSIAN
+zˈeːf > sˈeːf	/z/ > /s/
 sˈeːf		Final form
 
 <Middle High German "sea": /sˈeː/ <sê>
-	>Hessian: /sˈeː/ <Sẹẹ> (0 changes)
+	>Hessian: /sˈeː/ <Sẹẹ> (2 changes)
 sˈeː		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈeː > zˈeː	Initial and intervocalic /s/ > /z/
+STAGE 2: HESSIAN
+zˈeː > sˈeː	/z/ > /s/
 sˈeː		Final form
 
 <Middle High German "soul": /sˈeːlə/ <sêla>
-	>Hessian: /sˈeːl/ <Sẹẹl> (1 changes)
+	>Hessian: /sˈeːl/ <Sẹẹl> (3 changes)
 sˈeːlə		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈeːlə > sˈeːl	Final /ə/ lost
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈeːlə > zˈeːlə	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈeːlə > zˈeːl	Final /ə/ lost
+STAGE 3: HESSIAN
+zˈeːl > sˈeːl	/z/ > /s/
 sˈeːl		Final form
 
 <Middle High German "seven": /sˈibən/ <siben>
-	>Hessian: */sˈaːb̥ə/ - /sˈivə/ <siwwě> [-0.57]
+	>Hessian: */sˈib̥ə/ - /sˈivə/ <siwwě> [-0.33]
 sˈibən		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-sˈibən > sˈiːbən	Stressed short vowels lengthen in open syllables
+sˈibən > zˈibən	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-sˈiːbən > sˈei̯bən	/iː/ > /ei̯/
-sˈei̯bən > sˈai̯bən	/ei̯/ > /ai̯/
-sˈai̯bən > sˈai̯bə	Loss of coda /n/ with nasalization of stressed vowels
+zˈibən > zˈibə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 3: HESSIAN
-sˈai̯bə > sˈaːbə	/ai̯/ > /aː/ before labials
-sˈaːbə > sˈaːb̥ə	All lenes become voiceless
-sˈaːb̥ə		Final form
+zˈibə > sˈibə	/z/ > /s/
+sˈibə > sˈib̥ə	All lenes become voiceless
+sˈib̥ə		Final form
 
 <Middle High German "sing": /sˈiŋɡən/ <singen>
-	>Hessian: /sˈiŋə/ <singě> (2 changes)
+	>Hessian: /sˈiŋə/ <singě> (4 changes)
 sˈiŋɡən		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈiŋɡən > sˈiŋɡə	Loss of coda /n/ with nasalization of stressed vowels
-sˈiŋɡə > sˈiŋə	/ŋɡ/ > /ŋ/
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈiŋɡən > zˈiŋɡən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈiŋɡən > zˈiŋɡə	Loss of coda /n/ with nasalization of stressed vowels
+zˈiŋɡə > zˈiŋə	/ŋɡ/ > /ŋ/
+STAGE 3: HESSIAN
+zˈiŋə > sˈiŋə	/z/ > /s/
 sˈiŋə		Final form
 
 <Middle High German "sit": /sˈiʦən/ <sitzen>
-	>Hessian: /sˈiʦə/ <sittsě> (1 changes)
+	>Hessian: /sˈiʦə/ <sittsě> (3 changes)
 sˈiʦən		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈiʦən > sˈiʦə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈiʦən > zˈiʦən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈiʦən > zˈiʦə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+zˈiʦə > sˈiʦə	/z/ > /s/
 sˈiʦə		Final form
 
 <Middle High German "summer": /sˈumər/ <sumer>
-	>Hessian: */sˈau̯mæ̆/ - /sˈomæ̆/ <Sommä> [-0.38]
+	>Hessian: */sˈumæ̆/ - /sˈomæ̆/ <Sommä> [-0.17]
 sˈumər		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-sˈumər > sˈuːmər	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-sˈuːmər > sˈau̯mər	/uː/ > /au̯/
-sˈau̯mər > sˈau̯mɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-sˈau̯mɐ > sˈau̯mæ̆	/m/ > /\1æ̆/
-sˈau̯mæ̆		Final form
+sˈumər > zˈumər	Initial and intervocalic /s/ > /z/
+STAGE 2: HESSIAN
+zˈumər > sˈumər	/z/ > /s/
+sˈumər > sˈumɐ	Postvocalic /r/ is vocalized to /ɐ/
+sˈumɐ > sˈumæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+sˈumæ̆		Final form
 
 <Middle High German "son": /sˈun/ <sun>
-	>Hessian: */sˈau̯/ - /sˈõː/ <Sooñ> [-0.6]
+	>Hessian: */sˈũ/ - /sˈõː/ <Sooñ> [-0.4]
 sˈun		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-sˈun > sˈuːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
+sˈun > zˈun	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-sˈuːn > sˈau̯n	/uː/ > /au̯/
-sˈau̯n > sˈau̯	Loss of coda /n/ with nasalization of stressed vowels
-sˈau̯		Final form
+zˈun > zˈũ	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+zˈũ > sˈũ	/z/ > /s/
+sˈũ		Final form
 
 <Middle High German "seek": /sˈuə̯xən/ <suochen>
 	>Hessian: */sˈuːɣ̊ə/ - /sˈuɣ̊ə/ <suchě> [-0.14]
 sˈuə̯xən		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈuə̯xən > sˈuːxən	/iə̯, uə̯/ > /iː, uː/
-sˈuːxən > sˈuːxə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 2: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuə̯xən > zˈuə̯xən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈuə̯xən > zˈuːxən	/iə̯, uə̯/ > /iː, uː/
+zˈuːxən > zˈuːxə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+zˈuːxə > sˈuːxə	/z/ > /s/
 sˈuːxə > sˈuːɣ̊ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 sˈuːɣ̊ə		Final form
 
 <Middle High German "sow": /sˈuː/ <sû>
-	>Hessian: /sˈau̯/ <Sau> (1 changes)
+	>Hessian: /sˈau̯/ <Sau> (3 changes)
 sˈuː		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈuː > sˈau̯	/uː/ > /au̯/
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuː > zˈuː	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈuː > zˈau̯	/uː/ > /au̯/
+STAGE 3: HESSIAN
+zˈau̯ > sˈau̯	/z/ > /s/
 sˈau̯		Final form
 
 <Middle High German "sour": /sˈuːr/ <sûr>
-	>Hessian: /sˈau̯æ̆/ <sauä> (3 changes)
+	>Hessian: /sˈau̯æ̆/ <sauä> (5 changes)
 sˈuːr		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈuːr > sˈau̯r	/uː/ > /au̯/
-sˈau̯r > sˈau̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
-sˈau̯ɐ > sˈau̯æ̆	/̯/ > /\1æ̆/
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuːr > zˈuːr	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈuːr > zˈau̯r	/uː/ > /au̯/
+STAGE 3: HESSIAN
+zˈau̯r > sˈau̯r	/z/ > /s/
+sˈau̯r > sˈau̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
+sˈau̯ɐ > sˈau̯æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 sˈau̯æ̆		Final form
 
 <Middle High German "suck": /sˈuːɡən/ <sûgen>
 	>Hessian: */sˈau̯ɡ̊ə/ - /sˈau̯ɣ̊ə/ <sauchě> [-0.12]
 sˈuːɡən		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈuːɡən > sˈau̯ɡən	/uː/ > /au̯/
-sˈau̯ɡən > sˈau̯ɡə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 2: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuːɡən > zˈuːɡən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈuːɡən > zˈau̯ɡən	/uː/ > /au̯/
+zˈau̯ɡən > zˈau̯ɡə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+zˈau̯ɡə > sˈau̯ɡə	/z/ > /s/
 sˈau̯ɡə > sˈau̯ɡ̊ə	All lenes become voiceless
 sˈau̯ɡ̊ə		Final form
 
 <Middle High German "sweet": /sˈyə̯s̻ə/ <süeȥe>
-	>Hessian: /sˈiːs/ <siis> (4 changes)
+	>Hessian: /sˈiːs/ <siis> (6 changes)
 sˈyə̯s̻ə		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-sˈyə̯s̻ə > sˈyə̯sə	/s̻/ merged with /s/
+sˈyə̯s̻ə > zˈyə̯s̻ə	Initial and intervocalic /s/ > /z/
+zˈyə̯s̻ə > zˈyə̯sə	/s̻/ merged with /s/
 STAGE 2: NEW HIGH GERMAN
-sˈyə̯sə > sˈyə̯s	Loss of /-ə/ suffix on adjectives
+zˈyə̯sə > zˈyə̯s	Loss of /-ə/ suffix on adjectives
 STAGE 3: RHINE FRANCONIAN
-sˈyə̯s > sˈiə̯s	/y, ø/ unrounded and merged with /i, e/
-sˈiə̯s > sˈiːs	/iə̯, uə̯/ > /iː, uː/
+zˈyə̯s > zˈiə̯s	/y, ø/ unrounded and merged with /i, e/
+zˈiə̯s > zˈiːs	/iə̯, uə̯/ > /iː, uː/
+STAGE 4: HESSIAN
+zˈiːs > sˈiːs	/z/ > /s/
 sˈiːs		Final form
 
 <Middle High German "seek": /sˈyə̯xən/ <süechen>
 	>Hessian: */sˈiːʒ̊ə/ - /sˈuɣ̊ə/ <suchě> [-0.43]
 sˈyə̯xən		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈyə̯xən > sˈiə̯xən	/y, ø/ unrounded and merged with /i, e/
-sˈiə̯xən > sˈiːxən	/iə̯, uə̯/ > /iː, uː/
-sˈiːxən > sˈiːxə	Loss of coda /n/ with nasalization of stressed vowels
-sˈiːxə > sˈiːçə	/x/ > /ç/
-STAGE 2: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈyə̯xən > zˈyə̯xən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈyə̯xən > zˈiə̯xən	/y, ø/ unrounded and merged with /i, e/
+zˈiə̯xən > zˈiːxən	/iə̯, uə̯/ > /iː, uː/
+zˈiːxən > zˈiːxə	Loss of coda /n/ with nasalization of stressed vowels
+zˈiːxə > zˈiːçə	/x/ > /ç/
+STAGE 3: HESSIAN
+zˈiːçə > sˈiːçə	/z/ > /s/
 sˈiːçə > sˈiːʃə	/ç/ > /ʃ/
 sˈiːʃə > sˈiːʒ̊ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 sˈiːʒ̊ə		Final form
@@ -1316,48 +1328,67 @@ sˈiːʒ̊ə		Final form
 <Middle High German "salt": /sˈɑlʦ/ <salz>
 	>Hessian: */sˈalʦ/ - /sˈalʣ̥/ <Sallds> [-0.33]
 sˈɑlʦ		Etymon
-STAGE 1: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɑlʦ > zˈɑlʦ	Initial and intervocalic /s/ > /z/
+STAGE 2: HESSIAN
+zˈɑlʦ > sˈɑlʦ	/z/ > /s/
 sˈɑlʦ > sˈalʦ	Short /ɑ/ > /a/ except before nasals
 sˈalʦ		Final form
 
 <Middle High German "sand": /sˈɑnd̥/ <sant>
-	>Hessian: /sˈɑnd̥/ <Sånnt> (0 changes)
+	>Hessian: /sˈɑnd̥/ <Sånnt> (2 changes)
 sˈɑnd̥		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɑnd̥ > zˈɑnd̥	Initial and intervocalic /s/ > /z/
+STAGE 2: HESSIAN
+zˈɑnd̥ > sˈɑnd̥	/z/ > /s/
 sˈɑnd̥		Final form
 
 <Middle High German "say": /sˈɑɡən/ <sagen>
-	>Hessian: */sˈɑːɡ̊ə/ - /sˈɑːɣ̊ə/ <sååchě> [-0.14]
+	>Hessian: */sˈaɡ̊ə/ - /sˈɑːɣ̊ə/ <sååchě> [-0.43]
 sˈɑɡən		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
-sˈɑɡən > sˈɑːɡən	Stressed short vowels lengthen in open syllables
+sˈɑɡən > zˈɑɡən	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-sˈɑːɡən > sˈɑːɡə	Loss of coda /n/ with nasalization of stressed vowels
+zˈɑɡən > zˈɑɡə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 3: HESSIAN
-sˈɑːɡə > sˈɑːɡ̊ə	All lenes become voiceless
-sˈɑːɡ̊ə		Final form
+zˈɑɡə > sˈɑɡə	/z/ > /s/
+sˈɑɡə > sˈaɡə	Short /ɑ/ > /a/ except before nasals
+sˈaɡə > sˈaɡ̊ə	All lenes become voiceless
+sˈaɡ̊ə		Final form
 
 <Middle High German "see": /sˈɛhən/ <sehen>
 	>Hessian: */sˈɛːə/ - /sˈeːjə/ <sẹẹịjě> [-0.33]
 sˈɛhən		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 sˈɛhən > sˈɛːən	Postvocalic /h/ > ∅ with compensatory lengthening
+sˈɛːən > zˈɛːən	Initial and intervocalic /s/ > /z/
 STAGE 2: RHINE FRANCONIAN
-sˈɛːən > sˈɛːə	Loss of coda /n/ with nasalization of stressed vowels
+zˈɛːən > zˈɛːə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+zˈɛːə > sˈɛːə	/z/ > /s/
 sˈɛːə		Final form
 
 <Middle High German "self": /sˈɛlb̥/ <selp>
 	>Hessian: */sˈɛlb̥/ - /sˈɛlvæ̆/ <sällwä> [-0.43]
 sˈɛlb̥		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɛlb̥ > zˈɛlb̥	Initial and intervocalic /s/ > /z/
+STAGE 2: HESSIAN
+zˈɛlb̥ > sˈɛlb̥	/z/ > /s/
 sˈɛlb̥		Final form
 
 <Middle High German "six": /sˈɛxs/ <sehs>
 	>Hessian: */sˈɛʃs/ - /sˈɛks/ <säkks> [-0.2]
 sˈɛxs		Etymon
-STAGE 1: RHINE FRANCONIAN
-sˈɛxs > sˈɛks	/xs/ > /ks/
-sˈɛks > sˈɛɡs	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-sˈɛɡs > sˈɛɡ̊s	Regressive voicing assimilation
-STAGE 2: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɛxs > zˈɛxs	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+zˈɛxs > zˈɛks	/xs/ > /ks/
+zˈɛks > zˈɛɡs	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+zˈɛɡs > zˈɛɡ̊s	Regressive voicing assimilation
+STAGE 3: HESSIAN
+zˈɛɡ̊s > sˈɛɡ̊s	/z/ > /s/
 sˈɛɡ̊s > sˈɛɣ̊s	Postvocalic /ɡ/ > /ɣ/
 sˈɛɣ̊s > sˈɛʃs	/ɣ̊/ > /ʃ/ after front vowels
 sˈɛʃs		Final form
@@ -1451,9 +1482,8 @@ twˈɛrɡ̊		Etymon
 STAGE 1: NEW HIGH GERMAN
 twˈɛrɡ̊ > tʋˈɛrɡ̊	/w/ > /ʋ/
 tʋˈɛrɡ̊ > ʦʋˈɛrɡ̊	/t/ > /ʦ/ before /ʋ/ [UNCERTAIN]
-STAGE 2: RHINE FRANCONIAN
-ʦʋˈɛrɡ̊ > ʦʋˈɛɐɡ̊	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 2: HESSIAN
+ʦʋˈɛrɡ̊ > ʦʋˈɛɐɡ̊	Postvocalic /r/ is vocalized to /ɐ/
 ʦʋˈɛɐɡ̊ > ʦʋˈɛɐɣ̊	Postvocalic /ɡ/ > /ɣ/
 ʦʋˈɛɐɣ̊ > ʦʋˈɛɐʃ	/ɣ̊/ > /ʃ/ after front vowels
 ʦʋˈɛɐʃ > ʦʋˈæɐʃ	Stressed /ɛ/ > /æ/ before /r/
@@ -1489,8 +1519,8 @@ tˈiə̯r		Etymon
 STAGE 1: RHINE FRANCONIAN
 tˈiə̯r > tˈiːr	/iə̯, uə̯/ > /iː, uː/
 tˈiːr > dˈiːr	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-dˈiːr > dˈiːɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+dˈiːr > dˈiːɐ	Postvocalic /r/ is vocalized to /ɐ/
 dˈiːɐ > d̥ˈiːɐ	All lenes become voiceless
 d̥ˈiːɐ		Final form
 
@@ -1526,20 +1556,19 @@ tˈyːr > tˈiːr	/y, ø/ unrounded and merged with /i, e/
 tˈiːr > tˈei̯r	/iː/ > /ei̯/
 tˈei̯r > tˈai̯r	/ei̯/ > /ai̯/
 tˈai̯r > dˈai̯r	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-dˈai̯r > dˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 3: HESSIAN
-dˈai̯ɐ > dˈai̯æ̆	/̯/ > /\1æ̆/
+dˈai̯r > dˈai̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
+dˈai̯ɐ > dˈai̯æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 dˈai̯æ̆ > d̥ˈai̯æ̆	All lenes become voiceless
 d̥ˈai̯æ̆		Final form
 
 <Middle High German "day": /tˈɑɡ̊/ <tac>
 	>Hessian: /d̥ˈɑːɣ̊/ <Dååch> (4 changes)
 tˈɑɡ̊		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-tˈɑɡ̊ > tˈɑːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-tˈɑːɡ̊ > dˈɑːɡ̊	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+tˈɑɡ̊ > dˈɑɡ̊	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+dˈɑɡ̊ > dˈɑːɡ̊	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 dˈɑːɡ̊ > dˈɑːɣ̊	Postvocalic /ɡ/ > /ɣ/
 dˈɑːɣ̊ > d̥ˈɑːɣ̊	All lenes become voiceless
 d̥ˈɑːɣ̊		Final form
@@ -1548,8 +1577,9 @@ d̥ˈɑːɣ̊		Final form
 	>Hessian: */vlˈeːʃ/ - /flˈaːʃ/ <Flaasch> [-0.33]
 vlˈei̯ʃʃ		Etymon
 STAGE 1: NEW HIGH GERMAN
-vlˈei̯ʃʃ > vlˈei̯ʃ	Loss of gemination
-vlˈei̯ʃ > vlˈeːʃ	/ei̯/ > /eː/
+vlˈei̯ʃʃ > vlˈeːʃʃ	/ei̯/ > /eː/
+STAGE 2: HESSIAN
+vlˈeːʃʃ > vlˈeːʃ	Loss of gemination
 vlˈeːʃ		Final form
 
 <Middle High German "fly": /vlˈiə̯ɡən/ <vliegen>
@@ -1565,10 +1595,13 @@ vlˈiːɡ̊ə		Final form
 <Middle High German "freeze": /vrˈiə̯sən/ <vriesen>
 	>Hessian: */vʀˈiːz̥ə/ - /fʀˈiːɐn/ <friiǎn> [-0.5]
 vrˈiə̯sən		Etymon
-STAGE 1: RHINE FRANCONIAN
-vrˈiə̯sən > vrˈiːsən	/iə̯, uə̯/ > /iː, uː/
-vrˈiːsən > vrˈiːsə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 2: HESSIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+vrˈiə̯sən > vrˈiə̯zən	Initial and intervocalic /s/ > /z/
+STAGE 2: RHINE FRANCONIAN
+vrˈiə̯zən > vrˈiːzən	/iə̯, uə̯/ > /iː, uː/
+vrˈiːzən > vrˈiːzə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+vrˈiːzə > vrˈiːsə	/z/ > /s/
 vrˈiːsə > vrˈiːz̥ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 vrˈiːz̥ə > vʀˈiːz̥ə	/r/ > /ʀ/
 vʀˈiːz̥ə		Final form
@@ -1576,9 +1609,8 @@ vʀˈiːz̥ə		Final form
 <Middle High German "fresh": /vrˈiʃʃ/ <vrisch>
 	>Hessian: */vʀˈiʃ/ - /fʀˈiʃ/ <frisch> [-0.2]
 vrˈiʃʃ		Etymon
-STAGE 1: NEW HIGH GERMAN
+STAGE 1: HESSIAN
 vrˈiʃʃ > vrˈiʃ	Loss of gemination
-STAGE 2: HESSIAN
 vrˈiʃ > vʀˈiʃ	/r/ > /ʀ/
 vʀˈiʃ		Final form
 
@@ -1636,8 +1668,10 @@ vˈesd̥		Final form
 	>Hessian: */vˈinə/ - /fˈinə/ <finně> [-0.2]
 vˈindən		Etymon
 STAGE 1: RHINE FRANCONIAN
-vˈindən > vˈinən	/nd/ > /n/
-vˈinən > vˈinə	Loss of coda /n/ with nasalization of stressed vowels
+vˈindən > vˈinnən	Medial /nd/ reduced to /nn/
+vˈinnən > vˈinnə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+vˈinnə > vˈinə	Loss of gemination
 vˈinə		Final form
 
 <Middle High German "finger": /vˈiŋɡər/ <vinger>
@@ -1645,9 +1679,9 @@ vˈinə		Final form
 vˈiŋɡər		Etymon
 STAGE 1: RHINE FRANCONIAN
 vˈiŋɡər > vˈiŋər	/ŋɡ/ > /ŋ/
-vˈiŋər > vˈiŋɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
-vˈiŋɐ > vˈiŋæ̆	/ŋ/ > /\1æ̆/
+vˈiŋər > vˈiŋɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈiŋɐ > vˈiŋæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 vˈiŋæ̆		Final form
 
 <Middle High German "four": /vˈiə̯r/ <vier>
@@ -1655,39 +1689,39 @@ vˈiŋæ̆		Final form
 vˈiə̯r		Etymon
 STAGE 1: RHINE FRANCONIAN
 vˈiə̯r > vˈiːr	/iə̯, uə̯/ > /iː, uː/
-vˈiːr > vˈiːɐ	Postvocalic /r/ is vocalized to /ʀ/
+STAGE 2: HESSIAN
+vˈiːr > vˈiːɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈiːɐ		Final form
 
 <Middle High German "fish": /vˈiʃʃ/ <visch>
 	>Hessian: */vˈiʃ/ - /fˈiʃ/ <Fisch> [-0.25]
 vˈiʃʃ		Etymon
-STAGE 1: NEW HIGH GERMAN
+STAGE 1: HESSIAN
 vˈiʃʃ > vˈiʃ	Loss of gemination
 vˈiʃ		Final form
 
 <Middle High German "full": /vˈol/ <vol>
 	>Hessian: */vˈoːl/ - /fˈol/ <foll> [-0.4]
 vˈol		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-vˈol > vˈoːl	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 1: HESSIAN
+vˈol > vˈoːl	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 vˈoːl		Final form
 
 <Middle High German "bird": /vˈoɡəl/ <vogel>
-	>Hessian: */vˈoːɡ̊l̩/ - /fˈoːɣ̊l̩/ <Foochl> [-0.25]
+	>Hessian: */vˈoɡ̊l̩/ - /fˈoːɣ̊l̩/ <Foochl> [-0.38]
 vˈoɡəl		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 vˈoɡəl > vˈoɡl	Schwa elided between licit consonants
 vˈoɡl > vˈoɡl̩	Syllabification of nasals and /l/
-vˈoɡl̩ > vˈoːɡl̩	Stressed short vowels lengthen in open syllables
 STAGE 2: HESSIAN
-vˈoːɡl̩ > vˈoːɡ̊l̩	All lenes become voiceless
-vˈoːɡ̊l̩		Final form
+vˈoɡl̩ > vˈoɡ̊l̩	All lenes become voiceless
+vˈoɡ̊l̩		Final form
 
 <Middle High German "root": /vˈurʦəl/ <wurzel>
 	>Hessian: */vˈuɐʦəl/ - /vˈɔɐʦl̩/ <wǫǎttsl> [-0.43]
 vˈurʦəl		Etymon
-STAGE 1: RHINE FRANCONIAN
-vˈurʦəl > vˈuɐʦəl	Postvocalic /r/ is vocalized to /ʀ/
+STAGE 1: HESSIAN
+vˈurʦəl > vˈuɐʦəl	Postvocalic /r/ is vocalized to /ɐ/
 vˈuɐʦəl		Final form
 
 <Middle High German "fox": /vˈuxs/ <vuhs>
@@ -1718,18 +1752,13 @@ vˈynf > vˈinf	/y, ø/ unrounded and merged with /i, e/
 vˈinf		Final form
 
 <Middle High German "for": /vˈyr/ <vür>
-	>Hessian: */vˈai̯æ̆/ - /fæ̆/ <fä> [-0.71]
+	>Hessian: */vˈiɐ/ - /fæ̆/ <fä> [-1.0]
 vˈyr		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-vˈyr > vˈyːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-vˈyːr > vˈiːr	/y, ø/ unrounded and merged with /i, e/
-vˈiːr > vˈei̯r	/iː/ > /ei̯/
-vˈei̯r > vˈai̯r	/ei̯/ > /ai̯/
-vˈai̯r > vˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-vˈai̯ɐ > vˈai̯æ̆	/̯/ > /\1æ̆/
-vˈai̯æ̆		Final form
+STAGE 1: RHINE FRANCONIAN
+vˈyr > vˈir	/y, ø/ unrounded and merged with /i, e/
+STAGE 2: HESSIAN
+vˈir > vˈiɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈiɐ		Final form
 
 <Middle High German "feel": /vˈyə̯lən/ <fuolen>
 	>Hessian: */vˈiːlə/ - /fˈiːlə/ <fiilě> [-0.17]
@@ -1758,36 +1787,33 @@ STAGE 1: RHINE FRANCONIAN
 vˈyːr > vˈiːr	/y, ø/ unrounded and merged with /i, e/
 vˈiːr > vˈei̯r	/iː/ > /ei̯/
 vˈei̯r > vˈai̯r	/ei̯/ > /ai̯/
-vˈai̯r > vˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
-vˈai̯ɐ > vˈai̯æ̆	/̯/ > /\1æ̆/
+vˈai̯r > vˈai̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈai̯ɐ > vˈai̯æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 vˈai̯æ̆		Final form
 
 <Middle High German "father": /vˈɑtər/ <vater>
-	>Hessian: */vˈɑːd̥æ̆/ - /fˈad̥æ̆/ <Faddä> [-0.38]
+	>Hessian: */vˈad̥æ̆/ - /fˈad̥æ̆/ <Faddä> [-0.14]
 vˈɑtər		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-vˈɑtər > vˈɑːtər	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-vˈɑːtər > vˈɑːdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-vˈɑːdər > vˈɑːdɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-vˈɑːdɐ > vˈɑːdæ̆	/d/ > /\1æ̆/
-vˈɑːdæ̆ > vˈɑːd̥æ̆	All lenes become voiceless
-vˈɑːd̥æ̆		Final form
+STAGE 1: RHINE FRANCONIAN
+vˈɑtər > vˈɑdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+vˈɑdər > vˈɑdɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈɑdɐ > vˈɑdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+vˈɑdæ̆ > vˈadæ̆	Short /ɑ/ > /a/ except before nasals
+vˈadæ̆ > vˈad̥æ̆	All lenes become voiceless
+vˈad̥æ̆		Final form
 
 <Middle High German "feather": /vˈɛdərə/ <vëdere>
-	>Hessian: */vˈɛːd̥æ̆/ - /fˈɛd̥æ̆/ <Fäddä> [-0.25]
+	>Hessian: */vˈɛd̥æ̆/ - /fˈɛd̥æ̆/ <Fäddä> [-0.14]
 vˈɛdərə		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-vˈɛdərə > vˈɛːdərə	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-vˈɛːdərə > vˈɛːdər	Final /ə/ lost
-vˈɛːdər > vˈɛːdɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-vˈɛːdɐ > vˈɛːdæ̆	/d/ > /\1æ̆/
-vˈɛːdæ̆ > vˈɛːd̥æ̆	All lenes become voiceless
-vˈɛːd̥æ̆		Final form
+STAGE 1: RHINE FRANCONIAN
+vˈɛdərə > vˈɛdər	Final /ə/ lost
+STAGE 2: HESSIAN
+vˈɛdər > vˈɛdɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈɛdɐ > vˈɛdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+vˈɛdæ̆ > vˈɛd̥æ̆	All lenes become voiceless
+vˈɛd̥æ̆		Final form
 
 <Middle High German "weak": /wˈei̯x/ <weich>
 	>Hessian: */vˈeːʃ/ - /vˈaːʃ/ <waasch> [-0.2]
@@ -1828,10 +1854,11 @@ wˈind̥ər		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈind̥ər > ʋˈind̥ər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈind̥ər > ʋˈin̥ər	/nd/ > /n/
-ʋˈin̥ər > ʋˈin̥ɐ	Postvocalic /r/ is vocalized to /ʀ/
+ʋˈind̥ər > ʋˈinn̥ər	Medial /nd/ reduced to /nn/
 STAGE 3: HESSIAN
-ʋˈin̥ɐ > ʋˈin̥æ̆	/̥/ > /\1æ̆/
+ʋˈinn̥ər > ʋˈin̥ər	Loss of gemination
+ʋˈin̥ər > ʋˈin̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈin̥ɐ > ʋˈin̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʋˈin̥æ̆ > vˈin̥æ̆	/ʋ/ > /v/
 vˈin̥æ̆		Final form
 
@@ -1842,28 +1869,22 @@ STAGE 1: NEW HIGH GERMAN
 wˈintər > ʋˈintər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
 ʋˈintər > ʋˈindər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʋˈindər > ʋˈindɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 3: HESSIAN
-ʋˈindɐ > ʋˈindæ̆	/d/ > /\1æ̆/
+ʋˈindər > ʋˈindɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈindɐ > ʋˈindæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʋˈindæ̆ > vˈindæ̆	/ʋ/ > /v/
 vˈindæ̆ > vˈind̥æ̆	All lenes become voiceless
 vˈind̥æ̆		Final form
 
 <Middle High German "we": /wˈir/ <wir>
-	>Hessian: */vˈai̯æ̆/ - /mˈiːɐ/ <miiǎ> [-0.71]
+	>Hessian: */vˈiɐ/ - /mˈiːɐ/ <miiǎ> [-0.4]
 wˈir		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-wˈir > wˈiːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: NEW HIGH GERMAN
-wˈiːr > ʋˈiːr	/w/ > /ʋ/
-STAGE 3: RHINE FRANCONIAN
-ʋˈiːr > ʋˈei̯r	/iː/ > /ei̯/
-ʋˈei̯r > ʋˈai̯r	/ei̯/ > /ai̯/
-ʋˈai̯r > ʋˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 4: HESSIAN
-ʋˈai̯ɐ > ʋˈai̯æ̆	/̯/ > /\1æ̆/
-ʋˈai̯æ̆ > vˈai̯æ̆	/ʋ/ > /v/
-vˈai̯æ̆		Final form
+STAGE 1: NEW HIGH GERMAN
+wˈir > ʋˈir	/w/ > /ʋ/
+STAGE 2: HESSIAN
+ʋˈir > ʋˈiɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈiɐ > vˈiɐ	/ʋ/ > /v/
+vˈiɐ		Final form
 
 <Middle High German "know": /wˈis̻s̻ən/ <wiȥȥen>
 	>Hessian: /vˈiz̥ə/ <wizsě> (6 changes)
@@ -1871,11 +1892,11 @@ wˈis̻s̻ən		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 wˈis̻s̻ən > wˈissən	/s̻/ merged with /s/
 STAGE 2: NEW HIGH GERMAN
-wˈissən > wˈisən	Loss of gemination
-wˈisən > ʋˈisən	/w/ > /ʋ/
+wˈissən > ʋˈissən	/w/ > /ʋ/
 STAGE 3: RHINE FRANCONIAN
-ʋˈisən > ʋˈisə	Loss of coda /n/ with nasalization of stressed vowels
+ʋˈissən > ʋˈissə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 4: HESSIAN
+ʋˈissə > ʋˈisə	Loss of gemination
 ʋˈisə > ʋˈiz̥ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 ʋˈiz̥ə > vˈiz̥ə	/ʋ/ > /v/
 vˈiz̥ə		Final form
@@ -1920,11 +1941,11 @@ vˈolf		Final form
 	>Hessian: /vˈol/ <Woll> (4 changes)
 wˈollə		Etymon
 STAGE 1: NEW HIGH GERMAN
-wˈollə > wˈolə	Loss of gemination
-wˈolə > ʋˈolə	/w/ > /ʋ/
+wˈollə > ʋˈollə	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈolə > ʋˈol	Final /ə/ lost
+ʋˈollə > ʋˈoll	Final /ə/ lost
 STAGE 3: HESSIAN
+ʋˈoll > ʋˈol	Loss of gemination
 ʋˈol > vˈol	/ʋ/ > /v/
 vˈol		Final form
 
@@ -1936,8 +1957,8 @@ wˈort > ʋˈort	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
 ʋˈort > ʋˈord	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 ʋˈord > ʋˈord̥	Allophonic final obstruent devoicing
-ʋˈord̥ > ʋˈoɐd̥	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 3: HESSIAN
+ʋˈord̥ > ʋˈoɐd̥	Postvocalic /r/ is vocalized to /ɐ/
 ʋˈoɐd̥ > ʋˈɔɐd̥	/o/ > /ɔ/ before /r/
 ʋˈɔɐd̥ > vˈɔɐd̥	/ʋ/ > /v/
 vˈɔɐd̥		Final form
@@ -1946,11 +1967,11 @@ vˈɔɐd̥		Final form
 	>Hessian: */vˈox/ - /vˈɔxə/ <Woche> [-0.4]
 wˈoxxə		Etymon
 STAGE 1: NEW HIGH GERMAN
-wˈoxxə > wˈoxə	Loss of gemination
-wˈoxə > ʋˈoxə	/w/ > /ʋ/
+wˈoxxə > ʋˈoxxə	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈoxə > ʋˈox	Final /ə/ lost
+ʋˈoxxə > ʋˈoxx	Final /ə/ lost
 STAGE 3: HESSIAN
+ʋˈoxx > ʋˈox	Loss of gemination
 ʋˈox > vˈox	/ʋ/ > /v/
 vˈox		Final form
 
@@ -1960,10 +1981,11 @@ wˈund̥ər		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈund̥ər > ʋˈund̥ər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈund̥ər > ʋˈun̥ər	/nd/ > /n/
-ʋˈun̥ər > ʋˈun̥ɐ	Postvocalic /r/ is vocalized to /ʀ/
+ʋˈund̥ər > ʋˈunn̥ər	Medial /nd/ reduced to /nn/
 STAGE 3: HESSIAN
-ʋˈun̥ɐ > ʋˈun̥æ̆	/̥/ > /\1æ̆/
+ʋˈunn̥ər > ʋˈun̥ər	Loss of gemination
+ʋˈun̥ər > ʋˈun̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈun̥ɐ > ʋˈun̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʋˈun̥æ̆ > vˈun̥æ̆	/ʋ/ > /v/
 vˈun̥æ̆		Final form
 
@@ -1974,9 +1996,9 @@ STAGE 1: NEW HIGH GERMAN
 wˈuntər > ʋˈuntər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
 ʋˈuntər > ʋˈundər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʋˈundər > ʋˈundɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 3: HESSIAN
-ʋˈundɐ > ʋˈundæ̆	/d/ > /\1æ̆/
+ʋˈundər > ʋˈundɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈundɐ > ʋˈundæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʋˈundæ̆ > vˈundæ̆	/ʋ/ > /v/
 vˈundæ̆ > vˈund̥æ̆	All lenes become voiceless
 vˈund̥æ̆		Final form
@@ -1986,9 +2008,8 @@ vˈund̥æ̆		Final form
 wˈurm		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈurm > ʋˈurm	/w/ > /ʋ/
-STAGE 2: RHINE FRANCONIAN
-ʋˈurm > ʋˈuɐm	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 2: HESSIAN
+ʋˈurm > ʋˈuɐm	Postvocalic /r/ is vocalized to /ɐ/
 ʋˈuɐm > vˈuɐm	/ʋ/ > /v/
 vˈuɐm		Final form
 
@@ -2009,9 +2030,8 @@ vˈinʃə		Final form
 wˈɑrm		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈɑrm > ʋˈɑrm	/w/ > /ʋ/
-STAGE 2: RHINE FRANCONIAN
-ʋˈɑrm > ʋˈɑɐm	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 2: HESSIAN
+ʋˈɑrm > ʋˈɑɐm	Postvocalic /r/ is vocalized to /ɐ/
 ʋˈɑɐm > ʋˈaɐm	Short /ɑ/ > /a/ except before nasals
 ʋˈaɐm > vˈaɐm	/ʋ/ > /v/
 vˈaɐm		Final form
@@ -2034,41 +2054,37 @@ wˈɑs̻s̻ər		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 wˈɑs̻s̻ər > wˈɑssər	/s̻/ merged with /s/
 STAGE 2: NEW HIGH GERMAN
-wˈɑssər > wˈɑsər	Loss of gemination
-wˈɑsər > ʋˈɑsər	/w/ > /ʋ/
-STAGE 3: RHINE FRANCONIAN
-ʋˈɑsər > ʋˈɑsɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 4: HESSIAN
+wˈɑssər > ʋˈɑssər	/w/ > /ʋ/
+STAGE 3: HESSIAN
+ʋˈɑssər > ʋˈɑsər	Loss of gemination
+ʋˈɑsər > ʋˈɑsɐ	Postvocalic /r/ is vocalized to /ɐ/
 ʋˈɑsɐ > ʋˈɑz̥ɐ	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
-ʋˈɑz̥ɐ > ʋˈɑz̥æ̆	/̥/ > /\1æ̆/
+ʋˈɑz̥ɐ > ʋˈɑz̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʋˈɑz̥æ̆ > ʋˈaz̥æ̆	Short /ɑ/ > /a/ except before nasals
 ʋˈaz̥æ̆ > vˈaz̥æ̆	/ʋ/ > /v/
 vˈaz̥æ̆		Final form
 
 <Middle High German "weather": /wˈɛtər/ <weter>
-	>Hessian: */vˈɛːd̥æ̆/ - /vˈɛd̥æ̆/ <Wäddä> [-0.12]
+	>Hessian: /vˈɛd̥æ̆/ <Wäddä> (6 changes)
 wˈɛtər		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-wˈɛtər > wˈɛːtər	Stressed short vowels lengthen in open syllables
-STAGE 2: NEW HIGH GERMAN
-wˈɛːtər > ʋˈɛːtər	/w/ > /ʋ/
-STAGE 3: RHINE FRANCONIAN
-ʋˈɛːtər > ʋˈɛːdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʋˈɛːdər > ʋˈɛːdɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 4: HESSIAN
-ʋˈɛːdɐ > ʋˈɛːdæ̆	/d/ > /\1æ̆/
-ʋˈɛːdæ̆ > vˈɛːdæ̆	/ʋ/ > /v/
-vˈɛːdæ̆ > vˈɛːd̥æ̆	All lenes become voiceless
-vˈɛːd̥æ̆		Final form
+STAGE 1: NEW HIGH GERMAN
+wˈɛtər > ʋˈɛtər	/w/ > /ʋ/
+STAGE 2: RHINE FRANCONIAN
+ʋˈɛtər > ʋˈɛdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 3: HESSIAN
+ʋˈɛdər > ʋˈɛdɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈɛdɐ > ʋˈɛdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+ʋˈɛdæ̆ > vˈɛdæ̆	/ʋ/ > /v/
+vˈɛdæ̆ > vˈɛd̥æ̆	All lenes become voiceless
+vˈɛd̥æ̆		Final form
 
 <Middle High German "way": /wˈɛɡ̊/ <wec>
 	>Hessian: /vˈɛːʃ/ <Wääsch> (5 changes)
 wˈɛɡ̊		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-wˈɛɡ̊ > wˈɛːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: NEW HIGH GERMAN
-wˈɛːɡ̊ > ʋˈɛːɡ̊	/w/ > /ʋ/
-STAGE 3: HESSIAN
+STAGE 1: NEW HIGH GERMAN
+wˈɛɡ̊ > ʋˈɛɡ̊	/w/ > /ʋ/
+STAGE 2: HESSIAN
+ʋˈɛɡ̊ > ʋˈɛːɡ̊	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 ʋˈɛːɡ̊ > ʋˈɛːɣ̊	Postvocalic /ɡ/ > /ɣ/
 ʋˈɛːɣ̊ > ʋˈɛːʃ	/ɣ̊/ > /ʃ/ after front vowels
 ʋˈɛːʃ > vˈɛːʃ	/ʋ/ > /v/
@@ -2129,14 +2145,15 @@ STAGE 1: HESSIAN
 ɡ̊ˈold̥		Final form
 
 <Middle High German "god": /ɡˈot/ <got>
-	>Hessian: */ɡ̊ˈod̥/ - /ɡ̊ˈot/ <Gott> [-0.33]
+	>Hessian: */ɡ̊ˈoːd̥/ - /ɡ̊ˈot/ <Gott> [-0.43]
 ɡˈot		Etymon
 STAGE 1: RHINE FRANCONIAN
 ɡˈot > ɡˈod	Binnendeutsche Konsonantenschwächung: all plosives become lenes
 ɡˈod > ɡˈod̥	Allophonic final obstruent devoicing
 STAGE 2: HESSIAN
-ɡˈod̥ > ɡ̊ˈod̥	All lenes become voiceless
-ɡ̊ˈod̥		Final form
+ɡˈod̥ > ɡˈoːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+ɡˈoːd̥ > ɡ̊ˈoːd̥	All lenes become voiceless
+ɡ̊ˈoːd̥		Final form
 
 <Middle High German "good": /ɡˈuə̯t/ <guot>
 	>Hessian: /ɡ̊ˈuːd̥/ <guut> (4 changes)
@@ -2159,9 +2176,8 @@ STAGE 1: HESSIAN
 <Middle High German "yarn": /ɡˈɑrn/ <garn>
 	>Hessian: */ɡ̊ˈaɐn/ - /ɡ̊ˈɑːn/ <Gåån> [-0.33]
 ɡˈɑrn		Etymon
-STAGE 1: RHINE FRANCONIAN
-ɡˈɑrn > ɡˈɑɐn	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+ɡˈɑrn > ɡˈɑɐn	Postvocalic /r/ is vocalized to /ɐ/
 ɡˈɑɐn > ɡˈaɐn	Short /ɑ/ > /a/ except before nasals
 ɡˈaɐn > ɡ̊ˈaɐn	All lenes become voiceless
 ɡ̊ˈaɐn		Final form
@@ -2188,22 +2204,19 @@ STAGE 2: HESSIAN
 ɡ̊ˈãː		Final form
 
 <Middle High German "give": /ɡˈɛbən/ <geben>
-	>Hessian: */ɡ̊ˈɛːb̥ə/ - /ɡ̊ˈɛvə/ <gäwwě> [-0.38]
+	>Hessian: */ɡ̊ˈɛb̥ə/ - /ɡ̊ˈɛvə/ <gäwwě> [-0.29]
 ɡˈɛbən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ɡˈɛbən > ɡˈɛːbən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-ɡˈɛːbən > ɡˈɛːbə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-ɡˈɛːbə > ɡ̊ˈɛːb̥ə	All lenes become voiceless
-ɡ̊ˈɛːb̥ə		Final form
+STAGE 1: RHINE FRANCONIAN
+ɡˈɛbən > ɡˈɛbə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+ɡˈɛbə > ɡ̊ˈɛb̥ə	All lenes become voiceless
+ɡ̊ˈɛb̥ə		Final form
 
 <Middle High German "yellow": /ɡˈɛl/ <gël>
 	>Hessian: /ɡ̊ˈɛːl/ <gääl> (2 changes)
 ɡˈɛl		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ɡˈɛl > ɡˈɛːl	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+ɡˈɛl > ɡˈɛːl	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 ɡˈɛːl > ɡ̊ˈɛːl	All lenes become voiceless
 ɡ̊ˈɛːl		Final form
 
@@ -2256,24 +2269,22 @@ STAGE 2: HESSIAN
 ʃd̥ˈuːl		Final form
 
 <Middle High German "steal": /ʃtˈɛlən/ <stelan>
-	>Hessian: /ʃd̥ˈɛːlə/ <schdäälě> (4 changes)
+	>Hessian: */ʃd̥ˈɛlə/ - /ʃd̥ˈɛːlə/ <schdäälě> [-0.12]
 ʃtˈɛlən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ʃtˈɛlən > ʃtˈɛːlən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-ʃtˈɛːlən > ʃtˈɛːlə	Loss of coda /n/ with nasalization of stressed vowels
-ʃtˈɛːlə > ʃdˈɛːlə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-STAGE 3: HESSIAN
-ʃdˈɛːlə > ʃd̥ˈɛːlə	All lenes become voiceless
-ʃd̥ˈɛːlə		Final form
+STAGE 1: RHINE FRANCONIAN
+ʃtˈɛlən > ʃtˈɛlə	Loss of coda /n/ with nasalization of stressed vowels
+ʃtˈɛlə > ʃdˈɛlə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+STAGE 2: HESSIAN
+ʃdˈɛlə > ʃd̥ˈɛlə	All lenes become voiceless
+ʃd̥ˈɛlə		Final form
 
 <Middle High German "star": /ʃtˈɛrnə/ <stërne>
 	>Hessian: */ʃd̥ˈæɐnə/ - /ʃd̥ˈæɐn/ <Schdȁǎnn> [-0.12]
 ʃtˈɛrnə		Etymon
 STAGE 1: RHINE FRANCONIAN
 ʃtˈɛrnə > ʃdˈɛrnə	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʃdˈɛrnə > ʃdˈɛɐnə	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+ʃdˈɛrnə > ʃdˈɛɐnə	Postvocalic /r/ is vocalized to /ɐ/
 ʃdˈɛɐnə > ʃdˈæɐnə	Stressed /ɛ/ > /æ/ before /r/
 ʃdˈæɐnə > ʃd̥ˈæɐnə	All lenes become voiceless
 ʃd̥ˈæɐnə		Final form
@@ -2282,11 +2293,11 @@ STAGE 2: HESSIAN
 	>Hessian: /ʃvˈimə/ <schwimmě> (4 changes)
 ʃwˈimmən		Etymon
 STAGE 1: NEW HIGH GERMAN
-ʃwˈimmən > ʃwˈimən	Loss of gemination
-ʃwˈimən > ʃʋˈimən	/w/ > /ʋ/
+ʃwˈimmən > ʃʋˈimmən	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʃʋˈimən > ʃʋˈimə	Loss of coda /n/ with nasalization of stressed vowels
+ʃʋˈimmən > ʃʋˈimmə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 3: HESSIAN
+ʃʋˈimmə > ʃʋˈimə	Loss of gemination
 ʃʋˈimə > ʃvˈimə	/ʋ/ > /v/
 ʃvˈimə		Final form
 
@@ -2295,9 +2306,8 @@ STAGE 3: HESSIAN
 ʃwˈɑrʦ		Etymon
 STAGE 1: NEW HIGH GERMAN
 ʃwˈɑrʦ > ʃʋˈɑrʦ	/w/ > /ʋ/
-STAGE 2: RHINE FRANCONIAN
-ʃʋˈɑrʦ > ʃʋˈɑɐʦ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
+STAGE 2: HESSIAN
+ʃʋˈɑrʦ > ʃʋˈɑɐʦ	Postvocalic /r/ is vocalized to /ɐ/
 ʃʋˈɑɐʦ > ʃʋˈaɐʦ	Short /ɑ/ > /a/ except before nasals
 ʃʋˈaɐʦ > ʃvˈaɐʦ	/ʋ/ > /v/
 ʃvˈaɐʦ		Final form
@@ -2309,9 +2319,9 @@ STAGE 1: NEW HIGH GERMAN
 ʃwˈɛstər > ʃʋˈɛstər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
 ʃʋˈɛstər > ʃʋˈɛsdər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʃʋˈɛsdər > ʃʋˈɛsdɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 3: HESSIAN
-ʃʋˈɛsdɐ > ʃʋˈɛsdæ̆	/d/ > /\1æ̆/
+ʃʋˈɛsdər > ʃʋˈɛsdɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʃʋˈɛsdɐ > ʃʋˈɛsdæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ʃʋˈɛsdæ̆ > ʃvˈɛsdæ̆	/ʋ/ > /v/
 ʃvˈɛsdæ̆ > ʃvˈɛsd̥æ̆	All lenes become voiceless
 ʃvˈɛsd̥æ̆		Final form
@@ -2365,11 +2375,10 @@ STAGE 2: RHINE FRANCONIAN
 <Middle High German "shape": /ʃˈɑffən/ <schaffen>
 	>Hessian: /ʃˈav̥ə/ <schavvě> (4 changes)
 ʃˈɑffən		Etymon
-STAGE 1: NEW HIGH GERMAN
-ʃˈɑffən > ʃˈɑfən	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-ʃˈɑfən > ʃˈɑfə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+ʃˈɑffən > ʃˈɑffə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+ʃˈɑffə > ʃˈɑfə	Loss of gemination
 ʃˈɑfə > ʃˈɑv̥ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 ʃˈɑv̥ə > ʃˈav̥ə	Short /ɑ/ > /a/ except before nasals
 ʃˈav̥ə		Final form
@@ -2379,8 +2388,8 @@ STAGE 3: HESSIAN
 ʃˈɑrp͡f		Etymon
 STAGE 1: RHINE FRANCONIAN
 ʃˈɑrp͡f > ʃˈɑrb͡f	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ʃˈɑrb͡f > ʃˈɑɐb͡f	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+ʃˈɑrb͡f > ʃˈɑɐb͡f	Postvocalic /r/ is vocalized to /ɐ/
 ʃˈɑɐb͡f > ʃˈaɐb͡f	Short /ɑ/ > /a/ except before nasals
 ʃˈaɐb͡f > ʃˈaɐb̥͡f	All lenes become voiceless
 ʃˈaɐb̥͡f		Final form
@@ -2454,15 +2463,13 @@ STAGE 1: RHINE FRANCONIAN
 ʦˈuŋ		Final form
 
 <Middle High German "tooth": /ʦˈɑn/ <zan>
-	>Hessian: /ʦˈãː/ <Tsaañ> (3 changes)
+	>Hessian: */ʦˈã/ - /ʦˈãː/ <Tsaañ> [-0.2]
 ʦˈɑn		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ʦˈɑn > ʦˈɑːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-ʦˈɑːn > ʦˈɑ̃ː	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 3: HESSIAN
-ʦˈɑ̃ː > ʦˈãː	Short /ɑ/ > /a/ except before nasals
-ʦˈãː		Final form
+STAGE 1: RHINE FRANCONIAN
+ʦˈɑn > ʦˈɑ̃	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 2: HESSIAN
+ʦˈɑ̃ > ʦˈã	Short /ɑ/ > /a/ except before nasals
+ʦˈã		Final form
 
 <Middle High German "tooth": /ʦˈɑnd̥/ <zant>
 	>Hessian: */ʦˈɑnd̥/ - /ʦˈãː/ <Tsaañ> [-0.67]
@@ -2495,40 +2502,30 @@ STAGE 1: NEW HIGH GERMAN
 <Middle High German "edge": /ˈekkə/ <ecke>
 	>Hessian: */ˈeʃ/ - /ˈek/ <Ẹkk> [-0.33]
 ˈekkə		Etymon
-STAGE 1: NEW HIGH GERMAN
-ˈekkə > ˈekə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-ˈekə > ˈek	Final /ə/ lost
-ˈek > ˈeɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ˈeɡ > ˈeɡ̊	Allophonic final obstruent devoicing
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+ˈekkə > ˈekk	Final /ə/ lost
+ˈekk > ˈeɡɡ	Binnendeutsche Konsonantenschwächung: all plosives become lenes
+ˈeɡɡ > ˈeɡɡ̊	Allophonic final obstruent devoicing
+ˈeɡɡ̊ > ˈeɡ̊ɡ̊	Regressive voicing assimilation
+STAGE 2: HESSIAN
+ˈeɡ̊ɡ̊ > ˈeɡ̊	Loss of gemination
 ˈeɡ̊ > ˈeɣ̊	Postvocalic /ɡ/ > /ɣ/
 ˈeɣ̊ > ˈeʃ	/ɣ̊/ > /ʃ/ after front vowels
 ˈeʃ		Final form
 
 <Middle High German "in": /ˈin/ <in>
-	>Hessian: */ˈai̯/ - /ˈin/ <inn> [-0.5]
+	>Hessian: */ˈĩ/ - /ˈin/ <inn> [-0.33]
 ˈin		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ˈin > ˈiːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-ˈiːn > ˈei̯n	/iː/ > /ei̯/
-ˈei̯n > ˈai̯n	/ei̯/ > /ai̯/
-ˈai̯n > ˈai̯	Loss of coda /n/ with nasalization of stressed vowels
-ˈai̯		Final form
+STAGE 1: RHINE FRANCONIAN
+ˈin > ˈĩ	Loss of coda /n/ with nasalization of stressed vowels
+ˈĩ		Final form
 
 <Middle High German "ye": /ˈir/ <ir>
-	>Hessian: */ˈai̯æ̆/ - /ˈiːɐ/ <iiǎ> [-0.67]
+	>Hessian: */ˈiɐ/ - /ˈiːɐ/ <iiǎ> [-0.25]
 ˈir		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ˈir > ˈiːr	Vowels lengthened in monosyllabic words ending in a lenis consonant
-STAGE 2: RHINE FRANCONIAN
-ˈiːr > ˈei̯r	/iː/ > /ei̯/
-ˈei̯r > ˈai̯r	/ei̯/ > /ai̯/
-ˈai̯r > ˈai̯ɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-ˈai̯ɐ > ˈai̯æ̆	/̯/ > /\1æ̆/
-ˈai̯æ̆		Final form
+STAGE 1: HESSIAN
+ˈir > ˈiɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈiɐ		Final form
 
 <Middle High German "I": /ˈix/ <ich>
 	>Hessian: /ˈiʃ/ <ischsch> (2 changes)
@@ -2561,20 +2558,19 @@ STAGE 3: HESSIAN
 ˈaːɣ̊		Final form
 
 <Middle High German "oven": /ˈovən/ <oven>
-	>Hessian: /ˈoːvə/ <Oowě> (2 changes)
+	>Hessian: */ˈovə/ - /ˈoːvə/ <Oowě> [-0.2]
 ˈovən		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ˈovən > ˈoːvən	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-ˈoːvən > ˈoːvə	Loss of coda /n/ with nasalization of stressed vowels
-ˈoːvə		Final form
+STAGE 1: RHINE FRANCONIAN
+ˈovən > ˈovə	Loss of coda /n/ with nasalization of stressed vowels
+ˈovə		Final form
 
 <Middle High German "ear": /ˈoːrə/ <ôre>
 	>Hessian: /ˈoːɐ/ <ơơǎ> (2 changes)
 ˈoːrə		Etymon
 STAGE 1: RHINE FRANCONIAN
 ˈoːrə > ˈoːr	Final /ə/ lost
-ˈoːr > ˈoːɐ	Postvocalic /r/ is vocalized to /ʀ/
+STAGE 2: HESSIAN
+ˈoːr > ˈoːɐ	Postvocalic /r/ is vocalized to /ɐ/
 ˈoːɐ		Final form
 
 <Middle High German "us": /ˈuns/ <uns>
@@ -2587,9 +2583,9 @@ STAGE 1: RHINE FRANCONIAN
 ˈuntər		Etymon
 STAGE 1: RHINE FRANCONIAN
 ˈuntər > ˈundər	Binnendeutsche Konsonantenschwächung: all plosives become lenes
-ˈundər > ˈundɐ	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
-ˈundɐ > ˈundæ̆	/d/ > /\1æ̆/
+ˈundər > ˈundɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈundɐ > ˈundæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ˈundæ̆ > ˈund̥æ̆	All lenes become voiceless
 ˈund̥æ̆		Final form
 
@@ -2601,20 +2597,15 @@ STAGE 1: RHINE FRANCONIAN
 ˈau̯f		Final form
 
 <Middle High German "over": /ˈybər/ <über>
-	>Hessian: */ˈaːb̥æ̆/ - /ˈivæ̆/ <iwwä> [-0.57]
+	>Hessian: */ˈib̥æ̆/ - /ˈivæ̆/ <iwwä> [-0.33]
 ˈybər		Etymon
-STAGE 1: EARLY NEW HIGH GERMAN
-ˈybər > ˈyːbər	Stressed short vowels lengthen in open syllables
-STAGE 2: RHINE FRANCONIAN
-ˈyːbər > ˈiːbər	/y, ø/ unrounded and merged with /i, e/
-ˈiːbər > ˈei̯bər	/iː/ > /ei̯/
-ˈei̯bər > ˈai̯bər	/ei̯/ > /ai̯/
-ˈai̯bər > ˈai̯bɐ	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 3: HESSIAN
-ˈai̯bɐ > ˈai̯bæ̆	/b/ > /\1æ̆/
-ˈai̯bæ̆ > ˈaːbæ̆	/ai̯/ > /aː/ before labials
-ˈaːbæ̆ > ˈaːb̥æ̆	All lenes become voiceless
-ˈaːb̥æ̆		Final form
+STAGE 1: RHINE FRANCONIAN
+ˈybər > ˈibər	/y, ø/ unrounded and merged with /i, e/
+STAGE 2: HESSIAN
+ˈibər > ˈibɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈibɐ > ˈibæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+ˈibæ̆ > ˈib̥æ̆	All lenes become voiceless
+ˈib̥æ̆		Final form
 
 <Middle High German "owl": /ˈyːlə/ <iule>
 	>Hessian: */ˈai̯l/ - /ˈoi̯l/ <Oil> [-0.2]
@@ -2629,20 +2620,18 @@ STAGE 1: RHINE FRANCONIAN
 <Middle High German "ape": /ˈɑffə/ <affe>
 	>Hessian: /ˈaf/ <Aff> (3 changes)
 ˈɑffə		Etymon
-STAGE 1: NEW HIGH GERMAN
-ˈɑffə > ˈɑfə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-ˈɑfə > ˈɑf	Final /ə/ lost
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+ˈɑffə > ˈɑff	Final /ə/ lost
+STAGE 2: HESSIAN
+ˈɑff > ˈɑf	Loss of gemination
 ˈɑf > ˈaf	Short /ɑ/ > /a/ except before nasals
 ˈaf		Final form
 
 <Middle High German "all": /ˈɑll/ <al>
 	>Hessian: /ˈal/ <all> (2 changes)
 ˈɑll		Etymon
-STAGE 1: NEW HIGH GERMAN
+STAGE 1: HESSIAN
 ˈɑll > ˈɑl	Loss of gemination
-STAGE 2: HESSIAN
 ˈɑl > ˈal	Short /ɑ/ > /a/ except before nasals
 ˈal		Final form
 
@@ -2657,13 +2646,14 @@ STAGE 2: HESSIAN
 ˈald̥		Final form
 
 <Middle High German "other": /ˈɑndər/ <ander>
-	>Hessian: /ˈɑnæ̆/ <ånnä> (3 changes)
+	>Hessian: /ˈɑnæ̆/ <ånnä> (4 changes)
 ˈɑndər		Etymon
 STAGE 1: RHINE FRANCONIAN
-ˈɑndər > ˈɑnər	/nd/ > /n/
-ˈɑnər > ˈɑnɐ	Postvocalic /r/ is vocalized to /ʀ/
+ˈɑndər > ˈɑnnər	Medial /nd/ reduced to /nn/
 STAGE 2: HESSIAN
-ˈɑnɐ > ˈɑnæ̆	/n/ > /\1æ̆/
+ˈɑnnər > ˈɑnər	Loss of gemination
+ˈɑnər > ˈɑnɐ	Postvocalic /r/ is vocalized to /ɐ/
+ˈɑnɐ > ˈɑnæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
 ˈɑnæ̆		Final form
 
 <Middle High German "apple": /ˈɑp͡fəl/ <apfel>
@@ -2679,9 +2669,8 @@ STAGE 2: HESSIAN
 <Middle High German "arm": /ˈɑrm/ <arm>
 	>Hessian: */ˈaɐm/ - /ˈɑːm/ <Ååm> [-0.5]
 ˈɑrm		Etymon
-STAGE 1: RHINE FRANCONIAN
-ˈɑrm > ˈɑɐm	Postvocalic /r/ is vocalized to /ʀ/
-STAGE 2: HESSIAN
+STAGE 1: HESSIAN
+ˈɑrm > ˈɑɐm	Postvocalic /r/ is vocalized to /ɐ/
 ˈɑɐm > ˈaɐm	Short /ɑ/ > /a/ except before nasals
 ˈaɐm		Final form
 
@@ -2699,11 +2688,10 @@ STAGE 2: HESSIAN
 <Middle High German "ash": /ˈɑʃʃə/ <asche>
 	>Hessian: */ˈaʃ/ - /ˈɛʃ/ <Äsch> [-0.33]
 ˈɑʃʃə		Etymon
-STAGE 1: NEW HIGH GERMAN
-ˈɑʃʃə > ˈɑʃə	Loss of gemination
-STAGE 2: RHINE FRANCONIAN
-ˈɑʃə > ˈɑʃ	Final /ə/ lost
-STAGE 3: HESSIAN
+STAGE 1: RHINE FRANCONIAN
+ˈɑʃʃə > ˈɑʃʃ	Final /ə/ lost
+STAGE 2: HESSIAN
+ˈɑʃʃ > ˈɑʃ	Loss of gemination
 ˈɑʃ > ˈaʃ	Short /ɑ/ > /a/ except before nasals
 ˈaʃ		Final form
 
@@ -2718,8 +2706,8 @@ STAGE 3: HESSIAN
 STAGE 1: RHINE FRANCONIAN
 ˈɛrdə > ˈɛrd	Final /ə/ lost
 ˈɛrd > ˈɛrd̥	Allophonic final obstruent devoicing
-ˈɛrd̥ > ˈɛɐd̥	Postvocalic /r/ is vocalized to /ʀ/
 STAGE 2: HESSIAN
+ˈɛrd̥ > ˈɛɐd̥	Postvocalic /r/ is vocalized to /ɐ/
 ˈɛɐd̥ > ˈæɐd̥	Stressed /ɛ/ > /æ/ before /r/
 ˈæɐd̥		Final form
 
@@ -2728,10 +2716,9 @@ STAGE 2: HESSIAN
 ˈɛs̻s̻ən		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 ˈɛs̻s̻ən > ˈɛssən	/s̻/ merged with /s/
-STAGE 2: NEW HIGH GERMAN
-ˈɛssən > ˈɛsən	Loss of gemination
-STAGE 3: RHINE FRANCONIAN
-ˈɛsən > ˈɛsə	Loss of coda /n/ with nasalization of stressed vowels
-STAGE 4: HESSIAN
+STAGE 2: RHINE FRANCONIAN
+ˈɛssən > ˈɛssə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+ˈɛssə > ˈɛsə	Loss of gemination
 ˈɛsə > ˈɛz̥ə	Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes
 ˈɛz̥ə		Final form

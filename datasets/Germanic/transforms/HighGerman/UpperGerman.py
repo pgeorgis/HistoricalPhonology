@@ -108,6 +108,9 @@ def toBavarian(word, pos='', **kwargs):
 def toAlemannic(word, pos='', **kwargs):
     word.set_stage('Alemannic')
 
+    # Vowels lengthened in monosyllabic words ending in a lenis consonant
+    word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')
 
@@ -177,6 +180,9 @@ def toSwabian(word, pos='', **kwargs):
 
 def toAlsatian(word, pos='', **kwargs):
     word.set_stage('Alsatian')
+    
+    # Stressed vowels lengthen before /r/ in coda
+    word.sub_syl(rf'(ˈ[{vowels}])(?=r$)', r'\1ː', syl_type='CLOSED', description='Stressed vowels lengthen before /r/ in coda')
     
     # /xs/ > /ks/ (later: /ɡ̊s/)
     word.sub('xs', 'ks')
@@ -304,7 +310,7 @@ def toSwissGerman(word, pos='', **kwargs):
     word.sub_syl('e(?![ː̯])', 'ɛ', syl_type='CLOSED', description='/e/ > /ɛ/ in closed syllables')
     word.sub('ɛ', 'æ')
 
-    # Low vowels lengthened in monosyllabic words ending in a lenis consonant
+    # Low vowels lengthened in monosyllabic words ending in a lenis consonant (again)
     word.sub_nsyl(r'([ɑɒaæ])(?=[bdɡzl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # Loss of other geminated sonorants

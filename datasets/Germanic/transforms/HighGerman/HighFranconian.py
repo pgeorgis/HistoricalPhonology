@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import plosives, liquids, nasals
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, obstruents
+from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
 from datasets.Germanic.transforms.regions import UpperGermany, EastCentralGermany
@@ -12,6 +12,12 @@ from datasets.Germanic.transforms.regions import UpperGermany, EastCentralGerman
 
 def toHighFranconian(word, pos='', **kwargs):
     word.set_stage("High Franconian")
+
+    # Vowels lengthened in monosyllabic words ending in a lenis consonant
+    word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnlrʀ][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
@@ -96,15 +102,16 @@ def toEastFranconian(word, pos='', **kwargs):
         description='Entrundung/entlabialisierung: front rounded vowels are unrounded'
     )
     
-    # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
+    # Binnendeutsche Konsonantenschwächung: all obstruents become (voiceless) lenes
     word.multisub(
         patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{vowels}])', 'k(?!ʰ)', 'ɡ̊?',
                   rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
+                  'z(?!̥)',
                   rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
                   rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
                   ],
-        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', r'\1z̥', r'\1v̥', r'\1ɣ̊'],
-        description="Binnendeutsche Konsonantenschwächung: obstruents undergo lenition"
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', r'\1z̥', 'z̥', r'\1v̥', r'\1ɣ̊'],
+        description="Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes"
     )
     
     # Intervocalic /b̥/ > /β/

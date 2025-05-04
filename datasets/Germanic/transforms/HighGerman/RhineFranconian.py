@@ -28,7 +28,7 @@ def toRhineFranconian(word, pos='', **kwargs):
     word.sub('uː', 'au̯')
     # /iː/ > /ɛɪ̯/ > /aɪ̯/
     word.sub('iː', 'ei̯')
-    word.sub('[ɛe](i̯|j)', 'ai̯', description='/ei̯/ > /ai̯/')
+    word.sub('[ɛe](i̯|j)j?', 'ai̯', description='/ei̯/ > /ai̯/')
 
     # /iə̯, uə̯/ > /iː, uː/
     word.multisub(
@@ -37,8 +37,8 @@ def toRhineFranconian(word, pos='', **kwargs):
         description='/iə̯, uə̯/ > /iː, uː/'
     )
 
-    # Medial /nd/ reduced to /n/
-    word.sub('nd(?!̥?$)', 'n', description='') 
+    # Medial /nd/ reduced to /nn/
+    word.sub('nd(?!̥?$)', 'nn', description='Medial /nd/ reduced to /nn/') 
 
     # Loss of word-final /n/ after vowels
     # Stressed vowels retain nasalization
@@ -49,9 +49,6 @@ def toRhineFranconian(word, pos='', **kwargs):
         use_context=True,
         description='Loss of coda /n/ with nasalization of stressed vowels'
     )
-
-    # /z/ > /s/
-    word.sub('z̥?', 's', description='/z/ > /s/')
     
     # /xs/ > /ks/
     word.sub('xs', 'ks')
@@ -77,13 +74,28 @@ def toRhineFranconian(word, pos='', **kwargs):
         exception=[r'[aɑɒɐoɔuʊ](ə̯|ɐ̯)?[ː̯]*ç'],
         description='/x/ > /ç/')
 
-    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ʀ/')
-
     return word
 
 
 def toPfaelzisch(word, pos='', **kwargs):
     word.set_stage('Palatine German (Pfälzisch)')
+
+    # Original long /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
+    if word.in_region(Pennsylvania):
+        word.sub('ɔː(?![rɐ])', 'oː', description='/ɔː/ > /oː/')
+    else:
+        word.sub('ɔː', 'oː', description='/ɔː/ > /oː/')
+
+    # Stressed short vowels lengthen in open syllables
+    word.sub(
+        rf'(ˈ[{vowels}]̃?)(?=$|[^{vowels}ː][̥̊ˈ]*([{vowels}]|.̩))',
+        r'\1ː',
+        exception=[r'(ː([ʦŋ]|.͡))'],
+        description='Stressed short vowels lengthen in open syllables'
+    )
+    # Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+    word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # Short vowels lower/laxen
     word.set_rule(
@@ -99,10 +111,17 @@ def toPfaelzisch(word, pos='', **kwargs):
         description='Short high and mid vowels laxen and/or lower'
     )
 
-    word.sub('ɑː', 'ɔː')
+    # /z/ > /s/
+    word.sub('z̥?', 's', description='/z/ > /s/')
+    
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
     if word.in_region(Pennsylvania):
         word.set_stage('Pennsylvania German')
+
         # Loss of nasal vowels
         word.sub('̃', '', description='Loss of nasal vowels')
 
@@ -111,10 +130,11 @@ def toPfaelzisch(word, pos='', **kwargs):
 
         # /aː/ merged with /ɑː/
         word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
-        
-        # /ɑː/ > /ɔː/
-        word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
-        
+    
+    # /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
+
+    if word.in_region(Pennsylvania):
         # Short /ɑ/ > /a/
         word.sub('ɑ', 'a')
 
@@ -133,10 +153,9 @@ def toPfaelzisch(word, pos='', **kwargs):
 
         return word
 
-    # /aː/ > /ɑː/
-    word.sub('aː', 'ɑː')
-    # /ɔː/ > /oː/
-    word.sub('ɔː', 'oː')
+    # /aː/ merged with /ɑː/
+    word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
+
     # /ʊ/ > /u/
     word.sub('ʊ', 'u', description='/ʊ/ > /u/')
     # /ʋ/ > /β/
@@ -162,6 +181,24 @@ def toPfaelzisch(word, pos='', **kwargs):
 def toHessian(word, pos='', **kwargs):
     word.set_stage('Hessian')
 
+    # # Stressed short vowels lengthen in open syllables
+    # word.sub(
+    #     rf'(ˈ[{vowels}]̃?)(?=$|[^{vowels}ː][̥̊ˈ]*([{vowels}]|.̩))',
+    #     r'\1ː',
+    #     exception=[r'(ː([ʦŋ]|.͡))'],
+    #     description='Stressed short vowels lengthen in open syllables'
+    # )
+    # Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
+    word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
+
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+
+    # /z/ > /s/
+    word.sub('z̥?', 's', description='/z/ > /s/')
+
+    word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+
     # Postvocalic /ɡ/ > /ɣ/
     word.sub_syl(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', syl_type='CLOSED', description='Postvocalic /ɡ/ > /ɣ/')
     # /ç/ > /ʃ/
@@ -181,7 +218,7 @@ def toHessian(word, pos='', **kwargs):
         description="Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes"
     )
 
-    word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆')
+    word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆', description='Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/')
     # Short /ɑ/ > /a/ except before nasals
     word.sub('ɑ(?![ːmnŋ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
     

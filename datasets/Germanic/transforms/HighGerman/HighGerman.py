@@ -366,7 +366,7 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
                 syl_type='ALL',
                 use_context=True,
                 description='Stressed short vowels lengthen in open syllables or when followed by a single consonant')
-    elif word.in_region(EastCentralGermany, SouthRhine) \
+    elif word.in_region(EastCentralGermany) \
         or (word.in_region(UpperGermany) and not word.in_region(Bavaria, Swabia, Switzerland)):
         # High Franconian (Standard German + East Franconian) + Rhine Franconian 
         # word.sub_syl(rf'(ˈ[{vowels}])(?!.̯)(?=([{consonants}][̥̊ʰʲː]*)?([{consonants}]̩)?($|[{vowels}]))',
@@ -382,17 +382,13 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
             syl_type='OPEN',
             description='Stressed short vowels lengthen in open syllables'
         )
-        # Vowels lengthened in monosyllabic words ending in a lenis consonant
-        word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /ou̯/ > /au̯/
     word.sub('ou̯', 'au̯')
 
-    if (not word.in_region(UpperGermany) and not word.in_region(SouthRhine)) \
-        or word.in_region(EastCentralGermany):
-        # Initial and intervocalic /s/ > /z/
-        word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
-    
+    # Initial and intervocalic /s/ > /z/
+    word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
+
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
     
@@ -426,9 +422,6 @@ def toNewHighGerman(word, pos='', **kwargs):
 
     # /mb/ simplifies to /mm/
     word.sub('mb̥?', 'mm', description='/mb/ simplifies to /mm/')
-
-    # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     if word.in_region(WestCentralGermany):
         # /ei̯/ > /eː/

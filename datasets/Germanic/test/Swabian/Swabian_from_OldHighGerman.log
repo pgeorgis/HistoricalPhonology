@@ -1,6 +1,6 @@
-Old High German > Swabian: 46.9% [119/254]
-Average 4.8 innovations
-Average similarity of predicted forms to etyma: 84.29%
+Old High German > Swabian: 48.0% [122/254]
+Average 5.0 innovations
+Average similarity of predicted forms to etyma: 84.56%
 
 Swabian phones: 22 consonants, 28 vowels
 Consonants: b, b̥͡f, d, f, h, j, kʰ, l, l̩, m, n, s, t, x, ç, ŋ, ɡ, ʁ, ʃ, ʋ, ʕ, ʦ
@@ -234,14 +234,16 @@ b̥ˈuə̯x > bˈuə̯x	Voicing distinction lost on stops
 bˈuə̯x		Final form
 
 <Old High German "bath": /bˈɑd/ <bad>
-	>Swabian: */bˈad/ - /bˈaːd/ <Bad> [-0.2]
+	>Swabian: /bˈaːd/ <Bad> (6 changes)
 bˈɑd		Etymon
 STAGE 1: UPPER GERMAN
 bˈɑd > b̥ˈɑd̥	Loss of voicing distinction on stops
-STAGE 2: SWABIAN
-b̥ˈɑd̥ > b̥ˈad̥	/ɑ/ > /a/
-b̥ˈad̥ > bˈad	Voicing distinction lost on stops
-bˈad		Final form
+STAGE 2: ALEMANNIC
+b̥ˈɑd̥ > b̥ˈɑːd̥	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 3: SWABIAN
+b̥ˈɑːd̥ > b̥ˈaːd̥	/ɑ/ > /a/
+b̥ˈaːd̥ > bˈaːd	Voicing distinction lost on stops
+bˈaːd		Final form
 
 <Old High German "bear": /bˈɛro/ <bero>
 	>Swabian: */bˈɛʕ/ - /bˈɛːʕ/ <Bär> [-0.2]
@@ -421,10 +423,14 @@ dˈuːsunt		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 dˈuːsunt > dˈuːsənt	Unstressed vowels reduce to schwa
 dˈuːsənt > dˈuːsənd	/nt/ revoices to /nd/
-STAGE 2: UPPER GERMAN
-dˈuːsənd > dˈau̯sənd	/uː/ > /au̯/
-dˈau̯sənd > d̥ˈau̯sənd̥	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+dˈuːsənd > dˈuːzənd	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+dˈuːzənd > dˈau̯zənd	/uː/ > /au̯/
+dˈau̯zənd > d̥ˈau̯zənd̥	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+d̥ˈau̯zənd̥ > d̥ˈau̯sənd̥	/z/ merged with /s/
+STAGE 5: SWABIAN
 d̥ˈau̯sənd̥ > d̥ˈao̯sənd̥	/au̯/ > /ao̯/
 d̥ˈao̯sənd̥ > dˈao̯sənd	Voicing distinction lost on stops
 dˈao̯sənd		Final form
@@ -471,7 +477,11 @@ frˈio̯sɑn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 frˈio̯sɑn > frˈio̯sən	Unstressed vowels reduce to schwa
 frˈio̯sən > frˈiə̯sən	/uo̯, io̯/ reduced to /uə̯, iə̯/
-STAGE 2: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+frˈiə̯sən > frˈiə̯zən	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+frˈiə̯zən > frˈiə̯sən	/z/ merged with /s/
+STAGE 4: SWABIAN
 frˈiə̯sən > frˈiə̯sa	/-ən/ suffix > /-a/
 frˈiə̯sa > fʁˈiə̯sa	/r/ > /ʁ/
 fʁˈiə̯sa		Final form
@@ -870,9 +880,12 @@ hˈand		Final form
 hˈɑso		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 hˈɑso > hˈɑsə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+hˈɑsə > hˈɑzə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+hˈɑzə > hˈɑsə	/z/ merged with /s/
 hˈɑsə > hˈɑs	Loss of final schwa
-STAGE 3: SWABIAN
+STAGE 4: SWABIAN
 hˈɑs > hˈas	/ɑ/ > /a/
 hˈas		Final form
 
@@ -1012,7 +1025,10 @@ kʰˈɑːsi		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 kʰˈɑːsi > kʰˈeːsi	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 kʰˈeːsi > kʰˈeːsə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+kʰˈeːsə > kʰˈeːzə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+kʰˈeːzə > kʰˈeːsə	/z/ merged with /s/
 kʰˈeːsə > kʰˈeːs	Loss of final schwa
 kʰˈeːs		Final form
 
@@ -1205,24 +1221,29 @@ mˈau̯s > mˈao̯s	/au̯/ > /ao̯/
 mˈao̯s		Final form
 
 <Old High German "mice": /mˈuːsi/ <mûsi>
-	>Swabian: /mˈae̯s/ <Meis> (5 changes)
+	>Swabian: /mˈae̯s/ <Meis> (7 changes)
 mˈuːsi		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 mˈuːsi > mˈyːsi	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 mˈyːsi > mˈyːsə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+mˈyːsə > mˈyːzə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+mˈyːzə > mˈyːsə	/z/ merged with /s/
 mˈyːsə > mˈyːs	Loss of final schwa
-STAGE 3: SWABIAN
+STAGE 4: SWABIAN
 mˈyːs > mˈiːs	/y/ unrounds to /i/
 mˈiːs > mˈae̯s	/iː/ > /ae̯/
 mˈae̯s		Final form
 
 <Old High German "man": /mˈɑn/ <man>
-	>Swabian: */mˈan/ - /mˈɔː/ <Mo> [-0.5]
+	>Swabian: */mˈaːn/ - /mˈɔː/ <Mo> [-0.4]
 mˈɑn		Etymon
-STAGE 1: SWABIAN
-mˈɑn > mˈan	/ɑ/ > /a/
-mˈan		Final form
+STAGE 1: ALEMANNIC
+mˈɑn > mˈɑːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 2: SWABIAN
+mˈɑːn > mˈaːn	/ɑ/ > /a/
+mˈaːn		Final form
 
 <Old High German "men": /mˈɑnnɑ/ <manna>
 	>Swabian: */mˈan/ - /mˈɛnʌ/ <Männr> [-0.4]
@@ -1322,9 +1343,12 @@ nˈam		Final form
 nˈɑsɑ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 nˈɑsɑ > nˈɑsə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+nˈɑsə > nˈɑzə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+nˈɑzə > nˈɑsə	/z/ merged with /s/
 nˈɑsə > nˈɑs	Loss of final schwa
-STAGE 3: SWABIAN
+STAGE 4: SWABIAN
 nˈɑs > nˈas	/ɑ/ > /a/
 nˈas		Final form
 
@@ -1697,22 +1721,28 @@ STAGE 3: SWABIAN
 ʃʋˈɛʃdʌ		Final form
 
 <Old High German "soap": /sˈei̯fɑ/ <seifa>
-	>Swabian: /sˈɔe̯f/ <Soif> (3 changes)
+	>Swabian: /sˈɔe̯f/ <Soif> (5 changes)
 sˈei̯fɑ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈei̯fɑ > sˈei̯fə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈei̯fə > zˈei̯fə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈei̯fə > sˈei̯fə	/z/ merged with /s/
 sˈei̯fə > sˈei̯f	Loss of final schwa
-STAGE 3: SWABIAN
+STAGE 4: SWABIAN
 sˈei̯f > sˈɔe̯f	/ei̯/ > /ɔe̯/
 sˈɔe̯f		Final form
 
 <Old High German "soul": /sˈeːlɑ/ <sêla>
-	>Swabian: /sˈeːl/ <Seel> (2 changes)
+	>Swabian: /sˈeːl/ <Seel> (4 changes)
 sˈeːlɑ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈeːlɑ > sˈeːlə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈeːlə > zˈeːlə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈeːlə > sˈeːlə	/z/ merged with /s/
 sˈeːlə > sˈeːl	Loss of final schwa
 sˈeːl		Final form
 
@@ -1721,9 +1751,13 @@ sˈeːl		Final form
 sˈibun		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈibun > sˈibən	Unstressed vowels reduce to schwa
-STAGE 2: UPPER GERMAN
-sˈibən > sˈib̥ən	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈibən > zˈibən	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+zˈibən > zˈib̥ən	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+zˈib̥ən > sˈib̥ən	/z/ merged with /s/
+STAGE 5: SWABIAN
 sˈib̥ən > sˈibən	Voicing distinction lost on stops
 sˈibən > sˈiba	/-ən/ suffix > /-a/
 sˈiba		Final form
@@ -1733,19 +1767,27 @@ sˈiba		Final form
 sˈiŋɡɑn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈiŋɡɑn > sˈiŋɡən	Unstressed vowels reduce to schwa
-STAGE 2: UPPER GERMAN
-sˈiŋɡən > sˈiŋɡ̊ən	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈiŋɡən > zˈiŋɡən	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+zˈiŋɡən > zˈiŋɡ̊ən	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+zˈiŋɡ̊ən > sˈiŋɡ̊ən	/z/ merged with /s/
+STAGE 5: SWABIAN
 sˈiŋɡ̊ən > sˈiŋɡən	Voicing distinction lost on stops
 sˈiŋɡən > sˈiŋɡa	/-ən/ suffix > /-a/
 sˈiŋɡa		Final form
 
 <Old High German "sit": /sˈiʦen/ <sizzen>
-	>Swabian: /sˈiʦa/ <sitza> (2 changes)
+	>Swabian: /sˈiʦa/ <sitza> (4 changes)
 sˈiʦen		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈiʦen > sˈiʦən	Unstressed vowels reduce to schwa
-STAGE 2: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈiʦən > zˈiʦən	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈiʦən > sˈiʦən	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈiʦən > sˈiʦa	/-ən/ suffix > /-a/
 sˈiʦa		Final form
 
@@ -1754,9 +1796,12 @@ sˈiʦa		Final form
 sˈiːtɑ		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈiːtɑ > sˈiːtə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈiːtə > zˈiːtə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈiːtə > sˈiːtə	/z/ merged with /s/
 sˈiːtə > sˈiːt	Loss of final schwa
-STAGE 3: SWABIAN
+STAGE 4: SWABIAN
 sˈiːt > sˈae̯t	/iː/ > /ae̯/
 sˈae̯t > sˈae̯d	Voicing distinction lost on stops
 sˈae̯d		Final form
@@ -1766,7 +1811,11 @@ sˈae̯d		Final form
 sˈumɑr		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈumɑr > sˈumər	Unstressed vowels reduce to schwa
-STAGE 2: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈumər > zˈumər	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈumər > sˈumər	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈumər > sˈuməʁ	/r/ > /ʁ/
 sˈuməʁ > sˈumʌ	/əʁ/ > /ʌ/
 sˈumʌ		Final form
@@ -1776,83 +1825,112 @@ sˈumʌ		Final form
 sˈunu		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈunu > sˈunə	Unstressed vowels reduce to schwa
-STAGE 2: ALEMANNIC
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈunə > zˈunə	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈunə > sˈunə	/z/ merged with /s/
 sˈunə > sˈun	Loss of final schwa
 sˈun		Final form
 
 <Old High German "sweet": /sˈuo̯s̻i/ <suoȥi>
-	>Swabian: /sˈiə̯s/ <siaß> (5 changes)
+	>Swabian: /sˈiə̯s/ <siaß> (7 changes)
 sˈuo̯s̻i		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈuo̯s̻i > sˈyə̯s̻i	High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /e, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable
 sˈyə̯s̻i > sˈyə̯s̻ə	Unstressed vowels reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
-sˈyə̯s̻ə > sˈyə̯sə	/s̻/ merged with /s/
+sˈyə̯s̻ə > zˈyə̯s̻ə	Initial and intervocalic /s/ > /z/
+zˈyə̯s̻ə > zˈyə̯sə	/s̻/ merged with /s/
 STAGE 3: ALEMANNIC
+zˈyə̯sə > sˈyə̯sə	/z/ merged with /s/
 sˈyə̯sə > sˈyə̯s	Loss of final schwa
 STAGE 4: SWABIAN
 sˈyə̯s > sˈiə̯s	/y/ unrounds to /i/
 sˈiə̯s		Final form
 
 <Old High German "seek": /sˈuo̯xen/ <suohhen>
-	>Swabian: /sˈuə̯xa/ <suacha> (3 changes)
+	>Swabian: /sˈuə̯xa/ <suacha> (5 changes)
 sˈuo̯xen		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈuo̯xen > sˈuo̯xən	Unstressed vowels reduce to schwa
 sˈuo̯xən > sˈuə̯xən	/uo̯, io̯/ reduced to /uə̯, iə̯/
-STAGE 2: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈuə̯xən > zˈuə̯xən	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈuə̯xən > sˈuə̯xən	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈuə̯xən > sˈuə̯xa	/-ən/ suffix > /-a/
 sˈuə̯xa		Final form
 
 <Old High German "sow": /sˈuː/ <sû>
-	>Swabian: /sˈao̯/ <Sau> (2 changes)
+	>Swabian: /sˈao̯/ <Sau> (4 changes)
 sˈuː		Etymon
-STAGE 1: UPPER GERMAN
-sˈuː > sˈau̯	/uː/ > /au̯/
-STAGE 2: SWABIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuː > zˈuː	Initial and intervocalic /s/ > /z/
+STAGE 2: UPPER GERMAN
+zˈuː > zˈau̯	/uː/ > /au̯/
+STAGE 3: ALEMANNIC
+zˈau̯ > sˈau̯	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈau̯ > sˈao̯	/au̯/ > /ao̯/
 sˈao̯		Final form
 
 <Old High German "sour": /sˈuːr/ <sûr>
 	>Swabian: */sˈao̯ʕ/ - /sˈao̯ʌ/ <sauer> [-0.17]
 sˈuːr		Etymon
-STAGE 1: UPPER GERMAN
-sˈuːr > sˈau̯r	/uː/ > /au̯/
-STAGE 2: SWABIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈuːr > zˈuːr	Initial and intervocalic /s/ > /z/
+STAGE 2: UPPER GERMAN
+zˈuːr > zˈau̯r	/uː/ > /au̯/
+STAGE 3: ALEMANNIC
+zˈau̯r > sˈau̯r	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈau̯r > sˈao̯r	/au̯/ > /ao̯/
 sˈao̯r > sˈao̯ʁ	/r/ > /ʁ/
 sˈao̯ʁ > sˈao̯ʕ	Post-vocalic /ʁ/ > /ʕ/
 sˈao̯ʕ		Final form
 
 <Old High German "suck": /sˈuːɡɑn/ <sûgan>
-	>Swabian: /sˈao̯ɡa/ <sauga> (6 changes)
+	>Swabian: /sˈao̯ɡa/ <sauga> (8 changes)
 sˈuːɡɑn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈuːɡɑn > sˈuːɡən	Unstressed vowels reduce to schwa
-STAGE 2: UPPER GERMAN
-sˈuːɡən > sˈau̯ɡən	/uː/ > /au̯/
-sˈau̯ɡən > sˈau̯ɡ̊ən	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈuːɡən > zˈuːɡən	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+zˈuːɡən > zˈau̯ɡən	/uː/ > /au̯/
+zˈau̯ɡən > zˈau̯ɡ̊ən	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+zˈau̯ɡ̊ən > sˈau̯ɡ̊ən	/z/ merged with /s/
+STAGE 5: SWABIAN
 sˈau̯ɡ̊ən > sˈao̯ɡ̊ən	/au̯/ > /ao̯/
 sˈao̯ɡ̊ən > sˈao̯ɡən	Voicing distinction lost on stops
 sˈao̯ɡən > sˈao̯ɡa	/-ən/ suffix > /-a/
 sˈao̯ɡa		Final form
 
 <Old High German "salt": /sˈɑlʦ/ <salz>
-	>Swabian: /sˈalʦ/ <Salz> (1 changes)
+	>Swabian: /sˈalʦ/ <Salz> (3 changes)
 sˈɑlʦ		Etymon
-STAGE 1: SWABIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɑlʦ > zˈɑlʦ	Initial and intervocalic /s/ > /z/
+STAGE 2: ALEMANNIC
+zˈɑlʦ > sˈɑlʦ	/z/ merged with /s/
+STAGE 3: SWABIAN
 sˈɑlʦ > sˈalʦ	/ɑ/ > /a/
 sˈalʦ		Final form
 
 <Old High German "sand": /sˈɑnt/ <sant>
-	>Swabian: /sˈand/ <Sand> (4 changes)
+	>Swabian: /sˈand/ <Sand> (6 changes)
 sˈɑnt		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈɑnt > sˈɑnd	/nt/ revoices to /nd/
-STAGE 2: UPPER GERMAN
-sˈɑnd > sˈɑnd̥	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈɑnd > zˈɑnd	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+zˈɑnd > zˈɑnd̥	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+zˈɑnd̥ > sˈɑnd̥	/z/ merged with /s/
+STAGE 5: SWABIAN
 sˈɑnd̥ > sˈand̥	/ɑ/ > /a/
 sˈand̥ > sˈand	Voicing distinction lost on stops
 sˈand		Final form
@@ -1862,9 +1940,13 @@ sˈand		Final form
 sˈɑɡeːn		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 sˈɑɡeːn > sˈɑɡən	Unstressed vowels reduce to schwa
-STAGE 2: UPPER GERMAN
-sˈɑɡən > sˈɑɡ̊ən	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+sˈɑɡən > zˈɑɡən	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+zˈɑɡən > zˈɑɡ̊ən	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+zˈɑɡ̊ən > sˈɑɡ̊ən	/z/ merged with /s/
+STAGE 5: SWABIAN
 sˈɑɡ̊ən > sˈaɡ̊ən	/ɑ/ > /a/
 sˈaɡ̊ən > sˈaɡən	Voicing distinction lost on stops
 sˈaɡən > sˈaɡa	/-ən/ suffix > /-a/
@@ -1877,22 +1959,33 @@ STAGE 1: MIDDLE HIGH GERMAN
 sˈɛhɑn > sˈɛhən	Unstressed vowels reduce to schwa
 STAGE 2: EARLY NEW HIGH GERMAN
 sˈɛhən > sˈɛːən	Postvocalic /h/ > ∅ with compensatory lengthening
-STAGE 3: SWABIAN
+sˈɛːən > zˈɛːən	Initial and intervocalic /s/ > /z/
+STAGE 3: ALEMANNIC
+zˈɛːən > sˈɛːən	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈɛːən > sˈɛːa	/-ən/ suffix > /-a/
 sˈɛːa		Final form
 
 <Old High German "self": /sˈɛlb/ <selb>
 	>Swabian: */sˈɛlb/ - /sˈɛlbʌ/ <selbr> [-0.17]
 sˈɛlb		Etymon
-STAGE 1: UPPER GERMAN
-sˈɛlb > sˈɛlb̥	Loss of voicing distinction on stops
-STAGE 2: SWABIAN
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɛlb > zˈɛlb	Initial and intervocalic /s/ > /z/
+STAGE 2: UPPER GERMAN
+zˈɛlb > zˈɛlb̥	Loss of voicing distinction on stops
+STAGE 3: ALEMANNIC
+zˈɛlb̥ > sˈɛlb̥	/z/ merged with /s/
+STAGE 4: SWABIAN
 sˈɛlb̥ > sˈɛlb	Voicing distinction lost on stops
 sˈɛlb		Final form
 
 <Old High German "six": /sˈɛxs/ <sehs>
 	>Swabian: */sˈɛxs/ - /sˈeɡs/ <seggs> [-0.4]
 sˈɛxs		Etymon
+STAGE 1: EARLY NEW HIGH GERMAN
+sˈɛxs > zˈɛxs	Initial and intervocalic /s/ > /z/
+STAGE 2: ALEMANNIC
+zˈɛxs > sˈɛxs	/z/ merged with /s/
 sˈɛxs		Final form
 
 <Old High German "drink": /trˈiŋkɑn/ <trinkan>
@@ -2065,23 +2158,29 @@ tˈuːsunt		Etymon
 STAGE 1: MIDDLE HIGH GERMAN
 tˈuːsunt > tˈuːsənt	Unstressed vowels reduce to schwa
 tˈuːsənt > tˈuːsənd	/nt/ revoices to /nd/
-STAGE 2: UPPER GERMAN
-tˈuːsənd > tˈau̯sənd	/uː/ > /au̯/
-tˈau̯sənd > tˈau̯sənd̥	Loss of voicing distinction on stops
-STAGE 3: SWABIAN
+STAGE 2: EARLY NEW HIGH GERMAN
+tˈuːsənd > tˈuːzənd	Initial and intervocalic /s/ > /z/
+STAGE 3: UPPER GERMAN
+tˈuːzənd > tˈau̯zənd	/uː/ > /au̯/
+tˈau̯zənd > tˈau̯zənd̥	Loss of voicing distinction on stops
+STAGE 4: ALEMANNIC
+tˈau̯zənd̥ > tˈau̯sənd̥	/z/ merged with /s/
+STAGE 5: SWABIAN
 tˈau̯sənd̥ > tˈao̯sənd̥	/au̯/ > /ao̯/
 tˈao̯sənd̥ > dˈao̯sənd	Voicing distinction lost on stops
 dˈao̯sənd		Final form
 
 <Old High German "day": /tˈɑɡ/ <tag>
-	>Swabian: */dˈaɡ/ - /dˈaːɡ/ <Dag> [-0.2]
+	>Swabian: /dˈaːɡ/ <Dag> (5 changes)
 tˈɑɡ		Etymon
 STAGE 1: UPPER GERMAN
 tˈɑɡ > tˈɑɡ̊	Loss of voicing distinction on stops
-STAGE 2: SWABIAN
-tˈɑɡ̊ > tˈaɡ̊	/ɑ/ > /a/
-tˈaɡ̊ > dˈaɡ	Voicing distinction lost on stops
-dˈaɡ		Final form
+STAGE 2: ALEMANNIC
+tˈɑɡ̊ > tˈɑːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 3: SWABIAN
+tˈɑːɡ̊ > tˈaːɡ̊	/ɑ/ > /a/
+tˈaːɡ̊ > dˈaːɡ	Voicing distinction lost on stops
+dˈaːɡ		Final form
 
 <Old High German "weak": /wˈei̯x/ <weih>
 	>Swabian: */ʋˈɔe̯x/ - /ʋˈɔe̯ç/ <woich> [-0.17]
@@ -2298,14 +2397,16 @@ STAGE 3: SWABIAN
 ʋˈɛdʌ		Final form
 
 <Old High German "way": /wˈɛɡ/ <weg>
-	>Swabian: */ʋˈɛɡ/ - /ʋˈɛːɡ/ <Wäg> [-0.2]
+	>Swabian: /ʋˈɛːɡ/ <Wäg> (4 changes)
 wˈɛɡ		Etymon
 STAGE 1: UPPER GERMAN
 wˈɛɡ > ʋˈɛɡ	/w/ > /ʋ/
 ʋˈɛɡ > ʋˈɛɡ̊	Loss of voicing distinction on stops
-STAGE 2: SWABIAN
-ʋˈɛɡ̊ > ʋˈɛɡ	Voicing distinction lost on stops
-ʋˈɛɡ		Final form
+STAGE 2: ALEMANNIC
+ʋˈɛɡ̊ > ʋˈɛːɡ̊	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 3: SWABIAN
+ʋˈɛːɡ̊ > ʋˈɛːɡ	Voicing distinction lost on stops
+ʋˈɛːɡ		Final form
 
 <Old High German "great": /ɡrˈoːs̻/ <grôȥ>
 	>Swabian: /ɡʁˈoːs/ <groß> (4 changes)
@@ -2542,11 +2643,13 @@ STAGE 4: SWABIAN
 ʦˈuŋɡ		Final form
 
 <Old High German "tooth": /ʦˈɑn/ <zan>
-	>Swabian: */ʦˈan/ - /ʦˈaː/ <Zah> [-0.25]
+	>Swabian: */ʦˈaːn/ - /ʦˈaː/ <Zah> [-0.2]
 ʦˈɑn		Etymon
-STAGE 1: SWABIAN
-ʦˈɑn > ʦˈan	/ɑ/ > /a/
-ʦˈan		Final form
+STAGE 1: ALEMANNIC
+ʦˈɑn > ʦˈɑːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 2: SWABIAN
+ʦˈɑːn > ʦˈaːn	/ɑ/ > /a/
+ʦˈaːn		Final form
 
 <Old High German "tooth": /ʦˈɑnd/ <zand>
 	>Swabian: */ʦˈand/ - /ʦˈaː/ <Zah> [-0.4]
@@ -2628,9 +2731,13 @@ STAGE 4: SWABIAN
 ˈim		Final form
 
 <Old High German "in": /ˈin/ <in>
-	>Swabian: */ˈin/ - /ˈen/ <en> [-0.33]
+	>Swabian: */ˈae̯n/ - /ˈen/ <en> [-0.4]
 ˈin		Etymon
-ˈin		Final form
+STAGE 1: ALEMANNIC
+ˈin > ˈiːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
+STAGE 2: SWABIAN
+ˈiːn > ˈae̯n	/iː/ > /ae̯/
+ˈae̯n		Final form
 
 <Old High German "ye": /ˈir/ <ir>
 	>Swabian: */ˈʌ/ - /ˈiːʕ/ <ihr> [-0.75]

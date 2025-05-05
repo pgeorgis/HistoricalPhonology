@@ -19,25 +19,30 @@ def toEastCentralGerman(word, pos='', **kwargs):
     # /ʋ/ > /v/
     word.sub('ʋ', 'v')
 
-    # Final /ə/ is dropped
-    word.sub('ə$', '', description='Final /ə/ is dropped')
-
-    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
-    word.multisub(
-        patterns=['œ', r'ø(ː)?', 'ʏ', r'y(ː)?'],
-        repls=['ɛ', r'e\1', 'ɪ', r'i\1'],
-        description='Front rounded vowels are unrounded'
-    )
-
     # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
     word.multisub(
-        patterns=['iː(?![ɡ])', '[uo]ː'],
-        repls=['aɪ̯', 'aʊ̯'],
-        description='Diphthongization of certain long vowels /iː, uː~oː/ > /aɪ̯, aʊ̯/'
+        patterns=['iː(?![ɡ])', '[uo]ː', 'yː'],
+        repls=['ai̯', 'au̯', 'øy̯'],
+        description='Diphthongization of certain long vowels /iː, uː~oː, yː/ > /ai̯, au̯, øy̯/'
+    )
+
+    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
+    unround_patterns =['øː', 'ø(?!ː|.̯)', 'y(?!̯)']
+    unround_repls = ['eː', 'e', r'i']
+    if not word.in_region(Poland):
+        unround_patterns.append('øy̯')
+        unround_repls.append('ai̯')
+    word.multisub(
+        patterns=unround_patterns,
+        repls=unround_repls,
+        description='Front rounded vowels are unrounded'
     )
 
     # Centralizing diphthongs simplified to monophthongs
     word.sub('ə̯', 'ː', description='Centralizing diphthongs simplified to long monophthongs')
+
+    # Long /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː')
 
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
@@ -61,15 +66,18 @@ def toYiddish(word, pos='', **kwargs):
 
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'], description='Regressive voicing assimilation')
+
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+
+    # /β/ > /b/
+    word.sub('β', 'b')
     
-    # /eː/ > /ɛɪ̯/
-    word.sub('eː', 'ɛɪ̯')
+    # /eː/ > /ei̯/
+    word.sub('eː', 'ei̯')
 
-    # /aʊ̯/ > /ɔɪ̯/
-    word.sub('a[uʊ]̯', 'ɔɪ̯', description='/au̯/ > /ɔɪ̯/')
-
-    # Long /ɑː/ > /ɔː/
-    word.sub('ɑː', 'ɔː')
+    # /au̯/ > /ɔɪ̯/
+    word.sub('au̯', 'ɔi̯', description='/au̯/ > /ɔi̯/')
 
     # Short /ɑ/ > /a/
     word.sub('ɑ', 'a')
@@ -77,10 +85,14 @@ def toYiddish(word, pos='', **kwargs):
     # /ə/ dropped between a fricative and stop or nasal
     #word.sub(fr'(?<=[^mnŋ][{obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
-    word.sub(fr'([{oral_obstruents}][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
-             description='/ə/ dropped between an oral obstruent and a sonorant')
-    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
-
+    word.multisub(
+        patterns=[
+            fr'([{oral_obstruents}][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])',
+            fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$',
+        ],
+        repls=[r'\1\2', r'\1̩'],
+        description='/ə/ dropped between an oral obstruent and a sonorant'
+    )
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
 
@@ -90,9 +102,11 @@ def toYiddish(word, pos='', **kwargs):
                 rf'u(?!ː)',
                 rf'o(?!ː)',
                 rf'e(?!ː)',
+                'i̯',
+                'u̯',
                 ],
-        repls=['ɪ', 'ʊ', 'ɔ', 'ɛ',],
-        description='Short vowels laxen'
+        repls=['ɪ', 'ʊ', 'ɔ', 'ɛ', 'ɪ̯', 'ʊ̯'],
+        description='Short vowels and diphthongs laxen'
     )
 
     # /x/ > /χ/
@@ -103,27 +117,49 @@ def toYiddish(word, pos='', **kwargs):
 
 def toWymysorys(word, pos='', **kwargs):
     word.set_stage("Wymysorys")
+
+    # Final /ə/ is dropped in plurals
+    if 'PL' not in word.pos:
+        word.sub('ə$', '', description='Final /ə/ is dropped except in plurals')
+    else:
+        word.sub('ə$', 'a', description='Final plural /-ə/ suffix > /-a/')
+
+    # /β/ merged with /b/ word-finally, elsewhere merged with /v/
+    word.multisub(
+        patterns=['β$', 'β'],
+        repls=['b', 'v'],
+        description='/β/ merged with /b/ word-finally, elsewhere merged with /v/'
+    )
     
-    # /aɪ̯, aʊ̯/ > /ɑi̯, ɑu̯/
+    # /ei̯/ > /a/
+    word.sub('ei̯', 'a')
+
+    # /k, ɡ, x/ > /c, ɟ, ç/ after front vowels
     word.multisub(
-        patterns=['aɪ̯', 'aʊ̯'],
-        repls=['ɑi̯', 'ɑu̯'],
-        description='/aɪ̯, aʊ̯/ > /ɑi̯, ɑu̯/'
+        patterns=[r'(i[ː̯]?ŋ)k', r'(i[ː̯]?ŋ)ɡ', r'(i[ː̯]?)x'],
+        repls=[r'\1c', r'\1ɟ', r'\1ç'],
+        description='/k, ɡ, c/ > /c, ɟ, ç/ after front vowels'
     )
 
-    # /k, ɡ/ > /c, ɟ/ after front vowels
-    word.multisub(
-        patterns=[r'(iː?ŋ)k', r'(iː?ŋ)ɡ'],
-        repls=[r'\1c', r'\1ɟ'],
-        description='/k, ɡ/ > /c, ɟ/ after front vowels'
-    )
-
-    # Short /i/ > /ɘ̟/
+    # Short /i/ > /ei̯/ before /v, ʃ/
+    word.sub('i(?=[vʃ])', 'ei̯', description='Short /i/ > /ei̯/ before /v, ʃ/', uncertain=True)
+    # Short /i/ > /ɘ̟/ elsewhere
     word.sub('i(?![ː̯])', 'ɘ̟', description='Short /i/ > /ɘ̟/')
+    # /ɑ/ > /i̯ø/ adjacent to /r/
+    word.multisub(
+        patterns=['ɑː?r', r'(rˈ?)ɑː(?!.̯)', r'(rˈ?)ɑ(?!.̯)'],
+        repls=['i̯ø', r'\1i̯ø', r'\1i̯ø'],
+        description='/ɑ/ > /i̯ø/ adjacent to /r/'
+    )
+
     # Long vowels shortened
     word.sub('ː', '', description='Long vowels shortened')
-    # /ʊ/ > /ʏ/
-    word.sub('[ʊu](?!ː)', 'ʏ')
+    # /au̯, u/ > /œʏ̯, ʏ/
+    word.multisub(
+        patterns=['a[uʊ]̯', 'øy̯', '[ʊu](?!ː)'],
+        repls=['œʏ̯', 'œʏ̯', 'ʏ'],
+        description='/au̯~øy̯, u/ > /œʏ̯, ʏ/'
+    )
 
     # /ɫ/ > /w/ after back vowels
     # /ɫ/ > /l/ after front vowels
@@ -135,12 +171,12 @@ def toWymysorys(word, pos='', **kwargs):
 
     # /o/ > /u/ before /ɫ~w/
     word.sub('o(?=[ɫw])', 'u', description='/o/ > /u/ before /ɫ/')
+    # /o, ɔ/ > /ø, œ/ in closed syllables (not adjacent to coronals?)
+    word.sub(r'(?<![tdʦszˈ])(ˈ)?ɔ(?![tdʦsz])', r'\1œ', description='/ɔ/ > /œ/ except adjacent to coronal obstruents')
+    word.sub(r'(?<![tdʦsznˈ])(ˈ)?o(?![tdʦszn])', r'\1ø', exception=['øx'], description='/o/ > /ø/ except adjacent to coronal obstruents')
     # /o/ > /ɔ/
-    word.sub('o', 'ɔ')
-    # /aʏ̯/ > /ɑi̯/
-    word.sub('[ɑa]ʏ̯', 'ɑi̯', description='/ɑʏ̯/ > /ɑi̯/')
-    # /ei̯/ > /ɑi̯/
-    word.sub('ei̯', 'ɑi̯', description='/ei̯/ > /ɑi̯/')
+    word.sub('o', 'ɔ', description='Remaining short /o/ merged with /ɔ/')
+
     # /ɛ(r)/ > /ɑ/
     word.sub('ɛr?', 'ɑ', description='/ɛ(r)/ > /ɑ/')
     

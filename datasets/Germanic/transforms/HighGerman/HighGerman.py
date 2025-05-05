@@ -171,7 +171,11 @@ def toOldHighGerman(word, pos='', **kwargs):
         word.sub(rf'β(?=ˈ?[{vowels}])', 'v')
     # /β, ɣ/ > /b, ɡ/ in all positions
     if not word.in_region(NorthRhine):
-        word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
+        if word.in_region(EastCentralGermany) and not word.in_region(UpperGermany):
+            # East Central German: only /ɣ/ > /ɡ/
+            word.sub('ɣ', 'ɡ', description='East Central German: /ɣ/ > /ɡ/')
+        else:
+            word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
     # /gg/ > /g/ in verbal infinitives by analogy with third person singular form
     # /liggen/ > /ligen/
@@ -180,11 +184,21 @@ def toOldHighGerman(word, pos='', **kwargs):
             word.sub('ɡɡ(?=.n$)', 'ɡ', description='/gg/ > /g/ in verbal infinitives by analogy with third person singular form')
 
     # High German consonant shift: Phase 3 (~8-9th century)
-    # Not in Central German
+    # /d/ > /(t)t/ 
+    # Blocked if followed by /l/
+    # Does not occur in West Central German
+    # In East Central German, not following /n, l/
     if not word.in_region(WestCentralGermany):
+        phase3_HGCS_patterns = [fr'([{vowels}])d+(?!d?l|$)']
+        phase3_HGCS_repls = [r'\1tt', 't']
+        if word.in_region(Poland):
+            # East Central German but not Yiddish? e.g. Yiddish <אַלט> (alt), <קאַלט> (kalt), <אונטער> (unter)
+            phase3_HGCS_patterns.append('(?<![nl])d(?!l)')
+        else:
+            phase3_HGCS_patterns.append('d(?!l)')
         word.multisub(
-            patterns=[fr'([{vowels}])d+(?!d?l|$)', 'd(?!l)'], # blocked if followed by /l/
-            repls=[r'\1tt', 't'],
+            patterns=phase3_HGCS_patterns,
+            repls=phase3_HGCS_repls,
             description='High German consonant shift: /d/ > /t(t)/'
         )
     # Geminates /bb, ɡɡ/ > /pp, kk/

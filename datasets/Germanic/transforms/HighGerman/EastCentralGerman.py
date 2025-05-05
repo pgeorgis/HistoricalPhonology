@@ -7,17 +7,15 @@ from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
-from datasets.Germanic.transforms.regions import EastCentralGermany, Poland
+from datasets.Germanic.transforms.regions import EastCentralGermany, EasternEurope, Poland, EastPrussia
 
 
 def toEastCentralGerman(word, pos='', **kwargs):
     word.set_stage("East Central German")
 
-    # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
-
     # /ʋ/ > /v/
-    word.sub('ʋ', 'v')
+    if word.in_region(EasternEurope):
+        word.sub('ʋ', 'v')
 
     # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
     word.multisub(
@@ -50,8 +48,16 @@ def toEastCentralGerman(word, pos='', **kwargs):
     # /xs/ > /ks/
     word.sub('xs', 'ks')
 
-    # /l/ darkens to /ɫ/
-    word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
+    
+    # /nʃ/ > /ntʃ/ > /nʧ/
+    word.sub('nʃ+', 'nʧ', description='/nʃ/ > /ntʃ/ > /nʧ/')
+    
+    # Eastern Europe (Yiddish and Wymysorys)
+    if word.in_region(EasternEurope):
+        # /l/ darkens to /ɫ/
+        word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
+        # Loss of gemination
+        word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     return word
 
@@ -186,6 +192,74 @@ def toWymysorys(word, pos='', **kwargs):
     return word
 
 
+def toUpperSaxon(word, **kwargs):
+    word.set_stage('Upper Saxon')
+
+    # /β/ > /ʋ/
+    word.sub('β', 'ʋ')
+    
+    # /x/ > /χ/
+    word.sub('x', 'χ')
+
+    # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
+    word.multisub(
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{vowels}])', 'k(?!ʰ)', 'ɡ̊?'],
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊'],
+        description="Binnendeutsche Konsonantenschwächung: plosives become (voiceless) lenes"
+    )
+    
+    # /z/ merged with /s/
+    word.sub('z̥?', 's', description='/z/ merged with /s/')
+    
+    # Stressed vowels lengthen in open syllables
+    word.sub_syl(rf'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', description='Stressed vowels lengthen in open syllables')
+
+    # Loss of gemination
+    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+
+    # Stressed vowels lengthen before /r/ in coda
+    word.sub_syl(rf'(ˈ[{vowels}])(?=[rʀ])', r'\1ː', syl_type='CLOSED', description='Vowels lengthen before /r/ in coda')
+
+    # /uː, u/ > /ʉː, ɵ/
+    word.sub('uː', 'ʉː')
+    word.sub('u', 'ɵ', description='Short /u/ > /ɵ/')
+    # /ei̯/ > /eː/
+    word.sub('ei̯', 'eː')
+    # Short /i/ > /ɪ/
+    word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
+    # Long /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː', description='Long /ɑː/ > /ɔː/')
+    # /ɑ/ > /ʌ/
+    word.sub('ɑ', 'ʌ', description='Short /ɑ/ > /ʌ/')
+    # /aɪ̯/ > /ae̯/
+    word.sub('aɪ̯', 'ae̯')
+
+    # /ʀ/ > /ʁ̞/
+    word.sub('ʀ', 'ʁ̞')
+    # Postvocalic /ʁ̞/ > /Vˤ/
+    word.multisub(
+        patterns=['əʁ̞', rf'([{vowels}]ː?)ʁ̞'],
+        repls=['oˤ', r'\1ˤ'],
+        description='Postvocalic /ʁ̞/ > /Vˤ/'
+    )
+    # /ɛːˤ/ > /aːˤ/
+    word.sub('ɛːˤ', 'aːˤ')
+    
+    # /ən/ reduces to /n̩/
+    word.sub('ən', 'n̩', description='/ən/ reduces to /n̩/')
+    # /n̩/ > /m̩/ after labial consonants
+    word.sub(r'([bpfvʋ]̥?)n̩', r'\1m̩', description='/n̩/ > /m̩/ after labial consonants')
+
+    # Final /ə/ is dropped on nouns, not adjectives
+    if 'NOUN' in word.pos:
+        word.sub('ə$', '', description='Final /ə/ is dropped from nouns')
+
+    # Loss of final /n/ after diphthongs
+    word.sub(rf'(?<=̯)n$', '', description='Loss of postvocalic final /n/')
+
+    return word
+
+
 EastCentralGerman = Lect(
     name = "East Central German",
     ancestor = EarlyNewHighGerman,
@@ -196,7 +270,14 @@ EastCentralGerman = Lect(
 Yiddish = Lect(
     name = "Yiddish",
     ancestor = EastCentralGerman,
-    innovations = [toYiddish]
+    innovations = [toYiddish],
+    regions = [EastPrussia]
+)
+
+UpperSaxon = Lect(
+    name = "Upper Saxon",
+    ancestor = EastCentralGerman,
+    innovations = [toUpperSaxon],
 )
 
 Wymysorys = Lect(

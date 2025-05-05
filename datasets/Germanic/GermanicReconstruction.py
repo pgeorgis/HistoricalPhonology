@@ -15,7 +15,7 @@ from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Ze
 from transforms.HighGerman.HighGerman import OldHighGerman, MiddleHighGerman
 from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
 from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
-from transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish
+from transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish, UpperSaxon
 from transforms.HighGerman.HighFranconian import StandardGerman, EastFranconian
 from transforms.HighGerman.UpperGerman import Bavarian, Swabian, Alsatian, SwissGerman
 
@@ -129,6 +129,7 @@ ancestral_tree = {
                     'Hessian': Hessian,
                     'Wymysorys': Wymysorys,
                     'Yiddish': Yiddish,
+                    'Upper Saxon': UpperSaxon,
                     'Standard German': StandardGerman,
                     'East Franconian': EastFranconian,
                     'Bavarian': Bavarian,

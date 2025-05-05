@@ -10,7 +10,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.regions import UpperGermany, Swabia, Switzerland, Bavaria, CentralGermany, SouthRhine, NorthRhine, WestCentralGermany, EastCentralGermany, Poland
+from datasets.Germanic.transforms.regions import UpperGermany, Swabia, Switzerland, Bavaria, CentralGermany, SouthRhine, NorthRhine, WestCentralGermany, EastCentralGermany, EasternEurope, Poland
 
 
 def GermanRVocalization(word, target='ɐ'):
@@ -129,7 +129,7 @@ def toOldHighGerman(word, pos='', **kwargs):
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
 
     # High German consonant shift: Phase 2 (by 8th century)
-    # /p/ > /pf/ does not occur in Central German
+    # /p/ > /pf/ does not occur fully throughout Central German, fully only in Upper German
     if word.in_region(CentralGermany) and not word.in_region(UpperGermany):
         word.multisub(
             patterns=['ttʰ?', '^tʰ?', '(?<=[lrmnŋ])tʰ?'],
@@ -138,10 +138,16 @@ def toOldHighGerman(word, pos='', **kwargs):
             description='High German consonant shift: /t/ > /ʦ/ when word-initial, geminate, or post-sonorant'
         )
         if word.in_region(EastCentralGermany):
+            # Yiddish and Wymysorys do not shift /pp/ but Upper Saxon does
+            shift_p_patterns = [r'(^|[lrmnŋ])pʰ?', '(?<!p)pʰ?$']
+            shift_p_repls = [r'\1p͡f', 'p͡f']
+            if not word.in_region(EasternEurope):
+                shift_p_patterns.append('pp')
+                shift_p_repls.append('p͡f')
             word.multisub(
-                patterns=[r'(^|[lrmnŋ])pʰ?', '(?<!p)pʰ?$'],
-                repls=[r'\1p͡f', 'p͡f'],
-                description='High German consonant shift: /p/ > /p͡f/ when word-initial or post-sonorant'
+                patterns=shift_p_patterns,
+                repls=shift_p_repls,
+                description='High German consonant shift: /(p)p/ > /p͡f/'
             )
         elif word.in_region(SouthRhine):
             word.multisub(
@@ -458,7 +464,9 @@ def toNewHighGerman(word, pos='', **kwargs):
 
     # Loss of /-ə/ suffix on adjectives
     if word.pos == 'ADJ':
-        word.sub('ə$', '', description='Loss of /-ə/ suffix on adjectives')
+        # Lost in Yiddish but not in Upper Saxon
+        if not word.in_region(EastCentralGermany) or (word.in_region(EastCentralGermany) and word.in_region(EasternEurope)):
+            word.sub('ə$', '', description='Loss of /-ə/ suffix on adjectives')
 
     return word
 

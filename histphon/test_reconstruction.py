@@ -16,8 +16,8 @@ from phonUtils.segment import _is_vowel, segment_ipa
 
 logger = logging.getLogger(__name__)
 
-def length_norm_LD(s1, s2):
-    return editdistance.eval(s1, s2) / max([len(s1), len(s2)])
+def levenshtein_distance(s1, s2):
+    return editdistance.eval(s1, s2)
 
 def split_variants(string):
     return re.split(re.escape(ALT_FORM_SEP_CH), string)
@@ -132,7 +132,7 @@ def test_forms(lect_name,
                log_outdir,
                trace_correct_from_oldest_only=False,
                warn_unused=False,
-               dist_func=length_norm_LD,
+               dist_func=levenshtein_distance,
                **kwargs):
     lect_label = re.sub(' ', '', lect_name)
     lect_log_outdir = os.path.join(log_outdir, lect_label)
@@ -200,8 +200,8 @@ def test_forms(lect_name,
         if total == 0:
             continue
         accuracy = (n_correct / total)*100 if total > 0 else 0
-        avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims)) if (n_correct + len(sims)) > 0 else 0
-        avg_sim_percent = round(100 * avg_sim, 2)
+        #avg_sim = (n_correct + sum(sims)) / (n_correct + len(sims)) if (n_correct + len(sims)) > 0 else 0
+        #avg_sim_percent = round(100 * avg_sim, 2)
         try:
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
@@ -209,8 +209,9 @@ def test_forms(lect_name,
         summary = f'{ancestor} > {lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
         logger.info(summary)
         avg_changes = f'Average {round(avg_changes, 1)} innovations'
-        avg_sim = f'Average similarity of predicted forms to etyma: {avg_sim_percent}%'
-        header = '\n'.join([summary, avg_changes, avg_sim])
+        #avg_sim = f'Average similarity of predicted forms to etyma: {avg_sim_percent}%'
+        #header = '\n'.join([summary, avg_changes, avg_sim])
+        header = '\n'.join([summary, avg_changes])
         header += f'\n\n{lect_name} phones: {len(consonants)} consonants, {len(vowels)} vowels'
         header += f'\nConsonants: {", ".join(sorted(list(consonants)))}'
         header += f'\nVowels: {", ".join(sorted(list(vowels)))}'
@@ -228,10 +229,10 @@ def test_forms(lect_name,
             hyp = reflex.form
             orthRefs = [pair[0] for pair in refs]
             phonRefs = [pair[-1] for pair in refs]
-            l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-            l2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{round(dist, 2)}]'
+            line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
+            line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{dist}]'
             trace = reflex.trace_changes()
-            trace_str = l1 + '\n' + l2 + '\n' + trace
+            trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
 
         for entry in correct:
@@ -267,10 +268,10 @@ def test_forms(lect_name,
             phonRefs = [pair[-1] for pair in refs]
             ref_i = phonRefs.index(hyp)
             orthRef = orthRefs[ref_i]
-            l1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-            l2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
+            line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
+            line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
             trace = reflex.trace_changes()
-            trace_str = l1 + '\n' + l2 + '\n' + trace
+            trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
 
         #Print warning about rules/transformations that are unused and do not affect the development of any reflex

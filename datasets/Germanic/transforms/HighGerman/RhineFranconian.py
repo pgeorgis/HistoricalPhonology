@@ -61,8 +61,9 @@ def toRhineFranconian(word, pos='', **kwargs):
         word.sub('^k(?![nʰ])', 'kʰ', description='Initial /k/ acquires aspiration')
 
     # Binnendeutsche Konsonantenschwächung: all plosives become lenes
+    # Exception is initial or geminate /k/
     word.multisub(
-        patterns=['p', 't', 'k(?!ʰ)'],
+        patterns=['p', 't', '(?<!k)k(?![ʰk])'],
         repls=['b', 'd', 'ɡ'],
         description="Binnendeutsche Konsonantenschwächung: all plosives become lenes"
     )
@@ -175,6 +176,8 @@ def toPfaelzisch(word, pos='', **kwargs):
     word.sub('ç', 'ʃ')
     # /ɣ̊/ > /ʃ/ after non-back vowels
     word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
+    # Remaining (unaspirated) /k/ merged with /ɡ̊/
+    word.sub('k(?!ʰ)', 'ɡ̊', description=' Remaining (unaspirated) /k/ merged with /ɡ̊/')
 
     return word
 

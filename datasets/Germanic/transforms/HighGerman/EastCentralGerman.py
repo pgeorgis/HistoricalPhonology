@@ -17,14 +17,14 @@ def toEastCentralGerman(word, pos='', **kwargs):
     if word.in_region(EasternEurope):
         word.sub('ʋ', 'v')
 
-    # Diphthongization of certain long vowels /iː, uː/ > /aɪ̯, aʊ̯/
+    # Diphthongization of certain long vowels /iː, uː, yː/ > /aɪ̯, aʊ̯, øy̯/
     word.multisub(
-        patterns=['iː(?![ɡ])', '[uo]ː', 'yː'],
+        patterns=['iː(?![ɡ])', 'uː', 'yː'],
         repls=['ai̯', 'au̯', 'øy̯'],
-        description='Diphthongization of certain long vowels /iː, uː~oː, yː/ > /ai̯, au̯, øy̯/'
+        description='Diphthongization of long high vowels /iː, yː, uː/ > /ai̯, øy̯, au̯/'
     )
 
-    # /œ, øː/ and /ʏ, yː/ merged with /ɛ, e:/ and /ɪ, i:/
+    # /ø(ː)/ and /y(ː)/ unround to /e(:), i():)/
     unround_patterns =['øː', 'ø(?!ː|.̯)', 'y(?!̯)']
     unround_repls = ['eː', 'e', r'i']
     if not word.in_region(Poland):
@@ -39,21 +39,19 @@ def toEastCentralGerman(word, pos='', **kwargs):
     # Centralizing diphthongs simplified to monophthongs
     word.sub('ə̯', 'ː', description='Centralizing diphthongs simplified to long monophthongs')
 
-    # Long /ɑː/ > /ɔː/
-    word.sub('ɑː', 'ɔː')
-
     # /p͡f/ simplified to /f/
     word.sub('p͡f', 'f', description='/p͡f/ simplified to /f/')
     
     # /xs/ > /ks/
     word.sub('xs', 'ks')
 
+    # /nʃ/ > /ntʃ/
+    word.sub('nʃ+', 'ntʃ', description='/nʃ/ > /ntʃ/')
     
-    # /nʃ/ > /ntʃ/ > /nʧ/
-    word.sub('nʃ+', 'nʧ', description='/nʃ/ > /ntʃ/ > /nʧ/')
-    
-    # Eastern Europe (Yiddish and Wymysorys)
+    # Eastern Europe (Yiddish and Wymysorys but not Upper Saxon)
     if word.in_region(EasternEurope):
+        # Long /ɑː/ > /ɔː/
+        word.sub('ɑː', 'ɔː')
         # /l/ darkens to /ɫ/
         word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
         # Loss of gemination
@@ -75,15 +73,18 @@ def toYiddish(word, pos='', **kwargs):
 
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
+    
+    # /oː/ > /au̯/
+    word.sub('oː', 'au̯')
 
     # /β/ > /b/
     word.sub('β', 'b')
-    
-    # /eː/ > /ei̯/
+
+    # MHG /eː/ > /ei̯/
     word.sub('eː', 'ei̯')
 
-    # /au̯/ > /ɔɪ̯/
-    word.sub('au̯', 'ɔi̯', description='/au̯/ > /ɔi̯/')
+    # /au̯, ou̯/ > /ɔi̯/
+    word.sub('[ao]u̯', 'ɔi̯', description='/au̯, ou̯/ > /ɔi̯/')
 
     # Short /ɑ/ > /a/
     word.sub('ɑ', 'a')
@@ -93,7 +94,7 @@ def toYiddish(word, pos='', **kwargs):
     oral_obstruents = ''.join(set(obstruents) - set(nasals))
     word.multisub(
         patterns=[
-            fr'([{oral_obstruents}][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])',
+            fr'([{oral_obstruents}ʀ][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])',
             fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$',
         ],
         repls=[r'\1\2', r'\1̩'],
@@ -158,14 +159,16 @@ def toWymysorys(word, pos='', **kwargs):
         description='/ɑ/ > /i̯ø/ adjacent to /r/'
     )
 
+    # /au̯~ou̯, u/ > /œʏ̯, ʏ/
+    word.multisub(
+        patterns=['[ao][uʊ]̯', 'øy̯', 'u'],
+        repls=['œʏ̯', 'œʏ̯', 'ʏ'],
+        description='/au̯~ou̯~øy̯, u/ > /œʏ̯, ʏ/'
+    )
+    # /oː/ > /uː/
+    word.sub('oː', 'uː')
     # Long vowels shortened
     word.sub('ː', '', description='Long vowels shortened')
-    # /au̯, u/ > /œʏ̯, ʏ/
-    word.multisub(
-        patterns=['a[uʊ]̯', 'øy̯', '[ʊu](?!ː)'],
-        repls=['œʏ̯', 'œʏ̯', 'ʏ'],
-        description='/au̯~øy̯, u/ > /œʏ̯, ʏ/'
-    )
 
     # /ɫ/ > /w/ after back vowels
     # /ɫ/ > /l/ after front vowels
@@ -195,11 +198,21 @@ def toWymysorys(word, pos='', **kwargs):
 def toUpperSaxon(word, **kwargs):
     word.set_stage('Upper Saxon')
 
-    # /β/ > /ʋ/
-    word.sub('β', 'ʋ')
+    # /β/ merged with /b/ word-finally, elsewhere merged with /ʋ/
+    word.multisub(
+        patterns=['β$', 'β'],
+        repls=['b', 'ʋ'],
+        description='/β/ merged with /b/ word-finally, elsewhere merged with /ʋ/'
+    )
     
+    # Postvocalic /ɡ̊/ > /ɣ/ > /x/
+    word.sub(fr'([{vowels}][ː̯]?[rl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
     # /x/ > /χ/
     word.sub('x', 'χ')
+    # /oː/ > /uː/
+    word.sub('oː', 'uː')
+    # Syllable-initial /k/ before stressed vowels acquires aspiration
+    word.sub_syl('^k(?=[lrn]?ˈ)', 'kʰ', syl_type='ALL', description='Syllable-initial /k/ before stressed vowels acquires aspiration')
 
     # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
     word.multisub(
@@ -212,7 +225,13 @@ def toUpperSaxon(word, **kwargs):
     word.sub('z̥?', 's', description='/z/ merged with /s/')
     
     # Stressed vowels lengthen in open syllables
-    word.sub_syl(rf'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', description='Stressed vowels lengthen in open syllables')
+    word.sub_syl(
+        rf'(ˈ[{vowels}])$', r'\1ː',
+        syl_type='OPEN',
+        split_affricate=True,
+        illegal_onset=['ts'], # treat affricate /ʦ/ as belonging to two separate syllables /t.s/
+        description='Stressed vowels lengthen in open syllables'
+    )
 
     # Loss of gemination
     word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
@@ -220,17 +239,23 @@ def toUpperSaxon(word, **kwargs):
     # Stressed vowels lengthen before /r/ in coda
     word.sub_syl(rf'(ˈ[{vowels}])(?=[rʀ])', r'\1ː', syl_type='CLOSED', description='Vowels lengthen before /r/ in coda')
 
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː')
+    # /eː/ > /iː/ (in closed syllables only? e.g. <See>, <schneene> remains unchanged)
+    word.sub_syl('eː', 'iː', syl_type='CLOSED', description='/eː/ > /iː/ in closed syllables')
+    # /ei̯/ > /eː/
+    word.sub('e(i̯|j+)', 'eː', description='/ei̯/ > /eː/')
+    # /ou̯/ > /oː/
+    word.sub('ou̯', 'oː')
     # /uː, u/ > /ʉː, ɵ/
     word.sub('uː', 'ʉː')
     word.sub('u', 'ɵ', description='Short /u/ > /ɵ/')
-    # /ei̯/ > /eː/
-    word.sub('ei̯', 'eː')
     # Short /i/ > /ɪ/
     word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
-    # Long /ɑː/ > /ɔː/
-    word.sub('ɑː', 'ɔː', description='Long /ɑː/ > /ɔː/')
+    # Short /e/ > /ɛ/
+    word.sub('e(?!ː)', 'ɛ', description='Short /e/ > /ɛ/')
     # /ɑ/ > /ʌ/
-    word.sub('ɑ', 'ʌ', description='Short /ɑ/ > /ʌ/')
+    word.sub('ɑ', 'ʌ', description='/ɑ/ > /ʌ/')
     # /aɪ̯/ > /ae̯/
     word.sub('aɪ̯', 'ae̯')
 
@@ -238,21 +263,39 @@ def toUpperSaxon(word, **kwargs):
     word.sub('ʀ', 'ʁ̞')
     # Postvocalic /ʁ̞/ > /Vˤ/
     word.multisub(
-        patterns=['əʁ̞', rf'([{vowels}]ː?)ʁ̞'],
-        repls=['oˤ', r'\1ˤ'],
+        patterns=['əʁ̞', rf'(?<=̯)ʁ̞(?!ˈ?[{vowels}])', rf'([{vowels}]ː?)ʁ̞'],
+        repls=['oˤ', r'oˤ', r'\1ˤ'],
         description='Postvocalic /ʁ̞/ > /Vˤ/'
     )
-    # /ɛːˤ/ > /aːˤ/
+    # /ɛːˤ, iːˤ, ʌːˤ/ > /aːˤ, ʌːˤ, ɔːˤ/
+    word.sub('ʌːˤ', 'ɔːˤ')
     word.sub('ɛːˤ', 'aːˤ')
+    word.sub('iːˤ', 'ʌːˤ')
+    # /oː/ > /ɵː/
+    word.sub('oː(?!ˤ)', 'ɵː')
+    
+    # /lʦ/ > /ls/
+    word.sub('lʦ', 'ls')
     
     # /ən/ reduces to /n̩/
-    word.sub('ən', 'n̩', description='/ən/ reduces to /n̩/')
+    word.multisub(
+        patterns=['ŋɡ̊ən', rf'([{vowels}]ː?)ən', 'ən'],
+        repls=['ŋɡ̊ə', r'\1n', 'n̩'],
+        description='/ən/ reduces to /n̩~n~ə/'
+    )
     # /n̩/ > /m̩/ after labial consonants
-    word.sub(r'([bpfvʋ]̥?)n̩', r'\1m̩', description='/n̩/ > /m̩/ after labial consonants')
+    word.sub(r'([bpmʋ]̥?)n̩', r'\1m̩', description='/n̩/ > /m̩/ after labial consonants')
+    # Syllabic /n̩/ dropped following /m, n/
+    word.sub('(?<=[mn])(n̩|m̩)', '', description='Syllabic /n̩/ dropped following /m, n/')
+    # /ʋm̩/ > /m/
+    word.sub('ʋm̩', 'm')
 
     # Final /ə/ is dropped on nouns, not adjectives
-    if 'NOUN' in word.pos:
-        word.sub('ə$', '', description='Final /ə/ is dropped from nouns')
+    if 'NOUN' in word.pos and 'PL' not in word.pos:
+        word.sub('ə$', '', description='Final /ə/ is dropped from nouns', uncertain=True)
+
+    # /l/ becomes syllabic in coda after obstruents
+    word.sub_syl(rf'([{obstruents}])l$', r'\1l̩', syl_type='CLOSED', description='/l/ becomes syllabic in coda after obstruents')
 
     # Loss of final /n/ after diphthongs
     word.sub(rf'(?<=̯)n$', '', description='Loss of postvocalic final /n/')

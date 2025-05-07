@@ -379,6 +379,8 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
     # Stressed vowels lengthen if followed by only a single consonant (other than nasals)
     # affricates count like two consonants
     if word.in_region(EastCentralGermany) and not word.in_region(UpperGermany):  # Yiddish but not Standard German
+        # Originally long /ɑː/ > /ɔː/
+        word.sub('ɑː', 'ɔː')
         # only /ɑ/ lengthens
         word.sub_syl(rf'(ˈɑ)(?!.̯)(?=([{consonants}][̥̊ʰʲː̻]*)?([{consonants}̻]̩)?($|[{vowels}]))',
                 r'\1ː',
@@ -404,7 +406,9 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
         )
 
     # /ou̯/ > /au̯/
-    word.sub('ou̯', 'au̯')
+    # Not in East Central German (except Standard German)
+    if (not word.in_region(EastCentralGermany)) or word.in_region(UpperGermany):
+        word.sub('ou̯', 'au̯')
 
     # Initial and intervocalic /s/ > /z/
     word.sub(rf'(^|[{vowels}][ː̯]?)s(?=ˈ?[{vowels}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
@@ -465,7 +469,7 @@ def toNewHighGerman(word, pos='', **kwargs):
     # Loss of /-ə/ suffix on adjectives
     if word.pos == 'ADJ':
         # Lost in Yiddish but not in Upper Saxon
-        if not word.in_region(EastCentralGermany) or (word.in_region(EastCentralGermany) and word.in_region(EasternEurope)):
+        if not word.in_region(EastCentralGermany) or (word.in_region(EastCentralGermany) and word.in_region(EasternEurope, UpperGermany)):
             word.sub('ə$', '', description='Loss of /-ə/ suffix on adjectives')
 
     return word

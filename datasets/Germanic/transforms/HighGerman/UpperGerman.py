@@ -186,13 +186,15 @@ def toAlsatian(word, pos='', **kwargs):
     
     # /xs/ > /ks/ (later: /ɡ̊s/)
     word.sub('xs', 'ks')
+    
+    # Initial /t/ > /d/ except before /r/
+    word.sub('^t(?!r)', 'd', description='Initial /t/ > /d/ except before /r/')
 
-    # Voicing distinction lost on stops; all become voiceless lenis
-    # except initial /k/, which is aspirated
+    # Voicing distinction lost on stops; all become voiceless
     word.multisub(
-        patterns=['p(?!ʰ)|b̥?', 't(?!ʰ)|d̥?', 'k(?!ʰ)|ɡ̊?'],
+        patterns=['b̥?', 'd̥?', 'ɡ̊?'],
         repls=['b̥', 'd̥', 'ɡ̊'],
-        description='Voicing distinction lost on stops; all become voiceless lenes'
+        description='Voicing distinction lost on stops; all become voiceless'
     )
 
     # Loss of /-n/ on verbal infinitives
@@ -216,10 +218,15 @@ def toAlsatian(word, pos='', **kwargs):
     word.sub('ei̯', 'ai̯')
     
     # /x/ > /ʃ/ after high front vowels
-    word.sub(r'([iy](ə?̯)?)x', r'\1ʃ', description='/x/ > /ʃ/ after high front vowels')
+    word.set_rule(patterns=[r'([iy](ə?̯)?)x'], repls=[r'\1ʃ'], description='/x/ > /ʃ/ after high front vowels')
 
     # /yə̯/ > /ʊː/
     word.sub('yə̯', 'ʊː')
+
+    # /au̯/ > /ʊː/ before /m/
+    word.sub('au̯(?=m)', 'ʊː', description='/au̯/ > /ʊː/ before /m/')
+    # /au̯/ > /ɔːi̯/ elsewhere
+    word.sub('au̯ʋ?', 'ɔːi̯')
 
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants) + ['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')

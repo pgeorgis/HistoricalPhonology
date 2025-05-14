@@ -60,20 +60,33 @@ def toRhineFranconian(word, pos='', **kwargs):
     if not word.in_region(Pennsylvania):
         word.sub('^k(?![nʰ])', 'kʰ', description='Initial /k/ acquires aspiration')
 
+    # /p͡f/ > /(f)f/
+    word.multisub(
+        patterns=['^p͡f', 'p͡f'],
+        repls=['f', 'ff'],
+        description='/p͡f/ > /(f)f/'
+    )
+
     # Binnendeutsche Konsonantenschwächung: all plosives become lenes
     # Exception is initial or geminate /k/
     word.multisub(
-        patterns=['p', 't', '(?<!k)k(?![ʰk])'],
-        repls=['b', 'd', 'ɡ'],
-        description="Binnendeutsche Konsonantenschwächung: all plosives become lenes"
+        patterns=[rf'([{vowels}mnŋlr][ː̯]*)p(?=ˈ?[{vowels}mnŋlr])', 't', rf'([{vowels}][ː̯]*)k(?=ˈ?[{vowels}mnŋlr])'],
+        repls=[r'\1b', 'd', r'\1ɡ'],
+        description="Binnendeutsche Konsonantenschwächung: /t/ > /d/ in all positions; /p, k/ > /b, ɡ/ intervocalically"
     )
     
+    # Intervocalic /b/ > /ʋ/
+    word.sub(rf'(?<=[{vowels}ː̯̃])b(?=[{vowels}ː̯̃ˈ])', 'ʋ', description='Intervocalic /b/ > /ʋ/')
+
     # /x/ > /ç/ except adjacent to back vowels or before consonants
     word.set_rule(
         patterns=[r'x(?!ˈ?[aɑoɔuʊsʃ])'],
         repls=['ç'], 
         exception=[r'[aɑɒɐoɔuʊ](ə̯|ɐ̯)?[ː̯]*ç'],
         description='/x/ > /ç/')
+
+    # /ɑ/ lengthens before /rn, rm/
+    word.sub(rf'ˈɑ(?=r[mn])', r'ˈɑː', description='/ɑ/ lengthens before /rn, rm/')
 
     return word
 
@@ -99,7 +112,7 @@ def toPfaelzisch(word, pos='', **kwargs):
     word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # Short vowels lower/laxen
-    word.set_rule(
+    word.multisub(
         patterns=[rf'i(?![ː̯̃]|.̯)',
                   rf'y(?![ː̯̃]|.̯)',
                   rf'u(?![ː̯̃]|.̯)',
@@ -108,7 +121,6 @@ def toPfaelzisch(word, pos='', **kwargs):
                   rf'ø(?![ː̯̃]|.̯)',
                   ],
         repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'œ'],
-        id='Germanic short vowel laxening',
         description='Short high and mid vowels laxen and/or lower'
     )
 
@@ -119,6 +131,14 @@ def toPfaelzisch(word, pos='', **kwargs):
     word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
+
+    # /p, k/  > /b, ɡ/ before /l, n/ in onset
+    word.multisub(
+        patterns=['p(?=[ln](?!̩))', 'k(?=[ln](?!̩))'],
+        repls=['b', 'ɡ'],
+        syl_type='ALL',
+        description='/p, k/ > /b, ɡ/ before /l, n/ in onset'
+    )
 
     if word.in_region(Pennsylvania):
         word.set_stage('Pennsylvania German')
@@ -176,8 +196,13 @@ def toPfaelzisch(word, pos='', **kwargs):
     word.sub('ç', 'ʃ')
     # /ɣ̊/ > /ʃ/ after non-back vowels
     word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
-    # Remaining (unaspirated) /k/ merged with /ɡ̊/
-    word.sub('k(?!ʰ)', 'ɡ̊', description=' Remaining (unaspirated) /k/ merged with /ɡ̊/')
+
+    # Binnendeutsche Konsonantenschwächung (again)
+    word.multisub(
+        patterns=[rf'([{vowels}mnŋlr][ː̯]*)p(?=ˈ?[{vowels}mnŋlr])', 't', rf'([{vowels}mnŋlr][ː̯]*)k(?=ˈ?[{vowels}mnŋlr])'],
+        repls=[r'\1b̥', 'd̥', r'\1ɡ̊'],
+        description="Binnendeutsche Konsonantenschwächung: /p, k/ > /b̥, ɡ̊/ intervocalically"
+    )
 
     return word
 
@@ -209,21 +234,27 @@ def toHessian(word, pos='', **kwargs):
     # /ɣ̊/ > /ʃ/ after non-back vowels
     word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
 
-    # Binnendeutsche Konsonantenschwächung, part 2: intervocalic fricatives become (voiceless) lenes
+    # Binnendeutsche Konsonantenschwächung, part 2: obstruents become (voiceless) lenes between sonorants
     word.multisub(
         patterns=[
-                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
-                  rf'([{vowels}][ː̯̃]*)ʃ(?=ˈ?[{vowels}])',
-                  rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
-                  rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)s(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)ʃ(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)f(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)x(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)p(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{vowels}mnŋlr][ː̯̃]*)k(?=ˈ?[{vowels}mnŋlr])',
                   ],
-        repls=[r'\1z̥', r'\1ʒ̊', r'\1v̥', r'\1ɣ̊'],
-        description="Binnendeutsche Konsonantenschwächung: intervocalic fricatives become (voiceless) lenes"
+        repls=[r'\1z̥', r'\1ʒ̊', r'\1v̥', r'\1ɣ̊', r'\1b̥', r'\1ɡ̊'],
+        description="Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes between sonorants"
     )
 
     word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆', description='Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/')
+    
+    
     # Short /ɑ/ > /a/ except before nasals
-    word.sub('ɑ(?![ːmnŋ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
+    word.sub('ɑ(?![ːmnŋɐ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
+    # /ɑ(ː)ɐ/ > /ɑ(ː)/
+    word.sub(r'ɑ(ː?)ɐ', r'ɑ\1', description='/ɑ(ː)ɐ/ > /ɑ(ː)/')
     
     # /ʊ, ɔ/ > /o/
     word.sub('[ʊɔ](?!̯)', 'o', description='/ʊ, ɔ/ > /o/')

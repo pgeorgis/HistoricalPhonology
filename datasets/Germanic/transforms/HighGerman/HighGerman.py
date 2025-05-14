@@ -150,9 +150,10 @@ def toOldHighGerman(word, pos='', **kwargs):
                 description='High German consonant shift: /(p)p/ > /p͡f/'
             )
         elif word.in_region(SouthRhine):
+            # Exception: /upp/ > /up͡f/ > /uff/
             word.multisub(
-                patterns=[r'([lrmnŋ])pʰ?', '(?<!p)pʰ?$'],
-                repls=[r'\1p͡f', 'p͡f'],
+                patterns=[r'([lrmnŋ])pʰ?', '^ˈupp$'],
+                repls=[r'\1p͡f', 'ˈup͡f'],
                 description='High German consonant shift: /p/ > /p͡f/ when post-sonorant'
             )
     else:
@@ -173,13 +174,13 @@ def toOldHighGerman(word, pos='', **kwargs):
     if word.in_region(NorthRhine):
         word.sub('ɣɣ', 'ɡɡ', description='/ɣɣ/ > /ɡɡ/')
         word.sub('β', 'v')
-    if word.in_region(SouthRhine): # /β/ > /v/ medially
-        word.sub(rf'β(?=ˈ?[{vowels}])', 'v')
     # /β, ɣ/ > /b, ɡ/ in all positions
     if not word.in_region(NorthRhine):
         if word.in_region(EastCentralGermany) and not word.in_region(UpperGermany):
-            # East Central German: only /ɣ/ > /ɡ/
+            # East Central German: only /ɣ/ > /ɡ/ in all positions
             word.sub('ɣ', 'ɡ', description='East Central German: /ɣ/ > /ɡ/')
+            # /β/ > /b/ intervocalically and after /l/
+            word.sub(f'β', r'b', description='/β/ > /b/ intervocalically and after /l/')
         else:
             word.multisub(patterns=['ɣ', 'β'], repls=['ɡ', 'b'], description='/β, ɣ/ > /b, ɡ/ in all positions')
 
@@ -212,10 +213,6 @@ def toOldHighGerman(word, pos='', **kwargs):
         patterns=['bb', 'ɡɡ'],
         repls=['pp', 'kk'],
         description='High German consonant shift: /bb, ɡɡ/ > /pp, kk/')
-
-
-    # /β/ > /b/ intervocalically and after /l/
-    word.sub(f'([{vowels}l]ː̯?)β', r'\1b', description='/β/ > /b/ intervocalically and after /l/')
 
     # /θ/ > /d/
     word.sub('θ', 'd')

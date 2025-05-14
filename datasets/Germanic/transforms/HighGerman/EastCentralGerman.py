@@ -13,6 +13,16 @@ from datasets.Germanic.transforms.regions import EastCentralGermany, EasternEuro
 def toEastCentralGerman(word, pos='', **kwargs):
     word.set_stage("East Central German")
 
+    # Wymysorys and Upper Saxon but not Yiddish
+    if not word.in_region(EastPrussia):
+        # /β, b, v/ merged to /b/ word-finally, elsewhere /ʋ/
+        word.multisub(
+            patterns=['β$', 'β', rf'(?<=[{vowels}ː̯̃])b(?=[{vowels}ː̯̃ˈ])'],
+            repls=['b', 'ʋ', 'ʋ'],
+            description='/β, b, ʋ/ merged to /b/ word-finally, elsewhere /ʋ/'
+        )
+        word.add_illegal_sequence('ʋm', 'b̥m', description='/ʋ/ > /b̥/ before /m/')
+
     # /ʋ/ > /v/
     if word.in_region(EasternEurope):
         word.sub('ʋ', 'v')
@@ -131,13 +141,6 @@ def toWymysorys(word, pos='', **kwargs):
     else:
         word.sub('ə$', 'a', description='Final plural /-ə/ suffix > /-a/')
 
-    # /β/ merged with /b/ word-finally, elsewhere merged with /v/
-    word.multisub(
-        patterns=['β$', 'β'],
-        repls=['b', 'v'],
-        description='/β/ merged with /b/ word-finally, elsewhere merged with /v/'
-    )
-    
     # /ei̯/ > /a/
     word.sub('ei̯', 'a')
 
@@ -287,8 +290,6 @@ def toUpperSaxon(word, **kwargs):
     word.sub(r'([bpmʋ]̥?)n̩', r'\1m̩', description='/n̩/ > /m̩/ after labial consonants')
     # Syllabic /n̩/ dropped following /m, n/
     word.sub('(?<=[mn])(n̩|m̩)', '', description='Syllabic /n̩/ dropped following /m, n/')
-    # /ʋm̩/ > /m/
-    word.sub('ʋm̩', 'm')
 
     # Final /ə/ is dropped on nouns, not adjectives
     if 'NOUN' in word.pos and 'PL' not in word.pos:

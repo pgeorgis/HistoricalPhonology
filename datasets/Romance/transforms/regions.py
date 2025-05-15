@@ -10,8 +10,9 @@ SouthSardinia = Region(name='Southern Sardinia')
 NorthSardinia = Region(name='Northern Sardinia')
 Nuoro = Region(name='Nuoro', macroregion=NorthSardinia)
 
-# (MAINLAND) ITALY
+# ITALY
 Italy = Region(name='Italy')
+SouthernItaly = Region(name='Southern Italy', macroregion=Italy)
 Liguria = Region(name='Liguria', macroregion=Italy)
 Corsica = Region('Corsica', macroregion=Italy)
 Sardinia = Region('Sardinia', macroregion=Corsica) # TODO this should be revised

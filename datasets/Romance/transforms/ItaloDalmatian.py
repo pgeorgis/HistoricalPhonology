@@ -8,7 +8,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
-from datasets.Romance.transforms.regions import Corsica, Italy, Sardinia
+from datasets.Romance.transforms.regions import Corsica, Italy, SouthernItaly, Sardinia
 
 def ItaloDalmatian(word, regions=[], **kwargs):
     word.set_stage('Italo-Dalmatian')
@@ -69,7 +69,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         description='Consonant clusters become geminates'
     )
 
-    #/j/ > /ʤ/ before stressed vowels
+    #/j/ > /ʤ/ before stressed /i/
     word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ > /ʤ/ before stressed /i/')
 
     #/eji, ej/ > /i, e/
@@ -101,9 +101,10 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #     description='Word medial palatalized labials become affricates: /vʲ/ > /ʤ/'
     # )
 
-    #Word-initial /j/ > /ʤ, ʣ/
-    word.sub('^j', 'ʤ', description='Word-initial /j/ > /ʤ/')
-    word.sub('(?<=[aeɛiɪoɔuʊ])j(?=ˈ?[aeɛiɪoɔuʊ])', 'ʣ', description='Intervocalic /j/ > /ʣ/')
+    #Word-initial /j/ > /ʤ, ʣ/ (not in Sicilian or Neapolitan, or else it is reversed later)
+    if not word.in_region(SouthernItaly):
+        word.sub('^j', 'ʤ', description='Word-initial /j/ > /ʤ/')
+        word.sub('(?<=[aeɛiɪoɔuʊ])j(?=ˈ?[aeɛiɪoɔuʊ])', 'ʣ', description='Intervocalic /j/ > /ʣ/')
 
 
     #Depalatalization: /Cʲ/ > /Cj, C/
@@ -116,7 +117,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #Cluster simplification: /rj/ > /j/
     #word.sub('rj', 'j', description='Cluster simplification: /rj/ > /j/')
 
-    #/ʎ, ɲ, ʃ, ʦ, ʣ, ʤ/ always geminated intervocalically
+    #/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically
     word.multisub(
         patterns=[
             '(?<=[aeɛiɪoɔuʊ])ʎ(?=ˈ?[aeɛiɪoɔuʊ])',
@@ -335,14 +336,21 @@ def SouthernItalian(word, regions=[], **kwargs):
         description='Unstressed /ɛ, ɔ/ > /e, o/'
     )
 
+    # /ɪ, ʊ/ > /i, u/
+    word.multisub(
+        patterns=['ɪ(?!$)', 'ʊ(?!$)'],
+        repls=['i', 'u'],
+        description='/ɪ, ʊ/ > /i, u/'
+    )
+
     #/pj/ > /kj/
     #word.sub('pj', 'kj', description='/pj/ > /kj/')
 
     #Labial palatalization: /pj, bj, ʤ, mbj/ > /kj, j, j, nʤ/
     word.multisub(
-        patterns=['pj', 'mbj', 'bj'],
-        repls=['kj', 'nʤ', 'j'],
-        description='Labial palatalization: /pj, bj, mbj/ > /kj, j, nʤ/'
+        patterns=['pj', 'mbj', 'bbj', 'bj'],
+        repls=['kj', 'nʤ', 'ʎʎ', 'j'],
+        description='Labial palatalization: /pj, bj, bbj, mbj/ > /kj, j, ʎʎ, nʤ/'
     )
 
     #/ʣ/ merged with /ʦ/, except after /n/
@@ -351,31 +359,57 @@ def SouthernItalian(word, regions=[], **kwargs):
     #Rhotacism/d-tapping: single intervocalic /d/ > /ɾ/
     word.sub('(?<=[aeɛiɪoɔuʊ])d(?=ˈ?[aeɛiɪoɔuʊ])', 'ɾ', description='Rhotacism: single intervocalic /d/ > /ɾ/')
 
+    # /ulC/ > /uC/
+    word.sub(rf'([ʊu])l(?=[{consonants}])', r'\1', description='/ulC/ > /uC/')
+    
+    # /nd / > /nn/
+    word.sub('nd', 'nn')
+
+    #/sp, sk/ > /ʃp, ʃk/ (not /st/ > /ʃt/)
+    word.sub(r's(?=[pk])', 'ʃ', description='/sp, sk/ > /ʃp, ʃk/')
+    
+    # Certain single consonants following stressed vowel in first syllable in proparoxytones becomes geminate
+    # possibly just nasals?
+    word.sub_nsyl(rf'^([{consonants}]*)(ˈ[{vowels}])([nm])(?=[{vowels}])',
+                  r'\1\2\3\3',
+                  n_syl=3, op='>=',
+                  description='Single consonant following stressed vowel in first syllable in proparoxytones becomes geminate'
+    )
+
     return word
 
 def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     word.set_stage('Neapolitan')
 
-    #/ɪ, ʊ/ > /e, o/ in unstressed syllables
-    #/ɪ/ > /i/ in posttonic, non-final syllables
+    # Final /ʊ, ɪ/ > /o, e/
     word.multisub(
-        patterns=[r'(ˈ.+)ɪ(?=.*[aeɛiɪoɔuʊ])', 'ɪ', 'ʊ'],
-        repls=[r'\1i', 'e', 'o'],
-        description='Central Italian vowel shift: /ɪ, ʊ/ > /e~i, o/'
+        patterns=['ʊ$', 'ɪ$'],
+        repls=['o', 'e'],
+        description='Final /ʊ, ɪ/ > /o, e/'
     )
 
     #Palatal strengthening: /ɡj, nʤ/ > /j, ɲɲ/
     word.multisub(
-        patterns=['(?<![nŋ])ɡj', 'nʤ'],
-        repls=['j', 'ɲɲ'],
-        description='Palatal strengthening: /ɡj, nʤ/ > /j, ɲɲ/'
+        patterns=['(?<![nŋ])ɡj', 'nʤ', 'fj'],
+        repls=['j', 'ɲɲ', 'ç'],
+        description='Palatal strengthening: /ɡj, nʤ, fj/ > /j, ɲɲ, ç/'
     )
+    
+    # /ʧ, ç/ > /ʃ/
+    word.sub('[ʧç]', 'ʃ')
+    
+    # /z/ merged with /s/
+    word.sub('z', 's', description='/z/ merged with /s/')
 
     #/m/ always geminated intervocalically
     word.sub('(?<=[aeɛəioɔu])m(?=ˈ?[aeɛəioɔu])', 'mm', description='/m/ always geminated intervocalically')
 
-    #Stressed /ɔ/ > /wɔ/ in open syllables (not after /ʧ, ʤ/)
-    word.sub_syl('(?<![ʧʤ])ˈɔ', 'wˈɔ', syl_type='OPEN', description='Stressed /ɔ/ > /wɔ/ in open syllables')
+    #Stressed /ɔ/ > /wɔ/ in open syllables (blocked by certain surrounding consonants)
+    word.multisub(
+        patterns=['(?<![ʧʤʎwm])ˈɔ(?![ʎ])', '(?<![ʎwj])ˈɛ(?![rɾʎ])'],
+        repls=['wˈɔ', 'jˈɛ'],
+        description='Stressed /ɛ, ɔ/ > /jɛ, wɔ/'
+    )
 
     #/r/ > /ɾ/ intervocalically
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ > /ɾ/ intervocalically')
@@ -415,13 +449,6 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
 
     word.set_stage('Sicilian')
 
-    # /ɪ, ʊ/ > /i, u/
-    word.multisub(
-        patterns=['ɪ(?!$)', 'ʊ(?!$)'],
-        repls=['i', 'u'],
-        description='/ɪ, ʊ/ > /i, u/'
-    )
-
     #/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/
     word.multisub(
         patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', 'ŋ[ɡɟ]j', '(?<!n)ʤ', 'fj'],
@@ -451,36 +478,46 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
     #/aw/ > /a/ before palatals
     word.sub('aw(?=[ʎɲcɟɕʃ])', 'a', description='/aw/ > /a/ before palatals')
 
+    #/st, sp, sk/ > /ʃt, ʃt, ʃk/
+    word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ > /ʃt, ʃt, ʃk/')
+
+    # Prevocalic /r/ > /ɽ/
+    word.sub(fr'r(?=r?ˈ?[{vowels}])', 'ɽ', description='Prevocalic /r/ > /ɽ/')
+    # /ɽɽ/ > /ʐʐ/
+    # Word-initial /ɽ/ > /ʐ/
+    word.multisub(
+        patterns=['rr|ɽɽ', '^r|^ɽ'],
+        repls=['ʐʐ', 'ʐ'],
+        description='Geminate and word-initial /r~ɽ/ > /ʐ/'
+    )
+
     #/ll/ > /ɭɭ/ > /ɖɖ/
     word.sub('ll', 'ɭɭ')
     word.sub('ɭɭ', 'ɖɖ')
+    # /ʎʎ/ > /ɟɟ/
+    word.sub('ʎʎ', 'ɟɟ')
+    
+    # Rhotacism: /lC/ > /rC/
+    word.sub(fr'l(?=[{consonants}])', 'r', description='Rhotacism: /lC/ > /rC/')
 
     #/(t)tr, (d)dr, str, sdr/ > /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/
     word.multisub(
-        patterns=['ttr', '(?<!s)tr', 'ddr', '(?<!s)dr', '(?<!^)str', '(?<!^)sdr'],
+        patterns=['tt[rɽɾ]', '(?<!s)t[rɽɾ]', 'dd[rɽɾ]', '(?<!s)[dɖ][rɽɾ]', '(?<!^)[sʃ][tʈ][rɽɾ]', '(?<!^)[sʃ][dɖ][rɽɾ]'],
         repls=['ʈʈɽ', 'ʈɽ', 'ɖɖɽ', 'ɖɽ', 'ʂʂɽ', 'ʐʐɽ'],
-        description='/(t)tr, (d)dr, str, sdr/ > /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/'
+        description='/(t)tr, (d)dr, str, sdr/ > /(ʈ)ʈɽ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/'
     )
 
     #/n/ > /ɳ/ before retroflex /ʈ, ɖ/
     word.sub('n(?=[ʈɖ])', 'ɳ', description='/n/ > /ɳ/ before retroflex /ʈ, ɖ/')
 
-    #/st, sp, sk/ > /ʃt, ʃt, ʃk/
-    word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ > /ʃt, ʃt, ʃk/')
+    # /ŋɡ/ > /ŋŋ/
+    word.sub('ŋɡ', 'ŋŋ', description='/ŋɡ/ > /ŋŋ/')
 
-    #/rr/ > /ʐʐ/
-    #Word-initial /r/ > /ʐ/
+    # Unstressed vowel reduction
     word.multisub(
-        patterns=['rr', '^r'],
-        repls=['ʐʐ', 'ʐ'],
-        description='Geminate and word-initial /r/ > /ʐ/'
-    )
-
-    #Final vowel reduction
-    word.multisub(
-        patterns=['[ei]$', '[ou]$'],
+        patterns=['(?<!ˈ)[ei]', '(?<!ˈ)[ou]'],
         repls=['ɪ', 'ʊ'],
-        description='Final vowel reduction: /e, i, o, u/ > /ɪ, ʊ/'
+        description='Unstressed vowel reduction: /e, i, o, u/ > /ɪ, ʊ/'
     )
 
     return word
@@ -571,14 +608,14 @@ Sicilian = Lect(
     name = "Sicilian",
     ancestor = ProtoItaloDalmatian,
     innovations = [SouthernItalian, SouthItalian2Sicilian], # TODO: could set Southern Italian as a region
-    regions = [Italy]
+    regions = [SouthernItaly]
 )
 
 Neapolitan = Lect(
     name = "Neapolitan",
     ancestor = ProtoItaloDalmatian,
     innovations = [SouthernItalian, SouthItalian2Neapolitan], # TODO: could set Southern Italian as a region
-    regions = [Italy]
+    regions = [SouthernItaly]
 )
 
 Italian = Lect(

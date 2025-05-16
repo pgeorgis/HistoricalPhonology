@@ -54,6 +54,13 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Adjectives lose only /-z/, others (= nouns) lose /-iz/
     if word.pos == 'ADJ':
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
+        # <þursuz> /θˈursuz/ 'dry' > /þurʀī/
+        word.add_irregularity(
+            etymons=['θˈursuz'],
+            patterns=['su$'],
+            repls=['ʀiː'],
+            description="<þursuz> /θˈursuz/ 'dry' > /þurʀī/"
+        )
     elif 'NOUN' in word.pos:
         if 'PL' not in word.pos:
             word.sub('(.+)(?<!ˈ)iz$', r'\1', 'Loss of /-iz/ suffix from singular nouns')
@@ -88,8 +95,8 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /ð/ > /d/
     word.sub('ð', 'd')
 
-    # /z/ > /r/
-    word.sub('z', 'r')
+    # /z~ʀ/ > /r/
+    word.sub('[zʀ]', 'r')
 
     # West Germanic gemination: consonants (but not /r/) after a short vowel and before /j/ are geminated
     word.sub(rf'(?<={[vowels]})([^{vowels}jrː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')

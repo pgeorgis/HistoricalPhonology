@@ -121,9 +121,9 @@ def toOldHighGerman(word, pos='', **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
-    # Verbal /-jɑn/ suffix (infinitive, plural conjugations) reduces to /-ɑn/
+    # Verbal /-jɑn/ suffix (infinitive, plural conjugations) reduces to /-en/
     if word.pos in 'VERB':
-        word.sub('jɑn$', 'ɑn', description='Verbal /-jɑn/ suffix reduces to /-ɑn/')
+        word.sub('jɑn$', 'en', description='Verbal /-jɑn/ suffix reduces to /-en/')
 
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')

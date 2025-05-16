@@ -204,7 +204,7 @@ def toLuxembourgish(word, pos='', **kwargs):
     # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
     # some only before dentals or word boundary
     word.multisub(
-        patterns=['yːj?', 'iː(?=[tdʦszn]|$)', 'iː', 'uː(?=[tdʦszn]|$)', 'uː', 'oː(?=[tdʦszn]|$)', 'ɛː', 'øː'],
+        patterns=['yːj?', 'iː(?=[tdʦszɕʑn]|$)', 'iː', 'uː(?=[tdʦszɕʑn]|$)', 'uː', 'oː(?=[tdʦszɕʑn]|$)', 'ɛː', 'øː'],
         repls=['ɔʏ̯', 'æːɪ̯', 'ɑɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯', 'ɜɪ̯'],
         description='Diphthongization of long vowels'
     )

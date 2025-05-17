@@ -81,6 +81,9 @@ def toYiddish(word, pos='', **kwargs):
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'], description='Regressive voicing assimilation')
 
+    # /ɛ/ > /a/ before /rC/ in closed syllables
+    word.sub_syl(rf'ɛ(?=[ʀr][{consonants}])', 'a', split_affricate=True, illegal_onset=['ts'], description='/ɛ/ > /a/ before /rC/ in closed syllables')
+
     # Final /ə/ is dropped
     word.sub('ə$', '', description='Final /ə/ is dropped')
     
@@ -91,7 +94,7 @@ def toYiddish(word, pos='', **kwargs):
     word.sub('β', 'b')
 
     # MHG /eː/ > /ei̯/
-    word.sub('eː', 'ei̯')
+    word.sub('eː|ej+', 'ei̯')
 
     # /au̯, ou̯/ > /ɔi̯/
     word.sub('[ao]u̯', 'ɔi̯', description='/au̯, ou̯/ > /ɔi̯/')
@@ -110,6 +113,13 @@ def toYiddish(word, pos='', **kwargs):
         repls=[r'\1\2', r'\1̩'],
         description='/ə/ dropped between an oral obstruent and a sonorant'
     )
+    
+    # /ə/ epenthesis between glide and /ʀ/
+    word.sub('̯ʀ', '̯əʀ', description='/ə/ epenthesis between glide and /ʀ/')
+    
+    # /ns/ > /ndz/
+    word.sub('n[sz]', 'ndz', description='/ns/ > /ndz/')
+    
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
 

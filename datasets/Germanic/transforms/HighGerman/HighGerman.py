@@ -130,6 +130,7 @@ def toOldHighGerman(word, pos='', **kwargs):
 
     # High German consonant shift: Phase 2 (by 8th century)
     # /p/ > /pf/ does not occur fully throughout Central German, fully only in Upper German
+    # Exception: /upp/ > /up͡f/~/uff/ in many varieties where otherwise unexpected
     if word.in_region(CentralGermany) and not word.in_region(UpperGermany):
         word.multisub(
             patterns=['ttʰ?', '^tʰ?', '(?<=[lrmnŋ])tʰ?'],
@@ -139,10 +140,10 @@ def toOldHighGerman(word, pos='', **kwargs):
         )
         if word.in_region(EastCentralGermany):
             # Yiddish and Wymysorys do not shift /pp/ but Upper Saxon does
-            shift_p_patterns = [r'(^|[lrmnŋ])pʰ?', '(?<!p)pʰ?$']
-            shift_p_repls = [r'\1p͡f', 'p͡f']
+            shift_p_patterns = [r'(^|[lrmnŋ])pʰ?', '(?<!p)pʰ?$', '^ˈupp$']
+            shift_p_repls = [r'\1p͡f', 'p͡f', 'ˈup͡f']
             if not word.in_region(EasternEurope):
-                shift_p_patterns.append('pp')
+                shift_p_patterns.append('pp(?!$)')
                 shift_p_repls.append('p͡f')
             word.multisub(
                 patterns=shift_p_patterns,
@@ -150,7 +151,6 @@ def toOldHighGerman(word, pos='', **kwargs):
                 description='High German consonant shift: /(p)p/ > /p͡f/'
             )
         elif word.in_region(SouthRhine):
-            # Exception: /upp/ > /up͡f/ > /uff/
             word.multisub(
                 patterns=[r'([lrmnŋ])pʰ?', '^ˈupp$'],
                 repls=[r'\1p͡f', 'ˈup͡f'],

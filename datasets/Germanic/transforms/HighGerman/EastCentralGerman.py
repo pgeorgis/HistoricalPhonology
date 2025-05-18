@@ -219,7 +219,7 @@ def toUpperSaxon(word, **kwargs):
     )
     
     # Postvocalic /ɡ̊/ > /ɣ/ > /x/
-    word.sub(fr'([{vowels}][ː̯]?[rl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
+    word.sub(fr'([{vowels}][ː̯]?[rʀl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
     # /x/ > /χ/
     word.sub('x', 'χ')
     # /oː/ > /uː/
@@ -301,9 +301,9 @@ def toUpperSaxon(word, **kwargs):
     # Syllabic /n̩/ dropped following /m, n/
     word.sub('(?<=[mn])(n̩|m̩)', '', description='Syllabic /n̩/ dropped following /m, n/')
 
-    # Final /ə/ is dropped on nouns, not adjectives
-    if 'NOUN' in word.pos and 'PL' not in word.pos:
-        word.sub('ə$', '', description='Final /ə/ is dropped from nouns', uncertain=True)
+    # # Final /ə/ is dropped on nouns, not adjectives
+    # if 'NOUN' in word.pos and 'PL' not in word.pos:
+    #     word.sub('ə$', '', description='Final /ə/ is dropped from nouns', uncertain=True)
 
     # /l/ becomes syllabic in coda after obstruents
     word.sub_syl(rf'([{obstruents}])l$', r'\1l̩', syl_type='CLOSED', description='/l/ becomes syllabic in coda after obstruents')

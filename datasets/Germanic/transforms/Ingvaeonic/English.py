@@ -47,12 +47,13 @@ def toOldEnglish(word, pos='', **kwargs):
     # /iu̯/ > /iy̯/
     word.sub('iu̯', 'iy̯')
 
-    # /ɔ/ suffix is lost
-    word.sub('ɔ$', '', description='/ɔ/ suffix is lost')
+    # /u/ suffix is lost
+    word.sub('u$', '', description='/u/ suffix is lost')
     # Resulting illicit final clusters resolved
     word.multisub(
-        patterns=[rf'([{obstruents}])([θðβvf])$', rf'([θðβfv])(?![n])([{consonants}])$'],
+        patterns=[rf'([{obstruents}])([θðβvf])$', rf'([θðβfvpbtdɡ])(?!n)([{consonants}])$'],
         repls=[r'\1\2e', r'\1e\2'],
+        exception=[rf'([{consonants}])e\1$', '(?<![ptkbdɡ])[ptkbdɡ]el$'],
         description='Resulting final clusters resolved'
     )
 
@@ -158,6 +159,8 @@ def toOldEnglish(word, pos='', **kwargs):
         repls=[r'e', r'ɑ'],
         description='Unstressed vowel reduction'
     )
+    # Unstressed /e/ in post-tonic unstressed syllable > /o/ if back vowel in previous syllable
+    word.sub(r'(ˈ[uo].*)(?<!ˈ)e(?=[rlɫ])', r'\1o', description='Unstressed /e/ in post-tonic closed syllable > /o/ if back vowel in previous syllable')
 
     # /l/ darkens in syllable coda
     word.multisub(
@@ -339,8 +342,8 @@ def toBritishEnglish(word, pos='', **kwargs):
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
         patterns=[r'əɹ', '[ʌɐ]ɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
-        repls=[r'ɹ', 'ɜː', r'\1ː', r''],
-        description='/ɹ/ lost post-vocalically and causes compensatory lengthening')
+        repls=[r'ə', 'ɜː', r'\1ː', r''],
+        description='/ɹ/ lost post-vocalically and causes compensatory lengthening of stressed vowels')
 
     return word
 

@@ -96,8 +96,6 @@ def toProtoNorse(word, pos='', **kwargs):
         )
     word.end_rule('Norse i-umlaut')
 
-    # Final short /ɔ/ becomes /u/
-    word.sub('ɔ$', 'u', description='Final short /ɔ/ becomes /u/')
     # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 

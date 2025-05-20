@@ -5,7 +5,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex, Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
-from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia
+from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia, NorthSea
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('Northwest Germanic', add_regions=regions)
@@ -22,6 +22,9 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
                 exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j', 'ol'],
                 description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
+    # Norse and Old English (North Sea?): unstressed final /ɔː/ raises to /uː/
+    if word.in_region(NorthSea, EastScandinavia, WestScandinavia):
+        word.sub('(?<!ˈ)ɔː$', 'uː', description='Unstressed final /ɔː/ raises to /uː/')
 
     # Long vowels are shortened in unstressed syllables
     word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')

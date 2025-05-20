@@ -73,19 +73,18 @@ def toEastCentralGerman(word, pos='', **kwargs):
 def toYiddish(word, pos='', **kwargs):
     word.set_stage('Yiddish')
 
-    # Loss of final obstruent devoicing
+    # /ɛ/ > /a/ before /rC/ in closed syllables
+    word.sub_syl(rf'ɛ(?=[ʀr][{consonants}])', 'a', split_affricate=True, illegal_onset=['ts'], description='/ɛ/ > /a/ before /rC/ in closed syllables')
+
+    # Final /ə/ is dropped, triggers loss of final obstruent devoicing as it was no longer clear which final obstruents were devoiced
     word.end_rule('final obstruent devoicing')
     word.end_rule('/z/ final devoicing')
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+    # Loss of final obstruent devoicing
     word.sub('[̥̊]', '', description='Loss of final obstruent devoicing')
 
     # Development of regressive voicing assimilation
     word.set_rule(func=regressiveVoicingAssimilation, exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'], description='Regressive voicing assimilation')
-
-    # /ɛ/ > /a/ before /rC/ in closed syllables
-    word.sub_syl(rf'ɛ(?=[ʀr][{consonants}])', 'a', split_affricate=True, illegal_onset=['ts'], description='/ɛ/ > /a/ before /rC/ in closed syllables')
-
-    # Final /ə/ is dropped
-    word.sub('ə$', '', description='Final /ə/ is dropped')
     
     # /oː/ > /au̯/
     word.sub('oː', 'au̯')

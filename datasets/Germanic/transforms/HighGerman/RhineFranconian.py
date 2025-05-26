@@ -14,9 +14,6 @@ def toRhineFranconian(word, pos='', **kwargs):
     # Final /ə/ lost except after nasals
     word.sub('(?<![mnŋ])ə$', '', description='Final /ə/ lost')
 
-    # /aʊ̯/ > /aː/
-    word.sub('a[uʊ]̯', 'aː')
-
     # /y, ø/ unrounded and merged with /i, e/
     word.multisub(
         patterns=['y', 'ø'],
@@ -24,10 +21,7 @@ def toRhineFranconian(word, pos='', **kwargs):
         description='/y, ø/ unrounded and merged with /i, e/'
     )
 
-    # /uː/ > /aʊ̯/
-    word.sub('uː', 'au̯')
-    # /iː/ > /ɛɪ̯/ > /aɪ̯/
-    word.sub('iː', 'ei̯')
+    # /ɛi̯, ei̯/ > /ai̯/
     word.sub('[ɛe](i̯|j)j?', 'ai̯', description='/ei̯/ > /ai̯/')
 
     # /iə̯, uə̯/ > /iː, uː/
@@ -43,8 +37,8 @@ def toRhineFranconian(word, pos='', **kwargs):
     # Loss of word-final /n/ after vowels
     # Stressed vowels retain nasalization
     word.multisub(
-        patterns=[rf'(ˈ[{vowels}])([ː̯̃]*)n(?![ʃs])$', rf'([{vowels}][ː̯̃]*)n(?![ʃs])$'],
-        repls=[r'\1̃\2', r'\1'],
+        patterns=[rf'(ˈ[{vowels}])([ː̯̃]*)n(?![ʃs])$', rf'(ˈ[{vowels}])([{vowels}]̯)n(?![ʃs])$', rf'([{vowels}][ː̯̃]*)n(?![ʃs])$'],
+        repls=[r'\1̃\2', r'\1̃\2', r'\1'],
         syl_type='CLOSED',
         use_context=True,
         description='Loss of coda /n/ with nasalization of stressed vowels'
@@ -93,6 +87,12 @@ def toRhineFranconian(word, pos='', **kwargs):
 
 def toPfaelzisch(word, pos='', **kwargs):
     word.set_stage('Palatine German (Pfälzisch)')
+    
+    # /ɑi̯/ > /eː/
+    # NB: from Proto-Germanic /ɑi̯/ which was shifted to /ei̯/ in some other High German varieties
+    word.sub('ɑi̯', 'ɛː')
+    word.sub('ɑ̃i̯', 'ɛ̃ː')
+    word.sub('ãi̯', 'ɑ̃i̯')
 
     # Original long /ɑː/ > /ɔː/
     word.sub('ɑː', 'ɔː', description='/ɑː/ > /ɔː/')
@@ -103,7 +103,7 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     # Stressed short vowels lengthen in open syllables
     word.sub(
-        rf'(ˈ[{vowels}]̃?)(?=$|[^{vowels}ː][̥̊ˈ]*([{vowels}]|.̩))',
+        rf'(ˈ[{vowels}]̃?)(?=$|[^{vowels}ː̃][̥̊ˈ]*([{vowels}]|.̩))',
         r'\1ː',
         exception=[r'(ː([ʦŋ]|.͡))'],
         description='Stressed short vowels lengthen in open syllables'
@@ -166,6 +166,12 @@ def toPfaelzisch(word, pos='', **kwargs):
             description='Diphthongs laxen'
         )
 
+        # /ɛː/ merged with /eː/ except before /r/
+        word.sub('ɛː(?![rɾɐɑ])', 'eː', description='/ɛː/ merged with /eː/ except before /r/')
+
+        # /æː/ > /ɛː/
+        word.sub('æː', 'ɛː')
+
         # /ɐ/ (from vocalized /r/) > /ɑ/
         word.sub('ɐ', 'ɑ', description='/ɐ/ (from vocalized /r/) > /ɑ/')
         
@@ -173,6 +179,9 @@ def toPfaelzisch(word, pos='', **kwargs):
         word.sub('r', 'ɾ')
 
         return word
+
+    # /æː/ > /ɛː/
+    word.sub('æː', 'ɛː')
 
     # /aː/ merged with /ɑː/
     word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
@@ -204,10 +213,16 @@ def toPfaelzisch(word, pos='', **kwargs):
         description="Binnendeutsche Konsonantenschwächung: /p, k/ > /b̥, ɡ̊/ intervocalically"
     )
 
+    # Intervocalic /d/ > /ɾ/
+    word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
+
     return word
 
 def toHessian(word, pos='', **kwargs):
     word.set_stage('Hessian')
+    
+    # /æː/ > /eː/
+    word.sub('æː', 'eː')
 
     # # Stressed short vowels lengthen in open syllables
     # word.sub(
@@ -228,11 +243,11 @@ def toHessian(word, pos='', **kwargs):
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
     # Postvocalic /ɡ/ > /ɣ/
-    word.sub_syl(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', syl_type='CLOSED', description='Postvocalic /ɡ/ > /ɣ/')
+    word.sub(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
+    # /ɣ/ > /ç/ after front vowels
+    word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊?', r'\1ç', exception=['au̯ç'], description='/ɣ/ > /ç/ after non-back vowels')
     # /ç/ > /ʃ/
     word.sub('ç', 'ʃ')
-    # /ɣ̊/ > /ʃ/ after non-back vowels
-    word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊', r'\1ʃ', exception=['au̯ʃ'], description='/ɣ̊/ > /ʃ/ after front vowels')
 
     # Binnendeutsche Konsonantenschwächung, part 2: obstruents become (voiceless) lenes between sonorants
     word.multisub(
@@ -252,7 +267,7 @@ def toHessian(word, pos='', **kwargs):
     
     
     # Short /ɑ/ > /a/ except before nasals
-    word.sub('ɑ(?![ːmnŋɐ])', 'a', description='Short /ɑ/ > /a/ except before nasals')
+    word.sub('ɑ(?![ːmnŋɐ]|i̯)', 'a', description='Short /ɑ/ > /a/ except before nasals')
     # /ɑ(ː)ɐ/ > /ɑ(ː)/
     word.sub(r'ɑ(ː?)ɐ', r'ɑ\1', description='/ɑ(ː)ɐ/ > /ɑ(ː)/')
     
@@ -264,6 +279,10 @@ def toHessian(word, pos='', **kwargs):
     # /ai̯/ > /aː/ before labials
     word.sub('ai̯(?=[mbp])', 'aː', description='/ai̯/ > /aː/ before labials')
     
+    # /ɑi̯/ > /aː/
+    word.sub('ɑi̯', 'aː')
+    word.sub('ãi̯', 'ɑ̃i̯')
+    
     # Stressed /ɛ/ > /æ/ before /r/
     word.sub('ˈɛ(?=ː?[rʀɐ])', 'ˈæ', description='Stressed /ɛ/ > /æ/ before /r/')
     
@@ -272,8 +291,8 @@ def toHessian(word, pos='', **kwargs):
     
     # All lenes become voiceless
     word.multisub(
-        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
+        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'ɣ(?![̥̊])', 'ʒ(?![̥̊])'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'ɣ̊', 'ʒ̊'],
         description='All lenes become voiceless'
     )
     

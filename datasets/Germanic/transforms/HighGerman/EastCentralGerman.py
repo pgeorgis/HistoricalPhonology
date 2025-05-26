@@ -27,12 +27,11 @@ def toEastCentralGerman(word, pos='', **kwargs):
     if word.in_region(EasternEurope):
         word.sub('ʋ', 'v')
 
-    # Diphthongization of certain long vowels /iː, uː, yː/ > /aɪ̯, aʊ̯, øy̯/
-    word.multisub(
-        patterns=['iː(?![ɡ])', 'uː', 'yː'],
-        repls=['ai̯', 'au̯', 'øy̯'],
-        description='Diphthongization of long high vowels /iː, yː, uː/ > /ai̯, øy̯, au̯/'
-    )
+    # /ei̯/ > /ai̯/
+    word.sub('ei̯', 'ai̯')
+
+    # Vowels lengthened in monosyllabic words ending in a lenis consonant
+    word.sub_nsyl(rf'([{vowels}])(?=[bdɡzl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /ø(ː)/ and /y(ː)/ unround to /e(:), i():)/
     unround_patterns =['øː', 'ø(?!ː|.̯)', 'y(?!̯)']
@@ -150,8 +149,12 @@ def toWymysorys(word, pos='', **kwargs):
     else:
         word.sub('ə$', 'a', description='Final plural /-ə/ suffix > /-a/')
 
-    # /ei̯/ > /a/
-    word.sub('ei̯', 'a')
+    # /ɛi̯C, ɛi̯/ > /aC, ai̯/
+    word.multisub(
+        patterns=[f'ɛi̯(?=[{consonants}])', 'ɛi̯'],
+        repls=['a', 'ai̯'],
+        description='/ɛi̯C, ɛi̯/ > /aC, ai̯/'
+    )
 
     # /k, ɡ, x/ > /c, ɟ, ç/ after front vowels
     word.multisub(
@@ -161,7 +164,7 @@ def toWymysorys(word, pos='', **kwargs):
     )
 
     # Short /i/ > /ei̯/ before /v, ʃ/
-    word.sub('i(?=[vʃ])', 'ei̯', description='Short /i/ > /ei̯/ before /v, ʃ/', uncertain=True)
+    #word.sub('i(?=[vʃ])', 'ei̯', description='Short /i/ > /ei̯/ before /v, ʃ/', uncertain=True)
     # Short /i/ > /ɘ̟/ elsewhere
     word.sub('i(?![ː̯])', 'ɘ̟', description='Short /i/ > /ɘ̟/')
     # /ɑ/ > /i̯ø/ adjacent to /r/
@@ -198,8 +201,15 @@ def toWymysorys(word, pos='', **kwargs):
     # /o/ > /ɔ/
     word.sub('o', 'ɔ', description='Remaining short /o/ merged with /ɔ/')
 
-    # /ɛ(r)/ > /ɑ/
-    word.sub('ɛr?', 'ɑ', description='/ɛ(r)/ > /ɑ/')
+    # /ɛ(r)/ > /ɑ(r)/
+    word.multisub(
+        patterns=['ɛr$', 'ɛr?'],
+        repls=['ɑr', 'ɑ'],
+        description='/ɛ(r)/ > /ɑ(r)/'
+    )
+
+    # /e/ merged with /ɛ/
+    word.sub('e(?!.̯)', 'ɛ', description='/e/ merged with /ɛ/')
     
     # /ən/ suffix simplifies to /a/
     word.sub('ən$', 'a', description='/ən/ suffix simplifies to /a/')
@@ -209,13 +219,6 @@ def toWymysorys(word, pos='', **kwargs):
 
 def toUpperSaxon(word, **kwargs):
     word.set_stage('Upper Saxon')
-
-    # /β/ merged with /b/ word-finally, elsewhere merged with /ʋ/
-    word.multisub(
-        patterns=['β$', 'β'],
-        repls=['b', 'ʋ'],
-        description='/β/ merged with /b/ word-finally, elsewhere merged with /ʋ/'
-    )
     
     # Postvocalic /ɡ̊/ > /ɣ/ > /x/
     word.sub(fr'([{vowels}][ː̯]?[rʀl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
@@ -255,8 +258,8 @@ def toUpperSaxon(word, **kwargs):
     word.sub('ɔː', 'oː')
     # /eː/ > /iː/ (in closed syllables only? e.g. <See>, <schneene> remains unchanged)
     word.sub_syl('eː', 'iː', syl_type='CLOSED', description='/eː/ > /iː/ in closed syllables')
-    # /ei̯/ > /eː/
-    word.sub('e(i̯|j+)', 'eː', description='/ei̯/ > /eː/')
+    # /ɛi̯~ei̯/ > /eː/
+    word.sub('[eɛ](i̯|j+)', 'eː', description='/ɛi̯~ei̯/ > /eː/')
     # /ou̯/ > /oː/
     word.sub('ou̯', 'oː')
     # /uː, u/ > /ʉː, ɵ/
@@ -279,13 +282,16 @@ def toUpperSaxon(word, **kwargs):
         repls=['oˤ', r'oˤ', r'\1ˤ'],
         description='Postvocalic /ʁ̞/ > /Vˤ/'
     )
-    # /ɛːˤ, iːˤ, ʌːˤ/ > /aːˤ, ʌːˤ, ɔːˤ/
+    # /ɛːˤ, iːˤ, ʌːˤ, ʉːˤ/ > /aːˤ, ʌːˤ, ɔːˤ, ʊːˤ/
     word.sub('ʌːˤ', 'ɔːˤ')
     word.sub('ɛːˤ', 'aːˤ')
     word.sub('iːˤ', 'ʌːˤ')
+    word.sub('ʉːˤ', 'ʊːˤ')
     # /oː/ > /ɵː/
     word.sub('oː(?!ˤ)', 'ɵː')
-    
+	# /æː/ > /eː/
+    word.sub('æː', 'eː')
+ 
     # /lʦ/ > /ls/
     word.sub('lʦ', 'ls')
     

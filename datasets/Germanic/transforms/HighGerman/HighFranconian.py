@@ -7,7 +7,8 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
-from datasets.Germanic.transforms.regions import UpperGermany, EastCentralGermany
+from datasets.Germanic.transforms.HighGerman.UpperGerman import toUpperGerman
+from datasets.Germanic.transforms.regions import UpperGermany, CentralGermany, EastCentralGermany
 
 
 def toHighFranconian(word, pos='', **kwargs):
@@ -15,6 +16,11 @@ def toHighFranconian(word, pos='', **kwargs):
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnlrʀ][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+
+    # /ɛː/ > /ɛː/
+    word.sub('ɛː(?![rʀ])', 'eː')
+    # /æː/ > /ɛː/
+    word.sub('æː', 'ɛː')
 
     # Loss of gemination
     word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
@@ -49,6 +55,9 @@ def toHighFranconian(word, pos='', **kwargs):
         exception=[r'[aɑɒoɔuʊ](ə̯)?[ː̯]*ç'],
         description='/x/ > /ç/ except adjacent to back vowels')
 
+    # /ʋ/ > /v/
+    word.sub('ʋ', 'v')
+
     return word
     
 
@@ -62,22 +71,12 @@ def toEastFranconian(word, pos='', **kwargs):
         description='Loss of final schwa after vowels, fricatives and coronal obstruents'
     )
 
-    # /ʋ/ > /v/ [unsure of exact articulation of <w> in East Franconian]
-    word.sub('ʋ', 'v', uncertain=True)
-
-    # /aʊ̯, ei̯/ > /aː/
-    word.sub("aʊ̯|ei̯", "aː", description="/aʊ̯, ei̯/ > /aː/")
-
-    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
-    word.multisub(
-        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
-        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
-        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
-    )
+    # /ɛi̯/ > /aː/
+    word.sub("ɛi̯", "aː", description="/ɛi̯/ > /aː/")
 
     # Middle High German /eː, oː/ > /iː, uː/
     word.multisub(
-        patterns=["eː", "oː"],
+        patterns=["eː(?!r)", "oː(?!r)"],
         repls=["iː", "uː"],
         description="/eː, oː/ raise to /iː, uː/"
     )
@@ -101,6 +100,9 @@ def toEastFranconian(word, pos='', **kwargs):
         repls=['ɛ', r'e\1', 'aɪ̯', 'ɪ', r'i\1'],
         description='Entrundung/entlabialisierung: front rounded vowels are unrounded'
     )
+
+    # /ei̯/ > /ai̯/
+    word.sub("ei̯", "aɪ̯", description="/ei̯/ > /aɪ̯/")
     
     # Binnendeutsche Konsonantenschwächung: all obstruents become (voiceless) lenes
     word.multisub(
@@ -173,12 +175,6 @@ def toStandardGerman(word, pos='', **kwargs):
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
-    # Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/
-    word.multisub(
-        patterns=['iː(?![ɡ])', 'yːj?', 'uː'],
-        repls=['aɪ̯', 'ɔʏ̯', 'aʊ̯'],
-        description='Diphthongization of long high vowels /iː, yː, uː/ > /aɪ̯, ɔʏ̯, aʊ̯/'
-    )
     word.multisub(
         patterns=['[eɛ](i̯|j)', 'øy̯'],
         repls=['aɪ̯', 'ɔʏ̯'],
@@ -193,9 +189,6 @@ def toStandardGerman(word, pos='', **kwargs):
 
     # /ŋɡ/ simplified to /ŋ/
     word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')
-
-    # /ʋ/ > /v/
-    word.sub('ʋ', 'v')
 
     # Central and northern dialects: final /ɡ̊/ merged with /ç/
     word.sub('(?<=[iɪyʏeɛøœ])ɡ̊$', 'ç', description='Non-southern German: final /ɡ̊/ merged with /ç/')
@@ -227,8 +220,8 @@ def toStandardGerman(word, pos='', **kwargs):
 EastFranconian = Lect(
     name = "East Franconian",
     ancestor = EarlyNewHighGerman,
-    innovations = [toNewHighGerman, toHighFranconian, toEastFranconian],
-    regions = [UpperGermany]
+    innovations = [toUpperGerman, toNewHighGerman, toHighFranconian, toEastFranconian],
+    regions = [CentralGermany, UpperGermany]
 )
 
 StandardGerman = Lect(

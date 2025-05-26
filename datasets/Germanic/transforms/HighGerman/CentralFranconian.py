@@ -15,6 +15,9 @@ def toCentralFranconian(word, pos='', **kwargs):
     # Loss of gemination
     word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')    
 
+    # /ei̯/ > /eː/
+    word.sub('[eɛ]i̯', 'eː')
+
     # /øy̯/ > /øː/
     word.sub('øy̯', 'øː')
 
@@ -97,18 +100,17 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub('a[uʊ]̯', 'ɔʊ̯', description='/au̯/ > /ɔʊ̯/')
 
     # Word-final /iː, uː/ > /eɪ̯, aʊ̯/
-    word.multisub(
-        patterns=['iː$', 'uː$'],
-        repls=['eɪ̯', 'ɔʊ̯'],
-        description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
-    )
-    # /ej/ > /eɪ̯/
-    word.sub('ej', 'eɪ̯')
+    if "PRON" not in word.pos:
+        word.multisub(
+            patterns=['iː$', 'uː$'],
+            repls=['eɪ̯', 'ɔʊ̯'],
+            description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
+        )
 
-    # Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/
-    word.multisub(patterns=['ɛː', 'oː(?![mn])', 'øː(?!m)'],
+    # Mid vowels /ɛː~æː, oː, øː/ raised to /iː, uː, yː/
+    word.multisub(patterns=['[ɛæ]ː', 'oː(?![mn])', 'øː(?!m)'],
                   repls=['iː', 'uː', 'yː'],
-                  description='Mid vowels /ɛː, oː, øː/ raised to /iː, uː, yː/')
+                  description='Mid vowels /ɛː~æː, oː, øː/ raised to /iː, uː, yː/')
 
     # /aː/ > /oː/
     word.sub('aː', 'oː')
@@ -201,26 +203,42 @@ def toLuxembourgish(word, pos='', **kwargs):
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
-    # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
-    # some only before dentals or word boundary
+    # Front round vowels are unrounded, (seemingly) first in closed syllables
     word.multisub(
-        patterns=['yːj?', 'iː(?=[tdʦszɕʑn]|$)', 'iː', 'uː(?=[tdʦszɕʑn]|$)', 'uː', 'oː(?=[tdʦszɕʑn]|$)', 'ɛː', 'øː'],
-        repls=['ɔʏ̯', 'æːɪ̯', 'ɑɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯', 'ɜɪ̯'],
-        description='Diphthongization of long vowels'
-    )
-    # Front round vowels are unrounded
-    word.multisub(
-        patterns=['ø', 'œ', 'y', 'ɔʏ̯'],
-        repls=['ɛ', 'e', 'i', 'ɑɪ̯'],
+        patterns=['ø', 'œ', 'y'],
+        repls=['ɛ', 'e', 'i'],
+        syl_type='CLOSED',
         description='Front round vowels are unrounded'
     )
 
-    # /aʊ̯, aɪ̯, yə̯/ > /æːʊ̯, æːɪ̯, əɪ̯/
-    word.sub(r'a(?=[ʊɪ]̯)', r'æː', description='/aʊ̯, aɪ̯/ > /æːʊ̯, æːɪ̯/')
     # /iə̯/ > /ɜɪ̯/
     word.sub('iə̯j?', 'ɜɪ̯', description='/iə̯/ > /ɜɪ̯/')
-    # /uə̯/ > /u/
+
+    # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
+    # some only before dentals or word boundary
+    if "PRON" not in word.pos:
+        word.multisub(
+            patterns=['yːj?', 'iː(?=[tdʦszɕʑn]|$)', 'iː', 'uː(?=[tdʦszɕʑn]|$)', 'uː', 'oː(?=[tdʦszɕʑn]|$)', 'ɛː|æː(?!.̯)', 'øː'],
+            repls=['øʏ̯', 'eːɪ̯', 'ɛɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯', 'ɜɪ̯'],
+            description='Diphthongization of long vowels'
+        )
+    # (Remaining) front round vowels are unrounded
+    word.multisub(
+        patterns=['øʏ̯', 'ø', 'œ', 'y'],
+        repls=['ɛɪ̯', 'ɛ', 'e', 'i'],
+        description='Front round vowels are unrounded'
+    )
+    
+    # Diphthongs lower
+    word.multisub(
+        patterns=['aʊ̯', 'eːɪ̯', 'ɛɪ̯'],
+        repls=['æːʊ̯', 'æːɪ̯', 'ɑɪ̯'],
+        description='Diphthongs lower'
+    )
+    
+    # /uə̯, iə̯/ > /u, i/
     word.sub('uə̯', 'u')
+    word.sub('iə̯', 'i')
     
     # # /u, a/ > /uə̯/ before /x/
     # word.sub('[uaɑ][χx]', 'uə̯ɕ', description='/u, ɑ/ > /uə̯/ before /x/')
@@ -252,7 +270,7 @@ def toLuxembourgish(word, pos='', **kwargs):
     word.sub('ɑː', 'aː')
 
     # Short /ɛ/ > /iə̯/
-    word.sub('ɛ(?!ː)', 'iə̯', description='Short /ɛ/ > /iə̯/')
+    word.sub('ɛ(?!ː|.̯)', 'iə̯', description='Short /ɛ/ > /iə̯/')
     # /ɛND, eND/ > /əND/
     word.sub('([ɛe])n(?=[tdʦsʃz])', 'ɑn', description='/ɛND, eND/ > /ɑND/')
     # /ɛD, eD, ɑɪ̯D/ > /əD/

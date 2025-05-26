@@ -16,6 +16,9 @@ def toDanish(word, pos='', **kwargs):
     old_danish = "Old Danish"
     word.set_stage(old_danish) # ~ c. 1000
 
+    # Intervocalic /lj/ > /ll/
+    word.sub(rf'([{vowels}][ː̯]*)lj(?=ˈ?[{vowels}])', r'\1ll', description='Intervocalic /lj/ > /ll/')
+
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
 

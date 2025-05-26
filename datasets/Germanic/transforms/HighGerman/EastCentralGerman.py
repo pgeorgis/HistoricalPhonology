@@ -155,6 +155,10 @@ def toWymysorys(word, pos='', **kwargs):
         repls=['a', 'ai̯'],
         description='/ɛi̯C, ɛi̯/ > /aC, ai̯/'
     )
+            
+    # /ɛ, e/ > /i/ before /ɫ/
+    word.sub('[eɛ]ɫ', 'iɫ', description='/ɛ, e/ > /i/ before /ɫ/')
+
 
     # /k, ɡ, x/ > /c, ɟ, ç/ after front vowels
     word.multisub(

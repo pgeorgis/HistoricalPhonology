@@ -53,15 +53,15 @@ def toFaroese(word, pos='', **kwargs):
     elif word.pos == 'ADJ':
         word.sub('(?<!ur̥)$', 'ur', description='Paradigm leveling: <-ur> suffix added to all adjectives')
 
-    # /ɑː/ > /ɔ̯aː/ (originally long /ɑː/ in Old Norse)
-    word.sub('ɑː', 'ɔ̯aː')
+    # Stressed /ɑː/ > /ɔ̯aː/ (originally long /ɑː/ in Old Norse)
+    word.sub('ˈɑː', 'ˈɔ̯aː', description='Stressed /ɑː/ > /ɔ̯aː/')
 
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
-                 illegal_onset=['t͡l', 't͡l̥'],
+                 illegal_onset=['t͡l', 't͡l̥', 'lj'],
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
@@ -97,6 +97,9 @@ def toFaroese(word, pos='', **kwargs):
     )
     # /θ/ merged with /t/
     word.sub('θ', 't', description='/θ/ merged with /t/')
+
+    # Unstressed vowels shortened
+    word.sub(rf'(?<![ˈ̯])([{vowels}])ː', r'\1', description='Unstressed vowels shortened')
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
@@ -176,7 +179,7 @@ def toIcelandic(word, pos='', **kwargs):
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
-                 illegal_onset=['t͡l', 't͡l̥'],
+                 illegal_onset=['t͡l', 't͡l̥', 'lj'],
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
@@ -267,7 +270,7 @@ def toOldNorwegian(word, pos='', **kwargs):
     # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')
 
     # /lj/ > /ʎ/ > /j/
-    word.sub(f'(^|[{vowels}][ː̯]?)lj', r'\1ʎ', description='/lj/ > /ʎ/')
+    word.sub('^lj', 'ʎ', description='/lj/ > /ʎ/')
     word.sub('ʎ', 'j')
 
     # TODO In Norwegian a kind of vocalic harmony developed, in which a syllable after a stressed syllable with a high vowel ([i], [u]) exhibited only a high vowel (systir 'sister', cf. Icelandic systir), while a syllable after a stressed syllable with a mid vowel ([e], [o]) showed only a mid vowel (broþer "brother", cf. Icelandic bróðir). Such innovation was only accepted in eastern Norwegian and in Swedish (Mod. Norwegian, Swedish bro[de]r), while in Icelandic there is no trace of it.
@@ -316,7 +319,7 @@ def toModernNorwegian(word, pos='', **kwargs):
         word.sub(r'([ieɛøœ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following front vowels')
 
     # Stressed vowels lengthen in open syllables
-    word.sub_syl(fr'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', description='Vowels lengthen in open syllables')
+    word.sub_syl(fr'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', illegal_onset=['lj'], description='Vowels lengthen in open syllables')
     # Stressed vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 

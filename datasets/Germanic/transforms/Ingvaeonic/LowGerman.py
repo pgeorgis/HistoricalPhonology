@@ -99,8 +99,9 @@ def toLowGerman(word, pos='', **kwargs):
     # Sonorant consonant then becomes syllabic
     sonorant_consonants = nasals.union(liquids)
     word.set_rule(
-        patterns=[fr'(?<=[{obstruents}mnŋ])([{sonorant_consonants}])$'],
-        repls=[r'\1̩'],
+        patterns=[fr'([{obstruents}mnŋl]+)([{sonorant_consonants}])$'],
+        repls=[r'\1\2̩'],
+        exception=['ll̩$'],
         description='Final sonorant after an obstruent becomes syllabic'
         )
 

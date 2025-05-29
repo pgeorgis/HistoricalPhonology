@@ -230,6 +230,9 @@ def toUpperSaxon(word, **kwargs):
     word.sub('x', 'χ')
     # /oː/ > /uː/
     word.sub('oː', 'uː')
+    # /o/ > /u/ before /l/
+    word.sub('o(?=l)', 'u', description='/o/ > /u/ before /l/')
+    
     # Syllable-initial /k/ before stressed vowels acquires aspiration
     word.sub_syl('^k(?=[lrn]?ˈ)', 'kʰ', syl_type='ALL', description='Syllable-initial /k/ before stressed vowels acquires aspiration')
 
@@ -257,6 +260,8 @@ def toUpperSaxon(word, **kwargs):
 
     # Stressed vowels lengthen before /r/ in coda
     word.sub_syl(rf'(ˈ[{vowels}])(?=[rʀ])', r'\1ː', syl_type='CLOSED', description='Vowels lengthen before /r/ in coda')
+    # Stressed (non-high) vowels lengthen before /lD/ in coda
+    word.sub_syl(rf'(ˈ[{vowels}])(?=l[dt])', r'\1ː', syl_type='CLOSED', exception=['[iuɪʊ]ːl[dt]'], description='Vowels lengthen before /lD/ in coda')
 
     # /ɔː/ > /oː/
     word.sub('ɔː', 'oː')
@@ -286,13 +291,15 @@ def toUpperSaxon(word, **kwargs):
         repls=['oˤ', r'oˤ', r'\1ˤ'],
         description='Postvocalic /ʁ̞/ > /Vˤ/'
     )
-    # /ɛːˤ, iːˤ, ʌːˤ, ʉːˤ/ > /aːˤ, ʌːˤ, ɔːˤ, ʊːˤ/
+    # /ɛːˤ~eːˤ, iːˤ, ʌːˤ, ʉːˤ/ > /aːˤ, ʌːˤ, ɔːˤ, ʊːˤ/
     word.sub('ʌːˤ', 'ɔːˤ')
-    word.sub('ɛːˤ', 'aːˤ')
+    word.sub('[ɛe]ːˤ', 'aːˤ')
     word.sub('iːˤ', 'ʌːˤ')
     word.sub('ʉːˤ', 'ʊːˤ')
     # /oː/ > /ɵː/
     word.sub('oː(?!ˤ)', 'ɵː')
+    # /o/ > /ɞ/
+    word.sub('o(?![ːˤ])', 'ɞ')
 	# /æː/ > /eː/
     word.sub('æː', 'eː')
  
@@ -301,7 +308,7 @@ def toUpperSaxon(word, **kwargs):
     
     # /ən/ reduces to /n̩/
     word.multisub(
-        patterns=['ŋɡ̊ən', rf'([{vowels}]ː?)ən', 'ən'],
+        patterns=['ŋɡ̊ən', rf'([{vowels}]ː?ˤ?)ən', 'ən'],
         repls=['ŋɡ̊ə', r'\1n', 'n̩'],
         description='/ən/ reduces to /n̩~n~ə/'
     )

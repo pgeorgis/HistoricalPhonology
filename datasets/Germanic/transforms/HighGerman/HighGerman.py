@@ -342,6 +342,13 @@ def toMiddleHighGerman(word, pos='', **kwargs):
             repls=['ld'],
             description='Sporadic revoicing of /lt/ > /ld/'
         )
+    
+    # Cluster reduction
+    word.multisub(
+        patterns=['nl'],
+        repls=['l'],
+        description='Cluster reduction'
+    )
 
     return word
 

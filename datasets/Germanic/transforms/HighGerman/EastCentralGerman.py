@@ -276,6 +276,8 @@ def toUpperSaxon(word, **kwargs):
     word.sub('u', 'ɵ', description='Short /u/ > /ɵ/')
     # Short /i/ > /ɪ/
     word.sub('i(?!ː)', 'ɪ', description='Short /i/ > /ɪ/')
+    # Short /ɛ/ > /ɑ/
+    word.sub('ɛ(?!ː)', 'ɑ', description='Short /ɛ/ > /ɑ/')
     # Short /e/ > /ɛ/
     word.sub('e(?!ː)', 'ɛ', description='Short /e/ > /ɛ/')
     # /ɑ/ > /ʌ/

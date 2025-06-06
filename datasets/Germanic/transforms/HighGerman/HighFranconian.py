@@ -64,6 +64,9 @@ def toHighFranconian(word, pos='', **kwargs):
 def toEastFranconian(word, pos='', **kwargs):
     word.set_stage("East Franconian")
 
+    # Stressed /ɑ/ > /ɒ/
+    word.sub('ˈɑ(?!.̯)', 'ˈɒ', description='Stressed /ɑ/ > /ɒ/')
+
     # Loss of final schwa after vowels, fricatives, and all coronal obstruents except /n/
     word.set_rule(
         patterns=[fr'([tdszʃfvxɣ{vowels}][̥̊ː]*)ə$'],
@@ -87,9 +90,6 @@ def toEastFranconian(word, pos='', **kwargs):
         repls=['uː', 'iː', 'yː'],
         description='Monophthongization: /uə̯, iə̯, yə̯/ > /uː, iː, yː/'
     )
-
-    # /ɒː/ > /oː/
-    word.sub('ɒː', 'oː')
     
     # /ʊr/ > /ɔr/
     word.sub('[ʊu]r', 'ɔr', description='/ʊr/ > /ɔr/')

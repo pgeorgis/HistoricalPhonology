@@ -14,14 +14,6 @@ def toUpperGerman(word, **kwargs):
     word.set_stage('Upper German')
 
     word.sub('w', 'ʋ')
-
-    # /ɑː, ɑ/ > /ɔː, ɒ/
-    if word.in_region(Bavaria, Swabia):
-        word.sub('ɑː', 'ɔː')
-    if not word.in_region(Swabia):
-        word.sub('[ɔɑ]ː', 'oː')
-        word.sub('ˈɑ(?!.̯)', 'ˈɒ')
-
     # Loss of voicing distinction on stops and fricatives
     word.multisub(
         patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v'],
@@ -34,9 +26,12 @@ def toUpperGerman(word, **kwargs):
 
 def toBavarian(word, pos='', **kwargs):
     word.set_stage('Bavarian')
+    
+    # Stressed /ɑ(ː)/ > /ɔ(ː)/
+    word.sub('ˈɑ(?!.̯)', 'ˈɔ', description='Stressed /ɑ(ː)/ > /ɔ(ː)/')
 
     # Low vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([ɑɒaæ])(?=[bdɡzln][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word.sub_nsyl(rf'([ɑɒaæɔ])(?=[bdɡzln][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')
@@ -77,7 +72,7 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('ei̯', 'ai̯')
 
     # /ŋɡ/ simplifies to /ŋ/
-    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+    word.sub('ŋɡ̊?(?!̊?$)', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
     # Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
     # Exception is word-initial /k/ when a vowel follows
@@ -130,6 +125,13 @@ def toBavarian(word, pos='', **kwargs):
 
 def toAlemannic(word, pos='', **kwargs):
     word.set_stage('Alemannic')
+
+    # /ɑː, ɑ/ > /ɔː~oː, ɒ/
+    if word.in_region(Swabia):
+        word.sub('ɑː', 'ɔː')
+    else:
+        word.sub('[ɔɑ]ː', 'oː')
+        word.sub('ˈɑ(?!.̯)', 'ˈɒ', description='Short stressed /ɑ/ > /ɒ/')
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')

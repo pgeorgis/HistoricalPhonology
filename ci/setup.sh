@@ -8,3 +8,4 @@ python -m ensurepip --upgrade
 pip install --upgrade pip
 pip install --upgrade setuptools
 pip install -r requirements.txt
+git submodule update --init --recursive

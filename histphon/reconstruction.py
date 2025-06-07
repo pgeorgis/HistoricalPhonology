@@ -78,9 +78,10 @@ class Lect:
             for transform in stage.innovations:
                 if isinstance(transform, tuple):
                     transform, kwargs = transform
-                    kwargs['regions'] = self.regions
+                    kwargs['regions'] = kwargs.get('regions', set())
+                    kwargs['regions'].update(self.regions)
                 else:
-                    kwargs = {'regions':self.regions}
+                    kwargs = {'regions': stage.regions.union(self.regions)}
                 components.append((stage.name, transform, kwargs))
 
         # Chain component functions into a single "recipe" of sound changes for the lect
@@ -559,7 +560,8 @@ class Reflex:
             self.regions = self.regions - set(remove_regions)
 
     def in_region(self, *regions):
-        return any(region in set(regions) for region in self.regions)
+        regions_check = set(region.name if isinstance(region, Region) else region for region in regions)
+        return any(region in self.regions for region in regions_check)
 
 
 def check_exceptions(original_form, new_form, exception):

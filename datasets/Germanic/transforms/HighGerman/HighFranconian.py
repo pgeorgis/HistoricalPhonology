@@ -117,7 +117,7 @@ def toEastFranconian(word, pos='', **kwargs):
     )
     
     # Intervocalic /b̥/ > /β/
-    word.sub(rf'([{vowels}][ː̯̃]*)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
+    word.sub(rf'([{vowels}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
     # Postvocalic /ɡ̊/ > /ɣ/
     word.sub(fr'([{vowels}]ː?[rl]?)ɡ(̊)?(?!ɡ)', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
     # Final /ç/ is dropped after /i/

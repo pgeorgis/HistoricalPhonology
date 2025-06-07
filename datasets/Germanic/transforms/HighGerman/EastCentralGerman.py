@@ -17,8 +17,8 @@ def toEastCentralGerman(word, pos='', **kwargs):
     if not word.in_region(EastPrussia):
         # /β, b, v/ merged to /b/ word-finally, elsewhere /ʋ/
         word.multisub(
-            patterns=['β$', 'β', rf'(?<=[{vowels}ː̯̃])b(?=[{vowels}ː̯̃ˈ])'],
-            repls=['b', 'ʋ', 'ʋ'],
+            patterns=['β$', 'β', rf'([{vowels}ː̯̃][lr]?)b(?=[{vowels}ː̯̃ˈ])'],
+            repls=['b', 'ʋ', r'\1ʋ'],
             description='/β, b, ʋ/ merged to /b/ word-finally, elsewhere /ʋ/'
         )
         word.add_illegal_sequence('ʋm', 'b̥m', description='/ʋ/ > /b̥/ before /m/')
@@ -251,7 +251,7 @@ def toUpperSaxon(word, **kwargs):
         rf'(ˈ[{vowels}])$', r'\1ː',
         syl_type='OPEN',
         split_affricate=True,
-        illegal_onset=['ts'], # treat affricate /ʦ/ as belonging to two separate syllables /t.s/
+        illegal_onset=['ts', 'lʋ'], # treat affricate /ʦ/ as belonging to two separate syllables /t.s/
         description='Stressed vowels lengthen in open syllables'
     )
 

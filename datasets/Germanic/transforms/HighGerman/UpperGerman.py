@@ -85,7 +85,7 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('^kʰ?', 'kʰ', description='Initial /k/ is aspirated')
 
     # Intervocalic /b̥/ > /β/
-    word.sub(rf'([{vowels}][ː̯̃]*)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
+    word.sub(rf'([{vowels}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
 
     # Unstressed vowels dropped between an oral obstruent and a nasal
     oral_obstruents = ''.join(set(obstruents) - set(nasals))

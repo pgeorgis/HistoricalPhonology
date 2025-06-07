@@ -70,7 +70,7 @@ def toRhineFranconian(word, pos='', **kwargs):
     )
     
     # Intervocalic /b/ > /ʋ/
-    word.sub(rf'(?<=[{vowels}ː̯̃])b(?=[{vowels}ː̯̃ˈ])', 'ʋ', description='Intervocalic /b/ > /ʋ/')
+    word.sub(rf'([{vowels}ː̯̃][lr]?)b(?=[{vowels}ː̯̃ˈ])', r'\1ʋ', description='Intervocalic /b/ > /ʋ/')
 
     # /x/ > /ç/ except adjacent to back vowels or before consonants
     word.set_rule(
@@ -126,6 +126,9 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     # /z/ > /s/
     word.sub('z̥?', 's', description='/z/ > /s/')
+    
+    # /lʋ/ > /ll/
+    word.sub('lʋ', 'll')
     
     # Loss of gemination
     word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')

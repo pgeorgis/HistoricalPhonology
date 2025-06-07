@@ -161,9 +161,10 @@ def toWymysorys(word, pos='', **kwargs):
 
 
     # /k, ɡ, x/ > /c, ɟ, ç/ after front vowels
-    word.multisub(
-        patterns=[r'(i[ː̯]?ŋ)k', r'(i[ː̯]?ŋ)ɡ', r'(i[ː̯]?)x'],
+    word.set_rule(
+        patterns=[r'([yʏɪi][ː̯]?ŋ)k', r'([yʏɪi][ː̯]?ŋ)ɡ', r'([yʏɪi][ː̯]?)x'],
         repls=[r'\1c', r'\1ɟ', r'\1ç'],
+        exception=['ɟ̊?$'],
         description='/k, ɡ, c/ > /c, ɟ, ç/ after front vowels'
     )
 
@@ -202,14 +203,12 @@ def toWymysorys(word, pos='', **kwargs):
     # /o, ɔ/ > /ø, œ/ in closed syllables (not adjacent to coronals?)
     word.sub(r'(?<![tdʦszˈ])(ˈ)?ɔ(?![tdʦsz])', r'\1œ', description='/ɔ/ > /œ/ except adjacent to coronal obstruents')
     word.sub(r'(?<![tdʦsznˈ])(ˈ)?o(?![tdʦszn])', r'\1ø', exception=['øx'], description='/o/ > /ø/ except adjacent to coronal obstruents')
-    # /o/ > /ɔ/
-    word.sub('o', 'ɔ', description='Remaining short /o/ merged with /ɔ/')
 
-    # /ɛ(r)/ > /ɑ(r)/
+    # /ɛ(r)/ > /ɑ~a/
     word.multisub(
-        patterns=['ɛr$', 'ɛr?'],
-        repls=['ɑr', 'ɑ'],
-        description='/ɛ(r)/ > /ɑ(r)/'
+        patterns=['ɛr$', 'ɛr?(?=[xkɡ])', 'ɛr?'],
+        repls=['ɑr', 'a', 'ɑ'],
+        description='/ɛ(r)/ > /ɑ~a/'
     )
 
     # /e/ merged with /ɛ/
@@ -217,7 +216,10 @@ def toWymysorys(word, pos='', **kwargs):
     
     # /ən/ suffix simplifies to /a/
     word.sub('ən$', 'a', description='/ən/ suffix simplifies to /a/')
-    
+
+    # /ə/ epenthesis between glide and /r/
+    word.sub('̯r', '̯ər', description='/ə/ epenthesis between glide and /ʀ/')
+
     return word
 
 

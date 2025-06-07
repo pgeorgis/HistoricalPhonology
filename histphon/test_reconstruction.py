@@ -121,7 +121,7 @@ class ReconstructionFile:
     @staticmethod
     def preprocess_reflex(reflex):
         # Default preprocessing: remove "-" for morphological segmentation
-        reflex = re.sub(r'\-', '', reflex)
+        reflex = re.sub(r'[\-\(\)]', '', reflex)
         return reflex
 
 

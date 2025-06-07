@@ -119,6 +119,10 @@ def toOldHighGerman(word, pos='', **kwargs):
 
     # High German umlaut: /ɑ, o, u, ɑu̯/ > [e, ø, y, øy̯] when /i~j/ follow in the next syllable
     # /eu̯/ merges with /iu̯/ under i-umlaut and u-umlaut
+    highGermanUmlautExceptions = []
+    if word.in_region(UpperGermany) and not word.in_region(CentralGermany):
+        # Upper German (Bavarian + Alemannic): u > ü blocked if followed by velar
+        highGermanUmlautExceptions.append('y[ɣk]')
     word.set_rule(
         patterns=[rf'ɑ(?=ː?[{consonants}̻]*(i(?!̯)|j))',
                   rf'[ɔo](?=ː?[{consonants}̻]*(i(?!̯)|j))',
@@ -129,6 +133,7 @@ def toOldHighGerman(word, pos='', **kwargs):
                   ],
         repls=['æ', 'ø', 'y', 'iu̯', 'yə̯', 'øy̯'],
         id='High German umlaut',
+        exception=highGermanUmlautExceptions,
         description='High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /æ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable'
     )
 

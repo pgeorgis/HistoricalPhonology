@@ -158,7 +158,7 @@ def toAlemannic(word, pos='', **kwargs):
 
     return word
 
-def toSwabian(word, pos='', **kwargs):
+def toSwabian(word, **kwargs):
     word.set_stage('Swabian')
     # /æː/ > /ɛː/
     word.sub('æː', 'ɛː')
@@ -192,6 +192,9 @@ def toSwabian(word, pos='', **kwargs):
     # Initial /k/ acquires aspiration
     word.sub('^k(?!ʰ)', 'kʰ', description='Initial /k/ acquires aspiration')
 
+    # /ŋɡ/ simplifies to /ŋ/
+    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+
     # Voicing distinction lost on stops; all become voiced/lenis
     # except initial /k/, which is aspirated
     word.end_rule(id='regressive voicing assimilation')
@@ -201,11 +204,34 @@ def toSwabian(word, pos='', **kwargs):
         description='Voicing distinction lost on stops'
     )
 
+    # /ən/ > /a/
+    word.sub('ən', 'a', description='/ən/ > /a/')
+    # /əl/ > /l̩/
+    word.sub('əl$', 'l̩', description='/əl/ > /l̩/')
+    
+    # /u/ > /o/ before nasals
+    word.sub('u(?=[mnŋ])', 'o', description='/u/ > /o/ before nasals')
+    # /i/ > /e/ before nasals
+    word.sub('i(?=[mnŋ])', 'e', description='/i/ > /e/ before nasals')
+
+    # Stressed short vowels lengthen in open syllables (New High German)
+    word.sub_syl(
+        rf'(ˈ[{vowels}])(?=$)',
+        r'\1ː',
+        exception=[r'(ː([ʦŋ]|.̥?͡))'],
+        syl_type='OPEN',
+        description='Stressed short vowels lengthen in open syllables'
+    )
+
+    # /n/ lost in syllable coda with compensatory lengthening
+    word.sub(rf'([{vowels}])ː?n$', r'\1ː', description='/n/ lost in syllable coda with compensatory lengthening')
+    word.sub_syl(rf'([{vowels}])ː?n(?=s)', r'\1ː', use_context=True, description='/n/ lost in syllable coda with compensatory lengthening')
+
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
-    # /-ən/ suffix > /-a/
-    word.sub('ən$', 'a', description='/-ən/ suffix > /-a/')
+    # /n/ > /m/ before labials
+    word.sub('n(?=[fvpb])', 'm', description='/n/ > /m/ before labials')
 
     # /x/ > /ç/ except adjacent to back vowels
     word.set_rule(

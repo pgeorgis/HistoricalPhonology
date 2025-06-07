@@ -14,6 +14,11 @@ def toUpperGerman(word, **kwargs):
     word.set_stage('Upper German')
 
     word.sub('w', 'ʋ')
+
+    if not word.in_region(Switzerland):
+        # /xs/ > /ks/
+        word.sub('xs', 'ks')
+    
     # Loss of voicing distinction on stops and fricatives
     word.multisub(
         patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v'],
@@ -29,6 +34,8 @@ def toBavarian(word, pos='', **kwargs):
     
     # Stressed /ɑ(ː)/ > /ɔ(ː)/
     word.sub('ˈɑ(?!.̯)', 'ˈɔ', description='Stressed /ɑ(ː)/ > /ɔ(ː)/')
+    # Unstressed /ɑ/ > /a/
+    word.sub('(?<!ˈ)ɑ', 'a', description='Unstressed /ɑ/ > /a/')
 
     # Low vowels lengthened in monosyllabic words ending in a lenis consonant
     word.sub_nsyl(rf'([ɑɒaæɔ])(?=[bdɡzln][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
@@ -99,7 +106,7 @@ def toBavarian(word, pos='', **kwargs):
     # /nf/ > /mf/
     word.sub('nf', 'mf')
     # Syllabic /n̩/ vocalized to /a/ after velars and word-medially
-    word.sub(fr'([kɡ]̊?)n̩', r'\1a', 'Syllabic /n̩/ vocalized to /a/ after velars')
+    word.sub(fr'([kɡx]̊?)n̩', r'\1a', 'Syllabic /n̩/ vocalized to /a/ after velars')
     word.sub(fr'n̩(?!$)', r'a', 'Syllabic /n̩/ vocalized to /a/ word-medially')
     # Loss of gemination except intervocalically
     word.sub(rf'([pbtdkɡfvszʃxmnlr][̥̊]?)\1(?!ˈ?[{vowels}])', r'\1', description='Loss of gemination except intervocalically')
@@ -113,7 +120,7 @@ def toBavarian(word, pos='', **kwargs):
     # Postvocalic (but not intervocalic) /r/ is vocalized to /a/
     word.transform(GermanRVocalization, target='ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
     word.sub('ɐ̯ɐ', 'ɐ̯', description='Postvocalic /r/ is vocalized to /ɐ/')
-    word.sub('ɑɐ', 'ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
+    word.sub('[ɑa]ɐ', 'ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
 
     # /l/ > /j/ in syllable coda
     word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')
@@ -187,9 +194,10 @@ def toSwabian(word, pos='', **kwargs):
 
     # Voicing distinction lost on stops; all become voiced/lenis
     # except initial /k/, which is aspirated
+    word.end_rule(id='regressive voicing assimilation')
     word.multisub(
-        patterns=['p|b̥', 'b̥?͡f', 't|d̥', 'k(?!ʰ)|ɡ̊'],
-        repls=['b', 'b̥͡f', 'd', 'ɡ'],
+        patterns=['p|b̥', 'b̥?͡f', 't|d̥', 'k(?!ʰ)', 'ɡ̊'],
+        repls=['b', 'b̥͡f', 'd', 'ɡ', 'ɡ'],
         description='Voicing distinction lost on stops'
     )
 
@@ -219,9 +227,6 @@ def toSwabian(word, pos='', **kwargs):
 
 def toAlsatian(word, pos='', **kwargs):
     word.set_stage('Alsatian')
-
-    # /xs/ > /ks/ (later: /ɡ̊s/)
-    word.sub('xs', 'ks')
     
     # Initial /t/ > /d/ except before /r/
     word.sub('^t(?!r)', 'd', description='Initial /t/ > /d/ except before /r/')

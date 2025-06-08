@@ -13,6 +13,12 @@ from datasets.Germanic.transforms.regions import SouthwestNetherlands, Flanders,
 def toLowFranconian(word, pos='', **kwargs):
     word.set_stage('Old Low Franconian', add_regions=word.regions)
 
+    # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant)
+    if 'NOUN' in word.pos and 'PL' not in word.pos:
+        word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
+                 description='Loss of /-i/ suffix from singular nouns'
+    )
+
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
                               r'\1ə\2',

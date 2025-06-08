@@ -10,7 +10,7 @@ from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic
-from datasets.Germanic.transforms.regions import Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
+from datasets.Germanic.transforms.regions import NorthSea, Germany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
 
 
 def toLowGerman(word, pos='', **kwargs):
@@ -272,6 +272,7 @@ OldSaxon = Lect(
     name = "Old Saxon",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toLowGerman],
+    regions=[NorthSea, Germany]
 )
 
 NorthernLowSaxon = Lect(

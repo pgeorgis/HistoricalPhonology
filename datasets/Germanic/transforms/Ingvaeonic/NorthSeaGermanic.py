@@ -4,25 +4,42 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.initPhoneData import fricatives, nasals
 from histphon.constants import vowels, consonants 
+from datasets.Germanic.transforms.regions import Germany
 
 
 def toIngvaeonic(word, pos='', **kwargs):
     word.set_stage('North Sea Germanic')
+    
+    def IngvaeonicUmlaut():
+        # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
+        word.set_rule(
+            patterns=[
+                rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))',
+                rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))',
+                rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
+                rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
+                ],
+            repls=['e', 'ø', 'y', 'øy̯'],
+            id='Germanic umlaut',
+            immediate=True,
+            description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
+        )
 
-    # TODO this is copied from where it originally was within West Germanic stage, need to adapt to specific Ingvaeonic or Anglo-Frisian + Low German umlaut
-    # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
-    word.set_rule(
-        patterns=[
-            rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
-            ],
-        repls=['e', 'ø', 'y', 'øy̯'],
-        id='Germanic umlaut',
-        immediate=True,
-        description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
-    )
+    def i_suffixLoss():
+        # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
+        if 'NOUN' in word.pos and 'PL' not in word.pos:
+            word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
+                    exception=[rf'[^{vowels}ː̯rlx][{consonants}]$'],
+                    description='Loss of /-i/ suffix from singular nouns'
+        )
+
+    # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
+    if not word.in_region(Germany):
+        IngvaeonicUmlaut()
+        i_suffixLoss()
+    else:
+        i_suffixLoss()
+        IngvaeonicUmlaut()
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')

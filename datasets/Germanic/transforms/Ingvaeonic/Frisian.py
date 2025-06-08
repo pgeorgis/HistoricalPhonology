@@ -33,8 +33,12 @@ def toOldFrisian(word, pos='', **kwargs):
     # /ær/ > /ar/
     word.sub('ær(?![mn])', 'ar')
 
-    # /æ/ > /e/
-    word.sub('æ', 'e', description='/æ/ > /e/')
+    # /æː, æ/ > /ɛː, e/
+    word.multisub(
+        patterns=['æː', 'æ'],
+        repls=['ɛː', 'e'],
+        description='/æː, æ/ > /ɛː, e/'
+    )
 
     # /eu̯/ > /i̯aː/
     word.sub('eu̯', 'i̯aː')
@@ -44,13 +48,17 @@ def toOldFrisian(word, pos='', **kwargs):
     word.sub('[ɑa]u̯', 'aː')
     # /ɑi̯/ > /ɛː/
     word.sub('[ɑa]i̯', 'ɛː')
-    # Front rounded vowels are unrounded /øː, yː/ > /eː, iː/
+
+    # NB: According to Bremmer (2009) i-mutation of /o/ (except before fricatives) and /u/ results in /eː/
+    # However, this does not appear to be correct given Modern Frisian varities, only derivable from /ɛː/
+    # Front rounded vowels are unrounded /ø(ː)~y(ː), øy̯/ > /ɛ(ː)~e, ei̯/
+    # maybe /yː/ merged with /øː/ first
     word.multisub(
         patterns=['øː', 'yː', 'øy̯', 'y',],
-        repls=['eː', 'iː', 'ɛi̯', 'e',],
-        description='Front rounded vowels are unrounded /øː, yː, øy̯, y/ > /eː, iː, ɛi̯, e/'
+        repls=['ɛː', 'ɛː', 'ei̯', 'e',],
+        description='Front rounded vowels are unrounded /ø(ː)~y(ː), øy̯/ > /ɛ(ː)~e, ei̯/'
     )
-    word.sub('ɛi̯', 'ɛː')
+    word.sub('ei̯', 'eː')
 
     # Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
     word.sub(r'(ˈ?)[ei](?=x[xst])', r'j\1u', description='Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/')
@@ -93,25 +101,20 @@ def toOldFrisian(word, pos='', **kwargs):
     # Final /ɣ/ > [ɣ̥]
     word.set_rule(patterns=['ɣ$'], repls=['ɣ̥'], description='Final /ɣ/ > [ɣ̥]')
 
-    # /e, ɔ/ lengthen before /r, l/ plus /n, d, ð/
-    word.sub(fr'([eɔ])(?=[lr][ndð])', r'\1ː', description='/e, ɔ/ lengthen before /r, l/ plus dental consonant')
-
-    # Late Old Frisian
     word.set_stage("Late Old Frisian")
-
-    # /o, e/ > /ɔː, eː/ before /r, l/ plus dental
-    word.multisub(
-        patterns=["o(?=[rl]s?[tdðθn])", "e(?=[rl]s?[tdðθn])"],
-        repls=['ɔː', 'eː'],
-        syl_type='ALL',
-        description='/o, e/ > /ɔː, eː/ before /r, l/ plus dental'
-    )
-
+    # Mid vowels lengthen before /r, l/ plus /n, d, ð/
+    word.sub(fr'([ɛeɔo])(?=[lr][tdðθn])', r'\1ː', description='Mid vowels lengthen before /r, l/ plus dental consonant')
+    # /oː/ lowers to /ɔː/ before tautosyllabic /r/
+    word.sub_syl('oː(?=[rl][tdðθn])', 'ɔː',  syl_type='CLOSED', use_context=True, description='/oː/ lowers to /ɔː/ before tautosyllabic /r, l/ plus dental consonant')
     return word
 
 
 def toMiddleFrisian(word, pos='', **kwargs):
     word.set_stage('Middle Frisian')
+    # /eː/ lowers to /ɛː/ before tautosyllabic /r/
+    # (NB: later than /oːr/ > /ɔːr/, which occurred in late Old Frisian; lengthened /eː/ remained as such in Old Frisian )
+    word.sub_syl('eː(?=r)', 'ɛː',  syl_type='CLOSED', description='/eː/ lowers to /ɛː/ before tautosyllabic /r/')
+    
     # Initial /h/ lost before sonorants
     word.sub('h(?=[nrlw])', '', description='Initial /h/ lost before sonorants')
 
@@ -129,10 +132,10 @@ def toMiddleFrisian(word, pos='', **kwargs):
             description='Stressed vowels lengthen in open syllables')
 
 
-    # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
     # Non-initial single /ɡ/ > /ɣ/
     word.sub(r'([^ŋ])ɡ', r'\1ɣ', description='Non-initial single /ɡ/ > /ɣ/')
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
     if word.in_region(NorthFrisia):
         word.sub('aː', 'oː')
@@ -197,9 +200,9 @@ def toWestFrisian(word, pos='', **kwargs):
     word.sub('i̯aː', 'iə̯')
     # Long vowels break into diphthongs
     word.multisub(
-        patterns=['[ɛe]ː', '(?<!̯)aː(?!j)', 'oː'],
+        patterns=['ɛː', '(?<!̯)aː(?!j)', 'oː'],
         repls=['iə̯', 'ɪə̯', 'uə̯'],
-        description='Long vowels break into diphthongs'
+        description='Long mid and low vowels break into diphthongs'
     )
 
     # /ej/ > /ɛi̯/
@@ -239,9 +242,9 @@ def toSaterlandFrisian(word, pos='', **kwargs):
     # /rn/ > /rən/ > /dən/
     word.sub('dn', 'dən', description='Schwa epenthesis between /d/ and /n/')
 
-    # /ɔː~oː, eː/ diphthongize to /oːu̯, ɛɪ̯/
+    # /ɔː~oː, ɛː/ diphthongize to /oːu̯, ɛɪ̯/
     word.sub('[oɔ]ː(?![ŋr])', 'oːu̯', description='/ɔː, oː/ > /oːu̯/')
-    word.sub('eː', 'ɛɪ̯')
+    word.sub('ɛː', 'ɛɪ̯')
 
     # /aː/ > /oː/
     word.sub('aː(?!i̯|j)', 'oː', description='/aː/ > /oː/')
@@ -286,9 +289,11 @@ def toNorthFrisian(word, pos='', **kwargs):
         word.sub('i̯oː(?=[xɣɾðtdszn])', 'eː')
     word.sub('ʣ', 'd')
     word.sub('ʦ', 's')
-    word.sub('(?<!r)ˈeː(?!r)', 'ˈiː', description='/ɛː, eː/ > /iː/')
-    word.sub('ˈeːr', 'ˈɛːr', description='/eː/ > /ɛː/ adjacent to /r/')
-    word.sub('ej', 'ɛi̯')
+    word.sub('(?<!r)ˈ[eɛ]ː(?!r)', 'ˈiː', description='/ɛː, eː/ > /iː/')
+    #word.sub('ˈeːr', 'ˈɛːr', description='/eː/ > /ɛː/ adjacent to /r/')
+    if word.in_region(NorthFrisianIslands):
+        word.sub('ɛː', 'eː')
+    word.sub('[ɛe]j', 'ɛi̯', description='/ɛj~ej/ > /ɛi̯/')
     if word.in_region(NorthFrisianIslands):
         word.sub('ɛi̯', 'aɪ̯')
     
@@ -376,30 +381,36 @@ OldFrisian = Lect(
     innovations = [toIngvaeonic, toAngloFrisian, toOldFrisian]
 )
 
+MiddleFrisian = Lect(
+    name = "Middle Frisian",
+    ancestor = OldFrisian,
+    innovations = [toMiddleFrisian]
+)
+
 WestFrisian = Lect(
     name = "West Frisian",
-    ancestor = OldFrisian,
-    innovations = [toMiddleFrisian, toWestFrisian],
+    ancestor = MiddleFrisian,
+    innovations = [toWestFrisian],
     regions = [WestFrisia]
 )
 
 SaterlandFrisian = Lect(
     name = "Saterland Frisian",
-    ancestor = OldFrisian,
-    innovations = [toMiddleFrisian, toSaterlandFrisian],
+    ancestor = MiddleFrisian,
+    innovations = [toSaterlandFrisian],
     regions = [EastFrisia]
 )
 
 InsularNorthFrisian = Lect(
     name = "Insular North Frisian",
-    ancestor = OldFrisian,
-    innovations = [toMiddleFrisian, toNorthFrisian],
+    ancestor = MiddleFrisian,
+    innovations = [toNorthFrisian],
     regions = [NorthFrisianIslands]
 )
 
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
-    ancestor = OldFrisian,
-    innovations = [toMiddleFrisian, toNorthFrisian],
+    ancestor = MiddleFrisian,
+    innovations = [toNorthFrisian],
     regions = [NorthFrisia]
 )

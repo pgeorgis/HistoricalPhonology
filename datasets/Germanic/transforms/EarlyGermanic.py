@@ -65,11 +65,8 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
             description="<þursuz> /θˈursuz/ 'dry' > /þurʀī/"
         )
     elif 'NOUN' in word.pos:
-        if 'PL' not in word.pos:
-            word.sub('(.+)(?<!ˈ)iz$', r'\1', 'Loss of /-iz/ suffix from singular nouns')
-            word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-iz/~/-s/ suffix from singular nouns')
-        #word.sub(rf'([{vowels}]ː?)z$', r'\1', description='Loss of /-z/ suffix')
         word.sub(rf'z$', r'', description='Loss of /-z/ suffix')
+        word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-z/~/-s/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # /ɔ̃/ suffix > /ɑ/

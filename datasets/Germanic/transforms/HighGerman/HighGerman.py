@@ -25,6 +25,13 @@ def toOldHighGerman(word, pos='', **kwargs):
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
 
+    # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
+    if 'NOUN' in word.pos and 'PL' not in word.pos:
+        word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
+                 exception=[rf'[^{vowels}ː̯rl][{consonants}]$'],
+                 description='Loss of /-i/ suffix from singular nouns'
+    )
+
     # /a/ inserted to break up illegal clusters
     word.sub(r'([pbtdkɡmnŋ])(?!\1)([rlnm])$', r'\1ɑ\2', description='/ɑ/ inserted to break up illegal clusters')
     # Metathesis
@@ -107,7 +114,7 @@ def toOldHighGerman(word, pos='', **kwargs):
     else:
         word.sub('ɑ(u̯|w)', 'ou̯', description='/ɑu̯/ > /ou̯/')
         word.sub('ou̯(?=[rhwθðtdsn]|$)', 'oː', description='/ɑu̯~ou̯/ > /oː/ before dentals')
-    word.sub('ɑi̯w', 'eːo')
+    word.sub('ɑi̯wi?', 'eːo')
     if word.in_region(SouthRhine):
         pass
     else:

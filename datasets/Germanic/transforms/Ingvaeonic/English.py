@@ -389,13 +389,16 @@ def toAmericanEnglish(word, pos='', **kwargs):
         word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
 
     # /t/ glottalization in syllable coda
-    word.sub_syl(f'(?<![{obstruents}])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
+    word.sub_syl(f'(?<![{obstruents}nm])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
 
     return word
 
 
 def toScots(word, pos='', **kwargs):
     word.set_stage('Scots')
+
+    # Allophonic aspiration of voiceless stops before stressed syllables (when?)
+    word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
     # /x/ palatalizes to /ç/ adjacent to front vowels and /j/
     word.set_rule(

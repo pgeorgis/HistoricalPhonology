@@ -59,7 +59,7 @@ def toCentralFranconian(word, pos='', **kwargs):
     word.set_rule(
         patterns=[r'(x|ɣ̊)(?!ˈ?[aɑoɔuʊ])'],
         repls=['ɕ'], 
-        exception=[r'[aɑoɔuʊ][ː̯ə]*ɕ'],
+        exception=[r'[aɑoɔuʊnŋ][ː̯ə]*ɕ'],
         description='/x, ɣ̊/ > /ɕ/ except adjacent to back vowels')
     word.set_rule(
         patterns=[r'ɕ(?=ˈ?[aɑoɔuʊ])', r'([aɑoɔuʊ][ː̯ə]*)ɕ'],
@@ -78,9 +78,8 @@ def toCentralFranconian(word, pos='', **kwargs):
         description='/ɣ~ɡ/ > /j/'
     )
 
-    # Short /i/ > /e/ except before palatals
-    word.sub('[ɪi](?!.?[ː̯ɕjɣ])', 'e', description='Short /i/ > /e/')
-    
+    # Short /i/ > /e/
+    word.sub('[ɪi](?!.̯|ː|j)', 'e', description='Short /i/ > /e/')
 
     return word
 
@@ -106,6 +105,23 @@ def toRipuarian(word, pos='', **kwargs):
             repls=['eɪ̯', 'ɔʊ̯'],
             description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
         )
+
+    # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
+    # /d, t/ > /ɡ, k/ following /n/ or historically high vowels
+    # Previous vowel is then shortened and lowered
+    word.multisub(
+        patterns=[
+            'nt$',
+            'nd̥(?=[rʀ]?$)',
+            'nd(?=[rʀ]?$)',
+            'uː?t$', 'uː?d̥?$',
+            'iː?t$', 'iː?d̥?$',
+            'iːn$', 'yːn$'],
+        repls=['ŋk', 'ŋɡ̊', 'ŋɡ', 'ok', 'oɡ̊', 'ɪk', 'ɪɡ̊', 'ɪŋ', 'ʏŋ'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/ after historically high vowels with shortening of preceding vowel'
+    )
 
     # Mid vowels /ɛː~æː, oː, øː/ raised to /iː, uː, yː/
     word.multisub(patterns=['[ɛæ]ː', 'oː(?![mn])', 'øː(?!m)'],
@@ -138,9 +154,6 @@ def toRipuarian(word, pos='', **kwargs):
         patterns=[rf'([{vowels}])ː?ʀ?([xɕʃ])([td]̥?)$', r'([xɕʃ])([td]̥?)$', '̯ː'], 
         repls=[r'\1ː\2', r'\1', '̯'], 
         description='Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compensatory lengthening')
-
-    # Word-final /g/ > /x/
-    word.sub('ɡ̊?$', 'x', description='Word-final /g/ > /x/')
     
     # /ɛj, aj/ > /ɛː/
     word.sub('[ɛa]j', 'ɛː', description='/ɛj, aj/ > /ɛː/')
@@ -161,22 +174,6 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub(rf'([{vowels}])ː?ʀ(?=[n])', r'\1ː', description='/V(ː)ʀN/ > /VːN/')
     # R-vocalization
     word.sub('əʀ', 'ɐ', description='R-vocalization')
-
-    # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
-    word.multisub(
-        patterns=['nt$', 'nd̥(?=[rʀ]?$)', 'nd(?=[rʀ]?$)'],
-        repls=['ŋk', 'ŋɡ̊', 'ŋɡ'],
-        syl_type='CLOSED',
-        use_context=True,
-        description='Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/'
-    )
-    # Word-final /n/ > /ŋ/ following high vowels
-    word.multisub(
-        patterns=['iːn', 'yːn'],
-        repls=['ɪŋ', 'ʏŋ'],
-        description='Word-final /n/ > /ŋ/ following high vowels with shortening of preceding vowel',
-        uncertain=True
-    )
 
     return word
 

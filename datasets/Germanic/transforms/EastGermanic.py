@@ -67,7 +67,11 @@ def toGothic(word, pos='', regions=[], **kwargs):
     # word.sub('(?<!ˈ)o$', 'a', description='Final /oː/ > /a/')
 
     # Final obstruent devoicing
-    word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ð', 'z'], description='Final obstruent devoicing')
+    word.transform(finalDevoicing,
+                   phones=['b', 'd', 'ɡ', 'ð', 'z'],
+                   devoice_dict={'b':'b̥', 'd':'d̥', 'ɡ':'ɡ̊', 'ð':'θ', 'z':'s'},
+                   description='Final obstruent devoicing'
+    )
 
     # Regressive voicing assimilation
     devoice_map = defaultdict(lambda x: x+'̥')

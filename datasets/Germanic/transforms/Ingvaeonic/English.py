@@ -160,7 +160,7 @@ def toOldEnglish(word, pos='', **kwargs):
         description='Unstressed vowel reduction'
     )
     # Unstressed /e/ in post-tonic unstressed syllable > /o/ if back vowel in previous syllable
-    word.sub(r'(ˈ[uo].*)(?<!ˈ)e(?=[rlɫ])', r'\1o', description='Unstressed /e/ in post-tonic closed syllable > /o/ if back vowel in previous syllable')
+    word.sub(r'((ˈ[uo]|ˈ.[uo]̯).*)(?<!ˈ)e(?=[rlɫ])', r'\1o', description='Unstressed /e/ in post-tonic closed syllable > /o/ if back vowel in previous syllable')
 
     # /l/ darkens in syllable coda
     word.multisub(

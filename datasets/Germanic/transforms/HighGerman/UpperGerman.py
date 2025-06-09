@@ -245,7 +245,9 @@ def toSwabian(word, **kwargs):
     # /r/ > /ʁ/
     word.sub('r', 'ʁ')
     # /əʁ/ > /ʌ/
-    word.sub('ə[ʀrʁ]', 'ʌ', description='/əʁ/ > /ʌ/')
+    word.sub('ə[ʀrʁ]$', 'ʌ', description='/əʁ/ > /ʌ/')
+    # /iə̯ʌ/ > /iə̯/
+    word.sub('iə̯ʌ', 'iə̯')
     # Post-vocalic /ʁ/ > /ʕ/
     word.transform(GermanRVocalization, target='ʕ', description='Post-vocalic /ʁ/ > /ʕ/')
     # /iʕ/ > /ʌ/

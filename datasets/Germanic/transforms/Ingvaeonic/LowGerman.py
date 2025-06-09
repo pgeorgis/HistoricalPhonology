@@ -19,6 +19,9 @@ DEVOICE_MAP['ɣ'] = 'ɣ̊'
 def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
+
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
     word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
 

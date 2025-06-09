@@ -54,15 +54,20 @@ def toIngvaeonic(word, pos='', **kwargs):
         description='/o/ > /u/ adjacent to /w/'
     )
 
+    # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
+    # with nasalization and compensatory lengthening of the preceding vowel
+    # Anglo-Frisian: all friciatives
+    # Low German: only /f, v/
+    if word.in_region(Germany):
+        word.sub(fr'ː?[{nasals}]([fv])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+    else:
+        word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+
     return word
 
 
 def toAngloFrisian(word, pos='', **kwargs):
     word.set_stage('Anglo-Frisian')
-
-    # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
-    # with nasalization and compensatory lengthening of the preceding vowel
-    word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')

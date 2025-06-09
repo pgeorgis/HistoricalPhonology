@@ -176,8 +176,13 @@ def toWestFrisian(word, pos='', **kwargs):
     if 'ADJ' in word.pos:
         word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
 
-    # /r/ lost before coronals /n, s, t, d/
-    word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
+    # /nd/ simplifies to /n/ within a syllable
+    word.multisub(
+        patterns=['(?<=ə)nd̥?', 'ː?nd̥?'],
+        repls=['n', 'ːn'],
+        syl_type='CLOSED',
+        description='/nd/ simplifies to /n/ within a syllable with compensatory lengthening of preceding stressed vowel'
+    )
 
     # /al/ > /ɔː/ before another consonant
     word.sub(fr'al(?=[{consonants}])', 'ɔː', description='/al/ > /ɔː/ before another consonant')
@@ -199,10 +204,14 @@ def toWestFrisian(word, pos='', **kwargs):
     word.sub(r'(ˈ?)i̯uː', r'j\1oː', description='/i̯uː/ > /joː/')
     # Long vowels break into diphthongs
     word.multisub(
-        patterns=['ɛː', '(?<!̯)aː(?!j)', 'oːw', 'oː'],
-        repls=['iə̯', 'ɪə̯', 'ɔu̯', 'uə̯'],
-        description='Long mid and low vowels break into diphthongs'
+        patterns=['ɛː(?!rn)', '(?<!̯)aː(?!j)', 'oːw', 'uː$', 'oː(?![mn])', '(?<!j)ˈoː(?=n)', 'jˈoː', 'ɔː(?=r)'],
+        repls=['iə̯', 'ɪə̯', 'ɔu̯', 'ou̯', 'uə̯', 'ˈoə̯', 'ˈøə̯', 'oə̯'],
+        description='Long vowels break into diphthongs'
     )
+    
+    # /r/ lost before coronals /n, s, t, d/
+    word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
+    
     word.multisub(
         patterns=['^w', 'w'],
         repls=['ʋ', 'v'],

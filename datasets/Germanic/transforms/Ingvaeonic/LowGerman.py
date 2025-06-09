@@ -217,11 +217,18 @@ def toLowGerman(word, pos='', **kwargs):
         word.sub('ɑː', 'ɒː')
 
     else:
+        # East Frisian Low Saxon: /oː, eː/ > /ɑʊ̯, æɪ̯/, but not before /r, t, d/
+        if word.in_region(EastFrisia):
+            patterns = ['oː(?![rdt])', 'eː(?![rdt])']
+            repls = ['ɑʊ̯', 'æɪ̯']
         # /oː, eː/ > /aʊ̯, aɪ̯/
+        else:
+            patterns = ['oː', 'eː']
+            repls = ['aʊ̯', 'aɪ̯']
         word.multisub(
-            patterns=['oː', 'eː'],
-            repls=['aʊ̯', 'aɪ̯'],
-            description='/oː, eː/ > /aʊ̯, aɪ̯/'
+            patterns=patterns,
+            repls=repls,
+            description=f'/oː, eː/ > /{", ".join(repls)}/'
         )
 
         if word.in_region(EastFrisia):
@@ -240,9 +247,6 @@ def toLowGerman(word, pos='', **kwargs):
     # East Low German: /aɪ̯/ > /ae̯/
     if word.in_region(NortheastGermany):
         word.sub('aɪ̯', 'ae̯')
-    # East Frisian: /aɪ̯/ > /æɪ̯/
-    elif word.in_region(EastFrisia):
-        word.sub('aɪ̯', 'æɪ̯')
 
     # Short vowels lower/laxen
     vowelLaxeningPatterns = [

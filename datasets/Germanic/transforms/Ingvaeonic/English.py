@@ -46,6 +46,8 @@ def toOldEnglish(word, pos='', **kwargs):
 
     # /iu̯/ > /iy̯/
     word.sub('iu̯', 'iy̯')
+    # /i̯uː/ > /yː/
+    word.sub('i̯uː', 'yː') 
 
     # /u/ suffix is lost
     word.sub('u$', '', description='/u/ suffix is lost')
@@ -257,6 +259,9 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
         repls=['iɪ̯', 'iː', 'eː', 'æː', 'æːi̯', 'ʊu̯', 'uː', 'ou̯', 'ɔːʊ̯', 'i̯uː', 'eːu̯'],
         description='Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/'
     )
+
+    # /ə/ epenthesis between glide and /r/
+    word.sub('̯r', '̯ər', description='/ə/ epenthesis between glide and /r/')
 
     return word
 

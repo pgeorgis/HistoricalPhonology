@@ -172,11 +172,8 @@ def toMiddleFrisian(word, pos='', **kwargs):
 def toWestFrisian(word, pos='', **kwargs):
     word.set_stage("West Frisian")
 
-    word.multisub(
-        patterns=['^w', 'w'],
-        repls=['ʋ', 'v'],
-        description='/w/ > /ʋ~v/'
-    )
+    if 'ADJ' in word.pos:
+        word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
 
     # /r/ lost before coronals /n, s, t, d/
     word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
@@ -198,11 +195,17 @@ def toWestFrisian(word, pos='', **kwargs):
     word.sub('iː(?=n)', 'i', description='/iː/ shortens before /n/')
 
     word.sub('i̯aː', 'iə̯')
+    word.sub(r'(ˈ?)i̯uː', r'j\1oː', description='/i̯uː/ > /joː/')
     # Long vowels break into diphthongs
     word.multisub(
-        patterns=['ɛː', '(?<!̯)aː(?!j)', 'oː'],
-        repls=['iə̯', 'ɪə̯', 'uə̯'],
+        patterns=['ɛː', '(?<!̯)aː(?!j)', 'oːw', 'oː'],
+        repls=['iə̯', 'ɪə̯', 'ɔu̯', 'uə̯'],
         description='Long mid and low vowels break into diphthongs'
+    )
+    word.multisub(
+        patterns=['^w', 'w'],
+        repls=['ʋ', 'v'],
+        description='/w/ > /ʋ~v/'
     )
 
     # /ej/ > /ɛi̯/

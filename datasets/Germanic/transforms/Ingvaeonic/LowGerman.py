@@ -21,9 +21,9 @@ def toLowGerman(word, pos='', **kwargs):
 
     # Diphthongs monophthongize /ɑi̯, ɑu̯, iu̯, eu̯/ > /eː, oː, yː, eː/
     word.multisub(
-        patterns=['ɑi̯', 'ɑu̯', 'iu̯', 'eu̯', 'øy̯'],
+        patterns=['ɑi̯', 'ɑu̯', 'iu̯|i̯uː', 'eu̯', 'øy̯'],
         repls=['eː', 'oː', 'yː', 'eː', 'øː'],
-        description='/ɑi̯, ɑu̯, iu̯, eu̯, øy̯/ > /eː, oː, yː, eː, øː/'
+        description='/ɑi̯, ɑu̯, iu̯~i̯uː, eu̯, øy̯/ > /eː, oː, yː, eː, øː/'
     )
 
     # /ɔː/ > /oː/

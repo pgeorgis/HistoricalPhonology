@@ -147,6 +147,8 @@ def toOldDutch(word, pos='', **kwargs):
 
     # /uː/ > /yː/
     word.sub('uː', 'yː')
+    # /ui/ > /y/
+    word.sub('ui', 'yi')
 
     # /iu̯/ > /yː/ (not before nasals?)
     if not word.in_region(Flanders):
@@ -175,6 +177,9 @@ def toOldDutch(word, pos='', **kwargs):
 def toMiddleDutch(word, pos='', **kwargs):
     # MIDDLE DUTCH (c. 1150-1500 CE)
     word.set_stage('Middle Dutch')
+
+    # /ui/ > /yː/
+    word.sub('yi', 'yː')
 
     # Long vowels /iː, yː/ diphthongize to /ɛi̯, œy̯/ (not in West Flemish)
     if not word.in_region(Flanders):

@@ -39,6 +39,9 @@ def toOldHighGerman(word, pos='', **kwargs):
     # Stressed /i/ lowers to /e/ when /o, ɔ/ follow in next syllable
     word.sub(rf'ˈi(?=ː?[^ː{vowels}]+[oɔ])', 'ˈe', description='Stressed /i/ lowers to /e/ when /o, ɔ/ follow in next syllable', uncertain=True)
 
+    # /ui/ > /iu̯/
+    word.sub('ui', 'iu̯')
+
     # /eu̯/ > /io̯/ when not umlauted
     word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/')
 

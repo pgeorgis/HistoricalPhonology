@@ -9,7 +9,10 @@ from datasets.Germanic.transforms.regions import Germany
 
 def toIngvaeonic(word, pos='', **kwargs):
     word.set_stage('North Sea Germanic')
-    
+
+    # /ui̯/ > /iu̯/
+    word.sub('ui', 'i̯uː')
+
     def IngvaeonicUmlaut():
         # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
         word.set_rule(
@@ -88,7 +91,9 @@ def toAngloFrisian(word, pos='', **kwargs):
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 
     # Long vowels are shortened in unstressed syllables
-    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1',
+             exception=[rf'ˈ[{vowels}]̯[{vowels}](?!ː)'], # prevent shortening long diphthongs
+             description='Long vowels are shortened in unstressed syllables')
 
     # # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
     # # This must follow Anglo-Frisian brightening because these vowels condition it in some words

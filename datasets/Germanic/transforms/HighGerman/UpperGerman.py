@@ -240,6 +240,8 @@ def toSwabian(word, **kwargs):
         exception=[r'[aɑɒɐoɔuʊ](ə̯|ɐ̯)?[ː̯]*ç'],
         description='/x/ > /ç/ except adjacent to back vowels')
 
+    # /ə/ epenthesis between glide and /r/
+    word.sub('̯r', '̯ər', description='/ə/ epenthesis between glide and /r/')
     # /r/ > /ʁ/
     word.sub('r', 'ʁ')
     # /əʁ/ > /ʌ/

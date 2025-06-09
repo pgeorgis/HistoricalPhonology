@@ -12,8 +12,11 @@ from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic
 from datasets.Germanic.transforms.regions import NorthSea, Germany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
 
+DEVOICE_MAP = defaultdict(lambda x: x+'̥')
+DEVOICE_MAP['ɡ'] = 'ɡ̊'
+DEVOICE_MAP['ɣ'] = 'ɣ̊'
 
-def toLowGerman(word, pos='', **kwargs):
+def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
@@ -36,16 +39,15 @@ def toLowGerman(word, pos='', **kwargs):
     word.sub('β', 'v')
 
     # Final obstruent devoicing (fricatives first, later stops)
-    devoice_map = defaultdict(lambda x: x+'̥')
-    devoice_map['ɡ'] = 'ɡ̊'
-    devoice_map['ɣ'] = 'ɣ̊'
     word.set_rule(finalDevoicing,
                   phones=['v', 'z', 'ɣ'],
-                  devoice_dict=devoice_map,
+                  devoice_dict=DEVOICE_MAP,
                   id='final devoicing stage 1',
                   description='Final obstruent devoicing (first stage: fricatives)')
+    return word
 
-    # MIDDLE LOW GERMAN
+
+def toMiddleLowGerman(word, **kwargs):
     word.set_stage('Middle Low German')
 
     # /hw/ > /w/
@@ -111,13 +113,14 @@ def toLowGerman(word, pos='', **kwargs):
     if not word.in_region(Schleswig): # 'Westphalia'
         word.set_rule(finalDevoicing,
                     phones=['b', 'd', 'ɡ'],
-                    devoice_dict=devoice_map,
+                    devoice_dict=DEVOICE_MAP,
                     id='final devoicing stage 2',
                     description='Final obstruent devoicing (second stage: stops)')
+    return word
 
-    # MODERN LOW GERMAN
+
+def toModernLowGerman(word, **kwargs):
     word.set_stage('Modern Low German')
-
 
     if not word.in_region(Eastphalia):
         # Final /ə/ is dropped and blocks final devoicing from occurring, as if the /ə/ were still present
@@ -126,7 +129,7 @@ def toLowGerman(word, pos='', **kwargs):
         word.end_rule('final devoicing stage 1')
         if word.in_region(Westphalia):
             # Final /ə/ is dropped in nouns whose stem ends in a voiceless consonant
-            if 'NOUN' in pos:
+            if 'NOUN' in word.pos:
                 word.sub(rf'([{vowels}]ː?[bdɡvðzɣ])ə$', r'\1',
                          uncertain=True,
                          description='Final /ə/ is dropped in nouns whose stem ends in a voiced consonant')
@@ -286,41 +289,47 @@ def toLowGerman(word, pos='', **kwargs):
 OldSaxon = Lect(
     name = "Old Saxon",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toLowGerman],
+    innovations = [toIngvaeonic, toOldSaxon],
     regions=[NorthSea, Germany]
+)
+
+MiddleLowGerman = Lect(
+    name = "Middle Low German",
+    ancestor = OldSaxon,
+    innovations = [toMiddleLowGerman],
 )
 
 NorthernLowSaxon = Lect(
     name = "Northern Low Saxon",
-    ancestor = OldSaxon,
-    innovations = [],
+    ancestor = MiddleLowGerman,
+    innovations = [toModernLowGerman],
     regions=[Schleswig]
 )
 
 Westphalian = Lect(
     name="Westphalian",
-    ancestor = OldSaxon,
-    innovations=[],
+    ancestor = MiddleLowGerman,
+    innovations=[toModernLowGerman],
     regions=[Westphalia]
 )
 
 Eastphalian = Lect(
     name="Eastphalian",
-    ancestor = OldSaxon,
-    innovations=[],
+    ancestor = MiddleLowGerman,
+    innovations=[toModernLowGerman],
     regions=[Eastphalia]
 )
 
 EastLowGerman = Lect(
     name="East Low German",
-    ancestor = OldSaxon,
-    innovations=[],
+    ancestor = MiddleLowGerman,
+    innovations=[toModernLowGerman],
     regions=[NortheastGermany]
 )
 
 EastFrisianLowSaxon = Lect(
     name="East Frisian Low Saxon",
-    ancestor = OldSaxon,
-    innovations=[],
+    ancestor = MiddleLowGerman,
+    innovations=[toModernLowGerman],
     regions=[EastFrisia]
 )

@@ -69,14 +69,23 @@ ancestral_tree = {
             }
         },
         'Frisian': {
-            'name': 'Old Frisian',
-            'lect': OldFrisian,
-            'descendants': {
-                'West Frisian': WestFrisian,
-                'Saterland Frisian': SaterlandFrisian,
-                'Insular North Frisian': InsularNorthFrisian,  # Söl'ring
-                'Mainland North Frisian': MainlandNorthFrisian,  # Mooring
-            }
+            'name': 'Proto-Frisian',
+            'descendants': [
+                {
+                    'name': 'Old Frisian',
+                    'lect': OldFrisian,
+                    'descendants': {
+                        'West Frisian': WestFrisian,
+                        'Saterland Frisian': SaterlandFrisian,
+                        'Mainland North Frisian': MainlandNorthFrisian,  # Mooring
+                    }
+                },
+                {
+                    'name': 'Insular North Frisian',
+                    'lect': InsularNorthFrisian,  # Söl'ring
+                    'descendants': {},
+                }
+            ]
         },
         'Low German': {
             'name': 'Old Saxon',

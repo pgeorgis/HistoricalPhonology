@@ -12,8 +12,8 @@ from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeoni
 from datasets.Germanic.transforms.regions import NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia 
 
 
-def toOldFrisian(word, pos='', **kwargs):
-    word.set_stage('Old Frisian')
+def toProtoFrisian(word, **kwargs):
+    word.set_stage('Proto Frisian')
     word.end_rule('Germanic umlaut')
     word.end_rule('/z/ final devoicing')
 
@@ -86,9 +86,24 @@ def toOldFrisian(word, pos='', **kwargs):
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
     )
 
+    # Final /ɣ/ > [ɣ̥]
+    word.set_rule(patterns=['ɣ$'], repls=['ɣ̥'], description='Final /ɣ/ > [ɣ̥]')
+
+    # Initial /ɣ/ > /ɡ/ (not in East Frisian)
+    if not word.in_region(EastFrisia):
+        word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+    return word
+
+
+def toOldFrisian(word, **kwargs):
+    word.set_stage('Old Frisian')
+
     # Loss of /-i/ suffix on nouns
     if 'NOUN' in word.pos:
         word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
+
+
+    word.set_stage("Late Old Frisian")
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
@@ -96,13 +111,6 @@ def toOldFrisian(word, pos='', **kwargs):
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
-    # Initial /ɣ/ > /ɡ/ (not in East Frisian)
-    if not word.in_region(EastFrisia):
-        word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
-    # Final /ɣ/ > [ɣ̥]
-    word.set_rule(patterns=['ɣ$'], repls=['ɣ̥'], description='Final /ɣ/ > [ɣ̥]')
-
-    word.set_stage("Late Old Frisian")
     # Mid vowels lengthen before /r, l/ plus /n, d, ð/
     word.sub(fr'([ɛeɔo])(?=[lr][tdðθn])', r'\1ː', description='Mid vowels lengthen before /r, l/ plus dental consonant')
     # /oː/ lowers to /ɔː/ before tautosyllabic /r/
@@ -110,7 +118,7 @@ def toOldFrisian(word, pos='', **kwargs):
     return word
 
 
-def toMiddleFrisian(word, pos='', **kwargs):
+def toMiddleFrisian(word, **kwargs):
     word.set_stage('Middle Frisian')
     # /eː/ lowers to /ɛː/ before tautosyllabic /r/
     # (NB: later than /oːr/ > /ɔːr/, which occurred in late Old Frisian; lengthened /eː/ remained as such in Old Frisian )
@@ -142,6 +150,9 @@ def toMiddleFrisian(word, pos='', **kwargs):
         word.sub('aː', 'oː')
         word.sub_syl(rf'ˈa(?!ː|.?̯)', 'ˈaː', syl_type='OPEN', illegal_coda=['x'], description='Stressed /a/ lengthens in open syllables')
 
+    return word
+
+def toModernFrisian(word, **kwargs):
     word.set_stage('Modern Frisian')
 
     # /ŋɡ/ simplifies to /ŋ/
@@ -294,6 +305,12 @@ def toSaterlandFrisian(word, pos='', **kwargs):
 def toNorthFrisian(word, pos='', **kwargs):
     word.set_stage("North Frisian")
     word.end_rule('Intervocalic fricative voicing')
+    if word.in_region(NorthFrisianIslands):
+        # Unstressed vowels reduce to /ə/
+        word.multisub(
+            patterns=[rf'(?<!ˈ)[{vowels}](?!ː|(.?̯)|̃)', r'ə+'],
+            repls=[r'ə', 'ə'],
+            description='Unstressed vowels reduce to /ə/')
     if 'ADJ' in word.pos:
         word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
     word.sub('aː', 'ɔː')
@@ -346,7 +363,7 @@ def toNorthFrisian(word, pos='', **kwargs):
     # Loss of final schwa
     # In Mainland North Frisian, schwa is retained on verbal infinitives but lost on nouns/adjectives
     if word.in_region(NorthFrisianIslands):
-        word.sub('ə$', '', description='Loss of final schwa')
+        word.sub('(?<!̯)ə$', '', description='Loss of final schwa')
     else:
         if 'VERB' not in word.pos:
             word.sub('ə$', '', description='Loss of final schwa')
@@ -398,10 +415,16 @@ def toNorthFrisian(word, pos='', **kwargs):
     return word
 
 
+ProtoFrisian = Lect(
+    name = "Proto-Frisian",
+    ancestor = ProtoWestGermanic,
+    innovations = [toIngvaeonic, toAngloFrisian, toProtoFrisian]
+)
+
 OldFrisian = Lect(
     name = "Old Frisian",
-    ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toOldFrisian]
+    ancestor = ProtoFrisian,
+    innovations = [toOldFrisian]
 )
 
 MiddleFrisian = Lect(
@@ -413,27 +436,27 @@ MiddleFrisian = Lect(
 WestFrisian = Lect(
     name = "West Frisian",
     ancestor = MiddleFrisian,
-    innovations = [toWestFrisian],
+    innovations = [toModernFrisian, toWestFrisian],
     regions = [WestFrisia]
 )
 
 SaterlandFrisian = Lect(
     name = "Saterland Frisian",
     ancestor = MiddleFrisian,
-    innovations = [toSaterlandFrisian],
+    innovations = [toModernFrisian, toSaterlandFrisian],
     regions = [EastFrisia]
 )
 
 InsularNorthFrisian = Lect(
     name = "Insular North Frisian",
-    ancestor = MiddleFrisian,
-    innovations = [toNorthFrisian],
+    ancestor = ProtoFrisian,
+    innovations = [toMiddleFrisian, toModernFrisian, toNorthFrisian],
     regions = [NorthFrisianIslands]
 )
 
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
     ancestor = MiddleFrisian,
-    innovations = [toNorthFrisian],
+    innovations = [toModernFrisian, toNorthFrisian],
     regions = [NorthFrisia]
 )

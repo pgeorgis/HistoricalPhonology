@@ -77,10 +77,10 @@ def toProtoFrisian(word, **kwargs):
 
     # /k, ɣ/ palatalize to /ʦ, j/ adjacent to (stressed) front vowels
     word.set_rule(
-        patterns=[r'ɣ+(?=ˈ[eɛiɪyʏj])',
-                  r'(?<!s)k+(?=ˈ[iɪyj])',
-                  r'([eɛiɪyʏj]̯?ː?)ɣ+(?=$)',
-                  r'([eɛiɪyʏj]̯?ː?)ɣ+(?!̥)',
+        patterns=[r'ɣ+(?=ˈ[eɛiɪj])',
+                  r'(?<!s)k+(?=ˈ[iɪj])',
+                  r'([eɛiɪj]̯?ː?)ɣ+(?=$)',
+                  r'([eɛiɪj]̯?ː?)ɣ+(?!̥)',
                   ],
         repls=['j', 'ʦ', r'\1j', r'\1j'],
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
@@ -339,7 +339,6 @@ def toNorthFrisian(word, pos='', **kwargs):
     
     word.sub('(i̯)?uː', 'yː', description='/uː, i̯uː/ > /yː/')
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
-    word.sub('w', 'v')
 
     # /nd, ld/ > /nʲ, lʲ/
     word.sub(r'([nl])d', r'\1ʲ', description='/nd, ld/ > /nʲ, lʲ/')
@@ -367,6 +366,19 @@ def toNorthFrisian(word, pos='', **kwargs):
     else:
         if 'VERB' not in word.pos:
             word.sub('ə$', '', description='Loss of final schwa')
+
+    # Mainland: intervocalic /ɣ/ > /w/~/j/
+    if not word.in_region(NorthFrisianIslands):
+        word.sub(rf'(?<=[{vowels}ː̯])ɣ(?=ˈ?[{vowels}])', 'w', exception=['[yʏiɪ]ː?w'], description='Intervocalic /ɣ/ > /w/')
+        word.sub(rf'(?<=[{vowels}ː̯])ɣ(?=ˈ?[{vowels}])', 'j', description='Intervocalic /ɣ/ > /j/ following front vowels')
+    word.sub('w', 'v')
+
+    # /ɣ̥/ > /ç/ after front vowels
+    word.set_rule(
+        patterns=[r'([yʏiɪøœeɛ]ː)ɣ̥'],
+        repls=[r'\1ç'],
+        description='/ɣ̥/ > /ç/ after front vowels'
+    )
 
     # Stressed /ɪ/ lowers to /ə/
     word.sub('ˈɪ', 'ˈə', description='/ɪ/ lowers to /ə/')

@@ -54,6 +54,9 @@ def toLowGerman(word, pos='', **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
+    # /xs/ > /ss/
+    word.sub('xs', 'ss')
+
     # Voiceless sonorants merge with voiced equivalents
     word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
 
@@ -242,15 +245,20 @@ def toLowGerman(word, pos='', **kwargs):
         word.sub('aɪ̯', 'æɪ̯')
 
     # Short vowels lower/laxen
+    vowelLaxeningPatterns = [
+        rf'i(?![ː̯]|.̯)',
+        rf'y(?![ː̯]|.̯)',
+        rf'u(?![ː̯]|.̯)',
+        rf'o(?![ː̯]|.̯)',
+        rf'e(?![ː̯]|.̯)',
+    ]
+    vowelLaxeningRepls = repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ']
+    if not word.in_region(EastFrisia):
+        vowelLaxeningPatterns.append(rf'ɑ(?![ː̯]|.̯)')
+        vowelLaxeningRepls.append('a')
     word.set_rule(
-        patterns=[rf'i(?![ː̯]|.̯)',
-                  rf'y(?![ː̯]|.̯)',
-                  rf'u(?![ː̯]|.̯)',
-                  rf'o(?![ː̯]|.̯)',
-                  rf'e(?![ː̯]|.̯)',
-                  rf'ɑ(?![ː̯]|.̯)',
-                  ],
-        repls=['ɪ', 'ʏ', 'ʊ', 'ɔ', 'ɛ', 'a'],
+        patterns=vowelLaxeningPatterns,
+        repls=vowelLaxeningRepls,
         id='Germanic short vowel laxening',
         description='Short vowels laxen and/or lower'
     )
@@ -264,6 +272,9 @@ def toLowGerman(word, pos='', **kwargs):
         patterns=['ərə?', rf'([{vowels}][ː̯]?)rə?'],
         repls=[target, rf'\1{target}'],
         description=f'Postvocalic /r/ is vocalized to /{target}/')
+    
+    if word.in_region(EastFrisia):
+        word.sub('x', 'χ')
 
     return word
 

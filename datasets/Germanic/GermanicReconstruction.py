@@ -12,7 +12,7 @@ from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, BritishEngl
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
 from transforms.Ingvaeonic.LowGerman import OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
 from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish
-from transforms.HighGerman.HighGerman import OldHighGerman, MiddleHighGerman
+from transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
 from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
 from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
 from transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish, UpperSaxon
@@ -126,7 +126,7 @@ ancestral_tree = {
         },
         'High German': {
             'name': 'Old High German',
-            'lect': OldHighGerman,
+            'lect': OldUpperGerman,  # OHG doculect represents an Upper German dialect
             'descendants': {
                 'name': 'Middle High German',
                 'lect': MiddleHighGerman,

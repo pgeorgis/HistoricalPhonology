@@ -5,22 +5,26 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex, Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from phonUtils.initPhoneData import nasals
-from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia, NorthSea
+from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia, NorthSea, UpperGermany, CentralGermany
 
 def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('Northwest Germanic', add_regions=regions)
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    # West Germanic version
-    if not word.in_region(EastScandinavia, WestScandinavia):
-        word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
-                exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j'],
-                description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
-    else:
+    exceptions = [rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j']
+    if word.in_region(EastScandinavia, WestScandinavia):
         # Norse version doesn't seem to occur before /l/ (unsure though)
-        word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
-                exception=[rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j', 'ol'],
-                description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
+        # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)
+        exceptions.append('ol')
+    elif word.in_region(UpperGermany, CentralGermany):
+        # High German: complete, not blocked by /l/
+        pass
+    else:
+        # remaining West Germanic, only blocked by geminate /ll/
+        exceptions.append('oll')
+    word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+            exception=exceptions,
+            description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
     # Norse and Old English (North Sea?): unstressed final /ɔː/ raises to /uː/
     if word.in_region(NorthSea, EastScandinavia, WestScandinavia):

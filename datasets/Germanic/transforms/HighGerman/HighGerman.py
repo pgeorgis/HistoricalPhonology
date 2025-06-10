@@ -503,6 +503,13 @@ OldHighGerman = Lect(
     innovations = [toOldHighGerman],
 )
 
+OldUpperGerman = Lect(
+    name = "Old High German",
+    ancestor = ProtoWestGermanic,
+    innovations = [toOldHighGerman],
+    regions = [UpperGermany],
+)
+
 MiddleHighGerman = Lect(
     name = "Middle High German",
     ancestor = OldHighGerman,

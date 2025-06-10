@@ -423,8 +423,8 @@ def toScots(word, pos='', **kwargs):
                  exception=[r'uːw'],
                  description='/l/ > /w/ in syllable coda')
 
-    # /ow/ > /ʌʉ̯/
-    word.sub('ow', 'ʌʉ̯')
+    # /ow/ > /ʌu̯/
+    word.sub('ow', 'ʌu̯')
 
 
     # Short vowels lower/laxen
@@ -441,6 +441,10 @@ def toScots(word, pos='', **kwargs):
 
     # /uː/ > /ø/
     word.sub(r'uː(?![lɫw])', 'ø', description='/uː/ > /ø/')
+    # /uw/ > /uː/
+    word.sub('uw', 'uː')
+    # /w/ deletes before /uː/
+    word.sub_syl('w(?=ˈ?uː)', '', description='/w/ deletes before /uː/')
     # Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
     word.sub(r'ː(?![rvðzʒ]|$)', '', description='Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final')
 

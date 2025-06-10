@@ -9,7 +9,7 @@ from histphon.reconstruction import Lect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
-from datasets.Germanic.transforms.regions import NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia 
+from datasets.Germanic.transforms.regions import NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
 
 
 def toProtoFrisian(word, **kwargs):
@@ -197,28 +197,23 @@ def toWestFrisian(word, pos='', **kwargs):
 
     # /al/ > /ɔː/ before another consonant
     word.sub(fr'al(?=[{consonants}])', 'ɔː', description='/al/ > /ɔː/ before another consonant')
-
-    # Short vowels laxen
-    word.multisub(
-        patterns=[rf'i(?![ː̯])',
-                rf'o(?!ː)',
-                rf'e(?!ː)',
-                ],
-        repls=['ɪ', 'ɔ', 'ɛ',],
-        description='Short vowels laxen'
-    )
-
-    # /iː/ shortens before /n/ but does not laxen
-    word.sub('iː(?=n)', 'i', description='/iː/ shortens before /n/')
-
     word.sub('i̯aː', 'iə̯')
     word.sub(r'(ˈ?)i̯uː', r'j\1oː', description='/i̯uː/ > /joː/')
+    word.sub(r'(ˈ?)iu̯', r'j\1y', description='/i̯u/ > /jy/')
     # Long vowels break into diphthongs
     word.multisub(
         patterns=['ɛː(?!rn)', '(?<!̯)aː(?!j)', 'oːw', 'uː$', 'oː(?![mn])', '(?<!j)ˈoː(?=n)', 'jˈoː', 'ɔː(?=r)'],
         repls=['iə̯', 'ɪə̯', 'ɔu̯', 'ou̯', 'uə̯', 'ˈoə̯', 'ˈøə̯', 'oə̯'],
         description='Long vowels break into diphthongs'
     )
+
+    # Stressed /u/ lengthens before /NC/
+    word.sub(f'ˈu(?=[nŋ][{consonants}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')
+    # Stressed /u/ lengthens before /ɣ/
+    word.sub(f'ˈu(?=ɣ)', 'ˈuː', description='Stressed /u/ lengthens before /ɣ/')
+    
+    # Short /u/ lowered to /o/
+    word.sub('u(?!ː|.?̯)', 'o', description='Short /u/ lowered to /o/')
     
     # /r/ lost before coronals /n, s, t, d/
     word.sub('r(?=[nstd])', '', description='/r/ lost before coronals /n, s, t, d/')
@@ -247,6 +242,20 @@ def toWestFrisian(word, pos='', **kwargs):
                   devoice_dict=devoice_map,
                   description='Final obstruent devoicing'
     )
+
+    # Short vowels laxen
+    word.multisub(
+        patterns=[rf'i(?!ː|.?̯)',
+                rf'o(?!ː|.?̯)',
+                rf'e(?!ː|.?̯)',
+                ],
+        repls=['ɪ', 'ɔ', 'ɛ',],
+        description='Short vowels laxen'
+    )
+
+
+    # /iː/ shortens before /n, ŋ/ but does not laxen
+    word.sub(r'iː(?=[nŋ])', r'i', description='/iː/ shortens before /n, ŋ/')
 
     return word
 
@@ -463,12 +472,12 @@ InsularNorthFrisian = Lect(
     name = "Insular North Frisian",
     ancestor = ProtoFrisian,
     innovations = [toMiddleFrisian, toModernFrisian, toNorthFrisian],
-    regions = [NorthFrisianIslands]
+    regions = [NorthFrisianIslands, EastScandinavia]
 )
 
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
     ancestor = MiddleFrisian,
     innovations = [toModernFrisian, toNorthFrisian],
-    regions = [NorthFrisia]
+    regions = [NorthFrisia, EastScandinavia]
 )

@@ -42,9 +42,6 @@ def toCentralFranconian(word, pos='', **kwargs):
 
     word.sub('r', 'ʀ')
 
-    # /o/ raises to /u/ before velar fricatives
-    word.sub('o(?=[ɣxχɡ])', 'u', description='/o/ raises to /u/ before velar fricatives')
-
     # Short /u, y/ > /o, œ/
     word.sub('[ʊu](?![^ɣxχɡv]?[ː̯ɣxχv])', 'o', description='Short /u/ > /o/')
     word.sub('[yʏ](?![^rʀɣxχɡv]?[ː̯rʀɣxχv])', 'œ', description='Short /y/ > /œ/')

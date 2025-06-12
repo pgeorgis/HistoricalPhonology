@@ -126,6 +126,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(rf'([{vowels}][ː̃]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
     word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
+    # /e/ raises to /i/ before /k/ (cf. "I", "thick")
+    # but seemingly not before other velars
+    word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
+
     # Irregularity: /ɸˈɔːr/ > /fˈuir/ as a result of paradigm normalization/leveling from GEN/DAT/INSTR forms <*fui-niz/ni/nē>
     word.add_irregularity(etymons=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
 

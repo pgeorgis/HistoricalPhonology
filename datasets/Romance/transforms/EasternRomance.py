@@ -264,6 +264,12 @@ Romanian = Lect(
     innovations = [ERomance2Romanian]
 )
 
+IstroRomanian = Lect(
+    name = "Istro-Romanian",
+    ancestor = ProtoEasternRomance,
+    innovations = [ERomance2Romanian]
+)
+
 MeglenoRomanian = Lect(
     name = "Megleno-Romanian",
     ancestor = ProtoEasternRomance,

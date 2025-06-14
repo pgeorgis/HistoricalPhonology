@@ -10,7 +10,7 @@ from transforms.GalloRomance import (OldFrench, MiddleFrench, ModernFrench, Queb
 from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
 from transforms.ItaloDalmatian import Italian, Corsican, Gallurese, Sassarese, Neapolitan, Sicilian, Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
-from transforms.EasternRomance import Romanian, MeglenoRomanian, Aromanian
+from transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
 from transforms.Sardinian import Nuorese, Logudorese, Campidanese
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -19,68 +19,119 @@ CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 ancestral_tree = {
     "name": "Latin",
     "descendants": {
-        'Logudorese': Logudorese,
-        'Nuorese': Nuorese,
-        'Campidanese': Campidanese,
-        'Romanian': Romanian,
-        'Megleno-Romanian': MeglenoRomanian,
-        'Aromanian': Aromanian,
-        'Dalmatian': Dalmatian,
-        'Sicilian': Sicilian,
-        'Neapolitan': Neapolitan,
-        'Corsican': Corsican,
-        'Gallurese': Gallurese,
-        'Sassarese': Sassarese,
-        'Italian': Italian,
-        'Venetian': Venetian,
-        'Bellunese': Bellunese,
-        'Emilian': Emilian,
-        'Romagnol': Romagnol,
-        'Ligurian': Ligurian,
-        'Western Lombard': WestLombard,
-        'Eastern Lombard': EastLombard,
-        'Piedmontese': Piedmontese,
-        'Friulian': Friulian,
-        'Ladin': Ladin,
-        'Romansch': Romansch,
-        'Franco-Provençal': FrancoProvencal,
-        'Old French': {
-            'name': 'Old French',
-            'lect': OldFrench,
-            'descendants': {
-                'Walloon': Walloon,
-                'Middle French': {
-                    'name': 'Middle French',
-                    'lect': MiddleFrench,
-                    'descendants': {
-                        'Early Modern French': {
-                            'descendants': {
-                                'Québécois French': Quebecois,  
-                                'French': ModernFrench,  
-                                'Haitian Creole': HaitianCreole,  
+        "Sardinian": {
+            "name": "Proto-Sardinian",
+            "descendants": {
+                "Logudorese": Logudorese,
+                "Nuorese": Nuorese,
+                "Campidanese": Campidanese,
+            }
+        },
+        "Balkan Romance": {
+            "name": "Proto-Balkan Romance",
+            "descendants": {
+                "Romanian": Romanian,
+                "Istro-Romanian": IstroRomanian,
+                "Megleno-Romanian": MeglenoRomanian,
+                "Aromanian": Aromanian,
+            }
+        },
+        "Italo-Dalmatian": {
+            "name": "Proto-Italo-Dalmatian",
+            "descendants": {
+                "Dalmatian": Dalmatian,
+                "Sicilian": Sicilian,
+                "Neapolitan": Neapolitan,
+                "Corsican": Corsican,
+                "Gallurese": Gallurese,
+                "Sassarese": Sassarese,
+                "Italian": Italian,
+            }
+        },
+        "Western Romance": {
+            "name": "Proto-Western Romance",
+            "descendants": {
+                "Gallo-Italic": {
+                    "name": "Proto-Gallo-Italic",
+                    "descendants": {        
+                        "Venetian": Venetian,
+                        "Bellunese": Bellunese,
+                        "Emilian": Emilian,
+                        "Romagnol": Romagnol,
+                        "Ligurian": Ligurian,
+                        "Western Lombard": WestLombard,
+                        "Eastern Lombard": EastLombard,
+                        "Piedmontese": Piedmontese,
+                    }
+                },
+                "Rhaeto-Romance": {
+                    "name": "Proto-Rhaeto-Romance",
+                    "descendants": {
+                        "Friulian": Friulian,
+                        "Ladin": Ladin,
+                        "Romansch": Romansch,
+                    }
+                },
+                "Oïl-Arpitan": {
+                    "name": "Proto-Oïl-Arpitan",
+                    "descendants": {
+                        "Franco-Provençal": FrancoProvencal,
+                        "Old French": {
+                            "name": "Old French",
+                            "lect": OldFrench,
+                            "descendants": {
+                                "Walloon": Walloon,
+                                "Middle French": {
+                                    "name": "Middle French",
+                                    "lect": MiddleFrench,
+                                    "descendants": {
+                                        "Early Modern French": {
+                                            "descendants": {
+                                                "Québécois French": Quebecois,  
+                                                "French": ModernFrench,  
+                                                "Haitian Creole": HaitianCreole,  
+                                            },
+                                        },
+                                    },
+                                },
                             },
                         },
                     },
                 },
-            },
-        },
-        'Auvergnat': Auvergnat,
-        'Provençal': Provencal,
-        'Lengadocian': Lengadocian,
-        'Gascon': Gascon,
-        'Catalan': Catalan,
-        'Valencian': Valencian,
-        'Spanish': Spanish,
-        'Asturian': Asturian,
-        'Galician': Galician,
-        'Portuguese': Portuguese,
-        'Brazilian Portuguese': BrazilianPortuguese,
+                "Occitano-Romance": {
+                    "name": "Old Occitan",
+                    "descendants": {
+                        "Auvergnat": Auvergnat,
+                        "Provençal": Provencal,
+                        "Lengadocian": Lengadocian,
+                        "Gascon": Gascon,
+                        "Catalan": Catalan,
+                        "Valencian": Valencian,
+                    }
+                },
+                "Ibero-Romance": {
+                    "name": "Proto-Ibero-Romance",
+                    "descendants": {
+                        "Spanish": Spanish,
+                        "Asturian": Asturian,
+                        "Galician-Portuguese": {
+                            "name": "Proto-Galician-Portuguese",
+                            "descendants": {                                
+                                "Galician": Galician,
+                                "Portuguese": Portuguese,
+                                "Brazilian Portuguese": BrazilianPortuguese,
+                            }
+                        }
+                    }
+                }
+            }
+        }
     }
 }
 
 if __name__ == "__main__": 
     test_reconstruction(
-        data_file=os.path.join(CURRENT_DIR, 'data/RomanceReconstruction.csv'),
-        outdir=os.path.join(CURRENT_DIR, 'test'),
+        data_file=os.path.join(CURRENT_DIR, "data/RomanceReconstruction.csv"),
+        outdir=os.path.join(CURRENT_DIR, "test"),
         ancestral_tree=ancestral_tree
     )

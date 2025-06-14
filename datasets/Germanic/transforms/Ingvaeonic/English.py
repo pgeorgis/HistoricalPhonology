@@ -8,7 +8,7 @@ from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
-from datasets.Germanic.transforms.regions import NorthSea, Anglia, Scotland, Canada
+from datasets.Germanic.transforms.regions import NorthSea, Anglia, Scotland, America, Canada
 
 
 def toOldEnglish(word, pos='', **kwargs):
@@ -481,11 +481,12 @@ Scots = Lect(
 BritishEnglish = Lect(
     name = "British English",
     ancestor = MiddleEnglish,
-    innovations = [toLateMiddleEnglish, toModernEnglish, toBritishEnglish]
+    innovations = [toLateMiddleEnglish, toModernEnglish, toBritishEnglish],
 )
 
 AmericanEnglish = Lect(
     name = "American English",
     ancestor = MiddleEnglish,
-    innovations = [toLateMiddleEnglish, toModernEnglish, toAmericanEnglish]
+    innovations = [toLateMiddleEnglish, toModernEnglish, toAmericanEnglish],
+    regions = [America],
 )

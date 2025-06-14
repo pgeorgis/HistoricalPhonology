@@ -6,36 +6,11 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import liquids, nasals
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, sonorants
-from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, ContinentalScandinavian
+from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, toLateOldNorse
 from datasets.Germanic.transforms.regions import ContinentalScandinavia, InsularScandinavia, WestScandinavia, EastScandinavia
 
 
-def InsularScandinavian(word, pos='', **kwargs):
-    word.set_stage('Insular West Norse')
-
-    # /u/ is inserted between a consonant and word-final /r/
-    word.sub(fr'(?<=[{consonants}])r(̥)?$', r'ur\1', description='/u/ is inserted between a consonant and word-final /r/')
-
-    # Voiceless stops preaspirated also before /n, l, r/
-    word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
-
-    # Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
-    # /nn/ only dissimilates word-finally
-    word.multisub(
-        patterns=[r'll', r'nn$', r'rn'],
-        repls=[r't͡l̥', r't͡n̥', r'rt͡n̥'],
-        description='Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/')
-
-    # Loss of gemination in preaspirated plosives
-    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
-
-    # /y/ merged with /i/
-    word.sub('y', 'i', description='/y/ merged with /i/')
-
-    return word
-
-def toFaroese(word, pos='', **kwargs):
-    word = InsularScandinavian(word, pos, **kwargs)
+def toFaroese(word, **kwargs):
     word.set_stage('Faroese')
 
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
@@ -141,8 +116,7 @@ def toFaroese(word, pos='', **kwargs):
 
     return word
 
-def toIcelandic(word, pos='', **kwargs):
-    word = InsularScandinavian(word, pos, **kwargs)
+def toIcelandic(word, **kwargs):
 
     # OLD ICELANDIC
     word.set_stage('Old Icelandic')
@@ -233,8 +207,7 @@ def toIcelandic(word, pos='', **kwargs):
     return word
 
 
-def toOldNorwegian(word, pos='', **kwargs):
-    word = ContinentalScandinavian(word, pos, **kwargs)
+def toOldNorwegian(word, **kwargs):
     word.set_stage('Old Norwegian')
 
     # /w/ (from /hw/) merged with /v/
@@ -281,7 +254,7 @@ def toOldNorwegian(word, pos='', **kwargs):
     return word
 
 
-def toModernNorwegian(word, pos='', **kwargs):
+def toModernNorwegian(word, **kwargs):
     word.set_stage('Modern Norwegian')
 
     # /sc, c/ > /ʃ, ɕ/
@@ -366,23 +339,29 @@ OldWestNorse = Lect(
     regions = [WestScandinavia]
 )
 
+OldNorwegian = Lect(
+    name = "Old Norwegian",
+    ancestor = OldWestNorse,
+    innovations = [toLateOldNorse, toOldNorwegian],
+    regions = [ContinentalScandinavia],
+)
+
 Nynorsk = Lect(
     name = "Nynorsk",
-    ancestor = OldWestNorse,
-    innovations = [toOldNorwegian, toModernNorwegian],
-    regions = [ContinentalScandinavia]
+    ancestor = OldNorwegian,
+    innovations = [toModernNorwegian],
 )
 
 Faroese = Lect(
     name = "Faroese",
     ancestor = OldWestNorse,
-    innovations = [toFaroese],
+    innovations = [toLateOldNorse, toFaroese],
     regions = [InsularScandinavia]
 )
 
 Icelandic = Lect(
     name = "Icelandic",
     ancestor = OldWestNorse,
-    innovations = [toIcelandic],
+    innovations = [toLateOldNorse, toIcelandic],
     regions = [InsularScandinavia]
 )

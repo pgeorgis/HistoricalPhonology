@@ -9,7 +9,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
-from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia
+from datasets.Germanic.transforms.regions import Scandinavia, EastScandinavia, WestScandinavia, ContinentalScandinavia, InsularScandinavia
 
 
 def toProtoNorse(word, pos='', **kwargs):
@@ -396,15 +396,49 @@ def toOldNorse(word, pos='', **kwargs):
     return word
 
 
-def ContinentalScandinavian(word, pos='', **kwargs):
-    # /θ/ > /ð/ in pronouns only
-    if 'PRON' in word.pos:
-        word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
+def toLateOldNorse(word, **kwargs):
+    word.set_stage("Late Old Norse")
+
+    # Continental Scandinavian
+    if word.in_region(ContinentalScandinavia):
+        # /θ/ > /ð/ in pronouns only
+        if 'PRON' in word.pos:
+            word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
+    
+    # Insular Old West Norse
+    if word.in_region(InsularScandinavia):
+        return InsularWestNorse(word, **kwargs)
+
+    return word
+
+
+def InsularWestNorse(word, **kwargs):
+    word.set_stage('Insular West Norse')
+
+    # /u/ is inserted between a consonant and word-final /r/
+    word.sub(fr'(?<=[{consonants}])r(̥)?$', r'ur\1', description='/u/ is inserted between a consonant and word-final /r/')
+
+    # Voiceless stops preaspirated also before /n, l, r/
+    word.sub(rf'(?<!ʰ)(?=[ptk][nlr])', 'ʰ', description='Voiceless stops preaspirated before /n, l, r/')
+
+    # Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /tl, tn, rtn/
+    # /nn/ only dissimilates word-finally
+    word.multisub(
+        patterns=[r'll', r'nn$', r'rn'],
+        repls=[r't͡l̥', r't͡n̥', r'rt͡n̥'],
+        description='Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/')
+
+    # Loss of gemination in preaspirated plosives
+    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
+
+    # /y/ merged with /i/
+    word.sub('y', 'i', description='/y/ merged with /i/')
 
     return word
 
 
 ProtoNorse = Lect(
     name = "Proto-Norse",
-    innovations = [toNorthwestGermanic, toProtoNorse]
+    innovations = [toNorthwestGermanic, toProtoNorse],
+    regions = [Scandinavia],
 )

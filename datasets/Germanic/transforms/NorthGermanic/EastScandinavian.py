@@ -6,13 +6,12 @@ from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals, velar
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
-from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, ContinentalScandinavian
+from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, toLateOldNorse
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import toModernNorwegian
 from datasets.Germanic.transforms.regions import ContinentalScandinavia, EastScandinavia, WestScandinavia
 
 
-def toDanish(word, pos='', **kwargs):
-    word = ContinentalScandinavian(word, pos, **kwargs)
+def toDanish(word, **kwargs):
     old_danish = "Old Danish"
     word.set_stage(old_danish) # ~ c. 1000
 
@@ -260,8 +259,7 @@ def toDanish(word, pos='', **kwargs):
     return word
 
 
-def toOldSwedish(word, pos='', **kwargs):
-    word = ContinentalScandinavian(word, pos, **kwargs)
+def toOldSwedish(word, **kwargs):
     word.set_stage('Old Swedish') # c. 1225-1525
 
     # /jøː/ > /yː/
@@ -303,7 +301,7 @@ def toOldSwedish(word, pos='', **kwargs):
     return word
 
 
-def toModernSwedish(word, pos='', **kwargs):
+def toModernSwedish(word, **kwargs):
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
@@ -407,7 +405,7 @@ def toModernSwedish(word, pos='', **kwargs):
     return word
 
 
-def toElfdalian(word, pos='', **kwargs):
+def toElfdalian(word, **kwargs):
     word.set_stage('Elfdalian')
     
     # /h/ is elided
@@ -445,7 +443,7 @@ def toElfdalian(word, pos='', **kwargs):
 OldEastNorse = Lect(
     name = "Old East Norse",
     ancestor = ProtoNorse,
-    innovations = [toOldNorse],
+    innovations = [toOldNorse, toLateOldNorse],
     regions = [EastScandinavia, ContinentalScandinavia]
 )
 

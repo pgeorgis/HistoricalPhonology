@@ -2,17 +2,17 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Reflex, Lect
-from histphon.constants import vowels, consonants, obstruents, sonorants
+from histphon.reconstruction import Lect
+from histphon.constants import vowels, consonants, obstruents
 from phonUtils.initPhoneData import nasals
-from datasets.Germanic.transforms.regions import EastScandinavia, WestScandinavia, NorthSea, UpperGermany, CentralGermany
+from datasets.Germanic.transforms.regions import Scandinavia, NorthSea, UpperGermany, CentralGermany
 
-def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
-    word.set_stage('Northwest Germanic', add_regions=regions)
+def toNorthwestGermanic(word, **kwargs):
+    word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     exceptions = [rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j']
-    if word.in_region(EastScandinavia, WestScandinavia):
+    if word.in_region(Scandinavia):
         # Norse version doesn't seem to occur before /l/ (unsure though)
         # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)
         exceptions.append('ol')
@@ -27,7 +27,7 @@ def toNorthwestGermanic(word, pos='', regions=[], **kwargs):
             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
     # Norse and Old English (North Sea?): unstressed final /ɔː/ raises to /uː/
-    if word.in_region(NorthSea, EastScandinavia, WestScandinavia):
+    if word.in_region(NorthSea, Scandinavia):
         word.sub('(?<!ˈ)ɔː$', 'uː', description='Unstressed final /ɔː/ raises to /uː/')
 
     # Long vowels are shortened in unstressed syllables

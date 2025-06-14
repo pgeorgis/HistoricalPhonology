@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.initPhoneData import fricatives, nasals
 from histphon.constants import vowels, consonants 
-from datasets.Germanic.transforms.regions import Germany
+from datasets.Germanic.transforms.regions import LowerGermany
 
 
 def toIngvaeonic(word, pos='', **kwargs):
@@ -37,7 +37,7 @@ def toIngvaeonic(word, pos='', **kwargs):
         )
 
     # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
-    if not word.in_region(Germany):
+    if not word.in_region(LowerGermany):
         IngvaeonicUmlaut()
         i_suffixLoss()
     else:
@@ -58,7 +58,7 @@ def toIngvaeonic(word, pos='', **kwargs):
     # with nasalization and compensatory lengthening of the preceding vowel
     # Anglo-Frisian: all friciatives
     # Low German: only /f, v/
-    if word.in_region(Germany):
+    if word.in_region(LowerGermany):
         word.sub(fr'ː?[{nasals}]([fv])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
     else:
         word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')

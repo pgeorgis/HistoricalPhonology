@@ -9,7 +9,7 @@ from histphon.reconstruction import Lect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
-from datasets.Germanic.transforms.regions import NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
+from datasets.Germanic.transforms.regions import NorthSea, NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
 
 
 def toProtoFrisian(word, **kwargs):
@@ -439,7 +439,8 @@ def toNorthFrisian(word, pos='', **kwargs):
 ProtoFrisian = Lect(
     name = "Proto-Frisian",
     ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toProtoFrisian]
+    innovations = [toIngvaeonic, toAngloFrisian, toProtoFrisian],
+    regions = [NorthSea]
 )
 
 OldFrisian = Lect(
@@ -472,12 +473,12 @@ InsularNorthFrisian = Lect(
     name = "Insular North Frisian",
     ancestor = ProtoFrisian,
     innovations = [toMiddleFrisian, toModernFrisian, toNorthFrisian],
-    regions = [NorthFrisianIslands, EastScandinavia]
+    regions = [NorthFrisianIslands]
 )
 
 MainlandNorthFrisian = Lect(
     name = "Mainland North Frisian",
     ancestor = MiddleFrisian,
     innovations = [toModernFrisian, toNorthFrisian],
-    regions = [NorthFrisia, EastScandinavia]
+    regions = [NorthFrisia]
 )

@@ -10,7 +10,7 @@ from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic
-from datasets.Germanic.transforms.regions import NorthSea, Germany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
+from datasets.Germanic.transforms.regions import LowerGermany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
 
 DEVOICE_MAP = defaultdict(lambda x: x+'̥')
 DEVOICE_MAP['ɡ'] = 'ɡ̊'
@@ -293,7 +293,7 @@ OldSaxon = Lect(
     name = "Old Saxon",
     ancestor = ProtoWestGermanic,
     innovations = [toIngvaeonic, toOldSaxon],
-    regions=[NorthSea, Germany]
+    regions=[LowerGermany]
 )
 
 MiddleLowGerman = Lect(

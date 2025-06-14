@@ -8,7 +8,7 @@ from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.regions import SouthwestNetherlands, Flanders, SouthAfrica
+from datasets.Germanic.transforms.regions import SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthAfrica
 
 def toLowFranconian(word, **kwargs):
     word.set_stage('Old Low Franconian', add_regions=word.regions)
@@ -436,10 +436,17 @@ def toSouthwesternDutch(word, **kwargs):
 
     # Loss of /ɦ/
     word.sub('ɦ', '', description='Loss of /ɦ/')
+    
+    # Zeelandic
+    if word.in_region(Zeeland):
+        return toZeelandic(word, **kwargs)
+    # West Flemish
+    elif word.in_region(WestFlanders):
+        return toWestFlemish(word, **kwargs)
 
     return word
 
-def toZeelandic(word, pos='', **kwargs):
+def toZeelandic(word, **kwargs):
     word.set_stage('Zeelandic')
 
     # Short vowels lower/laxen
@@ -458,7 +465,7 @@ def toZeelandic(word, pos='', **kwargs):
 
     return word
 
-def toWestFlemish(word, pos='', **kwargs):
+def toWestFlemish(word, **kwargs):
     word.set_stage('West Flemish')
 
 
@@ -535,15 +542,15 @@ Afrikaans = Lect(
 Zeelandic = Lect(
     name = "Zeelandic",
     ancestor = MiddleDutch,
-    innovations = [toModernDutch, toZeelandic],
-    regions = [SouthwestNetherlands]
+    innovations = [toModernDutch],
+    regions = [Zeeland]
 )
 
 WestFlemish = Lect(
     name = "WestFlemish",
     ancestor = MiddleDutch,
-    innovations = [toModernDutch, toWestFlemish],
-    regions = [Flanders]
+    innovations = [toModernDutch],
+    regions = [WestFlanders]
 )
 
 Limburgish = Lect(

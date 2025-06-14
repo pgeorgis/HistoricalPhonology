@@ -16,6 +16,9 @@ def toLowFranconian(word, **kwargs):
     # /hl, hr, hn, hw/ > /l, r, n, w/
     word.sub_syl('^h(?=[lrnw])', '', description='/hl, hr, hw/ > /l, r, n, w/')
 
+    # /xs/ becomes geminate /ss/
+    word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
+
     # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant)
     if 'NOUN' in word.pos and 'PL' not in word.pos:
         word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
@@ -49,22 +52,30 @@ def toLowFranconian(word, **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{consonants}])w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
+    # /ββ/ > /bb/
+    word.sub('ββ', 'bb')
+    # /β/ > /v/
+    word.sub('β', 'v')
+
     # Unstressed long vowels shortened
     word.sub(rf'(?<!ˈ)([{vowels}])ː', r'\1', description='Unstressed long vowels shortened')
 
     return word
 
-def toLimburgish(word, **kwargs):
+def toMeuseRhenish(word, **kwargs):
     word.set_stage('Old East Low Franconian')
+
+    # /ɑi̯/ > /ɛi̯/ > /ɛː/
+    word.sub('ɑi̯', 'ɛi̯')
+    word.sub('ɛi̯', 'ɛː')
     
-    # /ɑi̯/ > /ɛː/
-    word.sub('ɑi̯', 'ɛː')
-    
-    # /ɑu̯/ > /ou̯/
-    word.sub('ɑu̯', 'ou̯')
+    # /ɑu̯/ > /ɔu̯/
+    word.sub('ɑu̯', 'ɔu̯')
     
     # /eu̯/ > /eː/
     word.sub('eu̯', 'eː')
+    # /iu̯/ > /yː/
+    word.sub('iu̯', 'yː')
     
     # /ɑː/ > /ɒː/
     word.sub('ɑː', 'ɒː')
@@ -74,6 +85,24 @@ def toLimburgish(word, **kwargs):
     
     # /sk/ > /ʃ/ [uncertain when]
     word.sub('sk', 'ʃ', uncertain=True)
+
+    # Voiced and voiceless fricatives are merged:
+    # Voicing assimilates to following phone
+    # Voiceless word finally and before voiceless obstruents (+nasals), else voiced
+    patterns = [
+        r'(?<!θ)θ(?![tpksfθxχlɫnm])',
+        r'(?<!s)s(?![tpksfθxχlɫnm])',
+        r'^x',
+    ]
+    repls = ['ð', 'z', 'ɣ']
+    if not word.in_region(NorthRhine):
+        patterns.extend([r'(?<!f)f(?![tpksfθxχnm])',  r'^h'])
+        repls.extend(['v', 'ɦ'])
+    word.multisub(
+        patterns=patterns,
+        repls=repls,
+        description=f'Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/'
+    )
 
     # Final obstruent devoicing
     devoice_map = defaultdict(lambda x: x+'̥')
@@ -85,35 +114,86 @@ def toLimburgish(word, **kwargs):
         devoice_dict=devoice_map,
         description='Final obstruent devoicing')
 
+    # Loss of gemination
+    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
-    if word.in_region(NorthRhine):
-        word.set_stage('Low Rhenish')
-    else:
-        word.set_stage('Limburgish')
-
-    # /ɔː/ > /u̯o/ ? > /ʊː/
-    word.sub('ɔː', 'ʊː', description='/ɔː/ > /ʊː/')
-
-    # /ou̯/ > /ɔː/ before labials
-    word.sub('ou̯(?=[mbpβvf])', 'ɔː', description='/ou̯/ > /ɔː/ before labials')
-    # /ou̯/ > /u/ (any in-between steps?)
-    word.sub('ou̯', 'u', uncertain=True)
-
-    # /w/ > /β/
-    word.sub('w', 'β')
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
+
+    # Final /ə/ is dropped
+    word.sub('ə$', '', description='Final /ə/ is dropped')
+
+    # Short /u/ lowers to /o/
+    word.sub('u(?!ː|.?̯)', 'o', description='Short /u/ lowers to /o/')
+
+    if word.in_region(NorthRhine):
+        word.set_stage('Low Rhenish')
+    else:
+        word.set_stage('Limburgish')
+
+    # /ɔː/ > /u̯o/ ? > /ʊː~uː/
+    if word.in_region(NorthRhine):
+        word.sub('ɔː', 'uː', description='/ɔː/ > /uː/')
+    else:
+        word.sub('ɔː', 'ʊː', description='/ɔː/ > /ʊː/')
+
+    # /ɔu̯/ > /oː/ > /u/ before dental consonants
+    if word.in_region(NorthRhine):
+        word.sub('ɔu̯(?=[tdnsz])', 'oː', uncertain=True, description='/ɔu̯/ > /oː/ before dental consonants')
+    else: # Limburg:
+        # /ɔu̯/ > /u/ before dental consonants (any in-between steps?)
+        word.sub('ɔu̯(?=[tdnsz])', 'u', uncertain=True, description='/ɔu̯/ > /oː/ > /u/ before dental consonants')
+    # Low Rhenish
+    # /ɔu̯/ > /ɔː/ elsewhere
+    word.sub('ɔu̯', 'ɔː', description='/ɔu̯/ > /ɔː/')
     
+    # Limburg: /yː/ diphthongizes to /œi̯/
+    # except before /r/, where it becomes /øː/
+    if not word.in_region(NorthRhine):
+        word.multisub(
+            patterns=['yː(?=r)' ,'yːj?'],
+            repls=['øː', 'œi̯'],
+            description='/yː/ > /œi̯~øː/'
+        )
+
+    # /w/ > /ʋ~β/
+    if word.in_region(NorthRhine):
+        word.sub('w', 'ʋ')
+    else:
+        word.sub('w', 'β')
+
     # /r/ > /ʀ/
     word.sub('r', 'ʀ')
     
     # Final /ən/ > /ə/
-    word.sub('ən$', 'ə', description='Final /ən/ > /ə/')
+    # Limburgish bu not Low Rhenish
+    if not word.in_region(NorthRhine):
+        word.sub('ən$', 'ə', description='Final /ən/ > /ə/')
+
+    #  /t/ lost following another obstruent in coda
+    word.sub_syl(rf'({[obstruents]})t$', r'\1', description='/t/ lost following another obstruent in coda')
+
+    # Short vowels lower/laxen
+    word.multisub(
+        patterns=[rf'i(?![ː̯]|.̯)',
+                  rf'[y](?![ː̯]|.̯)',
+                  rf'o(?![ː̯]|.̯)',
+                  rf'e(?![ː̯]|.̯)',
+                  ],
+        repls=['ɪ', 'ʏ', 'ɔ', 'ɛ'],
+        description='Short high and mid vowels laxen and/or lower'
+    )
+    
+    # Low Rhenish: /ɪ/ > /e/
+    if word.in_region(NorthRhine):
+        word.sub('ɪ', 'e')
+        word.sub(rf'eː(?![rʀ][tdn])', 'iː')
 
     return word
 
@@ -128,9 +208,6 @@ def toOldDutch(word, **kwargs):
         id='Old Dutch umlaut',
         description='Old Dutch umlaut: /ɑ/ > /ɛ/ when /j/ follows in the next syllable'
     )
-
-    # /β/ > /v/
-    word.sub('β', 'v')
 
     # /-(j)ɑn/ verbal suffix simplifies to /-jen/
     if 'VERB' in word.pos:
@@ -208,9 +285,6 @@ def toMiddleDutch(word, **kwargs):
 
     # Intervocalic /h/ is deleted
     word.sub(fr'([{vowels}][ː̯̃]?)h(ˈ?[{vowels}])', r'\1\2', description='Intervocalic /h/ is deleted')
-
-    # /xs/ becomes geminate /ss/
-    word.sub('xs', 'ss', description='/xs/ becomes geminate /ss/')
 
     # /l/ darkens to /ɫ/ between a back vowel and a dental consonant
     word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
@@ -556,7 +630,7 @@ WestFlemish = Dialect(
 Limburgish = Lect(
     name = "Limburgish",
     ancestor = ProtoLowFranconian,
-    innovations = [toLimburgish],
+    innovations = [toMeuseRhenish],
     regions = [MeuseRhine]
 )
 

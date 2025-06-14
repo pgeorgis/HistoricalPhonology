@@ -44,7 +44,7 @@ Westphalia = Region('Westphalia', macroregions=[LowerGermany])
 Eastphalia = Region('Eastphalia', macroregions=[LowerGermany])
 Schleswig = Region('Schleswig', macroregions=[LowerGermany])
 NortheastGermany = Region('NortheastGermany', macroregions=[LowerGermany])
-# Central Germany
+# Central Germany and associated regions
 CentralGermany = Region('Central Germany')
 EastCentralGermany = Region('East Central Germany', macroregions=[CentralGermany])
 EasternEurope = Region('Eastern Europe', macroregions=[EastCentralGermany])
@@ -55,9 +55,10 @@ NorthRhine = Region('North Rhine', macroregions=[WestCentralGermany])
 CentralRhine = Region('Central Rhine', macroregions=[NorthRhine])
 SouthRhine = Region('South Rhine', macroregions=[WestCentralGermany])
 Pennsylvania = Region('Pennsylvania', macroregions=[SouthRhine])
-# Upper Germany
+# Upper Germany and surrounding regions
 UpperGermany = Region('Upper Germany')
 Bavaria = Region('Bavaria', macroregions=[UpperGermany])
 Austria = Region('Austria', macroregions=[Bavaria])
 Swabia = Region('Swabia', macroregions=[UpperGermany])
+Alsace = Region('Alsace', macroregions=[UpperGermany])
 Switzerland = Region('Switzerland', macroregions=[UpperGermany])

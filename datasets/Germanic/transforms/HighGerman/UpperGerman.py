@@ -7,26 +7,7 @@ from phonUtils.phonTransforms import degeminate
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
-from datasets.Germanic.transforms.regions import UpperGermany, Swabia, Switzerland, Bavaria
-
-
-def toUpperGerman(word, **kwargs):
-    word.set_stage('Upper German')
-
-    word.sub('w', 'ʋ')
-
-    if not word.in_region(Switzerland):
-        # /xs/ > /ks/
-        word.sub('xs', 'ks')
-    
-    # Loss of voicing distinction on stops and fricatives
-    word.multisub(
-        patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v'],
-        repls=['b̥', 'd̥', 'ɡ̊', 'f'],
-        description='Loss of voicing distinction on stops'
-    )
-
-    return word
+from datasets.Germanic.transforms.regions import Switzerland, Alsace, Swabia, Bavaria, Austria
 
 
 def toBavarian(word, pos='', **kwargs):
@@ -422,27 +403,27 @@ def toSwissGerman(word, pos='', **kwargs):
 SwissGerman = Lect(
     name = "Swiss German",
     ancestor = EarlyNewHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toSwissGerman],
+    innovations = [toAlemannic, toSwissGerman],
     regions = [Switzerland]
 )
 
 Alsatian = Lect(
     name = "Alsatian",
     ancestor = EarlyNewHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toAlsatian],
-    regions = [UpperGermany]
+    innovations = [toAlemannic, toAlsatian],
+    regions = [Alsace]
 )
 
 Swabian = Lect(
     name = "Swabian",
     ancestor = EarlyNewHighGerman,
-    innovations = [toUpperGerman, toAlemannic, toSwabian],
+    innovations = [toAlemannic, toSwabian],
     regions = [Swabia]
 )
 
 Bavarian = Lect(
     name = "Bavarian",
     ancestor = EarlyNewHighGerman,
-    innovations = [toUpperGerman, toNewHighGerman, toBavarian],
+    innovations = [toNewHighGerman, toBavarian],
     regions = [Bavaria]
 )

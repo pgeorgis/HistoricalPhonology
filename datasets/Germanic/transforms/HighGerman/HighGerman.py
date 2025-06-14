@@ -19,7 +19,7 @@ def GermanRVocalization(word, target='ɐ'):
     return word
 
 
-def toOldHighGerman(word, pos='', **kwargs):
+def toOldHighGerman(word, **kwargs):
     word.set_stage('Old High German', add_regions=word.regions)
 
     # Loss of nasal vowels
@@ -267,7 +267,7 @@ def toOldHighGerman(word, pos='', **kwargs):
     return word
 
 
-def toMiddleHighGerman(word, pos='', **kwargs):
+def toMiddleHighGerman(word, **kwargs):
     word.set_stage('Middle High German')
 
     # /sk/ > /ʃʃ/ in all positions
@@ -368,7 +368,7 @@ def toMiddleHighGerman(word, pos='', **kwargs):
     return word
 
 
-def toEarlyNewHighGerman(word, pos='', **kwargs):
+def toEarlyNewHighGerman(word, **kwargs):
     word.set_stage('Early New High German')
     word.end_rule('High German umlaut')
     # /ə/ > /i/ adjacent to palatals/velars
@@ -430,11 +430,26 @@ def toEarlyNewHighGerman(word, pos='', **kwargs):
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')
-    
+
+    if word.in_region(UpperGermany) and not word.in_region(EastCentralGermany):
+
+        word.sub('w', 'ʋ')
+
+        if not word.in_region(Switzerland):
+            # /xs/ > /ks/
+            word.sub('xs', 'ks')
+        
+        # Loss of voicing distinction on stops and fricatives
+        word.multisub(
+            patterns=['b(?![̥̊])', 'd(?![̥̊])', 'ɡ(?![̥̊])', 'v'],
+            repls=['b̥', 'd̥', 'ɡ̊', 'f'],
+            description='Loss of voicing distinction on stops'
+        )    
+
     return word
 
 
-def toNewHighGerman(word, pos='', **kwargs):
+def toNewHighGerman(word, **kwargs):
     word.set_stage('New High German')
 
     # /mb/ simplifies to /mm/

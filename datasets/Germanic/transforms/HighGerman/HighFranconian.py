@@ -7,7 +7,6 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
-from datasets.Germanic.transforms.HighGerman.UpperGerman import toUpperGerman
 from datasets.Germanic.transforms.regions import UpperGermany, CentralGermany, EastCentralGermany
 
 
@@ -220,7 +219,7 @@ def toStandardGerman(word, pos='', **kwargs):
 EastFranconian = Lect(
     name = "East Franconian",
     ancestor = EarlyNewHighGerman,
-    innovations = [toUpperGerman, toNewHighGerman, toHighFranconian, toEastFranconian],
+    innovations = [toNewHighGerman, toHighFranconian, toEastFranconian],
     regions = [CentralGermany, UpperGermany]
 )
 

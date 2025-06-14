@@ -53,17 +53,16 @@ ancestral_tree = {
                     'name': 'Middle French',
                     'lect': MiddleFrench,
                     'descendants': {
-                        'Québécois French': Quebecois,
-                        'French': {
-                            'name': 'French',
-                            'lect': ModernFrench,
+                        'Early Modern French': {
                             'descendants': {
-                                'Haitian Creole': HaitianCreole
-                            }
-                        }
-                    }
-                }
-            }
+                                'Québécois French': Quebecois,  
+                                'French': ModernFrench,  
+                                'Haitian Creole': HaitianCreole,  
+                            },
+                        },
+                    },
+                },
+            },
         },
         'Auvergnat': Auvergnat,
         'Provençal': Provencal,

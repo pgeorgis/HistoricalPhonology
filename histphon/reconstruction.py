@@ -9,15 +9,15 @@ logger = logging.getLogger(__name__)
 
 
 class Region:
-    def __init__(self, name, macroregion=None):
+    def __init__(self, name, macroregions=None):
         self.name = name
         self.regions = []
-        self.macroregion = macroregion
+        self.macroregions = macroregions if macroregions else []
         self.compile_regions()
 
     def compile_regions(self):
-        if self.macroregion is not None:
-            self.regions.extend(self.macroregion.regions)
+        for region in self.macroregions:
+            self.regions.extend(region.regions)
         self.regions.append(self)
         self.regions.append(self.name)
 

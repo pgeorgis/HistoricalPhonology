@@ -6,7 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.p
 from phonUtils.phonTransforms import degeminate
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from datasets.Romance.transforms.regions import Alps, Iberia, Italy, Liguria
+from datasets.Romance.transforms.regions import Alps, Gaul, Iberia, Italy, Liguria
 
 def ItaloWesternRomance(word, regions=[], **kwargs):
 
@@ -121,7 +121,7 @@ def WesternRomance(word, regions=[], **kwargs):
 
     #First unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels except /a/ when pretonic
     exception = [r'[^ˈaeɛioɔu̯ːwj]{4,}', r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]', r'[kɡ]r[mn]', r's[bdɡ]', '.+ʲ[^ˈaeɛioɔu]', r'[vð]n']
-    if word.in_region(Iberia):
+    if word.in_region(Iberia) and not word.in_region(Gaul):
         exception.extend([r'rbr'])
     word.multisub(
         patterns=[

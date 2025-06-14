@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import plosives, liquids, nasals
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
 from datasets.Germanic.transforms.regions import Switzerland, Alsace, Swabia, Bavaria, Austria
@@ -426,4 +426,10 @@ Bavarian = Lect(
     ancestor = EarlyNewHighGerman,
     innovations = [toNewHighGerman, toBavarian],
     regions = [Bavaria]
+)
+
+Viennese = Dialect(
+    Bavarian,
+    name = "Viennese",
+    regions = [Austria]
 )

@@ -2,12 +2,12 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
-from datasets.Romance.transforms.regions import NorthSardinia, Nuoro, SouthSardinia
+from datasets.Romance.transforms.regions import Sardinia, NorthSardinia, Nuoro, SouthSardinia
 
-def Sardinian(word, regions=[], **kwargs):
+def toSardinian(word, **kwargs):
     word.set_stage('Sardinian')
 
     # /ŋ/ assimilates in place to adjacent consonants
@@ -164,23 +164,27 @@ def Sardinian(word, regions=[], **kwargs):
 
     return word
 
-Nuorese = Lect(
-    name = "Nuorese",
+Sardinian = Lect(
+    name = "Sardinian",
     ancestor = ProtoRomance,
-    innovations = [Sardinian],
+    innovations = [toSardinian],
+    regions = [Sardinia]
+)
+
+Nuorese = Dialect(
+    Sardinian,
+    name = "Nuorese",
     regions = [Nuoro]
 )
 
-Logudorese = Lect(
+Logudorese = Dialect(
+    Sardinian,
     name = "Logudorese",
-    ancestor = ProtoRomance,
-    innovations = [Sardinian],
     regions = [NorthSardinia]
 )
 
-Campidanese = Lect(
+Campidanese = Dialect(
+    Sardinian,
     name = "Campidanese",
-    ancestor = ProtoRomance,
-    innovations = [Sardinian],
     regions = [SouthSardinia]
 )

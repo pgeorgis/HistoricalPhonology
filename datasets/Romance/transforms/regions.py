@@ -18,13 +18,21 @@ Corsica = Region('Corsica', macroregions=[Italy])
 Sardinia = Region('Sardinia', macroregions=[Corsica]) # TODO this should be revised
 
 # GAUL
-Alps = Region(name='Alps')
-Occitania = Region(name='Occitania')
-Wallonia = Region(name='Wallonia')
-Paris = Region(name='Paris')
-Quebec = Region(name='Québec')
-Caribbean = Region(name='Caribbean')
+Gaul = Region(name='Gaul')
+Alps = Region(name='Alps', macroregions=[Gaul])
+Occitania = Region(name='Occitania', macroregions=[Gaul])
+Lengadoc = Region(name='Lengadoc', macroregions=[Occitania])
+Provence = Region(name='Provence', macroregions=[Occitania])
+Auvergne = Region(name='Auvergne', macroregions=[Occitania])
+Gascony = Region(name='Gascony', macroregions=[Occitania])
+Wallonia = Region(name='Wallonia', macroregions=[Gaul])
+Francia = Region(name='Francia', macroregions=[Gaul])
+Paris = Region(name='Paris', macroregions=[Francia])
+Quebec = Region(name='Québec', macroregions=[Francia])
+Caribbean = Region(name='Caribbean', macroregions=[Paris])
 
 # IBERIA
 Iberia = Region(name='Iberia')
+Catalonia = Region(name='Catalonia', macroregions=[Iberia])
+Valencia = Region(name='Valencia', macroregions=[Catalonia])
 Brazil = Region(name='Brazil', macroregions=[Iberia])

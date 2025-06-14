@@ -107,7 +107,7 @@ def ContinentalRomance(word, **kwargs):
 
     return word
 
-# Define lects
+
 ProtoRomance = Lect(
     name = "Proto-Romance",
     innovations = [VulgarLatin2ProtoRomance]

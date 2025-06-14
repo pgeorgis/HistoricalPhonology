@@ -4,7 +4,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import Iberia, Brazil
 
@@ -826,9 +826,8 @@ Portuguese = Lect(
     innovations = [GaPt2Portuguese],
 )
 
-BrazilianPortuguese = Lect(
-    name = "Portuguese",
-    ancestor = GalicianPortuguese,
-    innovations = [GaPt2Portuguese],
+BrazilianPortuguese = Dialect(
+    Portuguese,
+    name = "Brazilian Portuguese",
     regions = [Brazil]
 )

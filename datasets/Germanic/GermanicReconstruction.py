@@ -8,10 +8,10 @@ from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, F
 from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
                                                        Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
-from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, BritishEnglish, AmericanEnglish, Scots
+from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
 from transforms.Ingvaeonic.LowGerman import OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
-from transforms.LowFranconian import Dutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
+from transforms.LowFranconian import ModernDutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
 from transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
 from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
 from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
@@ -62,7 +62,7 @@ ancestral_tree = {
                 'name': 'Middle English',
                 'lect': MiddleEnglish,
                 'descendants': {
-                    'English': BritishEnglish,
+                    'English': ModernEnglish,
                     'American English': AmericanEnglish,
                     'Scots': Scots,
                 }
@@ -109,7 +109,7 @@ ancestral_tree = {
                             'name': 'Middle Dutch',
                             'lect': MiddleDutch,
                             'descendants': {
-                                'Dutch': Dutch,
+                                'Dutch': ModernDutch,
                                 'Afrikaans': Afrikaans,
                                 'Zeelandic': Zeelandic,
                                 'West Flemish': WestFlemish,

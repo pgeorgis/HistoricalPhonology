@@ -5,8 +5,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, shiftStress
 from histphon.constants import consonants
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from transforms.CommonSlavic import CommonSlavic, TransformYers, slavic_devoice_dict
+from transforms.regions import Croatia, Serbia
 
 def toSouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
@@ -487,8 +488,8 @@ def toChakavian(word, **kwargs):
 
     return word
 
-def toShtokavian(word, regions=[], **kwargs):
-    word.set_stage('Štokavian')
+def toNeoShtokavian(word, **kwargs):
+    word.set_stage('Neo-Štokavian')
 
     # /c/ > /ʨ/
     word.sub('c', 'ʨ')
@@ -514,19 +515,18 @@ def toShtokavian(word, regions=[], **kwargs):
     #     repls=['ʎ', 'ɲ'],
     #     description='/lj, nj/ sequences merged with /ʎ, ɲ/'
     # )
-
-    return word
-
-def toCroatian(word, yat_reflex='IJE', **kwargs):
-
+    yat_reflex = word.kwargs.get('yat_reflex', 'IJE')
     if yat_reflex.strip().upper() not in {'IJE', 'E', 'I'}:
         raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", or "I", not {yat_reflex} !')
-
     yat_reflex = yat_reflex.strip().upper()
-    if yat_reflex != 'IJE':
-        word.set_stage(f'Croatian ({yat_reflex[0]}{yat_reflex[1:].lower()}kavian)')
-    else:
+    if yat_reflex == 'IJE' and word.in_region(Croatia):
         word.set_stage(f'Standard Croatian')
+    elif word.in_region(Croatia):
+        word.set_stage(f'Croatian ({yat_reflex.title()}kavian)')
+    elif yat_reflex == 'E' and word.in_region(Serbia):
+        word.set_stage(f'Standard Serbian')
+    elif word.in_region(Serbia):
+        word.set_stage(f'Serbian ({yat_reflex.title()}kavian)')
 
     # Yat <ě> reflex
     # Ijekavian: /ɛ/ > /je/
@@ -535,34 +535,15 @@ def toCroatian(word, yat_reflex='IJE', **kwargs):
         word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ > /(j)e/')
     # Ekavian: /ɛ/ > /e/, Ikavian /ɛ/ > /i/
     else:
-        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
+        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex.title()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
+
+
+    if word.in_region(Serbia):
+        # /l/ lost in syllable coda following /o, u/
+        word.sub_syl(r'([uo][̂̌]?)ː?l$', r'\1ː', syl_type="CLOSED", description="/l/ lost in syllable coda following /o, u/")
 
     return word
 
-def toSerbian(word, yat_reflex='E', **kwargs):
-
-    if yat_reflex.upper() not in {'IJE', 'E'}:
-        raise AssertionError(f'Error: value of arg yat_reflex must be one of "IJE", "E", not {yat_reflex} !')
-
-    yat_reflex = yat_reflex.strip().upper()
-    if yat_reflex != 'E':
-        word.set_stage(f'Serbian ({yat_reflex[0]}{yat_reflex[1:].lower()}kavian)')
-    else:
-        word.set_stage(f'Standard Serbian')
-
-    # Yat <ě> reflex
-    # Ijekavian: /ɛ/ > /je/
-    if yat_reflex == 'IJE':
-        word.sub('(?<![ʲʎɲ])ɛ', 'je', description='Ijekavian: yat of yat <ě> /ɛ/ > /je/')
-        word.sub('(?<=[ʲʎɲ])ɛ', 'e', description='Ijekavian: reflex of yat <ě> /ɛ/ > /(j)e/')
-    # Ekavian: /ɛ/ > /e/
-    else:
-        word.sub(f'ʲ?ɛ', yat_reflex.lower(), description=f'{yat_reflex[0]}{yat_reflex[1:].lower()}kavian:  reflex of yat <ě> /ɛ/ > /{yat_reflex.lower()}/')
-
-    # /l/ lost in syllable coda following /o, u/
-    word.sub_syl(r'([uo][̂̌]?)ː?l$', r'\1ː', syl_type="CLOSED", description="/l/ lost in syllable coda following /o, u/")
-
-    return word
 
 ProtoSouthSlavic = Lect(
     name = "Proto-South Slavic",
@@ -579,31 +560,35 @@ Slovenian = Lect(
 Kajkavian = Lect(
     name = 'Kajkavian',
     ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toKajkavian]
+    innovations = [toSouthwestSlavic, toKajkavian],
+    regions = [Croatia]
 )
 
 Chakavian = Lect(
     name = 'Čakavian',
     ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toShtokavianChakavian, toChakavian]
+    innovations = [toSouthwestSlavic, toShtokavianChakavian, toChakavian],
+    regions = [Croatia]
 )
 
-Shtokavian = Lect(
+NeoShtokavian = Lect(
     name = 'Štokavian',
     ancestor = ProtoSouthSlavic,
-    innovations = [toSouthwestSlavic, toShtokavianChakavian, toShtokavian]
+    innovations = [toSouthwestSlavic, toShtokavianChakavian, toNeoShtokavian]
 )
 
-StandardCroatian = Lect(
+StandardCroatian = Dialect(
+    NeoShtokavian,
     name = 'Standard Croatian',
-    ancestor = Shtokavian,
-    innovations = [toCroatian] # TODO change to region
+    regions = [Croatia],
+    yat_reflex = 'IJE'
 )
 
-StandardSerbian = Lect(
+StandardSerbian = Dialect(
+    NeoShtokavian,
     name = 'Standard Serbian',
-    ancestor = Shtokavian,
-    innovations = [toSerbian] # TODO change to region
+    regions = [Serbia],
+    yat_reflex = 'E'
 )
 
 OldChurchSlavonic = Lect(

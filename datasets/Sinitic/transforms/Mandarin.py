@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.EarlySinitic import LateMiddleChinese
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, tonemes
 from transforms.regions import Beijing, Sichuan
 
@@ -125,9 +125,8 @@ Mandarin = Lect(
     regions=[Beijing]
 )
 
-Sichuanese = Lect(
+Sichuanese = Dialect(
+    Mandarin,
     name = "Sichuanese Mandarin",
-    ancestor = LateMiddleChinese,
-    innovations = [MC2Mandarin],
     regions=[Sichuan]
 )

@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
@@ -320,8 +320,12 @@ def toModernEnglish(word, pos='', **kwargs):
 
     # /r/ becomes alveolar approximant /ɹ/
     word.sub('r', 'ɹ')
+    
+    # Regional variants beyond 1850
+    if word.in_region(America):
+        return toAmericanEnglish(word, **kwargs)
 
-    return word
+    return toBritishEnglish(word, **kwargs)
 
 
 def toBritishEnglish(word, pos='', **kwargs):
@@ -353,7 +357,7 @@ def toBritishEnglish(word, pos='', **kwargs):
     return word
 
 
-def toAmericanEnglish(word, pos='', **kwargs):
+def toAmericanEnglish(word, **kwargs):
     word.set_stage('American English')
 
     # /ʍ/ merged with /w/
@@ -478,15 +482,14 @@ Scots = Lect(
     regions = [Scotland]
 )
 
-BritishEnglish = Lect(
-    name = "British English",
+ModernEnglish = Lect(
+    name = "Modern (British) English",
     ancestor = MiddleEnglish,
-    innovations = [toLateMiddleEnglish, toModernEnglish, toBritishEnglish],
+    innovations = [toLateMiddleEnglish, toModernEnglish]
 )
 
-AmericanEnglish = Lect(
+AmericanEnglish = Dialect(
+    ModernEnglish,
     name = "American English",
-    ancestor = MiddleEnglish,
-    innovations = [toLateMiddleEnglish, toModernEnglish, toAmericanEnglish],
     regions = [America],
 )

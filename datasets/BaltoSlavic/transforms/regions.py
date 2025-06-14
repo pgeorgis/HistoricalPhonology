@@ -10,3 +10,5 @@ NortheastSlavic = Region(name = 'Northeast Slavic', macroregions=[NorthSlavic])
 # TODO: can make Southeast/Southwest Slavic into regions within South Slavic?
 # TODO: can make Czech/Slovak as region within West Slavic?
 LechiticSorbian = Region(name = 'Lechitic-Sorbian', macroregions=[NorthSlavic]) # TODO: region for now, can be a Lect later
+Croatia = Region(name='Croatia')
+Serbia = Region(name='Serbia')

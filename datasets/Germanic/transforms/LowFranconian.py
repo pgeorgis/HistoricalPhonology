@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.regions import SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthAfrica
@@ -526,30 +526,28 @@ MiddleDutch = Lect(
     innovations = [toMiddleDutch]
 )
 
-Dutch = Lect(
-    name = "Dutch",
+ModernDutch = Lect(
+    name = "Modern Dutch",
     ancestor = MiddleDutch,
     innovations = [toModernDutch]
 )
 
 Afrikaans = Lect(
     name = "Afrikaans",
-    ancestor = MiddleDutch,
-    innovations = [toModernDutch, toAfrikaans],
+    ancestor = ModernDutch,
+    innovations = [toAfrikaans],
     regions = [SouthAfrica]
 )
 
-Zeelandic = Lect(
+Zeelandic = Dialect(
+    ModernDutch,
     name = "Zeelandic",
-    ancestor = MiddleDutch,
-    innovations = [toModernDutch],
     regions = [Zeeland]
 )
 
-WestFlemish = Lect(
-    name = "WestFlemish",
-    ancestor = MiddleDutch,
-    innovations = [toModernDutch],
+WestFlemish = Dialect(
+    ModernDutch,
+    name = "West Flemish",
     regions = [WestFlanders]
 )
 

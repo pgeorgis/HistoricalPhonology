@@ -5,7 +5,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
@@ -302,37 +302,38 @@ MiddleLowGerman = Lect(
     innovations = [toMiddleLowGerman],
 )
 
-NorthernLowSaxon = Lect(
-    name = "Northern Low Saxon",
+ModernLowGerman = Lect(
+    name="Modern Low German",
     ancestor = MiddleLowGerman,
     innovations = [toModernLowGerman],
-    regions=[Schleswig]
 )
 
-Westphalian = Lect(
-    name="Westphalian",
-    ancestor = MiddleLowGerman,
-    innovations=[toModernLowGerman],
-    regions=[Westphalia]
+NorthernLowSaxon = Dialect(
+    ModernLowGerman,
+    name = "Northern Low Saxon",
+    regions=[Schleswig],
 )
 
-Eastphalian = Lect(
-    name="Eastphalian",
-    ancestor = MiddleLowGerman,
-    innovations=[toModernLowGerman],
-    regions=[Eastphalia]
+Westphalian = Dialect(
+    ModernLowGerman,
+    name = "Westphalian",
+    regions=[Westphalia],
 )
 
-EastLowGerman = Lect(
-    name="East Low German",
-    ancestor = MiddleLowGerman,
-    innovations=[toModernLowGerman],
-    regions=[NortheastGermany]
+Eastphalian = Dialect(
+    ModernLowGerman,
+    name = "Eastphalian",
+    regions=[Eastphalia],
 )
 
-EastFrisianLowSaxon = Lect(
-    name="East Frisian Low Saxon",
-    ancestor = MiddleLowGerman,
-    innovations=[toModernLowGerman],
-    regions=[EastFrisia]
+EastLowGerman = Dialect(
+    ModernLowGerman,
+    name = "East Low German",
+    regions=[NortheastGermany],
+)
+
+EastFrisianLowSaxon = Dialect(
+    ModernLowGerman,
+    name = "East Frisian Low Saxon",
+    regions = [EastFrisia],
 )

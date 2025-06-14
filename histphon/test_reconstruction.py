@@ -132,8 +132,8 @@ def test_forms(lect_name,
                log_outdir,
                trace_correct_from_oldest_only=False,
                warn_unused=False,
-               dist_func=levenshtein_distance,
-               **kwargs):
+               dist_func=levenshtein_distance
+               ):
     lect_label = re.sub(' ', '', lect_name)
     lect_log_outdir = os.path.join(log_outdir, lect_label)
     os.makedirs(lect_log_outdir, exist_ok=True)
@@ -158,7 +158,7 @@ def test_forms(lect_name,
         for key, data in ancestor_data.items():
             concept, _, etymonOrth, etymonPhon, pos_tag = key
             if lect_name in data:
-                reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag, **kwargs)
+                reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag)
                 hyp = reflex.form
                 refs = data[lect_name]
                 phonRefs = [pair[-1] for pair in refs]

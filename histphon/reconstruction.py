@@ -28,6 +28,7 @@ class Lect:
         ancestor=None,
         innovations=[],
         regions=[],
+        **kwargs,
         ):
         self.name = name
 
@@ -45,6 +46,7 @@ class Lect:
         # Innovations: list of additional sound change transformations (functions) to apply,
         # specific to this lect, after inheriting ancestors' sound changes
         self.innovations = innovations
+        self.kwargs = kwargs
 
         # Compile all ancestral sound changes and regional variations into a single recipe
         self.recipe = self.compile_recipe()
@@ -117,11 +119,31 @@ class Lect:
 
     def reflex(self, form, start_from=None, pos='', **kwargs):
         if isinstance(form, str):
-            form = Reflex(form, pos=pos, regions=self.regions, **kwargs)
+            form = Reflex(form, pos=pos, regions=self.regions, **self.kwargs)
         return self.recipe(form, start_from=start_from, **kwargs)
 
+
+class Dialect(Lect):
+    """Create a clone of another Lect with optionally differing regions and/or innovations."""
+
+    def __init__(self,
+                 other_lect: Lect,
+                 name: str,
+                 regions: list | None = None,
+                 innovations: list | None = None,
+                 **kwargs,
+                 ):
+        super().__init__(
+            name=name,
+            ancestor=other_lect.ancestor,
+            innovations=innovations if innovations else other_lect.innovations,
+            regions=regions if regions else other_lect.regions,
+            **kwargs
+        )
+
+
 class Reflex:
-    def __init__(self, form, pos='', regions=None):
+    def __init__(self, form, pos='', regions=None, **kwargs):
         self.form = form
         self.forms = [form]
         self.etymon = self.forms[0]
@@ -137,6 +159,7 @@ class Reflex:
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         self.regions = set(regions) if regions else set()
+        self.kwargs = kwargs
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:

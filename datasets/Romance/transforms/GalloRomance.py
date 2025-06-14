@@ -4,10 +4,10 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import finalDevoicing, degeminate, shiftStress
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
-from datasets.Romance.transforms.regions import Paris, Quebec, Caribbean, Wallonia, Occitania, Alps
+from datasets.Romance.transforms.regions import Paris, Quebec, Caribbean, Wallonia, Occitania, Lengadoc, Provence, Auvergne, Gascony, Catalonia, Valencia, Alps
 
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
@@ -1853,38 +1853,45 @@ OldOccitan = Lect(
     regions = [Occitania]
 )
 
-Lengadocian = Lect(
+Occitan = Lect(
+    name = 'Occitan',
+    ancestor = OldOccitan,
+    innovations = [Old2ModernOccitan]
+)
+
+Lengadocian = Dialect(
+    Occitan,
     name = "Lengadocian",
-    ancestor = OldOccitan,
-    innovations = [Old2ModernOccitan]
+    regions = [Lengadoc]
 )
 
-Provencal = Lect(
+Provencal = Dialect(
+    Occitan,
     name = "Provençal",
-    ancestor = OldOccitan,
-    innovations = [Old2ModernOccitan]
+    regions = [Provence]
 )
 
-Auvergnat = Lect(
+Auvergnat = Dialect(
+    Occitan,
     name = "Auvergnat",
-    ancestor = OldOccitan,
-    innovations = [Old2ModernOccitan]
+    regions = [Auvergne]
 )
 
-Gascon = Lect(
+Gascon = Dialect(
+    Occitan,
     name = "Gascon",
-    ancestor = OldOccitan,
-    innovations = [Old2ModernOccitan]
+    regions = [Gascony]
 )
 
 Catalan = Lect(
     name = "Catalan",
     ancestor = OldOccitan,
-    innovations = [OccitanoRomance2Catalan]
+    innovations = [OccitanoRomance2Catalan],
+    regions = [Catalonia],
 )
 
-Valencian = Lect(
+Valencian = Dialect(
+    Catalan,
     name = "Valencian",
-    ancestor = OldOccitan,
-    innovations = [OccitanoRomance2Catalan]
+    regions = [Valencia]
 )

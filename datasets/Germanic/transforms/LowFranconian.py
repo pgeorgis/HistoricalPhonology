@@ -521,3 +521,9 @@ Limburgish = Lect(
     ancestor = ProtoLowFranconian,
     innovations = [toLimburgish]
 )
+
+LowRhenish = Lect(
+    name = "Low Rhenish",
+    ancestor = ProtoLowFranconian,
+    innovations = [toLimburgish]
+)

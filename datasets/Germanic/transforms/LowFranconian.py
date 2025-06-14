@@ -8,7 +8,7 @@ from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.regions import SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthAfrica
+from datasets.Germanic.transforms.regions import SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthAfrica, MeuseRhine, NorthRhine
 
 def toLowFranconian(word, **kwargs):
     word.set_stage('Old Low Franconian', add_regions=word.regions)
@@ -87,8 +87,10 @@ def toLimburgish(word, **kwargs):
 
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
-
-    word.set_stage('Limburgish')
+    if word.in_region(NorthRhine):
+        word.set_stage('Low Rhenish')
+    else:
+        word.set_stage('Limburgish')
 
     # /ɔː/ > /u̯o/ ? > /ʊː/
     word.sub('ɔː', 'ʊː', description='/ɔː/ > /ʊː/')
@@ -554,11 +556,12 @@ WestFlemish = Dialect(
 Limburgish = Lect(
     name = "Limburgish",
     ancestor = ProtoLowFranconian,
-    innovations = [toLimburgish]
+    innovations = [toLimburgish],
+    regions = [MeuseRhine]
 )
 
-LowRhenish = Lect(
+LowRhenish = Dialect(
+    Limburgish,
     name = "Low Rhenish",
-    ancestor = ProtoLowFranconian,
-    innovations = [toLimburgish]
+    regions = [NorthRhine]
 )

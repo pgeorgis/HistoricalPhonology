@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
+from transforms.EarlyGermanic import ProtoNorthWestGermanic, ProtoWestGermanic
 from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, Nynorsk
 from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
@@ -25,130 +26,141 @@ ancestral_tree = {
     "name": "Proto-Germanic",
     "descendants": {
         'Gothic': Gothic,
-        'Proto-Norse': {
-            'descendants': [
-                {
-                    'name': 'Old West Norse',
-                    'lect': OldWestNorse,
-                    'descendants': {
-                        'Icelandic': Icelandic,
-                        'Faroese': Faroese,
-                        'Nynorsk Norwegian': Nynorsk,
-                    }
-                },
-                {
-                    'name': 'Old East Norse',
-                    'descendants': {
-                        'Elfdalian': Elfdalian,
-                        'Swedish': Swedish,
-                        'Old Danish': {
+        'Proto-Northwest Germanic': {
+            'lect': ProtoNorthWestGermanic,
+            'descendants': {
+                'Proto-Norse': {
+                    'descendants': [
+                        {
+                            'name': 'Old West Norse',
+                            'lect': OldWestNorse,
                             'descendants': {
-                                'Danish': Danish,
-                                'South Jutlandic': SouthJutlandic,
-                                'West Jutlandic': WestJutlandic,
-                                'East Jutlandic': EastJutlandic,
-                                'Bokmål Norwegian': Bokmal,
+                                'Icelandic': Icelandic,
+                                'Faroese': Faroese,
+                                'Nynorsk Norwegian': Nynorsk,
+                            }
+                        },
+                        {
+                            'name': 'Old East Norse',
+                            'descendants': {
+                                'Elfdalian': Elfdalian,
+                                'Swedish': Swedish,
+                                'Old Danish': {
+                                    'descendants': {
+                                        'Danish': Danish,
+                                        'South Jutlandic': SouthJutlandic,
+                                        'West Jutlandic': WestJutlandic,
+                                        'East Jutlandic': EastJutlandic,
+                                        'Bokmål Norwegian': Bokmal,
+                                    }
+                                }
+                                
                             }
                         }
-                        
-                    }
-                }
-            ]
-        },
-        'English': {
-            'name': 'Old English',
-            'lect': OldEnglish,
-            'descendants': {
-                'name': 'Middle English',
-                'lect': MiddleEnglish,
-                'descendants': {
-                    'English': ModernEnglish,
-                    'American English': AmericanEnglish,
-                    'Scots': Scots,
-                }
-            }
-        },
-        'Frisian': {
-            'name': 'Proto-Frisian',
-            'descendants': [
-                {
-                    'name': 'Old Frisian',
-                    'lect': OldFrisian,
-                    'descendants': {
-                        'West Frisian': WestFrisian,
-                        'Saterland Frisian': SaterlandFrisian,
-                        'Mainland North Frisian': MainlandNorthFrisian,  # Mooring
-                    }
+                    ]
                 },
-                {
-                    'name': 'Insular North Frisian',
-                    'lect': InsularNorthFrisian,  # Söl'ring
-                    'descendants': {},
-                }
-            ]
-        },
-        'Low German': {
-            'name': 'Old Saxon',
-            'lect': OldSaxon,
-            'descendants': {
-                'East Frisian Low Saxon': EastFrisianLowSaxon,
-                'Westphalian': Westphalian, # Münsterländisch
-                'Eastphalian': Eastphalian, # Raum Hannover
-                'Northern Low Saxon': NorthernLowSaxon, # Schleswigian (Schleswigsch)
-                'Mecklenburgisch-Vorpommersch': EastLowGerman,
-            }
-        },
-        'Low Frankish': {
-            'name': 'Old Frankish',
-            'descendants': [
-                {
-                    'name': 'Old Dutch',
-                    'lect': OldDutch,
+                'Proto-West Germanic': {
+                    'lect': ProtoWestGermanic,
+                    'name': 'Proto-West Germanic',
                     'descendants': {
-                        'Middle Dutch': {
-                            'name': 'Middle Dutch',
-                            'lect': MiddleDutch,
+                        'English': {
+                            'name': 'Old English',
+                            'lect': OldEnglish,
                             'descendants': {
-                                'Dutch': ModernDutch,
-                                'Afrikaans': Afrikaans,
-                                'Zeelandic': Zeelandic,
-                                'West Flemish': WestFlemish,
+                                'name': 'Middle English',
+                                'lect': MiddleEnglish,
+                                'descendants': {
+                                    'English': ModernEnglish,
+                                    'American English': AmericanEnglish,
+                                    'Scots': Scots,
+                                }
+                            }
+                        },
+                        'Frisian': {
+                            'name': 'Proto-Frisian',
+                            'descendants': [
+                                {
+                                    'name': 'Old Frisian',
+                                    'lect': OldFrisian,
+                                    'descendants': {
+                                        'West Frisian': WestFrisian,
+                                        'Saterland Frisian': SaterlandFrisian,
+                                        'Mainland North Frisian': MainlandNorthFrisian,  # Mooring
+                                    }
+                                },
+                                {
+                                    'name': 'Insular North Frisian',
+                                    'lect': InsularNorthFrisian,  # Söl'ring
+                                    'descendants': {},
+                                }
+                            ]
+                        },
+                        'Low German': {
+                            'name': 'Old Saxon',
+                            'lect': OldSaxon,
+                            'descendants': {
+                                'East Frisian Low Saxon': EastFrisianLowSaxon,
+                                'Westphalian': Westphalian, # Münsterländisch
+                                'Eastphalian': Eastphalian, # Raum Hannover
+                                'Northern Low Saxon': NorthernLowSaxon, # Schleswigian (Schleswigsch)
+                                'Mecklenburgisch-Vorpommersch': EastLowGerman,
+                            }
+                        },
+                        'Low Frankish': {
+                            'name': 'Old Frankish',
+                            'descendants': [
+                                {
+                                    'name': 'Old Dutch',
+                                    'lect': OldDutch,
+                                    'descendants': {
+                                        'Middle Dutch': {
+                                            'name': 'Middle Dutch',
+                                            'lect': MiddleDutch,
+                                            'descendants': {
+                                                'Dutch': ModernDutch,
+                                                'Afrikaans': Afrikaans,
+                                                'Zeelandic': Zeelandic,
+                                                'West Flemish': WestFlemish,
+                                            }
+                                        }
+                                    }
+                                },
+                                {
+                                    'descendants': {
+                                        'Limburgish': Limburgish,
+                                        'Low Rhenish': LowRhenish,
+                                    }
+                                }
+                            ]
+                        },
+                        'High German': {
+                            'name': 'Old High German',
+                            'lect': OldUpperGerman,  # OHG doculect represents an Upper German dialect
+                            'descendants': {
+                                'name': 'Middle High German',
+                                'lect': MiddleHighGerman,
+                                'descendants': {
+                                    'Ripuarian': Ripuarian,
+                                    'Luxembourgish': Luxembourgish,
+                                    'Pennsylvania German': PennsylvaniaGerman,
+                                    'Palatine German': PalatineGerman,
+                                    'Hessian': Hessian,
+                                    'Wymysorys': Wymysorys,
+                                    'Yiddish': Yiddish,
+                                    'Upper Saxon': UpperSaxon,
+                                    'Standard German': StandardGerman,
+                                    'East Franconian': EastFranconian,
+                                    'Bavarian': Bavarian,
+                                    'Swabian': Swabian,
+                                    'Alsatian': Alsatian,
+                                    'Swiss German': SwissGerman,
+                                }
                             }
                         }
                     }
-                },
-                {
-                    'descendants': {
-                        'Limburgish': Limburgish,
-                        'Low Rhenish': LowRhenish,
-                    }
-                }
-            ]
-        },
-        'High German': {
-            'name': 'Old High German',
-            'lect': OldUpperGerman,  # OHG doculect represents an Upper German dialect
-            'descendants': {
-                'name': 'Middle High German',
-                'lect': MiddleHighGerman,
-                'descendants': {
-                    'Ripuarian': Ripuarian,
-                    'Luxembourgish': Luxembourgish,
-                    'Pennsylvania German': PennsylvaniaGerman,
-                    'Palatine German': PalatineGerman,
-                    'Hessian': Hessian,
-                    'Wymysorys': Wymysorys,
-                    'Yiddish': Yiddish,
-                    'Upper Saxon': UpperSaxon,
-                    'Standard German': StandardGerman,
-                    'East Franconian': EastFranconian,
-                    'Bavarian': Bavarian,
-                    'Swabian': Swabian,
-                    'Alsatian': Alsatian,
-                    'Swiss German': SwissGerman,
                 }
             }
-        }
+        }                
     }
 }
 

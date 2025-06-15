@@ -139,7 +139,13 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     return word
 
+ProtoNorthWestGermanic = Lect(
+    name = 'Proto-Northwest Germanic',
+    innovations = [toNorthwestGermanic]
+)
+
 ProtoWestGermanic = Lect(
     name = 'Proto-West Germanic',
-    innovations = [toNorthwestGermanic, toWestGermanic]
+    ancestor = ProtoNorthWestGermanic,
+    innovations = [toWestGermanic]
 )

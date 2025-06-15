@@ -289,7 +289,7 @@ def toOldDutch(word, **kwargs):
     word.sub('ui', 'yi')
 
     # /iu̯/ > /yː/ (not before nasals?)
-    if not word.in_region(Flanders):
+    if not word.in_region(SouthwestNetherlands) or word.in_region(Holland):
         word.sub('iu̯(?!n)', 'yː')
 
     # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ou̯, io̯/
@@ -404,8 +404,24 @@ def toMiddleDutch(word, **kwargs):
         description='Short /i, y/ lowered to /ɪ, ʏ/'
     )
 
+    def rN_to_reN():
+        # rN > rəN
+        word.add_illegal_sequence(fr'([rɾ])([{"".join(liquids.union(nasals))}])$',
+                                r'\1ə\2',
+                                description='Insert /ə/ to break up illegal consonant clusters at end of words',
+                                immediate=True
+                                )
+    if word.in_region(SouthwestNetherlands) and not word.in_region(Holland):
+        rN_to_reN()
+    
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
+    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+
+    if word.in_region(SouthwestNetherlands): # Afrikaans: after open syllable vowel lengthening
+        rN_to_reN()
 
     # Lengthened /ɪː, ʏː/ lowered to /eː, øː/
     word.multisub(
@@ -413,13 +429,10 @@ def toMiddleDutch(word, **kwargs):
         repls=['eː', 'øː'],
         description='Lengthened /ɪː, ʏː/ lowered to /eː, øː/')
 
-    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
-    word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
-
     # /sk/ > /sx/
-    # South Hollandic dialect underlying Afrikaans: only in coda
+    # South Hollandic dialect underlying Afrikaans: does not occur word-initially
     if word.in_region(SouthAfrica):
-        word.sub_syl('sk$', 'sx', syl_type='ALL', description='/sk/ > /sx/ in coda')    
+        word.sub('(?<!^)sk', 'sx', description='/sk/ > /sx/')    
     else:
         word.sub('sk', 'sx')
 
@@ -449,8 +462,8 @@ def toModernDutch(word, **kwargs):
 
     word.sub('r', 'ɾ')
 
-    # Word-final /sx/ simplified to /s/
-    word.sub('sx$', 's', description='Word-final /sx/ simplified to /s/')
+    # Non-initial /sx/ simplified to /s/
+    word.sub('(?<!^)sx', 's', description='Non-initial /sx/ simplified to /s/')
 
     # Hollandic: Loss of final schwa except on inflected adjectives and plural nouns
     if word.in_region(Holland):
@@ -550,6 +563,8 @@ def toAfrikaans(word, **kwargs):
     word.sub(r'([iu])ː', r'\1', description='Long high vowels shorten: /iː, uː/ > /i, u/')
     # /ɪ/ lowered further to /ə/
     word.sub('ɪ(?!.?̯)', 'ə', description='/ɪ/ lowered further to /ə/')
+    # /rən/ > /rəŋ/
+    word.sub('rən$', 'rəŋ')
     
     # /ɛ/ > /æ/ before /r, ɫ, k/
     word.sub('ɛ(?=[rɫk])', 'æ', description='/ɛ/ > /æ/ before /r, ɫ, k/')
@@ -591,6 +606,9 @@ def toZeelandic(word, **kwargs):
     # /-ən/ suffix on verbs reduces to schwa
     if 'VERB' in word.pos:
         word.sub('ən$', 'ə', description='/-ən/ suffix on verbs reduces to schwa')
+
+    # /ɑː/ > /ɛː/
+    word.sub('ɑː', 'ɛː')
 
     # Short vowels lower/laxen
     word.multisub(

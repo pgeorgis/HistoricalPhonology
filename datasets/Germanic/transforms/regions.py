@@ -30,6 +30,7 @@ Flanders = Region('Flanders', macroregions=[SouthwestNetherlands])
 WestFlanders = Region('West Flanders', macroregions=[Flanders])
 SouthAfrica = Region('South Africa', macroregions=[Holland, SouthwestNetherlands])
 MeuseRhine = Region('Meuse-Rhine', macroregions=[Netherlands])
+Limburg = Region('Limburg', macroregions=[MeuseRhine])
 
 # Frisia
 NorthFrisia = Region('North Frisia', macroregions=[NorthSea, Scandinavia])

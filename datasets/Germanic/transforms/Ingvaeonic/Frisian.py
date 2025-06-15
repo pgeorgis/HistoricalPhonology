@@ -43,8 +43,9 @@ def toProtoFrisian(word, **kwargs):
 
     # /eu̯/ > /i̯aː/
     word.sub('eu̯', 'i̯aː')
-    # /ew/ > /i̯uː/
+    # /ew, iu̯/ > /i̯uː/
     word.sub('ew', 'i̯uː')
+    word.sub('iu̯', 'i̯uː')
     # /ɑu̯/ > /ɑː/
     word.sub('[ɑa]u̯', 'aː')
     # /ɑi̯/ > /ɛː/

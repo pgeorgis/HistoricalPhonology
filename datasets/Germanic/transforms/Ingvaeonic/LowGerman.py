@@ -25,6 +25,10 @@ def toOldSaxon(word, **kwargs):
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
     word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
 
+    # Verbs: /iɑn/ > /ɛn/
+    if 'VERB' in word.pos:
+        word.sub('iɑn$', 'ɛn', description='Verbs: /iɑn/ > /ɛn/')
+
     # Diphthongs monophthongize /ɑi̯, ɑu̯, iu̯, eu̯/ > /eː, oː, yː, eː/
     word.multisub(
         patterns=['ɑi̯', 'ɑu̯', 'iu̯|i̯uː', 'eu̯', 'øy̯'],

@@ -88,6 +88,10 @@ def toOldEnglish(word, pos='', **kwargs):
     else:
         word.sub('ʝʝ[æei]?$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
 
+    # Verbs: /iɑn/ > /ɑn/
+    if 'VERB' in word.pos:
+        word.sub('iɑn$', 'ɑn', description='Verbs: /iɑn/ > /ɑn/')
+
     # Denasalization of vowels
     word.sub('̃', '', description='Vowel denasalization')
 
@@ -105,7 +109,7 @@ def toOldEnglish(word, pos='', **kwargs):
     word.multisub(
         patterns=[rf'^s[kʧ](i(ˈ?[{vowels}]|$))?', # word initial
                   rf's[kʧ]i?$', # word final
-                  rf's[kʧ](iˈ?[{vowels}])?'], # word medial
+                  rf's[kʧ]i?(?=ˈ?[{vowels}])'], # word medial
         repls=['ʃ', 'ʃ', 'ʃʃ'],
         description='/sk, sʧ(i)/ > /ʃ(ʃ)/'
     )
@@ -350,8 +354,8 @@ def toBritishEnglish(word, pos='', **kwargs):
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[r'əɹ', '[ʌɐ]ɹ', rf'([{vowels}])ː?ɹ', r'(?<=̯)ɹ'],
-        repls=[r'ə', 'ɜː', r'\1ː', r''],
+        patterns=[rf'([{vowels}]ː)ɹ', r'əɹ', '[ʌɐ]ɹ', rf'([{vowels}])ɹ', r'(?<=̯)ɹ'],
+        repls=[r'\1əɹ', r'ə', 'ɜː', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening of stressed vowels')
 
     return word
@@ -449,8 +453,8 @@ def toScots(word, pos='', **kwargs):
     word.sub('uw', 'uː')
     # /w/ deletes before /uː/
     word.sub_syl('w(?=ˈ?uː)', '', description='/w/ deletes before /uː/')
-    # Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final
-    word.sub(r'ː(?![rvðzʒ]|$)', '', description='Scottish vowel length rule: /Vː/ > /i/ except before /r, v, ð, z, ʒ/ or word-final')
+    # Scottish vowel length rule: /Vː/ > /V/ except before /r, v, ð, z, ʒ/ or word-final
+    word.sub(r'ː(?![rvðzʒ]|$)', '', description='Scottish vowel length rule: /Vː/ > /V/ except before /r, v, ð, z, ʒ/ or word-final')
 
     # /aw, ɔw/ > /ɑː/
     word.sub('[ɑaɔ]ː?w', 'ɑː', description='/aw, ɔw/ > /ɑː/')

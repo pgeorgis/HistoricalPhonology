@@ -63,6 +63,10 @@ def toIngvaeonic(word, pos='', **kwargs):
     else:
         word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
+    # Verbs: /ijɑn/ > /iɑn/
+    if 'VERB' in word.pos:
+        word.sub('ijɑn$', 'iɑn', description='Verbs: /ijɑn/ > /iɑn/')
+
     return word
 
 

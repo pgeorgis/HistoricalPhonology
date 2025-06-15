@@ -152,7 +152,10 @@ def toOldHighGerman(word, **kwargs):
 
     # Verbal /-jɑn/ suffix (infinitive, plural conjugations) reduces to /-en/
     if word.pos in 'VERB':
-        word.sub('jɑn$', 'en', description='Verbal /-jɑn/ suffix reduces to /-en/')
+        word.sub('i?jɑn$', 'en', description='Verbal /-(i)jɑn/ suffix reduces to /-en/')
+
+    # /ij/ > /iː/
+    word.sub('ij', 'iː')
 
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
@@ -283,9 +286,6 @@ def toMiddleHighGerman(word, **kwargs):
     else: # Standard German: only in syllable onset
         word.sub_syl(rf'^s(?=[{consonants}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
 
-    # /io/ > /iu̯/
-    word.sub(r'i(ː)?o(?!̯)', r'i\1u̯', description='/io/ > /iu̯/')
-
     # /iu̯/ > /yː/
     word.sub('iː?u̯u?j?', 'yː', description='/iu̯/ > /yː/')
 
@@ -296,20 +296,20 @@ def toMiddleHighGerman(word, **kwargs):
     # Unstressed vowels reduce to /ə/
     if not word.in_region(WestCentralGermany, Bavaria):
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', 'ːə'],
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
             repls=[r'ə', 'ə', 'ː'],
             exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
             description='Unstressed vowels reduce to schwa')
     elif word.in_region(Bavaria): # except <a>
         vowels_to_reduce = vowels.replace('ɑ', '')
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels_to_reduce}]ː?(?!(.̯)|[̯̃])', 'ə+', 'ːə'],
+            patterns=[rf'(?<!ˈ)[{vowels_to_reduce}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
             repls=[r'ə', 'ə', 'ː'],
             exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
             description='Unstressed vowels except <a> reduce to schwa')
     else:
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', 'ːə'],
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
             repls=[r'ə', 'ə', 'ː'],
             description='Unstressed vowels reduce to schwa')
 

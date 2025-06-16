@@ -5,23 +5,26 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from phonUtils.initPhoneData import nasals
-from datasets.Germanic.transforms.regions import Scandinavia, NorthSea, UpperGermany, CentralGermany
+from datasets.Germanic.transforms.regions import Scandinavia, NorthSea, Netherlands, UpperGermany, CentralGermany
 
 def toNorthwestGermanic(word, **kwargs):
     word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    exceptions = [rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j']
+    exceptions = [rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j', 'ow']
     if word.in_region(Scandinavia):
         # Norse version doesn't seem to occur before /l/ (unsure though)
         # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)
         exceptions.append('ol')
     elif word.in_region(UpperGermany, CentralGermany):
-        # High German: complete, not blocked by /l/
+        # High German: not blocked by /l/
         pass
     else:
         # remaining West Germanic, only blocked by geminate /ll/
         exceptions.append('oll')
+    if word.in_region(Netherlands, UpperGermany, CentralGermany):
+        # High German and Low Franconian: blocked by /xs/
+        exceptions.append('oxs')
     word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
             exception=exceptions,
             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
@@ -127,7 +130,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     )
     
     # Postvocalic /s/ is voiced to /z/
-    word.sub(rf'([{vowels}][ː̃]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
+    word.sub(rf'([{vowels}][ː̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
     word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
     # /e/ raises to /i/ before /k/ (cf. "I", "thick")

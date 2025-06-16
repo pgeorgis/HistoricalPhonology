@@ -106,19 +106,18 @@ def toEastFranconian(word, pos='', **kwargs):
     # Binnendeutsche Konsonantenschwächung: all obstruents become (voiceless) lenes
     word.multisub(
         patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{vowels}])', 'k(?!ʰ)', 'ɡ̊?',
-                  rf'([{vowels}][ː̯̃]*)s(?=ˈ?[{vowels}])',
-                  'z(?!̥)',
+                  's|z(?!̥)',
                   rf'([{vowels}][ː̯̃]*)f(?=ˈ?[{vowels}])',
                   rf'([{vowels}][ː̯̃]*)x(?=ˈ?[{vowels}])',
                   ],
-        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', r'\1z̥', 'z̥', r'\1v̥', r'\1ɣ̊'],
+        repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊', 'z̥', r'\1v̥', r'\1ɣ̊'],
         description="Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes"
     )
     
     # Intervocalic /b̥/ > /β/
     word.sub(rf'([{vowels}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
     # Postvocalic /ɡ̊/ > /ɣ/
-    word.sub(fr'([{vowels}]ː?[rl]?)ɡ(̊)?(?!ɡ)', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
+    word.sub(fr'([{vowels}]ː?[rl]?)ɡ(̊)?(?![̥̊]*[ɡsz])', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
     # Final /ç/ is dropped after /i/
     word.sub('(?<=[ɪi])ç$', '', description='Final /ç/ is dropped after /i, ɪ/')
 

@@ -130,7 +130,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     )
     
     # Postvocalic /s/ is voiced to /z/
-    word.sub(rf'([{vowels}][ː̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
+    word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
     word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
     # /e/ raises to /i/ before /k/ (cf. "I", "thick")

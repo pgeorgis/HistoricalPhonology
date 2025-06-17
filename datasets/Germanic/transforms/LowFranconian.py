@@ -536,12 +536,15 @@ def toModernDutch(word, **kwargs):
             description='North Holland: Middle High Dutch "sharp long" mid vowels merge with "soft long" mid vowels'
         )
 
+    # /ŋɡ/ simplifies to /ŋ/
+    if word.in_region(Holland):
+        word.sub('ŋɡ[̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+    else:
+        # /ŋɡ/ simplifies to /ŋ/ except word-finally
+        word.sub('ŋɡ[̥̊]?(?![̥̊]?$)', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+
     if word.in_region(SouthwestNetherlands):
         return toSouthwesternDutch(word, **kwargs)
-
-    # /ŋɡ/ simplifies to /ŋ/
-    word.sub('ŋ[ɡk][̥̊]?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
-
 
     word.set_stage('Modern Standard Dutch')
 
@@ -639,9 +642,6 @@ def toSouthwesternDutch(word, **kwargs):
         repls=diphthong_targets,
         description=f'/oɔ̯, eɛ̯/ > /{", ".join(diphthong_targets)}/'
     )
-
-    # /ŋɡ/ simplifies to /ŋ/ except word-finally
-    word.sub('ŋɡ[̥̊]?(?![̥̊]?$)', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
     # Point at which Afrikaans branches off
     if word.in_region(SouthAfrica):

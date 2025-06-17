@@ -5,6 +5,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.a
 from histphon.test_reconstruction import test_reconstruction
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
+from datasets.BaltoSlavic.transforms.WestBaltic import OldPrussian
 from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
 from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
 from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Chakavian, StandardCroatian, StandardSerbian, OldChurchSlavonic, Macedonian, Bulgarian
@@ -59,9 +60,9 @@ ancestral_tree = {
             }
         },
         "Baltic": {
-            # "West Baltic": {
-            #     "Old Prussian": OldPrussian,
-            # },
+            "West Baltic": {
+                "Old Prussian": OldPrussian,
+            },
             "East Baltic": {
                 "Lithuanian": Lithuanian,
                 "Latvian": Latvian

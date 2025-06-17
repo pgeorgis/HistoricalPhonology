@@ -185,8 +185,6 @@ def toProtoSlavic(word, regions=[], **kwargs):
 
     return word
 
-def toProtoWestBaltic():
-    return
 
 ProtoBaltoSlavic = Lect(
     name = "Proto-Balto-Slavic"

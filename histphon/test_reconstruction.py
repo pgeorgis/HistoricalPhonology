@@ -303,6 +303,7 @@ def test_forms(lect_name,
 def parse_args(default_file):
     parser = argparse.ArgumentParser()
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
+    parser.add_argument('-g','--group', default=None, nargs='+', help='Subgroup of daughter languages to reconstruct')
     parser.add_argument('-f','--file', default=default_file, help='Reconstruction input file')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-a', '--ancestor', default=None, help='Ancestral variety to use as starting point of derivation')
@@ -315,10 +316,22 @@ def parse_args(default_file):
     return args
 
 def get_lects(args, ancestral_tree):
-    if args.langs is None:
-        return parse_ancestral_tree(ancestral_tree)
-    else:
-        ancestors, tips = parse_ancestral_tree(ancestral_tree)
+    ancestors, tips, groups = parse_ancestral_tree(ancestral_tree)
+    if args.group is not None:
+        filtered_groups = {
+            group: groups[group]
+            for group in args.group
+        }
+        filtered_tips = {}
+        for group in filtered_groups:
+            filtered_tips.update(filtered_groups[group])
+        filtered_ancestors = {
+            ancestor: descendants
+            for ancestor, descendants in ancestors.items()
+            if any(tip in ancestors[ancestor] for tip in filtered_tips)
+        }
+        return filtered_ancestors, filtered_tips
+    elif args.langs is not None:
         filtered_tips = {label:lect for label, lect in tips.items() if label in args.langs}
         filtered_ancestors = {
             ancestor: descendants
@@ -326,6 +339,7 @@ def get_lects(args, ancestral_tree):
             if any(tip in ancestors[ancestor] for tip in filtered_tips)
         }
         return filtered_ancestors, filtered_tips
+    return ancestors, tips
 
 
 def parse_ancestral_tree(data):
@@ -338,8 +352,9 @@ def parse_ancestral_tree(data):
     """
     tips = {}
     ancestor_keys = defaultdict(lambda: set())
+    groups = defaultdict(lambda: [])
 
-    def recurse(d):
+    def recurse(d, groups):
         if isinstance(d, dict):
             for key, value in d.items():
                 if key == "name":
@@ -352,19 +367,31 @@ def parse_ancestral_tree(data):
                             ancestor_keys[value].update(subtree["descendants"].keys())
                             if "lect" in subtree:
                                 ancestor_keys[value].add(subtree["name"])
-                    _, dtips = parse_ancestral_tree(d["descendants"])
+                    _, dtips, lower_groups = parse_ancestral_tree(d["descendants"])
+                    groups.update(lower_groups)
                     ancestor_keys[value].update(dtips.keys())
                 elif isinstance(key, str) and isinstance(value, Lect):
                     if key != "lect":
                         tips[key] = value
+                elif isinstance(key, str) and isinstance(value, dict) and key != "descendants":
+                    groups[key] = value
+                    recurse(value, groups)
                 elif isinstance(value, dict):
-                    recurse(value)
+                    recurse(value, groups)
                 elif isinstance(value, list):
                     for item in value:
-                        recurse(item)
+                        recurse(item, groups)
+    
+    def parse_groups(groups):
+        parsed_groups = {}
+        for group in groups:
+            _, dtips, _ = parse_ancestral_tree(groups[group])
+            parsed_groups[group] = dtips
+        return parsed_groups
 
-    recurse(data)
-    return ancestor_keys, tips
+    recurse(data, groups)
+    groups = parse_groups(groups)
+    return ancestor_keys, tips, groups
 
 
 def derive_forms(args, ancestral_tree):

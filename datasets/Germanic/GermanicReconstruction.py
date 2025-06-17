@@ -25,13 +25,15 @@ CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 ancestral_tree = {
     "name": "Proto-Germanic",
     "descendants": {
-        'Gothic': Gothic,
-        'Proto-Northwest Germanic': {
+        'East Germanic': {
+            'Gothic': Gothic
+        },
+        'Northwest Germanic': {
             'lect': ProtoNorthWestGermanic,
             'descendants': {
-                'Proto-Norse': {
-                    'descendants': [
-                        {
+                'North Germanic': {
+                    'West Scandinavian': {
+                        'descendants': {
                             'name': 'Old West Norse',
                             'lect': OldWestNorse,
                             'descendants': {
@@ -40,12 +42,15 @@ ancestral_tree = {
                                 'Nynorsk Norwegian': Nynorsk,
                             }
                         },
-                        {
+                    },
+                    'East Scandinavian': {
+                        'descendants': {
                             'name': 'Old East Norse',
                             'descendants': {
                                 'Elfdalian': Elfdalian,
                                 'Swedish': Swedish,
-                                'Old Danish': {
+                                'Danish': {
+                                    'name': 'Old Danish',
                                     'descendants': {
                                         'Danish': Danish,
                                         'South Jutlandic': SouthJutlandic,
@@ -54,12 +59,11 @@ ancestral_tree = {
                                         'Bokmål Norwegian': Bokmal,
                                     }
                                 }
-                                
                             }
                         }
-                    ]
+                    }
                 },
-                'Proto-West Germanic': {
+                'West Germanic': {
                     'lect': ProtoWestGermanic,
                     'name': 'Proto-West Germanic',
                     'descendants': {
@@ -106,7 +110,7 @@ ancestral_tree = {
                                 'Mecklenburgisch-Vorpommersch': EastLowGerman,
                             }
                         },
-                        'Low Frankish': {
+                        'Low Franconian': {
                             'name': 'Old Frankish',
                             'descendants': [
                                 {
@@ -140,27 +144,39 @@ ancestral_tree = {
                                 'name': 'Middle High German',
                                 'lect': MiddleHighGerman,
                                 'descendants': {
-                                    'Ripuarian': Ripuarian,
-                                    'Luxembourgish': Luxembourgish,
-                                    'Pennsylvania German': PennsylvaniaGerman,
-                                    'Palatine German': PalatineGerman,
-                                    'Hessian': Hessian,
-                                    'Wymysorys': Wymysorys,
-                                    'Yiddish': Yiddish,
-                                    'Upper Saxon': UpperSaxon,
-                                    'Standard German': StandardGerman,
-                                    'East Franconian': EastFranconian,
-                                    'Bavarian': Bavarian,
-                                    'Swabian': Swabian,
-                                    'Alsatian': Alsatian,
-                                    'Swiss German': SwissGerman,
+                                    'Central Franconian': {
+                                        'Ripuarian': Ripuarian,
+                                        'Luxembourgish': Luxembourgish,
+                                    },
+                                    'Rhine Franconian': {
+                                        'Pennsylvania German': PennsylvaniaGerman,
+                                        'Palatine German': PalatineGerman,
+                                        'Hessian': Hessian,
+                                    },
+                                    'East Central German': {
+                                        'Wymysorys': Wymysorys,
+                                        'Yiddish': Yiddish,
+                                        'Upper Saxon': UpperSaxon,
+                                    },
+                                    'High Franconian': {
+                                        'Standard German': StandardGerman,
+                                        'East Franconian': EastFranconian,
+                                    },
+                                    'Upper German': {
+                                        'Bavarian': Bavarian,
+                                        'Alemannic': {
+                                            'Swabian': Swabian,
+                                            'Alsatian': Alsatian,
+                                            'Swiss German': SwissGerman,
+                                        }
+                                    }
                                 }
                             }
                         }
                     }
                 }
             }
-        }                
+        }
     }
 }
 

@@ -13,48 +13,64 @@ CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 ancestral_tree = {
     "name": "Proto-Balto-Slavic",
-    "descendants": [
-        {
+    "descendants": {
+        "Slavic": {
             "name": "Proto-Slavic",
             'lect': ProtoSlavic,
             "descendants": {
-                "Czech": Czech,
-                "Slovak": Slovak,
-                "Upper Sorbian": UpperSorbian,
-                "Lower Sorbian": LowerSorbian,
-                "Polish": Polish,
-                "Kashubian": Kashubian,
-                "Ukrainian": Ukrainian,
-                "Belarusian": Belarusian,
-                "Russian": Russian,
-                "Southeast Slavic": {
-                    "name": "Old Church Slavonic",
-                    "lect": OldChurchSlavonic,
-                    "descendants": {                        
-                        "Bulgarian": Bulgarian,
-                        "Macedonian": Macedonian,
+                "West Slavic": {
+                    "Czech": Czech,
+                    "Slovak": Slovak,
+                    "Sorbian": {
+                        "Upper Sorbian": UpperSorbian,
+                        "Lower Sorbian": LowerSorbian,
+                    },
+                    "Lechitic": {
+                        "Polish": Polish,
+                        "Kashubian": Kashubian,
                     }
                 },
-                "Standard Croatian": StandardCroatian,
-                "Standard Serbian": StandardSerbian,
-                "Čakavian": Chakavian,
-                #"Čakavian (Cres)": CresChakavian,
-                #"Čakavian (Istra)": IstrianChakavian,
-                #"Kajkavian": Kajkavian,
-                "Slovenian": Slovenian,
+                "East Slavic": {
+                    "Ukrainian": Ukrainian,
+                    "Belarusian": Belarusian,
+                    "Russian": Russian,
+                },
+                "South Slavic": {
+                    "Southeast Slavic": {
+                        "name": "Old Church Slavonic",
+                        "lect": OldChurchSlavonic,
+                        "descendants": {
+                            "Bulgarian": Bulgarian,
+                            "Macedonian": Macedonian,
+                        }
+                    },
+                    "Southwest Slavic": {
+                        "Štokavian": {
+                            "Standard Croatian": StandardCroatian,
+                            "Standard Serbian": StandardSerbian,
+                        },
+                        "Čakavian": Chakavian,
+                        #"Čakavian (Cres)": CresChakavian,
+                        #"Čakavian (Istra)": IstrianChakavian,
+                        #"Kajkavian": Kajkavian,
+                        "Slovenian": Slovenian,
+                    }
+                }
             }
         },
-        {
-            "name": "Proto-East Baltic",
-            "descendants": {
+        "Baltic": {
+            # "West Baltic": {
+            #     "Old Prussian": OldPrussian,
+            # },
+            "East Baltic": {
                 "Lithuanian": Lithuanian,
                 "Latvian": Latvian
             }
         }
-    ]
+    }
 }
 
-if __name__ == "__main__": 
+if __name__ == "__main__":
     test_reconstruction(
         data_file=os.path.join(CURRENT_DIR, 'data/BaltoSlavicReconstruction.csv'),
         outdir=os.path.join(CURRENT_DIR, 'test'),

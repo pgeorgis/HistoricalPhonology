@@ -23,27 +23,42 @@ ancestral_tree = {
             "name": "Middle Chinese",
             "lect": MiddleChinese,
             "descendants": {
-                "Mandarin (Beijing)": Mandarin,
-                "Sichuanese (Chengdu)": Sichuanese,
-                "Jin (Taiyuan)": Jin,
-                "Xiang (Changsha)": NewXiang,
-                "Wu (Shanghai)": Shanghainese,
-                "Gan (Nanchang)": Gan,
-                "Cantonese (Hong Kong)": Cantonese,
-                "Hoisanese (Taishan)": Hoisanese,
-                "Sixian Hakka (Miaoli)": Sixian,
-                "Meixian Hakka (Guangdong)": Meixian,
-                "Sino-Vietnamese (Hanoi)": SinoVietnamese,
-                "Sino-Korean": SinoKorean,
-                "Sino-Japanese": SinoJapanese 
+                "Northern Chinese": {
+                    "Mandarin": {
+                        "Mandarin (Beijing)": Mandarin,
+                        "Sichuanese (Chengdu)": Sichuanese,
+                    },
+                    "Jin (Taiyuan)": Jin,
+                    "Xiang (Changsha)": NewXiang,
+                },
+                "Wu": {
+                    "Wu (Shanghai)": Shanghainese,
+                },
+                "Gan": {
+                    "Gan (Nanchang)": Gan,
+                },
+                "Yue": {
+                    "Cantonese (Hong Kong)": Cantonese,
+                    "Hoisanese (Taishan)": Hoisanese,
+                },
+                "Hakka": {
+                    "Sixian Hakka (Miaoli)": Sixian,
+                    "Meixian Hakka (Guangdong)": Meixian,
+                },
+                "Sino-Xenic": {
+                    "Sino-Vietnamese (Hanoi)": SinoVietnamese,
+                    "Sino-Korean": SinoKorean,
+                    "Sino-Japanese": SinoJapanese
+                }
             }
         },
         "Min": {
+            "name": "Proto-Min",
             "descendants": {
                 "Min Bei (Jian’ou)": MinBei,
-                "Min Dong (Fuzhou)": Fuzhounese, #Fuzhounese Min Dong
+                "Min Dong (Fuzhou)": Fuzhounese, # Fuzhounese Min Dong
                 "Min Nan (Teochew)": Teochew,
-                "Min Nan (Taipei)": Hokkien, #Taiwanese Hokkien
+                "Min Nan (Taipei)": Hokkien, # Taiwanese Hokkien
             }
         }
     }

@@ -53,7 +53,7 @@ ancestral_tree = {
             "descendants": {
                 "Gallo-Italic": {
                     "name": "Proto-Gallo-Italic",
-                    "descendants": {        
+                    "descendants": {
                         "Venetian": Venetian,
                         "Bellunese": Bellunese,
                         "Emilian": Emilian,
@@ -87,9 +87,9 @@ ancestral_tree = {
                                     "descendants": {
                                         "Early Modern French": {
                                             "descendants": {
-                                                "Québécois French": Quebecois,  
-                                                "French": ModernFrench,  
-                                                "Haitian Creole": HaitianCreole,  
+                                                "Québécois French": Quebecois,
+                                                "French": ModernFrench,
+                                                "Haitian Creole": HaitianCreole,
                                             },
                                         },
                                     },
@@ -116,7 +116,7 @@ ancestral_tree = {
                         "Asturian": Asturian,
                         "Galician-Portuguese": {
                             "name": "Proto-Galician-Portuguese",
-                            "descendants": {                                
+                            "descendants": {
                                 "Galician": Galician,
                                 "Portuguese": Portuguese,
                                 "Brazilian Portuguese": BrazilianPortuguese,
@@ -129,7 +129,7 @@ ancestral_tree = {
     }
 }
 
-if __name__ == "__main__": 
+if __name__ == "__main__":
     test_reconstruction(
         data_file=os.path.join(CURRENT_DIR, "data/RomanceReconstruction.csv"),
         outdir=os.path.join(CURRENT_DIR, "test"),

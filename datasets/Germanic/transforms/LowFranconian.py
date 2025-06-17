@@ -8,7 +8,7 @@ from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthAfrica, MeuseRhine, Limburg, NorthRhine
+from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
 
 LOW_FRANCONIAN_DEVOICE_MAP = defaultdict(lambda x: x+'̥')
 LOW_FRANCONIAN_DEVOICE_MAP['ɡ'] = 'ɡ̊'
@@ -357,7 +357,9 @@ def toMiddleDutch(word, **kwargs):
     word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
 
     # Short /u/ lowered to /o/
-    word.sub('u(?!ː|.̯)', 'o', exception=['oɣ'], description='Short /u/ lowered to /o/')
+    # Does not occur in West Flemish
+    if not word.in_region(Flanders):
+        word.sub('u(?!ː|.̯)', 'o', exception=['oɣ'], description='Short /u/ lowered to /o/')
 
     # Unstressed short /i/ merged with /e/
     word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
@@ -382,7 +384,7 @@ def toMiddleDutch(word, **kwargs):
         description='Unstressed vowels reduce to /ə/')
 
     # /io̯, ie̯/ > /iə̯/
-    word.sub('(io̯|ie̯)ə?', 'iə̯', description='/io̯, ie̯/ > /iə̯/')
+    word.sub('(io̯|ie̯|iu̯)ə?', 'iə̯', description='/io̯, ie̯, iu̯/ > /iə̯/')
 
     # Zeeland and Flanders: cardinal numbers develop epenthetic schwa (if not already present)
     # Could postulate that this occurred everywhere and was later loss in Hollandic with universal loss of final schwa,
@@ -480,14 +482,6 @@ def toModernDutch(word, **kwargs):
             description='Stressed long vowels /iː, yː, ɔː, eː/ diphthongize to /ɛi̯, œy̯, iə̯/'
         )
 
-    # Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/
-    if word.in_region(SouthwestNetherlands):
-        word.multisub(
-            patterns=['oː', 'eː', r'(ə(̯)?)+'],
-            repls=['ʊə̯', 'ɪə̯', r'ə\2'],
-            description='Long mid vowels diphthongize: /oː, eː/ > /ʊə̯, ɪə̯/'
-        )
-
     # Loss of gemination
     word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
 
@@ -500,7 +494,7 @@ def toModernDutch(word, **kwargs):
     if word.in_region(Holland):
         if 'PL' not in word.pos:
             word.sub('ə$', '', description='Loss of final schwa')
-    if not word.in_region(SouthAfrica, Zeeland):
+    if not word.in_region(SouthHolland, Zeeland):
         # Standard Dutch and West Flemish
         # Plural generalized to <-en> for all nouns
         if 'PL' in word.pos:
@@ -519,20 +513,27 @@ def toModernDutch(word, **kwargs):
         word.sub('[ɣx][̥̊]?', x_target, description=f'/ɣ, x/ merged to /{x_target}/')
 
     # Middle High Dutch "soft long" mid vowels merge with "sharp long" mid vowels
-    # Standard Dutch: merge with monophthongs (soft)
-    # Zeelandic and Afrikaans: merge with diphthongs (sharp)
-    # West Flemish: keep distinct (lengthened [soft] = diphthongs, originally long [sharp] = monophthongs)
-    if word.in_region(Zeeland, SouthAfrica):
+    # Standard Dutch (North Hollandic): merge with monophthongs (soft)
+    # Afrikaans (South Hollandic): merge with diphthongs (sharp)
+    # Zeelandic: merge with diphthongs only before /r/
+    # West Flemish: keep fully distinct
+    if word.in_region(SouthHolland):
         word.multisub(
-            patterns=['oɔ̯', 'eɛ̯'],
-            repls=['ʊə̯', 'ɪə̯'],
-            description='Middle High Dutch "soft long" mid vowels merge with "sharp long" mid vowels'
+            patterns=['oː', 'eː'],
+            repls=['oɔ̯', 'eɛ̯'],
+            description='South Holland: Middle High Dutch "soft long" mid vowels merge with "sharp long" mid vowels'
         )
-    else:
+    elif word.in_region(Zeeland):
+        word.multisub(
+            patterns=['oː(?=[rɾ])', 'eː(?=[rɾ])'],
+            repls=['oɔ̯', 'eɛ̯'],
+            description='Zeeland: Middle High Dutch "soft long" mid vowels merge with "sharp long" mid vowels before /r/'
+        )
+    elif word.in_region(Holland):
         word.multisub(
             patterns=['oɔ̯', 'eɛ̯'],
             repls=['oː', 'eː'],
-            description='Middle High Dutch "soft long" mid vowels merge with "sharp long" mid vowels'
+            description='North Holland: Middle High Dutch "sharp long" mid vowels merge with "soft long" mid vowels'
         )
 
     if word.in_region(SouthwestNetherlands):
@@ -628,6 +629,17 @@ def toAfrikaans(word, **kwargs):
 def toSouthwesternDutch(word, **kwargs):
     word.set_stage("Modern Southwestern Dutch")
 
+    # /oɔ̯, eɛ̯/ > /ʊə̯~oə̯, eə̯~ɪə̯/
+    if word.in_region(Flanders): # West Flemish
+        diphthong_targets = ['oə̯', 'eə̯']
+    else: # Zeelandic and Afrikaans
+        diphthong_targets = ['ʊə̯', 'ɪə̯']
+    word.multisub(
+        patterns=['oɔ̯', 'eɛ̯'],
+        repls=diphthong_targets,
+        description=f'/oɔ̯, eɛ̯/ > /{", ".join(diphthong_targets)}/'
+    )
+
     # /ŋɡ/ simplifies to /ŋ/ except word-finally
     word.sub('ŋɡ[̥̊]?(?![̥̊]?$)', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
@@ -678,6 +690,15 @@ def toZeelandic(word, **kwargs):
 
 def toWestFlemish(word, **kwargs):
     word.set_stage('West Flemish')
+
+    # /u/ > /ou̯/ before nasal coda
+    word.sub_syl(
+        r'u(?=[nŋ])',
+        'ou̯',
+        syl_type='CLOSED',
+        illegal_onset=['ŋ'],
+        description='/u/ > /ou̯/ before nasal coda'
+    )
 
     # /sx/ > /ʃx/
     word.sub('s(?=[kxh])', 'ʃ', description='/sx/ > /ʃx/')

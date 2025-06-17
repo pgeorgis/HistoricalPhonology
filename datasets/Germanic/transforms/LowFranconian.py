@@ -647,6 +647,13 @@ def toSouthwesternDutch(word, **kwargs):
     if word.in_region(SouthAfrica):
         return word
 
+    # /oː, uː/ > /øː/
+    if word.in_region(Flanders):
+        word.sub('[ou]ː(?![rɾ])', 'øː', description='/oː, uː/ > /øː/')
+    elif word.in_region(Zeeland):
+        word.sub('oː(?![rɾ])', 'øː', description='/oː/ > /øː/')
+        
+
     # Loss of /ɦ/
     word.sub('ɦ', '', description='Loss of /ɦ/')
 

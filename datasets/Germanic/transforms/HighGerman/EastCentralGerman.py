@@ -192,6 +192,7 @@ def toWymysorys(word, pos='', **kwargs):
 
     # /ɫ/ > /w/ after back vowels
     # /ɫ/ > /l/ after front vowels
+    word.end_rule(id='post-glide /w~ʋ/ deletion')
     word.multisub(
         patterns=['(?<![aiʏy])ɫ̩(?![cɟ])', '(?<![aiʏy])ɫ(?![cɟ])', 'ɫ'],
         repls=['uw', 'w', 'l'],

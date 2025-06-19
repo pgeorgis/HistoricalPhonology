@@ -188,7 +188,11 @@ def toSwabian(word, **kwargs):
     # /ən/ > /a/
     word.sub('ən', 'a', description='/ən/ > /a/')
     # /əl/ > /l̩/
-    word.sub('əl$', 'l̩', description='/əl/ > /l̩/')
+    word.multisub(
+        patterns=[rf'(?<=[{vowels}̯ː])əl$', 'əl$'],
+        repls=['l', 'l̩'],
+        description='/əl/ > /l̩~l/'
+    )
     
     # /u/ > /o/ before nasals
     word.sub('u(?=[mnŋ])', 'o', description='/u/ > /o/ before nasals')

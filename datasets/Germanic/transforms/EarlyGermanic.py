@@ -122,6 +122,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         description='/ij/ > /iː~j/'
     )
     
+    # /ɑ/ > /ɑu̯/ before /w/
+    word.sub('ɑ(?=w)', 'ɑu̯', description='/ɑ/ > /ɑu̯/ before /w/')
+    
     # Intertonic short non-high vowels lost
     word.sub(rf'([{vowels}].*[^ˈ])([aɑæɐəɛeoɔœø])([^̯ː].*[{vowels}])',
              r'\1\3',

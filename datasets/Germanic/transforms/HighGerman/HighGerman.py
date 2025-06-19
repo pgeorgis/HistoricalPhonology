@@ -116,7 +116,7 @@ def toOldHighGerman(word, **kwargs):
         word.sub('ɑu̯(?![mpbfvwβ])', 'ou̯', description='Bavaria: /ɑu̯/ > /ou̯/')
     else:
         word.sub('ɑ(u̯|w)', 'ou̯', description='/ɑu̯/ > /ou̯/')
-        word.sub('ou̯(?=[rhwθðtdsn]|$)', 'oː', description='/ɑu̯~ou̯/ > /oː/ before dentals')
+        word.sub('ou̯(?=[rhθðtdsn]|$)', 'oː', description='/ɑu̯~ou̯/ > /oː/ before dentals')
     word.sub('ɑi̯wi?', 'eːo')
     if word.in_region(SouthRhine):
         pass
@@ -416,6 +416,15 @@ def toEarlyNewHighGerman(word, **kwargs):
 
     # /e/ lowers to /ɛ/ before /r/ in closed syllables
     #word.sub_syl(r'e(ː?)r', r'ɛ\1r', syl_type='CLOSED', description='/e/ lowers to /ɛ/ before /r/ in closed syllables')
+
+    # /w~ʋ/ deletes after glide
+    word.set_rule(
+        patterns=['̯[wʋ]'], 
+        repls=['̯'],
+        exception=[fr'[iɪ]̯(?=ˈ?[{vowels}])'],
+        id='post-glide /w~ʋ/ deletion',
+        description='/w~ʋ/ deletes after glide'
+    )
 
     # /ou̯/ > /au̯/
     # Not in East Central German (except Standard German)

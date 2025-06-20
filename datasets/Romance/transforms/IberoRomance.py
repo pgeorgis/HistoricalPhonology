@@ -679,6 +679,18 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     #Subsequent degemination of /l, n/
     word.transform(degeminate, phones=['n', 'l'], description='Degemination of /l, n/')
 
+    # Learned borrowings from Latin
+    word = word.loan_from(
+        etyma=[
+            "ɡˈɛɫuː", # ICE <gelū>
+            "pɫˈaŋɡɛrɛ", # WEEP <plangere>
+        ],
+        patterns=['ɡ(?=ˈ?[eiɛɪj])', '[ʊu]$', r'ˈ(.+)ɛrɛ$', 'a[ŋn]', '(?<!ˈ)ã'],
+        repls=['ʒ', 'o', r'\1ˈeɾ', 'ã', 'ɐ̃'],
+        source=ProtoRomance,
+        description='Learned borrowing from Latin into Old Portuguese'
+    )
+
     #/ɔ/ raises to /o/ when preceding word-final /o/ in the next syllable
     #https://estudogeral.sib.uc.pt/bitstream/10316/102606/1/Directions-and-rhythms-of-linguistic-change-Vowel-alternation-and-number-inflexion-in-PortugueseEstudos-de-Linguistica-Galega.pdf
     word.sub(r'ɔ(?=[^ˈaɐeɛioɔuwj̃l]*o$)', 'o', description='/ɔ/ raises to /o/ when preceding word-final /o/ in the next syllable')

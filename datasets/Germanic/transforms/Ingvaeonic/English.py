@@ -3,15 +3,18 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
+from histphon.reconstruction import Lect, Dialect
+from histphon.loanwords import loanword_source
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
+from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import OldWestNorse
 from datasets.Germanic.transforms.regions import NorthSea, Anglia, Scotland, America, Canada
 
 
-def toOldEnglish(word, pos='', **kwargs):
+@loanword_source
+def toOldEnglish(word, **kwargs):
     word.set_stage('Old English')
 
     # Initial /kʷ/ > /kw/, else > /k/
@@ -208,6 +211,31 @@ def toMiddleEnglish(word, pos='', **kwargs):
     #     repls=[r'\1ː'],
     #     description='Homorganic lengthening: Vowels lengthened before /ld/, /mb/, /nd/, /rd/'
     # )
+
+    # OLD NORSE BORROWINGS
+    borrowing_patterns = []
+    borrowing_repls = []
+    if 'VERB' in word.pos:
+        # -n infinitive suffix restored upon borrowing
+        borrowing_patterns.append("$")
+        borrowing_repls.append("n")
+    else:
+        # loss of Norse inflectional /r/ upon borrowing
+        borrowing_patterns.append("ʀ̥$")
+        borrowing_repls.append("")
+    word = word.loan_from(
+        etyma=[
+            "ˈɑjjɑ̃", # EGG
+            "ɣˈeβɑnɑ̃", # GIVE
+            "ɣˈɑstiz", # GUEST
+            "wrˈɔːts", # ROOT
+            "wˈɑi̯kʷɑz", # WEAK
+        ],
+        source=OldWestNorse,
+        patterns=borrowing_patterns,
+        repls=borrowing_repls,
+        description="Borrowed from Old Norse"
+    )
 
     # /θ/ > /ð/ in pronouns only
     if 'PRON' in word.pos:

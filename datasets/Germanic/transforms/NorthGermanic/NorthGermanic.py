@@ -1,3 +1,4 @@
+from importlib import import_module
 import os
 import re
 import sys
@@ -5,8 +6,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals
 from phonUtils.phonTransforms import finalDevoicing
-from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents, sonorants
+from histphon.reconstruction import Lect
+from histphon.loanwords import loanword_source
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
 from datasets.Germanic.transforms.regions import Scandinavia, EastScandinavia, WestScandinavia, ContinentalScandinavia, InsularScandinavia
@@ -123,6 +125,7 @@ def toProtoNorse(word, pos='', **kwargs):
     return word
 
 
+@loanword_source
 def toOldNorse(word, pos='', **kwargs):
 
     word.set_stage('Old Norse') # c. 800 CE
@@ -170,12 +173,36 @@ def toOldNorse(word, pos='', **kwargs):
     # /n/ lost word-finally and lengthens preceding vowel
     word.sub(rf'(?<=[{vowels}])n$', 'ː', description='/n/ lost word-finally and lengthens preceding vowel')
 
-    # Irregularity: <bátr> loaned from Old English <bāt>
-    word.add_irregularity(
-        etymons=["bˈɑi̯tɑz"],
-        patterns=["ɑi̯"],
-        repls=["ɑː"],
-        description="Loaned from Old English <bāt>"
+    # OLD ENGLISH <-> OLD NORSE BORROWINGS
+    # <bátr> 'BOAT' loaned from Old English <bāt>
+    borrowing_patterns = []
+    borrowing_repls = []
+    if 'FEM' in word.pos:
+        borrowing_patterns.append("e$")
+        borrowing_repls.append("ɑ")
+    else:
+        borrowing_patterns.append("$")
+        borrowing_repls.append("ʀ̥")
+    word = word.loan_from(
+        etyma=[
+            "bˈɑi̯tɑz", # BOAT
+            "sˈɑi̯pɔ̃ː", # SOAP
+        ],
+        source=OldEnglish,
+        # /ʀ̥/ suffix added back upon borrowing
+        patterns=borrowing_patterns,
+        repls=borrowing_repls,
+        description="Borrowed from Old English"
+    )
+    word.loan_into(
+        etyma=[
+            "ˈɑjjɑ̃", # EGG
+            "ɣˈeβɑnɑ̃", # GIVE
+            "ɣˈɑstiz", # GUEST
+            "wrˈɔːts", # ROOT
+            "wˈɑi̯kʷɑz", # WEAK
+        ],
+        target_lects=["Middle English"]
     )
 
     # /ɑi̯/ > /ɛi̯/
@@ -442,3 +469,8 @@ ProtoNorse = Lect(
     innovations = [toNorthwestGermanic, toProtoNorse],
     regions = [Scandinavia],
 )
+
+# Old English source for borrowing
+OldEnglish = import_module(
+    "datasets.Germanic.transforms.Ingvaeonic.English"
+).OldEnglish

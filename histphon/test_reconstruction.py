@@ -16,17 +16,40 @@ from phonUtils.segment import _is_vowel, segment_ipa
 
 logger = logging.getLogger(__name__)
 
+
 def levenshtein_distance(s1, s2):
     return editdistance.eval(s1, s2)
+
 
 def split_variants(string):
     return re.split(re.escape(ALT_FORM_SEP_CH), string)
 
+
+def preprocess_reflex(reflex):
+    # Default preprocessing: remove "-" for morphological segmentation
+    reflex = re.sub(r'\-', '', reflex)
+    return reflex
+
+
+def preprocess_orthography(orthographic_form):
+    # Remove irregular and loanword markers
+    orthographic_form = re.sub(re.escape(LOANWORD_CH), "", orthographic_form)
+    orthographic_form = re.sub(re.escape(IRREGULAR_CH), "", orthographic_form)
+    return orthographic_form
+
+
 class ReconstructionFile:
-    def __init__(self, infile, ancestors, sep='\t', exclude_irregular=True):
+    def __init__(self,
+                 infile,
+                 ancestors,
+                 sep='\t',
+                 exclude_irregular=False,
+                 exclude_loanwords=False,
+                 ):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestors = ancestors
         self.exclude_irregular = exclude_irregular
+        self.exclude_loanwords = exclude_loanwords
         self.content = self.load(self.file, self.ancestors, sep=sep)
 
     def load(self, input_file, ancestors, sep='\t'):
@@ -94,15 +117,18 @@ class ReconstructionFile:
                     etymonOrthForms = split_variants(etymonOrth)
                     etymonPhonForms = split_variants(etymonPhon)
                     for etymonOrth, etymonPhon in zip(etymonOrthForms, etymonPhonForms):
-                        etymonPhon = self.preprocess_reflex(etymonPhon)
+                        etymonPhon = preprocess_reflex(etymonPhon)
                         for lang, reflex in reflexes.items():
                             if reflex != '':
-                                if not self.exclude_irregular and not reflex.startswith(IRREGULAR_CH) and not reflex.startswith(LOANWORD_CH):
-                                    phonForms = split_variants(re.split(transcription_split_regex, reflex)[-1])
-                                    phonForms = map(self.preprocess_reflex, phonForms)
-                                    phonForms = map(normalize_ipa_ch, phonForms)
-                                    orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
-                                    test_data[(concept, ancestor, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
+                                if self.exclude_irregular and reflex.startswith(IRREGULAR_CH):
+                                    continue
+                                if self.exclude_loanwords and reflex.startswith(LOANWORD_CH):
+                                    continue
+                                phonForms = split_variants(re.split(transcription_split_regex, reflex)[-1])
+                                phonForms = map(preprocess_reflex, phonForms)
+                                phonForms = map(normalize_ipa_ch, phonForms)
+                                orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
+                                test_data[(concept, ancestor, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
         return test_data
 
     def test(self, tips, log_outdir=None, **kwargs):
@@ -117,12 +143,6 @@ class ReconstructionFile:
                 log_outdir=log_outdir,
                 **kwargs
             )
-    
-    @staticmethod
-    def preprocess_reflex(reflex):
-        # Default preprocessing: remove "-" for morphological segmentation
-        reflex = re.sub(r'\-', '', reflex)
-        return reflex
 
 
 def test_forms(lect_name,
@@ -161,7 +181,7 @@ def test_forms(lect_name,
                 reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag)
                 hyp = reflex.form
                 refs = data[lect_name]
-                phonRefs = [pair[-1] for pair in refs]
+                orthRefs, phonRefs = zip(*refs)
                 phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
                 for phone in phones:
                     if _is_vowel(phone):
@@ -169,6 +189,7 @@ def test_forms(lect_name,
                     else:
                         consonants.add(phone)
                 if hyp in phonRefs:
+                    orthRef = orthRefs[phonRefs.index(hyp)]
                     correct.append(
                         {
                             "concept": concept,
@@ -177,6 +198,7 @@ def test_forms(lect_name,
                             "etymonPhon": etymonPhon,
                             "reflex": reflex,
                             "refs": refs,
+                            "loanword": orthRef.startswith(LOANWORD_CH),
                         }
                     )
                     changes.append(reflex.getNchanges())
@@ -191,6 +213,7 @@ def test_forms(lect_name,
                             "reflex": reflex,
                             "refs": refs,
                             "dist": dist,
+                            "loanword": any(ref.startswith(LOANWORD_CH) for ref in orthRefs),
                         }
                     )
                     sims.append(1-dist)
@@ -221,16 +244,17 @@ def test_forms(lect_name,
         for entry in incorrect:
             concept = entry["concept"]
             ancestor = entry["ancestor"]
-            etymonOrth = entry["etymonOrth"]
+            etymonOrth = preprocess_orthography(entry["etymonOrth"])
             etymonPhon = entry["etymonPhon"]
             reflex = entry["reflex"]
             refs = entry["refs"]
             dist = entry["dist"]
             hyp = reflex.form
-            orthRefs = [pair[0] for pair in refs]
-            phonRefs = [pair[-1] for pair in refs]
+            orthRefs, phonRefs = zip(*refs)
+            orthRefs = list(map(preprocess_orthography, orthRefs))
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-            line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}> [-{dist}]'
+            loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
+            line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}>{loanword_annotation}[-{dist}]'
             trace = reflex.trace_changes()
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
@@ -238,7 +262,7 @@ def test_forms(lect_name,
         for entry in correct:
             concept = entry["concept"]
             ancestor = entry["ancestor"]
-            etymonOrth = entry["etymonOrth"]
+            etymonOrth = preprocess_orthography(entry["etymonOrth"])
             etymonPhon = entry["etymonPhon"]
             reflex = entry["reflex"]
             refs = entry["refs"]
@@ -264,12 +288,13 @@ def test_forms(lect_name,
                     continue
 
             hyp = reflex.form
-            orthRefs = [pair[0] for pair in refs]
-            phonRefs = [pair[-1] for pair in refs]
+            orthRefs, phonRefs = zip(*refs)
+            orthRefs = list(map(preprocess_orthography, orthRefs))
             ref_i = phonRefs.index(hyp)
             orthRef = orthRefs[ref_i]
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
-            line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}> ({reflex.n_changes} changes)'
+            loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
+            line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}>{loanword_annotation}({reflex.n_changes} changes)'
             trace = reflex.trace_changes()
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
@@ -308,10 +333,11 @@ def parse_args(default_file):
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
     parser.add_argument('-a', '--ancestor', default=None, help='Ancestral variety to use as starting point of derivation')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
+    parser.add_argument('--exclude_irregular', action='store_true', dest='exclude_irregular', help='Exclude irregular forms from tests')
+    parser.add_argument('--exclude_loanwords', action='store_true', dest='exclude_loanwords', help='Exclude known loanwords from tests')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
-    parser.add_argument('--exclude_irregular', action='store_true', dest='warn_unused', help='Exclude irregular forms from tests')
     parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
-    parser.set_defaults(warn_unused=False, exclude_irregular=False)
+    parser.set_defaults(warn_unused=False, exclude_irregular=False, exclude_loanwords=False)
     args = parser.parse_args()
     return args
 
@@ -423,12 +449,14 @@ def run_test(args, ancestral_tree, outdir=""):
             infile=args.file,
             ancestors=ancestors,
             sep=args.sep,
-            exclude_irregular=args.exclude_irregular
+            exclude_irregular=args.exclude_irregular,
+            exclude_loanwords=args.exclude_loanwords,
         )
-        reconstruction_file.test(tips,
-                                 warn_unused=args.warn_unused,
-                                 log_outdir=outdir,
-                                 )
+        reconstruction_file.test(
+            tips,
+            warn_unused=args.warn_unused,
+            log_outdir=outdir,
+        )
 
     else:
         raise NotImplementedError

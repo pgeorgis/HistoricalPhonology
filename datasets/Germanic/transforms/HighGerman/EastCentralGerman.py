@@ -7,6 +7,7 @@ from phonUtils.phonTransforms import regressiveVoicingAssimilation
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
+from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
 from datasets.Germanic.transforms.regions import EastCentralGermany, EasternEurope, Poland, EastPrussia
 
 
@@ -136,6 +137,18 @@ def toYiddish(word, pos='', **kwargs):
 
     # /x/ > /χ/
     word.sub('x', 'χ')
+
+    # Borrowings from Standard German
+    word = word.loan_from(
+        etyma=[
+            "ɣˈɑi̯stɑz", # GHOST <Geist>
+            "sprˈɑːku", # SPEECH <Sprache>
+        ],
+        patterns=['ː', '[çx]'],
+        repls=['ː', 'χ'],
+        source=StandardGerman,
+        description="Borrowed from Standard German"
+    )
 
     return word
 

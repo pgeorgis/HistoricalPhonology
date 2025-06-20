@@ -9,6 +9,7 @@ from histphon.reconstruction import Lect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
+from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import NorthSea, NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
 
 
@@ -127,6 +128,17 @@ def toMiddleFrisian(word, **kwargs):
     
     # Initial /h/ lost before sonorants
     word.sub('h(?=[nrlw])', '', description='Initial /h/ lost before sonorants')
+
+    # Borrowings from Middle English
+    word = word.loan_from(
+        etyma=[
+            "bˈɑi̯tɑz", # BOAT
+        ],
+        # patterns=['ɔː'],
+        # repls=['oː'],
+        source=MiddleEnglish,
+        description="Borrowed from Middle English"
+    )
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
     if word.pos in 'VERB':

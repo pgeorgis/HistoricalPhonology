@@ -1,8 +1,11 @@
 import copy
+import logging
 import re
 from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
-import logging
+from typing import Iterable
+
+from histphon.loanwords import BorrowingEvent
 from phonUtils.syllables import syllabify
 
 logger = logging.getLogger(__name__)
@@ -119,7 +122,9 @@ class Lect:
 
     def reflex(self, form, start_from=None, pos='', **kwargs):
         if isinstance(form, str):
-            form = Reflex(form, pos=pos, regions=self.regions, **self.kwargs)
+            reflex_kwargs = self.kwargs.copy()
+            reflex_kwargs.update(kwargs)
+            form = Reflex(form, pos=pos, regions=self.regions, **reflex_kwargs)
         return self.recipe(form, start_from=start_from, **kwargs)
 
 
@@ -341,7 +346,7 @@ class Reflex:
 
             #Cancel the substitution if it matches one of the exceptions
             if check_exceptions(self.forms[-1], new_form, exception):
-                return     
+                return
 
             self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
@@ -520,9 +525,9 @@ class Reflex:
             new_form = pattern.sub(repl, form)
             self.add_form(new_form, description=description, resolve_illegal_seqs=False, apply_rules=False)
 
-    def add_irregularity(self, etymons, patterns, repls, description=None, **kwargs):
+    def add_irregularity(self, etyma, patterns, repls, description=None, **kwargs):
         """Add an irregular sound change that applies to only specific words"""
-        if self.etymon in etymons:
+        if self.etymon in etyma:
             if description:
                 description = f'Irregularity (/{self.etymon}/): ' + description
             else:
@@ -575,7 +580,7 @@ class Reflex:
             if description not in used:
                 unused.append(description)
         return set(unused)
-    
+
     def update_regions(self, add_regions=None, remove_regions=None):
         if add_regions:
             self.regions.update(add_regions)
@@ -585,6 +590,70 @@ class Reflex:
     def in_region(self, *regions):
         regions_check = set(region.name if isinstance(region, Region) else region for region in regions)
         return any(region in self.regions for region in regions_check)
+
+    def loan_into(self, etyma: list, target_lects: list):
+        """Raises an BorrowingEvent exception which will abort further changes within the source language.
+        NB: Requires @loanword_source to be set as innovation function decorator."""
+        if self.check_loanword_criteria(etyma, target_lects):
+            raise BorrowingEvent(self)
+
+    def loan_from(self,
+                  etyma: list,
+                  source: Lect | Iterable | str,
+                  patterns: list = None,
+                  repls: list = None,
+                  description: str = None,
+                  **kwargs
+                  ):
+        """Replaces the current Reflex object with a Reflex object from the source
+        lect including changes up until the borrowing event."""
+        if self.check_loanword_criteria(etyma):
+
+            # TODO add better method for including a description of the borrowing event; this won't be marked if no further changes
+            if description is None:
+                description = f"--> /{self.form}/ borrowed from {source.name if isinstance(source, Lect) else source}"
+
+            if isinstance(source, Lect):
+                # Add loan_target kwarg flag in order to match when referenced from loan_into()
+                self_kwargs = self.kwargs.copy()
+                self_kwargs["loan_target"] = self.stage
+
+                # Derive the etymon instead via the loanword source lect
+                loanword = source.reflex(self.etymon, pos=self.pos, **self_kwargs)
+
+                # Inherit stage, regions, and rules/parameters from target lect
+                loanword.set_stage(self.stage)
+                loanword.illegal_sequences = self.illegal_sequences
+                loanword.rules = self.rules
+                loanword.rule_counter = self.rule_counter
+                loanword.regions = self.regions
+            elif isinstance(source, str):
+                self.sub(self.form, source, description=description)
+                loanword = self
+            elif isinstance(source, Iterable):
+                if len(source) != len(etyma):
+                    raise ValueError("Unequal numbers of etyma and source supplied")
+                etymon_loansource_pairs = dict(zip(etyma, source))
+                self.sub(self.form, etymon_loansource_pairs[self.etymon], description=description)
+            else:
+                raise TypeError(f"Expected Lect or Iterable, found {type(source)}")
+
+            # Apply additional changes associated with entering the target language
+            if patterns is not None and repls is not None:
+                loanword.multisub(patterns, repls, description=description, **kwargs)
+
+            return loanword
+
+        return self
+
+    def check_loanword_criteria(self, etyma: list, target_lects: list = None) -> bool:
+        """Check if the reflex's etymon and target lect match the borrowing criteria."""
+        if self.etymon not in etyma:
+            return False
+        if target_lects and self.kwargs.get("loan_target") not in target_lects:
+            return False
+        return True
+
 
 
 def check_exceptions(original_form, new_form, exception):

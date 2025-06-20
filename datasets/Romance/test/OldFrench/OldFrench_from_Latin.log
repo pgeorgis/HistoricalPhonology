@@ -1,9 +1,9 @@
-Latin > Old French: 32.0% [103/322]
+Latin > Old French: 31.7% [103/325]
 Average 6.9 innovations
 
-Old French phones: 23 consonants, 26 vowels
+Old French phones: 23 consonants, 27 vowels
 Consonants: b, d, f, j, k, l, m, n, p, r, s, t, v, w, z, ŋ, ɡ, ɲ, ʎ, ʤ, ʦ, ʧ, θ
-Vowels: a, ã, e, i, ĩ, o, u, ũ, y, ɔ, ə, ɛ, ˈa, ˈã, ˈe, ˈẽ, ˈi, ˈĩ, ˈo, ˈõ, ˈu, ˈũ, ˈy, ˈỹ, ˈɔ, ˈɛ
+Vowels: a, ã, e, ẽ, i, ĩ, o, u, ũ, y, ɔ, ə, ɛ, ˈa, ˈã, ˈe, ˈẽ, ˈi, ˈĩ, ˈo, ˈõ, ˈu, ˈũ, ˈy, ˈỹ, ˈɔ, ˈɛ
 
 <Latin "HELP": /adiuːtˈaːrɛ/ <adiūtāre>
 	>Old French: */ajdˈer/ - /ajdjˈer/ <aidier> [-1]
@@ -2261,6 +2261,26 @@ STAGE 3: GALLO-ROMANCE
 kˈorto > kˈort	Loss of final unstressed vowels except /a/
 kˈort		Final form
 
+<Latin "FREE": /lʲˈiːbɛrʊ̃ː/ <līberum>
+	>Old French: */lˈivrə/ - /lˈibrə/ <libre> [LOANWORD] [-1]
+lʲˈiːbɛrʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+lʲˈiːbɛrʊ̃ː > lʲˈibɛrʊ̃ː	Loss of vowel length distinctions
+lʲˈibɛrʊ̃ː > lˈibɛrʊ̃ː	Neutralization of /ɫ, lʲ/ > /l/
+lˈibɛrʊ̃ː > lˈibɛrʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+lˈibɛrʊ > lˈibɛro	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+lˈibɛro > lˈiβɛro	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+lˈiβɛro > lˈiβro	Loss of intertonic (unstressed, word medial) vowels except /a/
+STAGE 3: GALLO-ROMANCE
+lˈiβro > lˈiβr	Loss of final unstressed vowels except /a/
+lˈiβr > lˈiβre	Resolve word-final clusters by inserting /e/
+STAGE 4: OÏL-ARPITAN
+lˈiβre > lˈivre	/β/ > /v/
+STAGE 5: OLD FRENCH
+lˈivre > lˈivrə	Unstressed /e/ > /ə/
+lˈivrə		Final form
+
 <Latin "LINE": /lʲˈiːneãː/ <līneam>
 	>Old French: /lˈĩɲə/ <ligne> (9 changes)
 lʲˈiːneãː		Etymon
@@ -3955,6 +3975,30 @@ STAGE 5: OLD FRENCH
 eːpˈĩna > eːpˈĩnə	Unstressed /a/ > /ə/
 eːpˈĩnə		Final form
 
+<Latin "STATE": /stˈatʊ̃ː/ <statum>
+	>Old French: */eːtˈe/ - /estˈaθ/ <estat> [LOANWORD] [-3]
+stˈatʊ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+stˈatʊ̃ː > stˈatʊ	Loss of vowel nasalization
+STAGE 2: WESTERN ROMANCE
+stˈatʊ > stˈato	Western Romance vowel shift: /ɪ, ʊ/ > /e, o/
+stˈato > stˈado	First lenition: /p, t, k, b, d, ɡ/ > /b, d, ɡ, β, ð, ɣ/
+stˈado > estˈado	Word-initial vowel epenthesis /sC/ > /esC/
+STAGE 3: GALLO-ROMANCE
+estˈado > estˈaːdo	Lengthening of vowels in stressed, open syllables
+estˈaːdo > estˈaːd	Loss of final unstressed vowels except /a/
+STAGE 4: GALLO-RHAETIAN
+estˈaːd > estˈaːt	Final obstruent devoicing
+STAGE 5: OÏL-ARPITAN
+estˈaːt > estˈaːθ	Lenition of final postvocalic coronal stops: /t, c/ > /θ, x, ç/
+estˈaːθ > estˈaθ	Loss of Gallo-Romance vowel length
+estˈaθ > ehtˈaθ	Pre-consonantal /s, z/ debuccalize to /h/
+ehtˈaθ > eːtˈaθ	Loss of pre-consonantal /h/, lengthens preceding vowel
+STAGE 6: OLD FRENCH
+eːtˈaθ > eːtˈa	Loss of dental fricatives /θ, ð/ and vowel shifts around deletion
+eːtˈa > eːtˈe	Stressed /a/ > /e/ in open syllables not followed by a palatal
+eːtˈe		Final form
+
 <Latin "STAR": /stˈeːɫãː/ <*stēlam>
 	>Old French: */eːtˈojlə/ - /estˈɔjlə/ <estoile> [-2]
 stˈeːɫãː		Etymon
@@ -5031,6 +5075,27 @@ STAGE 3: GALLO-ROMANCE
 STAGE 4: OLD FRENCH
 ɡrˈɔss > ɡrˈɔs	De-geminate consonants
 ɡrˈɔs		Final form
+
+<Latin "NICE": /ɡɛntˈiːɫɛ̃ː/ <gentīlem>
+	>Old French: */ʤə̃ntˈil/ - /ʤẽntˈil/ <gentil> [LOANWORD] [-1]
+ɡɛntˈiːɫɛ̃ː		Etymon
+STAGE 1: VULGAR LATIN/PROTO-ROMANCE
+ɡɛntˈiːɫɛ̃ː > ɡɛntˈiɫɛ̃	Loss of vowel length distinctions
+ɡɛntˈiɫɛ̃ > ɡɛntˈilɛ̃	Neutralization of /ɫ, lʲ/ > /l/
+ɡɛntˈilɛ̃ > ɡɛntˈilɛ	Loss of vowel nasalization
+STAGE 2: ITALO-WESTERN ROMANCE
+ɡɛntˈilɛ > ɡʲɛntˈilɛ	Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/
+ɡʲɛntˈilɛ > jɛntˈilɛ	Palatalization: /gj~ɡʲ/ > /j/
+STAGE 3: GALLO-ROMANCE
+jɛntˈilɛ > jɛntˈiːlɛ	Lengthening of vowels in stressed, open syllables
+jɛntˈiːlɛ > jɛntˈiːl	Loss of final unstressed vowels except /a/
+jɛntˈiːl > ʤɛntˈiːl	Palatal fortition: /j/ > /ʝ/ > /ʤ/
+STAGE 4: OÏL-ARPITAN
+ʤɛntˈiːl > ʤɛntˈil	Loss of Gallo-Romance vowel length
+ʤɛntˈil > ʤɛ̃ntˈil	Vowel nasalization
+STAGE 5: OLD FRENCH
+ʤɛ̃ntˈil > ʤə̃ntˈil	Unstressed /e/ > /ə/
+ʤə̃ntˈil		Final form
 
 <Latin "KNEE": /ɡɛnˈʊkʊɫʊ̃ː/ <genuculum>
 	>Old French: */ʤə̃nˈoʎ/ - /ʤənˈuʎ/ <genoil> [-2]

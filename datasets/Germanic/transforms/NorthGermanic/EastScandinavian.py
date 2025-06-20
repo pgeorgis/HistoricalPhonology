@@ -8,6 +8,7 @@ from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, toLateOldNorse
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import toModernNorwegian
+from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
 from datasets.Germanic.transforms.regions import ContinentalScandinavia, EastScandinavia, WestScandinavia
 
 
@@ -32,6 +33,20 @@ def toDanish(word, **kwargs):
     word.sub(fr'(?<!r)ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
 
     word.sub('θ', 't') # c. 1300s
+
+    # Borrowings from Middle Low German
+    word = word.loan_from(
+        etyma=[
+            "ɸˈelθuz", # FIELD
+            "sˈɑi̯pɔ̃ː", # SOAP
+        ],
+        # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,
+        # since Danish did not have final obstruent devoicing 
+        patterns=['b̥', 'd̥', 'ɡ̊'],
+        repls=['p', 't', 'k'],
+        source=MiddleLowGerman,
+        description="Loaned from Middle Low German"
+    )
 
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
@@ -297,6 +312,19 @@ def toOldSwedish(word, **kwargs):
     word.sub(r'([nl])ð', r'\1\1', description='/nð, lð/ > /nn, ll/')
     # /rð/ > /rd/
     word.sub('rð', 'rd')
+
+    # Borrowings from Middle Low German
+    word = word.loan_from(
+        etyma=[
+            "ɸˈelθuz", # FIELD
+        ],
+        # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,
+        # since Swedish did not have final obstruent devoicing 
+        patterns=['b̥', 'd̥', 'ɡ̊'],
+        repls=['p', 't', 'k'],
+        source=MiddleLowGerman,
+        description="Loaned from Middle Low German"
+    )
 
     return word
 

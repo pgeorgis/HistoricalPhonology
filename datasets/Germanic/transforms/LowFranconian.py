@@ -8,6 +8,7 @@ from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
 
 LOW_FRANCONIAN_DEVOICE_MAP = defaultdict(lambda x: x+'̥')
@@ -473,6 +474,17 @@ def toMiddleDutch(word, **kwargs):
     # /sk/ > /sx/
     word.sub('sk', 'sx')
 
+    # Borrowings from Middle English
+    word = word.loan_from(
+        etyma=[
+            "bˈɑi̯tɑz", # BOAT
+        ],
+        patterns=['ɔː'],
+        repls=['oɔ̯'],
+        source=MiddleEnglish,
+        description="Borrowed from Middle English"
+    )
+
     return word
 
 def toModernDutch(word, **kwargs):
@@ -483,7 +495,7 @@ def toModernDutch(word, **kwargs):
 
     # /x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing
     word.add_irregularity(
-        etymons=['xˈɑu̯xɑz'],
+        etyma=['xˈɑu̯xɑz'],
         patterns=['x$'],
         repls=['ɣ̊'],
         description='/x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing'

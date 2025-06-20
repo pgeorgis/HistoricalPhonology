@@ -6,6 +6,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
+from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
 from datasets.Germanic.transforms.regions import CentralRhine, NorthRhine
 
 
@@ -77,6 +78,17 @@ def toCentralFranconian(word, pos='', **kwargs):
 
     # Short /i/ > /e/
     word.sub('[ɪi](?!.̯|ː|j)', 'e', description='Short /i/ > /e/')
+    
+    # Borrowings from Standard German
+    word = word.loan_from(
+        etyma=[
+            "plˈixti", # PLIGHT <Pflicht>
+        ],
+        patterns=['p͡f', 'ɪ', 'ç'],
+        repls=['f', 'i', 'ɕ'],
+        source=StandardGerman,
+        description="Borrowed from Standard German"
+    )
 
     return word
 

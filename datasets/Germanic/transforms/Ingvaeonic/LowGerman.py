@@ -5,11 +5,13 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
+from histphon.loanwords import loanword_source
+from histphon.reconstruction import Lect, Dialect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic
+from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import LowerGermany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
 
 DEVOICE_MAP = defaultdict(lambda x: x+'̥')
@@ -54,6 +56,7 @@ def toOldSaxon(word, **kwargs):
     return word
 
 
+@loanword_source
 def toMiddleLowGerman(word, **kwargs):
     word.set_stage('Middle Low German')
 
@@ -89,6 +92,18 @@ def toMiddleLowGerman(word, **kwargs):
 
         # /w/ > /v/
         word.sub('w', 'v')
+
+
+    # Borrowings from Middle English
+    word = word.loan_from(
+        etyma=[
+            "bˈɑi̯tɑz", # BOAT
+        ],
+        patterns=['ɔː'],
+        repls=['oː'],
+        source=MiddleEnglish,
+        description="Borrowed from Middle English"
+    )
 
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(

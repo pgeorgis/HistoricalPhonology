@@ -66,7 +66,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
         # <þursuz> /θˈursuz/ 'dry' > /þurʀī/
         word.add_irregularity(
-            etymons=['θˈursuz'],
+            etyma=['θˈursuz'],
             patterns=['su$'],
             repls=['ʀiː'],
             description="<þursuz> /θˈursuz/ 'dry' > /þurʀī/"
@@ -141,7 +141,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
 
     # Irregularity: /ɸˈɔːr/ > /fˈuir/ as a result of paradigm normalization/leveling from GEN/DAT/INSTR forms <*fui-niz/ni/nē>
-    word.add_irregularity(etymons=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
+    word.add_irregularity(etyma=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
 
     return word
 

@@ -7,6 +7,7 @@ from phonUtils.phonTransforms import degeminate
 from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
+from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
 from datasets.Germanic.transforms.regions import Switzerland, Alsace, Swabia, Bavaria, Austria
 
 
@@ -169,6 +170,18 @@ def toSwabian(word, **kwargs):
     word.sub(rf'iː(?![{vowels}]|[ɡ])', 'ae̯', description='/iː/ > /ae̯/')
     # /ø/ unrounds to /e/
     word.sub('ø', 'e', description='/ø/ unrounds to /e/')
+
+    # Borrowings from Standard German
+    word = word.loan_from(
+        etyma=[
+            "ɣˈɑi̯stɑz", # GHOST <Geist>
+            "xˈɑi̯lɑɣɑz", # HOLY <heilig>
+        ],
+        patterns=['aɪ̯', 'ɪ', 'ç', 'st'],
+        repls=['ae̯', 'i', 'ɡ̊', 'ʃt'],
+        source=StandardGerman,
+        description="Borrowed from Standard German"
+    )
 
     # Initial /k/ acquires aspiration
     word.sub('^k(?!ʰ)', 'kʰ', description='Initial /k/ acquires aspiration')

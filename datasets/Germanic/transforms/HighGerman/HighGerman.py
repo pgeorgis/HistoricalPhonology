@@ -10,6 +10,7 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman, ModernLowGerman
 from datasets.Germanic.transforms.regions import UpperGermany, Switzerland, Bavaria, CentralGermany, SouthRhine, CentralRhine, NorthRhine, WestCentralGermany, EastCentralGermany, EasternEurope, Poland
 
 
@@ -352,7 +353,7 @@ def toMiddleHighGerman(word, **kwargs):
              description='/nt/ revoices to /nd/')
     # Sporadic revoicing of /lt/ > /ld/
     word.add_irregularity(
-            etymons=['skˈelduz'],
+            etyma=['skˈelduz'],
             patterns=['lt'],
             repls=['ld'],
             description='Sporadic revoicing of /lt/ > /ld/'
@@ -363,6 +364,16 @@ def toMiddleHighGerman(word, **kwargs):
         patterns=['nl'],
         repls=['l'],
         description='Cluster reduction'
+    )
+
+    # Borrowings from Middle Low German
+    word = word.loan_from(
+        etyma=[
+            "bˈɑi̯tɑz", # BOAT (< Middle Low German < Middle English)
+            "xˈundɑrɑðɑ̃", # HUNDRED
+        ],
+        source=MiddleLowGerman,
+        description="Borrowed from Middle Low German"
     )
 
     return word
@@ -404,7 +415,7 @@ def toEarlyNewHighGerman(word, **kwargs):
     # /ɡ/ instead of /h/ in infinitive and present tense forms due to analogy with past tense forms
     if not word.in_region(WestCentralGermany, Switzerland):
         word.add_irregularity(
-            etymons=['slˈɑxɑnɑ̃'],
+            etyma=['slˈɑxɑnɑ̃'],
             patterns=['h'],
             repls=['ɡ'],
             description='/ɡ/ > /h/ in infinitive and present tense forms due to analogy with past tense forms'
@@ -508,6 +519,15 @@ def toNewHighGerman(word, **kwargs):
             syl_type='OPEN',
             description='Stressed short vowels lengthen in open syllables'
         )
+
+    # Borrowings from Modern Low German
+    word = word.loan_from(
+        etyma=[
+            "kˈiu̯kiːnɑ̃", # CHICKEN
+        ],
+        source=ModernLowGerman,
+        description="Borrowed from Low German"
+    )
 
     # Word-final /ɪɡ/ [ɪk] > /ɪç/
     word.sub(r'(?<=[iɪ])[ɡk]$', 'ç', description='Word-final /iɡ/ [ik] > /iç/')

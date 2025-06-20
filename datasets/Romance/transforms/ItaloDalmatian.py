@@ -8,7 +8,9 @@ from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
+from datasets.Romance.transforms.GalloRomance import OldFrench
 from datasets.Romance.transforms.regions import Corsica, Italy, SouthernItaly, Sardinia
+
 
 def ItaloDalmatian(word, regions=[], **kwargs):
     word.set_stage('Italo-Dalmatian')
@@ -41,6 +43,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     # Corsica: /ɡʲ, dʲ/ > /ɟ/ instead
     if word.in_region(Corsica):
         word.sub('[ɡd]ʲ', 'ɟ', description='Corsica: /ɡʲ, dʲ/ > /ɟ/')
+        word.set_rule(patterns=['[nŋ]ɟ'], repls=['ɲɟ'], description='Nasal place assimilation')
         nxt_descr = 'Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/'
     else:
         nxt_descr = 'Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/'
@@ -48,6 +51,29 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         patterns=['skʲ', 'kʲ', 'ɡʲ', '^tʲ', 'tʲ', '^dʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
         repls=['ʃ', 'ʧ', 'ʤ', 'ʧ', 'ʦ', 'ʤ', 'ʣ', r'\1\1'],
         description=nxt_descr
+    )
+
+    # Borrowings from Old French
+    oldFrenchBorrowingPatterns = [
+        "ã",
+        "ˈer",
+    ]
+    oldFrenchBorrowingRepls = [
+        "a",
+        "ˈare",
+    ]
+    if word.in_region(Corsica):
+        oldFrenchBorrowingPatterns.append("ʤ")
+        oldFrenchBorrowingRepls.append("ɟ")
+    word = word.loan_from(
+        etyma=[
+            "manduːkˈaːrɛ",  # EAT <mangier>
+            "wiˈaːtɪkʊ̃ː",  # JOURNEY <voyage>
+        ],
+        source=OldFrench,
+        patterns = oldFrenchBorrowingPatterns,
+        repls = oldFrenchBorrowingRepls,
+        description="Borrowed from Old French"
     )
 
     #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
@@ -155,8 +181,16 @@ def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
         repls=['cc', 'c'],
         description='/kj/ > /c/'
     )
+    
+    # /zj/ > /ʒ/
+    word.sub('zj', 'ʒ')
+    
+    # Simplification of infinitive suffix
+    if 'VERB' in word.pos:
+        word.sub('re$', '', description='Simplification of infinitive suffix')
 
-    if 'Sardinia' in regions:
+    # Divergence of Sassarese + Gallurese
+    if word.in_region(Sardinia):
         return word
 
     # Stressed /e/ lowered to /ɛ/ before /r/
@@ -188,6 +222,9 @@ def SouthernCorsican(word, regions=[], **kwargs):
     # Geminate /ll, ʎʎ/ > /ɖɖ/
     word.sub(r'(ʎʎ)|(ll)', 'ɖɖ', description='Geminate /ll, ʎʎ/ > /ɖɖ/')
     
+    # /Nɟ/ > /ɲɲ/
+    word.sub('[nɲŋ]ɟ', 'ɲɲ', description='/Nɟ/ > /ɲɲ/')
+    
     # Final /e/ reduced to /i/
     word.sub('(?<!ˈ)e$', 'i', description='Final /e/ reduced to /i/')
     
@@ -196,7 +233,15 @@ def SouthernCorsican(word, regions=[], **kwargs):
     
     # Post-vocalic /r/ > /l/
     word.sub(rf'(?<=[{vowels}])r(?!r)(?=[{consonants}])', 'l', description='Post-vocalic /r/ > /l/')
-    
+
+    # Hiatus resolution of identical vowels
+    word.set_rule(
+        patterns=[rf'ˈ([{vowels}])\1(?!̯)'], 
+        repls=[r'ˈ\1'],
+        id='Hiatus resolution',
+        description='Hiatus resolution'
+    )
+
     return word
 
 def toSassarese(word, regions=[], **kwargs):

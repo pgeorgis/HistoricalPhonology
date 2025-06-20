@@ -4,7 +4,9 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
+from histphon.constants import vowels
 from histphon.reconstruction import Lect, Dialect
+from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import Iberia, Brazil
 
@@ -264,13 +266,37 @@ def Iberian2Spanish(word, **kwargs):
     #Final /m/ > /n/
     word.sub('m$', 'n', description='Final /m/ > /n/')
 
+    #/f/ > /h/ in prevocalic (+ /j/) position in early Old Spanish
+    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ > /h/ in polysyllabic words except before /r, w/')
+
+    # Learned borrowings from Latin
+    word = word.loan_from(
+        etyma=[
+            "ˈaŋɡɛɫʊ̃ː", # ANGEL <angelum>
+            "bˈɛlʲlʲãː", # BEAUTIFUL.FEM <bellam>
+            "bˈɛlʲlʲʊ̃ː", # BEAUTIFUL.MASC <bellum>
+            "fˈaɫsʊ̃ː", # FALSE <falsum>
+            "fˈiːnɛ̃ː", # END <fīnem>
+            "fˈiːnʊ̃ː", # FINE <fīnum>
+            "fɫˈoːrɛ̃ː", # FLOWER <flōrem>
+            "frˈuːktʊ̃ː", # FRUIT <frūctum>
+            "jˈuːniʊ̃ː", # JUNE <iūnium>
+            "mˈɛdiʊ̃ː", # MEDIUM <medium>
+            "paɫˈatiʊ̃ː", # PALACE <palatium>
+            "pɫˈaŋɡɛrɛ", # WEEP <plangere>
+            "pɫˈuːmãː", # FEATHER <plūmam>
+            "prˈɛtiʊ̃ː", # PRICE <pretium>
+        ],
+        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{vowels}][ː̯]*)d'],
+        repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð'],
+        source=ProtoRomance,
+        description='Learned borrowing from Latin into Old Spanish'
+    )
+
     #Syncope of word-final /e/ after intervocalic coronal continuants + /ʦ/ (but not /ʣ/ nor plosives)
     word.sub('([aeɛioɔu][ʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
     #Final /-ono/ > /-on/ (unsure: needed for <don>)
     word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
-
-    #/f/ > /h/ in prevocalic (+ /j/) position in early Old Spanish
-    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ > /h/ in polysyllabic words except before /r, w/')
 
     #Word-final /ʎ/ > /l/
     word.sub('ʎ$', 'l', description='Word-final /ʎ/ > /l/')

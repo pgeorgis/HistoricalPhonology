@@ -148,10 +148,19 @@ class Dialect(Lect):
 
 
 class Reflex:
-    def __init__(self, form, pos='', regions=None, **kwargs):
+    def __init__(self,
+                 form: str,
+                 etymon: str = None,
+                 pos: str = '',
+                 concept: str = None,
+                 regions: list = None,
+                 **kwargs
+                 ):
         self.form = form
         self.forms = [form]
-        self.etymon = self.forms[0]
+        self.starting_form = form
+        self.etymon = self.starting_form if etymon is None else etymon
+        self.concept = concept
         self.pos = pos
         self.subs = {}
         self.n_transforms = 0
@@ -538,9 +547,9 @@ class Reflex:
 
     def trace_changes(self):
         if len(self.forms) < 2:
-            return f'No changes to {self.etymon}'
+            return f'No changes to {self.starting_form}'
 
-        changes = [f'{self.etymon}\t\tEtymon']
+        changes = [f'{self.starting_form}\t\tEtymon']
         stage_counter = 1
         n_changes = 0
         for i in range(1, len(self.forms)):

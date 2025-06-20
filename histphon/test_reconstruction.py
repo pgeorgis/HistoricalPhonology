@@ -97,6 +97,7 @@ class ReconstructionFile:
                 pos_tag = line[pos_i].strip()
             else:
                 pos_tag = ''
+            etyma = {}
             for ancestor, ancestor_idx in zip(ancestors, ancestor_i):
                 if ancestor_idx is None:
                     continue
@@ -118,6 +119,9 @@ class ReconstructionFile:
                     etymonPhonForms = split_variants(etymonPhon)
                     for etymonOrth, etymonPhon in zip(etymonOrthForms, etymonPhonForms):
                         etymonPhon = preprocess_reflex(etymonPhon)
+                        etyma[ancestor] = etymonPhon
+                        oldestAncestor = max(etyma, key=lambda x: len(ancestors[x]))
+                        oldestEtymon = etyma[oldestAncestor]
                         for lang, reflex in reflexes.items():
                             if reflex != '':
                                 if self.exclude_irregular and reflex.startswith(IRREGULAR_CH):
@@ -128,7 +132,7 @@ class ReconstructionFile:
                                 phonForms = map(preprocess_reflex, phonForms)
                                 phonForms = map(normalize_ipa_ch, phonForms)
                                 orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
-                                test_data[(concept, ancestor, etymonOrth, etymonPhon, pos_tag)][lang].extend(zip(orthForms, phonForms))
+                                test_data[(concept, ancestor, etymonOrth, etymonPhon, oldestEtymon, pos_tag)][lang].extend(zip(orthForms, phonForms))
         return test_data
 
     def test(self, tips, log_outdir=None, **kwargs):
@@ -172,13 +176,13 @@ def test_forms(lect_name,
         consonants = set()
         vowels = set()
         ancestor_data = {
-            (concept, ancestor_i, etymonOrth, etymonPhon, pos_tag):value for 
-            (concept, ancestor_i, etymonOrth, etymonPhon, pos_tag), value in test_data.items() if ancestor_i == ancestor
+            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag):value for 
+            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag), value in test_data.items() if ancestor_i == ancestor
         }
         for key, data in ancestor_data.items():
-            concept, _, etymonOrth, etymonPhon, pos_tag = key
-            if lect_name in data:
-                reflex = lect.reflex(etymonPhon, start_from=ancestor, pos=pos_tag)
+            concept, _, etymonOrth, etymonPhon, oldestEtymon, pos_tag = key
+            if lect_name in data:                
+                reflex = lect.reflex(etymonPhon, etymon=oldestEtymon, start_from=ancestor, pos=pos_tag, concept=concept)
                 hyp = reflex.form
                 refs = data[lect_name]
                 orthRefs, phonRefs = zip(*refs)

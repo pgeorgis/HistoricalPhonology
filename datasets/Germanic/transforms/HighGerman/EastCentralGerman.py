@@ -144,8 +144,8 @@ def toYiddish(word, pos='', **kwargs):
             "ɣˈɑi̯stɑz", # GHOST <Geist>
             "sprˈɑːku", # SPEECH <Sprache>
         ],
-        patterns=['ː', '[çx]'],
-        repls=['ː', 'χ'],
+        patterns=['ː', '[çx]', 'ə$'],
+        repls=['ː', 'χ', ''],
         source=StandardGerman,
         description="Borrowed from Standard German"
     )

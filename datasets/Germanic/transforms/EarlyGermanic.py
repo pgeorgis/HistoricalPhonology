@@ -105,11 +105,19 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /z~ʀ/ > /r/
     word.sub('[zʀ]', 'r')
 
-    # West Germanic gemination: consonants (but not /r/) after a short vowel and before /j/ are geminated
-    word.sub(rf'(?<={[vowels]})([^{vowels}jrː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
-    
+    # Postvocalic /s/ is voiced to /z/
+    word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
+    word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
+
+    # West Germanic gemination: consonants (but not /r, z/) after a short vowel and before /j/ are geminated
+    word.sub(rf'(?<={[vowels]})([^{vowels}jrzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
     word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
+
+    # Word-final /ij, j/ > /iː, i/
+    word.sub('ij$', 'iː', description='Word-final /ij/ > /iː/')
+    word.sub('(?<!j)j$', 'i', description='Word-final /j/ > /i/')
 
     # /ijɔ/ > /iu̯/
     word.sub('ijɔ', 'iu̯', uncertain=True)
@@ -131,10 +139,6 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
              exception=[rf'[{consonants}]h'],
              description='Intertonic short non-high vowels lost'
     )
-    
-    # Postvocalic /s/ is voiced to /z/
-    word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
-    word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
     # /e/ raises to /i/ before /k/ (cf. "I", "thick")
     # but seemingly not before other velars

@@ -39,8 +39,8 @@ def toLowFranconian(word, **kwargs):
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
-                              r'\1ə\2',
-                              description='Insert /ə/ to break up illegal consonant clusters at end of words',
+                              r'\1e\2',
+                              description='Insert /e/ to break up illegal consonant clusters at end of words',
                               immediate=True
                               )
 
@@ -315,13 +315,18 @@ def toOldDutch(word, **kwargs):
     # Monophthongization: /ei̯, ɔu̯/ > /eː, oː/
     # Diphthong /ei̯/ remains and merges with /ɛi̯/ in certain cases (before velars + /l/?): <eik>, <eigen>, <heilig>
     word.multisub(
-        patterns=['ei̯(?![kɡɣxɫl])', 'ɔu̯(?!w)'],
+        patterns=['ei̯(?![kɡɫl])', 'ɔu̯(?!w)'],
         repls=['eː', 'oː'],
         description='Monophthongization: /ei̯, ɔu̯/ > /eː, oː/'
     )
-
-    # /ei̯/ > /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
-    word.sub('ei̯', 'ɛi̯', description='/ei̯/ > /ɛi̯/ elsewhere')
+    
+    # /ɛ/ > /e/
+    word.sub('ɛ(?!i̯)', 'e')
+    # /ɔ/ > /o/
+    word.sub('ɔ(?!u̯)', 'o')
+    
+    # /ej/ > /ei̯/
+    word.sub('ej+', 'ei̯', description='/ej/ > /ei̯/')
 
     # Final obstruent devoicing
     word.devoice_map = LOW_FRANCONIAN_DEVOICE_MAP.copy()
@@ -337,6 +342,9 @@ def toOldDutch(word, **kwargs):
 def toMiddleDutch(word, **kwargs):
     # MIDDLE DUTCH (c. 1150-1500 CE)
     word.set_stage('Middle Dutch')
+
+    # /ei̯/ > /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
+    word.sub('ei̯', 'ɛi̯', description='/ei̯/ > /ɛi̯/')
 
     # /iu̯/ > /yː/ (not before nasals and /w/?)
     if not word.in_region(SouthwestNetherlands) or word.in_region(Holland):
@@ -394,7 +402,7 @@ def toMiddleDutch(word, **kwargs):
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Unstressed vowels reduce to /ə/
-    word.multisub(
+    word.set_rule(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
@@ -456,7 +464,7 @@ def toMiddleDutch(word, **kwargs):
     if word.in_region(SouthwestNetherlands) and not word.in_region(Holland):
         rN_to_reN()
     
-    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
+    # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German)
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Short vowels in stressed open syllables become long
@@ -464,6 +472,9 @@ def toMiddleDutch(word, **kwargs):
 
     if word.in_region(SouthwestNetherlands): # Afrikaans: after open syllable vowel lengthening
         rN_to_reN()
+
+    # Stressed /eː/ > /ɛː/ before tautosyllabic /r/
+    word.sub_syl('ˈeː(?=r)', 'ˈɛː', description='Stressed /eː/ > /ɛː/ before tautosyllabic /r/')
 
     # Lengthened /ɪː, ʏː/ lowered to /eː, øː/
     word.multisub(
@@ -674,6 +685,9 @@ def toSouthwesternDutch(word, **kwargs):
         repls=diphthong_targets,
         description=f'/oɔ̯, eɛ̯/ > /{", ".join(diphthong_targets)}/'
     )
+    
+    # /e, ɛ/ > /æ/ before tautosyllabic /r, l/
+    word.sub_syl('[eɛ](?=[rɾlɫ])', 'æ', description='/e, ɛ/ > /æ/ before tautosyllabic /r, l/')
 
     # Point at which Afrikaans branches off
     if word.in_region(SouthAfrica):
@@ -713,6 +727,9 @@ def toZeelandic(word, **kwargs):
 
     # /aː/ > /ɛː/
     word.sub('aː', 'ɛː')
+    
+    # /ɛi̯/ > /æi̯/
+    word.sub('ɛi̯', 'æi̯')
     
     # /ɪ/ > /i/ before /ŋ/
     word.sub(r'(ɪ)(?=ŋ)', r'i', description='/ɪ/ > /i/ before /ŋ/')

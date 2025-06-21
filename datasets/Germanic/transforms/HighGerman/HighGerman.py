@@ -133,7 +133,7 @@ def toOldHighGerman(word, **kwargs):
     highGermanUmlautExceptions = []
     if word.in_region(UpperGermany) and not word.in_region(CentralGermany):
         # Upper German (Bavarian + Alemannic): u > ü blocked if followed by velar
-        highGermanUmlautExceptions.append('y[ɣk]')
+        highGermanUmlautExceptions.append('y[ɣɡk]')
     word.set_rule(
         patterns=[rf'ɑ(?=ː?[{consonants}̻]*(i(?!̯)|j))',
                   rf'[ɔo](?=ː?[{consonants}̻]*(i(?!̯)|j))',

@@ -282,6 +282,9 @@ def ItaloDalmatian2StandardItalian(word, regions=[], **kwargs):
         repls=[r'\1i', 'e', 'o'],
         description='Vowel shift: /ɪ, ʊ/ > /e~i, o/'
     )
+    
+    # /ʝ/ > /ʤ/
+    word.sub('ʝ', 'ʤ')
 
     #Italian Lenition
     def ItalianLenition(form, lenition_dict={'b':'v', 'p':'b', 't':'d', 'k':'ɡ'}):

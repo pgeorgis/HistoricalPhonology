@@ -8,7 +8,7 @@ from histphon.constants import vowels
 from histphon.reconstruction import Lect, Dialect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
-from datasets.Romance.transforms.regions import Iberia, Brazil
+from datasets.Romance.transforms.regions import Iberia, WesternIberia, Galicia, Portugal, Brazil
 
 def IberianRomance(word, **kwargs):
 
@@ -104,13 +104,6 @@ def IberianRomance(word, **kwargs):
     #/e/ deletes word-finally after /j/ (others?)
     word.sub('(?<=[j])[eɛ]$', '', description='/e, ɛ/ delete word-finally after /j/')
 
-    #/ej, ɛj/ > /e, ej/ word-medially
-    word.multisub(
-        patterns=['ˈej(?!$)', 'ˈɛj(?!$)'],
-        repls=['ˈe', 'ˈej'],
-        description='/ej, ɛj/ > /e, ej/ word-medially'
-    )
-
     #Simplification of consonant clusters
     word.multisub(
         patterns=[r'([ptkbdɡ])(?!\1)([ptkbdɡ])', '[pbtd]ʦ', 'dz', 'ŋɡ(?=[^ˈaeɛioɔuwj])', 'rs'],
@@ -143,18 +136,18 @@ def IberianRomance(word, **kwargs):
     #word.sub(r'([ʦʣ])ʲ', r'\1', description='Loss of palatalization on affricates: /ʦʲ, ʣʲ/ > /ʦ, ʣ/')
     word.sub(r'ʦʲ', r'ʦ', description='/ʦʲ/ > /ʦ/')
 
-    #Vowel raising before palatals /j, ʎ, ɲ/: /a, ε, ɔ, e, o/ > /e, e, o, i, u/
-    #Mid-low vowels also raise before palatalized /Cʲ/
+    #Vowel raising before palatals /j, ʎ, ɲ, Cʲ/: /a, ε, ɔ, e, o/ > /ɛ (> e), e, o, i, u/
+    word.sub('ˈa(?=j)', 'ˈɛ', description='/aj/ > /ɛj/')
+    word.sub('ˈɛ(?=j|.ʲ)', 'ˈe', description='/ɛ/ > /e/ before /j, Cʲ/')
     word.multisub(
         patterns=[
-            #'e(?=.ʲ)',
-            'ˈa(?=j)', #ʎɲ
-            'ˈɛ(?=j|(.ʲ))', #ʎɲ
-            'ˈo(?=[jʎɲ][^a]|[mpbβvsz]j)', # apparently not if next vowel is /a/ (PT vergonha vs. cunho/punho)?
-            'ˈɔ(?=([mpbβvsz][jʲ])|[jʎɲʣ])'],
+            'ˈo(?=[jɲ][^a]|[mpbβvsz]j)', # apparently not if next vowel is /a/ (PT vergonha/folha vs. cunho/punho)?
+            'ˈɔ(?=([mpbβvsz][jʲ])|[jɲʣ])'
+        ],
         repls=[
-            #'i',
-            'ˈe', 'ˈe', 'ˈu', 'ˈo'],
+            'ˈu',
+            'ˈo'
+        ],
         description='Stressed vowels raise before palatals: /a, ε, ɔ, o/ > /e, e, o, u/'
     )
 
@@ -171,6 +164,9 @@ def IberianRomance(word, **kwargs):
 def Iberian2Spanish(word, **kwargs):
     #OLD SPANISH
     word.set_stage('Old Spanish')
+    
+    # Stressed /ɔ/ > /o/ before /ʎ, ɲ/
+    word.sub('ˈɔ(?=[ʎɲ])', 'ˈo', description='Stressed /ɔ/ > /o/ before /ʎ, ɲ/')
 
     #/o/ > /u/ before nasals in closed syllables
     word.sub_syl('ˈo(?=[nɲŋ])', 'ˈu', syl_type='CLOSED', description='/o/ > /u/ before nasals in closed syllables')
@@ -726,7 +722,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     word.sub('(?<=[aeɛɔ])[uo]', 'w', description='Diphthongization: /Vu, Vo/ > /Vw/')
 
     #/uj/ > /u/
-    word.sub('uj', 'u', description='/uj/ > /u/')
+    word.sub('uj(?!.*[ou]$)', 'u', description='/uj/ > /u/')
 
     #/s/ > /ʃ/ before obstruents
     word.sub('s(?=[ptk])', 'ʃ', description='/s/ > /ʃ/ before obstruents')
@@ -849,19 +845,22 @@ Asturian = Lect(
 GalicianPortuguese = Lect(
     name = "Galician-Portuguese",
     ancestor = ProtoIberianRomance,
-    innovations = [Iberian2GalicianPortuguese]
+    innovations = [Iberian2GalicianPortuguese],
+    regions = [WesternIberia]
 )
 
 Galician = Lect(
     name = "Galician",
     ancestor = GalicianPortuguese,
-    innovations = [GaPt2Galician]
+    innovations = [GaPt2Galician],
+    regions = [Galicia]
 )
 
 Portuguese = Lect(
     name = "Portuguese",
     ancestor = GalicianPortuguese,
     innovations = [GaPt2Portuguese],
+    regions = [Portugal]
 )
 
 BrazilianPortuguese = Dialect(

@@ -4,13 +4,26 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.phonTransforms import degeminate
+from histphon.constants import consonants
 from histphon.reconstruction import Lect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from datasets.Romance.transforms.regions import Alps, Gaul, Iberia, Italy, Liguria
+from datasets.Romance.transforms.regions import Alps, Gaul, Iberia, Italy, Liguria, Portugal
 
 def ItaloWesternRomance(word, regions=[], **kwargs):
 
     word.set_stage('Italo-Western Romance')
+
+    # Metaphony: stressed /ɛ, ɔ/ raise to /e, o/ when preceding word-final /ɪ, ʊ/
+    if word.in_region(Portugal):
+        word.multisub(
+            patterns=[
+                r'ˈɛ(?=.*[ɪʊu]$)',
+                r'ˈɔ(?=.*[ɪʊu]$)',
+            ],
+            repls=['ˈe', 'ˈo'],
+            exception=['[oe](ll|rr)'], # blocked by <ll>, <rr>
+            description='Metaphony: stressed /ɛ, ɔ/ raise to /e, o/ when preceding word-final /o/'
+        )
 
     #/β/ > /v/
     word.sub('β', 'v', description='/β/ > /v/')
@@ -46,8 +59,16 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
         description='/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels'
     )
 
+    #Palatalization: /dj~dʲ/ > /j/
+    word.multisub(
+        patterns=['(?<![nŋw])[d][jʲ](?=(ˈ[aeɛəiɪoɔuʊ])|$)', '(?<![nŋ])[d][jʲ]'],
+        repls=['ʝ', 'j'],
+        description='Palatalization: /dj~dʲ/ > /ʝ~j/'
+    )
+    word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ > /j/')
+
     #Loss of intertonic /e/
-    word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', description='Loss of intertonic /e/')
+    word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', exception=[rf'ʲ[{consonants}]'], description='Loss of intertonic /e/')
 
     #/s, sʲ/ > /z, zʲ/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[ʲaeɛiɪoɔuʊwj])', 'z', description='/s, sʲ/ > /z, zʲ/ intervocalically')
@@ -133,14 +154,6 @@ def WesternRomance(word, regions=[], **kwargs):
         #Except where this would create a cluster of >3 consonants or illegal sequences
         exception=exception
     )
-
-    #Palatalization: /dj~dʲ/ > /j/
-    word.multisub(
-        patterns=['(?<![nŋw])[d][jʲ](?=(ˈ[aeɛəiɪoɔuʊ])|$)', '(?<![nŋ])[d][jʲ]'],
-        repls=['ʝ', 'j'],
-        description='Palatalization: /dj~dʲ/ > /ʝ~j/'
-    )
-    word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ > /j/')
 
     #Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants except /r/
     word.sub('(?<=[aeɛioɔu])[kɡ](?![ˈaeɛioɔurwjk]|$)', 'j', description='Post-vocalic velars /k, ɡ/ palatalize to /j/ before other consonants')

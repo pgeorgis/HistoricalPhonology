@@ -17,6 +17,9 @@ from datasets.Germanic.transforms.regions import Scandinavia, EastScandinavia, W
 def toProtoNorse(word, pos='', **kwargs):
     word.set_stage('Proto-Norse') # c. 2nd-8th centuries CE
 
+    # Long vowels are shortened in unstressed syllables
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
+
     # Vowel changes before /x/
     word.multisub(
         patterns=['iː?(?=[hx])', '(u|ɑu̯)(?=[hx])', 'ɑi̯(?=[hx])'],

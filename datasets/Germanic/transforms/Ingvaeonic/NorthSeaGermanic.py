@@ -126,13 +126,6 @@ def toAngloFrisian(word, pos='', **kwargs):
         description='Intervocalic /θ, s/ > /ð, z/'
     )
 
-    # /lθ, θl/ > /ld, dl/
-    word.multisub(
-        patterns=['lθ', 'θl'],
-        repls=['ld', 'dl'],
-        description='/lθ, θl/ > /ld, dl/'
-    )
-
     # /jj/ > /j/
     word.sub('jj', 'j')
 

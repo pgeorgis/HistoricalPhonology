@@ -8,7 +8,7 @@ from phonUtils.initPhoneData import plosives, fricatives
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman, ModernLowGerman
 from datasets.Germanic.transforms.regions import UpperGermany, Switzerland, Bavaria, CentralGermany, SouthRhine, CentralRhine, NorthRhine, WestCentralGermany, EastCentralGermany, EasternEurope, Poland
@@ -328,9 +328,7 @@ def toMiddleHighGerman(word, **kwargs):
     #word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
 
     # Final devoicing (not in Upper German nor in East Central German, except Standard German)
-    devoice_map = defaultdict(lambda x: x+'̥')
-    devoice_map['ɡ'] = 'ɡ̊'
-    devoice_map['ɣ'] = 'ɣ̊'
+    devoice_map = GermanicDevoiceMap()
     if not word.in_region(UpperGermany) or (word.in_region(UpperGermany) and word.in_region(EastCentralGermany)):
         word.set_rule(
             func=finalDevoicing,

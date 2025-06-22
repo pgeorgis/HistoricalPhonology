@@ -6,6 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, obstruents, consonants
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation
+from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
 
 def toGothic(word, pos='', regions=[], **kwargs):
     word.set_stage('East Germanic', add_regions=regions)
@@ -74,11 +75,8 @@ def toGothic(word, pos='', regions=[], **kwargs):
     )
 
     # Regressive voicing assimilation
-    devoice_map = defaultdict(lambda x: x+'̥')
-    devoice_map['ɡ'] = 'ɡ̊'
-    devoice_map['ɣ'] = 'ɣ̊'
     word.set_rule(func=regressiveVoicingAssimilation,
-                  devoice_dict=devoice_map,
+                  devoice_dict=GermanicDevoiceMap(),
                   exception=[r'[bdɡʣvzʒɣʁɦ][vmnlɫrʀ]'],
                   description='Regressive voicing assimilation'
     )

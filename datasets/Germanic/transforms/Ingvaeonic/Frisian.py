@@ -6,7 +6,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.p
 from phonUtils.phonTransforms import degeminate, finalDevoicing
 from histphon.constants import vowels, consonants, obstruents
 from histphon.reconstruction import Lect
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
@@ -247,12 +247,9 @@ def toWestFrisian(word, pos='', **kwargs):
     word.sub('tj', 'ʦj', description='/t/ > /ʦ/ before /j/')
     
     # Final obstruent devoicing
-    devoice_map = defaultdict(lambda x: x+'̥')
-    devoice_map['ɡ'] = 'ɡ̊'
-    devoice_map['ɣ'] = 'ɣ̊'
     word.set_rule(finalDevoicing,
                   phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'],
-                  devoice_dict=devoice_map,
+                  devoice_dict=GermanicDevoiceMap(),
                   description='Final obstruent devoicing'
     )
 

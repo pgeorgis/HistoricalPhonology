@@ -1,21 +1,24 @@
-from collections import defaultdict
 import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.constants import vowels, consonants, obstruents
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Dialect
+from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
 
-LOW_FRANCONIAN_DEVOICE_MAP = defaultdict(lambda x: x+'̥')
-LOW_FRANCONIAN_DEVOICE_MAP['ɡ'] = 'ɡ̊'
-LOW_FRANCONIAN_DEVOICE_MAP['ɣ'] = 'ɣ̊'
-LOW_FRANCONIAN_DEVOICE_MAP['v'] = 'f'
+
+def LowFranconianDevoiceMap():
+    devoice_map = GermanicDevoiceMap()
+    devoice_map['v'] = 'f'
+    return devoice_map
+
 
 def toLowFranconian(word, **kwargs):
     word.set_stage('Old Low Franconian', add_regions=word.regions)
@@ -33,6 +36,9 @@ def toLowFranconian(word, **kwargs):
         word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
                  description='Loss of /-i/ suffix from singular nouns'
     )
+    
+    # Short /ɔ/ > /ɑ/
+    word.sub('ɔ(?!ː)', 'ɑ', description='Short /ɔ/ > /ɑ/')
         
     # Loss of /-u/ suffix
     # Except after /n/ ?
@@ -157,7 +163,7 @@ def toMeuseRhenish(word, **kwargs):
     )
 
     # Final obstruent devoicing
-    word.devoice_map = LOW_FRANCONIAN_DEVOICE_MAP.copy()
+    word.devoice_map = LowFranconianDevoiceMap()
     word.set_rule(
         func=finalDevoicing,
         phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'],
@@ -331,7 +337,7 @@ def toOldDutch(word, **kwargs):
     word.sub('ej+', 'ei̯', description='/ej/ > /ei̯/')
 
     # Final obstruent devoicing
-    word.devoice_map = LOW_FRANCONIAN_DEVOICE_MAP.copy()
+    word.devoice_map = LowFranconianDevoiceMap()
     word.set_rule(
         func=finalDevoicing,
         phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ɣ'],
@@ -426,7 +432,7 @@ def toMiddleDutch(word, **kwargs):
     # Voiced and voiceless fricatives are merged:
     # Voicing assimilates to following phone
     # Voiceless word finally and before voiceless obstruents (+nasals), else voiced
-    word.devoice_map = LOW_FRANCONIAN_DEVOICE_MAP.copy()
+    word.devoice_map = LowFranconianDevoiceMap()
     word.modify_rule(
         id='final obstruent devoicing',
         devoice_dict=word.devoice_map,

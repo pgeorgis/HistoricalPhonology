@@ -8,21 +8,21 @@ from phonUtils.phonTransforms import finalDevoicing, degeminate
 from histphon.constants import vowels, consonants, obstruents
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Dialect
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import LowerGermany, Schleswig, Westphalia, Eastphalia, NortheastGermany, EastFrisia 
 
-DEVOICE_MAP = defaultdict(lambda x: x+'̥')
-DEVOICE_MAP['ɡ'] = 'ɡ̊'
-DEVOICE_MAP['ɣ'] = 'ɣ̊'
 
 def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
+
+    # Unstressed long vowels shortened
+    word.sub(rf'(?<![ˈ̯])([{vowels}])ː', r'\1', description='Unstressed long vowels shortened')
 
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
     word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
@@ -38,8 +38,8 @@ def toOldSaxon(word, **kwargs):
         description='/ɑi̯, ɑu̯, iu̯~i̯uː, eu̯, øy̯/ > /eː, oː, yː, eː, øː/'
     )
 
-    # /ɔː/ > /oː/
-    word.sub('ɔː', 'oː')
+    # Stressed /ɔː/ > /oː/
+    word.sub('ˈɔː', 'ˈoː', description='Stressed /ɔː/ > /oː/')
 
     # /θ/ > /d/
     word.sub('θ', 'd')
@@ -50,7 +50,7 @@ def toOldSaxon(word, **kwargs):
     # Final obstruent devoicing (fricatives first, later stops)
     word.set_rule(finalDevoicing,
                   phones=['v', 'z', 'ɣ'],
-                  devoice_dict=DEVOICE_MAP,
+                  devoice_dict=GermanicDevoiceMap(),
                   id='final devoicing stage 1',
                   description='Final obstruent devoicing (first stage: fricatives)')
     return word
@@ -135,7 +135,7 @@ def toMiddleLowGerman(word, **kwargs):
     if not word.in_region(Schleswig): # 'Westphalia'
         word.set_rule(finalDevoicing,
                     phones=['b', 'd', 'ɡ'],
-                    devoice_dict=DEVOICE_MAP,
+                    devoice_dict=GermanicDevoiceMap(),
                     id='final devoicing stage 2',
                     description='Final obstruent devoicing (second stage: stops)')
     return word

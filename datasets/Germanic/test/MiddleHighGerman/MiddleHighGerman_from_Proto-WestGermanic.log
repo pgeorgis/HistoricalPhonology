@@ -1,9 +1,9 @@
-Proto-West Germanic > Middle High German: 75.0% [9/12]
-Average 4.3 innovations
+Proto-West Germanic > Middle High German: 68.8% [11/16]
+Average 4.4 innovations
 
-Middle High German phones: 16 consonants, 10 vowels
-Consonants: b, f, h, k, kʰ, l, m, n, p, p͡f, r, t, x, z, ʃ, ʦ
-Vowels: ə, ˈi, ˈiə̯, ˈo, ˈou̯, ˈuː, ˈæː, ˈɑ, ˈɑː, ˈɛ
+Middle High German phones: 20 consonants, 11 vowels
+Consonants: b, d, d̥, f, h, k, kʰ, l, m, n, p, p͡f, r, t, w, x, z, ɡ, ʃ, ʦ
+Vowels: ə, ˈi, ˈiə̯, ˈo, ˈou̯, ˈoː, ˈuː, ˈæː, ˈɑ, ˈɑː, ˈɛ
 
 <Proto-West Germanic "deep": /dˈeu̯p/ <deup>
 	>Middle High German: /tˈiə̯f/ <tief> (4 changes)
@@ -97,6 +97,16 @@ sprˈɑːxu > ʃprˈɑːxu	/s/ > /ʃ/ before another consonant in syllable onset
 ʃprˈɑːxu > ʃprˈɑːxə	Unstressed vowels reduce to schwa
 ʃprˈɑːxə		Final form
 
+<Proto-West Germanic "wild": /wˈilθiː/ <wilþī>
+	>Middle High German: /wˈildə/ <wilde> (3 changes)
+wˈilθiː		Etymon
+STAGE 1: OLD HIGH GERMAN
+wˈilθiː > wˈildiː	/θ/ > /d/
+wˈildiː > wˈildi	Unstressed long vowels are shortened
+STAGE 2: MIDDLE HIGH GERMAN
+wˈildi > wˈildə	Unstressed vowels reduce to schwa
+wˈildə		Final form
+
 <Proto-West Germanic "bee": /ˈimbiː/ <imbī>
 	>Middle High German: /ˈimbə/ <imbe> (2 changes)
 ˈimbiː		Etymon
@@ -126,3 +136,37 @@ STAGE 1: OLD HIGH GERMAN
 STAGE 2: MIDDLE HIGH GERMAN
 ˈɑffo > ˈɑffə	Unstressed vowels reduce to schwa
 ˈɑffə		Final form
+
+<Proto-West Germanic "eye": /ˈɑu̯ɣɑː/ <augā>
+	>Middle High German: /ˈou̯ɡə/ <ouge> (4 changes)
+ˈɑu̯ɣɑː		Etymon
+STAGE 1: OLD HIGH GERMAN
+ˈɑu̯ɣɑː > ˈou̯ɣɑː	/ɑu̯/ > /ou̯/
+ˈou̯ɣɑː > ˈou̯ɡɑː	/β, ɣ/ > /b, ɡ/ in all positions
+ˈou̯ɡɑː > ˈou̯ɡɑ	Unstressed long vowels are shortened
+STAGE 2: MIDDLE HIGH GERMAN
+ˈou̯ɡɑ > ˈou̯ɡə	Unstressed vowels reduce to schwa
+ˈou̯ɡə		Final form
+
+<Proto-West Germanic "ear": /ˈɑu̯ʀɑː/ <auʀā>
+	>Middle High German: */ˈou̯ʀə/ - /ˈoːrə/ <ôre> [-3]
+ˈɑu̯ʀɑː		Etymon
+STAGE 1: OLD HIGH GERMAN
+ˈɑu̯ʀɑː > ˈou̯ʀɑː	/ɑu̯/ > /ou̯/
+ˈou̯ʀɑː > ˈou̯ʀɑ	Unstressed long vowels are shortened
+STAGE 2: MIDDLE HIGH GERMAN
+ˈou̯ʀɑ > ˈou̯ʀə	Unstressed vowels reduce to schwa
+ˈou̯ʀə		Final form
+
+<Proto-West Germanic "thousand": /θˈuːzundi/ <þūsundi>
+	>Middle High German: */dˈuːzənd̥/ - /tˈuːzənd̥/ <tûsent> [-1]
+θˈuːzundi		Etymon
+STAGE 1: OLD HIGH GERMAN
+θˈuːzundi > θˈuːzund	Loss of /-u, -i/ suffixes
+θˈuːzund > θˈuːzunt	High German consonant shift: /d/ > /t/
+θˈuːzunt > dˈuːzunt	/θ/ > /d/
+STAGE 2: MIDDLE HIGH GERMAN
+dˈuːzunt > dˈuːzənt	Unstressed vowels reduce to schwa
+dˈuːzənt > dˈuːzənd	/nt/ revoices to /nd/
+dˈuːzənd > dˈuːzənd̥	Allophonic final obstruent devoicing
+dˈuːzənd̥		Final form

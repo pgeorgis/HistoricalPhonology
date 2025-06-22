@@ -33,20 +33,20 @@ def toNorthwestGermanic(word, **kwargs):
     if word.in_region(NorthSea, Scandinavia):
         word.sub('(?<!ˈ)ɔː$', 'uː', description='Unstressed final /ɔː/ raises to /uː/')
 
-    # Long vowels are shortened in unstressed syllables
-    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1', description='Long vowels are shortened in unstressed syllables')
-
-    # /ɔːu̯/ > /ɔː/
-    word.sub('ɔː?u̯', 'ɔː', description='/ɔ(ː)u̯/ > /ɔː/')
+    # /ɔːu̯/ merged with /ɔːː/
+    word.sub('ɔː?u̯', 'ɔːː', description='/ɔ(ː)u̯/ > /ɔːː/')
     
-    # /ɛː/ > /aː/
-    word.sub('ɛː', 'ɑː')
+    # Stressed /ɛː/ > /aː/
+    word.sub('ˈɛː', 'ˈɑː', description='Stressed /ɛː/ > /aː/')
     
 
     return word
 
 def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.set_stage('West Germanic')
+
+    # Long vowels are shortened in unstressed syllables (unless part of the inflectional ending?)
+    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?![ː̯]|$)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
     word.multisub(
@@ -77,7 +77,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
     # /ɔ̃/ suffix > /ɑ/
-    word.sub(f'((?<=w)j)?ɔ̃$', 'ɑː', description='/(j)ɔ̃, ɔ/ suffix > /ɑː/', uncertain=True)
+    word.sub(f'((?<=w)j)?ɔ̃ː?$', 'ɑː', description='/(j)ɔ̃ː, ɔː/ suffix > /ɑː/', uncertain=True)
 
     # Adjectival /u/ suffix > /iː/
     if word.pos == 'ADJ':
@@ -115,6 +115,16 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
     word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
 
+    # /-ɔː/ suffix shortens to /-o/
+    word.sub('ɔː$', 'ɔ', description='/-ɔː/ suffix shortens to /-ɔ/')
+    # /-ɔːː/ suffix shortens to /-ɔː/
+    word.sub('ɔːː$', 'ɔː', description='/-ɔːː/ suffix shortens to /-ɔː/')
+    
+    # non-adjectives:
+    # /-iː/ suffix shortens to /-i/
+    if 'ADJ' not in word.pos:
+        word.sub('iː$', 'i', description='/-iː/ suffix shortens to /-i/')
+
     # Word-final /ij, j/ > /iː, i/
     word.sub('ij$', 'iː', description='Word-final /ij/ > /iː/')
     word.sub('(?<!j)j$', 'i', description='Word-final /j/ > /i/')
@@ -146,6 +156,15 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # Irregularity: /ɸˈɔːr/ > /fˈuir/ as a result of paradigm normalization/leveling from GEN/DAT/INSTR forms <*fui-niz/ni/nē>
     word.add_irregularity(etyma=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
+
+    # Old English, Old Frisian, Old Saxon, Old Dutch
+    if word.in_region(NorthSea, Netherlands):
+        # /lθ, θl/ > /ld, dl/
+        word.multisub(
+            patterns=['lθ', 'θl'],
+            repls=['ld', 'dl'],
+            description='/lθ, θl/ > /ld, dl/'
+        )
 
     return word
 

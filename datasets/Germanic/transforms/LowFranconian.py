@@ -5,8 +5,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import nasals, liquids
 from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants, obstruents
+from histphon.loanwords import loanword_source
+from histphon.reconstruction import Lect, Dialect
 from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
@@ -35,7 +36,8 @@ def toLowFranconian(word, **kwargs):
         
     # Loss of /-u/ suffix
     # Except after /n/ ?
-    word.sub('(?<!n)u$', '', description='Loss of /-u/ suffix') 
+    word.sub('(?<!n)u$', '', description='Loss of /-u/ suffix')
+    word.sub('u$', 'o', description='/-u/ suffix > /-o/')
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
@@ -378,15 +380,16 @@ def toMiddleDutch(word, **kwargs):
     word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
 
     # Short /u/ lowered to /o/
+    # unless /i/ followed in next syllable (unless /r/ intervenes?)
     # Does not occur in West Flemish
-    exceptions = ['oɣ']
+    exceptions = ['oɣ', rf'o[{consonants}]*(?<!r)i(?!ŋ)']
     if word.in_region(Zeeland):
         exceptions.append('oŋ')
     if not word.in_region(Flanders):
         word.sub('u(?!ː|.?̯)', 'o', exception=exceptions, description='Short /u/ lowered to /o/')
 
     # Unstressed short /i/ merged with /e/
-    word.sub('(?<!ˈ)i(?![ː̯])', 'e', description='Unstressed short /i/ merged with /e/')
+    word.sub('(?<!ˈ)i(?![ː̯ŋ])', 'e', description='Unstressed short /i/ merged with /e/')
 
     # /ɑ/ merged with /o/ before /ɫ, w/
     word.sub(r'ɑ(ɫ|w)', r'o\1', description='/ɑ/ merged with /o/ before /ɫ, w/')
@@ -401,10 +404,14 @@ def toMiddleDutch(word, **kwargs):
     word.sub('θθ', 'ss')
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
+    # <-Vng> generalized to <-ing>
+    word.sub(rf'(?<!ˈ)[{vowels}](?=ŋ(ɡ̊?)?$)', 'i', description='<-Vng> generalized to <-ing>')
+    
     # Unstressed vowels reduce to /ə/
     word.set_rule(
         patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
+        exception=['əŋ(ɡ̊?)?$'], # <ing> suffix does not reduce
         description='Unstressed vowels reduce to /ə/')
 
     # /io̯, ie̯/ > /iə̯/
@@ -672,6 +679,8 @@ def toAfrikaans(word, **kwargs):
 
     return word
 
+
+@loanword_source
 def toSouthwesternDutch(word, **kwargs):
     word.set_stage("Modern Southwestern Dutch")
 
@@ -689,16 +698,36 @@ def toSouthwesternDutch(word, **kwargs):
     # /e, ɛ/ > /æ/ before tautosyllabic /r, l/
     word.sub_syl('[eɛ](?=[rɾlɫ])', 'æ', description='/e, ɛ/ > /æ/ before tautosyllabic /r, l/')
 
-    # Point at which Afrikaans branches off
-    if word.in_region(SouthAfrica):
-        return word
-
     # /oː, uː/ > /øː/
+    afrikaansEuEtyma = [
+        "sˈunuz", # SON <seun>
+        "xnˈuts", # NUT <neut>
+        "xˈunɑŋɡɑ̃", # HONEY <heuning>
+    ]
     if word.in_region(Flanders):
         word.sub('[ou]ː(?![rɾ])', 'øː', description='/oː, uː/ > /øː/')
     elif word.in_region(Zeeland):
         word.sub('oː(?![rɾ])', 'øː', description='/oː/ > /øː/')
-        
+        word.loan_into(
+            etyma=afrikaansEuEtyma,
+            target_lects=["Pre-Afrikaans"],
+        )
+    elif word.in_region(SouthAfrica):
+        word.set_stage("Pre-Afrikaans")
+        # /oː/ > /øː/ (> /ɪø̯/) occurs only sporadically in Afrikaans in certain words
+        # Can be regarded as individual lexical swaps from Zeelandic substrate varieties in pre-Afrikaans
+        word = word.loan_from(
+            etyma=afrikaansEuEtyma,
+            patterns=['ə$'],
+            repls=[''],
+            source=Zeelandic,
+            description='Zeelandic influence: /ʊə̯/ (from earlier /oː/) > /øː/ sporadically'
+        )
+        word.sub("øː", "ɪø̯")
+
+    # Point at which Afrikaans branches off
+    if word.in_region(SouthAfrica):
+        return word
 
     # Loss of /ɦ/
     word.sub('ɦ', '', description='Loss of /ɦ/')
@@ -786,10 +815,10 @@ def toWestFlemish(word, **kwargs):
     word.multisub(
         patterns=[rf'o(?![ː̯]|.̯)',
                   rf'[eɛ](?![ː̯]|.̯)',
-                  rf'ɪ(?![ː̯]|.̯)',
+                  rf'ˈɪ(?![ː̯]|.̯)',
                   rf'u(?![ː̯]|.̯)',
                   ],
-        repls=['ɔ', 'æ', 'ɛ', 'œ'],
+        repls=['ɔ', 'æ', 'ˈɛ', 'œ'],
         description='Short vowels laxen and lower'
     )
     word.sub('ɔu̯', 'u')

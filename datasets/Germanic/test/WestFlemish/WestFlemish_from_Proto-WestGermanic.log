@@ -1,9 +1,9 @@
-Proto-West Germanic > West Flemish: 56.2% [9/16]
-Average 5.6 innovations
+Proto-West Germanic > West Flemish: 52.6% [10/19]
+Average 5.9 innovations
 
-West Flemish phones: 15 consonants, 10 vowels
-Consonants: d, d̥, h, k, m, n, n̩, p, s, t, w, z̥, ɦ, ɫ, ɾ
-Vowels: ə, ˈiə̯, ˈoə̯, ˈyː, ˈæ, ˈœ, ˈɑ, ˈɒː, ˈɔ, ˈɛ
+West Flemish phones: 18 consonants, 12 vowels
+Consonants: d, d̥, h, k, m, n, n̩, p, s, t, v, w, z̥, ŋ, ɦ, ɫ, ɾ, ɾ̩
+Vowels: ə, ˈiə̯, ˈoə̯, ˈyː, ˈæ, ˈøː, ˈœ, ˈɑ, ˈɒː, ˈɔ, ˈɛ, ˈɛː
 
 <Proto-West Germanic "deep": /dˈeu̯p/ <deup>
 	>West Flemish: /dˈiə̯p/ <diep> (2 changes)
@@ -13,6 +13,23 @@ dˈeu̯p > dˈio̯p	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ɔu̯, io̯/
 STAGE 2: MIDDLE DUTCH
 dˈio̯p > dˈiə̯p	/io̯, ie̯, iu̯/ > /iə̯/
 dˈiə̯p		Final form
+
+<Proto-West Germanic "finger": /fˈiŋɡr/ <fingr>
+	>West Flemish: /vˈɛŋɾ̩/ <vinger> (8 changes)
+fˈiŋɡr		Etymon
+STAGE 1: OLD FRANKISH
+fˈiŋɡr > fˈiŋɡer	Insert /e/ to break up illegal consonant clusters at end of words
+STAGE 2: MIDDLE DUTCH
+fˈiŋɡer > fˈiŋɡər	Unstressed vowels reduce to /ə/
+fˈiŋɡər > vˈiŋɡər	Voiceless fricatives become voiced syllable-initially: /f, θ, s, x, h/ > /v, ð, z, ɣ, ɦ/
+vˈiŋɡər > vˈɪŋɡər	Short /i, y/ lowered to /ɪ, ʏ/
+STAGE 3: EARLY MODERN DUTCH
+vˈɪŋɡər > vˈɪŋɡəɾ	/r/ > /ɾ/
+vˈɪŋɡəɾ > vˈɪŋəɾ	/ŋɡ/ simplifies to /ŋ/
+STAGE 4: WEST FLEMISH
+vˈɪŋəɾ > vˈɛŋəɾ	Short vowels laxen and lower
+vˈɛŋəɾ > vˈɛŋɾ̩	/-əɾ/ simplifies to /ɾ̩/
+vˈɛŋɾ̩		Final form
 
 <Proto-West Germanic "help": /hˈelpɑn/ <helpan>
 	>West Flemish: /ˈæwpn̩/ <elpn> (7 changes)
@@ -32,7 +49,7 @@ STAGE 3: WEST FLEMISH
 <Proto-West Germanic "church": /kˈirikɑː/ <kirikā>
 	>West Flemish: */kˈɛɾkə/ - /kˈæɾkə/ <kerke> [-1]
 kˈirikɑː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 kˈirikɑː > kˈirkɑː	Elision of intertonic unstressed vowels
 kˈirkɑː > kˈirkɑ	Unstressed long vowels shortened
 STAGE 2: MIDDLE DUTCH
@@ -47,7 +64,7 @@ kˈɛɾkə		Final form
 <Proto-West Germanic "chicken": /kˈiu̯kiːn/ <kiukīn>
 	>West Flemish: /kˈiə̯kn̩/ <kiekn> (5 changes)
 kˈiu̯kiːn		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 kˈiu̯kiːn > kˈiu̯kin	Unstressed long vowels shortened
 STAGE 2: MIDDLE DUTCH
 kˈiu̯kin > kˈiu̯ken	Unstressed short /i/ merged with /e/
@@ -60,8 +77,8 @@ kˈiə̯kn̩		Final form
 <Proto-West Germanic "head": /kˈopp/ <kopp>
 	>West Flemish: /kˈɔp/ <kop> (2 changes)
 kˈopp		Etymon
-STAGE 1: EARLY MODERN DUTCH
-kˈopp > kˈop	Loss of gemination
+STAGE 1: OLD DUTCH
+kˈopp > kˈop	Loss of word-final geminates
 STAGE 2: WEST FLEMISH
 kˈop > kˈɔp	Short vowels laxen and lower
 kˈɔp		Final form
@@ -69,7 +86,7 @@ kˈɔp		Final form
 <Proto-West Germanic "cheese": /kˈɑːziː/ <kāsī>
 	>West Flemish: */kˈɒːzə/ - /kˈɒːz̥/ <koas> [-1]
 kˈɑːziː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 kˈɑːziː > kˈɑːzi	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
 kˈɑːzi > kˈaːzi	/ɑː/ > /aː/
@@ -82,10 +99,21 @@ STAGE 5: MODERN SOUTHWESTERN DUTCH
 kˈɑːzə > kˈɒːzə	/ɑː/ > /ɒː/
 kˈɒːzə		Final form
 
+<Proto-West Germanic "nose": /nˈozu/ <nosu>
+	>West Flemish: */nˈɔz̥/ - /nˈøːz̥/ <neus> [-2]
+nˈozu		Etymon
+STAGE 1: OLD FRANKISH
+nˈozu > nˈoz	Loss of /-u/ suffix
+STAGE 2: OLD DUTCH
+nˈoz > nˈoz̥	Final obstruent devoicing
+STAGE 3: WEST FLEMISH
+nˈoz̥ > nˈɔz̥	Short vowels laxen and lower
+nˈɔz̥		Final form
+
 <Proto-West Germanic "plight": /plˈixti/ <plihti>
 	>West Flemish: /pɫˈɛht/ <plicht> (5 changes)
 plˈixti		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 plˈixti > plˈixt	Loss of /-i/ suffix from singular nouns
 STAGE 2: MIDDLE DUTCH
 plˈixt > pɫˈixt	/l/ darkens to /ɫ/ everywhere
@@ -98,7 +126,7 @@ pɫˈɛht		Final form
 <Proto-West Germanic "plum": /plˈuːmɑː/ <plūmā>
 	>West Flemish: */pɫˈyːmə/ - /pɾˈyːmə/ <prume> [-1]
 plˈuːmɑː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 plˈuːmɑː > plˈuːmɑ	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
 plˈuːmɑ > plˈyːmɑ	/uː/ > /yː/
@@ -110,7 +138,7 @@ pɫˈyːmə		Final form
 <Proto-West Germanic "plant": /plˈɑntu/ <plantu>
 	>West Flemish: /pɫˈɑnt/ <plant> (2 changes)
 plˈɑntu		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 plˈɑntu > plˈɑnt	Loss of /-u/ suffix
 STAGE 2: MIDDLE DUTCH
 plˈɑnt > pɫˈɑnt	/l/ darkens to /ɫ/ everywhere
@@ -119,7 +147,7 @@ pɫˈɑnt		Final form
 <Proto-West Germanic "speech": /sprˈɑːkijɑː/ <sprākkijā>
 	>West Flemish: */spɾˈeə̯kjə/ - /spɾˈɒːkə/ <sproake> [-4]
 sprˈɑːkijɑː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 sprˈɑːkijɑː > sprˈɑːkjɑː	Elision of intertonic unstressed vowels
 sprˈɑːkjɑː > sprˈɑːkjɑ	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
@@ -134,10 +162,24 @@ STAGE 5: MODERN SOUTHWESTERN DUTCH
 spɾˈeɛ̯kjə > spɾˈeə̯kjə	/oɔ̯, eɛ̯/ > /oə̯, eə̯/
 spɾˈeə̯kjə		Final form
 
+<Proto-West Germanic "ghost": /ɣˈɑi̯st/ <gaist>
+	>West Flemish: */ɦˈeə̯st/ - /ɦˈɛːst/ <geist> [-3]
+ɣˈɑi̯st		Etymon
+STAGE 1: OLD DUTCH
+ɣˈɑi̯st > ɣˈei̯st	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ɔu̯, io̯/
+ɣˈei̯st > ɣˈeːst	Monophthongization: /ei̯, ɔu̯/ > /eː, oː/
+STAGE 2: MIDDLE DUTCH
+ɣˈeːst > ɣˈeɛ̯st	Old Dutch long mid vowels /eː, oː/ diphthongize to /oɔ̯, eɛ̯/
+STAGE 3: MODERN SOUTHWESTERN DUTCH
+ɣˈeɛ̯st > ɣˈeə̯st	/oɔ̯, eɛ̯/ > /oə̯, eə̯/
+STAGE 4: WEST FLEMISH
+ɣˈeə̯st > ɦˈeə̯st	/ɣ/ > /ɦ/
+ɦˈeə̯st		Final form
+
 <Proto-West Germanic "apple": /ˈɑpplu/ <applu>
 	>West Flemish: /ˈɑpəɫ/ <appel> (5 changes)
 ˈɑpplu		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 ˈɑpplu > ˈɑppl	Loss of /-u/ suffix
 ˈɑppl > ˈɑppel	Insert /e/ to break up illegal consonant clusters at end of words
 STAGE 2: MIDDLE DUTCH
@@ -150,7 +192,7 @@ STAGE 3: EARLY MODERN DUTCH
 <Proto-West Germanic "ape": /ˈɑpɔː/ <apō>
 	>West Flemish: */ˈɒːpə/ - /ˈɒːp/ <oap> [-1]
 ˈɑpɔː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 ˈɑpɔː > ˈɑpɔ	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
 ˈɑpɔ > ˈɑpo	/ɔ/ > /o/
@@ -164,7 +206,7 @@ STAGE 4: MODERN SOUTHWESTERN DUTCH
 <Proto-West Germanic "eye": /ˈɑu̯ɣɑː/ <augā>
 	>West Flemish: /ˈoə̯ɦə/ <ooge> (7 changes)
 ˈɑu̯ɣɑː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 ˈɑu̯ɣɑː > ˈɑu̯ɣɑ	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
 ˈɑu̯ɣɑ > ˈɔu̯ɣɑ	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ɔu̯, io̯/
@@ -181,7 +223,7 @@ STAGE 5: WEST FLEMISH
 <Proto-West Germanic "ear": /ˈɑu̯ʀɑː/ <auʀā>
 	>West Flemish: */ˈoə̯ʀə/ - /ˈoə̯ɾə/ <ôore> [-1]
 ˈɑu̯ʀɑː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 ˈɑu̯ʀɑː > ˈɑu̯ʀɑ	Unstressed long vowels shortened
 STAGE 2: OLD DUTCH
 ˈɑu̯ʀɑ > ˈɔu̯ʀɑ	Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ɔu̯, io̯/
@@ -196,7 +238,7 @@ STAGE 4: MODERN SOUTHWESTERN DUTCH
 <Proto-West Germanic "thin": /θˈunniː/ <þunnī>
 	>West Flemish: /dˈœnə/ <dunne> (6 changes)
 θˈunniː		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 θˈunniː > θˈunni	Unstressed long vowels shortened
 STAGE 2: MIDDLE DUTCH
 θˈunni > θˈunne	Unstressed short /i/ merged with /e/
@@ -211,7 +253,7 @@ dˈœnə		Final form
 <Proto-West Germanic "thousand": /θˈuːzundi/ <þūsundi>
 	>West Flemish: */dˈyːzndə/ - /dˈyːsd̥/ <duusd> [-3]
 θˈuːzundi		Etymon
-STAGE 1: OLD LOW FRANCONIAN
+STAGE 1: OLD FRANKISH
 θˈuːzundi > θˈuːzndi	Elision of intertonic unstressed vowels
 STAGE 2: OLD DUTCH
 θˈuːzndi > θˈyːzndi	/uː/ > /yː/

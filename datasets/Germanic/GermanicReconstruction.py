@@ -12,7 +12,7 @@ from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
 from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
 from transforms.Ingvaeonic.LowGerman import OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
-from transforms.LowFranconian import ModernDutch, MiddleDutch, OldDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
+from transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
 from transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
 from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
 from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
@@ -112,6 +112,7 @@ ancestral_tree = {
                         },
                         'Low Franconian': {
                             'name': 'Old Frankish',
+                            'lect': OldFrankish,
                             'descendants': [
                                 {
                                     'name': 'Old Dutch',

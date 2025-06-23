@@ -20,10 +20,12 @@ def LowFranconianDevoiceMap():
     return devoice_map
 
 
-def toLowFranconian(word, **kwargs):
-    word.set_stage('Old Low Franconian', add_regions=word.regions)
-
-    word.end_rule(id='/z/ final devoicing')
+def toOldFrankish(word, **kwargs):
+    word.set_stage("Old Frankish", add_regions=word.regions)
+    try:
+        word.end_rule(id='/z/ final devoicing')
+    except AttributeError:
+        pass
 
     # /hl, hr, hn, hw/ > /l, r, n, w/
     word.sub_syl('^h(?=[lrnw])', '', description='/hl, hr, hw/ > /l, r, n, w/')
@@ -44,6 +46,9 @@ def toLowFranconian(word, **kwargs):
     # Except after /n/ ?
     word.sub('(?<!n)u$', '', description='Loss of /-u/ suffix')
     word.sub('u$', 'o', description='/-u/ suffix > /-o/')
+
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
@@ -336,6 +341,12 @@ def toOldDutch(word, **kwargs):
     # /ej/ > /ei̯/
     word.sub('ej+', 'ei̯', description='/ej/ > /ei̯/')
 
+    # Geminate /hh/ > /xx/
+    word.sub('hh', 'xx', description='Geminate /hh/ > /xx/')
+
+    # Loss of word-final geminates
+    word.sub(rf'([{consonants}])\1$', r'\1', description='Loss of word-final geminates')
+
     # Final obstruent devoicing
     word.devoice_map = LowFranconianDevoiceMap()
     word.set_rule(
@@ -346,6 +357,7 @@ def toOldDutch(word, **kwargs):
         description='Final obstruent devoicing')
 
     return word
+
 
 def toMiddleDutch(word, **kwargs):
     # MIDDLE DUTCH (c. 1150-1500 CE)
@@ -478,6 +490,7 @@ def toMiddleDutch(word, **kwargs):
         rN_to_reN()
     
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German)
+    # within a syllable only? e.g. <herte> 'HEART' does not lengthen
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Short vowels in stressed open syllables become long
@@ -516,6 +529,10 @@ def toModernDutch(word, **kwargs):
 
     # /w/ > /ʋ/ except in long diphthongs <eeuw>, <ieuw>
     word.sub('(?<!ː)w', 'ʋ', description='/ʋ/ > /w/')
+
+    # /ɣ/ > /j/ before /i/
+    if not word.in_region(Flanders):
+        word.sub('ɣ(?=ˈ?i)', 'j', description='/ɣ/ > /j/ before /i/')
 
     # /x/ in Middle Dutch <hooch> reanalyzed as devoiced [ɣ̊] due to final obstruent devoicing
     word.add_irregularity(
@@ -706,12 +723,13 @@ def toSouthwesternDutch(word, **kwargs):
 
     # /oː, uː/ > /øː/
     afrikaansEuEtyma = [
+        "nˈozu", # NOSE <neus>
         "sˈunuz", # SON <seun>
         "xnˈuts", # NUT <neut>
         "xˈunɑŋɡɑ̃", # HONEY <heuning>
     ]
     if word.in_region(Flanders):
-        word.sub('[ou]ː(?![rɾ])', 'øː', description='/oː, uː/ > /øː/')
+        word.sub(rf'[ou]ː(?![rɾ]([{consonants}]|ə[{consonants}]$))', 'øː', description='/oː, uː/ > /øː/')
     elif word.in_region(Zeeland):
         word.sub('oː(?![rɾ])', 'øː', description='/oː/ > /øː/')
         word.loan_into(
@@ -724,8 +742,8 @@ def toSouthwesternDutch(word, **kwargs):
         # Can be regarded as individual lexical swaps from Zeelandic substrate varieties in pre-Afrikaans
         word = word.loan_from(
             etyma=afrikaansEuEtyma,
-            patterns=['ə$'],
-            repls=[''],
+            patterns=['ə$', 'ŋɡ[̥̊]?'],
+            repls=['', 'ŋ'],
             source=Zeelandic,
             description='Zeelandic influence: /ʊə̯/ (from earlier /oː/) > /øː/ sporadically'
         )
@@ -844,16 +862,16 @@ def toWestFlemish(word, **kwargs):
     return word
 
 
-ProtoLowFranconian = Lect(
-    name = "Proto-Low Franconian",
+OldFrankish = Lect(
+    name = "Old Frankish",
     ancestor= ProtoWestGermanic,
-    innovations = [toLowFranconian],
+    innovations = [toOldFrankish],
     regions = [Netherlands]
 )
 
 OldDutch = Lect(
     name = "Old Dutch",
-    ancestor = ProtoLowFranconian,
+    ancestor = OldFrankish,
     innovations = [toOldDutch]
 )
 
@@ -891,7 +909,7 @@ WestFlemish = Dialect(
 
 Limburgish = Lect(
     name = "Limburgish",
-    ancestor = ProtoLowFranconian,
+    ancestor = OldFrankish,
     innovations = [toMeuseRhenish],
     regions = [Limburg]
 )
@@ -899,5 +917,5 @@ Limburgish = Lect(
 LowRhenish = Dialect(
     Limburgish,
     name = "Low Rhenish",
-    regions = [NorthRhine]
+    regions = [MeuseRhine, NorthRhine]
 )

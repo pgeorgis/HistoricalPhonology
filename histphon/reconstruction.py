@@ -98,7 +98,7 @@ class Lect:
                 # If starting point lect is not listed as one of the stages
                 # assume all stages are to be used and default to no explicit starting point
                 start_from = None
-            def inherit_phonological_rules(stage_transform):
+            def inherit_phonological_properties(stage_transform):
                 # Inherit properties such as phonological rules or constraints
                 # from earlier stages, insofar as they have not been ended,
                 # without applying sound changes from those stages
@@ -109,12 +109,12 @@ class Lect:
                 r.rule_counter = x.rule_counter
             for stage, transform, args in components:
                 if start_from is not None and not starting_point_found:
-                    inherit_phonological_rules(transform)
+                    inherit_phonological_properties(transform)
                 elif start_from is None or (starting_point_found and stage != start_from):
                     r = transform(r, **args, **kwargs)
                 if start_from is not None and stage == start_from:
                     starting_point_found = True
-                    inherit_phonological_rules(transform)
+                    inherit_phonological_properties(transform)
             return r
 
         func = lambda form, **kwargs: recipe(form, components, **kwargs)

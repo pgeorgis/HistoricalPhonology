@@ -155,9 +155,6 @@ def toOldHighGerman(word, **kwargs):
     if word.pos in 'VERB':
         word.sub('i?jɑn$', 'en', description='Verbal /-(i)jɑn/ suffix reduces to /-en/')
 
-    # /ij/ > /iː/
-    word.sub('ij', 'iː')
-
     # Final short /ɔ/ becomes /ɑ/
     word.sub('ɔ$', 'ɑ', description='Final short /ɔ/ becomes /ɑ/')
 

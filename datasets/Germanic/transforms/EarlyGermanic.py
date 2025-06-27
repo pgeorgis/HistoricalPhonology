@@ -64,6 +64,7 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # Adjectives lose only /-z/, others (= nouns) lose /-iz/
     if word.pos == 'ADJ':
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
+        word.sub('ijɑ$', 'iː', description='Adjectival /-ijɑ/ suffix > /-iː/')
         # <þursuz> /θˈursuz/ 'dry' > /þurʀī/
         word.add_irregularity(
             etyma=['θˈursuz'],
@@ -104,6 +105,15 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # /z~ʀ/ > /r/
     word.sub('[zʀ]', 'r')
+    
+    # /r/ lost on pronouns with compensatory lengthening on stressed vowels
+    # Except in High German
+    if 'PRON' in word.pos and word.in_region(NorthSea, Netherlands):
+        word.multisub(
+            patterns=[rf'(?<=ˈ[{vowels}])ː?[rʀ]$', r'[rʀ]$'],
+            repls=['ː', ''],
+            description='/r/ lost on pronouns with compensatory lengthening on stressed vowels'
+        )
 
     # Postvocalic /s/ is voiced to /z/
     word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
@@ -120,17 +130,17 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /-ɔːː/ suffix shortens to /-ɔː/
     word.sub('ɔːː$', 'ɔː', description='/-ɔːː/ suffix shortens to /-ɔː/')
     
-    # non-adjectives:
+    # non-adjectives/pronouns:
     # /-iː/ suffix shortens to /-i/
-    if 'ADJ' not in word.pos:
-        word.sub('iː$', 'i', description='/-iː/ suffix shortens to /-i/')
+    if not any(pos in word.pos for pos in ['ADJ', 'PRON']):
+        word.sub('iː$', 'i', description='/-iː/ suffix shortens to /-i/') 
 
-    # Word-final /ij, j/ > /iː, i/
-    word.sub('ij$', 'iː', description='Word-final /ij/ > /iː/')
+    # Stressed /ij, j/ > /iː, i/
+    word.sub('ˈij', 'ˈiː', description='Stressed /ij/ > /iː/')
     word.sub('(?<!j)j$', 'i', description='Word-final /j/ > /i/')
 
-    # /ijɔ/ > /iu̯/
-    word.sub('ijɔ', 'iu̯', uncertain=True)
+    # /ijɔ~iːɔ/ > /iu̯/
+    word.sub('iːɔ', 'iu̯', uncertain=True)
     # /ij/ > /iː/
     word.multisub(
         patterns=[rf'(?<!ˈ)ij(?=ˈ?[{vowels}])', 'ij'], 

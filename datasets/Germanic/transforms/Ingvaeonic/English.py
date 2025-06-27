@@ -119,7 +119,7 @@ def toOldEnglish(word, **kwargs):
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
-        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}n])', r'^[fβv]', rf'[fβv](?!n)(?=$|[{consonants}])'],
+        patterns=[rf'([{vowels}ɫl][̯̃ː]*)[fβv](?=ˈ?[{vowels}n])', r'^[fβv]', rf'[fβv](?!n)(?=$|[{consonants}])'],
         repls=[r'\1v', 'f', 'f'],
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
@@ -194,6 +194,9 @@ def toOldEnglish(word, **kwargs):
         repls=['iːy̯', 'æːɑ̯', r'\1'],
         description='Hiatus resolution'
     )
+    
+    # Word-final /iː/ > /eːo̯/
+    word.sub('iː$', 'eːo̯', description='Word-final /iː/ > /eːo̯/', uncertain=True)
 
     return word
 

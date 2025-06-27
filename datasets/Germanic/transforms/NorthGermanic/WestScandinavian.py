@@ -14,7 +14,7 @@ def toFaroese(word, **kwargs):
     word.set_stage('Faroese')
 
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
-    if re.match('NOUN(?!_(FEM|NEU))', word.pos):
+    if re.match('NOUN(?!_(FEM|NEU|PL))', word.pos):
         word.if_inhistory(
             hist_patterns=['z$'],
             patterns=[rf'([{consonants}])$'],
@@ -289,7 +289,19 @@ def toModernNorwegian(word, **kwargs):
         )
 
         # /ɡ/ > /j/ following /i, e, ɛ/
-        word.sub(r'([ieɛøœ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following front vowels')
+        word.sub(r'([ieɛøœ]ː?)ɡ(?!ɡ)', r'\1j', description='/ɡ/ > /j/ following front vowels')    
+        # /ɡ/ > /ɟ/ before front vowels and /j/
+        word.multisub(
+            patterns=[r'ɡ(?=ˈ?[ieɛøœyʏɪ])', 'ɡj'], 
+            repls=[r'ɟ', 'ɟ'],
+            description='/ɡ/ > /ɟ/ before front vowels and /j/'
+        )
+    
+    # /ɟ/ > /j/ (intermediate stages?)
+    word.sub('ɟ', 'j')
+    
+    # /ŋj/ > /ɲj/
+    word.sub('ŋj', 'ɲj')
 
     # Stressed vowels lengthen in open syllables
     word.sub_syl(fr'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', illegal_onset=['lj'], description='Vowels lengthen in open syllables')

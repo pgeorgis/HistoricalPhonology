@@ -361,6 +361,15 @@ def toSwissGerman(word, pos='', **kwargs):
     # /nd̥/ in coda > /ŋɡ̊/
     word.sub('nd̥$', 'ŋ', exception=['[iy]ː?ŋ'], description='/nd̥/ in coda > /ŋ/')
 
+    # /ns/ in coda > /s/ with compensatory lengthening
+    # in some dialects vowel also becomes nasalized
+    word.multisub(
+        patterns=['(?<=ə)ns', 'ː?ns'],
+        repls=['s', 'ːs'],
+        syl_type='CLOSED',
+        description='/ns/ in coda > /s/ with compensatory lengthening'
+    )
+
     # Swiss German lenis-fortis rules:
     # Fricatives
     # - Initial fricatives are voiceless lenes [v̥, z̥, ʒ̊, ɣ̊], unless followed by a fortis consonant

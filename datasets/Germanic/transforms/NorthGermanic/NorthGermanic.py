@@ -107,6 +107,13 @@ def toProtoNorse(word, pos='', **kwargs):
     # Elsewhere /ɔ/ > /o/
     word.sub('ɔ', 'o', description='/ɔ/ > /o/')
 
+    # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
+    word.multisub(
+        patterns=['jj$', 'jj', 'ww'],
+        repls=['ɡɡ', 'ɡɡj', 'ɡɡv'],
+        description="Holtzmann's Law: /jj, ww/ > /ɡɡ(j), ɡɡv/"
+    )
+
     # /w/ in coda lost and lengthens preceding vowel
     word.sub_syl(rf'(?<=[{vowels}̯])ː?w([^{vowels}ˈ])*$', r'ː\1', syl_type='ALL', description='/w/ in coda lost and lengthens preceding vowel')
 
@@ -140,19 +147,13 @@ def toOldNorse(word, pos='', **kwargs):
         syl_type='ALL',
         description='Non-initial /wo, wɔ/ > /ø, œ/'
     )
+
     # /w/ lost before rounded vowels
     word.sub('w(?=ˈ?[uʊʉyʏoøɔœɒ])', '', description='/w/ lost before rounded vowels')
     # /w/ lost before another consonant
     word.sub(rf'w(?=[{consonants}])', '', description='/w/ lost before another consonant')
     # Word-initial /j/ lost
     word.sub('^j', '', description='Word-initial /j/ lost')
-
-    # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
-    word.multisub(
-        patterns=['jj$', 'jj', 'ww'],
-        repls=['ɡɡ', 'ɡɡj', 'ɡɡv'],
-        description="Holtzmann's Law: /jj, ww/ > /ɡɡ(j), ɡɡv/"
-    )
 
     # /ɣ/ > /ɡ/ word-initially
     word.sub('^ɣ', 'ɡ', description='/ɣ/ > /ɡ/ word-initially')
@@ -169,7 +170,11 @@ def toOldNorse(word, pos='', **kwargs):
 
     # /-n/ of verbal infinitives is lost
     if word.pos == 'VERB':
-        word.sub('(ij)?[ɑɔo]n$', 'ɑ', description='Verb infinitive suffixes simplify to /-ɑ/')
+        word.multisub(
+            patterns=[r'(ij)?[ɑɔo]n$', r'j[ɑɔo]n$'], 
+            repls=[r'ɑ', r'jɑ'],
+            description='Verb infinitive suffixes simplify to /-ɑ/'
+        )
         word.sub('ɑɑ', 'ɑː')
     # /n/ also lost in syllable coda and lengthens preceding vowel
     #word.sub_syl(rf'(?<=[{vowels}])n$', 'ː', syl_type='CLOSED', description='/n/ lost in syllable coda and lengthens preceding vowel')
@@ -310,7 +315,7 @@ def toOldNorse(word, pos='', **kwargs):
 
     # Assimilation or elision of inflectional /ʀ/
     #if word.pos in ('NOUN', 'PRON', 'ADJ', 'VERB'):
-    word.sub(rf'(ˈ[{vowels}](ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$',
+    word.sub(rf'(ˈ[{vowels}](̃?ː|[{vowels}]̯).*)(?<![{consonants}])([lns])[rʀ]̥?$',
              r'\1\3\3',
              description='Inflectional /ʀ/ is assimilated to stem-final /l, n, s/ when long vowel or diphthong is in accented syllable')
     word.sub(rf'(ˈ[{vowels}][{consonants}]*[{vowels}]*.*)(?<![lns])([lns])[rʀ]̥?$',

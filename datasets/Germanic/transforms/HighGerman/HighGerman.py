@@ -74,6 +74,10 @@ def toOldHighGerman(word, **kwargs):
     # High German consonant shift: Phase 1
     # /p/, /t/ and /k/ in intervocalic and word-final position became geminated fricatives
     # except in word-final position where they were shortened and merged with the existing single consonants
+    # Exceptions: <dat>, <wat> do not shift in Central Franconian
+    exceptions = []
+    if word.in_region(NorthRhine):
+        exceptions.append("^h?[dθʋw]ˈɑs̻$") 
     word.multisub(
         patterns=[
         rf'([{vowels}][̯ː])pʰ?(?=ˈ?[{vowels}])',
@@ -89,6 +93,7 @@ def toOldHighGerman(word, **kwargs):
                r'\1s̻', r'\1s̻s̻', r'\1s̻',
                r'\1x', r'\1xx', r'\1x'
                ],
+        exception=exceptions,
         description='High German consonant shift: /p, t, k/ > /(f)f, (s̻)s̻, (x)x/'
     )
 

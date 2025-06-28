@@ -5,7 +5,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.a
 from histphon.test_reconstruction import test_reconstruction
 from transforms.EarlyGermanic import ProtoNorthWestGermanic, ProtoWestGermanic
 from transforms.EastGermanic import Gothic
-from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, Nynorsk
+from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
 from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
                                                        Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
@@ -39,7 +39,13 @@ ancestral_tree = {
                             'descendants': {
                                 'Icelandic': Icelandic,
                                 'Faroese': Faroese,
-                                'Nynorsk Norwegian': Nynorsk,
+                                'Old Norwegian': {
+                                    'name': 'Old Norwegian',
+                                    'lect': OldNorwegian,
+                                    'descendants': {
+                                        'Nynorsk Norwegian': Nynorsk,
+                                    }
+                                }
                             }
                         },
                     },

@@ -213,31 +213,12 @@ def toOldNorwegian(word, **kwargs):
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
 
-    # Loss of inflectional /ʀ/
-    # word.if_inhistory(
-    #     hist_patterns=[rf'([^rj{vowels}](i?j)?[{vowels}]?)(z|(?<=[pfθtθkx])s)$'],
-    #     stage='Proto-Norse',
-    #     patterns=[r'r$'],
-    #     repls=[''],
-    #     match=True,
-    #     description='Loss of inflectional /r/')
-    word.sub('[rʀ]̥$', '', description='Loss of inflectional /ʀ/')
-
     # Voiceless sonorants merged with voiced equivalents
-    word.sub(r'([mnŋɲlr])̥', r'\1', description='Voiceless sonorants merged with voiced equivalents')
+    word.sub(r'([mnŋɲlr])̥(?!$)', r'\1', description='Voiceless sonorants merged with voiced equivalents')
     word.end_rule('sonorant devoicing')
 
     # /ɑː/ > /ɔː/ (c. 1200)
     word.sub('ɑː', 'ɔː')
-
-    # Loss of postvocalic word-final dental fricatives
-    word.sub('(?<![nlr])[θð]$', '', description='Loss of postvocalic word-final dental fricatives')
-    # Elsewhere dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/
-    word.multisub(
-        patterns=['θ', 'ð', 'x', 'ɣ'],
-        repls=['t', 'd', 'k', 'ɡ'],
-        description='Dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/'
-    )
 
     # Unstressed vowels reduce to /ə/
     # word.sub(rf'(?<![ˈː{vowels}])[{vowels}]', 'ə', description='Unstressed vowels reduce to /ə/')
@@ -256,6 +237,25 @@ def toOldNorwegian(word, **kwargs):
 
 def toModernNorwegian(word, **kwargs):
     word.set_stage('Modern Norwegian')
+
+    # Loss of inflectional /ʀ/
+    # word.if_inhistory(
+    #     hist_patterns=[rf'([^rj{vowels}](i?j)?[{vowels}]?)(z|(?<=[pfθtθkx])s)$'],
+    #     stage='Proto-Norse',
+    #     patterns=[r'r$'],
+    #     repls=[''],
+    #     match=True,
+    #     description='Loss of inflectional /r/')
+    word.sub('[rʀ]̥$', '', description='Loss of inflectional /ʀ/')
+
+    # Loss of postvocalic word-final dental fricatives
+    word.sub('(?<![nlr])[θð]$', '', description='Loss of postvocalic word-final dental fricatives')
+    # Elsewhere dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/
+    word.multisub(
+        patterns=['θ', 'ð', 'x', 'ɣ'],
+        repls=['t', 'd', 'k', 'ɡ'],
+        description='Dental and velar fricatives become stops /θ, ð, x, ɣ/ > /t, d, k, ɡ/'
+    )
 
     # /sc, c/ > /ʃ, ɕ/
     word.sub('sc', 'ʃ')

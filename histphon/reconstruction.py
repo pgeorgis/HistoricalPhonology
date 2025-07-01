@@ -492,11 +492,14 @@ class Reflex:
             self.apply_rules()
 
 
-    def end_rule(self, id):
+    def end_rule(self, id, error_on_missing=True):
         try:
             del self.rules[id]
         except KeyError:
-            raise KeyError(f'Error: no rule with ID "{id}" found!')
+            if error_on_missing:
+                raise KeyError(f'Error: no rule with ID "{id}" found!')
+            else:
+                pass
 
     def apply_rules(self):
         # Sort rules by priority

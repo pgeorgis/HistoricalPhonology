@@ -1,9 +1,9 @@
-Proto-Germanic > East Frisian Low Saxon: 42.0% [121/288]
+Proto-Germanic > East Frisian Low Saxon: 42.1% [122/290]
 Average 5.7 innovations
 
-East Frisian Low Saxon phones: 28 consonants, 43 vowels
+East Frisian Low Saxon phones: 28 consonants, 44 vowels
 Consonants: b, d, d̥, f, h, j, k, l, l̩, m, m̩, n, n̩, p, r, s, t, v, v̥, w, z, z̥, ŋ, ɡ, ɡ̊, ɣ̊, ɫ, χ
-Vowels: o, ɐ, ɑɪ̯, ə, ʊ, ˈeː, ˈeːe̯, ˈiː, ˈiːi̯, ˈoː, ˈoːo̯, ˈuː, ˈuːu̯, ˈyː, ˈyːʏ̯, ˈæɪ̯, ˈæː, ˈæːɪ̯, ˈøy̯, ˈøː, ˈøːø̯, ˈœ, ˈœy̯, ˈœːy̯, ˈɑ, ˈɑɪ̯, ˈɑʊ̯, ˈɑː, ˈɑːɑ̯, ˈɑːʊ̯, ˈɒː, ˈɒːɒ̯, ˈɔ, ˈɔː, ˈɛ, ˈɛə̯, ˈɛːɪ̯, ˈɪ, ˈɪə̯, ˈʊ, ˈʊə̯, ˈʏ, ˈʏə̯
+Vowels: o, ɐ, ɑɪ̯, ə, ʊ, ˈeː, ˈeːe̯, ˈiː, ˈiːi̯, ˈoː, ˈoːo̯, ˈuː, ˈuːu̯, ˈyː, ˈyːʏ̯, ˈæɪ̯, ˈæː, ˈæːɪ̯, ˈøy̯, ˈøː, ˈøːø̯, ˈœ, ˈœy̯, ˈœə̯, ˈœːy̯, ˈɑ, ˈɑɪ̯, ˈɑʊ̯, ˈɑː, ˈɑːɑ̯, ˈɑːʊ̯, ˈɒː, ˈɒːɒ̯, ˈɔ, ˈɔː, ˈɛ, ˈɛə̯, ˈɛːɪ̯, ˈɪ, ˈɪə̯, ˈʊ, ˈʊə̯, ˈʏ, ˈʏə̯
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
 	>East Frisian Low Saxon: /blˈɑd̥/ <blad> (3 changes)
@@ -1247,6 +1247,18 @@ STAGE 3: MIDDLE LOW GERMAN
 rˈiːki > rˈiːkə	Unstressed vowels reduce to /ə/
 rˈiːkə		Final form
 
+<Proto-Germanic "ride": /rˈiːðɑnɑ̃/ <rīdaną>
+	>East Frisian Low Saxon: /rˈiːdn̩/ <riiden> (5 changes)
+rˈiːðɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+rˈiːðɑnɑ̃ > rˈiːðɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+rˈiːðɑn > rˈiːdɑn	/ð/ > /d/
+STAGE 2: MIDDLE LOW GERMAN
+rˈiːdɑn > rˈiːdən	Unstressed vowels reduce to /ə/
+rˈiːdən > rˈiːdn	Schwa deletes between two consonants
+rˈiːdn > rˈiːdn̩	Final sonorant after an obstruent becomes syllabic
+rˈiːdn̩		Final form
+
 <Proto-Germanic "smoke": /rˈɑu̯kiz/ <raukiz>
 	>East Frisian Low Saxon: */rˈɑʊ̯k/ - /rˈoːk/ <rook> [-3]
 rˈɑu̯kiz		Etymon
@@ -1705,6 +1717,23 @@ STAGE 3: MODERN LOW GERMAN
 sˈunə > sˈuːn	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 sˈuːn > zˈuːn	/s/ > /z/ in syllable onset
 zˈuːn		Final form
+
+<Proto-Germanic "sorrow": /sˈurɣɔː/ <surgō>
+	>East Frisian Low Saxon: */zˈɔɐɡə/ - /zˈœə̯ɐɣ̊/ <söerğ> [-5]
+sˈurɣɔː		Etymon
+STAGE 1: NORTHWEST GERMANIC
+sˈurɣɔː > sˈorɣɔː	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
+sˈorɣɔː > sˈorɣuː	Unstressed final /ɔː/ raises to /uː/
+STAGE 2: OLD SAXON
+sˈorɣuː > sˈorɣu	Unstressed long vowels shortened
+STAGE 3: MIDDLE LOW GERMAN
+sˈorɣu > sˈorɣə	Unstressed vowels reduce to /ə/
+STAGE 4: MODERN LOW GERMAN
+sˈorɣə > zˈorɣə	/s/ > /z/ in syllable onset
+zˈorɣə > zˈorɡə	/ɣ/ > /ɡ/ in syllable onset
+zˈorɡə > zˈɔrɡə	Short vowels laxen and/or lower
+zˈɔrɡə > zˈɔɐɡə	Postvocalic /r/ is vocalized to /ɐ/
+zˈɔɐɡə		Final form
 
 <Proto-Germanic "sour": /sˈuːrɑz/ <sūraz>
 	>East Frisian Low Saxon: */zˈuːɐ/ - /zˈʊə̯ɐ/ <suer> [-3]

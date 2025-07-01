@@ -143,9 +143,9 @@ def toIcelandic(word, **kwargs):
 
     # Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/
     word.multisub(
-        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'o(?![ː̯])', 'ɑ(?![ː̯])'],
-        repls=['ɪ', 'ʏ', 'ɔ', 'a'],
-        description='Short /i, u, o, ɑ/ > /ɪ, ʏ, ɔ, a/'
+        patterns=['i(?![ː̯])', 'u(?![ː̯])', 'o(?![ː̯])', 'e(?![ː̯])', 'ɑ(?![ː̯])'],
+        repls=['ɪ', 'ʏ', 'ɔ', 'ɛ', 'a'],
+        description='Short /i, u, o, e, ɑ/ > /ɪ, ʏ, ɔ, ɛ, a/'
     )
 
     # Short vowels in stressed open syllables become long
@@ -161,9 +161,9 @@ def toIcelandic(word, **kwargs):
 
     # /ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/
     word.multisub(
-        patterns=['ɑː', 'oː', r'(ˈ)?eː', 'øː'],
+        patterns=['ɑː', 'oː', r'(ˈ)?[ɛe]ː(?!i̯)', 'øː'],
         repls=['ɑːu̯', 'oːu̯', r'j\1ɛː', 'aːi̯'],
-        description='/ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/'
+        description='/ɑː, oː, ɛː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/'
     )
 
     # Vowel changes before dorsal nasals
@@ -318,13 +318,16 @@ def toModernNorwegian(word, **kwargs):
     # /øy̯/ > /œʏ̯/
     word.sub('øy̯', 'œʏ̯')
 
-    # /u/ > /ʉ/
+    # (long and short) /u/ > /ʉ/
     word.sub('u', 'ʉ', description='/u/ > /ʉ/')
 
-    # /o/ > /u/
-    word.sub('o', 'u')
-     # /ɔ/ merged with /o/
-    word.sub('ɔ', 'o', description='/ɔ/ merged with /o/')
+    # Long /oː/ > /uː/
+    word.sub('oː', 'uː')
+    # Short /o/ > /ɔ/
+    # (in some cases to /ʊ/, unclear where exactly and whether this is dialect dependent and/or lexically specified)
+    word.sub('o', 'ɔ', description='Short /o/ > /ɔ/')
+     # Long /ɔː/ > /oː/
+    word.sub('ɔː', 'oː', description='/ɔː/ > /o/')
 
     # /ju/ > /y/
     word.sub(r'(?<!^)j(ˈ)?u', r'\1y', description='/ju/ > /y/')

@@ -219,6 +219,14 @@ def toWestFrisian(word, pos='', **kwargs):
         repls=['iə̯', 'ɪə̯', 'ɔu̯', 'ou̯', 'uə̯', 'ˈoə̯', 'ˈøə̯', 'oə̯'],
         description='Long vowels break into diphthongs'
     )
+    # /or/ > /oə̯/
+    # /r/ retained only in open syllables OR if not followed by another obstruent
+    word.multisub(
+        patterns=[fr'(?<=ˈ)or(?![{obstruents}])', r'(?<=ˈ)or'],
+        repls=['oə̯r', 'oə̯'],
+        syl_type='ALL',
+        description='/or/ > /oə̯(r)/'
+    )
 
     # Stressed /u/ lengthens before /NC/
     word.sub(f'ˈu(?=[nŋ][{consonants}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')
@@ -385,6 +393,13 @@ def toNorthFrisian(word, pos='', **kwargs):
     else:
         if 'VERB' not in word.pos:
             word.sub('ə$', '', description='Loss of final schwa')
+    
+    # Insular: Schwa epenthesis before final /rɣ/ > /rəɣ/
+    # Mainland: Final /rɣ/ > /rj/ > /ri/
+    if word.in_region(NorthFrisianIslands):
+        word.sub(r'rɣ([̥̊])?$', r'rəɣ\1', description='Schwa epenthesis before final /rɣ/ > /rəɣ/')
+    else:
+        word.sub('rɣ[̥̊]?$', 'ri', description='Final /rɣ/ > /rj/ > /ri/')
 
     # Mainland: intervocalic /ɣ/ > /w/~/j/
     if not word.in_region(NorthFrisianIslands):
@@ -425,8 +440,8 @@ def toNorthFrisian(word, pos='', **kwargs):
 
         # Postvocalic /r/ is vocalized to /ɐ/
         word.multisub(
-            patterns=['ərə?', rf'([{vowels}][ː̯]?)rə?', 'a̯ɐ'],
-            repls=['ɐ', r'\1ɐ', 'a̯'],
+            patterns=[fr'ər(?=$|[{consonants}]|ə$)', rf'([{vowels}][ː̯]?)r(?=$|[{consonants}]|ə$)', 'ɐə', 'a̯ɐ'],
+            repls=['ɐ', r'\1ɐ', 'ɐ', 'a̯'],
             description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
         # Allophonic aspiration of voiceless stops before stressed syllables

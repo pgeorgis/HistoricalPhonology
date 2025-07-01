@@ -131,6 +131,9 @@ def toProtoNorse(word, pos='', **kwargs):
 
     # Loss of labialized series of consonants
     word.sub('ʷ', '', description='Loss of labialized series of consonants')
+    
+    # NB: Needed for loanwords to/from English, would not exist in native words
+    word.end_rule(id='Germanic umlaut', error_on_missing=False)
 
     return word
 
@@ -462,6 +465,9 @@ def InsularWestNorse(word, **kwargs):
         patterns=[r'll', r'nn$', r'rn'],
         repls=[r't͡l̥', r't͡n̥', r'rt͡n̥'],
         description='Dissimilation: /ll, nn, rn/ > /dl, dn, rdn/ > /t͡l̥, t͡n̥, rt͡n̥/')
+
+    # /ɣ/ > /ɡ/ after consonants
+    word.sub(rf'(?<=[{consonants}])ɣ', 'ɡ', description='/ɣ/ > /ɡ/ after consonants')
 
     # Loss of gemination in preaspirated plosives
     word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')

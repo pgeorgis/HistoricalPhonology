@@ -150,14 +150,12 @@ def toOldEnglish(word, **kwargs):
     # /ø/ unrounds to /e/
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/')
 
-    # /ɣ/ > /x/ word finally
-    word.sub('ɣ$', 'ɣ̥', description='/ɣ/ devoiced word finally')
     # /ɣ/ lost in syllable coda before another consonant, with compensatory lengthening
     word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
 
     # /ɣ/ > /ɡ/ in all positions, ~10th century
-    # [ɣ] remains as an allophone of /ɡ/ intervocalically
-    word.sub(f'([{vowels}][ː̯]*)?ɣ(?![{vowels}̥])', r'\1ɡ', description='/ɣ/ > /ɡ/ except intervocalically')
+    # [ɣ] remains as an allophone of /ɡ/ intervocalically and word finally
+    word.sub(f'([{vowels}][ː̯]*)?ɣ(?![{vowels}̥̥̊]|$)', r'\1ɡ', description='/ɣ/ > /ɡ/ except intervocalically and word finally')
 
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
@@ -198,6 +196,8 @@ def toOldEnglish(word, **kwargs):
     # Word-final /iː/ > /eːo̯/
     word.sub('iː$', 'eːo̯', description='Word-final /iː/ > /eːo̯/', uncertain=True)
 
+    word.end_rule(id='Old English i-mutation')
+
     return word
 
 
@@ -216,8 +216,8 @@ def toMiddleEnglish(word, pos='', **kwargs):
     # )
 
     # OLD NORSE BORROWINGS
-    borrowing_patterns = []
-    borrowing_repls = []
+    borrowing_patterns = ['ɛ(?!ː)']
+    borrowing_repls = ['e']
     if 'VERB' in word.pos:
         # -n infinitive suffix restored upon borrowing
         borrowing_patterns.append("$")
@@ -275,7 +275,6 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
     if word.pos in 'VERB':
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
-
     # Loss of word-final schwa
     word.end_rule("/z/ final devoicing")
     word.sub('ə$', '', description='Loss of word-final schwa')
@@ -283,7 +282,7 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
     if not word.in_region(Scotland):
-        word.sub(r'(?<!r)ː?[xçɣ]̥?', 'ː', description='Loss of velar fricative /ɣ~x~ç/ > ∅ with compensatory lengthening')
+        word.sub(r'(?<!r)ː?[xçɣ][̥̊]?', 'ː', description='Loss of velar fricative /ɣ~x~ç/ > ∅ with compensatory lengthening')
     else: # Scots / Scotland
         # /ç/ only lost word-finally
         word.sub('ç$', '', description='/ç/ lost word-finally')
@@ -385,7 +384,7 @@ def toBritishEnglish(word, pos='', **kwargs):
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[rf'([{vowels}]ː)ɹ', r'əɹ', '[ʌɐ]ɹ', rf'([{vowels}])ɹ', r'(?<=̯)ɹ'],
+        patterns=[rf'([{vowels}]ː)ɹ', r'əɹ', '[ʌɐɛ]ɹ', rf'([{vowels}])ɹ', r'(?<=̯)ɹ'],
         repls=[r'\1əɹ', r'ə', 'ɜː', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening of stressed vowels')
 
@@ -407,6 +406,8 @@ def toAmericanEnglish(word, **kwargs):
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
 
+    # /ɛɹ/ > /ɝ/ within a syllable
+    word.sub_syl('ɛɹ', 'ɝ', description='/ɛɹ/ > /ɝ/ within a syllable')
     # /əɹ/ > /ɚ/
     word.sub('əɹ', 'ɚ')
 
@@ -414,7 +415,7 @@ def toAmericanEnglish(word, **kwargs):
     word.sub('(?<!^)l(?!ˈ)', 'ɫ', description='/l/ darkens to /ɫ/ except word-initially and in pre-tonic position')
 
     # Cot-caught merger: /ɔ/ merged with /ɑ/ (except before /ɹ/)
-    word.sub('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
+    word.sub_syl('ɔ(?!ɹ)', 'ɑ', description='Caught-cot merger: /ɔ/ merged with /ɑ/')
 
     word.sub('ʌɪ̯', 'aɪ̯')
 

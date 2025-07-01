@@ -78,7 +78,7 @@ def toDanish(word, **kwargs):
             patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
                     rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
                     rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?l?)ɣ(?!ɣ)',
-                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?l?)ɣ(?!ɣ)'],
+                    rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?[lr]?)ɣ(?!ɣ)'],
             repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
             description='Postvocalic /ʋ, d, ɣ/ undergo lenition > /w, ð, j~w/'
         )
@@ -245,8 +245,8 @@ def toDanish(word, **kwargs):
     # Vowel changes (when?)
     word.sub(r'ɔ(?=[jlmn])', r'ʌ', description='/ɔ/ > /ʌ/ before /j, l/ and nasals')
     word.multisub(
-        patterns=['(?![ɐʁr])ɛ(?![ːɐʁr])', 'i(?![ː̯ˀɐ])', 'y(?![ː̯ˀɐ])'],
-        repls=['e', 'e', 'ø'],
+        patterns=['(?![ɐʁr])ɛ(?![ːɐʁr])', 'i(?![ː̯ˀɐ])', 'y(?![ː̯ˀɐ])', 'ɔɐˀ|ɔˀɐ'],
+        repls=['e', 'e', 'ø', 'ɒˀ'],
         description='Danish vowel reduction'
     )
     word.multisub(

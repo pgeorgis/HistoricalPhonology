@@ -257,14 +257,29 @@ def toMiddleEnglish(word, pos='', **kwargs):
         description='Diphthong smoothing: /æ(ː)ɑ̯, e(ː)o̯, i(ː)y̯/ > /æ(ː), ø(ː), e(ː)/'
     )
 
+    # Intervocalic /ɣ/ > /j, w/
+    word.multisub(
+        patterns=[rf'([iɪyʏeɛøœaæ][ː̯]*)ɣ(?=ˈ?[{vowels}])', rf'([{vowels}][ː̯]*)ɣ(?=ˈ?[{vowels}])'],
+        repls=[r'\1j', r'\1w'],
+        description='Intervocalic /ɣ/ > /j, w/'
+    )
+
+    # New diphthongs form from V + glide sequences
+    word.multisub(
+        patterns=['[eæ]ː?j', '[oɔ]ː?w'],
+        repls=['æi̯', 'ɔu̯'],
+        description='New diphthongs form from V + glide sequences'
+    )
+
     # Middle English stressed vowel changes
     word.sub(f'ˈɑː(?![{consonants}]*ɑ)', 'ˈɔː', description='Stressed /ɑː/ > /ɔː/') # unless followed by /ɑ/ in the next syllable, e.g. <name>
-    word.sub('ˈ[æɑ](?!j)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
+    word.sub('ˈ[æɑ](?!j|i̯)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/') # happens again, separate from Old English
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ > /i(ː)/')
 
     # Most unstressed vowels reduced to schwa
     word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+    
     return word
 
 

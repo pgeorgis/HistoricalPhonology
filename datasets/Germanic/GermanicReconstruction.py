@@ -128,7 +128,7 @@ ancestral_tree = {
                                             'name': 'Middle Dutch',
                                             'lect': MiddleDutch,
                                             'descendants': {
-                                                'Dutch': ModernDutch,
+                                                'Standard Dutch': ModernDutch,
                                                 'Afrikaans': Afrikaans,
                                                 'Zeelandic': Zeelandic,
                                                 'West Flemish': WestFlemish,

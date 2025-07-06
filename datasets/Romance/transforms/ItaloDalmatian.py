@@ -458,6 +458,13 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
         repls=['wˈɔ', 'jˈɛ'],
         description='Stressed /ɛ, ɔ/ > /jɛ, wɔ/'
     )
+    
+    # Word initial and intervocalic /b/ > /v/
+    word.multisub(
+        patterns=['^b(?![rwj])', rf'([{vowels}][̯ː̃]*)b(?=ˈ?[{vowels}])'],
+        repls=['v', r'\1v'],
+        description='Word initial and intervocalic /b/ > /v/'
+    )
 
     #/r/ > /ɾ/ intervocalically
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ > /ɾ/ intervocalically')

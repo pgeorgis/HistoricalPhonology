@@ -109,12 +109,6 @@ def toOldSaxon(word, **kwargs):
 def toMiddleLowGerman(word, **kwargs):
     word.set_stage('Middle Low German')
 
-    # Nasals restored from nasal vowels before fricatives: ṼːF > VːnF
-    # Not high vowels /i, u/
-    word.sub(rf'([{vowels}])̃(ː[{fricatives}])', r'\1\2', exception=[rf'([iu])(ː[{fricatives}])'], description='Nasals restored from nasal vowels before fricatives: ṼːF > VːnF')
-    # Other nasal vowels lost
-    word.sub('̃', '', description='Loss of nasal vowels')
-
     # Initial /h/ dropped before another consonant
     word.sub(rf'^h(?=[{consonants}])', '', description='Initial /h/ dropped before another consonant')
 
@@ -129,8 +123,8 @@ def toMiddleLowGerman(word, **kwargs):
         description='/iu̯, io̯/ > /yː, eː/'
     )
 
-    # /θ/ > /d/
-    word.sub('θ', 'd')
+    # /θ, ð/ > /d/
+    word.sub('[θð]', 'd', description='/θ, ð/ > /d/')
 
     # /hw/ > /w/
     word.sub('hw', 'w')
@@ -141,24 +135,13 @@ def toMiddleLowGerman(word, **kwargs):
     # /xs/ > /ss/
     word.sub('xs', 'ss')
 
-    # Voiceless sonorants merge with voiced equivalents
-    word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
-
-    # /w/ > /ʋ/
-    if not word.in_region(EastFrisia):
-        word.sub('w', 'ʋ')
-
     # /sk, sʧ(i)/ > /ʃ/
     if word.in_region(Westphalia):
         # Westphalia: syllable onset > /ʃ/, /ʃk/ elsewhere
         word.sub_syl(rf'^sk', 'ʃ', syl_type='ALL', description='/sk/ > /ʃ/ in syllable onset')
         word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
 
-        # Westphalia: /ʋ/ > /v/ except as non-initial component of clusters
-        word.sub(rf'(?<![{consonants}])ʋ', 'v', description='/ʋ/ > /v/')
-
     # East Frisian: /sk/ remains unchanged
-    # /w/ after consonants remains unchanged
     elif word.in_region(EastFrisia):
         word.sub(rf'(?<![{consonants}])w', 'v', description='/w/ > /v/')
 
@@ -166,9 +149,25 @@ def toMiddleLowGerman(word, **kwargs):
         word.sub(rf'^sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='Word-initial /sk/ > /ʃ/')
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃʃ', description='/sk/ > /ʃʃ/')
 
+    # /w/ > /ʋ/
+    word.sub('w', 'ʋ')
+    if word.in_region(Eastphalia, NortheastGermany, Schleswig):
         # /ʋ/ > /v/
         word.sub('ʋ', 'v')
-
+    elif word.in_region(Westphalia, EastFrisia):
+        # Westphalia and East Frisia: /ʋ/ > /v/ except as non-initial component of clusters
+        word.sub(rf'(?<![{consonants}])ʋ', 'v', description='/ʋ/ > /v/')
+    
+    # Nasals restored from nasal vowels before former fricatives: ṼːF > VnF
+    # only before former /θ, ð/ (now /d/) and /ʃ/
+    # when this occurs, [ɔ̃ː] (from /ɑNF/) reverts to [ɑn]
+    word.multisub(
+        patterns=['ɔ̃ː(?=[dʃ]|sk)', rf'([{vowels}])̃ː([dʃ]|sk)'],
+        repls=['ɑ̃ː', r'\1n\2'],
+        description='Nasals restored from nasal vowels before (former) fricatives: ṼːF > VːnF'
+    )
+    # Other nasal vowels lost
+    word.sub('̃', '', description='Loss of nasal vowels')
 
     # Borrowings from Middle English
     word = word.loan_from(
@@ -197,7 +196,14 @@ def toMiddleLowGerman(word, **kwargs):
     word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', illegal_onset=['ŋ'], description='Short vowels in stressed open syllables become long')
 
     # Lengthening of vowels before /r/ + dental consonant (shared with Dutch)
-    word.sub(rf'([{vowels}])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
+    word.multisub(
+        patterns=[
+            rf'([ɛeɔoø])r([td])',
+            rf'([{vowels}])rn',
+        ],
+        repls=[r'\1ːr\2', r'\1ːrn'],
+        description='Lengthening of vowels before /r/ + dental consonant' 
+    )
 
     # Loss of gemination
     word.set_rule(func=degeminate, phones=list(consonants), description='Loss of gemination')
@@ -245,11 +251,11 @@ def toModernLowGerman(word, **kwargs):
         # Lengthens preceding vowel
         #word.end_rule('final devoicing stage 1')
         if word.in_region(Westphalia):
-            # Final /ə/ is dropped in nouns whose stem ends in a voiceless consonant
+            # Final /ə/ is dropped in nouns whose stem ends in a voiced plosive
             if 'NOUN' in word.pos:
-                word.sub(rf'([{vowels}]ː?[bdɡvðzɣ])ə$', r'\1',
+                word.sub(rf'([{vowels}]ː?[bdɡ])ə$', r'\1',
                          uncertain=True,
-                         description='Final /ə/ is dropped in nouns whose stem ends in a voiced consonant')
+                         description='Final /ə/ is dropped in nouns whose stem ends in a voiced plosive')
             else:
                 # on non-nouns (adjectives, numerals) final /ə/ is dropped across the board (unsure)
                 word.sub('ə$', '', 'Final /ə/ is dropped', uncertain=True)

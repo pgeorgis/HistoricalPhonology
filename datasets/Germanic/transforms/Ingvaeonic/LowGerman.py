@@ -64,13 +64,14 @@ def toOldSaxon(word, **kwargs):
     word.sub('e(?!ː|.?̯)', 'ɛ', description='Short /e/ > /ɛ/')
     # Short /o/ > /ɔ/
     word.sub('o(?!ː|.?̯)', 'ɔ', description='Short /o/ > /ɔ/')
-    
-    # /ɣ/ > /ʝ/ before front vowels
-    word.sub(r'ɣ(?=ˈ?[iɪyʏeɛøœj])', 'ʝ', description='/ɣ/ > /ʝ/ before front vowels')
 
-    # Double /ɣɣ, ββ/ undergo fortition to /ɡɡ, bb/
+    # Double /ɣɣ, ββ, hh/ undergo fortition to /ɡɡ, bb, xx/
     word.sub('ɣɣ', 'ɡɡ', description='Fortition: /ɣɣ/ > /ɡɡ/')
     word.sub('ββ', 'bb', description='Fortition: /ββ/ > /bb/')
+    word.sub('hh', 'xx', description='Fortition: /hh/ > /xx/')
+
+    # /ɣ/ > /ʝ/ before front vowels
+    word.sub(r'ɣ(?=ˈ?[iɪyʏeɛøœj])', 'ʝ', description='/ɣ/ > /ʝ/ before front vowels')
 
     # /β/ > /v/
     word.sub('β', 'v')

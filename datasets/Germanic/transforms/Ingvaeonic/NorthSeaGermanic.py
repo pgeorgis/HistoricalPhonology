@@ -44,8 +44,6 @@ def toIngvaeonic(word, pos='', **kwargs):
         i_suffixLoss()
         IngvaeonicUmlaut()
 
-    # /j/ is lost following two consonants
-    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
     # /o/ > /u/ adjacent to /w/
     word.multisub(
@@ -63,6 +61,9 @@ def toIngvaeonic(word, pos='', **kwargs):
 
 def toAngloFrisian(word, pos='', **kwargs):
     word.set_stage('Anglo-Frisian')
+
+    # /j/ is lost following two consonants
+    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 
     # Verbs: /ijɑn/ > /iɑn/
     if 'VERB' in word.pos:

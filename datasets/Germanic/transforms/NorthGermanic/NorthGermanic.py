@@ -124,7 +124,7 @@ def toProtoNorse(word, pos='', **kwargs):
     word.sub(rf'([{vowels}])w\1', r'\1ː', description='/VwV/ > /Vː/')
 
     # Feminine nouns lose inflectional /-ʀ/, unless immediately preceded by a stressed vowel
-    if word.pos == 'NOUN_FEM':
+    if 'NOUN' in word.pos and 'FEM' in word.pos:
         word.sub('ʀ̥$', '',
                  exception=[rf'ˈ([{vowels}]ː?([{vowels}]̯)?)$'],
                  description='Feminine nouns lose inflectional /-ʀ/')
@@ -188,7 +188,7 @@ def toOldNorse(word, pos='', **kwargs):
     # <bátr> 'BOAT' loaned from Old English <bāt>
     borrowing_patterns = []
     borrowing_repls = []
-    if 'FEM' in word.pos:
+    if 'NOUN' in word.pos and 'FEM' in word.pos:
         borrowing_patterns.append("e$")
         borrowing_repls.append("ɑ")
     else:
@@ -401,8 +401,9 @@ def toOldNorse(word, pos='', **kwargs):
                     'ɣ(?=ˈ?[jiɪeɛyʏæ])',
                     r'([cɟçʝ])j',
                     r'ck',
+                    'ŋ(?=[ɟc])',
                     ],
-            repls=['c', r'\1\2c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1', r'cc'],
+            repls=['c', r'\1\2c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1', r'cc', 'ɲ'],
             description='Palatalization of velars before front vowels'
         )
 

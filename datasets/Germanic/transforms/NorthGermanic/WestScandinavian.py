@@ -161,8 +161,8 @@ def toIcelandic(word, **kwargs):
 
     # /ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/
     word.multisub(
-        patterns=['ɑː', 'oː', r'(ˈ)?[ɛe]ː(?!i̯)', 'øː'],
-        repls=['ɑːu̯', 'oːu̯', r'j\1ɛː', 'aːi̯'],
+        patterns=['ɑː', 'oː', r'(ˈ)?[ɛe]ː(?!i̯)', 'øː', r'([ɟcj])j'],
+        repls=['ɑːu̯', 'oːu̯', r'j\1ɛː', 'aːi̯', r'\1'],
         description='/ɑː, oː, ɛː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/'
     )
 
@@ -176,8 +176,8 @@ def toIcelandic(word, **kwargs):
 
     # Voicing distinction lost on stops
     word.multisub(
-        patterns=['b', 'd', 'ɡ'],
-        repls=['b̥', 'd̥', 'ɡ̊'],
+        patterns=['b', 'd', 'ɟ', 'ɡ'],
+        repls=['b̥', 'd̥', 'ɟ̊', 'ɡ̊'],
         description='Voicing distinction lost on stops'
     )
 

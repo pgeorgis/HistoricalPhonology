@@ -192,7 +192,7 @@ def toStandardGerman(word, pos='', **kwargs):
     word.sub('(?<=[iɪyʏeɛøœ])ɡ̊$', 'ç', description='Non-southern German: final /ɡ̊/ merged with /ç/')
 
     # Monosyllabic feminine nouns add /ə/ suffix (after certain consonants only?)
-    if word.pos == 'NOUN_FEM':
+    if 'NOUN' in word.pos and 'FEM' in word.pos:
         word.sub_nsyl(fr'(?<=[ç])$', 'ə', n_syl=1, op='=', description='Feminine nouns add /ə/ suffix')
 
     # /ʀ/ > /ʁ/

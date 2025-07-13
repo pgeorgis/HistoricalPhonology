@@ -463,6 +463,7 @@ def toElfdalian(word, **kwargs):
 
     # Short /i/ > /ɪ/
     word.sub(rf'i(?![ː̯]|.̯)', 'ɪ', description='Short /i/ > /ɪ/')
+    word.sub(rf'y(?![ː̯]|.̯)', 'ʏ', description='Short /y/ > /ʏ/')
     
     return word
 

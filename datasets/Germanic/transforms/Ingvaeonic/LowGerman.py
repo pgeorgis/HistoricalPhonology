@@ -27,6 +27,22 @@ def toOldSaxon(word, **kwargs):
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
     word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
 
+    if "NOUN" in word.pos and "FEM" in word.pos:
+        # Feminine nouns: /-u/ suffix merged with /-ɑ/
+        word.sub('u$', 'ɑ', description='/-u/ suffix merged with /-ɑ/ on feminine nouns')
+    else:
+        # Masculine/neuter nouns: /-u/ suffix lost
+        # Except after /n/ (as in Low Franconian)?
+        word.sub('(?<!n)u$', '', description='/-u/ suffix lost on masculine/neuter nouns')
+
+    # Break up illegal consonant clusters at end of words
+    word.add_illegal_sequence(
+        fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
+        r'\1ɑ\2',
+        description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
+        immediate=True
+    )
+
     # Verbs: /iɑn/ > /ɛn/
     if 'VERB' in word.pos:
         word.sub('iɑn$', 'ɛn', description='Verbs: /iɑn/ > /ɛn/')
@@ -103,15 +119,18 @@ def toMiddleLowGerman(word, **kwargs):
     # Voiceless sonorants merge with voiced equivalents
     word.sub(r'(?<=[lrn])̥', '', description='Voiceless sonorants merge with voiced equivalents')
 
+    # /w/ > /ʋ/
+    if not word.in_region(EastFrisia):
+        word.sub('w', 'ʋ')
+
     # /sk, sʧ(i)/ > /ʃ/
     if word.in_region(Westphalia):
         # Westphalia: syllable onset > /ʃ/, /ʃk/ elsewhere
         word.sub_syl(rf'^sk', 'ʃ', syl_type='ALL', description='/sk/ > /ʃ/ in syllable onset')
         word.sub(rf'sk', 'ʃk', description='/sk/ > /ʃk/ in syllable coda')
 
-        # Westphalia: /w/ > /v/ except as non-initial component of clusters, where it becomes /ʋ/
-        word.sub_syl(rf'(?<=[{consonants}])w', 'ʋ', syl_type='ALL', description='Westphalia: /w/ > /ʋ/ within clusters')
-        word.sub('w', 'v')
+        # Westphalia: /ʋ/ > /v/ except as non-initial component of clusters
+        word.sub(rf'(?<![{consonants}])ʋ', 'v', description='/ʋ/ > /v/')
 
     # East Frisian: /sk/ remains unchanged
     # /w/ after consonants remains unchanged
@@ -122,8 +141,8 @@ def toMiddleLowGerman(word, **kwargs):
         word.sub(rf'^sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='Word-initial /sk/ > /ʃ/')
         word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃʃ', description='/sk/ > /ʃʃ/')
 
-        # /w/ > /v/
-        word.sub('w', 'v')
+        # /ʋ/ > /v/
+        word.sub('ʋ', 'v')
 
 
     # Borrowings from Middle English

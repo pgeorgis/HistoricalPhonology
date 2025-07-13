@@ -18,6 +18,10 @@ from datasets.Germanic.transforms.regions import LowerGermany, Schleswig, Westph
 def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
+    # Verbs: /ijɑn/ > /iɑn/
+    if 'VERB' in word.pos:
+        word.sub('ijɑn$', 'jɑn', description='Verbs: /ijɑn/ > /jɑn/')
+
     # /ɑ̃ː/ > /ɔ̃ː/
     word.sub('ɑ̃ː', 'ɔ̃ː')
 
@@ -42,10 +46,6 @@ def toOldSaxon(word, **kwargs):
         description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
         immediate=True
     )
-
-    # Verbs: /iɑn/ > /ɛn/
-    if 'VERB' in word.pos:
-        word.sub('iɑn$', 'ɛn', description='Verbs: /iɑn/ > /ɛn/')
 
     # Stressed /ɔː/ > /oː/
     word.sub('ˈɔː', 'ˈoː', description='Stressed /ɔː/ > /oː/')
@@ -96,6 +96,10 @@ def toMiddleLowGerman(word, **kwargs):
 
     # Initial /h/ dropped before another consonant
     word.sub(rf'^h(?=[{consonants}])', '', description='Initial /h/ dropped before another consonant')
+
+    # Verbs: /iɑn/ > /ɛn/
+    if 'VERB' in word.pos:
+        word.sub('jɑn$', 'ɛn', description='Verbs: /jɑn/ > /ɛn/')
 
     # /iu̯, io̯/ > /eː/
     word.multisub(

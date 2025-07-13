@@ -58,15 +58,15 @@ def toIngvaeonic(word, pos='', **kwargs):
     # with nasalization and compensatory lengthening of the preceding vowel
     word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
-    # Verbs: /ijɑn/ > /iɑn/
-    if 'VERB' in word.pos:
-        word.sub('ijɑn$', 'iɑn', description='Verbs: /ijɑn/ > /iɑn/')
-
     return word
 
 
 def toAngloFrisian(word, pos='', **kwargs):
     word.set_stage('Anglo-Frisian')
+
+    # Verbs: /ijɑn/ > /iɑn/
+    if 'VERB' in word.pos:
+        word.sub('ijɑn$', 'iɑn', description='Verbs: /ijɑn/ > /iɑn/')
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')

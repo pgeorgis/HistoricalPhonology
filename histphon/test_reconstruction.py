@@ -156,6 +156,7 @@ def test_forms(lect_name,
                log_outdir,
                trace_correct_from_oldest_only=False,
                warn_unused=False,
+               list_incorrect=False,
                dist_func=levenshtein_distance
                ):
     lect_label = re.sub(' ', '', lect_name)
@@ -167,6 +168,7 @@ def test_forms(lect_name,
         logger.warning(f'No references found for {lect_name}! Skipping.')
         return
 
+    incorrect_list = []
     for ancestor in ancestors:
         correct = []
         incorrect = []
@@ -262,6 +264,16 @@ def test_forms(lect_name,
             trace = reflex.trace_changes()
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
+            list_form = "\t".join([
+                concept,
+                ancestor,
+                etymonOrth,
+                etymonPhon,
+                ALT_FORM_SEP_CH.join(orthRefs),
+                ALT_FORM_SEP_CH.join(phonRefs),
+                hyp,
+            ])
+            incorrect_list.append(list_form.strip())
 
         for entry in correct:
             concept = entry["concept"]
@@ -327,6 +339,22 @@ def test_forms(lect_name,
             log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
             with open(log_file, 'w') as f:
                 f.write(log_content)
+        
+    if list_incorrect:
+        # Assemble a file containing a list of incorrectly derived forms
+        incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
+        incorrect_list_content = "\n".join(incorrect_list)
+        with open(incorrect_list_file, "w") as f:
+            f.write("\t".join([
+                "concept",
+                "ancestor",
+                "etymonOrth",
+                "etymonPhon",
+                "expectedOrth",
+                "expectedPhon",
+                "actualPhon",
+            ]))
+            f.write(f"\n{incorrect_list_content}")
 
 
 def parse_args(default_file):

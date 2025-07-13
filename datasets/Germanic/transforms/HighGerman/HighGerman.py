@@ -147,10 +147,10 @@ def toOldHighGerman(word, **kwargs):
                   rf'(uo̯)(?=[{consonants}̻]*([iu](?!.?̯)|j))',
                   rf'(ou̯)(?=ː?[{consonants}̻]*(i(?!̯)|j))',
                   ],
-        repls=['æ', 'ø', 'y', 'iu̯', 'yə̯', 'øy̯'],
+        repls=['æ', 'ø', 'y', 'iu̯', 'yø̯', 'øy̯'],
         id='High German umlaut',
         exception=highGermanUmlautExceptions,
-        description='High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /æ, ø, y, yə̯, øy̯/ when /i/ or /j/ follow in the next syllable'
+        description='High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /æ, ø, y, yø̯, øy̯/ when /i/ or /j/ follow in the next syllable'
     )
 
     # /j/ is lost following two consonants
@@ -299,21 +299,21 @@ def toMiddleHighGerman(word, **kwargs):
     # Unstressed vowels reduce to /ə/
     if not word.in_region(WestCentralGermany, Bavaria):
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
-            repls=[r'ə', 'ə', 'ː'],
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə', 'yø̯'],
+            repls=[r'ə', 'ə', 'ː', 'yə̯'],
             exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
             description='Unstressed vowels reduce to schwa')
     elif word.in_region(Bavaria): # except <a>
         vowels_to_reduce = vowels.replace('ɑ', '')
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels_to_reduce}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
-            repls=[r'ə', 'ə', 'ː'],
+            patterns=[rf'(?<!ˈ)[{vowels_to_reduce}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə', 'yø̯'],
+            repls=[r'ə', 'ə', 'ː', 'yə̯'],
             exception=['ləx+$'], # -lich/-lig suffix does not reduce (better explanation?)
             description='Unstressed vowels except <a> reduce to schwa')
     else:
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə'],
-            repls=[r'ə', 'ə', 'ː'],
+            patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.̯)|[̯̃])', 'ə+', '(?<!i)ːə', 'yø̯'],
+            repls=[r'ə', 'ə', 'ː', 'yə̯'],
             description='Unstressed vowels reduce to schwa')
 
     # /uo̯, io̯/ > /uə̯, iə̯/

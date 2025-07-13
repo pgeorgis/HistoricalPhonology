@@ -28,6 +28,7 @@ def toIngvaeonic(word, pos='', **kwargs):
                 ],
             repls=['e', 'ø', 'y', 'øy̯'],
             id='Germanic umlaut',
+            exception=['([eøy]|øy̯)(xx|hh)'], # blocked by /xx~hh/
             immediate=True,
             description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
         )

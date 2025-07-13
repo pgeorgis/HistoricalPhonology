@@ -76,9 +76,11 @@ def toOldSaxon(word, **kwargs):
     word.sub('β', 'v')
 
     # Final obstruent devoicing (fricatives first, later stops)
+    devoice_map = GermanicDevoiceMap()
+    devoice_map['v'] = 'f'
     word.set_rule(finalDevoicing,
                   phones=['v', 'z', 'ɣ'],
-                  #devoice_dict=GermanicDevoiceMap(),
+                  devoice_dict=devoice_map,
                   id='final devoicing stage 1',
                   description='Final obstruent devoicing (first stage: fricatives)')
     return word

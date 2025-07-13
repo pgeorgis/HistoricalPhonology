@@ -18,6 +18,8 @@ from datasets.Germanic.transforms.regions import LowerGermany, Schleswig, Westph
 def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
+    word.end_rule('/z/ final devoicing')
+
     # Verbs: /ijɑn/ > /iɑn/
     if 'VERB' in word.pos:
         word.sub('ijɑn$', 'jɑn', description='Verbs: /ijɑn/ > /jɑn/')
@@ -76,14 +78,30 @@ def toOldSaxon(word, **kwargs):
     # /β/ > /v/
     word.sub('β', 'v')
 
+    # Intervocalic /θ, s/ > /ð, z/
+    word.multisub(
+        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'],
+        repls=[r'\1ð', r'\1z', 's'],
+        exception=['rz'],
+        #id='Intervocalic fricative voicing',
+        description='Intervocalic /θ, s/ > /ð, z/'
+    )
+
     # Final obstruent devoicing (fricatives first, later stops)
     devoice_map = GermanicDevoiceMap()
     devoice_map['v'] = 'f'
-    word.set_rule(finalDevoicing,
+    word.transform(finalDevoicing,
                   phones=['v', 'z', 'ɣ'],
                   devoice_dict=devoice_map,
-                  id='final devoicing stage 1',
+                  #id='final devoicing stage 1',
                   description='Final obstruent devoicing (first stage: fricatives)')
+
+    # Loss of /-i/ suffix from plural nouns
+    # Not in Westphalia or Eastphalia
+    if not word.in_region(Westphalia, Eastphalia):
+        if 'NOUN' in word.pos and 'PL' in word.pos:
+            word.sub(rf'i$', '', description='Loss of /-i/ suffix from plural nouns')
+
     return word
 
 
@@ -225,8 +243,7 @@ def toModernLowGerman(word, **kwargs):
     if not word.in_region(Eastphalia):
         # Final /ə/ is dropped and blocks final devoicing from occurring, as if the /ə/ were still present
         # Lengthens preceding vowel
-        word.end_rule('/z/ final devoicing')
-        word.end_rule('final devoicing stage 1')
+        #word.end_rule('final devoicing stage 1')
         if word.in_region(Westphalia):
             # Final /ə/ is dropped in nouns whose stem ends in a voiceless consonant
             if 'NOUN' in word.pos:

@@ -1,8 +1,8 @@
-Proto-Germanic > Old Saxon: 71.1% [214/301]
-Average 3.7 innovations
+Proto-Germanic > Old Saxon: 72.4% [218/301]
+Average 3.8 innovations
 
-Old Saxon phones: 25 consonants, 32 vowels
-Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, x, z, z̥, ð, ŋ, ɡ, ɣ, ɣ̊, ʝ, θ
+Old Saxon phones: 24 consonants, 32 vowels
+Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, x, z, ð, ŋ, ɡ, ɣ, ɣ̊, ʝ, θ
 Vowels: i, iː, u, ɑ, ɔ, ɔː, ɛ, ɛi̯, ˈeː, ˈi, ˈio̯, ˈiu̯, ˈiː, ˈiːy̯, ˈĩː, ˈoː, ˈu, ˈuː, ˈũː, ˈy, ˈyː, ˈøː, ˈø̃ː, ˈɑ, ˈɑː, ˈɔ, ˈɔː, ˈɔ̃ː, ˈɛ, ˈɛi̯, ˈɛː, ˈɪ
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
@@ -117,13 +117,14 @@ brˈɑu̯d > brˈɔːd	/ɑi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/
 brˈɔːd		Final form
 
 <Proto-Germanic "brother": /brˈɔːθɛːr/ <brōþēr>
-	>Old Saxon: */brˈoːθɛr/ - /brˈoːðɑr/ <brōthar> [-2]
+	>Old Saxon: */brˈoːðɛr/ - /brˈoːðɑr/ <brōthar> [-1]
 brˈɔːθɛːr		Etymon
 STAGE 1: WEST GERMANIC
 brˈɔːθɛːr > brˈɔːθɛr	Long vowels are shortened in unstressed syllables
 STAGE 2: OLD SAXON
 brˈɔːθɛr > brˈoːθɛr	Stressed /ɔː/ > /oː/
-brˈoːθɛr		Final form
+brˈoːθɛr > brˈoːðɛr	Intervocalic /θ, s/ > /ð, z/
+brˈoːðɛr		Final form
 
 <Proto-Germanic "bear": /bˈerɔːː/ <berô>
 	>Old Saxon: /bˈɛrɔ/ <bero> (3 changes)
@@ -638,12 +639,14 @@ lˈiβrɑ > lˈivrɑ	/β/ > /v/
 lˈivrɑ		Final form
 
 <Proto-Germanic "louse": /lˈuːs/ <lūs>
-	>Old Saxon: /lˈuːz̥/ <lūs> (2 changes)
+	>Old Saxon: /lˈuːs/ <lūs> (3 changes)
 lˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 lˈuːs > lˈuːz	Postvocalic /s/ is voiced to /z/
 lˈuːz > lˈuːz̥	/z/ surfaces as /z̥/ word-finally
-lˈuːz̥		Final form
+STAGE 2: OLD SAXON
+lˈuːz̥ > lˈuːs	Intervocalic /θ, s/ > /ð, z/
+lˈuːs		Final form
 
 <Proto-Germanic "lamb": /lˈɑmbɑz/ <lambaz>
 	>Old Saxon: /lˈɑmb/ <lamb> (2 changes)
@@ -729,22 +732,26 @@ mˈuːlɑ̃ > mˈuːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 mˈuːl		Final form
 
 <Proto-Germanic "mouse": /mˈuːs/ <mūs>
-	>Old Saxon: /mˈuːz̥/ <mūs> (2 changes)
+	>Old Saxon: /mˈuːs/ <mūs> (3 changes)
 mˈuːs		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːs > mˈuːz	Postvocalic /s/ is voiced to /z/
 mˈuːz > mˈuːz̥	/z/ surfaces as /z̥/ word-finally
-mˈuːz̥		Final form
+STAGE 2: OLD SAXON
+mˈuːz̥ > mˈuːs	Intervocalic /θ, s/ > /ð, z/
+mˈuːs		Final form
 
 <Proto-Germanic "mice": /mˈuːsiz/ <mūsiz>
-	>Old Saxon: */mˈyːzi/ - /mˈyːz̥/ <*mūs> [-1]
+	>Old Saxon: */mˈyːz/ - /mˈyːs/ <*mūs> [-1]
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of /-z/ suffix
 mˈuːsi > mˈuːzi	Postvocalic /s/ is voiced to /z/
 STAGE 2: NORTH SEA GERMANIC
 mˈuːzi > mˈyːzi	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-mˈyːzi		Final form
+STAGE 3: OLD SAXON
+mˈyːzi > mˈyːz	Loss of /-i/ suffix from plural nouns
+mˈyːz		Final form
 
 <Proto-Germanic "man": /mˈɑnn/ <mann->
 	>Old Saxon: */mˈɑnn/ - /mˈɑn/ <man> [-1]
@@ -829,7 +836,7 @@ nˈiu̯j > nˈiu̯i	Word-final /j/ > /i/
 nˈiu̯i		Final form
 
 <Proto-Germanic "north": /nˈurθrɑ̃/ <nurþrą>
-	>Old Saxon: */nˈɔrθɑr/ - /nˈɔrθ/ <north> [-2]
+	>Old Saxon: */nˈɔrðɑr/ - /nˈɔrθ/ <north> [-3]
 nˈurθrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈurθrɑ̃ > nˈorθrɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -838,7 +845,8 @@ nˈorθrɑ̃ > nˈorθr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: OLD SAXON
 nˈorθr > nˈorθɑr	Insert /ɑ/ to break up illegal consonant clusters at end of words
 nˈorθɑr > nˈɔrθɑr	Short /o/ > /ɔ/
-nˈɔrθɑr		Final form
+nˈɔrθɑr > nˈɔrðɑr	Intervocalic /θ, s/ > /ð, z/
+nˈɔrðɑr		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
 	>Old Saxon: */nˈɑkʷɑd/ - /nˈɑkɔd/ <nakod> [-2]
@@ -1917,14 +1925,16 @@ hˈuŋɡr > hˈuŋɡɑr	Insert /ɑ/ to break up illegal consonant clusters at en
 hˈuŋɡɑr		Final form
 
 <Proto-Germanic "house": /xˈuːsɑ̃/ <hūsą>
-	>Old Saxon: /hˈuːz̥/ <hūs> (4 changes)
+	>Old Saxon: /hˈuːs/ <hūs> (5 changes)
 xˈuːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈuːsɑ̃ > xˈuːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈuːs > hˈuːs	/x/ > /h/ except before obstruents or word-finally
 hˈuːs > hˈuːz	Postvocalic /s/ is voiced to /z/
 hˈuːz > hˈuːz̥	/z/ surfaces as /z̥/ word-finally
-hˈuːz̥		Final form
+STAGE 2: OLD SAXON
+hˈuːz̥ > hˈuːs	Intervocalic /θ, s/ > /ð, z/
+hˈuːs		Final form
 
 <Proto-Germanic "skin": /xˈuːðiz/ <hūdiz>
 	>Old Saxon: /hˈuːd/ <hūd> (4 changes)
@@ -2091,13 +2101,15 @@ xˈɑːr > hˈɑːr	/x/ > /h/ except before obstruents or word-finally
 hˈɑːr		Final form
 
 <Proto-Germanic "grass": /ɣrˈɑsɑ̃/ <grasą>
-	>Old Saxon: */ɣrˈɑz̥/ - /ɣrˈɑs/ <gras> [-2]
+	>Old Saxon: /ɣrˈɑs/ <gras> (4 changes)
 ɣrˈɑsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣrˈɑsɑ̃ > ɣrˈɑs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɣrˈɑs > ɣrˈɑz	Postvocalic /s/ is voiced to /z/
 ɣrˈɑz > ɣrˈɑz̥	/z/ surfaces as /z̥/ word-finally
-ɣrˈɑz̥		Final form
+STAGE 2: OLD SAXON
+ɣrˈɑz̥ > ɣrˈɑs	Intervocalic /θ, s/ > /ð, z/
+ɣrˈɑs		Final form
 
 <Proto-Germanic "great": /ɣrˈɑu̯tɑz/ <grautaz>
 	>Old Saxon: /ɣrˈɔːt/ <grōt> (3 changes)
@@ -2188,7 +2200,7 @@ STAGE 2: OLD SAXON
 ʝˈɛːt		Final form
 
 <Proto-Germanic "goose": /ɣˈɑns/ <gans>
-	>Old Saxon: */ɣˈɔ̃ːz̥/ - /ɣˈɔ̃ːs/ <gōs> [-2]
+	>Old Saxon: /ɣˈɔ̃ːs/ <gōs> (5 changes)
 ɣˈɑns		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑns > ɣˈɑnz	Postvocalic /s/ is voiced to /z/
@@ -2197,10 +2209,11 @@ STAGE 2: NORTH SEA GERMANIC
 ɣˈɑnz̥ > ɣˈɑ̃ːz̥	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
 STAGE 3: OLD SAXON
 ɣˈɑ̃ːz̥ > ɣˈɔ̃ːz̥	/ɑ̃ː/ > /ɔ̃ː/
-ɣˈɔ̃ːz̥		Final form
+ɣˈɔ̃ːz̥ > ɣˈɔ̃ːs	Intervocalic /θ, s/ > /ð, z/
+ɣˈɔ̃ːs		Final form
 
 <Proto-Germanic "geese": /ɣˈɑnsiz/ <gansiz>
-	>Old Saxon: */ʝˈɛ̃ːzi/ - /ɣˈø̃ːs/ <*gōs> [-4]
+	>Old Saxon: */ʝˈɛ̃ːz/ - /ɣˈø̃ːs/ <*gōs> [-3]
 ɣˈɑnsiz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑnsiz > ɣˈɑnsi	Loss of /-z/ suffix
@@ -2211,7 +2224,8 @@ STAGE 2: NORTH SEA GERMANIC
 STAGE 3: OLD SAXON
 ɣˈẽːzi > ɣˈɛ̃ːzi	Short /e/ > /ɛ/
 ɣˈɛ̃ːzi > ʝˈɛ̃ːzi	/ɣ/ > /ʝ/ before front vowels
-ʝˈɛ̃ːzi		Final form
+ʝˈɛ̃ːzi > ʝˈɛ̃ːz	Loss of /-i/ suffix from plural nouns
+ʝˈɛ̃ːz		Final form
 
 <Proto-Germanic "yarn": /ɣˈɑrnɑ̃/ <garną>
 	>Old Saxon: /ɣˈɑrn/ <garn> (1 changes)
@@ -2378,14 +2392,16 @@ fˈimf > fˈĩːf	Ingvaeonic nasal spirant law: Loss of nasals before fricative
 fˈĩːf		Final form
 
 <Proto-Germanic "find": /ɸˈinθɑnɑ̃/ <finþaną>
-	>Old Saxon: */fˈĩːθɑn/ - /fˈɪndɑn~fˈĩːðɑn/ <findan~fīthan> [-1]
+	>Old Saxon: /fˈĩːðɑn/ <fīthan> (4 changes)
 ɸˈinθɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈinθɑnɑ̃ > ɸˈinθɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ɸˈinθɑn > fˈinθɑn	/ɸ/ > /f/
 STAGE 2: NORTH SEA GERMANIC
 fˈinθɑn > fˈĩːθɑn	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
-fˈĩːθɑn		Final form
+STAGE 3: OLD SAXON
+fˈĩːθɑn > fˈĩːðɑn	Intervocalic /θ, s/ > /ð, z/
+fˈĩːðɑn		Final form
 
 <Proto-Germanic "fish": /ɸˈiskɑz/ <fiskaz>
 	>Old Saxon: */fˈisk/ - /fˈɪsk/ <fisk> [-1]
@@ -2523,14 +2539,16 @@ fˈuir > fˈi̯uːr	/ui/ > /i̯uː/
 fˈi̯uːr		Final form
 
 <Proto-Germanic "feet": /ɸˈɔːtiz/ <fōtiz>
-	>Old Saxon: */fˈøːti/ - /fˈøːt/ <fōt> [-1]
+	>Old Saxon: /fˈøːt/ <fōt> (4 changes)
 ɸˈɔːtiz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːtiz > ɸˈɔːti	Loss of /-z/ suffix
 ɸˈɔːti > fˈɔːti	/ɸ/ > /f/
 STAGE 2: NORTH SEA GERMANIC
 fˈɔːti > fˈøːti	Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable
-fˈøːti		Final form
+STAGE 3: OLD SAXON
+fˈøːti > fˈøːt	Loss of /-i/ suffix from plural nouns
+fˈøːt		Final form
 
 <Proto-Germanic "foot": /ɸˈɔːts/ <fōts>
 	>Old Saxon: /fˈoːt/ <fōt> (3 changes)
@@ -2580,13 +2598,15 @@ STAGE 2: OLD SAXON
 ˈin		Final form
 
 <Proto-Germanic "ice": /ˈiːsɑ̃/ <īsą>
-	>Old Saxon: /ˈiːz̥/ <īs> (3 changes)
+	>Old Saxon: /ˈiːs/ <īs> (4 changes)
 ˈiːsɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ˈiːsɑ̃ > ˈiːs	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 ˈiːs > ˈiːz	Postvocalic /s/ is voiced to /z/
 ˈiːz > ˈiːz̥	/z/ surfaces as /z̥/ word-finally
-ˈiːz̥		Final form
+STAGE 2: OLD SAXON
+ˈiːz̥ > ˈiːs	Intervocalic /θ, s/ > /ð, z/
+ˈiːs		Final form
 
 <Proto-Germanic "under": /ˈunder/ <under>
 	>Old Saxon: */ˈundɛr/ - /ˈundɑr/ <undar> [-1]
@@ -2596,14 +2616,16 @@ STAGE 1: OLD SAXON
 ˈundɛr		Final form
 
 <Proto-Germanic "us": /ˈuns/ <uns>
-	>Old Saxon: /ˈũːz̥/ <ūs> (3 changes)
+	>Old Saxon: /ˈũːs/ <ūs> (4 changes)
 ˈuns		Etymon
 STAGE 1: WEST GERMANIC
 ˈuns > ˈunz	Postvocalic /s/ is voiced to /z/
 ˈunz > ˈunz̥	/z/ surfaces as /z̥/ word-finally
 STAGE 2: NORTH SEA GERMANIC
 ˈunz̥ > ˈũːz̥	Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel
-ˈũːz̥		Final form
+STAGE 3: OLD SAXON
+ˈũːz̥ > ˈũːs	Intervocalic /θ, s/ > /ð, z/
+ˈũːs		Final form
 
 <Proto-Germanic "up": /ˈupp/ <upp>
 	>Old Saxon: */ˈupp/ - /ˈuːp/ <ūp> [-1]
@@ -2719,7 +2741,7 @@ STAGE 1: WEST GERMANIC
 ˈɑll		Final form
 
 <Proto-Germanic "other": /ˈɑnθerɑz/ <anþeraz>
-	>Old Saxon: */ˈɔ̃ːθɛr/ - /ˈɔ̃ːðɑr/ <ōthar> [-2]
+	>Old Saxon: */ˈɔ̃ːðɛr/ - /ˈɔ̃ːðɑr/ <ōthar> [-1]
 ˈɑnθerɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑnθerɑz > ˈɑnθerɑ	Loss of word final /-z/ suffix
@@ -2729,7 +2751,8 @@ STAGE 2: NORTH SEA GERMANIC
 STAGE 3: OLD SAXON
 ˈɑ̃ːθer > ˈɔ̃ːθer	/ɑ̃ː/ > /ɔ̃ː/
 ˈɔ̃ːθer > ˈɔ̃ːθɛr	Short /e/ > /ɛ/
-ˈɔ̃ːθɛr		Final form
+ˈɔ̃ːθɛr > ˈɔ̃ːðɛr	Intervocalic /θ, s/ > /ð, z/
+ˈɔ̃ːðɛr		Final form
 
 <Proto-Germanic "apple": /ˈɑplɑz/ <aplaz>
 	>Old Saxon: */ˈɑppɑl/ - /ˈɑppɛl/ <appel> [-1]

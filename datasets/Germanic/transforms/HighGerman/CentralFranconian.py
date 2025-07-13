@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants
+from histphon.constants import vowels, consonants, fricatives
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
 from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
@@ -114,6 +114,9 @@ def toRipuarian(word, pos='', **kwargs):
             repls=['eɪ̯', 'ɔʊ̯'],
             description='Word-final /iː, uː/ > /eɪ̯, ɔʊ̯/'
         )
+
+    # Open vowels lengthened in monosyllabic words ending in a lenis fricative
+    word.sub_nsyl(rf'([{vowels}])(?=[vz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[vz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis fricative')
 
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     # /d, t/ > /ɡ, k/ following /n/ or historically high vowels
@@ -255,6 +258,12 @@ def toLuxembourgish(word, pos='', **kwargs):
         repls=['i', 'u'],
         description='/ɛ~e, o/ raise to /i, u/ before /ʀ/'
     )
+
+    # Open vowels lengthened in monosyllabic words ending in a lenis obstruent
+    word.sub_nsyl(rf'([{vowels}])(?=[bdɡvz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[bdɡvz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis obstruent')
+
+    # /ɑː/ > /uə̯/ before fricatives(?)
+    word.sub(rf'ɑː(?=[{fricatives}])', 'uə̯', description='/ɑː/ > /uə̯/ before fricatives', uncertain=True)
 
     # /ʀ/ lengthens preceding vowel and either undergoes vocalization or is assimilated into preceding vowel
     word.multisub(

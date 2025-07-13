@@ -122,14 +122,14 @@ def toAlemannic(word, pos='', **kwargs):
         word.sub('[ɔɑ]ː', 'oː')
         word.sub('ˈɑ(?!.̯)', 'ˈɒ', description='Short stressed /ɑ/ > /ɒ/')
 
+    # Loss of final schwa
+    word.sub('ə$', '', description='Loss of final schwa')
+
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')
-
-    # Loss of final schwa
-    word.sub('ə$', '', description='Loss of final schwa')
 
     # /mb/ simplifies to /mm/
     word.sub(r'mb[̥̊]?', 'mm', description='/mb/ simplifies to /mm/')
@@ -407,9 +407,6 @@ def toSwissGerman(word, pos='', **kwargs):
     word.sub('e(i̯|j+)', 'æi̯', description='/ei̯/ > /æi̯/')
     word.sub_syl('e(?![ː̯])', 'ɛ', syl_type='CLOSED', description='/e/ > /ɛ/ in closed syllables')
     word.sub('ɛ', 'æ')
-
-    # Low vowels lengthened in monosyllabic words ending in a lenis consonant (again)
-    word.sub_nsyl(r'([ɑɒaæ])(?=[bdɡzl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # Loss of other geminated sonorants
     word.sub(r'([lr])\1', r'\1', description='Loss of remaining geminated sonorants')

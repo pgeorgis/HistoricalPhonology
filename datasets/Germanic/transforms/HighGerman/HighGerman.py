@@ -36,7 +36,7 @@ def toOldHighGerman(word, **kwargs):
     # /a/ inserted to break up illegal clusters
     word.sub(r'([pbtdkɡmnŋ])(?!\1)([rlnm])$', r'\1ɑ\2', description='/ɑ/ inserted to break up illegal clusters')
     # Metathesis
-    word.sub(r'(?<![lr])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
+    word.sub(rf'(?<![lr{vowels}ː̯])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
     # Stressed /i/ lowers to /e/ when /o, ɔ/ follow in next syllable
     word.sub(rf'ˈi(?=ː?[^ː{vowels}]+[oɔ])', 'ˈe', description='Stressed /i/ lowers to /e/ when /o, ɔ/ follow in next syllable', uncertain=True)
 
@@ -252,8 +252,8 @@ def toOldHighGerman(word, **kwargs):
     # /θ/ > /d/
     word.sub('θ', 'd')
 
-    # Initial /w, h/ are dropped before another consonant
-    word.sub(rf'^[wh](?=[{consonants}])', '', description='Initial /w, h/ are dropped before another consonant')
+    # Initial /h/ dropped before another consonant
+    word.sub(rf'^h(?=[{consonants}])', '', description='Initial /h/ dropped before another consonant')
 
     # Except in Central Franconian (Ripuarian/Luxembourgish), /e/ > /i/ before /lC/
     if not word.in_region(NorthRhine):

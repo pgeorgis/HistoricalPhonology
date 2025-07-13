@@ -182,6 +182,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
             repls=[r'\1d', r'd\1'],
             description='/θ/ > /d/ adjacent to /l, n/'
         )
+    
+    # Final /Cw/ > /Co/
+    word.sub(rf'([{consonants}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')
 
     return word
 

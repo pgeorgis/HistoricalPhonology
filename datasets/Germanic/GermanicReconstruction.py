@@ -11,7 +11,7 @@ from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
 from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
-from transforms.Ingvaeonic.LowGerman import OldSaxon, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
+from transforms.Ingvaeonic.LowGerman import OldSaxon, MiddleLowGerman, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
 from transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
 from transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
 from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
@@ -109,11 +109,15 @@ ancestral_tree = {
                             'name': 'Old Saxon',
                             'lect': OldSaxon,
                             'descendants': {
-                                'East Frisian Low Saxon': EastFrisianLowSaxon,
-                                'Westphalian': Westphalian, # Münsterländisch
-                                'Eastphalian': Eastphalian, # Raum Hannover
-                                'Northern Low Saxon': NorthernLowSaxon, # Schleswigian (Schleswigsch)
-                                'Mecklenburgisch-Vorpommersch': EastLowGerman,
+                                'name': 'Middle Low German',
+                                'lect': MiddleLowGerman,
+                                'descendants': {                                    
+                                    'East Frisian Low Saxon': EastFrisianLowSaxon,
+                                    'Westphalian': Westphalian, # Münsterländisch
+                                    'Eastphalian': Eastphalian, # Raum Hannover
+                                    'Northern Low Saxon': NorthernLowSaxon, # Schleswigian (Schleswigsch)
+                                    'Mecklenburgisch-Vorpommersch': EastLowGerman,
+                                }
                             }
                         },
                         'Low Franconian': {

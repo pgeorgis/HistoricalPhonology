@@ -20,6 +20,13 @@ def toOldSaxon(word, **kwargs):
 
     word.end_rule('/z/ final devoicing')
 
+    # /θ/ > /d/ adjacent to /l/
+    word.multisub(
+        patterns=['lθ'],
+        repls=['ld'],
+        description='/θ/ > /d/ adjacent to /l/'
+    )
+
     # Verbs: /ijɑn/ > /iɑn/
     if 'VERB' in word.pos:
         word.sub('ijɑn$', 'jɑn', description='Verbs: /ijɑn/ > /jɑn/')
@@ -80,7 +87,7 @@ def toOldSaxon(word, **kwargs):
 
     # Intervocalic /θ, s/ > /ð, z/
     word.multisub(
-        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'],
+        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}lr])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'],
         repls=[r'\1ð', r'\1z', 's'],
         exception=['rz'],
         #id='Intervocalic fricative voicing',

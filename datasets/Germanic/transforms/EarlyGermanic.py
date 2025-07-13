@@ -166,22 +166,6 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
 
     # Irregularity: /ɸˈɔːr/ > /fˈuir/ as a result of paradigm normalization/leveling from GEN/DAT/INSTR forms <*fui-niz/ni/nē>
     word.add_irregularity(etyma=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
-
-    # Old English, Old Frisian, Old Saxon, Old Dutch
-    if word.in_region(NorthSea):
-        # /θ/ > /d/ adjacent to /l/
-        word.multisub(
-            patterns=['lθ', 'θl'],
-            repls=['ld', 'dl'],
-            description='/θ/ > /d/ adjacent to /l/'
-        )
-    elif word.in_region(Netherlands):
-        # /θ/ > /d/ adjacent to /l, n/
-        word.multisub(
-            patterns=[r'([ln])θ', r'θ([ln])'],
-            repls=[r'\1d', r'd\1'],
-            description='/θ/ > /d/ adjacent to /l, n/'
-        )
     
     # Final /Cw/ > /Co/
     word.sub(rf'([{consonants}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')

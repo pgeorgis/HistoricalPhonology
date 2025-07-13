@@ -27,6 +27,13 @@ def toOldFrankish(word, **kwargs):
     except AttributeError:
         pass
 
+    # /θ/ > /d/ adjacent to /l, n/
+    word.multisub(
+        patterns=[r'([ln])θ', r'θ([ln])'],
+        repls=[r'\1d', r'd\1'],
+        description='/θ/ > /d/ adjacent to /l, n/'
+    )
+
     # /hl, hr, hn, hw/ > /l, r, n, w/
     word.sub_syl('^h(?=[lrnw])', '', description='/hl, hr, hw/ > /l, r, n, w/')
 

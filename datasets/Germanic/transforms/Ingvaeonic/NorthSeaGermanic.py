@@ -62,6 +62,13 @@ def toIngvaeonic(word, pos='', **kwargs):
 def toAngloFrisian(word, pos='', **kwargs):
     word.set_stage('Anglo-Frisian')
 
+    # /θ/ > /d/ adjacent to /l/
+    word.multisub(
+        patterns=['lθ', 'θl'],
+        repls=['ld', 'dl'],
+        description='/θ/ > /d/ adjacent to /l/'
+    )
+
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
 

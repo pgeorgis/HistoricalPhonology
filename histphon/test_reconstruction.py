@@ -156,7 +156,7 @@ def test_forms(lect_name,
                log_outdir,
                trace_correct_from_oldest_only=False,
                warn_unused=False,
-               list_incorrect=False,
+               list_incorrect=True,
                dist_func=levenshtein_distance
                ):
     lect_label = re.sub(' ', '', lect_name)
@@ -272,6 +272,7 @@ def test_forms(lect_name,
                 ALT_FORM_SEP_CH.join(orthRefs),
                 ALT_FORM_SEP_CH.join(phonRefs),
                 hyp,
+                str(dist),
             ])
             incorrect_list.append(list_form.strip())
 
@@ -353,6 +354,7 @@ def test_forms(lect_name,
                 "expectedOrth",
                 "expectedPhon",
                 "actualPhon",
+                "distance",
             ]))
             f.write(f"\n{incorrect_list_content}")
 

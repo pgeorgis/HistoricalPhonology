@@ -13,6 +13,10 @@ def toIngvaeonic(word, pos='', **kwargs):
     # /ui̯/ > /iu̯/
     word.sub('ui', 'i̯uː')
 
+    # Loss of /-i/ suffix from non-nouns and adjectives
+    if 'NOUN' not in word.pos and 'ADJ' not in word.pos:
+        word.sub('i$', '', description='Loss of /-i/ suffix')
+
     def IngvaeonicUmlaut():
         # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
         word.set_rule(

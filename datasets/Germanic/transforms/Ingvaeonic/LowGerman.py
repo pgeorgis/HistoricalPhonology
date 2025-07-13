@@ -55,6 +55,8 @@ def toOldSaxon(word, **kwargs):
         description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
         immediate=True
     )
+    # Final /ɛr/ > /ɑr/ analogously with epenthetic vowel
+    word.sub('ɛr$', 'ɑr', description='Final /ɛr/ > /ɑr/')
 
     # Stressed /ɔː/ > /oː/
     word.sub('ˈɔː', 'ˈoː', description='Stressed /ɔː/ > /oː/')

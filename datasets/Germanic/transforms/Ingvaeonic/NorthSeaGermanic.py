@@ -7,6 +7,35 @@ from histphon.constants import vowels, consonants
 from datasets.Germanic.transforms.regions import LowerGermany
 
 
+def IngvaeonicUmlaut(word):
+    # Umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
+    word.set_rule(
+        patterns=[
+            rf'ɑ(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
+            rf'ɔ(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
+            rf'o(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
+            rf'u(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
+            rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
+            ],
+        repls=[r'æ\1', r'œ\1', r'ø\1', r'y\1', r'øy̯'],
+        id='Germanic umlaut',
+        exception=['([æøœy]|øy̯)(xx|hh)'], # blocked by /xx~hh/
+        immediate=True,
+        description='Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable'
+    )
+    return word
+
+
+def i_suffixLoss(word):
+    # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
+    if 'NOUN' in word.pos and 'PL' not in word.pos:
+        word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
+                exception=[rf'[^{vowels}ː̯rlx][{consonants}]$'],
+                description='Loss of /-i/ suffix from singular nouns'
+    )
+    return word
+
+
 def toIngvaeonic(word, pos='', **kwargs):
     word.set_stage('North Sea Germanic')
 
@@ -16,39 +45,6 @@ def toIngvaeonic(word, pos='', **kwargs):
     # Loss of /-i/ suffix from non-nouns and adjectives
     if 'NOUN' not in word.pos and 'ADJ' not in word.pos:
         word.sub('i$', '', description='Loss of /-i/ suffix')
-
-    def IngvaeonicUmlaut():
-        # Germanic allophonic umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
-        word.set_rule(
-            patterns=[
-                rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))',
-                rf'ɔ(?=ː?[{consonants}]*(i(?!̯)|j))',
-                rf'u(?=ː?[{consonants}]*(i(?!̯)|j))',
-                rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
-                ],
-            repls=['e', 'ø', 'y', 'øy̯'],
-            id='Germanic umlaut',
-            exception=['([eøy]|øy̯)(xx|hh)'], # blocked by /xx~hh/
-            immediate=True,
-            description='Germanic allophonic umlaut: /ɑ, o, u/ > [æ, ø, y] when /i~j/ follow in the next syllable'
-        )
-
-    def i_suffixLoss():
-        # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
-        if 'NOUN' in word.pos and 'PL' not in word.pos:
-            word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
-                    exception=[rf'[^{vowels}ː̯rlx][{consonants}]$'],
-                    description='Loss of /-i/ suffix from singular nouns'
-        )
-
-    # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
-    if not word.in_region(LowerGermany):
-        IngvaeonicUmlaut()
-        i_suffixLoss()
-    else:
-        i_suffixLoss()
-        IngvaeonicUmlaut()
-
 
     # /o/ > /u/ adjacent to /w/
     word.multisub(
@@ -66,6 +62,10 @@ def toIngvaeonic(word, pos='', **kwargs):
 
 def toAngloFrisian(word, pos='', **kwargs):
     word.set_stage('Anglo-Frisian')
+    
+    # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
+    word = IngvaeonicUmlaut(word)
+    word = i_suffixLoss(word)
 
     # /θ/ > /d/ adjacent to /l/
     word.multisub(
@@ -83,6 +83,9 @@ def toAngloFrisian(word, pos='', **kwargs):
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
+    
+    # /æ/ from umlaut of Germanic /ɑ/ merged with /e/
+    word.sub('æ', 'e', description='/æ/ from umlaut of Germanic /ɑ/ merged with /e/')
 
     # First Anglo-Frisian /ɑ/-fronting
     # <ā> /ɑː/ fronted to /æː/ unless followed by /m, n/

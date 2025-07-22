@@ -2,6 +2,7 @@ import os
 import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+from phonUtils.initPhoneData import liquids, nasals
 from phonUtils.phonTransforms import degeminate
 from histphon.constants import vowels, consonants, obstruents
 from histphon.reconstruction import Lect, Dialect
@@ -30,8 +31,9 @@ def toOldEnglish(word, **kwargs):
         add_repls=['æ'],
     )
 
-    if word.in_region(Anglia):
-        word.sub('æː', 'ɛː', description='Anglian: /æː/ > /ɛː/')
+    # (roughly northern) Anglian (Mercian + Northumbrian) and Scots
+    if word.in_region(Anglia, Scotland):
+        word.sub('æː', 'ɛː', description='Anglian and Scots: /æː/ > /ɛː/')
 
     # Old English i-mutation (continuation of Germanic umlaut):
     # /æɑ̯, eo̯/ > /iy̯/ (later > /yː/)
@@ -143,12 +145,22 @@ def toOldEnglish(word, **kwargs):
     # Late Old English
     word.set_stage('Late Old English')
 
-    # /øy̯/ unrounds to /iy̯/
-    word.sub(r'ˈø(ː)?y̯', r'ˈi\1y̯', description='Stressed /ø(ː)y̯/ unrounds to /i(ː)y̯/')
+    # Rounded mid vowels are unrounded: /ø, œ, øy̯/ unrounds to /e, ɛ, iy̯/
+    word.multisub(
+        patterns=[r'ˈø(ː)?y̯', r'ˈø(ː)?', r'ˈœ(ː)?'],
+        repls=[r'ˈi\1y̯', r'ˈe\1', r'ˈɛ\1'],
+        description='Rounded mid vowels are unrounded: /ø, œ, øy̯/ unrounds to /e, ɛ, iy̯/'
+    )
     # /iy̯/ simplifies to /yː/ before /j/
     word.sub('iː?y̯(?=[jʝ])', 'yː', description='/iy̯/ simplifies to /yː/ before /j/')
-    # /ø/ unrounds to /e/
-    word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/')
+    
+
+    # Long mid-open vowels merge with long mid-closed vowels /ɛː, ɔː, œː/ > /eː, oː, øː/
+    word.multisub(
+        patterns=['ɛː', 'ɔː', 'œː'],
+        repls=['eː', 'oː', 'øː'],
+        description='Long mid-open vowels merge with long mid-closed vowels /ɛː, ɔː, œː/ > /eː, oː, øː/'
+    )
 
     # /ɣ/ lost in syllable coda before another consonant, with compensatory lengthening
     word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
@@ -240,6 +252,14 @@ def toMiddleEnglish(word, pos='', **kwargs):
         description="Borrowed from Old Norse"
     )
 
+    # Break up illegal consonant clusters at end of words
+    word.add_illegal_sequence(
+        fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
+        r'\1e\2',
+        description='Insert /e/ to break up illegal consonant clusters at end of words',
+        immediate=True
+    )
+
     # /θ/ > /ð/ in pronouns only
     if 'PRON' in word.pos:
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
@@ -311,6 +331,9 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
 
     # /ə/ epenthesis between glide and /r/
     word.sub('̯r', '̯ər', description='/ə/ epenthesis between glide and /r/')
+
+    # /ən, əl/ reduce to /n̩, l̩/
+    word.sub(r'ə([nɫl])', r'\1̩', description='/ən, əl/ reduce to /n̩, l̩/') 
 
     return word
 
@@ -422,9 +445,11 @@ def toAmericanEnglish(word, **kwargs):
     word.sub('ː', '', description='Long vowels are shortened')
 
     # /ɛɹ/ > /ɝ/ within a syllable
-    word.sub_syl('ɛɹ', 'ɝ', description='/ɛɹ/ > /ɝ/ within a syllable')
-    # /əɹ/ > /ɚ/
-    word.sub('əɹ', 'ɚ')
+    word.multisub(
+        patterns=['ˈɛɹ', '[ɛə]ɹ'],
+        repls=['ˈɝ', 'ɚ'],
+        description='/ɛɹ/ > /ɝ~ɚ/ə'
+    )
 
     # /l/ darkens to /ɫ/ except word-initially and in pre-tonic position
     word.sub('(?<!^)l(?!ˈ)', 'ɫ', description='/l/ darkens to /ɫ/ except word-initially and in pre-tonic position')
@@ -447,6 +472,9 @@ def toAmericanEnglish(word, **kwargs):
     word.sub('aɪ̯(?=[pfθtsʃkhʔ])', 'ʌɪ̯', description='Canadian raising: /aɪ̯/ raises to /ʌɪ̯/ before voiceless consonants')
     if word.in_region(Canada):
         word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
+
+    # Intervocalic /t, d/ > /ɾ/ (not before stressed vowels)
+    word.sub(rf'([{vowels}]̯?)[td](?=[{vowels}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
 
     # /t/ glottalization in syllable coda
     word.sub_syl(f'(?<![{obstruents}nm])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
@@ -475,7 +503,7 @@ def toScots(word, pos='', **kwargs):
                  r'\1w',
                  syl_type='CLOSED',
                  use_context=True,
-                 exception=[r'uːw'],
+                 exception=[r'uː?w$', 'u̯w$'],
                  description='/l/ > /w/ in syllable coda')
 
     # /ow/ > /ʌu̯/
@@ -496,8 +524,8 @@ def toScots(word, pos='', **kwargs):
 
     # /uː/ > /ø/
     word.sub(r'uː(?![lɫw])', 'ø', description='/uː/ > /ø/')
-    # /uw/ > /uː/
-    word.sub('uw', 'uː')
+    # /uw, ʊu̯/ > /uː/
+    word.sub('uw|ʊu̯', 'uː')
     # /w/ deletes before /uː/
     word.sub_syl('w(?=ˈ?uː)', '', description='/w/ deletes before /uː/')
     # Scottish vowel length rule: /Vː/ > /V/ except before /r, v, ð, z, ʒ/ or word-final

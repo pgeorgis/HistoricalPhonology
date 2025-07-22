@@ -33,20 +33,16 @@ SouthAfrica = Region('South Holland', macroregions=[SouthHolland])
 MeuseRhine = Region('Meuse-Rhine', macroregions=[Netherlands])
 Limburg = Region('Limburg', macroregions=[MeuseRhine])
 
-# Frisia
-NorthFrisia = Region('North Frisia', macroregions=[NorthSea, Scandinavia])
-NorthFrisianIslands = Region('North Frisian Islands', macroregions=[NorthFrisia])
-EastFrisia = Region('East Frisia', macroregions=[NorthSea])
-WestFrisia = Region('West Frisia', macroregions=[NorthSea, Netherlands])
-
 # Germany
 Germany = Region('Germany')
 # Lower Germany
 LowerGermany = Region('Lower Germany', macroregions=[NorthSea, Germany])
-Westphalia = Region('Westphalia', macroregions=[LowerGermany])
-Eastphalia = Region('Eastphalia', macroregions=[LowerGermany])
-Schleswig = Region('Schleswig', macroregions=[LowerGermany])
-NortheastGermany = Region('NortheastGermany', macroregions=[LowerGermany])
+NorthwestGermany = Region('Northwest Germany', macroregions=[LowerGermany])
+Westphalia = Region('Westphalia', macroregions=[NorthwestGermany])
+Eastphalia = Region('Eastphalia', macroregions=[NorthwestGermany])
+NorthernLowerGermany = Region('Northern Lower Germany', macroregions=[LowerGermany])
+Schleswig = Region('Schleswig', macroregions=[NorthernLowerGermany, NorthwestGermany])
+NortheastGermany = Region('Northeast Germany', macroregions=[NorthernLowerGermany])
 # Central Germany and associated regions
 CentralGermany = Region('Central Germany')
 EastCentralGermany = Region('East Central Germany', macroregions=[CentralGermany])
@@ -65,3 +61,9 @@ Austria = Region('Austria', macroregions=[Bavaria])
 Swabia = Region('Swabia', macroregions=[UpperGermany])
 Alsace = Region('Alsace', macroregions=[UpperGermany])
 Switzerland = Region('Switzerland', macroregions=[UpperGermany])
+
+# Frisia
+NorthFrisia = Region('North Frisia', macroregions=[NorthSea, Scandinavia])
+NorthFrisianIslands = Region('North Frisian Islands', macroregions=[NorthFrisia])
+EastFrisia = Region('East Frisia', macroregions=[NorthSea, NorthernLowerGermany])
+WestFrisia = Region('West Frisia', macroregions=[NorthSea, Netherlands])

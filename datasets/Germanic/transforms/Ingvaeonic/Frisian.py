@@ -57,9 +57,9 @@ def toProtoFrisian(word, **kwargs):
     # Front rounded vowels are unrounded /ø(ː)~y(ː), øy̯/ > /ɛ(ː)~e, ei̯/
     # maybe /yː/ merged with /øː/ first
     word.multisub(
-        patterns=['øː', 'yː', 'øy̯', 'y',],
+        patterns=['[øœ]ː', 'yː', 'øy̯', 'y',],
         repls=['ɛː', 'ɛː', 'ei̯', 'e',],
-        description='Front rounded vowels are unrounded /ø(ː)~y(ː), øy̯/ > /ɛ(ː)~e, ei̯/'
+        description='Front rounded vowels are unrounded /ø(ː)~œ(ː)~y(ː), øy̯/ > /ɛ(ː)~e, ei̯/'
     )
     word.sub('ei̯', 'eː')
 

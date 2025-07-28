@@ -1,17 +1,23 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from datasets.Germanic.transforms.regions import (CentralGermany, Netherlands,
+                                                  NorthSea, Scandinavia,
+                                                  UpperGermany)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG,
+                                NEUTER_TAG, NOUN_TAG, NUMERAL_TAG, OBSTRUENTS,
+                                PRONOUN_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants, obstruents
-from phonUtils.initPhoneData import nasals, fricatives
-from datasets.Germanic.transforms.regions import Scandinavia, NorthSea, Netherlands, UpperGermany, CentralGermany
+from phonUtils.initPhoneData import nasals
+
 
 def toNorthwestGermanic(word, **kwargs):
     word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    exceptions = [rf'o[{nasals}][{consonants}]', rf'o[{consonants}]*j', 'ow']
+    exceptions = [rf'o[{nasals}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
     if word.in_region(Scandinavia):
         # Norse version doesn't seem to occur before /l/ (unsure though)
         # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)
@@ -25,7 +31,7 @@ def toNorthwestGermanic(word, **kwargs):
     if word.in_region(Netherlands, UpperGermany, CentralGermany):
         # High German and Low Franconian: blocked by /xs/
         exceptions.append('oxs')
-    word.sub(rf'(?<=ˈ)u(?=[{consonants}]*ˈ?[ɑæaɛeoɔ])', 'o', 
+    word.sub(rf'(?<=ˈ)u(?=[{CONSONANTS}]*ˈ?[ɑæaɛeoɔ])', 'o', 
             exception=exceptions,
             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
@@ -42,7 +48,7 @@ def toWestGermanic(word, **kwargs):
     word.set_stage('West Germanic')
 
     # Long vowels are shortened in unstressed syllables (unless part of the inflectional ending?)
-    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?![ː̯]|$)', r'\1', description='Long vowels are shortened in unstressed syllables')
+    word.sub(fr'(?<!ˈ)([{VOWELS}]+̃?)ː(?![ː̯]|$)', r'\1', description='Long vowels are shortened in unstressed syllables')
 
     # Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
     word.multisub(
@@ -58,7 +64,7 @@ def toWestGermanic(word, **kwargs):
 
     # Loss of word-final /-(i)z/ suffix
     # Adjectives lose only /-z/, others (= nouns) lose /-iz/
-    if word.pos == 'ADJ':
+    if ADJECTIVE_TAG in word.pos:
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
         word.sub('ijɑ$', 'iː', description='Adjectival /-ijɑ/ suffix > /-iː/')
         # <þursuz> /θˈursuz/ 'dry' > /þurʀī/
@@ -68,7 +74,7 @@ def toWestGermanic(word, **kwargs):
             repls=['ʀiː'],
             description="<þursuz> /θˈursuz/ 'dry' > /þurʀī/"
         )
-    elif 'NOUN' in word.pos:
+    elif NOUN_TAG in word.pos:
         word.sub(rf'z$', r'', description='Loss of /-z/ suffix')
         word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-z/~/-s/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -79,7 +85,7 @@ def toWestGermanic(word, **kwargs):
     word.sub(rf'ɔː(?=$)', 'u', description='/ɔː/ suffix > /u/')
 
     # Adjectival /u/ suffix > /iː/
-    if word.pos == 'ADJ':
+    if ADJECTIVE_TAG in word.pos:
         word.multisub(
             patterns=['(?<=[kɡ])u$', 'u$'],
             repls=['ʷiː', 'iː'],
@@ -91,7 +97,7 @@ def toWestGermanic(word, **kwargs):
 
     # /x/ > /h/ except before obstruents
     word.multisub(
-        patterns=['^xʷ', f'xʷ?(?![{obstruents}]|$)'], 
+        patterns=['^xʷ', f'xʷ?(?![{OBSTRUENTS}]|$)'], 
         repls=['hw', 'h'],
         description='/x/ > /h/ except before obstruents or word-finally')
 
@@ -105,26 +111,26 @@ def toWestGermanic(word, **kwargs):
     word.sub('z', 'ʀ')
 
     # Postvocalic /s/ is voiced to /z/
-    word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
+    word.sub(rf'([{VOWELS}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
     word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
     # West Germanic gemination: consonants (but not /r~ʀ, z/) after a short vowel and before /j/ are geminated
-    word.sub(rf'(?<={[vowels]})([^{vowels}jrʀzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+    word.sub(rf'(?<={[VOWELS]})([^{VOWELS}jrʀzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
 
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
-    word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
+    word.sub(rf'(?<={[VOWELS]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
 
     # /-ɔː/ suffix shortens to /-o/
     word.sub('ɔː$', 'ɔ', description='/-ɔː/ suffix shortens to /-ɔ/')
     # /-ɔːː/ suffix shortens to /-ɔː/
     word.sub('ɔːː$', 'ɔː', description='/-ɔːː/ suffix shortens to /-ɔː/')
     # /-ɔː/ suffix (former /-ɔːː/)> /ɑː/ on neuter nouns
-    if 'NEU' in word.pos:
+    if NEUTER_TAG in word.morph and NOUN_TAG in word.pos:
         word.sub('ɔː$', 'ɑː', description='/-ɔː/ suffix > /ɑː/ on neuter nouns')
     
     # non-adjectives/pronouns:
     # /-iː/ suffix shortens to /-i/
-    if not any(pos in word.pos for pos in ['ADJ', 'PRON']):
+    if not any(pos in word.pos for pos in [ADJECTIVE_TAG, PRONOUN_TAG]):
         word.sub('iː$', 'i', description='/-iː/ suffix shortens to /-i/') 
 
     # Stressed /ij, j/ > /iː, i/
@@ -135,7 +141,7 @@ def toWestGermanic(word, **kwargs):
     word.sub('iːɔ', 'iu̯', uncertain=True)
     # /ij/ > /iː/
     word.multisub(
-        patterns=[rf'(?<!ˈ)ij(?=ˈ?[{vowels}])', 'ij'], 
+        patterns=[rf'(?<!ˈ)ij(?=ˈ?[{VOWELS}])', 'ij'], 
         repls=['j', 'iː'],
         syl_type='ALL',
         use_context=True,
@@ -146,9 +152,9 @@ def toWestGermanic(word, **kwargs):
     word.sub('ɑ(?=w)', 'ɑu̯', description='/ɑ/ > /ɑu̯/ before /w/')
     
     # Intertonic short non-high vowels lost
-    word.sub(rf'([{vowels}].*[^ˈ])([aɑæɐəɛeoɔœø])([^̯ː].*[{vowels}])',
+    word.sub(rf'([{VOWELS}].*[^ˈ])([aɑæɐəɛeoɔœø])([^̯ː].*[{VOWELS}])',
              r'\1\3',
-             exception=[rf'[{consonants}]h'],
+             exception=[rf'[{CONSONANTS}]h'],
              description='Intertonic short non-high vowels lost'
     )
 
@@ -160,7 +166,7 @@ def toWestGermanic(word, **kwargs):
     word.add_irregularity(etyma=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
     
     # Final /Cw/ > /Co/
-    word.sub(rf'([{consonants}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')
+    word.sub(rf'([{CONSONANTS}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')
 
     return word
 
@@ -169,13 +175,14 @@ def toLateWestGermanic(word, **kwargs):
 
     # /ʀ/ lost on pronouns/numerals with compensatory lengthening on stressed vowels
     # Except pronouns in High German
-    if (('PRON' in word.pos) and word.in_region(NorthSea, Netherlands)) or ('NUM' in word.pos):
-        if 'PRON' in word.pos:
+    if ((PRONOUN_TAG in word.pos) and word.in_region(NorthSea, Netherlands)) or (NUMERAL_TAG in word.pos):
+        if PRONOUN_TAG in word.pos:
             target_pos = 'pronouns'
         else:
+            assert NUMERAL_TAG in word.pos
             target_pos = 'numerals'
         word.multisub(
-            patterns=[rf'(?<=ˈ[{vowels}])ː?ɑ?ʀ$', r'ɑ?ʀ$'],
+            patterns=[rf'(?<=ˈ[{VOWELS}])ː?ɑ?ʀ$', r'ɑ?ʀ$'],
             repls=['ː', ''],
             description=f'/ʀ/ lost on {target_pos} with compensatory lengthening on stressed vowels'
         )
@@ -184,7 +191,7 @@ def toLateWestGermanic(word, **kwargs):
     word.sub('ʀ', 'r', description='/ʀ/ merged with /r/')
 
     # Feminine nouns: /-u/ suffix > /-ɑ/
-    if 'FEM' in word.pos and 'NOUN' in word.pos:
+    if FEMININE_TAG in word.morph and NOUN_TAG in word.pos:
         word.sub('(?<!ˈ)uː?$', 'ɑ', description='Feminine nouns: /-u(ː)/ suffix > /-ɑ/')
 
     return word

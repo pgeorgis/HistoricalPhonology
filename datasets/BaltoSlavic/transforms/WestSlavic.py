@@ -2,12 +2,18 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from transforms.CommonSlavic import (CommonSlavic,
+                                     RegressivePalatalizationAssimilation,
+                                     TransformYers)
+from transforms.regions import LechiticSorbian, NorthSlavic
+
+from histphon.constants import ADJECTIVE_TAG, NOUN_TAG, VERB_TAG
+from histphon.reconstruction import Lect
 from phonUtils.phonTransforms import finalDevoicing, shiftStress
 from phonUtils.syllables import countMorae
-from histphon.reconstruction import Lect
-from transforms.CommonSlavic import CommonSlavic, TransformYers, RegressivePalatalizationAssimilation
-from transforms.regions import NorthSlavic, LechiticSorbian
+
 
 def SlovakRhythmicRule(form):
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
@@ -131,7 +137,7 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
 
     # Loss of final /i/ on verbal infinitives
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'(tʲ|ʦ)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
     return word
@@ -161,7 +167,16 @@ def toCzechSlovak(word, **kwargs):
 
     return word
 
+
 def CzechVowelLength(form, n_syl, pos):
+    if len(pos) == 0:
+        print(f"Warning: No part of speech tag found for /{form}/. Skipping Czech vowel length rule.")
+        return form
+    else:
+        if len(pos) > 1:
+            print(f"Warning: >1 part of speech tag found for /{form}/ ({', '.join(pos)}). Using '{pos[0]}'")
+        pos = pos[0]
+
     # oversimplification because it seems to be morphosyntactically conditioned, but may work
     # at least nouns appear to require nominative singular with 1-2 syllables to be 2 morae
     # if one syllable: vowel must be long
@@ -187,14 +202,14 @@ def CzechVowelLength(form, n_syl, pos):
             root, theme = match.groups()
 
             long_themes = [
-                ('ADJ', 'iː') # <-ý> : ADJ; MASC, NOM, SG
+                (ADJECTIVE_TAG, 'iː') # <-ý> : ADJ; MASC, NOM, SG
             ]
             long_root_short_themes = [
-                ('NOUN', 'o'), # <-o> : NOUN; NEU, NOM, SG
-                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+                (NOUN_TAG, 'o'), # <-o> : NOUN; NEU, NOM, SG
+                (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
             ]
             short_root_themes = [
-                ('NOUN', 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+                (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
             ]
             short_themes = [
             ]

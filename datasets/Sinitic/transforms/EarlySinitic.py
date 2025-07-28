@@ -1,5 +1,6 @@
-from histphon.reconstruction import Lect, Reflex
-from histphon.constants import vowels, tonemes
+from histphon.constants import VOWELS
+from histphon.reconstruction import Lect
+
 
 def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
     word.set_stage('Middle Chinese', add_regions=regions)
@@ -44,7 +45,7 @@ def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
 
     # Short vowels break
     word.multisub(
-        patterns=[rf'(?<![ː{vowels}])[ɯu](?![ː{vowels}m])', rf'(?<![ː{vowels}])[ɯu](?=m)'],
+        patterns=[rf'(?<![ː{VOWELS}])[ɯu](?![ː{VOWELS}m])', rf'(?<![ː{VOWELS}])[ɯu](?=m)'],
         repls=['ɨu', 'iɪ'],
         description='Short /ɯ, u/ > /ɨu~iɪ/')
     word.sub(r'o(?!ː)', 'ɨo')
@@ -73,7 +74,7 @@ def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
 
     # Cluster reduction
     word.multisub(
-        patterns=[r'ds$', r'h[mn]l?', 'sɡ', rf'^([^{vowels}]+)l(?![ʼɨ])i?ɪ?', rf'^([^{vowels}]+)l(?![ʼi])ɨ?', rf'^([^{vowels}]+)ʔ'],
+        patterns=[r'ds$', r'h[mn]l?', 'sɡ', rf'^([^{VOWELS}]+)l(?![ʼɨ])i?ɪ?', rf'^([^{VOWELS}]+)l(?![ʼi])ɨ?', rf'^([^{VOWELS}]+)ʔ'],
         repls=['is', 'h', 'ʣ', r'\1i', r'\1ɨ', r'\1'],
         description='Cluster reduction'
     )
@@ -109,7 +110,7 @@ def Old2MiddleChinese(word, pos='', regions=[], **kwargs):
     word.sub('(?<=ˠ)e', 'ɛ', description='/e/ > /ɛ/ after velarized consonants')
 
     # Loss of /l/ in syllable coda
-    word.sub(rf'([{vowels}].*)l', r'\1', description='Loss of /l/ in syllable coda')
+    word.sub(rf'([{VOWELS}].*)l', r'\1', description='Loss of /l/ in syllable coda')
 
     # /ə/ raises to /ʌ/ before /i/ (= glide /j/) and /m/ (why /m/?)
     word.sub('ə(?=[ij])', 'ʌ', description='/ə/ raises to /ʌ/ before /i~j/')
@@ -142,7 +143,7 @@ def Early2LateMiddleChinese(word, pos='', **kwargs):
     word.sub(r'([bdɡʣ]|ɖ͡ʐ)', r'\1ʰ', description='Voiced stops and affricates become voiced aspirated')
 
     # Postvocalic /ɨ/ > /j/
-    word.sub(rf'(?<=[{vowels}])ɨ(?!$)', 'j', uncertain=True)
+    word.sub(rf'(?<=[{VOWELS}])ɨ(?!$)', 'j', uncertain=True)
 
     # Loss of velarization
     word.sub('ˠ', '', description='Loss of velarization', uncertain=True)

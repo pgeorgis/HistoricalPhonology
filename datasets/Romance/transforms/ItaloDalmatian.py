@@ -2,14 +2,17 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import unstressedVowelReduction, degeminate
-from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants
-from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
+from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
+                                                      ProtoRomance)
 from datasets.Romance.transforms.GalloRomance import OldFrench
-from datasets.Romance.transforms.regions import Corsica, Italy, SouthernItaly, Sardinia
+from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
+from datasets.Romance.transforms.regions import (Corsica, Italy, Sardinia,
+                                                 SouthernItaly)
+from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
+from histphon.reconstruction import Lect
+from phonUtils.phonTransforms import degeminate, unstressedVowelReduction
 
 
 def ItaloDalmatian(word, regions=[], **kwargs):
@@ -23,7 +26,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         )
 
     #Verbal endings in /-s/ shift to /-i/
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('[aeɛiɪ]s$', 'i', description='Verbal endings in /-Vs/ shift to /-i/')
 
     #/ŋ[kɡ]/ lengthens preceding vowel
@@ -78,7 +81,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
 
     #Loss of posttonic /i, ɪ, e, ɛ/ in medial syllables
     # except in verbs, e.g. IT <scrivere>
-    if word.pos != 'VERB':
+    if VERB_TAG not in word.pos:
         word.sub(r'(ˈ.*[aeɛiɪoɔuʊ][^ptkbdɡfvszr]*[ptkbdɡfvszr])[iɪeɛ](?=[ptkbdɡfvszr][aeɛiɪoɔuʊ])', r'\1', description='Loss of post-tonic /i, ɪ, e, ɛ/ between obstruents and /r/ in medial syllables')
 
     #Lenition in certain consonant clusters
@@ -186,7 +189,7 @@ def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
     word.sub('zj', 'ʒ')
     
     # Simplification of infinitive suffix
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('re$', '', description='Simplification of infinitive suffix')
 
     # Divergence of Sassarese + Gallurese
@@ -232,11 +235,11 @@ def SouthernCorsican(word, regions=[], **kwargs):
     word.sub('rs', 'ss')
     
     # Post-vocalic /r/ > /l/
-    word.sub(rf'(?<=[{vowels}])r(?!r)(?=[{consonants}])', 'l', description='Post-vocalic /r/ > /l/')
+    word.sub(rf'(?<=[{VOWELS}])r(?!r)(?=[{CONSONANTS}])', 'l', description='Post-vocalic /r/ > /l/')
 
     # Hiatus resolution of identical vowels
     word.set_rule(
-        patterns=[rf'ˈ([{vowels}])\1(?!̯)'], 
+        patterns=[rf'ˈ([{VOWELS}])\1(?!̯)'], 
         repls=[r'ˈ\1'],
         id='Hiatus resolution',
         description='Hiatus resolution'
@@ -266,7 +269,7 @@ def toSassarese(word, regions=[], **kwargs):
     )
     
     # Partial betacism: /v/ merged with /b/ as [β] in intervocalic position
-    word.sub(rf'(?<=[{vowels}])[vb](?=ˈ?[{vowels}])', 'β', description='Partial betacism: /v/ merged with /b/ as [β] in intervocalic position')
+    word.sub(rf'(?<=[{VOWELS}])[vb](?=ˈ?[{VOWELS}])', 'β', description='Partial betacism: /v/ merged with /b/ as [β] in intervocalic position')
     # [β] then lost before unstressed vowels (not after /ɔ~o/ seemingly)
     word.sub('(?<![ɔo])β(?!ˈ)', '', description='[β] elided before unstressed vowels')
     
@@ -408,7 +411,7 @@ def SouthernItalian(word, regions=[], **kwargs):
     word.sub('(?<=[aeɛiɪoɔuʊ])d(?=ˈ?[aeɛiɪoɔuʊ])', 'ɾ', description='Rhotacism: single intervocalic /d/ > /ɾ/')
 
     # /ulC/ > /uC/
-    word.sub(rf'([ʊu])l(?=[{consonants}])', r'\1', description='/ulC/ > /uC/')
+    word.sub(rf'([ʊu])l(?=[{CONSONANTS}])', r'\1', description='/ulC/ > /uC/')
     
     # /nd / > /nn/
     word.sub('nd', 'nn')
@@ -418,7 +421,7 @@ def SouthernItalian(word, regions=[], **kwargs):
     
     # Certain single consonants following stressed vowel in first syllable in proparoxytones becomes geminate
     # possibly just nasals?
-    word.sub_nsyl(rf'^([{consonants}]*)(ˈ[{vowels}])([nm])(?=[{vowels}])',
+    word.sub_nsyl(rf'^([{CONSONANTS}]*)(ˈ[{VOWELS}])([nm])(?=[{VOWELS}])',
                   r'\1\2\3\3',
                   n_syl=3, op='>=',
                   description='Single consonant following stressed vowel in first syllable in proparoxytones becomes geminate'
@@ -461,7 +464,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     
     # Word initial and intervocalic /b/ > /v/
     word.multisub(
-        patterns=['^b(?![rwj])', rf'([{vowels}][̯ː̃]*)b(?=ˈ?[{vowels}])'],
+        patterns=['^b(?![rwj])', rf'([{VOWELS}][̯ː̃]*)b(?=ˈ?[{VOWELS}])'],
         repls=['v', r'\1v'],
         description='Word initial and intervocalic /b/ > /v/'
     )
@@ -495,7 +498,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     word.sub(r'([ptkf])(r?)(ˈ?)([aeɛəioɔu])([ptk])r(ˈ?)([aeɛəioɔu])', r'\1r\3\4\5\6\7', description='Metathesis of /r/: /C(r)VCrV/ > /CrVCV/')
 
     #Final /ˈVɾə/ > /ˈV/
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'(ˈ[aeɛəioɔu])ɾə', r'\1', description='Final /ˈVɾə/ > /ˈV/ in verbs')
 
     return word
@@ -537,7 +540,7 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
     word.sub(r's(?=[ptk])', 'ʃ', description='/st, sp, sk/ > /ʃt, ʃt, ʃk/')
 
     # Prevocalic /r/ > /ɽ/
-    word.sub(fr'r(?=r?ˈ?[{vowels}])', 'ɽ', description='Prevocalic /r/ > /ɽ/')
+    word.sub(fr'r(?=r?ˈ?[{VOWELS}])', 'ɽ', description='Prevocalic /r/ > /ɽ/')
     # /ɽɽ/ > /ʐʐ/
     # Word-initial /ɽ/ > /ʐ/
     word.multisub(
@@ -553,7 +556,7 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
     word.sub('ʎʎ', 'ɟɟ')
     
     # Rhotacism: /lC/ > /rC/
-    word.sub(fr'l(?=[{consonants}])', 'r', description='Rhotacism: /lC/ > /rC/')
+    word.sub(fr'l(?=[{CONSONANTS}])', 'r', description='Rhotacism: /lC/ > /rC/')
 
     #/(t)tr, (d)dr, str, sdr/ > /(ʈ)ʈɹ, (ɖ)ɖɽ, ʂʂɽ, ʐʐɽ/
     word.multisub(
@@ -588,7 +591,7 @@ def toDalmatian(word, regions=[], **kwargs):
     word.sub('au̯', 'aw')
 
     # /ʎ/ merged with /l/ except intervocalically
-    word.sub("ʎ", "l", exception=[rf"[{vowels}]lˈ?[{vowels}]"], description="/ʎ/ merged with /l/ except intervocalically")
+    word.sub("ʎ", "l", exception=[rf"[{VOWELS}]lˈ?[{VOWELS}]"], description="/ʎ/ merged with /l/ except intervocalically")
     
     # Stressed /ɛ/ diphthongizes to /je/ except after liquids
     word.sub("(?<![rl])ˈɛ", "jˈe", description="Stressed /ɛ/ diphthongizes to /je/")
@@ -616,7 +619,7 @@ def toDalmatian(word, regions=[], **kwargs):
     word.sub("ˈ[eɛ]", "ˈa", description="Stressed /e, ɛ/ > /a/")
     
     # /j/ epenthesis before stressed initial vowels
-    word.sub(rf'^(?=ˈ[{vowels}])', 'j', description='/j/ epenthesis before stressed initial vowels')
+    word.sub(rf'^(?=ˈ[{VOWELS}])', 'j', description='/j/ epenthesis before stressed initial vowels')
 
     # Stressed /o/ diphthongizes to /aw/
     word.sub("ˈo(?!j)", "ˈaw", description="Stressed /o/ diphthongizes to /aw/")
@@ -631,12 +634,12 @@ def toDalmatian(word, regions=[], **kwargs):
     word.sub("ʃ", "s", description="/ʃ/ merges with /s/")
     
     # Degemination of consonants
-    word.transform(degeminate, phones=list(consonants), description='Degemination of consonants')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Degemination of consonants')
 
     # Loss of final /o/ except where it causes illegal final clusters
     word.sub("(?<!ˈ)o$", "",
-             exception=[rf"[{consonants}][{consonants}][{consonants}]$",
-                        rf"[^{vowels}mnŋlrjw][{consonants}]$"
+             exception=[rf"[{CONSONANTS}][{CONSONANTS}][{CONSONANTS}]$",
+                        rf"[^{VOWELS}mnŋlrjw][{CONSONANTS}]$"
                         ],
              description="Loss of final /o/")
 

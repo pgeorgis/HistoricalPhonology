@@ -2,11 +2,17 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.phonTransforms import finalDevoicing, shiftStress
+from transforms.CommonSlavic import (CommonSlavic,
+                                     RegressivePalatalizationAssimilation,
+                                     TransformYers)
+from transforms.regions import NortheastSlavic, NorthSlavic
+
+from histphon.constants import VERB_TAG
 from histphon.reconstruction import Lect
-from transforms.CommonSlavic import CommonSlavic, TransformYers, RegressivePalatalizationAssimilation
-from transforms.regions import NorthSlavic, NortheastSlavic
+from phonUtils.phonTransforms import finalDevoicing, shiftStress
+
 
 def toEastSlavic(word, regions=[], **kwargs):
     word.set_stage('East Slavic')
@@ -209,7 +215,7 @@ def toNESlavic(word): # RU + BE
     word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
 
     # Loss of final /i/ on verbal infinitives
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'([tʧ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
     return word

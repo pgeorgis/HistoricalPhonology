@@ -2,12 +2,16 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import degeminate
-from histphon.constants import consonants
+from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
+                                                      ProtoRomance)
+from datasets.Romance.transforms.regions import (Alps, Gaul, Iberia, Italy,
+                                                 Liguria, Portugal)
+from histphon.constants import CONSONANTS
 from histphon.reconstruction import Lect
-from datasets.Romance.transforms.EarlyRomance import ProtoRomance, ContinentalRomance
-from datasets.Romance.transforms.regions import Alps, Gaul, Iberia, Italy, Liguria, Portugal
+from phonUtils.phonTransforms import degeminate
+
 
 def ItaloWesternRomance(word, regions=[], **kwargs):
 
@@ -68,7 +72,7 @@ def ItaloWesternRomance(word, regions=[], **kwargs):
     word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ > /j/')
 
     #Loss of intertonic /e/
-    word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', exception=[rf'ʲ[{consonants}]'], description='Loss of intertonic /e/')
+    word.sub(r'(.+)+([^ˈ])e(?!$)', r'\1\2', exception=[rf'ʲ[{CONSONANTS}]'], description='Loss of intertonic /e/')
 
     #/s, sʲ/ > /z, zʲ/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[ʲaeɛiɪoɔuʊwj])', 'z', description='/s, sʲ/ > /z, zʲ/ intervocalically')

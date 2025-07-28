@@ -1,5 +1,6 @@
 import functools
 
+
 class BorrowingEvent(Exception):
     def __init__(self, source_form):
         self.source_form = source_form

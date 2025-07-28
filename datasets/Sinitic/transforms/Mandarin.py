@@ -1,17 +1,20 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.EarlySinitic import LateMiddleChinese
-from histphon.reconstruction import Lect, Dialect
-from histphon.constants import vowels, tonemes
 from transforms.regions import Beijing, Sichuan
+
+from histphon.constants import TONEMES, VOWELS
+from histphon.reconstruction import Dialect, Lect
+
 
 def MC2Mandarin(word, regions=[], **kwargs):
     word.set_stage('Old Mandarin')
     word.sub('ɱ', 'v', description='/ɱ/ > /v/')
     word.sub('ɳ', 'n')
-    word.sub(rf'([^{vowels}][ː̃]*|^)ɻ', 'ʒ', description='/ɻ/ > /ʒ/')
+    word.sub(rf'([^{VOWELS}][ː̃]*|^)ɻ', 'ʒ', description='/ɻ/ > /ʒ/')
     
     # Retroflex stops and palatal affricates merge with retroflex affricates
     word.multisub(
@@ -29,13 +32,13 @@ def MC2Mandarin(word, regions=[], **kwargs):
     # Voiced stops and affricates become voiceless
     # Aspirated in syllables with tone 1 (level), else unaspirated
     word.multisub(
-        patterns=[rf'b[ʰʱ](?=[^{tonemes}]+˦)',
+        patterns=[rf'b[ʰʱ](?=[^{TONEMES}]+˦)',
                   rf'b[ʰʱ]',
-                  rf'd[ʰʱ](?=[^{tonemes}]+˦)',
+                  rf'd[ʰʱ](?=[^{TONEMES}]+˦)',
                   rf'd[ʰʱ]',
-                  rf'ɡ[ʰʱ](?=[^{tonemes}]+˦)',
+                  rf'ɡ[ʰʱ](?=[^{TONEMES}]+˦)',
                   rf'ɡ[ʰʱ]',
-                  rf'ɖ͡ʐ[ʰʱ](?=[^{tonemes}]+˦)',
+                  rf'ɖ͡ʐ[ʰʱ](?=[^{TONEMES}]+˦)',
                   rf'ɖ͡ʐ[ʰʱ]',
                   ],
         repls=['b̥ʰ', 'b̥', 'd̥ʰ', 'd̥', 'ɡ̊ʰ', 'ɡ̊', 'ɖ͡ʐ̥ʰ', 'ɖ͡ʐ̥'],
@@ -62,11 +65,11 @@ def MC2Mandarin(word, regions=[], **kwargs):
         word.sub_syl('(?<=̚)$', tone2, syl_type='ALL', description='Southwestern Mandarin: checked syllables acquire tone 2')
     word.multisub(
         patterns=[
-            rf'(^[ptkfsɕʂxh]ʰ?[wj]?[^{tonemes}]+)˦$', # MC voiceless onset with level tone becomes Mandarin tone 1
-            rf'(^[bdɡvzɖ͡ʐlɻmɱnŋw]+[̥̊]?ʰ?[wj]?[^{tonemes}]+)˦$', # MC voiced onset with level tone becomes Mandarin tone 2
-            rf'(^[ptkfsɕʂxh]ʰ?[wj]?[^{tonemes}]+)˧˥$', # MC voiceless obstruent onset with rising tone becomes Mandarin tone 3
-            rf'(^[bdɡvzɖ͡ʐ]+[̥̊]?ʰ?[wj]?[^{tonemes}]+)˧˥$', # MC voiced obstruent onset with rising tone becomes Mandarin tone 4
-            rf'(^[lɻmɱnŋw]+[wj]?[^{tonemes}]+)˧˥$', # MC voiced sonorant onset with rising tone becomes Mandarin tone 3
+            rf'(^[ptkfsɕʂxh]ʰ?[wj]?[^{TONEMES}]+)˦$', # MC voiceless onset with level tone becomes Mandarin tone 1
+            rf'(^[bdɡvzɖ͡ʐlɻmɱnŋw]+[̥̊]?ʰ?[wj]?[^{TONEMES}]+)˦$', # MC voiced onset with level tone becomes Mandarin tone 2
+            rf'(^[ptkfsɕʂxh]ʰ?[wj]?[^{TONEMES}]+)˧˥$', # MC voiceless obstruent onset with rising tone becomes Mandarin tone 3
+            rf'(^[bdɡvzɖ͡ʐ]+[̥̊]?ʰ?[wj]?[^{TONEMES}]+)˧˥$', # MC voiced obstruent onset with rising tone becomes Mandarin tone 4
+            rf'(^[lɻmɱnŋw]+[wj]?[^{TONEMES}]+)˧˥$', # MC voiced sonorant onset with rising tone becomes Mandarin tone 3
             rf'˥˩$', # MC falling tone becomes Mandarin tone 4
             rf'(^[bdɡvzɖ͡ʐ]+[̥̊]?ʰ?[wj]?.+̚)$', # MC voiced obstruent onset in checked syllable becomes Mandarin tone 2
             rf'(^[lɻmɱnŋw]+[wj]?.+̚)$', # MC voiced sonorant in checked syllable becomes Mandarin tone 4
@@ -87,12 +90,12 @@ def MC2Mandarin(word, regions=[], **kwargs):
     )
     
     # /m/ merges with /n/ in coda
-    word.sub_syl(rf'([{vowels}].*)m', r'\1n', syl_type='ALL', description='/m/ merges with /n/ in coda')
+    word.sub_syl(rf'([{VOWELS}].*)m', r'\1n', syl_type='ALL', description='/m/ merges with /n/ in coda')
     
     # /k/ > /j/ in coda after certain vowels
     word.sub('(?<![uoi])k̚', 'j', description='/k/ > /j/ in coda')
     # Other non-nasal codas are lost
-    word.sub(rf'([{vowels}].*)[^mnŋjw{vowels}{tonemes}̚]̚?([{tonemes}]*)$', r'\1\2', description='Non-sonorant codas are lost') 
+    word.sub(rf'([{VOWELS}].*)[^mnŋjw{VOWELS}{TONEMES}̚]̚?([{TONEMES}]*)$', r'\1\2', description='Non-sonorant codas are lost') 
     
     # /k, kʰ/ palatalize to /ʨ, ʨʰ/ before /i, j/
     word.sub('k(?=ʰ?[ij])', 'ʨ', description='/k, kʰ/ palatalize to /ʨ, ʨʰ/ before /i, j/')

@@ -5,6 +5,7 @@ from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
 from typing import Iterable
 
+from histphon.constants import TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
 from phonUtils.syllables import syllabify
 
@@ -120,11 +121,17 @@ class Lect:
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
         return func
 
-    def reflex(self, form, start_from=None, pos='', **kwargs):
+    def reflex(self, form, start_from=None, pos='', morph='', **kwargs):
         if isinstance(form, str):
             reflex_kwargs = self.kwargs.copy()
             reflex_kwargs.update(kwargs)
-            form = Reflex(form, pos=pos, regions=self.regions, **reflex_kwargs)
+            form = Reflex(
+                form,
+                pos=pos,
+                morph=morph,
+                regions=self.regions,
+                **reflex_kwargs
+            )
         return self.recipe(form, start_from=start_from, **kwargs)
 
 
@@ -151,7 +158,8 @@ class Reflex:
     def __init__(self,
                  form: str,
                  etymon: str = None,
-                 pos: str = '',
+                 pos: str | list = [],
+                 morph: str | list = [],
                  concept: str = None,
                  regions: list = None,
                  **kwargs
@@ -161,7 +169,8 @@ class Reflex:
         self.starting_form = form
         self.etymon = self.starting_form if etymon is None else etymon
         self.concept = concept
-        self.pos = pos
+        self.pos = pos.split(TAG_SEP_CH) if isinstance(pos, str) else pos
+        self.morph = morph.split(TAG_SEP_CH) if isinstance(morph, str) else morph
         self.subs = {}
         self.n_transforms = 0
         self.n_changes = 0
@@ -631,7 +640,12 @@ class Reflex:
                 self_kwargs["loan_target"] = self.stage
 
                 # Derive the etymon instead via the loanword source lect
-                loanword = source.reflex(self.etymon, pos=self.pos, **self_kwargs)
+                loanword = source.reflex(
+                    self.etymon,
+                    pos=self.pos,
+                    morph=self.morph,
+                    **self_kwargs
+                )
 
                 # Inherit stage, regions, and rules/parameters from target lect
                 loanword.set_stage(self.stage)

@@ -2,19 +2,25 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import finalDevoicing, degeminate, shiftStress
-from histphon.reconstruction import Lect, Dialect
-from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
-from datasets.Romance.transforms.regions import Paris, Quebec, Caribbean, Wallonia, Occitania, Lengadoc, Provence, Auvergne, Gascony, Catalonia, Valencia, Alps
+from datasets.Romance.transforms.regions import (Alps, Auvergne, Caribbean,
+                                                 Catalonia, Gascony, Lengadoc,
+                                                 Occitania, Paris, Provence,
+                                                 Quebec, Valencia, Wallonia)
+from histphon.constants import (CONSONANTS, OBSTRUENTS, PRONOUN_TAG, SONORANTS,
+                                VERB_TAG, VOWELS)
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.phonTransforms import degeminate, finalDevoicing, shiftStress
+
 
 def GalloRomance(word, regions=[], **kwargs):
     word.set_stage('Gallo-Romance')
 
     #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
     word.sub_syl(rf'ˈ([aeɛioɔu])', r'ˈ\1ː',
-                 exception=[rf'ː([{obstruents}])(?!\1)[{consonants}]'],
+                 exception=[rf'ː([{OBSTRUENTS}])(?!\1)[{CONSONANTS}]'],
                  use_context=True,
                  syl_type='OPEN',
                  illegal_onset=[r'[mn][rl]'],
@@ -101,7 +107,7 @@ def GalloRomance(word, regions=[], **kwargs):
         form = re.sub(r'([mɲŋl]n+)$', r'\1e', form)
 
         #Excepted: two of the same consonant
-        form = re.sub(rf'((?<![{consonants}])[ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
+        form = re.sub(rf'((?<![{CONSONANTS}])[ptkbdɡfθsʃβvðzʒrlʎjwmnɲŋ])\1e$', r'\1\1', form)
 
         #Excepted: /ts, ps, bs/
         form = re.sub(r'([tpb])se$', r'\1s', form)
@@ -150,7 +156,7 @@ def GalloRomance(word, regions=[], **kwargs):
 
     # /ɔ/ raises to /o/ when /i/ follows in next syllable (not <dormir> -- presumably max 1 consonant)
     if 'Occitania' not in regions:
-        word.sub(fr'ɔ(?=[{consonants}]ˈ?i)', 'o', description='/ɔ/ raises to /o/ when /i/ follows in next syllable')
+        word.sub(fr'ɔ(?=[{CONSONANTS}]ˈ?i)', 'o', description='/ɔ/ raises to /o/ when /i/ follows in next syllable')
 
     return word
 
@@ -458,7 +464,7 @@ def Old2ModernOccitan(word, **kwargs):
     word.sub_syl('(?<!^)ɲ(?!$)', 'n', syl_type='CLOSED', use_context=True, description='Depalatalization of /ɲ/ in word-medial syllable coda')
 
     # Stressed /e/ lowers to /ɛ/ before single, non-dorsal sonorants in closed syllables
-    word.sub_syl(rf'ˈe(?=[{sonorants}])', 'ˈɛ',
+    word.sub_syl(rf'ˈe(?=[{SONORANTS}])', 'ˈɛ',
                  syl_type='CLOSED',
                  exception=[r'ˈɛ[jʎɲŋ]', r'ˈɛll'],
                  description='Stressed /e/ lowers to /ɛ/ before single sonorants')
@@ -523,7 +529,7 @@ def OilArpitan(word, **kwargs):
     word.set_stage('Oïl-Arpitan')
 
     #Certain personal pronouns lose stress/become unstressed
-    if word.pos == 'PRON':
+    if PRONOUN_TAG in word.pos:
         word.multisub(
             patterns=[
                 r'^(.)ˈos$', # <nous>, <vous>
@@ -814,11 +820,11 @@ def Oil2FrancoProvencal(word, **kwargs):
     word.sub('[ɣxç]', '', description='Loss of velar fricatives /ɣ, x, ç/')
 
     # Postvocalic final /r/ deleted
-    word.sub_nsyl(rf'([{vowels}]ː?)r$', r'\1', n_syl=1, op='>', description='Postvocalic final /r/ deleted')
+    word.sub_nsyl(rf'([{VOWELS}]ː?)r$', r'\1', n_syl=1, op='>', description='Postvocalic final /r/ deleted')
 
     # Loss of dental fricatives  /θ, ð/ in intervocalic and final position with compensatory lengthening
     word.multisub(
-        patterns=[rf'([{vowels}])ː?[θð]', rf'([jw])[θð]'],
+        patterns=[rf'([{VOWELS}])ː?[θð]', rf'([jw])[θð]'],
         repls=[r'\1ː', r'\1'],
         description='Loss of postvocalic dental fricatives /θ, ð/ with compensatory lengthening'
     )
@@ -831,7 +837,7 @@ def Oil2FrancoProvencal(word, **kwargs):
     )
 
     # Hiatus resolution
-    word.sub(rf'[{vowels}]ː?(ˈ[{vowels}])', r'\1', description='Hiatus resolution')
+    word.sub(rf'[{VOWELS}]ː?(ˈ[{VOWELS}])', r'\1', description='Hiatus resolution')
 
     #/ʦ, ʣ, ʧ, ʤ/ > /s̪, z̪, ʃ, ʒ/
     word.multisub(
@@ -856,7 +862,7 @@ def Oil2FrancoProvencal(word, **kwargs):
     word.sub('ɔː', 'uː')
 
     # /aj/ > /ɛ/
-    word.sub(rf'a(̃)?(ː)?j(?!ʎ)(?=[{consonants}]|$)', r'ɛ\1\2', description='/aj/ > /ɛ/')
+    word.sub(rf'a(̃)?(ː)?j(?!ʎ)(?=[{CONSONANTS}]|$)', r'ɛ\1\2', description='/aj/ > /ɛ/')
 
     #Denasalization of nasal vowels in open syllables
     word.sub_syl('̃', '', syl_type='OPEN', description='Denasalization of nasal vowels in open syllables')
@@ -882,8 +888,8 @@ def Oil2FrancoProvencal(word, **kwargs):
     word.sub('ˈ[oɔ]̃j', 'wˈɛ̃', description='/õj, ɔ̃j/ > /wɛ̃/')
 
     # /ej, ij/ > /eː, iː/
-    word.sub(rf'ej(?=$|[{consonants}])', 'eː', description='/ej/ > /eː/')
-    word.sub(rf'ij(?=$|[{consonants}])', 'iː', description='/ij/ > /iː/')
+    word.sub(rf'ej(?=$|[{CONSONANTS}])', 'eː', description='/ej/ > /eː/')
+    word.sub(rf'ij(?=$|[{CONSONANTS}])', 'iː', description='/ij/ > /iː/')
 
     # /ẽ, ɛ̃/ merged as /ɛ̃/
     word.sub('ẽː?', 'ɛ̃', description='/ẽ(ː), ɛ̃/ merged as /ɛ̃/')
@@ -906,7 +912,7 @@ def Oil2FrancoProvencal(word, **kwargs):
     word.sub(r'([eiuy])ː', r'\1', description='Long vowels /eː, iː, uː, yː/ shortened')
 
     # Stressed /a(ː)l, ɔ(ː)l/ > /oː/ before another consonant
-    word.sub(fr'ˈ[aɑɔ]ː?l(?=[{consonants}])', 'ˈoː', description='Stressed /a(ː)l, ɔ(ː)l/ > /oː/ before another consonant')
+    word.sub(fr'ˈ[aɑɔ]ː?l(?=[{CONSONANTS}])', 'ˈoː', description='Stressed /a(ː)l, ɔ(ː)l/ > /oː/ before another consonant')
 
     # /ow/ > /ɔ/ (in some dialects /ø/)
     word.sub('ow', 'ɔ')
@@ -918,7 +924,7 @@ def Oil2FrancoProvencal(word, **kwargs):
     word.sub('([ʃʒʎɲj])[aeə]', r'\1i', description='Unstressed /a, e, ə/ raises to /i/ when preceded by palatal')
 
     # Intervocalic /r/ > /ʒ/ > /ð/
-    word.sub(rf'([{vowels}]ː?)[rʁ]+(?=ˈ?[{vowels}])', r'\1ʒ', description='Intervocalic /r/ assibilates to /ʒ/')
+    word.sub(rf'([{VOWELS}]ː?)[rʁ]+(?=ˈ?[{VOWELS}])', r'\1ʒ', description='Intervocalic /r/ assibilates to /ʒ/')
     # /ʒ/ > /ð/
     word.sub('ʒ', 'ð')
 
@@ -981,7 +987,7 @@ def Oil2Walloon(word, **kwargs):
     word.sub('̃[nmɲŋ]', '̃', description='Loss of nasal consonants after nasalized vowels: /ṼN/ > /Ṽ/')
 
     # /VrC/ > /VːC/
-    word.sub_syl(rf'([{vowels}]̃?)r', r'\1ː', syl_type='CLOSED', exception=['əː'], description='/VrC/ > /VːC/')
+    word.sub_syl(rf'([{VOWELS}]̃?)r', r'\1ː', syl_type='CLOSED', exception=['əː'], description='/VrC/ > /VːC/')
 
     # /l/ > /w/ in syllable coda after low vowels
     word.sub_syl(rf'([aoɔ][ː̯̃]*)l', r'\1w', syl_type='CLOSED', description='/l/ > /w/ in syllable coda')
@@ -1132,7 +1138,7 @@ def Old2LateOldFrench(word, **kwargs):
     word.set_stage('Late Old French')
 
     # Verbal infinitives in /-vrə/ lose the /v/ > /-rə/
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('vrə$', 'rə', description='Verbal infinitives in /-vrə/ > /-rə/')
 
     #/o/ > /u/ (not when in a diphthong)
@@ -1224,7 +1230,7 @@ def Old2LateOldFrench(word, **kwargs):
     #word.sub(r'([aeɛəioɔuy]{1})([aeɛioɔuy])(?![jw])', r'\2ː', description='Simplification of hiatus and double vowels: V1V2 > V2ː') #V1V2 > V2ː
 
     # Cluster simplification
-    word.sub(fr'jr(?=[{consonants}])', 'r', 'Cluster simplification')
+    word.sub(fr'jr(?=[{CONSONANTS}])', 'r', 'Cluster simplification')
 
     #/aj/ > /a/ ~ /ɛ/
     word.sub(r'aj(?=ɲ)', r'a', description='/aj/ > /a/') #montagne
@@ -1484,7 +1490,7 @@ def Rhaeto2Romansch(word, **kwargs):
     word.set_stage('Romansch')
 
     # Postvocalic /ð/ > /j/
-    word.sub(fr'([{vowels}ː?])ð(?=[^ˈ{vowels}])', r'\1j', description='Postvocalic /ð/ > /j/')
+    word.sub(fr'([{VOWELS}ː?])ð(?=[^ˈ{VOWELS}])', r'\1j', description='Postvocalic /ð/ > /j/')
 
     #Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
     word.multisub(
@@ -1520,7 +1526,7 @@ def Rhaeto2Romansch(word, **kwargs):
 
     # /eː/ > /ej/ before /r, l, n/ (if not followed by another consonant)
     word.set_rule(
-        patterns=[f'eː(?=[rln]([{vowels}]|$))'], 
+        patterns=[f'eː(?=[rln]([{VOWELS}]|$))'], 
         repls=['ej'],
         description='/eː/ > /ej/ before /r, l, n/')
     # /ej/ > /aj/
@@ -1535,13 +1541,13 @@ def Rhaeto2Romansch(word, **kwargs):
     # Stressed vowels in open syllables are long, unless followed by a voiceless consonant
     # Stressed vowels in closed syllables are short, unless followed by /r/
     word.set_rule(
-        patterns=[rf'(ˈ[{vowels}])ː(?!r)'],
+        patterns=[rf'(ˈ[{VOWELS}])ː(?!r)'],
         repls=[r'\1'],
         syl_type='CLOSED',
         description='Stressed vowels in closed syllables are shortened'
     )
     word.set_rule(
-        patterns=[rf'(ˈ[{vowels}])(?![ː̯ptkʧʨfθsʃxhwj])'],
+        patterns=[rf'(ˈ[{VOWELS}])(?![ː̯ptkʧʨfθsʃxhwj])'],
         repls=[r'\1ː'],
         syl_type='OPEN',
         use_context=True,
@@ -1554,7 +1560,7 @@ def Rhaeto2Romansch(word, **kwargs):
     #/l/ > /ɫ/ > /w/ in syllable coda after /a/
     word.sub_syl(r'(a+.*)l(?!$)', r'\1w', syl_type='CLOSED', use_context=True, description='/l/ > /ɫ/ > /w/ in syllable coda after /a/')
     # After /ɛ/, /l/ deletes in polysyllabic words
-    word.sub(rf'([{vowels}].*)ɛl', r'\1ɛ', description='/l/ deletes in syllable coda after /ɛ/')
+    word.sub(rf'([{VOWELS}].*)ɛl', r'\1ɛ', description='/l/ deletes in syllable coda after /ɛ/')
 
     #/ʎ/ > /l/ after /p, k, ɡ, f/
     word.sub('(?<=[pkɡf])ʎ', 'l', description='/ʎ/ > /l/ after /p, k, ɡ, f/')
@@ -1610,7 +1616,7 @@ def Rhaeto2Romansch(word, **kwargs):
     word.sub('əw', 'u')
     
     # Verbs ending in unstressed vowel/schwa lose this ending
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.multisub(
             patterns=['(?<![tdpbv])rə$', 'rə$'],
             repls=['r', 'ər'],
@@ -1657,12 +1663,12 @@ def Rhaeto2Ladin(word, **kwargs):
     word.sub('ʤ', 'ʒ')
 
     # Postvocalic /d/ > /∅/ in syllable coda
-    word.sub(rf'(?<=[{vowels}])d(?!ˈ)', '', description='Postvocalic /d/ > /∅/ in syllable coda')
+    word.sub(rf'(?<=[{VOWELS}])d(?!ˈ)', '', description='Postvocalic /d/ > /∅/ in syllable coda')
 
     word.set_rule(patterns=['ŋ(?=[tdsz])'], repls=['n'], description='Nasal place assimilation')
 
     # /l/ > /w/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}].*)l(?=[{consonants}])', r'\1w',
+    word.sub_syl(rf'([{VOWELS}].*)l(?=[{CONSONANTS}])', r'\1w',
                  syl_type='CLOSED',
                  use_context=True,
                  description='/l/ > /w/ in syllable coda')
@@ -1767,7 +1773,7 @@ def Rhaeto2Friulian(word, **kwargs):
     word.sub(r'([ieɛ])j([ieɛ])', r'\1\2', description='/j/ lost between front vowels')
 
     #Loss of final /r/ in verb infinitives
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'([aeɛəioɔu]ː?)r$', r'\1', description='Loss of final /r/ in verb infinitives')
 
     return word

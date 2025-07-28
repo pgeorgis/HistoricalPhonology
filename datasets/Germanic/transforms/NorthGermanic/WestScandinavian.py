@@ -2,37 +2,39 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import liquids, nasals
+from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
+    ProtoNorse, toLateOldNorse, toOldNorse)
+from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
+                                                  EastScandinavia,
+                                                  InsularScandinavia,
+                                                  WestScandinavia)
+from histphon.constants import (ADJECTIVE_TAG, MASCULINE_TAG, NOUN_TAG,
+                                PLURAL_TAG, CONSONANTS, SONORANTS, VOWELS)
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants, sonorants
-from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, toLateOldNorse
-from datasets.Germanic.transforms.regions import ContinentalScandinavia, InsularScandinavia, WestScandinavia, EastScandinavia
+from phonUtils.initPhoneData import liquids, nasals
 
 
 def toFaroese(word, **kwargs):
     word.set_stage('Faroese')
 
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
-    if re.match('NOUN(?!_(FEM|NEU|PL))', word.pos):
+    if NOUN_TAG in word.pos and MASCULINE_TAG in word.morph and PLURAL_TAG not in word.morph:
         word.if_inhistory(
             hist_patterns=['z$'],
-            patterns=[rf'([{consonants}])$'],
+            patterns=[rf'([{CONSONANTS}])$'],
             repls=[r'\1ur'],
             exception=['urur$'],
             description='Paradigm leveling: <-ur> suffix generalized to all masculine nouns')
-    elif re.search('MASC', word.pos):
-        word.sub(rf'([{consonants}])$', r'\1ur',
-                 exception=['urur$'],
-                 description='Paradigm leveling: <-ur> suffix generalized to all masculine nouns')
-    elif word.pos == 'ADJ':
+    elif ADJECTIVE_TAG in word.pos:
         word.sub('(?<!ur̥)$', 'ur', description='Paradigm leveling: <-ur> suffix added to all adjectives')
 
     # Stressed /ɑː/ > /ɔ̯aː/ (originally long /ɑː/ in Old Norse)
     word.sub('ˈɑː', 'ˈɔ̯aː', description='Stressed /ɑː/ > /ɔ̯aː/')
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
@@ -40,7 +42,7 @@ def toFaroese(word, **kwargs):
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{VOWELS}])([{VOWELS}]̯)?([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Palatal spirantization: /c, ɟ, sc/ > /ʧ, ʤ, ʃ/
     word.multisub(
@@ -65,7 +67,7 @@ def toFaroese(word, **kwargs):
     # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
     # /ð/ > /w/ elsewhere
     word.multisub(
-        patterns=[rf'(ˈ[{vowels}])ː?([{sonorants}]̯?)?ð', rf'((?<!ˈ)[{vowels}]ː?)([{sonorants}]̯?)?ð', 'ð'],
+        patterns=[rf'(ˈ[{VOWELS}])ː?([{SONORANTS}]̯?)?ð', rf'((?<!ˈ)[{VOWELS}]ː?)([{SONORANTS}]̯?)?ð', 'ð'],
         repls=[r'\1ː\2', r'\1\2', 'w'],
         syl_type='ALL',
         description='/ð/ > /w/ or deleted'
@@ -74,7 +76,7 @@ def toFaroese(word, **kwargs):
     word.sub('θ', 't', description='/θ/ merged with /t/')
 
     # Unstressed vowels shortened
-    word.sub(rf'(?<![ˈ̯])([{vowels}])ː', r'\1', description='Unstressed vowels shortened')
+    word.sub(rf'(?<![ˈ̯])([{VOWELS}])ː', r'\1', description='Unstressed vowels shortened')
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
@@ -149,7 +151,7 @@ def toIcelandic(word, **kwargs):
     )
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯ʰ])', r'\1ː',
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
                  g_open=True,
                  use_context=True,
@@ -157,7 +159,7 @@ def toIcelandic(word, **kwargs):
                  description='Short vowels in stressed open syllables become long')
 
     # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{vowels}]̯)?([{consonants}])(?=$|[{vowels}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{VOWELS}])([{VOWELS}]̯)?([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ɑː, oː, eː, øː/ diphthongize to /ɑːu̯, oːu̯, jɛː, aːi̯/
     word.multisub(
@@ -304,9 +306,9 @@ def toModernNorwegian(word, **kwargs):
     word.sub('ŋj', 'ɲj')
 
     # Stressed vowels lengthen in open syllables
-    word.sub_syl(fr'(ˈ[{vowels}])$', r'\1ː', syl_type='OPEN', illegal_onset=['lj'], description='Vowels lengthen in open syllables')
+    word.sub_syl(fr'(ˈ[{VOWELS}])$', r'\1ː', syl_type='OPEN', illegal_onset=['lj'], description='Vowels lengthen in open syllables')
     # Stressed vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ɛi̯/ > /æɪ̯/
     word.sub('[ɛe]ː?(i̯|j)', 'æɪ̯', description='/ɛi̯~ei̯/ > /æɪ̯/')

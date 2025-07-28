@@ -11,15 +11,39 @@ from phonUtils.initPhoneData import (consonants, fricatives, obstruents,
 from phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
 
 # Designate some sound class strings for reference in regexes
-consonants = ''.join(consonants)
-vowels = ''.join(vowels)
-sonorants = ''.join(sonorants)
-obstruents = ''.join(obstruents)
-fricatives = ''.join(fricatives)
-tonemes = ''.join(tonemes)
+CONSONANTS = ''.join(consonants)
+VOWELS = ''.join(vowels)
+SONORANTS = ''.join(sonorants)
+OBSTRUENTS = ''.join(obstruents)
+FRICATIVES = ''.join(fricatives)
+TONEMES = ''.join(tonemes)
+
+# Data columns
+CONCEPT_LABEL = "CONCEPT"
+PART_OF_SPEECH_LABEL = "POS"
+PART_OF_SPEECH_LABEL = "POS"
+MORPH_LABEL = "MORPHOLOGY"
+
+# POS tags
+NOUN_TAG = "NOUN"
+VERB_TAG = "VERB"
+PRONOUN_TAG = "PRON"
+NUMERAL_TAG = "NUM"
+ADJECTIVE_TAG = "ADJ"
+ADVERB_TAG = "ADV"
+PREPOSITION_TAG = "PREP"
+
+# Morphological tags
+PLURAL_TAG = "PL"
+FEMININE_TAG = "FEM"
+MASCULINE_TAG = "MASC"
+NEUTER_TAG = "NEU"
+ACCUSATIVE_TAG = "ACC"
+DATIVE_TAG = "DAT"
 
 # Data parsing
 TRANSCRIPTION_SEP_CH = "/"
 ALT_FORM_SEP_CH = "~"
 IRREGULAR_CH = "**"
 LOANWORD_CH = "*>"
+TAG_SEP_CH = "."

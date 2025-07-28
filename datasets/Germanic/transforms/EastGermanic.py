@@ -1,15 +1,17 @@
-from collections import defaultdict
 import os
 import sys
 from pathlib import Path
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Lect
-from histphon.constants import vowels, obstruents, consonants
-from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation
-from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
 
-def toGothic(word, pos='', regions=[], **kwargs):
-    word.set_stage('East Germanic', add_regions=regions)
+sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
+from histphon.constants import CONSONANTS, OBSTRUENTS, VOWELS
+from histphon.reconstruction import Lect
+from phonUtils.phonTransforms import (finalDevoicing,
+                                      regressiveVoicingAssimilation)
+
+
+def toGothic(word, **kwargs):
+    word.set_stage('East Germanic')
     word.set_stage('Gothic')
 
     # /ɔː(ː)/ > /oː/
@@ -35,8 +37,8 @@ def toGothic(word, pos='', regions=[], **kwargs):
     word.sub('jj', 'd')
 
     # Loss of unstressed short vowels, except where this would produce an illegal consonant cluster
-    word.sub(fr'(?<!ˈ)[{vowels}](?![ː̯])', '',
-             exception=[f'[{obstruents}mʍʷ]j?n'],
+    word.sub(fr'(?<!ˈ)[{VOWELS}](?![ː̯])', '',
+             exception=[f'[{OBSTRUENTS}mʍʷ]j?n'],
              description='Loss of unstressed vowels')
 
     # /ɣ/ > /ɡ/ word-initially or before voiced consonants (not including /z/)
@@ -58,7 +60,7 @@ def toGothic(word, pos='', regions=[], **kwargs):
     word.sub('[hx]ʷ', 'ʍ', description='/xʷ/ > /hʷ/ > /ʍ/')
 
     # /e/ raises to /i/ before velars or before two consonants (not before /r, h~x/)
-    word.sub(fr'e(?=(ð?[kɡɣxwβ])|([{consonants}][{consonants}]))', 'i', exception=['i[rhx]'], description='/e/ raises to /i/ before certain consonants')
+    word.sub(fr'e(?=(ð?[kɡɣxwβ])|([{CONSONANTS}][{CONSONANTS}]))', 'i', exception=['i[rhx]'], description='/e/ raises to /i/ before certain consonants')
     word.sub('iw', 'iu̯')
     
     # Short /e/ > /ɛ/
@@ -82,6 +84,7 @@ def toGothic(word, pos='', regions=[], **kwargs):
     )
 
     return word
+
 
 Gothic = Lect(
     name = "Gothic",

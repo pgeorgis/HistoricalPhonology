@@ -2,12 +2,15 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.phonTransforms import shiftAccent, shiftStress
-from datasets.BaltoSlavic.transforms.CommonSlavic import RegressivePalatalizationAssimilation
-from histphon.constants import vowels, consonants, obstruents, sonorants
-from histphon.reconstruction import Lect
+from datasets.BaltoSlavic.transforms.CommonSlavic import \
+    RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
+from histphon.constants import VERB_TAG, VOWELS
+from histphon.reconstruction import Lect
+from phonUtils.phonTransforms import shiftAccent, shiftStress
+
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):
     word.set_stage("Proto-East Baltic")
@@ -26,7 +29,7 @@ def toEastBaltic(word, pos='', regions=[], **kwargs):
     word.sub('áː', 'éː', description='Accented /aː/ > /eː/', uncertain=True)
     
     # Non-acuted stem accent shifts to ending (also occurred in Slavic)
-    word.sub(rf'([{vowels}])́(ː?(?![rlmn]?[ˀː]).*)([{vowels}])(ː?ˀ?)$',
+    word.sub(rf'([{VOWELS}])́(ː?(?![rlmn]?[ˀː]).*)([{VOWELS}])(ː?ˀ?)$',
              r'\1\2\3́\4',
              description='Non-acuted stem accent shifts to ending'
     )
@@ -57,7 +60,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     )
     
     # /VNS/ > /VːS/
-    word.sub(rf'([{vowels}])[nɲ](ˀ?)s', r'\1ː\2s', description='/VNS/ > /VːS/')
+    word.sub(rf'([{VOWELS}])[nɲ](ˀ?)s', r'\1ː\2s', description='/VNS/ > /VːS/')
 
     # Accented /ai̯/ > /ɛi̯/ > /iə̯/
     word.sub(r'a([̀́̌̂])i̯', r'ɛ\1i̯', description='/ai̯/ > /ɛi̯/')
@@ -69,11 +72,11 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # Unaccented words acquire rising pitch accent on final syllable
     # for verbs, final syllable of stem
     if not re.search('[̂̌́]', word.form):
-        if 'VERB' in word.pos:
+        if VERB_TAG in word.pos:
             if 'ˀ' in word.form:
-                word.sub(rf'([{vowels}]ː?[rlmn]?ˀ?)([^{vowels}ˀː])*ti$', r'\1̂\2ti', description='Unaccented verbs acquire falling pitch on final acute syllable of stem')
+                word.sub(rf'([{VOWELS}]ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̂\2ti', description='Unaccented verbs acquire falling pitch on final acute syllable of stem')
             else:
-                word.sub(rf'([{vowels}]ː?[rlmn]?ˀ?)([^{vowels}ˀː])*ti$', r'\1̌\2ti', description='Unaccented verbs acquire rising pitch on final syllable of stem')
+                word.sub(rf'([{VOWELS}]ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̌\2ti', description='Unaccented verbs acquire rising pitch on final syllable of stem')
         else:
             word.transform(shiftAccent, n_syl=-1,  accent_ch='̌',
                         description='Unaccented words acquire rising pitch accent on penultimate syllable',
@@ -82,23 +85,23 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
 
     # Accent shifts backward (becomes rising, unless previous syllable had acute) away from final -as
     if 'ˀ' in word.form:
-        word.sub(rf'([{vowels}]ː?ˀ?([rlmn]|.̯)?ˀ?)([^̂̌ˈ{vowels}]*)a([̂̌])s$', r'\1̂\3as', description='Accent shifts backward (becomes falling) away from final -as onto acute syllable')
+        word.sub(rf'([{VOWELS}]ː?ˀ?([rlmn]|.̯)?ˀ?)([^̂̌ˈ{VOWELS}]*)a([̂̌])s$', r'\1̂\3as', description='Accent shifts backward (becomes falling) away from final -as onto acute syllable')
     else: 
-        word.sub(rf'([{vowels}]ː?([rlmn]|.̯)?)([^̂̌ˈ{vowels}]*)a([̂̌])s$', r'\1̌\3as', description='Accent shifts backward (becomes falling) away from final -as onto acute syllable')
+        word.sub(rf'([{VOWELS}]ː?([rlmn]|.̯)?)([^̂̌ˈ{VOWELS}]*)a([̂̌])s$', r'\1̌\3as', description='Accent shifts backward (becomes falling) away from final -as onto acute syllable')
     word.add_illegal_sequence(r'([ːrlmn])([̂̌])', r'\2\1', description='Pitch accent notation correction')
-    word.add_illegal_sequence(rf'([{vowels}])(.)̯([̂̌])', r'\1\3\2̯', description='Pitch accent notation correction')
+    word.add_illegal_sequence(rf'([{VOWELS}])(.)̯([̂̌])', r'\1\3\2̯', description='Pitch accent notation correction')
     word.sub('ˀ', '', 'Acute glottalization lost')
 
     word.sub('e(?![̂̌]?ː|[̂̌]?.̯)', 'ɛ', description='Short /e/ > /ɛ/')
     # Accented /a, ɛ, o/ lengthen
-    word.sub(rf'([aeɛo][̀́̌̂])(?!ː|.̯)', r'\1ː', exception=['a[̀́̌̂]?ːs$', rf'[aeɛo]̌ː?[nmrl][^ˈ{vowels}]'], description='Accented /a, e, ɛ, o/ lengthen')
+    word.sub(rf'([aeɛo][̀́̌̂])(?!ː|.̯)', r'\1ː', exception=['a[̀́̌̂]?ːs$', rf'[aeɛo]̌ː?[nmrl][^ˈ{VOWELS}]'], description='Accented /a, e, ɛ, o/ lengthen')
 
     # Pitch accents neutralize to stress accent on short vowels
     # (except sonorant diphthongs with circumflex accent)
     word.multisub(
         patterns=[
-            rf'([{vowels}])[̂̌](?!ː|[nmrl][^ˈ{vowels}]|.̯)',
-            rf'([{vowels}])[̂](?!ː|.̯)',
+            rf'([{VOWELS}])[̂̌](?!ː|[nmrl][^ˈ{VOWELS}]|.̯)',
+            rf'([{VOWELS}])[̂](?!ː|.̯)',
         ], 
         repls=[r'ˈ\1', r'ˈ\1'],
         description='Pitch accents neutralize to stress accent on short vowels'

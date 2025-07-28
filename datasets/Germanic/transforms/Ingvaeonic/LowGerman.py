@@ -1,17 +1,25 @@
-from collections import defaultdict
 import os
 import sys
+from collections import defaultdict
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.initPhoneData import nasals, liquids
-from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.constants import vowels, consonants, obstruents, fricatives
-from histphon.loanwords import loanword_source
-from histphon.reconstruction import Lect, Dialect
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, i_suffixLoss, IngvaeonicUmlaut
+from datasets.Germanic.transforms.CommonGermanic import (GermanicAspiration,
+                                                         GermanicDevoiceMap)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
-from datasets.Germanic.transforms.regions import LowerGermany, Westphalia, Eastphalia, NorthernLowerGermany, Schleswig, NortheastGermany, EastFrisia
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
+    IngvaeonicUmlaut, ProtoIngvaeonic, i_suffixLoss)
+from datasets.Germanic.transforms.regions import (EastFrisia, Eastphalia,
+                                                  LowerGermany,
+                                                  NortheastGermany,
+                                                  NorthernLowerGermany,
+                                                  Schleswig, Westphalia)
+from histphon.constants import (FEMININE_TAG, NOUN_TAG, PLURAL_TAG, VERB_TAG,
+                                CONSONANTS, OBSTRUENTS, VOWELS)
+from histphon.loanwords import loanword_source
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.initPhoneData import liquids, nasals
+from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def toOldSaxon(word, **kwargs):
@@ -21,7 +29,7 @@ def toOldSaxon(word, **kwargs):
 
     # /kʷ, ɡʷ/ merged with /k, ɡ/, rounds following stressed vowel
     word.multisub(
-        patterns=[rf'([kɡ])ʷˈ[{vowels}]', r'([kɡ])ʷ'],
+        patterns=[rf'([kɡ])ʷˈ[{VOWELS}]', r'([kɡ])ʷ'],
         repls=[r'\1ˈu', r'\1'],
         description='/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel'
     )
@@ -34,19 +42,19 @@ def toOldSaxon(word, **kwargs):
     )
 
     # Verbs: /ijɑn/ > /iɑn/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('ijɑn$', 'jɑn', description='Verbs: /ijɑn/ > /jɑn/')
 
     # /ɑ̃ː/ > /ɔ̃ː/
     word.sub('ɑ̃ː', 'ɔ̃ː')
 
     # Unstressed long vowels shortened
-    word.sub(rf'(?<![ˈ̯])([{vowels}])ː', r'\1', description='Unstressed long vowels shortened')
+    word.sub(rf'(?<![ˈ̯])([{VOWELS}])ː', r'\1', description='Unstressed long vowels shortened')
 
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
-    word.sub(rf'([{vowels}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
+    word.sub(rf'([{VOWELS}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')
 
-    if "NOUN" in word.pos and "FEM" in word.pos:
+    if NOUN_TAG in word.pos and FEMININE_TAG in word.pos:
         # Feminine nouns: /-u/ suffix merged with /-ɑ/
         word.sub('u$', 'ɑ', description='/-u/ suffix merged with /-ɑ/ on feminine nouns')
     else:
@@ -56,7 +64,7 @@ def toOldSaxon(word, **kwargs):
 
     # Break up illegal consonant clusters at end of words
     word.set_rule(
-        patterns=[fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$'],
+        patterns=[fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$'],
         repls=[r'\1ɑ\2'],
         description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
         id='word-final cluster resolution',
@@ -100,9 +108,9 @@ def toOldSaxon(word, **kwargs):
 
     # Intervocalic /f, θ, s/ > /ð, z/
     word.multisub(
-        patterns=[rf'([{vowels}][̯̃ː]*r?)f(?=ˈ?[{vowels}lr])',
-                  rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}lr])',
-                  rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])'],
+        patterns=[rf'([{VOWELS}][̯̃ː]*r?)f(?=ˈ?[{VOWELS}lr])',
+                  rf'([{VOWELS}][̯̃ː]*r?)θ(?=ˈ?[{VOWELS}lr])',
+                  rf'([{VOWELS}][̯̃ː]*r?)s(?=ˈ?[{VOWELS}])'],
         repls=[r'\1v', r'\1ð', r'\1z'],
         exception=['rz'],
         #id='Intervocalic fricative voicing',
@@ -119,7 +127,7 @@ def toOldSaxon(word, **kwargs):
     # Loss of /-i/ suffix from plural nouns
     # Not in Westphalia or Eastphalia
     if not word.in_region(Westphalia, Eastphalia):
-        if 'NOUN' in word.pos and 'PL' in word.pos:
+        if NOUN_TAG in word.pos and PLURAL_TAG in word.morph:
             word.sub(rf'i$', '', description='Loss of /-i/ suffix from plural nouns')
 
     return word
@@ -130,10 +138,10 @@ def toMiddleLowGerman(word, **kwargs):
     word.set_stage('Middle Low German')
 
     # Initial /h/ dropped before another consonant
-    word.sub(rf'^h(?=[{consonants}])', '', description='Initial /h/ dropped before another consonant')
+    word.sub(rf'^h(?=[{CONSONANTS}])', '', description='Initial /h/ dropped before another consonant')
 
     # Verbs: /iɑn/ > /ɛn/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('jɑn$', 'ɛn', description='Verbs: /jɑn/ > /ɛn/')
 
     # /iu̯, io̯/ > /eː/
@@ -150,7 +158,7 @@ def toMiddleLowGerman(word, **kwargs):
     word.sub('hw', 'w')
 
     # /w/ lost between a consonant and a rounded vowel
-    word.sub(fr'([{consonants}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
+    word.sub(fr'([{CONSONANTS}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
     # /xs/ > /ss/
     word.sub('xs', 'ss')
@@ -163,11 +171,11 @@ def toMiddleLowGerman(word, **kwargs):
 
     # East Frisian: /sk/ remains unchanged
     elif word.in_region(EastFrisia):
-        word.sub(rf'(?<![{consonants}])w', 'v', description='/w/ > /v/')
+        word.sub(rf'(?<![{CONSONANTS}])w', 'v', description='/w/ > /v/')
 
     else:
-        word.sub(rf'^sk(i(ˈ?[{vowels}]|$))?', 'ʃ', description='Word-initial /sk/ > /ʃ/')
-        word.sub(rf'sk(i(ˈ?[{vowels}]|$))?', 'ʃʃ', description='/sk/ > /ʃʃ/')
+        word.sub(rf'^sk(i(ˈ?[{VOWELS}]|$))?', 'ʃ', description='Word-initial /sk/ > /ʃ/')
+        word.sub(rf'sk(i(ˈ?[{VOWELS}]|$))?', 'ʃʃ', description='/sk/ > /ʃʃ/')
 
     # /w/ > /ʋ/
     word.sub('w', 'ʋ')
@@ -176,13 +184,13 @@ def toMiddleLowGerman(word, **kwargs):
         word.sub('ʋ', 'v')
     elif word.in_region(Westphalia, EastFrisia):
         # Westphalia and East Frisia: /ʋ/ > /v/ except as non-initial component of clusters
-        word.sub(rf'(?<![{consonants}])ʋ', 'v', description='/ʋ/ > /v/')
+        word.sub(rf'(?<![{CONSONANTS}])ʋ', 'v', description='/ʋ/ > /v/')
     
     # Nasals restored from nasal vowels before former fricatives: ṼːF > VnF
     # only before former /θ, ð/ (now /d/) and /ʃ/
     # when this occurs, [ɔ̃ː] (from /ɑNF/) reverts to [ɑn]
     word.multisub(
-        patterns=['ɔ̃ː(?=[dʃ]|sk)', rf'([{vowels}])̃ː([dʃ]|sk)'],
+        patterns=['ɔ̃ː(?=[dʃ]|sk)', rf'([{VOWELS}])̃ː([dʃ]|sk)'],
         repls=['ɑ̃ː', r'\1n\2'],
         description='Nasals restored from nasal vowels before (former) fricatives: ṼːF > VːnF'
     )
@@ -202,15 +210,15 @@ def toMiddleLowGerman(word, **kwargs):
 
     # Unstressed vowels reduce to /ə/ (copied from Dutch)
     word.multisub(
-        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
     # Postvocalic /h/ > deleted
-    word.sub(fr'([{vowels}][ː̯]?)h', r'\1', description='Postvocalic /h/ deleted')
+    word.sub(fr'([{VOWELS}][ː̯]?)h', r'\1', description='Postvocalic /h/ deleted')
 
     # /j/ is lost following two consonants
-    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+    word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
 
     # Breaking: short vowels in stressed open syllables diphthongize
     word.multisub(
@@ -231,20 +239,20 @@ def toMiddleLowGerman(word, **kwargs):
     )
     
     # Hiatus resolution
-    word.sub(rf'([{vowels}][ː̯]?)ə', r'\1', description='Hiatus resolution')
+    word.sub(rf'([{VOWELS}][ː̯]?)ə', r'\1', description='Hiatus resolution')
 
     # Lengthening of stressed vowels before /r/ + dental consonant (shared with Dutch)
     word.multisub(
         patterns=[
             rf'ˈ([ɛeɔoø])r([td])',
-            rf'ˈ([{vowels}])rn',
+            rf'ˈ([{VOWELS}])rn',
         ],
         repls=[r'ˈ\1\1̯r\2', r'ˈ\1\1̯rn'],
         description='Stressed vowels before /r/ + dental consonant lengthen into diphthongs' 
     )
 
     # Loss of gemination
-    word.set_rule(func=degeminate, phones=list(consonants), description='Loss of gemination')
+    word.set_rule(func=degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     if not word.in_region(Schleswig): # 'Westphalia'
         lowGermanDevoiceMap = GermanicDevoiceMap()
@@ -257,9 +265,9 @@ def toMiddleLowGerman(word, **kwargs):
 
     # Schwa deletes between sonorant and obstruent
     word.multisub(
-        patterns=[fr'([lrmnŋjwʋ])ə(?=[{obstruents}])', rf'([{consonants}])\1\1'], 
+        patterns=[fr'([lrmnŋjwʋ])ə(?=[{OBSTRUENTS}])', rf'([{CONSONANTS}])\1\1'], 
         repls=[r'\1', r'\1\1'],
-        exception=[rf'[{consonants}]r$', rf'[{consonants}][{consonants}][{consonants}][̥̊]$'],
+        exception=[rf'[{CONSONANTS}]r$', rf'[{CONSONANTS}][{CONSONANTS}][{CONSONANTS}][̥̊]$'],
         description='Schwa deletes between sonorant and obstruent'
     )
 
@@ -283,39 +291,39 @@ def toModernLowGerman(word, **kwargs):
     
     if word.in_region(Eastphalia):
         # Intervocalic /d/ > /ð/ > ∅
-        word.sub(rf'([{vowels}][ː̯]?r?)d(?=[{vowels}])', r'\1', description='Intervocalic /d/ > /ð/ > ∅')
+        word.sub(rf'([{VOWELS}][ː̯]?r?)d(?=[{VOWELS}])', r'\1', description='Intervocalic /d/ > /ð/ > ∅')
     elif word.in_region(NortheastGermany):
         # Intervocalic /d/ > /ɾ/
-        word.sub(rf'([{vowels}][ː̯]?r?)d(?=[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
+        word.sub(rf'([{VOWELS}][ː̯]?r?)d(?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
     
     # /ən/ reduces to /-n̩/
     word.end_rule(id='word-final cluster resolution', error_on_missing=False)
     word.multisub(
-        patterns=[fr'(?<![{vowels}ː])ən', 'ən'],
+        patterns=[fr'(?<![{VOWELS}ː])ən', 'ən'],
         repls=['n̩', 'n'],
         description='/ən/ reduces to /-n/'
     )
 
     # Schwa deletes between two consonants
     word.multisub(
-        patterns=[fr'([{consonants}])ə(?=[{consonants}])', rf'([{consonants}])\1\1'], 
+        patterns=[fr'([{CONSONANTS}])ə(?=[{CONSONANTS}])', rf'([{CONSONANTS}])\1\1'], 
         repls=[r'\1', r'\1\1'],
-        exception=[rf'[{consonants}]r$', rf'[{consonants}][{consonants}][{consonants}][̥̊]$'],
+        exception=[rf'[{CONSONANTS}]r$', rf'[{CONSONANTS}][{CONSONANTS}][{CONSONANTS}][̥̊]$'],
         description='Schwa deletes between two consonants'
     )
     # Contrarily, schwa inserted between a consonant and word-final /r/
-    word.set_rule(patterns=[fr'([{consonants}])r$'], repls=[r'\1ər'], description='Schwa inserted between a consonant and word-final /r/')
+    word.set_rule(patterns=[fr'([{CONSONANTS}])r$'], repls=[r'\1ər'], description='Schwa inserted between a consonant and word-final /r/')
     # Sonorant consonant then becomes syllabic
     sonorant_consonants = nasals.union(liquids)
     word.set_rule(
-        patterns=[fr'([{obstruents}mnŋl]+)([{sonorant_consonants}])$'],
+        patterns=[fr'([{OBSTRUENTS}mnŋl]+)([{sonorant_consonants}])$'],
         repls=[r'\1\2̩'],
         exception=['ll̩$'],
         description='Final sonorant after an obstruent becomes syllabic'
         )
 
     # Intervocalic /nd/ > /nn/
-    word.sub(fr'nd(?=[{vowels}n])', 'nn')
+    word.sub(fr'nd(?=[{VOWELS}n])', 'nn')
 
     # /ɣ/ > /ɡ/ before nasals
     word.sub('ɣ(?=[mnŋ])', 'ɡ', description='/ɣ/ > /ɡ/ before nasals')
@@ -333,8 +341,8 @@ def toModernLowGerman(word, **kwargs):
         #word.end_rule('final devoicing stage 1')
         if word.in_region(Westphalia):
             # Final /ə/ is dropped in nouns whose stem ends in a voiced plosive
-            if 'NOUN' in word.pos:
-                word.sub(rf'([{vowels}]ː?[bdɡ])ə$', r'\1',
+            if NOUN_TAG in word.pos:
+                word.sub(rf'([{VOWELS}]ː?[bdɡ])ə$', r'\1',
                          uncertain=True,
                          description='Final /ə/ is dropped in nouns whose stem ends in a voiced plosive')
             else:
@@ -345,8 +353,8 @@ def toModernLowGerman(word, **kwargs):
                 word.end_rule('final devoicing stage 2')
             word.multisub(
                 patterns=[
-                    rf'([{vowels}])(.̯)?([ptkfθsxχmnŋlr]+)ə$',
-                    rf'([{vowels}])(.̯)?([bdɡvðzɣ]+)ə$',
+                    rf'([{VOWELS}])(.̯)?([ptkfθsxχmnŋlr]+)ə$',
+                    rf'([{VOWELS}])(.̯)?([bdɡvðzɣ]+)ə$',
                 ],
                 repls=[r'\1ː\2\3', r'\1ː\2\3'],
                 description='Final /ə/ is dropped with compensatory lengthening of preceding vowel'
@@ -355,7 +363,7 @@ def toModernLowGerman(word, **kwargs):
                 word.sub('ə$', '', 'Final /ə/ apocope')
 
     # /ŋɡ/ > /ŋ/ (when?)
-    word.sub(fr'ŋ[ɡ]̊?(?=$|[{vowels}r]|.̩)', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
+    word.sub(fr'ŋ[ɡ]̊?(?=$|[{VOWELS}r]|.̩)', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
 
     # Northern Low Saxon and East Low German
     if not word.in_region(Westphalia, Eastphalia, EastFrisia):
@@ -365,16 +373,16 @@ def toModernLowGerman(word, **kwargs):
 
     if not word.in_region(Westphalia):
         # /s/ > /z/ in syllable onset unless followed by another consonant
-        word.sub_syl(f'^s(?!{[consonants]})', 'z', syl_type='ALL', description='/s/ > /z/ in syllable onset')
+        word.sub_syl(f'^s(?!{[CONSONANTS]})', 'z', syl_type='ALL', description='/s/ > /z/ in syllable onset')
 
         if not word.in_region(Eastphalia):
             # /ɣ/ > /ɡ/ in syllable onset (but not intervocalically)
-            word.sub_syl('^ɣ', 'ɡ', syl_type='ALL', exception=[rf'([{vowels}̯ː])ɡ(?=[ˈ{vowels}])'], description='/ɣ/ > /ɡ/ in syllable onset')
+            word.sub_syl('^ɣ', 'ɡ', syl_type='ALL', exception=[rf'([{VOWELS}̯ː])ɡ(?=[ˈ{VOWELS}])'], description='/ɣ/ > /ɡ/ in syllable onset')
 
     # /ɣ/ palatalizes to /ç/ except after back vowels
     if not word.in_region(EastFrisia):
         word.set_rule(
-            patterns=[r'([iyɪʏeɛøœəɐ][̯ː]?)(ɣ̊?|x)', rf'([{vowels}][ː̯]?r?)ç(?=[{vowels}])'],
+            patterns=[r'([iyɪʏeɛøœəɐ][̯ː]?)(ɣ̊?|x)', rf'([{VOWELS}][ː̯]?r?)ç(?=[{VOWELS}])'],
             repls=[r'\1ç', r'\1ʝ'],
             description='/x~ɣ/ palatalizes to /ç~ʝ/ except after back vowels'
         )
@@ -442,7 +450,7 @@ def toModernLowGerman(word, **kwargs):
             description='/ɔː, ɛː/ > /oː, eː/'
         )
         # Monophthongization of lengthened vowels (now diphthongs)
-        word.sub(rf'([{vowels}])\1̯', r'\1ː', description='Monophthongization: /VV̯/ -> /Vː/')
+        word.sub(rf'([{VOWELS}])\1̯', r'\1ː', description='Monophthongization: /VV̯/ -> /Vː/')
         # /ɑː/ > /ɒː/
         word.sub('ɑː', 'ɒː')
 
@@ -454,7 +462,7 @@ def toModernLowGerman(word, **kwargs):
             description='/oː, eː~ɛː/ > /aʊ̯, aɪ̯/'
         )
         # Monophthongization of lengthened vowels (now diphthongs)
-        word.sub(rf'([{vowels}])ː?\1̯', r'\1ː', description='Monophthongization: /V(ː)V̯/ -> /Vː/')
+        word.sub(rf'([{VOWELS}])ː?\1̯', r'\1ː', description='Monophthongization: /V(ː)V̯/ -> /Vː/')
         # /ɑː/ > /ɒː/
         word.sub('ɑː', 'ɒː')
 
@@ -524,7 +532,7 @@ def toModernLowGerman(word, **kwargs):
 
     if word.in_region(Westphalia, Schleswig, NortheastGermany):
         # /s/ > /ʃ/ in syllable onset when followed by another consonant
-        word.sub_syl(f'^s(?={[consonants]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
+        word.sub_syl(f'^s(?={[CONSONANTS]})', 'ʃ', syl_type='ALL', description='/s/ > /ʃ/ in syllable onset before another consonant')
 
     # East Low German: /aɪ̯/ > /ae̯/
     if word.in_region(NortheastGermany):
@@ -555,12 +563,12 @@ def toModernLowGerman(word, **kwargs):
     else:
         target = 'ɐ'
     word.multisub(
-        patterns=['ərə?', rf'([{vowels}][ː̯]?)r(?!ˈ?[{vowels}])', r'([ɐæ])n̩', 'rə'],
+        patterns=['ərə?', rf'([{VOWELS}][ː̯]?)r(?!ˈ?[{VOWELS}])', r'([ɐæ])n̩', 'rə'],
         repls=[target, rf'\1{target}', r'\1n', target],
         description=f'Postvocalic /r/ is vocalized to /{target}/')
     if word.in_region(Schleswig, Westphalia, EastFrisia):
         word.multisub(
-            patterns=['ˈaː?ɐ', '(?<!ˈ)[aɑ]ɐ', rf'([{vowels}])ː\1̯ɐ'],
+            patterns=['ˈaː?ɐ', '(?<!ˈ)[aɑ]ɐ', rf'([{VOWELS}])ː\1̯ɐ'],
             repls=['ˈaː', 'ɐ', r'\1ːɐ'],
             description='Hiatus resolution'
         )
@@ -588,9 +596,9 @@ def toModernLowGerman(word, **kwargs):
     if word.in_region(Schleswig):
         word.set_rule(
                 patterns=[
-                        rf'([{vowels}]ː?([{vowels}]̯)?[ml]?)p',
-                        rf'([{vowels}]ː?([{vowels}]̯)?[xnl]?)t',
-                        rf'([{vowels}]ː?([{vowels}]̯)?[ŋl]?)k',
+                        rf'([{VOWELS}]ː?([{VOWELS}]̯)?[ml]?)p',
+                        rf'([{VOWELS}]ː?([{VOWELS}]̯)?[xnl]?)t',
+                        rf'([{VOWELS}]ː?([{VOWELS}]̯)?[ŋl]?)k',
                         r'([bdɡ])[̥̊]',
                         ],
                 repls=[r'\1b', r'\1d', r'\1ɡ', r'\1'],

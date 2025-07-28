@@ -1,13 +1,14 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from datasets.Romance.transforms.ItaloWesternRomance import Italy
 from datasets.Romance.transforms.GalloRomance import GalloRoman
+from datasets.Romance.transforms.ItaloWesternRomance import Italy
 from datasets.Romance.transforms.regions import Italy, Liguria
-from phonUtils.phonTransforms import finalDevoicing, degeminate
+from histphon.constants import CONSONANTS, VOWELS
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants
+from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def GalloItalic(word, **kwargs):
@@ -143,7 +144,7 @@ def LdPd2Lombard(word, **kwargs):
     word.sub('ʦʲ', 'ʧ')
 
     # /ʎ/ > /j/ > /ʤ/ (shared with Ligurian)
-    word.sub(rf'([eɛoɔøuy]ː?)j(?=$|(ˈ?[{vowels}]))', r'\1ʤ', description='/ʎ/ > /j/ > /ʤ/')
+    word.sub(rf'([eɛoɔøuy]ː?)j(?=$|(ˈ?[{VOWELS}]))', r'\1ʤ', description='/ʎ/ > /j/ > /ʤ/')
 
     # /ij/ reduces to /i/
     word.sub('ij', 'i', description='/ij/ reduces to /i/')
@@ -153,14 +154,14 @@ def LdPd2Lombard(word, **kwargs):
 
     # Short stressed vowels lengthen before single consonants (not before nasals, liquids, palatals)
     # /ɔ/ doesn't seem to lengthen: /ˈɔr/ <òr>, /ˈɔka/ <òcca>
-    word.sub(rf'(ˈ[aeɛəioøuy])(?=[{consonants}][aeɛəioɔøuy])', r'\1ː',
+    word.sub(rf'(ˈ[aeɛəioøuy])(?=[{CONSONANTS}][aeɛəioɔøuy])', r'\1ː',
              exception=[r'ː[mnɲŋlʎrjʧʤ]'],
              description='Short stressed vowels lengthen before single consonants ')
 
     # Western Lombard only: development of nasal vowels in closed syllables with compensatory lengthening
     word.multisub(
-        patterns=[fr'ˈ([{vowels}])ː?[mnŋ](?=.+)', fr'ˈ([{vowels}])ː?n',
-                  fr'([{vowels}])(ː?)[mnŋ](?=.+)', fr'([{vowels}])(ː?)n',
+        patterns=[fr'ˈ([{VOWELS}])ː?[mnŋ](?=.+)', fr'ˈ([{VOWELS}])ː?n',
+                  fr'([{VOWELS}])(ː?)[mnŋ](?=.+)', fr'([{VOWELS}])(ː?)n',
                   ],
         repls=[r'ˈ\1̃ː', r'ˈ\1̃ː', r'\1̃\2', r'\1̃\2'],
         syl_type='CLOSED',
@@ -208,7 +209,7 @@ def GalloItalic2Emilian(word, **kwargs):
     # Stressed vowel changes before nasal coda
     # e > æ, i > e, u > o > ʌ
     word.multisub(
-        patterns=[r'ˈe(?=ː?[nɲŋ])', r'ˈi(?=ː?[nɲŋ])', r'ˈu(?=ː?[nɲŋ])', rf'ˈo(?=ː?[nɲŋ]([{vowels}]|$))'],
+        patterns=[r'ˈe(?=ː?[nɲŋ])', r'ˈi(?=ː?[nɲŋ])', r'ˈu(?=ː?[nɲŋ])', rf'ˈo(?=ː?[nɲŋ]([{VOWELS}]|$))'],
         repls=[r'ˈæ', r'ˈe', r'ˈo', r'ˈʌ'],
         description='Stressed vowel changes before nasal'
     )
@@ -234,7 +235,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('sʲ', 'ʃ')
 
     # Intervocalic /j/ strengthened to /ʤ/ (seemingly only after front mid vowels)
-    word.sub(rf'([eɛø])j(?=ˈ?[{vowels}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
+    word.sub(rf'([eɛø])j(?=ˈ?[{VOWELS}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
 
     # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
     word.multisub(
@@ -265,7 +266,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('(?<=[^r])[nm](?=$|[pbtdkɡʤsʃʒlʎ])', 'ŋ', description='/n/ > /ŋ/ in syllable coda')
 
     # Short stressed vowels lengthen before single consonants (not before nasals or liquids)
-    word.sub(rf'(ˈ[aeɛəioɔøuy])([{consonants}])([aeɛəioɔøuy]|$)', r'\1ː\2\3',
+    word.sub(rf'(ˈ[aeɛəioɔøuy])([{CONSONANTS}])([aeɛəioɔøuy]|$)', r'\1ː\2\3',
              exception=[r'ː[mnɲŋlʎ]'],
              description='Short stressed vowels lengthen before single consonants ')
 
@@ -320,7 +321,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('ˈaː?(?=[kɡr]([^ˈaeɛioɔøuy]|$))', 'ˈɛː', description='Stressed /a/ raises to /ɛ/ and lengthens before /r/ and velars in closed syllables')
 
     # Degemination
-    word.transform(degeminate, phones=list(consonants), description='Degemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Degemination')
 
     # Vowels shortened before /ŋ/
     word.sub('ːŋ', 'ŋ', description='Vowels shortened before /ŋ/')

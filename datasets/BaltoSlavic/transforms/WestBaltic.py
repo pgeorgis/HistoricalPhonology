@@ -1,9 +1,10 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Lect
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
+from histphon.reconstruction import Lect
 
 
 def toProtoWestBaltic(word, **kwargs):

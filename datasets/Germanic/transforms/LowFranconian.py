@@ -1,17 +1,25 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 
-from phonUtils.initPhoneData import nasals, liquids
-from phonUtils.phonTransforms import finalDevoicing, degeminate
-from histphon.constants import vowels, consonants, obstruents
-from histphon.loanwords import loanword_source
-from histphon.reconstruction import Lect, Dialect
 from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic, toLateWestGermanic
+from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
+                                                        toLateWestGermanic)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
-from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
+from datasets.Germanic.transforms.regions import (Flanders, Holland, Limburg,
+                                                  MeuseRhine, Netherlands,
+                                                  NorthRhine, SouthAfrica,
+                                                  SouthHolland,
+                                                  SouthwestNetherlands,
+                                                  WestFlanders, Zeeland)
+from histphon.constants import (CONSONANTS, NOUN_TAG, NUMERAL_TAG, OBSTRUENTS,
+                                PLURAL_TAG, VERB_TAG, VOWELS)
+from histphon.loanwords import loanword_source
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.initPhoneData import liquids, nasals
+from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def LowFranconianDevoiceMap():
@@ -41,7 +49,7 @@ def toOldFrankish(word, **kwargs):
     word.sub('xs', 's', description='/xs/ > /s/')
 
     # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant)
-    if 'NOUN' in word.pos and 'PL' not in word.pos:
+    if NOUN_TAG in word.pos and PLURAL_TAG not in word.morph:
         word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
                  description='Loss of /-i/ suffix from singular nouns'
     )
@@ -61,14 +69,14 @@ def toOldFrankish(word, **kwargs):
     word.sub('̃', '', description='Loss of nasal vowels')
 
     # Break up illegal consonant clusters at end of words
-    word.add_illegal_sequence(fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
+    word.add_illegal_sequence(fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$',
                               r'\1e\2',
                               description='Insert /e/ to break up illegal consonant clusters at end of words',
                               immediate=True
                               )
 
     # /-(i)jɑn/ verbal suffix > /-jen/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('i?jɑn$', 'jen', description='/-(i)jɑn/ verbal suffix > /-jen/')
 
     # /hw, hr/ > /w, r/
@@ -83,7 +91,7 @@ def toOldFrankish(word, **kwargs):
     word.sub('ɡʷ', 'ɡ')
 
     # /w/ lost between a consonant and a rounded vowel
-    word.sub(fr'([{consonants}])(?<!w)w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
+    word.sub(fr'([{CONSONANTS}])(?<!w)w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
     # /ββ/ > /bb/
     word.sub('ββ', 'bb')
@@ -94,7 +102,7 @@ def toOldFrankish(word, **kwargs):
     word.sub('β', 'v')
 
     # Unstressed long vowels shortened
-    word.sub(rf'(?<!ˈ)([{vowels}])ː', r'\1', description='Unstressed long vowels shortened')
+    word.sub(rf'(?<!ˈ)([{VOWELS}])ː', r'\1', description='Unstressed long vowels shortened')
 
     return word
 
@@ -102,9 +110,9 @@ def toMeuseRhenish(word, **kwargs):
     word.set_stage('Old East Low Franconian')
 
     # Elision of intertonic unstressed vowels
-    word.sub(fr'([{vowels}][̃ː]*([{vowels}]̯)?[{consonants}]+)([{vowels}])([{consonants}]*[{vowels}][ː̃]*)(?!̯)',
+    word.sub(fr'([{VOWELS}][̃ː]*([{VOWELS}]̯)?[{CONSONANTS}]+)([{VOWELS}])([{CONSONANTS}]*[{VOWELS}][ː̃]*)(?!̯)',
              r'\1\4',
-             exception=[f'[{consonants}]{3,}'],
+             exception=[f'[{CONSONANTS}]{3,}'],
              description='Elision of intertonic unstressed vowels')
 
     # /ɔː/ > /uo̯/
@@ -112,29 +120,29 @@ def toMeuseRhenish(word, **kwargs):
 
     # Intervocalic dental fricatives > /j/
     word.set_rule(
-        patterns=[fr'([{vowels}][ː̯̃]?)[ðθ](ˈ?[{vowels}])'],
+        patterns=[fr'([{VOWELS}][ː̯̃]?)[ðθ](ˈ?[{VOWELS}])'],
         repls=[r'\1j\2'],
         description='Intervocalic dental fricatives > /j/'
     )
 
     # East Low Franconian / Meuse-Rhenish umlaut
     word.multisub(
-        patterns=[rf'ɑ(?=ː?[{consonants}̻]*(i(?!̯)|j))',
-                  rf'[ɔo](?=ː?[{consonants}̻]*(i(?!̯)|j))',
-                  rf'u(?=ː?[{consonants}̻]*(i(?!̯)|j))',
-                  rf'(eu̯|io̯)(?=[{consonants}̻]*([iu](?!.?̯)|j))',
-                  rf'(ou̯|ɑu̯)(?=ː?[{consonants}̻]*(i(?!̯)|j))',
-                  rf'(uo̯)(?=ː?[{consonants}̻]*(i(?!̯)|j))',
+        patterns=[rf'ɑ(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
+                  rf'[ɔo](?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
+                  rf'u(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
+                  rf'(eu̯|io̯)(?=[{CONSONANTS}̻]*([iu](?!.?̯)|j))',
+                  rf'(ou̯|ɑu̯)(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
+                  rf'(uo̯)(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
                   ],
         repls=['æ', 'ø', 'y', 'iu̯', 'øy̯', 'yø̯'],
         description='East Low Franconian umlaut: /ɑ, o, u, ou̯~ɑu̯, uo̯/ > /æ, ø, y, øy̯, yø̯/ when /i/ or /j/ follow in the next syllable'
     )
 
     # /j/ is lost following two consonants
-    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+    word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
 
     # /-jen/ verbal suffix simplifies to /-en/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('jen$', 'en', description='/-jen/ verbal suffix simplifies to /-en/')
 
     # /ɑi̯/ > /ɛi̯/ > /ɛː/
@@ -188,14 +196,14 @@ def toMeuseRhenish(word, **kwargs):
         description='Final obstruent devoicing')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
-        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
@@ -235,7 +243,7 @@ def toMeuseRhenish(word, **kwargs):
 
     # Intervocalic /d/ > /ð/
     word.set_rule(
-        patterns=[fr'([{vowels}][ː̯̃]?)d(ˈ?[{vowels}])'],
+        patterns=[fr'([{VOWELS}][ː̯̃]?)d(ˈ?[{VOWELS}])'],
         repls=[r'\1ð\2'],
         description='Intervocalic /d/ > /ð/'
     )
@@ -264,7 +272,7 @@ def toMeuseRhenish(word, **kwargs):
         word.sub('ən$', 'ə', description='Final /ən/ > /ə/')
 
     #  /t/ lost following another obstruent in coda
-    word.sub_syl(rf'({[obstruents]})t$', r'\1', description='/t/ lost following another obstruent in coda')
+    word.sub_syl(rf'({[OBSTRUENTS]})t$', r'\1', description='/t/ lost following another obstruent in coda')
 
     # Short vowels lower/laxen
     word.multisub(
@@ -290,7 +298,7 @@ def toOldDutch(word, **kwargs):
 
     # Old Dutch umlaut: /ɑ/ > [ɛ] when /j/ follows in the next syllable
     word.set_rule(
-        patterns=[rf'ɑ(?=ː?[{consonants}]*j)',
+        patterns=[rf'ɑ(?=ː?[{CONSONANTS}]*j)',
                   ],
         repls=['ɛ'],
         exception=['ɛ(xx|hh)'], # blocked by <hh> (<lahhan> 'LAUGH')
@@ -299,11 +307,11 @@ def toOldDutch(word, **kwargs):
     )
 
     # /-jen/ verbal suffix simplifies to /-en/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('jen$', 'en', description='/-jen/ verbal suffix simplifies to /-en/')
 
     # /j/ is lost following two consonants
-    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+    word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
 
     # Long mid vowels /ɔː, eː/ diphthongize to /u̯o, iə̯/
     word.multisub(
@@ -358,7 +366,7 @@ def toOldDutch(word, **kwargs):
     word.sub('hh', 'xx', description='Geminate /hh/ > /xx/')
 
     # Loss of word-final geminates
-    word.sub(rf'([{consonants}])\1$', r'\1', description='Loss of word-final geminates')
+    word.sub(rf'([{CONSONANTS}])\1$', r'\1', description='Loss of word-final geminates')
 
     # Final obstruent devoicing
     word.devoice_map = LowFranconianDevoiceMap()
@@ -377,9 +385,9 @@ def toMiddleDutch(word, **kwargs):
     word.set_stage('Middle Dutch')
 
     # Elision of intertonic unstressed vowels (only after sonorants?)
-    word.sub(fr'([{vowels}][̃ː]*([{vowels}]̯)?[rlwjnm]+)([{vowels}])([{consonants}]*[{vowels}][ː̃]*)(?!̯)',
+    word.sub(fr'([{VOWELS}][̃ː]*([{VOWELS}]̯)?[rlwjnm]+)([{VOWELS}])([{CONSONANTS}]*[{VOWELS}][ː̃]*)(?!̯)',
              r'\1\4',
-             exception=[f'[{obstruents}][{obstruents}][{obstruents}]'],
+             exception=[f'[{OBSTRUENTS}][{OBSTRUENTS}][{OBSTRUENTS}]'],
              description='Elision of intertonic unstressed vowels')
 
     # /ei̯/ > /ɛi̯/ elsewhere (before velars + /l/?): <eik>, <eigen>, <heilig>
@@ -413,7 +421,7 @@ def toMiddleDutch(word, **kwargs):
     )
 
     # Intervocalic /h/ is deleted
-    word.sub(fr'([{vowels}][ː̯̃]?)h(ˈ?[{vowels}])', r'\1\2', description='Intervocalic /h/ is deleted')
+    word.sub(fr'([{VOWELS}][ː̯̃]?)h(ˈ?[{VOWELS}])', r'\1\2', description='Intervocalic /h/ is deleted')
 
     # /l/ darkens to /ɫ/ between a back vowel and a dental consonant
     word.sub(r'([aɑoɔuʊ](.̯)?)l(?=[tdθð])', r'\1ɫ', description='/l/ darkens to /ɫ/ between a back vowel and a dental consonant')
@@ -421,7 +429,7 @@ def toMiddleDutch(word, **kwargs):
     # Short /u/ lowered to /o/
     # unless /i/ followed in next syllable (unless /r/ intervenes?)
     # Does not occur in West Flemish
-    exceptions = ['oɣ', rf'o[{consonants}]*(?<!r)i(?!ŋ)']
+    exceptions = ['oɣ', rf'o[{CONSONANTS}]*(?<!r)i(?!ŋ)']
     if word.in_region(Zeeland):
         exceptions.append('oŋ')
     if not word.in_region(Flanders):
@@ -434,7 +442,7 @@ def toMiddleDutch(word, **kwargs):
     word.sub(r'ɑ(ɫ|w)', r'o\1', description='/ɑ/ merged with /o/ before /ɫ, w/')
 
     # /ɫ/ vocalizes to /w/ in syllable coda
-    word.sub_syl(rf'([{vowels}].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ vocalizes to /w/ in syllable coda')
+    word.sub_syl(rf'([{VOWELS}].*)ɫ', r'\1w', syl_type='CLOSED', description='/ɫ/ vocalizes to /w/ in syllable coda')
 
     # /ow, oʋ/ > /ɔu̯/
     word.sub('o[wʋ]+', 'ɔu̯', description='/ow/ > /ɔu̯/')
@@ -444,11 +452,11 @@ def toMiddleDutch(word, **kwargs):
     word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # <-Vng> generalized to <-ing>
-    word.sub(rf'(?<!ˈ)[{vowels}](?=ŋ(ɡ̊?)?$)', 'i', description='<-Vng> generalized to <-ing>')
+    word.sub(rf'(?<!ˈ)[{VOWELS}](?=ŋ(ɡ̊?)?$)', 'i', description='<-Vng> generalized to <-ing>')
     
     # Unstressed vowels reduce to /ə/
     word.set_rule(
-        patterns=[rf'(?<!ˈ)[{vowels}]ː?(?!(.?̯)|̃)', r'ə+'],
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         exception=['əŋ(ɡ̊?)?$'], # <ing> suffix does not reduce
         description='Unstressed vowels reduce to /ə/')
@@ -459,7 +467,7 @@ def toMiddleDutch(word, **kwargs):
     # Zeeland and Flanders: cardinal numbers develop epenthetic schwa (if not already present)
     # Could postulate that this occurred everywhere and was later loss in Hollandic with universal loss of final schwa,
     # but Middle Dutch spelling does not reflect this
-    if word.in_region(Zeeland, Flanders) and 'NUM' in word.pos:
+    if word.in_region(Zeeland, Flanders) and NUMERAL_TAG in word.pos:
         word.sub('(?<!ə)$', 'ə', description='Cardinal numbers develop epenthetic schwa')
 
     # Voiced and voiceless fricatives are merged:
@@ -483,7 +491,7 @@ def toMiddleDutch(word, **kwargs):
     )
 
     # /ɛ/ > /ɛi̯/ before /n/ plus another consonant, e.g. <einde>
-    word.sub(fr'ɛ(?=n[{consonants}])', 'ɛi̯', description='/ɛ/ > /ɛi̯/ before /n/ plus another consonant')
+    word.sub(fr'ɛ(?=n[{CONSONANTS}])', 'ɛi̯', description='/ɛ/ > /ɛi̯/ before /n/ plus another consonant')
 
     # /l/ darkens to /ɫ/ everywhere # Middle Dutch
     word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/ everywhere')
@@ -518,7 +526,7 @@ def toMiddleDutch(word, **kwargs):
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
 
     if word.in_region(SouthwestNetherlands): # Afrikaans: after open syllable vowel lengthening
         rN_to_reN()
@@ -575,7 +583,7 @@ def toModernDutch(word, **kwargs):
         )
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     word.sub('r', 'ɾ')
 
@@ -584,12 +592,12 @@ def toModernDutch(word, **kwargs):
 
     # Hollandic: Loss of final schwa except on inflected adjectives and plural nouns
     if word.in_region(Holland):
-        if 'PL' not in word.pos:
+        if PLURAL_TAG not in word.morph:
             word.sub('ə$', '', description='Loss of final schwa')
     if not word.in_region(SouthHolland, Zeeland):
         # Standard Dutch and West Flemish
         # Plural generalized to <-en> for all nouns
-        if 'PL' in word.pos:
+        if PLURAL_TAG in word.morph:
             word.sub('ə$', 'ən', description='Plural generalized to <-en> for all nouns')
 
     if word.in_region(Holland):
@@ -670,7 +678,7 @@ def toAfrikaans(word, **kwargs):
     word.set_stage('Afrikaans')
 
     # Loss of verb inflection for person/infinitive
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('ə[nt]?$', '', description='Loss of verb inflection for person/infinitive')
 
     # /sx/ reverts to /sk/
@@ -688,7 +696,7 @@ def toAfrikaans(word, **kwargs):
     word.multisub(
         patterns=['[fv][̥̊]?', '[sz][̥̊]?'],
         repls=['f', 's'],
-        exception=[fr'(?<=[{vowels}ː̯])f(?=[ˈ{vowels}])'],
+        exception=[fr'(?<=[{VOWELS}ː̯])f(?=[ˈ{VOWELS}])'],
         description='/v, z/ merge with /f, s/'
     )
 
@@ -754,7 +762,7 @@ def toSouthwesternDutch(word, **kwargs):
         "xˈunɑŋɡɑ̃", # HONEY <heuning>
     ]
     if word.in_region(Flanders):
-        word.sub(rf'[ou]ː(?![rɾ]([{consonants}]|ə[{consonants}]$))', 'øː', description='/oː, uː/ > /øː/')
+        word.sub(rf'[ou]ː(?![rɾ]([{CONSONANTS}]|ə[{CONSONANTS}]$))', 'øː', description='/oː, uː/ > /øː/')
     elif word.in_region(Zeeland):
         word.sub('oː(?![rɾ])', 'øː', description='/oː/ > /øː/')
         word.loan_into(
@@ -803,7 +811,7 @@ def toZeelandic(word, **kwargs):
     word.set_stage('Zeelandic')
 
     # /-ən/ suffix on verbs reduces to schwa
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('ən$', 'ə', description='/-ən/ suffix on verbs reduces to schwa')
 
     # /iə̯, uə̯/ > /iː, uː/
@@ -865,7 +873,7 @@ def toWestFlemish(word, **kwargs):
     word.sub('r', 'ɾ')
 
     # /ɫ/ > /w/ in coda before another consonant
-    word.sub_syl(f'(?<!^)ɫ(?=[{consonants}])', 'w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in coda before another consonant')
+    word.sub_syl(f'(?<!^)ɫ(?=[{CONSONANTS}])', 'w', syl_type='CLOSED', use_context=True, description='/ɫ/ > /w/ in coda before another consonant')
     word.sub('ɑ(?=w)', 'ɔ', description='/ɑ/ > /ɔ/ before /w/')
 
     # Short vowels lower/laxen

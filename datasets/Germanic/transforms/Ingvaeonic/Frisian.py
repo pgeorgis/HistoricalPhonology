@@ -1,15 +1,21 @@
-from collections import defaultdict
 import os
 import sys
+from collections import defaultdict
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import degeminate, finalDevoicing
-from histphon.constants import vowels, consonants, obstruents
-from histphon.reconstruction import Lect
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, toAngloFrisian
+from datasets.Germanic.transforms.CommonGermanic import (GermanicAspiration,
+                                                         GermanicDevoiceMap)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
-from datasets.Germanic.transforms.regions import NorthSea, NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
+    ProtoIngvaeonic, toAngloFrisian)
+from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
+                                                  NorthFrisianIslands,
+                                                  NorthSea, WestFrisia)
+from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
+                                CONSONANTS, OBSTRUENTS, VOWELS)
+from histphon.reconstruction import Lect
+from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def toProtoFrisian(word, **kwargs):
@@ -21,7 +27,7 @@ def toProtoFrisian(word, **kwargs):
     word.sub('̃', '', description='Loss of nasal vowels')
 
     # Loss of final /-n/ in verbal infinitives
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub(r'(?<!t)j([ɑa])n', r'\1n', 'Infinitival /-jan/ suffix simplifies to /-an/') # except after /t/ ? hatian
         word.sub('(?<!ː)n$', '', description='Loss of final /-n/ in verbal infinitives')
 
@@ -71,7 +77,7 @@ def toProtoFrisian(word, **kwargs):
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
-        patterns=[rf'([{vowels}][̯̃ː]*)[fβv](?=ˈ?[{vowels}])', r'^[fβv]', rf'[fβv](?=$|[{consonants}])'],
+        patterns=[rf'([{VOWELS}][̯̃ː]*)[fβv](?=ˈ?[{VOWELS}])', r'^[fβv]', rf'[fβv](?=$|[{CONSONANTS}])'],
         repls=[r'\1v', 'f', 'f'],
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
@@ -100,7 +106,7 @@ def toOldFrisian(word, **kwargs):
     word.set_stage('Old Frisian')
 
     # Loss of /-i/ suffix on nouns
-    if 'NOUN' in word.pos:
+    if NOUN_TAG in word.pos:
         word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
 
 
@@ -108,7 +114,7 @@ def toOldFrisian(word, **kwargs):
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
-        patterns=[rf'(?<!ˈ)[{vowels}](?!ː|(.?̯)|̃)', r'ə+'],
+        patterns=[rf'(?<!ˈ)[{VOWELS}](?!ː|(.?̯)|̃)', r'ə+'],
         repls=[r'ə', 'ə'],
         description='Unstressed vowels reduce to /ə/')
 
@@ -140,13 +146,13 @@ def toMiddleFrisian(word, **kwargs):
     )
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
-    if word.pos in 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
     # Stressed vowels lengthen in open syllables (East Frisia only?)
     if word.in_region(EastFrisia):
         word.sub_syl(
-            rf'(ˈ[{vowels}])(?!ː|.?̯)',
+            rf'(ˈ[{VOWELS}])(?!ː|.?̯)',
             r'\1ː',
             syl_type='OPEN',
             g_open=False,
@@ -156,7 +162,7 @@ def toMiddleFrisian(word, **kwargs):
     # Non-initial single /ɡ/ > /ɣ/
     word.sub(r'([^ŋ])ɡ', r'\1ɣ', description='Non-initial single /ɡ/ > /ɣ/')
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     if word.in_region(NorthFrisia):
         word.sub('aː', 'oː')
@@ -176,7 +182,7 @@ def toModernFrisian(word, **kwargs):
 
     # /θ/ > /t/ initially, /d/ elsewhere
     # Except in pronouns, articles, > /d/
-    if 'PRON' not in word.pos:
+    if PRONOUN_TAG not in word.pos:
         word.sub('^θ', 't', description='/θ/ > /t/ initially')
     else:
         word.sub('^θ', 'd', description='Initial /θ/ > /d/ in pronouns')
@@ -196,7 +202,7 @@ def toModernFrisian(word, **kwargs):
 def toWestFrisian(word, pos='', **kwargs):
     word.set_stage("West Frisian")
 
-    if 'ADJ' in word.pos:
+    if ADJECTIVE_TAG in word.pos:
         word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
 
     # /nd/ simplifies to /n/ within a syllable
@@ -208,7 +214,7 @@ def toWestFrisian(word, pos='', **kwargs):
     )
 
     # /al/ > /ɔː/ before another consonant
-    word.sub(fr'al(?=[{consonants}])', 'ɔː', description='/al/ > /ɔː/ before another consonant')
+    word.sub(fr'al(?=[{CONSONANTS}])', 'ɔː', description='/al/ > /ɔː/ before another consonant')
     word.sub('i̯aː', 'iə̯')
     word.sub(r'(ˈ?)i̯uː', r'j\1oː', description='/i̯uː/ > /joː/')
     word.sub(r'(ˈ?)iu̯', r'j\1y', description='/i̯u/ > /jy/')
@@ -221,14 +227,14 @@ def toWestFrisian(word, pos='', **kwargs):
     # /or/ > /oə̯/
     # /r/ retained only in open syllables OR if not followed by another obstruent
     word.multisub(
-        patterns=[fr'(?<=ˈ)or(?![{obstruents}])', r'(?<=ˈ)or'],
+        patterns=[fr'(?<=ˈ)or(?![{OBSTRUENTS}])', r'(?<=ˈ)or'],
         repls=['oə̯r', 'oə̯'],
         syl_type='ALL',
         description='/or/ > /oə̯(r)/'
     )
 
     # Stressed /u/ lengthens before /NC/
-    word.sub(f'ˈu(?=[nŋ][{consonants}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')
+    word.sub(f'ˈu(?=[nŋ][{CONSONANTS}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')
     # Stressed /u/ lengthens before /ɣ/
     word.sub(f'ˈu(?=ɣ)', 'ˈuː', description='Stressed /u/ lengthens before /ɣ/')
     
@@ -334,10 +340,10 @@ def toNorthFrisian(word, pos='', **kwargs):
     if word.in_region(NorthFrisianIslands):
         # Unstressed vowels reduce to /ə/
         word.multisub(
-            patterns=[rf'(?<!ˈ)[{vowels}](?!ː|(.?̯)|̃)', r'ə+'],
+            patterns=[rf'(?<!ˈ)[{VOWELS}](?!ː|(.?̯)|̃)', r'ə+'],
             repls=[r'ə', 'ə'],
             description='Unstressed vowels reduce to /ə/')
-    if 'ADJ' in word.pos:
+    if ADJECTIVE_TAG in word.pos:
         word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
     word.sub('aː', 'ɔː')
     if not word.in_region(NorthFrisianIslands):
@@ -390,7 +396,7 @@ def toNorthFrisian(word, pos='', **kwargs):
     if word.in_region(NorthFrisianIslands):
         word.sub('(?<!̯)ə$', '', description='Loss of final schwa')
     else:
-        if 'VERB' not in word.pos:
+        if VERB_TAG not in word.pos:
             word.sub('ə$', '', description='Loss of final schwa')
     
     # Insular: Schwa epenthesis before final /rɣ/ > /rəɣ/
@@ -402,8 +408,8 @@ def toNorthFrisian(word, pos='', **kwargs):
 
     # Mainland: intervocalic /ɣ/ > /w/~/j/
     if not word.in_region(NorthFrisianIslands):
-        word.sub(rf'(?<=[{vowels}ː̯])ɣ(?=ˈ?[{vowels}])', 'w', exception=['[yʏiɪ]ː?w'], description='Intervocalic /ɣ/ > /w/')
-        word.sub(rf'(?<=[{vowels}ː̯])ɣ(?=ˈ?[{vowels}])', 'j', description='Intervocalic /ɣ/ > /j/ following front vowels')
+        word.sub(rf'(?<=[{VOWELS}ː̯])ɣ(?=ˈ?[{VOWELS}])', 'w', exception=['[yʏiɪ]ː?w'], description='Intervocalic /ɣ/ > /w/')
+        word.sub(rf'(?<=[{VOWELS}ː̯])ɣ(?=ˈ?[{VOWELS}])', 'j', description='Intervocalic /ɣ/ > /j/ following front vowels')
     word.sub('w', 'v')
 
     # /ɣ̥/ > /ç/ after front vowels
@@ -426,20 +432,20 @@ def toNorthFrisian(word, pos='', **kwargs):
         word.sub('sk(?=ˈ?[ij])', 'ʃ', description='Insular North Frisian: /sk/ > /ʃ/ before /i/ only')
         
         # Postvocalic /d/ > /ð/, postvocalic but not intervocalic /ð~θ/ > /ɾ/
-        word.sub(rf'([{vowels}][ː̯]*)d', r'\1ð', description='Postvocalic /d/ > /ð/')
+        word.sub(rf'([{VOWELS}][ː̯]*)d', r'\1ð', description='Postvocalic /d/ > /ð/')
         # /ðj/ > /j/
         word.sub('ðj', 'j')
-        word.sub(rf'([{vowels}][ː̯]*)[ðθ](?=[^ˈ{vowels}]|$)', r'\1ɾ', description='Non-intervocalic /ð~θ/ > /ɾ/')
+        word.sub(rf'([{VOWELS}][ː̯]*)[ðθ](?=[^ˈ{VOWELS}]|$)', r'\1ɾ', description='Non-intervocalic /ð~θ/ > /ɾ/')
         
         # /oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/
         word.sub('oː(?=[rɾln])', 'ua̯', description='/oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/')
         
         # /r/ in syllable coda before an obstruent > /x/
-        word.sub_syl(rf'r(?=[{obstruents}]$)', 'ʁ̥', syl_type='CLOSED', description='/r/ in coda before obstruents > /ʀ̥/')
+        word.sub_syl(rf'r(?=[{OBSTRUENTS}]$)', 'ʁ̥', syl_type='CLOSED', description='/r/ in coda before obstruents > /ʀ̥/')
 
         # Postvocalic /r/ is vocalized to /ɐ/
         word.multisub(
-            patterns=[fr'ər(?=$|[{consonants}]|ə$)', rf'([{vowels}][ː̯]?)r(?=$|[{consonants}]|ə$)', 'ɐə', 'a̯ɐ'],
+            patterns=[fr'ər(?=$|[{CONSONANTS}]|ə$)', rf'([{VOWELS}][ː̯]?)r(?=$|[{CONSONANTS}]|ə$)', 'ɐə', 'a̯ɐ'],
             repls=['ɐ', r'\1ɐ', 'ɐ', 'a̯'],
             description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
@@ -452,7 +458,7 @@ def toNorthFrisian(word, pos='', **kwargs):
         word.sub('sk', 'ʃ')
 
     # Voiceless consonants following stressed vowels become voiced (similar to Danish and North Low Saxon)
-    word.sub(rf'([{vowels}]ː?([{vowels}]̯)?)t(?!$|[{consonants}])', r'\1d', description='/t/ > /d/ after stressed vowels')
+    word.sub(rf'([{VOWELS}]ː?([{VOWELS}]̯)?)t(?!$|[{CONSONANTS}])', r'\1d', description='/t/ > /d/ after stressed vowels')
     
     # /eː/ > /iː/ in open syllables
     word.sub_syl('eː', 'iː', syl_type='OPEN', description='/eː/ > /iː/ in open syllables')

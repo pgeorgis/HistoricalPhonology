@@ -1,7 +1,9 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from histphon.constants import VERB_TAG
 from histphon.reconstruction import Lect
 
 
@@ -71,11 +73,11 @@ def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
     word.sub(r'([nŋ])[kɡ]([td])', r'\1\2', description='Consonant cluster reduction')
 
     #Loss of final -(u/i/e)s nominative suffix
-    #if word.pos != 'VERB':
+    #if VERB_TAG not in word.pos:
     #    word.sub('(?<=[ʊɪe])s$', '', description='Loss of nominative -(u/i/e)s suffix')
 
     #Loss of final /-t/ suffix
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('t$', '', description='Loss of final /-t/ suffix in 3SG verbs')
 
     #Loss of vowel nasalization

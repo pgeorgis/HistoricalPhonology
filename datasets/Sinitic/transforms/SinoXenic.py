@@ -1,10 +1,13 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.EarlySinitic import MiddleChinese
+
+from histphon.constants import VOWELS
 from histphon.reconstruction import Lect
-from histphon.constants import vowels
+
 
 def MC2Korean(word, **kwargs):
     word.set_stage('Sino-Korean')
@@ -102,7 +105,7 @@ def MC2Japanese(word, reading='KAN', **kwargs):
     )
     
     # /ɸ/ lost between vowels
-    word.sub(fr'(?=[{vowels}])ɸ(?=[{vowels}])', '', description='/ɸ/ lost between vowels')
+    word.sub(fr'(?=[{VOWELS}])ɸ(?=[{VOWELS}])', '', description='/ɸ/ lost between vowels')
     
     # Go-on: EMC /a~æ/ > /e/
     if reading == 'GO':

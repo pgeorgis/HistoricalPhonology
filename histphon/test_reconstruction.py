@@ -1,14 +1,18 @@
 import argparse
+import logging
 import os
 import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+
 import editdistance
-import logging
 import pandas as pd
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
-from histphon.constants import ALT_FORM_SEP_CH, IRREGULAR_CH, LOANWORD_CH, TRANSCRIPTION_SEP_CH
+from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
+                                LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
+                                TRANSCRIPTION_SEP_CH)
 from histphon.reconstruction import Lect
 from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.ipaTools import normalize_ipa_ch
@@ -58,23 +62,15 @@ class ReconstructionFile:
         with open(input_file, 'r') as f:
             contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in f.readlines()])
 
-        # Designate header and identify indices of concept, part of speech, and ancestral variety columns
+        # Designate header and identify indices of concept, part of speech, morphology, and ancestral variety columns
         header = contents[0]
-        try:
-            concept_i = header.index('CONCEPT')
-        except ValueError:
-            raise ValueError(f'Error: <CONCEPT> column not found in {input_file}')
         columns = header.split(sep)
-        pos_regex = re.compile(r'^\s*P(art)? *Of? *S(peech)?\s*$', re.IGNORECASE)
-        pos = any(pos_regex.match(c.strip()) for c in columns)
-        if pos:
-            pos_i = 0
-            for c in columns:
-                if pos_regex.match(c):
-                    pos_i += columns.index(c)
-                    break
-        else:
-            pos_i = None
+        try:
+            concept_i = columns.index(CONCEPT_LABEL)
+        except ValueError:
+            raise ValueError(f'Error: <{CONCEPT_LABEL}> column not found in {input_file}')
+        pos_i = columns.index(PART_OF_SPEECH_LABEL) if PART_OF_SPEECH_LABEL in columns else None
+        morph_i = columns.index(MORPH_LABEL) if MORPH_LABEL in columns else None
         ancestor_i = []
         for ancestor in ancestors:
             if ancestor in columns:
@@ -93,10 +89,8 @@ class ReconstructionFile:
         for line in contents[1:]:  # from 1 onwards = starting from line after header
             line = line.split(sep)
             concept = line[concept_i]
-            if pos:
-                pos_tag = line[pos_i].strip()
-            else:
-                pos_tag = ''
+            pos_tag = line[pos_i].strip() if pos_i else ""
+            morph_tag = line[morph_i].strip() if morph_i else ""
             etyma = {}
             for ancestor, ancestor_idx in zip(ancestors, ancestor_i):
                 if ancestor_idx is None:
@@ -132,7 +126,8 @@ class ReconstructionFile:
                                 phonForms = map(preprocess_reflex, phonForms)
                                 phonForms = map(normalize_ipa_ch, phonForms)
                                 orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
-                                test_data[(concept, ancestor, etymonOrth, etymonPhon, oldestEtymon, pos_tag)][lang].extend(zip(orthForms, phonForms))
+                                key = (concept, ancestor, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag)
+                                test_data[key][lang].extend(zip(orthForms, phonForms))
         return test_data
 
     def test(self, tips, log_outdir=None, **kwargs):
@@ -178,13 +173,20 @@ def test_forms(lect_name,
         consonants = set()
         vowels = set()
         ancestor_data = {
-            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag):value for 
-            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag), value in test_data.items() if ancestor_i == ancestor
+            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag): value for 
+            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag), value in test_data.items() if ancestor_i == ancestor
         }
         for key, data in ancestor_data.items():
-            concept, _, etymonOrth, etymonPhon, oldestEtymon, pos_tag = key
+            concept, _, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag = key
             if lect_name in data:                
-                reflex = lect.reflex(etymonPhon, etymon=oldestEtymon, start_from=ancestor, pos=pos_tag, concept=concept)
+                reflex = lect.reflex(
+                    etymonPhon,
+                    etymon=oldestEtymon,
+                    start_from=ancestor,
+                    pos=pos_tag,
+                    morph=morph_tag,
+                    concept=concept,
+                )
                 hyp = reflex.form
                 refs = data[lect_name]
                 orthRefs, phonRefs = zip(*refs)

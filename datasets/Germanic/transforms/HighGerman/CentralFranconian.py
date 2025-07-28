@@ -1,20 +1,24 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants, fricatives
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
-from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
-from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
+from datasets.Germanic.transforms.HighGerman.HighFranconian import \
+    StandardGerman
+from datasets.Germanic.transforms.HighGerman.HighGerman import (
+    EarlyNewHighGerman, toNewHighGerman)
 from datasets.Germanic.transforms.regions import CentralRhine, NorthRhine
+from histphon.constants import (PRONOUN_TAG, VERB_TAG, CONSONANTS, fricatives,
+                                VOWELS)
+from histphon.reconstruction import Lect
 
 
 def toCentralFranconian(word, pos='', **kwargs):
     word.set_stage('Central Franconian')
 
     # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')    
+    word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')    
 
     # /ei̯/ > /eː/
     word.sub('[eɛ]i̯', 'eː')
@@ -51,7 +55,7 @@ def toCentralFranconian(word, pos='', **kwargs):
     word.sub('xs', 's', description='/xs/ > /ss/ > /s/')
 
     # Intervocalic /ŋɡ/ simplifies to /ŋ/
-    word.sub(rf'([{vowels}][ː̯]*)ŋɡ(?=ˈ?[{vowels}])', r'\1ŋ', description='Intervocalic /ŋɡ/ simplifies to /ŋ/')
+    word.sub(rf'([{VOWELS}][ː̯]*)ŋɡ(?=ˈ?[{VOWELS}])', r'\1ŋ', description='Intervocalic /ŋɡ/ simplifies to /ŋ/')
     
     # /x/ > /ɕ/ except adjacent to back vowels
     word.set_rule(
@@ -100,7 +104,7 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub('^ɣ', 'j', description='/ɣ/ > /j/ in initial position')
 
     # Loss of /-n/ on verbal infinitives
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('n$', '', exception=['[ː̯]ə$'], description='Loss of verbal /-n/ suffix following consonantal stems')
         word.sub('(?<=[ː̯])ən$', 'n',description='Verbal /-en/ suffix > /-n/ following vowel stems')
 
@@ -108,7 +112,7 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub('a[uʊ]̯', 'ɔʊ̯', description='/au̯/ > /ɔʊ̯/')
 
     # Word-final /iː, uː/ > /eɪ̯, aʊ̯/
-    if "PRON" not in word.pos:
+    if PRONOUN_TAG not in word.pos:
         word.multisub(
             patterns=['iː$', 'uː$'],
             repls=['eɪ̯', 'ɔʊ̯'],
@@ -116,7 +120,7 @@ def toRipuarian(word, pos='', **kwargs):
         )
 
     # Open vowels lengthened in monosyllabic words ending in a lenis fricative
-    word.sub_nsyl(rf'([{vowels}])(?=[vz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[vz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis fricative')
+    word.sub_nsyl(rf'([{VOWELS}])(?=[vz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[vz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis fricative')
 
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     # /d, t/ > /ɡ, k/ following /n/ or historically high vowels
@@ -163,7 +167,7 @@ def toRipuarian(word, pos='', **kwargs):
 
     # Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda (unsure: with compensatory lengthening of previous vowel?)
     word.multisub(
-        patterns=[rf'([{vowels}])ː?ʀ?([xɕʃ])([td]̥?)$', r'([xɕʃ])([td]̥?)$', '̯ː'], 
+        patterns=[rf'([{VOWELS}])ː?ʀ?([xɕʃ])([td]̥?)$', r'([xɕʃ])([td]̥?)$', '̯ː'], 
         repls=[r'\1ː\2', r'\1', '̯'], 
         description='Clusters /xt, ʃt/ reduce to /x, ʃ/ in coda with compensatory lengthening')
     
@@ -174,7 +178,7 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub('iə̯', 'eː', description='/iə̯/ > /eː/')
     
     # /l/ > /ɫ/ in syllable coda
-    word.sub_syl(rf'l(?!.*[{vowels}])', r'ɫ', description='/l/ > /ɫ/ in syllable coda')
+    word.sub_syl(rf'l(?!.*[{VOWELS}])', r'ɫ', description='/l/ > /ɫ/ in syllable coda')
 
     # /aʀ/ > /ɛʀ/ except before dental consonants (shared with Low Franconian)
     word.sub(r'aʀ(?![tdʦszn])', 'ɛʀ', description='/aʀ/ > /ɛʀ/ except before dental consonants')
@@ -183,7 +187,7 @@ def toRipuarian(word, pos='', **kwargs):
     word.sub('ɛʀ(?=[tdʦszn])', 'ɛː', description='/ɛʀ/ > /ɛː/ before dental consonants')
 
     # /V(ː)ʀN/ > /VːN/
-    word.sub(rf'([{vowels}])ː?ʀ(?=[n])', r'\1ː', description='/V(ː)ʀN/ > /VːN/')
+    word.sub(rf'([{VOWELS}])ː?ʀ(?=[n])', r'\1ː', description='/V(ː)ʀN/ > /VːN/')
     # R-vocalization
     word.sub('əʀ', 'ɐ', description='R-vocalization')
 
@@ -198,7 +202,7 @@ def toLuxembourgish(word, pos='', **kwargs):
 
     # /ʋ/ > /v/~/w/
     word.multisub(
-        patterns=[fr'(?<=[{consonants}])ʋ', 'ʋ'],
+        patterns=[fr'(?<=[{CONSONANTS}])ʋ', 'ʋ'],
         repls=[r'w', 'v'],
         description='/ʋ/ > /v/~/w/'
     )
@@ -225,7 +229,7 @@ def toLuxembourgish(word, pos='', **kwargs):
 
     # Diphthongization of long vowels /iː, uː, oː/ > /æːɪ̯, ɑʊ̯~æːʊ̯, əʊ̯/
     # some only before dentals or word boundary
-    if "PRON" not in word.pos:
+    if PRONOUN_TAG not in word.pos:
         word.multisub(
             patterns=['yːj?', 'iː(?=[tdʦszɕʑn]|$)', 'iː', 'uː(?=[tdʦszɕʑn]|$)', 'uː', 'oː(?=[tdʦszɕʑn]|$)', 'ɛː|æː(?!.̯)', 'øː'],
             repls=['øʏ̯', 'eːɪ̯', 'ɛɪ̯', 'æːʊ̯', 'ɑʊ̯', 'əʊ̯', 'ɜɪ̯', 'ɜɪ̯'],
@@ -260,7 +264,7 @@ def toLuxembourgish(word, pos='', **kwargs):
     )
 
     # Open vowels lengthened in monosyllabic words ending in a lenis obstruent
-    word.sub_nsyl(rf'([{vowels}])(?=[bdɡvz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[bdɡvz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis obstruent')
+    word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡvz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[bdɡvz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis obstruent')
 
     # /ɑː/ > /uə̯/ before fricatives(?)
     word.sub(rf'ɑː(?=[{fricatives}])', 'uə̯', description='/ɑː/ > /uə̯/ before fricatives', uncertain=True)
@@ -269,8 +273,8 @@ def toLuxembourgish(word, pos='', **kwargs):
     word.multisub(
         patterns=[
             'əʀ',
-            rf'([{vowels}])ː?ʀə?',
-            rf'([{vowels}]̯)ʀə?',
+            rf'([{VOWELS}])ː?ʀə?',
+            rf'([{VOWELS}]̯)ʀə?',
             r'([ɑ])ːɐə?'
                   ],
         repls=[
@@ -291,7 +295,7 @@ def toLuxembourgish(word, pos='', **kwargs):
     # /ɛD, eD, ɑɪ̯D/ > /əD/
     word.sub('([ɛe]|ɑɪ̯)(?=[tdʦsʃzn])', 'ə', description='/ɛD, eD, ɑɪ̯D/ > /əD/')
     # Intervocalic /nd/ simplifies to /n/
-    word.sub(rf'([{vowels}][ː̯]*)nd(?=ˈ?[{vowels}])', r'\1n', description='Intervocalic /nd/ simplifies to /n/')
+    word.sub(rf'([{VOWELS}][ː̯]*)nd(?=ˈ?[{VOWELS}])', r'\1n', description='Intervocalic /nd/ simplifies to /n/')
 
     return word
 

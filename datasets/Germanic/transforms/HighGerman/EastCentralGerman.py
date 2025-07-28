@@ -1,14 +1,19 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import plosives, liquids, nasals
-from phonUtils.phonTransforms import regressiveVoicingAssimilation
+from datasets.Germanic.transforms.HighGerman.HighFranconian import \
+    StandardGerman
+from datasets.Germanic.transforms.HighGerman.HighGerman import (
+    EarlyNewHighGerman, toNewHighGerman)
+from datasets.Germanic.transforms.regions import (EastCentralGermany,
+                                                  EasternEurope, EastPrussia,
+                                                  Poland)
+from histphon.constants import PLURAL_TAG, CONSONANTS, OBSTRUENTS, VOWELS
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants, obstruents
-from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman
-from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
-from datasets.Germanic.transforms.regions import EastCentralGermany, EasternEurope, Poland, EastPrussia
+from phonUtils.initPhoneData import liquids, nasals, plosives
+from phonUtils.phonTransforms import regressiveVoicingAssimilation
 
 
 def toEastCentralGerman(word, pos='', **kwargs):
@@ -18,7 +23,7 @@ def toEastCentralGerman(word, pos='', **kwargs):
     if not word.in_region(EastPrussia):
         # /β, b, v/ merged to /b/ word-finally, elsewhere /ʋ/
         word.multisub(
-            patterns=['β$', 'β', rf'([{vowels}ː̯̃][lr]?)b(?=[{vowels}ː̯̃ˈ])'],
+            patterns=['β$', 'β', rf'([{VOWELS}ː̯̃][lr]?)b(?=[{VOWELS}ː̯̃ˈ])'],
             repls=['b', 'ʋ', r'\1ʋ'],
             description='/β, b, ʋ/ merged to /b/ word-finally, elsewhere /ʋ/'
         )
@@ -32,7 +37,7 @@ def toEastCentralGerman(word, pos='', **kwargs):
     word.sub('ei̯', 'ai̯')
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([{vowels}])(?=[bdɡzl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡzl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /ø(ː)/ and /y(ː)/ unround to /e(:), i():)/
     unround_patterns =['øː', 'ø(?!ː|.̯)', 'y(?!̯)']
@@ -65,7 +70,7 @@ def toEastCentralGerman(word, pos='', **kwargs):
         # /l/ darkens to /ɫ/
         word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
         # Loss of gemination
-        word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+        word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     return word
 
@@ -74,7 +79,7 @@ def toYiddish(word, pos='', **kwargs):
     word.set_stage('Yiddish')
 
     # /ɛ/ > /a/ before /rC/ in closed syllables
-    word.sub_syl(rf'ɛ(?=[ʀr][{consonants}])', 'a', split_affricate=True, illegal_onset=['ts'], description='/ɛ/ > /a/ before /rC/ in closed syllables')
+    word.sub_syl(rf'ɛ(?=[ʀr][{CONSONANTS}])', 'a', split_affricate=True, illegal_onset=['ts'], description='/ɛ/ > /a/ before /rC/ in closed syllables')
 
     # Final /ə/ is dropped, triggers loss of final obstruent devoicing as it was no longer clear which final obstruents were devoiced
     word.end_rule('final obstruent devoicing')
@@ -103,11 +108,11 @@ def toYiddish(word, pos='', **kwargs):
 
     # /ə/ dropped between a fricative and stop or nasal
     #word.sub(fr'(?<=[^mnŋ][{obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
-    oral_obstruents = ''.join(set(obstruents) - set(nasals))
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
     word.multisub(
         patterns=[
             fr'([{oral_obstruents}ʀ][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])',
-            fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$',
+            fr'(?<=[{OBSTRUENTS}])([{nasals.union(liquids)}])$',
         ],
         repls=[r'\1\2', r'\1̩'],
         description='/ə/ dropped between an oral obstruent and a sonorant'
@@ -157,14 +162,14 @@ def toWymysorys(word, pos='', **kwargs):
     word.set_stage("Wymysorys")
 
     # Final /ə/ is dropped in plurals
-    if 'PL' not in word.pos:
+    if PLURAL_TAG not in word.morph:
         word.sub('ə$', '', description='Final /ə/ is dropped except in plurals')
     else:
         word.sub('ə$', 'a', description='Final plural /-ə/ suffix > /-a/')
 
     # /ɛi̯C, ɛi̯/ > /aC, ai̯/
     word.multisub(
-        patterns=[f'ɛi̯(?=[{consonants}])', 'ɛi̯'],
+        patterns=[f'ɛi̯(?=[{CONSONANTS}])', 'ɛi̯'],
         repls=['a', 'ai̯'],
         description='/ɛi̯C, ɛi̯/ > /aC, ai̯/'
     )
@@ -241,7 +246,7 @@ def toUpperSaxon(word, **kwargs):
     word.set_stage('Upper Saxon')
     
     # Postvocalic /ɡ̊/ > /ɣ/ > /x/
-    word.sub(fr'([{vowels}][ː̯]?[rʀl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
+    word.sub(fr'([{VOWELS}][ː̯]?[rʀl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
     # /x/ > /χ/
     word.sub('x', 'χ')
     # /oː/ > /uː/
@@ -254,7 +259,7 @@ def toUpperSaxon(word, **kwargs):
 
     # Binnendeutsche Konsonantenschwächung: all plosives become (voiceless) lenes
     word.multisub(
-        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{vowels}])', 'k(?!ʰ)', 'ɡ̊?'],
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'k(?![ˈʰ{VOWELS}])', 'k(?!ʰ)', 'ɡ̊?'],
         repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊'],
         description="Binnendeutsche Konsonantenschwächung: plosives become (voiceless) lenes"
     )
@@ -264,7 +269,7 @@ def toUpperSaxon(word, **kwargs):
     
     # Stressed vowels lengthen in open syllables
     word.sub_syl(
-        rf'(ˈ[{vowels}])$', r'\1ː',
+        rf'(ˈ[{VOWELS}])$', r'\1ː',
         syl_type='OPEN',
         split_affricate=True,
         illegal_onset=['ts', 'lʋ'], # treat affricate /ʦ/ as belonging to two separate syllables /t.s/
@@ -272,12 +277,12 @@ def toUpperSaxon(word, **kwargs):
     )
 
     # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+    word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     # Stressed vowels lengthen before /r/ in coda
-    word.sub_syl(rf'(ˈ[{vowels}])(?=[rʀ])', r'\1ː', syl_type='CLOSED', description='Vowels lengthen before /r/ in coda')
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?=[rʀ])', r'\1ː', syl_type='CLOSED', description='Vowels lengthen before /r/ in coda')
     # Stressed (non-high) vowels lengthen before /lD/ in coda
-    word.sub_syl(rf'(ˈ[{vowels}])(?=l[dt])', r'\1ː', syl_type='CLOSED', exception=['[iuɪʊ]ːl[dt]'], description='Vowels lengthen before /lD/ in coda')
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?=l[dt])', r'\1ː', syl_type='CLOSED', exception=['[iuɪʊ]ːl[dt]'], description='Vowels lengthen before /lD/ in coda')
 
     # /ɔː/ > /oː/
     word.sub('ɔː', 'oː')
@@ -305,7 +310,7 @@ def toUpperSaxon(word, **kwargs):
     word.sub('ʀ', 'ʁ̞')
     # Postvocalic /ʁ̞/ > /Vˤ/
     word.multisub(
-        patterns=['əʁ̞', rf'(?<=̯)ʁ̞(?!ˈ?[{vowels}])', rf'([{vowels}]ː?)ʁ̞'],
+        patterns=['əʁ̞', rf'(?<=̯)ʁ̞(?!ˈ?[{VOWELS}])', rf'([{VOWELS}]ː?)ʁ̞'],
         repls=['oˤ', r'oˤ', r'\1ˤ'],
         description='Postvocalic /ʁ̞/ > /Vˤ/'
     )
@@ -326,7 +331,7 @@ def toUpperSaxon(word, **kwargs):
     
     # /ən/ reduces to /n̩/
     word.multisub(
-        patterns=['ŋɡ̊ən', rf'([{vowels}]ː?ˤ?)ən', 'ən'],
+        patterns=['ŋɡ̊ən', rf'([{VOWELS}]ː?ˤ?)ən', 'ən'],
         repls=['ŋɡ̊ə', r'\1n', 'n̩'],
         description='/ən/ reduces to /n̩~n~ə/'
     )
@@ -336,11 +341,11 @@ def toUpperSaxon(word, **kwargs):
     word.sub('(?<=[mn])(n̩|m̩)', '', description='Syllabic /n̩/ dropped following /m, n/')
 
     # # Final /ə/ is dropped on nouns, not adjectives
-    # if 'NOUN' in word.pos and 'PL' not in word.pos:
+    # if NOUN_TAG in word.pos and PLURAL_TAG not in word.morph:
     #     word.sub('ə$', '', description='Final /ə/ is dropped from nouns', uncertain=True)
 
     # /l/ becomes syllabic in coda after obstruents
-    word.sub_syl(rf'([{obstruents}])l$', r'\1l̩', syl_type='CLOSED', description='/l/ becomes syllabic in coda after obstruents')
+    word.sub_syl(rf'([{OBSTRUENTS}])l$', r'\1l̩', syl_type='CLOSED', description='/l/ becomes syllabic in coda after obstruents')
 
     # Loss of final /n/ after diphthongs
     word.sub(rf'(?<=̯)n$', '', description='Loss of postvocalic final /n/')

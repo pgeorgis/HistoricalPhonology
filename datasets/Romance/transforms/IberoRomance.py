@@ -2,13 +2,16 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import degeminate
-from histphon.constants import vowels
-from histphon.reconstruction import Lect, Dialect
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
-from datasets.Romance.transforms.regions import Iberia, WesternIberia, Galicia, Portugal, Brazil
+from datasets.Romance.transforms.regions import (Brazil, Galicia, Iberia,
+                                                 Portugal, WesternIberia)
+from histphon.constants import VERB_TAG, VOWELS
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.phonTransforms import degeminate
+
 
 def IberianRomance(word, **kwargs):
 
@@ -74,7 +77,7 @@ def IberianRomance(word, **kwargs):
 
     #Metathesis: /rɛ/ > /ɛr/ word-finally after non-continuants, stress also shifts
     #Stress in verbs shifts to penultimate syllable
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'^(.*)ˈ(.+)(?=[eai]re$)', r'\1\2ˈ', description='Stress in verbs shifts to penultimate syllable')
         word.multisub(
             patterns=[r'^(.*)ˈ([aɔ])(.*[^aei])re$', r'^(.*)ˈ([ieɛ])(.*[^aei])re$'],
@@ -283,7 +286,7 @@ def Iberian2Spanish(word, **kwargs):
             "pɫˈuːmãː", # FEATHER <plūmam>
             "prˈɛtiʊ̃ː", # PRICE <pretium>
         ],
-        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{vowels}][ː̯]*)d'],
+        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{VOWELS}][ː̯]*)d'],
         repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð'],
         source=ProtoRomance,
         description='Learned borrowing from Latin into Old Spanish'
@@ -350,7 +353,7 @@ def Iberian2Spanish(word, **kwargs):
     word.sub(r'([^w]ˈ)eʃ', r'\1ex', description='/ʃ/ > /x/')
     word.sub('ʃ', 's', description='/ʃ/ > /s/ elsewhere')
 
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         #how else to access that the verb would have had /ɛ/ > /je/ in root,
         #since distinction between /ɛ/ and /e/ would have been lost already in unstressed syllables?
         # e.g. llevar, from levare, earlier conjugated forms lievo, lievas, etc. /lj/ > /ʎ/ and influences other forms; later >llevar, llevo, llevas, etc.
@@ -392,7 +395,7 @@ def Iberian2Spanish(word, **kwargs):
     word.sub('i$', 'e', description='Word-final /i/ > /e/')
 
     #Vowel inversion in certain -er verbs
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
 
     #Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/
@@ -603,7 +606,7 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     word.set_stage('Old Portuguese')
 
     # Verbal infinitives /-ir/ > /-er/ if any preceded by consonant except /n/, or /Cɾ/
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub(r'([^ɾ][^naeɛioɔu])ˈiɾ$', r'\1ˈeɾ', description='Verbal infinitives: /-ir/ > /-er/')
 
     #Word-final /ŋ/ undergoes lenition to nasal glides /w̃/ or /j̃/ after non-high vowels

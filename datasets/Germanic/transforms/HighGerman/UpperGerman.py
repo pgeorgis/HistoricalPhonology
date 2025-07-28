@@ -1,14 +1,19 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import plosives, liquids, nasals
+from datasets.Germanic.transforms.HighGerman.HighFranconian import \
+    StandardGerman
+from datasets.Germanic.transforms.HighGerman.HighGerman import (
+    EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
+from datasets.Germanic.transforms.regions import (Alsace, Austria, Bavaria,
+                                                  Swabia, Switzerland)
+from histphon.constants import (PRONOUN_TAG, VERB_TAG, CONSONANTS, OBSTRUENTS,
+                                VOWELS)
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.initPhoneData import liquids, nasals, plosives
 from phonUtils.phonTransforms import degeminate
-from histphon.reconstruction import Lect, Dialect
-from histphon.constants import vowels, consonants, obstruents
-from datasets.Germanic.transforms.HighGerman.HighGerman import EarlyNewHighGerman, toNewHighGerman, GermanRVocalization
-from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman
-from datasets.Germanic.transforms.regions import Switzerland, Alsace, Swabia, Bavaria, Austria
 
 
 def toBavarian(word, pos='', **kwargs):
@@ -26,7 +31,7 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('z̥?', 's', description='/z/ merged with /s/')
 
     # Loss of final unstressed vowels
-    word.sub(rf'(?<!ˈ)[{vowels}]$', '', description='Loss of final unstressed vowels')
+    word.sub(rf'(?<!ˈ)[{VOWELS}]$', '', description='Loss of final unstressed vowels')
 
     # Bavarian diphthong shifts
     word.multisub(
@@ -66,7 +71,7 @@ def toBavarian(word, pos='', **kwargs):
     # Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/
     # Exception is word-initial /k/ when a vowel follows
     word.multisub(
-        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'^kʰ?(?![ˈʰ{vowels}])', '(?<!^)k', 'ɡ̊?'],
+        patterns=['p͡f', 'pʰ?|b̥?', 'tʰ?|d̥?', rf'^kʰ?(?![ˈʰ{VOWELS}])', '(?<!^)k', 'ɡ̊?'],
         repls=['b̥͡v̥', 'b̥', 'd̥', 'ɡ̊', 'ɡ̊', 'ɡ̊'],
         description="Voiceless (fortis) /p, t, k/ and voiced (lenis) plosives /b, d, g/ merged as /b̥, d̥, ɡ̊/"
     )
@@ -74,30 +79,30 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('^kʰ?', 'kʰ', description='Initial /k/ is aspirated')
 
     # Intervocalic /b̥/ > /β/
-    word.sub(rf'([{vowels}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{vowels}])', r'\1β', description='Intervocalic /b̥/ > /β/')
+    word.sub(rf'([{VOWELS}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{VOWELS}])', r'\1β', description='Intervocalic /b̥/ > /β/')
 
     # Unstressed vowels dropped between an oral obstruent and a nasal
-    oral_obstruents = ''.join(set(obstruents) - set(nasals))
-    word.sub(fr'([{oral_obstruents}][̥̊]?)[{vowels}]([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
+    word.sub(fr'([{oral_obstruents}][̥̊]?)[{VOWELS}]([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
              description='Unstressed vowels dropped between an oral obstruent and a sonorant')
     # Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
     word.sub('(?<!ŋ)(ɡ̊)+n̩?$', 'ŋ', description='Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/') 
     # Final /b̥n/ > /b̥m/ > /m/
     word.sub('(b̥|β)n̩?$', 'm', description='Final /b̥n, βn̩/ > /b̥m/ > /m/') 
-    word.sub(fr'([{obstruents}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
+    word.sub(fr'([{OBSTRUENTS}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
     # /nf/ > /mf/
     word.sub('nf', 'mf')
     # Syllabic /n̩/ vocalized to /a/ after velars and word-medially
     word.sub(fr'([kɡx]̊?)n̩', r'\1a', 'Syllabic /n̩/ vocalized to /a/ after velars')
     word.sub(fr'n̩(?!$)', r'a', 'Syllabic /n̩/ vocalized to /a/ word-medially')
     # Loss of gemination except intervocalically
-    word.sub(rf'([pbtdkɡfvszʃxmnlr][̥̊]?)\1(?!ˈ?[{vowels}])', r'\1', description='Loss of gemination except intervocalically')
+    word.sub(rf'([pbtdkɡfvszʃxmnlr][̥̊]?)\1(?!ˈ?[{VOWELS}])', r'\1', description='Loss of gemination except intervocalically')
 
     # Loss of word-final /n/ after vowels
-    word.sub(rf'([{vowels}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
+    word.sub(rf'([{VOWELS}][ː̯̃]*)n$', r'\1', description='Loss of word-final /n/ after vowels')
     
     # Loss of final post-vocalic /ç/
-    word.sub(rf'([{vowels}][ː̯̃]*)ç$', r'\1', description='Loss of final post-vocalic /ç/')
+    word.sub(rf'([{VOWELS}][ː̯̃]*)ç$', r'\1', description='Loss of final post-vocalic /ç/')
 
     # Postvocalic (but not intervocalic) /r/ is vocalized to /a/
     word.transform(GermanRVocalization, target='ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
@@ -105,7 +110,7 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('[ɑa]ɐ', 'ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
 
     # /l/ > /j/ in syllable coda
-    word.sub_syl(rf'([{vowels}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')
+    word.sub_syl(rf'([{VOWELS}][ː̯]?)l+', r'\1j', syl_type='CLOSED', description='/l/ > /j/ in syllable coda')
 
     # /ɒj/ > /oj/
     word.sub('ɒj', 'oj')
@@ -126,7 +131,7 @@ def toAlemannic(word, pos='', **kwargs):
     word.sub('ə$', '', description='Loss of final schwa')
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([{vowels}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')
@@ -147,7 +152,7 @@ def toSwabian(word, **kwargs):
     # /ɑ/ > /a/
     word.sub('ɑ', 'a')
     # /uː/ > /au̯/
-    if "PRON" not in word.pos:
+    if PRONOUN_TAG not in word.pos:
         word.sub('uː', 'au̯')
     # /au̯/ > /ao̯/
     word.sub('au̯', 'ao̯')
@@ -163,11 +168,11 @@ def toSwabian(word, **kwargs):
     word.sub('[ɛe]i̯', 'ɔe̯')
 
     # /iː/ > /ae̯/
-    word.sub(rf'iː(?![{vowels}]|[ɡ])', 'əi̯', description='/iː/ > /əi̯/')
+    word.sub(rf'iː(?![{VOWELS}]|[ɡ])', 'əi̯', description='/iː/ > /əi̯/')
     # /y/ unrounds to /i/
     word.sub('y', 'i', description='/y/ unrounds to /i/')
     # (former /yː/ >) /iː/ > /ae̯/
-    word.sub(rf'iː(?![{vowels}]|[ɡ])', 'ae̯', description='/iː/ > /ae̯/')
+    word.sub(rf'iː(?![{VOWELS}]|[ɡ])', 'ae̯', description='/iː/ > /ae̯/')
     # /ø/ unrounds to /e/
     word.sub('ø', 'e', description='/ø/ unrounds to /e/')
 
@@ -202,7 +207,7 @@ def toSwabian(word, **kwargs):
     word.sub('ən', 'a', description='/ən/ > /a/')
     # /əl/ > /l̩/
     word.multisub(
-        patterns=[rf'(?<=[{vowels}̯ː])əl$', 'əl$'],
+        patterns=[rf'(?<=[{VOWELS}̯ː])əl$', 'əl$'],
         repls=['l', 'l̩'],
         description='/əl/ > /l̩~l/'
     )
@@ -214,7 +219,7 @@ def toSwabian(word, **kwargs):
 
     # Stressed short vowels lengthen in open syllables (New High German)
     word.sub_syl(
-        rf'(ˈ[{vowels}])(?=$)',
+        rf'(ˈ[{VOWELS}])(?=$)',
         r'\1ː',
         exception=[r'(ː([ʦŋ]|.̥?͡))'],
         syl_type='OPEN',
@@ -222,11 +227,11 @@ def toSwabian(word, **kwargs):
     )
 
     # /n/ lost in syllable coda with compensatory lengthening
-    word.sub(rf'([{vowels}])ː?n$', r'\1ː', description='/n/ lost in syllable coda with compensatory lengthening')
-    word.sub_syl(rf'([{vowels}])ː?n(?=s)', r'\1ː', use_context=True, description='/n/ lost in syllable coda with compensatory lengthening')
+    word.sub(rf'([{VOWELS}])ː?n$', r'\1ː', description='/n/ lost in syllable coda with compensatory lengthening')
+    word.sub_syl(rf'([{VOWELS}])ː?n(?=s)', r'\1ː', use_context=True, description='/n/ lost in syllable coda with compensatory lengthening')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     # /n/ > /m/ before labials
     word.sub('n(?=[fvpb])', 'm', description='/n/ > /m/ before labials')
@@ -267,7 +272,7 @@ def toAlsatian(word, pos='', **kwargs):
     )
 
     # Loss of /-n/ on verbal infinitives
-    if word.pos == 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
 
     # /ɛi̯, ei̯/ > /ai̯/
@@ -287,7 +292,7 @@ def toAlsatian(word, pos='', **kwargs):
     word.sub('uə̯', 'yə̯')
     
     # /VxC/ > /VːxC/
-    word.sub(rf'([{vowels}])(?=x(?!x)[{consonants}])', r'\1ː', description='/VxC/ > /VːxC/')
+    word.sub(rf'([{VOWELS}])(?=x(?!x)[{CONSONANTS}])', r'\1ː', description='/VxC/ > /VːxC/')
     
     # /x/ > /ç/ > /ʃ/ after front vowels
     word.set_rule(patterns=[r'([iyæe](ə?̯)?)x'], repls=[r'\1ʃ'], description='/x/ > /ç/ > /ʃ/ after front vowels')
@@ -300,7 +305,7 @@ def toAlsatian(word, pos='', **kwargs):
     word.sub('ŋɡ̊', 'ŋ')
 
     # Intervocalic /b̥, ɡ̊/ > /ʋ/
-    word.sub(rf'([{vowels}][ː̯̃]*)(b̥|ɡ̊)(?=ˈ?[{vowels}])', r'\1ʋ', description='Intervocalic /b̥, ɡ̊/ > /ʋ/')
+    word.sub(rf'([{VOWELS}][ː̯̃]*)(b̥|ɡ̊)(?=ˈ?[{VOWELS}])', r'\1ʋ', description='Intervocalic /b̥, ɡ̊/ > /ʋ/')
 
     # /yə̯/ > /ʊː/
     word.sub('yə̯', 'ʊː')
@@ -311,7 +316,7 @@ def toAlsatian(word, pos='', **kwargs):
     word.sub('au̯ʋ?', 'ɔːi̯')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants) + ['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS) + ['b̥', 'd̥', 'ɡ̊'], description='Loss of gemination')
 
     # /r/ > /ʁ/
     word.sub('r', 'ʁ')
@@ -415,7 +420,7 @@ def toSwissGerman(word, pos='', **kwargs):
     word.sub('oː(?=[rl])', 'ɒː', description='/oː/ > /ɒː/ before /r, l/')
     
     # Loss of final /-n/ in unstressed syllable
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('n$', '', 'Loss of final /-n/ on verbal infinitives')
     else:
         word.sub(r'(ə|i̯)n$', r'\1', description='Loss of final /-n/')

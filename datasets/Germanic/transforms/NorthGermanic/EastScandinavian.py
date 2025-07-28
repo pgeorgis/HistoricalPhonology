@@ -1,15 +1,21 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.initPhoneData import plosives, fricatives, liquids, nasals, velar
-from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants, obstruents, sonorants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
-from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import ProtoNorse, toOldNorse, toLateOldNorse
-from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import toModernNorwegian
 from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
-from datasets.Germanic.transforms.regions import ContinentalScandinavia, EastScandinavia, WestScandinavia
+from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
+    ProtoNorse, toLateOldNorse, toOldNorse)
+from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
+    toModernNorwegian
+from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
+                                                  EastScandinavia,
+                                                  WestScandinavia)
+from histphon.constants import CONSONANTS, OBSTRUENTS, SONORANTS, VOWELS
+from histphon.reconstruction import Lect
+from phonUtils.initPhoneData import (fricatives, liquids, nasals, plosives,
+                                     velar)
 
 
 def toDanish(word, **kwargs):
@@ -17,7 +23,7 @@ def toDanish(word, **kwargs):
     word.set_stage(old_danish) # ~ c. 1000
 
     # Intervocalic /lj/ > /ll/
-    word.sub(rf'([{vowels}][ː̯]*)lj(?=ˈ?[{vowels}])', r'\1ll', description='Intervocalic /lj/ > /ll/')
+    word.sub(rf'([{VOWELS}][ː̯]*)lj(?=ˈ?[{VOWELS}])', r'\1ll', description='Intervocalic /lj/ > /ll/')
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
@@ -49,21 +55,21 @@ def toDanish(word, **kwargs):
     )
 
     # Short vowels in stressed open syllables become long
-    word.sub_syl(rf'(ˈ[{vowels}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
 
     # Most unstressed vowels reduced to schwa, 11th to 14th centuries,
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+    word.sub(rf'(?<!ˈ)[{VOWELS}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
 
     # Danish lenition/occlusive weakening, c. 1375
     # /p, t, k/ following long stressed vowels become voiced
     # /ɣ/ becomes a glide, either /j/ or /w/ depending on preceding vowel
     word.multisub(
-        patterns=[rf'([aeiøœɪʏɛæ]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
-                  rf'([ɑɒɐɔouʌʊy]ː([{vowels}]̯)?)ɣ(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː([{vowels}]̯)?)p(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː([{vowels}]̯)?)t(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː([{vowels}]̯)?)k(?=$|[{sonorants}l])',
-                  rf'([{vowels}]ː([{vowels}]̯)?)ʦ',
+        patterns=[rf'([aeiøœɪʏɛæ]ː([{VOWELS}]̯)?)ɣ(?=$|[{SONORANTS}l])',
+                  rf'([ɑɒɐɔouʌʊy]ː([{VOWELS}]̯)?)ɣ(?=$|[{SONORANTS}l])',
+                  rf'([{VOWELS}]ː([{VOWELS}]̯)?)p(?=$|[{SONORANTS}l])',
+                  rf'([{VOWELS}]ː([{VOWELS}]̯)?)t(?=$|[{SONORANTS}l])',
+                  rf'([{VOWELS}]ː([{VOWELS}]̯)?)k(?=$|[{SONORANTS}l])',
+                  rf'([{VOWELS}]ː([{VOWELS}]̯)?)ʦ',
                   ],
         repls=[r'\1j', r'\1w', r'\1b', r'\1d', r'\1ɣ', r'\1ʣ'],
         exception=['wj'],
@@ -75,8 +81,8 @@ def toDanish(word, **kwargs):
     if not word.in_region(WestScandinavia):
         # Postvocalic single /ʋ, d, ɡ~ɣ/ lenited to /w, ð, j~w/
         word.multisub(
-            patterns=[rf'([{vowels}][ː̯̃ˀ]?)ʋ(?!v)',
-                    rf'([{vowels}][ː̯̃ˀ]?)d(?!d)',
+            patterns=[rf'([{VOWELS}][ː̯̃ˀ]?)ʋ(?!v)',
+                    rf'([{VOWELS}][ː̯̃ˀ]?)d(?!d)',
                     rf'([aeiøœɪyʏɛæ][ː̯̃ˀ]?l?)ɣ(?!ɣ)',
                     rf'([ɑɒɐɔouʌʊ][ː̯̃ˀ]?[lr]?)ɣ(?!ɣ)'],
             repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
@@ -97,7 +103,7 @@ def toDanish(word, **kwargs):
     word.sub('hj', 'j')
 
     # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Dano-Norwegian
     if word.in_region(WestScandinavia):
@@ -111,13 +117,13 @@ def toDanish(word, **kwargs):
         # TODO should add word.undo() for reversing a sound change
         word.if_inhistory(
             stage=old_danish,
-            hist_patterns=[rf"ˈ[{vowels}]+ː[ptkʦɣ]"],
+            hist_patterns=[rf"ˈ[{VOWELS}]+ː[ptkʦɣ]"],
             patterns=[
-                rf"(ˈ[{vowels}]+ː)b",
-                rf"(ˈ[{vowels}]+ː)d",
-                rf"(ˈ[{vowels}]+ː)[ɡɣ]",
-                rf"(ˈ[{vowels}]+ː)ʣ",
-                rf"(ˈ[{vowels}]+ː)[jw]",
+                rf"(ˈ[{VOWELS}]+ː)b",
+                rf"(ˈ[{VOWELS}]+ː)d",
+                rf"(ˈ[{VOWELS}]+ː)[ɡɣ]",
+                rf"(ˈ[{VOWELS}]+ː)ʣ",
+                rf"(ˈ[{VOWELS}]+ː)[jw]",
             ],
             repls=[
                 r"\1p",
@@ -165,10 +171,10 @@ def toDanish(word, **kwargs):
     # Short vowel with sonorant coda: (C)VS > (C)VˀS
     word.set_rule(
         patterns=[
-            rf'(ˈ[{vowels}])ː?([{consonants}])(?!\2)([{consonants}])',
-            rf'(ˈ[{vowels}])ː([{consonants}])(?!ˀ)',
-            rf'(ˈ[{vowels}])ː([{vowels}]̯)',
-            rf'(ˈ[{vowels}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{consonants}])',
+            rf'(ˈ[{VOWELS}])ː?([{CONSONANTS}])(?!\2)([{CONSONANTS}])',
+            rf'(ˈ[{VOWELS}])ː([{CONSONANTS}])(?!ˀ)',
+            rf'(ˈ[{VOWELS}])ː([{VOWELS}]̯)',
+            rf'(ˈ[{VOWELS}][ː̯]?)([mnŋlrʁjwvʋðzɣ][̞ˠ]*)([{CONSONANTS}])',
             #rf'(ˈ[{vowels}]̯?)([mnŋlrjwvð])$',
             ],
         repls=[
@@ -180,23 +186,23 @@ def toDanish(word, **kwargs):
             ],
         syl_type='ALL',
         # /s/ in coda never triggers stød
-        exception=['[sʦʣpbtdkɡ]ˀ', rf'ˀs(?=[{consonants}])', rf'ˀ[ʦʣ]'],
+        exception=['[sʦʣpbtdkɡ]ˀ', rf'ˀs(?=[{CONSONANTS}])', rf'ˀ[ʦʣ]'],
         description='Heavy stressed syllables develop stød'
     )
     # Long final vowels also develop stød
-    word.sub(rf'(ˈ[{vowels}])ː$', r'\1ˀ', description='Long final vowels develop stød')
+    word.sub(rf'(ˈ[{VOWELS}])ː$', r'\1ˀ', description='Long final vowels develop stød')
 
     # Loss of any voiced plosives or fricatives in post-stød complex coda
-    word.sub_syl(rf'(?<=[{consonants}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
+    word.sub_syl(rf'(?<=[{CONSONANTS}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
 
     # /ə/ inserted between obstruent and final sonorant
-    word.sub(fr'(?<=[{obstruents}])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
+    word.sub(fr'(?<=[{OBSTRUENTS}])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # /ow/ > /u/ before a consonant
-    word.sub(fr'ow(?=ˀ?[{consonants}])', 'u', description='/ow/ > /u/ before a consonant')
+    word.sub(fr'ow(?=ˀ?[{CONSONANTS}])', 'u', description='/ow/ > /u/ before a consonant')
 
     # Loss of gemination
-    word.sub(fr'([{consonants}])(ˀ)?\1', r'\1\2', description='Loss of gemination')
+    word.sub(fr'([{CONSONANTS}])(ˀ)?\1', r'\1\2', description='Loss of gemination')
 
     # Lengthening of stressed short vowels in open syllables
     #word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
@@ -238,7 +244,7 @@ def toDanish(word, **kwargs):
     word.sub('r', 'ʁ', description='skarre-R: /r/ > /ʁ/')
     # Postvocalic /ʁ/ is vocalized to /ɐ̯/
     word.multisub(
-        patterns=['əʁ', rf'([{vowels}][ː̯ˀ]?)ʁ'],
+        patterns=['əʁ', rf'([{VOWELS}][ː̯ˀ]?)ʁ'],
         repls=['ɐ', r'\1ɐ'],
         description='Postvocalic /ʁ/ is vocalized to /ɐ/')
 
@@ -257,7 +263,7 @@ def toDanish(word, **kwargs):
     # Cluster reduction
     word.multisub(
         patterns=[fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)',
-                  fr'[ʦʣ]̥?(?=[{consonants}])',
+                  fr'[ʦʣ]̥?(?=[{CONSONANTS}])',
                   'nd̥',
                   ],
         repls=[r'\1', r's', 'n'],
@@ -375,7 +381,7 @@ def toModernSwedish(word, **kwargs):
     word.set_stage('Modern Swedish')
 
     # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{vowels}])([{consonants}])(?=$|[{vowels}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # /ʨ, ʥ/ undergo lenition to /ɕ, ʝ/
     word.multisub(
@@ -408,7 +414,7 @@ def toModernSwedish(word, **kwargs):
     # Swedish complementary quality in stressed syllables
     # Stressed vowels must either be long and followed by a single consonant, else short and followed by a geminate consonant or cluster
     # Single consonants become geminated in stressed syllables after short vowels
-    word.sub(fr'(ˈ[{vowels}])([{consonants}])(?![{consonants}])', r'\1\2\2', description='Single consonants become geminated in stressed syllables after short vowels')
+    word.sub(fr'(ˈ[{VOWELS}])([{CONSONANTS}])(?![{CONSONANTS}])', r'\1\2\2', description='Single consonants become geminated in stressed syllables after short vowels')
 
     # Short high and mid vowels vowels laxen and/or centralize
     word.multisub(

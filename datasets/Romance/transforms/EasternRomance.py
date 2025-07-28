@@ -1,24 +1,27 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.phonTransforms import degeminate
-from histphon.constants import vowels, consonants
+from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
+                                                      ProtoRomance)
+from histphon.constants import CONSONANTS, VOWELS
 from histphon.reconstruction import Lect
-from datasets.Romance.transforms.EarlyRomance import ContinentalRomance, ProtoRomance
+from phonUtils.phonTransforms import degeminate
+
 
 def EasternRomance(word, **kwargs):
     word.set_stage('Eastern Romance')
 
     #/β/ > /w/ post-vocalically, > /v/ elsewhere
     word.multisub(
-        patterns=[f'(?<=[{vowels}ː̯])β', 'β'],
+        patterns=[f'(?<=[{VOWELS}ː̯])β', 'β'],
         repls=['w', 'v'],
         description='/β/ > /w/ post-vocalically, > /v/ elsewhere'
     )
 
     # Word-final unstressed vowel lost after /w/ (?)
-    word.sub(f'w[{vowels}]$', 'w', description='Word-final unstressed vowel lost after /w/')
+    word.sub(f'w[{VOWELS}]$', 'w', description='Word-final unstressed vowel lost after /w/')
 
     # /ʊw/ > /o/ (needed for <ploaie>)
     word.sub('ʊw', 'o', uncertain=True)
@@ -32,7 +35,7 @@ def EasternRomance(word, **kwargs):
     #/ɪ, ɛ, ɔ, ʊ/ > /e, e, o, u/
     word.multisub(
         patterns=[
-            'ˈɪ(?!.[jiɪ])', r'(ˈ.*)ɪ', rf'ɪ(?=ŋ|[^{vowels}]*j)',
+            'ˈɪ(?!.[jiɪ])', r'(ˈ.*)ɪ', rf'ɪ(?=ŋ|[^{VOWELS}]*j)',
             'ɪ', 'ɛ', 'ɔ', 'ʊ'],
         repls=['ˈe', r'\1i', 'i',
                'e', 'e', 'o', 'u'],
@@ -236,7 +239,7 @@ def ERomance2Romanian(word, **kwargs):
     word.sub('u$', '', exception=['[^aeəiɨou]{3,}$', '[^aeəiɨou̯]r$'], description='Loss of final /u/')
 
     #/i/ > /ɨ/ before nasals in complex coda
-    word.sub(rf'i([mnɲŋ][{consonants}])(?=$|[{consonants}])', r'ɨ\1', description='/i/ > /ɨ/ before nasals in complex coda')
+    word.sub(rf'i([mnɲŋ][{CONSONANTS}])(?=$|[{CONSONANTS}])', r'ɨ\1', description='/i/ > /ɨ/ before nasals in complex coda')
 
     #Final /i, j/ palatalizes preceding consonant
     word.sub('(?<![aeiɨou])[ij]$', 'ʲ', description='Final /i, j/ palatalizes preceding consonant')

@@ -1,23 +1,26 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
-from phonUtils.initPhoneData import fricatives, nasals
-from histphon.constants import vowels, consonants 
-from histphon.reconstruction import Lect
+from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
+                                                        toLateWestGermanic)
 from datasets.Germanic.transforms.regions import NorthSea
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic, toLateWestGermanic
+from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PLURAL_TAG, VERB_TAG,
+                                CONSONANTS, VOWELS, FRICATIVES)
+from histphon.reconstruction import Lect
+from phonUtils.initPhoneData import nasals
 
 
 def IngvaeonicUmlaut(word):
     # Umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
     word.set_rule(
         patterns=[
-            rf'ɑ(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'ɔ(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'o(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'u(̃)?(?=ː?[{consonants}]*(i(?!̯)|j))',
-            rf'ɑu̯(?=[{consonants}]*(i(?!̯)|j))'
+            rf'ɑ(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
+            rf'ɔ(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
+            rf'o(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
+            rf'u(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
+            rf'ɑu̯(?=[{CONSONANTS}]*(i(?!̯)|j))'
             ],
         repls=[r'æ\1', r'œ\1', r'ø\1', r'y\1', r'øy̯'],
         id='Germanic umlaut',
@@ -30,9 +33,9 @@ def IngvaeonicUmlaut(word):
 
 def i_suffixLoss(word):
     # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
-    if 'NOUN' in word.pos and 'PL' not in word.pos:
+    if NOUN_TAG in word.pos and PLURAL_TAG not in word.morph:
         word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
-                exception=[rf'[^{vowels}ː̯rlx][{consonants}]$'],
+                exception=[rf'[^{VOWELS}ː̯rlx][{CONSONANTS}]$'],
                 description='Loss of /-i/ suffix from singular nouns'
     )
     return word
@@ -45,7 +48,7 @@ def toIngvaeonic(word, pos='', **kwargs):
     word.sub('ui', 'i̯uː')
 
     # Loss of /-i/ suffix from non-nouns and adjectives
-    if 'NOUN' not in word.pos and 'ADJ' not in word.pos:
+    if NOUN_TAG not in word.pos and ADJECTIVE_TAG not in word.pos:
         word.sub('i$', '', description='Loss of /-i/ suffix')
 
     # /o/ > /u/ adjacent to /w/
@@ -57,7 +60,7 @@ def toIngvaeonic(word, pos='', **kwargs):
 
     # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
     # with nasalization and compensatory lengthening of the preceding vowel
-    word.sub(fr'ː?[{nasals}]([{fricatives}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+    word.sub(fr'ː?[{nasals}]([{FRICATIVES}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
     return word
 
@@ -77,10 +80,10 @@ def toAngloFrisian(word, pos='', **kwargs):
     )
 
     # /j/ is lost following two consonants
-    word.sub(rf'(?<=[{consonants}])([{consonants}])j', r'\1', description='/j/ is lost following two consonants')
+    word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
 
     # Verbs: /ijɑn/ > /iɑn/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('ijɑn$', 'iɑn', description='Verbs: /ijɑn/ > /iɑn/')
 
     # /xs/ > /ks/
@@ -98,9 +101,9 @@ def toAngloFrisian(word, pos='', **kwargs):
     # NB: needs to apply at least twice (for "ash")
     for i in range(2):
         word.multisub(
-            patterns=[rf'ɑ(?!$|ː?([{consonants}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
+            patterns=[rf'ɑ(?!$|ː?([{CONSONANTS}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
             repls=['æ'],
-            exception=[rf'(æː?([{consonants}])\2)', 'æː?[mnŋ]'],
+            exception=[rf'(æː?([{CONSONANTS}])\2)', 'æː?[mnŋ]'],
             description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')
 
     # /ɑ̃ː, ɑːN/ merged with /õː, oːN/
@@ -113,8 +116,8 @@ def toAngloFrisian(word, pos='', **kwargs):
     word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 
     # Long vowels are shortened in unstressed syllables
-    word.sub(fr'(?<!ˈ)([{vowels}]+̃?)ː(?!̯)', r'\1',
-             exception=[rf'ˈ[{vowels}]̯[{vowels}](?!ː)'], # prevent shortening long diphthongs
+    word.sub(fr'(?<!ˈ)([{VOWELS}]+̃?)ː(?!̯)', r'\1',
+             exception=[rf'ˈ[{VOWELS}]̯[{VOWELS}](?!ː)'], # prevent shortening long diphthongs
              description='Long vowels are shortened in unstressed syllables')
 
     # # Subsequent loss of word-final /æ/, /ɑ/ and /ɑ̃/
@@ -133,9 +136,9 @@ def toAngloFrisian(word, pos='', **kwargs):
     # Fricatives voiced intervocalically /v, ð, z/, else voiceless /f, θ, s/
     word.set_rule(
         patterns=[
-            rf'([{vowels}][̯̃ː]*r?)f(?=ˈ?[{vowels}])',
-            rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])',
-            rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])',
+            rf'([{VOWELS}][̯̃ː]*r?)f(?=ˈ?[{VOWELS}])',
+            rf'([{VOWELS}][̯̃ː]*r?)θ(?=ˈ?[{VOWELS}])',
+            rf'([{VOWELS}][̯̃ː]*r?)s(?=ˈ?[{VOWELS}])',
             'z̥',
             'z$',
             'ð$',

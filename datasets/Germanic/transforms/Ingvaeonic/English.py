@@ -1,16 +1,21 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
+from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
+    ProtoIngvaeonic, toAngloFrisian)
+from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
+    OldWestNorse
+from datasets.Germanic.transforms.regions import (America, Anglia, Canada,
+                                                  NorthSea, Scotland)
+from histphon.constants import (FEMININE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
+                                CONSONANTS, OBSTRUENTS, VOWELS)
+from histphon.loanwords import loanword_source
+from histphon.reconstruction import Dialect, Lect
 from phonUtils.initPhoneData import liquids, nasals
 from phonUtils.phonTransforms import degeminate
-from histphon.constants import vowels, consonants, obstruents
-from histphon.reconstruction import Lect, Dialect
-from histphon.loanwords import loanword_source
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, toAngloFrisian
-from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import OldWestNorse
-from datasets.Germanic.transforms.regions import NorthSea, Anglia, Scotland, America, Canada
 
 
 @loanword_source
@@ -26,7 +31,7 @@ def toOldEnglish(word, **kwargs):
 
     word.modify_rule(
         id='Germanic umlaut',
-        add_patterns=[rf'ɑ(?=ː?[{consonants}]*(i(?!̯)|j))'],
+        add_patterns=[rf'ɑ(?=ː?[{CONSONANTS}]*(i(?!̯)|j))'],
         add_repls=['æ'],
     )
 
@@ -54,21 +59,21 @@ def toOldEnglish(word, **kwargs):
     word.sub('i̯uː', 'yː') 
 
     # /-ɑ/ suffix is lost on feminine nouns
-    if 'FEM' in word.pos and 'NOUN' in word.pos:
+    if FEMININE_TAG in word.morph and NOUN_TAG in word.pos:
         word.sub('ɑ$', '', description='/-ɑ/ suffix is lost on feminine nouns')
-    elif 'NOUN' in word.pos:
+    elif NOUN_TAG in word.pos:
         word.sub('u$', '', description='/-u/ suffix is lost')
     # Resulting illicit final clusters resolved
     word.multisub(
-        patterns=[rf'([{obstruents}])([θðβvf])$', rf'([θðβfvpbtdɡ])(?!n)([{consonants}])$'],
+        patterns=[rf'([{OBSTRUENTS}])([θðβvf])$', rf'([θðβfvpbtdɡ])(?!n)([{CONSONANTS}])$'],
         repls=[r'\1\2e', r'\1e\2'],
-        exception=[rf'([{consonants}])e\1$', '(?<![ptkbdɡ])[ptkbdɡ]el$'],
+        exception=[rf'([{CONSONANTS}])e\1$', '(?<![ptkbdɡ])[ptkbdɡ]el$'],
         description='Resulting final clusters resolved'
     )
 
     # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
-    word.sub(rf'æ(?=[{consonants}]*([ɑoɔuʊ]))', 'ɑ',
-             exception=[rf'ɑ([{consonants}])\1'],
+    word.sub(rf'æ(?=[{CONSONANTS}]*([ɑoɔuʊ]))', 'ɑ',
+             exception=[rf'ɑ([{CONSONANTS}])\1'],
              description='Old English /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable')
 
     # Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels and /j/
@@ -78,8 +83,8 @@ def toOldEnglish(word, **kwargs):
             r'([æeɛiɪyʏj]ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪyʏj])',
             r'([æeɛiɪyʏj]ː?)x', r'x(?=ˈ?[æeɛiɪyʏj])',
             r'kk(?=ˈ?[æeɛiɪyʏj])',
-            rf'([æeɛiɪyʏj]ː?)kk(?![{obstruents}])',
-            rf'([æeɛiɪyʏj]ː?)k(?![{obstruents}])',
+            rf'([æeɛiɪyʏj]ː?)kk(?![{OBSTRUENTS}])',
+            rf'([æeɛiɪyʏj]ː?)k(?![{OBSTRUENTS}])',
             r'k(?=ˈ?[æeɛiɪyʏj])',
         ],
         repls=[r'\1ʝʝ', r'ʝʝ', r'\1ʝ', r'ʝ', r'\1ç', r'ç', r'ʧʧ', r'\1ʧʧ', r'\1ʧ', r'ʧ'],
@@ -96,7 +101,7 @@ def toOldEnglish(word, **kwargs):
         word.sub('ʝʝ[æei]?$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
 
     # Verbs: /iɑn/ > /ɑn/
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         word.sub('iɑn$', 'ɑn', description='Verbs: /iɑn/ > /ɑn/')
 
     # Denasalization of vowels
@@ -114,16 +119,16 @@ def toOldEnglish(word, **kwargs):
 
     # /sk, sʧ(i)/ > /ʃ/
     word.multisub(
-        patterns=[rf'^s[kʧ](i(ˈ?[{vowels}]|$))?', # word initial
+        patterns=[rf'^s[kʧ](i(ˈ?[{VOWELS}]|$))?', # word initial
                   rf's[kʧ]i?$', # word final
-                  rf's[kʧ]i?(?=ˈ?[{vowels}])'], # word medial
+                  rf's[kʧ]i?(?=ˈ?[{VOWELS}])'], # word medial
         repls=['ʃ', 'ʃ', 'ʃʃ'],
         description='/sk, sʧ(i)/ > /ʃ(ʃ)/'
     )
 
     # /β/ merged with /v/ intervocalically, /f/ elsewhere
     word.multisub(
-        patterns=[rf'([{vowels}ɫl][̯̃ː]*)[fβv](?=ˈ?[{vowels}n])', r'^[fβv]', rf'[fβv](?!n)(?=$|[{consonants}])'],
+        patterns=[rf'([{VOWELS}ɫl][̯̃ː]*)[fβv](?=ˈ?[{VOWELS}n])', r'^[fβv]', rf'[fβv](?!n)(?=$|[{CONSONANTS}])'],
         repls=[r'\1v', 'f', 'f'],
         description='/β/ merged with /v/ intervocalically, /f/ elsewhere'
     )
@@ -132,14 +137,14 @@ def toOldEnglish(word, **kwargs):
     word.sub('ʝ', 'j')
 
     # Stressed diphthongs lengthen if followed by only a single consonant
-    word.sub_syl(rf'(ˈ[{vowels}])(?!̯)(?=([{vowels}]̯)([{consonants}])?([{consonants}]̩)?($|[{vowels}]))',
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?!̯)(?=([{VOWELS}]̯)([{CONSONANTS}])?([{CONSONANTS}]̩)?($|[{VOWELS}]))',
              r'\1ː',
              syl_type='ALL',
              use_context=True,
              description='Stressed diphthongs lengthen in open syllables or when followed by a single consonant')
 
     # Clusters /rs, rn/ > /rr/
-    word.sub(rf'r[sn](?!$|[^ˈ{vowels}])', 'rr', description='Intervocalic clusters /rs, rn/ > /rr/')
+    word.sub(rf'r[sn](?!$|[^ˈ{VOWELS}])', 'rr', description='Intervocalic clusters /rs, rn/ > /rr/')
 
     # /md/ > /nd/
     word.sub('md', 'nd')
@@ -165,11 +170,11 @@ def toOldEnglish(word, **kwargs):
     )
 
     # /ɣ/ lost in syllable coda before another consonant, with compensatory lengthening
-    word.sub_syl(rf'([{vowels}][ː̯]?)ɣ(?=[{consonants}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
+    word.sub_syl(rf'([{VOWELS}][ː̯]?)ɣ(?=[{CONSONANTS}])', r'\1ː', syl_type='CLOSED', description='/ɣ/ lost in syllable coda before another consonant, with compensatory lengthening')
 
     # /ɣ/ > /ɡ/ in all positions, ~10th century
     # [ɣ] remains as an allophone of /ɡ/ intervocalically and word finally
-    word.sub(f'([{vowels}][ː̯]*)?ɣ(?![{vowels}̥̥̊]|$)', r'\1ɡ', description='/ɣ/ > /ɡ/ except intervocalically and word finally')
+    word.sub(f'([{VOWELS}][ː̯]*)?ɣ(?![{VOWELS}̥̥̊]|$)', r'\1ɡ', description='/ɣ/ > /ɡ/ except intervocalically and word finally')
 
     # Unstressed vowel reduction
     # In unstressed syllables, only three vowels, /ɑ e u/, were distinguished.[5] Here /æ, e, i/ were reduced to /e/; /ɑ, o/ were reduced to /ɑ/, and /u/ remained. Unstressed /e, u/ were sometimes pronounced as [i, o], as in hāliġ and heofon.
@@ -185,7 +190,7 @@ def toOldEnglish(word, **kwargs):
 
     # /l/ darkens in syllable coda
     word.multisub(
-        patterns=[rf'([{vowels}][^lɫ]*)(l+)'],
+        patterns=[rf'([{VOWELS}][^lɫ]*)(l+)'],
         repls=[lambda m: m.group(1) + 'ɫ' * len(m.group(2))],
         syl_type='CLOSED',
         description='/l/ darkens in syllable coda',
@@ -196,13 +201,13 @@ def toOldEnglish(word, **kwargs):
 
     # Intervocalic and intertonic /h/ lost
     word.multisub(
-        patterns=[rf'([{vowels}]ː?)h(?=[{vowels}])'],
+        patterns=[rf'([{VOWELS}]ː?)h(?=[{VOWELS}])'],
         repls=[r'\1'],
         description='Intervocalic /h/ lost'
     )
     # Hiatus resolution
     word.multisub(
-        patterns=['eu', '[ɑæ]ː?ɑ(?!̯)', rf'([{vowels}]ː?)([{vowels}])(?!̯)'],
+        patterns=['eu', '[ɑæ]ː?ɑ(?!̯)', rf'([{VOWELS}]ː?)([{VOWELS}])(?!̯)'],
         repls=['iːy̯', 'æːɑ̯', r'\1'],
         description='Hiatus resolution'
     )
@@ -232,7 +237,7 @@ def toMiddleEnglish(word, pos='', **kwargs):
     # OLD NORSE BORROWINGS
     borrowing_patterns = ['ɛ(?!ː)']
     borrowing_repls = ['e']
-    if 'VERB' in word.pos:
+    if VERB_TAG in word.pos:
         # -n infinitive suffix restored upon borrowing
         borrowing_patterns.append("$")
         borrowing_repls.append("n")
@@ -256,21 +261,21 @@ def toMiddleEnglish(word, pos='', **kwargs):
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(
-        fr'([{obstruents}])([{"".join(liquids.union(nasals))}])$',
+        fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$',
         r'\1e\2',
         description='Insert /e/ to break up illegal consonant clusters at end of words',
         immediate=True
     )
 
     # /θ/ > /ð/ in pronouns only
-    if 'PRON' in word.pos:
+    if PRONOUN_TAG in word.pos:
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
 
     # Lengthening of stressed short vowels in open syllables
-    word.sub_syl(rf'ˈ([{vowels}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
+    word.sub_syl(rf'ˈ([{VOWELS}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
 
     # Loss of gemination
-    word.transform(degeminate, phones=list(consonants), description='Loss of gemination')
+    word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     # Diphthong smoothing
     word.multisub(
@@ -281,7 +286,7 @@ def toMiddleEnglish(word, pos='', **kwargs):
 
     # Intervocalic /ɣ/ > /j, w/
     word.multisub(
-        patterns=[rf'([iɪyʏeɛøœaæ][ː̯]*)ɣ(?=ˈ?[{vowels}])', rf'([{vowels}][ː̯]*)ɣ(?=ˈ?[{vowels}])'],
+        patterns=[rf'([iɪyʏeɛøœaæ][ː̯]*)ɣ(?=ˈ?[{VOWELS}])', rf'([{VOWELS}][ː̯]*)ɣ(?=ˈ?[{VOWELS}])'],
         repls=[r'\1j', r'\1w'],
         description='Intervocalic /ɣ/ > /j, w/'
     )
@@ -294,13 +299,13 @@ def toMiddleEnglish(word, pos='', **kwargs):
     )
 
     # Middle English stressed vowel changes
-    word.sub(f'ˈɑː(?![{consonants}]*ɑ)', 'ˈɔː', description='Stressed /ɑː/ > /ɔː/') # unless followed by /ɑ/ in the next syllable, e.g. <name>
+    word.sub(f'ˈɑː(?![{CONSONANTS}]*ɑ)', 'ˈɔː', description='Stressed /ɑː/ > /ɔː/') # unless followed by /ɑ/ in the next syllable, e.g. <name>
     word.sub('ˈ[æɑ](?!j|i̯)', 'ˈa', description='Stressed /æ, ɑ/ merged to /a/')
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/') # happens again, separate from Old English
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ > /i(ː)/')
 
     # Most unstressed vowels reduced to schwa
-    word.sub(rf'(?<!ˈ)[{vowels}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+    word.sub(rf'(?<!ˈ)[{VOWELS}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
     
     return word
 
@@ -309,7 +314,7 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
     word.set_stage('Late Middle English') # (c. 1400)
 
     # Verbal /-ən/ suffix (infinitive, plural conjugations) reduces to /-ə/
-    if word.pos in 'VERB':
+    if VERB_TAG in word.pos:
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
     # Loss of word-final schwa
@@ -424,7 +429,7 @@ def toBritishEnglish(word, pos='', **kwargs):
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[rf'([{vowels}]ː)ɹ', r'əɹ', '[ʌɐɛ]ɹ', rf'([{vowels}])ɹ', r'(?<=̯)ɹ'],
+        patterns=[rf'([{VOWELS}]ː)ɹ', r'əɹ', '[ʌɐɛ]ɹ', rf'([{VOWELS}])ɹ', r'(?<=̯)ɹ'],
         repls=[r'\1əɹ', r'ə', 'ɜː', r'\1ː', r''],
         description='/ɹ/ lost post-vocalically and causes compensatory lengthening of stressed vowels')
 
@@ -476,10 +481,10 @@ def toAmericanEnglish(word, **kwargs):
         word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
 
     # Intervocalic /t, d/ > /ɾ/ (not before stressed vowels)
-    word.sub(rf'([{vowels}]̯?)[td](?=[{vowels}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
+    word.sub(rf'([{VOWELS}]̯?)[td](?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
 
     # /t/ glottalization in syllable coda
-    word.sub_syl(f'(?<![{obstruents}nm])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
+    word.sub_syl(f'(?<![{OBSTRUENTS}nm])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
 
     return word
 
@@ -501,7 +506,7 @@ def toScots(word, pos='', **kwargs):
     word.sub(r'[aɑ](?!ː)', 'a', description='Short /a/ merged with /ɑ/')
 
     # /l~ɫ/ > /w/ in syllable coda before another consonant
-    word.sub_syl(rf'([{vowels}][^wlɡ]*)[lɫ]+(?=[^ˈ{vowels}]|$)',
+    word.sub_syl(rf'([{VOWELS}][^wlɡ]*)[lɫ]+(?=[^ˈ{VOWELS}]|$)',
                  r'\1w',
                  syl_type='CLOSED',
                  use_context=True,

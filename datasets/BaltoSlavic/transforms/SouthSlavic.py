@@ -2,12 +2,16 @@ import os
 import re
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.phonTransforms import finalDevoicing, shiftStress
-from histphon.constants import consonants
-from histphon.reconstruction import Lect, Dialect
-from transforms.CommonSlavic import CommonSlavic, TransformYers, slavic_devoice_dict
+from transforms.CommonSlavic import (CommonSlavic, TransformYers,
+                                     slavic_devoice_dict)
 from transforms.regions import Croatia, Serbia
+
+from histphon.constants import CONSONANTS
+from histphon.reconstruction import Dialect, Lect
+from phonUtils.phonTransforms import finalDevoicing, shiftStress
+
 
 def toSouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
@@ -51,7 +55,7 @@ def toSouthSlavic(word, **kwargs):
 
     # Syllabification of /r, l/
     word.set_rule(
-        patterns=[r'([rl])([̂̌])(?!̩)', rf'([{consonants}]r)([̂̌]*[{consonants}])'],
+        patterns=[r'([rl])([̂̌])(?!̩)', rf'([{CONSONANTS}]r)([̂̌]*[{CONSONANTS}])'],
         repls=[r'\1̩\2', r'\1̩\2'],
         description='Syllabification of /r, l/'
     )
@@ -439,10 +443,10 @@ def toShtokavianChakavian(word, **kwargs):
         word.sub_nsyl('([̂̌])ː', r'\1', n_syl=1, op='>', description='Neoacute accent shortened in polysyllabic words')
 
     # /lC/ > /wC/ in syllable coda
-    word.sub_syl(f'l(?=[{consonants}])', 'w', description='/lC/ > /wC/ in syllable coda')
+    word.sub_syl(f'l(?=[{CONSONANTS}])', 'w', description='/lC/ > /wC/ in syllable coda')
 
     # /Vw/ > /uː/
-    word.set_rule(patterns=[rf'[aəiou]([̂̌])ː?w(?=[{consonants}])'], repls=[r'u\1ː'], immediate=True, description='/VwC/ > /uːC/')
+    word.set_rule(patterns=[rf'[aəiou]([̂̌])ː?w(?=[{CONSONANTS}])'], repls=[r'u\1ː'], immediate=True, description='/VwC/ > /uːC/')
 
     # Falling tones added to unaccented monosyllabic words
     word.sub_nsyl(r'(?<![̀́̂̌])([aeɛiou̩]̃?)(?!.*[̀́̂̌])', r'\1̂', n_syl=1, op='=', description='Falling tones added to unaccented monosyllabic words')

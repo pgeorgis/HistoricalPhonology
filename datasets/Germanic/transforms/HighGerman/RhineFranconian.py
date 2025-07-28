@@ -1,11 +1,13 @@
 import os
 import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from datasets.Germanic.transforms.HighGerman.HighGerman import (
+    EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
+from datasets.Germanic.transforms.regions import Pennsylvania, SouthRhine
+from histphon.constants import CONSONANTS, VOWELS
 from histphon.reconstruction import Lect
-from histphon.constants import vowels, consonants
-from datasets.Germanic.transforms.HighGerman.HighGerman import GermanRVocalization, EarlyNewHighGerman, toNewHighGerman
-from datasets.Germanic.transforms.regions import SouthRhine, Pennsylvania
 
 
 def toRhineFranconian(word, pos='', **kwargs):
@@ -37,7 +39,7 @@ def toRhineFranconian(word, pos='', **kwargs):
     # Loss of word-final /n/ after vowels
     # Stressed vowels retain nasalization
     word.multisub(
-        patterns=[rf'(ˈ[{vowels}])([ː̯̃]*)n(?![ʃs])$', rf'(ˈ[{vowels}])([{vowels}]̯)n(?![ʃs])$', rf'([{vowels}][ː̯̃]*)n(?![ʃs])$'],
+        patterns=[rf'(ˈ[{VOWELS}])([ː̯̃]*)n(?![ʃs])$', rf'(ˈ[{VOWELS}])([{VOWELS}]̯)n(?![ʃs])$', rf'([{VOWELS}][ː̯̃]*)n(?![ʃs])$'],
         repls=[r'\1̃\2', r'\1̃\2', r'\1'],
         syl_type='CLOSED',
         use_context=True,
@@ -64,13 +66,13 @@ def toRhineFranconian(word, pos='', **kwargs):
     # Binnendeutsche Konsonantenschwächung: all plosives become lenes
     # Exception is initial or geminate /k/
     word.multisub(
-        patterns=[rf'([{vowels}mnŋlr][ː̯]*)p(?=ˈ?[{vowels}mnŋlr])', 't', rf'([{vowels}][ː̯]*)k(?=ˈ?[{vowels}mnŋlr])'],
+        patterns=[rf'([{VOWELS}mnŋlr][ː̯]*)p(?=ˈ?[{VOWELS}mnŋlr])', 't', rf'([{VOWELS}][ː̯]*)k(?=ˈ?[{VOWELS}mnŋlr])'],
         repls=[r'\1b', 'd', r'\1ɡ'],
         description="Binnendeutsche Konsonantenschwächung: /t/ > /d/ in all positions; /p, k/ > /b, ɡ/ intervocalically"
     )
     
     # Intervocalic /b/ > /ʋ/
-    word.sub(rf'([{vowels}ː̯̃][lr]?)b(?=[{vowels}ː̯̃ˈ])', r'\1ʋ', description='Intervocalic /b/ > /ʋ/')
+    word.sub(rf'([{VOWELS}ː̯̃][lr]?)b(?=[{VOWELS}ː̯̃ˈ])', r'\1ʋ', description='Intervocalic /b/ > /ʋ/')
 
     # /x/ > /ç/ except adjacent to back vowels or before consonants
     word.set_rule(
@@ -103,7 +105,7 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     # Stressed short vowels lengthen in open syllables
     word.sub(
-        rf'(ˈ[{vowels}]̃?)(?=$|[^{vowels}ː̃][̥̊ˈ]*([{vowels}]|.̩))',
+        rf'(ˈ[{VOWELS}]̃?)(?=$|[^{VOWELS}ː̃][̥̊ˈ]*([{VOWELS}]|.̩))',
         r'\1ː',
         exception=[r'(ː([ʦŋ]|.͡))'],
         description='Stressed short vowels lengthen in open syllables'
@@ -131,7 +133,7 @@ def toPfaelzisch(word, pos='', **kwargs):
     word.sub('lʋ', 'll')
     
     # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+    word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
@@ -150,7 +152,7 @@ def toPfaelzisch(word, pos='', **kwargs):
         word.sub('̃', '', description='Loss of nasal vowels')
 
         # Vowels lengthen before r(C) in coda
-        word.sub(rf'(ˈ[{vowels}])([rɐ])([{consonants}]|$)', r'\1ː\2\3', description='Vowels lengthen before r(C) in coda')
+        word.sub(rf'(ˈ[{VOWELS}])([rɐ])([{CONSONANTS}]|$)', r'\1ː\2\3', description='Vowels lengthen before r(C) in coda')
 
         # /aː/ merged with /ɑː/
         word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
@@ -203,7 +205,7 @@ def toPfaelzisch(word, pos='', **kwargs):
     # /ʦ/ > /ʣ̥/
     word.sub('ʦ', 'ʣ̥')
     # Postvocalic /ɡ/ > /ɣ/
-    word.sub(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
+    word.sub(rf'([{VOWELS}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
     # /ç/ > /ʃ/
     word.sub('ç', 'ʃ')
     # /ɣ̊/ > /ʃ/ after non-back vowels
@@ -211,13 +213,13 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     # Binnendeutsche Konsonantenschwächung (again)
     word.multisub(
-        patterns=[rf'([{vowels}mnŋlr][ː̯]*)p(?=ˈ?[{vowels}mnŋlr])', 't', rf'([{vowels}mnŋlr][ː̯]*)k(?=ˈ?[{vowels}mnŋlr])'],
+        patterns=[rf'([{VOWELS}mnŋlr][ː̯]*)p(?=ˈ?[{VOWELS}mnŋlr])', 't', rf'([{VOWELS}mnŋlr][ː̯]*)k(?=ˈ?[{VOWELS}mnŋlr])'],
         repls=[r'\1b̥', 'd̥', r'\1ɡ̊'],
         description="Binnendeutsche Konsonantenschwächung: /p, k/ > /b̥, ɡ̊/ intervocalically"
     )
 
     # Intervocalic /d/ > /ɾ/
-    word.sub(rf'([{vowels}][ː̯̃]*)d̥?(?=ˈ?[{vowels}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
+    word.sub(rf'([{VOWELS}][ː̯̃]*)d̥?(?=ˈ?[{VOWELS}])', r'\1ɾ', description='Intervocalic /d/ > /ɾ/')
 
     return word
 
@@ -238,7 +240,7 @@ def toHessian(word, pos='', **kwargs):
     word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
 
     # Loss of gemination
-    word.sub(rf'([{consonants}][̥̊]*)\1', r'\1', description='Loss of gemination')
+    word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
     # /z/ > /s/
     word.sub('z̥?', 's', description='/z/ > /s/')
@@ -246,7 +248,7 @@ def toHessian(word, pos='', **kwargs):
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
     # Postvocalic /ɡ/ > /ɣ/
-    word.sub(rf'([{vowels}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
+    word.sub(rf'([{VOWELS}][ː̯]?)ɡ', r'\1ɣ', description='Postvocalic /ɡ/ > /ɣ/')
     # /ɣ/ > /ç/ after front vowels
     word.sub(r'([^uɔoɑaː][ː̯]*)ɣ̊?', r'\1ç', exception=['au̯ç'], description='/ɣ/ > /ç/ after non-back vowels')
     # /ç/ > /ʃ/
@@ -255,18 +257,18 @@ def toHessian(word, pos='', **kwargs):
     # Binnendeutsche Konsonantenschwächung, part 2: obstruents become (voiceless) lenes between sonorants
     word.multisub(
         patterns=[
-                  rf'([{vowels}mnŋlr][ː̯̃]*)s(?=ˈ?[{vowels}mnŋlr])',
-                  rf'([{vowels}mnŋlr][ː̯̃]*)ʃ(?=ˈ?[{vowels}mnŋlr])',
-                  rf'([{vowels}mnŋlr][ː̯̃]*)f(?=ˈ?[{vowels}mnŋlr])',
-                  rf'([{vowels}mnŋlr][ː̯̃]*)x(?=ˈ?[{vowels}mnŋlr])',
-                  rf'([{vowels}mnŋlr][ː̯̃]*)p(?=ˈ?[{vowels}mnŋlr])',
-                  rf'([{vowels}mnŋlr][ː̯̃]*)k(?=ˈ?[{vowels}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)s(?=ˈ?[{VOWELS}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)ʃ(?=ˈ?[{VOWELS}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)f(?=ˈ?[{VOWELS}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)x(?=ˈ?[{VOWELS}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)p(?=ˈ?[{VOWELS}mnŋlr])',
+                  rf'([{VOWELS}mnŋlr][ː̯̃]*)k(?=ˈ?[{VOWELS}mnŋlr])',
                   ],
         repls=[r'\1z̥', r'\1ʒ̊', r'\1v̥', r'\1ɣ̊', r'\1b̥', r'\1ɡ̊'],
         description="Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes between sonorants"
     )
 
-    word.sub(rf'([^{vowels}ː])ɐ', r'\1æ̆', description='Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/')
+    word.sub(rf'([^{VOWELS}ː])ɐ', r'\1æ̆', description='Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/')
     
     
     # Short /ɑ/ > /a/ except before nasals

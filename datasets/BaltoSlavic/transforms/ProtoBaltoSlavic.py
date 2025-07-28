@@ -1,13 +1,14 @@
-import sys
 import os
 import re
+import sys
 from pathlib import Path
+
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from phonUtils.segment import segment_ipa
+from histphon.constants import ADJECTIVE_TAG, CONSONANTS, NOUN_TAG, VOWELS
+from histphon.reconstruction import Lect
 # from phonUtils.syllables import syllabify
 from phonUtils.phonTransforms import shiftAccent
-from histphon.constants import VOICED_CONSONANTS, vowels, consonants
-from histphon.reconstruction import Lect
+from phonUtils.segment import segment_ipa
 
 
 def HavliksLaw(word):
@@ -45,13 +46,13 @@ def IvsicsLaw(word):
             pitch_accent = pitch_accent.group()
             prev_vowel_idx = weak_idx - 1
             # Find the previous vowel segment
-            while not re.search(rf'[{vowels}]', segments[prev_vowel_idx]):
+            while not re.search(rf'[{VOWELS}]', segments[prev_vowel_idx]):
                 prev_vowel_idx -= 1
             
             # Remove the pitch accent from the current weak yer
             segments[weak_idx] = re.sub('[́̂̌]', '', segments[weak_idx])
             # Add the pitch accent to the previous vowel segment
-            segments[prev_vowel_idx] = re.sub(rf'^([{vowels}][̆̃]*)', rf'\1{pitch_accent}', segments[prev_vowel_idx])
+            segments[prev_vowel_idx] = re.sub(rf'^([{VOWELS}][̆̃]*)', rf'\1{pitch_accent}', segments[prev_vowel_idx])
             break
     
     return ''.join(segments)
@@ -92,14 +93,14 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub(r'([lrmn]́?)ˀ', r'ˀ\1', description="'Sonorant diphthongs' shift glottalization to vocalic component")
 
     # Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables
-    word.sub(rf'([{vowels}])́([ː̃]*)([^ˀ{vowels}]*[{vowels}])(?=ː?̃?ˀ)', r'\1\2\3́',
+    word.sub(rf'([{VOWELS}])́([ː̃]*)([^ˀ{VOWELS}]*[{VOWELS}])(?=ː?̃?ˀ)', r'\1\2\3́',
              description="Dybo's Law: accent shifted one syllable to the right from non-acute and onto acute syllables")    
 
     # Word-final syllables with the Balto-Slavic acute shortened
-    word.sub(rf'(([{vowels}]̃?)ː?)ˀ$', r'\2ˀ', description='Word-final syllables with Balto-Slavic acute shortened')
+    word.sub(rf'(([{VOWELS}]̃?)ː?)ˀ$', r'\2ˀ', description='Word-final syllables with Balto-Slavic acute shortened')
 
     # Acute (glottalization) lost in unaccented syllables
-    word.sub(rf'([{vowels}][ː̃]*)ˀ', r'\1', description='Acute lost in unaccented syllables')
+    word.sub(rf'([{VOWELS}][ː̃]*)ˀ', r'\1', description='Acute lost in unaccented syllables')
 
     # Non-acuted accented syllables acquire falling pitch
     word.sub('́(?!̃?ː?ˀ)', '̂', description='Non-acuted accented syllables acquire falling pitch')
@@ -125,7 +126,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub('o([́̂̌]?)s(?=$)', r'u\1s', description='/-os/ suffix reduced to /-us/', uncertain=True)
 
     # Loss of nominal/adjectival /-s/ suffix
-    if word.pos in ['NOUN', 'ADJ']:
+    if NOUN_TAG in word.pos or ADJECTIVE_TAG in word.pos:
         word.sub('s$', '', description='Loss of nominal/adjectival /-s/ suffix')
 
     # Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
@@ -139,7 +140,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub(r'e(́)?i̯', r'i\1', description='/ei̯/ > /i/')
 
     # Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/
-    word.sub(rf'([ruki][́̂̌̃ːˀ]*)ʃ(?![{consonants}])', r'\1x', description='Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/')
+    word.sub(rf'([ruki][́̂̌̃ːˀ]*)ʃ(?![{CONSONANTS}])', r'\1x', description='Ruki Law: /ʃ/ > /x/ after /r/, /u/, /k/, /i/')
 
     # Ivšić's Law
     # Pitch accent shifted one syllable leftward when it falls on a weak yer
@@ -157,7 +158,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
 
     # Vowels nasalized before NC cluster
     word.multisub(
-        patterns=[rf'([{vowels}])([̌́̂])[mnŋ](?=[{consonants}])', rf'([{vowels}]̆?)[mnŋ](?=[{consonants}])'],
+        patterns=[rf'([{VOWELS}])([̌́̂])[mnŋ](?=[{CONSONANTS}])', rf'([{VOWELS}]̆?)[mnŋ](?=[{CONSONANTS}])'],
         repls=[r'\1̃\2ː', r'\1̃'],
         use_context=True,
         syl_type='CLOSED',

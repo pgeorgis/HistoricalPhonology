@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Lect
 from histphon.constants import vowels, consonants, obstruents
-from phonUtils.initPhoneData import nasals
+from phonUtils.initPhoneData import nasals, fricatives
 from datasets.Germanic.transforms.regions import Scandinavia, NorthSea, Netherlands, UpperGermany, CentralGermany
 
 def toNorthwestGermanic(word, **kwargs):
@@ -29,10 +29,6 @@ def toNorthwestGermanic(word, **kwargs):
             exception=exceptions,
             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
 
-    # Norse and Old English (North Sea?): unstressed final /ɔː/ raises to /uː/
-    if word.in_region(NorthSea, Scandinavia):
-        word.sub('(?<!ˈ)ɔː$', 'uː', description='Unstressed final /ɔː/ raises to /uː/')
-
     # /ɔːu̯/ merged with /ɔːː/
     word.sub('ɔː?u̯', 'ɔːː', description='/ɔ(ː)u̯/ > /ɔːː/')
     
@@ -42,7 +38,7 @@ def toNorthwestGermanic(word, **kwargs):
 
     return word
 
-def toWestGermanic(word, pos='', regions=[], **kwargs):
+def toWestGermanic(word, **kwargs):
     word.set_stage('West Germanic')
 
     # Long vowels are shortened in unstressed syllables (unless part of the inflectional ending?)
@@ -77,8 +73,10 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
         word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-z/~/-s/ suffix')
     # Loss of /-ɑ/ and /-ɑ̃/ suffixes
     word.sub(f'ɑ̃?$', '', description='Loss of /-ɑ/ and /-ɑ̃/ suffixes')
-    # /ɔ̃/ suffix > /ɑ/
+    # /ɔ̃/ suffix > /ɑː/
     word.sub(f'((?<=w)j)?ɔ̃ː?$', 'ɑː', description='/(j)ɔ̃ː, ɔː/ suffix > /ɑː/', uncertain=True)
+    # /ɔː/ suffix > /u/
+    word.sub(rf'ɔː(?=$)', 'u', description='/ɔː/ suffix > /u/')
 
     # Adjectival /u/ suffix > /iː/
     if word.pos == 'ADJ':
@@ -103,24 +101,15 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     # /ð/ > /d/
     word.sub('ð', 'd')
 
-    # /z~ʀ/ > /r/
-    word.sub('[zʀ]', 'r')
-    
-    # /r/ lost on pronouns with compensatory lengthening on stressed vowels
-    # Except in High German
-    if 'PRON' in word.pos and word.in_region(NorthSea, Netherlands):
-        word.multisub(
-            patterns=[rf'(?<=ˈ[{vowels}])ː?[rʀ]$', r'[rʀ]$'],
-            repls=['ː', ''],
-            description='/r/ lost on pronouns with compensatory lengthening on stressed vowels'
-        )
+    # /z/ > /ʀ/
+    word.sub('z', 'ʀ')
 
     # Postvocalic /s/ is voiced to /z/
     word.sub(rf'([{vowels}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
     word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
 
-    # West Germanic gemination: consonants (but not /r, z/) after a short vowel and before /j/ are geminated
-    word.sub(rf'(?<={[vowels]})([^{vowels}jrzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+    # West Germanic gemination: consonants (but not /r~ʀ, z/) after a short vowel and before /j/ are geminated
+    word.sub(rf'(?<={[vowels]})([^{vowels}jrʀzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
 
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
     word.sub(rf'(?<={[vowels]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')
@@ -129,6 +118,9 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub('ɔː$', 'ɔ', description='/-ɔː/ suffix shortens to /-ɔ/')
     # /-ɔːː/ suffix shortens to /-ɔː/
     word.sub('ɔːː$', 'ɔː', description='/-ɔːː/ suffix shortens to /-ɔː/')
+    # /-ɔː/ suffix (former /-ɔːː/)> /ɑː/ on neuter nouns
+    if 'NEU' in word.pos:
+        word.sub('ɔː$', 'ɑː', description='/-ɔː/ suffix > /ɑː/ on neuter nouns')
     
     # non-adjectives/pronouns:
     # /-iː/ suffix shortens to /-i/
@@ -171,6 +163,32 @@ def toWestGermanic(word, pos='', regions=[], **kwargs):
     word.sub(rf'([{consonants}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')
 
     return word
+
+def toLateWestGermanic(word, **kwargs):
+    word.set_stage("Late West Germanic")
+
+    # /ʀ/ lost on pronouns/numerals with compensatory lengthening on stressed vowels
+    # Except pronouns in High German
+    if (('PRON' in word.pos) and word.in_region(NorthSea, Netherlands)) or ('NUM' in word.pos):
+        if 'PRON' in word.pos:
+            target_pos = 'pronouns'
+        else:
+            target_pos = 'numerals'
+        word.multisub(
+            patterns=[rf'(?<=ˈ[{vowels}])ː?ɑ?ʀ$', r'ɑ?ʀ$'],
+            repls=['ː', ''],
+            description=f'/ʀ/ lost on {target_pos} with compensatory lengthening on stressed vowels'
+        )
+
+    # /ʀ/ merged with /r/
+    word.sub('ʀ', 'r', description='/ʀ/ merged with /r/')
+
+    # Feminine nouns: /-u/ suffix > /-ɑ/
+    if 'FEM' in word.pos and 'NOUN' in word.pos:
+        word.sub('(?<!ˈ)uː?$', 'ɑ', description='Feminine nouns: /-u(ː)/ suffix > /-ɑ/')
+
+    return word
+
 
 ProtoNorthWestGermanic = Lect(
     name = 'Proto-Northwest Germanic',

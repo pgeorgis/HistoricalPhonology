@@ -1,6 +1,5 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	עלף	ˈɛɫf	ˈɛɪ̯ɫf	2
-one	Proto-Germanic	ainaz	ˈɑi̯nɑz	איין	ˈɛɪ̯n	ˈɛɪ̯nəʀ	2
 all	Proto-Germanic	allaz	ˈɑllɑz	אַלע	ˈaɫə	ˈaɫ	1
 apple	Proto-Germanic	aplaz	ˈɑplɑz	עפּל	ˈɛpəɫ	ˈapɫ̩	3
 ape	Proto-Germanic	apô	ˈɑpɔːː	אַפֿע	ˈafə	ˈaf	1
@@ -12,6 +11,7 @@ dream	Proto-Germanic	draumijaną	drˈɑu̯mijɑnɑ̃	טרוימען	tʀˈɔɪ̯m
 drink	Proto-Germanic	drinkaną	drˈiŋkɑnɑ̃	טרינקען	tʀˈɪŋkən	tʀˈɪŋkn̩	2
 dry	Proto-Germanic	druknaz	drˈuknɑz	טרוקן	tʀˈʊkn̩	tʀˈɔχn̩	2
 field	Proto-Germanic	felþuz	ɸˈelθuz	פֿעלד	fˈɛɫd	fˈɪɫd	1
+feather	Proto-Germanic	feþrō	ɸˈeθrɔː	פֿעדער	fˈɛdəʀ	fˈɛdʀ̩	2
 find	Proto-Germanic	finþaną	ɸˈinθɑnɑ̃	געפֿינען	ɡəfˈɪnən	fˈɪndn̩	4
 fly	Proto-Germanic	fleuganą	ɸlˈeu̯ɣɑnɑ̃	פֿליִען	fɫˈɪən	fɫˈɪɡn̩	2
 feel	Proto-Germanic	fōlijaną	ɸˈɔːlijɑnɑ̃	פילן	fˈɪɫn̩	fˈɪɫən	2
@@ -31,6 +31,7 @@ ye	Proto-Germanic	jūz	jˈuːz	איר	ˈɪʀ	jˈʊʀ	2
 king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	קעניג	kˈɛnɪɡ	kˈɪnɪɡ	1
 can	Proto-Germanic	kunnaną	kˈunnɑnɑ̃	קענען	kˈɛnən	kˈʊnən	1
 come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	קומען	kˈʊmən	kˈɛmən	1
+liver	Proto-Germanic	librō	lˈiβrɔː	לעבער	ɫˈɛbəʀ	ɫˈɪbʀ̩	3
 men	Proto-Germanic	manniz	mˈɑnniz	מענער	mˈɛnəʀ	mˈɛn	2
 milk	Proto-Germanic	meluks	mˈeluks	מילך	mˈɪɫχ	mˈɛɫʊχ	2
 month	Proto-Germanic	mēnōþs	mˈɛːnɔːθs	מאָנאַט	mˈɔnat	mˈɔnd	2
@@ -51,7 +52,7 @@ sword	Proto-Germanic	swerdą	swˈerðɑ̃	שווערד	ʃvˈɛʀd	ʃvˈaʀt	2
 count	Proto-Germanic	taljaną	tˈɑljɑnɑ̃	ציילן	ʦˈɛɪ̯ɫn̩	ʦˈɛɫən	4
 tooth	Proto-Germanic	tanþs	tˈɑnθs	צאָן	ʦˈɔn	ʦˈand	2
 ten	Proto-Germanic	tehun	tˈexun	צען	ʦˈɛn	ʦˈɛən	1
-twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	צוואַנציק	ʦvˈanʦɪk	ʦvəsˈɪɡəvəʀ	8
+twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	צוואַנציק	ʦvˈanʦɪk	ʦvəsˈɪɡəv	7
 oven	Proto-Germanic	ufnaz	ˈuɸnɑz	אויוון	ˈɔɪ̯vn̩	ˈɔɪ̯fn̩	1
 up	Proto-Germanic	upp	ˈupp	אויף	ˈɔɪ̯f	ˈʊf	3
 otter	Proto-Germanic	utraz	ˈutrɑz	אָטער	ˈɔtəʀ	ˈɔsəʀ	1
@@ -66,7 +67,6 @@ thank	Proto-Germanic	þankōną	θˈɑŋkɔːnɑ̃	דאַנקען	dˈaŋkən	dˈ
 that	Proto-Germanic	þat	θˈɑt	דאָס	dˈɔs	dˈas	1
 thick	Proto-Germanic	þekuz	θˈekuz	דיק	dˈɪk	dˈɪχ	1
 thirteen	Proto-Germanic	þritehun	θrˈitexun	דרײַצן	dʀˈaɪ̯ʦn̩	dʀˈɪsəən	5
-three	Proto-Germanic	þrīz	θrˈiːz	דרײַ	dʀˈaɪ̯	dʀˈɪʀ	2
 thirst	Proto-Germanic	þurstuz	θˈurstuz	דאָרשט	dˈɔʀʃt	dˈʊʀst	2
 thousand	Proto-Germanic	þūsundī	θˈuːsundiː	טויזנט	tˈɔɪ̯zn̩d	dˈɔɪ̯znd	2
 egg	Proto-West Germanic	aij	ˈɑi̯j	איי	ˈɛɪ̯	ˈɛɪ̯j	1
@@ -78,10 +78,9 @@ deadly	Proto-West Germanic	dauþalīk	dˈɑu̯θɑliːk	tˈɔɪ̯tɫəχ	tˈɔɪ
 death	Proto-West Germanic	dauþu	dˈɑu̯θu	טויט	tˈɔɪ̯t	tˈɔɪ̯d	1
 dream	Proto-West Germanic	draumijan	drˈɑu̯mijɑn	טרוימען	tʀˈɔɪ̯mən	tʀˈaɪ̯mən	1
 drink	Proto-West Germanic	drinkan	drˈiŋkɑn	טרינקען	tʀˈɪŋkən	tʀˈɪŋkn̩	2
-earth	Proto-West Germanic	erþu	ˈerθu	ערד	ˈɛʀd	ˈaʀd	1
-father	Proto-West Germanic	etan	ˈetɑn	פֿאָטער	fˈɔtəʀ	ˈɛsn̩	5
 four	Proto-West Germanic	feuwar	fˈeu̯wɑr	פֿיר	fˈɪʀ	fˈɪəʀ	1
 field	Proto-West Germanic	felþu	fˈelθu	פֿעלד	fˈɛɫd	fˈɪɫd	1
+feather	Proto-West Germanic	feþru	fˈeθru	פֿעדער	fˈɛdəʀ	fˈɛdʀ̩	2
 find	Proto-West Germanic	finþan	fˈinθɑn	געפֿינען	ɡəfˈɪnən	fˈɪndn̩	4
 fly	Proto-West Germanic	fleugan	flˈeu̯ɣɑn	פֿליִען	fɫˈɪən	fɫˈɪɡn̩	2
 feel	Proto-West Germanic	fōlijan	fˈɔːlijɑn	פילן	fˈɪɫn̩	fˈɪɫən	2
@@ -93,7 +92,7 @@ grass	Proto-West Germanic	gras	ɣrˈɑs	גראָז	ɡʀˈɔz	ɡʀˈas	2
 have	Proto-West Germanic	habbjan	hˈɑββjɑn	האָבן	hˈɔbn̩	hˈɛpn̩	2
 holy	Proto-West Germanic	hailag	hˈɑi̯lɑɣ	הייליק	hˈɛɪ̯ɫɪk	hˈɛɪ̯ɫɪɡ	1
 hand	Proto-West Germanic	handu	hˈɑndu	האַנט	hˈant	hˈand	1
-hear	Proto-West Germanic	hauʀijan	hˈɑu̯ʀijɑn	הערן	hˈɛʀn̩	hˈaɪ̯əʀn	5
+hear	Proto-West Germanic	hauʀijan	hˈɑu̯ʀijɑn	הערן	hˈɛʀn̩	hˈɛɪ̯əʀn	4
 laugh	Proto-West Germanic	hlahhjan	hlˈɑxxjɑn	לאַכן	ɫˈaχn̩	ɫˈɛχn̩	1
 honey	Proto-West Germanic	hunag	hˈunɑɣ	האָניק	hˈɔnɪk	hˈʊnɪɡ	2
 dog	Proto-West Germanic	hund	hˈund	הונט	hˈʊnt	hˈʊnd	1
@@ -105,7 +104,7 @@ ye	Proto-West Germanic	jiʀ	jˈiʀ	איר	ˈɪʀ	jˈɪʀ	1
 king	Proto-West Germanic	kuning	kˈuniŋɡ	קעניג	kˈɛnɪɡ	kˈɪnɪɡ	1
 can	Proto-West Germanic	kunnan	kˈunnɑn	קענען	kˈɛnən	kˈʊnən	1
 come	Proto-West Germanic	kweman	kʷˈemɑn	קומען	kˈʊmən	kˈɛmən	1
-liver	Proto-West Germanic	libru	lˈiβru	לעבער	ɫˈɛbəʀ	ɫˈɪbəʀ	1
+liver	Proto-West Germanic	libru	lˈiβru	לעבער	ɫˈɛbəʀ	ɫˈɪbʀ̩	3
 louse	Proto-West Germanic	lūs	lˈuːs	לויז	ɫˈɔɪ̯z	ɫˈɔɪ̯s	1
 men	Proto-West Germanic	manni	mˈɑnni	מענער	mˈɛnəʀ	mˈɛn	2
 milk	Proto-West Germanic	meluk	mˈeluk	מילך	mˈɪɫχ	mˈɛɫʊχ	2
@@ -143,7 +142,6 @@ wolf	Proto-West Germanic	wulf	wˈulf	וואָלף	vˈɔɫf	vˈʊɫf	1
 wool	Proto-West Germanic	wullu	wˈullu	וואָל	vˈɔɫ	vˈʊɫ	1
 worm	Proto-West Germanic	wurmi	wˈurmi	וואָרעם	vˈɔʀəm	vˈʊʀm	2
 that	Proto-West Germanic	þat	θˈɑt	דאָס	dˈɔs	dˈas	1
-three	Proto-West Germanic	þrīʀ	θrˈiːʀ	דרײַ	dʀˈaɪ̯	dʀˈɪʀ	2
 thirst	Proto-West Germanic	þurstu	θˈurstu	דאָרשט	dˈɔʀʃt	dˈʊʀst	2
 thousand	Proto-West Germanic	þūsundi	θˈuːzundi	טויזנט	tˈɔɪ̯zn̩d	dˈɔɪ̯znd	2
 cheese	Proto-West Germanic	kāsī	kˈɑːziː	קעז	kˈɛz	kˈæz	1

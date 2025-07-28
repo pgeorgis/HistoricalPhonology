@@ -1,12 +1,11 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	eleven	əlˈɛvn̩	ˈeɪ̯nɫəf	8
-one	Proto-Germanic	ainaz	ˈɑi̯nɑz	one	wˈʌn	ˈoʊ̯nɚ	5
+one	Proto-Germanic	ainaz	ˈɑi̯nɑz	one	wˈʌn	ˈoʊ̯n	4
 old	Proto-Germanic	aldaz	ˈɑldɑz	old	ˈoʊ̯ɫd	ˈæɫd	3
 all	Proto-Germanic	allaz	ˈɑllɑz	all	ˈɑɫ	ˈæɫ	1
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	other	ˈʌðɚ	ˈuðɚ	1
 arm	Proto-Germanic	armaz	ˈɑrmɑz	arm	ˈɑɹm	ˈæɹm	1
-eye	Proto-Germanic	augô	ˈɑu̯ɣɔːː	eye	ˈaɪ̯	ˈæi̯	2
-ear	Proto-Germanic	ausô	ˈɑu̯sɔːː	ear	ˈiɚ	ˈeɪ̯z	4
+ear	Proto-Germanic	ausô	ˈɑu̯sɔːː	ear	ˈiɚ	ˈeɪ̯s	4
 better	Proto-Germanic	batizô	bˈɑtizɔːː	better	bˈɛɾɚ	bˈʌɪ̯ɾɚ	3
 tree	Proto-Germanic	baumaz	bˈɑu̯mɑz	beam	bˈim	bˈeɪ̯m	3
 berry	Proto-Germanic	bazją	bˈɑzjɑ̃	berry	bˈɛɹi	bˈiɹ	2
@@ -24,16 +23,16 @@ brother	Proto-Germanic	brōþēr	brˈɔːθɛːr	brother	bɹˈʌðɚ	bɹˈuðɚ	
 day	Proto-Germanic	dagaz	dˈɑɣɑz	day	dˈeɪ̯	dˈæi̯	2
 dead	Proto-Germanic	daudaz	dˈɑu̯ðɑz	dead	dˈɛd	dˈeɪ̯d	3
 deadly	Proto-Germanic	dauþalīkaz	dˈɑu̯θɑliːkɑz	deadly	dˈɛdɫi	dˈɛdɫəʧ	2
-death	Proto-Germanic	dauþuz	dˈɑu̯θuz	death	dˈɛθ	dˈeɪ̯ð	4
+death	Proto-Germanic	dauþuz	dˈɑu̯θuz	death	dˈɛθ	dˈeɪ̯θ	3
 animal	Proto-Germanic	deuzą	dˈeu̯zɑ̃	deer	dˈiɚ	dˈiɹ	1
 expensive	Proto-Germanic	diurijaz	dˈiu̯rijɑz	dear	dˈiɚ	dˈiɹ	1
 dream	Proto-Germanic	draumaz	drˈɑu̯mɑz	dream	dɹˈim	dɹˈeɪ̯m	3
-dove	Proto-Germanic	dūbǭ	dˈuːβɔ̃ː	dove	dˈʌv	dˈaʊ̯v	3
+drive	Proto-Germanic	drībaną	drˈiːβɑnɑ̃	drive	dɹˈaɪ̯v	dɹˈʌɪ̯f	2
+dove	Proto-Germanic	dūbǭ	dˈuːβɔ̃ː	dove	dˈʌv	dˈaʊ̯f	4
 daughter	Proto-Germanic	duhtēr	dˈuxtɛːr	daughter	dˈɑɾɚ	dˈuɾɚ	1
 dwarf	Proto-Germanic	dwergaz	dwˈerɣɑz	dwarf	dwˈɔɹf	dwˈɝɣ	3
 I	Proto-Germanic	ek	ˈek	I	ˈaɪ̯	ˈɪʧ	2
 I	Proto-Germanic	ik	ˈik	I	ˈaɪ̯	ˈɪʧ	2
-earth	Proto-Germanic	erþō	ˈerθɔː	earth	ˈɝθ	ˈɝð	1
 father	Proto-Germanic	fadēr	ɸˈɑðɛːr	father	fˈɑðɚ	fˈeɪ̯ɾɚ	4
 fast	Proto-Germanic	fastuz	ɸˈɑstuz	fast	fˈæst	fˈɪst	1
 few	Proto-Germanic	fawaz	ɸˈɑwɑz	few	fjˈu	fˈeɪ̯w	5
@@ -41,10 +40,11 @@ four	Proto-Germanic	fedwōr	ɸˈeðwɔːr	four	fˈɔɹ	fˈɛwɚ	3
 field	Proto-Germanic	felþuz	ɸˈelθuz	field	fˈiɫd	fˈɛɫd	1
 feather	Proto-Germanic	feþrō	ɸˈeθrɔː	feather	fˈɛðɚ	fˈiðɚ	1
 five	Proto-Germanic	fimf	ɸˈimɸ	five	fˈaɪ̯v	fˈʌɪ̯f	2
-find	Proto-Germanic	finþaną	ɸˈinθɑnɑ̃	find	fˈaɪ̯nd	fˈaɪ̯ð	2
+find	Proto-Germanic	finþaną	ɸˈinθɑnɑ̃	find	fˈaɪ̯nd	fˈʌɪ̯θ	3
 flesh	Proto-Germanic	flaiski	ɸlˈɑi̯ski	flesh	flˈɛʃ	flˈeɪ̯ʃ	3
 fly	Proto-Germanic	fleuganą	ɸlˈeu̯ɣɑnɑ̃	fly	flˈaɪ̯	flˈij	3
 foot	Proto-Germanic	fōts	ɸˈɔːts	foot	fˈʊʔ	fˈuʔ	1
+freeze	Proto-Germanic	freusaną	ɸrˈeu̯sɑnɑ̃	freeze	fɹˈiz	fɹˈis	1
 fresh	Proto-Germanic	friskaz	ɸrˈiskɑz	fresh	fɹˈɛʃ	fɹˈɪʃ	1
 bird	Proto-Germanic	fuglaz	ɸˈuɣlɑz	fowl	fˈaʊ̯ɫ	fˈuɫ	3
 follow	Proto-Germanic	fulgāną	ɸˈulɣɑːnɑ̃	follow	fˈɑɫoʊ̯	fˈɑɫ	3
@@ -52,9 +52,9 @@ folk	Proto-Germanic	fulką	ɸˈulkɑ̃	folk	fˈoʊ̯k	fˈɑɫk	3
 full	Proto-Germanic	fullaz	ɸˈullɑz	full	fˈʊɫ	fˈʌɫ	1
 for	Proto-Germanic	furi	ɸˈuri	for	fˈɔɹ	fˈʌɹ	1
 go	Proto-Germanic	gāną	ɣˈɑːnɑ̃	go	ɡˈoʊ̯	ɡˈun	3
-geese	Proto-Germanic	gansiz	ɣˈɑnsiz	geese	ɡˈis	jˈiz	2
+geese	Proto-Germanic	gansiz	ɣˈɑnsiz	geese	ɡˈis	jˈis	1
 yarn	Proto-Germanic	garną	ɣˈɑrnɑ̃	yarn	jˈɑɹn	jˈæɹn	1
-give	Proto-Germanic	gebaną	ɣˈeβɑnɑ̃	give	ɡˈɪv	ɡˈiv	1
+give	Proto-Germanic	gebaną	ɣˈeβɑnɑ̃	give	ɡˈɪv	ɡˈif	2
 yellow	Proto-Germanic	gelwaz	ɣˈelwɑz	yellow	jˈɛɫoʊ̯	jˈiɫ	4
 good	Proto-Germanic	gōdaz	ɣˈɔːðɑz	good	ɡˈʊd	ɡˈud	1
 gold	Proto-Germanic	gulþą	ɣˈulθɑ̃	gold	ɡˈoʊ̯ɫd	ɡˈɑɫd	3
@@ -62,7 +62,7 @@ have	Proto-Germanic	habjaną	xˈɑβjɑnɑ̃	have	hˈæv	hˈifβ	3
 holy	Proto-Germanic	hailagaz	xˈɑi̯lɑɣɑz	holy	hˈoʊ̯ɫi	hˈoʊ̯ɫəi̯	2
 hot	Proto-Germanic	haitaz	xˈɑi̯tɑz	hot	hˈɑʔ	hˈoʊ̯ʔ	3
 half	Proto-Germanic	halbaz	xˈɑlβɑz	half	hˈæf	hˈæɫf	1
-hare	Proto-Germanic	hasô	xˈɑsɔːː	hare	hˈɛɚ	hˈeɪ̯z	4
+hare	Proto-Germanic	hasô	xˈɑsɔːː	hare	hˈɛɚ	hˈeɪ̯s	4
 head	Proto-Germanic	haubudą	xˈɑu̯βuðɑ̃	head	hˈɛd	hˈeɪ̯vəd	5
 high	Proto-Germanic	hauhaz	xˈɑu̯xɑz	high	hˈaɪ̯	hˈeɪ̯	1
 hear	Proto-Germanic	hauzijaną	xˈɑu̯zijɑnɑ̃	hear	hˈiɚ	hˈiɹ	1
@@ -106,7 +106,7 @@ sea	Proto-Germanic	mari	mˈɑri	mere	mˈiɚ	mˈiɹ	1
 milk	Proto-Germanic	meluks	mˈeluks	milk	mˈɪɫk	mˈiɫək	2
 month	Proto-Germanic	mēnōþs	mˈɛːnɔːθs	month	mˈʌnθ	mˈunəθ	2
 mother	Proto-Germanic	mōdēr	mˈɔːðɛːr	mother	mˈʌðɚ	mˈuɾɚ	2
-mice	Proto-Germanic	mūsiz	mˈuːsiz	mice	mˈaɪ̯s	mˈaɪ̯z	1
+mice	Proto-Germanic	mūsiz	mˈuːsiz	mice	mˈaɪ̯s	mˈʌɪ̯s	1
 fingernail	Proto-Germanic	naglaz	nˈɑɣlɑz	nail	nˈeɪ̯ɫ	nˈæi̯ɫ	2
 night	Proto-Germanic	nahts	nˈɑxts	night	nˈʌɪ̯ʔ	nˈeɪ̯ʔ	1
 naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	naked	nˈeɪ̯kɪd	nˈeɪ̯ʧəd	2
@@ -126,7 +126,6 @@ salt	Proto-Germanic	saltą	sˈɑltɑ̃	salt	sˈɑɫʔ	sˈæɫʔ	1
 seven	Proto-Germanic	sebun	sˈeβun	seven	sˈɛvn̩	sˈivn̩	1
 six	Proto-Germanic	sehs	sˈexs	six	sˈɪks	sˈɛks	1
 see	Proto-Germanic	sehwaną	sˈexʷɑnɑ̃	see	sˈi	sˈɛn	2
-self	Proto-Germanic	selbaz	sˈelβɑz	self	sˈɛɫf	sˈɛɫv	1
 sick	Proto-Germanic	seukaz	sˈeu̯kɑz	sick	sˈɪk	sˈik	1
 sing	Proto-Germanic	singwaną	sˈiŋɡʷɑnɑ̃	sing	sˈɪŋ	sˈɪŋɡʷ	2
 shape	Proto-Germanic	skapjaną	skˈɑpjɑnɑ̃	shape	ʃˈeɪ̯p	ʃˈɛp	3
@@ -151,7 +150,7 @@ tile	Proto-Germanic	tigulǭ	tˈiɣulɔ̃ː	tile	tʰˈaɪ̯ɫ	tʰˈaɪ̯ɫ̩	1
 tree	Proto-Germanic	trewą	trˈewɑ̃	tree	tʰɹˈi	tʰɹˈiw	1
 tongue	Proto-Germanic	tungǭ	tˈuŋɡɔ̃ː	tongue	tʰˈʌŋ	tʰˈʌŋɡ	1
 two	Proto-Germanic	twai	twˈɑi̯	two	tʰˈu	tʰwˈoʊ̯	4
-twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	twenty	tʰwˈɛnti	tʰwətʰˈaɪ̯əwɚ	9
+twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	twenty	tʰwˈɛnti	tʰwətʰˈaɪ̯əw	8
 twelve	Proto-Germanic	twalif	twˈɑliɸ	twelve	tʰwˈɛɫv	tʰwˈiɫəf	3
 over	Proto-Germanic	uber	ˈuβer	over	ˈoʊ̯vɚ	ˈuvɚ	3
 oven	Proto-Germanic	ufnaz	ˈuɸnɑz	oven	ˈʌvn̩	ˈuvn̩	1
@@ -174,7 +173,6 @@ worm	Proto-Germanic	wurmiz	wˈurmiz	worm	wˈɝm	wˈɪɹm	2
 thick	Proto-Germanic	þekuz	θˈekuz	thick	θˈɪk	θˈaɪ̯ʧ	3
 thing	Proto-Germanic	þingą	θˈiŋɡɑ̃	thing	θˈɪŋ	θˈɪŋɡ	1
 thirteen	Proto-Germanic	þritehun	θrˈitexun	thirteen	θˈɝttin	θɹˈʌɪ̯tn̩	6
-three	Proto-Germanic	þrīz	θrˈiːz	three	θɹˈi	θɹˈiu̯ɚ	3
 press	Proto-Germanic	þrukkijaną	θrˈukkijɑnɑ̃	thrutch	θɹˈʌʧ	θɹˈɪʧ	1
 thumb	Proto-Germanic	þūmô	θˈuːmɔːː	thumb	θˈʌm	θˈaʊ̯m	3
 thunder	Proto-Germanic	þunraz	θˈunrɑz	thunder	θˈʌndɚ	θˈʌnɹ	2
@@ -184,10 +182,10 @@ old	Proto-West Germanic	ald	ˈɑld	old	ˈoʊ̯ɫd	ˈæɫd	3
 all	Proto-West Germanic	all	ˈɑll	all	ˈɑɫ	ˈæɫ	1
 other	Proto-West Germanic	anþar	ˈɑnθɑr	other	ˈʌðɚ	ˈuðɚ	1
 arm	Proto-West Germanic	arm	ˈɑrm	arm	ˈɑɹm	ˈæɹm	1
-ear	Proto-West Germanic	auʀā	ˈɑu̯ʀɑː	ear	ˈiɚ	ˈeɪ̯ʀ	4
-better	Proto-West Germanic	batiʀō	bˈɑtiʀɔː	better	bˈɛɾɚ	bˈʌɪ̯ɾəʀ	5
+ear	Proto-West Germanic	auʀā	ˈɑu̯ʀɑː	ear	ˈiɚ	ˈeɪ̯ɹ	4
+better	Proto-West Germanic	batiʀō	bˈɑtiʀɔː	better	bˈɛɾɚ	bˈʌɪ̯ɾɚ	3
 tree	Proto-West Germanic	baum	bˈɑu̯m	beam	bˈim	bˈeɪ̯m	3
-berry	Proto-West Germanic	baʀi	bˈɑʀi	berry	bˈɛɹi	bˈɛʀ	2
+berry	Proto-West Germanic	baʀi	bˈɑʀi	berry	bˈɛɹi	bˈiɹ	2
 mountain	Proto-West Germanic	berg	bˈerɣ	barrow	bˈæɹoʊ̯	bˈɝɣ	5
 bear	Proto-West Germanic	berō	bˈerɔː	bear	bˈɛɚ	bˈiɹ	2
 bid	Proto-West Germanic	beudan	bˈeu̯dɑn	bid	bˈɪd	bˈid	1
@@ -203,25 +201,26 @@ brother	Proto-West Germanic	brōþer	brˈɔːθɛr	brother	bɹˈʌðɚ	bɹˈuð�
 day	Proto-West Germanic	dag	dˈɑɣ	day	dˈeɪ̯	dˈæi̯	2
 dead	Proto-West Germanic	daud	dˈɑu̯d	dead	dˈɛd	dˈeɪ̯d	3
 deadly	Proto-West Germanic	dauþalīk	dˈɑu̯θɑliːk	deadly	dˈɛdɫi	dˈeɪ̯ðɫ̩əʧ	7
-death	Proto-West Germanic	dauþu	dˈɑu̯θu	death	dˈɛθ	dˈeɪ̯ð	4
-animal	Proto-West Germanic	deuʀ	dˈeu̯ʀ	deer	dˈiɚ	dˈiʀ	1
+death	Proto-West Germanic	dauþu	dˈɑu̯θu	death	dˈɛθ	dˈeɪ̯θ	3
+animal	Proto-West Germanic	deuʀ	dˈeu̯ʀ	deer	dˈiɚ	dˈiɹ	1
 expensive	Proto-West Germanic	diurī	dˈiu̯riː	dear	dˈiɚ	dˈiɹ	1
 dream	Proto-West Germanic	draum	drˈɑu̯m	dream	dɹˈim	dɹˈeɪ̯m	3
-dove	Proto-West Germanic	dūbā	dˈuːβɑː	dove	dˈʌv	dˈaʊ̯v	3
+drive	Proto-West Germanic	drīban	drˈiːβɑn	drive	dɹˈaɪ̯v	dɹˈʌɪ̯f	2
+dove	Proto-West Germanic	dūbā	dˈuːβɑː	dove	dˈʌv	dˈaʊ̯f	4
 daughter	Proto-West Germanic	dohter	dˈoxtɛr	daughter	dˈɑɾɚ	dˈuɾɚ	1
 dwarf	Proto-West Germanic	dwerg	dwˈerɣ	dwarf	dwˈɔɹf	dwˈɝɣ	3
 I	Proto-West Germanic	ik	ˈik	I	ˈaɪ̯	ˈɪʧ	2
-earth	Proto-West Germanic	erþu	ˈerθu	earth	ˈɝθ	ˈɝð	1
-father	Proto-West Germanic	etan	ˈetɑn	father	fˈɑðɚ	ˈitn̩	5
+father	Proto-West Germanic	fader	fˈɑdɛr	father	fˈɑðɚ	fˈeɪ̯ɾɚ	4
 few	Proto-West Germanic	fau	fˈɑw	few	fjˈu	fˈeɪ̯w	5
 four	Proto-West Germanic	feuwar	fˈeu̯wɑr	four	fˈɔɹ	fˈiwɚ	3
 field	Proto-West Germanic	felþu	fˈelθu	field	fˈiɫd	fˈɛɫd	1
 feather	Proto-West Germanic	feþru	fˈeθru	feather	fˈɛðɚ	fˈiðɚ	1
 five	Proto-West Germanic	fimf	fˈimf	five	fˈaɪ̯v	fˈʌɪ̯f	2
-find	Proto-West Germanic	finþan	fˈinθɑn	find	fˈaɪ̯nd	fˈaɪ̯ð	2
+find	Proto-West Germanic	finþan	fˈinθɑn	find	fˈaɪ̯nd	fˈʌɪ̯θ	3
 flesh	Proto-West Germanic	flaiski	flˈɑi̯ski	flesh	flˈɛʃ	flˈeɪ̯ʃ	3
 fly	Proto-West Germanic	fleugan	flˈeu̯ɣɑn	fly	flˈaɪ̯	flˈij	3
 foot	Proto-West Germanic	fōt	fˈɔːt	foot	fˈʊʔ	fˈuʔ	1
+freeze	Proto-West Germanic	freusan	frˈeu̯zɑn	freeze	fɹˈiz	fɹˈis	1
 fresh	Proto-West Germanic	frisk	frˈisk	fresh	fɹˈɛʃ	fɹˈɪʃ	1
 fox	Proto-West Germanic	fuhs	fˈuxs	fox	fˈɑks	fˈʌks	1
 follow	Proto-West Germanic	folgēn	fˈolɣɛːn	follow	fˈɑɫoʊ̯	fˈiɫj	4
@@ -229,9 +228,9 @@ folk	Proto-West Germanic	folk	fˈolk	folk	fˈoʊ̯k	fˈɑɫk	3
 full	Proto-West Germanic	full	fˈull	full	fˈʊɫ	fˈʌɫ	1
 for	Proto-West Germanic	furi	fˈuri	for	fˈɔɹ	fˈʌɹ	1
 go	Proto-West Germanic	gān	ɣˈɑːn	go	ɡˈoʊ̯	ɡˈun	3
-geese	Proto-West Germanic	gansi	ɣˈɑnzi	geese	ɡˈis	jˈiz	2
+geese	Proto-West Germanic	gansi	ɣˈɑnzi	geese	ɡˈis	jˈis	1
 yarn	Proto-West Germanic	garn	ɣˈɑrn	yarn	jˈɑɹn	jˈæɹn	1
-give	Proto-West Germanic	geban	ɣˈeβɑn	give	ɡˈɪv	ɡˈiv	1
+give	Proto-West Germanic	geban	ɣˈeβɑn	give	ɡˈɪv	ɡˈif	2
 yellow	Proto-West Germanic	gelu	ɣˈelu	yellow	jˈɛɫoʊ̯	jˈiɫ	4
 good	Proto-West Germanic	gōd	ɣˈɔːd	good	ɡˈʊd	ɡˈud	1
 gold	Proto-West Germanic	golþ	ɣˈolθ	gold	ɡˈoʊ̯ɫd	ɡˈɑɫd	3
@@ -239,10 +238,10 @@ have	Proto-West Germanic	habbjan	hˈɑββjɑn	have	hˈæv	hˈifβ	3
 holy	Proto-West Germanic	hailag	hˈɑi̯lɑɣ	holy	hˈoʊ̯ɫi	hˈoʊ̯ɫəi̯	2
 hot	Proto-West Germanic	hait	hˈɑi̯t	hot	hˈɑʔ	hˈoʊ̯ʔ	3
 half	Proto-West Germanic	halb	hˈɑlβ	half	hˈæf	hˈæɫf	1
-hare	Proto-West Germanic	hasō	hˈɑzɔː	hare	hˈɛɚ	hˈeɪ̯z	4
+hare	Proto-West Germanic	hasō	hˈɑzɔː	hare	hˈɛɚ	hˈeɪ̯s	4
 head	Proto-West Germanic	haubud	hˈɑu̯βud	head	hˈɛd	hˈeɪ̯vəd	5
 high	Proto-West Germanic	hauh	hˈɑu̯x	high	hˈaɪ̯	hˈeɪ̯	1
-hear	Proto-West Germanic	hauʀijan	hˈɑu̯ʀijɑn	hear	hˈiɚ	hˈiʀ	1
+hear	Proto-West Germanic	hauʀijan	hˈɑu̯ʀijɑn	hear	hˈiɚ	hˈiɹ	1
 here	Proto-West Germanic	hēr	hˈeːr	here	hˈiɚ	hˈiɹ	1
 hair	Proto-West Germanic	hār	hˈɑːr	hair	hˈɛɚ	hˈiɹ	2
 heart	Proto-West Germanic	hertā	hˈertɑː	heart	hˈɑɹʔ	hˈɝʔ	2
@@ -260,7 +259,7 @@ wheel	Proto-West Germanic	hwehwl	xʷˈexʷl	wheel	wˈiɫ	ˈiʷɫ	2
 white	Proto-West Germanic	hwīt	xʷˈiːt	white	wˈʌɪ̯ʔ	ˈʌɪ̯ʔ	1
 year	Proto-West Germanic	jār	jˈɑːr	year	jˈiɚ	jˈiɹ	1
 young	Proto-West Germanic	jung	jˈuŋɡ	young	jˈʌŋ	jˈʌŋɡ	1
-ye	Proto-West Germanic	jiʀ	jˈiʀ	you	jˈu	jˈɪʀ	2
+ye	Proto-West Germanic	jiʀ	jˈiʀ	you	jˈu	jˈi	1
 calf	Proto-West Germanic	kalb	kˈɑlβ	calf	kʰˈæf	ʧˈæɫf	3
 cold	Proto-West Germanic	kald	kˈɑld	cold	kʰˈoʊ̯ɫd	ʧˈæɫd	5
 ken	Proto-West Germanic	kannijan	kˈɑnnijɑn	ken	kʰˈɛn	ʧˈɪn	3
@@ -270,7 +269,7 @@ knee	Proto-West Germanic	kneu	knˈeu̯	knee	nˈi	kʰnˈi	2
 knot	Proto-West Germanic	knottō	knˈottɔː	knot	nˈɑʔ	kʰnˈɑʔ	2
 king	Proto-West Germanic	kuning	kˈuniŋɡ	king	kʰˈɪŋ	ʧˈaɪ̯nəŋɡ	7
 can	Proto-West Germanic	kunnan	kˈunnɑn	*can	kʰˈɛə̯n	kʰˈʌn	3
-cow	Proto-West Germanic	kō	kˈɔː	cow	kʰˈaʊ̯	kʰˈoʊ̯	1
+cow	Proto-West Germanic	kō	kˈɔː	cow	kʰˈaʊ̯	kʰ	4
 come	Proto-West Germanic	kweman	kʷˈemɑn	come	kʰˈʌm	kʰwˈim	2
 lamb	Proto-West Germanic	lamb	lˈɑmb	lamb	lˈɛə̯m	lˈɛə̯mb	1
 long	Proto-West Germanic	lang	lˈɑŋɡ	long	lˈɑŋ	lˈeɪ̯ŋɡ	4
@@ -285,9 +284,8 @@ men	Proto-West Germanic	manni	mˈɑnni	men	mˈɛn	mˈɪn	1
 sea	Proto-West Germanic	mari	mˈɑri	mere	mˈiɚ	mˈiɹ	1
 milk	Proto-West Germanic	meluk	mˈeluk	milk	mˈɪɫk	mˈiɫək	2
 month	Proto-West Germanic	mānōþ	mˈɑːnɔːθ	month	mˈʌnθ	mˈunəθ	2
-me	Proto-West Germanic	miʀ	mˈiʀ	me	mˈi	mˈɪʀ	2
 mother	Proto-West Germanic	mōder	mˈɔːdɛr	mother	mˈʌðɚ	mˈuɾɚ	2
-mice	Proto-West Germanic	mūsi	mˈuːsi	mice	mˈaɪ̯s	mˈaɪ̯z	1
+mice	Proto-West Germanic	mūsi	mˈuːsi	mice	mˈaɪ̯s	mˈʌɪ̯s	1
 fingernail	Proto-West Germanic	nagl	nˈɑɣl	nail	nˈeɪ̯ɫ	nˈæi̯ɫ	2
 night	Proto-West Germanic	naht	nˈɑxt	night	nˈʌɪ̯ʔ	nˈeɪ̯ʔ	1
 naked	Proto-West Germanic	nakkwad	nˈɑkkʷɑd	naked	nˈeɪ̯kɪd	nˈækəd	4
@@ -309,7 +307,7 @@ salt	Proto-West Germanic	salt	sˈɑlt	salt	sˈɑɫʔ	sˈæɫʔ	1
 seven	Proto-West Germanic	sebun	sˈeβun	seven	sˈɛvn̩	sˈivn̩	1
 six	Proto-West Germanic	sehs	sˈexs	six	sˈɪks	sˈɛks	1
 see	Proto-West Germanic	sehwan	sˈexʷɑn	see	sˈi	sˈiʷ	1
-sick	Proto-West Germanic	sōkijan	sˈɔːkijɑn	sick	sˈɪk	sˈiʧəi̯n̩	7
+sick	Proto-West Germanic	seuk	sˈeu̯k	sick	sˈɪk	sˈik	1
 sing	Proto-West Germanic	singwan	sˈiŋɡʷɑn	sing	sˈɪŋ	sˈɪŋɡʷ	2
 shape	Proto-West Germanic	skappjan	skˈɑppjɑn	shape	ʃˈeɪ̯p	ʃˈɛp	3
 sharp	Proto-West Germanic	skarp	skˈɑrp	sharp	ʃˈɑɹp	ʃˈæɹp	1
@@ -318,7 +316,7 @@ shoot	Proto-West Germanic	skeutan	skˈeu̯tɑn	shoot	ʃˈuʔ	ʃˈiʔ	1
 slay	Proto-West Germanic	slahan	slˈɑhɑn	slay	slˈeɪ̯	slˈeɪ̯n	1
 seek	Proto-West Germanic	sōkijan	sˈɔːkijɑn	seek	sˈik	sˈiʧ	1
 star	Proto-West Germanic	sterrō	stˈerrɔː	star	stˈɑɹ	stˈɝ	2
-star	Proto-West Germanic	sternō	stˈernɔː	star	stˈɑɹ	stˈɝ	2
+star	Proto-West Germanic	sternō	stˈernɔː	star	stˈɑɹ	stˈɝn	2
 storm	Proto-West Germanic	sturm	stˈurm	storm	stˈɔɹm	stˈʌɹm	1
 suck	Proto-West Germanic	sūkan	sˈuːkɑn	suck	sˈʌk	sˈaʊ̯k	3
 summer	Proto-West Germanic	sumar	sˈumɑr	summer	sˈʌmɚ	sˈaʊ̯mɚ	3
@@ -331,6 +329,7 @@ tear	Proto-West Germanic	tahr	tˈɑhr	tear	tʰˈiɚ	tʰˈeɪ̯hɚ	4
 count	Proto-West Germanic	talljan	tˈɑlljɑn	tell	tʰˈɛɫ	tʰˈɛɫɫ	1
 ten	Proto-West Germanic	tehun	tˈehun	ten	tʰˈɛn	tʰˈin	1
 tile	Proto-West Germanic	tigulā	tˈiɣulɑː	tile	tʰˈaɪ̯ɫ	tʰˈaɪ̯ɫ̩	1
+tree	Proto-West Germanic	treu	trˈew	tree	tʰɹˈi	tʰɹˈiw	1
 tongue	Proto-West Germanic	tungā	tˈuŋɡɑː	tongue	tʰˈʌŋ	tʰˈʌŋɡ	1
 two	Proto-West Germanic	twai-	twˈɑi̯	two	tʰˈu	tʰwˈoʊ̯	4
 two	Proto-West Germanic	twain-	twˈɑi̯n	two	tʰˈu	tʰwˈoʊ̯n	5
@@ -349,7 +348,6 @@ weapon	Proto-West Germanic	wāpn	wˈɑːpn	weapon	wˈɛpn̩	wˈipn̩	1
 week	Proto-West Germanic	wikā	wˈikɑː	week	wˈik	wˈaɪ̯ʧ	4
 wild	Proto-West Germanic	wilþī	wˈilθiː	wild	wˈaɪ̯ɫd	wˈjuɫd	3
 know	Proto-West Germanic	witan	wˈitɑn	wit	wˈɪʔ	wˈʌɪ̯ʔ	2
-we	Proto-West Germanic	wiʀ	wˈiʀ	we	wˈi	wˈɪʀ	2
 wolf	Proto-West Germanic	wulf	wˈulf	wolf	wˈʊɫf	wˈʌɫf	1
 wool	Proto-West Germanic	wullu	wˈullu	wool	wˈʊɫ	wˈʌɫ	1
 wish	Proto-West Germanic	wunskijan	wˈunskijɑn	wish	wˈɪʃ	wˈʌɪ̯ʃ	2
@@ -357,12 +355,12 @@ word	Proto-West Germanic	word	wˈord	word	wˈɝd	wˈɔɹd	2
 worm	Proto-West Germanic	wurmi	wˈurmi	worm	wˈɝm	wˈɪɹm	2
 thick	Proto-West Germanic	þikkwī	θˈikkʷiː	thick	θˈɪk	θˈɪʧ	1
 thing	Proto-West Germanic	þing	θˈiŋɡ	thing	θˈɪŋ	θˈɪŋɡ	1
-three	Proto-West Germanic	þrīʀ	θrˈiːʀ	three	θɹˈi	θɹˈaɪ̯ʀ	4
 press	Proto-West Germanic	þrukkijan	θrˈukkijɑn	thrutch	θɹˈʌʧ	θɹˈɪʧ	1
 thumb	Proto-West Germanic	þūmō	θˈuːmɔː	thumb	θˈʌm	θˈaʊ̯m	3
 thunder	Proto-West Germanic	þunr	θˈunr	thunder	θˈʌndɚ	θˈʌnɹ	2
 thirst	Proto-West Germanic	þurstu	θˈurstu	thirst	θˈɝst	θˈʌɹst	2
 plum	Proto-West Germanic	plūmā	plˈuːmɑː	plum	pʰlˈʌm	pʰlˈaʊ̯m	3
+cheese	Proto-West Germanic	kāsī	kˈɑːziː	cheese	ʧˈiz	ʧˈis	1
 church	Proto-West Germanic	kirikā	kˈirikɑː	church	ʧˈɝʧ	ʧˈiu̯ɚəʧ	5
 nose	Proto-West Germanic	nosu	nˈozu	nose	nˈoʊ̯z	nˈɑs	4
 speech	Proto-West Germanic	sprāku	sprˈɑːku	speech	spˈiʧ	spɹˈiʧ	1
@@ -396,12 +394,12 @@ death	Old English	dēaþ	dˈæːɑ̯θ	death	dˈɛθ	dˈeɪ̯θ	3
 animal	Old English	dēor	dˈeːo̯r	deer	dˈiɚ	dˈiɹ	1
 expensive	Old English	dīere	dˈiːy̯re	dear	dˈiɚ	dˈiɹ	1
 dream	Old English	drēam	drˈæːɑ̯m	dream	dɹˈim	dɹˈeɪ̯m	3
-dove	Old English	dūve	dˈuːve	dove	dˈʌv	dˈaʊ̯v	3
+drive	Old English	drīfan	drˈiːvɑn	drive	dɹˈaɪ̯v	dɹˈʌɪ̯f	2
+dove	Old English	dūve	dˈuːve	dove	dˈʌv	dˈaʊ̯f	4
 daughter	Old English	dohtor	dˈoxtor	daughter	dˈɑɾɚ	dˈuɾɚ	1
 dwarf	Old English	dweorg	dwˈeo̯rɣ	dwarf	dwˈɔɹf	dwˈɝɣ	3
 I	Old English	iċ	ˈiʧ	I	ˈaɪ̯	ˈɪʧ	2
 eel	Old English	ǣl	ˈæːɫ	eel	ˈiɫ	ˈeɪ̯ɫ	3
-earth	Old English	eorþe	ˈeo̯rðe	earth	ˈɝθ	ˈɝð	1
 father	Old English	fæder	fˈæder	father	fˈɑðɚ	fˈeɪ̯ɾɚ	4
 few	Old English	fēaw	fæːɑ̯w	few	fjˈu	fəw	3
 four	Old English	fēower	fˈeːo̯wer	four	fˈɔɹ	fˈiwɚ	3
@@ -413,6 +411,7 @@ flesh	Old English	flǣsċ	flˈæːʃ	flesh	flˈɛʃ	flˈeɪ̯ʃ	3
 fly	Old English	flēogan	flˈeːo̯ɣɑn	fly	flˈaɪ̯	flˈij	3
 housefly	Old English	flēoge	flˈeːo̯ɣe	fly	flˈaɪ̯	flˈij	3
 foot	Old English	fōt	fˈoːt	foot	fˈʊʔ	fˈuʔ	1
+freeze	Old English	frēosan	frˈeːo̯zɑn	freeze	fɹˈiz	fɹˈis	1
 friend	Old English	frēond	frˈeːo̯nd	friend	fɹˈɛnd	fɹˈind	1
 fresh	Old English	fersċ	fˈerʃ	fresh	fɹˈɛʃ	fˈɝʃ	2
 bird	Old English	fugol	fˈuɣoɫ	fowl	fˈaʊ̯ɫ	fˈaʊ̯ɫ̩	1
@@ -421,7 +420,7 @@ folk	Old English	folc	fˈoɫk	folk	fˈoʊ̯k	fˈɑɫk	3
 full	Old English	full	fˈuɫɫ	full	fˈʊɫ	fˈʌɫ	1
 go	Old English	gān	ɡˈɑːn	go	ɡˈoʊ̯	ɡˈoʊ̯n	1
 yarn	Old English	ġearn	jˈæɑ̯rn	yarn	jˈɑɹn	jˈæɹn	1
-give	Old English	ġiefan	jˈiy̯vɑn	give	ɡˈɪv	ɡˈiv	1
+give	Old English	ġiefan	jˈiy̯vɑn	give	ɡˈɪv	ɡˈif	2
 yellow	Old English	ġeolu	jˈeo̯lu	yellow	jˈɛɫoʊ̯	jˈɛɫ	3
 good	Old English	gōd	ɡˈoːd	good	ɡˈʊd	ɡˈud	1
 gold	Old English	gold	ɡˈoɫd	gold	ɡˈoʊ̯ɫd	ɡˈɑɫd	3
@@ -544,8 +543,9 @@ thumb	Old English	þūma	θˈuːmɑ	thumb	θˈʌm	θˈaʊ̯m	3
 thunder	Old English	þunor	θˈunor	thunder	θˈʌndɚ	θˈaʊ̯nɚ	4
 thirst	Old English	þurst	θˈurst	thirst	θˈɝst	θˈʌɹst	2
 plum	Old English	plūme	plˈuːme	plum	pʰlˈʌm	pʰlˈaʊ̯m	3
+cheese	Old English	ċīese	ʧˈiːy̯ze	cheese	ʧˈiz	ʧˈis	1
 church	Old English	ċiriċe	ʧˈiriʧe	church	ʧˈɝʧ	ʧˈaɪ̯ɚəʧ	5
-nose	Old English	nosu	nˈozu	nose	nˈoʊ̯z	nˈuz	3
+nose	Old English	nosu	nˈozu	nose	nˈoʊ̯z	nˈus	4
 speech	Old English	sprǣċ	sprˈæːʧ	speech	spˈiʧ	spɹˈeɪ̯ʧ	4
 eight	Middle English	eighte	ˈɛi̯xtə	eight	ˈeɪ̯ʔ	ˈɛi̯ʔ	2
 eleven	Middle English	elleven	elˈeːvən	eleven	əlˈɛvn̩	ɛlˈivn̩	2
@@ -573,15 +573,17 @@ deadly	Middle English	dedly	dˈɛːdliː	deadly	dˈɛdɫi	dˈidɫaɪ̯	4
 death	Middle English	deeth	dˈɛːθ	death	dˈɛθ	dˈiθ	1
 animal	Middle English	dere	dˈeːr	deer	dˈiɚ	dˈiɹ	1
 expensive	Middle English	dere	dˈeːrə	dear	dˈiɚ	dˈiɹ	1
-dove	Middle English	douve	dˈuːvə	dove	dˈʌv	dˈaʊ̯v	3
+drive	Middle English	driven	drˈiːvən	drive	dɹˈaɪ̯v	dɹˈʌɪ̯f	2
+dove	Middle English	douve	dˈuːvə	dove	dˈʌv	dˈaʊ̯f	4
 daughter	Middle English	doughter	dˈɔu̯xtər	daughter	dˈɑɾɚ	dˈoʊ̯ɾɚ	3
 dwarf	Middle English	dwergh	dwˈerɣ	dwarf	dwˈɔɹf	dwˈɝɣ	3
-earth	Middle English	erthe	ˈerðə	earth	ˈɝθ	ˈɝð	1
 father	Middle English	fader	fˈaːdər	father	fˈɑðɚ	fˈeɪ̯ɾɚ	4
 few	Middle English	fewe	fˈɛu̯ə	few	fjˈu	fˈju	2
 four	Middle English	four	fˈɔu̯r	four	fˈɔɹ	fˈoʊ̯ɚ	4
+five	Middle English	five	fˈiːv	five	fˈaɪ̯v	fˈʌɪ̯f	2
 flesh	Middle English	flesh	flˈeːʃ	flesh	flˈɛʃ	flˈiʃ	1
 foot	Middle English	fot	fˈoːt	foot	fˈʊʔ	fˈuʔ	1
+freeze	Middle English	fresen	frˈeːzən	freeze	fɹˈiz	fɹˈis	1
 friend	Middle English	frend	frˈeːnd	friend	fɹˈɛnd	fɹˈind	1
 bird	Middle English	fowel	fˈuːəɫ	fowl	fˈaʊ̯ɫ	fˈaʊ̯ɫ̩	1
 follow	Middle English	folwen	fˈɔɫwən	follow	fˈɑɫoʊ̯	fˈɑɫw	3
@@ -589,10 +591,11 @@ folk	Middle English	folk	fˈɔɫk	folk	fˈoʊ̯k	fˈɑɫk	3
 full	Middle English	ful	fˈuɫ	full	fˈʊɫ	fˈʌɫ	1
 go	Middle English	gon	ɡˈɔːn	go	ɡˈoʊ̯	ɡˈoʊ̯n	1
 yarn	Middle English	yarn	jˈarn	yarn	jˈɑɹn	jˈæɹn	1
+give	Middle English	given	ɡˈivən	give	ɡˈɪv	ɡˈɪf	1
 good	Middle English	good	ɡˈoːd	good	ɡˈʊd	ɡˈud	1
 great	Middle English	grete	ɡrˈɛːt	great	ɡɹˈeɪ̯ʔ	ɡɹˈiʔ	3
 gold	Middle English	gold	ɡˈoːld	gold	ɡˈoʊ̯ɫd	ɡˈuɫd	3
-have	Middle English	haven	hˈaːvən	have	hˈæv	hˈeɪ̯v	3
+have	Middle English	haven	hˈaːvən	have	hˈæv	hˈeɪ̯f	4
 holy	Middle English	holy	hˈɔːliː	holy	hˈoʊ̯ɫi	hˈoʊ̯ɫaɪ̯	3
 hot	Middle English	hot	hˈɔːt	hot	hˈɑʔ	hˈoʊ̯ʔ	3
 half	Middle English	half	hˈaɫf	half	hˈæf	hˈæɫf	1
@@ -646,6 +649,7 @@ tear	Middle English	teer	tˈɛːr	tear	tʰˈiɚ	tʰˈiɹ	1
 tongue	Middle English	tonge	tˈunɡə	tongue	tʰˈʌŋ	tʰˈʌnɡ	2
 two	Middle English	two	twˈɔː	two	tʰˈu	tʰwˈoʊ̯	4
 twenty	Middle English	twenty	twˈeːntiː	twenty	tʰwˈɛnti	tʰwˈintaɪ̯	4
+twelve	Middle English	twelve	twˈeɫvə	twelve	tʰwˈɛɫv	tʰwˈɛɫf	1
 oven	Middle English	oven	ˈɔːvən	oven	ˈʌvn̩	ˈoʊ̯vn̩	3
 us	Middle English	us	ˈuːs	us	ˈʌs	ˈaʊ̯s	3
 weak	Middle English	weik	wˈæi̯k	weak	wˈik	wˈæi̯k	2
@@ -665,4 +669,6 @@ thirteen	Middle English	thrittene	θrˈiteːnə	thirteen	θˈɝttin	θɹˈɪɾin
 thumb	Middle English	thombe	θˈumbə	thumb	θˈʌm	θˈʌmb	1
 thirst	Middle English	thurst	θˈurst	thirst	θˈɝst	θˈʌɹst	2
 plum	Middle English	ploume	plˈuːmə	plum	pʰlˈʌm	pʰlˈaʊ̯m	3
+cheese	Middle English	chese	ʧˈeːzə	cheese	ʧˈiz	ʧˈis	1
 church	Middle English	chirche	ʧˈirʧə	church	ʧˈɝʧ	ʧˈɪɹʧ	2
+nose	Middle English	nose	nˈɔːzə	nose	nˈoʊ̯z	nˈoʊ̯s	1

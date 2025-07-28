@@ -8,8 +8,7 @@ from histphon.constants import vowels, consonants, obstruents
 from histphon.reconstruction import Lect, Dialect
 from histphon.loanwords import loanword_source
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, toAngloFrisian
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import OldWestNorse
 from datasets.Germanic.transforms.regions import NorthSea, Anglia, Scotland, America, Canada
 
@@ -54,8 +53,11 @@ def toOldEnglish(word, **kwargs):
     # /i̯uː/ > /yː/
     word.sub('i̯uː', 'yː') 
 
-    # /u/ suffix is lost
-    word.sub('u$', '', description='/u/ suffix is lost')
+    # /-ɑ/ suffix is lost on feminine nouns
+    if 'FEM' in word.pos and 'NOUN' in word.pos:
+        word.sub('ɑ$', '', description='/-ɑ/ suffix is lost on feminine nouns')
+    elif 'NOUN' in word.pos:
+        word.sub('u$', '', description='/-u/ suffix is lost')
     # Resulting illicit final clusters resolved
     word.multisub(
         patterns=[rf'([{obstruents}])([θðβvf])$', rf'([θðβfvpbtdɡ])(?!n)([{consonants}])$'],
@@ -542,8 +544,8 @@ def toScots(word, pos='', **kwargs):
 
 OldEnglish = Lect(
     name = "Old English",
-    ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toOldEnglish],
+    ancestor = ProtoIngvaeonic,
+    innovations = [toAngloFrisian, toOldEnglish],
     regions = [NorthSea]
 )
 

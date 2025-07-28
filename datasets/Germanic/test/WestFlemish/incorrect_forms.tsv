@@ -1,6 +1,6 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	elve	ˈæwvə	ˈeə̯nɫəvə	6
-one	Proto-Germanic	ainaz	ˈɑi̯nɑz	êen	ˈeə̯n	ˈeə̯nəɾə	3
+one	Proto-Germanic	ainaz	ˈɑi̯nɑz	êen	ˈeə̯n	ˈeə̯nə	1
 ape	Proto-Germanic	apô	ˈɑpɔːː	oap	ˈɒːp	ˈɒːpə	1
 ear	Proto-Germanic	ausô	ˈɑu̯sɔːː	ôore	ˈoə̯ɾə	ˈoə̯zə	1
 better	Proto-Germanic	batizô	bˈɑtizɔːː	beter	bˈeːtɾ̩	bˈɒːtəɾə	3
@@ -24,6 +24,7 @@ goose	Proto-Germanic	gans	ɣˈɑns	ganze	ɦˈɑnzə	ɦˈɑnz̥	1
 yellow	Proto-Germanic	gelwaz	ɣˈelwɑz	geel	ɦˈeːɫ	ɦˈeːɫə	1
 grass	Proto-Germanic	grasą	ɣrˈɑsɑ̃	gras	ɦɾˈɑs	ɦɾˈɑz̥	2
 holy	Proto-Germanic	hailagaz	xˈɑi̯lɑɣɑz	eillig	ˈɛɫəç	ˈɛːɫəɦ̥	3
+hand	Proto-Germanic	handuz	xˈɑnduz	and	ˈɑnd̥	ˈɑndə	1
 hare	Proto-Germanic	hasô	xˈɑsɔːː	hoas	ˈɒːz̥	ˈɒːzə	1
 head	Proto-Germanic	haubudą	xˈɑu̯βuðɑ̃	oofd	ˈoə̯fd̥	ˈoə̯vəd̥	2
 heart	Proto-Germanic	hertô	xˈertɔːː	erte	ˈæɾtə	ˈɛːɾtə	2
@@ -44,13 +45,12 @@ new	Proto-Germanic	niwjaz	nˈiu̯jɑz	nieuwe	nˈiə̯ʋə	nˈiə̯	2
 north	Proto-Germanic	nurþrą	nˈurθrɑ̃	nôord	nˈoːɾd̥	nˈoːɾdɾ̩	2
 ride	Proto-Germanic	rīdaną	rˈiːðɑnɑ̃	ryn	ɾˈin̩	ɾˈidn̩	1
 rich	Proto-Germanic	rīkijaz	rˈiːkijɑz	ryk	ɾˈik	ɾˈikə	1
-soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	ziele	zˈiə̯ɫə	zˈeə̯ʋɫ	3
+soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	ziele	zˈiə̯ɫə	zˈeə̯ʋɫə	2
 sea	Proto-Germanic	saiwiz	sˈɑi̯wiz	zêe	zˈeə̯	zˈeə̯ʋə	2
 sand	Proto-Germanic	samdaz	sˈɑmdɑz	zand	zˈɑnd̥	zˈɑmd̥	1
 seven	Proto-Germanic	sebun	sˈeβun	zeevn	zˈeːvn̩	zˈeːvənə	2
 six	Proto-Germanic	sehs	sˈexs	zèsse	zˈɛsə	zˈeːzə	3
 see	Proto-Germanic	sehwaną	sˈexʷɑnɑ̃	zien	zˈiə̯n	zˈeːn̩	4
-self	Proto-Germanic	selbaz	sˈelβɑz	zelf	zˈæwf	zˈæwvə	2
 sharp	Proto-Germanic	skarpaz	skˈɑrpɑz	scherp	ʃhˈæɾp	ʃhˈɑɾp	1
 beautiful	Proto-Germanic	skauniz	skˈɑu̯niz	schoon	ʃhˈoə̯n	ʃhˈoə̯nə	1
 shield	Proto-Germanic	skelduz	skˈelduz	schild	ʃhˈɛwd̥	ʃhˈæwd̥	1
@@ -73,7 +73,7 @@ token	Proto-Germanic	taikną	tˈɑi̯knɑ̃	teken	tˈeə̯kn̩	tˈɛːkn̩	3
 ten	Proto-Germanic	tehun	tˈexun	tienne	tˈiə̯nə	tˈeːənə	3
 tile	Proto-Germanic	tigulǭ	tˈiɣulɔ̃ː	tèhle	tˈɛɦɫə	tˈeːɦəɫə	3
 tear	Proto-Germanic	trahnuz	trˈɑxnuz	troan	tɾˈɒːn	tɾˈɒːnə	1
-twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	twientig	tʋˈiə̯ntəɦ̥	tʋətˈeːɦəʋəɾə	9
+twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	twientig	tʋˈiə̯ntəɦ̥	tʋətˈeːɦəʋə	8
 twelve	Proto-Germanic	twalif	twˈɑliɸ	twolve	tʋˈɔwvə	tʋˈɒːɫəvə	4
 over	Proto-Germanic	uber	ˈuβer	oovr	ˈoːvɾ̩	ˈøːvɾ̩	1
 oven	Proto-Germanic	ufnaz	ˈuɸnɑz	oovn	ˈoːvn̩	ˈøːvn̩	1
@@ -85,26 +85,20 @@ weather	Proto-Germanic	wedrą	wˈeðrɑ̃	weer	ʋˈeːɾ	ʋˈeːdɾ̩	2
 we	Proto-Germanic	wīz	wˈiːz	wyder	ʋˈidɾ̩	ʋˈyː	4
 Teutonic	Proto-Germanic	þiudiskaz	θˈiu̯ðiskɑz	duuts	dˈyːts	dˈiə̯dəs	5
 thirteen	Proto-Germanic	þritehun	θrˈitexun	dertienne	dˈæɾtiə̯nə	dɾˈeːtənə	5
-three	Proto-Germanic	þrīz	θrˈiːz	drieje	dɾˈiə̯jə	dɾˈiɾə	3
+three	Proto-Germanic	þrīz	θrˈiːz	drieje	dɾˈiə̯jə	dɾˈiə	3
 thunder	Proto-Germanic	þunraz	θˈunrɑz	dundr	dˈœndɾ̩	dˈunɾ	3
 thousand	Proto-Germanic	þūsundī	θˈuːsundiː	duusd	dˈyːsd̥	dˈyːzəndə	4
-edge	Proto-West Germanic	aggju	ˈɑɣɣju	egge	ˈæɦə	ˈæɦ̥	1
 one	Proto-West Germanic	ain	ˈɑi̯n	êen	ˈeə̯n	ˈeə̯nə	1
 egg	Proto-West Germanic	aij	ˈɑi̯j	ei	ˈɛː	ˈeə̯j	4
 ape	Proto-West Germanic	apō	ˈɑpɔː	oap	ˈɒːp	ˈɒːpə	1
-ear	Proto-West Germanic	auʀā	ˈɑu̯ʀɑː	ôore	ˈoə̯ɾə	ˈoə̯ʀə	1
-better	Proto-West Germanic	batiʀō	bˈɑtiʀɔː	beter	bˈeːtɾ̩	bˈɒːtəʀə	4
+better	Proto-West Germanic	batiʀō	bˈɑtiʀɔː	beter	bˈeːtɾ̩	bˈɒːtəɾə	3
 bee	Proto-West Germanic	bijā	bˈijɑː	bie	bˈiə	bˈɒː	2
 leaf	Proto-West Germanic	blad	blˈɑd	bloar	bɫˈɒːɾ	bɫˈɑd̥	3
 brew	Proto-West Germanic	breuwan	brˈeu̯wɑn	brouwn	bɾˈuʋn̩	bɾˈiə̯ʋn̩	3
 brother	Proto-West Germanic	brōþer	brˈɔːθɛr	broer	bɾˈuə̯ɾ	bɾˈuə̯dɾ̩	2
-bridge	Proto-West Germanic	bruggju	brˈuɣɣju	brugge	bɾˈœɦə	bɾˈœɦ̥	1
-animal	Proto-West Germanic	deuʀ	dˈeu̯ʀ	dier	dˈiə̯ɾ	dˈiə̯ʀ	1
 dry	Proto-West Germanic	drūgī	drˈuːɣiː	droog	dɾˈoə̯ɦ̥	dɾˈyːɦə	4
 dry	Proto-West Germanic	draugī	drˈɑu̯ɣiː	droog	dɾˈoə̯ɦ̥	dɾˈoə̯ɦə	1
 I	Proto-West Germanic	ik	ˈik	k	ək	ˈɛk	2
-earth	Proto-West Germanic	erþu	ˈerθu	eirde	ˈɛːɾdə	ˈɛːɾd̥	1
-father	Proto-West Germanic	etan	ˈetɑn	voader	vˈɒːdɾ̩	ˈeːtn̩	4
 four	Proto-West Germanic	feuwar	fˈeu̯wɑr	viere	vˈiə̯ɾə	vˈiə̯ʋəɾə	2
 five	Proto-West Germanic	fimf	fˈimf	vuve	vˈyːvə	vˈɛmvə	2
 fire	Proto-West Germanic	fuir	fˈuir	vier	vˈiə̯ɾ	vˈyːɾ	3
@@ -116,9 +110,9 @@ goat	Proto-West Germanic	gait	ɣˈɑi̯t	gjitte	ɦˈeə̯tə	ɦˈeə̯t	1
 goose	Proto-West Germanic	gans	ɣˈɑns	ganze	ɦˈɑnzə	ɦˈɑns	2
 yellow	Proto-West Germanic	gelu	ɣˈelu	geel	ɦˈeːɫ	ɦˈæɫ	2
 holy	Proto-West Germanic	hailag	hˈɑi̯lɑɣ	eillig	ˈɛɫəç	ˈɛːɫəɦ̥	3
+hand	Proto-West Germanic	handu	hˈɑndu	and	ˈɑnd̥	ˈɑndə	1
 hare	Proto-West Germanic	hasō	hˈɑzɔː	hoas	ˈɒːz̥	ˈɒːzə	1
 head	Proto-West Germanic	haubud	hˈɑu̯βud	oofd	ˈoə̯fd̥	ˈoə̯vəd̥	2
-hear	Proto-West Germanic	hauʀijan	hˈɑu̯ʀijɑn	ôor'n	ˈoə̯ɾn̩	ˈoə̯ʀn̩	1
 heart	Proto-West Germanic	hertā	hˈertɑː	erte	ˈæɾtə	ˈɛːɾtə	2
 nut	Proto-West Germanic	hnut	hnˈut	neut	nˈøːt	nˈœt	2
 ridge	Proto-West Germanic	hrugi	hrˈuɣɣi	rik	ɾˈɛk	ɾˈœɦə	3
@@ -127,27 +121,26 @@ house	Proto-West Germanic	hūs	hˈuːs	uus	ˈyːz̥	ˈyːs	2
 whale	Proto-West Germanic	hwal	xʷˈɑl	wal	ʋˈɑɫ	ɦʷˈɑɫ	2
 what	Proto-West Germanic	hwat	xʷˈɑt	wat	ʋˈɑt	ɦʷˈɑt	2
 ice	Proto-West Germanic	īs	ˈiːs	ys	ˈiz̥	ˈis	2
-ye	Proto-West Germanic	jiʀ	jˈiʀ	gy	ɦˈi	jˈɛʀ	3
+ye	Proto-West Germanic	jiʀ	jˈiʀ	gy	ɦˈi	jˈi	1
 come	Proto-West Germanic	kweman	kʷˈemɑn	komn	kˈoːmn̩	kʋˈeːmn̩	2
 lamb	Proto-West Germanic	lamb	lˈɑmb	lam	ɫˈɑm	ɫˈɑmb̥	2
+liver	Proto-West Germanic	libru	lˈiβru	lever	ɫˈeːvɾ̩	ɫˈeːvɾə	1
 light	Proto-West Germanic	lį̄ht	lˈĩːxt	lucht	ɫˈœht	ɫˈiht	1
 louse	Proto-West Germanic	lūs	lˈuːs	luus	ɫˈyːz̥	ɫˈyːs	2
 human	Proto-West Germanic	mannisk	mˈɑnnisk	mins	mˈɛns	mˈɑnəs	2
 milk	Proto-West Germanic	meluk	mˈeluk	melk	mˈæwk	mˈeːɫək	4
-midge	Proto-West Germanic	muggju	mˈuɣɣju	mugge	mˈœɦə	mˈœɦ̥	1
 mouse	Proto-West Germanic	mūs	mˈuːs	muus	mˈyːz̥	mˈyːs	2
 nine	Proto-West Germanic	neun	nˈeu̯n	neegn	nˈeːɦn̩	nˈiə̯nə	4
 new	Proto-West Germanic	niwi	nˈiu̯i	nieuwe	nˈiə̯ʋə	nˈiə̯	2
 north	Proto-West Germanic	norþr	nˈorθr	nôord	nˈoːɾd̥	nˈoːɾdɾ̩	2
 ride	Proto-West Germanic	rīdan	rˈiːdɑn	ryn	ɾˈin̩	ɾˈidn̩	1
 rich	Proto-West Germanic	rīkī	rˈiːkiː	ryk	ɾˈik	ɾˈikə	1
-soul	Proto-West Germanic	saiwalu	sˈɑi̯wɑlu	ziele	zˈiə̯ɫə	zˈeə̯ʋəɫ	3
+soul	Proto-West Germanic	saiwalu	sˈɑi̯wɑlu	ziele	zˈiə̯ɫə	zˈeə̯ʋɫə	2
 sea	Proto-West Germanic	saiwi	sˈɑi̯wi	zêe	zˈeə̯	zˈeə̯ʋə	2
 sand	Proto-West Germanic	samd	sˈɑmd	zand	zˈɑnd̥	zˈɑmd̥	1
 seven	Proto-West Germanic	sebun	sˈeβun	zeevn	zˈeːvn̩	zˈeːvənə	2
 six	Proto-West Germanic	sehs	sˈexs	zèsse	zˈɛsə	zˈeːzə	3
 see	Proto-West Germanic	sehwan	sˈexʷɑn	zien	zˈiə̯n	zˈeːhʷn̩	5
-sick	Proto-West Germanic	sōkijan	sˈɔːkijɑn	ziek	zˈiə̯k	zˈuə̯kəjn̩	5
 sharp	Proto-West Germanic	skarp	skˈɑrp	scherp	ʃhˈæɾp	ʃhˈɑɾp	1
 beautiful	Proto-West Germanic	skaunī	skˈɑu̯niː	schoon	ʃhˈoə̯n	ʃhˈoə̯nə	1
 shield	Proto-West Germanic	skeldu	skˈeldu	schild	ʃhˈɛwd̥	ʃhˈæwd̥	1
@@ -157,8 +150,8 @@ snow	Proto-West Germanic	snaiw	snˈɑi̯w	snêeuw	snˈeə̯w	snˈeə̯ʋ	1
 star	Proto-West Germanic	sternō	stˈernɔː	sterre	stˈæɾə	stˈɛːɾnə	3
 storm	Proto-West Germanic	sturm	stˈurm	storm	stˈɔɾm	stˈuːɾəm	3
 suck	Proto-West Germanic	sūgan	sˈuːɣɑn	zoogn	zˈoːɦn̩	zˈyːɦn̩	1
-sow	Proto-West Germanic	sugu	sˈuɣu	zeuge	zˈøːɦə	zˈœɦ̥	3
 summer	Proto-West Germanic	sumar	sˈumɑr	zomer	zˈoːmɾ̩	zˈøːmɾ̩	1
+sorrow	Proto-West Germanic	sorgu	sˈorɣu	zorg	zˈɔɾɦ̥	zˈɔɾɦə	1
 sword	Proto-West Germanic	swerd	swˈerd	zwoard	zʋˈɒːɾd̥	zʋˈɛːɾd̥	1
 sister	Proto-West Germanic	swester	swˈestɛr	zustr	zˈœstɾ̩	zʋˈæstɾ̩	2
 swim	Proto-West Germanic	swimman	swˈimmɑn	zwemmn	zʋˈæmn̩	zʋˈɛmn̩	1
@@ -176,14 +169,14 @@ otter	Proto-West Germanic	otr	ˈotr	otter	ˈɔtɾ̩	ˈøːtɾ̩	2
 owl	Proto-West Germanic	uwwilā	ˈuwwilɑː	uul	ˈyːɫ	ˈøːwʋɫə	4
 warm	Proto-West Germanic	warm	wˈɑrm	warm	ʋˈɑɾəm	ʋˈɒːɾəm	2
 weather	Proto-West Germanic	wedr	wˈedr	weer	ʋˈeːɾ	ʋˈeːdɾ̩	2
-we	Proto-West Germanic	wiʀ	wˈiʀ	wyder	ʋˈidɾ̩	ʋˈɛʀ	4
-wool	Proto-West Germanic	wullu	wˈullu	wulle	ʋˈœɫə	ʋˈœɫ	1
-three	Proto-West Germanic	þrīʀ	θrˈiːʀ	drieje	dɾˈiə̯jə	dɾˈiʀə	3
+we	Proto-West Germanic	wiʀ	wˈiʀ	wyder	ʋˈidɾ̩	ʋˈyː	4
+three	Proto-West Germanic	þrīʀ	θrˈiːʀ	drieje	dɾˈiə̯jə	dɾˈiə	3
 thunder	Proto-West Germanic	þunr	θˈunr	dundr	dˈœndɾ̩	dˈunɾ	3
 thousand	Proto-West Germanic	þūsundi	θˈuːzundi	duusd	dˈyːsd̥	dˈyːzəndə	4
 plum	Proto-West Germanic	plūmā	plˈuːmɑː	prume	pɾˈyːmə	pɫˈyːmə	1
 cheese	Proto-West Germanic	kāsī	kˈɑːziː	koas	kˈɒːz̥	kˈɒːzə	1
-nose	Proto-West Germanic	nosu	nˈozu	neus	nˈøːz̥	nˈɔz̥	2
+nose	Proto-West Germanic	nosu	nˈozu	neus	nˈøːz̥	nˈøːzə	1
+plant	Proto-West Germanic	plantu	plˈɑntu	plant	pɫˈɑnt	pɫˈɑntə	1
 oak	Old Dutch	ēk	ˈeːk	eik	ˈɛːk	ˈeə̯k	3
 eleven	Old Dutch	ellef	ˈellef	elve	ˈæwvə	ˈæɫəvə	2
 one	Old Dutch	ēn	ˈeːn	êen	ˈeə̯n	ˈeə̯nə	1

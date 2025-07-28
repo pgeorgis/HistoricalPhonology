@@ -9,7 +9,7 @@ from histphon.constants import vowels, consonants, obstruents
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Dialect
 from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic, toLateWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import Netherlands, Holland, SouthwestNetherlands, Zeeland, Flanders, WestFlanders, SouthHolland, SouthAfrica, MeuseRhine, Limburg, NorthRhine
 
@@ -51,7 +51,7 @@ def toOldFrankish(word, **kwargs):
     
     # Short /ɔ/ > /ɑ/
     word.sub('ɔ(?!ː)', 'ɑ', description='Short /ɔ/ > /ɑ/')
-        
+
     # Loss of /-u/ suffix
     # Except after /n/ ?
     word.sub('(?<!n)u$', '', description='Loss of /-u/ suffix')
@@ -895,7 +895,7 @@ def toWestFlemish(word, **kwargs):
 OldFrankish = Lect(
     name = "Old Frankish",
     ancestor= ProtoWestGermanic,
-    innovations = [toOldFrankish],
+    innovations = [toLateWestGermanic, toOldFrankish],
     regions = [Netherlands]
 )
 

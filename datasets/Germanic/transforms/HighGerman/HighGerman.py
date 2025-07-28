@@ -6,10 +6,10 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from phonUtils.initPhoneData import plosives, fricatives
 from phonUtils.phonTransforms import finalDevoicing, regressiveVoicingAssimilation
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Dialect
 from histphon.constants import vowels, consonants
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic, toLateWestGermanic
 from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman, ModernLowGerman
 from datasets.Germanic.transforms.regions import UpperGermany, Switzerland, Bavaria, CentralGermany, SouthRhine, CentralRhine, NorthRhine, WestCentralGermany, EastCentralGermany, EasternEurope, Poland
 
@@ -544,13 +544,12 @@ def toNewHighGerman(word, **kwargs):
 OldHighGerman = Lect(
     name = "Old High German",
     ancestor = ProtoWestGermanic,
-    innovations = [toOldHighGerman],
+    innovations = [toLateWestGermanic, toOldHighGerman],
 )
 
-OldUpperGerman = Lect(
-    name = "Old High German",
-    ancestor = ProtoWestGermanic,
-    innovations = [toOldHighGerman],
+OldUpperGerman = Dialect(
+    OldHighGerman,
+    name = "Old Upper German",
     regions = [UpperGermany],
 )
 

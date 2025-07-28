@@ -9,8 +9,7 @@ from histphon.constants import vowels, consonants, obstruents, fricatives
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Dialect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, i_suffixLoss, IngvaeonicUmlaut
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, i_suffixLoss, IngvaeonicUmlaut
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import LowerGermany, Westphalia, Eastphalia, NorthernLowerGermany, Schleswig, NortheastGermany, EastFrisia
 
@@ -18,7 +17,7 @@ from datasets.Germanic.transforms.regions import LowerGermany, Westphalia, Eastp
 def toOldSaxon(word, **kwargs):
     word.set_stage('Old Saxon')
 
-    word.end_rule('/z/ final devoicing')
+    word.end_rule('/z/ final devoicing', error_on_missing=False)
 
     # /kʷ, ɡʷ/ merged with /k, ɡ/, rounds following stressed vowel
     word.multisub(
@@ -604,8 +603,8 @@ def toModernLowGerman(word, **kwargs):
 
 OldSaxon = Lect(
     name = "Old Saxon",
-    ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toOldSaxon],
+    ancestor = ProtoIngvaeonic,
+    innovations = [toOldSaxon],
     regions=[LowerGermany]
 )
 

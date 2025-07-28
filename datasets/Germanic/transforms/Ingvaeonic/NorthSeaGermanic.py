@@ -4,7 +4,9 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from phonUtils.initPhoneData import fricatives, nasals
 from histphon.constants import vowels, consonants 
-from datasets.Germanic.transforms.regions import LowerGermany
+from histphon.reconstruction import Lect
+from datasets.Germanic.transforms.regions import NorthSea
+from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic, toLateWestGermanic
 
 
 def IngvaeonicUmlaut(word):
@@ -128,16 +130,32 @@ def toAngloFrisian(word, pos='', **kwargs):
     # /ɔː/ > /oː/
     word.sub('ˈɔː', 'ˈoː', description='/ɔː/ > /oː/')
 
-    # Intervocalic /θ, s/ > /ð, z/
+    # Fricatives voiced intervocalically /v, ð, z/, else voiceless /f, θ, s/
     word.set_rule(
-        patterns=[rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])', rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])', 'z̥'],
-        repls=[r'\1ð', r'\1z', 's'],
+        patterns=[
+            rf'([{vowels}][̯̃ː]*r?)f(?=ˈ?[{vowels}])',
+            rf'([{vowels}][̯̃ː]*r?)θ(?=ˈ?[{vowels}])',
+            rf'([{vowels}][̯̃ː]*r?)s(?=ˈ?[{vowels}])',
+            'z̥',
+            'z$',
+            'ð$',
+            'v$',
+        ],
+        repls=[r'\1v', r'\1ð', r'\1z', 's', 's', 'θ', 'f'],
         exception=['rz'],
         id='Intervocalic fricative voicing',
-        description='Intervocalic /θ, s/ > /ð, z/'
+        description='Fricatives voiced intervocalically /v, ð, z/, else voiceless /f, θ, s/'
     )
 
     # /jj/ > /j/
     word.sub('jj', 'j')
 
     return word
+
+
+ProtoIngvaeonic = Lect(
+    name = "Proto-Ingvaeonic",
+    ancestor = ProtoWestGermanic,
+    innovations = [toLateWestGermanic, toIngvaeonic],
+    regions = [NorthSea]
+)

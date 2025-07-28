@@ -107,6 +107,9 @@ def toProtoNorse(word, pos='', **kwargs):
     # Elsewhere /ɔ/ > /o/
     word.sub('ɔ', 'o', description='/ɔ/ > /o/')
 
+    # Final /o/ lost
+    word.sub('(?<!ˈ)o$', 'u', description='Final /o/ > /u/', uncertain=True)
+
     # Holtzmann's Law: *jj and *ww of Proto-Germanic became ggj and ggv
     word.multisub(
         patterns=['jj$', 'jj', 'ww'],

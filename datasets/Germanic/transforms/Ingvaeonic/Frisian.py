@@ -7,8 +7,7 @@ from phonUtils.phonTransforms import degeminate, finalDevoicing
 from histphon.constants import vowels, consonants, obstruents
 from histphon.reconstruction import Lect
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration, GermanicDevoiceMap
-from datasets.Germanic.transforms.EarlyGermanic import ProtoWestGermanic
-from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import toIngvaeonic, toAngloFrisian
+from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import ProtoIngvaeonic, toAngloFrisian
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
 from datasets.Germanic.transforms.regions import NorthSea, NorthFrisia, NorthFrisianIslands, EastFrisia, WestFrisia, EastScandinavia
 
@@ -463,8 +462,8 @@ def toNorthFrisian(word, pos='', **kwargs):
 
 ProtoFrisian = Lect(
     name = "Proto-Frisian",
-    ancestor = ProtoWestGermanic,
-    innovations = [toIngvaeonic, toAngloFrisian, toProtoFrisian],
+    ancestor = ProtoIngvaeonic,
+    innovations = [toAngloFrisian, toProtoFrisian],
     regions = [NorthSea]
 )
 

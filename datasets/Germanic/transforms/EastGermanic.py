@@ -4,7 +4,7 @@ from pathlib import Path
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
-from histphon.constants import CONSONANTS, OBSTRUENTS, VOWELS
+from histphon.constants import CONSONANTS, OBSTRUENTS, SONORANTS, VOWELS
 from histphon.reconstruction import Lect
 from phonUtils.phonTransforms import (finalDevoicing,
                                       regressiveVoicingAssimilation)
@@ -36,9 +36,12 @@ def toGothic(word, **kwargs):
     # /jj/ > /d/
     word.sub('jj', 'd')
 
+    # /ijɑ(z)/ suffix > /iː(z)/
+    word.sub(r'ij[ɑa](?=[sz]?$)', 'iː', description='/ijɑ(z)/ suffix > /iː(z)/')
+
     # Loss of unstressed short vowels, except where this would produce an illegal consonant cluster
     word.sub(fr'(?<!ˈ)[{VOWELS}](?![ː̯])', '',
-             exception=[f'[{OBSTRUENTS}mʍʷ]j?n'],
+             exception=[f'[{OBSTRUENTS}mʍʷ]j?n', rf'[{OBSTRUENTS}]w[zs]$', '[td]r[sz]$'],
              description='Loss of unstressed vowels')
 
     # /ɣ/ > /ɡ/ word-initially or before voiced consonants (not including /z/)

@@ -80,9 +80,9 @@ def toFaroese(word, **kwargs):
 
     # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
     word.multisub(
-        patterns=['[ɔo]ː', 'ɑː', 'iː', 'uː'],
+        patterns=['[ɔo]ː', '[ɑe]ː', 'iː', 'uː'],
         repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː', 'ʉːu̯'],
-        description='Long vowels diphthongize: /ɔː, ɑː, iː, uː/ > /ɔːu̯, ɛːa̯, ʊ̯iː, ʉːu̯/'
+        description='Long vowels diphthongize: /ɔː, ɑː~eː, iː, uː/ > /ɔːu̯, ɛːa̯, ʊ̯iː, ʉːu̯/'
     )
     
     # /ɛ(ː)i̯/ > /a(ː)i̯/

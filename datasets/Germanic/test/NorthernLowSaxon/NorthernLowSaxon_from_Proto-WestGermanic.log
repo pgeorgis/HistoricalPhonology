@@ -1,9 +1,9 @@
-Proto-West Germanic > Northern Low Saxon: 60.0% [165/275]
-Average 5.7 innovations
+Proto-West Germanic > Northern Low Saxon: 59.2% [164/277]
+Average 5.8 innovations
 
-Northern Low Saxon phones: 29 consonants, 23 vowels
+Northern Low Saxon phones: 29 consonants, 24 vowels
 Consonants: b, d, d̥, f, h, j, k, kʰ, l, l̩, m, m̩, n, n̩, p, pʰ, r, s, t, tʰ, v, x, z, ç, ŋ, ŋ̩, ɡ, ʃ, ʒ
-Vowels: ɐ, ə, ɪ, ˈa, ˈaɪ̯, ˈaʊ̯, ˈaː, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈø, ˈøː, ˈœ, ˈœː, ˈɔ, ˈɔʏ̯, ˈɔː, ˈɛ, ˈɪ, ˈʊ, ˈʏ
+Vowels: ɐ, ə, ɪ, ˈa, ˈaɪ̯, ˈaʊ̯, ˈaː, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈø, ˈøː, ˈœ, ˈœː, ˈɔ, ˈɔʏ̯, ˈɔː, ˈɛ, ˈɛː, ˈɪ, ˈʊ, ˈʏ
 
 <Proto-West Germanic "leaf": /blˈɑd/ <blad>
 	>Northern Low Saxon: /blˈad/ <Blatt> (1 changes)
@@ -854,6 +854,16 @@ hˈeːr > hˈaɪ̯r	/ɔː, eː/ > /aʊ̯, aɪ̯/
 hˈaɪ̯r > hˈaɪ̯ɐ	Postvocalic /r/ is vocalized to /ɐ/
 hˈaɪ̯ɐ		Final form
 
+<Proto-West Germanic "he": /hˈiʀ/ <hiʀ>
+	>Northern Low Saxon: /hˈaɪ̯/ <he> (3 changes)
+hˈiʀ		Etymon
+STAGE 1: LATE WEST GERMANIC
+hˈiʀ > hˈeʀ	/i/ > /e/ before tautosyllabic /r/
+hˈeʀ > hˈeː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
+STAGE 2: SCHLESWIGIAN
+hˈeː > hˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
+hˈaɪ̯		Final form
+
 <Proto-West Germanic "horn": /hˈorn/ <horn>
 	>Northern Low Saxon: /hˈaʊ̯ɐn/ <Hoorn> (5 changes)
 hˈorn		Etymon
@@ -1044,13 +1054,15 @@ hˈɛbn̩ > hˈɛbm̩	/-(e)n/ > /-m/ following labials
 hˈɛbm̩		Final form
 
 <Proto-West Germanic "ye": /jˈiʀ/ <jiʀ>
-	>Northern Low Saxon: */ʒˈiː/ - /ˈeːɐ~ʒˈʏm/ <ehr~jüm> [-2]
+	>Northern Low Saxon: */ʒˈaɪ̯/ - /ˈɛːɐ/ <ehr> [-4]
 jˈiʀ		Etymon
 STAGE 1: LATE WEST GERMANIC
-jˈiʀ > jˈiː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
+jˈiʀ > jˈeʀ	/i/ > /e/ before tautosyllabic /r/
+jˈeʀ > jˈeː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
 STAGE 2: SCHLESWIGIAN
-jˈiː > ʒˈiː	/j/ > /ʒ/ in onset
-ʒˈiː		Final form
+jˈeː > ʒˈeː	/j/ > /ʒ/ in onset
+ʒˈeː > ʒˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
+ʒˈaɪ̯		Final form
 
 <Proto-West Germanic "young": /jˈuŋɡ/ <jung>
 	>Northern Low Saxon: /ʒˈʊŋ/ <jung> (3 changes)
@@ -1374,11 +1386,14 @@ mˈeːlk > mˈeːlɡ	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
 mˈeːlɡ		Final form
 
 <Proto-West Germanic "me": /mˈiʀ/ <miʀ>
-	>Northern Low Saxon: /mˈiː/ <mi> (1 changes)
+	>Northern Low Saxon: */mˈaɪ̯/ - /mˈiː/ <mi> [-3]
 mˈiʀ		Etymon
 STAGE 1: LATE WEST GERMANIC
-mˈiʀ > mˈiː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
-mˈiː		Final form
+mˈiʀ > mˈeʀ	/i/ > /e/ before tautosyllabic /r/
+mˈeʀ > mˈeː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
+STAGE 2: SCHLESWIGIAN
+mˈeː > mˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
+mˈaɪ̯		Final form
 
 <Proto-West Germanic "mouth": /mˈunθ/ <munþ>
 	>Northern Low Saxon: /mˈʊnd/ <Mund> (4 changes)
@@ -2614,14 +2629,17 @@ vˈeːtn̩ > vˈeːdn̩	Lenition: /p, t, k/ following stressed vowels > /b, d, �
 vˈeːdn̩		Final form
 
 <Proto-West Germanic "we": /wˈiʀ/ <wiʀ>
-	>Northern Low Saxon: /vˈiː/ <wi> (3 changes)
+	>Northern Low Saxon: */vˈaɪ̯/ - /vˈiː/ <wi> [-3]
 wˈiʀ		Etymon
 STAGE 1: LATE WEST GERMANIC
-wˈiʀ > wˈiː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
+wˈiʀ > wˈeʀ	/i/ > /e/ before tautosyllabic /r/
+wˈeʀ > wˈeː	/ʀ/ lost on pronouns with compensatory lengthening on stressed vowels
 STAGE 2: MIDDLE LOW GERMAN
-wˈiː > ʋˈiː	/w/ > /ʋ/
-ʋˈiː > vˈiː	/ʋ/ > /v/
-vˈiː		Final form
+wˈeː > ʋˈeː	/w/ > /ʋ/
+ʋˈeː > vˈeː	/ʋ/ > /v/
+STAGE 3: SCHLESWIGIAN
+vˈeː > vˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
+vˈaɪ̯		Final form
 
 <Proto-West Germanic "wine": /wˈiːn/ <wīn>
 	>Northern Low Saxon: /vˈiːn/ <Wien> (2 changes)
@@ -3023,6 +3041,19 @@ STAGE 3: SCHLESWIGIAN
 STAGE 1: SCHLESWIGIAN
 ˈin > ˈɪn	Short vowels laxen and/or lower
 ˈɪn		Final form
+
+<Proto-West Germanic "you": /ˈiwwi/ <iwwi>
+	>Northern Low Saxon: */ˈɪv/ - /jˈuː/ <ju> [-3]
+ˈiwwi		Etymon
+STAGE 1: NORTH SEA GERMANIC
+ˈiwwi > ˈiww	Loss of /-i/ suffix
+STAGE 2: MIDDLE LOW GERMAN
+ˈiww > ˈiʋʋ	/w/ > /ʋ/
+ˈiʋʋ > ˈivv	/ʋ/ > /v/
+ˈivv > ˈiv	Loss of gemination
+STAGE 3: SCHLESWIGIAN
+ˈiv > ˈɪv	Short vowels laxen and/or lower
+ˈɪv		Final form
 
 <Proto-West Germanic "ice": /ˈiːs/ <īs>
 	>Northern Low Saxon: /ˈiːs/ <Ies> (0 changes)

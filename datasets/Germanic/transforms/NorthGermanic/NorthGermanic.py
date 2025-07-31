@@ -482,6 +482,14 @@ def InsularWestNorse(word, **kwargs):
 
     # /y/ merged with /i/
     word.sub('y', 'i', description='/y/ merged with /i/')
+    
+    # 2PL pronoun <ér> reanalyzed as <þér> due to preceding <-ð> 2PL verb inflection 
+    word.add_irregularity(
+            etyma=['jˈuːz'],
+            patterns=['^'],
+            repls=['θ'],
+            description='2PL pronoun <ér> reanalyzed as <þér> due to preceding <-ð> 2PL verb inflection'
+        )
 
     return word
 

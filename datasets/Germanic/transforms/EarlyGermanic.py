@@ -173,6 +173,10 @@ def toWestGermanic(word, **kwargs):
 def toLateWestGermanic(word, **kwargs):
     word.set_stage("Late West Germanic")
 
+    # Stressed /i/ > /e/ before tautosyllabic /r~ʀ/
+    if not word.in_region(UpperGermany):
+        word.sub_syl('ˈi(?=[rʀ])', 'ˈe', syl_type='CLOSED', description='/i/ > /e/ before tautosyllabic /r/')
+
     # /ʀ/ lost on pronouns/numerals with compensatory lengthening on stressed vowels
     # Except pronouns in High German
     if ((PRONOUN_TAG in word.pos) and word.in_region(NorthSea, Netherlands)) or (NUMERAL_TAG in word.pos):

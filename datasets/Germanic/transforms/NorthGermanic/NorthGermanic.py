@@ -203,8 +203,8 @@ def toOldNorse(word, pos='', **kwargs):
     # OLD ENGLISH <-> OLD NORSE BORROWINGS
     # <bátr> 'BOAT' loaned from Old English <bāt>
     from datasets.Germanic.transforms.Ingvaeonic.English import OldEnglish
-    borrowing_patterns = []
-    borrowing_repls = []
+    borrowing_patterns = ["ʧ"]
+    borrowing_repls = ["c"]
     if NOUN_TAG in word.pos and FEMININE_TAG in word.morph:
         borrowing_patterns.append("e$")
         borrowing_repls.append("ɑ")
@@ -214,6 +214,7 @@ def toOldNorse(word, pos='', **kwargs):
     word = word.loan_from(
         etyma=[
             "bˈɑi̯tɑz", # BOAT
+            "kˈirikɑː", # CHURCH
             "sˈɑi̯pɔ̃ː", # SOAP
         ],
         source=OldEnglish,

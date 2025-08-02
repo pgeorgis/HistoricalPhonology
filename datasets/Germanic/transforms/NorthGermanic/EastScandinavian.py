@@ -53,6 +53,9 @@ def toDanish(word, **kwargs):
         etyma=[
             "ɸˈelθuz", # FIELD
             "ɸrˈijɑz", # FREE
+            "plˈɑntu", # PLANT
+            "plˈixti", # PLIGHT
+            "plˈuːmɑː", # PLUM
             "sˈɑi̯pɔ̃ː", # SOAP
             "sprˈɑːku", # SPEECH
         ],
@@ -350,6 +353,9 @@ def toOldSwedish(word, **kwargs):
         etyma=[
             "ɸˈelθuz", # FIELD
             "ɸrˈijɑz", # FREE
+            "plˈɑntu", # PLANT
+            "plˈixti", # PLIGHT
+            "plˈuːmɑː", # PLUM
             "sprˈɑːku", # SPEECH
         ],
         # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,

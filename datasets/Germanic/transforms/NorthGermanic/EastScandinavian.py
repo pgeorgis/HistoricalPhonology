@@ -12,11 +12,10 @@ from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
 from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
                                                   Dalarna, EastScandinavia,
                                                   WestScandinavia)
-from histphon.constants import (CONSONANTS, OBSTRUENTS, SONORANTS, VERB_TAG,
+from histphon.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS,
+                                OBSTRUENTS, PLOSIVES, SONORANTS, VERB_TAG,
                                 VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import (fricatives, liquids, nasals, plosives,
-                                     velar)
 
 
 def toDanish(word, **kwargs):
@@ -44,7 +43,7 @@ def toDanish(word, **kwargs):
     )
 
     # /ɑ/ fronted to /a/ except before velars, and /r, m, ŋ/
-    word.sub(fr'(?<!r)ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
+    word.sub(fr'(?<!r)ɑ(?![kɡɣxŋrm])', 'a', description='/ɑ/ fronted to /a/')
 
     word.sub('θ', 't') # c. 1300s
 
@@ -211,7 +210,7 @@ def toDanish(word, **kwargs):
     word.sub_syl(rf'(?<=[{CONSONANTS}]ˀ)[bdɡfvðszɣ]̞?ˠ?', r'', syl_type='ALL', description='Loss of voiced plosives or fricatives in post-stød complex coda')
 
     # /ə/ inserted between obstruent and final sonorant
-    word.sub(fr'(?<=[{OBSTRUENTS}])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
+    word.sub(fr'(?<=[{OBSTRUENTS}])([{NASALS}{LIQUIDS}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # /ow/ > /u/ before a consonant
     word.sub(fr'ow(?=ˀ?[{CONSONANTS}])', 'u', description='/ow/ > /u/ before a consonant')
@@ -280,7 +279,7 @@ def toDanish(word, **kwargs):
 
     # Cluster reduction
     word.multisub(
-        patterns=[fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)',
+        patterns=[fr'([{FRICATIVES}][{NASALS}])([{PLOSIVES}][̥̊]?)',
                   fr'[ʦʣ]̥?(?=[{CONSONANTS}])',
                   'nd̥',
                   ],

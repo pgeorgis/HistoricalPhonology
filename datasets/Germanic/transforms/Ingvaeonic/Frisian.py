@@ -13,8 +13,9 @@ from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
 from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
                                                   NorthFrisianIslands,
                                                   NorthSea, WestFrisia)
-from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
-                                CONSONANTS, OBSTRUENTS, VOWELS, LIQUIDS, NASALS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, LIQUIDS, NASALS,
+                                NOUN_TAG, OBSTRUENTS, PRONOUN_TAG, VERB_TAG,
+                                VOWELS)
 from histphon.reconstruction import Lect
 from phonUtils.phonTransforms import degeminate, finalDevoicing
 

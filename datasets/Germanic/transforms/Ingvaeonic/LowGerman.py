@@ -14,11 +14,11 @@ from datasets.Germanic.transforms.regions import (EastFrisia, Eastphalia,
                                                   NortheastGermany,
                                                   NorthernLowerGermany,
                                                   Schleswig, Westphalia)
-from histphon.constants import (FEMININE_TAG, NOUN_TAG, PLURAL_TAG, VERB_TAG,
-                                CONSONANTS, OBSTRUENTS, VOWELS)
+from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
+                                NOUN_TAG, OBSTRUENTS, PLURAL_TAG, VERB_TAG,
+                                VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.initPhoneData import liquids, nasals
 from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
@@ -64,7 +64,7 @@ def toOldSaxon(word, **kwargs):
 
     # Break up illegal consonant clusters at end of words
     word.set_rule(
-        patterns=[fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$'],
+        patterns=[fr'([{OBSTRUENTS}])([{LIQUIDS}{NASALS}])$'],
         repls=[r'\1ɑ\2'],
         description='Insert /ɑ/ to break up illegal consonant clusters at end of words',
         id='word-final cluster resolution',
@@ -314,9 +314,8 @@ def toModernLowGerman(word, **kwargs):
     # Contrarily, schwa inserted between a consonant and word-final /r/
     word.set_rule(patterns=[fr'([{CONSONANTS}])r$'], repls=[r'\1ər'], description='Schwa inserted between a consonant and word-final /r/')
     # Sonorant consonant then becomes syllabic
-    sonorant_consonants = nasals.union(liquids)
     word.set_rule(
-        patterns=[fr'([{OBSTRUENTS}mnŋl]+)([{sonorant_consonants}])$'],
+        patterns=[fr'([{OBSTRUENTS}mnŋl]+)([{NASALS}{LIQUIDS}])$'],
         repls=[r'\1\2̩'],
         exception=['ll̩$'],
         description='Final sonorant after an obstruent becomes syllabic'

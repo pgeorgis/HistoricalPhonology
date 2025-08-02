@@ -7,17 +7,16 @@ from datasets.Germanic.transforms.regions import (CentralGermany, Netherlands,
                                                   NorthSea, Scandinavia,
                                                   UpperGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG,
-                                NEUTER_TAG, NOUN_TAG, NUMERAL_TAG, OBSTRUENTS,
-                                PRONOUN_TAG, VOWELS)
+                                NASALS, NEUTER_TAG, NOUN_TAG, NUMERAL_TAG,
+                                OBSTRUENTS, PRONOUN_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import nasals
 
 
 def toNorthwestGermanic(word, **kwargs):
     word.set_stage('Northwest Germanic')
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-    exceptions = [rf'o[{nasals}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
+    exceptions = [rf'o[{NASALS}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
     if word.in_region(Scandinavia):
         # Norse version doesn't seem to occur before /l/ (unsure though)
         # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)

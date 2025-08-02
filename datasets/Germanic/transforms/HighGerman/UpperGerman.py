@@ -9,10 +9,9 @@ from datasets.Germanic.transforms.HighGerman.HighGerman import (
     EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
 from datasets.Germanic.transforms.regions import (Alsace, Austria, Bavaria,
                                                   Swabia, Switzerland)
-from histphon.constants import (PRONOUN_TAG, VERB_TAG, CONSONANTS, OBSTRUENTS,
-                                VOWELS)
+from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, OBSTRUENTS,
+                                PLOSIVES, PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.initPhoneData import liquids, nasals, plosives
 from phonUtils.phonTransforms import degeminate
 
 
@@ -82,14 +81,14 @@ def toBavarian(word, pos='', **kwargs):
     word.sub(rf'([{VOWELS}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{VOWELS}])', r'\1β', description='Intervocalic /b̥/ > /β/')
 
     # Unstressed vowels dropped between an oral obstruent and a nasal
-    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
-    word.sub(fr'([{oral_obstruents}][̥̊]?)[{VOWELS}]([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(NASALS))
+    word.sub(fr'([{oral_obstruents}][̥̊]?)[{VOWELS}]([{PLOSIVES}{NASALS}l])', r'\1\2̩',
              description='Unstressed vowels dropped between an oral obstruent and a sonorant')
     # Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/
     word.sub('(?<!ŋ)(ɡ̊)+n̩?$', 'ŋ', description='Final /ɡ̊n/ > /ɡ̊ŋ/ > /ŋ/') 
     # Final /b̥n/ > /b̥m/ > /m/
     word.sub('(b̥|β)n̩?$', 'm', description='Final /b̥n, βn̩/ > /b̥m/ > /m/') 
-    word.sub(fr'([{OBSTRUENTS}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
+    word.sub(fr'([{OBSTRUENTS}][̥̊]?)([{NASALS}{LIQUIDS}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
     # /nf/ > /mf/
     word.sub('nf', 'mf')
     # Syllabic /n̩/ vocalized to /a/ after velars and word-medially

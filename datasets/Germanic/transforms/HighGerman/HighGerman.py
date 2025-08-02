@@ -17,10 +17,10 @@ from datasets.Germanic.transforms.regions import (Bavaria, CentralGermany,
                                                   Poland, SouthRhine,
                                                   Switzerland, UpperGermany,
                                                   WestCentralGermany)
-from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PLURAL_TAG,
-                                PRONOUN_TAG, VERB_TAG, CONSONANTS, VOWELS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES,
+                                NOUN_TAG, PLOSIVES, PLURAL_TAG, PRONOUN_TAG,
+                                VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.initPhoneData import fricatives, plosives
 from phonUtils.phonTransforms import (finalDevoicing,
                                       regressiveVoicingAssimilation)
 
@@ -396,10 +396,10 @@ def toEarlyNewHighGerman(word, **kwargs):
     # /ə/ > /i/ adjacent to palatals/velars
     word.set_rule(patterns=[r'ə(?=[kɡŋç]̊?$)'], repls=['i'], description='/ə/ > /i/ adjacent to velars', uncertain=True)
     # /ə/ elided between licit consonants
-    word.sub(rf'([{VOWELS}][̯ː]*[ptkbdɡmnŋlr]+)ə([{plosives}{fricatives}l])',
+    word.sub(rf'([{VOWELS}][̯ː]*[ptkbdɡmnŋlr]+)ə([{PLOSIVES}{FRICATIVES}l])',
              r'\1\2',
              exception=[r'n[kɡ]',
-                        rf'[ptkbdɡ][lr][{plosives}{fricatives}l]'
+                        rf'[ptkbdɡ][lr][{PLOSIVES}{FRICATIVES}l]'
                         ],
              description='Schwa elided between licit consonants')
 

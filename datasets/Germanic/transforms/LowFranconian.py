@@ -14,11 +14,11 @@ from datasets.Germanic.transforms.regions import (Flanders, Holland, Limburg,
                                                   SouthHolland,
                                                   SouthwestNetherlands,
                                                   WestFlanders, Zeeland)
-from histphon.constants import (CONSONANTS, NOUN_TAG, NUMERAL_TAG, OBSTRUENTS,
-                                PLURAL_TAG, VERB_TAG, VOWELS)
+from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, NOUN_TAG,
+                                NUMERAL_TAG, OBSTRUENTS, PLURAL_TAG, VERB_TAG,
+                                VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.initPhoneData import liquids, nasals
 from phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
@@ -69,7 +69,7 @@ def toOldFrankish(word, **kwargs):
     word.sub('̃', '', description='Loss of nasal vowels')
 
     # Break up illegal consonant clusters at end of words
-    word.add_illegal_sequence(fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$',
+    word.add_illegal_sequence(fr'([{OBSTRUENTS}])([{LIQUIDS}{NASALS}])$',
                               r'\1e\2',
                               description='Insert /e/ to break up illegal consonant clusters at end of words',
                               immediate=True
@@ -513,7 +513,7 @@ def toMiddleDutch(word, **kwargs):
 
     def rN_to_reN():
         # rN > rəN
-        word.add_illegal_sequence(fr'([rɾ])([{"".join(liquids.union(nasals))}])$',
+        word.add_illegal_sequence(fr'([rɾ])([{LIQUIDS}{NASALS}])$',
                                 r'\1ə\2',
                                 description='Insert /ə/ to break up illegal consonant clusters at end of words',
                                 immediate=True

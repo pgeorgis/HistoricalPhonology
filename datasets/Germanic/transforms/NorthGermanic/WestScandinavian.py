@@ -10,11 +10,10 @@ from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
                                                   EastScandinavia,
                                                   InsularScandinavia,
                                                   WestScandinavia)
-from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, MASCULINE_TAG,
-                                NOUN_TAG, OBSTRUENTS, PLURAL_TAG, SONORANTS,
-                                VOWELS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, LIQUIDS,
+                                MASCULINE_TAG, NASALS, NOUN_TAG, OBSTRUENTS,
+                                PLURAL_TAG, SONORANTS, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import liquids, nasals
 
 
 def toFaroese(word, **kwargs):
@@ -312,7 +311,7 @@ def toModernNorwegian(word, **kwargs):
     word.sub('s[ɕç]|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
 
     # /ə/ inserted between obstruent and final sonorant
-    word.sub(fr'(?<=[ptdkfsʂçɕh])([{nasals.union(liquids)}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
+    word.sub(fr'(?<=[ptdkfsʂçɕh])([{NASALS}{LIQUIDS}])$', r'ə\1', description='Schwa inserted between obstruent and final sonorant')
 
     # Clusters /ld, rd, nd/ simplify in syllable coda
     word.multisub(

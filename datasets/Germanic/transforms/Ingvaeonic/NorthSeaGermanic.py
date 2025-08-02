@@ -6,10 +6,9 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.p
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
 from datasets.Germanic.transforms.regions import NorthSea
-from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PLURAL_TAG, VERB_TAG,
-                                CONSONANTS, VOWELS, FRICATIVES)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, NASALS,
+                                NOUN_TAG, PLURAL_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import nasals
 
 
 def IngvaeonicUmlaut(word):
@@ -60,7 +59,7 @@ def toIngvaeonic(word, pos='', **kwargs):
 
     # Ingvaeonic nasal spirant law: Loss of nasals before fricatives
     # with nasalization and compensatory lengthening of the preceding vowel
-    word.sub(fr'ː?[{nasals}]([{FRICATIVES}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
+    word.sub(fr'ː?[{NASALS}]([{FRICATIVES}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
     return word
 

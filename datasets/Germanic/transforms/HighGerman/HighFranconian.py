@@ -9,10 +9,9 @@ from datasets.Germanic.transforms.HighGerman.HighGerman import (
 from datasets.Germanic.transforms.regions import (CentralGermany,
                                                   EastCentralGermany,
                                                   UpperGermany)
-from histphon.constants import (FEMININE_TAG, NOUN_TAG, CONSONANTS, OBSTRUENTS,
-                                VOWELS)
+from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
+                                NOUN_TAG, OBSTRUENTS, PLOSIVES, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import liquids, nasals, plosives
 
 
 def toHighFranconian(word, pos='', **kwargs):
@@ -128,8 +127,8 @@ def toEastFranconian(word, pos='', **kwargs):
 
     # (copied from Bavarian)
     # /ə/ dropped between an oral obstruent and a nasal
-    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
-    word.sub(fr'([{oral_obstruents}][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])', r'\1\2̩',
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(NASALS))
+    word.sub(fr'([{oral_obstruents}][̥̊]?)ə([{PLOSIVES}{NASALS}l])', r'\1\2̩',
              description='/ə/ dropped between an oral obstruent and a sonorant')
 
     # Loss of postvocalic final /n/
@@ -149,7 +148,7 @@ def toEastFranconian(word, pos='', **kwargs):
     word.sub('[ɡxɣç][̥̊]?n̩?$', 'ŋ', description='Final /ɡ̊n, xn, çn/ > /ɡ̊ŋ, xŋ, çŋ/ > /ŋ/') 
     # Final /b̥n/ > /b̥m/ > /m/
     word.sub('(b̥|β)n̩?$', 'm', description='Final /b̥n~βn/ > /b̥m/ > /m/') 
-    word.sub(fr'([{OBSTRUENTS}][̥̊]?)([{nasals.union(liquids)}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
+    word.sub(fr'([{OBSTRUENTS}][̥̊]?)([{NASALS}{LIQUIDS}])$', r'\1\2̩', description='Final sonorant after obstruent becomes syllabic')
     # /nf/ > /mf/
     word.sub('nf', 'mf')
     # /βd̥/ > /d̥/
@@ -207,15 +206,15 @@ def toStandardGerman(word, pos='', **kwargs):
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')
 
     # /ə/ dropped between an oral obstruent and a nasal
-    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(NASALS))
     word.multisub(
-        patterns=[fr'(?<=[{oral_obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])',
-                  fr'(?<=[l])ə([{nasals}])',
+        patterns=[fr'(?<=[{oral_obstruents}])ə(?=[{PLOSIVES}{NASALS}l])',
+                  fr'(?<=[l])ə([{NASALS}])',
                   ],
         repls=['', r'\1̩'],
         exception=['ʁ[tdn]'],
         description='/ə/ dropped between an oral obstruent and any obstruent or /l/')
-    word.sub(fr'(?<=[{OBSTRUENTS}])([{nasals.union(liquids)}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
+    word.sub(fr'(?<=[{OBSTRUENTS}])([{NASALS}{LIQUIDS}])$', r'\1̩', description='Final sonorant after obstruent becomes syllabic')
 
     return word
 

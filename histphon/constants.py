@@ -6,8 +6,8 @@ from pathlib import Path
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent)
-from phonUtils.initPhoneData import (consonants, liquids, nasals,
-                                     obstruents, sonorants, tonemes,
+from phonUtils.initPhoneData import (consonants, fricatives, liquids, nasals,
+                                     obstruents, plosives, sonorants, tonemes,
                                      vowels)
 from phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
 
@@ -16,6 +16,7 @@ CONSONANTS = ''.join(consonants)
 VOWELS = ''.join(vowels)
 SONORANTS = ''.join(sonorants)
 OBSTRUENTS = ''.join(obstruents)
+PLOSIVES = ''.join(plosives)
 FRICATIVES = ''.join(fricatives)
 LIQUIDS = ''.join(liquids)
 NASALS = ''.join(nasals)

@@ -10,11 +10,11 @@ from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
     OldWestNorse
 from datasets.Germanic.transforms.regions import (America, Anglia, Canada,
                                                   NorthSea, Scotland)
-from histphon.constants import (FEMININE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
-                                CONSONANTS, OBSTRUENTS, VOWELS)
+from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
+                                NOUN_TAG, OBSTRUENTS, PRONOUN_TAG, VERB_TAG,
+                                VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.initPhoneData import liquids, nasals
 from phonUtils.phonTransforms import degeminate
 
 
@@ -261,7 +261,7 @@ def toMiddleEnglish(word, pos='', **kwargs):
 
     # Break up illegal consonant clusters at end of words
     word.add_illegal_sequence(
-        fr'([{OBSTRUENTS}])([{"".join(liquids.union(nasals))}])$',
+        fr'([{OBSTRUENTS}])([{NASALS}{LIQUIDS}])$',
         r'\1e\2',
         description='Insert /e/ to break up illegal consonant clusters at end of words',
         immediate=True

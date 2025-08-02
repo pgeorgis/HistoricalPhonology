@@ -10,9 +10,9 @@ from datasets.Germanic.transforms.HighGerman.HighGerman import (
 from datasets.Germanic.transforms.regions import (EastCentralGermany,
                                                   EasternEurope, EastPrussia,
                                                   Poland)
-from histphon.constants import PLURAL_TAG, CONSONANTS, OBSTRUENTS, VOWELS
+from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, OBSTRUENTS,
+                                PLOSIVES, PLURAL_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import liquids, nasals, plosives
 from phonUtils.phonTransforms import regressiveVoicingAssimilation
 
 
@@ -108,11 +108,11 @@ def toYiddish(word, pos='', **kwargs):
 
     # /ə/ dropped between a fricative and stop or nasal
     #word.sub(fr'(?<=[^mnŋ][{obstruents}])ə(?=[{plosives.union(nasals).union({"l"})}])', '', description='/ə/ dropped between a fricative and stop or nasal')
-    oral_obstruents = ''.join(set(OBSTRUENTS) - set(nasals))
+    oral_obstruents = ''.join(set(OBSTRUENTS) - set(NASALS))
     word.multisub(
         patterns=[
-            fr'([{oral_obstruents}ʀ][̥̊]?)ə([{plosives.union(nasals).union({"l"})}])',
-            fr'(?<=[{OBSTRUENTS}])([{nasals.union(liquids)}])$',
+            fr'([{oral_obstruents}ʀ][̥̊]?)ə([{PLOSIVES}{NASALS}l])',
+            fr'(?<=[{OBSTRUENTS}])([{NASALS}{LIQUIDS}])$',
         ],
         repls=[r'\1\2', r'\1̩'],
         description='/ə/ dropped between an oral obstruent and a sonorant'

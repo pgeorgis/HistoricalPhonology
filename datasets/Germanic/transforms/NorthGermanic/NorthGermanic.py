@@ -11,12 +11,11 @@ from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
                                                   EastScandinavia,
                                                   InsularScandinavia,
                                                   Scandinavia, WestScandinavia)
-from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG,
-                                NOUN_TAG, OBSTRUENTS, PRONOUN_TAG, SONORANTS,
-                                VERB_TAG, VOWELS)
+from histphon.constants import (CONSONANTS, FEMININE_TAG, NASALS, NOUN_TAG,
+                                OBSTRUENTS, PRONOUN_TAG, SONORANTS, VERB_TAG,
+                                VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect
-from phonUtils.initPhoneData import nasals
 from phonUtils.phonTransforms import finalDevoicing
 
 
@@ -48,9 +47,9 @@ def toProtoNorse(word, **kwargs):
 
     # /b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal
     word.multisub(
-        patterns=[r'([bβ])(ː|\1)', rf'(?<=[{nasals}])[bβ]', rf'([{VOWELS}][ː̯̃]?)[bβ](?=ˈ?[{VOWELS}])',
-                  r'([dð])(ː|\1)', rf'(?<=[{nasals}])[dð]', rf'([{VOWELS}][ː̯̃]?)[dð](?=ˈ?[{VOWELS}])',
-                  r'([ɡɣ])(ː|\1)', rf'(?<=[{nasals}])[ɡɣ]', rf'([{VOWELS}][ː̯̃]?)[ɡɣ](?=ˈ?[{VOWELS}])',
+        patterns=[r'([bβ])(ː|\1)', rf'(?<=[{NASALS}])[bβ]', rf'([{VOWELS}][ː̯̃]?)[bβ](?=ˈ?[{VOWELS}])',
+                  r'([dð])(ː|\1)', rf'(?<=[{NASALS}])[dð]', rf'([{VOWELS}][ː̯̃]?)[dð](?=ˈ?[{VOWELS}])',
+                  r'([ɡɣ])(ː|\1)', rf'(?<=[{NASALS}])[ɡɣ]', rf'([{VOWELS}][ː̯̃]?)[ɡɣ](?=ˈ?[{VOWELS}])',
                   ],
         repls=['bb', 'b', r'\1β', 'dd', 'd', r'\1ð', 'ɡɡ', 'ɡ', r'\1ɣ'],
         description='/b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal')
@@ -182,7 +181,7 @@ def toOldNorse(word, pos='', **kwargs):
     # Nasals lost preceding certain consonants
     # Nasalizes and lengthens vowel (before fricatives?), geminates following /k/ (stops?)
     word.multisub(
-        patterns=[rf'ː?([{nasals}])([k])', rf'ː?([{nasals}])([s])'],
+        patterns=[rf'ː?([{NASALS}])([k])', rf'ː?([{NASALS}])([s])'],
         repls=[r'̃\2\2', r'̃ː\2'],
         description='Nasals lost preceding certain consonants: /VNC/ > /ṼCC, ṼːC/'
     )

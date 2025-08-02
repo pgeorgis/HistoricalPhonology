@@ -9,7 +9,7 @@ from datasets.Germanic.transforms.HighGerman.HighFranconian import \
 from datasets.Germanic.transforms.HighGerman.HighGerman import (
     EarlyNewHighGerman, toNewHighGerman)
 from datasets.Germanic.transforms.regions import CentralRhine, NorthRhine
-from histphon.constants import (PRONOUN_TAG, VERB_TAG, CONSONANTS, fricatives,
+from histphon.constants import (CONSONANTS, FRICATIVES, PRONOUN_TAG, VERB_TAG,
                                 VOWELS)
 from histphon.reconstruction import Lect
 
@@ -267,7 +267,7 @@ def toLuxembourgish(word, pos='', **kwargs):
     word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡvz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[bdɡvz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis obstruent')
 
     # /ɑː/ > /uə̯/ before fricatives(?)
-    word.sub(rf'ɑː(?=[{fricatives}])', 'uə̯', description='/ɑː/ > /uə̯/ before fricatives', uncertain=True)
+    word.sub(rf'ɑː(?=[{FRICATIVES}])', 'uə̯', description='/ɑː/ > /uə̯/ before fricatives', uncertain=True)
 
     # /ʀ/ lengthens preceding vowel and either undergoes vocalization or is assimilated into preceding vowel
     word.multisub(

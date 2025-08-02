@@ -11,8 +11,9 @@ from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
                                                   EastScandinavia,
                                                   InsularScandinavia,
                                                   Scandinavia, WestScandinavia)
-from histphon.constants import (FEMININE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
-                                CONSONANTS, OBSTRUENTS, SONORANTS, VOWELS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG,
+                                NOUN_TAG, OBSTRUENTS, PRONOUN_TAG, SONORANTS,
+                                VERB_TAG, VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect
 from phonUtils.initPhoneData import nasals
@@ -32,11 +33,17 @@ def toProtoNorse(word, **kwargs):
         description='Vowel changes before /x/: /i, u, ɑu̯, ɑi̯/ > /eː, oː, oː, ɑː/'
     )
 
+    # /xs/ > /ks/
+    word.sub_syl('xs', 'ks', description='/xs/ > /ks/')
+
     # /x/ > /h/, then lost everywhere but word-initially
     # Labialized /xʷ/ remains distinct as /xw/
     word.sub('x(?!ʷ)', 'h', description='/x/ > /h/')
     word.sub('xʷ', 'xw')
-    word.sub(rf'([^ː̯])h([{OBSTRUENTS}])', r'\1\2\2', description='Loss of non-initial /h/ with gemination of following obstruent')
+    if word.in_region(WestScandinavia) and not word.in_region(EastScandinavia):
+        word.sub(rf'([^ː̯])h([{OBSTRUENTS}])', r'\1ː\2\2', description='Loss of non-initial /h/ with gemination of following obstruent and compensatory vowel lengthening')
+    else:
+        word.sub(rf'([^ː̯])h([{OBSTRUENTS}])', r'\1\2\2', description='Loss of non-initial /h/ with gemination of following obstruent')
     word.sub('(?<!^)h', '', description='Loss of non-initial /h/')
 
     # /b, d, ɡ/ are fricatives [β, ð, ɣ] word medially and plosives when geminated or post-nasal
@@ -55,6 +62,7 @@ def toProtoNorse(word, **kwargs):
     word.multisub(
         patterns=['z(?!$)', 'z$', '(?<=[ptkfɸθ])s$'],
         repls=['ʀ', 'ʀ̥', 'ʀ̥'],
+        exception=['sˈekʀ̥'], # not <sex>, unsure how to distinguish /z/ from /s/ in this context
         description='/z/ > /ʀ/')
 
     # /ɸ, β/ > /f, v/
@@ -182,9 +190,9 @@ def toOldNorse(word, pos='', **kwargs):
     # /-n/ of verbal infinitives is lost
     if VERB_TAG in word.pos:
         word.multisub(
-            patterns=[r'(ij)?[ɑɔo]n$', r'j[ɑɔo]n$'], 
-            repls=[r'ɑ', r'jɑ'],
-            description='Verb infinitive suffixes simplify to /-ɑ/'
+            patterns=[r'(?<=[kɡɣ])i?j[ɑɔo]n$', r'(ij)?[ɑɔo]n$', r'j[ɑɔo]n$'], 
+            repls=[r'jɑ', r'ɑ', r'jɑ'],
+            description='Verb infinitive suffixes simplify to /-(j)ɑ/'
         )
         word.sub('ɑɑ', 'ɑː')
     # /n/ also lost in syllable coda and lengthens preceding vowel
@@ -194,6 +202,7 @@ def toOldNorse(word, pos='', **kwargs):
 
     # OLD ENGLISH <-> OLD NORSE BORROWINGS
     # <bátr> 'BOAT' loaned from Old English <bāt>
+    from datasets.Germanic.transforms.Ingvaeonic.English import OldEnglish
     borrowing_patterns = []
     borrowing_repls = []
     if NOUN_TAG in word.pos and FEMININE_TAG in word.morph:
@@ -267,6 +276,8 @@ def toOldNorse(word, pos='', **kwargs):
             description='Vowel breaking: /e, eu̯/ > /jɑ, jɒu̯/ when a back vowel follows in the next syllable'
         )
         word.sub(r'(ˈ)?eu̯', r'j\1ɒu̯', description='Vowel breaking: /eu̯/ > /jɒu̯/')
+        # Resulting /xwj/ > /xj/ > /hj/
+        word.sub('xwj', 'hj', description='/xwj/ > /xj/ > /hj/')
 
     # Old West Norse
     if word.in_region(WestScandinavia) and not word.in_region(EastScandinavia):
@@ -410,6 +421,7 @@ def toOldNorse(word, pos='', **kwargs):
                     r'ck',
                     'ŋ(?=[ɟc])',
                     ],
+            exception=['[cɟçʝ]s'],
             repls=['c', r'\1\2c', 'ɟ', 'ç', 'ç', 'ʝ', r'\1', r'cc', 'ɲ'],
             description='Palatalization of velars before front vowels'
         )
@@ -428,8 +440,8 @@ def toOldNorse(word, pos='', **kwargs):
 
         # Geminate voiceless stops become preaspirated
         word.multisub(
-            patterns=['pp', 'tt', 'kk'],
-            repls=['ʰpp', 'ʰtt', 'ʰkk'],
+            patterns=['pp', 'tt', 'kk', 'cc'],
+            repls=['ʰpp', 'ʰtt', 'ʰkk', 'ʰcc'],
             description='Geminate voiceless stops develop preaspiration'
         )
 
@@ -444,6 +456,9 @@ def toOldNorse(word, pos='', **kwargs):
 
 def toLateOldNorse(word, **kwargs):
     word.set_stage("Late Old Norse")
+
+    # /ʦ/ > /s/
+    word.sub('ʦ', 's')
 
     # Continental Scandinavian
     if word.in_region(ContinentalScandinavia):
@@ -460,6 +475,9 @@ def toLateOldNorse(word, **kwargs):
 
 def InsularWestNorse(word, **kwargs):
     word.set_stage('Insular West Norse')
+
+    # /xw~xv/ > /kv/
+    word.sub(r'^x([wvʋ])', r'kv', description='/xw/ > /kv/')
 
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{CONSONANTS}])r(̥)?$', r'ur\1', description='/u/ is inserted between a consonant and word-final /r/')
@@ -478,7 +496,7 @@ def InsularWestNorse(word, **kwargs):
     word.sub(rf'(?<=[{CONSONANTS}])ɣ', 'ɡ', description='/ɣ/ > /ɡ/ after consonants')
 
     # Loss of gemination in preaspirated plosives
-    word.sub(r'ʰ([ptk])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
+    word.sub(r'ʰ([ptkc])\1', r'ʰ\1', description='Loss of gemination in preaspirated plosives')
 
     # /y/ merged with /i/
     word.sub('y', 'i', description='/y/ merged with /i/')
@@ -499,8 +517,3 @@ ProtoNorse = Lect(
     innovations = [toNorthwestGermanic, toProtoNorse],
     regions = [Scandinavia],
 )
-
-# Old English source for borrowing
-OldEnglish = import_module(
-    "datasets.Germanic.transforms.Ingvaeonic.English"
-).OldEnglish

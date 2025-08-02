@@ -10,9 +10,10 @@ from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
     toModernNorwegian
 from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
-                                                  EastScandinavia,
+                                                  Dalarna, EastScandinavia,
                                                   WestScandinavia)
-from histphon.constants import CONSONANTS, OBSTRUENTS, SONORANTS, VOWELS
+from histphon.constants import (CONSONANTS, OBSTRUENTS, SONORANTS, VERB_TAG,
+                                VOWELS)
 from histphon.reconstruction import Lect
 from phonUtils.initPhoneData import (fricatives, liquids, nasals, plosives,
                                      velar)
@@ -32,8 +33,15 @@ def toDanish(word, **kwargs):
     # possibly the same thing happens with /o/ with /u/ off-glide (<to>)
     word.sub('ɛː$', 'ɛːi̯', description='Word final /ɛː/ diphthongizes to /ɛːi̯/', uncertain=True)
 
+    # /hj/ > /ç/
+    word.sub('hj', 'ç')
+
     # /jøː/ > /yː/
-    word.sub(r'j(ˈ)?øː', r'\1yː', description='Monophthongization: /jøː/ > /yː/')
+    word.multisub(
+        patterns=[r'j(ˈ)?øː', r'(?<=ç)(ˈ)?øː'],
+        repls=[r'\1yː', r'\1yː'],
+        description='Monophthongization: /jøː/ > /yː/'
+    )
 
     # /ɑ/ fronted to /a/ except before velars, and /r, m, ŋ/
     word.sub(fr'(?<!r)ɑ(?![{velar}rmŋ])', 'a', description='/ɑ/ fronted to /a/')
@@ -75,6 +83,8 @@ def toDanish(word, **kwargs):
         exception=['wj'],
         description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, j~w/'
     )
+    # /ç/ > /j/
+    word.sub('ç', 'j')
     # /v/ weakens to /ʋ/ in all positions
     word.sub('v', 'ʋ', description='/v/ weakens to /ʋ/')
 
@@ -98,12 +108,12 @@ def toDanish(word, **kwargs):
         repls=[r'\1o', r'\1ɔ'],
         description='/CWo, CWɔ/ sequences simplify to /Co, Cɔ/'
     )
-    
-    # /hj/ > /j/
-    word.sub('hj', 'j')
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    if VERB_TAG in word.pos:
+        word.sub(rf'(?<=[{CONSONANTS}])j([ɑæaə])$', r'\1', description='Verbal infinitive /-Cjə/ simplifies to /-Cə/')
 
     # Dano-Norwegian
     if word.in_region(WestScandinavia):
@@ -147,7 +157,7 @@ def toDanish(word, **kwargs):
 
         # /kj/ > /c/
         word.multisub(
-            patterns=['kʰ?j', 'k(?=ʰ?ˈ?[iɪeɛyʏøœ])'],
+            patterns=['(?<!k)kʰ?j', '(?<!k)k(?=ʰ?ˈ?[iɪeɛyʏøœ])'],
             repls=['c', 'c'],
             description='/k/ palatalizes before front vowels and /j/'
         )
@@ -260,6 +270,9 @@ def toDanish(word, **kwargs):
         repls=[r'ɑ\1j', r'ʌ\1j'],
         description='Mid vowels lowered before /j/: /ɛj, ɔj~œj~øj/ > /ɑj, ʌj/')
 
+    # Long vowels shorten if followed by two obstruents
+    word.sub(rf'ː(?=[{OBSTRUENTS}][{OBSTRUENTS}l]|[ŋɲ][{CONSONANTS}])', '', description='Long vowels shorten if followed by two consonants')
+
     # Cluster reduction
     word.multisub(
         patterns=[fr'([{fricatives}][{nasals}])([{plosives}][̥̊]?)',
@@ -286,33 +299,44 @@ def toOldSwedish(word, **kwargs):
     # /jøː/ > /yː/
     word.sub(r'j(ˈ)?øː', r'j\1ʉː', description='/jøː/ > /jʉː/')
 
-    # /wj/ > /j/
-    word.sub('wj', 'j')
-
     # /θ/ > /t
     word.sub('θ', 't')
 
     # Old Swedish palatalization before /j/
     # Velars also palatalized before front vowels
-    word.multisub(
-        patterns=[
-            r't(ʰ)?j',
+    patterns = [
+        r't(ʰ)?j',
+        'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
+    ]
+    repls = [r't\1ʲ',
+             'ɡʲ', 'ɡʲ',
+             r'k\1ʲ', r'k\1ʲ',
+    ]
+    if word.in_region(Dalarna):
+        # Elfdalian: less restricted palatalization than in standard Swedish
+        patterns.extend([
             r'k(ʰ)?j', r'k(ʰ)?(?=ˈ?[æɛeiɪøœyʏ])',
-            'ɡj', 'ɡ(?=ˈ?[æɛeiɪøœyʏ])',
-            ],
-        repls=[r't\1ʲ',
-               r'k\1ʲ', r'k\1ʲ',
-               'ɡʲ', 'ɡʲ',
-        ],
+        ])
+    else:
+        # Standard Swedish
+        patterns.extend([
+            r'(?<!k)k(ʰ)?j(?=ˈ)', r'(?<!k)k(ʰ)?(?=ˈ?[æɛeiɪøœyʏ])',
+        ])
+    word.multisub(
+        patterns=patterns,
+        repls=repls,
         description='Palatalization: /tj, kj, ɡj/ > /tʲ, kʲ, ɡʲ/'
     )
 
    # Palatal strengthening/spirantization
     word.multisub(
-       patterns=['[tk]ʰ?ʲ', 'ɡʲ'],
-       repls=['ʨ', 'ʥ'],
-       description='Palatal spirantization: /tʲ~kʲ, ɡʲ/ > /ʨ, ʥ/'
+       patterns=['kkʲ', '[tk]ʰ?ʲ', 'ɡʲ', 'hj'],
+       repls=['ʨʨ', 'ʨ', 'ʥ', 'ç'],
+       description='Palatal spirantization: /tʲ~kʲ, ɡʲ, hj/ > /ʨ, ʥ, ç/'
     )
+    
+    # /ðj/ > /j/
+    word.sub('ðj', 'j')
 
     # /nð, lð/ > /nn, ll/
     word.sub(r'([nl])ð', r'\1\1', description='/nð, lð/ > /nn, ll/')
@@ -336,9 +360,16 @@ def toOldSwedish(word, **kwargs):
 
 
 def toModernSwedish(word, **kwargs):
+    word.set_stage('Modern Swedish')
+
+    if VERB_TAG in word.pos:
+        word.sub(rf'(?<=[{CONSONANTS}])jɑ$', 'ɑ', description='Verbal infinitive /-Cjɑ/ simplifies to /-Cɑ/')
 
     # /w/ (from /hw/) merged with /v/
     word.sub('w', 'v', description='/w/ merged with /v/')
+
+    # /ç/ merged with /j/
+    word.sub('ç', 'j', description='/ç/ merged with /j/')
 
     # Short /ɔ/ merged with /o/ (needed for <jord>)
     word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/', uncertain=True)
@@ -378,10 +409,11 @@ def toModernSwedish(word, **kwargs):
     word.sub('sʲ', 'ʃ')
     word.sub('lʲ', 'ʎ')
 
-    word.set_stage('Modern Swedish')
-
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    # Long vowels shorten if followed by two obstruents
+    word.sub(rf'ː(?=[{OBSTRUENTS}][{OBSTRUENTS}l]|[ŋɲ][{CONSONANTS}])', '', description='Long vowels shorten if followed by two consonants')
 
     # /ʨ, ʥ/ undergo lenition to /ɕ, ʝ/
     word.multisub(
@@ -441,6 +473,9 @@ def toModernSwedish(word, **kwargs):
 
 def toElfdalian(word, **kwargs):
     word.set_stage('Elfdalian')
+
+    # /ç/ merged with /j/
+    word.sub('ç', 'j', description='/ç/ merged with /j/')
     
     # /h/ is elided
     word.sub('h', '', description='/h/ is elided')
@@ -491,7 +526,8 @@ OldSwedish = Lect(
 Elfdalian = Lect(
     name = "Elfdalian",
     ancestor = OldSwedish,
-    innovations = [toElfdalian]
+    innovations = [toElfdalian],
+    regions = [Dalarna]
 )
 
 Swedish = Lect(

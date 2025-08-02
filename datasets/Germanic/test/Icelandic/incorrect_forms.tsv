@@ -1,6 +1,6 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 edge	Proto-Germanic	agjō	ˈɑɣjɔː	egg	ˈɛɡ̊ɡ̊	ˈøɡ̊ɡ̊	1
-eight	Proto-Germanic	ahtōu	ˈɑxtɔːu̯	átta	ˈɑu̯ʰta	ˈaʰta	3
+eight	Proto-Germanic	ahtōu	ˈɑxtɔːu̯	átta	ˈɑu̯ʰta	ˈɑːu̯ʰta	1
 fire	Proto-Germanic	ailidaz	ˈɑi̯liðɑz	eldur	ˈɛld̥ʏr̥	ˈɛi̯ld̥ʏr̥	2
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	ellefu	ˈɛt͡l̥ɛvʏ	ˈɛi̯nlf	7
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	annar	ˈannar̥	ˈand̥jarʏr̥	5
@@ -25,8 +25,8 @@ deep	Proto-Germanic	deupaz	dˈeu̯pɑz	djúpur	d̥jˈuːpʏr̥	d̥jˈoːu̯pʏr�
 animal	Proto-Germanic	deuzą	dˈeu̯zɑ̃	dýr	d̥ˈiːr̥	d̥jˈoːu̯r̥	4
 expensive	Proto-Germanic	diurijaz	dˈiu̯rijɑz	dýr	d̥ˈiːr̥	d̥ˈiːrʏr̥	2
 dream	Proto-Germanic	draumijaną	drˈɑu̯mijɑnɑ̃	dreyma	d̥rˈeːi̯ma	d̥rˈaːi̯i̯ma	3
-drink	Proto-Germanic	drinkaną	drˈiŋkɑnɑ̃	drekka	d̥rˈɛʰka	d̥rˈɪcca	3
-daughter	Proto-Germanic	duhtēr	dˈuxtɛːr	dóttir	d̥ˈɔu̯ʰtɪr̥	d̥ˈɔʰtʏr̥	3
+drink	Proto-Germanic	drinkaną	drˈiŋkɑnɑ̃	drekka	d̥rˈɛʰka	d̥rˈɪʰca	2
+daughter	Proto-Germanic	duhtēr	dˈuxtɛːr	dóttir	d̥ˈɔu̯ʰtɪr̥	d̥ˈoːu̯ʰtʏr̥	3
 I	Proto-Germanic	ek	ˈek	ég	jˈɛːx	jˈɛːk	1
 I	Proto-Germanic	ik	ˈik	ég	jˈɛːx	ˈɪːk	3
 few	Proto-Germanic	fawaz	ɸˈɑwɑz	fár	fˈaːur̥	fˈɑːu̯r̥	2
@@ -40,7 +40,7 @@ fire	Proto-Germanic	fōr	ɸˈɔːr	funi	fˈʏːnɪ	fˈoːu̯r̥	5
 friend	Proto-Germanic	frijōndz	ɸrˈijɔːndz	frændi	frˈai̯nd̥ɪ	frˈɪːjɔnd̥ʏr̥	7
 fresh	Proto-Germanic	friskaz	ɸrˈiskɑz	ferskur	fˈɛr̥skʏr̥	frˈɪskʏr̥	4
 bird	Proto-Germanic	fuglaz	ɸˈuɣlɑz	fugl	fˈʏɡ̊l̥	fˈɔɣl	4
-follow	Proto-Germanic	fulgijaną	ɸˈulɣijɑnɑ̃	fylgja	fˈɪlɟ̊a	fˈɪlɡ̊a	1
+follow	Proto-Germanic	fulgijaną	ɸˈulɣijɑnɑ̃	fylgja	fˈɪlɟ̊a	fˈɪlʝa	2
 folk	Proto-Germanic	fulką	ɸˈulkɑ̃	fólk	fˈou̯l̥k	fˈʏl̥k	3
 for	Proto-Germanic	furi	ɸˈuri	fyrir	fˈɪːrɪr̥	fˈɪːr̥	2
 go	Proto-Germanic	ganganą	ɣˈɑŋɡɑnɑ̃	ganga	ɡ̊ˈau̯ŋɡ̊a	ɡ̊ˈɑu̯ŋɡ̊a	1
@@ -67,11 +67,9 @@ honey	Proto-Germanic	hunangą	xˈunɑŋɡɑ̃	hunang	hˈʏːnɑu̯ŋɡ̊	hˈɔː
 hundred	Proto-Germanic	hundaradą	xˈundɑrɑðɑ̃	hundrað	hˈʏnd̥rað	hˈʏnd̥arað	1
 hunger	Proto-Germanic	hungruz	xˈuŋɡruz	hungur	hˈuŋɡ̊ʏr̥	hˈʏŋɡ̊rʏr̥	2
 horn	Proto-Germanic	hurną	xˈurnɑ̃	horn	hˈɔrt͡n̥	hˈɔr̥t͡n̥	1
-whale	Proto-Germanic	hwalaz	xʷˈɑlɑz	hvalur	kʰvˈaːlʏr̥	xwˈaːl	6
-what	Proto-Germanic	hwat	xʷˈɑt	hvað	kʰvˈaːð	xwˈaːt	4
-wheel	Proto-Germanic	hwehwlą	xʷˈexʷlɑ̃	hvel	kʰvˈɛːl	xwˈɛxl	4
-wheel	Proto-Germanic	hweulō	xʷˈeu̯lɔː	hjól	çˈoːu̯l	xwjˈoːu̯l	3
-white	Proto-Germanic	hwītaz	xʷˈiːtɑz	hvítur	kʰvˈiːtʏr̥	xwˈiːtʏr̥	3
+whale	Proto-Germanic	hwalaz	xʷˈɑlɑz	hvalur	kʰvˈaːlʏr̥	kʰvˈaːl	3
+what	Proto-Germanic	hwat	xʷˈɑt	hvað	kʰvˈaːð	kʰvˈaːt	1
+wheel	Proto-Germanic	hwehwlą	xʷˈexʷlɑ̃	hvel	kʰvˈɛːl	kʰvˈɛxl	1
 you	Proto-Germanic	izwiz	ˈizwiz	yður~ykkur	ˈɪːðʏr̥~ˈɪʰkʏr̥	ˈɪːrwʏr̥	2
 young	Proto-Germanic	jungaz	jˈuŋɡɑz	ungur	ˈuŋɡ̊ʏr̥	ˈʏŋɡ̊ʏr̥	1
 ye	Proto-Germanic	jūz	jˈuːz	þér~þið	θˈɛːr̥~θˈɪːð	θˈiːr̥	1
@@ -79,7 +77,7 @@ calf	Proto-Germanic	kalbaz	kˈɑlβɑz	kálfur	kʰˈɑu̯lvʏr̥	kʰˈalvʏr̥	3
 cat	Proto-Germanic	kattǭ	kˈɑttɔ̃ː	ketta	cʰˈɛʰta	kʰˈaʰta	2
 meat	Proto-Germanic	ketwą	kˈetwɑ̃	kjöt	cʰjˈœt	cʰjˈɛːtw	3
 knot	Proto-Germanic	knuttô	knˈuttɔːː	hnútur	n̥ˈuːtʏr̥	n̥ˈɔʰta	5
-chicken	Proto-Germanic	kukkilīngaz	kˈukkiliːŋɡaz	kjúklingur	cʰˈuʰkliŋɡ̊ʏr̥	cʰˈɪccliŋɡ̊ʏr̥	3
+chicken	Proto-Germanic	kukkilīngaz	kˈukkiliːŋɡaz	kjúklingur	cʰˈuʰkliŋɡ̊ʏr̥	cʰˈɪʰcliŋɡ̊ʏr̥	2
 king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	kóngur	kʰˈou̯ŋɡ̊ʏr̥	cʰˈɪnŋɡ̊ar̥	5
 corn	Proto-Germanic	kurną	kˈurnɑ̃	korn	kʰˈɔrt͡n̥	kʰˈɔr̥t͡n̥	1
 come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	koma	kʰˈɔːma	cʰˈaːma	2
@@ -90,7 +88,7 @@ beloved	Proto-Germanic	leubaz	lˈeu̯βɑz	ljúfur	ljˈuːvʏr̥	ljˈoːu̯vʏr�
 tell lies	Proto-Germanic	leuganą	lˈeu̯ɣɑnɑ̃	ljúga	ljˈuːa	ljˈoːu̯ɣa	4
 lie	Proto-Germanic	ligjaną	lˈiɣjɑnɑ̃	liggja	lˈɪɟ̊ɟ̊a	lˈɪɡ̊ɡ̊a	2
 light	Proto-Germanic	linhtaz	lˈĩːxtɑz	léttur	ljˈɛʰtʏr̥	lˈiːtʏr̥	3
-might	Proto-Germanic	mahtiz	mˈɑxtiz	máttur	mˈɑu̯ʰtʏr̥	mˈɛʰt	6
+might	Proto-Germanic	mahtiz	mˈɑxtiz	máttur	mˈɑu̯ʰtʏr̥	mjˈɛːʰt	7
 man	Proto-Germanic	mann-	mˈɑnn	maður	mˈaːðʏr̥	mˈat͡n̥	4
 human	Proto-Germanic	manniskaz	mˈɑnniskɑz	manneskja	mˈannɛsca	mˈɛnnɪskʏr̥	6
 men	Proto-Germanic	manniz	mˈɑnniz	menn	mˈɛnn	mˈɛnnʏr̥	3
@@ -104,7 +102,7 @@ mouth	Proto-Germanic	munþaz	mˈunθɑz	munnur	mˈʏnnʏr̥	mˈʏnd̥ʏr̥	2
 mice	Proto-Germanic	mūsiz	mˈuːsiz	mýs	mˈiːs	mˈuːs	1
 nose	Proto-Germanic	nabją	nˈɑβjɑ̃	nef	nˈɛːv	njˈɛːvj	2
 fingernail	Proto-Germanic	naglaz	nˈɑɣlɑz	nögl	nˈœɡ̊l̥	nˈaɣl	4
-night	Proto-Germanic	nahts	nˈɑxts	nótt	nˈɔu̯ʰt	nˈaʰt	3
+night	Proto-Germanic	nahts	nˈɑxts	nótt	nˈɔu̯ʰt	nˈɑːu̯ʰt	2
 naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	nakinn	nˈaːcɪn	nˈaːkaðʏr̥	6
 name	Proto-Germanic	namô	nˈɑmɔːː	nafn	nˈapn̥	nˈaːma	3
 next	Proto-Germanic	nēhwist	nˈɛːxʷist	næstur	nˈai̯stʏr̥	nˈaːi̯xwɪst	6
@@ -112,14 +110,14 @@ nine	Proto-Germanic	newun	nˈewun	níu	nˈiːjʏ	njˈœːuː	4
 needle	Proto-Germanic	nēþlō	nˈɛːθlɔː	nál	nˈɑːu̯l	nˈɔːl	3
 plough	Proto-Germanic	plōgaz	plˈɔːɣɑz	plógur	pʰlˈoːu̯ʏr̥	pʰlˈoːu̯ɣʏr̥	1
 smoke	Proto-Germanic	raukiz	rˈɑu̯kiz	reykur	rˈɛːi̯kʏr̥	rˈaːi̯i̯kʏr̥	3
+fox	Proto-Germanic	rebaz	rˈeβɑz	refur	rˈɛːvʏr̥	rjˈaːvʏr̥	2
 rain	Proto-Germanic	regną	rˈeɣnɑ̃	regn	rˈɛɡ̊n̥	rˈɛɣn	3
-right	Proto-Germanic	rehtaz	rˈextɑz	réttur	rjˈɛʰtʏr̥	rjˈaʰtʏr̥	1
+right	Proto-Germanic	rehtaz	rˈextɑz	réttur	rjˈɛʰtʏr̥	rjˈɑːu̯ʰtʏr̥	4
 say	Proto-Germanic	sagjaną	sˈɑɣjɑnɑ̃	segja	sˈɛːi̯ja	sˈɛɡ̊ɡ̊a	4
 soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	sál	sˈɑːu̯l	sˈɛi̯wl	4
 sea	Proto-Germanic	saiwiz	sˈɑi̯wiz	sjór	sjˈoːu̯r̥	sˈɛːi̯wʏr̥	5
 sand	Proto-Germanic	samdaz	sˈɑmdɑz	sandur	sˈand̥ʏr̥	sˈamd̥ʏr̥	1
 seven	Proto-Germanic	sebun	sˈeβun	sjö	sjˈœː	sjˈœːvuː	3
-six	Proto-Germanic	sehs	sˈexs	sex	sˈɛks	sˈɛss	1
 see	Proto-Germanic	sehwaną	sˈexʷɑnɑ̃	sjá	sjˈɑːu̯	sjˈœːxwa	4
 self	Proto-Germanic	selbaz	sˈelβɑz	sjálfur	sjˈau̯lvʏr̥	sjˈalvʏr̥	2
 sick	Proto-Germanic	seukaz	sˈeu̯kɑz	sjúkur	sjˈuːkʏr̥	sjˈoːu̯kʏr̥	3
@@ -127,7 +125,6 @@ sing	Proto-Germanic	singwaną	sˈiŋɡʷɑnɑ̃	syngja	sˈiɲɟ̊a	sˈiŋɡ̊a	2
 shape	Proto-Germanic	skapjaną	skˈɑpjɑnɑ̃	skapa	skˈaːpa	scˈɛːpja	3
 shit	Proto-Germanic	skitiz	skˈitiz	skítur	scˈiːtʏr̥	scˈɪːtʏr̥	1
 snow	Proto-Germanic	snaiwaz	snˈɑi̯wɑz	snjór	st͡n̥jˈoːu̯r̥	snˈɛːi̯wʏr̥	8
-seek	Proto-Germanic	sōkijaną	sˈɔːkijɑnɑ̃	sækja	sˈaːi̯ca	sˈaːi̯ka	1
 steal	Proto-Germanic	stelaną	stˈelɑnɑ̃	stela	stˈɛːla	stjˈaːla	2
 star	Proto-Germanic	sternǭ	stˈernɔ̃ː	stjarna	stjˈart͡n̥a	stjˈar̥t͡n̥a	1
 stool	Proto-Germanic	stōlaz	stˈɔːlɑz	stóll	stˈɔu̯t͡l̥	stˈoːu̯t͡l̥	2
@@ -164,19 +161,18 @@ wild	Proto-Germanic	wilþijaz	wˈilθijɑz	villur	vˈɪt͡l̥ʏr̥	vˈɪld̥jar�
 winter	Proto-Germanic	wintruz	wˈintruz	vetur	vˈɛːtʏr̥	vˈɪnʰtrʏr̥	4
 we	Proto-Germanic	wīz	wˈiːz	vér	vjˈɛːr̥	vˈiːr̥	2
 wolf	Proto-Germanic	wulfaz	wˈulɸɑz	úlfur	ˈulvʏr̥	ˈʏlvʏr̥	1
-wish	Proto-Germanic	wunskijaną	wˈunskijɑnɑ̃	æskja	ˈai̯sca	ˈiːska	3
+wish	Proto-Germanic	wunskijaną	wˈunskijɑnɑ̃	æskja	ˈai̯sca	ˈiːsca	2
 worm	Proto-Germanic	wurmiz	wˈurmiz	ormur	ˈɔrmʏr̥	ˈɪrmʏr̥	1
 that	Proto-Germanic	þat	θˈɑt	það	θˈaːð	θˈaːt	1
 thick	Proto-Germanic	þekuz	θˈekuz	þykkur	θˈɪʰkʏr̥	θjˈœːkʏr̥	3
-Teutonic	Proto-Germanic	þiudiskaz	θˈiu̯ðiskɑz	þýskur	θˈiskʏr̥	θˈiːʦkʏr̥	2
+Teutonic	Proto-Germanic	þiudiskaz	θˈiu̯ðiskɑz	þýskur	θˈiskʏr̥	θˈiːskʏr̥	1
 thirteen	Proto-Germanic	þritehun	θrˈitexun	þrettán	θrˈɛʰtɑːu̯n	θrˈɪːtjuː	6
-press	Proto-Germanic	þrukkijaną	θrˈukkijɑnɑ̃	þrykkja	θrˈɪʰca	θrˈɪcca	1
 thumb	Proto-Germanic	þūmô	θˈuːmɔːː	þumi	θˈʏːmɪ	θˈuːma	2
 thorn	Proto-Germanic	þurnaz	θˈurnɑz	þyrnir	θˈɪrt͡n̥ɪr̥	θˈɔr̥t͡n̥	5
 thirst	Proto-Germanic	þurstuz	θˈurstuz	þorsti	θˈɔr̥stɪ	θˈʏrstʏr̥	5
 dry	Proto-Germanic	þursuz	θˈursuz	þurr	θˈʏr̥	θˈʏrs	1
 thousand	Proto-Germanic	þūsundī	θˈuːsundiː	þúsund	θˈuːsʏnd̥	θˈuːsnd̥	1
-eight	Old West Norse	átta	ˈɑːttɑ	átta	ˈɑu̯ʰta	ˈɑːu̯tta	2
+eight	Old West Norse	átta	ˈɑːʰttɑ	átta	ˈɑu̯ʰta	ˈɑːu̯ʰta	1
 eleven	Old West Norse	ellifu	ˈellivu	ellefu	ˈɛt͡l̥ɛvʏ	ˈɛt͡l̥ɪvʏ	1
 other	Old West Norse	annarr	ˈɑnnɑrr̥	annar	ˈannar̥	ˈannarʏr̥	2
 ear	Old West Norse	eyra	ˈøy̯rɑ	eyra	ˈɛːi̯ra	ˈaːi̯i̯ra	3
@@ -193,8 +189,7 @@ deadly	Old West Norse	dauðligr	dˈɒu̯ðliɡr̥	dauðlegur	d̥ˈœːy̯ðlɛɣ
 death	Old West Norse	dauði	dˈɒu̯ði	dauði	d̥ˈœːy̯ðɪ	d̥ˈɒːu̯ðɪ	2
 expensive	Old West Norse	dýrr	dˈyːrr̥	dýr	d̥ˈiːr̥	d̥ˈiːrʏr̥	2
 dream	Old West Norse	dreyma	drˈøy̯mɑ	dreyma	d̥rˈeːi̯ma	d̥rˈaːi̯i̯ma	3
-drink	Old West Norse	drekka	drˈekkɑ	drekka	d̥rˈɛʰka	d̥rˈɛkka	1
-daughter	Old West Norse	dóttir	dˈoːttir̥	dóttir	d̥ˈɔu̯ʰtɪr̥	d̥ˈoːu̯ttɪr̥	3
+daughter	Old West Norse	dóttir	dˈoːʰttir̥	dóttir	d̥ˈɔu̯ʰtɪr̥	d̥ˈoːu̯ʰtɪr̥	2
 I	Old West Norse	ek	ˈek	ég	jˈɛːx	jˈɛːk	1
 few	Old West Norse	fár	fˈɑːr̥	fár	fˈaːur̥	fˈɑːu̯r̥	2
 five	Old West Norse	fimm	fˈimm	fimm	fˈɪm	fˈɪmm	1
@@ -212,7 +207,7 @@ yarn	Old West Norse	garn	ɡˈɑrn	garn	ɡ̊ˈart͡n̥	ɡ̊ˈar̥t͡n̥	1
 green	Old West Norse	grǿnn	ɡrˈøːnn	grænn	ɡ̊rˈai̯t͡n̥	ɡ̊rˈaːi̯t͡n̥	1
 god	Old West Norse	guð	ɡˈuð	guð	ɡ̊vˈʏːð	ɡ̊ˈʏːð	1
 holy	Old West Norse	heilagr	hˈɛi̯lɑɣr̥	helgur	hˈɛlɡ̊ʏr̥	hˈɛːi̯laɣʏr̥	5
-half	Old West Norse	halfr	hˈɑlfr̥	hálfur	hˈau̯lvʏr̥	hˈalfʏr̥	3
+half	Old West Norse	halfr	hˈɑlvr̥	hálfur	hˈau̯lvʏr̥	hˈalvʏr̥	2
 hare	Old West Norse	heri	hˈeri	héri	çˈɛːrɪ	hjˈɛːrɪ	2
 hear	Old West Norse	heyra	hˈøy̯rɑ	heyra	hˈɛːi̯ra	hˈaːi̯i̯ra	3
 here	Old West Norse	hér	hˈeːr	hér	çˈɛːr̥	hjˈɛːr̥	2
@@ -221,26 +216,21 @@ laugh	Old West Norse	hlæja	l̥ˈɛːjɑ	hlæja	l̥ˈaːi̯ja	l̥jˈɛːja	4
 hundred	Old West Norse	hundrað	hˈundɾɑð	hundrað	hˈʏnd̥rað	hˈʏnd̥ɾað	1
 hunger	Old West Norse	hungr	hˈuŋɡr̥	hungur	hˈuŋɡ̊ʏr̥	hˈʏŋɡ̊ʏr̥	1
 horn	Old West Norse	horn	hˈorn	horn	hˈɔrt͡n̥	hˈɔr̥t͡n̥	1
-whale	Old West Norse	hvalr	xwˈɑlr̥	hvalur	kʰvˈaːlʏr̥	xwˈaːlʏr̥	3
-what	Old West Norse	hvat	xwˈɑt	hvað	kʰvˈaːð	xwˈaːt	4
-wheel	Old West Norse	hvél	xwˈeːl	hvel	kʰvˈɛːl	xwjˈɛːl	3
-white	Old West Norse	hvítr	xwˈiːtr̥	hvítur	kʰvˈiːtʏr̥	xwˈiːtʏr̥	3
+what	Old West Norse	hvat	xwˈɑt	hvað	kʰvˈaːð	kʰvˈaːt	1
+wheel	Old West Norse	hvél	xwˈeːl	hvel	kʰvˈɛːl	kʰvjˈɛːl	1
 ice	Old West Norse	íss	ˈiːss	ís	ˈiːs	ˈiːss	1
 young	Old West Norse	ungr	ˈuŋɡr̥	ungur	ˈuŋɡ̊ʏr̥	ˈʏŋɡ̊ʏr̥	1
 ye	Old West Norse	ér	ˈeːr̥	þér~þið	θˈɛːr̥~θˈɪːð	θjˈɛːr̥	1
 calf	Old West Norse	kalfr	kʰˈɑlvr̥	kálfur	kʰˈɑu̯lvʏr̥	kʰˈalvʏr̥	3
-cat	Old West Norse	ketta	cʰˈettɑ	ketta	cʰˈɛʰta	cʰˈɛtta	1
-cat	Old West Norse	kǫttr	kʰˈɔttr̥	köttur	kʰˈœʰtʏr̥	kʰˈœttʏr̥	1
 meat	Old West Norse	kjǫt	cʰjˈɔt	kjöt	cʰjˈœt	cʰjˈœːt	1
 chicken	Old West Norse	kyklingr	cʰˈykliŋɡr̥	kjúklingur	cʰˈuʰkliŋɡ̊ʏr̥	cʰˈɪʰkliŋɡ̊ʏr̥	1
 king	Old West Norse	konungr	kʰˈonuŋɡr̥	kóngur	kʰˈou̯ŋɡ̊ʏr̥	kʰˈɔːnʏŋɡ̊ʏr̥	4
 corn	Old West Norse	korn	kʰˈorn	korn	kʰˈɔrt͡n̥	kʰˈɔr̥t͡n̥	1
 woman	Old West Norse	kona	kʰˈoːnɑ	kona	kʰˈɔna	kʰˈoːu̯na	4
 leaf	Old West Norse	lauf	lˈɑu̯v	lauf	lˈœːy̯f	lˈœːy̯v	1
-beloved	Old West Norse	ljúfr	ljˈuːfr̥	ljúfur	ljˈuːvʏr̥	ljˈuːfʏr̥	1
 tell lies	Old West Norse	ljúga	ljˈuːɣɑ	ljúga	ljˈuːa	ljˈuːɣa	1
-light	Old West Norse	léttr	lˈeːttr̥	léttur	ljˈɛʰtʏr̥	ljˈɛːttʏr̥	2
-might	Old West Norse	máttr	mˈɑːttr̥	máttur	mˈɑu̯ʰtʏr̥	mˈɑːu̯ttʏr̥	2
+light	Old West Norse	léttr	lˈeːʰttr̥	léttur	ljˈɛʰtʏr̥	ljˈɛːʰtʏr̥	1
+might	Old West Norse	máttr	mˈɑːʰttr̥	máttur	mˈɑu̯ʰtʏr̥	mˈɑːu̯ʰtʏr̥	1
 men	Old West Norse	menn	mˈɛnn	menn	mˈɛnn	mˈɛt͡n̥	3
 sea	Old West Norse	marr	mˈɑrr̥	mar	mˈaːr	mˈaːrʏr̥	3
 me	Old West Norse	mik	mˈik	mig	mˈɪːx	mˈɪːk	1
@@ -248,16 +238,17 @@ milk	Old West Norse	mjǫlk	mjˈɔlk	mjólk	mjˈɔu̯l̥k	mjˈœl̥k	3
 month	Old West Norse	mánaðr	mˈɑːnɑðr̥	mánuður	mˈɑːu̯nʏðʏr̥	mˈɑːu̯naðʏr̥	1
 nose	Old West Norse	nef	nˈɛv	nef	nˈɛːv	njˈɛːv	1
 fingernail	Old West Norse	nagl	nˈɑɣl	nögl	nˈœɡ̊l̥	nˈaɣl	4
-night	Old West Norse	nátt	nˈɑːtt	nótt	nˈɔu̯ʰt	nˈɑːu̯tt	3
-naked	Old West Norse	nǫkkviðr	nˈɔkkviðr	nakinn	nˈaːcɪn	nˈœkkvɪðʏr̥	8
+night	Old West Norse	nátt	nˈɑːʰtt	nótt	nˈɔu̯ʰt	nˈɑːu̯ʰt	2
+naked	Old West Norse	nǫkkviðr	nˈɔʰkkviðr	nakinn	nˈaːcɪn	nˈœʰkvɪðʏr̥	8
 naked	Old West Norse	nakinn	nˈɑcinn	nakinn	nˈaːcɪn	nˈaːcɪt͡n̥	3
 name	Old West Norse	nafn	nˈɑvn	nafn	nˈapn̥	nˈavn	2
 next	Old West Norse	næstr	nˈɛːstr̥	næstur	nˈai̯stʏr̥	njˈɛːstʏr̥	4
 nine	Old West Norse	níu	nˈiːu	níu	nˈiːjʏ	nˈiːʏ	1
 plough	Old West Norse	plógr	pʰlˈoːɡr̥	plógur	pʰlˈoːu̯ʏr̥	pʰlˈoːu̯ɡ̊ʏr̥	2
 smoke	Old West Norse	reykr	rˈøy̯kr̥	reykur	rˈɛːi̯kʏr̥	rˈaːi̯i̯kʏr̥	3
+fox	Old West Norse	refr	rˈevr̥	refur	rˈɛːvʏr̥	rjˈɛːvʏr̥	1
 rain	Old West Norse	regn	rˈeɣn	regn	rˈɛɡ̊n̥	rˈɛɣn	3
-right	Old West Norse	réttr	rˈeːttr̥	réttur	rjˈɛʰtʏr̥	rjˈɛːttʏr̥	2
+right	Old West Norse	réttr	rˈeːʰttr̥	réttur	rjˈɛʰtʏr̥	rjˈɛːʰtʏr̥	1
 say	Old West Norse	segja	sˈeʝʝɑ	segja	sˈɛːi̯ja	sˈɛʝʝa	4
 sea	Old West Norse	sær	sˈɛːr̥	sjór	sjˈoːu̯r̥	sjˈɛːr̥	3
 seven	Old West Norse	sjau	sjˈɑu̯	sjö	sjˈœː	sjˈœːy̯	2
@@ -269,7 +260,7 @@ steal	Old West Norse	stela	stˈelɑ	stela	stˈɛːla	stjˈɛːla	1
 star	Old West Norse	stjarna	stjˈɑrnɑ	stjarna	stjˈart͡n̥a	stjˈar̥t͡n̥a	1
 stool	Old West Norse	stóll	stˈoːll	stóll	stˈɔu̯t͡l̥	stˈoːu̯t͡l̥	2
 big	Old West Norse	stórr	stˈoːrr̥	stór	stˈoːu̯r̥	stˈoːu̯rʏr̥	2
-suck	Old West Norse	súga	sˈuːɡɑ	sjúga	sjˈuːa	sˈuːɡ̊a	3
+suck	Old West Norse	súga	sˈuːɣɑ	sjúga	sjˈuːa	sˈuːɣa	2
 sour	Old West Norse	súrr	sˈuːrr̥	súr	sˈuːr̥	sˈuːrʏr̥	2
 sweat	Old West Norse	sveiti	svˈɛi̯ti	sviti	svˈɪːtɪ	svˈɛːi̯tɪ	3
 token	Old West Norse	teikn	tʰˈɛi̯kn	teikn	tʰˈɛi̯ʰkn̩	tʰˈɛi̯ʰn̥	2
@@ -278,11 +269,10 @@ ten	Old West Norse	tíu	tʰˈiːu	tíu	tʰˈiːjʏ	tʰˈiːʏ	1
 tile	Old West Norse	tigl	tʰˈiɣl	tigl	tʰˈɪɡ̊l̥	tʰˈɪɣl	3
 tongue	Old West Norse	tunga	tʰˈuŋɡɑ	tunga	tʰˈuŋɡ̊a	tʰˈʏŋɡ̊a	1
 two	Old West Norse	tveir	tʰvˈɛi̯r̥	tveir	tvˈɛːi̯r̥	tʰvˈɛi̯r̥	2
-twenty	Old West Norse	tuttugu	tʰˈuttuɣu	tuttugu	tʰˈuʰtuɣu	tʰˈʏttʏɣʏ	4
+twenty	Old West Norse	tuttugu	tʰˈuʰttuɣu	tuttugu	tʰˈuʰtuɣu	tʰˈʏʰtʏɣʏ	3
 twelve	Old West Norse	tolf	tʰˈolv	tólf	tʰˈou̯l̥f	tʰˈɔlv	5
 over	Old West Norse	yfir	ˈyvir̥	yfir	ˈivɪr̥	ˈɪːvɪr̥	2
 oven	Old West Norse	ofn	ˈovn	ofn	ˈɔpn̥	ˈɔvn	2
-up	Old West Norse	upp	ˈupp	upp	ˈʏʰp	ˈʏpp	1
 owl	Old West Norse	ugla	ˈuɡlɑ	ugla	ˈʏɡ̊la	ˈʏːɡ̊la	1
 water	Old West Norse	vatn	vˈɑtn	vatn	vˈaʰt͡n̥	vˈaʰtn̥	1
 weather	Old West Norse	veðr	vˈeðr	veður	vˈɛːðʏr̥	vjˈɛːðʏr̥	1
@@ -292,12 +282,8 @@ winter	Old West Norse	vetr	vˈetr̥	vetur	vˈɛːtʏr̥	vjˈɛːtʏr̥	1
 wolf	Old West Norse	ulfr	ˈulvr̥	úlfur	ˈulvʏr̥	ˈʏlvʏr̥	1
 wish	Old West Norse	œskja	ˈøːscɑ	æskja	ˈai̯sca	ˈaːi̯sca	1
 wish	Old West Norse	ýskja	ˈyːscɑ	æskja	ˈai̯sca	ˈiːsca	2
-thank	Old West Norse	þakka	θˈɑkkɑ	þakka	θˈaʰka	θˈakka	1
 that	Old West Norse	þat	θˈɑt	það	θˈaːð	θˈaːt	1
-thick	Old West Norse	þykkr	θˈykkr̥	þykkur	θˈɪʰkʏr̥	θˈɪkkʏr̥	1
-Teutonic	Old West Norse	þýzkr	θˈyːʦkr̥	þýskur	θˈiskʏr̥	θˈiːʦkʏr̥	2
-thirteen	Old West Norse	þrettán	θrˈettɑːn	þrettán	θrˈɛʰtɑːu̯n	θrˈɛttɑːu̯n	1
-press	Old West Norse	þrykkja	θrˈyccɑ	þrykkja	θrˈɪʰca	θrˈɪcca	1
+Teutonic	Old West Norse	þýzkr	θˈyːʦkr̥	þýskur	θˈiskʏr̥	θˈiːskʏr̥	1
 thorn	Old West Norse	þyrnir	θˈyrnir̥	þyrnir	θˈɪrt͡n̥ɪr̥	θˈɪr̥t͡n̥ɪr̥	1
 thirst	Old West Norse	þorsti	θˈorsti	þorsti	θˈɔr̥stɪ	θˈɔrstɪ	1
 dry	Old West Norse	þurr	θˈurr̥	þurr	θˈʏr̥	θˈʏːrʏr̥	3

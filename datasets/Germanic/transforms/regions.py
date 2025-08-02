@@ -9,6 +9,8 @@ from histphon.reconstruction import Region
 # SCANDINAVIA
 Scandinavia = Region('Scandinavia')
 EastScandinavia = Region('East Scandinavia', macroregions=[Scandinavia])
+Sweden = Region('Sweden', macroregions=[EastScandinavia])
+Dalarna = Region('Dalarna', macroregions=[Sweden])
 WestScandinavia = Region('West Scandinavia', macroregions=[Scandinavia])
 ContinentalScandinavia = Region('Continental Scandinavia', macroregions=[Scandinavia])
 InsularScandinavia = Region('Insular Scandinavia', macroregions=[Scandinavia])

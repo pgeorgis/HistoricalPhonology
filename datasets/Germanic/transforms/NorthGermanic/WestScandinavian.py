@@ -10,8 +10,9 @@ from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
                                                   EastScandinavia,
                                                   InsularScandinavia,
                                                   WestScandinavia)
-from histphon.constants import (ADJECTIVE_TAG, MASCULINE_TAG, NOUN_TAG,
-                                PLURAL_TAG, CONSONANTS, SONORANTS, VOWELS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, MASCULINE_TAG,
+                                NOUN_TAG, OBSTRUENTS, PLURAL_TAG, SONORANTS,
+                                VOWELS)
 from histphon.reconstruction import Lect
 from phonUtils.initPhoneData import liquids, nasals
 
@@ -33,6 +34,13 @@ def toFaroese(word, **kwargs):
     # Stressed /ɑː/ > /ɔ̯aː/ (originally long /ɑː/ in Old Norse)
     word.sub('ˈɑː', 'ˈɔ̯aː', description='Stressed /ɑː/ > /ɔ̯aː/')
 
+    # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
+    word.multisub(
+        patterns=['[ɔo]ː', 'eː', 'iː', 'uː'],
+        repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː', 'ʉːu̯'],
+        description='Long vowels diphthongize: /ɔː, eː, iː, uː/ > /ɔːu̯, ɛːa̯, ʊ̯iː, ʉːu̯/'
+    )
+
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
@@ -43,6 +51,9 @@ def toFaroese(word, **kwargs):
 
     # Vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{VOWELS}])([{VOWELS}]̯)?([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    # Lengthened /ɑː/ > /ɛːa̯/
+    word.sub('ɑː', 'ɛːa̯', description='Lengthened /ɑː/ > /ɛːa̯/')
 
     # Palatal spirantization: /c, ɟ, sc/ > /ʧ, ʤ, ʃ/
     word.multisub(
@@ -70,20 +81,20 @@ def toFaroese(word, **kwargs):
         patterns=[rf'(ˈ[{VOWELS}])ː?([{SONORANTS}]̯?)?ð', rf'((?<!ˈ)[{VOWELS}]ː?)([{SONORANTS}]̯?)?ð', 'ð'],
         repls=[r'\1ː\2', r'\1\2', 'w'],
         syl_type='ALL',
-        description='/ð/ > /w/ or deleted'
+        description='/ð/ > /w~j/ or deleted'
     )
+    word.sub(r'(i[ː̯]?)wj*', r'\1j', description='/ð/ > /w~j/ or deleted')
+    # /ɣ/ > /w/
+    word.sub('ɣ', 'w', description='/ɣ/ > /w/')
+    
     # /θ/ merged with /t/
     word.sub('θ', 't', description='/θ/ merged with /t/')
 
+    # /tj/ > /ʧ/
+    word.sub(r't(ʰ)?j', r'ʧ\1', description='/tj/ > /ʧ/')
+
     # Unstressed vowels shortened
     word.sub(rf'(?<![ˈ̯])([{VOWELS}])ː', r'\1', description='Unstressed vowels shortened')
-
-    # Long vowels diphthongize: /ɔː, ɑː/ > /ɔːu̯, ɛːa̯/
-    word.multisub(
-        patterns=['[ɔo]ː', '[ɑe]ː', 'iː', 'uː'],
-        repls=['ɔːu̯', 'ɛːa̯', 'ʊ̯iː', 'ʉːu̯'],
-        description='Long vowels diphthongize: /ɔː, ɑː~eː, iː, uː/ > /ɔːu̯, ɛːa̯, ʊ̯iː, ʉːu̯/'
-    )
     
     # /ɛ(ː)i̯/ > /a(ː)i̯/
     word.sub(r'ɛ(ː)?i̯', r'a\1i̯', description='/ɛi̯/ > /ai̯/')
@@ -261,9 +272,14 @@ def toModernNorwegian(word, **kwargs):
 
     # /sc, c/ > /ʃ, ɕ/
     word.sub('sc', 'ʃ')
-    word.sub('cʰ?', 'ç', description='/c > ç/')
+    word.sub('ʰ?cʰ?', 'ç', description='/c > ç/')
     # /tj, kj/ > /ç~ɕ/
-    word.sub('[tk]ʰ?j', 'ç', description='/tj, kj/ > /ç~ɕ/')
+    word.multisub(
+        patterns=['(?<![tk])[tk]ʰ?j', 'ʰç'],
+        repls=['ç', 'ç'],
+        description='/tj, kj/ > /ç~ɕ/'
+    )
+    
     # /sɕ, ʃ/ > /ʂ/
     word.sub('s[ɕç]|ʃ', 'ʂ', description='/sç, ʃ/ > /ʂ/')
 
@@ -309,6 +325,9 @@ def toModernNorwegian(word, **kwargs):
     word.sub_syl(fr'(ˈ[{VOWELS}])$', r'\1ː', syl_type='OPEN', illegal_onset=['lj'], description='Vowels lengthen in open syllables')
     # Stressed vowels lengthen if followed by only a single consonant
     word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+
+    # Long vowels shorten if followed by two obstruents
+    word.sub(rf'ː(?=[{OBSTRUENTS}][{OBSTRUENTS}l]|[ŋɲ][{CONSONANTS}])', '', description='Long vowels shorten if followed by two consonants')
 
     # /ɛi̯/ > /æɪ̯/
     word.sub('[ɛe]ː?(i̯|j)', 'æɪ̯', description='/ɛi̯~ei̯/ > /æɪ̯/')

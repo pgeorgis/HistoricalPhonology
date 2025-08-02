@@ -7,6 +7,7 @@ sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.p
 from datasets.Germanic.transforms.CommonGermanic import (GermanicAspiration,
                                                          GermanicDevoiceMap)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
+from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
 from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
@@ -168,6 +169,19 @@ def toMiddleFrisian(word, **kwargs):
         word.sub('aː', 'oː')
         word.sub_syl(rf'ˈa(?!ː|.?̯)', 'ˈaː', syl_type='OPEN', illegal_coda=['x'], description='Stressed /a/ lengthens in open syllables')
 
+    # Borrowings from Middle Low German
+    etyma = []
+    if word.in_region(NorthFrisianIslands, WestFrisia, EastFrisia):
+        # 'SPEECH' loaned from Middle Low German, except Mainland North Frisian
+        etyma.extend([
+            "sprˈɑːku", # SPEECH
+        ])
+    word = word.loan_from(
+        etyma=etyma,
+        source=MiddleLowGerman,
+        description="Loaned from Middle Low German"
+    )
+
     return word
 
 def toModernFrisian(word, **kwargs):
@@ -232,6 +246,8 @@ def toWestFrisian(word, pos='', **kwargs):
         syl_type='ALL',
         description='/or/ > /oə̯(r)/'
     )
+    # /ɑː/ > /aː/
+    word.sub('ɑː', 'aː')
 
     # Stressed /u/ lengthens before /NC/
     word.sub(f'ˈu(?=[nŋ][{CONSONANTS}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')
@@ -311,6 +327,8 @@ def toSaterlandFrisian(word, pos='', **kwargs):
     # /ɔː~oː, ɛː/ diphthongize to /oːu̯, ɛɪ̯/
     word.sub('[oɔ]ː(?![ŋr])', 'oːu̯', description='/ɔː, oː/ > /oːu̯/')
     word.sub('ɛː', 'ɛɪ̯')
+    # /ɑː/ > /ɔː/
+    word.sub('ɑː', 'ɔː')
 
     # /aː/ > /oː/
     word.sub('aː(?!i̯|j)', 'oː', description='/aː/ > /oː/')
@@ -345,7 +363,7 @@ def toNorthFrisian(word, pos='', **kwargs):
             description='Unstressed vowels reduce to /ə/')
     if ADJECTIVE_TAG in word.pos:
         word.sub('ə$', '', description='Adjectives lose /-ə/ suffix')
-    word.sub('aː', 'ɔː')
+    word.sub('[aɑ]ː', 'ɔː')
     if not word.in_region(NorthFrisianIslands):
         word.sub('ɔː', 'ɒː')
         word.multisub(

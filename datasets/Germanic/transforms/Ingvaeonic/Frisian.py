@@ -14,7 +14,7 @@ from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
                                                   NorthFrisianIslands,
                                                   NorthSea, WestFrisia)
 from histphon.constants import (ADJECTIVE_TAG, NOUN_TAG, PRONOUN_TAG, VERB_TAG,
-                                CONSONANTS, OBSTRUENTS, VOWELS)
+                                CONSONANTS, OBSTRUENTS, VOWELS, LIQUIDS, NASALS)
 from histphon.reconstruction import Lect
 from phonUtils.phonTransforms import degeminate, finalDevoicing
 
@@ -100,6 +100,14 @@ def toProtoFrisian(word, **kwargs):
     # Initial /ɣ/ > /ɡ/ (not in East Frisian)
     if not word.in_region(EastFrisia):
         word.sub('^ɣ', 'ɡ', description='Initial /ɣ/ > /ɡ/')
+
+    # Break up illegal consonant clusters at end of words
+    word.sub(
+        fr'([{OBSTRUENTS}])([{LIQUIDS}{NASALS}])$',
+        r'\1e\2',
+        description='Insert /e/ to break up illegal consonant clusters at end of words',
+    )
+
     return word
 
 
@@ -404,8 +412,9 @@ def toNorthFrisian(word, pos='', **kwargs):
         patterns=[rf'i(?![ː̯])',
                 rf'o(?!ː)',
                 rf'e(?!ː)',
+                rf'u(?!ː)',
                 ],
-        repls=['ɪ', 'ɔ', 'ɛ',],
+        repls=['ɪ', 'ɔ', 'ɛ', 'ʊ'],
         description='Short vowels laxen'
     )
 

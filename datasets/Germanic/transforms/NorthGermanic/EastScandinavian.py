@@ -52,7 +52,9 @@ def toDanish(word, **kwargs):
     word = word.loan_from(
         etyma=[
             "ɸˈelθuz", # FIELD
+            "ɸrˈijɑz", # FREE
             "sˈɑi̯pɔ̃ː", # SOAP
+            "sprˈɑːku", # SPEECH
         ],
         # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,
         # since Danish did not have final obstruent devoicing 
@@ -347,6 +349,8 @@ def toOldSwedish(word, **kwargs):
     word = word.loan_from(
         etyma=[
             "ɸˈelθuz", # FIELD
+            "ɸrˈijɑz", # FREE
+            "sprˈɑːku", # SPEECH
         ],
         # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,
         # since Swedish did not have final obstruent devoicing 

@@ -20,6 +20,17 @@ from phonUtils.initPhoneData import liquids, nasals
 def toFaroese(word, **kwargs):
     word.set_stage('Faroese')
 
+    # Borrowings from Middle Low German
+    from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
+    word = word.loan_from(
+        etyma=[
+            "ɸrˈijɑz", # FREE
+            "sprˈɑːku", # SPEECH
+        ],
+        source=MiddleLowGerman,
+        description="Loaned from Middle Low German"
+    )
+
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
     if NOUN_TAG in word.pos and MASCULINE_TAG in word.morph and PLURAL_TAG not in word.morph:
         word.if_inhistory(
@@ -245,6 +256,23 @@ def toOldNorwegian(word, **kwargs):
     # Monophthongization: /ɑu̯, øy̯/ > /øː/ (but seemingly not before velars or nasals: <eik>, <stein>, <røyk>)
     # word.sub(rf'(ɑː?u̯|øː?y̯)(?![{velar+nasals}])', 'øː', description='Monophthongization: /ɑu̯, øy̯/ > /øː/')
     # word.sub('ɛi̯(?![{velar+nasals}])', 'eː', description='Monophthongization: /ɛi̯/ > /eː/')
+
+    word.set_stage("Middle Norwegian")
+    # Borrowings from Middle Low German
+    from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
+    word = word.loan_from(
+        etyma=[
+            "ɸˈelθuz", # FIELD
+            "ɸrˈijɑz", # FREE
+        ],
+        # Final devoiced obstruents of MGD reanalyzed as underlyingly voiceless,
+        # since Norwegian did not have final obstruent devoicing 
+        patterns=['b̥', 'd̥', 'ɡ̊'],
+        repls=['p', 't', 'k'],
+        source=MiddleLowGerman,
+        description="Loaned from Middle Low German"
+    )
+
     return word
 
 

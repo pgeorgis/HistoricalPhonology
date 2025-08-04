@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from datasets.Germanic.transforms.CommonGermanic import MonosyllabicLengtheningBeforeLenisConsonant
 from datasets.Germanic.transforms.HighGerman.HighGerman import (
     EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
 from datasets.Germanic.transforms.regions import Pennsylvania, SouthRhine
@@ -111,7 +112,12 @@ def toPfaelzisch(word, pos='', **kwargs):
         description='Stressed short vowels lengthen in open syllables'
     )
     # Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word = MonosyllabicLengtheningBeforeLenisConsonant(
+        word,
+        lenis='bdɡvzlr',
+        vowels='ɑaɛeɔo',
+        description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant'
+    )
 
     # Short vowels lower/laxen
     word.multisub(
@@ -237,7 +243,12 @@ def toHessian(word, pos='', **kwargs):
     #     description='Stressed short vowels lengthen in open syllables'
     # )
     # Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([ɑaɛeɔo])(?=[bdɡvzlr][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word = MonosyllabicLengtheningBeforeLenisConsonant(
+        word,
+        lenis='bdɡvzlr',
+        vowels='ɑaɛeɔo',
+        description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant'
+    )
 
     # Loss of gemination
     word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')

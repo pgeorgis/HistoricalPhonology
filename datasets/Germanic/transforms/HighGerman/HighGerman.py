@@ -55,7 +55,7 @@ def toOldHighGerman(word, **kwargs):
     word.sub('ui', 'iu̯')
 
     # /eu̯/ > /io̯/ when not umlauted
-    word.sub('e(u̯|w+)[oɔ]?', 'io̯', description='/eu̯~ew/ > /io̯/')
+    word.sub('e(u̯|w+)[oɔɑ]?', 'io̯', description='/eu̯~ew/ > /io̯/')
 
     # Proto-Germanic /e/ > /ɛ/
     word.sub('e(?!u̯|w)', 'ɛ', description='/e/ > /ɛ/')

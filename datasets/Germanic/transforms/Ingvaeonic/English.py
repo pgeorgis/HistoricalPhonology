@@ -112,8 +112,8 @@ def toOldEnglish(word, **kwargs):
 
     # Diphthong height harmonization
     word.multisub(
-        patterns=[r'ɑ(ː)?u̯', r'(æː?)u̯', r'[eɛ](ː)?u̯', r'ɑ(ː)?i̯', r'ɑ(ː)?æ̯'], #iu-iy?
-        repls=[r'æ\1u̯', r'\1ɑ̯', r'e\1o̯', r'ɑ\1æ̯', r'ɑː'],
+        patterns=[r'ɑ(ː)?u̯', r'(æː?)u̯', r'[eɛ](ː)?u̯', r'([ɑæ])(ː)?i̯', r'([ɑæ])(ː)?æ̯'], #iu-iy?
+        repls=[r'æ\1u̯', r'\1ɑ̯', r'e\1o̯', r'\1\2æ̯', r'\1ː'],
         description='Diphthong height harmonization'
     )
 
@@ -145,9 +145,6 @@ def toOldEnglish(word, **kwargs):
 
     # Clusters /rs, rn/ > /rr/
     word.sub(rf'r[sn](?!$|[^ˈ{VOWELS}])', 'rr', description='Intervocalic clusters /rs, rn/ > /rr/')
-
-    # /md/ > /nd/
-    word.sub('md', 'nd')
 
     # Late Old English
     word.set_stage('Late Old English')

@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
+from datasets.Germanic.transforms.CommonGermanic import MonosyllabicLengtheningBeforeLenisConsonant
 from datasets.Germanic.transforms.HighGerman.HighFranconian import \
     StandardGerman
 from datasets.Germanic.transforms.HighGerman.HighGerman import (
@@ -24,8 +25,12 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('(?<!ˈ)ɑ', 'a', description='Unstressed /ɑ/ > /a/')
 
     # Low vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([ɑɒaæɔ])(?=[bdɡzln][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Low vowels lengthened in monosyllabic words ending in a lenis consonant')
-
+    word = MonosyllabicLengtheningBeforeLenisConsonant(
+        word,
+        lenis='bdɡzln',
+        vowels='ɑɒaæɔ',
+        description='Low vowels lengthened in monosyllabic words ending in a lenis consonant'
+    )
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')
 
@@ -130,7 +135,9 @@ def toAlemannic(word, pos='', **kwargs):
     word.sub('ə$', '', description='Loss of final schwa')
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡvzmnl][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word = MonosyllabicLengtheningBeforeLenisConsonant(
+        word, lenis='bdɡvzmnl'
+    )
 
     # /z/ merged with /s/
     word.sub('z̥?', 's', description='/z/ merged with /s/')

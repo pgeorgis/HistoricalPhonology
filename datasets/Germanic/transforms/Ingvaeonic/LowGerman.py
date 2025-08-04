@@ -275,6 +275,7 @@ def toMiddleLowGerman(word, **kwargs):
     return word
 
 
+@loanword_source
 def toModernLowGerman(word, **kwargs):
     if word.in_region(Westphalia):
         word.set_stage("Westphalian")
@@ -556,22 +557,6 @@ def toModernLowGerman(word, **kwargs):
         description='Short vowels laxen and/or lower'
     )
 
-    # Postvocalic /r/ is vocalized to /ɐ̯/ (/æ/ in East Low German)
-    if word.in_region(NortheastGermany):
-        target = 'æ'
-    else:
-        target = 'ɐ'
-    word.multisub(
-        patterns=['ərə?', rf'([{VOWELS}][ː̯]?)r(?!ˈ?[{VOWELS}])', r'([ɐæ])n̩', 'rə'],
-        repls=[target, rf'\1{target}', r'\1n', target],
-        description=f'Postvocalic /r/ is vocalized to /{target}/')
-    if word.in_region(Schleswig, Westphalia, EastFrisia):
-        word.multisub(
-            patterns=['ˈaː?ɐ', '(?<!ˈ)[aɑ]ɐ', rf'([{VOWELS}])ː\1̯ɐ'],
-            repls=['ˈaː', 'ɐ', r'\1ːɐ'],
-            description='Hiatus resolution'
-        )
-
     if word.in_region(EastFrisia):
         word.sub('x', 'χ')
 
@@ -604,6 +589,33 @@ def toModernLowGerman(word, **kwargs):
                 id='Schleswigian lenition',
                 description='Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/'
             )
+
+
+    # Loans into North Frisian
+    word.loan_into(
+        etyma=[
+            "brˈɔːθɛːr", # BROTHER
+            "wˈɛːpnɑ̃", # WEAPON
+            "wˈundrɑ̃", # WONDER
+        ],
+        target_lects=["Modern North Frisian"]
+    )
+
+    # Postvocalic /r/ is vocalized to /ɐ̯/ (/æ/ in East Low German)
+    if word.in_region(NortheastGermany):
+        target = 'æ'
+    else:
+        target = 'ɐ'
+    word.multisub(
+        patterns=['ərə?', rf'([{VOWELS}][ː̯]?)r(?!ˈ?[{VOWELS}])', r'([ɐæ])n̩', 'rə'],
+        repls=[target, rf'\1{target}', r'\1n', target],
+        description=f'Postvocalic /r/ is vocalized to /{target}/')
+    if word.in_region(Schleswig, Westphalia, EastFrisia):
+        word.multisub(
+            patterns=['ˈaː?ɐ', '(?<!ˈ)[aɑ]ɐ', rf'([{VOWELS}])ː\1̯ɐ'],
+            repls=['ˈaː', 'ɐ', r'\1ːɐ'],
+            description='Hiatus resolution'
+        )
 
     return word
 

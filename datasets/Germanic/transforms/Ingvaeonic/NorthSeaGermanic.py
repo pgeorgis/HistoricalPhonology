@@ -19,9 +19,10 @@ def IngvaeonicUmlaut(word):
             rf'ɔ(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
             rf'o(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
             rf'u(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
-            rf'ɑu̯(?=[{CONSONANTS}]*(i(?!̯)|j))'
+            rf'ɑu̯(?=[{CONSONANTS}]*(i(?!̯)|j))',
+            rf'ɑi̯(?=[{CONSONANTS}]*(i(?!̯)|j))',
             ],
-        repls=[r'æ\1', r'œ\1', r'ø\1', r'y\1', r'øy̯'],
+        repls=[r'æ\1', r'œ\1', r'ø\1', r'y\1', r'øy̯', 'æi̯'],
         id='Germanic umlaut',
         exception=['([æøœy]|øy̯)(xx|hh)'], # blocked by /xx~hh/
         immediate=True,
@@ -61,6 +62,9 @@ def toIngvaeonic(word, pos='', **kwargs):
     # with nasalization and compensatory lengthening of the preceding vowel
     word.sub(fr'ː?[{NASALS}]([{FRICATIVES}])', r'̃ː\1', description='Ingvaeonic nasal spirant law: Loss of nasals before fricatives with nasalization and compensatory lengthening of the preceding vowel')
 
+    # /md/ > /nd/
+    word.sub('md', 'nd')
+
     return word
 
 
@@ -89,7 +93,7 @@ def toAngloFrisian(word, pos='', **kwargs):
     word.sub('xs', 'ks')
     
     # /æ/ from umlaut of Germanic /ɑ/ merged with /e/
-    word.sub('æ', 'e', description='/æ/ from umlaut of Germanic /ɑ/ merged with /e/')
+    word.sub('æ(?!.̯)', 'e', description='/æ/ from umlaut of Germanic /ɑ/ merged with /e/')
 
     # First Anglo-Frisian /ɑ/-fronting
     # <ā> /ɑː/ fronted to /æː/ unless followed by /m, n/

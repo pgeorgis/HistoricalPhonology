@@ -126,6 +126,7 @@ def toWestGermanic(word, **kwargs):
     # /-ɔː/ suffix (former /-ɔːː/)> /ɑː/ on neuter nouns
     if NEUTER_TAG in word.morph and NOUN_TAG in word.pos:
         word.sub('ɔː$', 'ɑː', description='/-ɔː/ suffix > /ɑː/ on neuter nouns')
+    word.sub(r'(?<![ˈj])ɔ(?!ː)', 'ɑ', description='Unstressed /ɔ/ > /ɑ/')
     
     # non-adjectives/pronouns:
     # /-iː/ suffix shortens to /-i/

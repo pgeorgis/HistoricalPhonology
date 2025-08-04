@@ -3,7 +3,8 @@ import sys
 from pathlib import Path
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
+from datasets.Germanic.transforms.CommonGermanic import (
+    GermanicAspiration, MonosyllabicLengtheningBeforeLenisConsonant)
 from datasets.Germanic.transforms.HighGerman.HighGerman import (
     EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
 from datasets.Germanic.transforms.regions import (CentralGermany,
@@ -18,7 +19,10 @@ def toHighFranconian(word, pos='', **kwargs):
     word.set_stage("High Franconian")
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
-    word.sub_nsyl(rf'([{VOWELS}])(?=[bdɡvzmnlrʀ][̥̊]?$)', r'\1ː', n_syl=1, op='=', description='Vowels lengthened in monosyllabic words ending in a lenis consonant')
+    word = MonosyllabicLengtheningBeforeLenisConsonant(
+        word,
+        lenis='bdɡvzmnlrʀ',
+    )
 
     # /ɛː/ > /ɛː/
     word.sub('ɛː(?![rʀ])', 'eː')

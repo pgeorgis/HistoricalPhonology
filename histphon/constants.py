@@ -6,21 +6,21 @@ from pathlib import Path
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent)
-from phonUtils.initPhoneData import (consonants, fricatives, liquids, nasals,
-                                     obstruents, plosives, sonorants, tonemes,
-                                     vowels)
+from phonUtils.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS,
+                                     OBSTRUENTS, PLOSIVES, SONORANTS, TONEMES,
+                                     VOWELS)
 from phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
 
 # Designate some sound class strings for reference in regexes
-CONSONANTS = ''.join(consonants)
-VOWELS = ''.join(vowels)
-SONORANTS = ''.join(sonorants)
-OBSTRUENTS = ''.join(obstruents)
-PLOSIVES = ''.join(plosives)
-FRICATIVES = ''.join(fricatives)
-LIQUIDS = ''.join(liquids)
-NASALS = ''.join(nasals)
-TONEMES = ''.join(tonemes)
+CONSONANTS = ''.join(CONSONANTS)
+VOWELS = ''.join(VOWELS)
+SONORANTS = ''.join(SONORANTS)
+OBSTRUENTS = ''.join(OBSTRUENTS)
+PLOSIVES = ''.join(PLOSIVES)
+FRICATIVES = ''.join(FRICATIVES)
+LIQUIDS = ''.join(LIQUIDS)
+NASALS = ''.join(NASALS)
+TONEMES = ''.join(TONEMES)
 
 # Data columns
 CONCEPT_LABEL = "CONCEPT"

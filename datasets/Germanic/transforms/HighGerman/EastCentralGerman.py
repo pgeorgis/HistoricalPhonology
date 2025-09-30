@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import MonosyllabicLengtheningBeforeLenisConsonant
 from datasets.Germanic.transforms.HighGerman.HighFranconian import \
     StandardGerman
@@ -14,7 +9,7 @@ from datasets.Germanic.transforms.regions import (EastCentralGermany,
 from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, OBSTRUENTS,
                                 PLOSIVES, PLURAL_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import regressiveVoicingAssimilation
+from phonUtils.phonUtils.phonTransforms import regressiveVoicingAssimilation
 
 
 def toEastCentralGerman(word, pos='', **kwargs):

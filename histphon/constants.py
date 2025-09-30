@@ -1,15 +1,11 @@
 import logging
-import os
-import sys
-from pathlib import Path
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent)
-from phonUtils.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS,
+from phonUtils.phonUtils.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS,
                                      OBSTRUENTS, PLOSIVES, SONORANTS, TONEMES,
                                      VOWELS)
-from phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
+from phonUtils.phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
 
 # Designate some sound class strings for reference in regexes
 CONSONANTS = ''.join(CONSONANTS)

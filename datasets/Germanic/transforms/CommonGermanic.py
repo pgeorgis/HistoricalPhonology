@@ -1,10 +1,6 @@
-import os
 import re
-import sys
 from collections import defaultdict
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.reconstruction import Reflex
 from histphon.constants import NASALS, OBSTRUENTS, VOWELS
 

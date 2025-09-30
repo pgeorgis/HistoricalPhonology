@@ -1,16 +1,12 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.CommonSlavic import (CommonSlavic, TransformYers,
                                      slavic_devoice_dict)
 from transforms.regions import Croatia, Serbia
 
 from histphon.constants import CONSONANTS
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import finalDevoicing, shiftStress
+from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 
 
 def toSouthSlavic(word, **kwargs):

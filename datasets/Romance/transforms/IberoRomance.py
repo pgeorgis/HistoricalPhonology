@@ -1,16 +1,12 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import (Brazil, Galicia, Iberia,
                                                  Portugal, WesternIberia)
 from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 def IberianRomance(word, **kwargs):
@@ -487,7 +483,7 @@ def Iberian2GalicianPortuguese(word, **kwargs):
     #word.sub_syl('að$', 'aj', syl_type='CLOSED', description='/að/ > /aj/ in syllable coda')
 
     #Nasalization of diphthongs in closed syllables preceded by word-initial /m/
-    word.sub_syl(r'^m(ˈ?[aɐeɛioɔu])j', r'm\1̃j̃', syl_type='CLOSED', g_open=False, description='Nasalization of diphthongs in closed syllables preceded by word-initial /m/')
+    word.sub_syl(r'^m(ˈ?[aɐeɛioɔu])j', r'm\1̃j̃', syl_type='CLOSED', coda_glide_as_open=False, description='Nasalization of diphthongs in closed syllables preceded by word-initial /m/')
 
     #Unstressed /ɛ, ɔ/ > /e, o/
     word.multisub(

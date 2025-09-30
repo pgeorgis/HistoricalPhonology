@@ -1,9 +1,5 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
                                      TransformYers)
@@ -11,7 +7,7 @@ from transforms.regions import NortheastSlavic, NorthSlavic
 
 from histphon.constants import VERB_TAG
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import finalDevoicing, shiftStress
+from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 
 
 def toEastSlavic(word, regions=[], **kwargs):

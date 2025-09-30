@@ -1,9 +1,3 @@
-import os
-import re
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
     ProtoNorse, toLateOldNorse, toOldNorse)
 from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
@@ -54,7 +48,7 @@ def toFaroese(word, **kwargs):
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
-                 g_open=True,
+                 coda_glide_as_open=True,
                  use_context=True,
                  illegal_onset=['t͡l', 't͡l̥', 'lj'],
                  description='Short vowels in stressed open syllables become long')
@@ -174,7 +168,7 @@ def toIcelandic(word, **kwargs):
     # Short vowels in stressed open syllables become long
     word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯ʰ])', r'\1ː',
                  syl_type='OPEN',
-                 g_open=True,
+                 coda_glide_as_open=True,
                  use_context=True,
                  illegal_onset=['t͡l', 't͡l̥', 'lj'],
                  description='Short vowels in stressed open syllables become long')

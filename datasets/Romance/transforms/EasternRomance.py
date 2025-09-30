@@ -1,13 +1,8 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
                                                       ProtoRomance)
 from histphon.constants import CONSONANTS, VOWELS
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import degeminate
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 def EasternRomance(word, **kwargs):

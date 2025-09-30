@@ -1,9 +1,3 @@
-import os
-import sys
-from collections import defaultdict
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import (GermanicAspiration,
                                                          GermanicDevoiceMap)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
@@ -19,7 +13,7 @@ from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
                                 VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate, finalDevoicing
+from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def toOldSaxon(word, **kwargs):
@@ -234,7 +228,7 @@ def toMiddleLowGerman(word, **kwargs):
         repls=['ˈɛɛ̯', 'ˈee̯', 'ˈuu̯', 'ˈøø̯', 'ˈɔɔ̯', 'ˈœœ̯', 'ˈɑɑ̯'],
         syl_type='OPEN',
         illegal_onset=['ŋ'],
-        g_open=False,
+        coda_glide_as_open=False,
         description='Breaking: short vowels in stressed open syllables lengthen into diphthongs'
     )
     

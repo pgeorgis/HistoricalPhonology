@@ -1,9 +1,5 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
                                      TransformYers)
@@ -11,8 +7,8 @@ from transforms.regions import LechiticSorbian, NorthSlavic
 
 from histphon.constants import ADJECTIVE_TAG, NOUN_TAG, VERB_TAG
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import finalDevoicing, shiftStress
-from phonUtils.syllables import countMorae
+from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
+from phonUtils.phonUtils.syllables import countMorae
 
 
 def SlovakRhythmicRule(form):

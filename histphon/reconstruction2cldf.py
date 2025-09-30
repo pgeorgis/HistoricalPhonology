@@ -1,18 +1,14 @@
 import argparse
-import os
 import re
-import sys
 from collections import defaultdict
-from pathlib import Path
 
 from utils import strip_ch
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.absolute().as_posix())
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
                                 TRANSCRIPTION_SEP_CH)
-from phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.segment import segment_ipa
+from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.phonUtils.segment import segment_ipa
 
 
 def clean(string, normalize_ipa=True):

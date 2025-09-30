@@ -2,21 +2,17 @@ import argparse
 import logging
 import os
 import re
-import sys
 from collections import defaultdict
-from pathlib import Path
 
 import editdistance
-import pandas as pd
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
                                 TRANSCRIPTION_SEP_CH)
 from histphon.reconstruction import Lect
 from histphon.utils import match_dicts_from_list, strip_ch
-from phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.segment import _is_vowel, segment_ipa
+from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
+from phonUtils.phonUtils.segment import segment_is_vowel, segment_ipa
 
 logger = logging.getLogger(__name__)
 
@@ -192,7 +188,7 @@ def test_forms(lect_name,
                 orthRefs, phonRefs = zip(*refs)
                 phones = set(phone for ref in phonRefs for phone in segment_ipa(ref))
                 for phone in phones:
-                    if _is_vowel(phone):
+                    if segment_is_vowel(phone):
                         vowels.add(phone)
                     else:
                         consonants.add(phone)

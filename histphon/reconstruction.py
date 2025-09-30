@@ -7,7 +7,7 @@ from typing import Iterable
 
 from histphon.constants import TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
-from phonUtils.syllables import syllabify
+from phonUtils.phonUtils.syllables import syllabify
 
 logger = logging.getLogger(__name__)
 

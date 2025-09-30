@@ -1,9 +1,5 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import (GermanicAspiration,
                                                          GermanicDevoiceMap)
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
@@ -21,7 +17,7 @@ from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES,
                                 NOUN_TAG, PLOSIVES, PLURAL_TAG, PRONOUN_TAG,
                                 VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import (finalDevoicing,
+from phonUtils.phonUtils.phonTransforms import (finalDevoicing,
                                       regressiveVoicingAssimilation)
 
 

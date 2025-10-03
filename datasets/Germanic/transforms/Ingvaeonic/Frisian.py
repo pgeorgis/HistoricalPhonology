@@ -63,9 +63,6 @@ def toProtoFrisian(word, **kwargs):
         description='/ɑi̯, æi̯/ monophthongize to /æː, ɛː/ in velar contexts'
     )
 
-    # /y/ merged with /ø/
-    word.sub('y(?!̯)', 'ø', description='/y/ merged with /ø/')
-
     # /ββ, ɣɣ/ > /bb, ɡɡ/
     word.sub('ββ', 'bb')
     word.sub('ɣɣ', 'ɡɡ')
@@ -116,6 +113,9 @@ def toOldFrisian(word, **kwargs):
     # /æː/ (from Proto-Germanic *ai in velar contexts) > /aː/
     word.sub('æː', 'ɛː', description='/æː/ (from Proto-Germanic *ai in velar contexts) > /aː/')
 
+    # /y/ merged with /ø/
+    word.sub('y(?!̯)', 'ø', description='/y/ merged with /ø/')
+
     # i-mutation of /o/ (except before fricatives) and /u/ results in /eː/ (Bremmer, 2009)
     # Front rounded vowels are unrounded /ø(ː), øy̯/ > /e(ː), ei̯/
     word.multisub(
@@ -148,13 +148,19 @@ def toOldFrisian(word, **kwargs):
 def toInsularNorthFrisian(word, **kwargs):
     word.set_stage("Proto-Insular North Frisian")
 
+    # /iː/ shortened to /i/ (not before /v/?)
+    word.sub('iː(?!v|$)', 'i', description='/iː/ shortened to /i/', uncertain=True)
+
     # /øː~œː/ from *ō + i-mutation merges with *ē₂ (PG /eː/) as /eː/
     word.multisub(
-        patterns=['øy̯', '[øœ]ː'],
-        repls=['ei̯', 'eː'],
-        description='Front rounded vowels are unrounded /øː~œː, øy̯/ > /eː, ei̯/'
+        patterns=['øy̯', '[øœ]ː', 'yː'],
+        repls=['ei̯', 'eː', 'iː'],
+        description='Front rounded vowels are unrounded /øː~œː, øy̯, yː/ > /eː, ei̯, iː/'
     )
     word.sub('ei̯', 'eː')
+    
+    # Short /y/ merges with /ø/
+    word.sub('y(?!ː|.?̯)', 'ø', description='Short /y/ merges with /ø/')
 
     # *ē₁ (Proto-Germanic /ɛː/ > Proto-Frisian /ɑː~æː/) merges with PG *ai as /ɛː/
     word.sub('æː', 'ɛː')
@@ -213,7 +219,7 @@ def toMiddleFrisian(word, **kwargs):
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
     # Stressed vowels lengthen in open syllables (East Frisia only?)
-    if word.in_region(EastFrisia):
+    if word.in_region(EastFrisia): # Insular North Frisian too?
         word.sub_syl(
             rf'(ˈ[{VOWELS}]̃?)(?![ː̃]|.?̯)',
             r'\1ː',
@@ -239,13 +245,14 @@ def toMiddleFrisian(word, **kwargs):
     if word.in_region(EastFrisia, NorthFrisianIslands):
         etyma.extend([
             "rˈɑu̯kiz", # REEK / SMOKE
+            "θˈiŋɡɑ̃", # THING
         ])
     if word.in_region(EastFrisia, NorthFrisia) and not word.in_region(NorthFrisianIslands):
         etyma.extend([
             "wˈɑtɔːr", # WATER
         ])
-    loanPatterns = ['ɑɑ̯', 'ʋ']
-    loanRepls = ['ɑː', 'w']
+    loanPatterns = ['ɑɑ̯', 'ʋ', r'[̥̊]']
+    loanRepls = ['ɑː', 'w', '']
     if word.in_region(NorthFrisianIslands):
         loanPatterns.append('ə$')
         loanRepls.append('')
@@ -270,7 +277,7 @@ def toModernFrisian(word, **kwargs):
     word.set_stage('Modern Frisian')
 
     # /ŋɡ/ simplifies to /ŋ/
-    word.sub('ŋɡ', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
+    word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplifies to /ŋ/')
 
     if not word.in_region(WestFrisia):
     # East + North Frisian
@@ -582,22 +589,22 @@ def toModernNorthFrisian(word, **kwargs):
         repls=['v', o_target, 'ɔu̯', 'ən', 'j'],
         source=NorthernLowSaxon,
         description="Borrowed from Modern Low German"
-    ) 
-
-    # /ɣ̥/ > /ç/ after front vowels
-    word.set_rule(
-        patterns=[r'([yʏiɪøœeɛ]ː)ɣ̥'],
-        repls=[r'\1ç'],
-        description='/ɣ̥/ > /ç/ after front vowels'
     )
-    # /ɣ̥/ merged with /x/ elsewhere
-    word.sub('ɣ̥', 'x', description='/ɣ̥/ merged with /x/')
 
-    # Stressed /ɪ/ lowers to /ə/
-    word.sub('ˈɪ', 'ˈə', description='/ɪ/ lowers to /ə/')
+    # Mainland: Stressed /ɪ/ lowers to /ə/
     # Mainland: /ə/ further lowers to /a/
     if not word.in_region(NorthFrisianIslands):
+        word.sub('ˈɪ', 'ˈə', description='/ɪ/ lowers to /ə/')
         word.sub('ˈə', 'ˈa', description='/ə/ further lowers to /a/')
+
+    # /ɣ̥/ merged with /x/
+    word.sub('ɣ̥', 'x', description='/ɣ̥/ merged with /x/')
+    # /ɣ̥/ > /ç/ after front vowels
+    word.set_rule(
+        patterns=[r'([yʏiɪøœeɛ]ː?)(ɣ̥|x)'],
+        repls=[r'\1ç'],
+        description='/x~ɣ̥/ > /ç/ after front vowels'
+    )
 
     word.sub('sj', 'ʃ')
     if word.in_region(NorthFrisianIslands):

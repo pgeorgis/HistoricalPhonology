@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import (
     GermanicAspiration, GermanicDevoiceMap,
     MonosyllabicLengtheningBeforeLenisConsonant)
@@ -18,7 +13,7 @@ from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, LIQUIDS,
                                 NASALS, NOUN_TAG, OBSTRUENTS, PLOSIVES,
                                 PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import degeminate, finalDevoicing
+from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def toProtoFrisian(word, **kwargs):
@@ -223,7 +218,7 @@ def toMiddleFrisian(word, **kwargs):
             rf'(ˈ[{VOWELS}]̃?)(?![ː̃]|.?̯)',
             r'\1ː',
             syl_type='OPEN',
-            g_open=False,
+            coda_glide_as_open=False,
             description='Stressed vowels lengthen in open syllables')
     
     # Non-initial single /ɡ/ > /ɣ/

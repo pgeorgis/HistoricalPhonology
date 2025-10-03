@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
@@ -15,7 +10,7 @@ from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
                                 VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 @loanword_source

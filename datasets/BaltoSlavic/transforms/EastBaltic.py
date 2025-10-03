@@ -1,15 +1,11 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.BaltoSlavic.transforms.CommonSlavic import \
     RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
 from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import shiftAccent, shiftStress
+from phonUtils.phonUtils.phonTransforms import shiftAccent, shiftStress
 
 
 def toEastBaltic(word, pos='', regions=[], **kwargs):

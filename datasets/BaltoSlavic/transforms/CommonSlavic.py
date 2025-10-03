@@ -1,16 +1,12 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.ProtoBaltoSlavic import HavliksLaw, ProtoSlavic
 from transforms.regions import LechiticSorbian, NorthSlavic
 
 from histphon.constants import VOICED_CONSONANTS
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import regressiveVoicingAssimilation
-from phonUtils.syllables import syllabify
+from phonUtils.phonUtils.phonTransforms import regressiveVoicingAssimilation
+from phonUtils.phonUtils.syllables import syllabify
 
 # Regressive voicing assimilation
 slavic_devoice_dict = {

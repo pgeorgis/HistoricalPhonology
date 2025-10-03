@@ -1,10 +1,4 @@
-import os
 import re
-import sys
-from importlib import import_module
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.EarlyGermanic import toNorthwestGermanic
 from datasets.Germanic.transforms.regions import (ContinentalScandinavia,
@@ -16,7 +10,7 @@ from histphon.constants import (CONSONANTS, FEMININE_TAG, NASALS, NOUN_TAG,
                                 VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import finalDevoicing
+from phonUtils.phonUtils.phonTransforms import finalDevoicing
 
 
 def toProtoNorse(word, **kwargs):
@@ -331,7 +325,7 @@ def toOldNorse(word, pos='', **kwargs):
     word.sub_syl(rf'(?<=^)([{CONSONANTS}])*w',
                  r'\1v',
                  syl_type='ALL',
-                 g_open=False,
+                 coda_glide_as_open=False,
                  exception=['xv'],
                  description='/w/ > /v/ in syllable onset')
 

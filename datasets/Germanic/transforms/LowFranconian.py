@@ -1,9 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
-
 from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
@@ -19,7 +13,7 @@ from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, NOUN_TAG,
                                 VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate, finalDevoicing
+from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def LowFranconianDevoiceMap():

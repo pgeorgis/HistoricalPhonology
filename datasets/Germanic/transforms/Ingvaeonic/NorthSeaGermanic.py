@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
 from datasets.Germanic.transforms.regions import NorthSea

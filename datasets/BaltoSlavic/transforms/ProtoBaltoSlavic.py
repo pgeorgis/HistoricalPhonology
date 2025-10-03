@@ -1,14 +1,9 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from histphon.constants import ADJECTIVE_TAG, CONSONANTS, NOUN_TAG, VOWELS
 from histphon.reconstruction import Lect
-# from phonUtils.syllables import syllabify
-from phonUtils.phonTransforms import shiftAccent
-from phonUtils.segment import segment_ipa
+from phonUtils.phonUtils.phonTransforms import shiftAccent
+from phonUtils.phonUtils.segment import segment_ipa
 
 
 def HavliksLaw(word):

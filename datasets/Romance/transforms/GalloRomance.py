@@ -1,9 +1,5 @@
-import os
 import re
-import sys
-from pathlib import Path
 
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.parent)
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import (Alps, Auvergne, Caribbean,
                                                  Catalonia, Gascony, Lengadoc,
@@ -12,7 +8,7 @@ from datasets.Romance.transforms.regions import (Alps, Auvergne, Caribbean,
 from histphon.constants import (CONSONANTS, OBSTRUENTS, PRONOUN_TAG, SONORANTS,
                                 VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate, finalDevoicing, shiftStress
+from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing, shiftStress
 
 
 def GalloRomance(word, regions=[], **kwargs):
@@ -24,7 +20,7 @@ def GalloRomance(word, regions=[], **kwargs):
                  use_context=True,
                  syl_type='OPEN',
                  illegal_onset=[r'[mn][rl]'],
-                 g_open=False,
+                 coda_glide_as_open=False,
                  description='Lengthening of vowels in stressed, open syllables')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
@@ -38,8 +34,8 @@ def GalloRomance(word, regions=[], **kwargs):
     )
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
-    word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
-    word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', g_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
+    word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
+    word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
     #(lʲ)
 
 
@@ -623,7 +619,7 @@ def OilArpitan(word, **kwargs):
     word.sub('aw', 'ɔ', description='/aw/ > /ɔ/')
 
     #/w/ > /v/ in syllable coda
-    word.sub_syl('w$', 'v', syl_type='CLOSED', g_open=False, description='/w/ > /v/ in syllable coda')
+    word.sub_syl('w$', 'v', syl_type='CLOSED', coda_glide_as_open=False, description='/w/ > /v/ in syllable coda')
 
     #Palatalization spreading
     #/jC/ > /jCʲ/
@@ -1343,7 +1339,7 @@ def Middle2ModernFrench(word, **kwargs):
     word.sub('(?<![ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒʁljwmnɲŋ][ptkbdɡfθsʃvðzʒljwmnɲŋ])ə$', '', exception=['^[^aeɛioɔuy]$'], description='Elision of final /ə/ except after illicit consonant clusters')
 
     #/ɛ/ > /e/ in word-medial open syllables
-    word.sub_syl('ɛː?(?=[^̃]+)', 'e', syl_type='OPEN', g_open=False, description='/ɛ/ > /e/ in word-medial open syllables')
+    word.sub_syl('ɛː?(?=[^̃]+)', 'e', syl_type='OPEN', coda_glide_as_open=False, description='/ɛ/ > /e/ in word-medial open syllables')
 
     #Loss of long vowels except /ɛː/
     word.sub('(?<!ɛ)ː', '', description='Loss of long vowels except /ɛː/')
@@ -1361,8 +1357,8 @@ def Middle2ModernFrench(word, **kwargs):
         word.sub('ɛː', 'ɛ', description='Metropolitan merger of /ɛː/ with /ɛ/')
 
     #Lower vowels in closed syllables: /e, ø/ > /ɛ, œ/ (not /o/ > /ɔ/)
-    word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
-    word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', illegal_coda=['k'], g_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
+    word.sub_syl(r'e([^̃])', r'ɛ\1', syl_type='CLOSED', illegal_coda=['k'], coda_glide_as_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
+    word.sub_syl(r'ø([^̃])', r'œ\1', syl_type='CLOSED', illegal_coda=['k'], coda_glide_as_open=False, description='Vowel lowering in closed syllables: /e, ø/ > /ɛ, œ/')
 
     if word.in_region(Paris) and not word.in_region(Caribbean):
         word.set_stage('Modern Metropolitan French')

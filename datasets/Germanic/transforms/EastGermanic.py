@@ -1,12 +1,7 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
-from histphon.constants import CONSONANTS, OBSTRUENTS, SONORANTS, VOWELS
+from histphon.constants import CONSONANTS, OBSTRUENTS, VOWELS
 from histphon.reconstruction import Lect
-from phonUtils.phonTransforms import (finalDevoicing,
+from phonUtils.phonUtils.phonTransforms import (finalDevoicing,
                                       regressiveVoicingAssimilation)
 
 

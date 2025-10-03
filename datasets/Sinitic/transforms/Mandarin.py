@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from transforms.EarlySinitic import LateMiddleChinese
 from transforms.regions import Beijing, Sichuan
 

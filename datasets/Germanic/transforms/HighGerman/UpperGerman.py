@@ -1,8 +1,3 @@
-import os
-import sys
-from pathlib import Path
-
-sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent)
 from datasets.Germanic.transforms.CommonGermanic import MonosyllabicLengtheningBeforeLenisConsonant
 from datasets.Germanic.transforms.HighGerman.HighFranconian import \
     StandardGerman
@@ -13,7 +8,7 @@ from datasets.Germanic.transforms.regions import (Alsace, Austria, Bavaria,
 from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, OBSTRUENTS,
                                 PLOSIVES, PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
-from phonUtils.phonTransforms import degeminate
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 def toBavarian(word, pos='', **kwargs):

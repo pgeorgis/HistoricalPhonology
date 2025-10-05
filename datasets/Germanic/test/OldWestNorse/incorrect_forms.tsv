@@ -1,7 +1,7 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 edge	Proto-Germanic	agjō	ˈɑɣjɔː	egg	ˈɛɡɡ	ˈøɡɡ	1
 fire	Proto-Germanic	ailidaz	ˈɑi̯liðɑz	eldr	ˈɛldr̥	ˈɛi̯ldr̥	2
-eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	ellifu	ˈellivu	ˈɛi̯nlf	6
+eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	ellifu	ˈɛllivu	ˈɛi̯nlf	5
 old	Proto-Germanic	aldaz	ˈɑldɑz	aldinn	ˈɑldinn	ˈɑldr̥	3
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	annarr	ˈɑnnɑrr̥	ˈɑndjɑrr̥	2
 ape	Proto-Germanic	apô	ˈɑpɔːː	api	ˈɑpi	ˈɑpɑ	1
@@ -36,7 +36,7 @@ fire	Proto-Germanic	fōr	ɸˈɔːr	fúrr~fýr	fˈuːrr̥~fˈyːr	fˈoːr	1
 friend	Proto-Germanic	frijōndz	ɸrˈijɔːndz	frændi	frˈɛːndi	frˈijondr̥	5
 fresh	Proto-Germanic	friskaz	ɸrˈiskɑz	ferskr	fˈerskr̥	frˈiskr̥	3
 follow	Proto-Germanic	fulgijaną	ɸˈulɣijɑnɑ̃	fylgja	fˈylɟɑ	fˈylʝɑ	1
-folk	Proto-Germanic	fulką	ɸˈulkɑ̃	folk	fˈolk	fˈulk	1
+folk	Proto-Germanic	fulką	ɸˈulkɑ̃	folk~fólk	fˈolk~fˈoːlk	fˈulk	1
 for	Proto-Germanic	furi	ɸˈuri	fyrir	fˈyrir̥	fˈyr	3
 geese	Proto-Germanic	gansiz	ɣˈɑnsiz	gæss	ɟˈɛːss	ɟˈɛːs	1
 give	Proto-Germanic	gebaną	ɣˈeβɑnɑ̃	gefa	ɟˈevɑ	ɟˈɑvɑ	1
@@ -79,9 +79,10 @@ me	Proto-Germanic	mek	mˈek	mik	mˈik	mˈek	1
 moon	Proto-Germanic	mēnô	mˈɛːnɔːː	máni	mˈɑːni	mˈɑːnɑ	1
 month	Proto-Germanic	mēnōþs	mˈɛːnɔːθs	mánaðr	mˈɑːnɑðr̥	mˈɑːndr̥	2
 me	Proto-Germanic	miz	mˈiz	mér	mˈeːr̥	mˈir̥	2
+midge	Proto-Germanic	mugjō	mˈuɣjɔː	mý	mˈyː	mˈyɡɡ	2
 mouth	Proto-Germanic	munþaz	mˈunθɑz	munnr	mˈunnr̥	mˈundr̥	1
 nose	Proto-Germanic	nabją	nˈɑβjɑ̃	nef	nˈɛv	nˈɛvj	1
-naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	nǫkkviðr~nakinn	nˈɔʰkkviðr~nˈɑcinn	nˈɑkɑðr̥	5
+naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	nǫkkviðr~nakinn	nˈɔʰkkwiðr~nˈɑcinn	nˈɑkɑðr̥	5
 name	Proto-Germanic	namô	nˈɑmɔːː	nafn	nˈɑvn	nˈɑmɑ	2
 next	Proto-Germanic	nēhwist	nˈɛːxʷist	næstr	nˈɛːstr̥	nˈøːxwist	6
 nine	Proto-Germanic	newun	nˈewun	níu	nˈiːu	njˈɔuː	4
@@ -104,17 +105,17 @@ snow	Proto-Germanic	snaiwaz	snˈɑi̯wɑz	snjór~snær	snjˈoːr̥~snˈɛːr̥	s
 steal	Proto-Germanic	stelaną	stˈelɑnɑ̃	stela	stˈelɑ	stjˈɑlɑ	2
 summer	Proto-Germanic	sumaraz	sˈumɑrɑz	sumar	sˈumɑr	sˈomɑrr̥	3
 son	Proto-Germanic	sunuz	sˈunuz	sonr	sˈonr̥	sˈun	3
-sweat	Proto-Germanic	swaitô	swˈɑi̯tɔːː	sveiti	svˈɛi̯ti	svˈɛi̯tɑ	1
-sleep	Proto-Germanic	swefaną	swˈeɸɑnɑ̃	sofa	sˈovɑ	svˈevɑ	2
-sister	Proto-Germanic	swestēr	swˈestɛːr	systir	sˈystir̥	svˈestr	4
+sweat	Proto-Germanic	swaitô	swˈɑi̯tɔːː	sveiti	swˈɛi̯ti	swˈɛi̯tɑ	1
+sleep	Proto-Germanic	swefaną	swˈeɸɑnɑ̃	sofa	sˈovɑ	swˈevɑ	2
+sister	Proto-Germanic	swestēr	swˈestɛːr	systir	sˈystir̥	swˈestr	4
 tear	Proto-Germanic	tahrą	tˈɑxrɑ̃	tár	tʰˈɑːr̥	tʰˈɑr	2
 toe	Proto-Germanic	taihwǭ	tˈɑi̯xʷɔ̃ː	tá	tʰˈɑː	tʰˈɔːxwɑ	4
 tooth	Proto-Germanic	tanþs	tˈɑnθs	tǫnn	tʰˈɔnn	tʰˈɑndr̥	4
 ten	Proto-Germanic	tehun	tˈexun	tíu	tʰˈiːu	tʰjˈɔuː	4
 tile	Proto-Germanic	tigulǭ	tˈiɣulɔ̃ː	tigl	tʰˈiɣl	tʰˈyɣlɑ	2
-two	Proto-Germanic	twai	twˈɑi̯	tveir	tʰvˈɛi̯r̥	tʰvˈɛi̯	2
-twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	tuttugu	tʰˈuʰttuɣu	tʰvii̯tʰˈiʝiːr̥	12
-twelve	Proto-Germanic	twalif	twˈɑliɸ	tolf	tʰˈolv	tʰvˈɛlf	3
+two	Proto-Germanic	twai	twˈɑi̯	tveir	tʰwˈɛi̯r̥	tʰwˈɛi̯	2
+twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	tuttugu	tʰˈuʰttuɣu	tʰwii̯tʰˈiʝiːr̥	12
+twelve	Proto-Germanic	twalif	twˈɑliɸ	tolf	tʰˈolv	tʰwˈɛlf	3
 over	Proto-Germanic	ubiri	ˈuβiri	yfir	ˈyvir̥	ˈyvr	2
 under	Proto-Germanic	under	ˈunder	undir	ˈundir	ˈundr	1
 us	Proto-Germanic	uns	ˈuns	oss	ˈoss	ˈuːs	2

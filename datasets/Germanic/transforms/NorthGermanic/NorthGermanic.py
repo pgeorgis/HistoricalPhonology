@@ -322,8 +322,8 @@ def toOldNorse(word, pos='', **kwargs):
             )
 
     # /w/ > /v/ (when?)
-    word.sub_syl(rf'(?<=^)([{CONSONANTS}])*w',
-                 r'\1v',
+    word.sub_syl(rf'(?<=^)w',
+                 r'v',
                  syl_type='ALL',
                  coda_glide_as_open=False,
                  exception=['xv'],
@@ -472,6 +472,9 @@ def InsularWestNorse(word, **kwargs):
 
     # /xw~xv/ > /kv/
     word.sub(r'^x([wvʋ])', r'kv', description='/xw/ > /kv/')
+    
+    # /w/ > /v/
+    word.sub('w', 'v')
 
     # /u/ is inserted between a consonant and word-final /r/
     word.sub(fr'(?<=[{CONSONANTS}])r(̥)?$', r'ur\1', description='/u/ is inserted between a consonant and word-final /r/')

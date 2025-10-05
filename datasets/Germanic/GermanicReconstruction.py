@@ -6,8 +6,7 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.EarlyGermanic import ProtoNorthWestGermanic, ProtoWestGermanic
 from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
-from transforms.NorthGermanic.EastScandinavian import (Elfdalian, Swedish,
-                                                       Bokmal, Danish,
+from transforms.NorthGermanic.EastScandinavian import (OldSwedish, Swedish, Elfdalian, Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
 from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
@@ -54,7 +53,13 @@ ancestral_tree = {
                             'name': 'Old East Norse',
                             'descendants': {
                                 'Elfdalian': Elfdalian,
-                                'Swedish': Swedish,
+                                'Old Swedish': {
+                                    'name': 'Old Swedish',
+                                    'lect': OldSwedish,
+                                    'descendants': {
+                                        'Swedish': Swedish,
+                                    }
+                                },
                                 'Danish': {
                                     'name': 'Old Danish',
                                     'descendants': {

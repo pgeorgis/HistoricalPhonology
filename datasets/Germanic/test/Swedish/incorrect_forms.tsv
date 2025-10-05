@@ -70,7 +70,7 @@ cold	Proto-Germanic	kaldaz	kˈɑldɑz	kall	kʰˈall	kʰˈald	1
 cat	Proto-Germanic	kattuz	kˈɑttuz	katt	kʰˈatt	kʰˈɔtt	1
 meat	Proto-Germanic	ketwą	kˈetwɑ̃	kött	ɕˈœtt	ɕˈɛtv	2
 knot	Proto-Germanic	knuttô	knˈuttɔːː	knut	kʰnˈʉːt	kʰnˈɔtta	3
-king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	kung	kʰˈɵŋ	ɕˈʏnŋa	5
+king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	kung~konung	kʰˈɵŋ~kʰˈoːnɵŋ	ɕˈʏnŋa	5
 come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	komma	kʰˈɔmma	ɕˈɑːma	4
 woman	Proto-Germanic	kwenǭ	kʷˈenɔ̃ː	kvinna	kʰvˈɪnna	ɕˈɑːna	5
 lamb	Proto-Germanic	lambaz	lˈɑmbɑz	lamm	lˈamm	lˈamb	1
@@ -97,7 +97,7 @@ north	Proto-Germanic	nurþrą	nˈurθrɑ̃	norr	nˈɔrr	nˈuːɖr	3
 fox	Proto-Germanic	rebaz	rˈeβɑz	räv	rˈɛːv	rjˈɑːv	2
 right	Proto-Germanic	rehtaz	rˈextɑz	rätt	rˈɛtt	rjˈatt	2
 say	Proto-Germanic	sagjaną	sˈɑɣjɑnɑ̃	säga	sˈɛjja	sˈɛɡɡa	2
-soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	*själ	ɧˈɛːl	sˈɛvl	2
+soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	själ	ɧˈɛːl	sˈɛvl	2
 sea	Proto-Germanic	saiwiz	sˈɑi̯wiz	sjö	ɧˈøː	sˈeːv	3
 sand	Proto-Germanic	samdaz	sˈɑmdɑz	sand	sˈand	sˈamd	1
 seven	Proto-Germanic	sebun	sˈeβun	sju	ɧˈʉː	ɧˈoːvʉː	3
@@ -156,3 +156,200 @@ thorn	Proto-Germanic	þurnaz	θˈurnɑz	törne	tʰˈœɳɛ	tʰˈuːɳ	3
 thirst	Proto-Germanic	þurstuz	θˈurstuz	törst	tʰˈœʂʈ	tʰˈɵʂtɵ	3
 dry	Proto-Germanic	þursuz	θˈursuz	torr	tʰˈɔrr	tʰˈɵʂʂ	3
 thousand	Proto-Germanic	þūsundī	θˈuːsundiː	tusen	tʰˈʉːsɛn	tʰˈʉːsnd	2
+edge	Old Swedish	æg	ˈɛɡ	egg	ˈɛɡɡ	ˈɛːɡ	1
+eight	Old Swedish	ātta	ˈɑːttɑ	åtta	ˈɔtta	ˈatta	1
+fire	Old Swedish	elder	ˈelder	eld	ˈɛld	ˈɛldær	2
+eleven	Old Swedish	ællivu	ˈɛllivu	elva	ˈɛlva	ˈɛllɪvɵ	3
+one	Old Swedish	ēn	ˈeːn	en	ˈɛnn	ˈeːn	2
+egg	Old Swedish	æg	ˈɛɡ	ägg	ˈɛɡɡ	ˈɛːɡ	1
+all	Old Swedish	alder	ˈɑlder	all	ˈall	ˈaldær	3
+other	Old Swedish	annar	ˈɑnnɑr	annan	ˈannan	ˈannar	1
+apple	Old Swedish	æple	ˈɛple	äpple	ˈɛpplɛ	ˈɛplɛ	1
+arm	Old Swedish	armber	ˈɑrmber	arm	ˈarm	ˈarmbær	3
+boat	Old Swedish	bāter	bˈɑːter	båt	bˈoːt	bˈɑːtær	3
+better	Old Swedish	bætre	bˈɛtre	bättre	bˈɛttrɛ	bˈɛtrɛ	1
+mountain	Old Swedish	bærgh	bˈɛrɣ	berg	bˈɛrj	bˈærj	1
+mountain	Old Swedish	biærgh	bjˈɛrɣ	berg	bˈɛrj	bjˈærj	2
+request	Old Swedish	biþia	bˈiðjɑ	be	bˈeː	bˈiːda	3
+flower	Old Swedish	blōme	blˈoːme	blomma	blˈʊmma	blˈuːmɛ	3
+broad	Old Swedish	brēþer	brˈeːðer	bred	brˈeːd	brˈeːdær	2
+breast	Old Swedish	bryst	brˈyst	bröst	brˈœst	brˈʏst	1
+brew	Old Swedish	bryggia	brˈyɡɡʲɑ	brygga	brˈʏɡɡa	brˈʏɡɡʲa	1
+brother	Old Swedish	brōþir	brˈoːðir	bror	brˈuːr	brˈuːdɪr	2
+bridge	Old Swedish	bryggia	brˈyɡɡʲɑ	brygga	brˈʏɡɡa	brˈʏɡɡʲa	1
+day	Old Swedish	dagher	dˈɑɣer	dag	dˈɑːɡ	dˈɑːɡær	2
+dough	Old Swedish	dēgher	dˈeːɣer	deg	dˈeːɡ	dˈeːɡær	2
+dead	Old Swedish	dø̄þer	dˈøːðer	död	dˈøːd	dˈøːdær	2
+deadly	Old Swedish	dø̄þeliker	dˈøːðeliker	dödlig	dˈøːdlɪɡ	dˈøːdɛlɪkær	4
+death	Old Swedish	dø̄þer	dˈøːðer	död	dˈøːd	dˈøːdær	2
+deep	Old Swedish	diūper	djˈuːper	djup	jˈʉːp	jˈʉːpær	2
+dream	Old Swedish	drømber	drˈømber	dröm	drˈœm	drˈømbær	4
+dream	Old Swedish	drø̄ma	drˈøːmɑ	drömma	drˈœmma	drˈøːma	2
+daughter	Old Swedish	dōttir	dˈoːttir	dotter	dˈɔttɛr	dˈɵttɪr	2
+dwarf	Old Swedish	dværgher	dwˈɛrɣer	dvärg	dvˈærj	dvˈærjær	2
+I	Old Swedish	iak	jˈɑk	jag	jˈɑːɡ	jˈɑːk	1
+eel	Old Swedish	āl	ˈɑːl	ål	ˈoːl	ˈɑːl	1
+father	Old Swedish	faþir	fˈɑðir	far	fˈɑːr	fˈɑːdɪr	2
+sheep	Old Swedish	fār	fˈɑːr	får	fˈoːr	fˈɑːr	1
+few	Old Swedish	fār	fˈɑːr	få	fˈoː	fˈɑːr	2
+four	Old Swedish	fiūrir	fjˈuːrir	fyra	fˈyːra	fjˈʉːrɪr	4
+field	Old Swedish	fialder	fjˈɑlder	fält	fˈɛlt	fjˈaldær	5
+feather	Old Swedish	fiæþer	fjˈɛðer	fjäder	fjˈɛːdɛr	fjˈɛːdær	1
+five	Old Swedish	fæm	fˈɛm	fem	fˈɛm	fˈɛːm	1
+finger	Old Swedish	finger	fˈiŋɡer	finger	fˈɪŋŋɛr	fˈɪŋŋær	1
+fish	Old Swedish	fisker	fˈisker	fisk	fˈɪsk	fˈɪskær	2
+housefly	Old Swedish	flugha	flˈuɣɑ	fluga	flˈʉːɡa	flˈuːɡa	1
+feet	Old Swedish	fø̄ter	fˈøːter	fötter	fˈœttɛr	fˈøːtær	3
+foot	Old Swedish	fōter	fˈoːter	fot	fˈuːt	fˈuːtær	2
+fresh	Old Swedish	frisker	frˈisker	frisk	frˈɪsk	frˈɪskær	2
+bird	Old Swedish	fughl	fˈuɣl	fågel	fˈoːɡɛl	fˈɵɡl	3
+follow	Old Swedish	fylghia	fˈylɣjɑ	följa	fˈœlja	fˈʏlɡa	2
+folk	Old Swedish	fōlk	fˈoːlk	folk	fˈɔlk	fˈuːlk	2
+full	Old Swedish	fulder	fˈulder	full	fˈɵll	fˈɵldær	3
+for	Old Swedish	for	fˈor	för	fˈœːr	fˈoːr	1
+go	Old Swedish	gā	ɡˈɑː	gå	ɡˈoː	ɡˈɑː	1
+goose	Old Swedish	gās	ɡˈɑːs	gås	ɡˈoːs	ɡˈɑːs	1
+geese	Old Swedish	gǣs	ʥˈɛːs	gäss	jˈɛss	jˈɛːs	1
+guest	Old Swedish	gæster	ʥˈɛster	gäst	jˈɛst	jˈɛstær	2
+give	Old Swedish	giva	ʥˈivɑ	ge	jˈeː	jˈiːva	3
+yellow	Old Swedish	*gul	ɡˈul	gul	ɡˈʉːl	ɡˈuːl	1
+good	Old Swedish	gōþer	ɡˈoːðer	god	ɡˈuːd	ɡˈuːdær	2
+god	Old Swedish	guþ	ɡˈuð	gud	ɡˈʉːd	ɡˈuːd	1
+have	Old Swedish	hava	hˈɑvɑ	ha	hˈɑː	hˈɑːva	2
+holy	Old Swedish	hēlagher	hˈeːlɑɣer	helig	hˈeːlɪɡ	hˈeːlaɡær	3
+home	Old Swedish	hēmber	hˈeːmber	hem	hˈɛːm	hˈeːmbær	4
+hot	Old Swedish	hēter	hˈeːter	het	hˈeːt	hˈeːtær	2
+half	Old Swedish	halve	hˈɑlve	halv	hˈalv	hˈalvɛ	1
+hare	Old Swedish	hari	hˈɑri	hare	hˈɑːrɛ	hˈɑːrɪ	1
+head	Old Swedish	hovuþ	hˈovuð	huvud	hˈʉːvɵd	hˈoːvɵd	1
+high	Old Swedish	hø̄gher	hˈøːɣer	hög	hˈøːɡ	hˈøːɡær	2
+hair	Old Swedish	hār	hˈɑːr	hår	hˈoːr	hˈɑːr	1
+heart	Old Swedish	hiærta	çˈɛrtɑ	hjärta	jˈæʈʈa	jˈɛʈʈa	1
+laugh	Old Swedish	lēia	lˈeːjɑ	le	lˈeː	lˈeːja	2
+nut	Old Swedish	nut	nˈut	nöt	nˈøːt	nˈuːt	1
+ring	Old Swedish	ringer	rˈiŋɡer	ring	rˈɪŋŋ	rˈɪŋŋær	2
+ridge	Old Swedish	rygger	rˈyɡɡer	rygg	rˈʏɡɡ	rˈʏɡɡær	2
+hundred	Old Swedish	hundraþ	hˈundrɑð	hundra	hˈɵndra	hˈɵndrad	1
+dog	Old Swedish	hunder	hˈunder	hund	hˈɵnd	hˈɵndær	2
+hunger	Old Swedish	hunger	hˈuŋɡer	hunger	hˈɵŋŋɛr	hˈɵŋŋær	1
+whale	Old Swedish	hval	hwˈɑl	val	vˈɑːl	hvˈɑːl	1
+what	Old Swedish	hvaþ	hwˈɑð	vad	vˈɑːd	hvˈɑːd	1
+white	Old Swedish	hvīter	hwˈiːter	vit	vˈiːt	hvˈiːtær	3
+you	Old Swedish	iþer	ˈiðer	er	ˈeːr	ˈiːdær	3
+year	Old Swedish	ār	ˈɑːr	år	ˈoːr	ˈɑːr	1
+young	Old Swedish	unger	ˈuŋɡer	ung	ˈɵŋŋ	ˈɵŋŋær	2
+cheese	Old Swedish	oster	ˈoster	ost	ˈʊst	ˈɔstær	3
+ye	Old Swedish	īr	ˈiːr	ni	nˈiː	ˈiːr	2
+calf	Old Swedish	kalver	kʰˈɑlver	kalv	kʰˈalv	kʰˈalvær	2
+cold	Old Swedish	kalder	kʰˈɑlder	kall	kʰˈall	kʰˈaldær	3
+cat	Old Swedish	kætta	ʨˈɛttɑ	katta	kʰˈatta	ɕˈɛtta	3
+cat	Old Swedish	katter	kʰˈɑtter	katt	kʰˈatt	kʰˈattær	2
+meat	Old Swedish	kiøt	ʨˈøt	kött	ɕˈœtt	ɕˈøːt	2
+knot	Old Swedish	knūter	kʰnˈuːter	knut	kʰnˈʉːt	kʰnˈʉːtær	2
+chicken	Old Swedish	kyklinger	ʨˈykliŋɡer	kyckling	ɕˈʏkklɪŋ	ɕˈʏklɪŋær	3
+king	Old Swedish	konunger	kˈonuŋɡer	kung~konung	kʰˈɵŋ~kʰˈoːnɵŋ	kʰˈoːnɵŋær	2
+come	Old Swedish	koma	kʰˈomɑ	komma	kʰˈɔmma	kʰˈoːma	2
+lamb	Old Swedish	lamb	lˈɑmb	lamm	lˈamm	lˈamb	1
+long	Old Swedish	langer	lˈɑŋɡer	lång	lˈoːŋ	lˈaŋŋær	4
+beloved	Old Swedish	liūver	ljˈuːver	ljuv	jˈʉːv	jˈʉːvær	2
+liver	Old Swedish	liver	lˈiver	lever	lˈeːvɛr	lˈiːvær	2
+lie	Old Swedish	liggia	lˈiɡɡʲɑ	ligga	lˈɪɡɡa	lˈɪɡɡʲa	1
+light	Old Swedish	lǣtter	lˈɛːtter	lätt	lˈɛtt	lˈɛttær	2
+man	Old Swedish	maþer	mˈɑðer	man	mˈan	mˈɑːdær	5
+men	Old Swedish	mæn	mˈɛn	män	mˈɛn	mˈɛːn	1
+me	Old Swedish	mik	mˈik	mig	mˈɛj	mˈiːk	3
+milk	Old Swedish	miolk	mjˈolk	mjölk	mjˈœlk	mjˈɔlk	1
+milk	Old Swedish	miølk	mjˈølk	mjölk	mjˈœlk	mjˈølk	1
+moon	Old Swedish	māne	mˈɑːne	måne	mˈoːnɛ	mˈɑːnɛ	1
+month	Old Swedish	mānaþer	mˈɑːnɑðer	månad	mˈoːnad	mˈɑːnadær	3
+mother	Old Swedish	mōþir	mˈoːðir	mor	mˈuːr	mˈuːdɪr	2
+midge	Old Swedish	myg	mˈyɡ	mygg	mˈʏɡɡ	mˈyːɡ	2
+mouth	Old Swedish	munder	mˈunder	mun	mˈɵnn	mˈɵndær	3
+mice	Old Swedish	mȳs	mˈyːs	möss	mˈœss	mˈyːs	2
+night	Old Swedish	nāt	nˈɑːt	natt	nˈatt	nˈɑːt	2
+naked	Old Swedish	nakin	nˈɑkin	naken	nˈɑːkɛn	nˈɑːkɪn	1
+name	Old Swedish	nampn	nˈɑmpn	namn	nˈamn	nˈampn	1
+nine	Old Swedish	nīo	nˈiːo	nio	nˈiːʊ	nˈiːɔ	1
+needle	Old Swedish	nāl	nˈɑːl	nål	nˈoːl	nˈɑːl	1
+new	Old Swedish	nȳr	nˈyːr	ny	nˈyː	nˈyːr	1
+north	Old Swedish	nor	nˈor	norr	nˈɔrr	nˈoːr	2
+plough	Old Swedish	plōgher	pʰlˈoːɣer	plog	pʰlˈuːɡ	pʰlˈuːɡær	2
+red	Old Swedish	rø̄þer	rˈøːðer	röd	rˈøːd	rˈøːdær	2
+smoke	Old Swedish	rø̄ker	rˈøːker	rök	rˈøːk	rˈøːkær	2
+fox	Old Swedish	ræver	rˈɛver	räv	rˈɛːv	rˈɛːvær	2
+right	Old Swedish	rǣtter	rˈɛːtter	rätt	rˈɛtt	rˈɛttær	2
+rich	Old Swedish	rīker	rˈiːker	rik	rˈiːk	rˈiːkær	2
+say	Old Swedish	sæghia	sˈɛɣja	säga	sˈɛjja	sˈɛɡja	1
+sea	Old Swedish	siōr	sjˈoːr	sjö	ɧˈøː	ɧˈuːr	2
+sand	Old Swedish	sander	sˈɑnder	sand	sˈand	sˈandær	2
+six	Old Swedish	siæx	sjˈɛks	sex	sˈɛks	ɧˈɛks	1
+see	Old Swedish	sēa	sˈeːɑ	se	sˈeː	sˈeːa	1
+self	Old Swedish	siælver	sjˈɛlver	själv	ɧˈɛlv	ɧˈɛlvær	2
+sick	Old Swedish	siūker	sjˈuːker	sjuk	ɧˈʉːk	ɧˈʉːkær	2
+sit	Old Swedish	sitia	sˈitjɑ	sitta	sˈɪtta	sˈiːta	2
+sharp	Old Swedish	skarper	skˈɑrper	skarp	skˈarp	skˈarpær	2
+shield	Old Swedish	skiolder	sʨˈolder	sköld	ɧˈœld	ɧˈɔldær	3
+shield	Old Swedish	skiølder	sʨˈølder	sköld	ɧˈœld	ɧˈøldær	3
+ship	Old Swedish	skip	sʨˈip	skepp	ɧˈɛpp	ɧˈiːp	2
+shoe	Old Swedish	skōr	skˈoːr	sko	skˈuː	skˈuːr	1
+slay	Old Swedish	slā	slˈɑː	slå	slˈoː	slˈɑː	1
+snow	Old Swedish	sniōr	snjˈoːr	snö	snˈøː	snjˈuːr	3
+star	Old Swedish	stiærna	sʨˈɛrnɑ	stjärna	ɧˈæːɳa	ɧˈɛɳɳa	2
+storm	Old Swedish	stormber	stˈormber	storm	stˈɔrm	stˈɔrmbær	3
+summer	Old Swedish	somar	sˈomɑr	sommar	sˈɔmmar	sˈoːmar	2
+sweat	Old Swedish	svēter	swˈeːter	svett	svˈɛtt	svˈeːtær	4
+black	Old Swedish	svarter	swˈɑrter	svart	svˈaʈʈ	svˈaʈʈær	2
+sword	Old Swedish	sværþ	swˈɛrð	svärd	svˈæːɖ	svˈɛːɖ	1
+sister	Old Swedish	systir	sˈystir	syster	sˈʏstɛr	sˈʏstɪr	1
+swim	Old Swedish	symma	sˈymmɑ	simma	sˈɪmma	sˈʏmma	1
+sweet	Old Swedish	sø̄ter	sˈøːter	söt	sˈøːt	sˈøːtær	2
+tear	Old Swedish	tār	tʰˈɑːr	tår	tʰˈoːr	tʰˈɑːr	1
+toe	Old Swedish	ta	tʰˈɑ	tå	tʰˈoː	tʰˈa	2
+count	Old Swedish	tælghia	tʰˈɛlɣja	tälja	tʰˈɛlja	tʰˈɛlɡja	1
+tooth	Old Swedish	tan	tʰˈɑn	tand	tʰˈand	tʰˈɑːn	3
+ten	Old Swedish	tīo	tʰˈiːo	tio	tʰˈiːʊ	tʰˈiːɔ	1
+tile	Old Swedish	tighl	tʰˈiɣl	tegel	tʰˈeːɡɛl	tʰˈɪɡl	3
+tree	Old Swedish	trǣet	tʰrˈɛːet	träd	tʰrˈɛː	tʰrˈɛːɛt	2
+twenty	Old Swedish	tiughu	ʨˈuɣu	tjugo	ɕˈʉːɡʊ	ɕˈuːɡɵ	2
+over	Old Swedish	yvir	ˈyvir	över	ˈøːvɛr	ˈyːvɪr	2
+under	Old Swedish	undir	ˈundir	under	ˈɵndɛr	ˈɵndɪr	1
+up	Old Swedish	up	ˈup	upp	ˈɵpp	ˈuːp	2
+otter	Old Swedish	uter	ˈuter	utter	ˈɵttɛr	ˈuːtær	3
+weak	Old Swedish	vēker	wˈeːker	vek	vˈeːk	vˈeːkær	2
+warm	Old Swedish	varmber	wˈɑrmber	varm	vˈarm	vˈarmbær	3
+water	Old Swedish	vatn	wˈɑtn	vatten	vˈattɛn	vˈatn	2
+weather	Old Swedish	væþer	wˈɛðer	väder	vˈɛːdɛr	vˈɛːdær	1
+way	Old Swedish	vægher	wˈɛɣer	väg	vˈɛːɡ	vˈɛːɡær	2
+weapon	Old Swedish	vapn	wˈɑpn	vapen	vˈɑːpɛn	vˈapn	3
+week	Old Swedish	vika	wˈikɑ	vecka	vˈɛkka	vˈiːka	2
+wild	Old Swedish	vilder	wˈilder	vild	vˈɪld	vˈɪldær	2
+wind	Old Swedish	vinder	wˈinder	vind	vˈɪnd	vˈɪndær	2
+winter	Old Swedish	vinter	wˈinter	vinter	vˈɪntɛr	vˈɪntær	1
+know	Old Swedish	vita	wˈitɑ	veta	vˈeːta	vˈiːta	1
+we	Old Swedish	vīr	wˈiːr	vi	vˈiː	vˈiːr	1
+wolf	Old Swedish	ulver	ˈulver	ulv	ˈɵlv	ˈɵlvær	2
+wonder	Old Swedish	under	ˈunder	under	ˈɵndɛr	ˈɵndær	1
+wish	Old Swedish	ȳskia	ˈyːskjɑ	önska	ˈœnska	ˈʏska	2
+worm	Old Swedish	ormber	ˈormber	orm	ˈʊrm	ˈɔrmbær	4
+thank	Old Swedish	þakka	θˈɑkkɑ	tacka	tʰˈakka	θˈakka	2
+that	Old Swedish	þæt	θˈɛt	det	dˈeː	θˈɛːt	3
+thick	Old Swedish	thiokker	θjˈokker	tjock	ɕˈɔkk	θjˈɔkkær	4
+thief	Old Swedish	þiuver	θjˈuver	tjuv	ɕˈʉːv	θjˈuːvær	5
+thing	Old Swedish	þing	θˈiŋɡ	ting	tʰˈɪŋŋ	θˈɪŋŋ	2
+Teutonic	Old Swedish	þyþisker	θˈyðisker	tysk	tʰˈʏsk	θˈyːdɪskær	8
+thirteen	Old Swedish	þrættān	θrˈɛttɑːn	tretton	tʰrˈɛttɔn	θrˈɛttɑːn	4
+three	Old Swedish	þrīr	θrˈiːr	tre	tʰrˈeː	θrˈiːr	4
+press	Old Swedish	þrykkia	θrˈykkjɑ	trycka	tʰrˈʏkka	θrˈʏkka	2
+thou	Old Swedish	þū	θˈuː	du	dˈʉː	θˈʉː	1
+thumb	Old Swedish	þumi	θˈumi	tumme	tʰˈɵmmɛ	θˈuːmɪ	5
+thin	Old Swedish	þunnr	θˈunnr	tunn	tʰˈɵnn	θˈɵnnr	3
+thorn	Old Swedish	þorn	θˈorn	törne	tʰˈœɳɛ	θˈuːɳ	5
+thirst	Old Swedish	þørster	θˈørster	törst	tʰˈœʂʈ	θˈøʂtær	6
+thirst	Old Swedish	þorster	θˈorster	törst	tʰˈœʂʈ	θˈɔʂtær	6
+dry	Old Swedish	þor	θˈor	torr	tʰˈɔrr	θˈoːr	4
+dry	Old Swedish	þør	θˈør	torr	tʰˈɔrr	θˈœːr	4
+thousand	Old Swedish	þūsand	θˈuːsɑnd	tusen	tʰˈʉːsɛn	θˈʉːsand	4
+church	Old Swedish	kyrkia	ʨˈyrkjɑ	kyrka	ɕˈʏrka	ɕˈʏrkja	1
+speech	Old Swedish	sprāk	sprˈɑːk	språk	sprˈoːk	sprˈɑːk	1
+he	Old Swedish	han	hˈɑn	han	hˈann	hˈɑːn	2
+two	Old Swedish	tvēr	tʰwˈeːr	två	tʰvˈoː	tʰvˈeːr	2

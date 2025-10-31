@@ -535,11 +535,10 @@ def toMiddleSwedish(word, **kwargs):
 
     # /tʲ, kʲ/ > /ʨ/
     # Only before stressed vowels in standard Swedish, everywhere in Elfdalian
-    exceptions = [r'ʨ(?!ˈ)'] if not word.in_region(Dalarna) else None
+    context = '(?=ˈ)' if not word.in_region(Dalarna) else ''
     word.multisub(
-        patterns=['(kk|tt)ʲ', '[tk]ʰ?ʲʰ?'],
+        patterns=[fr'(kk|tt)ʲ{context}', fr'[tk]ʰ?ʲʰ?{context}'],
         repls=['ʨʨ', 'ʨ'],
-        exception=exceptions,
         description='/tʲ, kʲ/ > /ʨ/'
     )
     

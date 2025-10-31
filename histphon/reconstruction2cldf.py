@@ -2,7 +2,7 @@ import argparse
 import re
 from collections import defaultdict
 
-from utils import strip_ch
+from histphon.utils import strip_ch
 
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,

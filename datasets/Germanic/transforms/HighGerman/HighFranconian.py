@@ -16,7 +16,7 @@ def toHighFranconian(word, pos='', **kwargs):
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word = MonosyllabicLengtheningBeforeLenisConsonant(
         word,
-        lenis='bdɡvzmnlrʀ',
+        lenis='bdɡvzlrʀ',
     )
 
     # /ɛː/ > /ɛː/
@@ -131,7 +131,11 @@ def toEastFranconian(word, pos='', **kwargs):
              description='/ə/ dropped between an oral obstruent and a sonorant')
 
     # Loss of postvocalic final /n/
-    word.sub(rf'([{VOWELS}][ː̯]*)n$', r'\1', description='Loss of postvocalic final /n/')
+    word.multisub(
+        patterns=[rf'([{VOWELS}][ː̯]*)n$', r'([̯əː])ː', 'ʊː', 'ɪː'],
+        repls=[r'\1ː', r'\1', 'uː', 'iː'],
+        description='Loss of postvocalic final /n/ with compensatory lengthening'
+    )
 
     # Postvocalic (but not intervocalic) /r/ is vocalized to /ɐ~a/
     word.transform(GermanRVocalization, description=f'Postvocalic /r/ is vocalized to /ɐ/')

@@ -1,7 +1,7 @@
 from datasets.Germanic.transforms.regions import (CentralGermany, Netherlands,
                                                   NorthSea, Scandinavia,
                                                   UpperGermany)
-from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG,
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG, FRICATIVES,
                                 NASALS, NEUTER_TAG, NOUN_TAG, NUMERAL_TAG,
                                 OBSTRUENTS, PRONOUN_TAG, VOWELS)
 from histphon.reconstruction import Lect
@@ -13,9 +13,9 @@ def toNorthwestGermanic(word, **kwargs):
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     exceptions = [rf'o[{NASALS}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
     if word.in_region(Scandinavia):
-        # Norse version doesn't seem to occur before /l/ (unsure though)
+        # Norse version doesn't seem to occur before /l/ + dentals or fricatives (unsure though)
         # North Frisian also seems to follow Norse pattern (added East Scandinavia as region)
-        exceptions.append('ol')
+        exceptions.append(fr'ol(?=[θðtdszlr]|[{FRICATIVES}])')
     elif word.in_region(UpperGermany, CentralGermany):
         # High German: not blocked by /l/
         pass
@@ -192,6 +192,9 @@ def toLateWestGermanic(word, **kwargs):
     # Feminine nouns: /-u/ suffix > /-ɑ/
     if FEMININE_TAG in word.morph and NOUN_TAG in word.pos:
         word.sub('(?<!ˈ)uː?$', 'ɑ', description='Feminine nouns: /-u(ː)/ suffix > /-ɑ/')
+
+    # Loss of final geminated nasals
+    word.sub(r'([mn])\1$', r'\1', description='Loss of final geminated sonorants')
 
     return word
 

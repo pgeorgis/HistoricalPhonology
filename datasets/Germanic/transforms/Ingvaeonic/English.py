@@ -1,8 +1,7 @@
 from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
-from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import \
-    OldWestNorse
+from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import OldEastNorse, RUNIC_R
 from datasets.Germanic.transforms.regions import (America, Anglia, Canada,
                                                   NorthSea, Scotland)
 from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
@@ -227,15 +226,15 @@ def toMiddleEnglish(word, pos='', **kwargs):
     # )
 
     # OLD NORSE BORROWINGS
-    borrowing_patterns = ['ɛ(?!ː)']
-    borrowing_repls = ['e']
+    borrowing_patterns = ['ɛ(?!ː)', '^ɣ', rf'(?<!ˈ)[{VOWELS}]']
+    borrowing_repls = ['e', 'ɡ', 'ə']
     if VERB_TAG in word.pos:
         # -n infinitive suffix restored upon borrowing
         borrowing_patterns.append("$")
         borrowing_repls.append("n")
     else:
         # loss of Norse inflectional /r/ upon borrowing
-        borrowing_patterns.append("ʀ̥$")
+        borrowing_patterns.append(RUNIC_R)
         borrowing_repls.append("")
     word = word.loan_from(
         etyma=[
@@ -245,7 +244,7 @@ def toMiddleEnglish(word, pos='', **kwargs):
             "wrˈɔːts", # ROOT
             "wˈɑi̯kʷɑz", # WEAK
         ],
-        source=OldWestNorse,
+        source=OldEastNorse,
         patterns=borrowing_patterns,
         repls=borrowing_repls,
         description="Borrowed from Old Norse"

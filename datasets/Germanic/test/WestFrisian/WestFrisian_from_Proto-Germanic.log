@@ -1,4 +1,4 @@
-Proto-Germanic > West Frisian: 37.8% [112/296]
+Proto-Germanic > West Frisian: 38.7% [115/297]
 Average 6.5 innovations
 
 West Frisian phones: 24 consonants, 28 vowels
@@ -683,18 +683,20 @@ knjˈoː > knjˈuə̯	Long vowels break into diphthongs
 knjˈuə̯		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>West Frisian: */kʷˈɛmə/ - /kˈɔmə/ <komme> [-2]
+	>West Frisian: /kˈɔmə/ <komme> (7 changes)
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 kʷˈemɑn > kʷˈemɑ	Loss of final /-n/ in verbal infinitives
 kʷˈemɑ > kʷˈema	/ɑ/ > /a/
+kʷˈema > kʷˈoma	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+kʷˈoma > kˈoma	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: LATE OLD FRISIAN
-kʷˈema > kʷˈemə	Unstressed vowels reduce to /ə/
+kˈoma > kˈomə	Unstressed vowels reduce to /ə/
 STAGE 4: WEST FRISIAN
-kʷˈemə > kʷˈɛmə	Short mid vowels laxen
-kʷˈɛmə		Final form
+kˈomə > kˈɔmə	Short mid vowels laxen
+kˈɔmə		Final form
 
 <Proto-Germanic "king": /kˈuniŋɡɑz/ <kuningaz>
 	>West Frisian: */kˈɛnəŋ/ - /kˈeːnɪŋ/ <kening> [-3]
@@ -941,15 +943,13 @@ lˈamb > lˈamb̥	Final obstruent devoicing
 lˈamb̥		Final form
 
 <Proto-Germanic "land": /lˈɑndɑ̃/ <landą>
-	>West Frisian: /lˈɔ̃ːn/ <lân> (4 changes)
+	>West Frisian: /lˈɔ̃ːn/ <lân> (3 changes)
 lˈɑndɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
-lˈɑnd > lˈɔ̃nd	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 3: LATE OLD FRISIAN
-lˈɔ̃nd > lˈɔ̃ːnd	Mid vowels lengthen before /r, l, n/ plus dental consonant
-STAGE 4: WEST FRISIAN
+lˈɑnd > lˈɔ̃ːnd	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+STAGE 3: WEST FRISIAN
 lˈɔ̃ːnd > lˈɔ̃ːn	/nd/ simplifies to /n/ within a syllable
 lˈɔ̃ːn		Final form
 
@@ -1076,15 +1076,6 @@ STAGE 4: WEST FRISIAN
 mˈeːs > mˈiə̯s	Long vowels break into diphthongs
 mˈiə̯s		Final form
 
-<Proto-Germanic "man": /mˈɑnn/ <mann->
-	>West Frisian: */mˈɔ̃n/ - /mˈan/ <man> [-2]
-mˈɑnn		Etymon
-STAGE 1: PROTO FRISIAN
-mˈɑnn > mˈɔ̃nn	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 2: MIDDLE FRISIAN
-mˈɔ̃nn > mˈɔ̃n	Loss of gemination
-mˈɔ̃n		Final form
-
 <Proto-Germanic "human": /mˈɑnniskɑz/ <manniskaz>
 	>West Frisian: */mˈɛnəsk/ - /mˈɪnskə/ <minske> [-3]
 mˈɑnniskɑz		Etymon
@@ -1101,6 +1092,17 @@ mˈennəsk > mˈenəsk	Loss of gemination
 STAGE 5: WEST FRISIAN
 mˈenəsk > mˈɛnəsk	Short mid vowels laxen
 mˈɛnəsk		Final form
+
+<Proto-Germanic "man": /mˈɑnnz/ <mannz>
+	>West Frisian: /mˈan/ <man> [LOANWORD] (3 changes)
+mˈɑnnz		Etymon
+STAGE 1: WEST GERMANIC
+mˈɑnnz > mˈɑnn	Loss of /-z/ suffix
+STAGE 2: LATE WEST GERMANIC
+mˈɑnn > mˈɑn	Loss of final geminated sonorants
+STAGE 3: MIDDLE FRISIAN
+mˈɑn > mˈan	Borrowed from Middle Dutch
+mˈan		Final form
 
 <Proto-Germanic "sea": /mˈɑri/ <mari>
 	>West Frisian: */mˈɛr/ - /mˈar/ <mar> [-1]
@@ -1236,7 +1238,7 @@ nˈɔːrr > nˈoə̯rr	Long vowels break into diphthongs
 nˈoə̯rr		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>West Frisian: */nˈɛkʷəd̥/ - /nˈɪə̯kən/ <neaken> [-6]
+	>West Frisian: */nˈɛkəd̥/ - /nˈɪə̯kən/ <neaken> [-5]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1246,12 +1248,16 @@ STAGE 2: ANGLO-FRISIAN
 nˈɑkʷɑd > nˈækʷæd	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: PROTO FRISIAN
 nˈækʷæd > nˈekʷed	Short /æ/ > /e/
+nˈekʷed > nˈekʷod	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+nˈekʷod > nˈekkod	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 4: LATE OLD FRISIAN
-nˈekʷed > nˈekʷəd	Unstressed vowels reduce to /ə/
-STAGE 5: WEST FRISIAN
-nˈekʷəd > nˈekʷəd̥	Final obstruent devoicing
-nˈekʷəd̥ > nˈɛkʷəd̥	Short mid vowels laxen
-nˈɛkʷəd̥		Final form
+nˈekkod > nˈekkəd	Unstressed vowels reduce to /ə/
+STAGE 5: MIDDLE FRISIAN
+nˈekkəd > nˈekəd	Loss of gemination
+STAGE 6: WEST FRISIAN
+nˈekəd > nˈekəd̥	Final obstruent devoicing
+nˈekəd̥ > nˈɛkəd̥	Short mid vowels laxen
+nˈɛkəd̥		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
 	>West Frisian: /nˈamə/ <namme> (4 changes)
@@ -1905,21 +1911,37 @@ STAGE 6: WEST FRISIAN
 sˈitə > sˈɪtə	Short /i/ laxens to /ɪ/
 sˈɪtə		Final form
 
+<Proto-Germanic "sink": /sˈiŋkʷɑnɑ̃/ <sinkwaną>
+	>West Frisian: /sˈɪŋkə/ <sinke> (6 changes)
+sˈiŋkʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈiŋkʷɑnɑ̃ > sˈiŋkʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: PROTO FRISIAN
+sˈiŋkʷɑn > sˈiŋkʷɑ	Loss of final /-n/ in verbal infinitives
+sˈiŋkʷɑ > sˈiŋkʷa	/ɑ/ > /a/
+sˈiŋkʷa > sˈiŋka	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
+STAGE 3: LATE OLD FRISIAN
+sˈiŋka > sˈiŋkə	Unstressed vowels reduce to /ə/
+STAGE 4: WEST FRISIAN
+sˈiŋkə > sˈɪŋkə	Short /i/ laxens to /ɪ/
+sˈɪŋkə		Final form
+
 <Proto-Germanic "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>West Frisian: */sˈɪŋʷə/ - /ɕˈɔŋə/ <sjonge> [-3]
+	>West Frisian: */sˈɪŋə/ - /ɕˈɔŋə/ <sjonge> [-2]
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 sˈiŋɡʷɑn > sˈiŋɡʷɑ	Loss of final /-n/ in verbal infinitives
 sˈiŋɡʷɑ > sˈiŋɡʷa	/ɑ/ > /a/
+sˈiŋɡʷa > sˈiŋɡa	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: LATE OLD FRISIAN
-sˈiŋɡʷa > sˈiŋɡʷə	Unstressed vowels reduce to /ə/
+sˈiŋɡa > sˈiŋɡə	Unstressed vowels reduce to /ə/
 STAGE 4: MODERN FRISIAN
-sˈiŋɡʷə > sˈiŋʷə	/ŋɡ/ simplifies to /ŋ/
+sˈiŋɡə > sˈiŋə	/ŋɡ/ simplifies to /ŋ/
 STAGE 5: WEST FRISIAN
-sˈiŋʷə > sˈɪŋʷə	Short /i/ laxens to /ɪ/
-sˈɪŋʷə		Final form
+sˈiŋə > sˈɪŋə	Short /i/ laxens to /ɪ/
+sˈɪŋə		Final form
 
 <Proto-Germanic "side": /sˈiːðɔ̃ː/ <sīdǭ>
 	>West Frisian: /sˈiːdə/ <side> (6 changes)
@@ -2075,7 +2097,7 @@ sˈiə̯lt > sjˈɪlt	/iə̯/ > /jɪ/ in closed syllables ending in a plosive
 sjˈɪlt		Final form
 
 <Proto-Germanic "sand": /sˈɑmdɑz/ <samdaz>
-	>West Frisian: /sˈɔ̃ːn/ <sân> (6 changes)
+	>West Frisian: /sˈɔ̃ːn/ <sân> (5 changes)
 sˈɑmdɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑmdɑz > sˈɑmdɑ	Loss of /-z/ suffix
@@ -2083,10 +2105,8 @@ sˈɑmdɑ > sˈɑmd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: NORTH SEA GERMANIC
 sˈɑmd > sˈɑnd	/md/ > /nd/
 STAGE 3: PROTO FRISIAN
-sˈɑnd > sˈɔ̃nd	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 4: LATE OLD FRISIAN
-sˈɔ̃nd > sˈɔ̃ːnd	Mid vowels lengthen before /r, l, n/ plus dental consonant
-STAGE 5: WEST FRISIAN
+sˈɑnd > sˈɔ̃ːnd	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+STAGE 4: WEST FRISIAN
 sˈɔ̃ːnd > sˈɔ̃ːn	/nd/ simplifies to /n/ within a syllable
 sˈɔ̃ːn		Final form
 
@@ -2598,7 +2618,7 @@ wˈoə̯d > ʋˈoə̯d	/w/ > /ʋ~v/
 ʋˈoə̯d̥		Final form
 
 <Proto-Germanic "weak": /wˈɑi̯kʷɑz/ <waikwaz>
-	>West Frisian: */ʋˈiːkʷ/ - /ʋˈɪə̯k/ <weak> [-4]
+	>West Frisian: */ʋˈiːk/ - /ʋˈɪə̯k/ <weak> [-3]
 wˈɑi̯kʷɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
@@ -2606,13 +2626,14 @@ wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 wˈɑi̯kʷ > wˈai̯kʷ	/ɑ/ > /a/
 wˈai̯kʷ > wˈæːkʷ	/ɑi̯, æi̯/ monophthongize to /æː, ɛː/ in velar contexts
+wˈæːkʷ > wˈæːk	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: OLD FRISIAN
-wˈæːkʷ > wˈɛːkʷ	/æː/ (from Proto-Germanic *ai in velar contexts) > /aː/
+wˈæːk > wˈɛːk	/æː/ (from Proto-Germanic *ai in velar contexts) > /aː/
 STAGE 4: WEST FRISIAN
-wˈɛːkʷ > wˈiə̯kʷ	Long vowels break into diphthongs
-wˈiə̯kʷ > wˈiːkʷ	/iə̯/ > /iː/ before velars
-wˈiːkʷ > ʋˈiːkʷ	/w/ > /ʋ~v/
-ʋˈiːkʷ		Final form
+wˈɛːk > wˈiə̯k	Long vowels break into diphthongs
+wˈiə̯k > wˈiːk	/iə̯/ > /iː/ before velars
+wˈiːk > ʋˈiːk	/w/ > /ʋ~v/
+ʋˈiːk		Final form
 
 <Proto-Germanic "warm": /wˈɑrmɑz/ <warmaz>
 	>West Frisian: */ʋˈɛrm/ - /ʋˈaːrm/ <waarm> [-2]
@@ -3103,11 +3124,10 @@ xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: LATE WEST GERMANIC
 hˈɑndu > hˈɑndɑ	Feminine nouns: /-u(ː)/ suffix > /-ɑ/
 STAGE 3: PROTO FRISIAN
-hˈɑndɑ > hˈɔ̃ndɑ	/ɑ/ > /ɔ̃/ before /n/ in coda
-hˈɔ̃ndɑ > hˈɔ̃nda	/ɑ/ > /a/
+hˈɑndɑ > hˈɔ̃ːndɑ	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+hˈɔ̃ːndɑ > hˈɔ̃ːnda	/ɑ/ > /a/
 STAGE 4: LATE OLD FRISIAN
-hˈɔ̃nda > hˈɔ̃ndə	Unstressed vowels reduce to /ə/
-hˈɔ̃ndə > hˈɔ̃ːndə	Mid vowels lengthen before /r, l, n/ plus dental consonant
+hˈɔ̃ːnda > hˈɔ̃ːndə	Unstressed vowels reduce to /ə/
 hˈɔ̃ːndə		Final form
 
 <Proto-Germanic "hen": /xˈɑnjɔː/ <hanjō>
@@ -4389,7 +4409,7 @@ trˈekə > trˈɛkə	Short mid vowels laxen
 trˈɛkə		Final form
 
 <Proto-Germanic "thick": /θˈekuz/ <þekuz>
-	>West Frisian: */tˈɪkʷ/ - /ʦjˈɔk/ <tsjok> [-4]
+	>West Frisian: */tˈɪk/ - /ʦjˈɔk/ <tsjok> [-3]
 θˈekuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
@@ -4397,14 +4417,18 @@ STAGE 1: WEST GERMANIC
 θˈekʷiː > θˈikʷiː	/e/ raises to /i/ before /k/ [UNCERTAIN]
 STAGE 2: ANGLO-FRISIAN
 θˈikʷiː > θˈikʷi	Long vowels are shortened in unstressed syllables
-STAGE 3: LATE OLD FRISIAN
-θˈikʷi > θˈikʷə	Unstressed vowels reduce to /ə/
-STAGE 4: MODERN FRISIAN
-θˈikʷə > tˈikʷə	/θ/ > /t/ initially
-STAGE 5: WEST FRISIAN
-tˈikʷə > tˈikʷ	Adjectives lose /-ə/ suffix
-tˈikʷ > tˈɪkʷ	Short /i/ laxens to /ɪ/
-tˈɪkʷ		Final form
+STAGE 3: PROTO FRISIAN
+θˈikʷi > θˈikki	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
+STAGE 4: LATE OLD FRISIAN
+θˈikki > θˈikkə	Unstressed vowels reduce to /ə/
+STAGE 5: MIDDLE FRISIAN
+θˈikkə > θˈikə	Loss of gemination
+STAGE 6: MODERN FRISIAN
+θˈikə > tˈikə	/θ/ > /t/ initially
+STAGE 7: WEST FRISIAN
+tˈikə > tˈik	Adjectives lose /-ə/ suffix
+tˈik > tˈɪk	Short /i/ laxens to /ɪ/
+tˈɪk		Final form
 
 <Proto-Germanic "thief": /θˈeu̯βɑz/ <þeubaz>
 	>West Frisian: */ʦˈiə̯f/ - /ʦjˈɪə̯f/ <tsjeaf> [-2]

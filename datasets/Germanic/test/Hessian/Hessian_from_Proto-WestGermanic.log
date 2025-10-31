@@ -1,4 +1,4 @@
-Proto-West Germanic > Hessian: 56.2% [144/256]
+Proto-West Germanic > Hessian: 56.0% [144/257]
 Average 6.6 innovations
 
 Hessian phones: 28 consonants, 32 vowels
@@ -1537,11 +1537,15 @@ mˈai̯z̥ > mˈai̯s	/z/ > /s/
 mˈai̯s		Final form
 
 <Proto-West Germanic "man": /mˈɑnn/ <mann>
-	>Hessian: /mˈɑn/ <Månn> (1 changes)
+	>Hessian: */mˈã/ - /mˈɑn/ <Månn> [-2]
 mˈɑnn		Etymon
-STAGE 1: HESSIAN
-mˈɑnn > mˈɑn	Loss of gemination
-mˈɑn		Final form
+STAGE 1: LATE WEST GERMANIC
+mˈɑnn > mˈɑn	Loss of final geminated sonorants
+STAGE 2: RHINE FRANCONIAN
+mˈɑn > mˈɑ̃	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+mˈɑ̃ > mˈã	Short /ɑ/ > /a/ except before nasals
+mˈã		Final form
 
 <Proto-West Germanic "human": /mˈɑnnisk/ <mannisk>
 	>Hessian: */mˈenʃ/ - /mˈenʤ̥/ <Mẹnndsch> [-2]
@@ -2255,6 +2259,22 @@ zˈiʦən > zˈiʦə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 5: HESSIAN
 zˈiʦə > sˈiʦə	/z/ > /s/
 sˈiʦə		Final form
+
+<Proto-West Germanic "sink": /sˈiŋkʷɑn/ <sinkwan>
+	>Hessian: /sˈiŋɡ̊ə/ <singgě> (6 changes)
+sˈiŋkʷɑn		Etymon
+STAGE 1: OLD HIGH GERMAN
+sˈiŋkʷɑn > sˈiŋkɑn	/kʷ, ɡʷ/ merged with /k, ɡ/
+STAGE 2: MIDDLE HIGH GERMAN
+sˈiŋkɑn > sˈiŋkən	Unstressed vowels reduce to schwa
+STAGE 3: EARLY NEW HIGH GERMAN
+sˈiŋkən > zˈiŋkən	Initial and intervocalic /s/ > /z/
+STAGE 4: RHINE FRANCONIAN
+zˈiŋkən > zˈiŋkə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 5: HESSIAN
+zˈiŋkə > sˈiŋkə	/z/ > /s/
+sˈiŋkə > sˈiŋɡ̊ə	Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes between sonorants
+sˈiŋɡ̊ə		Final form
 
 <Proto-West Germanic "sing": /sˈiŋɡʷɑn/ <singwan>
 	>Hessian: /sˈiŋə/ <singě> (6 changes)

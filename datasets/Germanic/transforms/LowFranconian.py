@@ -77,9 +77,9 @@ def toOldFrankish(word, **kwargs):
     word.sub(r'h([wr])', r'\1', description='/hw, hr/ > /w, r/')
     # /kʷ/ > /kw/ initially, > /k/ elsewhere
     word.multisub(
-        patterns=['^kʷ', 'kʷ'],
-        repls=['kw', 'kk'],
-        description='/kʷ/ > /kw/ initially, > /kk/ elsewhere'
+        patterns=['^kʷ', '(?<!ŋ)kʷ', 'kʷ'],
+        repls=['kw', 'kk', 'k'],
+        description='/kʷ/ > /kw~kk~k/'
     )
     # /ɡʷ/ > /ɡ/
     word.sub('ɡʷ', 'ɡ')

@@ -1,5 +1,5 @@
-Proto-Germanic > Saterland Frisian: 37.9% [110/290]
-Average 7.0 innovations
+Proto-Germanic > Saterland Frisian: 38.1% [111/291]
+Average 6.9 innovations
 
 Saterland Frisian phones: 20 consonants, 27 vowels
 Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, x, z, ŋ, ɣ, ɣ̥
@@ -712,20 +712,22 @@ knˈotə > knˈɔtə	Short vowels laxen
 knˈɔtə		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Saterland Frisian: */kʷˈɛɪ̯mə/ - /kˈuːmə/ <kume> [-4]
+	>Saterland Frisian: */kˈoːu̯mə/ - /kˈuːmə/ <kume> [-3]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 kʷˈemɑn > kʷˈemɑ	Loss of final /-n/ in verbal infinitives
 kʷˈemɑ > kʷˈema	/ɑ/ > /a/
+kʷˈema > kʷˈoma	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+kʷˈoma > kˈoma	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: LATE OLD FRISIAN
-kʷˈema > kʷˈemə	Unstressed vowels reduce to /ə/
+kˈoma > kˈomə	Unstressed vowels reduce to /ə/
 STAGE 4: MIDDLE FRISIAN
-kʷˈemə > kʷˈeːmə	Stressed vowels lengthen in open syllables
+kˈomə > kˈoːmə	Stressed vowels lengthen in open syllables
 STAGE 5: SATERLAND FRISIAN
-kʷˈeːmə > kʷˈɛɪ̯mə	/eː/ > /ɛɪ̯/
-kʷˈɛɪ̯mə		Final form
+kˈoːmə > kˈoːu̯mə	/ɔː, oː/ > /oːu̯/
+kˈoːu̯mə		Final form
 
 <Proto-Germanic "chicken": /kˈiu̯kiːnɑ̃/ <kiukīną>
 	>Saterland Frisian: /sjˈuːkən/ <Sjuuken> (7 changes)
@@ -976,15 +978,13 @@ lˈɑmb > lˈamb	/ɑ/ > /a/
 lˈamb		Final form
 
 <Proto-Germanic "land": /lˈɑndɑ̃/ <landą>
-	>Saterland Frisian: /lˈoːu̯nd/ <Lound> (5 changes)
+	>Saterland Frisian: /lˈoːu̯nd/ <Lound> (4 changes)
 lˈɑndɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑndɑ̃ > lˈɑnd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
-lˈɑnd > lˈɔ̃nd	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 3: LATE OLD FRISIAN
-lˈɔ̃nd > lˈɔ̃ːnd	Mid vowels lengthen before /r, l, n/ plus dental consonant
-STAGE 4: SATERLAND FRISIAN
+lˈɑnd > lˈɔ̃ːnd	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+STAGE 3: SATERLAND FRISIAN
 lˈɔ̃ːnd > lˈɔːnd	Loss of nasal vowels
 lˈɔːnd > lˈoːu̯nd	/ɔː, oː/ > /oːu̯/
 lˈoːu̯nd		Final form
@@ -1105,18 +1105,6 @@ STAGE 4: SATERLAND FRISIAN
 mˈeːs > mˈɛɪ̯s	/eː/ > /ɛɪ̯/
 mˈɛɪ̯s		Final form
 
-<Proto-Germanic "man": /mˈɑnn/ <mann->
-	>Saterland Frisian: */mˈɔːn/ - /mˈɔn/ <Mon> [-1]
-mˈɑnn		Etymon
-STAGE 1: PROTO FRISIAN
-mˈɑnn > mˈɔ̃nn	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 2: MIDDLE FRISIAN
-mˈɔ̃nn > mˈɔ̃n	Loss of gemination
-STAGE 3: SATERLAND FRISIAN
-mˈɔ̃n > mˈɔn	Loss of nasal vowels
-mˈɔn > mˈɔːn	Vowels lengthened in monosyllabic words ending in a lenis consonant
-mˈɔːn		Final form
-
 <Proto-Germanic "human": /mˈɑnniskɑz/ <manniskaz>
 	>Saterland Frisian: */mˈɛnəsk/ - /mˈɔːnskə/ <Moanske> [-4]
 mˈɑnniskɑz		Etymon
@@ -1133,6 +1121,19 @@ mˈennəsk > mˈenəsk	Loss of gemination
 STAGE 5: SATERLAND FRISIAN
 mˈenəsk > mˈɛnəsk	Short vowels laxen
 mˈɛnəsk		Final form
+
+<Proto-Germanic "man": /mˈɑnnz/ <mannz>
+	>Saterland Frisian: */mˈɔːn/ - /mˈɔn/ <Mon> [-1]
+mˈɑnnz		Etymon
+STAGE 1: WEST GERMANIC
+mˈɑnnz > mˈɑnn	Loss of /-z/ suffix
+STAGE 2: LATE WEST GERMANIC
+mˈɑnn > mˈɑn	Loss of final geminated sonorants
+STAGE 3: PROTO FRISIAN
+mˈɑn > mˈɔ̃ːn	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+STAGE 4: SATERLAND FRISIAN
+mˈɔ̃ːn > mˈɔːn	Loss of nasal vowels
+mˈɔːn		Final form
 
 <Proto-Germanic "might": /mˈɑxtiz/ <mahtiz>
 	>Saterland Frisian: */mjˈuxt/ - /mˈaxt/ <Macht> [-2]
@@ -1246,7 +1247,7 @@ nˈɔːrðər > nˈɔːrr	/ðər/ reduces to /r/
 nˈɔːrr		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Saterland Frisian: */nˈɛɪ̯kʷəd/ - /nˈɔːkənd/ <noakend> [-5]
+	>Saterland Frisian: */nˈɛkəd/ - /nˈɔːkənd/ <noakend> [-3]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1256,13 +1257,15 @@ STAGE 2: ANGLO-FRISIAN
 nˈɑkʷɑd > nˈækʷæd	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: PROTO FRISIAN
 nˈækʷæd > nˈekʷed	Short /æ/ > /e/
+nˈekʷed > nˈekʷod	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+nˈekʷod > nˈekkod	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 4: LATE OLD FRISIAN
-nˈekʷed > nˈekʷəd	Unstressed vowels reduce to /ə/
+nˈekkod > nˈekkəd	Unstressed vowels reduce to /ə/
 STAGE 5: MIDDLE FRISIAN
-nˈekʷəd > nˈeːkʷəd	Stressed vowels lengthen in open syllables
+nˈekkəd > nˈekəd	Loss of gemination
 STAGE 6: SATERLAND FRISIAN
-nˈeːkʷəd > nˈɛɪ̯kʷəd	/eː/ > /ɛɪ̯/
-nˈɛɪ̯kʷəd		Final form
+nˈekəd > nˈɛkəd	Short vowels laxen
+nˈɛkəd		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
 	>Saterland Frisian: /nˈoːmə/ <Nome> (6 changes)
@@ -1930,21 +1933,37 @@ STAGE 6: SATERLAND FRISIAN
 sˈitə > sˈɪtə	Short vowels laxen
 sˈɪtə		Final form
 
+<Proto-Germanic "sink": /sˈiŋkʷɑnɑ̃/ <sinkwaną>
+	>Saterland Frisian: /sˈɪŋkə/ <sinke> (6 changes)
+sˈiŋkʷɑnɑ̃		Etymon
+STAGE 1: WEST GERMANIC
+sˈiŋkʷɑnɑ̃ > sˈiŋkʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: PROTO FRISIAN
+sˈiŋkʷɑn > sˈiŋkʷɑ	Loss of final /-n/ in verbal infinitives
+sˈiŋkʷɑ > sˈiŋkʷa	/ɑ/ > /a/
+sˈiŋkʷa > sˈiŋka	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
+STAGE 3: LATE OLD FRISIAN
+sˈiŋka > sˈiŋkə	Unstressed vowels reduce to /ə/
+STAGE 4: SATERLAND FRISIAN
+sˈiŋkə > sˈɪŋkə	Short vowels laxen
+sˈɪŋkə		Final form
+
 <Proto-Germanic "sing": /sˈiŋɡʷɑnɑ̃/ <singwaną>
-	>Saterland Frisian: */sˈɪŋʷə/ - /sjˈʊŋə/ <sjunge> [-3]
+	>Saterland Frisian: */sˈɪŋə/ - /sjˈʊŋə/ <sjunge> [-2]
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 sˈiŋɡʷɑn > sˈiŋɡʷɑ	Loss of final /-n/ in verbal infinitives
 sˈiŋɡʷɑ > sˈiŋɡʷa	/ɑ/ > /a/
+sˈiŋɡʷa > sˈiŋɡa	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: LATE OLD FRISIAN
-sˈiŋɡʷa > sˈiŋɡʷə	Unstressed vowels reduce to /ə/
+sˈiŋɡa > sˈiŋɡə	Unstressed vowels reduce to /ə/
 STAGE 4: MODERN FRISIAN
-sˈiŋɡʷə > sˈiŋʷə	/ŋɡ/ simplifies to /ŋ/
+sˈiŋɡə > sˈiŋə	/ŋɡ/ simplifies to /ŋ/
 STAGE 5: SATERLAND FRISIAN
-sˈiŋʷə > sˈɪŋʷə	Short vowels laxen
-sˈɪŋʷə		Final form
+sˈiŋə > sˈɪŋə	Short vowels laxen
+sˈɪŋə		Final form
 
 <Proto-Germanic "side": /sˈiːðɔ̃ː/ <sīdǭ>
 	>Saterland Frisian: /sˈiːdə/ <Siede> (6 changes)
@@ -2100,7 +2119,7 @@ sˈeːlt > sˈɛɪ̯lt	/eː/ > /ɛɪ̯/
 sˈɛɪ̯lt		Final form
 
 <Proto-Germanic "sand": /sˈɑmdɑz/ <samdaz>
-	>Saterland Frisian: /sˈoːu̯nd/ <Sound> (7 changes)
+	>Saterland Frisian: /sˈoːu̯nd/ <Sound> (6 changes)
 sˈɑmdɑz		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑmdɑz > sˈɑmdɑ	Loss of /-z/ suffix
@@ -2108,10 +2127,8 @@ sˈɑmdɑ > sˈɑmd	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: NORTH SEA GERMANIC
 sˈɑmd > sˈɑnd	/md/ > /nd/
 STAGE 3: PROTO FRISIAN
-sˈɑnd > sˈɔ̃nd	/ɑ/ > /ɔ̃/ before /n/ in coda
-STAGE 4: LATE OLD FRISIAN
-sˈɔ̃nd > sˈɔ̃ːnd	Mid vowels lengthen before /r, l, n/ plus dental consonant
-STAGE 5: SATERLAND FRISIAN
+sˈɑnd > sˈɔ̃ːnd	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+STAGE 4: SATERLAND FRISIAN
 sˈɔ̃ːnd > sˈɔːnd	Loss of nasal vowels
 sˈɔːnd > sˈoːu̯nd	/ɔː, oː/ > /oːu̯/
 sˈoːu̯nd		Final form
@@ -2588,7 +2605,7 @@ wˈoːu̯d > vˈoːu̯d	/w/ > /v/
 vˈoːu̯d		Final form
 
 <Proto-Germanic "weak": /wˈɑi̯kʷɑz/ <waikwaz>
-	>Saterland Frisian: */vˈeːkʷ/ - /vˈoːk/ <wook> [-2]
+	>Saterland Frisian: */vˈeːk/ - /vˈoːk/ <wook> [-1]
 wˈɑi̯kʷɑz		Etymon
 STAGE 1: WEST GERMANIC
 wˈɑi̯kʷɑz > wˈɑi̯kʷɑ	Loss of word final /-z/ suffix
@@ -2596,12 +2613,13 @@ wˈɑi̯kʷɑ > wˈɑi̯kʷ	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: PROTO FRISIAN
 wˈɑi̯kʷ > wˈai̯kʷ	/ɑ/ > /a/
 wˈai̯kʷ > wˈæːkʷ	/ɑi̯, æi̯/ monophthongize to /æː, ɛː/ in velar contexts
+wˈæːkʷ > wˈæːk	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
 STAGE 3: OLD FRISIAN
-wˈæːkʷ > wˈɛːkʷ	/æː/ (from Proto-Germanic *ai in velar contexts) > /aː/
+wˈæːk > wˈɛːk	/æː/ (from Proto-Germanic *ai in velar contexts) > /aː/
 STAGE 4: SATERLAND FRISIAN
-wˈɛːkʷ > wˈeːkʷ	/ɛː/ > /eː/
-wˈeːkʷ > vˈeːkʷ	/w/ > /v/
-vˈeːkʷ		Final form
+wˈɛːk > wˈeːk	/ɛː/ > /eː/
+wˈeːk > vˈeːk	/w/ > /v/
+vˈeːk		Final form
 
 <Proto-Germanic "warm": /wˈɑrmɑz/ <warmaz>
 	>Saterland Frisian: */vˈɛrm/ - /vˈoːrm/ <woorm> [-2]
@@ -3026,7 +3044,7 @@ hˈelf > hˈɛlf	Short vowels laxen
 hˈɛlf		Final form
 
 <Proto-Germanic "hand": /xˈɑnduz/ <handuz>
-	>Saterland Frisian: /hˈoːu̯ndə/ <Hounde> (9 changes)
+	>Saterland Frisian: /hˈoːu̯ndə/ <Hounde> (8 changes)
 xˈɑnduz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑnduz > xˈɑndu	Loss of /-z/ suffix
@@ -3034,11 +3052,10 @@ xˈɑndu > hˈɑndu	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: LATE WEST GERMANIC
 hˈɑndu > hˈɑndɑ	Feminine nouns: /-u(ː)/ suffix > /-ɑ/
 STAGE 3: PROTO FRISIAN
-hˈɑndɑ > hˈɔ̃ndɑ	/ɑ/ > /ɔ̃/ before /n/ in coda
-hˈɔ̃ndɑ > hˈɔ̃nda	/ɑ/ > /a/
+hˈɑndɑ > hˈɔ̃ːndɑ	/ɑ/ > /ɔ̃ː/ before /n/ in coda
+hˈɔ̃ːndɑ > hˈɔ̃ːnda	/ɑ/ > /a/
 STAGE 4: LATE OLD FRISIAN
-hˈɔ̃nda > hˈɔ̃ndə	Unstressed vowels reduce to /ə/
-hˈɔ̃ndə > hˈɔ̃ːndə	Mid vowels lengthen before /r, l, n/ plus dental consonant
+hˈɔ̃ːnda > hˈɔ̃ːndə	Unstressed vowels reduce to /ə/
 STAGE 5: SATERLAND FRISIAN
 hˈɔ̃ːndə > hˈɔːndə	Loss of nasal vowels
 hˈɔːndə > hˈoːu̯ndə	/ɔː, oː/ > /oːu̯/
@@ -4264,7 +4281,7 @@ STAGE 3: MODERN FRISIAN
 trˈiː		Final form
 
 <Proto-Germanic "thick": /θˈekuz/ <þekuz>
-	>Saterland Frisian: */tˈiːkʷə/ - /tjˈʊk/ <tjuk> [-5]
+	>Saterland Frisian: */tˈɪkə/ - /tjˈʊk/ <tjuk> [-3]
 θˈekuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
@@ -4272,13 +4289,17 @@ STAGE 1: WEST GERMANIC
 θˈekʷiː > θˈikʷiː	/e/ raises to /i/ before /k/ [UNCERTAIN]
 STAGE 2: ANGLO-FRISIAN
 θˈikʷiː > θˈikʷi	Long vowels are shortened in unstressed syllables
-STAGE 3: LATE OLD FRISIAN
-θˈikʷi > θˈikʷə	Unstressed vowels reduce to /ə/
-STAGE 4: MIDDLE FRISIAN
-θˈikʷə > θˈiːkʷə	Stressed vowels lengthen in open syllables
-STAGE 5: MODERN FRISIAN
-θˈiːkʷə > tˈiːkʷə	/θ/ > /t/ initially
-tˈiːkʷə		Final form
+STAGE 3: PROTO FRISIAN
+θˈikʷi > θˈikki	Labialized velars merge with plain velars: /Cʷ/ > /C, CC/
+STAGE 4: LATE OLD FRISIAN
+θˈikki > θˈikkə	Unstressed vowels reduce to /ə/
+STAGE 5: MIDDLE FRISIAN
+θˈikkə > θˈikə	Loss of gemination
+STAGE 6: MODERN FRISIAN
+θˈikə > tˈikə	/θ/ > /t/ initially
+STAGE 7: SATERLAND FRISIAN
+tˈikə > tˈɪkə	Short vowels laxen
+tˈɪkə		Final form
 
 <Proto-Germanic "thief": /θˈeu̯βɑz/ <þeubaz>
 	>Saterland Frisian: /tjˈoːf/ <Tjoof> (7 changes)

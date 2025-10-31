@@ -5,7 +5,7 @@ from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
 from typing import Iterable
 
-from histphon.constants import TAG_SEP_CH
+from histphon.constants import GENDER_TAGS, TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
 from phonUtils.phonUtils.syllables import syllabify
 
@@ -92,31 +92,50 @@ class Lect:
 
         # Chain component functions into a single "recipe" of sound changes for the lect
         def recipe(form, components, start_from=None, **kwargs):
-            r = form
             starting_point_found = False
             all_stages = [stage for stage, _, _ in components]
             if start_from is not None and start_from not in all_stages:
                 # If starting point lect is not listed as one of the stages
                 # assume all stages are to be used and default to no explicit starting point
                 start_from = None
-            def inherit_phonological_properties(stage_transform):
-                # Inherit properties such as phonological rules or constraints
-                # from earlier stages, insofar as they have not been ended,
-                # without applying sound changes from those stages
-                x = copy.deepcopy(r)
-                x = stage_transform(x, **args, **kwargs)
-                r.illegal_sequences = x.illegal_sequences
-                r.rules = x.rules
-                r.rule_counter = x.rule_counter
+            
+            # Initialize simulated form to undergo omitted earlier stages
+            simulated_etymon = form.etymon
+            simulated_form = copy.deepcopy(form)
+            simulated_form.form = simulated_etymon
+            simulated_form.starting_form = simulated_etymon
+            simulated_form.forms = [simulated_etymon]
+
+            def inherit_ancestor_properties(form, simulated_form, stage_transform):
+                """Inherit properties from earlier stages such as morphological changes or active phonological rules or constraints, without applying sound changes from those stages."""
+                simulated_form = stage_transform(simulated_form, **args, **kwargs)
+                form.illegal_sequences = simulated_form.illegal_sequences
+                form.rules = simulated_form.rules
+                form.rule_counter = simulated_form.rule_counter
+                # Inherit any custom properties of the reflex
+                # Also inherit any intermittent changes to morphological properties or part of speech
+                inheritable_properties: set = simulated_form.inheritable_properties
+                inheritable_properties.add("pos")
+                inheritable_properties.add("morph")
+                for property in inheritable_properties:
+                    value = getattr(simulated_form, property)
+                    form.set_property(property, value)
+                form.inheritable_properties = simulated_form.inheritable_properties
+                return form, simulated_form
+
+            stage_transforms_inherited = set()
             for stage, transform, args in components:
                 if start_from is not None and not starting_point_found:
-                    inherit_phonological_properties(transform)
+                    form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
+                    stage_transforms_inherited.add((stage, transform))
                 elif start_from is None or (starting_point_found and stage != start_from):
-                    r = transform(r, **args, **kwargs)
+                    form = transform(form, **args, **kwargs)
                 if start_from is not None and stage == start_from:
                     starting_point_found = True
-                    inherit_phonological_properties(transform)
-            return r
+                    if (stage, transform) not in stage_transforms_inherited:
+                        form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
+                        stage_transforms_inherited.add((stage, transform))
+            return form
 
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
         return func
@@ -182,6 +201,7 @@ class Reflex:
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         self.regions = set(regions) if regions else set()
+        self.inheritable_properties = {"pos", "morph"}
         self.kwargs = kwargs
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
@@ -611,6 +631,54 @@ class Reflex:
     def in_region(self, *regions):
         regions_check = set(region.name if isinstance(region, Region) else region for region in regions)
         return any(region in self.regions for region in regions_check)
+
+    def is_pos(self, *tags):
+        """Checks if a reflex has any of a set of part of speech tags."""
+        return any(tag in self.pos for tag in tags)
+    
+    def is_morph(self, *tags, all=False):
+        """Checks if a reflex has any or all of a set of morphological tags."""
+        if all:
+            return all(tag in self.morph for tag in tags)
+        return any(tag in self.morph for tag in tags)
+
+    def change_morph(self,
+                     etyma: list = None,
+                     remove_tags: list = None,
+                     add_tags: list = None,
+                     patterns: list = None,
+                     repls: list = None,
+                     **kwargs
+                     ):
+        """Modify the morphological tags associated with a reflex."""
+        if etyma and self.etymon not in etyma:
+            return
+        if remove_tags is not None:
+            for tag in remove_tags:
+                self.morph.remove(tag)
+        if add_tags is not None:
+            for tag in add_tags:
+                self.morph.append(tag)
+        if patterns is not None:
+            self.multisub(patterns=patterns, repls=repls, **kwargs)
+    
+    def change_gender(self, old_gender: str, new_gender: str, **kwargs):
+        """Change the gender tag of a reflex."""
+        if old_gender not in GENDER_TAGS:
+            raise ValueError(f"Tag <{old_gender}> is not a gender tag!")
+        if new_gender not in GENDER_TAGS:
+            raise ValueError(f"Tag <{new_gender}> is not a gender tag!")
+        self.change_morph(
+            remove_tags=[old_gender],
+            add_tags=[new_gender],
+            **kwargs
+        )
+
+    def set_property(self, property: str, value, inheritable: bool = True):
+        """Add a custom property of a reflex and optionally mark it as inheritable."""
+        setattr(self, property, value)
+        if inheritable:
+            self.inheritable_properties.add(property)
 
     def loan_into(self, etyma: list, target_lects: list):
         """Raises an BorrowingEvent exception which will abort further changes within the source language.

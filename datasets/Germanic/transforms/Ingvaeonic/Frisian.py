@@ -6,6 +6,8 @@ from datasets.Germanic.transforms.Ingvaeonic.LowGerman import (
     MiddleLowGerman, NorthernLowSaxon)
 from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
+from datasets.Germanic.transforms.LowFranconian import MiddleDutch
+from datasets.Germanic.transforms.NorthGermanic.EastScandinavian import SouthJutlandic
 from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
                                                   NorthFrisianIslands,
                                                   NorthSea, WestFrisia)
@@ -32,8 +34,8 @@ def toProtoFrisian(word, **kwargs):
     # Loss of voiceless sonorants
     word.sub('(?<=[lrn])̥', '', description='Loss of voiceless sonorants')
 
-    # /ɑ/ > /ɔ̃/ before /n/ in coda
-    word.sub_syl('ɑ(?=n)', 'ɔ̃', description='/ɑ/ > /ɔ̃/ before /n/ in coda')
+    # /ɑ/ > /ɔ̃ː/ before /n/ in coda
+    word.sub_syl('ɑ(?=n)', 'ɔ̃ː', description='/ɑ/ > /ɔ̃ː/ before /n/ in coda')
 
     # /ɑ/ > /a/
     word.sub('ɑ', 'a')
@@ -83,6 +85,19 @@ def toProtoFrisian(word, **kwargs):
                   ],
         repls=['j', 'ʦ', r'\1j', r'\1j'],
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
+    )
+
+    # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+    word.multisub(
+        patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
+        repls=[r'ʷ\1o', r'ʷ\1ɔ'],
+        description='/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/'
+    )
+    # Labialized velars merge with plain velars
+    word.multisub(
+        patterns=['ʷ(?=ˈ)', r'((?<!ŋ)[^ŋ])ʷ(?!$)', 'ʷ'],
+        repls=['', r'\1\1', ''],
+        description='Labialized velars merge with plain velars: /Cʷ/ > /C, CC/'
     )
 
     # Final /ɣ/ > [ɣ̥]
@@ -270,6 +285,19 @@ def toMiddleFrisian(word, **kwargs):
         if word.in_region(NorthFrisianIslands):
             # Loss of final schwa
             word.sub('(?<!̯)ə$', '', description='Loss of final schwa')
+    
+    # Borrowings from Dutch / Low Franconian
+    if word.in_region(WestFrisia):
+        word = word.loan_from(
+            etyma=[
+                "mˈɑnnz", # MAN
+                "plˈɑntu", # PLANT
+            ],
+            patterns=['ɑ(?!ː)', 'ə$', 'ɫ'],
+            repls=['a', '', 'l'],
+            source=MiddleDutch,
+            description="Borrowed from Middle Dutch"
+        )
 
     return word
 
@@ -446,7 +474,11 @@ def toSaterlandFrisian(word, **kwargs):
     word.sub('dn', 'dən', description='Schwa epenthesis between /d/ and /n/')
 
     # /ɔː~oː, eː/ diphthongize to /oːu̯, ɛɪ̯/
-    word.sub('[oɔ]ː(?![ŋr])', 'oːu̯', description='/ɔː, oː/ > /oːu̯/')
+    word.multisub(
+        patterns=['[oɔ]ː(?![nŋr])', fr'[oɔ]ː(?!n$|[ŋr]|u̯)'],
+        repls=['oːu̯', 'oːu̯'],
+        description='/ɔː, oː/ > /oːu̯/'
+    )
     word.sub('eː', 'ɛɪ̯')
     # /ɑː/ > /ɔː/
     word.sub('ɑː', 'ɔː')
@@ -578,6 +610,7 @@ def toModernNorthFrisian(word, **kwargs):
     if word.in_region(NorthFrisianIslands):
         borrowingEtyma.extend([
             "jˈɛːrɑ̃", # YEAR
+            "mˈɑnnz", # MAN
         ])
     else:
         borrowingEtyma.extend([
@@ -596,6 +629,18 @@ def toModernNorthFrisian(word, **kwargs):
     if not word.in_region(NorthFrisianIslands):
         word.sub('ˈɪ', 'ˈə', description='/ɪ/ lowers to /ə/')
         word.sub('ˈə', 'ˈa', description='/ə/ further lowers to /a/')
+        word.sub('ˈa(?=ŋ)', 'ˈai̯', description='/a/ > /ai̯/ before /ŋ/')
+
+        # Loanwords from Danish/Jutlandic
+        word = word.loan_from(
+            etyma=[
+                "xrˈiŋɡɑz", # RING
+            ],
+            patterns=['ʁ', 'ˀ'],
+            repls=['ʀ', ''],
+            source=SouthJutlandic,
+            description="Borrowed from Danish/Jutlandic"
+        ) 
 
     # /ɣ̥/ merged with /x/
     word.sub('ɣ̥', 'x', description='/ɣ̥/ merged with /x/')

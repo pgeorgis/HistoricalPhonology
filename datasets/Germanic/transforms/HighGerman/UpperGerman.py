@@ -131,7 +131,7 @@ def toAlemannic(word, pos='', **kwargs):
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word = MonosyllabicLengtheningBeforeLenisConsonant(
-        word, lenis='bdɡvzmnl'
+        word, lenis='bdɡvzl'
     )
 
     # /z/ merged with /s/

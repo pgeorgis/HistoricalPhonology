@@ -2,7 +2,7 @@ import logging
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
-from phonUtils.phonUtils.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS,
+from phonUtils.phonUtils.constants import (CONSONANTS, FRICATIVES, GLIDES, LIQUIDS, NASALS,
                                      OBSTRUENTS, PLOSIVES, SONORANTS, TONEMES,
                                      VOWELS)
 from phonUtils.phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
@@ -10,6 +10,7 @@ from phonUtils.phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONS
 # Designate some sound class strings for reference in regexes
 CONSONANTS = ''.join(CONSONANTS)
 VOWELS = ''.join(VOWELS)
+GLIDES = ''.join(GLIDES)
 SONORANTS = ''.join(SONORANTS)
 OBSTRUENTS = ''.join(OBSTRUENTS)
 PLOSIVES = ''.join(PLOSIVES)
@@ -38,6 +39,7 @@ PLURAL_TAG = "PL"
 FEMININE_TAG = "FEM"
 MASCULINE_TAG = "MASC"
 NEUTER_TAG = "NEU"
+GENDER_TAGS = {FEMININE_TAG, MASCULINE_TAG, NEUTER_TAG}
 ACCUSATIVE_TAG = "ACC"
 DATIVE_TAG = "DAT"
 

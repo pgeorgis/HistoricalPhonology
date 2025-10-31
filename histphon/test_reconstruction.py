@@ -146,6 +146,7 @@ def test_forms(lect_name,
                ancestors,
                log_outdir,
                trace_correct_from_oldest_only=False,
+               trace_only_simplest_alternative=False,
                warn_unused=False,
                list_incorrect=True,
                dist_func=levenshtein_distance
@@ -162,6 +163,7 @@ def test_forms(lect_name,
     incorrect_list = []
     for ancestor in ancestors:
         correct = []
+        correct_from_ancestor = defaultdict(lambda: defaultdict(lambda: []))
         incorrect = []
         changes = []
         sims = []
@@ -174,7 +176,7 @@ def test_forms(lect_name,
         }
         for key, data in ancestor_data.items():
             concept, _, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag = key
-            if lect_name in data:                
+            if lect_name in data:
                 reflex = lect.reflex(
                     etymonPhon,
                     etymon=oldestEtymon,
@@ -194,18 +196,20 @@ def test_forms(lect_name,
                         consonants.add(phone)
                 if hyp in phonRefs:
                     orthRef = orthRefs[phonRefs.index(hyp)]
-                    correct.append(
-                        {
-                            "concept": concept,
-                            "ancestor": ancestor,
-                            "etymonOrth": etymonOrth,
-                            "etymonPhon": etymonPhon,
-                            "reflex": reflex,
-                            "refs": refs,
-                            "loanword": orthRef.startswith(LOANWORD_CH),
-                        }
-                    )
-                    changes.append(reflex.getNchanges())
+                    nChanges = reflex.getNchanges()
+                    correct_entry = {
+                        "concept": concept,
+                        "ancestor": ancestor,
+                        "etymonOrth": etymonOrth,
+                        "etymonPhon": etymonPhon,
+                        "reflex": reflex,
+                        "refs": refs,
+                        "nChanges": nChanges,
+                        "loanword": orthRef.startswith(LOANWORD_CH),
+                    }
+                    correct.append(correct_entry)
+                    correct_from_ancestor[ancestor][reflex.form].append((correct_entry, len(correct)-1))
+                    changes.append(nChanges)
                 else:
                     dist = min([dist_func(hyp, ref) for ref in phonRefs])
                     incorrect.append(
@@ -222,6 +226,31 @@ def test_forms(lect_name,
                     )
                     sims.append(1-dist)
                 all_reflexes.append(reflex)
+
+        # Loop back through correct entries and check if the same form 
+        # can be correctly derived from >1 ancestral alternate form (e.g. two alternates from the same ancestor)
+        # Take the alternate etymon which requires fewer changes to derive
+        if trace_only_simplest_alternative:
+            correct_entries_to_prune = []
+            for ancestor in correct_from_ancestor:
+                for reflex_form, correct_entries in correct_from_ancestor[ancestor].items():
+                    if len(correct_entries) < 2:
+                        continue
+                    entries_per_concept = defaultdict(lambda: [])
+                    for entry, idx in correct_entries:
+                        entries_per_concept[entry["concept"]].append((entry, idx))
+                    n_concepts = len(entries_per_concept)
+                    if n_concepts == len(correct_entries):
+                        continue
+                    for concept, entries in entries_per_concept.items():
+                        entry_with_fewest_changes = min(entries, key=lambda x: x[0]["nChanges"])[0]
+                        correct_entries_to_prune.extend(
+                            [idx for entry, idx in entries if entry != entry_with_fewest_changes]
+                        )
+            correct_entries_to_prune.sort(reverse=True)
+            for idx_to_delete in correct_entries_to_prune:
+                correct.pop(idx_to_delete)
+    
         n_correct = len(correct)
         total = n_correct + len(incorrect)
         if total == 0:

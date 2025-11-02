@@ -622,6 +622,9 @@ def toMiddleSwedish(word, **kwargs):
 
     # Short /y/ > /ø/ except before velars/palatals
     word.sub(fr'y(?![slr]?[ː̯kɡʨʥçŋ])', 'ø', description='Short /y/ > /ø/ except before velars/palatals')
+    # Short /i/ > /e/ except before nasals/palatals (not in Elfdalian)
+    if not word.in_region(Dalarna):
+        word.sub_syl('i(?!ː)', 'e', syl_type='OPEN', description='Short /i/ > /e/ in open syllables')
 
     # /ɣ/ assimilates to /ŋ/ before /n/
     word.sub('ɣ(?=n)', 'ŋ', description='/ɣ/ assimilates to /ŋ/ before /n/')

@@ -1,9 +1,8 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	elva	ˈɛlva	ˈɛnlv	2
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	annan	ˈannan	ˈannɛr	2
-apple	Proto-Germanic	apaliją	ˈɑpɑlijɑ̃	äpple	ˈɛpplɛ	ˈɛplɛ	1
 ear	Proto-Germanic	ausô	ˈɑu̯sɔːː	öra	ˈœːra	ˈøːsa	2
-better	Proto-Germanic	batizô	bˈɑtizɔːː	bättre	bˈɛttrɛ	bˈatɹ̝a	4
+better	Proto-Germanic	batizô	bˈɑtizɔːː	bättre	bˈɛttrɛ	bˈattɹ̝a	4
 mountain	Proto-Germanic	bergaz	bˈerɣɑz	berg	bˈærj	bjˈærj	1
 bear	Proto-Germanic	berô	bˈerɔːː	björn	bjˈœːɳ	bjˈæːra	3
 request	Proto-Germanic	bidjaną	bˈiðjɑnɑ̃	be	bˈeː	bˈeːja	2
@@ -32,7 +31,7 @@ holy	Proto-Germanic	hailagaz	xˈɑi̯lɑɣɑz	helig	hˈeːlɪɡ	hˈeːlaɡ	1
 hare	Proto-Germanic	hasô	xˈɑsɔːː	hare	hˈɑːrɛ	hˈɑːsa	2
 head	Proto-Germanic	haubudą	xˈɑu̯βuðɑ̃	huvud	hˈʉːvɵd	hˈøːvɵd	1
 laugh	Proto-Germanic	hlahjaną	xlˈɑxjɑnɑ̃	le	lˈeː	lˈɛːja	3
-nut	Proto-Germanic	hnuts	xnˈuts	nöt	nˈøːt	nˈuːt	1
+nut	Proto-Germanic	hnuts	xnˈuts	nöt	nˈøːt	nˈɵtt	2
 horse	Proto-Germanic	hrussą	xrˈussɑ̃	russ	rˈɵss	rˈɔss	1
 honey	Proto-Germanic	hunangą	xˈunɑŋɡɑ̃	honung	hˈoːnɵŋ	hˈoːnaŋ	1
 hundred	Proto-Germanic	hundaradą	xˈundɑrɑðɑ̃	hundra	hˈɵndra	hˈɵndrad	1
@@ -40,7 +39,6 @@ you	Proto-Germanic	izwiz	ˈizwiz	er	ˈeːr	ˈøːd	2
 cheese	Proto-Germanic	justaz	jˈustɑz	ost	ˈʊst	ˈɔst	1
 ye	Proto-Germanic	jūz	jˈuːz	ni	nˈiː	ˈyː	2
 cold	Proto-Germanic	kaldaz	kˈɑldɑz	kall	kʰˈall	kʰˈald	1
-meat	Proto-Germanic	ketwą	kˈetwɑ̃	kött	ɕˈœtt	ɕˈøːt	2
 knot	Proto-Germanic	knuttô	knˈuttɔːː	knut	kʰnˈʉːt	kʰnˈɔtta	3
 king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	kung~konung	kʰˈɵŋ~kʰˈoːnɵŋ	kʰˈɵnŋa	2
 come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	komma	kʰˈɔmma	kʰˈoːma	2
@@ -57,40 +55,37 @@ naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	naken	nˈɑːkɛn	nˈɔkd	4
 name	Proto-Germanic	namô	nˈɑmɔːː	namn	nˈamn	nˈɑːma	3
 nose	Proto-Germanic	nasō	nˈɑsɔː	näsa	nˈɛːsa	nˈɑːs	2
 next	Proto-Germanic	nēhwist	nˈɛːxʷist	nästa	nˈɛsta	nˈøːvɛst	4
-nine	Proto-Germanic	newun	nˈewun	nio	nˈiːʊ	nˈœɵ	3
-north	Proto-Germanic	nurþrą	nˈurθrɑ̃	norr	nˈɔrr	nˈɔɖɖɛr	3
+nine	Proto-Germanic	newun	nˈewun	nio	nˈiːʊ	nˈøːɵ	2
 say	Proto-Germanic	sagjaną	sˈɑɣjɑnɑ̃	säga	sˈɛjja	sˈɛɡɡa	2
 soul	Proto-Germanic	saiwalu	sˈɑi̯wɑlu	själ	ɧˈɛːl	ɧˈøːl	1
 seven	Proto-Germanic	sebun	sˈeβun	sju	ɧˈʉː	ɧˈɛːvɵ	3
 six	Proto-Germanic	sehs	sˈexs	sex	sˈɛks	ɧˈɛks	1
 see	Proto-Germanic	sehwaną	sˈexʷɑnɑ̃	se	sˈeː	sˈøːva	3
 beautiful	Proto-Germanic	skauniz	skˈɑu̯niz	skön	ɧˈøːn	ɧˈɵnn	2
-ship	Proto-Germanic	skipą	skˈipɑ̃	skepp	ɧˈɛpp	ɧˈiːp	2
+ship	Proto-Germanic	skipą	skˈipɑ̃	skepp	ɧˈɛpp	ɧˈɪpp	1
 stone	Proto-Germanic	stainaz	stˈɑi̯nɑz	sten	stˈeːn	stˈɛnn	2
 star	Proto-Germanic	sternǭ	stˈernɔ̃ː	stjärna	ɧˈæːɳa	ɧˈæɳɳa	1
 stool	Proto-Germanic	stōlaz	stˈɔːlɑz	stol	stˈuːl	stˈɔll	2
 sow	Proto-Germanic	sugō	sˈuɣɔː	sugga	sˈɵɡɡa	sˈoːɡ	3
 summer	Proto-Germanic	sumaraz	sˈumɑrɑz	sommar	sˈɔmmar	sˈoːmar	2
-son	Proto-Germanic	sunuz	sˈunuz	son	sˈoːn	sˈuːn	1
+son	Proto-Germanic	sunuz	sˈunuz	son	sˈoːn	sˈɵnn	2
 sweat	Proto-Germanic	swaitaz	swˈɑi̯tɑz	svett	svˈɛtt	svˈeːt	2
 sister	Proto-Germanic	swestēr	swˈestɛːr	syster	sˈʏstɛr	sˈɔstɛr	1
 swim	Proto-Germanic	swimmaną	swˈimmɑnɑ̃	simma	sˈɪmma	svˈɪmma	1
 toe	Proto-Germanic	taihwǭ	tˈɑi̯xʷɔ̃ː	tå	tʰˈoː	tʰˈuːva	3
-token	Proto-Germanic	taikną	tˈɑi̯knɑ̃	tecken	tʰˈɛkkɛn	tʰˈeːkɛn	2
 tooth	Proto-Germanic	tanþs	tˈɑnθs	tand	tʰˈand	tʰˈann	1
-ten	Proto-Germanic	tehun	tˈexun	tio	tʰˈiːʊ	ɕˈœɵ	5
+ten	Proto-Germanic	tehun	tˈexun	tio	tʰˈiːʊ	ɕˈøːɵ	4
 tile	Proto-Germanic	tigulǭ	tˈiɣulɔ̃ː	tegel	tʰˈeːɡɛl	tʰˈiːɡɛl	1
 twenty	Proto-Germanic	twai tigiwiz	twɑi̯tˈiɣiwiz	tjugo	ɕˈʉːɡʊ	tʰvɛtʰˈeːjɛr	10
 oven	Proto-Germanic	ufnaz	ˈuɸnɑz	ugn	ˈɵŋn	ˈoːvɛn	4
 us	Proto-Germanic	uns	ˈuns	oss	ˈɔss	ˈuːs	2
 otter	Proto-Germanic	utraz	ˈutrɑz	utter	ˈɵttɛr	ˈoːtɛr	2
-water	Proto-Germanic	watnō	wˈɑtnɔː	vatten	vˈattɛn	vˈɑːtɛn	2
 week	Proto-Germanic	wikǭ	wˈikɔ̃ː	vecka	vˈɛkka	vˈeːka	2
 wish	Proto-Germanic	wunskijaną	wˈunskijɑnɑ̃	önska	ˈœnska	ˈœska	1
 worm	Proto-Germanic	wurmiz	wˈurmiz	orm	ˈʊrm	ˈɔrm	1
 that	Proto-Germanic	þat	θˈɑt	det	dˈeː	dˈɑːd	2
-thick	Proto-Germanic	þekuz	θˈekuz	tjock	ɕˈɔkk	ɕˈøːk	2
-thirteen	Proto-Germanic	þritehun	θrˈitexun	tretton	tʰrˈɛttɔn	tʰrˈɛttːɵ	2
+thick	Proto-Germanic	þekuz	θˈekuz	tjock	ɕˈɔkk	ɕˈœkk	1
+thirteen	Proto-Germanic	þritehun	θrˈitexun	tretton	tʰrˈɛttɔn	tʰrˈeːtːɵ	4
 three	Proto-Germanic	þrīz	θrˈiːz	tre	tʰrˈeː	tʰrˈiːr	2
 thumb	Proto-Germanic	þūmô	θˈuːmɔːː	tumme	tʰˈɵmmɛ	tʰˈʉːma	3
 thorn	Proto-Germanic	þurnaz	θˈurnɑz	törne	tʰˈœɳɛ	tʰˈuːɳ	3
@@ -101,16 +96,14 @@ eleven	Old Swedish	ællivu	ˈɛllivu	elva	ˈɛlva	ˈɛllɛvɵ	3
 one	Old Swedish	ēn	ˈeːn	en	ˈɛnn	ˈeːn	2
 egg	Old Swedish	ǣg	ˈɛːɡ	ägg	ˈɛɡɡ	ˈɛːɡ	1
 other	Old Swedish	annar	ˈɑnnɑɹ̝	annan	ˈannan	ˈanna	1
-apple	Old Swedish	æple	ˈɛple	äpple	ˈɛpplɛ	ˈɛplɛ	1
-better	Old Swedish	bætre	bˈɛtre	bättre	bˈɛttrɛ	bˈɛtrɛ	1
 mountain	Old Swedish	biærgh	bjˈɛrɣ	berg	bˈærj	bjˈærj	1
 request	Old Swedish	biþia	bˈiðʲɑ	be	bˈeː	bˈeːja	2
 flower	Old Swedish	blōme	blˈoːme	blomma	blˈʊmma	blˈuːmɛ	3
 deadly	Old Swedish	dø̄þeliker	dˈøːðelikeɹ̝	dödlig	dˈøːdlɪɡ	dˈøːdɛlɪk	2
 dream	Old Swedish	drø̄ma	drˈøːmɑ	drömma	drˈœmma	drˈøːma	2
-I	Old Swedish	iak	jˈɑk	jag	jˈɑːɡ	jˈɑːk	1
+I	Old Swedish	iak	jˈɑk	jag	jˈɑːɡ	jˈakk	3
 four	Old Swedish	fiūrir	fjˈuːriɹ̝	fyra	fˈyːra	fjˈʉːrɛr	4
-five	Old Swedish	fæm	fˈɛm	fem	fˈɛm	fˈɛːm	1
+five	Old Swedish	fæm	fˈɛm	fem	fˈɛm	fˈɛmm	1
 housefly	Old Swedish	flugha	flˈuɣɑ	fluga	flˈʉːɡa	flˈuːɡa	1
 feet	Old Swedish	fø̄ter	fˈøːteɹ̝	fötter	fˈœttɛr	fˈøːtɛr	2
 bird	Old Swedish	fughl	fˈuɣl	fågel	fˈoːɡɛl	fˈuːɡɛl	1
@@ -123,56 +116,51 @@ holy	Old Swedish	hēlagher	hˈeːlɑɣeɹ̝	helig	hˈeːlɪɡ	hˈeːlaɡ	1
 half	Old Swedish	halve	hˈɑlve	halv	hˈalv	hˈalvɛ	1
 head	Old Swedish	hovuþ	hˈovuð	huvud	hˈʉːvɵd	hˈoːvɵd	1
 laugh	Old Swedish	lēia	lˈeːjɑ	le	lˈeː	lˈeːja	2
-nut	Old Swedish	nut	nˈut	nöt	nˈøːt	nˈuːt	1
+nut	Old Swedish	nut	nˈut	nöt	nˈøːt	nˈɵtt	2
 hundred	Old Swedish	hundraþ	hˈundrɑð	hundra	hˈɵndra	hˈɵndrad	1
 you	Old Swedish	iþer	ˈiðeɹ̝	er	ˈeːr	ˈiːd	2
 cheese	Old Swedish	oster	ˈosteɹ̝	ost	ˈʊst	ˈɔst	1
 ye	Old Swedish	īr	ˈiːɹ̝	ni	nˈiː	ˈiː	1
 cold	Old Swedish	kalder	kʰˈɑldeɹ̝	kall	kʰˈall	kʰˈald	1
 cat	Old Swedish	kætta	kʰʲˈɛttɑ	katta	kʰˈatta	ɕˈɛtta	3
-meat	Old Swedish	kiøt	kʰʲˈøt	kött	ɕˈœtt	ɕˈøːt	2
 come	Old Swedish	koma	kʰˈomɑ	komma	kʰˈɔmma	kʰˈoːma	2
 long	Old Swedish	langer	lˈɑŋɡeɹ̝	lång	lˈoːŋ	lˈaŋŋ	2
 human	Old Swedish	mænniskia	mˈɛnniskʲɑ	människa	mˈɛnnɪɧa	mˈɛnnɛska	3
-men	Old Swedish	mæn	mˈɛn	män	mˈɛn	mˈɛːn	1
+men	Old Swedish	mæn	mˈɛn	män	mˈɛn	mˈɛnn	1
 man	Old Swedish	maþer	mˈɑðeɹ̝	man	mˈan	mˈɑːd	3
-me	Old Swedish	mik	mˈik	mig	mˈɛj	mˈiːk	3
+me	Old Swedish	mik	mˈik	mig	mˈɛj	mˈɪkk	3
 milk	Old Swedish	miolk	mjˈolk	mjölk	mjˈœlk	mjˈɔlk	1
 mouth	Old Swedish	munder	mˈundeɹ̝	mun	mˈɵnn	mˈɵnd	1
 name	Old Swedish	nampn	nˈɑmpn	namn	nˈamn	nˈampɛn	2
 nine	Old Swedish	nīo	nˈiːo	nio	nˈiːʊ	nˈiːɔ	1
-north	Old Swedish	nor	nˈor	norr	nˈɔrr	nˈoːr	2
 say	Old Swedish	sæghia	sˈɛɣjɑ	säga	sˈɛjja	sˈɛːja	1
 six	Old Swedish	siæx	sʲˈɛks	sex	sˈɛks	ɧˈɛks	1
 see	Old Swedish	sēa	sˈeːɑ	se	sˈeː	sˈeːa	1
 shield	Old Swedish	skiolder	skʲˈoldeɹ̝	sköld	ɧˈœld	ɧˈɔld	1
-ship	Old Swedish	skip	skʲˈip	skepp	ɧˈɛpp	ɧˈiːp	2
+ship	Old Swedish	skip	skʲˈip	skepp	ɧˈɛpp	ɧˈɪpp	1
 star	Old Swedish	stiærna	stʲˈɛrnɑ	stjärna	ɧˈæːɳa	ɧˈæɳɳa	1
 summer	Old Swedish	somar	sˈomɑr	sommar	sˈɔmmar	sˈoːmar	2
+son	Old Swedish	son	sˈon	son	sˈoːn	sˈɔnn	2
 sweat	Old Swedish	svēter	swˈeːteɹ̝	svett	svˈɛtt	svˈeːt	2
 sister	Old Swedish	systir	sˈystir	syster	sˈʏstɛr	sˈœstɛr	1
 swim	Old Swedish	symma	sˈymmɑ	simma	sˈɪmma	sˈœmma	1
-toe	Old Swedish	ta	tʰˈɑ	tå	tʰˈoː	tʰˈa	2
-tooth	Old Swedish	tan	tʰˈɑn	tand	tʰˈand	tʰˈɑːn	3
+toe	Old Swedish	ta	tʰˈɑ	tå	tʰˈoː	tʰˈɑː	1
+tooth	Old Swedish	tan	tʰˈɑn	tand	tʰˈand	tʰˈann	1
 ten	Old Swedish	tīo	tʰˈiːo	tio	tʰˈiːʊ	tʰˈiːɔ	1
 tile	Old Swedish	tighl	tʰˈiɣl	tegel	tʰˈeːɡɛl	tʰˈiːɡɛl	1
 tree	Old Swedish	trǣet	tʰrˈɛːet	träd	tʰrˈɛː	tʰrˈɛːɛt	2
 twenty	Old Swedish	tiughu	tʲˈuɣu	tjugo	ɕˈʉːɡʊ	ɕˈuːɡɵ	2
-up	Old Swedish	up	ˈup	upp	ˈɵpp	ˈuːp	2
 otter	Old Swedish	uter	ˈuter	utter	ˈɵttɛr	ˈuːtɛr	2
-water	Old Swedish	vatn	wˈɑtn	vatten	vˈattɛn	vˈɑːtɛn	2
 week	Old Swedish	vika	wˈikɑ	vecka	vˈɛkka	vˈeːka	2
 wish	Old Swedish	ȳskia	ˈyːskʲɑ	önska	ˈœnska	ˈʏska	2
 wish	Old Swedish	ø̄skia	ˈøːskʲɑ	önska	ˈœnska	ˈœska	1
 worm	Old Swedish	ormber	ˈormbeɹ̝	orm	ˈʊrm	ˈɔrm	1
-that	Old Swedish	þæt	θˈɛt	det	dˈeː	dˈɛːt	2
+that	Old Swedish	þæt	θˈɛt	det	dˈeː	dˈɛtt	3
 Teutonic	Old Swedish	þȳþisker	θˈyːðiskeɹ̝	tysk	tʰˈʏsk	tʰˈyːdɛsk	4
 three	Old Swedish	þrīr	θrˈiːɹ̝	tre	tʰrˈeː	tʰrˈiːr	2
 thumb	Old Swedish	þumi	θˈumi	tumme	tʰˈɵmmɛ	tʰˈuːmɛ	2
 thorn	Old Swedish	þorn	θˈorn	törne	tʰˈœɳɛ	tʰˈuːɳ	3
 thirst	Old Swedish	þorster	θˈorsteɹ̝	törst	tʰˈœʂʈ	tʰˈɔʂʈ	1
-dry	Old Swedish	þor	θˈor	torr	tʰˈɔrr	tʰˈoːr	2
-dry	Old Swedish	þør	θˈør	torr	tʰˈɔrr	tʰˈœːr	2
+dry	Old Swedish	þør	θˈørr	torr	tʰˈɔrr	tʰˈœrr	1
 thousand	Old Swedish	þūsand	θˈuːsɑnd	tusen	tʰˈʉːsɛn	tʰˈʉːsand	2
-he	Old Swedish	han	hˈɑn	han	hˈann	hˈɑːn	2
 two	Old Swedish	tvēr	tʰwˈeːɹ̝	två	tʰvˈoː	tʰvˈeːr	2

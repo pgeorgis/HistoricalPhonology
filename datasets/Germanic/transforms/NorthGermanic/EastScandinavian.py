@@ -460,6 +460,10 @@ def DanoNorwegian(word, **kwargs):
 def toOldSwedish(word, **kwargs):
     word.set_stage(oldSwedish_label) # c. 1225-1525
 
+    # /rðr/ > /rr/ (needed for <norr> NORTH)
+    if not word.in_region(Dalarna):
+        word.sub('rðr', 'rr', description='/rðr/ > /rr/')
+
     # Inflectional R assimilated into stem-final /r/
     word.sub(f'r{RUNIC_R}$', 'r', description='Inflectional -ʀ assimilated into stem-final /r/')
     # Epenthesis before inflectional R
@@ -475,6 +479,7 @@ def toOldSwedish(word, **kwargs):
     word.multisub(
         patterns=[fr'([iy]ː?[{CONSONANTS}]+)r$', fr'(?<=[{CONSONANTS}])r$'],
         repls=[r'\1ir', 'er'],
+        exception=[r'r[ie]r'],
         description='Vowel harmonic epenthesis before final /Cr/'
     )
 
@@ -595,7 +600,7 @@ def toMiddleSwedish(word, **kwargs):
         word.sub(RUNIC_R, 'r', description='/ʀ/ merges with /r/')
     if word.in_region(Dalarna):
         word.sub('mm$', 'm', description='Final geminate /mm/ simplifies')
-    
+
     # <åtta> has /ɑː/ > /ɔː/ before VːCC shortening, else it would be */ˈatta/
     # but other nouns have VːCC shortening before /ɑː/ > /ɔː/
     if NUMERAL_TAG in word.pos:
@@ -619,6 +624,13 @@ def toMiddleSwedish(word, **kwargs):
 
         # /ɑː/ > /ɔː/
         word.sub(r'ɑ(̃)?ː', r'ɔ\1ː', description='/ɑː/ > /ɔː/')
+
+    # First plosive of non-geminate consonant sequence /C_iC_j/ becomes geminated /C_iC_iC_j/
+    word.sub(rf'([^{CONSONANTS}ː])([{PLOSIVES}])([{CONSONANTS}])(?![{CONSONANTS}])',
+             r'\1\2\2\3',
+             exception=[rf'([{PLOSIVES}])\1\1', rf'([{PLOSIVES}])\1([{PLOSIVES}{FRICATIVES}])(?=$)', 'ppn'],
+             description='First plosive of non-geminate consonant sequence /C_iC_j/ becomes geminated /C_iC_iC_j/'
+    )
 
     # Short /y/ > /ø/ except before velars/palatals
     word.sub(fr'y(?![slr]?[ː̯kɡʨʥçŋ])', 'ø', description='Short /y/ > /ø/ except before velars/palatals')
@@ -703,8 +715,22 @@ def toModernSwedish(word, **kwargs):
     # Loss of remaining palatalization
     word.sub('ʲ', '', description='Loss of remaining palatalization')
 
-    # Vowels lengthen if followed by only a single consonant
-    word.sub(rf'(ˈ[{VOWELS}])([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
+    # Vowels lengthen in stressed open syllables
+    word.sub_syl(
+        fr'(ˈ[{VOWELS}])(?!ː|.?̯)',
+        r'\1ː',
+        illegal_onset=[f'[{CONSONANTS}][{CONSONANTS}]'],
+        syl_type='OPEN',
+        description='Vowels lengthen in stressed open syllables'
+    )
+    # Vowels lengthened in monosyllabic words ending in a lenis consonant (+ /s/?)
+    word.sub_nsyl(
+        rf'([{VOWELS}])(?=[bdɡvlrs]$)',
+        r'\1ː',
+        n_syl=1,
+        op='=',
+        description='Vowels lengthened in monosyllabic words ending in a lenis consonant'
+    )
 
     # /ʨ/ > /ɕ/
     word.sub('ʨ', 'ɕ', description='/ʨ/ > /ɕ/')

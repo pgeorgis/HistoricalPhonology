@@ -155,12 +155,8 @@ def toDanish(word, **kwargs):
     # /p, t, k/ following long stressed vowels become voiced
     # /ɣ/ becomes a glide, either /j/ or /w/ depending on preceding vowel
     # In Norway, only velars undergo lenition before sonorants
-    danish_lenition_patterns = [
-        rf'([{VOWELS}]ː([{VOWELS}]̯)?)k(?=[{NASALS}{LIQUIDS}{GLIDES}])',
-    ]
-    danish_lenition_repls = [
-        r'\1ɣ',
-    ]
+    danish_lenition_patterns = []
+    danish_lenition_repls = []
     if not word.in_region(Norway):
         danish_lenition_patterns.extend([
             rf'([{VOWELS}]ː([{VOWELS}]̯)?)k(?=$|{SONORANTS})',
@@ -176,12 +172,22 @@ def toDanish(word, **kwargs):
             r'\1d',
             r'\1ʣ'
         ])
+    danish_lenition_patterns.extend([
+        rf'([{VOWELS}]ː([{VOWELS}]̯)?)k(?=[{NASALS}{LIQUIDS}{GLIDES}])',
+    ])
+    danish_lenition_repls.extend([
+        r'\1ɡ',
+    ])
     word.multisub(
         patterns=danish_lenition_patterns,
         repls=danish_lenition_repls,
         exception=['wj'],
         description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, w/'
     )
+    
+    # Postvocalic /ɡ/ merged with /ɣ/, except in Jutland
+    if not word.in_region(Jutland):
+        word.sub(rf"([{VOWELS}][ːˀ̯]?)ɡ(?!ɡ)", r"\1ɣ", description="Postvocalic /ɡ/ merged with /ɣ/")
 
     # /ç/ > /j/
     word.sub('ç', 'j')
@@ -201,6 +207,9 @@ def toDanish(word, **kwargs):
             repls=[r'\1w', r'\1ð', r'\1j', r'\1w'],
             description='Postvocalic /ʋ, d, ɣ/ undergo lenition > /w, ð, j~w/'
         )
+
+        # /uːw/ > /uː/ within a syllable
+        word.sub_syl('uːw', 'uː')
 
     # /CWo, CWɔ/ sequences simplify to /Co, Cɔ/
     word.multisub(

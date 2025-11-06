@@ -286,10 +286,40 @@ def toDanish(word, **kwargs):
     # Allophonic aspiration of voiceless stops before stressed syllables
     word.set_rule(GermanicAspiration, description='Aspiration of voiceless stops before stressed syllables')
 
+    # Voicing distinction lost on stops
+    # Voiceless unaspirated stops reanalized and merged with devoiced unaspirated stops 
+    word.multisub(
+        patterns=['b|p(?!ʰ)', 'd|t(?!ʰ)', 'ɡ|k(?!ʰ)', 'ʣ'],
+        repls=['b̥', 'd̥', 'ɡ̊', 'ʣ̥'],
+        description='Voicing distinction lost on stops'
+    )
+
+    # Short /i/ > /e/
+    word.multisub(
+        patterns=['(?![ɐʁr])ɛ(?![ːˀɐʁr])', 'i(?![ː̯ˀɐ])'],
+        repls=['e', 'e'],
+        description='Short /i/ > /e/'
+    )
+
+    # /r/ > /ʁ/ (mid-18th century)
+    word.sub('r', 'ʁ', description='skarre-R: /r/ > /ʁ/')
+
+    # Postvocalic /ʁ/ is vocalized to /ɐ̯/
+    word.multisub(
+        patterns=['əʁ', rf'([{VOWELS}][ː̯ˀ]?)ʁ', fr'([{CONSONANTS}][̥̊ˀˠ]*)ʁə', 'ˀʁ', 'ɐə'],
+        repls=['ɐ', r'\1ɐ', r'\1ɐ', 'ˀɐ', 'ɐ'],
+        description='Postvocalic /ʁ/ is vocalized to /ɐ/')
+
+    # Divergence of Jutlandic and Zealandic Danish
+    # NB: currently randomly placed here, certainly not correct
+    if word.in_region(Jutland):
+        return toJutlandic(word, **kwargs)
+    word.set_stage("Standard Zeelandic Danish")
+
     # /r/ affects surrounding vowels
     word.set_rule(
-        patterns=[r'([rʁ]ˈ?)e', 'e(?=[rʁɐ])', r'([rʁ]ˈ?)ø', '[øy](?=[rʁɐ])', r'([rʁ]ˈ?)[øy](?!ː)', 'ɔ(?=[rʁɐ])'],
-        repls=[r'\1ɛ', 'ɛ', r'\1œ', 'œ', r'\1œ', 'o'],
+        patterns=[r'([rʁ]ˈ?)e', 'e(?=[rʁɐ])', r'([rʁ]ˈ?)ø', '[øy](?=[rʁɐ])', r'([rʁ]ˈ?)[øy](?!ː)', 'ɔ(?=[rʁɐ])', 'ɔɐˀ|ɔˀɐ'],
+        repls=[r'\1ɛ', 'ɛ', r'\1œ', 'œ', r'\1œ', 'o', 'ɒˀ'],
         description='/r/ affects surrounding vowels'
     )
 
@@ -302,33 +332,11 @@ def toDanish(word, **kwargs):
 
     # Aspirated /tʰ/ becomes affricated
     word.sub('tʰ', 'ʦʰ', description='Aspirated /tʰ/ becomes affricated')
-
-    # Voicing distinction lost on stops
-    # Voiceless unaspirated stops reanalized and merged with devoiced unaspirated stops 
-    word.multisub(
-        patterns=['b|p(?!ʰ)', 'd|t(?!ʰ)', 'ɡ|k(?!ʰ)', 'ʣ'],
-        repls=['b̥', 'd̥', 'ɡ̊', 'ʣ̥'],
-        description='Voicing distinction lost on stops'
-    )
     
     # /tj~dj/ > /ʨ/
     word.sub('[td]̥?j', 'ʨ', description='/tj~dj/ > /ʨ/')
-
-    # /r/ > /ʁ/ (mid-18th century)
-    word.sub('r', 'ʁ', description='skarre-R: /r/ > /ʁ/')
-    # Postvocalic /ʁ/ is vocalized to /ɐ̯/
-    word.multisub(
-        patterns=['əʁ', rf'([{VOWELS}][ː̯ˀ]?)ʁ', fr'([{CONSONANTS}][̥̊ˀˠ]*)ʁə', 'ˀʁ', 'ɐə'],
-        repls=['ɐ', r'\1ɐ', r'\1ɐ', 'ˀɐ', 'ɐ'],
-        description='Postvocalic /ʁ/ is vocalized to /ɐ/')
-
     # Vowel changes (when?)
     word.sub(r'ɔ(?=[jlmn])', r'ʌ', description='/ɔ/ > /ʌ/ before /j, l/ and nasals')
-    word.multisub(
-        patterns=['(?![ɐʁr])ɛ(?![ːˀɐʁr])', 'i(?![ː̯ˀɐ])', 'ɔɐˀ|ɔˀɐ'],
-        repls=['e', 'e', 'ɒˀ'],
-        description='Danish vowel reduction'
-    )
     word.multisub(
         patterns=[r'[ɛe]([ːˀ]*)?j', r'æ(ː)?j', r'[øœɔ](ˀ)?([ː]*)?j'],
         repls=[r'ɑ\1j', r'ɑ\1j', r'ʌ\1j'],
@@ -337,11 +345,6 @@ def toDanish(word, **kwargs):
     # /ɔ/ futher lowers to /ɒ/ before /ʋ/
     # NB: must occur before /ʋ/ merged with /w/, because /w/ from earlier /ɣ/ does not trigger this
     word.sub(r'ˈɔ(?=[ːˀ]?ʋ)', 'ˈɒ', description='/ɔ/ futher lowers to /ɒ/ before /ʋ/')
-
-    # Divergence of Jutlandic and Zealandic Danish
-    # NB: currently randomly placed here, certainly not correct
-    if word.in_region(Jutland):
-        return toJutlandic(word, **kwargs)
 
     # Cluster reduction
     word.multisub(
@@ -368,6 +371,16 @@ def toDanish(word, **kwargs):
 
 def toJutlandic(word, **kwargs):
     word.set_stage("Jutlandic Danish")
+    
+    # /ð̞ˠ/ > /j/
+    word.sub('ð̞ˠ', 'j')
+    
+    # EAST JUTLANDIC
+    
+    # WEST JUTLANDIC
+    
+    # SOUTH JUTLANDIC
+    
     return word
 
 

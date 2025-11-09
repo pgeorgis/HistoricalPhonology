@@ -1,7 +1,7 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
-oak	Proto-Germanic	aiks	ˈɑi̯ks	ji'q	jˈiˀɡ̊	ˈeˀj	4
+oak	Proto-Germanic	aiks	ˈɑi̯ks	ji'q	jˈiˀɡ̊	ˈeˀɡ̊	2
 fire	Proto-Germanic	ailidaz	ˈɑi̯liðɑz	il'	ˈilˀ	ˈelˀ	1
-eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	ø̀lə	ˈœlə	ˈenˀlʋ	4
+eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	ø̀lə	ˈœlə	ˈejˀlʋ	4
 one	Proto-Germanic	ainaz	ˈɑi̯nɑz	je'j	jˈeˀj	ˈeˀn	2
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	nò_n	nˈɔːn	ˈand̥ɐ	6
 ape	Proto-Germanic	apô	ˈɑpɔːː	aˑƀ	ˈaːβ	ˈaːb̥ə	3
@@ -24,7 +24,7 @@ leaf	Proto-Germanic	bladą	blˈɑðɑ̃	blå	b̥lˈɒː	b̥lˈaj	2
 flower	Proto-Germanic	blōmô	blˈɔːmɔːː	blomst	b̥lˈomsd̥	b̥lˈoːmə	4
 blood	Proto-Germanic	blōþą	blˈɔːθɑ̃	bløw	b̥lˈøw	b̥lˈoˀj	3
 bleed	Proto-Germanic	blōþijaną	blˈɔːθijɑnɑ̃	bløˑ	b̥lˈøː	b̥lˈøːjə	2
-book	Proto-Germanic	bōks	bˈɔːks	bòˑ'q	b̥ˈɔːˀɡ̊	b̥ˈoˀw	4
+book	Proto-Germanic	bōks	bˈɔːks	bòˑ'q	b̥ˈɔːˀɡ̊	b̥ˈoˀɡ̊	2
 broad	Proto-Germanic	braidaz	brˈɑi̯ðɑz	brè'j	b̥ʁˈɛˀj	b̥ʁˈeˀj	1
 breast	Proto-Germanic	breustą	brˈeu̯stɑ̃	brøst	b̥ʁˈøsd̥	b̥ʁˈysd̥	1
 brew	Proto-Germanic	brewwaną	brˈewwɑnɑ̃	brøeje	b̥ʁˈøejə	b̥ʁˈøɡ̊ə	2
@@ -76,7 +76,7 @@ green	Proto-Germanic	grōniz	ɣrˈɔːniz	grön'	ɡ̊ʁˈœnˀ	ɡ̊ʁˈøˀn	3
 god	Proto-Germanic	gudą	ɣˈuðɑ̃	gu	ɡ̊ˈu	ɡ̊ˈoj	2
 have	Proto-Germanic	habjaną	xˈɑβjɑnɑ̃	ha	hˈa	hˈaːʋə	3
 home	Proto-Germanic	haimaz	xˈɑi̯mɑz	hjæm'	çˈæmˀ	hˈeˀm	4
-hand	Proto-Germanic	handuz	xˈɑnduz	hòˑ'j	hˈɔːˀj	hˈɔnˀ	2
+hand	Proto-Germanic	handuz	xˈɑnduz	hòˑ'j	hˈɔːˀj	hˈɔjˀ	2
 hare	Proto-Germanic	hasô	xˈɑsɔːː	hòˑr	hˈɔːɐ	hˈaːsə	3
 hate	Proto-Germanic	hatāną	xˈɑtɑːnɑ̃	håˑ	hˈɒː	hˈaːjə	3
 head	Proto-Germanic	haubudą	xˈɑu̯βuðɑ̃	huˑə	hˈuːə	hˈøːʋəj	3
@@ -90,7 +90,6 @@ hen	Proto-Germanic	hōnijǭ	xˈɔːnijɔ̃ː	hø̀ˑn	hˈœːn	hˈøːnə	2
 horse	Proto-Germanic	hrussą	xrˈussɑ̃	hås	hˈɒs	ʁˈos	2
 honey	Proto-Germanic	hunangą	xˈunɑŋɡɑ̃	hån'eɳ	hˈɒnˀeŋ	hˈoːnəŋ	4
 hundred	Proto-Germanic	hundaradą	xˈundɑrɑðɑ̃	hujər	hˈujɐ	hˈund̥ɐj	4
-dog	Proto-Germanic	hundaz	xˈundɑz	huj'	hˈujˀ	hˈunˀ	1
 horn	Proto-Germanic	hurną	xˈurnɑ̃	hwòn	hwˈɔn	hˈoɐˀn	4
 house	Proto-Germanic	hūsą	xˈuːsɑ̃	hús	hˈuks	hˈuˀs	1
 whale	Proto-Germanic	hwalaz	xʷˈɑlɑz	hwa'l	hwˈaˀl	ʋˈaˀl	2
@@ -106,13 +105,12 @@ meat	Proto-Germanic	ketwą	kˈetwɑ̃	tjø	tʲˈø	kʰˈøˀj	4
 knee	Proto-Germanic	knewą	knˈewɑ̃	knèˑ'	kʰnˈɛːˀ	kʰnˈɛˀ	1
 knot	Proto-Germanic	knuttô	knˈuttɔːː	knuwˑ	kʰnˈuːw	kʰnˈod̥ə	4
 chicken	Proto-Germanic	kukkilīngaz	kˈukkiliːŋɡaz	tjyw(ˑ)leɳ	tʲˈywleŋ	kʰˈyːɡ̊ləŋ	6
-king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	ko_ɳ	kʰˈoːŋ	kʰˈunˀŋə	4
+king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	ko_ɳ	kʰˈoːŋ	kʰˈujˀŋə	4
 can	Proto-Germanic	kunnaną	kˈunnɑnɑ̃	kaj	kʰˈaj	kʰˈunə	3
 corn	Proto-Germanic	kurną	kˈurnɑ̃	kuˑ'n	kʰˈuːˀn	kʰˈoɐˀn	2
 cow	Proto-Germanic	kūz	kˈuːz	ko'w	kʰˈoˀw	kʰˈoˀ	1
 come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	ko_m	kʰˈoːm	kʰˈoːmə	1
 woman	Proto-Germanic	kwenǭ	kʷˈenɔ̃ː	kwen	kʰwˈen	kʰˈoːnə	4
-land	Proto-Germanic	landą	lˈɑndɑ̃	laj'	lˈajˀ	lˈanˀ	1
 long	Proto-Germanic	langaz	lˈɑŋɡɑz	låɳ'	lˈɒŋˀ	lˈɑŋˀ	1
 leaf	Proto-Germanic	laubą	lˈɑu̯βɑ̃	lø̀w	lˈœw	lˈøˀʋ	3
 tell lies	Proto-Germanic	leuganą	lˈeu̯ɣɑnɑ̃	ly_w	lˈyːw	lˈyːwə	1

@@ -4,8 +4,8 @@ from datasets.Germanic.transforms.CommonGermanic import GermanicAspiration
 from datasets.Germanic.transforms.Ingvaeonic.LowGerman import MiddleLowGerman
 from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import OldEastNorse, RUNIC_R
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import toModernNorwegian
-from datasets.Germanic.transforms.regions import (Dalarna, Jutland, Norway,
-                                                  Sweden, Zealand)
+from datasets.Germanic.transforms.regions import (Dalarna, EastJutland, Jutland, Norway, 
+                                                  SouthJutland, Sweden, WestJutland, Zealand)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, GLIDES,
                                 LIQUIDS, MASCULINE_TAG, NASALS, NEUTER_TAG, NOUN_TAG,
                                 NUMERAL_TAG, OBSTRUENTS, PLOSIVES, PLURAL_TAG,
@@ -166,7 +166,7 @@ def toDanish(word, **kwargs):
             rf'([{VOWELS}]ː([{VOWELS}]̯)?)ʦ',
         ]),
         danish_lenition_repls.extend([
-            r'\1ɣ',
+            r'\1ɡ',
             r'\1w',
             r'\1b',
             r'\1d',
@@ -182,7 +182,7 @@ def toDanish(word, **kwargs):
         patterns=danish_lenition_patterns,
         repls=danish_lenition_repls,
         exception=['wj'],
-        description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɣ, ʣ, w/'
+        description='Danish lenition: /p, t, k, ʦ, ɣ/ following long stressed vowels > /b, d, ɡ, ʣ, w/'
     )
     
     # Postvocalic /ɡ/ merged with /ɣ/, except in Jutland
@@ -245,8 +245,8 @@ def toDanish(word, **kwargs):
             ],
         repls=[
             r'\1\2ˀ\3',
-            r'\1ˀ\2',
-            r'\1ˀ',
+            r'\1ˀ\2' if word.in_region(Zealand, EastJutland) else r'\1ːˀ\2',
+            r'\1ˀ' if word.in_region(Zealand, EastJutland) else r'\1ːˀ',
             r'\1\2ˀ\3'
             #r'\1ˀ\2',
             ],
@@ -383,12 +383,17 @@ def toJutlandic(word, **kwargs):
     
     # /ð̞ˠ/ > /j/
     word.sub('ð̞ˠ', 'j')
-    
-    # EAST JUTLANDIC
-    
-    # WEST JUTLANDIC
+
+    # /nˀ/ > /ɲ/, > /jˀ/ in East Jutlandic
+    if word.in_region(EastJutland):
+        word.sub('nˀ', 'jˀ', description='/nˀ/ > /ɲˀ/ > /jˀ/')
+    else:
+        word.sub('nˀ', 'ɲ', description='/nˀ/ > /ɲ/')
     
     # SOUTH JUTLANDIC
+    if word.in_region(SouthJutland):
+        # /lˀ/ > /ʎ/
+        word.sub('lˀ', 'ʎ')
     
     return word
 
@@ -919,19 +924,19 @@ Danish = Lect(
 SouthJutlandic = Dialect(
     Danish,
     name = "South Jutlandic",
-    regions=[Jutland],
+    regions=[SouthJutland],
 )
 
 EastJutlandic = Dialect(
     Danish,
     name = "East Jutlandic",
-    regions=[Jutland],
+    regions=[EastJutland],
 )
 
 WestJutlandic = Dialect(
     Danish,
     name = "West Jutlandic",
-    regions=[Jutland],
+    regions=[WestJutland],
 )
 
 Bokmal = Lect(

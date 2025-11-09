@@ -68,6 +68,7 @@ def toAngloFrisian(word, pos='', **kwargs):
     
     # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
     word = IngvaeonicUmlaut(word)
+    word.end_rule('Germanic umlaut')
     word = i_suffixLoss(word)
 
     # /θ/ > /d/ adjacent to /l/
@@ -80,9 +81,9 @@ def toAngloFrisian(word, pos='', **kwargs):
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
 
-    # Verbs: /ijɑn/ > /iɑn/
+    # Verbal infinitives: /ijɑn/ > /iɑn/
     if VERB_TAG in word.pos:
-        word.sub('ijɑn$', 'iɑn', description='Verbs: /ijɑn/ > /iɑn/')
+        word.sub('ijɑn$', 'iɑn', description='Verbal infinitives: /ijɑn/ > /iɑn/')
 
     # /xs/ > /ks/
     word.sub('xs', 'ks')
@@ -99,7 +100,7 @@ def toAngloFrisian(word, pos='', **kwargs):
     # NB: needs to apply at least twice (for "ash")
     for i in range(2):
         word.multisub(
-            patterns=[rf'ɑ(?!$|ː?([{CONSONANTS}]*([ɑoɔuʊ]))|.̯|[̃mnŋ])'],
+            patterns=[rf'ɑ(?!$|ː?([{CONSONANTS}]*(i?[ɑoɔuʊ]))|.̯|[̃mnŋ])'],
             repls=['æ'],
             exception=[rf'(æː?([{CONSONANTS}])\2)', 'æː?[mnŋ]'],
             description='Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/')

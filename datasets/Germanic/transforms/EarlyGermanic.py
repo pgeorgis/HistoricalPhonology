@@ -1,9 +1,9 @@
-from datasets.Germanic.transforms.regions import (CentralGermany, Netherlands,
+from datasets.Germanic.transforms.regions import (CentralGermany, Germany, Netherlands,
                                                   NorthSea, Scandinavia,
                                                   UpperGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG, FRICATIVES,
                                 NASALS, NEUTER_TAG, NOUN_TAG, NUMERAL_TAG,
-                                OBSTRUENTS, PRONOUN_TAG, VOWELS)
+                                OBSTRUENTS, PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
 
 
@@ -42,7 +42,12 @@ def toWestGermanic(word, **kwargs):
     word.set_stage('West Germanic')
 
     # Long vowels are shortened in unstressed syllables (unless part of the inflectional ending?)
-    word.sub(fr'(?<!ˈ)([{VOWELS}]+̃?)ː(?![ː̯]|$)', r'\1', description='Long vowels are shortened in unstressed syllables')
+    word.sub(fr'(?<!ˈ)([{VOWELS}]+̃?)ː(?![ː̯]|$)', r'\1',
+             exception=["[ɑɔ]nɑ̃$"], # -ɑːnɑ̃/-ɔːnɑ̃ ending of verbal infinitives does not shorten
+             description='Long vowels are shortened in unstressed syllables')
+    
+    # Unstressed /ɑː/ > /ɛː/ (unsure)
+    word.sub('(?<!ˈ)ɑː', 'ɛː', description='Unstressed /ɑː/ > /ɛː/', uncertain=True)
 
     # Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
     word.multisub(
@@ -167,6 +172,10 @@ def toWestGermanic(word, **kwargs):
 
 def toLateWestGermanic(word, **kwargs):
     word.set_stage("Late West Germanic")
+
+    # -ōn/-ān verb infinitive endings merge to -ōn
+    if word.is_pos(VERB_TAG):
+        word.sub("(?<!ˈ)ɛːn$", "ɔːn", description="-ōn/-ēn verb infinitive endings merge to -ōn")
 
     # Stressed /i/ > /e/ before tautosyllabic /r~ʀ/
     if not word.in_region(UpperGermany):

@@ -20,7 +20,6 @@ from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 def toProtoFrisian(word, **kwargs):
     word.set_stage('Proto Frisian')
-    word.end_rule('Germanic umlaut')
     word.end_rule('/z/ final devoicing')
 
     # Loss of nasal vowels
@@ -29,6 +28,7 @@ def toProtoFrisian(word, **kwargs):
     # Loss of final /-n/ in verbal infinitives
     if VERB_TAG in word.pos:
         word.sub(r'(?<!t)j([ɑa])n', r'\1n', 'Infinitival /-jan/ suffix simplifies to /-an/') # except after /t/ ? hatian
+        word.sub('[ɛɔ]n$', 'jan', description='Verbal infinitives: /-ɛn, -ɔn/ > /-jan/')
         word.sub('(?<!ː)n$', '', description='Loss of final /-n/ in verbal infinitives')
 
     # Loss of voiceless sonorants

@@ -1,4 +1,4 @@
-Proto-Germanic > Mecklenburgisch-Vorpommersch: 59.7% [173/290]
+Proto-Germanic > Mecklenburgisch-Vorpommersch: 60.0% [174/290]
 Average 7.3 innovations
 
 Mecklenburgisch-Vorpommersch phones: 33 consonants, 24 vowels
@@ -939,7 +939,7 @@ lˈɔːf > lˈoːf	/ɔː/ > /oː/
 lˈoːf		Final form
 
 <Proto-Germanic "long": /lˈɑŋɡɑz/ <langaz>
-	>Mecklenburgisch-Vorpommersch: */lˈaŋ/ - /lˈaŋk/ <lang> [-1]
+	>Mecklenburgisch-Vorpommersch: /lˈaŋ/ <lang> (5 changes)
 lˈɑŋɡɑz		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑŋɡɑz > lˈɑŋɡɑ	Loss of word final /-z/ suffix
@@ -3095,13 +3095,15 @@ hˈɒːz		Final form
 	>Mecklenburgisch-Vorpommersch: */hˈɒːtn̩/ - /hˈaːtn̩/ <haten> [-1]
 xˈɑtɑːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-xˈɑtɑːnɑ̃ > xˈɑtɑnɑ̃	Long vowels are shortened in unstressed syllables
-xˈɑtɑnɑ̃ > xˈɑtɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xˈɑtɑn > hˈɑtɑn	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE LOW GERMAN
-hˈɑtɑn > hˈɑtən	Unstressed vowels reduce to /ə/
+xˈɑtɑːnɑ̃ > xˈɑtɛːnɑ̃	Unstressed /ɑː/ > /ɛː/ [UNCERTAIN]
+xˈɑtɛːnɑ̃ > xˈɑtɛːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+xˈɑtɛːn > hˈɑtɛːn	/x/ > /h/ except before obstruents or word-finally
+STAGE 2: LATE WEST GERMANIC
+hˈɑtɛːn > hˈɑtɔːn	-ōn/-ēn verb infinitive endings merge to -ōn
+STAGE 3: MIDDLE LOW GERMAN
+hˈɑtɔːn > hˈɑtən	Unstressed vowels reduce to /ə/
 hˈɑtən > hˈɑɑ̯tən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-STAGE 3: EAST LOW GERMAN
+STAGE 4: EAST LOW GERMAN
 hˈɑɑ̯tən > hˈɑɑ̯tn̩	/ən/ reduces to /-n/
 hˈɑɑ̯tn̩ > hˈɑːtn̩	Monophthongization: /V(ː)V̯/ -> /Vː/
 hˈɑːtn̩ > hˈɒːtn̩	/ɑː/ > /ɒː/
@@ -3687,19 +3689,21 @@ fˈul > fˈʊl	Short vowels laxen and/or lower
 fˈʊl		Final form
 
 <Proto-Germanic "follow": /ɸˈulɣɑːnɑ̃/ <fulgāną>
-	>Mecklenburgisch-Vorpommersch: /fˈɔlɡŋ̩/ <folgen> (9 changes)
+	>Mecklenburgisch-Vorpommersch: /fˈɔlɡŋ̩/ <folgen> (10 changes)
 ɸˈulɣɑːnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈulɣɑːnɑ̃ > ɸˈolɣɑːnɑ̃	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
 STAGE 2: WEST GERMANIC
-ɸˈolɣɑːnɑ̃ > ɸˈolɣɑnɑ̃	Long vowels are shortened in unstressed syllables
-ɸˈolɣɑnɑ̃ > ɸˈolɣɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-ɸˈolɣɑn > fˈolɣɑn	/ɸ/ > /f/
-STAGE 3: OLD SAXON
-fˈolɣɑn > fˈɔlɣɑn	Short /o/ > /ɔ/
-STAGE 4: MIDDLE LOW GERMAN
-fˈɔlɣɑn > fˈɔlɣən	Unstressed vowels reduce to /ə/
-STAGE 5: EAST LOW GERMAN
+ɸˈolɣɑːnɑ̃ > ɸˈolɣɛːnɑ̃	Unstressed /ɑː/ > /ɛː/ [UNCERTAIN]
+ɸˈolɣɛːnɑ̃ > ɸˈolɣɛːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+ɸˈolɣɛːn > fˈolɣɛːn	/ɸ/ > /f/
+STAGE 3: LATE WEST GERMANIC
+fˈolɣɛːn > fˈolɣɔːn	-ōn/-ēn verb infinitive endings merge to -ōn
+STAGE 4: OLD SAXON
+fˈolɣɔːn > fˈɔlɣɔːn	Short /o/ > /ɔ/
+STAGE 5: MIDDLE LOW GERMAN
+fˈɔlɣɔːn > fˈɔlɣən	Unstressed vowels reduce to /ə/
+STAGE 6: EAST LOW GERMAN
 fˈɔlɣən > fˈɔlɣn̩	/ən/ reduces to /-n/
 fˈɔlɣn̩ > fˈɔlɡn̩	/ɣ/ > /ɡ/ before nasals
 fˈɔlɡn̩ > fˈɔlɡŋ̩	/-(e)n/ > /-ŋ/ following velars
@@ -4497,15 +4501,13 @@ dˈɑt > dˈat	Short vowels laxen and/or lower
 dˈat		Final form
 
 <Proto-Germanic "thank": /θˈɑŋkɔːnɑ̃/ <þankōną>
-	>Mecklenburgisch-Vorpommersch: /dˈaŋkŋ̩/ <danken> (8 changes)
+	>Mecklenburgisch-Vorpommersch: /dˈaŋkŋ̩/ <danken> (6 changes)
 θˈɑŋkɔːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
-θˈɑŋkɔːnɑ̃ > θˈɑŋkɔnɑ̃	Long vowels are shortened in unstressed syllables
-θˈɑŋkɔnɑ̃ > θˈɑŋkɔn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-θˈɑŋkɔn > θˈɑŋkɑn	Unstressed /ɔ/ > /ɑ/
+θˈɑŋkɔːnɑ̃ > θˈɑŋkɔːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: MIDDLE LOW GERMAN
-θˈɑŋkɑn > dˈɑŋkɑn	/θ, ð/ > /d/
-dˈɑŋkɑn > dˈɑŋkən	Unstressed vowels reduce to /ə/
+θˈɑŋkɔːn > dˈɑŋkɔːn	/θ, ð/ > /d/
+dˈɑŋkɔːn > dˈɑŋkən	Unstressed vowels reduce to /ə/
 STAGE 3: EAST LOW GERMAN
 dˈɑŋkən > dˈɑŋkn̩	/ən/ reduces to /-n/
 dˈɑŋkn̩ > dˈaŋkn̩	Short vowels laxen and/or lower

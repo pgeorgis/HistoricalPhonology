@@ -43,7 +43,8 @@ def toOldSaxon(word, **kwargs):
     word.sub('ɑ̃ː', 'ɔ̃ː')
 
     # Unstressed long vowels shortened
-    word.sub(rf'(?<![ˈ̯])([{VOWELS}])ː', r'\1', description='Unstressed long vowels shortened')
+    if not word.is_pos(VERB_TAG):
+        word.sub(rf'(?<![ˈ̯])([{VOWELS}])ː', r'\1', description='Unstressed long vowels shortened')
 
     # Loss of /-u/ suffix (seemingly only after coronals/dentals?)
     word.sub(rf'([{VOWELS}].*[tdθð])uː?$', r'\1', description='Loss of /-u/ suffix')

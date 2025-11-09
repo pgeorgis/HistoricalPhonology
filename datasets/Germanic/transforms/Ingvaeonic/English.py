@@ -23,12 +23,6 @@ def toOldEnglish(word, **kwargs):
         description='Initial /kʷ/ > /kw/, else > /k/'
     )
 
-    word.modify_rule(
-        id='Germanic umlaut',
-        add_patterns=[rf'ɑ(?=ː?[{CONSONANTS}]*(i(?!̯)|j))'],
-        add_repls=['æ'],
-    )
-
     # (roughly northern) Anglian (Mercian + Northumbrian) and Scots
     if word.in_region(Anglia, Scotland):
         word.sub('æː', 'ɛː', description='Anglian and Scots: /æː/ > /ɛː/')
@@ -36,15 +30,15 @@ def toOldEnglish(word, **kwargs):
     # Old English i-mutation (continuation of Germanic umlaut):
     # /æɑ̯, eo̯/ > /iy̯/ (later > /yː/)
     # /e/ > /i/
-    word.modify_rule(
-        id='Germanic umlaut',
-        new_id='Old English i-mutation',
-        add_patterns=[
+    word.set_rule(
+        patterns=[
             '(æɑ̯|eo̯)(?=[{consonants}]*(i(?!̯)|j))',
             '(æːɑ̯|eːo̯)(?=[{consonants}]*(i(?!̯)|j))',
             'e(?=([{consonants}]*i(?!̯))|([{consonants}]+j))'],
-        add_repls=['iy̯', 'iːy̯', 'i'],
-        immediate=True
+        repls=['iy̯', 'iːy̯', 'i'],
+        immediate=True,
+        id='Old English i-mutation',
+        description='Old English i-mutation: /æ(ː)ɑ̯~e(ː)o̯, e/ > /i(ː)y̯, i/',
     )
 
     # /iu̯/ > /iy̯/
@@ -65,11 +59,6 @@ def toOldEnglish(word, **kwargs):
         description='Resulting final clusters resolved'
     )
 
-    # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
-    word.sub(rf'æ(?=[{CONSONANTS}]*([ɑoɔuʊ]))', 'ɑ',
-             exception=[rf'ɑ([{CONSONANTS}])\1'],
-             description='Old English /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable')
-
     # Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels and /j/
     word.multisub(
         patterns=[
@@ -85,6 +74,16 @@ def toOldEnglish(word, **kwargs):
         description='Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels'
     )
 
+    # Verbal infinitives: /iɑn, ɛːn/ > /ɑn, iɑn/
+    if VERB_TAG in word.pos:
+        word.sub('iɑn$', 'ɑn', description='Verbal infinitives: /-iɑn/ > /-ɑn/')
+        word.sub('[ɛɔ]n$', 'iɑn', description='Verbal infinitives: /-ɛn, -ɔn/ > /-iɑn/')
+
+    # /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable (except before a geminate)
+    word.sub(rf'æ(?=[{CONSONANTS}]*(i?[ɑoɔuʊ]))', 'ɑ',
+             exception=[rf'ɑ([{CONSONANTS}])\1'],
+             description='Old English /ɑ/-restoration: /æ/ backs to /ɑ/ when a back vowel follows in the next syllable')
+
     # /ʝʝ/ > /ʤʤ/
     if not word.in_region(Anglia):
         word.multisub(
@@ -93,10 +92,6 @@ def toOldEnglish(word, **kwargs):
             description=' /ʝʝ/ > /ʤ(ʤ)/')
     else:
         word.sub('ʝʝ[æei]?$', 'ʤ', description='Anglian: /ʝʝ/ > /ʤ/ word finally only')
-
-    # Verbs: /iɑn/ > /ɑn/
-    if VERB_TAG in word.pos:
-        word.sub('iɑn$', 'ɑn', description='Verbs: /iɑn/ > /ɑn/')
 
     # Denasalization of vowels
     word.sub('̃', '', description='Vowel denasalization')
@@ -174,6 +169,7 @@ def toOldEnglish(word, **kwargs):
                   r'(?<!ˈ)[ɑo]ː?(?!̯)'
                   ],
         repls=[r'e', r'ɑ'],
+        exception=['eɑ'],
         description='Unstressed vowel reduction'
     )
     # Unstressed /e/ in post-tonic unstressed syllable > /o/ if back vowel in previous syllable
@@ -198,7 +194,7 @@ def toOldEnglish(word, **kwargs):
     )
     # Hiatus resolution
     word.multisub(
-        patterns=['eu', '[ɑæ]ː?ɑ(?!̯)', rf'([{VOWELS}]ː?)([{VOWELS}])(?!̯)'],
+        patterns=['eu', '[ɑæ]ː?ɑ(?!̯)', rf'([{VOWELS}]ː?)(?<!i)([{VOWELS}])(?!̯)'],
         repls=['iːy̯', 'æːɑ̯', r'\1'],
         description='Hiatus resolution'
     )
@@ -263,7 +259,12 @@ def toMiddleEnglish(word, pos='', **kwargs):
         word.sub('θ', 'ð', description='/θ/ > /ð/ in pronouns')
 
     # Lengthening of stressed short vowels in open syllables
-    word.sub_syl(rf'ˈ([{VOWELS}])$', r'ˈ\1ː', syl_type='OPEN', description='Lengthening of stressed short vowels in open syllables')
+    word.multisub(
+        patterns=['ˈɑ$', rf'ˈ([{VOWELS}])$'],
+        repls=['ˈaː', r'ˈ\1ː'],
+        syl_type='OPEN',
+        description='Lengthening of stressed short vowels in open syllables'
+    )
 
     # Loss of gemination
     word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
@@ -296,7 +297,11 @@ def toMiddleEnglish(word, pos='', **kwargs):
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ > /i(ː)/')
 
     # Most unstressed vowels reduced to schwa
-    word.sub(rf'(?<!ˈ)[{VOWELS}]ː?(?!̯)', r'ə', description='Unstressed vowels reduced to schwa')
+    word.multisub(
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!̯)', r'ə+'],
+        repls=[r'ə', 'ə'],
+        description='Unstressed vowels reduced to schwa'
+    )
     
     return word
 
@@ -495,6 +500,9 @@ def toScots(word, pos='', **kwargs):
 
     # Short /a/ merged with /ɑ/
     word.sub(r'[aɑ](?!ː)', 'a', description='Short /a/ merged with /ɑ/')
+    
+    # /æ/ > /e/
+    word.sub('æ', 'e')
 
     # /l~ɫ/ > /w/ in syllable coda before another consonant
     word.sub_syl(rf'([{VOWELS}][^wlɡ]*)[lɫ]+(?=[^ˈ{VOWELS}]|$)',

@@ -267,9 +267,10 @@ def toOldHighGerman(word, **kwargs):
         word.sub_syl(fr'ɛ(?=l[{CONSONANTS}])', 'i', syl_type='CLOSED', description='/e/ > /i/ before tautosyllabic /lC/', uncertain=True)
     
     # Unstressed long vowels are shortened
-    word.sub(rf'(?<!ˈ)([{VOWELS}])ː(?!(.̯)|[̯̃])', r'\1', description='Unstressed long vowels are shortened')
+    if not word.is_pos(VERB_TAG):
+        word.sub(rf'(?<!ˈ)([{VOWELS}])ː(?!(.̯)|[̯̃])', r'\1', description='Unstressed long vowels are shortened')
     # Short /ɔ/ merged with /o/
-    word.sub('ɔ(?!ː)', 'o', description='Short /ɔ/ merged with /o/')
+    word.sub('ɔ', 'o', description='/ɔ/ merged with /o/')
 
     # Short /æ/ > /e/
     word.sub('æ(?!ː)', 'e', description='Short /æ/ > /e/')

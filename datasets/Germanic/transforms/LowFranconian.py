@@ -1,4 +1,4 @@
-from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap
+from datasets.Germanic.transforms.CommonGermanic import GermanicDevoiceMap, MonosyllabicLengtheningBeforeLenisConsonant
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
 from datasets.Germanic.transforms.Ingvaeonic.English import MiddleEnglish
@@ -103,12 +103,6 @@ def toOldFrankish(word, **kwargs):
 def toMeuseRhenish(word, **kwargs):
     word.set_stage('Old East Low Franconian')
 
-    # Elision of intertonic unstressed vowels
-    word.sub(fr'([{VOWELS}][̃ː]*([{VOWELS}]̯)?[{CONSONANTS}]+)([{VOWELS}])([{CONSONANTS}]*[{VOWELS}][ː̃]*)(?!̯)',
-             r'\1\4',
-             exception=[f'[{CONSONANTS}]{3,}'],
-             description='Elision of intertonic unstressed vowels')
-
     # /ɔː/ > /uo̯/
     word.sub('ɔː', 'uo̯', description='/ɔː/ > /uo̯/')
 
@@ -131,6 +125,12 @@ def toMeuseRhenish(word, **kwargs):
         repls=['æ', 'ø', 'y', 'iu̯', 'øy̯', 'yø̯'],
         description='East Low Franconian umlaut: /ɑ, o, u, ou̯~ɑu̯, uo̯/ > /æ, ø, y, øy̯, yø̯/ when /i/ or /j/ follow in the next syllable'
     )
+
+    # Elision of intertonic unstressed vowels
+    word.sub(fr'([{VOWELS}][̃ː]*([{VOWELS}]̯)?[{CONSONANTS}]+)([{VOWELS}])([{CONSONANTS}]*[{VOWELS}][ː̃]*)(?!̯)',
+             r'\1\4',
+             exception=[f'[{CONSONANTS}]{3,}'],
+             description='Elision of intertonic unstressed vowels')
 
     # /j/ is lost following two consonants
     word.sub(rf'(?<=[{CONSONANTS}])([{CONSONANTS}])j', r'\1', description='/j/ is lost following two consonants')
@@ -156,9 +156,6 @@ def toMeuseRhenish(word, **kwargs):
     # /ɑː/ > /ɒː/
     word.sub('ɑː', 'ɒː')
 
-    # Dental fricatives /θ, ð/ merged with /d/
-    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
-    
     # /sk/ > /ʃ/ [uncertain when]
     word.sub('sk', 'ʃ', uncertain=True)
 
@@ -189,8 +186,22 @@ def toMeuseRhenish(word, **kwargs):
         devoice_dict=word.devoice_map,
         description='Final obstruent devoicing')
 
+    # Short vowels in stressed open syllables become long
+    word.sub_syl(rf'(ˈ[{VOWELS}])(?![ː̯]|.̯)', r'\1ː', syl_type='OPEN', description='Short vowels in stressed open syllables become long')
+
+    # Vowels lengthen in monosyllabic words ending in a lenis consonant
+    # Not in Low Rhenish
+    if not word.in_region(NorthRhine):
+        word = MonosyllabicLengtheningBeforeLenisConsonant(
+            word,
+            description="Vowels lengthen in monosyllabic words ending in a lenis consonant"
+        )
+
     # Loss of gemination
     word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
+
+    # Dental fricatives /θ, ð/ merged with /d/
+    word.sub('[θð]', 'd', description='Dental fricatives /θ, ð/ merged with /d/')
 
     # Lengthening of (non-low?) vowels before /r/ + dental consonant (shared with Limburgish and Low German) # TODO make to areal feature?
     word.sub(rf'([oɔuʊyʏiɪeɛøœ])r([tdn])', r'\1ːr\2', description='Lengthening of vowels before /r/ + dental consonant')
@@ -227,13 +238,19 @@ def toMeuseRhenish(word, **kwargs):
 
     # /ɔu̯/ > /oː/ > /u/ before dental consonants
     if word.in_region(NorthRhine):
+        # Low Rhenish
         word.sub('ɔu̯(?=[tdnsz])', 'oː', uncertain=True, description='/ɔu̯/ > /oː/ before dental consonants')
     else: # Limburg:
         # /ɔu̯/ > /u/ before dental consonants (any in-between steps?)
         word.sub('ɔu̯(?=[tdnsz])', 'u', uncertain=True, description='/ɔu̯/ > /oː/ > /u/ before dental consonants')
-    # Low Rhenish
     # /ɔu̯/ > /ɔː/ elsewhere
     word.sub('ɔu̯', 'ɔː', description='/ɔu̯/ > /ɔː/')
+    # /ɑ/ lengthens before /ld/
+    word.sub(fr'ɑ(?=ld)', r'ɑː', description='/ɑ/ lengthens before /ld/')
+    if word.in_region(NorthRhine):
+        word.sub('ɑːl', 'ɔːl', description='/ɑː/ > /ɔː/ before /l/')
+        # /ɒː/ > /oː/
+        word.sub('ɒː', 'oː')
 
     # Intervocalic /d/ > /ð/
     word.set_rule(
@@ -268,6 +285,9 @@ def toMeuseRhenish(word, **kwargs):
     #  /t/ lost following another obstruent in coda
     word.sub_syl(rf'({[OBSTRUENTS]})t$', r'\1', description='/t/ lost following another obstruent in coda')
 
+    # /ɑː/ > /aː/
+    word.sub('ɑː', 'aː')
+
     # Short vowels lower/laxen
     word.multisub(
         patterns=[rf'i(?![ː̯]|.̯)',
@@ -284,6 +304,16 @@ def toMeuseRhenish(word, **kwargs):
     if word.in_region(NorthRhine):
         word.sub('ɪ', 'e')
         word.sub(rf'eː(?![rʀ][tdn])', 'iː')
+        
+        # /æ/ > /ɛ/
+        word.sub('æ', 'ɛ')
+
+    # Unstressed vowels reduce to /ə/
+    word.set_rule(
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+'],
+        repls=[r'ə', 'ə'],
+        exception=['əŋ(ɡ̊?)?$'], # <ing> suffix does not reduce
+        description='Unstressed vowels reduce to /ə/')
 
     return word
 

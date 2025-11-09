@@ -2,7 +2,7 @@ from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
 from datasets.Germanic.transforms.regions import NorthSea
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, NASALS,
-                                NOUN_TAG, PLURAL_TAG, VERB_TAG, VOWELS)
+                                NOUN_TAG, PLOSIVES, PLURAL_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
 
 
@@ -30,7 +30,7 @@ def i_suffixLoss(word):
     # Loss of /-i/ suffix from singular nouns (except if preceded by fricative or approximant, or two consonants)
     if NOUN_TAG in word.pos and PLURAL_TAG not in word.morph:
         word.sub(rf'(.+)(?<![ˈszʃfvxɣrlw])i$', r'\1',
-                exception=[rf'[^{VOWELS}ː̯rlx][{CONSONANTS}]$'],
+                exception=[rf'[{PLOSIVES}][{CONSONANTS}]$'],
                 description='Loss of /-i/ suffix from singular nouns'
     )
     return word

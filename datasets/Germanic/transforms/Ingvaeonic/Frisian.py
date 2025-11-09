@@ -636,8 +636,8 @@ def toModernNorthFrisian(word, **kwargs):
             etyma=[
                 "xrˈiŋɡɑz", # RING
             ],
-            patterns=['ʁ', 'ˀ'],
-            repls=['ʀ', ''],
+            patterns=['ʁ', 'ˀ', 'e(?!ː)'],
+            repls=['ʀ', '', 'ɛ'],
             source=SouthJutlandic,
             description="Borrowed from Danish/Jutlandic"
         ) 

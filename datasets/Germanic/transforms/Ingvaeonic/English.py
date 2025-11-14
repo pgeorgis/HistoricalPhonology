@@ -5,8 +5,8 @@ from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import OldEastNors
 from datasets.Germanic.transforms.regions import (America, Anglia, Canada,
                                                   NorthSea, Scotland)
 from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
-                                NOUN_TAG, OBSTRUENTS, PRONOUN_TAG, VERB_TAG,
-                                VOWELS)
+                                NOUN_TAG, OBSTRUENTS, PLURAL_TAG, PRONOUN_TAG,
+                                VOICELESS_CONSONANTS, VERB_TAG, VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import degeminate
@@ -202,6 +202,15 @@ def toOldEnglish(word, **kwargs):
     # Word-final /iː/ > /eːo̯/
     word.sub('iː$', 'eːo̯', description='Word-final /iː/ > /eːo̯/', uncertain=True)
 
+    # Umlauted plurals lose plural suffix (unsure of timing)
+    if word.is_pos(NOUN_TAG) and word.is_morph(PLURAL_TAG):
+        word.if_inhistory(
+            hist_patterns=[rf'[ɑɔou][ː̃]*[{CONSONANTS}]*i$'],
+            stage="North Sea Germanic",
+            patterns=[rf'([æœøye][ː̃]*[{CONSONANTS}]*)[ie]$'],
+            repls=[r'\1'],
+            description='Umlauted plurals lose plural suffix'
+        )
     word.end_rule(id='Old English i-mutation')
 
     return word
@@ -263,8 +272,18 @@ def toMiddleEnglish(word, pos='', **kwargs):
         patterns=['ˈɑ$', rf'ˈ([{VOWELS}])$'],
         repls=['ˈaː', r'ˈ\1ː'],
         syl_type='OPEN',
+        illegal_onset=['rj'],
         description='Lengthening of stressed short vowels in open syllables'
     )
+
+    # Plural suffix shifts from <-(e)n>/<-e> to <-(e)s>
+    # from Old English accusative plural
+    if word.is_pos(NOUN_TAG) and word.is_morph(PLURAL_TAG):
+        word.multisub(
+            patterns=[rf'([{VOWELS}]ː?)?n$', f'(?<![{VOICELESS_CONSONANTS}])ə$'],
+            repls=[r'\1z', 'z'],
+            description='Plural suffix shifts from <-(e)n>/<-e> to <-(e)s>'
+        )
 
     # Loss of gemination
     word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
@@ -296,6 +315,9 @@ def toMiddleEnglish(word, pos='', **kwargs):
     word.sub(r'ˈø(ː)?', r'ˈe\1', description='Stressed /ø(ː)/ > /e(ː)/') # happens again, separate from Old English
     word.sub(r'ˈy(ː)?', r'ˈi\1', description='Stressed /y(ː)/ > /i(ː)/')
 
+    # /e(ː)w/ > /iu̯/
+    word.sub(r'e(ː)?w', r'iu̯', description='/e(ː)w/ > /iu̯/', uncertain=True)
+
     # Most unstressed vowels reduced to schwa
     word.multisub(
         patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!̯)', r'ə+'],
@@ -313,22 +335,42 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
     if VERB_TAG in word.pos:
         word.sub('ən$', 'ə', description='Verbal /-ən/ suffix reduces to /-ə/')
 
-    # Loss of word-final schwa
+    # Fricative devoicing rules end, except for /θ~ð/
+    word.end_rule(id='Intervocalic fricative voicing')
     word.end_rule("/z/ final devoicing")
+    word.set_rule(
+        patterns=[rf'([{VOWELS}][̯̃ː]*r?)θ(?=ˈ?[{VOWELS}])', 'ð$'],
+        repls=[r'\1ð', 'θ'],
+        id='Dental fricative voicing alternation',
+        description='Dental fricative voicing alternation'
+    )
+    # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')
+    # (subsequent) Word-final /j/ vocalizes to /i/
+    word.multisub(
+        patterns=['j$', 'iː?i$'],
+        repls=['i', 'iː'],
+        description='Word-final /j/ vocalizes to /i/'
+    )
 
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
     if not word.in_region(Scotland):
         word.sub(r'(?<!r)ː?[xçɣ][̥̊]?', 'ː', description='Loss of velar fricative /ɣ~x~ç/ > ∅ with compensatory lengthening')
+        # /ɣ/ > /f~w/
+        #word.sub('rɣ', 'rw')
+        word.sub('ɣ', 'f')
     else: # Scots / Scotland
         # /ç/ only lost word-finally
         word.sub('ç$', '', description='/ç/ lost word-finally')
 
+        # /ɣ/ > /w/
+        word.sub('ɣ', 'w')
+
     # Great Vowel Shift, stage 1: c.1400-1500
     word.multisub(
-        patterns=['iː(?!.̯)', 'eː(?!.̯)', 'ɛː(?!.̯)', 'aː(?!.̯)', 'æj', 'uː(?!.̯)', 'oː(?!.̯)', 'ɔu̯', 'ɑu̯', '[ei]u̯', 'ɛu̯'],
-        repls=['iɪ̯', 'iː', 'eː', 'æː', 'æːi̯', 'ʊu̯', 'uː', 'ou̯', 'ɔːʊ̯', 'i̯uː', 'eːu̯'],
+        patterns=['iː(?!.̯)', 'eː(?!.̯)', 'ɛː(?!.̯)', 'aː(?!.̯)', 'æj', 'uː(?!.̯)', 'oː(?!.̯)', 'ɔu̯', 'ɑu̯', 'ˈ[ei]u̯', 'ɛu̯'],
+        repls=['iɪ̯', 'iː', 'eː', 'æː', 'æːi̯', 'ʊu̯', 'uː', 'ou̯', 'ɔːʊ̯', 'i̯ˈuː', 'eːu̯'],
         description='Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/'
     )
 
@@ -343,6 +385,9 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
 
 def toModernEnglish(word, pos='', **kwargs):
     word.set_stage('Early Modern English')
+
+    # Initial /kn/ > /n/
+    word.sub('^kn', 'n', description='Initial /kn/ > /n/')
 
     # Allophonic aspiration of voiceless stops before stressed syllables (when?)
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
@@ -367,22 +412,22 @@ def toModernEnglish(word, pos='', **kwargs):
 
     # Great Vowel Shift, stage 3: c.1550-1600
     word.multisub(
-        patterns=['æː(?!.̯)', 'ɛːi̯', 'ʊu̯', 'ɔːʊ̯', 'iu̯', 'a(?!(.?̯)|ː)', 'o(?!(.?̯)|ː)', 'ʊ(?!̯|ː)'],
-        repls=['ɛː', 'ɛː', 'əu̯', 'ɔː', 'i̯uː', 'æ', 'ɔ', 'ɤ'],
+        patterns=['æː(?!.̯)', 'ɛːi̯', 'ʊu̯', 'ɔːʊ̯', r'(ˈ)?(iu̯|iː?w)', 'a(?!(.?̯)|ː|r)', 'o(?!(.?̯)|ː)', 'ʊ(?!̯|ː)'],
+        repls=['ɛː', 'ɛː', 'əu̯', 'ɔː', r'i̯\1uː', 'æ', 'ɔ', 'ɤ'],
         description='Great Vowel Shift (c.1550-1600): /æː~ɛːi̯, ʊu̯, ɔːʊ̯, iu̯, a, o, ʊ/ > /ɛː, əu̯, ɔː, i̯uː, æ, ɔ, ɤ/'
     )
 
     word.set_stage('Modern English')
     # Modern English vowel shift, stage 4 (numbering cont'd from Great Vowel Shift): c.1600-1700
     word.multisub(
-        patterns=['iɪ̯', 'eː(?!.̯)', 'ou̯', 'i̯uː'],
-        repls=['əɪ̯', 'iː', 'oː', 'juː'],
+        patterns=['iɪ̯', 'eː(?!.̯)', 'ou̯', r'i̯(ˈ)?uː'],
+        repls=['əɪ̯', 'iː', 'oː', r'j\1uː'],
         description='Modern English vowel shift (c.1600-1700): /iɪ̯, eː, ou̯, i̯uː/ > /əɪ̯, iː, oː, juː/'
     )
 
     # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
     word.multisub(
-        patterns=['əɪ̯j?', 'ɛːj?(?!.̯)', 'əu̯w?', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eːj?(?!.̯)'],
+        patterns=['əɪ̯j?', 'ɛːj?(?!.̯|[rɹ])', 'əu̯w?', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eːj?(?!.̯)'],
         repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
         description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
     )
@@ -396,6 +441,9 @@ def toModernEnglish(word, pos='', **kwargs):
     # /r/ becomes alveolar approximant /ɹ/
     word.sub('r', 'ɹ')
     
+    # /a/ > /ɑ/ before /ɹ/
+    word.sub('a(?=ɹ)', 'ɑ', description='/a/ > /ɑ/ before /ɹ/')
+    
     # Regional variants beyond 1850
     if word.in_region(America):
         return toAmericanEnglish(word, **kwargs)
@@ -404,7 +452,7 @@ def toModernEnglish(word, pos='', **kwargs):
 
 
 def toBritishEnglish(word, pos='', **kwargs):
-    word.set_stage('British English')
+    word.set_stage('Standard British English')
 
     # /ʍ/ merged with /w/
     word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
@@ -413,7 +461,8 @@ def toBritishEnglish(word, pos='', **kwargs):
     word.sub('oːu̯', 'oʊ̯')
 
     # /ɔ/ > /ɒ/
-    word.sub('ɔ(?!.̯|ː)', 'ɒ')
+    # not before tautosyllabic <r>
+    word.sub_syl('ɔ(?!.̯|ː|ɹ)', 'ɒ', description='/ɔ/ > /ɒ/')
     # /oː/ > /ɔː/
     word.sub('oː', 'ɔː')
 
@@ -425,18 +474,27 @@ def toBritishEnglish(word, pos='', **kwargs):
 
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=[rf'([{VOWELS}]ː)ɹ', r'əɹ', '[ʌɐɛ]ɹ', rf'([{VOWELS}])ɹ', r'(?<=̯)ɹ'],
-        repls=[r'\1əɹ', r'ə', 'ɜː', r'\1ː', r''],
-        description='/ɹ/ lost post-vocalically and causes compensatory lengthening of stressed vowels')
-
+        patterns=[rf'([{VOWELS}]ː)ɹ', r'əɹ', 'ˈ[ʌɐɛ]ɹ', rf'(ˈ[{VOWELS}])ɹ', 'ɛɹ', r'(?<=̯)ɹ'],
+        repls=[r'\1əɹ', r'ə', 'ˈɜː', r'\1ː', 'ə', r''],
+        syl_type='CLOSED',
+        description='/ɹ/ lost in syllable coda, causing compensatory lengthening of stressed vowels')
+    # Resolution of vowel combinations resulting from loss of postvocalic <r>
+    # /iːə, ɛːə/ > /ɪə̯, ɛə̯/
+    word.sub('ˈiːə', 'ˈɪə̯', description='/iːə/ > /ɪə̯/')
+    word.sub('ˈɛːə', 'ˈɛə̯', description='/ɛːə/ > /ɛə̯/')
+    word.sub('ˈəʊ̯ə', 'ˈɔː')
     return word
 
 
 def toAmericanEnglish(word, **kwargs):
-    word.set_stage('American English')
+    word.set_stage('General American English')
 
     # /ʍ/ merged with /w/
     word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
+
+    # /j/ lost after sonorants (/n, l, ɹ/)
+    # e.g. new, lewd vs. few
+    word.sub(r'(?<=[nlɫɹ])j', '', description='/j/ lost after sonorants')
 
     # /oːu̯/ > /oʊ̯/ (c. 1850-1900)
     word.sub('oːu̯', 'oʊ̯')
@@ -444,15 +502,16 @@ def toAmericanEnglish(word, **kwargs):
     # /oː/ > /ɔː/
     word.sub('oː', 'ɔː')
 
-    # Long vowels are shortened
-    word.sub('ː', '', description='Long vowels are shortened')
-
     # /ɛɹ/ > /ɝ/ within a syllable
     word.multisub(
         patterns=['ˈɛɹ', '[ɛə]ɹ'],
         repls=['ˈɝ', 'ɚ'],
-        description='/ɛɹ/ > /ɝ~ɚ/ə'
+        syl_type='CLOSED',
+        description='/ɛɹ/ > /ɝ~ɚ/'
     )
+
+    # Long vowels are shortened
+    word.sub('ː', '', description='Long vowels are shortened')
 
     # /l/ darkens to /ɫ/ except word-initially and in pre-tonic position
     word.sub('(?<!^)l(?!ˈ)', 'ɫ', description='/l/ darkens to /ɫ/ except word-initially and in pre-tonic position')

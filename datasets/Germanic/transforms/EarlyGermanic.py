@@ -94,6 +94,9 @@ def toWestGermanic(word, **kwargs):
     # /zw, ðw/ > /ww/
     word.sub(r'[zð]w', 'ww', description='/zw, ðw/ > /ww/')
 
+    # /ew/ > /eu̯/
+    word.sub('ew(?!u)', 'eu̯', description='/ew/ > /eu̯/')
+
     # /x/ > /h/ except before obstruents
     word.multisub(
         patterns=['^xʷ', f'xʷ?(?![{OBSTRUENTS}]|$)'], 

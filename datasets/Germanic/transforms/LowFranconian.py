@@ -356,12 +356,11 @@ def toOldDutch(word, **kwargs):
     # /ɑː/ > /aː/
     word.sub('ɑː', 'aː')
     
-    # /ew/ > /io̯~iu̯/
-    word.multisub(
-        patterns=['ew(?=w)', 'ew'],
-        repls=['iu̯', 'io̯'],
-        description='/ew/ > /io̯~iu̯/'
-    )
+    # /eu̯/ > /iu̯/ before /w/
+    word.sub('eu̯(?=w)', 'iu̯', description='/eu̯/ > /iu̯/ before /w/')
+    
+    # /ew/ > /io̯/
+    word.sub('ew', 'io̯', description='/ew/ > /iu̯/')
 
     # Diphthong shifts: /ɑi̯, ɑu̯, eu̯/ > /ei̯, ɔu̯, io̯/
     word.multisub(

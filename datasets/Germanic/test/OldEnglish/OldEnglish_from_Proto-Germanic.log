@@ -1,9 +1,9 @@
-Proto-Germanic > Old English: 66.3% [207/312]
+Proto-Germanic > Old English: 67.9% [212/312]
 Average 5.0 innovations
 
-Old English phones: 28 consonants, 30 vowels
+Old English phones: 28 consonants, 29 vowels
 Consonants: b, d, f, h, j, k, l, m, n, n̩, p, r, s, t, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʤ, ʧ, θ
-Vowels: a, e, eo̯, i, iː, iːy̯, o, u, æːɑ̯, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː
+Vowels: a, e, eo̯, i, iː, iːy̯, o, u, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
 	>Old English: /blˈæd/ <blæd> (3 changes)
@@ -63,14 +63,15 @@ brˈeu̯st > brˈeo̯st	Diphthong height harmonization
 brˈeo̯st		Final form
 
 <Proto-Germanic "brew": /brˈewwɑnɑ̃/ <brewwaną>
-	>Old English: */brˈeo̯wwɑn/ - /brˈeːo̯wɑn/ <brēowan> [-2]
+	>Old English: /brˈeːo̯wɑn/ <brēowan> (4 changes)
 brˈewwɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 brˈewwɑnɑ̃ > brˈewwɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+brˈewwɑn > brˈeu̯wɑn	/ew/ > /eu̯/
 STAGE 2: OLD ENGLISH
-brˈewwɑn > brˈeu̯wwɑn	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-brˈeu̯wwɑn > brˈeo̯wwɑn	Diphthong height harmonization
-brˈeo̯wwɑn		Final form
+brˈeu̯wɑn > brˈeo̯wɑn	Diphthong height harmonization
+brˈeo̯wɑn > brˈeːo̯wɑn	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+brˈeːo̯wɑn		Final form
 
 <Proto-Germanic "bridge": /brˈuɣjɔ̃ː/ <brugjǭ>
 	>Old English: /brˈyʤ/ <bryċġ> (9 changes)
@@ -541,15 +542,15 @@ jˈæːu̯r > jˈæːɑ̯r	Diphthong height harmonization
 jˈæːɑ̯r		Final form
 
 <Proto-Germanic "knee": /knˈewɑ̃/ <knewą>
-	>Old English: /knˈeːo̯w/ <cnēow> (4 changes)
+	>Old English: /knˈeːo̯/ <cnēo> (4 changes)
 knˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 knˈewɑ̃ > knˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+knˈew > knˈeu̯	/ew/ > /eu̯/
 STAGE 2: OLD ENGLISH
-knˈew > knˈeu̯w	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-knˈeu̯w > knˈeo̯w	Diphthong height harmonization
-knˈeo̯w > knˈeːo̯w	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
-knˈeːo̯w		Final form
+knˈeu̯ > knˈeo̯	Diphthong height harmonization
+knˈeo̯ > knˈeːo̯	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+knˈeːo̯		Final form
 
 <Proto-Germanic "knot": /knˈuttɔːː/ <knuttô>
 	>Old English: /knˈottɑ/ <cnotta> (3 changes)
@@ -903,7 +904,7 @@ mˈuːz̥ > mˈuːs	Fricatives voiced intervocalically /v, ð, z/, else voiceles
 mˈuːs		Final form
 
 <Proto-Germanic "mice": /mˈuːsiz/ <mūsiz>
-	>Old English: */mˈyːze/ - /mˈyːs/ <mȳs> [-2]
+	>Old English: /mˈyːs/ <mȳs> (7 changes)
 mˈuːsiz		Etymon
 STAGE 1: WEST GERMANIC
 mˈuːsiz > mˈuːsi	Loss of /-z/ suffix
@@ -912,7 +913,10 @@ STAGE 2: ANGLO-FRISIAN
 mˈuːzi > mˈyːzi	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
 STAGE 3: LATE OLD ENGLISH
 mˈyːzi > mˈyːze	Unstressed vowel reduction
-mˈyːze		Final form
+mˈyːze > mˈyːz	Umlauted plurals lose plural suffix
+mˈyːz > mˈyːz̥	/z/ surfaces as /z̥/ word-finally
+mˈyːz̥ > mˈyːs	Fricatives voiced intervocalically /v, ð, z/, else voiceless /f, θ, s/
+mˈyːs		Final form
 
 <Proto-Germanic "men": /mˈɑnniz/ <manniz>
 	>Old English: */mˈinne/ - /mˈenn/ <menn> [-2]
@@ -1791,15 +1795,15 @@ sˈoːl > sˈoːɫ	/l/ darkens in syllable coda
 sˈoːɫ		Final form
 
 <Proto-Germanic "tree": /trˈewɑ̃/ <trewą>
-	>Old English: /trˈeːo̯w/ <trēow> (4 changes)
+	>Old English: /trˈeːo̯/ <trēo> (4 changes)
 trˈewɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 trˈewɑ̃ > trˈew	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+trˈew > trˈeu̯	/ew/ > /eu̯/
 STAGE 2: OLD ENGLISH
-trˈew > trˈeu̯w	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-trˈeu̯w > trˈeo̯w	Diphthong height harmonization
-trˈeo̯w > trˈeːo̯w	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
-trˈeːo̯w		Final form
+trˈeu̯ > trˈeo̯	Diphthong height harmonization
+trˈeo̯ > trˈeːo̯	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+trˈeːo̯		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
 	>Old English: */twetˈijew/ - /twˈeːntij/ <twēntiġ> [-6]
@@ -2766,7 +2770,7 @@ STAGE 5: LATE OLD ENGLISH
 ɡˈoːs		Final form
 
 <Proto-Germanic "geese": /ɣˈɑnsiz/ <gansiz>
-	>Old English: */jˈeːze/ - /ɡˈeːs/ <gēs> [-3]
+	>Old English: */jˈeːs/ - /ɡˈeːs/ <gēs> [-1]
 ɣˈɑnsiz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑnsiz > ɣˈɑnsi	Loss of /-z/ suffix
@@ -2782,7 +2786,10 @@ STAGE 4: OLD ENGLISH
 ʝˈeːzi > jˈeːzi	/ʝ/ > /j/
 STAGE 5: LATE OLD ENGLISH
 jˈeːzi > jˈeːze	Unstressed vowel reduction
-jˈeːze		Final form
+jˈeːze > jˈeːz	Umlauted plurals lose plural suffix
+jˈeːz > jˈeːz̥	/z/ surfaces as /z̥/ word-finally
+jˈeːz̥ > jˈeːs	Fricatives voiced intervocalically /v, ð, z/, else voiceless /f, θ, s/
+jˈeːs		Final form
 
 <Proto-Germanic "yarn": /ɣˈɑrnɑ̃/ <garną>
 	>Old English: /jˈæɑ̯rn/ <ġearn> (6 changes)
@@ -2944,22 +2951,22 @@ fˈeo̯ld > fˈeo̯ɫd	/l/ darkens in syllable coda
 fˈeo̯ɫd		Final form
 
 <Proto-Germanic "four": /ɸˈeðwɔːr/ <fedwōr>
-	>Old English: */fˈeo̯wwor/ - /fˈeːo̯wer/ <fēower> [-3]
+	>Old English: /fˈeːo̯wer/ <fēower> (9 changes)
 ɸˈeðwɔːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈeðwɔːr > ɸˈeðwɔr	Long vowels are shortened in unstressed syllables
 ɸˈeðwɔr > ɸˈewwɔr	/zw, ðw/ > /ww/
-ɸˈewwɔr > fˈewwɔr	/ɸ/ > /f/
-fˈewwɔr > fˈewwɑr	Unstressed /ɔ/ > /ɑ/
+ɸˈewwɔr > ɸˈeu̯wɔr	/ew/ > /eu̯/
+ɸˈeu̯wɔr > fˈeu̯wɔr	/ɸ/ > /f/
+fˈeu̯wɔr > fˈeu̯wɑr	Unstressed /ɔ/ > /ɑ/
 STAGE 2: ANGLO-FRISIAN
-fˈewwɑr > fˈewwær	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+fˈeu̯wɑr > fˈeu̯wær	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 3: OLD ENGLISH
-fˈewwær > fˈeu̯wwær	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-fˈeu̯wwær > fˈeo̯wwær	Diphthong height harmonization
+fˈeu̯wær > fˈeo̯wær	Diphthong height harmonization
+fˈeo̯wær > fˈeːo̯wær	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 4: LATE OLD ENGLISH
-fˈeo̯wwær > fˈeo̯wwer	Unstressed vowel reduction
-fˈeo̯wwer > fˈeo̯wwor	Unstressed /e/ in post-tonic closed syllable > /o/ if back vowel in previous syllable
-fˈeo̯wwor		Final form
+fˈeːo̯wær > fˈeːo̯wer	Unstressed vowel reduction
+fˈeːo̯wer		Final form
 
 <Proto-Germanic "feather": /ɸˈeθrɔː/ <feþrō>
 	>Old English: /fˈeðer/ <feþer> (6 changes)
@@ -3118,7 +3125,7 @@ fˈisti > fˈiste	Unstressed vowel reduction
 fˈiste		Final form
 
 <Proto-Germanic "few": /ɸˈɑwɑz/ <fawaz>
-	>Old English: */fˈæːɑ̯w/ - /fæːɑ̯w/ <fēaw> [-1]
+	>Old English: /fˈæːɑ̯w/ <fēaw> (7 changes)
 ɸˈɑwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɑwɑz > ɸˈɑwɑ	Loss of word final /-z/ suffix
@@ -3172,7 +3179,7 @@ fˈi̯uːr > fˈyːr	/i̯uː/ > /yː/
 fˈyːr		Final form
 
 <Proto-Germanic "feet": /ɸˈɔːtiz/ <fōtiz>
-	>Old English: */fˈeːte/ - /fˈeːt/ <fet> [-1]
+	>Old English: /fˈeːt/ <fet> (7 changes)
 ɸˈɔːtiz		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɔːtiz > ɸˈɔːti	Loss of /-z/ suffix
@@ -3183,7 +3190,8 @@ STAGE 3: LATE OLD ENGLISH
 fˈœːti > fˈɛːti	Rounded mid vowels are unrounded: /ø, œ, øy̯/ unrounds to /e, ɛ, iy̯/
 fˈɛːti > fˈeːti	Long mid-open vowels merge with long mid-closed vowels /ɛː, ɔː, œː/ > /eː, oː, øː/
 fˈeːti > fˈeːte	Unstressed vowel reduction
-fˈeːte		Final form
+fˈeːte > fˈeːt	Umlauted plurals lose plural suffix
+fˈeːt		Final form
 
 <Proto-Germanic "foot": /ɸˈɔːts/ <fōts>
 	>Old English: /fˈoːt/ <fōt> (3 changes)

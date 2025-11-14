@@ -47,11 +47,11 @@ def toProtoFrisian(word, **kwargs):
     if not word.in_region(NorthFrisianIslands):
         word.sub('æː', 'eː')
  
+    # /eu̯, iu̯/ > /i̯uː/
+    word.sub('eu̯(?=w)', 'i̯uː', description='/eu̯/ > /i̯uː/ before /w/')
+    word.sub('iu̯', 'i̯uː')
     # /eu̯/ > /i̯aː/
     word.sub('eu̯', 'i̯aː')
-    # /ew, iu̯/ > /i̯uː/
-    word.sub('ew', 'i̯uː')
-    word.sub('iu̯', 'i̯uː')
     # /ɑu̯/ > /ɑː/
     word.sub('[ɑa]u̯', 'aː')
     # /ɑi̯/ monophthongizes to /æː/ in velar contexts
@@ -399,6 +399,9 @@ def toWestFrisian(word, **kwargs):
         exception=[rf'^[{CONSONANTS}][{CONSONANTS}]j'], # blocked if preceded already by two consonants in syllable onset
         description='/iə̯/ > /jɪ/ in closed syllables ending in a plosive'
     )
+
+    # /Crj/ > /Cr/
+    word.sub(fr'([{CONSONANTS}]r)j', r'\1', description='/Crj/ > /Cr/')
 
     # Stressed /u/ lengthens before /NC/
     word.sub(f'ˈu(?=[nŋ][{CONSONANTS}])', 'ˈuː', description='Stressed /u/ lengthens before /NC/')

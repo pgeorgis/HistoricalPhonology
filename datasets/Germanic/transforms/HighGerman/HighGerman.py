@@ -150,14 +150,26 @@ def toOldHighGerman(word, **kwargs):
         patterns=[rf'ɑ(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
                   rf'[ɔo](?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
                   rf'u(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
-                  rf'(eu̯|io̯)(?=[{CONSONANTS}̻]*([iu](?!.?̯)|j))',
-                  rf'(uo̯)(?=[{CONSONANTS}̻]*([iu](?!.?̯)|j))',
+                  rf'(eu̯|io̯)(?=[{CONSONANTS}̻]*([i](?!.?̯)|j))',
+                  rf'(uo̯)(?=[{CONSONANTS}̻]*([i](?!.?̯)|j))',
                   rf'(ou̯)(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
                   ],
         repls=['æ', 'ø', 'y', 'iu̯', 'yø̯', 'øy̯'],
         id='High German umlaut',
         exception=highGermanUmlautExceptions,
         description='High German umlaut: /ɑ, o, u, uo̯, ou̯/ > /æ, ø, y, yø̯, øy̯/ when /i/ or /j/ follow in the next syllable'
+    )
+    word.set_rule(
+        patterns=[
+            rf'(eu̯|io̯)(?=[{CONSONANTS}̻]*(u(?!.?̯)|w))',
+            "iu̯[u]",
+        ],
+        repls=[
+            "iu̯",
+            "iu̯",
+        ],
+        id='High German u-umlaut',
+        description='High German u-umlaut: /eu̯, io̯/ > /iu̯/ when /u/ or /w/ follow'
     )
 
     # /j/ is lost following two consonants
@@ -296,6 +308,10 @@ def toMiddleHighGerman(word, **kwargs):
         word.sub(rf's(?=[{CONSONANTS}])', 'ʃ', exception=['ʃs'], description='/s/ > /ʃ/ before another consonant')
     else: # Standard German: only in syllable onset
         word.sub_syl(rf'^s(?=[{CONSONANTS}])', 'ʃ', exception=['ʃs'], syl_type='ALL', description='/s/ > /ʃ/ before another consonant in syllable onset')
+
+    # Central German: /iu̯w/ > /uːw/
+    if word.in_region(CentralGermany):
+        word.sub('iu̯w', 'uːw')
 
     # /iu̯/ > /yː/
     word.sub('iː?u̯u?j?', 'yː', description='/iu̯/ > /yː/')

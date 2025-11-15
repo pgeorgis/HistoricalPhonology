@@ -18,6 +18,11 @@ from histphon.reconstruction import Lect
 from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
+FRISIAN_DEVOICE_MAP = GermanicDevoiceMap()
+FRISIAN_DEVOICE_MAP["v"] = "f"
+FRISIAN_DEVOICE_MAP["z"] = "s"
+
+
 def toProtoFrisian(word, **kwargs):
     word.set_stage('Proto Frisian')
     word.end_rule('/z/ final devoicing')
@@ -251,7 +256,9 @@ def toMiddleFrisian(word, **kwargs):
         word.sub(rf'(ˈ[{VOWELS}]̃?)(?=n[{CONSONANTS}])', r'\1ː', description='Stressed vowels lengthen before NC')
 
     # Borrowings from Middle Low German
-    etyma = []
+    etyma = [
+        "θrˈukkijɑnɑ̃", # PRESS
+    ]
     if word.in_region(NorthFrisianIslands, WestFrisia, EastFrisia):
         # 'SPEECH' loaned from Middle Low German, except Mainland North Frisian
         etyma.extend([
@@ -266,8 +273,10 @@ def toMiddleFrisian(word, **kwargs):
         etyma.extend([
             "wˈɑtɔːr", # WATER
         ])
-    loanPatterns = ['ɑɑ̯', 'ʋ', r'[̥̊]']
-    loanRepls = ['ɑː', 'w', '']
+    loanPatterns = ['ɑɑ̯', 'ʋ', r'[̥̊]',
+                    'ən$', # verbal infinitive
+    ]
+    loanRepls = ['ɑː', 'w', '', 'ə']
     if word.in_region(NorthFrisianIslands):
         loanPatterns.append('ə$')
         loanRepls.append('')
@@ -371,6 +380,8 @@ def toWestFrisian(word, **kwargs):
     word.sub(rf'i(?!ː|.?̯)', 'ɪ', description='Short /i/ laxens to /ɪ/')
     # /iː/ shortens before /n, ŋ, k/ and word finally but does not laxen
     word.sub(r'iː(?=[nŋk]|$)', r'i', description='/iː/ shortens but does not laxen')
+    # /y/ > /ø/
+    word.sub('y', 'ø')
 
     # Long vowels break into diphthongs
     word.multisub(
@@ -429,7 +440,7 @@ def toWestFrisian(word, **kwargs):
     # Final obstruent devoicing
     word.set_rule(finalDevoicing,
                   phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'],
-                  devoice_dict=GermanicDevoiceMap(),
+                  devoice_dict=FRISIAN_DEVOICE_MAP,
                   description='Final obstruent devoicing'
     )
 
@@ -520,6 +531,16 @@ def toModernNorthFrisian(word, **kwargs):
     word.set_stage("Modern North Frisian")
     word.end_rule('Intervocalic fricative voicing')
 
+    # /uː/ > /yː/
+    word.sub('ˈuː', 'ˈyː', description='/uː/ > /yː/')
+    # /jyː/ > /iː/
+    word.sub('jˈyː', 'ˈiː', description='/jyː/ > /iː/')
+    # Mainland: /yː/ > /øː/ before sonorants
+    if not word.in_region(NorthFrisianIslands):
+        word.sub('yː(?=[nmlrjw])', 'œː', description='/yː/ > /œː/ before sonorants ')
+    # /yː/ shortens to /y/
+    word.sub('yː(?![rl])', 'y', description='/yː/ shortens to /y/')
+
     if word.in_region(NorthFrisianIslands):
         # Unstressed vowels reduce to /ə/
         word.multisub(
@@ -561,7 +582,7 @@ def toModernNorthFrisian(word, **kwargs):
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
     
-    word.sub('(i̯)?uː', 'yː', description='/uː, i̯uː/ > /yː/')
+    word.sub('i̯uː', 'yː', description='/i̯uː/ > /yː/')
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
 
     # Mainland loss of final schwa
@@ -583,8 +604,10 @@ def toModernNorthFrisian(word, **kwargs):
                 rf'o(?!ː)',
                 rf'e(?!ː)',
                 rf'u(?!ː)',
+                rf'y(?!ː)',
+                rf'ø(?!ː)',
                 ],
-        repls=['ɪ', 'ɔ', 'ɛ', 'ʊ'],
+        repls=['ɪ', 'ɔ', 'ɛ', 'ʊ', 'ʏ', 'œ'],
         description='Short vowels laxen'
     )
     
@@ -717,9 +740,11 @@ def toModernNorthFrisian(word, **kwargs):
     # Mainland: Final obstruent devoicing
     # Final obstruent devoicing
     if not word.in_region(NorthFrisianIslands):
+        northFrisianDevoiceMap = FRISIAN_DEVOICE_MAP.copy()
+        northFrisianDevoiceMap['z'] = 'z̥'
         word.set_rule(finalDevoicing,
                     phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'],
-                    devoice_dict=GermanicDevoiceMap(),
+                    devoice_dict=northFrisianDevoiceMap,
                     description='Final obstruent devoicing'
         )
 

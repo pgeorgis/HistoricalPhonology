@@ -19,6 +19,7 @@ from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 def LowFranconianDevoiceMap():
     devoice_map = GermanicDevoiceMap()
     devoice_map['v'] = 'f'
+    devoice_map['z'] = 's'
     return devoice_map
 
 
@@ -198,6 +199,7 @@ def toMeuseRhenish(word, **kwargs):
         )
 
     # Loss of gemination
+    word.end_rule(id='Intervocalic /s/ > /z/')
     word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     # Dental fricatives /θ, ð/ merged with /d/
@@ -222,6 +224,11 @@ def toMeuseRhenish(word, **kwargs):
         word.set_stage('Low Rhenish')
     elif word.in_region(Limburg):
         word.set_stage('Limburgish')
+
+    # Low Rhenish: Long /uː/ shortens > /u/ before coronals
+    # occurs before /uo̯/ > /uː/
+    if word.in_region(NorthRhine):
+        word.sub_syl('uː(?=[tdszln])', 'u', syl_type='CLOSED', description='Long /uː/ shortens > /u/ before coronals')
 
     # /uo̯/ > /uː~ʊː/
     # /yø̯/ > /yː~øː/
@@ -307,6 +314,9 @@ def toMeuseRhenish(word, **kwargs):
         
         # /æ/ > /ɛ/
         word.sub('æ', 'ɛ')
+
+        # Long /uː/ shortens > /u/ before nasals
+        word.sub_syl('uː(?=[mnŋ])', 'u', syl_type='CLOSED', description='Long /uː/ shortens > /u/ before nasals')
 
     # Unstressed vowels reduce to /ə/
     word.set_rule(
@@ -606,6 +616,7 @@ def toModernDutch(word, **kwargs):
         )
 
     # Loss of gemination
+    word.end_rule(id='Intervocalic /s/ > /z/')
     word.transform(degeminate, phones=list(CONSONANTS), description='Loss of gemination')
 
     word.sub('r', 'ɾ')

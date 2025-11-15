@@ -15,7 +15,7 @@ from datasets.Germanic.transforms.regions import (Bavaria, CentralGermany,
                                                   WestCentralGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES,
                                 NOUN_TAG, PLOSIVES, PLURAL_TAG, PRONOUN_TAG,
-                                VERB_TAG, VOWELS)
+                                VERB_TAG, VOICELESS_CONSONANTS, VOWELS)
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import (finalDevoicing,
                                       regressiveVoicingAssimilation)
@@ -469,8 +469,12 @@ def toEarlyNewHighGerman(word, **kwargs):
     elif (not word.in_region(EastCentralGermany)) or word.in_region(UpperGermany):
         word.sub('ou̯', 'au̯')
 
-    # Initial and intervocalic /s/ > /z/
-    word.sub(rf'(^|[{VOWELS}][ː̯]?)s(?=ˈ?[{VOWELS}])', r'\1z', description='Initial and intervocalic /s/ > /z/')
+    # Initial, intervocalic, and postvocalic /s/ > /z/
+    word.end_rule(id='/z/ final devoicing')
+    word.end_rule(id='Intervocalic /s/ > /z/')
+    word.sub(rf'([{VOWELS}][ː̯]?)s(?=ˈ?[{VOWELS}])', r'\1z', description='Intervocalic /s/ > /z/')
+    word.sub_syl(rf'(?<![{VOICELESS_CONSONANTS}̥̊])s(?=ˈ?[{VOWELS}])', r'z', syl_type='ALL', use_context=True, description='/s/ > /z/ in syllable onset')
+    word.sub(rf'([{VOWELS}][ː̯]?[nmlr]?)s(?![̻{VOICELESS_CONSONANTS}])', r'\1z', description='Postvocalic /s/ > /z/')
 
     # /s̻/ merged with /s/
     word.sub('s̻', 's', description='/s̻/ merged with /s/')

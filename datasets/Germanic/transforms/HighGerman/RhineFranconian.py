@@ -306,6 +306,9 @@ def toHessian(word, pos='', **kwargs):
         repls=['b̥', 'd̥', 'ɡ̊', 'ɣ̊', 'ʒ̊'],
         description='All lenes become voiceless'
     )
+
+    # # /ns/ > /nʣ̥/
+    # word.sub('ns', 'nʣ̥')
     
     # Before sonorants lenes are merged with fortes
     word.multisub(

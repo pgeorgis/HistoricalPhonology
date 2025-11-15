@@ -112,12 +112,17 @@ def toWestGermanic(word, **kwargs):
     # /z/ > /ʀ/
     word.sub('z', 'ʀ')
 
-    # Postvocalic /s/ is voiced to /z/
-    word.sub(rf'([{VOWELS}][ː̯̃n]*)s(?![ptkfsxh])', r'\1z', description='Postvocalic /s/ is voiced to /z/')
-    word.set_rule(patterns=['z$'], repls=['z̥'], id='/z/ final devoicing', description='/z/ surfaces as /z̥/ word-finally')
+    # Intervocalic /s/ is voiced to /z/
+    word.set_rule(
+        patterns=[rf'([{VOWELS}][ː̯̃n]*)s(?=ˈ?[{VOWELS}])'],
+        repls=[r'\1z'],
+        id='Intervocalic /s/ > /z/',
+        description='Intervocalic /s/ is voiced to /z/'
+    )
+    word.set_rule(patterns=['z$'], repls=['s'], id='/z/ final devoicing', description='/z/ devoices word-finally')
 
-    # West Germanic gemination: consonants (but not /r~ʀ, z/) after a short vowel and before /j/ are geminated
-    word.sub(rf'(?<={[VOWELS]})([^{VOWELS}jrʀzː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
+    # West Germanic gemination: consonants (but not /r~ʀ, z~s/) after a short vowel and before /j/ are geminated
+    word.sub(rf'(?<={[VOWELS]})([^{VOWELS}jrʀzsː̯̃])j', r'\1\1j', description='West Germanic gemination before /j/')
 
     # West Germanic gemination: inconsistently before /l/ (e.g. EN apple, NL appel, DE Apfel - all require double /p/)
     word.sub(rf'(?<={[VOWELS]})([pb])l', r'\1\1l', description='West Germanic gemination before /l/')

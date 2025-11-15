@@ -82,7 +82,6 @@ def toYiddish(word, pos='', **kwargs):
 
     # Final /ə/ is dropped, triggers loss of final obstruent devoicing as it was no longer clear which final obstruents were devoiced
     word.end_rule('final obstruent devoicing')
-    word.end_rule('/z/ final devoicing')
     word.sub('ə$', '', description='Final /ə/ is dropped')
     # Loss of final obstruent devoicing
     word.sub('[̥̊]', '', description='Loss of final obstruent devoicing')
@@ -120,8 +119,8 @@ def toYiddish(word, pos='', **kwargs):
     # /ə/ epenthesis between glide and /ʀ/
     word.sub('̯ʀ', '̯əʀ', description='/ə/ epenthesis between glide and /ʀ/')
     
-    # /ns/ > /ndz/
-    word.sub('n[sz]', 'ndz', description='/ns/ > /ndz/')
+    # /nz/ > /ndz/
+    word.sub('n[sz]', 'ndz', description='/nz/ > /ndz/')
     
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
@@ -327,6 +326,9 @@ def toUpperSaxon(word, **kwargs):
  
     # /lʦ/ > /ls/
     word.sub('lʦ', 'ls')
+
+    # /ns/ > /nd̥s/ within a syllable
+    word.sub_syl('n[sz]', 'nd̥s', description='/ns/ > /nd̥s/')
     
     # /ən/ reduces to /n̩/
     word.multisub(

@@ -68,7 +68,8 @@ Alsace = Region('Alsace', macroregions=[UpperGermany])
 Switzerland = Region('Switzerland', macroregions=[UpperGermany])
 
 # Frisia
-NorthFrisia = Region('North Frisia', macroregions=[NorthSea, Scandinavia])
+Frisia = Region('Frisia', macroregions=[NorthSea])
+NorthFrisia = Region('North Frisia', macroregions=[Frisia, Scandinavia])
 NorthFrisianIslands = Region('North Frisian Islands', macroregions=[NorthFrisia])
-EastFrisia = Region('East Frisia', macroregions=[NorthSea, NorthernLowerGermany])
-WestFrisia = Region('West Frisia', macroregions=[NorthSea, Netherlands])
+EastFrisia = Region('East Frisia', macroregions=[Frisia, NorthernLowerGermany])
+WestFrisia = Region('West Frisia', macroregions=[Frisia, Netherlands])

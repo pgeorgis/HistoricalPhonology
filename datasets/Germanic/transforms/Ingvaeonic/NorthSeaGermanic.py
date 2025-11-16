@@ -1,6 +1,6 @@
 from datasets.Germanic.transforms.EarlyGermanic import (ProtoWestGermanic,
                                                         toLateWestGermanic)
-from datasets.Germanic.transforms.regions import NorthSea
+from datasets.Germanic.transforms.regions import Frisia, LowerGermany, NorthSea
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, NASALS,
                                 NOUN_TAG, PLOSIVES, PLURAL_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
@@ -8,6 +8,11 @@ from histphon.reconstruction import Lect
 
 def IngvaeonicUmlaut(word):
     # Umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
+    exceptions = ['([æøœy]|øy̯)(xx|hh)'] # blocked by /xx~hh/
+    if word.in_region(Frisia, LowerGermany):
+        # Frisian and Low German: blocked by /xt/
+        exceptions.append('([æøœy]|øy̯)xt')
+        
     word.set_rule(
         patterns=[
             rf'ɑ(̃)?(?=ː?[{CONSONANTS}]*(i(?!̯)|j))',
@@ -19,7 +24,7 @@ def IngvaeonicUmlaut(word):
             ],
         repls=[r'æ\1', r'œ\1', r'ø\1', r'y\1', r'øy̯', 'æi̯'],
         id='Germanic umlaut',
-        exception=['([æøœy]|øy̯)(xx|hh)'], # blocked by /xx~hh/
+        exception=exceptions,
         immediate=True,
         description='Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable'
     )

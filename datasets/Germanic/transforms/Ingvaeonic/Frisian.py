@@ -8,7 +8,7 @@ from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
 from datasets.Germanic.transforms.LowFranconian import MiddleDutch
 from datasets.Germanic.transforms.NorthGermanic.EastScandinavian import SouthJutlandic
-from datasets.Germanic.transforms.regions import (EastFrisia, NorthFrisia,
+from datasets.Germanic.transforms.regions import (EastFrisia, Frisia, NorthFrisia,
                                                   NorthFrisianIslands,
                                                   NorthSea, WestFrisia)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES, LIQUIDS,
@@ -26,6 +26,9 @@ FRISIAN_DEVOICE_MAP["z"] = "s"
 def toProtoFrisian(word, **kwargs):
     word.set_stage('Proto Frisian')
     word.end_rule('/z/ final devoicing')
+
+    # /æ/ backs to /ɑ/ before /x/
+    word.sub('æ(?=ː?x)', 'ɑ', description='/æ/ backs to /ɑ/ before /x/')
 
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
@@ -92,6 +95,17 @@ def toProtoFrisian(word, **kwargs):
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
     )
 
+    # Initial /xʷ/ > /hw/
+    word.sub('^xʷ', 'hw', description='Initial /xʷ/ > /hw/')
+    # Intervocalic /xʷ/ > /h/ > ∅
+    word.sub(fr'([{VOWELS}ː̯̃])xʷ(?=[{VOWELS}])', r'\1h', description='Intervocalic /xʷ/ > /h/')
+    word.sub(fr'([{VOWELS}ː̯̃])h(?=[{VOWELS}])', r'\1', description='Intervocalic /h/ > ∅')
+    # Resulting hiatus resolution
+    word.multisub(
+        patterns=['ˈea', 'aa', rf'([{VOWELS}])ːə'],
+        repls=['ˈi̯aː', 'aː', r'\1ː'],
+        description='Hiatus resolution')
+
     # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
     word.multisub(
         patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
@@ -119,14 +133,18 @@ def toProtoFrisian(word, **kwargs):
         description='Insert /e/ to break up illegal consonant clusters at end of words',
     )
 
+    # Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
+    # seemingly also: /ŋɡ/ (plus back vowel?), e.g. <siunga> (but not <finger>)
+    word.sub(r'(ˈ?)[ei](?=x[xst]|ŋɡ(?=[ɑaoɔu]))',
+             r'j\1u',
+             exception=[f'[{CONSONANTS}][{CONSONANTS}]jˈ?u'],
+             description='Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/, /ŋɡV/')
+    
     return word
 
 
 def toOldFrisian(word, **kwargs):
     word.set_stage('Old Frisian')
-
-    # Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/
-    word.sub(r'(ˈ?)[ei](?=x[xst])', r'j\1u', description='Short /e/ and /i/ undergo "breaking" to /iu/ before /xx/, /xs/, /xt/')
 
     # Remaining /ai̯/ > /ɛː/ (in non-velar contexts)
     word.sub(r'[ɑa]i̯', 'ɛː', description='/ai̯/ > /ɛː/ in non-velar contexts')
@@ -378,8 +396,9 @@ def toWestFrisian(word, **kwargs):
 
     # Short /i/ laxens to /ɪ/
     word.sub(rf'i(?!ː|.?̯)', 'ɪ', description='Short /i/ laxens to /ɪ/')
-    # /iː/ shortens before /n, ŋ, k/ and word finally but does not laxen
-    word.sub(r'iː(?=[nŋk]|$)', r'i', description='/iː/ shortens but does not laxen')
+    # /iː/ shortens before /t, n, ŋ, k/ and word finally but does not laxen
+    word.sub_syl(r'iː(?=[tnŋk])', r'i', syl_type='CLOSED', description='/iː/ shortens but does not laxen')
+    word.sub(r'iː$', r'i', description='/iː/ shortens but does not laxen')
     # /y/ > /ø/
     word.sub('y', 'ø')
 
@@ -436,7 +455,10 @@ def toWestFrisian(word, **kwargs):
 
     # /x/ > /χ/
     word.sub('x', 'χ')
- 
+
+    # /sj/ > /ɕ/
+    word.sub('sj', 'ɕ')
+
     # Final obstruent devoicing
     word.set_rule(finalDevoicing,
                   phones=['b', 'd', 'ɡ', 'v', 'z', 'ɣ'],
@@ -501,7 +523,7 @@ def toSaterlandFrisian(word, **kwargs):
 
     # /aː/ > /oː/
     word.sub('aː(?!i̯|j)', 'oː', description='/aː/ > /oː/')
-    
+
     # /dj/ > /j/
     word.sub('dj', 'j')
 
@@ -513,10 +535,14 @@ def toSaterlandFrisian(word, **kwargs):
         patterns=[rf'i(?![ː̯])',
                 rf'o(?!ː)',
                 rf'e(?!ː)',
+                rf'u(?![ː̯])',
                 ],
-        repls=['ɪ', 'ɔ', 'ɛ',],
+        repls=['ɪ', 'ɔ', 'ɛ', 'ʊ'],
         description='Short vowels laxen'
     )
+
+    # /iː/ shortens before voiceless stops but does not laxen
+    word.sub_syl(r'iː(?=[ptk])', r'i', syl_type='CLOSED', description='/iː/ shortens but does not laxen')
 
     # Vowels lengthen in monosyllabic words ending in lenis consonant
     word = MonosyllabicLengtheningBeforeLenisConsonant(
@@ -650,6 +676,14 @@ def toModernNorthFrisian(word, **kwargs):
         description="Borrowed from Modern Low German"
     )
 
+    # Stressed low back vowels lengthen before /x/
+    word.sub(rf'(ˈ[ɑɒɔo])x', r'\1ːx', description='Stressed low back vowels lengthen before /x/')
+
+    # Mainland: /a/ subsequently backs to /ɒ/ before /x/
+    if not word.in_region(NorthFrisianIslands):
+        word.sub('a(?=x)', 'ɒ', description='/a/ backs to /ɒ/ before /x/')
+
+
     # Mainland: Stressed /ɪ/ lowers to /ə/
     # Mainland: /ə/ further lowers to /a/
     if not word.in_region(NorthFrisianIslands):
@@ -715,11 +749,10 @@ def toModernNorthFrisian(word, **kwargs):
         # /ð/ > /z/ elsewhere
         word.sub('ð', 'z')
 
-    # Stressed low back vowels lengthen before /x/
-    word.sub(rf'(ˈ[ɑɒɔo])x', r'\1ːx', description='Stressed low back vowels lengthen before /x/')
-
     # Voiceless consonants following stressed vowels become voiced (similar to Danish and North Low Saxon)
-    word.sub(rf'([{VOWELS}]ː?([{VOWELS}]̯)?)t(?!$|[{CONSONANTS}])', r'\1d', description='/t/ > /d/ after stressed vowels')
+    # seemingly only /t/ > /d/, only in Mainland
+    if not word.in_region(NorthFrisianIslands):
+        word.sub(rf'([{VOWELS}]ː?([{VOWELS}]̯)?)t(?!$|[{CONSONANTS}])', r'\1d', description='/t/ > /d/ after stressed vowels')
     
     # /eː/ > /iː/ in open syllables
     word.sub_syl('eː', 'iː', syl_type='OPEN', description='/eː/ > /iː/ in open syllables')
@@ -755,7 +788,7 @@ ProtoFrisian = Lect(
     name = "Proto-Frisian",
     ancestor = ProtoIngvaeonic,
     innovations = [toAngloFrisian, toProtoFrisian],
-    regions = [NorthSea]
+    regions = [Frisia],
 )
 
 OldFrisian = Lect(

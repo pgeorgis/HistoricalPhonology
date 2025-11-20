@@ -670,7 +670,7 @@ def toModernNorthFrisian(word, **kwargs):
         ])
     word = word.loan_from(
         etyma=borrowingEtyma,
-        patterns=['ʋ', 'oː', 'aʊ̯', '[nm]̩', 'ʒ'],
+        patterns=['ʋ', 'ɔː', 'aʊ̯', '[nm]̩', 'ʒ'],
         repls=['v', o_target, 'ɔu̯', 'ən', 'j'],
         source=NorthernLowSaxon,
         description="Borrowed from Modern Low German"

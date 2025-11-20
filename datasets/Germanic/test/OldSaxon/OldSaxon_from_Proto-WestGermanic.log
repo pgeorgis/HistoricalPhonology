@@ -1,5 +1,5 @@
-Proto-West Germanic > Old Saxon: 81.8% [248/303]
-Average 2.1 innovations
+Proto-West Germanic > Old Saxon: 83.5% [253/303]
+Average 2.2 innovations
 
 Old Saxon phones: 23 consonants, 34 vowels
 Consonants: b, d, f, h, j, k, l, m, n, p, r, s, t, v, w, x, z, ð, ŋ, ɡ, ɣ, ʝ, θ
@@ -1042,16 +1042,21 @@ nˈɑɣl > nˈɑɣɑl	Insert /ɑ/ to break up illegal consonant clusters at end 
 nˈɑɣɑl		Final form
 
 <Proto-West Germanic "next": /nˈɑːxʷist/ <nāhwist>
-	>Old Saxon: */nˈɑːxʷist/ - /nˈæːhistɔ/ <nāhisto> [-4]
+	>Old Saxon: */nˈæːhist/ - /nˈæːhistɔ/ <nāhisto> [-1]
 nˈɑːxʷist		Etymon
-nˈɑːxʷist		Final form
+STAGE 1: OLD SAXON
+nˈɑːxʷist > nˈɑːhist	Postvocalic /xʷ/ > /h/
+nˈɑːhist > nˈæːhist	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
+nˈæːhist		Final form
 
 <Proto-West Germanic "next": /nˈɑːxʷistɔː/ <nāhwistō>
-	>Old Saxon: */nˈɑːxʷistɔ/ - /nˈæːhistɔ/ <nāhisto> [-3]
+	>Old Saxon: /nˈæːhistɔ/ <nāhisto> (3 changes)
 nˈɑːxʷistɔː		Etymon
 STAGE 1: OLD SAXON
-nˈɑːxʷistɔː > nˈɑːxʷistɔ	Unstressed long vowels shortened
-nˈɑːxʷistɔ		Final form
+nˈɑːxʷistɔː > nˈɑːhistɔː	Postvocalic /xʷ/ > /h/
+nˈɑːhistɔː > nˈɑːhistɔ	Unstressed long vowels shortened
+nˈɑːhistɔ > nˈæːhistɔ	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
+nˈæːhistɔ		Final form
 
 <Proto-West Germanic "needle": /nˈɑːθlu/ <nāþlu>
 	>Old Saxon: /nˈɑːðlɑ/ <nāthla> (2 changes)
@@ -1323,11 +1328,12 @@ sˈexs > sˈɛxs	Short /e/ > /ɛ/
 sˈɛxs		Final form
 
 <Proto-West Germanic "see": /sˈexʷɑn/ <sehwan>
-	>Old Saxon: */sˈɛxʷɑn/ - /sˈɛhɑn/ <sehan> [-2]
+	>Old Saxon: /sˈɛhɑn/ <sehan> (2 changes)
 sˈexʷɑn		Etymon
 STAGE 1: OLD SAXON
-sˈexʷɑn > sˈɛxʷɑn	Short /e/ > /ɛ/
-sˈɛxʷɑn		Final form
+sˈexʷɑn > sˈehɑn	Postvocalic /xʷ/ > /h/
+sˈehɑn > sˈɛhɑn	Short /e/ > /ɛ/
+sˈɛhɑn		Final form
 
 <Proto-West Germanic "seven": /sˈeβun/ <sebun>
 	>Old Saxon: */sˈɛvun/ - /sˈivun/ <sivun> [-1]
@@ -1686,26 +1692,35 @@ wˈɑːpn > wˈɑːpɑn	Insert /ɑ/ to break up illegal consonant clusters at en
 wˈɑːpɑn		Final form
 
 <Proto-West Germanic "wheel": /xʷˈexʷl/ <hwehwl>
-	>Old Saxon: */xʷˈɛxʷl/ - /hwˈio̯l/ <hwiol> [-5]
+	>Old Saxon: */hwˈɛhɑl/ - /hwˈio̯l/ <hwiol> [-3]
 xʷˈexʷl		Etymon
 STAGE 1: OLD SAXON
-xʷˈexʷl > xʷˈɛxʷl	Short /e/ > /ɛ/
-xʷˈɛxʷl		Final form
+xʷˈexʷl > hwˈexʷl	Initial /xʷ/ > /hw/
+hwˈexʷl > hwˈehl	Postvocalic /xʷ/ > /h/
+hwˈehl > hwˈehɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
+hwˈehɑl > hwˈɛhɑl	Short /e/ > /ɛ/
+hwˈɛhɑl		Final form
 
 <Proto-West Germanic "white": /xʷˈiːt/ <hwīt>
-	>Old Saxon: */xʷˈiːt/ - /hwˈiːt/ <hwīt> [-2]
+	>Old Saxon: /hwˈiːt/ <hwīt> (1 changes)
 xʷˈiːt		Etymon
-xʷˈiːt		Final form
+STAGE 1: OLD SAXON
+xʷˈiːt > hwˈiːt	Initial /xʷ/ > /hw/
+hwˈiːt		Final form
 
 <Proto-West Germanic "whale": /xʷˈɑl/ <hwal>
-	>Old Saxon: */xʷˈɑl/ - /hwˈɑl/ <hwal> [-2]
+	>Old Saxon: /hwˈɑl/ <hwal> (1 changes)
 xʷˈɑl		Etymon
-xʷˈɑl		Final form
+STAGE 1: OLD SAXON
+xʷˈɑl > hwˈɑl	Initial /xʷ/ > /hw/
+hwˈɑl		Final form
 
 <Proto-West Germanic "what": /xʷˈɑt/ <hwat>
-	>Old Saxon: */xʷˈɑt/ - /hwˈɑt/ <hwat> [-2]
+	>Old Saxon: /hwˈɑt/ <hwat> (1 changes)
 xʷˈɑt		Etymon
-xʷˈɑt		Final form
+STAGE 1: OLD SAXON
+xʷˈɑt > hwˈɑt	Initial /xʷ/ > /hw/
+hwˈɑt		Final form
 
 <Proto-West Germanic "grass": /ɣrˈɑs/ <gras>
 	>Old Saxon: /ɣrˈɑs/ <gras> (0 changes)

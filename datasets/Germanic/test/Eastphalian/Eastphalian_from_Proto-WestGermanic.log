@@ -1,4 +1,4 @@
-Proto-West Germanic > Eastphalian: 59.8% [153/256]
+Proto-West Germanic > Eastphalian: 62.1% [159/256]
 Average 5.2 innovations
 
 Eastphalian phones: 28 consonants, 24 vowels
@@ -649,14 +649,15 @@ fˈul > fˈʊl	Short vowels laxen and/or lower
 fˈʊl		Final form
 
 <Proto-West Germanic "for": /fˈuri/ <furi>
-	>Eastphalian: */fˈʊɐ/ - /fˈoːɐ/ <for> [-2]
+	>Eastphalian: */fˈɔɐ/ - /fˈoːɐ/ <for> [-2]
 fˈuri		Etymon
 STAGE 1: NORTH SEA GERMANIC
 fˈuri > fˈur	Loss of /-i/ suffix
-STAGE 2: EASTPHALIAN
-fˈur > fˈʊr	Short vowels laxen and/or lower
-fˈʊr > fˈʊɐ	Postvocalic /r/ is vocalized to /ɐ/
-fˈʊɐ		Final form
+STAGE 2: MIDDLE LOW GERMAN
+fˈur > fˈɔr	/u/ > /ɔ/ before /r/
+STAGE 3: EASTPHALIAN
+fˈɔr > fˈɔɐ	Postvocalic /r/ is vocalized to /ɐ/
+fˈɔɐ		Final form
 
 <Proto-West Germanic "fox": /fˈuxs/ <fuhs>
 	>Eastphalian: */fˈʊs/ - /fˈɔs/ <Foss> [-1]
@@ -1132,13 +1133,12 @@ kˈunn̩ > kˈʊnn̩	Short vowels laxen and/or lower
 kˈʊnn̩		Final form
 
 <Proto-West Germanic "cold": /kˈɑld/ <kald>
-	>Eastphalian: */kˈald̥/ - /kˈɔld̥/ <kold> [-1]
+	>Eastphalian: /kˈɔld̥/ <kold> (2 changes)
 kˈɑld		Etymon
 STAGE 1: MIDDLE LOW GERMAN
-kˈɑld > kˈɑld̥	Final obstruent devoicing (second stage: stops)
-STAGE 2: EASTPHALIAN
-kˈɑld̥ > kˈald̥	Short vowels laxen and/or lower
-kˈald̥		Final form
+kˈɑld > kˈɔld	/ɑ/ > /ɔ/ before /l/
+kˈɔld > kˈɔld̥	Final obstruent devoicing (second stage: stops)
+kˈɔld̥		Final form
 
 <Proto-West Germanic "calf": /kˈɑlβ/ <kalb>
 	>Eastphalian: /kˈalf/ <Kalf> (3 changes)
@@ -1746,12 +1746,13 @@ stˈɛrə > stˈɛɐ	Postvocalic /r/ is vocalized to /ɐ/
 stˈɛɐ		Final form
 
 <Proto-West Germanic "storm": /stˈurm/ <sturm>
-	>Eastphalian: */stˈʊɐm/ - /stˈɔːɐm/ <Storm> [-2]
+	>Eastphalian: */stˈɔɐm/ - /stˈɔːɐm/ <Storm> [-1]
 stˈurm		Etymon
-STAGE 1: EASTPHALIAN
-stˈurm > stˈʊrm	Short vowels laxen and/or lower
-stˈʊrm > stˈʊɐm	Postvocalic /r/ is vocalized to /ɐ/
-stˈʊɐm		Final form
+STAGE 1: MIDDLE LOW GERMAN
+stˈurm > stˈɔrm	/u/ > /ɔ/ before /r/
+STAGE 2: EASTPHALIAN
+stˈɔrm > stˈɔɐm	Postvocalic /r/ is vocalized to /ɐ/
+stˈɔɐm		Final form
 
 <Proto-West Germanic "stone": /stˈɑi̯n/ <stain>
 	>Eastphalian: /stˈaɪ̯n/ <Stein> (2 changes)
@@ -1833,19 +1834,20 @@ zˈøːtə > zˈɔʏ̯tə	/øː, œː/ > /ɔʏ̯/
 zˈɔʏ̯tə		Final form
 
 <Proto-West Germanic "see": /sˈexʷɑn/ <sehwan>
-	>Eastphalian: */zˈɛːçʷn̩/ - /zˈaɪ̯n/ <seihn> [-5]
+	>Eastphalian: /zˈaɪ̯n/ <seihn> (8 changes)
 sˈexʷɑn		Etymon
 STAGE 1: OLD SAXON
-sˈexʷɑn > sˈɛxʷɑn	Short /e/ > /ɛ/
+sˈexʷɑn > sˈehɑn	Postvocalic /xʷ/ > /h/
+sˈehɑn > sˈɛhɑn	Short /e/ > /ɛ/
 STAGE 2: MIDDLE LOW GERMAN
-sˈɛxʷɑn > sˈɛxʷən	Unstressed vowels reduce to /ə/
-sˈɛxʷən > sˈɛɛ̯xʷən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+sˈɛhɑn > sˈɛhən	Unstressed vowels reduce to /ə/
+sˈɛhən > sˈɛən	Postvocalic /h/ deleted
+sˈɛən > sˈɛɛ̯ən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+sˈɛɛ̯ən > sˈɛɛ̯n	Hiatus resolution
 STAGE 3: EASTPHALIAN
-sˈɛɛ̯xʷən > sˈɛɛ̯xʷn̩	/ən/ reduces to /-n/
-sˈɛɛ̯xʷn̩ > zˈɛɛ̯xʷn̩	/s/ > /z/ in syllable onset
-zˈɛɛ̯xʷn̩ > zˈɛɛ̯çʷn̩	/x~ɣ/ palatalizes to /ç~ʝ/ except after back vowels
-zˈɛɛ̯çʷn̩ > zˈɛːçʷn̩	Monophthongization: /VV̯/ -> /Vː/
-zˈɛːçʷn̩		Final form
+sˈɛɛ̯n > zˈɛɛ̯n	/s/ > /z/ in syllable onset
+zˈɛɛ̯n > zˈaɪ̯n	/ɛː, ɛ(ː)ɛ̯/ > /aɪ̯/ before dentals
+zˈaɪ̯n		Final form
 
 <Proto-West Germanic "seven": /sˈeβun/ <sebun>
 	>Eastphalian: */zˈɛːbm̩/ - /zˈeːbm̩/ <seeben> [-1]
@@ -1992,12 +1994,13 @@ zˈɛːvlə > zˈeːvlə	/ɔː, ɛː/ > /oː, eː/
 zˈeːvlə		Final form
 
 <Proto-West Germanic "salt": /sˈɑlt/ <salt>
-	>Eastphalian: */zˈalt/ - /zˈɔlt/ <Solt> [-1]
+	>Eastphalian: /zˈɔlt/ <Solt> (2 changes)
 sˈɑlt		Etymon
-STAGE 1: EASTPHALIAN
-sˈɑlt > zˈɑlt	/s/ > /z/ in syllable onset
-zˈɑlt > zˈalt	Short vowels laxen and/or lower
-zˈalt		Final form
+STAGE 1: MIDDLE LOW GERMAN
+sˈɑlt > sˈɔlt	/ɑ/ > /ɔ/ before /l/
+STAGE 2: EASTPHALIAN
+sˈɔlt > zˈɔlt	/s/ > /z/ in syllable onset
+zˈɔlt		Final form
 
 <Proto-West Germanic "sand": /sˈɑmd/ <samd>
 	>Eastphalian: /zˈand̥/ <Sand> (4 changes)
@@ -2382,17 +2385,17 @@ vˈynʃn̩ > vˈʏnʃn̩	Short vowels laxen and/or lower
 vˈʏnʃn̩		Final form
 
 <Proto-West Germanic "worm": /wˈurmi/ <wurmi>
-	>Eastphalian: */vˈʊɐm/ - /vˈɔːɐm/ <Worm> [-2]
+	>Eastphalian: */vˈɔɐm/ - /vˈɔːɐm/ <Worm> [-1]
 wˈurmi		Etymon
 STAGE 1: OLD SAXON
 wˈurmi > wˈurm	Loss of /-i/ suffix from singular nouns
 STAGE 2: MIDDLE LOW GERMAN
 wˈurm > ʋˈurm	/w/ > /ʋ/
 ʋˈurm > vˈurm	/ʋ/ > /v/
+vˈurm > vˈɔrm	/u/ > /ɔ/ before /r/
 STAGE 3: EASTPHALIAN
-vˈurm > vˈʊrm	Short vowels laxen and/or lower
-vˈʊrm > vˈʊɐm	Postvocalic /r/ is vocalized to /ɐ/
-vˈʊɐm		Final form
+vˈɔrm > vˈɔɐm	Postvocalic /r/ is vocalized to /ɐ/
+vˈɔɐm		Final form
 
 <Proto-West Germanic "weak": /wˈɑi̯kʷ/ <waikw>
 	>Eastphalian: */vˈeːk/ - /vˈaɪ̯k/ <waik> [-3]
@@ -2433,11 +2436,17 @@ vˈɒːtər > vˈɒːtɐ	Postvocalic /r/ is vocalized to /ɐ/
 vˈɒːtɐ		Final form
 
 <Proto-West Germanic "what": /xʷˈɑt/ <hwat>
-	>Eastphalian: */xʷˈat/ - /vˈat/ <wat> [-2]
+	>Eastphalian: /vˈat/ <wat> (5 changes)
 xʷˈɑt		Etymon
-STAGE 1: EASTPHALIAN
-xʷˈɑt > xʷˈat	Short vowels laxen and/or lower
-xʷˈat		Final form
+STAGE 1: OLD SAXON
+xʷˈɑt > hwˈɑt	Initial /xʷ/ > /hw/
+STAGE 2: MIDDLE LOW GERMAN
+hwˈɑt > wˈɑt	Initial /h/ dropped before another consonant
+wˈɑt > ʋˈɑt	/w/ > /ʋ/
+ʋˈɑt > vˈɑt	/ʋ/ > /v/
+STAGE 3: EASTPHALIAN
+vˈɑt > vˈat	Short vowels laxen and/or lower
+vˈat		Final form
 
 <Proto-West Germanic "grass": /ɣrˈɑs/ <gras>
 	>Eastphalian: */ɣrˈas/ - /ɣrˈaːs/ <Gras> [-1]
@@ -2469,13 +2478,17 @@ STAGE 3: EASTPHALIAN
 ɣrˈɔʏ̯nə		Final form
 
 <Proto-West Germanic "yellow": /ɣˈelu/ <gelu>
-	>Eastphalian: */ʝˈɛl/ - /ʝˈɛːl/ <gäl> [-1]
+	>Eastphalian: /ʝˈɛːl/ <gäl> (5 changes)
 ɣˈelu		Etymon
 STAGE 1: OLD SAXON
 ɣˈelu > ɣˈel	/-u/ suffix lost on masculine/neuter nouns
 ɣˈel > ɣˈɛl	Short /e/ > /ɛ/
 ɣˈɛl > ʝˈɛl	/ɣ/ > /ʝ/ before front vowels
-ʝˈɛl		Final form
+STAGE 2: MIDDLE LOW GERMAN
+ʝˈɛl > ʝˈɛɛ̯l	Stressed vowels before final /l/ lengthen into diphthongs
+STAGE 3: EASTPHALIAN
+ʝˈɛɛ̯l > ʝˈɛːl	Monophthongization: /VV̯/ -> /Vː/
+ʝˈɛːl		Final form
 
 <Proto-West Germanic "give": /ɣˈeβɑn/ <geban>
 	>Eastphalian: /ʝˈɛːbm̩/ <geben> (9 changes)
@@ -2738,13 +2751,12 @@ STAGE 2: EASTPHALIAN
 ˈaɪ̯n		Final form
 
 <Proto-West Germanic "old": /ˈɑld/ <ald>
-	>Eastphalian: */ˈald̥/ - /ˈɔld̥/ <old> [-1]
+	>Eastphalian: /ˈɔld̥/ <old> (2 changes)
 ˈɑld		Etymon
 STAGE 1: MIDDLE LOW GERMAN
-ˈɑld > ˈɑld̥	Final obstruent devoicing (second stage: stops)
-STAGE 2: EASTPHALIAN
-ˈɑld̥ > ˈald̥	Short vowels laxen and/or lower
-ˈald̥		Final form
+ˈɑld > ˈɔld	/ɑ/ > /ɔ/ before /l/
+ˈɔld > ˈɔld̥	Final obstruent devoicing (second stage: stops)
+ˈɔld̥		Final form
 
 <Proto-West Germanic "all": /ˈɑll/ <all>
 	>Eastphalian: */ˈal/ - /ˈalə/ <alle> [-1]
@@ -2988,16 +3000,16 @@ dˈʊnər > dˈʊnɐ	Postvocalic /r/ is vocalized to /ɐ/
 dˈʊnɐ		Final form
 
 <Proto-West Germanic "thirst": /θˈurstu/ <þurstu>
-	>Eastphalian: */dˈʊɐst/ - /dˈœst/ <Döst> [-2]
+	>Eastphalian: */dˈɔɐst/ - /dˈœst/ <Döst> [-2]
 θˈurstu		Etymon
 STAGE 1: OLD SAXON
 θˈurstu > θˈurst	Loss of /-u/ suffix
 STAGE 2: MIDDLE LOW GERMAN
 θˈurst > dˈurst	/θ, ð/ > /d/
+dˈurst > dˈɔrst	/u/ > /ɔ/ before /r/
 STAGE 3: EASTPHALIAN
-dˈurst > dˈʊrst	Short vowels laxen and/or lower
-dˈʊrst > dˈʊɐst	Postvocalic /r/ is vocalized to /ɐ/
-dˈʊɐst		Final form
+dˈɔrst > dˈɔɐst	Postvocalic /r/ is vocalized to /ɐ/
+dˈɔɐst		Final form
 
 <Proto-West Germanic "thou": /θˈuː/ <þū>
 	>Eastphalian: /dˈuː/ <du> (1 changes)

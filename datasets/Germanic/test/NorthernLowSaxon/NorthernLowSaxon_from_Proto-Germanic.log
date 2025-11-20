@@ -1,8 +1,8 @@
-Proto-Germanic > Northern Low Saxon: 62.4% [179/287]
+Proto-Germanic > Northern Low Saxon: 66.2% [190/287]
 Average 7.4 innovations
 
-Northern Low Saxon phones: 28 consonants, 26 vowels
-Consonants: b, d, d̥, f, h, j, k, kʰ, l, l̩, m, m̩, n, n̩, pʰ, r, s, t, tʰ, v, x, z, ç, ŋ, ŋ̩, ɡ, ʃ, ʒ
+Northern Low Saxon phones: 27 consonants, 26 vowels
+Consonants: b, d, f, h, j, k, kʰ, l, l̩, m, m̩, n, n̩, pʰ, r, s, t, tʰ, v, x, z, ç, ŋ, ŋ̩, ɡ, ʃ, ʒ
 Vowels: aɪ̯, i, ɐ, ə, ɪ, ˈa, ˈaɪ̯, ˈaʊ̯, ˈaː, ˈeː, ˈiː, ˈoː, ˈuː, ˈyː, ˈø, ˈøː, ˈœ, ˈœː, ˈɔ, ˈɔʏ̯, ˈɔː, ˈɛ, ˈɛː, ˈɪ, ˈʊ, ˈʏ
 
 <Proto-Germanic "leaf": /blˈɑðɑ̃/ <bladą>
@@ -168,7 +168,7 @@ brˈaʊ̯dər > brˈaʊ̯dɐ	Postvocalic /r/ is vocalized to /ɐ/
 brˈaʊ̯dɐ		Final form
 
 <Proto-Germanic "bear": /bˈerɔːː/ <berô>
-	>Northern Low Saxon: */bˈeːɐ/ - /bˈoːɐ/ <Baar> [-1]
+	>Northern Low Saxon: */bˈeːɐ/ - /bˈɔːɐ/ <Baar> [-1]
 bˈerɔːː		Etymon
 STAGE 1: WEST GERMANIC
 bˈerɔːː > bˈerɔː	/-ɔːː/ suffix shortens to /-ɔː/
@@ -415,20 +415,21 @@ drˈɔːm > drˈaʊ̯m	/ɔː, eː/ > /aʊ̯, aɪ̯/
 drˈaʊ̯m		Final form
 
 <Proto-Germanic "dry": /drˈɑu̯ɣiz/ <draugiz>
-	>Northern Low Saxon: */drˈɔʏ̯ʝ/ - /drˈɔʏ̯ç/ <dröög> [-1]
+	>Northern Low Saxon: /drˈɔʏ̯ç/ <dröög> (8 changes)
 drˈɑu̯ɣiz		Etymon
 STAGE 1: WEST GERMANIC
 drˈɑu̯ɣiz > drˈɑu̯ɣi	Loss of word final /-z/ suffix
 STAGE 2: OLD SAXON
 drˈɑu̯ɣi > drˈɔːɣi	/ɑi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/
 drˈɔːɣi > drˈœːɣi	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
-drˈœːɣi > drˈœːʝi	/ɣ/ > /ʝ/ before front vowels
 STAGE 3: MIDDLE LOW GERMAN
-drˈœːʝi > drˈœːʝə	Unstressed vowels reduce to /ə/
+drˈœːɣi > drˈœːɣə	Unstressed vowels reduce to /ə/
 STAGE 4: SCHLESWIGIAN
-drˈœːʝə > drˈœːʝ	Final /ə/ apocope
-drˈœːʝ > drˈɔʏ̯ʝ	/øː, œː/ > /ɔʏ̯/
-drˈɔʏ̯ʝ		Final form
+drˈœːɣə > drˈœːːɣ	Final /ə/ is dropped with compensatory lengthening of preceding vowel
+drˈœːːɣ > drˈœːɣ	Overlong vowels are merged with long vowels
+drˈœːɣ > drˈœːç	/x~ɣ/ palatalizes to /ç~ʝ/ except after back vowels
+drˈœːç > drˈɔʏ̯ç	/øː, œː/ > /ɔʏ̯/
+drˈɔʏ̯ç		Final form
 
 <Proto-Germanic "deep": /dˈeu̯pɑz/ <deupaz>
 	>Northern Low Saxon: /dˈaɪ̯b/ <deep> (6 changes)
@@ -589,7 +590,7 @@ jˈuː > ʒˈuː	/j/ > /ʒ/ in onset
 ʒˈuː		Final form
 
 <Proto-Germanic "year": /jˈɛːrɑ̃/ <jērą>
-	>Northern Low Saxon: /ʒˈoːɐ/ <Johr> (6 changes)
+	>Northern Low Saxon: */ʒˈɔːɐ/ - /ʒˈoːɐ/ <Johr> [-1]
 jˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 jˈɛːrɑ̃ > jˈɑːrɑ̃	Stressed /ɛː/ > /aː/
@@ -598,9 +599,8 @@ jˈɑːrɑ̃ > jˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: SCHLESWIGIAN
 jˈɑːr > ʒˈɑːr	/j/ > /ʒ/ in onset
 ʒˈɑːr > ʒˈɔːr	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ʒˈɔːr > ʒˈoːr	/ɔː/ > /oː/
-ʒˈoːr > ʒˈoːɐ	Postvocalic /r/ is vocalized to /ɐ/
-ʒˈoːɐ		Final form
+ʒˈɔːr > ʒˈɔːɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʒˈɔːɐ		Final form
 
 <Proto-Germanic "knee": /knˈewɑ̃/ <knewą>
 	>Northern Low Saxon: /kʰnˈaɪ̯/ <Knee> (6 changes)
@@ -618,7 +618,7 @@ kʰnˈeː > kʰnˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
 kʰnˈaɪ̯		Final form
 
 <Proto-Germanic "come": /kʷˈemɑnɑ̃/ <kwemaną>
-	>Northern Low Saxon: */kʰˈuu̯mm̩/ - /kʰˈoːmm̩/ <kamen> [-3]
+	>Northern Low Saxon: */kʰˈuu̯mm̩/ - /kʰˈɔːmm̩/ <kamen> [-3]
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -724,15 +724,16 @@ kˈuː > kʰˈuː	Allophonic aspiration of voiceless stops before stressed sylla
 kʰˈuː		Final form
 
 <Proto-Germanic "cold": /kˈɑldɑz/ <kaldaz>
-	>Northern Low Saxon: */kʰˈald/ - /kʰˈaʊ̯ld/ <koolt> [-2]
+	>Northern Low Saxon: */kʰˈɔld/ - /kʰˈaʊ̯ld/ <koolt> [-3]
 kˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑldɑz > kˈɑldɑ	Loss of word final /-z/ suffix
 kˈɑldɑ > kˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: SCHLESWIGIAN
-kˈɑld > kʰˈɑld	Allophonic aspiration of voiceless stops before stressed syllables
-kʰˈɑld > kʰˈald	Short vowels laxen and/or lower
-kʰˈald		Final form
+STAGE 2: MIDDLE LOW GERMAN
+kˈɑld > kˈɔld	/ɑ/ > /ɔ/ before /l/
+STAGE 3: SCHLESWIGIAN
+kˈɔld > kʰˈɔld	Allophonic aspiration of voiceless stops before stressed syllables
+kʰˈɔld		Final form
 
 <Proto-Germanic "calf": /kˈɑlβɑz/ <kalbaz>
 	>Northern Low Saxon: */kʰˈalf/ - /kʰˈaːf/ <Kalf> [-1]
@@ -767,7 +768,7 @@ kʰˈænn̩ > kʰˈɛnn̩	/æ/ > /ɛ/
 kʰˈɛnn̩		Final form
 
 <Proto-Germanic "cat": /kˈɑttɔ̃ː/ <kattǭ>
-	>Northern Low Saxon: */kʰˈoːd/ - /kʰˈat/ <Katt> [-3]
+	>Northern Low Saxon: */kʰˈɔːd/ - /kʰˈat/ <Katt> [-3]
 kˈɑttɔ̃ː		Etymon
 STAGE 1: WEST GERMANIC
 kˈɑttɔ̃ː > kˈɑttɑː	/(j)ɔ̃ː, ɔː/ suffix > /ɑː/ [UNCERTAIN]
@@ -780,9 +781,8 @@ STAGE 4: SCHLESWIGIAN
 kˈɑtə > kˈɑːt	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 kˈɑːt > kʰˈɑːt	Allophonic aspiration of voiceless stops before stressed syllables
 kʰˈɑːt > kʰˈɔːt	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-kʰˈɔːt > kʰˈoːt	/ɔː/ > /oː/
-kʰˈoːt > kʰˈoːd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-kʰˈoːd		Final form
+kʰˈɔːt > kʰˈɔːd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+kʰˈɔːd		Final form
 
 <Proto-Germanic "light": /lˈeu̯xtɑ̃/ <leuhtą>
 	>Northern Low Saxon: */lˈaɪ̯ç/ - /lˈɪç/ <Licht> [-2]
@@ -889,7 +889,7 @@ lˈɑnd > lˈand	Short vowels laxen and/or lower
 lˈand		Final form
 
 <Proto-Germanic "leaf": /lˈɑu̯βɑ̃/ <laubą>
-	>Northern Low Saxon: */lˈaʊ̯f/ - /lˈoːf/ <Loof> [-3]
+	>Northern Low Saxon: /lˈaʊ̯f/ <Loof> (5 changes)
 lˈɑu̯βɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 lˈɑu̯βɑ̃ > lˈɑu̯β	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1055,7 +1055,7 @@ mˈaʊ̯dər > mˈaʊ̯dɐ	Postvocalic /r/ is vocalized to /ɐ/
 mˈaʊ̯dɐ		Final form
 
 <Proto-Germanic "moon": /mˈɛːnɔːː/ <mēnô>
-	>Northern Low Saxon: /mˈoːn/ <Maan> (8 changes)
+	>Northern Low Saxon: /mˈɔːn/ <Maan> (7 changes)
 mˈɛːnɔːː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːː > mˈɑːnɔːː	Stressed /ɛː/ > /aː/
@@ -1069,11 +1069,10 @@ STAGE 5: SCHLESWIGIAN
 mˈɑːnə > mˈɑːːn	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 mˈɑːːn > mˈɑːn	Overlong vowels are merged with long vowels
 mˈɑːn > mˈɔːn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-mˈɔːn > mˈoːn	/ɔː/ > /oː/
-mˈoːn		Final form
+mˈɔːn		Final form
 
 <Proto-Germanic "month": /mˈɛːnɔːθs/ <mēnōþs>
-	>Northern Low Saxon: */mˈoːnd/ - /mˈoːn/ <Maand> [-1]
+	>Northern Low Saxon: /mˈɔːnd/ <Maand> (8 changes)
 mˈɛːnɔːθs		Etymon
 STAGE 1: NORTHWEST GERMANIC
 mˈɛːnɔːθs > mˈɑːnɔːθs	Stressed /ɛː/ > /aː/
@@ -1087,8 +1086,7 @@ mˈɑːnɑd > mˈɑːnəd	Unstressed vowels reduce to /ə/
 mˈɑːnəd > mˈɑːnd	Schwa deletes between sonorant and obstruent
 STAGE 4: SCHLESWIGIAN
 mˈɑːnd > mˈɔːnd	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-mˈɔːnd > mˈoːnd	/ɔː/ > /oː/
-mˈoːnd		Final form
+mˈɔːnd		Final form
 
 <Proto-Germanic "nine": /nˈewun/ <newun>
 	>Northern Low Saxon: */nˈeːm̩/ - /nˈeːŋ̩/ <negen> [-1]
@@ -1142,7 +1140,7 @@ nˈaʊ̯rdər > nˈaʊ̯ɐdɐ	Postvocalic /r/ is vocalized to /ɐ/
 nˈaʊ̯ɐdɐ		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>Northern Low Saxon: */nˈoːɡd/ - /nˈoːkd̥/ <naakt> [-2]
+	>Northern Low Saxon: /nˈɔːɡd/ <naakt> (9 changes)
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
@@ -1156,12 +1154,11 @@ nˈɑkəd > nˈɑɑ̯kəd	Breaking: short vowels in stressed open syllables leng
 STAGE 4: SCHLESWIGIAN
 nˈɑɑ̯kəd > nˈɑɑ̯kd	Schwa deletes between two consonants
 nˈɑɑ̯kd > nˈɔːkd	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-nˈɔːkd > nˈoːkd	/ɔː/ > /oː/
-nˈoːkd > nˈoːɡd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-nˈoːɡd		Final form
+nˈɔːkd > nˈɔːɡd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+nˈɔːɡd		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
-	>Northern Low Saxon: /nˈoːm/ <Naam> (7 changes)
+	>Northern Low Saxon: /nˈɔːm/ <Naam> (6 changes)
 nˈɑmɔːː		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑmɔːː > nˈɑmɔː	/-ɔːː/ suffix shortens to /-ɔː/
@@ -1173,11 +1170,10 @@ nˈɑmə > nˈɑɑ̯mə	Breaking: short vowels in stressed open syllables length
 STAGE 4: SCHLESWIGIAN
 nˈɑɑ̯mə > nˈɑːɑ̯m	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 nˈɑːɑ̯m > nˈɔːm	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-nˈɔːm > nˈoːm	/ɔː/ > /oː/
-nˈoːm		Final form
+nˈɔːm		Final form
 
 <Proto-Germanic "nose": /nˈɑsɔː/ <nasō>
-	>Northern Low Saxon: */nˈoːz/ - /nˈeːz/ <Nees> [-1]
+	>Northern Low Saxon: */nˈɔːz/ - /nˈeːz/ <Nees> [-1]
 nˈɑsɔː		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑsɔː > nˈɑsu	/ɔː/ suffix > /u/
@@ -1190,8 +1186,7 @@ nˈɑzə > nˈɑɑ̯zə	Breaking: short vowels in stressed open syllables length
 STAGE 4: SCHLESWIGIAN
 nˈɑɑ̯zə > nˈɑːɑ̯z	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 nˈɑːɑ̯z > nˈɔːz	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-nˈɔːz > nˈoːz	/ɔː/ > /oː/
-nˈoːz		Final form
+nˈɔːz		Final form
 
 <Proto-Germanic "night": /nˈɑxts/ <nahts>
 	>Northern Low Saxon: /nˈax/ <Nacht> (3 changes)
@@ -1204,7 +1199,7 @@ nˈɑx > nˈax	Short vowels laxen and/or lower
 nˈax		Final form
 
 <Proto-Germanic "fingernail": /nˈɑɣlɑz/ <naglaz>
-	>Northern Low Saxon: /nˈoːɡl̩/ <Nagel> (10 changes)
+	>Northern Low Saxon: /nˈɔːɡl̩/ <Nagel> (9 changes)
 nˈɑɣlɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑɣlɑz > nˈɑɣlɑ	Loss of /-z/ suffix
@@ -1219,11 +1214,10 @@ nˈɑɑ̯ɣəl > nˈɑɑ̯ɣl	Schwa deletes between two consonants
 nˈɑɑ̯ɣl > nˈɑɑ̯ɣl̩	Final sonorant after an obstruent becomes syllabic
 nˈɑɑ̯ɣl̩ > nˈɑɑ̯ɡl̩	/ɣ/ > /ɡ/ in syllable onset
 nˈɑɑ̯ɡl̩ > nˈɔːɡl̩	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-nˈɔːɡl̩ > nˈoːɡl̩	/ɔː/ > /oː/
-nˈoːɡl̩		Final form
+nˈɔːɡl̩		Final form
 
 <Proto-Germanic "needle": /nˈɛːθlɔː/ <nēþlō>
-	>Northern Low Saxon: /nˈoːdl̩/ <Nadel> (10 changes)
+	>Northern Low Saxon: /nˈɔːdl̩/ <Nadel> (9 changes)
 nˈɛːθlɔː		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːθlɔː > nˈɑːθlɔː	Stressed /ɛː/ > /aː/
@@ -1240,8 +1234,7 @@ STAGE 6: SCHLESWIGIAN
 nˈɑːdlə > nˈɑːdl	Final /ə/ apocope
 nˈɑːdl > nˈɑːdl̩	Final sonorant after an obstruent becomes syllabic
 nˈɑːdl̩ > nˈɔːdl̩	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-nˈɔːdl̩ > nˈoːdl̩	/ɔː/ > /oː/
-nˈoːdl̩		Final form
+nˈɔːdl̩		Final form
 
 <Proto-Germanic "plough": /plˈɔːɣɑz/ <plōgaz>
 	>Northern Low Saxon: /pʰlˈaʊ̯x/ <Ploog> (7 changes)
@@ -1424,7 +1417,7 @@ STAGE 4: SCHLESWIGIAN
 ʃˈɪd		Final form
 
 <Proto-Germanic "shape": /skˈɑpjɑnɑ̃/ <skapjaną>
-	>Northern Low Saxon: */ʃˈɛbm̩/ - /ʃˈoːbm̩/ <schapen> [-2]
+	>Northern Low Saxon: */ʃˈɛbm̩/ - /ʃˈɔːbm̩/ <schapen> [-2]
 skˈɑpjɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 skˈɑpjɑnɑ̃ > skˈɑpjɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1491,7 +1484,7 @@ STAGE 4: SCHLESWIGIAN
 ʃˈaʊ̯x		Final form
 
 <Proto-Germanic "sheep": /skˈɛːpɑ̃/ <skēpą>
-	>Northern Low Saxon: /ʃˈoːb/ <Schaap> (6 changes)
+	>Northern Low Saxon: /ʃˈɔːb/ <Schaap> (5 changes)
 skˈɛːpɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 skˈɛːpɑ̃ > skˈɑːpɑ̃	Stressed /ɛː/ > /aː/
@@ -1501,12 +1494,11 @@ STAGE 3: MIDDLE LOW GERMAN
 skˈɑːp > ʃˈɑːp	Word-initial /sk/ > /ʃ/
 STAGE 4: SCHLESWIGIAN
 ʃˈɑːp > ʃˈɔːp	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ʃˈɔːp > ʃˈoːp	/ɔː/ > /oː/
-ʃˈoːp > ʃˈoːb	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-ʃˈoːb		Final form
+ʃˈɔːp > ʃˈɔːb	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+ʃˈɔːb		Final form
 
 <Proto-Germanic "slay": /slˈɑxɑnɑ̃/ <slahaną>
-	>Northern Low Saxon: */ʃlˈoːn/ - /slˈoːn/ <slaan> [-1]
+	>Northern Low Saxon: /slˈɔːn/ <slaan> (7 changes)
 slˈɑxɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑxɑnɑ̃ > slˈɑxɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -1518,12 +1510,10 @@ slˈɑən > slˈɑɑ̯ən	Breaking: short vowels in stressed open syllables leng
 slˈɑɑ̯ən > slˈɑɑ̯n	Hiatus resolution
 STAGE 3: SCHLESWIGIAN
 slˈɑɑ̯n > slˈɔːn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-slˈɔːn > slˈoːn	/ɔː/ > /oː/
-slˈoːn > ʃlˈoːn	/s/ > /ʃ/ in syllable onset before another consonant
-ʃlˈoːn		Final form
+slˈɔːn		Final form
 
 <Proto-Germanic "snake": /slˈɑŋɡɔːː/ <slangô>
-	>Northern Low Saxon: */ʃlˈaŋ/ - /slˈaŋ/ <Slang> [-1]
+	>Northern Low Saxon: /slˈaŋ/ <Slang> (6 changes)
 slˈɑŋɡɔːː		Etymon
 STAGE 1: WEST GERMANIC
 slˈɑŋɡɔːː > slˈɑŋɡɔː	/-ɔːː/ suffix shortens to /-ɔː/
@@ -1534,12 +1524,11 @@ slˈɑŋɡɔ > slˈɑŋɡə	Unstressed vowels reduce to /ə/
 STAGE 4: SCHLESWIGIAN
 slˈɑŋɡə > slˈɑŋɡ	Final /ə/ apocope
 slˈɑŋɡ > slˈɑŋ	/ŋɡ, ŋk/ > /ŋ/
-slˈɑŋ > ʃlˈɑŋ	/s/ > /ʃ/ in syllable onset before another consonant
-ʃlˈɑŋ > ʃlˈaŋ	Short vowels laxen and/or lower
-ʃlˈaŋ		Final form
+slˈɑŋ > slˈaŋ	Short vowels laxen and/or lower
+slˈaŋ		Final form
 
 <Proto-Germanic "sleep": /slˈɛːpɑnɑ̃/ <slēpaną>
-	>Northern Low Saxon: */ʃlˈoːbm̩/ - /slˈoːbm̩/ <slapen> [-1]
+	>Northern Low Saxon: /slˈɔːbm̩/ <slapen> (7 changes)
 slˈɛːpɑnɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 slˈɛːpɑnɑ̃ > slˈɑːpɑnɑ̃	Stressed /ɛː/ > /aː/
@@ -1550,11 +1539,9 @@ slˈɑːpɑn > slˈɑːpən	Unstressed vowels reduce to /ə/
 STAGE 4: SCHLESWIGIAN
 slˈɑːpən > slˈɑːpn̩	/ən/ reduces to /-n/
 slˈɑːpn̩ > slˈɔːpn̩	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-slˈɔːpn̩ > slˈoːpn̩	/ɔː/ > /oː/
-slˈoːpn̩ > ʃlˈoːpn̩	/s/ > /ʃ/ in syllable onset before another consonant
-ʃlˈoːpn̩ > ʃlˈoːpm̩	/-(e)n/ > /-m/ following labials
-ʃlˈoːpm̩ > ʃlˈoːbm̩	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-ʃlˈoːbm̩		Final form
+slˈɔːpn̩ > slˈɔːpm̩	/-(e)n/ > /-m/ following labials
+slˈɔːpm̩ > slˈɔːbm̩	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+slˈɔːbm̩		Final form
 
 <Proto-Germanic "snow": /snˈɑi̯wɑz/ <snaiwaz>
 	>Northern Low Saxon: */ʃnˈaɪ̯v/ - /ʃnˈaɪ̯/ <Snee> [-1]
@@ -1608,7 +1595,7 @@ stˈeːrn > ʃtˈeːrn	/s/ > /ʃ/ in syllable onset before another consonant
 ʃtˈeːɐn		Final form
 
 <Proto-Germanic "storm": /stˈurmɑz/ <sturmaz>
-	>Northern Low Saxon: /ʃtˈɔɐm/ <Storm> (6 changes)
+	>Northern Low Saxon: /ʃtˈɔːm/ <Storm> (7 changes)
 stˈurmɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 stˈurmɑz > stˈormɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -1620,7 +1607,8 @@ stˈorm > stˈɔrm	Short /o/ > /ɔ/
 STAGE 4: SCHLESWIGIAN
 stˈɔrm > ʃtˈɔrm	/s/ > /ʃ/ in syllable onset before another consonant
 ʃtˈɔrm > ʃtˈɔɐm	Postvocalic /r/ is vocalized to /ɐ/
-ʃtˈɔɐm		Final form
+ʃtˈɔɐm > ʃtˈɔːm	Hiatus resolution
+ʃtˈɔːm		Final form
 
 <Proto-Germanic "stone": /stˈɑi̯nɑz/ <stainaz>
 	>Northern Low Saxon: /ʃtˈaɪ̯n/ <Steen> (6 changes)
@@ -2089,15 +2077,16 @@ zˈeːvl̩ > zˈaɪ̯vl̩	/ɔː, eː/ > /aʊ̯, aɪ̯/
 zˈaɪ̯vl̩		Final form
 
 <Proto-Germanic "salt": /sˈɑltɑ̃/ <saltą>
-	>Northern Low Saxon: */zˈald/ - /zˈɔld/ <Solt> [-1]
+	>Northern Low Saxon: /zˈɔld/ <Solt> (4 changes)
 sˈɑltɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈɑltɑ̃ > sˈɑlt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: SCHLESWIGIAN
-sˈɑlt > zˈɑlt	/s/ > /z/ in syllable onset
-zˈɑlt > zˈalt	Short vowels laxen and/or lower
-zˈalt > zˈald	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-zˈald		Final form
+STAGE 2: MIDDLE LOW GERMAN
+sˈɑlt > sˈɔlt	/ɑ/ > /ɔ/ before /l/
+STAGE 3: SCHLESWIGIAN
+sˈɔlt > zˈɔlt	/s/ > /z/ in syllable onset
+zˈɔlt > zˈɔld	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+zˈɔld		Final form
 
 <Proto-Germanic "sand": /sˈɑmdɑz/ <samdaz>
 	>Northern Low Saxon: /zˈand/ <Sand> (5 changes)
@@ -2153,7 +2142,7 @@ zˈɔʏ̯kŋ̩ > zˈɔʏ̯ɡŋ̩	Lenition: /p, t, k/ following stressed vowels >
 zˈɔʏ̯ɡŋ̩		Final form
 
 <Proto-Germanic "tear": /trˈɑxnuz/ <trahnuz>
-	>Northern Low Saxon: /tʰrˈoːn/ <Traan> (9 changes)
+	>Northern Low Saxon: /tʰrˈɔːn/ <Traan> (8 changes)
 trˈɑxnuz		Etymon
 STAGE 1: WEST GERMANIC
 trˈɑxnuz > trˈɑxnu	Loss of /-z/ suffix
@@ -2166,11 +2155,10 @@ STAGE 3: SCHLESWIGIAN
 trˈɑɑ̯nə > trˈɑːɑ̯n	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 trˈɑːɑ̯n > tʰrˈɑːɑ̯n	Allophonic aspiration of voiceless stops before stressed syllables
 tʰrˈɑːɑ̯n > tʰrˈɔːn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-tʰrˈɔːn > tʰrˈoːn	/ɔː/ > /oː/
-tʰrˈoːn		Final form
+tʰrˈɔːn		Final form
 
 <Proto-Germanic "twenty": /twɑi̯tˈiɣiwiz/ <twai tigiwiz>
-	>Northern Low Saxon: */tʰvtʰˈeːʝv/ - /tʰvˈɪndi/ <twintig> [-6]
+	>Northern Low Saxon: */tʰvtʰˈeːçv/ - /tʰvˈɪndi/ <twintig> [-6]
 twɑi̯tˈiɣiwiz		Etymon
 STAGE 1: WEST GERMANIC
 twɑi̯tˈiɣiwiz > twɛːtˈiɣiwiz	Unstressed /ɑi̯, ɑu̯/ > /ɛː, ɔː/
@@ -2181,17 +2169,17 @@ STAGE 3: NORTH SEA GERMANIC
 twɛːtˈiɣiwi > twɛːtˈiɣiw	Loss of /-i/ suffix
 STAGE 4: OLD SAXON
 twɛːtˈiɣiw > twɛtˈiɣiw	Unstressed long vowels shortened
-twɛtˈiɣiw > twɛtˈiʝiw	/ɣ/ > /ʝ/ before front vowels
 STAGE 5: MIDDLE LOW GERMAN
-twɛtˈiʝiw > tʋɛtˈiʝiʋ	/w/ > /ʋ/
-tʋɛtˈiʝiʋ > tvɛtˈiʝiv	/ʋ/ > /v/
-tvɛtˈiʝiv > tvətˈiʝəv	Unstressed vowels reduce to /ə/
-tvətˈiʝəv > tvətˈee̯ʝəv	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+twɛtˈiɣiw > tʋɛtˈiɣiʋ	/w/ > /ʋ/
+tʋɛtˈiɣiʋ > tvɛtˈiɣiv	/ʋ/ > /v/
+tvɛtˈiɣiv > tvətˈiɣəv	Unstressed vowels reduce to /ə/
+tvətˈiɣəv > tvətˈee̯ɣəv	Breaking: short vowels in stressed open syllables lengthen into diphthongs
 STAGE 6: SCHLESWIGIAN
-tvətˈee̯ʝəv > tvtˈee̯ʝv	Schwa deletes between two consonants
-tvtˈee̯ʝv > tʰvtʰˈee̯ʝv	Allophonic aspiration of voiceless stops before stressed syllables
-tʰvtʰˈee̯ʝv > tʰvtʰˈeːʝv	/ɛː, ɛːɛ̯, e(ː)e̯/ > /eː/
-tʰvtʰˈeːʝv		Final form
+tvətˈee̯ɣəv > tvtˈee̯ɣv	Schwa deletes between two consonants
+tvtˈee̯ɣv > tʰvtʰˈee̯ɣv	Allophonic aspiration of voiceless stops before stressed syllables
+tʰvtʰˈee̯ɣv > tʰvtʰˈee̯çv	/x~ɣ/ palatalizes to /ç~ʝ/ except after back vowels
+tʰvtʰˈee̯çv > tʰvtʰˈeːçv	/ɛː, ɛːɛ̯, e(ː)e̯/ > /eː/
+tʰvtʰˈeːçv		Final form
 
 <Proto-Germanic "two": /twˈɑi̯/ <twai>
 	>Northern Low Saxon: /tʰvˈaɪ̯/ <twei> (6 changes)
@@ -2591,7 +2579,7 @@ vˈynʃn̩ > vˈʏnʃn̩	Short vowels laxen and/or lower
 vˈʏnʃn̩		Final form
 
 <Proto-Germanic "worm": /wˈurmiz/ <wurmiz>
-	>Northern Low Saxon: */vˈʊɐm/ - /vˈɔːm/ <Worm> [-2]
+	>Northern Low Saxon: /vˈɔːm/ <Worm> (7 changes)
 wˈurmiz		Etymon
 STAGE 1: WEST GERMANIC
 wˈurmiz > wˈurmi	Loss of /-z/ suffix
@@ -2600,10 +2588,11 @@ wˈurmi > wˈurm	Loss of /-i/ suffix from singular nouns
 STAGE 3: MIDDLE LOW GERMAN
 wˈurm > ʋˈurm	/w/ > /ʋ/
 ʋˈurm > vˈurm	/ʋ/ > /v/
+vˈurm > vˈɔrm	/u/ > /ɔ/ before /r/
 STAGE 4: SCHLESWIGIAN
-vˈurm > vˈʊrm	Short vowels laxen and/or lower
-vˈʊrm > vˈʊɐm	Postvocalic /r/ is vocalized to /ɐ/
-vˈʊɐm		Final form
+vˈɔrm > vˈɔɐm	Postvocalic /r/ is vocalized to /ɐ/
+vˈɔɐm > vˈɔːm	Hiatus resolution
+vˈɔːm		Final form
 
 <Proto-Germanic "root": /wˈurtwɑluz/ <wurtwaluz>
 	>Northern Low Saxon: */vˈaʊ̯ɐdvl̩/ - /vˈʊdl̩/ <Wuttel> [-4]
@@ -2685,7 +2674,7 @@ vˈaɐm > vˈaːm	Hiatus resolution
 vˈaːm		Final form
 
 <Proto-Germanic "water": /wˈɑtɔːr/ <watōr>
-	>Northern Low Saxon: /vˈoːdɐ/ <Water> (10 changes)
+	>Northern Low Saxon: /vˈɔːdɐ/ <Water> (9 changes)
 wˈɑtɔːr		Etymon
 STAGE 1: WEST GERMANIC
 wˈɑtɔːr > wˈɑtɔr	Long vowels are shortened in unstressed syllables
@@ -2697,10 +2686,9 @@ vˈɑtɑr > vˈɑtər	Unstressed vowels reduce to /ə/
 vˈɑtər > vˈɑɑ̯tər	Breaking: short vowels in stressed open syllables lengthen into diphthongs
 STAGE 3: SCHLESWIGIAN
 vˈɑɑ̯tər > vˈɔːtər	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-vˈɔːtər > vˈoːtər	/ɔː/ > /oː/
-vˈoːtər > vˈoːdər	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-vˈoːdər > vˈoːdɐ	Postvocalic /r/ is vocalized to /ɐ/
-vˈoːdɐ		Final form
+vˈɔːtər > vˈɔːdər	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+vˈɔːdər > vˈɔːdɐ	Postvocalic /r/ is vocalized to /ɐ/
+vˈɔːdɐ		Final form
 
 <Proto-Germanic "leap": /xlˈɑu̯pɑnɑ̃/ <hlaupaną>
 	>Northern Low Saxon: /lˈaʊ̯bm̩/ <lopen> (9 changes)
@@ -2878,7 +2866,7 @@ hˈeː > hˈaɪ̯	/ɔː, eː/ > /aʊ̯, aɪ̯/
 hˈaɪ̯		Final form
 
 <Proto-Germanic "hundred": /xˈundɑrɑðɑ̃/ <hundaradą>
-	>Northern Low Saxon: */hˈʊndrd/ - /hˈʊnɐd̥/ <hunnert> [-3]
+	>Northern Low Saxon: */hˈʊndrd/ - /hˈʊnɐd/ <hunnert> [-2]
 xˈundɑrɑðɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xˈundɑrɑðɑ̃ > xˈundɑrɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3025,7 +3013,7 @@ hˈɑlf > hˈalf	Short vowels laxen and/or lower
 hˈalf		Final form
 
 <Proto-Germanic "hand": /xˈɑnduz/ <handuz>
-	>Northern Low Saxon: */hˈoːn/ - /hˈand/ <Hand> [-3]
+	>Northern Low Saxon: */hˈɔːn/ - /hˈand/ <Hand> [-3]
 xˈɑnduz		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑnduz > xˈɑndu	Loss of /-z/ suffix
@@ -3039,8 +3027,7 @@ hˈɑndə > hˈɑnnə	/nd/ > /nn/
 hˈɑnnə > hˈɑnə	Loss of gemination
 hˈɑnə > hˈɑːn	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 hˈɑːn > hˈɔːn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-hˈɔːn > hˈoːn	/ɔː/ > /oː/
-hˈoːn		Final form
+hˈɔːn		Final form
 
 <Proto-Germanic "hen": /xˈɑnjɔː/ <hanjō>
 	>Northern Low Saxon: */hˈaɪ̯n/ - /hˈeːn/ <Hehn> [-3]
@@ -3064,7 +3051,7 @@ hˈeːn > hˈaɪ̯n	/ɔː, eː/ > /aʊ̯, aɪ̯/
 hˈaɪ̯n		Final form
 
 <Proto-Germanic "hare": /xˈɑsɔːː/ <hasô>
-	>Northern Low Saxon: /hˈoːz/ <Haas> (9 changes)
+	>Northern Low Saxon: /hˈɔːz/ <Haas> (8 changes)
 xˈɑsɔːː		Etymon
 STAGE 1: WEST GERMANIC
 xˈɑsɔːː > hˈɑsɔːː	/x/ > /h/ except before obstruents or word-finally
@@ -3078,8 +3065,7 @@ hˈɑzə > hˈɑɑ̯zə	Breaking: short vowels in stressed open syllables length
 STAGE 4: SCHLESWIGIAN
 hˈɑɑ̯zə > hˈɑːɑ̯z	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 hˈɑːɑ̯z > hˈɔːz	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-hˈɔːz > hˈoːz	/ɔː/ > /oː/
-hˈoːz		Final form
+hˈɔːz		Final form
 
 <Proto-Germanic "high": /xˈɑu̯xɑz/ <hauhaz>
 	>Northern Low Saxon: /hˈaʊ̯x/ <hoch> (5 changes)
@@ -3137,7 +3123,7 @@ hˈɛbn̩ > hˈɛbm̩	/-(e)n/ > /-m/ following labials
 hˈɛbm̩		Final form
 
 <Proto-Germanic "hair": /xˈɛːrɑ̃/ <hērą>
-	>Northern Low Saxon: /hˈoːɐ/ <Haar> (6 changes)
+	>Northern Low Saxon: /hˈɔːɐ/ <Haar> (5 changes)
 xˈɛːrɑ̃		Etymon
 STAGE 1: NORTHWEST GERMANIC
 xˈɛːrɑ̃ > xˈɑːrɑ̃	Stressed /ɛː/ > /aː/
@@ -3146,9 +3132,8 @@ xˈɑːrɑ̃ > xˈɑːr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 xˈɑːr > hˈɑːr	/x/ > /h/ except before obstruents or word-finally
 STAGE 3: SCHLESWIGIAN
 hˈɑːr > hˈɔːr	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-hˈɔːr > hˈoːr	/ɔː/ > /oː/
-hˈoːr > hˈoːɐ	Postvocalic /r/ is vocalized to /ɐ/
-hˈoːɐ		Final form
+hˈɔːr > hˈɔːɐ	Postvocalic /r/ is vocalized to /ɐ/
+hˈɔːɐ		Final form
 
 <Proto-Germanic "grass": /ɣrˈɑsɑ̃/ <grasą>
 	>Northern Low Saxon: /ɡrˈas/ <Gras> (3 changes)
@@ -3192,7 +3177,7 @@ STAGE 4: SCHLESWIGIAN
 ɡrˈɔʏ̯n		Final form
 
 <Proto-Germanic "yellow": /ɣˈelwɑz/ <gelwaz>
-	>Northern Low Saxon: */ʝˈeːl/ - /ɡˈeːl/ <geel> [-1]
+	>Northern Low Saxon: /ɡˈeːl/ <geel> (10 changes)
 ɣˈelwɑz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈelwɑz > ɣˈelwɑ	Loss of word final /-z/ suffix
@@ -3201,33 +3186,33 @@ STAGE 1: WEST GERMANIC
 STAGE 2: OLD SAXON
 ɣˈelo > ɣˈɛlo	Short /e/ > /ɛ/
 ɣˈɛlo > ɣˈɛlɔ	Short /o/ > /ɔ/
-ɣˈɛlɔ > ʝˈɛlɔ	/ɣ/ > /ʝ/ before front vowels
 STAGE 3: MIDDLE LOW GERMAN
-ʝˈɛlɔ > ʝˈɛlə	Unstressed vowels reduce to /ə/
-ʝˈɛlə > ʝˈɛɛ̯lə	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+ɣˈɛlɔ > ɣˈɛlə	Unstressed vowels reduce to /ə/
+ɣˈɛlə > ɣˈɛɛ̯lə	Breaking: short vowels in stressed open syllables lengthen into diphthongs
 STAGE 4: SCHLESWIGIAN
-ʝˈɛɛ̯lə > ʝˈɛːɛ̯l	Final /ə/ is dropped with compensatory lengthening of preceding vowel
-ʝˈɛːɛ̯l > ʝˈeːl	/ɛː, ɛːɛ̯, e(ː)e̯/ > /eː/
-ʝˈeːl		Final form
+ɣˈɛɛ̯lə > ɣˈɛːɛ̯l	Final /ə/ is dropped with compensatory lengthening of preceding vowel
+ɣˈɛːɛ̯l > ɡˈɛːɛ̯l	/ɣ/ > /ɡ/ in syllable onset
+ɡˈɛːɛ̯l > ɡˈeːl	/ɛː, ɛːɛ̯, e(ː)e̯/ > /eː/
+ɡˈeːl		Final form
 
 <Proto-Germanic "give": /ɣˈeβɑnɑ̃/ <gebaną>
-	>Northern Low Saxon: */ʝˈeːm̩/ - /ɡˈeːm/ <geven> [-2]
+	>Northern Low Saxon: /ɡˈeːm̩/ <geven> (10 changes)
 ɣˈeβɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈeβɑnɑ̃ > ɣˈeβɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: OLD SAXON
 ɣˈeβɑn > ɣˈɛβɑn	Short /e/ > /ɛ/
-ɣˈɛβɑn > ʝˈɛβɑn	/ɣ/ > /ʝ/ before front vowels
-ʝˈɛβɑn > ʝˈɛvɑn	/β/ > /v/
+ɣˈɛβɑn > ɣˈɛvɑn	/β/ > /v/
 STAGE 3: MIDDLE LOW GERMAN
-ʝˈɛvɑn > ʝˈɛvən	Unstressed vowels reduce to /ə/
-ʝˈɛvən > ʝˈɛɛ̯vən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+ɣˈɛvɑn > ɣˈɛvən	Unstressed vowels reduce to /ə/
+ɣˈɛvən > ɣˈɛɛ̯vən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
 STAGE 4: SCHLESWIGIAN
-ʝˈɛɛ̯vən > ʝˈɛɛ̯vn̩	/ən/ reduces to /-n/
-ʝˈɛɛ̯vn̩ > ʝˈeːvn̩	/ɛɛ̯/ > /eː/
-ʝˈeːvn̩ > ʝˈeːvm̩	/-(e)n/ > /-m/ following labials
-ʝˈeːvm̩ > ʝˈeːm̩	Voiced obstruents assimilate into /-m̩, -n̩, -ŋ̩/
-ʝˈeːm̩		Final form
+ɣˈɛɛ̯vən > ɣˈɛɛ̯vn̩	/ən/ reduces to /-n/
+ɣˈɛɛ̯vn̩ > ɡˈɛɛ̯vn̩	/ɣ/ > /ɡ/ in syllable onset
+ɡˈɛɛ̯vn̩ > ɡˈeːvn̩	/ɛɛ̯/ > /eː/
+ɡˈeːvn̩ > ɡˈeːvm̩	/-(e)n/ > /-m/ following labials
+ɡˈeːvm̩ > ɡˈeːm̩	Voiced obstruents assimilate into /-m̩, -n̩, -ŋ̩/
+ɡˈeːm̩		Final form
 
 <Proto-Germanic "gold": /ɣˈulθɑ̃/ <gulþą>
 	>Northern Low Saxon: */ɡˈɔld/ - /ɡˈʊld/ <Gold> [-1]
@@ -3258,18 +3243,18 @@ STAGE 4: SCHLESWIGIAN
 ɡˈɔd		Final form
 
 <Proto-Germanic "goat": /ɣˈɑi̯ts/ <gaits>
-	>Northern Low Saxon: */ʝˈaɪ̯d/ - /jˈɪt/ <Jitt> [-4]
+	>Northern Low Saxon: */ɡˈaɪ̯d/ - /jˈɪt/ <Jitt> [-4]
 ɣˈɑi̯ts		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑi̯ts > ɣˈɑi̯t	Loss of /-z/~/-s/ suffix
 STAGE 2: OLD SAXON
 ɣˈɑi̯t > ɣˈɛːt	/ɑi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/
-ɣˈɛːt > ʝˈɛːt	/ɣ/ > /ʝ/ before front vowels
 STAGE 3: SCHLESWIGIAN
-ʝˈɛːt > ʝˈeːt	/ɛː/ merges with /eː/
-ʝˈeːt > ʝˈaɪ̯t	/ɔː, eː/ > /aʊ̯, aɪ̯/
-ʝˈaɪ̯t > ʝˈaɪ̯d	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-ʝˈaɪ̯d		Final form
+ɣˈɛːt > ɡˈɛːt	/ɣ/ > /ɡ/ in syllable onset
+ɡˈɛːt > ɡˈeːt	/ɛː/ merges with /eː/
+ɡˈeːt > ɡˈaɪ̯t	/ɔː, eː/ > /aʊ̯, aɪ̯/
+ɡˈaɪ̯t > ɡˈaɪ̯d	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+ɡˈaɪ̯d		Final form
 
 <Proto-Germanic "goose": /ɣˈɑns/ <gans>
 	>Northern Low Saxon: /ɡˈaʊ̯s/ <Goos> (5 changes)
@@ -3286,7 +3271,7 @@ STAGE 4: SCHLESWIGIAN
 ɡˈaʊ̯s		Final form
 
 <Proto-Germanic "geese": /ɣˈɑnsiz/ <gansiz>
-	>Northern Low Saxon: */ʝˈɔʏ̯z/ - /ɡˈɔʏ̯z/ <Göös'> [-1]
+	>Northern Low Saxon: /ɡˈɔʏ̯z/ <Göös'> (9 changes)
 ɣˈɑnsiz		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑnsiz > ɣˈɑnsi	Loss of /-z/ suffix
@@ -3296,16 +3281,16 @@ STAGE 2: NORTH SEA GERMANIC
 STAGE 3: OLD SAXON
 ɣˈɑ̃ːzi > ɣˈɔ̃ːzi	/ɑ̃ː/ > /ɔ̃ː/
 ɣˈɔ̃ːzi > ɣˈœ̃ːzi	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
-ɣˈœ̃ːzi > ʝˈœ̃ːzi	/ɣ/ > /ʝ/ before front vowels
-ʝˈœ̃ːzi > ʝˈœ̃ːz	Loss of /-i/ suffix from plural nouns
+ɣˈœ̃ːzi > ɣˈœ̃ːz	Loss of /-i/ suffix from plural nouns
 STAGE 4: MIDDLE LOW GERMAN
-ʝˈœ̃ːz > ʝˈœːz	Loss of nasal vowels
+ɣˈœ̃ːz > ɣˈœːz	Loss of nasal vowels
 STAGE 5: SCHLESWIGIAN
-ʝˈœːz > ʝˈɔʏ̯z	/øː, œː/ > /ɔʏ̯/
-ʝˈɔʏ̯z		Final form
+ɣˈœːz > ɡˈœːz	/ɣ/ > /ɡ/ in syllable onset
+ɡˈœːz > ɡˈɔʏ̯z	/øː, œː/ > /ɔʏ̯/
+ɡˈɔʏ̯z		Final form
 
 <Proto-Germanic "yarn": /ɣˈɑrnɑ̃/ <garną>
-	>Northern Low Saxon: /ɡˈoːɐn/ <Gaarn> (6 changes)
+	>Northern Low Saxon: /ɡˈɔːɐn/ <Gaarn> (5 changes)
 ɣˈɑrnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑrnɑ̃ > ɣˈɑrn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
@@ -3314,9 +3299,8 @@ STAGE 2: MIDDLE LOW GERMAN
 STAGE 3: SCHLESWIGIAN
 ɣˈɑɑ̯rn > ɡˈɑɑ̯rn	/ɣ/ > /ɡ/ in syllable onset
 ɡˈɑɑ̯rn > ɡˈɔːrn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ɡˈɔːrn > ɡˈoːrn	/ɔː/ > /oː/
-ɡˈoːrn > ɡˈoːɐn	Postvocalic /r/ is vocalized to /ɐ/
-ɡˈoːɐn		Final form
+ɡˈɔːrn > ɡˈɔːɐn	Postvocalic /r/ is vocalized to /ɐ/
+ɡˈɔːɐn		Final form
 
 <Proto-Germanic "guest": /ɣˈɑstiz/ <gastiz>
 	>Northern Low Saxon: */ɡˈast/ - /ɡˈas/ <Gast> [-1]
@@ -3331,15 +3315,14 @@ STAGE 3: SCHLESWIGIAN
 ɡˈast		Final form
 
 <Proto-Germanic "go": /ɣˈɑːnɑ̃/ <gāną>
-	>Northern Low Saxon: /ɡˈoːn/ <gahn> (4 changes)
+	>Northern Low Saxon: /ɡˈɔːn/ <gahn> (3 changes)
 ɣˈɑːnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 ɣˈɑːnɑ̃ > ɣˈɑːn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 2: SCHLESWIGIAN
 ɣˈɑːn > ɡˈɑːn	/ɣ/ > /ɡ/ in syllable onset
 ɡˈɑːn > ɡˈɔːn	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ɡˈɔːn > ɡˈoːn	/ɔː/ > /oː/
-ɡˈoːn		Final form
+ɡˈɔːn		Final form
 
 <Proto-Germanic "good": /ɣˈɔːðɑz/ <gōdaz>
 	>Northern Low Saxon: */ɡˈaʊ̯d/ - /ɡˈuːd/ <goot> [-3]
@@ -3650,16 +3633,18 @@ fˈɔlɡn̩ > fˈɔlɡŋ̩	/-(e)n/ > /-ŋ/ following velars
 fˈɔlɡŋ̩		Final form
 
 <Proto-Germanic "for": /ɸˈuri/ <furi>
-	>Northern Low Saxon: */fˈʊɐ/ - /fˈøːɐ/ <för> [-2]
+	>Northern Low Saxon: */fˈɔː/ - /fˈøːɐ/ <för> [-2]
 ɸˈuri		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈuri > fˈuri	/ɸ/ > /f/
 STAGE 2: NORTH SEA GERMANIC
 fˈuri > fˈur	Loss of /-i/ suffix
-STAGE 3: SCHLESWIGIAN
-fˈur > fˈʊr	Short vowels laxen and/or lower
-fˈʊr > fˈʊɐ	Postvocalic /r/ is vocalized to /ɐ/
-fˈʊɐ		Final form
+STAGE 3: MIDDLE LOW GERMAN
+fˈur > fˈɔr	/u/ > /ɔ/ before /r/
+STAGE 4: SCHLESWIGIAN
+fˈɔr > fˈɔɐ	Postvocalic /r/ is vocalized to /ɐ/
+fˈɔɐ > fˈɔː	Hiatus resolution
+fˈɔː		Final form
 
 <Proto-Germanic "fox": /ɸˈuxsɑz/ <fuhsaz>
 	>Northern Low Saxon: /fˈɔs/ <Voss> (7 changes)
@@ -3678,7 +3663,7 @@ fˈɔss > fˈɔs	Loss of gemination
 fˈɔs		Final form
 
 <Proto-Germanic "bird": /ɸˈuɣlɑz/ <fuglaz>
-	>Northern Low Saxon: */fˈaʊ̯ɡl̩/ - /fˈoːɡl̩/ <Vagel> [-3]
+	>Northern Low Saxon: */fˈaʊ̯ɡl̩/ - /fˈɔːɡl̩/ <Vagel> [-3]
 ɸˈuɣlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ɸˈuɣlɑz > ɸˈoɣlɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
@@ -3701,7 +3686,7 @@ fˈɔːɡl̩ > fˈaʊ̯ɡl̩	/ɔː, eː/ > /aʊ̯, aɪ̯/
 fˈaʊ̯ɡl̩		Final form
 
 <Proto-Germanic "father": /ɸˈɑðɛːr/ <fadēr>
-	>Northern Low Saxon: /fˈoːdɐ/ <Vader> (9 changes)
+	>Northern Low Saxon: /fˈɔːdɐ/ <Vader> (8 changes)
 ɸˈɑðɛːr		Etymon
 STAGE 1: WEST GERMANIC
 ɸˈɑðɛːr > ɸˈɑðɛr	Long vowels are shortened in unstressed syllables
@@ -3714,9 +3699,8 @@ fˈɑdɑr > fˈɑdər	Unstressed vowels reduce to /ə/
 fˈɑdər > fˈɑɑ̯dər	Breaking: short vowels in stressed open syllables lengthen into diphthongs
 STAGE 4: SCHLESWIGIAN
 fˈɑɑ̯dər > fˈɔːdər	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-fˈɔːdər > fˈoːdər	/ɔː/ > /oː/
-fˈoːdər > fˈoːdɐ	Postvocalic /r/ is vocalized to /ɐ/
-fˈoːdɐ		Final form
+fˈɔːdər > fˈɔːdɐ	Postvocalic /r/ is vocalized to /ɐ/
+fˈɔːdɐ		Final form
 
 <Proto-Germanic "feel": /ɸˈɔːlijɑnɑ̃/ <fōlijaną>
 	>Northern Low Saxon: /fˈɔʏ̯ln̩/ <föhlen> (9 changes)
@@ -4021,14 +4005,14 @@ STAGE 4: SCHLESWIGIAN
 ˈɛj		Final form
 
 <Proto-Germanic "old": /ˈɑldɑz/ <aldaz>
-	>Northern Low Saxon: */ˈald/ - /ˈaʊ̯ld/ <oolt> [-2]
+	>Northern Low Saxon: */ˈɔld/ - /ˈaʊ̯ld/ <oolt> [-3]
 ˈɑldɑz		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑldɑz > ˈɑldɑ	Loss of word final /-z/ suffix
 ˈɑldɑ > ˈɑld	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: SCHLESWIGIAN
-ˈɑld > ˈald	Short vowels laxen and/or lower
-ˈald		Final form
+STAGE 2: MIDDLE LOW GERMAN
+ˈɑld > ˈɔld	/ɑ/ > /ɔ/ before /l/
+ˈɔld		Final form
 
 <Proto-Germanic "all": /ˈɑllɑz/ <allaz>
 	>Northern Low Saxon: /ˈal/ <all> (4 changes)
@@ -4085,7 +4069,7 @@ STAGE 4: SCHLESWIGIAN
 ˈabl̩		Final form
 
 <Proto-Germanic "ape": /ˈɑpɔːː/ <apô>
-	>Northern Low Saxon: /ˈoːb/ <Aap> (8 changes)
+	>Northern Low Saxon: /ˈɔːb/ <Aap> (7 changes)
 ˈɑpɔːː		Etymon
 STAGE 1: WEST GERMANIC
 ˈɑpɔːː > ˈɑpɔː	/-ɔːː/ suffix shortens to /-ɔː/
@@ -4097,9 +4081,8 @@ STAGE 3: MIDDLE LOW GERMAN
 STAGE 4: SCHLESWIGIAN
 ˈɑɑ̯pə > ˈɑːɑ̯p	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 ˈɑːɑ̯p > ˈɔːp	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ˈɔːp > ˈoːp	/ɔː/ > /oː/
-ˈoːp > ˈoːb	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-ˈoːb		Final form
+ˈɔːp > ˈɔːb	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+ˈɔːb		Final form
 
 <Proto-Germanic "arm": /ˈɑrmɑz/ <armaz>
 	>Northern Low Saxon: /ˈaːm/ <Arm> (5 changes)
@@ -4166,7 +4149,7 @@ STAGE 4: SCHLESWIGIAN
 ˈaʊ̯ç		Final form
 
 <Proto-Germanic "eight": /ˈɑxtɔːu̯/ <ahtōu>
-	>Northern Low Saxon: */ˈoːxd/ - /ˈaxd/ <acht> [-2]
+	>Northern Low Saxon: */ˈɔːxd/ - /ˈaxd/ <acht> [-2]
 ˈɑxtɔːu̯		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɑxtɔːu̯ > ˈɑxtɔːː	/ɔ(ː)u̯/ > /ɔːː/
@@ -4179,9 +4162,8 @@ STAGE 4: MIDDLE LOW GERMAN
 STAGE 5: SCHLESWIGIAN
 ˈɑxtə > ˈɑːxt	Final /ə/ is dropped with compensatory lengthening of preceding vowel
 ˈɑːxt > ˈɔːxt	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ˈɔːxt > ˈoːxt	/ɔː/ > /oː/
-ˈoːxt > ˈoːxd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
-ˈoːxd		Final form
+ˈɔːxt > ˈɔːxd	Lenition: /p, t, k/ following stressed vowels > /b, d, ɡ/
+ˈɔːxd		Final form
 
 <Proto-Germanic "edge": /ˈɑɣjɔː/ <agjō>
 	>Northern Low Saxon: */ˈaɪ̯ɡ/ - /ˈɛɡ/ <Eck> [-3]
@@ -4205,7 +4187,7 @@ STAGE 5: SCHLESWIGIAN
 ˈaɪ̯ɡ		Final form
 
 <Proto-Germanic "eel": /ˈɛːlɑz/ <ēlaz>
-	>Northern Low Saxon: /ˈoːl/ <Aal> (5 changes)
+	>Northern Low Saxon: /ˈɔːl/ <Aal> (4 changes)
 ˈɛːlɑz		Etymon
 STAGE 1: NORTHWEST GERMANIC
 ˈɛːlɑz > ˈɑːlɑz	Stressed /ɛː/ > /aː/
@@ -4214,8 +4196,7 @@ STAGE 2: WEST GERMANIC
 ˈɑːlɑ > ˈɑːl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 STAGE 3: SCHLESWIGIAN
 ˈɑːl > ˈɔːl	/ɑː, ɑɑ̯, ɑːɑ̯/ > /ɔː/
-ˈɔːl > ˈoːl	/ɔː/ > /oː/
-ˈoːl		Final form
+ˈɔːl		Final form
 
 <Proto-Germanic "thirteen": /θrˈitexun/ <þritehun>
 	>Northern Low Saxon: */drˈeːdn̩/ - /dˈœtaɪ̯n/ <dörteihn> [-7]
@@ -4382,7 +4363,7 @@ dˈaʊ̯rn > dˈaʊ̯ɐn	Postvocalic /r/ is vocalized to /ɐ/
 dˈaʊ̯ɐn		Final form
 
 <Proto-Germanic "thirst": /θˈurstuz/ <þurstuz>
-	>Northern Low Saxon: */dˈʊɐst/ - /dˈœs/ <Döst> [-3]
+	>Northern Low Saxon: */dˈɔːst/ - /dˈœs/ <Döst> [-3]
 θˈurstuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈurstuz > θˈurstu	Loss of /-z/ suffix
@@ -4390,10 +4371,11 @@ STAGE 2: OLD SAXON
 θˈurstu > θˈurst	Loss of /-u/ suffix
 STAGE 3: MIDDLE LOW GERMAN
 θˈurst > dˈurst	/θ, ð/ > /d/
+dˈurst > dˈɔrst	/u/ > /ɔ/ before /r/
 STAGE 4: SCHLESWIGIAN
-dˈurst > dˈʊrst	Short vowels laxen and/or lower
-dˈʊrst > dˈʊɐst	Postvocalic /r/ is vocalized to /ɐ/
-dˈʊɐst		Final form
+dˈɔrst > dˈɔɐst	Postvocalic /r/ is vocalized to /ɐ/
+dˈɔɐst > dˈɔːst	Hiatus resolution
+dˈɔːst		Final form
 
 <Proto-Germanic "thou": /θˈuː/ <þū>
 	>Northern Low Saxon: /dˈuː/ <du> (1 changes)

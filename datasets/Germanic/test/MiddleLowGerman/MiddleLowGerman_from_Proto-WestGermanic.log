@@ -1,4 +1,4 @@
-Proto-West Germanic > Middle Low German: 76.7% [230/300]
+Proto-West Germanic > Middle Low German: 80.7% [242/300]
 Average 3.6 innovations
 
 Middle Low German phones: 25 consonants, 29 vowels
@@ -566,11 +566,13 @@ fˈull > fˈul	Loss of gemination
 fˈul		Final form
 
 <Proto-West Germanic "for": /fˈuri/ <furi>
-	>Middle Low German: */fˈur/ - /fˈøø̯r/ <vür> [-3]
+	>Middle Low German: */fˈɔr/ - /fˈøø̯r/ <vür> [-3]
 fˈuri		Etymon
 STAGE 1: NORTH SEA GERMANIC
 fˈuri > fˈur	Loss of /-i/ suffix
-fˈur		Final form
+STAGE 2: MIDDLE LOW GERMAN
+fˈur > fˈɔr	/u/ > /ɔ/ before /r/
+fˈɔr		Final form
 
 <Proto-West Germanic "fox": /fˈuxs/ <fuhs>
 	>Middle Low German: */fˈus/ - /fˈɔs/ <vos> [-1]
@@ -1013,11 +1015,12 @@ kˈunnən > kˈunən	Loss of gemination
 kˈunən		Final form
 
 <Proto-West Germanic "cold": /kˈɑld/ <kald>
-	>Middle Low German: */kˈɑld̥/ - /kˈɔld̥/ <kolt> [-1]
+	>Middle Low German: /kˈɔld̥/ <kolt> (2 changes)
 kˈɑld		Etymon
 STAGE 1: MIDDLE LOW GERMAN
-kˈɑld > kˈɑld̥	Final obstruent devoicing (second stage: stops)
-kˈɑld̥		Final form
+kˈɑld > kˈɔld	/ɑ/ > /ɔ/ before /l/
+kˈɔld > kˈɔld̥	Final obstruent devoicing (second stage: stops)
+kˈɔld̥		Final form
 
 <Proto-West Germanic "calf": /kˈɑlβ/ <kalb>
 	>Middle Low German: /kˈɑlf/ <kalf> (2 changes)
@@ -1630,9 +1633,11 @@ stˈɛrrə > stˈɛrə	Loss of gemination
 stˈɛrə		Final form
 
 <Proto-West Germanic "storm": /stˈurm/ <sturm>
-	>Middle Low German: */stˈurm/ - /stˈɔrm/ <storm> [-1]
+	>Middle Low German: /stˈɔrm/ <storm> (1 changes)
 stˈurm		Etymon
-stˈurm		Final form
+STAGE 1: MIDDLE LOW GERMAN
+stˈurm > stˈɔrm	/u/ > /ɔ/ before /r/
+stˈɔrm		Final form
 
 <Proto-West Germanic "stone": /stˈɑi̯n/ <stain>
 	>Middle Low German: /stˈɛːn/ <stên> (1 changes)
@@ -1725,14 +1730,17 @@ sˈɛss > sˈɛs	Loss of gemination
 sˈɛs		Final form
 
 <Proto-West Germanic "see": /sˈexʷɑn/ <sehwan>
-	>Middle Low German: */sˈɛɛ̯xʷən/ - /sˈɛɛ̯n/ <sēn> [-3]
+	>Middle Low German: /sˈɛɛ̯n/ <sēn> (6 changes)
 sˈexʷɑn		Etymon
 STAGE 1: OLD SAXON
-sˈexʷɑn > sˈɛxʷɑn	Short /e/ > /ɛ/
+sˈexʷɑn > sˈehɑn	Postvocalic /xʷ/ > /h/
+sˈehɑn > sˈɛhɑn	Short /e/ > /ɛ/
 STAGE 2: MIDDLE LOW GERMAN
-sˈɛxʷɑn > sˈɛxʷən	Unstressed vowels reduce to /ə/
-sˈɛxʷən > sˈɛɛ̯xʷən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-sˈɛɛ̯xʷən		Final form
+sˈɛhɑn > sˈɛhən	Unstressed vowels reduce to /ə/
+sˈɛhən > sˈɛən	Postvocalic /h/ deleted
+sˈɛən > sˈɛɛ̯ən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+sˈɛɛ̯ən > sˈɛɛ̯n	Hiatus resolution
+sˈɛɛ̯n		Final form
 
 <Proto-West Germanic "seven": /sˈeβun/ <sebun>
 	>Middle Low German: */sˈɛɛ̯vən/ - /sˈee̯vən~sˈøø̯vən/ <sēven~sȫven> [-2]
@@ -1873,9 +1881,11 @@ sˈɛːʋɑlɑ > sˈɛːʋələ	Unstressed vowels reduce to /ə/
 sˈɛːʋələ		Final form
 
 <Proto-West Germanic "salt": /sˈɑlt/ <salt>
-	>Middle Low German: */sˈɑlt/ - /sˈɔld̥/ <solt> [-3]
+	>Middle Low German: /sˈɔlt/ <solt> (1 changes)
 sˈɑlt		Etymon
-sˈɑlt		Final form
+STAGE 1: MIDDLE LOW GERMAN
+sˈɑlt > sˈɔlt	/ɑ/ > /ɔ/ before /l/
+sˈɔlt		Final form
 
 <Proto-West Germanic "sand": /sˈɑmd/ <samd>
 	>Middle Low German: /sˈɑnd̥/ <sant> (2 changes)
@@ -2126,7 +2136,7 @@ wˈiːf > ʋˈiːf	/w/ > /ʋ/
 ʋˈiːf		Final form
 
 <Proto-West Germanic "word": /wˈord/ <word>
-	>Middle Low German: */ʋˈɔɔ̯rd̥/ - /ʋˈɔrd̥/ <wort> [-2]
+	>Middle Low German: /ʋˈɔɔ̯rd̥/ <wōrt> (4 changes)
 wˈord		Etymon
 STAGE 1: OLD SAXON
 wˈord > wˈɔrd	Short /o/ > /ɔ/
@@ -2182,23 +2192,25 @@ wˈỹːʃʃɛn > ʋˈỹːʃʃɛn	/w/ > /ʋ/
 ʋˈynʃən		Final form
 
 <Proto-West Germanic "worm": /wˈurmi/ <wurmi>
-	>Middle Low German: */ʋˈurm/ - /ʋˈɔrm/ <worm> [-1]
+	>Middle Low German: /ʋˈɔrm/ <worm> (3 changes)
 wˈurmi		Etymon
 STAGE 1: OLD SAXON
 wˈurmi > wˈurm	Loss of /-i/ suffix from singular nouns
 STAGE 2: MIDDLE LOW GERMAN
 wˈurm > ʋˈurm	/w/ > /ʋ/
-ʋˈurm		Final form
+ʋˈurm > ʋˈɔrm	/u/ > /ɔ/ before /r/
+ʋˈɔrm		Final form
 
 <Proto-West Germanic "root": /wˈurtwɑlu/ <wurtwalu>
-	>Middle Low German: */ʋˈurtʋəl/ - /ʋˈɔrtələ/ <wortele> [-3]
+	>Middle Low German: */ʋˈɔrtʋəl/ - /ʋˈɔrtələ/ <wortele> [-2]
 wˈurtwɑlu		Etymon
 STAGE 1: OLD SAXON
 wˈurtwɑlu > wˈurtwɑl	/-u/ suffix lost on masculine/neuter nouns
 STAGE 2: MIDDLE LOW GERMAN
 wˈurtwɑl > ʋˈurtʋɑl	/w/ > /ʋ/
 ʋˈurtʋɑl > ʋˈurtʋəl	Unstressed vowels reduce to /ə/
-ʋˈurtʋəl		Final form
+ʋˈurtʋəl > ʋˈɔrtʋəl	/u/ > /ɔ/ before /r/
+ʋˈɔrtʋəl		Final form
 
 <Proto-West Germanic "weak": /wˈɑi̯kʷ/ <waikw>
 	>Middle Low German: /ʋˈɛːk/ <wêk> (3 changes)
@@ -2237,21 +2249,42 @@ wˈɑːpɑn > ʋˈɑːpɑn	/w/ > /ʋ/
 ʋˈɑːpən		Final form
 
 <Proto-West Germanic "wheel": /xʷˈexʷl/ <hwehwl>
-	>Middle Low German: */xʷˈɛxʷl/ - /ʋˈeːl/ <wêl> [-5]
+	>Middle Low German: */ʋˈɛɛ̯l/ - /ʋˈeːl/ <wêl> [-3]
 xʷˈexʷl		Etymon
 STAGE 1: OLD SAXON
-xʷˈexʷl > xʷˈɛxʷl	Short /e/ > /ɛ/
-xʷˈɛxʷl		Final form
+xʷˈexʷl > hwˈexʷl	Initial /xʷ/ > /hw/
+hwˈexʷl > hwˈehl	Postvocalic /xʷ/ > /h/
+hwˈehl > hwˈehɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
+hwˈehɑl > hwˈɛhɑl	Short /e/ > /ɛ/
+STAGE 2: MIDDLE LOW GERMAN
+hwˈɛhɑl > wˈɛhɑl	Initial /h/ dropped before another consonant
+wˈɛhɑl > ʋˈɛhɑl	/w/ > /ʋ/
+ʋˈɛhɑl > ʋˈɛhəl	Unstressed vowels reduce to /ə/
+ʋˈɛhəl > ʋˈɛəl	Postvocalic /h/ deleted
+ʋˈɛəl > ʋˈɛɛ̯əl	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+ʋˈɛɛ̯əl > ʋˈɛɛ̯l	Hiatus resolution
+ʋˈɛɛ̯l		Final form
 
 <Proto-West Germanic "whale": /xʷˈɑl/ <hwal>
-	>Middle Low German: */xʷˈɑl/ - /ʋˈɑl/ <wal> [-2]
+	>Middle Low German: /ʋˈɑɑ̯l/ <*wāl> (4 changes)
 xʷˈɑl		Etymon
-xʷˈɑl		Final form
+STAGE 1: OLD SAXON
+xʷˈɑl > hwˈɑl	Initial /xʷ/ > /hw/
+STAGE 2: MIDDLE LOW GERMAN
+hwˈɑl > wˈɑl	Initial /h/ dropped before another consonant
+wˈɑl > ʋˈɑl	/w/ > /ʋ/
+ʋˈɑl > ʋˈɑɑ̯l	Stressed vowels before final /l/ lengthen into diphthongs
+ʋˈɑɑ̯l		Final form
 
 <Proto-West Germanic "what": /xʷˈɑt/ <hwat>
-	>Middle Low German: */xʷˈɑt/ - /ʋˈɑt/ <wat> [-2]
+	>Middle Low German: /ʋˈɑt/ <wat> (3 changes)
 xʷˈɑt		Etymon
-xʷˈɑt		Final form
+STAGE 1: OLD SAXON
+xʷˈɑt > hwˈɑt	Initial /xʷ/ > /hw/
+STAGE 2: MIDDLE LOW GERMAN
+hwˈɑt > wˈɑt	Initial /h/ dropped before another consonant
+wˈɑt > ʋˈɑt	/w/ > /ʋ/
+ʋˈɑt		Final form
 
 <Proto-West Germanic "grass": /ɣrˈɑs/ <gras>
 	>Middle Low German: /ɣrˈɑs/ <gras> (0 changes)
@@ -2277,13 +2310,15 @@ STAGE 2: MIDDLE LOW GERMAN
 ɣrˈøːnə		Final form
 
 <Proto-West Germanic "yellow": /ɣˈelu/ <gelu>
-	>Middle Low German: */ʝˈɛl/ - /ʝˈɛɛ̯l/ <gēl> [-2]
+	>Middle Low German: /ʝˈɛɛ̯l/ <gēl> (4 changes)
 ɣˈelu		Etymon
 STAGE 1: OLD SAXON
 ɣˈelu > ɣˈel	/-u/ suffix lost on masculine/neuter nouns
 ɣˈel > ɣˈɛl	Short /e/ > /ɛ/
 ɣˈɛl > ʝˈɛl	/ɣ/ > /ʝ/ before front vowels
-ʝˈɛl		Final form
+STAGE 2: MIDDLE LOW GERMAN
+ʝˈɛl > ʝˈɛɛ̯l	Stressed vowels before final /l/ lengthen into diphthongs
+ʝˈɛɛ̯l		Final form
 
 <Proto-West Germanic "give": /ɣˈeβɑn/ <geban>
 	>Middle Low German: /ʝˈɛɛ̯vən/ <gēven> (5 changes)
@@ -2358,7 +2393,7 @@ STAGE 3: MIDDLE LOW GERMAN
 ʝˈœːz		Final form
 
 <Proto-West Germanic "yarn": /ɣˈɑrn/ <garn>
-	>Middle Low German: */ɣˈɑɑ̯rn/ - /ɣˈɑrn/ <garn> [-2]
+	>Middle Low German: /ɣˈɑɑ̯rn/ <gārn> (1 changes)
 ɣˈɑrn		Etymon
 STAGE 1: MIDDLE LOW GERMAN
 ɣˈɑrn > ɣˈɑɑ̯rn	Stressed vowels before /r/ + dental consonant lengthen into diphthongs
@@ -2540,11 +2575,12 @@ STAGE 1: OLD SAXON
 ˈɛːn		Final form
 
 <Proto-West Germanic "old": /ˈɑld/ <ald>
-	>Middle Low German: */ˈɑld̥/ - /ˈɔld̥/ <olt> [-1]
+	>Middle Low German: /ˈɔld̥/ <olt> (2 changes)
 ˈɑld		Etymon
 STAGE 1: MIDDLE LOW GERMAN
-ˈɑld > ˈɑld̥	Final obstruent devoicing (second stage: stops)
-ˈɑld̥		Final form
+ˈɑld > ˈɔld	/ɑ/ > /ɔ/ before /l/
+ˈɔld > ˈɔld̥	Final obstruent devoicing (second stage: stops)
+ˈɔld̥		Final form
 
 <Proto-West Germanic "all": /ˈɑll/ <all>
 	>Middle Low German: /ˈɑl/ <al> (1 changes)
@@ -2738,13 +2774,14 @@ STAGE 1: MIDDLE LOW GERMAN
 dˈunr		Final form
 
 <Proto-West Germanic "thirst": /θˈurstu/ <þurstu>
-	>Middle Low German: */dˈurst/ - /dˈɔrst/ <dorst> [-1]
+	>Middle Low German: /dˈɔrst/ <dorst> (3 changes)
 θˈurstu		Etymon
 STAGE 1: OLD SAXON
 θˈurstu > θˈurst	Loss of /-u/ suffix
 STAGE 2: MIDDLE LOW GERMAN
 θˈurst > dˈurst	/θ, ð/ > /d/
-dˈurst		Final form
+dˈurst > dˈɔrst	/u/ > /ɔ/ before /r/
+dˈɔrst		Final form
 
 <Proto-West Germanic "dry": /θˈurʀiː/ <þurʀī>
 	>Middle Low German: */dˈyrə/ - /dˈørə/ <dörre> [-1]

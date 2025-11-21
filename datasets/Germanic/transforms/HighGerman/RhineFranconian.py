@@ -85,7 +85,12 @@ def toRhineFranconian(word, pos='', **kwargs):
 
 def toPfaelzisch(word, pos='', **kwargs):
     word.set_stage('Palatine German (Pfälzisch)')
-    
+
+    # Intervocalic /ʋ/ geminates
+    word.sub(rf'([{VOWELS}̃?])ʋ(?=[{VOWELS}ː̯̃ˈ])', r'\1ʋʋ', description='Intervocalic /ʋ/ geminates')    
+    # Intervocalic /d/ geminates
+    word.sub(rf'([{VOWELS}̃?])d(?=[{VOWELS}ː̯̃ˈ])', r'\1dd', description='Intervocalic /d/ geminates')    
+
     # /ɑi̯/ > /eː/
     # NB: from Proto-Germanic /ɑi̯/ which was shifted to /ei̯/ in some other High German varieties
     word.sub('ɑi̯', 'ɛː')

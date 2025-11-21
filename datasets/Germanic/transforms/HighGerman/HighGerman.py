@@ -14,11 +14,12 @@ from datasets.Germanic.transforms.regions import (Bavaria, CentralGermany,
                                                   Switzerland, UpperGermany,
                                                   WestCentralGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FRICATIVES,
-                                NOUN_TAG, PLOSIVES, PLURAL_TAG, PRONOUN_TAG,
-                                VERB_TAG, VOICELESS_CONSONANTS, VOWELS)
+                                NOUN_TAG, OBSTRUENTS, PLOSIVES, PLURAL_TAG,
+                                PRONOUN_TAG, VERB_TAG, VOICELESS_CONSONANTS,
+                                VOWELS)
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import (finalDevoicing,
-                                      regressiveVoicingAssimilation)
+                                                regressiveVoicingAssimilation)
 
 
 def GermanRVocalization(word, target='ɐ'):
@@ -30,6 +31,9 @@ def GermanRVocalization(word, target='ɐ'):
 def toOldHighGerman(word, **kwargs):
     word.set_stage('Old High German', add_regions=word.regions)
 
+    # Consonant cluster reduction
+    word.sub('θr$', 'θ', description='Consonant cluster reduction')
+
     # Loss of nasal vowels
     word.sub('̃', '', description='Loss of nasal vowels')
 
@@ -40,8 +44,15 @@ def toOldHighGerman(word, **kwargs):
                  description='Loss of /-i/ suffix from singular nouns'
     )
 
-    # /a/ inserted to break up illegal clusters
-    word.sub(r'([pbtdkɡmnŋ])(?!\1)([rlnm])$', r'\1ɑ\2', description='/ɑ/ inserted to break up illegal clusters')
+    # /ɑ/ inserted to break up illegal clusters
+    word.multisub(
+        patterns=[
+            r'([pbtdkɡmnŋ])(?!\1)([rlnm])$',
+            rf'(?<!^)([{FRICATIVES}])r',
+        ],
+        repls=[r'\1ɑ\2', r'\1ɑr'],
+        description='/ɑ/ inserted to break up illegal clusters'
+    )
     # Metathesis
     word.sub(rf'(?<![lr{VOWELS}ː̯])([lr])([uoɔ])$', r'\2\1', description='Liquid metathesis')
     # Stressed /i/ lowers to /e/ when /o, ɔ/ follow in next syllable
@@ -52,6 +63,9 @@ def toOldHighGerman(word, **kwargs):
 
     # /eu̯/ > /io̯/ when not umlauted
     word.sub('e(u̯|w+)[oɔɑ]?', 'io̯', description='/eu̯~ew/ > /io̯/')
+
+    # Short stressed /i/ lowers to /e/ before /β/ (anywhere else?)
+    word.sub('ˈi(?=β)', 'ˈe', description='Short stressed /i/ lowers to /e/ before /β/')
 
     # Proto-Germanic /e/ > /ɛ/
     word.sub('e(?!u̯|w)', 'ɛ', description='/e/ > /ɛ/')
@@ -352,7 +366,11 @@ def toMiddleHighGerman(word, **kwargs):
     )
 
     # Word-final /ə/ drops after /r/
-    word.sub('rə$', 'r', description='Word-final /ə/ drops after /r/')
+    if word.is_pos(NOUN_TAG):
+        word.sub('(?<!ə)rə$', 'r', exception=[rf'[{OBSTRUENTS}]r$'], description='Word-final /ə/ drops after /r/')
+    else:
+        word.sub('rə$', 'r', exception=[rf'[{OBSTRUENTS}]r$'], description='Word-final /ə/ drops after /r/')
+        
 
     # /ŋɡ/ > /ŋ/ within syllables
     #word.sub_syl('ŋ[ɡk]$', 'ŋ', syl_type='ALL', description='/ŋɡ/ > /ŋ/')
@@ -507,6 +525,9 @@ def toNewHighGerman(word, **kwargs):
     # /mb/ simplifies to /mm/
     if not word.in_region(Bavaria):
         word.sub('mb̥?', 'mm', description='/mb/ simplifies to /mm/')
+
+    # Final /rə/ methathesizes to /ər/
+    word.sub('ə?(?<!r)rə$', 'ər', description='Final /rə/ methathesizes to /ər/')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German or Wymysorys)
     if word.in_region(EastCentralGermany) and not word.in_region(Poland):

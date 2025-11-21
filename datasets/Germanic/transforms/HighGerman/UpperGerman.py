@@ -5,7 +5,7 @@ from datasets.Germanic.transforms.HighGerman.HighGerman import (
     EarlyNewHighGerman, GermanRVocalization, toNewHighGerman)
 from datasets.Germanic.transforms.regions import (Alsace, Austria, Bavaria,
                                                   Swabia, Switzerland)
-from histphon.constants import (CONSONANTS, LIQUIDS, NASALS, OBSTRUENTS,
+from histphon.constants import (CONSONANTS, FRICATIVES, LIQUIDS, NASALS, OBSTRUENTS,
                                 PLOSIVES, PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import degeminate
@@ -103,6 +103,9 @@ def toBavarian(word, pos='', **kwargs):
     # Loss of final post-vocalic /ç/
     word.sub(rf'([{VOWELS}][ː̯̃]*)ç$', r'\1', description='Loss of final post-vocalic /ç/')
 
+    # /ou̯/ > /oː/ before /r/ in coda
+    word.sub_syl('ou̯(?=r)', 'oː', description='/ou̯/ > /oː/ before /r/ in coda')
+
     # Postvocalic (but not intervocalic) /r/ is vocalized to /a/
     word.transform(GermanRVocalization, target='ɐ', description='Postvocalic /r/ is vocalized to /ɐ/')
     word.sub('ɐ̯ɐ', 'ɐ̯', description='Postvocalic /r/ is vocalized to /ɐ/')
@@ -127,7 +130,7 @@ def toAlemannic(word, pos='', **kwargs):
         word.sub('ˈɑ(?!.̯)', 'ˈɒ', description='Short stressed /ɑ/ > /ɒ/')
 
     # Loss of final schwa
-    word.sub('ə$', '', description='Loss of final schwa')
+    word.sub('ə$', '', exception=[f'[{CONSONANTS}][̥̊]?r$', 'ər$'], description='Loss of final schwa')
 
     # Vowels lengthened in monosyllabic words ending in a lenis consonant
     word = MonosyllabicLengtheningBeforeLenisConsonant(
@@ -143,6 +146,9 @@ def toAlemannic(word, pos='', **kwargs):
     # /lp͡f/ simplifies to /lf/
     word.sub('lp͡f', 'lf', description='/lp͡f/ simplifies to /lf/')
 
+    # Final /rə/ methathesizes to /ər/
+    if not word.in_region(Switzerland):
+        word.sub('ə?(?<!r)rə$', 'ər', description='Final /rə/ methathesizes to /ər/')
 
     return word
 
@@ -261,7 +267,6 @@ def toSwabian(word, **kwargs):
 
 def toAlsatian(word, pos='', **kwargs):
     word.set_stage('Alsatian')
-    
     # Initial /t/ > /d/ except before /r/
     word.sub('^t(?!r)', 'd', description='Initial /t/ > /d/ except before /r/')
 
@@ -333,7 +338,7 @@ def toSwissGerman(word, pos='', **kwargs):
     # Unstressed /ɑ/ reduces to schwa
     word.sub('(?<!ˈ)ɑ(?!ː)', 'ə', description='Unstressed /ɑ/ reduces to schwa')
     # Final /ə/ lost except after velars
-    word.sub('ə$', '', exception=['[kɡŋχx]̊?$'], description='Final /ə/ lost except after velars')
+    word.sub('ə$', '', exception=['[kɡŋχx]̊?$', f'[{CONSONANTS}][̥̊]r$', 'ər$'], description='Final /ə/ lost except after velars')
 
     # /øy̯/ > /øi̯/
     word.sub('øy̯', 'øi̯')
@@ -348,8 +353,8 @@ def toSwissGerman(word, pos='', **kwargs):
     # Short /e, i/ and /iə̯/. round to /ø, y, yː/ adjacent to labials (and velars?)
     # /iə̯/ > /yə̯/ > /yː/
     word.multisub(
-        patterns=[r'((?<!p͡)[ʋvf][lr]?ˈ?)[eɛ](?!ː|[rnŋ]|i̯)',
-                  r'((?<!p͡)[ʋvf][lr]?ˈ?)i(?!ː|[rnŋ]|i̯)',
+        patterns=[rf'((?<!p͡)[ʋvf][lr]?ˈ?)[eɛ](?=[{FRICATIVES}|({NASALS}](?![bdɡ]))',
+                  rf'((?<!p͡)[ʋvf][lr]?ˈ?)i(?=[{FRICATIVES}|({NASALS}](?![bdɡ]))',
                   r'((?<!p͡)[ʋvf][lr]?ˈ?)iə̯(?=[wʋvfmɡ]|$)',
                   ],
         repls=[r'\1ø', r'\1y', r'\1yə̯'],

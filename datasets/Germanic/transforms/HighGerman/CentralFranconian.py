@@ -46,6 +46,9 @@ def toCentralFranconian(word, pos='', **kwargs):
     word.sub('[ʊu](?![^ɣxχɡv]?[ː̯ɣxχv])', 'o', description='Short /u/ > /o/')
     word.sub('[yʏ](?![^rʀɣxχɡv]?[ː̯rʀɣxχv])', 'œ', description='Short /y/ > /œ/')
 
+    # /uː/ > /ɑʊ̯/ before /ʋ/
+    word.sub('uː(?=ʋ)', 'ɑʊ̯', description='/uː/ > /ɑʊ̯/ before /ʋ/')
+
     # /xs/ > /ss/ > /s/
     word.sub('xs', 's', description='/xs/ > /ss/ > /s/')
 
@@ -79,10 +82,13 @@ def toCentralFranconian(word, pos='', **kwargs):
     word.sub('[ɪi](?!.̯|ː|j)', 'e', description='Short /i/ > /e/')
     
     # Borrowings from Standard German
+    borrowingEtyma = [
+        "plˈixti", # PLIGHT <Pflicht>
+    ]
+    if word.in_region(CentralRhine):
+        borrowingEtyma.append("xʷˈɑlɑz")  # WHALE
     word = word.loan_from(
-        etyma=[
-            "plˈixti", # PLIGHT <Pflicht>
-        ],
+        etyma=borrowingEtyma,
         patterns=['p͡f', 'ɪ', 'ç'],
         repls=['f', 'i', 'ɕ'],
         source=StandardGerman,
@@ -95,16 +101,20 @@ def toCentralFranconian(word, pos='', **kwargs):
 def toRipuarian(word, pos='', **kwargs):
     word.set_stage('Ripuarian')
 
+    # Loss of aspiration (or was never aspirated)
+    # Workaround for aspiration already being transcribed in OHG and MHG
+    word.sub('ʰ', '', description='Loss of aspiration')
+
     # /ɣ/ > /j/ in initial position
-    word.sub('^ɣ', 'j', description='/ɣ/ > /j/ in initial position')
+    word.sub('^[ɣɡ]', 'j', description='/ɣ~ɡ/ > /j/ in initial position')
 
     # Loss of /-n/ on verbal infinitives
     if VERB_TAG in word.pos:
-        word.sub('n$', '', exception=['[ː̯]ə$'], description='Loss of verbal /-n/ suffix following consonantal stems')
+        word.sub('n$', '', exception=['[ː]ə?$'], description='Loss of verbal /-n/ suffix following consonantal stems')
         word.sub('(?<=[ː̯])ən$', 'n',description='Verbal /-en/ suffix > /-n/ following vowel stems')
 
     # elsewhere /au̯/ > /ɔʊ̯/
-    word.sub('a[uʊ]̯', 'ɔʊ̯', description='/au̯/ > /ɔʊ̯/')
+    word.sub('[ɑa][uʊ]̯', 'ɔʊ̯', description='/au̯~ɑʊ̯/ > /ɔʊ̯/')
 
     # Word-final /iː, uː/ > /eɪ̯, aʊ̯/
     if PRONOUN_TAG not in word.pos:
@@ -115,7 +125,7 @@ def toRipuarian(word, pos='', **kwargs):
         )
 
     # Open vowels lengthened in monosyllabic words ending in a lenis fricative
-    word.sub_nsyl(rf'([{VOWELS}])(?=[vz][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[vz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis fricative')
+    word.sub_nsyl(rf'([{VOWELS}])(?=[vzɣ][̥̊]?$)', r'\1ː', n_syl=1, op='=', exception=['[uiyoe]ː[vz][̥̊]?$'], description='Open vowels lengthened in monosyllabic words ending in a lenis fricative')
 
     # Syllable-final coronals /n, t, d/ become velars /ŋ, ɡ, k/
     # /d, t/ > /ɡ, k/ following /n/ or historically high vowels

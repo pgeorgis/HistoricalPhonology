@@ -70,6 +70,8 @@ def toEastCentralGerman(word, pos='', **kwargs):
         word.sub('l', 'ɫ', description='/l/ darkens to /ɫ/')
         # Loss of gemination
         word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
+        # Loss of aspiration
+        word.sub('ʰ', '', description='Loss of aspiration')
 
     return word
 
@@ -124,6 +126,9 @@ def toYiddish(word, pos='', **kwargs):
     
     # Litvish: Loss of vowel length distinctions
     word.sub('ː', '', description='Standard Yiddish and Litvish: Loss of vowel length distinctions')
+
+    # /æ/ > /ɛ/
+    word.sub('æ', 'ɛ')
 
     # Short vowels laxen
     word.multisub(
@@ -205,6 +210,9 @@ def toWymysorys(word, pos='', **kwargs):
     word.sub('oː', 'uː')
     # Long vowels shortened
     word.sub('ː', '', description='Long vowels shortened')
+    
+    # /æ/ > /ɘ̟/
+    word.sub('æ', 'ɘ̟')
 
     # /ɫ/ > /w/ after back vowels
     # /ɫ/ > /l/ after front vowels

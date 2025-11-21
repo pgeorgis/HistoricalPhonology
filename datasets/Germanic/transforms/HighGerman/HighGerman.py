@@ -70,6 +70,10 @@ def toOldHighGerman(word, **kwargs):
 
     # /kʷ, ɡʷ/ merged with /k, ɡ/
     word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
+    # Initial /xʷ/ merged with /w/
+    word.sub('^xʷ', 'w', description='Initial /xʷ/ merged with /w/')
+    word.sub('xʷ', 'x', description='Medial /xʷ/ merged with /h/')
+    word.sub(rf'([{VOWELS}][̯ː]?)x(?=ˈ?[{VOWELS}])', r'\1h', description='Intervocalic /x/ merged with /h/')
 
     # Allophonic aspiration of voiceless stops before stressed syllables
     # except in North Rhine and East Central German (except Standard German)

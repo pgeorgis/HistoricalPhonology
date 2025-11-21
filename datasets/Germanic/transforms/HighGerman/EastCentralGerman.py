@@ -251,6 +251,8 @@ def toWymysorys(word, pos='', **kwargs):
 def toUpperSaxon(word, **kwargs):
     word.set_stage('Upper Saxon')
     
+    # /v/ > /f/
+    word.sub('v', 'f')
     # Postvocalic /ɡ̊/ > /ɣ/ > /x/
     word.sub(fr'([{VOWELS}][ː̯]?[rʀl]?)ɡ(̊)?(?!ɡ)', r'\1x', description='Postvocalic /ɡ/ > /ɣ/ > /x/')
     # /x/ > /χ/

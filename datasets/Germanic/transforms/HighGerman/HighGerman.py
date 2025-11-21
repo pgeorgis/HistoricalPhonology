@@ -405,6 +405,9 @@ def toMiddleHighGerman(word, **kwargs):
             description='Sporadic revoicing of /lt/ > /ld/'
         )
     
+    # Initial /f/ voices to /v/
+    word.sub('^f', 'v', description='Initial /f/ voices to /v/')
+    
     # Cluster reduction
     word.multisub(
         patterns=['nl'],
@@ -534,6 +537,11 @@ def toNewHighGerman(word, **kwargs):
         word.sub('r', 'ʀ')
     # /w/ > /ʋ/
     word.sub('w', 'ʋ')
+    # Initial /v/ devoices back to /f/
+    if word.in_region(UpperGermany):
+        word.sub('v', 'f')
+    else:
+        word.sub('^v', 'f', description='Initial /v/ devoices back to /f/')
 
     # Loss of /-ə/ suffix on adjectives
     if ADJECTIVE_TAG in word.pos:

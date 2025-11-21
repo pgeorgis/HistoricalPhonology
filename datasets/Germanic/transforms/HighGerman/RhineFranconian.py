@@ -199,8 +199,8 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     # /ʊ/ > /u/
     word.sub('ʊ', 'u', description='/ʊ/ > /u/')
-    # /ʋ/ > /β/
-    word.sub('ʋ', 'β')
+    # /ʋ~v/ > /β/
+    word.sub('[ʋv]', 'β')
 
     # All lenes become voiceless
     word.multisub(

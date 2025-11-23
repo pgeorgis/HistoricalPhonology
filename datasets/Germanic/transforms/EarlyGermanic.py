@@ -10,6 +10,11 @@ from histphon.reconstruction import Lect
 def toNorthwestGermanic(word, **kwargs):
     word.set_stage('Northwest Germanic')
 
+    # Relic of Verner's Law:
+    # /s/ > /z/ when non-initial and stem-final, preceding inflectional suffix
+    # needed here for <EAR> in North and West Germanic
+    word.sub('(?<=[ː̯])s(?=ɔːː$)', 'z', description="Verner's Law: /s/ > /z/ when non-initial and stem-final, preceding inflectional suffix")
+
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     exceptions = [rf'o[{NASALS}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
     if word.in_region(Scandinavia):

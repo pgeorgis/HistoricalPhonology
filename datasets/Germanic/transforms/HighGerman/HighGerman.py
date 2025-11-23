@@ -530,7 +530,8 @@ def toNewHighGerman(word, **kwargs):
         word.sub('mb̥?', 'mm', description='/mb/ simplifies to /mm/')
 
     # Final /rə/ methathesizes to /ər/
-    word.sub('ə?(?<!r)rə$', 'ər', description='Final /rə/ methathesizes to /ər/')
+    if not word.in_region(NorthRhine):
+        word.sub('ə?(?<!r)rə$', 'ər', description='Final /rə/ methathesizes to /ər/')
 
     # /r/ > /ʀ/ (unsure of when, perhaps an areal feature affecting German, Yiddish, Luxembourgish but not Swiss German or Wymysorys)
     if word.in_region(EastCentralGermany) and not word.in_region(Poland):

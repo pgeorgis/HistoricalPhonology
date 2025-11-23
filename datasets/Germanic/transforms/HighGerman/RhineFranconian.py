@@ -153,6 +153,9 @@ def toPfaelzisch(word, pos='', **kwargs):
 
     if word.in_region(Pennsylvania):
         word.set_stage('Pennsylvania German')
+        # Loss of aspiration (or was never aspirated)
+        # Workaround for aspiration already being transcribed in OHG and MHG
+        word.sub('ʰ', '', description='Loss of aspiration')
 
         # Loss of nasal vowels
         word.sub('̃', '', description='Loss of nasal vowels')

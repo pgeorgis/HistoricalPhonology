@@ -62,13 +62,13 @@ def toOldEnglish(word, **kwargs):
     # Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels and /j/
     word.multisub(
         patterns=[
-            r'([æeɛiɪyʏj]ː?)ɣɣ', r'ɣɣ(?=ˈ?[æeɛiɪyʏj])',
-            r'([æeɛiɪyʏj]ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪyʏj])',
-            r'([æeɛiɪyʏj]ː?)x', r'x(?=ˈ?[æeɛiɪyʏj])',
-            r'kk(?=ˈ?[æeɛiɪyʏj])',
-            rf'([æeɛiɪyʏj]ː?)kk(?![{OBSTRUENTS}])',
-            rf'([æeɛiɪyʏj]ː?)k(?![{OBSTRUENTS}])',
-            r'k(?=ˈ?[æeɛiɪyʏj])',
+            r'([æeɛiɪyʏj]ː?)ɣɣ', r'ɣɣ(?=ˈ?[æeɛiɪøœyʏj])',
+            r'([æeɛiɪyʏj]ː?)ɣ', r'ɣ(?=ˈ?[æeɛiɪøœyʏj])',
+            r'([æeɛiɪyʏj]ː?)x', r'x(?=ˈ?[æeɛiɪøœyʏj])',
+            r'kk(?=ˈ?[æeɛiɪøœyʏj])',
+            rf'([æeɛiɪøœyʏj]ː?)kk(?![{OBSTRUENTS}])',
+            rf'([æeɛiɪøœyʏj]ː?)k(?![{OBSTRUENTS}])',
+            r'k(?=ˈ?[æeɛiɪøœyʏj])',
         ],
         repls=[r'\1ʝʝ', r'ʝʝ', r'\1ʝ', r'ʝ', r'\1ç', r'ç', r'ʧʧ', r'\1ʧʧ', r'\1ʧ', r'ʧ'],
         description='Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels'

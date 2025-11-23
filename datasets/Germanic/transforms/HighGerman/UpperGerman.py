@@ -56,6 +56,8 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('y', 'i', description='Short /y/ merges with /i/')
 
     # /au̯/ > /aː/ before labials
+    # If a vowel follows the labial consonant, the /u̯/ instead assimilates producing /aMMV/
+    word.sub(fr'[aɑ]u̯([mpbfv])(?=[{VOWELS}])', r'a\1\1', description='/au̯/ + labial + vowel > /aMMV/')
     word.sub('[aɑ]u̯(?=[mpbfv])', 'aː', description='/au̯/ > /aː/ before labials')
     
     # /æː/ > /aː/
@@ -93,7 +95,9 @@ def toBavarian(word, pos='', **kwargs):
     word.sub('nf', 'mf')
     # Syllabic /n̩/ vocalized to /a/ after velars and word-medially
     word.sub(fr'([kɡx]̊?)n̩', r'\1a', 'Syllabic /n̩/ vocalized to /a/ after velars')
+    word.sub(fr'(([pbfm]̊?)\2)(n̩|ən)', r'\1a', 'Syllabic /n̩/~/ən/ vocalized to /a/ following geminate labials')
     word.sub(fr'n̩(?!$)', r'a', 'Syllabic /n̩/ vocalized to /a/ word-medially')
+    word.sub('ən$', 'a', description='Remaining /-ən/ > /-a/')
     # Loss of gemination except intervocalically
     word.sub(rf'([pbtdkɡfvszʃxmnlr][̥̊]?)\1(?!ˈ?[{VOWELS}])', r'\1', description='Loss of gemination except intervocalically')
 

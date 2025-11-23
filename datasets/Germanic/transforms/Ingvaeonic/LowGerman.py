@@ -73,20 +73,21 @@ def toOldSaxon(word, **kwargs):
     # Final /ɛr/ > /ɑr/ analogously with epenthetic vowel
     word.sub('ɛr$', 'ɑr', description='Final /ɛr/ > /ɑr/')
 
+
+    # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
+    word = i_suffixLoss(word)
+    word = IngvaeonicUmlaut(word)
+
     # Stressed /ɔː/ > /oː/
     word.sub('ˈɔː', 'ˈoː', description='Stressed /ɔː/ > /oː/')
 
     # Diphthongs monophthongize /ɑi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/
     word.multisub(
-        patterns=['ɑi̯', 'ɑu̯', 'øy̯'],
+        patterns=['[ɑæ]i̯', 'ɑu̯', 'øy̯'],
         repls=['ɛː', 'ɔː', 'øː'],
-        description='/ɑi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/'
+        description='/ɑi̯~æi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/'
     )
-    
-    # /-i/ suffix lost after onset of umlaut in Anglo-Frisian, but umlaut follows loss of /-i/ suffix in Low German
-    word = i_suffixLoss(word)
-    word = IngvaeonicUmlaut(word)
-    
+
     # /eu̯/ > /io̯/
     word.sub('eu̯', 'io̯')
     
@@ -311,7 +312,7 @@ def toModernLowGerman(word, **kwargs):
     # /ən/ reduces to /-n̩/
     word.end_rule(id='word-final cluster resolution', error_on_missing=False)
     word.multisub(
-        patterns=[fr'(?<![{VOWELS}ː])ən', 'ən'],
+        patterns=[fr'(?<![{VOWELS}])ən', 'ən'],
         repls=['n̩', 'n'],
         description='/ən/ reduces to /-n/'
     )
@@ -365,7 +366,7 @@ def toModernLowGerman(word, **kwargs):
             word.multisub(
                 patterns=[
                     rf'([{VOWELS}]ː?)(.̯)?([ptkfθsxχmnŋlr]+)ə$',
-                    rf'([{VOWELS}]ː?)(.̯)?([bdɡvðzɣ]+)ə$',
+                    rf'([{VOWELS}]ː?)(.̯)?([bdɡvðzɣʝ]+)ə$',
                 ],
                 repls=[r'\1ː\2\3', r'\1ː\2\3'],
                 description='Final /ə/ is dropped with compensatory lengthening of preceding vowel'
@@ -375,6 +376,12 @@ def toModernLowGerman(word, **kwargs):
             if not word.in_region(EastFrisia):
                 # Overlong vowels merged with long vowels except in East Frisia
                 word.sub('ːː', 'ː', description='Overlong vowels are merged with long vowels')
+    
+    # /ʝ/ merged with /ç/ in coda
+    if word.in_region(EastFrisia):
+        word.sub('ʝ$', 'ɣ', description='/ʝ/ merged with /ɣ/ in coda')
+    else:
+        word.sub('ʝ$', 'ç', description='/ʝ/ merged with /ç/ in coda')
 
     # /ŋɡ/ > /ŋ/ (when?)
     word.sub(fr'ŋ[ɡ]̊?(?=$|[{VOWELS}r]|.̩)', 'ŋ', description='/ŋɡ, ŋk/ > /ŋ/')
@@ -415,21 +422,29 @@ def toModernLowGerman(word, **kwargs):
     if word.in_region(Westphalia):
         # /ɣ/ > /x/ in syllable onset
         word.sub_syl('^ɣ|ɣ̊', 'x', syl_type='ALL', description='Westphalia: /ɣ/ merged with /x/')
+        
+        # /øː/ lowers to /œː/ before /r/
+        word.sub('øː(?=r)', 'œː', description='/øː/ lowers to /œː/ before /r/')
 
     # /øː/ > /œy̯~ɔʏ̯/
     elif word.in_region(EastFrisia):
-        # /øː/ > /œy̯/
-        word.sub('øː+(?!r|ø̯)', 'œy̯', description='/øː/ > /œy̯/')
-
-    else:
+        # /œː/ > /œy̯/
+        word.sub('œː+(?!r|œ̯)', 'œy̯', description='/œː/ > /œy̯/')
+        # /øː/ > /œː/
+        word.sub('øː(?!ø̯)', 'œː')
+    elif word.in_region(Eastphalia):
+        word.sub('øː(?=r)', 'œː', description='/øː/ lowers to /œː/ before /r/')
+        word.sub('œː', 'ɔʏ̯')
+    elif word.in_region(NortheastGermany):
+        word.sub('œː', 'ɔʏ̯')
+    else:  # Northern Low Saxon
         # /øː/ > /ɔʏ̯/
         # not before tautosyllabic /r/
         word.sub_syl('(øː|œː)(?!r|[øœ]̯)', 'ɔʏ̯', description='/øː, œː/ > /ɔʏ̯/')
         
-        if word.in_region(Schleswig):
-            # Schleswigian: /ɣ/ merged with /ç/
-            word.sub('ɣ', 'ç', description='Schleswigian: /ɣ/ merged with /ç/')
-        
+        # Schleswigian: /ɣ/ merged with /ç/
+        word.sub('ɣ', 'ç', description='Schleswigian: /ɣ/ merged with /ç/')
+    
     # /øø̯/ > /øː/
     word.multisub(
         patterns=['øø̯'],
@@ -541,6 +556,9 @@ def toModernLowGerman(word, **kwargs):
         word.sub('ɛː', 'eː')
         # Final /iː/ > /eɪ̯/
         word.sub('iː$', 'eɪ̯')
+        
+        # /øːø̯/ > /œː/
+        word.sub('øːø̯', 'œː', description='/øːø̯/ > /œː/')
 
         # Overlong /æːː, eːː/ > /æːæ̯/
         word.sub('[æe]ːː', 'æːæ̯', description='Overlong /æːː, eːː/ > /æːæ̯/')
@@ -558,12 +576,13 @@ def toModernLowGerman(word, **kwargs):
     if word.in_region(NortheastGermany):
         # /ɔː/ > /oː/
         word.sub('ɔː', 'oː')
-        # /eː, oː, ɒː/ raise to /iː, uː, ɔː/ before /r/
+        # /eː, oː, ɒː, øː/ raise to /iː, uː, ɔː/ before /r/
         word.multisub(
-            patterns=['eːr', 'oːr', 'ɒːr'],
-            repls=['iːr', 'uːr', 'ɔːr'],
+            patterns=['eːr', 'oːr', 'ɒːr', 'øːr'],
+            repls=['iːr', 'uːr', 'ɔːr', 'yːr'],
             syl_type='CLOSED',
-            description='/eː, oː, ɒː/ raise to /iː, uː, ɔː/ before /r/'
+            illegal_onset=['r'],
+            description='/eː, oː, ɒː, øː/ raise to /iː, uː, ɔː, yː/ before /r/'
         )
 
     if word.in_region(Westphalia, Schleswig, NortheastGermany):

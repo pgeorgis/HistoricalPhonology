@@ -92,6 +92,7 @@ def toProtoFrisian(word, **kwargs):
                   r'([eɛiɪj]̯?ː?)ɣ+(?!̥)',
                   ],
         repls=['j', 'ʦ', r'\1j', r'\1j'],
+        exception=['[jʦ]ˈ?ɪə̯'],  # for West Frisian <ea>
         description='/k, ɣ/ palatalize to /ʦ, j/ adjacent to front vowels'
     )
 
@@ -291,10 +292,10 @@ def toMiddleFrisian(word, **kwargs):
         etyma.extend([
             "wˈɑtɔːr", # WATER
         ])
-    loanPatterns = ['ɑɑ̯', 'ʋ', r'[̥̊]',
+    loanPatterns = ['ɑɑ̯', 'ʋ', r'[̥̊]', 'ɔː',
                     'ən$', # verbal infinitive
     ]
-    loanRepls = ['ɑː', 'w', '', 'ə']
+    loanRepls = ['ɑː', 'w', '', 'oː', 'ə']
     if word.in_region(NorthFrisianIslands):
         loanPatterns.append('ə$')
         loanRepls.append('')
@@ -311,7 +312,12 @@ def toMiddleFrisian(word, **kwargs):
         word.sub_syl(rf'ˈa(?!ː|.?̯)', 'ˈaː', syl_type='OPEN', illegal_coda=['x'], description='Stressed /a/ lengthens in open syllables')
         if word.in_region(NorthFrisianIslands):
             # Loss of final schwa
-            word.sub('(?<!̯)ə$', '', description='Loss of final schwa')
+            if word.is_pos(VERB_TAG):
+                word.sub('(?<![̯j])ə$', '', description='Loss of final schwa')
+            else:
+                word.sub('(?<!̯)ə$', '', description='Loss of final schwa')
+        if word.is_pos(VERB_TAG):
+            word.sub('jə$', 'ə', description='Verbal infinitive /-jə/ simplifies to /-ə/')
     
     # Borrowings from Dutch / Low Franconian
     if word.in_region(WestFrisia):
@@ -622,7 +628,7 @@ def toModernNorthFrisian(word, **kwargs):
 
     if not word.in_region(NorthFrisianIslands):
         # Mainland: /e/ lengthens before /n/ in coda
-        word.sub_syl('e(?=n)', 'eː', syl_type='CLOSED', description='/e/ lengthens before /n/ in coda')
+        word.sub_syl('e(?=n)', 'eː', exception=[f'eːn[{CONSONANTS}][{CONSONANTS}]'], syl_type='CLOSED', description='/e/ lengthens before /n/ in coda')
 
     # Short vowels laxen
     word.multisub(

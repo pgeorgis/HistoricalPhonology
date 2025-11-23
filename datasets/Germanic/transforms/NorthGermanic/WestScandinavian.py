@@ -27,6 +27,10 @@ def toFaroese(word, **kwargs):
         description="Loaned from Middle Low German"
     )
 
+    # Voiceless sonorants merged with voiced equivalents
+    word.sub(r'(?<!͡)([mnŋɲlr])̥(?!$)', r'\1', description='Voiceless sonorants merged with voiced equivalents')
+    word.end_rule('sonorant devoicing')
+
     # Paradigm leveling: <-ur> suffix generalized to all masculine nouns
     if word.is_pos(NOUN_TAG) and word.is_morph(MASCULINE_TAG) and not word.is_morph(PLURAL_TAG):
         word.if_inhistory(
@@ -60,14 +64,14 @@ def toFaroese(word, **kwargs):
     word.sub(rf'(ˈ[{VOWELS}])([{VOWELS}]̯)?([{CONSONANTS}])(?=$|[{VOWELS}])', r'\1ː\2\3', description='Lengthening of stressed short vowels in closed syllables with a single consonant coda')
 
     # Lengthened /ɑː/ > /ɛːa̯/
-    word.sub('ɑː', 'ɛːa̯', description='Lengthened /ɑː/ > /ɛːa̯/')
+    word.sub('ɑː(?!.̯)', 'ɛːa̯', description='Lengthened /ɑː/ > /ɛːa̯/')
 
     # Voiceless stops preaspirated following non-high long vowels
     word.sub(fr'([^iuy][ː̯])([ptk])(?!͡)', r'\1ʰ\2', description='Voiceless stops preaspirated following non-high long vowels')
 
     # Palatal spirantization: /c, ɟ, sc/ > /ʧ, ʤ, ʃ/
     word.multisub(
-        patterns=['c', 'ɟ', 's[cʧ]'],
+        patterns=['c', 'ɟ', 's[cʧj]'],
         repls=['ʧ', 'ʤ', 'ʃ'],
         description='Palatal spirantization: /c, ɟ, sc/ > /ʧ, ʤ, ʃ/'
     )
@@ -84,18 +88,6 @@ def toFaroese(word, **kwargs):
 
     # /ɹt͡n/ cluster simplifies to /t͡n/
     word.sub('ɹt͡n', 't͡n', description='/ɹt͡n/ cluster simplifies to /t͡n/')
-
-    # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
-    # /ð/ > /w/ elsewhere
-    word.multisub(
-        patterns=[rf'(ˈ[{VOWELS}])ː?([{SONORANTS}]̯?)?ð', rf'((?<!ˈ)[{VOWELS}]ː?)([{SONORANTS}]̯?)?ð', 'ð'],
-        repls=[r'\1ː\2', r'\1\2', 'w'],
-        syl_type='ALL',
-        description='/ð/ > /w~j/ or deleted'
-    )
-    word.sub(r'(i[ː̯]?)wj*', r'\1j', description='/ð/ > /w~j/ or deleted')
-    # /ɣ/ > /w/
-    word.sub('ɣ', 'w', description='/ɣ/ > /w/')
     
     # /θ/ merged with /t/
     word.sub('θ', 't', description='/θ/ merged with /t/')
@@ -110,6 +102,21 @@ def toFaroese(word, **kwargs):
     word.sub(r'ɛ(ː)?i̯', r'a\1i̯', description='/ɛi̯/ > /ai̯/')
     # /ø(ː)y̯/ > /ɔ(ː)i̯/
     word.sub(r'ø(ː)?y̯', r'ɔ\1i̯', description='/ø(ː)y̯/ > /ɔ(ː)i̯/')
+    # /ɑːu̯/ > /ɛːi̯/
+    word.sub('ɑːu̯', 'ɛːi̯')
+
+    # /ð/ in coda deletes and compensatorily lengthens a preceding stressed vowel
+    # /ð/ > /w/ elsewhere
+    word.multisub(
+        patterns=[rf'(ˈ[{VOWELS}])ː?([{SONORANTS}]̯?)?ð', rf'((?<!ˈ)[{VOWELS}]ː?)([{SONORANTS}]̯?)?ð', 'ð'],
+        repls=[r'\1ː\2', r'\1\2', 'w'],
+        syl_type='ALL',
+        description='/ð/ > /w~j/ or deleted'
+    )
+    word.sub(r'(i[ː̯]?)wj*', r'\1j', description='/ð/ > /w~j/ or deleted')
+    # /ɣ/ > /j~w/
+    word.sub(r'(i[ː̯]?)ɣ', r'\1j', description='/ɣ/ > /j/ after front vowels')
+    word.sub('ɣ', 'w', description='/ɣ/ > /w/')
 
     # /t͡l/ from <ll> is always /t͡l̥/ [tɬ], including medially
     word.sub('t͡l(?!̥)', 't͡l̥', description='Sonorants devoice adjacent to a voiceless plosive')
@@ -513,6 +520,18 @@ def toModernNorwegian(word, **kwargs):
             repls=['ɾ'],
             source=Nynorsk,
             description="Norwegian spelling reform of 1938: doublets Nynorsk -> Bokmål"
+        )
+    else:
+        from datasets.Germanic.transforms.NorthGermanic.EastScandinavian import Bokmal
+        word = word.loan_from(
+            etyma=[
+                "dˈɑu̯θɑliːkɑz", # <dødeleg> DEADLY
+                "kˈɑu̯pɔːnɑ̃", # <kjøpa> PURCHASE
+            ],
+            # patterns=[],
+            # repls=[],
+            source=Bokmal,
+            description="Norwegian spelling reform of 1938: doublets Bokmål -> Nynorsk"
         )
     
     # Nynorsk spelling reform (2012)

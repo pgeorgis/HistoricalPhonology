@@ -1,5 +1,5 @@
 Proto-Germanic > East Frisian Low Saxon: 59.5% [176/296]
-Average 6.7 innovations
+Average 6.8 innovations
 
 East Frisian Low Saxon phones: 26 consonants, 40 vowels
 Consonants: b, d, d̥, f, h, j, k, l, l̩, m, m̩, n, n̩, p, r, s, t, v, z, ŋ, ŋ̩, ɡ, ɡ̊, ɣ, ʋ, χ
@@ -628,8 +628,9 @@ knˈɔːt		Final form
 kʷˈemɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 kʷˈemɑnɑ̃ > kʷˈemɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-kʷˈemɑn > kˈumɑn	/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel
+STAGE 2: LATE WEST GERMANIC
+kʷˈemɑn > kʷˈumɑn	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/
+kʷˈumɑn > kˈumɑn	Labialized velars merge with plain velars
 STAGE 3: MIDDLE LOW GERMAN
 kˈumɑn > kˈumən	Unstressed vowels reduce to /ə/
 kˈumən > kˈuu̯mən	Breaking: short vowels in stressed open syllables lengthen into diphthongs
@@ -1166,23 +1167,22 @@ nˈɔːrdər > nˈɔːɐdɐ	Postvocalic /r/ is vocalized to /ɐ/
 nˈɔːɐdɐ		Final form
 
 <Proto-Germanic "naked": /nˈɑkʷɑðɑz/ <nakwadaz>
-	>East Frisian Low Saxon: */nˈɒːkd̥/ - /nˈɒːkŋ̩d̥/ <nóókend> [-2]
+	>East Frisian Low Saxon: */nˈɑkd̥/ - /nˈɒːkŋ̩d̥/ <nóókend> [-4]
 nˈɑkʷɑðɑz		Etymon
 STAGE 1: WEST GERMANIC
 nˈɑkʷɑðɑz > nˈɑkʷɑðɑ	Loss of word final /-z/ suffix
 nˈɑkʷɑðɑ > nˈɑkʷɑð	Loss of /-ɑ/ and /-ɑ̃/ suffixes
 nˈɑkʷɑð > nˈɑkʷɑd	/ð/ > /d/
-STAGE 2: OLD SAXON
-nˈɑkʷɑd > nˈɑkɑd	/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel
+nˈɑkʷɑd > nˈɑkkʷɑd	Intervocalic labialized velars become geminated
+STAGE 2: LATE WEST GERMANIC
+nˈɑkkʷɑd > nˈɑkkɑd	Labialized velars merge with plain velars
 STAGE 3: MIDDLE LOW GERMAN
-nˈɑkɑd > nˈɑkəd	Unstressed vowels reduce to /ə/
-nˈɑkəd > nˈɑɑ̯kəd	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-nˈɑɑ̯kəd > nˈɑɑ̯kəd̥	Final obstruent devoicing (second stage: stops)
+nˈɑkkɑd > nˈɑkkəd	Unstressed vowels reduce to /ə/
+nˈɑkkəd > nˈɑkəd	Loss of gemination
+nˈɑkəd > nˈɑkəd̥	Final obstruent devoicing (second stage: stops)
 STAGE 4: EAST FRISIAN
-nˈɑɑ̯kəd̥ > nˈɑɑ̯kd̥	Schwa deletes between two consonants
-nˈɑɑ̯kd̥ > nˈɑːkd̥	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
-nˈɑːkd̥ > nˈɒːkd̥	/ɑː, ɑːɑ̯/ > /ɒː, ɒːɒ̯/
-nˈɒːkd̥		Final form
+nˈɑkəd̥ > nˈɑkd̥	Schwa deletes between two consonants
+nˈɑkd̥		Final form
 
 <Proto-Germanic "name": /nˈɑmɔːː/ <namô>
 	>East Frisian Low Saxon: */nˈɒːɒ̯m/ - /nˈɒːm/ <nóóm> [-2]
@@ -1232,15 +1232,14 @@ nˈɒːɡl̩		Final form
 nˈɛːxʷist		Etymon
 STAGE 1: NORTHWEST GERMANIC
 nˈɛːxʷist > nˈɑːxʷist	Stressed /ɛː/ > /aː/
-STAGE 2: WEST GERMANIC
-nˈɑːxʷist > nˈɑːhist	/x/ > /h/ except before obstruents or word-finally
-STAGE 3: OLD SAXON
+STAGE 2: OLD SAXON
+nˈɑːxʷist > nˈɑːhist	Postvocalic /xʷ/ > /h/
 nˈɑːhist > nˈæːhist	Ingvaeonic umlaut: /ɑ, ɔ, o, u/ > [æ, œ, ø, y] when /i~j/ follow in the next syllable
-STAGE 4: MIDDLE LOW GERMAN
+STAGE 3: MIDDLE LOW GERMAN
 nˈæːhist > nˈæːhəst	Unstressed vowels reduce to /ə/
 nˈæːhəst > nˈæːəst	Postvocalic /h/ deleted
 nˈæːəst > nˈæːst	Hiatus resolution
-STAGE 5: EAST FRISIAN
+STAGE 4: EAST FRISIAN
 nˈæːst > nˈɛə̯st	/oː, eː~ɛː, æː/ > /ɑʊ̯, æɪ̯, ɛə̯/
 nˈɛə̯st		Final form
 
@@ -1741,8 +1740,8 @@ zˈɛs		Final form
 sˈexʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈexʷɑnɑ̃ > sˈexʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-sˈexʷɑn > sˈehɑn	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD SAXON
+sˈexʷɑn > sˈehɑn	Postvocalic /xʷ/ > /h/
 sˈehɑn > sˈɛhɑn	Short /e/ > /ɛ/
 STAGE 3: MIDDLE LOW GERMAN
 sˈɛhɑn > sˈɛhən	Unstressed vowels reduce to /ə/
@@ -1791,8 +1790,8 @@ zˈɪtn̩		Final form
 sˈiŋkʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋkʷɑnɑ̃ > sˈiŋkʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-sˈiŋkʷɑn > sˈiŋkɑn	/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel
+STAGE 2: LATE WEST GERMANIC
+sˈiŋkʷɑn > sˈiŋkɑn	Labialized velars merge with plain velars
 STAGE 3: MIDDLE LOW GERMAN
 sˈiŋkɑn > sˈiŋkən	Unstressed vowels reduce to /ə/
 STAGE 4: EAST FRISIAN
@@ -1807,8 +1806,8 @@ zˈɪŋkŋ̩		Final form
 sˈiŋɡʷɑnɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 sˈiŋɡʷɑnɑ̃ > sˈiŋɡʷɑn	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 2: OLD SAXON
-sˈiŋɡʷɑn > sˈiŋɡɑn	/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel
+STAGE 2: LATE WEST GERMANIC
+sˈiŋɡʷɑn > sˈiŋɡɑn	Labialized velars merge with plain velars
 STAGE 3: MIDDLE LOW GERMAN
 sˈiŋɡɑn > sˈiŋɡən	Unstressed vowels reduce to /ə/
 STAGE 4: EAST FRISIAN
@@ -1835,23 +1834,19 @@ zˈiːːd > zˈiːd	Overlong vowels are merged with long vowels
 zˈiːd		Final form
 
 <Proto-Germanic "summer": /sˈumɑrɑz/ <sumaraz>
-	>East Frisian Low Saxon: */zˈɔːmɐ/ - /zˈœmɐ/ <sömmer> [-2]
+	>East Frisian Low Saxon: */zˈuːmɐ/ - /zˈœmɐ/ <sömmer> [-2]
 sˈumɑrɑz		Etymon
-STAGE 1: NORTHWEST GERMANIC
-sˈumɑrɑz > sˈomɑrɑz	/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
-STAGE 2: WEST GERMANIC
-sˈomɑrɑz > sˈomɑrɑ	Loss of /-z/ suffix
-sˈomɑrɑ > sˈomɑr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-STAGE 3: OLD SAXON
-sˈomɑr > sˈɔmɑr	Short /o/ > /ɔ/
-STAGE 4: MIDDLE LOW GERMAN
-sˈɔmɑr > sˈɔmər	Unstressed vowels reduce to /ə/
-sˈɔmər > sˈɔɔ̯mər	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-STAGE 5: EAST FRISIAN
-sˈɔɔ̯mər > zˈɔɔ̯mər	/s/ > /z/ in syllable onset
-zˈɔɔ̯mər > zˈɔːmər	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
-zˈɔːmər > zˈɔːmɐ	Postvocalic /r/ is vocalized to /ɐ/
-zˈɔːmɐ		Final form
+STAGE 1: WEST GERMANIC
+sˈumɑrɑz > sˈumɑrɑ	Loss of /-z/ suffix
+sˈumɑrɑ > sˈumɑr	Loss of /-ɑ/ and /-ɑ̃/ suffixes
+STAGE 2: MIDDLE LOW GERMAN
+sˈumɑr > sˈumər	Unstressed vowels reduce to /ə/
+sˈumər > sˈuu̯mər	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+STAGE 3: EAST FRISIAN
+sˈuu̯mər > zˈuu̯mər	/s/ > /z/ in syllable onset
+zˈuu̯mər > zˈuːmər	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
+zˈuːmər > zˈuːmɐ	Postvocalic /r/ is vocalized to /ɐ/
+zˈuːmɐ		Final form
 
 <Proto-Germanic "sun": /sˈunnɔ̃ː/ <sunnǭ>
 	>East Frisian Low Saxon: */zˈuːn/ - /zˈʏə̯n/ <süen> [-3]
@@ -2199,8 +2194,8 @@ tˈæɪ̯kŋ̩		Final form
 tˈɑi̯xʷɔ̃ː		Etymon
 STAGE 1: WEST GERMANIC
 tˈɑi̯xʷɔ̃ː > tˈɑi̯xʷɑː	/(j)ɔ̃ː, ɔː/ suffix > /ɑː/ [UNCERTAIN]
-tˈɑi̯xʷɑː > tˈɑi̯hɑː	/x/ > /h/ except before obstruents or word-finally
 STAGE 2: OLD SAXON
+tˈɑi̯xʷɑː > tˈɑi̯hɑː	Postvocalic /xʷ/ > /h/
 tˈɑi̯hɑː > tˈɑi̯hɑ	Unstressed long vowels shortened
 tˈɑi̯hɑ > tˈɛːhɑ	/ɑi̯~æi̯, ɑu̯, øy̯/ > /ɛː, ɔː, øː/
 STAGE 3: MIDDLE LOW GERMAN
@@ -2630,24 +2625,26 @@ rˈyɡə > rˈyːɡ	Final /ə/ is dropped with compensatory lengthening of prece
 rˈyːɡ		Final form
 
 <Proto-Germanic "wheel": /xʷˈexʷlɑ̃/ <hwehwlą>
-	>East Frisian Low Saxon: */vˈeːl/ - /vˈæɪ̯l/ <wäil> [-3]
+	>East Frisian Low Saxon: */vˈuːl/ - /vˈæɪ̯l/ <wäil> [-3]
 xʷˈexʷlɑ̃		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈexʷlɑ̃ > xʷˈexʷl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈexʷl > hwˈehl	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: OLD SAXON
-hwˈehl > hwˈehɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
-hwˈehɑl > hwˈɛhɑl	Short /e/ > /ɛ/
-STAGE 3: MIDDLE LOW GERMAN
-hwˈɛhɑl > wˈɛhɑl	Initial /h/ dropped before another consonant
-wˈɛhɑl > vˈɛhɑl	/w/ > /v/
-vˈɛhɑl > vˈɛhəl	Unstressed vowels reduce to /ə/
-vˈɛhəl > vˈɛəl	Postvocalic /h/ deleted
-vˈɛəl > vˈɛɛ̯əl	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-vˈɛɛ̯əl > vˈɛɛ̯l	Hiatus resolution
-STAGE 4: EAST FRISIAN
-vˈɛɛ̯l > vˈeːl	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
-vˈeːl		Final form
+STAGE 2: LATE WEST GERMANIC
+xʷˈexʷl > xʷˈuxʷl	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/
+STAGE 3: OLD SAXON
+xʷˈuxʷl > hwˈuxʷl	Initial /xʷ/ > /hw/
+hwˈuxʷl > hwˈuhl	Postvocalic /xʷ/ > /h/
+hwˈuhl > hwˈuhɑl	Insert /ɑ/ to break up illegal consonant clusters at end of words
+STAGE 4: MIDDLE LOW GERMAN
+hwˈuhɑl > wˈuhɑl	Initial /h/ dropped before another consonant
+wˈuhɑl > vˈuhɑl	/w/ > /v/
+vˈuhɑl > vˈuhəl	Unstressed vowels reduce to /ə/
+vˈuhəl > vˈuəl	Postvocalic /h/ deleted
+vˈuəl > vˈuu̯əl	Breaking: short vowels in stressed open syllables lengthen into diphthongs
+vˈuu̯əl > vˈuu̯l	Hiatus resolution
+STAGE 5: EAST FRISIAN
+vˈuu̯l > vˈuːl	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
+vˈuːl		Final form
 
 <Proto-Germanic "white": /xʷˈittɑz/ <hwittaz>
 	>East Frisian Low Saxon: /vˈɪt/ <wit> (7 changes)
@@ -2655,12 +2652,13 @@ xʷˈittɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈittɑz > xʷˈittɑ	Loss of word final /-z/ suffix
 xʷˈittɑ > xʷˈitt	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈitt > hwˈitt	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE LOW GERMAN
+STAGE 2: OLD SAXON
+xʷˈitt > hwˈitt	Initial /xʷ/ > /hw/
+STAGE 3: MIDDLE LOW GERMAN
 hwˈitt > wˈitt	Initial /h/ dropped before another consonant
 wˈitt > vˈitt	/w/ > /v/
 vˈitt > vˈit	Loss of gemination
-STAGE 3: EAST FRISIAN
+STAGE 4: EAST FRISIAN
 vˈit > vˈɪt	Short vowels laxen and/or lower
 vˈɪt		Final form
 
@@ -2670,12 +2668,13 @@ xʷˈɑlɑz		Etymon
 STAGE 1: WEST GERMANIC
 xʷˈɑlɑz > xʷˈɑlɑ	Loss of /-z/ suffix
 xʷˈɑlɑ > xʷˈɑl	Loss of /-ɑ/ and /-ɑ̃/ suffixes
-xʷˈɑl > hwˈɑl	/x/ > /h/ except before obstruents or word-finally
-STAGE 2: MIDDLE LOW GERMAN
+STAGE 2: OLD SAXON
+xʷˈɑl > hwˈɑl	Initial /xʷ/ > /hw/
+STAGE 3: MIDDLE LOW GERMAN
 hwˈɑl > wˈɑl	Initial /h/ dropped before another consonant
 wˈɑl > vˈɑl	/w/ > /v/
 vˈɑl > vˈɑɑ̯l	Stressed vowels before final /l/ lengthen into diphthongs
-STAGE 3: EAST FRISIAN
+STAGE 4: EAST FRISIAN
 vˈɑɑ̯l > vˈɑːl	Monophthongization: /ɑɑ̯, ee̯~ɛɛ̯, oo̯~ɔɔ̯, øø̯~œœ̯, uu̯/ > /ɑː, eː, ɔː, øː, uː/
 vˈɑːl > vˈɒːl	/ɑː, ɑːɑ̯/ > /ɒː, ɒːɒ̯/
 vˈɒːl		Final form
@@ -2683,8 +2682,8 @@ vˈɒːl		Final form
 <Proto-Germanic "what": /xʷˈɑt/ <hwat>
 	>East Frisian Low Saxon: /vˈɑt/ <wat> (3 changes)
 xʷˈɑt		Etymon
-STAGE 1: WEST GERMANIC
-xʷˈɑt > hwˈɑt	/x/ > /h/ except before obstruents or word-finally
+STAGE 1: OLD SAXON
+xʷˈɑt > hwˈɑt	Initial /xʷ/ > /hw/
 STAGE 2: MIDDLE LOW GERMAN
 hwˈɑt > wˈɑt	Initial /h/ dropped before another consonant
 wˈɑt > vˈɑt	/w/ > /v/
@@ -3671,7 +3670,7 @@ fˈɑʊ̯t		Final form
 <Proto-Germanic "I": /ˈek/ <ek>
 	>East Frisian Low Saxon: /ˈɪk/ <ik> (2 changes)
 ˈek		Etymon
-STAGE 1: WEST GERMANIC
+STAGE 1: LATE WEST GERMANIC
 ˈek > ˈik	/e/ raises to /i/ before /k/ [UNCERTAIN]
 STAGE 2: EAST FRISIAN
 ˈik > ˈɪk	Short vowels laxen and/or lower
@@ -4152,22 +4151,24 @@ drˈʏkn̩ > drˈʏkŋ̩	/-(e)n/ > /-ŋ/ following velars
 drˈʏkŋ̩		Final form
 
 <Proto-Germanic "thick": /θˈekuz/ <þekuz>
-	>East Frisian Low Saxon: */dˈeːe̯k/ - /dˈɪk/ <dik> [-4]
+	>East Frisian Low Saxon: */dˈiːk/ - /dˈɪk/ <dik> [-2]
 θˈekuz		Etymon
 STAGE 1: WEST GERMANIC
 θˈekuz > θˈeku	Loss of word final /-z/ suffix
 θˈeku > θˈekʷiː	Adjectival /u/ suffix > /iː/
-θˈekʷiː > θˈikʷiː	/e/ raises to /i/ before /k/ [UNCERTAIN]
-STAGE 2: OLD SAXON
-θˈikʷiː > θˈikiː	/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel
-θˈikiː > θˈiki	Unstressed long vowels shortened
-STAGE 3: MIDDLE LOW GERMAN
-θˈiki > dˈiki	/θ, ð/ > /d/
-dˈiki > dˈikə	Unstressed vowels reduce to /ə/
-dˈikə > dˈee̯kə	Breaking: short vowels in stressed open syllables lengthen into diphthongs
-STAGE 4: EAST FRISIAN
-dˈee̯kə > dˈeːe̯k	Final /ə/ is dropped with compensatory lengthening of preceding vowel
-dˈeːe̯k		Final form
+θˈekʷiː > θˈekkʷiː	Intervocalic labialized velars become geminated
+STAGE 2: LATE WEST GERMANIC
+θˈekkʷiː > θˈikkʷiː	/e/ raises to /i/ before /k/ [UNCERTAIN]
+θˈikkʷiː > θˈikkiː	Labialized velars merge with plain velars
+STAGE 3: OLD SAXON
+θˈikkiː > θˈikki	Unstressed long vowels shortened
+STAGE 4: MIDDLE LOW GERMAN
+θˈikki > dˈikki	/θ, ð/ > /d/
+dˈikki > dˈikkə	Unstressed vowels reduce to /ə/
+dˈikkə > dˈikə	Loss of gemination
+STAGE 5: EAST FRISIAN
+dˈikə > dˈiːk	Final /ə/ is dropped with compensatory lengthening of preceding vowel
+dˈiːk		Final form
 
 <Proto-Germanic "thief": /θˈeu̯βɑz/ <þeubaz>
 	>East Frisian Low Saxon: /dˈæɪ̯f/ <däif> (8 changes)

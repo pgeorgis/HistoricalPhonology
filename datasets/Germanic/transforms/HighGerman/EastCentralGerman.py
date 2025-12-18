@@ -202,7 +202,7 @@ def toWymysorys(word, pos='', **kwargs):
 
     # /au̯~ou̯, u/ > /œʏ̯, ʏ/
     word.multisub(
-        patterns=['[ao][uʊ]̯', 'øy̯', 'u'],
+        patterns=['[ao][uʊ]̯', 'øy̯', 'u(?!ː?m)'],
         repls=['œʏ̯', 'œʏ̯', 'ʏ'],
         description='/au̯~ou̯~øy̯, u/ > /œʏ̯, ʏ/'
     )

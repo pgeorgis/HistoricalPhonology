@@ -283,7 +283,7 @@ def toAlsatian(word, pos='', **kwargs):
 
     # Loss of /-n/ on verbal infinitives
     if VERB_TAG in word.pos:
-        word.sub('n$', '', description='Loss of /-n/ on verbal infinitives')
+        word.sub('(?<!ː)n$', '', description='Loss of /-n/ on verbal infinitives')
 
     # /ɛi̯, ei̯/ > /ai̯/
     word.sub('[ɛe]i̯', 'ai̯')

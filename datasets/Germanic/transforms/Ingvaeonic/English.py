@@ -22,6 +22,10 @@ def toOldEnglish(word, **kwargs):
         repls=['kw', 'k'],
         description='Initial /kʷ/ > /kw/, else > /k/'
     )
+    # Initial /xʷ/ > /hw/
+    word.sub('^xʷ', 'hw', description='Initial /xʷ/ > /hw/')
+    # Intervocalic /xʷ/ > /h/
+    word.sub(fr'([{VOWELS}ː̯̃])xʷ(?=[{VOWELS}])', r'\1h', description='Intervocalic /xʷ/ > /h/')
 
     # (roughly northern) Anglian (Mercian + Northumbrian) and Scots
     if word.in_region(Anglia, Scotland):
@@ -231,8 +235,8 @@ def toMiddleEnglish(word, pos='', **kwargs):
     # )
 
     # OLD NORSE BORROWINGS
-    borrowing_patterns = ['ɛ(?!ː)', '^ɣ', rf'(?<!ˈ)[{VOWELS}]']
-    borrowing_repls = ['e', 'ɡ', 'ə']
+    borrowing_patterns = ['ɛ(?!ː)', '^ɣ', rf'(?<!ˈ)[{VOWELS}](?!̯)', "kw"]
+    borrowing_repls = ['e', 'ɡ', 'ə', 'k']
     if VERB_TAG in word.pos:
         # -n infinitive suffix restored upon borrowing
         borrowing_patterns.append("$")
@@ -269,10 +273,12 @@ def toMiddleEnglish(word, pos='', **kwargs):
 
     # Lengthening of stressed short vowels in open syllables
     word.multisub(
-        patterns=['ˈɑ$', rf'ˈ([{VOWELS}])$'],
+        patterns=['ˈɑ(?!ː)', rf'ˈ([{VOWELS}])(?![ːm])'],
         repls=['ˈaː', r'ˈ\1ː'],
         syl_type='OPEN',
         illegal_onset=['rj'],
+        use_context=True,
+        coda_glide_as_open=False,
         description='Lengthening of stressed short vowels in open syllables'
     )
 
@@ -352,6 +358,9 @@ def toLateMiddleEnglish(word, pos='', **kwargs):
         repls=['i', 'iː'],
         description='Word-final /j/ vocalizes to /i/'
     )
+    
+    # /hr, hl, hn/ > /r, l, n/
+    word.sub(r'h([rln])', r'\1', description='/hr, hl, hn/ > /r, l, n/')
 
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
@@ -443,6 +452,9 @@ def toModernEnglish(word, pos='', **kwargs):
     
     # /a/ > /ɑ/ before /ɹ/
     word.sub('a(?=ɹ)', 'ɑ', description='/a/ > /ɑ/ before /ɹ/')
+    
+    # /ŋɡ/ reduces to /ŋ/ within a syllable
+    word.sub_syl('ŋɡ', 'ŋ', syl_type='CLOSED', description='/ŋɡ/ reduces to /ŋ/ within a syllable')
     
     # Regional variants beyond 1850
     if word.in_region(America):
@@ -568,11 +580,14 @@ def toScots(word, pos='', **kwargs):
                  r'\1w',
                  syl_type='CLOSED',
                  use_context=True,
-                 exception=[r'uː?w$', 'u̯w$'],
+                 exception=[r'[ui]ː?w$', 'u̯w$'],
                  description='/l/ > /w/ in syllable coda')
 
     # /ow/ > /ʌu̯/
     word.sub('ow', 'ʌu̯')
+    
+    # Other dark [ɫ] merged with light /l/
+    word.sub('ɫ', 'l', description='Dark [ɫ] merged with light /l/')
 
 
     # Short vowels lower/laxen

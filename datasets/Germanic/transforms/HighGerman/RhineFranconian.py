@@ -30,7 +30,7 @@ def toRhineFranconian(word, pos='', **kwargs):
     )
 
     # Medial /nd/ reduced to /nn/
-    word.sub('nd(?!̥?$)', 'nn', description='Medial /nd/ reduced to /nn/') 
+    word.sub('nd̥?(?!̥?$)', 'nn', description='Medial /nd/ reduced to /nn/') 
 
     # Loss of word-final /n/ after vowels
     # Stressed vowels retain nasalization
@@ -200,8 +200,6 @@ def toPfaelzisch(word, pos='', **kwargs):
     # /aː/ merged with /ɑː/
     word.sub('aː', 'ɑː', description='/aː/ merged with /ɑː/')
 
-    # /ʊ/ > /u/
-    word.sub('ʊ', 'u', description='/ʊ/ > /u/')
     # /ʋ~v/ > /β/
     word.sub('[ʋv]', 'β')
 
@@ -253,6 +251,15 @@ def toHessian(word, pos='', **kwargs):
         description='Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant'
     )
 
+    # /u/ > /o/ before coda nasals
+    word.multisub(
+        patterns=['u(?=[mñ](?=$|m|ˈ?[{VOWELS}]))', fr'uː(?=[mñ](?=$|m|ˈ?[{VOWELS}]))'],
+        repls=['o', 'oː'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='/u/ > /o/ before coda nasals'
+    )
+
     # Loss of gemination
     word.sub(rf'([{CONSONANTS}][̥̊]*)\1', r'\1', description='Loss of gemination')
 
@@ -289,7 +296,7 @@ def toHessian(word, pos='', **kwargs):
     word.sub('ɑ(?![ːmnŋɐ]|i̯)', 'a', description='Short /ɑ/ > /a/ except before nasals')
     # /ɑ(ː)ɐ/ > /ɑ(ː)/
     word.sub(r'ɑ(ː?)ɐ', r'ɑ\1', description='/ɑ(ː)ɐ/ > /ɑ(ː)/')
-    
+
     # /ʊ, ɔ/ > /o/
     word.sub('[ʊɔ](?!̯)', 'o', description='/ʊ, ɔ/ > /o/')
     # /o/ > /ɔ/ before /r/

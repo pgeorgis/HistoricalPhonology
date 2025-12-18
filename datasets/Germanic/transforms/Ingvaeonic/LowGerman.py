@@ -21,17 +21,10 @@ def toOldSaxon(word, **kwargs):
 
     word.end_rule('/z/ final devoicing', error_on_missing=False)
 
-    # /kʷ, ɡʷ/ merged with /k, ɡ/, rounds following stressed vowel
-    word.multisub(
-        patterns=[rf'([kɡ])ʷˈ[{VOWELS}]', r'([kɡ])ʷ'],
-        repls=[r'\1ˈu', r'\1'],
-        description='/kʷ, ɡʷ/ merged with /k, ɡ/ with rounding of following stressed vowel'
-    )
     # Initial /xʷ/ > /hw/
     word.sub('^xʷ', 'hw', description='Initial /xʷ/ > /hw/')
     # Postvocalic /xʷ/ > /h/
     word.sub('xʷ', 'h', description='Postvocalic /xʷ/ > /h/')
-    
 
     # /θ/ > /d/ adjacent to /l/
     word.multisub(

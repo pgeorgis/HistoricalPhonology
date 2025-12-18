@@ -30,6 +30,19 @@ def toOldFrankish(word, **kwargs):
     except AttributeError:
         pass
 
+    # Initial /xʷ/ > /hw/
+    word.sub('^xʷ', 'hw', description='Initial /xʷ/ > /hw/')
+    # Postvocalic /xʷ/ > /h/
+    word.sub('xʷ', 'h', description='Postvocalic /xʷ/ > /h/')
+    # Elision of intervocalic /h/
+    word.sub(rf'([{VOWELS}̯ː])h(?=[{VOWELS}])', r'\1', description='Elision of intervocalic /h/')
+    # Hiatus resolution
+    word.multisub(
+        patterns=['ɑɑ'],
+        repls=['ɑː'],
+        description='Hiatus resolution'
+    )
+
     # /θ/ > /d/ adjacent to /l, n/
     word.multisub(
         patterns=[r'([ln])θ', r'θ([ln])'],
@@ -76,14 +89,6 @@ def toOldFrankish(word, **kwargs):
 
     # /hw, hr/ > /w, r/
     word.sub(r'h([wr])', r'\1', description='/hw, hr/ > /w, r/')
-    # /kʷ/ > /kw/ initially, > /k/ elsewhere
-    word.multisub(
-        patterns=['^kʷ', '(?<!ŋ)kʷ', 'kʷ'],
-        repls=['kw', 'kk', 'k'],
-        description='/kʷ/ > /kw~kk~k/'
-    )
-    # /ɡʷ/ > /ɡ/
-    word.sub('ɡʷ', 'ɡ')
 
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{CONSONANTS}])(?<!w)w(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
@@ -210,8 +215,8 @@ def toMeuseRhenish(word, **kwargs):
 
     # Unstressed vowels reduce to /ə/
     word.multisub(
-        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+'],
-        repls=[r'ə', 'ə'],
+        patterns=[rf'(?<!ˈ)[{VOWELS}]ː?(?!(.?̯)|̃)', r'ə+', 'ːə'],
+        repls=[r'ə', 'ə', 'ː'],
         description='Unstressed vowels reduce to /ə/')
 
     # Final /ə/ is dropped
@@ -293,7 +298,10 @@ def toMeuseRhenish(word, **kwargs):
     word.sub_syl(rf'({[OBSTRUENTS]})t$', r'\1', description='/t/ lost following another obstruent in coda')
 
     # /ɑː/ > /aː/
-    word.sub('ɑː', 'aː')
+    if word.in_region(NorthRhine):
+        word.sub('ɑː', 'aː')
+    else: # Limburgish
+        word.sub('ɑː(?![mlr])', 'aː')
 
     # Short vowels lower/laxen
     word.multisub(
@@ -317,6 +325,9 @@ def toMeuseRhenish(word, **kwargs):
 
         # Long /uː/ shortens > /u/ before nasals
         word.sub_syl('uː(?=[mnŋ])', 'u', syl_type='CLOSED', description='Long /uː/ shortens > /u/ before nasals')
+
+        # /s/ > /ʃ/ before another consonant in onset
+        word.sub_syl(fr'^s(?=[{CONSONANTS}])', 'ʃ', description='/s/ > /ʃ/ before another consonant in onset')
 
     # Unstressed vowels reduce to /ə/
     word.set_rule(
@@ -496,6 +507,8 @@ def toMiddleDutch(word, **kwargs):
 
     # /io̯, ie̯/ > /iə̯/
     word.sub('(io̯|ie̯|iu̯)ə?', 'iə̯', description='/io̯, ie̯, iu̯/ > /iə̯/')
+    # /iə/ sequences coalesces to diphthong /iə̯/
+    word.sub('iə(?!̯)', 'iə̯', description='/iə/ sequences coalesces to diphthong /iə̯/')
 
     # Zeeland and Flanders: cardinal numbers develop epenthetic schwa (if not already present)
     # Could postulate that this occurred everywhere and was later loss in Hollandic with universal loss of final schwa,

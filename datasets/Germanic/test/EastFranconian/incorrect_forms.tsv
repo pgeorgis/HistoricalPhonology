@@ -1,6 +1,6 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 edge	Proto-Germanic	agjō	ˈɑɣjɔː	Eckn	ˈɛɡ̊n̩	ˈɛçn̩	2
-oak	Proto-Germanic	aiks	ˈɑi̯ks	Aang	ˈaːŋ	ˈaːç	1
+oak	Proto-Germanic	aiks	ˈɑi̯ks	Aang	ˈaːŋ	ˈaːx	1
 eleven	Proto-Germanic	ainalif	ˈɑi̯nɑliɸ	elfa	ˈɛlfa	ˈaːlf	3
 egg	Proto-Germanic	ajją	ˈɑjjɑ̃	Ää	ˈɛː	ˈaː	1
 other	Proto-Germanic	anþeraz	ˈɑnθerɑz	anner	ˈɒnɐ	ˈɒnd̥ɐ	2
@@ -42,7 +42,6 @@ ye	Proto-Germanic	jūz	jˈuːz	ihr	ˈiːɐ	jˈuːɐ	2
 cat	Proto-Germanic	kattǭ	kˈɑttɔ̃ː	Katz	kʰˈɒʦ	kʰˈɒʦn̩	2
 king	Proto-Germanic	kuningaz	kˈuniŋɡɑz	Keniç	kʰˈeːniç	kʰˈiːnɪ	3
 can	Proto-Germanic	kunnaną	kˈunnɑnɑ̃	kenna	kʰˈɛna	kʰˈʊna	1
-come	Proto-Germanic	kwemaną	kʷˈemɑnɑ̃	kumma	kʰˈʊma	kʰˈiːma	2
 liver	Proto-Germanic	librō	lˈiβrɔː	Lewer	lˈeːβɐ	lˈiːβɐ	1
 me	Proto-Germanic	mek	mˈek	miech	mˈiːç	mˈɪ	3
 milk	Proto-Germanic	meluks	mˈeluks	Milch	mˈɪlç	mˈiːlʊx	4
@@ -50,7 +49,6 @@ moon	Proto-Germanic	mēnô	mˈɛːnɔːː	Månd	mˈɒːnd̥	mˈɒːna	2
 month	Proto-Germanic	mēnōþs	mˈɛːnɔːθs	Månat	mˈɒːnad̥	mˈɒːnd̥	1
 mother	Proto-Germanic	mōdēr	mˈɔːðɛːr	Mudder	mˈʊɾɐ	mˈuːɾɐ	2
 midge	Proto-Germanic	mugjō	mˈuɣjɔː	Muggn	mˈʊɡ̊n̩	mˈɪçn̩	3
-naked	Proto-Germanic	nakwadaz	nˈɑkʷɑðɑz	nagt	nˈɒːɡ̊d̥	nˈɒɣ̊d̩̥	3
 next	Proto-Germanic	nēhwist	nˈɛːxʷist	nägst	nˈɛɡ̊z̥d̥	nˈɛːəʃd̥	4
 needle	Proto-Germanic	nēþlō	nˈɛːθlɔː	Nådl	nˈɒːd̥l̩	nˈɒːd̥ln̩	1
 rain	Proto-Germanic	regną	rˈeɣnɑ̃	Reng	rˈeːŋ	rˈiːŋ	1
@@ -69,7 +67,6 @@ seek	Proto-Germanic	sōkijaną	sˈɔːkijɑnɑ̃	suchn	z̥ˈuːxn̩	z̥ˈiːŋ	4
 steal	Proto-Germanic	stelaną	stˈelɑnɑ̃	schtelln	ʃd̥ˈɛln̩	ʃd̥ˈiːln̩	2
 star	Proto-Germanic	sternǭ	stˈernɔ̃ː	Stern	ʃd̥ˈɛɐn	ʃd̥ˈɛɐna	1
 storm	Proto-Germanic	sturmaz	stˈurmɑz	Sturm	ʃd̥ˈʊɐm	ʃd̥ˈɔɐm	1
-summer	Proto-Germanic	sumaraz	sˈumɑrɑz	Summer	z̥ˈʊmɐ	z̥ˈuːmɐ	2
 son	Proto-Germanic	sunuz	sˈunuz	Su	z̥ˈuː	z̥ˈuːna	2
 sorrow	Proto-Germanic	surgō	sˈurɣɔː	Surrcha	z̥ˈuɐça	z̥ˈɔɐçn̩	3
 swine	Proto-Germanic	swīną	swˈiːnɑ̃	Schwein	ʃvˈaɪ̯n	ʃvˈaɪ̯	1
@@ -85,7 +82,6 @@ under	Proto-Germanic	under	ˈunder	unner	ˈʊnɐ	ˈʊnd̥ɐ	2
 up	Proto-Germanic	upp	ˈupp	aff	ˈɒf	ˈʊb̥͡v̥	6
 otter	Proto-Germanic	utraz	ˈutrɑz	Otter	ˈɔd̥ɐ	ˈɔz̥ɐ	1
 owl	Proto-Germanic	uwwalǭ	ˈuwwɑlɔ̃ː	Eiln	ˈaɪ̯ln̩	ˈʊvln̩	3
-weak	Proto-Germanic	waikwaz	wˈɑi̯kʷɑz	waach	vˈaːx	vˈaːç	1
 warm	Proto-Germanic	warmaz	wˈɑrmɑz	worm	vˈɔɐm	vˈɒɐm	1
 weather	Proto-Germanic	wedrą	wˈeðrɑ̃	Wedder	vˈɛɾɐ	vˈiːɾɐ	2
 way	Proto-Germanic	wegaz	wˈeɣɑz	Weg	vˈeːç	vˈiːç	1
@@ -101,7 +97,7 @@ press	Proto-Germanic	þrukkijaną	θrˈukkijɑnɑ̃	drickn	d̥rˈɪɡ̊n̩	d̥r�
 thin	Proto-Germanic	þunniz	θˈunniz	dinn	d̥ˈɪn	d̥ˈiː	2
 thunder	Proto-Germanic	þunraz	θˈunrɑz	Dunner	d̥ˈʊnɐ	d̥ˈuːnɐ	2
 edge	Proto-West Germanic	aggju	ˈɑɣɣju	Eckn	ˈɛɡ̊n̩	ˈɛçn̩	2
-oak	Proto-West Germanic	aik	ˈɑi̯k	Aang	ˈaːŋ	ˈaːç	1
+oak	Proto-West Germanic	aik	ˈɑi̯k	Aang	ˈaːŋ	ˈaːx	1
 egg	Proto-West Germanic	aij	ˈɑi̯j	Ää	ˈɛː	ˈaːj	2
 other	Proto-West Germanic	anþar	ˈɑnθɑr	anner	ˈɒnɐ	ˈɒnd̥ɐ	2
 ash	Proto-West Germanic	askā	ˈɑskɑː	Aschn	ˈɒʃn̩	ˈɒʃ	2
@@ -142,14 +138,12 @@ ye	Proto-West Germanic	jiʀ	jˈiʀ	ihr	ˈiːɐ	jˈiːɐ	1
 cat	Proto-West Germanic	kattā	kˈɑttɑː	Katz	kʰˈɒʦ	kʰˈɒʦn̩	2
 king	Proto-West Germanic	kuning	kˈuniŋɡ	Keniç	kʰˈeːniç	kʰˈiːnɪ	3
 can	Proto-West Germanic	kunnan	kˈunnɑn	kenna	kʰˈɛna	kʰˈʊna	1
-come	Proto-West Germanic	kweman	kʷˈemɑn	kumma	kʰˈʊma	kʰˈiːma	2
 liver	Proto-West Germanic	libru	lˈiβru	Lewer	lˈeːβɐ	lˈiːβɐ	1
 milk	Proto-West Germanic	meluk	mˈeluk	Milch	mˈɪlç	mˈiːlʊx	4
 moon	Proto-West Germanic	mānō	mˈɑːnɔː	Månd	mˈɒːnd̥	mˈɒːna	2
 month	Proto-West Germanic	mānōþ	mˈɑːnɔːθ	Månat	mˈɒːnad̥	mˈɒːnd̥	1
 mother	Proto-West Germanic	mōder	mˈɔːdɛr	Mudder	mˈʊɾɐ	mˈuːɾɐ	2
 midge	Proto-West Germanic	muggju	mˈuɣɣju	Muggn	mˈʊɡ̊n̩	mˈɪçn̩	3
-naked	Proto-West Germanic	nakkwad	nˈɑkkʷɑd	nagt	nˈɒːɡ̊d̥	nˈɒɣ̊d̥	2
 next	Proto-West Germanic	nāhwist	nˈɑːxʷist	nägst	nˈɛɡ̊z̥d̥	nˈɛːəʃd̥	4
 next	Proto-West Germanic	nāhwistō	nˈɑːxʷistɔː	nägst	nˈɛɡ̊z̥d̥	nˈɛːəʃd̥	4
 needle	Proto-West Germanic	nāþlu	nˈɑːθlu	Nådl	nˈɒːd̥l̩	nˈɒːd̥ln̩	1
@@ -169,7 +163,6 @@ steal	Proto-West Germanic	stelan	stˈelɑn	schtelln	ʃd̥ˈɛln̩	ʃd̥ˈiːln̩
 star	Proto-West Germanic	sterrō	stˈerrɔː	Stern	ʃd̥ˈɛɐn	ʃd̥ˈɛɐ	1
 star	Proto-West Germanic	sternō	stˈernɔː	Stern	ʃd̥ˈɛɐn	ʃd̥ˈɛɐna	1
 storm	Proto-West Germanic	sturm	stˈurm	Sturm	ʃd̥ˈʊɐm	ʃd̥ˈɔɐm	1
-summer	Proto-West Germanic	sumar	sˈumɑr	Summer	z̥ˈʊmɐ	z̥ˈuːmɐ	2
 son	Proto-West Germanic	sunu	sˈunu	Su	z̥ˈuː	z̥ˈuːna	2
 sorrow	Proto-West Germanic	sorgu	sˈorɣu	Surrcha	z̥ˈuɐça	z̥ˈɔɐçn̩	3
 swine	Proto-West Germanic	swīn	swˈiːn	Schwein	ʃvˈaɪ̯n	ʃvˈaɪ̯	1
@@ -183,7 +176,6 @@ under	Proto-West Germanic	undar	ˈundɑr	unner	ˈʊnɐ	ˈʊnd̥ɐ	2
 up	Proto-West Germanic	upp	ˈupp	aff	ˈɒf	ˈʊb̥͡v̥	6
 otter	Proto-West Germanic	otr	ˈotr	Otter	ˈɔd̥ɐ	ˈɔz̥ɐ	1
 owl	Proto-West Germanic	uwwilā	ˈuwwilɑː	Eiln	ˈaɪ̯ln̩	ˈɪvl̩	3
-weak	Proto-West Germanic	waikw	wˈɑi̯kʷ	waach	vˈaːx	vˈaːç	1
 warm	Proto-West Germanic	warm	wˈɑrm	worm	vˈɔɐm	vˈɒɐm	1
 weather	Proto-West Germanic	wedr	wˈedr	Wedder	vˈɛɾɐ	vˈiːɾɐ	2
 way	Proto-West Germanic	weg	wˈeɣ	Weg	vˈeːç	vˈiːç	1
@@ -203,7 +195,7 @@ thunder	Proto-West Germanic	þunr	θˈunr	Dunner	d̥ˈʊnɐ	d̥ˈuːnɐ	2
 church	Proto-West Germanic	kirikā	kˈirikɑː	Kärch	kʰˈɘç	kʰˈɘçn̩	2
 plum	Proto-West Germanic	plūmā	plˈuːmɑː	Pflaum	b̥͡v̥lˈaʊ̯m	b̥͡v̥lˈaʊ̯ma	1
 edge	Old High German	ecka	ˈekkɑ	Eckn	ˈɛɡ̊n̩	ˈɛçn̩	2
-oak	Old High German	eih	ˈɛi̯x	Aang	ˈaːŋ	ˈaːç	1
+oak	Old High German	eih	ˈɛi̯x	Aang	ˈaːŋ	ˈaːx	1
 eleven	Old High German	einlif	ˈɛi̯nlif	elfa	ˈɛlfa	ˈaːlf	3
 egg	Old High German	ei	ˈɛi̯	Ää	ˈɛː	ˈaː	1
 other	Old High German	andar	ˈɑndɑr	anner	ˈɒnɐ	ˈɒnd̥ɐ	2
@@ -240,7 +232,7 @@ you	Old High German	iuwih	ˈiu̯wix	eich	ˈaɪ̯ç	ˈiːvɪ	4
 cat	Old High German	kazza	kʰˈɑʦɑ	Katz	kʰˈɒʦ	kʰˈɒʦn̩	2
 king	Old High German	kuning	kʰˈyniŋɡ	Keniç	kʰˈeːniç	kʰˈiːnɪ	3
 can	Old High German	kunnan	kˈunnɑn	kenna	kʰˈɛna	ɡ̊ˈʊna	3
-come	Old High German	quëmen	kʰwˈɛmen	kumma	kʰˈʊma	kʰvˈiːma	3
+come	Old High German	quëman	kʰwˈɛmɑn	kumma	kʰˈʊma	kʰvˈɛma	2
 liver	Old High German	lebara	lˈɛbɑrɑ	Lewer	lˈeːβɐ	lˈiːβɐ	1
 me	Old High German	mih	mˈix	miech	mˈiːç	mˈɪ	3
 milk	Old High German	miluh	mˈilux	Milch	mˈɪlç	mˈiːlʊx	4
@@ -248,7 +240,6 @@ moon	Old High German	mâno	mˈɑːno	Månd	mˈɒːnd̥	mˈɒːna	2
 month	Old High German	mânôd	mˈɑːnoːd	Månat	mˈɒːnad̥	mˈɒːnd̥	1
 mother	Old High German	muoter	mˈuo̯ter	Mudder	mˈʊɾɐ	mˈuːɾɐ	2
 midge	Old High German	mucka	mˈukkɑ	Muggn	mˈʊɡ̊n̩	mˈʊɣ̊	3
-naked	Old High German	nackut	nˈɑkkut	nagt	nˈɒːɡ̊d̥	nˈɒɣ̊d̥	2
 next	Old High German	nâhisto	nˈæːhisto	nägst	nˈɛɡ̊z̥d̥	nˈɛːəʃd̥	4
 needle	Old High German	nâdala	nˈɑːdɑlɑ	Nådl	nˈɒːd̥l̩	nˈɒːd̥ln̩	1
 rain	Old High German	regan	rˈɛɡɑn	Reng	rˈeːŋ	rˈiːŋ	1
@@ -268,7 +259,6 @@ seek	Old High German	suohhen	sˈyø̯xen	suchn	z̥ˈuːxn̩	z̥ˈiːŋ	4
 steal	Old High German	stelan	stˈɛlɑn	schtelln	ʃd̥ˈɛln̩	ʃd̥ˈiːln̩	2
 star	Old High German	sterno	stˈɛrno	Stern	ʃd̥ˈɛɐn	ʃd̥ˈɛɐna	1
 storm	Old High German	sturm	stˈurm	Sturm	ʃd̥ˈʊɐm	ʃd̥ˈɔɐm	1
-summer	Old High German	sumar	sˈumɑr	Summer	z̥ˈʊmɐ	z̥ˈuːmɐ	2
 son	Old High German	sunu	sˈunu	Su	z̥ˈuː	z̥ˈuːna	2
 sorrow	Old High German	sorga	sˈorɡɑ	Surrcha	z̥ˈuɐça	z̥ˈɔɐçn̩	3
 swine	Old High German	swîn	swˈiːn	Schwein	ʃvˈaɪ̯n	ʃvˈaɪ̯	1
@@ -285,7 +275,6 @@ under	Old High German	untar	ˈuntɑr	unner	ˈʊnɐ	ˈʊnd̥ɐ	2
 up	Old High German	ûf	ˈuːf	aff	ˈɒf	ˈaʊ̯f	3
 otter	Old High German	ottar	ˈottɑr	Otter	ˈɔd̥ɐ	ˈɔɾɐ	2
 owl	Old High German	ûwila	ˈyːwilɑ	Eiln	ˈaɪ̯ln̩	ˈaɪ̯əln̩	1
-weak	Old High German	weih	wˈɛi̯x	waach	vˈaːx	vˈaːç	1
 warm	Old High German	warm	wˈɑrm	worm	vˈɔɐm	vˈɒɐm	1
 weather	Old High German	wetar	wˈɛtɑr	Wedder	vˈɛɾɐ	vˈiːɾɐ	2
 way	Old High German	wëg	wˈɛɡ	Weg	vˈeːç	vˈiːç	1
@@ -304,7 +293,7 @@ church	Old High German	kirihha	kˈirixxɑ	Kärch	kʰˈɘç	ɡ̊ˈɘçn̩	4
 plum	Old High German	pflūma	p͡flˈuːmɑ	Pflaum	b̥͡v̥lˈaʊ̯m	b̥͡v̥lˈaʊ̯ma	1
 plum	Old High German	 pfrūma	p͡frˈuːmɑ	Pflaum	b̥͡v̥lˈaʊ̯m	b̥͡v̥rˈaʊ̯ma	2
 edge	Middle High German	ecke	ˈekkə	Eckn	ˈɛɡ̊n̩	ˈɛçn̩	2
-oak	Middle High German	eich	ˈɛi̯x	Aang	ˈaːŋ	ˈaːç	1
+oak	Middle High German	eich	ˈɛi̯x	Aang	ˈaːŋ	ˈaːx	1
 eleven	Middle High German	eilef	ˈɛi̯ləf	elfa	ˈɛlfa	ˈaːlf	3
 eleven	Middle High German	eilf	ˈɛi̯lf	elfa	ˈɛlfa	ˈaːlf	3
 egg	Middle High German	ei	ˈɛi̯	Ää	ˈɛː	ˈaː	1
@@ -343,14 +332,13 @@ you	Middle High German	iuch	ˈyːx	eich	ˈaɪ̯ç	ˈiːç	3
 cat	Middle High German	katze	kʰˈɑʦə	Katz	kʰˈɒʦ	kʰˈɒʦn̩	2
 king	Middle High German	künec	kʰˈynəɡ̊	Keniç	kʰˈeːniç	kʰˈiːnɪ	3
 can	Middle High German	künnen	kˈynnən	kenna	kʰˈɛna	ɡ̊ˈɪna	3
-come	Middle High German	queman	kʰwˈɛmən	kumma	kʰˈʊma	kʰvˈiːma	3
+come	Middle High German	quemen	kʰwˈɛmən	kumma	kʰˈʊma	kʰvˈɛma	2
 liver	Middle High German	lebere	lˈɛbərə	Lewer	lˈeːβɐ	lˈiːβɐ	1
 me	Middle High German	mich	mˈix	miech	mˈiːç	mˈɪ	3
 moon	Middle High German	mâne	mˈɑːnə	Månd	mˈɒːnd̥	mˈɒːna	2
 month	Middle High German	mânôd	mˈɑːnoːd̥	Månat	mˈɒːnad̥	mˈɒːnuːd̥	2
 mother	Middle High German	muoter	mˈuə̯tər	Mudder	mˈʊɾɐ	mˈuːɾɐ	2
 midge	Middle High German	mücke	mˈykkə	Muggn	mˈʊɡ̊n̩	mˈɪçn̩	3
-naked	Middle High German	nacket	nˈɑkkət	nagt	nˈɒːɡ̊d̥	nˈɒɣ̊d̥	2
 needle	Middle High German	nâdele	nˈɑːdələ	Nådl	nˈɒːd̥l̩	nˈɒːd̥ln̩	1
 rain	Middle High German	rëgen	rˈɛɡən	Reng	rˈeːŋ	rˈiːŋ	1
 soap	Middle High German	seife	sˈɛi̯fə	Saafn	z̥ˈaːfn̩	z̥ˈaːf	2
@@ -369,7 +357,6 @@ seek	Middle High German	süechen	sˈyə̯xən	suchn	z̥ˈuːxn̩	z̥ˈiːŋ	4
 steal	Middle High German	stelan	ʃtˈɛlən	schtelln	ʃd̥ˈɛln̩	ʃd̥ˈiːln̩	2
 star	Middle High German	stërne	ʃtˈɛrnə	Stern	ʃd̥ˈɛɐn	ʃd̥ˈɛɐna	1
 storm	Middle High German	sturm	ʃtˈurm	Sturm	ʃd̥ˈʊɐm	ʃd̥ˈɔɐm	1
-summer	Middle High German	sumer	sˈumər	Summer	z̥ˈʊmɐ	z̥ˈuːmɐ	2
 sorrow	Middle High German	sorge	sˈorɡə	Surrcha	z̥ˈuɐça	z̥ˈɔɐçn̩	3
 sister	Middle High German	swëster	ʃwˈɛstər	Schwester	ʃvˈɛʃd̥ɐ	ʃvˈɛz̥d̥ɐ	2
 swine	Middle High German	swîn	ʃwˈiːn	Schwein	ʃvˈaɪ̯n	ʃvˈaɪ̯	1
@@ -385,7 +372,6 @@ oven	Middle High German	oven	ˈovən	Ufn	ˈuːfn̩	ˈuːv̥n̩	2
 under	Middle High German	untar	ˈuntər	unner	ˈʊnɐ	ˈʊnd̥ɐ	2
 up	Middle High German	ûf	ˈuːf	aff	ˈɒf	ˈaʊ̯f	3
 otter	Middle High German	otter	ˈottər	Otter	ˈɔd̥ɐ	ˈɔɾɐ	2
-weak	Middle High German	weich	wˈɛi̯x	waach	vˈaːx	vˈaːç	1
 warm	Middle High German	warm	wˈɑrm	worm	vˈɔɐm	vˈɒɐm	1
 weather	Middle High German	weter	wˈɛtər	Wedder	vˈɛɾɐ	vˈiːɾɐ	2
 way	Middle High German	wëc	wˈɛɡ̊	Weg	vˈeːç	vˈiːç	1
@@ -393,7 +379,6 @@ weapon	Middle High German	wâfen	wˈɑːfən	Waffe	vˈɒfn̩	vˈɒːv̥n̩	3
 week	Middle High German	woche	wˈoxxə	Wochn	vˈɔɣ̊n̩	vˈɔx	4
 we	Middle High German	wir	wˈir	mir	mˈiːɐ	vˈiːɐ	1
 worm	Middle High German	wurm	wˈurm	Wurm	vˈʊɐm	vˈɔɐm	1
-root	Middle High German	wurzel	vˈurʦəl	Worzl	vˈɔɐʦl̩	fˈɔɐʦl̩	1
 that	Middle High German	daȥ	dˈɑs̻	des	d̥ˈɛz̥	d̥ˈɒz̥	1
 thick	Middle High German	dicke	dˈikkə	dick	d̥ˈɪɡ̊	d̥ˈɪ	2
 thirteen	Middle High German	drîzëhen	drˈiːʦɛhən	dreize	d̥rˈaɪ̯ʦeː	d̥rˈaɪ̯ʦiː	1

@@ -1,4 +1,4 @@
-from datasets.Germanic.transforms.regions import (CentralGermany, Germany, Netherlands,
+from datasets.Germanic.transforms.regions import (CentralGermany, EastScandinavia, Netherlands,
                                                   NorthSea, Scandinavia,
                                                   UpperGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG, FRICATIVES,
@@ -30,6 +30,11 @@ def toNorthwestGermanic(word, **kwargs):
     if word.in_region(Netherlands, UpperGermany, CentralGermany):
         # High German and Low Franconian: blocked by /xs/
         exceptions.append('oxs')
+    if not word.in_region(EastScandinavia):
+        exceptions.append('om')
+    if word.in_region(UpperGermany, CentralGermany):
+        # High German: blocked by /rm/
+        exceptions.append('orm')
     word.sub(rf'(?<=ˈ)u(?=[{CONSONANTS}]*ˈ?[ɑæaɛeoɔ])', 'o', 
             exception=exceptions,
             description='/a/-mutation: /u/ is lowered to /o/ when a non-high vowel follows in the next syllable')
@@ -102,10 +107,10 @@ def toWestGermanic(word, **kwargs):
     # /ew/ > /eu̯/
     word.sub('ew(?!u)', 'eu̯', description='/ew/ > /eu̯/')
 
-    # /x/ > /h/ except before obstruents
+    # /x/ > /h/ except before obstruents or word-finally
     word.multisub(
-        patterns=['^xʷ', f'xʷ?(?![{OBSTRUENTS}]|$)'], 
-        repls=['hw', 'h'],
+        patterns=[f'x(?![ʷ{OBSTRUENTS}]|$)'], 
+        repls=['h'],
         description='/x/ > /h/ except before obstruents or word-finally')
 
     # /ɸ/ > /f/
@@ -171,9 +176,8 @@ def toWestGermanic(word, **kwargs):
              description='Intertonic short non-high vowels lost'
     )
 
-    # /e/ raises to /i/ before /k/ (cf. "I", "thick")
-    # but seemingly not before other velars
-    word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
+    # Intervocalic labialized velars become geminated
+    word.sub(fr'(?<=[{VOWELS}ː̯̃])([kɡ])ʷ(?=[{VOWELS}ˈ])', r'\1\1ʷ', description='Intervocalic labialized velars become geminated')
 
     # Irregularity: /ɸˈɔːr/ > /fˈuir/ as a result of paradigm normalization/leveling from GEN/DAT/INSTR forms <*fui-niz/ni/nē>
     word.add_irregularity(etyma=['ɸˈɔːr'], patterns=['ɔː'], repls=['ui'], description='/ɔː/ > /ui/ as a result of paradigm normalization/leveling')
@@ -185,6 +189,26 @@ def toWestGermanic(word, **kwargs):
 
 def toLateWestGermanic(word, **kwargs):
     word.set_stage("Late West Germanic")
+
+    # /e/ raises to /i/ before /k/ (cf. "I", "thick")
+    # but seemingly not before other velars
+    if word.in_region(Netherlands):
+        word.sub('e(?=k|xʷ)', 'i', uncertain=True, description='/e/ raises to /i/ before velars')
+    else:
+        word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
+
+    # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+    word.multisub(
+        patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
+        repls=[r'ʷ\1u', r'ʷ\1u'],
+        description='/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/'
+    )
+    # Labialized velars (except /xʷ/, which merges with /h/) merge with plain velars
+    word.multisub(
+        patterns=['ŋʷ', r'([kɡ])([kɡ])?ʷ'],
+        repls=['ŋ', r'\1\2'],
+        description='Labialized velars merge with plain velars'
+    )
 
     # -ōn/-ān verb infinitive endings merge to -ōn
     if word.is_pos(VERB_TAG):

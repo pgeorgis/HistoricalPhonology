@@ -82,8 +82,6 @@ def toOldHighGerman(word, **kwargs):
     # /w/ lost between a consonant and a rounded vowel
     word.sub(fr'([{CONSONANTS}])w+(?=ˈ?[uʊʉyʏoøɔœɒ])', r'\1', description='/w/ lost before rounded vowels')
 
-    # /kʷ, ɡʷ/ merged with /k, ɡ/
-    word.sub(r'(?<=[kɡ])ʷ', '', description='/kʷ, ɡʷ/ merged with /k, ɡ/')
     # Initial /xʷ/ merged with /w/
     word.sub('^xʷ', 'w', description='Initial /xʷ/ merged with /w/')
     word.sub('xʷ', 'x', description='Medial /xʷ/ merged with /h/')
@@ -558,6 +556,9 @@ def toNewHighGerman(word, **kwargs):
         word.sub('a[uʊ]̯', 'aː')
     elif word.in_region(Bavaria):
         word.sub('øy̯', 'øː', description='/øy̯/ monophthongizes to /øː/')
+
+    # Intervocalic /m/ geminates following short vowels
+    word.sub(fr'([{VOWELS}])m(?=ˈ?[{VOWELS}])', r'\1mm', exception=['ɑmm'], description='Intervocalic /m/ geminates following short vowels')
 
     # Diphthongization of long high vowels /iː, yː, uː/ > /ei̯, øy̯, au̯/
     # All of High German except Central Franconian and Alemannic (Alemannic not participating in NHG at all)

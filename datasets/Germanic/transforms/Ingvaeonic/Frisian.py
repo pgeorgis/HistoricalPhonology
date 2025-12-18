@@ -107,19 +107,6 @@ def toProtoFrisian(word, **kwargs):
         repls=['ˈi̯aː', 'aː', r'\1ː'],
         description='Hiatus resolution')
 
-    # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
-    word.multisub(
-        patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
-        repls=[r'ʷ\1o', r'ʷ\1ɔ'],
-        description='/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/'
-    )
-    # Labialized velars merge with plain velars
-    word.multisub(
-        patterns=['ʷ(?=ˈ)', r'((?<!ŋ)[^ŋ])ʷ(?!$)', 'ʷ'],
-        repls=['', r'\1\1', ''],
-        description='Labialized velars merge with plain velars: /Cʷ/ > /C, CC/'
-    )
-
     # Final /ɣ/ > [ɣ̥]
     word.set_rule(patterns=['ɣ$'], repls=['ɣ̥'], description='Final /ɣ/ > [ɣ̥]')
 

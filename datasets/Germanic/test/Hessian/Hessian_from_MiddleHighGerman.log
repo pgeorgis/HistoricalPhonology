@@ -1,4 +1,4 @@
-Middle High German > Hessian: 56.1% [156/278]
+Middle High German > Hessian: 57.0% [159/279]
 Average 4.5 innovations
 
 Hessian phones: 28 consonants, 33 vowels
@@ -627,14 +627,16 @@ STAGE 2: HESSIAN
 kʰnˈod̥ > kʰnˈoːd̥	Mid and low vowels lengthened in monosyllabic words ending in a lenis consonant
 kʰnˈoːd̥		Final form
 
-<Middle High German "come": /kʰwˈɛmən/ <queman>
+<Middle High German "come": /kʰwˈɛmən/ <quemen>
 	>Hessian: */kʰvˈɛmə/ - /kʰˈomə/ <khommě> [-2]
 kʰwˈɛmən		Etymon
 STAGE 1: NEW HIGH GERMAN
 kʰwˈɛmən > kʰʋˈɛmən	/w/ > /ʋ/
+kʰʋˈɛmən > kʰʋˈɛmmən	Intervocalic /m/ geminates following short vowels
 STAGE 2: RHINE FRANCONIAN
-kʰʋˈɛmən > kʰʋˈɛmə	Loss of coda /n/ with nasalization of stressed vowels
+kʰʋˈɛmmən > kʰʋˈɛmmə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 3: HESSIAN
+kʰʋˈɛmmə > kʰʋˈɛmə	Loss of gemination
 kʰʋˈɛmə > kʰvˈɛmə	/ʋ/ > /v/
 kʰvˈɛmə		Final form
 
@@ -681,6 +683,18 @@ kʰˈaːfən > kʰˈaːfə	Loss of coda /n/ with nasalization of stressed vowels
 STAGE 4: HESSIAN
 kʰˈaːfə > kʰˈaːv̥ə	Binnendeutsche Konsonantenschwächung: obstruents become (voiceless) lenes between sonorants
 kʰˈaːv̥ə		Final form
+
+<Middle High German "come": /kʰˈumən/ <kumen>
+	>Hessian: /kʰˈomə/ <khommě> (4 changes)
+kʰˈumən		Etymon
+STAGE 1: NEW HIGH GERMAN
+kʰˈumən > kʰˈummən	Intervocalic /m/ geminates following short vowels
+STAGE 2: RHINE FRANCONIAN
+kʰˈummən > kʰˈummə	Loss of coda /n/ with nasalization of stressed vowels
+STAGE 3: HESSIAN
+kʰˈummə > kʰˈommə	/u/ > /o/ before coda nasals
+kʰˈommə > kʰˈomə	Loss of gemination
+kʰˈomə		Final form
 
 <Middle High German "cow": /kʰˈuə̯/ <kuo>
 	>Hessian: /kʰˈuː/ <Khuu> (1 changes)
@@ -1339,15 +1353,19 @@ sˈoɐʃ > sˈɔɐʃ	/o/ > /ɔ/ before /r/
 sˈɔɐʃ		Final form
 
 <Middle High German "summer": /sˈumər/ <sumer>
-	>Hessian: */sˈumæ̆/ - /sˈomæ̆/ <Sommä> [-1]
+	>Hessian: /sˈomæ̆/ <Sommä> (7 changes)
 sˈumər		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 sˈumər > zˈumər	/s/ > /z/ in syllable onset
-STAGE 2: HESSIAN
-zˈumər > sˈumər	/z/ > /s/
-sˈumər > sˈumɐ	Postvocalic /r/ is vocalized to /ɐ/
-sˈumɐ > sˈumæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
-sˈumæ̆		Final form
+STAGE 2: NEW HIGH GERMAN
+zˈumər > zˈummər	Intervocalic /m/ geminates following short vowels
+STAGE 3: HESSIAN
+zˈummər > zˈommər	/u/ > /o/ before coda nasals
+zˈommər > zˈomər	Loss of gemination
+zˈomər > sˈomər	/z/ > /s/
+sˈomər > sˈomɐ	Postvocalic /r/ is vocalized to /ɐ/
+sˈomɐ > sˈomæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+sˈomæ̆		Final form
 
 <Middle High German "son": /sˈun/ <sun>
 	>Hessian: */sˈũ/ - /sˈõː/ <Sooñ> [-2]
@@ -1896,15 +1914,6 @@ fˈoɡl̩ > fˈoɣl̩	Postvocalic /ɡ/ > /ɣ/
 fˈoɣl̩ > fˈoɣ̊l̩	All lenes become voiceless
 fˈoɣ̊l̩		Final form
 
-<Middle High German "root": /vˈurʦəl/ <wurzel>
-	>Hessian: */fˈuɐʦəl/ - /vˈɔɐʦl̩/ <wǫǎttsl> [-4]
-vˈurʦəl		Etymon
-STAGE 1: NEW HIGH GERMAN
-vˈurʦəl > fˈurʦəl	Initial /v/ devoices back to /f/
-STAGE 2: HESSIAN
-fˈurʦəl > fˈuɐʦəl	Postvocalic /r/ is vocalized to /ɐ/
-fˈuɐʦəl		Final form
-
 <Middle High German "fox": /vˈuxs/ <vuhs>
 	>Hessian: /fˈuks/ <Fukks> (2 changes)
 vˈuxs		Etymon
@@ -2037,18 +2046,18 @@ STAGE 2: HESSIAN
 vˈind̥		Final form
 
 <Middle High German "winter": /wˈind̥ər/ <winder>
-	>Hessian: */vˈin̥æ̆/ - /vˈind̥æ̆/ <Winndä> [-1]
+	>Hessian: */vˈinæ̆/ - /vˈind̥æ̆/ <Winndä> [-2]
 wˈind̥ər		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈind̥ər > ʋˈind̥ər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈind̥ər > ʋˈinn̥ər	Medial /nd/ reduced to /nn/
+ʋˈind̥ər > ʋˈinnər	Medial /nd/ reduced to /nn/
 STAGE 3: HESSIAN
-ʋˈinn̥ər > ʋˈin̥ər	Loss of gemination
-ʋˈin̥ər > ʋˈin̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
-ʋˈin̥ɐ > ʋˈin̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
-ʋˈin̥æ̆ > vˈin̥æ̆	/ʋ/ > /v/
-vˈin̥æ̆		Final form
+ʋˈinnər > ʋˈinər	Loss of gemination
+ʋˈinər > ʋˈinɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈinɐ > ʋˈinæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+ʋˈinæ̆ > vˈinæ̆	/ʋ/ > /v/
+vˈinæ̆		Final form
 
 <Middle High German "winter": /wˈintər/ <winter>
 	>Hessian: /vˈind̥æ̆/ <Winndä> (6 changes)
@@ -2165,18 +2174,18 @@ STAGE 3: HESSIAN
 vˈox		Final form
 
 <Middle High German "wonder": /wˈund̥ər/ <wunder>
-	>Hessian: */vˈun̥æ̆/ - /vˈunæ̆/ <Wunnä> [-1]
+	>Hessian: /vˈunæ̆/ <Wunnä> (6 changes)
 wˈund̥ər		Etymon
 STAGE 1: NEW HIGH GERMAN
 wˈund̥ər > ʋˈund̥ər	/w/ > /ʋ/
 STAGE 2: RHINE FRANCONIAN
-ʋˈund̥ər > ʋˈunn̥ər	Medial /nd/ reduced to /nn/
+ʋˈund̥ər > ʋˈunnər	Medial /nd/ reduced to /nn/
 STAGE 3: HESSIAN
-ʋˈunn̥ər > ʋˈun̥ər	Loss of gemination
-ʋˈun̥ər > ʋˈun̥ɐ	Postvocalic /r/ is vocalized to /ɐ/
-ʋˈun̥ɐ > ʋˈun̥æ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
-ʋˈun̥æ̆ > vˈun̥æ̆	/ʋ/ > /v/
-vˈun̥æ̆		Final form
+ʋˈunnər > ʋˈunər	Loss of gemination
+ʋˈunər > ʋˈunɐ	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈunɐ > ʋˈunæ̆	Post-consonantal /ɐ/ (from earlier /Vr/) > /æ̆/
+ʋˈunæ̆ > vˈunæ̆	/ʋ/ > /v/
+vˈunæ̆		Final form
 
 <Middle High German "wonder": /wˈuntər/ <wunter>
 	>Hessian: */vˈund̥æ̆/ - /vˈunæ̆/ <Wunnä> [-2]
@@ -2201,6 +2210,16 @@ STAGE 2: HESSIAN
 ʋˈurm > ʋˈuɐm	Postvocalic /r/ is vocalized to /ɐ/
 ʋˈuɐm > vˈuɐm	/ʋ/ > /v/
 vˈuɐm		Final form
+
+<Middle High German "root": /wˈurʦəl/ <wurzel>
+	>Hessian: */vˈuɐʦəl/ - /vˈɔɐʦl̩/ <wǫǎttsl> [-3]
+wˈurʦəl		Etymon
+STAGE 1: NEW HIGH GERMAN
+wˈurʦəl > ʋˈurʦəl	/w/ > /ʋ/
+STAGE 2: HESSIAN
+ʋˈurʦəl > ʋˈuɐʦəl	Postvocalic /r/ is vocalized to /ɐ/
+ʋˈuɐʦəl > vˈuɐʦəl	/ʋ/ > /v/
+vˈuɐʦəl		Final form
 
 <Middle High German "wish": /wˈynʃən/ <wünschen>
 	>Hessian: /vˈinʒ̊ə/ <winnschě> (5 changes)

@@ -1,8 +1,8 @@
-Proto-West Germanic > Old English: 68.5% [215/314]
+Proto-West Germanic > Old English: 69.4% [218/314]
 Average 3.4 innovations
 
-Old English phones: 28 consonants, 27 vowels
-Consonants: b, d, f, h, j, k, l, m, n, n̩, p, r, s, t, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʤ, ʧ, θ
+Old English phones: 29 consonants, 27 vowels
+Consonants: b, d, f, h, j, k, l, m, n, n̩, p, r, s, t, v, w, x, z, ç, ð, ŋ, ɡ, ɣ, ɫ, ʃ, ʍ, ʤ, ʧ, θ
 Vowels: a, e, i, iː, o, u, ɑ, ˈe, ˈeo̯, ˈeː, ˈeːo̯, ˈi, ˈiy̯, ˈiː, ˈiːy̯, ˈo, ˈoː, ˈu, ˈuː, ˈy, ˈyː, ˈæ, ˈæɑ̯, ˈæː, ˈæːɑ̯, ˈɑ, ˈɑː
 
 <Proto-West Germanic "leaf": /blˈɑd/ <blad>
@@ -937,23 +937,25 @@ knˈottɔː > knˈottɑ	Final long /ɔː/ becomes /ɑ/
 knˈottɑ		Final form
 
 <Proto-West Germanic "come": /kʷˈemɑn/ <kweman>
-	>Old English: */kwˈemɑn/ - /kˈumɑn/ <cuman> [-2]
+	>Old English: /kˈumɑn/ <cuman> (2 changes)
 kʷˈemɑn		Etymon
-STAGE 1: OLD ENGLISH
-kʷˈemɑn > kwˈemɑn	Initial /kʷ/ > /kw/, else > /k/
-kwˈemɑn		Final form
+STAGE 1: LATE WEST GERMANIC
+kʷˈemɑn > kʷˈumɑn	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/
+kʷˈumɑn > kˈumɑn	Labialized velars merge with plain velars
+kˈumɑn		Final form
 
 <Proto-West Germanic "woman": /kʷˈenɑː/ <kwenā>
-	>Old English: /kwˈene/ <cwene> (4 changes)
+	>Old English: */kˈune/ - /kwˈene/ <cwene> [-2]
 kʷˈenɑː		Etymon
-STAGE 1: ANGLO-FRISIAN
-kʷˈenɑː > kʷˈenæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
-kʷˈenæː > kʷˈenæ	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD ENGLISH
-kʷˈenæ > kwˈenæ	Initial /kʷ/ > /kw/, else > /k/
+STAGE 1: LATE WEST GERMANIC
+kʷˈenɑː > kʷˈunɑː	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/
+kʷˈunɑː > kˈunɑː	Labialized velars merge with plain velars
+STAGE 2: ANGLO-FRISIAN
+kˈunɑː > kˈunæː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
+kˈunæː > kˈunæ	Long vowels are shortened in unstressed syllables
 STAGE 3: LATE OLD ENGLISH
-kwˈenæ > kwˈene	Unstressed vowel reduction
-kwˈene		Final form
+kˈunæ > kˈune	Unstressed vowel reduction
+kˈune		Final form
 
 <Proto-West Germanic "child": /kˈilθ/ <kilþ>
 	>Old English: */ʧˈiu̯ɫd/ - /ʧˈiɫd/ <ċild> [-2]
@@ -1368,11 +1370,17 @@ nˈoz > nˈos	/z/ devoices word-finally
 nˈos		Final form
 
 <Proto-West Germanic "naked": /nˈɑkkʷɑd/ <nakkwad>
-	>Old English: */nˈɑkkɑd/ - /nˈɑkod/ <nacod> [-2]
+	>Old English: */nˈɑʧʧed/ - /nˈɑkod/ <nacod> [-3]
 nˈɑkkʷɑd		Etymon
-STAGE 1: OLD ENGLISH
-nˈɑkkʷɑd > nˈɑkkɑd	Initial /kʷ/ > /kw/, else > /k/
-nˈɑkkɑd		Final form
+STAGE 1: LATE WEST GERMANIC
+nˈɑkkʷɑd > nˈɑkkɑd	Labialized velars merge with plain velars
+STAGE 2: ANGLO-FRISIAN
+nˈɑkkɑd > nˈɑkkæd	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
+STAGE 3: OLD ENGLISH
+nˈɑkkæd > nˈɑʧʧæd	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+STAGE 4: LATE OLD ENGLISH
+nˈɑʧʧæd > nˈɑʧʧed	Unstressed vowel reduction
+nˈɑʧʧed		Final form
 
 <Proto-West Germanic "name": /nˈɑmɔː/ <namō>
 	>Old English: /nˈɑmɑ/ <nama> (1 changes)
@@ -1403,27 +1411,31 @@ nˈæjl > nˈæjɫ	/l/ darkens in syllable coda
 nˈæjɫ		Final form
 
 <Proto-West Germanic "next": /nˈɑːxʷist/ <nāhwist>
-	>Old English: */nˈæːçʷest/ - /nˈiːy̯çst/ <nīehst> [-4]
+	>Old English: */nˈæːst/ - /nˈiːy̯çst/ <nīehst> [-4]
 nˈɑːxʷist		Etymon
 STAGE 1: ANGLO-FRISIAN
 nˈɑːxʷist > nˈæːxʷist	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 STAGE 2: OLD ENGLISH
-nˈæːxʷist > nˈæːçʷist	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+nˈæːxʷist > nˈæːhist	Intervocalic /xʷ/ > /h/
 STAGE 3: LATE OLD ENGLISH
-nˈæːçʷist > nˈæːçʷest	Unstressed vowel reduction
-nˈæːçʷest		Final form
+nˈæːhist > nˈæːhest	Unstressed vowel reduction
+nˈæːhest > nˈæːest	Intervocalic /h/ lost
+nˈæːest > nˈæːst	Hiatus resolution
+nˈæːst		Final form
 
 <Proto-West Germanic "next": /nˈɑːxʷistɔː/ <nāhwistō>
-	>Old English: */nˈæːçʷestɑ/ - /nˈiːy̯çst/ <nīehst> [-5]
+	>Old English: */nˈæːstɑ/ - /nˈiːy̯çst/ <nīehst> [-5]
 nˈɑːxʷistɔː		Etymon
 STAGE 1: ANGLO-FRISIAN
 nˈɑːxʷistɔː > nˈæːxʷistɔː	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 nˈæːxʷistɔː > nˈæːxʷistɑ	Final long /ɔː/ becomes /ɑ/
 STAGE 2: OLD ENGLISH
-nˈæːxʷistɑ > nˈæːçʷistɑ	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
+nˈæːxʷistɑ > nˈæːhistɑ	Intervocalic /xʷ/ > /h/
 STAGE 3: LATE OLD ENGLISH
-nˈæːçʷistɑ > nˈæːçʷestɑ	Unstressed vowel reduction
-nˈæːçʷestɑ		Final form
+nˈæːhistɑ > nˈæːhestɑ	Unstressed vowel reduction
+nˈæːhestɑ > nˈæːestɑ	Intervocalic /h/ lost
+nˈæːestɑ > nˈæːstɑ	Hiatus resolution
+nˈæːstɑ		Final form
 
 <Proto-West Germanic "needle": /nˈɑːθlu/ <nāþlu>
 	>Old English: /nˈæːdɫ/ <nǣdl> (5 changes)
@@ -1792,11 +1804,14 @@ sˈexs > sˈeks	/xs/ > /ks/
 sˈeks		Final form
 
 <Proto-West Germanic "see": /sˈexʷɑn/ <sehwan>
-	>Old English: */sˈeçʷɑn/ - /sˈeːo̯n/ <sēon> [-3]
+	>Old English: */sˈen/ - /sˈeːo̯n/ <sēon> [-3]
 sˈexʷɑn		Etymon
 STAGE 1: OLD ENGLISH
-sˈexʷɑn > sˈeçʷɑn	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-sˈeçʷɑn		Final form
+sˈexʷɑn > sˈehɑn	Intervocalic /xʷ/ > /h/
+STAGE 2: LATE OLD ENGLISH
+sˈehɑn > sˈeɑn	Intervocalic /h/ lost
+sˈeɑn > sˈen	Hiatus resolution
+sˈen		Final form
 
 <Proto-West Germanic "seven": /sˈeβun/ <sebun>
 	>Old English: */sˈevun/ - /sˈeo̯von/ <seofon> [-3]
@@ -1815,14 +1830,16 @@ sˈittɑn		Final form
 <Proto-West Germanic "sink": /sˈiŋkʷɑn/ <sinkwan>
 	>Old English: /sˈiŋkɑn/ <sincan> (1 changes)
 sˈiŋkʷɑn		Etymon
-STAGE 1: OLD ENGLISH
-sˈiŋkʷɑn > sˈiŋkɑn	Initial /kʷ/ > /kw/, else > /k/
+STAGE 1: LATE WEST GERMANIC
+sˈiŋkʷɑn > sˈiŋkɑn	Labialized velars merge with plain velars
 sˈiŋkɑn		Final form
 
 <Proto-West Germanic "sing": /sˈiŋɡʷɑn/ <singwan>
-	>Old English: */sˈiŋɡʷɑn/ - /sˈiŋɡɑn/ <singan> [-1]
+	>Old English: /sˈiŋɡɑn/ <singan> (1 changes)
 sˈiŋɡʷɑn		Etymon
-sˈiŋɡʷɑn		Final form
+STAGE 1: LATE WEST GERMANIC
+sˈiŋɡʷɑn > sˈiŋɡɑn	Labialized velars merge with plain velars
+sˈiŋɡɑn		Final form
 
 <Proto-West Germanic "side": /sˈiːdɑː/ <sīdā>
 	>Old English: /sˈiːde/ <sīde> (3 changes)
@@ -2259,8 +2276,9 @@ wˈyrt		Final form
 <Proto-West Germanic "weak": /wˈɑi̯kʷ/ <waikw>
 	>Old English: /wˈɑːk/ <wāc> (3 changes)
 wˈɑi̯kʷ		Etymon
-STAGE 1: OLD ENGLISH
-wˈɑi̯kʷ > wˈɑi̯k	Initial /kʷ/ > /kw/, else > /k/
+STAGE 1: LATE WEST GERMANIC
+wˈɑi̯kʷ > wˈɑi̯k	Labialized velars merge with plain velars
+STAGE 2: OLD ENGLISH
 wˈɑi̯k > wˈɑːk	Diphthong height harmonization
 wˈɑːk		Final form
 
@@ -2291,38 +2309,51 @@ wˈɑːpn > wˈæːpn	First Anglo-Frisian /ɑ/-fronting: /ɑː/ > /æː/
 wˈæːpn		Final form
 
 <Proto-West Germanic "wheel": /xʷˈexʷl/ <hwehwl>
-	>Old English: */xʷˈeçʷɫ/ - /hwˈeːo̯ɫ/ <hwēol> [-5]
+	>Old English: */ʍˈuxʷɫ/ - /ʍˈeːo̯ɫ/ <hwēol> [-4]
 xʷˈexʷl		Etymon
-STAGE 1: OLD ENGLISH
-xʷˈexʷl > xʷˈeçʷl	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-STAGE 2: LATE OLD ENGLISH
-xʷˈeçʷl > xʷˈeçʷɫ	/l/ darkens in syllable coda
-xʷˈeçʷɫ		Final form
+STAGE 1: LATE WEST GERMANIC
+xʷˈexʷl > xʷˈuxʷl	/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/
+STAGE 2: OLD ENGLISH
+xʷˈuxʷl > hwˈuxʷl	Initial /xʷ/ > /hw/
+STAGE 3: LATE OLD ENGLISH
+hwˈuxʷl > hwˈuxʷɫ	/l/ darkens in syllable coda
+hwˈuxʷɫ > ʍˈuxʷɫ	/hw/ > /ʍ/
+ʍˈuxʷɫ		Final form
 
 <Proto-West Germanic "white": /xʷˈiːt/ <hwīt>
-	>Old English: */xʷˈiːt/ - /hwˈiːt/ <hwīt> [-2]
+	>Old English: /ʍˈiːt/ <hwīt> (2 changes)
 xʷˈiːt		Etymon
-xʷˈiːt		Final form
+STAGE 1: OLD ENGLISH
+xʷˈiːt > hwˈiːt	Initial /xʷ/ > /hw/
+STAGE 2: LATE OLD ENGLISH
+hwˈiːt > ʍˈiːt	/hw/ > /ʍ/
+ʍˈiːt		Final form
 
 <Proto-West Germanic "whale": /xʷˈɑl/ <hwal>
-	>Old English: */xʷˈæːɑ̯ɫ/ - /hwˈæɫ/ <hwæl> [-5]
+	>Old English: */ʍˈæːɑ̯ɫ/ - /ʍˈæɫ/ <hwæl> [-3]
 xʷˈɑl		Etymon
 STAGE 1: ANGLO-FRISIAN
 xʷˈɑl > xʷˈæl	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
 STAGE 2: OLD ENGLISH
-xʷˈæl > xʷˈæu̯l	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
-xʷˈæu̯l > xʷˈæɑ̯l	Diphthong height harmonization
-xʷˈæɑ̯l > xʷˈæːɑ̯l	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
+xʷˈæl > hwˈæl	Initial /xʷ/ > /hw/
+hwˈæl > hwˈæu̯l	"Breaking" (diphthongization) of front vowels before /r, l, x, w/
+hwˈæu̯l > hwˈæɑ̯l	Diphthong height harmonization
+hwˈæɑ̯l > hwˈæːɑ̯l	Stressed diphthongs lengthen in open syllables or when followed by a single consonant
 STAGE 3: LATE OLD ENGLISH
-xʷˈæːɑ̯l > xʷˈæːɑ̯ɫ	/l/ darkens in syllable coda
-xʷˈæːɑ̯ɫ		Final form
+hwˈæːɑ̯l > hwˈæːɑ̯ɫ	/l/ darkens in syllable coda
+hwˈæːɑ̯ɫ > ʍˈæːɑ̯ɫ	/hw/ > /ʍ/
+ʍˈæːɑ̯ɫ		Final form
 
 <Proto-West Germanic "what": /xʷˈɑt/ <hwat>
-	>Old English: */xʷˈæt/ - /hwˈæt/ <hwæt> [-2]
+	>Old English: /ʍˈæt/ <hwæt> (3 changes)
 xʷˈɑt		Etymon
 STAGE 1: ANGLO-FRISIAN
 xʷˈɑt > xʷˈæt	Anglo-Frisian brightening: /ɑ, ɑː/ > /æ, æː/
-xʷˈæt		Final form
+STAGE 2: OLD ENGLISH
+xʷˈæt > hwˈæt	Initial /xʷ/ > /hw/
+STAGE 3: LATE OLD ENGLISH
+hwˈæt > ʍˈæt	/hw/ > /ʍ/
+ʍˈæt		Final form
 
 <Proto-West Germanic "grass": /ɣrˈɑs/ <gras>
 	>Old English: /ɡrˈæs/ <græs> (2 changes)
@@ -2794,12 +2825,13 @@ STAGE 1: OLD ENGLISH
 <Proto-West Germanic "thick": /θˈikkʷiː/ <þikkwī>
 	>Old English: */θˈiʧʧe/ - /θˈikke/ <þicce> [-2]
 θˈikkʷiː		Etymon
-STAGE 1: ANGLO-FRISIAN
-θˈikkʷiː > θˈikkʷi	Long vowels are shortened in unstressed syllables
-STAGE 2: OLD ENGLISH
-θˈikkʷi > θˈikki	Initial /kʷ/ > /kw/, else > /k/
+STAGE 1: LATE WEST GERMANIC
+θˈikkʷiː > θˈikkiː	Labialized velars merge with plain velars
+STAGE 2: ANGLO-FRISIAN
+θˈikkiː > θˈikki	Long vowels are shortened in unstressed syllables
+STAGE 3: OLD ENGLISH
 θˈikki > θˈiʧʧi	Velars /k, ɡ, x, ɣ/ palatalize to /ʧ, ʤ, ç, ʝ/ adjacent to front vowels
-STAGE 3: LATE OLD ENGLISH
+STAGE 4: LATE OLD ENGLISH
 θˈiʧʧi > θˈiʧʧe	Unstressed vowel reduction
 θˈiʧʧe		Final form
 

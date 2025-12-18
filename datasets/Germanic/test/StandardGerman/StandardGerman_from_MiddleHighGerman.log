@@ -1,4 +1,4 @@
-Middle High German > Standard German: 82.0% [265/323]
+Middle High German > Standard German: 82.4% [267/324]
 Average 4.2 innovations
 
 Standard German phones: 30 consonants, 23 vowels
@@ -690,16 +690,16 @@ STAGE 1: NEW HIGH GERMAN
 kʰnˈotə > kʰnˈoːtə	Stressed short vowels lengthen in open syllables
 kʰnˈoːtə		Final form
 
-<Middle High German "come": /kʰwˈɛmən/ <queman>
-	>Standard German: */kʰvˈeːmən/ - /kʰˈɔmən/ <kommen> [-3]
+<Middle High German "come": /kʰwˈɛmən/ <quemen>
+	>Standard German: */kʰvˈɛmən/ - /kʰˈɔmən/ <kommen> [-2]
 kʰwˈɛmən		Etymon
 STAGE 1: NEW HIGH GERMAN
 kʰwˈɛmən > kʰʋˈɛmən	/w/ > /ʋ/
-kʰʋˈɛmən > kʰʋˈɛːmən	Stressed short vowels lengthen in open syllables
+kʰʋˈɛmən > kʰʋˈɛmmən	Intervocalic /m/ geminates following short vowels
 STAGE 2: HIGH FRANCONIAN
-kʰʋˈɛːmən > kʰʋˈeːmən	/ɛː/ > /eː/
-kʰʋˈeːmən > kʰvˈeːmən	/ʋ/ > /v/
-kʰvˈeːmən		Final form
+kʰʋˈɛmmən > kʰʋˈɛmən	Loss of gemination
+kʰʋˈɛmən > kʰvˈɛmən	/ʋ/ > /v/
+kʰvˈɛmən		Final form
 
 <Middle High German "ken": /kʰˈennən/ <kennen>
 	>Standard German: /kʰˈɛnən/ <kennen> (2 changes)
@@ -746,6 +746,16 @@ STAGE 3: STANDARD GERMAN
 kʰˈaʊ̯fən > kʰˈaʊ̯fn	/ə/ dropped between an oral obstruent and any obstruent or /l/
 kʰˈaʊ̯fn > kʰˈaʊ̯fn̩	Final sonorant after obstruent becomes syllabic
 kʰˈaʊ̯fn̩		Final form
+
+<Middle High German "come": /kʰˈumən/ <kumen>
+	>Standard German: */kʰˈʊmən/ - /kʰˈɔmən/ <kommen> [-1]
+kʰˈumən		Etymon
+STAGE 1: NEW HIGH GERMAN
+kʰˈumən > kʰˈummən	Intervocalic /m/ geminates following short vowels
+STAGE 2: HIGH FRANCONIAN
+kʰˈummən > kʰˈumən	Loss of gemination
+kʰˈumən > kʰˈʊmən	Short high and mid vowels laxen and/or lower
+kʰˈʊmən		Final form
 
 <Middle High German "cow": /kʰˈuə̯/ <kuo>
 	>Standard German: /kʰˈuː/ <Kuh> (1 changes)
@@ -1453,26 +1463,31 @@ zˈɔʁɡə > zˈɔɐɡə	Postvocalic /r/ is vocalized to /ɐ/
 zˈɔɐɡə		Final form
 
 <Middle High German "summer": /sˈumər/ <sumer>
-	>Standard German: */zˈuːmɐ/ - /zˈɔmɐ/ <Sommer> [-2]
+	>Standard German: */zˈʊmɐ/ - /zˈɔmɐ/ <Sommer> [-1]
 sˈumər		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 sˈumər > zˈumər	/s/ > /z/ in syllable onset
 STAGE 2: NEW HIGH GERMAN
 zˈumər > zˈuməʀ	/r/ > /ʀ/
-zˈuməʀ > zˈuːməʀ	Stressed short vowels lengthen in open syllables
-STAGE 3: STANDARD GERMAN
-zˈuːməʀ > zˈuːməʁ	/ʀ/ > /ʁ/
-zˈuːməʁ > zˈuːmɐ	Postvocalic /r/ is vocalized to /ɐ/
-zˈuːmɐ		Final form
+zˈuməʀ > zˈumməʀ	Intervocalic /m/ geminates following short vowels
+STAGE 3: HIGH FRANCONIAN
+zˈumməʀ > zˈuməʀ	Loss of gemination
+zˈuməʀ > zˈʊməʀ	Short high and mid vowels laxen and/or lower
+STAGE 4: STANDARD GERMAN
+zˈʊməʀ > zˈʊməʁ	/ʀ/ > /ʁ/
+zˈʊməʁ > zˈʊmɐ	Postvocalic /r/ is vocalized to /ɐ/
+zˈʊmɐ		Final form
 
 <Middle High German "son": /sˈun/ <sun>
-	>Standard German: */zˈʊn/ - /zˈoːn/ <Sohn> [-2]
+	>Standard German: */zˈɔn/ - /zˈoːn/ <Sohn> [-2]
 sˈun		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 sˈun > zˈun	/s/ > /z/ in syllable onset
 STAGE 2: HIGH FRANCONIAN
 zˈun > zˈʊn	Short high and mid vowels laxen and/or lower
-zˈʊn		Final form
+STAGE 3: STANDARD GERMAN
+zˈʊn > zˈɔn	/uː, ʊ/ > /oː, ɔ/ before coda nasals
+zˈɔn		Final form
 
 <Middle High German "sun": /sˈunnə/ <sunne>
 	>Standard German: */zˈʊnə/ - /zˈɔnə/ <Sonne> [-1]
@@ -2050,21 +2065,6 @@ vˈoɡl̩ > fˈoɡl̩	/v/ > /f/
 fˈoɡl̩ > fˈoːɡl̩	Stressed short vowels lengthen in open syllables
 fˈoːɡl̩		Final form
 
-<Middle High German "root": /vˈurʦəl/ <wurzel>
-	>Standard German: */fˈʊɐʦl̩/ - /vˈʊɐʦl̩/ <Wurzel> [-1]
-vˈurʦəl		Etymon
-STAGE 1: NEW HIGH GERMAN
-vˈurʦəl > vˈuʀʦəl	/r/ > /ʀ/
-vˈuʀʦəl > fˈuʀʦəl	/v/ > /f/
-STAGE 2: HIGH FRANCONIAN
-fˈuʀʦəl > fˈʊʀʦəl	Short high and mid vowels laxen and/or lower
-STAGE 3: STANDARD GERMAN
-fˈʊʀʦəl > fˈʊʁʦəl	/ʀ/ > /ʁ/
-fˈʊʁʦəl > fˈʊɐʦəl	Postvocalic /r/ is vocalized to /ɐ/
-fˈʊɐʦəl > fˈʊɐʦl	/ə/ dropped between an oral obstruent and any obstruent or /l/
-fˈʊɐʦl > fˈʊɐʦl̩	Final sonorant after obstruent becomes syllabic
-fˈʊɐʦl̩		Final form
-
 <Middle High German "fox": /vˈuxs/ <vuhs>
 	>Standard German: /fˈʊks/ <Fuchs> (3 changes)
 vˈuxs		Etymon
@@ -2382,6 +2382,22 @@ STAGE 3: STANDARD GERMAN
 vˈʊʀm > vˈʊʁm	/ʀ/ > /ʁ/
 vˈʊʁm > vˈʊɐm	Postvocalic /r/ is vocalized to /ɐ/
 vˈʊɐm		Final form
+
+<Middle High German "root": /wˈurʦəl/ <wurzel>
+	>Standard German: /vˈʊɐʦl̩/ <Wurzel> (8 changes)
+wˈurʦəl		Etymon
+STAGE 1: NEW HIGH GERMAN
+wˈurʦəl > wˈuʀʦəl	/r/ > /ʀ/
+wˈuʀʦəl > ʋˈuʀʦəl	/w/ > /ʋ/
+STAGE 2: HIGH FRANCONIAN
+ʋˈuʀʦəl > ʋˈʊʀʦəl	Short high and mid vowels laxen and/or lower
+ʋˈʊʀʦəl > vˈʊʀʦəl	/ʋ/ > /v/
+STAGE 3: STANDARD GERMAN
+vˈʊʀʦəl > vˈʊʁʦəl	/ʀ/ > /ʁ/
+vˈʊʁʦəl > vˈʊɐʦəl	Postvocalic /r/ is vocalized to /ɐ/
+vˈʊɐʦəl > vˈʊɐʦl	/ə/ dropped between an oral obstruent and any obstruent or /l/
+vˈʊɐʦl > vˈʊɐʦl̩	Final sonorant after obstruent becomes syllabic
+vˈʊɐʦl̩		Final form
 
 <Middle High German "wish": /wˈynʃən/ <wünschen>
 	>Standard German: /vˈʏnʃn̩/ <wünschen> (5 changes)
@@ -2942,7 +2958,7 @@ STAGE 2: STANDARD GERMAN
 ʦˈɛln̩		Final form
 
 <Middle High German "toe": /ʦˈeːhə/ <zêhe>
-	>Standard German: */ʦˈeːə/ - /ʦˈeː/ <Zeh> [-1]
+	>Standard German: /ʦˈeːə/ <Zehe> (1 changes)
 ʦˈeːhə		Etymon
 STAGE 1: EARLY NEW HIGH GERMAN
 ʦˈeːhə > ʦˈeːə	Postvocalic /h/ > ∅ with compensatory lengthening

@@ -56,6 +56,10 @@ def toHighFranconian(word, pos='', **kwargs):
         repls=['ç'], 
         exception=[r'[aɑɒoɔuʊ](ə̯)?[ː̯]*ç'],
         description='/x/ > /ç/ except adjacent to back vowels')
+    word.set_rule(
+        patterns=[r'ç(?=ˈ?[aɑoɔuʊ])', r'([aɑoɔuʊ][ː̯ə]*)ç'],
+        repls=['x', r'\1x'],
+        description='/ç/ > /x/ adjacent to back vowels')
 
     # /ʋ/ > /v/
     word.sub('ʋ', 'v')
@@ -120,7 +124,7 @@ def toEastFranconian(word, pos='', **kwargs):
     # Intervocalic /b̥/ > /β/
     word.sub(rf'([{VOWELS}][ː̯̃]*[lr]?)b̥?(?=ˈ?[{VOWELS}])', r'\1β', description='Intervocalic /b̥/ > /β/')
     # Postvocalic /ɡ̊/ > /ɣ/
-    word.sub(fr'([{VOWELS}]ː?[rl]?)ɡ(̊)?(?![̥̊]*[ɡsz])', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
+    word.sub(fr'([{VOWELS}]ː?[rl]?)ɡ(̊)?(?![̥̊]*[ɡdbsz])', r'\1ɣ\2', description='Postvocalic /ɡ/ > /ɣ/')
     # Final /ç/ is dropped after /i/
     word.sub('(?<=[ɪi])ç$', '', description='Final /ç/ is dropped after /i, ɪ/')
 
@@ -191,6 +195,14 @@ def toStandardGerman(word, pos='', **kwargs):
 
     # /ɑ/ > /a/
     word.sub('ɑ', 'a')
+
+    # /uː, ʊ/ > /oː, ɔ/ before coda nasals
+    word.multisub(
+        patterns=[fr'ʊ(?=[mn](?=$|m|ˈ?[{VOWELS}]))', fr'uː(?=[mn](?=$|m|ˈ?[{VOWELS}]))'],
+        repls=['ɔ', 'oː'],
+        syl_type='CLOSED',
+        use_context=True,
+        description='/uː, ʊ/ > /oː, ɔ/ before coda nasals')
 
     # /ŋɡ/ simplified to /ŋ/
     word.sub('ŋɡ̊?', 'ŋ', description='/ŋɡ/ simplified to /ŋ/')

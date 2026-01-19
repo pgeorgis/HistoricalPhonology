@@ -569,9 +569,7 @@ class Reflex:
     def add_irregularity(self, etyma, patterns, repls, description=None, **kwargs):
         """Add an irregular sound change that applies to only specific words"""
         if self.etymon in etyma:
-            if description:
-                description = f'Irregularity (/{self.etymon}/): ' + description
-            else:
+            if not description:
                 pattern_str = ','.join(patterns)
                 repl_str = ','.join(repls)
                 description = f'Irregularity (/{self.etymon}/): /{pattern_str}/ > /{repl_str}/'

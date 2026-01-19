@@ -588,8 +588,22 @@ def toOldNorse(word, pos='', **kwargs):
             # Subsequent reduction of consonant clusters
             # /ðs/ > /ds/ > /ts/
             word.multisub(
-                patterns=[rf'ð([ln])(?!ˈ?[{VOWELS}])', rf'([{CONSONANTS}])j({RUNIC_R})$', '[ðd]s', rf'([{CONSONANTS}])\1([lr])', rf'([{CONSONANTS}])w([{CONSONANTS}])'],
-                repls=[r'\1', r'\1\2', 'ʦ', r'\1\2', r'\1\2'],
+                patterns=[
+                    rf'ð([ln])(?!ˈ?[{VOWELS}])',
+                    rf'([{CONSONANTS}])j({RUNIC_R})$',
+                    rf'r{RUNIC_R}{RUNIC_R}$',
+                    '[ðd]s',
+                    rf'([{CONSONANTS}])\1([lr])',
+                    rf'([{CONSONANTS}])w([{CONSONANTS}])'
+                ],
+                repls=[
+                    r'\1',
+                    r'\1\2',
+                    f'r{RUNIC_R}',
+                    'ʦ',
+                    r'\1\2',
+                    r'\1\2'
+                ],
                 description='Consonant cluster reduction'
             )
 
@@ -686,7 +700,11 @@ def toOldNorse(word, pos='', **kwargs):
 
     # /ʀ/ from former /z/ merged with /r/ (occurs earlier in Old West Norse than in Old East Norse)
     if not word.in_region(EastScandinavia):
-        word.sub(RUNIC_R, 'r', description=f'Runic /ʀ/ [{RUNIC_R}] from Proto-Germanic /z/ merged with /r/')
+        word.multisub(
+            patterns=[RUNIC_R, 'rr+'],
+            repls=['r', 'rr'],
+            description=f'Runic /ʀ/ [{RUNIC_R}] from Proto-Germanic /z/ merged with /r/'
+        )
 
     # Palatalization of velars adjacent to front vowels in Old West Norse
     word.multisub(

@@ -20,7 +20,10 @@ Norway = Region('Norway', macroregions=[WestScandinavia, ContinentalScandinavia]
 # BRITAIN AND ITS OVERSEAS COLONIES
 NorthSea = Region('North Sea')
 Britain = Region('Britain', macroregions=[NorthSea])
-Anglia = Region('Anglia', macroregions=[Britain])
+England = Region('England', macroregions=[Britain])
+NorthEngland = Region('North England', macroregions=[England])
+SouthEngland = Region('South England', macroregions=[England])
+Anglia = Region('Anglia', macroregions=[SouthEngland])
 Scotland = Region('Scotland', macroregions=[Britain])
 America = Region('America', macroregions=[Anglia])
 Canada = Region('Canada', macroregions=[America])

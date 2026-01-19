@@ -117,7 +117,7 @@ def toAngloFrisian(word, pos='', **kwargs):
         description='/ɑ̃ː, ɑːN/ merged with /õː, oːN/')
 
     # Final long /ɔː/ (from Proto-Germanic overlong /ɔːː/) becomes /ɑ/
-    word.sub('ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
+    word.sub('(?<!ˈ)ɔː$', 'ɑ', description='Final long /ɔː/ becomes /ɑ/')
 
     # Long vowels are shortened in unstressed syllables
     word.sub(fr'(?<!ˈ)([{VOWELS}]+̃?)ː(?!̯)', r'\1',

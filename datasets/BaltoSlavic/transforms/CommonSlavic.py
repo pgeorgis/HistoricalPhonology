@@ -3,9 +3,9 @@ import re
 from transforms.ProtoBaltoSlavic import HavliksLaw, ProtoSlavic
 from transforms.regions import LechiticSorbian, NorthSlavic
 
-from histphon.constants import VOICED_CONSONANTS
+from histphon.constants import VOICED_CONSONANTS, VOWELS
 from histphon.reconstruction import Lect
-from phonUtils.phonUtils.phonTransforms import regressiveVoicingAssimilation
+from phonUtils.phonUtils.phonTransforms import regressiveVoicingAssimilation, progressiveVoicingAssimilation
 from phonUtils.phonUtils.syllables import syllabify
 
 # Regressive voicing assimilation
@@ -28,15 +28,32 @@ slavic_voicing_dict = {
     'p':'b',
     't':'d',
     'k':'ɡ',
+    'ʦ':'ʣ',
+    'ʧ':'ʤ',
+    'ʨ':'ʣ',
     'f':'v',
     's':'z',
     'ʃ':'ʒ',
 }
+
 def SlavicRegressiveVoicingAssimilation(form, **kwargs):
     return regressiveVoicingAssimilation(
         form,
         devoice_dict=slavic_devoice_dict,
         voicing_dict=slavic_voicing_dict,
+        **kwargs
+    )
+
+def SlavicProgressiveVoicingAssimilation(form, **kwargs):
+    voiced = "".join(list(slavic_voicing_dict.values()))
+    return progressiveVoicingAssimilation(
+        form,
+        devoice_dict=slavic_devoice_dict,
+        voicing_dict=slavic_voicing_dict,
+        exception=[
+            f'[wʋrlɫmnɲŋ]ʲ?[{voiced}]',
+            f'[{VOWELS}][ː̯̃̀́̂̌]*[wʋrlɫmnɲŋ{voiced}]ʲ?[{voiced}]ˈ?[{VOWELS}]',
+        ],
         **kwargs
     )
 
@@ -105,7 +122,7 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
                     form = re.sub(exc, repl, form)
     return form
 
-def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verbose=False):
+def RegressivePalatalizationAssimilation(form, mod_dict=None, exceptions=[], verbose=False):
     depalatal_dict = {
         'ɲ':'n',
         'ʎ':'l'
@@ -122,14 +139,14 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exception=[], verb
         form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ > /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjʦʣʃʒɕʑʤʧʨʥcɟv])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̥̃̆̊]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjɕʑʨʥcɟv])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̥̃̆̊]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
         form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     # form = re.sub('nʲ', 'ɲ')
     # form = re.sub('lʲ', 'ʎ')
 
     # Cancel the assimilationn if it results in an illegal sequence
-    for exc in exception:
+    for exc in exceptions:
         if re.search(exc, form):
             if not re.search(exc, original):
                 return original

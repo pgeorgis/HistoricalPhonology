@@ -3,7 +3,7 @@ import re
 from datasets.BaltoSlavic.transforms.CommonSlavic import \
     RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
-from histphon.constants import VERB_TAG, VOWELS
+from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
 from histphon.reconstruction import Lect
 from phonUtils.phonUtils.phonTransforms import shiftAccent, shiftStress
 
@@ -129,6 +129,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # Set regressive palatalization assimilation rule
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
+        exception=[fr'[kɡ]ʲ(?=[{CONSONANTS}])'],
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
     )

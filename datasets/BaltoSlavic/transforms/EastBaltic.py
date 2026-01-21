@@ -137,7 +137,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     
     # Vowel reduction
     word.multisub(
-        patterns=['i(?![ː̃]|[̂̌]?.̯|[̂̌])', 'u(?![ː̃]|[̂̌]?.̯)', 'e(?![̂̌]?ː|̃)', fr'a(?![ː̂]|̌ː|̃)'],
+        patterns=['i(?![̂̌]?[ː̃]|[̂̌]?.̯|[̂̌])', 'u(?![̂̌]?[ː̃]|[̂̌]?.̯)', 'e(?![̂̌]?[̂̌]?ː|̃)', fr'a(?![̂̌]?[ː̂]|̌ː|̃)'],
         # NB: /a/ does not reduce in acute syllables or diphthongs (/á(u)/ but does in circumflex diphthongs /aũ/
         repls=['ɪ', 'ʊ', 'ɛ', 'ɐ'],
         description='Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/'

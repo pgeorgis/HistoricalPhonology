@@ -27,6 +27,8 @@ Anglia = Region('Anglia', macroregions=[SouthEngland])
 Scotland = Region('Scotland', macroregions=[Britain])
 America = Region('America', macroregions=[Anglia])
 Canada = Region('Canada', macroregions=[America])
+Oceania = Region('Australia', macroregions=[Anglia])
+Australia = Region('Australia', macroregions=[Oceania])
 
 # CONTINENTAL WESTERN EUROPE
 # Netherlands

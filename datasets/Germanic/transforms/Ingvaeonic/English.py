@@ -3,7 +3,7 @@ from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
 from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
     RUNIC_R, OldEastNorse)
-from datasets.Germanic.transforms.regions import (America, Anglia, Britain,
+from datasets.Germanic.transforms.regions import (America, Anglia, Australia, Britain,
                                                   Canada, NorthEngland,
                                                   Scotland, SouthEngland)
 from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
@@ -755,26 +755,8 @@ def toBritishEnglish(word, **kwargs):
     if word.in_region(SouthEngland):
         word.sub('ˈæ(?=[fsθ]|n[stʧ]|mpə[lɫ])', 'ˈæː', description='Stressed /æ/ lengthens before /f, s, θ, ns, nt, nʧ, mpəl/')
         word.sub('æː', 'ɑː', description='/æː/ merges with /ɑː/')
+        # TODO not all of these in Australian; trap-bath split is present to a lesser extent than in RP
 
-    # /oːu̯/ > /oʊ̯/ (c. 1850-1900)
-    word.sub('oːu̯', 'oʊ̯')
-
-    # Unstressed /i/ merged with /ɪ/
-    word.sub('(?<!ˈ)iː?(?!̯)', 'ɪ', description='Unstressed /i(ː)/ merged with /ɪ/')
-
-    # /ɔ/ > /ɒ/
-    # not before tautosyllabic <r>
-    word.sub_syl('ɔ(?!.̯|ː|ɹ)', 'ɒ', description='/ɔ/ > /ɒ/')
-    # /oː/ > /ɔː/
-    word.sub('oː', 'ɔː')
-
-    # /ʌɪ̯/ > /aɪ̯/ (20th century)
-    word.sub('ʌɪ̯', 'aɪ̯')
-    word.sub('ʌ', 'ɐ')
-    # /oʊ̯/ > /əɪ̯/ (20th century)
-    word.sub('oʊ̯', 'əʊ̯')
-
-    word.set_stage('Standard Southern British English')
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
         patterns=['ˈɛː?ɹ', rf'([{VOWELS}]ː)ɹ', r'əɹ', 'ˈ[ʌɐ]ɹ', rf'(ˈ[{VOWELS}])ɹ', 'ɛɹ', r'(?<=̯)ɹ'],
@@ -789,7 +771,74 @@ def toBritishEnglish(word, **kwargs):
     # /iːə, ɛːə/ > /ɪə̯, ɛə̯/
     word.sub('ˈiːə', 'ˈɪə̯', description='/iːə/ > /ɪə̯/')
     word.sub('ˈɛːə', 'ˈɛə̯', description='/ɛːə/ > /ɛə̯/')
-    word.sub('ˈəʊ̯ə', 'ˈɔː')
+    word.sub('ˈoː?[uʊ]̯ə', 'ˈɔː')
+
+    if word.in_region(Australia):
+        return toAustralianEnglish(word, **kwargs)
+
+    # /oːu̯/ > /oʊ̯/ (c. 1850-1900)
+    word.sub('oːu̯', 'oʊ̯')
+
+    word.set_stage('Standard Southern British English')
+
+    # Unstressed /i/ merged with /ɪ/
+    word.sub('(?<!ˈ)iː?(?!̯)', 'ɪ', description='Unstressed /i(ː)/ merged with /ɪ/')
+
+    # /ɔ/ > /ɒ/
+    # not before tautosyllabic <r>
+    word.sub_syl('ɔ(?!.̯|ː|ɹ)', 'ɒ', description='/ɔ/ > /ɒ/')
+    # /oː/ > /ɔː/
+    word.sub('oː', 'ɔː')
+
+    # /ʌɪ̯/ > /aɪ̯/ (20th century)
+    word.sub('ʌɪ̯', 'aɪ̯')
+    word.sub('ʌ', 'ɐ')
+
+    # /oʊ̯/ > /əʊ̯/ (20th century)
+    word.sub('oʊ̯', 'əʊ̯')
+
+    return word
+
+
+def toAustralianEnglish(word, **kwargs):
+    word.set_stage('General Australian English')
+
+    word.multisub(
+        patterns=['oːu̯(?=ɫ)', 'oːu̯'],
+        repls=['ɒʊ̯', 'æʉ̯'],
+        description="/oːu̯/ > /ɒʊ̯/ before /ɫ/, > /æʉ̯/ elsewhere" # intermediate stages?
+    )
+    word.sub('ʌɪ̯', 'ɑe̯')
+    word.sub('aʊ̯', 'æɔ̯')
+    word.sub('eɪ̯', 'æɪ̯')
+    word.sub('ʌ', 'ɐ')
+    word.sub('ɑː', 'ɐː')
+    word.sub('ɜː', 'ɘː')
+    word.sub('iː', 'ɪi̯')
+    word.sub('uː', 'ʊu̯')
+    word.sub('ɔː', 'oː')
+    # Short /ɛ/ > /e/ (or does it never laxen in the first place?)
+    word.sub('ɛ(?!ː)', 'e', description='Short /ɛ/ > /e/')
+
+    # /æ/ lengthens before tautosyllabic nasals
+    word.sub_syl(
+        'æ(?=[nm])',
+        'æː',
+        syl_type='CLOSED',
+        description='/æ/ lengthens before tautosyllabic nasals'
+    )
+
+    # /æː, æɔ̯/ tense/raise to /ɛː/ before tautosyllabic /m, n/
+    word.multisub(
+        patterns=['æː(?=[nm])', 'æɔ̯(?=[nm])'],
+        repls=['ɛː', 'ɛɔ̯'],
+        syl_type='CLOSED',
+        description='/æː, æɔ̯/ raise to /ɛː, ɛɔ̯/ before tautosyllabic nasals'
+    )
+
+    # Intervocalic /t, d/ > /ɾ/ (not before stressed vowels)
+    word.sub(rf'([{VOWELS}]̯?)[td](?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
+    
     return word
 
 
@@ -983,6 +1032,12 @@ StandardSouthernBritishEnglish = Dialect(
     ModernEnglish,
     name = "Modern Standard Southern British English",
     region = [SouthEngland]
+)
+
+GeneralAustralianEnglish = Dialect(
+    ModernEnglish,
+    name = "General Australian English",
+    regions = [Australia],
 )
 
 GeneralAmericanEnglish = Dialect(

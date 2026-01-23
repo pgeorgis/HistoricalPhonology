@@ -85,7 +85,7 @@ ancestral_tree = {
                                 'name': 'Middle English',
                                 'lect': MiddleEnglish,
                                 'descendants': {
-                                    'English': StandardSouthernBritishEnglish,
+                                    'Standard Southern British English': StandardSouthernBritishEnglish,
                                     'Australian English': GeneralAustralianEnglish,
                                     'American English': GeneralAmericanEnglish,
                                     'Scots': Scots,

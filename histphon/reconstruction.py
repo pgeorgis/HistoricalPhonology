@@ -579,11 +579,13 @@ class Reflex:
 
     def trace_changes(self):
         if len(self.forms) < 2:
-            return f'No changes to {self.starting_form}'
+            return f'No changes to {self.starting_form}', {}
 
         changes = [f'{self.starting_form}\t\tEtymon']
+        changes_by_stage = {}
         stage_counter = 1
         n_changes = 0
+        last_stage = None
         for i in range(1, len(self.forms)):
             old, new = self.forms[i-1], self.forms[i]
             if old != new:
@@ -592,16 +594,19 @@ class Reflex:
                 if old_desc != new_desc:
                     if n_changes in self.stage_indices:
                         stage = self.stage_indices[n_changes]
+                        last_stage = stage
                         changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                        changes_by_stage[stage] = []
                         stage_counter += 1
                     changes.append(f'{old} > {new}\t{new_desc}')
+                    changes_by_stage[last_stage].append({'old': old, 'new': new, 'description': new_desc})
                 #When multiple changes occur consecutively but the descriptions are the same, combine all the changes into one line
                 else:
                     prev_form = changes[-1].split(' > ')[0]
                     changes[-1] = prev_form + f' > {new}\t{new_desc}'
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
-        return changes
+        return changes, changes_by_stage
 
     def used_transforms(self):
         """Returns a list of sound change/transformation descriptions that affect the outcome of the word form"""

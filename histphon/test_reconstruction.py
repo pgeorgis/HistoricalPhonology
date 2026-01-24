@@ -5,6 +5,7 @@ import re
 from collections import defaultdict
 
 import editdistance
+import jsonpickle
 
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
@@ -273,6 +274,7 @@ def test_forms(lect_name,
         header += f'\nVowels: {", ".join(sorted(list(vowels)))}'
 
         # Assemble traces
+        raw_traces = defaultdict(lambda: {})
         traces = defaultdict(lambda: {})
         for entry in incorrect:
             concept = entry["concept"]
@@ -288,7 +290,12 @@ def test_forms(lect_name,
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}>{loanword_annotation}[-{dist}]'
-            trace = reflex.trace_changes()
+            trace, changes_by_stage = reflex.trace_changes()
+            raw_traces[ancestor][concept.lower()] = {
+                'etymonPhon': etymonPhon,
+                'hyp': hyp,
+                'stages': changes_by_stage,
+            }
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
             list_form = "\t".join([
@@ -339,7 +346,12 @@ def test_forms(lect_name,
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}>{loanword_annotation}({reflex.n_changes} changes)'
-            trace = reflex.trace_changes()
+            trace, changes_by_stage = reflex.trace_changes()
+            raw_traces[ancestor][concept.lower()] = {
+                'etymonPhon': etymonPhon,
+                'hyp': hyp,
+                'stages': changes_by_stage,
+            }
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
 
@@ -367,7 +379,10 @@ def test_forms(lect_name,
             log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
             with open(log_file, 'w') as f:
                 f.write(log_content)
-        
+            json_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.json')
+            with open(json_file, 'w', encoding='utf-8') as f:
+                f.write(jsonpickle.encode(raw_traces[ancestor]))
+
     if list_incorrect:
         # Assemble a file containing a list of incorrectly derived forms
         incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
@@ -494,7 +509,7 @@ def derive_forms(args, ancestral_tree):
             l1 = f'{ancestor_label} /{word}/'
             l2 = f'\t>{lect_label}: /{reflex.form}/ ({reflex.n_changes} changes)'
             s += '\n\n' + l1 + '\n' + l2
-            changes = reflex.trace_changes()
+            changes, _ = reflex.trace_changes()
             s += '\n' + changes
             print(s)
         print('\n')

@@ -139,7 +139,7 @@ def toOldEnglish(word, **kwargs):
     )
 
     # /eu̯/ > /eːo̯/ (separate from breaking)
-    word.sub('ˈeu̯', 'ˈeːo̯')
+    word.sub('(?<=ˈ)eu̯', 'eːo̯', description='/eu̯/ > /eːo̯/')
 
     # "Breaking" (diphthongization) of stressed front (unrounded) vowels before /r, l, x, w/
     # in closed syllables
@@ -596,8 +596,8 @@ def toLateMiddleEnglish(word, **kwargs):
     # /mb/ simplifies to /m/ in coda
     word.sub_syl(fr'mb([^{VOWELS}]*)$', r'm\1', description='/mb/ simplifies to /m/ in coda')
     if not word.in_region(Scotland):
-        # /ɫf~ɫv~ɫk/ simplifies to /f~v~k/ in coda following /a, o/
-        word.sub_syl(fr'(?<=[ao])ɫ([fvk])([^{VOWELS}]*)$', r'ː\1\2', description='/ɫC/ simplifies to /ːC/ in coda')
+        # /ɫ/ deletes in coda before /f, v, k, m/ (and following /a, o/?)
+        word.sub_syl(fr'(?<=[ao])ɫ([fvkm])([^{VOWELS}]*)$', r'ː\1\2', description='/ɫ/ deletes in coda before /f, v, k, m/')
 
     # /uː/ shortens to /ʊ/ sporadically in certain words
     # early set
@@ -728,7 +728,7 @@ def toModernEnglish(word, **kwargs):
 
     # /a~ɑ/ > /ɔ/ after /w/
     word.multisub(
-        patterns=['swˈ[aɑ]', 'wˈ[aɑ]'],
+        patterns=['swˈ[aɑ]', 'wˈ[aɑ](?!ː?m)'],
         repls=['sˈɔ', 'wˈɔ'],
         description='/a~ɑ/ > /ɔ/ after /w/'
     )
@@ -957,8 +957,13 @@ def toNorthAmericanEnglish(word, **kwargs):
     # /ʍ/ merged with /w/
     word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
 
-    # /aː/ merged with /æː/
-    word.sub('aː', 'æː', description='/aː/ merged with /æː/', uncertain=True)
+    # /aː/ merged with /æː~ɑː/
+    word.multisub(
+        patterns=['aː(?=[m])', 'aː'],
+        repls=['ɑː', 'æː'],
+        description='/aː/ merged with /æː~ɑː/',
+        uncertain=True,
+    )
 
     # /j/ lost after sonorants (/n, l, ɹ/)
     # e.g. new, lewd vs. few

@@ -151,6 +151,11 @@ def toOldFrisian(word, **kwargs):
     )
     word.sub('ei̯', 'ɛː')
 
+    # /hw/ > /ʍ/ > /f/ before /j~i̯/
+    # e.g. WHEEL
+    word.sub(r'hw(?=ˈ?(j|i̯))', 'ʍ', description='/hw/ > /ʍ/ > before /j~i̯/')
+    word.sub(r'ʍ', 'f', description='/ʍ/ > /f/')
+
     # Loss of /-i/ suffix on nouns
     if NOUN_TAG in word.pos:
         word.sub('(?<!ˈ)i$', '', description='Loss of /-i/ suffix')
@@ -587,7 +592,7 @@ def toModernNorthFrisian(word, **kwargs):
         word.sub('z', 's')
         word.sub(r'([rl]ˈ?)i̯oː', r'\1yː', description='/i̯oː/ > /yː/ following liquids')
         word.sub('i̯oː(?=[pfvmr])', 'iː')
-        word.sub('i̯oː(?=[xɣɾðtdszn])', 'eː')
+        word.sub('i̯oː(?=[xɣɾðtdsznl])', 'eː')
     word.sub('ʣ', 'd')
     word.sub('ʦ', 's')
     if not word.in_region(NorthFrisianIslands):
@@ -717,7 +722,7 @@ def toModernNorthFrisian(word, **kwargs):
         word.sub(rf'([{VOWELS}][ː̯]*)[ðθ](?=[^ˈ{VOWELS}]|$)', r'\1ɾ', description='Non-intervocalic /ð~θ/ > /ɾ/')
         
         # /oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/
-        word.sub('oː(?=[rɾln])', 'ua̯', description='/oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/')
+        word.sub('(?<!i̯)oː(?=[rɾln])', 'ua̯', description='/oː/ > /uː/ > /ua̯/ before /r~ɾ, l, n/')
         
         # /r/ in syllable coda before an obstruent > /x/
         word.sub_syl(rf'r(?=[{OBSTRUENTS}]$)', 'ʁ̥', syl_type='CLOSED', description='/r/ in coda before obstruents > /ʀ̥/')

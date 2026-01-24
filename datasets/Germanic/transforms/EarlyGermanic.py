@@ -194,23 +194,24 @@ def toLateWestGermanic(word, **kwargs):
 
     # /e/ raises to /i/ before /k/ (cf. "I", "thick")
     # but seemingly not before other velars
-    if word.in_region(Netherlands):
-        word.sub('e(?=k|xʷ)', 'i', uncertain=True, description='/e/ raises to /i/ before velars')
-    else:
-        word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
+    word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
 
-    # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+    # /CʷeB, CʷɛB/ sequences > to /CuB/
     word.multisub(
-        patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
-        repls=[r'ʷ\1u', r'ʷ\1u'],
-        description='/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/'
+        patterns=[r'(?!^)ʷ(ˈ)?e(?=[mbpfvw])', r'(?!^)ʷ(ˈ)?ɛ(?=[mbpfvw])'],
+        repls=[r'\1u', r'\1u'],
+        description='/CʷeB, CʷɛB/ sequences > to /CuB/'
     )
-    # Labialized velars (except /xʷ/, which merges with /h/) merge with plain velars
+    # Labialized velars (except /xʷ/, which later merges with /h/) merge with plain velars
+    # however, before stressed vowel > /kw/
     word.multisub(
-        patterns=['ŋʷ', r'([kɡ])([kɡ])?ʷ'],
-        repls=['ŋ', r'\1\2'],
+        patterns=['ŋʷ', r'([kɡ])([kɡ])?ʷ(?!ˈ)',  r'([kɡ])([kɡ])?ʷ'],
+        repls=['ŋ', r'\1\2', r'\1\2w'],
         description='Labialized velars merge with plain velars'
     )
+    # Posttonic and postvocalic /xʷ/ > /w~u̯/
+    # coalesces with preceding /e/ to /eu̯/ (e.g. WHEEL)
+    word.sub(fr'(ˈ.*[{VOWELS}[ː]?)xʷ(?=l)', r'\1u̯', description='Posttonic and postvocalic /xʷ/ > /w~u̯/')
 
     # -ōn/-ān verb infinitive endings merge to -ōn
     if word.is_pos(VERB_TAG):

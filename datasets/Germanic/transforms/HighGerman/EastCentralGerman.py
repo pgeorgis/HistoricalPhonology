@@ -165,10 +165,11 @@ def toWymysorys(word, pos='', **kwargs):
     word.set_stage("Wymysorys")
 
     # Final /ə/ is dropped in plurals
-    if PLURAL_TAG not in word.morph:
-        word.sub('ə$', '', description='Final /ə/ is dropped except in plurals')
-    else:
-        word.sub('ə$', 'a', description='Final plural /-ə/ suffix > /-a/')
+    if not word.is_morph(PLURAL_TAG):
+        word.sub('ə$', '',
+                 # except where this would cause an illegal final consonant cluster
+                 exception=['nʦ$'],
+                 description='Final /ə/ is dropped except in plurals')
 
     # /ɛi̯C, ɛi̯/ > /aC, ai̯/
     word.multisub(
@@ -206,6 +207,8 @@ def toWymysorys(word, pos='', **kwargs):
         repls=['œʏ̯', 'œʏ̯', 'ʏ'],
         description='/au̯~ou̯~øy̯, u/ > /œʏ̯, ʏ/'
     )
+    # Postvocalic /r/ lost in closed syllables before another consonant
+    word.sub_syl(fr'([{VOWELS}][ː̯]?)r(?=[{CONSONANTS}])', r'\1', description='Postvocalic /r/ lost in closed syllables before another consonant')
     # /oː/ > /uː/
     word.sub('oː', 'uː')
     # Long vowels shortened
@@ -238,9 +241,11 @@ def toWymysorys(word, pos='', **kwargs):
 
     # /e/ merged with /ɛ/
     word.sub('e(?!.̯)', 'ɛ', description='/e/ merged with /ɛ/')
-    
-    # /ən/ suffix simplifies to /a/
-    word.sub('ən$', 'a', description='/ən/ suffix simplifies to /a/')
+
+    # /ən/ suffix simplifies to /ə/
+    word.sub('ən$', 'ə', description='/ən/ suffix simplifies to /ə/')
+
+    word.sub('ə$', 'a', description='Final /-ə/ > /-a/')
 
     # /ə/ epenthesis between glide and /r/
     word.sub('̯r', '̯ər', description='/ə/ epenthesis between glide and /ʀ/')
@@ -352,7 +357,7 @@ def toUpperSaxon(word, **kwargs):
     word.sub('(?<=[mn])(n̩|m̩)', '', description='Syllabic /n̩/ dropped following /m, n/')
 
     # # Final /ə/ is dropped on nouns, not adjectives
-    # if NOUN_TAG in word.pos and PLURAL_TAG not in word.morph:
+    # if word.is_pos(NOUN_TAG) and not word.morph(PLURAL_TAG):
     #     word.sub('ə$', '', description='Final /ə/ is dropped from nouns', uncertain=True)
 
     # /l/ becomes syllabic in coda after obstruents

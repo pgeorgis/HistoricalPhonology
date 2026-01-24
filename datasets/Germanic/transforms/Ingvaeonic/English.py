@@ -3,9 +3,10 @@ from datasets.Germanic.transforms.Ingvaeonic.NorthSeaGermanic import (
     ProtoIngvaeonic, toAngloFrisian)
 from datasets.Germanic.transforms.NorthGermanic.NorthGermanic import (
     RUNIC_R, OldEastNorse)
-from datasets.Germanic.transforms.regions import (America, Anglia, Australia, Britain,
-                                                  Canada, NorthEngland,
-                                                  Scotland, SouthEngland)
+from datasets.Germanic.transforms.regions import (Anglia, Australia, Britain,
+                                                  Canada, England, Ireland,
+                                                  NorthAmerica, NorthEngland, Scotland,
+                                                  SouthEngland, UnitedStates, Wales)
 from histphon.constants import (CONSONANTS, FEMININE_TAG, LIQUIDS, NASALS,
                                 NOUN_TAG, OBSTRUENTS, PLURAL_TAG, PRONOUN_TAG,
                                 VERB_TAG, VOICELESS_CONSONANTS, VOWELS)
@@ -492,14 +493,10 @@ def toLateMiddleEnglish(word, **kwargs):
         id='Dental fricative voicing alternation',
         description='Dental fricative voicing alternation'
     )
+    # Final /jə/ reduces to /iː/
+    word.sub('jə$', 'iː', description='Final /jə/ reduces to /iː/')
     # Loss of word-final schwa
     word.sub('ə$', '', description='Loss of word-final schwa')
-    # (subsequent) Word-final /j/ vocalizes to /i/
-    word.multisub(
-        patterns=['ə?j$', 'iː?i$'],
-        repls=['i', 'iː'],
-        description='Word-final /j/ vocalizes to /i/'
-    )
 
     # Loss of velar fricative /ɣ̥~x~ç/ > ∅ with compensatory lengthening
     # Not in Scots
@@ -588,16 +585,19 @@ def toLateMiddleEnglish(word, **kwargs):
 
     # Great Vowel Shift, stage 1: c.1400-1500
     word.multisub(
-        patterns=['ˈiː(?!.̯)', 'ˈeː(?!.̯)', 'ˈɛː(?!.̯)', 'ˈaː(?!.̯|[wŋ]|nd|mb|ɫ.)', 'ˈæi̯', 'ˈuː(?!.̯|v)', 'ˈoː(?!.̯)', 'ɔu̯', 'ˈɑu̯', 'ˈ[ei]u̯', 'ˈɛu̯'],
+        patterns=['ˈiː(?!.̯)', 'ˈeː(?!.̯|r[θtdnɫl])', 'ˈɛː(?!.̯)', '(?<!^w)ˈaː(?!.̯|[wŋ]|nd|mb|ɫ.)', 'ˈæi̯', 'ˈuː(?!.̯|v)', 'ˈoː(?!.̯)', 'ɔu̯', 'ˈɑu̯', 'ˈ[ei]u̯', 'ˈɛu̯'],
         repls=['ˈiɪ̯', 'ˈiː', 'ˈeː', 'ˈæː', 'ˈæːi̯', 'ˈʊu̯', 'ˈuː', 'ou̯', 'ˈɔːʊ̯', 'i̯ˈuː', 'ˈeːu̯'],
         description='Great Vowel Shift (c.1400-1500): /iː, eː, ɛː, aː, æj, uː, oː, ɔu̯, ɑu̯, eu̯~iu̯, ɛu̯/ > /iɪ̯, iː, eː, æː, æːi̯, ʊu̯, uː, ou̯, ɔːʊ̯, i̯uː, eːu̯/'
     )
 
+    # Stressed /eː/ lowers to /ɛː/ before /r/ + coronal
+    word.sub('ˈeː(?=r[θtdnɫl])', 'ˈɛː', description='Stressed /eː/ lowers to /ɛː/ before /r/ + coronal')
+
     # /mb/ simplifies to /m/ in coda
     word.sub_syl(fr'mb([^{VOWELS}]*)$', r'm\1', description='/mb/ simplifies to /m/ in coda')
     if not word.in_region(Scotland):
-        # /ɫf~ɫv/ simplifies to /f~v/ in coda following /a/
-        word.sub_syl(fr'(?<=a)ɫ[fv]([^{VOWELS}]*)$', r'f\1', description='/ɫf~ɫv/ simplifies to /f~v/ in coda following /a/')
+        # /ɫf~ɫv~ɫk/ simplifies to /f~v~k/ in coda following /a, o/
+        word.sub_syl(fr'(?<=[ao])ɫ([fvk])([^{VOWELS}]*)$', r'ː\1\2', description='/ɫC/ simplifies to /ːC/ in coda')
 
     # /uː/ shortens to /ʊ/ sporadically in certain words
     # early set
@@ -654,6 +654,19 @@ def toModernEnglish(word, **kwargs):
     # Allophonic aspiration of voiceless stops before stressed syllables (when?)
     word.set_rule(GermanicAspiration, description='Allophonic aspiration of voiceless stops before stressed syllables')
 
+    # Great Vowel Shift, stage 2: c.1500-1550
+    word.multisub(
+        patterns=[r'æːi̯', 'ɔː(?!.̯)', 'eːu̯'],
+        repls=['ɛːi̯', 'oː', 'iu̯'],
+        exception=[
+            "^brˈoːd$", # BROAD does not shift /ɔː/ > /oː/
+        ],
+        description='Great Vowel Shift (c.1500-1550): /æːi̯, ɔː, eːu̯/ > /ɛːi̯, oː, iu̯/'
+    )
+
+    # /o/ > /ʊ/ before /ɹ/ following labials (not /f, v/?) and /t, d/
+    word.sub_syl(r'((^|[^s])[pbwmtd]̪?)ˈo(?=[ɹr])', r'\1ˈu', description='/o/ > /u/ before /r/ following labials and /t, d/')
+
     # Short vowels lower/laxen
     word.multisub(
         patterns=[rf'i(?![ː̯]|.̯|$)',
@@ -665,16 +678,9 @@ def toModernEnglish(word, **kwargs):
         description='Short high and mid vowels laxen and/or lower'
     )
 
-    # Great Vowel Shift, stage 2: c.1500-1550
-    word.multisub(
-        patterns=[r'æːi̯', 'ɔː(?!.̯)', 'eːu̯'],
-        repls=['ɛːi̯', 'oː', 'iu̯'],
-        description='Great Vowel Shift (c.1500-1550): /æːi̯, ɔː, eːu̯/ > /ɛːi̯, oː, iu̯/'
-    )
-
     # Great Vowel Shift, stage 3: c.1550-1600
-    greatVowelShift3Patterns = ['æː(?!.̯)', 'ɛː?i̯', 'ʊu̯', 'ɔːʊ̯', r'(ˈ)?(iu̯|iː?w)', 'a(?!(.?̯)|ː|r)', 'o(?!(.?̯)|ː)']
-    greatVowelShift3Repls = ['ɛː', 'ɛː', 'əu̯', 'ɔː', r'i̯\1uː', 'æ', 'ɔ']
+    greatVowelShift3Patterns = ['(?<![pbfvwm])ˈæː(?!.̯)', 'ɛː?i̯', 'ʊu̯', 'ɔːʊ̯', r'(ˈ)?(iu̯|iː?w)', 'a(?!(.?̯)|ː|[rɫ])', 'o(?!(.?̯)|ː)']
+    greatVowelShift3Repls = ['ˈɛː', 'ɛː', 'əu̯', 'ɔː', r'i̯\1uː', 'æ', 'ɔ']
     if not word.in_region(NorthEngland):
         # FOOT-STRUT split (not in North England) /ʊ/ > /ɤ/ blocked if preceded by labial /p, b, f, v/ or followed by /l, s, ʧ/
         greatVowelShift3Patterns.extend([
@@ -714,31 +720,71 @@ def toModernEnglish(word, **kwargs):
         description='Modern English vowel shift (c.1600-1700): /iɪ̯, eː, ou̯, i̯uː/ > /əɪ̯, iː~ɛ, oː, juː/'
     )
 
-    # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
-    word.multisub(
-        patterns=['əɪ̯j?', 'ɛːj?(?!.̯|[rɹ])', 'əu̯w?', 'oːw?(?!.̯)', 'ɔː(?!.̯)', 'ɤ(?!.̯|ː)', 'eːj?(?!.̯)'],
-        repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'oː', 'ʌ', 'eɪ̯'],
-        description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
-    )
-
-    # /ɛj/ > /eɪ̯/
-    word.sub('ɛj', 'eɪ̯')
-
-    # /ɑu̯/ > /aʊ̯/
-    word.sub('ɑu̯', 'aʊ̯')
+    # /ŋɡ/ reduces to /ŋ/ within a syllable
+    word.sub_syl('ŋɡ', 'ŋ', syl_type='CLOSED', description='/ŋɡ/ reduces to /ŋ/ within a syllable')
 
     # /r/ becomes alveolar approximant /ɹ/
     word.sub('r', 'ɹ')
-    
-    # /a/ > /ɑ/ before /ɹ/
-    word.sub('a(?=ɹ)', 'ɑ', description='/a/ > /ɑ/ before /ɹ/')
-    
-    # /ŋɡ/ reduces to /ŋ/ within a syllable
-    word.sub_syl('ŋɡ', 'ŋ', syl_type='CLOSED', description='/ŋɡ/ reduces to /ŋ/ within a syllable')
-    
+
+    # /a~ɑ/ > /ɔ/ after /w/
+    word.multisub(
+        patterns=['swˈ[aɑ]', 'wˈ[aɑ]'],
+        repls=['sˈɔ', 'wˈɔ'],
+        description='/a~ɑ/ > /ɔ/ after /w/'
+    )
+
+    # Unstressed /ɛ/ > /ɪ/
+    # Not in Wales
+    if not word.in_region(Wales):
+        word.sub('(?<!ˈ)ɛ(?!.̯)', 'ɪ', description='Unstressed /ɛ/ > /ɪ/')
+
+    # Beginning of divergence of North American English
+    if word.in_region(NorthAmerica):
+        word.set_stage("Early North American English", remove_regions=[Britain, England, SouthEngland, Anglia])
+
+    # Trap-bath merger in Southern British English (c. 17th century)
+    # NB: does not occur in northern English dialects
+    # Stressed /æ/ lengthens before /f, s, θ, ns, nt, nʧ, mpəl/ and subsequently merges with /ɑː/
+    if word.in_region(SouthEngland, Ireland):
+        word.sub('ˈæ(?=[fsθ]|n[stʧ]|mpə[lɫ])', 'ˈæː', description='Stressed /æ/ lengthens before /f, s, θ, ns, nt, nʧ, mpəl/')
+        
+        # Divergence of Hiberno-English
+        if word.in_region(Ireland):
+            return toHibernoEnglish(word, **kwargs)
+        
+        word.sub('[æa]ː', 'ɑː', description='/æː~aː/ merges with /ɑː/')
+        # TODO not all of these in Australian/Irish English; trap-bath split is present to a lesser extent in both than in RP
+
+    # /æː/ retracts to /ɑː/ after labials
+    word.sub('(?<=[pbfvwm])ˈæː(?!.̯)', 'ˈɑː', description='/æː/ retracts to /ɑː/ after labials')
+
+    # "NURSE" mergers
+    # Most English dialects (major exceptions being Irish and Scottish English) 
+    # merge as many as five Early Modern English vowels (/ɛ/, /ɛː/, /ɤ~ʌ/, /ɪ/, and /ʊ/) into /ɜ/ before tautosyllabic /ɹC/
+    word.sub_syl(
+        rf'(?<=ˈ)([ɛʌɤɪʊ](?!ː)|ɛ)(ː)?(?=ɹ[{CONSONANTS}])',
+        r'ɜ\2',
+        syl_type='CLOSED',
+        use_context=True,
+        description='"NURSE" merger: /ɛ, ɛː, ɤ, ɪ, ʊ/ merge to /ɜ/ before tautosyllabic /ɹC/'
+    )
+
+    # Modern English vowel shift, stage 5 (numbering cont'd from Great Vowel Shift): c.1700-1850
+    # NB: Hiberno-English diverges prior to this
+    if not word.in_region(Ireland):
+        word.multisub(
+            patterns=['əɪ̯j?', 'ɛːj?(?!.̯|[rɹ])', 'əu̯w?', 'oːw?(?!.̯)', 'ɤ(?!.̯|ː)', 'eːj?(?!.̯)'],
+            repls=['ʌɪ̯', 'eɪ̯', 'ɑu̯', 'oːu̯', 'ʌ', 'eɪ̯'],
+            description='Modern English vowel shift (c.1700-1800): /əɪ̯, ɛː, əu̯, oː, ɔː, ɤ, eː/ > /ʌɪ̯, eɪ̯, ɑu̯, oːu̯, oː, ʌ, eɪ̯/'
+        )
+        # /ɑu̯/ > /aʊ̯/
+        word.sub('ɑu̯', 'aʊ̯')
+        # /a/ > /ɑ/ before /ɹ, ɫ/
+        word.sub('a(?=[ɹɫ])', 'ɑ', description='/a/ > /ɑ/ before /ɹ, ɫ/')
+
     # Regional variants beyond 1850
-    if word.in_region(America):
-        return toAmericanEnglish(word, **kwargs)
+    if word.in_region(NorthAmerica):
+        return toNorthAmericanEnglish(word, **kwargs)
 
     return toBritishEnglish(word, **kwargs)
 
@@ -749,30 +795,25 @@ def toBritishEnglish(word, **kwargs):
     # /ʍ/ merged with /w/
     word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
 
-    # Trap-bath merger in Southern British English (c. 17th century)
-    # NB: does not occur in northern English dialects
-    # Stressed /æ/ lengthens before /f, s, θ, ns, nt, nʧ, mpəl/ and subsequently merges with /ɑː/
-    if word.in_region(SouthEngland):
-        word.sub('ˈæ(?=[fsθ]|n[stʧ]|mpə[lɫ])', 'ˈæː', description='Stressed /æ/ lengthens before /f, s, θ, ns, nt, nʧ, mpəl/')
-        word.sub('æː', 'ɑː', description='/æː/ merges with /ɑː/')
-        # TODO not all of these in Australian; trap-bath split is present to a lesser extent than in RP
-
     # /ɹ/ lost post-vocalically and causes compensatory lengthening in monophthongs other than /ə/
     word.multisub(
-        patterns=['ˈɛː?ɹ', rf'([{VOWELS}]ː)ɹ', r'əɹ', 'ˈ[ʌɐ]ɹ', rf'(ˈ[{VOWELS}])ɹ', 'ɛɹ', r'(?<=̯)ɹ'],
-        repls=['ˈɛːə', r'\1əɹ', r'ə', 'ˈɜː', r'\1ː', 'ə', r''],
+        patterns=['ˈɛː?ɹ', rf'([iuo]ː)ɹ', r'əɹ', rf'(ˈ[{VOWELS}])ː?ɹ', 'ɛɹ', r'(?<=̯)ɹ'],
+        repls=['ˈɛːə', r'\1əɹ', r'ə', r'\1ː', 'ə', r''],
         syl_type='CLOSED',
         description='/ɹ/ lost in syllable coda, causing compensatory lengthening of stressed vowels')
 
-    # /iːə, uːə/ > /ɜː/
-    word.sub('ˈ[iu]ːə(?=[^z])', 'ˈɜː', description='/iːə, uːə/ > /ɜː/')
-    
     # Resolution of vowel combinations resulting from loss of postvocalic <r>
     # /iːə, ɛːə/ > /ɪə̯, ɛə̯/
     word.sub('ˈiːə', 'ˈɪə̯', description='/iːə/ > /ɪə̯/')
     word.sub('ˈɛːə', 'ˈɛə̯', description='/ɛːə/ > /ɛə̯/')
     word.sub('ˈoː?[uʊ]̯ə', 'ˈɔː')
 
+    # /ɑ~a/ lengthens before /ɫ/
+    word.sub('ˈ([ɑa])(?=ɫ)', r'ˈ\1ː', description='/ɑ~a/ lengthens before /ɫ/')
+    # /ɑː/ > /ɔː/ before /ɫ/
+    word.sub('ɑː(?=ɫ)', 'ɔː', description='/ɑː/ > /ɔː/ before /ɫ/')
+
+    # Divergence of Australian English (c. late 1700s)
     if word.in_region(Australia):
         return toAustralianEnglish(word, **kwargs)
 
@@ -787,8 +828,6 @@ def toBritishEnglish(word, **kwargs):
     # /ɔ/ > /ɒ/
     # not before tautosyllabic <r>
     word.sub_syl('ɔ(?!.̯|ː|ɹ)', 'ɒ', description='/ɔ/ > /ɒ/')
-    # /oː/ > /ɔː/
-    word.sub('oː', 'ɔː')
 
     # /ʌɪ̯/ > /aɪ̯/ (20th century)
     word.sub('ʌɪ̯', 'aɪ̯')
@@ -799,6 +838,71 @@ def toBritishEnglish(word, **kwargs):
 
     return word
 
+def toHibernoEnglish(word, **kwargs):
+    word.set_stage("Hiberno-English")
+    
+    # /l/ is light in all positions
+    word.end_rule(id='/l/ darkens in syllable coda, part 1')
+    word.end_rule(id='/l/ darkens in syllable coda, part 2')
+    word.sub('ɫ', 'l', description='/l/ is light in all positions')
+
+    # Intervocalic and syllable-final /t/ > 'slit fricative' /θ̠/~/t̞/
+    word.multisub(
+        patterns=[rf'([{VOWELS}][ː̯]?)t(?=ˈ?[{VOWELS}])', fr'(?<!^)t(?=$|[{CONSONANTS}])'],
+        repls=[r'\1θ̠', 'θ̠'],
+        description="Intervocalic and syllable-final /t/ > 'slit fricative' /θ̠/~/t̞/"
+    )
+    
+    # TH-stopping: /θ, ð/ > /t, d/
+    # in some dialects they are dental /t̪, d̪/ and thus do not merge with original /t, d/
+    word.multisub(
+        patterns=['θ(?!̠)', 'ð'],
+        repls=['t', 'd'],
+        description='TH-stopping: /θ, ð/ > /t, d/'
+    )
+
+    # /æː/ (BATH vowel) > /aː/
+    word.sub('æː', 'aː')
+    # /əɪ̯/ further lowered to /ɐɪ̯/
+    word.sub('əɪ̯', 'ɐɪ̯', description='/əɪ̯/ further lowered to /ɐɪ̯/')
+    # /əu̯/ > /ɐʊ̯/
+    word.sub('əu̯', 'ɐʊ̯', description='/əu̯/ further lowered to /ɐʊ̯/')
+    # /ɤ/ centralizes to /ʌ̈/
+    word.sub('ɤ', 'ʌ̈', description='/ɤ/ centralizes to /ʌ̈/')
+    # /uː/ diphthongizes to /ʊu̯/
+    word.sub('uː', 'ʊu̯', description='/uː/ diphthongizes to /ʊu̯/')
+    # /ɛj/ monophthongizes to /ɛː/
+    word.sub('ɛː?j', 'ɛː', description='/ɛ(ː)j/ monophthongizes to /ɛː/')
+    # /ɛː/ > /eː/
+    word.sub('ɛː(?!ɹ)', 'eː', description='/ɛː/ > /eː/')
+    # /a/ > /æ/ before /ɹ/
+    word.sub_syl('a(?=ɹ)', 'æ', description='/a/ > /æ/ before /ɹ/')
+    # /ɔːu̯/ > /ɔː/
+    word.sub('ɔːu̯', 'ɔː')
+    # /ɔ(ː)/ > /a(ː)/
+    word.sub('ɔ', 'a', description='/ɔ(ː)/ > /a(ː)/')
+    # Schwa assimilated into preceding long vowel
+    word.sub('(?<=ː)ə', '', description='Schwa assimilated into preceding long vowel')
+    # /o(ː)/ > /ɔ(ː)/ before /ɹ/
+    word.sub_syl(r'o(?=ː?ɹ)', r'ɔ', description='/o/ > /ɔ/ before /ɹ/')
+    # /a/ > /ɑ/ before /ɹ/
+    word.sub_syl('a(?=ɹ)', 'ɑ', description='/a/ > /ɑ/ before /ɹ/')
+    # /ʌ̈, ɪ/ > /ʊ/ before /ɹ/
+    word.sub_syl('(ʌ̈|ɪ)(?=ɹ)', 'ʊ', description='/ʌ̈, ɪ/ > /ʊ/ before /ɹ/')
+    # Stressed vowels lengthen before /ɹ/
+    word.sub_syl(fr'(ˈ[{VOWELS}])ə?(?=ɹ)', r'\1ː', description='Stressed vowels lengthen before /ɹ/')
+    
+    # /əɹ/ > /ɚ/
+    word.sub('əɹ', 'ɚ')
+
+    # /j/ lost after sonorants (/n, l, ɹ/) and /s/
+    # e.g. new, lewd vs. few
+    word.sub(r'(?<=[nlɹs])j', '', description='/j/ lost after sonorants and /s/')
+    
+    # /ɹ/ > /ɹˠ/
+    word.sub('ɹ', 'ɹˠ')
+    
+    return word
 
 def toAustralianEnglish(word, **kwargs):
     word.set_stage('General Australian English')
@@ -817,8 +921,9 @@ def toAustralianEnglish(word, **kwargs):
     word.sub('iː', 'ɪi̯')
     word.sub('uː', 'ʊu̯')
     word.sub('ɔː', 'oː')
+    word.sub('ɛə̯', 'eː', description='/ɛə̯/ monophthongizes to /eː/')
     # Short /ɛ/ > /e/ (or does it never laxen in the first place?)
-    word.sub('ɛ(?!ː)', 'e', description='Short /ɛ/ > /e/')
+    word.sub('ɛ(?!ː|.?̯)', 'e', description='Short /ɛ/ > /e/')
 
     # /æ/ lengthens before tautosyllabic nasals
     word.sub_syl(
@@ -836,17 +941,24 @@ def toAustralianEnglish(word, **kwargs):
         description='/æː, æɔ̯/ raise to /ɛː, ɛɔ̯/ before tautosyllabic nasals'
     )
 
+    # Unstressed /ɪ/ > /ə/
+    word.sub('(?<!ˈ)ɪ(?!.?̯)', 'ə', description='Unstressed /ɪ/ > /ə/')
+
     # Intervocalic /t, d/ > /ɾ/ (not before stressed vowels)
-    word.sub(rf'([{VOWELS}]̯?)[td](?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
+    word.sub(rf'([{VOWELS}][ː̯]?)[td](?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
     
     return word
 
 
-def toAmericanEnglish(word, **kwargs):
+def toNorthAmericanEnglish(word, **kwargs):
+    word.set_stage('North American English')
     word.set_stage('General American English')
 
     # /ʍ/ merged with /w/
     word.sub('ʍ', 'w', description='/ʍ/ merged with /w/')
+
+    # /aː/ merged with /æː/
+    word.sub('aː', 'æː', description='/aː/ merged with /æː/', uncertain=True)
 
     # /j/ lost after sonorants (/n, l, ɹ/)
     # e.g. new, lewd vs. few
@@ -855,15 +967,11 @@ def toAmericanEnglish(word, **kwargs):
     # /oːu̯/ > /oʊ̯/ (c. 1850-1900)
     word.sub('oːu̯', 'oʊ̯')
 
-    # /oː/ > /ɔː/
-    word.sub('oː', 'ɔː')
-
+    # Rhoticized / R-colored vowels
     # /əɹ/ > /ɚ/
     word.sub('əɹ', 'ɚ')
-    # /ʌɹ/ > /ɝ/
-    word.sub_syl('ˈʌɹ', 'ˈɝ', syl_type='CLOSED', description='/ʌɹ/ > /ɝ/')
-    # /iːɹ, uːɹ/ > /ɜː/
-    word.sub_syl(r'ˈ[iu]ː?ɹ(?=[^z])', 'ˈɝ', syl_type='CLOSED', description='/iːɹ, uːɹ/ > /ɜː/')
+    # /ɜ(ː)ɹ/ > /ɝ/
+    word.sub('ɜː?ɹ', 'ɝ', description='/ɜ(ː)ɹ/ > /ɝ/')
 
     # Long vowels are shortened
     word.sub('ː', '', description='Long vowels are shortened')
@@ -890,11 +998,14 @@ def toAmericanEnglish(word, **kwargs):
     if word.in_region(Canada):
         word.sub('aʊ̯(?=[pfθtsʃkhʔ])', 'ʌʊ̯', description='Canadian raising: /aʊ̯/ raises to /ʌʊ̯/ before voiceless consonants')
 
+    # Unstressed /ɪ/ > /ə/ (except adjacent to velars)
+    word.sub('(?<![ˈɡkŋ])ɪ(?![ɡkŋɫ]|.?̯)', 'ə', description='Unstressed /ɪ/ > /ə/')
+
     # Intervocalic /t, d/ > /ɾ/ (not before stressed vowels)
     word.sub(rf'([{VOWELS}]̯?)[td](?=[{VOWELS}])', r'\1ɾ', description='Intervocalic /t, d/ > /ɾ/')
 
     # /t/ glottalization in syllable coda
-    word.sub_syl(f'(?<![{OBSTRUENTS}nm])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
+    word.sub_syl(f'(?<![{OBSTRUENTS}])t$', 'ʔ', syl_type='CLOSED', description='/t/ glottalization in syllable coda')
 
     return word
 
@@ -926,6 +1037,8 @@ def toScots(word, **kwargs):
     
     # /eː/ > /iː/
     word.sub('eː', 'iː')
+    # /ɛː/ > /eː/
+    word.sub('ɛː', 'eː')
     
     # /ɛi̯, æːi̯/ > /eː/
     word.sub('[æɛ]ː?i̯', 'eː', description='/ɛi̯, æːi̯/ > /eː/')
@@ -1031,7 +1144,13 @@ ModernEnglish = Lect(
 StandardSouthernBritishEnglish = Dialect(
     ModernEnglish,
     name = "Modern Standard Southern British English",
-    region = [SouthEngland]
+    regions = [SouthEngland]
+)
+
+HibernoEnglish = Dialect(
+    ModernEnglish,
+    name = "Hiberno-English",
+    regions = [Ireland]
 )
 
 GeneralAustralianEnglish = Dialect(
@@ -1043,5 +1162,11 @@ GeneralAustralianEnglish = Dialect(
 GeneralAmericanEnglish = Dialect(
     ModernEnglish,
     name = "General American English",
-    regions = [America],
+    regions = [UnitedStates],
+)
+
+CanadianEnglish = Dialect(
+    ModernEnglish,
+    name = "Canadian English",
+    regions = [Canada],
 )

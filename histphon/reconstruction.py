@@ -7,6 +7,7 @@ from typing import Iterable
 
 from histphon.constants import GENDER_TAGS, TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
+from phonUtils.phonUtils.segment import segment_ipa
 from phonUtils.phonUtils.syllables import syllabify
 
 logger = logging.getLogger(__name__)
@@ -32,6 +33,7 @@ class Lect:
         ancestor=None,
         innovations=[],
         regions=[],
+        phones: Iterable = None,
         **kwargs,
         ):
         self.name = name
@@ -56,6 +58,7 @@ class Lect:
         self.recipe = self.compile_recipe()
 
         # Phonological inventory and constraints
+        self.phones = set(phones) if phones else None
         # self.constraints = []
         # self.vowels = []
         # self.consonants = []
@@ -151,7 +154,24 @@ class Lect:
                 regions=self.regions,
                 **reflex_kwargs
             )
-        return self.recipe(form, start_from=start_from, **kwargs)
+        result = self.recipe(form, start_from=start_from, **kwargs)
+        # Check that phones in result are valid for the target doculect
+        if self.phones:
+            self.verify_reflex_segments_against_phone_inventory(result.form, warn=True)
+        return result
+    
+    def verify_reflex_segments_against_phone_inventory(self, form, warn=False, **kwargs) -> set:
+        """Verify that all segments of a derived reflex conform to the specified phone inventory.
+        Optionally logs a warning and returns a set of the non-conforming phones."""
+        if self.phones is None or len(self.phones) == 0:
+            logger.warning(f"Phone inventory for {self.name} is unspecified; cannot verify reflex segments.")
+            
+        segments = segment_ipa(form, **kwargs)
+        extraneous_phones = set(segment for segment in segments if segment not in self.phones)
+        if len(extraneous_phones) > 0 and warn:
+            extraneous_phone_str = "/" + "/, /".join(extraneous_phones) + "/"
+            logger.warning(f"Non-conforming segments of reflex /{form}/ ({self.name}): {extraneous_phone_str}")
+        return extraneous_phones
 
 
 class Dialect(Lect):

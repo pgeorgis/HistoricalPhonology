@@ -1,5 +1,9 @@
-from histphon.server.dto import ReconstructionResultDto, ReconstructionResultsDto, AncestorDto, ConceptDto, StageDto, \
-    RuleApplicationDto
+from histphon.server.dto import (ReconstructionResultDto,
+                                 ReconstructionsDto,
+                                 AncestorDto,
+                                 ConceptDto,
+                                 StageDto,
+                                 RuleApplicationDto)
 
 
 def map_stage_to_dto(stage: str, trace: list) -> StageDto:
@@ -40,9 +44,9 @@ def map_trace_to_dto(lect: str, trace: dict) -> ReconstructionResultDto:
         ]
     )
 
-def map_raw_traces_to_dto(raw_traces: dict) -> ReconstructionResultsDto:
-    return ReconstructionResultsDto(
-        results=[
+def map_raw_traces_to_dto(raw_traces: dict) -> ReconstructionsDto:
+    return ReconstructionsDto(
+        reconstructions=[
             map_trace_to_dto(key, trace) for key, trace in raw_traces.items()
         ]
     )

@@ -6,7 +6,7 @@ from types import ModuleType
 from fastapi import HTTPException
 
 
-def get_datasets(root_path: Path) -> list[str]:
+def get_dataset_names(root_path: Path) -> list[str]:
     result = []
     for directory_in_datasets in os.listdir(root_path / "datasets"):
         if os.path.isdir(
@@ -17,7 +17,7 @@ def get_datasets(root_path: Path) -> list[str]:
 
 
 def validate_dataset_name(dataset: str, root_path: Path) -> None:
-    datasets = get_datasets(root_path)
+    datasets = get_dataset_names(root_path)
     if dataset not in datasets:
         raise HTTPException(status_code=404, detail="Dataset not found.")
 

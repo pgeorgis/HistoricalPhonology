@@ -45,7 +45,7 @@ class ReconstructionResultDto:
 
 
 @dataclass(frozen=True)
-class ReconstructionResultsDto:
-    results: list[ReconstructionResultDto]
+class ReconstructionsDto:
+    reconstructions: list[ReconstructionResultDto]
 
 

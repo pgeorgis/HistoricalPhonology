@@ -1,4 +1,3 @@
-import importlib
 import os
 import sys
 from pathlib import Path
@@ -7,9 +6,9 @@ from fastapi.params import Query
 from fastapi import FastAPI
 
 from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionResultsDto
+from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto
 from histphon.server.mapper import map_raw_traces_to_dto
-from histphon.server.utils import get_datasets, get_dataset_test_params
+from histphon.server.utils import get_dataset_names, get_dataset_test_params
 from histphon.test_reconstruction import run_test, Args
 
 file_dir = Path(os.path.dirname(os.path.abspath(__file__)))
@@ -20,18 +19,17 @@ phonUtils_path = (root_path / "phonUtils").resolve()
 sys.path.insert(1, phonUtils_path.as_posix())
 
 
-datasets = get_datasets(root_path)
+datasets = get_dataset_names(root_path)
 
 app = FastAPI()
 
 @app.get("/datasets")
 def get_datasets() -> DatasetsDto:
-    return DatasetsDto(datasets=get_datasets(root_path))
+    return DatasetsDto(datasets=get_dataset_names(root_path))
 
 @app.get("/datasets/{dataset}/lects")
 def get_dataset_lects(dataset: str) -> LectsDto:
-    ancestral_tree, _ = get_dataset_test_params(dataset)
-
+    ancestral_tree, _ = get_dataset_test_params(dataset, root_path)
     lects = []
 
     def extract_lects(tree):
@@ -46,18 +44,18 @@ def get_dataset_lects(dataset: str) -> LectsDto:
 
 @app.get("/datasets/{dataset}/tree")
 def get_ancestral_tree(dataset: str) -> dict:
-    ancestral_tree, _ = get_dataset_test_params(dataset)
+    ancestral_tree, _ = get_dataset_test_params(dataset, root_path)
 
     # Return the ancestral tree as JSON and strip objects of type Lect to
     # properties except 'stages', 'innovations', and 'ancestor'
-    def strip_lects(tree):
-        if isinstance(tree, dict) :
-            return {key: strip_lects(value) for key, value in tree.items()
+    def strip_lects(subtree):
+        if isinstance(subtree, dict) :
+            return {key: strip_lects(value) for key, value in subtree.items()
                     if key not in ('lect', 'name')}
-        if isinstance(tree, Lect):
-            return {key: strip_lects(value) for key, value in tree.__dict__.items()
+        if isinstance(subtree, Lect):
+            return {key: strip_lects(value) for key, value in subtree.__dict__.items()
                     if key not in ('name', 'stages', 'regions', 'innovations', 'ancestor', 'recipe', 'kwargs')}
-        return tree
+        return subtree
 
     tree = strip_lects(ancestral_tree)
     return tree
@@ -69,7 +67,7 @@ def run_reconstruction(
             default=None,
             description="List of target languages to include in the test. If not provided, all languages in the dataset will be used.",
         ),
-) -> ReconstructionResultsDto:
+) -> ReconstructionsDto:
     ancestral_tree, data_path = get_dataset_test_params(dataset, root_path)
     test_results = run_test(
         Args(

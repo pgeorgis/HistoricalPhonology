@@ -21,7 +21,10 @@ sys.path.insert(1, phonUtils_path.as_posix())
 
 datasets = get_dataset_names(root_path)
 
-app = FastAPI()
+app = FastAPI(
+    title="HistoricalPhonology",
+    summary="HistoricalPhonology REST API",
+)
 
 @app.get("/datasets")
 def get_datasets() -> DatasetsDto:

@@ -7,6 +7,7 @@ from typing import Iterable
 
 from histphon.constants import GENDER_TAGS, TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
+from phonUtils.phonUtils.ipaTools import verify_charset
 from phonUtils.phonUtils.segment import segment_ipa
 from phonUtils.phonUtils.syllables import syllabify
 
@@ -33,7 +34,9 @@ class Lect:
         ancestor=None,
         innovations=[],
         regions=[],
-        phones: Iterable = None,
+        vowels: Iterable = None,
+        consonants: Iterable = None,
+        tonemes: Iterable = None,
         **kwargs,
         ):
         self.name = name
@@ -58,11 +61,9 @@ class Lect:
         self.recipe = self.compile_recipe()
 
         # Phonological inventory and constraints
-        self.phones = set(phones) if phones else None
+        self.vowels, self.consonants, self.tonemes = None, None, None
+        self.phones = self.compile_phone_inventory(vowels, consonants, tonemes)
         # self.constraints = []
-        # self.vowels = []
-        # self.consonants = []
-        # self.tonemes = []
 
     def compile_stages(self):
         if self.ancestor:
@@ -160,6 +161,41 @@ class Lect:
             self.verify_reflex_segments_against_phone_inventory(result.form, warn=True)
         return result
     
+    def compile_phone_inventory(self, vowels: Iterable, consonants: Iterable, tonemes: Iterable = None):
+        """Get a set of valid phones in the lect, if specified when defining the lect."""
+        if tonemes:
+            if not consonants:
+                logger.error(f"{self.name}: tonemes specified but consonants missing!")
+                return None
+            if not vowels:
+                logger.error(f"{self.name}: tonemes specified but vowels missing!")
+                return None
+        if vowels or consonants:
+            if not consonants:
+                logger.error(f"{self.name}: vowels specified but consonants missing!")
+                return None
+            if not vowels:
+                logger.error(f"{self.name}: consonants specified but vowels missing!")
+                return None
+
+        # Skip if neither vowels nor consonants are specified
+        if not vowels and not consonants:
+            return None
+        
+        assert isinstance(vowels, Iterable)
+        self.vowels = set(vowels)
+        verify_charset(''.join(self.vowels))
+        assert isinstance(consonants, Iterable)
+        self.consonants = set(consonants)
+        verify_charset(''.join(self.consonants))
+        phones = self.vowels.union(self.consonants)
+        if tonemes:
+            assert isinstance(tonemes, Iterable)
+            self.tonemes = set(tonemes)
+            verify_charset(''.join(self.tonemes))
+            phones.update(self.tonemes)
+        return phones
+
     def verify_reflex_segments_against_phone_inventory(self, form, warn=False, **kwargs) -> set:
         """Verify that all segments of a derived reflex conform to the specified phone inventory.
         Optionally logs a warning and returns a set of the non-conforming phones."""

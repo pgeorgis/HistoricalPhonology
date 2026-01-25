@@ -1168,6 +1168,28 @@ GeneralAmericanEnglish = Dialect(
     ModernEnglish,
     name = "General American English",
     regions = [UnitedStates],
+    consonants = [
+        # Plosives
+        "p", "pʰ", "b", "t", "tʰ", "d", "k", "kʰ", "ɡ", "ʔ",
+        # Affricates
+        "ʤ", "ʧ",
+        # Fricatives
+        "f", "v", "θ", "ð", "s", "z", "ʃ", "ʒ", "h",
+        # Nasals
+        "m", "n", "n̩", "ŋ", 
+        # Liquids
+        "l", "ɫ", "ɫ̩", "ɹ", "ɾ",
+        # Glides
+        "j", "w",
+    ],
+    vowels = [
+        # Stressed monophthongs
+        "ˈæ", "ˈɑ", "ˈɔ", "ˈi", "ˈu", "ˈɪ", "ˈʊ", "ˈʌ", "ˈɛ", "ˈɝ", 
+        # Stressed diphthongs
+        "ˈaɪ̯", "ˈʌɪ̯", "ˈaʊ̯", "ˈeɪ̯", "ˈoʊ̯", "ˈɛə̯",
+        # Unstressed vowels
+        "ə", "ɚ", "i", "ɪ", "oʊ̯",
+    ]
 )
 
 CanadianEnglish = Dialect(

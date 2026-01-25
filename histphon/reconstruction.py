@@ -155,10 +155,10 @@ class Lect:
                 regions=self.regions,
                 **reflex_kwargs
             )
-        result = self.recipe(form, start_from=start_from, **kwargs)
+        result: Reflex = self.recipe(form, start_from=start_from, **kwargs)
         # Check that phones in result are valid for the target doculect
         if self.phones:
-            self.verify_reflex_segments_against_phone_inventory(result.form, warn=True)
+            self.validate_reflex_segments(result.form, warn=True)
         return result
     
     def compile_phone_inventory(self, vowels: Iterable, consonants: Iterable, tonemes: Iterable = None):
@@ -196,17 +196,17 @@ class Lect:
             phones.update(self.tonemes)
         return phones
 
-    def verify_reflex_segments_against_phone_inventory(self, form, warn=False, **kwargs) -> set:
-        """Verify that all segments of a derived reflex conform to the specified phone inventory.
+    def validate_reflex_segments(self, form, warn=False, **kwargs) -> set:
+        """Validate all segments of a derived reflex against the specified phone inventory.
         Optionally logs a warning and returns a set of the non-conforming phones."""
         if self.phones is None or len(self.phones) == 0:
-            logger.warning(f"Phone inventory for {self.name} is unspecified; cannot verify reflex segments.")
+            logger.warning(f"Phone inventory for {self.name} is unspecified; cannot validate reflex segments.")
             
         segments = segment_ipa(form, **kwargs)
         extraneous_phones = set(segment for segment in segments if segment not in self.phones)
         if len(extraneous_phones) > 0 and warn:
             extraneous_phone_str = "/" + "/, /".join(extraneous_phones) + "/"
-            logger.warning(f"Non-conforming segments of reflex /{form}/ ({self.name}): {extraneous_phone_str}")
+            logger.warning(f"Invalid {self.name} segment(s) in reflex /{form}/: {extraneous_phone_str}")
         return extraneous_phones
 
 

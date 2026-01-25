@@ -46,15 +46,18 @@ def get_dataset_lects(dataset: str) -> LectsDto:
 def get_ancestral_tree(dataset: str) -> dict:
     ancestral_tree, _ = get_dataset_test_params(dataset, root_path)
 
-    # Return the ancestral tree as JSON and strip objects of type Lect to
-    # properties except 'stages', 'innovations', and 'ancestor'
+    # Strip all fields leading to recursion issues
     def strip_lects(subtree):
         if isinstance(subtree, dict) :
-            return {key: strip_lects(value) for key, value in subtree.items()
-                    if key not in ('lect', 'name')}
+            return {
+                key: strip_lects(value) for key, value in subtree.items()
+                if key not in ('lect', 'name')
+            }
         if isinstance(subtree, Lect):
-            return {key: strip_lects(value) for key, value in subtree.__dict__.items()
-                    if key not in ('name', 'stages', 'regions', 'innovations', 'ancestor', 'recipe', 'kwargs')}
+            return {
+                key: strip_lects(value) for key, value in subtree.__dict__.items()
+                if key not in ('name', 'stages', 'regions', 'innovations', 'ancestor', 'recipe', 'kwargs')
+            }
         return subtree
 
     tree = strip_lects(ancestral_tree)

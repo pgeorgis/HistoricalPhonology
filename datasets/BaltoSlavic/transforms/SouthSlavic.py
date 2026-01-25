@@ -1,8 +1,8 @@
 import re
 
-from transforms.CommonSlavic import (CommonSlavic, TransformYers,
+from datasets.BaltoSlavic.transforms.CommonSlavic import (CommonSlavic, TransformYers,
                                      slavic_devoice_dict)
-from transforms.regions import Croatia, Serbia
+from datasets.BaltoSlavic.transforms.regions import Croatia, Serbia
 
 from histphon.constants import CONSONANTS
 from histphon.reconstruction import Dialect, Lect

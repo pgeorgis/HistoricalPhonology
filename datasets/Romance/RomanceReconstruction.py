@@ -3,15 +3,15 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese
-from transforms.GalloRomance import (OldFrench, MiddleFrench, ModernFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal,
+from datasets.Romance.transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese
+from datasets.Romance.transforms.GalloRomance import (OldFrench, MiddleFrench, ModernFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal,
                                      Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
                                      Romansch, Ladin, Friulian)
-from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
-from transforms.ItaloDalmatian import Italian, Corsican, Gallurese, Sassarese, Neapolitan, Sicilian, Dalmatian
-from transforms.ItaloWesternRomance import Venetian, Bellunese
-from transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
-from transforms.Sardinian import Nuorese, Logudorese, Campidanese
+from datasets.Romance.transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
+from datasets.Romance.transforms.ItaloDalmatian import Italian, Corsican, Gallurese, Sassarese, Neapolitan, Sicilian, Dalmatian
+from datasets.Romance.transforms.ItaloWesternRomance import Venetian, Bellunese
+from datasets.Romance.transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
+from datasets.Romance.transforms.Sardinian import Nuorese, Logudorese, Campidanese
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 

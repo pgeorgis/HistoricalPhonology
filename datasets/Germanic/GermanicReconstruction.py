@@ -3,21 +3,21 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.EarlyGermanic import ProtoNorthWestGermanic, ProtoWestGermanic
-from transforms.EastGermanic import Gothic
-from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
-from transforms.NorthGermanic.EastScandinavian import (OldSwedish, Swedish, Elfdalian, Bokmal, Danish,
+from datasets.Germanic.transforms.EarlyGermanic import ProtoNorthWestGermanic, ProtoWestGermanic
+from datasets.Germanic.transforms.EastGermanic import Gothic
+from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
+from datasets.Germanic.transforms.NorthGermanic.EastScandinavian import (OldSwedish, Swedish, Elfdalian, Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
-from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
-from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
-from transforms.Ingvaeonic.LowGerman import OldSaxon, MiddleLowGerman, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
-from transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
-from transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
-from transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
-from transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
-from transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish, UpperSaxon
-from transforms.HighGerman.HighFranconian import StandardGerman, EastFranconian
-from transforms.HighGerman.UpperGerman import Bavarian, Swabian, Alsatian, SwissGerman
+from datasets.Germanic.transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
+from datasets.Germanic.transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
+from datasets.Germanic.transforms.Ingvaeonic.LowGerman import OldSaxon, MiddleLowGerman, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
+from datasets.Germanic.transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
+from datasets.Germanic.transforms.HighGerman.HighGerman import OldUpperGerman, MiddleHighGerman
+from datasets.Germanic.transforms.HighGerman.CentralFranconian import Luxembourgish, Ripuarian
+from datasets.Germanic.transforms.HighGerman.RhineFranconian import Hessian, PalatineGerman, PennsylvaniaGerman
+from datasets.Germanic.transforms.HighGerman.EastCentralGerman import Wymysorys, Yiddish, UpperSaxon
+from datasets.Germanic.transforms.HighGerman.HighFranconian import StandardGerman, EastFranconian
+from datasets.Germanic.transforms.HighGerman.UpperGerman import Bavarian, Swabian, Alsatian, SwissGerman
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 

@@ -8,4 +8,5 @@ pytest==7.2.0
 scipy>=1.7.3
 sklearn==0.0
 
-jsonpickle~=4.1.1
+fastapi[standard]==0.128.0
+uvicorn~=0.40.0

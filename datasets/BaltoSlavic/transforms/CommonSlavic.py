@@ -1,7 +1,7 @@
 import re
 
-from transforms.ProtoBaltoSlavic import HavliksLaw, ProtoSlavic
-from transforms.regions import LechiticSorbian, NorthSlavic
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import HavliksLaw, ProtoSlavic
+from datasets.BaltoSlavic.transforms.regions import LechiticSorbian, NorthSlavic
 
 from histphon.constants import VOICED_CONSONANTS
 from histphon.reconstruction import Lect

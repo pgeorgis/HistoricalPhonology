@@ -1,11 +1,12 @@
 import argparse
+import dataclasses
 import logging
 import os
 import re
 from collections import defaultdict
+from enum import Enum
 
 import editdistance
-import jsonpickle
 
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
@@ -130,8 +131,9 @@ class ReconstructionFile:
     def test(self, tips, log_outdir=None, **kwargs):
         if log_outdir is None:
             log_outdir = os.path.join(os.path.dirname(self.file), 'test')
+        results = {}
         for lect_name, lect in tips.items():
-            test_forms(
+            raw_traces = test_forms(
                 lect_name,
                 lect,
                 test_data=self.content,
@@ -139,6 +141,8 @@ class ReconstructionFile:
                 log_outdir=log_outdir,
                 **kwargs
             )
+            results[lect_name] = raw_traces
+        return results
 
 
 def test_forms(lect_name,
@@ -150,18 +154,22 @@ def test_forms(lect_name,
                trace_only_simplest_alternative=False,
                warn_unused=False,
                list_incorrect=True,
-               dist_func=levenshtein_distance
+               dist_func=levenshtein_distance,
+               log_to_file=True,
                ):
     lect_label = re.sub(' ', '', lect_name)
-    lect_log_outdir = os.path.join(log_outdir, lect_label)
-    os.makedirs(lect_log_outdir, exist_ok=True)
+    if log_to_file:
+        lect_log_outdir = os.path.join(log_outdir, lect_label)
+        os.makedirs(lect_log_outdir, exist_ok=True)
     n_ancestors = len(ancestors)               
     ref_langs = set(l for entry in test_data for l in test_data[entry])
     if lect_name not in ref_langs:
         logger.warning(f'No references found for {lect_name}! Skipping.')
-        return
+        return {}
 
     incorrect_list = []
+    raw_traces = defaultdict(lambda: {})
+
     for ancestor in ancestors:
         correct = []
         correct_from_ancestor = defaultdict(lambda: defaultdict(lambda: []))
@@ -274,7 +282,6 @@ def test_forms(lect_name,
         header += f'\nVowels: {", ".join(sorted(list(vowels)))}'
 
         # Assemble traces
-        raw_traces = defaultdict(lambda: {})
         traces = defaultdict(lambda: {})
         for entry in incorrect:
             concept = entry["concept"]
@@ -368,6 +375,8 @@ def test_forms(lect_name,
                     logger.warning(f'Transform "{rule}" is not used by any word form.')
 
         # Write traces to log files
+        if not log_to_file:
+            continue
         for ancestor in traces:
             if len(traces[ancestor]) == 0:
                 continue
@@ -379,10 +388,9 @@ def test_forms(lect_name,
             log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
             with open(log_file, 'w') as f:
                 f.write(log_content)
-            json_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.json')
-            with open(json_file, 'w', encoding='utf-8') as f:
-                f.write(jsonpickle.encode(raw_traces[ancestor]))
 
+    if not log_to_file:
+        return raw_traces
     if list_incorrect:
         # Assemble a file containing a list of incorrectly derived forms
         incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
@@ -399,9 +407,30 @@ def test_forms(lect_name,
                 "distance",
             ]))
             f.write(f"\n{incorrect_list_content}")
+    return raw_traces
 
 
-def parse_args(default_file):
+class Do(Enum):
+    TEST = 'test'
+    GENERATE = 'generate'
+
+
+@dataclasses.dataclass
+class Args:
+    langs: list[str] | None = None
+    group: str | None = None
+    file: str = ''
+    ancestor: str | None = None
+    words: list[str] | None = None
+    do: Do = 'test'
+    exclude_irregular: bool = False
+    exclude_loanwords: bool = False
+    warn_unused: bool = False
+    sep: str = ','
+    log_to_file: bool = True
+
+
+def parse_args(default_file) -> Args:
     parser = argparse.ArgumentParser()
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-g','--group', default=None, nargs='+', help='Subgroup of daughter languages to reconstruct')
@@ -413,11 +442,12 @@ def parse_args(default_file):
     parser.add_argument('--exclude_loanwords', action='store_true', dest='exclude_loanwords', help='Exclude known loanwords from tests')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
     parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.add_argument('--log_to_file', default=True, action='store_true', dest='log_to_file', help='Log to file')
     parser.set_defaults(warn_unused=False, exclude_irregular=False, exclude_loanwords=False)
     args = parser.parse_args()
     return args
 
-def get_lects(args, ancestral_tree):
+def get_lects(args: Args, ancestral_tree):
     ancestors, tips, groups = parse_ancestral_tree(ancestral_tree)
     if args.group is not None:
         filtered_groups = {
@@ -515,7 +545,7 @@ def derive_forms(args, ancestral_tree):
         print('\n')
     exit()
 
-def run_test(args, ancestral_tree, outdir=""):
+def run_test(args: Args, ancestral_tree, outdir=""):
     if args.words is not None:
         derive_forms(args, ancestral_tree)
 
@@ -528,10 +558,11 @@ def run_test(args, ancestral_tree, outdir=""):
             exclude_irregular=args.exclude_irregular,
             exclude_loanwords=args.exclude_loanwords,
         )
-        reconstruction_file.test(
+        return reconstruction_file.test(
             tips,
             warn_unused=args.warn_unused,
             log_outdir=outdir,
+            log_to_file=args.log_to_file,
         )
 
     else:

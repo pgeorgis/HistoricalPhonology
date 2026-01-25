@@ -1,9 +1,9 @@
 import re
 
-from transforms.CommonSlavic import (CommonSlavic,
+from datasets.BaltoSlavic.transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
                                      TransformYers)
-from transforms.regions import LechiticSorbian, NorthSlavic
+from datasets.BaltoSlavic.transforms.regions import LechiticSorbian, NorthSlavic
 
 from histphon.constants import ADJECTIVE_TAG, NOUN_TAG, VERB_TAG
 from histphon.reconstruction import Lect

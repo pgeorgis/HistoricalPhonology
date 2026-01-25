@@ -1,9 +1,9 @@
 import re
 
-from transforms.CommonSlavic import (CommonSlavic,
+from datasets.BaltoSlavic.transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
                                      TransformYers)
-from transforms.regions import NortheastSlavic, NorthSlavic
+from datasets.BaltoSlavic.transforms.regions import NortheastSlavic, NorthSlavic
 
 from histphon.constants import VERB_TAG
 from histphon.reconstruction import Lect

@@ -32,6 +32,7 @@ class Lect:
         ancestor=None,
         innovations=[],
         regions=[],
+        dialects=[],
         **kwargs,
         ):
         self.name = name
@@ -46,6 +47,10 @@ class Lect:
         # Any regions a Lect is initialized with will be passed to all ancestral stages to generate a region-specific recipe
         self.regions = set(regions)
         self.compile_regions()
+
+        # Store information about dialects
+        self.macrolect = None
+        self.dialects = set(dialects)
 
         # Innovations: list of additional sound change transformations (functions) to apply,
         # specific to this lect, after inheriting ancestors' sound changes
@@ -88,16 +93,23 @@ class Lect:
                     kwargs['regions'].update(self.regions)
                 else:
                     kwargs = {'regions': stage.regions.union(self.regions)}
-                components.append((stage.name, transform, kwargs))
+                components.append((stage, transform, kwargs))
 
         # Chain component functions into a single "recipe" of sound changes for the lect
         def recipe(form, components, start_from=None, **kwargs):
             starting_point_found = False
-            all_stages = [stage for stage, _, _ in components]
+            all_stages = [stage.name for stage, _, _ in components]
             if start_from is not None and start_from not in all_stages:
-                # If starting point lect is not listed as one of the stages
-                # assume all stages are to be used and default to no explicit starting point
-                start_from = None
+                # First check if start_from is a macrolect of an ancestral dialect
+                # e.g. "Old English" when the more precise ancestor is "Anglian Old English"
+                macrolect_stages = {stage.macrolect.name: stage for stage, _, _ in components if stage.macrolect}
+                if start_from in macrolect_stages:
+                    # Replace start_from with macrolect name if this is found instead
+                    start_from = macrolect_stages[start_from].name       
+                else:
+                    # If starting point lect is not listed as one of the stages
+                    # assume all stages are to be used and default to no explicit starting point
+                    start_from = None
             
             # Initialize simulated form to undergo omitted earlier stages
             simulated_etymon = form.etymon
@@ -127,14 +139,14 @@ class Lect:
             for stage, transform, args in components:
                 if start_from is not None and not starting_point_found:
                     form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
-                    stage_transforms_inherited.add((stage, transform))
-                elif start_from is None or (starting_point_found and stage != start_from):
+                    stage_transforms_inherited.add((stage.name, transform))
+                elif start_from is None or (starting_point_found and stage.name != start_from):
                     form = transform(form, **args, **kwargs)
-                if start_from is not None and stage == start_from:
+                if start_from is not None and stage.name == start_from:
                     starting_point_found = True
-                    if (stage, transform) not in stage_transforms_inherited:
+                    if (stage.name, transform) not in stage_transforms_inherited:
                         form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
-                        stage_transforms_inherited.add((stage, transform))
+                        stage_transforms_inherited.add((stage.name, transform))
             return form
 
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
@@ -171,6 +183,8 @@ class Dialect(Lect):
             regions=regions if regions else other_lect.regions,
             **kwargs
         )
+        other_lect.dialects.add(self)
+        self.macrolect = other_lect
 
 
 class Reflex:

@@ -8,7 +8,7 @@ from transforms.EastGermanic import Gothic
 from transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
 from transforms.NorthGermanic.EastScandinavian import (OldSwedish, Swedish, Elfdalian, Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
-from transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, StandardSouthernBritishEnglish, GeneralAustralianEnglish, GeneralAmericanEnglish, HibernoEnglish, Scots
+from transforms.Ingvaeonic.English import WestSaxonOldEnglish, MiddleEnglish, StandardSouthernBritishEnglish, GeneralAustralianEnglish, GeneralAmericanEnglish, HibernoEnglish, Scots
 from transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
 from transforms.Ingvaeonic.LowGerman import OldSaxon, MiddleLowGerman, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
 from transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
@@ -80,7 +80,7 @@ ancestral_tree = {
                     'descendants': {
                         'English': {
                             'name': 'Old English',
-                            'lect': OldEnglish,
+                            'lect': WestSaxonOldEnglish,
                             'descendants': {
                                 'name': 'Middle English',
                                 'lect': MiddleEnglish,

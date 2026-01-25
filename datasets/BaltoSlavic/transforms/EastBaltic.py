@@ -3,7 +3,7 @@ import re
 from datasets.BaltoSlavic.transforms.CommonSlavic import \
     RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
-from histphon.constants import VERB_TAG, VOWELS
+from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
 from histphon.reconstruction import Lect
 from phonUtils.phonUtils.phonTransforms import shiftAccent, shiftStress
 
@@ -55,8 +55,8 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
         description='/tl, dl/ > /kl, ɡl/'
     )
     
-    # /VNS/ > /VːS/
-    word.sub(rf'([{VOWELS}])[nɲ](ˀ?)s', r'\1ː\2s', description='/VNS/ > /VːS/')
+    # /VNS/ > /ṼːS/
+    word.sub(rf'([{VOWELS}])[nɲ](ˀ?)s', r'\1̃ː\2s', description='Vowel nasalization: /VNS/ > /ṼːS/')
 
     # Accented /ai̯/ > /ɛi̯/ > /iə̯/
     word.sub(r'a([̀́̌̂])i̯', r'ɛ\1i̯', description='/ai̯/ > /ɛi̯/')
@@ -70,7 +70,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     if not re.search('[̂̌́]', word.form):
         if VERB_TAG in word.pos:
             if 'ˀ' in word.form:
-                word.sub(rf'([{VOWELS}]ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̂\2ti', description='Unaccented verbs acquire falling pitch on final acute syllable of stem')
+                word.sub(rf'([{VOWELS}]̃?ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̂\2ti', description='Unaccented verbs acquire falling pitch on final acute syllable of stem')
             else:
                 word.sub(rf'([{VOWELS}]ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̌\2ti', description='Unaccented verbs acquire rising pitch on final syllable of stem')
         else:
@@ -89,6 +89,13 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     word.sub('ˀ', '', 'Acute glottalization lost')
 
     word.sub('e(?![̂̌]?ː|[̂̌]?.̯)', 'ɛ', description='Short /e/ > /ɛ/')
+
+    # /oː/ > /uə̯/
+    word.sub(r'o([̀́̌̂])ː', r'u\1ə̯', description='/oː/ > /uə̯/')
+
+    # /aː/ > /oː/
+    word.sub(rf'a([^̂̃{CONSONANTS}{VOWELS}]*?)ː', r'o\1ː', description='/aː/ > /oː/')
+    
     # Accented /a, ɛ, o/ lengthen
     word.sub(rf'([aeɛo][̀́̌̂])(?!ː|.̯)', r'\1ː', exception=['a[̀́̌̂]?ːs$', rf'[aeɛo]̌ː?[nmrl][^ˈ{VOWELS}]'], description='Accented /a, e, ɛ, o/ lengthen')
 
@@ -103,12 +110,6 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
         description='Pitch accents neutralize to stress accent on short vowels'
     )
 
-    # /oː/ > /uə̯/
-    word.sub(r'o([̀́̌̂])ː', r'u\1ə̯', description='/oː/ > /uə̯/')
-
-    # /aː/ > /oː/
-    # word.sub(r'a([̀́̌̂])ː', r'o\1ː', description='/aː/ > /oː/')
-    
     # /ia/ > /ɛ/
     word.sub('ia', 'ɛ')
 
@@ -129,13 +130,14 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     # Set regressive palatalization assimilation rule
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
+        exception=[fr'[kɡ]ʲ(?=[{CONSONANTS}])'],
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
     )
     
     # Vowel reduction
     word.multisub(
-        patterns=['i(?!ː|[̂̌]?.̯|[̂̌])', 'u(?!ː|[̂̌]?.̯)', 'e(?![̂̌]?ː)', fr'a(?![ː̂]|̌ː)'],
+        patterns=['i(?![̂̌]?[ː̃]|[̂̌]?.̯|[̂̌])', 'u(?![̂̌]?[ː̃]|[̂̌]?.̯)', 'e(?![̂̌]?[̂̌]?ː|̃)', fr'a(?![̂̌]?[ː̂]|̌ː|̃)'],
         # NB: /a/ does not reduce in acute syllables or diphthongs (/á(u)/ but does in circumflex diphthongs /aũ/
         repls=['ɪ', 'ʊ', 'ɛ', 'ɐ'],
         description='Short /i, u, e, a/ laxen to /ɪ, ʊ, ɛ, ɐ/'
@@ -143,6 +145,9 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
     
     # /ɛː/ lowers to /æː/
     word.sub('ɛ(?=[̂̌]?ː)', 'æ', description='/ɛː/ lowers to /æː/')
+    
+    # Loss of nasal vowels
+    word.sub('̃', '', description='Loss of nasal vowels')
     
     # /ʧʲ, ʃʲ, ʒʲ/ > [ʨ, ɕ, ʑ]
     word.multisub(

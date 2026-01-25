@@ -38,8 +38,8 @@ def toOldFrankish(word, **kwargs):
     word.sub(rf'([{VOWELS}̯ː])h(?=[{VOWELS}])', r'\1', description='Elision of intervocalic /h/')
     # Hiatus resolution
     word.multisub(
-        patterns=['ɑɑ'],
-        repls=['ɑː'],
+        patterns=['ɑɑ', 'eɑ'],
+        repls=['ɑː', 'iɑ'],
         description='Hiatus resolution'
     )
 

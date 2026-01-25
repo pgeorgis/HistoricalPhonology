@@ -2,7 +2,7 @@ from datasets.Germanic.transforms.regions import (CentralGermany, EastScandinavi
                                                   NorthSea, Scandinavia,
                                                   UpperGermany)
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, FEMININE_TAG, FRICATIVES,
-                                NASALS, NEUTER_TAG, NOUN_TAG, NUMERAL_TAG,
+                                MASCULINE_TAG, NASALS, NEUTER_TAG, NOUN_TAG, NUMERAL_TAG,
                                 OBSTRUENTS, PRONOUN_TAG, VERB_TAG, VOWELS)
 from histphon.reconstruction import Lect
 
@@ -12,8 +12,8 @@ def toNorthwestGermanic(word, **kwargs):
 
     # Relic of Verner's Law:
     # /s/ > /z/ when non-initial and stem-final, preceding inflectional suffix
-    # needed here for <EAR> in North and West Germanic
-    word.sub('(?<=[ː̯])s(?=ɔːː$)', 'z', description="Verner's Law: /s/ > /z/ when non-initial and stem-final, preceding inflectional suffix")
+    # needed here for EAR <ˈɑu̯sɔːː> and DRY <θˈursuz> in North and West Germanic
+    word.sub('(?<=[ː̯r])s(?=ɔːː|uz$)', 'z', description="Verner's Law: /s/ > /z/ when non-initial and stem-final, preceding inflectional suffix")
 
     # /a/-mutation: stressed /u/ is lowered to /o/ when a non-high vowel follows in the next syllable
     exceptions = [rf'o[{NASALS}][{CONSONANTS}]', rf'o[{CONSONANTS}]*j', 'ow']
@@ -76,13 +76,6 @@ def toWestGermanic(word, **kwargs):
     if ADJECTIVE_TAG in word.pos:
         word.sub(fr'(z|(?<=[ptkfɸθ])s)$', '', description='Loss of word final /-z/ suffix')
         word.sub('ijɑ$', 'iː', description='Adjectival /-ijɑ/ suffix > /-iː/')
-        # <þursuz> /θˈursuz/ 'dry' > /þurʀī/
-        word.add_irregularity(
-            etyma=['θˈursuz'],
-            patterns=['su$'],
-            repls=['ʀiː'],
-            description="<þursuz> /θˈursuz/ 'dry' > /þurʀī/"
-        )
     elif NOUN_TAG in word.pos:
         word.sub(rf'z$', r'', description='Loss of /-z/ suffix')
         word.sub('(?<=[ptkfɸθ])s$', r'', 'Loss of /-z/~/-s/ suffix')
@@ -185,6 +178,15 @@ def toWestGermanic(word, **kwargs):
     # Final /Cw/ > /Co/
     word.sub(rf'([{CONSONANTS}][̥̊]*)w$', r'\1o', description='Final /Cw/ > /Co/')
 
+    # Gender changes
+    # Feminine > masculine
+    word.change_gender(
+        FEMININE_TAG, MASCULINE_TAG,
+        etyma=[
+            "stˈernɔ̃ː", # STAR
+        ]
+    )
+
     return word
 
 def toLateWestGermanic(word, **kwargs):
@@ -192,23 +194,24 @@ def toLateWestGermanic(word, **kwargs):
 
     # /e/ raises to /i/ before /k/ (cf. "I", "thick")
     # but seemingly not before other velars
-    if word.in_region(Netherlands):
-        word.sub('e(?=k|xʷ)', 'i', uncertain=True, description='/e/ raises to /i/ before velars')
-    else:
-        word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
+    word.sub('e(?=k)', 'i', uncertain=True, description='/e/ raises to /i/ before /k/')
 
-    # /Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷo, Cʷɔ/
+    # /CʷeB, CʷɛB/ sequences > to /CuB/
     word.multisub(
-        patterns=[r'(?!^)ʷ(ˈ)?e(?!r)', r'(?!^)ʷ(ˈ)?ɛ(?!r)'],
-        repls=[r'ʷ\1u', r'ʷ\1u'],
-        description='/Cʷe, Cʷɛ/ sequences round mid-vowel to /Cʷu/'
+        patterns=[r'(?!^)ʷ(ˈ)?e(?=[mbpfvw])', r'(?!^)ʷ(ˈ)?ɛ(?=[mbpfvw])'],
+        repls=[r'\1u', r'\1u'],
+        description='/CʷeB, CʷɛB/ sequences > to /CuB/'
     )
-    # Labialized velars (except /xʷ/, which merges with /h/) merge with plain velars
+    # Labialized velars (except /xʷ/, which later merges with /h/) merge with plain velars
+    # however, before stressed vowel > /kw/
     word.multisub(
-        patterns=['ŋʷ', r'([kɡ])([kɡ])?ʷ'],
-        repls=['ŋ', r'\1\2'],
+        patterns=['ŋʷ', r'([kɡ])([kɡ])?ʷ(?!ˈ)',  r'([kɡ])([kɡ])?ʷ'],
+        repls=['ŋ', r'\1\2', r'\1\2w'],
         description='Labialized velars merge with plain velars'
     )
+    # Posttonic and postvocalic /xʷ/ > /w~u̯/
+    # coalesces with preceding /e/ to /eu̯/ (e.g. WHEEL)
+    word.sub(fr'(ˈ.*[{VOWELS}[ː]?)xʷ(?=l)', r'\1u̯', description='Posttonic and postvocalic /xʷ/ > /w~u̯/')
 
     # -ōn/-ān verb infinitive endings merge to -ōn
     if word.is_pos(VERB_TAG):

@@ -20,10 +20,18 @@ Norway = Region('Norway', macroregions=[WestScandinavia, ContinentalScandinavia]
 # BRITAIN AND ITS OVERSEAS COLONIES
 NorthSea = Region('North Sea')
 Britain = Region('Britain', macroregions=[NorthSea])
-Anglia = Region('Anglia', macroregions=[Britain])
 Scotland = Region('Scotland', macroregions=[Britain])
-America = Region('America', macroregions=[Anglia])
-Canada = Region('Canada', macroregions=[America])
+Ireland = Region('Ireland', macroregions=[Britain])
+Wales = Region('Wales', macroregions=[Britain])
+England = Region('England', macroregions=[Britain])
+NorthEngland = Region('North England', macroregions=[England])
+SouthEngland = Region('South England', macroregions=[England])
+Anglia = Region('Anglia', macroregions=[SouthEngland])
+NorthAmerica = Region('America', macroregions=[Anglia])
+UnitedStates = Region('United States', macroregions=[NorthAmerica])
+Canada = Region('Canada', macroregions=[NorthAmerica])
+Oceania = Region('Australia', macroregions=[Anglia])
+Australia = Region('Australia', macroregions=[Oceania])
 
 # CONTINENTAL WESTERN EUROPE
 # Netherlands
@@ -72,4 +80,4 @@ Frisia = Region('Frisia', macroregions=[NorthSea])
 NorthFrisia = Region('North Frisia', macroregions=[Frisia, Scandinavia])
 NorthFrisianIslands = Region('North Frisian Islands', macroregions=[NorthFrisia])
 EastFrisia = Region('East Frisia', macroregions=[Frisia, NorthernLowerGermany])
-WestFrisia = Region('West Frisia', macroregions=[Frisia, Netherlands])
+WestFrisia = Region('West Frisia', macroregions=[Frisia])

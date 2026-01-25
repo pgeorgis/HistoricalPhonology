@@ -569,9 +569,7 @@ class Reflex:
     def add_irregularity(self, etyma, patterns, repls, description=None, **kwargs):
         """Add an irregular sound change that applies to only specific words"""
         if self.etymon in etyma:
-            if description:
-                description = f'Irregularity (/{self.etymon}/): ' + description
-            else:
+            if not description:
                 pattern_str = ','.join(patterns)
                 repl_str = ','.join(repls)
                 description = f'Irregularity (/{self.etymon}/): /{pattern_str}/ > /{repl_str}/'
@@ -630,8 +628,9 @@ class Reflex:
     def update_regions(self, add_regions=None, remove_regions=None):
         if add_regions:
             self.regions.update(add_regions)
+            self.regions.update(set(region.name for region in add_regions if isinstance(region, Region)))
         if remove_regions:
-            self.regions = self.regions - set(remove_regions)
+            self.regions = self.regions - set(remove_regions) - set(region.name for region in remove_regions if isinstance(region, Region))
 
     def in_region(self, *regions):
         regions_check = set(region.name if isinstance(region, Region) else region for region in regions)

@@ -8,7 +8,7 @@ from datasets.Germanic.transforms.EastGermanic import Gothic
 from datasets.Germanic.transforms.NorthGermanic.WestScandinavian import OldWestNorse, Icelandic, Faroese, OldNorwegian, Nynorsk
 from datasets.Germanic.transforms.NorthGermanic.EastScandinavian import (OldSwedish, Swedish, Elfdalian, Bokmal, Danish,
                                                        SouthJutlandic, WestJutlandic, EastJutlandic)
-from datasets.Germanic.transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, ModernEnglish, AmericanEnglish, Scots
+from datasets.Germanic.transforms.Ingvaeonic.English import OldEnglish, MiddleEnglish, StandardSouthernBritishEnglish, GeneralAustralianEnglish, GeneralAmericanEnglish, HibernoEnglish, Scots
 from datasets.Germanic.transforms.Ingvaeonic.Frisian import OldFrisian, WestFrisian, InsularNorthFrisian, MainlandNorthFrisian, SaterlandFrisian
 from datasets.Germanic.transforms.Ingvaeonic.LowGerman import OldSaxon, MiddleLowGerman, EastFrisianLowSaxon, NorthernLowSaxon, Westphalian, Eastphalian, EastLowGerman
 from datasets.Germanic.transforms.LowFranconian import OldFrankish, OldDutch, MiddleDutch, ModernDutch, Afrikaans, Zeelandic, WestFlemish, Limburgish, LowRhenish
@@ -85,8 +85,10 @@ ancestral_tree = {
                                 'name': 'Middle English',
                                 'lect': MiddleEnglish,
                                 'descendants': {
-                                    'English': ModernEnglish,
-                                    'American English': AmericanEnglish,
+                                    'Standard Southern British English': StandardSouthernBritishEnglish,
+                                    'Australian English': GeneralAustralianEnglish,
+                                    'American English': GeneralAmericanEnglish,
+                                    'Hiberno-English': HibernoEnglish,
                                     'Scots': Scots,
                                 }
                             }

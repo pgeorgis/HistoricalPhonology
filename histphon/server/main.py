@@ -5,18 +5,18 @@ from pathlib import Path
 from fastapi.params import Query
 from fastapi import FastAPI
 
-from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto
-from histphon.server.mapper import map_raw_traces_to_dto
-from histphon.server.utils import get_dataset_names, get_dataset_test_params
-from histphon.test_reconstruction import run_test, Args
-
 file_dir = Path(os.path.dirname(os.path.abspath(__file__)))
 root_path = file_dir.parent.parent.resolve()
 sys.path.insert(0, root_path.as_posix())
 
 phonUtils_path = (root_path / "phonUtils").resolve()
 sys.path.insert(1, phonUtils_path.as_posix())
+
+from histphon.reconstruction import Lect
+from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto
+from histphon.server.mapper import map_raw_traces_to_dto
+from histphon.server.utils import get_dataset_names, get_dataset_test_params
+from histphon.test_reconstruction import run_test, Args
 
 
 datasets = get_dataset_names(root_path)

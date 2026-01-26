@@ -24,6 +24,7 @@ datasets = get_dataset_names(root_path)
 app = FastAPI(
     title="HistoricalPhonology",
     summary="HistoricalPhonology REST API",
+    root_path="/api"
 )
 
 @app.get("/datasets")

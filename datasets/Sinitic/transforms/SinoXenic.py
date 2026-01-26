@@ -36,7 +36,7 @@ def MC2Japanese(word, reading='KAN', **kwargs):
     word.sub_syl('[mnŋɲ]$', 'ɴ', syl_type='CLOSED', description='Syllable-final nasals neutralized to /ɴ/')
     
     # EMC /p/ > /ɸ/, except after nasals (and /Q/ TODO)
-    word.sub('(?<![mnŋɲɴ])p̚?', 'ɸ')
+    word.sub('(?<![mnŋɲɴ])p̚?', 'ɸ', description='EMC /p/ > /ɸ/, except after nasals')
     
     # Kan-on: EMC /t, d, ʈ, ɖ/ > /t/
     # Go-on: EMC /t, ʈ/ > /t/, /d, ɖ/ > /d/

@@ -9,7 +9,7 @@ import editdistance
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
                                 TRANSCRIPTION_SEP_CH)
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Reflex
 from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.phonUtils.segment import segment_is_vowel, segment_ipa
@@ -196,7 +196,7 @@ def test_forms(lect_name,
                         consonants.add(phone)
                 if hyp in phonRefs:
                     orthRef = orthRefs[phonRefs.index(hyp)]
-                    nChanges = reflex.getNchanges()
+                    nChanges = reflex.n_changes
                     correct_entry = {
                         "concept": concept,
                         "ancestor": ancestor,
@@ -486,7 +486,7 @@ def derive_forms(args, ancestral_tree):
     for word in args.words:
         for lect_label, lect in tips.items():
             s = ''
-            reflex = lect.reflex(word, start_from=args.ancestor)
+            reflex: Reflex = lect.reflex(word, start_from=args.ancestor)
             if args.ancestor is None:
                 ancestor_label = list(ancestors.keys())[0]
             else:

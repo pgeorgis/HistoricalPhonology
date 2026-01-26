@@ -53,7 +53,7 @@ def toEastSlavic(word, regions=[], **kwargs):
     # Set regressive palatalization assimilation rule
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
-        immediate=False,
+        immediate=True,
         exception=[
             '[pbkɡ][̥̊]?ʲ[rnm]ʲ',
             '[pbm][̥̊]?ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]',
@@ -324,7 +324,7 @@ def toUkrainian(word, **kwargs):
 
     # End of automatic palatalization before front vowels except /i/
     word.end_rule('palatalization')
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before /i/')
+    word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', priority=0, description='Palatalization before /i/')
     word.end_rule('regressive palatalization assimilation')
     #word.end_rule('Ruthenian regressive palatalization assimilation')
     word.set_rule(patterns=['sʲʧ'], repls=['ʃʧ'], description='Palatal assimilation: /sʲʧ/ > /ʃʧ/')

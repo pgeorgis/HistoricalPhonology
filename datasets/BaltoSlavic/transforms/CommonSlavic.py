@@ -188,7 +188,7 @@ def AccentualParadigm(form):
 
 def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.set_stage('Common Slavic', add_regions=regions)
-    word.accent = AccentualParadigm(word.form)
+    word.set_property("accent", AccentualParadigm(word.form), inheritable=True)
 
     # Acute accent glottalization becomes rising pitch
     word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
@@ -221,7 +221,7 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
 
     # Set regressive voicing assimilation constraint
     # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
-    word.devoice_dict = slavic_devoice_dict
+    word.set_property("devoice_dict", slavic_devoice_dict, inheritable=True)
     word.set_rule(
         func=SlavicRegressiveVoicingAssimilation,
         immediate=True,

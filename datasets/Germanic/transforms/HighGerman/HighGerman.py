@@ -162,6 +162,9 @@ def toOldHighGerman(word, **kwargs):
     if word.in_region(UpperGermany) and not word.in_region(CentralGermany):
         # Upper German (Bavarian + Alemannic): u > ü blocked if followed by velar
         highGermanUmlautExceptions.append('y[ɣɡk]')
+    if word.in_region(UpperGermany):
+        # Upper German: /ou/ does not undergo umlaut before labials (except /m/)
+        highGermanUmlautExceptions.append('øy̯[pbfvʋw]')
     word.set_rule(
         patterns=[rf'ɑ(?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',
                   rf'[ɔo](?=ː?[{CONSONANTS}̻]*(i(?!̯)|j))',

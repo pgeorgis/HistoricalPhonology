@@ -12,14 +12,6 @@ from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 def toSouthSlavic(word, **kwargs):
     word.set_stage('South Slavic')
 
-    # Try to access accent attribute of word, if not there then set to ""
-    try:
-        word.accent = word.accent
-    except AttributeError:
-        word.accent = ""
-    #word.accent = getattr(word, 'accent', "") # TODO required for Old Church Slavonic starting point
-    word.devoice_dict = getattr(word, 'devoice_dict', slavic_devoice_dict) # TODO required for Old Church Slavonic starting point
-
     # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
         word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/')
@@ -92,14 +84,6 @@ def toSouthSlavic(word, **kwargs):
 def toSoutheastSlavic(word, **kwargs):
     word.set_stage('Southeast Slavic')
 
-    # Try to access accent attribute of word, if not there then set to ""
-    try:
-        word.accent = word.accent
-    except AttributeError:
-        word.accent = ""
-    #word.accent = getattr(word, 'accent', "") # TODO required for Old Church Slavonic starting point
-    word.devoice_dict = getattr(word, 'devoice_dict', slavic_devoice_dict) # TODO required for Old Church Slavonic starting point
-
     # Pitch accent shifts to second syllable in circumflex/short accented words ending in /e, o/ (neuter words?)
     if word.accent in ('CIRCUMFLEX', 'SHORT') and re.search('[eo]$', word.form): # long falling pitch
         word.sub_nsyl(r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'\1\2̂\4', n_syl=2, op='>=',
@@ -124,14 +108,6 @@ def toSoutheastSlavic(word, **kwargs):
 
     # Initial /je/ > /e/
     word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ > /e/')
-
-    # Final devoicing
-    word.set_rule(
-        func=finalDevoicing,
-        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'],
-        devoice_dict=word.devoice_dict,
-        description='Final obstruent devoicing'
-    )
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     # /ɤ/ between plain consonants, /e/ between palatal(ized)
@@ -159,6 +135,14 @@ def toSoutheastSlavic(word, **kwargs):
 
 def toBulgarian(word, **kwargs):
     word.set_stage('Bulgarian')
+
+    # Final devoicing
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing'
+    )
 
     # Strong yers /ĭ, ŭ/ > /ɤ~e/
     # type='ALL' because weak yers were already lost
@@ -212,6 +196,14 @@ def toBulgarian(word, **kwargs):
 
 def toMacedonian(word, **kwargs):
     word.set_stage('Macedonian')
+
+    # Final devoicing
+    word.set_rule(
+        func=finalDevoicing,
+        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'],
+        devoice_dict=word.devoice_dict,
+        description='Final obstruent devoicing'
+    )
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[r'([^aæeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaæeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')

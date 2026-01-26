@@ -118,7 +118,7 @@ LIVE	Proto-Slavic	živěti	ʒivɛːti	живее	ʒˈivɛɛ	ʒˈivɛti	2
 ONE	Old Church Slavonic	единъ	jɛdˈin	еден	ˈɛdɛn	jˈɛdin	2
 CLEAR	Old Church Slavonic	ꙗснъ	jˈɑsn	јасен	jˈasɛn	jˈɑsan	2
 ELBOW	Old Church Slavonic	лакъть	lˈɑkʊt	лакт	ɫˈakt	ɫˈɑkʊt	2
-COAL	Old Church Slavonic	ѫгль	ˈɔ̃ɡl	јаглен	jˈaɡlɛn	ˈɔ̃ɡɫ̩	6
+COAL	Old Church Slavonic	ѫгль	ˈɔ̃ɡl	јаглен	jˈaɡlɛn	ˈɔ̃ɡɔɫ	6
 NUT	Old Church Slavonic	орѣхъ	ɔrˈæx	орев	ˈɔɾɛf	ˈɔrɛ	2
 EAGLE	Old Church Slavonic	орьлъ	ɔrˈɪl	орел	ˈɔrɛɫ	ˈɔrɪɫ	1
 PLOUGH	Old Church Slavonic	рало	rˈɑlɔ	рало	rˈaɫɔ	rˈɑɫɔ	1
@@ -127,7 +127,7 @@ EIGHT	Old Church Slavonic	осмь	ˈɔsm	осум	ˈɔsum	ˈɔsɔm	1
 BEARD	Old Church Slavonic	брада	brɑdˈɑ	брада	brˈada	bˈr̩ɑdɑ	4
 BIRCH	Old Church Slavonic	брѣза	brˈæzɑ	бреза	brˈɛza	brˈɛzɑ	1
 BEE	Old Church Slavonic	бъчела	bʧˈɛlɑ	пчела	pʧˈɛɫa	b̥ʧˈɛɫɑ	3
-BROTHER	Old Church Slavonic	братръ	brˈɑtr	брат	brˈat	brˈɑtr̩	3
+BROTHER	Old Church Slavonic	братръ	brˈɑtr	брат	brˈat	brˈɑtar	3
 BE	Old Church Slavonic	бꙑти	bˈɯti	биде	bˈidɛ	bˈɯti	3
 TEN	Old Church Slavonic	десѧть	dˈɛsɛ̃t	десет	dˈɛsɛt	dˈɛsɛ̃t	1
 LONG	Old Church Slavonic	дльгъ	dlˈɪɡ	долг	dˈɔɫɡ̊	dɫˈɪɡ̊	3
@@ -157,7 +157,7 @@ WE	Old Church Slavonic	мꙑ	mˈɯ	ние	nˈiɛ	mˈɯ	3
 FOG	Old Church Slavonic	мьгла	mɡlˈɑ	магла	mˈaɡɫa	mɡɫˈɑ	4
 DEATH	Old Church Slavonic	съмрьть	smrˈɪt	смрт	smˈr̩t	smrˈɪt	3
 DEAD	Old Church Slavonic	мрьтвъ	mrˈɪtv	мртов	mˈr̩tɔf	mrˈɪtɪf	4
-WISE	Old Church Slavonic	мѫдръ	mˈɔ̃dr	мудар	mˈudar	mˈɔ̃dr̩	4
+WISE	Old Church Slavonic	мѫдръ	mˈɔ̃dr	мудар	mˈudar	mˈɔ̃dɔr	3
 FINGERNAIL	Old Church Slavonic	ногъть	nˈɔɡʊt	нокт	nˈɔkt	nˈɔɡʊt	2
 FOOT	Old Church Slavonic	нога	nɔɡˈɑ	нога	nˈɔɡa	nˈɔɡɑ	1
 NIGHT	Old Church Slavonic	нощь	nˈɔʃt	ноќ	nˈɔc	nˈɔʃt	2
@@ -196,7 +196,7 @@ STAR	Old Church Slavonic	звѣзда	zvæzdˈɑ	ѕвезда	ʣvˈɛzda	zvˈɛz
 BEAST	Old Church Slavonic	звѣрь	zvˈær	ѕвер	ʣvˈɛr	zvˈɛr	1
 PERSON	Old Church Slavonic	чловѣкъ	ʧlɔvˈæk	човек	ʧˈɔvɛk	ʧɫˈɔvɛk	1
 BLACK	Old Church Slavonic	чрьнъ	ʧrˈɪn	црн	ʦˈr̩n	ʦrˈɪn	3
-GOOD	Old Church Slavonic	добръ	dˈɔbr	добар	dˈɔbar	dˈɔbr̩	2
+GOOD	Old Church Slavonic	добръ	dˈɔbr	добар	dˈɔbar	dˈɔbɔr	1
 RAIN	Old Church Slavonic	дъждь	dˈʊʒd	дожд	dˈɔʒ̊d̥	dˈʊʒ̊d̥	1
 DAY	Old Church Slavonic	дьнь	dˈɪn	ден	dˈɛn	dˈɪn	1
 TONGUE	Old Church Slavonic	ѩзꙑкъ	jɛ̃zˈɯk	јазик	jˈazik	jˈɛ̃zɯk	3
@@ -218,11 +218,10 @@ RIVER	Old Church Slavonic	рѣка	rækˈɑ	река	rˈɛka	rˈɛkɑ	1
 FISH	Old Church Slavonic	рꙑба	rˈɯbɑ	риба	rˈiba	rˈɯbɑ	2
 HEALTHY	Old Church Slavonic	съдравъ	sdrˈɑv	здрав	zdrˈaf	zdrˈɑf	1
 CALF	Old Church Slavonic	телѧ	tɛlˈɛ̃	теле	tˈɛlɛ	tˈɛlɛ̃	1
-WARM	Old Church Slavonic	топлъ	tˈɔpl	топол	tˈɔpɔɫ	tˈɔpɫ̩	2
 GRASS	Old Church Slavonic	трѣва	trævˈɑ	трева	trˈɛva	trˈɛvɑ	1
 MOUTH	Old Church Slavonic	оуста	ustˈɑ	уста	ˈusta	ˈustɑ	1
 DRAG	Old Church Slavonic	влѣщи	vlæʃtˈi	влече	vlˈɛʧɛ	vlˈɛʃti	3
-WIND	Old Church Slavonic	вѣтръ	vˈætr	ветер	vˈɛtɛr	vˈɛtr̩	2
+WIND	Old Church Slavonic	вѣтръ	vˈætr	ветер	vˈɛtɛr	vˈɛtar	1
 SEE	Old Church Slavonic	видѣти	vidˈæti	види	vˈidi	vˈidɛti	2
 TAKE	Old Church Slavonic	възѧти	vzˈæti	земе	zˈɛmɛ	vzˈɛti	3
 COLD	Old Church Slavonic	хладьнъ	xlˈɑdɪn	ладен	ɫˈadɛn	ɫˈɑdɪn	2

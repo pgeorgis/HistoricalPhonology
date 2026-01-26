@@ -205,7 +205,6 @@ class Reflex:
         self.pos = pos.split(TAG_SEP_CH) if isinstance(pos, str) else pos
         self.morph = morph.split(TAG_SEP_CH) if isinstance(morph, str) else morph
         self.subs = {}
-        self.n_transforms = 0
         self.n_changes = 0
         self.transforms = {}
         self.illegal_sequences = {}
@@ -221,33 +220,44 @@ class Reflex:
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:
             description += " [UNCERTAIN]"
-        self.n_transforms += 1
-        self.transforms[self.n_transforms] = description, self.form, new_form
-        if new_form != self.form:
-            self.n_changes += 1
         new_form = new_form.strip()
-        self.forms.append(new_form)
-        self.form = new_form
         if self.stage != '':
             self.stages[self.stage].append(new_form)
-        if resolve_illegal_seqs:
-            self.resolve_illegal_sequences()
-        if apply_rules:
-            self.apply_rules()
+        if self.n_changes == 0:
+            last_transform = "Etymon"
+        else:
+            last_transform, last_starting_form, _ = self.transforms[self.n_changes]
 
-    def getNchanges(self):
-        n_changes = 1
-        for i in range(len(self.transforms), 1, -1):
-            if self.transforms[i][0] != self.transforms[i-1][0]:
-                if self.transforms[i][2] != self.transforms[i][1]:
-                    n_changes += 1
-        return n_changes
+        if description != last_transform:
+            if new_form != self.form:
+                self.n_changes += 1
+                self.transforms[self.n_changes] = description, self.form, new_form
+        elif new_form != self.form:
+            # New form but same transform
+            if last_starting_form == new_form:
+                # Multi-step transformation that results in same form as starting form for transformation: delete transformation
+                del self.transforms[self.n_changes]
+                self.n_changes -= 1
+            else:
+                self.transforms[self.n_changes] = description, last_starting_form, new_form
+        
+        # Add new form, resolve illegal sequences, and apply rules 
+        if new_form != self.form:
+            self.forms.append(new_form)
+            self.form = new_form
+            if resolve_illegal_seqs:
+                self.resolve_illegal_sequences()
+            if apply_rules:
+                self.apply_rules()
 
     def set_stage(self, stage, add_regions=None, remove_regions=None):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
         if add_regions or remove_regions:
             self.update_regions(add_regions, remove_regions)
+        # Apply existing rules and resolve illegal sequences upon starting new stage
+        self.resolve_illegal_sequences()
+        self.apply_rules()
 
     def count_syllables(self, **kwargs):
         self.syllables = syllabify(self.form, **kwargs)
@@ -290,7 +300,7 @@ class Reflex:
                     m.extend(match)
                 else:
                     m.append(match)
-            matches = ', '.join(set(m))
+            matches = ', '.join(sorted(list(set(m))))
             description = f'/{matches}/ > /{repl}/'
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
@@ -403,7 +413,6 @@ class Reflex:
             self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
-        #n = self.n_transforms
         if len(patterns) != len(repls):
             raise AssertionError(f'Number of patterns must match number of replacements:\nPatterns: {patterns}\nRepls: {repls}')
         for pattern, repl in zip(patterns, repls):
@@ -413,13 +422,6 @@ class Reflex:
                 self.sub_syl(pattern, repl, syl_type=syl_type, apply_rules=apply_rules, **kwargs)
             else:
                 self.sub(pattern, repl, apply_rules=apply_rules, **kwargs)
-        # for i in range(len(patterns)-1):
-        #     n += 1
-        #     del self.transforms[n]
-        # total = self.n_transforms
-        # for i in range(n, total):
-        #     self.transforms[n-1] = self.transforms[n]
-        #     self.n_transforms -= 1
 
     def if_inhistory(self,
                      hist_patterns,
@@ -544,7 +546,7 @@ class Reflex:
             else:
                 pass
 
-    def apply_rules(self):
+    def apply_rules(self, recursive=False):
         # Sort rules by priority
         rules = sorted(list(self.rules.values()), key=lambda x:x[1])
         for rule in rules:
@@ -561,6 +563,8 @@ class Reflex:
                     apply_rules=False,
                     **kwargs
                 )
+        if recursive is False:
+            self.apply_rules(recursive=True)            
 
     def add_illegal_sequence(self, pattern, repl, description, immediate=True):
         if immediate:
@@ -590,27 +594,14 @@ class Reflex:
             self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
 
     def trace_changes(self):
-        if len(self.forms) < 2:
-            return f'No changes to {self.starting_form}'
-
         changes = [f'{self.starting_form}\t\tEtymon']
         stage_counter = 1
-        n_changes = 0
-        for i in range(1, len(self.forms)):
-            old, new = self.forms[i-1], self.forms[i]
-            if old != new:
-                n_changes += 1
-                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i][0]
-                if old_desc != new_desc:
-                    if n_changes in self.stage_indices:
-                        stage = self.stage_indices[n_changes]
-                        changes.append(f'STAGE {stage_counter}: {stage.upper()}')
-                        stage_counter += 1
-                    changes.append(f'{old} > {new}\t{new_desc}')
-                #When multiple changes occur consecutively but the descriptions are the same, combine all the changes into one line
-                else:
-                    prev_form = changes[-1].split(' > ')[0]
-                    changes[-1] = prev_form + f' > {new}\t{new_desc}'
+        for idx, (description, old_form, new_form) in self.transforms.items():
+            if idx in self.stage_indices:
+                stage = self.stage_indices[idx]
+                changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                stage_counter += 1
+            changes.append(f'{old_form} > {new_form}\t{description}')
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
         return changes

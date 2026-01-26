@@ -519,6 +519,15 @@ def toMiddleEnglish(word, **kwargs):
         immediate=True
     )
     
+    # Fricative devoicing rules end, except for /θ~ð/
+    word.end_rule(id='Intervocalic fricative voicing')
+    word.end_rule("/z/ final devoicing")
+    word.set_rule(
+        patterns=[rf'([{VOWELS}][̯̃ː]*r?)θ(?=ˈ?[{VOWELS}])', 'ð$'],
+        repls=[r'\1ð', 'θ'],
+        id='Dental fricative voicing alternation',
+        description='Dental fricative voicing alternation'
+    )
     return word
 
 
@@ -536,15 +545,6 @@ def toLateMiddleEnglish(word, **kwargs):
             description='Verbal /-(ə)n/ suffix reduces to /-ə/ or lost'
         )
 
-    # Fricative devoicing rules end, except for /θ~ð/
-    word.end_rule(id='Intervocalic fricative voicing')
-    word.end_rule("/z/ final devoicing")
-    word.set_rule(
-        patterns=[rf'([{VOWELS}][̯̃ː]*r?)θ(?=ˈ?[{VOWELS}])', 'ð$'],
-        repls=[r'\1ð', 'θ'],
-        id='Dental fricative voicing alternation',
-        description='Dental fricative voicing alternation'
-    )
     # Final /jə/ reduces to /iː/
     word.sub('jə$', 'iː', description='Final /jə/ reduces to /iː/')
     # Loss of word-final schwa

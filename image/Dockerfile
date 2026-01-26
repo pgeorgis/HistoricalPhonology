@@ -9,4 +9,4 @@ RUN pip install --no-cache-dir -r ./requirements.txt
 ADD histphon ./histphon
 ADD phonUtils ./phonUtils
 ADD datasets ./datasets
-CMD ["python", "histphon/server/main.py"]
+CMD ["./histphon/server/prod.sh"]

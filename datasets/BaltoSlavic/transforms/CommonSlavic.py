@@ -199,21 +199,14 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     # Acute accent glottalization becomes rising pitch
     word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
 
-    # TODO: is Ivšić's law needed? could specify Proto-Slavic neoacute forms with original medial circumflex accent and apply Ivšić's law to yield neoacute
-
-    # Monophthongization of diphthongs /aj, (j)aw, ej/ > /eː, u, i/
-    word.sub('aj', 'eː', 'Monophthongization: /aj/ > /eː/')
-    word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ > /u/')
-    word.sub('ej', 'i', 'Monophthongization: /ej/ > /i/')
-
     # Addition of /j/ before word-initial front vowels
-    word.sub('(?<!.)(?=[ieɛa])', 'j', description='Addition of /j/ before word-initial front vowels')
+    word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 
     # Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/
     if word.accent in ('ACUTE', 'NEOACUTE'):
-        word.sub(rf'^(ǒ)(ː?)([rl])([^{VOWELS}̃])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/')
+        word.sub(rf'^(ǒ)(ː?)([rl])([^{VOWELS}̃])', r'\3ɑ̌ː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /Rɑ̌ːC/')
 
     # Illegal sequences
     word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ > /ʦ/')

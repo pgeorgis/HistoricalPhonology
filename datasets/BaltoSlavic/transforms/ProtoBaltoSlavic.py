@@ -64,13 +64,13 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub(r'a(́)?i̯', r'ɛ\1ː', description='/ai̯/ > /ɛː/')
 
     # Short /a/ > /o/
-    word.sub(r'a(́?)(?![ː́]|.̯)', r'o\1', description='Short /a/ > /o/')
+    word.sub(r'ɑ(́?)(?![ː́]|.̯)', r'o\1', description='Short /ɑ/ > /o/')
     
     # Long /aː/ shortened
-    word.sub(r'a(́)?ː', r'a\1', description='Long /aː/ shortened')
+    word.sub(r'ɑ(́)?ː', r'ɑ\1', description='Long /ɑː/ shortened')
     
     # Long /oː/ > /a/
-    word.sub(r'o(́)?ː', r'a\1', description='Long /oː/ > /a/')
+    word.sub(r'o(́)?ː', r'ɑ\1', description='Long /oː/ > /ɑ/')
 
     # Epenthesis of /w/ before accented word-initial high back vowels
     # most likely occurs before /uː/ > /ɯː/
@@ -79,8 +79,8 @@ def toProtoSlavic(word, regions=[], **kwargs):
     # Long /uː/ unrounded to *y /ɯː/
     word.sub(r'u(́)?ː', r'ɯ\1ː', description='Long /uː/ unrounded to *y /ɯː/')
 
-    # /au̯/ > /aw/
-    word.sub(r'a(́)?u̯', r'u\1ː', description='/au̯/ > /uː/')
+    # /ɑu̯/ > /uː/
+    word.sub(r'ɑ(́)?u̯', r'u\1ː', description='/ɑu̯/ > /uː/')
 
     # Long /eː/ lowered to /ɛː/
     word.sub(r'e(́)?ː', r'ɛ\1ː', description='Long /eː/ lowered to /ɛː/')

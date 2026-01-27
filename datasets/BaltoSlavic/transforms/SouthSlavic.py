@@ -18,10 +18,10 @@ def toSouthSlavic(word, **kwargs):
    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
     word.multisub(
         patterns=[
-            r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
-            r'([^aeɛioɔuỹ])([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])',
-            r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
-            r'([^aeɛioɔuỹ])([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])',
+            rf'([^{VOWELS}̃])([eɛaɑ])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])([eɛaɑ])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])',
+            rf'([^{VOWELS}̃])([o])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])([o])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])',
             ],
         repls=[
             r'\1\4\2\3ː\5',
@@ -103,7 +103,7 @@ def toSoutheastSlavic(word, **kwargs):
     word.sub('ː', '', description='Loss of vowel length')
 
     # Proto-Slavic yat attracts stress, except away from stressed /a/
-    word.sub(r'ɛ(.*)ˈ(?!a)', r'ˈɛ\1', description='Stress is attracted to reflex of Proto-Slavic yat <ě>')
+    word.sub(r'ɛ(.*)ˈ(?!ɑ)', r'ˈɛ\1', description='Stress is attracted to reflex of Proto-Slavic yat <ě>')
 
     # Vowel denasalization
     word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ > /e/')
@@ -117,7 +117,7 @@ def toSoutheastSlavic(word, **kwargs):
     word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
-    word.sub(r'([i])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
+    word.sub(rf'([i])(([̀́̂̌])?[^ˈ{VOWELS}̃̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
     # Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
     word.multisub(
@@ -138,8 +138,14 @@ def toSoutheastSlavic(word, **kwargs):
 def toMiddleBulgarian(word, **kwargs):
     word.set_stage('Middle Bulgarian')
 
+    # /ɑ/ > /a/ (unsure when)
+    word.sub('ɑ', 'a')
+
     # Initial /je~jɛ/ > /e~ɛ/
     word.sub(r'^j(ˈ?)([eɛ])', r'\1\2', description='Initial /je~jɛ/ > /e~ɛ/')
+
+    # Addition of /j/ before word-initial /a/
+    word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
 
     # Final devoicing
     word.set_rule(
@@ -265,6 +271,12 @@ def toSouthwestSlavic(word, **kwargs):
 
     # /ɯ/ > /ɨ/ > /i/
     word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
+
+    # /ɑ/ > /a/ (unsure when)
+    word.sub('ɑ', 'a')
+
+    # Addition of /j/ before word-initial /a/
+    word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
 
     word.count_syllables()
     if word.accent == 'SHORT' and word.n_syl == 1:

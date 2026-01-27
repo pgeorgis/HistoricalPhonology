@@ -6,13 +6,16 @@ from transforms.CommonSlavic import (CommonSlavic,
                                      TransformYers)
 from transforms.regions import NortheastSlavic, NorthSlavic
 
-from histphon.constants import CONSONANTS, VERB_TAG
+from histphon.constants import CONSONANTS, VOWELS, VERB_TAG
 from histphon.reconstruction import Lect
 from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 
 
 def toEastSlavic(word, regions=[], **kwargs):
     word.set_stage('East Slavic')
+
+    # Addition of /j/ before word-initial /ɑ/ (unsure when)
+    word.sub('^(ˈ?)ɑ', r'j\1ɑ', description='Addition of /j/ before word-initial /ɑ/')
 
     # /ɲ, ʎ/ merged with /nʲ, lʲ/
     word.multisub(
@@ -26,7 +29,7 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     # Loss of vowel length, becomes stress in unaccented words
     if word.accent == 'UNACCENTED':
-        word.sub(r'([aæɑɐeɛəiɨɪoɔɵuʊʉ])ː(?!.*ˈ)', r'ˈ\1ː',
+        word.sub(rf'([{VOWELS}])ː(?!.*ˈ)', r'ˈ\1ː',
                  description='Long vowels acquire stress in unaccented words',
                  uncertain=True)
 
@@ -44,8 +47,8 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     # Fleeting vowel epenthesis to resolve illegal sequences
     word.set_rule(
-        patterns=[r'(ˈ)(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])',
-                  r'(ˈ)?(.*)([^ˈaæɑɐeɛəiɨɪoɔɵuʊʉlɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈaæɑɐeɛəiɨɪoɔɵuʊʉsʲ̆ː̀́̂̌])'
+        patterns=[rf'(ˈ)(.*)([^ˈ{VOWELS}lɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈ{VOWELS}sʲ̆ː̀́̂̌])',
+                  rf'(ˈ)?(.*)([^ˈ{VOWELS}lɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈ{VOWELS}sʲ̆ː̀́̂̌])'
                   ],
         repls=[r'\2\3\4o\6', r'\2\3\4ˈo\6'],
         immediate=True,
@@ -59,7 +62,7 @@ def toEastSlavic(word, regions=[], **kwargs):
         immediate=True,
         exception=[
             '[pbkɡ][̥̊]?ʲ[rnm]ʲ',
-            '[pbm][̥̊]?ʲ[^aæɑɐeɛəiɨɪoɔɵuʊʉjˈ]',
+            f'[pbm][̥̊]?ʲ[^{VOWELS}jˈ]',
             '[ɦxwŋʂʐɫ][̥̊]?ʲ',
             '[szʃʒ][̥̊]?ʲ[fv]ʲ',
             '[ʦʣ]ʲ',
@@ -76,9 +79,9 @@ def toEastSlavic(word, regions=[], **kwargs):
     # Pleophony: (R = /r/ or /l/)
     # CoRC > CoRoC
     # CeRC > CeReC
-    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([o])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC > CoroC')
-    word.sub(r'([^aeɛioɔuỹ])ʲ?([eɛ])([r])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC > CerʲeC')
-    word.sub(r'([^aeɛioɔuỹ])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈaeɛioɔuỹʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC > ColoC')
+    word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([o])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC > CoroC')
+    word.sub(rf'([^{VOWELS}̃])ʲ?([eɛ])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC > CerʲeC')
+    word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC > ColoC')
 
     # Palatal assibilation
     word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
@@ -190,6 +193,9 @@ def toRuthenian(word, **kwargs):
 
 def toNESlavic(word): # RU + BE
     word.set_stage('Northeast Slavic')
+
+    # /ɑ/ > /a/ (unsure when)
+    word.sub('ɑ', 'a')
 
     # Final obstruent devoicing
     word.set_rule(func=finalDevoicing,
@@ -397,11 +403,11 @@ def toUkrainian(word, **kwargs):
     # /o/ > /ɔ/
     word.sub('o', 'ɔ')
 
-    # Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/
+    # Stressed /æ/ > /ɑ/, unstressed /ɑ, æ/ > /ɐ/
     word.multisub(
-        patterns=['ˈ[aæ]', '(?<!ˈ)[aæ]'],
+        patterns=['ˈ[aæ]', '(?<!ˈ)[ɑaæ]'],
         repls=['ˈɑ', 'ɐ'],
-        description='Stressed /a/ > /ɑ/, unstressed /a/ > /ɐ/'
+        description='Stressed /æ/ > /ɑ/, unstressed /ɑ/ > /ɐ/'
     )
 
     # Unstressed /ɪ, u/ > /e, ʊ/

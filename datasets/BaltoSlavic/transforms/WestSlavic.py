@@ -38,6 +38,12 @@ def toWestSlavic(word, regions=[], **kwargs):
     # /ɯ/ > /ɨ/ (unsure when)
     word.sub('ɯ', 'ɨ')
 
+    # /ɑ/ > /a/ (unsure when)
+    word.sub('ɑ', 'a')
+
+    # Addition of /j/ before word-initial /a/
+    word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
+
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 

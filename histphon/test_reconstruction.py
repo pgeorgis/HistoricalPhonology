@@ -3,6 +3,7 @@ import logging
 import os
 import re
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 
 import editdistance
 
@@ -12,7 +13,7 @@ from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
 from histphon.reconstruction import Lect, Reflex
 from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.phonUtils.segment import segment_is_vowel, segment_ipa
+from phonUtils.phonUtils.segment import segment_ipa, segment_is_vowel
 
 logger = logging.getLogger(__name__)
 
@@ -126,18 +127,25 @@ class ReconstructionFile:
                                 test_data[key][lang].extend(zip(orthForms, phonForms))
         return test_data
 
-    def test(self, tips, log_outdir=None, **kwargs):
+    def test(self, tips, log_outdir=None, max_workers: int = None, **kwargs):
         if log_outdir is None:
             log_outdir = os.path.join(os.path.dirname(self.file), 'test')
-        for lect_name, lect in tips.items():
-            test_forms(
-                lect_name,
-                lect,
-                test_data=self.content,
-                ancestors=self.ancestors,
-                log_outdir=log_outdir,
-                **kwargs
-            )
+
+        # Use ThreadPoolExecutor parallelize tests
+        if not max_workers:
+            max_workers = os.cpu_count()
+        with ThreadPoolExecutor(max_workers=max_workers) as executor:
+            for lect_name, lect in tips.items():
+                logger.info(f"Submitting tests for {lect_name}")
+                executor.submit(
+                    test_forms,
+                    lect_name,
+                    lect,
+                    test_data=self.content,
+                    ancestors=self.ancestors,
+                    log_outdir=log_outdir,
+                    **kwargs
+                )
 
 
 def test_forms(lect_name,

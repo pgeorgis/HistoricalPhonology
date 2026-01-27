@@ -1,10 +1,9 @@
 import re
 
-from transforms.CommonSlavic import (CommonSlavic, TransformYers,
-                                     slavic_devoice_dict)
+from transforms.CommonSlavic import CommonSlavic, TransformYers
 from transforms.regions import Croatia, Serbia
 
-from histphon.constants import CONSONANTS
+from histphon.constants import CONSONANTS, VOWELS
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 
@@ -53,10 +52,10 @@ def toSouthSlavic(word, **kwargs):
         form = TransformYers(form, type='WEAK')
 
         # Syllabify liquids
-        form = re.sub(r'([^̩ː̆aɐeɛəiɨoɔɤũ̀́̂̌])([rlɫ]ʲ?)([^̩ʲaɐeɛəiɨoɔɤũˈ])', r'\1\2̩\3', form)
+        form = re.sub(rf'([^̩ː̆{VOWELS}̃̀̂̌])([rlɫ]ʲ?)([^̩ʲ{VOWELS}̃ˈ])', r'\1\2̩\3', form)
 
         # Pitch accent from lost yer moves to next possible syllable nucleus
-        form = re.sub(r'(?<![̩ː̆aɐeɛəiɨoɔɤũ])([̀́̂̌])([^aɐeɛəiɨoɔɤu]*)([aɐeɛəiɨoɔɤu])', r'\2\3\1', form)
+        form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([̀́̂̌])([^{VOWELS}]*)([{VOWELS}])', r'\2\3\1', form)
 
         return form
 
@@ -68,8 +67,12 @@ def toSouthSlavic(word, **kwargs):
     # Except where this would produce an illegal sequence (stricter than in West Slavic)
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?', '([^aeɛioɔuỹ̀́̂̌ː̆ʲ]ʲ?){3,}'], description='Pretonic /e/ is deleted after palatal consonants')
 
-    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/
-    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/
+    word.multisub(
+        patterns=['ĭj', 'ŭj'],
+        repls=['iː', 'ɯː'],
+        description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/'
+    )
 
     # Simplification of consonant clusters
     # /tl, dl/ > /l/
@@ -106,8 +109,6 @@ def toSoutheastSlavic(word, **kwargs):
     word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ > /e/')
     word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ > /ɤ/')
 
-    # Initial /je/ > /e/
-    word.sub(r'^j(ˈ?)e', r'\1e', description='Initial /je/ > /e/')
 
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     # /ɤ/ between plain consonants, /e/ between palatal(ized)
@@ -133,8 +134,12 @@ def toSoutheastSlavic(word, **kwargs):
 
     return word
 
-def toBulgarian(word, **kwargs):
-    word.set_stage('Bulgarian')
+
+def toMiddleBulgarian(word, **kwargs):
+    word.set_stage('Middle Bulgarian')
+
+    # Initial /je~jɛ/ > /e~ɛ/
+    word.sub(r'^j(ˈ?)([eɛ])', r'\1\2', description='Initial /je~jɛ/ > /e~ɛ/')
 
     # Final devoicing
     word.set_rule(
@@ -143,6 +148,12 @@ def toBulgarian(word, **kwargs):
         devoice_dict=word.devoice_dict,
         description='Final obstruent devoicing'
     )
+
+    return word
+
+
+def toBulgarian(word, **kwargs):
+    word.set_stage('Modern Bulgarian')
 
     # Strong yers /ĭ, ŭ/ > /ɤ~e/
     # type='ALL' because weak yers were already lost
@@ -176,8 +187,8 @@ def toBulgarian(word, **kwargs):
 
     # Remaining /æ/ merged with /ɛ/
     word.sub('æ', 'ɛ', description='Remaining /æ/ merged with /ɛ/')
-    # /ɨ/ > /i/
-    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+    # /ɯ/ > /ɨ/ > /i/
+    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
 
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
@@ -197,16 +208,8 @@ def toBulgarian(word, **kwargs):
 def toMacedonian(word, **kwargs):
     word.set_stage('Macedonian')
 
-    # Final devoicing
-    word.set_rule(
-        func=finalDevoicing,
-        phones=['b', 'd', 'ɡ', 'ʤ', 'v', 'z', 'ʒ'],
-        devoice_dict=word.devoice_dict,
-        description='Final obstruent devoicing'
-    )
-
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aæeɛiɨɪoɔɤũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaæeɛiɨɪoɔɤũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
+    word.set_rule(patterns=[rf'([^{VOWELS}̃ː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈ{VOWELS}̃ːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
     # Strong yers /ĭ, ŭ/ > /ɔ/
     # type='ALL' because weak yers were already lost
@@ -226,8 +229,8 @@ def toMacedonian(word, **kwargs):
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/ elsewhere')
     # /æ/ merged with /ɛ/
     word.sub('æ', 'ɛ', description='/æ/ merged with /ɛ/')
-    # /ɨ/ > /i/
-    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+    # /ɯ/ > /ɨ/ > /i/
+    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
 
     # Loss of palatalization
     word.multisub(
@@ -260,8 +263,8 @@ def toMacedonian(word, **kwargs):
 def toSouthwestSlavic(word, **kwargs):
     word.set_stage('Southwest Slavic')
 
-    # /ɨ/ > /i/
-    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+    # /ɯ/ > /ɨ/ > /i/
+    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
 
     word.count_syllables()
     if word.accent == 'SHORT' and word.n_syl == 1:
@@ -589,14 +592,20 @@ OldChurchSlavonic = Lect(
     innovations = [toSoutheastSlavic]
 )
 
+MiddleBulgarian = Lect(
+    name = 'Middle Bulgarian',
+    ancestor = OldChurchSlavonic,
+    innovations = [toMiddleBulgarian]
+)
+
 Bulgarian = Lect(
     name = 'Bulgarian',
-    ancestor = OldChurchSlavonic,
+    ancestor = MiddleBulgarian,
     innovations = [toBulgarian]
 )
 
 Macedonian = Lect(
     name = 'Macedonian',
-    ancestor = OldChurchSlavonic,
+    ancestor = MiddleBulgarian,
     innovations = [toMacedonian]
 )

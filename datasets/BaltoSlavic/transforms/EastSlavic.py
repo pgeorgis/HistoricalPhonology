@@ -32,6 +32,9 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     word.sub('ː', '', description='Loss of vowel length')
 
+    # /ɯ/ > /ɨ/ (unsure when)
+    word.sub('ɯ', 'ɨ')
+
     # Simplification of some word-final clusters
     word.set_rule(
         patterns=[r'[pbtdkɡ]ʲ?(mʲ?)$', r'([sz]ʲ?)(mʲ?)$'],

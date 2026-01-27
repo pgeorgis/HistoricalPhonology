@@ -22,6 +22,7 @@ IRON	Proto-Balto-Slavic	gelēź-	ɡeleːzʲ	желязо	ʒɛlʲˈazo	ʒˈɛɫɛ
 SMOOTH	Proto-Balto-Slavic	glā́ˀdus	ɡláːˀdus	гладък	ɡɫˈadɐk	ɡɫˈad̥	2
 FUNGUS	Proto-Balto-Slavic	gléiˀwāˀ	ɡléi̯ˀwaːˀ	глива	ɡlˈivɐ	ɡlˈɛi̯vˈa	4
 IN	Proto-Balto-Slavic	in	in	в	v	ˈjn	3
+TONGUE	Proto-Balto-Slavic	inźūˀ	inzʲuːˀ	език	ɛzˈik	jnzˈi	3
 BITE	Proto-Balto-Slavic	kanˀstei	kanˀstei̯	късам	kˈɤsɐm	kˈɤsti	2
 WHAT	Proto-Balto-Slavic	kas	kas	що	ʃtˈɔ	ˈkɐs	4
 STONE	Proto-Balto-Slavic	kā́ˀmō	káːˀmoː	камък	kˈamɐk	kˈamɐ	1
@@ -53,7 +54,6 @@ HEAVY	Proto-Balto-Slavic	tingús	tiŋɡús	тежък	tˈɛʒɐk	tˈɤŋɡ̊	4
 THREE	Proto-Balto-Slavic	tríjes	tríjes	три	trˈi	tɐrjˈɛs	4
 HARD	Proto-Balto-Slavic	twirˀtás	twirˀtás	твърд	tvˈɤrd̥	tvˈɤrt	2
 FIRE	Proto-Balto-Slavic	úngnis	úŋɡnis	огън	ˈɔɡɐn	ˈɤŋɡɐn	2
-OTTER	Proto-Balto-Slavic	ū́ˀdrāˀ	úːˀdraːˀ	видра	vˈidrɐ	ˈidrɐ	1
 WATER	Proto-Balto-Slavic	wandō	wandoː	вода	vodˈa	vˈɤdɐ	4
 WAX	Proto-Balto-Slavic	wáśka	wásʲka	восък	vˈɔsɐk	voskˈɔ	5
 EVENING	Proto-Balto-Slavic	wékeras	wékeras	вечер	vˈɛʧɛr	vˈɛʦɛr	1
@@ -71,7 +71,7 @@ APPLE	Proto-Slavic	àblъko	aˀblŭko	ябълка	jˈabɐɫkɐ	jˈabɐɫko	1
 BIRCH	Proto-Slavic	bèrza	beˀrza	бреза	brɛzˈa	brˈɛzɐ	3
 BEE	Proto-Slavic	bьčelà	bĭʧelǎ	пчела	pʧɛɫˈa	b̥ʧɫˈa	3
 BROTHER	Proto-Slavic	bràtrъ	braˀtrŭ	брат	brˈat	brˈatɐr	2
-BE	Proto-Slavic	bỳti	bɨˀti	бъда	bˈɤdɐ	bˈiti	3
+BE	Proto-Slavic	bỳti	bɯˀti	бъда	bˈɤdɐ	bˈiti	3
 LONG	Proto-Slavic	dь̀lgъ	dĭˀlɡŭ	дълъг	dˈɤɫɐɡ̊	dˈɤɫɡ̊	1
 DAUGHTER	Proto-Slavic	dъ̏ťi	dŭ̂tʲi	дъщеря	dɐʃtɛrʲˈa	d̥tˈi	6
 FIR	Proto-Slavic	ȅdlь	êdlĭ	ела	ɛɫˈa	ˈɛɫ	3
@@ -79,11 +79,11 @@ DEER	Proto-Slavic	eleňь	eleɲĭ	елен	ɛlˈɛn	ˈɛlɛn	2
 I	Proto-Slavic	(j)ãzъ	jǎːzŭ	аз	ˈaz̥	jˈaz̥	1
 BITE	Proto-Slavic	kǫsàti	kõːsǎti	късам	kˈɤsɐm	kɐsˈati	6
 WHAT	Proto-Slavic	čьto	ʧĭto	що	ʃtˈɔ	ʧtˈɔ	1
-STONE	Proto-Slavic	kàmy	kaˀmɨ	камък	kˈamɐk	kˈami	2
-FOUR	Proto-Slavic	četỳre	ʧetɨ̌re	четири	ʧˈɛtiri	ʧɛtˈirɛ	3
+STONE	Proto-Slavic	kàmy	kaˀmɯː	камък	kˈamɐk	kˈami	2
+FOUR	Proto-Slavic	četỳre	ʧetɯ̌re	четири	ʧˈɛtiri	ʧɛtˈirɛ	3
 PEOPLE	Proto-Slavic	ľȗdьje	ʎûːdĭje	люде	lʲˈudɛ	ɫudˈɛ	4
 HOUSEFLY	Proto-Slavic	mùxa	mǔxa	муха	muxˈa	mˈuxɐ	3
-WE	Proto-Slavic	my	mɨ	ние	nˈiɛ	mˈi	2
+WE	Proto-Slavic	my	mɯː	ние	nˈiɛ	mˈi	2
 FOG	Proto-Slavic	mьglà	mĭɡlǎ	мъгла	mɐɡɫˈa	mɡɫˈa	1
 FINGERNAIL	Proto-Slavic	nȍgъtь	nôɡŭtĭ	нокът	nˈɔkɐt	nˈɔɡɐt	1
 FULL	Proto-Slavic	pь̋lnъ	pĭˀlnŭ	пълен	pˈɤlɛn	pˈɤɫn	2
@@ -94,7 +94,7 @@ SEVEN	Proto-Slavic	sèdmь	sědmĭ	седем	sˈɛdɛm	sˈɛdɐm	1
 HOLY	Proto-Slavic	svę̑tъ	svẽ̂ːtŭ	свят	svʲˈat	svˈɛt	2
 WAX	Proto-Slavic	vȍskъ	vôskŭ	восък	vˈɔsɐk	vˈɔsk	1
 WOOL	Proto-Slavic	vь̀lna	vĭ̌lna	вълна	vˈɤɫnɐ	vɫnˈa	4
-YOU	Proto-Slavic	vy	vɨ	вие	vˈiɛ	vˈi	1
+YOU	Proto-Slavic	vy	vɯː	вие	vˈiɛ	vˈi	1
 WINTER	Proto-Slavic	zimà	zimaˀ	зима	zˈimɐ	zimˈa	3
 EARTH	Proto-Slavic	zemľà	zemʎǎ	земя	zɛmʲˈa	zɛmɫˈa	1
 KNOW	Proto-Slavic	znàti	znǎti	зная	znˈajɐ	znˈati	2
@@ -105,7 +105,7 @@ DAY	Proto-Slavic	dь̏nь	dînĭ	ден	dˈɛn	dˈin	1
 DOVE	Proto-Slavic	gȍlǭbь	ɡôlõːbĭ	гълъб	ɡˈɤɫɐb̥	ɡˈɔɫɐb̥	1
 NAME	Proto-Slavic	jь̏mę	jĭ̂mẽ	име	ˈimɛ	jmˈɛ	3
 FOREST	Proto-Slavic	lě̑sъ	lɛ̂ːsŭ	лес	lʲˈɛs	lʲˈas	1
-THOUGHT	Proto-Slavic	my̑slь	mɨ̂ːslĭ	мисъл	mˈisɐɫ	mˈisɫ	1
+THOUGHT	Proto-Slavic	my̑slь	mɯ̂ːslĭ	мисъл	mˈisɐɫ	mˈisɫ	1
 GROWTH	Proto-Slavic	ȍrstъ	ôrstŭ	ръст	rˈɤst	rˈast	1
 FATHER	Proto-Slavic	otь̀cь	otĭ̌ʦĭ	отец	otˈɛʦ	otˈɤʦ	1
 HAPPINESS	Proto-Slavic	sъčę̑stьje	sŭʧẽ̂ːstĭje	щастие	ʃtˈastiɛ	sʧɛstˈɛ	5
@@ -117,7 +117,6 @@ TAKE	Proto-Slavic	vъzęti	vŭzẽti	взема	vzˈɛmɐ	vzˈɛti	2
 COLD	Proto-Slavic	xȏldьnъ	xôːldĭnŭ	хладен	xɫˈadɛn	xɫˈadɐn	1
 SPINE	Proto-Slavic	xrьbьtъ	xrĭbĭtŭ	хръбет	xrɐbˈɛt	xˈɤrbɐt	5
 LIVE	Proto-Slavic	živěti	ʒivɛːti	живея	ʒivˈɛjɐ	ʒivˈɛti	2
-ONE	Old Church Slavonic	единъ	jɛdˈin	един	ɛdˈin	jɛdˈin	1
 CLEAR	Old Church Slavonic	ꙗснъ	jˈɑsn	ясен	jˈasɛn	jˈɑsɐn	2
 ELBOW	Old Church Slavonic	лакъть	lˈɑkʊt	лакът	ɫˈakɐt	ɫˈɑkʊt	2
 COAL	Old Church Slavonic	ѫгль	ˈɔ̃ɡl	въглен	vˈɤɡlɛn	ˈɔ̃ɡɐɫ	6
@@ -130,14 +129,12 @@ BEARD	Old Church Slavonic	брада	brɑdˈɑ	брада	brɐdˈa	brɑdˈɑ	2
 BIRCH	Old Church Slavonic	брѣза	brˈæzɑ	бреза	brɛzˈa	brʲˈazɑ	4
 BEE	Old Church Slavonic	бъчела	bʧˈɛlɑ	пчела	pʧɛɫˈa	b̥ʧˈɛɫɑ	5
 BROTHER	Old Church Slavonic	братръ	brˈɑtr	брат	brˈat	brˈɑtɐr	3
-BE	Old Church Slavonic	бꙑти	bˈɯti	бъда	bˈɤdɐ	bˈɯti	3
+BE	Old Church Slavonic	бꙑти	bˈɯti	бъда	bˈɤdɐ	bˈiti	3
 TEN	Old Church Slavonic	десѧть	dˈɛsɛ̃t	десет	dˈɛsɛt	dˈɛsɛ̃t	1
 LONG	Old Church Slavonic	дльгъ	dlˈɪɡ	дълъг	dˈɤɫɐɡ̊	dɫˈɪɡ̊	4
 DAUGHTER	Old Church Slavonic	дъщи	dˈʊʃti	дъщеря	dɐʃtɛrʲˈa	dˈʊʃti	7
 TWO	Old Church Slavonic	дъва	dvˈɑ	два	dvˈa	dvˈɑ	1
-SMOKE	Old Church Slavonic	дꙑмъ	dˈɯm	дим	dˈim	dˈɯm	1
-DEER	Old Church Slavonic	ѥлень	jɛlˈɛn	елен	ɛlˈɛn	jɛlˈɛn	1
-LAKE	Old Church Slavonic	ѥзеръ	jˈɛzɛr	езеро	ˈɛzɛro	jˈɛzɛr	2
+LAKE	Old Church Slavonic	ѥзеръ	jˈɛzɛr	езеро	ˈɛzɛro	ˈɛzɛr	1
 I	Old Church Slavonic	азъ	ˈɑz	аз	ˈaz̥	ˈɑz̥	1
 VOICE	Old Church Slavonic	гласъ	ɡlˈɑs	глас	ɡɫˈas	ɡɫˈɑs	1
 HEAD	Old Church Slavonic	глава	ɡlɑvˈɑ	глава	ɡɫɐvˈa	ɡɫɑvˈɑ	2
@@ -146,18 +143,19 @@ CITY	Old Church Slavonic	градъ	ɡrˈɑd	град	ɡrˈad̥	ɡrˈɑd̥	1
 IRON	Old Church Slavonic	желѣзо	ʒɛlˈæzɔ	желязо	ʒɛlʲˈazo	ʒɛɫʲˈazo	1
 WOMAN	Old Church Slavonic	жена	ʒɛnˈɑ	жена	ʒɛnˈa	ʒɛnˈɑ	1
 SMOOTH	Old Church Slavonic	гладъкъ	ɡlˈɑdʊk	гладък	ɡɫˈadɐk	ɡɫˈɑdʊk	2
+TONGUE	Old Church Slavonic	ѩзꙑкъ	jɛ̃zˈɯk	език	ɛzˈik	ɛ̃zˈik	1
 PRICE	Old Church Slavonic	цѣна	ʦænˈɑ	цена	ʦɛnˈa	ʦɛnˈɑ	1
 BITE	Old Church Slavonic	кѫсати	kɔ̃sˈɑti	късам	kˈɤsɐm	kõsˈɑti	6
 WHAT	Old Church Slavonic	чьто	ʧtˈɔ	що	ʃtˈɔ	ʧtˈɔ	1
-STONE	Old Church Slavonic	камꙑ	kˈɑmɯ	камък	kˈamɐk	kˈɑmɯ	3
-FOUR	Old Church Slavonic	чєтꙑрє	ʧɛtˈɯrɛ	четири	ʧˈɛtiri	ʧɛtˈɯrɛ	4
+STONE	Old Church Slavonic	камꙑ	kˈɑmɯ	камък	kˈamɐk	kˈɑmi	3
+FOUR	Old Church Slavonic	чєтꙑрє	ʧɛtˈɯrɛ	четири	ʧˈɛtiri	ʧɛtˈirɛ	3
 SUMMER	Old Church Slavonic	лѣто	lˈætɔ	лято	lʲˈato	ɫʲˈato	1
 PEOPLE	Old Church Slavonic	людьѥ	lʲˈudjɛ	люде	lʲˈudɛ	ɫˈudjɛ	3
 HUSBAND	Old Church Slavonic	мѫжь	mˈɔ̃ʒ	мъж	mˈɤʒ̊	mˈɔ̃ʒ̊	2
 BRAIN	Old Church Slavonic	мозгъ	mˈɔzɡ	мозък	mˈɔzɐk	mˈɔz̥ɡ̊	3
 HOUSEFLY	Old Church Slavonic	моуха	mˈuxɑ	муха	muxˈa	mˈuxɑ	3
 MEAT	Old Church Slavonic	мѧсо	mˈɛ̃sɔ	месо	mɛsˈɔ	mˈɛ̃so	4
-WE	Old Church Slavonic	мꙑ	mˈɯ	ние	nˈiɛ	mˈɯ	3
+WE	Old Church Slavonic	мꙑ	mˈɯ	ние	nˈiɛ	mˈi	2
 FOG	Old Church Slavonic	мьгла	mɡlˈɑ	мъгла	mɐɡɫˈa	mɡɫˈɑ	2
 DEATH	Old Church Slavonic	съмрьть	smrˈɪt	смърт	smˈɤrt	smrˈɪt	3
 DEAD	Old Church Slavonic	мрьтвъ	mrˈɪtv	мъртъв	mˈɤrtɐf	mrˈɪtɐf	3
@@ -179,18 +177,15 @@ HEART	Old Church Slavonic	срьдьце	srˈɪdʦɛ	сърце	sɐrʦˈɛ	srˈ�
 GLORY	Old Church Slavonic	слава	slˈɑvɑ	слава	sɫˈavɐ	sɫˈɑvɑ	2
 OLD	Old Church Slavonic	старъ	stˈɑr	стар	stˈar	stˈɑr	1
 DREAM	Old Church Slavonic	сънъ	sˈʊn	сън	sˈɤn	sˈʊn	1
-SON	Old Church Slavonic	сꙑнъ	sˈɯn	син	sˈin	sˈɯn	1
-CHEESE	Old Church Slavonic	сꙑръ	sˈɯr	сир	sˈir	sˈɯr	1
 HOLY	Old Church Slavonic	свѧтъ	svˈɛ̃t	свят	svʲˈat	svˈɛ̃t	3
 HEAVY	Old Church Slavonic	тѧжькъ	tˈɛ̃ʒɪk	тежък	tˈɛʒɐk	tˈɛ̃ʒɪk	2
-THOU	Old Church Slavonic	тꙑ	tˈɯ	ти	tˈi	tˈɯ	1
 HARD	Old Church Slavonic	тврьдъ	tvrˈɪd	твърд	tvˈɤrd̥	tvrˈɪd̥	3
 WATER	Old Church Slavonic	вода	vɔdˈɑ	вода	vodˈa	vodˈɑ	1
 WASP	Old Church Slavonic	оса	ɔsˈɑ	оса	osˈa	osˈɑ	1
 WAX	Old Church Slavonic	воскъ	vˈɔsk	восък	vˈɔsɐk	vˈɔsk	1
 WOLF	Old Church Slavonic	влькъ	vlˈɪk	вълк	vˈɤɫk	vɫˈɪk	3
 WOOL	Old Church Slavonic	вльна	vlˈɪnɑ	вълна	vˈɤɫnɐ	vɫˈɪnɑ	4
-YOU	Old Church Slavonic	вꙑ	vˈɯ	вие	vˈiɛ	vˈɯ	2
+YOU	Old Church Slavonic	вꙑ	vˈɯ	вие	vˈiɛ	vˈi	1
 TOOTH	Old Church Slavonic	зѫбъ	zˈɔ̃b	зъб	zˈɤb̥	zˈɔ̃b̥	2
 WINTER	Old Church Slavonic	зима	zimˈɑ	зима	zˈimɐ	zimˈɑ	3
 EARTH	Old Church Slavonic	землꙗ	zɛmlʲˈɑ	земя	zɛmʲˈa	zɛmɫˈɑ	2
@@ -201,7 +196,6 @@ BLACK	Old Church Slavonic	чрьнъ	ʧrˈɪn	черен	ʧˈɛrɛn	ʧrˈɪn	4
 GOOD	Old Church Slavonic	добръ	dˈɔbr	добър	dobˈɤr	dˈɔbɐr	4
 RAIN	Old Church Slavonic	дъждь	dˈʊʒd	дъжд	dˈɤʒ̊d̥	dˈʊʒ̊d̥	1
 DAY	Old Church Slavonic	дьнь	dˈɪn	ден	dˈɛn	dˈɪn	1
-TONGUE	Old Church Slavonic	ѩзꙑкъ	jɛ̃zˈɯk	език	ɛzˈik	jɛ̃zˈɯk	3
 HOUR	Old Church Slavonic	година	ɡɔdˈinɑ	година	ɡodˈinɐ	ɡodˈinɑ	1
 DOVE	Old Church Slavonic	голѫбь	ɡˈɔlɔ̃b	гълъб	ɡˈɤɫɐb̥	ɡˈɔɫõb̥	3
 NAME	Old Church Slavonic	имѧ	ˈimɛ̃	име	ˈimɛ	ˈimɛ̃	1
@@ -212,7 +206,7 @@ LION	Old Church Slavonic	львъ	lˈɪv	лъв	ɫˈɤf	ɫˈɪf	1
 MILK	Old Church Slavonic	млѣко	mlækˈɔ	мляко	mlʲˈako	mɫɛkˈɔ	6
 MONTH	Old Church Slavonic	мѣсѧць	mˈæsɛ̃ʦ	месец	mˈɛsɛʦ	mˈɛsɛ̃ʦ	1
 SEA	Old Church Slavonic	морѥ	mˈɔrʲɛ	море	morˈɛ	mˈɔrɛ	3
-THOUGHT	Old Church Slavonic	мꙑсль	mˈɯsl	мисъл	mˈisɐɫ	mˈɯsɫ	2
+THOUGHT	Old Church Slavonic	мꙑсль	mˈɯsl	мисъл	mˈisɐɫ	mˈisɫ	1
 BRIDE	Old Church Slavonic	невѣста	nɛvˈæstɑ	невяста	nɛvʲˈastɐ	nɛvʲˈastɑ	1
 CLOUD	Old Church Slavonic	облакъ	ˈɔblɑk	облак	ˈɔbɫɐk	ˈɔbɫɑk	1
 EYE	Old Church Slavonic	око	ˈɔkɔ	око	okˈɔ	ˈɔko	4
@@ -222,7 +216,7 @@ SAND	Old Church Slavonic	пѣсъкъ	pæsˈʊk	пясък	pʲˈasɐk	pɛsˈʊk	
 FIELD	Old Church Slavonic	полѥ	pˈɔlʲɛ	поле	polˈɛ	pˈɔlɛ	3
 BIRD	Old Church Slavonic	пътица	ptˈiʦɑ	птица	ptˈiʦɐ	ptˈiʦɑ	1
 RIVER	Old Church Slavonic	рѣка	rækˈɑ	река	rɛkˈa	rɛkˈɑ	1
-FISH	Old Church Slavonic	рꙑба	rˈɯbɑ	риба	rˈibɐ	rˈɯbɑ	2
+FISH	Old Church Slavonic	рꙑба	rˈɯbɑ	риба	rˈibɐ	rˈibɑ	1
 HEALTHY	Old Church Slavonic	съдравъ	sdrˈɑv	здрав	zdrˈaf	zdrˈɑf	1
 CALF	Old Church Slavonic	телѧ	tɛlˈɛ̃	теле	tɛlˈɛ	tɛlˈɛ̃	1
 GRASS	Old Church Slavonic	трѣва	trævˈɑ	трева	trɛvˈa	trɛvˈɑ	1

@@ -21,7 +21,7 @@ def HavliksLaw(word):
         if i in yers_i:
             yers_i[i] = yer_type[0]
             yer_type.reverse()
-        elif re.search('[aeɛiɨoɔu]', seg):
+        elif re.search(rf'[{VOWELS}]', seg):
             yer_type = ['WEAK', 'STRONG']
     weak = [i for i in yers_i if yers_i[i] == 'WEAK']
     strong = [i for i in yers_i if yers_i[i] == 'STRONG']
@@ -71,9 +71,13 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Long /oː/ > /a/
     word.sub(r'o(́)?ː', r'a\1', description='Long /oː/ > /a/')
+
+    # Epenthesis of /w/ before accented word-initial high back vowels
+    # most likely occurs before /uː/ > /ɯː/
+    word.sub('(?<!.)(?=[uɯ]ː?[̀́̂̌ˀ])', 'w', description='Epenthesis of /w/ before word-initial /u/') 
     
-    # Long /uː/ unrounded to *y /ɨ/
-    word.sub(r'u(́)?ː', r'ɨ\1', description='Long /uː/ unrounded to *y /ɨ/')
+    # Long /uː/ unrounded to *y /ɯː/
+    word.sub(r'u(́)?ː', r'ɯ\1ː', description='Long /uː/ unrounded to *y /ɯː/')
 
     # /au̯/ > /aw/
     word.sub(r'a(́)?u̯', r'u\1ː', description='/au̯/ > /uː/')
@@ -172,7 +176,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Simplification of clusters
     word.sub('ps', 's', description='Simplification of clusters')
-    
+   
     # /w/ lost in syllable onset before unaccented rounded vowels
     word.sub(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', description='Initial /w/ lost before rounded vowels')
 

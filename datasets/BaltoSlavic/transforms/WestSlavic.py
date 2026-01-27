@@ -35,6 +35,9 @@ def SlovakRhythmicRule(form):
 def toWestSlavic(word, regions=[], **kwargs):
     word.set_stage('West Slavic')
 
+    # /ɯ/ > /ɨ/ (unsure when)
+    word.sub('ɯ', 'ɨ')
+
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
 
@@ -444,6 +447,12 @@ def toSorbian(word, **kwargs):
 
 def toUpperSorbian(word, **kwargs):
     word.set_stage('Upper Sorbian')
+
+    # /ɨ/ > /ɪ/
+    word.sub('ɨ', 'ɪ')
+
+    # /ɛ/ > /e/ after palatalized consonants
+    word.sub(rf'(?<=[ʲʨʥɕʑɲ])(ˈ)?ɛ', r'\1e', description='/ɛ/ > /e/ after palatalized consonants')
 
     # /ɡ/ > /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')

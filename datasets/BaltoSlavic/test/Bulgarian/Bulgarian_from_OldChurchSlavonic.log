@@ -1,5 +1,5 @@
-Old Church Slavonic > Bulgarian: 45.6% [72/158]
-Average 1.4 innovations
+Old Church Slavonic > Bulgarian: 63.3% [100/158]
+Average 1.6 innovations
 
 Bulgarian phones: 36 consonants, 11 vowels
 Consonants: b, bʲ, b̥, d, dʲ, d̥, f, j, k, l, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, t, tʲ, v, vʲ, x, z, z̥, ɡ, ɡ̊, ɫ, ʃ, ʒ, ʒ̊, ʦ, ʦʲ, ʧ
@@ -41,7 +41,7 @@ STAGE 1: MIDDLE BULGARIAN
 bʧˈɛlɑ > b̥ʧˈɛlɑ	Regressive voicing assimilation
 b̥ʧˈɛlɑ > b̥ʧˈɛla	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-b̥ʧˈɛla > b̥ʧˈɛɫa	/l/ darkening
+b̥ʧˈɛla > b̥ʧˈɛɫa	/l/ is dark when not palatalized, light otherwise
 b̥ʧˈɛɫa > b̥ʧˈɛɫɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 b̥ʧˈɛɫɐ		Final form
 
@@ -49,8 +49,8 @@ b̥ʧˈɛɫɐ		Final form
 	>Bulgarian: /bʲˈaɫ/ <бял> (2 changes)
 bˈæl		Etymon
 STAGE 1: MODERN BULGARIAN
-bˈæl > bˈæɫ	/l/ darkening
-bˈæɫ > bʲˈaɫ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+bˈæl > bʲˈal	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+bʲˈal > bʲˈaɫ	/l/ is dark when not palatalized, light otherwise
 bʲˈaɫ		Final form
 
 <Old Church Slavonic "GOD": /bˈɔɡ/ <богъ>
@@ -68,20 +68,23 @@ bˈɛz > bˈɛz̥	Final obstruent devoicing
 bˈɛz̥		Final form
 
 <Old Church Slavonic "BE": /bˈɯti/ <бꙑти>
-	>Bulgarian: */bˈiti/ - /bˈɤdɐ/ <бъда> [-3]
+	>Bulgarian: */bˈi/ - /bˈɤdɐ/ <бъда> [-3]
 bˈɯti		Etymon
 STAGE 1: MODERN BULGARIAN
 bˈɯti > bˈiti	/ɯ/ > /ɨ/ > /i/
-bˈiti		Final form
+bˈiti > bˈi	Loss of verbal infinitive
+bˈi		Final form
 
 <Old Church Slavonic "LONG": /dlˈɪɡ/ <дльгъ>
-	>Bulgarian: */dɫˈɪɡ̊/ - /dˈɤɫɐɡ̊/ <дълъг> [-4]
+	>Bulgarian: */dˈɤɫɡ̊/ - /dˈɤɫɐɡ̊/ <дълъг> [-1]
 dlˈɪɡ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-dlˈɪɡ > dlˈɪɡ̊	Final obstruent devoicing
+dlˈɪɡ > dˈɪlɡ	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+dˈɪlɡ > dˈɪlɡ̊	Final obstruent devoicing
 STAGE 2: MODERN BULGARIAN
-dlˈɪɡ̊ > dɫˈɪɡ̊	/l/ darkening
-dɫˈɪɡ̊		Final form
+dˈɪlɡ̊ > dˈɤlɡ̊	Strong yers merge to /ɤ/
+dˈɤlɡ̊ > dˈɤɫɡ̊	/l/ is dark when not palatalized, light otherwise
+dˈɤɫɡ̊		Final form
 
 <Old Church Slavonic "FRIEND": /drˈuɡ/ <дроугъ>
 	>Bulgarian: /drˈuɡ̊/ <друг> (1 changes)
@@ -107,19 +110,25 @@ dˈɔbɤr > dˈɔbɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 dˈɔbɐr		Final form
 
 <Old Church Slavonic "TEN": /dˈɛsɛ̃t/ <десѧть>
-	>Bulgarian: */dˈɛsɛ̃t/ - /dˈɛsɛt/ <десет> [-1]
+	>Bulgarian: /dˈɛsɛt/ <десет> (1 changes)
 dˈɛsɛ̃t		Etymon
-dˈɛsɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+dˈɛsɛ̃t > dˈɛsɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+dˈɛsɛt		Final form
 
 <Old Church Slavonic "NINE": /dˈɛvɛ̃t/ <девѧть>
-	>Bulgarian: */dˈɛvɛ̃t/ - /dˈɛvɛt/ <девет> [-1]
+	>Bulgarian: /dˈɛvɛt/ <девет> (1 changes)
 dˈɛvɛ̃t		Etymon
-dˈɛvɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+dˈɛvɛ̃t > dˈɛvɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+dˈɛvɛt		Final form
 
 <Old Church Slavonic "DAY": /dˈɪn/ <дьнь>
-	>Bulgarian: */dˈɪn/ - /dˈɛn/ <ден> [-1]
+	>Bulgarian: */dˈɤn/ - /dˈɛn/ <ден> [-1]
 dˈɪn		Etymon
-dˈɪn		Final form
+STAGE 1: MODERN BULGARIAN
+dˈɪn > dˈɤn	Strong yers merge to /ɤ/
+dˈɤn		Final form
 
 <Old Church Slavonic "SMOKE": /dˈɯm/ <дꙑмъ>
 	>Bulgarian: /dˈim/ <дим> (1 changes)
@@ -129,17 +138,21 @@ dˈɯm > dˈim	/ɯ/ > /ɨ/ > /i/
 dˈim		Final form
 
 <Old Church Slavonic "DAUGHTER": /dˈʊʃti/ <дъщи>
-	>Bulgarian: */dˈʊʃti/ - /dɐʃtɛrʲˈa/ <дъщеря> [-7]
+	>Bulgarian: */dˈɤʃti/ - /dɐʃtɛrʲˈa/ <дъщеря> [-7]
 dˈʊʃti		Etymon
-dˈʊʃti		Final form
+STAGE 1: MODERN BULGARIAN
+dˈʊʃti > dˈɤʃti	Strong yers merge to /ɤ/
+dˈɤʃti		Final form
 
 <Old Church Slavonic "RAIN": /dˈʊʒd/ <дъждь>
-	>Bulgarian: */dˈʊʒ̊d̥/ - /dˈɤʒ̊d̥/ <дъжд> [-1]
+	>Bulgarian: /dˈɤʒ̊d̥/ <дъжд> (3 changes)
 dˈʊʒd		Etymon
 STAGE 1: MIDDLE BULGARIAN
 dˈʊʒd > dˈʊʒd̥	Final obstruent devoicing
 dˈʊʒd̥ > dˈʊʒ̊d̥	Regressive voicing assimilation
-dˈʊʒ̊d̥		Final form
+STAGE 2: MODERN BULGARIAN
+dˈʊʒ̊d̥ > dˈɤʒ̊d̥	Strong yers merge to /ɤ/
+dˈɤʒ̊d̥		Final form
 
 <Old Church Slavonic "ONE": /jɛdˈin/ <единъ>
 	>Bulgarian: /ɛdˈin/ <един> (1 changes)
@@ -156,13 +169,14 @@ jɛlˈɛn > ɛlˈɛn	Initial /je~jɛ/ > /e~ɛ/
 ɛlˈɛn		Final form
 
 <Old Church Slavonic "TONGUE": /jɛ̃zˈɯk/ <ѩзꙑкъ>
-	>Bulgarian: */ɛ̃zˈik/ - /ɛzˈik/ <език> [-1]
+	>Bulgarian: /ɛzˈik/ <език> (3 changes)
 jɛ̃zˈɯk		Etymon
 STAGE 1: MIDDLE BULGARIAN
-jɛ̃zˈɯk > ɛ̃zˈɯk	Initial /je~jɛ/ > /e~ɛ/
+jɛ̃zˈɯk > jɛzˈɯk	Vowel denasalization: /ɛ̃/ > /ɛ/
+jɛzˈɯk > ɛzˈɯk	Initial /je~jɛ/ > /e~ɛ/
 STAGE 2: MODERN BULGARIAN
-ɛ̃zˈɯk > ɛ̃zˈik	/ɯ/ > /ɨ/ > /i/
-ɛ̃zˈik		Final form
+ɛzˈɯk > ɛzˈik	/ɯ/ > /ɨ/ > /i/
+ɛzˈik		Final form
 
 <Old Church Slavonic "CLEAR": /jˈɑsn/ <ꙗснъ>
 	>Bulgarian: */jˈasɐn/ - /jˈasɛn/ <ясен> [-1]
@@ -185,26 +199,27 @@ jˈɛzɛr > ˈɛzɛr	Initial /je~jɛ/ > /e~ɛ/
 	>Bulgarian: /kriɫˈɔ/ <крило> (1 changes)
 krilˈɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-krilˈɔ > kriɫˈɔ	/l/ darkening
+krilˈɔ > kriɫˈɔ	/l/ is dark when not palatalized, light otherwise
 kriɫˈɔ		Final form
 
 <Old Church Slavonic "KNEE": /kɔlˈænɔ/ <колѣно>
-	>Bulgarian: */koɫʲˈano/ - /kolʲˈano/ <коляно> [-1]
+	>Bulgarian: /kolʲˈano/ <коляно> (2 changes)
 kɔlˈænɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-kɔlˈænɔ > kɔɫˈænɔ	/l/ darkening
-kɔɫˈænɔ > kɔɫʲˈanɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
-kɔɫʲˈanɔ > koɫʲˈano	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-koɫʲˈano		Final form
+kɔlˈænɔ > kɔlʲˈanɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+kɔlʲˈanɔ > kolʲˈano	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+kolʲˈano		Final form
 
 <Old Church Slavonic "BITE": /kɔ̃sˈɑti/ <кѫсати>
-	>Bulgarian: */kõsˈati/ - /kˈɤsɐm/ <късам> [-6]
+	>Bulgarian: */kɐsˈa/ - /kˈɤsɐm/ <късам> [-4]
 kɔ̃sˈɑti		Etymon
 STAGE 1: MIDDLE BULGARIAN
-kɔ̃sˈɑti > kɔ̃sˈati	/ɑ/ > /a/
+kɔ̃sˈɑti > kɤsˈɑti	Vowel denasalization: /ɔ̃/ > /ɤ/
+kɤsˈɑti > kɤsˈati	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-kɔ̃sˈati > kõsˈati	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-kõsˈati		Final form
+kɤsˈati > kɐsˈati	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+kɐsˈati > kɐsˈa	Loss of verbal infinitive
+kɐsˈa		Final form
 
 <Old Church Slavonic "STONE": /kˈɑmɯ/ <камꙑ>
 	>Bulgarian: */kˈami/ - /kˈamɐk/ <камък> [-2]
@@ -246,7 +261,7 @@ kˈɔʒɐ		Final form
 lʲˈudjɛ		Etymon
 STAGE 1: MODERN BULGARIAN
 lʲˈudjɛ > lˈudjɛ	Loss of palatalization except before stressed yat <ě> or /j/
-lˈudjɛ > ɫˈudjɛ	/l/ darkening
+lˈudjɛ > ɫˈudjɛ	/l/ is dark when not palatalized, light otherwise
 ɫˈudjɛ		Final form
 
 <Old Church Slavonic "LEAF": /lˈist/ <листъ>
@@ -255,30 +270,30 @@ lˈist		Etymon
 lˈist		Final form
 
 <Old Church Slavonic "FOREST": /lˈæs/ <лѣсъ>
-	>Bulgarian: */ɫʲˈas/ - /lʲˈɛs/ <лес> [-2]
+	>Bulgarian: */lʲˈas/ - /lʲˈɛs/ <лес> [-1]
 lˈæs		Etymon
 STAGE 1: MODERN BULGARIAN
-lˈæs > ɫˈæs	/l/ darkening
-ɫˈæs > ɫʲˈas	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
-ɫʲˈas		Final form
+lˈæs > lʲˈas	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+lʲˈas		Final form
 
 <Old Church Slavonic "SUMMER": /lˈætɔ/ <лѣто>
-	>Bulgarian: */ɫʲˈato/ - /lʲˈato/ <лято> [-1]
+	>Bulgarian: /lʲˈato/ <лято> (2 changes)
 lˈætɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-lˈætɔ > ɫˈætɔ	/l/ darkening
-ɫˈætɔ > ɫʲˈatɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
-ɫʲˈatɔ > ɫʲˈato	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-ɫʲˈato		Final form
+lˈætɔ > lʲˈatɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+lʲˈatɔ > lʲˈato	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+lʲˈato		Final form
 
 <Old Church Slavonic "ELBOW": /lˈɑkʊt/ <лакъть>
-	>Bulgarian: */ɫˈakʊt/ - /ɫˈakɐt/ <лакът> [-1]
+	>Bulgarian: /ɫˈakɐt/ <лакът> (4 changes)
 lˈɑkʊt		Etymon
 STAGE 1: MIDDLE BULGARIAN
 lˈɑkʊt > lˈakʊt	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-lˈakʊt > ɫˈakʊt	/l/ darkening
-ɫˈakʊt		Final form
+lˈakʊt > lˈakɤt	Strong yers merge to /ɤ/
+lˈakɤt > ɫˈakɤt	/l/ is dark when not palatalized, light otherwise
+ɫˈakɤt > ɫˈakɐt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ɫˈakɐt		Final form
 
 <Old Church Slavonic "ICE": /lˈɛd/ <ледъ>
 	>Bulgarian: /lˈɛd̥/ <лед> (1 changes)
@@ -288,31 +303,32 @@ lˈɛd > lˈɛd̥	Final obstruent devoicing
 lˈɛd̥		Final form
 
 <Old Church Slavonic "LION": /lˈɪv/ <львъ>
-	>Bulgarian: */ɫˈɪf/ - /ɫˈɤf/ <лъв> [-1]
+	>Bulgarian: /ɫˈɤf/ <лъв> (3 changes)
 lˈɪv		Etymon
 STAGE 1: MIDDLE BULGARIAN
 lˈɪv > lˈɪf	Final obstruent devoicing
 STAGE 2: MODERN BULGARIAN
-lˈɪf > ɫˈɪf	/l/ darkening
-ɫˈɪf		Final form
+lˈɪf > lˈɤf	Strong yers merge to /ɤ/
+lˈɤf > ɫˈɤf	/l/ is dark when not palatalized, light otherwise
+ɫˈɤf		Final form
 
 <Old Church Slavonic "MILK": /mlækˈɔ/ <млѣко>
-	>Bulgarian: */mɫɛkˈɔ/ - /mlʲˈako/ <мляко> [-6]
+	>Bulgarian: */mlɛkˈɔ/ - /mlʲˈako/ <мляко> [-5]
 mlækˈɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-mlækˈɔ > mɫækˈɔ	/l/ darkening
-mɫækˈɔ > mɫɛkˈɔ	Remaining /æ/ merged with /ɛ/
-mɫɛkˈɔ		Final form
+mlækˈɔ > mlɛkˈɔ	Remaining /æ/ merged with /ɛ/
+mlɛkˈɔ		Final form
 
 <Old Church Slavonic "DEAD": /mrˈɪtv/ <мрьтвъ>
-	>Bulgarian: */mrˈɪtɐf/ - /mˈɤrtɐf/ <мъртъв> [-3]
+	>Bulgarian: */mrˈɤtɐf/ - /mˈɤrtɐf/ <мъртъв> [-2]
 mrˈɪtv		Etymon
 STAGE 1: MIDDLE BULGARIAN
 mrˈɪtv > mrˈɪtɤv	Fleeting vowel epenthesis to break up consonant clusters
 mrˈɪtɤv > mrˈɪtɤf	Final obstruent devoicing
 STAGE 2: MODERN BULGARIAN
-mrˈɪtɤf > mrˈɪtɐf	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-mrˈɪtɐf		Final form
+mrˈɪtɤf > mrˈɤtɤf	Strong yers merge to /ɤ/
+mrˈɤtɤf > mrˈɤtɐf	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+mrˈɤtɐf		Final form
 
 <Old Church Slavonic "FOG": /mɡlˈɑ/ <мьгла>
 	>Bulgarian: */mɡɫˈa/ - /mɐɡɫˈa/ <мъгла> [-1]
@@ -320,7 +336,7 @@ mɡlˈɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 mɡlˈɑ > mɡlˈa	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-mɡlˈa > mɡɫˈa	/l/ darkening
+mɡlˈa > mɡɫˈa	/l/ is dark when not palatalized, light otherwise
 mɡɫˈa		Final form
 
 <Old Church Slavonic "HOUSEFLY": /mˈuxɑ/ <моуха>
@@ -341,11 +357,13 @@ mʲˈastɔ > mʲˈasto	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 mʲˈasto		Final form
 
 <Old Church Slavonic "MONTH": /mˈæsɛ̃ʦ/ <мѣсѧць>
-	>Bulgarian: */mˈɛsɛ̃ʦ/ - /mˈɛsɛʦ/ <месец> [-1]
+	>Bulgarian: /mˈɛsɛʦ/ <месец> (2 changes)
 mˈæsɛ̃ʦ		Etymon
-STAGE 1: MODERN BULGARIAN
-mˈæsɛ̃ʦ > mˈɛsɛ̃ʦ	Remaining /æ/ merged with /ɛ/
-mˈɛsɛ̃ʦ		Final form
+STAGE 1: MIDDLE BULGARIAN
+mˈæsɛ̃ʦ > mˈæsɛʦ	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MODERN BULGARIAN
+mˈæsɛʦ > mˈɛsɛʦ	Remaining /æ/ merged with /ɛ/
+mˈɛsɛʦ		Final form
 
 <Old Church Slavonic "SEA": /mˈɔrʲɛ/ <морѥ>
 	>Bulgarian: */mˈɔrɛ/ - /morˈɛ/ <море> [-3]
@@ -363,20 +381,22 @@ mˈɔzɡ̊ > mˈɔz̥ɡ̊	Regressive voicing assimilation
 mˈɔz̥ɡ̊		Final form
 
 <Old Church Slavonic "WISE": /mˈɔ̃dr/ <мѫдръ>
-	>Bulgarian: */mˈɔ̃dɐr/ - /mˈɤdɐr/ <мъдър> [-2]
+	>Bulgarian: /mˈɤdɐr/ <мъдър> (3 changes)
 mˈɔ̃dr		Etymon
 STAGE 1: MIDDLE BULGARIAN
-mˈɔ̃dr > mˈɔ̃dɤr	Fleeting vowel epenthesis to break up consonant clusters
+mˈɔ̃dr > mˈɤdr	Vowel denasalization: /ɔ̃/ > /ɤ/
+mˈɤdr > mˈɤdɤr	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 2: MODERN BULGARIAN
-mˈɔ̃dɤr > mˈɔ̃dɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-mˈɔ̃dɐr		Final form
+mˈɤdɤr > mˈɤdɐr	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+mˈɤdɐr		Final form
 
 <Old Church Slavonic "HUSBAND": /mˈɔ̃ʒ/ <мѫжь>
-	>Bulgarian: */mˈɔ̃ʒ̊/ - /mˈɤʒ̊/ <мъж> [-2]
+	>Bulgarian: /mˈɤʒ̊/ <мъж> (2 changes)
 mˈɔ̃ʒ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-mˈɔ̃ʒ > mˈɔ̃ʒ̊	Final obstruent devoicing
-mˈɔ̃ʒ̊		Final form
+mˈɔ̃ʒ > mˈɤʒ	Vowel denasalization: /ɔ̃/ > /ɤ/
+mˈɤʒ > mˈɤʒ̊	Final obstruent devoicing
+mˈɤʒ̊		Final form
 
 <Old Church Slavonic "HONEY": /mˈɛd/ <медъ>
 	>Bulgarian: /mˈɛd̥/ <мед> (1 changes)
@@ -386,11 +406,13 @@ mˈɛd > mˈɛd̥	Final obstruent devoicing
 mˈɛd̥		Final form
 
 <Old Church Slavonic "MEAT": /mˈɛ̃sɔ/ <мѧсо>
-	>Bulgarian: */mˈɛ̃so/ - /mɛsˈɔ/ <месо> [-4]
+	>Bulgarian: */mˈɛso/ - /mɛsˈɔ/ <месо> [-3]
 mˈɛ̃sɔ		Etymon
-STAGE 1: MODERN BULGARIAN
-mˈɛ̃sɔ > mˈɛ̃so	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-mˈɛ̃so		Final form
+STAGE 1: MIDDLE BULGARIAN
+mˈɛ̃sɔ > mˈɛsɔ	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MODERN BULGARIAN
+mˈɛsɔ > mˈɛso	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+mˈɛso		Final form
 
 <Old Church Slavonic "WE": /mˈɯ/ <мꙑ>
 	>Bulgarian: */mˈi/ - /nˈiɛ/ <ние> [-2]
@@ -403,8 +425,8 @@ mˈi		Final form
 	>Bulgarian: */mˈisɫ/ - /mˈisɐɫ/ <мисъл> [-1]
 mˈɯsl		Etymon
 STAGE 1: MODERN BULGARIAN
-mˈɯsl > mˈɯsɫ	/l/ darkening
-mˈɯsɫ > mˈisɫ	/ɯ/ > /ɨ/ > /i/
+mˈɯsl > mˈisl	/ɯ/ > /ɨ/ > /i/
+mˈisl > mˈisɫ	/l/ is dark when not palatalized, light otherwise
 mˈisɫ		Final form
 
 <Old Church Slavonic "FOOT": /nɔɡˈɑ/ <нога>
@@ -439,9 +461,12 @@ nˈɔv > nˈɔf	Final obstruent devoicing
 nˈɔf		Final form
 
 <Old Church Slavonic "FINGERNAIL": /nˈɔɡʊt/ <ногъть>
-	>Bulgarian: */nˈɔɡʊt/ - /nˈɔkɐt/ <нокът> [-2]
+	>Bulgarian: */nˈɔɡɐt/ - /nˈɔkɐt/ <нокът> [-1]
 nˈɔɡʊt		Etymon
-nˈɔɡʊt		Final form
+STAGE 1: MODERN BULGARIAN
+nˈɔɡʊt > nˈɔɡɤt	Strong yers merge to /ɤ/
+nˈɔɡɤt > nˈɔɡɐt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+nˈɔɡɐt		Final form
 
 <Old Church Slavonic "NIGHT": /nˈɔʃt/ <нощь>
 	>Bulgarian: /nˈɔʃt/ <нощ> (0 changes)
@@ -449,16 +474,21 @@ nˈɔʃt		Etymon
 nˈɔʃt		Final form
 
 <Old Church Slavonic "FULL": /plˈɪn/ <пльнъ>
-	>Bulgarian: */pɫˈɪn/ - /pˈɤlɛn/ <пълен> [-4]
+	>Bulgarian: */pˈɤɫn/ - /pˈɤlɛn/ <пълен> [-2]
 plˈɪn		Etymon
-STAGE 1: MODERN BULGARIAN
-plˈɪn > pɫˈɪn	/l/ darkening
-pɫˈɪn		Final form
+STAGE 1: MIDDLE BULGARIAN
+plˈɪn > pˈɪln	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MODERN BULGARIAN
+pˈɪln > pˈɤln	Strong yers merge to /ɤ/
+pˈɤln > pˈɤɫn	/l/ is dark when not palatalized, light otherwise
+pˈɤɫn		Final form
 
 <Old Church Slavonic "FINGER": /prˈɪst/ <прьстъ>
-	>Bulgarian: */prˈɪst/ - /prˈɤst/ <пръст> [-1]
+	>Bulgarian: /prˈɤst/ <пръст> (1 changes)
 prˈɪst		Etymon
-prˈɪst		Final form
+STAGE 1: MODERN BULGARIAN
+prˈɪst > prˈɤst	Strong yers merge to /ɤ/
+prˈɤst		Final form
 
 <Old Church Slavonic "BIRD": /ptˈiʦɑ/ <пътица>
 	>Bulgarian: /ptˈiʦɐ/ <птица> (2 changes)
@@ -470,16 +500,19 @@ ptˈiʦa > ptˈiʦɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 ptˈiʦɐ		Final form
 
 <Old Church Slavonic "SAND": /pæsˈʊk/ <пѣсъкъ>
-	>Bulgarian: */pɛsˈʊk/ - /pʲˈasɐk/ <пясък> [-5]
+	>Bulgarian: */pɛsˈɤk/ - /pʲˈasɐk/ <пясък> [-5]
 pæsˈʊk		Etymon
 STAGE 1: MODERN BULGARIAN
-pæsˈʊk > pɛsˈʊk	Remaining /æ/ merged with /ɛ/
-pɛsˈʊk		Final form
+pæsˈʊk > pæsˈɤk	Strong yers merge to /ɤ/
+pæsˈɤk > pɛsˈɤk	Remaining /æ/ merged with /ɛ/
+pɛsˈɤk		Final form
 
 <Old Church Slavonic "DRINK": /pˈiti/ <пити>
-	>Bulgarian: */pˈiti/ - /pˈijɐ/ <пия> [-2]
+	>Bulgarian: */pˈi/ - /pˈijɐ/ <пия> [-2]
 pˈiti		Etymon
-pˈiti		Final form
+STAGE 1: MODERN BULGARIAN
+pˈiti > pˈi	Loss of verbal infinitive
+pˈi		Final form
 
 <Old Church Slavonic "FIELD": /pˈɔlʲɛ/ <полѥ>
 	>Bulgarian: */pˈɔlɛ/ - /polˈɛ/ <поле> [-3]
@@ -489,21 +522,25 @@ pˈɔlʲɛ > pˈɔlɛ	Loss of palatalization except before stressed yat <ě> or
 pˈɔlɛ		Final form
 
 <Old Church Slavonic "WAY": /pˈɔ̃t/ <пѫть>
-	>Bulgarian: */pˈɔ̃t/ - /pˈɤt/ <път> [-2]
+	>Bulgarian: /pˈɤt/ <път> (1 changes)
 pˈɔ̃t		Etymon
-pˈɔ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+pˈɔ̃t > pˈɤt	Vowel denasalization: /ɔ̃/ > /ɤ/
+pˈɤt		Final form
 
 <Old Church Slavonic "ASH": /pˈɛpɛl/ <пепелъ>
 	>Bulgarian: /pˈɛpɛɫ/ <пепел> (1 changes)
 pˈɛpɛl		Etymon
 STAGE 1: MODERN BULGARIAN
-pˈɛpɛl > pˈɛpɛɫ	/l/ darkening
+pˈɛpɛl > pˈɛpɛɫ	/l/ is dark when not palatalized, light otherwise
 pˈɛpɛɫ		Final form
 
 <Old Church Slavonic "FIVE": /pˈɛ̃t/ <пѧть>
-	>Bulgarian: */pˈɛ̃t/ - /pˈɛt/ <пет> [-1]
+	>Bulgarian: /pˈɛt/ <пет> (1 changes)
 pˈɛ̃t		Etymon
-pˈɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+pˈɛ̃t > pˈɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+pˈɛt		Final form
 
 <Old Church Slavonic "RIVER": /rækˈɑ/ <рѣка>
 	>Bulgarian: /rɛkˈa/ <река> (2 changes)
@@ -515,13 +552,14 @@ rækˈa > rɛkˈa	Remaining /æ/ merged with /ɛ/
 rɛkˈa		Final form
 
 <Old Church Slavonic "HAND": /rɔ̃kˈɑ/ <рѫка>
-	>Bulgarian: */rõkˈa/ - /rɐkˈa/ <ръка> [-2]
+	>Bulgarian: /rɐkˈa/ <ръка> (3 changes)
 rɔ̃kˈɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-rɔ̃kˈɑ > rɔ̃kˈa	/ɑ/ > /a/
+rɔ̃kˈɑ > rɤkˈɑ	Vowel denasalization: /ɔ̃/ > /ɤ/
+rɤkˈɑ > rɤkˈa	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-rɔ̃kˈa > rõkˈa	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-rõkˈa		Final form
+rɤkˈa > rɐkˈa	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+rɐkˈa		Final form
 
 <Old Church Slavonic "PLOUGH": /rˈɑlɔ/ <рало>
 	>Bulgarian: /rˈaɫo/ <рало> (3 changes)
@@ -529,7 +567,7 @@ rˈɑlɔ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 rˈɑlɔ > rˈalɔ	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-rˈalɔ > rˈaɫɔ	/l/ darkening
+rˈalɔ > rˈaɫɔ	/l/ is dark when not palatalized, light otherwise
 rˈaɫɔ > rˈaɫo	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 rˈaɫo		Final form
 
@@ -572,21 +610,24 @@ slˈɑvɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 slˈɑvɑ > slˈava	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-slˈava > sɫˈava	/l/ darkening
+slˈava > sɫˈava	/l/ is dark when not palatalized, light otherwise
 sɫˈava > sɫˈavɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 sɫˈavɐ		Final form
 
 <Old Church Slavonic "SUN": /slˈʊnʦɛ/ <слъньце>
-	>Bulgarian: */sɫˈʊnʦɛ/ - /sɫˈɤnʦɛ/ <слънце> [-1]
+	>Bulgarian: /sɫˈɤnʦɛ/ <слънце> (2 changes)
 slˈʊnʦɛ		Etymon
 STAGE 1: MODERN BULGARIAN
-slˈʊnʦɛ > sɫˈʊnʦɛ	/l/ darkening
-sɫˈʊnʦɛ		Final form
+slˈʊnʦɛ > slˈɤnʦɛ	Strong yers merge to /ɤ/
+slˈɤnʦɛ > sɫˈɤnʦɛ	/l/ is dark when not palatalized, light otherwise
+sɫˈɤnʦɛ		Final form
 
 <Old Church Slavonic "DEATH": /smrˈɪt/ <съмрьть>
-	>Bulgarian: */smrˈɪt/ - /smˈɤrt/ <смърт> [-3]
+	>Bulgarian: */smrˈɤt/ - /smˈɤrt/ <смърт> [-2]
 smrˈɪt		Etymon
-smrˈɪt		Final form
+STAGE 1: MODERN BULGARIAN
+smrˈɪt > smrˈɤt	Strong yers merge to /ɤ/
+smrˈɤt		Final form
 
 <Old Church Slavonic "SNOW": /snˈæɡ/ <снѣгъ>
 	>Bulgarian: /snʲˈaɡ̊/ <сняг> (2 changes)
@@ -598,11 +639,14 @@ snˈæɡ̊ > snʲˈaɡ̊	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless follow
 snʲˈaɡ̊		Final form
 
 <Old Church Slavonic "HEART": /srˈɪdʦɛ/ <срьдьце>
-	>Bulgarian: */srˈɪʦɛ/ - /sɐrʦˈɛ/ <сърце> [-4]
+	>Bulgarian: */sˈɤrʦɛ/ - /sɐrʦˈɛ/ <сърце> [-3]
 srˈɪdʦɛ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 srˈɪdʦɛ > srˈɪʦɛ	/tʦ, dʦ/ > /ʦ/
-srˈɪʦɛ		Final form
+srˈɪʦɛ > sˈɪrʦɛ	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MODERN BULGARIAN
+sˈɪrʦɛ > sˈɤrʦɛ	Strong yers merge to /ɤ/
+sˈɤrʦɛ		Final form
 
 <Old Church Slavonic "OLD": /stˈɑr/ <старъ>
 	>Bulgarian: /stˈar/ <стар> (1 changes)
@@ -620,13 +664,15 @@ stˈɔ		Final form
 	>Bulgarian: /stˈɔɫ/ <стол> (1 changes)
 stˈɔl		Etymon
 STAGE 1: MODERN BULGARIAN
-stˈɔl > stˈɔɫ	/l/ darkening
+stˈɔl > stˈɔɫ	/l/ is dark when not palatalized, light otherwise
 stˈɔɫ		Final form
 
 <Old Church Slavonic "HOLY": /svˈɛ̃t/ <свѧтъ>
-	>Bulgarian: */svˈɛ̃t/ - /svʲˈat/ <свят> [-3]
+	>Bulgarian: */svˈɛt/ - /svʲˈat/ <свят> [-2]
 svˈɛ̃t		Etymon
-svˈɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+svˈɛ̃t > svˈɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+svˈɛt		Final form
 
 <Old Church Slavonic "DRY": /sˈux/ <соухъ>
 	>Bulgarian: /sˈux/ <сух> (0 changes)
@@ -645,7 +691,7 @@ sˈad̥		Final form
 	>Bulgarian: /sˈɔɫ/ <сол> (1 changes)
 sˈɔl		Etymon
 STAGE 1: MODERN BULGARIAN
-sˈɔl > sˈɔɫ	/l/ darkening
+sˈɔl > sˈɔɫ	/l/ is dark when not palatalized, light otherwise
 sˈɔɫ		Final form
 
 <Old Church Slavonic "SEVEN": /sˈɛdm/ <седмь>
@@ -672,9 +718,11 @@ sˈɯr > sˈir	/ɯ/ > /ɨ/ > /i/
 sˈir		Final form
 
 <Old Church Slavonic "DREAM": /sˈʊn/ <сънъ>
-	>Bulgarian: */sˈʊn/ - /sˈɤn/ <сън> [-1]
+	>Bulgarian: /sˈɤn/ <сън> (1 changes)
 sˈʊn		Etymon
-sˈʊn		Final form
+STAGE 1: MODERN BULGARIAN
+sˈʊn > sˈɤn	Strong yers merge to /ɤ/
+sˈɤn		Final form
 
 <Old Church Slavonic "GRASS": /trævˈɑ/ <трѣва>
 	>Bulgarian: /trɛvˈa/ <трева> (2 changes)
@@ -691,16 +739,21 @@ trˈi		Etymon
 trˈi		Final form
 
 <Old Church Slavonic "HARD": /tvrˈɪd/ <тврьдъ>
-	>Bulgarian: */tvrˈɪd̥/ - /tvˈɤrd̥/ <твърд> [-3]
+	>Bulgarian: /tvˈɤrd̥/ <твърд> (3 changes)
 tvrˈɪd		Etymon
 STAGE 1: MIDDLE BULGARIAN
-tvrˈɪd > tvrˈɪd̥	Final obstruent devoicing
-tvrˈɪd̥		Final form
+tvrˈɪd > tvˈɪrd	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+tvˈɪrd > tvˈɪrd̥	Final obstruent devoicing
+STAGE 2: MODERN BULGARIAN
+tvˈɪrd̥ > tvˈɤrd̥	Strong yers merge to /ɤ/
+tvˈɤrd̥		Final form
 
 <Old Church Slavonic "CALF": /tɛlˈɛ̃/ <телѧ>
-	>Bulgarian: */tɛlˈɛ̃/ - /tɛlˈɛ/ <теле> [-1]
+	>Bulgarian: /tɛlˈɛ/ <теле> (1 changes)
 tɛlˈɛ̃		Etymon
-tɛlˈɛ̃		Final form
+STAGE 1: MIDDLE BULGARIAN
+tɛlˈɛ̃ > tɛlˈɛ	Vowel denasalization: /ɛ̃/ > /ɛ/
+tɛlˈɛ		Final form
 
 <Old Church Slavonic "QUIET": /tˈix/ <тихъ>
 	>Bulgarian: /tˈix/ <тих> (0 changes)
@@ -711,8 +764,8 @@ tˈix		Final form
 	>Bulgarian: /tʲˈaɫo/ <тяло> (3 changes)
 tˈælɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-tˈælɔ > tˈæɫɔ	/l/ darkening
-tˈæɫɔ > tʲˈaɫɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+tˈælɔ > tʲˈalɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+tʲˈalɔ > tʲˈaɫɔ	/l/ is dark when not palatalized, light otherwise
 tʲˈaɫɔ > tʲˈaɫo	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 tʲˈaɫo		Final form
 
@@ -722,14 +775,19 @@ tˈɔpl		Etymon
 STAGE 1: MIDDLE BULGARIAN
 tˈɔpl > tˈɔpɤl	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 2: MODERN BULGARIAN
-tˈɔpɤl > tˈɔpɤɫ	/l/ darkening
+tˈɔpɤl > tˈɔpɤɫ	/l/ is dark when not palatalized, light otherwise
 tˈɔpɤɫ > tˈɔpɐɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 tˈɔpɐɫ		Final form
 
 <Old Church Slavonic "HEAVY": /tˈɛ̃ʒɪk/ <тѧжькъ>
-	>Bulgarian: */tˈɛ̃ʒɪk/ - /tˈɛʒɐk/ <тежък> [-2]
+	>Bulgarian: /tˈɛʒɐk/ <тежък> (3 changes)
 tˈɛ̃ʒɪk		Etymon
-tˈɛ̃ʒɪk		Final form
+STAGE 1: MIDDLE BULGARIAN
+tˈɛ̃ʒɪk > tˈɛʒɪk	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MODERN BULGARIAN
+tˈɛʒɪk > tˈɛʒɤk	Strong yers merge to /ɤ/
+tˈɛʒɤk > tˈɛʒɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+tˈɛʒɐk		Final form
 
 <Old Church Slavonic "THOU": /tˈɯ/ <тꙑ>
 	>Bulgarian: /tˈi/ <ти> (1 changes)
@@ -751,43 +809,50 @@ v		Etymon
 v		Final form
 
 <Old Church Slavonic "SEE": /vidˈæti/ <видѣти>
-	>Bulgarian: */vidˈɛti/ - /vˈidʲɐ/ <видя> [-5]
+	>Bulgarian: */vidˈɛ/ - /vˈidʲɐ/ <видя> [-3]
 vidˈæti		Etymon
 STAGE 1: MODERN BULGARIAN
 vidˈæti > vidˈɛti	Remaining /æ/ merged with /ɛ/
-vidˈɛti		Final form
+vidˈɛti > vidˈɛ	Loss of verbal infinitive
+vidˈɛ		Final form
 
 <Old Church Slavonic "DRAG": /vlæʃtˈi/ <влѣщи>
-	>Bulgarian: */vɫɛʃtˈi/ - /vlɛkˈɤ/ <влека> [-4]
+	>Bulgarian: */vlɛʃtˈi/ - /vlɛkˈɤ/ <влека> [-3]
 vlæʃtˈi		Etymon
 STAGE 1: MODERN BULGARIAN
-vlæʃtˈi > vɫæʃtˈi	/l/ darkening
-vɫæʃtˈi > vɫɛʃtˈi	Remaining /æ/ merged with /ɛ/
-vɫɛʃtˈi		Final form
+vlæʃtˈi > vlɛʃtˈi	Remaining /æ/ merged with /ɛ/
+vlɛʃtˈi		Final form
 
 <Old Church Slavonic "WOLF": /vlˈɪk/ <влькъ>
-	>Bulgarian: */vɫˈɪk/ - /vˈɤɫk/ <вълк> [-3]
+	>Bulgarian: /vˈɤɫk/ <вълк> (3 changes)
 vlˈɪk		Etymon
-STAGE 1: MODERN BULGARIAN
-vlˈɪk > vɫˈɪk	/l/ darkening
-vɫˈɪk		Final form
+STAGE 1: MIDDLE BULGARIAN
+vlˈɪk > vˈɪlk	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MODERN BULGARIAN
+vˈɪlk > vˈɤlk	Strong yers merge to /ɤ/
+vˈɤlk > vˈɤɫk	/l/ is dark when not palatalized, light otherwise
+vˈɤɫk		Final form
 
 <Old Church Slavonic "WOOL": /vlˈɪnɑ/ <вльна>
-	>Bulgarian: */vɫˈɪnɐ/ - /vˈɤɫnɐ/ <вълна> [-3]
+	>Bulgarian: /vˈɤɫnɐ/ <вълна> (5 changes)
 vlˈɪnɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 vlˈɪnɑ > vlˈɪna	/ɑ/ > /a/
+vlˈɪna > vˈɪlna	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
 STAGE 2: MODERN BULGARIAN
-vlˈɪna > vɫˈɪna	/l/ darkening
-vɫˈɪna > vɫˈɪnɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-vɫˈɪnɐ		Final form
+vˈɪlna > vˈɤlna	Strong yers merge to /ɤ/
+vˈɤlna > vˈɤɫna	/l/ is dark when not palatalized, light otherwise
+vˈɤɫna > vˈɤɫnɐ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+vˈɤɫnɐ		Final form
 
-<Old Church Slavonic "TAKE": /vzˈæti/ <възѧти>
-	>Bulgarian: */vzˈɛti/ - /vzˈɛmɐ/ <взема> [-2]
-vzˈæti		Etymon
-STAGE 1: MODERN BULGARIAN
-vzˈæti > vzˈɛti	Remaining /æ/ merged with /ɛ/
-vzˈɛti		Final form
+<Old Church Slavonic "TAKE": /vzˈɛ̃ti/ <възѧти>
+	>Bulgarian: */vzˈɛ/ - /vzˈɛmɐ/ <взема> [-2]
+vzˈɛ̃ti		Etymon
+STAGE 1: MIDDLE BULGARIAN
+vzˈɛ̃ti > vzˈɛti	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MODERN BULGARIAN
+vzˈɛti > vzˈɛ	Loss of verbal infinitive
+vzˈɛ		Final form
 
 <Old Church Slavonic "WATER": /vɔdˈɑ/ <вода>
 	>Bulgarian: /vodˈa/ <вода> (2 changes)
@@ -804,11 +869,14 @@ vɛlˈik		Etymon
 vɛlˈik		Final form
 
 <Old Church Slavonic "TIE": /vɛ̃zˈɑti/ <вѧзати>
-	>Bulgarian: */vɛ̃zˈati/ - /vˈɛʒɐ/ <вежа> [-6]
+	>Bulgarian: */vɛzˈa/ - /vˈɛʒɐ/ <вежа> [-4]
 vɛ̃zˈɑti		Etymon
 STAGE 1: MIDDLE BULGARIAN
-vɛ̃zˈɑti > vɛ̃zˈati	/ɑ/ > /a/
-vɛ̃zˈati		Final form
+vɛ̃zˈɑti > vɛzˈɑti	Vowel denasalization: /ɛ̃/ > /ɛ/
+vɛzˈɑti > vɛzˈati	/ɑ/ > /a/
+STAGE 2: MODERN BULGARIAN
+vɛzˈati > vɛzˈa	Loss of verbal infinitive
+vɛzˈa		Final form
 
 <Old Church Slavonic "WIND": /vˈætr/ <вѣтръ>
 	>Bulgarian: /vʲˈatɐr/ <вятър> (3 changes)
@@ -824,7 +892,7 @@ vʲˈatɐr		Final form
 	>Bulgarian: /vˈɔɫ/ <вол> (1 changes)
 vˈɔl		Etymon
 STAGE 1: MODERN BULGARIAN
-vˈɔl > vˈɔɫ	/l/ darkening
+vˈɔl > vˈɔɫ	/l/ is dark when not palatalized, light otherwise
 vˈɔɫ		Final form
 
 <Old Church Slavonic "WAX": /vˈɔsk/ <воскъ>
@@ -845,33 +913,35 @@ vˈɯ > vˈi	/ɯ/ > /ɨ/ > /i/
 vˈi		Final form
 
 <Old Church Slavonic "BREAD": /xlˈæb/ <хлѣбъ>
-	>Bulgarian: */xɫʲˈab̥/ - /xlʲˈab̥/ <хляб> [-1]
+	>Bulgarian: /xlʲˈab̥/ <хляб> (2 changes)
 xlˈæb		Etymon
 STAGE 1: MIDDLE BULGARIAN
 xlˈæb > xlˈæb̥	Final obstruent devoicing
 STAGE 2: MODERN BULGARIAN
-xlˈæb̥ > xɫˈæb̥	/l/ darkening
-xɫˈæb̥ > xɫʲˈab̥	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
-xɫʲˈab̥		Final form
+xlˈæb̥ > xlʲˈab̥	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+xlʲˈab̥		Final form
 
 <Old Church Slavonic "COLD": /xlˈɑdɪn/ <хладьнъ>
-	>Bulgarian: */xɫˈadɪn/ - /xɫˈadɛn/ <хладен> [-1]
+	>Bulgarian: */xɫˈadɐn/ - /xɫˈadɛn/ <хладен> [-1]
 xlˈɑdɪn		Etymon
 STAGE 1: MIDDLE BULGARIAN
 xlˈɑdɪn > xlˈadɪn	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-xlˈadɪn > xɫˈadɪn	/l/ darkening
-xɫˈadɪn		Final form
+xlˈadɪn > xlˈadɤn	Strong yers merge to /ɤ/
+xlˈadɤn > xɫˈadɤn	/l/ is dark when not palatalized, light otherwise
+xɫˈadɤn > xɫˈadɐn	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+xɫˈadɐn		Final form
 
 <Old Church Slavonic "SPINE": /xrbˈɪt/ <хрьбьтъ>
-	>Bulgarian: */xɐrbˈɪt/ - /xrɐbˈɛt/ <хръбет> [-3]
+	>Bulgarian: */xɐrbˈɤt/ - /xrɐbˈɛt/ <хръбет> [-3]
 xrbˈɪt		Etymon
 STAGE 1: MIDDLE BULGARIAN
 xrbˈɪt > xr̩bˈɪt	Syllabification of /r, l/
 STAGE 2: MODERN BULGARIAN
-xr̩bˈɪt > xɤrbˈɪt	/ɤ/ inserted before syllabic liquids
-xɤrbˈɪt > xɐrbˈɪt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-xɐrbˈɪt		Final form
+xr̩bˈɪt > xr̩bˈɤt	Strong yers merge to /ɤ/
+xr̩bˈɤt > xɤrbˈɤt	/ɤ/ inserted before syllabic liquids
+xɤrbˈɤt > xɐrbˈɤt	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+xɐrbˈɤt		Final form
 
 <Old Church Slavonic "WINTER": /zimˈɑ/ <зима>
 	>Bulgarian: */zimˈa/ - /zˈimɐ/ <зима> [-3]
@@ -881,11 +951,13 @@ zimˈɑ > zimˈa	/ɑ/ > /a/
 zimˈa		Final form
 
 <Old Church Slavonic "KNOW": /znˈɑti/ <знати>
-	>Bulgarian: */znˈati/ - /znˈajɐ/ <зная> [-2]
+	>Bulgarian: */znˈa/ - /znˈajɐ/ <зная> [-2]
 znˈɑti		Etymon
 STAGE 1: MIDDLE BULGARIAN
 znˈɑti > znˈati	/ɑ/ > /a/
-znˈati		Final form
+STAGE 2: MODERN BULGARIAN
+znˈati > znˈa	Loss of verbal infinitive
+znˈa		Final form
 
 <Old Church Slavonic "STAR": /zvæzdˈɑ/ <звѣзда>
 	>Bulgarian: /zvɛzdˈa/ <звезда> (2 changes)
@@ -915,15 +987,16 @@ STAGE 1: MIDDLE BULGARIAN
 zɛmlʲˈɑ > zɛmlʲˈa	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
 zɛmlʲˈa > zɛmlˈa	Loss of palatalization except before stressed yat <ě> or /j/
-zɛmlˈa > zɛmɫˈa	/l/ darkening
+zɛmlˈa > zɛmɫˈa	/l/ is dark when not palatalized, light otherwise
 zɛmɫˈa		Final form
 
 <Old Church Slavonic "TOOTH": /zˈɔ̃b/ <зѫбъ>
-	>Bulgarian: */zˈɔ̃b̥/ - /zˈɤb̥/ <зъб> [-2]
+	>Bulgarian: /zˈɤb̥/ <зъб> (2 changes)
 zˈɔ̃b		Etymon
 STAGE 1: MIDDLE BULGARIAN
-zˈɔ̃b > zˈɔ̃b̥	Final obstruent devoicing
-zˈɔ̃b̥		Final form
+zˈɔ̃b > zˈɤb	Vowel denasalization: /ɔ̃/ > /ɤ/
+zˈɤb > zˈɤb̥	Final obstruent devoicing
+zˈɤb̥		Final form
 
 <Old Church Slavonic "NUT": /ɔrˈæx/ <орѣхъ>
 	>Bulgarian: */orʲˈax/ - /ˈɔrɛx/ <орех> [-5]
@@ -934,12 +1007,13 @@ STAGE 1: MODERN BULGARIAN
 orʲˈax		Final form
 
 <Old Church Slavonic "EAGLE": /ɔrˈɪl/ <орьлъ>
-	>Bulgarian: */orˈɪɫ/ - /orˈɛɫ/ <орел> [-1]
+	>Bulgarian: */orˈɤɫ/ - /orˈɛɫ/ <орел> [-1]
 ɔrˈɪl		Etymon
 STAGE 1: MODERN BULGARIAN
-ɔrˈɪl > ɔrˈɪɫ	/l/ darkening
-ɔrˈɪɫ > orˈɪɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-orˈɪɫ		Final form
+ɔrˈɪl > ɔrˈɤl	Strong yers merge to /ɤ/
+ɔrˈɤl > ɔrˈɤɫ	/l/ is dark when not palatalized, light otherwise
+ɔrˈɤɫ > orˈɤɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+orˈɤɫ		Final form
 
 <Old Church Slavonic "WASP": /ɔsˈɑ/ <оса>
 	>Bulgarian: /osˈa/ <оса> (2 changes)
@@ -951,11 +1025,12 @@ STAGE 2: MODERN BULGARIAN
 osˈa		Final form
 
 <Old Church Slavonic "FATHER": /ɔtˈɪʦ/ <отьць>
-	>Bulgarian: */otˈɪʦ/ - /otˈɛʦ/ <отец> [-1]
+	>Bulgarian: */otˈɤʦ/ - /otˈɛʦ/ <отец> [-1]
 ɔtˈɪʦ		Etymon
 STAGE 1: MODERN BULGARIAN
-ɔtˈɪʦ > otˈɪʦ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-otˈɪʦ		Final form
+ɔtˈɪʦ > ɔtˈɤʦ	Strong yers merge to /ɤ/
+ɔtˈɤʦ > otˈɤʦ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+otˈɤʦ		Final form
 
 <Old Church Slavonic "HEAD": /ɡlɑvˈɑ/ <глава>
 	>Bulgarian: /ɡɫɐvˈa/ <глава> (3 changes)
@@ -963,7 +1038,7 @@ otˈɪʦ		Final form
 STAGE 1: MIDDLE BULGARIAN
 ɡlɑvˈɑ > ɡlavˈa	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-ɡlavˈa > ɡɫavˈa	/l/ darkening
+ɡlavˈa > ɡɫavˈa	/l/ is dark when not palatalized, light otherwise
 ɡɫavˈa > ɡɫɐvˈa	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 ɡɫɐvˈa		Final form
 
@@ -971,17 +1046,19 @@ STAGE 2: MODERN BULGARIAN
 	>Bulgarian: /ɡɫˈux/ <глух> (1 changes)
 ɡlˈux		Etymon
 STAGE 1: MODERN BULGARIAN
-ɡlˈux > ɡɫˈux	/l/ darkening
+ɡlˈux > ɡɫˈux	/l/ is dark when not palatalized, light otherwise
 ɡɫˈux		Final form
 
 <Old Church Slavonic "SMOOTH": /ɡlˈɑdʊk/ <гладъкъ>
-	>Bulgarian: */ɡɫˈadʊk/ - /ɡɫˈadɐk/ <гладък> [-1]
+	>Bulgarian: /ɡɫˈadɐk/ <гладък> (4 changes)
 ɡlˈɑdʊk		Etymon
 STAGE 1: MIDDLE BULGARIAN
 ɡlˈɑdʊk > ɡlˈadʊk	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-ɡlˈadʊk > ɡɫˈadʊk	/l/ darkening
-ɡɫˈadʊk		Final form
+ɡlˈadʊk > ɡlˈadɤk	Strong yers merge to /ɤ/
+ɡlˈadɤk > ɡɫˈadɤk	/l/ is dark when not palatalized, light otherwise
+ɡɫˈadɤk > ɡɫˈadɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ɡɫˈadɐk		Final form
 
 <Old Church Slavonic "VOICE": /ɡlˈɑs/ <гласъ>
 	>Bulgarian: /ɡɫˈas/ <глас> (2 changes)
@@ -989,7 +1066,7 @@ STAGE 2: MODERN BULGARIAN
 STAGE 1: MIDDLE BULGARIAN
 ɡlˈɑs > ɡlˈas	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-ɡlˈas > ɡɫˈas	/l/ darkening
+ɡlˈas > ɡɫˈas	/l/ is dark when not palatalized, light otherwise
 ɡɫˈas		Final form
 
 <Old Church Slavonic "CITY": /ɡrˈɑd/ <градъ>
@@ -1019,14 +1096,15 @@ STAGE 2: MODERN BULGARIAN
 ɡorˈa		Final form
 
 <Old Church Slavonic "DOVE": /ɡˈɔlɔ̃b/ <голѫбь>
-	>Bulgarian: */ɡˈɔɫõb̥/ - /ɡˈɤɫɐb̥/ <гълъб> [-3]
+	>Bulgarian: */ɡˈɔɫɐb̥/ - /ɡˈɤɫɐb̥/ <гълъб> [-1]
 ɡˈɔlɔ̃b		Etymon
 STAGE 1: MIDDLE BULGARIAN
-ɡˈɔlɔ̃b > ɡˈɔlɔ̃b̥	Final obstruent devoicing
+ɡˈɔlɔ̃b > ɡˈɔlɤb	Vowel denasalization: /ɔ̃/ > /ɤ/
+ɡˈɔlɤb > ɡˈɔlɤb̥	Final obstruent devoicing
 STAGE 2: MODERN BULGARIAN
-ɡˈɔlɔ̃b̥ > ɡˈɔɫɔ̃b̥	/l/ darkening
-ɡˈɔɫɔ̃b̥ > ɡˈɔɫõb̥	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-ɡˈɔɫõb̥		Final form
+ɡˈɔlɤb̥ > ɡˈɔɫɤb̥	/l/ is dark when not palatalized, light otherwise
+ɡˈɔɫɤb̥ > ɡˈɔɫɐb̥	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ɡˈɔɫɐb̥		Final form
 
 <Old Church Slavonic "SIX": /ʃˈɛst/ <шесть>
 	>Bulgarian: /ʃˈɛst/ <шест> (0 changes)
@@ -1034,20 +1112,22 @@ STAGE 2: MODERN BULGARIAN
 ʃˈɛst		Final form
 
 <Old Church Slavonic "YELLOW": /ʒlˈʊt/ <жлътъ>
-	>Bulgarian: */ʒɫˈʊt/ - /ʒˈɤɫt/ <жълт> [-3]
+	>Bulgarian: /ʒˈɤɫt/ <жълт> (3 changes)
 ʒlˈʊt		Etymon
-STAGE 1: MODERN BULGARIAN
-ʒlˈʊt > ʒɫˈʊt	/l/ darkening
-ʒɫˈʊt		Final form
+STAGE 1: MIDDLE BULGARIAN
+ʒlˈʊt > ʒˈʊlt	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MODERN BULGARIAN
+ʒˈʊlt > ʒˈɤlt	Strong yers merge to /ɤ/
+ʒˈɤlt > ʒˈɤɫt	/l/ is dark when not palatalized, light otherwise
+ʒˈɤɫt		Final form
 
 <Old Church Slavonic "IRON": /ʒɛlˈæzɔ/ <желѣзо>
-	>Bulgarian: */ʒɛɫʲˈazo/ - /ʒɛlʲˈazo/ <желязо> [-1]
+	>Bulgarian: /ʒɛlʲˈazo/ <желязо> (2 changes)
 ʒɛlˈæzɔ		Etymon
 STAGE 1: MODERN BULGARIAN
-ʒɛlˈæzɔ > ʒɛɫˈæzɔ	/l/ darkening
-ʒɛɫˈæzɔ > ʒɛɫʲˈazɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
-ʒɛɫʲˈazɔ > ʒɛɫʲˈazo	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-ʒɛɫʲˈazo		Final form
+ʒɛlˈæzɔ > ʒɛlʲˈazɔ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+ʒɛlʲˈazɔ > ʒɛlʲˈazo	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ʒɛlʲˈazo		Final form
 
 <Old Church Slavonic "WOMAN": /ʒɛnˈɑ/ <жена>
 	>Bulgarian: /ʒɛnˈa/ <жена> (1 changes)
@@ -1083,23 +1163,27 @@ STAGE 2: MODERN BULGARIAN
 	>Bulgarian: /ʦʲˈaɫ/ <цял> (2 changes)
 ʦˈæl		Etymon
 STAGE 1: MODERN BULGARIAN
-ʦˈæl > ʦˈæɫ	/l/ darkening
-ʦˈæɫ > ʦʲˈaɫ	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+ʦˈæl > ʦʲˈal	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+ʦʲˈal > ʦʲˈaɫ	/l/ is dark when not palatalized, light otherwise
 ʦʲˈaɫ		Final form
 
 <Old Church Slavonic "PERSON": /ʧlɔvˈæk/ <чловѣкъ>
 	>Bulgarian: */ʧɫovʲˈak/ - /ʧovˈɛk/ <човек> [-3]
 ʧlɔvˈæk		Etymon
 STAGE 1: MODERN BULGARIAN
-ʧlɔvˈæk > ʧɫɔvˈæk	/l/ darkening
-ʧɫɔvˈæk > ʧɫɔvʲˈak	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+ʧlɔvˈæk > ʧlɔvʲˈak	/C(ʲ)æ/ > /Cʲa/ in stressed syllables, unless followed by a front vowel in next syllable: ě > a
+ʧlɔvʲˈak > ʧɫɔvʲˈak	/l/ is dark when not palatalized, light otherwise
 ʧɫɔvʲˈak > ʧɫovʲˈak	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 ʧɫovʲˈak		Final form
 
 <Old Church Slavonic "BLACK": /ʧrˈɪn/ <чрьнъ>
-	>Bulgarian: */ʧrˈɪn/ - /ʧˈɛrɛn/ <черен> [-4]
+	>Bulgarian: */ʧˈɤrn/ - /ʧˈɛrɛn/ <черен> [-2]
 ʧrˈɪn		Etymon
-ʧrˈɪn		Final form
+STAGE 1: MIDDLE BULGARIAN
+ʧrˈɪn > ʧˈɪrn	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MODERN BULGARIAN
+ʧˈɪrn > ʧˈɤrn	Strong yers merge to /ɤ/
+ʧˈɤrn		Final form
 
 <Old Church Slavonic "WHAT": /ʧtˈɔ/ <чьто>
 	>Bulgarian: */ʧtˈɔ/ - /ʃtˈɔ/ <що> [-1]
@@ -1114,9 +1198,11 @@ STAGE 1: MODERN BULGARIAN
 ʧɛtˈirɛ		Final form
 
 <Old Church Slavonic "NAME": /ˈimɛ̃/ <имѧ>
-	>Bulgarian: */ˈimɛ̃/ - /ˈimɛ/ <име> [-1]
+	>Bulgarian: /ˈimɛ/ <име> (1 changes)
 ˈimɛ̃		Etymon
-ˈimɛ̃		Final form
+STAGE 1: MIDDLE BULGARIAN
+ˈimɛ̃ > ˈimɛ	Vowel denasalization: /ɛ̃/ > /ɛ/
+ˈimɛ		Final form
 
 <Old Church Slavonic "EAR": /ˈuxɔ/ <оухо>
 	>Bulgarian: */ˈuxo/ - /uxˈɔ/ <ухо> [-3]
@@ -1132,7 +1218,7 @@ STAGE 1: MIDDLE BULGARIAN
 ˈɑblkɔ > ˈablkɔ	/ɑ/ > /a/
 ˈablkɔ > jˈablkɔ	Addition of /j/ before word-initial /a/
 STAGE 2: MODERN BULGARIAN
-jˈablkɔ > jˈabɫkɔ	/l/ darkening
+jˈablkɔ > jˈabɫkɔ	/l/ is dark when not palatalized, light otherwise
 jˈabɫkɔ > jˈabɫko	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 jˈabɫko		Final form
 
@@ -1161,7 +1247,7 @@ jˈaɡodɐ		Final form
 STAGE 1: MIDDLE BULGARIAN
 ˈɔblɑk > ˈɔblak	/ɑ/ > /a/
 STAGE 2: MODERN BULGARIAN
-ˈɔblak > ˈɔbɫak	/l/ darkening
+ˈɔblak > ˈɔbɫak	/l/ is dark when not palatalized, light otherwise
 ˈɔbɫak > ˈɔbɫɐk	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
 ˈɔbɫɐk		Final form
 
@@ -1192,11 +1278,12 @@ STAGE 2: MODERN BULGARIAN
 ˈɔɡɐn		Final form
 
 <Old Church Slavonic "COAL": /ˈɔ̃ɡl/ <ѫгль>
-	>Bulgarian: */ˈɔ̃ɡɐɫ/ - /vˈɤɡlɛn/ <въглен> [-6]
+	>Bulgarian: */ˈɤɡɐɫ/ - /vˈɤɡlɛn/ <въглен> [-4]
 ˈɔ̃ɡl		Etymon
 STAGE 1: MIDDLE BULGARIAN
-ˈɔ̃ɡl > ˈɔ̃ɡɤl	Fleeting vowel epenthesis to break up consonant clusters
+ˈɔ̃ɡl > ˈɤɡl	Vowel denasalization: /ɔ̃/ > /ɤ/
+ˈɤɡl > ˈɤɡɤl	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 2: MODERN BULGARIAN
-ˈɔ̃ɡɤl > ˈɔ̃ɡɤɫ	/l/ darkening
-ˈɔ̃ɡɤɫ > ˈɔ̃ɡɐɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
-ˈɔ̃ɡɐɫ		Final form
+ˈɤɡɤl > ˈɤɡɤɫ	/l/ is dark when not palatalized, light otherwise
+ˈɤɡɤɫ > ˈɤɡɐɫ	Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/
+ˈɤɡɐɫ		Final form

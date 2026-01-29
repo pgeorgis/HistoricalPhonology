@@ -1,5 +1,5 @@
-Old Church Slavonic > Macedonian: 48.0% [73/152]
-Average 1.5 innovations
+Old Church Slavonic > Macedonian: 66.4% [101/152]
+Average 1.8 innovations
 
 Macedonian phones: 32 consonants, 10 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɡ, ɡ̊, ɫ, ɲ, ɾ, ʃ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩
@@ -66,20 +66,23 @@ bˈɛz > bˈɛz̥	Final obstruent devoicing
 bˈɛz̥		Final form
 
 <Old Church Slavonic "BE": /bˈɯti/ <бꙑти>
-	>Macedonian: */bˈiti/ - /bˈidɛ/ <биде> [-2]
+	>Macedonian: */bˈi/ - /bˈidɛ/ <биде> [-2]
 bˈɯti		Etymon
 STAGE 1: MACEDONIAN
 bˈɯti > bˈiti	/ɯ/ > /ɨ/ > /i/
-bˈiti		Final form
+bˈiti > bˈi	Loss of verbal infinitive
+bˈi		Final form
 
 <Old Church Slavonic "LONG": /dlˈɪɡ/ <дльгъ>
-	>Macedonian: */dɫˈɪɡ̊/ - /dˈɔɫɡ̊/ <долг> [-3]
+	>Macedonian: /dˈɔɫɡ̊/ <долг> (4 changes)
 dlˈɪɡ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-dlˈɪɡ > dlˈɪɡ̊	Final obstruent devoicing
+dlˈɪɡ > dˈɪlɡ	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+dˈɪlɡ > dˈɪlɡ̊	Final obstruent devoicing
 STAGE 2: MACEDONIAN
-dlˈɪɡ̊ > dɫˈɪɡ̊	/l/ darkening
-dɫˈɪɡ̊		Final form
+dˈɪlɡ̊ > dˈɔlɡ̊	Strong yer reflexes > /ɔ/ or deleted
+dˈɔlɡ̊ > dˈɔɫɡ̊	/l/ darkening
+dˈɔɫɡ̊		Final form
 
 <Old Church Slavonic "TWO": /dvˈɑ/ <дъва>
 	>Macedonian: /dvˈa/ <два> (1 changes)
@@ -98,19 +101,25 @@ dˈɔbɤr > dˈɔbɔr	/ɤ/ harmonizes to preceding vowel
 dˈɔbɔr		Final form
 
 <Old Church Slavonic "TEN": /dˈɛsɛ̃t/ <десѧть>
-	>Macedonian: */dˈɛsɛ̃t/ - /dˈɛsɛt/ <десет> [-1]
+	>Macedonian: /dˈɛsɛt/ <десет> (1 changes)
 dˈɛsɛ̃t		Etymon
-dˈɛsɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+dˈɛsɛ̃t > dˈɛsɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+dˈɛsɛt		Final form
 
 <Old Church Slavonic "NINE": /dˈɛvɛ̃t/ <девѧть>
-	>Macedonian: */dˈɛvɛ̃t/ - /dˈɛvɛt/ <девет> [-1]
+	>Macedonian: /dˈɛvɛt/ <девет> (1 changes)
 dˈɛvɛ̃t		Etymon
-dˈɛvɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+dˈɛvɛ̃t > dˈɛvɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+dˈɛvɛt		Final form
 
 <Old Church Slavonic "DAY": /dˈɪn/ <дьнь>
-	>Macedonian: */dˈɪn/ - /dˈɛn/ <ден> [-1]
+	>Macedonian: */dˈɔn/ - /dˈɛn/ <ден> [-1]
 dˈɪn		Etymon
-dˈɪn		Final form
+STAGE 1: MACEDONIAN
+dˈɪn > dˈɔn	Strong yer reflexes > /ɔ/ or deleted
+dˈɔn		Final form
 
 <Old Church Slavonic "SMOKE": /dˈɯm/ <дꙑмъ>
 	>Macedonian: /dˈim/ <дим> (1 changes)
@@ -120,12 +129,14 @@ dˈɯm > dˈim	/ɯ/ > /ɨ/ > /i/
 dˈim		Final form
 
 <Old Church Slavonic "RAIN": /dˈʊʒd/ <дъждь>
-	>Macedonian: */dˈʊʒ̊d̥/ - /dˈɔʒ̊d̥/ <дожд> [-1]
+	>Macedonian: /dˈɔʒ̊d̥/ <дожд> (3 changes)
 dˈʊʒd		Etymon
 STAGE 1: MIDDLE BULGARIAN
 dˈʊʒd > dˈʊʒd̥	Final obstruent devoicing
 dˈʊʒd̥ > dˈʊʒ̊d̥	Regressive voicing assimilation
-dˈʊʒ̊d̥		Final form
+STAGE 2: MACEDONIAN
+dˈʊʒ̊d̥ > dˈɔʒ̊d̥	Strong yer reflexes > /ɔ/ or deleted
+dˈɔʒ̊d̥		Final form
 
 <Old Church Slavonic "ONE": /jɛdˈin/ <единъ>
 	>Macedonian: */ˈɛdin/ - /ˈɛdɛn/ <еден> [-1]
@@ -146,14 +157,15 @@ STAGE 2: MACEDONIAN
 ˈɛlɛn		Final form
 
 <Old Church Slavonic "TONGUE": /jɛ̃zˈɯk/ <ѩзꙑкъ>
-	>Macedonian: */ˈɛ̃zik/ - /jˈazik/ <јазик> [-3]
+	>Macedonian: */ˈɛzik/ - /jˈazik/ <јазик> [-2]
 jɛ̃zˈɯk		Etymon
 STAGE 1: MIDDLE BULGARIAN
-jɛ̃zˈɯk > ɛ̃zˈɯk	Initial /je~jɛ/ > /e~ɛ/
+jɛ̃zˈɯk > jɛzˈɯk	Vowel denasalization: /ɛ̃/ > /ɛ/
+jɛzˈɯk > ɛzˈɯk	Initial /je~jɛ/ > /e~ɛ/
 STAGE 2: MACEDONIAN
-ɛ̃zˈɯk > ɛ̃zˈik	/ɯ/ > /ɨ/ > /i/
-ɛ̃zˈik > ˈɛ̃zik	Stress fixed on antepenultimate syllable
-ˈɛ̃zik		Final form
+ɛzˈɯk > ɛzˈik	/ɯ/ > /ɨ/ > /i/
+ɛzˈik > ˈɛzik	Stress fixed on antepenultimate syllable
+ˈɛzik		Final form
 
 <Old Church Slavonic "CLEAR": /jˈɑsn/ <ꙗснъ>
 	>Macedonian: */jˈasan/ - /jˈasɛn/ <јасен> [-1]
@@ -189,13 +201,16 @@ kɔlˈɛnɔ > kˈɔlɛnɔ	Stress fixed on antepenultimate syllable
 kˈɔlɛnɔ		Final form
 
 <Old Church Slavonic "BITE": /kɔ̃sˈɑti/ <кѫсати>
-	>Macedonian: */kˈɔ̃sati/ - /kˈasa/ <каса> [-4]
+	>Macedonian: /kˈasa/ <каса> (5 changes)
 kɔ̃sˈɑti		Etymon
 STAGE 1: MIDDLE BULGARIAN
-kɔ̃sˈɑti > kɔ̃sˈati	/ɑ/ > /a/
+kɔ̃sˈɑti > kɤsˈɑti	Vowel denasalization: /ɔ̃/ > /ɤ/
+kɤsˈɑti > kɤsˈati	/ɑ/ > /a/
 STAGE 2: MACEDONIAN
-kɔ̃sˈati > kˈɔ̃sati	Stress fixed on antepenultimate syllable
-kˈɔ̃sati		Final form
+kɤsˈati > kasˈati	/ɤ/ merged with /a/ elsewhere
+kasˈati > kˈasati	Stress fixed on antepenultimate syllable
+kˈasati > kˈasa	Loss of verbal infinitive
+kˈasa		Final form
 
 <Old Church Slavonic "STONE": /kˈɑmɯ/ <камꙑ>
 	>Macedonian: */kˈami/ - /kˈamɛn/ <камен> [-2]
@@ -251,13 +266,14 @@ lˈætɔ > lˈɛtɔ	/æ/ merged with /ɛ/
 lˈɛtɔ		Final form
 
 <Old Church Slavonic "ELBOW": /lˈɑkʊt/ <лакъть>
-	>Macedonian: */ɫˈakʊt/ - /ɫˈakt/ <лакт> [-1]
+	>Macedonian: */ɫˈakɔt/ - /ɫˈakt/ <лакт> [-1]
 lˈɑkʊt		Etymon
 STAGE 1: MIDDLE BULGARIAN
 lˈɑkʊt > lˈakʊt	/ɑ/ > /a/
 STAGE 2: MACEDONIAN
-lˈakʊt > ɫˈakʊt	/l/ darkening
-ɫˈakʊt		Final form
+lˈakʊt > lˈakɔt	Strong yer reflexes > /ɔ/ or deleted
+lˈakɔt > ɫˈakɔt	/l/ darkening
+ɫˈakɔt		Final form
 
 <Old Church Slavonic "ICE": /lˈɛd/ <ледъ>
 	>Macedonian: /lˈɛd̥/ <лед> (1 changes)
@@ -267,13 +283,14 @@ lˈɛd > lˈɛd̥	Final obstruent devoicing
 lˈɛd̥		Final form
 
 <Old Church Slavonic "LION": /lˈɪv/ <львъ>
-	>Macedonian: */ɫˈɪf/ - /ɫˈaf/ <лав> [-1]
+	>Macedonian: */ɫˈɔf/ - /ɫˈaf/ <лав> [-1]
 lˈɪv		Etymon
 STAGE 1: MIDDLE BULGARIAN
 lˈɪv > lˈɪf	Final obstruent devoicing
 STAGE 2: MACEDONIAN
-lˈɪf > ɫˈɪf	/l/ darkening
-ɫˈɪf		Final form
+lˈɪf > lˈɔf	Strong yer reflexes > /ɔ/ or deleted
+lˈɔf > ɫˈɔf	/l/ darkening
+ɫˈɔf		Final form
 
 <Old Church Slavonic "MILK": /mlækˈɔ/ <млѣко>
 	>Macedonian: /mlˈɛkɔ/ <млеко> (2 changes)
@@ -284,14 +301,16 @@ mlɛkˈɔ > mlˈɛkɔ	Stress fixed on antepenultimate syllable
 mlˈɛkɔ		Final form
 
 <Old Church Slavonic "DEAD": /mrˈɪtv/ <мрьтвъ>
-	>Macedonian: */mrˈɪtɪf/ - /mˈr̩tɔf/ <мртов> [-4]
+	>Macedonian: */mˈr̩taf/ - /mˈr̩tɔf/ <мртов> [-1]
 mrˈɪtv		Etymon
 STAGE 1: MIDDLE BULGARIAN
 mrˈɪtv > mrˈɪtɤv	Fleeting vowel epenthesis to break up consonant clusters
 mrˈɪtɤv > mrˈɪtɤf	Final obstruent devoicing
 STAGE 2: MACEDONIAN
-mrˈɪtɤf > mrˈɪtɪf	/ɤ/ harmonizes to preceding vowel
-mrˈɪtɪf		Final form
+mrˈɪtɤf > mˈrtɤf	Strong yer reflexes > /ɔ/ or deleted
+mˈrtɤf > mˈr̩tɤf	Syllabification of /r, l/
+mˈr̩tɤf > mˈr̩taf	/ɤ/ merged with /a/ elsewhere
+mˈr̩taf		Final form
 
 <Old Church Slavonic "FOG": /mɡlˈɑ/ <мьгла>
 	>Macedonian: */mɡɫˈa/ - /mˈaɡɫa/ <магла> [-3]
@@ -319,11 +338,13 @@ mˈæstɔ > mˈɛstɔ	/æ/ merged with /ɛ/
 mˈɛstɔ		Final form
 
 <Old Church Slavonic "MONTH": /mˈæsɛ̃ʦ/ <мѣсѧць>
-	>Macedonian: */mˈɛsɛ̃ʦ/ - /mˈɛsɛʦ/ <месец> [-1]
+	>Macedonian: /mˈɛsɛʦ/ <месец> (2 changes)
 mˈæsɛ̃ʦ		Etymon
-STAGE 1: MACEDONIAN
-mˈæsɛ̃ʦ > mˈɛsɛ̃ʦ	/æ/ merged with /ɛ/
-mˈɛsɛ̃ʦ		Final form
+STAGE 1: MIDDLE BULGARIAN
+mˈæsɛ̃ʦ > mˈæsɛʦ	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MACEDONIAN
+mˈæsɛʦ > mˈɛsɛʦ	/æ/ merged with /ɛ/
+mˈɛsɛʦ		Final form
 
 <Old Church Slavonic "SEA": /mˈɔrʲɛ/ <морѥ>
 	>Macedonian: /mˈɔrɛ/ <море> (1 changes)
@@ -341,20 +362,24 @@ mˈɔzɡ̊ > mˈɔz̥ɡ̊	Regressive voicing assimilation
 mˈɔz̥ɡ̊		Final form
 
 <Old Church Slavonic "WISE": /mˈɔ̃dr/ <мѫдръ>
-	>Macedonian: */mˈɔ̃dɔr/ - /mˈudar/ <мудар> [-3]
+	>Macedonian: */mˈadar/ - /mˈudar/ <мудар> [-1]
 mˈɔ̃dr		Etymon
 STAGE 1: MIDDLE BULGARIAN
-mˈɔ̃dr > mˈɔ̃dɤr	Fleeting vowel epenthesis to break up consonant clusters
+mˈɔ̃dr > mˈɤdr	Vowel denasalization: /ɔ̃/ > /ɤ/
+mˈɤdr > mˈɤdɤr	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 2: MACEDONIAN
-mˈɔ̃dɤr > mˈɔ̃dɔr	/ɤ/ harmonizes to preceding vowel
-mˈɔ̃dɔr		Final form
+mˈɤdɤr > mˈadar	/ɤ/ merged with /a/ elsewhere
+mˈadar		Final form
 
 <Old Church Slavonic "HUSBAND": /mˈɔ̃ʒ/ <мѫжь>
-	>Macedonian: */mˈɔ̃ʒ̊/ - /mˈaʒ̊/ <маж> [-2]
+	>Macedonian: /mˈaʒ̊/ <маж> (3 changes)
 mˈɔ̃ʒ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-mˈɔ̃ʒ > mˈɔ̃ʒ̊	Final obstruent devoicing
-mˈɔ̃ʒ̊		Final form
+mˈɔ̃ʒ > mˈɤʒ	Vowel denasalization: /ɔ̃/ > /ɤ/
+mˈɤʒ > mˈɤʒ̊	Final obstruent devoicing
+STAGE 2: MACEDONIAN
+mˈɤʒ̊ > mˈaʒ̊	/ɤ/ merged with /a/ elsewhere
+mˈaʒ̊		Final form
 
 <Old Church Slavonic "HONEY": /mˈɛd/ <медъ>
 	>Macedonian: /mˈɛd̥/ <мед> (1 changes)
@@ -364,9 +389,11 @@ mˈɛd > mˈɛd̥	Final obstruent devoicing
 mˈɛd̥		Final form
 
 <Old Church Slavonic "MEAT": /mˈɛ̃sɔ/ <мѧсо>
-	>Macedonian: */mˈɛ̃sɔ/ - /mˈɛsɔ/ <месо> [-1]
+	>Macedonian: /mˈɛsɔ/ <месо> (1 changes)
 mˈɛ̃sɔ		Etymon
-mˈɛ̃sɔ		Final form
+STAGE 1: MIDDLE BULGARIAN
+mˈɛ̃sɔ > mˈɛsɔ	Vowel denasalization: /ɛ̃/ > /ɛ/
+mˈɛsɔ		Final form
 
 <Old Church Slavonic "WE": /mˈɯ/ <мꙑ>
 	>Macedonian: */mˈi/ - /nˈiɛ/ <ние> [-2]
@@ -416,9 +443,11 @@ nˈɔv > nˈɔf	Final obstruent devoicing
 nˈɔf		Final form
 
 <Old Church Slavonic "FINGERNAIL": /nˈɔɡʊt/ <ногъть>
-	>Macedonian: */nˈɔɡʊt/ - /nˈɔkt/ <нокт> [-2]
+	>Macedonian: */nˈɔɡɔt/ - /nˈɔkt/ <нокт> [-2]
 nˈɔɡʊt		Etymon
-nˈɔɡʊt		Final form
+STAGE 1: MACEDONIAN
+nˈɔɡʊt > nˈɔɡɔt	Strong yer reflexes > /ɔ/ or deleted
+nˈɔɡɔt		Final form
 
 <Old Church Slavonic "NIGHT": /nˈɔʃt/ <нощь>
 	>Macedonian: */nˈɔʃt/ - /nˈɔc/ <ноќ> [-2]
@@ -426,29 +455,38 @@ nˈɔʃt		Etymon
 nˈɔʃt		Final form
 
 <Old Church Slavonic "FULL": /plˈɪn/ <пльнъ>
-	>Macedonian: */pɫˈɪn/ - /pˈɔɫn/ <полн> [-3]
+	>Macedonian: /pˈɔɫn/ <полн> (3 changes)
 plˈɪn		Etymon
-STAGE 1: MACEDONIAN
-plˈɪn > pɫˈɪn	/l/ darkening
-pɫˈɪn		Final form
+STAGE 1: MIDDLE BULGARIAN
+plˈɪn > pˈɪln	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MACEDONIAN
+pˈɪln > pˈɔln	Strong yer reflexes > /ɔ/ or deleted
+pˈɔln > pˈɔɫn	/l/ darkening
+pˈɔɫn		Final form
 
 <Old Church Slavonic "FINGER": /prˈɪst/ <прьстъ>
-	>Macedonian: */prˈɪst/ - /pˈr̩st/ <прст> [-3]
+	>Macedonian: /pˈr̩st/ <прст> (2 changes)
 prˈɪst		Etymon
-prˈɪst		Final form
+STAGE 1: MACEDONIAN
+prˈɪst > pˈrst	Strong yer reflexes > /ɔ/ or deleted
+pˈrst > pˈr̩st	Syllabification of /r, l/
+pˈr̩st		Final form
 
 <Old Church Slavonic "SAND": /pæsˈʊk/ <пѣсъкъ>
-	>Macedonian: */pˈɛsʊk/ - /pˈɛsɔk/ <песок> [-1]
+	>Macedonian: /pˈɛsɔk/ <песок> (3 changes)
 pæsˈʊk		Etymon
 STAGE 1: MACEDONIAN
-pæsˈʊk > pɛsˈʊk	/æ/ merged with /ɛ/
-pɛsˈʊk > pˈɛsʊk	Stress fixed on antepenultimate syllable
-pˈɛsʊk		Final form
+pæsˈʊk > pæsˈɔk	Strong yer reflexes > /ɔ/ or deleted
+pæsˈɔk > pɛsˈɔk	/æ/ merged with /ɛ/
+pɛsˈɔk > pˈɛsɔk	Stress fixed on antepenultimate syllable
+pˈɛsɔk		Final form
 
 <Old Church Slavonic "DRINK": /pˈiti/ <пити>
-	>Macedonian: */pˈiti/ - /pˈiɛ/ <пие> [-2]
+	>Macedonian: */pˈi/ - /pˈiɛ/ <пие> [-1]
 pˈiti		Etymon
-pˈiti		Final form
+STAGE 1: MACEDONIAN
+pˈiti > pˈi	Loss of verbal infinitive
+pˈi		Final form
 
 <Old Church Slavonic "FIELD": /pˈɔlʲɛ/ <полѥ>
 	>Macedonian: /pˈɔlɛ/ <поле> (1 changes)
@@ -458,9 +496,13 @@ pˈɔlʲɛ > pˈɔlɛ	Loss of palatalization
 pˈɔlɛ		Final form
 
 <Old Church Slavonic "WAY": /pˈɔ̃t/ <пѫть>
-	>Macedonian: */pˈɔ̃t/ - /pˈat/ <пат> [-2]
+	>Macedonian: /pˈat/ <пат> (2 changes)
 pˈɔ̃t		Etymon
-pˈɔ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+pˈɔ̃t > pˈɤt	Vowel denasalization: /ɔ̃/ > /ɤ/
+STAGE 2: MACEDONIAN
+pˈɤt > pˈat	/ɤ/ merged with /a/ elsewhere
+pˈat		Final form
 
 <Old Church Slavonic "ASH": /pˈɛpɛl/ <пепелъ>
 	>Macedonian: /pˈɛpɛɫ/ <пепел> (1 changes)
@@ -470,9 +512,11 @@ pˈɛpɛl > pˈɛpɛɫ	/l/ darkening
 pˈɛpɛɫ		Final form
 
 <Old Church Slavonic "FIVE": /pˈɛ̃t/ <пѧть>
-	>Macedonian: */pˈɛ̃t/ - /pˈɛt/ <пет> [-1]
+	>Macedonian: /pˈɛt/ <пет> (1 changes)
 pˈɛ̃t		Etymon
-pˈɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+pˈɛ̃t > pˈɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+pˈɛt		Final form
 
 <Old Church Slavonic "RIVER": /rækˈɑ/ <рѣка>
 	>Macedonian: /rˈɛka/ <река> (3 changes)
@@ -485,13 +529,15 @@ rɛkˈa > rˈɛka	Stress fixed on antepenultimate syllable
 rˈɛka		Final form
 
 <Old Church Slavonic "HAND": /rɔ̃kˈɑ/ <рѫка>
-	>Macedonian: */rˈɔ̃ka/ - /rˈaka/ <рака> [-2]
+	>Macedonian: /rˈaka/ <рака> (4 changes)
 rɔ̃kˈɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
-rɔ̃kˈɑ > rɔ̃kˈa	/ɑ/ > /a/
+rɔ̃kˈɑ > rɤkˈɑ	Vowel denasalization: /ɔ̃/ > /ɤ/
+rɤkˈɑ > rɤkˈa	/ɑ/ > /a/
 STAGE 2: MACEDONIAN
-rɔ̃kˈa > rˈɔ̃ka	Stress fixed on antepenultimate syllable
-rˈɔ̃ka		Final form
+rɤkˈa > rakˈa	/ɤ/ merged with /a/ elsewhere
+rakˈa > rˈaka	Stress fixed on antepenultimate syllable
+rˈaka		Final form
 
 <Old Church Slavonic "PLOUGH": /rˈɑlɔ/ <рало>
 	>Macedonian: /rˈaɫɔ/ <рало> (2 changes)
@@ -544,16 +590,20 @@ slˈava > sɫˈava	/l/ darkening
 sɫˈava		Final form
 
 <Old Church Slavonic "SUN": /slˈʊnʦɛ/ <слъньце>
-	>Macedonian: */sɫˈʊnʦɛ/ - /sˈɔnʦɛ/ <сонце> [-2]
+	>Macedonian: */sɫˈɔnʦɛ/ - /sˈɔnʦɛ/ <сонце> [-1]
 slˈʊnʦɛ		Etymon
 STAGE 1: MACEDONIAN
-slˈʊnʦɛ > sɫˈʊnʦɛ	/l/ darkening
-sɫˈʊnʦɛ		Final form
+slˈʊnʦɛ > slˈɔnʦɛ	Strong yer reflexes > /ɔ/ or deleted
+slˈɔnʦɛ > sɫˈɔnʦɛ	/l/ darkening
+sɫˈɔnʦɛ		Final form
 
 <Old Church Slavonic "DEATH": /smrˈɪt/ <съмрьть>
-	>Macedonian: */smrˈɪt/ - /smˈr̩t/ <смрт> [-3]
+	>Macedonian: /smˈr̩t/ <смрт> (2 changes)
 smrˈɪt		Etymon
-smrˈɪt		Final form
+STAGE 1: MACEDONIAN
+smrˈɪt > smˈrt	Strong yer reflexes > /ɔ/ or deleted
+smˈrt > smˈr̩t	Syllabification of /r, l/
+smˈr̩t		Final form
 
 <Old Church Slavonic "SNOW": /snˈæɡ/ <снѣгъ>
 	>Macedonian: /snˈɛɡ̊/ <снег> (2 changes)
@@ -565,11 +615,15 @@ snˈæɡ̊ > snˈɛɡ̊	/æ/ merged with /ɛ/
 snˈɛɡ̊		Final form
 
 <Old Church Slavonic "HEART": /srˈɪdʦɛ/ <срьдьце>
-	>Macedonian: */srˈɪʦɛ/ - /sˈr̩ʦɛ/ <срце> [-3]
+	>Macedonian: /sˈr̩ʦɛ/ <срце> (4 changes)
 srˈɪdʦɛ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 srˈɪdʦɛ > srˈɪʦɛ	/tʦ, dʦ/ > /ʦ/
-srˈɪʦɛ		Final form
+srˈɪʦɛ > sˈɪrʦɛ	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MACEDONIAN
+sˈɪrʦɛ > sˈrʦɛ	Strong yer reflexes > /ɔ/ or deleted
+sˈrʦɛ > sˈr̩ʦɛ	Syllabification of /r, l/
+sˈr̩ʦɛ		Final form
 
 <Old Church Slavonic "HUNDRED": /stˈɔ/ <съто>
 	>Macedonian: /stˈɔ/ <сто> (0 changes)
@@ -584,9 +638,11 @@ stˈɔl > stˈɔɫ	/l/ darkening
 stˈɔɫ		Final form
 
 <Old Church Slavonic "HOLY": /svˈɛ̃t/ <свѧтъ>
-	>Macedonian: */svˈɛ̃t/ - /svˈɛt/ <свет> [-1]
+	>Macedonian: /svˈɛt/ <свет> (1 changes)
 svˈɛ̃t		Etymon
-svˈɛ̃t		Final form
+STAGE 1: MIDDLE BULGARIAN
+svˈɛ̃t > svˈɛt	Vowel denasalization: /ɛ̃/ > /ɛ/
+svˈɛt		Final form
 
 <Old Church Slavonic "DRY": /sˈux/ <соухъ>
 	>Macedonian: /sˈuf/ <сув> (2 changes)
@@ -635,9 +691,11 @@ sˈɯr > sˈir	/ɯ/ > /ɨ/ > /i/
 sˈir		Final form
 
 <Old Church Slavonic "DREAM": /sˈʊn/ <сънъ>
-	>Macedonian: */sˈʊn/ - /sˈɔn/ <сон> [-1]
+	>Macedonian: /sˈɔn/ <сон> (1 changes)
 sˈʊn		Etymon
-sˈʊn		Final form
+STAGE 1: MACEDONIAN
+sˈʊn > sˈɔn	Strong yer reflexes > /ɔ/ or deleted
+sˈɔn		Final form
 
 <Old Church Slavonic "GRASS": /trævˈɑ/ <трѣва>
 	>Macedonian: /trˈɛva/ <трева> (3 changes)
@@ -655,18 +713,24 @@ trˈi		Etymon
 trˈi		Final form
 
 <Old Church Slavonic "HARD": /tvrˈɪd/ <тврьдъ>
-	>Macedonian: */tvrˈɪd̥/ - /tvˈr̩d̥/ <тврд> [-3]
+	>Macedonian: /tvˈr̩d̥/ <тврд> (4 changes)
 tvrˈɪd		Etymon
 STAGE 1: MIDDLE BULGARIAN
-tvrˈɪd > tvrˈɪd̥	Final obstruent devoicing
-tvrˈɪd̥		Final form
+tvrˈɪd > tvˈɪrd	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+tvˈɪrd > tvˈɪrd̥	Final obstruent devoicing
+STAGE 2: MACEDONIAN
+tvˈɪrd̥ > tvˈrd̥	Strong yer reflexes > /ɔ/ or deleted
+tvˈrd̥ > tvˈr̩d̥	Syllabification of /r, l/
+tvˈr̩d̥		Final form
 
 <Old Church Slavonic "CALF": /tɛlˈɛ̃/ <телѧ>
-	>Macedonian: */tˈɛlɛ̃/ - /tˈɛlɛ/ <теле> [-1]
+	>Macedonian: /tˈɛlɛ/ <теле> (2 changes)
 tɛlˈɛ̃		Etymon
-STAGE 1: MACEDONIAN
-tɛlˈɛ̃ > tˈɛlɛ̃	Stress fixed on antepenultimate syllable
-tˈɛlɛ̃		Final form
+STAGE 1: MIDDLE BULGARIAN
+tɛlˈɛ̃ > tɛlˈɛ	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MACEDONIAN
+tɛlˈɛ > tˈɛlɛ	Stress fixed on antepenultimate syllable
+tˈɛlɛ		Final form
 
 <Old Church Slavonic "QUIET": /tˈix/ <тихъ>
 	>Macedonian: /tˈix/ <тих> (0 changes)
@@ -692,9 +756,13 @@ tˈɔpɔl > tˈɔpɔɫ	/l/ darkening
 tˈɔpɔɫ		Final form
 
 <Old Church Slavonic "HEAVY": /tˈɛ̃ʒɪk/ <тѧжькъ>
-	>Macedonian: */tˈɛ̃ʒɪk/ - /tˈɛʒɔk/ <тежок> [-2]
+	>Macedonian: /tˈɛʒɔk/ <тежок> (2 changes)
 tˈɛ̃ʒɪk		Etymon
-tˈɛ̃ʒɪk		Final form
+STAGE 1: MIDDLE BULGARIAN
+tˈɛ̃ʒɪk > tˈɛʒɪk	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MACEDONIAN
+tˈɛʒɪk > tˈɛʒɔk	Strong yer reflexes > /ɔ/ or deleted
+tˈɛʒɔk		Final form
 
 <Old Church Slavonic "THOU": /tˈɯ/ <тꙑ>
 	>Macedonian: /tˈi/ <ти> (1 changes)
@@ -718,43 +786,52 @@ v		Etymon
 v		Final form
 
 <Old Church Slavonic "SEE": /vidˈæti/ <видѣти>
-	>Macedonian: */vˈidɛti/ - /vˈidi/ <види> [-2]
+	>Macedonian: */vˈidɛ/ - /vˈidi/ <види> [-1]
 vidˈæti		Etymon
 STAGE 1: MACEDONIAN
 vidˈæti > vidˈɛti	/æ/ merged with /ɛ/
 vidˈɛti > vˈidɛti	Stress fixed on antepenultimate syllable
-vˈidɛti		Final form
+vˈidɛti > vˈidɛ	Loss of verbal infinitive
+vˈidɛ		Final form
 
 <Old Church Slavonic "DRAG": /vlæʃtˈi/ <влѣщи>
-	>Macedonian: */vlˈɛʃti/ - /vlˈɛʧɛ/ <влече> [-3]
+	>Macedonian: */vlˈɛʃ/ - /vlˈɛʧɛ/ <влече> [-2]
 vlæʃtˈi		Etymon
 STAGE 1: MACEDONIAN
 vlæʃtˈi > vlɛʃtˈi	/æ/ merged with /ɛ/
 vlɛʃtˈi > vlˈɛʃti	Stress fixed on antepenultimate syllable
-vlˈɛʃti		Final form
+vlˈɛʃti > vlˈɛʃ	Loss of verbal infinitive
+vlˈɛʃ		Final form
 
 <Old Church Slavonic "WOLF": /vlˈɪk/ <влькъ>
-	>Macedonian: */vɫˈɪk/ - /vˈɔɫk/ <волк> [-3]
+	>Macedonian: /vˈɔɫk/ <волк> (3 changes)
 vlˈɪk		Etymon
-STAGE 1: MACEDONIAN
-vlˈɪk > vɫˈɪk	/l/ darkening
-vɫˈɪk		Final form
+STAGE 1: MIDDLE BULGARIAN
+vlˈɪk > vˈɪlk	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MACEDONIAN
+vˈɪlk > vˈɔlk	Strong yer reflexes > /ɔ/ or deleted
+vˈɔlk > vˈɔɫk	/l/ darkening
+vˈɔɫk		Final form
 
 <Old Church Slavonic "WOOL": /vlˈɪnɑ/ <вльна>
-	>Macedonian: */vɫˈɪna/ - /vˈɔɫna/ <волна> [-3]
+	>Macedonian: /vˈɔɫna/ <волна> (4 changes)
 vlˈɪnɑ		Etymon
 STAGE 1: MIDDLE BULGARIAN
 vlˈɪnɑ > vlˈɪna	/ɑ/ > /a/
+vlˈɪna > vˈɪlna	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
 STAGE 2: MACEDONIAN
-vlˈɪna > vɫˈɪna	/l/ darkening
-vɫˈɪna		Final form
+vˈɪlna > vˈɔlna	Strong yer reflexes > /ɔ/ or deleted
+vˈɔlna > vˈɔɫna	/l/ darkening
+vˈɔɫna		Final form
 
-<Old Church Slavonic "TAKE": /vzˈæti/ <възѧти>
-	>Macedonian: */vzˈɛti/ - /zˈɛmɛ/ <земе> [-3]
-vzˈæti		Etymon
-STAGE 1: MACEDONIAN
-vzˈæti > vzˈɛti	/æ/ merged with /ɛ/
-vzˈɛti		Final form
+<Old Church Slavonic "TAKE": /vzˈɛ̃ti/ <възѧти>
+	>Macedonian: */vzˈɛ/ - /zˈɛmɛ/ <земе> [-3]
+vzˈɛ̃ti		Etymon
+STAGE 1: MIDDLE BULGARIAN
+vzˈɛ̃ti > vzˈɛti	Vowel denasalization: /ɛ̃/ > /ɛ/
+STAGE 2: MACEDONIAN
+vzˈɛti > vzˈɛ	Loss of verbal infinitive
+vzˈɛ		Final form
 
 <Old Church Slavonic "WATER": /vɔdˈɑ/ <вода>
 	>Macedonian: /vˈɔda/ <вода> (2 changes)
@@ -817,24 +894,26 @@ xlˈɛb̥ > lˈɛb̥	/x/ lost or merged with /v/
 lˈɛb̥		Final form
 
 <Old Church Slavonic "COLD": /xlˈɑdɪn/ <хладьнъ>
-	>Macedonian: */ɫˈadɪn/ - /ɫˈadɛn/ <ладен> [-1]
+	>Macedonian: */ɫˈadɔn/ - /ɫˈadɛn/ <ладен> [-1]
 xlˈɑdɪn		Etymon
 STAGE 1: MIDDLE BULGARIAN
 xlˈɑdɪn > xlˈadɪn	/ɑ/ > /a/
 STAGE 2: MACEDONIAN
-xlˈadɪn > lˈadɪn	/x/ lost or merged with /v/
-lˈadɪn > ɫˈadɪn	/l/ darkening
-ɫˈadɪn		Final form
+xlˈadɪn > xlˈadɔn	Strong yer reflexes > /ɔ/ or deleted
+xlˈadɔn > lˈadɔn	/x/ lost or merged with /v/
+lˈadɔn > ɫˈadɔn	/l/ darkening
+ɫˈadɔn		Final form
 
 <Old Church Slavonic "SPINE": /xrbˈɪt/ <хрьбьтъ>
-	>Macedonian: */ˈr̩bɪt/ - /ˈr̩bɛt/ <’рбет> [-1]
+	>Macedonian: */ˈr̩bɔt/ - /ˈr̩bɛt/ <’рбет> [-1]
 xrbˈɪt		Etymon
 STAGE 1: MIDDLE BULGARIAN
 xrbˈɪt > xr̩bˈɪt	Syllabification of /r, l/
 STAGE 2: MACEDONIAN
-xr̩bˈɪt > r̩bˈɪt	/x/ lost or merged with /v/
-r̩bˈɪt > ˈr̩bɪt	Stress fixed on antepenultimate syllable
-ˈr̩bɪt		Final form
+xr̩bˈɪt > xr̩bˈɔt	Strong yer reflexes > /ɔ/ or deleted
+xr̩bˈɔt > r̩bˈɔt	/x/ lost or merged with /v/
+r̩bˈɔt > ˈr̩bɔt	Stress fixed on antepenultimate syllable
+ˈr̩bɔt		Final form
 
 <Old Church Slavonic "WINTER": /zimˈɑ/ <зима>
 	>Macedonian: /zˈima/ <зима> (2 changes)
@@ -846,11 +925,13 @@ zimˈa > zˈima	Stress fixed on antepenultimate syllable
 zˈima		Final form
 
 <Old Church Slavonic "KNOW": /znˈɑti/ <знати>
-	>Macedonian: */znˈati/ - /znˈaɛ/ <знае> [-2]
+	>Macedonian: */znˈa/ - /znˈaɛ/ <знае> [-1]
 znˈɑti		Etymon
 STAGE 1: MIDDLE BULGARIAN
 znˈɑti > znˈati	/ɑ/ > /a/
-znˈati		Final form
+STAGE 2: MACEDONIAN
+znˈati > znˈa	Loss of verbal infinitive
+znˈa		Final form
 
 <Old Church Slavonic "STAR": /zvæzdˈɑ/ <звѣзда>
 	>Macedonian: */zvˈɛzda/ - /ʣvˈɛzda/ <ѕвезда> [-1]
@@ -888,11 +969,14 @@ zˈɛmla > zˈɛmɫa	/l/ darkening
 zˈɛmɫa		Final form
 
 <Old Church Slavonic "TOOTH": /zˈɔ̃b/ <зѫбъ>
-	>Macedonian: */zˈɔ̃b̥/ - /zˈab̥/ <заб> [-2]
+	>Macedonian: /zˈab̥/ <заб> (3 changes)
 zˈɔ̃b		Etymon
 STAGE 1: MIDDLE BULGARIAN
-zˈɔ̃b > zˈɔ̃b̥	Final obstruent devoicing
-zˈɔ̃b̥		Final form
+zˈɔ̃b > zˈɤb	Vowel denasalization: /ɔ̃/ > /ɤ/
+zˈɤb > zˈɤb̥	Final obstruent devoicing
+STAGE 2: MACEDONIAN
+zˈɤb̥ > zˈab̥	/ɤ/ merged with /a/ elsewhere
+zˈab̥		Final form
 
 <Old Church Slavonic "NUT": /ɔrˈæx/ <орѣхъ>
 	>Macedonian: */ˈɔrɛ/ - /ˈɔɾɛf/ <орев> [-2]
@@ -904,12 +988,14 @@ STAGE 1: MACEDONIAN
 ˈɔrɛ		Final form
 
 <Old Church Slavonic "EAGLE": /ɔrˈɪl/ <орьлъ>
-	>Macedonian: */ˈɔrɪɫ/ - /ˈɔrɛɫ/ <орел> [-1]
+	>Macedonian: */ˈɔr̩ɫ̩/ - /ˈɔrɛɫ/ <орел> [-2]
 ɔrˈɪl		Etymon
 STAGE 1: MACEDONIAN
-ɔrˈɪl > ˈɔrɪl	Stress fixed on antepenultimate syllable
-ˈɔrɪl > ˈɔrɪɫ	/l/ darkening
-ˈɔrɪɫ		Final form
+ɔrˈɪl > ɔˈrl	Strong yer reflexes > /ɔ/ or deleted
+ɔˈrl > ɔˈr̩l̩	Syllabification of /r, l/
+ɔˈr̩l̩ > ˈɔr̩l̩	Stress fixed on antepenultimate syllable
+ˈɔr̩l̩ > ˈɔr̩ɫ̩	/l/ darkening
+ˈɔr̩ɫ̩		Final form
 
 <Old Church Slavonic "WASP": /ɔsˈɑ/ <оса>
 	>Macedonian: /ˈɔsa/ <оса> (2 changes)
@@ -921,11 +1007,12 @@ STAGE 2: MACEDONIAN
 ˈɔsa		Final form
 
 <Old Church Slavonic "FATHER": /ɔtˈɪʦ/ <отьць>
-	>Macedonian: */ˈɔtɪʦ/ - /ˈɔtɛʦ/ <отец> [-1]
+	>Macedonian: */ˈɔtɔʦ/ - /ˈɔtɛʦ/ <отец> [-1]
 ɔtˈɪʦ		Etymon
 STAGE 1: MACEDONIAN
-ɔtˈɪʦ > ˈɔtɪʦ	Stress fixed on antepenultimate syllable
-ˈɔtɪʦ		Final form
+ɔtˈɪʦ > ɔtˈɔʦ	Strong yer reflexes > /ɔ/ or deleted
+ɔtˈɔʦ > ˈɔtɔʦ	Stress fixed on antepenultimate syllable
+ˈɔtɔʦ		Final form
 
 <Old Church Slavonic "HEAD": /ɡlɑvˈɑ/ <глава>
 	>Macedonian: /ɡɫˈava/ <глава> (3 changes)
@@ -947,13 +1034,14 @@ STAGE 1: MACEDONIAN
 ɡɫˈuf		Final form
 
 <Old Church Slavonic "SMOOTH": /ɡlˈɑdʊk/ <гладъкъ>
-	>Macedonian: */ɡɫˈadʊk/ - /ɡɫˈadɔk/ <гладок> [-1]
+	>Macedonian: /ɡɫˈadɔk/ <гладок> (3 changes)
 ɡlˈɑdʊk		Etymon
 STAGE 1: MIDDLE BULGARIAN
 ɡlˈɑdʊk > ɡlˈadʊk	/ɑ/ > /a/
 STAGE 2: MACEDONIAN
-ɡlˈadʊk > ɡɫˈadʊk	/l/ darkening
-ɡɫˈadʊk		Final form
+ɡlˈadʊk > ɡlˈadɔk	Strong yer reflexes > /ɔ/ or deleted
+ɡlˈadɔk > ɡɫˈadɔk	/l/ darkening
+ɡɫˈadɔk		Final form
 
 <Old Church Slavonic "VOICE": /ɡlˈɑs/ <гласъ>
 	>Macedonian: /ɡɫˈas/ <глас> (2 changes)
@@ -991,13 +1079,15 @@ STAGE 2: MACEDONIAN
 ɡˈɔra		Final form
 
 <Old Church Slavonic "DOVE": /ɡˈɔlɔ̃b/ <голѫбь>
-	>Macedonian: */ɡˈɔɫɔ̃b̥/ - /ɡˈuɫab̥/ <гулаб> [-3]
+	>Macedonian: */ɡˈɔɫɔb̥/ - /ɡˈuɫab̥/ <гулаб> [-2]
 ɡˈɔlɔ̃b		Etymon
 STAGE 1: MIDDLE BULGARIAN
-ɡˈɔlɔ̃b > ɡˈɔlɔ̃b̥	Final obstruent devoicing
+ɡˈɔlɔ̃b > ɡˈɔlɤb	Vowel denasalization: /ɔ̃/ > /ɤ/
+ɡˈɔlɤb > ɡˈɔlɤb̥	Final obstruent devoicing
 STAGE 2: MACEDONIAN
-ɡˈɔlɔ̃b̥ > ɡˈɔɫɔ̃b̥	/l/ darkening
-ɡˈɔɫɔ̃b̥		Final form
+ɡˈɔlɤb̥ > ɡˈɔlɔb̥	/ɤ/ harmonizes to preceding vowel
+ɡˈɔlɔb̥ > ɡˈɔɫɔb̥	/l/ darkening
+ɡˈɔɫɔb̥		Final form
 
 <Old Church Slavonic "SIX": /ʃˈɛst/ <шесть>
 	>Macedonian: /ʃˈɛst/ <шест> (0 changes)
@@ -1005,11 +1095,14 @@ STAGE 2: MACEDONIAN
 ʃˈɛst		Final form
 
 <Old Church Slavonic "YELLOW": /ʒlˈʊt/ <жлътъ>
-	>Macedonian: */ʒɫˈʊt/ - /ʒˈɔɫt/ <жолт> [-3]
+	>Macedonian: /ʒˈɔɫt/ <жолт> (3 changes)
 ʒlˈʊt		Etymon
-STAGE 1: MACEDONIAN
-ʒlˈʊt > ʒɫˈʊt	/l/ darkening
-ʒɫˈʊt		Final form
+STAGE 1: MIDDLE BULGARIAN
+ʒlˈʊt > ʒˈʊlt	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MACEDONIAN
+ʒˈʊlt > ʒˈɔlt	Strong yer reflexes > /ɔ/ or deleted
+ʒˈɔlt > ʒˈɔɫt	/l/ darkening
+ʒˈɔɫt		Final form
 
 <Old Church Slavonic "IRON": /ʒɛlˈæzɔ/ <желѣзо>
 	>Macedonian: /ʒˈɛlɛzɔ/ <железо> (2 changes)
@@ -1070,11 +1163,15 @@ STAGE 1: MACEDONIAN
 ʧɫˈɔvɛk		Final form
 
 <Old Church Slavonic "BLACK": /ʧrˈɪn/ <чрьнъ>
-	>Macedonian: */ʦrˈɪn/ - /ʦˈr̩n/ <црн> [-3]
+	>Macedonian: /ʦˈr̩n/ <црн> (4 changes)
 ʧrˈɪn		Etymon
-STAGE 1: MACEDONIAN
-ʧrˈɪn > ʦrˈɪn	/ʧ/ > /ʦ/ before /r/
-ʦrˈɪn		Final form
+STAGE 1: MIDDLE BULGARIAN
+ʧrˈɪn > ʧˈɪrn	Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+STAGE 2: MACEDONIAN
+ʧˈɪrn > ʧˈrn	Strong yer reflexes > /ɔ/ or deleted
+ʧˈrn > ʧˈr̩n	Syllabification of /r, l/
+ʧˈr̩n > ʦˈr̩n	/ʧ/ > /ʦ/ before /r/
+ʦˈr̩n		Final form
 
 <Old Church Slavonic "WHAT": /ʧtˈɔ/ <чьто>
 	>Macedonian: */ʧtˈɔ/ - /ʃtˈɔ/ <што> [-1]
@@ -1090,9 +1187,11 @@ STAGE 1: MACEDONIAN
 ʧˈɛtirɛ		Final form
 
 <Old Church Slavonic "NAME": /ˈimɛ̃/ <имѧ>
-	>Macedonian: */ˈimɛ̃/ - /ˈimɛ/ <име> [-1]
+	>Macedonian: /ˈimɛ/ <име> (1 changes)
 ˈimɛ̃		Etymon
-ˈimɛ̃		Final form
+STAGE 1: MIDDLE BULGARIAN
+ˈimɛ̃ > ˈimɛ	Vowel denasalization: /ɛ̃/ > /ɛ/
+ˈimɛ		Final form
 
 <Old Church Slavonic "EAR": /ˈuxɔ/ <оухо>
 	>Macedonian: /ˈuvɔ/ <уво> (1 changes)
@@ -1163,11 +1262,12 @@ STAGE 2: MACEDONIAN
 ˈɔɡɔn		Final form
 
 <Old Church Slavonic "COAL": /ˈɔ̃ɡl/ <ѫгль>
-	>Macedonian: */ˈɔ̃ɡɔɫ/ - /jˈaɡlɛn/ <јаглен> [-6]
+	>Macedonian: */ˈaɡaɫ/ - /jˈaɡlɛn/ <јаглен> [-4]
 ˈɔ̃ɡl		Etymon
 STAGE 1: MIDDLE BULGARIAN
-ˈɔ̃ɡl > ˈɔ̃ɡɤl	Fleeting vowel epenthesis to break up consonant clusters
+ˈɔ̃ɡl > ˈɤɡl	Vowel denasalization: /ɔ̃/ > /ɤ/
+ˈɤɡl > ˈɤɡɤl	Fleeting vowel epenthesis to break up consonant clusters
 STAGE 2: MACEDONIAN
-ˈɔ̃ɡɤl > ˈɔ̃ɡɔl	/ɤ/ harmonizes to preceding vowel
-ˈɔ̃ɡɔl > ˈɔ̃ɡɔɫ	/l/ darkening
-ˈɔ̃ɡɔɫ		Final form
+ˈɤɡɤl > ˈaɡal	/ɤ/ merged with /a/ elsewhere
+ˈaɡal > ˈaɡaɫ	/l/ darkening
+ˈaɡaɫ		Final form

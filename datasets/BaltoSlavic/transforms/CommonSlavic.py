@@ -48,6 +48,18 @@ def SlavicRegressiveVoicingAssimilation(form, **kwargs):
         **kwargs
     )
 
+def setRegressiveVoicingAssimilation(word):
+    # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
+    word.set_property("devoice_dict", slavic_devoice_dict, inheritable=True)
+    word.set_rule(
+        func=SlavicRegressiveVoicingAssimilation,
+        immediate=True,
+        exception=[f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]'],
+        id='regressive voicing assimilation',
+        description='Regressive voicing assimilation'
+    )
+    return word
+
 def SlavicProgressiveVoicingAssimilation(form, **kwargs):
     voiced = "".join(list(slavic_voicing_dict.values()))
     return progressiveVoicingAssimilation(
@@ -217,17 +229,6 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.set_rule(patterns=[rf'([^{VOWELS}̃ˈʲːjʃʒcɟʤʨʥʎɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
-
-    # Set regressive voicing assimilation constraint
-    # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
-    word.set_property("devoice_dict", slavic_devoice_dict, inheritable=True)
-    word.set_rule(
-        func=SlavicRegressiveVoicingAssimilation,
-        immediate=True,
-        exception=[f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]'],
-        id='regressive voicing assimilation',
-        description='Regressive voicing assimilation'
-    )
 
     if word.in_region(NorthSlavic):
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)

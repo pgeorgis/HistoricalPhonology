@@ -2,6 +2,7 @@ import re
 
 from transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
+                                     setRegressiveVoicingAssimilation,
                                      TransformYers)
 from transforms.regions import LechiticSorbian, NorthSlavic
 
@@ -43,6 +44,9 @@ def toWestSlavic(word, regions=[], **kwargs):
 
     # Addition of /j/ before word-initial /a/
     word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
+
+    # Set regressive voicing assimilation constraint
+    word = setRegressiveVoicingAssimilation(word)
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')

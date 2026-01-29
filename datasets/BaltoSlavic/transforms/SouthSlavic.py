@@ -1,9 +1,9 @@
 import re
 
-from transforms.CommonSlavic import CommonSlavic, TransformYers
+from transforms.CommonSlavic import CommonSlavic, TransformYers, setRegressiveVoicingAssimilation
 from transforms.regions import Croatia, Serbia
 
-from histphon.constants import CONSONANTS, VOWELS
+from histphon.constants import CONSONANTS, OBSTRUENTS, VOWELS, VERB_TAG
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
 
@@ -13,7 +13,7 @@ def toSouthSlavic(word, **kwargs):
 
     # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
     if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
-        word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/')
+        word.sub(rf'^(ô)(ː?)([rl])([^{VOWELS}̃])', r'\3ɑ̂\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /Rɑ̂C/')
 
    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
     word.multisub(
@@ -26,8 +26,8 @@ def toSouthSlavic(word, **kwargs):
         repls=[
             r'\1\4\2\3ː\5',
             r'\1\4\2\3ː\5',
-            r'\1\4a\3ː\5',
-            r'\1\4a\3ː\5'
+            r'\1\4ɑ\3ː\5',
+            r'\1\4ɑ\3ː\5'
             ],
         description='Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/'
     )
@@ -105,16 +105,6 @@ def toSoutheastSlavic(word, **kwargs):
     # Proto-Slavic yat attracts stress, except away from stressed /a/
     word.sub(r'ɛ(.*)ˈ(?!ɑ)', r'ˈɛ\1', description='Stress is attracted to reflex of Proto-Slavic yat <ě>')
 
-    # Vowel denasalization
-    word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ẽ/ > /e/')
-    word.sub('õ', 'ɤ', description='Vowel denasalization: /õ/ > /ɤ/')
-
-
-    # Fleeting vowel epenthesis to break up word-final consonant clusters
-    # /ɤ/ between plain consonants, /e/ between palatal(ized)
-    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ)$', r'\1e\2', description='Fleeting vowel epenthesis to break up consonant clusters')
-    word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(rf'([i])(([̀́̂̌])?[^ˈ{VOWELS}̃̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
@@ -125,18 +115,52 @@ def toSoutheastSlavic(word, **kwargs):
         repls=['æ', 'ɛ', 'ɔ'],
         description='Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/'
     )
+
+    # Stressed /ɑ/ > /æ/ after palatalized consonants
+    word.sub(r'ʲˈɑ', r'ʲˈæ', description='Stressed /ɑ/ > /æ/ after palatalized consonants')
     
     # Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/
     if 'palatalization' in word.rules:
         # would not be in rules if Old Church Slavonic is starting point; rule added during Common Slavic 
         word.end_rule('palatalization')
-    word.sub('(?<![tdnlr])ʲ', '', description='Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/')
+    word.multisub(
+        patterns=[
+            'ʲj',
+            r'(?<=[tdnlr])ʲ(?!ˈ[ɑɔouʊɯ])',
+            r'(?<![tdnlr])ʲ',
+            r'([^ɑɔouʊɯ̃]̃?)c$',
+        ],
+        repls=['ʲ', '', '', r'\1t'],
+        description='Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/ before back vowels'
+    )
+    
+    word.set_stage("Old Church Slavonic / Old Bulgarian")
+
+    # Strong yers /ĭ, ŭ/ > /ɪ, ʊ/
+    # type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='ʊ', strong_front='ɪ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɪ, ʊ/')
+
+    # Liquid metathesis of strong yers: CYLC > CLYC
+    word.sub(rf'([{OBSTRUENTS}]ʲ?)(ˈ?([ɪʊ]|[iu]̆))([rlɫ]ʲ?)([^{VOWELS}̃])', r'\1\4\2\5', description='Liquid metathesis of strong yers: CYLC > CLYC')
 
     return word
 
 
 def toMiddleBulgarian(word, **kwargs):
     word.set_stage('Middle Bulgarian')
+
+    # Set regressive voicing assimilation constraint
+    word = setRegressiveVoicingAssimilation(word)
+
+    # Vowel denasalization
+    word.sub(r'([eɛ])̃', r'\1', description='Vowel denasalization: /ɛ̃/ > /ɛ/')
+    word.sub('[oɔ]̃', 'ɤ', description='Vowel denasalization: /ɔ̃/ > /ɤ/')
+
+    # Fleeting vowel epenthesis to break up word-final consonant clusters
+    # /ɤ/ between plain consonants, /e/ between palatal(ized)
+    word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnrl]ʲ?)$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn]ʲ)$', r'\1e\2', description='Fleeting vowel epenthesis to break up consonant clusters')
+    word.add_illegal_sequence(r'([fvszʃʒx])([mn])$', r'\1ɤ\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     # /ɑ/ > /a/ (unsure when)
     word.sub('ɑ', 'a')
@@ -146,6 +170,17 @@ def toMiddleBulgarian(word, **kwargs):
 
     # Addition of /j/ before word-initial /a/
     word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
+
+    # Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC
+    word.sub(
+        rf'([{OBSTRUENTS}]ʲ?)([rlɫ]ʲ?)(ˈ?([ɪʊ]|[iu]̆))([^{VOWELS}̃])(?=$|[ˈ{VOWELS}])',
+        r'\1\3\2\5',
+        exception=[
+            # seemingly blocked if the result would be /rv/
+            "rʲ?v",
+        ],
+        description='Liquid metathesis reversal of strong yers before single consonants: CLVC > CVLC'
+    )
 
     # Final devoicing
     word.set_rule(
@@ -161,10 +196,9 @@ def toMiddleBulgarian(word, **kwargs):
 def toBulgarian(word, **kwargs):
     word.set_stage('Modern Bulgarian')
 
-    # Strong yers /ĭ, ŭ/ > /ɤ~e/
-    # type='ALL' because weak yers were already lost
-    word.transform(TransformYers, strong_back='ɤ', strong_front='ɤ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɤ/')
-
+    # Strong yers merge to /ɤ/
+    word.sub('[ɪʊ]', 'ɤ', description='Strong yers merge to /ɤ/')
+    
     # /ʣ/ > /z/
     word.sub('ʣ', 'z')
 
@@ -173,13 +207,6 @@ def toBulgarian(word, **kwargs):
         patterns=['ʲ(?!ˈæ|j)', 'ʲj'],
         repls=['', 'ʲ'],
         description='Loss of palatalization except before stressed yat <ě> or /j/'
-    )
-
-    # /l/ darkening
-    word.set_rule(
-        patterns=['l(?!ˈ?[ʲɛei])', 'lʲ?$'],
-        repls=['ɫ', 'ɫ'],
-        description='/l/ darkening'
     )
 
     # /ɲ, ʎ/ merged with /n, l/
@@ -199,6 +226,13 @@ def toBulgarian(word, **kwargs):
     # Loss of remaining palatalization except before stressed /a/
     word.sub('ʲ(?!ˈa)', '', description='Loss of remaining palatalization except before stressed /a/')
 
+    # /l/ darkening
+    word.set_rule(
+        patterns=['l(?!ˈ?[ʲɛei])', 'lʲ?$', 'ɫʲ'],
+        repls=['ɫ', 'ɫ', 'lʲ'],
+        description='/l/ is dark when not palatalized, light otherwise'
+    )
+
     # /ɤ/ inserted before syllabic liquids
     word.sub(r'([rlɫ])̩', r'ɤ\1', description='/ɤ/ inserted before syllabic liquids')
 
@@ -209,6 +243,10 @@ def toBulgarian(word, **kwargs):
         description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/'
     )
 
+    # Loss of infinitive
+    if word.is_pos(VERB_TAG):
+        word.sub('ti$', '', description='Loss of verbal infinitive')
+
     return word
 
 def toMacedonian(word, **kwargs):
@@ -217,13 +255,11 @@ def toMacedonian(word, **kwargs):
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[rf'([^{VOWELS}̃ː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈ{VOWELS}̃ːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
 
-    # Strong yers /ĭ, ŭ/ > /ɔ/
-    # type='ALL' because weak yers were already lost
-    #word.transform(TransformYers, strong_back='ɔ', strong_front='ɔ', type='ALL', description='Strong yers /ĭ, ŭ/ > /o/')
+    # Strong yer reflexes > /ɔ/ or deleted
     word.multisub(
-        patterns=['rˈ[iu]̆', '[iu]̆(?!r)', '[iu]̆'],
-        repls=['r', 'ɔ', ''],
-        description='Strong yers /ĭ, ŭ/ > /ɔ/ or deleted'
+        patterns=['rˈ[ɪʊ]', '[ɪʊ](?!r)', '[ɪʊ]'],
+        repls=['ˈr', 'ɔ', ''],
+        description='Strong yer reflexes > /ɔ/ or deleted'
     )
 
     # /ɤ/ merged with /a/
@@ -264,6 +300,10 @@ def toMacedonian(word, **kwargs):
         description='/l/ darkening'
     )
 
+    # Loss of infinitive
+    if word.is_pos(VERB_TAG):
+        word.sub('ti$', '', description='Loss of verbal infinitive')
+
     return word
 
 def toSouthwestSlavic(word, **kwargs):
@@ -277,6 +317,9 @@ def toSouthwestSlavic(word, **kwargs):
 
     # Addition of /j/ before word-initial /a/
     word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
+
+    # Set regressive voicing assimilation constraint
+    word = setRegressiveVoicingAssimilation(word)
 
     word.count_syllables()
     if word.accent == 'SHORT' and word.n_syl == 1:

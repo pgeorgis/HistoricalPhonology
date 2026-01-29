@@ -1,6 +1,7 @@
 import re
 
 from transforms.CommonSlavic import (CommonSlavic,
+                                     setRegressiveVoicingAssimilation,
                                      SlavicProgressiveVoicingAssimilation,
                                      RegressivePalatalizationAssimilation,
                                      TransformYers)
@@ -16,6 +17,9 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     # Addition of /j/ before word-initial /ɑ/ (unsure when)
     word.sub('^(ˈ?)ɑ', r'j\1ɑ', description='Addition of /j/ before word-initial /ɑ/')
+
+    # Set regressive voicing assimilation constraint
+    word = setRegressiveVoicingAssimilation(word)
 
     # /ɲ, ʎ/ merged with /nʲ, lʲ/
     word.multisub(

@@ -207,6 +207,7 @@ def test_forms(lect_name,
                     pos=properties.get(PART_OF_SPEECH_LABEL, ""),
                     morph=properties.get(MORPH_LABEL, ""),
                     concept=concept,
+                    properties=properties,
                 )
                 hyp = reflex.form
                 refs = data[lect_name]

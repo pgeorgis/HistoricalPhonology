@@ -3,10 +3,11 @@ import logging
 import re
 from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
-from typing import Iterable
+from typing import Callable, Iterable
 
-from histphon.constants import GENDER_TAGS, TAG_SEP_CH
+from histphon.constants import GENDER_TAGS, MORPH_LABEL, PART_OF_SPEECH_LABEL, TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
+from histphon.utils import format_as_variable
 from phonUtils.phonUtils.syllables import syllabify
 
 logger = logging.getLogger(__name__)
@@ -113,14 +114,14 @@ class Lect:
             
             # Initialize simulated form to undergo omitted earlier stages
             simulated_etymon = form.etymon
-            simulated_form = copy.deepcopy(form)
+            simulated_form: Reflex = copy.deepcopy(form)
             simulated_form.form = simulated_etymon
             simulated_form.starting_form = simulated_etymon
             simulated_form.forms = [simulated_etymon]
 
-            def inherit_ancestor_properties(form, simulated_form, stage_transform):
+            def inherit_ancestor_properties(form: Reflex, simulated_form: Reflex, stage_transform: Callable):
                 """Inherit properties from earlier stages such as morphological changes or active phonological rules or constraints, without applying sound changes from those stages."""
-                simulated_form = stage_transform(simulated_form, **args, **kwargs)
+                simulated_form: Reflex = stage_transform(simulated_form, **args, **kwargs)
                 form.illegal_sequences = simulated_form.illegal_sequences
                 form.rules = simulated_form.rules
                 form.rule_counter = simulated_form.rule_counter
@@ -152,7 +153,7 @@ class Lect:
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
         return func
 
-    def reflex(self, form, start_from=None, pos='', morph='', **kwargs):
+    def reflex(self, form, start_from=None, pos='', morph='', properties: dict = None, **kwargs):
         if isinstance(form, str):
             reflex_kwargs = self.kwargs.copy()
             reflex_kwargs.update(kwargs)
@@ -160,6 +161,7 @@ class Lect:
                 form,
                 pos=pos,
                 morph=morph,
+                properties=properties,
                 regions=self.regions,
                 **reflex_kwargs
             )
@@ -195,6 +197,7 @@ class Reflex:
                  morph: str | list = [],
                  concept: str = None,
                  regions: list = None,
+                 properties: dict = None,
                  **kwargs
                  ):
         self.form = form
@@ -204,6 +207,8 @@ class Reflex:
         self.concept = concept
         self.pos = pos.split(TAG_SEP_CH) if isinstance(pos, str) else pos
         self.morph = morph.split(TAG_SEP_CH) if isinstance(morph, str) else morph
+        self.inheritable_properties = {"pos", "morph"}
+        self.compile_properties(properties)
         self.subs = {}
         self.n_changes = 0
         self.transforms = {}
@@ -214,7 +219,6 @@ class Reflex:
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         self.regions = set(regions) if regions else set()
-        self.inheritable_properties = {"pos", "morph"}
         self.kwargs = kwargs
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
@@ -678,8 +682,14 @@ class Reflex:
             **kwargs
         )
 
+    def compile_properties(self, properties: dict):
+        if properties is not None:
+            for property, value in properties.items():
+                self.set_property(property, value, inheritable=True)
+
     def set_property(self, property: str, value, inheritable: bool = True):
         """Add a custom property of a reflex and optionally mark it as inheritable."""
+        property = format_as_variable(property)
         setattr(self, property, value)
         if inheritable:
             self.inheritable_properties.add(property)

@@ -1,10 +1,14 @@
+import os
+from pathlib import Path
+
 from fastapi.openapi.utils import get_openapi
 import json
 
 from histphon.server.main import app
 
+default_output_path = os.path.join('histphon', 'server', 'openapi.json')
 
-def generate_openapi_spec(path: str = 'openapi.json'):
+def generate_openapi_spec(path: Path = default_output_path):
     openapi_spec = get_openapi(
         title=app.title,
         version=app.version,

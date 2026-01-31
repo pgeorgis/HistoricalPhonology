@@ -32,23 +32,23 @@ def get_datasets() -> DatasetsDto:
     return DatasetsDto(datasets=get_dataset_names(root_path))
 
 @app.get("/datasets/{dataset}/lects")
-def get_dataset_lects(dataset: str) -> LectsDto:
-    ancestral_tree, _ = get_dataset_test_params(dataset, root_path)
-    lects = []
+def get_lects(dataset: str) -> LectsDto:
+    tree, _ = get_dataset_test_params(dataset, root_path)
+    results = []
 
-    def extract_lects(tree):
-        if isinstance(tree, dict):
-            for value in tree.values():
+    def extract_lects(subtree):
+        if isinstance(subtree, dict):
+            for value in subtree.values():
                 extract_lects(value)
-        elif isinstance(tree, Lect):
-            lects.append(tree.name)
+        elif isinstance(subtree, Lect):
+            results.append(subtree.name)
 
-    extract_lects(ancestral_tree)
-    return LectsDto(lects=lects)
+    extract_lects(tree)
+    return LectsDto(lects=results)
 
 @app.get("/datasets/{dataset}/tree")
 def get_ancestral_tree(dataset: str) -> dict:
-    ancestral_tree, _ = get_dataset_test_params(dataset, root_path)
+    tree, _ = get_dataset_test_params(dataset, root_path)
 
     # Strip all fields leading to recursion issues
     def strip_lects(subtree):
@@ -64,7 +64,7 @@ def get_ancestral_tree(dataset: str) -> dict:
             }
         return subtree
 
-    tree = strip_lects(ancestral_tree)
+    tree = strip_lects(tree)
     return tree
 
 @app.get("/datasets/{dataset}/reconstruction")
@@ -75,14 +75,14 @@ def run_reconstruction(
             description="List of target languages to include in the test. If not provided, all languages in the dataset will be used.",
         ),
 ) -> ReconstructionsDto:
-    ancestral_tree, data_path = get_dataset_test_params(dataset, root_path)
+    tree, data_path = get_dataset_test_params(dataset, root_path)
     test_results = run_test(
         Args(
             file=data_path,
             langs=langs,
             log_to_file=False,
         ),
-        ancestral_tree=ancestral_tree,
+        ancestral_tree=tree,
     )
     return map_raw_traces_to_dto(test_results)
 

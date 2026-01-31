@@ -5,16 +5,17 @@ import os
 import re
 from collections import defaultdict
 from enum import Enum
+from typing import Iterable
 
 import editdistance
 
 from histphon.constants import (ALT_FORM_SEP_CH, CONCEPT_LABEL, IRREGULAR_CH,
                                 LOANWORD_CH, MORPH_LABEL, PART_OF_SPEECH_LABEL,
                                 TRANSCRIPTION_SEP_CH)
-from histphon.reconstruction import Lect
+from histphon.reconstruction import Lect, Reflex
 from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
-from phonUtils.phonUtils.segment import segment_is_vowel, segment_ipa
+from phonUtils.phonUtils.segment import segment_ipa, segment_is_vowel
 
 logger = logging.getLogger(__name__)
 
@@ -47,12 +48,37 @@ class ReconstructionFile:
                  sep='\t',
                  exclude_irregular=False,
                  exclude_loanwords=False,
+                 properties: Iterable = None
                  ):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestors = ancestors
         self.exclude_irregular = exclude_irregular
         self.exclude_loanwords = exclude_loanwords
+        self.properties = self.compile_properties(properties)
         self.content = self.load(self.file, self.ancestors, sep=sep)
+
+    @staticmethod
+    def compile_properties(properties: Iterable = None) -> set:
+        """
+        Compile column labels indicating properties of reflexes and/or etyma.
+        Concept, part of speech, and morphology are always included, together with any additionally specified columns.
+        """
+        default_properties = {CONCEPT_LABEL, PART_OF_SPEECH_LABEL, MORPH_LABEL}
+        if properties is None:
+            return default_properties
+        properties = set(properties).union(default_properties)
+        return properties
+
+    def index_property_columns(self, columns: list, required_properties = [CONCEPT_LABEL]) -> dict:
+        """Return a dictionary of property columns with their column indices."""
+        property_column_indices = {}
+        for property  in self.properties:
+            if property in columns:
+                index = columns.index(property)
+                property_column_indices[property] = index
+            elif property in required_properties:
+                raise ValueError(f'Error: <{property}> column not found in {self.file}')
+        return property_column_indices
 
     def load(self, input_file, ancestors, sep='\t'):
         # Load into list of lines
@@ -61,14 +87,11 @@ class ReconstructionFile:
             contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in f.readlines()])
 
         # Designate header and identify indices of concept, part of speech, morphology, and ancestral variety columns
+        # together with any other designated columns set as inherent properties of reflexes and/or etyma
         header = contents[0]
         columns = header.split(sep)
-        try:
-            concept_i = columns.index(CONCEPT_LABEL)
-        except ValueError:
-            raise ValueError(f'Error: <{CONCEPT_LABEL}> column not found in {input_file}')
-        pos_i = columns.index(PART_OF_SPEECH_LABEL) if PART_OF_SPEECH_LABEL in columns else None
-        morph_i = columns.index(MORPH_LABEL) if MORPH_LABEL in columns else None
+        property_columns = self.index_property_columns(columns)
+        property_column_indices = list(property_columns.values())
         ancestor_i = []
         for ancestor in ancestors:
             if ancestor in columns:
@@ -81,14 +104,12 @@ class ReconstructionFile:
         doculects = {
             i: header.split(sep)[i]
             for i in range(len(header.split(sep)))
-            if i not in [concept_i, pos_i]
+            if i not in property_column_indices
         }
         test_data = defaultdict(lambda:defaultdict(lambda:[]))
         for line in contents[1:]:  # from 1 onwards = starting from line after header
             line = line.split(sep)
-            concept = line[concept_i]
-            pos_tag = line[pos_i].strip() if pos_i else ""
-            morph_tag = line[morph_i].strip() if morph_i else ""
+            property_tags = tuple([(property, line[property_idx]) for property, property_idx in property_columns.items()])
             etyma = {}
             for ancestor, ancestor_idx in zip(ancestors, ancestor_i):
                 if ancestor_idx is None:
@@ -97,7 +118,7 @@ class ReconstructionFile:
                 reflexes = {
                     doculects[i]: line[i].strip()
                     for i in range(len(line))
-                    if i not in [ancestor_idx, concept_i, pos_i]
+                    if i not in [ancestor_idx] + property_column_indices
                     if doculects[i] in ancestors[ancestor]
                 }
                 transcription_split_regex = re.compile(rf'\s+{re.escape(TRANSCRIPTION_SEP_CH)}\s+')
@@ -124,7 +145,7 @@ class ReconstructionFile:
                                 phonForms = map(preprocess_reflex, phonForms)
                                 phonForms = map(normalize_ipa_ch, phonForms)
                                 orthForms = split_variants(re.split(transcription_split_regex, reflex)[0])
-                                key = (concept, ancestor, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag)
+                                key = (ancestor, etymonOrth, etymonPhon, oldestEtymon, property_tags)
                                 test_data[key][lang].extend(zip(orthForms, phonForms))
         return test_data
 
@@ -180,19 +201,22 @@ def test_forms(lect_name,
         consonants = set()
         vowels = set()
         ancestor_data = {
-            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag): value for 
-            (concept, ancestor_i, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag), value in test_data.items() if ancestor_i == ancestor
+            (ancestor_i, etymonOrth, etymonPhon, oldestEtymon, properties): value for
+            (ancestor_i, etymonOrth, etymonPhon, oldestEtymon, properties), value in test_data.items() if ancestor_i == ancestor
         }
         for key, data in ancestor_data.items():
-            concept, _, etymonOrth, etymonPhon, oldestEtymon, pos_tag, morph_tag = key
+            _, etymonOrth, etymonPhon, oldestEtymon, properties = key
+            properties = {label: value for label, value in properties}
+            concept = properties.get(CONCEPT_LABEL, "")
             if lect_name in data:
                 reflex = lect.reflex(
                     etymonPhon,
                     etymon=oldestEtymon,
                     start_from=ancestor,
-                    pos=pos_tag,
-                    morph=morph_tag,
+                    pos=properties.get(PART_OF_SPEECH_LABEL, ""),
+                    morph=properties.get(MORPH_LABEL, ""),
                     concept=concept,
+                    properties=properties,
                 )
                 hyp = reflex.form
                 refs = data[lect_name]
@@ -205,7 +229,7 @@ def test_forms(lect_name,
                         consonants.add(phone)
                 if hyp in phonRefs:
                     orthRef = orthRefs[phonRefs.index(hyp)]
-                    nChanges = reflex.getNchanges()
+                    nChanges = reflex.n_changes
                     correct_entry = {
                         "concept": concept,
                         "ancestor": ancestor,
@@ -531,7 +555,7 @@ def derive_forms(args, ancestral_tree):
     for word in args.words:
         for lect_label, lect in tips.items():
             s = ''
-            reflex = lect.reflex(word, start_from=args.ancestor)
+            reflex: Reflex = lect.reflex(word, start_from=args.ancestor)
             if args.ancestor is None:
                 ancestor_label = list(ancestors.keys())[0]
             else:
@@ -545,7 +569,7 @@ def derive_forms(args, ancestral_tree):
         print('\n')
     exit()
 
-def run_test(args: Args, ancestral_tree, outdir=""):
+def run_test(args: Args, ancestral_tree, outdir="", properties: Iterable = None):
     if args.words is not None:
         derive_forms(args, ancestral_tree)
 
@@ -557,6 +581,7 @@ def run_test(args: Args, ancestral_tree, outdir=""):
             sep=args.sep,
             exclude_irregular=args.exclude_irregular,
             exclude_loanwords=args.exclude_loanwords,
+            properties=properties,
         )
         return reconstruction_file.test(
             tips,
@@ -568,6 +593,12 @@ def run_test(args: Args, ancestral_tree, outdir=""):
     else:
         raise NotImplementedError
 
-def test_reconstruction(data_file, ancestral_tree, outdir=""):
+
+def test_reconstruction(data_file, ancestral_tree, outdir="", properties: Iterable = None):
     args = parse_args(data_file)
-    run_test(args, ancestral_tree, outdir)
+    run_test(
+        args=args,
+        ancestral_tree=ancestral_tree,
+        outdir=outdir,
+        properties=properties
+    )

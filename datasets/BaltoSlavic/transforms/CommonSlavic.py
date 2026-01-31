@@ -37,12 +37,28 @@ slavic_voicing_dict = {
 }
 
 def SlavicRegressiveVoicingAssimilation(form, **kwargs):
+    voiced = "".join(list(slavic_voicing_dict.values()))
     return regressiveVoicingAssimilation(
         form,
         devoice_dict=slavic_devoice_dict,
         voicing_dict=slavic_voicing_dict,
+        exception=[
+            f'[{voiced}]ʲ?[wʋɥjrlɫmnɲŋ]',
+        ],
         **kwargs
     )
+
+def setRegressiveVoicingAssimilation(word):
+    # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
+    word.set_property("devoice_dict", slavic_devoice_dict, inheritable=True)
+    word.set_rule(
+        func=SlavicRegressiveVoicingAssimilation,
+        immediate=True,
+        exception=[f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]'],
+        id='regressive voicing assimilation',
+        description='Regressive voicing assimilation'
+    )
+    return word
 
 def SlavicProgressiveVoicingAssimilation(form, **kwargs):
     voiced = "".join(list(slavic_voicing_dict.values()))
@@ -51,8 +67,10 @@ def SlavicProgressiveVoicingAssimilation(form, **kwargs):
         devoice_dict=slavic_devoice_dict,
         voicing_dict=slavic_voicing_dict,
         exception=[
-            f'[wʋrlɫmnɲŋ]ʲ?[{voiced}]',
-            f'[{VOWELS}][ː̯̃̀́̂̌]*[wʋrlɫmnɲŋ{voiced}]ʲ?[{voiced}]ˈ?[{VOWELS}]',
+            f'[wʋɥjrlɫmnɲŋ]ʲ?[{voiced}]',
+            f'[{VOWELS}][ː̯̃̀́̂̌]*[wʋɥjrlɫmnɲŋ{voiced}]ʲ?[{voiced}]ˈ?[{VOWELS}]',
+            f'[wʋɥjrlɫmnɲŋ][{voiced}]',
+            f'[{voiced}]ʲ?[wʋɥjrlɫmnɲŋ]',
         ],
         **kwargs
     )
@@ -134,14 +152,14 @@ def RegressivePalatalizationAssimilation(form, mod_dict=None, exceptions=[], ver
     original = form[:]
 
     # /CʲC/ > /CC/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃ʲ̯̆])ʲ([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
+    form = re.sub(rf'([^{VOWELS}ˈ̀́̂̌ː̃ʲ̯̆])ʲ([^{VOWELS}ˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʨʥcɟ])(?!ʲ)', r'\1\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{soft}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
+        form = re.sub(rf'{soft}([^{VOWELS}ˈ̀́̂̌ː̃̆ɲʎjʃʒɕʑʤʧʨʥcɟ])(?!ʲ)', rf'{hard}\1', form)
 
     # /CCʲ/ > /CʲCʲ/
-    form = re.sub(r'([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjɕʑʨʥcɟv])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̥̃̆̊]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
+    form = re.sub(rf'([^{VOWELS}ˈ̀́̂̌ː̃̆ʲ̩̯ɲʎjɕʑʨʥcɟv])([^{VOWELS}ˈ̀́̂̌ː̥̃̆̊]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', r'\1ʲ\2', form)
     for soft, hard in depalatal_dict.items():
-        form = re.sub(rf'{hard}([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
+        form = re.sub(rf'{hard}([^{VOWELS}ˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)', rf'{soft}\1', form)
     # form = re.sub('nʲ', 'ɲ')
     # form = re.sub('lʲ', 'ʎ')
 
@@ -188,26 +206,19 @@ def AccentualParadigm(form):
 
 def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.set_stage('Common Slavic', add_regions=regions)
-    word.accent = AccentualParadigm(word.form)
+    word.set_property("accent", AccentualParadigm(word.form), inheritable=True)
 
     # Acute accent glottalization becomes rising pitch
     word.sub(r'(ː?)ˀ', r'̌\1', description='Glottalization in old acute syllables becomes rising pitch')
 
-    # TODO: is Ivšić's law needed? could specify Proto-Slavic neoacute forms with original medial circumflex accent and apply Ivšić's law to yield neoacute
-
-    # Monophthongization of diphthongs /aj, (j)aw, ej/ > /eː, u, i/
-    word.sub('aj', 'eː', 'Monophthongization: /aj/ > /eː/')
-    word.sub('j?aw', 'u', 'Monophthongization: /(j)aw/ > /u/')
-    word.sub('ej', 'i', 'Monophthongization: /ej/ > /i/')
-
     # Addition of /j/ before word-initial front vowels
-    word.sub('(?<!.)(?=[ieɛa])', 'j', description='Addition of /j/ before word-initial front vowels')
+    word.sub('(?<!.)(?=[ieɛ])', 'j', description='Addition of /j/ before word-initial front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
 
     # Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/
     if word.accent in ('ACUTE', 'NEOACUTE'):
-        word.sub(r'^(ǒ)(ː?)([rl])([^aeɛioɔuỹ])', r'\3ǎː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /RǎːC/')
+        word.sub(rf'^(ǒ)(ː?)([rl])([^{VOWELS}̃])', r'\3ɑ̌ː\4', description='Liquid metathesis and vowel lengthening in syllables with rising pitch (acute/neoacute): /ǒRC/ > /Rɑ̌ːC/')
 
     # Illegal sequences
     word.add_illegal_sequence('[td]ʲ?ʦ', 'ʦ', '/tʦ, dʦ/ > /ʦ/')
@@ -215,20 +226,9 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
     word.add_illegal_sequence(r'([pbtdkɡ])ʲ([rl])', r'\1\2', description='Plosives lose palatalization in clusters with liquids')
 
     # Palatalization before front vowels <i, ь, e, ę, ě> /i, ĭ, e, ẽ, ɛː/
-    word.set_rule(patterns=['([^aeɛioɔuỹˈʲːjʃʒcɟʤʨʥʎɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
+    word.set_rule(patterns=[rf'([^{VOWELS}̃ˈʲːjʃʒcɟʤʨʥʎɲʂʐ])(?=ˈ?[ieɛ])'], repls=[r'\1ʲ'], id='palatalization', description='Palatalization before front vowels')
 
     word.multisub(patterns=['k[td]ʲ', 'ɡ[td]ʲ'], repls=['c', 'ɟ'], description='/kt, ɡd/ > /c, ɟ/')
-
-    # Set regressive voicing assimilation constraint
-    # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
-    word.devoice_dict = slavic_devoice_dict
-    word.set_rule(
-        func=SlavicRegressiveVoicingAssimilation,
-        immediate=True,
-        exception=[f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]'],
-        id='regressive voicing assimilation',
-        description='Regressive voicing assimilation'
-    )
 
     if word.in_region(NorthSlavic):
         # East Slavic + Lechitic + Sorbian (+Czech?, i.e. East Slavic + West Slavic - Slovak)
@@ -237,9 +237,9 @@ def toCommonSlavic(word, pos='', regions=[], **kwargs):
         # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent == 'CIRCUMFLEX' or word.accent == 'SHORT':
             if word.in_region(LechiticSorbian): # no lengthening
-                word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
+                word.sub(rf'^(ô)(ː?)([rl])([^{VOWELS}̃])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
-                word.sub(r'^(ôː?)([rl])([^aeɛioɔuỹ])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
+                word.sub(rf'^(ôː?)([rl])([^{VOWELS}̃])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
 
     return word
 

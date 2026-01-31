@@ -21,7 +21,7 @@ def HavliksLaw(word):
         if i in yers_i:
             yers_i[i] = yer_type[0]
             yer_type.reverse()
-        elif re.search('[aeɛiɨoɔu]', seg):
+        elif re.search(rf'[{VOWELS}]', seg):
             yer_type = ['WEAK', 'STRONG']
     weak = [i for i in yers_i if yers_i[i] == 'WEAK']
     strong = [i for i in yers_i if yers_i[i] == 'STRONG']
@@ -64,19 +64,23 @@ def toProtoSlavic(word, regions=[], **kwargs):
     word.sub(r'a(́)?i̯', r'ɛ\1ː', description='/ai̯/ > /ɛː/')
 
     # Short /a/ > /o/
-    word.sub(r'a(́?)(?![ː́]|.̯)', r'o\1', description='Short /a/ > /o/')
+    word.sub(r'ɑ(́?)(?![ː́]|.̯)', r'o\1', description='Short /ɑ/ > /o/')
     
     # Long /aː/ shortened
-    word.sub(r'a(́)?ː', r'a\1', description='Long /aː/ shortened')
+    word.sub(r'ɑ(́)?ː', r'ɑ\1', description='Long /ɑː/ shortened')
     
     # Long /oː/ > /a/
-    word.sub(r'o(́)?ː', r'a\1', description='Long /oː/ > /a/')
-    
-    # Long /uː/ unrounded to *y /ɨ/
-    word.sub(r'u(́)?ː', r'ɨ\1', description='Long /uː/ unrounded to *y /ɨ/')
+    word.sub(r'o(́)?ː', r'ɑ\1', description='Long /oː/ > /ɑ/')
 
-    # /au̯/ > /aw/
-    word.sub(r'a(́)?u̯', r'u\1ː', description='/au̯/ > /uː/')
+    # Epenthesis of /w/ before accented word-initial high back vowels
+    # most likely occurs before /uː/ > /ɯː/
+    word.sub('(?<!.)(?=[uɯ]ː?[̀́̂̌ˀ])', 'w', description='Epenthesis of /w/ before word-initial /u/') 
+    
+    # Long /uː/ unrounded to *y /ɯː/
+    word.sub(r'u(́)?ː', r'ɯ\1ː', description='Long /uː/ unrounded to *y /ɯː/')
+
+    # /ɑu̯/ > /uː/
+    word.sub(r'ɑ(́)?u̯', r'u\1ː', description='/ɑu̯/ > /uː/')
 
     # Long /eː/ lowered to /ɛː/
     word.sub(r'e(́)?ː', r'ɛ\1ː', description='Long /eː/ lowered to /ɛː/')
@@ -172,7 +176,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Simplification of clusters
     word.sub('ps', 's', description='Simplification of clusters')
-    
+   
     # /w/ lost in syllable onset before unaccented rounded vowels
     word.sub(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', description='Initial /w/ lost before rounded vowels')
 

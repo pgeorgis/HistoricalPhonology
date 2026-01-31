@@ -8,6 +8,10 @@ def toProtoWestBaltic(word, **kwargs):
 
 def toOldPrussian(word, **kwargs):
     word.set_stage("Old Prussian")
+    
+    # /ɑ/ > /a/
+    word.sub('ɑ', 'a')
+
     return word
 
 ProtoWestBaltic = Lect(

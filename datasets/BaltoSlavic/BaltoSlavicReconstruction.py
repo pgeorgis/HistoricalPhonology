@@ -75,4 +75,6 @@ if __name__ == "__main__":
     test_reconstruction(
         data_file=os.path.join(CURRENT_DIR, 'data/BaltoSlavicReconstruction.csv'),
         outdir=os.path.join(CURRENT_DIR, 'test'),
-        ancestral_tree=ancestral_tree)
+        ancestral_tree=ancestral_tree,
+        properties=["ACCENTUAL CLASS"],
+    )

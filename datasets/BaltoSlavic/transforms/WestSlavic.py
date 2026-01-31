@@ -2,6 +2,7 @@ import re
 
 from datasets.BaltoSlavic.transforms.CommonSlavic import (CommonSlavic,
                                      RegressivePalatalizationAssimilation,
+                                     setRegressiveVoicingAssimilation,
                                      TransformYers)
 from datasets.BaltoSlavic.transforms.regions import LechiticSorbian, NorthSlavic
 
@@ -34,6 +35,18 @@ def SlovakRhythmicRule(form):
 
 def toWestSlavic(word, regions=[], **kwargs):
     word.set_stage('West Slavic')
+
+    # /ɯ/ > /ɨ/ (unsure when)
+    word.sub('ɯ', 'ɨ')
+
+    # /ɑ/ > /a/ (unsure when)
+    word.sub('ɑ', 'a')
+
+    # Addition of /j/ before word-initial /a/
+    word.sub('^(ˈ?)a', r'j\1a', description='Addition of /j/ before word-initial /a/')
+
+    # Set regressive voicing assimilation constraint
+    word = setRegressiveVoicingAssimilation(word)
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
     word.sub(r'([iɨ])(([̀́̂̌])?[^ˈaeɛiɨoɔŭ̀́̂̌]*)e$', r'\1\2\1', description='Final /e/ raises to /i/ if preceding syllable also has /i/')
@@ -82,7 +95,14 @@ def toWestSlavic(word, regions=[], **kwargs):
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
         immediate=False,
-        exception=['[pbtdkɡ]ʲ[rv]ʲ', '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]', '[ɦxwŋʂʐ]ʲ', '[td]ʲ[kɡ]', 'ʲvʲ'], #'rʲ[tdʦʣ]'
+        exception=[
+            '[pbtdkɡ]ʲ[rv]ʲ',
+            '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]',
+            '[ɦxwŋʂʐ]ʲ',
+            '[td]ʲ[kɡ]',
+            'ʲvʲ',
+            r'([pbtdkɡ])ʲ([rl])',
+        ], #'rʲ[tdʦʣ]'
         description='Regressive palatalization assimilation'
     )
 
@@ -437,6 +457,12 @@ def toSorbian(word, **kwargs):
 
 def toUpperSorbian(word, **kwargs):
     word.set_stage('Upper Sorbian')
+
+    # /ɨ/ > /ɪ/
+    word.sub('ɨ', 'ɪ')
+
+    # /ɛ/ > /e/ after palatalized consonants
+    word.sub(rf'(?<=[ʲʨʥɕʑɲ])(ˈ)?ɛ', r'\1e', description='/ɛ/ > /e/ after palatalized consonants')
 
     # /ɡ/ > /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')

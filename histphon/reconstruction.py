@@ -3,10 +3,11 @@ import logging
 import re
 from collections import defaultdict
 from operator import eq, ge, gt, le, lt, ne
-from typing import Iterable
+from typing import Callable, Iterable
 
-from histphon.constants import GENDER_TAGS, TAG_SEP_CH
+from histphon.constants import GENDER_TAGS, MORPH_LABEL, PART_OF_SPEECH_LABEL, TAG_SEP_CH
 from histphon.loanwords import BorrowingEvent
+from histphon.utils import format_as_variable
 from phonUtils.phonUtils.syllables import syllabify
 
 logger = logging.getLogger(__name__)
@@ -32,6 +33,7 @@ class Lect:
         ancestor=None,
         innovations=[],
         regions=[],
+        dialects=[],
         **kwargs,
         ):
         self.name = name
@@ -46,6 +48,10 @@ class Lect:
         # Any regions a Lect is initialized with will be passed to all ancestral stages to generate a region-specific recipe
         self.regions = set(regions)
         self.compile_regions()
+
+        # Store information about dialects
+        self.macrolect = None
+        self.dialects = set(dialects)
 
         # Innovations: list of additional sound change transformations (functions) to apply,
         # specific to this lect, after inheriting ancestors' sound changes
@@ -88,27 +94,34 @@ class Lect:
                     kwargs['regions'].update(self.regions)
                 else:
                     kwargs = {'regions': stage.regions.union(self.regions)}
-                components.append((stage.name, transform, kwargs))
+                components.append((stage, transform, kwargs))
 
         # Chain component functions into a single "recipe" of sound changes for the lect
         def recipe(form, components, start_from=None, **kwargs):
             starting_point_found = False
-            all_stages = [stage for stage, _, _ in components]
+            all_stages = [stage.name for stage, _, _ in components]
             if start_from is not None and start_from not in all_stages:
-                # If starting point lect is not listed as one of the stages
-                # assume all stages are to be used and default to no explicit starting point
-                start_from = None
+                # First check if start_from is a macrolect of an ancestral dialect
+                # e.g. "Old English" when the more precise ancestor is "Anglian Old English"
+                macrolect_stages = {stage.macrolect.name: stage for stage, _, _ in components if stage.macrolect}
+                if start_from in macrolect_stages:
+                    # Replace start_from with macrolect name if this is found instead
+                    start_from = macrolect_stages[start_from].name
+                else:
+                    # If starting point lect is not listed as one of the stages
+                    # assume all stages are to be used and default to no explicit starting point
+                    start_from = None
             
             # Initialize simulated form to undergo omitted earlier stages
             simulated_etymon = form.etymon
-            simulated_form = copy.deepcopy(form)
+            simulated_form: Reflex = copy.deepcopy(form)
             simulated_form.form = simulated_etymon
             simulated_form.starting_form = simulated_etymon
             simulated_form.forms = [simulated_etymon]
 
-            def inherit_ancestor_properties(form, simulated_form, stage_transform):
+            def inherit_ancestor_properties(form: Reflex, simulated_form: Reflex, stage_transform: Callable):
                 """Inherit properties from earlier stages such as morphological changes or active phonological rules or constraints, without applying sound changes from those stages."""
-                simulated_form = stage_transform(simulated_form, **args, **kwargs)
+                simulated_form: Reflex = stage_transform(simulated_form, **args, **kwargs)
                 form.illegal_sequences = simulated_form.illegal_sequences
                 form.rules = simulated_form.rules
                 form.rule_counter = simulated_form.rule_counter
@@ -127,20 +140,20 @@ class Lect:
             for stage, transform, args in components:
                 if start_from is not None and not starting_point_found:
                     form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
-                    stage_transforms_inherited.add((stage, transform))
-                elif start_from is None or (starting_point_found and stage != start_from):
+                    stage_transforms_inherited.add((stage.name, transform))
+                elif start_from is None or (starting_point_found and stage.name != start_from):
                     form = transform(form, **args, **kwargs)
-                if start_from is not None and stage == start_from:
+                if start_from is not None and stage.name == start_from:
                     starting_point_found = True
-                    if (stage, transform) not in stage_transforms_inherited:
+                    if (stage.name, transform) not in stage_transforms_inherited:
                         form, simulated_form = inherit_ancestor_properties(form, simulated_form, transform)
-                        stage_transforms_inherited.add((stage, transform))
+                        stage_transforms_inherited.add((stage.name, transform))
             return form
 
         func = lambda form, **kwargs: recipe(form, components, **kwargs)
         return func
 
-    def reflex(self, form, start_from=None, pos='', morph='', **kwargs):
+    def reflex(self, form, start_from=None, pos='', morph='', properties: dict = None, **kwargs):
         if isinstance(form, str):
             reflex_kwargs = self.kwargs.copy()
             reflex_kwargs.update(kwargs)
@@ -148,6 +161,7 @@ class Lect:
                 form,
                 pos=pos,
                 morph=morph,
+                properties=properties,
                 regions=self.regions,
                 **reflex_kwargs
             )
@@ -171,6 +185,8 @@ class Dialect(Lect):
             regions=regions if regions else other_lect.regions,
             **kwargs
         )
+        other_lect.dialects.add(self)
+        self.macrolect = other_lect
 
 
 class Reflex:
@@ -181,6 +197,7 @@ class Reflex:
                  morph: str | list = [],
                  concept: str = None,
                  regions: list = None,
+                 properties: dict = None,
                  **kwargs
                  ):
         self.form = form
@@ -190,8 +207,9 @@ class Reflex:
         self.concept = concept
         self.pos = pos.split(TAG_SEP_CH) if isinstance(pos, str) else pos
         self.morph = morph.split(TAG_SEP_CH) if isinstance(morph, str) else morph
+        self.inheritable_properties = {"pos", "morph"}
+        self.compile_properties(properties)
         self.subs = {}
-        self.n_transforms = 0
         self.n_changes = 0
         self.transforms = {}
         self.illegal_sequences = {}
@@ -201,39 +219,49 @@ class Reflex:
         self.stages = defaultdict(lambda:[])
         self.stage_indices = {}
         self.regions = set(regions) if regions else set()
-        self.inheritable_properties = {"pos", "morph"}
         self.kwargs = kwargs
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:
             description += " [UNCERTAIN]"
-        self.n_transforms += 1
-        self.transforms[self.n_transforms] = description, self.form, new_form
-        if new_form != self.form:
-            self.n_changes += 1
         new_form = new_form.strip()
-        self.forms.append(new_form)
-        self.form = new_form
         if self.stage != '':
             self.stages[self.stage].append(new_form)
-        if resolve_illegal_seqs:
-            self.resolve_illegal_sequences()
-        if apply_rules:
-            self.apply_rules()
+        if self.n_changes == 0:
+            last_transform = "Etymon"
+        else:
+            last_transform, last_starting_form, _ = self.transforms[self.n_changes]
 
-    def getNchanges(self):
-        n_changes = 1
-        for i in range(len(self.transforms), 1, -1):
-            if self.transforms[i][0] != self.transforms[i-1][0]:
-                if self.transforms[i][2] != self.transforms[i][1]:
-                    n_changes += 1
-        return n_changes
+        if description != last_transform:
+            if new_form != self.form:
+                self.n_changes += 1
+                self.transforms[self.n_changes] = description, self.form, new_form
+        elif new_form != self.form:
+            # New form but same transform
+            if last_starting_form == new_form:
+                # Multi-step transformation that results in same form as starting form for transformation: delete transformation
+                del self.transforms[self.n_changes]
+                self.n_changes -= 1
+            else:
+                self.transforms[self.n_changes] = description, last_starting_form, new_form
+
+        # Add new form, resolve illegal sequences, and apply rules
+        if new_form != self.form:
+            self.forms.append(new_form)
+            self.form = new_form
+            if resolve_illegal_seqs:
+                self.resolve_illegal_sequences()
+            if apply_rules:
+                self.apply_rules()
 
     def set_stage(self, stage, add_regions=None, remove_regions=None):
         self.stage = stage
         self.stage_indices[self.n_changes + 1] = stage
         if add_regions or remove_regions:
             self.update_regions(add_regions, remove_regions)
+        # Apply existing rules and resolve illegal sequences upon starting new stage
+        self.resolve_illegal_sequences()
+        self.apply_rules()
 
     def count_syllables(self, **kwargs):
         self.syllables = syllabify(self.form, **kwargs)
@@ -276,7 +304,7 @@ class Reflex:
                     m.extend(match)
                 else:
                     m.append(match)
-            matches = ', '.join(set(m))
+            matches = ', '.join(sorted(list(set(m))))
             description = f'/{matches}/ > /{repl}/'
 
         self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
@@ -389,7 +417,6 @@ class Reflex:
             self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
     def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
-        #n = self.n_transforms
         if len(patterns) != len(repls):
             raise AssertionError(f'Number of patterns must match number of replacements:\nPatterns: {patterns}\nRepls: {repls}')
         for pattern, repl in zip(patterns, repls):
@@ -399,13 +426,6 @@ class Reflex:
                 self.sub_syl(pattern, repl, syl_type=syl_type, apply_rules=apply_rules, **kwargs)
             else:
                 self.sub(pattern, repl, apply_rules=apply_rules, **kwargs)
-        # for i in range(len(patterns)-1):
-        #     n += 1
-        #     del self.transforms[n]
-        # total = self.n_transforms
-        # for i in range(n, total):
-        #     self.transforms[n-1] = self.transforms[n]
-        #     self.n_transforms -= 1
 
     def if_inhistory(self,
                      hist_patterns,
@@ -530,7 +550,7 @@ class Reflex:
             else:
                 pass
 
-    def apply_rules(self):
+    def apply_rules(self, recursive=False):
         # Sort rules by priority
         rules = sorted(list(self.rules.values()), key=lambda x:x[1])
         for rule in rules:
@@ -547,6 +567,8 @@ class Reflex:
                     apply_rules=False,
                     **kwargs
                 )
+        if recursive is False:
+            self.apply_rules(recursive=True)
 
     def add_illegal_sequence(self, pattern, repl, description, immediate=True):
         if immediate:
@@ -576,32 +598,19 @@ class Reflex:
             self.multisub(patterns=patterns, repls=repls, description=description, **kwargs)
 
     def trace_changes(self):
-        if len(self.forms) < 2:
-            return f'No changes to {self.starting_form}', {}
-
         changes = [f'{self.starting_form}\t\tEtymon']
         changes_by_stage = {}
         stage_counter = 1
-        n_changes = 0
         last_stage = None
-        for i in range(1, len(self.forms)):
-            old, new = self.forms[i-1], self.forms[i]
-            if old != new:
-                n_changes += 1
-                old_desc, new_desc = changes[-1].split('\t')[1], self.transforms[i][0]
-                if old_desc != new_desc:
-                    if n_changes in self.stage_indices:
-                        stage = self.stage_indices[n_changes]
-                        last_stage = stage
-                        changes.append(f'STAGE {stage_counter}: {stage.upper()}')
-                        changes_by_stage[stage] = []
-                        stage_counter += 1
-                    changes.append(f'{old} > {new}\t{new_desc}')
-                    changes_by_stage[last_stage].append({'old': old, 'new': new, 'description': new_desc})
-                #When multiple changes occur consecutively but the descriptions are the same, combine all the changes into one line
-                else:
-                    prev_form = changes[-1].split(' > ')[0]
-                    changes[-1] = prev_form + f' > {new}\t{new_desc}'
+        for idx, (description, old_form, new_form) in self.transforms.items():
+            if idx in self.stage_indices:
+                stage = self.stage_indices[idx]
+                last_stage = stage
+                changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                changes_by_stage[stage] = []
+                stage_counter += 1
+            changes.append(f'{old_form} > {new_form}\t{description}')
+            changes_by_stage[last_stage].append({'old': old_form, 'new': new_form, 'description': description})
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
         return changes, changes_by_stage
@@ -678,8 +687,14 @@ class Reflex:
             **kwargs
         )
 
+    def compile_properties(self, properties: dict):
+        if properties is not None:
+            for property, value in properties.items():
+                self.set_property(property, value, inheritable=True)
+
     def set_property(self, property: str, value, inheritable: bool = True):
         """Add a custom property of a reflex and optionally mark it as inheritable."""
+        property = format_as_variable(property)
         setattr(self, property, value)
         if inheritable:
             self.inheritable_properties.add(property)

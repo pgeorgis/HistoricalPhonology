@@ -8,10 +8,13 @@ from histphon.reconstruction import Lect
 
 def IngvaeonicUmlaut(word):
     # Umlaut: /ɑ, o, u, ɑu̯/ > [æ, ø, y, øy̯] when /i~j/ follow in the next syllable'
-    exceptions = ['([æøœy]|øy̯)(xx|hh)'] # blocked by /xx~hh/
+    exceptions = []
     if word.in_region(Frisia, LowerGermany):
-        # Frisian and Low German: blocked by /xt/
-        exceptions.append('([æøœy]|øy̯)xt')
+        # Frisian and Low German: blocked by /xt/, /xx/
+        exceptions.extend([
+            '([æøœy]|øy̯)(xx|hh)',
+            '([æøœy]|øy̯)xt',
+        ])
         
     word.set_rule(
         patterns=[

@@ -6,10 +6,13 @@ ARG SOURCE_DATE_EPOCH=1769981319
 
 RUN apk add --no-cache bash build-base linux-headers gfortran git
 
-USER 1001:1001
 WORKDIR /app
+RUN chown -R 1001:1001 /app
+USER 1001:1001
 ADD requirements.txt .
-RUN pip install --user --no-cache-dir -r ./requirements.txt
+RUN python3 -m venv .venv && \
+    source ./.venv/bin/activate && \
+    pip install --no-cache-dir -r ./requirements.txt
 
 ADD histphon ./histphon
 ADD phonUtils ./phonUtils

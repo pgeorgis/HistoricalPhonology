@@ -60,3 +60,7 @@ class ReconstructionsDto:
     start_time: datetime.datetime
     end_time: datetime.datetime
     reconstructions: list[ReconstructionResultDto]
+
+@dataclass(frozen=True)
+class StatusDto:
+    context_hash: str

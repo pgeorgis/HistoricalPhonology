@@ -3,7 +3,7 @@ import sys
 
 from fastapi.params import Query
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 
 from histphon.server.paths import root_path, phonUtils_path
 
@@ -11,7 +11,7 @@ sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto
+from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
 from histphon.server.mapper import map_raw_traces_to_dto
 from histphon.server.utils import get_dataset_names, get_dataset_test_params, get_context_hash
 from histphon.test_reconstruction import run_test, Args
@@ -88,15 +88,27 @@ def run_reconstruction(
 ) -> ReconstructionsDto:
     tree, data_path = get_dataset_test_params(dataset)
     start_time = datetime.datetime.now()
-    test_results = run_test(
-        Args(
-            file=data_path,
-            langs=langs,
-            log_to_file=False,
-        ),
-        ancestral_tree=tree,
-    )
-    return map_raw_traces_to_dto(test_results, dataset, start_time)
+    try:
+        test_results = run_test(
+            Args(
+                file=data_path,
+                langs=langs,
+                log_to_file=False,
+            ),
+            ancestral_tree=tree,
+        )
+        return map_raw_traces_to_dto(test_results, dataset, start_time)
+    except Exception as e:
+        raise HTTPException(
+            status_code=400,
+            detail=f"An error occurred during reconstruction: {str(e)}"
+        )
+
+@app.get("/status")
+def get_context_status(dataset: str) -> StatusDto:
+    context_hash = get_context_hash(dataset)
+    return StatusDto(context_hash=context_hash)
+
 
 if __name__ == "__main__":
     import uvicorn

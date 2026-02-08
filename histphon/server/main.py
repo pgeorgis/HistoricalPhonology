@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 from fastapi.params import Query
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 
 file_dir = Path(os.path.dirname(os.path.abspath(__file__)))
@@ -25,6 +26,19 @@ app = FastAPI(
     title="HistoricalPhonology",
     summary="HistoricalPhonology REST API",
     root_path="/api"
+)
+
+origins = [
+    "https://historical-phonology.local",
+    "http://localhost:4200",
+]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 @app.get("/datasets")

@@ -5,8 +5,8 @@ from datasets.BaltoSlavic.transforms.EarlySlavic import (CIRCUMFLEX_ACCENT, Comm
                                     SlavicProgressiveVoicingAssimilation,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation)
-from transforms.WestSlavic import ProtoLechitic
-from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
+from datasets.BaltoSlavic.transforms.WestSlavic import ProtoLechitic
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.regions import NortheastSlavic, NorthSlavic
 
 from histphon.constants import CONSONANTS, OBSTRUENTS, VERB_TAG, VOWELS

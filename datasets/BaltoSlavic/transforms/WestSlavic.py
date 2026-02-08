@@ -6,7 +6,7 @@ from datasets.BaltoSlavic.transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLE
                                     SlavicFinalObstruentDevoicing,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation, yerLoss)
-from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
 from datasets.BaltoSlavic.transforms.regions import LechiticSorbian, NorthSlavic, WestSlavic
 
 from histphon.constants import (ADJECTIVE_TAG, AFFRICATES, CONSONANTS, NOUN_TAG,

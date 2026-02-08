@@ -39,7 +39,7 @@ def get_dataset_module(dataset: str):
     try:
         module = importlib.import_module(module_name,  module_name)
     except ModuleNotFoundError:
-        raise HTTPException(status_code=404, detail="Reconstruction script not found for this dataset.")
+        raise HTTPException(status_code=404, detail="Reconstruction script could not be loaded for this dataset.")
     return module
 
 

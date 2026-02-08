@@ -3,7 +3,7 @@ import logging
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(name)s %(levelname)s: %(message)s')
 
 from phonUtils.phonUtils.constants import (CONSONANTS, FRICATIVES, GLIDES, LIQUIDS, NASALS,
-                                     OBSTRUENTS, PLOSIVES, SONORANTS, TONEMES,
+                                     OBSTRUENTS, PLOSIVES, AFFRICATES, SONORANTS, TONEMES,
                                      VOWELS)
 from phonUtils.phonUtils.phonTransforms import VOICED_CONSONANTS, VOICELESS_CONSONANTS
 
@@ -14,6 +14,7 @@ GLIDES = ''.join(GLIDES)
 SONORANTS = ''.join(SONORANTS)
 OBSTRUENTS = ''.join(OBSTRUENTS)
 PLOSIVES = ''.join(PLOSIVES)
+AFFRICATES = ''.join(AFFRICATES)
 FRICATIVES = ''.join(FRICATIVES)
 LIQUIDS = ''.join(LIQUIDS)
 NASALS = ''.join(NASALS)

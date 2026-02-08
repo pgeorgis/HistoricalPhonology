@@ -2,12 +2,12 @@ editdistance==0.8.1
 Unidecode==1.4.0
 
 # phonUtils
-more-itertools==9.0.0
-numpy==1.26.4
-pandas==1.5.2
-pytest==7.2.0
-scipy>=1.7.3
-sklearn==0.0
+more-itertools==10.8.0
+numpy==2.4.2
+pandas==3.0.0
+pytest==9.0.2
+scipy>=1.17.0
+scikit-learn==1.8.0
 
-fastapi[standard]==0.128.0
+fastapi[standard]==0.128.5
 uvicorn~=0.40.0

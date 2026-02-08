@@ -1,22 +1,19 @@
-import os
+import datetime
 import sys
-from pathlib import Path
 
 from fastapi.params import Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 
-file_dir = Path(os.path.dirname(os.path.abspath(__file__)))
-root_path = file_dir.parent.parent.resolve()
-sys.path.insert(0, root_path.as_posix())
+from histphon.server.paths import root_path, phonUtils_path
 
-phonUtils_path = (root_path / "phonUtils").resolve()
+sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
 from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto
 from histphon.server.mapper import map_raw_traces_to_dto
-from histphon.server.utils import get_dataset_names, get_dataset_test_params
+from histphon.server.utils import get_dataset_names, get_dataset_test_params, get_context_hash
 from histphon.test_reconstruction import run_test, Args
 
 
@@ -47,7 +44,7 @@ def get_datasets() -> DatasetsDto:
 
 @app.get("/datasets/{dataset}/lects")
 def get_lects(dataset: str) -> LectsDto:
-    tree, _ = get_dataset_test_params(dataset, root_path)
+    tree, _ = get_dataset_test_params(dataset)
     results = []
 
     def extract_lects(subtree):
@@ -62,7 +59,7 @@ def get_lects(dataset: str) -> LectsDto:
 
 @app.get("/datasets/{dataset}/tree")
 def get_ancestral_tree(dataset: str) -> dict:
-    tree, _ = get_dataset_test_params(dataset, root_path)
+    tree, _ = get_dataset_test_params(dataset)
 
     # Strip all fields leading to recursion issues
     def strip_lects(subtree):
@@ -89,7 +86,8 @@ def run_reconstruction(
             description="List of target languages to include in the test. If not provided, all languages in the dataset will be used.",
         ),
 ) -> ReconstructionsDto:
-    tree, data_path = get_dataset_test_params(dataset, root_path)
+    tree, data_path = get_dataset_test_params(dataset)
+    start_time = datetime.datetime.now()
     test_results = run_test(
         Args(
             file=data_path,
@@ -98,7 +96,7 @@ def run_reconstruction(
         ),
         ancestral_tree=tree,
     )
-    return map_raw_traces_to_dto(test_results)
+    return map_raw_traces_to_dto(test_results, dataset, start_time)
 
 if __name__ == "__main__":
     import uvicorn

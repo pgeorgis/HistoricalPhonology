@@ -1,9 +1,12 @@
+import datetime
+
 from histphon.server.dto import (ReconstructionResultDto,
                                  ReconstructionsDto,
                                  AncestorDto,
                                  ConceptDto,
                                  StageDto,
                                  RuleApplicationDto)
+from histphon.server.utils import get_context_hash
 
 
 def map_stage_to_dto(stage: str, trace: list) -> StageDto:
@@ -44,8 +47,17 @@ def map_trace_to_dto(lect: str, trace: dict) -> ReconstructionResultDto:
         ]
     )
 
-def map_raw_traces_to_dto(raw_traces: dict) -> ReconstructionsDto:
+def map_raw_traces_to_dto(raw_traces: dict,
+                          dataset: str,
+                          start_time: datetime.datetime,
+                          ) -> ReconstructionsDto:
+    context_hash = get_context_hash(dataset)
+    end_time = datetime.datetime.now()
     return ReconstructionsDto(
+        context_hash=context_hash,
+        dataset=dataset,
+        start_time=start_time,
+        end_time=end_time,
         reconstructions=[
             map_trace_to_dto(key, trace) for key, trace in raw_traces.items()
         ]

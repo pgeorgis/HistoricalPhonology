@@ -1,3 +1,4 @@
+import datetime
 from dataclasses import dataclass
 
 
@@ -46,6 +47,8 @@ class ReconstructionResultDto:
 
 @dataclass(frozen=True)
 class ReconstructionsDto:
+    context_hash: str
+    dataset: str
+    start_time: datetime.datetime
+    end_time: datetime.datetime
     reconstructions: list[ReconstructionResultDto]
-
-

@@ -1,9 +1,13 @@
 import importlib
 import os
+import hashlib
+
 from pathlib import Path
 from types import ModuleType
 
 from fastapi import HTTPException
+
+from histphon.server.paths import get_dataset_files, get_source_files, root_path
 
 
 def get_dataset_names(root_path: Path) -> list[str]:
@@ -46,7 +50,7 @@ def get_ancestor_tree(module: ModuleType) -> dict:
     return ancestral_tree
 
 
-def get_dataset_test_params(dataset: str, root_path: Path) -> tuple[dict, str]:
+def get_dataset_test_params(dataset: str) -> tuple[dict, str]:
     validate_dataset_name(dataset, root_path)
     data_file_path = get_dataset_data_file_path(dataset, root_path)
 
@@ -54,3 +58,11 @@ def get_dataset_test_params(dataset: str, root_path: Path) -> tuple[dict, str]:
     ancestral_tree = get_ancestor_tree(module)
 
     return ancestral_tree, data_file_path
+
+def get_context_hash(dataset: str) -> str:
+    files_to_hash = get_dataset_files(dataset) + get_source_files()
+    hasher = hashlib.sha1()
+    for path in files_to_hash:
+        with open(path, 'rb') as f:
+            hasher.update(f.read())
+    return hasher.hexdigest()

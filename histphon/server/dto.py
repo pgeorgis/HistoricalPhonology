@@ -29,14 +29,22 @@ class StageDto:
 class ConceptDto:
     concept: str
     etymonPhon: str
+    etymonOrth: str
     hyp: str
+    orthRefs: list[str]
+    phonRefs: list[str]
     stages: list[StageDto]
+    changes: int
+    distance: int
 
 
 @dataclass(frozen=True)
 class AncestorDto:
     name: str
-    concepts: list[ConceptDto]
+    accuracy: float
+    average_changes: float
+    incorrect_concepts: list[ConceptDto]
+    correct_concepts: list[ConceptDto]
 
 
 @dataclass(frozen=True)

@@ -154,7 +154,7 @@ class ReconstructionFile:
             log_outdir = os.path.join(os.path.dirname(self.file), 'test')
         results = {}
         for lect_name, lect in tips.items():
-            raw_traces = test_forms(
+            lect_results = test_forms(
                 lect_name,
                 lect,
                 test_data=self.content,
@@ -162,7 +162,7 @@ class ReconstructionFile:
                 log_outdir=log_outdir,
                 **kwargs
             )
-            results[lect_name] = raw_traces
+            results[lect_name] = lect_results
         return results
 
 
@@ -189,8 +189,7 @@ def test_forms(lect_name,
         return {}
 
     incorrect_list = []
-    raw_traces = defaultdict(lambda: {})
-
+    test_results = {}
     for ancestor in ancestors:
         correct = []
         correct_from_ancestor = defaultdict(lambda: defaultdict(lambda: []))
@@ -295,6 +294,16 @@ def test_forms(lect_name,
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
+        test_results[ancestor] = {
+            'summary': {
+                'accuracy': accuracy,
+                'n_correct': n_correct,
+                'total': total,
+                'avg_changes': avg_changes,
+            },
+            'incorrect': {},
+            'correct': {},
+        }
         summary = f'{ancestor} > {lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
         logger.info(summary)
         avg_changes = f'Average {round(avg_changes, 1)} innovations'
@@ -322,10 +331,16 @@ def test_forms(lect_name,
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}>{loanword_annotation}[-{dist}]'
             trace, changes_by_stage = reflex.trace_changes()
-            raw_traces[ancestor][concept.lower()] = {
+            test_results[ancestor]['incorrect'][concept.lower()] = {
                 'etymonPhon': etymonPhon,
+                'etymonOrth': etymonOrth,
                 'hyp': hyp,
+                'phonRefs': list(phonRefs),
+                'orthRefs': orthRefs,
+                'distance': dist,
+                'loanword': entry.get("loanword", False),
                 'stages': changes_by_stage,
+                'changes': reflex.n_changes,
             }
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
@@ -378,10 +393,15 @@ def test_forms(lect_name,
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}>{loanword_annotation}({reflex.n_changes} changes)'
             trace, changes_by_stage = reflex.trace_changes()
-            raw_traces[ancestor][concept.lower()] = {
+            test_results[ancestor]['correct'][concept.lower()] = {
                 'etymonPhon': etymonPhon,
+                'etymonOrth': etymonOrth,
                 'hyp': hyp,
+                'orthRefs': [orthRef],
+                'phonRefs': list(phonRefs),
                 'stages': changes_by_stage,
+                'changes': reflex.n_changes,
+                'loanword': entry.get("loanword", False),
             }
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
@@ -414,7 +434,7 @@ def test_forms(lect_name,
                 f.write(log_content)
 
     if not log_to_file:
-        return raw_traces
+        return test_results
     if list_incorrect:
         # Assemble a file containing a list of incorrectly derived forms
         incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
@@ -431,7 +451,7 @@ def test_forms(lect_name,
                 "distance",
             ]))
             f.write(f"\n{incorrect_list_content}")
-    return raw_traces
+    return test_results
 
 
 class Do(Enum):

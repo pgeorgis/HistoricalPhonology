@@ -3,7 +3,7 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoSlavic
+from datasets.BaltoSlavic.transforms.EarlySlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
 from datasets.BaltoSlavic.transforms.WestBaltic import OldPrussian
 from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian

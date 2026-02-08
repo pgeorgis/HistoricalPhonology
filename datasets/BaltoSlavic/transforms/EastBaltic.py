@@ -1,7 +1,7 @@
 import re
 
-from datasets.BaltoSlavic.transforms.CommonSlavic import \
-    RegressivePalatalizationAssimilation
+from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
+
 from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
 from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
 from histphon.reconstruction import Lect

@@ -1,25 +1,51 @@
 import re
 
-from transforms.CommonSlavic import (CommonSlavic,
-                                     setRegressiveVoicingAssimilation,
-                                     SlavicProgressiveVoicingAssimilation,
-                                     RegressivePalatalizationAssimilation,
-                                     TransformYers)
+from transforms.EarlySlavic import (CIRCUMFLEX_ACCENT, CommonSlavic,
+                                    SlavicFinalObstruentDevoicing,
+                                    SlavicProgressiveVoicingAssimilation,
+                                    TransformYers,
+                                    setRegressiveVoicingAssimilation)
+from transforms.WestSlavic import ProtoLechitic
+from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
 from transforms.regions import NortheastSlavic, NorthSlavic
 
-from histphon.constants import CONSONANTS, VOWELS, VERB_TAG
-from histphon.reconstruction import Lect
-from phonUtils.phonUtils.phonTransforms import finalDevoicing, shiftStress
+from histphon.constants import CONSONANTS, OBSTRUENTS, VERB_TAG, VOWELS
+from histphon.reconstruction import Lect, Reflex
+from phonUtils.phonUtils.phonTransforms import shiftStress
 
 
-def toEastSlavic(word, regions=[], **kwargs):
+def toEastSlavic(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('East Slavic')
 
     # Addition of /j/ before word-initial /ɑ/ (unsure when)
     word.sub('^(ˈ?)ɑ', r'j\1ɑ', description='Addition of /j/ before word-initial /ɑ/')
 
     # Set regressive voicing assimilation constraint
-    word = setRegressiveVoicingAssimilation(word)
+    if word.in_region(NortheastSlavic):  # not in Ukrainian
+        word = setRegressiveVoicingAssimilation(word)
+
+    # East Slavic palatalization before front vowels
+    word.set_property(
+        "palatalization_exceptions",
+        [
+            r'([pbkɡ][̥̊]?)ʲ(?=[rnm]ʲ)',
+            fr'([pbm][̥̊]?)ʲ(?=[^ˈ{VOWELS}jˈ])',
+            r'([ɦxwŋʂʐɫ][̥̊]?)ʲ',
+            r'([szʃʒ][̥̊]?)ʲ(?=[fv]ʲ)',
+            #'[ʦʣ]ʲ',
+            r'([td][̥̊]?)ʲ(?=[kɡ])',
+            r'(r)ʲ(?=[td])',
+            r'(([pbtdkɡ])[̥̊]?)ʲ(?=[rl])',
+            r'(ʃ)ʲ(?=ʧʲ)',
+        ]
+    )
+    word.set_rule(
+        patterns=[rf'([^{VOWELS}̃ˈʲːjʃʒcɟʤʨʥʎɲʂʐ])(?=ˈ?[ieɛɵæ])'],
+        repls=[r'\1ʲ'],
+        exception=word.palatalization_exceptions,
+        id='East Slavic palatalization',
+        description='East Slavic palatalization before front vowels'
+    )
 
     # /ɲ, ʎ/ merged with /nʲ, lʲ/
     word.multisub(
@@ -33,7 +59,7 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     # Loss of vowel length, becomes stress in unaccented words
     if word.accent == 'UNACCENTED':
-        word.sub(rf'([{VOWELS}])ː(?!.*ˈ)', r'ˈ\1ː',
+        word.sub(rf'(^[^ˈ]+)([{VOWELS}])ː(?!.*ˈ)', r'\1ˈ\2ː',
                  description='Long vowels acquire stress in unaccented words',
                  uncertain=True)
 
@@ -54,28 +80,19 @@ def toEastSlavic(word, regions=[], **kwargs):
         patterns=[rf'(ˈ)(.*)([^ˈ{VOWELS}lɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈ{VOWELS}sʲ̆ː̀́̂̌])',
                   rf'(ˈ)?(.*)([^ˈ{VOWELS}lɫrsʲ̆ː̀́̂̌])(ʲ?)(ˈ?)([mnɲlɫr]ʲ?)(?=$|[^ˈ{VOWELS}sʲ̆ː̀́̂̌])'
                   ],
-        repls=[r'\2\3\4o\6', r'\2\3\4ˈo\6'],
+        repls=[r'\1\2\3\4o\6', r'\1\2\3\4o\6'],
         immediate=True,
         priority=1,
-        description='Fleeting vowel epenthesis: /CC#, CCC/ > /CˈoC#, CˈoCC/'
+        description='Fleeting vowel epenthesis: /CC#, CCC/ > /CoC#, CoCC/'
     )
+    word.add_illegal_sequence(fr'([td][̥̊]?ʲ?)([cɟʨʣʧʤ])', r'\1o\2', description='Fleeting vowel epenthesis to resolve illegal sequences')
 
     # Set regressive palatalization assimilation rule
     word.set_rule(
         func=RegressivePalatalizationAssimilation,
         immediate=True,
-        exception=[
-            '[pbkɡ][̥̊]?ʲ[rnm]ʲ',
-            f'[pbm][̥̊]?ʲ[^{VOWELS}jˈ]',
-            '[ɦxwŋʂʐɫ][̥̊]?ʲ',
-            '[szʃʒ][̥̊]?ʲ[fv]ʲ',
-            '[ʦʣ]ʲ',
-            '[td][̥̊]?ʲ[kɡ]',
-            'rʲ[td]',
-            r'([pbtdkɡ])[̥̊]?ʲ([rl])',
-            'ʃʲʧʲ',
-        ],
-        priority=2,
+        exception=word.palatalization_exceptions,
+        priority=0,
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
     )
@@ -83,22 +100,42 @@ def toEastSlavic(word, regions=[], **kwargs):
     # Pleophony: (R = /r/ or /l/)
     # CoRC > CoRoC
     # CeRC > CeReC
-    word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([o])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\3\4\2\3\5', description='Pleophony: CorC > CoroC')
-    word.sub(rf'([^{VOWELS}̃])ʲ?([eɛ])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\2\3ʲ\2\4', description='Pleophony: CerC > CerʲeC')
-    word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1oɫ\2o\5', description='Pleophony: CalC~CelC~ColC > ColoC')
+    # - circumflex accented words: > CV́RVC
+    if word.accent == CIRCUMFLEX_ACCENT:
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([o])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\2\3\4\3\5', description='Pleophony in circumflex-accented words: CorC > CóroC')
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\2oɫo\5', description='Pleophony in circumflex-accented words: CalC~CelC~ColC > CóloC')
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([eɛ])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1ʲ\2\3\4ʲ\3\5', description='Pleophony in circumflex accented words: CerC > CérʲeC')
+    # - other accented words: > CVRV́C
+    else:
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([o])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\3\4\2\3\5', description='Pleophony in non-circumflex accented words: CorC > CoróC')
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1oɫ\2o\5', description='Pleophony in non-circumflex accented words: CalC~CelC~ColC > ColóC')
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([eɛ])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1ʲ\3\4ʲ\2\3\5', description='Pleophony in non-circumflex accented words: CerC > CerʲéC')
 
     # Palatal assibilation
-    word.sub('c(?=[ieɛ])', 'ʨ', description='Palatal assibilation')
+    word.sub('c', 'ʨ')
+    word.sub('ɟ', 'ʒ')
+
+    # Diphthongs with strong yers /ĭj, ŭj/ > /ij/
+    word.sub(r'([iu]̆)j([iu]̆)', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨj/')
 
     # Loss of weak yers /ĭ, ŭ/
-    word.transform(TransformYers, type='WEAK', remove_accent=True, description='Loss of weak yers /ĭ, ŭ/ > ∅')
+    word.transform(
+        TransformYers,
+        type='WEAK',
+        remove_accent=True,
+        exception=[rf"[{CONSONANTS}]ʲ?[{CONSONANTS}]ʲ?[{CONSONANTS}]ʲ?[{CONSONANTS}]ʲ?"],
+        description='Loss of weak yers /ĭ, ŭ/ > ∅'
+    )
+    # Loss of palatalization in certain contexts after loss of weak yers
+    word.multisub(
+        patterns=word.palatalization_exceptions,
+        repls=[r"\1"] * len(word.palatalization_exceptions),
+        description='Loss of palatalization in certain contexts'
+    )
 
     # Unaccented words without stress get stress accent on penultimate syllable
     if not re.search('ˈ', word.form):
         word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable', uncertain=True)
-
-    # Diphthongs with strong yers /ĭj, ŭj/ > /ij/
-    word.sub('[iu]̆j', 'ɨj', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ij/')
 
     # Strong yers /ĭ, ŭ/ > /e, o/
     # type='ALL' because weak yers were already lost
@@ -130,7 +167,7 @@ def toEastSlavic(word, regions=[], **kwargs):
 
     return word
 
-def toRussian(word, **kwargs):
+def toRussian(word: Reflex, **kwargs) -> Reflex:
 
     # Northeast Slavic sound changes, shared with Belarusian
     word = toNESlavic(word)
@@ -155,14 +192,25 @@ def toRussian(word, **kwargs):
 
     # Unstressed vowel reduction
     word.multisub(
-        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e(?!$)', '(?<![ˈjʲ])[oɔaeɛ]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
-        repls=['ɪ', 'ɪ', 'ə', 'ʊ', 'ɐ'],
+        patterns=['(?<![ˈʦ])[æiɛ]', '(?<![ˈʦj])e(?!$)', '(?<![ˈjʲ])[oɔeɛ]', '(?<![ˈ])[a]', '(?<!ˈ)u', 'ə(?=[^aɐeɛəiɪoɔuʊ]+ˈ)'],
+        repls=['ɪ', 'ɪ', 'ə', 'ə', 'ʊ', 'ɐ'],
         description='Unstressed vowel reduction'
     )
 
+    word.set_stage("Modern Russian")
+
+    # Palatalized obstruents depalatalize and no longer soften before /vʲ/
+    word.modify_rule(
+        id='regressive palatalization assimilation',
+        add_exceptions=[
+            rf'([{OBSTRUENTS}])ʲvʲ',
+        ]
+    )
+    word.sub(rf'([{OBSTRUENTS}])ʲvʲ', r'\1vʲ', description='Palatalized obstruents depalatalize and no longer soften before /vʲ/')
+
     return word
 
-def toRuthenian(word, **kwargs):
+def toRuthenian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Ruthenian')
 
     # Final /e/ raises if preceding syllable has /i/ or /ɨ/
@@ -193,16 +241,27 @@ def toRuthenian(word, **kwargs):
     )
     word.set_rule(patterns=[r'([ʦʣszʃʒ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Sibilants also become palatalized regressively')
 
+    # Borrowings from Polish
+    word = word.loan_from(
+        etyma=[
+            "kvɛːtŭ̂kɑ",  # FLOWER
+        ],
+        patterns=['ː'],
+        repls=[''],
+        source=ProtoLechitic,
+        description='Borrowed from Early Polish'
+    )
+
     return word
 
-def toNESlavic(word): # RU + BE
+def toNESlavic(word: Reflex) -> Reflex: # RU + BE
     word.set_stage('Northeast Slavic')
 
     # /ɑ/ > /a/ (unsure when)
     word.sub('ɑ', 'a')
 
     # Final obstruent devoicing
-    word.set_rule(func=finalDevoicing,
+    word.set_rule(func=SlavicFinalObstruentDevoicing,
                   phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'z', 'ʒ', 'ɣ', 'ʁ'],
                   id='final obstruent devoicing',
                   devoice_dict=word.devoice_dict,
@@ -210,7 +269,10 @@ def toNESlavic(word): # RU + BE
     )
 
     # disable automatic palatalization of /ʦ, ʃ, ʒ/
-    word.modify_rule(id='palatalization', add_exceptions=['[ʦʃʒʂʐ]ʲ'])
+    word.modify_rule(id='East Slavic palatalization', add_exceptions=['[ʦʃʒʂʐ]ʲ'])
+
+    # /ʧt/ > /ʃt/
+    word.sub('ʧt', 'ʃt')
 
     # /ʃ, ʒ/ harden to /ʂ, ʐ/
     word.modify_rule(
@@ -243,11 +305,11 @@ def toNESlavic(word): # RU + BE
     word.sub('(?<=[ʲʧʃʒʨɕɲʎcɟ])ˈe(?=[^ˈaæɑɐeɛəiɨɪoɔuʊʉlɫʧʃʒʨɕɲʎcɟ]([^ʲ]|$))', 'ˈo', description='Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/')
 
     # Velars  become palatalized before /i~ɨ/, causes /ɨ/ > /i/
-    word.sub(r'([kɡɣ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
+    word.sub(r'([kɡɣx])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
 
     # Loss of final /i/ on verbal infinitives
     if VERB_TAG in word.pos:
-        word.sub(r'([tʧ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
+        word.sub(r'([tʧʨ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
     # /ʦʲ/ hardens to /ʦ/
     word.modify_rule(
@@ -261,7 +323,7 @@ def toNESlavic(word): # RU + BE
 
     return word
 
-def toBelarusian(word, **kwargs):
+def toBelarusian(word: Reflex, **kwargs) -> Reflex:
 
     # Northeast Slavic sound changes, shared with Russian
     word = toNESlavic(word)
@@ -293,8 +355,12 @@ def toBelarusian(word, **kwargs):
     # Palatalization lost on labials word finally
     word.sub(r'([pbʋm]̥?)ʲ(?=$)', r'\1', description='Palatalization lost on labials word finally')
     # Palatalization lost on /r/
-    word.modify_rule(id='palatalization', add_exceptions=['rʲ'])
-    word.sub('rʲ', 'r', description='Palatalization lost on /r/')
+    word.modify_rule(id='East Slavic palatalization', add_exceptions=['rʲ'])
+    word.multisub(
+        patterns=['rʲ', r'r(ˈ)?ɵ', r'r(ˈ)?æ'],
+        repls=['r', r'r\1o', r'r\1a'],
+        description='Palatalization lost on /r/'
+    )
 
     # <ч, ш, ж> harden
     word.modify_rule(
@@ -303,11 +369,17 @@ def toBelarusian(word, **kwargs):
             r'ʧʲ'
         ]
     )
+    word.modify_rule(
+        id='East Slavic palatalization',
+        add_exceptions=[
+            r'ʧʲ'
+        ]
+    )
     word.multisub(
-        patterns=[r'([ʧʃʒ])ʲ?', r'([ʧʃʒ]ˈ?)ɵ'],
-        repls=[r'\1', r'\1o'],
+        patterns=[r'([ʧʃʒ])ʲ?', r'([ʧʃʒ]ˈ?)ɵ', r'([ʧʃʒ]ˈ?)æ'],
+        repls=[r'\1', r'\1o', r'\1a'],
         description='Palatal sibilants <ч, ш, ж> harden'
-        )
+    )
 
     # Loss of /j/ word-finally (only after /i~ɨ/?)
     word.sub(r'([ɨi])j$', r'\1', description='Loss of /j/ word-finally')
@@ -332,28 +404,19 @@ def toBelarusian(word, **kwargs):
 
     return word
 
-def toUkrainian(word, **kwargs):
+def toUkrainian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Ukrainian')
 
     # End of automatic palatalization before front vowels except /i/
-    word.end_rule('palatalization')
+    word.end_rule('East Slavic palatalization')
     word.set_rule(patterns=['([^aeɛioɔuỹˈʲjcɟʨʥɲ])(?=ˈ?[i])'], repls=[r'\1ʲ'], id='palatalization', priority=0, description='Palatalization before /i/')
     word.end_rule('regressive palatalization assimilation')
     #word.end_rule('Ruthenian regressive palatalization assimilation')
     word.set_rule(patterns=['sʲʧ'], repls=['ʃʧ'], description='Palatal assimilation: /sʲʧ/ > /ʃʧ/')
 
-    # Voiced sounds no longer assimilate to voiceless sounds, i.e. C[+voice]C[-voice] > C[+voice]C[-voice] (stays unchanged)
-    # whereas earlier it would have been C[-voice]C[-voice], as in the rest of Slavic
-    # the opposite still occurs, i.e. C[-voice][+voice] > C[+voice]C[+voice]
-    word.end_rule(id='regressive voicing assimilation')
-    for voiced, voiceless in word.devoice_dict.items():
-        if re.search(fr'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])', word.form):
-            word.if_inhistory(
-                hist_patterns=[rf'{voiced}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
-                patterns=[rf'{voiceless}(?=ʲ?[ptkʦʧʨfsʃɕx])'],
-                repls=[f'{voiced}'],
-                description='Underlyingly voiced obstruents no longer regressively assimilate in voice'
-                )
+    # Voiced sounds do not assimilate to voiceless sounds (as in Russian and Belarusian), i.e. C[+voice]C[-voice] > C[+voice]C[-voice] (stays unchanged)
+    # whereas it would have been C[-voice]C[-voice], as in the rest of Slavic
+    # the opposite does occur, i.e. C[-voice][+voice] > C[+voice]C[+voice]
     word.set_rule(
         func=SlavicProgressiveVoicingAssimilation,
         id='progressive voicing assimilation',
@@ -395,7 +458,14 @@ def toUkrainian(word, **kwargs):
 
     # Palatalized labials /Bʲ/ > /Bj/
     # except before /i/
-    word.sub(rf'(?<=[pbʋm])ʲ(?!ˈ?i|$|[{CONSONANTS}])', 'j', description='Palatalized labials /Bʲ/ > /Bj/')
+    word.multisub(
+        patterns=[
+            rf'(?<=[pbʋm])ʲ(?!ˈ?i|$|[{CONSONANTS}])',
+            r'(?<=[pbʋm])j(?=ˈ?e)'
+        ],
+        repls=['j', ''],
+        description='Palatalized labials /Bʲ/ > /B(j)/'
+    )
     word.sub(r'(?<=[pbʋm])ʲ(?=$)', '', description='Palatalization lost on labials word finally')
 
     # Loss of palatalization before /e/

@@ -104,7 +104,7 @@ def run_reconstruction(
             detail=f"An error occurred during reconstruction: {str(e)}"
         )
 
-@app.get("/status")
+@app.get("/datasets/{dataset}/status")
 def get_context_status(dataset: str) -> StatusDto:
     context_hash = get_context_hash(dataset)
     return StatusDto(context_hash=context_hash)

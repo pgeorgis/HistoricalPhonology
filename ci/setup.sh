@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eou pipefail
 
-python3.12 -m venv .venv
+python3.14 -m venv .venv
 source .venv/bin/activate
 
 python -m ensurepip --upgrade

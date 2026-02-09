@@ -4,8 +4,7 @@ set -eou pipefail
 python3.14 -m venv .venv
 source .venv/bin/activate
 
-python -m ensurepip --upgrade
-pip install --upgrade pip
+python3 -m ensurepip --upgrade
 pip install --upgrade setuptools
 pip install -r requirements.txt
 git submodule update --init --recursive

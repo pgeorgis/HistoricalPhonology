@@ -1,16 +1,15 @@
-Proto-Slavic > Slovak: 72.7% [133/183]
+Proto-Slavic > Slovak: 72.3% [133/184]
 Average 6.5 innovations
 
 Slovak phones: 36 consonants, 25 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɟ̊, ɡ̊, ɦ, ɫ, ɫ̩, ɲ, ʃ, ʋ, ʎ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩, ˈr̩ː, ˈɫ̩
 Vowels: a, aː, e, i, iː, u, æ, ɔ, ɛ, ɪ̯a, ɪ̯ɛ, ɪ̯ˈa, ɪ̯ˈɛ, ʊ̯ˈɔ, ˈa, ˈaː, ˈe, ˈeː, ˈi, ˈiː, ˈu, ˈuː, ˈæ, ˈɔ, ˈɛ
 
-<Proto-Slavic "WITHOUT": /bezŭ/ <bezъ>
-	>Slovak: /bˈɛz̥/ <bez> (6 changes)
-bezŭ		Etymon
+<Proto-Slavic "WITHOUT": /bez/ <bez>
+	>Slovak: /bˈɛz̥/ <bez> (5 changes)
+bez		Etymon
 STAGE 1: WEST SLAVIC
-bezŭ > bʲezŭ	West Slavic palatalization before front vowels
-bʲezŭ > bʲez	Loss of weak yers /ĭ, ŭ/ > ∅
+bez > bʲez	West Slavic palatalization before front vowels
 STAGE 2: SLOVAK
 bʲez > bʲez̥	Final obstruent devoicing
 bʲez̥ > bʲˈez̥	Stress fixed on first syllable
@@ -303,6 +302,19 @@ STAGE 2: SLOVAK
 dvâ > dvˈa	Pitch accent becomes stress accent fixed on first syllable
 dvˈa > dʋˈa	/v/ > /ʋ/
 dʋˈa		Final form
+
+<Proto-Slavic "RAIN": /dŭ̌ʃʧĭ/ <dъ̀ščь>
+	>Slovak: */tʃˈɛʧ/ - /dˈaːʒ̊ɟ̊/ <dážď> [-8]
+dŭ̌ʃʧĭ		Etymon
+STAGE 1: WEST SLAVIC
+dŭ̌ʃʧĭ > dŭ̌ʃʧ	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 2: CZECH-SLOVAK
+dŭ̌ʃʧ > dʃʧ	Strong yers /ĭ, ŭ/ deleted
+dʃʧ > dʃɛʧ	Fleeting vowel epenthesis to resolve illegal clusters
+dʃɛʧ > tʃɛʧ	Regressive voicing assimilation
+STAGE 3: SLOVAK
+tʃɛʧ > tʃˈɛʧ	Stress fixed on first syllable
+tʃˈɛʧ		Final form
 
 <Proto-Slavic "RAIN": /dŭ̌ʒʤĭ/ <dъ̀ždžь>
 	>Slovak: */dʒˈɛʤ̥/ - /dˈaːʒ̊ɟ̊/ <dážď> [-7]

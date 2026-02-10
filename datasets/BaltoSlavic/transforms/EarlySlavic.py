@@ -176,7 +176,7 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
     return form
 
 
-def yerLoss(form, type, **kwargs):
+def yerLoss(form, type, remove_accent=False, **kwargs):
     """Handles deletion of yers with subsequent syllabification of liquids and/or pitch accent shift."""
     original_form = form
     yer_accent = re.search(r'ˈ?([iu]̆)([̂̌]?)', form)
@@ -205,31 +205,32 @@ def yerLoss(form, type, **kwargs):
     form = re.sub(r"([̀́̂̌])̩", r'̩\1', form)
 
     # Pitch accent/stress from lost yer
-    yer = yer_accent.group(1)
-    if "ˈ" in yer_accent.group():
-        stressed_yer = True
-    else:
-        yer_accent = yer_accent.group(2)
-        stressed_yer = False
-    if yer_accent and not re.search(r'[̀́̂̌ˈ]', form):
-        yer_idx = original_form.index(yer)
-        # Pitch accent/stress remains on resulting syllabic liquid
-        if re.search(r"[rlɫ]̩", form[yer_idx:yer_idx+2]):
-            if stressed_yer:
-                form = re.sub(r"([rlɫ]̩)", r'ˈ\1', form)
-            else:
-                form = re.sub(r"([rlɫ]̩)", r'\1'+yer_accent, form)
-        elif re.search(r"[rlɫ]̩", form[yer_idx-1:yer_idx+1]):
-            if stressed_yer:
-                form = re.sub(r"([rlɫ]̩)", r'ˈ\1', form)
-            else:
-                form = re.sub(r"([rlɫ]̩)", r'\1'+yer_accent, form)
-        # Else pitch accent/stress moves to next possible syllable nucleus
+    if not remove_accent:
+        yer = yer_accent.group(1)
+        if "ˈ" in yer_accent.group():
+            stressed_yer = True
         else:
-            if stressed_yer:
-                form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1ˈ\2', form)
+            yer_accent = yer_accent.group(2)
+            stressed_yer = False
+        if yer_accent and not re.search(r'[̀́̂̌ˈ]', form):
+            yer_idx = original_form.index(yer)
+            # Pitch accent/stress remains on resulting syllabic liquid
+            if re.search(r"[rlɫ]̩", form[yer_idx:yer_idx+2]):
+                if stressed_yer:
+                    form = re.sub(r"([rlɫ]̩)", r'ˈ\1', form)
+                else:
+                    form = re.sub(r"([rlɫ]̩)", r'\1'+yer_accent, form)
+            elif re.search(r"[rlɫ]̩", form[yer_idx-1:yer_idx+1]):
+                if stressed_yer:
+                    form = re.sub(r"([rlɫ]̩)", r'ˈ\1', form)
+                else:
+                    form = re.sub(r"([rlɫ]̩)", r'\1'+yer_accent, form)
+            # Else pitch accent/stress moves to next possible syllable nucleus
             else:
-                form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1\2'+yer_accent, form)
+                if stressed_yer:
+                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1ˈ\2', form)
+                else:
+                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1\2'+yer_accent, form)
 
     return form
 

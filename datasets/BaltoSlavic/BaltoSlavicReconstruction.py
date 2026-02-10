@@ -6,7 +6,7 @@ from histphon.test_reconstruction import test_reconstruction
 from datasets.BaltoSlavic.transforms.EarlySlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
 from datasets.BaltoSlavic.transforms.WestBaltic import OldPrussian
-from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian
+from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian, CarpathianRusyn
 from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
 from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Chakavian, StandardCroatian, StandardSerbian, OldChurchSlavonic, Macedonian, Bulgarian
 
@@ -32,9 +32,10 @@ ancestral_tree = {
                     }
                 },
                 "East Slavic": {
-                    "Ukrainian": Ukrainian,
-                    "Belarusian": Belarusian,
                     "Russian": Russian,
+                    "Belarusian": Belarusian,
+                    "Ukrainian": Ukrainian,
+                    "Carpathian Rusyn": CarpathianRusyn,
                 },
                 "South Slavic": {
                     "Southeast Slavic": {

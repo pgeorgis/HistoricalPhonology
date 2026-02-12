@@ -81,9 +81,14 @@ def toEastSlavic(word: Reflex, **kwargs) -> Reflex:
         repls=[r'\1\2\3ʲ\4e\5', r'\1\2\3\4o\6'],
         immediate=True,
         priority=0,
+        exception=[
+            r'[pbtdkɡ][eo]r$' if word.in_region(Russia) else ''
+        ],
         description='Fleeting vowel epenthesis: /CC#, CCC/ > /CoC#, CoCC/'
     )
     word.add_illegal_sequence(fr'([td][̥̊]?ʲ?)([cɟʨʣʧʤ])', r'\1o\2', description='Fleeting vowel epenthesis to resolve illegal sequences')
+    if not word.in_region(Ukraine, Belarus):
+        word.add_illegal_sequence(fr'([lɫr]ʲ?)([nɡ][̥̊]?)$', r'\1o\2', description='Fleeting vowel epenthesis to resolve illegal sequences')
 
     # Set regressive palatalization assimilation rule
     word.set_rule(
@@ -106,7 +111,7 @@ def toEastSlavic(word: Reflex, **kwargs) -> Reflex:
     # - other accented words: > CVRV́C
     else:
         word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([o])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1\3\4\2\3\5', description='Pleophony in non-circumflex accented words: CorC > CoróC')
-        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1oɫ\2o\5', description='Pleophony in non-circumflex accented words: CalC~CelC~ColC > ColóC')
+        word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([aeɛo])([lɫ])ʲ?([^ˈ{VOWELS}̃ʲ])([^ˈ]*)((ˈ)([iu]̆))?', r'\1oɫ\2\8o\5\6\9', description='Pleophony in non-circumflex accented words: CalC~CelC~ColC > ColóC')
         word.sub(rf'([^{VOWELS}̃])ʲ?(ˈ)?([eɛ])([r])ʲ?([^ˈ{VOWELS}̃ʲ])', r'\1ʲ\3\4ʲ\2\3\5', description='Pleophony in non-circumflex accented words: CerC > CerʲéC')
 
     # Palatal assibilation
@@ -154,6 +159,16 @@ def toOldEastSlavic(word: Reflex, **kwargs) -> Reflex:
             description='Old Ukrainian umlaut of /e, o/ to /i, y, ø/ in syllable before weak yer'
         )
 
+    # Diphthongs with strong yers /ɪj, ʊj/ > /ɨj/
+    # Stress shifts to preceding yer + liquid sequence
+    if not word.in_region(Ukraine):
+        word.sub(rf'([iu]̆[rlɫ][^ˈ{VOWELS}])ˈ([ɪʊ]j([iu]̆)?)', r'ˈ\1\2', description='Stress shifts from yer diphthong to preceding yer + liquid sequence')
+    # Pre-Russian dialect: stressed /ʊj/ > /oj/
+    if word.in_region(Russia):
+        # Stressed /ʊj/ > /oj/
+        word.sub('ˈ[ɪʊ]j([ɪʊ])?', 'ˈoj', description='Stressed diphthong with strong yer /ʊj, ɪj/ > /oj/')
+    word.sub(r'([ɪʊ])j([ɪʊ])?', 'ɨj', description='Contraction of diphthongs with strong yers /ɪj, ʊj/ > /ɨj/')
+
     # Loss of weak yers /ĭ, ŭ/
     # type='ALL' because strong yers already changed to /ɪ, ʊ/
     word.transform(
@@ -171,8 +186,6 @@ def toOldEastSlavic(word: Reflex, **kwargs) -> Reflex:
         description='Loss of palatalization in certain contexts'
     )
 
-    # Diphthongs with strong yers /ɪj, ʊj/ > /ɨj/
-    word.sub(r'([ɪʊ])j([ɪʊ])?', 'ɨj', description='Contraction of diphthongs with strong yers /ɪj, ʊj/ > /ɨj/')
     # Strong yer reflexes /ɪ, ʊ/ > /e, o/
     word.multisub(
         patterns=['ɪ', 'ʊ'],
@@ -405,8 +418,8 @@ def toNESlavic(word: Reflex) -> Reflex: # RU + BE
 
     # /i, e/ > /ɨ, ɛ/ after non-palatal consonants
     word.set_rule(
-        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe'],
-        repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ'],
+        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe', r'([ʂʐ])(ˈ?)[ie]'],
+        repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ', r'\1\2ɨ'],
         description='/i, e/ > /ɨ, ɛ/ after non-palatal consonants'
     )
 

@@ -1,7 +1,7 @@
 import re
 
 from transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
-from transforms.regions import LechiticSorbian, NorthSlavic, WestSlavic
+from transforms.regions import NorthSlavic, Poland, Sorbia, WestSlavic
 
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, NOUN_TAG,
                                 NUMERAL_TAG, VOICED_CONSONANTS, VOWELS)
@@ -228,9 +228,9 @@ def yerLoss(form, type, remove_accent=False, **kwargs):
             # Else pitch accent/stress moves to next possible syllable nucleus
             else:
                 if stressed_yer:
-                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1ˈ\2', form)
+                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])(.*$)', r'\1ˈ\2\3', form)
                 else:
-                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])', r'\1\2'+yer_accent, form)
+                    form = re.sub(rf'(?<![̩ː̆{VOWELS}̃])([^{VOWELS}̂̌̀́]*)([{VOWELS}])(.*$)', r'\1\2'+yer_accent+r'\3', form)
 
     return form
 
@@ -538,7 +538,7 @@ def toCommonSlavic(word, regions=[], **kwargs):
 
         # Liquid metathesis: /oRC/ > /RoC/ in circumflex/short (falling) syllables
         if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT):
-            if word.in_region(LechiticSorbian): # no lengthening
+            if word.in_region(Poland, Sorbia): # no lengthening
                 word.sub(rf'^(ô)(ː?)([rl])([^{VOWELS}̃])', r'\3\1\4', description='Liquid metathesis in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')
             else:
                 word.sub(rf'^(ôː?)([rl])([^{VOWELS}̃])', r'\2\1ː\3', description='Liquid metathesis and lengthening in syllables with falling pitch (circumflex/short): /ôRC/ > /RôC/')

@@ -7,11 +7,10 @@ from transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation, yerLoss)
 from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
-from transforms.regions import LechiticSorbian, NorthSlavic, WestSlavic
+from transforms.regions import NorthSlavic, Poland, Sorbia, WestSlavic
 
-from histphon.constants import (ADJECTIVE_TAG, AFFRICATES, CONSONANTS, NOUN_TAG,
-                                OBSTRUENTS, PLOSIVES, VERB_TAG,
-                                VOICED_CONSONANTS, VOWELS)
+from histphon.constants import (AFFRICATES, CONSONANTS, NOUN_TAG, OBSTRUENTS,
+                                PLOSIVES, VERB_TAG, VOICED_CONSONANTS, VOWELS)
 from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import shiftStress
@@ -90,59 +89,12 @@ def toWestSlavic(word: Reflex, **kwargs) -> Reflex:
     if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT):
         word.sub(r'^(ô)(ː?)([rl])([^aeɛioɔuỹ])', r'\3â\2\4', description='Liquid metathesis in circumflex syllables: /ôRC/ > /RâC/')
 
-    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
-    # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /a/
-    # In Czech, it is additionally lengthened to /aː/ in acute syllables (not in Slovak)
-    patterns=[
-        r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])',
-        r'([^aeɛioɔuỹ])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])']
-    repls = [r'\1\4\2\3ː\5', r'\1\4\2\3ː\5']
-    if word.in_region(LechiticSorbian): # PL + Sorbian
-        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲaeɛioɔuỹ])'])
-        repls.extend([r'\1\3\2\4', r'\1\3\2\4'])
-        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
-    elif word.in_region(NorthSlavic): # CZ
-        if word.accent == ACUTE_ACCENT:
-            patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲaeɛioɔuỹ])'])
-            repls.extend([r'\1\4a\3ː\5', r'\1\4a\3ː\5'])
-            description='Liquid metathesis and vowel lengthening in medial acute-accented syllables: /CVRC/ > /VRVːC/'
-        else:
-            patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲaeɛioɔuỹ])'])
-            repls.extend([r'\1\5a\3\4\6', r'\1\5a\3\4\6'])
-            description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
-    else: # SK
-        patterns.extend([r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^aeɛioɔuỹ])', r'([^aeɛioɔuỹ])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲaeɛioɔuỹ])'])
-        repls.extend([r'\1\5a\3\4\6', r'\1\5a\3\4\6'])
-        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
-    word.multisub(patterns=patterns, repls=repls, description=description)
-
-    # Set regressive palatalization assimilation rule
-    word.set_rule(
-        func=RegressivePalatalizationAssimilation,
-        immediate=False,
-        exception=[
-            '[pbtdkɡ]ʲ[rv]ʲ',
-            '[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]',
-            '[ɦxwŋʂʐ]ʲ',
-            '[td]ʲ[kɡ]',
-            'ʲvʲ',
-            r'([pbtdkɡ])ʲ([rl])',
-        ], #'rʲ[tdʦʣ]'
-        description='Regressive palatalization assimilation'
-    )
-
     # Pretonic short /e/ is deleted after palatals
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', description='Pretonic /e/ is deleted after palatal consonants')
 
     # Palatal assibilation
     word.sub('c', 'ʦ')
     word.sub('ɟ', 'ʣ')
-
-    # Loss of weak yers /ĭ, ŭ/
-    word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
-
-    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/
-    word.sub('[iu]̆j', 'ɨː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
 
     # Proto-Slavic <*ę> /ẽ/ > /æ̃/
     word.sub(r'e([̂̌])?̃', r'æ\1̃', description='Proto-Slavic <*ę> /ẽ/ > /æ̃/')
@@ -151,19 +103,68 @@ def toWestSlavic(word: Reflex, **kwargs) -> Reflex:
     if VERB_TAG in word.pos:
         word.sub(r'(tʲ|ʦ)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
-    # End of automatic palatalization before front vowels
-    word.end_rule('West Slavic palatalization')
 
     return word
 
-def toCzechSlovak(word: Reflex, **kwargs) -> Reflex:
-    word.set_stage('Czech-Slovak')
+def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
+    word.set_stage('Proto-Czech-Slovak')
+
+    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+    # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /a/
+    # In Czech, /o/ additionally lengthened to /aː/ in acute syllables (not in Slovak)
+    patterns=[
+        rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+        rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])'
+    ]
+    repls = [
+        r'\1\4\2\3ː\5',
+        r'\1\4\2\3ː\5'
+    ]
+    if word.in_region(NorthSlavic): # CZ
+        if word.accent == ACUTE_ACCENT:
+            patterns.extend([
+                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])'
+            ])
+            repls.extend([
+                r'\1\4a\3ː\5',
+                r'\1\4a\3ː\5'
+            ])
+            description='Liquid metathesis and vowel lengthening in medial acute-accented syllables: /CVRC/ > /VRVːC/'
+        else:
+            patterns.extend([
+                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^{VOWELS}̃])',
+                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲ{VOWELS}̃])'
+            ])
+            repls.extend([
+                r'\1\5a\3\4\6',
+                r'\1\5a\3\4\6'
+            ])
+            description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
+    else: # SK
+        patterns.extend([
+            rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲ{VOWELS}̃])'
+        ])
+        repls.extend([
+            r'\1\5a\3\4\6',
+            r'\1\5a\3\4\6'
+        ])
+        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
+    word.multisub(patterns=patterns, repls=repls, description=description)
+
+    # End of automatic palatalization before front vowels
+    word.end_rule('West Slavic palatalization')
+
+    # Yer + liquid > syllabic liquid
+    word.sub(r'ʲ?[iu]̆([̂̌])([rlɫ])', r'\2̩\1', description='Yer + liquid > syllabic liquid')
 
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔũːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
-
-    # /ɨ/ > /i/
-    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+    word.set_rule(
+        patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈaeɛiɨɪoɔũːʲ̩̝])'],
+        repls=[r'\1\2̩'],
+        description='Syllabification of /r, l/'
+    )
 
     # /ɡ/ > /ɣ/ > /ɦ/
     word.sub('ɡʲ?', 'ɣ', description='/ɡ/ > /ɣ/')
@@ -174,104 +175,97 @@ def toCzechSlovak(word: Reflex, **kwargs) -> Reflex:
     # uncertain whether it occurs together or separately in each
     word.sub(r's(ʲ)?ʧʲ?', r's\1tʲ', description='/sʧ/ > /stʲ/', uncertain=True)
 
-    # /p/ > /f/ before /ʧ/
-    word.sub('p(?=[ʧ])', 'f', description='/p/ > /f/ before /ʧ/')
-
     # Vowel denasalization # TODO, might occur separately in Czech and Slovak
     word.sub(r'æ([̂̌])?̃', r'æ\1', description='Vowel denasalization: /æ̃/ > /æ/')
     word.sub(f'o([̂̌])?̃ː?', r'u\1', description='Vowel denasalization: /õ/ > /u/')
 
-    # Strong yers /ĭ, ŭ/ > deleted
-    # type='ALL' because weak yers were already lost
-    word.transform(
-        yerLoss,
-        type='ALL',
-        description='Strong yers /ĭ, ŭ/ deleted'
-    )
-
     # All pitch accents shift to first syllable
-    word.sub(
-        rf"(^[^{VOWELS}]*[{VOWELS}])(.+)([̂̌]ː?)",
-        r"\1\3\2",
+    word.multisub(
+        patterns=[
+            rf"(^[^{VOWELS}]*[{VOWELS}])(.+)([̂̌])",
+            r"([̂̌])̆"
+        ],
+        repls=[
+            r"\1\3\2",
+            r'̆\1', # fix diacritic ordering
+        ],
         description='All pitch accents shift to first syllable'
     )
 
-    # Post-accentual length is lost
-    word.sub(r'([̂̌].{2,})ː(?!$)', r'\1', description='Post-accentual length is lost')
 
     return word
 
 
-def CzechVowelLength(form, n_syl, pos):
-    if len(pos) == 0:
-        print(f"Warning: No part of speech tag found for /{form}/. Skipping Czech vowel length rule.")
-        return form
-    else:
-        if len(pos) > 1:
-            print(f"Warning: >1 part of speech tag found for /{form}/ ({', '.join(pos)}). Using '{pos[0]}'")
-        pos = pos[0]
+# def CzechVowelLength(form, n_syl, pos):
+#     if len(pos) == 0:
+#         print(f"Warning: No part of speech tag found for /{form}/. Skipping Czech vowel length rule.")
+#         return form
+#     else:
+#         if len(pos) > 1:
+#             print(f"Warning: >1 part of speech tag found for /{form}/ ({', '.join(pos)}). Using '{pos[0]}'")
+#         pos = pos[0]
 
-    # oversimplification because it seems to be morphosyntactically conditioned, but may work
-    # at least nouns appear to require nominative singular with 1-2 syllables to be 2 morae
-    # if one syllable: vowel must be long
-    # if 2 syllables, both vowels must be short
+#     # oversimplification because it seems to be morphosyntactically conditioned, but may work
+#     # at least nouns appear to require nominative singular with 1-2 syllables to be 2 morae
+#     # if one syllable: vowel must be long
+#     # if 2 syllables, both vowels must be short
 
-    new_form = form[:]
-    if n_syl == 1:
-        # Monosyllabic nouns should be bi- or trimoraic so the vowel must be long
-        # Unless the syllable is superheavy, i.e. the coda contains >1 consonant
-        nMorae = countMorae(form, codaMora=True)
-        # Lengthen non-final vowels in roots with fewer than 3 morae
-        if nMorae < 3:
-            new_form = re.sub(r'([oai])(?!ː|$)', r'\1ː', new_form)
-        # If the syllable is superheavy, also shorten any long vowels except /oː/
-        elif nMorae > 3:
-            new_form = re.sub('(?<!o)ː', '', new_form)
+#     new_form = form[:]
+#     if n_syl == 1:
+#         # Monosyllabic nouns should be bi- or trimoraic so the vowel must be long
+#         # Unless the syllable is superheavy, i.e. the coda contains >1 consonant
+#         nMorae = countMorae(form, codaMora=True)
+#         # Lengthen non-final vowels in roots with fewer than 3 morae
+#         if nMorae < 3:
+#             new_form = re.sub(r'([oai])(?!ː|$)', r'\1ː', new_form)
+#         # If the syllable is superheavy, also shorten any long vowels except /oː/
+#         elif nMorae > 3:
+#             new_form = re.sub('(?<!o)ː', '', new_form)
 
 
-    else:
-        # Split form into root and theme
-        match = re.search('(.*)([aeɛiɪoɔu]ː?[^aeɛiɪoɔuː]*)', form)
-        if match:
-            root, theme = match.groups()
+#     else:
+#         # Split form into root and theme
+#         match = re.search('(.*)([aeɛiɪoɔu]ː?[^aeɛiɪoɔuː]*)', form)
+#         if match:
+#             root, theme = match.groups()
 
-            long_themes = [
-                (ADJECTIVE_TAG, 'iː') # <-ý> : ADJ; MASC, NOM, SG
-            ]
-            long_root_short_themes = [
-                (NOUN_TAG, 'o'), # <-o> : NOUN; NEU, NOM, SG
-                (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
-            ]
-            short_root_themes = [
-                (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
-            ]
-            short_themes = [
-            ]
+#             long_themes = [
+#                 (ADJECTIVE_TAG, 'iː') # <-ý> : ADJ; MASC, NOM, SG
+#             ]
+#             long_root_short_themes = [
+#                 (NOUN_TAG, 'o'), # <-o> : NOUN; NEU, NOM, SG
+#                 (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+#             ]
+#             short_root_themes = [
+#                 (NOUN_TAG, 'a') # <-a> : NOUN; FEM, NOM, SG + MASC/NEU, GEN, SG
+#             ]
+#             short_themes = [
+#             ]
 
-            if n_syl == 2:
-                # Disyllabic words with monosyllabic roots should be trimoraic
-                # If the theme is one which is allowed to be long, shorten the root
-                if (pos, theme) in long_themes:
-                    root = re.sub('(?<![ɛu])ː', '', root)
-                    root = re.sub('uː', 'ou̯', root)
-                # If the theme is one which allows long root, lengthen (non-initial) /o/ in root
-                elif (pos, theme) in long_root_short_themes:
-                    root = re.sub(r'(^[^ˈ]+.*)([o])', r'\1\2ː', root)
+#             if n_syl == 2:
+#                 # Disyllabic words with monosyllabic roots should be trimoraic
+#                 # If the theme is one which is allowed to be long, shorten the root
+#                 if (pos, theme) in long_themes:
+#                     root = re.sub('(?<![ɛu])ː', '', root)
+#                     root = re.sub('uː', 'ou̯', root)
+#                 # If the theme is one which allows long root, lengthen (non-initial) /o/ in root
+#                 elif (pos, theme) in long_root_short_themes:
+#                     root = re.sub(r'(^[^ˈ]+.*)([o])', r'\1\2ː', root)
 
-                # Else shorten the theme
-                else:
-                    if (pos, theme) in short_themes:
-                        pass
-                    theme = re.sub('ː', '', theme)
+#                 # Else shorten the theme
+#                 else:
+#                     if (pos, theme) in short_themes:
+#                         pass
+#                     theme = re.sub('ː', '', theme)
 
-                new_form = root + theme
+#                 new_form = root + theme
 
-            else:
-                #print(f'Warning: not yet implemented Czech vowel length rules for words with >2 syllables: {form}')
-                # no relevant words found yet
-                pass
+#             else:
+#                 #print(f'Warning: not yet implemented Czech vowel length rules for words with >2 syllables: {form}')
+#                 # no relevant words found yet
+#                 pass
 
-    return new_form
+#     return new_form
 
 
 def toCzech(word: Reflex, **kwargs) -> Reflex:
@@ -287,7 +281,12 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     # >2 syllables: short
     if word.accent == ACUTE_ACCENT:
         if word.n_syl < 3:
-            word.sub('(?<!̩)̌(?!ː)', '̌ː', description='Old acute accent lengthened in mono- and disyllabic words')
+            word.sub(
+                '(?<!̩)̌(?!ː)',
+                '̌ː',
+                exception=['̆[̂̌]?ː', 'ː̆'],
+                description='Old acute accent lengthened in mono- and disyllabic words'
+            )
         else:
             word.sub('ː', '', description='Old acute accent shortened in words with >2 syllables')
 
@@ -298,24 +297,67 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
             pass
             #word.sub(fr'(^[^{VOWELS}]*[{VOWELS}]̌?)ː?', r'\1ː', description='Vowels lengthened in neo-acute accented mono- and disyllabic words')
         else:
-            word.sub(rf'(^[^{VOWELS}]*[{VOWELS}]̌ː[^{VOWELS}]+)([{VOWELS}])(?!ː)', r'\1\2ː', description='Second syllable of neo-acute accented trisyllabic words lengthened')
+            word.sub(
+                rf'(^[^{VOWELS}]*[{VOWELS}]̌ː[^{VOWELS}]+)([{VOWELS}])(?!ː)',
+                r'\1\2ː',
+                exception=['̆[̂̌]?ː', 'ː̆'],
+                description='Second syllable of neo-acute accented trisyllabic words lengthened'
+            )
             
     # Circumflex and short accented vowels shortened
     if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT):
-        word.sub(r'([̂̌])ː', r'\1', description='Circumflex and short accented vowels shortened')
-        
-    # Pitch accent becomes stress accent
-    word.sub(
-        rf"(^[^{VOWELS}]*)([{VOWELS}rl][̩̆̃]?)[̂̌]",
-        r"\1ˈ\2",
-        description='Pitch accent becomes stress accent fixed on first syllable'
+        word.sub(r'([̂̌])ː(?!$)', r'\1', description='Circumflex and short accented vowels shortened')
+
+    # Contraction of diphthongs with yers
+    # /ĭj, ŭj/ > /ɨː/
+    word.sub(r'[iu]̆([̂̌])*j[iu]̆', r'ɨ\1ː', description='Contraction of diphthongs with yers: /ĭj, ŭj/ > /ɨː/')
+    # /ĭje/ > /eː/
+    word.sub('ĭje', 'eː', description='Contraction of diphthongs with yers: /ĭje/ > /eː/')
+
+    # Loss of weak yers /ĭ, ŭ/
+    word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
+
+    # Strong yers /ĭ, ŭ/ > deleted
+    # type='ALL' because weak yers were already lost
+    word.transform(
+        yerLoss,
+        type='ALL',
+        description='Strong yers /ĭ, ŭ/ deleted'
     )
+
+    # Post-accentual length is lost
+    word.sub(r'([̂̌].{2,})ː(?!$)', r'\1', description='Post-accentual length is lost')
+
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+
+    # Pitch accent becomes stress accent
+    word.sub(rf"((([{VOWELS}]̃?([{VOWELS}]̯)?)|.̩)ː?)[̂̌]", r"ˈ\1", description='Pitch accent becomes stress accent')
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
     # Morphosyntactically determined vowel length (WIP)
     #word.count_syllables()
     #word.transform(CzechVowelLength, n_syl=word.n_syl, pos=word.pos, description='Czech vowel length conditioned by syllable structure and morphology')
+
+    # /rʲ/ > /r̝/
+    word.sub('rʲ', 'r̝', description='/rʲ/ > /r̝/')
+
+    # Palatalization lost before non-palatalized consonants
+    word.sub(rf'ʲ(?![cɟɲʎj]|.ʲ|$|ˈ?[{VOWELS}])', r'', description='Palatalization lost before non-palatalized consonants')
+    # Palatalization lost after non-palatalized consonants
+    word.sub(rf'([^cɟɲʎjʲ{VOWELS}̃ː].)ʲ(?!ˈ?[iæɛ])', r'\1', description='Palatalization lost after non-palatalized consonants')
+
+    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
+    word.multisub(
+        patterns=[
+            'tʲ(?=ˈ?[æɛi]|$)',
+            'dʲ(?=ˈ?[æɛi]|$)',
+            'nʲ(?=ˈ?[æɛi]|$)'
+        ],
+        repls=['c', 'ɟ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>'
+    )
 
     # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
     word.sub(rf'o(?=([{VOICED_CONSONANTS}]ʲ?)+$)', r'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
@@ -326,17 +368,13 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     word.sub('oː', 'ʊ̯o', description='/oː/ diphthongizes to /ʊ̯o/')
 
     # Final obstruent devoicing
-    word.set_rule(func=SlavicFinalObstruentDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
-
-    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
-    word.multisub(
-        patterns=[
-            f'(^|[{VOWELS}ːʲ̯])tʲ(?=ˈ?[æɛi]|$)',
-            f'(^|[{VOWELS}ːʲ̯])dʲ(?=ˈ?[æɛi]|$)',
-            f'(^|[{VOWELS}ːʲ̯])nʲ(?=ˈ?[æɛi]|$)'
-        ],
-        repls=[r'\1c', r'\1ɟ', r'\1ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ before reflexes of <ě>, <ę>, <i>'
+    word.devoice_dict['r̝'] = 'r̝̊'
+    word.set_rule(
+        func=SlavicFinalObstruentDevoicing,
+        phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ', 'r̝'],
+        devoice_dict=word.devoice_dict,
+        id='final obstruent devoicing',
+        description='Final obstruent devoicing',
     )
 
     # Labial Cʲ > Cj~C
@@ -346,13 +384,15 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
         description='Labial Cʲ > Cj~C'
     )
 
-    # Syllabification of /m/
-    word.set_rule(patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([m])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'], repls=[r'\1\2̩'], description='Syllabification of /m/')
+    # /p/ > /f/ before /ʧ/
+    word.sub('p(?=[ʧ])', 'f', description='/p/ > /f/ before /ʧ/')
 
-    # /rʲ/ > /r̝/
-    word.sub('rʲ', 'r̝', description='/rʲ/ > /r̝/')
-    word.devoice_dict['r̝'] = 'r̝̊' # TODO: set dictionary of consonants to devoice as attibute of word/lect that finalDevoicing function can access
-    word.modify_rule(id='final devoicing', func=SlavicFinalObstruentDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʤ', 'r̝'], devoice_dict=word.devoice_dict)
+    # Syllabification of /m/
+    word.set_rule(
+        patterns=[r'([^aeɛiɨɪoɔũː̀́̂̌])([m])(?=$|[^ˈaeɛiɨɪoɔũʲ̩̝ː])'],
+        repls=[r'\1\2̩'],
+        description='Syllabification of /m/'
+    )
 
     # /ʣ/ merged with /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
@@ -377,8 +417,13 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     # Final /a/ > /ɛ/ after palatal consonants
     word.sub('(?<=[ʎʃʒɲʦʲ])a$', 'ɛ', description='Final /a/ > /ɛ/ after palatal consonants')
 
+    # /ʧt/ > /ʧs/
+    word.sub('ʧt', 'ʧs')
 
     word.set_stage('Modern Czech')
+    
+    # /ʧs/ > /ʦ/
+    word.sub('ʧs', 'ʦ')
 
     # Final /je/ > /iː/
     word.sub('je$', 'iː', description='Final /je/ > /iː/', uncertain=True)
@@ -418,26 +463,39 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     # Final obstruent devoicing
     word.set_rule(func=SlavicFinalObstruentDevoicing, phones=['b', 'd', 'ɡ', 'z', 'ʒ', 'ɦ', 'ʤ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
-    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
-    word.multisub(
-        patterns=['tʲ', 'dʲ', 'nʲ'],
-        repls=['c', 'ɟ', 'ɲ'],
-        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/'
-    )
-
     # Long pitch accents are shortened, except for neo-acute, where original length distinction is maintained
     if word.accent == NEOACUTE_ACCENT:
         #word.sub(rf'([{VOWELS}])̌(?!ː)', r'\1̌ː', description='Neo-acute accented vowels lengthened')
         pass  # length distinctions retained
     else:
-        word.sub(r'([̂̌])ː', r'\1', description='All long pitch accents except neo-acute are shortened')
+        word.sub(r'([̂̌])ː(?!$)', r'\1', description='All long pitch accents except neo-acute are shortened')
+
+    # Contraction of diphthongs with yers
+    # /ĭj, ŭj/ > /ɨː/
+    word.sub(r'[iu]̆([̂̌])*j[iu]̆', r'ɨ\1ː', description='Contraction of diphthongs with yers: /ĭj, ŭj/ > /ɨː/')
+
+    # Loss of weak yers /ĭ, ŭ/
+    word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
+
+    # Strong yers /ĭ, ŭ/ > deleted
+    # type='ALL' because weak yers were already lost
+    word.transform(
+        yerLoss,
+        type='ALL',
+        description='Strong yers /ĭ, ŭ/ deleted'
+    )
+
+    # Palatalization lost before non-palatalized consonants
+    word.sub(rf'ʲ(?![cɟɲʎ]|.ʲ|$|ˈ?[{VOWELS}])', r'', description='Palatalization lost before non-palatalized consonants')
+
+    # /ɨ/ > /i/
+    word.sub('ɨ', 'i', description='/ɨ/ > /i/')
+
+    # Post-accentual length is lost
+    word.sub(r'([̂̌].{2,})ː(?!$)', r'\1', description='Post-accentual length is lost')
 
     # Pitch accent becomes stress accent
-    word.sub(
-        rf"(^[^{VOWELS}]*)([{VOWELS}rl][̩̆̃]?)[̂̌]",
-        r"\1ˈ\2",
-        description='Pitch accent becomes stress accent fixed on first syllable'
-    )
+    word.sub(rf"((([{VOWELS}]̃?([{VOWELS}]̯)?)|.̩)ː?)[̂̌]", r"ˈ\1", description='Pitch accent becomes stress accent')
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
@@ -449,6 +507,13 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
 
     # /p/ > /f/ before /t, ʧ/
     word.sub('p(?=[tʧ])', 'f', description='/p/ > /f/ before /t, ʧ/')
+
+    # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ', 'nʲ'],
+        repls=['c', 'ɟ', 'ɲ'],
+        description='Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/'
+    )
 
     # Make fleeting vowel epenthesis to resolve illegal sequences stricter
     word.modify_rule(
@@ -468,8 +533,8 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     # Rhythmic rule: shorten syllable when the preceding syllable is also long
     word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
-    # /lʲ/ > /ʎ/ word finally and before /æ/ (why?)
-    word.sub('lʲ(?=$|æ)', 'ʎ', description='/lʲ/ > /ʎ/ word finally and before /æ/', uncertain=True)
+    # /lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+    word.sub('lʲ(?=$|[æɛe])', 'ʎ', description='/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/')
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
@@ -503,6 +568,54 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     word.sub('o', 'ɔ', description='/o/ > /ɔ/')
 
     return word
+
+
+def toProtoLechiticSorbian(word: Reflex, **kwargs) -> Reflex:
+    word.set_stage("Proto-Lechitic-Sorbian")
+
+    # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
+    word.multisub(
+        patterns=[
+            rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])',
+            rf'([^{VOWELS}̃])ʲ?([oɔ][̀́̂̌]?ː?)([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])ʲ?([oɔ][̀́̂̌]?ː?)([rl])([^ʲ{VOWELS}̃])',
+        ],
+        repls=[
+            r'\1\4\2\3ː\5',
+            r'\1\4\2\3ː\5',
+            r'\1\3\2\4',
+            r'\1\3\2\4'
+        ],
+        description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
+    )
+
+    # Set regressive palatalization assimilation rule
+    word.set_rule(
+        func=RegressivePalatalizationAssimilation,
+        immediate=False,
+        exception=[
+            r'[pbtdkɡ]ʲ[rv]ʲ',
+            r'[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]',
+            r'[ɦxwŋʂʐ]ʲ',
+            r'[td]ʲ[kɡ]',
+            r'ʲvʲ',
+            r'([pbtdkɡ])ʲ([rl])',
+        ], #'rʲ[tdʦʣ]'
+        id='regressive palatalization assimilation',
+        description='Regressive palatalization assimilation'
+    )
+
+    # Loss of weak yers /ĭ, ŭ/
+    word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
+    # End of automatic palatalization before front vowels
+    word.end_rule('West Slavic palatalization')
+
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
+    word.sub(r'[iu]̆([̂̌])*j', r'ɨ\1ː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
+
+    return word
+
 
 def toSorbian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Sorbian')
@@ -590,6 +703,7 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
 @loanword_source
 def toLechitic(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Lechitic')
+
     # Fleeting vowel also inserted betweeen plosive + obstruent + /r/
     word.modify_rule(
         id='fleeting vowel epenthesis',
@@ -812,45 +926,57 @@ ProtoWestSlavic = Lect(
 Czech = Lect(
     name = "Czech",
     ancestor = ProtoWestSlavic,
-    innovations = [toCzechSlovak, toCzech],
+    innovations = [toProtoCzechSlovak, toCzech],
     regions = [NorthSlavic]
 )
 
 Slovak = Lect(
     name = "Slovak",
     ancestor = ProtoWestSlavic,
-    innovations = [toCzechSlovak, toSlovak]
+    innovations = [toProtoCzechSlovak, toSlovak]
+)
+
+ProtoLechiticSorbian = Lect(
+    name = "Proto-Lechitic-Sorbian",
+    ancestor = ProtoWestSlavic,
+    innovations = [toProtoLechiticSorbian]
+)
+
+ProtoSorbian = Lect(
+    name = "Proto-Sorbian",
+    ancestor = ProtoLechiticSorbian,
+    innovations = [toSorbian],
+    regions = [Sorbia]
 )
 
 UpperSorbian = Lect(
     name = "Upper Sorbian",
-    ancestor = ProtoWestSlavic,
-    innovations = [toSorbian, toUpperSorbian],
-    regions = [LechiticSorbian]
+    ancestor = ProtoSorbian,
+    innovations = [toUpperSorbian]
 )
 
 LowerSorbian = Lect(
     name = "Lower Sorbian",
-    ancestor = ProtoWestSlavic,
-    innovations = [toSorbian, toLowerSorbian],
-    regions = [LechiticSorbian]
+    ancestor = ProtoSorbian,
+    innovations = [toLowerSorbian]
 )
 
 ProtoLechitic = Lect(
     name = "Proto-Lechitic",
-    ancestor = ProtoWestSlavic,
-    innovations = [toLechitic],
-    regions = [LechiticSorbian]
+    ancestor = ProtoLechiticSorbian,
+    innovations = [toLechitic]
 )
 
 Polish = Lect(
     name = "Polish",
     ancestor = ProtoLechitic,
     innovations = [toPolish],
+    regions = [Poland]
 )
 
 Kashubian = Lect(
     name = "Kashubian",
     ancestor = ProtoLechitic,
-    innovations = [toKashubian]
+    innovations = [toKashubian],
+    regions = [Poland]
 )

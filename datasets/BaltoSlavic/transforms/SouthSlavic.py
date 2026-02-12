@@ -9,8 +9,9 @@ from transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
 from transforms.regions import (Bulgaria, Croatia, Macedonia, NorthwestCroatia,
                                 Serbia, Slovenia)
 
-from histphon.constants import (CONSONANTS, OBSTRUENTS, PLOSIVES, SONORANTS,
-                                VERB_TAG, VOICED_CONSONANTS, VOWELS)
+from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, DEFINITE_TAG,
+                                OBSTRUENTS, PLOSIVES, SONORANTS, VERB_TAG,
+                                VOICED_CONSONANTS, VOWELS)
 from histphon.reconstruction import Dialect, Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import shiftAccent, shiftStress
 
@@ -58,12 +59,6 @@ def toSouthSlavic(word: Reflex, **kwargs) -> Reflex:
     # Except where this would produce an illegal sequence (stricter than in West Slavic)
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', exception=['[ʧɲʎcɟ]ʲ?[pbtdkɡcɟ]ʲ?', '([^aeɛioɔuỹ̀́̂̌ː̆ʲ]ʲ?){3,}'], description='Pretonic /e/ is deleted after palatal consonants')
 
-    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/
-    word.multisub(
-        patterns=['ĭj([iu]̆?)', 'ŭj([iu]̆)?'],
-        repls=['iː', 'ɯː'],
-        description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/'
-    )
 
     # Simplification of consonant clusters
     # /tl, dl/ > /l/
@@ -80,7 +75,7 @@ def toSouthSlavic(word: Reflex, **kwargs) -> Reflex:
     # occurs in all South Slavic except (modern) Bulgarian
     if not word.in_region(Bulgaria) or word.in_region(Macedonia):
         word.add_irregularity(
-            etyma=['tɑu̯tɑː'],
+            etyma=['tɑu̯tɑː', 'cuːɟĭ̌jĭ'],
             patterns=['c'],
             repls=['t'],
             description='/c/ dissimilates to /t/ when palatal follows in next syllable'
@@ -90,6 +85,13 @@ def toSouthSlavic(word: Reflex, **kwargs) -> Reflex:
 
 def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Southeast Slavic')
+
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/
+    word.multisub(
+        patterns=['ĭj([iu]̆?)', 'ŭj([iu]̆)?'],
+        repls=['ij', 'ɯj'],
+        description='Contraction of diphthongs with strong yers /ĭjĭ, ŭjĭ/ > /ij, ɯj/'
+    )
 
     # Loss of weak yers /ĭ, ŭ/
     # Pitch accent from lost yer moves to next possible syllable nucleus
@@ -222,6 +224,15 @@ def toMiddleBulgarian(word: Reflex, **kwargs) -> Reflex:
         description='Final obstruent devoicing'
     )
 
+    # /ɯ/ > /ɨ/ > /i/
+    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
+    # Loss of infinitive
+    if word.is_pos(VERB_TAG):
+        word.sub('ti$', '', description='Loss of verbal infinitive')
+    # Definite /-ɯ/ adjectives fuse with postpositional definite article
+    if word.is_pos(ADJECTIVE_TAG):
+        word.sub(r'([iɯɪ])j$', r'ijɤt', description='Definite adjectives fuse with postpositional definite article <-ът>') 
+
     return word
 
 
@@ -256,14 +267,19 @@ def toBulgarian(word: Reflex, **kwargs) -> Reflex:
 
     # Remaining /æ/ merged with /ɛ/
     word.sub('æ', 'ɛ', description='Remaining /æ/ merged with /ɛ/')
-    # /ɯ/ > /ɨ/ > /i/
-    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
 
     # /ɲ, ʎ/ merged with /n(ʲ), l(ʲ)/
     word.multisub(
         patterns=['ɲ', 'ʎ'],
         repls=['nʲ', 'lʲ'],
         description='/ɲ, ʎ/ merged with /nʲ, lʲ/'
+    )
+
+    # /k, ɡ/ > /c, ɟ/ before /i/
+    word.multisub(
+        patterns=['kʲ?(?=ˈ?i)', 'ɡʲ?(?=ˈ?i)'],
+        repls=['c', 'ɟ'],
+        description='/k, ɡ/ > /c, ɟ/ before /i/'
     )
 
     # Loss of remaining palatalization except before back vowels
@@ -297,16 +313,18 @@ def toBulgarian(word: Reflex, **kwargs) -> Reflex:
         patterns=['(?<!ˈ)[aɤ]', '(?<!ˈ)[oɔ]'], # '(?<!ˈ)ɛ'
         repls=['ɐ', 'o'], # 'ɤ'
         description='Unstressed vowel reduction: /a~ɤ, ɔ~o/ > /ɐ, o/'
-    )
-
-    # Loss of infinitive
-    if word.is_pos(VERB_TAG):
-        word.sub('ti$', '', description='Loss of verbal infinitive')
+    )    
+    
 
     return word
 
+
 def toMacedonian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Macedonian')
+
+    # Definite suffix /-ɤt/ > /-ɔt/
+    if word.is_morph(DEFINITE_TAG):
+        word.sub('j?ɤt$', 'ɔt', description='Definite suffix /-ɤt/ > /-ɔt/')
 
     # /ɤ/ harmonizes to preceding vowel'
     word.multisub(
@@ -349,8 +367,6 @@ def toMacedonian(word: Reflex, **kwargs) -> Reflex:
     word.sub('ɤ', 'a', description='/ɤ/ merged with /a/')
     # /æ/ merged with /ɛ/
     word.sub('æ', 'ɛ', description='/æ/ merged with /ɛ/')
-    # /ɯ/ > /ɨ/ > /i/
-    word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')
 
     # Loss of palatalization
     word.multisub(
@@ -383,10 +399,6 @@ def toMacedonian(word: Reflex, **kwargs) -> Reflex:
         repls=['ɫ', 'ɫ'],
         description='/l/ darkening'
     )
-
-    # Loss of infinitive
-    if word.is_pos(VERB_TAG):
-        word.sub('ti$', '', description='Loss of verbal infinitive')
 
     return word
 
@@ -458,6 +470,21 @@ def toSouthwestSlavic(word: Reflex, **kwargs) -> Reflex:
     # Pitch accent from lost yer moves to next possible syllable nucleus
     word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
 
+    # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/
+    # Pitch accent shifts to preceding syllabic unit
+    # If preceding syllabic unit is a liquid or /a/, it is lengthened
+    word.multisub(
+        patterns=[
+            rf'(([lɫr]̩|[a])[̂̌]?)ː?([^ː̂̌{VOWELS}]*)[iu]̆([̂̌])*j([iu]̆)?',
+            rf'([{VOWELS}]̃?[̂̌]?)(ː?)([^ː̂̌{VOWELS}]*)[iu]̆([̂̌])*j([iu]̆)?',
+        ],
+        repls=[
+            r'\1\4ː\3iː',
+            r'\1\4\2\3iː',
+        ],
+        description="Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː/"
+    )
+
     # Fleeting vowel epenthesis to break up word-final consonant clusters
     word.add_illegal_sequence(r'([ptkbdɡ])([ptkbdɡfvszmnɲrlʎ]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
     word.add_illegal_sequence(r'([fvszʃʒx])([mnkɡlʎ]ʲ?)$', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
@@ -466,7 +493,7 @@ def toSouthwestSlavic(word: Reflex, **kwargs) -> Reflex:
     # Old short accent lengthened and merged with circumflex in non-final syllables
     if word.accent == SHORT_ACCENT and re.search(rf"[̂̌](?=.*[{VOWELS}̩])", word.form):
         word.accent = CIRCUMFLEX_ACCENT
-        word.sub('[̂̌]', '̂ː', description='Old short accent lengthens and merges with long circumflex accent in non-final syllables')
+        word.sub('(?<!ː)[̂̌](?!ː)', '̂ː', description='Old short accent lengthens and merges with long circumflex accent in non-final syllables')
     # elif word.accent == SHORT_ACCENT:
     #     word.accent = CIRCUMFLEX_ACCENT
     #     word.sub('[̂̌]', '̂', description='Old short accent merges with circumflex accent')

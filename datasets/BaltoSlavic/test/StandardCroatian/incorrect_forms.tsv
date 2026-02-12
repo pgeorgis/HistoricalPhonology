@@ -21,8 +21,8 @@ TONGUE	Proto-Balto-Slavic	inźū́ˀ	inzʲúːˀ	jèzik	jězik	jěːzen	3
 TONGUE	Proto-Balto-Slavic	inźū́kas	inzʲúːkɑs	jèzik	jězik	jěːzik	1
 SMOOTH	Proto-Balto-Slavic	glā́ˀdus	ɡlɑ́ːˀdus	glȁdak	ɡlâdak	ɡlâd	2
 FUNGUS	Proto-Balto-Slavic	gléiˀwāˀ	ɡléi̯ˀwɑːˀ	gljȉva	ɡʎîʋa	ɡlêî̯ʋa	4
-GOOSE	Proto-Balto-Slavic	źansukāˀ	zʲɑnsukɑːˀ	gȕska	ɡûska	zǒ̂̃ska	4
-GOOSE	Proto-Balto-Slavic	gansukāˀ	ɡɑnsukɑːˀ	gȕska	ɡûska	ɡǒ̂̃ska	3
+GOOSE	Proto-Balto-Slavic	źansukāˀ	zʲɑnsukɑːˀ	gȕska	ɡûska	zỗska	3
+GOOSE	Proto-Balto-Slavic	gansukāˀ	ɡɑnsukɑːˀ	gȕska	ɡûska	ɡỗska	2
 NAME	Proto-Balto-Slavic	inˀmen	inˀmen	ȉme	îme	îːnmen	3
 STONE	Proto-Balto-Slavic	kā́ˀmō	kɑ́ːˀmoː	kȁmēn	kâmeːn	kâma	3
 BARK	Proto-Balto-Slavic	karā́ˀ	kɑrɑ́ːˀ	kȍra	kôra	kǒra	1
@@ -53,7 +53,7 @@ SEVEN	Proto-Balto-Slavic	septín	septín	sȅdam	sêdam	sêptan	3
 SIX	Proto-Balto-Slavic	šéš	ʃéʃ	šȇst	ʃêːst	ʃêːʃ	2
 SALT	Proto-Balto-Slavic	sāˀlis	sɑ́ːˀlis	sȏl	sôːl	sâo	3
 TABLE	Proto-Balto-Slavic	stála	stɑ́lɑ	stȏl	stôːl	stôlo	2
-SUN	Proto-Balto-Slavic	sáuˀlijāˀ	sɑ́u̯ˀlijɑːˀ	sȗnce	sûːnʦe	sûːːlja	4
+SUN	Proto-Balto-Slavic	sáuˀlijāˀ	sɑ́u̯ˀlijɑːˀ	sȗnce	sûːnʦe	sûːlja	3
 DEATH	Proto-Balto-Slavic	mirtís	mirtís	smȑt	smr̩̂t	mr̩̂t	1
 DREAM	Proto-Balto-Slavic	súpnas	súpnɑs	sȁn	sân	sâpan	2
 HUNDRED	Proto-Balto-Slavic	śímta	sʲímtɑ	stȏ	stôː	sěːto	5
@@ -68,7 +68,7 @@ WATER	Proto-Balto-Slavic	wandō	wɑndoː	vòda	ʋǒda	ʋûːda	3
 WAX	Proto-Balto-Slavic	wáśka	wɑ́sʲkɑ	vȍsak	ʋôsak	ʋôsko	2
 YOU	Proto-Balto-Slavic	wōns	woːns	vȋ	ʋîː	ʋã̂ːs	3
 IN	Proto-Balto-Slavic	in	in	u	u	îːn	4
-TAKE	Proto-Balto-Slavic	uźímtei	uzʲímtei̯	ùzēti	ǔzeːti	zě̂̃ti	5
+TAKE	Proto-Balto-Slavic	uźímtei	uzʲímtei̯	ùzēti	ǔzeːti	zễti	4
 IRON	Proto-Balto-Slavic	gelēź-	ɡeleːzʲ	žèljezo	ʒěljezo	ʒêljeːz	3
 EARTH	Proto-Balto-Slavic	źémē	zʲémeː	zèmlja	zěmʎa	zêmjeː	4
 WINTER	Proto-Balto-Slavic	źeimā́ˀ	zʲei̯mɑ́ːˀ	zíma	zǐːma	zǐma	1
@@ -84,6 +84,7 @@ ONE	Proto-Slavic	edìnъ	edǐnŭ	jèdan	jědan	jědin	1
 FIR	Proto-Slavic	ȅdlь	êdlĭ	jéla	jěːla	jêːl	2
 FIR	Proto-Slavic	edlà	edlɑˀ	jéla	jěːla	jěla	1
 CLEAR	Proto-Slavic	ě̀snъ	ɛːˀsnŭ	jàsan	jǎsan	jɛ̂san	2
+CLEAR	Proto-Slavic	ě̀snъjь	ɛːˀsnŭjĭ	jȁsnī	jâsniː	jɛ̂sniː	1
 TONGUE	Proto-Slavic	ęzỳkъ	ẽzɯˀkŭ	jèzik	jězik	jěːzik	1
 SMOOTH	Proto-Slavic	glàdъkъjь	ɡlɑˀdŭkŭjĭ	glàtkī	ɡlǎtkiː	ɡlâtkiː	1
 FUNGUS	Proto-Slavic	glìva	ɡliˀvɑ	gljȉva	ɡʎîʋa	ɡlîʋa	1
@@ -94,16 +95,17 @@ PEOPLE	Proto-Slavic	ľȗdьje	ʎûːdĭje	ljȗdi	ʎûːdi	ʎûːdje	2
 WISE	Proto-Slavic	mǫ̃drъ	mõ̌ːdrŭ	múdar	mǔːdar	mûːdar	1
 BRAIN	Proto-Slavic	mȍzgъ	môzɡŭ	mȍzak	môzak	môzaɡ	1
 HOUSEFLY	Proto-Slavic	mùxa	mǔxɑ	mùha	mǔxa	mûxa	1
-DEAD	Proto-Slavic	mь̃rtvъjь	mĭ̌rtvŭjĭ	mȓtvī	mr̩̂ːtʋiː	mr̩̂tʋiː	2
 FINGERNAIL	Proto-Slavic	nȍgъtь	nôɡŭtĭ	nȍkat	nôkat	nôɡat	1
 COAL	Proto-Slavic	ǫ̀glь	õːˀɡlĭ	ȕgljen	ûɡʎen	ûːɡao	4
 FIRE	Proto-Slavic	ògňь	ǒɡɲĭ	òganj	ǒɡaɲ	ôɡaɲ	1
 NUT	Proto-Slavic	orě̀xъ	orɛ̌ːxŭ	òrah	ǒrax	ǒrɛx	1
 FULL	Proto-Slavic	pь̋lnъ	pĭˀlnŭ	pȕn	pûn	pûːn	1
+OLD	Proto-Slavic	sta̋rъjь	stɑˀrŭjĭ	stȃrī	stâːriː	stâriː	1
 TABLE	Proto-Slavic	stòlъ	stǒlŭ	stȏl	stôːl	stôl	1
 HEAVY	Proto-Slavic	tęžьkъ	tẽ̌ʒĭkŭ	téžak	těːʒak	têːʒak	1
 THREE	Proto-Slavic	tri	tri	trȋ	trîː	trî	1
 FOREIGN	Proto-Slavic	ťȗďь	cûːɟĭ	tȕđ	tûʥ	tûːʥ	1
+FOREIGN	Proto-Slavic	ťuďь̀jь	cuːɟĭ̌jĭ	tùđī	tǔʥiː	tûːʥiː	2
 EAR	Proto-Slavic	ȗxo	ûːxo	ȕho	ûxo	ûːxo	1
 EVENING	Proto-Slavic	vȅčerъ	vêʧerŭ	vȅčēr	ʋêʧeːr	ʋêʧer	1
 DRAG	Proto-Slavic	velťi	velci	vući	ʋûːʨi	ʋlêːʨi	2

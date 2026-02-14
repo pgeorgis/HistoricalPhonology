@@ -111,7 +111,14 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
 
     # Liquid metathesis and vowel lengthening in medial syllables: /CVRC/ > /VRVːC/
     # In Lechitic /o/ remains unchanged but in Czech/Slovak it becomes /a/
-    # In Czech, /o/ additionally lengthened to /aː/ in acute syllables (not in Slovak)
+    # Czech additionally lengthens to /aː/ in acute syllables (not in Slovak)
+    # Slovak additionally lengthens to /aː/ in neoacute syllables (not in Czech)
+    if word.in_region(NorthSlavic): # CZ
+        lengthening_accent = ACUTE_ACCENT
+        lengthening_accent_label = "acute"
+    else: # SK
+        lengthening_accent = NEOACUTE_ACCENT
+        lengthening_accent_label = "neo-acute"
     patterns=[
         rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
         rf'([^{VOWELS}̃])ʲ?([eɛa])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])'
@@ -120,28 +127,17 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
         r'\1\4\2\3ː\5',
         r'\1\4\2\3ː\5'
     ]
-    if word.in_region(NorthSlavic): # CZ
-        if word.accent == ACUTE_ACCENT:
-            patterns.extend([
-                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
-                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])'
-            ])
-            repls.extend([
-                r'\1\4a\3ː\5',
-                r'\1\4a\3ː\5'
-            ])
-            description='Liquid metathesis and vowel lengthening in medial acute-accented syllables: /CVRC/ > /VRVːC/'
-        else:
-            patterns.extend([
-                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^{VOWELS}̃])',
-                rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲ{VOWELS}̃])'
-            ])
-            repls.extend([
-                r'\1\5a\3\4\6',
-                r'\1\5a\3\4\6'
-            ])
-            description='Liquid metathesis in medial syllables: /CVRC/ > /VRVC/'
-    else: # SK
+    if word.accent == lengthening_accent:
+        patterns.extend([
+            rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl]ʲ)([^{VOWELS}̃])',
+            rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)ː?([rl])([^ʲ{VOWELS}̃])'
+        ])
+        repls.extend([
+            r'\1\4a\3ː\5',
+            r'\1\4a\3ː\5'
+        ])
+        description=f'Liquid metathesis and vowel lengthening in medial {lengthening_accent_label}-accented syllables: /CVRC/ > /VRVːC/'
+    else:
         patterns.extend([
             rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl]ʲ)([^{VOWELS}̃])',
             rf'([^{VOWELS}̃])ʲ?([o])([̀́̂̌]?)(ː)?([rl])([^ʲ{VOWELS}̃])'
@@ -174,6 +170,9 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
     # e.g. CZ <štěstí>, SK <šťastie>
     # uncertain whether it occurs together or separately in each
     word.sub(r's(ʲ)?ʧʲ?', r's\1tʲ', description='/sʧ/ > /stʲ/', uncertain=True)
+
+    # /sr/ > /str/
+    word.sub(fr'sr(?=ʲ?ˈ?[{VOWELS}])', 'str', description='/sr/ > /str/')
 
     # Vowel denasalization # TODO, might occur separately in Czech and Slovak
     word.sub(r'æ([̂̌])?̃', r'æ\1', description='Vowel denasalization: /æ̃/ > /æ/')
@@ -613,6 +612,8 @@ def toProtoLechiticSorbian(word: Reflex, **kwargs) -> Reflex:
 
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/
     word.sub(r'[iu]̆([̂̌])*j', r'ɨ\1ː', description='Contraction of diphthongs with strong yers /ĭj, ŭj/ > /ɨː/')
+    
+    word.end_rule(id='regressive voicing assimilation')
 
     return word
 
@@ -686,6 +687,13 @@ def toUpperSorbian(word: Reflex, **kwargs) -> Reflex:
 
 def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Lower Sorbian')
+
+    # Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
+    #word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    word.sub(r'eː?([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
+
+    # /o/ merged with /ɔ/
+    word.sub('o', 'ɔ', description='/o/ merged with /ɔ/')
 
     # Loss of initial /v/ before rounded vowels
     word.sub(r'^v(?=ˈ?[oɔu])', '', description='Loss of initial /v/ before rounded vowels')
@@ -798,8 +806,17 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     )
 
     # Voicing assimilation
-    word.sub(r'([ptkf]ʲ?)ʐ', r'\1ʂ', description='Voicing assimilation')
-    word.sub(r'([ptkfsʃx]ʲ?)v(ʲ?)', r'\1f\2', description='Voicing assimilation')
+    word.set_rule(
+        patterns=[
+            r'([ptkf]ʲ?)ʐ(?!̊)',
+            r'([ptkfsʃx]ʲ?)v(ʲ?)'
+        ], 
+        repls=[
+            r'\1ʐ̊',
+            r'\1f\2',
+        ],
+        description='Voicing assimilation'
+    )
 
     word.set_stage('Modern Polish')
 
@@ -816,6 +833,9 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     word.multisub(
         patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
         repls=['ʐ', 'ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
+        exception=[
+            r'sʲ?ʐ',
+        ],
         description='Palatalization strengthening: /tʲ, dʲ, sʲ, zʲ, rʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ʐ, ɲ/'
     )
 
@@ -847,8 +867,8 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     # Loss of palatalization elsewhere # except after velar stops
     #word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
     word.multisub(
-        patterns=['ʲ(?=ˈ?i|[^ˈaɑɐeɛəiɪoɔuʊ]|$)', 'ʲ'],
-        repls=['', 'j'],
+        patterns=['ʲ(?=ˈ?i|[^ˈaɑɐeɛəiɪoɔuʊ]|$)', 'rʲ', 'ʲ'],
+        repls=['', 'r', 'j'],
         description='Loss of palatalization elsewhere'
     )
 
@@ -874,16 +894,22 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
 def toKashubian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Kashubian')
 
+    # /sr/ > /str/
+    word.sub(fr's(ʲ)r(?=ʲ?ˈ?[{VOWELS}])', r's\1tr', description='/sr/ > /str/')
+
     # /ɨ/ merged with /i/
     word.sub('ɨ', 'i', description='/ɨ/ merged with /i/')
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
-    # /tʲ, rʲ, nʲ/ > /ʦ, ʐ, ɲ/
+    # /rʲ/ > /r̝/
+    word.sub('rʲ', 'r̝')
+
+    # /tʲ, nʲ/ > /ʦ, ɲ/
     word.multisub(
-        patterns=['rʲj?(?=$|ˈ?[aeɛiɨoɔu])', 'tʲj?', 'dʲj?' 'nʲj?'],
-        repls=['ʐ', 'ʦ', 'ɲ'],
+        patterns=['tʲj?', 'dʲj?' 'nʲj?'],
+        repls=['ʦ', 'ɲ'],
         description='Palatalization strengthening: /tʲ, dʲ, rʲ, nʲ/ > /ʦ, ʣ, ʐ, ɲ/'
     )
     

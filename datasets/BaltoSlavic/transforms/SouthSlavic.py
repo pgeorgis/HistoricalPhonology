@@ -87,10 +87,17 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Southeast Slavic')
 
     # Contraction of diphthongs with strong yers /ĭj, ŭj/ > /iː, ɯː/
+    # Pitch accent shifts to preceding vowel
     word.multisub(
-        patterns=['ĭj([iu]̆?)', 'ŭj([iu]̆)?'],
-        repls=['ij', 'ɯj'],
-        description='Contraction of diphthongs with strong yers /ĭjĭ, ŭjĭ/ > /ij, ɯj/'
+        patterns=[
+            rf'([{VOWELS}][̆̃]?[̂̌]?)(ː?)([^ː̂̌{VOWELS}]*)ĭ([̂̌])*j([iu]̆)',
+            rf'([{VOWELS}][̆̃]?[̂̌]?)(ː?)([^ː̂̌{VOWELS}]*)ŭ([̂̌])*j([iu]̆)',
+        ],
+        repls=[
+            r'\1\4\2\3ɪj',
+            r'\1\4\2\3ɯj',
+        ],
+        description='Contraction of diphthongs with strong yers /ĭjĭ, ŭjĭ/ > /ɪj, ɯj/'
     )
 
     # Loss of weak yers /ĭ, ŭ/

@@ -55,6 +55,7 @@ THREE	Proto-Balto-Slavic	tríjes	tríjes	три	trˈi	tˈr̩jɛ	4
 FOREIGN	Proto-Balto-Slavic	tawtā-	tɑu̯tɑː	туѓ	tˈuɟ̊	tˈuta	2
 HARD	Proto-Balto-Slavic	twirˀtás	twirˀtɑ́s	тврд	tvˈr̩d̥	tvˈr̩t	2
 WATER	Proto-Balto-Slavic	wandō	wɑndoː	вода	vˈɔda	vˈada	1
+GATE	Proto-Balto-Slavic	wárta	wɑ́rtɑ	врата	vrˈata	vrˈatɔ	1
 WAX	Proto-Balto-Slavic	wáśka	wɑ́sʲkɑ	восок	vˈɔsɔk	vˈɔskɔ	2
 YOU	Proto-Balto-Slavic	wōns	woːns	вие	vˈiɛ	vˈãs	3
 IN	Proto-Balto-Slavic	in	in	во	vɔ	ˈin	3
@@ -63,6 +64,7 @@ IRON	Proto-Balto-Slavic	gelēź-	ɡeleːzʲ	железо	ʒˈɛlɛzɔ	ʒˈɛlɛz
 EARTH	Proto-Balto-Slavic	źémē	zʲémeː	земја	zˈɛmja	zˈɛmɛ	2
 KNOW	Proto-Balto-Slavic	źinōˀtei	zʲinoːˀtei̯	знае	znˈaɛ	znˈa	1
 BEAST	Proto-Balto-Slavic	źwēˀrís	zʲweːˀrís	ѕвер	ʣvˈɛr	zvˈɛr	1
+YELLOW	Proto-Balto-Slavic	gelˀtás	ɡelˀtɑ́s	жолт	ʒˈɔɫt	ʒlˈɛt	3
 I	Proto-Slavic	(j)ãzъ	jɑ̌ːzŭ	јас	jˈas	jˈaz̥	2
 BEAVER	Proto-Slavic	bòbrъ	bǒbrŭ	дабар	dˈabar	bˈɔbar	2
 BROTHER	Proto-Slavic	bràtrъ	brɑˀtrŭ	брат	brˈat	brˈatar	2
@@ -75,7 +77,6 @@ FIR	Proto-Slavic	ȅdlь	êdlĭ	ела	ˈɛɫa	ˈɛɫ	1
 CLEAR	Proto-Slavic	ě̀snъ	ɛːˀsnŭ	јасен	jˈasɛn	jˈɛsɛn	1
 CLEAR	Proto-Slavic	ě̀snъjь	ɛːˀsnŭjĭ	јасниот	jˈasniɔt	jˈɛsniɔt	1
 TONGUE	Proto-Slavic	ęzỳkъ	ẽzɯˀkŭ	јазик	jˈazik	ˈɛzik	2
-DEAF	Proto-Slavic	gluxъ̀jь	ɡluːxŭ̌jĭ	глувиот	ɡɫˈuviɔt	ɡɫˈuvɔj	2
 DOVE	Proto-Slavic	gȍlǭbь	ɡôlõːbĭ	гулаб	ɡˈuɫab̥	ɡˈɔɫɔb̥	2
 GOOSE	Proto-Slavic	gǫ̑sъka	ɡõ̂ːsŭkɑ	гуска	ɡˈuska	ɡˈaska	1
 BONE	Proto-Slavic	kȍstь	kôstĭ	*коска	kˈɔska	kˈɔst	2
@@ -91,18 +92,14 @@ FIRE	Proto-Slavic	ògňь	ǒɡɲĭ	оган	ˈɔɡan	ˈɔɡɔɲ	2
 NUT	Proto-Slavic	orě̀xъ	orɛ̌ːxŭ	орев	ˈɔɾɛf	ˈɔrɛ	2
 EAGLE	Proto-Slavic	orь̀lъ	orĭ̌lŭ	орел	ˈɔrɛɫ	ˈɔrɔɫ	1
 DRINK	Proto-Slavic	pìti	pǐti	пие	pˈiɛ	pˈi	1
-DRY	Proto-Slavic	suxъ̀jь	suːxŭ̌jĭ	сувиот	sˈuviɔt	sˈuvɔj	2
-HOLY	Proto-Slavic	svętъ̀jь	svẽːtŭ̌jĭ	светиот	svˈɛtiɔt	svˈɛtɔj	2
 HEAVY	Proto-Slavic	tęžьkъ	tẽ̌ʒĭkŭ	тежок	tˈɛʒɔk	tˈɛʒɛk	1
 GRASS	Proto-Slavic	trāvà	trɑːvɑˀ	трева	trˈɛva	trˈava	1
-HARD	Proto-Slavic	tvьrdъ̀jь	tvĭrdŭ̌jĭ	тврдиот	tvˈr̩diɔt	tvˈr̩dɔj	2
 DRAG	Proto-Slavic	velťi	velci	влече	vlˈɛʧɛ	vlˈɛci	2
 SEE	Proto-Slavic	vìděti	vǐdɛːti	види	vˈidi	vˈidɛ	1
 YOU	Proto-Slavic	vy	vɯː	вие	vˈiɛ	vˈi	1
 IN	Proto-Slavic	vъ	vŭ	во	vɔ	v	1
 TAKE	Proto-Slavic	vъzęti	vŭzẽ̌ːti	земе	zˈɛmɛ	vzˈɛ	3
 LIVE	Proto-Slavic	živěti	ʒivɛːti	живее	ʒˈivɛɛ	ʒˈivɛ	1
-ALIVE	Proto-Slavic	živъ̀jь	ʒiːvŭ̌jĭ	живиот	ʒˈiviɔt	ʒˈivɔj	2
 KNOW	Proto-Slavic	znàti	znɑ̌ti	знае	znˈaɛ	znˈa	1
 BEAST	Proto-Slavic	zvě̑rь	zvɛ̂ːrĭ	ѕвер	ʣvˈɛr	zvˈɛr	1
 I	Old Church Slavonic	азъ	ˈɑz	јас	jˈas	jˈaz̥	2

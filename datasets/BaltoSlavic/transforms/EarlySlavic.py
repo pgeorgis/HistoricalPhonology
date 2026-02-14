@@ -57,12 +57,14 @@ SLAVIC_REGRESSIVE_DEVOICING_DICT = {
 }
 
 def SlavicFinalObstruentDevoicing(form, **kwargs):
+    original_form = form
     form = finalDevoicing(form, **kwargs)
-    form = SlavicRegressiveVoicingAssimilation(
-        form,
-        devoice_dict=SLAVIC_DEVOICE_DICT,
-        voicing_dict=SLAVIC_VOICING_DICT,
-    )
+    if form != original_form:
+        form = SlavicRegressiveVoicingAssimilation(
+            form,
+            devoice_dict=SLAVIC_DEVOICE_DICT,
+            voicing_dict=SLAVIC_VOICING_DICT,
+        )
     return form
     
 
@@ -76,7 +78,7 @@ def SlavicRegressiveVoicingAssimilation(form,
         devoice_dict=devoice_dict,
         voicing_dict=voicing_dict,
         exception=[
-            f'(?=[{voiced}]ʲ?[wʋvɥjrlɫmnɲŋ])',
+            f'(?=[{voiced}]ʲ?[wʋvɥjrʀlɫmnɲŋ])',
         ],
         **kwargs
     )
@@ -84,7 +86,7 @@ def SlavicRegressiveVoicingAssimilation(form,
 def setRegressiveVoicingAssimilation(word, exception=[]):
     # Add exception for approximants, nasals, liquids, and /v/, which doesn't trigger assimilation but does assimilate itself
     word.set_property("devoice_dict", SLAVIC_DEVOICE_DICT, inheritable=True)
-    standard_exceptions = [f'[{VOICED_CONSONANTS}]ʲ?[vʋrlɫmnɲŋjw]']
+    standard_exceptions = [f'[{VOICED_CONSONANTS}]ʲ?[vʋrʀlɫmnɲŋjw]']
     exceptions = standard_exceptions + exception
     word.set_rule(
         func=SlavicRegressiveVoicingAssimilation,

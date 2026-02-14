@@ -26,6 +26,7 @@ BLOOD	Proto-Balto-Slavic	kraujas	krɑu̯jɑs	кров	krˈɔw	krˈu	2
 PEOPLE	Proto-Balto-Slavic	ljáudis	ljɑ́u̯dis	люде	lʲˈudɛ	ɫjˈɔdʲ	4
 MONTH	Proto-Balto-Slavic	mḗˀsinkas	méːˀsiŋkɑs	місяць	mˈisʲaʦʲ	mˈisʲak	2
 MEAT	Proto-Balto-Slavic	mḗns	méːns	мнясо	mnʲˈasɔ	mˈin	5
+FROST	Proto-Balto-Slavic	máˀrźas	mɑ́ˀrzʲɑs	мороз	mˈɔrɔz	mɔrˈɔz	2
 BRAIN	Proto-Balto-Slavic	masgás	mɑzɡɑ́s	мозоґ	mˈɔzɔɡ	mˈyzɡ	2
 HOUSEFLY	Proto-Balto-Slavic	máušāˀ	mɑ́u̯ʃɑːˀ	муха	mˈuxa	muxˈa	2
 WE	Proto-Balto-Slavic	mes	mes	мы	mˈɨ	mˈɛs	2
@@ -37,6 +38,7 @@ EAGLE	Proto-Balto-Slavic	arélis	ɑrélis	орел	ɔrˈɛɫ	ɔrʲˈilʲ	4
 EIGHT	Proto-Balto-Slavic	aśtṓ	ɑsʲtóː	вӯсям	ʋˈysʲam	ɔstˈa	6
 FATHER	Proto-Balto-Slavic	atikus	ɑtikus	отець	ɔtˈɛʦʲ	ɔtˈɛʧ	2
 FIVE	Proto-Balto-Slavic	pénki	péŋki	пять	pjˈatʲ	pjˈaʧ	2
+THRESHOLD	Proto-Balto-Slavic	párˀgas	pɑ́rˀɡɑs	пориг	pˈɔrɪɦ	pɔrˈɔɦ	3
 SEVEN	Proto-Balto-Slavic	septín	septín	сїм	sʲˈim	sˈɛptɛn	6
 SIX	Proto-Balto-Slavic	šéš	ʃéʃ	шість	ʃˈisʲtʲ	ʃˈɛʃ	5
 SALT	Proto-Balto-Slavic	sāˀlis	sɑ́ːˀlis	сӯль	sˈylʲ	sˈalʲ	1
@@ -54,6 +56,7 @@ IRON	Proto-Balto-Slavic	gelēź-	ɡeleːzʲ	желїзо	ʒɛlʲˈizɔ	ʒˈɛlʲ
 EARTH	Proto-Balto-Slavic	źémē	zʲémeː	земля	zɛmlʲˈa	zˈɛmi	5
 WOMAN	Proto-Balto-Slavic	génāˀ	ɡénɑːˀ	жона	ʒɔnˈa	ʒɛnˈa	1
 WINTER	Proto-Balto-Slavic	źeimā́ˀ	zʲei̯mɑ́ːˀ	зима	zˈɪma	zɪmˈa	2
+GOLD	Proto-Balto-Slavic	źálˀta	zʲɑ́lˀtɑ	золото	zˈɔɫɔtɔ	zɔɫˈɔtɔ	2
 I	Proto-Slavic	(j)ãzъ	jɑ̌ːzŭ	я	jˈa	jˈaz	1
 APPLE	Proto-Slavic	àblъko	ɑˀblŭko	яблоко	jˈabɫɔkɔ	jˈabɔwkɔ	2
 BANK	Proto-Slavic	bȇrgъ	bêːrɡŭ	берег	bˈɛrɛɦ	bˈɛrʲyɦ	2
@@ -63,6 +66,7 @@ BROTHER	Proto-Slavic	bràtrъ	brɑˀtrŭ	брат	brˈat	brˈatɔr	2
 BEE	Proto-Slavic	bьčelà	bĭʧelɑˀ	пчола	pʧɔɫˈa	bʧɛɫˈa	2
 PERSON	Proto-Slavic	čelově̀kъ	ʧelovɛːˀkŭ	чоловік	ʧɔɫɔʋˈik	ʧɛɫɔʋˈik	1
 FOUR	Proto-Slavic	četỳre	ʧetɯ̌re	четыри	ʧɛtˈɨrɪ	ʧɛtˈɨrʲi	2
+ROAD	Proto-Slavic	dòrga	doˀrɡɑ	дорога	dˈɔrɔɦa	dɔrˈɔɦa	2
 RAIN	Proto-Slavic	dъ̀ščь	dŭ̌ʃʧĭ	додж	dˈɔʤ	dˈɔʃʧ	2
 ONE	Proto-Slavic	edìnъ	edǐnŭ	єден	jedˈɛn	ɔdˈɪn	3
 DEER	Proto-Slavic	elỳ	elɯˀ	олень	ˈɔɫɛnʲ	ɔlʲˈinʲ	5
@@ -71,6 +75,8 @@ NAME	Proto-Slavic	jь̏mę̄	jĭ̂mẽː	имня	ɪmnʲˈa	jɔmnʲˈa	2
 WING	Proto-Slavic	krīdlò	kriːdlǒ	крыло	krˈɨɫɔ	krɪɫˈɔ	3
 FLOWER	Proto-Slavic	kvě̑tъka	kvɛːtŭ̂kɑ	квітка	kʋˈitka	kʋˈitkɔ	1
 PEOPLE	Proto-Slavic	ľȗdьje	ʎûːdĭje	люде	lʲˈudɛ	lʲˈudʲji	3
+YOUNG	Proto-Slavic	moldъ̀jь	moldŭ̌jĭ	молодый	mɔɫɔdˈɤj	mɔɫˈɔdɤj	2
+FROST	Proto-Slavic	mòrzъ	moˀrzŭ	мороз	mˈɔrɔz	mɔrˈɔz	2
 BRAIN	Proto-Slavic	mȍzgъ	môzɡŭ	мозоґ	mˈɔzɔɡ	mˈyzɡ	2
 FOG	Proto-Slavic	mьglà	mĭɡlɑˀ	молга	mɔɦɫˈa	mɦɫˈa	1
 FINGERNAIL	Proto-Slavic	nȍgъtь	nôɡŭtĭ	нохоть	nˈɔxɔtʲ	nˈɔɦɔtʲ	1
@@ -78,7 +84,9 @@ FIRE	Proto-Slavic	ògňь	ǒɡɲĭ	огень	ɔɦˈɛnʲ	ˈyɦɔnʲ	4
 NUT	Proto-Slavic	orě̀xъ	orɛ̌ːxŭ	оріх	ɔrˈix	ɔrʲˈix	1
 EIGHT	Proto-Slavic	òsmь	ǒsmĭ	вӯсям	ʋˈysʲam	ˈysɛm	3
 ASH	Proto-Slavic	pȍpelъ	pôpelŭ	попіль	pˈɔpilʲ	pˈɔpyɫ	3
+THRESHOLD	Proto-Slavic	pòrgъ	poˀrɡŭ	пориг	pˈɔrɪɦ	pɔrˈɔɦ	3
 BIRD	Proto-Slavic	pъtãkъ	pŭtɑ̌ːkŭ	птах	ptˈax	ptˈak	1
+WEDNESDAY	Proto-Slavic	serdà	serdaˀ	середа	sˈɛrɛda	sɛrɛdˈa	2
 OLD	Proto-Slavic	sta̋rъjь	stɑˀrŭjĭ	старый	starˈɤj	stˈarɤj	2
 HAPPINESS	Proto-Slavic	sъčę̑stьje	sŭʧẽ̂ːstĭje	щастя	ʃʧˈasʲtʲa	sʲʧˈasʲtʲjɛ	4
 SUN	Proto-Slavic	sъ̏lnьce	sŭ̂lnĭʦe	сонце	sˈɔnʦɛ	sˈɔɫnʦɛ	1

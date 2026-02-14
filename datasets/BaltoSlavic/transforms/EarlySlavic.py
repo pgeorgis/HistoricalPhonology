@@ -321,6 +321,8 @@ def IvsicsLaw(word):
 def toProtoSlavic(word, regions=[], **kwargs):
     word.set_stage('Proto-Slavic', add_regions=regions)
     
+    # Regressive voicing assimilation
+    word.transform(SlavicRegressiveVoicingAssimilation, description='Regressive voicing assimilation')
     # /tl/ > /dl/
     word.sub('tl', 'dl')
 

@@ -304,6 +304,7 @@ def toRuthenian(word: Reflex, **kwargs) -> Reflex:
     word = word.loan_from(
         etyma=[
             "kvɛːtŭ̂kɑ",  # FLOWER
+            "mɑɡtis",  # POWER
         ],
         patterns=['ː'],
         repls=[''],

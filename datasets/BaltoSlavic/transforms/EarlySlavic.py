@@ -34,6 +34,7 @@ SLAVIC_DEVOICE_DICT = {
     'z':'z̥',
     'ʒ':'ʒ̊',
     'ʐ':'ʐ̊',
+    'ʑ':'ʑ̊',
     'ɣ':'x',
     'ʁ':'χ',
     # Modify standard devoice dict to devoice /ɦ/ to /x/ by default in Slavic instead of to /h/
@@ -50,6 +51,7 @@ SLAVIC_VOICING_DICT = {
     'f':'v',
     's':'z',
     'ʃ':'ʒ',
+    'ɕ':'ʑ',
 }
 
 SLAVIC_REGRESSIVE_DEVOICING_DICT = {

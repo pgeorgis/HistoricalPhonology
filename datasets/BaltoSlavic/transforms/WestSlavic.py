@@ -70,7 +70,7 @@ def toWestSlavic(word: Reflex, **kwargs) -> Reflex:
     # Fleeting vowel epenthesis to resolve illegal sequences  #^([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)+$
     word.set_rule(
         patterns=[
-            r'([^aæeɛiɨɪoɔusʲː̀́̂̌̆])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
+            r'([^aæeɛiɨɪoɔujwsʲː̀́̂̌̆])(ʲ?ː?)([mnɲ]ʲ?)(?=$)',
             r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?)?([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+)([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
             r'^(([^aæeɛiɨɪoɔũː̀́̂̌ʲ]ʲ?))([^aæeɛiɨɪoɔũː̀́̂̌ʲrlɫ]ʲ?)+$',
             r'^([ʧ]ʲ?)(([^ˈaæeɛiɨɪoɔũː̀́̂̌ʲr̩]ʲ?){2,})',
@@ -594,12 +594,13 @@ def toProtoLechiticSorbian(word: Reflex, **kwargs) -> Reflex:
         func=RegressivePalatalizationAssimilation,
         immediate=False,
         exception=[
-            r'[pbtdkɡ]ʲ[rv]ʲ',
+            r'[pbtdkɡ]ʲ[rvw]ʲ',
             r'[pbm]ʲ[^aæɑɐeɛəiɨɪoɔuʊʉjˈ]',
             r'[ɦxwŋʂʐ]ʲ',
             r'[td]ʲ[kɡ]',
             r'ʲvʲ',
-            r'([pbtdkɡ])ʲ([rl])',
+            r'([pbtdkɡ])ʲ([rʀl])',
+            r'[ʂʐ]ʲ',
         ], #'rʲ[tdʦʣ]'
         id='regressive palatalization assimilation',
         description='Regressive palatalization assimilation'
@@ -627,9 +628,33 @@ def toSorbian(word: Reflex, **kwargs) -> Reflex:
     # Stress fixed on first syllable
     word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
+    # /v/ > /w/
+    word.sub('v', 'w')
+
+    # /w/ epenthesis word initially before stressed /o, u/
+    word.sub('^(?=ˈ[ouy])', 'w', description='/w/ epenthesis word initially before stressed /o, u/')
+
     # Vowel denasalization
-    word.sub('[eɛ]̃', 'ɛ', description='Vowel denasalization: /ẽ/ > /æ/')
+    word.sub('æ̃', 'ɛ', description='Vowel denasalization: /æ̃/ > /e/')
     word.sub('õː?', 'u', description='Vowel denasalization: /õ/ > /u/')
+
+    # Strong yers /ĭ, ŭ/ > /e, ∅/
+    # type='ALL' because weak yers were already lost
+    word.transform(TransformYers, strong_back='', strong_front='e', type='ALL', description='Strong yers /ĭ, ŭ/ > /e, ∅/')
+
+    # Long yat reflex /ɛː/ > /i̯e/
+    word.sub('ɛː', 'i̯e', description='Long yat reflex /ɛː/ > /i̯e/')
+    # /e/ > /ɛ/
+    word.sub(r'(?<!i̯)e', 'ɛ', description='/e/ > /ɛ/')
+    # /i̯e/ > /e/
+    word.sub('i̯e', 'e')
+
+    # Syllabic /l̩/ > /ɔw, wu/
+    word.multisub(
+        patterns=["ˈl̩", "l̩"],
+        repls=["ˈɔw", "wu"],
+        description='Syllabic /l̩/ > /ɔw, wu/'
+    )
 
     # Short /o/ > /ɔ/
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
@@ -640,25 +665,52 @@ def toSorbian(word: Reflex, **kwargs) -> Reflex:
     # Final obstruent devoicing
     word.set_rule(func=SlavicFinalObstruentDevoicing, phones=['b', 'd', 'ɡ', 'v', 'z', 'ʒ', 'ɦ', 'ʣ', 'ʤ', 'ʥ'], devoice_dict=word.devoice_dict, id='final devoicing', description='Final obstruent devoicing')
 
-    # Chain shift:
     # Non-palatalized /l/ > /ɫ/ > /w/
-    # Palatalized /lʲ, ʎ/ > /l/
     word.sub('l(?!ʲ)', 'w', description='Non-palatalized /l/ > /ɫ/ > /w/')
-    word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
+
+    # /sʲ, zʲ/ merged with /s, z/
+    word.modify_rule(id='regressive palatalization assimilation', add_exceptions=['[sz]ʲ'])
+    word.multisub(
+        patterns=['sʲj?', 'zʲj?',],
+        repls=['s', 'z'],
+        description='/sʲ, zʲ/ merged with /s, z/'
+    )
 
     # /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/
     word.multisub(
-        patterns=['tʲj?', 'dʲj?', 'sʲj?', 'zʲj?', 'nʲj?'],
-        repls=['ʨ', 'ʥ', 'ɕ', 'ʑ', 'ɲ'],
-        description='Palatal assibilation: /tʲ, dʲ, sʲ, zʲ, nʲ/ > /ʨ, ʥ, ɕ, ʑ, ɲ/'
+        patterns=['tʲj?', 'dʲj?', 'nʲj?'],
+        repls=['ʨ', 'ʥ', 'ɲ'],
+        description='Palatal assibilation: /tʲ, dʲ, nʲ/ > /ʨ, ʥ, ɲ/'
     )
 
     # Loss of palatalization except before /i, e, j/
-    word.sub('ʲ(?!ˈ?[ieɛj])', '', description='Loss of palatalization except before front vowels')
+    word.sub('ʲ(?!ˈ?[iɪeɛæj])', '', description='Loss of palatalization except before front vowels')
+
+    # /rʲ/ > /r̝̊/ after voiceless obstruents
+    word.multisub(
+        patterns=[
+            r'(?<=[ptkf])rʲ',
+            #r'(?<=[bdɡɦ])rʲ'
+        ],
+        repls=[
+            'r̝̊',
+            #'r̝'
+        ],
+        description='/rʲ/ > /r̝̊/ after voiceless obstruents'
+    )
+
+    # Velars /k, ɡ/ become palatalized before /i~ɨ/, causes /ɨ/ > /i/
+    word.sub(r'([kɡ])(ˈ)?[iɨ]', r'\1ʲ\2i', description='Velars become palatalized before /i~ɨ/, causes /ɨ/ > /i/')
 
     # Loss of vowel length distinctions
     word.sub('ː', '', description='Loss of vowel length distinctions')
-
+    
+    # /e, o/ merge with /ɛ, ɔ/ in unstressed syllables
+    word.multisub(
+        patterns=['(?<!ˈ)e', '(?<!ˈ)o'],
+        repls=['ɛ', 'ɔ'],
+        description='/e, o/ merge with /ɛ, ɔ/ in unstressed syllables'
+    )
     return word
 
 def toUpperSorbian(word: Reflex, **kwargs) -> Reflex:
@@ -667,21 +719,20 @@ def toUpperSorbian(word: Reflex, **kwargs) -> Reflex:
     # /ɨ/ > /ɪ/
     word.sub('ɨ', 'ɪ')
 
-    # /ɛ/ > /e/ after palatalized consonants
-    word.sub(rf'(?<=[ʲʨʥɕʑɲ])(ˈ)?ɛ', r'\1e', description='/ɛ/ > /e/ after palatalized consonants')
+    # Palatalized /lʲ, ʎ/ > /l/
+    word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
+    
+    # /r̝̊/ > /ʃ/
+    word.sub('r̝̊', 'ʃ')
 
     # /ɡ/ > /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')
 
+    # /ɲ/ depalatalizes to /jn/ in word-final position
+    word.sub('ɲ$', 'jn', description='/ɲ/ depalatalizes to /jn/ in word-final position')
+
     # /r/ > /ʀ/
     word.sub('r', 'ʀ')
-
-    # /v, vʲ/ > /β, ɥ/
-    word.multisub(
-        patterns=['v', '[vβw]ʲ'],
-        repls=['w', 'ɥ'],
-        description='/v, vʲ/ > /w, ɥ/'
-    )
 
     return word
 
@@ -689,21 +740,45 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Lower Sorbian')
 
     # Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o
-    #word.sub(r'ɛː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
-    word.sub(r'eː?([tdszʦrln])(?!ʲ)', r'o\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: e > o')
+    #word.sub(r'eː?([tdszʦrln])(?!ʲ)', r'a\1', description='Ablaut of vowels before hard (non-palatalized) alveolar consonants: ě > a')
+    word.sub(r'ˈɛː?([tdszʦrln])(?!ʲ)', r'ˈa\1', description='Ablaut of stressed vowels before hard (non-palatalized) alveolar consonants: e > a')
+
+    # Palatalized /lʲ, ʎ/ > /l/
+    word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
+    
+    # /r̝/ > /ɕ/
+    word.sub('r̝̊', 'ɕ')
 
     # /o/ merged with /ɔ/
     word.sub('o', 'ɔ', description='/o/ merged with /ɔ/')
 
-    # Loss of initial /v/ before rounded vowels
-    word.sub(r'^v(?=ˈ?[oɔu])', '', description='Loss of initial /v/ before rounded vowels')
+    # Loss of initial /w/ before rounded vowels
+    word.sub(r'^w(?=ˈ?[oɔu])', '', description='Loss of initial /w/ before rounded vowels')
+    # /w/ lost in onset before another consonant
+    word.sub_syl(f'^w(?=[{CONSONANTS}])', '', description='/w/ lost in onset before another consonant')
 
     # /ʨ, ʥ/ merged with /ɕ, ʑ/
     word.multisub(
         patterns=['ʨ', 'ʥ'],
         repls=['ɕ', 'ʑ'],
+        exception=['ɕɕ', 'ʑʑ'],
         description='/ʨ, ʥ/ merged with /ɕ, ʑ/'
     )
+    
+    # /ʧ/ > /ʦ/
+    word.sub('ʧ', 'ʦ')
+
+    # /ʧ, ʃ, ʒ/ > /ʈ͡ʂ, ʂ, ʐ/
+    word.multisub(
+        patterns=['ʧ', 'ʃ', 'ʒ'],
+        repls=['ʈ͡ʂ', 'ʂ', 'ʐ'],
+        description='/ʧ, ʃ, ʒ/ > /ʈ͡ʂ, ʂ, ʐ/'
+    )
+    
+    # /i/ > /ɨ/ after hard consonants
+    word.sub(r'((ʈ͡ʂ|[ʂʐʦ])ˈ?)i', r'\1ɨ', description='/i/ > /ɨ/ after hard consonants')
+    # /e/ > /ɛ/ after hard consonants
+    word.sub(r'((ʈ͡ʂ|[ʂʐʦ])ˈ?)e', r'\1ɛ', description='/e/ > /ɛ/ after hard consonants')
 
     return word
 
@@ -897,11 +972,21 @@ def toKashubian(word: Reflex, **kwargs) -> Reflex:
     # /sr/ > /str/
     word.sub(fr's(ʲ)r(?=ʲ?ˈ?[{VOWELS}])', r's\1tr', description='/sr/ > /str/')
 
+    # Labial Cʲ > Cj
+    word.multisub(
+        patterns=['(?<=[pbfvm])ʲ(?!$|ˈ?i)', '(?<=[pbfvm])ʲ'],
+        repls=['j', ''],
+        description='Labial Cʲ > Cj~C'
+    )
+
     # /ɨ/ merged with /i/
     word.sub('ɨ', 'i', description='/ɨ/ merged with /i/')
 
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
+
+    # /æ̃/ > /ã/
+    word.sub('æ̃', 'ã')
 
     # /rʲ/ > /r̝/
     word.sub('rʲ', 'r̝')
@@ -914,11 +999,11 @@ def toKashubian(word: Reflex, **kwargs) -> Reflex:
     )
     
     # /ɛ/ > /e/ after palatalized consonants
-    word.sub(r'(?<=ʲ)(ˈ)?ɛ', r'\1e', description='/ɛ/ > /e/ after palatalized consonants')
+    word.sub(r'(?<=[ʲj])(ˈ)?ɛ', r'\1e', description='/ɛ/ > /e/ after palatalized consonants')
 
     # /e, o/ > /ɛ, ɔ/
     # /e/ remains after palatalized consonants
-    word.sub(r'(?<![ʲˈ])(ˈ)?e', r'\1ɛ', description='/e/ > /ɛ/ after non-palatalized consonants')
+    word.sub(r'(?<![jʲˈ])(ˈ)?e', r'\1ɛ', description='/e/ > /ɛ/ after non-palatalized consonants')
     word.sub(r'(ˈ)?o(?!̃)', r'\1ɔ', description='/o/ > /ɔ/')
     
     # Loss of palatalization /lʲ, zʲ/ > /l, z/

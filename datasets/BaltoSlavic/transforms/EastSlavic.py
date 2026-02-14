@@ -238,7 +238,7 @@ def toRussian(word: Reflex, **kwargs) -> Reflex:
     word.sub('ʧʲ?', 'ʨ', description='/ʧ/ becomes soft /ʨ/')
 
     # /s(ʲ)ʨ/ > /ɕː/
-    word.sub('sʲ?ʨ', 'ɕː', description='/s(ʲ)ʨ/ > /ɕː/')
+    word.sub('([sʃʂ]ʲ?)ʨ', 'ɕː', description='/sʨ~ʃʨ/ > /ɕː/')
 
     # /æ/ backed to /a/ if not surrounded by palatals on both sides
     word.set_rule(
@@ -299,6 +299,9 @@ def toRuthenian(word: Reflex, **kwargs) -> Reflex:
         ]
     )
     word.set_rule(patterns=[r'([ʦʣszʃʒ])([^aæɑɐeɛəiɨɪoɔuʊʉˈ̀́̂̌ː̃̆]ʲ|ɲʎjʃʒɕʑʨʥcɟ)'], repls=[r'\1ʲ\2'], id='Ruthenian regressive palatalization assimilation', description='Sibilants also become palatalized regressively')
+
+    # /sʧ/ > /ʃʧ/
+    word.sub('s(ʲ?)ʧ', r'ʃ\1ʧ', description='/sʧ/ > /ʃʧ/')
 
     # Borrowings from Polish
     word = word.loan_from(
@@ -545,7 +548,6 @@ def toUkrainian(word: Reflex, **kwargs) -> Reflex:
         priority=0,
         description='Palatalization before /i/'
     )
-    word.set_rule(patterns=['sʲʧ'], repls=['ʃʧ'], description='Palatal assimilation: /sʲʧ/ > /ʃʧ/')
 
     # Voiced sounds do not assimilate to voiceless sounds (as in Russian and Belarusian), i.e. C[+voice]C[-voice] > C[+voice]C[-voice] (stays unchanged)
     # whereas it would have been C[-voice]C[-voice], as in the rest of Slavic

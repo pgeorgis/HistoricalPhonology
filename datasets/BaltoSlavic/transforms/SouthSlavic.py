@@ -162,6 +162,9 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
     # Liquid metathesis of strong yers: CYLC > CLYC
     word.sub(rf'([{OBSTRUENTS}]ʲ?)(ˈ?([ɪʊ]|[iu]̆))([rlɫ]ʲ?)([^{VOWELS}̃])', r'\1\4\2\5', description='Liquid metathesis of strong yers: CYLC > CLYC')
 
+    # /ʃʧ/ > /ʃt/
+    word.sub('ʃʧ', 'ʃt', description='/ʃʧ/ > /ʃt/')
+
     if word.in_region(Bulgaria) and not word.in_region(Macedonia):
         # /c/ > /ʧ/ > /ʃt/
         word.sub('c', 'ʃt', description='/c/ > /ʧ/ > /ʃt/')
@@ -820,8 +823,8 @@ def toChakavian(word: Reflex, **kwargs) -> Reflex:
 
 def toNeoShtokavian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Štokavian')
-    # /ʧt/ > /ʃt/
-    word.sub('ʧt', 'ʃt')
+    # /ʧt, ʃʧ/ > /ʃt/
+    word.sub('ʧt|ʃʧ', 'ʃt', description='/ʧt, ʃʧ/ > /ʃt/')
 
     # /c/ > /ʨ/
     word.sub('c', 'ʨ')

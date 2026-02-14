@@ -166,10 +166,10 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
     word.sub('ɡʲ?', 'ɣ', description='/ɡ/ > /ɣ/')
     word.sub('ɣ', 'ɦ', description='/ɣ/ > /ɦ/')
     
-    # /sʧ/ > /st/
+    # /sʧ, ʃʧ/ > /stʲ, ʃtʲ/
     # e.g. CZ <štěstí>, SK <šťastie>
     # uncertain whether it occurs together or separately in each
-    word.sub(r's(ʲ)?ʧʲ?', r's\1tʲ', description='/sʧ/ > /stʲ/', uncertain=True)
+    word.sub(r'([sʃ]ʲ?)ʧʲ?', r'\1tʲ', description='/sʧ, ʃʧ/ > /stʲ, ʃtʲ/')
 
     # /sr/ > /str/
     word.sub(fr'sr(?=ʲ?ˈ?[{VOWELS}])', 'str', description='/sr/ > /str/')
@@ -345,7 +345,7 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     # Palatalization lost before non-palatalized consonants
     word.sub(rf'ʲ(?![cɟɲʎj]|.ʲ|$|ˈ?[{VOWELS}])', r'', description='Palatalization lost before non-palatalized consonants')
     # Palatalization lost after non-palatalized consonants
-    word.sub(rf'([^cɟɲʎjʲ{VOWELS}̃ː].)ʲ(?!ˈ?[iæɛ])', r'\1', description='Palatalization lost after non-palatalized consonants')
+    word.sub(rf'([^cɟɲʎʃʒjʲ{VOWELS}̃ː].)ʲ(?!ˈ?[iæɛ])', r'\1', description='Palatalization lost after non-palatalized consonants')
 
     # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
     word.multisub(
@@ -403,6 +403,7 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     word.multisub(
         patterns=['ʲ', rf'([{CONSONANTS}])c'],
         repls=['', r'\1t'],
+        exception=['ʃt'],
         description='Loss of palatalization elsewhere'
     )
     # /mʎ/ > /mɲ/
@@ -725,6 +726,9 @@ def toUpperSorbian(word: Reflex, **kwargs) -> Reflex:
     # /r̝̊/ > /ʃ/
     word.sub('r̝̊', 'ʃ')
 
+    # /ʃʧ/ > /ʃʨ/
+    word.sub('ʃʧ', 'ʃʨ')
+
     # /ɡ/ > /ɦ/
     word.sub('ɡʲ?', 'ɦ', description='/ɡ/ > /ɦ/')
 
@@ -764,6 +768,9 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
         exception=['ɕɕ', 'ʑʑ'],
         description='/ʨ, ʥ/ merged with /ɕ, ʑ/'
     )
+    
+    # /ʃʧ/ > /ɕʨ/
+    word.sub('ʃʧ', 'ɕʨ')
     
     # /ʧ/ > /ʦ/
     word.sub('ʧ', 'ʦ')

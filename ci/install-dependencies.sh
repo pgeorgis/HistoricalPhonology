@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -eou pipefail
 
-# for macOS and Alpine, only install python3.12 and gfortran
+# for macOS and Alpine, only install python3.14 and gfortran
 OS_TYPE=$(uname -s)
 if [ "$OS_TYPE" == "Darwin" ]; then
     brew install python@3.14 gfortran

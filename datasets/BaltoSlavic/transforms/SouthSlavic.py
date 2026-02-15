@@ -11,7 +11,7 @@ from transforms.regions import (Bulgaria, Croatia, Macedonia, NorthwestCroatia,
 
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, DEFINITE_TAG,
                                 OBSTRUENTS, PLOSIVES, SONORANTS, VERB_TAG,
-                                VOICED_CONSONANTS, VOWELS)
+                                VOICED_CONSONANTS, VOWELS, PREPOSITION_TAG)
 from histphon.reconstruction import Dialect, Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import shiftAccent, shiftStress
 
@@ -454,6 +454,10 @@ def developNeoCircumflex(word: Reflex) -> Reflex:
 
 def toSouthwestSlavic(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Southwest Slavic')
+    
+    # Prepositions lose pitch accent
+    if word.is_pos(PREPOSITION_TAG):
+        word.sub('[̂̌]', '', description='Prepositions lose pitch accent')
 
     # /ɯ/ > /ɨ/ > /i/
     word.sub('[ɯɨ]', 'i', description='/ɯ/ > /ɨ/ > /i/')

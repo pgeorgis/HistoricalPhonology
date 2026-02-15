@@ -719,6 +719,13 @@ def toSorbian(word: Reflex, **kwargs) -> Reflex:
     # Short /o/ > /ɔ/
     word.sub('o(?!ː)', 'ɔ', description='Short /o/ > /ɔ/')
 
+    # /ʦ, ʣ/ harden
+    word.multisub(
+        patterns=['ʦʲ', 'ʣʲ', r'([ʦʣ]ˈ?)i'],
+        repls=['ʦ', 'ʣ', r'\1ɨ'],
+        description='/ʦ, ʣ/ harden'
+    )
+
     # /ʣ/ merged with /z/
     word.sub('ʣ', 'z', description='/ʣ/ merged with /z/')
 
@@ -899,8 +906,12 @@ def toLechitic(word: Reflex, **kwargs) -> Reflex:
     # /sʧ/ > /ʃʧ/
     word.sub('sʧ', 'ʃʧ')
 
-    # /ʦʲ/ > /ʦ/
-    word.sub('ʦʲ', 'ʦ', description='/ʦʲ/ hardens to /ʦ/', uncertain=True)
+    # /ʦ, ʣ/ harden
+    word.multisub(
+        patterns=['ʦʲ', 'ʣʲ', r'([ʦʣ]ˈ?)i'],
+        repls=['ʦ', 'ʣ', r'\1ɨ'],
+        description='/ʦ, ʣ/ harden'
+    )
 
     word.sub('l(?!ʲ)', 'ɫ', description='/l/ > /ɫ/')
 
@@ -1027,9 +1038,17 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     word.sub('e', 'ɛ', description='/e/ > /ɛ/')
     word.sub('o', 'ɔ', description='/o/ > /ɔ/')
 
+    # Nasal vowel added (since Middle Polish) due to the preceding /m-/
+    word.add_irregularity(
+        etyma=['meɟǐ'],
+        patterns=['ɛ'],
+        repls=['ɛ̃'],
+        description='Nasal vowel added due to the preceding /m-/'
+    )
+
     # Ṽ(C) > /VNC, Vw̃(C)/
     word.sub('̃(?=[pbfv])', 'm', description='ṼC > VNC')
-    word.sub('̃(?=[tdʈʦ])', 'n', description='ṼC > VNC')
+    word.sub('̃(?=[tdʈʦʣ])', 'n', description='ṼC > VNC')
     word.sub('̃(?=[ɕʑ]?[ʨʥ])', 'ɲ', description='ṼC > VNC')
     word.sub('̃(?=[kɡx])', 'ŋ', description='ṼC > VNC')
     word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ > Vw̃')

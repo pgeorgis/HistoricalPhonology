@@ -142,7 +142,7 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
             'ʲj',
             r'(?<=[tdnlr])ʲ(?!ˈ[ɑɔouʊɯ])',
             r'(?<![tdnlr])ʲ',
-            r'([^ɑɔouʊɯ̃]̃?)c$',
+            r'(̃)c$',
         ],
         repls=['ʲ', '', '', r'\1t'],
         description='Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/ before back vowels'

@@ -1,9 +1,9 @@
-Proto-Balto-Slavic > Czech: 40.6% [52/128]
+Proto-Balto-Slavic > Czech: 39.4% [52/132]
 Average 10.7 innovations
 
-Czech phones: 33 consonants, 16 vowels
+Czech phones: 33 consonants, 17 vowels
 Consonants: b, b̥, c, d, d̥, f, j, k, l, l̩, m, m̩, n, p, r, r̝, r̝̊, r̩, s, t, v, x, z, z̥, ɦ, ɲ, ʃ, ʒ, ʒ̊, ʦ, ʧ, ˈl̩, ˈr̩
-Vowels: a, iː, o, ɛ, ɛː, ɪ, ˈa, ˈaː, ˈiː, ˈo, ˈou̯, ˈu, ˈuː, ˈɛ, ˈɛː, ˈɪ
+Vowels: a, iː, o, ou̯, ɛ, ɛː, ɪ, ˈa, ˈaː, ˈiː, ˈo, ˈou̯, ˈu, ˈuː, ˈɛ, ˈɛː, ˈɪ
 
 <Proto-Balto-Slavic "BEAVER": /bébrus/ <bébrus>
 	>Czech: */bjˈɛbr̩/ - /bˈobr̩/ <bobr> [-2]
@@ -214,13 +214,14 @@ duktɛ̂ː > dukɛ̂ː	/kt, ɡd/ > /k, ɡ/
 dukɛ̂ː > ducɛ̂ː	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
 ducɛ̂ː > dŭcɛ̂ː	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 STAGE 2: WEST SLAVIC
-dŭcɛ̂ː > dŭʦɛ̂ː	/c/ > /ʦ/
+dŭcɛ̂ː > dŭʦʲɛ̂ː	/c/ > /ʦʲ/
 STAGE 3: PROTO-CZECH-SLOVAK
-dŭʦɛ̂ː > dŭ̂ʦɛː	All pitch accents shift to first syllable
+dŭʦʲɛ̂ː > dŭ̂ʦʲɛː	All pitch accents shift to first syllable
 STAGE 4: OLD CZECH
-dŭ̂ʦɛː > dʦɛ̂ː	Loss of weak yers /ĭ, ŭ/ > ∅
-dʦɛ̂ː > ʦɛ̂ː	/tʦ, dʦ/ > /ʦ/
-ʦɛ̂ː > ʦˈɛː	Pitch accent becomes stress accent
+dŭ̂ʦʲɛː > dʦʲɛ̂ː	Loss of weak yers /ĭ, ŭ/ > ∅
+dʦʲɛ̂ː > ʦʲɛ̂ː	/tʦ, dʦ/ > /ʦ/
+ʦʲɛ̂ː > ʦʲˈɛː	Pitch accent becomes stress accent
+ʦʲˈɛː > ʦˈɛː	Loss of palatalization elsewhere
 STAGE 5: MODERN CZECH
 ʦˈɛː > ʦˈɛ	Reflex of yat /ɛː/ > /ɛ/
 ʦˈɛ		Final form
@@ -726,6 +727,26 @@ STAGE 4: MODERN CZECH
 lˈed̥ > lˈɛd̥	/e, æ/ > /ɛ/
 lˈɛd̥		Final form
 
+<Proto-Balto-Slavic "LIE": /léɡtei̯/ <légtei>
+	>Czech: */lˈɛʦ/ - /lˈɛɦnou̯t/ <lehnout> [-6]
+léɡtei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+léɡtei̯ > léktei̯	Regressive voicing assimilation
+léktei̯ > lêktei̯	Non-acuted accented syllables acquire falling pitch
+lêktei̯ > lêkei̯	/kt, ɡd/ > /k, ɡ/
+lêkei̯ > lêcei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+lêcei̯ > lêci	/ei̯/ > /i/
+STAGE 2: WEST SLAVIC
+lêci > lʲêci	West Slavic palatalization before front vowels
+lʲêci > lʲêʦʲi	/c/ > /ʦʲ/
+lʲêʦʲi > lʲêʦʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: OLD CZECH
+lʲêʦʲ > lʲˈeʦʲ	Pitch accent becomes stress accent
+lʲˈeʦʲ > lˈeʦ	Loss of palatalization elsewhere
+STAGE 4: MODERN CZECH
+lˈeʦ > lˈɛʦ	/e, æ/ > /ɛ/
+lˈɛʦ		Final form
+
 <Proto-Balto-Slavic "PEOPLE": /ljɑ́u̯dis/ <ljáudis>
 	>Czech: */ljˈɛɟ/ - /lˈɪdɛː/ <lidé> [-4]
 ljɑ́u̯dis		Etymon
@@ -755,11 +776,12 @@ meɟaˀ > meɟa	Acute lost in unaccented syllables
 meɟa > mêɟa	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
 mêɟa > mʲêɟa	West Slavic palatalization before front vowels
-mʲêɟa > mʲêʣa	/ɟ/ > /ʣ/
+mʲêɟa > mʲêʣʲa	/ɟ/ > /ʣʲ/
 STAGE 3: OLD CZECH
-mʲêʣa > mʲˈeʣa	Pitch accent becomes stress accent
-mʲˈeʣa > mjˈeʣa	Labial Cʲ > Cj~C
-mjˈeʣa > mjˈeza	/ʣ/ merged with /z/
+mʲêʣʲa > mʲˈeʣʲa	Pitch accent becomes stress accent
+mʲˈeʣʲa > mjˈeʣʲa	Labial Cʲ > Cj~C
+mjˈeʣʲa > mjˈezʲa	/ʣ/ merged with /z/
+mjˈezʲa > mjˈeza	Loss of palatalization elsewhere
 STAGE 4: MODERN CZECH
 mjˈeza > mjˈɛza	/e, æ/ > /ɛ/
 mjˈɛza		Final form
@@ -987,7 +1009,7 @@ mˈuʒ > mˈuʒ̊	Final obstruent devoicing
 mˈuʒ̊		Final form
 
 <Proto-Balto-Slavic "POWER": /mɑɡtis/ <magtis>
-	>Czech: /mˈoʦ/ <moc> (10 changes)
+	>Czech: /mˈoʦ/ <moc> (11 changes)
 mɑɡtis		Etymon
 STAGE 1: PROTO-SLAVIC
 mɑɡtis > mɑktis	Regressive voicing assimilation
@@ -998,10 +1020,11 @@ mocis > moci	Loss of nominal/adjectival /-s/ suffix
 moci > mocĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 mocĭ > môcĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
-môcĭ > môʦĭ	/c/ > /ʦ/
+môcĭ > môʦʲĭ	/c/ > /ʦʲ/
 STAGE 3: OLD CZECH
-môʦĭ > môʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-môʦ > mˈoʦ	Pitch accent becomes stress accent
+môʦʲĭ > môʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+môʦʲ > mˈoʦʲ	Pitch accent becomes stress accent
+mˈoʦʲ > mˈoʦ	Loss of palatalization elsewhere
 mˈoʦ		Final form
 
 <Proto-Balto-Slavic "HOUSEFLY": /mɑ́u̯ʃɑːˀ/ <máušāˀ>
@@ -1097,7 +1120,7 @@ nǒɦa > nˈoɦa	Pitch accent becomes stress accent
 nˈoɦa		Final form
 
 <Proto-Balto-Slavic "NIGHT": /nɑ́ktis/ <náktis>
-	>Czech: /nˈoʦ/ <noc> (9 changes)
+	>Czech: /nˈoʦ/ <noc> (10 changes)
 nɑ́ktis		Etymon
 STAGE 1: PROTO-SLAVIC
 nɑ́ktis > nóktis	Short /ɑ/ > /o/
@@ -1107,10 +1130,11 @@ nôkis > nôcis	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, 
 nôcis > nôci	Loss of nominal/adjectival /-s/ suffix
 nôci > nôcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 STAGE 2: WEST SLAVIC
-nôcĭ > nôʦĭ	/c/ > /ʦ/
+nôcĭ > nôʦʲĭ	/c/ > /ʦʲ/
 STAGE 3: OLD CZECH
-nôʦĭ > nôʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-nôʦ > nˈoʦ	Pitch accent becomes stress accent
+nôʦʲĭ > nôʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+nôʦʲ > nˈoʦʲ	Pitch accent becomes stress accent
+nˈoʦʲ > nˈoʦ	Loss of palatalization elsewhere
 nˈoʦ		Final form
 
 <Proto-Balto-Slavic "FINGERNAIL": /nɑ́ɡɑs/ <nágas>
@@ -1156,6 +1180,27 @@ jǎɦa > jǎːɦa	Old acute accent lengthened in mono- and disyllabic words
 jǎːɦa > jˈaːɦa	Pitch accent becomes stress accent
 jˈaːɦa		Final form
 
+<Proto-Balto-Slavic "OVEN": /péktis/ <péktis>
+	>Czech: */pjˈɛʦ/ - /pˈɛʦ/ <pec> [-1]
+péktis		Etymon
+STAGE 1: PROTO-SLAVIC
+péktis > pêktis	Non-acuted accented syllables acquire falling pitch
+pêktis > pêkis	/kt, ɡd/ > /k, ɡ/
+pêkis > pêcis	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+pêcis > pêci	Loss of nominal/adjectival /-s/ suffix
+pêci > pêcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: WEST SLAVIC
+pêcĭ > pʲêcĭ	West Slavic palatalization before front vowels
+pʲêcĭ > pʲêʦʲĭ	/c/ > /ʦʲ/
+STAGE 3: OLD CZECH
+pʲêʦʲĭ > pʲêʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+pʲêʦʲ > pʲˈeʦʲ	Pitch accent becomes stress accent
+pʲˈeʦʲ > pjˈeʦʲ	Labial Cʲ > Cj~C
+pjˈeʦʲ > pjˈeʦ	Loss of palatalization elsewhere
+STAGE 4: MODERN CZECH
+pjˈeʦ > pjˈɛʦ	/e, æ/ > /ɛ/
+pjˈɛʦ		Final form
+
 <Proto-Balto-Slavic "FIVE": /péŋki/ <pénki>
 	>Czech: */pjˈɛʦ/ - /pjˈɛt/ <pět> [-1]
 péŋki		Etymon
@@ -1166,15 +1211,16 @@ pêŋci > pêŋcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 pêŋcĭ > pẽ̂ːcĭ	Vowels nasalized before NC syllable coda
 STAGE 2: WEST SLAVIC
 pẽ̂ːcĭ > pʲẽ̂ːcĭ	West Slavic palatalization before front vowels
-pʲẽ̂ːcĭ > pʲẽ̂ːʦĭ	/c/ > /ʦ/
-pʲẽ̂ːʦĭ > pʲæ̃̂ːʦĭ	Proto-Slavic <*ę> /ẽ/ > /æ̃/
+pʲẽ̂ːcĭ > pʲẽ̂ːʦʲĭ	/c/ > /ʦʲ/
+pʲẽ̂ːʦʲĭ > pʲæ̃̂ːʦʲĭ	Proto-Slavic <*ę> /ẽ/ > /æ̃/
 STAGE 3: PROTO-CZECH-SLOVAK
-pʲæ̃̂ːʦĭ > pʲæ̂ːʦĭ	Vowel denasalization: /æ̃/ > /æ/
+pʲæ̃̂ːʦʲĭ > pʲæ̂ːʦʲĭ	Vowel denasalization: /æ̃/ > /æ/
 STAGE 4: OLD CZECH
-pʲæ̂ːʦĭ > pʲæ̂ʦĭ	Circumflex and short accented vowels shortened
-pʲæ̂ʦĭ > pʲæ̂ʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-pʲæ̂ʦ > pʲˈæʦ	Pitch accent becomes stress accent
-pʲˈæʦ > pjˈæʦ	Labial Cʲ > Cj~C
+pʲæ̂ːʦʲĭ > pʲæ̂ʦʲĭ	Circumflex and short accented vowels shortened
+pʲæ̂ʦʲĭ > pʲæ̂ʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+pʲæ̂ʦʲ > pʲˈæʦʲ	Pitch accent becomes stress accent
+pʲˈæʦʲ > pjˈæʦʲ	Labial Cʲ > Cj~C
+pjˈæʦʲ > pjˈæʦ	Loss of palatalization elsewhere
 STAGE 5: MODERN CZECH
 pjˈæʦ > pjˈɛʦ	/e, æ/ > /ɛ/
 pjˈɛʦ		Final form
@@ -1340,6 +1386,25 @@ rˈʊ̯oɦ > rˈʊ̯ox	Final obstruent devoicing
 STAGE 4: MODERN CZECH
 rˈʊ̯ox > rˈuːx	Monophthongization: /ʊ̯o/ > /uː/
 rˈuːx		Final form
+
+<Proto-Balto-Slavic "CUT": /sektei̯/ <sektei>
+	>Czech: */sˈɛʦ/ - /sˈiːʦt/ <síct> [-3]
+sektei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+sektei̯ > sekei̯	/kt, ɡd/ > /k, ɡ/
+sekei̯ > secei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+secei̯ > seci	/ei̯/ > /i/
+seci > sêci	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+sêci > sʲêci	West Slavic palatalization before front vowels
+sʲêci > sʲêʦʲi	/c/ > /ʦʲ/
+sʲêʦʲi > sʲêʦʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: OLD CZECH
+sʲêʦʲ > sʲˈeʦʲ	Pitch accent becomes stress accent
+sʲˈeʦʲ > sˈeʦ	Loss of palatalization elsewhere
+STAGE 4: MODERN CZECH
+sˈeʦ > sˈɛʦ	/e, æ/ > /ɛ/
+sˈɛʦ		Final form
 
 <Proto-Balto-Slavic "SEVEN": /septín/ <septín>
 	>Czech: */sˈɛptɛn/ - /sˈɛdm̩/ <sedm> [-4]
@@ -1668,6 +1733,25 @@ tʲˈix > cˈix	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/ befo
 STAGE 4: MODERN CZECH
 cˈix > cˈɪx	Short /i/ > /ɪ/
 cˈɪx		Final form
+
+<Proto-Balto-Slavic "FLOW": /tektei̯/ <tektei>
+	>Czech: */tˈɛʦ/ - /tˈɛʦt/ <téct> [-1]
+tektei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+tektei̯ > tekei̯	/kt, ɡd/ > /k, ɡ/
+tekei̯ > tecei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+tecei̯ > teci	/ei̯/ > /i/
+teci > têci	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+têci > tʲêci	West Slavic palatalization before front vowels
+tʲêci > tʲêʦʲi	/c/ > /ʦʲ/
+tʲêʦʲi > tʲêʦʲ	Loss of final /i/ on verbal infinitives
+STAGE 3: OLD CZECH
+tʲêʦʲ > tʲˈeʦʲ	Pitch accent becomes stress accent
+tʲˈeʦʲ > tˈeʦ	Loss of palatalization elsewhere
+STAGE 4: MODERN CZECH
+tˈeʦ > tˈɛʦ	/e, æ/ > /ɛ/
+tˈɛʦ		Final form
 
 <Proto-Balto-Slavic "THREE": /tríjes/ <tríjes>
 	>Czech: */tˈr̩iː/ - /tr̝̊ˈɪ/ <tři> [-5]
@@ -2231,14 +2315,15 @@ oticu > otĭcŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 otĭcŭ > otĭ̂cŭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
 otĭ̂cŭ > otʲĭ̂cŭ	West Slavic palatalization before front vowels
-otʲĭ̂cŭ > otʲĭ̂ʦŭ	/c/ > /ʦ/
+otʲĭ̂cŭ > otʲĭ̂ʦʲŭ	/c/ > /ʦʲ/
 STAGE 3: PROTO-CZECH-SLOVAK
-otʲĭ̂ʦŭ > ôtʲĭʦŭ	All pitch accents shift to first syllable
+otʲĭ̂ʦʲŭ > ôtʲĭʦʲŭ	All pitch accents shift to first syllable
 STAGE 4: OLD CZECH
-ôtʲĭʦŭ > ôtʲĭʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-ôtʲĭʦ > ôtʲʦ	Strong yers /ĭ, ŭ/ deleted
-ôtʲʦ > ôʦ	/tʦ, dʦ/ > /ʦ/
-ôʦ > ˈoʦ	Pitch accent becomes stress accent
+ôtʲĭʦʲŭ > ôtʲĭʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ôtʲĭʦʲ > ôtʲʦʲ	Strong yers /ĭ, ŭ/ deleted
+ôtʲʦʲ > ôʦʲ	/tʦ, dʦ/ > /ʦ/
+ôʦʲ > ˈoʦʲ	Pitch accent becomes stress accent
+ˈoʦʲ > ˈoʦ	Loss of palatalization elsewhere
 ˈoʦ		Final form
 
 <Proto-Balto-Slavic "COAL": /ɑŋˀɡlís/ <anˀglís>

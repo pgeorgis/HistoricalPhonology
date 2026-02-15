@@ -94,15 +94,15 @@ def toWestSlavic(word: Reflex, **kwargs) -> Reflex:
     word.sub('([ʧɲʎcɟ]ʲ?)e(?=[^ː̃].*[̀́̂̌ː])', r'\1', description='Pretonic /e/ is deleted after palatal consonants')
 
     # Palatal assibilation
-    word.sub('c', 'ʦ')
-    word.sub('ɟ', 'ʣ')
+    word.sub('c', 'ʦʲ')
+    word.sub('ɟ', 'ʣʲ')
 
     # Proto-Slavic <*ę> /ẽ/ > /æ̃/
     word.sub(r'e([̂̌])?̃', r'æ\1̃', description='Proto-Slavic <*ę> /ẽ/ > /æ̃/')
 
     # Loss of final /i/ on verbal infinitives
     if VERB_TAG in word.pos:
-        word.sub(r'(tʲ|ʦ)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
+        word.sub(r'([tʦ]ʲ?)i$', r'\1', description='Loss of final /i/ on verbal infinitives')
 
 
     return word

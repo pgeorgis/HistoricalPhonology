@@ -10,6 +10,7 @@ Ukraine = Region(name='Ukraine', macroregions=[NorthSlavic])
 Transcarpathia = Region(name='Transcarpathia', macroregions=[Ukraine])
 Poland = Region(name='Poland', macroregions=[NorthSlavic])
 Sorbia = Region(name='Sorbia', macroregions=[NorthSlavic])
+Pannonia = Region(name='Pannonia', macroregions=[WestSlavic])
 
 # SOUTH SLAVIC 
 Slovenia = Region(name='Slovenia')

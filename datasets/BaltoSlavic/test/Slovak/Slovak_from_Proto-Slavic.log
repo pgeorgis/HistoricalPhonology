@@ -1,8 +1,8 @@
-Proto-Slavic > Slovak: 75.5% [154/204]
+Proto-Slavic > Slovak: 76.1% [156/205]
 Average 6.3 innovations
 
-Slovak phones: 36 consonants, 23 vowels
-Consonants: b, b̥, c, d, d̥, f, j, k, m, n, p, r, s, t, v, x, z, z̥, ɟ, ɟ̊, ɡ̊, ɦ, ɫ, ɫ̩, ɲ, ʃ, ʋ, ʎ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩, ˈr̩ː, ˈɫ̩
+Slovak phones: 37 consonants, 23 vowels
+Consonants: b, b̥, c, d, d̥, f, j, k, m, n, p, r, s, t, v, x, z, z̥, ŋ, ɟ, ɟ̊, ɡ̊, ɦ, ɫ, ɫ̩, ɲ, ʃ, ʋ, ʎ, ʒ, ʒ̊, ʣ, ʦ, ʧ, ˈr̩, ˈr̩ː, ˈɫ̩
 Vowels: a, aː, i, iː, u, æ, ɔ, ɛ, ɪ̯a, ɪ̯ɛ, ɪ̯ˈa, ɪ̯ˈɛ, ʊ̯ˈɔ, ˈa, ˈaː, ˈi, ˈiː, ˈu, ˈuː, ˈæ, ˈɔ, ˈɛ, ˈɛː
 
 <Proto-Slavic "WITHOUT": /bez/ <bez>
@@ -71,7 +71,7 @@ bʲʧlǎ > bʧɛlǎ	Fleeting vowel epenthesis to resolve illegal clusters
 bʧɛlǎ > pʧɛlǎ	Regressive voicing assimilation
 pʧɛlǎ > pʧɛlˈa	Pitch accent becomes stress accent
 pʧɛlˈa > pʧˈɛla	Stress fixed on first syllable
-pʧˈɛla > fʧˈɛla	/p/ > /f/ before /t, ʧ/
+pʧˈɛla > fʧˈɛla	Lenition of certain stops/affricates before another stop
 fʧˈɛla > fʧˈɛɫa	/l/ darkening
 fʧˈɛɫa		Final form
 
@@ -435,7 +435,7 @@ STAGE 4: SLOVAK
 jělʲenʲĭ > jělʲenʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 jělʲenʲ > jˈelʲenʲ	Pitch accent becomes stress accent
 jˈelʲenʲ > jˈelʲeɲ	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
-jˈelʲeɲ > jˈeʎeɲ	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+jˈelʲeɲ > jˈeʎeɲ	/lʲ/ > /ʎ/ word finally and before front vowels
 jˈeʎeɲ > jˈɛʎɛɲ	/e/ > /ɛ/
 jˈɛʎɛɲ		Final form
 
@@ -539,7 +539,7 @@ kolʲɛ̌ːno > kǒlʲɛːno	All pitch accents shift to first syllable
 STAGE 4: SLOVAK
 kǒlʲɛːno > kǒlʲɛno	Post-accentual length is lost
 kǒlʲɛno > kˈolʲɛno	Pitch accent becomes stress accent
-kˈolʲɛno > kˈoʎɛno	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+kˈolʲɛno > kˈoʎɛno	/lʲ/ > /ʎ/ word finally and before front vowels
 kˈoʎɛno > kˈɔʎɛnɔ	/o/ > /ɔ/
 kˈɔʎɛnɔ		Final form
 
@@ -716,7 +716,7 @@ kˈameɲ > kˈamɛɲ	/e/ > /ɛ/
 kˈamɛɲ		Final form
 
 <Proto-Slavic "ICE": /lêdŭ/ <lȅdъ>
-	>Slovak: */ɫˈɛd̥/ - /ʎˈad̥/ <ľad> [-2]
+	>Slovak: */ʎˈɛd̥/ - /ʎˈad̥/ <ľad> [-1]
 lêdŭ		Etymon
 STAGE 1: WEST SLAVIC
 lêdŭ > lʲêdŭ	West Slavic palatalization before front vowels
@@ -724,13 +724,12 @@ STAGE 2: SLOVAK
 lʲêdŭ > lʲêd	Loss of weak yers /ĭ, ŭ/ > ∅
 lʲêd > lʲêd̥	Final obstruent devoicing
 lʲêd̥ > lʲˈed̥	Pitch accent becomes stress accent
-lʲˈed̥ > lˈed̥	Loss of palatalization elsewhere
-lˈed̥ > ɫˈed̥	/l/ darkening
-ɫˈed̥ > ɫˈɛd̥	/e/ > /ɛ/
-ɫˈɛd̥		Final form
+lʲˈed̥ > ʎˈed̥	/lʲ/ > /ʎ/ word finally and before front vowels
+ʎˈed̥ > ʎˈɛd̥	/e/ > /ɛ/
+ʎˈɛd̥		Final form
 
 <Proto-Slavic "LEAF": /lîːstŭ/ <lȋstъ>
-	>Slovak: /ɫˈist/ <list> (6 changes)
+	>Slovak: /ʎˈist/ <list> (5 changes)
 lîːstŭ		Etymon
 STAGE 1: WEST SLAVIC
 lîːstŭ > lʲîːstŭ	West Slavic palatalization before front vowels
@@ -738,12 +737,11 @@ STAGE 2: SLOVAK
 lʲîːstŭ > lʲîstŭ	All long pitch accents except neo-acute are shortened
 lʲîstŭ > lʲîst	Loss of weak yers /ĭ, ŭ/ > ∅
 lʲîst > lʲˈist	Pitch accent becomes stress accent
-lʲˈist > lˈist	Loss of palatalization elsewhere
-lˈist > ɫˈist	/l/ darkening
-ɫˈist		Final form
+lʲˈist > ʎˈist	/lʲ/ > /ʎ/ word finally and before front vowels
+ʎˈist		Final form
 
 <Proto-Slavic "LION": /lĭ̌vŭ/ <lь̀vъ>
-	>Slovak: /ɫˈɛʋ/ <lev> (8 changes)
+	>Slovak: /ʎˈɛʋ/ <lev> (7 changes)
 lĭ̌vŭ		Etymon
 STAGE 1: WEST SLAVIC
 lĭ̌vŭ > lʲĭ̌vŭ	West Slavic palatalization before front vowels
@@ -752,13 +750,12 @@ lʲĭ̌vŭ > lʲĭ̌v	Loss of weak yers /ĭ, ŭ/ > ∅
 lʲĭ̌v > lʲv	Strong yers /ĭ, ŭ/ deleted
 lʲv > lʲɛv	Fleeting vowel epenthesis to resolve illegal clusters
 lʲɛv > lʲˈɛv	Stress fixed on first syllable
-lʲˈɛv > lˈɛv	Loss of palatalization elsewhere
-lˈɛv > ɫˈɛv	/l/ darkening
-ɫˈɛv > ɫˈɛʋ	/v/ > /ʋ/
-ɫˈɛʋ		Final form
+lʲˈɛv > ʎˈɛv	/lʲ/ > /ʎ/ word finally and before front vowels
+ʎˈɛv > ʎˈɛʋ	/v/ > /ʋ/
+ʎˈɛʋ		Final form
 
 <Proto-Slavic "FOREST": /lɛ̂ːsŭ/ <lě̑sъ>
-	>Slovak: /ɫˈɛs/ <les> (6 changes)
+	>Slovak: /ʎˈɛs/ <les> (5 changes)
 lɛ̂ːsŭ		Etymon
 STAGE 1: WEST SLAVIC
 lɛ̂ːsŭ > lʲɛ̂ːsŭ	West Slavic palatalization before front vowels
@@ -766,22 +763,20 @@ STAGE 2: SLOVAK
 lʲɛ̂ːsŭ > lʲɛ̂sŭ	All long pitch accents except neo-acute are shortened
 lʲɛ̂sŭ > lʲɛ̂s	Loss of weak yers /ĭ, ŭ/ > ∅
 lʲɛ̂s > lʲˈɛs	Pitch accent becomes stress accent
-lʲˈɛs > lˈɛs	Loss of palatalization elsewhere
-lˈɛs > ɫˈɛs	/l/ darkening
-ɫˈɛs		Final form
+lʲˈɛs > ʎˈɛs	/lʲ/ > /ʎ/ word finally and before front vowels
+ʎˈɛs		Final form
 
 <Proto-Slavic "SUMMER": /lɛ̌ːto/ <lě̀to>
-	>Slovak: /ɫˈɛtɔ/ <leto> (6 changes)
+	>Slovak: /ʎˈɛtɔ/ <leto> (5 changes)
 lɛ̌ːto		Etymon
 STAGE 1: WEST SLAVIC
 lɛ̌ːto > lʲɛ̌ːto	West Slavic palatalization before front vowels
 STAGE 2: SLOVAK
 lʲɛ̌ːto > lʲɛ̌to	All long pitch accents except neo-acute are shortened
 lʲɛ̌to > lʲˈɛto	Pitch accent becomes stress accent
-lʲˈɛto > lˈɛto	Loss of palatalization elsewhere
-lˈɛto > ɫˈɛto	/l/ darkening
-ɫˈɛto > ɫˈɛtɔ	/o/ > /ɔ/
-ɫˈɛtɔ		Final form
+lʲˈɛto > ʎˈɛto	/lʲ/ > /ʎ/ word finally and before front vowels
+ʎˈɛto > ʎˈɛtɔ	/o/ > /ɔ/
+ʎˈɛtɔ		Final form
 
 <Proto-Slavic "BOUNDARY": /meɟɑˀ/ <meďà>
 	>Slovak: /mˈɛʣa/ <medza> (8 changes)
@@ -973,7 +968,7 @@ mǔxa > mˈuxa	Pitch accent becomes stress accent
 mˈuxa		Final form
 
 <Proto-Slavic "MILK": /mɛlkǒ/ <mělkò>
-	>Slovak: /mɫɪ̯ˈɛkɔ/ <mlieko> (9 changes)
+	>Slovak: /mʎɪ̯ˈɛkɔ/ <mlieko> (8 changes)
 mɛlkǒ		Etymon
 STAGE 1: WEST SLAVIC
 mɛlkǒ > mʲɛlkǒ	West Slavic palatalization before front vowels
@@ -984,10 +979,9 @@ mlʲɛːkǒ > mlʲɛ̌ːko	All pitch accents shift to first syllable
 STAGE 3: SLOVAK
 mlʲɛ̌ːko > mlʲˈɛːko	Pitch accent becomes stress accent
 mlʲˈɛːko > mlʲɪ̯ˈɛko	Reflex of yat /jɛ(ː)/ > /ɛ/~/ɪ̯ɛ/
-mlʲɪ̯ˈɛko > mlɪ̯ˈɛko	Loss of palatalization elsewhere
-mlɪ̯ˈɛko > mɫɪ̯ˈɛko	/l/ darkening
-mɫɪ̯ˈɛko > mɫɪ̯ˈɛkɔ	/o/ > /ɔ/
-mɫɪ̯ˈɛkɔ		Final form
+mlʲɪ̯ˈɛko > mʎɪ̯ˈɛko	/lʲ/ > /ʎ/ word finally and before front vowels
+mʎɪ̯ˈɛko > mʎɪ̯ˈɛkɔ	/o/ > /ɔ/
+mʎɪ̯ˈɛkɔ		Final form
 
 <Proto-Slavic "PLACE": /mɛːˀsto/ <mě̀sto>
 	>Slovak: */mˈɛstɔ/ - /mɪ̯ˈɛstɔ/ <miesto> [-2]
@@ -1462,7 +1456,7 @@ pŭtǎːkŭ > pŭ̌taːkŭ	All pitch accents shift to first syllable
 STAGE 3: SLOVAK
 pŭ̌taːkŭ > ptǎːk	Loss of weak yers /ĭ, ŭ/ > ∅
 ptǎːk > ptˈaːk	Pitch accent becomes stress accent
-ptˈaːk > ftˈaːk	/p/ > /f/ before /t, ʧ/
+ptˈaːk > ftˈaːk	Lenition of certain stops/affricates before another stop
 ftˈaːk		Final form
 
 <Proto-Slavic "SAND": /pɛːsŭ̌kŭ/ <pě̄sъ̀kъ>
@@ -1633,7 +1627,7 @@ sôlĭ > sôlʲĭ	West Slavic palatalization before front vowels
 STAGE 2: SLOVAK
 sôlʲĭ > sôlʲ	Loss of weak yers /ĭ, ŭ/ > ∅
 sôlʲ > sˈolʲ	Pitch accent becomes stress accent
-sˈolʲ > sˈoʎ	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+sˈolʲ > sˈoʎ	/lʲ/ > /ʎ/ word finally and before front vowels
 sˈoʎ > sˈɔʎ	/o/ > /ɔ/
 sˈɔʎ		Final form
 
@@ -1700,6 +1694,21 @@ zdrǎvɨː > zdrǎviː	/ɨ/ > /i/
 zdrǎviː > zdrˈaviː	Pitch accent becomes stress accent
 zdrˈaviː > zdrˈaʋiː	/v/ > /ʋ/
 zdrˈaʋiː		Final form
+
+<Proto-Slavic "SUN": /sŭlnĭko/ <sъlnьko>
+	>Slovak: /sˈɫ̩ŋkɔ/ <slnko> (8 changes)
+sŭlnĭko		Etymon
+STAGE 1: WEST SLAVIC
+sŭlnĭko > sŭlnʲĭko	West Slavic palatalization before front vowels
+STAGE 2: SLOVAK
+sŭlnʲĭko > sŭlnʲko	Loss of weak yers /ĭ, ŭ/ > ∅
+sŭlnʲko > sl̩nʲko	Strong yers /ĭ, ŭ/ deleted
+sl̩nʲko > sl̩nko	Palatalization lost before non-palatalized consonants
+sl̩nko > sˈl̩nko	Stress fixed on first syllable
+sˈl̩nko > sˈɫ̩nko	/l/ darkening
+sˈɫ̩nko > sˈɫ̩ŋko	/n/ > /ŋ/ before velars
+sˈɫ̩ŋko > sˈɫ̩ŋkɔ	/o/ > /ɔ/
+sˈɫ̩ŋkɔ		Final form
 
 <Proto-Slavic "DEATH": /sŭmĭrtĭ/ <sъmьrtь>
 	>Slovak: /smˈr̩c/ <smrť> (6 changes)
@@ -1862,7 +1871,7 @@ tʲelʲæ̌ > tʲělʲæ	All pitch accents shift to first syllable
 STAGE 3: SLOVAK
 tʲělʲæ > tʲˈelʲæ	Pitch accent becomes stress accent
 tʲˈelʲæ > cˈelʲæ	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
-cˈelʲæ > cˈeʎæ	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+cˈelʲæ > cˈeʎæ	/lʲ/ > /ʎ/ word finally and before front vowels
 cˈeʎæ > cˈeʎa	/æ/ merged with /a/ except after labials
 cˈeʎa > cˈɛʎa	/e/ > /ɛ/
 cˈɛʎa		Final form
@@ -1996,7 +2005,7 @@ ûxo > ˈuxo	Pitch accent becomes stress accent
 ˈuxɔ		Final form
 
 <Proto-Slavic "DRAG": /velci/ <velťi>
-	>Slovak: */ʋɫˈɛːʦ/ - /ʋɫɪ̯ˈɛʦc/ <vliecť> [-4]
+	>Slovak: */ʋʎˈɛːʦ/ - /ʋʎɪ̯ˈɛʦc/ <vliecť> [-4]
 velci		Etymon
 STAGE 1: WEST SLAVIC
 velci > vʲelci	West Slavic palatalization before front vowels
@@ -2007,14 +2016,13 @@ vʲelʦ > vleːʦ	Liquid metathesis in medial syllables: /CVRC/ > /VRVC/
 vleːʦ > vlʲeːʦ	West Slavic palatalization before front vowels
 STAGE 3: SLOVAK
 vlʲeːʦ > vlʲˈeːʦ	Stress fixed on first syllable
-vlʲˈeːʦ > vlˈeːʦ	Loss of palatalization elsewhere
-vlˈeːʦ > vɫˈeːʦ	/l/ darkening
-vɫˈeːʦ > ʋɫˈeːʦ	/v/ > /ʋ/
-ʋɫˈeːʦ > ʋɫˈɛːʦ	/e/ > /ɛ/
-ʋɫˈɛːʦ		Final form
+vlʲˈeːʦ > vʎˈeːʦ	/lʲ/ > /ʎ/ word finally and before front vowels
+vʎˈeːʦ > ʋʎˈeːʦ	/v/ > /ʋ/
+ʋʎˈeːʦ > ʋʎˈɛːʦ	/e/ > /ɛ/
+ʋʎˈɛːʦ		Final form
 
 <Proto-Slavic "GREAT": /velǐkŭjĭ/ <velìkъjь>
-	>Slovak: */ʋˈɛɫikiː/ - /ʋˈɛʎkiː/ <veľký> [-2]
+	>Slovak: */ʋˈɛʎikiː/ - /ʋˈɛʎkiː/ <veľký> [-1]
 velǐkŭjĭ		Etymon
 STAGE 1: WEST SLAVIC
 velǐkŭjĭ > vʲelʲǐkŭjĭ	West Slavic palatalization before front vowels
@@ -2024,11 +2032,11 @@ STAGE 3: SLOVAK
 vʲělʲikŭjĭ > vʲělʲikɨː	Contraction of diphthongs with yers: /ĭj, ŭj/ > /ɨː/
 vʲělʲikɨː > vʲělʲikiː	/ɨ/ > /i/
 vʲělʲikiː > vʲˈelʲikiː	Pitch accent becomes stress accent
-vʲˈelʲikiː > vˈelikiː	Loss of palatalization elsewhere
-vˈelikiː > vˈeɫikiː	/l/ darkening
-vˈeɫikiː > ʋˈeɫikiː	/v/ > /ʋ/
-ʋˈeɫikiː > ʋˈɛɫikiː	/e/ > /ɛ/
-ʋˈɛɫikiː		Final form
+vʲˈelʲikiː > vʲˈeʎikiː	/lʲ/ > /ʎ/ word finally and before front vowels
+vʲˈeʎikiː > vˈeʎikiː	Loss of palatalization elsewhere
+vˈeʎikiː > ʋˈeʎikiː	/v/ > /ʋ/
+ʋˈeʎikiː > ʋˈɛʎikiː	/e/ > /ɛ/
+ʋˈɛʎikiː		Final form
 
 <Proto-Slavic "EVENING": /vêʧerŭ/ <vȅčerъ>
 	>Slovak: /ʋˈɛʧɛr/ <večer> (6 changes)
@@ -2256,7 +2264,7 @@ vˈiː > ʋˈiː	/v/ > /ʋ/
 ʋˈiː		Final form
 
 <Proto-Slavic "BREAD": /xlɛ̌ːbŭ/ <xlě̀bъ>
-	>Slovak: */xɫˈɛb̥/ - /xɫɪ̯ˈɛb̥/ <chlieb> [-2]
+	>Slovak: */xʎˈɛb̥/ - /xʎɪ̯ˈɛb̥/ <chlieb> [-2]
 xlɛ̌ːbŭ		Etymon
 STAGE 1: WEST SLAVIC
 xlɛ̌ːbŭ > xlʲɛ̌ːbŭ	West Slavic palatalization before front vowels
@@ -2265,9 +2273,8 @@ xlʲɛ̌ːbŭ > xlʲɛ̌bŭ	All long pitch accents except neo-acute are shorte
 xlʲɛ̌bŭ > xlʲɛ̌b	Loss of weak yers /ĭ, ŭ/ > ∅
 xlʲɛ̌b > xlʲɛ̌b̥	Final obstruent devoicing
 xlʲɛ̌b̥ > xlʲˈɛb̥	Pitch accent becomes stress accent
-xlʲˈɛb̥ > xlˈɛb̥	Loss of palatalization elsewhere
-xlˈɛb̥ > xɫˈɛb̥	/l/ darkening
-xɫˈɛb̥		Final form
+xlʲˈɛb̥ > xʎˈɛb̥	/lʲ/ > /ʎ/ word finally and before front vowels
+xʎˈɛb̥		Final form
 
 <Proto-Slavic "COLD": /xoldĭnŭjĭ/ <xoldьnъjь>
 	>Slovak: /xɫˈadniː/ <chladný> (8 changes)
@@ -2310,7 +2317,7 @@ STAGE 3: SLOVAK
 zʲělʲenŭjĭ > zʲělʲenɨː	Contraction of diphthongs with yers: /ĭj, ŭj/ > /ɨː/
 zʲělʲenɨː > zʲělʲeniː	/ɨ/ > /i/
 zʲělʲeniː > zʲˈelʲeniː	Pitch accent becomes stress accent
-zʲˈelʲeniː > zʲˈeʎeniː	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+zʲˈelʲeniː > zʲˈeʎeniː	/lʲ/ > /ʎ/ word finally and before front vowels
 zʲˈeʎeniː > zˈeʎeniː	Loss of palatalization elsewhere
 zˈeʎeniː > zˈɛʎɛniː	/e/ > /ɛ/
 zˈɛʎɛniː		Final form
@@ -2456,7 +2463,7 @@ jɛ̌sniː > jˈɛsniː	Pitch accent becomes stress accent
 jˈɛsniː		Final form
 
 <Proto-Slavic "FUNGUS": /ɡliˀvɑ/ <glìva>
-	>Slovak: */ɦɫˈiʋa/ - /ɦʎˈiʋa/ <hliva> [-1]
+	>Slovak: /ɦʎˈiʋa/ <hliva> (8 changes)
 ɡliˀvɑ		Etymon
 STAGE 1: COMMON SLAVIC
 ɡliˀvɑ > ɡlǐvɑ	Glottalization in old acute syllables becomes rising pitch
@@ -2468,10 +2475,9 @@ STAGE 3: PROTO-CZECH-SLOVAK
 ɣlʲǐva > ɦlʲǐva	/ɣ/ > /ɦ/
 STAGE 4: SLOVAK
 ɦlʲǐva > ɦlʲˈiva	Pitch accent becomes stress accent
-ɦlʲˈiva > ɦlˈiva	Loss of palatalization elsewhere
-ɦlˈiva > ɦɫˈiva	/l/ darkening
-ɦɫˈiva > ɦɫˈiʋa	/v/ > /ʋ/
-ɦɫˈiʋa		Final form
+ɦlʲˈiva > ɦʎˈiva	/lʲ/ > /ʎ/ word finally and before front vowels
+ɦʎˈiva > ɦʎˈiʋa	/v/ > /ʋ/
+ɦʎˈiʋa		Final form
 
 <Proto-Slavic "DEAF": /ɡluːxŭ̌jĭ/ <gluxъ̀jь>
 	>Slovak: /ɦɫˈuxiː/ <hluchý> (8 changes)
@@ -2712,7 +2718,7 @@ STAGE 2: PROTO-CZECH-SLOVAK
 STAGE 3: SLOVAK
 ʒělʲɛːzo > ʒělʲɛzo	Post-accentual length is lost
 ʒělʲɛzo > ʒˈelʲɛzo	Pitch accent becomes stress accent
-ʒˈelʲɛzo > ʒˈeʎɛzo	/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
+ʒˈelʲɛzo > ʒˈeʎɛzo	/lʲ/ > /ʎ/ word finally and before front vowels
 ʒˈeʎɛzo > ʒˈɛʎɛzo	/e/ > /ɛ/
 ʒˈɛʎɛzo > ʒˈɛʎɛzɔ	/o/ > /ɔ/
 ʒˈɛʎɛzɔ		Final form
@@ -2840,8 +2846,8 @@ STAGE 1: WEST SLAVIC
 STAGE 2: SLOVAK
 ʧtɨ̌rʲɨ > ʧtǐrʲi	/ɨ/ > /i/
 ʧtǐrʲi > ʧtˈirʲi	Pitch accent becomes stress accent
-ʧtˈirʲi > ʧtˈiri	Loss of palatalization elsewhere
-ʧtˈiri > ʃtˈiri	Lenition of certain stops/affricates before another stop
+ʧtˈirʲi > ʃtˈirʲi	Lenition of certain stops/affricates before another stop
+ʃtˈirʲi > ʃtˈiri	Loss of palatalization elsewhere
 ʃtˈiri		Final form
 
 <Proto-Slavic "WHAT": /ʧĭto/ <čьto>

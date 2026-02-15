@@ -7,7 +7,8 @@ from transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation, yerLoss)
 from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
-from transforms.regions import NorthSlavic, Poland, Sorbia, WestSlavic
+from transforms.regions import (NorthSlavic, Pannonia, Poland, Sorbia,
+                                WestSlavic)
 
 from histphon.constants import (AFFRICATES, CONSONANTS, NOUN_TAG, OBSTRUENTS,
                                 PLOSIVES, VERB_TAG, VOICED_CONSONANTS, VOWELS)
@@ -169,7 +170,8 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
     # /sʧ, ʃʧ/ > /stʲ, ʃtʲ/
     # e.g. CZ <štěstí>, SK <šťastie>
     # uncertain whether it occurs together or separately in each
-    word.sub(r'([sʃ]ʲ?)ʧʲ?', r'\1tʲ', description='/sʧ, ʃʧ/ > /stʲ, ʃtʲ/')
+    if not word.in_region(Pannonia):
+        word.sub(r'([sʃ]ʲ?)ʧʲ?', r'\1tʲ', description='/sʧ, ʃʧ/ > /stʲ, ʃtʲ/')
 
     # /sr/ > /str/
     word.sub(fr'sr(?=ʲ?ˈ?[{VOWELS}])', 'str', description='/sr/ > /str/')
@@ -497,16 +499,24 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     # Pitch accent becomes stress accent
     word.sub(rf"((([{VOWELS}]̃?([{VOWELS}]̯)?)|.̩)ː?)[̂̌]", r"ˈ\1", description='Pitch accent becomes stress accent')
     # Stress fixed on first syllable
-    word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
+    if not word.in_region(Pannonia):
+        word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
-    # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
-    word.sub(rf'o(?=([{VOICED_CONSONANTS}])+$)', r'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+        # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
+        word.sub(rf'o(?=([{VOICED_CONSONANTS}])+$)', r'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
-    # /oː/ diphthongizes to /ʊ̯o/
-    word.sub(r'(ˈ)?oː', r'ʊ̯\1o', description='/oː/ diphthongizes to /ʊ̯o/')
+        # /oː/ diphthongizes to /ʊ̯o/
+        word.sub(r'(ˈ)?oː', r'ʊ̯\1o', description='/oː/ diphthongizes to /ʊ̯o/')
 
-    # /p/ > /f/ before /t, ʧ/
-    word.sub('p(?=[tʧ])', 'f', description='/p/ > /f/ before /t, ʧ/')
+        # Lenition of certain stops/affricates before another stop
+        # /p/ > /f~v/
+        # /ʧ/ > /ʃ/
+        # /k/ > /x/ ?
+        word.multisub(
+            patterns=['p(?=[tkcɟʧdɡ])', 'b(?=[tkcɟʧdɡ])', 'ʧ(?=[pbtkcɟdɡ])', '[kɡ](?=[pbtkcɟʧdɡ])'],
+            repls=['f', 'v', 'ʃ', 'x'],
+            description='Lenition of certain stops/affricates before another stop'
+        )
 
     # /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
     word.multisub(
@@ -534,28 +544,22 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     word.set_rule(func=SlovakRhythmicRule, description='Rhythmic rule: shortening of the second of two consecutive long syllables')
 
     # /lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/
-    word.sub('lʲ(?=$|[æɛe])', 'ʎ', description='/lʲ/ > /ʎ/ word finally and before /æ, ɛ, e/')
+    word.sub('lʲ(?=$|ˈ?[æɛeiɪ])', 'ʎ', description='/lʲ/ > /ʎ/ word finally and before front vowels')
 
     # Loss of palatalization elsewhere
     word.sub('ʲ', '', description='Loss of palatalization elsewhere')
 
     # /l/ > /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkening')
+    
+    # /n/ > /ŋ/ before velars
+    word.sub('n(?=[kɡx])', 'ŋ', description='/n/ > /ŋ/ before velars')
 
     # /v/ > /ʋ/
     # /v/ is realized as a voiced fricative [v] only in onset position before voiced obstruents
     # else [ʋ]
     word.sub(r'v(?!(ˈ?r̩?)?[bdɟɡzʒɦmnɲ])', 'ʋ', description='/v/ > /ʋ/')
 
-    # Lenition of certain stops/affricates before another stop
-    # /p/ > /f~v/
-    # /ʧ/ > /ʃ/
-    # /k/ > /x/ ?
-    word.multisub(
-        patterns=['p(?=[tkcɟdɡ])', 'b(?=[tkcɟdɡ])', 'ʧ(?=[pbtkcɟdɡ])', '[kɡ](?=[pbtkcɟdɡ])'],
-        repls=['f', 'v', 'ʃ', 'x'],
-        description='Lenition of certain stops/affricates before another stop'
-    )
 
     # Long stressed /æː/ > /ɪ̯a/
     word.sub('ˈæː', 'ɪ̯ˈa', description='Long stressed /æː/ > /ɪ̯a/')
@@ -567,6 +571,61 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
     word.sub('e', 'ɛ', description='/e/ > /ɛ/')
     word.sub('o', 'ɔ', description='/o/ > /ɔ/')
 
+    return word
+
+
+def toPannonianRusyn(word: Reflex, **kwargs) -> Reflex:
+    word.set_stage("Pannonian Rusyn")
+    
+    # Loss of vowel length distinctions
+    word.sub('ː', '', description='Loss of vowel length distinctions')
+    
+    # Loanwords from Old Ruthenian / Carpathian Rusyn
+    from datasets.BaltoSlavic.transforms.EastSlavic import CarpathianRusyn
+    word = word.loan_from(
+        etyma=[
+            'ézʲerɑ', # LAKE
+            'wilkɑ́s', # WOLF
+            'ʒĭ̌ltŭjĭ', # YELLOW
+        ],
+        source=CarpathianRusyn,
+        patterns=['v', '[ɪɤ]j$'],
+        repls=['ʋ', 'i'],
+        description='Borrowed from Carpathian Rusyn'
+    )
+
+    # Stress fixed on penultimate syllable
+    word.transform(shiftStress, n_syl=-2, description='Stress fixed on penultimate syllable')
+
+    # /c, ɟ/ merged with /ʦ, ʣ/
+    word.multisub(
+        patterns=['c', 'ɟ'],
+        repls=['ʦ', 'ʣ'],
+        description='/c, ɟ/ merged with /ʦ, ʣ/'
+    )
+
+    # /ʧ/ > /ʃ/ before plosives
+    word.sub(r'ʧ(?=[pbtkcɟdɡ])', 'ʃ', description='/ʧ/ > /ʃ/ before plosives')
+    
+    # Syllabic /ɫ̩/ > /ɫu/
+    word.sub(r'(ˈ)?ɫ̩', r'ɫ\1u', description='Syllabic /ɫ̩/ > /ɫu/')
+    # Syllabic /r̩/ > /rɛ~ɛr/
+    word.multisub(
+        patterns=[r'([kɡx])(ˈ)?r̩', r'(ˈ)?r̩'],
+        repls=[r'\1r\2ɛ', r'\1ɛr'],
+        description='Syllabic /r̩/ > /rɛ~ɛr/'
+    )
+    word.sub(r'(ˈ)?r̩', r'r\1ɛ', description='Syllabic /r̩/ > /rɛ/')
+    
+    # /ɪ̯ɛ/ > /i/
+    word.sub(r'ɪ̯(ˈ)?ɛ', r'\1i', description='/ɪ̯ɛ/ > /i/')
+    
+    # /ʋ/ > /w/ in syllable coda
+    word.sub_syl('ʋ$', 'w', description='/ʋ/ > /w/ in syllable coda')
+    
+    # /æ/ merged with /ɛ/
+    word.sub('æ', 'ɛ', description='/æ/ merged with /ɛ/')
+    
     return word
 
 
@@ -1056,6 +1115,13 @@ Slovak = Lect(
     name = "Slovak",
     ancestor = ProtoWestSlavic,
     innovations = [toProtoCzechSlovak, toSlovak]
+)
+
+PannonianRusyn = Lect(
+    name = "Pannonian Rusyn",
+    ancestor = ProtoWestSlavic,
+    innovations = [toProtoCzechSlovak, toSlovak, toPannonianRusyn],
+    regions = [Pannonia]
 )
 
 ProtoLechiticSorbian = Lect(

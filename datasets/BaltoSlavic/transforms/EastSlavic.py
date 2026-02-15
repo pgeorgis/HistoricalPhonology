@@ -422,7 +422,7 @@ def toNESlavic(word: Reflex) -> Reflex: # RU + BE
 
     # /i, e/ > /ɨ, ɛ/ after non-palatal consonants
     word.set_rule(
-        patterns=[r'([^ɲʎʨʲɕj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe', r'([ʂʐ])(ˈ?)[ie]'],
+        patterns=[r'([^ɲʎʨʲɕːj])ˈi', r'([^ɲʎʨʲɕjˈ])[iɪ](?=.*ˈ)', r'([^ɲʎʨʲɕj])ˈe', r'([ʂʐ])(ˈ?)[ie]'],
         repls=[r'\1ˈɨ', r'\1ɨ', r'\1ˈɛ', r'\1\2ɨ'],
         description='/i, e/ > /ɨ, ɛ/ after non-palatal consonants'
     )

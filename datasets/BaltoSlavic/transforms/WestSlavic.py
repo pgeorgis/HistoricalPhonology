@@ -943,7 +943,11 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC > CC')
 
     # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
-    word.multisub(patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?'], repls=['ʈ͡ʂ', 'ʂ', 'ʐ'], description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/')
+    word.multisub(
+        patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?', r'([ʂʐ]ˈ?)i'],
+        repls=['ʈ͡ʂ', 'ʂ', 'ʐ', r'\1ɨ'],
+        description='/ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/'
+    )
     word.add_illegal_sequence('ɕʈ͡ʂ', 'ʂʈ͡ʂ', description='Regressive palatalization assimilation')
 
     # Loss of palatalization elsewhere # except after velar stops

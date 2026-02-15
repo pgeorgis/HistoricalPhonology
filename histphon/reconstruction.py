@@ -207,7 +207,8 @@ class Reflex:
         self.concept = concept
         self.pos = pos.split(TAG_SEP_CH) if isinstance(pos, str) else pos
         self.morph = morph.split(TAG_SEP_CH) if isinstance(morph, str) else morph
-        self.inheritable_properties = {"pos", "morph"}
+        self.is_loanword = False
+        self.inheritable_properties = {"pos", "morph", "is_loanword"}
         self.compile_properties(properties)
         self.subs = {}
         self.n_changes = 0
@@ -439,7 +440,7 @@ class Reflex:
                      ):
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
-            if stage not in self.stages:
+            if stage not in self.stages and not self.is_loanword:
                 logger.warning(f'Reflex has no stage "{stage}"! Skipping history-based change.')
                 return
             earlier_forms = set(self.stages[stage])
@@ -750,6 +751,8 @@ class Reflex:
                 self.sub(self.form, etymon_loansource_pairs[self.etymon], description=description)
             else:
                 raise TypeError(f"Expected Lect or Iterable, found {type(source)}")
+
+            loanword.is_loanword = True
 
             # Apply additional changes associated with entering the target language
             if patterns is not None and repls is not None:

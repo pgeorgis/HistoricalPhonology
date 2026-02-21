@@ -35,6 +35,7 @@ if __name__ == "__main__":
     parser.add_argument('-f','--file', required=True, help='Reconstruction input file')
     parser.add_argument('-o','--outfile', required=True, help='Output CLDF file to write')
     parser.add_argument('-s','--sep', default=',', help='Deliminator character for parsing input file')
+    parser.add_argument('-i','--ignore', nargs='+', default=[], help='Columns to ignore')
     parser.add_argument('--combine_diphthongs', dest='combine_diphthongs', action='store_true', default=False, help='Combine diphthongs into single segments')
     args = parser.parse_args()
 
@@ -46,7 +47,11 @@ if __name__ == "__main__":
         concept_i = header.index(CONCEPT_LABEL)
         pos_i = header.index(PART_OF_SPEECH_LABEL) if PART_OF_SPEECH_LABEL in header else None
         morph_i = header.index(MORPH_LABEL) if MORPH_LABEL in header else None
-        doculects = [header[j] for j in range(len(header)) if j not in (concept_i, pos_i, morph_i)]
+        ignore_i = [concept_i, pos_i, morph_i]
+        for col in args.ignore:
+            if col in header:
+                ignore_i.append(header.index(col))
+        doculects = [header[j] for j in range(len(header)) if j not in ignore_i]
         entries = lines[1:]
         n = 0
         concept_counts = defaultdict(lambda:0)
@@ -56,7 +61,7 @@ if __name__ == "__main__":
             pos = entry[pos_i] if pos_i else ''
             morph = entry[morph_i] if morph_i else ''
             concept_counts['_'.join([concept, pos, morph])] += 1
-            forms = [entry[j] for j in range(len(header)) if j not in (concept_i, pos_i, morph_i)]
+            forms = [entry[j] for j in range(len(header)) if j not in ignore_i]
             for lect, form in zip(doculects, forms):
                 if form.strip() != '':
                     try:

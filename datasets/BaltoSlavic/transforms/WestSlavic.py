@@ -503,7 +503,7 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
         word.transform(shiftStress, n_syl=0, description='Stress fixed on first syllable')
 
         # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
-        word.sub(rf'o(?=([{VOICED_CONSONANTS}])+$)', r'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+        word.sub(rf'o(?=([{VOICED_CONSONANTS}][̥̊]?)+$)', r'oː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
         # /oː/ diphthongizes to /ʊ̯o/
         word.sub(r'(ˈ)?oː', r'ʊ̯\1o', description='/oː/ diphthongizes to /ʊ̯o/')
@@ -930,7 +930,7 @@ def toPolish(word: Reflex, **kwargs) -> Reflex:
     word.sub('(?<!̃)ː', '', description='Loss of vowel length on oral vowels')
 
     # /o/ lengthens to /oː/ before word-final voiced consonants, apart from nasals
-    word.sub(r'o(̃)?(?=[bdɡvzʒʐɣɦlɫʎr]+ʲ?$)', r'o\1ː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
+    word.sub(r'o(̃)?(?=[bdɡvzʒʐɣɦlɫʎrj]+ʲ?$)', r'o\1ː', description='/o/ lengthens to /oː/ before word-final voiced consonants')
 
     # Nasal vowels /ɑ̃/ and /æ̃/ merge in quality to /ã/
     word.sub('[ɑæ]̃', 'ã', description='Nasal vowels /ɑ̃/ and /æ̃/ merge in quality to /ã/')

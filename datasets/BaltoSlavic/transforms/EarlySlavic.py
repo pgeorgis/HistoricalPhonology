@@ -507,6 +507,13 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Simplification of clusters
     word.sub('ps', 's', description='Simplification of clusters')
+
+    # Hiatus resolution
+    word.multisub(
+        patterns=[rf'(u[̂̌]?ː?)([{VOWELS}])(?!̯)', rf'([{VOWELS}]̃?[̂̌]?ː?)([{VOWELS}])(?!̯)'],
+        repls=[r'\1w\2', r'\1j\2'],
+        description='Hiatus resolution'
+    )
    
     # /w/ lost in syllable onset before unaccented rounded vowels
     word.sub(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', description='Initial /w/ lost before rounded vowels')

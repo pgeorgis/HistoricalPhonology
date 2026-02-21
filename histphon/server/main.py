@@ -5,7 +5,7 @@ from fastapi.params import Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI, HTTPException
 
-from histphon.server.paths import root_path, phonUtils_path
+from .paths import root_path, phonUtils_path
 
 sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())

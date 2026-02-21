@@ -779,7 +779,7 @@ def toChakavian(word: Reflex, **kwargs) -> Reflex:
     
     # All rising accents become falling
     # Except in monosyllabic(?) (neo)acute accented words, where they lengthen
-    if word.accent in {'NEOACUTE', 'ACUTE'}:
+    if word.accent in {NEOACUTE_ACCENT, ACUTE_ACCENT}:
         word.sub_nsyl('̌', '̂', n_syl=1, op='>', description='(Neo)acute rising tones become falling in polysyllabic words')
         word.sub_nsyl('([̂̌])(?!ː)', r'\1ː', n_syl=1, op='=', description='(Neo)acute accent lengthens in monosyllabic words')
     elif word.accent != 'ACUTE':

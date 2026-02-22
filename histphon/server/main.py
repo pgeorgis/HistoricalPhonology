@@ -100,7 +100,7 @@ def run_reconstruction(
         return map_raw_traces_to_dto(test_results, dataset, start_time)
     except Exception as e:
         raise HTTPException(
-            status_code=400,
+            status_code=500,
             detail=f"An error occurred during reconstruction: {str(e)}"
         )
 

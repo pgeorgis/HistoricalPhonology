@@ -83,7 +83,7 @@ class ReconstructionFile:
     def load(self, input_file, ancestors, sep='\t'):
         # Load into list of lines
         contents = []
-        with open(input_file, 'r') as f:
+        with open(input_file, 'r', encoding='utf-8') as f:
             contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in f.readlines()])
 
         # Designate header and identify indices of concept, part of speech, morphology, and ancestral variety columns
@@ -430,7 +430,7 @@ def test_forms(lect_name,
             trace_str = "\n\n".join([traces_from_ancestor[key] for key in sorted_trace_keys])
             log_content = "\n\n".join([header, trace_str])
             log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
-            with open(log_file, 'w') as f:
+            with open(log_file, 'w', encoding='utf-8') as f:
                 f.write(log_content)
 
     if not log_to_file:
@@ -439,7 +439,7 @@ def test_forms(lect_name,
         # Assemble a file containing a list of incorrectly derived forms
         incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
         incorrect_list_content = "\n".join(incorrect_list)
-        with open(incorrect_list_file, "w") as f:
+        with open(incorrect_list_file, "w", encoding='utf-8') as f:
             f.write("\t".join([
                 "concept",
                 "ancestor",

@@ -21,4 +21,4 @@ ADD histphon ./histphon
 ADD phonUtils ./phonUtils
 ADD datasets ./datasets
 
-CMD ["./histphon/server/prod.sh"]
+CMD ["./.venv/bin/fastapi", "run", "histphon/server/main.py", "--forwarded-allow-ips=\"*\""]

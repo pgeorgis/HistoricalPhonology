@@ -3,6 +3,7 @@ import dataclasses
 import logging
 import os
 import re
+import sys
 from collections import defaultdict
 from enum import Enum
 from typing import Iterable
@@ -17,6 +18,7 @@ from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.phonUtils.segment import segment_ipa, segment_is_vowel
 
+sys.stdout.reconfigure(encoding='utf-8')
 logger = logging.getLogger(__name__)
 
 

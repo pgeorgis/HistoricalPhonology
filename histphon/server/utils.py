@@ -16,6 +16,11 @@ def get_dataset_names(root_path: Path) -> list[str]:
         if os.path.isdir(
                 os.path.join(root_path, "datasets", directory_in_datasets)
         ) and not directory_in_datasets.startswith("__"):
+            try:
+                get_dataset_files(directory_in_datasets)
+                get_dataset_module(directory_in_datasets)
+            except FileNotFoundError:
+                continue
             result.append(directory_in_datasets)
     return result
 

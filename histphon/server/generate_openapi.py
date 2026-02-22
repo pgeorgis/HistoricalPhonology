@@ -15,7 +15,7 @@ def generate_openapi_spec(path: Path = default_output_path):
         description=app.description,
         routes=app.routes,
     )
-    with open(path, 'w') as f:
+    with open(path, 'w', encoding='utf-8') as f:
         json.dump(openapi_spec, f)
 
 

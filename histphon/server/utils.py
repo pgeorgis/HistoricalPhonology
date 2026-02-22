@@ -63,6 +63,6 @@ def get_context_hash(dataset: str) -> str:
     files_to_hash = get_dataset_files(dataset) + get_source_files()
     hasher = hashlib.sha1()
     for path in files_to_hash:
-        with open(path, 'rb') as f:
+        with open(path, 'rb', encoding='utf-8') as f:
             hasher.update(f.read())
     return hasher.hexdigest()

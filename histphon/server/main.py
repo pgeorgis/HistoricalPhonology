@@ -47,14 +47,14 @@ def get_lects(dataset: str) -> LectsDto:
     tree, _ = get_dataset_test_params(dataset)
     results = []
 
-    def extract_lects(subtree):
+    def extract_lects(subtree, current_key: str):
         if isinstance(subtree, dict):
-            for value in subtree.values():
-                extract_lects(value)
+            for key, value in subtree.items():
+                extract_lects(value, key)
         elif isinstance(subtree, Lect):
-            results.append(subtree.name)
+            results.append(current_key if current_key != 'lect' else subtree.name)
 
-    extract_lects(tree)
+    extract_lects(tree, 'do not care')
     return LectsDto(lects=results)
 
 @app.get("/datasets/{dataset}/tree")

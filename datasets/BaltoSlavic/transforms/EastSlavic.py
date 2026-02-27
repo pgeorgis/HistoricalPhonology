@@ -11,6 +11,7 @@ from datasets.BaltoSlavic.transforms.regions import (Belarus, NortheastSlavic, N
 from datasets.BaltoSlavic.transforms.WestSlavic import ProtoLechitic
 
 from histphon.constants import CONSONANTS, OBSTRUENTS, VERB_TAG, VOWELS
+from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import shiftStress
 
@@ -266,6 +267,7 @@ def toRussian(word: Reflex, **kwargs) -> Reflex:
     word.sub(rf'([{OBSTRUENTS}])ʲvʲ', r'\1vʲ', description='Palatalized obstruents depalatalize and no longer soften before /vʲ/')
 
     return word
+
 
 def toRuthenian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Ruthenian')
@@ -600,6 +602,7 @@ def toUkrainian(word: Reflex, **kwargs) -> Reflex:
     return word
 
 
+@loanword_source
 def toCarpathianRusyn(word: Reflex, umlaut_reflex='y', **kwargs) -> Reflex:
     word.set_stage('Carpathian Rusyn')
 

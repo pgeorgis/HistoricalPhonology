@@ -7,7 +7,7 @@ from datasets.BaltoSlavic.transforms.EarlySlavic import ProtoSlavic
 from datasets.BaltoSlavic.transforms.EastBaltic import Lithuanian, Latvian
 from datasets.BaltoSlavic.transforms.WestBaltic import OldPrussian
 from datasets.BaltoSlavic.transforms.EastSlavic import Russian, Belarusian, Ukrainian, CarpathianRusyn
-from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, UpperSorbian, LowerSorbian, Polish, Kashubian
+from datasets.BaltoSlavic.transforms.WestSlavic import Czech, Slovak, PannonianRusyn, UpperSorbian, LowerSorbian, Polish, Kashubian
 from datasets.BaltoSlavic.transforms.SouthSlavic import Slovenian, Chakavian, StandardCroatian, StandardSerbian, OldChurchSlavonic, Macedonian, Bulgarian
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +22,7 @@ ancestral_tree = {
                 "West Slavic": {
                     "Czech": Czech,
                     "Slovak": Slovak,
+                    "Pannonian Rusyn": PannonianRusyn,
                     "Sorbian": {
                         "Upper Sorbian": UpperSorbian,
                         "Lower Sorbian": LowerSorbian,

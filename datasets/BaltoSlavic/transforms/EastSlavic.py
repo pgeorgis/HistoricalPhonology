@@ -311,8 +311,8 @@ def toRuthenian(word: Reflex, **kwargs) -> Reflex:
             "kvɛːtŭ̂kɑ",  # FLOWER
             "mɑɡtis",  # POWER
         ],
-        patterns=['ː'],
-        repls=[''],
+        patterns=['ː', '[iu]̆'],
+        repls=['', ''],
         source=ProtoLechitic,
         description='Borrowed from Early Polish'
     )

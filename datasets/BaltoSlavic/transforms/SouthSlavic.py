@@ -105,7 +105,7 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
     word.transform(yerLoss, type='WEAK', description='Loss of weak yers /ĭ, ŭ/ > ∅')
 
     # Pitch accent shifts to second syllable in circumflex/short accented words ending in /e, o/ (neuter words?)
-    if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT) and re.search('[eo]$', word.form): # long falling pitch
+    if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT) and word.matches('[eo]$'): # long falling pitch
         word.sub_nsyl(r'̂([^aeɛəioɔu]*)([aeɛioɔu])(ː?)([^aeɛəioɔu]*)(?!.*[aeɛəioɔu])', r'\1\2̂\4', n_syl=2, op='>=',
             description='Falling pitch accents shift to second syllable in words ending in /e, o/: /V̂V/ > /VV̂/')
 
@@ -113,7 +113,7 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
     word.sub(r'(.̩?)([̃̆])?([̀́̂̌])', r'ˈ\1\2', description='Pitch accent becomes stress accent')
 
     # Unaccented words acquire stress on penultimate syllable
-    if not re.search(r"[̂̌́̀ˈ]", word.form):
+    if not word.matches(r"[̂̌́̀ˈ]"):
         word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable')
 
     # Loss of vowel length
@@ -421,7 +421,7 @@ def developNeoCircumflex(word: Reflex) -> Reflex:
 
     # Among other contexts:
     # - before long stem vowel
-    if re.search(r"̌ː?.+?ː", word.form):
+    if word.matches(r"̌ː?.+?ː"):
         word.accent = NEOCIRCUMFLEX_ACCENT
         word.sub(r"̌ː?", "̂ː", description='(Neo)acute accents become long falling "neo-circumflex" accent preceding long stem vowels')
     
@@ -431,10 +431,10 @@ def developNeoCircumflex(word: Reflex) -> Reflex:
         return word
     
     # - before non-final weak yer in next syllable
-    if re.search(rf"([{VOWELS}̩])̌ː?[^{VOWELS}]*[iu]̆(?!$)", word.form):
+    if word.matches(rf"([{VOWELS}̩])̌ː?[^{VOWELS}]*[iu]̆(?!$)"):
         # Identify the index of the first weak yer following the accented vowel
         segments, weak_yer_idx, _ = HavliksLaw(word.form)
-        accented_vowel = re.search(rf"([{VOWELS}̩]̌ː?)", word.form).group(1)
+        accented_vowel = word.matches(rf"([{VOWELS}̩]̌ː?)").group(1)
         accented_vowel_idx = segments.index(accented_vowel)
         weak_yer_idx = [idx for idx in weak_yer_idx if idx > accented_vowel_idx]
         if not weak_yer_idx:
@@ -505,7 +505,7 @@ def toSouthwestSlavic(word: Reflex, **kwargs) -> Reflex:
     word.add_illegal_sequence(r'([m])([kɡ]l)', r'\1ə\2', description='Fleeting vowel epenthesis to break up consonant clusters')
 
     # Old short accent lengthened and merged with circumflex in non-final syllables
-    if word.accent == SHORT_ACCENT and re.search(rf"[̂̌](?=.*[{VOWELS}̩])", word.form):
+    if word.accent == SHORT_ACCENT and word.matches(rf"[̂̌](?=.*[{VOWELS}̩])"):
         word.accent = CIRCUMFLEX_ACCENT
         word.sub('(?<!ː)[̂̌](?!ː)', '̂ː', description='Old short accent lengthens and merges with long circumflex accent in non-final syllables')
     # elif word.accent == SHORT_ACCENT:
@@ -542,7 +542,7 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Slovenian')
 
     # Unaccented words acquire stress on penultimate syllable
-    if not re.search(r"[̂̌́̀ˈ]", word.form):
+    if not word.matches(r"[̂̌́̀ˈ]"):
         word.transform(shiftAccent, n_syl=-2, accent_ch='̂', description='Unaccented words acquire falling tone on penultimate syllable')
 
     # Strong yers /ĭ, ŭ/ > /e, o/
@@ -663,7 +663,7 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
     )
 
     # All other short accented syllables take circumflex accent
-    if re.search('̌(?!ː)', word.form):
+    if word.matches('̌(?!ː)'):
         word.accent = CIRCUMFLEX_ACCENT
         word.sub('̌(?!ː)', '̂',
                  exception=[
@@ -745,7 +745,7 @@ def toShtokavianChakavian(word: Reflex, **kwargs) -> Reflex:
     word.sub('ə', 'a', description='/ə/ > /a/')
 
     # Unaccented words acquire stress on penultimate syllable
-    if not re.search(r"[̂̌́̀ˈ]", word.form):
+    if not word.matches(r"[̂̌́̀ˈ]"):
         word.transform(shiftAccent, n_syl=-2, accent_ch='̂', description='Unaccented words acquire falling tone on penultimate syllable')
 
     # Syllabic /l̩/ vocalizes to /u/

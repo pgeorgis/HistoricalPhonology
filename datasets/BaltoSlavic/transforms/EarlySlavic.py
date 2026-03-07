@@ -294,7 +294,7 @@ def deriveCommonSlavicAccent(word: Reflex):
     # Accentual class C: stress alternates between first syllable of stem and ending
     # Circumflex accent if falling, else short (unsure)
     elif accentual_paradigm == "C":
-        if re.search(r"̂", word.form):
+        if word.matches(r"̂"):
             return CIRCUMFLEX_ACCENT
         else:
             return SHORT_ACCENT
@@ -514,7 +514,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
         word.sub(rf"(^[{CONSONANTS}ʲ]*[{VOWELS}]̃?)́", r'\1̂', description="Meillet's Law: words with mobile accent paradigm lose acute in first syllable and acquire falling tone")
 
     # Unaccented + non-acuted words acquire falling accent on penultimate syllable
-    if not re.search("[̀́̂̌ˀ]", word.form):
+    if not word.matches("[̀́̂̌ˀ]"):
         word.transform(shiftAccent,
                        n_syl=-2,
                        accent_ch="̂",

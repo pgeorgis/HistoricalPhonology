@@ -1238,7 +1238,7 @@ def toKashubian(word: Reflex, **kwargs) -> Reflex:
     word.sub(rf"([{VOWELS}]ː)([^{VOWELS}]*)ˈ([{VOWELS}][^{VOWELS}]*)$", r"ˈ\1\2\3", description='Stressed final syllable retracts to preceding long vowel')
     # (2) Stressed final syllable retracts to preceding vowel in words with >2 syllables
     word.count_syllables()
-    if word.n_syl > 2 and re.search(rf"ˈ([{VOWELS}][^{VOWELS}]*)$", word.form):
+    if word.n_syl > 2 and word.matches(rf"ˈ([{VOWELS}][^{VOWELS}]*)$"):
         word.transform(shiftStress, n_syl=-2, description='Stressed final syllable retracts to preceding vowel in words with >2 syllables')
     # (3) Retraction from penultimate syllable in words with fixed accent paradigm
     if word.n_syl > 2 and word.accent == ACUTE_ACCENT:

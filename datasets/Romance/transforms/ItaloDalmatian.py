@@ -469,7 +469,7 @@ def SouthItalian2Neapolitan(word, regions=[], **kwargs):
     word.sub('(?<=[aeɛioɔu])r(?=ˈ?[aeɛioɔu])', 'ɾ', description='/r/ > /ɾ/ intervocalically')
 
     #Posttonic vowels are reduced to /ə/
-    # while re.search('(ˈ.+)[aeɛioɔu](?![wj])', word.form):
+    # while self.matches('(ˈ.+)[aeɛioɔu](?![wj])'):
     #     word.sub('(ˈ.+)[aeɛioɔu](?![wj])', r'\1ə', description='Posttonic vowels are reduced to /ə/')
     #Vowel reduction:
     # 7 stressed vowels /a, e, ɛ, i, o, ɔ, u/

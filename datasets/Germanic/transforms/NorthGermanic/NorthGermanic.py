@@ -187,7 +187,7 @@ def toProtoNorse(word, **kwargs):
     # /-Vʀ̥/ ending on nouns lost after stem-final /r/
     if word.is_pos(NOUN_TAG, ADJECTIVE_TAG):
         word.set_property("final_r_stem", False, inheritable=True)
-        if re.search(rf'(?<=r)[{VOWELS}ː̯]*{RUNIC_R}$', word.form):
+        if word.matches(rf'(?<=r)[{VOWELS}ː̯]*{RUNIC_R}$'):
             # required in order to later distinguish inflectional /r/ from stem-final /r/ in West Norse varieties that merged the two
             word.set_property("final_r_stem", True, inheritable=True)
         if word.is_pos(NOUN_TAG):

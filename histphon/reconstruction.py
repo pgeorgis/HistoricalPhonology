@@ -221,6 +221,11 @@ class Reflex:
         self.stage_indices = {}
         self.regions = set(regions) if regions else set()
         self.kwargs = kwargs
+    
+    def matches(self, regex: str | re.Pattern) -> re.Match | None:
+        if isinstance(regex, str):
+            regex = re.compile(regex)
+        return regex.search(self.form)
 
     def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
         if uncertain:

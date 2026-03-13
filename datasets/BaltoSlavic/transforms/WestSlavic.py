@@ -1106,7 +1106,7 @@ def toOldPolish(word: Reflex, **kwargs) -> Reflex:
     return word
 
 
-def toModernPolish(word: Reflex, **kwargs) -> Reflex:
+def toMiddlePolish(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Late Old Polish')
 
     # Long high vowels shortened
@@ -1116,12 +1116,14 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
     word.sub('[ɑæ]̃', 'ã', description='Nasal vowels /ɑ̃/ and /æ̃/ merge in quality to /ã/')
 
     # Certain long vowels raise before being shortened
-    # /ɔː/ > /oː/ > /uː/
-    word.sub('ɔː', 'uː', description='Long /ɔː/ > /oː/ > /uː/')
+    # /ɔː/ > /oː/
+    word.sub('ɔː', 'oː', description='Long /ɔː/ > /oː/')
     # /aː/ > /ɑ/ or /ɒ/, originally written á or å, but eventually merged back to short /a/ by the 18th century
     word.sub('aː', 'ɒ', description='Long /aː/ shortens and rounds to /ɒ/')
     # /ɛː/ > /e/ > /i/ or /ɨ/, written as é in the 19th century, but eventually it merged with short /ɛ/
     word.sub('ɛː', 'e', description='Long /ɛː/ shortens and closes to /e/')
+
+    word.set_stage("Middle Polish")
 
     # /ʦ, ʣ/ harden
     word.multisub(
@@ -1129,8 +1131,12 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
         repls=['ʦ', 'ʣ', r'\1ɨ'],
         description='/ʦ, ʣ/ harden'
     )
-    
-    word.set_stage('Modern Polish')
+
+    # /lʲ/ > /l/
+    word.sub('lʲ', 'l', description='/lʲ/ merged with /l/')
+
+    # Stress fixed on penultimate syllable
+    word.transform(shiftStress, n_syl=-2, description='Stress fixed on penultimate syllable')
 
     # /ʧs/ > /ʦ/
     word.sub('ʧs', 'ʦ')
@@ -1138,31 +1144,12 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
     # /ɫ/ > /w/
     word.sub('ɫ̩?', 'w', description='/ɫ/ > /w/')
 
-    # Stress fixed on penultimate syllable
-    word.transform(shiftStress, n_syl=-2, description='Stress fixed on penultimate syllable')
-
-    # Long /ãː/ > /ɔ̃ː/
-    word.sub('ãː', 'ɔ̃ː', description='Long /ãː/ > /ɔ̃ː/')
-    # Short /ã/ > /ɛ̃/
-    word.sub('ã(?!ː)', 'ɛ̃', description='Short /ã/ > /ɛ̃/')
-
-    # /ɒ/ merged with /a/
-    word.sub('ɒ', 'a', description='/ɒ/ merged with /a/')
-    # /e/ merged with /ɛ/
-    word.sub('e', 'ɛ', description='/e/ merged with /ɛ/')
-
-    # Loss of vowel length
-    word.sub('ː', '', description='Loss of vowel length distinctions')
-
     # /r̝ʲ/ > /ʒ/
     word.sub('(?<![szʃʒɕʑ])r̝ʲ', 'ʒ', description='/r̝ʲ/ > /ʒ/')
     # /r̝ʲ/ > /r/ following sibilants
     word.sub('r̝ʲ', 'r', description='/r̝ʲ/ > /r/ following sibilants')
     # /xʒ/ > /ɡʒ/
     word.sub('xʒ', 'ɡʒ')
-
-    # /lʲ/ > /l/
-    word.sub('lʲ', 'l', description='/lʲ/ merged with /l/')
 
     # Make fleeting vowel epenthesis stricter
     word.modify_rule(
@@ -1177,11 +1164,6 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
         repls=['zvʲ', 'j', ''],
         description='Labial Cʲ > Cj~C'
     )
-
-    # # Palatal assimilation (not labials)
-    # word.sub('(?<=[ptkbdɡfvszxmn])(?=(.ʲ|[ɲ]))', 'ʲ', description='Palatal assimilation: CCʲ > CʲCʲ')
-    # word.sub(r'ʲ([ptkbdɡʦʣʧʤfvszʃʒxrɫmn])(?!ʲ)', r'\1', description='Palatal assimilation: CʲC > CC')
-
     # /ʧ, ʃ, ʒ/ harden to /ʈ͡ʂ, ʂ, ʐ/
     word.multisub(
         patterns=['ʧʲ?', 'ʃʲ?', 'ʒʲ?', r'([ʂʐ]̊?ˈ?)i'],
@@ -1191,18 +1173,11 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
     word.add_illegal_sequence('ɕʈ͡ʂ', 'ʂʈ͡ʂ', description='Regressive palatalization assimilation')
 
     # Loss of palatalization elsewhere # except after velar stops
-    #word.sub('(?<![kɡ])ʲ', '', description='Loss of palatalization elsewhere')
     word.multisub(
         patterns=['ʲ(?=ˈ?i|[^ˈaɑɐeɛəiɪoɔuʊ]|$)', 'rʲ', 'ʲ'],
         repls=['', 'r', 'j'],
         description='Loss of palatalization elsewhere'
     )
-
-    # # Fleeting vowel epenthesis to break up consonant clusters
-    # word.sub(r'(?<![aeɛiɨou])([mnɲ])(?=$)', r'e\1', description='Fleeting vowel epenthesis: CN# > CeN#')
-
-    # Consonant cluster simplification
-    word.sub('[td]ʦ', 'ʦ', description='Consonant cluster simplification: /tʦ, dʦ/ > /ʦ/')
 
     # Nasal vowel added (since Middle Polish) due to the preceding /m-/
     word.add_irregularity(
@@ -1219,6 +1194,27 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
         description='/j/ added in nominative due to analogy with oblique stem'
     )
 
+    return word
+
+def toModernPolish(word: Reflex, **kwargs) -> Reflex:
+    word.set_stage('Modern Polish')
+
+    # /oː/ > /uː/
+    word.sub('oː', 'uː')
+
+    # Long /ãː/ > /ɔ̃ː/
+    word.sub('ãː', 'ɔ̃ː', description='Long /ãː/ > /ɔ̃ː/')
+    # Short /ã/ > /ɛ̃/
+    word.sub('ã(?!ː)', 'ɛ̃', description='Short /ã/ > /ɛ̃/')
+
+    # /ɒ/ merged with /a/
+    word.sub('ɒ', 'a', description='/ɒ/ merged with /a/')
+    # /e/ merged with /ɛ/
+    word.sub('e', 'ɛ', description='/e/ merged with /ɛ/')
+
+    # Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length distinctions')
+
     # Ṽ(C) > /VNC, Vw̃(C)/
     word.sub('̃(?=[pbfv])', 'm', description='ṼC > VNC')
     word.sub('̃(?=[tdʈʦʣ])', 'n', description='ṼC > VNC')
@@ -1227,6 +1223,53 @@ def toModernPolish(word: Reflex, **kwargs) -> Reflex:
     word.sub('̃', 'w̃', description='Nasal diphthongization: Ṽ > Vw̃')
 
     return word
+
+
+def toSilesian(word: Reflex, **kwargs) -> Reflex:
+    word.set_stage('Silesian')
+
+    # /ɒ/ > /ɔ/
+    # NB: some dialects have /ɔu̯/ or /au̯/ instead
+    word.sub('ɒ', 'ɔ', description='/ɒ/ > /ɔ/')
+    # /e/ merged with /ɛ/
+    word.sub('e', 'ɛ', description='/e/ merged with /ɛ/')
+    
+    # Long /ãː/ > /õː/
+    word.sub('ãː', 'õː', description='Long /ãː/ > /õː/')
+    # Short /ã/ > /ɛ̃/, except word-finally
+    word.sub('ã(?!$)', 'ɛ̃', description='Non-final short /ã/ > /ɛ̃/')
+    
+    # Loss of vowel length
+    word.sub('ː', '', description='Loss of vowel length distinctions')
+
+    # /ɨ/ > /ɪ/
+    word.sub('ɨ', 'ɪ')
+
+    # ṼC > VNC
+    word.multisub(
+        patterns=[
+            '̃(?=[pbfv])',
+            '̃(?=[tdʈʦʣszʂʐ])',
+            '̃(?=[ɕʑ]?[ʨʥ])',
+            '̃(?=[kɡx])',
+        ],
+        repls=['m', 'n', 'ɲ', 'ŋ'],
+        description='ṼC > VNC'
+    )
+
+    # Stressed /ɛ/ > /ɪ/ in closed syllables after palatal consonants
+    word.sub_syl(
+        rf'([jɕʑʨʥɲ]ˈ?)ɛ(?=̃?[{CONSONANTS}])',
+        r'\1ɪ',
+        syl_type='CLOSED',
+        description='/ɛ/ > /ɪ/ in closed syllables after palatal consonants'
+    )
+
+    # Epenthetic /w/ added before word-initial /ɔ/
+    word.sub(r'^(ˈ?)ɔ', r'w\1ɔ', description='Epenthetic /w/ added before word-initial /ɔ/')
+
+    return word
+
 
 def toKashubian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Kashubian')
@@ -1387,10 +1430,22 @@ OldPolish = Lect(
     regions = [Poland]
 )
 
+MiddlePolish = Lect(
+    name = "Middle Polish",
+    ancestor = OldPolish,
+    innovations = [toMiddlePolish],
+)
+
 Polish = Lect(
     name = "Polish",
-    ancestor = OldPolish,
+    ancestor = MiddlePolish,
     innovations = [toModernPolish],
+)
+
+Silesian = Lect(
+    name = "Silesian",
+    ancestor = MiddlePolish,
+    innovations = [toSilesian],
 )
 
 Kashubian = Lect(

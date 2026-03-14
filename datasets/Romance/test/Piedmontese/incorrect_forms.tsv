@@ -1,13 +1,12 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
 STRIKE	Latin	*colpum	kˈɔɫpʊ̃ː	colp	kˈulp	kˈɔwp	2
-THIN	Latin	*fīnum	fˈiːnʊ̃ː	fin	fˈin	fˈiŋ	1
 WINTER	Latin	*invernum	ĩːwˈɛrnʊ̃ː	invern	invˈɛrn	ivˈɛrn	1
 ISLAND	Latin	*isula	ˈisʊɫa	isla	ˈisla	ˈizla	1
 HONEY	Latin	*melem	mˈɛɫɛ̃ː	mel	mˈɛl	mˈel	1
 SWIM	Latin	*notāre	nɔtˈaːrɛ	nué~noatè	nuˈe~nwatˈɛ	nudˈe	1
 SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	sufrì	syfrˈi	sufrˈi	1
 ALL (SG)	Latin	*tōttum	tˈoːttʊ̃ː	tut	tˈyt	tˈot	1
-NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	vzin	vzˈin	vezˈiŋ	2
+NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	vzin	vzˈiŋ	vezˈiŋ	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vërgògna	vərɡˈɔɲa	verɡˈuɲa	2
 NEEDLE	Latin	acūculam	akˈuːkʊɫãː	uja	ˈyja	aɡˈyja	2
 SUMMER	Latin	aestātem	ae̯stˈaːtɛ̃ː	istà	istˈa	estˈa	1
@@ -22,7 +21,7 @@ EAR	Latin	auriculam	au̯rˈɪkʊɫãː	orija	urˈija	urˈeja	1
 LISTEN	Latin	auscultāre	au̯skʊɫtˈaːrɛ	scoté	skutˈe	eskultˈe	2
 AUTUMN	Latin	autumnum	au̯tˈʊmnʊ̃ː	otogn	utˈuɲ	utˈumne	3
 BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	osel	uzˈɛl	usˈɛl	1
-WELL (ADV)	Latin	bene	bˈɛnɛ	ben	bˈɛn	bjˈeŋ	3
+WELL (ADV)	Latin	bene	bˈɛnɛ	ben	bˈɛŋ	bjˈeŋ	2
 DRINK	Latin	bibere	bˈɪbɛrɛ	beive	bˈejve	bˈevre	2
 GOOD (F.PL)	Latin	bonae	bˈɔnae̯	bone	bˈune	bˈuŋ	2
 OX	Latin	bovem	bˈɔwɛ̃ː	beu	bˈø	bˈøv	1
@@ -114,7 +113,6 @@ EIGHT	Latin	octō	ˈɔktoː	eut	ˈøt	ˈøjt	1
 EYES	Latin	oculōs	ˈɔkʊɫoːs	euj	ˈøj	ˈøjs	1
 WORKER	Latin	operārium	ɔpɛrˈaːriʊ̃ː	ovrié	uvrjˈe	uvrˈe	1
 PALACE	Latin	palātium	paɫˈatiʊ̃ː	palass	palˈas	palˈaz	1
-BREAD	Latin	pānem	pˈaːnɛ̃ː	pan	pˈan	pˈaŋ	1
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	pansa	pˈaŋsa	pˈaŋtez	3
 FATHER	Latin	patrem	pˈatrɛ̃ː	pare	pˈare	pˈere	1
 POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pòver	pˈɔver	pˈɔvre	2
@@ -135,9 +133,8 @@ WELL	Latin	puteum	pˈʊteʊ̃ː	poss	pˈus	pˈuz	1
 FOUR	Latin	quattuor	kʷˈattuɔr	quatr	kwˈatr	kwˈatre	1
 WHO	Latin	quī	kʷˈiː	chi	kˈi	ʧˈi	1
 WHAT	Latin	quid	kʷˈɪd	che	kˈe	ʧˈe	1
-FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	sinquanta	siŋkwˈanta	siŋkwˈeŋta	2
+FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	sinquanta	siŋkwˈaŋta	siŋkwˈeŋta	1
 ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	rais~radis	rˈajz~radˈiz	raðˈiz	1
-REASON	Latin	ratiōnem	ratiˈoːnɛ̃ː	rason	razˈun	razˈuŋ	1
 KING	Latin	rēgem	rˈeːɡɛ̃ː	re~rèj	rˈɛ~rˈɛj	rˈej	1
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	regin-a	reʤˈiŋa	rejˈiŋa	1
 WHEEL	Latin	rotam	rˈɔtãː	roa	rˈua	rˈɔa	1
@@ -150,7 +147,7 @@ HEALTH	Latin	salūtem	saɫˈuːtɛ̃ː	salute	salˈyte	salˈy	2
 KNOW	Latin	sapere	sˈapɛrɛ	savèj	savˈɛj	sˈavre	4
 WRITE	Latin	scrībere	skrˈiːbɛrɛ	scrive	skrˈive	skrˈivre	1
 SAFE	Latin	sēcūrum	seːkˈuːrʊ̃ː	sicur	sikˈyr	seɡˈy	3
-SEED	Latin	sementia	sɛmˈɛntia	smens	smˈɛns	semˈɛŋsa	3
+SEED	Latin	sementia	sɛmˈɛntia	smens	smˈɛŋs	semˈɛŋsa	2
 WEEK	Latin	septimānam	sɛptɪmˈaːnãː	sman-a	smˈaŋa	setmˈana	3
 EVENING	Latin	sēram	sˈeːrãː	sèira	sˈɛjra	sˈera	2
 SILK	Latin	sētam	sˈeːtãː	seda	sˈeda	sˈea	1

@@ -3,12 +3,15 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.IberoRomance import Spanish, Asturian, Galician, Portuguese, BrazilianPortuguese
-from transforms.GalloRomance import (OldFrench, MiddleFrench, ModernFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal,
-                                     Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian,
-                                     Romansch, Ladin, Friulian)
-from transforms.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
-from transforms.ItaloDalmatian import Italian, Corsican, Gallurese, Sassarese, Neapolitan, Sicilian, Dalmatian
+from transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
+from transforms.IberoRomance.Spanish import Spanish, Asturian
+from transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
+from transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, ModernFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
+from transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
+from transforms.GalloRomance.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
+from transforms.ItaloDalmatian.CentralItaloRomance import Italian, Corsican, Gallurese, Sassarese
+from transforms.ItaloDalmatian.SouthernItaloRomance import Neapolitan, Sicilian
+from transforms.ItaloDalmatian.Dalmatian import Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
 from transforms.Sardinian import Nuorese, Logudorese, Campidanese

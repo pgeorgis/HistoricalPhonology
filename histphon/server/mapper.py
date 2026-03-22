@@ -64,12 +64,21 @@ def map_raw_traces_to_dto(raw_traces: dict,
                           ) -> ReconstructionsDto:
     context_hash = get_context_hash(dataset)
     end_time = datetime.datetime.now()
+    reconstructions: list[ReconstructionResultDto] = [
+        map_trace_to_dto(key, trace) for key, trace in raw_traces.items()
+    ]
+    stages: set[str] = set()
+    for reconstruction in reconstructions:
+        for ancestor in reconstruction.ancestors:
+            concepts: list[ConceptDto] = [*ancestor.correct_concepts, *ancestor.incorrect_concepts]
+            for concept in concepts:
+                for stage in concept.stages:
+                    stages.add(stage.name)
     return ReconstructionsDto(
         context_hash=context_hash,
         dataset=dataset,
         start_time=start_time,
         end_time=end_time,
-        reconstructions=[
-            map_trace_to_dto(key, trace) for key, trace in raw_traces.items()
-        ]
+        reconstructions=reconstructions,
+        stages=list(stages),
     )

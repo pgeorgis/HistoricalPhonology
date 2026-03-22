@@ -59,6 +59,7 @@ class ReconstructionsDto:
     dataset: str
     start_time: datetime.datetime
     end_time: datetime.datetime
+    stages: list[str]
     reconstructions: list[ReconstructionResultDto]
 
 @dataclass(frozen=True)

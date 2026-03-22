@@ -78,21 +78,6 @@ def get_ancestral_tree(dataset: str) -> dict:
     tree = strip_lects(tree)
     return tree
 
-@app.get("/datasets/{dataset}/lects/{lect}/stages")
-def get_lect_stages(dataset: str, lect: str) -> list[str]:
-    tree, _ = get_dataset_test_params(dataset)
-    stages = []
-
-    def extract_stages(subtree):
-        if isinstance(subtree, dict):
-            for key, value in subtree.items():
-                extract_stages(value)
-        elif isinstance(subtree, Lect) and subtree.name == lect:
-            stages.extend([stage.name for stage in subtree.stages])
-
-    extract_stages(tree)
-    return stages
-
 @app.get("/datasets/{dataset}/reconstruction")
 def run_reconstruction(
         dataset: str,

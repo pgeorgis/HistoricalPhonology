@@ -1,11 +1,12 @@
 import re
 
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
+from datasets.Romance.transforms.regions import Liguria, Occitania
 from histphon.constants import CONSONANTS, OBSTRUENTS
 from histphon.reconstruction import Lect
 
 
-def GalloRomance(word, regions=[], **kwargs):
+def GalloRomance(word, **kwargs):
     word.set_stage('Gallo-Romance')
 
     #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
@@ -18,14 +19,15 @@ def GalloRomance(word, regions=[], **kwargs):
                  description='Lengthening of vowels in stressed, open syllables')
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
-    word.multisub(
-        patterns=['(?<![rj])ˈɛ', '(?<![rvw])ˈɔ'],
-        repls=['jˈe', 'wˈo'],
-        syl_type='OPEN',
-        illegal_onset=['dz'],
-        exception=['ʎj'],
-        description='Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables'
-    )
+    if not word.in_region(Occitania):
+        word.multisub(
+            patterns=['(?<![rj])ˈɛ', '(?<![rvw])ˈɔ'],
+            repls=['jˈe', 'wˈo'],
+            syl_type='OPEN',
+            illegal_onset=['dz'],
+            exception=['ʎj'],
+            description='Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables'
+        )
 
     #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
     word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
@@ -79,7 +81,7 @@ def GalloRomance(word, regions=[], **kwargs):
 
     #Loss of final unstressed vowels except /a/
     #Occurs in all Gallo-Romance EXCEPT Ligurian
-    if 'Liguria' not in regions:
+    if not word.in_region(Liguria):
         word.sub(r'(?<!ˈ)[eɛioɔu]([st])?$', r'\1', description='Loss of final unstressed vowels except /a/')
     #In Ligurian varieties, final vowels /e, o/ are lost only following /n, l, r/
     else:
@@ -145,7 +147,7 @@ def GalloRomance(word, regions=[], **kwargs):
     #word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'ʣʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
 
     # /ɔ/ raises to /o/ when /i/ follows in next syllable (not <dormir> -- presumably max 1 consonant)
-    if 'Occitania' not in regions:
+    if not word.in_region(Occitania):
         word.sub(fr'ɔ(?=[{CONSONANTS}]ˈ?i)', 'o', description='/ɔ/ raises to /o/ when /i/ follows in next syllable')
 
     return word

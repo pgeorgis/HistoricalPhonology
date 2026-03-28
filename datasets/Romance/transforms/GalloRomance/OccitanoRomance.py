@@ -19,13 +19,6 @@ def OccitanoRomance(word, **kwargs):
         description='Palatal fortition: /ç, ʝ, j/ > /ʧ, ʤ, ʝ/'
     )
 
-    #Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/
-    word.multisub(
-        patterns=['(?<!^)jˈe(?!j)', 'wˈo'],
-        repls=['ˈɛ', 'ˈɔ'],
-        description='Reversal of Gallo-Romance diphthongization: /je, wo/ > /ɛ, ɔ/'
-    )
-
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 

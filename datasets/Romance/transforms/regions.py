@@ -28,7 +28,7 @@ Caribbean = Region(name='Caribbean', macroregions=[Paris])
 
 # IBERIA
 Iberia = Region(name='Iberia')
-Catalonia = Region(name='Catalonia', macroregions=[Iberia])
+Catalonia = Region(name='Catalonia', macroregions=[Iberia, Occitania])
 Valencia = Region(name='Valencia', macroregions=[Catalonia])
 WesternIberia = Region(name='Western Iberia', macroregions=[Iberia])
 Galicia = Region(name='Galicia', macroregions=[WesternIberia])

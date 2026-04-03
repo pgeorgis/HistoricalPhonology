@@ -1,5 +1,5 @@
-Proto-Balto-Slavic > Pannonian Rusyn: 45.5% [46/101]
-Average 11.3 innovations
+Proto-Balto-Slavic > Pannonian Rusyn: 46.6% [48/103]
+Average 11.2 innovations
 
 Pannonian Rusyn phones: 28 consonants, 10 vowels
 Consonants: b, b̥, d, d̥, j, k, m, n, p, r, s, t, w, x, z, z̥, ɡ̊, ɦ, ɫ, ɲ, ʃ, ʋ, ʎ, ʒ, ʒ̊, ʣ, ʦ, ʧ
@@ -77,10 +77,10 @@ bɯːˀti > bɯ̌ːti	Glottalization in old acute syllables becomes rising pitch
 STAGE 3: WEST SLAVIC
 bɯ̌ːti > bɨ̌ːti	/ɯ/ > /ɨ/
 bɨ̌ːti > bɨ̌ːtʲi	West Slavic palatalization before front vowels
-bɨ̌ːtʲi > bɨ̌ːtʲ	Loss of final /i/ on verbal infinitives
 STAGE 4: SLOVAK
-bɨ̌ːtʲ > bɨ̌tʲ	All long pitch accents except neo-acute are shortened
-bɨ̌tʲ > bǐtʲ	/ɨ/ > /i/
+bɨ̌ːtʲi > bɨ̌tʲi	All long pitch accents except neo-acute are shortened
+bɨ̌tʲi > bǐtʲi	/ɨ/ > /i/
+bǐtʲi > bǐtʲ	Loss of final /i/ on verbal infinitives without compensatory lengthening
 bǐtʲ > bˈitʲ	Pitch accent becomes stress accent
 bˈitʲ > bˈic	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
 STAGE 5: PANNONIAN RUSYN
@@ -492,7 +492,7 @@ STAGE 4: PANNONIAN RUSYN
 ʃtˈiri		Final form
 
 <Proto-Balto-Slavic "BLOOD": /krɑu̯jɑs/ <kraujas>
-	>Pannonian Rusyn: */krˈu/ - /krˈɛw/ <крев> [-2]
+	>Pannonian Rusyn: */krˈuw/ - /krˈɛw/ <крев> [-1]
 krɑu̯jɑs		Etymon
 STAGE 1: PROTO-SLAVIC
 krɑu̯jɑs > krɑu̯is	/jɑs/ > /is/ [UNCERTAIN]
@@ -500,11 +500,19 @@ krɑu̯is > kruːis	/ɑu̯/ > /uː/
 kruːis > kruːi	Loss of nominal/adjectival /-s/ suffix
 kruːi > kruːĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 kruːĭ > krûːĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: SLOVAK
-krûːĭ > krûĭ	All long pitch accents except neo-acute are shortened
-krûĭ > krû	Loss of weak yers /ĭ, ŭ/ > ∅
-krû > krˈu	Pitch accent becomes stress accent
-krˈu		Final form
+krûːĭ > krûːwĭ	Hiatus resolution
+krûːwĭ > krûːvĭ	/w/ > /v/
+STAGE 2: WEST SLAVIC
+krûːvĭ > krûːvʲĭ	West Slavic palatalization before front vowels
+STAGE 3: SLOVAK
+krûːvʲĭ > krûvʲĭ	All long pitch accents except neo-acute are shortened
+krûvʲĭ > krûvʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+krûvʲ > krˈuvʲ	Pitch accent becomes stress accent
+krˈuvʲ > krˈuv	Loss of palatalization elsewhere
+krˈuv > krˈuʋ	/v/ > /ʋ/
+STAGE 4: PANNONIAN RUSYN
+krˈuʋ > krˈuw	/ʋ/ > /w/ in syllable coda
+krˈuw		Final form
 
 <Proto-Balto-Slavic "FLOWER": /kwai̯tɑs/ <kwaitas>
 	>Pannonian Rusyn: /kʋˈɛt/ <квет> (13 changes)
@@ -539,31 +547,17 @@ konsti > kônsti	Formerly unaccented words acquire falling pitch accent on penu
 kônsti > kõ̂ːsti	Vowels nasalized before NC syllable coda
 STAGE 2: WEST SLAVIC
 kõ̂ːsti > kõ̂ːstʲi	West Slavic palatalization before front vowels
-kõ̂ːstʲi > kõ̂ːstʲ	Loss of final /i/ on verbal infinitives
 STAGE 3: PROTO-CZECH-SLOVAK
-kõ̂ːstʲ > kûːstʲ	Vowel denasalization: /õ/ > /u/
+kõ̂ːstʲi > kûːstʲi	Vowel denasalization: /õ/ > /u/
 STAGE 4: SLOVAK
-kûːstʲ > kûstʲ	All long pitch accents except neo-acute are shortened
-kûstʲ > kˈustʲ	Pitch accent becomes stress accent
-kˈustʲ > kˈusc	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
+kûːstʲi > kûstʲi	All long pitch accents except neo-acute are shortened
+kûstʲi > kûːstʲ	Loss of final /i/ on verbal infinitives with compensatory lengthening of preceding vowel
+kûːstʲ > kˈuːstʲ	Pitch accent becomes stress accent
+kˈuːstʲ > kˈuːsc	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
 STAGE 5: PANNONIAN RUSYN
+kˈuːsc > kˈusc	Loss of vowel length distinctions
 kˈusc > kˈusʦ	/c, ɟ/ merged with /ʦ, ʣ/
 kˈusʦ		Final form
-
-<Proto-Balto-Slavic "WHAT": /kɑs/ <kas>
-	>Pannonian Rusyn: */kˈɛs/ - /ʦˈɔ/ <цо> [-3]
-kɑs		Etymon
-STAGE 1: PROTO-SLAVIC
-kɑs > kos	Short /ɑ/ > /o/
-kos > kus	/-os/ suffix reduced to /-us/ [UNCERTAIN]
-kus > kŭs	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
-kŭs > kŭ̂s	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: SLOVAK
-kŭ̂s > ks	Loss of weak yers /ĭ, ŭ/ > ∅
-ks > kɛs	Fleeting vowel epenthesis to resolve illegal clusters
-STAGE 3: PANNONIAN RUSYN
-kɛs > kˈɛs	Stress fixed on penultimate syllable
-kˈɛs		Final form
 
 <Proto-Balto-Slavic "COW": /kɑ́rˀwɑːˀ/ <kárˀwāˀ>
 	>Pannonian Rusyn: /krˈaʋa/ <крава> (11 changes)
@@ -774,6 +768,22 @@ mɦlǎ > mɦlˈa	Pitch accent becomes stress accent
 mɦlˈa > mɦɫˈa	/l/ darkening
 mɦɫˈa		Final form
 
+<Proto-Balto-Slavic "MY": /mɑjɑs/ <majas>
+	>Pannonian Rusyn: /mˈɔj/ <мой> (9 changes)
+mɑjɑs		Etymon
+STAGE 1: PROTO-SLAVIC
+mɑjɑs > mɑis	/jɑs/ > /is/ [UNCERTAIN]
+mɑis > mois	Short /ɑ/ > /o/
+mois > moi	Loss of nominal/adjectival /-s/ suffix
+moi > moĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+moĭ > môĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+môĭ > môjĭ	Hiatus resolution
+STAGE 2: SLOVAK
+môjĭ > môj	Loss of weak yers /ĭ, ŭ/ > ∅
+môj > mˈoj	Pitch accent becomes stress accent
+mˈoj > mˈɔj	/o/ > /ɔ/
+mˈɔj		Final form
+
 <Proto-Balto-Slavic "BRAIN": /mɑzɡɑ́s/ <masgás>
 	>Pannonian Rusyn: */mˈɔz̥x/ - /mˈɔzɔɡ̊/ <мозоґ> [-3]
 mɑzɡɑ́s		Etymon
@@ -817,7 +827,7 @@ mûʒ̊ > mˈuʒ̊	Pitch accent becomes stress accent
 mˈuʒ̊		Final form
 
 <Proto-Balto-Slavic "POWER": /mɑɡtis/ <magtis>
-	>Pannonian Rusyn: /mˈɔʦ/ <моц> (11 changes)
+	>Pannonian Rusyn: /mˈɔʦ/ <моц> (12 changes)
 mɑɡtis		Etymon
 STAGE 1: PROTO-SLAVIC
 mɑɡtis > mɑktis	Regressive voicing assimilation
@@ -828,10 +838,11 @@ mocis > moci	Loss of nominal/adjectival /-s/ suffix
 moci > mocĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 mocĭ > môcĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
-môcĭ > môʦĭ	/c/ > /ʦ/
+môcĭ > môʦʲĭ	/c/ > /ʦʲ/
 STAGE 3: SLOVAK
-môʦĭ > môʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-môʦ > mˈoʦ	Pitch accent becomes stress accent
+môʦʲĭ > môʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+môʦʲ > mˈoʦʲ	Pitch accent becomes stress accent
+mˈoʦʲ > mˈoʦ	Loss of palatalization elsewhere
 mˈoʦ > mˈɔʦ	/o/ > /ɔ/
 mˈɔʦ		Final form
 
@@ -930,7 +941,7 @@ nˈoɦa > nˈɔɦa	/o/ > /ɔ/
 nˈɔɦa		Final form
 
 <Proto-Balto-Slavic "NIGHT": /nɑ́ktis/ <náktis>
-	>Pannonian Rusyn: /nˈɔʦ/ <ноц> (10 changes)
+	>Pannonian Rusyn: /nˈɔʦ/ <ноц> (11 changes)
 nɑ́ktis		Etymon
 STAGE 1: PROTO-SLAVIC
 nɑ́ktis > nóktis	Short /ɑ/ > /o/
@@ -940,10 +951,11 @@ nôkis > nôcis	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, 
 nôcis > nôci	Loss of nominal/adjectival /-s/ suffix
 nôci > nôcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 STAGE 2: WEST SLAVIC
-nôcĭ > nôʦĭ	/c/ > /ʦ/
+nôcĭ > nôʦʲĭ	/c/ > /ʦʲ/
 STAGE 3: SLOVAK
-nôʦĭ > nôʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-nôʦ > nˈoʦ	Pitch accent becomes stress accent
+nôʦʲĭ > nôʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+nôʦʲ > nˈoʦʲ	Pitch accent becomes stress accent
+nˈoʦʲ > nˈoʦ	Loss of palatalization elsewhere
 nˈoʦ > nˈɔʦ	/o/ > /ɔ/
 nˈɔʦ		Final form
 
@@ -986,6 +998,25 @@ STAGE 5: SLOVAK
 jǎɦa > jˈaɦa	Pitch accent becomes stress accent
 jˈaɦa		Final form
 
+<Proto-Balto-Slavic "OVEN": /péktis/ <péktis>
+	>Pannonian Rusyn: /pˈɛʦ/ <пец> (11 changes)
+péktis		Etymon
+STAGE 1: PROTO-SLAVIC
+péktis > pêktis	Non-acuted accented syllables acquire falling pitch
+pêktis > pêkis	/kt, ɡd/ > /k, ɡ/
+pêkis > pêcis	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+pêcis > pêci	Loss of nominal/adjectival /-s/ suffix
+pêci > pêcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: WEST SLAVIC
+pêcĭ > pʲêcĭ	West Slavic palatalization before front vowels
+pʲêcĭ > pʲêʦʲĭ	/c/ > /ʦʲ/
+STAGE 3: SLOVAK
+pʲêʦʲĭ > pʲêʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+pʲêʦʲ > pʲˈeʦʲ	Pitch accent becomes stress accent
+pʲˈeʦʲ > pˈeʦ	Loss of palatalization elsewhere
+pˈeʦ > pˈɛʦ	/e/ > /ɛ/
+pˈɛʦ		Final form
+
 <Proto-Balto-Slavic "FIVE": /péŋki/ <pénki>
 	>Pannonian Rusyn: */pˈɛʦ/ - /pˈɛjʦ/ <пейц> [-1]
 péŋki		Etymon
@@ -996,15 +1027,15 @@ pêŋci > pêŋcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 pêŋcĭ > pẽ̂ːcĭ	Vowels nasalized before NC syllable coda
 STAGE 2: WEST SLAVIC
 pẽ̂ːcĭ > pʲẽ̂ːcĭ	West Slavic palatalization before front vowels
-pʲẽ̂ːcĭ > pʲẽ̂ːʦĭ	/c/ > /ʦ/
-pʲẽ̂ːʦĭ > pʲæ̃̂ːʦĭ	Proto-Slavic <*ę> /ẽ/ > /æ̃/
+pʲẽ̂ːcĭ > pʲẽ̂ːʦʲĭ	/c/ > /ʦʲ/
+pʲẽ̂ːʦʲĭ > pʲæ̃̂ːʦʲĭ	Proto-Slavic <*ę> /ẽ/ > /æ̃/
 STAGE 3: PROTO-CZECH-SLOVAK
-pʲæ̃̂ːʦĭ > pʲæ̂ːʦĭ	Vowel denasalization: /æ̃/ > /æ/
+pʲæ̃̂ːʦʲĭ > pʲæ̂ːʦʲĭ	Vowel denasalization: /æ̃/ > /æ/
 STAGE 4: SLOVAK
-pʲæ̂ːʦĭ > pʲæ̂ʦĭ	All long pitch accents except neo-acute are shortened
-pʲæ̂ʦĭ > pʲæ̂ʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-pʲæ̂ʦ > pʲˈæʦ	Pitch accent becomes stress accent
-pʲˈæʦ > pˈæʦ	Loss of palatalization elsewhere
+pʲæ̂ːʦʲĭ > pʲæ̂ʦʲĭ	All long pitch accents except neo-acute are shortened
+pʲæ̂ʦʲĭ > pʲæ̂ʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+pʲæ̂ʦʲ > pʲˈæʦʲ	Pitch accent becomes stress accent
+pʲˈæʦʲ > pˈæʦ	Loss of palatalization elsewhere
 STAGE 5: PANNONIAN RUSYN
 pˈæʦ > pˈɛʦ	/æ/ merged with /ɛ/
 pˈɛʦ		Final form
@@ -1017,9 +1048,9 @@ piːtei̯ > piːti	/ei̯/ > /i/
 piːti > pîːti	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
 pîːti > pʲîːtʲi	West Slavic palatalization before front vowels
-pʲîːtʲi > pʲîːtʲ	Loss of final /i/ on verbal infinitives
 STAGE 3: SLOVAK
-pʲîːtʲ > pʲîtʲ	All long pitch accents except neo-acute are shortened
+pʲîːtʲi > pʲîtʲi	All long pitch accents except neo-acute are shortened
+pʲîtʲi > pʲîtʲ	Loss of final /i/ on verbal infinitives without compensatory lengthening
 pʲîtʲ > pʲˈitʲ	Pitch accent becomes stress accent
 pʲˈitʲ > pʲˈic	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
 pʲˈic > pˈic	Loss of palatalization elsewhere
@@ -1310,6 +1341,28 @@ svʲˈɛt > svˈɛt	Loss of palatalization elsewhere
 svˈɛt > sʋˈɛt	/v/ > /ʋ/
 sʋˈɛt		Final form
 
+<Proto-Balto-Slavic "FLOW": /tektei̯/ <tektei>
+	>Pannonian Rusyn: */ʦˈɛʦ/ - /ʧˈɛʧiʦ/ <чечиц> [-3]
+tektei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+tektei̯ > tekei̯	/kt, ɡd/ > /k, ɡ/
+tekei̯ > tecei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+tecei̯ > teci	/ei̯/ > /i/
+teci > têci	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: WEST SLAVIC
+têci > tʲêci	West Slavic palatalization before front vowels
+tʲêci > tʲêʦʲi	/c/ > /ʦʲ/
+STAGE 3: SLOVAK
+tʲêʦʲi > tʲêːʦʲ	Loss of final /i/ on verbal infinitives with compensatory lengthening of preceding vowel
+tʲêːʦʲ > tʲˈeːʦʲ	Pitch accent becomes stress accent
+tʲˈeːʦʲ > cˈeːʦʲ	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
+cˈeːʦʲ > cˈeːʦ	Loss of palatalization elsewhere
+cˈeːʦ > cˈɛːʦ	/e/ > /ɛ/
+STAGE 4: PANNONIAN RUSYN
+cˈɛːʦ > cˈɛʦ	Loss of vowel length distinctions
+cˈɛʦ > ʦˈɛʦ	/c, ɟ/ merged with /ʦ, ʣ/
+ʦˈɛʦ		Final form
+
 <Proto-Balto-Slavic "THREE": /tríjes/ <tríjes>
 	>Pannonian Rusyn: */tˈɛrjɛ/ - /trˈi/ <три> [-4]
 tríjes		Etymon
@@ -1348,7 +1401,7 @@ tî > tˈi	Pitch accent becomes stress accent
 tˈi		Final form
 
 <Proto-Balto-Slavic "TAKE": /uzʲímtei̯/ <uźímtei>
-	>Pannonian Rusyn: */zˈaʦ/ - /ʋʒˈaʦ/ <вжац> [-2]
+	>Pannonian Rusyn: */zˈɪ̯aʦ/ - /ʋʒˈaʦ/ <вжац> [-4]
 uzʲímtei̯		Etymon
 STAGE 1: PROTO-SLAVIC
 uzʲímtei̯ > uzʲîmtei̯	Non-acuted accented syllables acquire falling pitch
@@ -1361,18 +1414,19 @@ ŭ̂zʲẽti > ŭ̂zẽti	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 STAGE 2: WEST SLAVIC
 ŭ̂zẽti > ŭ̂zʲẽtʲi	West Slavic palatalization before front vowels
 ŭ̂zʲẽtʲi > ŭ̂zʲæ̃tʲi	Proto-Slavic <*ę> /ẽ/ > /æ̃/
-ŭ̂zʲæ̃tʲi > ŭ̂zʲæ̃tʲ	Loss of final /i/ on verbal infinitives
 STAGE 3: PROTO-CZECH-SLOVAK
-ŭ̂zʲæ̃tʲ > ŭ̂zʲætʲ	Vowel denasalization: /æ̃/ > /æ/
+ŭ̂zʲæ̃tʲi > ŭ̂zʲætʲi	Vowel denasalization: /æ̃/ > /æ/
 STAGE 4: SLOVAK
-ŭ̂zʲætʲ > zʲæ̂tʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-zʲæ̂tʲ > zʲˈætʲ	Pitch accent becomes stress accent
-zʲˈætʲ > zʲˈæc	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
-zʲˈæc > zˈæc	Loss of palatalization elsewhere
-zˈæc > zˈac	/æ/ merged with /a/ except after labials
+ŭ̂zʲætʲi > zʲæ̂tʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+zʲæ̂tʲi > zʲæ̂ːtʲ	Loss of final /i/ on verbal infinitives with compensatory lengthening of preceding vowel
+zʲæ̂ːtʲ > zʲˈæːtʲ	Pitch accent becomes stress accent
+zʲˈæːtʲ > zʲˈæːc	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
+zʲˈæːc > zˈæːc	Loss of palatalization elsewhere
+zˈæːc > zɪ̯ˈac	Long stressed /æː/ > /ɪ̯a/
 STAGE 5: PANNONIAN RUSYN
-zˈac > zˈaʦ	/c, ɟ/ merged with /ʦ, ʣ/
-zˈaʦ		Final form
+zɪ̯ˈac > zˈɪ̯ac	Stress fixed on penultimate syllable
+zˈɪ̯ac > zˈɪ̯aʦ	/c, ɟ/ merged with /ʦ, ʣ/
+zˈɪ̯aʦ		Final form
 
 <Proto-Balto-Slavic "FIRE": /úŋɡnis/ <úngnis>
 	>Pannonian Rusyn: */ŋɦˈɛɲ/ - /ˈɔɦɛɲ/ <огень> [-3]
@@ -1618,12 +1672,12 @@ zʲĭnɑ̂ti > zĭnɑ̂ti	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
 STAGE 2: WEST SLAVIC
 zĭnɑ̂ti > zĭnâti	/ɑ/ > /a/
 zĭnâti > zʲĭnâtʲi	West Slavic palatalization before front vowels
-zʲĭnâtʲi > zʲĭnâtʲ	Loss of final /i/ on verbal infinitives
 STAGE 3: PROTO-CZECH-SLOVAK
-zʲĭnâtʲ > zʲĭ̂natʲ	All pitch accents shift to first syllable
+zʲĭnâtʲi > zʲĭ̂natʲi	All pitch accents shift to first syllable
 STAGE 4: SLOVAK
-zʲĭ̂natʲ > zʲnâtʲ	Loss of weak yers /ĭ, ŭ/ > ∅
-zʲnâtʲ > znâtʲ	Palatalization lost before non-palatalized consonants
+zʲĭ̂natʲi > zʲnâtʲi	Loss of weak yers /ĭ, ŭ/ > ∅
+zʲnâtʲi > znâtʲi	Palatalization lost before non-palatalized consonants
+znâtʲi > znâtʲ	Loss of final /i/ on verbal infinitives without compensatory lengthening
 znâtʲ > znˈatʲ	Pitch accent becomes stress accent
 znˈatʲ > znˈac	Palatalization strengthening: /tʲ, dʲ, nʲ/ > /c, ɟ, ɲ/
 STAGE 5: PANNONIAN RUSYN
@@ -1823,14 +1877,15 @@ oticu > otĭcŭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 otĭcŭ > otĭ̂cŭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
 STAGE 2: WEST SLAVIC
 otĭ̂cŭ > otʲĭ̂cŭ	West Slavic palatalization before front vowels
-otʲĭ̂cŭ > otʲĭ̂ʦŭ	/c/ > /ʦ/
+otʲĭ̂cŭ > otʲĭ̂ʦʲŭ	/c/ > /ʦʲ/
 STAGE 3: PROTO-CZECH-SLOVAK
-otʲĭ̂ʦŭ > ôtʲĭʦŭ	All pitch accents shift to first syllable
+otʲĭ̂ʦʲŭ > ôtʲĭʦʲŭ	All pitch accents shift to first syllable
 STAGE 4: SLOVAK
-ôtʲĭʦŭ > ôtʲĭʦ	Loss of weak yers /ĭ, ŭ/ > ∅
-ôtʲĭʦ > ôtʲʦ	Strong yers /ĭ, ŭ/ deleted
-ôtʲʦ > ôʦ	/tʦ, dʦ/ > /ʦ/
-ôʦ > ˈoʦ	Pitch accent becomes stress accent
+ôtʲĭʦʲŭ > ôtʲĭʦʲ	Loss of weak yers /ĭ, ŭ/ > ∅
+ôtʲĭʦʲ > ôtʲʦʲ	Strong yers /ĭ, ŭ/ deleted
+ôtʲʦʲ > ôʦʲ	/tʦ, dʦ/ > /ʦ/
+ôʦʲ > ˈoʦʲ	Pitch accent becomes stress accent
+ˈoʦʲ > ˈoʦ	Loss of palatalization elsewhere
 ˈoʦ > ˈɔʦ	/o/ > /ɔ/
 ˈɔʦ		Final form
 

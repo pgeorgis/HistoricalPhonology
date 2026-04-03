@@ -1,4 +1,4 @@
-from datasets.Romance.transforms.GalloRomance import GalloRoman
+from datasets.Romance.transforms.GalloRomance.GalloRomance import GalloRoman
 from datasets.Romance.transforms.ItaloWesternRomance import Italy
 from datasets.Romance.transforms.regions import Italy, Liguria
 from histphon.constants import CONSONANTS, VOWELS

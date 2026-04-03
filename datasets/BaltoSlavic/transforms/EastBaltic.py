@@ -67,7 +67,7 @@ def toLithuanian(word, pos='', regions=[], **kwargs):
 
     # Unaccented words acquire rising pitch accent on final syllable
     # for verbs, final syllable of stem
-    if not re.search('[̂̌́]', word.form):
+    if not word.matches('[̂̌́]'):
         if VERB_TAG in word.pos:
             if 'ˀ' in word.form:
                 word.sub(rf'([{VOWELS}]̃?ː?[rlmn]?ˀ?)([^{VOWELS}ˀː])*ti$', r'\1̂\2ti', description='Unaccented verbs acquire falling pitch on final acute syllable of stem')

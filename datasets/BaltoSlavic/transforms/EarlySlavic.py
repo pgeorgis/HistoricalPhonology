@@ -10,7 +10,7 @@ from phonUtils.phonUtils.phonTransforms import (finalDevoicing,
                                                 progressiveVoicingAssimilation,
                                                 regressiveVoicingAssimilation,
                                                 shiftAccent)
-from phonUtils.phonUtils.segment import segment_ipa
+from phonUtils.phonUtils.segment import segment_ipa, segment_is_vowel
 
 # (Common) Slavic accent types
 ACUTE_ACCENT = "ACUTE"
@@ -180,14 +180,49 @@ def TransformYers(form, weak_front='', weak_back='', strong_front=None, strong_b
     return form
 
 
-def yerLoss(form, type, remove_accent=False, **kwargs):
+def yerLoss(form: str,
+            type: str,
+            remove_accent: bool = False,
+            syllabify_liquids: bool = True,
+            compensatory_lengthening: bool = False,
+            compensatory_lengthening_exceptions: list = [],
+            **kwargs
+            ) -> str:
     """Handles deletion of yers with subsequent syllabification of liquids and/or pitch accent shift."""
     original_form = form
     yer_accent = re.search(r'ˈ?([iu]̆)([̂̌]?)', form)
     # Skip if no yer found
     if not yer_accent:
         return form
-    
+
+    # Compensatory lengthening
+    if compensatory_lengthening:
+        segments, weak_yer_idx, strong_yer_idx = HavliksLaw(form)
+        lost_yer_indices = []
+        if type in ("STRONG", "ALL"):
+            lost_yer_indices.extend(strong_yer_idx)
+        if type in ("WEAK", "ALL"):
+            lost_yer_indices.extend(weak_yer_idx)
+        lost_yer_indices.sort()
+        start_idx = -1
+        for yer_idx in lost_yer_indices:
+            for i in range(yer_idx - 1, start_idx, -1):
+                if segment_is_vowel(segments[i]):
+                    lengthened = re.sub(fr"([{VOWELS}][̆̃]?[̂̌̀́]?)ː?(?!̯)", r'\1ː', segments[i])
+                    hyp_segments = segments[:]
+                    hyp_segments[i] = lengthened
+                    hyp_form = ''.join(hyp_segments)
+                    violated_exception = False
+                    for exc in compensatory_lengthening_exceptions:
+                        if re.search(exc, hyp_form) and not re.search(exc, ''.join(segments)):
+                            violated_exception = True
+                            break
+                    if violated_exception is False:
+                        segments[i] = lengthened
+                    start_idx = i
+                    break
+        form = ''.join(segments)
+
     # Loss of yers /ĭ, ŭ/ > ∅
     strong_front = strong_back = None
     weak_front = weak_back = ""
@@ -205,8 +240,9 @@ def yerLoss(form, type, remove_accent=False, **kwargs):
     )
 
     # Syllabify liquids
-    form = re.sub(rf'([^̩ː̆{VOWELS}̃̀̂̌])([rlɫ])([̀́̂̌]?)(ʲ?)([^̩ʲj{VOWELS}̃ˈ̀́̂̌])', r'\1\2̩\3\4\5', form)
-    form = re.sub(r"([̀́̂̌])̩", r'̩\1', form)
+    if syllabify_liquids:
+        form = re.sub(rf'([^̩ː̆{VOWELS}̃̀̂̌])([rlɫ])([̀́̂̌]?)(ʲ?)([^̩ʲj{VOWELS}̃ˈ̀́̂̌])', r'\1\2̩\3\4\5', form)
+        form = re.sub(r"([̀́̂̌])̩", r'̩\1', form)
 
     # Pitch accent/stress from lost yer
     if not remove_accent:
@@ -258,7 +294,7 @@ def deriveCommonSlavicAccent(word: Reflex):
     # Accentual class C: stress alternates between first syllable of stem and ending
     # Circumflex accent if falling, else short (unsure)
     elif accentual_paradigm == "C":
-        if re.search(r"̂", word.form):
+        if word.matches(r"̂"):
             return CIRCUMFLEX_ACCENT
         else:
             return SHORT_ACCENT
@@ -270,7 +306,7 @@ def deriveCommonSlavicAccent(word: Reflex):
         return UNKNOWN_ACCENT
 
 
-def HavliksLaw(word):
+def HavliksLaw(word: str) -> tuple[list, list, list]:
     """Havlík's law describes the pattern in which weak and strong yers occur. 
     Counting from the last yer in a word, the final yer is weak, 
     the previous yer is strong, the previous yer is weak, etc., 
@@ -478,7 +514,7 @@ def toProtoSlavic(word, regions=[], **kwargs):
         word.sub(rf"(^[{CONSONANTS}ʲ]*[{VOWELS}]̃?)́", r'\1̂', description="Meillet's Law: words with mobile accent paradigm lose acute in first syllable and acquire falling tone")
 
     # Unaccented + non-acuted words acquire falling accent on penultimate syllable
-    if not re.search("[̀́̂̌ˀ]", word.form):
+    if not word.matches("[̀́̂̌ˀ]"):
         word.transform(shiftAccent,
                        n_syl=-2,
                        accent_ch="̂",
@@ -507,6 +543,13 @@ def toProtoSlavic(word, regions=[], **kwargs):
     
     # Simplification of clusters
     word.sub('ps', 's', description='Simplification of clusters')
+
+    # Hiatus resolution
+    word.multisub(
+        patterns=[rf'(u[̂̌]?ː?)([{VOWELS}])(?!̯)', rf'([{VOWELS}]̃?[̂̌]?ː?)([{VOWELS}])(?!̯)'],
+        repls=[r'\1w\2', r'\1j\2'],
+        description='Hiatus resolution'
+    )
    
     # /w/ lost in syllable onset before unaccented rounded vowels
     word.sub(r'^w(?=[uoɔ][ː̃]?($|[^̂́̌ː̃ˀ]))', '', description='Initial /w/ lost before rounded vowels')

@@ -195,7 +195,7 @@ def toOldEastSlavic(word: Reflex, **kwargs) -> Reflex:
     )
 
     # Unaccented words without stress get stress accent on penultimate syllable
-    if not re.search('ˈ', word.form):
+    if not word.matches('ˈ'):
         word.transform(shiftStress, n_syl=-2, description='Unaccented words acquire stress on penultimate syllable', uncertain=True)
 
     # Vowel denasalization
@@ -311,8 +311,8 @@ def toRuthenian(word: Reflex, **kwargs) -> Reflex:
             "kvɛːtŭ̂kɑ",  # FLOWER
             "mɑɡtis",  # POWER
         ],
-        patterns=['ː'],
-        repls=[''],
+        patterns=['ː', '[iu]̆'],
+        repls=['', ''],
         source=ProtoLechitic,
         description='Borrowed from Early Polish'
     )

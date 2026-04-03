@@ -1,5 +1,5 @@
-Proto-Balto-Slavic > Čakavian: 45.5% [55/121]
-Average 9.5 innovations
+Proto-Balto-Slavic > Čakavian: 46.0% [58/126]
+Average 9.3 innovations
 
 Čakavian phones: 29 consonants, 23 vowels
 Consonants: b, b̥, c, d, d̥, j, k, l, m, n, p, r, r̩̂, r̩, r̩̂, s, t, x, z, z̥, ɡ, ɡ̊, ɲ, ʃ, ʋ, ʒ, ʒ̊, ʦ, ʧ
@@ -293,7 +293,10 @@ STAGE 2: COMMON SLAVIC
 ĭ̂n > jĭ̂n	Addition of /j/ before word-initial front vowels
 STAGE 3: SOUTH SLAVIC
 jĭ̂n > în	Initial <jь> > /i/
-STAGE 4: ŠTOKAVIAN-ČAKAVIAN
+STAGE 4: SOUTHWEST SLAVIC
+în > in	Prepositions lose pitch accent
+STAGE 5: ŠTOKAVIAN-ČAKAVIAN
+in > în	Unaccented words acquire falling tone on penultimate syllable
 în > îːn	Falling accents lengthened in closed syllables before a sonorant
 îːn		Final form
 
@@ -456,7 +459,7 @@ STAGE 2: SOUTHWEST SLAVIC
 ʧetîri		Final form
 
 <Proto-Balto-Slavic "BLOOD": /krɑu̯jɑs/ <kraujas>
-	>Čakavian: */krûː/ - /kr̩̂ʋ/ <kȑv> [-2]
+	>Čakavian: */krûːʋ/ - /kr̩̂ʋ/ <kȑv> [-2]
 krɑu̯jɑs		Etymon
 STAGE 1: PROTO-SLAVIC
 krɑu̯jɑs > krɑu̯is	/jɑs/ > /is/ [UNCERTAIN]
@@ -464,9 +467,12 @@ krɑu̯is > kruːis	/ɑu̯/ > /uː/
 kruːis > kruːi	Loss of nominal/adjectival /-s/ suffix
 kruːi > kruːĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
 kruːĭ > krûːĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+krûːĭ > krûːwĭ	Hiatus resolution
+krûːwĭ > krûːvĭ	/w/ > /v/
 STAGE 2: SOUTHWEST SLAVIC
-krûːĭ > krûː	Loss of weak yers /ĭ, ŭ/ > ∅
-krûː		Final form
+krûːvĭ > krûːv	Loss of weak yers /ĭ, ŭ/ > ∅
+krûːv > krûːʋ	/v/ > /ʋ/
+krûːʋ		Final form
 
 <Proto-Balto-Slavic "FLOWER": /kwai̯tɑs/ <kwaitas>
 	>Čakavian: /ʦʋîːt/ <cvȋt> (12 changes)
@@ -583,6 +589,17 @@ lêd > lêːd	Circumflex accent lengthens in monosyllabic words
 STAGE 3: ČAKAVIAN
 lêːd > lêːd̥	Final obstruent devoicing
 lêːd̥		Final form
+
+<Proto-Balto-Slavic "LIE": /léɡtei̯/ <légtei>
+	>Čakavian: /lêci/ <lȅći> (5 changes)
+léɡtei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+léɡtei̯ > léktei̯	Regressive voicing assimilation
+léktei̯ > lêktei̯	Non-acuted accented syllables acquire falling pitch
+lêktei̯ > lêkei̯	/kt, ɡd/ > /k, ɡ/
+lêkei̯ > lêcei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+lêcei̯ > lêci	/ei̯/ > /i/
+lêci		Final form
 
 <Proto-Balto-Slavic "PEOPLE": /ljɑ́u̯dis/ <ljáudis>
 	>Čakavian: */ljâːd̥/ - /lûːdi/ <ljûdi> [-3]
@@ -759,6 +776,22 @@ STAGE 3: ŠTOKAVIAN-ČAKAVIAN
 mõ̂ːdər > mûːdər	Denasalization: /õ/ > /u/
 mûːdər > mûːdar	/ə/ > /a/
 mûːdar		Final form
+
+<Proto-Balto-Slavic "MY": /mɑjɑs/ <majas>
+	>Čakavian: */môːj/ - /mǒːj/ <mõj> [-1]
+mɑjɑs		Etymon
+STAGE 1: PROTO-SLAVIC
+mɑjɑs > mɑis	/jɑs/ > /is/ [UNCERTAIN]
+mɑis > mois	Short /ɑ/ > /o/
+mois > moi	Loss of nominal/adjectival /-s/ suffix
+moi > moĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+moĭ > môĭ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+môĭ > môjĭ	Hiatus resolution
+STAGE 2: SOUTHWEST SLAVIC
+môjĭ > môj	Loss of weak yers /ĭ, ŭ/ > ∅
+STAGE 3: ČAKAVIAN
+môj > môːj	(Neo)acute accent lengthens in monosyllabic words
+môːj		Final form
 
 <Proto-Balto-Slavic "YOUNG": /mɑldɑ́s/ <maldás>
 	>Čakavian: /mlâːd̥/ <mlȃd> (10 changes)
@@ -967,6 +1000,20 @@ STAGE 4: ČAKAVIAN
 jǎɡa > jâɡa	(Neo)acute rising tones become falling in polysyllabic words
 jâɡa		Final form
 
+<Proto-Balto-Slavic "OVEN": /péktis/ <péktis>
+	>Čakavian: /pêːc/ <pȇć> (7 changes)
+péktis		Etymon
+STAGE 1: PROTO-SLAVIC
+péktis > pêktis	Non-acuted accented syllables acquire falling pitch
+pêktis > pêkis	/kt, ɡd/ > /k, ɡ/
+pêkis > pêcis	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+pêcis > pêci	Loss of nominal/adjectival /-s/ suffix
+pêci > pêcĭ	Short /i/ and /u/ reduce to *ь /ĭ/ and *ъ /ŭ/
+STAGE 2: SOUTHWEST SLAVIC
+pêcĭ > pêc	Loss of weak yers /ĭ, ŭ/ > ∅
+pêc > pêːc	Circumflex accent lengthens in monosyllabic words
+pêːc		Final form
+
 <Proto-Balto-Slavic "FIVE": /péŋki/ <pénki>
 	>Čakavian: */pêːc/ - /pêːt/ <pȇt> [-1]
 péŋki		Etymon
@@ -1116,6 +1163,16 @@ rôɡ > rôːɡ	Circumflex accent lengthens in monosyllabic words
 STAGE 3: ČAKAVIAN
 rôːɡ > rôːɡ̊	Final obstruent devoicing
 rôːɡ̊		Final form
+
+<Proto-Balto-Slavic "CUT": /sektei̯/ <sektei>
+	>Čakavian: */sêci/ - /sîci/ <sȉći> [-1]
+sektei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+sektei̯ > sekei̯	/kt, ɡd/ > /k, ɡ/
+sekei̯ > secei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+secei̯ > seci	/ei̯/ > /i/
+seci > sêci	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+sêci		Final form
 
 <Proto-Balto-Slavic "SEVEN": /septín/ <septín>
 	>Čakavian: */sêtan/ - /sêdan/ <sȅdan> [-1]
@@ -1387,6 +1444,16 @@ slǎːma > slǎma	Old acute accent shortened
 STAGE 5: ČAKAVIAN
 slǎma > slâma	(Neo)acute rising tones become falling in polysyllabic words
 slâma		Final form
+
+<Proto-Balto-Slavic "FLOW": /tektei̯/ <tektei>
+	>Čakavian: /têci/ <tȅći> (4 changes)
+tektei̯		Etymon
+STAGE 1: PROTO-SLAVIC
+tektei̯ > tekei̯	/kt, ɡd/ > /k, ɡ/
+tekei̯ > tecei̯	Second Slavic regressive palatalization: /k, ɡ, x/ > /c, ɟ, ʃ/
+tecei̯ > teci	/ei̯/ > /i/
+teci > têci	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+têci		Final form
 
 <Proto-Balto-Slavic "HEAVY": /tiŋɡús/ <tingús>
 	>Čakavian: */tâːŋɡ̊/ - /têʒak/ <tȅžak> [-5]

@@ -9,14 +9,16 @@ from histphon.reconstruction import Lect
 def GalloRomance(word, **kwargs):
     word.set_stage('Gallo-Romance')
 
-    #Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
-    word.sub_syl(rf'ˈ([aeɛioɔu])', r'ˈ\1ː',
-                 exception=[rf'ː([{OBSTRUENTS}])(?!\1)[{CONSONANTS}]'],
-                 use_context=True,
-                 syl_type='OPEN',
-                 illegal_onset=[r'[mn][rl]'],
-                 coda_glide_as_open=False,
-                 description='Lengthening of vowels in stressed, open syllables')
+    # Lengthening of vowels in stressed, open syllables, unless followed by an obstruent + another consonant
+    word.sub_syl(
+        rf'ˈ([aeɛioɔu])', r'ˈ\1ː',
+        exception=[rf'ː([{OBSTRUENTS}])(?!\1)[{CONSONANTS}]'],
+        use_context=True,
+        syl_type='OPEN',
+        illegal_onset=[r'[mn][rl]'],
+        coda_glide_as_open=False,
+        description='Lengthening of vowels in stressed, open syllables'
+    )
 
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     if not word.in_region(Occitania):
@@ -185,7 +187,7 @@ def GalloRhaetian(word, **kwargs):
     )
 
     #Final /k/ > /c/
-    word.sub('(?<![nŋk])k$', 'c', description='Final /k/ > /c/')
+    word.sub('(?<![nŋrlk])k$', 'c', description='Final /k/ > /c/')
 
     #Palatalization: /ka, ɡa/ > /ca, ɟa/
     word.multisub(

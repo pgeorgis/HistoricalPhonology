@@ -6,7 +6,7 @@ from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
 from transforms.IberoRomance.Spanish import Spanish, Asturian
 from transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
-from transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, ModernFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
+from transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, StandardParisianFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
 from transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
 from transforms.GalloRomance.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
 from transforms.ItaloDalmatian.CentralItaloRomance import Italian, Corsican, Gallurese, Sassarese
@@ -91,7 +91,7 @@ ancestral_tree = {
                                         "Early Modern French": {
                                             "descendants": {
                                                 "Québécois French": Quebecois,
-                                                "French": ModernFrench,
+                                                "French": StandardParisianFrench,
                                                 "Haitian Creole": HaitianCreole,
                                             },
                                         },

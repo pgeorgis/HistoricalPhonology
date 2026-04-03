@@ -51,7 +51,7 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     # Borrowings from Old French
     oldFrenchBorrowingPatterns = [
         "ã",
-        "ˈer",
+        "j?ˈer",
     ]
     oldFrenchBorrowingRepls = [
         "a",

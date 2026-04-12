@@ -18,9 +18,6 @@ def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
         description='Monophthongization: /ae̯, oe̯/ > /ɛː, eː/'
     )
 
-    #/uɔ/ > /ɔ/ (unsure of timing)
-    word.sub(r'u(ˈ)?ɔ', r'\1ɔ', description='/uɔ/ > /ɔ/')
-
     #Vowel /w/ unstressed vowel sequence simplified: /VwV/ > /Vw/
     #word.sub(r'(?<=[aeɛiɪoɔuʊ])w([aeɛiɪoɔuʊ])(?![̃aeɛiɪoɔuʊ])', r'w',  description='/VwV/ > /Vw/')
     #Unstressed vowel deleted between glide and obstruent
@@ -38,6 +35,13 @@ def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
 
     #/Vː/ > /V/
     word.sub(r'([aeɛiouy]̃?)ː', r'\1', description='Loss of vowel length distinctions')
+
+    # /uo~uɔ/ > /oː~ɔ/
+    word.multisub(
+        patterns=['uˈ[ɔo]ː?', 'ˈu[ɔo]ː?', 'u[ɔo]ː?'],
+        repls=['ˈoː', 'ˈoː', 'ɔ'],
+        description='/uo~uɔ/ > /oː~ɔ/'
+    )
 
     #/h/ > ø
     word.sub('h', '', description='/h/ > ø')
@@ -79,8 +83,8 @@ def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
     #/n/ added if followed by a fricative
     #lengthened nasal vowels then shortened
     word.multisub(
-        patterns=['̃(?=[fvszh])', '̃', 'ː'],
-        repls=['n', '', ''],
+        patterns=['̃(?=[fvszh])', '̃ː?'],
+        repls=['n', ''],
         description='Loss of vowel nasalization'
     )
 
@@ -105,7 +109,12 @@ def ContinentalRomance(word, **kwargs):
     return word
 
 
+Latin = Lect(
+    name = "Latin"
+)
+
 ProtoRomance = Lect(
     name = "Proto-Romance",
+    ancestor = Latin,
     innovations = [VulgarLatin2ProtoRomance]
 )

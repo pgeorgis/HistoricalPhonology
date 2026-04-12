@@ -26,7 +26,7 @@ LISTEN	Latin	auscultāre	au̯skʊɫtˈaːrɛ	ascultu	askˈultu	avʃtultˈari	7
 AUTUMN	Latin	autumnam	au̯tˈʊmnãː	toamnã	to̯ˈamnə	avtˈumnə	4
 SHEEP	Latin	berbēcem	bɛrbˈeːkɛ̃ː	birbec~birbeatsi	birbˈek~birbi̯ˈaʦi	barbe̯ˈaʦi	2
 DRINK	Latin	bibere	bˈɪbɛrɛ	beau	bi̯ˈaw	be̯ˈaeri	4
-GOOD (M.PL)	Latin	bonī	bˈɔniː	bunj	bˈuɲ	bˈuni	2
+GOOD	Latin	bonī	bˈɔniː	bunj	bˈuɲ	bˈuni	2
 CHAMBER	Latin	cameram	kˈamɛrãː	cãmarã	kˈəmarə	kˈɨmerə	2
 SING	Latin	cantāre	kantˈaːrɛ	cãntu	kˈɨntu	kɨntˈari	5
 HUNT	Latin	captiāre	kaptiˈaːrɛ	caftu	kˈaftu	kəpʦˈari	6
@@ -42,20 +42,20 @@ SHORT	Latin	curtum	kˈʊrtʊ̃ː	shcurtu	ʃkˈurtu	kˈurtu	1
 SUMMIT	Latin	cȳmam	kˈyːmãː	țumã	ʦˈumə	ʧˈumə	1
 GIVE	Latin	dare	dˈarɛ	dau	dˈaw	dˈari	2
 TEN	Latin	decem	dˈɛkɛ̃ː	dzatsi	ʣˈaʦi	ʣˈeʦi	1
-GOD	Latin	deus	dˈeʊs	dzã	ʣˈə	dˈeus	4
-SAY-INF	Latin	dīcere	dˈiːkɛrɛ	dzãc	ʣˈək	ʣˈiʦeri	5
-SAY-1SG	Latin	dīcō	dˈiːkoː	dzãc	ʣˈək	ʣˈik	1
+GOD	Latin	deum	dˈeʊ̃ː	dzã	ʣˈə	dˈe	2
+SAY	Latin	dīcere	dˈiːkɛrɛ	dzãc	ʣˈək	ʣˈiʦeri	5
+SAY	Latin	dīcō	dˈiːkoː	dzãc	ʣˈək	ʣˈik	1
 DAY	Latin	diem	dˈiɛ̃ː	dzuã	ʣˈuə	ʣˈii	2
 FINGER	Latin	digitum	dˈɪɡɪtʊ̃ː	dzeadzit	ʣi̯ˈaʣit	dˈeʤit	5
 LADY	Latin	dominam	dˈɔmɪnãː	doamnã	do̯ˈamnə	dˈominə	4
-GIVE-3SG	Latin	dōnat	dˈoːnat	da	dˈa	dˈunə	3
+GIVE	Latin	dōnat	dˈoːnat	da	dˈa	dˈunə	3
 SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dormu	dˈormu	dormˈiri	5
-TWO (F)	Latin	duae	dˈuae̯	dauã	dˈawə	dˈui	3
-TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dosprãdzatsi	dˈosprəʣaʦi	do̯ˈadeʦi	7
-TWO (M)	Latin	duōs	dˈuoːs	doi	dˈoj	dˈuos	2
+TWO	Latin	duae	dˈuae̯	dauã	dˈawə	dˈui	3
+TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dosprãdzatsi	dˈosprəʣaʦi	do̯ˈaːdeʦi	7
+TWO	Latin	duōs	dˈuoːs	doi	dˈoj	dˈoːs	2
 FLY	Latin	exvolāre	ɛkswɔɫˈaːrɛ	zbor	zbˈor	epsvorˈari	8
 DO	Latin	facere	fˈakɛrɛ	fac	fˈak	fˈaʦeri	4
-DO-1SG	Latin	faciō	fˈakioː	fac	fˈak	fˈaʦu	2
+DO	Latin	faciō	fˈakioː	fac	fˈak	fˈaʦu	2
 HUNGER	Latin	famem	fˈamɛ̃ː	foami	fo̯ˈami	fˈɨmi	3
 WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	feaminã	fi̯ˈaminə	fˈeminə	3
 IRON	Latin	ferrum	fˈɛrrʊ̃ː	heru	çˈeru	çˈer	1
@@ -128,9 +128,9 @@ WHEEL	Latin	rotam	rˈɔtãː	aroatã	arwˈatə	ro̯ˈatə	3
 RED	Latin	rubeum	rˈʊbeʊ̃ː	aroib	arˈojbu	rˈuj	4
 RED	Latin	russum	rˈʊssʊ̃ː	arosh	arˈoʃ	rˈus	3
 SACRED	Latin	sānctum	sˈaːŋktʊ̃ː	sãmtu	sˈɨmtu	sˈɨntu	1
-KNOW-SBJ-1SG	Latin	sciam	skˈiãː	shtiu	ʃtˈiw	ʃʦˈiə	2
+KNOW	Latin	sciam	skˈiãː	shtiu	ʃtˈiw	ʃʦˈiə	2
 KNOW	Latin	scīre	skˈiːrɛ	shtiu	ʃtˈiw	ʃʦˈiri	3
-KNOW-2SG	Latin	scīs	skˈiːs	shtii	ʃtˈii	ʃʦˈis	2
+KNOW	Latin	scīs	skˈiːs	shtii	ʃtˈii	ʃʦˈis	2
 WRITE	Latin	scrībere	skrˈiːbɛrɛ	scriu	skrˈiw	ʃtrˈieri	5
 SAFE	Latin	sēcūrum	seːkˈuːrʊ̃ː	sigur	sˈiɡur	sekˈur	3
 SIT	Latin	sedēre	sɛdˈeːrɛ	shed	ʃˈed	sede̯ˈari	8
@@ -139,20 +139,20 @@ SEVEN	Latin	septem	sˈɛptɛ̃	shapti	ʃˈapti	ʃe̯ˈapti	2
 WEEK	Latin	septimānam	sɛptɪmˈaːnãː	siptãmãnã	siptəmˈɨnə	septemˈɨnə	2
 EVENING	Latin	sēram	sˈeːrãː	searã	si̯ˈarə	se̯ˈarə	1
 SIX	Latin	sex	sˈɛks	shasi	ʃˈasi	ʃˈeps	3
-DRY (F)	Latin	siccam	sˈɪkkãː	seacã	si̯ˈakə	se̯ˈakə	1
+DRY	Latin	siccam	sˈɪkkãː	seacã	si̯ˈakə	se̯ˈakə	1
 EAR OF GRAIN	Latin	spīcum	spˈiːkʊ̃ː	schic	scˈik	spˈik	1
 STAR	Latin	stēllam	stˈeːlʲlʲãː	steau	sti̯ˈaw	ste̯ˈalə	3
 ABOVE	Latin	super	sˈʊpɛr	suprã	sˈuprə	sˈupri	1
 EARTH	Latin	terram	tˈɛrrãː	tsarã	ʦˈarə	ʦe̯ˈarə	2
 SKULL	Latin	testam	tˈɛstãː	țest	ʦˈest	ʦe̯ˈastə	4
-ALL (PL)	Latin	tōtī	tˈoːtiː	tots	tˈoʦ	tˈoʦi	1
+ALL	Latin	tōtī	tˈoːtiː	tots	tˈoʦ	tˈoʦi	1
 THREE	Latin	trēs	trˈeːs	trei	trˈej	trˈes	1
 THOU	Latin	tū	tˈuː	tu	tˈu	tˈ	1
 COUGH	Latin	tussīre	tʊssˈiːrɛ	tushescu	tuʃˈesku	tusʃˈiri	5
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	buric	burˈik	umberˈik	3
 ONE	Latin	unum	ˈuːnʊ̃ː	unu	ˈunu	ˈun	1
-COME-1SG	Latin	veniō	wˈɛnioː	vin	vˈin	jˈiɲ	2
-COME-INF	Latin	venīre	wɛnˈiːrɛ	vin	vˈin	venˈiri	4
+COME	Latin	veniō	wˈɛnioː	vin	vˈin	jˈiɲ	2
+COME	Latin	venīre	wɛnˈiːrɛ	vin	vˈin	venˈiri	4
 WIND	Latin	ventum	wˈɛntʊ̃ː	vimtu	vˈimtu	jˈintu	2
 SUMMER	Latin	vēram	wˈeːrãː	vearã	vi̯ˈarə	ve̯ˈarə	1
 WORM	Latin	vermem	wˈɛrmɛ̃ː	vermu	jˈermu	ve̯ˈarmi	5
@@ -161,4 +161,4 @@ TWENTY	Latin	vīgintī	wiːɡˈɪntiː	yinghits	jiŋɡˈiʦ	jiʤˈinʦi	4
 GREEN	Latin	viridem	wˈɪrɪdɛ̃ː	veardi	vi̯ˈardi	vˈeridi	4
 CALF	Latin	vitellum	wɪtˈɛlʲlʲʊ̃ː	vitsãl	viʦˈəl	jiʦˈel	2
 VOICE	Latin	vōcem	wˈoːkɛ̃ː	boatsi	bo̯ˈaʦi	vo̯ˈaʦi	1
-YOU (PL)	Latin	vōs	wˈoːs	voi	vˈoj	vˈos	1
+YOU	Latin	vōs	wˈoːs	voi	vˈoj	vˈos	1

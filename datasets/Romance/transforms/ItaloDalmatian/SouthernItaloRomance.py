@@ -139,9 +139,9 @@ def SouthItalian2Sicilian(word, regions=[], **kwargs):
 
     #/pj, kj, ɡj, ʤ/ palatalize to /cj, ɟj, j/
     word.multisub(
-        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', 'ŋ[ɡɟ]j', '(?<!n)ʤ', 'fj'],
-        repls=['ccj', 'cj', 'ɟɟj', 'ɟj', 'ɲɲ', 'j', 'ç'],
-        description='/pj, fj, kj, ɡj, ŋɡj, ʤ/ palatalize to /cj, ç, ɟj, ɲɲ, j/'
+        patterns=[r'kkj', 'kj', 'ɡɡj', 'ɡj', 'ŋ[ɡɟ]j', 'fj'],
+        repls=['ccj', 'cj', 'ɟɟj', 'ɟj', 'ɲɲ', 'ç'],
+        description='/pj, fj, kj, ɡj, ŋɡj/ palatalize to /cj, ç, ɟj, ɲɲ/'
     )
 
     #/vj/ simplifies to /v/ (<chiova>?)

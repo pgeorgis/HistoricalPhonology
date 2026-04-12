@@ -4,7 +4,7 @@ from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
 from transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
-from transforms.IberoRomance.Spanish import Spanish, Asturian
+from transforms.IberoRomance.Spanish import OldSpanish, CastilianSpanish, Asturian
 from transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
 from transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, StandardParisianFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
 from transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
@@ -15,12 +15,14 @@ from transforms.ItaloDalmatian.Dalmatian import Dalmatian
 from transforms.ItaloWesternRomance import Venetian, Bellunese
 from transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
 from transforms.Sardinian import Nuorese, Logudorese, Campidanese
+from transforms.EarlyRomance import Latin
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 
 # Mapping of language names/labels from data file to corresponding Lect objects
 ancestral_tree = {
     "name": "Latin",
+    "lect": Latin,
     "descendants": {
         "Sardinian": {
             "name": "Proto-Sardinian",
@@ -115,7 +117,14 @@ ancestral_tree = {
                 "Ibero-Romance": {
                     "name": "Proto-Ibero-Romance",
                     "descendants": {
-                        "Spanish": Spanish,
+                        "Castilian": {
+                            "name": "Old Spanish",
+                            "lect": OldSpanish,
+                            "descendants": {
+                                "Spanish": CastilianSpanish,
+                                # "Ladino": JudaeoSpanish,
+                            }
+                        },
                         "Asturian": Asturian,
                         "Galician-Portuguese": {
                             "name": "Proto-Galician-Portuguese",

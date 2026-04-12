@@ -378,12 +378,24 @@ class Reflex:
                         syl_i = 0, len(nucleus)-1
 
                     # Perform the substitution only if the match to be substituted does not extend beyond the indices of the syllable
-                    if re.search(pattern, tr):
-                        match_i = re.search(pattern, tr).span()
-                        if min(match_i) < min(syl_i) or max(match_i)-1 > max(syl_i):
-                            pass
+                    result = []
+                    last_end = 0
+                    for m in re.finditer(pattern, tr):
+                        start, end = m.span()
+                        # keep text before match
+                        result.append(tr[last_end:start])
+
+                        # check bounds
+                        if not (min(syl_i) <= start and end-1 <= max(syl_i)):
+                            # outside bounds -> keep original
+                            result.append(tr[start:end])
                         else:
-                            tr = re.sub(pattern, repl, tr)
+                            # inside bounds -> replace
+                            result.append(m.expand(repl))
+                        last_end = end
+                    # append remaining text
+                    result.append(tr[last_end:])
+                    tr = ''.join(result)
 
                     # Remove the context
                     if prev_coda != '':

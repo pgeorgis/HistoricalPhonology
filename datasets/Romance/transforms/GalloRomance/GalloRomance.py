@@ -27,7 +27,7 @@ def GalloRomance(word, **kwargs):
     #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     if not word.in_region(Occitania):
         word.multisub(
-            patterns=['(?<!j)ˈɛ', '(?<![rvwβ])ˈɔ'],
+            patterns=['(?<!j)ˈɛ', '(?<![vwβ])ˈɔ'],
             repls=['jˈe', 'wˈo'],
             syl_type='OPEN',
             illegal_onset=['dz'],
@@ -47,13 +47,6 @@ def GalloRomance(word, **kwargs):
         patterns=['(?<=[pbtdkɡ])[ðɣ]'], #r'([szʦʣ])ʲ?([szʦʣ]ʲ?)' #ss
         repls=['j'], #r'\1ʲ'
         description='Simplification of consonant clusters'
-    )
-
-    #Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/
-    word.multisub(
-        patterns=['tʲ', 'dʲ'],
-        repls=['ʦʲ', 'ʣʲ'],
-        description='Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
     )
 
     # Verbal infinitives lose final -e

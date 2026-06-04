@@ -193,13 +193,6 @@ def OilArpitan(word: Reflex, **kwargs):
         description='Lenition of velar fricative /ɣ/ > /j/ or even elision intervocalically after non-back vowels'
     )
 
-    # Second unstressed vowel loss: loss of intertonic (unstressed and in an interior syllable) vowels
-    word.sub(
-        r'([aeɛəioɔu].*[^ˈ])([aeɛəioɔu])([^̯].*[aeɛəioɔu])',
-        r'\1\3',
-        exception=[r'[^ˈaeɛioɔu̯ːwj]{4,}', 'wj', 'sð'],
-        description='Second intertonic vowel loss'
-    )
     # /jr/ > /r/
     word.sub_syl('jr', 'r', description='/jr/ > /r/')
 
@@ -218,6 +211,7 @@ def OilArpitan(word: Reflex, **kwargs):
     # /tm/ > /m/
     word.sub('tm', 'm')
 
+    word.end_rule('Loss of intertonic /e/')
     return word
 
 def OilArpitan2FrancoProvencal(word: Reflex, **kwargs):
@@ -576,7 +570,7 @@ def Oil2EarlyOldFrench(word: Reflex, **kwargs):
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
 
     # /ɔ/ lengthened to /ɔː/ before /v, z/ (or all voiced fricatives?)
-    word.sub('ɔ(?=[vðzʒɣ])', 'ɔː', description='/ɔ/ lengthened before voiced fricatives')
+    word.sub('ɔ(?=[vz])', 'ɔː', description='/ɔ/ lengthened before /v, z/')
 
     # /a/ > /ɑ/ before /s/ in tonic and pretonic syllables
     word.multisub(
@@ -732,6 +726,9 @@ def Oil2OldFrench(word: Reflex, **kwargs):
 
     # Insertion of /v/ to break hiatus when V1 is (back) rounded (before other vowels too?)
     word.sub(r'([oɔu])(ˈ?[eɛ])', r'\1v\2', description='Insertion of /v/ to break hiatus when first vowel is rounded')
+
+    # /rw/ simplifies to /r/
+    word.sub('rw', 'r', description='/rw/ simplifies to /r/')
 
     # /ei̯/ > /oi̯/ (not when nasal and not before /ʎ/, e.g. <oreille>)
     word.sub(r'ei̯(?!ʎ)', r'oi̯', description='/ei̯/ > /oi̯/')

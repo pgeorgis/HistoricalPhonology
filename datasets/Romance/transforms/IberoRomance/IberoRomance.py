@@ -1,3 +1,4 @@
+from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import Iberia
 from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
@@ -12,16 +13,32 @@ def IberianRomance(word, **kwargs):
     # Loss of any remaining vowel length
     word.sub('ː', '', description='Loss of remaining vowel length distinctions')
 
-    # Intervocalic /d/ > /ð/ between front vowels
-    word.sub(fr'(?<=[eɛi])d(?=ˈ?[eɛi])', 'ð', description='Intervocalic /d/ > /ð/')
+    # /β/ deleted between /i/ and unstressed vowel
+    word.sub('(?<=[i])β(?=[aeɛioɔujw])', '', description='/β/ deleted between /i/ and unstressed vowel')
+
+    # /β/ > /v/
+    word.sub('β', 'v')
+
     # Intervocalic /ð/ > /j/ or deleted
     word.multisub(
-        patterns=[r'([eɛ])ð(ˈ?)([eɛ])', 'jð', fr'(?<=[{VOWELS}jw̯])ð'],
-        repls=[r'\2\1', 'j', 'j'],
+        patterns=[r'([eɛ])ð(ˈ?)([eɛ])', 'jð', rf'([{VOWELS}])ð(?=ˈ?i)', fr'(?<=[eɛijw̯])ð'],
+        repls=[r'\2\1', 'j', r'\1j', 'j'],
         description='Intervocalic /ð/ > /j/ or deleted',
     )
-    # /b/ > /β/ after liquids
-    word.sub(fr'(?<=[rl])b', 'β', description='/b/ > /β/ after liquids')
+    # Iberian second lenition
+    word.multisub(
+        patterns=[
+            rf'([{VOWELS}][ː̯]*[wjrl]?)b(?=[rljw]?ˈ?[{VOWELS}])',
+            rf'([{VOWELS}][ː̯]*[wjr]?)d(?=[rjw]?ˈ?[{VOWELS}])',  # not adjacent to /l/
+            rf'([{VOWELS}][ː̯]*[wjrl]?)ɡ(?=[rljw]?ˈ?[{VOWELS}])',
+        ],
+        repls=[
+            r'\1β',
+            r'\1ð',
+            r'\1ɣ',
+        ],
+        description='Iberian second lenition: intervocalic /b, d, ɡ/ > /β, ð, ɣ/'
+    )
 
     #Resolution of vowels in hiatus
     word.multisub(
@@ -50,8 +67,8 @@ def IberianRomance(word, **kwargs):
     word.sub('rʲ', 'jr', description='/rʲ/ > /jr/')
     # /t/ palatalizes adjacent to /j/: /jt/ > /jtʲ/
     word.sub(rf'jt(?![{CONSONANTS}])', r'jtʲ', description='/t/ palatalizes adjacent to /j/: /jt/ > /jtʲ/')
-    # /jd/ > /d/
-    word.sub('jd', 'd')
+    # /jð/ > /ð/
+    word.sub('jð', 'ð')
 
     #Metathesis: /re/ > /er/ word-finally after non-continuants, stress also shifts
     #Stress in verbs shifts to penultimate syllable
@@ -119,11 +136,11 @@ def IberianRomance(word, **kwargs):
     #/kʎ, pʎ, fʎ/ > /ʎ/
     word.sub('[kpf]ʎ', 'ʎ', description='/kʎ, pʎ, fʎ/ > /ʎ/')
 
-    #Degeminate consonants except /n, l, s/
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦ', 'ʦʲ', 'ʣ', 'ʣʲ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of consonants except /n, l/')
+    # Degeminate consonants except /n, l, ʣʲ/
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦ', 'ʦʲ', 'f', 'v', 's', 'z', 'ʎ', 'm', 'ɲ'], description='Degemination of most consonants')
 
-    #Lenition of intervocalic /f/ > /β/
-    word.sub('(?<=[aeɛioɔu])f(?=ˈ?[aeɛioɔu])', 'β', description='Lenition of intervocalic /f/ > /β/')
+    #Lenition of intervocalic /f/ > /v/
+    word.sub(fr'(?<=[{VOWELS}])f(?=ˈ?[{VOWELS}])', 'v', description='Lenition of intervocalic /f/ > /v/')
 
     #/r, l/ are reversed in adjacent syllables
     word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔul]?)l(?!l)', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
@@ -152,6 +169,22 @@ def IberianRomance(word, **kwargs):
     # Unstressed initial /e/ raises to /i/ before velars
     # needed for <egual> > <igual>, not sure if valid elsewhere
     word.sub('^[eɛ](?=[kɡɣx])', 'i', description='Unstressed initial /e/ raises to /i/ before velars', uncertain=True)
+
+    # Borrowings from Old Occitan/Catalan
+    # NB: unsure if borrowed into Proto-Ibero-Romance or into Old Spanish / Old Galician-Portuguese separately
+    word = word.loan_from(
+        etyma=[
+            "wiˈaːtɪkʊ̃ː", # JOURNEY <viaticum> > Old Catalan/Occitan <viatge>
+        ],
+        patterns=[
+            'ʤʤ',
+        ],
+        repls=[
+            'ʤ',
+        ],
+        source=OldCatalan,
+        description='Borrowed from Old Catalan'
+    )
 
     return word
 

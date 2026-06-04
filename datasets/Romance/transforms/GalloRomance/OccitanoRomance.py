@@ -385,9 +385,15 @@ Gascon = Dialect(
     regions = [Gascony]
 )
 
+OldCatalan = Dialect(
+    OldOccitan,
+    name = "Old Catalan",
+    regions = [Catalonia],
+)
+
 Catalan = Lect(
     name = "Catalan",
-    ancestor = OldOccitan,
+    ancestor = OldCatalan,
     innovations = [OccitanoRomance2Catalan],
     regions = [Catalonia],
 )

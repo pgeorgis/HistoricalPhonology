@@ -1,8 +1,6 @@
-import re
-
 from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
                                                       ProtoRomance)
-from datasets.Romance.transforms.regions import (Alps, Gaul, Italy, Liguria,
+from datasets.Romance.transforms.regions import (Alps, Francia, Gaul, Italy, Liguria,
                                                  Occitania, Portugal, Savoy)
 from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Lect, Reflex
@@ -111,55 +109,32 @@ def WesternRomance(word: Reflex, **kwargs):
         description='/ŋ, l/ palatalize to /ɲ, ʎ/ when preceding palatalized velar'
     )
 
-    # Second palatal assibilation: /tʲ, dʲ/ > /ʦ, ʣ/
-    word.multisub(
-        patterns=['tʲ', 'dʲ'],
-        repls=['ʦʲ', 'ʣʲ'],
-        description='Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
-    )
-
-    def IntertonicVowelLoss(word, vowels_to_delete, exception=None, description=None):
+    def IntertonicVowelLoss(word, vowels_to_delete, exception=None, description=None, as_rule=False):
         vowels_to_delete = '|'.join(vowels_to_delete)
-        word.multisub(
-            patterns=[
+        if description is None:
+            description = 'Loss of intertonic vowels'
+        args = {            
+            "patterns": [
                 rf'(ˈ[{VOWELS}].*)({vowels_to_delete})(?!̯)(?=.*[{VOWELS}])',
-                rf'([{VOWELS}].*)({vowels_to_delete})(?!̯)(?=.*ˈ[{VOWELS}])',
+                rf'([{VOWELS}].*)({vowels_to_delete})(?!̯)(?=.+ˈ[{VOWELS}])',
                 
                 # Resolution of illegal consonant clusters
                 '[bd]n',
             ],
-            repls=[
+            "repls": [
                 r'\1',
                 r'\1',
                 'n',
             ],
             #Except where this would create a cluster of >3 consonants or illegal sequences
-            exception=exception,
-            description=description or 'Loss of intertonic vowels'
-        )
+            "exception": exception,
+            "description": description
+        }
+        if as_rule:
+            word.set_rule(**args, id=description)
+        word.multisub(**args)
 
-    def FirstLenition(form):
-        # post-vocalic lenition of /p, t, k, b, d, ɡ/ > /b, d, ɡ, v, ð, j/
-        # /p/ undergoes lenition after /w/ but other stops do not
-        # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/
-        # but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced
-        # Consonants before /r/ are lenited, also, and /pl/ > /bl/
-        # Final /t/ and /d/ when following a vowel are lenited.
-        
-        #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
-        #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
-        for phone, lenited in zip(['b', 'd', 'ɡ', 'p', 't', 'k', 'ʦʲ'], ['β', 'ð', 'ɣ', 'b', 'd', 'ɡ', 'ʣʲ']):
-            if phone in ('p', 'b'):
-                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=[ˈaeɛioɔuwrl])', lenited, form)
-            elif phone == 'd':
-                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=[aeɛioɔuwr])', lenited, form)
-                form = re.sub(f'(?<=[aeɛioɔu̯]){phone}(?=ˈ?[iu])', lenited, form)
-            else:
-                form = re.sub(f'(?<=[aeɛioɔu]){phone}(?=[ˈaeɛioɔuwr])', lenited, form)
-
-        return form
-
-    # Palatal assibilation: /kʲ, ɡʲ, tʲ, dʲ/ > /ʦ, ʣ, ʦ, ʣ/
+    # Palatal assibilation: /kʲ, ɡʲ/ > /ʦ~ʧ, ʣ~ʤ/
     word.multisub(
         patterns=['ɲkʲj?', 'ɲɡʲj?', 'kkʲj?', 'kʲj?'],
         repls=['ɲʧ', 'ɲʤ', 'ʦʦʲ', 'ʦʲ'],
@@ -174,13 +149,13 @@ def WesternRomance(word: Reflex, **kwargs):
     itertonic_vowel_deletion_exception = [
         r'[^ˈaeɛioɔu̯ːwjʲ]{4,}',
         r'([ʦʣ]ʲ|[ʧʤ])[^ˈaeɛioɔur]',
-        r'[kɡ]r[mn]',
-        r's[bdɡ]',
+        r'[kɡɣ]r[mn]',
+        r's[bdðɡ]',
         r'.+ʲ[^ˈaeɛioɔur]',
         r'[vβð]n',
         r'rk',
-        r'[td]k',
-        r'pd',
+        r'[tdð]k',
+        r'p[dð]',
         'wj',
     ]
     first_lenition_exception = []
@@ -188,6 +163,7 @@ def WesternRomance(word: Reflex, **kwargs):
         first_lenition_exception.extend([
             r'jd',
             r'βl',
+            rf'([{VOWELS}])ðˈ\1',
         ])
         if word.in_region(Occitania, Alps, Italy): # Gallo-Romance except Oïl-Arpitan
             itertonic_vowel_deletion_exception.extend([
@@ -197,7 +173,7 @@ def WesternRomance(word: Reflex, **kwargs):
     else: # Iberian Romance
         itertonic_vowel_deletion_exception.extend([
             r'rbr',
-            r'ʦʲ?r',
+            r'[ʦʣ]ʲ?r',
             'rsk',
             'jd',
             'bð',
@@ -209,13 +185,56 @@ def WesternRomance(word: Reflex, **kwargs):
         vowels_to_delete=['e'],
         exception=itertonic_vowel_deletion_exception,
         description='Loss of intertonic /e/',
+        as_rule=word.in_region(Francia, Savoy),
     )
-    # Lenition
-    word.transform(
-        FirstLenition,
+
+    # First Lenition
+    # post-vocalic lenition of /p, t, k, b, d, ɡ/ > /b, d, ɡ, v, ð, j/
+    # /p/ undergoes lenition after /w/ but other stops do not
+    # /tsʲ/ (from /k(e,i)/, /tj/) is pronounced as a single sound and voiced to /dzʲ/
+    # but /ttsʲ/ (from /kk(e,i)/, /kj/) is geminate and so is not voiced
+    # Consonants before /r/ are lenited, also, and /pl/ > /bl/
+    # Final /t/ and /d/ when following a vowel are lenited.
+    
+    #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
+    #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
+    word.multisub(
+        patterns=[
+            # b > β
+            f'(?<=[aeɛioɔu̯])b(?=[ˈaeɛioɔuwrl])',
+            # d > ð
+            f'(?<=[aeɛioɔu̯])d(?=ˈ?[aeɛioɔuwr])',
+            # ɡ > ɣ
+            f'(?<=[aeɛioɔu])ɡ(?=[ˈaeɛioɔuwr])',
+            # p > b
+            f'(?<=[aeɛioɔu̯])p(?=[ˈaeɛioɔuwrl])',
+            # t > d
+            f'(?<=[aeɛioɔu])t(?=[ˈaeɛioɔuwr]|ʲˈ)',
+            # k > ɡ
+            f'(?<=[aeɛioɔu])k(?=[ˈaeɛioɔuwr])',
+            # ʦʲ > ʣʲ
+            f'(?<=[aeɛioɔu])ʦʲ(?=[ˈaeɛioɔuwr])',
+        ],
+        repls=[
+            'β',
+            'ð',
+            'ɣ',
+            'b',
+            'd',
+            'ɡ',
+            'ʣʲ',
+        ],
         exception=first_lenition_exception,
         description='First lenition: /p, t, k, b, d, ɡ, ʦʲ/ > /b, d, ɡ, β, ð, ɣ, ʣʲ/'
     )
+
+    # Second palatal assibilation: /tʲ, dʲ/ > /ʦ, ʣ/
+    word.multisub(
+        patterns=['tʲ', 'dʲ'],
+        repls=['ʦʲ', 'ʣʲ'],
+        description='Second palatal assibilation: /tʲ, dʲ/ > /ʦʲ, ʣʲ/'
+    )
+
     # Intertonic vowel loss
     IntertonicVowelLoss(
         word,
@@ -304,6 +323,9 @@ def WesternRomance(word: Reflex, **kwargs):
 def WRomance2Venetian(word: Reflex, **kwargs):
     word.set_stage('Venetian')
 
+    # Intervocalic /ð/ > /j/ or deleted
+    word.sub(rf'([{VOWELS}])ð(?=ˈ?[{VOWELS}])', r'\1', description='Intervocalic /ð/ deleted')
+
     #Metathesis: /rɛ/ > /ɛr/ word-finally after non-continuants, stress also shifts
     #Stress in verbs shifts to penultimate syllable
     if VERB_TAG in word.pos:
@@ -329,11 +351,11 @@ def WRomance2Venetian(word: Reflex, **kwargs):
     word.sub('ʦ', 's')
     word.sub('ʣ', 'z')
 
-    # /ɡ/ > /ʤ/ before front vowels
+    # /k, ɡ/ > /ʧ, ʤ/ before front vowels
     word.multisub(
-        patterns=['ɡj', 'ɡ(?=ˈ?[eɛi])'],
-        repls=['ʤ', 'ʤ'],
-        description='/ɡ/ > /ʤ/ before front vowels'
+        patterns=['kj', 'ɡj', 'k(?=ˈ?[eɛi])', 'ɡ(?=ˈ?[eɛi])'],
+        repls=['ʧ', 'ʤ', 'ʧ', 'ʤ'],
+        description='/k, ɡ/ > /ʧ, ʤ/ before front vowels'
     )
 
     # Intervocalic /s/ > /z/

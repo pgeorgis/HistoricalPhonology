@@ -1,15 +1,29 @@
 import re
 
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
+from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
 from datasets.Romance.transforms.regions import Asturias, Castile
 from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Lect, Reflex
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 def Iberian2OldSpanish(word: Reflex, **kwargs):
     # OLD SPANISH
     word.set_stage('Old Spanish')
+    
+    # Nasal place assimilation
+    word.set_rule(
+        patterns=[
+            r'[mnɲŋ](?=[pbβvf])',
+            r'[mnɲŋ](?=[tdszʃʒ])',
+            r'[mnɲŋ](?=[kɡx])',
+        ],
+        repls=['m', 'n', 'ŋ'],
+        id='Nasal place assimilation',
+        description='Nasal place assimilation',
+    )
     
     # /eje/ > /ee/
     word.sub(r'(ˈ)?ej(ˈ)?e', r'\1e\2e', description='/j/ deleted between identical vowels')
@@ -25,9 +39,6 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
 
     # /Nʎ/ > /ɲ/
     word.sub('[nŋ]ʎ', 'ɲ', description='/Nʎ/ > /ɲ/')
-
-    # /v/ deleted between /i/ and unstressed vowel
-    word.sub('(?<=[i])β(?=[aeɛioɔujw])', '', description='/β/ deleted between /i/ and unstressed vowel')
 
     # Nasal place assimilation
     word.multisub(
@@ -103,10 +114,14 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # /fʎ/ > /ʎ/
     word.sub('fʎ', 'ʎ')
 
+    # /ɲʤ/ > /nʣ/
+    word.sub('[nɲ]ʤ', 'nʣ', description='/ɲʤ/ > /nʣ/')
+    # /ʤ/ > /ʒ/
+    word.sub('ʤ', 'ʒ')
+
     # Learned borrowings from Latin
     word = word.loan_from(
         etyma=[
-            "ˈaŋɡɛɫʊ̃ː", # ANGEL <angelum>
             "bˈɛlʲlʲãː", # BEAUTIFUL.FEM <bellam>
             "bˈɛlʲlʲʊ̃ː", # BEAUTIFUL.MASC <bellum>
             "fˈaɫsʊ̃ː", # FALSE <falsum>
@@ -121,10 +136,20 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
             "pɫˈuːmãː", # FEATHER <plūmam>
             "prˈɛtiʊ̃ː", # PRICE <pretium>
         ],
-        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{VOWELS}][ː̯]*)d'],
-        repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð'],
+        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{VOWELS}][ː̯]*)d', 'ɛ'],
+        repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð', 'e'],
         source=ProtoRomance,
         description='Learned borrowing from Latin into Old Spanish'
+    )
+    # Borrowings from Old Catalan/Occitan
+    word = word.loan_from(
+        etyma=[
+            "ˈaŋɡɛɫʊ̃ː", # ANGEL <angelum>
+        ],
+        source=OldCatalan,
+        patterns=['ɲʤ', 'ʤ'],
+        repls=['nʒ', 'ʒ'],
+        description='Borrowed from Old Catalan'
     )
 
     # Syncope of word-final /e/ after intervocalic coronal continuants
@@ -132,6 +157,12 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # Final /-ono/ > /-on/ (unsure: needed for <don>)
     word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
 
+
+    # Degemination of /ʣ/
+    word.transform(degeminate, phones=['ʣ'], description='Degemination of /ʣ/')
+
+    # Word-final /ʣ/ devoices to /ʦ/
+    word.sub('ʣ$', 'ʦ', description='Word-final /ʣ/ devoices to /ʦ/')
     # Word-final /ʎ/ > /l/
     word.sub('ʎ$', 'l', description='Word-final /ʎ/ > /l/')
     # Word-final /ʝ/ > /j/
@@ -165,21 +196,22 @@ def Old2MedievalSpanish(word: Reflex, **kwargs):
     # MEDIEVAL SPANISH
     word.set_stage('Medieval Spanish')
 
-    # Betacism: merger of /β/ with /b/
-    word.sub('β', 'b', 'Betacism: merger of /β/ with /b/')
+    # Betacism: merger of /v/ with /b~β/
+    word.multisub(
+        patterns=['(^|[mn])v', 'v'],
+        repls=[r'\1b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
 
     # /tm/ > /m/
     word.sub('tm', 'm')
 
-    # Spirantization: /ʦ, ʣ, ʤ/ > /s̪, z̪, ʒ/
+    # Spirantization: /ʦ, ʣ/ > /s̪, z̪/
     word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʤ/ > /s̪, z̪, ʒ/'
+        patterns=['ʦ', 'ʣ'],
+        repls=['s̪', 'z̪'],
+        description='Spirantization: /ʦ, ʣ/ > /s̪, z̪/'
     )
-
-    # /ɲʒ/ > /nz̪/
-    word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ > /nz̪/')
 
     # Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
     word.multisub(
@@ -250,17 +282,6 @@ def Medieval2ModernSpanish(word: Reflex, **kwargs):
     if VERB_TAG in word.pos:
         word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
 
-    # Postvocalic lenition of voiced plosives
-    word.multisub(
-        patterns=[
-            rf'([{VOWELS}][ː̯]*[lrɾj]?)b',
-            rf'([{VOWELS}][ː̯]*[rɾj]?)d',
-            rf'([{VOWELS}][ː̯]*[lrɾj]?)ɡ',
-        ],
-        repls=[r'\1β', r'\1ð', r'\1ɣ'],
-        description='Postvocalic lenition of voiced plosives: /b, d, ɡ/ > /β, ð, ɣ/'
-    )
-
     # Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/
     word.multisub(
         patterns=['^ʝ', '(?<=[mnɲ])ʝ'],
@@ -281,17 +302,6 @@ def Medieval2ModernSpanish(word: Reflex, **kwargs):
 def toAsturian(word: Reflex, **kwargs):
     word.set_stage("Astur-Leonese")
     word.set_stage("Asturian")
-
-    # Postvocalic lenition of voiced plosives
-    word.multisub(
-        patterns=[
-            rf'([{VOWELS}][ː̯]*[lrɾj]?)b',
-            rf'([{VOWELS}][ː̯]*[rɾj]?)d',
-            rf'([{VOWELS}][ː̯]*[lrɾj]?)ɡ',
-        ],
-        repls=[r'\1β', r'\1ð', r'\1ɣ'],
-        description='Postvocalic lenition of voiced plosives: /b, d, ɡ/ > /β, ð, ɣ/'
-    )
     
     # Unstressed /o/ > /u/
     word.sub('(?<!ˈ)o', 'u', description='Unstressed /o/ > /u/')

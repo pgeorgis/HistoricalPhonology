@@ -1,7 +1,7 @@
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
-from datasets.Romance.transforms.regions import Asturias, Castile, Leon
+from datasets.Romance.transforms.regions import Asturias, Castile, Leon, TierradeMiranda
 from histphon.constants import VOWELS
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import degeminate
@@ -34,7 +34,8 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     word.sub(r'(ˈ)?ej(ˈ)?e', r'\1e\2e', description='/j/ deleted between identical vowels')
     
     # Stressed /ɔ/ > /o/ before /ʎ, ɲ/
-    word.sub('ˈɔ(?=[ʎɲ])', 'ˈo', description='Stressed /ɔ/ > /o/ before /ʎ, ɲ/')
+    if word.in_region(Castile):
+        word.sub('ˈɔ(?=[ʎɲ])', 'ˈo', description='Stressed /ɔ/ > /o/ before /ʎ, ɲ/')
 
     # /o/ > /u/ before nasals in closed syllables
     word.sub_syl('ˈo(?=[nɲŋ])', 'ˈu', syl_type='CLOSED', description='/o/ > /u/ before nasals in closed syllables')
@@ -73,9 +74,17 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     word.sub('ʲ', '', description='Loss of palatalization')
 
     # Post-vocalic /ʎ/ fricativizes to /ɮ/
-    word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
-    # Assibilation: /ɮ/ > /ʒ/
-    word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ > /ʒ/')
+    if word.in_region(Castile, Asturias):
+        word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
+        # Assibilation: /ɮ/ > /ʒ/
+        word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ > /ʒ/')
+    elif word.in_region(Leon):
+        # /pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/
+        word.multisub(
+            patterns=['^[pfk]?ʎ', 'fʎ'],
+            repls=['ʧ', 'ʧ'],
+            description='/pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/'
+        )
 
     # Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
     word.multisub(
@@ -83,6 +92,9 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
         repls=['ʎ', 'ɲ'],
         description='Palatalization of geminate /ll, nn/ > /ʎ, ɲ/'
     )
+    # Asturleonese: initial /l/ > /ʎ/
+    if word.in_region(Asturias, Leon):
+        word.sub('^l', 'ʎ', description='Initial /l/ > /ʎ/')
 
     # Nasal dissimilation: /NN/ > /NR/
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ > /Nɾ/')
@@ -98,9 +110,12 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # Stressed /ɛ, ɔ/ > /je, we/
     word.multisub(
         patterns=['j?ˈɛ', 'w?ˈɔ'],
-        repls=['jˈe', 'wˈe'],
-        description='Stressed /ɛ, ɔ/ > /je, we/'
+        repls=['jˈe', 'wˈo'],
+        description='Stressed /ɛ, ɔ/ > /je, wo/'
     )
+    if word.in_region(Castile, Asturias):
+        # then /wo/ > /we/, but not in Leonese (or at least not in Mirandese) 
+        word.sub('wˈo', 'wˈe', description='/wo/ > /we/')
     # /j/ absorbed into preceding palatal consonant
     word.sub(r'([ʒʃ])j', r'\1', description='/j/ absorbed into preceding palatal consonant')
     
@@ -159,8 +174,8 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
 
     # Syncope of word-final /e/ after intervocalic coronal continuants
     word.sub('([aeɛioɔu][ʦʣθðdsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
-    # Final /-ono/ > /-on/ (unsure: needed for <don>)
-    word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
+    # # Final /-ono/ > /-on/ (unsure: needed for <don>)
+    # word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
 
 
     # Degemination of /ʣ/
@@ -182,7 +197,8 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     word.sub('tʲ', 'ʧ', description='/tʲ/ > /ʧ/')
 
     # /ou̯/ > /o/
-    word.sub('ou̯', 'o', description='/ou̯/ > /o/')
+    if word.in_region(Castile, Asturias):
+        word.sub('ou̯', 'o', description='/ou̯/ > /o/')
 
     # /ʍ/ (from earlier /fw/) reverts to /fw/
     word.sub('ʍ', 'fw', description='/ʍ/ (from earlier /fw/) reverts to /fw/')
@@ -224,6 +240,11 @@ def Old2MedievalSpanish(word: Reflex, **kwargs):
         repls=['s̪', 'z̪'],
         description='Spirantization: /ʦ, ʣ/ > /s̪, z̪/'
     )
+    
+    # Divergence of Mirandese
+    # NB: other Leonese varieties undergo remaining changes below
+    if word.in_region(TierradeMiranda):
+        return word
 
     # Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
     word.multisub(

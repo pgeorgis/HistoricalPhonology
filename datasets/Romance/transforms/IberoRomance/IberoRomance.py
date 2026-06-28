@@ -21,8 +21,8 @@ def IberianRomance(word, **kwargs):
 
     # Intervocalic /ð/ > /j/ or deleted
     word.multisub(
-        patterns=[r'([eɛ])ð(ˈ?)([eɛ])', 'jð', rf'([{VOWELS}])ð(?=ˈ?i)', fr'(?<=[eɛijw̯])ð'],
-        repls=[r'\2\1', 'j', r'\1j', 'j'],
+        patterns=[r'([eɛ])ð(ˈ?)([eɛ])', 'jð', rf'([{VOWELS}])ð(?=ˈ?i)', fr'(?<=[eɛijw̯])ð(?=[{VOWELS}])', fr'(?<=[eɛijw̯])ð'],
+        repls=[r'\2\1', 'j', r'\1j', '', 'j'],
         description='Intervocalic /ð/ > /j/ or deleted',
     )
     # Iberian second lenition

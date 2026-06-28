@@ -2,7 +2,7 @@ from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
 from datasets.Romance.transforms.regions import (Brazil, Galicia, Portugal,
                                                  WesternIberia)
-from histphon.constants import VERB_TAG, VOWELS
+from histphon.constants import FRICATIVES, VERB_TAG, VOWELS
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import degeminate
 
@@ -134,6 +134,13 @@ def Iberian2GalicianPortuguese(word, **kwargs):
     # Consonant cluster reduction: /str/ > /s/
     word.sub(r'st[rɾ]', r's', description='Consonant cluster reduction')
 
+    # Metathesis of /j, w/ following fricatives
+    # Galician metathesizes both /j, w/ but Portuguese only metathesizes /j/
+    if word.in_region(Galicia):
+        word.sub(fr'([{VOWELS}])([{FRICATIVES}])([jw])(?!ˈ)', r'\1\3\2', description='Metathesis of /j, w/')
+    else:
+        word.sub(fr'([{VOWELS}])([{FRICATIVES}])([j])(?!ˈ)', r'\1\3\2', description='Metathesis of /j/')
+
     return word
 
 def GaPt2Galician(word, **kwargs):
@@ -142,6 +149,9 @@ def GaPt2Galician(word, **kwargs):
 
     # /ae/ > /e/
     word.sub('ae', 'e')
+
+    # Unstressed /eo/ > /jo/
+    word.sub(r'(?<!ˈ)eo', r'jo', description='/eo/ > /jo/')
 
     # Betacism: merger of /v/ with /b~β/
     word.multisub(
@@ -204,6 +214,9 @@ def GaPt2Galician(word, **kwargs):
 
     #/s̪/ > /θ/
     word.sub('s̪', 'θ', description='/s̪/ > /θ/')
+
+    # /uj/ > /oj/
+    word.sub('uj', 'oj')
 
     return word
 
@@ -320,8 +333,8 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
 
     #Resolution of other vowels in hiatus: /eo/ > /o/
     word.multisub(
-        patterns=[r'(?<!ˈ)[ɨie](ˈ)?([ui])', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])',],
-        repls=[r'\1\2', r'\1\2', r'\1\2', r'\1j\2'],
+        patterns=[r'(?<!ˈ)[ɨi](ˈ)?([ui])', r'(?<!ˈ)e(ˈ)?([i])', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])', '(?<!ˈ)eu'],
+        repls=[r'\1\2', r'\1\2', r'\1\2', r'\1\2', r'\1j\2', 'ju'],
         description='Resolution of hiatus'
     )
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')

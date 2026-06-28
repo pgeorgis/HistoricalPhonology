@@ -12,6 +12,18 @@ def toModernAsturian(word: Reflex, **kwargs):
     return word
 
 
+def toLeonese(word: Reflex, **kwargs):
+    word.set_stage("Leonese")
+    
+    return word
+
+
+def toMirandese(word: Reflex, **kwargs):
+    word.set_stage("Mirandese")
+    
+    return word
+
+
 OldAsturian = Dialect(
     OldSpanish,
     name = "Old Asturian",
@@ -45,5 +57,11 @@ Asturian = Lect(
 Leonese = Lect(
     name = "Leonese",
     ancestor = MedievalLeonese,
-    innovations = [],
+    innovations = [toLeonese],
+)
+
+Mirandese = Dialect(
+    Leonese,
+    name = "Mirandese",
+    innovations = [toMirandese]
 )

@@ -1,17 +1,22 @@
-import re
-
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
-from datasets.Romance.transforms.regions import Asturias, Castile
-from histphon.constants import VERB_TAG, VOWELS
+from datasets.Romance.transforms.regions import Asturias, Castile, Leon
+from histphon.constants import VOWELS
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import degeminate
 
 
 def Iberian2OldSpanish(word: Reflex, **kwargs):
     # OLD SPANISH
-    word.set_stage('Old Spanish')
+    if word.in_region(Castile):
+        word.set_stage("Old Castilian")
+    elif word.in_region(Asturias):
+        word.set_stage("Old Asturian")
+    elif word.in_region(Leon):
+        word.set_stage("Old Leonese")
+    else:
+        word.set_stage('Old Spanish')
     
     # Nasal place assimilation
     word.set_rule(
@@ -103,7 +108,7 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # Final /m/ > /n/
     word.sub('m$', 'n', description='Final /m/ > /n/')
 
-    if not word.in_region(Asturias):
+    if not word.in_region(Asturias, Leon):
         # /f/ > /ɸ/ in prevocalic (+ /j, w/) position in early Old Spanish
         word.sub(fr'f(?=ˈ?[{VOWELS}wj])', 'ɸ', description='Prevocalic /f/ > /ɸ/')
         # /ɸ/ > /h/ except before /w/
@@ -194,7 +199,14 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
 
 def Old2MedievalSpanish(word: Reflex, **kwargs):
     # MEDIEVAL SPANISH
-    word.set_stage('Medieval Spanish')
+    if word.in_region(Castile):
+        word.set_stage("Medieval Castilian")
+    elif word.in_region(Asturias):
+        word.set_stage("Medieval Asturian")
+    elif word.in_region(Leon):
+        word.set_stage("Medieval Leonese")
+    else:
+        word.set_stage('Medieval Spanish')
 
     # Betacism: merger of /v/ with /b~β/
     word.multisub(
@@ -226,89 +238,6 @@ def Old2MedievalSpanish(word: Reflex, **kwargs):
     return word
 
 
-def Medieval2ModernSpanish(word: Reflex, **kwargs):
-    # MODERN SPANISH
-    word.set_stage('Modern Spanish')
-
-    # Intervocalic /j/ strengthens to /ʝ/
-    word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʝ', description='Intervocalic /j/ strengthens to /ʝ/')
-
-    # Unstressed /ej, ɛj/ > /i/
-    word.sub('(?<!ˈ)[eɛ]j(?!$|ˈ?[aeɛioɔu])', 'i', description='Unstressed /ej, ɛj/ > /i/')
-    # Unstressed /aj/ > /e/
-    word.sub('(?<!ˈ)aj(?!$|ˈ?[aeɛioɔu])', 'e', description='Unstressed /aj/ > /e/')
-    # /ae/ > /e/
-    word.sub('ae', 'e')
-    # /iw/ > /ju/
-    word.sub(r'(ˈ?)iw', r'j\1u', description='/iw/ > /ju/')
-
-
-    # /ʃ/ > /x/, /s/ after /e/
-    word.sub(r'(^|[^e])ʃ', r'\1x', description='/ʃ/ > /x/')
-    word.sub(r'([^w]ˈ)eʃ', r'\1ex', description='/ʃ/ > /x/')
-    word.sub('ʃ', 's', description='/ʃ/ > /s/ elsewhere')
-
-    if VERB_TAG in word.pos:
-        # how else to access that the verb would have had /ɛ/ > /je/ in root,
-        # since distinction between /ɛ/ and /e/ would have been lost already in unstressed syllables?
-        # e.g. llevar, from levare, earlier conjugated forms lievo, lievas, etc. /lj/ > /ʎ/ and influences other forms; later >llevar, llevo, llevas, etc.
-        if re.match('ɫˈ?ɛ(?!ɡ)', word.etymon):
-            word.sub('^lj?', 'ʎ', description='/l/-initial verbs with /e-je/ root paradigm shift /lj/ > /ʎ/ in all forms')
-
-    # /ej/ > /e/ before /r~ɾ/
-    word.sub('ej(?=[rɾ])', 'e', description='/ej/ > /e/ before /r~ɾ/')
-
-    # /je/ > /i/ before /ʎ/ (and syllable-final /s/, example?)
-    word.multisub(
-        patterns=['je(?=ʎ)', 'jˈe(?=ʎ)'],
-        repls=['i', 'ˈi'],
-        description='/je/ > /i/ before /ʎ/'
-    )
-
-    # Remaining /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['ɛ', 'ɔ'],
-        repls=['e', 'o'],
-        description='/ɛ, ɔ/ > /e, o/'
-    )
-
-    # /f/ > /h/ > ∅
-    word.sub('h', '', description='/h/ > ∅')
-
-    # Word-final /i/ > /e/
-    word.sub('i$', 'e', description='Word-final /i/ > /e/')
-
-    # Vowel inversion in certain -er verbs
-    if VERB_TAG in word.pos:
-        word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
-
-    # Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/
-    word.multisub(
-        patterns=['^ʝ', '(?<=[mnɲ])ʝ'],
-        repls=['ɟ͡ʝ']*2,
-        description='Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/'
-    )
-
-    # Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
-    word.multisub(
-        patterns=['^[ʎʝ]', '(?<=[mnɲ])[ʎʝ]', 'ʎ'],
-        repls=['ɟ͡ʝ', 'ɟ͡ʝ', 'ʝ'],
-        description='Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/'
-    )
-
-    return word
-
-
-def toAsturian(word: Reflex, **kwargs):
-    word.set_stage("Astur-Leonese")
-    word.set_stage("Asturian")
-    
-    # Unstressed /o/ > /u/
-    word.sub('(?<!ˈ)o', 'u', description='Unstressed /o/ > /u/')
-    
-    return word
-
-
 OldSpanish = Lect(
     name = "Old Spanish",
     ancestor = ProtoIberianRomance,
@@ -319,18 +248,4 @@ MedievalSpanish = Lect(
     name = "Medieval Spanish",
     ancestor = OldSpanish,
     innovations = [Old2MedievalSpanish]
-)
-
-CastilianSpanish = Lect(
-    name = "Castilian Spanish",
-    ancestor = MedievalSpanish,
-    innovations = [Medieval2ModernSpanish],
-    regions = [Castile]
-)
-
-Asturian = Lect(
-    name = "Asturian",
-    ancestor = MedievalSpanish,
-    innovations = [toAsturian],
-    regions = [Asturias]
 )

@@ -189,12 +189,14 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     word.sub('ʝ$', 'j', description='Word-final /ʝ/ > /j/')
 
     # /jt/ > /tʲ/ > /ʧ/
-    word.multisub(
-        patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'],
-        repls=['tʲ', 'tʲ'],
-        description='/jt/ > /tʲ/'
-    )
-    word.sub('tʲ', 'ʧ', description='/tʲ/ > /ʧ/')
+    # Not in Mirandese
+    if not word.in_region(Leon):
+        word.multisub(
+            patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'],
+            repls=['tʲ', 'tʲ'],
+            description='/jt/ > /tʲ/'
+        )
+        word.sub('tʲ', 'ʧ', description='/tʲ/ > /ʧ/')
 
     # /ou̯/ > /o/
     if word.in_region(Castile, Asturias):

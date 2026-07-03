@@ -11,6 +11,9 @@ def toModernAsturian(word: Reflex, **kwargs):
     # Unstressed /o/ > /u/
     word.sub('(?<!ˈ)o', 'u', description='Unstressed /o/ > /u/')
     
+    # Epenthetic /ɣ/ added to words beginning with /w/
+    word.sub('^w', 'ɣw', description='Epenthetic /ɣ/ added to words beginning with /w/')
+    
     return word
 
 
@@ -28,7 +31,7 @@ def toMirandese(word: Reflex, **kwargs):
 
     # Vowels nasalize before nasal consonants in closed syllables
     word.sub_syl(
-        rf"([{VOWELS}])[nmŋ](?=[{CONSONANTS}])",
+        rf"([{VOWELS}])[nmŋ](?=[{CONSONANTS}]|$)",
         r'\1̃',
         syl_type='CLOSED',
         use_context=True,
@@ -41,7 +44,8 @@ def toMirandese(word: Reflex, **kwargs):
     # Diphthongization before palatals /ʎ, ɲ, ʃ, ʒ/
     word.sub(r'(?<!j)ˈe(̃)?([ʎɲʃʒ])(?!$)', r'ˈe\1j\2', description='Diphthongization before /ʎ, ɲ, ʃ, ʒ/')
     # Diphthong raising
-    word.sub(r'e(̃)?j(̃)?', r'ɐ\1j\2', description='Diphthong raising: /ej, ẽj̃/ > /ɐj, ɐ̃j̃/')
+    word.sub(r'e(̃)?j(̃)?', r'ɐ\1j\2', description='Diphthong raising: /ej/ > /ɐj/')
+    word.sub(r'o(̃)?j(̃)?', r'u\1j\2', description='Diphthong raising: /oj/ > /uj/')
 
     # Metathesis of /j, w/ following [β, ð, ɣ] (unsure if other contexts too)
     word.sub(fr'([{VOWELS}])([βðɣ])([jw])(?!ˈ)', r'\1\3\2', description='Metathesis of /j, w/')

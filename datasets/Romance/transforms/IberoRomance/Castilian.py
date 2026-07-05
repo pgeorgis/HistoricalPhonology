@@ -1,6 +1,6 @@
 import re
 
-from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, MedievalSpanish
+from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, Old2MedievalSpanish
 from datasets.Romance.transforms.regions import Castile
 from histphon.constants import VERB_TAG
 from histphon.reconstruction import Dialect, Lect, Reflex
@@ -85,10 +85,10 @@ OldCastilian = Dialect(
     regions = [Castile],
 )
 
-MedievalCastilian = Dialect(
-    MedievalSpanish,
+MedievalCastilian = Lect(
     name = "Medieval Castilian",
-    regions = [Castile],
+    ancestor = OldCastilian,
+    innovations = [Old2MedievalSpanish],
 )
 
 ModernCastilianSpanish = Lect(

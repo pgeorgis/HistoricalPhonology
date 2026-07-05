@@ -1,4 +1,4 @@
-from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, MedievalSpanish
+from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, Old2MedievalSpanish
 from datasets.Romance.transforms.IberoRomance.GalicianPortuguese import Portuguese
 from datasets.Romance.transforms.regions import Asturias, Leon, TierradeMiranda
 from histphon.constants import CONSONANTS, VOWELS
@@ -91,16 +91,16 @@ OldLeonese = Dialect(
     regions = [Leon],
 )
 
-MedievalAsturian = Dialect(
-    MedievalSpanish,
+MedievalAsturian = Lect(
     name = "Medieval Asturian",
-    regions = [Asturias],
+    ancestor = OldAsturian,
+    innovations = [Old2MedievalSpanish],
 )
 
-MedievalLeonese = Dialect(
-    MedievalSpanish,
+MedievalLeonese = Lect(
     name = "Medieval Leonese",
-    regions = [Leon],
+    ancestor = OldLeonese,
+    innovations = [Old2MedievalSpanish],
 )
 
 Asturian = Lect(

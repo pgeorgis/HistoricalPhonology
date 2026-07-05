@@ -35,6 +35,8 @@ def VulgarLatin2ProtoRomance(word, pos='', regions=[], **kwargs):
 
     #/Vː/ > /V/
     word.sub(r'([aeɛiouy]̃?)ː', r'\1', description='Loss of vowel length distinctions')
+    # Final unstressed short /u/ > /ʊ/
+    word.sub('(?<!ˈ)u(?=$)', 'ʊ', description='Final unstressed short /u/ > /ʊ/')
 
     # /uo~uɔ/ > /oː~ɔ/
     word.multisub(

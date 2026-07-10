@@ -1,13 +1,21 @@
 from datasets.Romance.transforms.GalloRomance.GalloRomance import GalloRoman
 from datasets.Romance.transforms.ItaloWesternRomance import Italy
 from datasets.Romance.transforms.regions import Italy, Liguria
-from histphon.constants import CONSONANTS, VOWELS
+from histphon.constants import CONSONANTS, INFINITIVE_TAG, VERB_TAG, VOWELS
 from histphon.reconstruction import Lect
 from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def GalloItalic(word, **kwargs):
     word.set_stage('Gallo-Italic')
+
+    # /sʦʲ/ > /sʲ/
+    word.sub('sʦʲ', 'sʲ')
+
+    # /aβ/ in coda > /au̯/
+    word.sub_syl('aβ', 'au̯', illegal_onset=['β[lr]'], description='/aβ/ in coda > /au̯/')
+    # /β/ > /v/ elsewhere
+    word.sub('β', 'v', description='/β/ > /v/')
 
     #/kʎ, pʎ, bʎ, fʎ/ > /kj, pj, bj, fj/
     word.sub('([pbkɡf])ʎ', r'\1j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/')
@@ -39,25 +47,12 @@ def GalloItalic(word, **kwargs):
         description='Palatal assibilation: /ʣʲ, ʦʲ, kʲ/ > /ʒ, ʧ/'
     )
 
-    # /aw, aβ/ > /ɔ/
-    word.multisub(
-        patterns=['ˈa[wβ]', 'aw'],
-        repls=['ˈɔ', 'ɔ'],
-        description='/aw, aβ/ > /ɔ/')
-
-    # /β/ > /v/
-    word.sub('β', 'v')
+    # /au̯, aw/ > /ɔ/
+    word.sub('a(u̯|w)', 'ɔ', description='/au̯, aw/ > /ɔ/')
 
     # /u/ fronted to /y/
     # not before palatals or if it would produce /jy/
-    word.sub(r'u(?![ɲʎj])', r'y', exception=['jy'], description='/u/ fronted to /y/')
-
-    # Unstressed /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['(?<!ˈ)ɔ', '(?<!ˈ)ɛ'],
-        repls=['o', 'e'],
-        description='Unstressed /ɛ, ɔ/ > /e, o/'
-    )
+    word.sub(r'u(?![ɲʎj̯])', r'y', exception=['jy'], description='/u/ fronted to /y/')
 
     # /(w)o/ fronted to /u/ when unstressed or before nasals, /r/
     word.sub(r'(?<!ˈ)w?o', r'u', description='Unstressed /o/ raised to /u/')
@@ -114,7 +109,8 @@ def LdPd2Piedmontese(word, **kwargs):
     word.sub_nsyl('ˈar', 'ˈer', op='>', n_syl=1, description='Stressed /ar/ > /er/ in polysyllabic words')
 
     # Loss of final /r/ after front vowels
-    word.sub('(?<=[eiy])r$', '', description='Loss of final /r/')
+    if word.is_pos(VERB_TAG) and word.is_morph(INFINITIVE_TAG):
+        word.sub(fr'([{VOWELS}]ː?)r$', r'\1', description='Loss of final /r/ in verbal infinitives')
 
     # /n/ > /ŋ/
     word.multisub(
@@ -136,6 +132,7 @@ def LdPd2Piedmontese(word, **kwargs):
 def LdPd2Lombard(word, **kwargs):
     word.set_stage('Lombard')
 
+    word.sub('ʦʦʲ', 's')
     word.sub('ʦʲ', 'ʧ')
 
     # /ʎ/ > /j/ > /ʤ/ (shared with Ligurian)
@@ -286,7 +283,7 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('ː?[lr](?=$|[tdkɡʤsʃʒ])', 'ː', description='Loss of /l, r/ in syllable coda and compensatory lengthening of preceding vowel')
 
     # /r/ deletes in word-medial syllable onsets
-    word.sub(r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuy]*)[r](?=ˈ?[aeɛəioɔøuy])', r'\1ː\2', description='/r/ deletes in word-medial syllable onsets')
+    word.sub(r'([aeɛəioɔøuy])ː?([^ˈːaeɛəioɔøuy]?)[r](?=ˈ?[aeɛəioɔøuy])', r'\1ː\2', description='/r/ deletes in word-medial syllable onsets')
     #word.sub_syl('(?<!^)r', '', syl_type='ALL', description='/r/ deletes in word-medial syllable onsets')
 
     # Intervocalic (non-geminate) /l/ becomes a glide /j~w~ɰ/

@@ -5,8 +5,8 @@ WINTER	Latin	*invernum	ĩːwˈɛrnʊ̃ː	mmernu~nvèrnu	mmˈɛrnʊ~nvˈɛrnʊ	�
 SMALL	Latin	*miccum	mˈɪkkʊ̃ː	nicu	nˈikʊ	mˈikkʊ	2
 QUAIL	Latin	*quaclam	kʷˈakɫãː	quagghia	kwˈaɟɟa	kwˈaccja	3
 SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	suffriri	sʊffrˈiɽɪ	sʊffɪɽˈiɽɪ	2
-ALL (PL)	Latin	*tōttī	tˈoːttiː	tutti	tˈuttɪ	tˈottɪ	1
-ALL (SG)	Latin	*tōttum	tˈoːttʊ̃ː	tuttu	tˈuttʊ	tˈottʊ	1
+ALL	Latin	*tōttī	tˈoːttiː	tutti	tˈuttɪ	tˈottɪ	1
+ALL	Latin	*tōttum	tˈoːttʊ̃ː	tuttu	tˈuttʊ	tˈottʊ	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	virigogna	vɪɽɪɡˈɔɲɲa	vɪɽɪkˈuɲɲa	2
 NEEDLE	Latin	acūculam	akˈuːkʊɫãː	agugghia	aɡˈuɟɟa	akˈuccja	4
 EQUAL	Latin	aequālem	ae̯kʷˈaːɫɛ̃	uguali	ʊɡwˈalɪ	ɪkwˈalɪ	2
@@ -27,11 +27,11 @@ CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	cità	ɕɪtˈa	ɕɪwtˈatɪ	3
 TAIL	Latin	cōdam	kˈoːdãː	cuda	kˈuɽa	kˈoɾa	2
 BE ACQUAINTED WITH	Latin	cognōscere	kɔɡnˈoːskɛrɛ	cunùsciri	kʊnˈuʃʃɪɽɪ	kʊɲɲˈuʃʃɪɽɪ	2
 BELIEVE	Latin	crēdere	krˈeːdɛrɛ	cridiri	kɽˈiɾɪɽɪ	kɽˈeɾɪɽɪ	1
-FINGER	Latin	digitum	dˈɪɡɪtʊ̃ː	jìditu~jitu	jˈiɾɪtʊ~jˈitʊ	dˈetʊ	2
+FINGER	Latin	digitum	dˈɪɡɪtʊ̃ː	jìditu~jitu	jˈiɾɪtʊ~jˈitʊ	dˈitʊ	1
 DAY	Latin	diurnum	diˈʊrnʊ̃ː	jornu	jˈɔrnʊ	ʝˈurnʊ	2
 LADY	Latin	dominam	dˈɔmɪnãː	donna	dˈɔnna	dˈɔmmɪna	3
 GIFT	Latin	dōnum	dˈoːnʊ̃ː	donu	dˈonʊ	dˈunʊ	1
-TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dùdici	dˈuɾɪɕɪ	dˈɔɾɪɕɪ	1
+TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dùdici	dˈuɾɪɕɪ	dˈoɾɪɕɪ	1
 WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fìmmina	fˈimmɪna	fˈemmɪna	1
 COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	friddu	fɽˈiddʊ	fɽˈeɾʊ	3
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	giallu	ʤˈallʊ	ɡˈarbɪnʊ	5
@@ -50,7 +50,7 @@ FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	lìbbiru	lˈibbɪɽʊ	lˈibɽʊ	2
 EAT	Latin	mandūcāre	manduːkˈaːrɛ	manciàri	manɕˈaɽɪ	manʤˈaɽɪ	1
 I_OBL	Latin	mē	mˈeː	mi	mˈi	mˈe	1
 DOCTOR	Latin	medicum	mˈɛdɪkʊ̃ː	mèricu	mˈɛɽɪkʊ	mˈɛdkʊ	2
-HALF	Latin	medietātem	medietˈaːtɛ̃	mità	mɪtˈa	mɪjtˈatɪ	3
+HALF	Latin	medietātem	medietˈaːtɛ̃	mità	mɪtˈa	mɪtˈatɪ	2
 MIDDLE	Latin	medium	mˈɛdiʊ̃ː	mezzu	mˈɛʦʦʊ	mˈɛjʊ	2
 BETTER	Latin	melius	mˈɛlʲiʊs	megghiu	mˈɛɟɟʊ	mˈɛɟɟʊs	1
 THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	milli	mˈillɪ	mˈiɖɖɪ	2
@@ -59,7 +59,7 @@ BITE	Latin	morsicāre	mɔrsɪkˈaːrɛ	muzzicari	mʊʦʦɪkˈaɽɪ	mʊrsɪkˈaɽ
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nisciunu	nɪʃʃˈunʊ	ɲɪpsjˈunʊ	4
 BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	nìuru	nˈiwɽʊ	nˈiɡɽʊ	1
 SNOW	Latin	nivem	nˈɪwɛ̃ː	nivi	nˈivɪ	nˈɛvɪ	1
-SNOW (VERB)	Latin	nivicāre	nɪwɪkˈaːrɛ	nivicari	nɪvɪkˈaɽɪ	nɪwkˈaɽɪ	2
+SNOW	Latin	nivicāre	nɪwɪkˈaːrɛ	nivicari	nɪvɪkˈaɽɪ	nɪwkˈaɽɪ	2
 KNOT	Latin	nōdum	nˈoːdʊ̃ː	nodu	nˈɔɾʊ	nˈoɾʊ	1
 WE	Latin	nōs	nˈoːs	nui	nˈuj	nˈos	2
 CLOUD	Latin	nūbilam	nˈuːbɪɫãː	nuvula	nˈuvʊla	nˈuvɪla	1
@@ -80,10 +80,10 @@ WHAT	Latin	quid	kʷˈɪd	chi	cˈi	kˈid	2
 FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	cinquanta	ɕɪŋkwˈanta	ɕɪŋkwajˈinta	3
 FIVE	Latin	quīnque	kʷˈiːŋkʷɛ	cincu	ɕˈiŋkʊ	ɕˈiŋkwɪ	2
 REASON	Latin	ratiōnem	ratiˈoːnɛ̃ː	ragiuni	ʐaʤˈunɪ	ʐaʦʦˈunɪ	2
-QUEEN	Latin	rēgīnam	reːɡˈiːnãː	riggina	ʐɪʤʤˈina	ʐɪjˈina	2
+QUEEN	Latin	rēgīnam	reːɡˈiːnãː	riggina	ʐɪʤʤˈina	ʐˈina	3
 RIVER	Latin	rīvum	rˈiːwʊ̃ː	rìu	ʐˈiʊ	ʐˈivʊ	1
 BLOOD	Latin	sanguem	sˈaŋɡʷɛ̃ː	sangu	sˈaŋŋʊ	sˈaŋŋwɪ	2
-KNOW-2SG	Latin	sapis	sˈapɪs	sai	sˈaj	sˈapɪ	2
+KNOW	Latin	sapis	sˈapɪs	sai	sˈaj	sˈapɪ	2
 SIT	Latin	sedēre	sɛdˈeːrɛ	sèdiri	sˈɛdɪɽɪ	sɪɾˈiɽɪ	4
 WEEK	Latin	septimānam	sɛptɪmˈaːnãː	simana	sɪmˈana	sɪttɪmˈana	3
 SILK	Latin	sētam	sˈeːtãː	sita	sˈita	sˈeta	1
@@ -92,7 +92,7 @@ ABOVE	Latin	super	sˈʊpɛr	supra	sˈupɽa	sˈupɽɪ	1
 THREE	Latin	trēs	trˈeːs	tri	ʈɽˈi	ʈɽˈes	2
 COUGH	Latin	tussīre	tʊssˈiːrɛ	tùssiri	tˈussɪɽɪ	tʊssˈiɽɪ	4
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	viḍḍicu	vɪɖɖˈikʊ	ʊmbɪlˈikʊ	5
-COME-INF	Latin	venīre	wɛnˈiːrɛ	vèniri	vˈɛnɪɽɪ	vɪnˈiɽɪ	4
+COME	Latin	venīre	wɛnˈiːrɛ	vèniri	vˈɛnɪɽɪ	vɪnˈiɽɪ	4
 WORM	Latin	vermem	wˈɛrmɛ̃ː	vemmu	vˈɛmmʊ	vˈɛrmɪ	2
 SEE	Latin	vidēre	wɪdˈeːrɛ	vìdiri	vˈiɾɪɽɪ	vɪɾˈiɽɪ	4
-YOU (PL)	Latin	vōs	wˈoːs	vui	vˈuj	vˈos	2
+YOU	Latin	vōs	wˈoːs	vui	vˈuj	vˈos	2

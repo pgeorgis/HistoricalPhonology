@@ -7,7 +7,7 @@ STRENGTH	Latin	*fortiam	fˈɔrtiãː	fortza	fˈɔɾʦa	fˈorʦa	2
 CAT	Latin	*gattum	ɡˈattʊ̃ː	gattu	ɡˈatu	bˈatu	1
 ROOT	Latin	*radīca	radˈiːka	ràdica	ɾˈaðika	raðˈika	3
 SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	suffrire	sufɾˈiɾɛ	sufferˈire	5
-ALL (PL)	Latin	*tōttōs	tˈoːttoːs	tottos	tˈɔtɔzɔ̆	tˈotozŏ	3
+ALL	Latin	*tōttōs	tˈoːttoːs	tottos	tˈɔtɔzɔ̆	tˈotozŏ	3
 ROUND	Latin	*tundum	tˈʊndʊ̃ː	tunnu	tˈunnu	tˈundu	1
 NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	bichinu	bikˈinu	bekˈinu	1
 HELP	Latin	adiūtāre	adiuːtˈaːrɛ	azutare	aʣutˈaɾɛ	aʣutˈare	2
@@ -25,14 +25,14 @@ BIRD	Latin	avem	ˈawɛ̃ː	ave	ˈaβɛ	ˈaβe	1
 GOOSE	Latin	avicam	ˈawɪkãː	oca	ˈɔka	ˈawka	2
 BATH	Latin	baneum	bˈaneʊ̃ː	banzu	bˈanʣu	bˈaɲu	2
 LOW	Latin	bassum	bˈassʊ̃ː	bassu	bˈasu	bˈaʃʃu	2
-BEAUTIFUL (F)	Latin	bellam	bˈɛlʲlʲãː	bella	bˈɛla	bˈeɖɖa	3
-BEAUTIFUL (M)	Latin	bellum	bˈɛlʲlʲʊ̃ː	bellu	bˈelu	bˈeɖɖu	2
-WELL (ADV)	Latin	bene	bˈɛnɛ	bene	bˈɛnɛ	bˈene	2
+BEAUTIFUL	Latin	bellam	bˈɛlʲlʲãː	bella	bˈɛla	bˈeɖɖa	3
+BEAUTIFUL	Latin	bellum	bˈɛlʲlʲʊ̃ː	bellu	bˈelu	bˈeɖɖu	2
+WELL	Latin	bene	bˈɛnɛ	bene	bˈɛnɛ	bˈene	2
 SHEEP	Latin	berbēcem	bɛrbˈeːkɛ̃ː	berbeche	bɛɾbˈɛkɛ	berbˈeke	4
 DRINK	Latin	bibere	bˈɪbɛrɛ	bìbere	bˈiβɛɾɛ	bˈiβere	3
-GOOD (F.SG)	Latin	bonam	bˈɔnãː	bona	bˈɔna	bˈona	1
-GOOD (F.PL)	Latin	bonās	bˈɔnaːs	bonas	bˈɔnază	bˈonază	1
-GOOD (M.PL)	Latin	bonōs	bˈɔnoːs	bonos	bˈɔnɔzɔ̆	bˈonozŏ	3
+GOOD	Latin	bonam	bˈɔnãː	bona	bˈɔna	bˈona	1
+GOOD	Latin	bonās	bˈɔnaːs	bonas	bˈɔnază	bˈonază	1
+GOOD	Latin	bonōs	bˈɔnoːs	bonos	bˈɔnɔzɔ̆	bˈonozŏ	3
 OX	Latin	bovem	bˈɔwɛ̃ː	boe	bˈɔɛ	bˈoβe	3
 HOT	Latin	caldum	kˈaɫdʊ̃ː	càrdiu	kˈaɾdju	kˈaldu	2
 CHANGE	Latin	cambiāre	kambiˈaːrɛ	cambiare	kambjˈaɾɛ	kambjˈare	2
@@ -75,8 +75,8 @@ HOUSE	Latin	domum	dˈɔmʊ̃ː	domo	dˈɔmɔ	dˈomu	2
 SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dormire	doɾmˈiɾɛ	dormˈire	3
 DRAGON	Latin	dracōnem	drakˈoːnɛ̃ː	dragone	dɾaɣˈɔnɛ	drakˈone	4
 SWEET	Latin	dulcem	dˈʊɫkɛ̃ː	durche	dˈuɾkɛ	dˈulke	2
-TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dóichi	dˈoiki	dˈoðeki	2
-TWO (M)	Latin	duōs	dˈuoːs	duos	dˈuɔzɔ̆	dˈuozŏ	2
+TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dóichi	dˈoiki	dˈoːdeki	3
+TWO	Latin	duōs	dˈuoːs	duos	dˈuɔzɔ̆	dˈoːs	5
 I	Latin	egō	ˈɛɡoː	dego	dˈɛɣɔ	ˈeɣo	3
 SPEAK	Latin	fābulāre	faːbʊɫˈaːrɛ	faveddare	faβɛɖɖˈaɾɛ	fablˈare	6
 DO	Latin	facere	fˈakɛrɛ	fàchere	fˈakɛɾɛ	fˈakere	3
@@ -91,8 +91,8 @@ FLAME	Latin	flammam	fɫˈammãː	framma	fɾˈama	frˈamma	2
 FLOWER	Latin	flōrem	fɫˈoːrɛ̃ː	frore	fɾˈɔɾɛ	frˈore	4
 RIVER	Latin	flūmen	fɫˈuːmɛ̃ː	frùmene	fɾˈumɛnɛ	frˈume	4
 LEAF	Latin	foliam	fˈɔlʲiãː	foza	fˈɔʣa	fˈoʣa	1
-BEAUTIFUL (F)	Latin	fōrmōsam	foːrmˈoːsãː	formosa	fɔɾmˈɔza	formˈoza	3
-BEAUTIFUL (M)	Latin	fōrmōsum	foːrmˈoːsʊ̃ː	formosu	foɾmˈozu	formˈozu	1
+BEAUTIFUL	Latin	fōrmōsam	foːrmˈoːsãː	formosa	fɔɾmˈɔza	formˈoza	3
+BEAUTIFUL	Latin	fōrmōsum	foːrmˈoːsʊ̃ː	formosu	foɾmˈozu	formˈozu	1
 STRONG	Latin	fortem	fˈɔrtɛ̃ː	forte	fˈɔɾtɛ	fˈorte	3
 BROTHER	Latin	frātrem	frˈaːtrɛ̃ː	frate	fɾˈatɛ	frˈatre	3
 COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	frìghidu	fɾˈiɣiðu	frˈiðu	3
@@ -143,13 +143,13 @@ DIE	Latin	morīre	mɔrˈiːrɛ	mòrrere	mˈɔrɛɾɛ	morˈire	6
 BITE	Latin	morsicāre	mɔrsɪkˈaːrɛ	mossicare	mosikˈaɾɛ	morsikˈare	3
 DEATH	Latin	mortem	mˈɔrtɛ̃ː	morte	mˈɔɾtɛ	mˈorte	3
 WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	muzere	muʣˈɛɾɛ	mˈuʣerĕ	5
-SAY-INF	Latin	nārrāre	naːrrˈaːrɛ	narrere	nˈarɛɾɛ	narrˈare	6
+SAY	Latin	nārrāre	naːrrˈaːrɛ	narrere	nˈarɛɾɛ	narrˈare	6
 SWIM	Latin	natāre	natˈaːrɛ	annadare	annaðˈaɾɛ	natˈare	5
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nessunu	nesˈunu	ɲipsjˈunu	4
 FOG	Latin	nebulam	nˈɛbʊɫãː	nébida	nˈeβiða	nˈebla	3
 NONE	Latin	nēmō	nˈeːmoː	nemmos	nˈɛmɔzɔ̆	nˈemo	5
 SNOW	Latin	nivem	nˈɪwɛ̃ː	nibe	nˈiβɛ	nˈiβe	1
-SNOW (VERB)	Latin	nivicāre	nɪwɪkˈaːrɛ	nibare	niβˈaɾɛ	niwkˈare	4
+SNOW	Latin	nivicāre	nɪwɪkˈaːrɛ	nibare	niβˈaɾɛ	niwkˈare	4
 NIGHT	Latin	noctem	nˈɔktɛ̃ː	notte	nˈɔtɛ	nˈote	2
 NAME	Latin	nōmen	nˈoːmɛ̃ː	nùmene	nˈumɛnɛ	nˈome	4
 NOT	Latin	nōn	noːn	non	nɔn	nonŏ	3
@@ -234,7 +234,7 @@ COUGH	Latin	tussīre	tʊssˈiːrɛ	tussire	tusˈiɾɛ	tuʃʃˈire	4
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	imbìlicu	imbˈiliku	umbilˈiku	3
 FINGERNAIL	Latin	ungulam	ˈʊŋɡʊɫãː	ungra	ˈuŋɡɾa	ˈuŋɡra	1
 BEAR	Latin	ursum	ˈʊrsʊ̃ː	ursu	ˈuɾsu	ˈursu	1
-COME-INF	Latin	venīre	wɛnˈiːrɛ	bènnere	bˈɛnnɛɾɛ	benˈire	6
+COME	Latin	venīre	wɛnˈiːrɛ	bènnere	bˈɛnnɛɾɛ	benˈire	6
 BELLY	Latin	ventrem	wˈɛntrɛ̃ː	brente	bɾˈɛntɛ	bˈentre	4
 SHAME	Latin	verēkundiam	wɛreːkˈʊndiãː	brigonza	bɾiɣˈɔnʣa	berekˈunʣa	5
 WORM	Latin	vermem	wˈɛrmɛ̃ː	berme	bˈɛɾmɛ	bˈerme	3
@@ -244,4 +244,4 @@ SEE	Latin	vidēre	wɪdˈeːrɛ	bìere	bˈiɛɾɛ	bˈiðerĕ	5
 GREEN	Latin	viridem	wˈɪrɪdɛ̃ː	birde	bˈiɾdɛ	bˈirde	2
 VOICE	Latin	vōcem	wˈoːkɛ̃ː	boche	bˈɔkɛ	bˈoke	2
 FLY	Latin	volāre	wɔɫˈaːrɛ	bolare	bɔlˈaɾɛ	bolˈare	3
-YOU (PL)	Latin	vōs	wˈoːs	bois	bˈɔjzɔ̆	bˈozŏ	3
+YOU	Latin	vōs	wˈoːs	bois	bˈɔjzɔ̆	bˈozŏ	3

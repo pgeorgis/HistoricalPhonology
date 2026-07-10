@@ -2,22 +2,13 @@ from datasets.Romance.transforms.GalloRomance.GalloRomance import GalloRoman
 from datasets.Romance.transforms.regions import (Auvergne, Catalonia, Gascony,
                                                  Lengadoc, Occitania, Provence,
                                                  Valencia)
-from histphon.constants import SONORANTS
+from histphon.constants import CONSONANTS, SONORANTS, VOWELS
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import degeminate, finalDevoicing
 
 
 def OccitanoRomance(word, **kwargs):
     word.set_stage('Occitano-Romance')
-
-    #Palatal fortition: Intervocalic /j/ > /ʝ/
-    # word.sub(r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', r'\1ʝ', description='Fortition: Intervocalic /j/ > /ʝ/')
-    # word.sub('ç', 'ʧ')
-    word.multisub(
-        patterns=[r'([aeɛəioɔu]ː?)j(?=ˈ?[aeɛəioɔu])', 'ç', 'ʝ'],
-        repls=[r'\1ʝ', 'ʧ', 'ʤ'],
-        description='Palatal fortition: /ç, ʝ, j/ > /ʧ, ʤ, ʝ/'
-    )
 
     #Shortening of vowels which has been lengthened in stressed open syllables
     word.sub('ː', '', description='Loss of Gallo-Romance vowel length')
@@ -29,27 +20,17 @@ def OccitanoRomance(word, **kwargs):
         description='Fortition: /ʝ~j, x, θ/ > /ʤ, k, t/'
     )
 
-    #Vowel raising before palatals
-    word.multisub(
-        patterns=[
-            #'ˈ[eɛ](?=[jʎɲʧʤ])',
-            'ˈ[oɔ](?=[jʎɲʧʤ])'],
-        repls=[
-            #'ˈi',
-            'ˈu'],
-        #description='Stressed mid vowels raise before palatals: /ε~e, ɔ~o/ > /i, u/'
-        description='Stressed /ɔ~o/ raise to /u/ before palatals'
-    )
-
-    #/ʤ, ʧ/ > /ʃ, ʒ/ in syllable onset
-    word.multisub(
-        patterns=[r'(^|[^ʧʤ])ʧ(?=[ˈaeɛəioɔu])', r'(^|[^ʧʤ])ʤ(?=[ˈaeɛəioɔu])'],
-        repls=[r'\1ʃ', r'\1ʒ'],
-        description='Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset'
-    )
+    # /ʦʦʲ/ > /ss/
+    # unclear; non-geminated /ʦ/ is retained <tz>, but geminate is /s/ <ç>
+    word.sub('ʦʦʲ', 'ss', uncertain=True)
+    # /sʦʲ/ > /sʲ/
+    word.sub('sʦʲ', 'sʲ')
+    
+    # /mn/ > /mm/
+    word.sub('mn', 'mm')
 
     #De-geminate consonants
-    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʤ', 'ʦʲ', 'sʲ', 'zʲ'], description='De-geminate consonants')
+    word.transform(degeminate, phones=['p', 't', 'c', 'k', 'b', 'd', 'ɡ', 'ʦʲ', 'f', 'sʲ', 's', 'zʲ', 'm'], description='De-geminate consonants')
 
     #/jˈe/ > /jˈɛ/
     word.sub('jˈe', 'jˈɛ', description='/jˈe/ > /jˈɛ/')
@@ -66,16 +47,34 @@ def OccitanoRomance(word, **kwargs):
     #Merger of /ð/ with /ʣ/
     word.sub('ð', 'ʣ', description='Merger of /ð/ with /ʣ/')
 
+    #/zʲ/ > /rʲ/ > /jr/
+    #word.sub('zʲ', 'jr', description='/zʲ/ > /rʲ/ > /jr/')
+    word.sub('(?<![ptkbdɡβðɣ])jz(?!$)', 'jr', description='/jz/ > /jr/')
+
+    # Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
+    word.sub(r'([ʦʣsz])ʲ', r'\1', description='Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/')
+
+    # /e/ > /i/
+    word.sub('ʲe', 'i', description='/e/ > /i/ after palatalized consonants')
+
     #Palatalized labials become affricates /bʲ, vʲ/ > /ʤ/ word-medially and finally
     word.multisub(
-        patterns=['(?<=[aeɛəioɔu])[bv]ʲ(?=ˈ?[aeɛəioɔu]|$)'],
+        patterns=['(?<=[aeɛəioɔu])[bvβ][ʲj](?=ˈ?[aeɛəioɔu]|$)'],
         repls=['ʤ'],
         description='Palatalized labials become affricates /bʲ, vʲ/ > /ʤ/ word-medially and finally'
     )
 
-    #/zʲ/ > /rʲ/ > /jr/
-    #word.sub('zʲ', 'jr', description='/zʲ/ > /rʲ/ > /jr/')
-    word.sub('(?<![ptkbdɡβðɣ])jz(?!$)', 'jr', description='/jz/ > /jr/')
+    #Vowel raising before palatals
+    word.multisub(
+        patterns=[
+            #'ˈ[eɛ](?=[jʎɲʧʤ])',
+            'ˈ[oɔ](?=[jʎɲʧʤ])'],
+        repls=[
+            #'ˈi',
+            'ˈu'],
+        #description='Stressed mid vowels raise before palatals: /ε~e, ɔ~o/ > /i, u/'
+        description='Stressed /ɔ~o/ raise to /u/ before palatals'
+    )
 
     #Loss of palatalization elsewhere
     word.multisub(
@@ -88,15 +87,12 @@ def OccitanoRomance(word, **kwargs):
     #word.sub(r'(ˈ?[aeɛəoɔu])(ː)?jr', r'j\1\2r', description='Metathesis of /j/ and vowel before /r/: /Vjr/ > /jVr/')
 
 
-    #Word-final /v, f/ > /w/
-    word.sub('[vf]$', 'w', description='Word-final /v/ > /w/')
+    # Word-final /β/ > /w/
+    word.sub('β$', 'w', description='Word-final /β/ > /w/')
     word.sub_syl(r'([ei])[β]$', r'\1w', syl_type='CLOSED', illegal_onset=[r'[βðɣ][rɾ]'], description='/β/ > /w/ in syllable coda following /e, i/')
 
     #/e/-epenthesis after word-final /Cr/
-    word.sub('(?<=[^ˈaeɛəioɔuwr]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ > /Crə/')
-
-    #Word-final /je/ > /i/
-    word.sub('je$', 'i', description='Word-final /je/ > /Ci/')
+    word.sub(rf'(?<=[^ˈ{VOWELS}wr̯]r)$', 'e', description='/e/-epenthesis after word-final /Cr/ > /Crə/')
 
     #/r/ > /ɾ/ when not geminate, word-initial, or after /l, n, s/
     word.multisub(
@@ -105,20 +101,25 @@ def OccitanoRomance(word, **kwargs):
         description='/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/'
     )
     #/r/ in coda
-    word.sub_syl('(?<=[aeɛəioɔuw])ɾ(?!j)', 'r', syl_type='CLOSED', use_context=True, description='/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
+    word.sub_syl(rf'(?<=[{VOWELS}w̯])ɾ(?!j)', 'r', syl_type='CLOSED', use_context=True, description='/r/ > /ɾ/ when not geminate, word-initial, in coda, or after /l, n, s/')
 
     #Voiced stops merged with voiced fricatives
     #Voiced stops: after a pause (word initially in isolation) or nasal
     #Voiced fricatives: elsewhere
     #word.transform(intervocalic_lenition, targets=['b', 'd', 'ɡ'], lenited=['β', 'ð', 'ɣ'], description='Voiced stops merged with voiced fricatives')
     word.multisub(
-        patterns=['(?<=[aeɛəioɔuwjlrɾ])b(?=ˈ?[aeɛəioɔuwjrɾl])', '(?<=[aeɛəioɔuwjrɾ])d(?=ˈ?[aeɛəioɔuwjrɾl])', '(?<=[aeɛəioɔuwjlrɾ])ɡ(?=ˈ?[aeɛəioɔuwjrɾl])'],
+        patterns=[
+            rf'(?<=[{VOWELS}̯wjlrɾ])b(?=ˈ?[{VOWELS}wjrɾl])',
+            rf'(?<=[{VOWELS}wjrɾ])d(?=ˈ?[{VOWELS}wjrɾl])',
+            rf'(?<=[{VOWELS}wjlrɾ])ɡ(?=ˈ?[{VOWELS}wjrɾl])'
+        ],
         repls=['β', 'ð', 'ɣ'],
+        exception=['[wjlrɾ][βðɣ][wjlrɾ]'],
         description='Voiced stops merged with voiced fricatives intervocalically'
     )
 
     #Lenition of /ð/ > /j/ before /r/ in syllable coda
-    word.sub_syl(r'ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, illegal_onset=['ð[rɾ]'], description='Lenition of /ð/ > /j/ before /r/ in syllable coda')
+    word.sub_syl(rf'(?<![{CONSONANTS}])ð(?=[rɾ])', r'j', syl_type='CLOSED', use_context=True, illegal_onset=['ð[rɾ]'], description='Lenition of /ð/ > /j/ before /r/ in syllable coda')
 
     #Final obstruent devoicing
     word.transform(finalDevoicing, phones=['b', 'd', 'ɡ', 'ʣ', 'ʤ', 'v', 'ð', 'z', 'ʒ', 'ɣ'], description='Final obstruent devoicing') #'ʤ'
@@ -132,23 +133,33 @@ def OccitanoRomance2Catalan(word, **kwargs):
     #/c/ > /k/
     word.sub('c', 'k')
 
-    #Metathesis of /r/: /C(r)VCrV/ > /CrVCV/ (copied from Sardinian, plus schwa)
-    word.sub(r'([ptkf])(r)?(ˈ)?([aeɛəioɔu])r([ptkβfvszʃʒɣ])(ˈ?)([aeɛəioɔu])', r'\1ɾ\3\4\5\6\7', description='Metathesis of /r/: /C(ɾ)VrCV/ > /CɾVCV/')
-
-    # Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/
-    word.sub(r'([ʦʣsz])ʲ', r'\1', description='Loss of palatalization on sibilants /ʦʲ, ʣʲ, sʲ, zʲ/')
-
-    #Vowel raising adjacent to palatal sibilants
+    #/ʤ, ʧ/ > /ʃ, ʒ/ in syllable onset
     word.multisub(
-        patterns=['ˈo(?=[ʦʣʃ])', 'ˈe(?=[ʦʣʃ])', '(?<=[ʦʣʃ])[oɔ](?!$)', '(?<=[ʦʣʃ])[eɛ](?!$)'], #not ɲʎ
-        repls=['ˈu', 'ˈi', 'u', 'i'],
-        description='Vowel raising adjacent to palatal sibilants')
+        patterns=[r'(^|[^ʧʤ])ʧ(?=[ˈaeɛəioɔu])', r'(^|[^ʧʤ])ʤ(?=[ˈaeɛəioɔu])'],
+        repls=[r'\1ʃ', r'\1ʒ'],
+        description='Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset'
+    )
+    # Geminate /ʤʤ/ > /ʤ/
+    word.sub('ʤʤ', 'ʤ', description='Geminate /ʤʤ/ > /ʤ/')
 
-    #Intertonic /e, o/ raise to /i, u/
+    # Intertonic /e, o/ raise to /i, u/ adjacent to liquids
+    # (same as in Iberian Romance)
     word.multisub(
-        patterns=[r'([aeɛioɔu].*[^ˈ])e([^̯].*[aeɛioɔu])', r'([aeɛioɔu].*[^ˈ])o([^̯].*[aeɛioɔu])'],
-        repls=[r'\1i\2', r'\1u\2'],
-        description='Intertonic /e, o/ raise to /i, u/'
+        patterns=[
+            rf'(ˈ[{VOWELS}].*[rɾl])e(?=.*[{VOWELS}])',
+            rf'(ˈ[{VOWELS}].*)e(?=[rɾl].*[{VOWELS}])',
+            rf'([{VOWELS}].*[rɾl])e(?=.*ˈ[{VOWELS}])',
+            rf'([{VOWELS}].*)e(?=[rɾl].*ˈ[{VOWELS}])',
+            rf'(ˈ[{VOWELS}].*[rɾl])o(?=.*[{VOWELS}])',
+            rf'(ˈ[{VOWELS}].*)o(?=[rɾl].*[{VOWELS}])',
+            rf'([{VOWELS}].*[rɾl])o(?=.*ˈ[{VOWELS}])',
+            rf'([{VOWELS}].*)o(?=[rɾl].*ˈ[{VOWELS}])',
+        ],
+        repls=[
+            r'\1i', r'\1i', r'\1i', r'\1i',
+            r'\1u', r'\1u', r'\1u', r'\1u',
+        ],
+        description='Intertonic /e, o/ raise to /i, u/ adjacent to liquids'
     )
 
     #Word-initial /w/ > /β/ (e.g. <vuit>)
@@ -191,17 +202,15 @@ def OccitanoRomance2Catalan(word, **kwargs):
         description='Deletion of certain word-final consonants'
     )
 
-    #/aw/ > /ɔ/
-    word.sub('aw', 'ɔ', description='/aw/ > /ɔ/')
+    #/au̯/ > /ɔ/
+    word.sub('au̯', 'ɔ', description='/au̯/ > /ɔ/')
 
     #/β/ > /w/ before /l/
     word.sub('β(?=l)', 'w', description='/β/ > /w/ before /l/')
 
-    #Geminate /ʣʣ/ > /ʣ/
-
     #/ʦ, ʣ/ > /w/ in syllable coda, post-vocalically
     word.sub_syl('(?<=[aeɛəioɔu])[ʦʣ](?=$|[^ʦʣ])', 'w', syl_type='CLOSED', use_context=True, description='/ʣ, ʦ/ > /w/ in post-vocalic syllable coda')
-    word.sub('ʦ', 's', description='/ʦ/ > /s/ elsewhere')
+    word.sub('ʦ+', 's', description='/ʦ/ > /s/ elsewhere')
     #Single /ʣ/ deletes intervocalically
     word.sub('ʣ(?=ˈ)', 'w', description='/ʣ/ > /w/ in stressed syllables')
     word.sub('(?<=[aeɛəioɔu])ʣ(?=ˈ?[aeɛəioɔu])', '', description='/ʣ/ deletes intervocalically')
@@ -218,14 +227,14 @@ def OccitanoRomance2Catalan(word, **kwargs):
     )
 
     #Word-final /v/ > /w/
-    word.sub('v$', 'w', description='Word-final /v/ > /w/')
+    word.sub('β$', 'w', description='Word-final /β/ > /w/')
 
-    #/uw/ > /ew/ (dissimilation?)
-    word.sub('uw', 'ɛw')
+    # /ow/ > /ew/ (dissimilation?)
+    word.sub('ow', 'ɛw')
 
     #Chain vowel shift: stressed /e/ > /ə/ (not word initially), /ɛ/ > /e/, stressed /ə/ > /ɛ/
     #preserve /ɛ/ before certain consonants, /l, w, ŋ/, /r/ + vowel or coronal consonant or /m/
-    word.sub(r'(.+)ˈe(?!j)', r'\1ˈə', description='Chain vowel shift: /e/ > /ə/')
+    word.sub(r'(.+)ˈe(?![jʤ])', r'\1ˈə', description='Chain vowel shift: /e/ > /ə/')
     word.sub('ɛ(?![lwŋ]|r(ˈ?[aeɛəioɔu]|[tdnszm]))', 'e', description='Chain vowel shift: /ɛ/ > /e/')
     word.sub('ˈə', 'ˈɛ', description='Chain vowel shift: stressed /ə/ > /ɛ/')
 
@@ -254,20 +263,36 @@ def Old2ModernOccitan(word, **kwargs):
         repls=['s', 'nʒ', 'z'], #'ʃ', 'ʒ'],
         description='Spirantization: /ʦʲ, ʣʲ, nʣ/ > /s, z, ʒ/ in syllable onset'
     )
+    if word.in_region(Gascony):
+        #/ʤ, ʧ/ > /ʃ, ʒ/ in syllable onset
+        word.multisub(
+            patterns=[r'(^|[^ʧʤ])ʧ(?=[ˈaeɛəioɔu])', r'(^|[^ʧʤ])ʤ(?=[ˈaeɛəioɔu])'],
+            repls=[r'\1ʃ', r'\1ʒ'],
+            description='Spirantization: /ʧ, ʤ/ > /ʃ, ʒ/ in syllable onset'
+        )
 
     #/zʲ/ merged with /z/
     word.sub('zʲ', 'z', description='/zʲ/ merged with /z/')
 
-    #/ʣ/ merged with /ʦ/, then with /s/ in syllable onset, then \
-    word.sub('ʣ', 'ʦ', description='/ʣ/ merged with /ʦ/')
+    #/ʣ/ merged with /ʦ/, then with /s/ in syllable onset
+    word.sub('(?<!ʣ)ʣ(?!ʣ)', 'ʦ', description='Single /ʣ/ merged with /ʦ/')
     word.sub_syl('^ʦ', 's', syl_type='ALL', description='/ʦ/ > /s/ in syllable onset')
+    # Geminate /ʤʤ, ʣʣ/ > /ʤ, ʣ/
+    word.sub('ʤʤ', 'ʤ', description='Geminate /ʤʤ/ > /ʤ/')
+    word.sub('ʣʣ', 'ʣ', description='Geminate /ʣʣ/ > /ʣ/')
 
     #/kwa, ɡwa/ > /ka, ɡa/
     word.sub('(?<=[kɡ])w(?=ˈ?a)', '', description='/kwa, ɡwa/ > /ka, ɡa/')
 
     #/β/ > /w/ before /l/ and deletes after /w/
-    word.sub('β(?=l)', 'w', description='/β/ > /w/ before /l/')
-    word.sub('wβ', 'w', description='/β/ deletes after /w/')
+    #word.sub('β(?=l)', 'w', description='/β/ > /w/ before /l/')
+    word.sub(r'(w|u̯)β', r'\1', description='/β/ deletes after /w~u̯/')
+
+    # Initial /β/ > /b/ or /v/, depending on dialect
+    if word.in_region(Lengadoc, Gascony):
+        word.sub('^β', 'b', description='Initial /β/ > /b/')
+    else: # Auvergne, Provence
+        word.sub('β', 'v', description='/β/ merged with /v/')
 
     #/jt/ > /ʧ/
     word.sub('jt', 'ʧ', description='/jt/ > /ʧ/')
@@ -279,7 +304,7 @@ def Old2ModernOccitan(word, **kwargs):
     word.sub('ow', 'o', description='/ow/ > /o/')
 
     #Fronting: /wˈu, u/ > /ɥɛ, y/
-    word.multisub([r'w(ˈ)?u', 'u'], [r'ɥ\1ɛ', 'y'], description='Fronting: /wˈu, u/ > /ɥɛ, y/')
+    word.multisub([r'w(ˈ)?u', 'u(?!̯)'], [r'ɥ\1ɛ', 'y'], description='Fronting: /wˈu, u/ > /ɥɛ, y/')
 
     #/o/ > /u/
     word.sub('o', 'u', description='/o/ > /u/')
@@ -288,9 +313,6 @@ def Old2ModernOccitan(word, **kwargs):
     #Back vowels /ɔ, o/ diphthongize everywhere, front vowels /y, i, ɛ/ diphthongize only in closed syllables (seemingly)
     word.sub_syl(r'(?<![wjɥɣjʎʃʒc])ˈ[ɛ](?=[ʎʧʤʃʒc]|.+ʲ)', 'jˈɛ', syl_type='CLOSED', description='Diphthongization of stressed vowels before palatals')
     word.sub(r'(?<![wjɥɣjʎʃʒc])ˈ[ɔouy](?=[jʎʃʒc]|.+ʲ)', 'ɥˈɛ', description='Diphthongization of stressed vowels before palatals')
-
-    #/c/ > /k/
-    word.sub('c', 'k')
 
     #Deletion of certain word-final consonants
     word.multisub(
@@ -319,6 +341,9 @@ def Old2ModernOccitan(word, **kwargs):
         description='Unstressed vowel reduction: /e, ɛ, o, ɔ/ > /e, u/'
     )
     word.sub(r'(?<!ˈ)a$', 'ɔ', description='Word-final unstressed /a/ > /ɔ/')
+
+    if not word.in_region(Gascony):
+        word.sub('r', 'ʀ')
 
     return word
 
@@ -360,9 +385,15 @@ Gascon = Dialect(
     regions = [Gascony]
 )
 
+OldCatalan = Dialect(
+    OldOccitan,
+    name = "Old Catalan",
+    regions = [Catalonia],
+)
+
 Catalan = Lect(
     name = "Catalan",
-    ancestor = OldOccitan,
+    ancestor = OldCatalan,
     innovations = [OccitanoRomance2Catalan],
     regions = [Catalonia],
 )

@@ -90,7 +90,7 @@ if __name__ == "__main__":
                     cldf_entry = defaultdict(lambda:'')
                     cldf_entry['ID'] = lect
                     cldf_entry['Language_ID'] = lect
-                    cldf_entry['Parameter_ID'] = '_'.join([concept, pos])
+                    cldf_entry['Parameter_ID'] = '_'.join([x for x in (concept, pos, morph) if x])
                     cldf_entry['Value'] = clean(orth, normalize_ipa=False)
                     cldf_entry['Form'] = clean(form, normalize_ipa=True)
                     cldf_entry['Segments'] = ' '.join(segment_ipa(cldf_entry['Form'], combine_diphthongs=args.combine_diphthongs))

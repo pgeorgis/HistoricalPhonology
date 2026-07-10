@@ -29,6 +29,9 @@ def ItaloDalmatian2Corsican(word, regions=[], **kwargs):
         description='/kj/ > /c/'
     )
     
+    # Nasal assimilation: /n/ > /ɲ/ before /c, ɟ/
+    word.sub('n(?=[cɟ])', 'ɲ', description='Nasal assimilation: /n/ > /ɲ/ before /c, ɟ/')
+    
     # /zj/ > /ʒ/
     word.sub('zj', 'ʒ')
     

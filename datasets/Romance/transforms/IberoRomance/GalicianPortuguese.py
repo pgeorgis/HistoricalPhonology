@@ -2,7 +2,7 @@ from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
 from datasets.Romance.transforms.regions import (Brazil, Galicia, Portugal,
                                                  WesternIberia)
-from histphon.constants import VERB_TAG
+from histphon.constants import FRICATIVES, VERB_TAG, VOWELS
 from histphon.reconstruction import Dialect, Lect
 from phonUtils.phonUtils.phonTransforms import degeminate
 
@@ -11,6 +11,11 @@ def Iberian2GalicianPortuguese(word, **kwargs):
 
     word.set_stage('Galician-Portuguese')
 
+    # /v/ assimilates to following /l/ in pretonic syllables
+    word.sub('vl(?=ˈ)', 'll', description='/v/ assimilates to following /l/', uncertain=True)
+
+    # /eje/ > /e/
+    word.sub(r'ej(ˈ?)e', r'\1e', description='/eje/ > /e/')
     #Unstressed /ej, ɛj/ > /e/
     word.sub('(?<!ˈ)[eɛ]j(?!($|ˈ?[aeɛioɔu]))', 'e', description='Unstressed /ej, ɛj/ > /e/')
 
@@ -34,15 +39,17 @@ def Iberian2GalicianPortuguese(word, **kwargs):
         description='Palatal strengthening: /sʲ, zʲ/ > /ʃ, ʒ/'
     )
 
+    # Loss of palatalization
+    word.sub('ʲ', '', description='Loss of palatalization')
+
+    # /zl/ > /ʎ/
+    word.sub('zl', 'ʎ')
+
     #/ss/ > /ʃ/
     word.sub('ss', 'ʃ', description='/ss/ > /ʃ/')
 
-    #/ʝ/ > /ʒ/ when pretonic, else /j/
-    word.multisub(
-        patterns=['ʝ(?=.*ˈ)', 'ʝ'],
-        repls=['ʒ', 'j'],
-        description='/ʝ/ > /ʒ/ when pretonic, else /j/'
-    )
+    # /ʝ/ > /ʒ/
+    word.sub('ʝ', 'ʒ')
 
     #Diphthongization before palatal obstruents (other vowels?)
     #word.sub('ɛ(?=[ʃʒ])', 'ɛj', description='Diphthongization before palatal obstruents')
@@ -101,11 +108,8 @@ def Iberian2GalicianPortuguese(word, **kwargs):
     #/β/ strengthens to /v/ after a liquid /r, l/
     word.sub('(?<=[rl])β', 'v', '/β/ strengthens to /v/ after a liquid /r, l/ and before /r/')
 
-    #/β/ assimilates to following /l/
-    word.sub('βl', 'll', description='/β/ assimilates to following /l/')
-
-    #/ow/ simplifies to /o/ before /b, β/
-    word.sub('ow(?=[bβ])', 'ɔ', description='/ow/ simplifies to /ɔ/ before /b, β/')
+    # /ou̯/ simplifies to /ɔ/ before /b, β/
+    word.sub('ou̯(?=[bβ])', 'ɔ', description='/ou̯/ simplifies to /ɔ/ before /b, β/')
 
     #/r/ > /ɾ/ when not geminate, word-initial or post-nasal
     word.multisub(
@@ -122,17 +126,40 @@ def Iberian2GalicianPortuguese(word, **kwargs):
     )
 
     #Syncope of word-final /e, o/ after intervocalic coronals
-    #word.sub('(?<=[aeɛioɔu][tdðsznrl])[eɛ]$', '', 'Syncope of word-final /e/ after intervocalic coronals')
     word.sub(r'([aeɛioɔu]̃?[ŋnɾlzs]̪?)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals and /ŋ/')
+
+    # Degemination of /ʣ~z̪/
+    word.transform(degeminate, phones=['ʣ', 'z̪'], description='Degemination of /ʣ~z̪/')
 
     # Consonant cluster reduction: /str/ > /s/
     word.sub(r'st[rɾ]', r's', description='Consonant cluster reduction')
+
+    # Metathesis of /j, w/ following fricatives
+    # Galician metathesizes both /j, w/ but Portuguese only metathesizes /j/
+    if word.in_region(Galicia):
+        word.sub(fr'([{VOWELS}])([{FRICATIVES}])([jw])(?!ˈ)', r'\1\3\2', description='Metathesis of /j, w/')
+    else:
+        word.sub(fr'([{VOWELS}])([{FRICATIVES}])([j])(?!ˈ)', r'\1\3\2', description='Metathesis of /j/')
 
     return word
 
 def GaPt2Galician(word, **kwargs):
 
     word.set_stage('Medieval Galician')
+
+    # /ae/ > /e/
+    word.sub('ae', 'e')
+
+    # Unstressed /eo/ > /jo/
+    word.sub(r'(?<!ˈ)eo', r'jo', description='/eo/ > /jo/')
+
+    # Betacism: merger of /v/ with /b~β/
+    word.multisub(
+        patterns=['(^|[mn])v', 'v'],
+        repls=[r'\1b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
+    )
+
     word.set_stage('Modern Galician')
 
     #Word-final unstressed vowel reduction
@@ -175,12 +202,8 @@ def GaPt2Galician(word, **kwargs):
         description='Diphthongization before /ʃ, ʒ/'
     )
 
-    #/v/ > /b/ > /β/
-    word.multisub(
-        patterns=['v', '(?<=[aɐɑeɛiɪoɔuʊjwrɾl])b'],
-        repls=['b', 'β'],
-        description='Betacism: merger of /v/ with /b~β/'
-    )
+    # /ʎ/ > /ɟ/
+    word.sub('ʎ', 'ɟ')
 
     #Voiced sibilants devoice, as in Spanish
     word.multisub(
@@ -191,6 +214,9 @@ def GaPt2Galician(word, **kwargs):
 
     #/s̪/ > /θ/
     word.sub('s̪', 'θ', description='/s̪/ > /θ/')
+
+    # /uj/ > /oj/
+    word.sub('uj', 'oj')
 
     return word
 
@@ -245,10 +271,10 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     #/ã/ > /ɐ̃/
     word.sub('ã', 'ɐ̃', description='/ã/ > /ɐ̃/')
 
-    #/s̪, z̪/ merged with /s/
+    #/s̪, z̪/ merged with /s~z/
     word.multisub(
-        patterns=['s̪', 'z̪(?=ˈ)', 'z̪'],
-        repls=['s', 'z', 's'],
+        patterns=['s̪', 'z̪'],
+        repls=['s', 'z'],
         description='/s̪, z̪/ merged with /s, z/')
 
     #Raising and diphthongization before /ʃ, ʒ/
@@ -293,8 +319,8 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
         description='Final unstressed vowel reduction'
     )
 
-    #Unstressed /ow/ > /ɔ/
-    word.sub('(?<!ˈ)ow', 'ɔ', description='Unstressed /ow/ > /ɔ/')
+    # Unstressed /ou̯/ > /ɔ/
+    word.sub('(?<!ˈ)ou̯', 'ɔ', description='Unstressed /ou̯/ > /ɔ/')
 
     #Modern Portuguese
     word.set_stage('Modern Portuguese')
@@ -307,8 +333,8 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
 
     #Resolution of other vowels in hiatus: /eo/ > /o/
     word.multisub(
-        patterns=[r'(?<!ˈ)[ɨie](ˈ)?([ui])', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])',],
-        repls=[r'\1\2', r'\1\2', r'\1\2', r'\1j\2'],
+        patterns=[r'(?<!ˈ)[ɨi](ˈ)?([ui])', r'(?<!ˈ)e(ˈ)?([i])', r'[aɐ](ˈ)?([ɛe])', r'u(ˈ)?([oɔ])', r'([ɛe])([aɐ])', '(?<!ˈ)eu'],
+        repls=[r'\1\2', r'\1\2', r'\1\2', r'\1\2', r'\1j\2', 'ju'],
         description='Resolution of hiatus'
     )
     #word.sub(r'([aɐeɛiɨoɔu]̃?)(ˈ)?([aeɛioɔu]̃?)(?!$)', r'\2\3', description='Resolution of hiatus')
@@ -322,12 +348,15 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
     #/s/ > /ʃ/ before obstruents
     word.sub('s(?=[ptk])', 'ʃ', description='/s/ > /ʃ/ before obstruents')
 
-    #/s, z/ > /ʃ/ word-finally
+    # /s, z/ > /ʃ, ʒ/ word-finally
     word.multisub(
         patterns=['s$', 'z$'],
-        repls=['ʃ', 'ʃ'], #ʒ
-        description='/s, z/ > /ʃ/ word-finally'
+        repls=['ʃ', 'ʒ'],
+        description='/s, z/ > /ʃ, ʒ/ word-finally'
     )
+    
+    # /ʒ/ devoices to /ʃ/ word-finally
+    word.sub('ʒ$', 'ʃ', description='/ʒ/ devoices to /ʃ/ word-finally')
 
     #/l/ darkens to /ɫ/ in syllable coda
     word.sub_syl('l$', 'ɫ', syl_type='CLOSED', description='/l/ darkens to /ɫ/ in syllable coda')
@@ -411,8 +440,13 @@ def GaPt2Portuguese(word, regions=[], **kwargs):
             description='Debuccalization: /ʁ/ and syllable-final /ɾ/ > /h~ɦ~χ/'
         )
 
-        #Insertion of /j/ before word-final sibilants /s, z, ʃ, ʒ/ (unless preceded by a palatal or /i/)
-        word.sub('(?<![jĩ])(?=[szʃʒ]$)', 'j', exception=['[ʎɲj]ˈ?[aɐeɛioɔu]̃?j[szʃʒ]$'], description='Insertion of /j/ before word-final sibilants')
+        # Insertion of /j/ before word-final sibilants /s, z, ʃ, ʒ/ (unless preceded by a palatal or /i/)
+        word.sub(
+            fr'(?<![jw̃{VOWELS}])(ˈ[{VOWELS}])(?=[szʃʒ]$)',
+            r'\1j',
+            exception=[f'[ʎɲj]ˈ?[{VOWELS}]̃?j[szʃʒ]$', 'ij'],
+            description='Insertion of /j/ before word-final sibilants'
+        )
 
     return word
 

@@ -3,12 +3,15 @@ from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
 from datasets.Romance.transforms.GalloRomance.OilArpitan import OldFrench
 from datasets.Romance.transforms.ItaloWesternRomance import ItaloWesternRomance
 from datasets.Romance.transforms.regions import Corsica, Italy, SouthernItaly
-from histphon.constants import VERB_TAG
+from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Lect
 
 
 def ItaloDalmatian(word, regions=[], **kwargs):
     word.set_stage('Italo-Dalmatian')
+
+    #/β/ > /v/
+    word.sub('β', 'v', description='/β/ > /v/')
 
     # /ŋ/ assimilates in place to adjacent consonants
     word.multisub(
@@ -34,24 +37,46 @@ def ItaloDalmatian(word, regions=[], **kwargs):
     #Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
-    # Italian peninsula and Sicily: Palatalized stops become affricates: /tʲ, dʲ, kʲ, ɡʲ/ > /ʦ, ʣ, ʧ, ʤ/
-    # Corsica: /ɡʲ, dʲ/ > /ɟ/ instead
-    if word.in_region(Corsica):
-        word.sub('[ɡd]ʲ', 'ɟ', description='Corsica: /ɡʲ, dʲ/ > /ɟ/')
-        word.set_rule(patterns=['[nŋ]ɟ'], repls=['ɲɟ'], description='Nasal place assimilation')
-        nxt_descr = 'Assibilation of voiceless palatalized stops: /tʲ, kʲ, skʲ/ > /ʦ, ʧ, ʃ/'
-    else:
-        nxt_descr = 'Assibilation of palatalized stops: /tʲ, dʲ, kʲ, ɡʲ, skʲ/ > /ʦ, ʣ, ʧ, ʤ, ʃ/'
+    # Palatalized velars /kʲ, ɡʲ/ > /c, ɟ/
     word.multisub(
-        patterns=['skʲ', 'kʲ', 'ɡʲ', '^tʲ', 'tʲ', '^dʲ', 'dʲ', r'([ʃʧʤʦʣ])j'],
-        repls=['ʃ', 'ʧ', 'ʤ', 'ʧ', 'ʦ', 'ʤ', 'ʣ', r'\1\1'],
-        description=nxt_descr
+        patterns=['kkʲj?', 'kʲj?', 'ɡʲj?'],
+        repls=['cc', 'c', 'ɟ'],
+        description='Palatalized velars /kʲ, ɡʲ/ > /c, ɟ/'
     )
+    # Intervocalic and posttonic /ɟ/ > /j/ > ∅ between identical front vowels
+    word.sub(r'(ˈ.*)([eɛiɪ])(ː?)ɟ\2', r'\1\2\3', description='Intervocalic and posttonic /ɟ/ > /j/ > ∅ between identical front vowels')
+    # Palatal assibilation: /kʲ, skʲ/ > /ʧ, ʃʃ/
+    word.multisub(
+        patterns=['sc', 'cc', 'c'],
+        repls=['ʃʃ', 'ʧʧ', 'ʧ'],
+        description='Palatal assibilation: /kʲ, skʲ/ > /ʧ, ʃʃ/'
+    )    
+    if word.in_region(Corsica):
+        # /dʲ/ > /ɟ/
+        word.sub('dʲ', 'ɟ')
+        # /tʲ/ > /ʦ/
+        word.sub('tʲ', 'ʦ')
+    else:
+        # Italian peninsula and Sicily
+        # Palatalized coronals /tʲ, dʲ/ > /ʦ, ʣ/
+        word.multisub(
+            patterns=['tʲ', 'dʲ'],
+            repls=['ʦ', 'ʣ'],
+            description='Palatalized coronals /tʲ, dʲ/ > /ʦ, ʣ/'
+        )
+    # Reflexes of /ɟ/ differ in Standard Italian, Corsican, and Southern Italian 
+    if word.in_region(SouthernItaly):
+        word.sub('ɟ', 'j')
+    elif word.in_region(Corsica):
+        # Corsica: /ɟ/ > /ʤ/ only before /i/ and not preceded by nasal, else preserved as /ɟ/
+        word.sub(r'(?<![nɲŋ])ɟ(?=ˈ?[iɪ])', 'ʤ', description='/ɟ/ > /ʤ/ before /i/ and not preceded by nasal')
+    else: # Standard Italian
+        word.sub('ɟ', 'ʤ')
 
     # Borrowings from Old French
     oldFrenchBorrowingPatterns = [
         "ã",
-        "ˈer",
+        "j?ˈer",
     ]
     oldFrenchBorrowingRepls = [
         "a",
@@ -89,9 +114,6 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         repls=['tt', 'ʧʧ', 'ʃʃ', 'ss', 'nn', 'ɲɲ', 'ɲɲ'],
         description='Consonant clusters become geminates'
     )
-
-    #/j/ > /ʤ/ before stressed /i/
-    word.sub('jˈi', 'ʤˈi', description='Fortition: /j/ > /ʤ/ before stressed /i/')
 
     #/eji, ej/ > /i, e/
     word.multisub(
@@ -150,8 +172,8 @@ def ItaloDalmatian(word, regions=[], **kwargs):
         description='/ʎ, ɲ, ʃ, ʦ, ʣ/ always geminated intervocalically'
     )
     
-    # Pretonic /e/ > /i/
-    word.sub('e(?=.*ˈ)', 'i', description='Pretonic /e/ > /i/')
+    # Metaphony: /e/ > /i/ when stressed high vowel follows in next syllable
+    word.sub(rf'e(?=[^{VOWELS}]*ˈ[iu])', 'i', description='Metaphony: /e/ > /i/ when high vowel follows in next syllable')
 
     return word
 

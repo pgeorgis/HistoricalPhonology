@@ -58,7 +58,7 @@ def toSardinian(word, **kwargs):
 
     #/kj, ɡj, dʲ/ > / /ʦ, ʣ/
     word.multisub(
-        patterns=['kj', 'ɡj'],
+        patterns=['k+j', 'ɡj'],
         repls=['ʦ', 'ʣ'],
         description='Palatal assibilation: /kj, ɡj/ > / /ʦ, ʣ/'
     )

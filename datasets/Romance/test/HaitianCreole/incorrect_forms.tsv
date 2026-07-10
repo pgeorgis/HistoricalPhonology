@@ -1,366 +1,232 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
-CLAY	Latin	*argillam	arɡˈiːlʲlʲãː	ajil	aʒˈil	aʁʒˈil	1
-HORN	Latin	*corna	kˈɔrna	kòn	kˈɔn	kˈɔʁn	1
-STRENGTH	Latin	*fortiam	fˈɔrtiãː	fòs	fˈɔs	fˈɔʁs	1
-GRAIN	Latin	*grāna	ɡrˈaːna	grenn	ɡɣˈɛ̃n	ɡʁˈɛn	2
-FAT	Latin	*grassam	ɡrˈassãː	grès	ɡɣˈɛs	ɡʁˈɑs	2
-HE	Latin	*illui	ˈɪlʲlʲuɪ	li	lˈi	ˈo	2
+CLAY	Latin	*argillam	arɡˈiːlʲlʲãː	ajil	aʒˈil	aɣjˈil	2
+FAT	Latin	*grassam	ɡrˈassãː	grès	ɡɣˈɛs	ɡɣˈas	1
+HE	Latin	*illui	ˈɪlʲlʲuɪ	li	lˈi	ˈɛ	2
 ISLAND	Latin	*isula	ˈisʊɫa	zile	zˈile	ˈil	2
 SUN	Latin	*sōliculum	soːɫˈɪkʊɫʊ̃ː	solèy	solˈɛj	sulˈɛj	1
 STAR	Latin	*stēlam	stˈeːɫãː	zetwal	zetwˈal	etwˈal	1
-SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	soufri	sufɣˈi	sufʁˈiʁ	2
-ALL (SG)	Latin	*tōttum	tˈoːttʊ̃ː	tut	tˈut	tˈu	1
-SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	*vègòy	vɛɡˈɔj	vɛʁɡˈɔɲ	2
+ALL	Latin	*tōttum	tˈoːttʊ̃ː	tut	tˈut	tˈu	1
+SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	*vègòy	vɛɡˈɔj	veɡˈɔɲ	2
 FLIGHT	Latin	*volum	wˈɔɫʊ̃ː	vòl	vˈɔl	vˈu	2
-NEEDLE	Latin	acūculam	akˈuːkʊɫãː	egwi	eɡwˈi	aɡɥˈi	2
-HELP	Latin	adiūtāre	adiuːtˈaːrɛ	ede	edˈe	ɛdˈe	1
-EQUAL	Latin	aequālem	ae̯kʷˈaːɫɛ̃	egal	eɡˈal	ɛjwˈal	3
+NEEDLE	Latin	acūculam	akˈuːkʊɫãː	egwi	eɡwˈi	aɡˈij	3
 SUMMER	Latin	aestātem	ae̯stˈaːtɛ̃ː	lete	letˈe	etˈe	1
 GARLIC	Latin	ālium	ˈaːlʲiʊ̃ː	lay	lˈaj	ˈaj	1
-OTHER	Latin	alterum	ˈaɫtɛrʊ̃ː	lòt~zòt	lˈɔt~zˈɔt	ˈotʁ	3
-ANGEL	Latin	angelum	ˈaŋɡɛɫʊ̃ː	zanj	zˈãʒ	ɑ̃ʒˈəl	6
+OTHER	Latin	alterum	ˈaɫtɛrʊ̃ː	lòt~zòt	lˈɔt~zˈɔt	ˈot	2
+ANGEL	Latin	angelum	ˈaŋɡɛɫʊ̃ː	zanj	zˈãʒ	ɛ̃ʒˈel	6
 SOUL	Latin	animam	ˈanɪmãː	nanm	nˈãm	ˈam	2
 YEAR	Latin	annum	ˈannʊ̃ː	ane	anˈe	ˈã	4
-BEE	Latin	apiculam	apˈɪkʊɫãː	abèy	abˈɛj	avˈɛj	1
 WATER	Latin	aquam	ˈakʷãː	dlo	dlˈo	ˈo	2
-SPIDER	Latin	arāneam	arˈaːneãː	arenyen	aɣenjˈɛ̃	aʁˈaɲ	6
-EAR	Latin	auriculam	au̯rˈɪkʊɫãː	zòrèy	zˈɔɣɛj	ɔʁˈɛj	4
-GOLD	Latin	aurum	ˈau̯rʊ̃ː	lò	lˈɔ	ˈɔʁ	2
+SPIDER	Latin	arāneam	arˈaːneãː	arenyen	aɣenjˈɛ̃	aɣˈaɲ	5
+EAR	Latin	auriculam	au̯rˈɪkʊɫãː	zòrèy	zˈɔɣɛj	oɣˈɛj	4
+GOLD	Latin	aurum	ˈau̯rʊ̃ː	lò	lˈɔ	ˈɔ	1
 GOOSE	Latin	avicam	ˈawɪkãː	zwa	zwˈa	wˈa	1
-BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	zwazo	zwazˈo	wasˈo	2
+BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	zwazo	zwazˈo	wazˈo	1
 BATH	Latin	baneum	bˈaneʊ̃ː	beny	bˈɛ̃j	bˈɛ̃	1
-LOW	Latin	bassum	bˈassʊ̃ː	ba	bˈa	bˈɑ	1
-DRINK	Latin	bibere	bˈɪbɛrɛ	bwè	bwˈɛ	bwˈaʁ	2
-HORSE	Latin	caballum	kabˈalʲlʲʊ̃ː	cheval	ʃevˈal	ʃəvˈal	1
-CHAMBER	Latin	cameram	kˈamɛrãː	chanm	ʃˈãm	ʃˈãbʁ	2
+DRINK	Latin	bibere	bˈɪbɛrɛ	bwè	bwˈɛ	bwˈa	1
+CHAMBER	Latin	cameram	kˈamɛrãː	chanm	ʃˈãm	ʃˈãb	1
 DOG	Latin	canem	kˈanɛ̃ː	chen	ʃˈɛ̃	ʃjˈɛ̃	1
-HAIR	Latin	capillum	kapˈɪlʲlʲʊ̃ː	cheve	ʃevˈe	ʃəvˈe	1
-MEAT	Latin	carnem	kˈarnɛ̃ː	chè	ʃˈɛ	ʃˈɛʁ	1
-DEAR	Latin	cārum	kˈaːrʊ̃ː	chè	ʃˈɛ	ʃˈɛʁ	1
+HAIR	Latin	capillum	kapˈɪlʲlʲʊ̃ː	cheve	ʃevˈe	ʃevˈɛ	1
 HOUSE	Latin	casae	kˈasae̯	kay	kˈaj	ʃˈe	3
-CASTLE	Latin	castellum	kastˈɛlʲlʲʊ̃ː	chato	ʃatˈo	ʃɑtˈo	1
-CHAIN	Latin	catēnam	katˈeːnãː	chenn	ʃˈɛ̃n	ʃˈɛn	1
 CAT	Latin	cattum	kˈattʊ̃ː	chat	ʃˈat	ʃˈa	1
-WAX	Latin	cēram	kˈeːrãː	lasi	lasˈi	sˈiʁ	3
-ASH	Latin	cinerem	kˈɪnɛrɛ̃ː	sann	sˈãn	sˈãdʁ	2
-SEARCH	Latin	circāre	kɪrkˈaːrɛ	chache~chèche	ʃaʃˈe~ʃɛʃˈe	sɛʁʃˈe	2
-CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	site	sitˈe	swatˈe	2
-KEY	Latin	clāvem	kɫˈaːwɛ̃ː	kle	klˈe	klˈaf	2
-TAIL	Latin	cōdam	kˈoːdãː	ke	kˈe	kˈu	1
-COLOR	Latin	colōrem	koɫˈoːrɛ̃ː	koulè	kulˈɛ	kulˈɛʁ	1
-HEART	Latin	corem	kˈɔrɛ̃ː	kè	kˈɛ	kˈɛʁ	1
-BODY	Latin	corpus	kˈɔrpʊs	kò	kˈɔ	kˈɔʁ	1
-BELIEVE	Latin	crēdere	krˈeːdɛrɛ	kwè	kwˈɛ	kʁwˈaʁ	3
-CROSS	Latin	crucem	krˈʊkɛ̃ː	kwa	kwˈa	kʁwˈa	1
-SHORT	Latin	curtum	kˈʊrtʊ̃ː	kout	kˈut	kˈuʁ	1
+WAX	Latin	cēram	kˈeːrãː	lasi	lasˈi	sˈi	2
+ASH	Latin	cinerem	kˈɪnɛrɛ̃ː	sann	sˈãn	sˈãd	1
+SEARCH	Latin	circāre	kɪrkˈaːrɛ	chache~chèche	ʃaʃˈe~ʃɛʃˈe	seʃˈe	2
+KEY	Latin	clāvem	kɫˈaːwɛ̃ː	kle	klˈe	klˈɛf	2
+TAIL	Latin	cōdam	kˈoːdãː	ke	kˈe	kˈɛ	1
+BELIEVE	Latin	crēdere	krˈeːdɛrɛ	kwè	kwˈɛ	kwˈa	1
+SHORT	Latin	curtum	kˈʊrtʊ̃ː	kout	kˈut	kˈu	1
 TEN	Latin	decem	dˈɛkɛ̃ː	dis	dˈis	dˈi	1
-GOD	Latin	deus	dˈeʊs	dye	djˈe	dwˈa	2
+GOD	Latin	deum	dˈeʊ̃ː	dye	djˈe	djˈɛ	1
 FINGER	Latin	digitum	dˈɪɡɪtʊ̃ː	dwèt	dwˈɛt	dwˈa	2
-SAY-INF	Latin	dīre	dˈiːrɛ	di	dˈi	dˈiʁ	1
-DAY	Latin	diurnum	diˈʊrnʊ̃ː	jou	ʒˈu	ʒˈuʁ	1
 LADY	Latin	dominam	dˈɔmɪnãː	dam	dˈam	dˈɔm	1
-SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dòmi	dˈɔmi	dɔʁmˈiʁ	4
-DRAGON	Latin	dracōnem	drakˈoːnɛ̃ː	dragon	dɣaɡˈɔ̃	dʁaɡˈɔ̃	1
-TWO (F)	Latin	duās	dˈuaːs	de	dˈe	dˈi	1
+SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dòmi	dˈɔmi	duɣmˈi	3
 SWEET	Latin	dulcem	dˈʊɫkɛ̃ː	dous	dˈus	dˈu	1
-TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	douzèn	duzˈɛ̃	dˈuz	4
-DO	Latin	fare	fˈarɛ	fè	fˈɛ	fˈɛʁ	1
-FLOUR	Latin	farīnam	farˈiːnãː	farin	faɣˈin	faʁˈin	1
-WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fanm	fˈãm	fˈam	1
-IRON	Latin	ferrum	fˈɛrrʊ̃ː	fè	fˈɛ	fˈɛʁ	1
+TWO	Latin	duōs	dˈuoːs	de	dˈe	dˈɛ	1
+DO	Latin	faciō	fˈakioː	fè	fˈɛ	fˈa	1
+WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fanm	fˈãm	fˈɛm	2
 DAUGHTER	Latin	fīliam	fˈiːlʲiãː	fi	fˈi	fˈij	1
+STRING	Latin	filicellam	filʲikˈɛlʲlʲãː	fisèl	fisˈɛl	fizˈɛl	1
 STRING	Latin	filum	fˈiːɫʊ̃ː	fil	fˈil	fˈi	1
-FLOWER	Latin	flōrem	fɫˈoːrɛ̃ː	flè	flˈɛ	flˈɛʁ	1
 FIRE	Latin	focum	fˈɔkʊ̃ː	dife	difˈe	fˈɛ	3
-STRONG	Latin	fortem	fˈɔrtɛ̃ː	fò	fˈɔ	fˈɔʁ	1
-BROTHER	Latin	frātrem	frˈaːtrɛ̃ː	frè	fɣˈɛ	fʁˈɛʁ	2
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	frèt	fɣˈɛt	fʁwˈa	4
-FRUIT	Latin	frūctum	frˈuːktʊ̃ː	fwi	fwˈi	fʁɥˈi	2
+COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	frèt	fɣˈɛt	fwˈa	3
 SMOKE	Latin	fūmātam	fuːmˈaːtãː	lafimen	lafimˈɛ̃	fimˈe	4
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	jòn	ʒˈɔn	ʒˈon	1
-FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	jele	ʒelˈe	ʒəlˈe	1
 ICE	Latin	gelū	ɡˈɛɫuː	jèl	ʒˈɛl	ʒˈo	2
-NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	janti	ʒãtˈi	ʒə̃tˈi	1
-KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	jenou	ʒenˈu	ʒənˈu	1
-ICE	Latin	glaciam	ɡɫˈakiãː	glas	ɡlˈas	ɡlˈaz	1
-FREEZE	Latin	glaciāre	ɡɫakiˈaːrɛ	glase	ɡlasˈe	ɡlazˈe	1
-BIG	Latin	grandem	ɡrˈandɛ̃ː	gran	ɡɣˈã	ɡʁˈɑ̃	2
-THICK	Latin	grossum	ɡrˈɔssʊ̃ː	gwo	ɡwˈo	ɡʁˈɔ	2
+NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	janti	ʒãtˈi	ʒentˈi	2
+BIG	Latin	grandem	ɡrˈandɛ̃ː	gran	ɡɣˈã	ɡɣˈɛ̃	1
+THICK	Latin	grossum	ɡrˈɔssʊ̃ː	gwo	ɡwˈo	ɡwˈɔ	1
 THROAT	Latin	gulam	ɡˈʊɫãː	dyòl	djˈɔl	ɡˈɛl	3
-GRASS	Latin	herbam	hˈɛrbãː	zèb	zˈɛb	ˈɛʁb	2
-WINTER	Latin	hībernum	hiːbˈɛrnʊ̃ː	livè	livˈɛ	ivˈɛʁ	2
+GRASS	Latin	herbam	hˈɛrbãː	zèb	zˈɛb	ˈɛb	1
+WINTER	Latin	hībernum	hiːbˈɛrnʊ̃ː	livè	livˈɛ	ivˈɛ	1
 SPAIN	Latin	Hispāniam	hɪspˈaːniãː	Espay	espˈaj	epˈaɲ	2
 MAN	Latin	hominem	hˈɔmɪnɛ̃ː	nonm	nˈɔ̃m	ˈɔm	2
 JUDGE	Latin	iūdicem	jˈuːdɪkɛ̃ː	jij	ʒˈiʒ	ʒˈiz	1
-JUNE	Latin	iūnium	jˈuːniʊ̃ː	jen	ʒˈɛ̃	ʒɥˈɛ̃	1
-YOUNG	Latin	iuvenem	jˈuwɛnɛ̃ː	jèn	ʒˈɛn	ʒuvˈə̃	4
+JUNE	Latin	iūnium	jˈuːniʊ̃ː	jen	ʒˈɛ̃	ʒwˈɛ̃	1
+YOUNG	Latin	iuvenem	jˈuwɛnɛ̃ː	jèn	ʒˈɛn	ʒuvˈen	3
 MILK	Latin	lactem	ɫˈaktɛ̃ː	lèt	lˈɛt	lˈɛ	1
-LAKE	Latin	lacum	ɫˈakʊ̃ː	lak	lˈak	lˈe	2
 LAW	Latin	lēgem	ɫˈeːɡɛ̃	lalwa	lalwˈa	lwˈa	2
-READ	Latin	legere	ɫˈɛɡɛrɛ	li	lˈi	lˈiʁ	1
-CARRY	Latin	levāre	ɫɛwˈaːrɛ	leve	levˈe	ləvˈe	1
-FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	lib	lˈib	lˈivʁ	2
 LINE	Latin	līneam	lʲˈiːneãː	liy	lˈij	lˈiɲ	1
-TONGUE	Latin	linguam	lʲˈɪŋɡʷãː	lang	lˈãɡ	lˈɑ̃ɡ	1
-LETTER	Latin	litteram	lʲˈɪttɛrãː	lèt	lˈɛt	lˈɛtʁ	1
-PLACE	Latin	locus	ɫˈɔkʊs	*lye	ljˈe	lˈɛɡs	4
+PLACE	Latin	locum	ɫˈɔkʊ̃ː	*lye	ljˈe	ljˈɛ	1
 LONG	Latin	longum	ɫˈɔŋɡʊ̃ː	long	lˈɔ̃ɡ	lˈɔ̃	1
 FIGHT	Latin	lūctam	ɫˈuːktãː	lit	lˈit	lɥˈit	1
 MOON	Latin	lunam	ɫˈuːnãː	lalin	lalˈin	lˈin	2
-WOLF	Latin	lupum	ɫˈʊpʊ̃ː	lou	lˈu	lˈɛf	2
-SEA	Latin	mare	mˈarɛ	lanmè	lãmˈɛ	mˈɛʁ	4
-MATURE	Latin	mātūrum	maːtˈuːrʊ̃ː	mi	mˈi	mˈiʁ	1
+WOLF	Latin	lupum	ɫˈʊpʊ̃ː	lou	lˈu	lˈuf	1
+SEA	Latin	mare	mˈarɛ	lanmè	lãmˈɛ	mˈɛ	3
 I_OBL	Latin	mē	mˈeː	mwen	mwˈɛ̃	mwˈa	2
-MIDDLE	Latin	medium	mˈɛdiʊ̃ː	*mi	mˈi	mjˈe	2
-BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	miyò	mijˈɔ	mɛjˈɛʁ	3
+BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	miyò	mijˈɔ	mejˈɛ	2
 THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	mil	mˈil	mˈi	1
 MOUNTAIN	Latin	montaniam	mɔntˈaniãː	montay	mɔ̃tˈaj	mɔ̃tˈaɲ	1
-BITE	Latin	mordēre	mˈɔrdeːrɛ	mòde	mˈɔde	mˈɔʁdʁ	2
-DIE	Latin	morīre	mɔrˈiːrɛ	mouri	muɣˈi	muʁˈiʁ	2
-DEATH	Latin	mortem	mˈɔrtɛ̃ː	lanmò	lãmˈɔ	mˈɔʁ	4
-NOSE	Latin	nāsum	nˈaːsʊ̃ː	nen	nˈɛ̃	nˈɑ	2
-BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	nwa	nwˈa	nwˈaʁ	1
+BITE	Latin	mordēre	mˈɔrdeːrɛ	mòde	mˈɔde	mˈɔɣd	2
+DEATH	Latin	mortem	mˈɔrtɛ̃ː	lanmò	lãmˈɔ	mˈɔ	3
+NOSE	Latin	nāsum	nˈaːsʊ̃ː	nen	nˈɛ̃	nˈe	2
 NIGHT	Latin	noctem	nˈɔktɛ̃ː	lannwit~nwit	lãnwˈit~nwˈit	nɥˈi	2
 KNOT	Latin	nōdum	nˈoːdʊ̃ː	ne	nˈe	nˈɛ	1
 CLOUD	Latin	nūbem	nˈuːbɛ̃ː	nyaj	njˈaʒ	nˈif	3
 EIGHT	Latin	octō	ˈɔktoː	uit	ɥˈit	ɥˈi	1
-EYES	Latin	oculōs	ˈɔkʊɫoːs	je	ʒˈe	jˈe	1
+EYES	Latin	oculōs	ˈɔkʊɫoːs	je	ʒˈe	jˈɛ	2
 EYE	Latin	oculum	ˈɔkʊɫʊ̃ː	je	ʒˈe	ˈɛj	3
-ODOR	Latin	odōrem	ɔdˈoːrɛ̃ː	odè	odˈɛ	ɔdˈɛʁ	2
-WORKER	Latin	operārium	ɔpɛrˈaːriʊ̃ː	ouvriye	uvɣijˈe	uvʁijˈe	1
 BONE	Latin	ossum	ˈɔssʊ̃ː	zo	zˈo	ˈɔ	2
 EGG	Latin	ōvum	ˈoːwʊ̃ː	ze	zˈe	ˈɛf	3
 PEACE	Latin	pācem	pˈaːkɛ̃ː	lapè	lapˈɛ	pˈɛ	2
-WORD	Latin	parabolam	parˈabɔɫãː	pawòl	pawˈɔl	paʁˈɔl	1
-BIRD	Latin	passerem	pˈassɛrɛ̃ː	pen	pˈɛ̃	pˈɑsʁ	3
-LITTLE	Latin	paucum	pˈau̯kʊ̃ː	*pe	pˈe	pˈɔ	1
-POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pòv	pˈɔv	pˈovʁ	2
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	pou	pˈu	pɥˈi	2
+BELLY	Latin	panticem	pˈantɪkɛ̃ː	pans	pˈãs	pˈɛ̃	2
+BIRD	Latin	passerem	pˈassɛrɛ̃ː	pen	pˈɛ̃	pˈas	2
+LITTLE	Latin	paucum	pˈau̯kʊ̃ː	*pe	pˈe	pˈɔk	2
+POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pòv	pˈɔv	pˈov	1
+LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	pou	pˈu	pˈij	2
 HAIR	Latin	pilum	pˈɪɫʊ̃ː	pwèl	pwˈɛl	pwˈal	1
-FISH	Latin	piscōnem	pɪskˈoːnɛ̃ː	pwason	pwasˈɔ̃	pekˈɔ̃	3
-WEEP	Latin	plangēre	pɫˈaŋɡɛrɛ	plenn	plˈɛ̃n	plˈɛ̃dʁ	2
+FISH	Latin	pisciōnem	pɪskiˈoːnɛ̃ː	pwason	pwasˈɔ̃	pesˈɔ̃	2
+WEEP	Latin	plangēre	pɫˈaŋɡɛrɛ	plenn	plˈɛ̃n	plˈɛ̃d	1
 RAIN	Latin	pluviam	pɫˈʊwiãː	lapli	laplˈi	plɥˈi	3
-PAIN	Latin	poenam	pˈoe̯nãː	lapenn	lapˈɛ̃n	pˈɛn	3
-PUT	Latin	pōnere	pˈoːnɛrɛ	ponn	pˈɔ̃n	pˈɔ̃dʁ	2
-PRICE	Latin	pretium	prˈɛtiʊ̃ː	pri	pɣˈi	pʁˈi	1
-FOUR	Latin	quattuor	kʷˈattuɔr	kat	kˈat	kˈatʁ	1
+PAIN	Latin	poenam	pˈoe̯nãː	lapenn	lapˈɛn	pˈɛn	2
+PUT	Latin	pōnere	pˈoːnɛrɛ	ponn	pˈɔ̃n	pˈɔ̃d	1
 WHO	Latin	quī	kʷˈiː	kimoun	kimˈun	kˈi	4
-WHAT	Latin	quid	kʷˈɪd	kisa	kisˈa	kwˈa	2
-RAISIN	Latin	racīmum	rakˈiːmʊ̃ː	rezen	ɣezˈɛ̃	ʁɛzˈɛ̃	2
-ROOT	Latin	rādīcīnam	raːdiːkˈiːnãː	rasin	ɣasˈin	ʁazˈin	2
-REASON	Latin	ratiōnem	ratiˈoːnɛ̃ː	rezon	ɣezˈɔ̃	ʁɛzˈɔ̃	2
-KING	Latin	rēgem	rˈeːɡɛ̃ː	wa	wˈa	ʁwˈa	1
-QUEEN	Latin	rēgīnam	reːɡˈiːnãː	rèn	ɣˈɛn	ʁwˈan	3
-ROMAN	Latin	rōmānum	roːmˈaːnʊ̃ː	women	womˈɛ̃	ʁɔmˈɛ̃	2
-WHEEL	Latin	rotam	rˈɔtãː	wou	wˈu	ʁˈo	2
-ROUND	Latin	rotundum	rɔtˈʊndʊ̃ː	won	wˈɔ̃	ʁɔdˈɔ̃	3
-RED	Latin	rubeum	rˈʊbeʊ̃ː	wouj	wˈuʒ	ʁˈuʒ	1
+WHAT	Latin	quid	kʷˈɪd	kisa	kisˈa	kˈe	3
+ROOT	Latin	rādīcīnam	raːdiːkˈiːnãː	rasin	ɣasˈin	ɣazˈin	1
 SAND	Latin	sabula	sˈabʊɫa	sab	sˈab	sˈabl	1
-SALT	Latin	salem	sˈaɫɛ̃ː	sèl	sˈɛl	sˈal	1
+SALT	Latin	salem	sˈaɫɛ̃ː	sèl	sˈɛl	sˈɛ	1
 SAUCE	Latin	salsam	sˈaɫsãː	sòs	sˈɔs	sˈos	1
-SACRED	Latin	sānctum	sˈaːŋktʊ̃ː	sen	sˈɛ̃	sˈɑ̃	1
-BARK	Latin	scorteam	skˈɔrteãː	kòs	kˈɔs	ekˈɔʁs	2
-WRITE	Latin	scrībere	skrˈiːbɛrɛ	ekri	ekɣˈi	ekʁˈiʁ	2
-SIT	Latin	sedēre	sɛdˈeːrɛ	chita	ʃitˈa	swˈaʁ	4
-SEED	Latin	sementia	sɛmˈɛntia	semans	semˈãs	səmˈãs	1
+BARK	Latin	scorteam	skˈɔrteãː	kòs	kˈɔs	ekˈɔs	1
+SIT	Latin	sedēre	sɛdˈeːrɛ	chita	ʃitˈa	swˈa	3
 SEVEN	Latin	septem	sˈɛptɛ̃	sèt	sˈɛt	sˈɛ	1
-WEEK	Latin	septimānam	sɛptɪmˈaːnãː	semenn	semˈɛ̃n	sətmˈɛn	3
-EVENING	Latin	sēram	sˈeːrãː	swa	swˈa	swˈaʁ	1
 SIX	Latin	sex	sˈɛks	sis	sˈis	sˈi	1
-ABOVE	Latin	super	sˈʊpɛr	sou	sˈu	sˈuvʁ	2
-EARTH	Latin	terram	tˈɛrrãː	latè	latˈɛ	tˈɛʁ	3
-THREE	Latin	trēs	trˈeːs	twa	twˈa	tʁwˈa	1
-KILL	Latin	tūtārī	tˈuːtaːriː	touye	tujˈe	tiˈəʁ	4
+ABOVE	Latin	super	sˈʊpɛr	sou	sˈu	sˈuv	1
+EARTH	Latin	terram	tˈɛrrãː	latè	latˈɛ	tˈɛ	2
+THREE	Latin	trēs	trˈeːs	twa	twˈa	tɣˈe	2
+KILL	Latin	tūtārī	tuːtˈaːriː	touye	tujˈe	tɥˈe	2
 FINGERNAIL	Latin	ungulam	ˈʊŋɡʊɫãː	zong	zˈɔ̃ɡ	ˈɔ̃ɡl	2
-BEAR	Latin	ursum	ˈʊrsʊ̃ː	ous	ˈus	ˈuʁ	1
-COME-INF	Latin	venīre	wɛnˈiːrɛ	vini	vinˈi	vənˈiʁ	2
-BELLY	Latin	ventrem	wˈɛntrɛ̃ː	vant	vˈãt	vˈãtʁ	1
-WORM	Latin	vermem	wˈɛrmɛ̃ː	vè	vˈɛ	vˈɛʁ	1
+BEAR	Latin	ursum	ˈʊrsʊ̃ː	ous	ˈus	ˈu	1
+COME	Latin	venīre	wɛnˈiːrɛ	vini	vinˈi	venˈi	1
 OLD	Latin	vetulum	wˈɛtʊɫʊ̃ː	vye	vjˈe	vjˈɛj	2
-SEE	Latin	vidēre	wɪdˈeːrɛ	wè	wˈɛ	vwˈaʁ	3
-TWENTY	Latin	vīgintī	wiːɡˈɪntiː	ven	vˈɛ̃	vwˈɛ̃n	2
+SEE	Latin	vidēre	wɪdˈeːrɛ	wè	wˈɛ	vwˈa	2
 WINE	Latin	vīnum	wˈiːnʊ̃ː	diven	divˈɛ̃	vˈɛ̃	2
-GREEN	Latin	viridem	wˈɪrɪdɛ̃ː	vèt	vˈɛt	vˈɛʁ	1
-FLY	Latin	volāre	wɔɫˈaːrɛ	vole	volˈe	vɔlˈe	1
-YOU (PL)	Latin	vōs	wˈoːs	ou	ˈu	vˈu	1
-FAT	Old French	gresse	ɡrˈɛsə	grès	ɡɣˈɛs	ɡʁˈɛs	1
-ISLAND	Old French	isle	ˈilə	zile	zˈile	ˈil	2
-SUN	Old French	soleil	sulˈeʎ	solèy	solˈɛj	sulˈɛj	1
-STAR	Old French	estoile	estˈɔjlə	zetwal	zetwˈal	ɛstwˈal	2
-SUFFER	Old French	sofrir	sufrˈir	soufri	sufɣˈi	sufʁˈiʁ	2
-ALL (SG)	Old French	tot	tˈut	tut	tˈut	tˈu	1
-SHAME	Old French	vergogne	vɛrɡˈũɲə	*vègòy	vɛɡˈɔj	vɛʁɡˈɔɲ	2
-NEEDLE	Old French	aguille	aɡˈyʎə	egwi	eɡwˈi	aɡɥˈi	2
-HELP	Old French	aidier	ajdjˈer	ede	edˈe	ɛdjˈe	2
-SUMMER	Old French	esté	estˈe	lete	letˈe	ɛstˈe	2
-OTHER	Old French	autre	ˈawtrə	lòt~zòt	lˈɔt~zˈɔt	ˈotʁ	3
+GREEN	Latin	viridem	wˈɪrɪdɛ̃ː	vèt	vˈɛt	vˈɛ	1
+FLY	Latin	volāre	wɔɫˈaːrɛ	vole	volˈe	vulˈe	1
+YOU	Latin	vōs	wˈoːs	ou	ˈu	vˈu	1
+ISLAND	Old French	isle	ˈiːlə	zile	zˈile	ˈil	2
+SUN	Old French	soleil	solˈeʎ	solèy	solˈɛj	sulˈɛj	1
+STAR	Old French	estoile	eːtˈoi̯lə	zetwal	zetwˈal	etwˈal	1
+ALL	Old French	tot	tˈot	tut	tˈut	tˈu	1
+SHAME	Old French	vergogne	verɡˈõɲə	*vègòy	vɛɡˈɔj	veɡˈɔɲ	2
+NEEDLE	Old French	aguille	aɡˈyʎə	egwi	eɡwˈi	aɡˈij	3
+SUMMER	Old French	esté	eːtˈe	lete	letˈe	etˈe	1
+OTHER	Old French	autre	ˈau̯trə	lòt~zòt	lˈɔt~zˈɔt	ˈot	2
 ANGEL	Old French	angle	ˈãnɡlə	zanj	zˈãʒ	ˈãɡl	3
 SOUL	Old French	ame	ˈãmə	nanm	nˈãm	ˈam	2
 YEAR	Old French	an	ˈãn	ane	anˈe	ˈã	4
 WATER	Old French	ewe	ˈɛwə	dlo	dlˈo	ˈo	2
-SPIDER	Old French	areignee	arejɲˈeə	arenyen	aɣenjˈɛ̃	aʁɛɲˈe	6
-EAR	Old French	oreille	ɔrˈeʎə	zòrèy	zˈɔɣɛj	ɔʁˈɛj	4
-GOLD	Old French	or	ˈɔr	lò	lˈɔ	ˈɔʁ	2
-GOOSE	Old French	oie	ˈɔjə	zwa	zwˈa	wˈa	1
-BIRD	Old French	oisel	ɔjzˈɛl	zwazo	zwazˈo	wazˈo	1
-DRINK	Old French	boivre	bˈɔjvrə	bwè	bwˈɛ	bwˈaʁ	2
-OX	Old French	buef	bwˈɛf	bèf	bˈɛf	bwˈaf	2
-HORSE	Old French	cheval	ʧəvˈal	cheval	ʃevˈal	ʃəvˈal	1
-CHANGE	Old French	changier	ʧãnʤjˈer	chanje	ʃãʒˈe	ʃãʒjˈe	1
-CHAMBER	Old French	chambre	ʧˈãmbrə	chanm	ʃˈãm	ʃˈãbʁ	2
+SPIDER	Old French	areignee	arei̯ɲˈeə	arenyen	aɣenjˈɛ̃	aɣeɲˈe	4
+EAR	Old French	oreille	ɔrˈeʎə	zòrèy	zˈɔɣɛj	oɣˈɛj	4
+GOLD	Old French	or	ˈɔr	lò	lˈɔ	ˈɔ	1
+GOOSE	Old French	oie	ˈɔi̯ə	zwa	zwˈa	wˈa	1
+BIRD	Old French	oisel	ɔi̯zˈɛl	zwazo	zwazˈo	wazˈo	1
+DRINK	Old French	boivre	bˈoi̯vrə	bwè	bwˈɛ	bwˈa	1
+CHAMBER	Old French	chambre	ʧˈãmbrə	chanm	ʃˈãm	ʃˈãb	1
 DOG	Old French	chien	ʧjˈẽn	chen	ʃˈɛ̃	ʃjˈɛ̃	1
-HAIR	Old French	chevel	ʧəvˈɛl	cheve	ʃevˈe	ʃəvˈo	2
-HUNT	Old French	chacier	ʧaʦjˈer	chase	ʃasˈe	ʃasjˈe	1
-HEAD	Old French	chief	ʧjˈɛf	chèf	ʃˈɛf	ʃjˈɛf	1
-MEAT	Old French	char	ʧˈar	chè	ʃˈɛ	ʃˈɛʁ	1
-DEAR	Old French	chier	ʧjˈɛr	chè	ʃˈɛ	ʃjˈɛʁ	2
-HOUSE	Old French	chies	ʧjˈɛs	kay	kˈaj	ʃjˈɛ	4
-CASTLE	Old French	chastel	ʧastˈɛl	chato	ʃatˈo	ʃastˈo	1
-CHAIN	Old French	chaiene	ʧajˈẽnə	chenn	ʃˈɛ̃n	ʃɛˈɛn	2
+HAIR	Old French	chevel	ʧəvˈel	cheve	ʃevˈe	ʃevˈɛ	1
+HOUSE	Old French	chies	ʧjˈes	kay	kˈaj	ʃˈe	3
 CAT	Old French	chat	ʧˈat	chat	ʃˈat	ʃˈa	1
-HUNDRED	Old French	cent	ʦˈẽnt	san	sˈã	sˈɑ̃	1
-WAX	Old French	cire	ʦˈirə	lasi	lasˈi	sˈiʁ	3
-ASH	Old French	cendre	ʦˈẽndrə	sann	sˈãn	sˈɛ̃dʁ	3
-SEARCH	Old French	cerchier	ʦɛrʧjˈer	chache~chèche	ʃaʃˈe~ʃɛʃˈe	sɛʁʃjˈe	3
+WAX	Old French	cire	ʦˈirə	lasi	lasˈi	sˈi	2
+ASH	Old French	cendre	ʦˈẽndrə	sann	sˈãn	sˈãd	1
+SEARCH	Old French	cerchier	ʦerʧjˈer	chache~chèche	ʃaʃˈe~ʃɛʃˈe	seʃˈe	2
 CITY	Old French	citet	ʦitˈeθ	site	sitˈe	sitˈɛθ	2
-KEY	Old French	clef	klˈɛf	kle	klˈe	klˈɛf	2
-COLOR	Old French	color	kulˈur	koulè	kulˈɛ	kulˈuʁ	2
-HEART	Old French	cuer	kwˈɛr	kè	kˈɛ	kˈɛʁ	1
-BODY	Old French	cors	kˈɔrs	kò	kˈɔ	kˈɔʁ	1
-COAST	Old French	coste	kˈɔstə	kot	kˈot	kˈɔst	2
-BELIEVE	Old French	croire	krˈɔjrə	kwè	kwˈɛ	kʁwˈaʁ	3
-CROSS	Old French	crois	krˈɔjs	kwa	kwˈa	kʁwˈa	1
-SHORT	Old French	curt	kˈyrt	kout	kˈut	kˈiʁ	2
+KEY	Old French	clef	klˈef	kle	klˈe	klˈɛf	2
+TAIL	Old French	queue	kˈeu̯ə	ke	kˈe	kˈɛ	1
+BELIEVE	Old French	croire	krˈoi̯rə	kwè	kwˈɛ	kwˈa	1
+SHORT	Old French	cort	kˈort	kout	kˈut	kˈu	1
 TEN	Old French	dis	dˈis	dis	dˈis	dˈi	1
-TOOTH	Old French	dent	dˈẽnt	dan	dˈã	dˈɑ̃	1
-GOD	Old French	deu	dˈɛw	dye	djˈe	dˈe	1
-FINGER	Old French	doit	dˈɔjt	dwèt	dwˈɛt	dwˈa	2
-SAY-INF	Old French	dire	dˈirə	di	dˈi	dˈiʁ	1
-DAY	Old French	jor	ʤˈur	jou	ʒˈu	ʒˈuʁ	1
-SLEEP	Old French	dormir	durmˈir	dòmi	dˈɔmi	duʁmˈiʁ	4
-DRAGON	Old French	dragon	draɡˈũn	dragon	dɣaɡˈɔ̃	dʁaɡˈɔ̃	1
-TWO (F)	Old French	deus	dˈews	de	dˈe	dˈɛ	1
-DO-1SG	Old French	faz	fˈaʦ	fè	fˈɛ	fˈa	1
-DO-1SG	Old French	fai	fˈaj	fè	fˈɛ	fˈe	1
-DO	Old French	faire	fˈajrə	fè	fˈɛ	fˈɛʁ	1
-FLOUR	Old French	farine	fˈarinə	farin	faɣˈin	faʁˈin	1
-WOMAN_FEMALE	Old French	fame	fˈãmə	fanm	fˈãm	fˈam	1
-IRON	Old French	fer	fˈɛr	fè	fˈɛ	fˈɛʁ	1
-PARTY	Old French	feste	fˈɛstə	fèt	fˈɛt	fˈɛst	1
+GOD	Old French	dieu	djˈeu̯	dye	djˈe	djˈɛ	1
+FINGER	Old French	doit	dˈoi̯t	dwèt	dwˈɛt	dwˈa	2
+SLEEP	Old French	dormir	dormˈir	dòmi	dˈɔmi	duɣmˈi	3
+SWEET	Old French	dous	dˈou̯ʦ	dous	dˈus	dˈu	1
+TWO	Old French	deus	dˈeu̯s	de	dˈe	dˈɛ	1
+DO	Old French	faz	fˈaʦ	fè	fˈɛ	fˈa	1
+DO	Old French	fai	fˈai̯	fè	fˈɛ	fˈe	1
+WOMAN_FEMALE	Old French	feme	fˈẽmə	fanm	fˈãm	fˈɛm	2
 DAUGHTER	Old French	fille	fˈiʎə	fi	fˈi	fˈij	1
 STRING	Old French	fil	fˈil	fil	fˈil	fˈi	1
-FLOWER	Old French	flor	flˈur	flè	flˈɛ	flˈuʁ	2
-FIRE	Old French	fu	fˈu	dife	difˈe	fˈu	3
-LEAF	Old French	fueille	fwˈɛʎə	fèy	fˈɛj	fwˈaj	2
-STRONG	Old French	fort	fˈɔrt	fò	fˈɔ	fˈɔʁ	1
-BROTHER	Old French	frere	frˈerə	frè	fɣˈɛ	fʁˈɛʁ	2
-COLD	Old French	froit	frˈɔjt	frèt	fɣˈɛt	fʁwˈa	4
-FRUIT	Old French	fruit	frˈyjt	fwi	fwˈi	fʁɥˈi	2
-YELLOW	Old French	jaune	ʤˈawnə	jòn	ʒˈɔn	ʒˈon	1
-FREEZE	Old French	geler	ʤəlˈer	jele	ʒelˈe	ʒəlˈe	1
-NICE	Old French	gentil	ʤẽntˈil	janti	ʒãtˈi	ʒɑ̃tˈi	1
-KNEE	Old French	genoil	ʤənˈuʎ	jenou	ʒenˈu	ʒənˈu	1
-BIG	Old French	grant	ɡrˈãnt	gran	ɡɣˈã	ɡʁˈã	1
-THICK	Old French	gros	ɡrˈɔs	gwo	ɡwˈo	ɡʁˈɔ	2
-THROAT	Old French	goule	ɡˈulə	dyòl	djˈɔl	ɡˈul	3
-GRASS	Old French	erbe	ˈɛrbə	zèb	zˈɛb	ˈɛʁb	2
-WINTER	Old French	yver	ivˈɛr	livè	livˈɛ	ivˈe	2
-SPAIN	Old French	Espaigne	əspˈãjɲə	Espay	espˈaj	əspˈɛɲ	3
-MAN	Old French	home	ˈũmə	nonm	nˈɔ̃m	ˈɔm	2
-JUNE	Old French	juin	ʤˈỹjn	jen	ʒˈɛ̃	ʒɥˈɛ̃	1
-YOUNG	Old French	juene	ʤwˈẽnə	jèn	ʒˈɛn	ʒˈɔn	1
-MILK	Old French	lait	lˈajt	lèt	lˈɛt	lˈɛ	1
-LAKE	Old French	lai	lˈaj	lak	lˈak	lˈe	2
-LAW	Old French	loi	lˈɔj	lalwa	lalwˈa	lwˈa	2
-READ	Old French	lire	lˈirə	li	lˈi	lˈiʁ	1
-CARRY	Old French	lever	ləvˈer	leve	levˈe	ləvˈe	1
-FREE	Old French	libre	lˈibrə	lib	lˈib	lˈibʁ	1
+FIRE	Old French	fueu	fwˈeu̯	dife	difˈe	fˈɛ	3
+COLD	Old French	froit	frˈoi̯t	frèt	fɣˈɛt	fwˈa	3
+YELLOW	Old French	jaune	ʤˈau̯nə	jòn	ʒˈɔn	ʒˈon	1
+NICE	Old French	gentil	ʤẽntˈil	janti	ʒãtˈi	ʒɛ̃tˈi	1
+THICK	Old French	gros	ɡrˈɔs	gwo	ɡwˈo	ɡwˈɔ	1
+THROAT	Old French	goule	ɡˈeu̯lə	dyòl	djˈɔl	ɡˈɛl	3
+GRASS	Old French	erbe	ˈɛrbə	zèb	zˈɛb	ˈɛb	1
+WINTER	Old French	yver	ivˈɛr	livè	livˈɛ	ivˈɛ	1
+SPAIN	Old French	Espaigne	eːpˈãi̯ɲə	Espay	espˈaj	epˈɛɲ	3
+MAN	Old French	home	ˈõmə	nonm	nˈɔ̃m	ˈɔm	2
+JUNE	Old French	juin	ʤˈỹi̯n	jen	ʒˈɛ̃	ʒɥˈɛ̃	1
+MILK	Old French	lait	lˈai̯t	lèt	lˈɛt	lˈɛ	1
+LAW	Old French	loi	lˈoi̯	lalwa	lalwˈa	lwˈa	2
 LINE	Old French	ligne	lˈĩɲə	liy	lˈij	lˈiɲ	1
-TONGUE	Old French	lengue	lˈẽŋɡwə	lang	lˈãɡ	lˈɑ̃ɡ	1
-LETTER	Old French	letre	lˈɛtrə	lèt	lˈɛt	lˈɛtʁ	1
-PLACE	Old French	leu	lˈɛw	*lye	ljˈe	lˈe	1
-LONG	Old French	long	lˈũŋk	long	lˈɔ̃ɡ	lˈɔ̃k	1
-MOON	Old French	lune	lˈynə	lalin	lalˈin	lˈin	2
-WOLF	Old French	leu	lˈɛw	lou	lˈu	lˈe	1
-EAT	Old French	mangier	mãʤjˈer	manje	mãʒˈe	maʒjˈe	2
-SEA	Old French	mer	mˈɛr	lanmè	lãmˈɛ	mˈɛʁ	4
-MATURE	Old French	meür	məˈyr	mi	mˈi	mˈiʁ	1
-I_OBL	Old French	moi	mˈɔj	mwen	mwˈɛ̃	mwˈa	2
-HALF	Old French	meitié	mejtjˈe	mwatye	mwatjˈe	mɛtjˈe	2
-BETTER	Old French	meillor	meʎˈur	miyò	mijˈɔ	mejˈuʁ	3
+PLACE	Old French	lueu	ljˈeu̯	*lye	ljˈe	ljˈɛ	1
+LONG	Old French	long	lˈõŋk	long	lˈɔ̃ɡ	lˈɔ̃	1
+MOON	Old French	lune	lˈỹnə	lalin	lalˈin	lˈin	2
+WOLF	Old French	leu	lˈɛw	lou	lˈu	lˈo	1
+SEA	Old French	mer	mˈer	lanmè	lãmˈɛ	mˈɛ	3
+I_OBL	Old French	moi	mˈoi̯	mwen	mwˈɛ̃	mwˈa	2
+HALF	Old French	meitié	mejtjˈe	mwatye	mwatjˈe	metjˈe	2
+BETTER	Old French	meillour	meʎˈeu̯r	miyò	mijˈɔ	mejˈɛ	2
 THOUSAND	Old French	mil	mˈil	mil	mˈil	mˈi	1
-MOUNTAIN	Old French	montaigne	mũntˈãɲə	montay	mɔ̃tˈaj	mɔ̃tˈaɲ	1
-BITE	Old French	mordre	mˈɔrdrə	mòde	mˈɔde	mˈɔʁdʁ	2
-DIE	Old French	morir	murˈir	mouri	muɣˈi	muʁˈiʁ	2
-DEATH	Old French	mort	mˈɔrt	lanmò	lãmˈɔ	mˈɔʁ	4
-FLY	Old French	mousche	mˈusʧə	mouch	mˈuʃ	mˈusʃ	1
+MOUNTAIN	Old French	montaigne	mõntˈãɲə	montay	mɔ̃tˈaj	mɔ̃tˈaɲ	1
+BITE	Old French	mordre	mˈɔrdrə	mòde	mˈɔde	mˈɔɣd	2
+DEATH	Old French	mort	mˈɔrt	lanmò	lãmˈɔ	mˈɔ	3
 NOSE	Old French	nés	nˈes	nen	nˈɛ̃	nˈe	2
-BLACK	Old French	noir	nˈɔjr	nwa	nwˈa	nwˈaʁ	1
-NIGHT	Old French	nuit	nˈyjt	lannwit~nwit	lãnwˈit~nwˈit	nɥˈi	2
-KNOT	Old French	neu	nˈew	ne	nˈe	nˈɛ	1
-NINE	Old French	nuef	nwˈɛf	nèf	nˈɛf	nwˈaf	2
-NEW	Old French	nuef	nwˈɛf	nèf	nˈɛf	nwˈaf	2
-EIGHT	Old French	uit	ˈyjt	uit	ɥˈit	ɥˈi	1
-EYES	Old French	ialz	jˈalʦ	je	ʒˈe	jˈo	2
-EYE	Old French	ueil	wˈɛʎ	je	ʒˈe	wˈaj	3
-WORKER	Old French	ovrier	uvrjˈer	ouvriye	uvɣijˈe	uvʁijˈe	1
-BONE	Old French	os	ˈ ɔs	zo	zˈo	ˈɔ	2
-EGG	Old French	oef	wˈɛf	ze	zˈe	wˈaf	3
-PEACE	Old French	pais	pˈajs	lapè	lapˈɛ	pˈɛ	2
-WORD	Old French	parole	parˈɔlə	pawòl	pawˈɔl	paʁˈɔl	1
-LITTLE	Old French	poi	pˈɔj	*pe	pˈe	pwˈa	2
-POOR	Old French	povre	pˈɔvrə	pòv	pˈɔv	pˈɔvʁ	1
-LOUSE	Old French	pouil	puˈiʎ	pou	pˈu	pˈij	2
-HAIR	Old French	poil	pˈɔjl	pwèl	pwˈɛl	pwˈal	1
-WEEP	Old French	plaindre	plˈãjndrə	plenn	plˈɛ̃n	plˈɛ̃dʁ	2
-FULL	Old French	plein	plˈẽjn	plen	plˈɛ̃	plˈɛ̃jn	2
-RAIN	Old French	pluie	plˈyjə	lapli	laplˈi	plɥˈi	3
-PAIN	Old French	peine	pˈẽjnə	lapenn	lapˈɛ̃n	pˈɛn	3
-PUT	Old French	pondre	pˈũndrə	ponn	pˈɔ̃n	pˈɔ̃dʁ	2
-PRICE	Old French	pris	prˈis	pri	pɣˈi	pʁˈi	1
-FOUR	Old French	quatre	kwˈatrə	kat	kˈat	kˈatʁ	1
+NIGHT	Old French	nuit	nˈyi̯t	lannwit~nwit	lãnwˈit~nwˈit	nɥˈi	2
+KNOT	Old French	neu	nˈeu̯	ne	nˈe	nˈɛ	1
+EIGHT	Old French	uit	ˈyi̯t	uit	ɥˈit	ɥˈi	1
+EYES	Old French	ieuz	jˈeu̯ʦ	je	ʒˈe	jˈɛ	2
+EYE	Old French	ueil	wˈeʎ	je	ʒˈe	ˈɛj	3
+BONE	Old French	os	ˈɔs	zo	zˈo	ˈɔ	2
+EGG	Old French	oef	wˈef	ze	zˈe	ˈɛf	3
+PEACE	Old French	pais	pˈai̯s	lapè	lapˈɛ	pˈɛ	2
+LITTLE	Old French	poi	pˈoi̯	*pe	pˈe	pwˈa	2
+POOR	Old French	povre	pˈɔːvrə	pòv	pˈɔv	pˈov	1
+HAIR	Old French	poil	pˈoi̯l	pwèl	pwˈɛl	pwˈal	1
+WEEP	Old French	plaindre	plˈãi̯ndrə	plenn	plˈɛ̃n	plˈɛ̃d	1
+RAIN	Old French	pluie	plˈyi̯ə	lapli	laplˈi	plɥˈi	3
+PAIN	Old French	peine	pˈẽi̯nə	lapenn	lapˈɛn	pˈɛn	2
+PUT	Old French	pondre	pˈõndrə	ponn	pˈɔ̃n	pˈɔ̃d	1
 WHO	Old French	qui	kˈi	kimoun	kimˈun	kˈi	4
-WHAT	Old French	que	kə	kisa	kisˈa	kˈə	3
-RAISIN	Old French	raisin	rajzˈĩn	rezen	ɣezˈɛ̃	ʁɛzˈɛ̃	2
-ROOT	Old French	raicine	rajʦˈĩnə	rasin	ɣasˈin	ʁɛsˈin	2
-REASON	Old French	reson	rɛzˈũn	rezon	ɣezˈɔ̃	ʁɛzˈɔ̃	2
-KING	Old French	roi	rˈɔj	wa	wˈa	ʁwˈa	1
-QUEEN	Old French	royne	rojˈĩnə	rèn	ɣˈɛn	ʁwˈan	3
-ROMAN	Old French	romain	rumˈãjn	women	womˈɛ̃	ʁumˈɛ̃	2
-ROUND	Old French	reond	rəˈũnt	won	wˈɔ̃	ʁˈə̃n	3
-RED	Old French	roge	rˈuʤə	wouj	wˈuʒ	ʁˈuʒ	1
+WHAT	Old French	que	kə	kisa	kisˈa	kˈe	3
+ROOT	Old French	raicine	rai̯ʦˈĩnə	rasin	ɣasˈin	ɣesˈin	1
 SAND	Old French	sable	sˈablə	sab	sˈab	sˈabl	1
-SALT	Old French	sel	sˈɛl	sèl	sˈɛl	sˈo	2
-SAUCE	Old French	sause	sˈawsə	sòs	sˈɔs	sˈos	1
+SALT	Old French	sel	sˈel	sèl	sˈɛl	sˈɛ	1
+SAUCE	Old French	sauce	sˈau̯ʦə	sòs	sˈɔs	sˈos	1
 HEALTH	Old French	salut	salˈyθ	sali	salˈi	salˈiθ	1
-SACRED	Old French	saint	sˈãjnt	sen	sˈɛ̃	sˈɑ̃	1
-BLOOD	Old French	sanc	sˈãŋk	san	sˈã	sˈãk	1
-BARK	Old French	escorce	eskˈɔrʦə	kòs	kˈɔs	ɛskˈɔʁs	3
-WRITE	Old French	escrivre	eskrˈivrə	ekri	ekɣˈi	ɛskʁˈiʁ	4
-SIT	Old French	asseoir	asəˈɔjr	chita	ʃitˈa	asəwˈaʁ	5
-SEED	Old French	semence	semˈẽnʦə	semans	semˈãs	semˈɛ̃s	1
+BARK	Old French	escorce	eːkˈɔrʦə	kòs	kˈɔs	ekˈɔs	1
 SEVEN	Old French	set	sˈɛt	sèt	sˈɛt	sˈɛ	1
-WEEK	Old French	semaine	səmˈãjnə	semenn	semˈɛ̃n	səmˈɛn	2
-EVENING	Old French	soir	sˈɔjr	swa	swˈa	swˈaʁ	1
 SIX	Old French	sis	sˈis	sis	sˈis	sˈi	1
-ABOVE	Old French	seür	səˈyr	sou	sˈu	sˈiʁ	2
-TIME	Old French	temps	tˈẽmps	tan	tˈã	tˈɛ̃	1
-EARTH	Old French	terre	tˈɛrə	latè	latˈɛ	tˈɛʁ	3
-SKULL	Old French	teste	tˈɛstə	tèt	tˈɛt	tˈɛst	1
-THREE	Old French	trois	trˈɔjs	twa	twˈa	tʁwˈa	1
-KILL	Old French	tuer	tyˈer	touye	tujˈe	tˈe	2
+ABOVE	Old French	seür	səˈyr	sou	sˈu	sˈi	1
+EARTH	Old French	terre	tˈɛrə	latè	latˈɛ	tˈɛ	2
+KILL	Old French	tuer	tyˈer	touye	tujˈe	tɥˈe	2
 FINGERNAIL	Old French	ongle	ˈũŋɡlə	zong	zˈɔ̃ɡ	ˈɔ̃ɡl	2
-BEAR	Old French	ors	ˈurs	ous	ˈus	ˈuʁ	1
-COME-INF	Old French	venir	vənˈir	vini	vinˈi	vənˈiʁ	2
-BELLY	Old French	ventre	vˈẽntrə	vant	vˈãt	vˈɛ̃tʁ	2
-WIND	Old French	vent	vˈẽnt	van	vˈã	vˈɑ̃	1
-WORM	Old French	verm	vˈɛrm	vè	vˈɛ	vˈɛʁ	1
-OLD	Old French	viel	vjˈɛʎ	vye	vjˈe	vjˈɛj	2
-SEE	Old French	veoir	vəˈɔjr	wè	wˈɛ	vəwˈaʁ	4
+BEAR	Old French	ors	ˈors	ous	ˈus	ˈu	1
+COME	Old French	venir	vənˈir	vini	vinˈi	venˈi	1
+OLD	Old French	viel	vjˈeʎ	vye	vjˈe	vjˈɛj	2
+SEE	Old French	veoir	vəˈoi̯r	wè	wˈɛ	vwˈa	2
 WINE	Old French	vin	vˈĩn	diven	divˈɛ̃	vˈɛ̃	2
-GREEN	Old French	vert	vˈert	vèt	vˈɛt	vˈɛʁ	1
-CALF	Old French	veel	vəˈɛl	vo	vˈo	veˈo	1
-FLY	Old French	voler	vulˈer	vole	volˈe	vulˈe	1
-YOU (PL)	Old French	vos	vˈus	ou	ˈu	vˈu	1
-BURN	Old French	brusler	brylˈer	boule	bulˈe	bʁilˈe	2
-SMALL	Old French	petit	pətˈit	piti	pitˈi	pətˈi	1
+GREEN	Old French	vert	vˈert	vèt	vˈɛt	vˈɛ	1
+FLY	Old French	voler	volˈer	vole	volˈe	vulˈe	1
+YOU	Old French	vos	vˈos	ou	ˈu	vˈu	1
+BURN	Old French	brusler	brylˈer	boule	bulˈe	bɣilˈe	2
+SMALL	Old French	petit	pətˈit	piti	pitˈi	petˈi	1

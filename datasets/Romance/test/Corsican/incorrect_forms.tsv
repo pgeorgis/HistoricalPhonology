@@ -7,9 +7,9 @@ WINTER	Latin	*invernum	ĩːwˈɛrnʊ̃ː	invernu	imvˈɛrnu	ivˈɛrnu	1
 HONEY	Latin	*melem	mˈɛɫɛ̃ː	mele	mˈele	mˈɛle	1
 BE BORN	Latin	*nascere	nˈaskɛrɛ	nasce	nˈaʃʃe	nˈaʃe	1
 SWIM	Latin	*notāre	nɔtˈaːrɛ	nutà	nutˈa	notˈa	1
-SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	soffre	sˈoffre	sufferˈi	5
-ALL (PL)	Latin	*tōttī	tˈoːttiː	tutti	tˈutti	tˈotti	1
-ALL (SG)	Latin	*tōttum	tˈoːttʊ̃ː	tuttu	tˈuttu	tˈottu	1
+SUFFER	Latin	*sufferīre	sʊffɛrˈiːrɛ	soffre	sˈoffre	suffirˈi	5
+ALL	Latin	*tōttī	tˈoːttiː	tutti	tˈutti	tˈotti	1
+ALL	Latin	*tōttum	tˈoːttʊ̃ː	tuttu	tˈuttu	tˈottu	1
 ROUND	Latin	*tundum	tˈʊndʊ̃ː	tondu	tˈondu	tˈundu	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vergogna	verɡˈɔɲa	verekˈuɲa	3
 HELP	Latin	adiūtāre	adiuːtˈaːrɛ	aiutà	ajutˈa	aʣutˈa	1
@@ -25,8 +25,8 @@ GOLD	Latin	aurum	ˈau̯rʊ̃ː	oru	ˈoru	ˈau̯ru	3
 AUTUMN	Latin	autumnum	au̯tˈʊmnʊ̃ː	autunnu	awtˈunnu	au̯tˈunnu	2
 GOOSE	Latin	avicam	ˈawɪkãː	oca	ˈoka	ˈawka	2
 BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	ocellu	oʧˈellu	awʧˈellu	2
-BEAUTIFUL (M)	Latin	bellum	bˈɛlʲlʲʊ̃ː	bellu	bˈɛllu	bˈellu	1
-WELL (ADV)	Latin	bene	bˈɛnɛ	bè	bˈɛ	bˈɛne	2
+BEAUTIFUL	Latin	bellum	bˈɛlʲlʲʊ̃ː	bellu	bˈɛllu	bˈellu	1
+WELL	Latin	bene	bˈɛnɛ	bè	bˈɛ	bˈɛne	2
 DRINK	Latin	bibere	bˈɪbɛrɛ	beie	bˈɛje	bˈibe	2
 OX	Latin	bovem	bˈɔwɛ̃ː	boie	bˈɔje	bˈɔve	1
 MOUTH	Latin	bucca	bˈʊkkãː	bocca	bˈɔkka	bˈukka	1
@@ -44,14 +44,13 @@ BARK	Latin	corticeam	kɔrtˈɪkɛãː	curteccia	kurtˈɛʧʧa	kortˈiʧʧa	2
 CROSS	Latin	crucem	krˈʊkɛ̃ː	croce	krˈɔʧe	krˈuʧe	1
 SHORT	Latin	curtum	kˈʊrtʊ̃ː	cortu	kˈortu	kˈurtu	1
 TEN	Latin	decem	dˈɛkɛ̃ː	dece	dˈeʧe	dˈɛʧe	1
-GOD	Latin	deus	dˈeʊs	diu	dˈiu	dˈeus	2
+GOD	Latin	deum	dˈeʊ̃ː	diu	dˈiu	dˈeu	1
 DAY	Latin	diem	dˈiɛ̃ː	dì	dˈi	dˈie	1
-FINGER	Latin	digitum	dˈɪɡɪtʊ̃ː	ditu	dˈitu	dˈetu	1
 DAY	Latin	diurnum	diˈʊrnʊ̃ː	ghjornu	ɟˈɔrnu	ʝˈurnu	2
 LADY	Latin	dominam	dˈɔmɪnãː	donna	dˈɔnna	dˈɔmina	2
 GIFT	Latin	dōnum	dˈoːnʊ̃ː	donu	dˈɔnu	dˈonu	1
 SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dorme	dˈɔrme	dormˈi	4
-TWO (F)	Latin	duae	dˈuae̯	dui	dˈuj	dˈue	1
+TWO	Latin	duae	dˈuae̯	dui	dˈuj	dˈue	1
 SWEET	Latin	dulcem	dˈʊɫkɛ̃ː	dolcu	dˈɔlku	dˈulʧe	3
 TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dodeci	dˈɔdeʧi	dˈodeʧi	1
 FALSE	Latin	falsum	fˈaɫsʊ̃ː	falzu	fˈalʦu	fˈalsu	1
@@ -59,16 +58,14 @@ WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	femina	fˈɛmina	fˈemina	1
 PARTY	Latin	festam	fˈɛstãː	festa	fˈesta	fˈɛsta	1
 LIVER	Latin	fīcātum	fˈiːkaːtʊ̃ː	fecatu	fˈɛkatu	fˈikatu	1
 FIRE	Latin	focum	fˈɔkʊ̃ː	focu	fˈɔku	fˈoku	1
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	freddu	frˈɛddu	frˈedu	2
+COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	freddu	frˈɛddu	frˈiʤidu	3
 SMOKE	Latin	fūmum	fˈuːmʊ̃ː	fume	fˈume	fˈumu	1
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	giallu	ʤˈallu	ɡˈalbinu	4
 JOY	Latin	gaudiam	ɡˈau̯diãː	gioia	ʤˈoja	ɡˈau̯ja	4
-FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	ghjalà	ɟalˈa	ʤelˈa	2
-ICE	Latin	gelū	ɡˈɛɫuː	ghjelu	ɟˈelu	ʤˈelu	1
-SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	ghjenaru	ɟˈenaru	ʤˈɛneru	3
-PEOPLE	Latin	gentem	ɡˈɛntɛ̃ː	ghjente	ɟˈɛnte	ʤˈɛnte	1
-NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	ghjentile	ɟˈɛntile	ʤentˈile	4
-KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	ghjinochju	ɟinˈɔcu	ʤenˈucu	3
+FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	ghjalà	ɟalˈa	ɟelˈa	1
+SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	ghjenaru	ɟˈenaru	ɟˈɛneru	2
+NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	ghjentile	ɟˈɛntile	ɟintˈile	3
+KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	ghjinochju	ɟinˈɔcu	ɟenˈucu	2
 THICK	Latin	grossum	ɡrˈɔssʊ̃ː	grossu	ɡrˈɔssu	ɡrˈossu	1
 DROP	Latin	guttiam	ɡˈʊttiãː	goccia	ɡˈɔʧʧa	ɡˈutʦa	3
 SAND	Latin	harēnam	harˈeːnãː	rena	rˈɛna	arˈɛna	1
@@ -82,7 +79,7 @@ JUNE	Latin	iūnium	jˈuːniʊ̃ː	ghjugnu	ɟˈuɲu	ʤˈuɲu	1
 YOUNG	Latin	iuvenem	jˈuwɛnɛ̃ː	ghjovanu	ɟˈɔvanu	ʤˈɔvene	3
 LAKE	Latin	lacum	ɫˈakʊ̃ː	lagu	lˈaɡu	lˈaku	1
 LAW	Latin	lēgem	ɫˈeːɡɛ̃	leghje	lˈɛɟe	lˈɛ	2
-READ	Latin	legere	ɫˈɛɡɛrɛ	leghje	lˈeɟe	lˈɛ	3
+READ	Latin	legere	ɫˈɛɡɛrɛ	leghje	lˈeɟe	lˈɛɟe	1
 LION	Latin	leōnem	ɫeˈoːnɛ̃ː	lione	liˈone	ʎˈɔne	3
 HARE	Latin	leporem	ɫˈɛpɔrɛ̃ː	levra	lˈevra	lˈɛpore	4
 FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	*liberu	lˈiberu	lˈibru	1
@@ -90,12 +87,11 @@ WOOD	Latin	lignum	lʲˈɪɡnʊ̃ː	legnu	lˈɛɲu	lˈiɲu	1
 LETTER	Latin	litteram	lʲˈɪttɛrãː	lettera	lˈettera	lˈittera	1
 PLACE	Latin	locum	ɫˈɔkʊ̃ː	locu	lˈɔku	lˈoku	1
 DOCTOR	Latin	medicum	mˈɛdɪkʊ̃ː	medicu	mˈediku	mˈedku	1
-HALF	Latin	medietātem	medietˈaːtɛ̃	metà	metˈa	mijtˈate	4
+HALF	Latin	medietātem	medietˈaːtɛ̃	metà	metˈa	metˈate	2
 BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	migliore	miʎˈore	meʎˈɔre	2
 BETTER	Latin	melius	mˈɛlʲiʊs	megliu	mˈeʎu	mˈeʎus	1
 CRUMB	Latin	mīcam	mˈiːkãː	micca	mˈikka	mˈika	1
 MOUNTAIN	Latin	montaniam	mɔntˈaniãː	muntagna	muntˈaɲa	montˈaɲa	1
-BITE	Latin	mordēre	mˈɔrdeːrɛ	morde	mˈɔrde	mˈɔrd	1
 DIE	Latin	morīre	mɔrˈiːrɛ	more	mˈɔre	morˈi	4
 BITE	Latin	morsicāre	mɔrsɪkˈaːrɛ	mursicà	mursikˈa	morsikˈa	1
 WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	moglia	mˈɔʎa	muʎˈɛre	5
@@ -103,7 +99,7 @@ FLY	Latin	muscam	mˈʊskãː	mosca	mˈɔska	mˈuska	1
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nisunu	nizˈunu	ɲipsjˈunu	4
 FOG	Latin	nebulam	nˈɛbʊɫãː	nebbia	nˈebbja	nˈɛbbja	1
 BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	nero	nˈɛro	nˈiɡru	3
-SNOW (VERB)	Latin	nivicāre	nɪwɪkˈaːrɛ	nivicà	nivikˈa	niwkˈa	2
+SNOW	Latin	nivicāre	nɪwɪkˈaːrɛ	nivicà	nivikˈa	niwkˈa	2
 KNOT	Latin	nōdum	nˈoːdʊ̃ː	nodu	nˈɔdu	nˈodu	1
 NOT	Latin	nōn	noːn	nun	nun	non	1
 WE	Latin	nōs	nˈoːs	noi	nˈɔj	nˈɔs	1
@@ -132,13 +128,13 @@ FISH	Latin	piscem	pˈɪskɛ̃ː	pesciu	pˈɛʃʃu	pˈiʃe	3
 WEEP	Latin	plangēre	pɫˈaŋɡɛrɛ	pienghje	pjˈɛɲɟe	pjˈaɲɟe	1
 FULL	Latin	plēnum	pɫˈeːnʊ̃ː	pienu	pjˈɛnu	pjˈenu	1
 RAIN	Latin	pluviam	pɫˈʊwiãː	piogia	pjˈoʤa	pjˈuvja	3
-PUT-2SG	Latin	pōnis	pˈoːnɪs	pone	pˈone	pˈoni	1
+PUT	Latin	pōnis	pˈoːnɪs	pone	pˈone	pˈoni	1
 BRIDGE	Latin	pontem	pˈɔntɛ̃ː	ponte	pˈonte	pˈɔnte	1
 CAN	Latin	pōtēre	poːtˈeːrɛ	putere	putˈɛre	potˈɛ	3
 WELL	Latin	puteum	pˈʊteʊ̃ː	pozzu	pˈoʦʦu	pˈuʦʦu	1
 FOUR	Latin	quattuor	kʷˈattuɔr	quattru	kwˈattru	kwˈattro	1
 WHAT	Latin	quid	kʷˈɪd	chè	kˈɛ	kˈid	2
-FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	cinquanta	ʧiŋkwˈanta	ʧiŋkwaʣˈinta	3
+FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	cinquanta	ʧiŋkwˈanta	ʧiŋkwaʤˈinta	3
 REASON	Latin	ratiōnem	ratiˈoːnɛ̃ː	raghjone	raɟˈone	raʦʦˈɔne	3
 RIVER	Latin	rīvum	rˈiːwʊ̃ː	riu	rˈiu	rˈivu	1
 ROMAN	Latin	rōmānum	roːmˈaːnʊ̃ː	rumanu	rumˈanu	romˈanu	1
@@ -146,11 +142,11 @@ RED	Latin	russum	rˈʊssʊ̃ː	rossu	rˈossu	rˈussu	1
 KNOW	Latin	sapere	sˈapɛrɛ	sapè	sapˈɛ	sˈape	3
 WRITE	Latin	scrībere	skrˈiːbɛrɛ	scrive	skrˈive	skrˈibe	1
 SIT	Latin	sedēre	sɛdˈeːrɛ	sede	sˈɛde	sedˈɛ	4
-SEED	Latin	sementem	seːmˈɛntɛ̃ː	sumenta	sumˈɛnta	simˈɛnte	2
+SEED	Latin	sementem	seːmˈɛntɛ̃ː	sumenta	sumˈɛnta	semˈɛnte	2
 SEVEN	Latin	septem	sˈɛptɛ̃	sette	sˈette	sˈɛtte	1
 SIX	Latin	sex	sˈɛks	sei	sˈej	sˈɛks	3
-DRY (F)	Latin	siccam	sˈɪkkãː	secca	sˈɛkka	sˈikka	1
-DRY (M)	Latin	siccum	sˈɪkkʊ̃ː	seccu	sˈɛkku	sˈikku	1
+DRY	Latin	siccam	sˈɪkkãː	secca	sˈɛkka	sˈikka	1
+DRY	Latin	siccum	sˈɪkkʊ̃ː	seccu	sˈɛkku	sˈikku	1
 SWORD	Latin	spatham	spˈatʰãː	spada	spˈada	spˈata	1
 STATE	Latin	statum	stˈatʊ̃ː	statu	ʃtˈatu	stˈatu	1
 STAR	Latin	stēllam	stˈeːlʲlʲãː	stella	ʃtˈella	stˈɛlla	2
@@ -161,11 +157,11 @@ THREE	Latin	trēs	trˈeːs	trè	trˈɛ	trˈɛs	1
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	billicu	bˈilliku	umbilˈiku	4
 FINGERNAIL	Latin	ungulam	ˈʊŋɡʊɫãː	unghja	ˈuɲɟa	ˈuŋɡja	3
 BEAR	Latin	ursum	ˈʊrsʊ̃ː	orsu	ˈɔrsu	ˈursu	1
-COME-INF	Latin	venīre	wɛnˈiːrɛ	vene	vˈɛne	venˈi	4
+COME	Latin	venīre	wɛnˈiːrɛ	vene	vˈɛne	vinˈi	4
 WORM	Latin	vermem	wˈɛrmɛ̃ː	vermu	vˈɛrmu	vˈɛrme	1
-JOURNEY	Latin	viāticum	wiˈaːtɪkʊ̃ː	viaghju	vjˈaɟu	voʣˈaɟə	3
+JOURNEY	Latin	viāticum	wiˈaːtɪkʊ̃ː	viaghju	vjˈaɟu	voi̯ˈaɟə	4
 SEE	Latin	vidēre	wɪdˈeːrɛ	vede	vˈɛde	vidˈɛ	4
-TWENTY	Latin	vīgintī	wiːɡˈɪntiː	vinti	vˈinti	vˈenti	1
+TWENTY	Latin	vīgintī	wiːɡˈɪntiː	vinti	vˈinti	viʤˈinti	2
 GREEN	Latin	viridem	wˈɪrɪdɛ̃ː	verde	vˈerde	vˈɛrde	1
 FLY	Latin	volāre	wɔɫˈaːrɛ	vulà	vulˈa	volˈa	1
-YOU (PL)	Latin	vōs	wˈoːs	voi	vˈɔj	vˈɔs	1
+YOU	Latin	vōs	wˈoːs	voi	vˈɔj	vˈɔs	1

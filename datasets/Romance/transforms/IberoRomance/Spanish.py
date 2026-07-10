@@ -1,51 +1,65 @@
-import re
-
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
+from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
 from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
-from histphon.constants import VERB_TAG, VOWELS
-from histphon.reconstruction import Lect
+from datasets.Romance.transforms.regions import Asturias, Castile, Leon, TierradeMiranda
+from histphon.constants import VOWELS
+from histphon.reconstruction import Lect, Reflex
+from phonUtils.phonUtils.phonTransforms import degeminate
 
 
-def Iberian2Spanish(word, **kwargs):
-    #OLD SPANISH
-    word.set_stage('Old Spanish')
+def Iberian2OldSpanish(word: Reflex, **kwargs):
+    # OLD SPANISH
+    if word.in_region(Castile):
+        word.set_stage("Old Castilian")
+    elif word.in_region(Asturias):
+        word.set_stage("Old Asturian")
+    elif word.in_region(Leon):
+        word.set_stage("Old Leonese")
+    else:
+        word.set_stage('Old Spanish')
+    
+    # Nasal place assimilation
+    word.set_rule(
+        patterns=[
+            r'[mnɲŋ](?=[pbβvf])',
+            r'[mnɲŋ](?=[tdszʃʒ])',
+            r'[mnɲŋ](?=[kɡx])',
+        ],
+        repls=['m', 'n', 'ŋ'],
+        id='Nasal place assimilation',
+        description='Nasal place assimilation',
+    )
+    
+    # /eje/ > /ee/
+    word.sub(r'(ˈ)?ej(ˈ)?e', r'\1e\2e', description='/j/ deleted between identical vowels')
     
     # Stressed /ɔ/ > /o/ before /ʎ, ɲ/
-    word.sub('ˈɔ(?=[ʎɲ])', 'ˈo', description='Stressed /ɔ/ > /o/ before /ʎ, ɲ/')
+    if word.in_region(Castile):
+        word.sub('ˈɔ(?=[ʎɲ])', 'ˈo', description='Stressed /ɔ/ > /o/ before /ʎ, ɲ/')
 
-    #/o/ > /u/ before nasals in closed syllables
+    # /o/ > /u/ before nasals in closed syllables
     word.sub_syl('ˈo(?=[nɲŋ])', 'ˈu', syl_type='CLOSED', description='/o/ > /u/ before nasals in closed syllables')
 
-    #Resolution of adjacent sibilants
+    # Resolution of adjacent sibilants
     word.sub(r'([sz])([ʦʣ])', r'\2', description='Resolution of adjacent sibilants')
 
-    #/Nʎ/ > /ɲ/
+    # /Nʎ/ > /ɲ/
     word.sub('[nŋ]ʎ', 'ɲ', description='/Nʎ/ > /ɲ/')
 
-    #/v/ deleted between /i/ and unstressed vowel
-    word.sub('(?<=[i])v(?=[aeɛioɔujw])', '', description='/v/ deleted between /i/ and unstressed vowel')
-
-    #/v/ > /b/ > /β/
-    word.multisub(
-        patterns=['v', '(?<=[aeɛioɔujwrl])b'],
-        repls=['b', 'β'],
-        description='Betacism: merger of /v/ with /b~β/'
-    )
-
-    #Nasal place assimilation
+    # Nasal place assimilation
     word.multisub(
         patterns=['n(?=[pbm])', 'n(?=[kɡxŋ])'],
         repls=['m', 'ŋ'],
         description='Nasal place assimilation'
     )
 
-    #/eo, ɛɔ/ > /jo/
+    # /eo, ɛɔ/ > /jo/
     word.sub(r'(ˈ?)[eɛ][oɔ]', r'j\1o', description='/eo, ɛɔ/ > /jo/')
 
-    #Word-initial /j/ > /ɟ͡ʝ/
+    # Word-initial /j/ > /ɟ͡ʝ/
     word.sub('^j', 'ʝ', description='Word-initial /j/ > /ʝ/')
 
-    #/sʲ, zʲ/ merged with /ʃ, z̪/
+    # /sʲ, zʲ/ merged with /ʃ, z̪/
     word.multisub(
         patterns=['sʲ', 'zʲ'],
         repls=['ʃ', 'z̪'],
@@ -53,67 +67,81 @@ def Iberian2Spanish(word, **kwargs):
         uncertain=True
     )
 
-    #/ss/ > /ʃ/
-    #word.sub('ss', 'ʃ', description='/ss/ > /ʃ/')
+    # /ss/ > /ʃ/
+    # word.sub('ss', 'ʃ', description='/ss/ > /ʃ/')
 
-    #Loss of palatalization except /lʲ/: /Cʲ/ > /Cj/ or /C/
-    word.multisub(
-        patterns=['(?<![rl])ʲ', 'rʲ'],
-        repls=['j', 'jr'],
-        description='/Cʲ/ > /Cj/ except /r/'
-    )
+    # Loss of palatalization
+    word.sub('ʲ', '', description='Loss of palatalization')
 
-    #Post-vocalic /ʎ/ fricativizes to /ɮ/
-    word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
-    #Assibilation: /ɮ/ > /ʒ/
-    word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ > /ʒ/')
+    # Post-vocalic /ʎ/ fricativizes to /ɮ/
+    if word.in_region(Castile, Asturias):
+        word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
+        # Assibilation: /ɮ/ > /ʒ/
+        word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ > /ʒ/')
+    elif word.in_region(Leon):
+        # /pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/
+        word.multisub(
+            patterns=['^[pfk]?ʎ', 'fʎ'],
+            repls=['ʧ', 'ʧ'],
+            description='/pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/'
+        )
 
-    #Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
+    # Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
     word.multisub(
         patterns=['ll', 'nn'],
         repls=['ʎ', 'ɲ'],
         description='Palatalization of geminate /ll, nn/ > /ʎ, ɲ/'
     )
+    # Asturleonese: initial /l/ > /ʎ/
+    if word.in_region(Asturias, Leon):
+        word.sub('^l', 'ʎ', description='Initial /l/ > /ʎ/')
 
-    #Nasal dissimilation: /NN/ > /NR/
+    # Nasal dissimilation: /NN/ > /NR/
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ > /Nɾ/')
-    #word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn > Cɾ') #presumably after other consonants too
+    # word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn > Cɾ') # presumably after other consonants too
 
-    #Insertion of homorganic stop between nasal and /r/
+    # Insertion of homorganic stop between nasal and /r/
     word.multisub(
         patterns=['m[rɾ]', 'n[rɾ]', 'ŋ[rɾ]'],
         repls=['mbɾ', 'ndɾ', 'ŋɡɾ'],
         description='Insertion of homorganic stop between nasal and /r/'
     )
 
-    #Vowel raising before syllable-final nasal (if not preceded by a stop or affricate): /ɔ, ɛ/ > /o, e/
-    word.multisub(
-        patterns=[
-            r'(?<![ptkbdɡʦʣˈ])ɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
-            r'(?<![ptkbdɡʦʣ])ˈɔ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
-            r'(?<![ptkbdɡʦʣˈ])ɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))',
-            r'(?<![ptkbdɡʦʣ])ˈɛ(?=[mnɲŋ]($|[ptkbdɡβfvθðszʃʒxɣrlʎ]))'],
-        repls=[r'o', r'ˈo', r'e', r'ˈe'],
-        description='Vowel raising before syllable-final nasal: /ɔ, ɛ/ > /o, e/'
-    )
-
-    #Stressed /ɛ, ɔ/ > /je, we/
+    # Stressed /ɛ, ɔ/ > /je, we/
     word.multisub(
         patterns=['j?ˈɛ', 'w?ˈɔ'],
-        repls=['jˈe', 'wˈe'],
-        description='Stressed /ɛ, ɔ/ > /je, we/'
+        repls=['jˈe', 'wˈo'],
+        description='Stressed /ɛ, ɔ/ > /je, wo/'
     )
+    if word.in_region(Castile, Asturias):
+        # then /wo/ > /we/, but not in Leonese (or at least not in Mirandese) 
+        word.sub('wˈo', 'wˈe', description='/wo/ > /we/')
+    # /j/ absorbed into preceding palatal consonant
+    word.sub(r'([ʒʃ])j', r'\1', description='/j/ absorbed into preceding palatal consonant')
+    
 
-    #Final /m/ > /n/
+    # Final /m/ > /n/
     word.sub('m$', 'n', description='Final /m/ > /n/')
 
-    #/f/ > /h/ in prevocalic (+ /j/) position in early Old Spanish
-    word.sub_nsyl('^f(?![rw])', 'h', n_syl=1, op='>', description='Initial /f/ > /h/ in polysyllabic words except before /r, w/')
+    if not word.in_region(Asturias, Leon):
+        # /f/ > /ɸ/ in prevocalic (+ /j, w/) position in early Old Spanish
+        word.sub(fr'f(?=ˈ?[{VOWELS}wj])', 'ɸ', description='Prevocalic /f/ > /ɸ/')
+        # /ɸ/ > /h/ except before /w/
+        word.sub('ɸ(?!w)', 'h', description='/ɸ/ > /h/')
+        # /ɸw/ > /ʍ/ or [hɸ]
+        word.sub('ɸw', 'ʍ', description='/ɸw/ > /ʍ/')
+
+    # /fʎ/ > /ʎ/
+    word.sub('fʎ', 'ʎ')
+
+    # /ɲʤ/ > /nʣ/
+    word.sub('[nɲ]ʤ', 'nʣ', description='/ɲʤ/ > /nʣ/')
+    # /ʤ/ > /ʒ/
+    word.sub('ʤ', 'ʒ')
 
     # Learned borrowings from Latin
     word = word.loan_from(
         etyma=[
-            "ˈaŋɡɛɫʊ̃ː", # ANGEL <angelum>
             "bˈɛlʲlʲãː", # BEAUTIFUL.FEM <bellam>
             "bˈɛlʲlʲʊ̃ː", # BEAUTIFUL.MASC <bellum>
             "fˈaɫsʊ̃ː", # FALSE <falsum>
@@ -128,143 +156,119 @@ def Iberian2Spanish(word, **kwargs):
             "pɫˈuːmãː", # FEATHER <plūmam>
             "prˈɛtiʊ̃ː", # PRICE <pretium>
         ],
-        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{VOWELS}][ː̯]*)d'],
-        repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð'],
+        patterns=['^j', 'ɡ(?=ˈ?[eiɛɪj])', 'kt', 'll', 'ʊ$', 'tʲ', 'ʲ', rf'([{VOWELS}][ː̯]*)d', 'ɛ'],
+        repls=['ʒ', 'ʒ', 't', 'ʎ', 'o', 'ʦj', 'j', r'\1ð', 'e'],
         source=ProtoRomance,
         description='Learned borrowing from Latin into Old Spanish'
     )
+    # Borrowings from Old Catalan/Occitan
+    word = word.loan_from(
+        etyma=[
+            "ˈaŋɡɛɫʊ̃ː", # ANGEL <angelum>
+        ],
+        source=OldCatalan,
+        patterns=['ɲʤ', 'ʤ'],
+        repls=['nʒ', 'ʒ'],
+        description='Borrowed from Old Catalan'
+    )
 
-    #Syncope of word-final /e/ after intervocalic coronal continuants + /ʦ/ (but not /ʣ/ nor plosives)
-    word.sub('([aeɛioɔu][ʦθðsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
-    #Final /-ono/ > /-on/ (unsure: needed for <don>)
-    word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
+    # Syncope of word-final /e/ after intervocalic coronal continuants
+    word.sub('([aeɛioɔu][ʦʣθðdsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    # # Final /-ono/ > /-on/ (unsure: needed for <don>)
+    # word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
 
-    #Word-final /ʎ/ > /l/
+
+    # Degemination of /ʣ/
+    word.transform(degeminate, phones=['ʣ'], description='Degemination of /ʣ/')
+
+    # Word-final /ʣ/ devoices to /ʦ/
+    word.sub('ʣ$', 'ʦ', description='Word-final /ʣ/ devoices to /ʦ/')
+    # Word-final /ʎ/ > /l/
     word.sub('ʎ$', 'l', description='Word-final /ʎ/ > /l/')
-    #Word-final /ʝ/ > /j/
+    # Word-final /ʝ/ > /j/
     word.sub('ʝ$', 'j', description='Word-final /ʝ/ > /j/')
 
-    #Diphthong simplification: /ije, ij/ > /ej, i/
+    # /jt/ > /tʲ/ > /ʧ/
+    # Not in Mirandese
+    if not word.in_region(Leon):
+        word.multisub(
+            patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'],
+            repls=['tʲ', 'tʲ'],
+            description='/jt/ > /tʲ/'
+        )
+        word.sub('tʲ', 'ʧ', description='/tʲ/ > /ʧ/')
+
+    # /ou̯/ > /o/
+    if word.in_region(Castile, Asturias):
+        word.sub('ou̯', 'o', description='/ou̯/ > /o/')
+
+    # /ʍ/ (from earlier /fw/) reverts to /fw/
+    word.sub('ʍ', 'fw', description='/ʍ/ (from earlier /fw/) reverts to /fw/')
+
+    # /rr, r/ > /r, ɾ/
     word.multisub(
-        patterns=[r'ij(ˈ?)e', 'ij'],
-        repls=[r'\1ej', 'i'],
-        description='Diphthong simplification: /ije, ij/ > /ej, i/'
+        patterns=['rr', '(?<!^)r', 'R'], # temporarily convert double /rr/ to /R/ in order to isolate single /r/
+        repls=['R', 'ɾ', 'r'],
+        description='/rr, r/ > /r, ɾ/'
+    )
+    
+    return word
+
+
+def Old2MedievalSpanish(word: Reflex, **kwargs):
+    # MEDIEVAL SPANISH
+    if word.in_region(Castile):
+        word.set_stage("Medieval Castilian")
+    elif word.in_region(Asturias):
+        word.set_stage("Medieval Asturian")
+    elif word.in_region(Leon):
+        word.set_stage("Medieval Leonese")
+    else:
+        word.set_stage('Medieval Spanish')
+
+    # Betacism: merger of /v/ with /b~β/
+    word.multisub(
+        patterns=['(^|[mn])v', 'v'],
+        repls=[r'\1b', 'β'],
+        description='Betacism: merger of /v/ with /b~β/'
     )
 
-    #/jt/ > /tʲ/ > /ʧ/
+    # /tm/ > /m/
+    word.sub('tm', 'm')
+
+    # Spirantization: /ʦ, ʣ/ > /s̪, z̪/
     word.multisub(
-        patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'],
-        repls=['tʲ', 'tʲ'],
-        description='/jt/ > /tʲ/'
+        patterns=['ʦ', 'ʣ'],
+        repls=['s̪', 'z̪'],
+        description='Spirantization: /ʦ, ʣ/ > /s̪, z̪/'
     )
-    word.sub('tʲ', 'ʧ', description='/tʲ/ > /ʧ/')
+    
+    # Divergence of Mirandese
+    # NB: other Leonese varieties undergo remaining changes below
+    if word.in_region(TierradeMiranda):
+        return word
 
-    #MODERN SPANISH
-    word.set_stage('Modern Spanish')
-
-    #Unstressed /ej, ɛj/ > /i/
-    word.sub('(?<!ˈ)[eɛ]j(?!$|ˈ?[aeɛioɔu])', 'i', description='Unstressed /ej, ɛj/ > /i/')
-    #Unstressed /aj/ > /e/
-    word.sub('(?<!ˈ)aj(?!$|ˈ?[aeɛioɔu])', 'e', description='Unstressed /aj/ > /e/')
-
-    #Spirantization: /ʦ, ʣ, ʤ/ > /s̪, z̪, ʒ/
-    word.multisub(
-        patterns=['ʦ', 'ʣ', 'ʤ'],
-        repls=['s̪', 'z̪', 'ʒ'],
-        description='Spirantization: /ʦ, ʣ, ʤ/ > /s̪, z̪, ʒ/'
-    )
-
-    #/ɲʒ/ > /nz̪/
-    word.sub('[nɲ]ʒ', 'nz̪', description='/ɲʒ/ > /nz̪/')
-
-    #/z, ʒ/ > /s, ʃ/
+    # Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/
     word.multisub(
         patterns=['z', 'ʒ'],
         repls=['s', 'ʃ'],
         description='Voiced sibilants devoice: /z̪, z, ʒ/ > /s̪, s, ʃ/'
     )
 
-    #Sibilant assimilation
-    #word.sub(r'(ʃ|s̪?)(ʃ|s̪?)', r'\2', description='Sibilant assimilation: /S1S2/ > /S2/')
-
-    #/s̪/ > /θ/
+    # /s̪/ > /θ/
     word.sub('(s̪)+', 'θ', description='/s̪/ > /θ/')
-
-    #/ʃ/ > /x/, /s/ after /e/
-    word.sub(r'(^|[^e])ʃ', r'\1x', description='/ʃ/ > /x/')
-    word.sub(r'([^w]ˈ)eʃ', r'\1ex', description='/ʃ/ > /x/')
-    word.sub('ʃ', 's', description='/ʃ/ > /s/ elsewhere')
-
-    if VERB_TAG in word.pos:
-        #how else to access that the verb would have had /ɛ/ > /je/ in root,
-        #since distinction between /ɛ/ and /e/ would have been lost already in unstressed syllables?
-        # e.g. llevar, from levare, earlier conjugated forms lievo, lievas, etc. /lj/ > /ʎ/ and influences other forms; later >llevar, llevo, llevas, etc.
-        if re.match('ɫˈ?ɛ(?!ɡ)', word.etymon):
-            word.sub('^lj?', 'ʎ', description='/l/-initial verbs with /e-je/ root paradigm shift /lj/ > /ʎ/ in all forms')
-
-    #/ow/ > /o/
-    word.sub('ow', 'o', description='/ow/ > /o/')
-
-    #/ejr/ > /er/
-    word.sub('ejr', 'er', description='/ejr/ > /er/')
-
-    #/je/ > /i/ before /ʎ/ (and syllable-final /s/, example?)
-    word.multisub(
-        patterns=['je(?=ʎ)', 'jˈe(?=ʎ)'],
-        repls=['i', 'ˈi'],
-        description='/je/ > /i/ before /ʎ/'
-    )
-
-    #Unstressed /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['ɛ', 'ɔ'],
-        repls=['e', 'o'],
-        description='Unstressed /ɛ, ɔ/ > /e, o/'
-    )
-
-    #/f/ > /h/ > ∅
-    word.sub('(?<!^)f', '', description='/f/ deleted word-medially')
-    word.sub('h', '', description='/h/ > ∅')
-
-    #/rr, r/ > /r, ɾ/
-    word.multisub(
-        patterns=['rr', '(?<!^)r', 'R'], #temporarily convert double /rr/ to /R/ in order to isolate single /r/
-        repls=['R', 'ɾ', 'r'],
-        description='/rr, r/ > /r, ɾ/'
-    )
-
-    #Word-final /i/ > /e/
-    word.sub('i$', 'e', description='Word-final /i/ > /e/')
-
-    #Vowel inversion in certain -er verbs
-    if VERB_TAG in word.pos:
-        word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
-
-    #Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/
-    word.multisub(
-        patterns=['^ʝ', '(?<=[mnɲ])ʝ'],
-        repls=['ɟ͡ʝ']*2,
-        description='Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/'
-    )
-
-    #Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/
-    word.multisub(
-        patterns=['^[ʎʝ]', '(?<=[mnɲ])[ʎʝ]', 'ʎ'],
-        repls=['ɟ͡ʝ', 'ɟ͡ʝ', 'ʝ'],
-        description='Yeísmo: /ʎ/ merged with /ʝ~ɟ͡ʝ/'
-    )
-
+    
     return word
 
 
-Spanish = Lect(
-    name = "Spanish",
+OldSpanish = Lect(
+    name = "Old Spanish",
     ancestor = ProtoIberianRomance,
-    innovations = [Iberian2Spanish]
+    innovations = [Iberian2OldSpanish]
 )
 
-Asturian = Lect(
-    name = "Asturian",
-    ancestor = ProtoIberianRomance,
-    innovations = []
+MedievalSpanish = Lect(
+    name = "Medieval Spanish",
+    ancestor = OldSpanish,
+    innovations = [Old2MedievalSpanish]
 )

@@ -1,10 +1,12 @@
 import datetime
 import sys
+from contextlib import asynccontextmanager
 
 from fastapi.params import Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI, HTTPException
 
+from .dev_notify import notify_ready
 from .paths import root_path, phonUtils_path
 
 sys.path.insert(0, root_path.as_posix())
@@ -19,10 +21,18 @@ from histphon.test_reconstruction import run_test, Args
 
 datasets = get_dataset_names(root_path)
 
+
+@asynccontextmanager
+async def lifespan(_: FastAPI):
+    notify_ready()
+    yield
+
+
 app = FastAPI(
     title="HistoricalPhonology",
     summary="HistoricalPhonology REST API",
-    root_path="/api"
+    root_path="/api",
+    lifespan=lifespan
 )
 
 origins = [

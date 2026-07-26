@@ -236,6 +236,7 @@ def test_forms(lect_name,
                         "ancestor": ancestor,
                         "etymonOrth": etymonOrth,
                         "etymonPhon": etymonPhon,
+                        "oldestEtymon": oldestEtymon,
                         "reflex": reflex,
                         "refs": refs,
                         "nChanges": nChanges,
@@ -252,6 +253,7 @@ def test_forms(lect_name,
                             "ancestor": ancestor,
                             "etymonOrth": etymonOrth,
                             "etymonPhon": etymonPhon,
+                            "oldestEtymon": oldestEtymon,
                             "reflex": reflex,
                             "refs": refs,
                             "dist": dist,
@@ -303,8 +305,8 @@ def test_forms(lect_name,
                 'total': total,
                 'avg_changes': avg_changes,
             },
-            'incorrect': {},
-            'correct': {},
+            'incorrect': [],
+            'correct': [],
         }
         summary = f'{ancestor} > {lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
         logger.info(summary)
@@ -333,9 +335,11 @@ def test_forms(lect_name,
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}>{loanword_annotation}[-{dist}]'
             trace, changes_by_stage = reflex.trace_changes()
-            test_results[ancestor]['incorrect'][concept.lower()] = {
+            test_results[ancestor]['incorrect'].append({
+                'concept': concept,
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
+                'oldestEtymon': entry["oldestEtymon"],
                 'hyp': hyp,
                 'phonRefs': list(phonRefs),
                 'orthRefs': orthRefs,
@@ -343,7 +347,7 @@ def test_forms(lect_name,
                 'loanword': entry.get("loanword", False),
                 'stages': changes_by_stage,
                 'changes': reflex.n_changes,
-            }
+            })
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
             list_form = "\t".join([
@@ -395,16 +399,18 @@ def test_forms(lect_name,
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}>{loanword_annotation}({reflex.n_changes} changes)'
             trace, changes_by_stage = reflex.trace_changes()
-            test_results[ancestor]['correct'][concept.lower()] = {
+            test_results[ancestor]['correct'].append({
+                'concept': concept,
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
+                'oldestEtymon': entry["oldestEtymon"],
                 'hyp': hyp,
                 'orthRefs': [orthRef],
                 'phonRefs': list(phonRefs),
                 'stages': changes_by_stage,
                 'changes': reflex.n_changes,
                 'loanword': entry.get("loanword", False),
-            }
+            })
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
 

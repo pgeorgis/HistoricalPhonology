@@ -21,11 +21,12 @@ def map_stage_to_dto(stage: str, trace: list) -> StageDto:
         ]
     )
 
-def map_concept_to_dto(concept: str, trace: dict) -> ConceptDto:
+def map_concept_to_dto(trace: dict) -> ConceptDto:
     return ConceptDto(
-        concept=concept,
+        concept=trace["concept"],
         etymonOrth=trace["etymonOrth"],
         etymonPhon=trace["etymonPhon"],
+        oldestEtymon=trace["oldestEtymon"],
         hyp=trace["hyp"],
         orthRefs=trace["orthRefs"],
         phonRefs=list(trace["phonRefs"]),
@@ -43,10 +44,10 @@ def map_ancestor_to_dto(lect: str, trace: dict) -> AncestorDto:
         accuracy=summary["accuracy"],
         average_changes=summary["avg_changes"],
         incorrect_concepts=[
-            map_concept_to_dto(key, concept_trace) for key, concept_trace in trace['incorrect'].items()
+            map_concept_to_dto(concept_trace) for concept_trace in trace['incorrect']
         ],
         correct_concepts=[
-            map_concept_to_dto(key, concept_trace) for key, concept_trace in trace['correct'].items()
+            map_concept_to_dto(concept_trace) for concept_trace in trace['correct']
         ],
     )
 

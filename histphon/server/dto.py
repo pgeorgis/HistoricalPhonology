@@ -30,6 +30,7 @@ class ConceptDto:
     concept: str
     etymonPhon: str
     etymonOrth: str
+    oldestEtymon: str
     hyp: str
     orthRefs: list[str]
     phonRefs: list[str]

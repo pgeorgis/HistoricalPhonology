@@ -1,16 +1,25 @@
 from histphon.reconstruction import Region
 
-# SARDINIA
-SouthSardinia = Region(name='Southern Sardinia')
-NorthSardinia = Region(name='Northern Sardinia')
-Nuoro = Region(name='Nuoro', macroregions=[NorthSardinia])
 
 # ITALY
 Italy = Region(name='Italy')
+Tuscany = Region(name='Tuscany', macroregions=[Italy])
 SouthernItaly = Region(name='Southern Italy', macroregions=[Italy])
+Sicily = Region(name='Sicily', macroregions=[SouthernItaly])
 Liguria = Region(name='Liguria', macroregions=[Italy])
 Corsica = Region('Corsica', macroregions=[Italy])
-Sardinia = Region('Sardinia', macroregions=[Corsica]) # TODO this should be revised
+SouthernCorsica = Region('Southern Corsica', macroregions=[Corsica])
+
+# SARDINIA
+Sardinia = Region('Sardinia', macroregions=[Corsica])
+SouthSardinia = Region(name='Southern Sardinia', macroregions=[Sardinia])
+NorthSardinia = Region(name='Northern Sardinia', macroregions=[Sardinia, SouthernCorsica])
+Sassari = Region('Sassari', macroregions=[NorthSardinia])
+Nuoro = Region(name='Nuoro', macroregions=[NorthSardinia])
+
+# BALKANS
+Balkans = Region(name='Balkans')
+Dalmatia = Region(name='Dalmatia', macroregions=[Balkans])
 
 # GAUL
 Gaul = Region(name='Gaul')
@@ -31,6 +40,7 @@ Caribbean = Region(name='Caribbean', macroregions=[Paris])
 Iberia = Region(name='Iberia')
 Catalonia = Region(name='Catalonia', macroregions=[Iberia, Occitania])
 Valencia = Region(name='Valencia', macroregions=[Catalonia])
+Pyrenees = Region(name='Pyrenees', macroregions=[Iberia])
 WesternIberia = Region(name='Western Iberia', macroregions=[Iberia])
 Castile = Region(name='Castile', macroregions=[WesternIberia])
 Leon = Region(name='Leon', macroregions=[WesternIberia])

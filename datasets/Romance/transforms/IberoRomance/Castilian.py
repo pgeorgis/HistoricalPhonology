@@ -1,6 +1,7 @@
 import re
 
-from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, Old2MedievalSpanish
+from datasets.Romance.transforms.EarlyRomance import Latin
+from datasets.Romance.transforms.IberoRomance.Spanish import OldSpanish, toMedievalSpanish
 from datasets.Romance.transforms.regions import Castile
 from histphon.constants import VERB_TAG
 from histphon.reconstruction import Dialect, Lect, Reflex
@@ -9,9 +10,6 @@ from histphon.reconstruction import Dialect, Lect, Reflex
 def Medieval2ModernCastilian(word: Reflex, **kwargs):
     # MODERN CASTILIAN SPANISH
     word.set_stage('Modern Castilian')
-
-    # Intervocalic /j/ strengthens to /ʝ/
-    word.sub('(?<=[aeɛioɔu])j(?=ˈ?[aeɛioɔu])', 'ʝ', description='Intervocalic /j/ strengthens to /ʝ/')
 
     # Unstressed /ej, ɛj/ > /i/
     word.sub('(?<!ˈ)[eɛ]j(?!$|ˈ?[aeɛioɔu])', 'i', description='Unstressed /ej, ɛj/ > /i/')
@@ -35,21 +33,11 @@ def Medieval2ModernCastilian(word: Reflex, **kwargs):
         if re.match('ɫˈ?ɛ(?!ɡ)', word.etymon):
             word.sub('^lj?', 'ʎ', description='/l/-initial verbs with /e-je/ root paradigm shift /lj/ > /ʎ/ in all forms')
 
-    # /ej/ > /e/ before /r~ɾ/
-    word.sub('ej(?=[rɾ])', 'e', description='/ej/ > /e/ before /r~ɾ/')
-
-    # /je/ > /i/ before /ʎ/ (and syllable-final /s/, example?)
+    # /i̯e/ > /i/ before /ʎ/ (and syllable-final /s/, example?)
     word.multisub(
-        patterns=['je(?=ʎ)', 'jˈe(?=ʎ)'],
+        patterns=['(j|i̯)e(?=ʎ)', '(j|i̯)ˈe(?=ʎ)'],
         repls=['i', 'ˈi'],
-        description='/je/ > /i/ before /ʎ/'
-    )
-
-    # Remaining /ɛ, ɔ/ > /e, o/
-    word.multisub(
-        patterns=['ɛ', 'ɔ'],
-        repls=['e', 'o'],
-        description='/ɛ, ɔ/ > /e, o/'
+        description='/i̯e/ > /i/ before /ʎ/'
     )
 
     # /f/ > /h/ > ∅
@@ -61,6 +49,25 @@ def Medieval2ModernCastilian(word: Reflex, **kwargs):
     # Vowel inversion in certain -er verbs
     if VERB_TAG in word.pos:
         word.sub(r'^(.*)i(.+)ˈeɾ', r'\1e\2ˈiɾ', description='Vowel inversion in certain -er verbs')
+
+    # Further learned borrowings from Latin
+    word = word.loan_from(
+        etyma=[
+            "lʲˈiːneãː", # LINE <līneam>,
+        ],
+        source=Latin,
+        patterns=[
+            '̃',
+            'ː',
+            'lʲ',
+        ],
+        repls=[
+            '',
+            '',
+            'l',
+        ],
+        description='Learned borrowing from Latin'
+    )
 
     # Word-initial and post-nasal /ʝ/ > /ɟ͡ʝ/
     word.multisub(
@@ -88,7 +95,7 @@ OldCastilian = Dialect(
 MedievalCastilian = Lect(
     name = "Medieval Castilian",
     ancestor = OldCastilian,
-    innovations = [Old2MedievalSpanish],
+    innovations = [toMedievalSpanish],
 )
 
 ModernCastilianSpanish = Lect(

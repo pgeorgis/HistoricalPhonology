@@ -1,4 +1,5 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
+OX	Latin	*boem	bˈɔɛ̃ː	beu	bˈøː	bˈøe	1
 STRIKE	Latin	*colpum	kˈɔɫpʊ̃ː	corpo	kˈuːrpu	kˈɔlpu	3
 FLIGHT	Latin	*exvolum	ɛkswˈɔɫʊ̃ː	xeuo	ʒˈøːu	eʃvˈɔː	5
 STRENGTH	Latin	*fortiam	fˈɔrtiãː	fòrsa	fˈɔːrsa	fˈɔːsa	1
@@ -15,8 +16,8 @@ ALL	Latin	*tōttī	tˈoːttiː	tutti	tˈyti	tˈoti	1
 ALL	Latin	*tōttum	tˈoːttʊ̃ː	tùtto	tˈytu	tˈotu	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vergheugna	verɡˈøɲa	veːɡˈuɲa	2
 NEEDLE	Latin	acūculam	akˈuːkʊɫãː	agóggia	aɡˈuʤa	aɡˈyʤa	1
-HELP	Latin	adiūtāre	adiuːtˈaːrɛ	aggiuttâ	aʤutˈaː	ajdˈaː	3
-HELP	Latin	adiūtō	adiˈuːtoː	aggiutto	aʤˈutu	aʝˈyu	3
+HELP	Latin	adiūtāre	adiuːtˈaːrɛ	aggiuttâ	aʤytˈaː	azydˈaː	2
+HELP	Latin	adiūtō	adiˈuːtoː	aggiutto	aʤˈytu	azˈyu	2
 DAWN	Latin	albam	ˈaɫbãː	arba	ˈaːrba	ˈalba	2
 OTHER	Latin	alterum	ˈaɫtɛrʊ̃ː	âtro	ˈaːtru	ˈaːtu	1
 RING	Latin	ānellum	aːnˈɛlʲlʲʊ̃ː	anéllo	anˈelu	anˈɛlu	1
@@ -28,9 +29,7 @@ TREE	Latin	arborem	ˈarbɔrɛ̃ː	èrbo	ˈɛːrbu	ˈɛːrbre	2
 AUTUMN	Latin	autumnum	au̯tˈʊmnʊ̃ː	ötunno	ɔːtˈynu	ɔtˈumnu	3
 BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	öxéllo	ɔːʒˈelu	ɔsˈɛlu	3
 DRINK	Latin	bibere	bˈɪbɛrɛ	béive	bˈejve	bˈeːve	1
-GOOD	Latin	bonae	bˈɔnae̯	boñe	bˈuŋe	bˈuŋ	1
-GOOD	Latin	bonī	bˈɔniː	boin	bˈujŋ	bˈuŋ	1
-OX	Latin	bovem	bˈɔwɛ̃ː	beu	bˈøː	bˈøːve	2
+GOOD	Latin	bonī	bˈɔniː	boin	bˈujŋ	bˈuŋi	2
 MOUTH	Latin	bucca	bˈʊkkãː	bocca	bˈuka	bˈoka	1
 CHAMBER	Latin	cameram	kˈamɛrãː	camia	kˈamja	kˈaŋbra	3
 GOAT	Latin	capram	kˈaprãː	crava	krˈaːva	kˈaːva	1
@@ -43,7 +42,7 @@ HUNDRED	Latin	centum	kˈɛntʊ̃ː	çento	sˈeŋtu	sˈɛŋtu	1
 WAX	Latin	cēram	kˈeːrãː	çéia	sˈeja	sˈeːa	1
 ASH	Latin	cinerem	kˈɪnɛrɛ̃ː	çenie	sˈenje	sˈeŋdre	3
 SEARCH	Latin	circāre	kɪrkˈaːrɛ	çercâ	serkˈaː	seːkˈaː	1
-CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	çittæ	sitˈɛː	siwtˈɛː	1
+CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	çittæ	sitˈɛː	sitˈaːte	3
 TAIL	Latin	cōdam	kˈoːdãː	côa	kˈuːa	kˈoa	2
 COLOR	Latin	colōrem	koɫˈoːrɛ̃ː	cô	kˈuː	kulˈuː	2
 BE ACQUAINTED WITH	Latin	conōscere	kɔnˈoːskɛrɛ	conosce	kunˈuʃe	kunˈyːʃeː	3
@@ -64,22 +63,19 @@ SWEET	Latin	dulcem	dˈʊɫkɛ̃ː	dôçe	dˈuːse	dˈoːse	1
 TWELVE	Latin	duodecim	duˈɔdɛkɪ̃	dozze	dˈuze	dˈoʣʒe	3
 TWO	Latin	duōs	dˈuoːs	doî	dwˈiː	dˈoːs	3
 FLY	Latin	exvolāre	ɛkswɔɫˈaːrɛ	xoâ	ʒwˈaː	eʃvulˈaː	5
-DO	Latin	faciō	fˈakioː	fasso	fˈasu	fˈaʦsu	1
 FLOUR	Latin	farīnam	farˈiːnãː	fæña	fˈɛŋa	faːˈiŋa	3
 FATE	Latin	fātam	fˈaːtãː	foæ	fwˈɛː	fˈaː	2
 WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fémmina	fˈemina	fˈemna	1
 LIVER	Latin	fīcātum	fˈiːkaːtʊ̃ː	figæto	fiɡˈɛːtu	fˈiːɡau	5
 STRONG	Latin	fortem	fˈɔrtɛ̃ː	fòrte	fˈɔːrte	fˈɔːte	1
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	freido	frˈejdu	frˈijdu	1
 FRUIT	Latin	frūctum	frˈuːktʊ̃ː	fruto	frˈyːtu	frˈujtu	2
 SMOKE	Latin	fūmum	fˈuːmʊ̃ː	fumme	fˈyme	fˈymu	1
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	gianu	ʤˈaːnu	ɡˈalnu	2
-JOY	Latin	gaudiam	ɡˈau̯diãː	giöia	ʤˈɔːja	ɡˈɔːja	1
+JOY	Latin	gaudiam	ɡˈau̯diãː	giöia	ʤˈɔːja	ɡˈɔːʝa	2
 ICE	Latin	gelū	ɡˈɛɫuː	zeo	zˈeːu	zˈɛː	2
 SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	zéneo	zˈenju	zˈɛŋdru	4
 PEOPLE	Latin	gentem	ɡˈɛntɛ̃ː	gente	ʤˈɛŋte	zˈɛŋte	1
 GUMS	Latin	gingīvam	ɡɪŋɡˈiːwãː	zenzîa	zenzˈiːa	zeɲzˈiːva	2
-ICE	Latin	glaciam	ɡɫˈakiãː	giassa	ʤˈasa	ʤˈaʦsa	1
 THROAT	Latin	gulam	ɡˈʊɫãː	gôa	ɡˈuːa	ɡˈola	2
 DROP	Latin	guttiam	ɡˈʊttiãː	góssa	ɡˈusa	ɡˈysa	1
 SPAIN	Latin	Hispāniam	hɪspˈaːniãː	Spàgna	spˈaɲa	espˈaɲa	1
@@ -91,7 +87,6 @@ MILK	Latin	lactem	ɫˈaktɛ̃ː	læte	lˈɛːte	lˈajte	2
 BED	Latin	lectum	ɫˈɛktʊ̃ː	letto	lˈetu	lˈeːjtu	2
 LAW	Latin	lēgem	ɫˈeːɡɛ̃	lézze	lˈeze	lˈeːze	1
 READ	Latin	legere	ɫˈɛɡɛrɛ	lêze	lˈeːze	lˈeːje	1
-LION	Latin	leōnem	ɫeˈoːnɛ̃ː	lion	ljˈuŋ	ʤˈuŋ	2
 HARE	Latin	leporem	ɫˈɛpɔrɛ̃ː	lêvre	lˈeːvre	lˈeːve	1
 FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	libero	lˈiberu	lˈiːvu	3
 LETTER	Latin	litteram	lʲˈɪttɛrãː	léttia	lˈetja	lˈetra	1
@@ -106,7 +101,6 @@ BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	mêgio	mˈeːʤu	meʤˈuː	4
 BETTER	Latin	melius	mˈɛlʲiʊs	mêgio	mˈeːʤu	mˈeːʤus	1
 BITE	Latin	mordēre	mˈɔrdeːrɛ	mòrde	mˈɔrde	mˈɔːde	1
 DEATH	Latin	mortem	mˈɔrtɛ̃ː	mòrte	mˈɔːrte	mˈɔːte	1
-WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	moggê	muʤˈeː	muʤˈɛː	1
 FLY	Latin	muscam	mˈʊskãː	mósca	mˈuska	mˈoska	1
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nisciun	niʃˈyŋ	ɲiʃˈyŋ	1
 BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	néigro	nˈejɡru	nˈeɣ	4
@@ -124,10 +118,10 @@ PALACE	Latin	palātium	paɫˈatiʊ̃ː	palàçio	palˈasju	palˈaːsu	2
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	pança	pˈaŋsa	pˈaŋse	1
 WORD	Latin	parabolam	parˈabɔɫãː	pòula	pˈɔwla	paːˈɔla	3
 FATHER	Latin	patrem	pˈatrɛ̃ː	poæ	pwˈɛː	pˈɛː	1
-POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pöveo	pˈɔːvju	pˈɔːbe	3
+POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pöveo	pˈɔːvju	pˈɔːve	2
 SHEEP	Latin	pecora	pˈɛkɔra	pêgoa	pˈeːɡwa	pˈeːɡa	1
 BREAST	Latin	pectum	pˈɛktʊ̃ː	péto	pˈeːtu	pˈeːjtu	1
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	pighéuggio	piɡˈøʤu	peðˈyʤu	3
+LOUSE	Latin	pēduculum	peːdˈʊkʊɫʊ̃ː	pighéuggio	piɡˈøʤu	pjˈuʤu	3
 SKIN	Latin	pellem	pˈɛlʲlʲɛ̃ː	pelle	pˈele	pˈɛle	1
 PEACH	Latin	persicam	pˈɛrsɪkãː	pèrsega	pˈɛːrseɡa	pˈɛːseɡa	1
 PEACH	Latin	persicum	pˈɛrsɪkʊ̃ː	pèrsego	pˈɛːrseɡu	pˈɛːseɡu	1
@@ -137,7 +131,7 @@ FEATHER	Latin	pinnam	pˈɪnnãː	pena	pˈeːna	pˈena	1
 FISH	Latin	piscem	pˈɪskɛ̃ː	péscio	pˈeʃu	pˈeːʃe	2
 PLAGUE	Latin	plāgam	pɫˈaːɡãː	ciâga	ʧˈaːɡa	ʧˈaːɣa	1
 WEEP	Latin	plangēre	pɫˈaŋɡɛrɛ	ciànze	ʧˈaŋze	ʧˈaɲzre	2
-FULL	Latin	plēnum	pɫˈeːnʊ̃ː	pin	pˈiŋ	pˈeŋ	1
+FULL	Latin	plēnum	pɫˈeːnʊ̃ː	pin	pˈiŋ	ʧˈeŋ	2
 PUT	Latin	pōnere	pˈoːnɛrɛ	poñe	pˈuŋe	pˈuŋdre	2
 PUT	Latin	pōnis	pˈoːnɪs	poñi	pˈuŋi	pˈuŋes	2
 BRIDGE	Latin	pontem	pˈɔntɛ̃ː	pónte	pˈuŋte	pˈɔŋte	1
@@ -148,8 +142,8 @@ PRICE	Latin	pretium	prˈɛtiʊ̃ː	prêxo	prˈeːʒu	prˈeːsu	1
 FIST	Latin	pugnum	pˈʊŋnʊ̃ː	pùgno	pˈyɲu	pˈuɲu	1
 WELL	Latin	puteum	pˈʊteʊ̃ː	pósso	pˈusu	pˈoːsu	2
 WHO	Latin	quī	kʷˈiː	chi	kˈi	ʧˈi	1
-WHAT	Latin	quid	kʷˈɪd	che	kˈe	ʧˈe	1
-ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	réixe	rˈejʒe	raðˈiːʒe	4
+WHAT	Latin	quid	kʷˈɪd	che	kˈe	ʧˈeːd	3
+ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	réixe	rˈejʒe	raˈiːʒe	3
 KING	Latin	rēgem	rˈeːɡɛ̃ː	re	rˈɛ	rˈeːze	4
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	ræña	rˈɛŋa	rˈejna	3
 ROUND	Latin	retundum	rɛtˈʊndʊ̃ː	riondo	rjˈuŋdu	redˈuŋdu	2

@@ -1,8 +1,9 @@
 from datasets.Romance.transforms.EarlyRomance import (ContinentalRomance,
                                                       ProtoRomance)
-from datasets.Romance.transforms.regions import (Alps, Francia, Gaul, Italy, Liguria,
-                                                 Occitania, Portugal, Savoy)
-from histphon.constants import VERB_TAG, VOWELS
+from datasets.Romance.transforms.regions import (Alps, Dalmatia, Francia, Gaul, Italy,
+                                                 Liguria, Occitania, Pyrenees, Savoy)
+from histphon.constants import CONSONANTS, VERB_TAG, VOWELS
+from histphon.loanwords import loanword_source
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import degeminate
 
@@ -10,17 +11,6 @@ from phonUtils.phonUtils.phonTransforms import degeminate
 def ItaloWesternRomance(word: Reflex, **kwargs):
     word.set_stage('Italo-Western Romance')
 
-    # Metaphony: stressed /ɛ, ɔ/ raise to /e, o/ when preceding word-final /ɪ, ʊ/
-    if word.in_region(Portugal):
-        word.multisub(
-            patterns=[
-                r'ˈɛ(?=.*[ɪʊu]$)',
-                r'ˈɔ(?=.*[ɪʊu]$)',
-            ],
-            repls=['ˈe', 'ˈo'],
-            exception=['[oe](ll|rr)'], # blocked by <ll>, <rr>
-            description='Metaphony: stressed /ɛ, ɔ/ raise to /e, o/ when preceding word-final /o/'
-        )
     # Unstressed /ɛ, ɔ/ > /e, o/
     word.multisub(
         patterns=['(?<!ˈ)ɔ', '(?<!ˈ)ɛ'],
@@ -35,16 +25,17 @@ def ItaloWesternRomance(word: Reflex, **kwargs):
     word.sub('(?<!k)kj', 'kkj', description='/kj/ > /kkj/')
 
     #Velar palatalization before front vowels: /k, ɡ, sk/ > /kʲ, ɡʲ, ʃ/
-    word.multisub(
-        patterns=['k(?=ˈ?[eɛiɪj])', 'ɡ(?=ˈ?[eɛiɪj])'], #'sk(?=ˈ*[eɛiɪ])',
-        repls=['kʲ', 'ɡʲ'], #'ʃ',
-        description='Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/'
-    )
+    if not word.in_region(Dalmatia):
+        word.multisub(
+            patterns=['k(?=ˈ?[eɛiɪj])', 'ɡ(?=ˈ?[eɛiɪj])'], #'sk(?=ˈ*[eɛiɪ])',
+            repls=['kʲ', 'ɡʲ'], #'ʃ',
+            description='Velar palatalization before front vowels: /k, ɡ/ > /kʲ, ɡʲ/'
+        )
 
     #/pl, fl/ > /pʎ, fʎ/ everywhere
     word.sub('(?<=[pf])l', 'ʎ', description='/pl, fl/ > /pʎ, fʎ/')
     #In Franco-Provençal + languages of the Italy region (Gallo-Italic, Venetian, Italo-Romance, but not Rhaeto-Romance) additionally /bl/ > /bʎ/
-    if word.in_region(Italy, Savoy):
+    if word.in_region(Italy, Savoy) and not word.in_region(Alps):
         word.sub('(?<=b)l', 'ʎ', description='Italian region: /bl/ > /bʎ/')
 
     #Palatalization before /j/: /s, z/ > /sʲ, zʲ/
@@ -59,13 +50,8 @@ def ItaloWesternRomance(word: Reflex, **kwargs):
         description='/kʷ, ɡʷ/ > /kw, ɡw/ before back vowels and word medially before front vowels'
     )
 
-    #Palatalization: /dj~dʲ/ > /j/
-    word.multisub(
-        patterns=['(?<![nŋw])[d][jʲ](?=(ˈ[aeɛəiɪoɔuʊ])|$)', '(?<![nŋ])[d][jʲ]'],
-        repls=['ʝ', 'j'],
-        description='Palatalization: /dj~dʲ/ > /ʝ~j/'
-    )
-    word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ > /j/')
+    #Palatalization: /dj~dʲ/ > /ʝ/
+    word.sub('(?<![nŋ])[d][jʲ]', 'ʝ', description='Palatalization: /dj~dʲ/ > /ʝ/')
 
     #/s, sʲ/ > /z, zʲ/ intervocalically
     word.sub('(?<=[aeɛiɪoɔuʊwj̯])s(?=ˈ?[ʲaeɛiɪoɔuʊwj])', 'z', description='/s, sʲ/ > /z, zʲ/ intervocalically')
@@ -120,11 +106,13 @@ def WesternRomance(word: Reflex, **kwargs):
                 
                 # Resolution of illegal consonant clusters
                 '[bd]n',
+                rf'ʝ([{CONSONANTS}])',
             ],
             "repls": [
                 r'\1',
                 r'\1',
                 'n',
+                r'j\1'
             ],
             #Except where this would create a cluster of >3 consonants or illegal sequences
             "exception": exception,
@@ -157,28 +145,38 @@ def WesternRomance(word: Reflex, **kwargs):
         r'[tdð]k',
         r'p[dð]',
         'wj',
+        '[kɡ]wl',
     ]
     first_lenition_exception = []
-    if word.in_region(Gaul, Italy):
+    if word.in_region(Gaul, Italy, Alps):
         first_lenition_exception.extend([
-            r'jd',
-            r'βl',
+            r'[wj]d',
+            r'β[lj]',
             rf'([{VOWELS}])ðˈ\1',
         ])
         if word.in_region(Occitania, Alps, Italy): # Gallo-Romance except Oïl-Arpitan
             itertonic_vowel_deletion_exception.extend([
                 r'ʦʲ?r',
                 'rsk',
+                'ʝd',
+            ])
+        if word.in_region(Alps):  # Rhaeto-Romance
+            itertonic_vowel_deletion_exception.extend([
+                'd[ʦʣ]',
             ])
     else: # Iberian Romance
         itertonic_vowel_deletion_exception.extend([
             r'rbr',
             r'[ʦʣ]ʲ?r',
+            'nr',
             'rsk',
-            'jd',
+            '[ʝj][td]',
             'bð',
             # TODO this is inelegant
             'jt(?!ˈ)', # /jt/ before stressed vowel (required for <dedo> 'FINGER' in Spanish/Portuguese vs. <mitad/metade>)
+        ])
+        first_lenition_exception.extend([
+            r'[ɣ]', # /ɡ/ does not undergo lenition in Iberian Romance to /ɣ/ until later
         ])
     IntertonicVowelLoss(
         word,
@@ -198,35 +196,36 @@ def WesternRomance(word: Reflex, **kwargs):
     
     #Voiced stops become voiced fricatives (/β/, /ð/, /j/)
     #Voiceless stops become voiced stops (/b/, /d/, /ɡ/)
-    word.multisub(
-        patterns=[
-            # b > β
-            f'(?<=[aeɛioɔu̯])b(?=[ˈaeɛioɔuwrl])',
-            # d > ð
-            f'(?<=[aeɛioɔu̯])d(?=ˈ?[aeɛioɔuwr])',
-            # ɡ > ɣ
-            f'(?<=[aeɛioɔu])ɡ(?=[ˈaeɛioɔuwr])',
-            # p > b
-            f'(?<=[aeɛioɔu̯])p(?=[ˈaeɛioɔuwrl])',
-            # t > d
-            f'(?<=[aeɛioɔu])t(?=[ˈaeɛioɔuwr]|ʲˈ)',
-            # k > ɡ
-            f'(?<=[aeɛioɔu])k(?=[ˈaeɛioɔuwr])',
-            # ʦʲ > ʣʲ
-            f'(?<=[aeɛioɔu])ʦʲ(?=[ˈaeɛioɔuwr])',
-        ],
-        repls=[
-            'β',
-            'ð',
-            'ɣ',
-            'b',
-            'd',
-            'ɡ',
-            'ʣʲ',
-        ],
-        exception=first_lenition_exception,
-        description='First lenition: /p, t, k, b, d, ɡ, ʦʲ/ > /b, d, ɡ, β, ð, ɣ, ʣʲ/'
-    )
+    if not word.in_region(Pyrenees): # does not occur in Aragonese
+        word.multisub(
+            patterns=[
+                # b > β
+                f'(?<=[aeɛioɔu̯])b(?=[ˈaeɛioɔuwrlj])',
+                # d > ð
+                f'(?<=[aeɛioɔu̯])d(?=ˈ?[aeɛioɔuwr])',
+                # ɡ > ɣ
+                f'(?<=[aeɛioɔu])ɡ(?=[ˈaeɛioɔuwr])',
+                # p > b
+                f'(?<=[aeɛioɔu̯])p(?=[ˈaeɛioɔuwrl])',
+                # t > d
+                f'(?<=[aeɛioɔuw])t(?=[ˈaeɛioɔuwr]|ʲˈ)',
+                # k > ɡ
+                f'(?<=[aeɛioɔu])k(?=[ˈaeɛioɔuwr])',
+                # ʦʲ > ʣʲ
+                f'(?<=[aeɛioɔu])ʦʲ(?=[ˈaeɛioɔuwr])',
+            ],
+            repls=[
+                'β',
+                'ð',
+                'ɣ',
+                'b',
+                'd',
+                'ɡ',
+                'ʣʲ',
+            ],
+            exception=first_lenition_exception,
+            description='First lenition: /p, t, k, b, d, ɡ, ʦʲ/ > /b, d, ɡ, β, ð, ɣ, ʣʲ/'
+        )
 
     # Second palatal assibilation: /tʲ, dʲ/ > /ʦ, ʣ/
     word.multisub(
@@ -255,7 +254,7 @@ def WesternRomance(word: Reflex, **kwargs):
         description='Palatalization: /jl, jn/ > /ʎ, ɲ/'
     )
 
-    if word.in_region(Gaul) and not word.in_region(Alps):
+    if word.in_region(Gaul):
         # Loss of intertonic /a/ in western Gallo-Romance: Oïl-Arpitan and Occitano-Romance, but not Rhaeto-Romance nor Gallo-Italic
         IntertonicVowelLoss(
             word,
@@ -319,8 +318,8 @@ def WesternRomance(word: Reflex, **kwargs):
 
     return word
 
-
-def WRomance2Venetian(word: Reflex, **kwargs):
+@loanword_source
+def toVenetian(word: Reflex, **kwargs):
     word.set_stage('Venetian')
 
     # Intervocalic /ð/ > /j/ or deleted
@@ -341,15 +340,31 @@ def WRomance2Venetian(word: Reflex, **kwargs):
     # /au̯, aw/ > /ɔ/
     word.sub('a(w|u̯)', 'ɔ', description='/au̯, aw/ > /ɔ/')
 
-    # /pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
-    word.sub('(?<=[pbfkɡ])ʎ', 'j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/')
-
-    # Loss of palatalization elsewhere
-    word.sub('ʲ', '', description='Loss of palatalization elsewhere')
-
     # /ʦ, ʣ/ > /s, z/
     word.sub('ʦ', 's')
     word.sub('ʣ', 'z')
+
+    # Loss of palatalization elsewhere
+    word.sub('ʲ', '', description='Loss of palatalization elsewhere')
+    
+    # Borrowings into Dalmatian
+    word.loan_into(
+        etyma=[
+            "bɫˈaŋkʊ̃ː", # <blanc> 'WHITE'
+            "fɫˈoːrɛ̃ː", # <fiaur> 'FLOWER'
+            "ɡˈaɫbɪnʊ̃ː", # <zuolno> 'YELLOW'
+            "iūnium", # <zugno> 'JUNE'
+            "pˈaːkɛ̃ː", # <paṡ> 'PEACE'
+            "pˈatrɛ̃ː", # <pare> 'FATHER'
+            "pˈʊteʊ̃ː", # <puas> 'WELL'
+            "rˈɔtãː", # <rauda> 'WHEEL' (unsure)
+            "wɪtˈɛlʲlʲʊ̃ː", # <vedel> 'CALF'
+        ],
+        target_lects=['Dalmatian']
+    )
+
+    # /pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/
+    word.sub('(?<=[pbfkɡ])ʎ', 'j', description='/pʎ, bʎ, fʎ, kʎ, ɡʎ/ > /pj, bj, fj, kj, ɡj/')
 
     # /k, ɡ/ > /ʧ, ʤ/ before front vowels
     word.multisub(
@@ -401,13 +416,13 @@ ProtoWesternRomance = Lect(
 Venetian = Lect(
     name = "Venetian",
     ancestor = ProtoWesternRomance,
-    innovations = [WRomance2Venetian],
+    innovations = [toVenetian],
     regions = [Italy]
 )
 
 Bellunese = Lect(
     name = "Bellunese",
     ancestor = ProtoWesternRomance,
-    innovations = [WRomance2Venetian],
+    innovations = [toVenetian],
     regions = [Italy]
 )

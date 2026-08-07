@@ -2,14 +2,15 @@ concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	dist
 CLAY	Latin	*argillam	arɡˈiːlʲlʲãː	argila	ərʒˈilə	əɾjˈiʎə	3
 BURN	Latin	*caimāre	kajmˈaːrɛ	cremar	kɾəmˈa	kəjmˈa	2
 STRIKE	Latin	*colpum	kˈɔɫpʊ̃ː	cop	kˈɔp	kˈɔlp	1
-I	Latin	*eo	ˈɛɔ	jo	ʒˈɔ	ˈe	2
+I	Latin	*eo	ˈɛɔ	jo	ʒˈɔ	ʒˈo	1
+COLD	Latin	*frigdum	frˈɪɡdʊ̃ː	fred	fɾˈɛt	fɾˈejt	2
 FAT	Latin	*grassam	ɡrˈassãː	greix	ɡɾˈeʃ	ɡɾˈasə	3
 ISLAND	Latin	*isula	ˈisʊɫa	illa	ˈiʎə	ˈizlə	2
 BE BORN	Latin	*nascere	nˈaskɛrɛ	néixer	nˈeʃə	nˈaʃə	1
 SNOW	Latin	*nevem	nˈɛwɛ̃ː	neu	nˈew	nˈɛw	1
 QUAIL	Latin	*quaclam	kʷˈakɫãː	guatlla	ɡwˈaʎʎə	kwˈaʎə	2
+STAR	Latin	*strēllam	strˈeːlʲlʲãː	estrella	əstɾˈeʎə	əstɾˈɛʎə	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vergonya	bərɡˈoɲə	bərɣˈuɲə	2
-HELP	Latin	adiūtāre	adiuːtˈaːrɛ	ajudar	əʒuðˈa	əjðˈa	2
 HELP	Latin	adiūtō	adiˈuːtoː	ajudo	əʒˈuðu	əʒˈut	2
 EQUAL	Latin	aequālem	ae̯kʷˈaːɫɛ̃	igual	iɣwˈal	əɣwˈal	1
 SOUL	Latin	animam	ˈanɪmãː	ànima	ˈanimə	ˈamə	2
@@ -36,8 +37,7 @@ IRON	Latin	ferrum	fˈɛrrʊ̃ː	ferro	fˈɛru	fˈe	3
 FLOWER	Latin	flōrem	fɫˈoːrɛ̃ː	flor	flˈɔ	flˈo	1
 BEAUTIFUL	Latin	fōrmōsam	foːrmˈoːsãː	formosa	fuɾmˈozə	furmˈozə	1
 BEAUTIFUL	Latin	fōrmōsum	foːrmˈoːsʊ̃ː	formós	fuɾmˈos	furmˈos	1
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	fred	fɾˈɛt	fɾˈijt	2
-JOY	Latin	gaudiam	ɡˈau̯diãː	goig	ɡˈɔʧ	ɡˈɔjə	2
+JOY	Latin	gaudiam	ɡˈau̯diãː	goig	ɡˈɔʧ	ɡˈɔʒə	2
 SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	gendre	ʒˈɛndɾə	ʒˈendɾə	1
 KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	genoll	ʒənˈoʎ	ʒənˈuʎ	1
 GUMS	Latin	gingīvam	ɡɪŋɡˈiːwãː	geniva	ʒənˈiβə	ʒəɲʒˈiβə	2
@@ -63,6 +63,7 @@ CLOUD	Latin	nūbem	nˈuːbɛ̃ː	niu	nˈiw	nˈuw	1
 CLOUD	Latin	nūbilum	nˈuːbɪɫʊ̃ː	núvol	nˈuβul	nˈuwlə	3
 DARK	Latin	obscūrum	opskˈuːrʊ̃ː	obscur	upskˈur	əskˈu	3
 KILL	Latin	occīdere	ɔkkˈiːdɛrɛ	occir	uksˈi	usˈiwɾə	4
+EIGHT	Latin	octō	ˈɔktoː	vuit	bˈujt	bˈojt	1
 WORKER	Latin	operārium	ɔpɛrˈaːriʊ̃ː	obrer	uβɾˈe	uβɾˈa	1
 PEACH	Latin	persicum	pˈɛrsɪkʊ̃ː	préssec	pɾˈesək	pˈɛrsək	3
 STONE	Latin	petram	pˈɛtrãː	pedra	pˈeðɾə	pˈeɾə	1
@@ -83,7 +84,6 @@ SIT	Latin	sedēre	sɛdˈeːrɛ	seure	sˈɛwɾə	səðˈɛ	5
 SEVEN	Latin	septem	sˈɛptɛ̃	set	sˈɛt	sˈet	1
 SUN	Latin	sōlem	sˈoːɫɛ̃ː	sol	sˈɔl	sˈol	1
 SWORD	Latin	spatham	spˈatʰãː	espasa	əspˈazə	əspˈaðə	1
-STAR	Latin	stēllam	stˈeːlʲlʲãː	estrella	əstɾˈeʎə	əstˈɛʎə	2
 TIME	Latin	tempus	tˈɛmpʊs	temps	tˈems	tˈemps	1
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	llombrígol	ʎumbɾˈiɡul	umblˈik	5
 COME	Latin	veniō	wˈɛnioː	vinc	bˈiŋ	bˈeɲ	2

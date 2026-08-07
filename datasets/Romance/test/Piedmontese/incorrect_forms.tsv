@@ -10,6 +10,7 @@ ALL	Latin	*tōttum	tˈoːttʊ̃ː	tut	tˈyt	tˈot	1
 NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	vzin	vzˈiŋ	vezˈiŋ	1
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vërgògna	vərɡˈɔɲa	verɡˈuɲa	2
 NEEDLE	Latin	acūculam	akˈuːkʊɫãː	uja	ˈyja	aɡˈyja	2
+HELP	Latin	adiūtāre	adiuːtˈaːrɛ	aidé	ajdˈe	aʝydˈe	2
 SUMMER	Latin	aestātem	ae̯stˈaːtɛ̃ː	istà	istˈa	estˈa	1
 OTHER	Latin	alterum	ˈaɫtɛrʊ̃ː	autër	ˈawtər	ˈaltre	3
 ANGEL	Latin	angelum	ˈaŋɡɛɫʊ̃ː	àngel	ˈanʤel	ˈaɲʤel	1
@@ -22,10 +23,9 @@ EAR	Latin	auriculam	au̯rˈɪkʊɫãː	orija	urˈija	urˈeja	1
 LISTEN	Latin	auscultāre	au̯skʊɫtˈaːrɛ	scoté	skutˈe	eskultˈe	2
 AUTUMN	Latin	autumnum	au̯tˈʊmnʊ̃ː	otogn	utˈuɲ	utˈumne	3
 BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	osel	uzˈɛl	usˈɛl	1
-WELL	Latin	bene	bˈɛnɛ	ben	bˈɛŋ	bjˈeŋ	2
+WELL	Latin	bene	bˈɛnɛ	ben	bˈɛŋ	bi̯ˈeŋ	3
 DRINK	Latin	bibere	bˈɪbɛrɛ	beive	bˈejve	bˈevre	2
 GOOD	Latin	bonae	bˈɔnae̯	bone	bˈune	bˈuŋ	2
-OX	Latin	bovem	bˈɔwɛ̃ː	beu	bˈø	bˈøv	1
 MOUTH	Latin	bucca	bˈʊkkãː	boca	bˈuka	bˈoka	1
 SKY	Latin	caelum	kˈae̯ɫʊ̃ː	cel	ʧˈel	sˈel	1
 HAIR	Latin	capillum	kapˈɪlʲlʲʊ̃ː	cavèj	kavˈɛj	kavˈel	2
@@ -37,7 +37,7 @@ CHAIN	Latin	catēnam	katˈeːnãː	caden-a	kadˈeŋa	kadˈena	1
 WAX	Latin	cēram	kˈeːrãː	sira	sˈira	sˈera	1
 CHERRY	Latin	ceresiam	kɛrˈɛsiãː	ceresa~seresa	ʧerˈeza~serˈesa	serˈeza	1
 ASH	Latin	cinerem	kˈɪnɛrɛ̃ː	sinner	sˈinər	sˈeŋdre	4
-CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	sità	sitˈa	siwtˈa	1
+CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	sità	sitˈa	sitˈat	1
 TAIL	Latin	cōdam	kˈoːdãː	coa	kˈua	kˈoa	1
 BE ACQUAINTED WITH	Latin	cognōscere	kɔɡnˈoːskɛrɛ	cognòsse	kuɲˈɔse	kujnˈyse	3
 COLOR	Latin	colōrem	koɫˈoːrɛ̃ː	color	kulˈɔr	kulˈur	1
@@ -60,10 +60,9 @@ TWO	Latin	duōs	dˈuoːs	doi	dˈuj	dˈos	2
 DO	Latin	fare	fˈarɛ	fé	fˈe	fˈa	1
 WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fomna	fˈɔmna	fˈemna	1
 BROTHER	Latin	frātrem	frˈaːtrɛ̃ː	frar	frˈar	frˈere	2
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	freid	frˈejd	frˈijd	1
 FRUIT	Latin	frūctum	frˈuːktʊ̃ː	frut	frˈyt	frˈujt	2
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	giaun	ʤˈawŋ	ɡˈalne	4
-JOY	Latin	gaudiam	ɡˈau̯diãː	giòja	ʤˈɔja	ɡˈɔja	1
+JOY	Latin	gaudiam	ɡˈau̯diãː	giòja	ʤˈɔja	ɡˈɔʝa	2
 FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	geilé	ʤejlˈe	ʤelˈe	1
 ICE	Latin	gelū	ɡˈɛɫuː	gèil	ʤˈɛjl	ʤˈɛl	1
 SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	gënner	ʤənˈɛr	ʤˈɛŋdre	5
@@ -79,7 +78,6 @@ TEAR	Latin	lacrimam	ɫˈakrɪmãː	lerma	lˈerma	lˈaɡrema	3
 BED	Latin	lectum	ɫˈɛktʊ̃ː	let	lˈɛt	lˈejt	2
 LAW	Latin	lēgem	ɫˈeːɡɛ̃	lege	lˈeʤe	lˈej	2
 READ	Latin	legere	ɫˈɛɡɛrɛ	lese	lˈɛze	lˈejre	3
-LION	Latin	leōnem	ɫeˈoːnɛ̃ː	lion	ljˈuŋ	jˈuŋ	1
 HARE	Latin	leporem	ɫˈɛpɔrɛ̃ː	levr	lˈɛvr	lˈevre	2
 FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	lìber	lˈiber	lˈivre	3
 WOOD	Latin	lignam	lʲˈɪɡnãː	lëgna	lˈəɲa	lˈeɲa	1
@@ -95,10 +93,9 @@ THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	mila	mˈila	mˈil	1
 BITE	Latin	mordēre	mˈɔrdeːrɛ	morde	mˈɔrde	mˈɔrdre	1
 DIE	Latin	morīre	mɔrˈiːrɛ	meuire	mˈøjre	murˈi	5
 DEATH	Latin	mortem	mˈɔrtɛ̃ː	mòrte	mˈɔrte	mˈɔrt	1
-WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	mojé	mujˈe	mujˈɛr	2
+WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	mojé	mujˈe	mujˈer	1
 FLY	Latin	muscam	mˈʊskãː	mosca	mˈuska	mˈoska	1
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nsun	nsˈyŋ	ɲisˈyŋ	2
-FOG	Latin	nebulam	nˈɛbʊɫãː	nebia	nˈebja	nˈevja	1
 BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	neir	nˈɛjr	nˈeɣr	2
 SNOW	Latin	nivem	nˈɪwɛ̃ː	nef	nˈef	nˈev	1
 KNOT	Latin	nōdum	nˈoːdʊ̃ː	neu	nˈø	nˈo	1
@@ -113,9 +110,9 @@ EYES	Latin	oculōs	ˈɔkʊɫoːs	euj	ˈøj	ˈøjs	1
 WORKER	Latin	operārium	ɔpɛrˈaːriʊ̃ː	ovrié	uvrjˈe	uvrˈer	2
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	pansa	pˈaŋsa	pˈaŋs	1
 FATHER	Latin	patrem	pˈatrɛ̃ː	pare	pˈare	pˈere	1
-POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pòver	pˈɔver	pˈɔbre	3
+POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pòver	pˈɔver	pˈɔvre	2
 BREAST	Latin	pectum	pˈɛktʊ̃ː	pèt	pˈɛt	pˈejt	2
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	poj	pˈuj	peðˈyj	3
+LOUSE	Latin	pēduculum	peːdˈʊkʊɫʊ̃ː	poj	pˈuj	peˈuj	1
 STONE	Latin	petram	pˈɛtrãː	pera	pˈɛra	pˈera	1
 HAIR	Latin	pilum	pˈɪɫʊ̃ː	pèj	pˈɛj	pˈel	2
 PLAGUE	Latin	plāgam	pɫˈaːɡãː	piaga	pjˈaɡa	pjˈaɣa	1
@@ -130,15 +127,14 @@ FIST	Latin	pugnum	pˈʊŋnʊ̃ː	pugn	pˈyɲ	pˈuɲ	1
 WELL	Latin	puteum	pˈʊteʊ̃ː	poss	pˈus	pˈos	1
 FOUR	Latin	quattuor	kʷˈattuɔr	quatr	kwˈatr	kwˈatre	1
 WHO	Latin	quī	kʷˈiː	chi	kˈi	ʧˈi	1
-WHAT	Latin	quid	kʷˈɪd	che	kˈe	ʧˈe	1
-ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	rais~radis	rˈajz~radˈiz	raðˈiz	1
+WHAT	Latin	quid	kʷˈɪd	che	kˈe	ʧˈed	2
+ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	rais~radis	rˈajz~radˈiz	raˈiz	1
 KING	Latin	rēgem	rˈeːɡɛ̃ː	re~rèj	rˈɛ~rˈɛj	rˈej	1
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	regin-a	reʤˈiŋa	rˈejna	5
 WHEEL	Latin	rotam	rˈɔtãː	roa	rˈua	rˈøa	1
 ROUND	Latin	rotundum	rɔtˈʊndʊ̃ː	rotond	rutˈuŋd	rudˈuŋd	1
-RED	Latin	rubeum	rˈʊbeʊ̃ː	robi	rˈubi	rˈove	3
+RED	Latin	rubeum	rˈʊbeʊ̃ː	robi	rˈubi	rˈovje	4
 RED	Latin	russum	rˈʊssʊ̃ː	ross	rˈus	rˈos	1
-SAND	Latin	sabula	sˈabʊɫa	sabia	sˈabja	sˈavja	1
 SAUCE	Latin	salsam	sˈaɫsãː	sàussa	sˈawsa	sˈalsa	1
 HEALTH	Latin	salūtem	saɫˈuːtɛ̃ː	salute	salˈyte	salˈy	2
 KNOW	Latin	sapere	sˈapɛrɛ	savèj	savˈɛj	sˈavre	4

@@ -19,6 +19,8 @@ from histphon.test_reconstruction import Args, parse_ancestral_tree, run_test
 class ConceptJson(TypedDict):
     concept: str
     oldestEtymon: str
+    etymonOrth: str
+    etymonPhon: str
     hyp: str
     distance: int
 
@@ -101,19 +103,23 @@ def index_by_language(data: ReconstructionsJson) -> LanguageIndex:
     return index
 
 
-def _concept_forms(ancestor: AncestorJson) -> dict[tuple[str, str], str]:
-    forms: dict[tuple[str, str], str] = {}
-    for concept in ancestor['correct_concepts'] + ancestor['incorrect_concepts']:
-        forms[(concept['concept'], concept['oldestEtymon'])] = concept['hyp']
-    return forms
+def _concept_records(ancestor: AncestorJson) -> list[tuple]:
+    return sorted(
+        (concept['concept'], concept['oldestEtymon'], concept['etymonOrth'], concept['etymonPhon'], concept['hyp'])
+        for concept in ancestor['correct_concepts'] + ancestor['incorrect_concepts']
+    )
 
 
-def _concept_correctness(ancestor: AncestorJson) -> dict[tuple[str, str], bool]:
-    correctness: dict[tuple[str, str], bool] = {}
+def _concept_identity(concept: ConceptJson) -> tuple[str, str, str, str]:
+    return (concept['concept'], concept['oldestEtymon'], concept['etymonOrth'], concept['etymonPhon'])
+
+
+def _concept_correctness(ancestor: AncestorJson) -> dict[tuple[str, str, str, str], bool]:
+    correctness: dict[tuple[str, str, str, str], bool] = {}
     for concept in ancestor['correct_concepts']:
-        correctness[(concept['concept'], concept['oldestEtymon'])] = True
+        correctness[_concept_identity(concept)] = True
     for concept in ancestor['incorrect_concepts']:
-        correctness[(concept['concept'], concept['oldestEtymon'])] = False
+        correctness[_concept_identity(concept)] = False
     return correctness
 
 
@@ -122,18 +128,22 @@ def _language_unchanged(language: str, source_index: LanguageIndex, target_index
     target_scenarios = target_index.get(language, {})
     if set(source_scenarios) != set(target_scenarios):
         return False
-    return all(
-        _concept_forms(source_scenarios[name]) == _concept_forms(target_scenarios[name])
-        for name in source_scenarios
-    )
+    for name in source_scenarios:
+        source_ancestor = source_scenarios[name]
+        target_ancestor = target_scenarios[name]
+        if source_ancestor['accuracy'] != target_ancestor['accuracy']:
+            return False
+        if _concept_records(source_ancestor) != _concept_records(target_ancestor):
+            return False
+    return True
 
 
 def _closure_language_improved(language: str, source_index: LanguageIndex, target_index: LanguageIndex) -> bool:
     """True if every ancestor scenario for `language` strictly improves with no concept regression."""
     target_scenarios = target_index.get(language, {})
     source_scenarios = source_index.get(language, {})
-    if set(target_scenarios) - set(source_scenarios):
-        return False  # a scenario present in target is missing from source: can't confirm improvement
+    if not target_scenarios or set(source_scenarios) != set(target_scenarios):
+        return False
     for name, target_ancestor in target_scenarios.items():
         source_ancestor = source_scenarios[name]
         if source_ancestor['accuracy'] <= target_ancestor['accuracy']:

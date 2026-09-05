@@ -1,0 +1,75 @@
+import pytest
+from fastapi.testclient import TestClient
+
+from histphon.server import main
+from histphon.server.stage_status import DirectionStatusDto, StageStatusDto
+
+
+@pytest.fixture
+def client(monkeypatch):
+    monkeypatch.setenv('HISTPHON_VERSION', 'local')
+    return TestClient(main.app)
+
+
+ELIGIBLE_STATUS = StageStatusDto(
+    local_to_staged=DirectionStatusDto(eligible=True, reasons=[]),
+    staged_to_committed=DirectionStatusDto(eligible=True, reasons=[]),
+)
+INELIGIBLE_STATUS = StageStatusDto(
+    local_to_staged=DirectionStatusDto(eligible=False, reasons=['nope']),
+    staged_to_committed=DirectionStatusDto(eligible=False, reasons=['nope']),
+)
+
+
+def test_stage_status_rejects_non_local_instance(client, monkeypatch):
+    monkeypatch.setenv('HISTPHON_VERSION', 'staged')
+    response = client.get('/api/datasets/BaltoSlavic/lects/Czech/stage-status')
+    assert response.status_code == 403
+
+
+def test_stage_status_returns_computed_eligibility(client, monkeypatch):
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: ELIGIBLE_STATUS)
+    response = client.get('/api/datasets/BaltoSlavic/lects/Czech/stage-status')
+    assert response.status_code == 200
+    assert response.json()['local_to_staged']['eligible'] is True
+
+
+def test_stage_rejects_when_ineligible(client, monkeypatch):
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: INELIGIBLE_STATUS)
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/stage')
+    assert response.status_code == 409
+
+
+def test_stage_succeeds_when_eligible(client, monkeypatch):
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: ELIGIBLE_STATUS)
+    monkeypatch.setattr(main, 'get_descendant_closure', lambda tree, lect: {'Czech'})
+    monkeypatch.setattr(main, 'get_tips', lambda dataset: {'Czech': object()})
+    monkeypatch.setattr(main, 'resolve_rule_file_path', lambda lect, tips: '/fake/path.py')
+    calls = []
+    monkeypatch.setattr(main, 'stage_rule_change', lambda *args: calls.append(args))
+
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/stage')
+
+    assert response.status_code == 200
+    assert response.json() == {'accepted': True}
+    assert len(calls) == 1
+
+
+def test_commit_rejects_empty_message(client, monkeypatch):
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: ELIGIBLE_STATUS)
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/commit', json={'message': '   '})
+    assert response.status_code == 400
+
+
+def test_commit_succeeds_with_message(client, monkeypatch):
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: ELIGIBLE_STATUS)
+    monkeypatch.setattr(main, 'get_descendant_closure', lambda tree, lect: {'Czech'})
+    monkeypatch.setattr(main, 'get_tips', lambda dataset: {'Czech': object()})
+    monkeypatch.setattr(main, 'resolve_rule_file_path', lambda lect, tips: '/fake/path.py')
+    calls = []
+    monkeypatch.setattr(main, 'commit_rule_change', lambda *args: calls.append(args))
+
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/commit', json={'message': 'Improve Czech'})
+
+    assert response.status_code == 200
+    assert calls[0][-1] == 'Improve Czech'

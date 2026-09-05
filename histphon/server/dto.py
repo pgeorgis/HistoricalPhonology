@@ -66,3 +66,13 @@ class ReconstructionsDto:
 @dataclass(frozen=True)
 class StatusDto:
     context_hash: str
+
+
+@dataclass(frozen=True)
+class CommitRequestDto:
+    message: str
+
+
+@dataclass(frozen=True)
+class ActionAcceptedDto:
+    accepted: bool

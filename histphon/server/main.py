@@ -13,8 +13,11 @@ sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
+from histphon.server.config import require_local_version
+from histphon.server.dto import ActionAcceptedDto, CommitRequestDto, LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
+from histphon.server.git_ops import commit_rule_change, resolve_rule_file_path, stage_rule_change
 from histphon.server.mapper import map_raw_traces_to_dto
+from histphon.server.stage_status import StageStatusDto, compute_stage_status, get_descendant_closure, get_tips
 from histphon.server.utils import get_dataset_names, get_dataset_test_params, get_context_hash
 from histphon.test_reconstruction import run_test, Args
 
@@ -118,6 +121,46 @@ def run_reconstruction(
 def get_context_status(dataset: str) -> StatusDto:
     context_hash = get_context_hash(dataset)
     return StatusDto(context_hash=context_hash)
+
+
+@app.get("/datasets/{dataset}/lects/{lect}/stage-status", operation_id="getStageStatus")
+def get_stage_status(dataset: str, lect: str) -> StageStatusDto:
+    require_local_version()
+    return compute_stage_status(dataset, lect)
+
+
+@app.post("/datasets/{dataset}/lects/{lect}/stage", operation_id="stageLanguageChanges")
+def stage_language_changes(dataset: str, lect: str) -> ActionAcceptedDto:
+    require_local_version()
+    status = compute_stage_status(dataset, lect)
+    if not status.local_to_staged.eligible:
+        raise HTTPException(status_code=409, detail="; ".join(status.local_to_staged.reasons))
+
+    tree, _ = get_dataset_test_params(dataset)
+    closure = get_descendant_closure(tree, lect)
+    tips = get_tips(dataset)
+    rule_file = resolve_rule_file_path(lect, tips)
+    stage_rule_change(dataset, lect, closure, rule_file)
+    return ActionAcceptedDto(accepted=True)
+
+
+@app.post("/datasets/{dataset}/lects/{lect}/commit", operation_id="commitLanguageChanges")
+def commit_language_changes(dataset: str, lect: str, body: CommitRequestDto) -> ActionAcceptedDto:
+    require_local_version()
+    message = body.message.strip()
+    if not message:
+        raise HTTPException(status_code=400, detail="Commit message must not be empty.")
+
+    status = compute_stage_status(dataset, lect)
+    if not status.staged_to_committed.eligible:
+        raise HTTPException(status_code=409, detail="; ".join(status.staged_to_committed.reasons))
+
+    tree, _ = get_dataset_test_params(dataset)
+    closure = get_descendant_closure(tree, lect)
+    tips = get_tips(dataset)
+    rule_file = resolve_rule_file_path(lect, tips)
+    commit_rule_change(dataset, lect, closure, rule_file, message)
+    return ActionAcceptedDto(accepted=True)
 
 
 if __name__ == "__main__":

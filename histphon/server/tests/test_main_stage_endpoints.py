@@ -73,3 +73,39 @@ def test_commit_succeeds_with_message(client, monkeypatch):
 
     assert response.status_code == 200
     assert calls[0][-1] == 'Improve Czech'
+
+
+def test_stage_checks_local_to_staged_not_staged_to_committed(client, monkeypatch):
+    asymmetric_status = StageStatusDto(
+        local_to_staged=DirectionStatusDto(eligible=True, reasons=[]),
+        staged_to_committed=DirectionStatusDto(eligible=False, reasons=['not eligible for commit']),
+    )
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: asymmetric_status)
+    monkeypatch.setattr(main, 'get_descendant_closure', lambda tree, lect: {'Czech'})
+    monkeypatch.setattr(main, 'get_tips', lambda dataset: {'Czech': object()})
+    monkeypatch.setattr(main, 'resolve_rule_file_path', lambda lect, tips: '/fake/path.py')
+    monkeypatch.setattr(main, 'stage_rule_change', lambda *args: None)
+
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/stage')
+
+    # local_to_staged is eligible even though staged_to_committed is not — stage must succeed.
+    # If the route checked the wrong field, this would 409 instead.
+    assert response.status_code == 200
+
+
+def test_commit_checks_staged_to_committed_not_local_to_staged(client, monkeypatch):
+    inverted_status = StageStatusDto(
+        local_to_staged=DirectionStatusDto(eligible=False, reasons=['not eligible for stage']),
+        staged_to_committed=DirectionStatusDto(eligible=True, reasons=[]),
+    )
+    monkeypatch.setattr(main, 'compute_stage_status', lambda dataset, lect: inverted_status)
+    monkeypatch.setattr(main, 'get_descendant_closure', lambda tree, lect: {'Czech'})
+    monkeypatch.setattr(main, 'get_tips', lambda dataset: {'Czech': object()})
+    monkeypatch.setattr(main, 'resolve_rule_file_path', lambda lect, tips: '/fake/path.py')
+    monkeypatch.setattr(main, 'commit_rule_change', lambda *args: None)
+
+    response = client.post('/api/datasets/BaltoSlavic/lects/Czech/commit', json={'message': 'test'})
+
+    # staged_to_committed is eligible even though local_to_staged is not — commit must succeed.
+    # If the route checked the wrong field, this would 409 instead.
+    assert response.status_code == 200

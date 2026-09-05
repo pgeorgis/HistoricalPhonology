@@ -3,6 +3,7 @@ import datetime
 from typing import TypedDict
 
 import httpx
+from fastapi import HTTPException
 
 from histphon.reconstruction import Lect
 from histphon.server.config import get_peer_url
@@ -65,8 +66,8 @@ def get_tips(dataset: str) -> dict[str, Lect]:
 def get_descendant_closure(tree: dict, lect: str) -> set[str]:
     ancestor_keys, tips, _ = parse_ancestral_tree(tree)
     if lect not in tips:
-        raise ValueError(f"Lect '{lect}' not found in this dataset.")
-    return {lect} | ancestor_keys.get(lect, set())
+        raise HTTPException(status_code=404, detail=f"Lect '{lect}' not found in this dataset.")
+    return ({lect} | ancestor_keys.get(lect, set())) & set(tips)
 
 
 def _run_local_reconstruction(dataset: str) -> ReconstructionsJson:
@@ -82,7 +83,13 @@ def _run_local_reconstruction(dataset: str) -> ReconstructionsJson:
 
 def _fetch_peer_reconstruction(version: str, dataset: str) -> ReconstructionsJson:
     url = f"{get_peer_url(version)}/api/datasets/{dataset}/reconstruction"
-    response = httpx.get(url, timeout=180.0)
+    try:
+        response = httpx.get(url, timeout=180.0)
+    except httpx.TimeoutException:
+        raise HTTPException(
+            status_code=504,
+            detail=f"Timed out waiting for the '{version}' backend to finish reconstruction.",
+        )
     response.raise_for_status()
     return response.json()
 

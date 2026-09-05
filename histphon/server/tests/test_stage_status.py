@@ -1,4 +1,5 @@
 import pytest
+from fastapi import HTTPException
 
 from histphon.server import stage_status
 
@@ -47,8 +48,30 @@ class TestGetDescendantClosure:
 
     def test_unknown_lect_raises(self, monkeypatch):
         monkeypatch.setattr(stage_status, 'parse_ancestral_tree', lambda data: ({}, {}, {}))
-        with pytest.raises(ValueError):
+        with pytest.raises(HTTPException):
             stage_status.get_descendant_closure({}, 'Nonexistent')
+
+    def test_get_descendant_closure_only_returns_real_languages(self):
+        """
+        Regression test for a real bug the mocked tests above cannot catch: parse_ancestral_tree's
+        ancestor_keys[value] set is seeded from subtree/group dict keys (e.g. 'East Slavic',
+        'West Slavic', 'South Slavic' for Proto-Slavic in the BaltoSlavic dataset) before the
+        transitive tip labels are unioned in, so it can contain names that are not real tips.
+        get_descendant_closure must filter these out.
+        """
+        from histphon.server.utils import get_dataset_test_params
+
+        tree, _ = get_dataset_test_params('BaltoSlavic')
+        _, tips, _ = stage_status.parse_ancestral_tree(tree)
+
+        # Sanity-check the premise against the real tree: Proto-Slavic's raw ancestor_keys set
+        # does contain non-tip group names, which is exactly what get_descendant_closure must strip.
+        ancestor_keys, _, _ = stage_status.parse_ancestral_tree(tree)
+        assert ancestor_keys['Proto-Slavic'] - set(tips) == {'East Slavic', 'West Slavic', 'South Slavic'}
+
+        closure = stage_status.get_descendant_closure(tree, 'Proto-Slavic')
+        assert closure <= set(tips)
+        assert 'Proto-Slavic' in closure
 
 
 class TestEvaluateDirection:

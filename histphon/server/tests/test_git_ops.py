@@ -28,6 +28,16 @@ def _init_repo(path):
     subprocess.run(['git', 'config', 'user.name', 'Test'], cwd=path, check=True, capture_output=True)
 
 
+def _no_commits_exist(path):
+    # On a repo with zero commits, HEAD is unborn and `git log` exits non-zero
+    # rather than printing empty output, so that has to be treated as "no commits" too.
+    result = subprocess.run(
+        ['git', 'log', '--oneline'], cwd=path,
+        capture_output=True, text=True,
+    )
+    return result.returncode != 0 or result.stdout == ''
+
+
 def test_regenerate_and_stage_logs_runs_run_test_and_adds_result(tmp_path, monkeypatch):
     _init_repo(tmp_path)
     monkeypatch.setattr(git_ops, 'root_path', tmp_path)
@@ -75,13 +85,64 @@ def test_stage_rule_change_adds_rule_file(tmp_path, monkeypatch):
     assert 'rule.py' in staged
 
 
-def test_commit_rule_change_creates_a_commit(tmp_path, monkeypatch):
+def test_commit_rule_change_rejects_when_rule_file_not_yet_staged(tmp_path, monkeypatch):
     _init_repo(tmp_path)
     monkeypatch.setattr(git_ops, 'root_path', tmp_path)
-    monkeypatch.setattr(git_ops, 'regenerate_and_stage_logs', lambda dataset, closure: None)
+    monkeypatch.setattr(git_ops, 'datasets_path', tmp_path / 'datasets')
 
     rule_file = tmp_path / 'rule.py'
     rule_file.write_text('# rules')
+
+    with pytest.raises(HTTPException) as exc_info:
+        git_ops.commit_rule_change('BaltoSlavic', 'Czech', {'Czech'}, rule_file, 'Improve Czech rules')
+    assert exc_info.value.status_code == 409
+    assert _no_commits_exist(tmp_path)
+
+
+def test_commit_rule_change_rejects_when_local_drifted_after_staging(tmp_path, monkeypatch):
+    _init_repo(tmp_path)
+    monkeypatch.setattr(git_ops, 'root_path', tmp_path)
+    monkeypatch.setattr(git_ops, 'datasets_path', tmp_path / 'datasets')
+
+    rule_file = tmp_path / 'rule.py'
+    rule_file.write_text('# rules')
+    subprocess.run(['git', 'add', str(rule_file)], cwd=tmp_path, check=True, capture_output=True)
+    rule_file.write_text('# rules, edited after staging')
+
+    with pytest.raises(HTTPException) as exc_info:
+        git_ops.commit_rule_change('BaltoSlavic', 'Czech', {'Czech'}, rule_file, 'Improve Czech rules')
+    assert exc_info.value.status_code == 409
+    assert _no_commits_exist(tmp_path)
+
+
+def test_commit_rule_change_rejects_when_untracked_log_file_appears_after_staging(tmp_path, monkeypatch):
+    _init_repo(tmp_path)
+    monkeypatch.setattr(git_ops, 'root_path', tmp_path)
+    datasets_dir = tmp_path / 'datasets'
+    monkeypatch.setattr(git_ops, 'datasets_path', datasets_dir)
+
+    rule_file = tmp_path / 'rule.py'
+    rule_file.write_text('# rules')
+    subprocess.run(['git', 'add', str(rule_file)], cwd=tmp_path, check=True, capture_output=True)
+
+    log_dir = datasets_dir / 'BaltoSlavic' / 'test' / 'Czech'
+    log_dir.mkdir(parents=True)
+    (log_dir / 'some_new.log').write_text('unstaged log output')
+
+    with pytest.raises(HTTPException) as exc_info:
+        git_ops.commit_rule_change('BaltoSlavic', 'Czech', {'Czech'}, rule_file, 'Improve Czech rules')
+    assert exc_info.value.status_code == 409
+    assert _no_commits_exist(tmp_path)
+
+
+def test_commit_rule_change_succeeds_when_local_exactly_matches_staged(tmp_path, monkeypatch):
+    _init_repo(tmp_path)
+    monkeypatch.setattr(git_ops, 'root_path', tmp_path)
+    monkeypatch.setattr(git_ops, 'datasets_path', tmp_path / 'datasets')
+
+    rule_file = tmp_path / 'rule.py'
+    rule_file.write_text('# rules')
+    subprocess.run(['git', 'add', str(rule_file)], cwd=tmp_path, check=True, capture_output=True)
 
     git_ops.commit_rule_change('BaltoSlavic', 'Czech', {'Czech'}, rule_file, 'Improve Czech rules')
 
@@ -90,3 +151,9 @@ def test_commit_rule_change_creates_a_commit(tmp_path, monkeypatch):
         check=True, capture_output=True, text=True,
     ).stdout
     assert 'Improve Czech rules' in log
+
+    status = subprocess.run(
+        ['git', 'status', '--porcelain'], cwd=tmp_path,
+        check=True, capture_output=True, text=True,
+    ).stdout
+    assert status == ''

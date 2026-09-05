@@ -31,6 +31,11 @@ def resolve_rule_file_path(lect: str, tips: dict[str, Lect]) -> Path:
     return Path(source_file).resolve()
 
 
+def get_log_dirs(dataset: str, closure: set[str]) -> list[Path]:
+    dataset_test_dir = datasets_path / dataset / 'test'
+    return [dataset_test_dir / lect for lect in closure]
+
+
 def regenerate_and_stage_logs(dataset: str, closure: set[str]) -> None:
     tree, data_path = get_dataset_test_params(dataset)
     dataset_test_dir = datasets_path / dataset / 'test'
@@ -39,8 +44,7 @@ def regenerate_and_stage_logs(dataset: str, closure: set[str]) -> None:
         ancestral_tree=tree,
         outdir=str(dataset_test_dir),
     )
-    for lect in closure:
-        log_dir = dataset_test_dir / lect
+    for log_dir in get_log_dirs(dataset, closure):
         if log_dir.exists():
             run_git('add', str(log_dir))
 
@@ -50,6 +54,23 @@ def stage_rule_change(dataset: str, lect: str, closure: set[str], rule_file: Pat
     run_git('add', str(rule_file))
 
 
+def verify_local_matches_staged(dataset: str, closure: set[str], rule_file: Path) -> None:
+    paths = [str(rule_file)] + [str(log_dir) for log_dir in get_log_dirs(dataset, closure)]
+    result = subprocess.run(
+        ['git', '-C', str(root_path), 'status', '--porcelain', '--', *paths],
+        capture_output=True,
+        text=True,
+    )
+    if result.returncode != 0:
+        raise HTTPException(status_code=500, detail=f"git status failed: {result.stderr.strip()}")
+    drifted = [line for line in result.stdout.splitlines() if len(line) > 1 and line[1] != ' ']
+    if drifted:
+        raise HTTPException(
+            status_code=409,
+            detail="Local changes differ from what was staged. Stage again before committing.",
+        )
+
+
 def commit_rule_change(dataset: str, lect: str, closure: set[str], rule_file: Path, message: str) -> None:
-    stage_rule_change(dataset, lect, closure, rule_file)
+    verify_local_matches_staged(dataset, closure, rule_file)
     run_git('commit', '-m', message)

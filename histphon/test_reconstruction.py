@@ -1,8 +1,11 @@
 import argparse
+import dataclasses
 import logging
 import os
 import re
+import sys
 from collections import defaultdict
+from enum import Enum
 from typing import Iterable
 
 import editdistance
@@ -15,6 +18,7 @@ from histphon.utils import match_dicts_from_list, strip_ch
 from phonUtils.phonUtils.ipaTools import normalize_ipa_ch
 from phonUtils.phonUtils.segment import segment_ipa, segment_is_vowel
 
+sys.stdout.reconfigure(encoding='utf-8')
 logger = logging.getLogger(__name__)
 
 
@@ -81,7 +85,7 @@ class ReconstructionFile:
     def load(self, input_file, ancestors, sep='\t'):
         # Load into list of lines
         contents = []
-        with open(input_file, 'r') as f:
+        with open(input_file, 'r', encoding='utf-8') as f:
             contents.extend([strip_ch(l.strip(), ['\ufeff']) for l in f.readlines()])
 
         # Designate header and identify indices of concept, part of speech, morphology, and ancestral variety columns
@@ -150,8 +154,9 @@ class ReconstructionFile:
     def test(self, tips, log_outdir=None, **kwargs):
         if log_outdir is None:
             log_outdir = os.path.join(os.path.dirname(self.file), 'test')
+        results = {}
         for lect_name, lect in tips.items():
-            test_forms(
+            lect_results = test_forms(
                 lect_name,
                 lect,
                 test_data=self.content,
@@ -159,6 +164,8 @@ class ReconstructionFile:
                 log_outdir=log_outdir,
                 **kwargs
             )
+            results[lect_name] = lect_results
+        return results
 
 
 def test_forms(lect_name,
@@ -170,18 +177,21 @@ def test_forms(lect_name,
                trace_only_simplest_alternative=False,
                warn_unused=False,
                list_incorrect=True,
-               dist_func=levenshtein_distance
+               dist_func=levenshtein_distance,
+               log_to_file=True,
                ):
     lect_label = re.sub(' ', '', lect_name)
-    lect_log_outdir = os.path.join(log_outdir, lect_label)
-    os.makedirs(lect_log_outdir, exist_ok=True)
+    if log_to_file:
+        lect_log_outdir = os.path.join(log_outdir, lect_label)
+        os.makedirs(lect_log_outdir, exist_ok=True)
     n_ancestors = len(ancestors)               
     ref_langs = set(l for entry in test_data for l in test_data[entry])
     if lect_name not in ref_langs:
         logger.warning(f'No references found for {lect_name}! Skipping.')
-        return
+        return {}
 
     incorrect_list = []
+    test_results = {}
     for ancestor in ancestors:
         correct = []
         correct_from_ancestor = defaultdict(lambda: defaultdict(lambda: []))
@@ -192,7 +202,7 @@ def test_forms(lect_name,
         consonants = set()
         vowels = set()
         ancestor_data = {
-            (ancestor_i, etymonOrth, etymonPhon, oldestEtymon, properties): value for 
+            (ancestor_i, etymonOrth, etymonPhon, oldestEtymon, properties): value for
             (ancestor_i, etymonOrth, etymonPhon, oldestEtymon, properties), value in test_data.items() if ancestor_i == ancestor
         }
         for key, data in ancestor_data.items():
@@ -226,6 +236,7 @@ def test_forms(lect_name,
                         "ancestor": ancestor,
                         "etymonOrth": etymonOrth,
                         "etymonPhon": etymonPhon,
+                        "oldestEtymon": oldestEtymon,
                         "reflex": reflex,
                         "refs": refs,
                         "nChanges": nChanges,
@@ -242,6 +253,7 @@ def test_forms(lect_name,
                             "ancestor": ancestor,
                             "etymonOrth": etymonOrth,
                             "etymonPhon": etymonPhon,
+                            "oldestEtymon": oldestEtymon,
                             "reflex": reflex,
                             "refs": refs,
                             "dist": dist,
@@ -286,6 +298,16 @@ def test_forms(lect_name,
             avg_changes = sum(changes) / len(changes)
         except  ZeroDivisionError:
             avg_changes = 0
+        test_results[ancestor] = {
+            'summary': {
+                'accuracy': accuracy,
+                'n_correct': n_correct,
+                'total': total,
+                'avg_changes': avg_changes,
+            },
+            'incorrect': [],
+            'correct': [],
+        }
         summary = f'{ancestor} > {lect_name}: {round(accuracy, 1)}% [{n_correct}/{total}]'
         logger.info(summary)
         avg_changes = f'Average {round(avg_changes, 1)} innovations'
@@ -312,7 +334,20 @@ def test_forms(lect_name,
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: */{hyp}/ - /{ALT_FORM_SEP_CH.join(phonRefs)}/ <{ALT_FORM_SEP_CH.join(orthRefs)}>{loanword_annotation}[-{dist}]'
-            trace = reflex.trace_changes()
+            trace, changes_by_stage = reflex.trace_changes()
+            test_results[ancestor]['incorrect'].append({
+                'concept': concept,
+                'etymonPhon': etymonPhon,
+                'etymonOrth': etymonOrth,
+                'oldestEtymon': entry["oldestEtymon"],
+                'hyp': hyp,
+                'phonRefs': list(phonRefs),
+                'orthRefs': orthRefs,
+                'distance': dist,
+                'loanword': entry.get("loanword", False),
+                'stages': changes_by_stage,
+                'changes': reflex.n_changes,
+            })
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
             list_form = "\t".join([
@@ -363,7 +398,19 @@ def test_forms(lect_name,
             line1 = f'<{ancestor} "{concept}": /{etymonPhon}/ <{etymonOrth}>'
             loanword_annotation = " [LOANWORD] " if entry.get("loanword") else " "
             line2 = f'\t>{lect_name}: /{hyp}/ <{orthRef}>{loanword_annotation}({reflex.n_changes} changes)'
-            trace = reflex.trace_changes()
+            trace, changes_by_stage = reflex.trace_changes()
+            test_results[ancestor]['correct'].append({
+                'concept': concept,
+                'etymonPhon': etymonPhon,
+                'etymonOrth': etymonOrth,
+                'oldestEtymon': entry["oldestEtymon"],
+                'hyp': hyp,
+                'orthRefs': [orthRef],
+                'phonRefs': list(phonRefs),
+                'stages': changes_by_stage,
+                'changes': reflex.n_changes,
+                'loanword': entry.get("loanword", False),
+            })
             trace_str = line1 + '\n' + line2 + '\n' + trace
             traces[ancestor][(etymonPhon, concept.lower(), hyp)] = trace_str
 
@@ -380,6 +427,8 @@ def test_forms(lect_name,
                     logger.warning(f'Transform "{rule}" is not used by any word form.')
 
         # Write traces to log files
+        if not log_to_file:
+            continue
         for ancestor in traces:
             if len(traces[ancestor]) == 0:
                 continue
@@ -389,14 +438,16 @@ def test_forms(lect_name,
             trace_str = "\n\n".join([traces_from_ancestor[key] for key in sorted_trace_keys])
             log_content = "\n\n".join([header, trace_str])
             log_file = os.path.join(lect_log_outdir, f'{lect_label}_from_{ancestor_label}.log')
-            with open(log_file, 'w') as f:
+            with open(log_file, 'w', encoding='utf-8') as f:
                 f.write(log_content)
-        
+
+    if not log_to_file:
+        return test_results
     if list_incorrect:
         # Assemble a file containing a list of incorrectly derived forms
         incorrect_list_file = os.path.join(lect_log_outdir, "incorrect_forms.tsv")
         incorrect_list_content = "\n".join(incorrect_list)
-        with open(incorrect_list_file, "w") as f:
+        with open(incorrect_list_file, "w", encoding='utf-8') as f:
             f.write("\t".join([
                 "concept",
                 "ancestor",
@@ -408,9 +459,30 @@ def test_forms(lect_name,
                 "distance",
             ]))
             f.write(f"\n{incorrect_list_content}")
+    return test_results
 
 
-def parse_args(default_file):
+class Do(Enum):
+    TEST = 'test'
+    GENERATE = 'generate'
+
+
+@dataclasses.dataclass
+class Args:
+    langs: list[str] | None = None
+    group: str | None = None
+    file: str = ''
+    ancestor: str | None = None
+    words: list[str] | None = None
+    do: Do = 'test'
+    exclude_irregular: bool = False
+    exclude_loanwords: bool = False
+    warn_unused: bool = False
+    sep: str = ','
+    log_to_file: bool = True
+
+
+def parse_args(default_file) -> Args:
     parser = argparse.ArgumentParser()
     parser.add_argument('-l','--langs', default=None, nargs='+', help='Daughter languages to reconstruct')
     parser.add_argument('-g','--group', default=None, nargs='+', help='Subgroup of daughter languages to reconstruct')
@@ -422,11 +494,12 @@ def parse_args(default_file):
     parser.add_argument('--exclude_loanwords', action='store_true', dest='exclude_loanwords', help='Exclude known loanwords from tests')
     parser.add_argument('--warn_unused', action='store_true', dest='warn_unused', help='Prints warning about unused transforms that do not affect any reflexes')
     parser.add_argument('--sep', default=',', help='Deliminator character for parsing input file')
+    parser.add_argument('--log_to_file', default=True, action='store_true', dest='log_to_file', help='Log to file')
     parser.set_defaults(warn_unused=False, exclude_irregular=False, exclude_loanwords=False)
     args = parser.parse_args()
     return args
 
-def get_lects(args, ancestral_tree):
+def get_lects(args: Args, ancestral_tree):
     ancestors, tips, groups = parse_ancestral_tree(ancestral_tree)
     if args.group is not None:
         filtered_groups = {
@@ -518,13 +591,13 @@ def derive_forms(args, ancestral_tree):
             l1 = f'{ancestor_label} /{word}/'
             l2 = f'\t>{lect_label}: /{reflex.form}/ ({reflex.n_changes} changes)'
             s += '\n\n' + l1 + '\n' + l2
-            changes = reflex.trace_changes()
+            changes, _ = reflex.trace_changes()
             s += '\n' + changes
             print(s)
         print('\n')
     exit()
 
-def run_test(args, ancestral_tree, outdir="", properties: Iterable = None):
+def run_test(args: Args, ancestral_tree, outdir="", properties: Iterable = None):
     if args.words is not None:
         derive_forms(args, ancestral_tree)
 
@@ -538,10 +611,11 @@ def run_test(args, ancestral_tree, outdir="", properties: Iterable = None):
             exclude_loanwords=args.exclude_loanwords,
             properties=properties,
         )
-        reconstruction_file.test(
+        return reconstruction_file.test(
             tips,
             warn_unused=args.warn_unused,
             log_outdir=outdir,
+            log_to_file=args.log_to_file,
         )
 
     else:

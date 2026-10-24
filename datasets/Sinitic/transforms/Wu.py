@@ -1,4 +1,4 @@
-from transforms.EarlySinitic import LateMiddleChinese
+from datasets.Sinitic.transforms.EarlySinitic import LateMiddleChinese
 
 from histphon.reconstruction import Lect
 

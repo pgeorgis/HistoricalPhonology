@@ -106,7 +106,7 @@ class Lect:
                 macrolect_stages = {stage.macrolect.name: stage for stage, _, _ in components if stage.macrolect}
                 if start_from in macrolect_stages:
                     # Replace start_from with macrolect name if this is found instead
-                    start_from = macrolect_stages[start_from].name       
+                    start_from = macrolect_stages[start_from].name
                 else:
                     # If starting point lect is not listed as one of the stages
                     # assume all stages are to be used and default to no explicit starting point
@@ -250,8 +250,8 @@ class Reflex:
                 self.n_changes -= 1
             else:
                 self.transforms[self.n_changes] = description, last_starting_form, new_form
-        
-        # Add new form, resolve illegal sequences, and apply rules 
+
+        # Add new form, resolve illegal sequences, and apply rules
         if new_form != self.form:
             self.forms.append(new_form)
             self.form = new_form
@@ -586,7 +586,7 @@ class Reflex:
                     **kwargs
                 )
         if recursive is False:
-            self.apply_rules(recursive=True)            
+            self.apply_rules(recursive=True)
 
     def add_illegal_sequence(self, pattern, repl, description, immediate=True):
         if immediate:
@@ -617,16 +617,21 @@ class Reflex:
 
     def trace_changes(self):
         changes = [f'{self.starting_form}\t\tEtymon']
+        changes_by_stage = {}
         stage_counter = 1
+        last_stage = None
         for idx, (description, old_form, new_form) in self.transforms.items():
             if idx in self.stage_indices:
                 stage = self.stage_indices[idx]
+                last_stage = stage
                 changes.append(f'STAGE {stage_counter}: {stage.upper()}')
+                changes_by_stage[stage] = []
                 stage_counter += 1
             changes.append(f'{old_form} > {new_form}\t{description}')
+            changes_by_stage[last_stage].append({'old': old_form, 'new': new_form, 'description': description})
         changes.append(f'{self.form}\t\tFinal form')
         changes = '\n'.join(changes)
-        return changes
+        return changes, changes_by_stage
 
     def used_transforms(self):
         """Returns a list of sound change/transformation descriptions that affect the outcome of the word form"""

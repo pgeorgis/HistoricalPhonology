@@ -1,13 +1,13 @@
 import re
 
-from transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
+from datasets.BaltoSlavic.transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
                                     NEOACUTE_ACCENT, SHORT_ACCENT,
                                     CommonSlavic,
                                     SlavicFinalObstruentDevoicing,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation, yerLoss)
-from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
-from transforms.regions import (NorthSlavic, Pannonia, Poland, Pomerania,
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
+from datasets.BaltoSlavic.transforms.regions import (NorthSlavic, Pannonia, Poland, Pomerania,
                                 Sorbia, WestSlavic)
 
 from histphon.constants import (ADJECTIVE_TAG, AFFRICATES, CONSONANTS,
@@ -163,7 +163,7 @@ def toProtoCzechSlovak(word: Reflex, **kwargs) -> Reflex:
     # /ɡ/ > /ɣ/ > /ɦ/
     word.sub('ɡʲ?', 'ɣ', description='/ɡ/ > /ɣ/')
     word.sub('ɣ', 'ɦ', description='/ɣ/ > /ɦ/')
-    
+
     # /sʧ, ʃʧ/ > /stʲ, ʃtʲ/
     # e.g. CZ <štěstí>, SK <šťastie>
     # uncertain whether it occurs together or separately in each
@@ -300,7 +300,7 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
                 r'\1\2ː',
                 exception=['̆[̂̌]?ː', 'ː̆'],
                 description='Second syllable of neo-acute accented trisyllabic words lengthened'
-            )
+)
             
     # Circumflex and short accented vowels shortened
     if word.accent in (CIRCUMFLEX_ACCENT, SHORT_ACCENT):
@@ -332,7 +332,6 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
 
     # /ɨ/ > /i/
     word.sub('ɨ', 'i', description='/ɨ/ > /i/')
-
     # Pitch accent becomes stress accent
     word.sub(rf"((([{VOWELS}]̃?([{VOWELS}]̯)?)|.̩)ː?)[̂̌]", r"ˈ\1", description='Pitch accent becomes stress accent')
     # Stress fixed on first syllable
@@ -421,7 +420,7 @@ def toCzech(word: Reflex, **kwargs) -> Reflex:
     word.sub('(?<=[ʎʃʒɲʦʲ])a$', 'ɛ', description='Final /a/ > /ɛ/ after palatal consonants')
 
     word.set_stage('Modern Czech')
-    
+
     # /ʧs/ > /ʦ/
     word.sub('ʧs', 'ʦ')
 
@@ -559,7 +558,7 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
 
     # /l/ > /ɫ/
     word.sub('l', 'ɫ', description='/l/ darkening')
-    
+
     # /n/ > /ŋ/ before velars
     word.sub('n(?=[kɡx])', 'ŋ', description='/n/ > /ŋ/ before velars')
 
@@ -584,10 +583,10 @@ def toSlovak(word: Reflex, **kwargs) -> Reflex:
 
 def toPannonianRusyn(word: Reflex, **kwargs) -> Reflex:
     word.set_stage("Pannonian Rusyn")
-    
+
     # Loss of vowel length distinctions
     word.sub('ː', '', description='Loss of vowel length distinctions')
-    
+
     # Loanwords from Old Ruthenian / Carpathian Rusyn
     from datasets.BaltoSlavic.transforms.EastSlavic import CarpathianRusyn
     word = word.loan_from(
@@ -614,7 +613,7 @@ def toPannonianRusyn(word: Reflex, **kwargs) -> Reflex:
 
     # /ʧ/ > /ʃ/ before plosives
     word.sub(r'ʧ(?=[pbtkcɟdɡ])', 'ʃ', description='/ʧ/ > /ʃ/ before plosives')
-    
+
     # Syllabic /ɫ̩/ > /ɫu/
     word.sub(r'(ˈ)?ɫ̩', r'ɫ\1u', description='Syllabic /ɫ̩/ > /ɫu/')
     # Syllabic /r̩/ > /rɛ~ɛr/
@@ -624,16 +623,16 @@ def toPannonianRusyn(word: Reflex, **kwargs) -> Reflex:
         description='Syllabic /r̩/ > /rɛ~ɛr/'
     )
     word.sub(r'(ˈ)?r̩', r'r\1ɛ', description='Syllabic /r̩/ > /rɛ/')
-    
+
     # /ɪ̯ɛ/ > /i/
     word.sub(r'ɪ̯(ˈ)?ɛ', r'\1i', description='/ɪ̯ɛ/ > /i/')
-    
+
     # /ʋ/ > /w/ in syllable coda
     word.sub_syl('ʋ$', 'w', description='/ʋ/ > /w/ in syllable coda')
-    
+
     # /æ/ merged with /ɛ/
     word.sub('æ', 'ɛ', description='/æ/ merged with /ɛ/')
-    
+
     return word
 
 
@@ -739,7 +738,7 @@ def toSorbian(word: Reflex, **kwargs) -> Reflex:
     # Vowel denasalization
     word.sub('æ̃', 'ɛ', description='Vowel denasalization: /æ̃/ > /ɛ/')
     word.sub('õː?', 'u', description='Vowel denasalization: /õ/ > /u/')
-    
+
     # Long /ɛː/ > /i̯e/
     word.sub('ɛː', 'i̯e', description='Long /ɛː/ > /i̯e/')
 
@@ -814,7 +813,7 @@ def toSorbian(word: Reflex, **kwargs) -> Reflex:
 
     # Loss of vowel length distinctions
     word.sub('ː', '', description='Loss of vowel length distinctions')
-    
+
     # /e, o/ merge with /ɛ, ɔ/ in unstressed syllables
     word.multisub(
         patterns=['(?<!ˈ)e', '(?<!ˈ)o'],
@@ -831,7 +830,7 @@ def toUpperSorbian(word: Reflex, **kwargs) -> Reflex:
 
     # Palatalized /lʲ, ʎ/ > /l/
     word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
-    
+
     # /r̝̊/ > /ʃ/
     word.sub('r̝̊', 'ʃ')
 
@@ -863,7 +862,7 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
 
     # Palatalized /lʲ, ʎ/ > /l/
     word.sub('lʲ|ʎ', 'l', description='Palatalized /lʲ/ > /l/')
-    
+
     # /r̝/ > /ɕ/
     word.sub('r̝̊', 'ɕ')
 
@@ -882,10 +881,10 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
         exception=['ɕɕ', 'ʑʑ'],
         description='/ʨ, ʥ/ merged with /ɕ, ʑ/'
     )
-    
+
     # /ʃʧ/ > /ɕʨ/
     word.sub('ʃʧ', 'ɕʨ')
-    
+
     # /ʧ/ > /ʦ/
     word.sub('ʧ', 'ʦ')
 
@@ -895,7 +894,7 @@ def toLowerSorbian(word: Reflex, **kwargs) -> Reflex:
         repls=['ʈ͡ʂ', 'ʂ', 'ʐ'],
         description='/ʧ, ʃ, ʒ/ > /ʈ͡ʂ, ʂ, ʐ/'
     )
-    
+
     # /i/ > /ɨ/ after hard consonants
     word.sub(r'((ʈ͡ʂ|[ʂʐʦ])ˈ?)i', r'\1ɨ', description='/i/ > /ɨ/ after hard consonants')
     # /e/ > /ɛ/ after hard consonants
@@ -1028,7 +1027,7 @@ def toLechitic(word: Reflex, **kwargs) -> Reflex:
     # Though both result in /e/, front yer palatalizes preceding consonant while back yer does not
     word.transform(TransformYers, strong_back='e', strong_front='e', description='Strong yers /ĭ, ŭ/ > /e/')
 
-    # Schwa from yer-sonorant diphthongs vocalizes (and metathesizes, depending on context) 
+    # Schwa from yer-sonorant diphthongs vocalizes (and metathesizes, depending on context)
     word.sub(r'([pbvfm]ˈ?)ə[ɫl]ʲ?', r'\1oɫ', description='Pəɫ > Poɫ')
     word.sub(r'([pbvfm]ˈ?)ɐ[ɫl]ʲ?', r'\1ɛɫ', description='Pɐɫ > Pɛɫ')
     word.sub(r'([tdʦʣszʃʒ])(ˈ?)ə[ɫl]ʲ?', r'\1ɫ\2uː', description='Təɫ > Tɫuː')
@@ -1065,7 +1064,7 @@ def toLechitic(word: Reflex, **kwargs) -> Reflex:
         patterns=[
             r'([ptkf]ʲ?)ʐ(?!̊)',
             r'([ptkfsʃx]ʲ?)v(ʲ?)'
-        ], 
+        ],
         repls=[
             r'\1ʐ̊',
             r'\1f\2',
@@ -1233,12 +1232,12 @@ def toSilesian(word: Reflex, **kwargs) -> Reflex:
     word.sub('ɒ', 'ɔ', description='/ɒ/ > /ɔ/')
     # /e/ merged with /ɛ/
     word.sub('e', 'ɛ', description='/e/ merged with /ɛ/')
-    
+
     # Long /ãː/ > /õː/
     word.sub('ãː', 'õː', description='Long /ãː/ > /õː/')
     # Short /ã/ > /ɛ̃/, except word-finally
     word.sub('ã(?!$)', 'ɛ̃', description='Non-final short /ã/ > /ɛ̃/')
-    
+
     # Loss of vowel length
     word.sub('ː', '', description='Loss of vowel length distinctions')
 
@@ -1332,7 +1331,7 @@ def toKashubian(word: Reflex, **kwargs) -> Reflex:
     # Short /e, o/ > /ɛ, ɔ/
     word.sub(r'e', r'ɛ', description='/e/ > /ɛ/')
     word.sub(r'o(?![ː̃])', 'ɔ', description='Short /o/ > /ɔ/')
-    
+
     # /ɔ/ diphthongizes to /u̯ɛ/ in open syllables
     # Blocked by preceding coronals and /j/
     word.sub_syl(

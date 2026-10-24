@@ -3,20 +3,20 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
-from transforms.IberoRomance.AsturLeonese import Asturian, Mirandese
-from transforms.IberoRomance.Castilian import OldCastilian, ModernCastilianSpanish
-from transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
-from transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, StandardParisianFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
-from transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
-from transforms.GalloRomance.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
-from transforms.ItaloDalmatian.CentralItaloRomance import Italian, Corsican, Gallurese, Sassarese
-from transforms.ItaloDalmatian.SouthernItaloRomance import Neapolitan, Sicilian
-from transforms.ItaloDalmatian.Dalmatian import Dalmatian
-from transforms.ItaloWesternRomance import Venetian, Bellunese
-from transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
-from transforms.Sardinian import Nuorese, Logudorese, Campidanese
-from transforms.EarlyRomance import Latin
+from datasets.Romance.transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
+from datasets.Romance.transforms.IberoRomance.AsturLeonese import Asturian, Mirandese
+from datasets.Romance.transforms.IberoRomance.Castilian import OldCastilian, ModernCastilianSpanish
+from datasets.Romance.transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
+from datasets.Romance.transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, StandardParisianFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
+from datasets.Romance.transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
+from datasets.Romance.transforms.GalloRomance.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
+from datasets.Romance.transforms.ItaloDalmatian.CentralItaloRomance import Italian, Corsican, Gallurese, Sassarese
+from datasets.Romance.transforms.ItaloDalmatian.SouthernItaloRomance import Neapolitan, Sicilian
+from datasets.Romance.transforms.ItaloDalmatian.Dalmatian import Dalmatian
+from datasets.Romance.transforms.ItaloWesternRomance import Venetian, Bellunese
+from datasets.Romance.transforms.EasternRomance import Romanian, IstroRomanian, MeglenoRomanian, Aromanian
+from datasets.Romance.transforms.Sardinian import Nuorese, Logudorese, Campidanese
+from datasets.Romance.transforms.EarlyRomance import Latin
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 

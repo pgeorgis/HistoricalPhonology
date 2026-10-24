@@ -1,7 +1,7 @@
 import re
 
-from transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
-from transforms.regions import NorthSlavic, Poland, Sorbia, WestSlavic
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import ProtoBaltoSlavic
+from datasets.BaltoSlavic.transforms.regions import NorthSlavic, Poland, Sorbia, WestSlavic
 
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, NOUN_TAG,
                                 NUMERAL_TAG, VOICED_CONSONANTS, VOWELS)

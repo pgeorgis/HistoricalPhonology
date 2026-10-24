@@ -1,5 +1,5 @@
-from transforms.EarlySinitic import LateMiddleChinese
-from transforms.regions import Beijing, Sichuan
+from datasets.Sinitic.transforms.EarlySinitic import LateMiddleChinese
+from datasets.Sinitic.transforms.regions import Beijing, Sichuan
 
 from histphon.constants import TONEMES, VOWELS
 from histphon.reconstruction import Dialect, Lect

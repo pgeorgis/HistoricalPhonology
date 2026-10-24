@@ -1,12 +1,12 @@
 import re
 
-from transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
+from datasets.BaltoSlavic.transforms.EarlySlavic import (ACUTE_ACCENT, CIRCUMFLEX_ACCENT,
                                     NEOACUTE_ACCENT, NEOCIRCUMFLEX_ACCENT,
                                     SHORT_ACCENT, CommonSlavic, HavliksLaw,
                                     SlavicFinalObstruentDevoicing,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation, yerLoss)
-from transforms.regions import (Bulgaria, Croatia, Macedonia, NorthwestCroatia,
+from datasets.BaltoSlavic.transforms.regions import (Bulgaria, Croatia, Macedonia, NorthwestCroatia,
                                 Serbia, Slovenia)
 
 from histphon.constants import (ADJECTIVE_TAG, CONSONANTS, DEFINITE_TAG,
@@ -135,7 +135,7 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
 
     # Stressed /ɑ/ > /æ/ after palatalized consonants
     word.sub(r'ʲˈɑ', r'ʲˈæ', description='Stressed /ɑ/ > /æ/ after palatalized consonants')
-    
+
     # Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/
     word.multisub(
         patterns=[
@@ -147,14 +147,14 @@ def toSoutheastSlavic(word: Reflex, **kwargs) -> Reflex:
         repls=['ʲ', '', '', r'\1t'],
         description='Palatalization lost except on /tʲ, dʲ, nʲ, lʲ, rʲ/ before back vowels'
     )
-    
+
     word.set_stage("Old Church Slavonic / Old Bulgarian")
 
     # Yer + liquid becomes syllabic liquid
-    word.sub(r'[iu]̆([lɫr])', r'\1̩', description='Yer + liquid becomes syllabic liquid') 
+    word.sub(r'[iu]̆([lɫr])', r'\1̩', description='Yer + liquid becomes syllabic liquid')
     # Syllabification of /r, l/ between consonants, or after a consonant word finally
     word.set_rule(patterns=[rf'([^{VOWELS}̃ː̀́̂̌̆])([lɫr])(ʲ)?(?=$|[^ˈ{VOWELS}̃ːʲ̩̝])'], repls=[r'\1\2̩'], description='Syllabification of /r, l/')
-    
+
     # Reamining strong yers /ĭ, ŭ/ > /ɪ, ʊ/
     # type='ALL' because weak yers were already lost
     word.transform(TransformYers, strong_back='ʊ', strong_front='ɪ', type='ALL', description='Strong yers /ĭ, ŭ/ > /ɪ, ʊ/')
@@ -254,7 +254,7 @@ def toBulgarian(word: Reflex, **kwargs) -> Reflex:
         patterns=['ɪ', 'ʊ'],
         repls=['ɛ', 'ɤ'],
         description='Strong yer reflexes /ɪ, ʊ/ > /ɛ, ɤ/'
-    )
+)
     # /ʣ/ > /z/
     word.sub('ʣ', 'z')
 
@@ -424,12 +424,12 @@ def developNeoCircumflex(word: Reflex) -> Reflex:
     if word.matches(r"̌ː?.+?ː"):
         word.accent = NEOCIRCUMFLEX_ACCENT
         word.sub(r"̌ː?", "̂ː", description='(Neo)acute accents become long falling "neo-circumflex" accent preceding long stem vowels')
-    
+
         # Following long vowel was then shortened, and previous syllable received compensatory lengthening
         word.sub(r"(̂ː.+?)ː", r'\1', description='Long vowels following neo-circumflex accented syllables are shortened')
-        
+
         return word
-    
+
     # - before non-final weak yer in next syllable
     if word.matches(rf"([{VOWELS}̩])̌ː?[^{VOWELS}]*[iu]̆(?!$)"):
         # Identify the index of the first weak yer following the accented vowel
@@ -445,10 +445,10 @@ def developNeoCircumflex(word: Reflex) -> Reflex:
             segment = segments[idx]
             if re.search(fr"[{VOWELS}̩]", segment):
                 return word
-        
+
         word.accent = NEOCIRCUMFLEX_ACCENT
         word.sub(r"̌ː?", "̂ː", description='(Neo)acute accents become long falling "neo-circumflex" accent preceding non-final weak yers in following syllable')
-    
+
     return word
 
 
@@ -556,7 +556,7 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
     word.sub('c', 'ʧ')
     # /ɟ/ > /j/
     word.sub('ɟ', 'j')
-    
+
     # Syllabic /r̩, l̩/ > /ər, əl/
     word.multisub(
         patterns=[r'r̩([̀́̂̌]?)', r'l̩([̀́̂̌]?)'],
@@ -569,14 +569,14 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
     word.sub(r'ẽ([̀́̂̌])?', r'e\1', description='Vowel denasalization: /ẽ/ > /e/')
 
     # Slovene "progressive accent shift":
-    # - word-initial falling tone (short or circumflex) shifted one syllable to the right e.g. *sě̑no / prȍso > *sěnȏ / prosȏ 
+    # - word-initial falling tone (short or circumflex) shifted one syllable to the right e.g. *sě̑no / prȍso > *sěnȏ / prosȏ
     # - previously accented syllable became short, while the newly accented syllable was lengthened and received a falling intonation
     # - in monosyllables (whether due to loss of a yer or original), the rightward shift was blocked and the falling accent was lengthened without movement
     # As a result of these shifts, the distinction between short and circumflex accent was eliminated entirely in Slovene, with all falling accents being automatically long.
     if word.accent in (SHORT_ACCENT, CIRCUMFLEX_ACCENT): # falling pitch
         word.sub_nsyl(
             rf"(^[^{VOWELS}]*[{VOWELS}]̆?)̂ː?([^{VOWELS}]+[{VOWELS}])ː?",
-            r"\1\2̂ː", 
+            r"\1\2̂ː",
             n_syl=2,
             op='=',
             exception=[r'əː?[̂̌]'],
@@ -585,7 +585,7 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
         word.sub_nsyl(r"̂ː?", "̂ː", n_syl=1, op='=', description='Monosyllabic short/circumflex-accented words are lengthened')
     word.sub(r'ə([̂̌́̀])ː', r'a\1ː', description='/əː/ > /aː/')
 
-    # Shift from final short vowel (old acute or short neoacute) 
+    # Shift from final short vowel (old acute or short neoacute)
     # to the unstressed long vowel before it, e. g. *svě̄t́à → *svě́t́a (now svẹ̑ča)
     # Following syllable stayed short and the preceding syllable became long rising
     if word.accent in (ACUTE_ACCENT, NEOACUTE_ACCENT, SHORT_ACCENT):
@@ -646,17 +646,17 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
         repls=[r'\1\2ɔ', r'\1\2ɛ'],
         description='Unstressed /ɛ, e, ɔ, o/ neutralize to /ɛ, ɔ/ in posttonic syllables'
     )
-    
+
 
     # Loss of vowel length distinction in unaccented syllables
     word.set_rule(
-        patterns=['(?<![̀́̂̌])ː'], 
+        patterns=['(?<![̀́̂̌])ː'],
         repls=[''],
         description='Loss of vowel length distinction in unaccented syllables'
     )
     # All non-final accented syllables lengthen
     word.set_rule(
-        patterns=[rf"([{VOWELS}][̂̌́̀])ː?(?=.*[{VOWELS}̩])"], 
+        patterns=[rf"([{VOWELS}][̂̌́̀])ː?(?=.*[{VOWELS}̩])"],
         repls=[r'\1ː'],
         exception=['ə[̂̌́̀]?ː'],
         description='All non-final accented syllables lengthen'
@@ -694,7 +694,7 @@ def toSlovenian(word: Reflex, **kwargs) -> Reflex:
         patterns=['(ɲ|nʲ)(?=$)', 'ɲ|nʲ', '(?<=^)ʎ|lʲ', '(ʎ|lʲ)(?=$)', 'ʎ|lʲ'],
         repls=['n', 'nj', 'l', 'l', 'lj'],
         description='/nʲ~ɲ, lʲ~ʎ/ > /n(j), l(j)/')
-    
+
     # /rj/ > /r/ except intervocalically
     word.sub(
         'rj',
@@ -837,7 +837,7 @@ def toNeoShtokavian(word: Reflex, **kwargs) -> Reflex:
 
     # /ʧ/ > /ʦ/ before /r/ (shared with Macedonian)
     word.set_rule(patterns=['ʧr'], repls=['ʦr'], description='/ʧ/ > /ʦ/ before /r/')
-    
+
     # /ʋ/ vocalizes to /u/ before another consonant (except /r, l/)
     word.sub(fr'ʋ(?=[{CONSONANTS}])', 'u', exception=['u[rlɫʎ]'], description='/ʋ/ vocalizes to /u/ before another consonant')
     # Free-standing /ʋ/ also vocalizes to /u/
@@ -848,13 +848,13 @@ def toNeoShtokavian(word: Reflex, **kwargs) -> Reflex:
     # Step 1: Loss of pitch distinction, all rising accents become falling
     word.sub('̌', '̂', description='Neo-Štokavian shift: Loss of pitch distinction, all rising accents become falling')
     # Step 2: All non-initial accents are shifted backwards one syllable and become rising
-    # Final long vowels that lose stress are shortened 
+    # Final long vowels that lose stress are shortened
     word.sub(r'([aeɛiou]̃?|r̩)(.+?[aeɛiou]̃?|r̩)̂(ː$)?', r'\1̌\2', description='Neo-Štokavian shift: non-initial accents are retracted and become rising')
 
     # Final /w/ is fully vocalized to /o/
     word.set_rule(patterns=['w$'], repls=['o'], description='Word-final /w/ vocalized to /o/')
 
-    # /l/ > /w/ in syllable coda 
+    # /l/ > /w/ in syllable coda
     word.set_rule(
         patterns=[r'([aeɛəiou].*)l(?=.*$)'],
         repls=[r'\1w'],

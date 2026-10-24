@@ -1,14 +1,14 @@
 import re
 
-from transforms.EarlySlavic import (CIRCUMFLEX_ACCENT, CommonSlavic,
+from datasets.BaltoSlavic.transforms.EarlySlavic import (CIRCUMFLEX_ACCENT, CommonSlavic,
                                     SlavicFinalObstruentDevoicing,
                                     SlavicProgressiveVoicingAssimilation,
                                     TransformYers,
                                     setRegressiveVoicingAssimilation)
-from transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
-from transforms.regions import (Belarus, NortheastSlavic, NorthSlavic, Russia,
+from datasets.BaltoSlavic.transforms.ProtoBaltoSlavic import RegressivePalatalizationAssimilation
+from datasets.BaltoSlavic.transforms.regions import (Belarus, NortheastSlavic, NorthSlavic, Russia,
                                 Transcarpathia, Ukraine)
-from transforms.WestSlavic import ProtoLechitic
+from datasets.BaltoSlavic.transforms.WestSlavic import ProtoLechitic
 
 from histphon.constants import CONSONANTS, OBSTRUENTS, VERB_TAG, VOWELS
 from histphon.loanwords import loanword_source
@@ -155,7 +155,7 @@ def toOldEastSlavic(word: Reflex, **kwargs) -> Reflex:
             ],
             repls=[r'\1i', r'\1ø', r'\1y', r'\1ø'],
             exception=[
-                rf"[oɔ][{CONSONANTS}]ˈ?[iyø]", # seems to be blocked by preceding /o/  
+                rf"[oɔ][{CONSONANTS}]ˈ?[iyø]", # seems to be blocked by preceding /o/
             ],
             description='Old Ukrainian umlaut of /e, o/ to /i, y, ø/ in syllable before weak yer'
         )
@@ -595,7 +595,7 @@ def toUkrainian(word: Reflex, **kwargs) -> Reflex:
 
     # Unstressed /ɪ, ɛ/ raise to /e/ when followed by stressed /i/ in next syllable
     word.sub(rf'(?<!ˈ)[ɪɛ](?=[^{VOWELS}]*ˈi)', 'e', description='Unstressed /ɪ, ɛ/ raise to /e/ when followed by stressed /i/ in next syllable')
-    
+
     # Unstressed /ɔ/ raise to /o/ when followed by stressed /u/ in next syllable
     word.sub(rf'(?<!ˈ)ɔ(?=[^{VOWELS}]*ˈu)', 'o', description='Unstressed /ɔ/ raises to /o/ when followed by stressed /u/ in next syllable')
 
@@ -611,7 +611,7 @@ def toCarpathianRusyn(word: Reflex, umlaut_reflex='y', **kwargs) -> Reflex:
 
     # /ʒʤ/ > /ʤ/
     word.sub('ʒʤ', 'ʤ')
-    
+
     # /ʧt/ > /ʃt/
     word.sub('ʧt', 'ʃt')
 
@@ -623,17 +623,17 @@ def toCarpathianRusyn(word: Reflex, umlaut_reflex='y', **kwargs) -> Reflex:
 
     # /ɯ/ > /ɨ/
     word.sub('ɯ', 'ɨ')
-    
+
     # /ø/ merged with /y/
     word.sub('ø', 'y', description='/ø/ merged with /y/')
-    
+
     # Depending on specific dialect, /y/ from umlauted /e, o/ can result in /y/ (variant used here), /u/, or /i/
     # orthographic <ӯ> (formerly <ӱ>, and often also as <у> or <і>)
     word.sub('y', umlaut_reflex, description=f'/y/ from umlauted /e, o/ > /{umlaut_reflex}/')
 
     # /ɑ, æ/ merged as /a/
     word.sub('[æɑ]', 'a', description='/ɑ, æ/ merged as /a/')
-    
+
     # /ɪj/ > /ɤj/
     word.sub('ɪj', 'ɤj')
 

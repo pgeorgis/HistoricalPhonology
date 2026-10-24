@@ -3,7 +3,7 @@ set -eou pipefail
 
 source .venv/bin/activate
 
-ALL_DATASETS=$(ls datasets)
+ALL_DATASETS=$(ls datasets | grep -vE '__')
 
 if [ "$#" -ne 1 ]; then
     echo "Usage: $0 <dataset-name>"

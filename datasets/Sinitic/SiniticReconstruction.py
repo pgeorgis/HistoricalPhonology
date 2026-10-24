@@ -3,16 +3,16 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from transforms.EarlySinitic import MiddleChinese
-from transforms.Min import Fuzhounese, MinBei, Hokkien, Teochew
-from transforms.Yue import Cantonese, Hoisanese
-from transforms.Gan import Gan
-from transforms.Hakka import Sixian, Meixian
-from transforms.Wu import Shanghainese
-from transforms.Xiang import NewXiang
-from transforms.Jin import Jin
-from transforms.Mandarin import Mandarin, Sichuanese
-from transforms.SinoXenic import SinoVietnamese, SinoKorean, SinoJapanese
+from datasets.Sinitic.transforms.EarlySinitic import MiddleChinese
+from datasets.Sinitic.transforms.Min import Fuzhounese, MinBei, Hokkien, Teochew
+from datasets.Sinitic.transforms.Yue import Cantonese, Hoisanese
+from datasets.Sinitic.transforms.Gan import Gan
+from datasets.Sinitic.transforms.Hakka import Sixian, Meixian
+from datasets.Sinitic.transforms.Wu import Shanghainese
+from datasets.Sinitic.transforms.Xiang import NewXiang
+from datasets.Sinitic.transforms.Jin import Jin
+from datasets.Sinitic.transforms.Mandarin import Mandarin, Sichuanese
+from datasets.Sinitic.transforms.SinoXenic import SinoVietnamese, SinoKorean, SinoJapanese
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
 

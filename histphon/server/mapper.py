@@ -35,6 +35,7 @@ def map_concept_to_dto(trace: dict) -> ConceptDto:
         ],
         changes=trace["changes"],
         distance=trace.get("distance", 0),
+        morphology=trace.get("morphology", ""),
     )
 
 def map_ancestor_to_dto(lect: str, trace: dict) -> AncestorDto:

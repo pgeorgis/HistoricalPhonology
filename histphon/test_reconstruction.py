@@ -233,6 +233,7 @@ def test_forms(lect_name,
                     nChanges = reflex.n_changes
                     correct_entry = {
                         "concept": concept,
+                        "morphology": properties.get(MORPH_LABEL, ""),
                         "ancestor": ancestor,
                         "etymonOrth": etymonOrth,
                         "etymonPhon": etymonPhon,
@@ -250,6 +251,7 @@ def test_forms(lect_name,
                     incorrect.append(
                         {
                             "concept": concept,
+                            "morphology": properties.get(MORPH_LABEL, ""),
                             "ancestor": ancestor,
                             "etymonOrth": etymonOrth,
                             "etymonPhon": etymonPhon,
@@ -337,6 +339,7 @@ def test_forms(lect_name,
             trace, changes_by_stage = reflex.trace_changes()
             test_results[ancestor]['incorrect'].append({
                 'concept': concept,
+                'morphology': entry["morphology"],
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
                 'oldestEtymon': entry["oldestEtymon"],
@@ -401,6 +404,7 @@ def test_forms(lect_name,
             trace, changes_by_stage = reflex.trace_changes()
             test_results[ancestor]['correct'].append({
                 'concept': concept,
+                'morphology': entry["morphology"],
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
                 'oldestEtymon': entry["oldestEtymon"],

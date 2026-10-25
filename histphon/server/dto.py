@@ -37,6 +37,7 @@ class ConceptDto:
     stages: list[StageDto]
     changes: int
     distance: int
+    morphology: str = ""
 
 
 @dataclass(frozen=True)

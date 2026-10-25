@@ -50,12 +50,15 @@ class ReconstructionFile:
                  sep='\t',
                  exclude_irregular=False,
                  exclude_loanwords=False,
-                 properties: Iterable = None
+                 properties: Iterable = None,
+                 concepts: Iterable[str] | None = None,
                  ):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestors = ancestors
         self.exclude_irregular = exclude_irregular
         self.exclude_loanwords = exclude_loanwords
+        # Only test entries of these concepts (case-insensitive); all concepts if None
+        self.concepts = {concept.casefold() for concept in concepts} if concepts is not None else None
         self.properties = self.compile_properties(properties)
         self.content = self.load(self.file, self.ancestors, sep=sep)
 
@@ -111,6 +114,8 @@ class ReconstructionFile:
         test_data = defaultdict(lambda:defaultdict(lambda:[]))
         for line in contents[1:]:  # from 1 onwards = starting from line after header
             line = line.split(sep)
+            if self.concepts is not None and line[property_columns[CONCEPT_LABEL]].casefold() not in self.concepts:
+                continue
             property_tags = tuple([(property, line[property_idx]) for property, property_idx in property_columns.items()])
             etyma = {}
             for ancestor, ancestor_idx in zip(ancestors, ancestor_i):
@@ -478,6 +483,7 @@ class Args:
     file: str = ''
     ancestor: str | None = None
     words: list[str] | None = None
+    concepts: list[str] | None = None
     do: Do = 'test'
     exclude_irregular: bool = False
     exclude_loanwords: bool = False
@@ -614,6 +620,7 @@ def run_test(args: Args, ancestral_tree, outdir="", properties: Iterable = None)
             exclude_irregular=args.exclude_irregular,
             exclude_loanwords=args.exclude_loanwords,
             properties=properties,
+            concepts=args.concepts,
         )
         return reconstruction_file.test(
             tips,

@@ -8,6 +8,11 @@ class LectsDto:
 
 
 @dataclass(frozen=True)
+class ConceptsDto:
+    concepts: list[str]
+
+
+@dataclass(frozen=True)
 class DatasetsDto:
     datasets: list[str]
 

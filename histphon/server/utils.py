@@ -7,6 +7,7 @@ from types import ModuleType
 
 from fastapi import HTTPException
 
+from histphon.constants import CONCEPT_LABEL
 from histphon.server.paths import get_dataset_files, get_source_files, root_path
 
 
@@ -63,6 +64,17 @@ def get_dataset_test_params(dataset: str) -> tuple[dict, str]:
     ancestral_tree = get_ancestor_tree(module)
 
     return ancestral_tree, data_file_path
+
+def get_dataset_concepts(dataset: str) -> list[str]:
+    """The distinct concepts of a dataset's data file, in file order."""
+    validate_dataset_name(dataset, root_path)
+    data_file_path = get_dataset_data_file_path(dataset, root_path)
+    with open(data_file_path, 'r', encoding='utf-8-sig') as f:
+        lines = [line.strip() for line in f if line.strip()]
+    columns = lines[0].split(',')
+    concept_index = columns.index(CONCEPT_LABEL)
+    concepts = (line.split(',')[concept_index] for line in lines[1:])
+    return list(dict.fromkeys(concept for concept in concepts if concept))
 
 def get_context_hash(dataset: str) -> str:
     files_to_hash = get_dataset_files(dataset) + get_source_files()

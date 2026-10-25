@@ -13,9 +13,9 @@ sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
+from histphon.server.dto import ConceptsDto, LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
 from histphon.server.mapper import map_raw_traces_to_dto
-from histphon.server.utils import get_dataset_names, get_dataset_test_params, get_context_hash
+from histphon.server.utils import get_dataset_concepts, get_dataset_names, get_dataset_test_params, get_context_hash
 from histphon.test_reconstruction import run_test, Args
 
 
@@ -67,6 +67,10 @@ def get_lects(dataset: str) -> LectsDto:
     extract_lects(tree, 'do not care')
     return LectsDto(lects=results)
 
+@app.get("/datasets/{dataset}/concepts")
+def get_concepts(dataset: str) -> ConceptsDto:
+    return ConceptsDto(concepts=get_dataset_concepts(dataset))
+
 @app.get("/datasets/{dataset}/tree")
 def get_ancestral_tree(dataset: str) -> dict:
     tree, _ = get_dataset_test_params(dataset)
@@ -95,6 +99,10 @@ def run_reconstruction(
             default=None,
             description="List of target languages to include in the test. If not provided, all languages in the dataset will be used.",
         ),
+        concepts: list[str] | None = Query(
+            default=None,
+            description="List of concepts to include in the test (case-insensitive). If not provided, all concepts in the dataset will be used.",
+        ),
 ) -> ReconstructionsDto:
     tree, data_path = get_dataset_test_params(dataset)
     start_time = datetime.datetime.now()
@@ -103,6 +111,7 @@ def run_reconstruction(
             Args(
                 file=data_path,
                 langs=langs,
+                concepts=concepts,
                 log_to_file=False,
             ),
             ancestral_tree=tree,

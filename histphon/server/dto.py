@@ -13,6 +13,11 @@ class ConceptsDto:
 
 
 @dataclass(frozen=True)
+class FingerprintsDto:
+    fingerprints: dict[str, str]
+
+
+@dataclass(frozen=True)
 class DatasetsDto:
     datasets: list[str]
 
@@ -58,17 +63,14 @@ class AncestorDto:
 class ReconstructionResultDto:
     name: str
     ancestors: list[AncestorDto]
+    # Changes whenever anything this lect's reconstruction depends on changes (see fingerprints.py)
+    fingerprint: str = ""
 
 
 @dataclass(frozen=True)
 class ReconstructionsDto:
-    context_hash: str
     dataset: str
     start_time: datetime.datetime
     end_time: datetime.datetime
     stages: list[str]
     reconstructions: list[ReconstructionResultDto]
-
-@dataclass(frozen=True)
-class StatusDto:
-    context_hash: str

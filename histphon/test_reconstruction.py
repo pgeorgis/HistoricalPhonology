@@ -498,6 +498,7 @@ def parse_args(default_file) -> Args:
     parser.add_argument('-g','--group', default=None, nargs='+', help='Subgroup of daughter languages to reconstruct')
     parser.add_argument('-f','--file', default=default_file, help='Reconstruction input file')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-c','--concepts', default=None, nargs='+', help='Concepts to test (case-insensitive); all if not specified')
     parser.add_argument('-a', '--ancestor', default=None, help='Ancestral variety to use as starting point of derivation')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--exclude_irregular', action='store_true', dest='exclude_irregular', help='Exclude irregular forms from tests')

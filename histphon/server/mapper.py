@@ -6,7 +6,6 @@ from histphon.server.dto import (ReconstructionResultDto,
                                  ConceptDto,
                                  StageDto,
                                  RuleApplicationDto)
-from histphon.server.utils import get_context_hash
 
 
 def map_stage_to_dto(stage: str, trace: list) -> StageDto:
@@ -52,22 +51,23 @@ def map_ancestor_to_dto(lect: str, trace: dict) -> AncestorDto:
         ],
     )
 
-def map_trace_to_dto(lect: str, trace: dict) -> ReconstructionResultDto:
+def map_trace_to_dto(lect: str, trace: dict, fingerprint: str) -> ReconstructionResultDto:
     return ReconstructionResultDto(
         name=lect,
         ancestors=[
             map_ancestor_to_dto(key, trace) for key, trace in trace.items()
-        ]
+        ],
+        fingerprint=fingerprint,
     )
 
 def map_raw_traces_to_dto(raw_traces: dict,
                           dataset: str,
                           start_time: datetime.datetime,
+                          fingerprints: dict[str, str],
                           ) -> ReconstructionsDto:
-    context_hash = get_context_hash(dataset)
     end_time = datetime.datetime.now()
     reconstructions: list[ReconstructionResultDto] = [
-        map_trace_to_dto(key, trace) for key, trace in raw_traces.items()
+        map_trace_to_dto(key, trace, fingerprints.get(key, "")) for key, trace in raw_traces.items()
     ]
     stages: set[str] = set()
     for reconstruction in reconstructions:
@@ -77,7 +77,6 @@ def map_raw_traces_to_dto(raw_traces: dict,
                 for stage in concept.stages:
                     stages.add(stage.name)
     return ReconstructionsDto(
-        context_hash=context_hash,
         dataset=dataset,
         start_time=start_time,
         end_time=end_time,

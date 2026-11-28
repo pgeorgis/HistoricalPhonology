@@ -13,6 +13,8 @@ dependencies = [
     "pandas==3.0.0",
     "scipy>=1.17.0",
     "scikit-learn==1.8.0",
+    # Tests
+    "pytest==9.0.2",
 ]
 
 [project.optional-dependencies]
@@ -20,11 +22,6 @@ dependencies = [
 server = [
     "fastapi[standard]==0.128.5",
     "uvicorn~=0.40.0",
-]
-
-[dependency-groups]
-dev = [
-    "pytest==9.0.2",
 ]
 
 [tool.uv]

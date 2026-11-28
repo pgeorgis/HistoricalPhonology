@@ -3,49 +3,52 @@ import re
 from datasets.Romance.transforms.ItaloWesternRomance import ProtoWesternRomance
 from datasets.Romance.transforms.regions import Alps, Liguria, Italy, Occitania, Savoy
 from histphon.constants import (AFFRICATES, CONSONANTS, INFINITIVE_TAG,
-                                OBSTRUENTS, PLOSIVES, VERB_TAG, VOWELS)
-from histphon.reconstruction import Lect
+                                OBSTRUENTS, PLOSIVES, PLURAL_TAG, VERB_TAG, VOWELS)
+from histphon.reconstruction import Lect, Reflex
 
 
-def GalloRomance(word, **kwargs):
+def GalloRomance(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Gallo-Romance')
 
-    # /eo/ > /jo/
-    word.sub(r'(ˈ?)eo', r'j\1o', description='/eo/ > /jo/')
+    # /eo, ɛo/ > /jo/
+    word.sub(r'(ˈ?)[eɛ]o', r'j\1o', description='/eo, ɛo/ > /jo/')
 
     # Lengthening of vowels in stressed, open syllables
     word.sub_syl(
-        rf'ˈ([aeɛioɔu])(?!.̯)',
+        rf'ˈ([aeɛioɔu])(?!.̯|ː)',
         r'ˈ\1ː',
         use_context=True,
         syl_type='OPEN',
-        illegal_onset=[r'[mn][rl]', 'dz|ts', '[bβ][lʎ]', 'd[rl]', 'ɣr'],
+        illegal_onset=[r'[mn][rl]', 'dz|ts', '[bβ][lʎ]', 'd[rl]', 'ɣr', 'ɡw'],
         coda_glide_as_open=False,
         description='Lengthening of vowels in stressed, open syllables'
     )
 
-    #Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
+    # Diphthongization of /ɛ/ and /ɔ/ in stressed, open syllables
     if not word.in_region(Occitania):
         word.multisub(
-            patterns=['(?<!j)ˈɛ', '(?<![vwβ])ˈɔ'],
-            repls=['jˈe', 'wˈo'],
+            patterns=['(?<!j)ˈɛː?', '(?<![vwβ])ˈɔː?'],
+            repls=['i̯ˈe', 'u̯ˈo'],
             syl_type='OPEN',
             illegal_onset=['dz'],
             exception=['ʎj'],
-            description='Diphthongization: /ɛ, ɔ/ > /je, wo/ in stressed, open syllables'
+            description='Diphthongization: /ɛ, ɔ/ > /i̯e, u̯o/ in stressed, open syllables'
         )
+        
+        # /iw/ > /i/ (also not in Occitania)
+        word.sub_syl('iw', 'i', description='/iw/ > /i/')
 
-    #Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
-    word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'jˈe', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
-    word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'wˈo', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /je, wo/ before palatal consonants in closed syllables')
-    #(lʲ)
+    # Diphthongization of /ɛ/ and /ɔ/ before palatal consonants in closed syllables
+    word.sub_syl('ˈɛ(?=[jʃʒʎ])', 'i̯ˈe', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /i̯e, u̯o/ before palatal consonants in closed syllables')
+    word.sub_syl('ˈɔ(?=[jʃʒʎ])', 'u̯ˈo', syl_type='CLOSED', coda_glide_as_open=False, description='Diphthongization: /ɛ, ɔ/ > /i̯e, u̯o/ before palatal consonants in closed syllables')
+    # (lʲ)
 
-    #Several types of consonant cluster simplification
-    #Cð > Cj
-    #Double sibilants > /ʃ/
+    # Several types of consonant cluster simplification
+    # Cð > Cj
+    # Double sibilants > /ʃ/
     word.multisub(
-        patterns=['(?<=[pbtdkɡ])[ðɣ]'], #r'([szʦʣ])ʲ?([szʦʣ]ʲ?)' #ss
-        repls=['j'], #r'\1ʲ'
+        patterns=['(?<=[pbtdkɡ])[ðɣ]'], # r'([szʦʣ])ʲ?([szʦʣ]ʲ?)' # ss
+        repls=['j'], # r'\1ʲ'
         description='Simplification of consonant clusters'
     )
 
@@ -56,12 +59,59 @@ def GalloRomance(word, **kwargs):
             word.sub(rf'([{VOWELS}]ː?)re$', r'\1r', description='Verbal infinitives lose final -e')
         else:
             word.sub_nsyl(fr'(?<![{CONSONANTS}ʲ])r[ei]$', 'r', n_syl=2, op='>', description='Polysyllabic verbal infinitives lose final -e')
-    else:
+
+    # Second lenition: intervocalic /b, d, ɡ, ð/ > /β, ð, ɣ, j~∅/
+    # Does not occur in Occitan/Catalan and only to a limited extent in Gallo-Italic
+    # Rhaeto-Romance is split between Romansch undergoing second lenition and Friulian + Ladin (mostly) not 
+    if not word.in_region(Occitania):
+        second_lenition_exceptions = [
+            r'[rl][jɣðβv][rl]',
+            'rð',
+        ]
+        if word.in_region(Italy): # Gallo-Italic
+            second_lenition_exceptions.extend([
+                'ɣ',  # Gallo-Italic does not lenite /ɡ/ > /ɣ/
+                r'[jɣð]ˈ', # Gallo-Italic does not lenite before tonic syllable
+            ])
+        if word.in_region(Alps): # Romansch
+            second_lenition_exceptions.extend([
+                r'[jɣð]ˈ', # Romansch also does not lenite before tonic syllable
+                r'ːð', # Romansch seems not to lenite /d/ > /ð/ after long vowels
+            ])
+        if word.in_region(Alps) and word.in_region(Italy):  # Ladin, Friulian
+            second_lenition_exceptions.extend([
+                 # Ladin and Friulian lenite only /b/ > /v/
+                r'[jɣð]',
+                fr'[{VOWELS}rljw̯ː][̯ː]?ˈ?[{VOWELS}jwrl]',
+            ])
+        word.multisub(
+            patterns=[
+                # /ð/ > ∅ between vowels, or between a vowel and a glide or liquid
+                fr'(?<=[{VOWELS}wː])ð(?=ˈ?[{VOWELS}jwrl])',
+
+                # /ð/ > /j/ following obstruents, and followed by a vowel
+                fr'(?<=[^lrnmŋɲjw])ð(?=ˈ?[{VOWELS}])',
+
+                # /ɡ/ > /ɣ/ intervocalically (+ liquids/glides), except before stressed back vowels
+                fr'(?<=[{VOWELS}jwrlː])ɡ(?!w?ˈ[aoɔu])',
+
+                # /d/ > /ð/ intervocalically
+                fr'(?<=[{VOWELS}wrː])d(?=ˈ?[{VOWELS}jwrl])',
+
+                # /b/ > /v/ intervocalically, except before stressed back vowels
+                rf'(?<=[{VOWELS}jw̯ː])b(?![lʎbp])',
+            ],
+            repls=['', 'j', 'ɣ', 'ð', 'v'],
+            exception=second_lenition_exceptions,
+            description='Gallo-Romance second lenition: /b, d, ɡ, ð/ > /v, ð, ɣ, j~∅/'
+        )
+
+    if not word.is_morph(INFINITIVE_TAG):
         # Loss of final unstressed vowels except /a/
         unstressed_vowel_loss_exceptions = [
             rf'([{OBSTRUENTS}])(?!\1|s)[{OBSTRUENTS}]$',
             rf'[{AFFRICATES}][{AFFRICATES}]$',
-            rf'[{PLOSIVES}ðβn][rlj]$',
+            rf'[{PLOSIVES}ðβvn][rlj]$',
             'l[nm]?[nm]$',
             '(dz|ts|ʣʣ)ʲ$',
             '(s[ʦʣ]ʲr)$',
@@ -69,12 +119,13 @@ def GalloRomance(word, **kwargs):
         ]
         # In Ligurian varieties, final vowels /e, o/ are lost only following /n, l, r/
         if word.in_region(Liguria):
-            word.sub(
-                r'(?<=[^w̯nrl])([nlr])[eiou]$',
-                r'\1',
-                exception=unstressed_vowel_loss_exceptions,
-                description='Ligurian: final vowels lost after /n, l, r/'
-            )
+            if not word.is_morph(PLURAL_TAG): # not feminine plurals in -e
+                word.sub(
+                    r'(?<=[^w̯nrl])([nlr])[eiou]$',
+                    r'\1',
+                    exception=unstressed_vowel_loss_exceptions,
+                    description='Ligurian: final vowels lost after /n, l, r/'
+                )
         else:
             word.sub(
                 r'(?<!ˈ)[eiou]([st])?$',
@@ -98,7 +149,7 @@ def GalloRomance(word, **kwargs):
         description='Hiatus resolution'
     )
 
-    #Insertion of homorganic stop between nasal and /r/
+    # Insertion of homorganic stop between nasal and /r/
     word.multisub(
         patterns=['mr', 'nr', 'ŋr'],
         repls=['mbr', 'ndr', 'ŋɡr'],
@@ -111,45 +162,27 @@ def GalloRomance(word, **kwargs):
     return word
 
 
-def GalloRhaetian(word, **kwargs):
+def toGalloRhaetian(word: Reflex, **kwargs) -> Reflex:
     word.set_stage('Gallo-Rhaetian')
 
-    #Nasal assimilation: /mn/ > /mm/
+    # Nasal assimilation: /mn/ > /mm/
     word.sub('mn', 'mm', description='Nasal assimilation: /mn/ > /mm/')
 
-    #/j/ > /ç/ word finally after /i/
-    #word.sub(r'([ie]ː?)j$', r'\1ç', description='/j/ > /ç/ word finally after /i/')
+    # /j/ > /ç/ word finally after /i/
+    # word.sub(r'([ie]ː?)j$', r'\1ç', description='/j/ > /ç/ word finally after /i/')
 
-    # #/b/ > /β/ postvocalically, except before stressed back vowels
-    #word.sub('(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])', 'β', description='/b/ > /β/ intervocalically')
-    word.sub(rf'(?<=[{VOWELS}jw̯ː])b(?![lʎbp])', 'v', description='/b/ > /v/ postvocalically')
-
-    # #Second lenition: intervocalic /b/ > /β/
-    # word.multisub(
-    #     patterns=[
-
-    #         #/b/ > /β/ intervocalically, except before stressed back vowels
-    #         '(?<=[aeɛəioɔujwː])b(?=[aeɛəioɔujwrl]|ˈ[eɛi])',
-    #     ],
-    #     repls=['β'],
-    #     description='Gallo-Romance second lenition: /b/ > /β/'
-    # )
-
-    # Voiced stops devoice word-finally
+    # Voiced obstruents devoice word-finally
     word.set_rule(
-        patterns=['b+$', 'd+$', 'ɡ+$', 'v+$', 'ð+$', 'z+$', 'ɣ+$', 'ʤ+$', 'ʣ+$'],
-        repls=['p', 't', 'k', 'f', 'θ', 's', 'x', 'ʧ', 'ʦ'],
+        patterns=['b+$', 'd+$', 'ɡ+$', 'v+$', 'ð+$', 'z+$', 'ʒ+$', 'ɣ+$', 'ʤ+$', 'ʣ+$'],
+        repls=['p', 't', 'k', 'f', 'θ', 's', 'ʃ', 'x', 'ʧ', 'ʦ'],
         description='Final obstruent devoicing',
         id='final obstruent devoicing',
     )
 
-    # Final /k/ > /c/
-    word.sub('(?<![nŋrlkw̯])k$', 'c', description='Final /k/ > /c/')
-
     # Palatalization: /ka, ɡa/ > /ca, ɟa/
     word.multisub(
         patterns=['k+(?=ˈ?a)', '^ɡ+(?=ˈ?a)'], # , 'ɡ+(?=ˈ?a)'
-        repls=['c', 'ɟ'],#'j'
+        repls=['c', 'ɟ'],# 'j'
         description='Velar palatalization before /a/: /ka, ɡa/ > /ca, ɟa/'
     )
 

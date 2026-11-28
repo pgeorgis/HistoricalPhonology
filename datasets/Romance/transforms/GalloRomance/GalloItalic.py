@@ -27,11 +27,8 @@ def GalloItalic(word, **kwargs):
         description='/k, ɡ/ > /ʧ, ʤ/ before front vowels'
     )
 
-    # /b/ > /v/ postvocalically
-    word.sub('(?<=[aeɛəioɔujwː])b(?!l)', 'v', description='/b/ > /v/ postvocalically')
-
-    # Loss of post-vocalic /d, ð/
-    word.sub(r'([aeɛioɔøuy]ː?)[ðd](?!ˈ)', r'\1', description='Loss of postvocalic /d, ð/')
+    # Loss of dental fricatives
+    word.sub('[θð]', '', description='Loss of dental fricatives')
 
     # Vowel raising before palatal
     word.multisub(
@@ -54,15 +51,15 @@ def GalloItalic(word, **kwargs):
     # not before palatals or if it would produce /jy/
     word.sub(r'u(?![ɲʎj̯])', r'y', exception=['jy'], description='/u/ fronted to /y/')
 
-    # /(w)o/ fronted to /u/ when unstressed or before nasals, /r/
-    word.sub(r'(?<!ˈ)w?o', r'u', description='Unstressed /o/ raised to /u/')
-    word.sub(r'(w(ˈ)?)?o(?=ː?[mnɲŋr])', r'\2u', description='/(w)o/ fronted to /u/ before nasals')
+    # /(u̯)o/ fronted to /u/ when unstressed or before nasals, /r/
+    word.sub(r'(?<!ˈ)(u̯)?o', r'u', description='Unstressed /o/ raised to /u/')
+    word.sub(r'(u̯(ˈ)?)?o(?=ː?[mnɲŋr])', r'\2u', description='/(u̯)o/ fronted to /u/ before nasals and /r/')
 
     # Loss of Gallo-Romance vowel length
     word.sub('ː', '', description='Loss of vowel length')
 
-    # /wo, wu/ > /ø/
-    word.sub(r"w(ˈ)?[ou]", r"\1ø", description='/wo, wu/ > /ø/')
+    # /u̯o/ > /ø/
+    word.sub(r"u̯(ˈ)?o", r"\1ø", description='/u̯o/ > /ø/')
 
     return word
 
@@ -74,11 +71,11 @@ def LombardPiedmontese(word, **kwargs):
     # Loss of remaining palatalization (except /ʦʲ/)
     word.sub('(?<!ʦ)ʲ', '', description='Loss of remaining palatalization')
 
-    #Monophthongization: /je, wo/ > /eː, ø/
+    #Monophthongization: /i̯e, u̯o/ > /eː, ø/
     word.multisub(
-        patterns=[r'j(ˈ)?e(?![mnɲŋ])', r'w(ˈ)?o(?![mnɲŋ])'],
+        patterns=[r'i̯(ˈ)?e(?![mnɲŋ])', r'u̯(ˈ)?o(?![mnɲŋ])'],
         repls=[r'\1e', r'\1ø'],
-        description='Monophthongization: /je, wo/ > /e, ø/'
+        description='Monophthongization: /i̯e, u̯o/ > /e, ø/'
     )
 
     #Degeminate consonants
@@ -226,8 +223,8 @@ def GalloItalic2Ligurian(word, **kwargs):
     word.sub('zʲ', 'ʒ')
     word.sub('sʲ', 'ʃ')
 
-    # Intervocalic /j/ strengthened to /ʤ/ (seemingly only after front mid vowels)
-    word.sub(rf'([eɛø])j(?=ˈ?[{VOWELS}])', r'\1ʤ', description='Intervocalic /j/ strengthened to /ʤ/')
+    # Intervocalic /j, ʝ/ strengthened to /ʤ/ (seemingly only after front mid vowels)
+    word.sub(rf'([eɛøa])[jʝ](?=ˈ?[{VOWELS}])', r'\1ʤ', description='Intervocalic /j, ʝ/ strengthened to /ʤ/')
 
     # /o/ fronted to /u/ before palatals, not if part of diphthong /wo/
     word.multisub(
@@ -239,16 +236,16 @@ def GalloItalic2Ligurian(word, **kwargs):
     # Spirantization: /ʤ, ʦʲ/ > /z, s/
     # /ʤ/ > /z/ does not occur before /a/ (seems suspicious..?)
     word.multisub(
-        patterns=['ʤ(?!ˈ?a)', 'ʦʲ'],
-        repls=['z', 's'],
+        patterns=['ʤ(?!ˈ?a)', 'ʦʦʲ', 'ʦʲ'],
+        repls=['z', 'ss', 's'],
         description='Spirantization: /ʤ, ʦʲ/ > /z, s/'
     )
 
-    #Monophthongization: /je, wo, aw/ > /eː, ø, ɔː/
+    #Monophthongization: /i̯e, u̯o, aw/ > /eː, ø, ɔː/
     word.multisub(
-        patterns=[r'j(ˈ)?e', r'w(ˈ)?o', r'aw'],
+        patterns=[r'i̯(ˈ)?e', r'u̯(ˈ)?o', r'aw'],
         repls=[r'\1eː', r'\1ø', r'ɔː'],
-        description='Monophthongization: /je, wo/ > /eː, ø/'
+        description='Monophthongization: /i̯e, u̯o/ > /eː, ø/'
     )
 
     # /n/ > /ŋ/ instead in this context

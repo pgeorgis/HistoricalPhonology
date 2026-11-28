@@ -1,98 +1,143 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
-CLAY	Latin	*argillam	arɡˈiːlʲlʲãː	argila	aɦʒˈilɐ	aɦzˈilɐ	1
-BURN	Latin	*caimāre	kajmˈaːrɛ	queimar	kejmˈah	kajmˈah	1
-ASH	Latin	*cinisia	kɪnˈɪsia	cinza	sˈĩzɐ	sˈejʒɐ	3
-STRIKE	Latin	*colpum	kˈɔɫpʊ̃ː	golpe	ɡˈɔwpi	kˈujpu	4
+ASH	Latin	*cinisia	kɪnˈɪsia	cinza	sˈĩzɐ	sẽˈejʒɐ	5
+STRIKE	Latin	*colpum	kˈɔɫpʊ̃ː	golpe	ɡˈɔwpi	kˈojpu	4
 EAT	Latin	*comēre	kɔmˈeːrɛ	comer	komˈeh	kõmˈeh	1
-I	Latin	*eo	ˈɛɔ	eu	ˈew	ˈɛw	1
 THIN	Latin	*fīnum	fˈiːnʊ̃ː	fino	fˈĩnu	fˈĩj̃u	2
 STRENGTH	Latin	*fortiam	fˈɔrtiãː	força	fˈohsɐ	fˈɔhsɐ	1
 FAT	Latin	*grassam	ɡrˈassãː	graxa	ɡɾˈaʃɐ	ɡɾˈasɐ	1
 WINTER	Latin	*invernum	ĩːwˈɛrnʊ̃ː	inverno	ĩvˈɛɦnu	ivˈeɦnu	2
 BE BORN	Latin	*nascere	nˈaskɛrɛ	nascer	nasˈeh	naʃˈeh	1
-SUFFER	Latin	*sufferere	sʊffˈɛrɛrɛ	sofrer	sofɾˈeh	soveɾˈeh	2
 BEAR	Latin	*ussum	ˈʊssʊ̃ː	usso	ˈusu	ˈosu	1
 NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	vizinho	vizˈĩj̃u	vezˈĩj̃u	1
-HELP	Latin	adiūtāre	adiuːtˈaːrɛ	ajudar	aʒudˈah	ajudˈah	1
-SUMMER	Latin	aestīvum	ae̯stˈiːwʊ̃ː	estio	eʃʧˈiw	eʃʧˈiu	1
+SUMMER	Latin	aestīvum	ae̯stˈiːwʊ̃ː	estio	esʧˈiw	esʧˈiu	1
 YELLOW	Latin	amārellum	amaːrˈɛlʲlʲʊ̃ː	amarelo	amaɾˈɛlu	ɐ̃maɾˈɛlu	2
+ANGEL	Latin	angelum	ˈaŋɡɛɫʊ̃ː	anjo	ˈɐ̃ʒu	ˈɐ̃ʒju	1
 SOUL	Latin	animam	ˈanɪmãː	alma	ˈawmɐ	ˈɐ̃mɐ	2
-TREE	Latin	arborem	ˈarbɔrɛ̃ː	árvore	ˈaɦvoɾi	ˈaɦvuh	3
+TREE	Latin	arborem	ˈarbɔrɛ̃ː	árvore	ˈaɦvoɾi	ˈaɦvoh	2
 AUTUMN	Latin	autumnum	au̯tˈʊmnʊ̃ː	outono	ou̯tˈõnu	otˈõnu	2
-DRINK	Latin	bibere	bˈɪbɛrɛ	beber	bebˈeh	bevˈeh	1
-OX	Latin	bovem	bˈɔwɛ̃ː	boi	bˈoj	bˈɔvi	3
-SKY	Latin	caelum	kˈae̯ɫʊ̃ː	céu	sˈɛw	sˈew	1
 CHAMBER	Latin	cameram	kˈamɛrãː	câmara	kˈɐ̃maɾɐ	kˈɐ̃hɐ	3
 THING	Latin	causam	kˈau̯sãː	coisa	kˈojzɐ	kˈou̯zɐ	2
 CHERRY	Latin	ceresiam	kɛrˈɛsiãː	cereja	seɾˈeʒɐ	seɾˈejʒɐ	1
-CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	cidade	sidˈaʤi	siwtˈaʤi	2
-CALL	Latin	clāmāre	kɫaːmˈaːrɛ	chamar	ʃamˈah	ʃɐ̃mˈah	2
-TAIL	Latin	cōdulam	kˈoːdʊɫãː	cola	kˈɔlɐ	kˈoɐ	2
+TAIL	Latin	cōdam	kˈoːdãː	cola	kˈɔlɐ	kˈoɐ	2
 BE ACQUAINTED WITH	Latin	cognōscere	kɔɡnˈoːskɛrɛ	conhecer	kõj̃esˈeh	kojnoʃˈeh	4
 BARK	Latin	corticeam	kɔrtˈɪkɛãː	cortiça	kuhʧˈisɐ	kohtˈesɐ	3
-CROSS	Latin	crucem	krˈʊkɛ̃ː	cruz	kɾˈujʃ	kɾˈojʃ	1
+CROSS	Latin	crucem	krˈʊkɛ̃ː	cruz	kɾˈujs	kɾˈojs	1
 SHORT	Latin	curtum	kˈʊrtʊ̃ː	curto	kˈuhtu	kˈohtu	1
-SWEET	Latin	dulcem	dˈʊɫkɛ̃ː	doce	dˈosi	dˈowsi	1
-HUNGER	Latin	famem	fˈamɛ̃ː	fome	fˈɔmi	fˈɐ̃mi	2
-WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fêmea	fˈẽmeɐ	fˈẽnɐ	2
+HUNGER	Latin	famem	fˈamɛ̃ː	fome	fˈõmi	fˈɐ̃mi	1
+WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	fêmea	fˈẽmiɐ	fˈẽnɐ	2
 STRING	Latin	filum	fˈiːɫʊ̃ː	fio	fˈiw	fˈiu	1
 LEAF	Latin	foliam	fˈɔlʲiãː	folha	fˈoʎɐ	fˈɔʎɐ	1
 JOY	Latin	gaudiam	ɡˈau̯diãː	goivo	ɡˈojvu	ɡˈou̯jɐ	4
-FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	gear	ʒeˈah	eˈah	1
 ICE	Latin	gelū	ɡˈɛɫuː	gelo	ʒˈelu	ʒˈɛlu	1
-KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	joelho	ʒuˈeʎu	eˈoʎu	3
+SON-IN-LAW	Latin	generum	ɡˈɛnɛrʊ̃ː	genro	ʒˈẽhu	ʒˈẽɾu	1
+KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	joelho	ʒuˈeʎu	ʒẽˈoʎu	3
 BROTHER	Latin	germānum	ɡɛrmˈaːnʊ̃ː	irmão	iɦmˈɐ̃w̃	eɦmˈɐ̃w̃	1
-GUMS	Latin	gingīvam	ɡɪŋɡˈiːwãː	gengiva	ʒẽʒˈivɐ	ẽʒˈiɐ	2
 THROAT	Latin	gulam	ɡˈʊɫãː	gola	ɡˈɔlɐ	ɡˈoɐ	2
 MAN	Latin	hominem	hˈɔmɪnɛ̃ː	homem	ˈõmẽj̃	ˈõni	5
 SHOULDER	Latin	humerum	hˈʊmɛrʊ̃ː	ombro	ˈõbɾu	ˈõhu	2
-SHE	Latin	illam	ˈɪlʲlʲãː	ela	ˈɛlɐ	ˈelɐ	1
 ISLAND	Latin	īnsulam	ˈĩːsʊɫãː	ínsua	ˈĩswɐ	ˈĩslɐ	1
-JUDGE	Latin	iūdicem	jˈuːdɪkɛ̃ː	juiz	ʒuˈiʃ	ʒˈuzi	3
+JUDGE	Latin	iūdicem	jˈuːdɪkɛ̃ː	juiz	ʒuˈis	ʒˈuzi	3
 YOUNG	Latin	iuvenem	jˈuwɛnɛ̃ː	jovem	ʒˈɔvẽj̃	ʒˈovẽj̃	1
-READ	Latin	legere	ɫˈɛɡɛrɛ	ler	lˈeh	lejˈeh	2
-LION	Latin	leōnem	ɫeˈoːnɛ̃ː	leão	leˈɐ̃w̃	ʃˈɐ̃w̃	2
-LONG	Latin	longum	ɫˈɔŋɡʊ̃ː	longo	lˈõɡu	lˈũɡu	1
+LION	Latin	leōnem	ɫeˈoːnɛ̃ː	leão	leˈɐ̃w̃	ljˈɐ̃w̃	1
+PLACE	Latin	locō	ɫˈɔkoː	logo	lˈɔɡu	lˈoɡu	1
 MOTHER	Latin	mātrem	mˈaːtrɛ̃ː	mãe	mˈɐ̃j̃	mˈadɾi	4
 I_OBL	Latin	mē	mˈeː	me	mˈi	mˈe	1
+HALF	Latin	medietātem	medietˈaːtɛ̃	metade	metˈaʤi	meʒedˈaʤi	3
 BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	melhor	meʎˈɔh	meʎˈoh	1
 THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	mil	mˈiw	mˈili	2
 DIE	Latin	morīre	mɔrˈiːrɛ	morrer	mohˈeh	moɾˈeh	1
 WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	mulher	muʎˈɛh	moʎˈɛh	1
 FOG	Latin	nebulam	nˈɛbʊɫãː	névoa	nˈɛvuɐ	nˈɛvlɐ	1
 NONE	Latin	nec ūnum	nɛk‿ˈuːnʊ̃ː	nenhum	nẽj̃ˈũ	neɡˈũ	3
-KNOT	Latin	nōdum	nˈoːdʊ̃ː	nó	nˈɔ	nˈodu	3
-WE	Latin	nōs	nˈoːs	nós	nˈɔjʃ	nˈojʃ	1
-OUR	Latin	nostrum	nˈɔstrʊ̃ː	nosso	nˈɔsu	nˈosu	1
+KNOT	Latin	nōdum	nˈoːdʊ̃ː	nó	nˈɔ	nˈou	2
+WE	Latin	nōs	nˈoːs	nós	nˈɔjs	nˈojs	1
 CLOUD	Latin	nūbem	nˈuːbɛ̃ː	nuvem	nˈuvẽj̃	nˈuvi	4
-EYES	Latin	oculōs	ˈɔkʊɫoːs	olhos	ˈɔʎuʃ	ˈɔʎoʃ	1
+EYES	Latin	oculōs	ˈɔkʊɫoːs	olhos	ˈɔʎus	ˈɔʎos	1
+ODOR	Latin	odōrem	ɔdˈoːrɛ̃ː	odor	odˈoh	oðˈoh	1
+ODOR	Latin	olōrem	ɔɫˈoːrɛ̃ː	olor	olˈoh	ˈoh	2
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	pança	pˈɐ̃sɐ	pˈɐ̃si	1
-WORD	Latin	parabolam	parˈabɔɫãː	palavra	palˈavɾɐ	pˈavɾɐ	2
 FATHER	Latin	patrem	pˈatrɛ̃ː	pai	pˈaj	pˈadɾi	3
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	piolho	piˈoʎu	pejˈuʎu	3
-HAIR	Latin	pilum	pˈɪɫʊ̃ː	pelo	pˈelu	pˈew	2
-PODIUM	Latin	podium	pˈɔdiʊ̃ː	poio	pˈoju	pˈuju	1
+LOUSE	Latin	pēduculum	peːdˈʊkʊɫʊ̃ː	piolho	piˈoʎu	pejˈoʎu	2
+PEACH	Latin	persicum	pˈɛrsɪkʊ̃ː	pêssego	pˈeseɡu	pˈɛseɡu	1
 PAIN	Latin	poenam	pˈoe̯nãː	pena	pˈenɐ	pˈejɐ	1
-PUT	Latin	pōnere	pˈoːnɛrɛ	pôr	pˈoh	pˈõhi	2
+PUT	Latin	pōnere	pˈoːnɛrɛ	pôr	pˈoh	põˈeh	3
 POINT	Latin	punctum	pˈʊŋktʊ̃ː	ponto	pˈõtu	pˈũtu	1
 WHO	Latin	quem	kʷˈɛ̃ː	quem	kˈẽj̃	kˈɛ	4
 WHAT	Latin	quid	kʷˈɪd	que	kˈi	kˈed	2
 FIVE	Latin	quīnque	kʷˈiːŋkʷɛ	cinco	sˈĩku	sˈĩki	1
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	rainha	haˈĩj̃ɐ	hˈejnɐ	4
 ROMAN	Latin	rōmānum	roːmˈaːnʊ̃ː	romão	homˈɐ̃w̃	hõmˈɐ̃w̃	1
-RED	Latin	rubeum	rˈʊbeʊ̃ː	ruivo	hˈujvu	hˈujbu	1
 BLOOD	Latin	sanguinem	sˈaŋɡʷɪnɛ̃ː	sangue	sˈɐ̃ɡi	sˈɐ̃ni	1
 KNOW	Latin	sapiam	sˈapiãː	saiba	sˈajbɐ	sˈapjɐ	2
-KNOW	Latin	sapis	sˈapɪs	sabes	sˈabiʃ	sˈabeʃ	1
-WRITE	Latin	scrībere	skrˈiːbɛrɛ	escrever	eskɾevˈeh	eʃkɾivˈeh	2
+KNOW	Latin	sapis	sˈapɪs	sabes	sˈabis	sˈabes	1
+WRITE	Latin	scrībere	skrˈiːbɛrɛ	escrever	eskɾevˈeh	eskɾivˈeh	1
 SEED	Latin	sementem	seːmˈɛntɛ̃ː	semente	semˈẽʧi	sẽmˈẽʧi	1
-WEEK	Latin	septimānam	sɛptɪmˈaːnãː	semana	semˈɐ̃nɐ	setmˈɐ̃	3
+WEEK	Latin	septimānam	sɛptɪmˈaːnãː	semana	semˈɐ̃nɐ	sẽmˈɐ̃	3
+SIX	Latin	sex	sˈɛks	seis	sˈejs	sˈejʃ	1
+DRY	Latin	siccam	sˈɪkkãː	seca	sˈekɐ	sˈɛkɐ	1
 SUN	Latin	sōlem	sˈoːɫɛ̃ː	sol	sˈɔw	sˈow	1
-STAR	Latin	stēllam	stˈeːlʲlʲãː	estrela	eʃtɾˈelɐ	eʃtˈelɐ	1
-ALL	Latin	tōtōs	tˈoːtoːs	todos	tˈoduʃ	tˈodoʃ	1
+ALL	Latin	tōtōs	tˈoːtoːs	todos	tˈodus	tˈodos	1
 COUGH	Latin	tussīre	tʊssˈiːrɛ	tossir	tosˈih	tosˈeh	1
 NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	umbigo	ũbˈiɡu	õbɾˈiɡu	2
-JOURNEY	Latin	viāticum	wiˈaːtɪkʊ̃ː	viagem	viˈaʒẽj̃	bijˈajʒi	7
+COME	Latin	venīre	wɛnˈiːrɛ	vir	vˈih	vẽˈeh	3
+JOURNEY	Latin	viāticum	wiˈaːtɪkʊ̃ː	viagem	viˈaʒẽj̃	viˈajʒi	5
 TWENTY	Latin	vīgintī	wiːɡˈɪntiː	vinte	vˈĩʧi	vˈẽʧi	1
-VOICE	Latin	vōcem	wˈoːkɛ̃ː	voz	vˈɔjʃ	vˈojʃ	1
-YOU	Latin	vōs	wˈoːs	vós	vˈɔjʃ	vˈojʃ	1
+VOICE	Latin	vōcem	wˈoːkɛ̃ː	voz	vˈɔjs	vˈojs	1
+YOU	Latin	vōs	wˈoːs	vós	vˈɔjs	vˈojs	1
+ASH	Old Galician-Portuguese	cĩisa	ʦĩˈiza	cinza	sˈĩzɐ	sĩˈizɐ	3
+EAT	Old Galician-Portuguese	comer	kõmˈeɾ	comer	komˈeh	kõmˈeh	1
+I	Old Galician-Portuguese	eu	ˈɛu	eu	ˈew	ˈɛw	1
+WINTER	Old Galician-Portuguese	inverno	ĩŋβˈeɾno	inverno	ĩvˈɛɦnu	ĩvˈeɦnu	1
+BE BORN	Old Galician-Portuguese	nascer	nasʦˈeɾ	nascer	nasˈeh	nassˈeh	1
+NEIGHBOR	Old Galician-Portuguese	vezinho	βeʣˈĩo	vizinho	vizˈĩj̃u	vezˈĩj̃u	1
+WORM	Old Galician-Portuguese	vermen	βˈɛɾmẽ	verme	vˈɛɦmi	vˈɛɦmẽ	2
+SUMMER	Old Galician-Portuguese	estio	estˈio	estio	esʧˈiw	esʧˈiu	1
+YELLOW	Old Galician-Portuguese	amarelo	ãmaɾˈɛlo	amarelo	amaɾˈɛlu	ɐ̃maɾˈɛlu	2
+ANGEL	Old Galician-Portuguese	angeo	ˈãʤeo	anjo	ˈɐ̃ʒu	ˈɐ̃ʒju	1
+TREE	Old Galician-Portuguese	arvor	ˈaɾβoɾ	árvore	ˈaɦvoɾi	ˈaɦvoh	2
+AUTUMN	Old Galician-Portuguese	outono	ou̯tˈõno	outono	ou̯tˈõnu	otˈõnu	2
+CHAMBER	Old Galician-Portuguese	cámara	kˈãmaɾa	câmara	kˈɐ̃maɾɐ	kˈɐ̃mɐɾɐ	1
+THING	Old Galician-Portuguese	cousa	kˈou̯za	coisa	kˈojzɐ	kˈou̯zɐ	2
+CHERRY	Old Galician-Portuguese	cereija	ʦeɾˈejʤa	cereja	seɾˈeʒɐ	seɾˈejʒɐ	1
+BE ACQUAINTED WITH	Old Galician-Portuguese	connocer	kõɲoʦˈeɾ	conhecer	kõj̃esˈeh	kõj̃osˈeh	1
+BARK	Old Galician-Portuguese	cortiça	koɾtˈiʦa	cortiça	kuhʧˈisɐ	kohʧˈisɐ	1
+THIGH	Old Galician-Portuguese	coixa	kˈojʃa	coxa	kˈoʃɐ	kˈojʃɐ	1
+SHORT	Old Galician-Portuguese	corto	kˈoɾto	curto	kˈuhtu	kˈohtu	1
+TWO	Old Galician-Portuguese	dous	dˈou̯s	dois	dˈojs	dˈou̯s	2
+HUNGER	Old Galician-Portuguese	fame	fˈãme	fome	fˈõmi	fˈɐ̃mi	1
+WOMAN_FEMALE	Old Galician-Portuguese	femẽa	fˈẽmẽa	fêmea	fˈẽmiɐ	fˈẽmejɐ	2
+STRING	Old Galician-Portuguese	fio	fˈio	fio	fˈiw	fˈiu	1
+BEAUTIFUL	Old Galician-Portuguese	fermosa	feɾmˈɔza	formosa	foɦmˈɔzɐ	feɦmˈɔzɐ	1
+BEAUTIFUL	Old Galician-Portuguese	fermoso	feɾmˈozo	formoso	foɦmˈozu	feɦmˈozu	1
+ICE	Old Galician-Portuguese	geo	ʤˈeo	gelo	ʒˈelu	ʒˈɛlu	1
+KNEE	Old Galician-Portuguese	gẽolho	ʤẽˈoʎo	joelho	ʒuˈeʎu	ʒẽˈoʎu	3
+MAN	Old Galician-Portuguese	omẽe	ˈɔmẽe	homem	ˈõmẽj̃	ˈɔmẽi	4
+MAN	Old Galician-Portuguese	ome	ˈɔme	homem	ˈõmẽj̃	ˈɔmi	6
+SHOULDER	Old Galician-Portuguese	ombro	ˈõmbro	ombro	ˈõbɾu	ˈõmbhu	2
+JUDGE	Old Galician-Portuguese	juiz	ʤˈujʣ	juiz	ʒuˈis	ʒˈujs	3
+YOUNG	Old Galician-Portuguese	joven	ʤˈoβẽŋ	jovem	ʒˈɔvẽj̃	ʒˈovẽj̃	1
+MOTHER	Old Galician-Portuguese	mãy	mˈãj	mãe	mˈɐ̃j̃	mˈɐ̃j	1
+I_OBL	Old Galician-Portuguese	me	mˈe	me	mˈi	mˈe	1
+BETTER	Old Galician-Portuguese	mellor	meʎˈoɾ	melhor	meʎˈɔh	meʎˈoh	1
+DIE	Old Galician-Portuguese	morer	moɾˈeɾ	morrer	mohˈeh	moɾˈeh	1
+WOMAN_WIFE	Old Galician-Portuguese	moller	moʎˈɛɾ	mulher	muʎˈɛh	moʎˈɛh	1
+MANY	Old Galician-Portuguese	muito	mˈũjto	muito	mˈũj̃tu	mˈũjtu	1
+FOG	Old Galician-Portuguese	nevoa	nˈɛβoa	névoa	nˈɛvuɐ	nˈɛvoɐ	1
+NONE	Old Galician-Portuguese	niũu	nĩˈũu	nenhum	nẽj̃ˈũ	nĩˈũ	3
+CLOUD	Old Galician-Portuguese	nuve	nˈuβe	nuvem	nˈuvẽj̃	nˈuvi	4
+EYES	Old Galician-Portuguese	olhos	ˈɔʎos	olhos	ˈɔʎus	ˈɔʎos	1
+FOOT	Old Galician-Portuguese	pee	pˈɛe	pé	pˈɛ	pˈɛi	1
+LOUSE	Old Galician-Portuguese	peollo	peˈoʎo	piolho	piˈoʎu	peˈoʎu	1
+PAIN	Old Galician-Portuguese	pẽa	pˈẽa	pena	pˈenɐ	pˈejɐ	1
+PUT	Old Galician-Portuguese	põer	põˈeɾ	pôr	pˈoh	põˈeh	3
+WHAT	Old Galician-Portuguese	que	kˈe	que	kˈi	kˈe	1
+FIVE	Old Galician-Portuguese	cinque	ʦˈĩŋke	cinco	sˈĩku	sˈĩki	1
+QUEEN	Old Galician-Portuguese	reinha	reˈĩa	rainha	haˈĩj̃ɐ	hˈĩj̃ɐ	1
+ROMAN	Old Galician-Portuguese	romão	rõmˈão	romão	homˈɐ̃w̃	hõmˈɐ̃w̃	1
+WRITE	Old Galician-Portuguese	escrivir	eskɾiβˈiɾ	escrever	eskɾevˈeh	eskɾivˈeh	1
+WEEK	Old Galician-Portuguese	semana	semˈana	semana	semˈɐ̃nɐ	semˈanɐ	2
+DRY	Old Galician-Portuguese	seca	sˈɛka	seca	sˈekɐ	sˈɛkɐ	1
+ALL	Old Galician-Portuguese	todos	tˈodos	todos	tˈodus	tˈodos	1
+COUGH	Old Galician-Portuguese	tossir	tosˈiɾ	tossir	tosˈih	tosˈeh	1
+COME	Old Galician-Portuguese	vĩir	βĩˈiɾ	vir	vˈih	vĩˈeh	3
+JOURNEY	Old Galician-Portuguese	viage	βiˈaʤe	viagem	viˈaʒẽj̃	viˈajʒi	5

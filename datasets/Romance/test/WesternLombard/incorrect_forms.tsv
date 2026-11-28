@@ -4,6 +4,7 @@ FLIGHT	Latin	*exvolum	ɛkswˈɔɫʊ̃ː	sgor	zɡˈuːr	ejsʋˈɔl	7
 THIN	Latin	*fīnum	fˈiːnʊ̃ː	fin	fˈĩ	fˈĩː	1
 LIVER	Latin	*fitācum	fˈɪtaːkʊ̃ː	fidegh	fˈiːdɛk	fˈeak	4
 STRENGTH	Latin	*fortiam	fˈɔrtiãː	forza	fˈɔrza	fˈɔrʧa	1
+COLD	Latin	*frigdum	frˈɪɡdʊ̃ː	fregg	frˈɛʧ	frˈejt	3
 CAT	Latin	*gattum	ɡˈattʊ̃ː	gat	ɡˈɑːt	ɡˈat	2
 ICE	Latin	*glacium	ɡɫˈakiʊ̃ː	giaç	ʤˈɑːs	ʤˈas	2
 GRAIN	Latin	*grāna	ɡrˈaːna	grana	ɡrˈɑːna	ɡrˈana	2
@@ -18,8 +19,9 @@ ALL	Latin	*tōttī	tˈoːttiː	tucc	tˈyʧ	tˈot	2
 ALL	Latin	*tōttum	tˈoːttʊ̃ː	tut	tˈyːt	tˈot	2
 NEIGHBOR	Latin	*vēcīnum	weːkˈiːnʊ̃ː	vexin	veʒˈĩ	ʋezˈĩː	3
 SHAME	Latin	*verecunniam	wɛrɛkˈʊnniãː	vergògna	verɡˈɔɲa	ʋerɡˈuɲa	2
+WORM	Latin	*verminem	wˈɛrmɪnɛ̃ː	vermen	vˈɛrmen	ʋˈɛrmne	3
 NEEDLE	Latin	acūculam	akˈuːkʊɫãː	aguja	aɡˈyːʒa	aɡˈyʤa	2
-HELP	Latin	adiūtāre	adiuːtˈaːrɛ	vutà	vytˈa	ajdˈa	3
+HELP	Latin	adiūtāre	adiuːtˈaːrɛ	vutà	vytˈa	aʝydˈa	3
 EQUAL	Latin	aequālem	ae̯kʷˈaːɫɛ̃	inguaa	ĩɡwˈɑː	eɡwˈal	4
 SUMMER	Latin	aestātem	ae̯stˈaːtɛ̃ː	estaa	estˈɑː	estˈa	2
 GARLIC	Latin	ālium	ˈaːlʲiʊ̃ː	ail	ˈajl	ˈaj	1
@@ -37,7 +39,7 @@ LISTEN	Latin	auscultāre	au̯skʊɫtˈaːrɛ	scoltà	skultˈa	eskultˈa	1
 GOOSE	Latin	avicam	ˈawɪkãː	oca	ˈoːka	ˈɔka	2
 BIRD	Latin	avicellum	awɪkˈɛlʲlʲʊ̃ː	usel	uzˈɛl	ɔʧˈɛl	2
 BATH	Latin	baneum	bˈaneʊ̃ː	bagn	bˈɑːɲ	bˈaɲ	2
-WELL	Latin	bene	bˈɛnɛ	ben	bˈẽ	bjˈẽː	2
+WELL	Latin	bene	bˈɛnɛ	ben	bˈẽ	bi̯ˈẽː	3
 DRINK	Latin	bibere	bˈɪbɛrɛ	bever	bˈeːver	bˈeʋre	3
 WHITE	Latin	blancum	bɫˈaŋkʊ̃ː	bianc	bjˈãk	bjˈãːk	1
 GOOD	Latin	bonae	bˈɔnae̯	bon	bˈũ	bˈũː	1
@@ -59,7 +61,7 @@ HUNDRED	Latin	centum	kˈɛntʊ̃ː	cent	ʧˈẽt	ʧˈɛ̃ːt	2
 WAX	Latin	cēram	kˈeːrãː	cera	ʧˈeːra	ʧˈera	1
 ASH	Latin	cinerem	kˈɪnɛrɛ̃ː	cender	ʧˈẽder	ʧˈẽːdre	3
 SEARCH	Latin	circāre	kɪrkˈaːrɛ	cercar	ʧerkˈɑːr	ʧerkˈa	3
-CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	cità	ʧitˈa	ʧiwtˈa	1
+CITY	Latin	cīvitātem	kiːwɪtˈaːtɛ̃ː	cità	ʧitˈa	ʧitˈat	1
 KEY	Latin	clāvem	kɫˈaːwɛ̃ː	ciav	ʧˈɑːf	ʧˈaf	2
 TAIL	Latin	cōdam	kˈoːdãː	coa	kˈuːa	kˈoa	2
 COLOR	Latin	colōrem	koɫˈoːrɛ̃ː	culur	kylˈyːr	kulˈu	4
@@ -96,11 +98,10 @@ FLOWER	Latin	flōrem	fɫˈoːrɛ̃ː	fior	fjˈuːr	fjˈur	1
 RIVER	Latin	flūmen	fɫˈuːmɛ̃ː	fium	fjˈyːm	fjˈym	1
 FIRE	Latin	focum	fˈɔkʊ̃ː	fœg	fˈøːk	fˈøk	1
 LEAF	Latin	foliam	fˈɔlʲiãː	fœia	fˈøːja	fˈøʤa	2
-COLD	Latin	frīgidum	frˈiːɡɪdʊ̃ː	fregg	frˈɛʧ	frˈit	2
 FRUIT	Latin	frūctum	frˈuːktʊ̃ː	frutt	frˈyt	frˈujt	2
 SMOKE	Latin	fūmum	fˈuːmʊ̃ː	fym	fˈyːm	fˈym	1
 YELLOW	Latin	galbinum	ɡˈaɫbɪnʊ̃ː	jald	ʒˈalt	ɡˈalne	3
-JOY	Latin	gaudiam	ɡˈau̯diãː	joia	ʒˈɔja	ɡˈɔʤa	2
+JOY	Latin	gaudiam	ɡˈau̯diãː	joia	ʒˈɔja	ɡˈɔʝa	2
 FREEZE	Latin	gelāre	ɡɛɫˈaːrɛ	jelà	ʒelˈa	ʤelˈa	1
 KNEE	Latin	genuculum	ɡɛnˈʊkʊɫʊ̃ː	jenœgg	ʒenˈœʧ	ʤenˈuʧ	2
 BIG	Latin	grandem	ɡrˈandɛ̃ː	grand	ɡrˈãt	ɡrˈãːt	1
@@ -119,7 +120,7 @@ WOOL	Latin	lānam	ɫˈaːnãː	lana	lˈɑːna	lˈana	2
 BED	Latin	lectum	ɫˈɛktʊ̃ː	lecc	lˈɛʧ	lˈejt	3
 LAW	Latin	lēgem	ɫˈeːɡɛ̃	legg	lˈɛʧ	lˈeʧ	1
 READ	Latin	legere	ɫˈɛɡɛrɛ	legg	lˈɛʧ	lˈejre	4
-LION	Latin	leōnem	ɫeˈoːnɛ̃ː	leon	leˈũ	jˈũː	3
+LION	Latin	leōnem	ɫeˈoːnɛ̃ː	leon	leˈũ	ljˈũː	2
 FREE	Latin	līberum	lʲˈiːbɛrʊ̃ː	liber	lˈiːber	lˈiʋre	3
 WOOD	Latin	lignum	lʲˈɪɡnʊ̃ː	legn	lˈeːɲ	lˈeɲ	1
 TONGUE	Latin	linguam	lʲˈɪŋɡʷãː	lengua	lˈẽɡwa	lˈẽːɡwa	1
@@ -137,16 +138,16 @@ MATURE	Latin	mātūrum	maːtˈuːrʊ̃ː	madur	madˈyːr	madˈy	2
 I_OBL	Latin	mē	mˈeː	mi	mˈi	mˈe	1
 DOCTOR	Latin	medicum	mˈɛdɪkʊ̃ː	medich	mˈeːdik	mˈɛʤʤe	5
 HALF	Latin	medietātem	medietˈaːtɛ̃	metaa	metˈɑː	mejtˈa	3
-MIDDLE	Latin	medium	mˈɛdiʊ̃ː	mezz	mˈɛs	mˈeʧ	2
+MIDDLE	Latin	medium	mˈɛdiʊ̃ː	mezz	mˈɛs	mˈeʝ	2
 BETTER	Latin	meliōrem	mɛlʲiˈoːrɛ̃ː	meior	mɛjˈuːr	meʤˈu	4
 BETTER	Latin	melius	mˈɛlʲiʊs	meji	mˈeːʒi	mˈejs	3
 THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	mil	mˈiːl	mˈil	1
 MOUNTAIN	Latin	montaniam	mɔntˈaniãː	montagna	mũtˈɑːɲa	mũtˈaɲa	2
-WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	mié	mjˈe	muʤˈɛ	3
+WOMAN_WIFE	Latin	mulierem	mʊlʲiˈɛrɛ̃ː	mié	mjˈe	muʤˈe	2
 FLY	Latin	muscam	mˈʊskãː	mosca	mˈuska	mˈoska	1
 NOSE	Latin	nāsum	nˈaːsʊ̃ː	nas	nˈɑːs	nˈas	2
 NONE	Latin	nē ipse ūnum	neː‿ipse‿ˈuːnʊ̃ː	nissü	nisˈỹ	ɲisˈỹː	2
-FOG	Latin	nebulam	nˈɛbʊɫãː	nebia	nˈɛbja	nˈeʋja	2
+FOG	Latin	nebulam	nˈɛbʊɫãː	nebia	nˈɛbja	nˈebja	1
 BLACK	Latin	nigrum	nˈɪɡrʊ̃ː	neger	nˈeːɡer	nˈeɣr	3
 SNOW	Latin	nivem	nˈɪwɛ̃ː	nev	nˈeːf	nˈef	1
 NIGHT	Latin	noctem	nˈɔktɛ̃ː	nott	nˈɔt	nˈøjt	2
@@ -170,10 +171,10 @@ BREAD	Latin	pānem	pˈaːnɛ̃ː	pan	pˈã	pˈãː	1
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	pança	pˈãsa	pˈãːʧ	2
 FATHER	Latin	patrem	pˈatrɛ̃ː	pader	pˈɑːder	pˈare	4
 LITTLE	Latin	paucum	pˈau̯kʊ̃ː	pooch	pˈoːk	pˈɔk	2
-POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pover	pˈoːver	pˈɔbre	4
+POOR	Latin	pauperem	pˈau̯pɛrɛ̃ː	pover	pˈoːver	pˈɔʋre	4
 SHEEP	Latin	pecora	pˈɛkɔra	pegora	pˈeɡura	pˈeɡra	1
 BREAST	Latin	pectum	pˈɛktʊ̃ː	pecc	pˈɛʧ	pˈejt	3
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	pidocc	pidˈɔʧ	peðˈyʧ	3
+LOUSE	Latin	pēduculum	peːdˈʊkʊɫʊ̃ː	pidocc	pidˈɔʧ	peˈuʧ	3
 PEACH	Latin	persicum	pˈɛrsɪkʊ̃ː	pesc	pˈɛsk	pˈɛrsek	2
 STONE	Latin	petram	pˈɛtrãː	prea	prˈeːa	pˈera	2
 HAIR	Latin	pilum	pˈɪɫʊ̃ː	pel	pˈeːl	pˈel	1
@@ -192,10 +193,10 @@ POINT	Latin	punctum	pˈʊŋktʊ̃ː	pont	pˈũt	pˈũːt	1
 WELL	Latin	puteum	pˈʊteʊ̃ː	pozz	pˈus	pˈoʧ	2
 FOUR	Latin	quattuor	kʷˈattuɔr	quater	kwˈɑːter	kwˈatre	4
 WHO	Latin	quī	kʷˈiː	qi	kˈi	ʧˈi	1
-WHAT	Latin	quid	kʷˈɪd	qe	kˈe	ʧˈe	1
+WHAT	Latin	quid	kʷˈɪd	qe	kˈe	ʧˈet	2
 FIFTY	Latin	quīnquāgintā	kʷiːŋkʷaːɡˈɪntaː	cinquanta	ʧĩkwˈãta	ʧĩkwˈãːta	1
 FIVE	Latin	quīnque	kʷˈiːŋkʷɛ	cinch	ʧˈĩk	ʧˈĩːk	1
-ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	radis	radˈiːs	raðˈis	2
+ROOT	Latin	rādīcem	raːdˈiːkɛ̃ː	radis	radˈiːs	raˈis	2
 REASON	Latin	ratiōnem	ratiˈoːnɛ̃ː	rexon	reʒˈũ	razˈũː	3
 KING	Latin	rēgem	rˈeːɡɛ̃ː	re	rˈɛ	rˈeʧ	2
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	regina	reʤˈiːna	rˈejna	4
@@ -203,7 +204,6 @@ ROUND	Latin	retundum	rɛtˈʊndʊ̃ː	redond	redˈũt	redˈũːt	1
 ROMAN	Latin	rōmānum	roːmˈaːnʊ̃ː	roman	rumˈã	rumˈãː	1
 WHEEL	Latin	rotam	rˈɔtãː	rœda	rˈøːda	rˈøa	2
 RED	Latin	russum	rˈʊssʊ̃ː	russ	rˈus	rˈos	1
-SAND	Latin	sabula	sˈabʊɫa	sabia	sˈabja	sˈaʋja	1
 ROCK	Latin	saksum	sˈaksʊ̃ː	sass	sˈas	sˈajs	1
 SALT	Latin	salem	sˈaɫɛ̃ː	sal	sˈɑːl	sˈal	2
 HEALTH	Latin	salūtem	saɫˈuːtɛ̃ː	salut	salˈyːt	salˈy	2
@@ -212,7 +212,7 @@ SACRED	Latin	sānctum	sˈaːŋktʊ̃ː	sant	sˈãt	sˈãːt	1
 BLOOD	Latin	sanguem	sˈaŋɡʷɛ̃ː	sang	sˈãk	sˈãːk	1
 HEALTHY	Latin	sānum	sˈaːnʊ̃ː	san	sˈã	sˈãː	1
 KNOW	Latin	sapere	sˈapɛrɛ	savè	savˈɛ	sˈaʋre	4
-WISE	Latin	sapidum	sˈapɪdʊ̃ː	savi	sˈavi	sˈaːʋe	3
+WISE	Latin	sapidum	sˈapɪdʊ̃ː	savi	sˈavi	sˈaʋje	3
 BARK	Latin	scorteam	skˈɔrteãː	scorza	skˈɔrsa	skˈɔrʧa	1
 WRITE	Latin	scrībere	skrˈiːbɛrɛ	scriv	skrˈiːf	skrˈiʋre	3
 SAFE	Latin	sēcūrum	seːkˈuːrʊ̃ː	segur	seɡˈyːr	seɡˈy	2
@@ -238,7 +238,6 @@ ONE	Latin	unum	ˈuːnʊ̃ː	vun	vˈỹ	ˈỹː	2
 COW	Latin	vaccam	wˈakkãː	vaca	vˈɑːka	ʋˈaːka	2
 COME	Latin	venīre	wɛnˈiːrɛ	vegnì	veɲˈi	ʋenˈi	2
 WIND	Latin	ventum	wˈɛntʊ̃ː	vent	vˈẽt	ʋˈɛ̃ːt	3
-WORM	Latin	vermem	wˈɛrmɛ̃ː	vermen	vˈɛrmen	ʋˈɛrm	3
 OLD	Latin	vetulum	wˈɛtʊɫʊ̃ː	vegg	vˈɛʧ	ʋˈeʧ	2
 ROAD	Latin	viam	wˈiãː	via	vˈiːa	ʋˈia	2
 JOURNEY	Latin	viāticum	wiˈaːtɪkʊ̃ː	viag	vjˈaʧ	ʋiˈaʤʤe	5

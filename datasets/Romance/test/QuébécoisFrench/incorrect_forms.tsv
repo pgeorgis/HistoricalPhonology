@@ -1,11 +1,10 @@
 concept	ancestor	etymonOrth	etymonPhon	expectedOrth	expectedPhon	actualPhon	distance
-CLAY	Latin	*argillam	arɡˈiːlʲlʲãː	argile	aʁʒɪl	aʁjɪl	1
 GRAIN	Latin	*grāna	ɡrˈaːna	graine	ɡʁæɪ̯n	ɡʁɛn	3
 FAT	Latin	*grassam	ɡrˈassãː	graisse	ɡʁæɪ̯s	ɡʁɑs	3
-HE	Latin	*illui	ˈɪlʲlʲuɪ	lui	lɥi	œ	3
+HE	Latin	*illui	ˈɪlʲlʲuɪ	lui	ly̯i	y	3
 SUN	Latin	*sōliculum	soːɫˈɪkʊɫʊ̃ː	soleil	sɔlæɪ̯j	sulɛj	4
 FLIGHT	Latin	*volum	wˈɔɫʊ̃ː	vol	vɔl	vu	2
-NEEDLE	Latin	acūculam	akˈuːkʊɫãː	aiguille	æɪ̯ɡɥɪj	aɡyj	5
+NEEDLE	Latin	acūculam	akˈuːkʊɫãː	aiguille	æɪ̯ɡy̯ɪj	aɡyj	5
 HELP	Latin	adiūtāre	adiuːtˈaːrɛ	aider	æɪ̯de	ɛde	3
 HELP	Latin	adiūtō	adiˈuːtoː	aide	æɪ̯d	ɛy	4
 EQUAL	Latin	aequālem	ae̯kʷˈaːɫɛ̃	égal	eɡal	œɡal	1
@@ -13,13 +12,14 @@ ANGEL	Latin	angelum	ˈaŋɡɛɫʊ̃ː	ange	ãʒ	ẽɪ̯̃ʒœl	6
 SOUL	Latin	animam	ˈanɪmãː	âme	ɑm	am	1
 BEE	Latin	apiculam	apˈɪkʊɫãː	abeille	abæɪ̯j	abɛj	3
 SPIDER	Latin	arāneam	arˈaːneãː	araignée	aʁɛɲe	aʁaɲ	2
-SHEEP	Latin	berbēcem	bɛrbˈeːkɛ̃ː	brebis	bʁœbi	bæɛ̯ʁbwɛ	6
+SHEEP	Latin	berbēcem	bɛrbˈeːkɛ̃ː	brebis	bʁœbi	bæɛ̯ʁbu̯ɛ	7
 HAIR	Latin	capillum	kapˈɪlʲlʲʊ̃ː	cheveu	ʃœvøʏ̯	ʃœvœ	3
+CHAIN	Latin	catēnam	katˈeːnãː	chaîne	ʃæɪ̯n	ʃɛn	3
 CAT	Latin	cattum	kˈattʊ̃ː	chat	ʃɑ	ʃa	1
 SEARCH	Latin	circāre	kɪrkˈaːrɛ	chercher	ʃæɛ̯ʁʃe	sæɛ̯ʁʃe	1
 KEY	Latin	clāvem	kɫˈaːwɛ̃ː	clé	kle	klɛf	2
 TAIL	Latin	cōdam	kˈoːdãː	queue	køʏ̯	kœ	3
-BE ACQUAINTED WITH	Latin	conōscere	kɔnˈoːskɛrɛ	connaître	kɔnæɪ̯tʁ	kɔnui̯tʁ	2
+BE ACQUAINTED WITH	Latin	conōscere	kɔnˈoːskɛrɛ	connaître	kɔnæɪ̯tʁ	kɔnwi̯tʁ	2
 GOD	Latin	deum	dˈeʊ̃ː	dieu	ʣjøʏ̯	ʣjœ	3
 LADY	Latin	dominam	dˈɔmɪnãː	dame	dam	dɔm	1
 SLEEP	Latin	dormīre	dɔrmˈiːrɛ	dormir	dɑɔ̯ʁmɪi̯ʁ	dʊu̯ʁmɪi̯ʁ	2
@@ -29,70 +29,69 @@ WOMAN_FEMALE	Latin	fēminam	fˈeːmɪnãː	femme	fam	fɛm	1
 DAUGHTER	Latin	fīliam	fˈiːlʲiãː	fille	fɪj	fij	1
 STRING	Latin	filicellam	filʲikˈɛlʲlʲãː	ficelle	fisɛl	fizɛl	1
 SON	Latin	filius	fˈiːlʲiʊs	fils	fɪs	fi	2
-STRING	Latin	filum	fˈiːɫʊ̃ː	fil	fɪl	fi	2
 FIRE	Latin	focum	fˈɔkʊ̃ː	feu	føʏ̯	fœ	3
 ICE	Latin	gelū	ɡˈɛɫuː	gel	ʒɛl	ʒo	2
-NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	gentil	ʒãʦi	ʒœnʦi	2
+NICE	Latin	gentīlem	ɡɛntˈiːɫɛ̃ː	gentil	ʒãʦi	ʒœnʦɪl	4
 GUMS	Latin	gingīvam	ɡɪŋɡˈiːwãː	gencive	ʒãsɪi̯v	ʒœ̃i̯nʒɪi̯v	5
 BIG	Latin	grandem	ɡrˈandɛ̃ː	grand	ɡʁã	ɡʁẽɪ̯̃	4
 SPAIN	Latin	Hispāniam	hɪspˈaːniãː	Espagne	ɛspaɲ	epaɲ	2
-HE	Latin	illī	ˈɪlʲlʲiː	il	ɪl	œ	2
 GAME	Latin	iocum	jˈɔkʊ̃ː	jeu	ʒøʏ̯	ʒœ	3
 JUDGE	Latin	iūdicem	jˈuːdɪkɛ̃ː	juge	ʒʏy̯ʒ	ʒʏy̯z	1
-JUNE	Latin	iūnium	jˈuːniʊ̃ː	juin	ʒɥẽɪ̯̃	ʒwẽɪ̯̃	1
+JUNE	Latin	iūnium	jˈuːniʊ̃ː	juin	ʒy̯ẽɪ̯̃	ʒu̯ẽɪ̯̃	1
 YOUNG	Latin	iuvenem	jˈuwɛnɛ̃ː	jeune	ʒœn	ʒuvœn	2
-PLACE	Latin	locum	ɫˈɔkʊ̃ː	lieu	ljøʏ̯	ljœ	3
-FIGHT	Latin	lūctam	ɫˈuːktãː	lutte	lʏt	lɥɪt	2
-WOLF	Latin	lupum	ɫˈʊpʊ̃ː	loup	lu	lʊf	2
-BETTER	Latin	melius	mˈɛlʲiʊs	mieux	mjøʏ̯	mjœ	3
-CRUMB	Latin	mīcam	mˈiːkãː	mie	mi	mwɛ	2
-THOUSAND	Latin	mīlle	mˈiːlʲlʲɛ	mille	mɪl	mi	2
+LAW	Latin	lēgem	ɫˈeːɡɛ̃	loi	lu̯ɛ	lu̯e	1
+PLACE	Latin	locum	ɫˈɔkʊ̃ː	lieu	li̯øʏ̯	li̯œ	3
+FIGHT	Latin	lūctam	ɫˈuːktãː	lutte	lʏt	ly̯ɪt	3
+WOLF	Latin	lupum	ɫˈʊpʊ̃ː	loup	lu	lœ	1
+I_OBL	Latin	mē	mˈeː	moi	mu̯ɛ	mu̯e	1
+BETTER	Latin	melius	mˈɛlʲiʊs	mieux	mi̯øʏ̯	mi̯œ	3
+CRUMB	Latin	mīcam	mˈiːkãː	mie	mi	mu̯ɛ	3
 KNOT	Latin	nōdum	nˈoːdʊ̃ː	nœud	nøʏ̯	nœ	3
 CLOUD	Latin	nūbem	nˈuːbɛ̃ː	nue~nuage	ny~nɥaʒ	nʏf	2
 DARK	Latin	obscūrum	opskˈuːrʊ̃ː	obscur	ɔpskʏy̯ʁ	ekʏy̯ʁ	3
-EYES	Latin	oculōs	ˈɔkʊɫoːs	yeux	jøʏ̯	jœ	3
+EYES	Latin	oculōs	ˈɔkʊɫoːs	yeux	i̯øʏ̯	i̯œ	3
 WORK	Latin	operam	ˈɔpɛrãː	œuvre	øʏ̯vʁ	œːvʁ	3
 BONE	Latin	ossum	ˈɔssʊ̃ː	os	ɔs	ɔ	1
 SHEEP	Latin	oviculam	owˈɪkʊɫãː	ouaille	waj	uvɛj	3
 BELLY	Latin	panticem	pˈantɪkɛ̃ː	panse	pãs	pẽɪ̯̃	4
 LITTLE	Latin	paucum	pˈau̯kʊ̃ː	peu	pøʏ̯	pɔk	3
-LOUSE	Latin	pēduculum	peːdˈukʊɫʊ̃ː	pou	pu	pyj	2
-FISH	Latin	pisciōnem	pɪskiˈoːnɛ̃ː	poisson	pwɛsɒ̃ʊ̯̃	pesɒ̃ʊ̯̃	2
+FISH	Latin	pisciōnem	pɪskiˈoːnɛ̃ː	poisson	pu̯ɛsɒ̃ʊ̯̃	pesɒ̃ʊ̯̃	3
 WEEP	Latin	plōrāre	pɫoːrˈaːrɛ	pleurer	plœʁe	pluʁe	1
 PIG	Latin	porcum	pˈɔrkʊ̃ː	porc	pɑɔ̯ʁ	pɑɔ̯ʁk	1
-WHAT	Latin	quid	kʷˈɪd	quoi~que	kwɛ~kœ	ke	1
+WHAT	Latin	quid	kʷˈɪd	quoi~que	ku̯ɛ~kœ	ke	1
 ROOT	Latin	rādīcīnam	raːdiːkˈiːnãː	racine	ʁasɪn	ʁazɪn	1
+KING	Latin	rēgem	rˈeːɡɛ̃ː	roi	ʁu̯ɛ	ʁu̯e	1
 QUEEN	Latin	rēgīnam	reːɡˈiːnãː	reine	ʁæɪ̯n	ʁɛn	3
 RIVER	Latin	rīvum	rˈiːwʊ̃ː	ru	ʁy	ʁɪf	2
 SALT	Latin	salem	sˈaɫɛ̃ː	sel	sɛl	sœ	2
-KNOW	Latin	sapere	sˈapɛrɛ	savoir	savwæɛ̯ʁ	sæɛ̯ʁ	3
+KNOW	Latin	sapere	sˈapɛrɛ	savoir	savu̯æɛ̯ʁ	sæɛ̯ʁ	4
 KNOW	Latin	sapis	sˈapɪs	sais	sæɪ̯	sɛ	3
 KNOWN	Latin	sapūtum	sapˈuːtʊ̃ː	su	sy	savy	2
 SEVEN	Latin	septem	sˈɛptɛ̃	sept	sɛt	sɛ	1
 WEEK	Latin	septimānam	sɛptɪmˈaːnãː	semaine	sœmæɪ̯n	sœmɛn	3
 STATE	Latin	statum	stˈatʊ̃ː	état	etɑ	ete	1
-ABOVE	Latin	super	sˈʊpɛr	sur	sʏy̯ʁ	sʊu̯vʁ	3
-THREE	Latin	trēs	trˈeːs	trois	tʁwɛ	tʁe	2
+THREE	Latin	trēs	trˈeːs	trois	tʁu̯ɛ	tʁe	3
 COUGH	Latin	tussīre	tʊssˈiːrɛ	tousser	tuse	tusɪi̯ʁ	4
-NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	nombril	nɒ̃ʊ̯̃bʁi	ɒ̃ʊ̯̃bli	2
-OLD	Latin	vetulus	wˈɛtʊɫʊs	vieux	vjøʏ̯	vjœ	3
+NAVEL	Latin	umbilīcum	ʊmbɪlʲˈiːkʊ̃ː	nombril	nɒ̃ʊ̯̃bʁil	ɒ̃ʊ̯̃bli	3
+OLD	Latin	vetulus	wˈɛtʊɫʊs	vieux	vi̯øʏ̯	vi̯œ	3
 FLY	Latin	volāre	wɔɫˈaːrɛ	voler	vɔle	vule	1
 FAT	Old French	gresse	ɡrˈɛsə	graisse	ɡʁæɪ̯s	ɡʁɛs	3
 SUN	Old French	soleil	solˈeʎ	soleil	sɔlæɪ̯j	sulɛj	4
-NEEDLE	Old French	aguille	aɡˈyʎə	aiguille	æɪ̯ɡɥɪj	aɡyj	5
-HELP	Old French	aidier	ai̯djˈer	aider	æɪ̯de	ɛde	3
+NEEDLE	Old French	aguille	aɡˈyʎə	aiguille	æɪ̯ɡy̯ɪj	aɡyj	5
+HELP	Old French	aidier	ai̯di̯ˈer	aider	æɪ̯de	ɛde	3
 HELP	Old French	aiu	ajˈy	aide	æɪ̯d	ɛy	4
 HELP	Old French	aï	ˈaj	aide	æɪ̯d	e	4
 ANGEL	Old French	angle	ˈãnɡlə	ange	ãʒ	ãɡl	2
 SOUL	Old French	ame	ˈãmə	âme	ɑm	am	1
 SHEEP	Old French	berbiz	bərbˈiʦ	brebis	bʁœbi	bœːʁbi	3
 HAIR	Old French	chevel	ʧəvˈel	cheveu	ʃœvøʏ̯	ʃœvœ	3
+CHAIN	Old French	chaeine	ʧəˈẽi̯nə	chaîne	ʃæɪ̯n	ʃɛn	3
 CAT	Old French	chat	ʧˈat	chat	ʃɑ	ʃa	1
-SEARCH	Old French	cerchier	ʦerʧjˈer	chercher	ʃæɛ̯ʁʃe	sæɛ̯ʁʃe	1
+SEARCH	Old French	cerchier	ʦerʧi̯ˈer	chercher	ʃæɛ̯ʁʃe	sæɛ̯ʁʃe	1
 CITY	Old French	citet	ʦitˈeθ	cité	site	sitɛθ	2
 KEY	Old French	clef	klˈef	clé	kle	klɛf	2
 TAIL	Old French	queue	kˈeu̯ə	queue	køʏ̯	kœ	3
-BE ACQUAINTED WITH	Old French	conoistre	kõnˈoːi̯trə	connaître	kɔnæɪ̯tʁ	kɔnui̯tʁ	2
+BE ACQUAINTED WITH	Old French	conoistre	kõnˈoːi̯trə	connaître	kɔnæɪ̯tʁ	kɔnwi̯tʁ	2
 GOD	Old French	dieu	djˈeu̯	dieu	ʣjøʏ̯	ʣjœ	3
 SLEEP	Old French	dormir	dormˈir	dormir	dɑɔ̯ʁmɪi̯ʁ	dʊu̯ʁmɪi̯ʁ	2
 TWO	Old French	deus	dˈeu̯s	deux	døʏ̯	dœ	3
@@ -102,26 +101,26 @@ FATE	Old French	fae	fˈaə	fée	fe	fa	1
 WOMAN_FEMALE	Old French	feme	fˈẽmə	femme	fam	fɛm	1
 DAUGHTER	Old French	fille	fˈiʎə	fille	fɪj	fij	1
 SON	Old French	filz	fˈiʎʦ	fils	fɪs	fij	2
-STRING	Old French	fil	fˈil	fil	fɪl	fi	2
-FIRE	Old French	fueu	fwˈeu̯	feu	føʏ̯	fœ	3
-NICE	Old French	gentil	ʤẽntˈil	gentil	ʒãʦi	ʒẽɪ̯̃ʦi	4
+FIRE	Old French	fueu	fu̯ˈeu̯	feu	føʏ̯	fœ	3
+NICE	Old French	gentil	ʤẽntˈil	gentil	ʒãʦi	ʒẽɪ̯̃ʦɪl	6
 SPAIN	Old French	Espaigne	eːpˈãi̯ɲə	Espagne	ɛspaɲ	epɛɲ	3
-HE	Old French	il	ˈil	il	ɪl	i	2
 GAME	Old French	geu	ʤˈeu̯	jeu	ʒøʏ̯	ʒœ	3
-PLACE	Old French	lueu	ljˈeu̯	lieu	ljøʏ̯	ljœ	3
-WOLF	Old French	leu	lˈɛw	loup	lu	lo	1
-HALF	Old French	meitié	mejtjˈe	moitié	mwɛʦje	mɛʦje	1
-BETTER	Old French	mieuz	mjˈeu̯ʦ	mieux	mjøʏ̯	mjœ	3
-THOUSAND	Old French	mil	mˈil	mille	mɪl	mi	2
+LAW	Old French	loi	lˈoi̯	loi	lu̯ɛ	lu̯e	1
+PLACE	Old French	lueu	li̯ˈeu̯	lieu	li̯øʏ̯	li̯œ	3
+WOLF	Old French	leu	lˈeu̯	loup	lu	lœ	1
+I_OBL	Old French	moi	mˈoi̯	moi	mu̯ɛ	mu̯e	1
+HALF	Old French	meitié	mejti̯ˈe	moitié	mu̯ɛʦi̯e	mɛʦi̯e	2
+BETTER	Old French	mieuz	mi̯ˈeu̯ʦ	mieux	mi̯øʏ̯	mi̯œ	3
 KNOT	Old French	neu	nˈeu̯	nœud	nøʏ̯	nœ	3
 DARK	Old French	oscur	oskˈyr	obscur	ɔpskʏy̯ʁ	ʊskʏy̯ʁ	2
-EYES	Old French	ieuz	jˈeu̯ʦ	yeux	jøʏ̯	jœ	3
-WORK	Old French	uevre	wˈevrə	œuvre	øʏ̯vʁ	œːvʁ	3
+EYES	Old French	ieuz	i̯ˈeu̯ʦ	yeux	i̯øʏ̯	i̯œ	3
+WORK	Old French	uevre	u̯ˈevrə	œuvre	øʏ̯vʁ	œːvʁ	3
 BONE	Old French	os	ˈɔs	os	ɔs	ɔ	1
-LITTLE	Old French	poi	pˈoi̯	peu	pøʏ̯	pwɛ	3
+LITTLE	Old French	poi	pˈoi̯	peu	pøʏ̯	pu̯e	3
 WEEP	Old French	plorer	plorˈer	pleurer	plœʁe	pluʁe	1
 PIG	Old French	porc	pˈɔrk	porc	pɑɔ̯ʁ	pɑɔ̯ʁk	1
 ROOT	Old French	raicine	rai̯ʦˈĩnə	racine	ʁasɪn	ʁɛsɪn	1
+KING	Old French	roi	rˈoi̯	roi	ʁu̯ɛ	ʁu̯e	1
 QUEEN	Old French	reyne	rˈẽi̯nə	reine	ʁæɪ̯n	ʁɛn	3
 RIVER	Old French	riu	rˈiw	ru	ʁy	ʁi	1
 SALT	Old French	sel	sˈel	sel	sɛl	sœ	2
@@ -131,4 +130,5 @@ SEVEN	Old French	set	sˈɛt	sept	sɛt	sɛ	1
 WEEK	Old French	semaine	səmˈãi̯nə	semaine	sœmæɪ̯n	sœmɛn	3
 STATE	Old French	estat	eːtˈaθ	état	etɑ	etaθ	2
 COUGH	Old French	tossir	tosˈir	tousser	tuse	tusɪi̯ʁ	4
+NAVEL	Old French	nonbril	nõmbrˈil	nombril	nɒ̃ʊ̯̃bʁil	nɒ̃ʊ̯̃bʁɪl	1
 FLY	Old French	voler	volˈer	voler	vɔle	vule	1

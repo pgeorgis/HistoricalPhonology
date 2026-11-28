@@ -1,13 +1,13 @@
 from datasets.Romance.transforms.EarlyRomance import ProtoRomance
 from datasets.Romance.transforms.GalloRomance.OccitanoRomance import OldCatalan
-from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance
-from datasets.Romance.transforms.regions import Asturias, Castile, Leon, TierradeMiranda
-from histphon.constants import VOWELS
+from datasets.Romance.transforms.IberoRomance.IberoRomance import ProtoIberianRomance, IberianSecondLenition
+from datasets.Romance.transforms.regions import Asturias, Castile, Leon, Pyrenees, TierradeMiranda
+from histphon.constants import VERB_TAG, VOWELS
 from histphon.reconstruction import Lect, Reflex
 from phonUtils.phonUtils.phonTransforms import degeminate
 
 
-def Iberian2OldSpanish(word: Reflex, **kwargs):
+def toOldSpanish(word: Reflex, **kwargs):
     # OLD SPANISH
     if word.in_region(Castile):
         word.set_stage("Old Castilian")
@@ -17,6 +17,9 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
         word.set_stage("Old Leonese")
     else:
         word.set_stage('Old Spanish')
+
+    # /r, l/ are reversed in adjacent syllables
+    word.sub(r'r(ˈ?[aeɛioɔu][^ˈaeɛioɔul]?)l(?!l)', r'l\1r', description='/r, l/ are reversed in adjacent syllables')
     
     # Nasal place assimilation
     word.set_rule(
@@ -53,17 +56,21 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
         description='Nasal place assimilation'
     )
 
-    # /eo, ɛɔ/ > /jo/
-    word.sub(r'(ˈ?)[eɛ][oɔ]', r'j\1o', description='/eo, ɛɔ/ > /jo/')
+    # /eV/ > /jV/
+    word.multisub(
+        patterns=[r'(?<!ˈ)[eɛi]j?(ˈ?[oɔa])', r'(ˈ?)[eɛ]j?(ˈ?[oɔa])'],
+        repls=[r'j\1', r'j\1\2'],
+        description='/eV, iV/ > /jV/'
+    )
 
-    # Word-initial /j/ > /ɟ͡ʝ/
+    # Word-initial /j/ > /ʝ/
     word.sub('^j', 'ʝ', description='Word-initial /j/ > /ʝ/')
 
-    # /sʲ, zʲ/ merged with /ʃ, z̪/
+    # /sʲ, zʲ/ merged with /ʃ, ʣ/
     word.multisub(
         patterns=['sʲ', 'zʲ'],
-        repls=['ʃ', 'z̪'],
-        description='/sʲ, zʲ/ merged with /ʃ, z̪/',
+        repls=['ʃ', 'ʣ'],
+        description='/sʲ, zʲ/ merged with /ʃ, ʣ/',
         uncertain=True
     )
 
@@ -73,18 +80,31 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # Loss of palatalization
     word.sub('ʲ', '', description='Loss of palatalization')
 
-    # Post-vocalic /ʎ/ fricativizes to /ɮ/
+    # Leonese: /ʝ/ > /ʤ/
+    if word.in_region(Leon):
+        word.sub('ʝ', 'ʤ')
+
     if word.in_region(Castile, Asturias):
+        # /kʎ, pʎ, fʎ/ > /ʎ/
+        word.sub('[kpf]ʎ', 'ʎ', description='/kʎ, pʎ, fʎ/ > /ʎ/')
+    if word.in_region(Castile):
+        # Post-vocalic /ʎ/ fricativizes to /ɮ/
         word.sub('(?<=[aeɛioɔu])ʎ', 'ɮ', description='Post-vocalic /ʎ/ fricativizes to /ɮ/')
         # Assibilation: /ɮ/ > /ʒ/
         word.sub('ɮ', 'ʒ', description='Assibilation: /ɮ/ > /ʒ/')
+    elif word.in_region(Asturias):
+        # Post-vocalic /ʎ/ > /ʝ/
+        word.sub(fr'(?<=[{VOWELS}])ʎ', 'ʝ', description='Post-vocalic /ʎ/ > /ʝ/')
     elif word.in_region(Leon):
         # /pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/
         word.multisub(
-            patterns=['^[pfk]?ʎ', 'fʎ'],
+            patterns=['[pfk]+ʎ', 'fʎ'],
             repls=['ʧ', 'ʧ'],
             description='/pʎ, fʎ, kʎ/ > /ʎ/ > /ʧ/'
         )
+        if not word.in_region(TierradeMiranda):
+            # Post-vocalic /ʎ/ > /ʝ/
+            word.sub(fr'(?<=[{VOWELS}])ʎ', 'ʝ', description='Post-vocalic /ʎ/ > /ʝ/')
 
     # Palatalization of geminate /ll, nn/ > /ʎ, ɲ/
     word.multisub(
@@ -100,6 +120,15 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     word.sub(r'([mnɲŋ])[mnɲŋ]', r'\1ɾ', description='Nasal dissimilation: /NN/ > /Nɾ/')
     # word.sub('ɡn', 'ɡɾ', description='Denasalization in clusters: Cn > Cɾ') # presumably after other consonants too
 
+    # Methathesis of /nr/ > /rn/ in <yerno> 'SON-IN-LAW'
+    if word.in_region(Castile):
+        word.add_irregularity(
+            etyma=["ɡˈɛnɛrʊ̃ː"],
+            patterns=[r'n([rɾ])'],
+            repls=[r'\1n'],
+            description='Irregular metathesis of /nr/ > /rn/',
+        )
+
     # Insertion of homorganic stop between nasal and /r/
     word.multisub(
         patterns=['m[rɾ]', 'n[rɾ]', 'ŋ[rɾ]'],
@@ -107,29 +136,31 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
         description='Insertion of homorganic stop between nasal and /r/'
     )
 
-    # Stressed /ɛ, ɔ/ > /je, we/
+    # Asturleonese: /ɔ/ > /o/ before nasals
+    if word.in_region(Asturias, Leon) and not word.in_region(TierradeMiranda):
+        word.sub('ɔ(?=[mnɲŋ])', 'o', description='/ɔ/ > /o/ before nasals')
+    # Stressed /ɛ, ɔ/ > /i̯e, u̯e/
     word.multisub(
-        patterns=['j?ˈɛ', 'w?ˈɔ'],
-        repls=['jˈe', 'wˈo'],
-        description='Stressed /ɛ, ɔ/ > /je, wo/'
+        patterns=['(i̯|j)?ˈɛ', '(u̯|w)?ˈɔ'],
+        repls=['i̯ˈe', 'u̯ˈo'],
+        description='Stressed /ɛ, ɔ/ > /i̯e, u̯o/'
     )
-    if word.in_region(Castile, Asturias):
-        # then /wo/ > /we/, but not in Leonese (or at least not in Mirandese) 
-        word.sub('wˈo', 'wˈe', description='/wo/ > /we/')
-    # /j/ absorbed into preceding palatal consonant
-    word.sub(r'([ʒʃ])j', r'\1', description='/j/ absorbed into preceding palatal consonant')
-    
+    if not word.in_region(TierradeMiranda):
+        # then /u̯o/ > /u̯e/, but not in Mirandese
+        word.sub('u̯ˈo', 'u̯ˈe', description='/u̯o/ > /u̯e/')
+        # /j/ absorbed into preceding palatal consonant
+        word.sub(r'([ʒʃʎʝ])(j|i̯)', r'\1', description='/j~i̯/ absorbed into preceding palatal consonant')
 
     # Final /m/ > /n/
     word.sub('m$', 'n', description='Final /m/ > /n/')
 
     if not word.in_region(Asturias, Leon):
         # /f/ > /ɸ/ in prevocalic (+ /j, w/) position in early Old Spanish
-        word.sub(fr'f(?=ˈ?[{VOWELS}wj])', 'ɸ', description='Prevocalic /f/ > /ɸ/')
+        word.sub(fr'f(?=ˈ?[{VOWELS}wj]|u̯)', 'ɸ', description='Prevocalic /f/ > /ɸ/')
         # /ɸ/ > /h/ except before /w/
-        word.sub('ɸ(?!w)', 'h', description='/ɸ/ > /h/')
+        word.sub('ɸ(?!w|u̯)', 'h', description='/ɸ/ > /h/')
         # /ɸw/ > /ʍ/ or [hɸ]
-        word.sub('ɸw', 'ʍ', description='/ɸw/ > /ʍ/')
+        word.sub('ɸ(w|u̯)', 'ʍ', description='/ɸw/ > /ʍ/')
 
     # /fʎ/ > /ʎ/
     word.sub('fʎ', 'ʎ')
@@ -173,10 +204,20 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     )
 
     # Syncope of word-final /e/ after intervocalic coronal continuants
-    word.sub('([aeɛioɔu][ʦʣθðdsznrlʎʝ]|[sz]̪)[eɛ]$', r'\1', description='Syncope of word-final /e/ after intervocalic coronals')
+    # Mirandese: not after /d/
+    # Leonese: verbal infinitives not affected
+    syncope_exceptions = ['d$'] if word.in_region(TierradeMiranda) else []
+    if word.in_region(Leon) and not word.in_region(TierradeMiranda) and word.is_pos(VERB_TAG):
+        pass
+    else:
+        word.sub(
+            '([aeɛioɔu][ʦʣθðdsznrlʎʝ]|[sz]̪)[eɛ]$',
+            r'\1',
+            exception=syncope_exceptions,
+            description='Syncope of word-final /e/ after intervocalic coronals'
+        )
     # # Final /-ono/ > /-on/ (unsure: needed for <don>)
     # word.sub('ono$', 'on', description='Final /-ono/ > /-on/', uncertain=True)
-
 
     # Degemination of /ʣ/
     word.transform(degeminate, phones=['ʣ'], description='Degemination of /ʣ/')
@@ -190,7 +231,7 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
 
     # /jt/ > /tʲ/ > /ʧ/
     # Not in Mirandese
-    if not word.in_region(Leon):
+    if not word.in_region(TierradeMiranda):
         word.multisub(
             patterns=['(?<=[ie])jt(?!ˈ)', '(?<![ie])jt'],
             repls=['tʲ', 'tʲ'],
@@ -201,23 +242,27 @@ def Iberian2OldSpanish(word: Reflex, **kwargs):
     # /ou̯/ > /o/
     if word.in_region(Castile, Asturias):
         word.sub('ou̯', 'o', description='/ou̯/ > /o/')
+        # /ej/ > /e/ before /r/
+        word.sub('ej(?=[rɾ])', 'e', description='/ej/ > /e/ before /r/')
 
     # /ʍ/ (from earlier /fw/) reverts to /fw/
-    word.sub('ʍ', 'fw', description='/ʍ/ (from earlier /fw/) reverts to /fw/')
+    word.sub('ʍ', 'fu̯', description='/ʍ/ (from earlier /fw/) reverts to /fw/')
 
     # /rr, r/ > /r, ɾ/
     word.multisub(
-        patterns=['rr', '(?<!^)r', 'R'], # temporarily convert double /rr/ to /R/ in order to isolate single /r/
+        patterns=['rr', '(?<=[^n])r', 'R'], # temporarily convert double /rr/ to /R/ in order to isolate single /r/
         repls=['R', 'ɾ', 'r'],
-        description='/rr, r/ > /r, ɾ/'
+        description='/r/ > /ɾ/ when not geminate, word-initial or post-nasal'
     )
     
     return word
 
 
-def Old2MedievalSpanish(word: Reflex, **kwargs):
+def toMedievalSpanish(word: Reflex, **kwargs):
     # MEDIEVAL SPANISH
-    if word.in_region(Castile):
+    if word.in_region(Pyrenees):
+        word.set_stage("Medieval Aragonese")
+    elif word.in_region(Castile):
         word.set_stage("Medieval Castilian")
     elif word.in_region(Asturias):
         word.set_stage("Medieval Asturian")
@@ -226,12 +271,20 @@ def Old2MedievalSpanish(word: Reflex, **kwargs):
     else:
         word.set_stage('Medieval Spanish')
 
+    # Postvocalic lenition of voiced stops
+    word = IberianSecondLenition(word)
+
     # Betacism: merger of /v/ with /b~β/
     word.multisub(
-        patterns=['(^|[mn])v', 'v'],
+        patterns=['(^|[mn])[vβ]', 'v'],
         repls=[r'\1b', 'β'],
         description='Betacism: merger of /v/ with /b~β/'
     )
+
+    # /β/ elided before /l/ in pretonic syllables
+    # e.g. <falar>
+    if word.in_region(Leon, Asturias):
+        word.sub('βl(?=ˈ)', 'l', description='/β/ elided before /l/ in pretonic syllables', uncertain=True)
 
     # /tm/ > /m/
     word.sub('tm', 'm')
@@ -257,18 +310,21 @@ def Old2MedievalSpanish(word: Reflex, **kwargs):
 
     # /s̪/ > /θ/
     word.sub('(s̪)+', 'θ', description='/s̪/ > /θ/')
-    
+
+    # /iw/ > /ju/
+    word.sub(r'(ˈ)?iw', r'j\1u', description='/iw/ > /ju/')
+
     return word
 
 
 OldSpanish = Lect(
     name = "Old Spanish",
     ancestor = ProtoIberianRomance,
-    innovations = [Iberian2OldSpanish]
+    innovations = [toOldSpanish]
 )
 
 MedievalSpanish = Lect(
     name = "Medieval Spanish",
     ancestor = OldSpanish,
-    innovations = [Old2MedievalSpanish]
+    innovations = [toMedievalSpanish]
 )

@@ -3,14 +3,15 @@ import sys
 from pathlib import Path
 sys.path.append(Path(os.path.dirname(os.path.abspath(__file__))).parent.parent.absolute().as_posix())
 from histphon.test_reconstruction import test_reconstruction
-from datasets.Romance.transforms.IberoRomance.GalicianPortuguese import Galician, Portuguese, BrazilianPortuguese
-from datasets.Romance.transforms.IberoRomance.AsturLeonese import Asturian, Mirandese
+from datasets.Romance.transforms.IberoRomance.GalicianPortuguese import OldGalicianPortuguese, Galician, EuropeanPortuguese, BrazilianPortuguese
+from datasets.Romance.transforms.IberoRomance.AsturLeonese import Asturian, OldLeonese, Leonese, Mirandese
 from datasets.Romance.transforms.IberoRomance.Castilian import OldCastilian, ModernCastilianSpanish
+from datasets.Romance.transforms.IberoRomance.PyreneanMozarabic import ModernAragonese
 from datasets.Romance.transforms.GalloRomance.OccitanoRomance import Auvergnat, Provencal, Lengadocian, Gascon, Catalan, Valencian
 from datasets.Romance.transforms.GalloRomance.OilArpitan import OldFrench, MiddleFrench, StandardParisianFrench, Quebecois, HaitianCreole, Walloon, FrancoProvencal
 from datasets.Romance.transforms.GalloRomance.RhaetoRomance import Romansch, Ladin, Friulian
 from datasets.Romance.transforms.GalloRomance.GalloItalic import EastLombard, WestLombard, Piedmontese, Ligurian, Emilian, Romagnol
-from datasets.Romance.transforms.ItaloDalmatian.CentralItaloRomance import Italian, Corsican, Gallurese, Sassarese
+from datasets.Romance.transforms.ItaloDalmatian.CentralItaloRomance import StandardItalian, Corsican, Gallurese, Sassarese
 from datasets.Romance.transforms.ItaloDalmatian.SouthernItaloRomance import Neapolitan, Sicilian
 from datasets.Romance.transforms.ItaloDalmatian.Dalmatian import Dalmatian
 from datasets.Romance.transforms.ItaloWesternRomance import Venetian, Bellunese
@@ -51,7 +52,7 @@ ancestral_tree = {
                 "Corsican": Corsican,
                 "Gallurese": Gallurese,
                 "Sassarese": Sassarese,
-                "Italian": Italian,
+                "Italian": StandardItalian,
             }
         },
         "Western Romance": {
@@ -118,26 +119,35 @@ ancestral_tree = {
                 "Ibero-Romance": {
                     "name": "Proto-Ibero-Romance",
                     "descendants": {
+                        "Aragonese": {
+                            "name": "Old Aragonese",
+                            "descendants": {
+                                "Aragonese": ModernAragonese,
+                            }
+                        },
                         "Castilian": {
                             "name": "Old Castilian",
                             "lect": OldCastilian,
                             "descendants": {
-                                "Spanish": ModernCastilianSpanish,
+                                "Castilian Spanish": ModernCastilianSpanish,
                                 # "Ladino": JudaeoSpanish,
                             }
                         },
                         "Asturleonese": {
                             "name": "Old Asturleonese",
+                            "lect": OldLeonese,
                             "descendants": {
                                 "Asturian": Asturian,
+                                "Leonese": Leonese,
                                 "Mirandese": Mirandese,
                             }
                         },
                         "Galician-Portuguese": {
-                            "name": "Proto-Galician-Portuguese",
+                            "name": "Old Galician-Portuguese",
+                            "lect": OldGalicianPortuguese,
                             "descendants": {
                                 "Galician": Galician,
-                                "Portuguese": Portuguese,
+                                "European Portuguese": EuropeanPortuguese,
                                 "Brazilian Portuguese": BrazilianPortuguese,
                             }
                         }

@@ -133,7 +133,7 @@ def EasternRomance(word, **kwargs):
     word.sub('(?<=[pf])ʎ', 'l', description='/pʎ, fʎ/ > /pl, fl/')
 
     #Degeminate consonants
-    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ'], description='Degemination of consonants')
+    word.transform(degeminate, phones=['p', 't', 'k', 'b', 'd', 'ɡ', 'f', 'v', 's', 'z', 'r', 'l', 'ʎ', 'm', 'n', 'ɲ', 'j'], description='Degemination of consonants')
 
     #Intervocalic /b/ > /β/ > /∅/
     word.sub(r'([aeɛəiɨouyjw])b(ˈ?[aeɛəiɨouyjw])', r'\1\2', description='Intervocalic /b/ > /β/ > /∅/')
@@ -151,6 +151,9 @@ def EasternRomance(word, **kwargs):
 
 def ERomance2Aromanian(word, **kwargs):
     word.set_stage('Aromanian')
+    
+    # /a/ epenthesis before word-initial /r/
+    word.sub('^r', 'ar', description='/a/ epenthesis before word-initial /r/')
 
     #/mn, mj/ > /ɲ/ (within a syllable)
     word.sub_syl('m[nj]', 'ɲ', syl_type='ALL', description='/mn, mj/ > /ɲ/')
@@ -215,7 +218,7 @@ def ERomance2Romanian(word, **kwargs):
     )
 
     #/ʎ/ > /j/, except after /p, f/
-    word.sub('(?<![pf])ʎ', 'j', description='/ʎ/ > /j/')
+    word.sub('(?<![pf])ʎ+j?', 'j', description='/ʎ/ > /j/')
 
     #/jə/ > /je/
     word.sub('(?<![ʧʤʦʣʃj])jə', 'je', description='/jə/ > /je/')

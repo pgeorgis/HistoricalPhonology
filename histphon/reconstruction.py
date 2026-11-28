@@ -227,7 +227,13 @@ class Reflex:
             regex = re.compile(regex)
         return regex.search(self.form)
 
-    def add_form(self, new_form, description='', resolve_illegal_seqs=True, apply_rules=True, uncertain=False):
+    def add_form(self,
+                 new_form: str,
+                 description: str = '',
+                 resolve_illegal_seqs: bool = True,
+                 apply_rules: bool = True,
+                 uncertain: bool = False,
+                 ):
         if uncertain:
             description += " [UNCERTAIN]"
         new_form = new_form.strip()
@@ -269,28 +275,45 @@ class Reflex:
         self.resolve_illegal_sequences()
         self.apply_rules()
 
-    def count_syllables(self, **kwargs):
+    def count_syllables(self, **kwargs) -> int:
         self.syllables = syllabify(self.form, **kwargs)
         self.n_syl = len(self.syllables)
+        return self.n_syl
 
-    def transform(self, func, description='', apply_rules=True, uncertain=False, **kwargs):
+    def transform(self,
+                  func: Callable,
+                  description: str = '',
+                  apply_rules: bool = True,
+                  uncertain: bool = False,
+                  excepted_etyma: list = None,
+                  **kwargs
+                  ):
+        if excepted_etyma and self.check_etymon(excepted_etyma):
+            return # skip if etymon is listed as an exception
         form = self.form
         exception = kwargs.pop('exception', None)
         new_form = func(form, **kwargs)
         if check_exceptions(form, new_form, exception):
             return
-        self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
+        self.add_form(
+            new_form,
+            description,
+            apply_rules=apply_rules,
+            uncertain=uncertain,
+        )
 
     def sub(self,
-            pattern,
-            repl,
-            description='',
-            exception=None,
-            resolve_illegal_seqs=True,
-            apply_rules=True,
-            uncertain=False
+            pattern: str,
+            repl: str,
+            description: str = '',
+            exception: list = None,
+            resolve_illegal_seqs: bool = True,
+            apply_rules: bool = True,
+            excepted_etyma: list = None,
+            uncertain: bool = False,
             ):
-
+        if excepted_etyma and self.check_etymon(excepted_etyma):
+            return # skip if etymon is listed as an exception
         form = self.forms[-1]
         matches = re.findall(pattern, form)
         new_form = re.sub(pattern, repl, form)
@@ -313,21 +336,31 @@ class Reflex:
             matches = ', '.join(sorted(list(set(m))))
             description = f'/{matches}/ > /{repl}/'
 
-        self.add_form(new_form, description, resolve_illegal_seqs=resolve_illegal_seqs, apply_rules=apply_rules, uncertain=uncertain)
+        self.add_form(
+            new_form,
+            description,
+            resolve_illegal_seqs=resolve_illegal_seqs,
+            apply_rules=apply_rules,
+            uncertain=uncertain,
+        )
 
     def sub_syl(self,
-                pattern,
-                repl,
-                syl_type='ALL',
-                use_context=False,
-                description='',
-                exception=None,
-                apply_rules=True,
-                uncertain=False,
+                pattern: str,
+                repl: str,
+                syl_type: str ='ALL',
+                use_context: bool = False,
+                description: str = '',
+                exception: bool = None,
+                apply_rules: bool = True,
+                excepted_etyma: list = None,
+                uncertain: bool = False,
                 **kwargs
                 ):
         """Performs substitution only in open/closed syllables
         syl_type :: str, {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED'}"""
+        if excepted_etyma and self.check_etymon(excepted_etyma):
+            return # skip if etymon is listed as an exception
+
         try:
             syl_type = syl_type.upper()
             assert syl_type in {'OPEN', 'CLOSED', 'STRESSED', 'UNSTRESSED', 'ALL'}
@@ -415,8 +448,21 @@ class Reflex:
 
         self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
-    def sub_nsyl(self, pattern, repl, n_syl, op, description='', exception=None, apply_rules=True, uncertain=False, **kwargs):
+    def sub_nsyl(self,
+                 pattern: str,
+                 repl: str,
+                 n_syl: int,
+                 op: str,
+                 description: str = '',
+                 exception: list = None,
+                 excepted_etyma: list = None,
+                 apply_rules: bool = True,
+                 uncertain: bool = False,
+                 **kwargs
+        ):
         """Performs substitution only in words with specified length in syllables"""
+        if excepted_etyma and self.check_etymon(excepted_etyma):
+            return # skip if etymon is listed as an exception
         try:
             op_dict = {"<":lt, ">":gt, ">=":ge, "<=":le, "=":eq, "==":eq, "!=":ne}
             assert op in op_dict
@@ -434,7 +480,14 @@ class Reflex:
 
             self.add_form(new_form, description, apply_rules=apply_rules, uncertain=uncertain)
 
-    def multisub(self, patterns, repls, n_syl=None, syl_type=None, apply_rules=True, **kwargs):
+    def multisub(self,
+                 patterns: list[str],
+                 repls: list[str],
+                 n_syl: int = None,
+                 syl_type: str = None,
+                 apply_rules: bool = True,
+                 **kwargs
+        ):
         if len(patterns) != len(repls):
             raise AssertionError(f'Number of patterns must match number of replacements:\nPatterns: {patterns}\nRepls: {repls}')
         for pattern, repl in zip(patterns, repls):
@@ -446,15 +499,18 @@ class Reflex:
                 self.sub(pattern, repl, apply_rules=apply_rules, **kwargs)
 
     def if_inhistory(self,
-                     hist_patterns,
-                     stage=None,
-                     func=None,
-                     patterns=None,
-                     repls=None,
-                     match=True,
-                     description=None,
+                     hist_patterns: list[str],
+                     stage: str = None,
+                     func: Callable = None,
+                     patterns: list[str] = None,
+                     repls: list[str] = None,
+                     match: bool = True,
+                     excepted_etyma: list[str] = None,
+                     description: str = None,
                      **kwargs
                      ):
+        if excepted_etyma and self.check_etymon(excepted_etyma):
+            return # skip if etymon is listed as an exception
         # specify a change that should only apply if some condition is met by an earlier form of the word
         if stage:
             if stage not in self.stages and not self.is_loanword:
@@ -754,6 +810,10 @@ class Reflex:
 
                 # Inherit stage, regions, and rules/parameters from target lect
                 loanword.set_stage(self.stage)
+                loanword.inheritable_properties = self.inheritable_properties
+                for property in self.inheritable_properties:
+                    value = self.__getattribute__(property)
+                    loanword.set_property(property=property, value=value, inheritable=True)
                 loanword.illegal_sequences = self.illegal_sequences
                 loanword.rules = self.rules
                 loanword.rule_counter = self.rule_counter
@@ -778,10 +838,13 @@ class Reflex:
             return loanword
 
         return self
+    
+    def check_etymon(self, etyma: list) -> bool:
+        return self.etymon in etyma
 
     def check_loanword_criteria(self, etyma: list, target_lects: list = None) -> bool:
         """Check if the reflex's etymon and target lect match the borrowing criteria."""
-        if self.etymon not in etyma:
+        if not self.check_etymon(etyma):
             return False
         if target_lects and self.kwargs.get("loan_target") not in target_lects:
             return False

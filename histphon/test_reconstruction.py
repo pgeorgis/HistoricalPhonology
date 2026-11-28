@@ -50,12 +50,15 @@ class ReconstructionFile:
                  sep='\t',
                  exclude_irregular=False,
                  exclude_loanwords=False,
-                 properties: Iterable = None
+                 properties: Iterable = None,
+                 concepts: Iterable[str] | None = None,
                  ):
         self.file = os.path.realpath(os.path.abspath(infile))
         self.ancestors = ancestors
         self.exclude_irregular = exclude_irregular
         self.exclude_loanwords = exclude_loanwords
+        # Only test entries of these concepts (case-insensitive); all concepts if None
+        self.concepts = {concept.casefold() for concept in concepts} if concepts is not None else None
         self.properties = self.compile_properties(properties)
         self.content = self.load(self.file, self.ancestors, sep=sep)
 
@@ -111,6 +114,8 @@ class ReconstructionFile:
         test_data = defaultdict(lambda:defaultdict(lambda:[]))
         for line in contents[1:]:  # from 1 onwards = starting from line after header
             line = line.split(sep)
+            if self.concepts is not None and line[property_columns[CONCEPT_LABEL]].casefold() not in self.concepts:
+                continue
             property_tags = tuple([(property, line[property_idx]) for property, property_idx in property_columns.items()])
             etyma = {}
             for ancestor, ancestor_idx in zip(ancestors, ancestor_i):
@@ -233,6 +238,7 @@ def test_forms(lect_name,
                     nChanges = reflex.n_changes
                     correct_entry = {
                         "concept": concept,
+                        "morphology": properties.get(MORPH_LABEL, ""),
                         "ancestor": ancestor,
                         "etymonOrth": etymonOrth,
                         "etymonPhon": etymonPhon,
@@ -250,6 +256,7 @@ def test_forms(lect_name,
                     incorrect.append(
                         {
                             "concept": concept,
+                            "morphology": properties.get(MORPH_LABEL, ""),
                             "ancestor": ancestor,
                             "etymonOrth": etymonOrth,
                             "etymonPhon": etymonPhon,
@@ -337,6 +344,7 @@ def test_forms(lect_name,
             trace, changes_by_stage = reflex.trace_changes()
             test_results[ancestor]['incorrect'].append({
                 'concept': concept,
+                'morphology': entry["morphology"],
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
                 'oldestEtymon': entry["oldestEtymon"],
@@ -401,6 +409,7 @@ def test_forms(lect_name,
             trace, changes_by_stage = reflex.trace_changes()
             test_results[ancestor]['correct'].append({
                 'concept': concept,
+                'morphology': entry["morphology"],
                 'etymonPhon': etymonPhon,
                 'etymonOrth': etymonOrth,
                 'oldestEtymon': entry["oldestEtymon"],
@@ -474,6 +483,7 @@ class Args:
     file: str = ''
     ancestor: str | None = None
     words: list[str] | None = None
+    concepts: list[str] | None = None
     do: Do = 'test'
     exclude_irregular: bool = False
     exclude_loanwords: bool = False
@@ -488,6 +498,7 @@ def parse_args(default_file) -> Args:
     parser.add_argument('-g','--group', default=None, nargs='+', help='Subgroup of daughter languages to reconstruct')
     parser.add_argument('-f','--file', default=default_file, help='Reconstruction input file')
     parser.add_argument('-w','--words', default=None, nargs='+', help='Word forms to trace in the specified languages')
+    parser.add_argument('-c','--concepts', default=None, nargs='+', help='Concepts to test (case-insensitive); all if not specified')
     parser.add_argument('-a', '--ancestor', default=None, help='Ancestral variety to use as starting point of derivation')
     parser.add_argument('-d','--do', default='test', choices=['test', 'generate'], help='Task(s) to perform: {test, generate}')
     parser.add_argument('--exclude_irregular', action='store_true', dest='exclude_irregular', help='Exclude irregular forms from tests')
@@ -610,6 +621,7 @@ def run_test(args: Args, ancestral_tree, outdir="", properties: Iterable = None)
             exclude_irregular=args.exclude_irregular,
             exclude_loanwords=args.exclude_loanwords,
             properties=properties,
+            concepts=args.concepts,
         )
         return reconstruction_file.test(
             tips,

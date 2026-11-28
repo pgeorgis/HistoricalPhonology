@@ -13,10 +13,11 @@ sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
-from histphon.server.dto import LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
+from histphon.server.dto import ConceptsDto, FingerprintsDto, LectsDto, DatasetsDto, ReconstructionsDto
+from histphon.server.fingerprints import get_lect_fingerprints
 from histphon.server.mapper import map_raw_traces_to_dto
-from histphon.server.utils import get_dataset_names, get_dataset_test_params, get_context_hash
-from histphon.test_reconstruction import run_test, Args
+from histphon.server.utils import get_dataset_concepts, get_dataset_names, get_dataset_test_params
+from histphon.test_reconstruction import parse_ancestral_tree, run_test, Args
 
 
 datasets = get_dataset_names(root_path)
@@ -54,18 +55,19 @@ def get_datasets() -> DatasetsDto:
 
 @app.get("/datasets/{dataset}/lects")
 def get_lects(dataset: str) -> LectsDto:
+    """
+    The lects that can be reconstructed, in tree order: those derived from at least one ancestor in the dataset.
+    """
     tree, _ = get_dataset_test_params(dataset)
-    results = []
+    ancestors, tips, _ = parse_ancestral_tree(tree)
+    return LectsDto(lects=[
+        label for label in tips
+        if any(label in descendants for descendants in ancestors.values())
+    ])
 
-    def extract_lects(subtree, current_key: str):
-        if isinstance(subtree, dict):
-            for key, value in subtree.items():
-                extract_lects(value, key)
-        elif isinstance(subtree, Lect):
-            results.append(current_key if current_key != 'lect' else subtree.name)
-
-    extract_lects(tree, 'do not care')
-    return LectsDto(lects=results)
+@app.get("/datasets/{dataset}/concepts")
+def get_concepts(dataset: str) -> ConceptsDto:
+    return ConceptsDto(concepts=get_dataset_concepts(dataset))
 
 @app.get("/datasets/{dataset}/tree")
 def get_ancestral_tree(dataset: str) -> dict:
@@ -95,6 +97,10 @@ def run_reconstruction(
             default=None,
             description="List of target languages to include in the test. If not provided, all languages in the dataset will be used.",
         ),
+        concepts: list[str] | None = Query(
+            default=None,
+            description="List of concepts to include in the test (case-insensitive). If not provided, all concepts in the dataset will be used.",
+        ),
 ) -> ReconstructionsDto:
     tree, data_path = get_dataset_test_params(dataset)
     start_time = datetime.datetime.now()
@@ -103,21 +109,29 @@ def run_reconstruction(
             Args(
                 file=data_path,
                 langs=langs,
+                concepts=concepts,
                 log_to_file=False,
             ),
             ancestral_tree=tree,
         )
-        return map_raw_traces_to_dto(test_results, dataset, start_time)
+        fingerprints = get_lect_fingerprints(dataset, langs)
+        return map_raw_traces_to_dto(test_results, dataset, start_time, fingerprints)
     except Exception as e:
         raise HTTPException(
             status_code=500,
             detail=f"An error occurred during reconstruction: {str(e)}"
         )
 
-@app.get("/datasets/{dataset}/status")
-def get_context_status(dataset: str) -> StatusDto:
-    context_hash = get_context_hash(dataset)
-    return StatusDto(context_hash=context_hash)
+@app.get("/datasets/{dataset}/fingerprints")
+def get_fingerprints(
+        dataset: str,
+        langs: list[str] | None = Query(
+            default=None,
+            description="List of target languages to fingerprint. If not provided, all languages in the dataset will be used.",
+        ),
+) -> FingerprintsDto:
+    """Per-lect fingerprints: a lect's reconstruction can only have changed if its fingerprint has."""
+    return FingerprintsDto(fingerprints=get_lect_fingerprints(dataset, langs))
 
 
 if __name__ == "__main__":

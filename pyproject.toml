@@ -1,0 +1,36 @@
+[project]
+name = "historical-phonology"
+version = "0.1.0"
+description = "A framework for modeling, tracing, and testing regular sound changes, with worked derivations for Romance, Germanic, Balto-Slavic and Sinitic."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "editdistance==0.8.1",
+    "Unidecode==1.4.0",
+    # Required by the phonUtils submodule
+    "more-itertools==10.8.0",
+    "numpy==2.4.2",
+    "pandas==3.0.0",
+    "scipy>=1.17.0",
+    "scikit-learn==1.8.0",
+]
+
+[project.optional-dependencies]
+# REST API (histphon/server)
+server = [
+    "fastapi[standard]==0.128.5",
+    "uvicorn~=0.40.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.0.2",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["phonUtils/tests"]
+# phonUtils' own tests import it as a top-level package
+pythonpath = ["phonUtils"]

@@ -3,6 +3,8 @@ name = "historical-phonology"
 version = "0.1.0"
 description = "A framework for modeling, tracing, and testing regular sound changes, with worked derivations for Romance, Germanic, Balto-Slavic and Sinitic."
 readme = "README.md"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "datasets/LICENSE"]
 requires-python = ">=3.13"
 dependencies = [
     "editdistance==0.8.1",

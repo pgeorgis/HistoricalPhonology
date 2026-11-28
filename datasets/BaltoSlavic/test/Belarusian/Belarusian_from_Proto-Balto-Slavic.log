@@ -1,9 +1,24 @@
-Proto-Balto-Slavic > Belarusian: 52.4% [65/124]
-Average 11.1 innovations
+Proto-Balto-Slavic > Belarusian: 51.6% [64/124]
+Average 11.2 innovations
 
 Belarusian phones: 34 consonants, 18 vowels
 Consonants: b, bʲ, b̥, d, d̥, j, k, lʲ, m, mʲ, n, nʲ, p, pʲ, r, s, sʲ, t, v, vʲ, w, x, z, zʲ, z̥, ɣ, ɫ, ʂ, ʐ, ʐ̊, ʣʲ, ʦ, ʦʲ, ʧ
 Vowels: a, e, i, u, æ, ɨ, ʉ, ʌ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
+
+<Proto-Balto-Slavic "WITHOUT": /bezʲ/ <beź>
+	>Belarusian: */bʲˈɵz̥/ - /bʲˈez̥/ <без> [-1]
+bezʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+bezʲ > bêzʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+bêzʲ > bêz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: PROTO-EAST SLAVIC
+bêz > bʲêz	East Slavic palatalization before front vowels
+bʲêz > bʲˈez	Pitch accent becomes stress accent
+STAGE 3: NORTHEAST SLAVIC
+bʲˈez > bʲˈez̥	Final obstruent devoicing
+bʲˈez̥ > bʲˈoz̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+bʲˈoz̥ > bʲˈɵz̥	/o/ > /ɵ/ after palatal consonants
+bʲˈɵz̥		Final form
 
 <Proto-Balto-Slavic "BEAVER": /bébrus/ <bébrus>
 	>Belarusian: */bʲˈɵbar/ - /babʲˈɵr/ <бабёр> [-4]
@@ -133,21 +148,6 @@ STAGE 5: BELARUSIAN
 borodˈa > baradˈa	Akanye: unstressed mid vowels /o, ɔ, e, ɛ/ merged with /a/
 baradˈa > bʌradˈa	/a/ raises to /ʌ/ 
 bʌradˈa		Final form
-
-<Proto-Balto-Slavic "WITHOUT": /bɛzʲ/ <beź>
-	>Belarusian: /bʲˈez̥/ <без> (6 changes)
-bɛzʲ		Etymon
-STAGE 1: PROTO-SLAVIC
-bɛzʲ > bɛ̂zʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-bɛ̂zʲ > bɛ̂z	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-STAGE 2: PROTO-EAST SLAVIC
-bɛ̂z > bʲɛ̂z	East Slavic palatalization before front vowels
-bʲɛ̂z > bʲˈɛz	Pitch accent becomes stress accent
-STAGE 3: NORTHEAST SLAVIC
-bʲˈɛz > bʲˈɛz̥	Final obstruent devoicing
-STAGE 4: BELARUSIAN
-bʲˈɛz̥ > bʲˈez̥	/ɛ/ (reflex of CS <ě>) > /e/ when stressed, > /a/ elsewhere
-bʲˈez̥		Final form
 
 <Proto-Balto-Slavic "TREE": /dérwɑ/ <dérwa>
 	>Belarusian: /ʣʲˈerava/ <дзерава> (9 changes)
@@ -768,24 +768,6 @@ STAGE 4: NORTHEAST SLAVIC
 ɫjˈod̥ʲ > ɫjˈɵd̥ʲ	/o/ > /ɵ/ after palatal consonants
 ɫjˈɵd̥ʲ		Final form
 
-<Proto-Balto-Slavic "BOUNDARY": /medjaːˀ/ <medjāˀ>
-	>Belarusian: */mʲˈɵʐa/ - /mʲæʐˈa/ <мяжа> [-3]
-medjaːˀ		Etymon
-STAGE 1: PROTO-SLAVIC
-medjaːˀ > meɟaːˀ	/dj/ > /ɟ/
-meɟaːˀ > meɟaˀ	Word-final syllables with Balto-Slavic acute shortened
-meɟaˀ > meɟa	Acute lost in unaccented syllables
-meɟa > mêɟa	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: PROTO-EAST SLAVIC
-mêɟa > mʲêɟa	East Slavic palatalization before front vowels
-mʲêɟa > mʲˈeɟa	Pitch accent becomes stress accent
-mʲˈeɟa > mʲˈeʒa	/ɟ/ > /ʒ/
-STAGE 3: NORTHEAST SLAVIC
-mʲˈeʒa > mʲˈeʐa	/ʃ, ʒ/ harden to /ʂ, ʐ/
-mʲˈeʐa > mʲˈoʐa	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈoʐa > mʲˈɵʐa	/o/ > /ɵ/ after palatal consonants
-mʲˈɵʐa		Final form
-
 <Proto-Balto-Slavic "BOUNDARY": /medjɑs/ <medjas>
 	>Belarusian: */mʲˈɵd̥ʲ/ - /mʲæʐˈa/ <мяжа> [-5]
 medjɑs		Etymon
@@ -804,6 +786,25 @@ mʲˈedʲ > mʲˈed̥ʲ	Final obstruent devoicing
 mʲˈed̥ʲ > mʲˈod̥ʲ	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
 mʲˈod̥ʲ > mʲˈɵd̥ʲ	/o/ > /ɵ/ after palatal consonants
 mʲˈɵd̥ʲ		Final form
+
+<Proto-Balto-Slavic "BOUNDARY": /medjɑːˀ/ <medjāˀ>
+	>Belarusian: */mʲˈɵʐa/ - /mʲæʐˈa/ <мяжа> [-3]
+medjɑːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+medjɑːˀ > meɟɑːˀ	/dj/ > /ɟ/
+meɟɑːˀ > meɟɑˀ	Long /ɑː/ shortened
+meɟɑˀ > meɟɑ	Acute lost in unaccented syllables
+meɟɑ > mêɟɑ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: PROTO-EAST SLAVIC
+mêɟɑ > mʲêɟɑ	East Slavic palatalization before front vowels
+mʲêɟɑ > mʲˈeɟɑ	Pitch accent becomes stress accent
+mʲˈeɟɑ > mʲˈeʒɑ	/ɟ/ > /ʒ/
+STAGE 3: NORTHEAST SLAVIC
+mʲˈeʒɑ > mʲˈeʒa	/ɑ/ > /a/
+mʲˈeʒa > mʲˈeʐa	/ʃ, ʒ/ harden to /ʂ, ʐ/
+mʲˈeʐa > mʲˈoʐa	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+mʲˈoʐa > mʲˈɵʐa	/o/ > /ɵ/ after palatal consonants
+mʲˈɵʐa		Final form
 
 <Proto-Balto-Slavic "WE": /mes/ <mes>
 	>Belarusian: */mʲˈɵs/ - /mˈɨ/ <мы> [-3]

@@ -1,9 +1,24 @@
-Proto-Balto-Slavic > Russian: 57.8% [85/147]
+Proto-Balto-Slavic > Russian: 57.1% [84/147]
 Average 10.8 innovations
 
 Russian phones: 38 consonants, 16 vowels
 Consonants: b, bʲ, b̥, d, dʲ, d̥, f, fʲ, j, k, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, v, vʲ, x, z, zʲ, z̥, ɕː, ɡ, ɡ̊, ɫ, ʂ, ʐ, ʐ̊, ʦ, ʨ
 Vowels: e, ɐ, ə, ɨ, ɪ, ʊ, ˈa, ˈe, ˈi, ˈo, ˈu, ˈæ, ˈɛ, ˈɨ, ˈɵ, ˈʉ
+
+<Proto-Balto-Slavic "WITHOUT": /bezʲ/ <beź>
+	>Russian: */bʲˈɵz̥/ - /bʲˈez̥/ <без> [-1]
+bezʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+bezʲ > bêzʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+bêzʲ > bêz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: PROTO-EAST SLAVIC
+bêz > bʲêz	East Slavic palatalization before front vowels
+bʲêz > bʲˈez	Pitch accent becomes stress accent
+STAGE 3: NORTHEAST SLAVIC
+bʲˈez > bʲˈez̥	Final obstruent devoicing
+bʲˈez̥ > bʲˈoz̥	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+bʲˈoz̥ > bʲˈɵz̥	/o/ > /ɵ/ after palatal consonants
+bʲˈɵz̥		Final form
 
 <Proto-Balto-Slavic "BEAVER": /bébrus/ <bébrus>
 	>Russian: */bʲˈɵbr/ - /bˈobr/ <бобр> [-2]
@@ -144,21 +159,6 @@ boɫˈotŭ > boɫˈot	Loss of weak yers /ĭ, ŭ/ > ∅
 STAGE 5: RUSSIAN
 boɫˈot > bɐɫˈot	Unstressed vowel reduction
 bɐɫˈot		Final form
-
-<Proto-Balto-Slavic "WITHOUT": /bɛzʲ/ <beź>
-	>Russian: /bʲˈez̥/ <без> (6 changes)
-bɛzʲ		Etymon
-STAGE 1: PROTO-SLAVIC
-bɛzʲ > bɛ̂zʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-bɛ̂zʲ > bɛ̂z	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-STAGE 2: PROTO-EAST SLAVIC
-bɛ̂z > bʲɛ̂z	East Slavic palatalization before front vowels
-bʲɛ̂z > bʲˈɛz	Pitch accent becomes stress accent
-STAGE 3: NORTHEAST SLAVIC
-bʲˈɛz > bʲˈɛz̥	Final obstruent devoicing
-STAGE 4: RUSSIAN
-bʲˈɛz̥ > bʲˈez̥	/ɛ/ (reflex of CS <ě>) > /e/
-bʲˈez̥		Final form
 
 <Proto-Balto-Slavic "TREE": /dérwɑ/ <dérwa>
 	>Russian: /dʲˈerʲɪvə/ <дерево> (7 changes)
@@ -878,26 +878,6 @@ STAGE 4: NORTHEAST SLAVIC
 ɫjˈod̥ʲ > ɫjˈɵd̥ʲ	/o/ > /ɵ/ after palatal consonants
 ɫjˈɵd̥ʲ		Final form
 
-<Proto-Balto-Slavic "BOUNDARY": /medjaːˀ/ <medjāˀ>
-	>Russian: */mʲˈɵʐə/ - /mʲɪʐˈa/ <межа> [-4]
-medjaːˀ		Etymon
-STAGE 1: PROTO-SLAVIC
-medjaːˀ > meɟaːˀ	/dj/ > /ɟ/
-meɟaːˀ > meɟaˀ	Word-final syllables with Balto-Slavic acute shortened
-meɟaˀ > meɟa	Acute lost in unaccented syllables
-meɟa > mêɟa	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: PROTO-EAST SLAVIC
-mêɟa > mʲêɟa	East Slavic palatalization before front vowels
-mʲêɟa > mʲˈeɟa	Pitch accent becomes stress accent
-mʲˈeɟa > mʲˈeʒa	/ɟ/ > /ʒ/
-STAGE 3: NORTHEAST SLAVIC
-mʲˈeʒa > mʲˈeʐa	/ʃ, ʒ/ harden to /ʂ, ʐ/
-mʲˈeʐa > mʲˈoʐa	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
-mʲˈoʐa > mʲˈɵʐa	/o/ > /ɵ/ after palatal consonants
-STAGE 4: RUSSIAN
-mʲˈɵʐa > mʲˈɵʐə	Unstressed vowel reduction
-mʲˈɵʐə		Final form
-
 <Proto-Balto-Slavic "BOUNDARY": /medjɑs/ <medjas>
 	>Russian: */mʲˈɵd̥ʲ/ - /mʲɪʐˈa/ <межа> [-5]
 medjɑs		Etymon
@@ -916,6 +896,27 @@ mʲˈedʲ > mʲˈed̥ʲ	Final obstruent devoicing
 mʲˈed̥ʲ > mʲˈod̥ʲ	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
 mʲˈod̥ʲ > mʲˈɵd̥ʲ	/o/ > /ɵ/ after palatal consonants
 mʲˈɵd̥ʲ		Final form
+
+<Proto-Balto-Slavic "BOUNDARY": /medjɑːˀ/ <medjāˀ>
+	>Russian: */mʲˈɵʐə/ - /mʲɪʐˈa/ <межа> [-4]
+medjɑːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+medjɑːˀ > meɟɑːˀ	/dj/ > /ɟ/
+meɟɑːˀ > meɟɑˀ	Long /ɑː/ shortened
+meɟɑˀ > meɟɑ	Acute lost in unaccented syllables
+meɟɑ > mêɟɑ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: PROTO-EAST SLAVIC
+mêɟɑ > mʲêɟɑ	East Slavic palatalization before front vowels
+mʲêɟɑ > mʲˈeɟɑ	Pitch accent becomes stress accent
+mʲˈeɟɑ > mʲˈeʒɑ	/ɟ/ > /ʒ/
+STAGE 3: NORTHEAST SLAVIC
+mʲˈeʒɑ > mʲˈeʒa	/ɑ/ > /a/
+mʲˈeʒa > mʲˈeʐa	/ʃ, ʒ/ harden to /ʂ, ʐ/
+mʲˈeʐa > mʲˈoʐa	Stressed /e/ > /o/ between soft and hard consonants: /CʲˈeC/ > /CʲˈoC/
+mʲˈoʐa > mʲˈɵʐa	/o/ > /ɵ/ after palatal consonants
+STAGE 4: RUSSIAN
+mʲˈɵʐa > mʲˈɵʐə	Unstressed vowel reduction
+mʲˈɵʐə		Final form
 
 <Proto-Balto-Slavic "WE": /mes/ <mes>
 	>Russian: */mʲˈɵs/ - /mˈɨ/ <мы> [-3]

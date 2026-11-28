@@ -1,5 +1,5 @@
-Proto-Balto-Slavic > Old Church Slavonic: 56.8% [79/139]
-Average 9.2 innovations
+Proto-Balto-Slavic > Old Church Slavonic: 57.6% [80/139]
+Average 9.1 innovations
 
 Old Church Slavonic phones: 26 consonants, 21 vowels
 Consonants: b, d, j, k, l, l̩, m, n, p, r, r̩, s, t, v, x, z, ɡ, ɲ, ʃ, ʎ, ʒ, ʣ, ʦ, ʧ, ˈl̩, ˈr̩
@@ -24,6 +24,17 @@ jɛ̌ːʃkn > jˈɛːʃkn	Pitch accent becomes stress accent
 jˈɛːʃkn > jˈɛʃkn	Loss of vowel length
 jˈɛʃkn > jˈæʃkn	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
 jˈæʃkn		Final form
+
+<Proto-Balto-Slavic "WITHOUT": /bezʲ/ <beź>
+	>Old Church Slavonic: /bˈɛz/ <без> (4 changes)
+bezʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+bezʲ > bêzʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+bêzʲ > bêz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: SOUTHEAST SLAVIC
+bêz > bˈez	Pitch accent becomes stress accent
+bˈez > bˈɛz	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
+bˈɛz		Final form
 
 <Proto-Balto-Slavic "BIRCH": /bérˀzʲɑs/ <bérˀźas>
 	>Old Church Slavonic: */brˈɛz/ - /brˈæzɑ/ <брѣза> [-2]
@@ -125,17 +136,6 @@ blɑ̌ːtŭ > blɑ̌ːt	Loss of weak yers /ĭ, ŭ/ > ∅
 blɑ̌ːt > blˈɑːt	Pitch accent becomes stress accent
 blˈɑːt > blˈɑt	Loss of vowel length
 blˈɑt		Final form
-
-<Proto-Balto-Slavic "WITHOUT": /bɛzʲ/ <beź>
-	>Old Church Slavonic: */bˈæz/ - /bˈɛz/ <без> [-1]
-bɛzʲ		Etymon
-STAGE 1: PROTO-SLAVIC
-bɛzʲ > bɛ̂zʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-bɛ̂zʲ > bɛ̂z	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-STAGE 2: SOUTHEAST SLAVIC
-bɛ̂z > bˈɛz	Pitch accent becomes stress accent
-bˈɛz > bˈæz	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
-bˈæz		Final form
 
 <Proto-Balto-Slavic "TREE": /dérwɑ/ <dérwa>
 	>Old Church Slavonic: */drɛvˈɔ/ - /drˈævɔ/ <дрѣво> [-3]
@@ -618,21 +618,6 @@ STAGE 3: OLD CHURCH SLAVONIC / OLD BULGARIAN
 ljˈŭd > ljˈʊd	Strong yers /ĭ, ŭ/ > /ɪ, ʊ/
 ljˈʊd		Final form
 
-<Proto-Balto-Slavic "BOUNDARY": /medjaːˀ/ <medjāˀ>
-	>Old Church Slavonic: */mˈɛʒda/ - /mɛʒdˈɑ/ <межда> [-3]
-medjaːˀ		Etymon
-STAGE 1: PROTO-SLAVIC
-medjaːˀ > meɟaːˀ	/dj/ > /ɟ/
-meɟaːˀ > meɟaˀ	Word-final syllables with Balto-Slavic acute shortened
-meɟaˀ > meɟa	Acute lost in unaccented syllables
-meɟa > mêɟa	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: SOUTHEAST SLAVIC
-mêɟa > mˈeɟa	Pitch accent becomes stress accent
-mˈeɟa > mˈɛɟa	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
-STAGE 3: OLD CHURCH SLAVONIC / OLD BULGARIAN
-mˈɛɟa > mˈɛʒda	/ɟ/ > /ʒd/
-mˈɛʒda		Final form
-
 <Proto-Balto-Slavic "BOUNDARY": /medjɑs/ <medjas>
 	>Old Church Slavonic: */mˈɛd/ - /mɛʒdˈɑ/ <межда> [-4]
 medjɑs		Etymon
@@ -646,6 +631,21 @@ mêdĭ > mêd	Loss of weak yers /ĭ, ŭ/ > ∅
 mêd > mˈed	Pitch accent becomes stress accent
 mˈed > mˈɛd	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
 mˈɛd		Final form
+
+<Proto-Balto-Slavic "BOUNDARY": /medjɑːˀ/ <medjāˀ>
+	>Old Church Slavonic: */mˈɛʒdɑ/ - /mɛʒdˈɑ/ <межда> [-2]
+medjɑːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+medjɑːˀ > meɟɑːˀ	/dj/ > /ɟ/
+meɟɑːˀ > meɟɑˀ	Long /ɑː/ shortened
+meɟɑˀ > meɟɑ	Acute lost in unaccented syllables
+meɟɑ > mêɟɑ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: SOUTHEAST SLAVIC
+mêɟɑ > mˈeɟɑ	Pitch accent becomes stress accent
+mˈeɟɑ > mˈɛɟɑ	Mid vowels open: /ɛ, e, o/ > /æ, ɛ, ɔ/
+STAGE 3: OLD CHURCH SLAVONIC / OLD BULGARIAN
+mˈɛɟɑ > mˈɛʒdɑ	/ɟ/ > /ʒd/
+mˈɛʒdɑ		Final form
 
 <Proto-Balto-Slavic "WE": /mes/ <mes>
 	>Old Church Slavonic: */mˈɛs/ - /mˈɯ/ <мꙑ> [-2]

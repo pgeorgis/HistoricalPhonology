@@ -1,9 +1,23 @@
-Proto-Balto-Slavic > Ukrainian: 45.7% [58/127]
-Average 11.8 innovations
+Proto-Balto-Slavic > Ukrainian: 46.5% [59/127]
+Average 11.7 innovations
 
 Ukrainian phones: 33 consonants, 14 vowels
 Consonants: b, d, j, k, lʲ, m, mʲ, n, nʲ, p, pʲ, r, rʲ, s, sʲ, t, tʲ, w, x, z, zʲ, ɦ, ɦʲ, ɫ, ʃ, ʋ, ʋʲ, ʍ, ʒ, ʤ, ʦ, ʦʲ, ʧ
 Vowels: e, i, u, ɐ, ɔ, ɛ, ɪ, ʊ, ˈi, ˈu, ˈɑ, ˈɔ, ˈɛ, ˈɪ
+
+<Proto-Balto-Slavic "WITHOUT": /bezʲ/ <beź>
+	>Ukrainian: /bˈɛz/ <без> (6 changes)
+bezʲ		Etymon
+STAGE 1: PROTO-SLAVIC
+bezʲ > bêzʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+bêzʲ > bêz	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
+STAGE 2: PROTO-EAST SLAVIC
+bêz > bʲêz	East Slavic palatalization before front vowels
+bʲêz > bʲˈez	Pitch accent becomes stress accent
+STAGE 3: RUTHENIAN
+bʲˈez > bˈez	Palatalized labials /Bʲ/ > /B(j)/
+bˈez > bˈɛz	Mid vowels open: /e, o/ > /ɛ, ɔ/
+bˈɛz		Final form
 
 <Proto-Balto-Slavic "BEAVER": /bébrus/ <bébrus>
 	>Ukrainian: */bʲˈibɔr/ - /bɔbˈɛr/ <бобер> [-5]
@@ -130,22 +144,6 @@ bordˈɑ > borodˈɑ	Pleophony in non-circumflex accented words: CorC > CoróC
 STAGE 4: RUTHENIAN
 borodˈɑ > bɔrɔdˈɑ	Mid vowels open: /e, o/ > /ɛ, ɔ/
 bɔrɔdˈɑ		Final form
-
-<Proto-Balto-Slavic "WITHOUT": /bɛzʲ/ <beź>
-	>Ukrainian: */bʲˈiz/ - /bˈɛz/ <без> [-2]
-bɛzʲ		Etymon
-STAGE 1: PROTO-SLAVIC
-bɛzʲ > bɛ̂zʲ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-bɛ̂zʲ > bɛ̂z	*ź /zʲ/ and *ś /sʲ/ merged with /z/ and /s/
-STAGE 2: PROTO-EAST SLAVIC
-bɛ̂z > bʲɛ̂z	East Slavic palatalization before front vowels
-bʲɛ̂z > bʲˈɛz	Pitch accent becomes stress accent
-STAGE 3: RUTHENIAN
-bʲˈɛz > bʲˈiz	/ɛ/ (reflex of CS <ě>) > /i/
-bʲˈiz > bˈiz	Palatalized labials /Bʲ/ > /B(j)/
-STAGE 4: UKRAINIAN
-bˈiz > bʲˈiz	Palatalization before /i/
-bʲˈiz		Final form
 
 <Proto-Balto-Slavic "TREE": /dérwɑ/ <dérwa>
 	>Ukrainian: /dˈɛrɛwɔ/ <дерево> (9 changes)
@@ -786,25 +784,6 @@ STAGE 4: RUTHENIAN
 ɫjˈodʲ > ɫjˈɔdʲ	Mid vowels open: /e, o/ > /ɛ, ɔ/
 ɫjˈɔdʲ		Final form
 
-<Proto-Balto-Slavic "BOUNDARY": /medjaːˀ/ <medjāˀ>
-	>Ukrainian: */mˈɛʒɐ/ - /mɛʒˈɑ/ <межа> [-3]
-medjaːˀ		Etymon
-STAGE 1: PROTO-SLAVIC
-medjaːˀ > meɟaːˀ	/dj/ > /ɟ/
-meɟaːˀ > meɟaˀ	Word-final syllables with Balto-Slavic acute shortened
-meɟaˀ > meɟa	Acute lost in unaccented syllables
-meɟa > mêɟa	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
-STAGE 2: PROTO-EAST SLAVIC
-mêɟa > mʲêɟa	East Slavic palatalization before front vowels
-mʲêɟa > mʲˈeɟa	Pitch accent becomes stress accent
-mʲˈeɟa > mʲˈeʒa	/ɟ/ > /ʒ/
-STAGE 3: RUTHENIAN
-mʲˈeʒa > mˈeʒa	Palatalized labials /Bʲ/ > /B(j)/
-mˈeʒa > mˈɛʒa	Mid vowels open: /e, o/ > /ɛ, ɔ/
-STAGE 4: UKRAINIAN
-mˈɛʒa > mˈɛʒɐ	Stressed /æ/ > /ɑ/, unstressed /ɑ/ > /ɐ/
-mˈɛʒɐ		Final form
-
 <Proto-Balto-Slavic "BOUNDARY": /medjɑs/ <medjas>
 	>Ukrainian: */mʲˈidʲ/ - /mɛʒˈɑ/ <межа> [-5]
 medjɑs		Etymon
@@ -824,6 +803,25 @@ mʲˈidʲ > mˈidʲ	Palatalized labials /Bʲ/ > /B(j)/
 STAGE 5: UKRAINIAN
 mˈidʲ > mʲˈidʲ	Palatalization before /i/
 mʲˈidʲ		Final form
+
+<Proto-Balto-Slavic "BOUNDARY": /medjɑːˀ/ <medjāˀ>
+	>Ukrainian: */mˈɛʒɐ/ - /mɛʒˈɑ/ <межа> [-3]
+medjɑːˀ		Etymon
+STAGE 1: PROTO-SLAVIC
+medjɑːˀ > meɟɑːˀ	/dj/ > /ɟ/
+meɟɑːˀ > meɟɑˀ	Long /ɑː/ shortened
+meɟɑˀ > meɟɑ	Acute lost in unaccented syllables
+meɟɑ > mêɟɑ	Formerly unaccented words acquire falling pitch accent on penultimate syllable [UNCERTAIN]
+STAGE 2: PROTO-EAST SLAVIC
+mêɟɑ > mʲêɟɑ	East Slavic palatalization before front vowels
+mʲêɟɑ > mʲˈeɟɑ	Pitch accent becomes stress accent
+mʲˈeɟɑ > mʲˈeʒɑ	/ɟ/ > /ʒ/
+STAGE 3: RUTHENIAN
+mʲˈeʒɑ > mˈeʒɑ	Palatalized labials /Bʲ/ > /B(j)/
+mˈeʒɑ > mˈɛʒɑ	Mid vowels open: /e, o/ > /ɛ, ɔ/
+STAGE 4: UKRAINIAN
+mˈɛʒɑ > mˈɛʒɐ	Stressed /æ/ > /ɑ/, unstressed /ɑ/ > /ɐ/
+mˈɛʒɐ		Final form
 
 <Proto-Balto-Slavic "WE": /mes/ <mes>
 	>Ukrainian: */mˈɛs/ - /mˈɪ/ <ми> [-2]

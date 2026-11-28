@@ -1,8 +1,13 @@
 import os
+from typing import Annotated
 
-from fastapi import HTTPException
+from fastapi import Header, HTTPException
 
 LOCAL_VERSION = "local"
+
+# Required on mutating endpoints. A browser cannot send a custom header cross-origin without a
+# CORS preflight, which only the allowed origins pass, so other websites cannot trigger them.
+ActionHeader = Annotated[str, Header(alias="X-HistPhon-Action", min_length=1)]
 
 
 def get_own_version() -> str:

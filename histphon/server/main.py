@@ -13,7 +13,7 @@ sys.path.insert(0, root_path.as_posix())
 sys.path.insert(1, phonUtils_path.as_posix())
 
 from histphon.reconstruction import Lect
-from histphon.server.config import require_local_version
+from histphon.server.config import ActionHeader, require_local_version
 from histphon.server.dto import ActionAcceptedDto, CommitRequestDto, LectsDto, DatasetsDto, ReconstructionsDto, StatusDto
 from histphon.server.git_ops import commit_rule_change, resolve_rule_file_path, stage_rule_change
 from histphon.server.mapper import map_raw_traces_to_dto
@@ -130,7 +130,7 @@ def get_stage_status(dataset: str, lect: str) -> StageStatusDto:
 
 
 @app.post("/datasets/{dataset}/lects/{lect}/stage", operation_id="stageLanguageChanges")
-def stage_language_changes(dataset: str, lect: str) -> ActionAcceptedDto:
+def stage_language_changes(dataset: str, lect: str, _action: ActionHeader) -> ActionAcceptedDto:
     require_local_version()
     status = compute_stage_status(dataset, lect)
     if not status.local_to_staged.eligible:
@@ -145,7 +145,9 @@ def stage_language_changes(dataset: str, lect: str) -> ActionAcceptedDto:
 
 
 @app.post("/datasets/{dataset}/lects/{lect}/commit", operation_id="commitLanguageChanges")
-def commit_language_changes(dataset: str, lect: str, body: CommitRequestDto) -> ActionAcceptedDto:
+def commit_language_changes(
+    dataset: str, lect: str, _action: ActionHeader, body: CommitRequestDto,
+) -> ActionAcceptedDto:
     require_local_version()
     message = body.message.strip()
     if not message:
